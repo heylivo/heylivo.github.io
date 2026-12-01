@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-01",
+  "day": 51,
+  "file": "pin-2026-12-01-en.jpg",
+  "title": "New phone? Your deadlines are already there.",
+  "text": "Just sign in with your email. With a secured account you have your deadlines on every device. A code by email, no password. Livo reminds you in time: heylivo.com – 30 days free, no sign-up.",
+  "link": "https://heylivo.com/en/"
+ },
+ {
   "date": "2026-11-29",
   "day": 49,
   "file": "pin-2026-11-29-en.jpg",
@@ -229,14 +237,6 @@
   "file": "pin-2026-10-31-en.jpg",
   "title": "German card licence from 2002–2004?",
   "text": "Exchange it by 19 Jan 2027 – or risk a fine. Older German card licences must be exchanged for the new EU licence – each issue year has its own deadline. Add yours to Livo. Livo reminds you in time: heylivo.com – 30 days free, no sign-up.",
-  "link": "https://heylivo.com/en/"
- },
- {
-  "date": "2026-10-30",
-  "day": 19,
-  "file": "pin-2026-10-30-en.jpg",
-  "title": "Cancelling your gym? Don't miss the date.",
-  "text": "In Germany, newer contracts can be cancelled monthly after the minimum term. Add the end of the minimum term to Livo – then you decide in time whether to stay. Livo reminds you in time: heylivo.com – 30 days free, no sign-up.",
   "link": "https://heylivo.com/en/"
  }
 ]
