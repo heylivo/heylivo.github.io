@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-12",
+  "day": 2,
+  "file": "pin-2026-12-12-en.jpg",
+  "title": "Just say: “Hey Livo, my ID card expires in March.”",
+  "text": "Livo understands you and adds the deadline for you. No typing, no forms: tell Livo what you need to remember and it picks up the type and date. Check it quickly – done. Livo reminds you in time: heylivo.com – 30 days free, no sign-up.",
+  "link": "https://heylivo.com/en/"
+ },
+ {
   "date": "2026-12-11",
   "day": 1,
   "file": "pin-2026-12-11-en.jpg",
@@ -229,14 +237,6 @@
   "file": "pin-2026-11-10-en.jpg",
   "title": "Your deadlines belong to you.",
   "text": "Stored in the EU, visible only to you. Livo stores your deadlines on servers in the EU over an encrypted connection. Other users see nothing. Livo reminds you in time: heylivo.com – 30 days free, no sign-up.",
-  "link": "https://heylivo.com/en/"
- },
- {
-  "date": "2026-11-09",
-  "day": 29,
-  "file": "pin-2026-11-09-en.jpg",
-  "title": "Parental allowance: only 3 months back.",
-  "text": "Don't forget to apply after the birth. In Germany, parental allowance (Elterngeld) is only paid retroactively for the 3 months before you apply. Livo reminds you in time after the birth. Livo reminds you in time: heylivo.com – 30 days free, no sign-up.",
   "link": "https://heylivo.com/en/"
  }
 ]
