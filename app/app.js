@@ -732,18 +732,26 @@ var QA_SVG = '<svg viewBox="0 0 72 60" width="54" height="45" aria-hidden="true"
   '<path d="M22 22a11 11 0 0 1 11-11h27a11 11 0 0 1 11 11v14a11 11 0 0 1-11 11h-2v9l-10-9H33a11 11 0 0 1-11-11z" fill="#fff"/>' +
   '<text x="46.5" y="34.5" text-anchor="middle" font-size="14" font-weight="800" fill="#3062f9" font-family="inherit">Q&amp;A</text></svg>';
 var listenMode = "auto";
-// Pulsieren: der Knopf, dessen Art gerade zugehört wird
+// Pulsieren: der Knopf, dessen Art gerade zugehört wird - beim Öffnen ("auto") beide gleichzeitig
 function paintMics() {
   var mic = document.getElementById("micBtn"), ask = document.getElementById("askBtn");
   if (mic) mic.classList.toggle("on", !!listening && listenMode !== "ask");
-  if (ask) ask.classList.toggle("on", !!listening && listenMode === "ask");
+  if (ask) ask.classList.toggle("on", !!listening && listenMode !== "add");
 }
 function micTap(mode) {
-  if (listening) {
-    // derselbe Knopf noch einmal = fertig; der andere = umschalten und weiter zuhören
-    if (listenMode === mode || (mode === "add" && listenMode === "auto")) listening.finish();
-    else { listenMode = mode; paintMics(); }
-  } else { listenMode = mode; listen(); }
+  if (!listening) { listenMode = mode; listen(); return; }
+  // derselbe Knopf noch einmal = fertig
+  if (listenMode === mode) { listening.finish(); return; }
+  // Beim Öffnen schon etwas gesagt: ein Tipp heißt "fertig". "Frag Livo" macht es zur Frage,
+  // das Mikrofon lässt Livo selbst entscheiden (Hinweistext: "tipp aufs Mikrofon, wenn du fertig bist").
+  if (listenMode === "auto" && listening.said()) {
+    if (mode === "ask") listenMode = "ask";
+    listening.finish();
+    return;
+  }
+  // sonst: auf diese Art umschalten und weiter zuhören - nur noch dieser Knopf blinkt
+  listenMode = mode;
+  paintMics();
 }
 function showVoice() {
   openSheet('<h3>' + ico("mic") + ' Hey Livo</h3>' +
@@ -808,6 +816,7 @@ function listen(prompt) {
     clearTimeout(timer);
     if (rec) { try { rec.stop(); } catch (e) {} }
   };
+  session.said = function () { return !!(base || current); };
   function round() {
     var r = new Recognition();
     r.lang = LOCALE;
