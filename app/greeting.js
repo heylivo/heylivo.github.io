@@ -4,18 +4,69 @@
 // Sprachausgabe des Browsers: kostenlos, nichts verlässt das Gerät, keine KI-API nötig.
 // Browser (Chrome, Safari) erlauben Sprache oft erst nach einem Tipp. Dann wartet Livo auf den ersten Tipp
 // in der App und spricht dann; der Lautsprecher pulsiert, solange die Ansage noch aussteht.
-// Nutzt vorhandene Funktionen aus app.js/i18n.js: items, sortedItems, status, whenText, t, esc, canEdit, showVoice, showPlus, LANG, LOCALE.
+// Nutzt vorhandene Funktionen aus app.js/i18n.js: items, sortedItems, status, t, esc, canEdit, showVoice, showPlus, LANG, LOCALE.
 // Muss in index.html NACH app.js geladen werden.
 
 (function () {
-  var HELLO = {
-    de: "Hallo!", en: "Hi!", el: "Γεια σου!", es: "¡Hola!", fr: "Bonjour !",
-    it: "Ciao!", nl: "Hallo!", pl: "Cześć!", pt: "Olá!", tr: "Merhaba!"
+  // Gesprochene Sätze - bewusst eigene Texte statt der Anzeige-Texte ("heute fällig"), damit es wie im Gespräch klingt:
+  // "Guten Morgen! Das steht an: Zahnarzt heute um 10 Uhr, Kfz-Versicherung morgen und Urlaub in 7 Tagen."
+  // hi = Gruß nach Tageszeit [5-12 Uhr, 12-18, 18-22, nachts]. at = mit Minuten, atH = volle Stunde ({h} ohne führende Null).
+  var SAY = {
+    de: { hi: ["Guten Morgen!", "Hallo!", "Guten Abend!", "Hallo!"], intro: "Das steht an:", and: "und", more: "{n} weitere",
+      today: "heute", tomorrow: "morgen", days: "in {n} Tagen", yesterday: "seit gestern überfällig", overdue: "seit {n} Tagen überfällig",
+      running: "läuft gerade", at: "um {h}:{m}", atH: "um {h} Uhr" },
+    en: { hi: ["Good morning!", "Good afternoon!", "Good evening!", "Hi!"], intro: "Coming up:", and: "and", more: "{n} more",
+      today: "today", tomorrow: "tomorrow", days: "in {n} days", yesterday: "overdue since yesterday", overdue: "{n} days overdue",
+      running: "happening now", at: "at {h12}:{m} {ap}", atH: "at {h12} {ap}" },
+    el: { hi: ["Καλημέρα!", "Γεια σου!", "Καλησπέρα!", "Γεια σου!"], intro: "Έρχονται:", and: "και", more: "άλλες {n}",
+      today: "σήμερα", tomorrow: "αύριο", days: "σε {n} μέρες", yesterday: "έληξε χθες", overdue: "έληξε πριν από {n} μέρες",
+      running: "τώρα σε εξέλιξη", at: "στις {h}:{m}", atH: "στις {h}" },
+    es: { hi: ["¡Buenos días!", "¡Buenas tardes!", "¡Buenas tardes!", "¡Buenas noches!"], intro: "Lo que viene:", and: "y", more: "{n} más",
+      today: "hoy", tomorrow: "mañana", days: "en {n} días", yesterday: "venció ayer", overdue: "vencido hace {n} días",
+      running: "en curso", at: "a las {h}:{m}", atH: "a las {h}" },
+    fr: { hi: ["Bonjour !", "Bonjour !", "Bonsoir !", "Bonsoir !"], intro: "À venir :", and: "et", more: "{n} autres",
+      today: "aujourd'hui", tomorrow: "demain", days: "dans {n} jours", yesterday: "en retard depuis hier", overdue: "en retard de {n} jours",
+      running: "en cours", at: "à {h} h {m}", atH: "à {h} h" },
+    it: { hi: ["Buongiorno!", "Ciao!", "Buonasera!", "Ciao!"], intro: "In arrivo:", and: "e", more: "altre {n}",
+      today: "oggi", tomorrow: "domani", days: "tra {n} giorni", yesterday: "scaduto ieri", overdue: "scaduto da {n} giorni",
+      running: "in corso", at: "alle {h}:{m}", atH: "alle {h}" },
+    nl: { hi: ["Goedemorgen!", "Goedemiddag!", "Goedenavond!", "Hallo!"], intro: "Dit komt eraan:", and: "en", more: "nog {n}",
+      today: "vandaag", tomorrow: "morgen", days: "over {n} dagen", yesterday: "sinds gisteren verlopen", overdue: "{n} dagen te laat",
+      running: "loopt nu", at: "om {h}:{m}", atH: "om {h} uur" },
+    pl: { hi: ["Dzień dobry!", "Cześć!", "Dobry wieczór!", "Cześć!"], intro: "Nadchodzi:", and: "i", more: "jeszcze {n}",
+      today: "dziś", tomorrow: "jutro", days: "za {n} dni", yesterday: "minął wczoraj", overdue: "{n} dni po terminie",
+      running: "trwa", at: "o {h}:{m}", atH: "o {h}:00" },
+    pt: { hi: ["Bom dia!", "Boa tarde!", "Boa noite!", "Olá!"], intro: "Em breve:", and: "e", more: "mais {n}",
+      today: "hoje", tomorrow: "amanhã", days: "daqui a {n} dias", yesterday: "venceu ontem", overdue: "atrasado há {n} dias",
+      running: "a decorrer", at: "às {h}:{m}", atH: "às {h} horas" },
+    tr: { hi: ["Günaydın!", "Merhaba!", "İyi akşamlar!", "Merhaba!"], intro: "Yaklaşanlar:", and: "ve", more: "{n} tane daha",
+      today: "bugün", tomorrow: "yarın", days: "{n} gün sonra", yesterday: "dün geçti", overdue: "{n} gün geçti",
+      running: "devam ediyor", at: "saat {h}:{m}", atH: "saat {h}:00" }
   };
-  var COMING = {
-    de: "Das steht an:", en: "Coming up:", el: "Έρχονται:", es: "Lo que viene:", fr: "À venir :",
-    it: "In arrivo:", nl: "Dit komt eraan:", pl: "Nadchodzi:", pt: "Em breve:", tr: "Yaklaşanlar:"
-  };
+  function say() { return SAY[LANG] || SAY.en; }
+  function fill(s, v) { return s.replace(/\{(\w+)\}/g, function (_, k) { return v[k] != null ? v[k] : ""; }); }
+  function hi(hour) { return say().hi[hour >= 5 && hour < 12 ? 0 : hour >= 12 && hour < 18 ? 1 : hour >= 18 && hour < 22 ? 2 : 3]; }
+  // "09:30" -> "um 9:30", "10:00" -> "um 10 Uhr", englisch "at 2:30 p.m." / "at 2 p.m."
+  function atText(time) {
+    var p = /^(\d{1,2}):(\d{2})/.exec(time || "");
+    if (!p) return "";
+    var h = parseInt(p[1], 10), m = p[2];
+    return fill(m === "00" ? say().atH : say().at, { h: h, m: m, h12: h % 12 || 12, ap: h < 12 ? "a.m." : "p.m." });
+  }
+  function whenSpoken(it) {
+    var s = status(it), d = s.days, S = say();
+    if (s.running) return S.running;
+    if (d === 0) return S.today + (it.time ? " " + atText(it.time) : "");
+    if (d === 1) return S.tomorrow;
+    if (d === -1) return S.yesterday;
+    if (d < 0) return fill(S.overdue, { n: -d });
+    return fill(S.days, { n: d });
+  }
+  // "Zahnarzt heute, Versicherung morgen und Urlaub in 7 Tagen"
+  function listText(parts) {
+    if (parts.length < 2) return parts.join("");
+    return parts.slice(0, -1).join(", ") + " " + say().and + " " + parts[parts.length - 1];
+  }
   var MAX = 4;            // mehr als vier Fristen vorzulesen wird zu lang
   var canSpeak = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
   var curBtn = null;      // Lautsprecher-Knopf der aktuellen Leiste (render() baut sie öfter neu auf)
@@ -64,16 +115,18 @@
   function dueItems() { return sortedItems().filter(function (it) { return status(it).days <= 7; }); }
 
   function greetingText() {
-    var hello = HELLO[LANG] || HELLO.en;
+    var hello = hi(new Date().getHours());
     var due = dueItems();
     if (!due.length) return hello + " " + t("today.good") + " " + t("today.goodText");
     var parts = due.slice(0, MAX).map(function (it) {
-      var s = status(it);
-      var when = s.running ? t("when.running") : whenText(s.days);
-      return spokenTitle(it) + (it.time && s.days === 0 ? ", " + it.time : "") + ": " + when;
+      // "Urlaub – Mallorca": den Gedankenstrich nicht mitsprechen lassen
+      var title = spokenTitle(it).replace(/\s+[–—-]\s+/g, " ").replace(/[.:;!?]+$/, "");
+      return title + " " + whenSpoken(it);
     });
     var rest = due.length - MAX;
-    return hello + " " + (COMING[LANG] || COMING.en) + " " + parts.join(". ") + "." + (rest > 0 ? " +" + rest : "");
+    if (rest > 0) parts.push(fill(say().more, { n: rest }));
+    var list = listText(parts);
+    return hello + " " + say().intro + " " + list + (/[.!?]$/.test(list) ? "" : "."); // "… at 9 a.m." ohne zweiten Punkt
   }
 
   // Livo spricht mit einer Frauenstimme - in jeder Sprache. Das Geschlecht verrät der Browser nicht, nur der Name der Stimme.
@@ -177,7 +230,9 @@
     u.lang = LOCALE || LANG;
     var v = pickVoice();
     if (v) u.voice = v;
-    u.rate = 0.95; // etwas ruhiger klingt natürlicher
+    // Neuronale Stimmen (Edge "Natural", Apple "Premium/Enhanced") klingen im normalen Tempo am natürlichsten;
+    // einfache Stimmen etwas ruhiger.
+    u.rate = v && /natural|neural|online|premium|enhanced/i.test(v.name) ? 1 : 0.95;
     u.onstart = function () { started = true; waiting = false; paint(); };
     u.onend = function () { paint(); };
     u.onerror = function (e) {
