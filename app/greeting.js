@@ -22,6 +22,25 @@
   var tried = false;      // automatisches Sprechen nur einmal pro Öffnen der App
   var waiting = false;    // Browser hat blockiert: spricht beim ersten Tipp
 
+  // Titel von Vorlagen-Fristen in der aktuellen Sprache vorlesen: "Urlaub – Mallorca" wird auf Englisch "Holiday – Mallorca".
+  // Gespeichert ist der Titel in der Sprache, in der die Frist angelegt wurde; hier wird nur der Vorlagen-Teil übersetzt.
+  // Selbst getippte oder gesprochene Freitexte (z. B. "Elternabend") und Namen bleiben, wie sie sind.
+  function escRx(x) { return x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+  function spokenTitle(it) {
+    var cur = typeof TPL_TEXT !== "undefined" && TPL_TEXT[LANG] && TPL_TEXT[LANG][it.tpl];
+    if (!cur) return it.title;
+    for (var L in TPL_TEXT) {
+      var x = L !== LANG && TPL_TEXT[L][it.tpl];
+      if (!x) continue;
+      if (x.name0 && it.title === x.name0) return cur.name0 || it.title;
+      if (x.name && x.name.indexOf("{what}") > -1 && cur.name) {
+        var parts = x.name.split("{what}"), m = new RegExp("^" + escRx(parts[0]) + "(.+?)" + escRx(parts[1] || "") + "$").exec(it.title);
+        if (m) return cur.name.replace("{what}", m[1]);
+      }
+    }
+    return it.title;
+  }
+
   function dueItems() { return sortedItems().filter(function (it) { return status(it).days <= 7; }); }
 
   function greetingText() {
@@ -31,18 +50,32 @@
     var parts = due.slice(0, MAX).map(function (it) {
       var s = status(it);
       var when = s.running ? t("when.running") : whenText(s.days);
-      return it.title + (it.time && s.days === 0 ? ", " + it.time : "") + ": " + when;
+      return spokenTitle(it) + (it.time && s.days === 0 ? ", " + it.time : "") + ": " + when;
     });
     var rest = due.length - MAX;
     return hello + " " + (COMING[LANG] || COMING.en) + " " + parts.join(". ") + "." + (rest > 0 ? " +" + rest : "");
   }
 
+  // Natürlichste Stimme der Sprache wählen: Neural/Natural (Edge), Premium/Enhanced/Siri (Apple), Google (Chrome),
+  // "Compact" (klingt blechern) zählt weniger. Welche Stimmen es gibt, hängt vom Gerät ab.
   function pickVoice() {
     var voices = window.speechSynthesis.getVoices() || [];
-    var want = String(LOCALE || LANG).toLowerCase();
-    for (var i = 0; i < voices.length; i++) if (voices[i].lang.toLowerCase() === want) return voices[i];
-    for (var j = 0; j < voices.length; j++) if (voices[j].lang.toLowerCase().indexOf(LANG) === 0) return voices[j];
-    return null;
+    var want = String(LOCALE || LANG).toLowerCase(), best = null, bestScore = -1;
+    voices.forEach(function (v) {
+      var lang = v.lang.toLowerCase().replace("_", "-");
+      if (lang.indexOf(LANG) !== 0) return;
+      var n = v.name.toLowerCase(), score = lang === want ? 10 : 5;
+      if (/neural|natural|online/.test(n)) score += 30;
+      if (/premium|enhanced|siri/.test(n)) score += 25;
+      if (/google/.test(n)) score += 20;
+      if (/compact/.test(n)) score -= 10;
+      // Geschlecht verrät der Browser nicht - nur der Name der Stimme. Bekannte weibliche Namen bevorzugen, männliche meiden.
+      if (/female|woman|athina|melina|katja|vicki|anna|hedda|amelie|amélie|marie|denise|elsa|paola|isabella|elena|helena|paulina|zosia|ewa|monica|sabina|yelda|filiz|emel|zira|hazel|susan|samantha|karen|fiona|moira|tessa|laura|lekha|joana|raquel|maria|ioana|nora|sara|ellen|colette|claire|celine|céline|lucia|marlene|vicki|zuzana/.test(n)) score += 15;
+      else if (/\bmale\b|nestoras|nikos|stefanos|stefan|conrad|killian|hans|david|mark|george|ryan|daniel|thomas|alex|diego|jorge|pablo|cem|ahmet|tolga|adam|paul|henri|jacek|filipe|luciano/.test(n)) score -= 15;
+      if (!v.localService) score += 3;
+      if (score > bestScore) { best = v; bestScore = score; }
+    });
+    return best;
   }
 
   function paint() {
@@ -61,6 +94,7 @@
     u.lang = LOCALE || LANG;
     var v = pickVoice();
     if (v) u.voice = v;
+    u.rate = 0.95; // etwas ruhiger klingt natürlicher
     u.onstart = function () { started = true; waiting = false; paint(); };
     u.onend = function () { paint(); };
     u.onerror = function (e) {
