@@ -161,10 +161,14 @@
   // Im Stimmenvergleich (17.12.2026) gewählt, beide Tempo 1,0: Englisch "Google UK English Female" (die App-Texte
   // sind britisch) und "Google US English" für Geräte auf amerikanischem Englisch (en-US). Gibt es sie nicht
   // (Edge, Safari), entscheidet die Wertung unten.
-  var PREFER = { en: /^en-us/i.test(String(LOCALE)) ? /^Google US English$/i : /^Google UK English Female$/i };
-  // Tempo je Sprache: Deutsch klang langgezogen (gemessen: Edge 99, Google Deutsch 112 Wörter/Min) -> 1,1;
-  // Englisch 1,0. Sonst neuronale Stimmen 1,0, einfache etwas ruhiger 0,95.
-  var RATE = { de: 1.1, en: 1 };
+  // Spanisch: "Google español de Estados Unidos" (sicher eine Frauenstimme), ebenfalls im Vergleich gewählt.
+  var PREFER = {
+    en: /^en-us/i.test(String(LOCALE)) ? /^Google US English$/i : /^Google UK English Female$/i,
+    es: /^Google español de Estados Unidos$/i
+  };
+  // Tempo: Deutsch klang langgezogen (gemessen: Edge 99, Google Deutsch 112 Wörter/Min) -> 1,1;
+  // alle anderen Sprachen 1,0 (im Vergleich gewählt; vorher 0,95 für Google- und einfache Stimmen).
+  var RATE = { de: 1.1 };
 
   // Frauenstimme zählt mehr als alles andere (±100); darunter die natürlichste Stimme der Sprache:
   // Neural/Natural (Edge), Premium/Enhanced/Siri (Apple), Google (Chrome), "Compact" (klingt blechern) zählt weniger.
@@ -222,7 +226,7 @@
     u.lang = LOCALE || LANG;
     var v = pickVoice();
     if (v) u.voice = v;
-    u.rate = RATE[LANG] || (v && /natural|neural|online|premium|enhanced/i.test(v.name) ? 1 : 0.95); // siehe RATE
+    u.rate = RATE[LANG] || 1; // siehe RATE
     u.onstart = function () { started = true; waiting = false; paint(); };
     u.onend = function () { paint(); };
     u.onerror = function (e) {
