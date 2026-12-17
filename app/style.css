@@ -367,19 +367,12 @@ button.tcard { cursor: pointer; }
   background: var(--grad); color: #fff; font-size: 40px; cursor: pointer; box-shadow: 0 10px 24px -8px rgba(48,98,249,.65);
 }
 .mic.on { animation: pulse 1.2s ease-in-out infinite; }
-/* Hey-Livo-Fenster: Q&A-Sprechblasen links, Mikrofon bleibt in der Mitte (dritte Spalte leer) */
-.mic-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; margin: 18px 0 10px; }
-.mic-row .mic { margin: 0; }
-.qa-btn { justify-self: end; margin-right: 18px; padding: 4px; border: 0; border-radius: 16px; background: none; cursor: pointer; line-height: 0; transition: transform .15s; }
-.qa-btn svg { filter: drop-shadow(0 6px 10px rgba(98, 60, 240, .28)); }
-.qa-btn:active { transform: scale(.93); }
-.qa-btn:focus-visible { outline: 2px solid var(--violet); outline-offset: 2px; }
-.qa-btn[aria-expanded="true"] { background: var(--brand-soft); }
-.qa-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 4px 0 14px; }
-.qa-list[hidden] { display: none; }
-.qa-title { width: 100%; margin: 0 0 2px; text-align: center; color: var(--muted); font-size: 14px; }
-.qa-q { padding: 7px 12px; border: 1px solid #d3dcfb; border-radius: 999px; background: linear-gradient(135deg, #e3f6fe 0%, #eaf0ff 50%, #f2e9fe 100%); color: var(--brand-dark); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
-.qa-q:active { transform: scale(.97); }
+/* Hey-Livo-Fenster: zwei runde Knöpfe mittig nebeneinander - "Frag Livo" (Q&A) und "Neuer Termin" (Mikrofon) -,
+   darunter jeweils die Beschriftung */
+.mic-row { display: flex; justify-content: center; align-items: flex-start; gap: 32px; margin: 18px 0 10px; }
+.mic-col { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.mic-row .mic { margin: 0; display: grid; place-items: center; }
+.mic-lbl { max-width: 120px; color: var(--ink); font-size: 14px; font-weight: 700; text-align: center; line-height: 1.25; }
 @keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(138,60,245,.5); } 50% { box-shadow: 0 0 0 18px rgba(138,60,245,0); } }
 @media (prefers-reduced-motion: reduce) { .mic.on { animation: none; } }
 .heard { min-height: 24px; margin: 0 0 14px; text-align: center; font-size: 17px; }
