@@ -43,6 +43,23 @@
       today: "bugün", tomorrow: "yarın", days: "{n} gün sonra", yesterday: "dün geçti", overdue: "{n} gün geçti",
       running: "devam ediyor", at: "saat {h}:{m}", atH: "saat {h}:00" }
   };
+  // Griechisch und Spanisch: Uhrzeit wie im Gespräch mit Tageszeit - "στις έξι το απόγευμα", "a las 6 de la tarde"
+  // (nicht "στις 18" / "a las 18"). Griechische Stunden als Wort, damit "μία", "τρεις", "τέσσερις" richtig klingen.
+  var EL_H = ["δώδεκα", "μία", "δύο", "τρεις", "τέσσερις", "πέντε", "έξι", "επτά", "οκτώ", "εννέα", "δέκα", "έντεκα"];
+  SAY.el.time = function (h, m) {
+    var mm = parseInt(m, 10), hh = mm === 45 ? (h + 1) % 24 : h; // "παρά τέταρτο" zählt zur nächsten Stunde
+    if (hh === 0 && mm === 0) return "τα μεσάνυχτα";
+    var part = hh < 5 ? "τη νύχτα" : hh < 12 ? "το πρωί" : hh < 15 ? "το μεσημέρι" : hh < 19 ? "το απόγευμα" : "το βράδυ";
+    var mid = mm === 0 ? "" : mm === 30 ? " και μισή" : mm === 15 ? " και τέταρτο" : mm === 45 ? " παρά τέταρτο" : " και " + mm;
+    return (hh % 12 === 1 ? "στη " : "στις ") + EL_H[hh % 12] + mid + " " + part;
+  };
+  SAY.es.time = function (h, m) {
+    var mm = parseInt(m, 10), h12 = h % 12 || 12;
+    if (h === 0 && mm === 0) return "a medianoche";
+    var part = h < 6 ? "de la madrugada" : h < 12 ? "de la mañana" : h < 14 ? "del mediodía" : h < 21 ? "de la tarde" : "de la noche";
+    var mid = mm === 0 ? "" : mm === 30 ? " y media" : mm === 15 ? " y cuarto" : " y " + mm;
+    return (h12 === 1 ? "a la una" : "a las " + h12) + mid + " " + part;
+  };
   function say() { return SAY[LANG] || SAY.en; }
   function fill(s, v) { return s.replace(/\{(\w+)\}/g, function (_, k) { return v[k] != null ? v[k] : ""; }); }
   function hi(hour) { return say().hi[hour >= 5 && hour < 12 ? 0 : hour >= 12 && hour < 18 ? 1 : hour >= 18 && hour < 22 ? 2 : 3]; }
@@ -51,6 +68,7 @@
     var p = /^(\d{1,2}):(\d{2})/.exec(time || "");
     if (!p) return "";
     var h = parseInt(p[1], 10), m = p[2];
+    if (typeof say().time === "function") return say().time(h, m);
     return fill(m === "00" ? say().atH : say().at, { h: h, m: m, h12: h % 12 || 12, ap: h < 12 ? "a.m." : "p.m." });
   }
   function whenSpoken(it) {
