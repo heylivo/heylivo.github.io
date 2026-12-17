@@ -1,8 +1,9 @@
 name: Aktion Livo Plus
 
 # Posts the giveaway "25 x 1 Jahr Livo Plus" from automation/aktion/aktion.csv to the heylivo
-# Instagram account (python automation/post_aktion.py): the English carousel once, then a
-# story every second day until 30.11.2026, alternating German and English.
+# Instagram account (python automation/post_aktion.py): a carousel, then a
+# story every second day, alternating German and English. Extended on 17.12.2026: German and
+# English carousel on 18./19.12., stories until 27.02.2027 (promotion ends 28.02.2027).
 # Shares the concurrency group with daily-post.yml and promo-post.yml, so they never post at
 # the same time.
 
