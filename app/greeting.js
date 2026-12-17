@@ -26,7 +26,7 @@
   // Gespeichert ist der Titel in der Sprache, in der die Frist angelegt wurde; hier wird nur der Vorlagen-Teil übersetzt.
   // Selbst getippte oder gesprochene Freitexte (z. B. "Elternabend") und Namen bleiben, wie sie sind.
   function escRx(x) { return x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
-  function spokenTitle(it) {
+  function tplTitleSpoken(it) {
     var cur = typeof TPL_TEXT !== "undefined" && TPL_TEXT[LANG] && TPL_TEXT[LANG][it.tpl];
     if (!cur) return it.title;
     for (var L in TPL_TEXT) {
@@ -37,6 +37,26 @@
         var parts = x.name.split("{what}"), m = new RegExp("^" + escRx(parts[0]) + "(.+?)" + escRx(parts[1] || "") + "$").exec(it.title);
         if (m) return cur.name.replace("{what}", m[1]);
       }
+    }
+    return it.title;
+  }
+
+  // Ein-Wort-Titel, die man oft selbst tippt: Bei "Urlaubstage" ist der Titel freier Text ("{what}"), meist nur "Urlaub".
+  // Das Wort wird in der aktuellen Sprache gesprochen. Erstes Wort je Sprache = so spricht Livo es, die weiteren werden nur erkannt.
+  var WORDS = [
+    { de: ["Urlaub", "Ferien"], en: ["Holiday", "Holidays", "Vacation"], el: ["Διακοπές"], es: ["Vacaciones"],
+      fr: ["Vacances", "Congés"], it: ["Vacanze", "Ferie"], nl: ["Vakantie"], pl: ["Urlop", "Wakacje"],
+      pt: ["Férias"], tr: ["Tatil"] }
+  ];
+  function low(s) { return String(s).trim().toLowerCase(); }
+  function spokenTitle(it) {
+    var s = tplTitleSpoken(it);
+    if (s !== it.title) return s;
+    var want = low(it.title);
+    for (var i = 0; i < WORDS.length; i++) {
+      var w = WORDS[i], own = w[LANG];
+      if (!own) continue;
+      for (var L in w) if (w[L].some(function (x) { return low(x) === want; })) return L === LANG ? it.title : own[0];
     }
     return it.title;
   }
@@ -56,22 +76,49 @@
     return hello + " " + (COMING[LANG] || COMING.en) + " " + parts.join(". ") + "." + (rest > 0 ? " +" + rest : "");
   }
 
-  // Natürlichste Stimme der Sprache wählen: Neural/Natural (Edge), Premium/Enhanced/Siri (Apple), Google (Chrome),
-  // "Compact" (klingt blechern) zählt weniger. Welche Stimmen es gibt, hängt vom Gerät ab.
+  // Livo spricht mit einer Frauenstimme - in jeder Sprache. Das Geschlecht verrät der Browser nicht, nur der Name der Stimme.
+  // Namen von Edge (Microsoft … Online (Natural)), Windows, Apple (iPhone/Mac), Chrome (Google …) und Samsung (SMTf = weiblich).
+  var FEMALE = new RegExp("\\b(female|woman|frau|smtf\\d*|" +
+    "katja|hedda|amala|seraphina|louisa|elke|gisela|klarissa|maja|tanja|anna|helena|petra|marlene|vicki|ingrid|sandy|shelley|flo|grandma|" +
+    "aria|jenny|ava|emma|michelle|ana|libby|maisie|sonia|natasha|clara|zira|hazel|susan|samantha|karen|moira|tessa|fiona|victoria|allison|zoe|serena|kathy|nicky|catherine|emily|lekha|neerja|" +
+    "athina|melina|" +
+    "elvira|ximena|dalia|laura|sabina|monica|mónica|paulina|marisol|paloma|elena|lucia|lucía|triana|estrella|irene|nuria|" +
+    "denise|eloise|éloïse|vivienne|hortense|julie|amelie|amélie|audrey|marie|aurelie|aurélie|sylvie|brigitte|celeste|coralie|celine|céline|" +
+    "elsa|isabella|alice|federica|paola|fiamma|irma|palmira|pierina|" +
+    "colette|fenna|claire|ellen|dena|hanna|" +
+    "zofia|agnieszka|zosia|ewa|" +
+    "raquel|francisca|thalita|helia|maria|joana|luciana|catarina|fernanda|brenda|elza|manuela|leila|yara|giovanna|" +
+    "emel|yelda|filiz|seda)\\b");
+  var MALE = new RegExp("\\b(male|man|mann|smtm\\d*|" +
+    "conrad|florian|killian|stefan|markus|yannick|viktor|ralf|ralph|bernd|christoph|kasper|klaus|hans|" +
+    "guy|andrew|brian|christopher|eric|roger|steffan|ryan|thomas|david|mark|george|daniel|alex|fred|tom|aaron|arthur|gordon|lee|oliver|rishi|evan|nathan|reed|rocko|grandpa|albert|junior|eddy|william|liam|james|tony|jason|ethan|prabhat|" +
+    "nestoras|nikos|stefanos|" +
+    "alvaro|álvaro|jorge|pablo|raul|raúl|juan|diego|carlos|arnau|dario|elias|saul|gerardo|jose|josé|" +
+    "henri|remy|rémy|paul|nicolas|alain|jerome|jérôme|maurice|yves|gerard|fabrice|antoine|jean|" +
+    "giuseppe|cosimo|luca|benigno|calimero|gianni|lisandro|rinaldo|" +
+    "maarten|frank|xander|arnaud|" +
+    "marek|adam|krzysztof|jacek|" +
+    "duarte|antonio|antónio|felipe|filipe|donato|fabio|julio|nicolau|valerio|humberto|luciano|" +
+    "ahmet|tolga|cem)\\b");
+  // Chromes eigene Stimmen heißen nur nach der Sprache; diese sind weiblich.
+  var GOOGLE_FEMALE = /^google (deutsch|us english|français|italiano|nederlands|polski|português do brasil|español de estados unidos)$/;
+
+  // Frauenstimme zählt mehr als alles andere (±100); darunter die natürlichste Stimme der Sprache:
+  // Neural/Natural (Edge), Premium/Enhanced/Siri (Apple), Google (Chrome), "Compact" (klingt blechern) zählt weniger.
+  // Gibt es auf dem Gerät nur eine Männerstimme, spricht Livo trotzdem - lieber als gar nicht.
   function pickVoice() {
     var voices = window.speechSynthesis.getVoices() || [];
-    var want = String(LOCALE || LANG).toLowerCase(), best = null, bestScore = -1;
+    var want = String(LOCALE || LANG).toLowerCase(), best = null, bestScore = -Infinity;
     voices.forEach(function (v) {
       var lang = v.lang.toLowerCase().replace("_", "-");
       if (lang.indexOf(LANG) !== 0) return;
       var n = v.name.toLowerCase(), score = lang === want ? 10 : 5;
+      if (FEMALE.test(n) || GOOGLE_FEMALE.test(n)) score += 100;
+      else if (MALE.test(n)) score -= 100;
       if (/neural|natural|online/.test(n)) score += 30;
       if (/premium|enhanced|siri/.test(n)) score += 25;
       if (/google/.test(n)) score += 20;
       if (/compact/.test(n)) score -= 10;
-      // Geschlecht verrät der Browser nicht - nur der Name der Stimme. Bekannte weibliche Namen bevorzugen, männliche meiden.
-      if (/female|woman|athina|melina|katja|vicki|anna|hedda|amelie|amélie|marie|denise|elsa|paola|isabella|elena|helena|paulina|zosia|ewa|monica|sabina|yelda|filiz|emel|zira|hazel|susan|samantha|karen|fiona|moira|tessa|laura|lekha|joana|raquel|maria|ioana|nora|sara|ellen|colette|claire|celine|céline|lucia|marlene|vicki|zuzana/.test(n)) score += 15;
-      else if (/\bmale\b|nestoras|nikos|stefanos|stefan|conrad|killian|hans|david|mark|george|ryan|daniel|thomas|alex|diego|jorge|pablo|cem|ahmet|tolga|adam|paul|henri|jacek|filipe|luciano/.test(n)) score -= 15;
       if (!v.localService) score += 3;
       if (score > bestScore) { best = v; bestScore = score; }
     });
