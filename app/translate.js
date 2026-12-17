@@ -11,7 +11,25 @@ var TR_KEY = "livo.tr1", TR_MAX = 400, TR_BATCH = 25;
 var trCache = (function () {
   try { var c = JSON.parse(localStorage.getItem(TR_KEY) || "{}"); return c && typeof c === "object" ? c : {}; } catch (e) { return {}; }
 })();
-var trWanted = {}, trAsked = {}, trTimer = null, trBusy = false;
+var trWanted = {}, trAsked = {}, trTimer = null, trBusy = false, trWaiters = [];
+
+// Wartet, bis keine Übersetzung mehr unterwegs ist (höchstens maxMs) - die Ansage (greeting.js) soll beim ersten
+// Öffnen schon "Μαθήματα κολύμβησης" sagen und nicht das noch unübersetzte "Schwimmkurs".
+function trIdleNow() { return !trBusy && !trTimer && !Object.keys(trWanted).length; }
+function trIdle(maxMs) {
+  if (trIdleNow()) return Promise.resolve();
+  return new Promise(function (res) {
+    var done = false;
+    function fin() { if (!done) { done = true; res(); } }
+    trWaiters.push(fin);
+    setTimeout(fin, maxMs || 2000);
+  });
+}
+function trWake() {
+  if (!trIdleNow()) return;
+  var w = trWaiters; trWaiters = [];
+  w.forEach(function (f) { f(); });
+}
 
 // Übersetzung aus dem Speicher - oder den Text unverändert zurückgeben und im Hintergrund holen
 function autoTranslate(s) {
@@ -32,7 +50,7 @@ async function trFlush() {
   trTimer = null;
   var lang = LANG, texts = Object.keys(trWanted).filter(function (s) { return trWanted[s] === lang; }).slice(0, TR_BATCH);
   Object.keys(trWanted).forEach(function (s) { if (trWanted[s] !== lang || texts.indexOf(s) > -1) delete trWanted[s]; });
-  if (!texts.length) return;
+  if (!texts.length) return trWake();
   trBusy = true;
   try {
     var r = await sb.functions.invoke("translate", { body: { texts: texts, target: lang } });
@@ -52,6 +70,7 @@ async function trFlush() {
   }
   trBusy = false;
   if (Object.keys(trWanted).length) trTimer = setTimeout(trFlush, 300);
+  else trWake();
 }
 
 function trSave() {

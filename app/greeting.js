@@ -372,8 +372,13 @@
       showVoice();
     });
     paint();
-    if (dueItems().length) cloudFetch(greetingText()); // Server-Stimme vorladen (Deutsch, Englisch)
-    autoSpeak();
+    // Erst sprechen, wenn laufende Übersetzungen (translate.js, DeepL) da sind - höchstens 2 s. Sonst sagt die
+    // Ansage beim ersten Öffnen in einem neuen Browser noch "Schwimmkurs" statt "Μαθήματα κολύμβησης".
+    var ready = typeof trIdle === "function" ? trIdle(2000) : Promise.resolve();
+    ready.then(function () {
+      if (dueItems().length) cloudFetch(greetingText()); // Server-Stimme vorladen
+      autoSpeak();
+    });
   }
 
   // render() baut die Liste jedes Mal neu auf - danach Mikrofon und Lautsprecher wieder einsetzen
