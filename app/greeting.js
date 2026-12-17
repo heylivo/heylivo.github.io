@@ -158,6 +158,14 @@
     return (window.speechSynthesis.getVoices() || []).filter(function (v) { return v.lang.toLowerCase().indexOf(LANG) === 0; });
   }
 
+  // Im Stimmenvergleich (17.12.2026) gewählt, beide Tempo 1,0: Englisch "Google UK English Female" (die App-Texte
+  // sind britisch) und "Google US English" für Geräte auf amerikanischem Englisch (en-US). Gibt es sie nicht
+  // (Edge, Safari), entscheidet die Wertung unten.
+  var PREFER = { en: /^en-us/i.test(String(LOCALE)) ? /^Google US English$/i : /^Google UK English Female$/i };
+  // Tempo je Sprache: Deutsch klang langgezogen (gemessen: Edge 99, Google Deutsch 112 Wörter/Min) -> 1,1;
+  // Englisch 1,0. Sonst neuronale Stimmen 1,0, einfache etwas ruhiger 0,95.
+  var RATE = { de: 1.1, en: 1 };
+
   // Frauenstimme zählt mehr als alles andere (±100); darunter die natürlichste Stimme der Sprache:
   // Neural/Natural (Edge), Premium/Enhanced/Siri (Apple), Google (Chrome), "Compact" (klingt blechern) zählt weniger.
   // Gibt es auf dem Gerät nur eine Männerstimme, spricht Livo trotzdem - lieber als gar nicht.
@@ -167,6 +175,7 @@
       var lang = v.lang.toLowerCase().replace("_", "-");
       var n = v.name.toLowerCase(), score = lang === want ? 10 : 5;
       score += 100 * gender(v.name);
+      if (PREFER[LANG] && PREFER[LANG].test(v.name)) score += 50; // vom Nutzer im Stimmenvergleich gewählt
       if (/neural|natural|online/.test(n)) score += 30;
       if (/premium|enhanced|siri/.test(n)) score += 25;
       if (/google/.test(n)) score += 20;
@@ -213,10 +222,7 @@
     u.lang = LOCALE || LANG;
     var v = pickVoice();
     if (v) u.voice = v;
-    // Neuronale Stimmen (Edge "Natural", Apple "Premium/Enhanced") klingen im normalen Tempo am natürlichsten;
-    // einfache Stimmen etwas ruhiger. Deutsch klingt bei allen Stimmen sonst langgezogen (gemessen: Edge 99,
-    // Google Deutsch 112 Wörter/Min) - mit 1,1 rund 110 bis 140, vom Nutzer im Stimmenvergleich so gewählt.
-    u.rate = LANG === "de" ? 1.1 : v && /natural|neural|online|premium|enhanced/i.test(v.name) ? 1 : 0.95;
+    u.rate = RATE[LANG] || (v && /natural|neural|online|premium|enhanced/i.test(v.name) ? 1 : 0.95); // siehe RATE
     u.onstart = function () { started = true; waiting = false; paint(); };
     u.onend = function () { paint(); };
     u.onerror = function (e) {
