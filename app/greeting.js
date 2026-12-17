@@ -401,6 +401,62 @@
     tr: { today: "Bugün:", tomorrow: "Yarın:", week: "Bu hafta:", late: "Gecikmiş:", nothing: "hiçbir şey yok" }
   };
   function spokenTitleClean(it) { return spokenTitle(it).replace(/\s+[–—-]\s+/g, ", ").replace(/[.:;!?]+$/, ""); }
+
+  // Monate: "Was steht im Januar an?", "… diesen / nächsten Monat". Monatsnamen kennt die Spracheingabe schon
+  // (LEX in voice.js, auch gebeugt: "Ιανουαρίου", "stycznia"). Fragt man im Dezember nach Januar, ist der nächste
+  // gemeint; eine Jahreszahl ("Januar 2028") gilt vor. on = Datum in der Antwort ("am 12. Januar").
+  var MONTH = {
+    de: { now: /(diese[nmrs]?|dieser) monat/, next: /nachste[nmrs]? monat/, on: "am {d}" },
+    en: { now: /this month/, next: /next month/, on: "on {d}" },
+    el: { now: /(αυτο|αυτον) (το |τον )?μηνα/, next: /επομενο μηνα|αλλο μηνα/, on: "στις {d}" },
+    es: { now: /este mes/, next: /proximo mes|mes que viene/, on: "el {d}" },
+    fr: { now: /ce mois/, next: /mois prochain/, on: "le {d}" },
+    it: { now: /questo mese/, next: /prossimo mese|mese prossimo/, on: "il {d}" },
+    nl: { now: /deze maand/, next: /volgende maand/, on: "op {d}" },
+    pl: { now: /(tym|ten) miesiac/, next: /(przyszlym|nastepnym|przyszly|nastepny) miesiac/, on: "{d}" },
+    pt: { now: /este mes/, next: /proximo mes/, on: "a {d}" },
+    tr: { now: /bu ay/, next: /(gelecek|onumuzdeki) ay/, on: "{d}" }
+  };
+  var EL_MONTHS = ["Ιανουάριος", "Φεβρουάριος", "Μάρτιος", "Απρίλιος", "Μάιος", "Ιούνιος", "Ιούλιος", "Αύγουστος", "Σεπτέμβριος", "Οκτώβριος", "Νοέμβριος", "Δεκέμβριος"];
+  function askedMonth(text, s) {
+    var M = MONTH[LANG] || MONTH.en, now = new Date(), cur = now.getMonth() + 1, curY = now.getFullYear(), m = 0;
+    if (M.next.test(s)) return cur === 12 ? { y: curY + 1, m: 1 } : { y: curY, m: cur + 1 };
+    if (M.now.test(s)) return { y: curY, m: cur };
+    if (typeof LEX !== "undefined" && LEX[LANG]) {
+      var L = LEX[LANG], low = typeof lowerOf === "function" ? lowerOf(String(text), L) : String(text).toLowerCase();
+      var words = low.split(/[^\p{L}\d]+/u), keys = Object.keys(L.months);
+      for (var i = 0; i < words.length && !m; i++) {
+        if (L.months[words[i]]) m = L.months[words[i]];
+        // Türkisch hängt die Endung an: "şubatta", "ocakta" (= im Februar / Januar)
+        else if (LANG === "tr") keys.forEach(function (k) { if (!m && k.length >= 4 && words[i].indexOf(k) === 0) m = L.months[k]; });
+      }
+    }
+    if (!m) return null;
+    var y = /(^|\s)(20\d\d)(\s|$)/.exec(s);
+    return { y: y ? +y[2] : m < cur ? curY + 1 : curY, m: m };
+  }
+  function monthAnswer(ym) {
+    var S = say(), R = RANGE[LANG] || RANGE.en, M = MONTH[LANG] || MONTH.en, loc = LOCALE || LANG;
+    var from = new Date(ym.y, ym.m - 1, 1), to = new Date(ym.y, ym.m, 0), t0 = today();
+    if (from < t0) from = t0; // laufender Monat: ab heute
+    // alle Termine im Monat, mit Wiederholungen und Zeiträumen (occurrences aus "Jahr im Blick", app.js);
+    // jede Frist einmal, am ersten Termin im Monat
+    var map = typeof occurrences === "function" ? occurrences(from, to) : {}, seen = {}, list = [];
+    Object.keys(map).sort().forEach(function (iso) {
+      map[iso].forEach(function (it) { if (!seen[it.id]) { seen[it.id] = 1; list.push({ it: it, iso: iso }); } });
+    });
+    // Griechisch liefert der Browser den Monat oft im Genitiv ("Ιανουαρίου") - als Überschrift gehört der Nominativ
+    var head = LANG === "el" ? EL_MONTHS[ym.m - 1] : new Intl.DateTimeFormat(loc, { month: "long" }).format(new Date(ym.y, ym.m - 1, 15));
+    head = head.charAt(0).toUpperCase() + head.slice(1) + (ym.y !== new Date().getFullYear() ? " " + ym.y : "") + (LANG === "fr" ? " :" : ":");
+    if (!list.length) return head + " " + R.nothing + ". " + t("today.good");
+    var fmt = new Intl.DateTimeFormat(loc, { day: "numeric", month: "long" });
+    var parts = list.slice(0, MAX).map(function (x) {
+      return spokenTitleClean(x.it) + " " + fill(M.on, { d: fmt.format(fromISO(x.iso)) }) + (x.it.time ? " " + atText(x.it.time) : "");
+    });
+    if (list.length > MAX) parts.push(fill(S.more, { n: list.length - MAX }));
+    var body = listText(parts);
+    return head + " " + body + (/[.!?]$/.test(body) ? "" : ".");
+  }
   function answerText(range) {
     var S = say(), R = RANGE[LANG] || RANGE.en;
     var toSunday = (7 - new Date().getDay()) % 7;
@@ -433,7 +489,8 @@
     if (!(hasQ || A.strong.test(s) || (A.weak.test(s) && !dated))) return null;
     var range = A.late.test(s) ? "late" : A.today.test(s) ? "today" : A.tomorrow.test(s) ? "tomorrow"
       : A.week.test(s) && !A.next.test(s) ? "week" : "";
-    var answer = answerText(range);
+    var ym = range ? null : askedMonth(text, s);
+    var answer = ym ? monthAnswer(ym) : answerText(range);
     speak(null, answer);
     return answer;
   };
