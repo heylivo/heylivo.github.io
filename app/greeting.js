@@ -482,8 +482,8 @@
   var EL_MONTHS = ["Ιανουάριος", "Φεβρουάριος", "Μάρτιος", "Απρίλιος", "Μάιος", "Ιούνιος", "Ιούλιος", "Αύγουστος", "Σεπτέμβριος", "Οκτώβριος", "Νοέμβριος", "Δεκέμβριος"];
   function askedMonth(text, s) {
     var M = MONTH[LANG] || MONTH.en, now = new Date(), cur = now.getMonth() + 1, curY = now.getFullYear(), m = 0;
-    if (M.next.test(s)) return cur === 12 ? { y: curY + 1, m: 1 } : { y: curY, m: cur + 1 };
-    if (M.now.test(s)) return { y: curY, m: cur };
+    if (M.next.test(s)) return cur === 12 ? { y: curY + 1, m: 1, rel: 1 } : { y: curY, m: cur + 1, rel: 1 };
+    if (M.now.test(s)) return { y: curY, m: cur, rel: 1 };
     if (typeof LEX !== "undefined" && LEX[LANG]) {
       var L = LEX[LANG], low = typeof lowerOf === "function" ? lowerOf(String(text), L) : String(text).toLowerCase();
       var words = low.split(/[^\p{L}\d]+/u), keys = Object.keys(L.months);
@@ -497,27 +497,171 @@
     var y = /(^|\s)(20\d\d)(\s|$)/.exec(s);
     return { y: y ? +y[2] : m < cur ? curY + 1 : curY, m: m };
   }
-  function monthAnswer(ym) {
-    var S = say(), R = RANGE[LANG] || RANGE.en, M = MONTH[LANG] || MONTH.en, loc = LOCALE || LANG;
-    var from = new Date(ym.y, ym.m - 1, 1), to = new Date(ym.y, ym.m, 0), t0 = today();
-    if (from < t0) from = t0; // laufender Monat: ab heute
-    // alle Termine im Monat, mit Wiederholungen und Zeiträumen (occurrences aus "Jahr im Blick", app.js);
-    // jede Frist einmal, am ersten Termin im Monat
+  // ---------- Zeiträume: Tage, Wochen, Monate, Jahreszeiten, Jahre, "wie viele", "nächste Frist" ----------
+  // QX = Muster (auf dem vereinfachten Text s: klein, ohne Akzente). LBL = Überschriften der Antworten.
+  var QX = {
+    de: { count: /wie ?viele/, next1: /nachste[nrs]? (frist|termin)|als nachste[s]?/, weekend: /wochenende/,
+          weekAfter: /ubernachste[nrs]? woche/, nextWeek: /(nachste|kommende)[nrs]? woche/, nextDays: /nachsten (\S+) tage/,
+          until: /bis (zum )?ende/, rest: /(dieses|diesem) jahr/, nextYear: /(nachste|kommende)[nrs]? jahr/,
+          seasons: [/fruhling|fruhjahr/, /sommer/, /herbst/, /winter/] },
+    en: { count: /how many/, next1: /next (deadline|appointment|thing)|what'?s next|coming next/, weekend: /weekend/,
+          weekAfter: /week after next/, nextWeek: /next week/, nextDays: /next (\S+) days/,
+          until: /(until|till|by) (the )?end/, rest: /this year/, nextYear: /next year/,
+          seasons: [/spring/, /summer/, /autumn|(^|\s)fall(\s|$)/, /winter/] },
+    el: { count: /ποσες|ποσα/, next1: /επομενη προθεσμια|επομενο ραντεβου|τι ακολουθει/, weekend: /σαββατοκυριακο/,
+          weekAfter: /μεθεπομενη εβδομαδα/, nextWeek: /επομενη εβδομαδα|αλλη εβδομαδα/, nextDays: /επομενες (\S+) (μερες|ημερες)/,
+          until: /(μεχρι|εως) (το )?τελος/, rest: /φετος|αυτη τη χρονια|αυτο το ετος/, nextYear: /του χρονου|επομενο ετος|επομενη χρονια/,
+          seasons: [/ανοιξη/, /καλοκαιρι/, /φθινοπωρο/, /χειμωνα/] },
+    es: { count: /cuant[oa]s/, next1: /proximo (plazo|vencimiento)|proxima cita|lo proximo/, weekend: /fin de semana/,
+          weekAfter: /semana despues de la proxima/, nextWeek: /proxima semana|semana que viene/, nextDays: /proximos (\S+) dias/,
+          until: /hasta (el )?(final|finales|fin)/, rest: /este ano/, nextYear: /proximo ano|ano que viene/,
+          seasons: [/primavera/, /verano/, /otono/, /invierno/] },
+    fr: { count: /combien/, next1: /prochaine echeance|prochain rendez-vous/, weekend: /week-end|weekend/,
+          weekAfter: /semaine d.apres la prochaine/, nextWeek: /semaine prochaine/, nextDays: /(\S+) prochains jours/,
+          until: /jusqu.(a )?(la )?fin/, rest: /cette annee/, nextYear: /annee prochaine/,
+          seasons: [/printemps/, /(^|\s)ete(\s|$)/, /automne/, /hiver/] },
+    it: { count: /quant[ie]/, next1: /prossima scadenza|prossimo appuntamento/, weekend: /fine settimana|weekend/,
+          weekAfter: /settimana dopo la prossima/, nextWeek: /prossima settimana|settimana prossima/, nextDays: /prossimi (\S+) giorni/,
+          until: /fino (a|alla) fine/, rest: /quest.anno/, nextYear: /prossimo anno|anno prossimo/,
+          seasons: [/primavera/, /estate/, /autunno/, /inverno/] },
+    nl: { count: /hoeveel/, next1: /volgende (deadline|afspraak)/, weekend: /weekend/,
+          weekAfter: /week na volgende week/, nextWeek: /volgende week/, nextDays: /(komende|volgende) (\S+) dagen/,
+          until: /tot (het )?eind/, rest: /dit jaar/, nextYear: /volgend jaar/,
+          seasons: [/lente|voorjaar/, /zomer/, /herfst|najaar/, /winter/] },
+    pl: { count: /(^|\s)ile(\s|$)/, next1: /(nastepny|najblizszy) termin/, weekend: /weekend/,
+          weekAfter: /tydzien po nastepnym/, nextWeek: /(przysz[lł]\S*|nastepn\S*) (tydzien|tygodni\S*)/, nextDays: /(najblizsze|nastepne) (\S+) dni/,
+          until: /do konca/, rest: /w tym roku/, nextYear: /przysz[lł]\S* (roku|rok)/,
+          seasons: [/wiosn/, /(^|\s)(lato|latem|lecie)(\s|$)/, /jesien/, /(^|\s)zim\S*/] },
+    pt: { count: /quant[oa]s/, next1: /proximo (prazo|compromisso)|proxima consulta/, weekend: /fim de semana/,
+          weekAfter: /semana a seguir a proxima|semana depois da proxima/, nextWeek: /proxima semana|semana que vem/, nextDays: /proximos (\S+) dias/,
+          until: /ate (ao |o )?(fim|final)/, rest: /este ano/, nextYear: /proximo ano|ano que vem/,
+          seasons: [/primavera/, /verao/, /outono/, /inverno/] },
+    tr: { count: /(^|\s)kac(\s|$)/, next1: /s[iı]radaki|bir sonraki/, weekend: /hafta sonu/,
+          weekAfter: /sonraki haftadan sonra/, nextWeek: /gelecek hafta|haftaya|onumuzdeki hafta/, nextDays: /onumuzdeki (\S+) gun/,
+          until: /sonuna kadar/, rest: /bu y[iı]l/, nextYear: /gelecek y[iı]l|seneye|onumuzdeki y[iı]l/,
+          seasons: [/ilkbahar|(^|\s)bahar/, /(^|\s)yaz(in|da)?(\s|$)/, /sonbahar/, /(^|\s)k[iı]s(in|ta)?(\s|$)/] }
+  };
+  var LBL = {
+    de: { dayAfter: "Übermorgen", nextDays: "Die nächsten {n} Tage", nextWeek: "Nächste Woche", weekAfter: "Übernächste Woche", inWeeks: "In {n} Wochen",
+          weekend: "Wochenende", until: "Bis Ende {m}", rest: "Rest von {y}", seasons: ["Frühling", "Sommer", "Herbst", "Winter"], next7: "Die nächsten 7 Tage",
+          next: "Deine nächste Frist:", one: "1 Frist", many: "{n} Fristen", none: "keine Frist", nothing: "nichts eingetragen", noneLate: "Nichts überfällig." },
+    en: { dayAfter: "The day after tomorrow", nextDays: "The next {n} days", nextWeek: "Next week", weekAfter: "The week after next", inWeeks: "In {n} weeks",
+          weekend: "Weekend", until: "Until the end of {m}", rest: "Rest of {y}", seasons: ["Spring", "Summer", "Autumn", "Winter"], next7: "The next 7 days",
+          next: "Your next deadline:", one: "1 deadline", many: "{n} deadlines", none: "no deadlines", nothing: "nothing scheduled", noneLate: "Nothing overdue." },
+    el: { dayAfter: "Μεθαύριο", nextDays: "Τις επόμενες {n} μέρες", nextWeek: "Την επόμενη εβδομάδα", weekAfter: "Τη μεθεπόμενη εβδομάδα", inWeeks: "Σε {n} εβδομάδες",
+          weekend: "Σαββατοκύριακο", until: "Μέχρι τέλος {m}", rest: "Υπόλοιπο του {y}", seasons: ["Άνοιξη", "Καλοκαίρι", "Φθινόπωρο", "Χειμώνας"], next7: "Τις επόμενες 7 μέρες",
+          next: "Η επόμενη προθεσμία σου:", one: "1 προθεσμία", many: "{n} προθεσμίες", none: "καμία προθεσμία", nothing: "τίποτα προγραμματισμένο", noneLate: "Τίποτα εκπρόθεσμο." },
+    es: { dayAfter: "Pasado mañana", nextDays: "Los próximos {n} días", nextWeek: "La próxima semana", weekAfter: "La semana siguiente a la próxima", inWeeks: "En {n} semanas",
+          weekend: "Fin de semana", until: "Hasta finales de {m}", rest: "Resto de {y}", seasons: ["Primavera", "Verano", "Otoño", "Invierno"], next7: "Los próximos 7 días",
+          next: "Tu próximo plazo:", one: "1 plazo", many: "{n} plazos", none: "ningún plazo", nothing: "nada previsto", noneLate: "Nada vencido." },
+    fr: { dayAfter: "Après-demain", nextDays: "Les {n} prochains jours", nextWeek: "La semaine prochaine", weekAfter: "La semaine d'après", inWeeks: "Dans {n} semaines",
+          weekend: "Week-end", until: "Jusqu'à fin {m}", rest: "Reste de {y}", seasons: ["Printemps", "Été", "Automne", "Hiver"], next7: "Les 7 prochains jours",
+          next: "Votre prochaine échéance :", one: "1 échéance", many: "{n} échéances", none: "aucune échéance", nothing: "rien de prévu", noneLate: "Rien en retard." },
+    it: { dayAfter: "Dopodomani", nextDays: "I prossimi {n} giorni", nextWeek: "La prossima settimana", weekAfter: "La settimana dopo la prossima", inWeeks: "Tra {n} settimane",
+          weekend: "Fine settimana", until: "Fino a fine {m}", rest: "Resto del {y}", seasons: ["Primavera", "Estate", "Autunno", "Inverno"], next7: "I prossimi 7 giorni",
+          next: "La tua prossima scadenza:", one: "1 scadenza", many: "{n} scadenze", none: "nessuna scadenza", nothing: "niente in programma", noneLate: "Niente di scaduto." },
+    nl: { dayAfter: "Overmorgen", nextDays: "De komende {n} dagen", nextWeek: "Volgende week", weekAfter: "De week na volgende week", inWeeks: "Over {n} weken",
+          weekend: "Weekend", until: "Tot eind {m}", rest: "Rest van {y}", seasons: ["Lente", "Zomer", "Herfst", "Winter"], next7: "De komende 7 dagen",
+          next: "Je volgende deadline:", one: "1 deadline", many: "{n} deadlines", none: "geen deadlines", nothing: "niets gepland", noneLate: "Niets te laat." },
+    pl: { dayAfter: "Pojutrze", nextDays: "Najbliższe {n} dni", nextWeek: "W przyszłym tygodniu", weekAfter: "Tydzień po następnym", inWeeks: "Za {n} tygodnie",
+          weekend: "Weekend", until: "Do końca {m}", rest: "Reszta roku {y}", seasons: ["Wiosna", "Lato", "Jesień", "Zima"], next7: "Najbliższe 7 dni",
+          next: "Twój następny termin:", one: "1 termin", few: "{n} terminy", many: "{n} terminów", none: "brak terminów", nothing: "nic zaplanowanego", noneLate: "Nic po terminie." },
+    pt: { dayAfter: "Depois de amanhã", nextDays: "Os próximos {n} dias", nextWeek: "A próxima semana", weekAfter: "A semana a seguir à próxima", inWeeks: "Daqui a {n} semanas",
+          weekend: "Fim de semana", until: "Até ao fim de {m}", rest: "Resto de {y}", seasons: ["Primavera", "Verão", "Outono", "Inverno"], next7: "Os próximos 7 dias",
+          next: "O seu próximo prazo:", one: "1 prazo", many: "{n} prazos", none: "nenhum prazo", nothing: "nada agendado", noneLate: "Nada em atraso." },
+    tr: { dayAfter: "Öbür gün", nextDays: "Önümüzdeki {n} gün", nextWeek: "Gelecek hafta", weekAfter: "Gelecek haftadan sonraki hafta", inWeeks: "{n} hafta sonra",
+          weekend: "Hafta sonu", until: "{m} sonuna kadar", rest: "{y} yılının geri kalanı", seasons: ["İlkbahar", "Yaz", "Sonbahar", "Kış"], next7: "Önümüzdeki 7 gün",
+          next: "Sıradaki tarihin:", one: "1 tarih", many: "{n} tarih", none: "hiç tarih yok", nothing: "planlanmış bir şey yok", noneLate: "Gecikmiş bir şey yok." }
+  };
+  function lbl() { return LBL[LANG] || LBL.en; }
+  function colon() { return LANG === "fr" ? " :" : ":"; }
+  function cap(x) { return x.charAt(0).toUpperCase() + x.slice(1); }
+  function nowYear() { return new Date().getFullYear(); }
+  // "20. Dezember" (mit Jahr, wenn nicht dieses Jahr - außer noYear: das Jahr steht schon in der Überschrift)
+  function dayText(d, weekday, noYear) {
+    var o = { day: "numeric", month: "long" };
+    if (weekday) o.weekday = "long";
+    if (!noYear && d.getFullYear() !== nowYear()) o.year = "numeric";
+    return new Intl.DateTimeFormat(LOCALE || LANG, o).format(d);
+  }
+  // "21.–27. Dezember" - Zeitspanne in der Schreibweise der Sprache; Jahr nur, wenn sie über den Jahreswechsel geht
+  function spanText(a, b) {
+    var o = { day: "numeric", month: "long" };
+    if (a.getFullYear() !== b.getFullYear()) o.year = "numeric";
+    var f = new Intl.DateTimeFormat(LOCALE || LANG, o);
+    try { return f.formatRange(a, b); } catch (e) { return f.format(a) + " – " + f.format(b); }
+  }
+  // Monatsname: Überschrift im Nominativ, "bis Ende …" im Genitiv (Griechisch, Polnisch: aus "31 stycznia")
+  function monthName(y, m, genitive) {
+    if (LANG === "el" && !genitive) return EL_MONTHS[m - 1];
+    if (genitive && (LANG === "el" || LANG === "pl")) return new Intl.DateTimeFormat(LOCALE || LANG, { day: "numeric", month: "long" }).format(new Date(y, m, 0)).replace(/^\d+\.?\s*/, "");
+    return new Intl.DateTimeFormat(LOCALE || LANG, { month: "long" }).format(new Date(y, m - 1, 15));
+  }
+  function countText(n) {
+    var X = lbl();
+    if (!n) return X.none;
+    if (n === 1) return X.one;
+    if (X.few && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) return fill(X.few, { n: n });
+    return fill(X.many, { n: n });
+  }
+  // Alle Termine von from bis to - mit Wiederholungen und Zeiträumen (occurrences aus "Jahr im Blick", app.js);
+  // jede Frist einmal, am ersten Termin im Zeitraum
+  function listFor(from, to) {
     var map = typeof occurrences === "function" ? occurrences(from, to) : {}, seen = {}, list = [];
     Object.keys(map).sort().forEach(function (iso) {
       map[iso].forEach(function (it) { if (!seen[it.id]) { seen[it.id] = 1; list.push({ it: it, iso: iso }); } });
     });
-    // Griechisch liefert der Browser den Monat oft im Genitiv ("Ιανουαρίου") - als Überschrift gehört der Nominativ
-    var head = LANG === "el" ? EL_MONTHS[ym.m - 1] : new Intl.DateTimeFormat(loc, { month: "long" }).format(new Date(ym.y, ym.m - 1, 15));
-    head = head.charAt(0).toUpperCase() + head.slice(1) + (ym.y !== new Date().getFullYear() ? " " + ym.y : "") + (LANG === "fr" ? " :" : ":");
-    if (!list.length) return head + " " + R.nothing + ". " + t("today.good");
-    var fmt = new Intl.DateTimeFormat(loc, { day: "numeric", month: "long" });
+    return list;
+  }
+  // Antwort für einen Zeitraum: "Nächste Woche, 21.–27. Dezember: Zahnarzt am 22. Dezember um 10 Uhr."
+  // single = ein einzelner Tag (dann ohne Datum je Frist), count = nur die Zahl ("Januar 2027: 2 Fristen.")
+  function rangeReply(head, from, to, single, count) {
+    var list = listFor(from, to), X = lbl(), S = say(), M = MONTH[LANG] || MONTH.en;
+    var oneYear = from.getFullYear() === to.getFullYear() && to.getFullYear() !== nowYear(); // Jahr steht in der Überschrift
+    if (count) return head + colon() + " " + countText(list.length) + ".";
+    if (!list.length) return head + colon() + " " + X.nothing + ".";
     var parts = list.slice(0, MAX).map(function (x) {
-      return spokenTitleClean(x.it) + " " + fill(M.on, { d: fmt.format(fromISO(x.iso)) }) + (x.it.time ? " " + atText(x.it.time) : "");
+      var it = x.it, title = spokenTitleClean(it), first = x.iso === it.due, at = it.time && first ? " " + atText(it.time) : "";
+      if (single) return title + (it.end && !first ? " " + S.running : at);
+      return title + " " + fill(M.on, { d: dayText(fromISO(x.iso), false, oneYear) }) + at;
     });
     if (list.length > MAX) parts.push(fill(S.more, { n: list.length - MAX }));
     var body = listText(parts);
-    return head + " " + body + (/[.!?]$/.test(body) ? "" : ".");
+    return head + colon() + " " + body + (/[.!?]$/.test(body) ? "" : ".");
+  }
+  function monthAnswer(ym, count) {
+    var from = new Date(ym.y, ym.m - 1, 1), to = new Date(ym.y, ym.m, 0), t0 = today();
+    if (from < t0) from = t0; // laufender Monat: ab heute
+    return rangeReply(cap(monthName(ym.y, ym.m)) + (ym.y !== nowYear() ? " " + ym.y : ""), from, to, false, count);
+  }
+  function monday(d) { return addDays(d, -((d.getDay() + 6) % 7)); }
+  // Die nächste Frist (nicht überfällig)
+  function nextOneText() {
+    var it = sortedItems().filter(function (x) { return status(x).days >= 0; })[0], X = lbl(), M = MONTH[LANG] || MONTH.en;
+    if (!it) return t("today.good") + " " + t("today.goodText");
+    var s2 = status(it), d = fromISO(it.due);
+    var rel = s2.days <= 60 ? ", " + whenSpoken(it) : "";
+    return X.next + " " + spokenTitleClean(it) + " " + fill(M.on, { d: dayText(d) }) + (it.time ? " " + atText(it.time) : "") + rel + ".";
+  }
+  // "in 3 Tagen / Wochen / Monaten / Jahren" - wie die Spracheingabe es liest (LEX in voice.js)
+  function inAmount(text) {
+    if (typeof LEX === "undefined" || !LEX[LANG] || typeof prepare !== "function") return null;
+    var L = LEX[LANG], counts = L.counts || L.nums, U = L.units;
+    var low = " " + lowerOf(prepare(String(text), L), L) + " ";
+    var NUM = "(\\d{1,3}|" + altKeys(counts) + ")", UNIT = "(" + alt([].concat(U.day, U.week, U.month, U.year)) + ")";
+    var re = L.inAfter ? " " + NUM + " " + UNIT + (L.suffix || "") + " (?:" + L.inAfter + ")(?= )"
+      : " " + L.inWord + " " + (L.inNoNum ? "(?:" + NUM + " )?" : NUM + " ") + UNIT + "(?= )";
+    var m = low.match(new RegExp(re));
+    if (!m) return null;
+    var n = m[1] == null ? 1 : /\d/.test(m[1]) ? +m[1] : counts[m[1]];
+    var u = U.day.indexOf(m[2]) >= 0 ? "d" : U.week.indexOf(m[2]) >= 0 ? "w" : U.month.indexOf(m[2]) >= 0 ? "m" : "y";
+    return n >= 1 ? { n: n, u: u } : null;
+  }
+  // Zahl in "die nächsten 14 Tage" (Ziffern oder Zahlwort der Sprache)
+  function numberOf(word) {
+    if (/^\d+$/.test(word)) return +word;
+    var L = typeof LEX !== "undefined" && LEX[LANG], c = L && (L.counts || L.nums);
+    return c && c[typeof lowerOf === "function" ? lowerOf(word, L) : word] || 0;
   }
   function answerText(range) {
     var S = say(), R = RANGE[LANG] || RANGE.en;
@@ -548,15 +692,108 @@
     var hasQ = /[?¿]/.test(text) || (LANG === "el" && /;\s*$/.test(text)); // griechisches Fragezeichen ist ";"
     var dated = false;
     try { dated = typeof draftFrom === "function" && !!(draftFrom(text) || {}).due; } catch (e) {}
-    if (!(hasQ || A.strong.test(s) || (A.weak.test(s) && !dated))) return null;
-    var range = A.late.test(s) ? "late" : A.today.test(s) ? "today" : A.tomorrow.test(s) ? "tomorrow"
-      : A.week.test(s) && !A.next.test(s) ? "week" : "";
-    var ym = range ? null : askedMonth(text, s);
-    var W = WHEN[LANG] || WHEN.en;
-    var answer = (!range && !ym && W.q.test(s) && whenAnswer(s)) || (ym ? monthAnswer(ym) : answerText(range));
+    var Q = QX[LANG] || QX.en;
+    if (!(hasQ || A.strong.test(s) || Q.count.test(s) || Q.next1.test(s) || (A.weak.test(s) && !dated))) return null;
+    var answer = resolve(text, s, A, Q);
     speak(null, answer);
     return answer;
   };
+
+  // Welche Frage, welcher Zeitraum? Reihenfolge zählt: Besonderes vor Allgemeinem
+  // ("übernächste Woche" vor "nächste Woche", "am 17. Januar" ist ein Tag, "im Januar" ein Monat).
+  function resolve(text, s, A, Q) {
+    var X = lbl(), R = RANGE[LANG] || RANGE.en, t0 = today(), y0 = t0.getFullYear(), count = Q.count.test(s), m;
+    if (Q.next1.test(s) && !count) return nextOneText();
+    if (A.late.test(s)) {
+      var late = sortedItems().filter(function (it) { var st = status(it); return st.days < 0 && !st.running; });
+      if (count) return R.late + " " + countText(late.length) + ".";
+      return late.length ? answerText("late") : X.noneLate;
+    }
+    if (Q.weekend.test(s)) {
+      var sat = addDays(monday(t0), 5), from = sat < t0 ? t0 : sat;
+      return rangeReply(X.weekend + ", " + spanText(from, addDays(sat, 1)), from, addDays(sat, 1), false, count);
+    }
+    if (Q.weekAfter.test(s)) {
+      var w2 = addDays(monday(t0), 14);
+      return rangeReply(X.weekAfter + ", " + spanText(w2, addDays(w2, 6)), w2, addDays(w2, 6), false, count);
+    }
+    if (Q.nextWeek.test(s)) {
+      var w1 = addDays(monday(t0), 7);
+      return rangeReply(X.nextWeek + ", " + spanText(w1, addDays(w1, 6)), w1, addDays(w1, 6), false, count);
+    }
+    if ((m = Q.nextDays.exec(s))) {
+      var nd = numberOf(m[m.length - 1]) || numberOf(m[1]);
+      if (nd >= 1 && nd <= 366) return rangeReply(fill(X.nextDays, { n: nd }), t0, addDays(t0, nd), false, count);
+    }
+    var inA = inAmount(text);
+    if (inA) {
+      if (inA.u === "d") return dayReply(addDays(t0, inA.n), count);
+      if (inA.u === "w") {
+        var wk = monday(addDays(t0, 7 * inA.n));
+        return rangeReply(fill(X.inWeeks, { n: inA.n }) + ", " + spanText(wk, addDays(wk, 6)), wk, addDays(wk, 6), false, count);
+      }
+      if (inA.u === "m") { var dm = addMonths(t0, inA.n); return monthAnswer({ y: dm.getFullYear(), m: dm.getMonth() + 1 }, count); }
+      var yy = y0 + inA.n;
+      return rangeReply(String(yy), new Date(yy, 0, 1), new Date(yy, 11, 31), false, count);
+    }
+    var ym = askedMonth(text, s);
+    if (Q.until.test(s) && ym) {
+      return rangeReply(fill(X.until, { m: monthName(ym.y, ym.m, true) + (ym.y !== y0 ? " " + ym.y : "") }), t0, new Date(ym.y, ym.m, 0), false, count);
+    }
+    for (var si = 0; si < 4; si++) if (Q.seasons[si].test(s)) return seasonReply(si, count);
+    if (Q.rest.test(s)) return rangeReply(fill(X.rest, { y: y0 }), t0, new Date(y0, 11, 31), false, count);
+    if (Q.nextYear.test(s)) return rangeReply(String(y0 + 1), new Date(y0 + 1, 0, 1), new Date(y0 + 1, 11, 31), false, count);
+    // Monat - außer es ist ein bestimmter Tag in diesem Monat ("am 17. Januar")
+    var ex = null;
+    try { ex = typeof extract === "function" ? extract(String(text)) : null; } catch (e) {}
+    var exDate = ex && ex.date && isFinite(ex.date) ? ex.date : null;
+    // "am 17. Januar" ohne Jahr, schon vorbei: der nächste 17. Januar (wie beim Anlegen einer Frist)
+    if (exDate && ex.noYear && exDate < t0) { exDate = new Date(exDate); exDate.setFullYear(exDate.getFullYear() + 1); }
+    if (ym) {
+      var lastDay = new Date(ym.y, ym.m, 0).getDate();
+      var aDay = /(^|\s)\d{1,2}(\s|$)/.test(s) || (exDate && exDate.getMonth() + 1 === ym.m && exDate.getDate() !== lastDay);
+      if (ym.rel || !aDay) return monthAnswer(ym, count);
+      if (exDate) return dayReply(exDate, count);
+    }
+    if (A.week.test(s) && !A.next.test(s)) {
+      var sun = addDays(monday(t0), 6);
+      return rangeReply(R.week.replace(/\s*:$/, ""), t0, sun, false, count);
+    }
+    // "Wann ist …?" - nach einer bestimmten Frist
+    var W = WHEN[LANG] || WHEN.en, wa = W.q.test(s) && whenAnswer(s);
+    if (wa && !(wa === W.none && exDate)) return wa; // "Wann ist morgen was?" -> den Tag beantworten
+    // ein Tag: heute, morgen, übermorgen, am Sonntag, am 17. Januar (wie die Spracheingabe Daten liest)
+    if (exDate) return dayReply(exDate, count);
+    if (A.today.test(s)) return dayReply(t0, count);
+    if (A.tomorrow.test(s)) return dayReply(addDays(t0, 1), count);
+    if (count) return rangeReply(X.next7, t0, addDays(t0, 7), false, true);
+    return answerText("");
+  }
+  // Ein einzelner Tag: "Heute: …", "Morgen, 18. Dezember: …", "Übermorgen, 19. Dezember: …", "Sonntag, 20. Dezember: …"
+  function dayReply(d, count) {
+    var t0 = today(), diff = Math.round((d - t0) / 86400000), R = RANGE[LANG] || RANGE.en, X = lbl();
+    var plainR = function (k) { return R[k].replace(/\s*:$/, ""); };
+    var head = diff === 0 ? plainR("today") : diff === 1 ? plainR("tomorrow") + ", " + dayText(d)
+      : diff === 2 ? X.dayAfter + ", " + dayText(d) : cap(dayText(d, true));
+    return rangeReply(head, d, d, true, count);
+  }
+  // Jahreszeit: Frühling März–Mai, Sommer Juni–August, Herbst September–November, Winter Dezember–Februar;
+  // die laufende ab heute, sonst die nächste
+  function seasonReply(si, count) {
+    var t0 = today(), y = t0.getFullYear(), mo = t0.getMonth() + 1, X = lbl();
+    var startM = [3, 6, 9, 12][si], from, to;
+    if (si === 3) {
+      if (mo === 12) { from = t0; to = new Date(y + 1, 2, 0); }
+      else if (mo <= 2) { from = t0; to = new Date(y, 2, 0); }
+      else { from = new Date(y, 11, 1); to = new Date(y + 1, 2, 0); }
+    } else {
+      var sy = mo > startM + 2 ? y + 1 : y;
+      from = new Date(sy, startM - 1, 1); to = new Date(sy, startM + 2, 0);
+      if (from < t0) from = t0;
+    }
+    var label = X.seasons[si] + " " + (si === 3 && to.getFullYear() !== from.getFullYear() ? from.getFullYear() + "/" + String(to.getFullYear()).slice(2) : to.getFullYear());
+    return rangeReply(label + ", " + spanText(from, to), from, to, false, count);
+  }
 
   function autoSpeak() {
     if (tried || !canSpeak || !dueItems().length) return; // ohne anstehende Fristen bleibt Livo still
