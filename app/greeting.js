@@ -1,10 +1,11 @@
 // heylivo: "Livo begrüßt dich" - beim Öffnen spricht Livo automatisch, was ansteht
-// (überfällig + die nächsten 7 Tage). Statt Text zeigt die App oben rechts im Kasten "Deine Fristen auf einen Blick" nur Mikrofon und Lautsprecher:
-// Lautsprecher = Ansage noch einmal hören, Mikrofon = "Hey Livo" (neue Frist sagen).
-// Sprachausgabe des Browsers: kostenlos, nichts verlässt das Gerät, keine KI-API nötig.
-// Browser (Chrome, Safari) erlauben Sprache oft erst nach einem Tipp. Dann wartet Livo auf den ersten Tipp
+// (überfällig + die nächsten 7 Tage). Oben rechts im Kasten "Deine Fristen auf einen Blick" steht nur der
+// Lautsprecher (blau-violett wie "Jahr im Blick"): Tippen = Ansage hören, während Livo spricht = anhalten
+// (dann zeigt er ein Stopp-Zeichen). Das Mikrofon für "Hey Livo" ist oben in der Hey-Livo-Leiste.
+// Stimme: Seraphina über Azure (Server-Stimme unten), sonst die Sprachausgabe des Browsers.
+// Browser (Chrome, Safari) erlauben Ton oft erst nach einem Tipp. Dann wartet Livo auf den ersten Tipp
 // in der App und spricht dann; der Lautsprecher pulsiert, solange die Ansage noch aussteht.
-// Nutzt vorhandene Funktionen aus app.js/i18n.js: items, sortedItems, status, t, esc, canEdit, showVoice, showPlus, LANG, LOCALE.
+// Nutzt vorhandene Funktionen aus app.js/i18n.js: items, sortedItems, status, t, esc, canEdit, showVoice, LANG, LOCALE.
 // Muss in index.html NACH app.js geladen werden.
 
 (function () {
@@ -266,7 +267,9 @@
     if (p && p.catch) p.catch(function (err) {
       if (done) return;
       end();
-      if (err && err.name === "NotAllowedError") { if (onBlocked) onBlocked(); } // erst nach einem Tipp
+      // erst nach einem Tipp. Auch wenn schon getippt wurde: Safari erlaubt Ton nur direkt im Tipp - war die Ansage
+      // da noch nicht fertig geladen, spielt sie beim nächsten Tipp (dann ist sie da).
+      if (err && err.name === "NotAllowedError") (onBlocked || waitForTap)();
       else speakBrowser(onBlocked);
     });
     paint();
@@ -346,30 +349,24 @@
     speak(waitForTap);
   }
 
-  var SVG_MIC = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
-  var SVG_SPK = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var SVG_SPK = '<svg class="ico-spk" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var SVG_STOP = '<svg class="ico-stop" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor"/></svg>';
 
-  // Mikrofon + Lautsprecher oben rechts im Kasten "Deine Fristen auf einen Blick" (todayHTML in app.js)
+  // Lautsprecher oben rechts im Kasten "Deine Fristen auf einen Blick" (todayHTML in app.js)
   function showGreeting() {
     var head = document.querySelector("#list .todaybox-head");
     if (!head || !items.length || (typeof canEdit === "function" && !canEdit())) return;
     var ctl = document.createElement("span");
     ctl.className = "livo-greet-ctl";
     ctl.innerHTML = '<span class="livo-greet-txt">' + esc(greetingText()) + "</span>" + // nur für Bildschirmleser, optisch versteckt
-      '<button type="button" class="livo-greet-mic" aria-label="Hey Livo">' + SVG_MIC + "</button>" +
-      (canSpeak ? '<button type="button" class="livo-greet-btn" aria-pressed="false" aria-label="Livo">' + SVG_SPK + "</button>" : "");
+      (canSpeak ? '<button type="button" class="livo-greet-btn" aria-pressed="false" aria-label="Livo">' + SVG_SPK + SVG_STOP + "</button>" : "");
     head.appendChild(ctl);
-    var btn = ctl.querySelector(".livo-greet-btn"), mic = ctl.querySelector(".livo-greet-mic");
+    var btn = ctl.querySelector(".livo-greet-btn");
     curBtn = btn;
     if (btn) btn.addEventListener("click", function () {
       waiting = false;
       if (busy()) { stopAll(); paint(); return; }
       speak(null); // Server-Stimme ist meist schon geladen, Browser-Stimmen sowieso
-    });
-    mic.addEventListener("click", function () {
-      stopAll(); // Livo hört zu - nicht gleichzeitig sprechen
-      if (typeof canEdit === "function" && !canEdit()) return showPlus();
-      showVoice();
     });
     paint();
     // Erst sprechen, wenn laufende Übersetzungen (translate.js, DeepL) da sind - höchstens 2 s. Sonst sagt die
@@ -381,7 +378,13 @@
     });
   }
 
-  // render() baut die Liste jedes Mal neu auf - danach Mikrofon und Lautsprecher wieder einsetzen
+  // "Hey Livo" (Mikrofon oben in der Hey-Livo-Leiste und im Auswahlfenster): Livo hört zu - nicht gleichzeitig sprechen
+  if (typeof showVoice === "function") {
+    var baseShowVoice = showVoice;
+    showVoice = function () { stopAll(); paint(); return baseShowVoice.apply(this, arguments); };
+  }
+
+  // render() baut die Liste jedes Mal neu auf - danach den Lautsprecher wieder einsetzen
   var baseRender = render;
   render = function () { baseRender(); showGreeting(); };
 })();
