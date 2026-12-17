@@ -214,8 +214,9 @@
     var v = pickVoice();
     if (v) u.voice = v;
     // Neuronale Stimmen (Edge "Natural", Apple "Premium/Enhanced") klingen im normalen Tempo am natürlichsten;
-    // einfache Stimmen etwas ruhiger.
-    u.rate = v && /natural|neural|online|premium|enhanced/i.test(v.name) ? 1 : 0.95;
+    // einfache Stimmen etwas ruhiger. Deutsch klingt bei allen Stimmen sonst langgezogen (gemessen: Edge 99,
+    // Google Deutsch 112 Wörter/Min) - mit 1,1 rund 110 bis 140, vom Nutzer im Stimmenvergleich so gewählt.
+    u.rate = LANG === "de" ? 1.1 : v && /natural|neural|online|premium|enhanced/i.test(v.name) ? 1 : 0.95;
     u.onstart = function () { started = true; waiting = false; paint(); };
     u.onend = function () { paint(); };
     u.onerror = function (e) {
