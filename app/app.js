@@ -825,6 +825,15 @@ function listen(prompt) {
 
 function understand(text, spoken) {
   var full = pendingSaid ? pendingSaid + " " + text : text;
+  // Eine Frage ("Was steht diese Woche an?") beantwortet Livo (greeting.js), statt eine Frist anzulegen
+  if (!pendingSaid && typeof livoAnswer === "function") {
+    var answer = livoAnswer(full);
+    if (answer) {
+      var heard = document.getElementById("heard");
+      if (heard) heard.textContent = answer; else toast(answer);
+      return;
+    }
+  }
   var d = draftFrom(full);
   // Gesprochen, aber noch ohne Datum (oft eine Pause vor dem Datum): nachfragen und weiter zuhören
   if (!d.due && spoken && !pendingSaid && document.getElementById("micBtn")) {

@@ -255,14 +255,14 @@
     } catch (e) {}
     return blob;
   }
-  function playCloud(blob, onBlocked) {
+  function playCloud(blob, onBlocked, text) {
     var url = URL.createObjectURL(blob), a = new Audio(url), done = false;
     cloudAudio = a;
     function end() { if (done) return; done = true; if (cloudAudio === a) cloudAudio = null; URL.revokeObjectURL(url); paint(); }
     a.onplaying = function () { waiting = false; paint(); };
     a.onpause = end;
     a.onended = end;
-    a.onerror = function () { var was = !done; end(); if (was) speakBrowser(onBlocked); }; // Datei kaputt: Browser-Stimme
+    a.onerror = function () { var was = !done; end(); if (was) speakBrowser(onBlocked, text); }; // Datei kaputt: Browser-Stimme
     var p = a.play();
     if (p && p.catch) p.catch(function (err) {
       if (done) return;
@@ -270,7 +270,7 @@
       // erst nach einem Tipp. Auch wenn schon getippt wurde: Safari erlaubt Ton nur direkt im Tipp - war die Ansage
       // da noch nicht fertig geladen, spielt sie beim nächsten Tipp (dann ist sie da).
       if (err && err.name === "NotAllowedError") (onBlocked || waitForTap)();
-      else speakBrowser(onBlocked);
+      else speakBrowser(onBlocked, text);
     });
     paint();
   }
@@ -290,27 +290,30 @@
     curBtn.setAttribute("aria-pressed", on ? "true" : "false");
   }
 
-  // onBlocked: wird gerufen, wenn der Browser das Sprechen ohne Tipp verweigert
-  function speak(onBlocked) {
+  // onBlocked: wird gerufen, wenn der Browser das Sprechen ohne Tipp verweigert.
+  // given: Antwort auf eine Frage ("Was steht an?"); ohne given spricht Livo die Begrüßung.
+  var pendingText = null; // was beim nächsten Tipp gesprochen wird, falls der Browser blockiert hat
+  function speak(onBlocked, given) {
     stopAll();
-    var text = greetingText(), my = gen;
-    function browser() { whenVoices(function () { if (my === gen) speakBrowser(onBlocked); }); }
+    var text = given || greetingText(), my = gen;
+    pendingText = given || null;
+    function browser() { whenVoices(function () { if (my === gen) speakBrowser(onBlocked, text); }); }
     if (!cloudOn()) return browser();
     var ready = cloudReady[cloudId(text)];
-    if (ready) return playCloud(ready, onBlocked); // schon geladen: sofort, noch im Tipp
+    if (ready) return playCloud(ready, onBlocked, text); // schon geladen: sofort, noch im Tipp
     var settled = false;
     var timer = setTimeout(function () { if (!settled) { settled = true; browser(); } }, CLOUD_WAIT);
     cloudFetch(text).then(function (blob) {
       if (settled) return;
       settled = true; clearTimeout(timer);
       if (my !== gen) return; // inzwischen angehalten oder neu gestartet
-      if (blob) playCloud(blob, onBlocked); else browser();
+      if (blob) playCloud(blob, onBlocked, text); else browser();
     });
   }
 
   // Stimme des Browsers (alle anderen Sprachen, und Ersatz für die Server-Stimme)
-  function speakBrowser(onBlocked) {
-    var synth = window.speechSynthesis, started = false, text = greetingText();
+  function speakBrowser(onBlocked, given) {
+    var synth = window.speechSynthesis, started = false, text = given || greetingText();
     if (!canSpeak) return;
     synth.cancel();
     var u = new SpeechSynthesisUtterance(text);
@@ -339,9 +342,101 @@
       document.removeEventListener("click", once, true);
       waiting = false;
       if (e.target.closest && e.target.closest(".livo-greet-ctl")) { paint(); return; } // die Leiste regelt das selbst
-      speak(null);
+      speak(null, pendingText);
     }, true);
   }
+
+  // ---------- Fragen an Livo: "Hey Livo, was steht diese Woche an?" ----------
+  // understand() in app.js fragt zuerst livoAnswer(): Ist der Satz eine Frage nach Fristen, antwortet Livo
+  // (Text im Hey-Livo-Fenster und gesprochen) statt eine neue Frist anzulegen.
+  // Frage = Fragezeichen, ODER ein eindeutiges Fragewort ("was", "wann", "habe ich", "what", "τι" …),
+  // ODER ein mehrdeutiger Anfang ("ist", "tengo", "έχω" …) ohne Datum - "Hab Zahnarzt am Montag" bleibt eine neue Frist.
+  // Zeitraum: überfällig, heute, morgen, diese Woche, sonst die nächsten 7 Tage (wie die Begrüßung).
+  // Verglichen wird ohne Akzente und klein geschrieben (plain): "überfällig" -> "uberfallig", "σήμερα" -> "σημερα".
+  var B = "(\\s|$)";
+  var ASK = {
+    de: { strong: new RegExp("^(was|welche\\w*|wann)" + B + "|(^|\\s)(hab|habe) ich" + B + "|(^|\\s)gibt('?s| es)" + B + "|(^|\\s)(steht|stehen)\\s.*\\san$|anstehen|uberfallig"),
+          weak: new RegExp("^(ist|sind|steht|stehen|zeig\\w*|sag)" + B),
+          today: /(^|\s)heute(\s|$)/, tomorrow: /(^|\s)morgen(\s|$)/, week: /woche/, next: /nachst/, late: /uberfallig|verpasst/ },
+    en: { strong: new RegExp("^(what|whats|what's|which|when|anything|show me|tell me)" + B + "|(^|\\s)(do i have|have i got|is there|are there)" + B + "|coming up|overdue"),
+          weak: new RegExp("^(any|is|are|do)" + B),
+          today: /(^|\s)(today|tonight)(\s|$)/, tomorrow: /tomorrow/, week: /(^|\s)week(\s|$)/, next: /next/, late: /overdue|missed/ },
+    el: { strong: new RegExp("^(τι|ποια|ποιες|ποιο|ποιος|ποτε)" + B + "|(^|\s)(εχω|υπαρχει) κατι" + B + "|εκπροθεσμ"),
+          weak: new RegExp("^(εχω|υπαρχει|υπαρχουν)" + B),
+          today: /σημερα/, tomorrow: /αυριο/, week: /εβδομαδα/, next: /επομεν/, late: /εκπροθεσμ|εληξ|ληγμεν/ },
+    es: { strong: new RegExp("^(que|cuales|cual|cuando)" + B + "|(^|\s)(tengo|hay) algo" + B + "|vencid|atrasad"),
+          weak: new RegExp("^(tengo|hay)" + B),
+          today: /(^|\s)hoy(\s|$)/, tomorrow: /manana/, week: /semana/, next: /proxim|siguiente/, late: /vencid|atrasad/ },
+    fr: { strong: new RegExp("^(qu'est-ce|quoi|quel|quels|quelle|quelles|quand|qu'ai-je)" + B + "|(^|\\s)(est-ce que|ai-je|y a-t-il)" + B + "|en retard"),
+          weak: new RegExp("^(il y a|j'ai)" + B),
+          today: /aujourd.?hui/, tomorrow: /demain/, week: /semaine/, next: /prochain/, late: /en retard|depasse/ },
+    it: { strong: new RegExp("^(cosa|che cosa|quali|quale|quando)" + B + "|(^|\s)(ho|c.e) qualcosa" + B + "|in arrivo|scadut|in ritardo"),
+          weak: new RegExp("^(ho|c'e|ci sono)" + B),
+          today: /(^|\s)oggi(\s|$)/, tomorrow: /domani/, week: /settimana/, next: /prossim/, late: /scadut|in ritardo/ },
+    nl: { strong: new RegExp("^(wat|welke|wanneer)" + B + "|(^|\\s)(heb ik|is er|zijn er|staat er)" + B + "|komt eraan|te laat"),
+          weak: new RegExp("^(staat|staan|is|zijn)" + B),
+          today: /vandaag/, tomorrow: /(^|\s)morgen(\s|$)/, week: /(^|\s)week(\s|$)/, next: /volgende/, late: /te laat|verlopen|achterstallig/ },
+    // "co miesiąc / co roku / co tydzień" = jeden Monat/Jahr/Woche (Wiederholung), keine Frage
+    pl: { strong: new RegExp("^(co(?! (miesiac|roku|rok|tydzien|dzien|kwartal|pol roku))|jakie|jaki|kiedy|czy)" + B + "|zaleg|po terminie"),
+          weak: new RegExp("^(mam|jest|sa)" + B),
+          today: /dzis|dzisiaj/, tomorrow: /jutro/, week: /tydzien|tygodni/, next: /nastepn|przyszl/, late: /zaleg|po terminie|przeterminow/ },
+    pt: { strong: new RegExp("^(o que|que|quais|qual|quando)" + B + "|(^|\s)(tenho|ha) (algo|alguma coisa)" + B + "|em atraso|atrasad|vencid"),
+          weak: new RegExp("^(tenho|ha|existe)" + B),
+          today: /hoje/, tomorrow: /amanha/, week: /semana/, next: /proxim|seguinte/, late: /atrasad|em atraso|vencid/ },
+    tr: { strong: new RegExp("(^|\\s)(ne var|neler|ne zaman|nedir|var m[iı])" + B + "|gecik"),
+          weak: /(?!)/,
+          today: /bugun/, tomorrow: /yar[iı]n/, week: /hafta/, next: /gelecek|onumuzdeki/, late: /gecik|gecmis/ }
+  };
+  // Einleitung je Zeitraum; "nothing" = keine Frist in dem Zeitraum
+  var RANGE = {
+    de: { today: "Heute:", tomorrow: "Morgen:", week: "Diese Woche:", late: "Überfällig:", nothing: "nichts" },
+    en: { today: "Today:", tomorrow: "Tomorrow:", week: "This week:", late: "Overdue:", nothing: "nothing" },
+    el: { today: "Σήμερα:", tomorrow: "Αύριο:", week: "Αυτή την εβδομάδα:", late: "Εκπρόθεσμα:", nothing: "τίποτα" },
+    es: { today: "Hoy:", tomorrow: "Mañana:", week: "Esta semana:", late: "Vencido:", nothing: "nada" },
+    fr: { today: "Aujourd'hui :", tomorrow: "Demain :", week: "Cette semaine :", late: "En retard :", nothing: "rien" },
+    it: { today: "Oggi:", tomorrow: "Domani:", week: "Questa settimana:", late: "Scaduto:", nothing: "niente" },
+    nl: { today: "Vandaag:", tomorrow: "Morgen:", week: "Deze week:", late: "Te laat:", nothing: "niets" },
+    pl: { today: "Dziś:", tomorrow: "Jutro:", week: "W tym tygodniu:", late: "Po terminie:", nothing: "nic" },
+    pt: { today: "Hoje:", tomorrow: "Amanhã:", week: "Esta semana:", late: "Em atraso:", nothing: "nada" },
+    tr: { today: "Bugün:", tomorrow: "Yarın:", week: "Bu hafta:", late: "Gecikmiş:", nothing: "hiçbir şey yok" }
+  };
+  function spokenTitleClean(it) { return spokenTitle(it).replace(/\s+[–—-]\s+/g, ", ").replace(/[.:;!?]+$/, ""); }
+  function answerText(range) {
+    var S = say(), R = RANGE[LANG] || RANGE.en;
+    var toSunday = (7 - new Date().getDay()) % 7;
+    var list = sortedItems().filter(function (it) {
+      var s = status(it), d = s.days;
+      if (range === "late") return d < 0 && !s.running;
+      if (range === "today") return d === 0 || s.running;
+      if (range === "tomorrow") return d === 1;
+      if (range === "week") return (d >= 0 && d <= toSunday) || s.running;
+      return d <= 7;
+    });
+    if (!list.length) return range ? R[range] + " " + R.nothing + ". " + t("today.good") : t("today.good") + " " + t("today.goodText");
+    var parts = list.slice(0, MAX).map(function (it) {
+      var s = status(it), title = spokenTitleClean(it);
+      if (range === "today") return title + (s.running ? " " + S.running : it.time ? " " + atText(it.time) : "");
+      if (range === "tomorrow") return title + (it.time ? " " + atText(it.time) : "");
+      return title + " " + whenSpoken(it);
+    });
+    if (list.length > MAX) parts.push(fill(S.more, { n: list.length - MAX }));
+    var body = listText(parts);
+    return (range ? R[range] : S.intro) + " " + body + (/[.!?]$/.test(body) ? "" : ".");
+  }
+  // Ist text eine Frage nach Fristen? Dann Antwort sprechen und zurückgeben, sonst null (= neue Frist anlegen)
+  window.livoAnswer = function (text) {
+    var A = ASK[LANG] || ASK.en;
+    var s = plain(String(text).replace(/[’`´]/g, "'")).replace(/[.,!¡¿?;:"„“”«»()]/g, " ").replace(/\s+/g, " ").trim();
+    var hasQ = /[?¿]/.test(text) || (LANG === "el" && /;\s*$/.test(text)); // griechisches Fragezeichen ist ";"
+    var dated = false;
+    try { dated = typeof draftFrom === "function" && !!(draftFrom(text) || {}).due; } catch (e) {}
+    if (!(hasQ || A.strong.test(s) || (A.weak.test(s) && !dated))) return null;
+    var range = A.late.test(s) ? "late" : A.today.test(s) ? "today" : A.tomorrow.test(s) ? "tomorrow"
+      : A.week.test(s) && !A.next.test(s) ? "week" : "";
+    var answer = answerText(range);
+    speak(null, answer);
+    return answer;
+  };
 
   function autoSpeak() {
     if (tried || !canSpeak || !dueItems().length) return; // ohne anstehende Fristen bleibt Livo still
