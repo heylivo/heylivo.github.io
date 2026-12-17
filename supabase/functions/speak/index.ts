@@ -1,6 +1,9 @@
 // heylivo: die Ansage "Livo begrüßt dich" (app/greeting.js) mit der Stimme aus den heylivo-Videos sprechen -
-// Microsoft Azure Speech, nur Deutsch und Englisch. Die Videos wurden mit LuvVoice vertont, das dieselben
-// Microsoft-Stimmen nutzt. Alle anderen Sprachen spricht weiter die Stimme des Browsers.
+// Microsoft Azure Speech, Stimme Seraphina (Multilingual) in allen 10 App-Sprachen. Das deutsche Video wurde mit
+// LuvVoice vertont, das dieselben Microsoft-Stimmen nutzt. So klingt Livo überall gleich - auch dort, wo der
+// Browser keine passende Stimme hat (Chrome am PC: Griechisch nur ein Mann, Türkisch gar keine).
+// Am 17.12.2026 geprüft: Seraphinas Sprachliste in germanywestcentral enthält alle 10 App-Sprachen, und ein
+// Testsatz ergab in jeder eine Aufnahme.
 //
 // - Die App schickt nur den Ansagetext ("Guten Morgen! Das steht an: …") und die Sprache, keine Konto-Kennung.
 //   Antwort: MP3. Die App speichert die letzten Ansagen auf dem Gerät und holt dieselbe Ansage nicht neu.
@@ -20,13 +23,13 @@ const supabase = createClient(Deno.env.get('SUPABASE_URL') ?? '', Deno.env.get('
 const KEY = Deno.env.get('AZURE_SPEECH_KEY') ?? '';
 const REGION = (Deno.env.get('AZURE_SPEECH_REGION') ?? 'germanywestcentral').trim().toLowerCase();
 
-// Stimmen aus den Videos (LuvVoice): Deutsch Seraphina, Englisch Emma - beide als Multilingual-Stimme,
-// die mit <lang> fest auf die Sprache gestellt wird. Tempo wie in der App gewählt (Deutsch 1,1 = +10 %).
-// multi: nur Multilingual-Stimmen kennen <lang>; bei anderen Stimmen lehnt Azure es ab.
-const VOICES = {
-  de: { lang: 'de-DE', voice: 'de-DE-SeraphinaMultilingualNeural', rate: '+10%', multi: true },
-  en: { lang: 'en-US', voice: 'en-US-EmmaMultilingualNeural', rate: '0%', multi: true }
-};
+// Seraphina spricht jede App-Sprache; <lang> stellt Sprache und Akzent fest ein (Englisch britisch wie die
+// App-Texte, Portugiesisch aus Portugal). Tempo wie in der App gewählt: Deutsch 1,1 = +10 %, sonst normal.
+// multi: nur Multilingual-Stimmen kennen <lang>.
+const SERAPHINA = 'de-DE-SeraphinaMultilingualNeural';
+const LOCALE = { de: 'de-DE', en: 'en-GB', el: 'el-GR', es: 'es-ES', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', pl: 'pl-PL', pt: 'pt-PT', tr: 'tr-TR' };
+const VOICES = Object.fromEntries(Object.entries(LOCALE).map(([k, lang]) =>
+  [k, { lang, voice: SERAPHINA, rate: k === 'de' ? '+10%' : '0%', multi: true }]));
 const MAX_LEN = 600, MAX_PER_HOUR = 30, MAX_CHARS_PER_HOUR = 6000;
 const used = new Map(); // Nutzer -> { hour, n, chars }
 
@@ -77,7 +80,13 @@ Deno.serve(async (req) => {
       console.error('Azure', res.status, await res.text().catch(() => ''));
       return json({ error: `Azure error ${res.status}` }, 502);
     }
-    return new Response(await res.arrayBuffer(), { headers: { ...CORS, 'Content-Type': 'audio/mpeg', 'Cache-Control': 'no-store' } });
+    const audio = await res.arrayBuffer();
+    // Kann eine Stimme die Sprache nicht, liefert Azure keine Aufnahme - dann lieber die Browser-Stimme
+    if (audio.byteLength < 1000) {
+      console.error('Azure: keine Aufnahme', body?.lang, audio.byteLength);
+      return json({ error: 'No audio.' }, 502);
+    }
+    return new Response(audio, { headers: { ...CORS, 'Content-Type': 'audio/mpeg', 'Cache-Control': 'no-store' } });
   } catch (e) {
     console.error(e);
     return json({ error: 'Speech failed.' }, 502);
