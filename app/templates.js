@@ -1068,11 +1068,13 @@ function wordIndex() {
   });
   return WORD_INDEX;
 }
-// "Zahnarzt" -> "Οδοντίατρος" (in der App-Sprache); unbekannt oder schon in der App-Sprache: unverändert
-function localWord(s) {
+// "Zahnarzt" -> "Οδοντίατρος" (in der App-Sprache); schon in der App-Sprache: unverändert.
+// src = Sprache, in der der Text vermutlich geschrieben ist. Steht er nicht im Wörterbuch und ist src eine
+// andere Sprache als die App-Sprache, übersetzt DeepL ihn (autoTranslate in translate.js, gespeichert im Browser).
+function localWord(s, src) {
   var idx = wordIndex(), e = wordKey(s), p = wordKey(s, true);
   var gi = e in idx.exact ? idx.exact[e] : p in idx.plain ? idx.plain[p] : -1;
-  if (gi < 0) return s;
+  if (gi < 0) return src && src !== LANG && typeof autoTranslate === "function" ? autoTranslate(s) : s;
   var own = idx.groups[gi][LANG];
   // genau so schon in der App-Sprache: lassen. Sonst die Schreibweise der App-Sprache
   // (spanisch "Médico" -> italienisch "Medico", griechisch ohne Betonung "Οδοντιατρος" -> "Οδοντίατρος")
@@ -1080,30 +1082,55 @@ function localWord(s) {
   return own[0];
 }
 function escRx(x) { return x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+function tplLangs() { return [LANG].concat(Object.keys(TPL_TEXT).filter(function (L) { return L !== LANG; })); }
+// In welcher Sprache wurde die Frist angelegt? Erkennbar am festen Text der Vorlage
+// ("Arzttermin – …" = de). { lang, what } - what = der selbst eingetragene Teil; lang = "" bei reinem Freitext.
+function titleOrigin(it) {
+  var s = it.title, langs = tplLangs();
+  if (!TPL_TEXT[LANG] || it.tpl === "eigene" || it.tpl === "meine") return { lang: "", what: s };
+  for (var i = 0; i < langs.length; i++) {
+    var x = TPL_TEXT[langs[i]][it.tpl];
+    if (x && (x.name0 ? s === x.name0 : x.title && s === x.title)) return { lang: langs[i], what: null };
+  }
+  for (var j = 0; j < langs.length; j++) {
+    var y = TPL_TEXT[langs[j]][it.tpl];
+    if (!y || !y.name || y.name.indexOf("{what}") < 0 || y.name === "{what}") continue;
+    var parts = y.name.split("{what}"), m = new RegExp("^" + escRx(parts[0]) + "(.+?)" + escRx(parts[1] || "") + "$").exec(s);
+    if (m) return { lang: langs[j], what: m[1] };
+  }
+  return { lang: "", what: s };
+}
+// Sprache, in der die meisten Fristen dieser Liste angelegt sind - gilt für reine Freitexte ("Elternabend 3b")
+var homeMemo = { list: null, n: -1, lang: "" };
+function homeLang() {
+  var list = typeof items !== "undefined" ? items : [];
+  if (homeMemo.list === list && homeMemo.n === list.length) return homeMemo.lang;
+  var count = {}, best = "", bestN = 0;
+  list.forEach(function (it) {
+    var L = it && it.title ? titleOrigin(it).lang : "";
+    if (!L) return;
+    count[L] = (count[L] || 0) + 1;
+    if (count[L] > bestN) { best = L; bestN = count[L]; }
+  });
+  homeMemo = { list: list, n: list.length, lang: best };
+  return best;
+}
+// Vorlagen, deren eigener Teil fast immer ein Name ist (Kind, Geburtstagskind, Anbieter, Salon): nur das Wörterbuch
+// ("Mama"), nie DeepL - Namen brauchen keine Übersetzung und sollen das Gerät nicht verlassen
+var NAME_ONLY = { geburtstag: 1, kinderarzt: 1, kinderpass: 1, handy: 1, strom: 1, friseur: 1 };
 // Titel einer Frist in der App-Sprache (nur zum Anzeigen und Vorlesen)
 function localTitle(it) {
   var s = it && it.title;
   if (!s) return s || "";
   var cur = TPL_TEXT[LANG] && TPL_TEXT[LANG][it.tpl];
-  if (cur && it.tpl !== "eigene" && it.tpl !== "meine") {
-    var langs = [LANG].concat(Object.keys(TPL_TEXT).filter(function (L) { return L !== LANG; }));
+  var o = titleOrigin(it);
+  if (cur && o.lang) {
     // 1. Titel ohne eigenen Teil: "Urlaubstage" / "Days off", "Zahnarzt-Kontrolle" / "Dental check-up"
-    for (var i = 0; i < langs.length; i++) {
-      var x = TPL_TEXT[langs[i]][it.tpl];
-      if (!x) continue;
-      if (x.name0 && s === x.name0) return cur.name0 || cur.title || s;
-      if (!x.name0 && x.title && s === x.title) return cur.title || s;
-    }
-    // 2. Vorlage mit eigenem Teil: "Arzttermin – {what}". Muster mit festem Text zuerst, das nackte "{what}" passt auf alles.
-    var bare = false;
-    for (var j = 0; j < langs.length; j++) {
-      var y = TPL_TEXT[langs[j]][it.tpl];
-      if (!y || !y.name || y.name.indexOf("{what}") < 0 || !cur.name) continue;
-      if (y.name === "{what}") { bare = true; continue; }
-      var parts = y.name.split("{what}"), m = new RegExp("^" + escRx(parts[0]) + "(.+?)" + escRx(parts[1] || "") + "$").exec(s);
-      if (m) return cur.name.replace("{what}", localWord(m[1]));
-    }
-    if (bare && cur.name === "{what}") return localWord(s);
+    if (o.what === null) return o.lang === LANG ? s : cur.name0 || cur.title || s;
+    // 2. Vorlage mit eigenem Teil: "Arzttermin – {what}"
+    if (cur.name && cur.name.indexOf("{what}") > -1) return cur.name.replace("{what}", localWord(o.what, NAME_ONLY[it.tpl] ? "" : o.lang));
   }
-  return localWord(s);
+  // 3. reiner Freitext (eigene Frist, Vorlagen wie "Urlaubstage" mit nacktem "{what}") oder Vorlage, die es nur
+  //    in einer Sprache gibt ("Steuererklärung abgeben"): erkannte Sprache, sonst die der meisten Fristen
+  return localWord(s, o.lang || homeLang());
 }
