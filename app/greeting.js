@@ -685,6 +685,21 @@
     var body = listText(parts);
     return (range ? R[range] : S.intro) + " " + body + (/[.!?]$/.test(body) ? "" : ".");
   }
+  // Beispiel-Fragen hinter dem Q&A-Knopf im Hey-Livo-Fenster (showVoice in app.js) - jede wird von livoAnswer verstanden
+  var EXAMPLES = {
+    de: { title: "Frag Livo zum Beispiel:", list: ["Was steht heute an?", "Was steht morgen an?", "Was steht diese Woche an?", "Was steht nächste Woche an?", "Was steht am Wochenende an?", "Was steht nächsten Monat an?", "Was ist meine nächste Frist?", "Ist etwas überfällig?", "Wann läuft mein Ausweis ab?", "Wie viele Fristen habe ich diese Woche?"] },
+    en: { title: "Try asking Livo:", list: ["What's on today?", "What's on tomorrow?", "What's on this week?", "What's on next week?", "What do I have at the weekend?", "What's on next month?", "What's my next deadline?", "Anything overdue?", "When does my ID card expire?", "How many deadlines do I have this week?"] },
+    el: { title: "Ρώτα το Livo για παράδειγμα:", list: ["Τι έχω σήμερα;", "Τι έχω αύριο;", "Τι έχω αυτή την εβδομάδα;", "Τι έχω την επόμενη εβδομάδα;", "Τι έχω το Σαββατοκύριακο;", "Τι έχω τον επόμενο μήνα;", "Ποια είναι η επόμενη προθεσμία;", "Τι είναι εκπρόθεσμο;", "Πότε λήγει η ταυτότητά μου;", "Πόσες προθεσμίες έχω αυτή την εβδομάδα;"] },
+    es: { title: "Pregúntale a Livo, por ejemplo:", list: ["¿Qué tengo hoy?", "¿Qué tengo mañana?", "¿Qué tengo esta semana?", "¿Qué tengo la próxima semana?", "¿Qué tengo este fin de semana?", "¿Qué tengo el mes que viene?", "¿Cuál es mi próximo plazo?", "¿Hay algo vencido?", "¿Cuándo caduca mi DNI?", "¿Cuántos plazos tengo esta semana?"] },
+    fr: { title: "Demandez par exemple à Livo :", list: ["Qu'est-ce que j'ai aujourd'hui ?", "Qu'est-ce que j'ai demain ?", "Qu'est-ce que j'ai cette semaine ?", "Qu'est-ce que j'ai la semaine prochaine ?", "Qu'est-ce que j'ai ce week-end ?", "Qu'est-ce que j'ai le mois prochain ?", "Quelle est ma prochaine échéance ?", "Qu'est-ce qui est en retard ?", "Quand expire ma carte d'identité ?", "Combien d'échéances cette semaine ?"] },
+    it: { title: "Chiedi a Livo, per esempio:", list: ["Cosa ho oggi?", "Cosa ho domani?", "Cosa ho questa settimana?", "Cosa ho la prossima settimana?", "Cosa ho nel fine settimana?", "Cosa ho il prossimo mese?", "Qual è la mia prossima scadenza?", "Cosa è scaduto?", "Quando scade la mia carta d'identità?", "Quante scadenze ho questa settimana?"] },
+    nl: { title: "Vraag Livo bijvoorbeeld:", list: ["Wat heb ik vandaag?", "Wat heb ik morgen?", "Wat staat er deze week?", "Wat heb ik volgende week?", "Wat heb ik dit weekend?", "Wat heb ik volgende maand?", "Wat is mijn volgende deadline?", "Is er iets te laat?", "Wanneer verloopt mijn identiteitskaart?", "Hoeveel deadlines heb ik deze week?"] },
+    pl: { title: "Zapytaj Livo na przykład:", list: ["Co mam dzisiaj?", "Co mam jutro?", "Co mam w tym tygodniu?", "Co mam w przyszłym tygodniu?", "Co mam w weekend?", "Co mam w przyszłym miesiącu?", "Jaki jest mój następny termin?", "Co jest po terminie?", "Kiedy wygasa mój dowód osobisty?", "Ile mam terminów w tym tygodniu?"] },
+    pt: { title: "Pergunte ao Livo, por exemplo:", list: ["O que tenho hoje?", "O que tenho amanhã?", "O que tenho esta semana?", "O que tenho na próxima semana?", "O que tenho no fim de semana?", "O que tenho no próximo mês?", "Qual é o meu próximo prazo?", "Há algo em atraso?", "Quando expira o meu cartão de cidadão?", "Quantos prazos tenho esta semana?"] },
+    tr: { title: "Livo'ya örneğin şunu sor:", list: ["Bugün ne var?", "Yarın ne var?", "Bu hafta neler var?", "Gelecek hafta ne var?", "Hafta sonu ne var?", "Gelecek ay ne var?", "Sıradaki tarihim ne?", "Gecikmiş bir şey var mı?", "Kimliğim ne zaman bitiyor?", "Bu hafta kaç tarih var?"] }
+  };
+  window.livoExamples = function () { return EXAMPLES[LANG] || EXAMPLES.en; };
+
   // Ist text eine Frage nach Fristen? Dann Antwort sprechen und zurückgeben, sonst null (= neue Frist anlegen)
   window.livoAnswer = function (text) {
     var A = ASK[LANG] || ASK.en;

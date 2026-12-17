@@ -723,12 +723,32 @@ function stopListening() {
   if (rec) { var r = rec; rec = null; try { r.abort(); } catch (e) {} }
 }
 
+// Q&A-Knopf links neben dem Mikrofon: zwei Sprechblasen im heylivo-Verlauf. Öffnet Beispiel-Fragen (livoExamples in
+// greeting.js); ein Tipp auf eine Frage stellt sie Livo, die Antwort steht darunter und wird gesprochen.
+var QA_SVG = '<svg viewBox="0 0 72 60" width="84" height="70" aria-hidden="true"><defs>' +
+  '<linearGradient id="qaGa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08bdf8"/><stop offset="1" stop-color="#3062f9"/></linearGradient>' +
+  '<linearGradient id="qaGb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3062f9"/><stop offset="1" stop-color="#8a3cf5"/></linearGradient></defs>' +
+  '<path d="M4 13a10 10 0 0 1 10-10h20a10 10 0 0 1 10 10v9a10 10 0 0 1-10 10H21l-9 7v-7.3A10 10 0 0 1 4 22z" fill="url(#qaGa)" opacity=".9"/>' +
+  '<path d="M22 22a11 11 0 0 1 11-11h27a11 11 0 0 1 11 11v14a11 11 0 0 1-11 11h-2v9l-10-9H33a11 11 0 0 1-11-11z" fill="url(#qaGb)"/>' +
+  '<text x="46.5" y="34.5" text-anchor="middle" font-size="14" font-weight="800" fill="#fff" font-family="inherit">Q&amp;A</text></svg>';
+function stopListening() {
+  if (!listening) return;
+  var r = rec;
+  rec = null; listening = null;
+  try { if (r) r.abort(); } catch (e) {}
+  var mic = document.getElementById("micBtn");
+  if (mic) mic.classList.remove("on");
+}
 function showVoice() {
+  var qa = typeof livoExamples === "function" ? livoExamples() : null;
+  var micHTML = Recognition ? '<button type="button" class="mic" id="micBtn" aria-label="' + esc(t("voice.speak")) + '">' + ico("mic") + '</button>' : "";
   openSheet('<h3>' + ico("mic") + ' Hey Livo</h3>' +
     '<p class="muted">' + esc(t("voice.intro")) + '</p>' +
-    (Recognition
-      ? '<button type="button" class="mic" id="micBtn" aria-label="' + esc(t("voice.speak")) + '">' + ico("mic") + '</button>'
-      : '<p class="hint">' + esc(t("voice.unsupported")) + '</p>') +
+    (qa || micHTML ? '<div class="mic-row">' +
+      (qa ? '<button type="button" class="qa-btn" id="qaBtn" aria-expanded="false" aria-controls="qaList" aria-label="' + esc(qa.title) + '">' + QA_SVG + '</button>' : "<span></span>") +
+      (micHTML || "<span></span>") + '<span></span></div>' : "") +
+    (Recognition ? "" : '<p class="hint">' + esc(t("voice.unsupported")) + '</p>') +
+    '<div class="qa-list" id="qaList" hidden></div>' +
     '<p class="heard" id="heard"></p>' +
     '<form class="sayform" id="sayForm"><input name="say" type="text" placeholder="' + esc(t("voice.type")) + '" autocomplete="off">' +
     '<button class="btn" type="submit">OK</button></form>' +
@@ -740,6 +760,25 @@ function showVoice() {
     var txt = e.target.elements.say.value.trim();
     if (txt) understand(txt, false);
   });
+  var qaBtn = document.getElementById("qaBtn"), qaList = document.getElementById("qaList");
+  if (qaBtn) {
+    qaBtn.addEventListener("click", function () {
+      var open = qaList.hidden;
+      if (open && !qaList.firstChild) {
+        qaList.innerHTML = '<p class="qa-title">' + esc(qa.title) + '</p>' +
+          qa.list.map(function (q) { return '<button type="button" class="qa-q">' + esc(q) + '</button>'; }).join("");
+      }
+      qaList.hidden = !open;
+      qaBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    qaList.addEventListener("click", function (e) {
+      var b = e.target.closest && e.target.closest(".qa-q");
+      if (!b) return;
+      stopListening(); // nicht gleichzeitig zuhören und antworten
+      pendingSaid = "";
+      understand(b.textContent, false);
+    });
+  }
   var mic = document.getElementById("micBtn");
   if (mic) {
     // Tippen während der Aufnahme = "ich bin fertig", sonst neu zuhören
