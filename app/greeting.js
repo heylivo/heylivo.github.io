@@ -417,6 +417,68 @@
     pt: { now: /este mes/, next: /proximo mes/, on: "a {d}" },
     tr: { now: /bu ay/, next: /(gelecek|onumuzdeki) ay/, on: "{d}" }
   };
+  // "Wann ist …?" - nach einer bestimmten Frist fragen: "Wann läuft mein Ausweis ab?", "Wann ist der TÜV?"
+  // Gesucht wird in Titel (App-Sprache und gespeichert) und den Vorlagen-Namen aller Sprachen, ohne Akzente.
+  // Ein Suchwort passt, wenn es im Text steckt, ohne die letzten 2 Buchstaben steckt (Beugung: "dowodu"), oder ein
+  // Wort der Frist in ihm steckt (Zusammensetzung: "Zahnarzttermin" enthält "zahnarzt", "pasaportum" "pasaport").
+  // stop = Wörter, die nichts über die Frist sagen. none = nichts gefunden.
+  var WHEN = {
+    de: { q: /(^|\s)wann(\s|$)/, none: "Dazu habe ich keine Frist gefunden.",
+          stop: "wann ist sind wird werden lauft laeuft mein meine meinen meiner meines der die das den dem des ab fallig faellig nachste nachster nachsten nachstes termin mal muss ich zum zur beim bei am im was wieder" },
+    en: { q: /(^|\s)when(\s|$)/, none: "I couldn't find a deadline for that.",
+          stop: "when is are does do my the next due expire expires run runs out end ends of a an i have to go need will be what" },
+    el: { q: /(^|\s)ποτε(\s|$)/, none: "Δεν βρήκα προθεσμία γι' αυτό.",
+          stop: "ποτε ειναι ληγει ληγουν λήγει το τη την του της τον μου ο η οι τα επομενο επομενη επομενος πρεπει να παω στο στη στον στην θα" },
+    es: { q: /(^|\s)cuando(\s|$)/, none: "No he encontrado ningún plazo para eso.",
+          stop: "cuando es son vence vencen caduca caducan mi mis el la los las del de proximo proxima tengo que ir al a me toca" },
+    fr: { q: /(^|\s)quand(\s|$)/, none: "Je n'ai trouvé aucune échéance pour cela.",
+          stop: "quand est sont expire expirent mon ma mes le la les du de des prochain prochaine dois je aller au a l c'est est-ce que" },
+    it: { q: /(^|\s)quando(\s|$)/, none: "Non ho trovato nessuna scadenza per questo.",
+          stop: "quando e sono scade scadono il la lo i gli le mio mia miei mie del della prossimo prossima devo andare dal al c'e" },
+    nl: { q: /(^|\s)wanneer(\s|$)/, none: "Daarvoor heb ik geen deadline gevonden.",
+          stop: "wanneer is zijn verloopt verlopen mijn de het van volgende moet ik naar weer" },
+    pl: { q: /(^|\s)kiedy(\s|$)/, none: "Nie ma takiego terminu.",
+          stop: "kiedy jest sa wygasa mija moj moja moje mojego mojej ten ta nastepny nastepna musze isc do na mam" },
+    pt: { q: /(^|\s)quando(\s|$)/, none: "Não encontrei nenhum prazo para isso.",
+          stop: "quando e sao vence expira o a os as meu minha do da proximo proxima tenho de que ir ao" },
+    tr: { q: /ne zaman/, none: "Bunun için bir tarih bulamadım.",
+          stop: "ne zaman benim bir sonraki bitiyor doluyor mi mı var ki gerekiyor gitmem lazim" }
+  };
+  function itemSearchText(it) {
+    var parts = [localTitle(it), it.title];
+    for (var L in TPL_TEXT) { var x = TPL_TEXT[L][it.tpl]; if (x) parts.push(x.title || "", x.name0 || ""); }
+    return " " + plain(parts.join(" ")).replace(/[^\p{L}\d]+/gu, " ") + " ";
+  }
+  function whenAnswer(s) {
+    var W = WHEN[LANG] || WHEN.en, stop = {}, M = MONTH[LANG] || MONTH.en, loc = LOCALE || LANG;
+    W.stop.split(" ").forEach(function (w) { stop[plain(w)] = 1; });
+    // Apostroph trennt: "d'identité" -> "identite", "Ocak'ta" -> "ocak"
+    var toks = s.split(/[^\p{L}\d]+/u).filter(function (w) { return w.length >= 3 && !stop[w]; });
+    if (!toks.length) return null; // "Wann ist was?" - dann wie "Was steht an?"
+    var best = 0, hits = [];
+    sortedItems().forEach(function (it) {
+      var hay = itemSearchText(it), words = hay.trim().split(" "), score = 0;
+      toks.forEach(function (tok) {
+        if (hay.indexOf(tok) > -1 || (tok.length >= 6 && hay.indexOf(tok.slice(0, -2)) > -1) ||
+            words.some(function (w) { return w.length >= 4 && tok.indexOf(w) > -1; })) score++;
+      });
+      if (!score) return;
+      if (score > best) { best = score; hits = []; }
+      if (score === best) hits.push(it);
+    });
+    if (!hits.length) return W.none;
+    var nowY = new Date().getFullYear();
+    var parts = hits.slice(0, 3).map(function (it) {
+      var d = fromISO(it.due), s2 = status(it);
+      var opts = d.getFullYear() !== nowY ? { day: "numeric", month: "long", year: "numeric" } : { day: "numeric", month: "long" };
+      var when = fill(M.on, { d: new Intl.DateTimeFormat(loc, opts).format(d) }) + (it.time ? " " + atText(it.time) : "");
+      var rel = s2.running || Math.abs(s2.days) <= 60 ? ", " + whenSpoken(it) : "";
+      return spokenTitleClean(it) + (LANG === "fr" ? " : " : ": ") + when + rel;
+    });
+    var body = parts.join(". ");
+    return body + (/[.!?]$/.test(body) ? "" : ".");
+  }
+
   var EL_MONTHS = ["Ιανουάριος", "Φεβρουάριος", "Μάρτιος", "Απρίλιος", "Μάιος", "Ιούνιος", "Ιούλιος", "Αύγουστος", "Σεπτέμβριος", "Οκτώβριος", "Νοέμβριος", "Δεκέμβριος"];
   function askedMonth(text, s) {
     var M = MONTH[LANG] || MONTH.en, now = new Date(), cur = now.getMonth() + 1, curY = now.getFullYear(), m = 0;
@@ -490,7 +552,8 @@
     var range = A.late.test(s) ? "late" : A.today.test(s) ? "today" : A.tomorrow.test(s) ? "tomorrow"
       : A.week.test(s) && !A.next.test(s) ? "week" : "";
     var ym = range ? null : askedMonth(text, s);
-    var answer = ym ? monthAnswer(ym) : answerText(range);
+    var W = WHEN[LANG] || WHEN.en;
+    var answer = (!range && !ym && W.q.test(s) && whenAnswer(s)) || (ym ? monthAnswer(ym) : answerText(range));
     speak(null, answer);
     return answer;
   };
