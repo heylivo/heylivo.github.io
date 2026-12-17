@@ -909,3 +909,201 @@ function tplName(tp, v) {
 // Vorlagen, die es in der App-Sprache gibt
 // only: nur in dieser Sprache, not: in dieser Sprache nicht
 function visibleTemplates() { return TEMPLATES.filter(function (tp) { return !tp.hidden && (!tp.only || tp.only === LANG) && tp.not !== LANG; }); }
+
+// ---------------------------------------------------------------------------------------------
+// Titel in der App-Sprache anzeigen und vorlesen. Gespeichert ist der Titel in der Sprache, in der die Frist
+// angelegt wurde ("Arzttermin – Zahnarzt"). Angezeigt wird er in der aktuellen Sprache ("Γιατρός – Οδοντίατρος"):
+// der Vorlagen-Teil über TPL_TEXT, der selbst eingetragene Teil ("Zahnarzt", "Urlaub", "Mama") über WORDS.
+// Übersetzt wird nur, was GANZ im Wörterbuch steht - "Zahnarzt Dr. Weber" oder "Elternabend 3b" bleiben, wie sie sind,
+// damit nie ein Sprachmix entsteht. Gespeichert wird dabei nichts.
+//
+// WORDS: eine Zeile je Begriff, Sprachen in der Reihenfolge von WORD_LANGS, getrennt durch "|".
+// Je Sprache: erstes Wort = so wird es angezeigt, weitere (mit ";") werden nur erkannt.
+// Namen meiden, die auch Vornamen sind (türkisch "Anne" = Mutter, aber deutsch ein Name - daher "Annem").
+var WORD_LANGS = ["de", "en", "el", "es", "fr", "it", "nl", "pl", "pt", "tr"];
+var WORDS = [
+  // Gesundheit
+  "Zahnarzt;Zahnärztin|Dentist|Οδοντίατρος|Dentista|Dentiste|Dentista|Tandarts|Dentysta;Dentystka|Dentista|Diş hekimi;Dişçi",
+  "Hausarzt;Hausärztin|GP;Family doctor|Παθολόγος;Οικογενειακός γιατρός|Médico de cabecera|Médecin traitant;Médecin généraliste;Généraliste|Medico di base;Medico di famiglia|Huisarts|Lekarz rodzinny|Médico de família|Aile hekimi",
+  "Arzt;Ärztin;Doktor|Doctor|Γιατρός|Médico|Médecin|Medico|Dokter;Arts|Lekarz|Médico|Doktor",
+  "Augenarzt;Augenärztin|Eye doctor|Οφθαλμίατρος|Oftalmólogo|Ophtalmologue;Ophtalmo|Oculista|Oogarts|Okulista|Oftalmologista|Göz doktoru",
+  "Frauenarzt;Frauenärztin;Gynäkologe;Gynäkologin|Gynaecologist|Γυναικολόγος|Ginecólogo;Ginecóloga|Gynécologue|Ginecologo;Ginecologa|Gynaecoloog|Ginekolog|Ginecologista|Kadın doğum;Jinekolog",
+  "Hautarzt;Hautärztin|Dermatologist|Δερματολόγος|Dermatólogo|Dermatologue|Dermatologo|Dermatoloog|Dermatolog|Dermatologista|Dermatolog;Cildiye",
+  "Kinderarzt;Kinderärztin|Paediatrician|Παιδίατρος|Pediatra|Pédiatre|Pediatra|Kinderarts|Pediatra|Pediatra|Çocuk doktoru",
+  "Orthopäde;Orthopädin|Orthopaedist|Ορθοπεδικός|Traumatólogo|Orthopédiste|Ortopedico|Orthopeed|Ortopeda|Ortopedista|Ortopedi",
+  "HNO;HNO-Arzt;HNO-Ärztin|ENT|ΩΡΛ|Otorrino|ORL|Otorino|KNO-arts|Laryngolog|Otorrino|KBB",
+  "Physiotherapie;Physio;Krankengymnastik|Physio;Physiotherapy|Φυσικοθεραπεία|Fisioterapia;Fisio|Kiné;Kinésithérapie|Fisioterapia|Fysiotherapie;Fysio|Fizjoterapia|Fisioterapia|Fizik tedavi;Fizyoterapi",
+  "Tierarzt;Tierärztin|Vet|Κτηνίατρος|Veterinario|Vétérinaire;Véto|Veterinario|Dierenarts|Weterynarz|Veterinário|Veteriner",
+  "Impfung|Vaccination|Εμβόλιο;Εμβολιασμός|Vacuna|Vaccin|Vaccino|Vaccinatie;Prik|Szczepienie|Vacina|Aşı",
+  "Grippeimpfung|Flu jab;Flu shot|Αντιγριπικό εμβόλιο;Αντιγριπικό|Vacuna de la gripe|Vaccin contre la grippe|Vaccino antinfluenzale|Griepprik|Szczepienie na grypę|Vacina da gripe|Grip aşısı",
+  "Vorsorge;Vorsorgeuntersuchung;Check-up|Check-up|Προληπτικός έλεγχος;Τσεκάπ|Chequeo;Revisión médica|Bilan de santé|Check-up|Check-up|Badanie kontrolne|Check-up|Check-up",
+  "Zahnreinigung;Prophylaxe|Teeth cleaning|Καθαρισμός δοντιών|Limpieza dental|Détartrage|Pulizia dei denti|Gebitsreiniging|Higienizacja zębów|Destartarização;Limpeza dentária|Diş temizliği",
+  "Blutabnahme;Blutbild;Blutuntersuchung|Blood test|Εξετάσεις αίματος|Análisis de sangre|Prise de sang|Analisi del sangue;Prelievo|Bloedafname;Bloedonderzoek|Badanie krwi|Análises ao sangue|Kan tahlili",
+  "Rezept|Prescription|Συνταγή|Receta|Ordonnance|Ricetta|Recept|Recepta|Receita|Reçete",
+  "Apotheke|Pharmacy|Φαρμακείο|Farmacia|Pharmacie|Farmacia|Apotheek|Apteka|Farmácia|Eczane",
+  "Krankenhaus;Klinik|Hospital|Νοσοκομείο|Hospital|Hôpital|Ospedale|Ziekenhuis|Szpital|Hospital|Hastane",
+  "Therapie;Psychotherapie|Therapy|Ψυχοθεραπεία;Θεραπεία|Terapia|Thérapie|Terapia|Therapie|Terapia|Terapia|Terapi",
+  "Friseur;Frisör;Friseurin|Hairdresser|Κομμωτήριο;Κομμωτής|Peluquería|Coiffeur|Parrucchiere|Kapper|Fryzjer|Cabeleireiro|Kuaför;Berber",
+  "Massage|Massage|Μασάζ|Masaje|Massage|Massaggio|Massage|Masaż|Massagem|Masaj",
+  // Familie, Schule, Feste
+  "Elternabend|Parents' evening|Συνάντηση γονέων|Reunión de padres|Réunion parents-profs|Riunione dei genitori|Ouderavond|Zebranie rodziców;Wywiadówka|Reunião de pais|Veli toplantısı",
+  "Elterngespräch|Parent-teacher meeting|Συνάντηση με τον δάσκαλο|Tutoría|Rendez-vous avec l'enseignant|Colloquio con gli insegnanti|Oudergesprek|Rozmowa z nauczycielem|Reunião com o professor|Öğretmen görüşmesi",
+  "Schule|School|Σχολείο|Colegio|École|Scuola|School|Szkoła|Escola|Okul",
+  "Kita;Kindergarten|Nursery|Παιδικός σταθμός|Guardería|Crèche|Asilo|Kinderopvang|Przedszkole|Creche|Kreş",
+  "Kita-Anmeldung|Nursery registration|Εγγραφή στον παιδικό σταθμό|Inscripción en la guardería|Inscription à la crèche|Iscrizione all'asilo|Aanmelding kinderopvang|Zapisy do przedszkola|Inscrição na creche|Kreş kaydı",
+  "Klassenfahrt|School trip|Σχολική εκδρομή|Excursión escolar|Voyage scolaire|Gita scolastica|Schoolreis|Wycieczka szkolna|Visita de estudo|Okul gezisi",
+  "Einschulung|First day of school|Πρώτη μέρα στο σχολείο|Primer día de colegio|Rentrée|Primo giorno di scuola|Eerste schooldag|Pierwszy dzień szkoły|Primeiro dia de escola|Okulun ilk günü",
+  "Nachhilfe|Tutoring|Φροντιστήριο|Clases particulares|Soutien scolaire|Ripetizioni|Bijles|Korepetycje|Explicações|Özel ders",
+  "Training|Training|Προπόνηση|Entrenamiento|Entraînement|Allenamento|Training|Trening|Treino|Antrenman",
+  "Geburtstag|Birthday|Γενέθλια|Cumpleaños|Anniversaire|Compleanno|Verjaardag|Urodziny|Aniversário|Doğum günü",
+  "Hochzeitstag|Wedding anniversary|Επέτειος γάμου|Aniversario de boda|Anniversaire de mariage|Anniversario di matrimonio|Trouwdag|Rocznica ślubu|Aniversário de casamento|Evlilik yıldönümü",
+  "Hochzeit|Wedding|Γάμος|Boda|Mariage|Matrimonio|Bruiloft|Ślub|Casamento|Düğün",
+  "Namenstag|Name day|Γιορτή;Ονομαστική γιορτή|Santo;Onomástica|Fête du prénom|Onomastico|Naamdag|Imieniny|Dia do santo|İsim günü",
+  "Mama;Mutter|Mum;Mom;Mother|Μαμά|Mamá|Maman|Mamma|Mama;Moeder|Mama|Mãe|Annem",
+  "Papa;Vater|Dad;Father|Μπαμπάς|Papá|Papa|Papà|Papa;Vader|Tata|Pai|Babam",
+  "Oma|Grandma;Granny|Γιαγιά|Abuela|Mamie;Grand-mère|Nonna|Oma|Babcia|Avó|Büyükannem",
+  "Opa|Grandad;Grandpa|Παππούς|Abuelo|Papi;Grand-père|Nonno|Opa|Dziadek|Avô|Dedem",
+  "Bruder|Brother|Αδερφός|Hermano|Frère|Fratello|Broer|Brat|Irmão|Erkek kardeşim",
+  "Schwester|Sister|Αδερφή|Hermana|Sœur|Sorella|Zus|Siostra|Irmã|Kız kardeşim",
+  "Weihnachten|Christmas|Χριστούγεννα|Navidad|Noël|Natale|Kerst;Kerstmis|Boże Narodzenie;Święta|Natal|Noel",
+  "Ostern|Easter|Πάσχα|Semana Santa;Pascua|Pâques|Pasqua|Pasen|Wielkanoc|Páscoa|Paskalya",
+  "Muttertag|Mother's Day|Γιορτή της μητέρας|Día de la Madre|Fête des mères|Festa della mamma|Moederdag|Dzień Matki|Dia da Mãe|Anneler Günü",
+  "Vatertag|Father's Day|Γιορτή του πατέρα|Día del Padre|Fête des pères|Festa del papà|Vaderdag|Dzień Ojca|Dia do Pai|Babalar Günü",
+  "Valentinstag|Valentine's Day|Αγίου Βαλεντίνου|San Valentín|Saint-Valentin|San Valentino|Valentijnsdag|Walentynki|Dia dos Namorados|Sevgililer Günü",
+  "Weihnachtsgeschenke|Christmas presents|Χριστουγεννιάτικα δώρα|Regalos de Navidad|Cadeaux de Noël|Regali di Natale|Kerstcadeaus|Prezenty świąteczne|Presentes de Natal|Noel hediyeleri",
+  // Auto, Ausweise
+  "Kfz-Versicherung;Autoversicherung|Car insurance|Ασφάλεια αυτοκινήτου|Seguro del coche|Assurance auto|Assicurazione auto|Autoverzekering|Ubezpieczenie samochodu|Seguro automóvel|Araç sigortası;Kasko",
+  "TÜV;Hauptuntersuchung;HU|MOT|ΚΤΕΟ|ITV|Contrôle technique|Revisione|APK|Przegląd techniczny|Inspeção|Araç muayenesi",
+  "Reifenwechsel;Reifen|Tyre change|Αλλαγή ελαστικών|Cambio de neumáticos|Changement de pneus|Cambio gomme|Bandenwissel|Wymiana opon|Troca de pneus|Lastik değişimi",
+  "Inspektion;Autoservice;Kundendienst|Car service|Σέρβις αυτοκινήτου;Σέρβις|Revisión del coche|Révision|Tagliando|Onderhoudsbeurt|Przegląd samochodu|Revisão do carro|Araç bakımı",
+  "Ölwechsel|Oil change|Αλλαγή λαδιών|Cambio de aceite|Vidange|Cambio olio|Olie verversen|Wymiana oleju|Mudança de óleo|Yağ değişimi",
+  "Werkstatt|Garage|Συνεργείο|Taller|Garage|Officina|Garage|Warsztat|Oficina|Servis",
+  "Kfz-Steuer|Car tax|Τέλη κυκλοφορίας|Impuesto de circulación|Taxe sur le véhicule|Bollo auto|Wegenbelasting|Podatek od samochodu|IUC|MTV",
+  "Führerschein|Driving licence|Δίπλωμα οδήγησης|Carné de conducir|Permis de conduire|Patente|Rijbewijs|Prawo jazdy|Carta de condução|Ehliyet",
+  "Personalausweis;Ausweis;Perso|ID card|Ταυτότητα|DNI|Carte d'identité|Carta d'identità|ID-kaart;Identiteitskaart|Dowód osobisty|Cartão de cidadão|Kimlik",
+  "Reisepass;Pass|Passport|Διαβατήριο|Pasaporte|Passeport|Passaporto|Paspoort|Paszport|Passaporte|Pasaport",
+  "Aufenthaltstitel;Aufenthaltserlaubnis|Residence permit|Άδεια διαμονής|Permiso de residencia|Titre de séjour|Permesso di soggiorno|Verblijfsvergunning|Karta pobytu|Autorização de residência|Oturma izni",
+  // Reisen
+  "Urlaub;Ferien|Holiday;Holidays;Vacation|Διακοπές|Vacaciones|Vacances;Congés|Vacanze;Ferie|Vakantie|Urlop;Wakacje|Férias|Tatil",
+  "Reise|Trip|Ταξίδι|Viaje|Voyage|Viaggio|Reis|Podróż|Viagem|Seyahat",
+  "Flug;Abflug|Flight|Πτήση|Vuelo|Vol|Volo|Vlucht|Lot|Voo|Uçuş",
+  "Check-in|Check-in|Check-in|Facturación|Enregistrement|Check-in|Inchecken|Odprawa|Check-in|Check-in",
+  "Hotel|Hotel|Ξενοδοχείο|Hotel|Hôtel|Hotel|Hotel|Hotel|Hotel|Otel",
+  "Weihnachtsurlaub;Weihnachtsferien|Christmas holiday;Christmas holidays;Christmas break|Χριστουγεννιάτικες διακοπές;Άδεια Χριστουγέννων|Vacaciones de Navidad|Vacances de Noël;Congés de Noël|Vacanze di Natale;Ferie di Natale|Kerstvakantie|Urlop świąteczny|Férias de Natal|Noel tatili;Yılbaşı izni",
+  "Sommerurlaub;Sommerferien|Summer holiday;Summer holidays|Καλοκαιρινές διακοπές|Vacaciones de verano|Vacances d'été|Vacanze estive|Zomervakantie|Wakacje letnie|Férias de verão|Yaz tatili",
+  "Osterferien|Easter holidays|Διακοπές του Πάσχα|Vacaciones de Semana Santa|Vacances de Pâques|Vacanze di Pasqua|Paasvakantie|Ferie wielkanocne|Férias da Páscoa|Paskalya tatili",
+  // Wohnen, Verträge, Geld
+  "Miete|Rent|Ενοίκιο|Alquiler|Loyer|Affitto|Huur|Czynsz|Renda|Kira",
+  "Strom;Stromvertrag;Stadtwerke;Energie|Electricity|Ρεύμα;ΔΕΗ|Luz|Électricité|Luce|Stroom;Energie|Prąd|Luz;Eletricidade|Elektrik",
+  "Gas|Gas|Φυσικό αέριο|Gas|Gaz|Gas|Gas|Gaz|Gás|Doğalgaz",
+  "Internet;Internetvertrag;DSL|Broadband;Internet|Ίντερνετ|Internet;Fibra|Internet;Box internet|Internet;Fibra|Internet|Internet|Internet|İnternet",
+  "Handyvertrag|Phone contract|Συμβόλαιο κινητού|Contrato del móvil|Forfait mobile|Contratto telefonico|Telefoonabonnement|Abonament komórkowy|Contrato do telemóvel|Hat sözleşmesi",
+  "Handy;Smartphone|Phone;Mobile|Κινητό|Móvil|Téléphone;Portable|Cellulare;Telefono|Telefoon;Mobiel|Telefon;Komórka|Telemóvel|Telefon",
+  "Fitnessstudio;Fitness;Gym|Gym|Γυμναστήριο|Gimnasio|Salle de sport|Palestra|Sportschool|Siłownia|Ginásio|Spor salonu",
+  "Versicherung|Insurance|Ασφάλεια|Seguro|Assurance|Assicurazione|Verzekering|Ubezpieczenie|Seguro|Sigorta",
+  "Krankenversicherung;Krankenkasse|Health insurance|Ασφάλεια υγείας|Seguro médico|Mutuelle|Assicurazione sanitaria|Zorgverzekering|Ubezpieczenie zdrowotne|Seguro de saúde|Sağlık sigortası",
+  "Haftpflicht;Haftpflichtversicherung|Liability insurance|Ασφάλεια αστικής ευθύνης|Seguro de responsabilidad civil|Responsabilité civile|Responsabilità civile|Aansprakelijkheidsverzekering|Ubezpieczenie OC|Seguro de responsabilidade civil|Sorumluluk sigortası",
+  "Hausrat;Hausratversicherung|Home contents insurance|Ασφάλεια οικοσκευής|Seguro de hogar|Assurance habitation|Assicurazione casa|Inboedelverzekering|Ubezpieczenie mieszkania|Seguro de recheio|Konut sigortası",
+  "Rechtsschutz;Rechtsschutzversicherung|Legal expenses insurance|Ασφάλεια νομικής προστασίας|Seguro de defensa jurídica|Protection juridique|Tutela legale|Rechtsbijstandverzekering|Ubezpieczenie ochrony prawnej|Seguro de proteção jurídica|Hukuksal koruma sigortası",
+  "Lebensversicherung|Life insurance|Ασφάλεια ζωής|Seguro de vida|Assurance vie|Assicurazione vita|Levensverzekering|Ubezpieczenie na życie|Seguro de vida|Hayat sigortası",
+  "Reiseversicherung;Auslandskrankenversicherung|Travel insurance|Ταξιδιωτική ασφάλεια|Seguro de viaje|Assurance voyage|Assicurazione viaggio|Reisverzekering|Ubezpieczenie turystyczne|Seguro de viagem|Seyahat sigortası",
+  "Steuererklärung;Steuer;Steuern|Tax return|Φορολογική δήλωση|Declaración de la renta|Déclaration d'impôts|Dichiarazione dei redditi|Belastingaangifte|Zeznanie podatkowe;PIT|IRS|Vergi beyannamesi",
+  "Rechnung|Bill|Λογαριασμός|Factura|Facture|Bolletta|Rekening|Rachunek|Fatura|Fatura",
+  "Kreditkarte|Credit card|Πιστωτική κάρτα|Tarjeta de crédito|Carte de crédit|Carta di credito|Creditcard|Karta kredytowa|Cartão de crédito|Kredi kartı",
+  "Girokarte;EC-Karte;Bankkarte;Debitkarte|Debit card;Bank card|Χρεωστική κάρτα|Tarjeta de débito|Carte bancaire|Bancomat;Carta di debito|Bankpas;Pinpas|Karta debetowa|Cartão de débito;Multibanco|Banka kartı",
+  "Kredit;Darlehen|Loan|Δάνειο|Préstamo|Prêt|Prestito|Lening|Kredyt;Pożyczka|Empréstimo|Kredi",
+  "Baufinanzierung;Immobilienkredit;Hypothek|Mortgage|Στεγαστικό δάνειο;Στεγαστικό|Hipoteca|Prêt immobilier|Mutuo|Hypotheek|Kredyt hipoteczny|Crédito habitação|Konut kredisi",
+  "Kündigung;Kündigen|Cancellation|Ακύρωση;Καταγγελία|Baja|Résiliation|Disdetta|Opzegging|Wypowiedzenie|Cancelamento|İptal",
+  "Umzug|Moving house;Move|Μετακόμιση|Mudanza|Déménagement|Trasloco|Verhuizing|Przeprowadzka|Mudança|Taşınma",
+  "Garantie|Warranty|Εγγύηση|Garantía|Garantie|Garanzia|Garantie|Gwarancja|Garantia|Garanti",
+  "Rücksendung;Retoure;Rückgabe|Return|Επιστροφή|Devolución|Retour|Reso|Retour|Zwrot|Devolução|İade",
+  "Zeitung|Newspaper|Εφημερίδα|Periódico|Journal|Giornale|Krant|Gazeta|Jornal|Gazete",
+  "Mitgliedschaft|Membership|Συνδρομή|Cuota de socio|Adhésion|Iscrizione|Lidmaatschap|Członkostwo|Quota de sócio|Üyelik",
+  "Waschmaschine|Washing machine|Πλυντήριο|Lavadora|Lave-linge|Lavatrice|Wasmachine|Pralka|Máquina de lavar|Çamaşır makinesi",
+  "Kühlschrank|Fridge|Ψυγείο|Nevera|Frigo|Frigorifero|Koelkast|Lodówka|Frigorífico|Buzdolabı",
+  "Fernseher|TV|Τηλεόραση|Televisión|Télé|Televisore|Televisie;Tv|Telewizor|Televisão|Televizyon",
+  "Laptop|Laptop|Λάπτοπ|Portátil|Ordinateur portable|Portatile|Laptop|Laptop|Portátil|Dizüstü bilgisayar",
+  "Klempner|Plumber|Υδραυλικός|Fontanero|Plombier|Idraulico|Loodgieter|Hydraulik|Canalizador|Tesisatçı",
+  "Elektriker|Electrician|Ηλεκτρολόγος|Electricista|Électricien|Elettricista|Elektricien|Elektryk|Eletricista|Elektrikçi",
+  "Handwerker|Tradesperson|Μάστορας|Técnico|Artisan|Tecnico|Klusjesman|Fachowiec|Técnico|Usta",
+  "Schornsteinfeger|Chimney sweep|Καπνοδοχοκαθαριστής|Deshollinador|Ramoneur|Spazzacamino|Schoorsteenveger|Kominiarz|Limpa-chaminés|Baca temizleyicisi",
+  "Lieferung|Delivery|Παράδοση|Entrega|Livraison|Consegna|Levering|Dostawa|Entrega|Teslimat",
+  // Vorlagen, die es nur in einer Sprache gibt (only/not in TEMPLATES) - ihre gespeicherten Titel, damit sie in jeder Sprache lesbar sind
+  "Kfz-Versicherung wechseln|Switch car insurance|Αλλαγή ασφάλειας αυτοκινήτου|Cambiar el seguro del coche|Changer d'assurance auto|Cambiare l'assicurazione auto|Van autoverzekering wisselen|Zmiana ubezpieczenia samochodu|Mudar de seguro automóvel|Araç sigortasını değiştir",
+  "Steuererklärung abgeben|Submit tax return|Υποβολή φορολογικής δήλωσης|Presentar la declaración de la renta|Déclarer ses impôts|Presentare la dichiarazione dei redditi|Belastingaangifte doen|Złożenie zeznania podatkowego|Entregar o IRS|Vergi beyannamesini ver",
+  "Elterngeld beantragen|Apply for parental allowance|Αίτηση για επίδομα μητρότητας|Solicitar la prestación por nacimiento|Demander l'allocation parentale|Richiedere l'assegno parentale|Ouderschapsuitkering aanvragen|Wniosek o zasiłek rodzicielski|Pedir o subsídio parental|Ebeveyn yardımı başvurusu",
+  "Elterngeld|Parental allowance|Επίδομα μητρότητας|Prestación por nacimiento|Allocation parentale|Assegno parentale|Ouderschapsuitkering|Zasiłek rodzicielski|Subsídio parental|Ebeveyn yardımı",
+  "Wohnsitz ummelden (Umzug)|Register your new address (move)|Δήλωση νέας διεύθυνσης (μετακόμιση)|Empadronarse en la nueva dirección (mudanza)|Déclarer sa nouvelle adresse (déménagement)|Cambio di residenza (trasloco)|Adreswijziging doorgeven (verhuizing)|Zameldowanie pod nowym adresem (przeprowadzka)|Alterar a morada (mudança)|Adres değişikliği bildirimi (taşınma)",
+  "Steuern & Abgaben|Taxes & fees|Φόροι & τέλη|Impuestos y tasas|Impôts et taxes|Tasse e imposte|Belastingen & heffingen|Podatki i opłaty|Impostos e taxas|Vergiler ve harçlar",
+  "Grundsteuer|Council tax;Property tax|ΕΝΦΙΑ|IBI|Taxe foncière|IMU|Gemeentelijke belastingen;OZB|Podatek od nieruchomości|IMI|Emlak vergisi",
+  // Ämter, Arbeit
+  "Bürgeramt;Bürgerbüro;Einwohnermeldeamt|Council office|ΚΕΠ|Ayuntamiento|Mairie|Anagrafe|Gemeente|Urząd miasta|Loja do Cidadão|Nüfus müdürlüğü",
+  "Ausländerbehörde|Immigration office|Υπηρεσία αλλοδαπών|Oficina de extranjería|Préfecture|Questura|IND|Urząd do spraw cudzoziemców|AIMA|Göç idaresi",
+  "Finanzamt|Tax office|Εφορία|Hacienda|Impôts|Agenzia delle Entrate|Belastingdienst|Urząd skarbowy|Finanças|Vergi dairesi",
+  "Vorstellungsgespräch|Job interview|Συνέντευξη εργασίας|Entrevista de trabajo|Entretien d'embauche|Colloquio di lavoro|Sollicitatiegesprek|Rozmowa kwalifikacyjna|Entrevista de emprego|İş görüşmesi",
+  "Bewerbung|Job application|Αίτηση εργασίας|Solicitud de empleo|Candidature|Candidatura|Sollicitatie|Aplikacja o pracę|Candidatura|İş başvurusu",
+  "Prüfung;Klausur|Exam|Εξέταση|Examen|Examen|Esame|Examen;Tentamen|Egzamin|Exame|Sınav",
+  "Meeting;Besprechung|Meeting|Συνάντηση;Σύσκεψη|Reunión|Réunion|Riunione|Vergadering|Spotkanie|Reunião|Toplantı",
+  "Termin|Appointment|Ραντεβού|Cita|Rendez-vous|Appuntamento|Afspraak|Wizyta|Marcação|Randevu"
+];
+// Vergleich ohne Groß/klein, Mehrfach-Leerzeichen und - nur in zweiter Stufe - ohne Akzente
+// (zuerst genau: portugiesisch "Avó" = Oma, "Avô" = Opa)
+function wordKey(s, plain) {
+  s = String(s).trim().toLowerCase().replace(/\s+/g, " ").replace(/[’`´]/g, "'");
+  return plain ? s.normalize("NFD").replace(/[̀-ͯ]/g, "") : s;
+}
+var WORD_INDEX = null;
+function wordIndex() {
+  if (WORD_INDEX) return WORD_INDEX;
+  WORD_INDEX = { exact: {}, plain: {}, groups: [] };
+  WORDS.forEach(function (line, gi) {
+    var g = {};
+    line.split("|").forEach(function (part, li) { g[WORD_LANGS[li]] = part.split(";"); });
+    WORD_INDEX.groups.push(g);
+    for (var L in g) g[L].forEach(function (w) {
+      var e = wordKey(w), p = wordKey(w, true);
+      if (!(e in WORD_INDEX.exact)) WORD_INDEX.exact[e] = gi;
+      if (!(p in WORD_INDEX.plain)) WORD_INDEX.plain[p] = gi;
+    });
+  });
+  return WORD_INDEX;
+}
+// "Zahnarzt" -> "Οδοντίατρος" (in der App-Sprache); unbekannt oder schon in der App-Sprache: unverändert
+function localWord(s) {
+  var idx = wordIndex(), e = wordKey(s), p = wordKey(s, true);
+  var gi = e in idx.exact ? idx.exact[e] : p in idx.plain ? idx.plain[p] : -1;
+  if (gi < 0) return s;
+  var own = idx.groups[gi][LANG];
+  // genau so schon in der App-Sprache: lassen. Sonst die Schreibweise der App-Sprache
+  // (spanisch "Médico" -> italienisch "Medico", griechisch ohne Betonung "Οδοντιατρος" -> "Οδοντίατρος")
+  if (!own || own.some(function (w) { return wordKey(w) === e; })) return s;
+  return own[0];
+}
+function escRx(x) { return x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+// Titel einer Frist in der App-Sprache (nur zum Anzeigen und Vorlesen)
+function localTitle(it) {
+  var s = it && it.title;
+  if (!s) return s || "";
+  var cur = TPL_TEXT[LANG] && TPL_TEXT[LANG][it.tpl];
+  if (cur && it.tpl !== "eigene" && it.tpl !== "meine") {
+    var langs = [LANG].concat(Object.keys(TPL_TEXT).filter(function (L) { return L !== LANG; }));
+    // 1. Titel ohne eigenen Teil: "Urlaubstage" / "Days off", "Zahnarzt-Kontrolle" / "Dental check-up"
+    for (var i = 0; i < langs.length; i++) {
+      var x = TPL_TEXT[langs[i]][it.tpl];
+      if (!x) continue;
+      if (x.name0 && s === x.name0) return cur.name0 || cur.title || s;
+      if (!x.name0 && x.title && s === x.title) return cur.title || s;
+    }
+    // 2. Vorlage mit eigenem Teil: "Arzttermin – {what}". Muster mit festem Text zuerst, das nackte "{what}" passt auf alles.
+    var bare = false;
+    for (var j = 0; j < langs.length; j++) {
+      var y = TPL_TEXT[langs[j]][it.tpl];
+      if (!y || !y.name || y.name.indexOf("{what}") < 0 || !cur.name) continue;
+      if (y.name === "{what}") { bare = true; continue; }
+      var parts = y.name.split("{what}"), m = new RegExp("^" + escRx(parts[0]) + "(.+?)" + escRx(parts[1] || "") + "$").exec(s);
+      if (m) return cur.name.replace("{what}", localWord(m[1]));
+    }
+    if (bare && cur.name === "{what}") return localWord(s);
+  }
+  return localWord(s);
+}

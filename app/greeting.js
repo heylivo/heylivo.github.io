@@ -73,44 +73,9 @@
   var tried = false;      // automatisches Sprechen nur einmal pro Öffnen der App
   var waiting = false;    // Browser hat blockiert: spricht beim ersten Tipp
 
-  // Titel von Vorlagen-Fristen in der aktuellen Sprache vorlesen: "Urlaub – Mallorca" wird auf Englisch "Holiday – Mallorca".
-  // Gespeichert ist der Titel in der Sprache, in der die Frist angelegt wurde; hier wird nur der Vorlagen-Teil übersetzt.
-  // Selbst getippte oder gesprochene Freitexte (z. B. "Elternabend") und Namen bleiben, wie sie sind.
-  function escRx(x) { return x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
-  function tplTitleSpoken(it) {
-    var cur = typeof TPL_TEXT !== "undefined" && TPL_TEXT[LANG] && TPL_TEXT[LANG][it.tpl];
-    if (!cur) return it.title;
-    for (var L in TPL_TEXT) {
-      var x = L !== LANG && TPL_TEXT[L][it.tpl];
-      if (!x) continue;
-      if (x.name0 && it.title === x.name0) return cur.name0 || it.title;
-      if (x.name && x.name.indexOf("{what}") > -1 && cur.name) {
-        var parts = x.name.split("{what}"), m = new RegExp("^" + escRx(parts[0]) + "(.+?)" + escRx(parts[1] || "") + "$").exec(it.title);
-        if (m) return cur.name.replace("{what}", m[1]);
-      }
-    }
-    return it.title;
-  }
-
-  // Ein-Wort-Titel, die man oft selbst tippt: Bei "Urlaubstage" ist der Titel freier Text ("{what}"), meist nur "Urlaub".
-  // Das Wort wird in der aktuellen Sprache gesprochen. Erstes Wort je Sprache = so spricht Livo es, die weiteren werden nur erkannt.
-  var WORDS = [
-    { de: ["Urlaub", "Ferien"], en: ["Holiday", "Holidays", "Vacation"], el: ["Διακοπές"], es: ["Vacaciones"],
-      fr: ["Vacances", "Congés"], it: ["Vacanze", "Ferie"], nl: ["Vakantie"], pl: ["Urlop", "Wakacje"],
-      pt: ["Férias"], tr: ["Tatil"] }
-  ];
-  function low(s) { return String(s).trim().toLowerCase(); }
-  function spokenTitle(it) {
-    var s = tplTitleSpoken(it);
-    if (s !== it.title) return s;
-    var want = low(it.title);
-    for (var i = 0; i < WORDS.length; i++) {
-      var w = WORDS[i], own = w[LANG];
-      if (!own) continue;
-      for (var L in w) if (w[L].some(function (x) { return low(x) === want; })) return L === LANG ? it.title : own[0];
-    }
-    return it.title;
-  }
+  // Titel in der App-Sprache vorlesen - dieselbe Übersetzung wie auf den Karten (localTitle in templates.js):
+  // "Arzttermin – Zahnarzt" wird auf Griechisch "Γιατρός – Οδοντίατρος".
+  function spokenTitle(it) { return typeof localTitle === "function" ? localTitle(it) : it.title; }
 
   function dueItems() { return sortedItems().filter(function (it) { return status(it).days <= 7; }); }
 
@@ -119,8 +84,8 @@
     var due = dueItems();
     if (!due.length) return hello + " " + t("today.good") + " " + t("today.goodText");
     var parts = due.slice(0, MAX).map(function (it) {
-      // "Urlaub – Mallorca": den Gedankenstrich nicht mitsprechen lassen
-      var title = spokenTitle(it).replace(/\s+[–—-]\s+/g, " ").replace(/[.:;!?]+$/, "");
+      // "Arzttermin – Zahnarzt": statt Gedankenstrich eine kurze Sprechpause (Komma)
+      var title = spokenTitle(it).replace(/\s+[–—-]\s+/g, ", ").replace(/[.:;!?]+$/, "");
       return title + " " + whenSpoken(it);
     });
     var rest = due.length - MAX;

@@ -624,7 +624,7 @@ function card(it) {
   if (it.tpl === "meine" && MY_CAT.cat) sub = MY_CAT.cat + " · " + sub; // eigene Kategorie, z. B. "George Kalender"
   return '<button type="button" class="card st-' + s.key + '" data-open="' + it.id + '">' +
     icoBox(it) +
-    '<span class="txt"><b>' + esc(it.title) + '</b><small>' + esc(sub) + '</small></span>' +
+    '<span class="txt"><b>' + esc(localTitle(it)) + '</b><small>' + esc(sub) + '</small></span>' +
     '<span class="pill">' + esc(pillText(s)) + '</span><span class="chev" aria-hidden="true">›</span></button>';
 }
 function emptyHTML() {
@@ -987,7 +987,7 @@ function clashHTML(it) {
     return a < d && c < b;
   });
   if (!list.length) return "";
-  return '<p class="clash">' + esc(t("clash", { list: list.map(function (o) { return quote(o.title) + " (" + o.time + ")"; }).join(", ") })) + '</p>';
+  return '<p class="clash">' + esc(t("clash", { list: list.map(function (o) { return quote(localTitle(o)) + " (" + o.time + ")"; }).join(", ") })) + '</p>';
 }
 // Bestätigen und Bearbeiten: Hinweis beim Tippen aktualisieren
 function wireClash(form, base) {
@@ -1004,7 +1004,7 @@ function wireClash(form, base) {
 
 function itemFormHTML(it, opts) {
   return '<form id="frm" novalidate>' + (opts.intro || "") +
-    '<label class="field"><span>' + t("form.what") + '</span><input name="title" type="text" value="' + esc(it.title) + '"></label>' +
+    '<label class="field"><span>' + t("form.what") + '</span><input name="title" type="text" value="' + esc(localTitle(it)) + '"></label>' +
     '<label class="field"><span>' + (it.end ? t("form.from") : opts.dateLabel || t("form.due")) + '</span><input name="due" type="date" value="' + esc(it.due) + '"></label>' +
     // Zeitraum: letzter Tag statt Uhrzeit
     (it.end ? '<label class="field"><span>' + t("form.until") + '</span><input name="end" type="date" value="' + esc(it.end) + '"></label>' : "") +
@@ -1033,7 +1033,8 @@ function readItemForm(form, it) {
   if (timeEnd === null) return false;
   var rep = readRepeat(form);
   if (!rep) return false;
-  it.title = title;
+  // Das Feld zeigt den Titel in der App-Sprache; unverändert gelassen bleibt der gespeicherte Titel, wie er war
+  if (title !== localTitle(it)) it.title = title;
   it.due = due;
   if (end) it.end = end;
   it.time = time;
@@ -1141,7 +1142,7 @@ function showFollow(it, list, okText) {
   followNow = { item: it, list: list, ok: okText };
   document.getElementById("toast").hidden = true; // eine alte Meldung darf die Vorschläge nicht verdecken
   openSheet('<h3>' + t("saved.plain") + '</h3>' +
-    '<p class="fsaved">' + esc(it.title) + " · " + esc(t("dl.remind")) + " " + esc(remindText(it)) + '</p>' +
+    '<p class="fsaved">' + esc(localTitle(it)) + " · " + esc(t("dl.remind")) + " " + esc(remindText(it)) + '</p>' +
     '<div class="follow-head">' + ico("lightbulb") + ' ' + esc(t("follow.head")) + '</div>' +
     list.map(followCardHTML).join("") +
     '<button type="button" class="btn light" data-act="followDone">' + t("follow.done") + '</button>');
@@ -1263,7 +1264,7 @@ function showItem(id) {
   if (!it) return;
   var s = status(it), tp = find(TEMPLATES, it.tpl), hint = tp ? tplHint(tp) : "";
   var main = repeats(it) ? t("done.next") : it.renew ? t("done.renew") : t("done");
-  openSheet('<div class="st-' + s.key + '"><div class="d-head">' + icoBox(it) + '<div><h3>' + esc(it.title) + '</h3>' +
+  openSheet('<div class="st-' + s.key + '"><div class="d-head">' + icoBox(it) + '<div><h3>' + esc(localTitle(it)) + '</h3>' +
     '<span class="pill">' + esc(pillText(s)) + '</span></div></div>' +
     '<dl><dt>' + t(it.end ? "dl.range" : "dl.due") + '</dt><dd>' + esc(dueText(it)) + '</dd>' +
     '<dt>' + t("dl.remind") + '</dt><dd>' + esc(it.lead ? t("dl.remindVal", { n: it.lead, x: remindText(it) }) : t("dl.remindDay") + " (" + remindText(it) + ")") + '</dd>' +
@@ -1329,7 +1330,7 @@ function showEdit(id, renewing) {
 async function removeItem(id) {
   var it = find(items, id);
   if (!it) return;
-  if (!confirm(t("confirm.delete", { title: it.title }))) return;
+  if (!confirm(t("confirm.delete", { title: localTitle(it) }))) return;
   try {
     await deleteItem(id);
     closeSheet(); render();
@@ -1361,7 +1362,7 @@ function shareLink(it, via) {
   return "https://heylivo.com/app/?" + q + "&l=" + it.lead + (it.tpl && it.tpl !== "eigene" && it.tpl !== "meine" ? "&tpl=" + it.tpl : "") + "&von=" + via;
 }
 function shareText(it, via) {
-  return "📅 " + it.title + " – " + t("card.due", { x: dueText(it) }) + "\n\n" + t("share.save") + "\n" + shareLink(it, via);
+  return "📅 " + localTitle(it) + " – " + t("card.due", { x: dueText(it) }) + "\n\n" + t("share.save") + "\n" + shareLink(it, via);
 }
 function showShare(id) {
   var it = find(items, id);
@@ -1415,7 +1416,7 @@ function showIncoming(it) {
   var have = items.some(function (x) { return x.title === it.title && x.due === it.due && (x.time || "") === it.time; });
   var past = it.due < toISO(today());
   openSheet('<p class="muted">' + esc(t("in.title")) + '</p>' +
-    '<div class="d-head">' + icoBox(it) + '<div><h3>' + esc(it.title) + '</h3></div></div>' +
+    '<div class="d-head">' + icoBox(it) + '<div><h3>' + esc(localTitle(it)) + '</h3></div></div>' +
     '<dl><dt>' + t("dl.due") + '</dt><dd>' + esc(dueText(it)) + '</dd>' +
     (past ? "" : '<dt>' + t("dl.remind") + '</dt><dd>' + esc(t("dl.remindVal", { n: it.lead, x: remindText(it) })) + '</dd>') +
     (repeats(it) ? '<dt>' + t("dl.every") + '</dt><dd>' + esc(everyText(it)) + '</dd>' : "") + '</dl>' +
