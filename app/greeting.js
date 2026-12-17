@@ -216,7 +216,9 @@
   // Öffnen (showGreeting), damit sie beim Tippen sofort spielt - Safari erlaubt Ton nur direkt beim Tippen.
   // Klappt es nicht (offline, Funktion oder Schlüssel fehlt, Grenze erreicht, länger als CLOUD_WAIT), spricht wie
   // bisher die Stimme des Browsers; nach einem Fehler in dieser Sitzung nur noch sie.
-  var CLOUD = { de: 1, en: 1 }, CLOUD_WAIT = 2500, TTS_CACHE = "livo-tts-1", TTS_KEEP = 20;
+  // TTS_CACHE hochzählen, wenn sich eine Stimme in supabase/functions/speak ändert (alte Ansagen sonst im Gerät)
+  var CLOUD = { de: 1, en: 1 }, CLOUD_WAIT = 2500, TTS_CACHE = "livo-tts-2", TTS_KEEP = 20;
+  try { caches.delete("livo-tts-1"); } catch (e) {} // Englisch war bis 17.12. Sonia statt Emma
   var cloudJobs = {}, cloudReady = {}, cloudOff = false, cloudAudio = null, gen = 0;
   function cloudOn() {
     return !!CLOUD[LANG] && !cloudOff && typeof sb !== "undefined" && !!sb && !(typeof DEMO !== "undefined" && DEMO) && typeof Audio === "function";

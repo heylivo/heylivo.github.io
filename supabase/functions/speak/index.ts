@@ -20,10 +20,12 @@ const supabase = createClient(Deno.env.get('SUPABASE_URL') ?? '', Deno.env.get('
 const KEY = Deno.env.get('AZURE_SPEECH_KEY') ?? '';
 const REGION = (Deno.env.get('AZURE_SPEECH_REGION') ?? 'germanywestcentral').trim().toLowerCase();
 
-// Stimmen aus den Videos. Tempo wie in der App gewählt (Deutsch 1,1 = +10 %).
+// Stimmen aus den Videos (LuvVoice): Deutsch Seraphina, Englisch Emma - beide als Multilingual-Stimme,
+// die mit <lang> fest auf die Sprache gestellt wird. Tempo wie in der App gewählt (Deutsch 1,1 = +10 %).
+// multi: nur Multilingual-Stimmen kennen <lang>; bei anderen Stimmen lehnt Azure es ab.
 const VOICES = {
-  de: { lang: 'de-DE', voice: 'de-DE-SeraphinaMultilingualNeural', rate: '+10%' },
-  en: { lang: 'en-GB', voice: 'en-GB-SoniaNeural', rate: '0%' }
+  de: { lang: 'de-DE', voice: 'de-DE-SeraphinaMultilingualNeural', rate: '+10%', multi: true },
+  en: { lang: 'en-US', voice: 'en-US-EmmaMultilingualNeural', rate: '0%', multi: true }
 };
 const MAX_LEN = 600, MAX_PER_HOUR = 30, MAX_CHARS_PER_HOUR = 6000;
 const used = new Map(); // Nutzer -> { hour, n, chars }
@@ -57,8 +59,9 @@ Deno.serve(async (req) => {
   used.set(user, { hour, n: cur.n + 1, chars: cur.chars + text.length });
   if (used.size > 5000) used.clear();
 
+  const inner = `<prosody rate="${v.rate}">${xml(text)}</prosody>`;
   const ssml = `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="${v.lang}">` +
-    `<voice name="${v.voice}"><lang xml:lang="${v.lang}"><prosody rate="${v.rate}">${xml(text)}</prosody></lang></voice></speak>`;
+    `<voice name="${v.voice}">${v.multi ? `<lang xml:lang="${v.lang}">${inner}</lang>` : inner}</voice></speak>`;
   try {
     const res = await fetch(`https://${REGION}.tts.speech.microsoft.com/cognitiveservices/v1`, {
       method: 'POST',
