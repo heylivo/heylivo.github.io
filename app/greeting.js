@@ -210,9 +210,75 @@
   }
   if (canSpeak) window.speechSynthesis.getVoices(); // Laden der Stimmen gleich beim Start anstoßen
 
+  // Server-Stimme für Deutsch und Englisch: die Stimme aus den heylivo-Videos (Microsoft Azure über die
+  // Supabase-Funktion "speak", supabase/functions/speak). Die Ansage kommt als MP3, die letzten TTS_KEEP Ansagen
+  // bleiben auf dem Gerät (Cache "livo-tts"), dieselbe Ansage wird also nicht neu geholt. Geholt wird schon beim
+  // Öffnen (showGreeting), damit sie beim Tippen sofort spielt - Safari erlaubt Ton nur direkt beim Tippen.
+  // Klappt es nicht (offline, Funktion oder Schlüssel fehlt, Grenze erreicht, länger als CLOUD_WAIT), spricht wie
+  // bisher die Stimme des Browsers; nach einem Fehler in dieser Sitzung nur noch sie.
+  var CLOUD = { de: 1, en: 1 }, CLOUD_WAIT = 2500, TTS_CACHE = "livo-tts-1", TTS_KEEP = 20;
+  var cloudJobs = {}, cloudReady = {}, cloudOff = false, cloudAudio = null, gen = 0;
+  function cloudOn() {
+    return !!CLOUD[LANG] && !cloudOff && typeof sb !== "undefined" && !!sb && !(typeof DEMO !== "undefined" && DEMO) && typeof Audio === "function";
+  }
+  function cloudId(text) { return location.origin + "/livo-tts/" + LANG + "/" + encodeURIComponent(text); }
+  // Ansage holen - Promise auf das MP3 (Blob) oder null
+  function cloudFetch(text) {
+    if (!cloudOn()) return Promise.resolve(null);
+    var id = cloudId(text);
+    if (!cloudJobs[id]) cloudJobs[id] = cloudLoad(id, text).then(
+      function (blob) { if (blob) cloudReady[id] = blob; return blob; },
+      function () { cloudOff = true; return null; });
+    return cloudJobs[id];
+  }
+  async function cloudLoad(id, text) {
+    var cache = null;
+    try { cache = await caches.open(TTS_CACHE); var hit = await cache.match(id); if (hit) return await hit.blob(); } catch (e) { cache = null; }
+    var s = await sb.auth.getSession(), token = s.data.session && s.data.session.access_token;
+    if (!token) return null;
+    var res = await fetch(SUPABASE_URL + "/functions/v1/speak", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: SUPABASE_KEY, Authorization: "Bearer " + token },
+      body: JSON.stringify({ text: text, lang: LANG })
+    });
+    if (!res.ok) throw new Error("speak " + res.status);
+    var blob = await res.blob();
+    if (!blob.size) throw new Error("speak: leer");
+    if (cache) try {
+      await cache.put(id, new Response(blob, { headers: { "Content-Type": "audio/mpeg" } }));
+      var keys = await cache.keys();
+      for (var i = 0; i < keys.length - TTS_KEEP; i++) await cache.delete(keys[i]); // älteste zuerst
+    } catch (e) {}
+    return blob;
+  }
+  function playCloud(blob, onBlocked) {
+    var url = URL.createObjectURL(blob), a = new Audio(url), done = false;
+    cloudAudio = a;
+    function end() { if (done) return; done = true; if (cloudAudio === a) cloudAudio = null; URL.revokeObjectURL(url); paint(); }
+    a.onplaying = function () { waiting = false; paint(); };
+    a.onpause = end;
+    a.onended = end;
+    a.onerror = function () { var was = !done; end(); if (was) speakBrowser(onBlocked); }; // Datei kaputt: Browser-Stimme
+    var p = a.play();
+    if (p && p.catch) p.catch(function (err) {
+      if (done) return;
+      end();
+      if (err && err.name === "NotAllowedError") { if (onBlocked) onBlocked(); } // erst nach einem Tipp
+      else speakBrowser(onBlocked);
+    });
+    paint();
+  }
+  // alles anhalten - auch eine Ansage, die gerade noch geladen wird (gen)
+  function stopAll() {
+    gen++;
+    if (canSpeak) window.speechSynthesis.cancel();
+    if (cloudAudio) { var a = cloudAudio; cloudAudio = null; try { a.pause(); } catch (e) {} }
+  }
+  function busy() { return (canSpeak && window.speechSynthesis.speaking) || !!cloudAudio; }
+
   function paint() {
     if (!curBtn) return;
-    var on = canSpeak && window.speechSynthesis.speaking;
+    var on = busy();
     curBtn.classList.toggle("on", on);
     curBtn.classList.toggle("wait", waiting && !on);
     curBtn.setAttribute("aria-pressed", on ? "true" : "false");
@@ -220,7 +286,26 @@
 
   // onBlocked: wird gerufen, wenn der Browser das Sprechen ohne Tipp verweigert
   function speak(onBlocked) {
+    stopAll();
+    var text = greetingText(), my = gen;
+    function browser() { whenVoices(function () { if (my === gen) speakBrowser(onBlocked); }); }
+    if (!cloudOn()) return browser();
+    var ready = cloudReady[cloudId(text)];
+    if (ready) return playCloud(ready, onBlocked); // schon geladen: sofort, noch im Tipp
+    var settled = false;
+    var timer = setTimeout(function () { if (!settled) { settled = true; browser(); } }, CLOUD_WAIT);
+    cloudFetch(text).then(function (blob) {
+      if (settled) return;
+      settled = true; clearTimeout(timer);
+      if (my !== gen) return; // inzwischen angehalten oder neu gestartet
+      if (blob) playCloud(blob, onBlocked); else browser();
+    });
+  }
+
+  // Stimme des Browsers (alle anderen Sprachen, und Ersatz für die Server-Stimme)
+  function speakBrowser(onBlocked) {
     var synth = window.speechSynthesis, started = false, text = greetingText();
+    if (!canSpeak) return;
     synth.cancel();
     var u = new SpeechSynthesisUtterance(text);
     u.lang = LOCALE || LANG;
@@ -255,7 +340,7 @@
   function autoSpeak() {
     if (tried || !canSpeak || !dueItems().length) return; // ohne anstehende Fristen bleibt Livo still
     tried = true;
-    whenVoices(function () { speak(waitForTap); });
+    speak(waitForTap);
   }
 
   var SVG_MIC = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
@@ -274,17 +359,17 @@
     var btn = ctl.querySelector(".livo-greet-btn"), mic = ctl.querySelector(".livo-greet-mic");
     curBtn = btn;
     if (btn) btn.addEventListener("click", function () {
-      var synth = window.speechSynthesis;
       waiting = false;
-      if (synth.speaking) { synth.cancel(); paint(); return; }
-      whenVoices(function () { speak(null); }); // fast immer sofort: die Stimmen sind beim Tippen längst geladen
+      if (busy()) { stopAll(); paint(); return; }
+      speak(null); // Server-Stimme ist meist schon geladen, Browser-Stimmen sowieso
     });
     mic.addEventListener("click", function () {
-      if (canSpeak) window.speechSynthesis.cancel(); // Livo hört zu - nicht gleichzeitig sprechen
+      stopAll(); // Livo hört zu - nicht gleichzeitig sprechen
       if (typeof canEdit === "function" && !canEdit()) return showPlus();
       showVoice();
     });
     paint();
+    if (dueItems().length) cloudFetch(greetingText()); // Server-Stimme vorladen (Deutsch, Englisch)
     autoSpeak();
   }
 

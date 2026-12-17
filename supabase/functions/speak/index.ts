@@ -1,0 +1,100 @@
+// heylivo: die Ansage "Livo begrüßt dich" (app/greeting.js) mit der Stimme aus den heylivo-Videos sprechen -
+// Microsoft Azure Speech, nur Deutsch und Englisch. Die Videos wurden mit LuvVoice vertont, das dieselben
+// Microsoft-Stimmen nutzt. Alle anderen Sprachen spricht weiter die Stimme des Browsers.
+//
+// - Die App schickt nur den Ansagetext ("Guten Morgen! Das steht an: …") und die Sprache, keine Konto-Kennung.
+//   Antwort: MP3. Die App speichert die letzten Ansagen auf dem Gerät und holt dieselbe Ansage nicht neu.
+// - Schlüssel als Secrets in Supabase (Edge Functions -> Secrets): AZURE_SPEECH_KEY (KEY 1 der Azure-Ressource
+//   "Speech services", Tarif Free F0) und AZURE_SPEECH_REGION (germanywestcentral = Frankfurt; West Europe nahm Ende 2026 keine neuen Kunden an).
+// - "Verify JWT with legacy secret" AUS: die Funktion prüft selbst, ob ein angemeldeter heylivo-Nutzer fragt
+//   (auch anonym) - wie send-reminders und translate.
+// - Grenzen, damit niemand das kostenlose Azure-Kontingent leert: 600 Zeichen je Ansage, je Nutzer 30 Ansagen
+//   und 6000 Zeichen pro Stunde (je Server-Instanz).
+// - Fehlt der Schlüssel oder antwortet Azure nicht, meldet die Funktion einen Fehler und die App spricht mit der
+//   Browser-Stimme - Livo verstummt nie.
+// @ts-nocheck
+
+import { createClient } from 'npm:@supabase/supabase-js@2';
+
+const supabase = createClient(Deno.env.get('SUPABASE_URL') ?? '', Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? '');
+const KEY = Deno.env.get('AZURE_SPEECH_KEY') ?? '';
+const REGION = (Deno.env.get('AZURE_SPEECH_REGION') ?? 'germanywestcentral').trim().toLowerCase();
+
+// Stimmen aus den Videos. Tempo wie in der App gewählt (Deutsch 1,1 = +10 %).
+const VOICES = {
+  de: { lang: 'de-DE', voice: 'de-DE-SeraphinaMultilingualNeural', rate: '+10%' },
+  en: { lang: 'en-GB', voice: 'en-GB-SoniaNeural', rate: '0%' }
+};
+const MAX_LEN = 600, MAX_PER_HOUR = 30, MAX_CHARS_PER_HOUR = 6000;
+const used = new Map(); // Nutzer -> { hour, n, chars }
+
+const CORS = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type',
+  'Access-Control-Allow-Methods': 'POST, OPTIONS'
+};
+
+Deno.serve(async (req) => {
+  if (req.method === 'OPTIONS') return new Response('ok', { headers: CORS });
+  if (req.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
+  if (!KEY) return json({ error: 'Speech is not configured.' }, 503);
+
+  const user = await userId(req);
+  if (!user) return json({ error: 'Not signed in.' }, 401);
+
+  let body;
+  try { body = await req.json(); } catch { return json({ error: 'Bad request.' }, 400); }
+  const v = VOICES[String(body?.lang || '').toLowerCase()];
+  if (!v) return json({ error: 'Unsupported language.' }, 400);
+  const text = String(body?.text ?? '').replace(/\s+/g, ' ').trim();
+  if (!text) return json({ error: 'No text.' }, 400);
+  if (text.length > MAX_LEN) return json({ error: 'Text too long.' }, 400);
+
+  const hour = Math.floor(Date.now() / 3600000);
+  const u = used.get(user);
+  const cur = u && u.hour === hour ? u : { hour, n: 0, chars: 0 };
+  if (cur.n + 1 > MAX_PER_HOUR || cur.chars + text.length > MAX_CHARS_PER_HOUR) return json({ error: 'Too many requests, try again later.' }, 429);
+  used.set(user, { hour, n: cur.n + 1, chars: cur.chars + text.length });
+  if (used.size > 5000) used.clear();
+
+  const ssml = `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="${v.lang}">` +
+    `<voice name="${v.voice}"><lang xml:lang="${v.lang}"><prosody rate="${v.rate}">${xml(text)}</prosody></lang></voice></speak>`;
+  try {
+    const res = await fetch(`https://${REGION}.tts.speech.microsoft.com/cognitiveservices/v1`, {
+      method: 'POST',
+      headers: {
+        'Ocp-Apim-Subscription-Key': KEY,
+        'Content-Type': 'application/ssml+xml',
+        'X-Microsoft-OutputFormat': 'audio-24khz-48kbitrate-mono-mp3',
+        'User-Agent': 'heylivo'
+      },
+      body: ssml
+    });
+    if (!res.ok) {
+      console.error('Azure', res.status, await res.text().catch(() => ''));
+      return json({ error: `Azure error ${res.status}` }, 502);
+    }
+    return new Response(await res.arrayBuffer(), { headers: { ...CORS, 'Content-Type': 'audio/mpeg', 'Cache-Control': 'no-store' } });
+  } catch (e) {
+    console.error(e);
+    return json({ error: 'Speech failed.' }, 502);
+  }
+});
+
+// Wer fragt? Das Token der App-Sitzung bei Supabase prüfen (auch anonyme Konten); ohne gültige Sitzung: ''
+async function userId(req) {
+  const token = (req.headers.get('Authorization') ?? '').replace(/^Bearer\s+/i, '');
+  if (!token || !token.includes('.')) return '';
+  try {
+    const { data, error } = await supabase.auth.getUser(token);
+    return !error && data?.user?.id ? data.user.id : '';
+  } catch { return ''; }
+}
+
+function xml(s) {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
+}
+
+function json(data, status = 200) {
+  return new Response(JSON.stringify(data), { status, headers: { ...CORS, 'Content-Type': 'application/json' } });
+}

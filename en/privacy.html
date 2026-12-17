@@ -57,8 +57,9 @@
   <p>You can turn notifications off at any time in your browser or device settings. If you sign out of the app on a device, we delete the entry for that device. If a push service reports an address as invalid, we delete it as well.</p>
   <p>Legal basis: performance of the user agreement at your request (Art. 6(1)(b) GDPR). You give permission for notifications in your browser and can withdraw it there at any time.</p>
 
-  <h2>6. Voice input "Hey Livo"</h2>
+  <h2>6. Voice input "Hey Livo" and spoken greeting</h2>
   <p>When you speak a deadline, the speech recognition of your browser or operating system turns it into text, for example Google in Chrome, Apple in Safari or Microsoft in Edge. That provider's privacy terms apply to this. You allow access to the microphone in your browser. heylivo only receives the recognised text and works out the type, date and time of the deadline directly in the app. Only the deadline you confirm is saved. You can also type the sentence instead.</p>
+  <p><strong>Spoken greeting:</strong> When you open the app, Livo reads out which deadlines are coming up; with the speaker button you can repeat or stop it. In German and English, Microsoft creates this greeting with the voice from our videos (Azure AI Speech, Microsoft Ireland Operations Ltd., Ireland; data centre in Germany, Frankfurt). For this, our server function at Supabase sends only the text of the greeting, that is the names and due dates of the upcoming deadlines, without your account ID or any other details. The app keeps the finished greetings in your browser's storage so the same greeting does not have to be created again. In the other languages, and if the service cannot be reached, your browser's or operating system's speech output speaks. Depending on the device, it may also send the text to its provider, for example Microsoft for Edge's online voices or Google for Chrome; their privacy terms apply. Legal basis: performance of the user agreement (Art. 6(1)(b) GDPR).</p>
 
   <h2>7. Livo Plus and payment</h2>
   <p>You buy Livo Plus on the payment page of Stripe (Stripe Payments Europe, Ltd., Ireland). Stripe processes your payment data. We never see or store your full card number. Stripe tells us whether the payment was successful, which account it is for, the email address given with the payment and an identifier of the checkout. We store these details together with the term of Livo Plus with Supabase.</p>
@@ -80,6 +81,7 @@
     <li>the language you have chosen,</li>
     <li>which notices you have closed,</li>
     <li>translations of the names of your deadlines if you use the app in another language (see section 3),</li>
+    <li>the most recently created spoken greetings, at most 20 (see section 6),</li>
     <li>a service worker that makes the app installable and shows the reminders. It does not cache any pages or deadlines.</li>
   </ul>
   <p>This storage is strictly necessary for the service you have requested and therefore does not require consent (Art. 5(3) ePrivacy Directive). If you clear your browser data, the session is gone. You can get back to a secured account with "Sign in".</p>
@@ -92,6 +94,7 @@
     <li>Resend, Inc. (USA): sending the emails with the codes and the notices about the end of the trial</li>
     <li>Stripe Payments Europe, Ltd. (Ireland): payments for Livo Plus</li>
     <li>DeepL SE (Germany): translating the names of deadlines if you use the app in another language (see section 3)</li>
+    <li>Microsoft Ireland Operations Ltd. (Ireland): creating the spoken greeting in German and English (Azure AI Speech, data centre in Germany, Frankfurt, see section 6)</li>
     <li>ManyChat, Inc. (USA): automatic direct messages on Instagram during promotions, for example sending promo codes</li>
     <li>push services of browser and operating system providers (for example Google, Apple, Mozilla, Microsoft): delivery of the encrypted reminders</li>
     <li>Spaceship, Inc. (USA): domain and DNS of heylivo.com and forwarding of emails to our address</li>

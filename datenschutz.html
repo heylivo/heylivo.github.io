@@ -57,8 +57,9 @@
   <p>Sie können die Benachrichtigungen jederzeit in den Einstellungen Ihres Browsers oder Geräts ausschalten. Melden Sie sich in der App auf einem Gerät ab, löschen wir den Eintrag für dieses Gerät. Meldet der Push-Dienst eine Adresse als ungültig, löschen wir sie ebenfalls.</p>
   <p>Rechtsgrundlage: Erfüllung des Nutzungsvertrags auf Ihren Wunsch (Art. 6 Abs. 1 lit. b DSGVO). Die Erlaubnis für Benachrichtigungen erteilen Sie in Ihrem Browser und können sie dort jederzeit zurücknehmen.</p>
 
-  <h2>6. Spracheingabe „Hey Livo“</h2>
+  <h2>6. Spracheingabe „Hey Livo“ und Sprachansage</h2>
   <p>Wenn Sie eine Frist sprechen, übernimmt die Spracherkennung Ihres Browsers oder Betriebssystems die Umwandlung in Text, zum Beispiel Google bei Chrome, Apple bei Safari oder Microsoft bei Edge. Dafür gelten die Datenschutzbestimmungen dieses Anbieters. Den Zugriff auf das Mikrofon erlauben Sie in Ihrem Browser. heylivo erhält nur den erkannten Text und liest daraus direkt in der App Art, Datum und Uhrzeit der Frist. Gespeichert wird erst die Frist, die Sie bestätigen. Sie können den Satz stattdessen auch eintippen.</p>
+  <p><strong>Sprachansage:</strong> Beim Öffnen der App liest Livo vor, welche Fristen anstehen; über den Lautsprecher-Knopf können Sie die Ansage wiederholen oder anhalten. Auf Deutsch und Englisch erzeugt Microsoft diese Ansage mit der Stimme aus unseren Videos (Azure AI Speech, Microsoft Ireland Operations Ltd., Irland; Rechenzentrum in Deutschland, Frankfurt). Unsere Server-Funktion bei Supabase übermittelt dafür nur den Text der Ansage, also die Bezeichnungen und Fälligkeiten der anstehenden Fristen, ohne Konto-Kennung oder weitere Angaben. Die fertigen Ansagen legt die App im Speicher Ihres Browsers ab, damit dieselbe Ansage nicht erneut erzeugt werden muss. In den anderen Sprachen, und wenn der Dienst nicht erreichbar ist, spricht die Sprachausgabe Ihres Browsers oder Betriebssystems. Je nach Gerät übermittelt auch diese den Text an ihren Anbieter, zum Beispiel Microsoft bei den Online-Stimmen von Edge oder Google bei Chrome; dafür gelten dessen Datenschutzbestimmungen. Rechtsgrundlage: Erfüllung des Nutzungsvertrags (Art. 6 Abs. 1 lit. b DSGVO).</p>
 
   <h2>7. Livo Plus und Zahlung</h2>
   <p>Livo Plus kaufen Sie über die Bezahlseite von Stripe (Stripe Payments Europe, Ltd., Irland). Stripe verarbeitet Ihre Zahlungsdaten. Ihre vollständige Kartennummer sehen oder speichern wir nie. Stripe teilt uns mit, ob die Zahlung erfolgreich war, für welches Konto sie gilt, die bei der Zahlung angegebene E-Mail-Adresse und eine Kennung des Bezahlvorgangs. Diese Angaben speichern wir zusammen mit der Laufzeit von Livo Plus bei Supabase.</p>
@@ -80,6 +81,7 @@
     <li>die gewählte Sprache,</li>
     <li>welche Hinweise Sie geschlossen haben,</li>
     <li>Übersetzungen der Bezeichnungen Ihrer Fristen, wenn Sie die App in einer anderen Sprache nutzen (siehe Abschnitt 3),</li>
+    <li>die zuletzt erzeugten Sprachansagen, höchstens 20 (siehe Abschnitt 6),</li>
     <li>einen Service Worker, der die App installierbar macht und die Erinnerungen anzeigt. Er speichert keine Seiten oder Fristen zwischen.</li>
   </ul>
   <p>Diese Speicherung ist für den von Ihnen gewünschten Dienst unbedingt erforderlich und bedarf daher keiner Einwilligung (Art. 5 Abs. 3 ePrivacy-Richtlinie). Löschen Sie die Browserdaten, ist die Sitzung weg. Ein gesichertes Konto erreichen Sie danach wieder über „Anmelden“.</p>
@@ -92,6 +94,7 @@
     <li>Resend, Inc. (USA): Versand der E-Mails mit den Codes und der Hinweise zum Ende der Testphase</li>
     <li>Stripe Payments Europe, Ltd. (Irland): Zahlungen für Livo Plus</li>
     <li>DeepL SE (Deutschland): Übersetzung von Bezeichnungen von Fristen, wenn Sie die App in einer anderen Sprache nutzen (siehe Abschnitt 3)</li>
+    <li>Microsoft Ireland Operations Ltd. (Irland): Erzeugen der Sprachansage auf Deutsch und Englisch (Azure AI Speech, Rechenzentrum in Deutschland, Frankfurt, siehe Abschnitt 6)</li>
     <li>ManyChat, Inc. (USA): automatische Direktnachrichten auf Instagram bei Aktionen, zum Beispiel der Versand von Aktionscodes</li>
     <li>Push-Dienste der Browser- und Betriebssystem-Anbieter (zum Beispiel Google, Apple, Mozilla, Microsoft): Zustellung der verschlüsselten Erinnerungen</li>
     <li>Spaceship, Inc. (USA): Domain und DNS von heylivo.com sowie Weiterleitung von E-Mails an unsere Adresse</li>
