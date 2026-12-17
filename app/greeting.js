@@ -78,43 +78,59 @@
 
   // Livo spricht mit einer Frauenstimme - in jeder Sprache. Das Geschlecht verrät der Browser nicht, nur der Name der Stimme.
   // Namen von Edge (Microsoft … Online (Natural)), Windows, Apple (iPhone/Mac), Chrome (Google …) und Samsung (SMTf = weiblich).
-  var FEMALE = new RegExp("\\b(female|woman|frau|smtf\\d*|" +
-    "katja|hedda|amala|seraphina|louisa|elke|gisela|klarissa|maja|tanja|anna|helena|petra|marlene|vicki|ingrid|sandy|shelley|flo|grandma|" +
-    "aria|jenny|ava|emma|michelle|ana|libby|maisie|sonia|natasha|clara|zira|hazel|susan|samantha|karen|moira|tessa|fiona|victoria|allison|zoe|serena|kathy|nicky|catherine|emily|lekha|neerja|" +
-    "athina|melina|" +
-    "elvira|ximena|dalia|laura|sabina|monica|mónica|paulina|marisol|paloma|elena|lucia|lucía|triana|estrella|irene|nuria|" +
-    "denise|eloise|éloïse|vivienne|hortense|julie|amelie|amélie|audrey|marie|aurelie|aurélie|sylvie|brigitte|celeste|coralie|celine|céline|" +
-    "elsa|isabella|alice|federica|paola|fiamma|irma|palmira|pierina|" +
-    "colette|fenna|claire|ellen|dena|hanna|" +
-    "zofia|agnieszka|zosia|ewa|" +
-    "raquel|francisca|thalita|helia|maria|joana|luciana|catarina|fernanda|brenda|elza|manuela|leila|yara|giovanna|" +
-    "emel|yelda|filiz|seda)\\b");
-  var MALE = new RegExp("\\b(male|man|mann|smtm\\d*|" +
-    "conrad|florian|killian|stefan|markus|yannick|viktor|ralf|ralph|bernd|christoph|kasper|klaus|hans|" +
-    "guy|andrew|brian|christopher|eric|roger|steffan|ryan|thomas|david|mark|george|daniel|alex|fred|tom|aaron|arthur|gordon|lee|oliver|rishi|evan|nathan|reed|rocko|grandpa|albert|junior|eddy|william|liam|james|tony|jason|ethan|prabhat|" +
-    "nestoras|nikos|stefanos|" +
-    "alvaro|álvaro|jorge|pablo|raul|raúl|juan|diego|carlos|arnau|dario|elias|saul|gerardo|jose|josé|" +
-    "henri|remy|rémy|paul|nicolas|alain|jerome|jérôme|maurice|yves|gerard|fabrice|antoine|jean|" +
-    "giuseppe|cosimo|luca|benigno|calimero|gianni|lisandro|rinaldo|" +
-    "maarten|frank|xander|arnaud|" +
-    "marek|adam|krzysztof|jacek|" +
-    "duarte|antonio|antónio|felipe|filipe|donato|fabio|julio|nicolau|valerio|humberto|luciano|" +
-    "ahmet|tolga|cem)\\b");
+  // Ohne Akzente geschrieben (Álvaro = alvaro, Αθηνά = αθηνα): der Name der Stimme wird vor dem Vergleich genauso vereinfacht.
+  function nameSet(s) { var o = {}; s.split(" ").forEach(function (w) { if (w) o[w] = 1; }); return o; }
+  var FEMALE = nameSet(
+    "female woman frau weiblich " +
+    "katja hedda amala seraphina louisa elke gisela klarissa maja tanja anna helena petra marlene vicki ingrid leni sandy shelley flo grandma " +
+    "aria jenny ava emma michelle ana libby maisie sonia natasha clara zira hazel susan samantha karen moira tessa fiona victoria allison zoe serena " +
+    "kathy nicky catherine emily neerja lekha heera yan asilia ezinne molly rosa luna imani leah nora sara " +
+    "αθηνα μελινα athina melina " +
+    "elvira ximena dalia laura sabina monica paulina marisol paloma elena lucia triana estrella irene nuria sofia catalina salome maria belkys " +
+    "ramona andrea teresa marta karla yolanda margarita camila karina tania lorena valentina paola " +
+    "denise eloise vivienne hortense julie amelie audrey marie aurelie sylvie brigitte celeste coralie celine charline ariane josephine " +
+    "elsa isabella alice federica fiamma irma palmira pierina " +
+    "colette fenna claire ellen dena hanna " +
+    "zofia agnieszka zosia ewa " +
+    "raquel francisca thalita helia joana luciana catarina fernanda brenda elza manuela leila yara giovanna leticia " +
+    "emel yelda filiz seda");
+  var MALE = nameSet(
+    "male man mann " +
+    "conrad florian killian stefan markus yannick viktor ralf ralph bernd christoph kasper klaus hans jonas jan " +
+    "guy andrew brian christopher eric roger steffan ryan thomas david mark george daniel alex fred tom aaron arthur gordon lee oliver rishi " +
+    "evan nathan reed rocko grandpa albert junior eddy william liam james tony jason ethan prabhat sam connor mitchell wayne luke abeo chilemba elimu " +
+    "νεστορας νικος στεφανος nestoras nikos stefanos " +
+    "alvaro jorge pablo raul juan diego carlos arnau dario elias saul gerardo jose tomas marcelo lorenzo gonzalo manuel emilio luis javier " +
+    "andres mario federico victor rodrigo alonso mateo sebastian roberto " +
+    "henri remy paul nicolas alain jerome maurice yves gerard fabrice antoine jean thierry " +
+    "giuseppe cosimo luca benigno calimero gianni lisandro rinaldo " +
+    "maarten frank xander arnaud " +
+    "marek adam krzysztof jacek " +
+    "duarte antonio felipe filipe donato fabio julio nicolau valerio humberto luciano " +
+    "ahmet tolga cem");
   // Chromes eigene Stimmen heißen nur nach der Sprache; diese sind weiblich.
-  var GOOGLE_FEMALE = /^google (deutsch|us english|français|italiano|nederlands|polski|português do brasil|español de estados unidos)$/;
+  var GOOGLE_FEMALE = /^google (deutsch|us english|francais|italiano|nederlands|polski|portugues do brasil|espanol de estados unidos)$/;
+  function plain(s) { return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+  // +1 = Frau, -1 = Mann, 0 = unbekannt
+  function gender(name) {
+    var n = plain(name), words = n.split(/[^a-z0-9Ͱ-Ͽ]+/);
+    if (GOOGLE_FEMALE.test(n) || words.some(function (w) { return FEMALE[w] || /^smtf\d*$/.test(w); })) return 1;
+    if (words.some(function (w) { return MALE[w] || /^smtm\d*$/.test(w); })) return -1;
+    return 0;
+  }
+  function langVoices() {
+    return (window.speechSynthesis.getVoices() || []).filter(function (v) { return v.lang.toLowerCase().indexOf(LANG) === 0; });
+  }
 
   // Frauenstimme zählt mehr als alles andere (±100); darunter die natürlichste Stimme der Sprache:
   // Neural/Natural (Edge), Premium/Enhanced/Siri (Apple), Google (Chrome), "Compact" (klingt blechern) zählt weniger.
   // Gibt es auf dem Gerät nur eine Männerstimme, spricht Livo trotzdem - lieber als gar nicht.
   function pickVoice() {
-    var voices = window.speechSynthesis.getVoices() || [];
     var want = String(LOCALE || LANG).toLowerCase(), best = null, bestScore = -Infinity;
-    voices.forEach(function (v) {
+    langVoices().forEach(function (v) {
       var lang = v.lang.toLowerCase().replace("_", "-");
-      if (lang.indexOf(LANG) !== 0) return;
       var n = v.name.toLowerCase(), score = lang === want ? 10 : 5;
-      if (FEMALE.test(n) || GOOGLE_FEMALE.test(n)) score += 100;
-      else if (MALE.test(n)) score -= 100;
+      score += 100 * gender(v.name);
       if (/neural|natural|online/.test(n)) score += 30;
       if (/premium|enhanced|siri/.test(n)) score += 25;
       if (/google/.test(n)) score += 20;
@@ -124,6 +140,26 @@
     });
     return best;
   }
+
+  // Browser laden ihre Stimmen erst nach dem Öffnen nach (Edge: die Online-Frauenstimmen kommen nach den
+  // eingebauten Windows-Stimmen, für Griechisch ist eingebaut nur "Stefanos"). Livo wartet deshalb, bis eine
+  // Frauenstimme der Sprache da ist - höchstens VOICE_WAIT ms, danach spricht sie mit dem, was es gibt.
+  var VOICE_WAIT = 3000, gaveUp = false;
+  function hasFemale() { return langVoices().some(function (v) { return gender(v.name) > 0; }); }
+  function whenVoices(cb) {
+    if (gaveUp || hasFemale()) return cb();
+    var synth = window.speechSynthesis, done = false;
+    function go() {
+      if (done) return;
+      done = true;
+      synth.removeEventListener("voiceschanged", check);
+      cb();
+    }
+    function check() { if (hasFemale()) go(); }
+    synth.addEventListener("voiceschanged", check);
+    setTimeout(function () { gaveUp = true; go(); }, VOICE_WAIT);
+  }
+  if (canSpeak) window.speechSynthesis.getVoices(); // Laden der Stimmen gleich beim Start anstoßen
 
   function paint() {
     if (!curBtn) return;
@@ -170,7 +206,7 @@
   function autoSpeak() {
     if (tried || !canSpeak || !dueItems().length) return; // ohne anstehende Fristen bleibt Livo still
     tried = true;
-    speak(waitForTap);
+    whenVoices(function () { speak(waitForTap); });
   }
 
   var SVG_MIC = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
@@ -192,7 +228,7 @@
       var synth = window.speechSynthesis;
       waiting = false;
       if (synth.speaking) { synth.cancel(); paint(); return; }
-      speak(null);
+      whenVoices(function () { speak(null); }); // fast immer sofort: die Stimmen sind beim Tippen längst geladen
     });
     mic.addEventListener("click", function () {
       if (canSpeak) window.speechSynthesis.cancel(); // Livo hört zu - nicht gleichzeitig sprechen
