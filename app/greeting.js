@@ -264,14 +264,16 @@
     } catch (e) {}
     return blob;
   }
-  function playCloud(blob, onBlocked, text) {
+  // onDone: wenn die Ansage zu Ende ist oder angehalten wurde (z. B. danach zuhören, siehe livoSay)
+  function playCloud(blob, onBlocked, text, onDone) {
     var url = URL.createObjectURL(blob), a = new Audio(url), done = false;
     cloudAudio = a;
     function end() { if (done) return; done = true; if (cloudAudio === a) cloudAudio = null; URL.revokeObjectURL(url); paint(); }
+    function over() { end(); if (onDone) { var f = onDone; onDone = null; f(); } }
     a.onplaying = function () { waiting = false; paint(); };
-    a.onpause = end;
-    a.onended = end;
-    a.onerror = function () { var was = !done; end(); if (was) speakBrowser(onBlocked, text); }; // Datei kaputt: Browser-Stimme
+    a.onpause = over;
+    a.onended = over;
+    a.onerror = function () { var was = !done; end(); if (was) speakBrowser(onBlocked, text, onDone); }; // Datei kaputt: Browser-Stimme
     var p = a.play();
     if (p && p.catch) p.catch(function (err) {
       if (done) return;
@@ -279,10 +281,20 @@
       // erst nach einem Tipp. Auch wenn schon getippt wurde: Safari erlaubt Ton nur direkt im Tipp - war die Ansage
       // da noch nicht fertig geladen, spielt sie beim nächsten Tipp (dann ist sie da).
       if (err && err.name === "NotAllowedError") (onBlocked || waitForTap)();
-      else speakBrowser(onBlocked, text);
+      else speakBrowser(onBlocked, text, onDone);
     });
     paint();
   }
+  // "Frag Livo" öffnen: den Hinweistext vorlesen, danach (done) zuhören lassen - nicht gleichzeitig, sonst hört das
+  // Mikrofon Livos eigene Stimme. Blockiert der Browser den Ton, geht es gleich mit dem Zuhören weiter.
+  window.livoSay = function (text, done) {
+    var called = false;
+    function next() { if (!called) { called = true; if (done) done(); } }
+    speak(next, text, next);
+  };
+  window.livoStop = function () { stopAll(); paint(); };
+  // Hinweistext von "Frag Livo" schon beim Öffnen der App holen, damit er beim Antippen sofort kommt
+  function preloadIntro() { if (typeof t === "function" && document.querySelector('[data-act="ask"]')) cloudFetch(t("ask.intro")); }
   // Funktion "speak" aufwecken (z. B. beim Öffnen von "Frag Livo"), damit die erste Antwort schnell kommt:
   // leerer Text - die Funktion prüft die Anmeldung und lehnt ab, bevor Azure gefragt wird (kostet nichts).
   var warmAt = 0;
@@ -315,7 +327,8 @@
   // onBlocked: wird gerufen, wenn der Browser das Sprechen ohne Tipp verweigert.
   // given: Antwort auf eine Frage ("Was steht an?"); ohne given spricht Livo die Begrüßung.
   var pendingText = null; // was beim nächsten Tipp gesprochen wird, falls der Browser blockiert hat
-  function speak(onBlocked, given) {
+  // onDone: siehe playCloud
+  function speak(onBlocked, given, onDone) {
     stopAll();
     var text = given || greetingText(), my = gen, done = false, asked = false;
     pendingText = given || null;
@@ -324,11 +337,11 @@
     function browser() {
       if (asked) return;
       asked = true;
-      whenVoices(function () { if (my === gen && !done) { done = true; speakBrowser(onBlocked, text); } });
+      whenVoices(function () { if (my === gen && !done) { done = true; speakBrowser(onBlocked, text, onDone); } });
     }
     if (!cloudOn()) return browser();
     var ready = cloudReady[cloudId(text)];
-    if (ready) return playCloud(ready, onBlocked, text); // schon geladen: sofort, noch im Tipp
+    if (ready) return playCloud(ready, onBlocked, text, onDone); // schon geladen: sofort, noch im Tipp
     // Beim ersten Mal startet die Funktion erst (dauert länger). Hat der Browser keine Frauenstimme der Sprache
     // (Chrome am PC, Griechisch: nur "Stefanos"), lieber bis CLOUD_MAX auf Seraphina warten als mit Männerstimme sprechen.
     var started = Date.now(), timer = setTimeout(function fallback() {
@@ -344,15 +357,15 @@
         if (my !== gen) { done = true; clearTimeout(timer); return; } // inzwischen angehalten oder neu gestartet
         if (!blob && ++tries < 2 && cloudOn() && Date.now() - started < CLOUD_MAX - 2000) { setTimeout(load, 600); return; }
         clearTimeout(timer);
-        if (blob) { done = true; playCloud(blob, onBlocked, text); } else browser();
+        if (blob) { done = true; playCloud(blob, onBlocked, text, onDone); } else browser();
       });
     })();
   }
 
   // Stimme des Browsers (alle anderen Sprachen, und Ersatz für die Server-Stimme)
-  function speakBrowser(onBlocked, given) {
+  function speakBrowser(onBlocked, given, onDone) {
     var synth = window.speechSynthesis, started = false, text = given || greetingText();
-    if (!canSpeak) return;
+    if (!canSpeak) { if (onDone) onDone(); return; }
     synth.cancel();
     var u = new SpeechSynthesisUtterance(text);
     u.lang = LOCALE || LANG;
@@ -360,10 +373,11 @@
     if (v) u.voice = v;
     u.rate = RATE[LANG] || 1; // siehe RATE
     u.onstart = function () { started = true; waiting = false; paint(); };
-    u.onend = function () { paint(); };
+    u.onend = function () { paint(); if (onDone) onDone(); };
     u.onerror = function (e) {
       paint();
       if (!started && onBlocked && (!e || e.error === "not-allowed")) onBlocked();
+      else if (onDone) onDone();
     };
     synth.speak(u);
     if (onBlocked) setTimeout(function () { // Safari meldet oft keinen Fehler, es bleibt nur still
@@ -1020,6 +1034,7 @@
     var ready = typeof trIdle === "function" ? trIdle(2000) : Promise.resolve();
     ready.then(function () {
       if (dueItems().length) cloudFetch(greetingText()); // Server-Stimme vorladen
+      preloadIntro();
       autoSpeak();
     });
   }
