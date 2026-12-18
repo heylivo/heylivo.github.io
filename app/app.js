@@ -744,11 +744,10 @@ var QA_SVG = '<svg viewBox="0 0 72 60" width="54" height="45" aria-hidden="true"
 var QA_SMALL = '<svg viewBox="0 0 40 34" aria-hidden="true">' +
   '<path d="M6 1h28a5 5 0 0 1 5 5v15a5 5 0 0 1-5 5H17l-7 6.5V26H6a5 5 0 0 1-5-5V6a5 5 0 0 1 5-5z" fill="#fff"/>' +
   '<text x="20" y="18.2" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3062f9" font-family="inherit">Q&amp;A</text></svg>';
-// In der Symbolleiste: weißer Kasten wie Konto/Kalender, darin die Sprechblase im Livo-Verlauf mit weißem "Q&A"
-var QA_BAR = '<svg viewBox="0 0 40 34" aria-hidden="true"><defs><linearGradient id="qaBarGrad" x1="0" y1="0" x2="1" y2="1">' +
-  '<stop offset="0" stop-color="#08bdf8"/><stop offset=".52" stop-color="#3062f9"/><stop offset="1" stop-color="#8a3cf5"/></linearGradient></defs>' +
-  '<path d="M6 1h28a5 5 0 0 1 5 5v15a5 5 0 0 1-5 5H17l-7 6.5V26H6a5 5 0 0 1-5-5V6a5 5 0 0 1 5-5z" fill="url(#qaBarGrad)"/>' +
-  '<text x="20" y="18.2" text-anchor="middle" font-size="12.5" font-weight="800" fill="#fff" font-family="inherit">Q&amp;A</text></svg>';
+// In der Symbolleiste wie Konto/Kalender: weißer Kasten, Sprechblase als blaue Linie, "Q&A" blau (Farbe = currentColor)
+var QA_BAR = '<svg viewBox="0 0 40 34" aria-hidden="true">' +
+  '<path d="M7 2h26a5 5 0 0 1 5 5v13a5 5 0 0 1-5 5H17l-6.5 6V25H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" fill="none" stroke="currentColor" stroke-width="2.4"/>' +
+  '<text x="20" y="17.6" text-anchor="middle" font-size="11.5" font-weight="800" fill="currentColor" stroke="none" font-family="inherit">Q&amp;A</text></svg>';
 var askMode = false;   // true, solange das Fenster "Frag Livo" offen ist
 function showVoice(ask) {
   var btn = Recognition

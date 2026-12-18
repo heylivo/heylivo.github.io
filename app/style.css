@@ -369,7 +369,10 @@ button.tcard { cursor: pointer; }
 .mic.on { animation: pulse 1.2s ease-in-out infinite; }
 /* "Frag Livo": Q&A-Sprechblasen auf dem Livo-Verlauf - im runden Knopf, als Symbol neben Plus, klein in der Überschrift */
 .mic.qa { display: grid; place-items: center; }
-.info-ico.qa svg { width: 30px; height: 26px; stroke: none; }
+.info-ico.qa svg { width: 28px; height: 24px; }
+/* Symbolleiste: alle Kästchen gleich groß und quadratisch, Symbol genau in der Mitte (auch Plus-Schild und Q&A) */
+.infobar .info-ico { width: 44px; min-width: 0; height: 44px; padding: 0; }
+.infobar .plus-pill { padding: 3px 4px; font-size: 9px; letter-spacing: .03em; }
 .qa-badge { display: inline-grid; place-items: center; width: 30px; height: 30px; margin-right: 2px; border-radius: 9px; background: var(--grad); vertical-align: -6px; }
 .qa-badge svg { width: 23px; height: 20px; }
 .ask-intro { margin: 16px 0 8px; text-align: center; text-wrap: balance; }
