@@ -343,7 +343,10 @@ function todayHTML(all) {
     card(late ? "t-late" : "t-ok", late ? "late" : "ok", late, t("today.late"), "") +
     card("t-week", "week", week, t("today.week"), week ? "todayWeek" : "");
   if (next !== null) cards += card("t-next", "next", next, next === 0 ? t("today.nextToday") : t("today.next"), "");
-  return '<div class="todaybox"><div class="todaybox-head">' + ico("sun") + '<b>' + esc(t("today.title")) + '</b></div>' +
+  // "Frag Livo" links neben dem Lautsprecher (den setzt greeting.js dahinter), in denselben Farben
+  return '<div class="todaybox"><div class="todaybox-head has-ask">' + ico("sun") + '<b>' + esc(t("today.title")) + '</b>' +
+    '<span class="livo-ask"><button type="button" class="livo-greet-btn livo-ask-btn" data-act="ask" aria-label="' + esc(t("info.ask")) + '" title="' + esc(t("info.ask")) + '">' + QA_BAR + '</button>' +
+    '<span class="livo-ask-lbl" aria-hidden="true">' + esc(t("info.ask")) + '</span></span></div>' +
     '<div class="tstats">' + cards + '</div></div>';
 }
 
@@ -383,11 +386,7 @@ function infoHTML() {
       : '<svg viewBox="0 0 24 24">' + INFO_SVG[p.svg] + '</svg>';
     return '<button type="button" class="info-item" role="tab" data-act="info" data-id="' + p.id + '" aria-selected="' + (open === p) + '">' +
       '<span class="info-ico' + (p.warn ? " warn" : "") + '">' + ico + '</span><span class="info-lbl">' + esc(t("info." + p.id)) + '</span></button>';
-  }).join("") +
-    // "Frag Livo" rechts neben Plus: kein ausklappbarer Text, sondern ein eigenes Fenster zum Fragen
-    '<button type="button" class="info-item" data-act="ask"><span class="info-ico qa">' + QA_BAR + '</span>' +
-    '<span class="info-lbl">' + esc(t("info.ask")) + '</span></button>' +
-    '</div>' + (open ? '<div class="infotext">' + open.html + '</div>' : "");
+  }).join("") + '</div>' + (open ? '<div class="infotext">' + open.html + '</div>' : "");
 }
 function setInfoTab(id) {
   var shown = document.querySelector('.info-item[aria-selected="true"]');
