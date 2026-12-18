@@ -345,7 +345,7 @@ function todayHTML(all) {
   if (next !== null) cards += card("t-next", "next", next, next === 0 ? t("today.nextToday") : t("today.next"), "");
   // "Frag Livo" links neben dem Lautsprecher (den setzt greeting.js dahinter), in denselben Farben
   return '<div class="todaybox"><div class="todaybox-head has-ask">' + ico("sun") + '<b>' + esc(t("today.title")) + '</b>' +
-    '<span class="livo-ask"><button type="button" class="livo-greet-btn livo-ask-btn" data-act="ask" aria-label="' + esc(t("info.ask")) + '" title="' + esc(t("info.ask")) + '">' + QA_BAR + '</button>' +
+    '<span class="livo-ask"><button type="button" class="livo-greet-btn livo-ask-btn" data-act="ask" aria-label="' + esc(t("info.ask")) + '" title="' + esc(t("info.ask")) + '">' + QA_ICON + '</button>' +
     '<span class="livo-lbl" aria-hidden="true">' + esc(t("info.ask")) + '</span></span></div>' +
     '<div class="tstats">' + cards + '</div></div>';
 }
@@ -737,27 +737,21 @@ function paintMics() {
   var mic = document.getElementById("micBtn");
   if (mic) mic.classList.toggle("on", !!listening);
 }
-// Q&A-Sprechblasen auf dem Livo-Verlauf: groß im runden Knopf, klein (eine Blase, größere Schrift) in der Symbolleiste
-var QA_SVG = '<svg viewBox="0 0 72 60" width="54" height="45" aria-hidden="true">' +
-  '<path d="M4 13a10 10 0 0 1 10-10h20a10 10 0 0 1 10 10v9a10 10 0 0 1-10 10H21l-9 7v-7.3A10 10 0 0 1 4 22z" fill="#fff" opacity=".55"/>' +
-  '<path d="M22 22a11 11 0 0 1 11-11h27a11 11 0 0 1 11 11v14a11 11 0 0 1-11 11h-2v9l-10-9H33a11 11 0 0 1-11-11z" fill="#fff"/>' +
-  '<text x="46.5" y="34.5" text-anchor="middle" font-size="14" font-weight="800" fill="#3062f9" font-family="inherit">Q&amp;A</text></svg>';
-var QA_SMALL = '<svg viewBox="0 0 40 34" aria-hidden="true">' +
-  '<path d="M6 1h28a5 5 0 0 1 5 5v15a5 5 0 0 1-5 5H17l-7 6.5V26H6a5 5 0 0 1-5-5V6a5 5 0 0 1 5-5z" fill="#fff"/>' +
-  '<text x="20" y="18.2" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3062f9" font-family="inherit">Q&amp;A</text></svg>';
-// In der Symbolleiste wie Konto/Kalender: weißer Kasten, Sprechblase als blaue Linie, "Q&A" blau (Farbe = currentColor)
-var QA_BAR = '<svg viewBox="0 0 40 34" aria-hidden="true">' +
-  '<path d="M7 2h26a5 5 0 0 1 5 5v13a5 5 0 0 1-5 5H17l-6.5 6V25H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" fill="none" stroke="currentColor" stroke-width="2.4"/>' +
-  '<text x="20" y="17.6" text-anchor="middle" font-size="11.5" font-weight="800" fill="currentColor" stroke="none" font-family="inherit">Q&amp;A</text></svg>';
+// Symbol "Frag Livo": Sprechblase mit Fragezeichen (am 18.12.2026 statt "Q&A" gewählt - ohne Sprache verständlich,
+// auch klein gut lesbar). Linie wie Lautsprecher und Kalender, Farbe = currentColor (auf dem Livo-Verlauf weiß).
+// Überall dasselbe: Knopf im Kasten "Auf einen Blick", großer runder Knopf und Überschrift im Fenster.
+var QA_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+  '<path d="M12 3c5 0 9 3.6 9 8.2s-4 8.2-9 8.2c-1.3 0-2.6-.25-3.7-.7L3 20.5l1.5-4.3C3.6 14.8 3 13.1 3 11.2 3 6.6 7 3 12 3z"/>' +
+  '<path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8v.3"/><path d="M12 16.4h.01" stroke-width="2.6"/></svg>';
 var askMode = false;   // true, solange das Fenster "Frag Livo" offen ist
 function showVoice(ask) {
   var btn = Recognition
     ? '<button type="button" class="mic' + (ask ? ' qa' : '') + '" id="micBtn" aria-label="' + esc(t(ask ? "info.ask" : "voice.speak")) + '">' +
-      (ask ? QA_SVG : ico("mic")) + '</button>'
+      (ask ? QA_ICON : ico("mic")) + '</button>'
     : '<p class="hint">' + esc(t("voice.unsupported")) + '</p>';
   // "Hey Livo": Text über dem Mikrofon. "Frag Livo": Überschrift, runder Q&A-Knopf, darunter der Text (Vorlage des Nutzers)
   openSheet((ask
-    ? '<h3><span class="qa-badge">' + QA_SMALL + '</span> ' + esc(t("info.ask")) + '</h3>' + btn +
+    ? '<h3><span class="qa-badge">' + QA_ICON + '</span> ' + esc(t("info.ask")) + '</h3>' + btn +
       '<p class="muted ask-intro">' + esc(t("ask.intro")) + '</p>'
     : '<h3>' + ico("mic") + ' Hey Livo</h3><p class="muted">' + esc(t("voice.intro")) + '</p>' + btn) +
     '<p class="heard" id="heard"></p>' +
