@@ -383,7 +383,11 @@ function infoHTML() {
       : '<svg viewBox="0 0 24 24">' + INFO_SVG[p.svg] + '</svg>';
     return '<button type="button" class="info-item" role="tab" data-act="info" data-id="' + p.id + '" aria-selected="' + (open === p) + '">' +
       '<span class="info-ico' + (p.warn ? " warn" : "") + '">' + ico + '</span><span class="info-lbl">' + esc(t("info." + p.id)) + '</span></button>';
-  }).join("") + '</div>' + (open ? '<div class="infotext">' + open.html + '</div>' : "");
+  }).join("") +
+    // "Frag Livo" rechts neben Plus: kein ausklappbarer Text, sondern ein eigenes Fenster zum Fragen
+    '<button type="button" class="info-item" data-act="ask"><span class="info-ico qa">' + QA_SMALL + '</span>' +
+    '<span class="info-lbl">' + esc(t("info.ask")) + '</span></button>' +
+    '</div>' + (open ? '<div class="infotext">' + open.html + '</div>' : "");
 }
 function setInfoTab(id) {
   var shown = document.querySelector('.info-item[aria-selected="true"]');
@@ -642,6 +646,7 @@ var sheet = document.getElementById("sheet");
 var sheetBg = document.getElementById("sheetBg");
 function openSheet(html) {
   stopListening();
+  askMode = false;
   sheet.innerHTML = '<div class="grab"></div>' + html;
   sheet.hidden = false;
   sheetBg.hidden = false;
@@ -650,6 +655,7 @@ function openSheet(html) {
 }
 function closeSheet() {
   stopListening();
+  askMode = false;
   dayPick = null;
   sheet.hidden = true;
   sheetBg.hidden = true;
@@ -723,63 +729,48 @@ function stopListening() {
   if (rec) { var r = rec; rec = null; try { r.abort(); } catch (e) {} }
 }
 
-// Zwei runde Knöpfe nebeneinander: "Frag Livo" (Q&A-Sprechblasen) und "Neuer Termin" (Mikrofon).
-// Beim Öffnen hört Livo sofort zu und erkennt selbst, ob es eine Frage oder ein neuer Termin ist (listenMode "auto").
-// Ein Tipp auf einen Knopf legt fest, was gemeint ist ("ask" = immer antworten, "add" = immer eintragen);
-// ein zweiter Tipp auf denselben Knopf heißt "ich bin fertig".
+// Ein runder Knopf in der Mitte, pulsiert, solange Livo zuhört.
+// "Hey Livo" (Mikrofon) trägt nur Termine ein. "Frag Livo" (Q&A-Symbol neben Plus, showVoice(true))
+// beantwortet Fragen zu den Fristen (livoAnswer in greeting.js); ein Stichwort ("Zahnarzt") sucht die passende Frist.
+function paintMics() {
+  var mic = document.getElementById("micBtn");
+  if (mic) mic.classList.toggle("on", !!listening);
+}
+// Q&A-Sprechblasen auf dem Livo-Verlauf: groß im runden Knopf, klein (eine Blase, größere Schrift) in der Symbolleiste
 var QA_SVG = '<svg viewBox="0 0 72 60" width="54" height="45" aria-hidden="true">' +
   '<path d="M4 13a10 10 0 0 1 10-10h20a10 10 0 0 1 10 10v9a10 10 0 0 1-10 10H21l-9 7v-7.3A10 10 0 0 1 4 22z" fill="#fff" opacity=".55"/>' +
   '<path d="M22 22a11 11 0 0 1 11-11h27a11 11 0 0 1 11 11v14a11 11 0 0 1-11 11h-2v9l-10-9H33a11 11 0 0 1-11-11z" fill="#fff"/>' +
   '<text x="46.5" y="34.5" text-anchor="middle" font-size="14" font-weight="800" fill="#3062f9" font-family="inherit">Q&amp;A</text></svg>';
-var listenMode = "auto";
-// Pulsieren: der Knopf, dessen Art gerade zugehört wird - beim Öffnen ("auto") beide gleichzeitig
-function paintMics() {
-  var mic = document.getElementById("micBtn"), ask = document.getElementById("askBtn");
-  if (mic) mic.classList.toggle("on", !!listening && listenMode !== "ask");
-  if (ask) ask.classList.toggle("on", !!listening && listenMode !== "add");
-}
-function micTap(mode) {
-  if (!listening) { listenMode = mode; listen(); return; }
-  // derselbe Knopf noch einmal = fertig
-  if (listenMode === mode) { listening.finish(); return; }
-  // Beim Öffnen schon etwas gesagt: ein Tipp heißt "fertig". "Frag Livo" macht es zur Frage,
-  // das Mikrofon lässt Livo selbst entscheiden (Hinweistext: "tipp aufs Mikrofon, wenn du fertig bist").
-  if (listenMode === "auto" && listening.said()) {
-    if (mode === "ask") listenMode = "ask";
-    listening.finish();
-    return;
-  }
-  // sonst: auf diese Art umschalten und weiter zuhören - nur noch dieser Knopf blinkt
-  listenMode = mode;
-  paintMics();
-}
-function showVoice() {
-  openSheet('<h3>' + ico("mic") + ' Hey Livo</h3>' +
-    '<p class="muted">' + esc(t("voice.intro")) + '</p>' +
-    (Recognition
-      ? '<div class="mic-row">' +
-          '<div class="mic-col"><button type="button" class="mic ask" id="askBtn" aria-label="' + esc(t("voice.ask")) + '">' + QA_SVG + '</button>' +
-          '<span class="mic-lbl" aria-hidden="true">' + esc(t("voice.ask")) + '</span></div>' +
-          '<div class="mic-col"><button type="button" class="mic" id="micBtn" aria-label="' + esc(t("voice.add")) + '">' + ico("mic") + '</button>' +
-          '<span class="mic-lbl" aria-hidden="true">' + esc(t("voice.add")) + '</span></div>' +
-        '</div>'
-      : '<p class="hint">' + esc(t("voice.unsupported")) + '</p>') +
+var QA_SMALL = '<svg viewBox="0 0 40 34" aria-hidden="true">' +
+  '<path d="M6 1h28a5 5 0 0 1 5 5v15a5 5 0 0 1-5 5H17l-7 6.5V26H6a5 5 0 0 1-5-5V6a5 5 0 0 1 5-5z" fill="#fff"/>' +
+  '<text x="20" y="18.2" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3062f9" font-family="inherit">Q&amp;A</text></svg>';
+var askMode = false;   // true, solange das Fenster "Frag Livo" offen ist
+function showVoice(ask) {
+  var btn = Recognition
+    ? '<button type="button" class="mic' + (ask ? ' qa' : '') + '" id="micBtn" aria-label="' + esc(t(ask ? "info.ask" : "voice.speak")) + '">' +
+      (ask ? QA_SVG : ico("mic")) + '</button>'
+    : '<p class="hint">' + esc(t("voice.unsupported")) + '</p>';
+  // "Hey Livo": Text über dem Mikrofon. "Frag Livo": Überschrift, runder Q&A-Knopf, darunter der Text (Vorlage des Nutzers)
+  openSheet((ask
+    ? '<h3><span class="qa-badge">' + QA_SMALL + '</span> ' + esc(t("info.ask")) + '</h3>' + btn +
+      '<p class="muted ask-intro">' + esc(t("ask.intro")) + '</p>'
+    : '<h3>' + ico("mic") + ' Hey Livo</h3><p class="muted">' + esc(t("voice.intro")) + '</p>' + btn) +
     '<p class="heard" id="heard"></p>' +
     '<form class="sayform" id="sayForm"><input name="say" type="text" placeholder="' + esc(t("voice.type")) + '" autocomplete="off">' +
     '<button class="btn" type="submit">OK</button></form>' +
     '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
 
+  askMode = !!ask;
   pendingSaid = "";
   document.getElementById("sayForm").addEventListener("submit", function (e) {
     e.preventDefault();
     var txt = e.target.elements.say.value.trim();
     if (txt) understand(txt, false);
   });
-  var mic = document.getElementById("micBtn"), ask = document.getElementById("askBtn");
+  var mic = document.getElementById("micBtn");
   if (mic) {
-    mic.addEventListener("click", function () { micTap("add"); });
-    if (ask) ask.addEventListener("click", function () { micTap("ask"); });
-    listenMode = "auto";
+    // Tippen während der Aufnahme = "ich bin fertig", sonst neu zuhören
+    mic.addEventListener("click", function () { if (listening) listening.finish(); else listen(); });
     listen();
   }
 }
@@ -816,7 +807,6 @@ function listen(prompt) {
     clearTimeout(timer);
     if (rec) { try { rec.stop(); } catch (e) {} }
   };
-  session.said = function () { return !!(base || current); };
   function round() {
     var r = new Recognition();
     r.lang = LOCALE;
@@ -862,16 +852,12 @@ function listen(prompt) {
 
 function understand(text, spoken) {
   var full = pendingSaid ? pendingSaid + " " + text : text;
-  // Eine Frage ("Was steht diese Woche an?") beantwortet Livo (greeting.js), statt eine Frist anzulegen.
-  // Knopf "Neuer Termin" (add): nie als Frage; "Frag Livo" (ask): immer als Frage; sonst erkennt Livo es selbst.
-  var mode = spoken ? listenMode : "auto";
-  if (!pendingSaid && mode !== "add" && typeof livoAnswer === "function") {
-    var answer = livoAnswer(full, mode === "ask");
-    if (answer) {
-      var heard = document.getElementById("heard");
-      if (heard) heard.textContent = answer; else toast(answer);
-      return;
-    }
+  // Fenster "Frag Livo": immer als Frage beantworten (als Text und gesprochen). "Hey Livo" trägt nur Termine ein.
+  if (askMode) {
+    var answer = typeof livoAnswer === "function" ? livoAnswer(full, true) : "";
+    var heard = document.getElementById("heard");
+    if (answer) { if (heard) heard.textContent = answer; else toast(answer); }
+    return;
   }
   var d = draftFrom(full);
   // Gesprochen, aber noch ohne Datum (oft eine Pause vor dem Datum): nachfragen und weiter zuhören
@@ -1702,6 +1688,7 @@ document.addEventListener("click", function (e) {
   }
   if (act === "add") showPicker();
   else if (act === "voice") showVoice();
+  else if (act === "ask") showVoice(true);
   else if (act === "close") closeSheet();
   else if (act === "done") markDone(id);
   else if (act === "edit") showEdit(id, false);

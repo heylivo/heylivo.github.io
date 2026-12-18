@@ -424,25 +424,25 @@
   // stop = Wörter, die nichts über die Frist sagen. none = nichts gefunden.
   var WHEN = {
     de: { q: /(^|\s)wann(\s|$)/, none: "Dazu habe ich keine Frist gefunden.",
-          stop: "wann ist sind wird werden lauft laeuft mein meine meinen meiner meines der die das den dem des ab fallig faellig nachste nachster nachsten nachstes termin mal muss ich zum zur beim bei am im was wieder" },
+          stop: "wann ist sind wird werden lauft laeuft mein meine meinen meiner meines der die das den dem des ab fallig faellig nachste nachster nachsten nachstes termin mal muss ich zum zur beim bei am im was wieder frist fristen" },
     en: { q: /(^|\s)when(\s|$)/, none: "I couldn't find a deadline for that.",
-          stop: "when is are does do my the next due expire expires run runs out end ends of a an i have to go need will be what" },
+          stop: "when is are does do my the next due expire expires run runs out end ends of a an i have to go need will be what deadline deadlines thing" },
     el: { q: /(^|\s)ποτε(\s|$)/, none: "Δεν βρήκα προθεσμία γι' αυτό.",
-          stop: "ποτε ειναι ληγει ληγουν λήγει το τη την του της τον μου ο η οι τα επομενο επομενη επομενος πρεπει να παω στο στη στον στην θα" },
+          stop: "ποτε ειναι ληγει ληγουν λήγει το τη την του της τον μου ο η οι τα επομενο επομενη επομενος πρεπει να παω στο στη στον στην θα προθεσμια προθεσμιες ποια ποιο" },
     es: { q: /(^|\s)cuando(\s|$)/, none: "No he encontrado ningún plazo para eso.",
-          stop: "cuando es son vence vencen caduca caducan mi mis el la los las del de proximo proxima tengo que ir al a me toca" },
+          stop: "cuando es son vence vencen caduca caducan mi mis el la los las del de proximo proxima tengo que ir al a me toca plazo plazos vencimiento cual" },
     fr: { q: /(^|\s)quand(\s|$)/, none: "Je n'ai trouvé aucune échéance pour cela.",
-          stop: "quand est sont expire expirent mon ma mes le la les du de des prochain prochaine dois je aller au a l c'est est-ce que" },
+          stop: "quand est sont expire expirent mon ma mes le la les du de des prochain prochaine dois je aller au a l c'est est-ce que echeance echeances quelle quel chez" },
     it: { q: /(^|\s)quando(\s|$)/, none: "Non ho trovato nessuna scadenza per questo.",
-          stop: "quando e sono scade scadono il la lo i gli le mio mia miei mie del della prossimo prossima devo andare dal al c'e" },
+          stop: "quando e sono scade scadono il la lo i gli le mio mia miei mie del della prossimo prossima devo andare dal al c'e scadenza scadenze quale" },
     nl: { q: /(^|\s)wanneer(\s|$)/, none: "Daarvoor heb ik geen deadline gevonden.",
-          stop: "wanneer is zijn verloopt verlopen mijn de het van volgende moet ik naar weer" },
+          stop: "wanneer is zijn verloopt verlopen mijn de het van volgende moet ik naar weer deadline deadlines wat" },
     pl: { q: /(^|\s)kiedy(\s|$)/, none: "Nie ma takiego terminu.",
-          stop: "kiedy jest sa wygasa mija moj moja moje mojego mojej ten ta nastepny nastepna musze isc do na mam" },
+          stop: "kiedy jest sa wygasa mija moj moja moje mojego mojej ten ta nastepny nastepna musze isc do na mam termin terminy jaki jaka" },
     pt: { q: /(^|\s)quando(\s|$)/, none: "Não encontrei nenhum prazo para isso.",
-          stop: "quando e sao vence expira o a os as meu minha do da proximo proxima tenho de que ir ao" },
+          stop: "quando e sao vence expira o a os as meu minha do da proximo proxima tenho de que ir ao prazo prazos qual" },
     tr: { q: /ne zaman/, none: "Bunun için bir tarih bulamadım.",
-          stop: "ne zaman benim bir sonraki bitiyor doluyor mi mı var ki gerekiyor gitmem lazim" }
+          stop: "ne zaman benim bir sonraki bitiyor doluyor mi mı var ki gerekiyor gitmem lazim tarih tarihim siradaki sıradaki" }
   };
   function itemSearchText(it) {
     var parts = [localTitle(it), it.title];
@@ -458,9 +458,17 @@
     var best = 0, hits = [];
     sortedItems().forEach(function (it) {
       var hay = itemSearchText(it), words = hay.trim().split(" "), score = 0;
+      // Ganzes Wort zählt doppelt, ein Wortteil einfach - sonst findet "dentist" über "denti" auch "identity card".
+      // Wortteil: Endung weg ("Ausweises"), Wort im Wort ("Zahnarzttermin") oder Wortstamm vorn ("dişçi" -> "diş";
+      // ohne letzten Buchstaben, weil Türkisch k zu ğ macht: "kimliğim" -> "kimlik").
       toks.forEach(function (tok) {
-        if (hay.indexOf(tok) > -1 || (tok.length >= 6 && hay.indexOf(tok.slice(0, -2)) > -1) ||
-            words.some(function (w) { return w.length >= 4 && tok.indexOf(w) > -1; })) score++;
+        if (hay.indexOf(tok) > -1) score += 2;
+        else if ((tok.length >= 7 && hay.indexOf(tok.slice(0, -2)) > -1) ||
+            words.some(function (w) {
+              if (w.length >= 5 && tok.indexOf(w) > -1) return true;
+              if (tok.length - w.length > 3) return false;
+              return (w.length >= 3 && tok.indexOf(w) === 0) || (w.length >= 5 && tok.indexOf(w.slice(0, -1)) === 0);
+            })) score++;
       });
       if (!score) return;
       if (score > best) { best = score; hits = []; }
@@ -708,7 +716,13 @@
   // ("übernächste Woche" vor "nächste Woche", "am 17. Januar" ist ein Tag, "im Januar" ein Monat).
   function resolve(text, s, A, Q) {
     var X = lbl(), R = RANGE[LANG] || RANGE.en, t0 = today(), y0 = t0.getFullYear(), count = Q.count.test(s), m;
-    if (Q.next1.test(s) && !count) return nextOneText();
+    var W = WHEN[LANG] || WHEN.en;
+    // "Wann ist mein nächster Arzttermin?": mit Thema die nächste Frist dazu (nichts gefunden: das sagen, wenn mit "Wann"
+    // gefragt), ohne Thema ("Was ist die nächste Frist?") die nächste überhaupt
+    if (Q.next1.test(s) && !count) {
+      var topic = whenAnswer(s);
+      return topic && (topic !== W.none || W.q.test(s)) ? topic : nextOneText();
+    }
     if (A.late.test(s)) {
       var late = sortedItems().filter(function (it) { var st = status(it); return st.days < 0 && !st.running; });
       if (count) return R.late + " " + countText(late.length) + ".";
@@ -765,7 +779,7 @@
       return rangeReply(R.week.replace(/\s*:$/, ""), t0, sun, false, count);
     }
     // "Wann ist …?" - nach einer bestimmten Frist
-    var W = WHEN[LANG] || WHEN.en, wa = W.q.test(s) && whenAnswer(s);
+    var wa = W.q.test(s) && whenAnswer(s);
     if (wa && !(wa === W.none && exDate)) return wa; // "Wann ist morgen was?" -> den Tag beantworten
     // ein Tag: heute, morgen, übermorgen, am Sonntag, am 17. Januar (wie die Spracheingabe Daten liest)
     if (exDate) return dayReply(exDate, count);
