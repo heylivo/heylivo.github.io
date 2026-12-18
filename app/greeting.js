@@ -296,8 +296,12 @@
     speak(next, text, next);
   };
   window.livoStop = function () { stopAll(); paint(); };
-  // Hinweistext von "Frag Livo" schon beim Öffnen der App holen, damit er beim Antippen sofort kommt
-  function preloadIntro() { if (typeof t === "function" && document.querySelector('[data-act="ask"]')) cloudFetch(t("ask.intro")); }
+  // Hinweistexte von "Frag Livo" und "Hey Livo" schon beim Öffnen der App holen, damit sie beim Antippen sofort kommen
+  function preloadIntro() {
+    if (typeof t !== "function") return;
+    if (document.querySelector('[data-act="ask"]')) cloudFetch(t("ask.intro"));
+    if (document.querySelector('[data-act="heroGo"], [data-act="voice"]')) cloudFetch(t("voice.intro"));
+  }
   // Funktion "speak" aufwecken (z. B. beim Öffnen von "Frag Livo"), damit die erste Antwort schnell kommt:
   // leerer Text - die Funktion prüft die Anmeldung und lehnt ab, bevor Azure gefragt wird (kostet nichts).
   var warmAt = 0;

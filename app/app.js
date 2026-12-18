@@ -655,7 +655,8 @@ function openSheet(html) {
 }
 function closeSheet() {
   stopListening();
-  if (askMode && typeof livoStop === "function") livoStop(); // "Frag Livo" zu: Livo verstummt
+  // "Frag Livo" / "Hey Livo" zu (dort gibt es das Mikrofon): Livo verstummt
+  if (document.getElementById("micBtn") && typeof livoStop === "function") livoStop();
   askMode = false;
   dayPick = null;
   sheet.hidden = true;
@@ -781,10 +782,11 @@ function showVoice(ask) {
       if (typeof livoStop === "function") livoStop();
       if (listening) listening.finish(); else listen();
     });
-    // "Frag Livo": erst den Hinweistext vorlesen (greeting.js), dann zuhören - sonst hört das Mikrofon Livo selbst
-    if (ask && typeof livoSay === "function") {
-      livoSay(t("ask.intro"), function () {
-        if (askMode && document.getElementById("micBtn") === mic && !listening) listen();
+    // Erst den Hinweistext vorlesen (greeting.js), dann zuhören - sonst hört das Mikrofon Livo selbst.
+    // Gilt für "Frag Livo" und "Hey Livo"; das Fenster muss dann noch offen sein.
+    if (typeof livoSay === "function") {
+      livoSay(t(ask ? "ask.intro" : "voice.intro"), function () {
+        if (!sheet.hidden && document.getElementById("micBtn") === mic && !listening) listen();
       });
     } else listen();
   }
