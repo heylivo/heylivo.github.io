@@ -733,6 +733,138 @@
     var body = listText(parts);
     return (range ? R[range] : S.intro) + " " + body + (/[.!?]$/.test(body) ? "" : ".");
   }
+  // Freie Zeit an einem Tag: "Habe ich am Samstag um 18 Uhr eine Stunde frei?", "Wann habe ich am 19. Dezember Zeit?"
+  // Gerechnet wie in "Jahr im Blick" (freeSlots in app.js): zwischen 08:00 und 20:00, Termine mit Uhrzeit belegen ihre
+  // Zeit (ohne Endzeit eine Stunde), ganztägige Fristen belegen nichts.
+  // q = Frage nach freier Zeit, not = Ausnahme ("wie viel Zeit bis …"); Dauer: h/m = Wort für Stunde/Minute,
+  // half/oneHalf = halbe/anderthalb Stunden, one/nums = Zahlwörter, tp = Wort vor einer Uhrzeit ("um 18 Uhr" ist keine
+  // Dauer), forw = "für" (Dauer ohne Zahl: "przez godzinę"). Ohne Dauer: eine Stunde.
+  var FREE = {
+    de: { q: /(^|\s)(frei|freie|freien|freier|freies|verfugbar|zeit)(\s|$)/, not: /wie ?viel zeit/,
+          h: /^stunden?$/, m: /^minuten?$/, half: /halbe stunde/, oneHalf: /(anderthalb|eineinhalb) stunden?/,
+          one: "ein eine einen einer", nums: "zwei:2 drei:3 vier:4", tp: "um gegen ab", forw: "fur",
+          span: "von {a} bis {b} Uhr", yes: "Ja, {day} {span} hast du frei.", no: "Nein, {day} hast du schon {what}.",
+          then: "Frei bist du an dem Tag {slots}.", all: "{day} hast du den ganzen Tag frei.", free: "{day} bist du frei {slots}.",
+          full: "{day} ist {span} nichts mehr frei.", noFit: "Sonst ist an dem Tag {span} nichts frei." },
+    en: { q: /(^|\s)(free|available)(\s|$)|free time|free slot|(have|got) time|am i busy|availability/, not: /how much time/,
+          h: /^hours?$/, m: /^(minutes?|mins?)$/, half: /half an hour|half hour/, oneHalf: /an hour and a half|one and a half hours?/,
+          one: "a an one", nums: "two:2 three:3 four:4", tp: "at around", forw: "for",
+          span: "from {a} to {b}", yes: "Yes, {day} you're free {span}.", no: "No, {day} you already have {what}.",
+          then: "That day you're free {slots}.", all: "{day} you're free all day.", free: "{day} you're free {slots}.",
+          full: "{day} nothing is free {span}.", noFit: "Otherwise nothing is free that day {span}." },
+    el: { q: /ελευθερ|διαθεσιμ|(^|\s)κενο(\s|$)|εχω χρονο/, not: /ποσο χρονο/,
+          h: /^ωρ(α|ες|ας)$/, m: /^λεπτ(α|ο)$/, half: /μιση ωρα/, oneHalf: /μιαμιση ωρα/,
+          one: "μια μιας ενα", nums: "δυο:2 τρεις:3 τεσσερις:4", tp: "στις στη", forw: "για",
+          span: "από {a} έως {b}", yes: "Ναι, {day} έχεις ελεύθερο χρόνο {span}.", no: "Όχι, {day} έχεις ήδη {what}.",
+          then: "Εκείνη τη μέρα έχεις ελεύθερο χρόνο {slots}.", all: "{day} έχεις όλη τη μέρα ελεύθερη.", free: "{day} έχεις ελεύθερο χρόνο {slots}.",
+          full: "{day} δεν έχεις ελεύθερο χρόνο {span}.", noFit: "Εκείνη τη μέρα δεν έχεις άλλο ελεύθερο χρόνο {span}." },
+    es: { q: /(^|\s)libres?(\s|$)|disponible|hueco|tengo tiempo/, not: /cuanto tiempo/,
+          h: /^horas?$/, m: /^minutos?$/, half: /media hora/, oneHalf: /hora y media/,
+          one: "una un", nums: "dos:2 tres:3 cuatro:4", tp: "las la a", forw: "durante por",
+          span: "de {a} a {b}", yes: "Sí, {day} tienes tiempo libre {span}.", no: "No, {day} ya tienes {what}.",
+          then: "Ese día tienes tiempo libre {slots}.", all: "{day} tienes todo el día libre.", free: "{day} tienes tiempo libre {slots}.",
+          full: "{day} no tienes tiempo libre {span}.", noFit: "Ese día no tienes más tiempo libre {span}." },
+    fr: { q: /(^|\s)libres?(\s|$)|disponible|creneau|du temps/, not: /combien de temps/,
+          h: /^heures?$/, m: /^minutes?$/, half: /demi-heure|demi heure/, oneHalf: /heure et demie/,
+          one: "une un", nums: "deux:2 trois:3 quatre:4", tp: "a vers", forw: "pendant pour",
+          span: "de {a} à {b}", yes: "Oui, {day} vous êtes libre {span}.", no: "Non, {day} vous avez déjà {what}.",
+          then: "Ce jour-là, vous êtes libre {slots}.", all: "{day} vous êtes libre toute la journée.", free: "{day} vous êtes libre {slots}.",
+          full: "{day} vous n'avez plus de temps libre {span}.", noFit: "Ce jour-là, vous n'avez pas d'autre temps libre {span}." },
+    it: { q: /(^|\s)liber[oaie](\s|$)|disponibil|ho tempo/, not: /quanto tempo/,
+          h: /^or[ae]$/, m: /^minut[io]$/, half: /mezz.?ora/, oneHalf: /ora e mezz[ao]/,
+          one: "un una uno", nums: "due:2 tre:3 quattro:4", tp: "alle all ore verso", forw: "per",
+          span: "dalle {a} alle {b}", yes: "Sì, {day} hai tempo libero {span}.", no: "No, {day} hai già {what}.",
+          then: "Quel giorno hai tempo libero {slots}.", all: "{day} hai tutta la giornata libera.", free: "{day} hai tempo libero {slots}.",
+          full: "{day} non hai tempo libero {span}.", noFit: "Quel giorno non hai altro tempo libero {span}." },
+    nl: { q: /(^|\s)vrije?(\s|$)|beschikbaar|heb ik tijd/, not: /hoeveel tijd/,
+          h: /^uur$/, m: /^minuten?$/, half: /half uur|halfuur/, oneHalf: /anderhalf uur/,
+          one: "een", nums: "twee:2 drie:3 vier:4", tp: "om rond tegen", forw: "voor",
+          span: "van {a} tot {b}", yes: "Ja, {day} ben je vrij {span}.", no: "Nee, {day} heb je al {what}.",
+          then: "Die dag ben je vrij {slots}.", all: "{day} ben je de hele dag vrij.", free: "{day} ben je vrij {slots}.",
+          full: "{day} ben je {span} niet meer vrij.", noFit: "Verder ben je die dag {span} niet vrij." },
+    pl: { q: /(^|\s)woln\S*|dostepn|mam czas/, not: /ile czasu/,
+          h: /^godzin\S*$/, m: /^minut\S*$/, half: /pol godziny/, oneHalf: /poltorej godziny/,
+          one: "jedna jeden jedno", nums: "dwie:2 dwa:2 trzy:3 cztery:4", tp: "o okolo", forw: "przez na",
+          span: "od {a} do {b}", yes: "Tak, {day} masz wolny czas {span}.", no: "Nie, {day} masz już {what}.",
+          then: "Tego dnia masz wolny czas {slots}.", all: "{day} masz cały dzień wolny.", free: "{day} masz wolny czas {slots}.",
+          full: "{day} nie masz wolnego czasu {span}.", noFit: "Tego dnia nie masz innego wolnego czasu {span}." },
+    pt: { q: /(^|\s)livres?(\s|$)|disponivel|tenho tempo/, not: /quanto tempo/,
+          h: /^horas?$/, m: /^minutos?$/, half: /meia hora/, oneHalf: /hora e meia/,
+          one: "uma um", nums: "duas:2 dois:2 tres:3 quatro:4", tp: "as a", forw: "durante por",
+          span: "das {a} às {b}", yes: "Sim, {day} está livre {span}.", no: "Não, {day} já tem {what}.",
+          then: "Nesse dia está livre {slots}.", all: "{day} está livre o dia todo.", free: "{day} está livre {slots}.",
+          full: "{day} não tem tempo livre {span}.", noFit: "Nesse dia não tem mais tempo livre {span}." },
+    tr: { q: /(^|\s)bos(um|sun|muyum|musun|luk)?(\s|$)|musait|bos vakt|bos zaman|vaktim/, not: /ne kadar (vakit|zaman)/,
+          h: /^saat\S*$/, m: /^dakika\S*$/, half: /yar[iı]m saat/, oneHalf: /bir bucuk saat/,
+          one: "bir", nums: "iki:2 uc:3 dort:4", tp: "saat", forw: "boyunca",
+          span: "saat {a} ile {b} arası", yes: "Evet, {day} {span} boşsun.", no: "Hayır, {day} zaten {what} var.",
+          then: "O gün {slots} boşsun.", all: "{day} bütün gün boşsun.", free: "{day} {slots} boşsun.",
+          full: "{day} {span} boş vaktin yok.", noFit: "O gün {span} başka boş vaktin yok." }
+  };
+  // Uhrzeit für "von … bis …": Deutsch/Italienisch "18" bzw. "18:30", Englisch "6 p.m.", Französisch "18 h",
+  // Griechisch/Spanisch wie gesprochen ("τις έξι το απόγευμα", "las 6 de la tarde"), sonst "18:00"
+  function clockText(hm) {
+    var h = +hm.slice(0, 2), m = hm.slice(3, 5);
+    if (LANG === "el") return atText(hm).replace(/^στ(ις|η) /, "τ$1 ");
+    if (LANG === "es") return atText(hm).replace(/^a /, "");
+    if (LANG === "en") return (h % 12 || 12) + (m === "00" ? "" : ":" + m) + " " + (h < 12 ? "a.m." : "p.m.");
+    if (LANG === "de" || LANG === "it") return h + (m === "00" ? "" : ":" + m);
+    if (LANG === "fr") return h + " h" + (m === "00" ? "" : " " + m);
+    return hm;
+  }
+  function spanOf(a, b) { return fill((FREE[LANG] || FREE.en).span, { a: clockText(a), b: clockText(b) }); }
+  // Dauer in Minuten ("eine Stunde", "2 Stunden", "30 Minuten", "halbe Stunde"), 0 = keine genannt
+  function durationOf(s) {
+    var F = FREE[LANG] || FREE.en, nums = {};
+    if (F.oneHalf.test(s)) return 90;
+    if (F.half.test(s)) return 30;
+    F.one.split(" ").forEach(function (w) { nums[w] = 1; });
+    F.nums.split(" ").forEach(function (p) { var kv = p.split(":"); nums[kv[0]] = +kv[1]; });
+    var w = s.split(/[\s']+/), tp = F.tp.split(" "), forw = F.forw.split(" ");
+    for (var i = 0; i < w.length; i++) {
+      var isH = F.h.test(w[i]), isM = !isH && F.m.test(w[i]);
+      if (!isH && !isM) continue;
+      var p = w[i - 1] || "", digits = /^\d{1,3}$/.test(p), n = digits ? +p : nums[p] || 0;
+      if (digits && tp.indexOf(w[i - 2] || "") >= 0) continue; // "um 18 Uhr", "om 18 uur": eine Uhrzeit, keine Dauer
+      if (!n && forw.indexOf(p) >= 0) n = 1;                   // "przez godzinę" = eine Stunde
+      if (n) return isH ? n * 60 : n;
+    }
+    return 0;
+  }
+  // englisch "… to 7 p.m." + Satzpunkt: kein doppelter Punkt
+  function freeAnswer(text, s) { return freeText(text, s).replace(/\.\.(\s|$)/g, ".$1"); }
+  function freeText(text, s) {
+    var F = FREE[LANG] || FREE.en, A = ASK[LANG] || ASK.en, M = MONTH[LANG] || MONTH.en, S = say(), t0 = today();
+    var ex = null;
+    try { ex = typeof extract === "function" ? extract(String(text)) : null; } catch (e) {}
+    var d = ex && ex.date && isFinite(ex.date) ? ex.date : null;
+    if (d && ex.noYear && d < t0) { d = new Date(d); d.setFullYear(d.getFullYear() + 1); }
+    if (!d) d = A.tomorrow.test(s) ? addDays(t0, 1) : t0;
+    var diff = Math.round((d - t0) / 86400000);
+    var day = diff === 0 ? S.today : diff === 1 ? S.tomorrow : fill(M.on, { d: dayText(d) });
+    var iso = toISO(d), list = (typeof occurrences === "function" ? occurrences(d, d)[iso] : null) || [];
+    var timed = list.filter(function (it) { return it.time; });
+    var dur = durationOf(s), time = ex && /^\d{2}:\d{2}$/.test(ex.time || "") ? ex.time : null, END = 24 * 60 - 1;
+    // freie Zeiten des Tages, in die die gefragte Dauer passt (ohne Dauer: alle ab 15 Minuten, wie im Kalender)
+    var slots = freeSlots(list).filter(function (f) { return minutes(f[1]) - minutes(f[0]) >= (dur || 15); });
+    function slotsText() { return listText(slots.map(function (f) { return spanOf(f[0], f[1]); })); }
+    var whole = spanOf(DAY_FROM, DAY_TO);
+    if (time) {
+      var a = minutes(time), b = Math.min(a + (dur || 60), END);
+      var clash = timed.filter(function (it) {
+        var x = minutes(it.time), y = it.timeEnd ? minutes(it.timeEnd) : x + 60;
+        return x < b && Math.max(y, x + 1) > a;
+      });
+      if (!clash.length) return fill(F.yes, { day: day, span: spanOf(time, hhmm(b)) });
+      var what = listText(clash.map(function (it) {
+        return spokenTitleClean(it) + " " + spanOf(it.time, it.timeEnd || hhmm(Math.min(minutes(it.time) + 60, END)));
+      }));
+      return fill(F.no, { day: day, what: what }) + " " + (slots.length ? fill(F.then, { slots: slotsText() }) : fill(F.noFit, { span: whole }));
+    }
+    if (!timed.length) return cap(fill(F.all, { day: day }));
+    return cap(slots.length ? fill(F.free, { day: day, slots: slotsText() }) : fill(F.full, { day: day, span: whole }));
+  }
+
   // Ist text eine Frage nach Fristen? Dann Antwort sprechen und zurückgeben, sonst null (= neue Frist anlegen).
   // force: Knopf "Frag Livo" - immer als Frage beantworten
   window.livoAnswer = function (text, force) {
@@ -744,6 +876,9 @@
     var Q = QX[LANG] || QX.en;
     var asked = hasQ || A.strong.test(s) || Q.count.test(s) || Q.next1.test(s) || (A.weak.test(s) && !dated);
     if (!force && !asked) return null;
+    // "Habe ich am Samstag um 18 Uhr eine Stunde frei?" - freie Zeit statt Fristen
+    var F = FREE[LANG] || FREE.en;
+    if (F.q.test(s) && !F.not.test(s)) { var free = freeAnswer(text, s); speak(null, free); return free; }
     // "Frag Livo" mit nur einem Stichwort ("Zahnarzt"): die passende Frist suchen, sonst wie "Was steht an?"
     var W = WHEN[LANG] || WHEN.en, answer = force && !asked ? whenAnswer(s) : null;
     if (answer === W.none) answer = null;
