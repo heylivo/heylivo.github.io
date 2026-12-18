@@ -233,7 +233,10 @@
   function cloudOn() {
     return !!CLOUD[LANG] && !cloudOff && typeof sb !== "undefined" && !!sb && !(typeof DEMO !== "undefined" && DEMO) && typeof Audio === "function";
   }
-  function cloudId(text) { return location.origin + "/livo-tts/" + LANG + "/" + encodeURIComponent(text); }
+  // Aussprache: im griechischen Satz liest die Stimme "Livo" wie "Leivo" - griechisch geschrieben ("Λίβο") klingt es
+  // richtig. Nur gesprochen, am Bildschirm bleibt "Livo".
+  function sayable(text) { return LANG === "el" ? String(text).replace(/Livo/g, "Λίβο") : text; }
+  function cloudId(text) { return location.origin + "/livo-tts/" + LANG + "/" + encodeURIComponent(sayable(text)); }
   // Ansage holen - Promise auf das MP3 (Blob) oder null
   function cloudFetch(text) {
     if (!cloudOn()) return Promise.resolve(null);
@@ -252,7 +255,7 @@
     var res = await fetch(SUPABASE_URL + "/functions/v1/speak", {
       method: "POST",
       headers: { "Content-Type": "application/json", apikey: SUPABASE_KEY, Authorization: "Bearer " + token },
-      body: JSON.stringify({ text: text, lang: LANG })
+      body: JSON.stringify({ text: sayable(text), lang: LANG })
     });
     if (!res.ok) throw new Error("speak " + res.status);
     var blob = await res.blob();
@@ -367,7 +370,7 @@
     var synth = window.speechSynthesis, started = false, text = given || greetingText();
     if (!canSpeak) { if (onDone) onDone(); return; }
     synth.cancel();
-    var u = new SpeechSynthesisUtterance(text);
+    var u = new SpeechSynthesisUtterance(sayable(text));
     u.lang = LOCALE || LANG;
     var v = pickVoice();
     if (v) u.voice = v;
