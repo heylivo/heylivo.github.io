@@ -19,7 +19,7 @@
     en: { hi: ["Good morning!", "Good afternoon!", "Good evening!", "Hi!"], intro: "Coming up:", and: "and", more: "{n} more", more1: "one more",
       today: "today", tomorrow: "tomorrow", days: "in {n} days", yesterday: "overdue since yesterday", overdue: "{n} days overdue",
       running: "happening now", at: "at {h12}:{m} {ap}", atH: "at {h12} {ap}" },
-    el: { hi: ["Καλημέρα!", "Γεια σου!", "Καλησπέρα!", "Γεια σου!"], intro: "Έρχονται:", and: "και", more: "άλλες {n}", more1: "μία ακόμα",
+    el: { hi: ["Καλημέρα!", "Γεια σου!", "Καλησπέρα!", "Γεια σου!"], intro: "Έρχονται:", and: "και", more: "άλλα {n}", more1: "άλλο ένα",
       today: "σήμερα", tomorrow: "αύριο", days: "σε {n} μέρες", yesterday: "έληξε χθες", overdue: "έληξε πριν από {n} μέρες",
       running: "τώρα σε εξέλιξη", at: "στις {h}:{m}", atH: "στις {h}" },
     es: { hi: ["¡Buenos días!", "¡Buenas tardes!", "¡Buenas tardes!", "¡Buenas noches!"], intro: "Lo que viene:", and: "y", more: "{n} plazos más", more1: "un plazo más",
@@ -200,7 +200,8 @@
   // Browser laden ihre Stimmen erst nach dem Öffnen nach (Edge: die Online-Frauenstimmen kommen nach den
   // eingebauten Windows-Stimmen, für Griechisch ist eingebaut nur "Stefanos"). Livo wartet deshalb, bis eine
   // Frauenstimme der Sprache da ist - höchstens VOICE_WAIT ms, danach spricht sie mit dem, was es gibt.
-  var VOICE_WAIT = 3000, gaveUp = false;
+  // 6 s: Edge lädt "Athina" (Griechisch) manchmal erst nach 3-4 s, bis dahin gibt es nur "Stefanos".
+  var VOICE_WAIT = 6000, gaveUp = false;
   function hasFemale() { return langVoices().some(function (v) { return gender(v.name) > 0; }); }
   function whenVoices(cb) {
     if (gaveUp || hasFemale()) return cb();
@@ -222,12 +223,13 @@
   // bleiben auf dem Gerät (Cache "livo-tts"), dieselbe Ansage wird also nicht neu geholt. Geholt wird schon beim
   // Öffnen (showGreeting), damit sie beim Tippen sofort spielt - Safari erlaubt Ton nur direkt beim Tippen.
   // Klappt es nicht (offline, Funktion oder Schlüssel fehlt, Grenze erreicht, länger als CLOUD_WAIT), spricht wie
-  // bisher die Stimme des Browsers; nach einem Fehler in dieser Sitzung nur noch sie.
+  // bisher die Stimme des Browsers. Ein einzelner Fehler (z. B. die Funktion startet gerade) schaltet Seraphina
+  // nicht ab - Livo versucht es noch einmal; erst nach 3 Fehlern in dieser Sitzung bleibt es bei der Browser-Stimme.
   // Seit 17.12.2026 alle App-Sprachen mit Seraphina (supabase/functions/speak).
   // TTS_CACHE hochzählen, wenn sich eine Stimme in speak ändert (alte Ansagen sonst im Gerät).
   var CLOUD = { de: 1, en: 1, el: 1, es: 1, fr: 1, it: 1, nl: 1, pl: 1, pt: 1, tr: 1 }, CLOUD_WAIT = 4000, CLOUD_MAX = 10000, TTS_CACHE = "livo-tts-3", TTS_KEEP = 20;
   try { caches.delete("livo-tts-1"); caches.delete("livo-tts-2"); } catch (e) {} // Englisch war Sonia, dann Emma
-  var cloudJobs = {}, cloudReady = {}, cloudOff = false, cloudAudio = null, gen = 0;
+  var cloudJobs = {}, cloudReady = {}, cloudOff = false, cloudFails = 0, cloudAudio = null, gen = 0;
   function cloudOn() {
     return !!CLOUD[LANG] && !cloudOff && typeof sb !== "undefined" && !!sb && !(typeof DEMO !== "undefined" && DEMO) && typeof Audio === "function";
   }
@@ -236,9 +238,10 @@
   function cloudFetch(text) {
     if (!cloudOn()) return Promise.resolve(null);
     var id = cloudId(text);
+    // Fehlschlag nicht merken (nächster Versuch holt neu); erst nach 3 Fehlern Seraphina für diese Sitzung aus
     if (!cloudJobs[id]) cloudJobs[id] = cloudLoad(id, text).then(
-      function (blob) { if (blob) cloudReady[id] = blob; return blob; },
-      function () { cloudOff = true; return null; });
+      function (blob) { if (blob) { cloudFails = 0; cloudReady[id] = blob; } else delete cloudJobs[id]; return blob; },
+      function () { delete cloudJobs[id]; if (++cloudFails >= 3) cloudOff = true; return null; });
     return cloudJobs[id];
   }
   async function cloudLoad(id, text) {
@@ -314,25 +317,36 @@
   var pendingText = null; // was beim nächsten Tipp gesprochen wird, falls der Browser blockiert hat
   function speak(onBlocked, given) {
     stopAll();
-    var text = given || greetingText(), my = gen;
+    var text = given || greetingText(), my = gen, done = false, asked = false;
     pendingText = given || null;
-    function browser() { whenVoices(function () { if (my === gen) speakBrowser(onBlocked, text); }); }
+    // Browser-Stimme als Ersatz. Sie wartet erst auf eine Frauenstimme (whenVoices) - kommt Seraphina in der
+    // Zwischenzeit doch noch an, spricht Seraphina (done).
+    function browser() {
+      if (asked) return;
+      asked = true;
+      whenVoices(function () { if (my === gen && !done) { done = true; speakBrowser(onBlocked, text); } });
+    }
     if (!cloudOn()) return browser();
     var ready = cloudReady[cloudId(text)];
     if (ready) return playCloud(ready, onBlocked, text); // schon geladen: sofort, noch im Tipp
     // Beim ersten Mal startet die Funktion erst (dauert länger). Hat der Browser keine Frauenstimme der Sprache
-    // (Edge Griechisch: nur "Stefanos"), lieber bis CLOUD_MAX auf Seraphina warten als mit Männerstimme sprechen.
-    var settled = false, started = Date.now(), timer = setTimeout(function fallback() {
-      if (settled) return;
+    // (Chrome am PC, Griechisch: nur "Stefanos"), lieber bis CLOUD_MAX auf Seraphina warten als mit Männerstimme sprechen.
+    var started = Date.now(), timer = setTimeout(function fallback() {
+      if (done) return;
       if (canSpeak && !hasFemale() && Date.now() - started < CLOUD_MAX) { timer = setTimeout(fallback, 500); return; }
-      settled = true; browser();
+      browser();
     }, CLOUD_WAIT);
-    cloudFetch(text).then(function (blob) {
-      if (settled) return;
-      settled = true; clearTimeout(timer);
-      if (my !== gen) return; // inzwischen angehalten oder neu gestartet
-      if (blob) playCloud(blob, onBlocked, text); else browser();
-    });
+    // Klappt der erste Abruf nicht (Funktion startet gerade), einmal neu versuchen, solange Zeit ist
+    var tries = 0;
+    (function load() {
+      cloudFetch(text).then(function (blob) {
+        if (done) return;
+        if (my !== gen) { done = true; clearTimeout(timer); return; } // inzwischen angehalten oder neu gestartet
+        if (!blob && ++tries < 2 && cloudOn() && Date.now() - started < CLOUD_MAX - 2000) { setTimeout(load, 600); return; }
+        clearTimeout(timer);
+        if (blob) { done = true; playCloud(blob, onBlocked, text); } else browser();
+      });
+    })();
   }
 
   // Stimme des Browsers (alle anderen Sprachen, und Ersatz für die Server-Stimme)
