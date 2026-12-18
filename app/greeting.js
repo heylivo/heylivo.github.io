@@ -13,34 +13,34 @@
   // "Guten Morgen! Das steht an: Zahnarzt heute um 10 Uhr, Kfz-Versicherung morgen und Urlaub in 7 Tagen."
   // hi = Gruß nach Tageszeit [5-12 Uhr, 12-18, 18-22, nachts]. at = mit Minuten, atH = volle Stunde ({h} ohne führende Null).
   var SAY = {
-    de: { hi: ["Guten Morgen!", "Hallo!", "Guten Abend!", "Hallo!"], intro: "Das steht an:", and: "und", more: "{n} weitere",
+    de: { hi: ["Guten Morgen!", "Hallo!", "Guten Abend!", "Hallo!"], intro: "Das steht an:", and: "und", more: "{n} weitere Fristen", more1: "eine weitere Frist",
       today: "heute", tomorrow: "morgen", days: "in {n} Tagen", yesterday: "seit gestern überfällig", overdue: "seit {n} Tagen überfällig",
       running: "läuft gerade", at: "um {h}:{m}", atH: "um {h} Uhr" },
-    en: { hi: ["Good morning!", "Good afternoon!", "Good evening!", "Hi!"], intro: "Coming up:", and: "and", more: "{n} more",
+    en: { hi: ["Good morning!", "Good afternoon!", "Good evening!", "Hi!"], intro: "Coming up:", and: "and", more: "{n} more", more1: "one more",
       today: "today", tomorrow: "tomorrow", days: "in {n} days", yesterday: "overdue since yesterday", overdue: "{n} days overdue",
       running: "happening now", at: "at {h12}:{m} {ap}", atH: "at {h12} {ap}" },
-    el: { hi: ["Καλημέρα!", "Γεια σου!", "Καλησπέρα!", "Γεια σου!"], intro: "Έρχονται:", and: "και", more: "άλλες {n}",
+    el: { hi: ["Καλημέρα!", "Γεια σου!", "Καλησπέρα!", "Γεια σου!"], intro: "Έρχονται:", and: "και", more: "άλλες {n}", more1: "μία ακόμα",
       today: "σήμερα", tomorrow: "αύριο", days: "σε {n} μέρες", yesterday: "έληξε χθες", overdue: "έληξε πριν από {n} μέρες",
       running: "τώρα σε εξέλιξη", at: "στις {h}:{m}", atH: "στις {h}" },
-    es: { hi: ["¡Buenos días!", "¡Buenas tardes!", "¡Buenas tardes!", "¡Buenas noches!"], intro: "Lo que viene:", and: "y", more: "{n} más",
+    es: { hi: ["¡Buenos días!", "¡Buenas tardes!", "¡Buenas tardes!", "¡Buenas noches!"], intro: "Lo que viene:", and: "y", more: "{n} plazos más", more1: "un plazo más",
       today: "hoy", tomorrow: "mañana", days: "en {n} días", yesterday: "venció ayer", overdue: "vencido hace {n} días",
       running: "en curso", at: "a las {h}:{m}", atH: "a las {h}" },
-    fr: { hi: ["Bonjour !", "Bonjour !", "Bonsoir !", "Bonsoir !"], intro: "À venir :", and: "et", more: "{n} autres",
+    fr: { hi: ["Bonjour !", "Bonjour !", "Bonsoir !", "Bonsoir !"], intro: "À venir :", and: "et", more: "{n} autres échéances", more1: "une autre échéance",
       today: "aujourd'hui", tomorrow: "demain", days: "dans {n} jours", yesterday: "en retard depuis hier", overdue: "en retard de {n} jours",
       running: "en cours", at: "à {h} h {m}", atH: "à {h} h" },
-    it: { hi: ["Buongiorno!", "Ciao!", "Buonasera!", "Ciao!"], intro: "In arrivo:", and: "e", more: "altre {n}",
+    it: { hi: ["Buongiorno!", "Ciao!", "Buonasera!", "Ciao!"], intro: "In arrivo:", and: "e", more: "altre {n} scadenze", more1: "un'altra scadenza",
       today: "oggi", tomorrow: "domani", days: "tra {n} giorni", yesterday: "scaduto ieri", overdue: "scaduto da {n} giorni",
       running: "in corso", at: "alle {h}:{m}", atH: "alle {h}" },
-    nl: { hi: ["Goedemorgen!", "Goedemiddag!", "Goedenavond!", "Hallo!"], intro: "Dit komt eraan:", and: "en", more: "nog {n}",
+    nl: { hi: ["Goedemorgen!", "Goedemiddag!", "Goedenavond!", "Hallo!"], intro: "Dit komt eraan:", and: "en", more: "nog {n}", more1: "nog één",
       today: "vandaag", tomorrow: "morgen", days: "over {n} dagen", yesterday: "sinds gisteren verlopen", overdue: "{n} dagen te laat",
       running: "loopt nu", at: "om {h}:{m}", atH: "om {h} uur" },
-    pl: { hi: ["Dzień dobry!", "Cześć!", "Dobry wieczór!", "Cześć!"], intro: "Nadchodzi:", and: "i", more: "jeszcze {n}",
+    pl: { hi: ["Dzień dobry!", "Cześć!", "Dobry wieczór!", "Cześć!"], intro: "Nadchodzi:", and: "i", more: "jeszcze {n}", more1: "jeszcze jeden",
       today: "dziś", tomorrow: "jutro", days: "za {n} dni", yesterday: "minął wczoraj", overdue: "{n} dni po terminie",
       running: "trwa", at: "o {h}:{m}", atH: "o {h}:00" },
-    pt: { hi: ["Bom dia!", "Boa tarde!", "Boa noite!", "Olá!"], intro: "Em breve:", and: "e", more: "mais {n}",
+    pt: { hi: ["Bom dia!", "Boa tarde!", "Boa noite!", "Olá!"], intro: "Em breve:", and: "e", more: "mais {n} prazos", more1: "mais um prazo",
       today: "hoje", tomorrow: "amanhã", days: "daqui a {n} dias", yesterday: "venceu ontem", overdue: "atrasado há {n} dias",
       running: "a decorrer", at: "às {h}:{m}", atH: "às {h} horas" },
-    tr: { hi: ["Günaydın!", "Merhaba!", "İyi akşamlar!", "Merhaba!"], intro: "Yaklaşanlar:", and: "ve", more: "{n} tane daha",
+    tr: { hi: ["Günaydın!", "Merhaba!", "İyi akşamlar!", "Merhaba!"], intro: "Yaklaşanlar:", and: "ve", more: "{n} tane daha", more1: "bir tane daha",
       today: "bugün", tomorrow: "yarın", days: "{n} gün sonra", yesterday: "dün geçti", overdue: "{n} gün geçti",
       running: "devam ediyor", at: "saat {h}:{m}", atH: "saat {h}:00" }
   };
@@ -87,6 +87,10 @@
     return parts.slice(0, -1).join(", ") + " " + say().and + " " + parts[parts.length - 1];
   }
   var MAX = 4;            // mehr als vier Fristen vorzulesen wird zu lang
+  // Wie viele Fristen mit Namen nennen? Bleibt nur eine übrig, wird sie auch genannt - "und 1 weitere" ist länger als der Name.
+  function shownOf(n) { return n === MAX + 1 ? n : MAX; }
+  // "und 2 weitere Fristen"; Einzahl ausgeschrieben ("eine weitere Frist"), sonst liest die Stimme "1" als "eins"
+  function moreText(n) { var S = say(); return n === 1 && S.more1 ? S.more1 : fill(S.more, { n: n }); }
   var canSpeak = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
   var curBtn = null;      // Lautsprecher-Knopf der aktuellen Leiste (render() baut sie öfter neu auf)
   var tried = false;      // automatisches Sprechen nur einmal pro Öffnen der App
@@ -102,13 +106,14 @@
     var hello = hi(new Date().getHours());
     var due = dueItems();
     if (!due.length) return hello + " " + t("today.good") + " " + t("today.goodText");
-    var parts = due.slice(0, MAX).map(function (it) {
+    var shown = shownOf(due.length);
+    var parts = due.slice(0, shown).map(function (it) {
       // "Arzttermin – Zahnarzt": statt Gedankenstrich eine kurze Sprechpause (Komma)
       var title = spokenTitle(it).replace(/\s+[–—-]\s+/g, ", ").replace(/[.:;!?]+$/, "");
       return title + " " + whenSpoken(it);
     });
-    var rest = due.length - MAX;
-    if (rest > 0) parts.push(fill(say().more, { n: rest }));
+    var rest = due.length - shown;
+    if (rest > 0) parts.push(moreText(rest));
     var list = listText(parts);
     return hello + " " + say().intro + " " + list + (/[.!?]$/.test(list) ? "" : "."); // "… at 9 a.m." ohne zweiten Punkt
   }
@@ -147,7 +152,8 @@
     "ahmet tolga cem");
   // Chromes eigene Stimmen heißen nur nach der Sprache; diese sind weiblich.
   var GOOGLE_FEMALE = /^google (deutsch|us english|francais|italiano|nederlands|polski|portugues do brasil|espanol de estados unidos)$/;
-  function plain(s) { return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+  // ohne Akzente, klein; polnisches "ł" ist kein Akzent-Buchstabe und wird eigens zu "l" ("przyszłym" -> "przyszlym")
+  function plain(s) { return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/ł/g, "l"); }
   // +1 = Frau, -1 = Mann, 0 = unbekannt
   function gender(name) {
     var n = plain(name), words = n.split(/[^a-z0-9Ͱ-Ͽ]+/);
@@ -219,7 +225,7 @@
   // bisher die Stimme des Browsers; nach einem Fehler in dieser Sitzung nur noch sie.
   // Seit 17.12.2026 alle App-Sprachen mit Seraphina (supabase/functions/speak).
   // TTS_CACHE hochzählen, wenn sich eine Stimme in speak ändert (alte Ansagen sonst im Gerät).
-  var CLOUD = { de: 1, en: 1, el: 1, es: 1, fr: 1, it: 1, nl: 1, pl: 1, pt: 1, tr: 1 }, CLOUD_WAIT = 2500, TTS_CACHE = "livo-tts-3", TTS_KEEP = 20;
+  var CLOUD = { de: 1, en: 1, el: 1, es: 1, fr: 1, it: 1, nl: 1, pl: 1, pt: 1, tr: 1 }, CLOUD_WAIT = 4000, CLOUD_MAX = 10000, TTS_CACHE = "livo-tts-3", TTS_KEEP = 20;
   try { caches.delete("livo-tts-1"); caches.delete("livo-tts-2"); } catch (e) {} // Englisch war Sonia, dann Emma
   var cloudJobs = {}, cloudReady = {}, cloudOff = false, cloudAudio = null, gen = 0;
   function cloudOn() {
@@ -274,6 +280,19 @@
     });
     paint();
   }
+  // Funktion "speak" aufwecken (z. B. beim Öffnen von "Frag Livo"), damit die erste Antwort schnell kommt:
+  // leerer Text - die Funktion prüft die Anmeldung und lehnt ab, bevor Azure gefragt wird (kostet nichts).
+  var warmAt = 0;
+  window.livoWarm = function () {
+    if (!cloudOn() || Date.now() - warmAt < 60000) return;
+    warmAt = Date.now();
+    sb.auth.getSession().then(function (s) {
+      var token = s.data.session && s.data.session.access_token;
+      if (token) fetch(SUPABASE_URL + "/functions/v1/speak", { method: "POST",
+        headers: { "Content-Type": "application/json", apikey: SUPABASE_KEY, Authorization: "Bearer " + token },
+        body: JSON.stringify({ text: "", lang: LANG }) }).catch(function () {});
+    }).catch(function () {});
+  };
   // alles anhalten - auch eine Ansage, die gerade noch geladen wird (gen)
   function stopAll() {
     gen++;
@@ -301,8 +320,13 @@
     if (!cloudOn()) return browser();
     var ready = cloudReady[cloudId(text)];
     if (ready) return playCloud(ready, onBlocked, text); // schon geladen: sofort, noch im Tipp
-    var settled = false;
-    var timer = setTimeout(function () { if (!settled) { settled = true; browser(); } }, CLOUD_WAIT);
+    // Beim ersten Mal startet die Funktion erst (dauert länger). Hat der Browser keine Frauenstimme der Sprache
+    // (Edge Griechisch: nur "Stefanos"), lieber bis CLOUD_MAX auf Seraphina warten als mit Männerstimme sprechen.
+    var settled = false, started = Date.now(), timer = setTimeout(function fallback() {
+      if (settled) return;
+      if (canSpeak && !hasFemale() && Date.now() - started < CLOUD_MAX) { timer = setTimeout(fallback, 500); return; }
+      settled = true; browser();
+    }, CLOUD_WAIT);
     cloudFetch(text).then(function (blob) {
       if (settled) return;
       settled = true; clearTimeout(timer);
@@ -628,12 +652,13 @@
     var oneYear = from.getFullYear() === to.getFullYear() && to.getFullYear() !== nowYear(); // Jahr steht in der Überschrift
     if (count) return head + colon() + " " + countText(list.length) + ".";
     if (!list.length) return head + colon() + " " + X.nothing + ".";
-    var parts = list.slice(0, MAX).map(function (x) {
+    var shown = shownOf(list.length);
+    var parts = list.slice(0, shown).map(function (x) {
       var it = x.it, title = spokenTitleClean(it), first = x.iso === it.due, at = it.time && first ? " " + atText(it.time) : "";
       if (single) return title + (it.end && !first ? " " + S.running : at);
       return title + " " + fill(M.on, { d: dayText(fromISO(x.iso), false, oneYear) }) + at;
     });
-    if (list.length > MAX) parts.push(fill(S.more, { n: list.length - MAX }));
+    if (list.length > shown) parts.push(moreText(list.length - shown));
     var body = listText(parts);
     return head + colon() + " " + body + (/[.!?]$/.test(body) ? "" : ".");
   }
@@ -683,13 +708,14 @@
       return d <= 7;
     });
     if (!list.length) return range ? R[range] + " " + R.nothing + ". " + t("today.good") : t("today.good") + " " + t("today.goodText");
-    var parts = list.slice(0, MAX).map(function (it) {
+    var shown = shownOf(list.length);
+    var parts = list.slice(0, shown).map(function (it) {
       var s = status(it), title = spokenTitleClean(it);
       if (range === "today") return title + (s.running ? " " + S.running : it.time ? " " + atText(it.time) : "");
       if (range === "tomorrow") return title + (it.time ? " " + atText(it.time) : "");
       return title + " " + whenSpoken(it);
     });
-    if (list.length > MAX) parts.push(fill(S.more, { n: list.length - MAX }));
+    if (list.length > shown) parts.push(moreText(list.length - shown));
     var body = listText(parts);
     return (range ? R[range] : S.intro) + " " + body + (/[.!?]$/.test(body) ? "" : ".");
   }

@@ -765,6 +765,8 @@ function showVoice(ask) {
     '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
 
   askMode = !!ask;
+  // Server-Stimme schon aufwecken, während man spricht - sonst kommt die erste Antwort mit der Browser-Stimme
+  if (ask && typeof livoWarm === "function") livoWarm();
   pendingSaid = "";
   document.getElementById("sayForm").addEventListener("submit", function (e) {
     e.preventDefault();
