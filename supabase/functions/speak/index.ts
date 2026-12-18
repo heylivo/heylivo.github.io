@@ -23,11 +23,11 @@ const supabase = createClient(Deno.env.get('SUPABASE_URL') ?? '', Deno.env.get('
 const KEY = Deno.env.get('AZURE_SPEECH_KEY') ?? '';
 const REGION = (Deno.env.get('AZURE_SPEECH_REGION') ?? 'germanywestcentral').trim().toLowerCase();
 
-// Seraphina spricht jede App-Sprache; <lang> stellt Sprache und Akzent fest ein (Englisch britisch wie die
-// App-Texte, Portugiesisch aus Portugal). Tempo wie in der App gewählt: Deutsch 1,1 = +10 %, sonst normal.
+// Seraphina spricht jede App-Sprache; <lang> stellt Sprache und Akzent fest ein (Englisch amerikanisch - am
+// 18.12.2026 statt britisch gewünscht -, Portugiesisch aus Portugal). Tempo wie in der App gewählt: Deutsch 1,1 = +10 %, sonst normal.
 // multi: nur Multilingual-Stimmen kennen <lang>.
 const SERAPHINA = 'de-DE-SeraphinaMultilingualNeural';
-const LOCALE = { de: 'de-DE', en: 'en-GB', el: 'el-GR', es: 'es-ES', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', pl: 'pl-PL', pt: 'pt-PT', tr: 'tr-TR' };
+const LOCALE = { de: 'de-DE', en: 'en-US', el: 'el-GR', es: 'es-ES', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', pl: 'pl-PL', pt: 'pt-PT', tr: 'tr-TR' };
 const VOICES = Object.fromEntries(Object.entries(LOCALE).map(([k, lang]) =>
   [k, { lang, voice: SERAPHINA, rate: k === 'de' ? '+10%' : '0%', multi: true }]));
 const MAX_LEN = 600, MAX_PER_HOUR = 30, MAX_CHARS_PER_HOUR = 6000;

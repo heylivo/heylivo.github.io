@@ -165,12 +165,12 @@
     return (window.speechSynthesis.getVoices() || []).filter(function (v) { return v.lang.toLowerCase().indexOf(LANG) === 0; });
   }
 
-  // Im Stimmenvergleich (17.12.2026) gewählt, beide Tempo 1,0: Englisch "Google UK English Female" (die App-Texte
-  // sind britisch) und "Google US English" für Geräte auf amerikanischem Englisch (en-US). Gibt es sie nicht
-  // (Edge, Safari), entscheidet die Wertung unten.
+  // Im Stimmenvergleich (17.12.2026) gewählt, Tempo 1,0: Englisch "Google US English" - seit 18.12.2026 ohne
+  // britischen Akzent, wie Seraphina (vorher "Google UK English Female"). Gibt es sie nicht (Edge, Safari),
+  // entscheidet die Wertung unten.
   // Spanisch: "Google español de Estados Unidos" (sicher eine Frauenstimme), ebenfalls im Vergleich gewählt.
   var PREFER = {
-    en: /^en-us/i.test(String(LOCALE)) ? /^Google US English$/i : /^Google UK English Female$/i,
+    en: /^Google US English$/i,
     es: /^Google español de Estados Unidos$/i
   };
   // Tempo: Deutsch klang langgezogen (gemessen: Edge 99, Google Deutsch 112 Wörter/Min) -> 1,1;
@@ -227,8 +227,9 @@
   // nicht ab - Livo versucht es noch einmal; erst nach 3 Fehlern in dieser Sitzung bleibt es bei der Browser-Stimme.
   // Seit 17.12.2026 alle App-Sprachen mit Seraphina (supabase/functions/speak).
   // TTS_CACHE hochzählen, wenn sich eine Stimme in speak ändert (alte Ansagen sonst im Gerät).
-  var CLOUD = { de: 1, en: 1, el: 1, es: 1, fr: 1, it: 1, nl: 1, pl: 1, pt: 1, tr: 1 }, CLOUD_WAIT = 4000, CLOUD_MAX = 10000, TTS_CACHE = "livo-tts-3", TTS_KEEP = 20;
-  try { caches.delete("livo-tts-1"); caches.delete("livo-tts-2"); } catch (e) {} // Englisch war Sonia, dann Emma
+  var CLOUD = { de: 1, en: 1, el: 1, es: 1, fr: 1, it: 1, nl: 1, pl: 1, pt: 1, tr: 1 }, CLOUD_WAIT = 4000, CLOUD_MAX = 10000, TTS_CACHE = "livo-tts-4", TTS_KEEP = 20;
+  // Englisch war Sonia, dann Emma, dann Seraphina britisch (bis 18.12.2026) - alte Ansagen aus dem Gerät löschen
+  try { caches.delete("livo-tts-1"); caches.delete("livo-tts-2"); caches.delete("livo-tts-3"); } catch (e) {}
   var cloudJobs = {}, cloudReady = {}, cloudOff = false, cloudFails = 0, cloudAudio = null, gen = 0;
   function cloudOn() {
     return !!CLOUD[LANG] && !cloudOff && typeof sb !== "undefined" && !!sb && !(typeof DEMO !== "undefined" && DEMO) && typeof Audio === "function";
