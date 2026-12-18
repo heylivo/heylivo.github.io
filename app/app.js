@@ -346,7 +346,7 @@ function todayHTML(all) {
   // "Frag Livo" links neben dem Lautsprecher (den setzt greeting.js dahinter), in denselben Farben
   return '<div class="todaybox"><div class="todaybox-head has-ask">' + ico("sun") + '<b>' + esc(t("today.title")) + '</b>' +
     '<span class="livo-ask"><button type="button" class="livo-greet-btn livo-ask-btn" data-act="ask" aria-label="' + esc(t("info.ask")) + '" title="' + esc(t("info.ask")) + '">' + QA_BAR + '</button>' +
-    '<span class="livo-ask-lbl" aria-hidden="true">' + esc(t("info.ask")) + '</span></span></div>' +
+    '<span class="livo-lbl" aria-hidden="true">' + esc(t("info.ask")) + '</span></span></div>' +
     '<div class="tstats">' + cards + '</div></div>';
 }
 

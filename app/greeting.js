@@ -1027,7 +1027,8 @@
     var ctl = document.createElement("span");
     ctl.className = "livo-greet-ctl";
     ctl.innerHTML = '<span class="livo-greet-txt">' + esc(greetingText()) + "</span>" + // nur für Bildschirmleser, optisch versteckt
-      (canSpeak ? '<button type="button" class="livo-greet-btn" aria-pressed="false" aria-label="Livo">' + SVG_SPK + SVG_STOP + "</button>" : "");
+      (canSpeak ? '<button type="button" class="livo-greet-btn" aria-pressed="false" aria-label="' + esc(t("voice.read")) + '">' + SVG_SPK + SVG_STOP + "</button>" +
+        '<span class="livo-lbl" aria-hidden="true">' + esc(t("voice.read")) + "</span>" : ""); // "Vorlesen" unter dem Lautsprecher, wie "Frag Livo"
     head.appendChild(ctl);
     var btn = ctl.querySelector(".livo-greet-btn");
     curBtn = btn;
