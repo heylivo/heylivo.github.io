@@ -1071,6 +1071,7 @@
       (UNTIL_STOP[LANG] || "").split(" ").forEach(function (w) { stop[w] = 1; });
       var hits2 = K.whenHits(q.replace(X.until, " ").split(" ").filter(function (w) { return w && !stop[w]; }).join(" "));
       if (hits2 && hits2.length) { var it = hits2[0]; return daySentence(K.title(it), fromISO(it.due)); }
+      if (K.birthdayAsked(s)) return K.birthdayNone(); // "Wie viele Tage noch bis zu Irenes Geburtstag?" - nicht eingetragen
       return null;
     }
     if (dq) {
@@ -1078,7 +1079,7 @@
       if (r2) return dateSentence(r2.d, namedDate(text));
       var rest = q.replace(X.dateq, " ");
       var hits3 = K.whenHits(rest);
-      if (hits3 && hits3.length) return K.whenAnswer(rest); // "An welchem Tag ist mein Zahnarzttermin?"
+      if ((hits3 && hits3.length) || K.birthdayAsked(rest)) return K.whenAnswer(rest); // "An welchem Tag ist mein Zahnarzttermin?"
       return dateSentence(t0(), false);
     }
     return null;

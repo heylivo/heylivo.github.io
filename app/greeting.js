@@ -514,6 +514,7 @@
   // Fristen, die am besten zu den Suchwörtern in s passen ([] = keine), null = keine Suchwörter.
   // Auch für die Kalenderfragen (datefacts.js: "Wie viele Tage noch bis zum TÜV?").
   function whenHits(s) {
+    if (birthdayAsked(s)) return birthdayFind(s); // "Wann hat Irene Geburtstag?" - eigene Suche nach dem Namen
     var W = WHEN[LANG] || WHEN.en, stop = {};
     W.stop.split(" ").forEach(function (w) { stop[plain(w)] = 1; });
     // Apostroph trennt: "d'identité" -> "identite", "Ocak'ta" -> "ocak"
@@ -545,7 +546,7 @@
   function whenAnswer(s) {
     var W = WHEN[LANG] || WHEN.en, M = MONTH[LANG] || MONTH.en, loc = LOCALE || LANG, hits = whenHits(s);
     if (!hits) return null;
-    if (!hits.length) return W.none;
+    if (!hits.length) return birthdayAsked(s) ? birthdayNone() : W.none;
     var nowY = new Date().getFullYear();
     var parts = hits.slice(0, 3).map(function (it) {
       var d = fromISO(it.due), s2 = status(it);
@@ -1018,42 +1019,116 @@
     pt: "quais qual que tenho ha todos todas meus minhas mostra diz calendario prazos compromissos",
     tr: "hangi hangileri var mi takvimde takvim tum butun benim goster soyle tarihler tarihleri"
   };
-  // Frage nach Geburtstagen (auch "jarig", "cumple años", "faz anos"); none = keiner eingetragen
+  // Frage nach Geburtstagen (auch "jarig", "cumple años", "faz anos"). none = keiner eingetragen, miss = der gefragte Name
+  // ist nicht dabei ({l} = die eingetragenen), stop = Wörter der Frage, die kein Name sind.
   var BDAY = {
-    de: { q: /geburtstag/, none: "Es ist noch kein Geburtstag eingetragen." },
-    en: { q: /birthday/, none: "No birthday has been added yet." },
-    el: { q: /γενεθλι|γιορταζ/, none: "Δεν έχεις προσθέσει ακόμα γενέθλια." },
-    es: { q: /cumple/, none: "Todavía no hay ningún cumpleaños guardado." },
-    fr: { q: /anniversaire/, none: "Aucun anniversaire n'est encore enregistré." },
-    it: { q: /compleann|(compie|compiono) gli anni/, none: "Non c'è ancora nessun compleanno salvato." },
-    nl: { q: /jarig|verjaar/, none: "Er is nog geen verjaardag ingevoerd." },
-    pl: { q: /urodzin/, none: "Nie ma jeszcze zapisanych urodzin." },
-    pt: { q: /aniversario|(faz|fazem) anos/, none: "Ainda não há nenhum aniversário guardado." },
-    tr: { q: /dogum gun/, none: "Henüz kayıtlı bir doğum günü yok." }
+    de: { q: /geburtstag/, none: "Es ist noch kein Geburtstag eingetragen.", miss: "Diesen Geburtstag habe ich nicht gefunden. Eingetragen: {l}",
+      stop: "wer wen wem hat haben hatte bald demnachst nachste nachsten nachster nachstes kommt kommen kommende kommenden feiert feiern denn eigentlich von vom und oder sind jahr dieses jemand als" },
+    en: { q: /birthday/, none: "No birthday has been added yet.", miss: "I couldn't find that birthday. Saved: {l}",
+      stop: "who whose has have having soon coming celebrate celebrates celebrating and or people anyone someone upcoming year this" },
+    el: { q: /γενεθλι|γιορταζ/, none: "Δεν έχεις προσθέσει ακόμα γενέθλια.", miss: "Δεν βρήκα αυτά τα γενέθλια. Καταχωρημένα: {l}",
+      stop: "ποιος ποια ποιοι ποιανου εχει εχουν συντομα επομενα επομενος των τις τους και φετος καποιος" },
+    es: { q: /cumple/, none: "Todavía no hay ningún cumpleaños guardado.", miss: "No he encontrado ese cumpleaños. Guardados: {l}",
+      stop: "quien quienes pronto proximo proximos siguiente tiene alguien ano este" },
+    fr: { q: /anniversaire/, none: "Aucun anniversaire n'est encore enregistré.", miss: "Je n'ai pas trouvé cet anniversaire. Enregistrés : {l}",
+      stop: "qui bientot prochain prochains prochaine fete fetent fetera son ses leur quel quels annee cette quelqu'un" },
+    it: { q: /compleann|(compie|compiono) gli anni/, none: "Non c'è ancora nessun compleanno salvato.", miss: "Non ho trovato questo compleanno. Salvati: {l}",
+      stop: "chi compie compiono breve presto prossimo prossimi festeggia festeggiano fa anno quest'anno qualcuno" },
+    nl: { q: /jarig|verjaar/, none: "Er is nog geen verjaardag ingevoerd.", miss: "Die verjaardag heb ik niet gevonden. Ingevoerd: {l}",
+      stop: "wie wiens binnenkort heeft hebben viert vieren volgende komende jaar dit iemand" },
+    pl: { q: /urodzin/, none: "Nie ma jeszcze zapisanych urodzin.", miss: "Nie ma takich urodzin. Zapisane: {l}",
+      stop: "kto czyje maja niedlugo wkrotce obchodzi obchodza najblizsze nastepne roku ktos" },
+    pt: { q: /aniversario|(faz|fazem) anos/, none: "Ainda não há nenhum aniversário guardado.", miss: "Não encontrei esse aniversário. Guardados: {l}",
+      stop: "quem faz fazem breve proximo proximos tem ano este alguem" },
+    tr: { q: /dogum gun/, none: "Henüz kayıtlı bir doğum günü yok.", miss: "Bu doğum gününü bulamadım. Kayıtlı olanlar: {l}",
+      stop: "kim kimin yakinda siradaki sonraki kutluyor yil bu" }
   };
-  function birthdayAsked(s) { return (BDAY[LANG] || BDAY.en).q.test(s) && !/mariage|casamento/.test(s); } // Hochzeitstag
-  function isBirthday(it) { return it.tpl === "geburtstag" || (it.tpl === "eigene" && birthdayAsked(plain(it.title))); }
-  function topicAnswer(s) {
-    var stop = {};
-    (TOPIC_STOP[LANG] || "").split(" ").forEach(function (w) { stop[w] = 1; });
-    var rest = s.split(" ").filter(function (w) { return w && !stop[w]; }).join(" ");
-    var hits = rest ? whenHits(rest) : null;
-    // "Wer hat bald Geburtstag?": nur Geburtstage (nicht die Geschenk-Erinnerung dazu), mit Namen nur diese Person.
-    // Ist keiner eingetragen, sagt Livo das - statt die nächsten Fristen aufzuzählen.
-    if (birthdayAsked(s)) {
-      var all = sortedItems().filter(isBirthday);
-      if (!all.length) return (BDAY[LANG] || BDAY.en).none;
-      hits = (hits || []).filter(isBirthday);
-      if (!hits.length) hits = all;
+  var BDAY_WORD = /^(geburtstag|birthday|γενεθλι|γιορτ|γιορταζ|cumple|anniversaire|compleann|onomast|verjaar|jarig|urodzin|imienin|aniversario|dogum|gunu|gunleri|anos$|anni$)/;
+  var GIFT_WORD = /geschenk|(^|\s)(gift|present)|δωρ|regal|cadeau|prezent|hediye/;
+  // Hochzeitstag und Geschenk-Erinnerung sind kein Geburtstag
+  function birthdayAsked(s) { return (BDAY[LANG] || BDAY.en).q.test(s) && !/mariage|casamento/.test(s) && !GIFT_WORD.test(s); }
+  // Vorlage "Geburtstag" oder eigene Frist, deren Titel (in irgendeiner Sprache) ein Geburtstag ist
+  function isBirthday(it) {
+    if (it.tpl === "geburtstag") return true;
+    var x = plain(it.title || "");
+    return it.tpl === "eigene" && !GIFT_WORD.test(x) && !/mariage|casamento/.test(x) &&
+      Object.keys(BDAY).some(function (L) { return (L !== "pt" || LANG === "pt") && BDAY[L].q.test(x); }); // span. "aniversario" = Hochzeitstag
+  }
+  // Namen nach dem Klang vergleichen: "Irene", "Irini", "Eirini", "Ειρήνη" -> "irini"; "Jorgos", "Giorgos", "Γιώργου" -> "iorgo".
+  // Griechisch in lateinischen Buchstaben, gleiche Laute gleich geschrieben, ohne Endungs-s ("Irenes", "Νίκος").
+  var GR = { "α": "a", "β": "v", "γ": "g", "δ": "d", "ε": "e", "ζ": "z", "η": "i", "θ": "t", "ι": "i", "κ": "k", "λ": "l", "μ": "m", "ν": "n",
+    "ξ": "ks", "ο": "o", "π": "p", "ρ": "r", "σ": "s", "τ": "t", "υ": "i", "φ": "f", "χ": "h", "ψ": "ps", "ω": "o" };
+  function nameKey(w) {
+    w = plain(w).replace(/ς/g, "σ").replace(/ı/g, "i").replace(/ß/g, "ss");
+    if (/[α-ω]/.test(w)) {
+      w = w.replace(/ου/g, "u").replace(/ει|οι|υι/g, "i").replace(/αι/g, "e").replace(/αυ/g, "av").replace(/ευ/g, "ev")
+        .replace(/^μπ/, "b").replace(/μπ/g, "mb").replace(/^ντ/, "d").replace(/γκ|γγ/g, "g")
+        .replace(/[α-ω]/g, function (c) { return GR[c] || c; }).replace(/u$/, "o"); // "Νίκου" wie "Νίκος"
+    } else {
+      w = w.replace(/ou/g, "u").replace(/ei|ey|ee/g, "i").replace(/ai|ay/g, "e").replace(/ph/g, "f").replace(/th/g, "t").replace(/ch|kh/g, "h")
+        .replace(/mp/g, "mb").replace(/[cq]/g, "k").replace(/x/g, "ks").replace(/w/g, "v").replace(/[yj]/g, "i");
     }
-    if (!hits || !hits.length) return null;
+    return w.replace(/e/g, "i").replace(/^gi(?=[aou])/, "i").replace(/(.)\1+/g, "$1").replace(/(.)s$/, "$1");
+  }
+  // 3 = gleich geschrieben, 2 = gleicher Klang, 1 = ein Laut anders (lange Namen: "Katharina" / "Katerina"), 0 = verschieden.
+  // Der letzte Laut muss stimmen: "Daniel" ist nicht "Daniela".
+  function nameMatch(a, b) {
+    if (a === b || a === b + "s") return 3; // "Lenas Geburtstag": Lena, nicht Lina
+    var x = nameKey(a), y = nameKey(b), m = Math.min(x.length, y.length), M = Math.max(x.length, y.length), i = 0, j = 0;
+    if (x.length < 2 || y.length < 2) return 0;
+    if (x === y) return 2;
+    // Polnischer Genitiv: "urodziny Ireny" = Irena, "urodziny Daniela" = Daniel (aber gefragt "Daniel" ist nicht Daniela)
+    if (LANG === "pl" && m >= 4 && (x === y + "a" || (/[aiou]$/.test(x) && /[aiou]$/.test(y) && x.slice(0, -1) === y.slice(0, -1)))) return 2;
+    if (m < 6 || M - m > 1) return 0;
+    while (i < m && x[i] === y[i]) i++;
+    while (j < m - i && x[x.length - 1 - j] === y[y.length - 1 - j]) j++;
+    return j > 0 && i + j >= M - 1 ? 1 : 0;
+  }
+  function bare(str) { return plain(str).replace(/ı/g, "i").replace(/ς/g, "σ"); } // "yakında" -> "yakinda"
+  function wordSet(str) { var o = {}; str.split(" ").forEach(function (w) { o[bare(w)] = 1; }); return o; }
+  // Geburtstage zur Frage: mit Namen nur diese Person(en), ohne Namen alle; [] = keiner eingetragen oder Name nicht dabei
+  function birthdayFind(s) {
+    var B = BDAY[LANG] || BDAY.en, all = sortedItems().filter(isBirthday);
+    var stop = wordSet((WHEN[LANG] || WHEN.en).stop + " " + (TOPIC_STOP[LANG] || "") + " " + B.stop);
+    function names(str, min) {
+      return bare(str).split(/[^\p{L}]+/u).filter(function (w) { return w.length >= min && !stop[w] && !BDAY_WORD.test(w); });
+    }
+    var asked = names(s, 3);
+    if (!asked.length) return all;
+    var found = all.map(function (it) { return { it: it, who: names(it.title || "", 2), on: {} }; });
+    asked.forEach(function (a) {
+      var best = 0;
+      found.forEach(function (f) { f.m = f.who.reduce(function (top, w) { return Math.max(top, nameMatch(a, w)); }, 0); best = Math.max(best, f.m); });
+      if (best) found.forEach(function (f) { if (f.m === best) f.on[a] = 1; });
+    });
+    // "Oma Irene": wer mehr der gefragten Wörter trägt, geht vor ("Oma Hilde" fällt weg); "Irene und Katerina" bleiben beide
+    return found.filter(function (f) {
+      var k = Object.keys(f.on);
+      return k.length && !found.some(function (g) { return Object.keys(g.on).length > k.length && k.every(function (w) { return g.on[w]; }); });
+    }).map(function (f) { return f.it; });
+  }
+  function birthdayNone() {
+    var B = BDAY[LANG] || BDAY.en, all = sortedItems().filter(isBirthday);
+    return all.length ? fill(B.miss, { l: itemList(all) }) : B.none;
+  }
+  // "Geburtstag Anna am 12. Januar 2027 und Geburtstag Ben am 3. März 2027."
+  function itemList(hits) {
     var M = MONTH[LANG] || MONTH.en, shown = shownOf(hits.length);
     var parts = hits.slice(0, shown).map(function (it) {
       return spokenTitleClean(it) + " " + fill(M.on, { d: dayText(fromISO(it.due)) }) + (it.time ? " " + atText(it.time) : "");
     });
     if (hits.length > shown) parts.push(moreText(hits.length - shown));
     var body = listText(parts);
-    return cap(body) + (/[.!?]$/.test(body) ? "" : ".");
+    return body + (/[.!?]$/.test(body) ? "" : ".");
+  }
+  function topicAnswer(s) {
+    var stop = {};
+    (TOPIC_STOP[LANG] || "").split(" ").forEach(function (w) { stop[w] = 1; });
+    // "Wer hat bald Geburtstag?": nur Geburtstage (nicht die Geschenk-Erinnerung dazu), mit Namen nur diese Person
+    var bday = birthdayAsked(s), rest = bday ? s : s.split(" ").filter(function (w) { return w && !stop[w]; }).join(" ");
+    var hits = rest ? whenHits(rest) : null;
+    if (bday && !hits.length) return birthdayNone();
+    return hits && hits.length ? cap(itemList(hits)) : null;
   }
   // Ein einzelner Tag: "Heute: …", "Morgen, 18. Dezember: …", "Übermorgen, 19. Dezember: …", "Sonntag, 20. Dezember: …"
   function dayReply(d, count) {
@@ -1127,7 +1202,7 @@
   // Werkzeuge für die Kalenderfragen (datefacts.js) - dieselben Sätze und Schreibweisen wie bei den Fristen
   window.livoKit = {
     plain: plain, fill: fill, say: say, cap: cap, colon: colon, listText: listText, dayText: dayText, spanText: spanText,
-    monthName: monthName, atText: atText, askedMonth: askedMonth, whenHits: whenHits, whenAnswer: whenAnswer, title: spokenTitleClean,
+    monthName: monthName, atText: atText, askedMonth: askedMonth, whenHits: whenHits, whenAnswer: whenAnswer, birthdayAsked: birthdayAsked, birthdayNone: birthdayNone, title: spokenTitleClean,
     shownOf: shownOf, MAX: MAX,
     on: function () { return (MONTH[LANG] || MONTH.en).on; },
     qx: function () { return QX[LANG] || QX.en; },
