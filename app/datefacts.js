@@ -712,8 +712,13 @@
       if (!y && d < t0()) continue;
       var names = m[keys[i]].split(" · ");
       for (var j = 0; j < names.length; j++) {
-        var toks = norm(names[j]).split(/[^\p{L}]+/u).filter(function (w) { return w.length >= 4 && !GENERIC[w]; });
-        if (toks.length && toks.every(function (w) { return q.indexOf(w) >= 0; })) return { name: names[j], d: d };
+        // Der ganze Name ("fête nationale", "Tag der Arbeit") - oder mindestens zwei eigene Wörter daraus ("Martin Luther
+        // King Day"). Ein einzelnes Wort reicht nicht: "Qui fête son anniversaire ?" ist nicht die Fête nationale,
+        // "contratto di lavoro" nicht die Festa del Lavoro, "this year" nicht New Year's Day.
+        var nm = norm(names[j]).replace(/[\d']+/g, " ").replace(/\s+/g, " ").trim(); // ohne Jahreszahl ("Armistice 1918")
+        var toks = nm.split(/[^\p{L}]+/u).filter(function (w) { return w.length >= 4 && !GENERIC[w]; });
+        var whole = nm.length >= 4 && (" " + q.replace(/'/g, " ") + " ").indexOf(" " + nm + " ") >= 0; // "l'Armistice"
+        if (whole || (toks.length >= 2 && toks.every(function (w) { return q.indexOf(w) >= 0; }))) return { name: names[j], d: d };
       }
     }
     return null;

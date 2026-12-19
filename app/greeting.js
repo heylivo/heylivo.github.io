@@ -809,7 +809,7 @@
           span: "dalle {a} alle {b}", yes: "Sì, {day} hai tempo libero {span}.", no: "No, {day} hai già {what}.",
           then: "Quel giorno hai tempo libero {slots}.", all: "{day} hai tutta la giornata libera.", free: "{day} hai tempo libero {slots}.",
           full: "{day} non hai tempo libero {span}.", noFit: "Quel giorno non hai altro tempo libero {span}." },
-    nl: { q: /(^|\s)vrije?(\s|$)|beschikbaar|heb ik tijd/, not: /hoeveel tijd/,
+    nl: { q: /(^|\s)vrije?(\s|$)|beschikbaar|(^|\s)heb ik (\S+ ){0,6}tijd(\s|$)/, not: /hoeveel tijd/,
           h: /^uur$/, m: /^minuten?$/, half: /half uur|halfuur/, oneHalf: /anderhalf uur/,
           one: "een", nums: "twee:2 drie:3 vier:4", tp: "om rond tegen", forw: "voor",
           span: "van {a} tot {b}", yes: "Ja, {day} ben je vrij {span}.", no: "Nee, {day} heb je al {what}.",
@@ -921,7 +921,7 @@
     var F = FREE[LANG] || FREE.en;
     if (F.q.test(s) && !F.not.test(s)) { var free = freeAnswer(text, s); speak(null, free); return free; }
     // "Frag Livo" mit nur einem Stichwort ("Zahnarzt"): die passende Frist suchen, sonst wie "Was steht an?"
-    var W = WHEN[LANG] || WHEN.en, answer = force && !asked ? whenAnswer(s) : null;
+    var W = WHEN[LANG] || WHEN.en, answer = force && !asked && !birthdayAsked(s) ? whenAnswer(s) : null;
     if (answer === W.none) answer = null;
     answer = answer || resolve(text, s, A, Q);
     speak(null, answer);
@@ -1018,11 +1018,34 @@
     pt: "quais qual que tenho ha todos todas meus minhas mostra diz calendario prazos compromissos",
     tr: "hangi hangileri var mi takvimde takvim tum butun benim goster soyle tarihler tarihleri"
   };
+  // Frage nach Geburtstagen (auch "jarig", "cumple años", "faz anos"); none = keiner eingetragen
+  var BDAY = {
+    de: { q: /geburtstag/, none: "Es ist noch kein Geburtstag eingetragen." },
+    en: { q: /birthday/, none: "No birthday has been added yet." },
+    el: { q: /γενεθλι|γιορταζ/, none: "Δεν έχεις προσθέσει ακόμα γενέθλια." },
+    es: { q: /cumple/, none: "Todavía no hay ningún cumpleaños guardado." },
+    fr: { q: /anniversaire/, none: "Aucun anniversaire n'est encore enregistré." },
+    it: { q: /compleann|(compie|compiono) gli anni/, none: "Non c'è ancora nessun compleanno salvato." },
+    nl: { q: /jarig|verjaar/, none: "Er is nog geen verjaardag ingevoerd." },
+    pl: { q: /urodzin/, none: "Nie ma jeszcze zapisanych urodzin." },
+    pt: { q: /aniversario|(faz|fazem) anos/, none: "Ainda não há nenhum aniversário guardado." },
+    tr: { q: /dogum gun/, none: "Henüz kayıtlı bir doğum günü yok." }
+  };
+  function birthdayAsked(s) { return (BDAY[LANG] || BDAY.en).q.test(s) && !/mariage|casamento/.test(s); } // Hochzeitstag
+  function isBirthday(it) { return it.tpl === "geburtstag" || (it.tpl === "eigene" && birthdayAsked(plain(it.title))); }
   function topicAnswer(s) {
     var stop = {};
     (TOPIC_STOP[LANG] || "").split(" ").forEach(function (w) { stop[w] = 1; });
     var rest = s.split(" ").filter(function (w) { return w && !stop[w]; }).join(" ");
     var hits = rest ? whenHits(rest) : null;
+    // "Wer hat bald Geburtstag?": nur Geburtstage (nicht die Geschenk-Erinnerung dazu), mit Namen nur diese Person.
+    // Ist keiner eingetragen, sagt Livo das - statt die nächsten Fristen aufzuzählen.
+    if (birthdayAsked(s)) {
+      var all = sortedItems().filter(isBirthday);
+      if (!all.length) return (BDAY[LANG] || BDAY.en).none;
+      hits = (hits || []).filter(isBirthday);
+      if (!hits.length) hits = all;
+    }
     if (!hits || !hits.length) return null;
     var M = MONTH[LANG] || MONTH.en, shown = shownOf(hits.length);
     var parts = hits.slice(0, shown).map(function (it) {
