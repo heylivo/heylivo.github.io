@@ -509,8 +509,10 @@
     for (var L in TPL_TEXT) { var x = TPL_TEXT[L][it.tpl]; if (x) parts.push(x.title || "", x.name0 || ""); }
     return " " + plain(parts.join(" ")).replace(/[^\p{L}\d]+/gu, " ") + " ";
   }
-  function whenAnswer(s) {
-    var W = WHEN[LANG] || WHEN.en, stop = {}, M = MONTH[LANG] || MONTH.en, loc = LOCALE || LANG;
+  // Fristen, die am besten zu den Suchwörtern in s passen ([] = keine), null = keine Suchwörter.
+  // Auch für die Kalenderfragen (datefacts.js: "Wie viele Tage noch bis zum TÜV?").
+  function whenHits(s) {
+    var W = WHEN[LANG] || WHEN.en, stop = {};
     W.stop.split(" ").forEach(function (w) { stop[plain(w)] = 1; });
     // Apostroph trennt: "d'identité" -> "identite", "Ocak'ta" -> "ocak"
     var toks = s.split(/[^\p{L}\d]+/u).filter(function (w) { return w.length >= 3 && !stop[w]; });
@@ -534,6 +536,11 @@
       if (score > best) { best = score; hits = []; }
       if (score === best) hits.push(it);
     });
+    return hits;
+  }
+  function whenAnswer(s) {
+    var W = WHEN[LANG] || WHEN.en, M = MONTH[LANG] || MONTH.en, loc = LOCALE || LANG, hits = whenHits(s);
+    if (!hits) return null;
     if (!hits.length) return W.none;
     var nowY = new Date().getFullYear();
     var parts = hits.slice(0, 3).map(function (it) {
@@ -889,15 +896,23 @@
 
   // Ist text eine Frage nach Fristen? Dann Antwort sprechen und zurückgeben, sonst null (= neue Frist anlegen).
   // force: Knopf "Frag Livo" - immer als Frage beantworten
+  // Vereinfachter Text zum Vergleichen: klein, ohne Akzente und Satzzeichen
+  function simple(text) { return plain(String(text).replace(/[’`´]/g, "'")).replace(/[.,!¡¿?;:"„“”«»()]/g, " ").replace(/\s+/g, " ").trim(); }
   window.livoAnswer = function (text, force) {
     var A = ASK[LANG] || ASK.en;
-    var s = plain(String(text).replace(/[’`´]/g, "'")).replace(/[.,!¡¿?;:"„“”«»()]/g, " ").replace(/\s+/g, " ").trim();
+    var s = simple(text);
     var hasQ = /[?¿]/.test(text) || (LANG === "el" && /;\s*$/.test(text)); // griechisches Fragezeichen ist ";"
     var dated = false;
     try { dated = typeof draftFrom === "function" && !!(draftFrom(text) || {}).due; } catch (e) {}
     var Q = QX[LANG] || QX.en;
     var asked = hasQ || A.strong.test(s) || Q.count.test(s) || Q.next1.test(s) || (A.weak.test(s) && !dated);
     if (!force && !asked) return null;
+    // Kalenderfragen (datefacts.js): "Wann ist Ostern?", "Wie spät ist es in New York?", "Ist morgen ein Feiertag?" …
+    // Ein Fehler dort darf "Frag Livo" nie lahmlegen - dann geht es wie bisher weiter.
+    var fact = null;
+    try { fact = typeof livoFacts === "function" ? livoFacts(text, s) : null; } catch (e) { fact = null; }
+    if (fact && fact.text) { text = fact.text; s = simple(text); } // "Was steht an Weihnachten an?": Tag als Datum eingesetzt
+    else if (fact) { speak(null, fact); return fact; }
     // "Habe ich am Samstag um 18 Uhr eine Stunde frei?" - freie Zeit statt Fristen
     var F = FREE[LANG] || FREE.en;
     if (F.q.test(s) && !F.not.test(s)) { var free = freeAnswer(text, s); speak(null, free); return free; }
@@ -1054,7 +1069,22 @@
     showVoice = function () { stopAll(); paint(); return baseShowVoice.apply(this, arguments); };
   }
 
+  // Werkzeuge für die Kalenderfragen (datefacts.js) - dieselben Sätze und Schreibweisen wie bei den Fristen
+  window.livoKit = {
+    plain: plain, fill: fill, say: say, cap: cap, colon: colon, listText: listText, dayText: dayText, spanText: spanText,
+    monthName: monthName, atText: atText, askedMonth: askedMonth, whenHits: whenHits, whenAnswer: whenAnswer, title: spokenTitleClean,
+    shownOf: shownOf, MAX: MAX,
+    on: function () { return (MONTH[LANG] || MONTH.en).on; },
+    qx: function () { return QX[LANG] || QX.en; },
+    when: function () { return WHEN[LANG] || WHEN.en; },
+    ask: function () { return ASK[LANG] || ASK.en; },
+    free: function () { return FREE[LANG] || FREE.en; }
+  };
+
   // render() baut die Liste jedes Mal neu auf - danach den Lautsprecher wieder einsetzen
   var baseRender = render;
   render = function () { baseRender(); showGreeting(); };
+  // Demo (?demo=1): app.js hat die Liste schon vor dem Laden dieser Datei aufgebaut - den Lautsprecher jetzt nachtragen.
+  // In der echten App lädt die Liste erst nach der Anmeldung, dann ist hier noch kein Kasten da.
+  if (document.querySelector("#list .todaybox-head") && !document.querySelector(".livo-greet-ctl")) showGreeting();
 })();

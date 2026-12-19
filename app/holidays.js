@@ -116,9 +116,10 @@ function easterSunday(y, orthodox) {
   return new Date(y, Math.floor(n / 31) - 1, n % 31 + 1);
 }
 
-// Alle Feiertage der Jahre from..to als { "JJJJ-MM-TT": "Name" }; zwei am selben Tag werden zusammengefasst
-function holidayMap(fromYear, toYear) {
-  var def = HOLIDAYS[holidayCountry()], map = {};
+// Alle Feiertage der Jahre from..to als { "JJJJ-MM-TT": "Name" }; zwei am selben Tag werden zusammengefasst.
+// country: Land fest vorgeben (Fragen an Livo, datefacts.js), sonst das gewählte Land
+function holidayMap(fromYear, toYear, country) {
+  var def = HOLIDAYS[country === undefined ? holidayCountry() : country], map = {};
   if (!def) return map;
   function iso(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
   function put(key, name) { map[key] = map[key] ? map[key] + " · " + name : name; }
