@@ -1334,6 +1334,26 @@ function detectTemplate(text, L) {
   return "eigene";
 }
 
+// "Am Freitag um 10 Uhr habe ich einen Zahnarzttermin": ein einmaliger Termin, keine Kontrolle alle 6 Monate (Wunsch des
+// Nutzers, 19.12.2026). appt = sagt "Termin", check = Kontrolle / Zahnreinigung (bleibt die Vorlage mit Wiederholung),
+// last = letzter Besuch. Der Titel steht auch im Wörterbuch (WORDS in templates.js), damit er mit der Sprache wechselt.
+var DENTAL = {
+  de: { title: "Zahnarzttermin", appt: ["termin"], check: ["kontroll", "reinigung", "prophylaxe", "vorsorge"], last: [" letzte", "zuletzt", " war "] },
+  en: { title: "Dentist appointment", appt: ["appointment"], check: ["check-up", "checkup", "check up", "cleaning", "hygien"], last: [" last ", " was "] },
+  it: { title: "Appuntamento dal dentista", appt: ["appuntamento", "visita"], check: ["controllo", "pulizia", "igiene"], last: [" ultim", " era "] },
+  el: { title: "Ραντεβού στον οδοντίατρο", appt: ["ραντεβού"], check: ["έλεγχο", "καθαρισμ"], last: [" τελευταί", " ήταν "] },
+  es: { title: "Cita con el dentista", appt: [" cita"], check: ["revisión", "limpieza", " control"], last: [" últim", " fue "] },
+  fr: { title: "Rendez-vous chez le dentiste", appt: ["rendez-vous", "rendez vous", " rdv"], check: ["contrôle", "détartrage", "nettoyage"], last: [" dernier", " dernière", " était "] },
+  nl: { title: "Tandartsafspraak", appt: ["afspraak"], check: ["controle", "reiniging", "mondhygi"], last: [" laatste", " was "] },
+  pt: { title: "Consulta no dentista", appt: ["consulta", "marcação"], check: ["higiene", "limpeza", "revisão", "rotina"], last: [" últim", " foi "] },
+  tr: { title: "Diş hekimi randevusu", appt: ["randevu"], check: ["kontrol", "temizl"], last: [" son "] },
+  pl: { title: "Wizyta u dentysty", appt: ["wizyt", "termin"], check: ["kontrol", "czyszcz", "higien", "przegląd"], last: [" ostatni", " był"] }
+};
+function saysAny(text, L, words) {
+  var low = " " + lowerOf(prepare(text, L), L) + " ";
+  return words.some(function (w) { return low.indexOf(lowerOf(w, L)) >= 0; });
+}
+
 // Aus einem Satz wird ein Entwurf, den der Nutzer vor dem Speichern bestätigt
 function draftFrom(text) {
   var L = lexFor(), tid = detectTemplate(text, L), x = extract(text, L);
@@ -1341,8 +1361,13 @@ function draftFrom(text) {
   var FREE = ["rechnung", "arzttermin", "eigene", "rueckgabe", "garantie", "verliehen", "nachhaken", "abgabe", "kredit", "geburtstag", "hochzeitstag", "kinderarzt", "schule", "kinderpass", "reise", "checkin", "storno"];
   // Ausweis, Abo, TÜV … wiederholen sich nie täglich oder wöchentlich: "jeden Montag Fitnessstudio" ist eine eigene Frist
   if (x.repeat && x.repeat.everyDays && FREE.indexOf(tid) < 0) tid = "eigene";
+  // Zahnarzt mit "Termin" oder Uhrzeit: einmalig. Mit gesagter Wiederholung, Kontrolle oder "letzter Besuch" bleibt die Vorlage.
+  var D = DENTAL[LANG] || DENTAL.en, last = saysAny(text, L, D.last);
+  var visit = tid === "zahnarzt" && !x.repeat && !last && !saysAny(text, L, D.check) && (!!x.time || saysAny(text, L, D.appt));
+  if (visit) tid = "arzttermin";
   var tp = find(TEMPLATES, tid), free = FREE.indexOf(tid) >= 0;
   var title = free && x.rest.length >= 3 ? x.rest.slice(0, 60) : tplName(tp, {});
+  if (visit) title = D.title;
   var whatWord = L.whatWord && L.whatWord[tid];
   if (whatWord) {
     var mw = x.rest.match(whatWord), w = mw ? (mw[1] || mw[0]) : "";
@@ -1359,8 +1384,11 @@ function draftFrom(text) {
   // Nicht bei "letztes Mal" / Vertragsbeginn / Kauf (dateMeans): dort heißt ein vergangenes Datum genau das -
   // außer der Satz sagt "fällig", "auffrischen", "nächste" (dann ist es der Termin selbst).
   // Bei Wiederholungen nur, wenn sie jährlich sind ("jeden Montag ab 3. März" bleibt, wie es ist).
+  // Mit Uhrzeit ist es der Termin selbst, nie der letzte Besuch: "Zahnkontrolle am 3. Januar um 10 Uhr", im Dezember gesagt,
+  // wurde sonst zum 3. Juli davor (letzter Besuch + 6 Monate).
+  var means = tp.dateMeans && !(tp.dateMeans === "last" && x.time && !last && !x.repeat);
   if (x.date && x.noYear && x.date < today() && (!x.repeat || x.repeat.every === 12) &&
-      (!tp.dateMeans || L.dueWords.test(lowerOf(text, L)))) x.date = addMonths(x.date, 12);
+      (!means || L.dueWords.test(lowerOf(text, L)))) x.date = addMonths(x.date, 12);
   // Werte für die Vorlage: das gesprochene Datum (oder heute) in jedes Datumsfeld
   var iso = toISO(x.date || today()), v = {};
   tp.fields.forEach(function (f) {
@@ -1375,7 +1403,7 @@ function draftFrom(text) {
   if (!needsDate) d.due = toISO(x.date || r.due);              // Kfz, Reifen, Steuer: Datum optional
   else if (!x.date) d.due = "";                                  // Datum fehlt → Nutzer trägt es ein
   // Zukunft oder "auffrischen / fällig / nächste" = der Termin selbst, sonst "letztes Mal" bzw. Vertragsbeginn
-  else if (tp.dateMeans && (x.date >= today() || L.dueWords.test(lowerOf(text, L)))) d.due = toISO(x.date);
+  else if (tp.dateMeans && (!means || x.date >= today() || L.dueWords.test(lowerOf(text, L)))) d.due = toISO(x.date);
   else d.due = toISO(r.due);
   return d;
 }

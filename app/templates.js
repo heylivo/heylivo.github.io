@@ -924,6 +924,7 @@ var WORD_LANGS = ["de", "en", "el", "es", "fr", "it", "nl", "pl", "pt", "tr"];
 var WORDS = [
   // Gesundheit
   "Zahnarzt;Zahnärztin|Dentist|Οδοντίατρος|Dentista|Dentiste|Dentista|Tandarts|Dentysta;Dentystka|Dentista|Diş hekimi;Dişçi",
+  "Zahnarzttermin|Dentist appointment|Ραντεβού στον οδοντίατρο|Cita con el dentista|Rendez-vous chez le dentiste|Appuntamento dal dentista|Tandartsafspraak|Wizyta u dentysty|Consulta no dentista|Diş hekimi randevusu",
   "Hausarzt;Hausärztin|GP;Family doctor|Παθολόγος;Οικογενειακός γιατρός|Médico de cabecera|Médecin traitant;Médecin généraliste;Généraliste|Medico di base;Medico di famiglia|Huisarts|Lekarz rodzinny|Médico de família|Aile hekimi",
   "Arzt;Ärztin;Doktor|Doctor|Γιατρός|Médico|Médecin|Medico|Dokter;Arts|Lekarz|Médico|Doktor",
   "Augenarzt;Augenärztin|Eye doctor|Οφθαλμίατρος|Oftalmólogo|Ophtalmologue;Ophtalmo|Oculista|Oogarts|Okulista|Oftalmologista|Göz doktoru",
