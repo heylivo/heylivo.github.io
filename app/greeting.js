@@ -51,7 +51,9 @@
     var mm = parseInt(m, 10), hh = mm === 45 ? (h + 1) % 24 : h; // "παρά τέταρτο" zählt zur nächsten Stunde
     if (hh === 0 && mm === 0) return "τα μεσάνυχτα";
     var part = hh < 5 ? "τη νύχτα" : hh < 12 ? "το πρωί" : hh < 15 ? "το μεσημέρι" : hh < 19 ? "το απόγευμα" : "το βράδυ";
-    var mid = mm === 0 ? "" : mm === 30 ? " και μισή" : mm === 15 ? " και τέταρτο" : mm === 45 ? " παρά τέταρτο" : " και " + mm;
+    // Minuten, die keine Fünferzahl sind, mit "λεπτά": "δώδεκα και 3" klang wie "zwölf und drei" (Nutzer, 19.12.2026)
+    var mins = mm % 5 ? (mm === 1 ? " λεπτό" : " λεπτά") : "";
+    var mid = mm === 0 ? "" : mm === 30 ? " και μισή" : mm === 15 ? " και τέταρτο" : mm === 45 ? " παρά τέταρτο" : " και " + mm + mins;
     return (hh % 12 === 1 ? "στη " : "στις ") + EL_H[hh % 12] + mid + " " + part;
   };
   SAY.es.time = function (h, m) {
@@ -523,8 +525,10 @@
       // Ganzes Wort zählt doppelt, ein Wortteil einfach - sonst findet "dentist" über "denti" auch "identity card".
       // Wortteil: Endung weg ("Ausweises"), Wort im Wort ("Zahnarzttermin") oder Wortstamm vorn ("dişçi" -> "diş";
       // ohne letzten Buchstaben, weil Türkisch k zu ğ macht: "kimliğim" -> "kimlik").
+      // Kurze Suchwörter (3 Buchstaben: "Oma", "Ben") nur als ganzes Wort oder Wortanfang - sonst passt "oma" auf
+      // "onomastico" (Vorlage Geburtstag, italienisch) und jeder Geburtstag wäre "Omas Geburtstag" (Nutzer, 19.12.2026)
       toks.forEach(function (tok) {
-        if (hay.indexOf(tok) > -1) score += 2;
+        if (tok.length >= 4 ? hay.indexOf(tok) > -1 : hay.indexOf(" " + tok) > -1) score += 2;
         else if ((tok.length >= 7 && hay.indexOf(tok.slice(0, -2)) > -1) ||
             words.some(function (w) {
               if (w.length >= 5 && tok.indexOf(w) > -1) return true;
@@ -998,7 +1002,35 @@
     if (A.today.test(s)) return dayReply(t0, count);
     if (A.tomorrow.test(s)) return dayReply(addDays(t0, 1), count);
     if (count) return rangeReply(X.next7, t0, addDays(t0, 7), false, true);
-    return answerText("");
+    // "Welche Geburtstage habe ich im Kalender?" - kein Zeitraum, aber ein Stichwort: die passenden Fristen nennen
+    return topicAnswer(s) || answerText("");
+  }
+  // Wörter, die nichts über die Art der Frist sagen ("welche", "habe", "Kalender", "Termine") - der Rest ist das Stichwort
+  var TOPIC_STOP = {
+    de: "welche welcher welches welchen habe hab hast haben gibt gibts es alle alles meine meinen kalender eingetragen termine fristen steht stehen anstehen zeig zeige mir sag sage noch bitte livo hey liste",
+    en: "which what whats any have got all show tell me list calendar entries deadlines appointments things there are do does please livo hey upcoming coming my",
+    el: "ποια ποιες ποιοι ποιο εχω ολα ολες ολους δειξε πες μου ημερολογιο προθεσμιες ραντεβου υπαρχουν τα τις τους",
+    es: "que cuales cual tengo hay todos todas mis muestrame dime calendario plazos citas apuntados",
+    fr: "quels quelles quel quelle ai-je j'ai est-ce ce sont tous toutes mes montre-moi dis-moi calendrier echeances rendez-vous",
+    it: "quali quale ho ci sono tutti tutte miei mie mostrami dimmi calendario scadenze appuntamenti",
+    nl: "welke wat heb ik zijn er staan alle mijn laat zie toon kalender agenda deadlines afspraken",
+    pl: "jakie jaki mam sa wszystkie moje pokaz powiedz kalendarzu kalendarz terminy",
+    pt: "quais qual que tenho ha todos todas meus minhas mostra diz calendario prazos compromissos",
+    tr: "hangi hangileri var mi takvimde takvim tum butun benim goster soyle tarihler tarihleri"
+  };
+  function topicAnswer(s) {
+    var stop = {};
+    (TOPIC_STOP[LANG] || "").split(" ").forEach(function (w) { stop[w] = 1; });
+    var rest = s.split(" ").filter(function (w) { return w && !stop[w]; }).join(" ");
+    var hits = rest ? whenHits(rest) : null;
+    if (!hits || !hits.length) return null;
+    var M = MONTH[LANG] || MONTH.en, shown = shownOf(hits.length);
+    var parts = hits.slice(0, shown).map(function (it) {
+      return spokenTitleClean(it) + " " + fill(M.on, { d: dayText(fromISO(it.due)) }) + (it.time ? " " + atText(it.time) : "");
+    });
+    if (hits.length > shown) parts.push(moreText(hits.length - shown));
+    var body = listText(parts);
+    return cap(body) + (/[.!?]$/.test(body) ? "" : ".");
   }
   // Ein einzelner Tag: "Heute: …", "Morgen, 18. Dezember: …", "Übermorgen, 19. Dezember: …", "Sonntag, 20. Dezember: …"
   function dayReply(d, count) {

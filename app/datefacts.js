@@ -32,7 +32,7 @@
     de: {
       time: /wie spat|wie ?viel uhr|welche uhrzeit (ist es|haben wir)|(aktuelle|genaue) uhrzeit|^uhrzeit/,
       tfill: "jetzt gerade eigentlich genau bitte livo hey hallo denn aktuell momentan es ist mal hier bei uns da sag mir haben wir",
-      preps: ["in der", "in den", "im", "in"], prepTok: "in im",
+      preps: ["in der", "in den", "im", "in", "auf"], prepTok: "in im auf", // "auf Bali", "auf Kreta"
       clock: function (h, m) { return h + (m ? ":" + p2(m) : "") + " Uhr"; },
       now: "Es ist {t}.", place: "{P} ist es jetzt {t}.", placeDay: "{P} ist es jetzt {wd}, {t}.",
       unknown: "Diesen Ort kenne ich leider nicht. Frag mich zum Beispiel nach New York, London oder Tokio.",
@@ -292,9 +292,11 @@
       tfill: "agora exatamente por favor livo ola diz-me diz me sao e aqui ja",
       preps: ["nos", "nas", "em", "no", "na"], prepTok: "em no na nos nas",
       clock: function (h, m) { return h + ":" + p2(m); },
+      // "é meia-noite e 9", "é uma e 5", "são 9:09"
       verbal: function (h, m) {
-        if (h === 0 && !m) return "é meia-noite";
-        return (h <= 1 ? "é " : "são ") + (m ? h + ":" + p2(m) : h + (h === 1 ? " hora" : " horas"));
+        if (h === 0) return "é meia-noite" + (m ? " e " + m : "");
+        if (h === 1) return "é uma" + (m ? " e " + m : " hora");
+        return "são " + (m ? h + ":" + p2(m) : h + " horas");
       },
       now: "{V}.", place: "{P} {v}.", placeDay: "{P} é {wd} e {v}.",
       unknown: "Infelizmente não conheço esse lugar. Experimente, por exemplo, Nova Iorque, Londres ou Tóquio.",
@@ -368,10 +370,10 @@
   // ---------- Orte für die Uhrzeit (alle Sprachen gemischt; Wortanfang, Endungen erlaubt: "w Nowym Jorku", "Londra'da") ----------
   var E = "(?=[\\s'?!.,;:]|$)"; // kurze Namen nur als ganzes Wort
   var PLACES = [
-    ["America/New_York", "new york|nueva york|nova york|nova iorque|nowy jork|nowym jorku|nowego jorku|νεα υορκη|νεασ υορκησ|usa|u s a|vereinigten? staaten|amerika|america|united states|estados unidos|etats-unis|etats unis|stati uniti|verenigde staten|stan\\S* zjednoczon|ηπα|αμερικη|abd" + E + "|boston|washington|miami|florida|philadelphia|atlanta"],
-    ["America/Chicago", "chicago|chicagu|σικαγο|texas|teksas|τεξασ|houston|dallas"],
+    ["America/New_York", "new york|nueva york|nova york|nova iorque|nowy jork|nowym jorku|nowego jorku|νεα υορκη|νεασ υορκησ|usa|u s a|vereinigten? staaten|amerika|america|united states|estados unidos|etats-unis|etats unis|stati uniti|verenigde staten|stan\\S* zjednoczon|ηπα|αμερικη|abd" + E + "|boston|βοστωνη|washington|ουασινγκτον|miami|μαιαμι|florida|φλοριντα|philadelphia|atlanta"],
+    ["America/Chicago", "chicago|chicagu|σικαγο|sikago|texas|teksas|τεξασ|houston|dallas"],
     ["America/Denver", "denver|colorado"],
-    ["America/Los_Angeles", "los angeles|λοσ αντζελεσ|kalifornien|californi|kaliforni|καλιφορνια|san francisco|σαν φρανσισκο|seattle|las vegas|λασ βεγκασ"],
+    ["America/Los_Angeles", "los angeles|λοσ αντζελεσ|kalifornien|californi|kaliforni|καλιφορνια|san francisco|sao francisco|san francisco|σαν φρανσισκο|seattle|las vegas|λασ βεγκασ"],
     ["America/Toronto", "toronto|τοροντο|kanad|canada|καναδα|montreal|μοντρεαλ|ottawa"],
     ["America/Mexico_City", "mexiko|mexico|messico|meksyk|μεξικο|meksika|ciudad de mexico|cidade do mexico"],
     ["America/Sao_Paulo", "sao paulo|san paolo|σαο παολο|brasil|brazil|bresil|brazyli|βραζιλια|brezilya|rio de janeiro"],
@@ -382,33 +384,47 @@
     ["Europe/Madrid", "madrid|madryt|madryc|μαδριτη|spanien|spain|espana|espagne|spagna|hiszpani|spanje|ισπανια|ispanya|espanha|barcelon|βαρκελωνη|mallorca|malaga|sevilla|valencia"],
     ["Europe/Paris", "paris|parigi|paryz|parijs|παρισι|frankreich|france|francia|francj|frankrijk|γαλλια|fransa|franca" + E],
     ["Europe/Brussels", "brussel|bruxelles|bruselas|bruxelas|bruksel|βρυξελλεσ|belgi|βελγιο|belcika|belgica"],
-    ["Europe/Amsterdam", "amsterdam|αμστερνταμ|niederlande|netherlands|nederland|pays-bas|pays bas|paises bajos|paesi bassi|holandi|holland|olanda|ολλανδια|hollanda|holanda|paises baixos|rotterdam"],
-    ["Europe/Berlin", "berlin|βερολινο|deutschland|germany|alemania|allemagne|germania|niemcz|niemcy|duitsland|γερμανια|almanya|alemanha|munchen|munich|monaco di baviera|hamburg|frankfurt|koln|cologne|stuttgart|dusseldorf"],
-    ["Europe/Vienna", "wien|vienna|vienne|viena|wieden|wiedn|βιεννη|viyana|osterreich|austri|autriche|oostenrijk|αυστρια|avusturya|salzburg"],
-    ["Europe/Zurich", "zurich|zurych|ζυριχη|zurih|schweiz|switzerland|suiza|suisse|svizzera|szwajcari|zwitserland|ελβετια|isvicre|suica|genf|geneva|geneve|ginevra|bern" + E + "|basel"],
+    ["Europe/Amsterdam", "amsterdam|amesterdao|αμστερνταμ|niederlande|netherlands|nederland|pays-bas|pays bas|paises bajos|paesi bassi|holandi|holland|olanda|ολλανδια|hollanda|holanda|paises baixos|rotterdam"],
+    ["Europe/Berlin", "berlin|berlijn|berlim|βερολινο|deutschland|germany|alemania|allemagne|germania|niemcz|niemcy|duitsland|γερμανια|almanya|alemanha|munchen|munich|monaco di baviera|hamburg|frankfurt|koln|cologne|stuttgart|dusseldorf"],
+    ["Europe/Vienna", "wien|wenen|vienna|vienne|viena|wieden|wiedn|βιεννη|viyana|osterreich|austri|autriche|oostenrijk|αυστρια|avusturya|salzburg"],
+    ["Europe/Zurich", "zurich|zurigo|zurique|zurych|ζυριχη|zurih|schweiz|switzerland|suiza|suisse|svizzera|szwajcari|zwitserland|ελβετια|isvicre|suica|genf|geneva|geneve|ginevra|bern" + E + "|basel"],
     ["Europe/Rome", "rom" + E + "|rome|roma" + E + "|rzym|ρωμη|italien|italy|italia|italie|wlosz|wloch|ιταλια|italya|mailand|milan|milano|mediolan|neapel|napoli|naples"],
-    ["Europe/Warsaw", "warschau|warsaw|varsovi|warszaw|βαρσοβια|varsova|polen|poland|polonia|pologne|polsce|polska|polonya|πολωνια|krakau|krakow|cracovia|gdansk|danzig|breslau|wroclaw"],
-    ["Europe/Prague", "prag" + E + "|prague|praga|pradze|πραγα|tschechien|czech|chequia|tchequie|cechia|czechach|czechy|tsjechie|τσεχια|cekya"],
-    ["Europe/Budapest", "budapest|βουδαπεστη|ungarn|hungary|hungria|hongrie|ungheria|wegrzech|wegry|hongarije|ουγγαρια|macaristan"],
-    ["Europe/Athens", "athen|aten|αθηνα|griechenland|greece|grecia|grece|grecj|griekenland|ελλαδα|yunanistan|thessaloniki|θεσσαλονικη|saloniki|selanik|kreta|crete|creta|κρητη|rhodos|rhodes|ροδο"],
-    ["Asia/Nicosia", "nikosia|nicosia|λευκωσια|zypern|cyprus|chipre|chypre|cipro|cypr|κυπρο|kibris|limassol|λεμεσο"],
-    ["Europe/Istanbul", "istanbul|estambul|stambul|κωνσταντινουπολη|ιστανμπουλ|turkei|turkey|turquia|turquie|turchia|turcj|turkije|τουρκια|turkiye|ankara|izmir|antalya|αγκυρα|σμυρνη"],
-    ["Europe/Moscow", "moskau|moscow|moscu|moscou|mosca|moskw|μοσχα|moskova|russland|russia|rusia|russie|rosj|rusland|ρωσια|rusya|sankt petersburg|st petersburg"],
+    ["Europe/Warsaw", "warschau|warsaw|varsovi|varsavia|warszaw|βαρσοβια|varsova|polen|poland|polonia|pologne|polsce|polska|polonya|πολωνια|krakau|krakow|cracovia|gdansk|danzig|breslau|wroclaw"],
+    ["Europe/Prague", "prag" + E + "|praag|prague|praga|pradze|πραγα|tschechien|czech|chequia|tchequie|cechia|czechach|czechy|tsjechie|τσεχια|cekya"],
+    ["Europe/Budapest", "budapest|budapeszt|βουδαπεστη|ungarn|hungary|hungria|hongrie|ungheria|wegrzech|wegry|hongarije|ουγγαρια|macaristan"],
+    ["Europe/Oslo", "norweg|norway|noruega|norvege|norvegia|noorwegen|νορβηγια|norvec|oslo"],
+    ["Europe/Stockholm", "schweden|sweden|suecia|suede|svezia|szwecj|zweden|σουηδια|isvec|stockholm|sztokholm|estocolmo|stoccolma|στοκχολμη"],
+    ["Europe/Copenhagen", "danemark|denmark|dinamarca|danimarca|dani(a|i)" + E + "|denemarken|δανια|danimarka|kopenhag|copenhag|copenaghen|κοπεγχαγη"],
+    ["Europe/Helsinki", "finnland|finland|finlandi|finlande|φινλανδια|helsinki|ελσινκι"],
+    ["Europe/Bucharest", "ruman|romania|roumanie|rumuni|roemenie|ρουμανια|romanya|romenia|bukarest|bucharest|bucarest|bukareszt|βουκουρεστι|buku?res"],
+    ["Europe/Sofia", "bulgari|bulgarie|βουλγαρια|sofia" + E + "|σοφια|sofya"],
+    ["Europe/Belgrade", "serbi|servie|σερβια|sirbistan|servia|belgrad|βελιγραδι"],
+    ["Europe/Zagreb", "kroatie|kroatien|croatia|croacia|croatie|croazia|chorwacj|κροατια|hirvatistan|zagreb|ζαγκρεμπ"],
+    ["Europe/Tirane", "albani|αλβανια|arnavutluk|tirana|τιρανα"],
+    ["Europe/Athens", "athen|aten|atina|αθηνα|griechenland|greece|grecia|grece|grecj|griekenland|ελλαδα|yunanistan|thessaloniki|θεσσαλονικη|saloniki|selanik|kreta|crete|creta|κρητη|rhodos|rhodes|ροδο"],
+    ["Asia/Nicosia", "nikosia|nicosia|nicosie|nikozj|lefkosa|λευκωσια|zypern|cyprus|chipre|chypre|cipro|cypr|κυπρο|kibris|limassol|λεμεσο"],
+    ["Europe/Istanbul", "istanbul|istambul|istanboel|estambul|stambul|κωνσταντινουπολη|ιστανμπουλ|turkei|turkey|turquia|turquie|turchia|turcj|turkije|τουρκια|turkiye|ankara|izmir|antalya|αγκυρα|σμυρνη"],
+    ["Europe/Moscow", "moskau|moscow|moscu|moscou|moscovo|moskou|mosca|moskw|μοσχα|moskova|russland|russia|rusia|russie|rosj|rusland|ρωσια|rusya|sankt petersburg|st petersburg"],
     ["Europe/Kiev", "kiew|kyiv|kiev|kijow|κιεβο|ukrain|ucrania|ucraina|oekraine|ουκρανια|ukrayna"],
+    ["Asia/Baku", "aserbaidschan|azerbaijan|azerbaiyan|azerbaidjan|azerbaigian|azerbejdzan|azerbeidzjan|αζερμπαιτζαν|azerbaycan|azerbaijao|baku" + E],
+    ["Africa/Casablanca", "marokko|morocco|marruecos|maroc|marocco|marok|μαροκο|marrocos|fas" + E + "|casablanca|rabat|marrakesch|marrakech|marrakesh"],
     ["Africa/Cairo", "kairo|cairo|caire|kair" + E + "|kairze|καιρο|kahire|agypten|egypt|egipt|egypte|egitto|αιγυπτο|misir|egito"],
-    ["Asia/Dubai", "dubai|dubaj|ντουμπαι|emirat|εμιρατα|emirlik|abu dhabi"],
-    ["Asia/Kolkata", "indien|india|inde" + E + "|indii|indiach|indie" + E + "|ινδια|hindistan|delhi|mumbai|bombay|bangalore|δελχι"],
-    ["Asia/Bangkok", "bangkok|μπανγκοκ|thailand|tailandia|thailande|tajlandi|ταυλανδη|tayland|phuket|πουκετ"],
+    ["Asia/Dubai", "dubai|dubaj|ντουμπαι|emirat|emirad|εμιρατα|emirlik|abu dhabi"],
+    ["Asia/Kolkata", "indien|india|inde" + E + "|indii|indiach|indie" + E + "|ινδια|hindistan|delhi|neu-delhi|nova deli|δελχι|mumbai|bombay|bangalore"],
+    ["Asia/Bangkok", "bangkok|banguecoque|μπανγκοκ|thailand|tailandia|thailande|tajlandi|ταυλανδη|tayland|phuket|πουκετ"],
     ["Asia/Singapore", "singapur|singapore|singapour|cingapura|σιγκαπουρη"],
+    ["Asia/Jakarta", "indonesi|indonezj|ινδονησια|endonezya|jakarta"],
+    ["Asia/Makassar", "bali" + E + "|μπαλι"],
     ["Asia/Hong_Kong", "hongkong|hong kong|χονγκ κονγκ"],
     ["Asia/Shanghai", "peking|beijing|pekin|pechino|pequim|πεκινο|china|chine|cina" + E + "|chinach|chiny|κινα|cin" + E + "|shanghai|szanghaj|σαγκαη"],
-    ["Asia/Tokyo", "tokio|tokyo|τοκιο|japan|japon|giappone|japao|ιαπωνια|osaka|kyoto"],
+    ["Asia/Tokyo", "tokio|tokyo|toquio|τοκιο|japan|japon|giappone|japao|ιαπωνια|osaka|kyoto"],
     ["Asia/Seoul", "seoul|seul|σεουλ|sudkorea|sud-korea|south korea|corea del sur|coree du sud|corea del sud|korei poludniowej|korea poludniowa|zuid-korea|νοτια κορεα|guney kore|coreia do sul|korea" + E + "|corea" + E + "|coree" + E],
-    ["Australia/Sydney", "sydney|σιδνει|australi|αυστραλια|avustralya|canberra"],
+    ["Australia/Sydney", "sydney|sidney|σιδνει|australi|αυστραλια|avustralya|canberra"],
     ["Australia/Melbourne", "melbourne|μελβουρνη"],
     ["Australia/Perth", "perth"],
     ["Pacific/Auckland", "auckland|οκλαντ|neuseeland|new zealand|nueva zelanda|nouvelle-zelande|nouvelle zelande|nuova zelanda|now\\S* zelandi|nieuw-zeeland|nieuw zeeland|νεα ζηλανδια|yeni zelanda|nova zelandia|wellington"],
-    ["Africa/Johannesburg", "johannesburg|γιοχανεσμπουργκ|sudafrika|south africa|sudafrica|afrique du sud|rpa" + E + "|zuid-afrika|νοτια αφρικη|guney afrika|africa do sul|kapstadt|cape town"]
+    ["America/Paramaribo", "suriname|surinam|σουριναμ|paramaribo"],
+    ["Africa/Johannesburg", "johannesburg|joanesburgo|γιοχανεσμπουργκ|sudafrika|south africa|sudafrica|afrique du sud|rpa" + E + "|zuid-afrika|νοτια αφρικη|guney afrika|africa do sul|kapstadt|kaapstad|cape town|ciudad del cabo|cidade do cabo|citta del capo"]
   ];
   // Weitere Städte aus der Zeitzonen-Liste des Browsers ("Lima", "Denver", "Helsinki"); diese Namen sind auch Wörter
   var TZ_SKIP = { nome: 1, regina: 1, easter: 1, troll: 1, palmer: 1, davis: 1, casey: 1, vostok: 1, mawson: 1, eucla: 1, creston: 1, monaco: 1 };
