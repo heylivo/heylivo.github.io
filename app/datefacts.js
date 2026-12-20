@@ -1018,6 +1018,15 @@
     return cap(fill(n > 0 ? X.untilT : X.agoT, { n: Math.abs(n), d: dt, D: cap(dt), A: cap(itArt(d)) }));
   }
 
+  // Datum in einer Frage ("am Samstag", "an Weihnachten", "übermorgen") für das Wetter (weather.js), null = keines genannt
+  window.livoDates = { date: function (text) {
+    X = T[LANG]; K = window.livoKit;
+    if (!X || !K) return null;
+    S = K.say();
+    var r = ahead(dateIn(text));
+    return r ? r.d : null;
+  } };
+
   // ---------- Einstieg ----------
   // Antwort ohne doppelten Punkt ("… 9:44 a.m.")
   window.livoFacts = function (text, s) {

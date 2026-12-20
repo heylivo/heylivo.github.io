@@ -744,6 +744,7 @@ var QA_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
   '<path d="M12 3c5 0 9 3.6 9 8.2s-4 8.2-9 8.2c-1.3 0-2.6-.25-3.7-.7L3 20.5l1.5-4.3C3.6 14.8 3 13.1 3 11.2 3 6.6 7 3 12 3z"/>' +
   '<path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8v.3"/><path d="M12 16.4h.01" stroke-width="2.6"/></svg>';
 var askMode = false;   // true, solange das Fenster "Frag Livo" offen ist
+var askedHere = false; // true, sobald in diesem Fenster eine Frage gestellt wurde (dann nach dem Hinweistext nicht mehr von selbst zuhören)
 function showVoice(ask) {
   var btn = Recognition
     ? '<button type="button" class="mic' + (ask ? ' qa' : '') + '" id="micBtn" aria-label="' + esc(t(ask ? "info.ask" : "voice.speak")) + '">' +
@@ -760,13 +761,17 @@ function showVoice(ask) {
     '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
 
   askMode = !!ask;
+  askedHere = false;
   // Server-Stimme schon aufwecken, während man spricht - sonst kommt die erste Antwort mit der Browser-Stimme
   if (ask && typeof livoWarm === "function") livoWarm();
   pendingSaid = "";
   document.getElementById("sayForm").addEventListener("submit", function (e) {
     e.preventDefault();
     var txt = e.target.elements.say.value.trim();
-    if (txt) understand(txt, false);
+    if (!txt) return;
+    stopListening(); // getippt statt gesprochen: sonst überschreibt "Ich habe nichts gehört" später die Antwort
+    paintMics();
+    understand(txt, false);
   });
   var mic = document.getElementById("micBtn");
   if (mic) {
@@ -779,7 +784,7 @@ function showVoice(ask) {
     // Gilt für "Frag Livo" und "Hey Livo"; das Fenster muss dann noch offen sein.
     if (typeof livoSay === "function") {
       livoSay(t(ask ? "ask.intro" : "voice.intro"), function () {
-        if (!sheet.hidden && document.getElementById("micBtn") === mic && !listening) listen();
+        if (!sheet.hidden && document.getElementById("micBtn") === mic && !listening && !askedHere) listen();
       });
     } else listen();
   }
@@ -829,6 +834,7 @@ function listen(prompt) {
       arm(SILENCE_MS);
     };
     r.onerror = function (e) {
+      if (rec !== r) return; // schon abgebrochen
       if (e.error === "not-allowed" || e.error === "service-not-allowed") {
         finishing = true;
         denied = true;
@@ -864,7 +870,8 @@ function understand(text, spoken) {
   var full = pendingSaid ? pendingSaid + " " + text : text;
   // Fenster "Frag Livo": immer als Frage beantworten (als Text und gesprochen). "Hey Livo" trägt nur Termine ein.
   if (askMode) {
-    var answer = typeof livoAnswer === "function" ? livoAnswer(full, true) : "";
+    askedHere = true;
+    var answer = typeof livoAnswer === "function" ? livoAnswer(full, true, spoken) : "";
     var heard = document.getElementById("heard");
     if (answer) { if (heard) heard.textContent = answer; else toast(answer); }
     return;

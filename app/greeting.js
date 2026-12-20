@@ -903,7 +903,29 @@
   // force: Knopf "Frag Livo" - immer als Frage beantworten
   // Vereinfachter Text zum Vergleichen: klein, ohne Akzente und Satzzeichen
   function simple(text) { return plain(String(text).replace(/[’`´]/g, "'")).replace(/[.,!¡¿?;:"„“”«»()]/g, " ").replace(/\s+/g, " ").trim(); }
-  window.livoAnswer = function (text, force) {
+  // Wetterfragen (weather.js) brauchen das Internet: sofort "Ich schaue nach …", die Antwort kommt nach. Kommt inzwischen eine
+  // neue Frage oder ist das Fenster zu, verfällt sie. spoken = gesprochen gefragt (dann hört Livo nach einer Rückfrage zu).
+  var askNo = 0;
+  window.livoAnswer = function (text, force, spoken) {
+    var my = ++askNo, w = null;
+    try { w = force && typeof livoWeather === "function" ? livoWeather(text, simple(text)) : null; } catch (e) { w = null; }
+    if (!w) return answerNow(text, force);
+    w.later.then(function (r) {
+      var heard = document.getElementById("heard");
+      if (my !== askNo || !askMode || !heard || listening) return; // oder es läuft schon die nächste Aufnahme
+      if (!r) { heard.textContent = answerNow(text, force); return; } // doch keine Frage nach einem Ort
+      heard.textContent = r.text;
+      if (r.src) { // Quelle nur zeigen, nicht vorlesen (verlangt die Lizenz der Wetterdaten)
+        var a = document.createElement("a");
+        a.className = "ask-src"; a.href = "https://www.met.no/en"; a.target = "_blank"; a.rel = "noopener"; a.textContent = r.src;
+        heard.appendChild(a);
+      }
+      if (r.listen && spoken) livoSay(r.text, function () { if (my === askNo && askMode && !sheet.hidden && !listening && document.getElementById("micBtn")) listen(r.text); });
+      else speak(null, r.text);
+    });
+    return w.now;
+  };
+  function answerNow(text, force) {
     var A = ASK[LANG] || ASK.en;
     var s = simple(text);
     var hasQ = /[?¿]/.test(text) || (LANG === "el" && /;\s*$/.test(text)); // griechisches Fragezeichen ist ";"
@@ -927,7 +949,7 @@
     answer = answer || resolve(text, s, A, Q);
     speak(null, answer);
     return answer;
-  };
+  }
 
   // Welche Frage, welcher Zeitraum? Reihenfolge zählt: Besonderes vor Allgemeinem
   // ("übernächste Woche" vor "nächste Woche", "am 17. Januar" ist ein Tag, "im Januar" ein Monat).
@@ -1201,8 +1223,8 @@
 
   // Werkzeuge für die Kalenderfragen (datefacts.js) - dieselben Sätze und Schreibweisen wie bei den Fristen
   window.livoKit = {
-    plain: plain, fill: fill, say: say, cap: cap, colon: colon, listText: listText, dayText: dayText, spanText: spanText,
-    monthName: monthName, atText: atText, askedMonth: askedMonth, whenHits: whenHits, whenAnswer: whenAnswer, birthdayAsked: birthdayAsked, birthdayNone: birthdayNone, title: spokenTitleClean,
+    plain: plain, simple: simple, fill: fill, say: say, cap: cap, colon: colon, listText: listText, dayText: dayText, spanText: spanText,
+    monthName: monthName, atText: atText, clock: clockText, askedMonth: askedMonth, whenHits: whenHits, whenAnswer: whenAnswer, birthdayAsked: birthdayAsked, birthdayNone: birthdayNone, title: spokenTitleClean,
     shownOf: shownOf, MAX: MAX,
     on: function () { return (MONTH[LANG] || MONTH.en).on; },
     qx: function () { return QX[LANG] || QX.en; },

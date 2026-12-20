@@ -22,7 +22,7 @@
 
 <main class="wrap">
   <h1>Privacy policy</h1>
-  <p class="stand">Effective: 17 December 2026</p>
+  <p class="stand">Effective: 20 December 2026</p>
 
   <h2>1. In short</h2>
   <div class="box">
@@ -60,6 +60,7 @@
   <h2>6. Voice input "Hey Livo" and spoken greeting</h2>
   <p>When you speak a deadline, the speech recognition of your browser or operating system turns it into text, for example Google in Chrome, Apple in Safari or Microsoft in Edge. That provider's privacy terms apply to this. You allow access to the microphone in your browser. heylivo only receives the recognised text and works out the type, date and time of the deadline directly in the app. Only the deadline you confirm is saved. You can also type the sentence instead.</p>
   <p><strong>Spoken greeting:</strong> When you open the app, Livo reads out which deadlines are coming up; with the speaker button you can repeat or stop it. Microsoft creates this greeting with the voice from our videos (Azure AI Speech, Microsoft Ireland Operations Ltd., Ireland; data centre in Germany, Frankfurt). For this, our server function at Supabase sends only the text of the greeting, that is the names and due dates of the upcoming deadlines, without your account ID or any other details. The app keeps the finished greetings in your browser's storage so the same greeting does not have to be created again. If the service cannot be reached, your browser's or operating system's speech output speaks. Depending on the device, it may also send the text to its provider, for example Microsoft for Edge's online voices or Google for Chrome; their privacy terms apply. Legal basis: performance of the user agreement (Art. 6(1)(b) GDPR).</p>
+  <p><strong>Weather in "Ask Livo":</strong> If you ask Livo about the weather, the app needs a place. We do not determine your location; you name the place yourself. The app remembers the place you give as your own only in your browser's storage, not in your account; you can change it at any time with a sentence such as "My city is Cologne". The app loads the list of places from our website. For the forecast, the app sends the rounded coordinates of the place (to about one kilometre) to our server function at Supabase, which uses them to query the Norwegian Meteorological Institute (MET Norway, Norway). MET Norway only receives these coordinates and our contact details, not your IP address, your account ID or your question. We do not store which place you asked about; the forecast itself stays briefly in the memory of our server function, without any link to you. If Livo reads the answer out, the paragraph "Spoken greeting" applies; the text read out then also contains the name of the place. Sources: weather data from <a href="https://www.met.no/en">MET Norway</a>, place names from <a href="https://www.geonames.org/">GeoNames</a>, both licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and prepared by us for display. Legal basis: performance of the user agreement (Art. 6(1)(b) GDPR).</p>
 
   <h2>7. Livo Plus and payment</h2>
   <p>You buy Livo Plus on the payment page of Stripe (Stripe Payments Europe, Ltd., Ireland). Stripe processes your payment data. We never see or store your full card number. Stripe tells us whether the payment was successful, which account it is for, the email address given with the payment and an identifier of the checkout. We store these details together with the term of Livo Plus with Supabase.</p>
@@ -82,6 +83,7 @@
     <li>which notices you have closed,</li>
     <li>translations of the names of your deadlines if you use the app in another language (see section 3),</li>
     <li>the most recently created spoken greetings, at most 20 (see section 6),</li>
+    <li>the place you gave Livo for the weather (see section 6),</li>
     <li>a service worker that makes the app installable and shows the reminders. It does not cache any pages or deadlines.</li>
   </ul>
   <p>This storage is strictly necessary for the service you have requested and therefore does not require consent (Art. 5(3) ePrivacy Directive). If you clear your browser data, the session is gone. You can get back to a secured account with "Sign in".</p>
@@ -95,6 +97,7 @@
     <li>Stripe Payments Europe, Ltd. (Ireland): payments for Livo Plus</li>
     <li>DeepL SE (Germany): translating the names of deadlines if you use the app in another language (see section 3)</li>
     <li>Microsoft Ireland Operations Ltd. (Ireland): creating the spoken greeting (Azure AI Speech, data centre in Germany, Frankfurt, see section 6)</li>
+    <li>Norwegian Meteorological Institute (MET Norway, Norway): weather forecast; only receives the rounded coordinates of the place (see section 6)</li>
     <li>ManyChat, Inc. (USA): automatic direct messages on Instagram during promotions, for example sending promo codes</li>
     <li>push services of browser and operating system providers (for example Google, Apple, Mozilla, Microsoft): delivery of the encrypted reminders</li>
     <li>Spaceship, Inc. (USA): domain and DNS of heylivo.com and forwarding of emails to our address</li>

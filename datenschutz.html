@@ -22,7 +22,7 @@
 
 <main class="wrap">
   <h1>Datenschutz&shy;erklärung</h1>
-  <p class="stand">Gültig ab: 17. Dezember 2026</p>
+  <p class="stand">Gültig ab: 20. Dezember 2026</p>
 
   <h2>1. Kurz gesagt</h2>
   <div class="box">
@@ -60,6 +60,7 @@
   <h2>6. Spracheingabe „Hey Livo“ und Sprachansage</h2>
   <p>Wenn Sie eine Frist sprechen, übernimmt die Spracherkennung Ihres Browsers oder Betriebssystems die Umwandlung in Text, zum Beispiel Google bei Chrome, Apple bei Safari oder Microsoft bei Edge. Dafür gelten die Datenschutzbestimmungen dieses Anbieters. Den Zugriff auf das Mikrofon erlauben Sie in Ihrem Browser. heylivo erhält nur den erkannten Text und liest daraus direkt in der App Art, Datum und Uhrzeit der Frist. Gespeichert wird erst die Frist, die Sie bestätigen. Sie können den Satz stattdessen auch eintippen.</p>
   <p><strong>Sprachansage:</strong> Beim Öffnen der App liest Livo vor, welche Fristen anstehen; über den Lautsprecher-Knopf können Sie die Ansage wiederholen oder anhalten. Microsoft erzeugt diese Ansage mit der Stimme aus unseren Videos (Azure AI Speech, Microsoft Ireland Operations Ltd., Irland; Rechenzentrum in Deutschland, Frankfurt). Unsere Server-Funktion bei Supabase übermittelt dafür nur den Text der Ansage, also die Bezeichnungen und Fälligkeiten der anstehenden Fristen, ohne Konto-Kennung oder weitere Angaben. Die fertigen Ansagen legt die App im Speicher Ihres Browsers ab, damit dieselbe Ansage nicht erneut erzeugt werden muss. Ist der Dienst nicht erreichbar, spricht die Sprachausgabe Ihres Browsers oder Betriebssystems. Je nach Gerät übermittelt auch diese den Text an ihren Anbieter, zum Beispiel Microsoft bei den Online-Stimmen von Edge oder Google bei Chrome; dafür gelten dessen Datenschutzbestimmungen. Rechtsgrundlage: Erfüllung des Nutzungsvertrags (Art. 6 Abs. 1 lit. b DSGVO).</p>
+  <p><strong>Wetter in „Frag Livo“:</strong> Fragen Sie Livo nach dem Wetter, braucht die App einen Ort. Ihren Standort ermitteln wir nicht, Sie nennen den Ort selbst. Den Ort, den Sie als Ihren Ort angeben, merkt sich die App nur im Speicher Ihres Browsers, nicht in Ihrem Konto; mit einem Satz wie „Mein Ort ist Köln“ können Sie ihn jederzeit ändern. Die Ortsliste lädt die App von unserer Website. Für die Vorhersage schickt die App die gerundeten Koordinaten des Ortes (auf etwa einen Kilometer) an unsere Server-Funktion bei Supabase. Diese fragt damit das Norwegische Meteorologische Institut (MET Norway, Norwegen) ab. MET Norway erhält nur diese Koordinaten und unsere Kontaktangaben, nicht Ihre IP-Adresse, Ihre Konto-Kennung oder Ihre Frage. Wir speichern nicht, nach welchem Ort Sie gefragt haben; die Vorhersage selbst bleibt kurz im Arbeitsspeicher unserer Server-Funktion, ohne Bezug zu Ihnen. Liest Livo die Antwort vor, gilt der Absatz „Sprachansage“; der vorgelesene Text enthält dann auch den Namen des Ortes. Quellen: Wetterdaten von <a href="https://www.met.no/en">MET Norway</a>, Ortsnamen von <a href="https://www.geonames.org/">GeoNames</a>, beide unter der Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>, von uns für die Anzeige aufbereitet. Rechtsgrundlage: Erfüllung des Nutzungsvertrags (Art. 6 Abs. 1 lit. b DSGVO).</p>
 
   <h2>7. Livo Plus und Zahlung</h2>
   <p>Livo Plus kaufen Sie über die Bezahlseite von Stripe (Stripe Payments Europe, Ltd., Irland). Stripe verarbeitet Ihre Zahlungsdaten. Ihre vollständige Kartennummer sehen oder speichern wir nie. Stripe teilt uns mit, ob die Zahlung erfolgreich war, für welches Konto sie gilt, die bei der Zahlung angegebene E-Mail-Adresse und eine Kennung des Bezahlvorgangs. Diese Angaben speichern wir zusammen mit der Laufzeit von Livo Plus bei Supabase.</p>
@@ -82,6 +83,7 @@
     <li>welche Hinweise Sie geschlossen haben,</li>
     <li>Übersetzungen der Bezeichnungen Ihrer Fristen, wenn Sie die App in einer anderen Sprache nutzen (siehe Abschnitt 3),</li>
     <li>die zuletzt erzeugten Sprachansagen, höchstens 20 (siehe Abschnitt 6),</li>
+    <li>den Ort, den Sie Livo für das Wetter genannt haben (siehe Abschnitt 6),</li>
     <li>einen Service Worker, der die App installierbar macht und die Erinnerungen anzeigt. Er speichert keine Seiten oder Fristen zwischen.</li>
   </ul>
   <p>Diese Speicherung ist für den von Ihnen gewünschten Dienst unbedingt erforderlich und bedarf daher keiner Einwilligung (Art. 5 Abs. 3 ePrivacy-Richtlinie). Löschen Sie die Browserdaten, ist die Sitzung weg. Ein gesichertes Konto erreichen Sie danach wieder über „Anmelden“.</p>
@@ -95,6 +97,7 @@
     <li>Stripe Payments Europe, Ltd. (Irland): Zahlungen für Livo Plus</li>
     <li>DeepL SE (Deutschland): Übersetzung von Bezeichnungen von Fristen, wenn Sie die App in einer anderen Sprache nutzen (siehe Abschnitt 3)</li>
     <li>Microsoft Ireland Operations Ltd. (Irland): Erzeugen der Sprachansage (Azure AI Speech, Rechenzentrum in Deutschland, Frankfurt, siehe Abschnitt 6)</li>
+    <li>Norwegisches Meteorologisches Institut (MET Norway, Norwegen): Wettervorhersage; erhält nur die gerundeten Koordinaten des Ortes (siehe Abschnitt 6)</li>
     <li>ManyChat, Inc. (USA): automatische Direktnachrichten auf Instagram bei Aktionen, zum Beispiel der Versand von Aktionscodes</li>
     <li>Push-Dienste der Browser- und Betriebssystem-Anbieter (zum Beispiel Google, Apple, Mozilla, Microsoft): Zustellung der verschlüsselten Erinnerungen</li>
     <li>Spaceship, Inc. (USA): Domain und DNS von heylivo.com sowie Weiterleitung von E-Mails an unsere Adresse</li>
