@@ -1,0 +1,48 @@
+name: Facebook photo post (by hand)
+
+# Posts the giveaway pictures of one language to the heylivo Facebook Page
+# (python automation/post_facebook_photos.py): automation/aktion/<language>-fb-1.png and -2.png with
+# the text from automation/aktion/fb-<language>.txt. "draft" only saves it where nobody sees it.
+
+on:
+  workflow_dispatch:
+    inputs:
+      language:
+        description: "Language"
+        type: choice
+        options: [de, en]
+        default: de
+      draft:
+        description: "Only save as a draft (test)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: facebook-photos
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests==2.32.3
+
+      - name: Post to Facebook
+        working-directory: automation
+        env:
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          LANGUAGE_CODE: ${{ inputs.language }}
+          DRAFT: ${{ inputs.draft && '--draft' || '' }}
+        run: |
+          BASE="https://heylivo.com/automation/aktion/$LANGUAGE_CODE-fb"
+          python post_facebook_photos.py "aktion/fb-$LANGUAGE_CODE.txt" "$BASE-1.png" "$BASE-2.png" $DRAFT
