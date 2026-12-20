@@ -154,6 +154,8 @@
     function nowThere(zone, name) { var c = livoDates.zoneClock(zone), t = livoDates.clock(c.h, c.m).replace(/\.$/, ""); return L.there ? fill(L.there, { t: t }) : name + K.colon() + " " + t + "."; }
     if (z && z.now) return mine(z.word) ? null : { now: X.wait, later: Promise.resolve({ text: callText(z.zone, L.there && !/^(W|We|Na) /.test(z.now) ? nowThere(z.zone) : z.now) }) };
     var list = W.phrasesIn(text, L.stop).filter(function (x) { return x.prep || LANG === "tr"; });
+    var to = LANG === "es" && /\sa ([^?¿!.,]+)/.exec(text); // "llamar a Cuba"; bei "a María" bleibt es bei den Fristen
+    if (to && W.isIsle(to[1])) list.unshift({ t: to[1], prep: 1 });
     if (!list.length) return null;
     return { now: X.wait, later: W.firstOf(list).then(function (f) {
       if (!f || mine(f.said)) return null; // "Wann muss ich bei der Schule anrufen?" - eine Frist

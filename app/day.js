@@ -172,8 +172,9 @@
     if (n < 0) return null;
     var lines = [K.dayReply(d)], hol = typeof holidayMap === "function" ? holidayMap(d.getFullYear(), d.getFullYear())[toISO(d)] : "", p = W.home();
     if (hol) lines.push(fill(L.hol, { n: hol }));
-    if (!p) return { now: lines.join(" "), later: Promise.resolve({ text: lines.concat(n < 9 ? L.hint : []).join(" ") }) };
-    return wrap(W.load(p).then(function (series) {
+    var isle = W.phrasesIn(text).filter(function (x) { return x.prep && W.isIsle(x.t); }).slice(0, 1); // "Wie wird mein Tag auf Kreta?"
+    if (!p && !isle.length) return { now: lines.join(" "), later: Promise.resolve({ text: lines.concat(n < 9 ? L.hint : []).join(" ") }) };
+    return wrap(W.firstOf(isle).then(function (f) { p = f ? f.p : p; return W.load(p); }).then(function (series) {
       var x = W.dayOf(series, p.tz, n);
       if (!x) return { text: lines.join(" ") };
       lines.push(cap(p.n + K.colon() + " " + dayParts(x) + "."));

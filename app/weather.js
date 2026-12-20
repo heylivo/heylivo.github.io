@@ -44,7 +44,7 @@
       q: /καιρ(οσ|ο|ου)(\s|$)|βρε(χ|ξ)|βροχ|ομπρελ|χιον|λιακαδα|ηλιο(σ)?(\s|$)|θερμοκρασι|ποσουσ βαθμουσ|(^|[\s'])(κρυο|ζεστη)(\s|$)|καταιγιδ|συννεφ/, not: /ποσ(ο|ον) καιρο/,
       umb: /ομπρελ/, rain: /βρε(χ|ξ)|βροχ/, snow: /χιον/, now: /(^|\s)τωρα(\s|$)/,
       set: /^(?:η πολη μου|το μεροσ μου|μενω|ειμαι)(?: ειναι| σε| στη| στην| στο| στον| στα| στισ| στουσ| η| ο| το| τα| οι)* (.+)$/, preps: "σε στη στην στο στον στα στισ στουσ",
-      stop: "τι πωσ ποσο ποσουσ βαθμουσ θα ειναι εχει κανει κανεισ ο η το τα τη την τον οι του τησ σημερα αυριο μεθαυριο αποψε πρωι μεσημερι απογευμα βραδυ νυχτα τωρα χρειαζομαι χρειαστω να παρω μαζι μου και παρακαλω livo λιβο γεια εξω κρυο ζεστη ηλιο ηλιοσ σαββατοκυριακο εβδομαδα επομενη αυτη αυτο μερα μερεσ για με σε πεσ ξανα ποτε",
+      stop: "τι πωσ ποιοσ ποια ποσο ποσουσ βαθμουσ θα ειναι εχει κανει κανεισ ο η το τα τη την τον οι του τησ των σημερα αυριο μεθαυριο αποψε πρωι μεσημερι απογευμα βραδυ νυχτα τωρα χρειαζομαι χρειαστω να παρω μαζι μου και παρακαλω livo λιβο γεια εξω κρυο ζεστη ηλιο ηλιοσ σαββατοκυριακο εβδομαδα επομενη αυτη αυτο μερα μερεσ για με σε πεσ ξανα ποτε",
       sky: ["ηλιοφάνεια", "ξαστεριά", "κυρίως ηλιοφάνεια", "λίγα σύννεφα", "συννεφιά", "ομίχλη"], range: "{a} έως {b} βαθμοί", one: "{a} βαθμοί", one1: "{a} βαθμός", minus: "μείον ",
       rainN: "βροχή", snowN: "χιόνι", sleetN: "χιονόνερο", thunderN: "καταιγίδες", from: "{r} από {t}", around: "{r} κατά {t}", dry: "χωρίς βροχή", windy: "δυνατός αέρας", storm: "πολύ δυνατός αέρας", nowW: "τώρα",
       rainYes: "Ναι, προβλέπεται βροχή.", rainNo: "Όχι, δεν προβλέπεται βροχή.", snowYes: "Ναι, προβλέπεται χιόνι.", snowNo: "Όχι, δεν προβλέπεται χιόνι.",
@@ -54,7 +54,7 @@
       off: "Ο καιρός δεν είναι διαθέσιμος αυτή τη στιγμή. Δοκίμασε ξανά σε λίγο.", wait: "Κοιτάζω τον καιρό …", src: "Δεδομένα καιρού"
     },
     es: {
-      q: /que tiempo|el tiempo (en|para|de|hoy|manana|este|el|esta)|como (esta|estara|sera) el tiempo|pronostico|(^|[\s'])(lluvia|llueve|llover|llovera|paraguas|nieve|nieva|nevar|nevara|soleado|nublado|tormentas?)(\s|$)|temperatura|cuantos grados|(hace|hara|va a hacer) (\S+ )?(frio|calor|sol)(\s|$)/, not: /(^|[\s'])(tengo|tenemos|tienes) tiempo|tiempo libre|cuanto tiempo/,
+      q: /que tiempo|^tiempo (en|para) |el tiempo (en|para|de|hoy|manana|este|el|esta)|como (esta|estara|sera) el tiempo|pronostico|(^|[\s'])(lluvia|llueve|llover|llovera|paraguas|nieve|nieva|nevar|nevara|soleado|nublado|tormentas?)(\s|$)|temperatura|cuantos grados|(hace|hara|va a hacer) (\S+ )?(frio|calor|sol)(\s|$)/, not: /(^|[\s'])(tengo|tenemos|tienes) tiempo|tiempo libre|cuanto tiempo/,
       umb: /paraguas/, rain: /lluvia|lluev|llover/, snow: /(^|[\s'])(nieve|nieva|nevar)/, now: /(^|\s)ahora(\s|$)/,
       set: /^(?:mi (?:ciudad|lugar|pueblo)|vivo|estoy)(?: es| en)* (.+)$/, preps: "en para",
       stop: "que como cual hace hara va a hacer hay habra el la los las un una hoy manana pasado noche tarde mediodia ahora necesito necesitare llevar debo me tengo y o por favor livo hey oye fuera frio calor sol fin de semana proxima proximo esta este dia dias sera estara esta tiempo del en para al cuantos grados dime otra vez cuando",
@@ -82,7 +82,7 @@
     it: {
       q: /che tempo|(^|\s)meteo(\s|$)|previsioni|(^|[\s'])(piove|piovera|pioggia|piovere|ombrello|neve|nevica|nevichera|nevicare|temporal[ei]|soleggiato|nuvoloso)(\s|$)|temperatura|quanti gradi|(^|[\s'])(fa|fara) (freddo|caldo)/, not: /ho tempo|tempo libero|quanto tempo/,
       umb: /ombrello/, rain: /piov|pioggia/, snow: /(^|[\s'])(neve|nevic)/, now: /(^|[\s'])(adesso|ora)(\s|$)/,
-      set: /^(?:la mia citta|il mio luogo|abito|vivo|sono)(?: e| a| ad| in)* (.+)$/, preps: "a ad in per",
+      set: /^(?:la mia citta|il mio luogo|abito|vivo|sono)(?: e| a| ad| in)* (.+)$/, preps: "a ad in per alle all sull",
       stop: "che come cosa fa fara sara e il la lo le gli i un una oggi domani dopodomani stasera stamattina mattina pomeriggio sera notte adesso ora mi serve servira devo prendere portare l'ombrello ho bisogno di dell'ombrello per favore livo ehi fuori freddo caldo sole fine settimana weekend prossima prossimo questa questo giorno giorni quanti gradi ci per a in del nel tempo dimmi quando ancora",
       sky: ["soleggiato", "sereno", "prevalentemente soleggiato", "parzialmente nuvoloso", "nuvoloso", "nebbioso"], range: "da {a} a {b} gradi", one: "{a} gradi", one1: "{a} grado", minus: "meno ",
       rainN: "pioggia", snowN: "neve", sleetN: "nevischio", thunderN: "temporali", from: "{r} dalle {t}", around: "{r} verso le {t}", dry: "senza pioggia", windy: "ventoso", storm: "vento molto forte", nowW: "adesso",
@@ -93,7 +93,7 @@
       off: "Il meteo non è disponibile in questo momento. Riprova tra poco.", wait: "Guardo il meteo …", src: "Dati meteo"
     },
     nl: {
-      q: /(^|[\s'])(het weer|weerbericht|weersverwachting|regen|regent|regenen|regenachtig|paraplu|sneeuw|sneeuwt|sneeuwen|zonnig|onweer|onweert|mistig|bewolkt)(\s|$)|wat voor weer|hoe (warm|koud|heet)|temperatuur|hoeveel graden|(^|\s)wordt het (\S+ ){0,3}(warm|koud|heet)/,
+      q: /^weer (in|op|voor) |(^|[\s'])(het weer|weerbericht|weersverwachting|regen|regent|regenen|regenachtig|paraplu|sneeuw|sneeuwt|sneeuwen|zonnig|onweer|onweert|mistig|bewolkt)(\s|$)|wat voor weer|hoe (warm|koud|heet)|temperatuur|hoeveel graden|(^|\s)wordt het (\S+ ){0,3}(warm|koud|heet)/,
       umb: /paraplu/, rain: /(^|\s)regen/, snow: /sneeuw/, now: /(^|[\s'])(nu|momenteel)(\s|$)/,
       set: /^(?:mijn (?:plaats|stad|woonplaats)|ik woon|ik ben)(?: is| in| op)* (.+)$/, preps: "in op bij voor",
       stop: "hoe wat wordt is het de een vandaag morgen overmorgen vanavond vanmiddag vanochtend avond middag ochtend nacht nu momenteel gaat heb ik nodig moet mee meenemen en of alsjeblieft livo hey hoi buiten warm koud heet zon schijnt weekend week volgende komende deze dit dag dagen graden hoeveel er voor weer in op bij van zeg wanneer",
@@ -187,16 +187,41 @@
     function score(o) { return (o[4] + 1) * (o[3] === h ? 3 : 1) / (1 + list.indexOf(o) * 0.5); }
     return { n: shown || best[5], lat: best[0] / 100, lon: best[1] / 100, tz: d.z[best[2]], cc: best[3] };
   }
+  // Inseln (inseln.js): Es gilt das Wetter im Hauptort. "Insel Kreta", "l'île d'Elbe", "Capri Adası'nda" ebenso wie "Kreta"
+  var ISLES = null, ISLE_TOWN = { ithaca: "US", madera: "US", guadalupe: "MX" }; // wer dort wohnt, meint die gleichnamige Stadt
+  var ISLE_A = /^(?:(?:die|der|den|the|la|las|el|le|les|il|lo|as|os|a|o|η|τη|την|το|στη|στην|στο) )?(?:inseln?|islas?|iles?|isole?|ilhas?|eiland|eilanden|isle|islands?|wysp[aey]|wyspie|wyspach|νησι|νησου?σ?|νησια)(?: (?:von|of|de|del|di|do|da|d|van|του|τησ))? (?=.)/;
+  var ISLE_Z = / (?:islands?|eiland|adasi|adalari|adasinda|adalarinda)$/;
+  function isle(key) {
+    if (!ISLES) { ISLES = {}; (typeof LIVO_ISLANDS !== "undefined" ? LIVO_ISLANDS : []).forEach(function (r) { r[5].split("|").forEach(function (k) { ISLES[k] = r; }); }); }
+    var tries, short = key.replace(/^(?:all|dall|dell|sull|nell|l|d) /, ""), bare = short.replace(ISLE_A, "").replace(ISLE_Z, "");
+    tries = [key, short, bare];
+    if (LANG === "el") [key, bare].forEach(function (k) { tries.push(k + "σ", k.replace(/([αη])σ$/, "$1"), k.replace(/ου$/, "οσ")); }); // "στη Ρόδο", "της Κρήτης", "της Νάξου"
+    if (LANG === "tr") [key, bare].forEach(function (k) { tries.push(k.replace(/[dt][ae]$/, ""), k.replace(/n?[dt][ae]$/, "")); }); // "Giritte"
+    if (LANG === "pl") [key, bare].forEach(function (k) { tries.push(k.replace(/[eyi]$/, "a"), k.replace(/u$/, "")); }); // "na Kretę", "na Cypru"
+    for (var i = 0; i < tries.length; i++) if (Object.prototype.hasOwnProperty.call(ISLES, tries[i]) && !(LANG === "en" && tries[i] === "island")) return { key: tries[i], r: ISLES[tries[i]], sure: i < 3 };
+    return null;
+  }
+  // In den Sprachen mit Endungen immer der Name der Insel, sonst so, wie gefragt wurde ("Santorini" statt "Santorin")
+  function isleAt(hit, said) {
+    var r = hit.r, l = Object.keys(r[4]).filter(function (k) { return k.split(" ").indexOf(LANG) >= 0; })[0], name = l ? r[4][l] : "";
+    return { n: name && (/^(pl|el|tr)$/.test(LANG) || ortKey(name) === hit.key) ? name : said || name, lat: r[0] / 100, lon: r[1] / 100, tz: r[2], cc: r[3] };
+  }
   // Ort zu einem Namen; Promise auf { n, lat, lon, tz, cc } oder null
   function lookup(phrase) {
     var key = ortKey(phrase), said = phrase === phrase.toLowerCase() ? title(phrase) : phrase;
     if (key.replace(/ /g, "").length < 2) return Promise.resolve(null);
+    var isl = isle(key);
+    if (isl) return shard(shardOf(key)).then(function (d) {
+      var at = ISLE_TOWN[key], town = (named(d, key) || []).filter(function (o) { return !isl.sure || (o[3] === at && at === home()); });
+      return town.length ? choose(town, d, said) : isleAt(isl, said);
+    });
     if (LANG === "pl" && PL_IRR[key]) { key = PL_IRR[key]; said = ""; }
     return shard(shardOf(key)).then(function (d) {
       var hit = named(d, key);
       if (hit) return choose(hit, d, said || title(key));
       if (LANG === "el" && named(d, key + "σ")) return choose(named(d, key + "σ"), d, said + "ς"); // "στον Βόλο" -> "Βόλος"
-      if (LANG === "tr") { var m = /^(.{2,}?)(n?[dt][ae])$/.exec(key); if (m && named(d, m[1])) return choose(named(d, m[1]), d, said.slice(0, m[1].length)); } // "Ankarada"
+      if (LANG === "el" && /[αη]σ$/.test(key) && named(d, key.slice(0, -1))) return choose(named(d, key.slice(0, -1)), d, said.slice(0, -1)); // "της Αθήνας"
+      if (LANG === "tr") for (var i = 2; i < 4; i++) { var stem = /n?[dt][ae]$/.test(key) ? key.slice(0, -i) : ""; if (stem.length > 1 && (i < 3 || /n..$/.test(key)) && named(d, stem)) return choose(named(d, stem), d, said.slice(0, stem.length)); } // "Ankarada", "Berlinde"
       if (LANG === "pl" && key.length >= 5) { // "w Krakowie", "w Warszawie", "w Gdańsku": gleicher Anfang, andere Endung
         var best = null, bs = 0;
         Object.keys(d.p).forEach(function (k) {
@@ -220,7 +245,9 @@
   function phrasesIn(text, extra) {
     var stop = wordSet(X.stop + " " + (extra || "")), preps = wordSet(X.preps), L = typeof LEX !== "undefined" ? LEX[LANG] || {} : {}, dates = {};
     [L.weekdays, L.months, L.counts || L.nums].forEach(function (o) { Object.keys(o || {}).forEach(function (w) { dates[ortKey(w)] = 1; }); });
-    var tok = String(text).replace(/[’`´]/g, "'").split(/\s+/).map(function (w) { return w.replace(/^[^\p{L}\d]+|[^\p{L}\d]+$/gu, ""); }).filter(Boolean);
+    text = String(text).replace(/[’`´]/g, "'");
+    if (LANG === "it") text = text.replace(/(^|\s)(all|sull)'(?!alba|una|aperto|ora|improvviso|esterno|interno|inizio|ultimo)/gi, "$1$2 "); // "all'Elba", "sull'isola d'Elba"
+    var tok = text.split(/\s+/).map(function (w) { return w.replace(/^[^\p{L}\d]+|[^\p{L}\d]+$/gu, ""); }).filter(Boolean);
     function bare(w) { return K.plain(w).replace(/ı/g, "i").replace(/ς/g, "σ"); }
     var b = tok.map(bare);
     function blocked(i) { var w = b[i]; return !!stop[w] || !!dates[ortKey(w)] || /\d/.test(w) || X.q.test(w) || !ortKey(w); }
@@ -230,7 +257,7 @@
       break;
     }
     // Verbindungswörter im Namen ("Frankfurt am Main", "Palma de Mallorca") und Artikel davor ("Den Haag", "Las Palmas", "Le Havre")
-    function link(k) { return k + 1 < tok.length && !blocked(k + 1) && /^(am|an|der|im|in|de|del|la|les|sur|di|do|da|den|aan|nad|upon|on|the|ob)$/.test(b[k]); }
+    function link(k) { return k + 1 < tok.length && !blocked(k + 1) && /^(am|an|der|im|in|de|del|la|les|sur|di|do|da|den|aan|nad|upon|on|of|the|ob|τησ|του)$/.test(b[k]); }
     function article(k) { return k + 1 < tok.length && !blocked(k + 1) && /^(den|het|the|la|las|los|el|le|les|il|l|o|a|os|as)$/.test(b[k]); }
     function span(k) { var end = k; while (end < tok.length && end < k + 6 && (!blocked(end) || link(end))) end++; return end; }
     for (i = 0; i < tok.length - 1; i++) if (preps[b[i]] && (!blocked(i + 1) || article(i + 1))) {
@@ -360,7 +387,7 @@
   // Ort und Vorhersage für die Fragen in day.js (Tagesüberblick, Termin, Frost, trockene Tage) und travel.js (Sonne)
   window.livoPlaces = {
     use: function () { X = T[LANG]; K = window.livoKit; return X && K ? X : null; }, // zuerst aufrufen
-    isWeather: isWeather, home: place, firstOf: firstOf, phrasesIn: phrasesIn, load: load, dayOf: dayOf, localOf: localOf, fail: fail,
+    isWeather: isWeather, isIsle: function (t) { return !!isle(ortKey(t)); }, home: place, firstOf: firstOf, phrasesIn: phrasesIn, load: load, dayOf: dayOf, localOf: localOf, fail: fail,
     temps: temps, wetText: wetText, windText: windText, kindOf: kindOf, skyOf: skyOf, most: most, label: label, daysAsked: daysAsked, daySentence: daySentence,
     clear: function () { pending = null; },
     // Ort der Frage (sonst der gemerkte, sonst fragt Livo danach) und damit weiter: fn(Ort) -> Promise auf { text, src }
@@ -407,6 +434,7 @@
         if (!f) { if (wait) pending = { text: wait.text, s: wait.s, q: wait.q, fn: wait.fn, at: Date.now() }; return { text: X.unknown, listen: wait ? 1 : 0 }; }
         remember(f.p);
         var country = ""; try { country = new Intl.DisplayNames([LOCALE || LANG], { type: "region" }).of(f.p.cc); } catch (e) {}
+        if (ortKey(country) === ortKey(f.p.n)) country = ""; // "Gemerkt: Malta."
         var ok = fill(X.saved, { p: f.p.n + (country ? ", " + country : "") });
         return wait ? (wait.fn ? wait.fn(f.p) : answer(f.p, wait.text, wait.s, wait.q)).then(function (r) { return { text: ok + " " + r.text, src: r.src }; }) : { text: ok };
       });
