@@ -486,25 +486,25 @@
   // stop = Wörter, die nichts über die Frist sagen. none = nichts gefunden.
   var WHEN = {
     de: { q: /(^|\s)wann(\s|$)/, none: "Dazu habe ich keine Frist gefunden.",
-          stop: "wann ist sind wird werden lauft laeuft mein meine meinen meiner meines der die das den dem des ab fallig faellig nachste nachster nachsten nachstes termin mal muss ich zum zur beim bei am im was wieder frist fristen" },
+          stop: "wer wem wen wie wo warum wann ist sind wird werden lauft laeuft mein meine meinen meiner meines der die das den dem des ab fallig faellig nachste nachster nachsten nachstes termin mal muss ich zum zur beim bei am im was wieder frist fristen" },
     en: { q: /(^|\s)when(\s|$)/, none: "I couldn't find a deadline for that.",
-          stop: "when is are does do my the next due expire expires run runs out end ends of a an i have to go need will be what deadline deadlines thing" },
+          stop: "who how why where when is are does do my the next due expire expires run runs out end ends of a an i have to go need will be what deadline deadlines thing" },
     el: { q: /(^|\s)ποτε(\s|$)/, none: "Δεν βρήκα προθεσμία γι' αυτό.",
-          stop: "ποτε ειναι ληγει ληγουν λήγει το τη την του της τον μου ο η οι τα επομενο επομενη επομενος πρεπει να παω στο στη στον στην θα προθεσμια προθεσμιες ποια ποιο" },
+          stop: "ποιος πως που γιατι ποτε ειναι ληγει ληγουν λήγει το τη την του της τον μου ο η οι τα επομενο επομενη επομενος πρεπει να παω στο στη στον στην θα προθεσμια προθεσμιες ποια ποιο" },
     es: { q: /(^|\s)cuando(\s|$)/, none: "No he encontrado ningún plazo para eso.",
-          stop: "cuando es son vence vencen caduca caducan mi mis el la los las del de proximo proxima tengo que ir al a me toca plazo plazos vencimiento cual" },
+          stop: "quien como donde por cuando es son vence vencen caduca caducan mi mis el la los las del de proximo proxima tengo que ir al a me toca plazo plazos vencimiento cual" },
     fr: { q: /(^|\s)quand(\s|$)/, none: "Je n'ai trouvé aucune échéance pour cela.",
-          stop: "quand est sont expire expirent mon ma mes le la les du de des prochain prochaine dois je aller au a l c'est est-ce que echeance echeances quelle quel chez" },
+          stop: "qui comment ou pourquoi quand est sont expire expirent mon ma mes le la les du de des prochain prochaine dois je aller au a l c'est est-ce que echeance echeances quelle quel chez" },
     it: { q: /(^|\s)quando(\s|$)/, none: "Non ho trovato nessuna scadenza per questo.",
-          stop: "quando e sono scade scadono il la lo i gli le mio mia miei mie del della prossimo prossima devo andare dal al c'e scadenza scadenze quale" },
+          stop: "chi come dove perche quando e sono scade scadono il la lo i gli le mio mia miei mie del della prossimo prossima devo andare dal al c'e scadenza scadenze quale" },
     nl: { q: /(^|\s)wanneer(\s|$)/, none: "Daarvoor heb ik geen deadline gevonden.",
-          stop: "wanneer is zijn verloopt verlopen mijn de het van volgende moet ik naar weer deadline deadlines wat" },
+          stop: "wie hoe waar waarom wanneer is zijn verloopt verlopen mijn de het van volgende moet ik naar weer deadline deadlines wat" },
     pl: { q: /(^|\s)kiedy(\s|$)/, none: "Nie ma takiego terminu.",
-          stop: "kiedy jest sa wygasa mija moj moja moje mojego mojej ten ta nastepny nastepna musze isc do na mam termin terminy jaki jaka" },
+          stop: "kto jak gdzie dlaczego kiedy jest sa wygasa mija moj moja moje mojego mojej ten ta nastepny nastepna musze isc do na mam termin terminy jaki jaka" },
     pt: { q: /(^|\s)quando(\s|$)/, none: "Não encontrei nenhum prazo para isso.",
-          stop: "quando e sao vence expira o a os as meu minha do da proximo proxima tenho de que ir ao prazo prazos qual" },
+          stop: "quem como onde porque quando e sao vence expira o a os as meu minha do da proximo proxima tenho de que ir ao prazo prazos qual" },
     tr: { q: /ne zaman/, none: "Bunun için bir tarih bulamadım.",
-          stop: "ne zaman benim bir sonraki bitiyor doluyor mi mı var ki gerekiyor gitmem lazim tarih tarihim siradaki sıradaki" }
+          stop: "kim nasil nerede neden ne zaman benim bir sonraki bitiyor doluyor mi mı var ki gerekiyor gitmem lazim tarih tarihim siradaki sıradaki" }
   };
   function itemSearchText(it) {
     var parts = [localTitle(it), it.title];
@@ -907,7 +907,10 @@
   // neue Frage oder ist das Fenster zu, verfällt sie. spoken = gesprochen gefragt (dann hört Livo nach einer Rückfrage zu).
   var askNo = 0;
   window.livoAnswer = function (text, force, spoken) {
-    var my = ++askNo, w = null;
+    var my = ++askNo, w = null, help = null;
+    // Fragen zur Bedienung und "Das geht leider nicht" (help.js) zuerst: "Kann ich einen Termin ändern?"
+    try { help = force && typeof livoHelp === "function" ? livoHelp(text, simple(text)) : null; } catch (e) { help = null; }
+    if (help) { speak(null, help.t); return help.t; }
     // Reihenfolge: Reise (travel.js), Tag und Termine mit Wetter (day.js), Wetter (weather.js). Ein Fehler dort darf "Frag Livo" nie lahmlegen.
     if (force) ["livoTravel", "livoDay", "livoWeather"].some(function (f) {
       try { w = typeof window[f] === "function" ? window[f](text, simple(text)) : null; } catch (e) { w = null; }
@@ -937,7 +940,7 @@
     var dated = false;
     try { dated = typeof draftFrom === "function" && !!(draftFrom(text) || {}).due; } catch (e) {}
     var Q = QX[LANG] || QX.en;
-    var asked = hasQ || A.strong.test(s) || Q.count.test(s) || Q.next1.test(s) || (A.weak.test(s) && !dated);
+    var asked = hasQ || (force && typeof livoAsks === "function" && livoAsks(s)) || A.strong.test(s) || Q.count.test(s) || Q.next1.test(s) || (A.weak.test(s) && !dated);
     if (!force && !asked) return null;
     // Planen (plan.js): Brückentage, Arbeitstage, freie Tage und Wochenenden
     var plan = null;
@@ -953,7 +956,7 @@
     var F = FREE[LANG] || FREE.en;
     if (F.q.test(s) && !F.not.test(s)) { var free = freeAnswer(text, s); speak(null, free); return free; }
     // "Frag Livo" mit nur einem Stichwort ("Zahnarzt"): die passende Frist suchen, sonst wie "Was steht an?"
-    var W = WHEN[LANG] || WHEN.en, answer = force && !asked && !birthdayAsked(s) ? whenAnswer(s) : null;
+    var W = WHEN[LANG] || WHEN.en, general = force && typeof livoGeneral === "function" && livoGeneral(s, W.stop + " " + (TOPIC_STOP[LANG] || "")), answer = force && !asked && !general && !birthdayAsked(s) ? whenAnswer(s) : null;
     if (answer === W.none) answer = null;
     answer = answer || resolve(text, s, A, Q);
     speak(null, answer);
@@ -1035,7 +1038,10 @@
     if (A.tomorrow.test(s)) return dayReply(addDays(t0, 1), count);
     if (count) return rangeReply(X.next7, t0, addDays(t0, 7), false, true);
     // "Welche Geburtstage habe ich im Kalender?" - kein Zeitraum, aber ein Stichwort: die passenden Fristen nennen
-    return topicAnswer(s) || answerText("");
+    var hit = topicAnswer(s), lost = null;
+    // Nichts davon erkannt: nur bei "Was steht an?" die Liste, sonst sagt Livo, dass sie die Frage nicht verstanden hat (help.js)
+    try { lost = !hit && askMode && typeof livoUnsure === "function" ? livoUnsure(text, s, W.stop + " " + (TOPIC_STOP[LANG] || "")) : null; } catch (e) { lost = null; }
+    return hit || (lost ? lost.t : answerText(""));
   }
   // Wörter, die nichts über die Art der Frist sagen ("welche", "habe", "Kalender", "Termine") - der Rest ist das Stichwort
   var TOPIC_STOP = {
