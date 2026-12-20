@@ -217,8 +217,8 @@
   }
   // Mögliche Orte in der Frage: zuerst, was hinter "in / auf / στη / w …" steht (längste Fassung zuerst: "Frankfurt am Main"
   // vor "Frankfurt"), sonst alles, was übrig bleibt ("Wetter Köln morgen"). prep = es war klar ein Ort gemeint.
-  function phrasesIn(text) {
-    var stop = wordSet(X.stop), preps = wordSet(X.preps), L = typeof LEX !== "undefined" ? LEX[LANG] || {} : {}, dates = {};
+  function phrasesIn(text, extra) {
+    var stop = wordSet(X.stop + " " + (extra || "")), preps = wordSet(X.preps), L = typeof LEX !== "undefined" ? LEX[LANG] || {} : {}, dates = {};
     [L.weekdays, L.months, L.counts || L.nums].forEach(function (o) { Object.keys(o || {}).forEach(function (w) { dates[ortKey(w)] = 1; }); });
     var tok = String(text).replace(/[’`´]/g, "'").split(/\s+/).map(function (w) { return w.replace(/^[^\p{L}\d]+|[^\p{L}\d]+$/gu, ""); }).filter(Boolean);
     function bare(w) { return K.plain(w).replace(/ı/g, "i").replace(/ς/g, "σ"); }
@@ -243,7 +243,9 @@
     if (!out.length) {
       for (i = 0; i < tok.length && (blocked(i) || preps[b[i]]); i++);
       var stopAt = i < tok.length ? span(i) : i, more = tok.some(function (_, k) { return k >= stopAt && !blocked(k) && !preps[b[k]]; });
-      if (i < stopAt && !more) out.push({ t: tok.slice(i, stopAt).join(" "), prep: 0 });
+      // In einem ganzen Satz steht ein Ort groß: "Wann hört der Regen auf?" fragt nicht nach einem Ort namens "Hört"
+      var small = tok.length > 3 && /\p{Lu}/u.test(text) && tok.slice(i, stopAt).every(function (w) { return !/^\p{Lu}/u.test(w); });
+      if (i < stopAt && !more && !small) out.push({ t: tok.slice(i, stopAt).join(" "), prep: 0 });
     }
     return out;
   }
@@ -351,12 +353,36 @@
     });
   }
 
+  function isWeather(q) {
+    return X.q.test(q) && !(X.not && X.not.test(q)) && !/(^|\s)(dr|doktor|doctor|dottor\S*|docteur|herr|frau|mr|mrs|ms|signor|signora)\s/.test(q); // "… bei Dr. Regen"
+  }
+
+  // Ort und Vorhersage für die Fragen in day.js (Tagesüberblick, Termin, Frost, trockene Tage) und travel.js (Sonne)
+  window.livoPlaces = {
+    use: function () { X = T[LANG]; K = window.livoKit; return X && K ? X : null; }, // zuerst aufrufen
+    isWeather: isWeather, home: place, firstOf: firstOf, phrasesIn: phrasesIn, load: load, dayOf: dayOf, localOf: localOf, fail: fail,
+    temps: temps, wetText: wetText, windText: windText, kindOf: kindOf, skyOf: skyOf, most: most, label: label, daysAsked: daysAsked, daySentence: daySentence,
+    clear: function () { pending = null; },
+    // Ort der Frage (sonst der gemerkte, sonst fragt Livo danach) und damit weiter: fn(Ort) -> Promise auf { text, src }
+    // extra = Wörter der Frage, die kein Ort sind; skip(Wort) = true: ist kein Ort ("beim Friseur")
+    at: function (text, extra, fn, skip) {
+      var list = phrasesIn(text, extra).filter(function (x) { return !(skip && skip(x.t)); });
+      return firstOf(list).then(function (f) {
+        if (f) return fn(f.p);
+        if (list.some(function (x) { return x.prep; })) return { text: X.unknown };
+        var p = place();
+        if (p) return fn(p);
+        pending = { fn: fn, at: Date.now() };
+        return { text: X.ask, listen: 1 };
+      });
+    }
+  };
+
   // ---------- Einstieg ----------
   window.livoWeather = function (text, s) {
     X = T[LANG]; K = window.livoKit;
     if (!X || !K) return null;
-    var q = s.replace(/ı/g, "i").replace(/ς/g, "σ"), is = X.q.test(q) && !(X.not && X.not.test(q));
-    if (is && /(^|\s)(dr|doktor|doctor|dottor\S*|docteur|herr|frau|mr|mrs|ms|signor|signora)\s/.test(q)) is = false; // "… bei Dr. Regen"
+    var q = s.replace(/ı/g, "i").replace(/ς/g, "σ"), is = isWeather(q);
     if (is && K.when().q.test(s)) { var own = K.whenHits(s); if (own && own.length) is = false; } // "Wann hole ich den Schirm ab?"
     var set = X.set.exec(q), wait = pending && Date.now() - pending.at < 18e4 ? pending : null, later = null;
     pending = null;
@@ -378,11 +404,11 @@
       if (!set && words.length > 5) return null; // eine andere, längere Frage
       var inner = phrasesIn(raw).filter(function (x) { return x.prep; });
       later = firstOf([{ t: raw }].concat(inner)).then(function (f) {
-        if (!f) { if (wait) pending = { text: wait.text, s: wait.s, q: wait.q, at: Date.now() }; return { text: X.unknown, listen: wait ? 1 : 0 }; }
+        if (!f) { if (wait) pending = { text: wait.text, s: wait.s, q: wait.q, fn: wait.fn, at: Date.now() }; return { text: X.unknown, listen: wait ? 1 : 0 }; }
         remember(f.p);
         var country = ""; try { country = new Intl.DisplayNames([LOCALE || LANG], { type: "region" }).of(f.p.cc); } catch (e) {}
         var ok = fill(X.saved, { p: f.p.n + (country ? ", " + country : "") });
-        return wait ? answer(f.p, wait.text, wait.s, wait.q).then(function (r) { return { text: ok + " " + r.text, src: r.src }; }) : { text: ok };
+        return wait ? (wait.fn ? wait.fn(f.p) : answer(f.p, wait.text, wait.s, wait.q)).then(function (r) { return { text: ok + " " + r.text, src: r.src }; }) : { text: ok };
       });
       // "Ich bin am Samstag frei?" passt auf "Ich bin …": ohne gefundenen Ort ist es eine andere Frage
       if (set && !wait) return { now: X.wait, later: later.then(function (r) { return r.text === X.unknown ? null : r; }).catch(fail) };

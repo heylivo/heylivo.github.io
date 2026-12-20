@@ -908,16 +908,21 @@
   var askNo = 0;
   window.livoAnswer = function (text, force, spoken) {
     var my = ++askNo, w = null;
-    try { w = force && typeof livoWeather === "function" ? livoWeather(text, simple(text)) : null; } catch (e) { w = null; }
+    // Reihenfolge: Reise (travel.js), Tag und Termine mit Wetter (day.js), Wetter (weather.js). Ein Fehler dort darf "Frag Livo" nie lahmlegen.
+    if (force) ["livoTravel", "livoDay", "livoWeather"].some(function (f) {
+      try { w = typeof window[f] === "function" ? window[f](text, simple(text)) : null; } catch (e) { w = null; }
+      return !!w;
+    });
     if (!w) return answerNow(text, force);
     w.later.then(function (r) {
       var heard = document.getElementById("heard");
       if (my !== askNo || !askMode || !heard || listening) return; // oder es läuft schon die nächste Aufnahme
       if (!r) { heard.textContent = answerNow(text, force); return; } // doch keine Frage nach einem Ort
+      r.text = r.text.replace(/\.\.(\s|$)/g, ".$1"); // "… until 10 p.m." ohne zweiten Punkt
       heard.textContent = r.text;
       if (r.src) { // Quelle nur zeigen, nicht vorlesen (verlangt die Lizenz der Wetterdaten)
         var a = document.createElement("a");
-        a.className = "ask-src"; a.href = "https://www.met.no/en"; a.target = "_blank"; a.rel = "noopener"; a.textContent = r.src;
+        a.className = "ask-src"; a.href = r.href || "https://www.met.no/en"; a.target = "_blank"; a.rel = "noopener"; a.textContent = r.src;
         heard.appendChild(a);
       }
       if (r.listen && spoken) livoSay(r.text, function () { if (my === askNo && askMode && !sheet.hidden && !listening && document.getElementById("micBtn")) listen(r.text); });
@@ -934,6 +939,10 @@
     var Q = QX[LANG] || QX.en;
     var asked = hasQ || A.strong.test(s) || Q.count.test(s) || Q.next1.test(s) || (A.weak.test(s) && !dated);
     if (!force && !asked) return null;
+    // Planen (plan.js): Brückentage, Arbeitstage, freie Tage und Wochenenden
+    var plan = null;
+    try { plan = force && typeof livoPlan === "function" ? livoPlan(text, s) : null; } catch (e) { plan = null; }
+    if (plan) { speak(null, plan); return plan; }
     // Kalenderfragen (datefacts.js): "Wann ist Ostern?", "Wie spät ist es in New York?", "Ist morgen ein Feiertag?" …
     // Ein Fehler dort darf "Frag Livo" nie lahmlegen - dann geht es wie bisher weiter.
     var fact = null;
@@ -1225,7 +1234,8 @@
   window.livoKit = {
     plain: plain, simple: simple, fill: fill, say: say, cap: cap, colon: colon, listText: listText, dayText: dayText, spanText: spanText,
     monthName: monthName, atText: atText, clock: clockText, askedMonth: askedMonth, whenHits: whenHits, whenAnswer: whenAnswer, birthdayAsked: birthdayAsked, birthdayNone: birthdayNone, title: spokenTitleClean,
-    shownOf: shownOf, MAX: MAX,
+    shownOf: shownOf, MAX: MAX, dayReply: dayReply, spanOf: spanOf, monday: monday, numberOf: numberOf,
+    labels: function () { return lbl(); }, ranges: function () { return RANGE[LANG] || RANGE.en; },
     on: function () { return (MONTH[LANG] || MONTH.en).on; },
     qx: function () { return QX[LANG] || QX.en; },
     when: function () { return WHEN[LANG] || WHEN.en; },

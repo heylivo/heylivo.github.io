@@ -415,6 +415,7 @@
     ["Asia/Singapore", "singapur|singapore|singapour|cingapura|σιγκαπουρη"],
     ["Asia/Jakarta", "indonesi|indonezj|ινδονησια|endonezya|jakarta"],
     ["Asia/Makassar", "bali" + E + "|μπαλι"],
+    ["Pacific/Honolulu", "hawai" + E + "|hawaii|χαβαη|havai|havaii|honolulu"],
     ["Asia/Hong_Kong", "hongkong|hong kong|χονγκ κονγκ"],
     ["Asia/Shanghai", "peking|beijing|pekin|pechino|pequim|πεκινο|china|chine|cina" + E + "|chinach|chiny|κινα|cin" + E + "|shanghai|szanghaj|σαγκαη"],
     ["Asia/Tokyo", "tokio|tokyo|toquio|τοκιο|japan|japon|giappone|japao|ιαπωνια|osaka|kyoto"],
@@ -765,19 +766,21 @@
     return { h: +hm[0] % 24, m: +hm[1], wd: wd };
   }
   function timeVars(h, m) { var t = X.clock(h, m), v = X.verbal ? X.verbal(h, m) : t; return { t: t, v: v, V: cap(v) }; }
+  // "In New York ist es jetzt 4:20 Uhr."
+  function nowAt(text, place) {
+    var c;
+    try { c = clockParts(place.zone); } catch (e) { return null; }
+    var v = timeVars(c.h, c.m), ph = placePhrase(text, place.re);
+    if (ph && ph.withPrep) { v.P = cap(ph.phrase); v.wd = c.wd; return fill(c.wd ? X.placeDay : X.place, v); }
+    var name = ph ? cap(ph.phrase) : "";
+    return (name ? name + ": " : "") + (c.wd ? cap(c.wd) + ", " : "") + v.t + ".";
+  }
   function timeAnswer(text, q) {
     var core = X.time.exec(q);
     if (!core) return null;
     var end = core.index + core[0].length;
     var place = placeFind(q);
-    if (place) {
-      var c;
-      try { c = clockParts(place.zone); } catch (e) { return null; }
-      var v = timeVars(c.h, c.m), ph = placePhrase(text, place.re);
-      if (ph && ph.withPrep) { v.P = cap(ph.phrase); v.wd = c.wd; return fill(c.wd ? X.placeDay : X.place, v); }
-      var name = ph ? cap(ph.phrase) : "";
-      return (name ? name + ": " : "") + (c.wd ? cap(c.wd) + ", " : "") + v.t + ".";
-    }
+    if (place) return nowAt(text, place);
     // Rest nach der Frage (Türkisch: davor, "Lima'da saat kaç?") ohne Füllwörter: leer = Uhrzeit hier; beginnt er mit einem
     // Wort wie "in" = unbekannter Ort; sonst keine Uhrzeitfrage ("Um wie viel Uhr ist der Termin?", "A che ora è …?")
     var fillW = {};
@@ -994,7 +997,7 @@
     if (!L) return false;
     return new RegExp(" (?:" + altKeys(L.months) + ")" + (L.suffix || "") + "[ .,]").test(lowText(text));
   }
-  function between(text) {
+  function twoDates(text) {
     var low = lowText(text);
     for (var i = 0; i < X.betweenRe.length; i++) {
       var m = X.betweenRe[i].exec(low);
@@ -1004,12 +1007,16 @@
       if (b.noYear && a.noYear && b.d < a.d) b = { d: new Date(b.d.getFullYear() + 1, b.d.getMonth(), b.d.getDate()) };
       var n = Math.round((b.d - a.d) / 864e5);
       if (n < 0) { var x = a; a = b; b = x; n = -n; }
-      if (!n) continue;
-      var at = K.dayText(a.d), bt = K.dayText(b.d);
-      return cap(fill(n === 1 && X.between1T ? X.between1T : X.betweenT,
-        { n: n, days: X.days(n), a: at, b: bt, A2: cap(at), aa: itArt(a.d), bb: itArt(b.d) }));
+      if (n) return { a: a.d, b: b.d, n: n };
     }
     return null;
+  }
+  function between(text) {
+    var r = twoDates(text);
+    if (!r) return null;
+    var at = K.dayText(r.a), bt = K.dayText(r.b);
+    return cap(fill(r.n === 1 && X.between1T ? X.between1T : X.betweenT,
+      { n: r.n, days: X.days(r.n), a: at, b: bt, A2: cap(at), aa: itArt(r.a), bb: itArt(r.b) }));
   }
   function untilDate(d) {
     var n = daysTo(d);
@@ -1018,14 +1025,23 @@
     return cap(fill(n > 0 ? X.untilT : X.agoT, { n: Math.abs(n), d: dt, D: cap(dt), A: cap(itArt(d)) }));
   }
 
-  // Datum in einer Frage ("am Samstag", "an Weihnachten", "übermorgen") für das Wetter (weather.js), null = keines genannt
-  window.livoDates = { date: function (text) {
-    X = T[LANG]; K = window.livoKit;
-    if (!X || !K) return null;
-    S = K.say();
-    var r = ahead(dateIn(text));
-    return r ? r.d : null;
-  } };
+  // Für die anderen Fragen (weather.js, day.js, plan.js, travel.js)
+  function ready() { X = T[LANG]; K = window.livoKit; if (!X || !K) return false; S = K.say(); return true; }
+  window.livoDates = {
+    // Datum in einer Frage ("am Samstag", "an Weihnachten", "übermorgen"), null = keines genannt
+    date: function (text) { var r = ready() ? ahead(dateIn(text)) : null; return r ? r.d : null; },
+    range: function (text) { return ready() ? twoDates(text) : null; },        // "zwischen dem 1. März und dem 15. April": { a, b, n }
+    year: function (q) { return yearIn(q); },
+    span: function (a, b, withYear) { return spanY(a, b, withYear); },
+    // Ort mit eigener Uhrzeit ("in New York", "in Japan"): { zone, word: Ort allein, now: "In New York ist es jetzt 4:20 Uhr." }
+    zone: function (text, q) {
+      if (!ready()) return null;
+      var place = placeFind(q), m = place && place.re.exec(q);
+      return place ? { zone: place.zone, word: m[0].trim(), now: nowAt(text, place) } : null;
+    },
+    clock: function (h, m) { return ready() ? X.clock(h, m) : ""; },
+    zoneClock: function (zone) { return ready() ? clockParts(zone) : null; }
+  };
 
   // ---------- Einstieg ----------
   // Antwort ohne doppelten Punkt ("… 9:44 a.m.")
