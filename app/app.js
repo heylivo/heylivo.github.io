@@ -885,11 +885,12 @@ function understand(text, spoken) {
       if (introEl) introEl.textContent = livoName.intro();
       if (say) { say.placeholder = t("voice.type"); say.autocomplete = "off"; }
     }
-    // Antwort aus der Wissensdatenbank (wissen.js): Quelle darunter, z. B. "Quelle: Wikipedia – Reisepass" (Lizenz verlangt sie)
+    // Antwort aus der Wissensdatenbank (wissen.js): klein "Wikipedia" darunter, verlinkt auf den Artikel - die Lizenz
+    // (CC BY-SA) verlangt Nennung und Link je Text. Voller Name ("Quelle: Wikipedia – Reisepass") als Titel für Bildschirmleser.
     var src = window.livoSource;
     if (answer && heard && src && src.label) {
       var a = document.createElement(src.href ? "a" : "span");
-      a.className = "ask-src"; a.textContent = src.label;
+      a.className = "ask-src"; a.textContent = src.short || src.label; a.title = src.label; a.setAttribute("aria-label", src.label);
       if (src.href) { a.href = src.href; a.target = "_blank"; a.rel = "noopener"; }
       heard.appendChild(a);
     }

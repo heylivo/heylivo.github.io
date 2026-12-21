@@ -1021,11 +1021,8 @@
       if (!r) { heard.textContent = answerNow(text, force); return; } // doch keine Frage nach einem Ort
       r.text = r.text.replace(/\.\.(\s|$)/g, ".$1"); // "… until 10 p.m." ohne zweiten Punkt
       heard.textContent = r.text;
-      if (r.src) { // Quelle nur zeigen, nicht vorlesen (verlangt die Lizenz der Wetterdaten)
-        var a = document.createElement("a");
-        a.className = "ask-src"; a.href = r.href || "https://www.met.no/en"; a.target = "_blank"; a.rel = "noopener"; a.textContent = r.src;
-        heard.appendChild(a);
-      }
+      // Quelle der Wetterdaten (MET Norway, CC BY 4.0) nicht mehr unter der Antwort (21.12.2026 auf Wunsch) - sie steht
+      // im Impressum ("Quellen und Lizenzen") und in der Datenschutzerklärung; die Lizenz erlaubt jede angemessene Stelle.
       if (r.listen && spoken) livoSay(r.text, function () { if (my === askNo && askMode && !sheet.hidden && !listening && document.getElementById("micBtn")) listen(r.text); });
       else speak(null, r.text);
     });
