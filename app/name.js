@@ -42,10 +42,34 @@
           set: /^(benim ad[iı]m|ad[iı]m|bana)\s+/, forget: /ad[iı]m[iı] (\S+ )*(unut|sil)/, hi: "merhaba selam tesekkurler sagol" }
   };
   var asking = false;
+  // Name je Sprache (seit 21.12.2026): "livo.name.el" = Γιώργος, sonst gilt "livo.name" (George). Ist der gemerkte Name in
+  // einer anderen Schrift als die Sprache (George in der griechischen App, Γιώργος in der deutschen), fragt Livo einmal
+  // in dieser Sprache nach ("Πώς να σε λέω στα ελληνικά;").
+  var WHO_LANG = {
+    de: "Hallo! Wie darf ich dich auf Deutsch nennen? Tipp deinen Namen unten ein – oder frag einfach los.",
+    en: "Hi! What should I call you in English? Type your name below – or just ask away.",
+    el: "Γεια σου! Πώς να σε λέω στα ελληνικά; Γράψε το όνομά σου από κάτω – ή απλώς ρώτα με.",
+    es: "¡Hola! ¿Cómo quieres que te llame en español? Escribe tu nombre abajo – o pregunta directamente.",
+    fr: "Bonjour ! Comment dois-je vous appeler en français ? Saisissez votre prénom ci-dessous – ou posez directement votre question.",
+    it: "Ciao! Come posso chiamarti in italiano? Scrivi il tuo nome qui sotto – oppure fai subito una domanda.",
+    nl: "Hoi! Hoe mag ik je in het Nederlands noemen? Typ hieronder je naam – of stel meteen een vraag.",
+    pl: "Cześć! Jak mam się do ciebie zwracać po polsku? Wpisz poniżej swoje imię – albo od razu zadaj pytanie.",
+    pt: "Olá! Como o devo tratar em português? Escreva o seu nome em baixo – ou faça já a sua pergunta.",
+    tr: "Merhaba! Sana Türkçe nasıl hitap edeyim? Adını aşağıya yaz – ya da hemen sor."
+  };
+  var askLang = false; // die Frage gilt der Sprache (Name in anderer Schrift), nicht dem allerersten Mal
   function X() { return N[LANG] || N.en; }
   function K() { return window.livoKit; }
-  function get() { try { var n = localStorage.getItem(KEY); return n && n.trim() ? n.trim() : ""; } catch (e) { return ""; } }
+  function read(k) { try { var n = localStorage.getItem(k); return n && n.trim() ? n.trim() : ""; } catch (e) { return ""; } }
+  function get() { return read(KEY + "." + LANG) || read(KEY); }
   function asked() { try { return localStorage.getItem(ASKED) === "1"; } catch (e) { return true; } }
+  function greek(n) { return /[Ͱ-Ͽἀ-῿]/.test(n); }
+  // Gemerkter Name in fremder Schrift und in dieser Sprache noch nicht gefragt?
+  function foreign() {
+    var n = get();
+    if (!n || read(KEY + "." + LANG) || greek(n) === (LANG === "el")) return false;
+    try { return localStorage.getItem(ASKED + "." + LANG) !== "1"; } catch (e) { return false; }
+  }
   // Griechische Anrede: -ας/-ης ohne ς, -ος je nach Betonung -ο (Γιώργος) oder -ε (Αλέξανδρος, Θεόδωρος); lateinische Namen bleiben
   function vocative(n) {
     if (LANG !== "el" || !/[α-ωάέήίόύώϊϋΐΰ]$/i.test(n.replace(/ς$/, "σ"))) return n;
@@ -75,8 +99,9 @@
     ph: function () { return X().ph; },
     // Beim Öffnen von "Frag Livo": einmalig nach dem Namen fragen (true = jetzt fragen)
     open: function () {
-      asking = !get() && !asked();
-      if (asking) try { localStorage.setItem(ASKED, "1"); } catch (e) {}
+      askLang = !!get() && foreign();
+      asking = (!get() && !asked()) || askLang;
+      if (asking) try { localStorage.setItem(ASKED, "1"); localStorage.setItem(ASKED + "." + LANG, "1"); } catch (e) {}
       return asking;
     },
     close: function () { asking = false; },
@@ -90,7 +115,7 @@
     },
     // Hinweistext von "Frag Livo": beim ersten Mal die Frage nach dem Namen, sonst "Hallo George, frag Livo: …"
     intro: function () {
-      if (asking) return X().who;
+      if (asking) return askLang ? WHO_LANG[LANG] || X().who : X().who;
       return this.greet(typeof t === "function" ? t("ask.intro") : "");
     },
     // Antwort auf die Frage nach dem Namen, "Ich heiße …", "Vergiss meinen Namen" - sonst null
@@ -98,7 +123,7 @@
       if (!K() || !N[LANG]) return null;
       var x = X(), q = s || K().simple(text), n = "";
       if (x.forget.test(q) && q.split(" ").length <= 6) {
-        try { localStorage.removeItem(KEY); } catch (e) {}
+        try { localStorage.removeItem(KEY); Object.keys(N).forEach(function (l) { localStorage.removeItem(KEY + "." + l); }); } catch (e) {}
         asking = false;
         return x.gone;
       }
@@ -109,7 +134,8 @@
         n = nameIn(raw);
       } else if (asking) n = nameIn(text);
       if (!n) { if (asking) asking = false; return null; } // eine Frage statt des Namens: ganz normal beantworten
-      try { localStorage.setItem(KEY, n); } catch (e) {}
+      // für diese Sprache merken; ein Name in lateinischer Schrift (oder der allererste) gilt auch für die übrigen Sprachen
+      try { localStorage.setItem(KEY + "." + LANG, n); if (!greek(n) || !read(KEY)) localStorage.setItem(KEY, n); } catch (e) {}
       asking = false;
       return K().fill(x.nice, { name: vocative(n) });
     }
