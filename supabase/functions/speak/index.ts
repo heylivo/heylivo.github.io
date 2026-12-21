@@ -24,12 +24,12 @@ const KEY = Deno.env.get('AZURE_SPEECH_KEY') ?? '';
 const REGION = (Deno.env.get('AZURE_SPEECH_REGION') ?? 'germanywestcentral').trim().toLowerCase();
 
 // Seraphina spricht jede App-Sprache; <lang> stellt Sprache und Akzent fest ein (Englisch amerikanisch - am
-// 18.12.2026 statt britisch gewünscht -, Portugiesisch aus Portugal). Tempo wie in der App (RATE/READ_RATE in greeting.js): Deutsch 1,1 = +10 %, sonst normal;
-// read = "Vorlesen": dort auch Griechisch +10 % (21.12.2026 - in "Hey Livo"/"Frag Livo" war das zu schnell).
+// 18.12.2026 statt britisch gewünscht -, Portugiesisch aus Portugal). Tempo wie in der App (RATE/READ_RATE in greeting.js): Deutsch und
+// Griechisch 1,1 = +10 % (Griechisch seit 21.12.2026), sonst normal; read = "Vorlesen" (READ_RATE, getrennt einstellbar).
 // multi: nur Multilingual-Stimmen kennen <lang>.
 const SERAPHINA = 'de-DE-SeraphinaMultilingualNeural';
 const LOCALE = { de: 'de-DE', en: 'en-US', el: 'el-GR', es: 'es-ES', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', pl: 'pl-PL', pt: 'pt-PT', tr: 'tr-TR' };
-const RATE: Record<string, string> = { de: '+10%' }, READ_RATE: Record<string, string> = { de: '+10%', el: '+10%' };
+const RATE: Record<string, string> = { de: '+10%', el: '+10%' }, READ_RATE: Record<string, string> = { de: '+10%', el: '+10%' };
 const VOICES = Object.fromEntries(Object.entries(LOCALE).map(([k, lang]) =>
   [k, { lang, voice: SERAPHINA, rate: RATE[k] ?? '0%', read: READ_RATE[k] ?? RATE[k] ?? '0%', multi: true }]));
 const MAX_LEN = 600, MAX_PER_HOUR = 30, MAX_CHARS_PER_HOUR = 6000;

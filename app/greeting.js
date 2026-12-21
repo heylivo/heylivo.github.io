@@ -182,9 +182,10 @@
   };
   // Tempo: Deutsch klang langgezogen (gemessen: Edge 99, Google Deutsch 112 Wörter/Min) -> 1,1;
   // alle anderen Sprachen 1,0 (im Vergleich gewählt; vorher 0,95 für Google- und einfache Stimmen).
-  // READ_RATE gilt für "Vorlesen" (Begrüßung mit den Fristen): Griechisch dort 1,1 - am 21.12.2026 beim Vorlesen zu
-  // langsam, in "Hey Livo" und "Frag Livo" mit 1,1 aber zu schnell. Gleiches Tempo in speak (supabase/functions/speak).
-  var RATE = { de: 1.1 }, READ_RATE = { de: 1.1, el: 1.1 };
+  // Griechisch ebenso 1,1 (21.12.2026: normal klang zu langsam - erst beim Vorlesen, dann auch in "Hey Livo"/"Frag Livo").
+  // READ_RATE gilt für "Vorlesen" (Begrüßung mit den Fristen), RATE für "Hey Livo" und "Frag Livo" - so lassen sie
+  // sich getrennt einstellen. Gleiches Tempo in speak (supabase/functions/speak).
+  var RATE = { de: 1.1, el: 1.1 }, READ_RATE = { de: 1.1, el: 1.1 };
 
   // Frauenstimme zählt mehr als alles andere (±100); darunter die natürlichste Stimme der Sprache:
   // Neural/Natural (Edge), Premium/Enhanced/Siri (Apple), Google (Chrome), "Compact" (klingt blechern) zählt weniger.
@@ -236,10 +237,10 @@
   // nicht ab - Livo versucht es noch einmal; erst nach 3 Fehlern in dieser Sitzung bleibt es bei der Browser-Stimme.
   // Seit 17.12.2026 alle App-Sprachen mit Seraphina (supabase/functions/speak).
   // TTS_CACHE hochzählen, wenn sich eine Stimme in speak ändert (alte Ansagen sonst im Gerät).
-  var CLOUD = { de: 1, en: 1, el: 1, es: 1, fr: 1, it: 1, nl: 1, pl: 1, pt: 1, tr: 1 }, CLOUD_WAIT = 4000, CLOUD_MAX = 10000, TTS_CACHE = "livo-tts-6", TTS_KEEP = 20;
+  var CLOUD = { de: 1, en: 1, el: 1, es: 1, fr: 1, it: 1, nl: 1, pl: 1, pt: 1, tr: 1 }, CLOUD_WAIT = 4000, CLOUD_MAX = 10000, TTS_CACHE = "livo-tts-7", TTS_KEEP = 20;
   // Englisch war Sonia, dann Emma, dann Seraphina britisch (bis 18.12.2026); Griechisch am 21.12.2026 neu im Tempo -
   // alte Ansagen aus dem Gerät löschen
-  try { ["livo-tts-1", "livo-tts-2", "livo-tts-3", "livo-tts-4", "livo-tts-5"].forEach(function (n) { caches.delete(n); }); } catch (e) {}
+  try { ["livo-tts-1", "livo-tts-2", "livo-tts-3", "livo-tts-4", "livo-tts-5", "livo-tts-6"].forEach(function (n) { caches.delete(n); }); } catch (e) {}
   var cloudJobs = {}, cloudReady = {}, cloudOff = false, cloudFails = 0, cloudAudio = null, gen = 0;
   function cloudOn() {
     return !!CLOUD[LANG] && !cloudOff && typeof sb !== "undefined" && !!sb && !(typeof DEMO !== "undefined" && DEMO) && typeof Audio === "function";
