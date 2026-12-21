@@ -7,9 +7,12 @@
 // 4. Ein freies Sprachmodell (Qwen2.5 7B, Lizenz Apache 2.0) läuft im Ablauf selbst (Ollama) und schreibt NUR aus diesen
 //    Quellen eine kurze Antwort - oder keine. Es formuliert dazu die Frage allgemein (ohne Persönliches); gespeichert wird
 //    nur diese allgemeine Frage, nie der Text der Nutzer. Persönliche Fragen: gar nicht. Prüfung: Wort der Frage in der
-//    Antwort, jede Zahl aus der Quelle, höchstens 3 Sätze.
-// 5. Eintragen (status live, bzw. keine = 90 Tage nicht noch einmal versuchen), verarbeitete Fragen löschen,
-//    Übersicht als GitHub-Issue (Label "livo-wissen"); "/loeschen 12" im Issue nimmt Eintrag 12 aus der App.
+//    Antwort, mindestens die Hälfte der Antwort aus der genannten Quelle, jede Zahl aus der Quelle, höchstens 3 Sätze.
+//    Danach eine zweite Prüfung durch das Modell (verify): direkt belegt, allgemein gültig, im Land des Nutzers.
+// 5. Was beides besteht, geht von selbst in die App (status live - so gewünscht am 21.12.2026, obwohl im Probelauf ohne
+//    die neuen Prüfungen etwa die Hälfte falsch war, z. B. TÜV "nach 4 Jahren"); sonst keine = 90 Tage nicht noch einmal.
+//    Verarbeitete Fragen löschen, Übersicht als GitHub-Issue (Label "livo-wissen") mit Beleg aus der Quelle;
+//    "/loeschen 12" im Issue nimmt Antwort 12 wieder aus der App, "/ok 12" stellt sie wieder ein.
 //
 // Das Protokoll von GitHub ist öffentlich: Es zeigt nie Fragen der Nutzer, nur Zahlen (mit --dry die allgemeinen Fragen).
 // Aufruf: node automation/wissen/livo_wissen.mjs [--dry] [--seed]
@@ -29,7 +32,7 @@ const FN = process.env.WISSEN_URL || "https://fkhngrvqxlpqxpllrnoj.supabase.co/f
 const TOKEN = process.env.WISSEN_TOKEN || "";
 const OLLAMA = process.env.OLLAMA_URL || "http://127.0.0.1:11434";
 const MODEL = process.env.LIVO_MODEL || "qwen2.5:7b";
-const MAX = Number(process.env.WISSEN_MAX || 30); // Fragen je Lauf (zwei Aufrufe des Modells je Frage, je etwa 1-2 Minuten)
+const MAX = Number(process.env.WISSEN_MAX || 25); // Fragen je Lauf (bis zu drei Aufrufe des Modells je Frage, je etwa 1-2 Minuten)
 const UA = "heylivo-wissen/1.0 (https://heylivo.com)";
 const LANGS = ["de", "en", "el", "es", "fr", "it", "nl", "pl", "pt", "tr"];
 const LANGNAME = { de: "German (Deutsch)", en: "English", el: "Greek (Ελληνικά)", es: "Spanish (Español)", fr: "French (Français, formal 'vous')",
@@ -149,6 +152,19 @@ If the question is about the user's own data, appointments or contacts, or is no
 Return only JSON: {"personal": false, "frage": "...", "varianten": ["..."], "antwort": "...", "quelle": "W1"}`;
   return chat(system, `QUESTION: ${question}\n\nCONTEXT:\n${context}`);
 }
+// Zweite Prüfung, bevor eine Antwort von selbst in die App geht (seit 21.12.2026 vollautomatisch, auf Wunsch): Belegt
+// die Quelle die Antwort direkt, gilt sie allgemein und im Land des Nutzers? Im Probelauf fielen sonst durch:
+// "in den Vereinigten Staaten …" für Deutschland, ein Sonderfall (T-Rezept) als Regel, eine nichtssagende Antwort.
+async function verify(lang, land, question, answer, source) {
+  const out = await chat(`You strictly check a short FAQ answer before it is published in an app. Reply "ok": true ONLY if ALL of these hold:
+1. The SOURCE directly states every fact in the ANSWER (no guessing, no combining with outside knowledge).
+2. The ANSWER really answers the QUESTION in general - not only a special case or exception, and not vague ("it depends").
+3. The ANSWER applies to ${land ? `the country with the ISO code ${land}` : "people in general"} - not to another country, and not only to an EU or international rule when the national rule differs.
+4. It contains no medical, legal or financial advice beyond plain facts.
+If you are not sure, reply false. Return only JSON: {"ok": true, "grund": "short reason in English"}`,
+    `QUESTION (${LANGNAME[lang]}): ${question}\n\nANSWER: ${answer}\n\nSOURCE: ${source}`);
+  return { ok: !!out && out.ok === true, grund: String((out && out.grund) || "keine Rückmeldung").slice(0, 160) };
+}
 // Hält die Antwort, was sie verspricht? Quelle vorhanden, beim Thema der Frage, Zahlen aus der Quelle, kurz.
 function checked(out, ctxItems, question, lang) {
   if (!out || out.personal) return null;
@@ -161,11 +177,18 @@ function checked(out, ctxItems, question, lang) {
   const known = new Set(nums(src.text).concat(nums(question)));
   if (nums(a).some(n => !known.has(n))) return null;
   if (/\b(kontext|context|quelle|source)\b/i.test(a)) return null;
+  // Stammt die Antwort aus der genannten Quelle? Mindestens die Hälfte ihrer Inhaltswörter muss dort stehen
+  // (im Probelauf stand bei einem heylivo-Satz ein Wikipedia-Artikel über Elektroautos als Quelle).
+  const at = W.tokens(a, lang), stt = new Set(W.tokens(src.text, lang));
+  if (!at.length || at.filter(t => stt.has(t)).length / at.length < 0.5) return null;
+  // Beleg für die Übersicht: der Satz der Quelle, der am besten zur Antwort passt
+  const beleg = src.text.split(/(?<=[.!?;])\s+/).map(s => ({ s, n: W.tokens(s, lang).filter(t => at.includes(t)).length }))
+    .sort((x, y) => y.n - x.n)[0].s.slice(0, 300);
   // Frage und Varianten öffentlich (App, Übersicht): wie in der App gekürzt - ohne Zahlen, E-Mail, Links
   const frage = W.clean(out.frage);
   if (frage.split(" ").length < 2) return null;
   const varianten = (Array.isArray(out.varianten) ? out.varianten : []).map(v => W.clean(v)).filter(v => v.split(" ").length >= 2).slice(0, 3);
-  return { frage, varianten, antwort: a, src };
+  return { frage, varianten, antwort: a, src, beleg };
 }
 
 // ---------- Ablauf ----------
@@ -199,11 +222,11 @@ async function main() {
     if (f.id != null) g.ids.push(f.id);
   }
   groups.sort((a, b) => b.texts.length - a.texts.length);
-  const done = [], neu = [], stats = { live: 0, keine: 0, persoenlich: 0, vorhanden: 0 };
+  const done = [], neu = [], abgelehnt = [], stats = { live: 0, keine: 0, abgelehnt: 0, persoenlich: 0, vorhanden: 0 };
 
   for (const g of groups.slice(0, MAX)) {
     const q = g.texts.slice().sort((a, b) => g.texts.filter(x => x === b).length - g.texts.filter(x => x === a).length || a.length - b.length)[0];
-    // schon bekannt (auch "keine"): nicht noch einmal
+    // schon bekannt (auch gelöschte und "keine"): nicht noch einmal
     const same = existing.filter(e => e.lang === g.lang && (!e.land || !g.land || e.land === g.land));
     if (W.best(q, same, g.lang)) { stats.vorhanden++; done.push(...g.ids); continue; }
 
@@ -216,10 +239,13 @@ async function main() {
     // persönlich ("Wann kommt meine Schwester?"): nichts speichern, nur die Frage löschen
     if (out && out.personal === true) { stats.persoenlich++; done.push(...g.ids); continue; }
     const res = checked(out, items, q, g.lang);
-    if (res) {
+    // zweite Prüfung durch das Sprachmodell (verify) - erst dann geht die Antwort von selbst in die App
+    const ok = res ? await verify(g.lang, g.land, q, res.antwort, res.src.text) : null;
+    if (res && !ok.ok) { stats.abgelehnt++; abgelehnt.push({ lang: g.lang, land: g.land, frage: res.frage, antwort: res.antwort, grund: ok.grund }); }
+    if (res && ok.ok) {
       const wikiSrc = !!res.src.title;
       neu.push({ lang: g.lang, land: wikiSrc ? g.land : null, frage: res.frage, varianten: res.varianten, antwort: res.antwort,
-        quelle: wikiSrc ? `Wikipedia – ${res.src.title}` : null, quelle_url: wikiSrc ? res.src.url : null });
+        quelle: wikiSrc ? `Wikipedia – ${res.src.title}` : null, quelle_url: wikiSrc ? res.src.url : null, status: "live", beleg: res.beleg });
       existing.push({ lang: g.lang, land: wikiSrc ? g.land : null, frage: res.frage, varianten: res.varianten, status: "live" });
       stats.live++;
     } else {
@@ -232,33 +258,37 @@ async function main() {
     }
     done.push(...g.ids);
   }
-  log(`Ergebnis: ${stats.live} neue Antworten, ${stats.keine} ohne sichere Antwort, ${stats.persoenlich} persönlich (nicht gespeichert), ${stats.vorhanden} schon vorhanden.`);
+  log(`Ergebnis: ${stats.live} neue Antworten (in der App), ${stats.abgelehnt} von der zweiten Prüfung abgelehnt, ${stats.keine - stats.abgelehnt} ohne sichere Antwort, ${stats.persoenlich} persönlich (nicht gespeichert), ${stats.vorhanden} schon vorhanden.`);
 
-  const live = neu.filter(e => e.status !== "keine");
+  const live = neu.filter(e => e.status === "live");
   if (DRY) {
-    for (const e of live) log(`\n[${e.lang}${e.land ? "/" + e.land : ""}] ${e.frage}\n  → ${e.antwort}\n  ${e.quelle || "heylivo"}`);
+    for (const e of live) log(`\n[${e.lang}${e.land ? "/" + e.land : ""}] ${e.frage}\n  → ${e.antwort}\n  Beleg: „${e.beleg}“\n  ${e.quelle || "heylivo"}`);
+    if (abgelehnt.length) log("\n--- Von der zweiten Prüfung abgelehnt ---");
+    for (const e of abgelehnt) log(`\n[${e.lang}${e.land ? "/" + e.land : ""}] ${e.frage}\n  ✗ ${e.antwort}\n  Grund: ${e.grund}`);
     return;
   }
-  const saved = neu.length || done.length ? await fn("POST", { neu, erledigt: done }) : {};
+  const saved = neu.length || done.length ? await fn("POST", { neu: neu.map(({ beleg, ...e }) => e), erledigt: done }) : {};
   if (!saved) { log("Eintragen fehlgeschlagen."); process.exit(1); }
-  const ids = (saved.neu || []).filter(r => live.some(e => e.frage === r.frage));
-  await overview(live, ids);
+  await overview(live, saved.neu || []);
 }
 
-// Übersicht als GitHub-Issue (nur die neuen, allgemein formulierten Fragen - die stehen ohnehin in der App)
-async function overview(live, ids) {
+// Übersicht als GitHub-Issue: was neu in der App ist, mit Beleg aus der Quelle. "/loeschen 12" nimmt eine Antwort heraus
+// (livo-wissen-befehle.yml; "/ok 12" stellt eine gelöschte wieder ein). Nur allgemeine Fragen - nie Text der Nutzer.
+async function overview(list, ids) {
   const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;
-  if (!live.length || !repo || !token) return;
+  if (!list.length || !repo || !token) return;
   const gh = (p, body) => fetch(`https://api.github.com/repos/${repo}${p}`, { method: "POST", headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "User-Agent": UA }, body: JSON.stringify(body) });
   await gh("/labels", { name: "livo-wissen", color: "6f42c1", description: "Neue Antworten der Wissensdatenbank von Frag Livo" }).catch(() => {});
   const idOf = e => (ids.find(r => r.frage === e.frage) || {}).id || "?";
-  const esc = s => String(s).replace(/\|/g, "\\|").replace(/\n/g, " ");
-  const rows = live.map(e => `| ${idOf(e)} | ${e.lang}${e.land ? "/" + e.land : ""} | ${esc(e.frage)} | ${esc(e.antwort)} | ${e.quelle_url ? `[${esc(e.quelle)}](${e.quelle_url})` : "heylivo"} |`);
+  const one = s => String(s).replace(/\s+/g, " ").trim();
+  const items = list.map(e => `### Nr. ${idOf(e)} · ${e.lang}${e.land ? " / " + e.land : ""}\n` +
+    `**Frage:** ${one(e.frage)}\n\n**Antwort:** ${one(e.antwort)}\n\n` +
+    `> ${one(e.beleg)}\n\n${e.quelle_url ? `Quelle: [${one(e.quelle)}](${e.quelle_url})` : "Quelle: heylivo (Vorlagen- und Hilfetexte)"}`);
   const day = new Date().toISOString().slice(0, 10);
-  const body = `Livo hat diese Woche **${live.length} neue Antworten** in die Wissensdatenbank gestellt. Sie sind schon in der App.\n\n` +
-    `| Nr. | Sprache | Frage | Antwort | Quelle |\n|---|---|---|---|---|\n${rows.join("\n")}\n\n` +
-    `**Antwort passt nicht?** Kommentiere hier zum Beispiel \`/loeschen 12\` (mehrere: \`/loeschen 12 15\`). Sie verschwindet dann aus der App.`;
-  await gh("/issues", { title: `Livo-Wissen: ${live.length} neue Antworten (${day})`, body, labels: ["livo-wissen"] });
+  const body = `Livo hat diese Woche **${list.length} neue Antworten** in „Frag Livo“ gestellt. Sie sind schon in der App – du musst nichts tun.\n\n` +
+    `**Eine Antwort passt nicht?** Kommentiere hier zum Beispiel \`/loeschen 12\` (mehrere: \`/loeschen 12 15\`). Sie verschwindet dann aus der App. ` +
+    `Der graue Kasten zeigt jeweils den Satz aus der Quelle, auf den sich die Antwort stützt.\n\n---\n\n${items.join("\n\n---\n\n")}`;
+  await gh("/issues", { title: `Livo-Wissen: ${list.length} neue Antworten in Frag Livo (${day})`, body, labels: ["livo-wissen"] });
 }
 
 main().catch(e => { console.log("Fehler:", e && e.message); process.exit(1); });

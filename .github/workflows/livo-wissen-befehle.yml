@@ -1,0 +1,51 @@
+name: Livo-Wissen freigeben und löschen
+
+# In der Übersicht des wöchentlichen Ablaufs (Issue mit Label "livo-wissen") kommentieren:
+#   /ok 12              -> Eintrag 12 (wieder) in "Frag Livo"
+#   /ok 12 15           -> mehrere
+#   /loeschen 12        -> nimmt Eintrag 12 wieder aus "Frag Livo"
+# Zählt nur bei Kommentaren von Inhaber, Mitgliedern oder Mitwirkenden des Repositorys.
+# (Bis 21.12.2026 hieß diese Datei livo-wissen-loeschen.yml.)
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  issues: write
+
+jobs:
+  befehl:
+    if: >-
+      (startsWith(github.event.comment.body, '/ok') || startsWith(github.event.comment.body, '/loeschen')) &&
+      contains(github.event.issue.labels.*.name, 'livo-wissen') &&
+      contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.comment.author_association)
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Freigeben oder löschen
+        env:
+          WISSEN_TOKEN: ${{ secrets.WISSEN_TOKEN }}
+          BODY: ${{ github.event.comment.body }}
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          LINE=$(printf '%s\n' "$BODY" | head -n 1)
+          case "$LINE" in
+            /ok*) ACTION=freigeben; KEY=freigegeben; DONE_TEXT="ist jetzt in Frag Livo" ;;
+            *)    ACTION=loeschen;  KEY=geloescht;   DONE_TEXT="ist nicht mehr in Frag Livo" ;;
+          esac
+          # nur Ziffern aus der ersten Zeile, höchstens 50 Nummern
+          IDS=$(printf '%s\n' "$LINE" | sed 's|^/[a-z]*||' | tr -c '0-9' ' ' | xargs -n 1 2> /dev/null | head -n 50 | paste -sd, -)
+          if [ -z "$IDS" ]; then
+            MSG="Keine Nummer gefunden. Beispiel: \`/ok 12 15\` oder \`/loeschen 12\`"
+          elif [ -z "$WISSEN_TOKEN" ]; then
+            MSG="Das Secret WISSEN_TOKEN fehlt - nichts geändert."
+          elif RES=$(curl -sf -X POST "https://fkhngrvqxlpqxpllrnoj.supabase.co/functions/v1/wissen" \
+                -H "x-wissen-token: $WISSEN_TOKEN" -H "Content-Type: application/json" -d "{\"$ACTION\":[$IDS]}"); then
+            DONE=$(printf '%s' "$RES" | jq -r --arg k "$KEY" '(.[$k] // []) | map(tostring) | join(", ")')
+            if [ -n "$DONE" ]; then MSG="Erledigt: Nr. $DONE $DONE_TEXT."; else MSG="Keinen passenden Eintrag gefunden ($IDS)."; fi
+          else
+            MSG="Das hat nicht geklappt - bitte später noch einmal versuchen."
+          fi
+          gh issue comment "$ISSUE" --repo "$REPO" --body "$MSG"

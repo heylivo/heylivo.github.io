@@ -3,9 +3,10 @@ name: Livo-Wissen (Frag Livo)
 # Jeden Montag: Fragen, die "Frag Livo" nicht beantworten konnte, aus Wikipedia und den heylivo-Texten beantworten
 # (automation/wissen/livo_wissen.mjs). Kostenlos: Das Sprachmodell (Qwen2.5 7B, Lizenz Apache 2.0) läuft hier im
 # Ablauf selbst (Ollama) - kein KI-Anbieter, nichts verlässt GitHub außer den Suchwörtern an Wikipedia.
-# Neue Antworten stehen danach in einem Issue (Label "livo-wissen"); "/loeschen 12" dort nimmt Eintrag 12 aus der App
-# (livo-wissen-loeschen.yml). Tut nichts, solange das Secret WISSEN_TOKEN fehlt - außer einem Testlauf mit
-# Startfragen (seed = yes, dry = yes). Das Protokoll ist öffentlich: Es zeigt keine Fragen der Nutzer.
+# Was zwei Prüfungen besteht, geht von selbst in die App und steht in einem Issue (Label "livo-wissen"); "/loeschen 12"
+# dort nimmt eine Antwort wieder heraus (livo-wissen-befehle.yml). Tut nichts, solange das Secret WISSEN_TOKEN
+# fehlt - außer einem Testlauf mit Startfragen (seed = yes, dry = yes). Das Protokoll ist öffentlich: Es zeigt keine
+# Fragen der Nutzer.
 
 on:
   schedule:
