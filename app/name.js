@@ -16,7 +16,7 @@
     en: { hello: "Hi {name}! ", hello0: "Hi! ", who: "Hi! What should I call you? Type your first name below – or just ask away.", ph: "Your first name",
           nice: "Nice to meet you, {name}! What would you like to know?", gone: "Okay, I've forgotten your name.",
           set: /^(my name is|my first name is|call me|i'm called|i am called)\s+/, forget: /(forget|delete|remove) (\S+ )*name/, hi: "hello hi hey thanks" },
-    el: { hello: "Γεια σου, {name}! ", hello0: "Γεια σου! ", who: "Γεια σου! Πώς να σε λέω; Γράψε το μικρό σου όνομα από κάτω – ή απλώς ρώτα με.", ph: "Το μικρό σου όνομα",
+    el: { hello: "Γεια σου! {name}! ", hello0: "Γεια σου! ", who: "Γεια σου! Πώς να σε λέω; Γράψε το μικρό σου όνομα από κάτω – ή απλώς ρώτα με.", ph: "Το μικρό σου όνομα",
           nice: "Χάρηκα, {name}! Τι θέλεις να μάθεις;", gone: "Εντάξει, ξέχασα το όνομά σου.",
           set: /^(με λενε|λεγομαι|το ονομα μου ειναι|να με λες|φωναζε με)\s+/, forget: /(ξεχασε|σβησε|διεγραψε) (\S+ )*ονομα/, hi: "γεια γεια σου χαιρετε ευχαριστω" },
     es: { hello: "¡Hola, {name}! ", hello0: "¡Hola! ", who: "¡Hola! ¿Cómo quieres que te llame? Escribe tu nombre abajo – o pregunta directamente.", ph: "Tu nombre",
