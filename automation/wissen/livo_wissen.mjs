@@ -158,7 +158,9 @@ Return only JSON: {"personal": false, "frage": "...", "varianten": ["..."], "ant
 async function verify(lang, land, question, answer, source) {
   const out = await chat(`You strictly check a short FAQ answer before it is published in an app. Reply "ok": true ONLY if ALL of these hold:
 1. The SOURCE directly states every fact in the ANSWER (no guessing, no combining with outside knowledge).
-2. The ANSWER really answers the QUESTION in general - not only a special case or exception, and not vague ("it depends").
+2. The ANSWER really answers the QUESTION in general - not only a special case, subtype or exception, and not vague ("it depends").
+   Example: QUESTION "How long is a prescription valid?", ANSWER "The T-prescription is valid for six days." -> false, because
+   the T-prescription is a special type; the question is about prescriptions in general.
 3. The ANSWER applies to ${land ? `the country with the ISO code ${land}` : "people in general"} - not to another country, and not only to an EU or international rule when the national rule differs.
 4. It contains no medical, legal or financial advice beyond plain facts.
 If you are not sure, reply false. Return only JSON: {"ok": true, "grund": "short reason in English"}`,

@@ -768,6 +768,7 @@ function showVoice(ask) {
   askedHere = false;
   // Server-Stimme schon aufwecken, während man spricht - sonst kommt die erste Antwort mit der Browser-Stimme
   if (ask && typeof livoWarm === "function") livoWarm();
+  if (ask && window.livoWissen) livoWissen.load(); // Wissensdatenbank laden (wissen.js), höchstens alle 12 Stunden neu
   pendingSaid = "";
   document.getElementById("sayForm").addEventListener("submit", function (e) {
     e.preventDefault();
@@ -883,6 +884,14 @@ function understand(text, spoken) {
       var introEl = document.querySelector(".ask-intro"), say = document.querySelector("#sayForm input[name=say]");
       if (introEl) introEl.textContent = livoName.intro();
       if (say) { say.placeholder = t("voice.type"); say.autocomplete = "off"; }
+    }
+    // Antwort aus der Wissensdatenbank (wissen.js): Quelle darunter, z. B. "Quelle: Wikipedia – Reisepass" (Lizenz verlangt sie)
+    var src = window.livoSource;
+    if (answer && heard && src && src.label) {
+      var a = document.createElement(src.href ? "a" : "span");
+      a.className = "ask-src"; a.textContent = src.label;
+      if (src.href) { a.href = src.href; a.target = "_blank"; a.rel = "noopener"; }
+      heard.appendChild(a);
     }
     // Gerechnetes Datum (notice.js): "Erinnerung eintragen" öffnet das Formular mit Titel und Datum
     var offer = window.livoOffer;

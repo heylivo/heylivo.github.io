@@ -984,6 +984,7 @@
     return base + " " + rest + (LANG === "el" ? ";" : "?");
   }
   window.livoAnswer = function (text, force, spoken) {
+    window.livoSource = null; // Quelle einer Antwort aus der Wissensdatenbank (app.js zeigt den Link)
     // Vorname (name.js): Antwort auf "Wie darf ich dich nennen?", "Ich heiße …", "Vergiss meinen Namen"
     var named = null;
     try { named = force && window.livoName ? livoName.handle(text, simple(text)) : null; } catch (e) { named = null; }
@@ -1003,6 +1004,10 @@
     window.livoOffer = null;
     try { notice = force && typeof livoNotice === "function" ? livoNotice(text, simple(text)) : null; } catch (e) { notice = null; }
     if (notice) { speak(null, notice); return notice; }
+    // Wissensdatenbank (wissen.js) vor der Fristensuche - nur fast genaue Treffer zu allgemeinen Fragen:
+    // "Wie lange ist ein Reisepass gültig?" (sonst nennt die Fristensuche den eigenen Reisepass)
+    var sure = force ? wissenSure(text) : null;
+    if (sure) { speak(null, sure); return sure; }
     // Reihenfolge: Reise (travel.js), Tag und Termine mit Wetter (day.js), Wetter (weather.js). Ein Fehler dort darf "Frag Livo" nie lahmlegen.
     if (force) ["livoTravel", "livoDay", "livoWeather"].some(function (f) {
       try { w = typeof window[f] === "function" ? window[f](text, simple(text)) : null; } catch (e) { w = null; }
@@ -1054,6 +1059,15 @@
     answer = answer || resolve(text, s, A, Q);
     speak(null, answer);
     return answer;
+  }
+
+  // Wissensdatenbank (wissen.js) - nur in "Frag Livo"; ein Fehler dort darf nie stören.
+  // wissenReply: Antwort oder null (meldet die Frage, wenn nichts passt); wissenSure: nur fast genaue, allgemeine Treffer
+  function wissenReply(text) {
+    try { return askMode && window.livoWissen ? livoWissen.reply(text) : null; } catch (e) { return null; }
+  }
+  function wissenSure(text) {
+    try { return askMode && window.livoWissen && livoWissen.sure ? livoWissen.sure(text) : null; } catch (e) { return null; }
   }
 
   // Welche Frage, welcher Zeitraum? Reihenfolge zählt: Besonderes vor Allgemeinem
@@ -1124,7 +1138,11 @@
     }
     // "Wann ist …?" - nach einer bestimmten Frist
     var wa = W.q.test(s) && whenAnswer(s);
-    if (wa && !(wa === W.none && exDate)) return wa; // "Wann ist morgen was?" -> den Tag beantworten
+    if (wa && !(wa === W.none && exDate)) { // "Wann ist morgen was?" -> den Tag beantworten
+      // "Wann wurde das Telefon erfunden?" ist keine eigene Frist: erst die Wissensdatenbank (wissen.js)
+      if (wa === W.none) { var known = wissenReply(text); if (known) return known; }
+      return wa;
+    }
     // ein Tag: heute, morgen, übermorgen, am Sonntag, am 17. Januar (wie die Spracheingabe Daten liest)
     if (exDate) return dayReply(exDate, count);
     if (A.today.test(s)) return dayReply(t0, count);
@@ -1134,6 +1152,8 @@
     var hit = topicAnswer(s), lost = null;
     // Nichts davon erkannt: nur bei "Was steht an?" die Liste, sonst sagt Livo, dass sie die Frage nicht verstanden hat (help.js)
     try { lost = !hit && askMode && typeof livoUnsure === "function" ? livoUnsure(text, s, W.stop + " " + (TOPIC_STOP[LANG] || "")) : null; } catch (e) { lost = null; }
+    // Nicht verstanden oder "geht leider nicht": erst die Wissensdatenbank (wissen.js), die meldet sonst die Frage
+    if (!hit && lost && (lost.k === "miss" || lost.k === "no")) { var kb = wissenReply(text); if (kb) return kb; }
     return hit || (lost ? lost.t : answerText(""));
   }
   // Wörter, die nichts über die Art der Frist sagen ("welche", "habe", "Kalender", "Termine") - der Rest ist das Stichwort
