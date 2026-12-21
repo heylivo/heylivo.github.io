@@ -65,7 +65,12 @@
   };
   function say() { return SAY[LANG] || SAY.en; }
   function fill(s, v) { return s.replace(/\{(\w+)\}/g, function (_, k) { return v[k] != null ? v[k] : ""; }); }
-  function hi(hour) { return say().hi[hour >= 5 && hour < 12 ? 0 : hour >= 12 && hour < 18 ? 1 : hour >= 18 && hour < 22 ? 2 : 3]; }
+  // Gruß nach Tageszeit, mit gemerktem Vornamen (name.js): "Guten Morgen, George!", "Καλημέρα, Γιώργο!", "Bonjour, George !"
+  function hi(hour) {
+    var h = say().hi[hour >= 5 && hour < 12 ? 0 : hour >= 12 && hour < 18 ? 1 : hour >= 18 && hour < 22 ? 2 : 3], n = "";
+    try { n = window.livoName && livoName.call ? livoName.call() : ""; } catch (e) { n = ""; }
+    return n ? h.replace(/(\s?)!$/, ", " + n + "$1!") : h;
+  }
   // "09:30" -> "um 9:30", "10:00" -> "um 10 Uhr", englisch "at 2:30 p.m." / "at 2 p.m."
   function atText(time) {
     var p = /^(\d{1,2}):(\d{2})/.exec(time || "");

@@ -71,6 +71,7 @@
 
   window.livoName = {
     get: get,
+    call: function () { var n = get(); return n ? vocative(n) : ""; }, // Anrede für die Begrüßung beim Vorlesen (greeting.js)
     ph: function () { return X().ph; },
     // Beim Öffnen von "Frag Livo": einmalig nach dem Namen fragen (true = jetzt fragen)
     open: function () {
