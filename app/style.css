@@ -381,6 +381,7 @@ button.tcard { cursor: pointer; }
 .heard { min-height: 24px; margin: 0 0 14px; text-align: center; font-size: 17px; }
 /* Quelle der Wetterdaten unter der Antwort (weather.js) */
 .ask-src { display: block; margin-top: 8px; font-size: 12px; color: var(--muted, #5b6478); }
+.ask-add { display: block; width: auto; margin: 12px auto 0; padding: 10px 18px; font-size: 15px; }
 .sayform { display: flex; gap: 8px; margin: 0 0 4px; }
 .sayform input { flex: 1; min-width: 0; padding: 12px; border: 1px solid #cbd5e1; border-radius: 12px; font: inherit; }
 .sayform .btn { width: auto; padding: 12px 18px; }

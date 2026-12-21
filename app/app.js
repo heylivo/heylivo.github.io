@@ -874,6 +874,17 @@ function understand(text, spoken) {
     var answer = typeof livoAnswer === "function" ? livoAnswer(full, true, spoken) : "";
     var heard = document.getElementById("heard");
     if (answer) { if (heard) heard.textContent = answer; else toast(answer); }
+    // Gerechnetes Datum (notice.js): "Erinnerung eintragen" öffnet das Formular mit Titel und Datum
+    var offer = window.livoOffer;
+    if (answer && heard && offer) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "btn ask-add"; b.textContent = offer.label;
+      b.addEventListener("click", function () {
+        if (!canEdit()) return showPlus();
+        showDraft({ tpl: "eigene", title: offer.title, due: offer.due, time: "", every: 0, from: "due", lead: 7, renew: false }, full);
+      });
+      heard.appendChild(b);
+    }
     return;
   }
   var d = draftFrom(full);

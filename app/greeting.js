@@ -911,6 +911,11 @@
     // Fragen zur Bedienung und "Das geht leider nicht" (help.js) zuerst: "Kann ich einen Termin ändern?"
     try { help = force && typeof livoHelp === "function" ? livoHelp(text, simple(text)) : null; } catch (e) { help = null; }
     if (help) { speak(null, help.t); return help.t; }
+    // Kündigen, Widerrufen, Zurückgeben, Stornieren (notice.js): "Bis wann muss ich meinen Handyvertrag kündigen?"
+    var notice = null;
+    window.livoOffer = null;
+    try { notice = force && typeof livoNotice === "function" ? livoNotice(text, simple(text)) : null; } catch (e) { notice = null; }
+    if (notice) { speak(null, notice); return notice; }
     // Reihenfolge: Reise (travel.js), Tag und Termine mit Wetter (day.js), Wetter (weather.js). Ein Fehler dort darf "Frag Livo" nie lahmlegen.
     if (force) ["livoTravel", "livoDay", "livoWeather"].some(function (f) {
       try { w = typeof window[f] === "function" ? window[f](text, simple(text)) : null; } catch (e) { w = null; }
