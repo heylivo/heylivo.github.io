@@ -10,7 +10,8 @@
 //    Antwort, mindestens die Hälfte der Antwort aus der genannten Quelle, jede Zahl aus der Quelle, höchstens 3 Sätze.
 //    Danach eine zweite Prüfung durch das Modell (verify): direkt belegt, allgemein gültig, im Land des Nutzers.
 // 5. Was beides besteht, geht von selbst in die App (status live - so gewünscht am 21.12.2026, obwohl im Probelauf ohne
-//    die neuen Prüfungen etwa die Hälfte falsch war, z. B. TÜV "nach 4 Jahren"); sonst keine = 90 Tage nicht noch einmal.
+//    die neuen Prüfungen etwa die Hälfte falsch war, z. B. TÜV "nach 4 Jahren"). Von der zweiten Prüfung zurückgehalten:
+//    pruefen (nicht in der App, mit "/ok 12" freizugeben). Ohne Antwort: keine = 90 Tage nicht noch einmal.
 //    Verarbeitete Fragen löschen, Übersicht als GitHub-Issue (Label "livo-wissen") mit Beleg aus der Quelle;
 //    "/loeschen 12" im Issue nimmt Antwort 12 wieder aus der App, "/ok 12" stellt sie wieder ein.
 //
@@ -152,20 +153,24 @@ If the question is about the user's own data, appointments or contacts, or is no
 Return only JSON: {"personal": false, "frage": "...", "varianten": ["..."], "antwort": "...", "quelle": "W1"}`;
   return chat(system, `QUESTION: ${question}\n\nCONTEXT:\n${context}`);
 }
-// Zweite Prüfung, bevor eine Antwort von selbst in die App geht (seit 21.12.2026 vollautomatisch, auf Wunsch): Belegt
-// die Quelle die Antwort direkt, gilt sie allgemein und im Land des Nutzers? Im Probelauf fielen sonst durch:
-// "in den Vereinigten Staaten …" für Deutschland, ein Sonderfall (T-Rezept) als Regel, eine nichtssagende Antwort.
+// Zweite Prüfung, bevor eine Antwort von selbst in die App geht (seit 21.12.2026 vollautomatisch, auf Wunsch). Sucht
+// nach konkreten Fehlern, wie sie im Probelauf vorkamen: Zahl nicht in der Quelle, Sonderfall als Regel (T-Rezept),
+// anderes Land ("in den Vereinigten Staaten …", EU-Regel statt deutscher), nichtssagend. Erste Fassung ("nur wenn
+// alles sicher passt") war zu streng: Sie lehnte auch richtige Antworten ab (Reisepass, Personalausweis).
+// Abgelehnte Antworten gehen nicht verloren: status pruefen, in der Übersicht mit "/ok 12" trotzdem freizugeben.
 async function verify(lang, land, question, answer, source) {
-  const out = await chat(`You strictly check a short FAQ answer before it is published in an app. Reply "ok": true ONLY if ALL of these hold:
-1. The SOURCE directly states every fact in the ANSWER (no guessing, no combining with outside knowledge).
-2. The ANSWER really answers the QUESTION in general - not only a special case, subtype or exception, and not vague ("it depends").
-   Example: QUESTION "How long is a prescription valid?", ANSWER "The T-prescription is valid for six days." -> false, because
-   the T-prescription is a special type; the question is about prescriptions in general.
-3. The ANSWER applies to ${land ? `the country with the ISO code ${land}` : "people in general"} - not to another country, and not only to an EU or international rule when the national rule differs.
-4. It contains no medical, legal or financial advice beyond plain facts.
-If you are not sure, reply false. Return only JSON: {"ok": true, "grund": "short reason in English"}`,
+  const out = await chat(`You check a short FAQ answer before it is published in an app. Look for these concrete problems:
+a) A fact in the ANSWER (a number, duration or rule) does not appear in the SOURCE.
+b) The QUESTION asks in general, but the ANSWER only covers a special type, subtype or exception.
+   Example: QUESTION "How long is a prescription valid?", ANSWER "The T-prescription is valid for six days." -> problem b.
+${land ? `c) The ANSWER is about another country than the one with the ISO code ${land}, or it only gives an EU or international rule.` : "c) The ANSWER only applies to one country although the QUESTION is general."}
+d) The ANSWER is vague and gives no concrete information ("it depends", "it varies").
+Reply "ok": false only if one of these problems clearly applies. Otherwise reply "ok": true - small wording differences
+and extra details taken from the SOURCE are fine.
+Return only JSON: {"ok": true, "problem": "", "grund": "short reason in English"}`,
     `QUESTION (${LANGNAME[lang]}): ${question}\n\nANSWER: ${answer}\n\nSOURCE: ${source}`);
-  return { ok: !!out && out.ok === true, grund: String((out && out.grund) || "keine Rückmeldung").slice(0, 160) };
+  const grund = String((out && (out.grund || out.problem)) || "keine Rückmeldung").slice(0, 160);
+  return { ok: !!out && out.ok === true, grund };
 }
 // Hält die Antwort, was sie verspricht? Quelle vorhanden, beim Thema der Frage, Zahlen aus der Quelle, kurz.
 function checked(out, ctxItems, question, lang) {
@@ -224,7 +229,7 @@ async function main() {
     if (f.id != null) g.ids.push(f.id);
   }
   groups.sort((a, b) => b.texts.length - a.texts.length);
-  const done = [], neu = [], abgelehnt = [], stats = { live: 0, keine: 0, abgelehnt: 0, persoenlich: 0, vorhanden: 0 };
+  const done = [], neu = [], stats = { live: 0, keine: 0, abgelehnt: 0, persoenlich: 0, vorhanden: 0 };
 
   for (const g of groups.slice(0, MAX)) {
     const q = g.texts.slice().sort((a, b) => g.texts.filter(x => x === b).length - g.texts.filter(x => x === a).length || a.length - b.length)[0];
@@ -243,13 +248,14 @@ async function main() {
     const res = checked(out, items, q, g.lang);
     // zweite Prüfung durch das Sprachmodell (verify) - erst dann geht die Antwort von selbst in die App
     const ok = res ? await verify(g.lang, g.land, q, res.antwort, res.src.text) : null;
-    if (res && !ok.ok) { stats.abgelehnt++; abgelehnt.push({ lang: g.lang, land: g.land, frage: res.frage, antwort: res.antwort, grund: ok.grund }); }
-    if (res && ok.ok) {
-      const wikiSrc = !!res.src.title;
+    if (res) {
+      // bestanden: live (in der App); von der zweiten Prüfung abgelehnt: pruefen - nicht in der App, aber in der
+      // Übersicht mit Grund, "/ok 12" gibt sie trotzdem frei (sonst nach 90 Tagen gelöscht)
+      const wikiSrc = !!res.src.title, status = ok.ok ? "live" : "pruefen";
       neu.push({ lang: g.lang, land: wikiSrc ? g.land : null, frage: res.frage, varianten: res.varianten, antwort: res.antwort,
-        quelle: wikiSrc ? `Wikipedia – ${res.src.title}` : null, quelle_url: wikiSrc ? res.src.url : null, status: "live", beleg: res.beleg });
-      existing.push({ lang: g.lang, land: wikiSrc ? g.land : null, frage: res.frage, varianten: res.varianten, status: "live" });
-      stats.live++;
+        quelle: wikiSrc ? `Wikipedia – ${res.src.title}` : null, quelle_url: wikiSrc ? res.src.url : null, status, beleg: res.beleg, grund: ok.grund });
+      existing.push({ lang: g.lang, land: wikiSrc ? g.land : null, frage: res.frage, varianten: res.varianten, status });
+      if (ok.ok) stats.live++; else stats.abgelehnt++;
     } else {
       // keine sichere Antwort: merken (nicht öffentlich, nach 90 Tagen gelöscht und neu versucht), damit dieselbe
       // Frage nicht jede Woche wieder läuft - möglichst allgemein formuliert (vom Sprachmodell), sonst gekürzt
@@ -260,37 +266,42 @@ async function main() {
     }
     done.push(...g.ids);
   }
-  log(`Ergebnis: ${stats.live} neue Antworten (in der App), ${stats.abgelehnt} von der zweiten Prüfung abgelehnt, ${stats.keine - stats.abgelehnt} ohne sichere Antwort, ${stats.persoenlich} persönlich (nicht gespeichert), ${stats.vorhanden} schon vorhanden.`);
+  log(`Ergebnis: ${stats.live} neue Antworten (in der App), ${stats.abgelehnt} von der zweiten Prüfung zurückgehalten (in der Übersicht, mit /ok freizugeben), ${stats.keine} ohne sichere Antwort, ${stats.persoenlich} persönlich (nicht gespeichert), ${stats.vorhanden} schon vorhanden.`);
 
-  const live = neu.filter(e => e.status === "live");
+  const live = neu.filter(e => e.status === "live"), held = neu.filter(e => e.status === "pruefen");
   if (DRY) {
     for (const e of live) log(`\n[${e.lang}${e.land ? "/" + e.land : ""}] ${e.frage}\n  → ${e.antwort}\n  Beleg: „${e.beleg}“\n  ${e.quelle || "heylivo"}`);
-    if (abgelehnt.length) log("\n--- Von der zweiten Prüfung abgelehnt ---");
-    for (const e of abgelehnt) log(`\n[${e.lang}${e.land ? "/" + e.land : ""}] ${e.frage}\n  ✗ ${e.antwort}\n  Grund: ${e.grund}`);
+    if (held.length) log("\n--- Von der zweiten Prüfung zurückgehalten ---");
+    for (const e of held) log(`\n[${e.lang}${e.land ? "/" + e.land : ""}] ${e.frage}\n  ✗ ${e.antwort}\n  Grund: ${e.grund}`);
     return;
   }
-  const saved = neu.length || done.length ? await fn("POST", { neu: neu.map(({ beleg, ...e }) => e), erledigt: done }) : {};
+  const saved = neu.length || done.length ? await fn("POST", { neu: neu.map(({ beleg, grund, ...e }) => e), erledigt: done }) : {};
   if (!saved) { log("Eintragen fehlgeschlagen."); process.exit(1); }
-  await overview(live, saved.neu || []);
+  await overview(live, held, saved.neu || []);
 }
 
-// Übersicht als GitHub-Issue: was neu in der App ist, mit Beleg aus der Quelle. "/loeschen 12" nimmt eine Antwort heraus
-// (livo-wissen-befehle.yml; "/ok 12" stellt eine gelöschte wieder ein). Nur allgemeine Fragen - nie Text der Nutzer.
-async function overview(list, ids) {
+// Übersicht als GitHub-Issue: was neu in der App ist (mit Beleg aus der Quelle; "/loeschen 12" nimmt eine heraus) und was
+// die zweite Prüfung zurückgehalten hat (mit Grund; "/ok 12" gibt sie trotzdem frei) - livo-wissen-befehle.yml.
+// Nur allgemein formulierte Fragen - nie Text der Nutzer.
+async function overview(live, held, ids) {
   const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;
-  if (!list.length || !repo || !token) return;
+  if ((!live.length && !held.length) || !repo || !token) return;
   const gh = (p, body) => fetch(`https://api.github.com/repos/${repo}${p}`, { method: "POST", headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "User-Agent": UA }, body: JSON.stringify(body) });
   await gh("/labels", { name: "livo-wissen", color: "6f42c1", description: "Neue Antworten der Wissensdatenbank von Frag Livo" }).catch(() => {});
   const idOf = e => (ids.find(r => r.frage === e.frage) || {}).id || "?";
   const one = s => String(s).replace(/\s+/g, " ").trim();
-  const items = list.map(e => `### Nr. ${idOf(e)} · ${e.lang}${e.land ? " / " + e.land : ""}\n` +
+  const item = e => `### Nr. ${idOf(e)} · ${e.lang}${e.land ? " / " + e.land : ""}\n` +
     `**Frage:** ${one(e.frage)}\n\n**Antwort:** ${one(e.antwort)}\n\n` +
-    `> ${one(e.beleg)}\n\n${e.quelle_url ? `Quelle: [${one(e.quelle)}](${e.quelle_url})` : "Quelle: heylivo (Vorlagen- und Hilfetexte)"}`);
+    `> ${one(e.beleg)}\n\n${e.quelle_url ? `Quelle: [${one(e.quelle)}](${e.quelle_url})` : "Quelle: heylivo (Vorlagen- und Hilfetexte)"}` +
+    (e.status === "pruefen" ? `\n\n*Zurückgehalten, weil: ${one(e.grund)}*` : "");
   const day = new Date().toISOString().slice(0, 10);
-  const body = `Livo hat diese Woche **${list.length} neue Antworten** in „Frag Livo“ gestellt. Sie sind schon in der App – du musst nichts tun.\n\n` +
-    `**Eine Antwort passt nicht?** Kommentiere hier zum Beispiel \`/loeschen 12\` (mehrere: \`/loeschen 12 15\`). Sie verschwindet dann aus der App. ` +
-    `Der graue Kasten zeigt jeweils den Satz aus der Quelle, auf den sich die Antwort stützt.\n\n---\n\n${items.join("\n\n---\n\n")}`;
-  await gh("/issues", { title: `Livo-Wissen: ${list.length} neue Antworten in Frag Livo (${day})`, body, labels: ["livo-wissen"] });
+  const body = `Livo hat diese Woche **${live.length} neue Antworten** in „Frag Livo“ gestellt. Sie sind schon in der App – du musst nichts tun.\n\n` +
+    `**Eine Antwort passt nicht?** Kommentiere hier zum Beispiel \`/loeschen 12\`. Sie verschwindet dann aus der App. ` +
+    `Der graue Kasten zeigt jeweils den Satz aus der Quelle, auf den sich die Antwort stützt.` +
+    (live.length ? `\n\n## In der App\n\n${live.map(item).join("\n\n---\n\n")}` : "") +
+    (held.length ? `\n\n## Nicht in der App (von der zweiten Prüfung zurückgehalten)\n\nFreiwillig: Ist eine davon doch richtig, kommentiere \`/ok 12\` – ` +
+      `dann kommt sie in die App. Sonst verfällt sie nach 90 Tagen.\n\n${held.map(item).join("\n\n---\n\n")}` : "");
+  await gh("/issues", { title: `Livo-Wissen: ${live.length} neue Antworten in Frag Livo${held.length ? `, ${held.length} zurückgehalten` : ""} (${day})`, body, labels: ["livo-wissen"] });
 }
 
 main().catch(e => { console.log("Fehler:", e && e.message); process.exit(1); });
