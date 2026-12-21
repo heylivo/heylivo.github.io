@@ -1,0 +1,33 @@
+[
+  {
+    "lang": "de",
+    "land": "DE",
+    "fragen": [
+      "Wie lange ist ein Reisepass gültig?",
+      "Wie lange ist ein Personalausweis gültig?",
+      "Wie lange ist ein Führerschein gültig?",
+      "Wie oft muss ein Auto zur Hauptuntersuchung?",
+      "Wann muss man Winterreifen aufziehen?",
+      "Wie lange muss man Rechnungen aufbewahren?",
+      "Wann verjährt eine Rechnung?",
+      "Wann muss die Steuererklärung abgegeben werden?",
+      "Wie oft muss man Rauchmelder prüfen?",
+      "Wie oft kommt der Schornsteinfeger?",
+      "Wie lange ist ein Rezept gültig?",
+      "Wie oft sollte man einen Ölwechsel machen?",
+      "Wann läuft ein Verbandskasten ab?",
+      "Wie oft sollte man zur Zahnreinigung gehen?",
+      "Wie oft sollte man die Heizung warten lassen?"
+    ]
+  },
+  {
+    "lang": "el",
+    "land": "GR",
+    "fragen": [
+      "Πόσα χρόνια ισχύει το διαβατήριο;",
+      "Πόσα χρόνια ισχύει η αστυνομική ταυτότητα;",
+      "Κάθε πότε πρέπει να περνάει ένα αυτοκίνητο ΚΤΕΟ;",
+      "Πόσα χρόνια ισχύει το δίπλωμα οδήγησης;"
+    ]
+  }
+]

@@ -1,0 +1,144 @@
+// heylivo: Wissensdatenbank in "Frag Livo" (seit 21.12.2026) - ohne KI in der App, in allen 10 Sprachen.
+// Kann Livo eine Frage sonst nicht beantworten, sucht sie hier: Einträge aus Supabase (livo_wissen, nur status 'live',
+// Sprache der App, Land leer oder das Land aus "Jahr im Blick"). Gefunden: Antwort plus Quelle (Wikipedia-Link).
+// Nicht gefunden: Die Frage geht gekürzt und ohne Konto-Bezug in livo_fragen (ohne Zahlen, E-Mail, Links, Namen aus
+// den eigenen Fristen und dem gemerkten Vornamen). Persönliche Fragen ("Wann ist MEIN Zahnarzt?") nie.
+// Jeden Montag beantwortet der Ablauf .github/workflows/livo-wissen.yml die gesammelten Fragen (automation/wissen/).
+// Der Ablauf lädt diese Datei, um Fragen genauso zu vergleichen wie die App (tokens, score) - nichts davon ändern,
+// ohne dort zu testen. greeting.js fragt livoWissen.reply(text) an den Stellen "nicht verstanden" / "keine Frist".
+
+(function (root) {
+  var KEY = "livo.wissen.", TTL = 12 * 3600000, rows = null, busy = false, sent = {};
+  // Wörter ohne Inhalt (Fragewörter, Artikel, Hilfsverben) - der Rest entscheidet, ob eine Frage passt
+  var STOP = {
+    de: "was wer wie wo wann warum wieso weshalb welche welcher welches welchen wieviel viele viel lange oft ist sind war waren wird werden wurde hat haben hatte kann konnen muss mussen darf soll sollte gibt es ein eine einen einem einer der die das den dem des und oder mit von zu zum zur bei im in am an auf fur uber unter nach vor aus man ich du er sie wir ihr mir mich dir noch auch schon eigentlich genau bitte livo hey mal denn",
+    en: "what who how where when why which whats many much long often is are was were will be been has have had can could must should do does did there a an the and or with of to at in on for about from by i you he she we they me my your it its please livo hey tell",
+    el: "τι ποιος ποια ποιο ποιοι ποιες πως που ποτε γιατι ποσο ποσα ποσες ειναι ηταν θα εχει εχουν μπορω μπορει πρεπει υπαρχει ενα ενας μια ο η το οι τα του της των τον την στο στη στην στον σε με για απο και ή να μου σου πες μας livo",
+    es: "que quien como donde cuando por cual cuales cuanto cuantos cuantas es son fue era sera ha han hay puede puedo debo tengo un una unos unas el la los las lo de del al en con por para y o a me mi tu se le livo dime",
+    fr: "quoi qui comment ou quand pourquoi quel quelle quels quelles combien est sont etait sera a ont peut puis dois faut il y un une des le la les l de du au aux en avec pour par et ou a je tu me mon ma ce cette livo dis",
+    it: "cosa che chi come dove quando perche quale quali quanto quanti quante e sono era sara ha hanno puo posso devo ci un una uno il lo la i gli le l di del della dei al alla in con per da e o mi ti si livo dimmi",
+    nl: "wat wie hoe waar wanneer waarom welke welk hoeveel lang vaak is zijn was waren wordt worden heeft hebben kan kun moet mag er een de het van voor met op in aan bij naar en of ik je jij mij mijn livo zeg",
+    pl: "co kto jak gdzie kiedy dlaczego czemu ktory ktora ktore ile jest sa byl byla bedzie ma maja moze moge musze trzeba czy sie w we z ze na do od o dla i lub a mi mnie moj livo powiedz",
+    pt: "que quem como onde quando porque porquê qual quais quanto quantos quantas e sao foi era sera tem ha pode posso devo um uma uns umas o a os as de do da dos das no na em com por para e ou me meu minha livo diga",
+    tr: "ne kim nasil nerede ne zaman neden niye hangi kac kadar mi mu mı mü dir dır midir var yok olur olan bir ve veya ile icin gibi bu su o ben sen benim bana livo soyle"
+  };
+  // Persönliche Fragen (eigene Fristen) - werden nie gemeldet
+  var MINE = {
+    de: /(^|\s)(mein|meine|meinen|meinem|meiner|meines|habe ich|hab ich|ich habe)(\s|$)/, en: /(^|\s)(my|mine|i have|have i|do i have)(\s|$)/,
+    el: /(^|\s)(μου|εχω)(\s|$)/, es: /(^|\s)(mi|mis|tengo)(\s|$)/, fr: /(^|\s)(mon|ma|mes|j'ai|ai-je)(\s|$)/, it: /(^|\s)(mio|mia|miei|mie|ho)(\s|$)/,
+    nl: /(^|\s)(mijn|heb ik|ik heb)(\s|$)/, pl: /(^|\s)(moj|moja|moje|mojego|mojej|mam)(\s|$)/, pt: /(^|\s)(meu|minha|meus|minhas|tenho)(\s|$)/, tr: /(^|\s)(benim|bende)(\s|$)/
+  };
+  var SRC = { de: "Quelle", en: "Source", el: "Πηγή", es: "Fuente", fr: "Source", it: "Fonte", nl: "Bron", pl: "Źródło", pt: "Fonte", tr: "Kaynak" };
+
+  function lang() { return typeof LANG !== "undefined" ? LANG : "de"; }
+  // klein, ohne Akzente und Satzzeichen - wie simple() in greeting.js (hier eigen, damit der Ablauf diese Datei allein laden kann)
+  function simple(t) {
+    return String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/ł/g, "l").replace(/ς/g, "σ")
+      .replace(/[’`´]/g, "'").replace(/[.,!¡¿?;:"„“”«»()\[\]]/g, " ").replace(/\s+/g, " ").trim();
+  }
+  var stops = {};
+  function stopOf(l) {
+    if (!stops[l]) { var s = {}; (STOP[l] || STOP.en).split(" ").forEach(function (w) { s[simple(w)] = 1; }); stops[l] = s; }
+    return stops[l];
+  }
+  // Inhaltswörter, auf 6 Buchstaben gekürzt ("reisepasses" = "reisepass" = "reisep")
+  function tokens(t, l) {
+    var st = stopOf(l || lang()), seen = {};
+    return simple(t).split(/[^\p{L}\d]+/u).filter(function (w) { return w.length >= 3 && !st[w]; })
+      .map(function (w) { return w.slice(0, 6); }).filter(function (w) { return seen[w] ? false : (seen[w] = 1); });
+  }
+  // Wie gut passt Frage a zu Frage b? 0 … 1 (Anteil gemeinsamer Inhaltswörter an der längeren)
+  function score(a, b) {
+    if (!a.length || !b.length) return 0;
+    var set = {}, n = 0;
+    b.forEach(function (w) { set[w] = 1; });
+    a.forEach(function (w) { if (set[w]) n++; });
+    if (n < Math.min(2, b.length, a.length)) return 0;
+    return n / Math.max(a.length, b.length);
+  }
+  // bester Eintrag und wie gut er passt (Frage oder eine ihrer Varianten)
+  function bestOf(q, list, l) {
+    var qt = tokens(q, l), top = null, s = 0;
+    (list || []).forEach(function (e) {
+      [e.frage].concat(e.varianten || []).forEach(function (f) {
+        var v = score(qt, tokens(f, l));
+        if (v > s) { s = v; top = e; }
+      });
+    });
+    return { e: top, s: s };
+  }
+  function best(q, list, l) { var b = bestOf(q, list, l); return b.s >= 0.6 ? b.e : null; }
+  function country() {
+    try { var c = typeof holidayCountry === "function" ? holidayCountry() : ""; if (c) return c; } catch (e) {}
+    return typeof HOLIDAY_DEFAULT !== "undefined" ? HOLIDAY_DEFAULT[lang()] || "" : "";
+  }
+  function client() { return typeof sb !== "undefined" && sb && !(typeof DEMO !== "undefined" && DEMO) ? sb : null; }
+
+  function load() {
+    var db = client(), l = lang(), key = KEY + l;
+    if (rows && rows.l === l) return;
+    try { var c = JSON.parse(localStorage.getItem(key) || "null"); if (c && c.at > Date.now() - TTL && Array.isArray(c.rows)) { rows = { l: l, list: c.rows }; return; } } catch (e) {}
+    if (!db || busy) return;
+    busy = true;
+    db.from("livo_wissen").select("id,land,frage,varianten,antwort,quelle,quelle_url").eq("lang", l).eq("status", "live").limit(5000)
+      .then(function (r) {
+        busy = false;
+        if (r.error || !Array.isArray(r.data)) return;
+        rows = { l: l, list: r.data };
+        try { localStorage.setItem(key, JSON.stringify({ at: Date.now(), rows: r.data })); } catch (e) {}
+      }, function () { busy = false; });
+  }
+
+  // Frage kürzen, bevor sie die App verlässt: ohne Zahlen, E-Mail, Links, gemerkten Vornamen, Namen aus den eigenen Fristen
+  function clean(text) {
+    var t = String(text || "").replace(/https?:\/\/\S+|www\.\S+/gi, " ").replace(/\S+@\S+/g, " ").replace(/[+]?\d[\d\s./:-]*/g, " ");
+    var drop = {};
+    try { var n = root.livoName && root.livoName.get(); if (n) n.split(/\s+/).forEach(function (w) { drop[simple(w)] = 1; }); } catch (e) {}
+    try {
+      (typeof items !== "undefined" ? items : []).forEach(function (it) {
+        if (/geburtstag|hochzeitstag|jahrestag|namenstag/.test(it.tpl || "")) String(it.title || "").split(/[\s,–-]+/).forEach(function (w) { if (w.length >= 3) drop[simple(w)] = 1; });
+      });
+    } catch (e) {}
+    t = t.split(/\s+/).filter(function (w) { return w && !drop[simple(w).replace(/[^\p{L}]/gu, "")]; }).join(" ").replace(/\s+/g, " ").trim();
+    return t.slice(0, 200);
+  }
+  function log(text) {
+    var db = client(), l = lang(), q = simple(text);
+    if (!db || (MINE[l] || MINE.en).test(q)) return;
+    var c = clean(text);
+    if (c.split(" ").length < 2 || sent[c]) return;
+    sent[c] = 1;
+    try { db.from("livo_fragen").insert({ text: c, lang: l, land: country() || null }).then(function () {}, function () {}); } catch (e) {}
+  }
+
+  // Einträge in der Sprache der App, für alle Länder oder das Land aus "Jahr im Blick"
+  function entries() {
+    load();
+    var l = lang(), c = country();
+    return rows && rows.l === l ? rows.list.filter(function (e) { return !e.land || e.land === c; }) : [];
+  }
+  function give(e, l) {
+    root.livoSource = e.quelle ? { label: (SRC[l] || SRC.en) + ": " + e.quelle, href: e.quelle_url || "" } : null;
+    return e.antwort;
+  }
+
+  root.livoWissen = {
+    load: load, tokens: tokens, score: score, best: best, simple: simple, clean: clean,
+    // Antwort aus der Datenbank (Quelle in livoSource für app.js) - sonst null, und die Frage wird gemeldet
+    reply: function (text) {
+      var l = lang(), e = best(text, entries(), l);
+      if (e && e.antwort) return give(e, l);
+      log(text);
+      return null;
+    },
+    // Vor der Fristensuche (greeting.js): nur eine allgemeine Frage, die fast genau zu einem Eintrag passt (ab 0,85).
+    // "Wie lange ist ein Reisepass gültig?" - sonst nennt die Fristensuche den eigenen Reisepass. "Wann läuft MEIN
+    // Reisepass ab?" bleibt bei den Fristen. Nichts gefunden: null, ohne zu melden (das macht später reply).
+    sure: function (text) {
+      var l = lang();
+      if ((MINE[l] || MINE.en).test(simple(text))) return null;
+      var b = bestOf(text, entries(), l);
+      return b.e && b.e.antwort && b.s >= 0.85 ? give(b.e, l) : null;
+    }
+  };
+})(typeof window !== "undefined" ? window : globalThis);

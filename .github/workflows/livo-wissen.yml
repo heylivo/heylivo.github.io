@@ -1,0 +1,87 @@
+name: Livo-Wissen (Frag Livo)
+
+# Jeden Montag: Fragen, die "Frag Livo" nicht beantworten konnte, aus Wikipedia und den heylivo-Texten beantworten
+# (automation/wissen/livo_wissen.mjs). Kostenlos: Das Sprachmodell (Qwen2.5 7B, Lizenz Apache 2.0) läuft hier im
+# Ablauf selbst (Ollama) - kein KI-Anbieter, nichts verlässt GitHub außer den Suchwörtern an Wikipedia.
+# Neue Antworten stehen danach in einem Issue (Label "livo-wissen"); "/loeschen 12" dort nimmt Eintrag 12 aus der App
+# (livo-wissen-loeschen.yml). Tut nichts, solange das Secret WISSEN_TOKEN fehlt - außer einem Testlauf mit
+# Startfragen (seed = yes, dry = yes). Das Protokoll ist öffentlich: Es zeigt keine Fragen der Nutzer.
+
+on:
+  schedule:
+    # Montag 04:00 UTC
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: "Startfragen (automation/wissen/seed.json) mit verarbeiten? yes/no"
+        required: false
+        default: "no"
+      dry:
+        description: "Nur testen, nichts eintragen? yes/no"
+        required: false
+        default: "no"
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: livo-wissen
+  cancel-in-progress: false
+
+jobs:
+  wissen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      WISSEN_TOKEN: ${{ secrets.WISSEN_TOKEN }}
+      LIVO_MODEL: qwen2.5:7b
+      SEED: ${{ inputs.seed }}
+      DRY: ${{ inputs.dry }}
+    steps:
+      - name: Bereit?
+        id: ready
+        run: |
+          if [ -n "$WISSEN_TOKEN" ] || { [ "$SEED" = "yes" ] && [ "$DRY" = "yes" ]; }; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Das Secret WISSEN_TOKEN fehlt noch - nichts zu tun."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.ready.outputs.ok == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.ready.outputs.ok == 'true'
+        with:
+          node-version: "22"
+
+      # Das Modell (4,7 GB) nur einmal laden, danach aus dem Cache
+      - name: Sprachmodell aus dem Cache
+        if: steps.ready.outputs.ok == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama
+          key: ollama-0.5.7-qwen2.5-7b
+
+      - name: Ollama starten
+        if: steps.ready.outputs.ok == 'true'
+        run: |
+          mkdir -p ~/.ollama
+          docker run -d --name ollama -p 127.0.0.1:11434:11434 -v ~/.ollama:/root/.ollama ollama/ollama:0.5.7
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:11434/api/tags > /dev/null && break; sleep 2; done
+          docker exec ollama ollama pull "$LIVO_MODEL"
+          # der Container schreibt als root - dem Runner geben, damit der Cache gespeichert werden kann
+          sudo chown -R "$(id -u):$(id -g)" ~/.ollama
+
+      - name: Fragen beantworten
+        if: steps.ready.outputs.ok == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          ARGS=""
+          [ "$SEED" = "yes" ] && ARGS="$ARGS --seed"
+          [ "$DRY" = "yes" ] && ARGS="$ARGS --dry"
+          node automation/wissen/livo_wissen.mjs $ARGS

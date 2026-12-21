@@ -1,0 +1,44 @@
+name: Livo-Wissen löschen
+
+# Im Übersichts-Issue des wöchentlichen Ablaufs (Label "livo-wissen") kommentieren:
+#   /loeschen 12        -> nimmt Eintrag 12 aus "Frag Livo"
+#   /loeschen 12 15     -> mehrere
+# Zählt nur bei Kommentaren von Inhaber, Mitgliedern oder Mitwirkenden des Repositorys.
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  issues: write
+
+jobs:
+  loeschen:
+    if: >-
+      startsWith(github.event.comment.body, '/loeschen') &&
+      contains(github.event.issue.labels.*.name, 'livo-wissen') &&
+      contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.comment.author_association)
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Einträge aus der App nehmen
+        env:
+          WISSEN_TOKEN: ${{ secrets.WISSEN_TOKEN }}
+          BODY: ${{ github.event.comment.body }}
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          # nur Ziffern aus der ersten Zeile, höchstens 50 Nummern
+          IDS=$(printf '%s\n' "$BODY" | head -n 1 | sed 's|^/loeschen||' | tr -c '0-9' ' ' | xargs -n 1 2> /dev/null | head -n 50 | paste -sd, -)
+          if [ -z "$IDS" ]; then
+            MSG="Keine Nummer gefunden. Beispiel: \`/loeschen 12 15\`"
+          elif [ -z "$WISSEN_TOKEN" ]; then
+            MSG="Das Secret WISSEN_TOKEN fehlt - nichts gelöscht."
+          elif RES=$(curl -sf -X POST "https://fkhngrvqxlpqxpllrnoj.supabase.co/functions/v1/wissen" \
+                -H "x-wissen-token: $WISSEN_TOKEN" -H "Content-Type: application/json" -d "{\"loeschen\":[$IDS]}"); then
+            DONE=$(printf '%s' "$RES" | jq -r '(.geloescht // []) | map(tostring) | join(", ")')
+            if [ -n "$DONE" ]; then MSG="Erledigt: Eintrag $DONE ist nicht mehr in der App."; else MSG="Keinen passenden Eintrag gefunden ($IDS)."; fi
+          else
+            MSG="Löschen hat nicht geklappt - bitte später noch einmal versuchen."
+          fi
+          gh issue comment "$ISSUE" --repo "$REPO" --body "$MSG"
