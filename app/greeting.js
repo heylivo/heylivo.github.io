@@ -906,7 +906,80 @@
   // Wetterfragen (weather.js) brauchen das Internet: sofort "Ich schaue nach …", die Antwort kommt nach. Kommt inzwischen eine
   // neue Frage oder ist das Fenster zu, verfällt sie. spoken = gesprochen gefragt (dann hört Livo nach einer Rückfrage zu).
   var askNo = 0;
+  // Rückfragen (seit 21.12.2026): "Was habe ich morgen?" -> "Und am Sonntag?", "Wird es morgen regnen?" -> "Und in Athen?",
+  // "Habe ich am Samstag um 18 Uhr frei?" -> "Und um 20 Uhr?". Eine kurze Rückfrage (höchstens 4 Wörter nach "und") mit Tag,
+  // Uhrzeit oder Ort ersetzt genau diesen Teil der letzten Frage, alles andere bleibt. Ohne Tag, Uhrzeit oder Ort
+  // ("Und der Zahnarzt?") gilt sie für sich. Die letzte Frage gilt 10 Minuten.
+  var FOLLOW = {
+    de: /^(und|und was ist mit|was ist mit|und wie ist es mit|wie ist es mit|und wie sieht es aus mit)\s+/, en: /^(and|and what about|what about|how about|and how about)\s+/,
+    el: /^(και|και για|τι γινεται με)\s+/, es: /^(y|y que tal|que tal|y para)\s+/, fr: /^(et|et pour|et qu.en est.il de)\s+/, it: /^(e|e per|e invece|e per quanto riguarda)\s+/,
+    nl: /^(en|en hoe zit het met|hoe zit het met|en wat dacht je van)\s+/, pl: /^(a|i|a co z|a jak)\s+/, pt: /^(e|e quanto a|e para)\s+/, tr: /^(ya|peki|peki ya|ve)\s+/
+  };
+  var lastAsk = null; // { text, at, w: Antwort kam von Reise, Tag oder Wetter (dann zählen auch deren Orte) }
+  function wordsOf(t) { return String(t).split(/\s+/).filter(Boolean); }
+  function bareWord(w) { return plain(w).replace(/^[^\p{L}\d]+|[^\p{L}\d]+$/gu, ""); }
+  function slotsOf(t) { var x = null; try { x = typeof extract === "function" ? extract(String(t)) : null; } catch (e) { x = null; } return { d: !!(x && x.date), h: !!(x && x.time) }; }
+  // Stücke der Frage, die Tag (d) oder Uhrzeit (h) sind - das, was der Datumsleser (voice.js) herausschneidet.
+  // Füllwörter, die er nebenbei weglässt ("Wird es morgen regnen" -> "Es regnen"), sind weder noch und bleiben.
+  function timeChunks(q) {
+    var x = null;
+    try { x = typeof extract === "function" ? extract(String(q)) : null; } catch (e) { x = null; }
+    if (!x || (!x.date && !x.time)) return [];
+    var P = wordsOf(q), R = wordsOf(x.rest || "").map(bareWord), runs = [], cur = null, j = 0;
+    P.forEach(function (w, i) {
+      // tolerant: "Qu'est-ce" -> "Est-ce" (Wortende) und Wörter, die der Leser weiter hinten wieder bringt
+      var b = bareWord(w), at = b ? R.indexOf(b, j) : -1;
+      if (j < R.length && b && R[j].length >= 3 && b !== R[j] && b.slice(-R[j].length) === R[j]) at = j;
+      if (at >= 0) { j = at + 1; cur = null; return; }
+      if (!cur) { cur = { from: i, to: i }; runs.push(cur); } else cur.to = i;
+    });
+    var out = [];
+    runs.forEach(function (c) {
+      var ws = P.slice(c.from, c.to + 1), k = slotsOf(ws.join(" "));
+      if (k.d && k.h) for (var cut = 1; cut < ws.length; cut++) { // "am Samstag um 18 Uhr": Tag und Uhrzeit trennen
+        var a = slotsOf(ws.slice(0, cut).join(" ")), b = slotsOf(ws.slice(cut).join(" "));
+        if (a.d !== a.h && b.d !== b.h) { out.push({ from: c.from, to: c.from + cut - 1, d: a.d, h: a.h }, { from: c.from + cut, to: c.to, d: b.d, h: b.h }); return; }
+      }
+      out.push({ from: c.from, to: c.to, d: k.d, h: k.h });
+    });
+    return out;
+  }
+  // Orte der letzten Frage: Uhrzeit-Orte ("in New York", datefacts.js) immer, Wetter-Orte nur nach einer Antwort von Reise/Tag/Wetter
+  function placeTokens(q, withWeather) {
+    var names = [];
+    try { var z = window.livoDates && livoDates.zone(q, simple(q)); if (z && z.word) names.push(z.word); } catch (e) {}
+    try { if (withWeather && window.livoPlaces && livoPlaces.use()) (livoPlaces.phrasesIn(q) || []).forEach(function (x) { if (x.prep) names.push(x.t); }); } catch (e) {}
+    var P = wordsOf(q).map(bareWord), drop = {};
+    names.forEach(function (n) {
+      var nw = wordsOf(n).map(bareWord);
+      for (var i = 0; i + nw.length <= P.length; i++) if (nw.every(function (w, k) { return P[i + k] === w; })) {
+        for (var k = 0; k < nw.length; k++) drop[i + k] = 1;
+        if (i > 0 && P[i - 1].length <= 4) drop[i - 1] = 1; // "in", "στην", "en", "à", "w", "em"
+      }
+    });
+    return drop;
+  }
+  function followUp(text) {
+    var F = FOLLOW[LANG] || FOLLOW.en, m = F.exec(simple(text) + " ");
+    if (!m || !lastAsk || Date.now() - lastAsk.at > 600000) return null;
+    var rest = wordsOf(text).slice(wordsOf(m[0]).length).join(" ").replace(/^[¿¡]+|[?¿;.!]+$/g, "").trim(), rs = simple(rest);
+    if (!rs || wordsOf(rs).length > 4 || (ASK[LANG] || ASK.en).strong.test(rs)) return null;
+    var k = slotsOf(rest), place = false;
+    // Ort nur mit Ortswort davor ("in Athen", "στην Αθήνα") oder als bekannter Ort für die Uhrzeit - "der TÜV" ist keiner
+    try { place = !k.d && !k.h && !!((window.livoDates && livoDates.zone(rest, rs)) || (window.livoPlaces && livoPlaces.use() && (livoPlaces.phrasesIn(rest) || []).some(function (x) { return x.prep; }))); } catch (e) { place = false; }
+    if (!k.d && !k.h && !place) return null; // "Und der Zahnarzt?" gilt für sich
+    var P = wordsOf(lastAsk.text), drop = place ? placeTokens(lastAsk.text, lastAsk.w) : {};
+    timeChunks(lastAsk.text).forEach(function (c) { if ((k.d && c.d) || (k.h && c.h)) for (var i = c.from; i <= c.to; i++) drop[i] = 1; });
+    var base = P.filter(function (_, i) { return !drop[i]; }).join(" ").replace(/[?¿;.!]+$/, "").trim();
+    return base + " " + rest + (LANG === "el" ? ";" : "?");
+  }
   window.livoAnswer = function (text, force, spoken) {
+    if (force) {
+      var merged = null;
+      try { merged = followUp(text); } catch (e) { merged = null; }
+      text = merged || text;
+      lastAsk = { text: text, at: Date.now(), w: false };
+    }
     var my = ++askNo, w = null, help = null;
     // Fragen zur Bedienung und "Das geht leider nicht" (help.js) zuerst: "Kann ich einen Termin ändern?"
     try { help = force && typeof livoHelp === "function" ? livoHelp(text, simple(text)) : null; } catch (e) { help = null; }
@@ -922,6 +995,7 @@
       return !!w;
     });
     if (!w) return answerNow(text, force);
+    if (lastAsk && force) lastAsk.w = true; // Reise, Tag oder Wetter: "Und in Athen?" ersetzt danach den Ort
     w.later.then(function (r) {
       var heard = document.getElementById("heard");
       if (my !== askNo || !askMode || !heard || listening) return; // oder es läuft schon die nächste Aufnahme
@@ -1244,7 +1318,7 @@
   // Werkzeuge für die Kalenderfragen (datefacts.js) - dieselben Sätze und Schreibweisen wie bei den Fristen
   window.livoKit = {
     plain: plain, simple: simple, fill: fill, say: say, cap: cap, colon: colon, listText: listText, dayText: dayText, spanText: spanText,
-    monthName: monthName, atText: atText, clock: clockText, askedMonth: askedMonth, whenHits: whenHits, whenAnswer: whenAnswer, birthdayAsked: birthdayAsked, birthdayNone: birthdayNone, title: spokenTitleClean,
+    monthName: monthName, atText: atText, clock: clockText, askedMonth: askedMonth, whenHits: whenHits, whenAnswer: whenAnswer, birthdayAsked: birthdayAsked, birthdayNone: birthdayNone, title: spokenTitleClean, followUp: followUp,
     shownOf: shownOf, MAX: MAX, dayReply: dayReply, spanOf: spanOf, monday: monday, numberOf: numberOf,
     labels: function () { return lbl(); }, ranges: function () { return RANGE[LANG] || RANGE.en; },
     on: function () { return (MONTH[LANG] || MONTH.en).on; },
