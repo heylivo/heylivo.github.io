@@ -656,6 +656,7 @@ function closeSheet() {
   stopListening();
   // "Frag Livo" / "Hey Livo" zu (dort gibt es das Mikrofon): Livo verstummt
   if (document.getElementById("micBtn") && typeof livoStop === "function") livoStop();
+  if (window.livoName) livoName.close(); // die Frage nach dem Namen gilt nur, solange das Fenster offen ist
   askMode = false;
   dayPick = null;
   sheet.hidden = true;
@@ -750,13 +751,16 @@ function showVoice(ask) {
     ? '<button type="button" class="mic' + (ask ? ' qa' : '') + '" id="micBtn" aria-label="' + esc(t(ask ? "info.ask" : "voice.speak")) + '">' +
       (ask ? QA_ICON : ico("mic")) + '</button>'
     : '<p class="hint">' + esc(t("voice.unsupported")) + '</p>';
+  // "Frag Livo" mit Vornamen (name.js): beim ersten Mal fragt Livo danach, sonst "Hallo George, frag Livo: …"
+  var named = ask && window.livoName, nameAsk = named && livoName.open();
+  var intro = ask ? (named ? livoName.intro() : t("ask.intro")) : (window.livoName ? livoName.greet(t("voice.intro")) : t("voice.intro")); // "Hey Livo" auch mit Namen
   // "Hey Livo": Text über dem Mikrofon. "Frag Livo": Überschrift, runder Q&A-Knopf, darunter der Text (Vorlage des Nutzers)
   openSheet((ask
     ? '<h3><span class="qa-badge">' + QA_ICON + '</span> ' + esc(t("info.ask")) + '</h3>' + btn +
-      '<p class="muted ask-intro">' + esc(t("ask.intro")) + '</p>'
-    : '<h3>' + ico("mic") + ' Hey Livo</h3><p class="muted">' + esc(t("voice.intro")) + '</p>' + btn) +
+      '<p class="muted ask-intro">' + esc(intro) + '</p>'
+    : '<h3>' + ico("mic") + ' Hey Livo</h3><p class="muted">' + esc(intro) + '</p>' + btn) +
     '<p class="heard" id="heard"></p>' +
-    '<form class="sayform" id="sayForm"><input name="say" type="text" placeholder="' + esc(t("voice.type")) + '" autocomplete="off">' +
+    '<form class="sayform" id="sayForm"><input name="say" type="text" placeholder="' + esc(nameAsk ? livoName.ph() : t("voice.type")) + '" autocomplete="' + (nameAsk ? "given-name" : "off") + '">' +
     '<button class="btn" type="submit">OK</button></form>' +
     '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
 
@@ -783,7 +787,7 @@ function showVoice(ask) {
     // Erst den Hinweistext vorlesen (greeting.js), dann zuhören - sonst hört das Mikrofon Livo selbst.
     // Gilt für "Frag Livo" und "Hey Livo"; das Fenster muss dann noch offen sein.
     if (typeof livoSay === "function") {
-      livoSay(t(ask ? "ask.intro" : "voice.intro"), function () {
+      livoSay(intro, function () {
         if (!sheet.hidden && document.getElementById("micBtn") === mic && !listening && !askedHere) listen();
       });
     } else listen();
@@ -874,6 +878,12 @@ function understand(text, spoken) {
     var answer = typeof livoAnswer === "function" ? livoAnswer(full, true, spoken) : "";
     var heard = document.getElementById("heard");
     if (answer) { if (heard) heard.textContent = answer; else toast(answer); }
+    // Name gesetzt, geändert oder gelöscht (name.js): Hinweistext und Eingabefeld gleich anpassen
+    if (window.livoName && !livoName.asking()) {
+      var introEl = document.querySelector(".ask-intro"), say = document.querySelector("#sayForm input[name=say]");
+      if (introEl) introEl.textContent = livoName.intro();
+      if (say) { say.placeholder = t("voice.type"); say.autocomplete = "off"; }
+    }
     // Gerechnetes Datum (notice.js): "Erinnerung eintragen" öffnet das Formular mit Titel und Datum
     var offer = window.livoOffer;
     if (answer && heard && offer) {

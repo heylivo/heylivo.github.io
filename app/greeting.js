@@ -302,8 +302,8 @@
   // Hinweistexte von "Frag Livo" und "Hey Livo" schon beim Öffnen der App holen, damit sie beim Antippen sofort kommen
   function preloadIntro() {
     if (typeof t !== "function") return;
-    if (document.querySelector('[data-act="ask"]')) cloudFetch(t("ask.intro"));
-    if (document.querySelector('[data-act="heroGo"], [data-act="voice"]')) cloudFetch(t("voice.intro"));
+    if (document.querySelector('[data-act="ask"]')) cloudFetch(window.livoName ? livoName.intro() : t("ask.intro")); // mit "Hallo George, …"
+    if (document.querySelector('[data-act="heroGo"], [data-act="voice"]')) cloudFetch(window.livoName ? livoName.greet(t("voice.intro")) : t("voice.intro"));
   }
   // Funktion "speak" aufwecken (z. B. beim Öffnen von "Frag Livo"), damit die erste Antwort schnell kommt:
   // leerer Text - die Funktion prüft die Anmeldung und lehnt ab, bevor Azure gefragt wird (kostet nichts).
@@ -974,6 +974,10 @@
     return base + " " + rest + (LANG === "el" ? ";" : "?");
   }
   window.livoAnswer = function (text, force, spoken) {
+    // Vorname (name.js): Antwort auf "Wie darf ich dich nennen?", "Ich heiße …", "Vergiss meinen Namen"
+    var named = null;
+    try { named = force && window.livoName ? livoName.handle(text, simple(text)) : null; } catch (e) { named = null; }
+    if (named) { speak(null, named); return named; }
     if (force) {
       var merged = null;
       try { merged = followUp(text); } catch (e) { merged = null; }
