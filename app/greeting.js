@@ -181,9 +181,10 @@
     es: /^Google español de Estados Unidos$/i
   };
   // Tempo: Deutsch klang langgezogen (gemessen: Edge 99, Google Deutsch 112 Wörter/Min) -> 1,1;
-  // Griechisch ebenso 1,1 (21.12.2026: beim Vorlesen zu langsam). Alle anderen Sprachen 1,0 (im Vergleich gewählt;
-  // vorher 0,95 für Google- und einfache Stimmen). Gleiches Tempo in speak (supabase/functions/speak).
-  var RATE = { de: 1.1, el: 1.1 };
+  // alle anderen Sprachen 1,0 (im Vergleich gewählt; vorher 0,95 für Google- und einfache Stimmen).
+  // READ_RATE gilt für "Vorlesen" (Begrüßung mit den Fristen): Griechisch dort 1,1 - am 21.12.2026 beim Vorlesen zu
+  // langsam, in "Hey Livo" und "Frag Livo" mit 1,1 aber zu schnell. Gleiches Tempo in speak (supabase/functions/speak).
+  var RATE = { de: 1.1 }, READ_RATE = { de: 1.1, el: 1.1 };
 
   // Frauenstimme zählt mehr als alles andere (±100); darunter die natürlichste Stimme der Sprache:
   // Neural/Natural (Edge), Premium/Enhanced/Siri (Apple), Google (Chrome), "Compact" (klingt blechern) zählt weniger.
@@ -235,10 +236,10 @@
   // nicht ab - Livo versucht es noch einmal; erst nach 3 Fehlern in dieser Sitzung bleibt es bei der Browser-Stimme.
   // Seit 17.12.2026 alle App-Sprachen mit Seraphina (supabase/functions/speak).
   // TTS_CACHE hochzählen, wenn sich eine Stimme in speak ändert (alte Ansagen sonst im Gerät).
-  var CLOUD = { de: 1, en: 1, el: 1, es: 1, fr: 1, it: 1, nl: 1, pl: 1, pt: 1, tr: 1 }, CLOUD_WAIT = 4000, CLOUD_MAX = 10000, TTS_CACHE = "livo-tts-5", TTS_KEEP = 20;
-  // Englisch war Sonia, dann Emma, dann Seraphina britisch (bis 18.12.2026); Griechisch bis 21.12.2026 langsamer -
+  var CLOUD = { de: 1, en: 1, el: 1, es: 1, fr: 1, it: 1, nl: 1, pl: 1, pt: 1, tr: 1 }, CLOUD_WAIT = 4000, CLOUD_MAX = 10000, TTS_CACHE = "livo-tts-6", TTS_KEEP = 20;
+  // Englisch war Sonia, dann Emma, dann Seraphina britisch (bis 18.12.2026); Griechisch am 21.12.2026 neu im Tempo -
   // alte Ansagen aus dem Gerät löschen
-  try { ["livo-tts-1", "livo-tts-2", "livo-tts-3", "livo-tts-4"].forEach(function (n) { caches.delete(n); }); } catch (e) {}
+  try { ["livo-tts-1", "livo-tts-2", "livo-tts-3", "livo-tts-4", "livo-tts-5"].forEach(function (n) { caches.delete(n); }); } catch (e) {}
   var cloudJobs = {}, cloudReady = {}, cloudOff = false, cloudFails = 0, cloudAudio = null, gen = 0;
   function cloudOn() {
     return !!CLOUD[LANG] && !cloudOff && typeof sb !== "undefined" && !!sb && !(typeof DEMO !== "undefined" && DEMO) && typeof Audio === "function";
@@ -246,18 +247,19 @@
   // Aussprache: im griechischen Satz liest die Stimme "Livo" wie "Leivo" - griechisch geschrieben ("Λίβο") klingt es
   // richtig. Nur gesprochen, am Bildschirm bleibt "Livo".
   function sayable(text) { return LANG === "el" ? String(text).replace(/Livo/g, "Λίβο") : text; }
-  function cloudId(text) { return location.origin + "/livo-tts/" + LANG + "/" + encodeURIComponent(sayable(text)); }
+  // read: "Vorlesen" - eigenes Tempo (READ_RATE), also eigene Ansage, auch im Gerät
+  function cloudId(text, read) { return location.origin + "/livo-tts/" + LANG + (read ? "-read" : "") + "/" + encodeURIComponent(sayable(text)); }
   // Ansage holen - Promise auf das MP3 (Blob) oder null
-  function cloudFetch(text) {
+  function cloudFetch(text, read) {
     if (!cloudOn()) return Promise.resolve(null);
-    var id = cloudId(text);
+    var id = cloudId(text, read);
     // Fehlschlag nicht merken (nächster Versuch holt neu); erst nach 3 Fehlern Seraphina für diese Sitzung aus
-    if (!cloudJobs[id]) cloudJobs[id] = cloudLoad(id, text).then(
+    if (!cloudJobs[id]) cloudJobs[id] = cloudLoad(id, text, read).then(
       function (blob) { if (blob) { cloudFails = 0; cloudReady[id] = blob; } else delete cloudJobs[id]; return blob; },
       function () { delete cloudJobs[id]; if (++cloudFails >= 3) cloudOff = true; return null; });
     return cloudJobs[id];
   }
-  async function cloudLoad(id, text) {
+  async function cloudLoad(id, text, read) {
     var cache = null;
     try { cache = await caches.open(TTS_CACHE); var hit = await cache.match(id); if (hit) return await hit.blob(); } catch (e) { cache = null; }
     var s = await sb.auth.getSession(), token = s.data.session && s.data.session.access_token;
@@ -265,7 +267,7 @@
     var res = await fetch(SUPABASE_URL + "/functions/v1/speak", {
       method: "POST",
       headers: { "Content-Type": "application/json", apikey: SUPABASE_KEY, Authorization: "Bearer " + token },
-      body: JSON.stringify({ text: sayable(text), lang: LANG })
+      body: JSON.stringify({ text: sayable(text), lang: LANG, read: !!read })
     });
     if (!res.ok) throw new Error("speak " + res.status);
     var blob = await res.blob();
@@ -278,7 +280,7 @@
     return blob;
   }
   // onDone: wenn die Ansage zu Ende ist oder angehalten wurde (z. B. danach zuhören, siehe livoSay)
-  function playCloud(blob, onBlocked, text, onDone) {
+  function playCloud(blob, onBlocked, text, onDone, read) {
     var url = URL.createObjectURL(blob), a = new Audio(url), done = false;
     cloudAudio = a;
     function end() { if (done) return; done = true; if (cloudAudio === a) cloudAudio = null; URL.revokeObjectURL(url); paint(); }
@@ -286,7 +288,7 @@
     a.onplaying = function () { waiting = false; paint(); };
     a.onpause = over;
     a.onended = over;
-    a.onerror = function () { var was = !done; end(); if (was) speakBrowser(onBlocked, text, onDone); }; // Datei kaputt: Browser-Stimme
+    a.onerror = function () { var was = !done; end(); if (was) speakBrowser(onBlocked, text, onDone, read); }; // Datei kaputt: Browser-Stimme
     var p = a.play();
     if (p && p.catch) p.catch(function (err) {
       if (done) return;
@@ -294,7 +296,7 @@
       // erst nach einem Tipp. Auch wenn schon getippt wurde: Safari erlaubt Ton nur direkt im Tipp - war die Ansage
       // da noch nicht fertig geladen, spielt sie beim nächsten Tipp (dann ist sie da).
       if (err && err.name === "NotAllowedError") (onBlocked || waitForTap)();
-      else speakBrowser(onBlocked, text, onDone);
+      else speakBrowser(onBlocked, text, onDone, read);
     });
     paint();
   }
@@ -342,23 +344,23 @@
   }
 
   // onBlocked: wird gerufen, wenn der Browser das Sprechen ohne Tipp verweigert.
-  // given: Antwort auf eine Frage ("Was steht an?"); ohne given spricht Livo die Begrüßung.
+  // given: Antwort auf eine Frage ("Was steht an?"); ohne given spricht Livo die Begrüßung ("Vorlesen", READ_RATE).
   var pendingText = null; // was beim nächsten Tipp gesprochen wird, falls der Browser blockiert hat
   // onDone: siehe playCloud
   function speak(onBlocked, given, onDone) {
     stopAll();
-    var text = given || greetingText(), my = gen, done = false, asked = false;
+    var text = given || greetingText(), read = !given, my = gen, done = false, asked = false;
     pendingText = given || null;
     // Browser-Stimme als Ersatz. Sie wartet erst auf eine Frauenstimme (whenVoices) - kommt Seraphina in der
     // Zwischenzeit doch noch an, spricht Seraphina (done).
     function browser() {
       if (asked) return;
       asked = true;
-      whenVoices(function () { if (my === gen && !done) { done = true; speakBrowser(onBlocked, text, onDone); } });
+      whenVoices(function () { if (my === gen && !done) { done = true; speakBrowser(onBlocked, text, onDone, read); } });
     }
     if (!cloudOn()) return browser();
-    var ready = cloudReady[cloudId(text)];
-    if (ready) return playCloud(ready, onBlocked, text, onDone); // schon geladen: sofort, noch im Tipp
+    var ready = cloudReady[cloudId(text, read)];
+    if (ready) return playCloud(ready, onBlocked, text, onDone, read); // schon geladen: sofort, noch im Tipp
     // Beim ersten Mal startet die Funktion erst (dauert länger). Hat der Browser keine Frauenstimme der Sprache
     // (Chrome am PC, Griechisch: nur "Stefanos"), lieber bis CLOUD_MAX auf Seraphina warten als mit Männerstimme sprechen.
     var started = Date.now(), timer = setTimeout(function fallback() {
@@ -369,18 +371,18 @@
     // Klappt der erste Abruf nicht (Funktion startet gerade), einmal neu versuchen, solange Zeit ist
     var tries = 0;
     (function load() {
-      cloudFetch(text).then(function (blob) {
+      cloudFetch(text, read).then(function (blob) {
         if (done) return;
         if (my !== gen) { done = true; clearTimeout(timer); return; } // inzwischen angehalten oder neu gestartet
         if (!blob && ++tries < 2 && cloudOn() && Date.now() - started < CLOUD_MAX - 2000) { setTimeout(load, 600); return; }
         clearTimeout(timer);
-        if (blob) { done = true; playCloud(blob, onBlocked, text, onDone); } else browser();
+        if (blob) { done = true; playCloud(blob, onBlocked, text, onDone, read); } else browser();
       });
     })();
   }
 
   // Stimme des Browsers (alle anderen Sprachen, und Ersatz für die Server-Stimme)
-  function speakBrowser(onBlocked, given, onDone) {
+  function speakBrowser(onBlocked, given, onDone, read) {
     var synth = window.speechSynthesis, started = false, text = given || greetingText();
     if (!canSpeak) { if (onDone) onDone(); return; }
     synth.cancel();
@@ -388,7 +390,7 @@
     u.lang = LOCALE || LANG;
     var v = pickVoice();
     if (v) u.voice = v;
-    u.rate = RATE[LANG] || 1; // siehe RATE
+    u.rate = (read ? READ_RATE : RATE)[LANG] || 1; // siehe RATE
     u.onstart = function () { started = true; waiting = false; paint(); };
     u.onend = function () { paint(); if (onDone) onDone(); };
     u.onerror = function (e) {
@@ -1314,7 +1316,7 @@
     // Ansage beim ersten Öffnen in einem neuen Browser noch "Schwimmkurs" statt "Μαθήματα κολύμβησης".
     var ready = typeof trIdle === "function" ? trIdle(2000) : Promise.resolve();
     ready.then(function () {
-      if (dueItems().length) cloudFetch(greetingText()); // Server-Stimme vorladen
+      if (dueItems().length) cloudFetch(greetingText(), true); // Server-Stimme vorladen (Vorlesen)
       preloadIntro();
       autoSpeak();
     });
