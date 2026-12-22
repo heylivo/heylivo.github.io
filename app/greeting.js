@@ -984,12 +984,43 @@
     var base = P.filter(function (_, i) { return !drop[i]; }).join(" ").replace(/[?¿;.!]+$/, "").trim();
     return base + " " + rest + (LANG === "el" ? ";" : "?");
   }
+  // Gespräch (talk.js, seit 22.12.2026): kind = woher die Antwort kommt ("talk", "own", "weather", "help:no" …) - für "Warum?".
+  // window.livoLast = { q, t, kind, at, n, offer } = die letzte Antwort in "Frag Livo"; "Warum?" und "Nochmal" (kind "keep") lassen sie stehen.
+  // window.livoGo = "open": "Ja" auf "Erinnerung eintragen" (notice.js) - app.js öffnet dann das Formular wie beim Tippen auf den Knopf.
+  var kind = "own";
   window.livoAnswer = function (text, force, spoken) {
+    kind = "own";
+    var r = answerAll(text, force, spoken);
+    if (force && r && kind !== "keep") window.livoLast = { q: text, t: r, kind: kind, at: Date.now(), n: askNo, offer: window.livoOffer };
+    return r;
+  };
+  function lastAnswer(my, text, k) { // späte Antwort (Wetter, Reise, Tag) als letzte Antwort merken
+    var l = window.livoLast;
+    if (l && l.n === my) { l.t = text; l.kind = k; }
+  }
+  function answerAll(text, force, spoken) {
     window.livoSource = null; // Quelle einer Antwort aus der Wissensdatenbank (app.js zeigt den Link)
+    window.livoOffer = null; // "Erinnerung eintragen" nur unter der Antwort, die es anbietet (notice.js)
+    window.livoGo = null;
     // Vorname (name.js): Antwort auf "Wie darf ich dich nennen?", "Ich heiße …", "Vergiss meinen Namen"
     var named = null;
     try { named = force && window.livoName ? livoName.handle(text, simple(text)) : null; } catch (e) { named = null; }
-    if (named) { speak(null, named); return named; }
+    if (named) { ++askNo; kind = "talk"; speak(null, named); return named; }
+    // Gespräch (talk.js): "Hallo", "Wie geht's?", "Mir geht's gut", "Ja", "Warum?", "Nochmal" - "Ja" auf Livos Angebot
+    // ("Soll ich dir zeigen, was heute ansteht?") stellt die angebotene Frage und geht dann ganz normal weiter
+    var talk = null;
+    try { talk = force && typeof livoTalk === "function" ? livoTalk(text, simple(text)) : null; } catch (e) { talk = null; }
+    // Gespräch oder angenommenes Angebot: eine offene Rückfrage "Für welchen Ort?" (weather.js) verfällt - sonst gilt
+    // "Ja" -> "Was steht heute an?" als Ortsname. "Warum?" und "Nochmal" (keep) beziehen sich noch auf die Rückfrage.
+    if (talk && !talk.keep && window.livoPlaces) livoPlaces.clear();
+    if (talk && talk.ask) text = talk.ask;
+    else if (talk && talk.t) {
+      ++askNo; // eine noch laufende Wetterantwort überschreibt das nicht mehr
+      if (talk.go && window.livoLast && livoLast.offer) { window.livoOffer = livoLast.offer; window.livoGo = "open"; }
+      kind = talk.keep ? "keep" : "talk";
+      if (!talk.mute) speak(null, talk.t);
+      return talk.t;
+    }
     if (force) {
       var merged = null;
       try { merged = followUp(text); } catch (e) { merged = null; }
@@ -999,36 +1030,38 @@
     var my = ++askNo, w = null, help = null;
     // Fragen zur Bedienung und "Das geht leider nicht" (help.js) zuerst: "Kann ich einen Termin ändern?"
     try { help = force && typeof livoHelp === "function" ? livoHelp(text, simple(text)) : null; } catch (e) { help = null; }
-    if (help) { speak(null, help.t); return help.t; }
+    if (help) { kind = "help:" + help.k; speak(null, help.t); return help.t; }
     // Kündigen, Widerrufen, Zurückgeben, Stornieren (notice.js): "Bis wann muss ich meinen Handyvertrag kündigen?"
     var notice = null;
-    window.livoOffer = null;
     try { notice = force && typeof livoNotice === "function" ? livoNotice(text, simple(text)) : null; } catch (e) { notice = null; }
-    if (notice) { speak(null, notice); return notice; }
+    if (notice) { kind = "notice"; speak(null, notice); return notice; }
     // Wissensdatenbank (wissen.js) vor der Fristensuche - nur fast genaue Treffer zu allgemeinen Fragen:
     // "Wie lange ist ein Reisepass gültig?" (sonst nennt die Fristensuche den eigenen Reisepass)
     var sure = force ? wissenSure(text) : null;
-    if (sure) { speak(null, sure); return sure; }
+    if (sure) { kind = "wissen"; speak(null, sure); return sure; }
     // Reihenfolge: Reise (travel.js), Tag und Termine mit Wetter (day.js), Wetter (weather.js). Ein Fehler dort darf "Frag Livo" nie lahmlegen.
     if (force) ["livoTravel", "livoDay", "livoWeather"].some(function (f) {
       try { w = typeof window[f] === "function" ? window[f](text, simple(text)) : null; } catch (e) { w = null; }
+      if (w) kind = f === "livoTravel" ? "travel" : f === "livoDay" ? "day" : "weather";
       return !!w;
     });
     if (!w) return answerNow(text, force);
+    var wk = kind;
     if (lastAsk && force) lastAsk.w = true; // Reise, Tag oder Wetter: "Und in Athen?" ersetzt danach den Ort
     w.later.then(function (r) {
       var heard = document.getElementById("heard");
       if (my !== askNo || !askMode || !heard || listening) return; // oder es läuft schon die nächste Aufnahme
-      if (!r) { heard.textContent = answerNow(text, force); return; } // doch keine Frage nach einem Ort
+      if (!r) { kind = "own"; heard.textContent = answerNow(text, force); lastAnswer(my, heard.textContent, kind); return; } // doch keine Frage nach einem Ort
       r.text = r.text.replace(/\.\.(\s|$)/g, ".$1"); // "… until 10 p.m." ohne zweiten Punkt
       heard.textContent = r.text;
+      lastAnswer(my, r.text, wk);
       // Quelle der Wetterdaten (MET Norway, CC BY 4.0) nicht mehr unter der Antwort (21.12.2026 auf Wunsch) - sie steht
       // im Impressum ("Quellen und Lizenzen") und in der Datenschutzerklärung; die Lizenz erlaubt jede angemessene Stelle.
       if (r.listen && spoken) livoSay(r.text, function () { if (my === askNo && askMode && !sheet.hidden && !listening && document.getElementById("micBtn")) listen(r.text); });
       else speak(null, r.text);
     });
     return w.now;
-  };
+  }
   function answerNow(text, force) {
     var A = ASK[LANG] || ASK.en;
     var s = simple(text);
@@ -1041,13 +1074,13 @@
     // Planen (plan.js): Brückentage, Arbeitstage, freie Tage und Wochenenden
     var plan = null;
     try { plan = force && typeof livoPlan === "function" ? livoPlan(text, s) : null; } catch (e) { plan = null; }
-    if (plan) { speak(null, plan); return plan; }
+    if (plan) { kind = "plan"; speak(null, plan); return plan; }
     // Kalenderfragen (datefacts.js): "Wann ist Ostern?", "Wie spät ist es in New York?", "Ist morgen ein Feiertag?" …
     // Ein Fehler dort darf "Frag Livo" nie lahmlegen - dann geht es wie bisher weiter.
     var fact = null;
     try { fact = typeof livoFacts === "function" ? livoFacts(text, s) : null; } catch (e) { fact = null; }
     if (fact && fact.text) { text = fact.text; s = simple(text); } // "Was steht an Weihnachten an?": Tag als Datum eingesetzt
-    else if (fact) { speak(null, fact); return fact; }
+    else if (fact) { kind = "fact"; speak(null, fact); return fact; }
     // "Habe ich am Samstag um 18 Uhr eine Stunde frei?" - freie Zeit statt Fristen
     var F = FREE[LANG] || FREE.en;
     if (F.q.test(s) && !F.not.test(s)) { var free = freeAnswer(text, s); speak(null, free); return free; }
@@ -1062,7 +1095,10 @@
   // Wissensdatenbank (wissen.js) - nur in "Frag Livo"; ein Fehler dort darf nie stören.
   // wissenReply: Antwort oder null (meldet die Frage, wenn nichts passt); wissenSure: nur fast genaue, allgemeine Treffer
   function wissenReply(text) {
-    try { return askMode && window.livoWissen ? livoWissen.reply(text) : null; } catch (e) { return null; }
+    var r = null;
+    try { r = askMode && window.livoWissen ? livoWissen.reply(text) : null; } catch (e) { r = null; }
+    if (r) kind = "wissen";
+    return r;
   }
   function wissenSure(text) {
     try { return askMode && window.livoWissen && livoWissen.sure ? livoWissen.sure(text) : null; } catch (e) { return null; }
@@ -1152,6 +1188,7 @@
     try { lost = !hit && askMode && typeof livoUnsure === "function" ? livoUnsure(text, s, W.stop + " " + (TOPIC_STOP[LANG] || "")) : null; } catch (e) { lost = null; }
     // Nicht verstanden oder "geht leider nicht": erst die Wissensdatenbank (wissen.js), die meldet sonst die Frage
     if (!hit && lost && (lost.k === "miss" || lost.k === "no")) { var kb = wissenReply(text); if (kb) return kb; }
+    if (!hit && lost) kind = "help:" + lost.k;
     return hit || (lost ? lost.t : answerText(""));
   }
   // Wörter, die nichts über die Art der Frist sagen ("welche", "habe", "Kalender", "Termine") - der Rest ist das Stichwort

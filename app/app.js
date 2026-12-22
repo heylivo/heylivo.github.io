@@ -751,21 +751,37 @@ function showVoice(ask) {
     ? '<button type="button" class="mic' + (ask ? ' qa' : '') + '" id="micBtn" aria-label="' + esc(t(ask ? "info.ask" : "voice.speak")) + '">' +
       (ask ? QA_ICON : ico("mic")) + '</button>'
     : '<p class="hint">' + esc(t("voice.unsupported")) + '</p>';
-  // "Frag Livo" mit Vornamen (name.js): beim ersten Mal fragt Livo danach, sonst "Hallo George, frag Livo: …"
+  // "Frag Livo" mit Vornamen (name.js): beim ersten Mal fragt Livo danach, sonst "Hallo George! …"
   var named = ask && window.livoName, nameAsk = named && livoName.open();
   var intro = ask ? (named ? livoName.intro() : t("ask.intro")) : (window.livoName ? livoName.greet(t("voice.intro")) : t("voice.intro")); // "Hey Livo" auch mit Namen
-  // "Hey Livo": Text über dem Mikrofon. "Frag Livo": Überschrift, runder Q&A-Knopf, darunter der Text (Vorlage des Nutzers)
-  openSheet((ask
-    ? '<h3><span class="qa-badge">' + QA_ICON + '</span> ' + esc(t("info.ask")) + '</h3>' + btn +
-      '<p class="muted ask-intro">' + esc(intro) + '</p>'
-    : '<h3>' + ico("mic") + ' Hey Livo</h3><p class="muted">' + esc(intro) + '</p>' + btn) +
-    '<p class="heard" id="heard"></p>' +
-    '<form class="sayform" id="sayForm"><input name="say" type="text" placeholder="' + esc(nameAsk ? livoName.ph() : t("voice.type")) + '" autocomplete="' + (nameAsk ? "given-name" : "off") + '">' +
-    '<button class="btn" type="submit">OK</button></form>' +
-    '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
+  var input = '<input name="say" type="text" placeholder="' + esc(nameAsk ? livoName.ph() : t("voice.type")) + '" autocomplete="' + (nameAsk ? "given-name" : "off") + '">';
+  if (ask) {
+    // "Frag Livo" als Gespräch mit Sprechblasen (22.12.2026, Entwurf _docs/sprechblasen-entwurf.png): Überschrift,
+    // Verlauf (#chat), kleine Statuszeile, unten kleiner Sprechknopf (behält id="micBtn"), Eingabe, OK, Abbrechen.
+    // Ohne Spracherkennung im Browser: kein Sprechknopf, der Hinweis steht in der Statuszeile.
+    openSheet('<h3><span class="qa-badge">' + QA_ICON + '</span> ' + esc(t("info.ask")) + '</h3>' +
+      '<div class="chat" id="chat" role="log" aria-live="polite"></div>' +
+      '<p class="chat-status" id="chatStatus" aria-live="polite">' + (Recognition ? "" : esc(t("voice.unsupported"))) + '</p>' +
+      '<form class="sayform chatform" id="sayForm">' +
+      (Recognition ? '<button type="button" class="mic-s" id="micBtn" aria-label="' + esc(t("info.ask")) + '">' + QA_ICON + '</button>' : "") +
+      input + '<button class="btn" type="submit">OK</button></form>' +
+      '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
+  } else {
+    // "Hey Livo": Text über dem großen Mikrofon, darunter #heard - unverändert
+    openSheet('<h3>' + ico("mic") + ' Hey Livo</h3><p class="muted">' + esc(intro) + '</p>' + btn +
+      '<p class="heard" id="heard"></p>' +
+      '<form class="sayform" id="sayForm">' + input +
+      '<button class="btn" type="submit">OK</button></form>' +
+      '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
+  }
 
   askMode = !!ask;
   askedHere = false;
+  if (ask) {
+    chatLivo(intro); // erste Livo-Blase: der Hinweistext (bzw. die Frage nach dem Namen), wird gleich vorgelesen
+    // immer zur neuesten Nachricht - auch wenn greeting.js eine Antwort später in #heard schreibt (Wetter, Reise, Tag)
+    if (window.MutationObserver) new MutationObserver(chatScroll).observe(document.getElementById("chat"), { childList: true, subtree: true, characterData: true });
+  }
   // Server-Stimme schon aufwecken, während man spricht - sonst kommt die erste Antwort mit der Browser-Stimme
   if (ask && typeof livoWarm === "function") livoWarm();
   if (ask && window.livoWissen) livoWissen.load(); // Wissensdatenbank laden (wissen.js), höchstens alle 12 Stunden neu
@@ -776,6 +792,7 @@ function showVoice(ask) {
     if (!txt) return;
     stopListening(); // getippt statt gesprochen: sonst überschreibt "Ich habe nichts gehört" später die Antwort
     paintMics();
+    if (askMode) e.target.elements.say.value = ""; // "Frag Livo": die Frage steht jetzt als Blase im Verlauf
     understand(txt, false);
   });
   var mic = document.getElementById("micBtn");
@@ -794,6 +811,57 @@ function showVoice(ask) {
     } else listen();
   }
 }
+
+/* ---------- "Frag Livo" als Gespräch: Sprechblasen ---------- */
+// Livo links (hellblau, runder Avatar mit QA_ICON), Nutzer rechts (Verlauf). Die neueste Livo-Blase trägt id="heard":
+// greeting.js schreibt späte Antworten (Wetter, Reise, Tag) in document.getElementById("heard"), sie landen so in der
+// richtigen Blase. Was beim Zuhören verstanden wird, steht in einer vorläufigen, blassen Nutzer-Blase; "Ich höre zu …",
+// "nichts gehört" und "kein Mikrofon" stehen klein in der Statuszeile, nie in einer Livo-Blase.
+// Der Verlauf lebt nur im Fenster: Schließen (neues openSheet) verwirft ihn, gespeichert wird nichts.
+function chatScroll() { var c = document.getElementById("chat"); if (c) c.scrollTop = c.scrollHeight; }
+function chatRow(who, text) {
+  var c = document.getElementById("chat");
+  if (!c) return null;
+  var row = document.createElement("div"), b = document.createElement("div");
+  row.className = "row " + who;
+  if (who === "livo") {
+    var av = document.createElement("span");
+    av.className = "av"; av.setAttribute("aria-hidden", "true"); av.innerHTML = QA_ICON;
+    row.appendChild(av);
+  }
+  b.className = "b";
+  b.textContent = text || "";
+  row.appendChild(b);
+  c.appendChild(row);
+  chatScroll();
+  return b;
+}
+// neue Livo-Blase = die aktuelle (#heard); die vorige gibt die id ab
+function chatLivo(text) {
+  var old = document.getElementById("heard");
+  if (old) old.removeAttribute("id");
+  var b = chatRow("livo", text);
+  if (b) b.id = "heard";
+  return b;
+}
+// Nutzer-Blase: draft = vorläufig beim Zuhören (blass). Ohne draft wird die vorläufige fest oder eine neue angelegt.
+function chatMe(text, draft) {
+  var c = document.getElementById("chat"), b = c && c.querySelector(".row.me.draft .b");
+  if (!c) return null;
+  if (!b) {
+    b = chatRow("me", "");
+    if (draft) b.parentNode.className += " draft";
+  }
+  b.textContent = text;
+  if (!draft) b.parentNode.className = "row me";
+  chatScroll();
+  return b;
+}
+function chatDropDraft() {
+  var d = document.querySelector("#chat .row.me.draft");
+  if (d) d.parentNode.removeChild(d);
+}
+function chatStatus(text) { var s = document.getElementById("chatStatus"); if (s) s.textContent = text || ""; }
 
 // Ein gesprochener Satz ohne Datum wartet hier auf die Ergänzung ("… am 3. November")
 var pendingSaid = "";
@@ -814,8 +882,11 @@ function collect(results) {
   return text;
 }
 
+// "Frag Livo" (chat): Zwischentext in die vorläufige Nutzer-Blase, Status in die Statuszeile - nie in #heard (das ist dort
+// Livos Antwort). Fragt Livo nach ("Welcher Ort?"), steht die Frage schon in der Blase, prompt wird nicht wiederholt.
+// "Hey Livo": wie bisher alles in #heard.
 function listen(prompt) {
-  var mic = document.getElementById("micBtn"), heard = document.getElementById("heard");
+  var mic = document.getElementById("micBtn"), heard = document.getElementById("heard"), chat = askMode && document.getElementById("chat");
   var session = {}, base = "", current = "", lastHeard = 0, started = Date.now(), finishing = false, denied = false, timer = null;
   listening = session;
   function arm(ms) {
@@ -835,7 +906,9 @@ function listen(prompt) {
     r.onresult = function (e) {
       current = collect(e.results);
       lastHeard = Date.now();
-      heard.textContent = quote(joinText(pendingSaid, joinText(base, current)));
+      var said = joinText(pendingSaid, joinText(base, current));
+      if (chat) { if (said) { chatStatus(""); chatMe(said, true); } }
+      else heard.textContent = quote(said);
       arm(SILENCE_MS);
     };
     r.onerror = function (e) {
@@ -843,7 +916,8 @@ function listen(prompt) {
       if (e.error === "not-allowed" || e.error === "service-not-allowed") {
         finishing = true;
         denied = true;
-        heard.textContent = t("voice.denied");
+        if (chat) { chatDropDraft(); chatStatus(t("voice.denied")); }
+        else heard.textContent = t("voice.denied");
       }
     };
     r.onend = function () {
@@ -860,15 +934,19 @@ function listen(prompt) {
       clearTimeout(timer);
       paintMics();
       if (base) understand(base, true);
-      else if (!denied) heard.textContent = t("voice.nothing");
+      else if (!denied) {
+        if (chat) { chatDropDraft(); chatStatus(t("voice.nothing")); }
+        else heard.textContent = t("voice.nothing");
+      }
     };
     rec = r;
     r.start();
   }
   paintMics();
-  heard.textContent = prompt || t("voice.listening");
+  if (chat) chatStatus(t("voice.listening"));
+  else heard.textContent = prompt || t("voice.listening");
   arm(FIRST_WORD_MS);
-  try { round(); } catch (e) { rec = null; listening = null; paintMics(); }
+  try { round(); } catch (e) { rec = null; listening = null; paintMics(); if (chat) chatStatus(""); }
 }
 
 function understand(text, spoken) {
@@ -876,13 +954,22 @@ function understand(text, spoken) {
   // Fenster "Frag Livo": immer als Frage beantworten (als Text und gesprochen). "Hey Livo" trägt nur Termine ein.
   if (askMode) {
     askedHere = true;
+    // Gespräch: die Frage als Nutzer-Blase (die vorläufige vom Zuhören wird fest), darunter eine neue Livo-Blase, die
+    // schon vor livoAnswer #heard ist - späte Antworten (w.later in greeting.js) landen so genau dort
+    var chat = document.getElementById("chat"), prev = document.getElementById("heard");
+    if (chat) { chatStatus(""); chatMe(full); }
+    var heard = chat ? chatLivo("") : prev;
+    window.livoGo = null;
     var answer = typeof livoAnswer === "function" ? livoAnswer(full, true, spoken) : "";
-    var heard = document.getElementById("heard");
+    if (chat && !answer && heard && !heard.textContent) { // keine Antwort: leere Blase weg, die vorige bleibt die aktuelle
+      heard.parentNode.parentNode.removeChild(heard.parentNode);
+      if (prev) prev.id = "heard";
+      heard = prev;
+    }
     if (answer) { if (heard) heard.textContent = answer; else toast(answer); }
-    // Name gesetzt, geändert oder gelöscht (name.js): Hinweistext und Eingabefeld gleich anpassen
+    // Name gesetzt, geändert oder gelöscht (name.js): alte Blasen bleiben, wie sie sind - nur das Eingabefeld anpassen
     if (window.livoName && !livoName.asking()) {
-      var introEl = document.querySelector(".ask-intro"), say = document.querySelector("#sayForm input[name=say]");
-      if (introEl) introEl.textContent = livoName.intro();
+      var say = document.querySelector("#sayForm input[name=say]");
       if (say) { say.placeholder = t("voice.type"); say.autocomplete = "off"; }
     }
     // Antwort aus der Wissensdatenbank (wissen.js): klein "Wikipedia" darunter, verlinkt auf den Artikel - die Lizenz
@@ -896,13 +983,18 @@ function understand(text, spoken) {
     }
     // Gerechnetes Datum (notice.js): "Erinnerung eintragen" öffnet das Formular mit Titel und Datum
     var offer = window.livoOffer;
+    function openOffer() {
+      if (!canEdit()) return showPlus();
+      showDraft({ tpl: "eigene", title: offer.title, due: offer.due, time: "", every: 0, from: "due", lead: 7, renew: false }, full);
+    }
+    // Kurze Antwort "Ja" auf "Soll ich eine Erinnerung eintragen?" (greeting.js setzt livoGo): Formular gleich öffnen.
+    // Gespeichert wird weiter erst, wenn der Nutzer dort tippt.
+    if (window.livoGo === "open" && offer) { window.livoGo = null; openOffer(); return; }
+    window.livoGo = null;
     if (answer && heard && offer) {
       var b = document.createElement("button");
       b.type = "button"; b.className = "btn ask-add"; b.textContent = offer.label;
-      b.addEventListener("click", function () {
-        if (!canEdit()) return showPlus();
-        showDraft({ tpl: "eigene", title: offer.title, due: offer.due, time: "", every: 0, from: "due", lead: 7, renew: false }, full);
-      });
+      b.addEventListener("click", openOffer);
       heard.appendChild(b);
     }
     return;

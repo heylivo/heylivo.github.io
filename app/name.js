@@ -126,12 +126,15 @@
         asking = false;
         return x.gone;
       }
-      var m = x.set.exec(q);
+      // Small Talk (talk.js) ist keine Vorstellung: "Guten Morgen" oder "Gut" als Antwort, türkisch "benim adım ne" (= "Wie heiße ich?")
+      var talk = typeof livoTalkIs === "function" && livoTalkIs(q);
+      var m = !talk && x.set.exec(q);
+      if (m && LANG === "tr" && /^bana\s/.test(q) && !/\sde$/.test(q)) m = null; // "bana George de" - nicht "bana yardım et"
       if (m) {
         var raw = String(text).trim().split(/\s+/).slice(m[0].trim().split(/\s+/).length).join(" ");
         if (LANG === "tr") raw = raw.replace(/\s+de\.?$/i, ""); // "bana George de"
         n = nameIn(raw);
-      } else if (asking) n = nameIn(text);
+      } else if (asking && !talk) n = nameIn(text);
       if (!n) { if (asking) asking = false; return null; } // eine Frage statt des Namens: ganz normal beantworten
       // für diese Sprache merken; ein Name in lateinischer Schrift (oder der allererste) gilt auch für die übrigen Sprachen
       try { localStorage.setItem(KEY + "." + LANG, n); if (!greek(n) || !read(KEY)) localStorage.setItem(KEY, n); } catch (e) {}
