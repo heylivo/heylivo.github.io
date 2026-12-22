@@ -386,6 +386,28 @@ button.tcard { cursor: pointer; }
 .sayform { display: flex; gap: 8px; margin: 0 0 4px; }
 .sayform input { flex: 1; min-width: 0; padding: 12px; border: 1px solid #cbd5e1; border-radius: 12px; font: inherit; }
 .sayform .btn { width: auto; padding: 12px 18px; }
+/* "Frag Livo" als Gespräch (app.js, chatLivo/chatMe): Livo links hellblau mit rundem Avatar, Nutzer rechts im Verlauf.
+   Der Verlauf scrollt (ohne sichtbaren Balken), Eingabe und "Abbrechen" bleiben unten sichtbar. */
+.chat { display: flex; flex-direction: column; gap: 8px; max-height: calc(90vh - 250px); max-height: calc(90dvh - 250px); min-height: 60px; overflow-y: auto; overflow-x: hidden; padding: 4px 2px 10px; scrollbar-width: none; overscroll-behavior: contain; }
+.chat::-webkit-scrollbar { display: none; }
+.chat .row { display: flex; align-items: flex-end; gap: 8px; }
+.chat .row.me { justify-content: flex-end; }
+.chat .av { flex: none; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: var(--grad); color: #fff; }
+.chat .av svg { width: 17px; height: 17px; }
+.chat .b { max-width: 78%; min-width: 0; padding: 10px 13px; font-size: 15.5px; line-height: 1.4; border-radius: 18px; white-space: pre-line; overflow-wrap: anywhere; }
+.chat .livo .b { background: var(--brand-soft); color: var(--ink); border-bottom-left-radius: 6px; }
+.chat .me .b { background: linear-gradient(135deg, var(--blue) 0%, var(--violet) 100%); color: #fff; border-bottom-right-radius: 6px; }
+.chat .row.draft .b { opacity: .55; }
+/* in der hellblauen Blase: Quelle klein rechts, "Erinnerung eintragen" als Knopf in der Blase */
+.chat .b .ask-src { margin-top: 6px; opacity: .75; }
+.chat .b .ask-add { margin: 10px 0 2px; padding: 9px 14px; font-size: 14.5px; white-space: normal; }
+.chat-status { min-height: 18px; margin: 0 0 6px; color: var(--muted); font-size: 13px; line-height: 1.35; text-align: center; }
+.chatform { align-items: center; margin-top: 2px; }
+.chatform .mic-s { flex: none; width: 46px; height: 46px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: var(--grad); color: #fff; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(48,98,249,.65); }
+.chatform .mic-s svg { width: 26px; height: 26px; }
+.chatform .mic-s.on { animation: pulse-s 1.2s ease-in-out infinite; }
+@keyframes pulse-s { 0%, 100% { box-shadow: 0 0 0 0 rgba(138,60,245,.5); } 50% { box-shadow: 0 0 0 10px rgba(138,60,245,0); } }
+@media (prefers-reduced-motion: reduce) { .chatform .mic-s.on { animation: none; } }
 .said { margin: 0 0 14px; padding: 10px 12px; border-left: 4px solid var(--brand); border-radius: 8px; background: var(--later-bg); font-style: italic; }
 
 /* Push-Erinnerungen */

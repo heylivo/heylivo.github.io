@@ -112,6 +112,62 @@ Diese Dinge nutzt `greeting.js`, das Rechner 2 parallel ändert:
 
 ## Ergebnis (bitte von Rechner 1 ausfüllen)
 
-- Geändert:
-- Getestet:
-- Offen oder Hinweise für Rechner 2:
+Erledigt am 22.12.2026 von Rechner 1. Nur `app/app.js` und `app/style.css` geändert; dazu die beiden Fotos.
+
+- **Geändert:**
+  - `app/app.js`, `showVoice(true)`:
+    - Statt großem Knopf, `.ask-intro` und `.heard` gibt es jetzt Überschrift, `#chat` (Verlauf, `role="log"`), `#chatStatus` (kleine Statuszeile), dann eine Zeile mit kleinem Sprechknopf (`class="mic-s"`, weiter `id="micBtn"`), Eingabe und OK, darunter „Abbrechen“.
+    - Die erste Livo-Blase ist der Hinweistext bzw. die Frage nach dem Namen; er wird vorgelesen wie bisher.
+    - Ein `MutationObserver` scrollt bei jeder Änderung im Verlauf nach unten, also auch bei späten Antworten.
+    - Ohne Spracherkennung im Browser gibt es keinen Sprechknopf; der Hinweis `voice.unsupported` steht in der Statuszeile, bis die erste Frage getippt ist.
+  - `app/app.js`, neue Helfer:
+    - `chatLivo(text)`: neue Livo-Blase; sie wird `#heard`, die vorige gibt die id ab.
+    - `chatMe(text, draft)`: Nutzer-Blase; `draft` ist die vorläufige beim Zuhören, die später fest wird.
+    - außerdem `chatRow`, `chatDropDraft`, `chatStatus`, `chatScroll`
+  - `app/app.js`, `listen()`:
+    - In „Frag Livo“ steht der Zwischentext in der vorläufigen Nutzer-Blase.
+    - „Ich höre zu …“, „nichts gehört“ und „kein Mikrofon“ stehen in `#chatStatus`, nie in `#heard`.
+    - `prompt` wird dort nicht angezeigt.
+    - „Hey Livo“ unverändert.
+  - `app/app.js`, `understand()` in `askMode`:
+    - Zuerst die Nutzer-Blase, dann eine leere Livo-Blase als `#heard`, **bevor** `livoAnswer` läuft. Späte Antworten aus `w.later` landen so in derselben Blase.
+    - Gibt `livoAnswer` nichts zurück, verschwindet die leere Blase wieder.
+    - Getippter Text: Das Eingabefeld wird geleert.
+    - Name gesetzt: nur Platzhalter und `autocomplete`; der alte `.ask-intro`-Abgleich ist entfernt, alte Blasen bleiben.
+    - `.ask-src` und `.ask-add` hängen an der aktuellen Blase.
+    - Neu: `window.livoGo === "open"` zusammen mit `window.livoOffer` öffnet sofort das Formular (`openOffer`, wie der Knopf). `livoGo` wird vor und nach `livoAnswer` auf `null` gesetzt.
+  - `app/style.css`:
+    - `.chat …` nach der Vorlage, dazu: Höhe `calc(90dvh - 250px)` (Ersatz `90vh`), kein sichtbarer Balken, `overscroll-behavior: contain`
+    - Blasen mit `white-space: pre-line` (ein `\n` in Antworten wird zum Zeilenumbruch, praktisch für Listen) und `overflow-wrap: anywhere` (lange Wörter brechen um)
+    - vorläufige Blase blass (`.row.draft`)
+    - `.chat-status` klein und grau
+    - `.chatform .mic-s` mit eigenem, kleinerem Pulsieren (`pulse-s`, nicht bei reduzierter Bewegung)
+    - `.ask-src` und `.ask-add` passend in der hellblauen Blase
+  - Keine neuen Texte; `i18n.js` und `index.html` sind unverändert.
+
+- **Getestet** (Demo, Headless-Edge, höchstens 2 gleichzeitig):
+  - **Abläufe auf Deutsch: 30 von 30 Prüfungen bestanden.**
+    - erstes Öffnen ohne Namen: Namensfrage, gesprochen „Maria“; die vorläufige Blase wird fest, ohne doppelte Blase
+    - getippte Frage, Eingabefeld leer danach
+    - „nichts gehört“ und „kein Mikrofon“ nur in der Statuszeile
+    - Wissensfrage mit „Wikipedia“
+    - Fristenrechner mit Knopf
+    - „Ja“ mit `livoGo` öffnet das Formular („Vertrag kündigen / 2026-12-31“)
+    - späte Antwort landet in derselben Blase und scrollt mit
+    - Wetter ohne Ort: Livo fragt in der Blase nach dem Ort, die Antwort kommt in die neueste Blase
+    - 10 Fragen hintereinander: 21 Blasen, immer ganz unten, genau ein `#heard`
+    - Schließen und neu öffnen: nur der Hinweistext; im `localStorage` steht nichts vom Verlauf
+  - **Handybreite:** 360×640 und 390×844, alle 10 Sprachen, je 4 Fragen. Nichts steht seitlich über, Eingabe und „Abbrechen“ sind sichtbar, das Fenster scrollt nicht selbst (nur der Verlauf). Dazu ein sehr langes griechisches Wort und lange griechische Texte.
+  - **„Hey Livo“ gegen `main` verglichen (de und el):**
+    - HTML des Fensters gleich
+    - „Ich höre zu …“, Zwischentext, Formular nach Frist und Nachfrage „Wann?“ gleich
+    - Bildschirmfotos pixelgleich
+  - **Testreihen `ask-big` und `ask-when`:** 63 und 27 Fragen in 10 Sprachen, Ausgabe auf `main` und auf dem Zweig identisch, keine JS-Fehler.
+  - **Fotos:** `_docs/sprechblasen-ergebnis-de.png` und `-el.png` (390×844).
+
+- **Offen oder Hinweise für Rechner 2:**
+  1. **„Ja“ zum Formular:** `livoAnswer` setzt am Anfang `window.livoOffer = null` (vor dem Fristenrechner). Das Formular öffnet sich nur, wenn nach `livoAnswer` **beides** gesetzt ist: `livoGo === "open"` und `livoOffer`. `talk.js` muss das Angebot der vorigen Antwort also merken und wieder setzen. Im Test habe ich das so nachgestellt.
+  2. `.ask-intro` gibt es in „Frag Livo“ nicht mehr, der Hinweistext ist die erste Blase. Falls `talk.js` oder `greeting.js` darauf zugreift, bitte anpassen.
+  3. `chatLivo(text)` und `chatMe(text)` sind global. `talk.js` kann damit bei Bedarf eine zusätzliche Livo-Blase anlegen; sie wird dann `#heard`.
+  4. Unverändert aus `greeting.js`: Eine späte Antwort wird verworfen, wenn inzwischen schon wieder zugehört wird (`listening`).
+  5. In `index.html` beim Zusammenführen `app.js` und `style.css` hochzählen (`?v=`).
