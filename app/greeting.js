@@ -1010,6 +1010,9 @@
     // ("Soll ich dir zeigen, was heute ansteht?") stellt die angebotene Frage und geht dann ganz normal weiter
     var talk = null;
     try { talk = force && typeof livoTalk === "function" ? livoTalk(text, simple(text)) : null; } catch (e) { talk = null; }
+    // Gespräch oder angenommenes Angebot: eine offene Rückfrage "Für welchen Ort?" (weather.js) verfällt - sonst gilt
+    // "Ja" -> "Was steht heute an?" als Ortsname. "Warum?" und "Nochmal" (keep) beziehen sich noch auf die Rückfrage.
+    if (talk && !talk.keep && window.livoPlaces) livoPlaces.clear();
     if (talk && talk.ask) text = talk.ask;
     else if (talk && talk.t) {
       ++askNo; // eine noch laufende Wetterantwort überschreibt das nicht mehr

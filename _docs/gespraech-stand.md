@@ -41,7 +41,37 @@ Teil von Rechner 1: Sprechblasen auf Branch `sprechblasen` (Auftrag: `_docs/auft
   - 1 Antwort ist nur eine andere Uhrzeit (Bali).
   - Kein Fehler.
 
+## Zusammengeführt mit `sprechblasen` (22.12., Rechner 2)
+
+- `sprechblasen` (643b8fa, Rechner 1) in `gespraech` zusammengeführt, ohne Konflikte (Merge 51bc009).
+- Hinweise von Rechner 1 geprüft:
+  - Hinweis 1 („Ja“ öffnet das Formular): war in `greeting.js` schon so gebaut.
+  - Hinweis 2: `.ask-intro` wird außerhalb von `app.js` nirgends benutzt.
+  - Hinweis 5: `?v=` erhöht.
+- Neu dazu in `greeting.js`:
+  - Nach einer Gesprächsantwort oder einem angenommenen Angebot verfällt eine offene Rückfrage „Für welchen Ort?“ (`livoPlaces.clear()`).
+  - Vorher galt nach „Wird es heute regnen?“ → „Für welchen Ort?“ → „Mir geht's super“ → „Ja“ die Frage „Was steht heute an?“ als Ortsname („Diesen Ort finde ich nicht.“).
+  - Ausnahme: „Warum?“ und „Nochmal“.
+- `index.html`: app.js v=142, style.css v=135, greeting.js v=54.
+- **Tests im echten Fenster** (Sätze getippt, Demo, 390×844):
+  - 340 Gesprächssätze in 10 Sprachen: keine Probleme.
+    - Antwort immer in der neuesten Blase, genau ein `#heard`, Verlauf unten, Eingabefeld leer.
+    - Das Fenster selbst scrollt nicht.
+    - Keine JS-Fehler.
+  - „Ja bitte“ nach der Widerrufsfrist öffnet das Formular (de, en).
+  - Dazu 31 Sonderfälle:
+    - Name beim ersten Öffnen (de, el)
+    - Knopf „Erinnerung eintragen“
+    - Ortsfrage mit dem Fix
+    - „Sei still“ (Text steht da, wird nicht vorgelesen)
+    - späte Antworten in derselben Blase
+- **Regression mit 1904 Fragen:** gegenüber dem Stand vor dem Zusammenführen nur Uhrzeiten und Tageszeit-Grüße anders. Dazu 2 Ladezeit-Ausreißer, beim zweiten Lauf gleich.
+- **Wetter im Test:** von `localhost` aus „nicht erreichbar“. Der Wetterdienst antwortet nur heylivo.com; auf der echten Seite gilt das nicht.
+- **Schon vorher so (unverändert gegenüber `main`):**
+  - Englisch „Contract ends on 31 March, 3 months notice?“ wird nicht als Frist erkannt.
+  - „Wie lange ist ein Personalausweis gültig?“ nennt in der Demo den eigenen Eintrag statt Wikipedia.
+
 ## Noch offen
 
-- Rechner 1 pusht `sprechblasen` → zusammenführen, alles zusammen testen, `?v=` erhöhen (app.js, style.css, greeting, talk).
+- Erledigt: zusammengeführt und zusammen getestet (siehe oben).
 - Live erst nach OK.
