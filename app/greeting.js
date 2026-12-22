@@ -161,7 +161,17 @@
   // Chromes eigene Stimmen heißen nur nach der Sprache; diese sind weiblich.
   var GOOGLE_FEMALE = /^google (deutsch|us english|francais|italiano|nederlands|polski|portugues do brasil|espanol de estados unidos)$/;
   // ohne Akzente, klein; polnisches "ł" ist kein Akzent-Buchstabe und wird eigens zu "l" ("przyszłym" -> "przyszlym")
-  function plain(s) { return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/ł/g, "l"); }
+  function plain(s) { var p = String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/ł/g, "l"); return typeof LANG !== "undefined" && LANG === "de" ? deUml(p) : p; }
+  // Deutsch ohne Umlaut-Tasten getippt ("naechste Woche", "fuer morgen", "Zuerich"): ae/oe/ue gilt wie ä/ö/ü - nur in bekannten
+  // Wortstämmen und "fuer"/"fuers" als Wort. Nie überall: Steuer, aktuell, Michael, Fuerteventura, Uelzen bleiben, wie sie sind.
+  // keep = Umlaute schreiben (Fragetext am Anfang von livoAnswer: "In Zürich ist es …"), sonst ohne Akzent wie plain().
+  var DE_STEM = /naechst|faellig|spaet|frueh|aender|loesch|kuendig|rueck|woech|waehr|koenn|moecht|muess|duerf|pruef|laeuft|laeng|gueltig|taeg|jaehr|aerzt|aerger|aelter|gebuehr|fuehr|erklaer|zaehl|schluess|buech|gruen|glueck|gruess|schoen|haett|waere|muell|muede|hoer|moeg|noet|naeh|schaeft|maerz|tuev|ueber|uebung|uebrig|uebl|oesterreich|oeffn|tschuess|muench|koeln|duessel|zuerich|nuernberg|goetting|wuerzb|luebeck|tuebing|moenchengl/gi,
+    UML = { a: "ä", o: "ö", u: "ü", A: "Ä", O: "Ö", U: "Ü" };
+  function deUml(s, keep) {
+    function one(c) { return keep ? UML[c] : c.toLowerCase(); }
+    return String(s).replace(/(^|[^\p{L}])(f)(u)e(rs?)(?![\p{L}])/giu, function (m, a, f, u, r) { return a + f + one(u) + r; })
+      .replace(DE_STEM, function (m) { return m.replace(/([aouAOU])[eE]/, function (x, c) { return one(c); }); });
+  }
   // +1 = Frau, -1 = Mann, 0 = unbekannt
   function gender(name) {
     var n = plain(name), words = n.split(/[^a-z0-9Ͱ-Ͽ]+/);
@@ -999,6 +1009,7 @@
     if (l && l.n === my) { l.t = text; l.kind = k; }
   }
   function answerAll(text, force, spoken) {
+    if (typeof LANG !== "undefined" && LANG === "de") text = deUml(text, true); // "naechste Woche" wie "nächste Woche"
     window.livoSource = null; // Quelle einer Antwort aus der Wissensdatenbank (app.js zeigt den Link)
     window.livoOffer = null; // "Erinnerung eintragen" nur unter der Antwort, die es anbietet (notice.js)
     window.livoGo = null;
