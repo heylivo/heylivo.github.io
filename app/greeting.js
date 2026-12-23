@@ -1043,6 +1043,9 @@
     var my = ++askNo, w = null, help = null;
     // Fragen zur Bedienung und "Das geht leider nicht" (help.js) zuerst: "Kann ich einen Termin ändern?"
     try { help = force && typeof livoHelp === "function" ? livoHelp(text, simple(text)) : null; } catch (e) { help = null; }
+    // "Das geht leider nicht" (k "no", z. B. "Erzähl mir einen Witz"): erst in der Wissensdatenbank nach einer gelernten
+    // Antwort suchen (Unterhaltung, seit 23.12.2026) - sonst meldet wissenReply die Frage für den Montags-Ablauf
+    if (help && help.k === "no") { var learned = wissenReply(text); if (learned) { speak(null, learned); return learned; } }
     if (help) { kind = "help:" + help.k; speak(null, help.t); return help.t; }
     // Kündigen, Widerrufen, Zurückgeben, Stornieren (notice.js): "Bis wann muss ich meinen Handyvertrag kündigen?"
     var notice = null;
@@ -1051,7 +1054,7 @@
     // Wissensdatenbank (wissen.js) vor der Fristensuche - nur fast genaue Treffer zu allgemeinen Fragen:
     // "Wie lange ist ein Reisepass gültig?" (sonst nennt die Fristensuche den eigenen Reisepass)
     var sure = force ? wissenSure(text) : null;
-    if (sure) { kind = "wissen"; speak(null, sure); return sure; }
+    if (sure) { kind = window.livoKind === "talk" ? "talk" : "wissen"; speak(null, sure); return sure; } // Unterhaltung aus der Datenbank: "talk"
     // Reihenfolge: Reise (travel.js), Tag und Termine mit Wetter (day.js), Wetter (weather.js). Ein Fehler dort darf "Frag Livo" nie lahmlegen.
     if (force) ["livoTravel", "livoDay", "livoWeather"].some(function (f) {
       try { w = typeof window[f] === "function" ? window[f](text, simple(text)) : null; } catch (e) { w = null; }
@@ -1110,7 +1113,7 @@
   function wissenReply(text) {
     var r = null;
     try { r = askMode && window.livoWissen ? livoWissen.reply(text) : null; } catch (e) { r = null; }
-    if (r) kind = "wissen";
+    if (r) kind = window.livoKind === "talk" ? "talk" : "wissen";
     return r;
   }
   function wissenSure(text) {

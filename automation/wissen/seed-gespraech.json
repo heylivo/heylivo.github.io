@@ -1,0 +1,12 @@
+[
+  { "lang": "de", "fragen": ["Erzähl mir einen Witz", "Was ist dein Lieblingsessen?", "Magst du Musik?", "Hast du Hobbys?", "Ich habe Hunger", "Mir ist kalt", "Kannst du singen?", "Was ist der Sinn des Lebens?", "Wie hoch ist der Mount Everest?", "Wann hat meine Schwester Geburtstag?"] },
+  { "lang": "en", "fragen": ["Tell me a joke", "What's your favourite colour?", "Do you like music?", "I'm hungry"] },
+  { "lang": "el", "fragen": ["Πες μου ένα ανέκδοτο", "Ποιο είναι το αγαπημένο σου φαγητό;", "Σου αρέσει η μουσική;", "Πεινάω"] },
+  { "lang": "es", "fragen": ["Cuéntame un chiste", "¿Te gusta la música?"] },
+  { "lang": "fr", "fragen": ["Raconte-moi une blague"] },
+  { "lang": "it", "fragen": ["Raccontami una barzelletta"] },
+  { "lang": "nl", "fragen": ["Vertel eens een mop"] },
+  { "lang": "pl", "fragen": ["Opowiedz mi dowcip"] },
+  { "lang": "pt", "fragen": ["Conta-me uma anedota"] },
+  { "lang": "tr", "fragen": ["Bana bir fıkra anlat", "En sevdiğin renk ne?"] }
+]

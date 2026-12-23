@@ -6,6 +6,9 @@
 //   POST { neu: [...], erledigt: [ids] }  -> Einträge anlegen (live, pruefen oder keine), verarbeitete Fragen löschen
 //   POST { freigeben: [ids] }             -> wieder in die App ("/ok 12" im Übersichts-Issue, status = live)
 //   POST { loeschen: [ids] }              -> Einträge aus der App nehmen (status = geloescht)
+//   POST { aktualisieren: [{ id, status, frage, varianten, antwort, quelle }] } -> nur Einträge mit status keine: z. B.
+//        eine vorgemerkte Unterhaltungsfrage (quelle "gespraech") beantworten (status live) oder als erledigt markieren
+//        (quelle "gespraech:nein") - der monatliche Lauf .github/workflows/livo-gespraech.yml (seit 23.12.2026)
 // "Verify JWT" AUS (die Prüfung macht der Schlüssel). Tabellen: supabase/0023_livo_wissen.sql
 // @ts-nocheck
 
@@ -40,7 +43,7 @@ Deno.serve(async (req) => {
   if (req.method === 'GET' && url.searchParams.get('eintraege')) {
     // "keine Antwort" und nicht freigegebene Vorschläge nach 90 Tagen vergessen - dann kann der Ablauf die Frage neu versuchen
     await db.from('livo_wissen').delete().in('status', ['keine', 'pruefen']).lt('erstellt', new Date(Date.now() - 90 * 86400000).toISOString());
-    const { data, error } = await db.from('livo_wissen').select('id,lang,land,frage,varianten,status').limit(20000);
+    const { data, error } = await db.from('livo_wissen').select('id,lang,land,frage,varianten,status,quelle,erstellt').limit(20000);
     return error ? json({ error: error.message }, 500) : json({ eintraege: data });
   }
   if (req.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
@@ -82,6 +85,22 @@ Deno.serve(async (req) => {
     const { data, error } = await db.from('livo_wissen').update({ status: 'geloescht' }).in('id', ids).select('id');
     if (error) return json({ error: error.message }, 500);
     out.geloescht = (data ?? []).map((r) => r.id);
+  }
+  if (Array.isArray(body?.aktualisieren) && body.aktualisieren.length) {
+    const done: number[] = [];
+    for (const e of body.aktualisieren.slice(0, 200)) {
+      const id = Number(e?.id), status = e?.status === 'live' ? 'live' : 'keine';
+      if (!Number.isFinite(id)) continue;
+      const row: Record<string, unknown> = { status, quelle: e?.quelle ? text(e.quelle, 160) : null };
+      if (e?.frage) row.frage = text(e.frage, 200);
+      if (Array.isArray(e?.varianten)) row.varianten = e.varianten.slice(0, 20).map((v) => text(v, 200)).filter(Boolean);
+      if (e?.antwort !== undefined) row.antwort = text(e.antwort, 500);
+      if (status === 'live' && !row.antwort) continue; // ohne Antwort nie in die App
+      const { data, error } = await db.from('livo_wissen').update(row).eq('id', id).eq('status', 'keine').select('id');
+      if (error) return json({ error: error.message }, 500);
+      if (data && data.length) done.push(id);
+    }
+    out.aktualisiert = done;
   }
   return json(out);
 });

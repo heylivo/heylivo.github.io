@@ -118,8 +118,12 @@
     return rows && rows.l === l ? rows.list.filter(function (e) { return !e.land || e.land === c; }) : [];
   }
   function give(e, l) {
+    // Unterhaltung (quelle "gespraech", seit 23.12.2026 vom monatlichen Lauf geschrieben): keine Quelle zeigen,
+    // livoKind "talk" - dann antwortet "Warum?" (talk.js) "Einfach so …" statt "So steht es bei Wikipedia."
+    var talk = e.quelle === "gespraech";
+    root.livoKind = talk ? "talk" : "wissen";
     // short: was unter der Antwort steht (klein, seit 21.12.2026), label: voller Name für Bildschirmleser
-    root.livoSource = e.quelle ? { label: (SRC[l] || SRC.en) + ": " + e.quelle, short: /^Wikipedia/.test(e.quelle) ? "Wikipedia" : e.quelle, href: e.quelle_url || "" } : null;
+    root.livoSource = e.quelle && !talk ? { label: (SRC[l] || SRC.en) + ": " + e.quelle, short: /^Wikipedia/.test(e.quelle) ? "Wikipedia" : e.quelle, href: e.quelle_url || "" } : null;
     return e.antwort;
   }
 

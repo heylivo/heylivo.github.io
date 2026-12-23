@@ -1,0 +1,65 @@
+name: Livo-Gespräch (Frag Livo)
+
+# Einmal im Monat: Fragen zur Unterhaltung, die "Frag Livo" nicht beantworten konnte ("Erzähl mir einen Witz"), bekommen
+# eine kurze Antwort im Livo-Stil (automation/wissen/livo_wissen.mjs --gespraech). Der Montags-Ablauf livo-wissen.yml
+# merkt sie dafür vor. Kostenlos: ein größeres freies Sprachmodell (Qwen2.5 14B, Lizenz Apache 2.0) läuft hier im Ablauf
+# selbst (Ollama) - kein KI-Anbieter. Was die Prüfungen besteht, geht von selbst in die App; danach steht eine Übersicht
+# im Issue (Label "livo-wissen"), "/loeschen 12" nimmt eine Antwort wieder heraus (livo-wissen-befehle.yml).
+# Tut nichts, solange das Secret WISSEN_TOKEN fehlt. Das Protokoll ist öffentlich: Es zeigt keine Fragen der Nutzer.
+
+on:
+  schedule:
+    # am 1. jedes Monats um 04:00 UTC (06:00 in Griechenland, 05:00 in Deutschland)
+    - cron: "0 4 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+# nie gleichzeitig mit dem Montags-Ablauf (fällt der 1. auf einen Montag, wartet einer auf den anderen)
+concurrency:
+  group: livo-wissen
+  cancel-in-progress: false
+
+jobs:
+  gespraech:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      WISSEN_TOKEN: ${{ secrets.WISSEN_TOKEN }}
+      LIVO_TALK_MODEL: qwen2.5:14b
+    steps:
+      - name: Bereit?
+        id: ready
+        run: |
+          if [ -n "$WISSEN_TOKEN" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "Das Secret WISSEN_TOKEN fehlt noch - nichts zu tun."; echo "ok=false" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/checkout@v4
+        if: steps.ready.outputs.ok == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.ready.outputs.ok == 'true'
+        with:
+          node-version: "22"
+
+      # das 14B-Modell braucht rund 9 GB - vorinstallierte, hier unnötige Werkzeuge weg
+      - name: Platz schaffen
+        if: steps.ready.outputs.ok == 'true'
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - name: Ollama starten
+        if: steps.ready.outputs.ok == 'true'
+        run: |
+          mkdir -p ~/.ollama
+          docker run -d --name ollama -e OLLAMA_MAX_LOADED_MODELS=1 -p 127.0.0.1:11434:11434 -v ~/.ollama:/root/.ollama ollama/ollama:0.5.7
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:11434/api/tags > /dev/null && break; sleep 2; done
+          docker exec ollama ollama pull "$LIVO_TALK_MODEL"
+
+      - name: Unterhaltungsfragen beantworten
+        if: steps.ready.outputs.ok == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node automation/wissen/livo_wissen.mjs --gespraech
