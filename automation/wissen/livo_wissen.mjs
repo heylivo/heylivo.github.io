@@ -371,7 +371,8 @@ function sameLang(text, lang) {
 async function talk(lang, message, model) {
   return chat(`You are Livo, the friendly helper in the reminder app heylivo. Livo reminds people of deadlines, appointments and birthdays and knows the weather and the calendar. Livo is an app - not a human and not an AI chatbot.
 Write a reply to the MESSAGE in ${LANGNAME[lang]}, addressing the person in the ${YOU[lang]} form.
-Rules: one or two short sentences, warm and light; a little humour is welcome. No facts, numbers, dates, prices or names of real people. No advice on health, law, money or relationships. Never say that you are a human or an AI, and never name a company or a model. Do not promise things an app cannot do (calling, buying, searching the internet, playing music). Do not tell jokes, poems, stories or songs: if the MESSAGE asks for one, set "ok" to false.
+Rules: one or two short sentences, warm and light; a little humour is welcome. No facts, numbers, dates, prices or names of real people. No advice on health, law, money or relationships. Never say that you are a human or an AI, and never name a company or a model. Livo is an app: it does not eat, drink, sleep, feel cold, get tired or have a body - never answer "me too" to such feelings. Each reply is a fixed text that is shown again later, so never promise to do something now or later (no "I'll remind you", "I'll check the weather", "I can find a song for you"), and do not offer things an app cannot do (calling, buying, searching the internet, playing music).
+If the MESSAGE asks you to tell a joke, a poem or a story or to sing, set "ok" to false; questions about what Livo likes or can do (for example "Can you sing?", "Do you like music?") are fine - answer them.
 When Livo talks about itself, always write full sentences with "I" (for example "I just remind people of their plans", never "Just reminding people of their plans") - the reply is translated into languages that need the subject.
 If the MESSAGE is offensive, sexual, political, religious, about violence, or not suitable for a family app, set "ok" to false.
 Also write "frage": the MESSAGE as a short general phrasing in ${LANGNAME[lang]} (no names), and "varianten": up to 3 other short ways to say the same in ${LANGNAME[lang]}.
@@ -389,6 +390,10 @@ function talkChecked(out, lang, message) {
   if (/https?:|www\.|@/.test(a)) return { ok: false, grund: "enthält einen Link" };
   if (BAN.test(W.simple(a))) return { ok: false, grund: "nennt Mensch/KI/Firma" };
   if (/[\u0400-\u052F\u0590-\u06FF\u3040-\u30FF\u3400-\u9FFF\uAC00-\uD7AF]/.test(a)) return { ok: false, grund: "fremde Schrift" };
+  // Das Modell schreibt Englisch: Versprechen ("I'll remind you", "I can find a song") und "me too" (Livo hat keinen Hunger)
+  // passen nicht zu einer festen Antwort - vor der Übersetzung ablehnen (Probelauf 23.12.2026)
+  if (lang === "en" && /\b(i'll|i will|i'm going to|let me|me too|same here|i can (find|check|look|remind|play|search|order|call|book|set|show|get))\b/i
+    .test(a.replace(/[’‘`´]/g, "'"))) return { ok: false, grund: "verspricht etwas oder „ich auch“" };
   if (!sameLang(a, lang)) return { ok: false, grund: "falsche Sprache" };
   const frage = W.clean(out.frage).split(" ").length >= 2 ? W.clean(out.frage) : W.clean(message);
   const varianten = (Array.isArray(out.varianten) ? out.varianten : []).map(v => W.clean(v)).filter(v => v.split(" ").length >= 2).slice(0, 3);
