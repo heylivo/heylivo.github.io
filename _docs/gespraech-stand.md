@@ -75,3 +75,23 @@ Teil von Rechner 1: Sprechblasen auf Branch `sprechblasen` (Auftrag: `_docs/auft
 
 - Erledigt: zusammengeführt und zusammen getestet (siehe oben).
 - Live erst nach OK.
+
+## Monatliche Gesprächsantworten (Rechner 1, live seit 23.12.2026)
+
+Fragen zur Unterhaltung, die Frag Livo nicht beantworten kann ("Ich habe Hunger", "Bist du glücklich?"), bekommen
+einmal im Monat automatisch eine Antwort - kostenlos, ohne KI-Anbieter, ohne Zutun.
+
+- Montags (`livo-wissen.yml`): das kleine Modell (Qwen2.5 7B) sortiert jede Frage mit englischer Übersetzung (DeepL):
+  wissen / gespraech / persoenlich. Unterhaltung -> vorgemerkt (status keine, quelle `gespraech`). Witze -> nur als
+  erledigt vorgemerkt (`gespraech:witz`). Wissensfragen ohne Antwort -> Sicherheitsnetz `gespraech:vielleicht`.
+- Am 1. jedes Monats 04:00 UTC (`livo-gespraech.yml`, `--gespraech`): Qwen2.5 14B auf GitHub schreibt NUR Englisch;
+  DeepL (Funktion `wissen`, Aktion `uebersetzen`, Secret DEEPL_API_KEY) übersetzt Frage hin und Antwort zurück,
+  Griechisch und Türkisch über Deutsch ("du"). Prüfungen (`talkChecked`): ≤ 2 Sätze, keine Zahlen/Links/Emojis,
+  kein Mensch/KI/Firma, keine Versprechen ("I'll", "let me", "me too"), richtige Sprache, keine fremde Schrift,
+  Griechisch nie Sie-Form. Bestanden -> live (land null). Übersicht als Issue (Label livo-wissen), `/loeschen 12`.
+- Witze erzählt Livo nicht (Entscheidung 23.12.): die freien Modelle schreiben schwache Witze; die App antwortet
+  weiter "Das geht leider nicht" (help.js).
+- 7 Probeläufe am 23.12. (Issues #3-#9, Label livo-probe): erst Griechisch unbrauchbar, dann über Englisch + DeepL
+  fehlerfrei in allen Sprachen. Probe-Zweig gelöscht; Probelauf neu: `--probe` mit LIVO_TALK_MODELS,
+  LIVO_PROBE_LANGS, LIVO_PROBE_EXTRA (seed-gespraech.json).
+- Erster echter Monatslauf: 01.01.2027 06:00 griechischer Zeit (nur Fragen, die ab dem Montagslauf 28.12. vorgemerkt werden).
