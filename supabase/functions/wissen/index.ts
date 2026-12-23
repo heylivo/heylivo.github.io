@@ -9,6 +9,10 @@
 //   POST { aktualisieren: [{ id, status, frage, varianten, antwort, quelle }] } -> nur Einträge mit status keine: z. B.
 //        eine vorgemerkte Unterhaltungsfrage (quelle "gespraech") beantworten (status live) oder als erledigt markieren
 //        (quelle "gespraech:nein") - der monatliche Lauf .github/workflows/livo-gespraech.yml (seit 23.12.2026)
+//   POST { uebersetzen: { ziel: "el", texte: [...] } } -> { uebersetzt: [...] } über DeepL, für denselben Lauf: Das freie
+//        Modell schreibt nur Deutsch und Englisch gut (Probelauf 23.12.2026), die anderen Sprachen gehen über Deutsch.
+//        DeepL-Schlüssel wie bei der Funktion "translate" (Secret DEEPL_API_KEY, kostenloses Konto, mit Smart Menu geteilt);
+//        an DeepL geht nur der Text. Höchstens 10 Texte je Aufruf, je 300 Zeichen, 20 000 Zeichen pro Stunde.
 // "Verify JWT" AUS (die Prüfung macht der Schlüssel). Tabellen: supabase/0023_livo_wissen.sql
 // @ts-nocheck
 
@@ -17,6 +21,12 @@ import { createClient } from 'npm:@supabase/supabase-js@2';
 const db = createClient(Deno.env.get('SUPABASE_URL') ?? '', Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? '');
 const TOKEN = Deno.env.get('WISSEN_TOKEN') ?? '';
 const LANGS = ['de', 'en', 'el', 'es', 'fr', 'it', 'nl', 'pl', 'pt', 'tr'];
+const DEEPL_API_KEY = Deno.env.get('DEEPL_API_KEY') ?? '';
+const DEEPL_API_URL = DEEPL_API_KEY.endsWith(':fx') ? 'https://api-free.deepl.com/v2/translate' : 'https://api.deepl.com/v2/translate';
+// App-Sprache -> DeepL-Zielsprache (wie in "translate"); Französisch und Portugiesisch höflich wie in der App, sonst du
+const TARGET: Record<string, string> = { de: 'DE', en: 'EN-GB', el: 'EL', es: 'ES', fr: 'FR', it: 'IT', nl: 'NL', pl: 'PL', pt: 'PT-PT', tr: 'TR' };
+const FORMAL = new Set(['fr', 'pt']);
+let deeplUsed = { hour: 0, chars: 0 };
 
 function json(data: unknown, status = 200) {
   return new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json' } });
@@ -52,6 +62,39 @@ Deno.serve(async (req) => {
   try { body = await req.json(); } catch { return json({ error: 'Bad request.' }, 400); }
   const out: Record<string, unknown> = {};
 
+  if (body?.uebersetzen) {
+    const ziel = String(body.uebersetzen.ziel ?? '').toLowerCase();
+    const texte = Array.isArray(body.uebersetzen.texte) ? body.uebersetzen.texte.slice(0, 10).map((s) => text(s, 300)) : [];
+    if (!TARGET[ziel] || !texte.length || texte.some((s) => !s)) return json({ error: 'Bad request.' }, 400);
+    if (!DEEPL_API_KEY) return json({ error: 'Translation is not configured.' }, 503);
+    const hour = Math.floor(Date.now() / 3600000), chars = texte.reduce((n, s) => n + s.length, 0);
+    if (deeplUsed.hour !== hour) deeplUsed = { hour, chars: 0 };
+    if (deeplUsed.chars + chars > 20000) return json({ error: 'Too many translations.' }, 429);
+    deeplUsed.chars += chars;
+    try {
+      const res = await fetch(DEEPL_API_URL, {
+        method: 'POST',
+        headers: { Authorization: `DeepL-Auth-Key ${DEEPL_API_KEY}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          text: texte,
+          target_lang: TARGET[ziel],
+          // "prefer_": kennt DeepL die Anrede in einer Sprache nicht (Griechisch, Türkisch), gibt es keinen Fehler
+          formality: FORMAL.has(ziel) ? 'prefer_more' : 'prefer_less',
+          context: 'Short, friendly small talk between a person and Livo, the cheerful helper in a reminder app. Keep the name Livo.',
+          preserve_formatting: true
+        })
+      });
+      if (!res.ok) {
+        console.error('DeepL', res.status, await res.text().catch(() => ''));
+        return json({ error: `DeepL error ${res.status}` }, 502);
+      }
+      const data = await res.json();
+      return json({ uebersetzt: texte.map((s, i) => String(data?.translations?.[i]?.text ?? '')) });
+    } catch (e) {
+      console.error(e);
+      return json({ error: 'Translation failed.' }, 502);
+    }
+  }
   if (Array.isArray(body?.neu) && body.neu.length) {
     const rows = body.neu.slice(0, 200).map((e) => ({
       lang: LANGS.includes(e?.lang) ? e.lang : 'de',
