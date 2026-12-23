@@ -6,7 +6,7 @@
 //   POST { neu: [...], erledigt: [ids] }  -> Einträge anlegen (live, pruefen oder keine), verarbeitete Fragen löschen
 //   POST { freigeben: [ids] }             -> wieder in die App ("/ok 12" im Übersichts-Issue, status = live)
 //   POST { loeschen: [ids] }              -> Einträge aus der App nehmen (status = geloescht)
-//   POST { aktualisieren: [{ id, status, frage, varianten, antwort, quelle }] } -> nur Einträge mit status keine: z. B.
+//   POST { aktualisieren: [{ id, status, land, frage, varianten, antwort, quelle }] } -> nur Einträge mit status keine: z. B.
 //        eine vorgemerkte Unterhaltungsfrage (quelle "gespraech") beantworten (status live) oder als erledigt markieren
 //        (quelle "gespraech:nein") - der monatliche Lauf .github/workflows/livo-gespraech.yml (seit 23.12.2026)
 //   POST { uebersetzen: { ziel: "en", texte: [...] } } -> { uebersetzt: [...] } über DeepL, für beide Abläufe: Das freie
@@ -81,7 +81,10 @@ Deno.serve(async (req) => {
           target_lang: TARGET[ziel],
           // "prefer_": kennt DeepL die Anrede in einer Sprache nicht (Griechisch, Türkisch), gibt es keinen Fehler
           formality: FORMAL.has(ziel) ? 'prefer_more' : 'prefer_less',
-          context: 'Short, friendly small talk between a person and Livo, the cheerful helper in a reminder app. Keep the name Livo.',
+          // Ich-Form und Anrede einer einzelnen Person (Probelauf 23.12.2026: griechisch "Ντυθείτε" statt du, "υπενθυμίζει" statt ich)
+          context: 'Short, friendly small talk between one person and Livo, the cheerful helper in a reminder app. Livo always speaks ' +
+            'about itself in the first person ("I") and addresses the one person ' +
+            (FORMAL.has(ziel) ? 'politely (formal form).' : 'informally (familiar singular form, never the polite or plural form).') + ' Keep the name Livo.',
           preserve_formatting: true
         })
       });
@@ -136,6 +139,7 @@ Deno.serve(async (req) => {
       const id = Number(e?.id), status = e?.status === 'live' ? 'live' : 'keine';
       if (!Number.isFinite(id)) continue;
       const row: Record<string, unknown> = { status, quelle: e?.quelle ? text(e.quelle, 160) : null };
+      if (e?.land === null) row.land = null; // Unterhaltung gilt in jedem Land
       if (e?.frage) row.frage = text(e.frage, 200);
       if (Array.isArray(e?.varianten)) row.varianten = e.varianten.slice(0, 20).map((v) => text(v, 200)).filter(Boolean);
       if (e?.antwort !== undefined) row.antwort = text(e.antwort, 500);

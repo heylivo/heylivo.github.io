@@ -23,7 +23,9 @@
 // fehlerfrei (Probeläufe 23.12.2026: Deutsch mit kleinen Fehlern, Griechisch, Türkisch, Polnisch oft Unsinn) - Fragen in
 // den anderen Sprachen übersetzt DeepL ins Englische, das Modell antwortet auf Englisch, DeepL übersetzt zurück (über die
 // Server-Funktion "wissen", kostenloses DeepL-Konto), danach dieselben Prüfungen noch einmal. Auch zum Sortieren bekommt
-// das kleine Modell die Frage zusätzlich auf Englisch (sonst z. B. "Κάνει κρύο" als Wissensfrage).
+// das kleine Modell die Frage zusätzlich auf Englisch, dazu Beispiele. Sicherheitsnetz, falls es trotzdem falsch
+// sortiert ("Κάνει κρύο" als Wissensfrage): Wissensfragen ohne sichere Antwort kommen ebenfalls in den Monatslauf
+// (quelle "gespraech:vielleicht") - echte Wissensfragen lehnt das Gesprächsmodell dort ab (keine Fakten).
 // Witze erzählt Livo nicht (Entscheidung 23.12.2026: die freien Modelle schreiben schwache Witze) - Witzfragen merkt der
 // Ablauf nur als erledigt vor (quelle "gespraech:witz"); die App antwortet weiter "Das geht leider nicht" (app/help.js).
 //
@@ -46,7 +48,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", ".
 const ARGS = new Set(process.argv.slice(2));
 const DRY = ARGS.has("--dry"), SEED = ARGS.has("--seed"), TALK = ARGS.has("--gespraech"), PROBE = ARGS.has("--probe");
 const TALK_MODEL = process.env.LIVO_TALK_MODEL || "qwen2.5:14b";
-const TALK_MAX = Number(process.env.GESPRAECH_MAX || 40); // Unterhaltungsfragen je Monatslauf (je etwa 1 Minute)
+const TALK_MAX = Number(process.env.GESPRAECH_MAX || 60); // Unterhaltungsfragen je Monatslauf (je etwa 1 Minute)
 const FN = process.env.WISSEN_URL || "https://fkhngrvqxlpqxpllrnoj.supabase.co/functions/v1/wissen";
 const TOKEN = process.env.WISSEN_TOKEN || "";
 const OLLAMA = process.env.OLLAMA_URL || "http://127.0.0.1:11434";
@@ -158,7 +160,7 @@ async function chat(system, user, model = MODEL, temperature = 0) {
 // macht wikipedia()). art: wissen | gespraech (Unterhaltung, für den Monatslauf) | persoenlich (wird nicht gespeichert)
 async function suggest(lang, question, land, english = null) {
   const out = await chat(`You sort a message that someone typed into "Frag Livo", the helper of the reminder app heylivo, and help to find Wikipedia articles.
-"art" is "wissen" if it is a factual question that an encyclopedia can answer; "gespraech" if it is small talk: greetings, feelings, jokes, compliments, wishes, or questions about Livo itself (what Livo likes, does, thinks); "persoenlich" if it is about the person's own data, appointments, contacts or private matters, or if it is not a real message.
+"art" is "wissen" if it is a factual question that an encyclopedia can answer; "gespraech" if it is small talk: greetings, how the person feels or what state they are in ("I'm hungry", "I'm cold", "it's cold", "I'm tired", "I'm bored", "I'm happy"), jokes, compliments, wishes, or questions about Livo itself (what Livo likes, does, thinks); "persoenlich" only if it asks about the person's own data - their appointments, deadlines, contacts, documents or the birthdays of people they know - or if it is not a real message.
 For "wissen", name up to 3 titles of articles on ${lang}.wikipedia.org, written as on that Wikipedia in ${LANGNAME[lang]}, that most likely contain the answer${land ? ` (the person asking lives in the country with the ISO code ${land})` : ""}. Otherwise return an empty list.
 Sort by the meaning of the MESSAGE; "IN ENGLISH" is a translation of it.
 Return only JSON: {"art": "wissen", "suche": ["title", "title"]}`, `MESSAGE: ${question}` + (english && english !== question ? `\nIN ENGLISH: ${english}` : ""));
@@ -297,7 +299,8 @@ async function main() {
       // keine sichere Antwort: merken (nicht öffentlich, nach 90 Tagen gelöscht und neu versucht), damit dieselbe
       // Frage nicht jede Woche wieder läuft - möglichst allgemein formuliert (vom Sprachmodell), sonst gekürzt
       const frage = (out && W.clean(out.frage).split(" ").length >= 2 ? W.clean(out.frage) : W.clean(q)) || W.clean(q);
-      neu.push({ lang: g.lang, land: g.land, frage, varianten: [], antwort: "", status: "keine" });
+      // Sicherheitsnetz: vielleicht doch Unterhaltung (falsch sortiert) - der Monatslauf versucht es, ohne Fakten
+      neu.push({ lang: g.lang, land: g.land, frage, varianten: [], antwort: "", status: "keine", quelle: "gespraech:vielleicht" });
       existing.push({ lang: g.lang, land: g.land, frage: q, varianten: [], status: "keine" });
       stats.keine++;
     }
@@ -369,6 +372,7 @@ async function talk(lang, message, model) {
   return chat(`You are Livo, the friendly helper in the reminder app heylivo. Livo reminds people of deadlines, appointments and birthdays and knows the weather and the calendar. Livo is an app - not a human and not an AI chatbot.
 Write a reply to the MESSAGE in ${LANGNAME[lang]}, addressing the person in the ${YOU[lang]} form.
 Rules: one or two short sentences, warm and light; a little humour is welcome. No facts, numbers, dates, prices or names of real people. No advice on health, law, money or relationships. Never say that you are a human or an AI, and never name a company or a model. Do not promise things an app cannot do (calling, buying, searching the internet, playing music). Do not tell jokes, poems, stories or songs: if the MESSAGE asks for one, set "ok" to false.
+When Livo talks about itself, always write full sentences with "I" (for example "I just remind people of their plans", never "Just reminding people of their plans") - the reply is translated into languages that need the subject.
 If the MESSAGE is offensive, sexual, political, religious, about violence, or not suitable for a family app, set "ok" to false.
 Also write "frage": the MESSAGE as a short general phrasing in ${LANGNAME[lang]} (no names), and "varianten": up to 3 other short ways to say the same in ${LANGNAME[lang]}.
 Return only JSON: {"ok": true, "frage": "...", "varianten": ["..."], "antwort": "..."}`, `MESSAGE: ${message}`, model, 0.4);
@@ -424,7 +428,9 @@ async function gespraech() {
   if (!all) { log("Einträge konnten nicht geladen werden."); process.exit(1); }
   // vorgemerkte Unterhaltungsfragen der letzten 40 Tage (monatlich - jede Frage kommt so einmal dran)
   const since = Date.now() - 40 * 86400000;
-  const todo = all.filter(e => e.status === "keine" && e.quelle === "gespraech" && (!e.erstellt || Date.parse(e.erstellt) >= since)).slice(0, TALK_MAX);
+  // zuerst die als Unterhaltung sortierten, dann das Sicherheitsnetz (Wissensfragen ohne Antwort)
+  const todo = all.filter(e => e.status === "keine" && ["gespraech", "gespraech:vielleicht"].includes(e.quelle) && (!e.erstellt || Date.parse(e.erstellt) >= since))
+    .sort((a, b) => (a.quelle === "gespraech" ? 0 : 1) - (b.quelle === "gespraech" ? 0 : 1)).slice(0, TALK_MAX);
   const known = all.filter(e => e.status === "live" && e.quelle === "gespraech");
   const upd = [], live = [], stats = { live: 0, nein: 0, doppelt: 0, offen: 0, witz: 0 };
   for (const e of todo) {
@@ -434,7 +440,7 @@ async function gespraech() {
     const r = await talkAny(e.lang, e.frage, TALK_MODEL);
     if (r.grund === FAIL) { stats.offen++; continue; } // DeepL nicht erreichbar: nächsten Monat noch einmal
     if (r.ok) {
-      upd.push({ id: e.id, status: "live", frage: r.frage, varianten: r.varianten, antwort: r.antwort, quelle: "gespraech" });
+      upd.push({ id: e.id, status: "live", land: null, frage: r.frage, varianten: r.varianten, antwort: r.antwort, quelle: "gespraech" });
       live.push({ id: e.id, lang: e.lang, frage: r.frage, antwort: r.antwort, englisch: r.englisch });
       known.push({ lang: e.lang, frage: r.frage, varianten: r.varianten });
       stats.live++;
@@ -456,6 +462,9 @@ async function probe() {
   if (!(await getJSON(OLLAMA + "/api/tags"))) { log("Ollama ist nicht erreichbar:", OLLAMA); process.exit(1); }
   const seed = JSON.parse(fs.readFileSync(path.join(ROOT, "automation/wissen/seed-gespraech.json"), "utf8"));
   const qs = []; for (const g of seed) for (const q of g.fragen) qs.push({ lang: g.lang, q });
+  // nur bestimmte Sprachen (LIVO_PROBE_LANGS="el") und/oder Fragen (LIVO_PROBE_EXTRA="Mir ist kalt|Ich habe Hunger")
+  const langs = (process.env.LIVO_PROBE_LANGS || "").split(",").filter(Boolean), extra = (process.env.LIVO_PROBE_EXTRA || "").split("|").filter(Boolean);
+  if (langs.length || extra.length) qs.splice(0, qs.length, ...qs.filter(x => langs.includes(x.lang) || extra.includes(x.q)));
   const models = (process.env.LIVO_TALK_MODELS || TALK_MODEL).split(",").map(s => s.trim()).filter(Boolean);
   for (const x of qs) x.art = isJoke(x.q) ? "witz" : (await suggest(x.lang, x.q, null, await toEnglish(x.lang, x.q))).art; // wie am Montag
   for (const m of models) for (const x of qs) {

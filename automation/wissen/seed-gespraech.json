@@ -3,10 +3,10 @@
   { "lang": "en", "fragen": ["Tell me a joke", "What's your favourite colour?", "Do you like music?", "I'm hungry"] },
   { "lang": "el", "fragen": ["Πες μου ένα ανέκδοτο", "Ποιο είναι το αγαπημένο σου φαγητό;", "Σου αρέσει η μουσική;", "Πεινάω", "Κάνει κρύο", "Είμαι κουρασμένος", "Μπορείς να τραγουδήσεις;", "Τι κάνεις το Σαββατοκύριακο;", "Είσαι χαρούμενος;"] },
   { "lang": "es", "fragen": ["Cuéntame un chiste", "¿Te gusta la música?"] },
-  { "lang": "fr", "fragen": ["Raconte-moi une blague"] },
+  { "lang": "fr", "fragen": ["Raconte-moi une blague", "J'ai froid"] },
   { "lang": "it", "fragen": ["Raccontami una barzelletta"] },
   { "lang": "nl", "fragen": ["Vertel eens een mop", "Ik heb het koud"] },
   { "lang": "pl", "fragen": ["Opowiedz mi dowcip", "Jestem głodny"] },
-  { "lang": "pt", "fragen": ["Conta-me uma anedota"] },
+  { "lang": "pt", "fragen": ["Conta-me uma anedota", "Estou cansado"] },
   { "lang": "tr", "fragen": ["Bana bir fıkra anlat", "En sevdiğin renk ne?", "Canım sıkılıyor"] }
 ]
