@@ -398,9 +398,12 @@ function talkChecked(out, lang, message) {
   if (/[\u0400-\u052F\u0590-\u06FF\u3040-\u30FF\u3400-\u9FFF\uAC00-\uD7AF]/.test(a)) return { ok: false, grund: "fremde Schrift" };
   // Das Modell schreibt Englisch: Versprechen ("I'll remind you", "I can find a song") und "me too" (Livo hat keinen Hunger)
   // passen nicht zu einer festen Antwort - vor der Übersetzung ablehnen (Probelauf 23.12.2026)
-  if (lang === "en" && /\b(i'll|i will|i'm going to|let me|me too|same here|i can (find|check|look|remind|play|search|order|call|book|set|show|get)|help you (remember|find|check|get|keep track)|remind you when)\b/i
+  if (lang === "en" && /\b(i'll|i will|i'm going to|let me|me too|same here|i can (find|check|look|remind|play|search|order|call|book|set|show|get)|help(ing)? you (remember|find|check|get|keep track|not forget)|remind you when|remember when to)\b/i
     .test(a.replace(/[’‘`´]/g, "'"))) return { ok: false, grund: "verspricht etwas oder „ich auch“" };
   if (!sameLang(a, lang)) return { ok: false, grund: "falsche Sprache" };
+  // Griechisch: Livo duzt wie die App - nie "σας" (nach simple() "σασ") oder die Mehrzahl-/Sie-Form ("Ντυθείτε", "μείνετε",
+  // "πάρτε", "είστε")
+  if (lang === "el" && /(^|\s)σασ(\s|$)|\S(ετε|ειτε|ατε|αστε|ηστε|ειστε|ξτε|ψτε|στε|ντε|ρτε)(\s|$)/.test(W.simple(a))) return { ok: false, grund: "Sie-Form" };
   const frage = W.clean(out.frage).split(" ").length >= 2 ? W.clean(out.frage) : W.clean(message);
   const varianten = (Array.isArray(out.varianten) ? out.varianten : []).map(v => W.clean(v)).filter(v => v.split(" ").length >= 2).slice(0, 3);
   return { ok: true, frage: frage || W.clean(message), varianten, antwort: a };
@@ -420,6 +423,7 @@ async function toEnglish(lang, q) {
   return t ? t[0] : null;
 }
 const FAIL = "Übersetzung fehlgeschlagen";
+const VIA_DE = new Set(["el", "tr"]);
 // Das große Modell schreibt nur Englisch; alle anderen Sprachen gehen über DeepL hin und zurück
 async function talkAny(lang, message, model) {
   if (lang === "en") return talkChecked(await talk("en", message, model), "en", message);
@@ -427,7 +431,10 @@ async function talkAny(lang, message, model) {
   if (!q) return { ok: false, grund: FAIL };
   const r = talkChecked(await talk("en", q, model), "en", q);
   if (!r.ok) return r;
-  const t = await deepl([r.antwort, r.frage, ...r.varianten], lang);
+  // Griechisch und Türkisch: DeepL hat dort keine Einstellung für die Anrede ("you" ergab mal "Ντύσου", mal "Ντυθείτε") -
+  // über Deutsch mit "du" bleibt sie vertraut
+  const texte = [r.antwort, r.frage, ...r.varianten], de = VIA_DE.has(lang) ? await deepl(texte, "de") : null;
+  const t = VIA_DE.has(lang) ? de && await deepl(de, lang) : await deepl(texte, lang);
   if (!t) return { ok: false, grund: FAIL, englisch: r.antwort };
   const c = talkChecked({ ok: true, antwort: t[0], frage: t[1], varianten: t.slice(2) }, lang, message);
   return c.ok ? { ...c, englisch: r.antwort } : { ...c, grund: `nach der Übersetzung: ${c.grund}`, englisch: r.antwort };
