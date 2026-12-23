@@ -69,8 +69,9 @@
   function hi(hour) {
     var h = say().hi[hour >= 5 && hour < 12 ? 0 : hour >= 12 && hour < 18 ? 1 : hour >= 18 && hour < 22 ? 2 : 3], n = "";
     try { n = window.livoName && livoName.call ? livoName.call() : ""; } catch (e) { n = ""; }
-    // Griechisch ohne Zeichen zwischen Gruß und Name: "Γεια σου Γιώργο!", "Καλημέρα Γιώργο!" (23.12.2026; vorher "Γεια σου! Γιώργο!")
-    if (n && LANG === "el") return h.replace(/!$/, "") + " " + n + "!";
+    // Griechisch und Deutsch ohne Zeichen zwischen Gruß und Name: "Γεια σου Γιώργο!", "Guten Morgen George!" (23.12.2026) -
+    // beim Komma machte die Stimme eine Pause, das klang abgehackt bzw. langgezogen (Griechisch vorher "Γεια σου! Γιώργο!")
+    if (n && (LANG === "el" || LANG === "de")) return h.replace(/!$/, "") + " " + n + "!";
     return n ? h.replace(/(\s?)!$/, ", " + n + "$1!") : h;
   }
   // "09:30" -> "um 9:30", "10:00" -> "um 10 Uhr", englisch "at 2:30 p.m." / "at 2 p.m."
