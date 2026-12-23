@@ -34,7 +34,7 @@
       add: "Erinnerung eintragen", tCancel: "Vertrag kündigen", tWd: "Widerruf Online-Kauf"
     },
     en: {
-      c: /cancel|terminate|notice period|give notice|get out of (my|the|a) (contract|plan|subscription)/, w: /withdraw|return (it|them|the|my|this)|send (it|them) back|returns? window/, b: /(cancel|cancellation) (\S+ )*(booking|reservation|hotel|flight|trip)|free cancellation/,
+      c: /cancel|terminate|notice period|give notice|(months?|weeks?|days?)'? notice|notice of \S+ (months?|weeks?|days?)|get out of (my|the|a) (contract|plan|subscription)/, w: /withdraw|return (it|them|the|my|this)|send (it|them) back|returns? window/, b: /(cancel|cancellation) (\S+ )*(booking|reservation|hotel|flight|trip)|free cancellation/,
       end: /ends?(\s|$)|ending|expires?|runs? out|end date/, now: /cancel (\S+ )*(today|now)|(today|now) (\S+ )*cancel/, got: /received|arrived|delivered|got (it|them)/,
       um: /^months?$/, uw: /^weeks?$/, ud: /^days?$/, one: "a an one", nums: "two:2 three:3 four:4 six:6 twelve:12 fourteen:14 thirty:30",
       stop: "cancel cancelling canceling cancellation terminate notice period give withdraw withdrawal return returns send back when until by latest have do does must can could need the a my contract contracts plan subscription today now online ordered bought received goods it them which what whats",
@@ -52,10 +52,10 @@
       add: "Add reminder", tCancel: "Cancel contract", tWd: "Withdraw online purchase"
     },
     el: {
-      c: /ακυρω|καταγγελ|διακοπ\S* (\S+ )*συμβολαι|λυση (\S+ )*συμβολαι/, w: /υπαναχωρ|επιστροφ|επιστρεψ|να (το |τα )?γυρισ/, b: /ακυρωσ\S* (\S+ )*(κρατησ|ξενοδοχει|πτησ)|δωρεαν ακυρωσ/,
+      c: /ακυρω|καταγγελ|διακοπ\S* (\S+ )*συμβολαι|λυση (\S+ )*συμβολαι|(μην|εβδομαδ|ημερ)\S* (\S+ )?προειδοποιησ|προειδοποιησ\S* (\S+ ){0,2}(μην|εβδομαδ|ημερ)/, w: /υπαναχωρ|επιστροφ|επιστρεψ|να (το |τα )?γυρισ/, b: /ακυρωσ\S* (\S+ )*(κρατησ|ξενοδοχει|πτησ)|δωρεαν ακυρωσ/,
       end: /ληγει|ληξη|τελειωνει|(^|\s)τελος(\s|$)/, now: /(σημερα|τωρα) (\S+ )*(ακυρω|καταγγ)|(ακυρω|καταγγ)\S* (\S+ )*(σημερα|τωρα)/, got: /παρελαβ|ηρθε|ηρθαν|παραδοθ/,
       um: /^μην(α|ες|ας|ων)$/, uw: /^(ε?βδομαδ(α|ες|ων))$/, ud: /^η?μερ(α|ες|ων)$/, one: "ενα ενας μια μιας", nums: "δυο:2 τρεις:3 τρια:3 τεσσερις:4 εξι:6 δωδεκα:12 δεκατεσσερις:14 τριαντα:30",
-      stop: "ακυρωση ακυρωσω ακυρωνω καταγγελια καταγγειλω καταγγελιας προθεσμια προθεσμιας υπαναχωρηση επιστροφη επιστρεψω μεχρι ποτε πρεπει να μπορω το τη την του της τον μου ο η συμβολαιο συμβολαια σημερα τωρα online παρηγγειλα αγορασα παρελαβα ποια ποιες ποιο ποιος ποιους τι",
+      stop: "προειδοποιηση προειδοποιησης ακυρωση ακυρωσω ακυρωνω καταγγελια καταγγειλω καταγγελιας προθεσμια προθεσμιας υπαναχωρηση επιστροφη επιστρεψω μεχρι ποτε πρεπει να μπορω το τη την του της τον μου ο η συμβολαιο συμβολαια σημερα τωρα online παρηγγειλα αγορασα παρελαβα ποια ποιες ποιο ποιος ποιους τι",
       m: ["1 μήνας", "{k} μήνες"], wk: ["1 εβδομάδα", "{k} εβδομάδες"], dy: ["1 ημέρα", "{k} ημέρες"],
       calcEnd: "Αν το συμβόλαιο λήγει {end} και η προθεσμία καταγγελίας είναι {n}, η καταγγελία πρέπει να φτάσει στον πάροχο το αργότερο {last}.",
       calcNow: "Αν κάνεις καταγγελία σήμερα και η προθεσμία είναι {n}, το συμβόλαιο λήγει {end}.",
@@ -70,7 +70,7 @@
       add: "Πρόσθεσε υπενθύμιση", tCancel: "Καταγγελία συμβολαίου", tWd: "Υπαναχώρηση από αγορά online"
     },
     es: {
-      c: /cancelar|dar(me|se)? de baja|rescindir|preaviso/, w: /desistimiento|desistir|devolver|devolucion|devuelvo/, b: /cancel\S* (\S+ )*(reserva|hotel|vuelo)|cancelacion gratuita/,
+      c: /cancelar|dar(me|se)? de baja|rescindir|preaviso|plazo (de )?(cancelacion|rescision|baja)/, w: /desistimiento|desistir|devolver|devolucion|devuelvo/, b: /cancel\S* (\S+ )*(reserva|hotel|vuelo)|cancelacion gratuita/,
       end: /vence|termina|finaliza|acaba|caduca/, now: /(hoy|ahora) (\S+ )*(cancel|baja)|(cancelo|me doy de baja) (\S+ )*(hoy|ahora)/, got: /recibi|recibido|llego|llegaron|entregad/,
       um: /^mes(es)?$/, uw: /^semanas?$/, ud: /^dias?$/, one: "un una uno", nums: "dos:2 tres:3 cuatro:4 seis:6 doce:12 catorce:14 treinta:30",
       stop: "cancelar cancelo cancelacion baja dar darme rescindir preaviso plazo desistir desistimiento devolver devolucion hasta cuando debo tengo que puedo como muy tarde el la los las mi mis del de contrato contratos hoy ahora online pedi compre recibi que cuales cual",
@@ -178,10 +178,10 @@
       add: "Adicionar lembrete", tCancel: "Cancelar contrato", tWd: "Desistir de compra online"
     },
     tr: {
-      c: /iptal|fesih|feshet|sozlesme\S* (\S+ )*(bitir|sonlandir)/, w: /cayma|cayabil|iade|geri gonder|geri ver/, b: /(rezervasyon|otel|ucus)\S* (\S+ )*iptal|ucretsiz iptal/,
+      c: /iptal|fesih|feshet|ihbar (sure|onel)|sozlesme\S* (\S+ )*(bitir|sonlandir)/, w: /cayma|cayabil|iade|geri gonder|geri ver/, b: /(rezervasyon|otel|ucus)\S* (\S+ )*iptal|ucretsiz iptal/,
       end: /bitiyor|biter|sona er|doluyor|bitis/, now: /(bugun|simdi) (\S+ )*(iptal|feshed|fesih)|(iptal|feshed)\S* (\S+ )*(bugun|simdi)/, got: /teslim al|geldi|ulasti/,
       um: /^ay(lik)?$/, uw: /^hafta(lik)?$/, ud: /^gun(luk)?$/, one: "bir", nums: "iki:2 uc:3 dort:4 alti:6 on iki:12 on dort:14 otuz:30",
-      stop: "iptal fesih feshet feshetmem feshetmeliyim fesih suresi cayma iade en gec ne zaman kadar mi mı benim bu sozlesme sozlesmem sozlesmeyi bugun simdi online siparis aldim hangi hangileri neler",
+      stop: "ihbar iptal fesih feshet feshetmem feshetmeliyim fesih suresi cayma iade en gec ne zaman kadar mi mı benim bu sozlesme sozlesmem sozlesmeyi bugun simdi online siparis aldim hangi hangileri neler",
       m: ["1 ay", "{k} ay"], wk: ["1 hafta", "{k} hafta"], dy: ["1 gün", "{k} gün"],
       calcEnd: "Sözleşme {endD} tarihinde bitiyorsa ve fesih süresi {n} ise, fesih bildirimin en geç {lastD} tarihinde firmaya ulaşmalı.",
       calcNow: "Bugün feshedersen ve fesih süresi {n} ise, sözleşme {endD} tarihinde sona erer.",

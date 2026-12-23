@@ -68,7 +68,7 @@ Teil von Rechner 1: Sprechblasen auf Branch `sprechblasen` (Auftrag: `_docs/auft
 - **Regression mit 1904 Fragen:** gegenüber dem Stand vor dem Zusammenführen nur Uhrzeiten und Tageszeit-Grüße anders. Dazu 2 Ladezeit-Ausreißer, beim zweiten Lauf gleich.
 - **Wetter im Test:** von `localhost` aus „nicht erreichbar“. Der Wetterdienst antwortet nur heylivo.com; auf der echten Seite gilt das nicht.
 - **Schon vorher so (unverändert gegenüber `main`):**
-  - Englisch „Contract ends on 31 March, 3 months notice?“ wird nicht als Frist erkannt.
+  - ~~Englisch „Contract ends on 31 March, 3 months notice?“ wird nicht als Frist erkannt.~~ Behoben am 23.12. (Rechner 1, `app/notice.js`): Englisch „3 months notice“ / „notice of 3 months“, Griechisch „3 μήνες προειδοποίηση“, Spanisch „plazo de cancelación“, Türkisch „ihbar süresi“ zählen jetzt als Kündigungsfrist.
   - „Wie lange ist ein Personalausweis gültig?“ nennt in der Demo den eigenen Eintrag statt Wikipedia.
 
 ## Noch offen
