@@ -69,7 +69,8 @@
   function hi(hour) {
     var h = say().hi[hour >= 5 && hour < 12 ? 0 : hour >= 12 && hour < 18 ? 1 : hour >= 18 && hour < 22 ? 2 : 3], n = "";
     try { n = window.livoName && livoName.call ? livoName.call() : ""; } catch (e) { n = ""; }
-    if (n && LANG === "el") return h + " " + n + "!"; // Griechisch mit Ausrufezeichen statt Komma: "Γεια σου! Γιώργο!" (21.12.2026)
+    // Griechisch ohne Zeichen zwischen Gruß und Name: "Γεια σου Γιώργο!", "Καλημέρα Γιώργο!" (23.12.2026; vorher "Γεια σου! Γιώργο!")
+    if (n && LANG === "el") return h.replace(/!$/, "") + " " + n + "!";
     return n ? h.replace(/(\s?)!$/, ", " + n + "$1!") : h;
   }
   // "09:30" -> "um 9:30", "10:00" -> "um 10 Uhr", englisch "at 2:30 p.m." / "at 2 p.m."
