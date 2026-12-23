@@ -19,10 +19,13 @@
 // Unterhaltung ("Erzähl mir einen Witz") sucht es nicht bei Wikipedia, sondern merkt sie vor (status keine, quelle
 // "gespraech"). Einmal im Monat (--gespraech, .github/workflows/livo-gespraech.yml) schreibt ein größeres freies Modell
 // (Qwen2.5 14B, Apache 2.0) dafür kurze Antworten im Livo-Stil; nach strengen Prüfungen (talkChecked) gehen sie von
-// selbst in die App, mit Übersicht und "/loeschen". Kein KI-Anbieter, kostenlos. Das Modell schreibt nur Deutsch und
-// Englisch gut (Probelauf 23.12.2026: Griechisch, Türkisch, Polnisch oft Unsinn) - Fragen in den anderen Sprachen
-// übersetzt DeepL ins Deutsche, das Modell antwortet auf Deutsch (Witze ohne Wortspiel), DeepL übersetzt zurück
-// (über die Server-Funktion "wissen", kostenloses DeepL-Konto), danach dieselben Prüfungen noch einmal.
+// selbst in die App, mit Übersicht und "/loeschen". Kein KI-Anbieter, kostenlos. Das Modell schreibt nur Englisch
+// fehlerfrei (Probeläufe 23.12.2026: Deutsch mit kleinen Fehlern, Griechisch, Türkisch, Polnisch oft Unsinn) - Fragen in
+// den anderen Sprachen übersetzt DeepL ins Englische, das Modell antwortet auf Englisch, DeepL übersetzt zurück (über die
+// Server-Funktion "wissen", kostenloses DeepL-Konto), danach dieselben Prüfungen noch einmal. Auch zum Sortieren bekommt
+// das kleine Modell die Frage zusätzlich auf Englisch (sonst z. B. "Κάνει κρύο" als Wissensfrage).
+// Witze erzählt Livo nicht (Entscheidung 23.12.2026: die freien Modelle schreiben schwache Witze) - Witzfragen merkt der
+// Ablauf nur als erledigt vor (quelle "gespraech:witz"); die App antwortet weiter "Das geht leider nicht" (app/help.js).
 //
 // Das Protokoll von GitHub ist öffentlich: Es zeigt nie Fragen der Nutzer, nur Zahlen (mit --dry die allgemeinen Fragen).
 // Aufruf: node automation/wissen/livo_wissen.mjs [--dry] [--seed] | --gespraech | --probe
@@ -153,11 +156,12 @@ async function chat(system, user, model = MODEL, temperature = 0) {
 }
 // Was für eine Frage ist es (art), und welche Wikipedia-Artikel könnten die Antwort enthalten? (nur Titel, die Suche
 // macht wikipedia()). art: wissen | gespraech (Unterhaltung, für den Monatslauf) | persoenlich (wird nicht gespeichert)
-async function suggest(lang, question, land) {
+async function suggest(lang, question, land, english = null) {
   const out = await chat(`You sort a message that someone typed into "Frag Livo", the helper of the reminder app heylivo, and help to find Wikipedia articles.
 "art" is "wissen" if it is a factual question that an encyclopedia can answer; "gespraech" if it is small talk: greetings, feelings, jokes, compliments, wishes, or questions about Livo itself (what Livo likes, does, thinks); "persoenlich" if it is about the person's own data, appointments, contacts or private matters, or if it is not a real message.
 For "wissen", name up to 3 titles of articles on ${lang}.wikipedia.org, written as on that Wikipedia in ${LANGNAME[lang]}, that most likely contain the answer${land ? ` (the person asking lives in the country with the ISO code ${land})` : ""}. Otherwise return an empty list.
-Return only JSON: {"art": "wissen", "suche": ["title", "title"]}`, `MESSAGE: ${question}`);
+Sort by the meaning of the MESSAGE; "IN ENGLISH" is a translation of it.
+Return only JSON: {"art": "wissen", "suche": ["title", "title"]}`, `MESSAGE: ${question}` + (english && english !== question ? `\nIN ENGLISH: ${english}` : ""));
   const art = out && ["wissen", "gespraech", "persoenlich"].includes(out.art) ? out.art : "wissen";
   return { art, suche: Array.isArray(out && out.suche) ? out.suche.map(s => String(s).slice(0, 100)).filter(Boolean).slice(0, 3) : [] };
 }
@@ -248,7 +252,7 @@ async function main() {
     if (f.id != null) g.ids.push(f.id);
   }
   groups.sort((a, b) => b.texts.length - a.texts.length);
-  const done = [], neu = [], stats = { live: 0, keine: 0, abgelehnt: 0, persoenlich: 0, vorhanden: 0, gespraech: 0 };
+  const done = [], neu = [], stats = { live: 0, keine: 0, abgelehnt: 0, persoenlich: 0, vorhanden: 0, gespraech: 0, witz: 0 };
 
   for (const g of groups.slice(0, MAX)) {
     const q = g.texts.slice().sort((a, b) => g.texts.filter(x => x === b).length - g.texts.filter(x => x === a).length || a.length - b.length)[0];
@@ -258,7 +262,12 @@ async function main() {
 
     // Erst sortieren: persönlich -> nichts speichern; Unterhaltung -> für den Monatslauf vormerken (nicht öffentlich,
     // ohne Land, nach 90 Tagen gelöscht); sonst Wissensfrage
-    const kind = await suggest(g.lang, q, g.land);
+    if (isJoke(q)) { // Witze: nicht beantworten, nur vormerken, damit die Frage 90 Tage nicht neu bearbeitet wird
+      neu.push({ lang: g.lang, land: null, frage: W.clean(q), varianten: [], antwort: "", status: "keine", quelle: "gespraech:witz" });
+      existing.push({ lang: g.lang, land: null, frage: q, varianten: [], status: "keine" });
+      stats.witz++; done.push(...g.ids); continue;
+    }
+    const kind = await suggest(g.lang, q, g.land, await toEnglish(g.lang, q));
     if (kind.art === "persoenlich") { stats.persoenlich++; done.push(...g.ids); continue; }
     if (kind.art === "gespraech") {
       neu.push({ lang: g.lang, land: null, frage: W.clean(q), varianten: [], antwort: "", status: "keine", quelle: "gespraech" });
@@ -294,7 +303,7 @@ async function main() {
     }
     done.push(...g.ids);
   }
-  log(`Ergebnis: ${stats.live} neue Antworten (in der App), ${stats.abgelehnt} von der zweiten Prüfung zurückgehalten (in der Übersicht, mit /ok freizugeben), ${stats.keine} ohne sichere Antwort, ${stats.gespraech} Unterhaltung (für den Monatslauf vorgemerkt), ${stats.persoenlich} persönlich (nicht gespeichert), ${stats.vorhanden} schon vorhanden.`);
+  log(`Ergebnis: ${stats.live} neue Antworten (in der App), ${stats.abgelehnt} von der zweiten Prüfung zurückgehalten (in der Übersicht, mit /ok freizugeben), ${stats.keine} ohne sichere Antwort, ${stats.gespraech} Unterhaltung (für den Monatslauf vorgemerkt), ${stats.witz} Witze (nicht beantwortet), ${stats.persoenlich} persönlich (nicht gespeichert), ${stats.vorhanden} schon vorhanden.`);
 
   const live = neu.filter(e => e.status === "live"), held = neu.filter(e => e.status === "pruefen");
   if (DRY) {
@@ -356,10 +365,10 @@ function sameLang(text, lang) {
   const top = Math.max(...Object.values(n));
   return top === 0 || n[lang] === top;
 }
-async function talk(lang, message, model, plain = false) {
+async function talk(lang, message, model) {
   return chat(`You are Livo, the friendly helper in the reminder app heylivo. Livo reminds people of deadlines, appointments and birthdays and knows the weather and the calendar. Livo is an app - not a human and not an AI chatbot.
 Write a reply to the MESSAGE in ${LANGNAME[lang]}, addressing the person in the ${YOU[lang]} form.
-Rules: one or two short sentences, warm and light; a little humour is welcome. No facts, numbers, dates, prices or names of real people. No advice on health, law, money or relationships. Never say that you are a human or an AI, and never name a company or a model. Do not promise things an app cannot do (calling, buying, searching the internet, playing music). If asked for a joke, tell one short, harmless, family-friendly joke${plain ? " WITHOUT wordplay or puns - it will be translated into other languages" : ""}.
+Rules: one or two short sentences, warm and light; a little humour is welcome. No facts, numbers, dates, prices or names of real people. No advice on health, law, money or relationships. Never say that you are a human or an AI, and never name a company or a model. Do not promise things an app cannot do (calling, buying, searching the internet, playing music). Do not tell jokes, poems, stories or songs: if the MESSAGE asks for one, set "ok" to false.
 If the MESSAGE is offensive, sexual, political, religious, about violence, or not suitable for a family app, set "ok" to false.
 Also write "frage": the MESSAGE as a short general phrasing in ${LANGNAME[lang]} (no names), and "varianten": up to 3 other short ways to say the same in ${LANGNAME[lang]}.
 Return only JSON: {"ok": true, "frage": "...", "varianten": ["..."], "antwort": "..."}`, `MESSAGE: ${message}`, model, 0.4);
@@ -381,24 +390,32 @@ function talkChecked(out, lang, message) {
   const varianten = (Array.isArray(out.varianten) ? out.varianten : []).map(v => W.clean(v)).filter(v => v.split(" ").length >= 2).slice(0, 3);
   return { ok: true, frage: frage || W.clean(message), varianten, antwort: a };
 }
-// Sprachen, die das große Modell selbst gut schreibt; die anderen gehen über Deutsch und DeepL
-const SELF = new Set(["de", "en"]);
+// Witzfragen in den zehn Sprachen (lieber eine zu viel: dann bleibt es bei "Das geht leider nicht")
+const JOKE = /(^|[^\p{L}])(witz\p{L}*|jok(e|es|ing)|ανεκδοτ\p{L}*|αστει\p{L}*|chistes?|blagues?|barzellett\p{L}*|mop(je|jes|pen)?|grap(je|jes|pen|pig)?|dowcip\p{L}*|kawal(y|u|ow)?|anedotas?|piadas?|fıkra\p{L}*|saka(lar\p{L}*|y[ıi]|ya)?)(?=[^\p{L}]|$)/u;
+const isJoke = q => JOKE.test(W.simple(q));
 async function deepl(texte, ziel) {
   const r = await fn("POST", { uebersetzen: { ziel, texte } });
   const t = r && Array.isArray(r.uebersetzt) ? r.uebersetzt.map(s => String(s || "").replace(/\s+/g, " ").trim()) : null;
   return t && t.length === texte.length && t.every(Boolean) ? t : null;
 }
+// Frage auf Englisch (Hilfe beim Sortieren); ohne Schlüssel oder wenn DeepL nicht antwortet: null
+async function toEnglish(lang, q) {
+  if (lang === "en" || !TOKEN) return null;
+  const t = await deepl([q], "en");
+  return t ? t[0] : null;
+}
 const FAIL = "Übersetzung fehlgeschlagen";
+// Das große Modell schreibt nur Englisch; alle anderen Sprachen gehen über DeepL hin und zurück
 async function talkAny(lang, message, model) {
-  if (SELF.has(lang)) return talkChecked(await talk(lang, message, model), lang, message);
-  const q = TOKEN && await deepl([message], "de");
+  if (lang === "en") return talkChecked(await talk("en", message, model), "en", message);
+  const q = await toEnglish(lang, message);
   if (!q) return { ok: false, grund: FAIL };
-  const r = talkChecked(await talk("de", q[0], model, true), "de", q[0]);
+  const r = talkChecked(await talk("en", q, model), "en", q);
   if (!r.ok) return r;
   const t = await deepl([r.antwort, r.frage, ...r.varianten], lang);
-  if (!t) return { ok: false, grund: FAIL, deutsch: r.antwort };
+  if (!t) return { ok: false, grund: FAIL, englisch: r.antwort };
   const c = talkChecked({ ok: true, antwort: t[0], frage: t[1], varianten: t.slice(2) }, lang, message);
-  return c.ok ? { ...c, deutsch: r.antwort } : { ...c, grund: `nach der Übersetzung: ${c.grund}`, deutsch: r.antwort };
+  return c.ok ? { ...c, englisch: r.antwort } : { ...c, grund: `nach der Übersetzung: ${c.grund}`, englisch: r.antwort };
 }
 async function gespraech() {
   if (!TOKEN) { log("WISSEN_TOKEN fehlt."); process.exit(1); }
@@ -409,25 +426,26 @@ async function gespraech() {
   const since = Date.now() - 40 * 86400000;
   const todo = all.filter(e => e.status === "keine" && e.quelle === "gespraech" && (!e.erstellt || Date.parse(e.erstellt) >= since)).slice(0, TALK_MAX);
   const known = all.filter(e => e.status === "live" && e.quelle === "gespraech");
-  const upd = [], live = [], stats = { live: 0, nein: 0, doppelt: 0, offen: 0 };
+  const upd = [], live = [], stats = { live: 0, nein: 0, doppelt: 0, offen: 0, witz: 0 };
   for (const e of todo) {
     // schon beantwortet (ähnliche Frage im selben Monat): nicht doppelt
     if (W.best(e.frage, known.filter(k => k.lang === e.lang), e.lang)) { upd.push({ id: e.id, status: "keine", quelle: "gespraech:doppelt" }); stats.doppelt++; continue; }
+    if (isJoke(e.frage)) { upd.push({ id: e.id, status: "keine", quelle: "gespraech:witz" }); stats.witz++; continue; }
     const r = await talkAny(e.lang, e.frage, TALK_MODEL);
     if (r.grund === FAIL) { stats.offen++; continue; } // DeepL nicht erreichbar: nächsten Monat noch einmal
     if (r.ok) {
       upd.push({ id: e.id, status: "live", frage: r.frage, varianten: r.varianten, antwort: r.antwort, quelle: "gespraech" });
-      live.push({ id: e.id, lang: e.lang, frage: r.frage, antwort: r.antwort, deutsch: r.deutsch });
+      live.push({ id: e.id, lang: e.lang, frage: r.frage, antwort: r.antwort, englisch: r.englisch });
       known.push({ lang: e.lang, frage: r.frage, varianten: r.varianten });
       stats.live++;
     } else { upd.push({ id: e.id, status: "keine", quelle: "gespraech:nein" }); stats.nein++; }
   }
-  log(`Unterhaltung: ${todo.length} vorgemerkt, ${stats.live} neue Antworten (in der App), ${stats.nein} abgelehnt, ${stats.doppelt} doppelt, ${stats.offen} ohne Übersetzung (nächster Monat).`);
+  log(`Unterhaltung: ${todo.length} vorgemerkt, ${stats.live} neue Antworten (in der App), ${stats.nein} abgelehnt, ${stats.doppelt} doppelt, ${stats.witz} Witze (nicht beantwortet), ${stats.offen} ohne Übersetzung (nächster Monat).`);
   if (upd.length && !(await fn("POST", { aktualisieren: upd }))) { log("Eintragen fehlgeschlagen."); process.exit(1); }
   if (!live.length) return;
   const one = s => String(s).replace(/\s+/g, " ").trim();
   const items = live.map(e => `### Nr. ${e.id} · ${e.lang}\n**Frage:** ${one(e.frage)}\n\n**Antwort:** ${one(e.antwort)}` +
-    (e.deutsch ? `\n\n_Auf Deutsch (vor der Übersetzung durch DeepL): ${one(e.deutsch)}_` : ""));
+    (e.englisch ? `\n\n_Original auf Englisch (vor der Übersetzung durch DeepL): ${one(e.englisch)}_` : ""));
   await issue("livo-wissen", `Livo-Gespräch: ${live.length} neue Antworten in Frag Livo (${new Date().toISOString().slice(0, 7)})`,
     `Livo hat diesen Monat **${live.length} neue Gesprächsantworten** in „Frag Livo“ gestellt. Sie sind schon in der App – du musst nichts tun.\n\n` +
     `**Eine Antwort passt nicht?** Kommentiere hier zum Beispiel \`/loeschen 12\`. Sie verschwindet dann aus der App.\n\n---\n\n${items.join("\n\n---\n\n")}`);
@@ -439,16 +457,17 @@ async function probe() {
   const seed = JSON.parse(fs.readFileSync(path.join(ROOT, "automation/wissen/seed-gespraech.json"), "utf8"));
   const qs = []; for (const g of seed) for (const q of g.fragen) qs.push({ lang: g.lang, q });
   const models = (process.env.LIVO_TALK_MODELS || TALK_MODEL).split(",").map(s => s.trim()).filter(Boolean);
-  for (const x of qs) x.art = (await suggest(x.lang, x.q, null)).art; // Sortierung mit dem Modell des Montags-Ablaufs
+  for (const x of qs) x.art = isJoke(x.q) ? "witz" : (await suggest(x.lang, x.q, null, await toEnglish(x.lang, x.q))).art; // wie am Montag
   for (const m of models) for (const x of qs) {
+    if (x.art === "witz") { x[m] = "– (Witz: wird nicht beantwortet)"; x[m + ":s"] = 0; continue; }
     const t0 = Date.now(), r = await talkAny(x.lang, x.q, m);
-    x[m] = (r.ok ? `✓ ${r.antwort}` : `✗ (${r.grund})`) + (r.deutsch ? ` · _deutsch: ${r.deutsch}_` : "");
+    x[m] = (r.ok ? `✓ ${r.antwort}` : `✗ (${r.grund})`) + (r.englisch ? ` · _englisch: ${r.englisch}_` : "");
     x[m + ":s"] = Math.round((Date.now() - t0) / 1000);
   }
   const esc = s => String(s).replace(/\|/g, "\\|").replace(/\s+/g, " ");
   const rows = qs.map(x => `| ${x.lang} | ${esc(x.q)} | ${x.art} | ${models.map(m => esc(x[m]) + ` _(${x[m + ":s"]} s)_`).join(" | ")} |`);
   const body = `Probelauf für die monatlichen Gesprächsantworten - nichts davon steht in der App. ` +
-    `Deutsch und Englisch schreibt das Modell selbst, die anderen Sprachen über Deutsch und DeepL.\n\n` +
+    `Das Modell schreibt Englisch, DeepL übersetzt in die anderen Sprachen. Witze beantwortet Livo nicht.\n\n` +
     `| Sprache | Frage | Sortiert als | ${models.join(" | ")} |\n|---|---|---|${models.map(() => "---").join("|")}|\n${rows.join("\n")}`;
   log(body);
   await issue("livo-probe", `Livo-Gespräch: Probelauf (${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC)`, body);

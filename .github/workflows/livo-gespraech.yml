@@ -3,8 +3,9 @@ name: Livo-Gespräch (Frag Livo)
 # Einmal im Monat: Fragen zur Unterhaltung, die "Frag Livo" nicht beantworten konnte ("Erzähl mir einen Witz"), bekommen
 # eine kurze Antwort im Livo-Stil (automation/wissen/livo_wissen.mjs --gespraech). Der Montags-Ablauf livo-wissen.yml
 # merkt sie dafür vor. Kostenlos: ein größeres freies Sprachmodell (Qwen2.5 14B, Lizenz Apache 2.0) läuft hier im Ablauf
-# selbst (Ollama) - kein KI-Anbieter. Es schreibt nur Deutsch und Englisch gut; Fragen in den anderen Sprachen
-# übersetzt DeepL über die Server-Funktion "wissen" (kostenloses Konto, Schlüssel nur in Supabase). Was die Prüfungen besteht, geht von selbst in die App; danach steht eine Übersicht
+# selbst (Ollama) - kein KI-Anbieter. Es schreibt nur Englisch fehlerfrei; Fragen in den anderen Sprachen und die
+# Antworten übersetzt DeepL über die Server-Funktion "wissen" (kostenloses Konto, Schlüssel nur in Supabase). Witze
+# beantwortet Livo nicht. Was die Prüfungen besteht, geht von selbst in die App; danach steht eine Übersicht
 # im Issue (Label "livo-wissen"), "/loeschen 12" nimmt eine Antwort wieder heraus (livo-wissen-befehle.yml).
 # Tut nichts, solange das Secret WISSEN_TOKEN fehlt. Das Protokoll ist öffentlich: Es zeigt keine Fragen der Nutzer.
 

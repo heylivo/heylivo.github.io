@@ -9,10 +9,11 @@
 //   POST { aktualisieren: [{ id, status, frage, varianten, antwort, quelle }] } -> nur Einträge mit status keine: z. B.
 //        eine vorgemerkte Unterhaltungsfrage (quelle "gespraech") beantworten (status live) oder als erledigt markieren
 //        (quelle "gespraech:nein") - der monatliche Lauf .github/workflows/livo-gespraech.yml (seit 23.12.2026)
-//   POST { uebersetzen: { ziel: "el", texte: [...] } } -> { uebersetzt: [...] } über DeepL, für denselben Lauf: Das freie
-//        Modell schreibt nur Deutsch und Englisch gut (Probelauf 23.12.2026), die anderen Sprachen gehen über Deutsch.
+//   POST { uebersetzen: { ziel: "en", texte: [...] } } -> { uebersetzt: [...] } über DeepL, für beide Abläufe: Das freie
+//        Modell schreibt nur Englisch fehlerfrei (Probeläufe 23.12.2026) - Fragen gehen zum Sortieren und Beantworten ins
+//        Englische, Unterhaltungsantworten zurück in die Sprache der Frage.
 //        DeepL-Schlüssel wie bei der Funktion "translate" (Secret DEEPL_API_KEY, kostenloses Konto, mit Smart Menu geteilt);
-//        an DeepL geht nur der Text. Höchstens 10 Texte je Aufruf, je 300 Zeichen, 20 000 Zeichen pro Stunde.
+//        an DeepL geht nur der Text. Höchstens 10 Texte je Aufruf, je 300 Zeichen, 50 000 Zeichen pro Stunde.
 // "Verify JWT" AUS (die Prüfung macht der Schlüssel). Tabellen: supabase/0023_livo_wissen.sql
 // @ts-nocheck
 
@@ -69,7 +70,7 @@ Deno.serve(async (req) => {
     if (!DEEPL_API_KEY) return json({ error: 'Translation is not configured.' }, 503);
     const hour = Math.floor(Date.now() / 3600000), chars = texte.reduce((n, s) => n + s.length, 0);
     if (deeplUsed.hour !== hour) deeplUsed = { hour, chars: 0 };
-    if (deeplUsed.chars + chars > 20000) return json({ error: 'Too many translations.' }, 429);
+    if (deeplUsed.chars + chars > 50000) return json({ error: 'Too many translations.' }, 429);
     deeplUsed.chars += chars;
     try {
       const res = await fetch(DEEPL_API_URL, {
