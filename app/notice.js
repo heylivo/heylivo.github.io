@@ -16,7 +16,7 @@
   // {n} Frist, {on} "heute" / "am 3. Januar", {t} Titel, {r} ", in 45 Tagen".
   var N = {
     de: {
-      c: /kundig|kundigung|vertrag\S* (beenden|loswerden)|rauskomm/, w: /widerruf|zuruck ?(geben|schicken|senden)|ruckgabe|umtausch|retour/, b: /stornier|storno/,
+      c: /kundig|kundigung|vertrag\S* (beenden|loswerden)|rauskomm/, w: /widerruf|zuruck ?(geben|schicken|senden)|ruckgabe|^(?!.*(fuhrerschein|geld|wahrung|euro)).*umtausch|retour/, b: /stornier|storno/,
       end: /endet|(^|\s)ende(\s|$)|lauft\S* (\S+ )*ab(\s|$)|ablauf|auslauf/, now: /(heute|jetzt|sofort) (\S+ )*kundig|kundig\S* (\S+ )*(heute|jetzt|sofort)/, got: /erhalten|bekommen|geliefert|zugestellt|angekommen/,
       um: /^monat(e|en|s)?$/, uw: /^wochen?$/, ud: /^tag(e|en)?$/, one: "ein eine einen einem einer", nums: "zwei:2 drei:3 vier:4 sechs:6 zwolf:12 vierzehn:14 dreissig:30",
       stop: "kundigen kundige kundigt kundigung kundigungsfrist frist widerrufen widerruf zuruckgeben zuruckschicken ruckgabe stornieren storno muss musste kann konnte ich bis wann wie lange spatestens noch mein meine meinen meinem meiner den die das der dem vertrag vertrage heute jetzt online bestellt gekauft erhalten ware welche welcher welches was wer",

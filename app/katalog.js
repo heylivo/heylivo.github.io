@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 13; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 14; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -48,6 +48,10 @@
       },
       mine: /(^| )(mein|meine|meinen|meinem|meiner|meines|habe ich|hab ich)( |$)/,
       // "Wann ist Zahnarzt?", "Wann muss ich zum Flughafen?" meint die eigenen Fristen oder den Kalender
+      // Anleitung oder Erlaubnis: "Wie reinige ich mein Handy?" fragt trotz "mein" nicht nach einer eigenen Frist
+      howto: /^(wie (?!lang|viel|oft|spat|alt|haufig)|warum |wieso |weshalb |was (mache|tue|muss|kann|soll|hilft|tun) |kann |darf |muss |soll |welche )|(^| )was (tun|mache ich|soll ich machen|kann ich tun)$/,
+      fact: / (beste zeit|moglich|schlecht|verdorben|reif|verjahrt|raus|erste zahn)( |$)/, // "Wann ist Reis schlecht?" ist trotz "Wann ist" keine eigene Frist
+      back: /kundig|widerruf|zuruck|umtausch|retour|ruckgabe|stornier/, // sonst antwortet notice.js
       own: /^wer .*(heute|morgen|gerade|diese woche)( |$)|^wann (heirate|arbeite|fliege|fahre|gehe|treffe|verreise) (ich|wir)( |$)|^wann (ist|sind|war|habe|hab|hatte|muss ich (zum|zur|in|nach)|kommt|(geht|fahrt|startet|fliegt|lauft|endet) (mein|meine|unser|unsere))( |$)|^wie viel\S* .*hab(e)? ich noch$|^wie alt (ist|sind|bin|war) (mein|meine|unser|unsere|ich)( |$)|^wie (viel|viele|lange|lang)( .*)? (noch )?bis (zu|zum|zur|mein|meine|meinem|meiner)( |$)/, app: /(^| )(livo|heylivo|app)( |$)/,
       never: /^wie (wird|werde) (man|ich) \S+$|^(bis )?wann .*(^| )mein\S* .*kundig/, // "Wie wird man Arzt?"
       asks: /^(wie|was|wann|wo|woher|wohin|warum|wieso|welche[rnms]?|wer|darf|durfen|kann|konnen|muss|mussen|soll|sollte|ist|sind|gibt|hilft|braucht|brauche) ./, // nur auf Fragen zurückfragen
@@ -306,10 +310,19 @@
     app: function (text) { var r = find(text, { min: SURE, group: "heylivo" }); return r ? give(r) : null; },
     // Alltagsfragen vor der Fristensuche. Persönliche Fragen ("Wann ist mein Zahnarzttermin?") nur, wenn nach "wie oft",
     // "wie viel" oder "darf" gefragt ist ("Wie oft muss ich meine Heizung entlüften?")
+    // Wörtlich eine Frage aus dem Katalog (ab 4 Wörtern): vor Bedienung, Kündigung und eigenen Fristen. Nur "Wann kann ich
+    // meinen Handyvertrag kündigen?" fragt nach dem eigenen Vertrag.
+    exact: function (text) {
+      var l = lang(), d = data[l], s = simple(text), x = d && d.exact[s], T = x && typesOf(text, l);
+      if (!x || x.g === "heylivo" || (L[l].own.test(s) && !L[l].fact.test(s))) return null;
+      if (s.split(" ").length < (L[l].back.test(s) ? 3 : 4)) return null; // Stichwörter suchen zuerst in den eigenen Fristen
+      return T && (T.when || T.long) && L[l].mine.test(s.replace("habe ich", "")) ? null : give(x);
+    },
     sure: function (text) {
       var l = lang(), T = L[l] && typesOf(text, l);
-      if (L[l] && L[l].mine.test(simple(text)) && !(T && (T.often || T.much || T.may))) return null;
-      var r = find(text, { min: SURE });
+      var how = L[l] && L[l].howto.test(simple(text));
+      if (L[l] && L[l].mine.test(simple(text)) && !how && !(T && (T.often || T.much || T.may))) return null;
+      var r = find(text, { min: how && !(T && (T.often || T.much || T.may)) && L[l].mine.test(simple(text)) ? 0.85 : SURE });
       return r ? give(r) : null;
     },
     // Ganz am Ende, wenn sonst niemand antwortet: etwas großzügiger
