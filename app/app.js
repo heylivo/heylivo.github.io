@@ -724,6 +724,7 @@ var Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
 var rec = null;
 var listening = null;       // laufende Aufnahme: { finish }
 var SILENCE_MS = 2500;      // so lange still = der Satz ist fertig
+var ASK_SILENCE_MS = 1500;  // "Frag Livo": eine Frage ist schneller fertig (bei "Hey Livo" überlegt man oft vor dem Datum)
 var FIRST_WORD_MS = 8000;   // so lange warten wir, bis jemand anfängt zu sprechen
 
 function stopListening() {
@@ -889,6 +890,7 @@ function collect(results) {
 // "Hey Livo": wie bisher alles in #heard.
 function listen(prompt) {
   var mic = document.getElementById("micBtn"), heard = document.getElementById("heard"), chat = askMode && document.getElementById("chat");
+  var quiet = askMode ? ASK_SILENCE_MS : SILENCE_MS;
   var session = {}, base = "", current = "", lastHeard = 0, started = Date.now(), finishing = false, denied = false, timer = null;
   listening = session;
   function arm(ms) {
@@ -911,7 +913,7 @@ function listen(prompt) {
       var said = joinText(pendingSaid, joinText(base, current));
       if (chat) { if (said) { chatStatus(""); chatMe(said, true); } }
       else heard.textContent = quote(said);
-      arm(SILENCE_MS);
+      arm(quiet);
     };
     r.onerror = function (e) {
       if (rec !== r) return; // schon abgebrochen
@@ -928,7 +930,7 @@ function listen(prompt) {
       current = "";
       // Der Browser hört bei jeder kleinen Pause von selbst auf. Wer gerade noch
       // gesprochen hat (oder noch gar nicht angefangen hat), ist nicht fertig: weiter zuhören.
-      if (!finishing && Date.now() - started < 60000 && (!base || Date.now() - lastHeard < SILENCE_MS)) {
+      if (!finishing && Date.now() - started < 60000 && (!base || Date.now() - lastHeard < quiet)) {
         try { round(); return; } catch (err) { /* dann eben hier beenden */ }
       }
       rec = null;
@@ -951,7 +953,7 @@ function listen(prompt) {
   try { round(); } catch (e) { rec = null; listening = null; paintMics(); if (chat) chatStatus(""); }
 }
 
-function understand(text, spoken) {
+function understand(text, spoken, waited) {
   var full = pendingSaid ? pendingSaid + " " + text : text;
   // Fenster "Frag Livo": immer als Frage beantworten (als Text und gesprochen). "Hey Livo" trägt nur Termine ein.
   if (askMode) {
@@ -959,6 +961,17 @@ function understand(text, spoken) {
     // Gespräch: die Frage als Nutzer-Blase (die vorläufige vom Zuhören wird fest), darunter eine neue Livo-Blase, die
     // schon vor livoAnswer #heard ist - späte Antworten (w.later in greeting.js) landen so genau dort
     var chat = document.getElementById("chat"), prev = document.getElementById("heard");
+    // Sehr schnell gefragt, der Fragenkatalog lädt noch: kurz warten (höchstens 6 Sekunden) statt "weiß ich nicht"
+    if (!waited && chat && window.livoKatalog && livoKatalog.pending()) {
+      var sure = false, go = function () {
+        if (sure) return;
+        sure = true;
+        if (askMode && !sheet.hidden && document.getElementById("chat") === chat) understand(text, spoken, true);
+      };
+      chatMe(full, true); chatStatus("…");
+      livoKatalog.load().then(go, go); setTimeout(go, 6000);
+      return;
+    }
     if (chat) { chatStatus(""); chatMe(full); }
     var heard = chat ? chatLivo("") : prev;
     window.livoGo = null;
