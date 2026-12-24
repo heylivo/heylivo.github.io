@@ -2,100 +2,100 @@
 ~ backup machen | datensicherung wie oft | wie oft daten sichern | handy backup wie oft | wie oft computer sichern
 = Am besten automatisch jeden Tag, sonst mindestens einmal im Monat. Heb wichtige Daten an zwei Orten auf.
 > Backup machen | m1
-# ?
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html
 
 129 Wann sollte ich mein Passwort ändern?
 ~ passwort ändern | wie oft passwort ändern | passwort wechseln wie oft | wann passwörter ändern | sicheres passwort
 = Sofort, wenn es gestohlen sein könnte. Sonst ist ein langes, eigenes Passwort für jedes Konto wichtiger als häufiges Wechseln.
 > Passwörter prüfen | m6
-# ?
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
 
 130 Wie schone ich den Handy-Akku?
 ~ handy akku schonen | akku länger haltbar | handy akku schnell leer | wie lade ich mein handy richtig | akku nicht über 80 prozent laden
 = Lade ihn möglichst zwischen 20 und 80 Prozent und lass das Handy nicht in der Sonne liegen.
 > Akkuzustand prüfen | m6
-# ?
+# Heise | https://www.heise.de/tipps-tricks/Akku-schonen-so-laden-Sie-Ihre-Geraete-richtig-4856872.html
 
 131 Wie bekomme ich mehr Speicher auf dem Handy?
 ~ handy speicher voll | speicherplatz freigeben handy | handy aufräumen | speicher auf dem handy freimachen
 = Lösche große Videos und Apps, die du nicht nutzt. Sichere wichtige Fotos vorher.
 > Handy aufräumen | m3
-# ?
+# Tipp
 
 132 Wie oft sollte man den Router neu starten?
 ~ router neu starten | wlan langsam router | wie oft router neustarten | internet langsam was tun | fritzbox neu starten
 = Nur wenn das Internet langsam ist oder ausfällt. Wichtiger ist, dass Updates automatisch installiert werden.
 > Router-Update prüfen | m3
-# ?
+# Tipp
 
 278 Wie sichere ich meine Fotos?
 ~ fotos sichern | handyfotos sichern | bilder speichern | fotos vom handy sichern
 = Schalte die automatische Sicherung in der Cloud ein oder kopiere sie auf eine Festplatte. Am besten beides.
 > Fotos sichern | m1
-# ?
+# Tipp
 
 279 Wie oft sollte ich Updates machen?
 ~ updates installieren | handy update | software aktualisieren | windows update
 = Am besten automatisch und sofort, vor allem Sicherheitsupdates.
 > Updates prüfen | m1
-# ?
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Updates-Browser-Open-Source-Software/Wichtige-Softwareupdates/wichtige-softwareupdates_node.html
 
 280 Wie erstelle ich ein sicheres Passwort?
 ~ sicheres passwort erstellen | gutes passwort | passwort ideen | passwort manager
 = Mindestens 12 Zeichen und für jedes Konto ein anderes. Ein Passwort-Manager merkt sie sich für dich.
 > Passwörter prüfen | m6
-# ?
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
 
 281 Was ist die Zwei-Faktor-Anmeldung?
 ~ zwei faktor authentifizierung | 2fa einrichten | zweistufige anmeldung
 = Nach dem Passwort brauchst du noch einen Code, zum Beispiel vom Handy. Schalte sie für E-Mail und Bank ein.
 > Zwei-Faktor-Anmeldung einrichten | i1
-# ?
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
 
 282 Was mache ich, wenn mein Handy gestohlen wurde?
 ~ handy gestohlen | handy verloren was tun | handy orten | sim karte sperren
 = Orte und sperre es über ein anderes Gerät, sperr die SIM-Karte und ändere wichtige Passwörter. Geh dann zur Polizei.
 > Neue SIM-Karte bestellen | i1
-# ?
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/handy-diebstahl
 
 283 Was mache ich, wenn mein Handy ins Wasser gefallen ist?
 ~ handy ins wasser gefallen | handy nass | wasserschaden handy
-= Sofort ausschalten, abtrocknen und nicht laden. Lass es mindestens zwei Tage trocknen. Reis hilft kaum.
+= Sofort ausschalten, abtrocknen und nicht laden. Lass es an der Luft trocknen, ohne Föhn und ohne Reis.
 > Handy nach dem Trocknen testen | i2
-# ?
+# t3n | https://t3n.de/news/smartphone-wasserschaden-was-tun-578601/
 
 284 Warum ist mein WLAN so langsam?
 ~ wlan langsam | wlan verbessern | schlechtes wlan | internet zu langsam
 = Stell den Router frei und zentral auf, nicht hinter Möbel. Starte ihn neu und miss die Geschwindigkeit direkt daneben.
 > Internet-Geschwindigkeit messen | m6
-# ?
+# Tipp
 
 285 Wie lange hält ein Laptop?
 ~ laptop lebensdauer | computer lebensdauer | wann neuen laptop kaufen
 = Meist etwa fünf bis sieben Jahre. Ein neuer Akku oder eine SSD kann ihn oft verlängern.
 > Laptop reinigen und prüfen | m12
-# ?
+# Tipp
 
 286 Wie reinige ich mein Handy?
 ~ handy reinigen | handy desinfizieren | display reinigen | smartphone sauber machen
 = Mit einem weichen, leicht feuchten Tuch. Keine Scheuermittel, und die Anschlüsse müssen trocken bleiben.
 > Handy reinigen | d7
-# ?
+# Tipp
 
 287 Wie blockiere ich Werbeanrufe?
 ~ werbeanrufe blockieren | spam anrufe | unbekannte nummer sperren | nervige anrufe
 = Tippe in der Anrufliste auf die Nummer und dann auf „Blockieren“. In Deutschland kannst du sie der Bundesnetzagentur melden.
 > Blockierte Nummern prüfen | m6
-# ? DE
+# Bundesnetzagentur | https://www.bundesnetzagentur.de/telefonwerbung-beschwerde.html | DE
 
 288 Wo entsorge ich alte Handys und Akkus?
 ~ altes handy entsorgen | akku entsorgen | batterien entsorgen | elektroschrott
 = Nie in den Hausmüll. Batterien gehören in die Sammelbox im Laden, Geräte zum Wertstoffhof oder in größere Elektromärkte.
 > Elektroschrott wegbringen | m6
-# ?
+# Umweltbundesamt | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/alte-elektrogeraete-richtig-entsorgen
 
 289 Wie oft sollte man den Computer herunterfahren?
 ~ computer herunterfahren | laptop ausschalten | pc neu starten wie oft
 = Mindestens einmal pro Woche neu starten, dann werden Updates fertig installiert.
 > Computer neu starten | d7
-# ?
+# Tipp

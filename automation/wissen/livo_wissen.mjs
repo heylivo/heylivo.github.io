@@ -29,6 +29,11 @@
 // Witze erzählt Livo nicht (Entscheidung 23.12.2026: die freien Modelle schreiben schwache Witze) - Witzfragen merkt der
 // Ablauf nur als erledigt vor (quelle "gespraech:witz"); die App antwortet weiter "Das geht leider nicht" (app/help.js).
 //
+// Fragen über heylivo selbst ("Kann ich heylivo teilen?", seit 24.12.2026): nie vom Modell beantworten - Preise und
+// Funktionen kennt es nicht. Sie werden vorgemerkt (status keine, quelle "heylivo", nach 90 Tagen gelöscht); die
+// Übersicht nennt nur die Anzahl, denn sie ist öffentlich. Zu lesen in Supabase: Tabelle livo_wissen, Filter quelle =
+// heylivo. Die Antwort kommt dann von Hand in automation/fragen/<sprache>/heylivo.txt.
+//
 // Das Protokoll von GitHub ist öffentlich: Es zeigt nie Fragen der Nutzer, nur Zahlen (mit --dry die allgemeinen Fragen).
 // Aufruf: node automation/wissen/livo_wissen.mjs [--dry] [--seed] | --gespraech | --probe
 //   --dry        nichts eintragen oder löschen, Ergebnis nur im Protokoll
@@ -254,7 +259,7 @@ async function main() {
     if (f.id != null) g.ids.push(f.id);
   }
   groups.sort((a, b) => b.texts.length - a.texts.length);
-  const done = [], neu = [], stats = { live: 0, keine: 0, abgelehnt: 0, persoenlich: 0, vorhanden: 0, gespraech: 0, witz: 0 };
+  const done = [], neu = [], stats = { live: 0, keine: 0, abgelehnt: 0, persoenlich: 0, vorhanden: 0, gespraech: 0, witz: 0, heylivo: 0 };
 
   for (const g of groups.slice(0, MAX)) {
     const q = g.texts.slice().sort((a, b) => g.texts.filter(x => x === b).length - g.texts.filter(x => x === a).length || a.length - b.length)[0];
@@ -268,6 +273,11 @@ async function main() {
       neu.push({ lang: g.lang, land: null, frage: W.clean(q), varianten: [], antwort: "", status: "keine", quelle: "gespraech:witz" });
       existing.push({ lang: g.lang, land: null, frage: q, varianten: [], status: "keine" });
       stats.witz++; done.push(...g.ids); continue;
+    }
+    if (aboutHeylivo(q)) { // über heylivo: nicht raten, nur vormerken (siehe oben)
+      neu.push({ lang: g.lang, land: null, frage: W.clean(q), varianten: [], antwort: "", status: "keine", quelle: "heylivo" });
+      existing.push({ lang: g.lang, land: null, frage: q, varianten: [], status: "keine" });
+      stats.heylivo++; done.push(...g.ids); continue;
     }
     const kind = await suggest(g.lang, q, g.land, await toEnglish(g.lang, q));
     if (kind.art === "persoenlich") { stats.persoenlich++; done.push(...g.ids); continue; }
@@ -306,7 +316,7 @@ async function main() {
     }
     done.push(...g.ids);
   }
-  log(`Ergebnis: ${stats.live} neue Antworten (in der App), ${stats.abgelehnt} von der zweiten Prüfung zurückgehalten (in der Übersicht, mit /ok freizugeben), ${stats.keine} ohne sichere Antwort, ${stats.gespraech} Unterhaltung (für den Monatslauf vorgemerkt), ${stats.witz} Witze (nicht beantwortet), ${stats.persoenlich} persönlich (nicht gespeichert), ${stats.vorhanden} schon vorhanden.`);
+  log(`Ergebnis: ${stats.live} neue Antworten (in der App), ${stats.abgelehnt} von der zweiten Prüfung zurückgehalten (in der Übersicht, mit /ok freizugeben), ${stats.keine} ohne sichere Antwort, ${stats.gespraech} Unterhaltung (für den Monatslauf vorgemerkt), ${stats.witz} Witze (nicht beantwortet), ${stats.heylivo} über heylivo (vorgemerkt), ${stats.persoenlich} persönlich (nicht gespeichert), ${stats.vorhanden} schon vorhanden.`);
 
   const live = neu.filter(e => e.status === "live"), held = neu.filter(e => e.status === "pruefen");
   if (DRY) {
@@ -317,15 +327,15 @@ async function main() {
   }
   const saved = neu.length || done.length ? await fn("POST", { neu: neu.map(({ beleg, grund, ...e }) => e), erledigt: done }) : {};
   if (!saved) { log("Eintragen fehlgeschlagen."); process.exit(1); }
-  await overview(live, held, saved.neu || []);
+  await overview(live, held, saved.neu || [], stats.heylivo);
 }
 
 // Übersicht als GitHub-Issue: was neu in der App ist (mit Beleg aus der Quelle; "/loeschen 12" nimmt eine heraus) und was
 // die zweite Prüfung zurückgehalten hat (mit Grund; "/ok 12" gibt sie trotzdem frei) - livo-wissen-befehle.yml.
 // Nur allgemein formulierte Fragen - nie Text der Nutzer.
-async function overview(live, held, ids) {
+async function overview(live, held, ids, about = 0) {
   const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;
-  if ((!live.length && !held.length) || !repo || !token) return;
+  if ((!live.length && !held.length && !about) || !repo || !token) return;
   const gh = (p, body) => fetch(`https://api.github.com/repos/${repo}${p}`, { method: "POST", headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "User-Agent": UA }, body: JSON.stringify(body) });
   await gh("/labels", { name: "livo-wissen", color: "6f42c1", description: "Neue Antworten der Wissensdatenbank von Frag Livo" }).catch(() => {});
   const idOf = e => (ids.find(r => r.frage === e.frage) || {}).id || "?";
@@ -338,10 +348,12 @@ async function overview(live, held, ids) {
   const body = `Livo hat diese Woche **${live.length} neue Antworten** in „Frag Livo“ gestellt. Sie sind schon in der App – du musst nichts tun.\n\n` +
     `**Eine Antwort passt nicht?** Kommentiere hier zum Beispiel \`/loeschen 12\`. Sie verschwindet dann aus der App. ` +
     `Der graue Kasten zeigt jeweils den Satz aus der Quelle, auf den sich die Antwort stützt.` +
+    (about ? `\n\n**${about} neue ${about === 1 ? "Frage" : "Fragen"} über heylivo** konnte Livo nicht beantworten. Den Text zeigt diese öffentliche Seite nicht: ` +
+      `Supabase → Table Editor → \`livo_wissen\` → Filter \`quelle\` = \`heylivo\`.` : "") +
     (live.length ? `\n\n## In der App\n\n${live.map(item).join("\n\n---\n\n")}` : "") +
     (held.length ? `\n\n## Nicht in der App (von der zweiten Prüfung zurückgehalten)\n\nFreiwillig: Ist eine davon doch richtig, kommentiere \`/ok 12\` – ` +
       `dann kommt sie in die App. Sonst verfällt sie nach 90 Tagen.\n\n${held.map(item).join("\n\n---\n\n")}` : "");
-  await gh("/issues", { title: `Livo-Wissen: ${live.length} neue Antworten in Frag Livo${held.length ? `, ${held.length} zurückgehalten` : ""} (${day})`, body, labels: ["livo-wissen"] });
+  await gh("/issues", { title: `Livo-Wissen: ${live.length} neue Antworten in Frag Livo${held.length ? `, ${held.length} zurückgehalten` : ""}${about ? `, ${about} über heylivo` : ""} (${day})`, body, labels: ["livo-wissen"] });
 }
 
 // ---------- Unterhaltung (monatlich, --gespraech) ----------
@@ -411,6 +423,9 @@ function talkChecked(out, lang, message) {
 // Witzfragen in den zehn Sprachen (lieber eine zu viel: dann bleibt es bei "Das geht leider nicht")
 const JOKE = /(^|[^\p{L}])(witz\p{L}*|jok(e|es|ing)|ανεκδοτ\p{L}*|αστει\p{L}*|chistes?|blagues?|barzellett\p{L}*|mop(je|jes|pen)?|grap(je|jes|pen|pig)?|dowcip\p{L}*|kawal(y|u|ow)?|anedotas?|piadas?|fıkra\p{L}*|saka(lar\p{L}*|y[ıi]|ya)?)(?=[^\p{L}]|$)/u;
 const isJoke = q => JOKE.test(W.simple(q));
+// Fragen über heylivo: der Name, "Livo Plus", "Frag Livo" oder "diese App". "Livo" allein zählt nicht (Anrede im Gespräch).
+const ABOUT = /(^|[^\p{L}])(heylivo|livo plus|(frag|ask|demande[zr]?|pregunta|chiedi|vraag|zapytaj|pergunt[ae]|ρωτα) (a |à |al |aan )?livo|(diese|dieser|deine|eure|this|your|esta|tu|cette|votre|questa|deze|je|ta|tej|twoja|αυτη η|bu) (app|aplicacion|application|applicazione|aplikacj\p{L}*|aplicacao|εφαρμογη|uygulama\p{L}*))(?=[^\p{L}]|$)/u;
+const aboutHeylivo = q => ABOUT.test(W.simple(q));
 async function deepl(texte, ziel) {
   const r = await fn("POST", { uebersetzen: { ziel, texte } });
   const t = r && Array.isArray(r.uebersetzt) ? r.uebersetzt.map(s => String(s || "").replace(/\s+/g, " ").trim()) : null;

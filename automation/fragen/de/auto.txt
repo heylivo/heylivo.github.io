@@ -20,25 +20,25 @@
 ~ ölstand prüfen | motoröl kontrollieren | wie oft öl kontrollieren | öl im auto prüfen wie oft
 = Etwa einmal im Monat und vor langen Fahrten. Das Auto steht dabei eben. Wie es genau geht, steht im Handbuch.
 > Ölstand prüfen | m1
-# ?
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-vorbereiten-urlaub/
 
 95 Wie oft sollte man Scheibenwischer wechseln?
 ~ scheibenwischer wechseln | wischerblätter wechseln | wann scheibenwischer austauschen | scheibenwischer schmieren
 = Etwa einmal im Jahr oder sobald sie Schlieren ziehen.
 > Scheibenwischer wechseln | m12
-# ?
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
 
 96 Wann muss die Klimaanlage im Auto gewartet werden?
 ~ klimaanlage auto wartung | klimaanlage auto wie oft warten | klimaanlage auto stinkt | innenraumfilter wechseln wie oft | klimaservice auto
 = Viele Werkstätten raten alle zwei Jahre dazu. Der Innenraumfilter ist meist einmal im Jahr dran.
 > Klimaanlage warten | m24
-# ?
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/ausstattung/klimaanlage-tipps/
 
 97 Wie lange hält eine Autobatterie?
 ~ autobatterie lebensdauer | autobatterie wie lange haltbar | wann autobatterie wechseln | auto springt schlecht an batterie
 = Meist etwa 5 Jahre. Startet der Motor nur noch schwer, lass sie vor dem Winter prüfen.
 > Autobatterie prüfen | y10-01
-# ?
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/
 
 178 Wie oft muss ein Auto zum TÜV?
 ~ tüv wie oft | hauptuntersuchung wie oft | tüv abstand | wann neuer tüv | wie oft tüv
@@ -50,19 +50,19 @@
 ~ bremsen prüfen | bremsbeläge wechseln wann | bremsen quietschen | bremsen kontrollieren lassen
 = Etwa einmal im Jahr, zum Beispiel beim Reifenwechsel. Schleift oder vibriert es beim Bremsen, fahr sofort in die Werkstatt.
 > Bremsen prüfen lassen | m12
-# ?
+# Tipp
 
 180 Wie oft wechselt man die Bremsflüssigkeit?
 ~ bremsflüssigkeit wechseln | wann bremsflüssigkeit erneuern | bremsflüssigkeit wie alt
 = Meist alle zwei Jahre. Genaueres steht im Serviceheft.
 > Bremsflüssigkeit wechseln | m24
-# ?
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
 
 181 Wann wechselt man den Zahnriemen?
 ~ zahnriemen wechseln | zahnriemen wie viele kilometer | zahnriemen intervall
 = Das steht im Serviceheft und ist je nach Auto sehr verschieden. Halte den Termin ein, ein Riss kann den Motor zerstören.
 > Zahnriemen-Termin prüfen | m12
-# ?
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
 
 182 Wie alt dürfen Autoreifen sein?
 ~ reifen alter | wie lange halten autoreifen | reifen zu alt | dot nummer reifen
@@ -74,7 +74,7 @@
 ~ verbandskasten auto | verbandskasten abgelaufen | verbandkasten ablaufdatum | verbandskasten prüfen
 = Kauf einen nach der Norm DIN 13164, dann ist alles drin. Achte auf das Ablaufdatum, denn steriles Material ist nicht ewig haltbar.
 > Verbandskasten prüfen | m12
-# ? DE
+# HUK-Coburg | https://www.huk.de/fahrzeuge/ratgeber/unfall-pannen/erste-hilfe.html | DE
 
 184 Was mache ich bei einer Autopanne?
 ~ autopanne | auto liegen geblieben | panne auf der autobahn | pannendienst rufen
@@ -86,40 +86,40 @@
 ~ autounfall was tun | unfall gehabt | blechschaden was tun | nach einem autounfall
 = Absichern, Verletzten helfen und bei Verletzten die 112 rufen. Dann Fotos machen, Daten austauschen und die Versicherung bald informieren.
 > Unfall der Versicherung melden | i1
-# ?
+# HUK-Coburg | https://www.huk.de/fahrzeuge/ratgeber/unfall-pannen/erste-hilfe.html
 
 186 Wie oft sollte man das Auto waschen?
 ~ auto waschen | autowäsche wie oft | auto im winter waschen
 = Etwa einmal im Monat. Im Winter lohnt es sich öfter, weil Streusalz dem Auto schadet.
 > Auto waschen | m1
-# ?
+# Tipp
 
 187 Wie mache ich das Auto winterfest?
 ~ auto winterfest machen | auto winter vorbereiten | wintercheck auto | frostschutz auto
 = Winterreifen, Frostschutz im Kühl- und Wischwasser, Batterie und Licht prüfen. Eiskratzer und Decke ins Auto legen.
 > Auto winterfest machen | y10-15
-# ?
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
 
 188 Wie viel Frostschutz gehört ins Wischwasser?
 ~ frostschutz wischwasser | scheibenwasser frostschutz | scheibenwischwasser winter
-= Das hängt vom Mittel ab, die Mischung steht auf der Flasche. Rechne in Deutschland mit Schutz bis etwa minus 20 Grad.
+= Das hängt vom Mittel ab, die Mischung steht auf der Flasche. Je nach Region sollte es in Deutschland bis minus 25 Grad schützen.
 > Frostschutz auffüllen | y11-01
-# ?
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
 
 189 Wo sehe ich den richtigen Reifendruck?
 ~ richtiger reifendruck | welcher reifendruck | wie viel bar reifen | reifendruck tabelle
 = Auf dem Aufkleber in der Fahrertür oder im Tankdeckel und im Handbuch. Mit voller Beladung brauchst du mehr Druck.
 > Reifendruck anpassen | i1
-# ?
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
 
 190 Wie melde ich ein Auto ab?
 ~ auto abmelden | kfz abmelden | auto stilllegen | fahrzeug abmelden
 = Bei der Zulassungsstelle, mit Kennzeichen und Zulassungsbescheinigung Teil 1. Vielerorts geht es auch online.
 > Auto abmelden | i7
-# ? DE
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/kfz-zulassung/zulassung-online/ | DE
 
 191 Wie spare ich Sprit?
 ~ benzin sparen | sprit sparen | spritverbrauch senken | weniger diesel verbrauchen
-= Früh hochschalten, vorausschauend fahren und den Reifendruck prüfen. Nimm unnötiges Gewicht und Dachboxen ab.
+= Vorausschauend fahren und den Reifendruck prüfen. Nimm unnötiges Gewicht und Dachboxen ab.
 > Reifendruck prüfen | m1
-# ?
+# ADAC | https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/sprit-sparen-tipps/

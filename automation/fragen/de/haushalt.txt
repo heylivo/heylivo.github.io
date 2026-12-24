@@ -2,25 +2,25 @@
 ~ handtücher waschen temperatur | wie heiß handtücher waschen | handtücher wie viel grad | handtücher 40 oder 60 grad
 = Bei 60 Grad. Schau vorher auf das Etikett.
 > Handtücher waschen | d7
-# ?
+# Tipp
 
 51 Wie oft sollte man Bettwäsche wechseln?
 ~ bettwäsche wechseln | wie oft bett neu beziehen | wie oft bettwäsche waschen | wann bettwäsche wechseln | bettlaken wechseln wie oft
 = Etwa alle zwei Wochen. Wer viel schwitzt oder Allergien hat, wechselt besser jede Woche.
 > Bettwäsche wechseln | d14
-# ?
+# Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
 
 52 Wie bekomme ich Rotweinflecken raus?
 ~ rotwein fleck entfernen | rotwein auf dem teppich | rotwein auf der bluse was tun | wie entferne ich rotwein | rotweinfleck
 = Tupfe den Fleck sofort ab und reibe nicht. Dann mit kaltem Wasser ausspülen und bald waschen.
 > Reinigung: Fleck prüfen lassen | i2
-# ?
+# Tipp
 
 53 Wie entkalke ich den Wasserkocher?
 ~ wasserkocher entkalken | wasserkocher verkalkt | kalk im wasserkocher | wie oft wasserkocher entkalken | wasserkocher reinigen
 = Fülle Wasser mit etwas Zitronensäure ein und lass es kalt einwirken. Danach gut ausspülen und einmal frisches Wasser aufkochen.
 > Wasserkocher entkalken | m2
-# ?
+# EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
 
 54 Wie lüfte ich richtig?
 ~ richtig lüften | wie oft lüften | wie lange lüften im winter | stoßlüften wie lange | fenster kippen oder stoßlüften
@@ -50,124 +50,124 @@
 ~ dunstabzugshaube reinigen | fettfilter reinigen wie oft | filter dunstabzugshaube sauber machen | wie oft dunstabzug putzen
 = Einen Fettfilter aus Metall etwa einmal im Monat. Viele passen in die Spülmaschine.
 > Fettfilter reinigen | m1
-# ?
+# Tipp
 
 59 Wie oft sollte man die Matratze wechseln?
 ~ matratze wechseln | wie lange hält eine matratze | wann neue matratze kaufen | lebensdauer matratze | matratze austauschen
 = Etwa alle 8 bis 10 Jahre.
 > Matratze prüfen | m12
-# ?
+# Tipp
 
 83 Wie oft sollte man die Waschmaschine reinigen?
 ~ waschmaschine stinkt | waschmaschine riecht was tun | waschmaschine sauber machen | waschmaschine reinigen | flusensieb reinigen | waschmaschine muffig
-= Etwa einmal im Monat leer bei 60 Grad laufen lassen. Wisch auch die Türdichtung trocken und reinige das Flusensieb.
+= Etwa einmal im Monat Weißwäsche bei 60 Grad mit Vollwaschmittel in Pulverform waschen. Wisch die Türdichtung trocken, lass die Tür offen und reinige das Flusensieb.
 > Waschmaschine reinigen | m1
-# ?
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
 
 84 Wie oft sollte man den Kühlschrank reinigen?
 ~ kühlschrank reinigen | kühlschrank putzen | wann kühlschrank sauber machen | kühlschrank auswischen wie oft | kühlschrank stinkt
 = Etwa alle 4 Wochen auswischen. Warmes Wasser mit etwas Spülmittel genügt.
 > Kühlschrank reinigen | m1
-# ?
+# Tipp
 
 85 Wie oft sollte man Fenster putzen?
 ~ fenster putzen | wie oft fenster putzen | wann fenster putzen | fenster streifenfrei putzen
 = Zwei- bis viermal im Jahr reicht meist. Putze nicht in der prallen Sonne, sonst gibt es Streifen.
 > Fenster putzen | m3
-# ?
+# Tipp
 
 86 Wann entlüftet man die Heizung?
 ~ heizung entlüften | wie oft heizung entlüften | heizung gluckert | heizkörper wird nicht warm entlüften | heizkörper entlüften
-= Einmal im Jahr, am besten vor dem Winter, oder wenn sie gluckert. Schau danach auf den Wasserdruck der Anlage.
-> Heizung entlüften | m12
-# ?
+= Wenn sie gluckert oder oben kalt bleibt. Prüf das am besten im Oktober und schau danach auf den Druck der Anlage.
+> Heizung entlüften | y10-01
+# ADAC | https://www.adac.de/rund-ums-haus/energie/spartipps/heizung-entlueften/
 
 87 Wie oft sollte man den Küchenschwamm wechseln?
 ~ küchenschwamm wechseln | spülschwamm wie oft wechseln | wann küchenschwamm wegwerfen | spüllappen wechseln
 = Etwa jede Woche. Lass ihn nach dem Spülen gut trocknen.
 > Küchenschwamm wechseln | d7
-# ?
+# Tipp
 
 151 Wie oft sollte man die Spülmaschine reinigen?
 ~ spülmaschine reinigen | geschirrspüler reinigen | spülmaschine stinkt | sieb der spülmaschine reinigen | geschirrspüler riecht
 = Das Sieb etwa jede Woche ausspülen. Etwa einmal im Monat leer mit Maschinenreiniger und bei hoher Temperatur laufen lassen.
 > Spülmaschine reinigen | m1
-# ?
+# Tipp
 
 152 Wie oft sollte man das Bad putzen?
 ~ bad putzen | badezimmer putzen wie oft | toilette putzen wie oft | wann bad reinigen
 = Einmal pro Woche ist ein guter Rhythmus. Toilette und Waschbecken ruhig auch öfter.
 > Bad putzen | d7
-# ?
+# Tipp
 
 153 Wie oft sollte man staubsaugen?
 ~ staubsaugen wie oft | wie oft wohnung saugen | wann staub saugen
 = Etwa ein- bis zweimal pro Woche. Mit Haustieren oder Allergie besser öfter.
 > Staubsaugen | d7
-# ?
+# Tipp
 
 154 Wie oft sollte man Gardinen waschen?
 ~ gardinen waschen | vorhänge waschen | wie oft vorhänge waschen | gardinen reinigen
 = Etwa ein- bis zweimal im Jahr. In der Küche oder bei Rauchern öfter.
 > Gardinen waschen | m6
-# ?
+# Tipp
 
 155 Wie oft sollte man Kissen und Decken waschen?
 ~ bettdecke waschen | kopfkissen waschen wie oft | daunendecke waschen | bettdecken waschen wie oft
 = Kopfkissen etwa zwei- bis dreimal im Jahr, Bettdecken etwa einmal im Jahr. Schau vorher auf das Etikett.
 > Kissen und Decken waschen | m6
-# ?
+# Tipp
 
 156 Wie entkalke ich die Kaffeemaschine?
 ~ kaffeemaschine entkalken | wie oft kaffeemaschine entkalken | kaffeevollautomat entkalken | kaffeemaschine verkalkt
 = Nimm das Entkalkungsmittel, das der Hersteller empfiehlt, und spüle danach gut nach. Je nach Wasser alle ein bis drei Monate.
 > Kaffeemaschine entkalken | m2
-# ?
+# Tipp
 
 157 Wie bekomme ich Kaffeeflecken raus?
 ~ kaffeeflecken entfernen | kaffeefleck | kaffee auf dem hemd | kaffee auf dem teppich
 = Sofort mit kaltem Wasser ausspülen und abtupfen. Danach etwas Gallseife auftragen, kurz einwirken lassen und waschen.
 > Fleck nachbehandeln | i1
-# ?
+# Tipp
 
 158 Wie bekomme ich Fettflecken raus?
 ~ fettflecken entfernen | fettfleck | ölfleck auf der hose | fett auf der kleidung
 = Etwas Spülmittel auf den Fleck geben, kurz einwirken lassen und dann waschen.
 > Fleck nachbehandeln | i1
-# ?
+# Tipp
 
 159 Wie bekomme ich Blutflecken raus?
 ~ blutflecken entfernen | blutfleck | blut aus kleidung waschen | blut auf dem bettlaken
 = Nimm nur kaltes Wasser, denn warmes macht den Fleck fest. Danach mit Gallseife behandeln und waschen.
 > Fleck nachbehandeln | i1
-# ?
+# weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
 
 160 Wie entferne ich Schimmel im Bad?
 ~ schimmel im bad | schimmel in der dusche | schimmel an den fugen | schimmel entfernen
-= Kleine Stellen mit 70- bis 80-prozentigem Alkohol abwischen, dabei lüften und nicht rauchen. Ist die Fläche größer als ein halber Quadratmeter, hol Fachleute.
+= Kleine Stellen mit 70- bis 80-prozentigem Alkohol abwischen, dabei lüften, kein Feuer und nicht rauchen. Ist die Fläche größer als ein halber Quadratmeter oder hast du Allergien, hol Fachleute.
 > Bad auf Schimmel prüfen | m1
-# ?
+# Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
 
 161 Wie oft sollte man den Teppich reinigen?
 ~ teppich reinigen | teppich waschen wie oft | teppichboden reinigen
 = Etwa einmal pro Woche saugen und einmal im Jahr gründlich reinigen.
 > Teppich reinigen | m12
-# ?
+# Tipp
 
 162 Wie bekomme ich einen verstopften Abfluss frei?
 ~ abfluss verstopft | abfluss reinigen | waschbecken läuft nicht ab | rohr verstopft
 = Versuch es zuerst mit einer Saugglocke und reinige den Siphon. Hilft das nicht, ruf einen Installateur.
 > Abfluss reinigen | m3
-# ?
+# Tipp
 
 163 Wie oft muss die Heizung gewartet werden?
 ~ heizung warten lassen | heizungswartung wie oft | gasheizung wartung | therme warten lassen
-= In der Regel einmal im Jahr, am besten im Sommer oder Herbst.
+= In der Regel einmal im Jahr, am besten im Sommer vor der Heizzeit.
 > Heizung warten lassen | m12
-# ?
+# co2online | https://www.co2online.de/energie-sparen/heizenergie-sparen/heizkosten-sparen/heizungswartung/
 
 164 Wann macht man den Frühjahrsputz?
 ~ frühjahrsputz | frühjahrsputz checkliste | wann frühjahrsputz machen
 = Viele machen ihn im März oder April. Geh Raum für Raum vor und sortiere gleich aus.
 > Frühjahrsputz | y03-20
-# ?
+# Tipp

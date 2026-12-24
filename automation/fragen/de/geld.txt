@@ -8,25 +8,25 @@
 ~ kontoauszug prüfen | wie oft kontoauszug kontrollieren | falsche abbuchung konto | konto kontrollieren wie oft
 = Mindestens einmal im Monat. Melde eine falsche Abbuchung sofort deiner Bank.
 > Kontoauszug prüfen | m1
-# ?
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/falsche-kontoabbuchungen-wo-geld-unbemerkt-verloren-geht-33087
 
 100 Wie finde ich unnötige Abos?
 ~ abos kündigen die ich nicht nutze | abos finden | welche abos habe ich vergessen | unnötige abos kündigen | abo übersicht machen
 = Geh die Abbuchungen der letzten 12 Monate durch und schreib alle Abos auf. Kündige, was du nicht nutzt.
 > Abos prüfen | m6
-# ?
+# Tipp
 
 101 Wann sollte ich den Stromanbieter vergleichen?
 ~ stromanbieter wechseln wann | stromanbieter vergleichen | stromtarif vergleichen | wie oft stromanbieter wechseln | gasanbieter vergleichen
 = Einmal im Jahr, am besten bevor deine Preisgarantie oder die Mindestlaufzeit endet.
 > Stromtarif vergleichen | m12
-# ?
+# Finanztip | https://www.finanztip.de/stromanbieter-wechseln/
 
 102 Wie fange ich mit einem Haushaltsbuch an?
 ~ haushaltsbuch führen | haushaltsbuch anfangen | ausgaben im blick behalten | ausgaben aufschreiben | wie führe ich ein haushaltsbuch
 = Schreib einen Monat lang alle Ausgaben auf und ordne sie nach Gruppen. Dann siehst du, wo du sparen kannst.
 > Haushaltsbuch auswerten | m1
-# ?
+# Tipp
 
 192 Wie spare ich am besten Geld?
 ~ geld sparen | wie kann ich mehr sparen | tipps zum sparen | monatlich sparen
@@ -44,13 +44,13 @@
 ~ dispo ausgleichen | konto überzogen | dispokredit loswerden | aus den schulden kommen
 = Ein Dispo ist teuer. Frag deine Bank nach einem günstigeren Ratenkredit und zahl feste Beträge zurück. Hilfe gibt es kostenlos bei Schuldnerberatungen.
 > Schuldnerberatung anrufen | i7
-# ?
+# Finanztip | https://www.finanztip.de/girokonto/dispo-ueberzogen-umschulden
 
 195 Was mache ich bei einer Mahnung?
 ~ mahnung bekommen | mahnung was tun | zahlungserinnerung erhalten | rechnung vergessen zu bezahlen
-= Prüf zuerst, ob die Forderung stimmt und schon bezahlt ist. Wenn sie stimmt, zahl sofort, sonst widersprich schriftlich.
+= Prüf zuerst, ob die Forderung stimmt und schon bezahlt ist. Wenn sie stimmt, zahl sofort, sonst widersprich schriftlich. Kommt ein Mahnbescheid vom Gericht, hast du in Deutschland nur 14 Tage.
 > Mahnung erledigen | i1
-# ?
+# Verbraucherzentrale Niedersachsen | https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/unterschied-zwischen-mahnung-und-mahnbescheid-119842
 
 196 Wie lange sollte man Kontoauszüge aufheben?
 ~ kontoauszüge aufbewahren | kontoauszug wie lange aufheben | alte kontoauszüge wegwerfen
@@ -68,7 +68,7 @@
 ~ belege steuererklärung | unterlagen für die steuer | steuerunterlagen sammeln | was brauche ich für die steuererklärung
 = Lohnsteuerbescheinigung, Versicherungen, Spenden, Handwerker, Fahrten und Arbeitsmittel. Sammle alles das ganze Jahr in einem Ordner.
 > Steuerbelege sortieren | m3
-# ?
+# Finanztip | https://www.finanztip.de/steuererklaerung/
 
 199 Wie wechsle ich mein Girokonto?
 ~ girokonto wechseln | bank wechseln | konto umziehen | kontowechsel
@@ -86,7 +86,7 @@
 ~ stromzähler ablesen | zählerstand melden | zählerstand notieren | gaszähler ablesen
 = Wenn der Anbieter dich bittet, außerdem bei Umzug, Anbieterwechsel und Preisänderung. Mach ein Foto vom Zählerstand.
 > Stromzähler ablesen | m12
-# ?
+# Finanztip | https://www.finanztip.de/stromzaehler/stromzaehler-ablesen/
 
 202 Wann verjährt eine Rechnung?
 ~ rechnung verjährung | verjährungsfrist rechnung | alte rechnung noch bezahlen
@@ -98,7 +98,7 @@
 ~ trinkgeld wie viel | trinkgeld restaurant | trinkgeld prozent | trinkgeld friseur
 = In Deutschland etwa 5 bis 10 Prozent, wenn du zufrieden warst. Es ist freiwillig.
 > Bargeld abheben | i1
-# ? DE
+# Tipp |  | DE
 
 204 Wie erkenne ich eine Phishing-Mail?
 ~ phishing erkennen | gefälschte mail von der bank | betrug per e-mail | verdächtige mail
@@ -110,4 +110,4 @@
 ~ beim einkaufen sparen | günstig einkaufen | lebensmittel günstig einkaufen | einkaufsliste schreiben
 = Schreib eine Liste, geh nicht hungrig los und vergleiche den Grundpreis pro Kilo. Er steht klein auf dem Preisschild.
 > Einkaufsliste schreiben | d7
-# ?
+# Tipp
