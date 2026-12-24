@@ -401,7 +401,7 @@
 # zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
 
 1264 Dürfen Hunde Reis oder Nudeln essen?
-~ darf mein hund reis essen | darf mein hund nudeln essen | hund reis | hund nudeln | reis für hunde | dürfen hunde kartoffeln essen | darf mein hund kartoffeln essen | hund kartoffeln
+~ darf mein hund reis essen | darf mein hund nudeln essen | hund reis | hund nudeln | reis für hunde | darf mein hund kartoffeln essen | hund kartoffeln
 = Ja, Reis und Nudeln darf dein Hund fressen, Kartoffeln nur gekocht.
 > -
 # zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
@@ -449,7 +449,7 @@
 # familie.de | https://www.familie.de/artikel/duerfen-katzen-thunfisch-essen-oder-ist-er-gefaehrlich--h36xj2v435
 
 1641 Warum frisst meine Katze Gras?
-~ katze frisst gras | katzengras | warum fressen katzen gras | hund frisst gras | warum frisst mein hund gras
+~ katze frisst gras | katzengras | warum fressen katzen gras | hund frisst gras
 = Vermutlich hilft es ihr, Haare und Unverdauliches wieder loszuwerden, ganz geklärt ist es nicht. Biete Katzengras an und halte giftige Pflanzen fern.
 > Neues Katzengras kaufen | d28
 # zooplus Magazin | https://www.zooplus.de/magazin/katze/katzenernaehrung/das-richtige-katzengras
@@ -525,3 +525,369 @@
 = Langsam: erst getrennte Zimmer, Decken tauschen, dann durch ein Gitter füttern. Treffen kurz halten und Fauchen aushalten. Das dauert Tage bis Wochen. Jede braucht eigenes Klo und eigenen Napf.
 > -
 # Tipp
+
+3043 Ab wann hat ein Hund Fieber?
+~ hund fieber messen | körpertemperatur hund | hund ist heiß | hund warme nase | normale temperatur hund
+= Normal sind 37,5 bis 39 Grad, ab über 40 Grad spricht man von Fieber. Bei 41 Grad oder mehr sofort zum Tierarzt.
+> Tierarzt anrufen | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/fieber-beim-hund-pyrexie
+
+3044 Woran erkenne ich einen Hitzschlag beim Hund?
+~ hund überhitzt | hund hechelt stark hitze | hund sonnenstich | hund zu heiß geworden | hund kühlen
+= Starkes Hecheln, Taumeln, Erbrechen: sofort in den Schatten, auf ein feuchtes Tuch legen, Pfoten anfeuchten und zum Tierarzt. Kein Wasser über ihn kippen. Ab 41 Grad ist es lebensgefährlich.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hitzschlag-beim-hund
+
+3045 Woran erkenne ich eine Magendrehung beim Hund?
+~ magendrehung | hund bauch aufgebläht | hund würgt ohne erfolg | hund dicker harter bauch | hund magen verdreht
+= Der Bauch wird dick und hart, der Hund ist unruhig und würgt, ohne dass etwas kommt. Das ist ein Notfall: sofort in die Tierklinik, jede Minute zählt.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/magendrehung
+
+3046 Was hilft gegen Flöhe beim Hund?
+~ flöhe hund | hund hat flöhe | flöhe loswerden | flohmittel | flöhe in der wohnung
+= Hol dir beim Tierarzt ein Flohmittel und behandle alle Tiere im Haushalt mit. Dazu Decken heiß waschen und gründlich saugen, denn die Brut sitzt in der Wohnung.
+> Flohmittel wiederholen | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/floehe
+
+3047 Mein Hund erbricht, was tun?
+~ hund kotzt | hund übergibt sich | hund erbrochen gelb | hund spuckt schaum | hund bricht ständig
+= Einmal ist oft harmlos, Wasser anbieten und beobachten. Sofort zum Tierarzt, wenn er mehrmals ohne Erfolg würgt, Blut dabei ist oder er etwas verschluckt hat.
+> Tierarzt anrufen | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-erbricht
+
+3048 Warum juckt sich mein Hund ständig?
+~ hund kratzt sich | hund juckt sich | hund leckt pfoten ständig | hund allergie | hund juckreiz
+= Oft sind es Flöhe, Milben oder eine Allergie gegen Futter oder Pollen. Such das Fell nach Flöhen ab und lass es beim Tierarzt klären, wenn es nicht aufhört.
+> Tierarzttermin ausmachen | i2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/juckreiz
+
+3049 Wie oft wird eine Hündin läufig?
+~ läufigkeit | hündin blutet | hund ist läufig | wie lange ist eine hündin läufig | erste läufigkeit
+= Meist alle sechs bis zwölf Monate, etwa zwei bis drei Wochen lang. Kleine Hündinnen starten oft ab sechs Monaten, große ab etwa zehn. In der Zeit an der Leine lassen.
+> Nächste Läufigkeit notieren | m6
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/laeufigkeit-bei-der-huendin
+
+3050 Was tun, wenn eine Biene meinen Hund gestochen hat?
+~ hund bienenstich | hund wespe gestochen | hund pfote geschwollen | hund insektenstich | hund hat biene gefressen
+= Stachel mit der Pinzette herausziehen und kühlen. Sofort zum Tierarzt bei Stich im Maul, starker Schwellung, Atemnot oder Schwäche.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/bienenstich-beim-hund-was-ist-zu-tun
+
+3051 Warum frisst mein Hund Kot?
+~ hund frisst kot | hund frisst häufchen | hund frisst pferdeäpfel | kotfressen | hund frisst katzenkot
+= Es kann Gewohnheit, Langeweile, Stress oder ein Nährstoffmangel sein. Übe „Aus“ gegen ein Leckerli, räum Kot weg und lass die Ursache beim Tierarzt klären.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-kot
+
+3052 Warum frisst mein Hund Gras?
+~ hund isst gras und kotzt | gras fressen hund | hund knabbert wiese | warum essen hunde gras
+= Meist ist das harmlos. Kommen Durchfall oder häufiges Erbrechen dazu, geh zum Tierarzt. Lass ihn nicht an gespritzten Wiesen oder Straßenrändern fressen.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-gras
+
+3053 Wie reinige ich meinem Hund die Ohren?
+~ hundeohren sauber machen | hund ohren putzen | hund schüttelt den kopf | hund ohr stinkt | ohrreiniger hund
+= Mit Ohrreiniger vom Tierarzt spülen und den Schmutz mit einem weichen Tuch abwischen. Nie Wattestäbchen nehmen. Riecht oder schmerzt das Ohr, geh zum Tierarzt.
+> Hundeohren prüfen | d14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundeohren-reinigen
+
+3054 Mein Hund riecht aus dem Maul, was hilft?
+~ hund mundgeruch | hund stinkt aus dem maul | hund zähne putzen | hund zahnstein | zahnpflege hund
+= Oft steckt Zahnbelag dahinter. Putz die Zähne mit Hundezahnbürste und Hundezahnpasta. Bei entzündetem Zahnfleisch oder Zahnstein muss der Tierarzt ran.
+> Hundezähne putzen | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/mundgeruch-bei-hunden
+
+3055 Wie gebe ich meinem Hund eine Tablette?
+~ hund tablette geben | hund spuckt tablette aus | hund medikament geben | tablette im leckerli | hund will tablette nicht
+= Versteck sie in etwas Weichem, zum Beispiel in einem Stück Leberwurst, oder in weichem Futter. Zerkleinern nur nach Rückfrage beim Tierarzt, manche Tabletten wirken dann nicht mehr richtig.
+> Tablette für den Hund | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-tablette-geben
+
+3056 Mein Hund hustet, was tun?
+~ hund hustet | zwingerhusten | hund röchelt | hund würgt und hustet | hund keucht
+= Hält es länger als einen Tag an, geh zum Tierarzt und halt Abstand zu anderen Hunden, Zwingerhusten steckt an. Bei Atemnot oder blauer Zunge sofort in die Klinik.
+> Tierarzt anrufen | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/husten-beim-hund
+
+3057 Mein Hund humpelt, was tun?
+~ hund humpelt | hund lahmt | hund tritt nicht auf | hund hebt bein | hund pfote verletzt
+= Schau zuerst zwischen den Zehen nach Scherben, Dornen oder Rissen. Schon ihn und geh zum Tierarzt, wenn es nicht schnell besser wird. Gib nie Schmerzmittel für Menschen.
+> Tierarzt anrufen | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/lahmheit-beim-hund
+
+3058 Was ist eine Scheinschwangerschaft beim Hund?
+~ scheinträchtigkeit | hündin scheinschwanger | hündin trägt spielzeug herum | hündin hat milch | hündin baut nest
+= Die Hündin verhält sich, als hätte sie Welpen, drei bis zwölf Wochen nach der Läufigkeit. Lenk sie ab und räum das Spielzeug weg. Bei harten Zitzen oder starkem Leiden zum Tierarzt.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/scheintraechtigkeit
+
+3059 Wie schütze ich Hundepfoten im Winter?
+~ pfotenpflege | hund streusalz | hund pfoten winter | hund risse in den ballen | pfotenbalsam
+= Wasch das Streusalz nach jedem Spaziergang mit lauwarmem Wasser ab. Kürz lange Haare an den Pfoten, dann bilden sich keine Schneeklumpen, und schau nach Rissen.
+> Pfoten pflegen | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundepflege-im-winter
+
+3060 Soll ich meinen Hund kastrieren lassen?
+~ hund kastrieren | rüde kastrieren | hündin kastrieren | kastration hund alter | kastrationschip
+= Das hängt von Rasse, Alter, Geschlecht und Verhalten ab, besprich es mit dem Tierarzt. Ein Nachteil kann Inkontinenz sein. Beim Rüden zeigt ein Hormonchip vorher, was sich ändern würde.
+> Tierarzttermin ausmachen | i14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-kastrieren-lassen
+
+3061 Braucht mein Hund einen Mantel?
+~ hund friert | hundemantel | ab wann frieren hunde | hund zittert | ist meinem hund kalt
+= Kleine, alte, kranke und kurzhaarige Hunde frieren schneller, ihnen hilft bei Kälte ein Mantel. Zittert er oder zieht er den Schwanz ein, geht zügig nach Hause.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/ab-wann-frieren-hunde
+
+3062 Wie stelle ich das Hundefutter um?
+~ futterumstellung | neues hundefutter | futter wechseln hund | hund verträgt neues futter nicht | futter mischen hund
+= Langsam, mindestens über eine Woche, besser über zwei: Misch jeden Tag etwas mehr vom neuen Futter unter das alte.
+> Futter umstellen | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/futterumstellung
+
+3063 Dürfen Hunde Gurke essen?
+~ hund gurke | gurke für hunde | hund salatgurke | hund zucchini | gurke hund gesund
+= Ja, als kleiner Snack in Stücken. Schmeckt die Gurke bitter, gib sie nicht, dann kann ihm schlecht werden.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-gurken-essen
+
+3064 Dürfen Hunde Kartoffeln essen?
+~ hund kartoffel | rohe kartoffel hund | hund süßkartoffel | gekochte kartoffeln hund | hund kartoffelschalen
+= Ja, gekocht, geschält und ohne Salz. Rohe Kartoffeln und Schalen enthalten giftiges Solanin und sind tabu.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kartoffeln-essen
+
+3065 Dürfen Hunde Erdbeeren essen?
+~ hund erdbeere | erdbeeren für hunde | hund beeren | hund blaubeeren | hund obst
+= Ja, in kleinen Mengen. Fang mit einer an und schau, ob er sie verträgt, denn zu viel Fruchtzucker macht Durchfall.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-erdbeeren-essen
+
+3066 Dürfen Hunde Kirschen essen?
+~ hund kirschkern | hund kirsche | hund hat kirschkerne gefressen | hund pflaume | steinobst hund
+= Nur das Fruchtfleisch ohne Kern und Stiel. In den Kernen steckt Blausäure und sie können den Darm verstopfen. Hat er viele Kerne gefressen, ruf den Tierarzt an.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kirschen-essen
+
+3067 Dürfen Hunde Kürbis essen?
+~ hund kürbis | zierkürbis giftig hund | hokkaido hund | kürbis für hunde | halloween kürbis hund
+= Speisekürbis ja, roh oder gekocht. Zierkürbisse sind absolut tabu, sie enthalten giftige Bitterstoffe.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kuerbis-essen
+
+3068 Darf mein Hund Katzenfutter fressen?
+~ hund frisst katzenfutter | katzenfutter für hunde | hund klaut katzenfutter | hundefutter für katzen | katze frisst hundefutter
+= Einmal naschen schadet meist nicht, als Dauerfutter passt es nicht zu seinem Bedarf. Stell den Katzennapf erhöht hin.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/kann-ich-meinem-hund-katzenfutter-geben
+
+3069 Meine Katze erbricht, was tun?
+~ katze kotzt | katze übergibt sich | katze spuckt haare | katze bricht | katze erbricht futter
+= Ab und zu Haare hochwürgen ist normal. Erbricht sie mehrmals hintereinander, ist Blut dabei oder frisst sie nicht, geh zum Tierarzt.
+> Tierarzt anrufen | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-erbricht
+
+3070 Meine Katze hat Durchfall, was tun?
+~ katze durchfall | katze weicher kot | katze dünnpfiff | kätzchen durchfall | katzenklo stinkt durchfall
+= Viel frisches Wasser hinstellen und nichts Neues füttern. Dauert es länger als 24 Stunden oder kommt etwas dazu, geh zum Tierarzt, mit Kätzchen sofort.
+> Tierarzt anrufen | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/durchfall-bei-katzen
+
+3071 Warum niest meine Katze?
+~ katze niest | katzenschnupfen | katze erkältet | katze nase läuft | katze tränende augen
+= Gelegentlich ist es nur Staub oder ein starker Duft. Niest sie oft, tränen die Augen oder frisst sie schlecht, geh zum Tierarzt, es kann Katzenschnupfen sein.
+> Tierarzt anrufen | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-niest
+
+3072 Wie lange ist eine Katze rollig?
+~ rollige katze | katze schreit nachts | katze jault | katze wälzt sich am boden | rolligkeit
+= Etwa drei bis zehn Tage. Ohne Paarung geht es oft schon nach neun Tagen wieder los. Dauerhaft hilft nur eine Kastration.
+> Kastration besprechen | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-rollig
+
+3073 Wie oft muss man eine Katze impfen?
+~ katze impfen | kitten impfung | katzenseuche impfung | wohnungskatze impfen | impfung kätzchen wann
+= Kätzchen werden ab der achten Woche geimpft, dann noch einmal mit 12 und 16 Wochen und mit 15 Monaten. Danach je nach Impfstoff jedes Jahr bis alle drei Jahre, das sagt dir der Tierarzt.
+> Katze impfen | m12
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzen-impfen-lassen
+
+3074 Was hilft gegen Haarballen bei Katzen?
+~ haarballen katze | katze würgt haare | malzpaste | katze haarknäuel
+= Regelmäßig bürsten, Katzengras anbieten und viel trinken lassen. Frisst und trinkt sie weniger oder tut der Bauch weh, sofort zum Tierarzt.
+> Katze bürsten | d3
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/haarballen
+
+3075 Ist meine Katze zu dick?
+~ katze übergewicht | dicke katze | katze abnehmen | wie viel wiegt eine katze | diätfutter katze
+= Spürst du die Rippen nicht mehr und siehst keine Taille, ist sie zu dick. Lass sie langsam und mit Plan vom Tierarzt abnehmen, nie hungern: Das schadet der Leber.
+> Katze wiegen | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-uebergewichtig
+
+3076 Wie lange ist eine Katze trächtig?
+~ katze schwanger | trächtige katze | wie lange tragen katzen | katzenbabys wann | katze bekommt junge
+= Etwa neun Wochen. Nach rund 15 bis 18 Tagen werden die Zitzen rosa, nach fünf Wochen wird der Bauch dicker. Lass sie beim Tierarzt untersuchen.
+> Tierarzttermin ausmachen | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/die-traechtige-katze
+
+3077 Wie alt ist meine Katze in Menschenjahren?
+~ katzenjahre | katzenalter umrechnen | katze menschenjahre | wann ist eine katze alt | katze senior
+= Mit zwei Jahren ist sie etwa 24 Menschenjahre alt, danach zählt jedes Jahr etwa vier. Ab elf Jahren gilt eine Katze als Senior.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzenalter
+
+3078 Wie alt ist mein Hund in Menschenjahren?
+~ hundejahre | hundealter umrechnen | hund menschenjahre | ein hundejahr sieben jahre | wann ist ein hund alt
+= Mal sieben stimmt nicht genau: Mit einem Jahr ist er etwa 14 bis 20 Menschenjahre alt, mit zehn Jahren je nach Größe 60 bis 94. Große Hunde altern schneller.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hundejahre-in-menschenjahren/
+
+3079 Was tun, wenn eine Katze angefahren wurde?
+~ katze angefahren | verletztes tier auf der straße | katze unfall | tier angefahren polizei
+= Straße sichern, die Katze vorsichtig in eine Decke und Kiste legen und zum Tierarzt fahren. Oder ruf die Polizei, sie hilft weiter. Fahr nie einfach weg.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-angefahren
+
+3080 Meine Katze kann nicht pinkeln, was tun?
+~ kater pinkelt nicht | katze presst im klo | katze harnverhalt | katze sitzt ständig im klo | katze blasenentzündung
+= Das ist ein Notfall, vor allem bei Katern: Kommt kein oder kaum Urin, sofort zum Tierarzt, auch nachts. Nicht bis morgen warten.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/flutd-bei-katzen
+
+3081 Warum tritt meine Katze mit den Pfoten?
+~ milchtritt | katze knetet | katze tretelt | katze knetet decke | katze tritt auf mir herum
+= Das ist der Milchtritt: Als Baby hat sie so den Milchfluss angeregt. Heute heißt es, dass sie sich sicher und wohl fühlt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milchtritt
+
+3082 Warum bringt mir meine Katze Mäuse?
+~ katze bringt maus | tote maus geschenk | katze jagt vögel | katze bringt beute | katze maus im haus
+= Sie bringt ihre Beute an einen sicheren Ort, und das ist dein Zuhause. Schimpf nicht, räum sie mit Handschuhen weg und spiel täglich mit ihr, dann jagt sie oft weniger.
+> -
+# Tipp
+
+3083 Wie transportiere ich eine Katze zum Tierarzt?
+~ katze in transportbox | katze will nicht in die box | katze autofahren | katze miaut im auto | transportbox gewöhnen
+= Lass die Box Tage vorher offen mit Decke und Leckerli stehen. Am besten geht eine, die sich oben öffnet. Im Auto festmachen und mit einem Tuch abdecken.
+> Transportbox hinstellen | i3
+# Tipp
+
+3084 Wie bürste ich meinen Hund richtig?
+~ hund bürsten | fellpflege hund | hund verfilzt | hund kämmen | hundefell pflegen
+= In Wuchsrichtung, von den Spitzen zum Ansatz, und danach viel loben. Langes Fell am besten täglich, kurzes einmal pro Woche. Knoten mit den Fingern lösen, nicht reißen.
+> Hund bürsten | d7
+# Tipp
+
+3085 Wie beschäftige ich meinen Hund zu Hause?
+~ hund langweilt sich | spiele für hunde | hund beschäftigen bei regen | hund auslasten | schnüffelteppich
+= Versteck Futter in der Wohnung oder in einer Rolle aus einem Handtuch, übe kleine Tricks oder lass ihn Spielzeug suchen. Zehn Minuten Nasenarbeit machen richtig müde.
+> Mit dem Hund spielen | d1
+# Tipp
+
+3086 Wie beschäftige ich eine Wohnungskatze?
+~ katze langweilt sich | katze spielen | katzenspielzeug selber machen | katze allein zuhause beschäftigen | katze nachts aktiv
+= Zweimal am Tag zehn Minuten mit einer Angel spielen, zum Schluss Futter geben. Kratzbaum am Fenster, Kartons und versteckte Leckerli helfen dazwischen.
+> Mit der Katze spielen | d1
+# Tipp
+
+3087 Mein Hund springt Leute an, was tun?
+~ hund springt hoch | hund anspringen abgewöhnen | hund springt besuch an | hund begrüßt zu wild | welpe springt
+= Dreh dich weg und beachte ihn erst, wenn alle vier Pfoten am Boden sind, dann sofort loben. Bitte auch den Besuch, das so zu machen.
+> -
+# Tipp
+
+3088 Wie lernt mein Hund, auf Zuruf zu kommen?
+~ rückruf trainieren | hund kommt nicht | hund hört nicht | hund rennt weg | hund abrufen
+= Nimm ein Wort nur dafür, übe erst in der Wohnung und belohne jedes Kommen mit etwas richtig Gutem. Draußen mit langer Leine üben. Nie schimpfen, wenn er kommt.
+> Rückruf üben | d1
+# Tipp
+
+3089 Mein Welpe beißt mich, wie höre ich das auf?
+~ welpe beißt | welpe schnappt | beißhemmung | welpe knabbert an händen | junger hund beißt in hosen
+= Spiel sofort abbrechen, ruhig werden und ihm stattdessen ein Kauspielzeug geben. Welpen brauchen viel Schlaf, übermüdet beißen sie mehr.
+> -
+# Tipp
+
+3090 Mein Hund hat Angst vor Gewitter, was hilft?
+~ hund angst gewitter | hund angst knall | hund zittert bei donner | hund panik | angsthund beruhigen
+= Rollläden runter, Musik an und ruhig bei ihm bleiben. Er darf sich verstecken und deine Nähe suchen. Bei starker Angst frag den Tierarzt nach Hilfe.
+> -
+# Tipp
+
+3091 Wie viel Futter braucht mein Hund?
+~ hund futtermenge | wie viel gramm hundefutter | hund wie viel fressen | hund ist zu dick | hund zu dünn
+= Das steht als Richtwert auf der Packung, je nach Gewicht und Bewegung. Rippen solltest du leicht fühlen, aber nicht sehen. Leckerli zählst du mit.
+> Hund wiegen | m1
+# Tipp
+
+3092 Was mache ich mit meinem toten Haustier?
+~ haustier gestorben | hund beerdigen | katze im garten begraben | tierbestattung | hund ist tot
+= Der Tierarzt oder ein Tierbestatter hilft dir. Im eigenen Garten ist es oft erlaubt, mindestens 50 Zentimeter tief und nicht im Wasserschutzgebiet, frag deine Gemeinde. Es tut mir leid.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tierbestattung | DE
+
+3093 Wie erkenne ich, dass meine Katze Schmerzen hat?
+~ katze schmerzen | katze versteckt sich | katze frisst weniger | katze ist anders als sonst | katze krank erkennen
+= Katzen zeigen es kaum: Sie verstecken sich, putzen sich weniger, springen nicht mehr oder fressen schlecht. Geh dann zum Tierarzt und gib nie Schmerzmittel für Menschen.
+> Tierarzt anrufen | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/schmerzen-bei-katzen
+
+3094 Welcher Hund passt zu mir?
+~ welche hunderasse | hund für anfänger | hund für wohnung | hund für kinder
+= Entscheidend sind deine Zeit, Bewegung und Wohnung, nicht das Aussehen. Labrador und Golden Retriever gelten als freundlich, brauchen aber viel Auslauf. Schau auch ins Tierheim.
+> Tierheim besuchen | i7
+# Tipp
+
+3095 Welche Hunde sind gut für Allergiker?
+~ hund für allergiker | pudel allergie | hund der nicht haart | tierhaarallergie hund | katze für allergiker
+= Ein Hund ganz ohne Allergene existiert nicht, auch Pudel lösen manchmal Beschwerden aus. Verbring vorher mehrmals Zeit mit genau diesem Tier und frag deinen Arzt.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hunde-fuer-allergiker/
+
+3096 Welche ist die größte Hunderasse?
+~ größter hund der welt | kleinster hund der welt | deutsche dogge größe | irischer wolfshund | chihuahua größe
+= Zu den größten zählen Irischer Wolfshund und Deutsche Dogge mit rund 80 Zentimetern Schulterhöhe. Der Chihuahua gilt als kleinste Rasse.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chihuahua_(Hunderasse)
+
+3097 Welche Katzenrasse ist am größten?
+~ größte katze | maine coon | maine coon gewicht | große hauskatze | norwegische waldkatze
+= Die Maine Coon gehört zu den größten Hauskatzen, Kater werden oft sieben Kilo und schwerer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maine-Coon-Katze
+
+3098 Was fressen Hamster?
+~ hamsterfutter | hamster obst | hamster frisst | hamster wie viel futter | hamster gemüse
+= Körner, Samen, Grünfutter und Gemüse, dazu etwas tierisches Eiweiß wie Mehlwürmer. Süßes und Joghurtdrops gehören nicht in den Napf.
+> Hamster füttern | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+3099 Wie groß muss ein Hamsterkäfig sein?
+~ hamsterkäfig größe | hamster gehege | hamsterrad größe | einstreu hamster | hamster buddeln
+= Mindestens ein Quadratmeter Grundfläche und 70 Zentimeter hoch, mit tiefer Einstreu zum Graben. Übliche Käfige sind viel zu klein. Im Laufrad muss der Rücken gerade bleiben.
+> Hamsterkäfig reinigen | d7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+3100 Was fressen Wellensittiche?
+~ wellensittich futter | kolbenhirse | vogel futter zuhause | wellensittich obst | wellensittich gemüse
+= Täglich frische Kräuter, Gräser und Gemüse, frisches Wasser und ein bis zwei Teelöffel Körnerfutter pro Vogel. Kolbenhirse nur selten, sie macht dick.
+> Vogelwasser wechseln | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+3101 Welche Fische sind gut für Anfänger?
+~ aquarium anfänger | erste fische | guppys | aquarium einrichten | aquarium wie groß
+= Guppys, Platys oder Panzerwelse in einem Becken ab etwa 60 Litern. Lass das Wasser drei bis vier Wochen einlaufen, bevor Fische einziehen.
+> Fische einsetzen | i28
+# Tipp
+
+3102 Was fressen Schildkröten?
+~ schildkröte futter | landschildkröte füttern | schildkröte salat | schildkröte löwenzahn | griechische landschildkröte
+= Landschildkröten fressen vor allem Wildkräuter wie Löwenzahn, Klee und Wegerich. Obst, Nudeln und Fleisch vertragen sie nicht. Wasserschildkröten brauchen anderes Futter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Landschildkröte
+
+3103 Darf man Enten füttern?
+~ enten füttern | enten brot | enten im park | schwäne füttern | was fressen enten
+= Besser nicht, vielerorts ist es verboten. Brot quillt im Magen und verschmutzt das Wasser.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/entenfuetterung/
