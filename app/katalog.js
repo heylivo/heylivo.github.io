@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse"];
-  var VERSION = 7; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 8; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -196,6 +196,8 @@
     var s = simple(text), x = d.exact[s];
     // "Wann ist die U7?" zuerst in den eigenen Fristen suchen, erst zum Schluss (LATE) allgemein antworten
     if (x && o.min > LATE && !o.group && L[l].own.test(s)) return null;
+    // "Vitamin D", "Blut spenden": nur Stichwörter - auch dann erst die eigenen Fristen, danach (LATE) die Antwort
+    if (x && o.min > LATE && !o.group && x.g !== "heylivo" && s.split(" ").length < 3 && !typesOf(text, l)) return null;
     if (x) return (x.g === "heylivo") === (o.group === "heylivo") ? { e: x, s: 1 } : null; // wörtlich dieselbe Frage
     if (!o.group && (L[l].own.test(s) || L[l].never.test(s))) return null;
     var r = rank(text, l, d, o.group), a = r[0], b = r[1], named = L[l].app.test(s);

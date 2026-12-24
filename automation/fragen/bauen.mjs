@@ -7,7 +7,7 @@
 //   83 Wie oft sollte man die Waschmaschine reinigen?      Nummer (bleibt für immer) und Frage
 //   ~ waschmaschine stinkt | waschmaschine reinigen        weitere Formulierungen
 //   = Etwa einmal im Monat ...                             Antwort, höchstens 3 Sätze
-//   > Waschmaschine reinigen | m1                          Erinnerung (Rhythmus siehe app/katalog.js), Pflicht außer bei heylivo
+//   > Waschmaschine reinigen | m1                          Erinnerung (Rhythmus siehe app/katalog.js), Pflicht außer bei heylivo; "> -" = bewusst ohne (Notfälle)
 //   # Quelle | https://... | DE                            Quelle, Link, Land (nur dort zeigen); "# ?" oder "# ? DE" = noch nicht geprüft
 //   # Tipp                                                 allgemeine Empfehlung ohne Quelle, nur für Harmloses (nie Gesundheit, Recht, Geldfristen)
 // Testfragen: automation/fragen/<Sprache>/test.tsv: Nummer (mehrere mit Komma; 0 = Livo darf nicht aus dem Katalog antworten), Tab, Frage.
@@ -36,7 +36,7 @@ for (const lang of fs.readdirSync(HERE).filter((f) => fs.statSync(path.join(HERE
         const c = line[0], v = line.slice(1).trim(), p = v.split("|").map((x) => x.trim());
         if (c === "~") r.f.push(...p.filter(Boolean));
         else if (c === "=") r.a = v;
-        else if (c === ">") r.e = p;
+        else if (c === ">") { if (v === "-") r.noPlan = true; else r.e = p; }
         else if (c === "#") { if (v[0] === "?") { r.open = true; if (v.slice(1).trim()) r.l = v.slice(1).trim(); } else { if (p[0] === "Tipp") r.tip = true; else r.q = p[0]; if (p[1]) r.u = p[1]; if (p[2]) r.l = p[2]; } }
         else { const m = /^(\d+) (.+)$/.exec(line); if (!m) { err(`${where}: Zeile "${line}"`); continue; } r.i = +m[1]; r.f = [m[2]]; }
       }
@@ -44,7 +44,7 @@ for (const lang of fs.readdirSync(HERE).filter((f) => fs.statSync(path.join(HERE
       if (ids.has(r.i)) err(`${where}: Nummer doppelt`);
       ids.add(r.i);
       if (r.a.length > 260) err(`${where}: Antwort zu lang (${r.a.length})`);
-      if (g !== "heylivo" && !(r.e && r.e[0] && /^([mdil]\d+|y\d\d-\d\d)$/.test(r.e[1]))) err(`${where}: Erinnerung fehlt oder falsch`);
+      if (g !== "heylivo" && !r.noPlan && !(r.e && r.e[0] && /^([mdil]\d+|y\d\d-\d\d)$/.test(r.e[1]))) err(`${where}: Erinnerung fehlt oder falsch`);
       if (g !== "heylivo" && !r.q && !r.tip) r.open = true;
       if (g === "gesundheit" && r.tip) err(`${where}: Gesundheit nur mit Quelle, nicht als Tipp`);
       for (const f of r.f) {

@@ -1,7 +1,7 @@
 60 Welche Nummer hat der Notruf?
 ~ notruf nummer | welche nummer bei notfall | nummer der polizei | nummer der feuerwehr | wie rufe ich einen krankenwagen | notrufnummer rettungsdienst | wie ist die notrufnummer | notruf | notfall wen anrufen | rettungsdienst nummer | feuerwehr anrufen | 112 oder 110 | krankenwagen rufen
 = Die 112 für Feuerwehr und Rettungsdienst, in der ganzen EU und kostenlos. Die Polizei erreichst du in Deutschland unter 110.
-> Notfallnummern aufschreiben | i1
+> -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
 61 Welche Nummer hat der ärztliche Bereitschaftsdienst?
@@ -141,3 +141,297 @@
 = Frag in deiner Hausarztpraxis. Dort stehen viele Impfungen in der Akte, und du kannst einen neuen Pass bekommen.
 > Impfpass prüfen lassen | m12
 # Barmer | https://www.barmer.de/gesundheit-verstehen/medizin/impfen/impfpass-1054664
+
+704 Was hilft gegen Kopfschmerzen?
+~ kopfschmerzen | mein kopf tut weh | kopfweh | ich habe kopfschmerzen | kopfschmerzen loswerden | was tun bei kopfschmerzen | spannungskopfschmerzen | oft kopfschmerzen
+= Oft helfen Ruhe, frische Luft, Entspannung und genug trinken, kurzzeitig auch ein Schmerzmittel. Brauchst du an mehr als zehn Tagen im Monat Tabletten, geh zum Arzt. Bei plötzlichen, sehr starken Schmerzen ruf 112.
+> Kopfschmerztagebuch führen | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/spannungskopfschmerzen.html
+
+705 Was tun bei Nasenbluten?
+~ nasenbluten | meine nase blutet | nasenbluten stoppen | kind hat nasenbluten | was hilft gegen nasenbluten | nase blutet was tun | nasenbluten kopf nach hinten
+= Setz dich aufrecht hin, beug den Kopf leicht nach vorn und drück die Nasenflügel einige Minuten fest zusammen. Blutet es trotzdem weiter, brauchst du ärztliche Hilfe, zum Beispiel unter 116117.
+> Arzt anrufen | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
+
+706 Ab wann hat ein Kind Fieber?
+~ fieber bei kindern | kind hat fieber | ab wann ist es fieber | ab wieviel grad fieber | baby hat fieber | fieber kind was tun | ab wann fieber beim kind | fieber beim baby
+= Bei Kindern ab 38,5 Grad, bei Babys unter drei Monaten schon ab 38 Grad. Ein so junges Baby mit Fieber muss immer ärztlich untersucht werden, und auch jedes Kind, das nicht mehr trinkt.
+> Fieber messen | i0
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/fieber-bei-kindern.html
+
+707 Was hilft gegen Halsschmerzen?
+~ halsschmerzen | halsweh | mein hals tut weh | ich habe halsschmerzen | kratzen im hals | hausmittel halsschmerzen | schluckbeschwerden
+= Meist gehen sie mit der Erkältung in ein bis zwei Wochen weg. Warmer Tee tut vielen gut, gegen starke Schmerzen kann Ibuprofen oder Paracetamol helfen. Wird es schlimmer, geh zum Arzt.
+> Arzttermin prüfen | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+708 Was hilft gegen Husten?
+~ husten | ich habe husten | reizhusten | husten geht nicht weg | hausmittel gegen husten | wie lange dauert husten | husten seit wochen | kind hustet
+= Husten klingt meist in einigen Wochen von selbst ab. Etwas Honig am Abend kann Kindern über einem Jahr helfen, Babys dürfen keinen bekommen. Dauert er länger als acht Wochen oder bekommst du schlecht Luft, geh zum Arzt.
+> Husten prüfen | i21
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+709 Wie lange darf ich Nasenspray nehmen?
+~ nasenspray wie lange | schnupfen was hilft | schnupfen | verstopfte nase | nase zu | nasenspray abhängig | meine nase ist verstopft | was hilft gegen schnupfen | laufende nase
+= Abschwellendes Nasenspray höchstens eine Woche am Stück, sonst schwillt die Nase danach erst recht zu. Eine Erkältung klingt meist in ein bis zwei Wochen ab.
+> Nasenspray absetzen | i6
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+710 Helfen Antibiotika bei einer Erkältung?
+~ antibiotika bei erkältung | brauche ich antibiotika | antibiotika gegen grippe | antibiotika gegen husten | hilft antibiotikum bei schnupfen
+= Normalerweise nicht. Erkältungen kommen meist von Viren, und Antibiotika wirken nur gegen Bakterien.
+> Arzttermin prüfen | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bei-erkaeltungen-antibiotika-nehmen-oder-nicht.html
+
+711 Was hilft gegen Durchfall?
+~ durchfall | ich habe durchfall | durchfall stoppen | was tun bei durchfall | magen darm | magen-darm-grippe | durchfall was essen | kind hat durchfall
+= Trink viel, dann geht er meist nach einigen Tagen vorbei. Bei Schwindel, Blut, Fieber oder wenn er stark ist, hol ärztlichen Rat. Bei kleinen Kindern und alten Menschen lieber früher.
+> Durchfall beobachten | i2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/durchfall.html
+
+712 Wie lange ist man mit Magen-Darm ansteckend?
+~ magen darm ansteckend | norovirus | norovirus wie lange ansteckend | wann wieder arbeiten nach magen darm | magen darm wann wieder in die kita | wie lange dauert magen darm | brechdurchfall
+= Beim Norovirus klingen die Beschwerden meist nach ein bis zwei Tagen ab. Bleib danach noch 48 Stunden zu Hause und wasch dir zwei Wochen lang besonders gründlich die Hände.
+> Wieder zur Arbeit oder Kita | i3
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+713 Was hilft bei Rückenschmerzen?
+~ rückenschmerzen | mein rücken tut weh | kreuzschmerzen | ich habe rückenschmerzen | was tun bei rückenschmerzen | hexenschuss | rücken verspannt | rückenweh
+= Bleib in Bewegung, das hilft am besten. Meist gehen sie nach Tagen oder Wochen von selbst weg. Bei Taubheit, Lähmung oder Problemen mit der Blase geh sofort zum Arzt.
+> Rückenübungen | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html
+
+714 Was hilft bei Nackenschmerzen?
+~ nackenschmerzen | steifer nacken | nacken verspannt | verspannter nacken | nacken tut weh | verspannungen im nacken | schulter verspannt
+= Beweg dich weiter wie gewohnt, auch wenn es zieht. Meist klingen sie in ein bis zwei Wochen ab. Mit hohem Fieber und starken Kopfschmerzen musst du sofort zum Arzt.
+> Nackenübungen | d1
+# gesund.bund.de | https://gesund.bund.de/nackenschmerzen
+
+715 Wie entferne ich eine Zecke?
+~ zecke entfernen | ich habe eine zecke | zeckenbiss | zecke rausziehen | zecke beim menschen | zeckenstich | zecke beim kind | zecke was tun
+= Zieh sie mit Zeckenkarte oder Pinzette langsam heraus, ohne sie zu quetschen, und nimm kein Öl und keinen Klebstoff. Beobachte die Stelle einige Wochen. Wird die Rötung größer oder bekommst du Fieber, geh zum Arzt.
+> Zeckenstich kontrollieren | i14
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
+
+716 Was hilft gegen Kopfläuse?
+~ kopfläuse | läuse | mein kind hat läuse | läuse loswerden | läuse behandeln | nissen entfernen | läuse in der kita | läuse in der schule
+= Meist werden Mittel mit Silikonöl aus der Apotheke empfohlen. Kämm das nasse Haar danach mit Spülung und Läusekamm Strähne für Strähne aus und prüf es wieder. Sag in Kita oder Schule Bescheid.
+> Läusebehandlung prüfen | i8
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
+
+717 Was hilft beim Einschlafen?
+~ ich kann nicht schlafen | einschlafen | schlecht schlafen | ich schlafe schlecht | schlafprobleme | besser schlafen | schneller einschlafen | schlafstörungen | nachts wach liegen | ich liege nachts wach
+= Geh immer zur gleichen Zeit ins Bett, iss abends leicht und meide Kaffee, Alkohol und spätes Bildschirmlicht. Hält es wochenlang an, sprich mit deiner Ärztin oder deinem Arzt.
+> Schlafenszeit | d1
+# gesund.bund.de | https://gesund.bund.de/gut-schlafen
+
+718 Was tun bei großer Hitze?
+~ hitze | hitzewelle | was hilft bei hitze | es ist so heiß | tipps gegen hitze | wohnung zu heiß | sommerhitze | hitze ertragen
+= Trink genug, bleib mittags im Schatten, trag einen Hut und halt die Wohnung mit geschlossenen Rollläden kühl. Wird jemand verwirrt oder ohnmächtig, ruf sofort 112.
+> Genug trinken | d1
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+719 Was tun bei einem Sonnenstich?
+~ sonnenstich | zu lange in der sonne | hitzschlag | hitzeschlag | sonnenstich symptome | kind sonnenstich | kreislauf hitze
+= Bring die Person an einen kühlen Ort und gib ihr viel zu trinken, solange sie wach ist. Miss die Temperatur. Bei Verwirrtheit oder Bewusstlosigkeit ruf sofort 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+720 Welche Anzeichen hat ein Herzinfarkt?
+~ herzinfarkt | herzinfarkt symptome | herzinfarkt erkennen | schmerzen in der brust | brustschmerzen | stechen in der brust | druck auf der brust | herzinfarkt frauen
+= Starke Schmerzen oder Druck in der Brust über mehr als fünf Minuten, oft bis in Arm, Rücken oder Kiefer, dazu Atemnot, Übelkeit oder kalter Schweiß. Ruf sofort 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/herzinfarkt
+
+721 Welche Anzeichen hat ein Schlaganfall?
+~ schlaganfall | schlaganfall erkennen | schlaganfall symptome | mundwinkel hängt | plötzlich taub | kann plötzlich nicht sprechen | arm plötzlich taub
+= Plötzliche Schwäche oder Taubheit, ein hängender Mundwinkel oder Probleme beim Sprechen oder Sehen. Ruf schon beim Verdacht sofort 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/schlaganfall
+
+722 Was tun, wenn jemand bewusstlos ist?
+~ bewusstlos | jemand ist ohnmächtig | ohnmacht was tun | stabile seitenlage | erste hilfe bewusstlos | jemand atmet nicht | wiederbelebung | herzdruckmassage | reanimation
+= Ruf 112 und prüf die Atmung. Atmet die Person, bring sie in die stabile Seitenlage. Atmet sie nicht, leg sie auf den Rücken und beginn sofort mit der Herzdruckmassage.
+> Erste-Hilfe-Kurs buchen | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+723 Was tun bei einer stark blutenden Wunde?
+~ starke blutung | wunde blutet stark | druckverband | blutung stoppen | tiefe schnittwunde | tief geschnitten | wunde hört nicht auf zu bluten | schnitt im finger
+= Press ein sauberes Tuch fest auf die Wunde und leg dann einen Druckverband an. Hört es nicht auf oder ist viel Blut da, ruf 112.
+> Verbandskasten auffüllen | i1
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+724 Was tun, wenn sich ein Kind verschluckt?
+~ kind verschluckt | verschluckt | baby verschluckt | erstickt | etwas im hals stecken | fremdkörper verschluckt | kind bekommt keine luft
+= Kann es noch husten, lass es weiter husten. Bekommt es keine Luft, ruf 112, beug es nach vorn und schlag kräftig zwischen die Schulterblätter.
+> Erste-Hilfe-Kurs für Kinder | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-kindern
+
+725 Was tun bei einer Vergiftung?
+~ vergiftung | kind hat reinigungsmittel getrunken | giftnotruf | etwas giftiges gegessen | tabletten verschluckt kind | pilzvergiftung | kind hat etwas giftiges verschluckt | vergiftet
+= Bei schweren Zeichen wie Bewusstlosigkeit oder Atemnot ruf sofort 112. Sonst ruf den Giftnotruf deiner Region an und halt die Packung bereit.
+> -
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-vergiftungen
+
+726 Welcher Blutdruck ist normal?
+~ blutdruck normal | blutdruck werte | wie hoch darf der blutdruck sein | ist mein blutdruck zu hoch | bluthochdruck ab wann | zu hoher blutdruck | blutdruck 140 | blutdruck messen
+= Bei Erwachsenen unter 140 zu 90. Liegt er in Ruhe mehrmals darüber, lass das ärztlich prüfen.
+> Blutdruck messen | d7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
+
+727 Wie oft darf man Blut spenden?
+~ blutspenden | blut spenden wie oft | blutspende voraussetzungen | wer darf blut spenden | blutspende abstand | wann wieder blut spenden
+= Frauen etwa alle drei Monate, höchstens viermal im Jahr. Männer etwa alle zwei Monate, höchstens sechsmal. Du musst gesund und erwachsen sein und mehr als 50 Kilo wiegen.
+> Blut spenden | m3
+# gesund.bund.de | https://gesund.bund.de/blutspende | DE
+
+728 Wie oft muss man zur Mammografie?
+~ mammografie wie oft | mammographie screening | brustkrebs vorsorge | brustkrebsvorsorge | brustkrebs früherkennung | ab wann mammografie | einladung mammographie
+= Frauen von 50 bis 75 werden alle zwei Jahre dazu eingeladen. Die Kasse bezahlt.
+> Mammografie-Termin | m24
+# gesund.bund.de | https://gesund.bund.de/krebsfrueherkennung | DE
+
+729 Was hilft gegen Schluckauf?
+~ schluckauf | ich habe schluckauf | schluckauf loswerden | schluckauf weg | schluckauf stoppen | hicks
+= Oft hilft es, etwa 30 Sekunden die Luft anzuhalten oder langsam kleine Schlucke zu trinken. Hört er lange nicht auf, frag ärztlich nach.
+> Schluckauf prüfen | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
+
+730 Was hilft gegen Muskelkater?
+~ muskelkater | ich habe muskelkater | muskelkater loswerden | muskelkater wie lange | sport mit muskelkater | muskelkater was tun
+= Er geht meist in etwa vier Tagen von selbst weg. Schon die Muskeln und beweg dich nur leicht, Wärme tut vielen gut. Dehnen verhindert ihn kaum.
+> Wieder trainieren | i4
+# Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
+
+731 Was hilft gegen einen Kater?
+~ kater nach alkohol | zu viel getrunken | verkatert | kater loswerden | kopfschmerzen nach alkohol | ich habe einen kater | alkohol kater was tun
+= Zeit, Schlaf und viel Wasser, am besten mit Mineralstoffen, denn Alkohol entzieht dem Körper Flüssigkeit. Trink beim nächsten Mal zwischendurch Wasser.
+> Viel trinken | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
+
+732 Was tun bei einem Wespenstich?
+~ wespenstich | bienenstich insekt | von einer wespe gestochen | wespe hat mich gestochen | biene hat gestochen | insektenstich | mückenstich juckt | insektenstich geschwollen
+= Meist reicht Kühlen, und die Schwellung geht zurück. Bei Atemnot, Schwindel, Schwellung im Gesicht oder einem Stich im Mund ruf sofort 112.
+> Stich kontrollieren | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
+
+733 Wie bekomme ich genug Vitamin D?
+~ vitamin d | vitamin d mangel | vitamin d tabletten | vitamin d im winter | soll ich vitamin d nehmen | wie viel sonne für vitamin d
+= Meist reicht es, Gesicht, Hände und Arme zwei- bis dreimal in der Woche einige Minuten ohne Sonnenschutz in die Sonne zu halten. Ob du Tabletten brauchst, klärst du am besten ärztlich.
+> Rausgehen | d2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/vitamin-d-mangel.html
+
+734 Wie viel Kaffee am Tag ist gesund?
+~ wie viel kaffee am tag | zu viel kaffee | wie viele tassen kaffee am tag | koffein am tag | wie viel koffein ist ok | kaffee in der schwangerschaft | wie viel kaffee ist erlaubt
+= Bis zu 400 Milligramm Koffein am Tag gelten für gesunde Erwachsene als unbedenklich, das sind etwa vier Tassen. Schwangere und Stillende bleiben unter 200 Milligramm.
+> Weniger Kaffee | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Coffein
+
+735 Wie viel Obst und Gemüse sollte man am Tag essen?
+~ fünf portionen am tag | obst und gemüse am tag | 5 am tag | wie viel obst am tag | wie viel gemüse am tag | gesund essen | gesunde ernährung
+= Mindestens fünf Portionen am Tag, eine Portion passt in deine Hand. Am besten bunt und aus der Saison.
+> Obst und Gemüse einkaufen | d3
+# Deutsche Gesellschaft für Ernährung | https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/
+
+736 Wie viel Alkohol ist noch okay?
+~ wie viel alkohol am tag | alkohol gesundheit | wie viel wein am tag | wie viel bier am tag | zu viel alkohol | weniger alkohol trinken | alkoholgrenze gesundheit
+= Am besten keiner. Als risikoarm gelten für Frauen höchstens 12 Gramm und für Männer höchstens 24 Gramm am Tag. 12 Gramm sind etwa ein kleines Bier. Wer sich Sorgen macht, findet Hilfe in der Hausarztpraxis.
+> Alkoholfreier Tag | d2
+# gesund.bund.de | https://gesund.bund.de/alkohol
+
+737 Was hilft gegen Mundgeruch?
+~ mundgeruch | ich habe mundgeruch | mundgeruch loswerden | schlechter atem | atem riecht | mundgeruch am morgen
+= Putz gründlich, reinige auch Zahnzwischenräume und Zunge und trink genug. Morgens ist er normal. Bleibt er trotzdem, geh zum Zahnarzt.
+> Zahnarzttermin | i7
+# gesund.bund.de | https://gesund.bund.de/mundgeruch
+
+738 Was hilft gegen Fußpilz?
+~ fußpilz | ich habe fußpilz | fußpilz behandeln | fußpilz loswerden | juckende füße | haut zwischen den zehen | wie lange fußpilz behandeln
+= Eine rezeptfreie Creme aus der Apotheke, je nach Mittel eine Woche oder drei bis sechs Wochen lang. Halt die Füße trocken und wasch Socken und Handtücher bei mindestens 60 Grad.
+> Fußpilzcreme auftragen | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-hilft-gegen-fusspilz.html
+
+739 Wie werde ich Warzen los?
+~ warzen | warze am fuß | dornwarze | warze am finger | warzen entfernen | warzen behandeln | kind hat warzen
+= Die meisten sind harmlos und verschwinden mit der Zeit von selbst, das kann aber Monate dauern. Mittel dagegen gibt es in der Apotheke. Lass Unklares ärztlich ansehen.
+> Warze kontrollieren | m1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/warzen.html
+
+740 Was hilft gegen Schnarchen?
+~ schnarchen | mein mann schnarcht | ich schnarche | schnarchen stoppen | partner schnarcht | schnarchen was tun
+= Schlaf auf der Seite statt auf dem Rücken und trink abends keinen Alkohol. Übergewicht verstärkt es oft. Setzt der Atem aus oder bist du tags sehr müde, geh zum Arzt.
+> Arzttermin wegen Schnarchen | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen
+
+741 Was hilft gegen Heuschnupfen?
+~ heuschnupfen | pollenallergie | pollen allergie was tun | allergie auf pollen | augen jucken pollen | niesen im frühling | heuschnupfen lindern
+= Halt bei starkem Pollenflug die Fenster geschlossen und wasch dir vor dem Schlafen die Haare. Mittel gegen die Beschwerden gibt es in der Apotheke, und dein Arzt kann eine Hyposensibilisierung prüfen.
+> Pollenflug prüfen | d1
+# gesund.bund.de | https://gesund.bund.de/heuschnupfen
+
+742 Habe ich eine Grippe oder eine Erkältung?
+~ grippe oder erkältung | unterschied grippe erkältung | ist das eine grippe | grippe symptome | woran erkenne ich eine grippe | corona oder erkältung | corona symptome
+= Eine Grippe beginnt meist plötzlich mit Fieber, Husten und Halsschmerzen, eine Erkältung eher langsam. Sicher zeigt es nur ein Test. Bleib einige Tage zu Hause.
+> Arzt anrufen | i2
+# gesund.bund.de | https://gesund.bund.de/covid-19-erkaeltung-grippe
+
+743 Wie lange dauert eine Bindehautentzündung?
+~ bindehautentzündung | rotes auge | auge entzündet | auge verklebt | augen entzündet | ist bindehautentzündung ansteckend | auge tränt und ist rot
+= Durch Viren oder Bakterien ist sie ansteckend, heilt aber meist von selbst. Wasch dir oft die Hände und benutz ein eigenes Handtuch. Bei starken Schmerzen oder schlechterem Sehen geh gleich zum Augenarzt.
+> Auge kontrollieren | i3
+# gesund.bund.de | https://gesund.bund.de/bindehautentzuendung
+
+744 Was hilft gegen eine Aphthe im Mund?
+~ aphthen | aphthe | wunde stelle im mund | bläschen im mund | entzündung im mund | aphte im mund
+= Aphthen tun weh, heilen aber meist von selbst ab. Meide Scharfes und Saures. Heilt die Stelle länger als zwei Wochen nicht, lass sie ärztlich ansehen.
+> Aphthe kontrollieren | i14
+# gesund.bund.de | https://gesund.bund.de/aphthen
+
+745 Was tun bei einer Blasenentzündung?
+~ blasenentzündung | brennen beim wasserlassen | blasenentzündung was hilft | ich habe eine blasenentzündung | muss ständig auf die toilette | blasenentzündung antibiotika
+= Eine einfache heilt bei vielen Frauen auch ohne Antibiotika, ein Arzt hilft bei der Entscheidung. Bei Fieber, Schmerzen in der Nierengegend, in der Schwangerschaft und bei Männern geh gleich zum Arzt.
+> Arzttermin | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/akute-blasenentzuendung.html
+
+746 Wie löse ich ein E-Rezept ein?
+~ e-rezept einlösen | erezept | rezept einlösen | e rezept wie geht das | elektronisches rezept | rezept mit gesundheitskarte | kann jemand anderes mein rezept abholen
+= Steck einfach deine Gesundheitskarte in der Apotheke ein. Es geht auch mit der App oder einem Ausdruck, und Angehörige können es für dich einlösen.
+> Rezept einlösen | i2
+# gesund.bund.de | https://gesund.bund.de/das-e-rezept | DE
+
+747 Wie melde ich mich krank?
+~ krankmelden | krank melden | krankmeldung | krankschreibung arbeitgeber | krankschreibung | au bescheinigung | elektronische krankmeldung | was tun wenn ich krank bin arbeit
+= Sag deinem Arbeitgeber sofort Bescheid und wie lange du fehlst. Die Krankschreibung schickt die Praxis digital an die Krankenkasse, und dein Arbeitgeber ruft sie dort ab.
+> Arbeitgeber informieren | i0
+# gesund.bund.de | https://gesund.bund.de/die-elektronische-arbeitsunfaehigkeitsbescheinigung-eau | DE
+
+748 Wie lange bekomme ich Geld, wenn ich krank bin?
+~ krankengeld | krankengeld ab wann | lohnfortzahlung | wie lange lohnfortzahlung | länger als sechs wochen krank | gehalt bei krankheit | krankengeld wie lange
+= Bis zu sechs Wochen zahlt dein Arbeitgeber den Lohn weiter. Danach bekommen gesetzlich Versicherte Krankengeld von der Krankenkasse.
+> Krankenkasse anrufen | l7
+# gesund.bund.de | https://gesund.bund.de/krankengeld | DE
+
+749 Wie wechsle ich die Krankenkasse?
+~ krankenkasse wechseln | krankenkasse kündigen | andere krankenkasse | krankenkassenwechsel | zusatzbeitrag erhöht | kündigungsfrist krankenkasse | neue krankenkasse
+= Melde dich bei der neuen Kasse an, sie kündigt für dich. Die Frist beträgt zwei Monate, und du musst meist mindestens zwölf Monate bei der alten Kasse gewesen sein.
+> Krankenkasse wechseln | i7
+# gesund.bund.de | https://gesund.bund.de/krankenkasse-wechseln | DE
+
+750 Darf ich meine Patientenakte sehen?
+~ patientenakte einsehen | arztunterlagen anfordern | befunde anfordern | recht auf patientenakte | unterlagen vom arzt | kopie der patientenakte | freie arztwahl | patientenrechte
+= Ja, du hast ein Recht auf Einsicht in deine Akte. Du darfst dir deinen Arzt frei aussuchen und hast Anspruch auf verständliche Aufklärung.
+> Befunde anfordern | i7
+# gesund.bund.de | https://gesund.bund.de/patientenrechte | DE
+
+751 Wer hilft mir, wenn es mir seelisch sehr schlecht geht?
+~ ich will nicht mehr leben | ich kann nicht mehr | ich will sterben | selbstmord | suizidgedanken | telefonseelsorge | telefonseelsorge nummer | ich möchte mit jemandem reden | ich habe keine kraft mehr | seelsorge telefon | ich will mich umbringen
+= Du bist nicht allein, und es gibt Menschen, die dir jetzt zuhören. Die TelefonSeelsorge ist Tag und Nacht kostenlos da: 0800 1110111. Bist du in Gefahr, ruf bitte sofort 112.
+> -
+# TelefonSeelsorge | https://www.telefonseelsorge.de/ | DE
+
+752 Wo bekomme ich Hilfe bei Gewalt zu Hause?
+~ häusliche gewalt | mein mann schlägt mich | hilfetelefon gewalt | gewalt gegen frauen | mein partner schlägt mich | ich werde geschlagen | hilfe bei gewalt
+= Das Hilfetelefon berät Frauen Tag und Nacht, kostenlos und anonym: 116 016. In akuter Gefahr ruf sofort die Polizei unter 110.
+> -
+# Hilfetelefon | https://www.hilfetelefon.de/ | DE
