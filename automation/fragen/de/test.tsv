@@ -48,7 +48,7 @@
 84	wie oft muss ich den kühlschrank putzen
 85	wie häufig soll ich die fenster putzen
 86	wann muss ich meine heizkörper entlüften
-88	wie lange ist hackfleisch im gefrierfach haltbar
+816	wie lange ist hackfleisch im gefrierfach haltbar
 89	wie taut man hähnchen auf
 90	wie lange kann man offene milch trinken
 93	wann muss ich winterreifen aufziehen
@@ -61,7 +61,7 @@
 105	wie oft hausapotheke kontrollieren
 106	wann soll ich mich gegen grippe impfen lassen
 108	wie oft soll ich meinen hund entwurmen
-110	mein hund hat schokolade gefressen
+958	mein hund hat schokolade gefressen
 111	darf mein hund trauben essen
 112	wie oft katzenklo sauber machen
 113	wie lange muss mein reisepass noch gültig sein
@@ -86,8 +86,8 @@
 0	darf mein hund äpfel essen
 221	wie oft muss man eine katze entwurmen
 165	wie lange muss eine kartoffel kochen
-0	wie lange hält joghurt im kühlschrank
-0	wie lange kann man fisch einfrieren
+825	wie lange hält joghurt im kühlschrank
+1024	wie lange kann man fisch einfrieren
 166	wie viel kartoffeln pro person
 324	wie viel gramm hat ein esslöffel butter
 322	wie viel gramm hat ein teelöffel salz
@@ -162,7 +162,7 @@
 135	was muss ich nach dem umzug ummelden
 0	darf mein hund avocado essen
 0	darf mein hamster schokolade essen
-0	sind tulpen giftig für katzen
+954	sind tulpen giftig für katzen
 0	wie lange hält eine zahnbürste mit batterie
 0	wie oft sollte man die spülmaschine entkalken
 268	wann schneidet man hortensien
@@ -207,12 +207,12 @@
 291	wie kündige ich meinen mietvertrag
 292	wann muss mein alter führerschein getauscht werden
 0	darf mein hund bananen essen
-0	darf meine katze milch trinken
+953	darf meine katze milch trinken
 0	wie oft muss man ein pferd entwurmen
 0	wie oft füttert man fische
 340	wie lange müssen möhren kochen
-0	wie lange sind gekochte kartoffeln haltbar
-0	wie lange kann man brot einfrieren und wieder auftauen
+1031	wie lange sind gekochte kartoffeln haltbar
+48	wie lange kann man brot einfrieren und wieder auftauen
 377	wie bekomme ich grasflecken raus
 0	wann schneidet man oliven
 417	wann pflanzt man erdbeeren
@@ -233,7 +233,7 @@
 0	darf mein hund milch trinken
 0	darf meine katze thunfisch essen
 0	wann ist der tüv termin
-0	wann muss ich die miete zahlen
+1005	wann muss ich die miete zahlen
 0	wie viel kostet ein tüv
 0	wie viel kostet eine geburtsurkunde
 376	wie bekomme ich kaugummi aus der hose
@@ -241,8 +241,8 @@
 475	wie lange muss ein kuchen backen
 0	wie viel zucker kommt in den kuchen
 344	wie lange kocht man linsen
-0	wie lange ist mehl haltbar
-0	wie lange ist honig haltbar
+856	wie lange ist mehl haltbar
+1034	wie lange ist honig haltbar
 587	wann blühen tulpen
 415	wann erntet man kartoffeln
 416	wann erntet man tomaten
@@ -263,7 +263,7 @@
 0	wie schnell wächst rasen
 0	wie viel verdient ein friseur
 0	wann öffnet die bank
-0	wie alt wird ein hund
+950	wie alt wird ein hund
 0	wie alt ist mein hund
 0	wann ist mein sohn geboren
 0	wie viel geld habe ich gespart
@@ -283,7 +283,7 @@
 57	muss ich meine rauchmelder nach zehn jahren ersetzen
 62	meine kreditkarte wurde gestohlen
 83	die waschmaschine riecht muffig
-88	kann ich hackfleisch einfrieren und wie lange
+816	kann ich hackfleisch einfrieren und wie lange
 90	die milch ist seit drei tagen offen ist sie noch gut
 93	ab wann brauche ich winterreifen
 97	meine autobatterie ist schon fünf jahre alt
@@ -292,7 +292,7 @@
 134	wie lange muss ich auf den neuen reisepass warten
 152	wie oft putzt man das klo
 163	muss ich die heizung jedes jahr warten lassen
-171	kann man kartoffeln mit keimen noch essen
+1030	kann man kartoffeln mit keimen noch essen
 195	ich habe eine mahnung im briefkasten
 204	ich habe eine komische e-mail von meiner bank bekommen
 213	ich habe meine tablette vergessen
@@ -415,3 +415,23 @@
 53	wie kriege ich den kalk aus dem wasserkocher raus
 348	der kuchen klebt in der form fest
 56	welche temperatur ist im schlafzimmer gut
+0	wie alt ist meine katze
+788	kann ich eier einfrieren
+812	wie lange hält eine angeschnittene gurke
+914	darf schokolade in den kühlschrank
+802	wie lange hält fisch im kühlschrank
+815	wie lange ist hack haltbar
+780	muss butter in den kühlschrank
+960	darf mein hund einen knochen haben
+967	hund hat an silvester angst was hilft
+0	wie viel urlaub habe ich noch
+988	wie viel urlaub bekomme ich bei 5 tagen
+1001	wie viel kaution darf der vermieter nehmen
+1021	wie kündige ich meine haftpflicht
+1034	mein honig ist fest
+1037	kaffee schmeckt so bitter
+0	wie alt ist meine tochter
+0	wann wird meine miete abgebucht
+0	wann läuft meine garantie ab
+0	wo kaufe ich pilze
+0	sind erdbeeren gesund

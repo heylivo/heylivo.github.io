@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse"];
-  var VERSION = 8; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 9; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -22,18 +22,21 @@
     de: {
       stop: "bis ab was wer wie wo wann warum wieso weshalb welche welcher welches welchen welchem wieviel viel viele lange oft haufig ist sind war waren wird werden wurde hat habe haben hast hatte kann kannst konnen konnte muss musst mussen darf durfen soll sollte sollten sollen soll gibt gibts es ein eine einen einem einer eines der die das den dem des dies diese dieser und oder mit von vom zu zum zur bei beim im in ins am an auf aus fur uber um nach vor als so ich du er sie wir ihr mir mich dir dich man mein meine meinen meinem meiner meines dein deine sich noch auch schon denn eigentlich genau bitte livo hey sag sage mal etwa ungefahr richtig besten am eher immer nur ja nein da dann dafur damit tun machen mache macht pro jede jeden jedes alle damit wenn ob nicht mehr sein bekomme brauche braucht brauchen brauch gut gute ideal ideale alt jahr jahre jahren tag tage tagen taglich stunde stunden minute minuten vorher halt halten haltbar haltbarkeit dauer dauert app heylivo kommen komme kommt stelle nehmen nehme will mochte wollen",
       // schwache Wörter: zählen nur ein Drittel (sagen wenig über das Thema)
-      weak: "essen fressen trinken aufziehen monat monaten fertig hilft hilfe schlimm neu neue neuen neues geben gegeben benutzen kaufen finden schnell lassen bleiben gehen geht heute person kopf kuche wohnzimmer zimmer haus zuhause",
+      weak: "essen fressen trinken aufziehen monat monaten fertig hilft hilfe schlimm neu neue neuen neues geben gegeben benutzen finden schnell lassen bleiben gehen geht heute person kopf kuche wohnzimmer zimmer haus zuhause",
       // Alltagswörter: Sie zählen nur ein Viertel, unbekannte fast gar nicht ("Der Wasserhahn in der Küche tropft ständig"). Nur Verben,
       // Eigenschaften und Füllwörter - nie Hauptwörter, denn ein unbekanntes Hauptwort heißt meist: andere Frage
-      common: "abgegangen abgehen alles andere anders anfangen angeblich ansonsten arg aufhoren ausserdem bald beachten bei beide beste bestimmt bin bisher bisschen blod blode brachte bringe bringen bringt daheim dabei danach daran davon dazu denken denke denkt deshalb deutlich doof draussen drin drinnen echt einfach einige einmal endlich erst erstes etwas extra fallt fast fest finde findet frage fragen fuhlt funktioniert gar ganz ganze ganzen gegangen gehoren gehort gekommen gekriegt gelassen gemacht gerade gern gerne geschafft gesehen gestern gewesen geworden gewohnlich glaube glauben gleich gross grosse grossen hassliche hasslich hier hilf hin hinbekommen hinkriegen hole holen hore ihn ihm ihnen inzwischen irgendwas irgendwie irgendwo jemand kaputt kenne kennt klappt kleine kleinen klein komisch komische komplett konnt kriege kriegen kriegt kurz lasse lasst leicht leider letzte lieber liegen liegt los machst manchmal merke merkt merken moglich moglichst momentan nach nachste natuerlich naturlich nehmt nett nie niemand normal normalerweise nun ob obwohl oben ordentlich packen passiert passieren plotzlich probiert problem rausbekommen raus regelmassig rein richtige richtigen ruhig sache sachen schaffe schaffen schlecht schlechte schlimme schnellsten schon schone schwer sehe sehen seit selber selbst setzen sinnvoll sogar sollst sonst spat standig staendig stehen steht stark starke stark stellen stimmt sorgen suche suchen super tatsachlich tipp tipps toll total trotz trotzdem trick tricks uberall uberhaupt ubel ubler uble ubrig umgehen uns unser unsere unserem unseren unten unterwegs verhindern vermeiden versuche versucht verstehe viele vielleicht voll vollig vorher vorne wahrscheinlich weg wegbekommen weiter weiss weisst weit wenig weniger werde wichtig wichtige wieder wirklich wissen wohl wollte womit worauf woran wurde wurden zeig zeige ziemlich zurzeit zusammen zwischen gehe gib gilt helfen immer jetzt klar lasst leben meisten mag meinst mogen musste nicht nichts noch notig nur oft ohne passt passen paar sowas sowieso so standig tut unbedingt ungern voran wegen wem wen wessen wohin woher wozu wurdest",
+      common: "abgegangen abgehen alles andere anders anfangen angeblich ansonsten arg aufhoren ausserdem bald beachten bei beide beste bestimmt bin bisher bisschen blod blode brachte bringe bringen bringt daheim dabei danach daran davon dazu denken denke denkt deshalb deutlich doof draussen drin drinnen echt einfach einige einmal endlich erst erstes etwas extra fallt fast fest finde findet frage fragen fuhlt funktioniert gar ganz ganze ganzen gegangen gehoren gehort gekommen gekriegt gelassen gemacht gerade gern gerne geschafft gesehen gestern gewesen geworden gewohnlich glaube glauben gleich gross grosse grossen hassliche hasslich hier hilf hin hinbekommen hinkriegen hole holen hore ihn ihm ihnen inzwischen irgendwas irgendwie irgendwo jemand kaputt kenne kennt klappt kleine kleinen klein komisch komische komplett konnt kriege kriegen kriegt kurz lasse lasst leicht leider letzte lieber liegen liegt los machst manchmal merke merkt merken moglich moglichst momentan nach nachste natuerlich naturlich nehmt nett nie niemand normal normalerweise nun ob obwohl oben ordentlich packen passiert passieren plotzlich probiert problem rausbekommen raus regelmassig rein richtige richtigen ruhig sache sachen schaffe schaffen schlecht schlechte schlimme schnellsten schon schone schwer sehe sehen seit selber selbst setzen sinnvoll sogar sollst sonst spat standig staendig stehen steht stark starke stark stellen stimmt sorgen suche suchen super tatsachlich tipp tipps toll total trotz trotzdem trick tricks uberall uberhaupt ubel ubler uble ubrig umgehen uns unser unsere unserem unseren unten unterwegs verhindern vermeiden versuche versucht verstehe viele vielleicht voll vollig vorher vorne wahrscheinlich weg wegbekommen weiter weiss weisst weit wenig weniger werde wichtig wichtige wieder wirklich wissen wohl wollte womit worauf woran wurde wurden zeig zeige ziemlich zurzeit zusammen zwischen angeschnitten angeschnittene angeschnittener geschnittene geschnittener offene offener offenen offenes geoffnet geoffnete geoffneter frische frischer frisches frischen restliche restlichen vorgestern gehe gib gilt helfen immer jetzt klar lasst leben meisten mag meinst mogen musste nicht nichts noch notig nur oft ohne passt passen paar sowas sowieso so standig tut unbedingt ungern voran wegen wem wen wessen wohin woher wozu wurdest",
       // gleiche Bedeutung (Wortstämme): das erste Wort steht für alle
       same: ["kost bezahl zahl teuer preis", "gratis kostenlos umsonst", "handy telefon smartphone iphonehandy", "computer laptop pc notebook", "wechsel austausch tausch erneuer ersetz",
-        "reinig putz sauber saubermach", "pruf uberpruf kontrollier kontroll check", "erinner benachrichtig push", "losch entfern", "auftau tau", "konto account", "quitt kassenbo bon kassenzettel", "gegoss giess", "stink gestank riech geruch muffel", "umzug umzieh umgezog", "ersatz alternativ", "nutz benutz verwend", "gestohlen geklaut"],
+        "reinig putz sauber saubermach", "pruf uberpruf kontrollier kontroll check", "erinner benachrichtig push", "losch entfern", "auftau tau", "konto account", "quitt kassenbo bon kassenzettel", "gegoss giess", "stink gestank riech geruch muffel", "umzug umzieh umgezog", "ersatz alternativ", "nutz benutz verwend", "gestohlen geklaut", "katz kater kitten", "geldbeutel geldborse portemonnaie portmonee brieftasche", "arbeitgeber chef chefin boss", "gehalt lohn", "gekundigt gefeuert entlassen", "job arbeitsstelle arbeitsplatz",
+        "toilette klo wc", "katzenklo katzentoilette", "fernseher tv", "fahrrad rad bike", "sofa couch", "mohre karotte", "mull abfall", "lauch porree", "brotchen semmel", "hackfleisch hack", "kind sohn tochter", "plastik kunststoff", "zug bahn", "rechnung faktura", "schmerz weh"],
       end: /(ungen|ung|ern|en|er|es|em|et|st|e|n|s|t)$/,
       type: {
         often: /(^| )(wie (oft|haufig|regelmassig)|in welchen abstanden|welchem abstand)( |$)/,
         keep: /(^| )(haltbar|haltbarkeit|halt|halten|aufheben|aufbewahren)( |$)/, // "Wie lange hält …?", nicht "Wie lange kochen …?"
         long: /(^| )(wie lang|wie lange|wie viele (minuten|stunden)|dauert|dauer)( |$)/,
+        mins: /(^| )(wie viele (minuten|stunden)|wie lange (kocht|kochen|koche|braucht|backt|backen|muss|mussen|dauert))( |$)/,
+        bad: /(^| )(noch gut|noch essbar|noch geniessbar|schlecht( geworden)?|verdorben|abgelaufen|verschimmelt|schimmelt|schimmeln)( |$)|^(kann|darf) .* noch (essen|trinken|verwenden|benutzen)$/, // "Ist der Joghurt noch gut?"
         when: /(^| )(wann|wie fruh|wie zeitig|bis wann|ab wann|welche[nmr]? (monat|jahreszeit|zeitpunkt)|beste zeit)( |$)/,
         much: /(^| )(wie viel|wieviel|wie viele|wieviele|menge)( |$)/,
         warm: /(^| )(grad|temperatur|warm|heiss|kalt)( |$)/,
@@ -45,7 +48,7 @@
       },
       mine: /(^| )(mein|meine|meinen|meinem|meiner|meines|habe ich|hab ich)( |$)/,
       // "Wann ist Zahnarzt?", "Wann muss ich zum Flughafen?" meint die eigenen Fristen oder den Kalender
-      own: /^wann (ist|sind|war|habe|hab|hatte|muss ich (zum|zur|in|nach)|kommt|(geht|fahrt|startet|fliegt|lauft|endet) (mein|meine|unser|unsere))( |$)|^wie (viel|viele|lange|lang)( .*)? (noch )?bis (zu|zum|zur|mein|meine|meinem|meiner)( |$)/, app: /(^| )(livo|heylivo|app)( |$)/,
+      own: /^wann (ist|sind|war|habe|hab|hatte|muss ich (zum|zur|in|nach)|kommt|(geht|fahrt|startet|fliegt|lauft|endet) (mein|meine|unser|unsere))( |$)|^wie viel\S* .*hab(e)? ich noch$|^wie alt (ist|sind|bin|war) (mein|meine|unser|unsere|ich)( |$)|^wie (viel|viele|lange|lang)( .*)? (noch )?bis (zu|zum|zur|mein|meine|meinem|meiner)( |$)/, app: /(^| )(livo|heylivo|app)( |$)/,
       never: /^wie (wird|werde) (man|ich) \S+$|^(bis )?wann .*(^| )mein\S* .*kundig/, // "Wie wird man Arzt?"
       asks: /^(wie|was|wann|wo|woher|wohin|warum|wieso|welche[rnms]?|wer|darf|durfen|kann|konnen|muss|mussen|soll|sollte|ist|sind|gibt|hilft|braucht|brauche) ./, // nur auf Fragen zurückfragen
       next: /^((und|oder|aber)( (was ist mit|wie ist es (mit|bei)|wie sieht es (mit|bei)|bei|fur|mit))?|was ist mit|wie ist es (mit|bei)|wie sieht es (mit|bei))( |$)|^(?=wie |wann )/ // Nachfrage: "Und bei Katzen?"
@@ -160,12 +163,12 @@
   }
   // Die besten Einträge: [{ e, s }], s = 0 … 1
   function rank(text, l, d, group) {
-    var q = queryWords(text, l, d), T = typesOf(text, l), sumQ = 0, cand = {}, out = [];
+    var q = queryWords(text, l, d), T = typesOf(text, l), sumQ = 0, cand = {}, out = [], kinds = T && Object.keys(T);
     if (!q.length) return out;
     var strong = q.filter(function (x) { return weight(d, x) > 0.4 * weight(d, ""); }).length; // ohne schwache Wörter
     q.forEach(function (x) { sumQ += weight(d, x); (d.index[x] || []).forEach(function (i) { cand[i] = 1; }); });
     Object.keys(cand).forEach(function (i) {
-      var e = d.list[i], top = 0, cov = 0;
+      var e = d.list[i], top = 0, fit = 0, cov = 0;
       if (group ? e.r.g !== group : e.r.g === "heylivo") return;
       q.forEach(function (x) { if (e.all[x] === 1) cov += weight(d, x); });
       cov /= sumQ;
@@ -176,6 +179,7 @@
         // nur ein Inhaltswort: dann muss auch die Art der Frage passen ("Eier: wie viele Minuten?" / "Eier: Haltbarkeit")
         if (q.length < 2 && T && !Object.keys(T).some(function (k) { return f.t && f.t[k]; })) s -= 0.35;
         if (s > top) top = s;
+        if (kinds && s > fit && f.t && kinds.every(function (k) { return f.t[k]; })) fit = s; // dieselbe Frageart in genau dieser Formulierung
       });
       // nur ein Inhaltswort ("Wie lange hält ein Kühlschrank?"): eine Formulierung muss genau dazu passen
       var s = q.length < 2 ? top : 0.65 * top + 0.35 * cov;
@@ -185,6 +189,7 @@
       // "Wie oft …?" und "Wie lange …?" sind verschiedene Fragen
       if (T && Object.keys(e.types).length && !Object.keys(T).some(function (k) { return e.types[k]; })) s -= T.where || T.cost || T.who || T.size ? 0.35 : 0.15; // "Wo …?" und "Was kostet …?" erst recht
       else if (T && !Object.keys(e.types).length ) s -= T.keep || T.long || T.cost || T.where || T.who || T.size ? 0.2 : 0.08; // Anleitung ohne Angabe zur Dauer: "Wie lange sind gekochte Kartoffeln haltbar?"
+      if (kinds) s -= 0.25 * (top - fit) * (fit ? 1 : 0.4);
       out.push({ e: e.r, s: s, n: strong, all: e.all });
     });
     return out.sort(function (a, b) { return b.s - a.s; });
@@ -199,6 +204,7 @@
     // "Vitamin D", "Blut spenden": nur Stichwörter - auch dann erst die eigenen Fristen, danach (LATE) die Antwort
     if (x && o.min > LATE && !o.group && x.g !== "heylivo" && s.split(" ").length < 3 && !typesOf(text, l)) return null;
     if (x) return (x.g === "heylivo") === (o.group === "heylivo") ? { e: x, s: 1 } : null; // wörtlich dieselbe Frage
+    if (o.min > LATE && !o.group && s.split(" ").length < 3 && !typesOf(text, l)) return null; // "Weihnachtsgeschenke kaufen": auch ähnliche Stichwörter erst in den eigenen Fristen
     if (!o.group && (L[l].own.test(s) || L[l].never.test(s))) return null;
     var r = rank(text, l, d, o.group), a = r[0], b = r[1], named = L[l].app.test(s);
     if (!a || a.s < (o.group && named ? APP : o.min)) return null;
