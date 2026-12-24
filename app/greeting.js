@@ -543,15 +543,21 @@
     // Apostroph trennt: "d'identité" -> "identite", "Ocak'ta" -> "ocak"
     var toks = s.split(/[^\p{L}\d]+/u).filter(function (w) { return w.length >= 3 && !stop[w]; });
     if (!toks.length) return null; // "Wann ist was?" - dann wie "Was steht an?"
+    // "Wann läuft mein Dokument ab?": Sammelwort für mehrere Vorlagen (satz.js); "Auto" und "Arzt" nur, wenn sonst nichts passt
+    var group = null;
+    try { group = typeof livoGroup === "function" ? livoGroup(s, W.stop + " " + (TOPIC_STOP[LANG] || "")) : null; } catch (e) { group = null; }
+    var ofGroup = group ? sortedItems().filter(function (it) { return group.tpl.indexOf(it.tpl) >= 0; }) : [];
+    if (group && group.kind === "doc" && ofGroup.length) return ofGroup;
     var best = 0, hits = [];
     sortedItems().forEach(function (it) {
-      var hay = itemSearchText(it), words = hay.trim().split(" "), score = 0;
+      var hay = itemSearchText(it), words = hay.trim().split(" "), score = 0, seen = 0;
       // Ganzes Wort zählt doppelt, ein Wortteil einfach - sonst findet "dentist" über "denti" auch "identity card".
       // Wortteil: Endung weg ("Ausweises"), Wort im Wort ("Zahnarzttermin") oder Wortstamm vorn ("dişçi" -> "diş";
       // ohne letzten Buchstaben, weil Türkisch k zu ğ macht: "kimliğim" -> "kimlik").
       // Kurze Suchwörter (3 Buchstaben: "Oma", "Ben") nur als ganzes Wort oder Wortanfang - sonst passt "oma" auf
       // "onomastico" (Vorlage Geburtstag, italienisch) und jeder Geburtstag wäre "Omas Geburtstag" (Nutzer, 19.12.2026)
       toks.forEach(function (tok) {
+        var was = score;
         if (tok.length >= 4 ? hay.indexOf(tok) > -1 : hay.indexOf(" " + tok) > -1) score += 2;
         else if ((tok.length >= 7 && hay.indexOf(tok.slice(0, -2)) > -1) ||
             words.some(function (w) {
@@ -559,10 +565,20 @@
               if (tok.length - w.length > 3) return false;
               return (w.length >= 3 && tok.indexOf(w) === 0) || (w.length >= 5 && tok.indexOf(w.slice(0, -1)) === 0);
             })) score++;
+        if (score > was) seen += !/^(und|and|och|και|les|des|von|fur|for|the|per|voor|para|pour|ile|icin)$/.test(tok) && (tok.length > 4 || tok.length === 3) && hay.indexOf(" " + tok + " ") > -1 ? 9 : 1; // ein ganzes langes Wort ("Reisepass") genügt
       });
       if (!score) return;
       if (score > best) { best = score; hits = []; }
-      if (score === best) hits.push(it);
+      if (score === best) { hits.push(it); hits.cover = seen / toks.length; } // Anteil der Suchwörter, die passen
+    });
+    if (!hits.length && ofGroup.length) return ofGroup;
+    // Nichts gefunden: Tippfehler ("Zahnartzt", "Zahnartztermin") - ein Buchstabe anders, zu viel, zu wenig oder vertauscht
+    if (!hits.length && window.livoKatalog && livoKatalog.near) sortedItems().forEach(function (it) {
+      var words = itemSearchText(it).trim().split(" ");
+      var typo = toks.filter(function (tok) {
+        return tok.length >= 6 && !livoKatalog.known(tok) && words.some(function (w) { return w.length >= 6 && (livoKatalog.near(tok, w) || (tok.length > w.length + 2 && livoKatalog.near(tok.slice(0, w.length), w))); });
+      });
+      if (typo.length) { hits.push(it); hits.cover = typo.length / toks.length; }
     });
     return hits;
   }
@@ -1057,6 +1073,10 @@
       lastAsk = { text: text, at: Date.now(), w: false };
     }
     var my = ++askNo, w = null, help = null;
+    // Nächster Termin, vergangene Termine, "Erinnere mich …", ändern, löschen (satz.js)
+    var act = null;
+    try { act = force && askMode && typeof livoSatz === "function" ? livoSatz(text, simple(text)) : null; } catch (e) { act = null; }
+    if (act) { kind = "act"; act.t = act.t.replace(/\.\.(\s|$)/g, ".$1"); speak(null, act.t); return act.t; }
     // Fragen zu heylivo selbst (katalog.js) vor Bedienung und Kündigung: "Ist heylivo kostenlos?", "Wie kündige ich Livo Plus?"
     var about = force ? katalog("app", text) : null;
     if (about) { speak(null, about); return about; }
@@ -1065,6 +1085,10 @@
     // "Das geht leider nicht" (k "no", z. B. "Erzähl mir einen Witz"): erst in der Wissensdatenbank nach einer gelernten
     // Antwort suchen (Unterhaltung, seit 23.12.2026) - sonst meldet wissenReply die Frage für den Montags-Ablauf
     if (help && help.k === "no") { var learned = wissenReply(text); if (learned) { speak(null, learned); return learned; } }
+    // "Lösche den Friseur", "Verschiebe den Zahnarzt auf Dienstag": den Termin gleich öffnen (satz.js) - gespeichert oder gelöscht wird dort
+    var chg = null;
+    try { chg = help && help.cmd && typeof livoChange === "function" ? livoChange(text, simple(text), help) : null; } catch (e) { chg = null; }
+    if (chg) { kind = "act"; chg.t = chg.t.replace(/\.\.(\s|$)/g, ".$1"); speak(null, chg.t); return chg.t; }
     var wide = force && general(text);
     if (wide) help = null;
     if (help) { kind = "help:" + help.k; speak(null, help.t); return help.t; }
@@ -1415,6 +1439,8 @@
     var bday = birthdayAsked(s), rest = bday ? s : s.split(" ").filter(function (w) { return w && !stop[w]; }).join(" ");
     var hits = rest ? whenHits(rest) : null;
     if (bday && !hits.length) return birthdayNone();
+    // "Wie lange lebt ein Hase?" ist keine Suche in den eigenen Fristen, nur weil "lange" irgendwo passt
+    if (askMode && hits && hits.cover < 0.5 && typeof livoAsks === "function" && livoAsks(s)) return null;
     return hits && hits.length ? cap(itemList(hits)) : null;
   }
   // Ein einzelner Tag: "Heute: …", "Morgen, 18. Dezember: …", "Übermorgen, 19. Dezember: …", "Sonntag, 20. Dezember: …"
@@ -1493,6 +1519,12 @@
     shownOf: shownOf, MAX: MAX, dayReply: dayReply, spanOf: spanOf, monday: monday, numberOf: numberOf,
     labels: function () { return lbl(); }, ranges: function () { return RANGE[LANG] || RANGE.en; },
     on: function () { return (MONTH[LANG] || MONTH.en).on; },
+    onDay: function (d) { return fill((MONTH[LANG] || MONTH.en).on, { d: dayText(d) }); },
+    nextOne: nextOneText,
+    range: function (head, a, b, none) { // satz.js: "Letzte Woche, 14.–20. Dezember: …"
+      var h = head + ", " + (+a === +b ? dayText(a) : spanText(a, b));
+      return listFor(a, b).length ? rangeReply(h, a, b, false, false) : h + colon() + " " + none + ".";
+    },
     qx: function () { return QX[LANG] || QX.en; },
     when: function () { return WHEN[LANG] || WHEN.en; },
     ask: function () { return ASK[LANG] || ASK.en; },

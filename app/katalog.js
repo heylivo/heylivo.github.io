@@ -14,13 +14,13 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 23; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 24; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
   var L = {
     de: {
-      stop: "bis ab was wer wie wo wann warum wieso weshalb welche welcher welches welchen welchem wieviel viel viele lange oft haufig ist sind war waren wird werden wurde hat habe haben hast hatte kann kannst konnen konnte muss musst mussen darf durfen soll sollte sollten sollen soll gibt gibts es ein eine einen einem einer eines der die das den dem des dies diese dieser und oder mit von vom zu zum zur bei beim im in ins am an auf aus fur uber um nach vor als so ich du er sie wir ihr mir mich dir dich man mein meine meinen meinem meiner meines dein deine sich noch auch schon denn eigentlich genau bitte livo hey sag sage mal etwa ungefahr richtig besten am eher immer nur ja nein da dann dafur damit tun machen mache macht pro jede jeden jedes alle damit wenn ob nicht mehr sein bekomme brauche braucht brauchen brauch gut gute ideal ideale alt jahr jahre jahren tag tage tagen taglich stunde stunden minute minuten vorher halt halten haltbar haltbarkeit dauer dauert app heylivo kommen komme kommt stelle nehmen nehme will mochte wollen",
+      stop: "mus kan bis ab was wer wie wo wann warum wieso weshalb welche welcher welches welchen welchem wieviel viel viele lange oft haufig ist sind war waren wird werden wurde hat habe haben hast hatte kann kannst konnen konnte muss musst mussen darf durfen soll sollte sollten sollen soll gibt gibts es ein eine einen einem einer eines der die das den dem des dies diese dieser und oder mit von vom zu zum zur bei beim im in ins am an auf aus fur uber um nach vor als so ich du er sie wir ihr mir mich dir dich man mein meine meinen meinem meiner meines dein deine sich noch auch schon denn eigentlich genau bitte livo hey sag sage mal etwa ungefahr richtig besten am eher immer nur ja nein da dann dafur damit tun machen mache macht pro jede jeden jedes alle damit wenn ob nicht mehr sein bekomme brauche braucht brauchen brauch gut gute ideal ideale alt jahr jahre jahren tag tage tagen taglich stunde stunden minute minuten vorher halt halten haltbar haltbarkeit dauer dauert app heylivo kommen komme kommt stelle nehmen nehme will mochte wollen",
       // schwache Wörter: zählen nur ein Drittel (sagen wenig über das Thema)
       weak: "essen fressen trinken aufziehen monat monaten fertig hilft hilfe schlimm neu neue neuen neues geben gegeben benutzen finden schnell lassen bleiben gehen geht heute person kopf kuche wohnzimmer zimmer haus zuhause",
       // Alltagswörter: Sie zählen nur ein Viertel, unbekannte fast gar nicht ("Der Wasserhahn in der Küche tropft ständig"). Nur Verben,
@@ -261,7 +261,58 @@
     });
     return out.sort(function (a, b) { return b.s - a.s; });
   }
-  function find(text, o) { var h = hit(text, o); return h && h.e; }
+  function find(text, o) {
+    var h = hit(text, o), fixed = h ? "" : spell(text);
+    if (fixed) h = hit(fixed, o);
+    return h && h.e;
+  }
+  // Tippfehler: "Wie lange helt Reis im Külschrank" -> "wie lange halt reis im kuhlschrank". Nur Wörter, die nirgends im
+  // Katalog stehen. Kurze Wörter (4-5 Buchstaben) nur zu Füllwörtern und nur, wenn alle Konsonanten gleich bleiben
+  // ("Hase" wird nie zu "habe"); ab 8 Buchstaben dürfen zwei Buchstaben anders sein.
+  var vocab = {};
+  function bones(w) { return w.replace(/[aeiouyαεηιοωυ]/g, "").replace(/(.)\1/g, "$1"); }
+  function far(a, b) { // Abstand der Wörter (Buchstaben anders, zu viel, zu wenig, vertauscht), höchstens 3
+    if (Math.abs(a.length - b.length) > 2) return 3;
+    var p = null, c = [], i, j;
+    for (j = 0; j <= b.length; j++) c[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      var n = [i];
+      for (j = 1; j <= b.length; j++) {
+        n[j] = Math.min(c[j] + 1, n[j - 1] + 1, c[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (p && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) n[j] = Math.min(n[j], p[j - 2] + 1);
+      }
+      p = c; c = n;
+    }
+    return c[b.length];
+  }
+  function vocabOf(l, d) { // alle Wörter des Katalogs mit Häufigkeit
+    var v = vocab[l];
+    if (v) return v;
+    v = vocab[l] = Object.create(null);
+    Object.keys(d.exact).forEach(function (f) { f.split(" ").forEach(function (w) { v[w] = (v[w] || 0) + 1; }); });
+    (L[l].stop + " " + L[l].weak + " " + (L[l].common || "")).split(" ").forEach(function (w) { v[w] = v[w] || 1; });
+    return v;
+  }
+  function spell(text) {
+    var l = lang(), d = data[l], s = simple(text);
+    if (!d) return "";
+    var v = vocabOf(l, d);
+    var st = stopOf(l), out = s.split(" ").map(function (w) {
+      if (w.length < 3 || v[w] || d.index[stem(w, l)] || /\d/.test(w)) return w;
+      var best = "", top = 9, tie = false;
+      Object.keys(v).forEach(function (x) {
+        if (x[0] !== w[0] || x.length < 3) return;
+        if (w.length < 6 && !(st[x] && (bones(x) === bones(w) || (w.length > 3 && x.length === w.length + 1))) && !(w.length === 5 && x.length === 6 && v[x] > 4)) return; // "frige" -> "fridge"
+        var k = far(w, x);
+        if (k > (w.length >= 8 && x.length >= 7 ? 2 : 1) || k > top) return;
+        if (k < top || v[x] > v[best] * 3) { best = x; tie = false; }
+        else if (stem(x, l) !== stem(best, l) && v[best] <= v[x] * 3) tie = true;
+        top = k;
+      });
+      return best && !tie ? best : w;
+    }).join(" ");
+    return out === s ? "" : out;
+  }
   function hit(text, o) {
     var l = lang(), d = data[l];
     if (!d) return null;
@@ -368,6 +419,8 @@
   }
 
   root.livoKatalog = {
+    near: near,
+    known: function (w) { var l = lang(), d = data[l]; return !!(d && vocabOf(l, d)[w]); }, // richtig geschrieben: "Passwort" ist kein Tippfehler von "Passport"
     load: load,
     // Fragen zu heylivo selbst - vor Bedienung, Kündigung und Fristen
     app: function (text) { var r = find(text, { min: SURE, group: "heylivo" }); return r ? give(r) : null; },

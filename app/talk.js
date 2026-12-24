@@ -871,7 +871,7 @@
   // Ein Angebot von Livo gilt nur, solange es die letzte Antwort ist (höchstens 10 Minuten)
   function pending() {
     var last = window.livoLast;
-    if (last && (last.kind === "notice" || last.kind === "katalog") && last.offer && Date.now() - last.at < 600000) return { k: "offer" };
+    if (last && (last.kind === "notice" || last.kind === "katalog" || last.kind === "act") && last.offer && Date.now() - last.at < 600000) return { k: "offer" };
     // "Meinst du: …?" (katalog.js): "Ja" stellt die vorgeschlagene Frage
     if (last && lastGuess && last.t === lastGuess.t && Date.now() - last.at < 600000) return { k: "guess" };
     if (!pend || !last || last.t !== pend.t || Date.now() - pend.at > 600000) return null;

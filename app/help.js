@@ -197,7 +197,7 @@
     function out(key, hits) {
       var parts = [cmd && key !== "lang" && key !== "rem" ? h.T.self : "", say(h, key, hits)];
       if (/^(change|add|done|rem)$/.test(key) && typeof canEdit === "function" && !canEdit()) parts.push(h.T.plus);
-      return { k: key, t: parts.filter(Boolean).join(" ") };
+      return { k: key, t: parts.filter(Boolean).join(" "), cmd: !!cmd, hits: hits || [] };
     }
     if (m.lang.test(q) && (asks || n < 5 || m.change.test(q)) && !mine(q).length) return out("lang");
     if (m.remwhen.test(q) && !m.del.test(q) && !m.change.test(q)) return out("rem");

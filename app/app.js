@@ -987,6 +987,9 @@ function understand(text, spoken) {
     var offer = window.livoOffer;
     function openOffer() {
       if (!canEdit()) return showPlus();
+      if (offer.show) return showItem(offer.show); // "Lösche den Friseur" (satz.js)
+      if (offer.edit) return showEdit(offer.edit, false, offer.set); // "Verschiebe den Zahnarzt auf Dienstag" (satz.js)
+      if (offer.draft) return showDraft(offer.draft, offer.said || full); // "Erinnere mich morgen an den Müll" (satz.js)
       showDraft({ tpl: "eigene", title: offer.title, due: offer.due, time: "", every: offer.every || 0, everyDays: offer.everyDays || 0, from: "due", lead: offer.lead == null ? 7 : offer.lead, renew: false }, full);
     }
     // Kurze Antwort "Ja" auf "Soll ich eine Erinnerung eintragen?" (greeting.js setzt livoGo): Formular gleich öffnen.
@@ -1481,10 +1484,10 @@ async function markDone(id) {
   }
 }
 
-function showEdit(id, renewing) {
+function showEdit(id, renewing, set) { // set = neue Werte als Vorschlag, z. B. { due: "2026-12-29" }
   var it = find(items, id);
   if (!it) return;
-  var view = renewing ? Object.assign({}, it, { due: "" }) : it;
+  var view = renewing ? Object.assign({}, it, { due: "" }) : set ? Object.assign({}, it, set) : it;
   openSheet('<h3>' + (renewing ? t("edit.renewTitle") : t("edit")) + '</h3>' +
     itemFormHTML(view, {
       intro: renewing ? '<p class="hint">' + esc(t("edit.renewHint")) + '</p>' : "",
