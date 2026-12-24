@@ -1,0 +1,845 @@
+60 Wat is het alarmnummer?
+~ noodnummer | ambulance bellen | brandweer bellen | welk nummer bij nood
+= 112 voor brandweer en ambulance, in de hele EU en gratis. De politie bereik je in Duitsland via 110.
+> -
+# Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
+
+63 Hoeveel moet je per dag drinken?
+~ genoeg water drinken | liter water per dag | ik drink te weinig
+= Gezonde volwassenen ongeveer 1,5 liter per dag. Bij hitte en sport heb je meer nodig.
+> Water drinken | d1
+# AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
+
+64 Hoeveel uur slaap heeft een volwassene nodig?
+~ genoeg slaap | hoe lang moet ik slapen | zijn zes uur slaap genoeg
+= De meesten hebben 7 tot 9 uur nodig.
+> Eerder naar bed | d1
+# AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
+
+65 Hoe vaak vervang je de tandenborstel?
+~ nieuwe tandenborstel | tandenborstel versleten | opzetborstel vervangen
+= Ongeveer elke drie maanden, of eerder als de haren uitstaan.
+> Tandenborstel vervangen | m3
+# Barmer | https://www.barmer.de/gesundheit-verstehen/koerper/zahn/zahnpflege-1054732
+
+66 Hoe lang moet je je handen wassen?
+~ handen wassen seconden | goed handen wassen | handhygiëne
+= 20 tot 30 seconden, met zeep. Daarna goed afspoelen.
+> Zeep bijkopen | m1
+# Gesundheitsportal Österreich | https://www.gesundheit.gv.at/krankheiten/immunsystem/haendewaschen.html
+
+103 Hoe vaak moet je naar de tandarts?
+~ tandartscontrole | halfjaarlijkse controle tandarts | gebit laten controleren
+= Voor controle meestal één tot twee keer per jaar. In Duitsland telt het jaarlijkse bezoek voor je bonusboekje.
+> Tandartscontrole | m6
+# Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
+
+104 Hoe vaak moet je tetanus herhalen?
+~ tetanusprik | tetanus nog geldig | in een spijker getrapt
+= Als volwassene meestal elke 10 jaar. Laat bij een wond een arts je inentingen controleren.
+> Tetanusprik herhalen | m120
+# AOK | https://www.aok.de/pk/leistungen/impfungen/erwachsene/
+
+105 Hoe vaak controleer je het medicijnkastje?
+~ medicijnkastje nakijken | medicijnen over datum | huisapotheek controleren
+= Eén keer per jaar. Haal weg wat over datum is en vul aan wat ontbreekt.
+> Medicijnkastje controleren | m12
+# Öko-Test | https://www.oekotest.de/gesundheit-medikamente/Hausapotheke-Warum-sie-nicht-ins-Badezimmer-gehoert_15356_1.html
+
+107 Hoe vaak laat je je ogen controleren?
+~ oogmeting | naar de opticien | ogen testen
+= Met een bril het liefst één keer per jaar. Zie je plotseling slechter, ga dan meteen naar de arts.
+> Ogen laten controleren | m12
+# PTAheute | https://www.ptaheute.de/aktuelles/2025/08/26/sind-regelmaessige-sehtests-sinnvoll
+
+208 Hoeveel stappen moet je per dag zetten?
+~ stappen per dag | tienduizend stappen | hoeveel lopen op een dag
+= Al 7.000 stappen doen goed. Het hoeven er geen 10.000 te zijn.
+> Wandelen | d1
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/bewegung-7000-schritte/
+
+209 Hoeveel moet je per week sporten?
+~ sporten per week | hoe vaak trainen | genoeg beweging
+= Volwassenen bewegen het liefst minstens 150 minuten per week, bijvoorbeeld stevig wandelen.
+> Sporten | d7
+# Weltgesundheitsorganisation | https://www.who.int/news-room/fact-sheets/detail/physical-activity
+
+210 Hoe vaak gebruik je flosdraad?
+~ flossen | tandenstokers of flosdraad | tussen de tanden schoonmaken
+= Het liefst één keer per dag, bijvoorbeeld ’s avonds voor het tandenpoetsen.
+> Flossen | d1
+# KKH | https://www.kkh.de/leistungen/zahn/zahnpflege/erwachsene
+
+211 Hoe vaak laat je je gebit reinigen?
+~ mondhygiënist | tandsteen laten verwijderen | professionele gebitsreiniging
+= Vaak één tot twee keer per jaar. Je tandarts zegt wat bij je past.
+> Gebitsreiniging | m12
+# AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
+
+212 Hoe lang duurt een verkoudheid?
+~ verkouden hoe lang | snotneus | ik ben verkouden
+= Meestal één tot twee weken. Heb je hoge koorts, ademnood of wordt het erger, ga dan naar de arts.
+> Arts bellen als het niet beter is | i7
+# gesund.bund.de | https://gesund.bund.de/erkaeltung
+
+213 Hoe neem ik medicijnen goed in?
+~ pil vergeten | medicijn vergeten in te nemen | tabletten innemen
+= Zoals de arts of de bijsluiter zegt. Heb je een keer overgeslagen, neem dan nooit de dubbele hoeveelheid, maar vraag het bij de apotheek.
+> Medicijnen innemen | d1
+# AOK | https://www.aok.de/pk/uni/inhalt/so-wirken-medikamente-richtig/
+
+214 Wat hoort er in het medicijnkastje?
+~ medicijnkastje vullen | EHBO-spullen thuis | huisapotheek
+= Pleisters, verband en wondspray, en middelen tegen koorts, pijn en diarree. Vraag advies bij de apotheek.
+> Medicijnkastje aanvullen | m12
+# Barmer | https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/fruehjahrsputz-in-der-hausapotheke-1153704
+
+216 Hoe voorkom ik zonnebrand op mijn huid?
+~ verbrand door de zon | insmeren tegen de zon | huid beschermen zon
+= Blijf rond het middaguur in de schaduw, draag kleding en smeer royaal met zonnebrandcrème. Smeer ongeveer elke twee uur en na het zwemmen opnieuw.
+> Zonnebrandcrème kopen | y05-01
+# Bundesinstitut für Risikobewertung | https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/
+
+217 Waar vind ik mijn vaccinatieboekje?
+~ vaccinatieboekje kwijt | inentingen opzoeken | welke vaccinaties heb ik gehad
+= Vraag het bij je huisarts. Daar staan veel inentingen in het dossier en je kunt er een nieuw boekje krijgen.
+> Vaccinatieboekje laten controleren | m12
+# Barmer | https://www.barmer.de/gesundheit-verstehen/medizin/impfen/impfpass-1054664
+
+704 Wat helpt tegen hoofdpijn?
+~ ik heb hoofdpijn | pijn in mijn hoofd | hoofdpijn kwijtraken | ik heb erge hoofdpijn | mijn hoofd doet pijn | barstende hoofdpijn
+= Vaak helpen rust, frisse lucht, ontspanning en genoeg drinken, voor even ook een pijnstiller. Heb je op meer dan tien dagen per maand pillen nodig, ga dan naar de arts. Bel bij plotselinge, heel heftige pijn 112.
+> Hoofdpijndagboek bijhouden | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/spannungskopfschmerzen.html
+
+705 Wat doe ik bij een bloedneus?
+~ bloedneus | mijn neus bloedt | bloed uit neus stoppen
+= Ga rechtop zitten, buig je hoofd iets naar voren en knijp je neusvleugels een paar minuten stevig dicht. Blijft het bloeden, dan heb je een arts nodig, in Duitsland via 116117.
+> Arts bellen | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
+
+706 Vanaf wanneer heeft een kind koorts?
+~ koorts bij kind | baby heeft koorts | kind is warm | temperatuur van mijn kind
+= Bij kinderen vanaf 38,5 graden, bij baby’s onder drie maanden al vanaf 38 graden. Zo’n jonge baby met koorts moet altijd door een arts worden gezien, net als elk kind dat niet meer drinkt.
+> Koorts meten | i0
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/fieber-bei-kindern.html
+
+707 Wat helpt tegen keelpijn?
+~ ik heb keelpijn | zere keel | pijn bij slikken
+= Meestal gaat het samen met de verkoudheid in één tot twee weken weg. Warme thee doet velen goed, tegen hevige pijn kan ibuprofen of paracetamol helpen. Wordt het erger, ga dan naar de arts.
+> Kijken of ik naar de arts moet | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+708 Wat helpt tegen hoesten?
+~ ik moet steeds hoesten | kriebelhoest | hoest gaat niet over
+= Hoest gaat meestal in een paar weken vanzelf over. Wat honing in de avond kan kinderen boven één jaar helpen, baby’s mogen geen honing. Duurt het langer dan acht weken of krijg je slecht lucht, ga dan naar de arts.
+> Hoest controleren | i21
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+709 Hoe lang mag ik neusspray gebruiken?
+~ neusspray verslaafd | verstopte neus spray | neusdruppels hoe lang
+= Neusspray die de zwelling vermindert hooguit een week achter elkaar, anders raakt je neus daarna juist verstopt. Een verkoudheid duurt meestal één tot twee weken.
+> Stoppen met neusspray | i6
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+710 Helpen antibiotica bij een verkoudheid?
+~ antibiotica tegen verkoudheid | antibioticum nodig | antibioticakuur bij griep
+= Normaal niet. Verkoudheden komen meestal door virussen, en antibiotica werken alleen tegen bacteriën.
+> Kijken of ik naar de arts moet | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bei-erkaeltungen-antibiotika-nehmen-oder-nicht.html
+
+711 Wat helpt tegen diarree?
+~ ik heb diarree | aan de dunne | buikloop | dunne ontlasting
+= Drink veel, dan gaat het meestal na een paar dagen over. Vraag de arts om raad bij duizeligheid, bloed, koorts of heel erge diarree. Bij kleine kinderen en ouderen liever eerder.
+> Diarree in de gaten houden | i2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/durchfall.html
+
+712 Hoe lang is buikgriep besmettelijk?
+~ buikgriep | weer naar het werk na buikgriep | kind met buikgriep naar school
+= Bij het norovirus gaan de klachten meestal na één tot twee dagen over. Blijf daarna nog 48 uur thuis en was twee weken lang extra goed je handen.
+> Weer naar werk of opvang | i3
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+713 Wat helpt bij rugpijn?
+~ pijn in mijn rug | door mijn rug gegaan | spit | last van onderrug
+= Blijf bewegen, dat helpt het best. Meestal gaat het na dagen of weken vanzelf over. Ga bij gevoelloosheid, verlamming of problemen met de blaas meteen naar de arts.
+> Rugoefeningen | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html
+
+714 Wat helpt bij nekpijn?
+~ stijve nek | pijn in mijn nek | nek zit vast
+= Blijf bewegen zoals normaal, ook als het trekt. Meestal gaat het in één tot twee weken over. Met hoge koorts en hevige hoofdpijn moet je meteen naar de arts.
+> Nekoefeningen | d1
+# gesund.bund.de | https://gesund.bund.de/nackenschmerzen
+
+715 Hoe haal ik een teek weg?
+~ teek verwijderen | tekenbeet | ik heb een teek | ik heb een teek op mijn been | er zit een teek in mijn huid
+= Trek hem met een tekenkaart of pincet langzaam eruit zonder hem plat te knijpen en gebruik geen olie of lijm. Houd de plek een paar weken in de gaten. Wordt de rode plek groter of krijg je koorts, ga dan naar de arts.
+> Tekenbeet controleren | i14
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
+
+716 Wat helpt tegen hoofdluis?
+~ luizen | mijn kind heeft luizen | neten | luizenkam | ik heb jeuk aan mijn hoofd | mijn kind krabt op zijn hoofd
+= Meestal worden middelen met siliconenolie uit de apotheek aangeraden. Kam het natte haar daarna met conditioner en luizenkam pluk voor pluk uit en controleer opnieuw. Laat het de opvang of school weten.
+> Luizenbehandeling controleren | i8
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
+
+717 Wat helpt bij het inslapen?
+~ ik kan niet slapen | slapeloosheid | slecht slapen | ik lig wakker | ik kan 's nachts niet slapen | ik slaap al dagen slecht | ik kom niet in slaap
+= Ga altijd op dezelfde tijd naar bed, eet ’s avonds licht en vermijd koffie, alcohol en laat schermlicht. Duurt het weken, praat dan met je arts.
+> Bedtijd | d1
+# gesund.bund.de | https://gesund.bund.de/gut-schlafen
+
+718 Wat doe ik bij grote hitte?
+~ hittegolf | te warm buiten | hitte volhouden
+= Drink genoeg, blijf rond het middaguur in de schaduw, draag een hoed en houd je huis koel met dichte rolluiken. Raakt iemand verward of flauw, bel dan meteen 112.
+> Genoeg drinken | d1
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+719 Wat doe ik bij een zonnesteek?
+~ zonnesteek | te lang in de zon gezeten | oververhit door de zon
+= Breng de persoon naar een koele plek en geef veel te drinken zolang die wakker is. Meet de temperatuur. Bel bij verwardheid of bewusteloosheid meteen 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+720 Wat zijn de tekenen van een hartaanval?
+~ hartinfarct | hartaanval herkennen | druk op de borst | pijn op de borst
+= Hevige pijn of druk op de borst langer dan vijf minuten, vaak tot in arm, rug of kaak, met ademnood, misselijkheid of koud zweet. Bel meteen 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/herzinfarkt
+
+721 Wat zijn de tekenen van een beroerte?
+~ beroerte herkennen | scheve mond | herseninfarct | plotseling niet kunnen praten
+= Plotselinge zwakte of gevoelloosheid, een hangende mondhoek of problemen met praten of zien. Bel al bij een vermoeden meteen 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/schlaganfall
+
+722 Wat doe ik als iemand bewusteloos is?
+~ iemand is bewusteloos | flauwgevallen en reageert niet | reanimeren | stabiele zijligging
+= Bel 112 en controleer de ademhaling. Ademt de persoon, leg die dan in de stabiele zijligging. Ademt die niet, leg de persoon dan op de rug en begin meteen met hartmassage.
+> EHBO-cursus boeken | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+723 Wat doe ik bij een hevig bloedende wond?
+~ wond bloedt erg | bloeding stoppen | diep gesneden | ik heb me diep gesneden | de wond blijft bloeden
+= Druk een schone doek stevig op de wond en leg dan een drukverband aan. Stopt het niet of is er veel bloed, bel dan 112.
+> Verbanddoos aanvullen | i1
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+724 Wat doe ik als een kind zich verslikt?
+~ kind stikt | kind heeft iets in de keel | baby verslikt zich
+= Kan het nog hoesten, laat het dan doorhoesten. Krijgt het geen lucht, bel dan 112, buig het naar voren en sla stevig tussen de schouderbladen.
+> EHBO-cursus voor kinderen | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-kindern
+
+725 Wat doe ik bij een vergiftiging?
+~ iets giftigs ingeslikt | kind heeft schoonmaakmiddel gedronken | gifcentrum
+= Bel bij ernstige tekenen zoals bewusteloosheid of ademnood meteen 112. Bel anders het gifcentrum van je regio en houd de verpakking bij de hand.
+> -
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-vergiftungen
+
+726 Welke bloeddruk is normaal?
+~ bloeddruk goed | bloeddrukwaarden | is mijn bloeddruk te hoog
+= Bij volwassenen onder 140 over 90. Zit je er in rust meerdere keren boven, laat dat dan door een arts controleren.
+> Bloeddruk meten | d7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
+
+729 Wat helpt tegen de hik?
+~ ik heb de hik | hik stoppen | hikken
+= Vaak helpt het om ongeveer 30 seconden je adem in te houden of langzaam kleine slokjes te drinken. Houdt het lang niet op, vraag het dan een arts.
+> Hik controleren | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
+
+730 Wat helpt tegen spierpijn?
+~ spierpijn na sporten | zere spieren | stijve benen na training
+= Het gaat meestal in ongeveer vier dagen vanzelf weg. Ontzie de spieren en beweeg alleen licht, warmte doet velen goed. Rekken voorkomt het nauwelijks.
+> Weer trainen | i4
+# Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
+
+731 Wat helpt tegen een kater?
+~ kater na feest | te veel gedronken | brak | hoofdpijn van drank
+= Tijd, slaap en veel water, het liefst met mineralen, want alcohol onttrekt vocht aan je lichaam. Drink de volgende keer tussendoor water.
+> Veel drinken | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
+
+732 Wat doe ik bij een wespensteek?
+~ gestoken door een wesp | bijensteek | steek is dik
+= Meestal is koelen genoeg en neemt de zwelling af. Bel meteen 112 bij ademnood, duizeligheid, een dik gezicht of een steek in de mond.
+> Steek controleren | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
+
+733 Hoe krijg ik genoeg vitamine D?
+~ vitamine D-tekort | vitamine D slikken | zon en vitamine D
+= Meestal is het genoeg om gezicht, handen en armen twee tot drie keer per week een paar minuten zonder zonnebrand in de zon te houden. Of je pillen nodig hebt, vraag je het best aan de arts.
+> Naar buiten gaan | d2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/vitamin-d-mangel.html
+
+734 Hoeveel koffie per dag is gezond?
+~ te veel koffie | hoeveel cafeïne | koffie als je zwanger bent
+= Tot 400 milligram cafeïne per dag geldt voor gezonde volwassenen als veilig, dat zijn ongeveer vier koppen. Wie zwanger is of borstvoeding geeft, blijft onder 200 milligram.
+> Minder koffie | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Coffein
+
+735 Hoeveel groente en fruit eet je per dag?
+~ porties groente per dag | genoeg fruit eten | vijf keer per dag
+= Minstens vijf porties per dag, een portie past in je hand. Het liefst veel kleuren en uit het seizoen.
+> Groente en fruit kopen | d3
+# Deutsche Gesellschaft für Ernährung | https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/
+
+736 Hoeveel alcohol is nog oké?
+~ hoeveel mag ik drinken | alcohol per dag | drink ik te veel | wijn per dag
+= Het liefst geen. Als laag risico geldt voor vrouwen hooguit 12 gram en voor mannen hooguit 24 gram per dag. 12 gram is ongeveer een klein biertje. Wie zich zorgen maakt, kan bij de huisarts terecht.
+> Alcoholvrije dag | d2
+# gesund.bund.de | https://gesund.bund.de/alkohol
+
+737 Wat helpt tegen een slechte adem?
+~ ik stink uit mijn mond | vieze adem | mondgeur
+= Poets goed, maak ook tussen je tanden en je tong schoon en drink genoeg. ’s Ochtends is het normaal. Blijft het toch, ga dan naar de tandarts.
+> Tandartsafspraak | i7
+# gesund.bund.de | https://gesund.bund.de/mundgeruch
+
+738 Wat helpt tegen voetschimmel?
+~ zwemmerseczeem | jeuk tussen mijn tenen | schimmel aan voeten
+= Een crème zonder recept uit de apotheek, afhankelijk van het middel een week of drie tot zes weken lang. Houd je voeten droog en was sokken en handdoeken op minstens 60 graden.
+> Voetschimmelcrème smeren | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-hilft-gegen-fusspilz.html
+
+739 Hoe kom ik van wratten af?
+~ wrat weghalen | wrat op mijn hand | voetwrat
+= De meeste zijn onschuldig en verdwijnen met de tijd vanzelf, dat kan wel maanden duren. Middelen ertegen zijn er in de apotheek. Laat een arts kijken als je twijfelt.
+> Wrat controleren | m1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/warzen.html
+
+740 Wat helpt tegen snurken?
+~ mijn man snurkt | ik snurk | snurken stoppen
+= Slaap op je zij in plaats van op je rug en drink ’s avonds geen alcohol. Overgewicht maakt het vaak erger. Stopt je adem of ben je overdag erg moe, ga dan naar de arts.
+> Afspraak bij de arts over snurken | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen
+
+741 Wat helpt tegen hooikoorts?
+~ pollenallergie | niezen in het voorjaar | tranende ogen door pollen
+= Houd bij veel pollen de ramen dicht en was je haar voor het slapen. Middelen tegen de klachten zijn er in de apotheek, en je arts kan kijken naar een immuuntherapie.
+> Pollen controleren | d1
+# gesund.bund.de | https://gesund.bund.de/heuschnupfen
+
+742 Heb ik griep of een verkoudheid?
+~ verschil griep en verkoudheid | griep herkennen | is dit griep
+= Griep begint meestal plotseling met koorts, hoest en keelpijn, een verkoudheid eerder langzaam. Zeker weet je het alleen met een test. Blijf een paar dagen thuis.
+> Arts bellen | i2
+# gesund.bund.de | https://gesund.bund.de/covid-19-erkaeltung-grippe
+
+743 Hoe lang duurt een oogontsteking?
+~ bindvliesontsteking | rood oog | ontstoken oog | plakkende ogen
+= Door virussen of bacteriën is hij besmettelijk, maar meestal geneest hij vanzelf. Was vaak je handen en gebruik een eigen handdoek. Bij hevige pijn of slechter zien ga je meteen naar de oogarts.
+> Oog controleren | i3
+# gesund.bund.de | https://gesund.bund.de/bindehautentzuendung
+
+744 Wat helpt tegen een aft in de mond?
+~ aften | zweertje in mijn mond | pijnlijk plekje op de tong
+= Aften doen pijn, maar genezen meestal vanzelf. Vermijd scherp en zuur eten. Geneest de plek langer dan twee weken niet, laat er dan een arts naar kijken.
+> Aft controleren | i14
+# gesund.bund.de | https://gesund.bund.de/aphthen
+
+745 Wat doe ik bij een blaasontsteking?
+~ blaasontsteking | branderig plassen | pijn bij het plassen
+= Een gewone geneest bij veel vrouwen ook zonder antibiotica, een arts helpt bij de keuze. Ga bij koorts, pijn bij de nieren, in de zwangerschap en als man meteen naar de arts.
+> Afspraak bij de arts | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/akute-blasenentzuendung.html
+
+1269 Wat helpt tegen brandend maagzuur?
+~ maagzuur | zuurbranden | zuur komt omhoog
+= Vaak helpen kleine slokjes water zonder prik en meerdere kleine maaltijden in plaats van grote. Vet eten, koffie en alcohol maken het erger. Komt het regelmatig of duurt het dagen, ga dan naar de arts.
+> Afspraak bij de arts over maagzuur maken | i7
+# DAK | https://www.dak.de/dak/gesundheit/erkrankungen/symptome/hausmittel-gegen-sodbrennen_144196
+
+1270 Welke hartslag is normaal?
+~ normale polsslag | hartslag in rust | hart klopt snel
+= Bij volwassenen zijn in rust 60 tot 80 slagen per minuut normaal, bij kinderen meer. Tel 30 seconden lang en doe het getal maal twee. Zit je in rust steeds weer boven 100, laat het dan door de arts bekijken.
+> Hartslag meten | d7
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/puls-normal/
+
+1271 Hoe lang is griep besmettelijk?
+~ griep aansteken | besmettelijk met griep | weer onder de mensen na griep
+= Vanaf de dag voor de eerste klachten tot ongeveer een week erna.
+> Weer onder de mensen | i7
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/grippe-influenza/
+
+1272 Hoe lang is roodvonk besmettelijk?
+~ roodvonk | kind met roodvonk naar school | scarlatina
+= Met antibiotica ben je ongeveer 24 uur na de eerste inname niet meer besmettelijk, zonder antibiotica tot drie weken.
+> De opvang informeren | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/scharlach/
+
+1273 Hoe lang is hand-voet-mondziekte besmettelijk?
+~ hand-voet-mondziekte | blaasjes op handen en mond kind | vlekjes hand voet mond
+= Het meest zolang de uitslag er is. Het gevaar daalt pas als de blaasjes zijn ingedroogd, zo lang blijft je kind beter thuis.
+> De opvang informeren | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
+
+1274 Wat helpt tegen een droge huid?
+~ droge huid | schilferige huid | huid trekt | droge handen
+= Douche kort en niet te heet, droog je goed af en smeer een vochtinbrengende crème zonder parfum. Milde zeep spaart de huid.
+> Huid insmeren | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-haut
+
+1345 Wat helpt tegen verstopping?
+~ ik kan niet poepen | harde ontlasting | obstipatie
+= Drink 1,5 tot 2 liter per dag, eet veel groente, fruit en volkoren en beweeg. Ga bij bloed in de ontlasting, overgeven, hevige buikpijn of als je zonder reden afvalt naar de arts.
+> Genoeg drinken | d1
+# Barmer | https://www.barmer.de/gesundheit-verstehen/wissen/krankheiten-a-z/verstopfung-1529932
+
+1576 Hoe lang duurt een bronchitis?
+~ bronchitis | slijm ophoesten | vastzittende hoest
+= Een paar dagen tot weken, dan geneest hij meestal vanzelf. Doe rustig aan en drink genoeg. Ga bij ademnood, hoge koorts of als het niet beter wordt naar de arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-bronchitis
+
+1577 Hoe lang duurt een middenoorontsteking?
+~ oorontsteking | oorpijn kind | pijn in mijn oor
+= Meestal twee tot drie dagen, dan gaat hij vanzelf over. Pijnstillers voor kinderen en veel rust helpen. Laat de kinderarts kijken bij baby’s, hoge koorts of vocht uit het oor.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-mittelohrentzuendung
+
+1578 Hoe herken ik een blindedarmontsteking?
+~ blindedarm | pijn rechtsonder in mijn buik | blindedarmontsteking
+= Typisch is hevige buikpijn die vaak naar rechtsonder trekt, met misselijkheid en koorts. Ga daarmee meteen naar de arts of de spoedeisende hulp, bel bij heel hevige pijn 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/blinddarmentzuendung
+
+1579 Hoe herken ik de ziekte van Lyme?
+~ ziekte van Lyme | rode kring na tekenbeet | borreliose
+= Meestal aan een rode plek rond de beet die na dagen tot weken langzaam groter wordt. Ga dan naar de arts, Lyme wordt met antibiotica behandeld.
+> Tekenbeet nog eens bekijken | i14
+# gesund.bund.de | https://gesund.bund.de/borreliose
+
+1580 Wat helpt tegen hielspoor?
+~ hielspoor | pijn in mijn hiel | hiel doet zeer bij opstaan
+= Rek voet en kuit regelmatig, draag schoenen met goede demping en ontzie de hiel. Koelen verzacht de pijn. Gaat het na een paar weken niet weg, laat dan een arts naar je voet kijken.
+> Voet en kuit rekken | d1
+# gesund.bund.de | https://gesund.bund.de/fersensporn
+
+1581 Wat doe ik bij een ingegroeide teennagel?
+~ ingegroeide nagel | teennagel ontstoken | teen doet pijn bij de nagel
+= Draag ruime schoenen en knip de nagel recht, niet rond en niet te kort. Is de plek rood, dik of zit er pus, ga dan naar de arts of pedicure. Ga met diabetes meteen.
+> -
+# gesund.bund.de | https://gesund.bund.de/eingewachsener-nagel-onychocryptosis
+
+1582 Wat zijn de tekenen van een hersenschudding?
+~ hersenschudding | hard op mijn hoofd gevallen | hoofd gestoten
+= Hoofdpijn, duizeligheid of misselijkheid, soms pas na één tot twee dagen. Laat een arts ernaar kijken en blijf niet alleen. Bel bij bewusteloosheid, overgeven, stuiptrekkingen of verwardheid 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/gehirnerschuetterung-erwachsene
+
+1583 Wat helpt tegen een strontje?
+~ strontje op mijn oog | bultje op ooglid | gerstekorrel
+= Laat het met rust en kom niet aan je oog, meestal verdwijnt het vanzelf. Was vaak je handen. Wordt het groter, doet het erg pijn of zie je slechter, ga dan naar de oogarts.
+> -
+# gesund.bund.de | https://gesund.bund.de/gerstenkorn-und-hagelkorn-augenlidentzuendung
+
+1584 Hoe lang duurt een jichtaanval?
+~ jicht | jichtaanval | dikke rode grote teen
+= Meestal één tot twee weken, dan gaat hij vanzelf over. Koel het gewricht en leg het hoog, tegen de pijn helpen medicijnen van de arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/gicht
+
+1585 Is gordelroos besmettelijk?
+~ gordelroos | gordelroos aansteken | blaasjes op mijn zij
+= Ja, tot alle blaasjes een korst hebben, dat duurt meestal vijf tot zeven dagen. Anderen krijgen dan waterpokken als ze die nog niet hadden. Ga snel naar de arts, gordelroos moet altijd worden behandeld.
+> -
+# gesund.bund.de | https://gesund.bund.de/guertelrose
+
+1586 Wat helpt tegen aambeien?
+~ aambeien | jeuk aan anus | bloed op het wc-papier
+= Voorkom verstopping en pers niet op de wc: veel drinken, veel fruit, groente en volkoren. Zalf kan even verlichten. Laat bloed in de ontlasting of op het papier altijd door een arts bekijken.
+> -
+# gesund.bund.de | https://gesund.bund.de/haemorrhoiden
+
+1587 Wat doe ik bij plotselinge doofheid?
+~ plotseling doof aan één oor | ik hoor opeens niets meer | oor zit dicht en hoor slecht
+= Ga zo snel mogelijk naar de kno-arts als je plotseling aan één oor slecht hoort en het niet na een paar minuten over is. Vaak komt het gehoor vanzelf terug. Ga met duizeligheid meteen.
+> -
+# gesund.bund.de | https://gesund.bund.de/hoersturz
+
+1588 Wat helpt tegen likdoorns?
+~ likdoorn | eksteroog | harde plek op mijn teen
+= Ontlast de plek, dan verdwijnt hij langzaam. Draag ruime schoenen, week het eelt in een warm voetenbad en haal het voorzichtig weg. Laat het met diabetes altijd door een pedicure doen.
+> -
+# gesund.bund.de | https://gesund.bund.de/huehnerauge
+
+1589 Wat helpt tegen heesheid?
+~ hees | stem kwijt | schorre stem
+= Spaar je stem en praat weinig, fluister ook niet. Drink genoeg en rook niet. Meestal is het na uiterlijk twee weken over, duurt het langer dan drie weken, ga dan naar de arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/kehlkopfentzuendung-laryngitis
+
+1590 Wat doe ik bij schurft?
+~ schurft | scabiës | jeuk vooral ’s nachts | schurftmijt
+= Ga naar de arts, schurft vraagt om een crème of pillen op recept. Iedereen met nauw huidcontact wordt meebehandeld. Was de was op minstens 50 graden, bewaar andere dingen drie dagen in een plastic zak.
+> -
+# gesund.bund.de | https://gesund.bund.de/kraetze
+
+1591 Hoe lang duurt een koortslip?
+~ koortslip | herpes op mijn lip | blaasjes op lip
+= Zo’n één tot twee weken, hij geneest vanzelf. Een crème uit de apotheek helpt vooral helemaal in het begin. Kom niet aan de blaasjes en kus niemand, zeker geen baby’s.
+> -
+# gesund.bund.de | https://gesund.bund.de/lippenherpes-herpes-labialis
+
+1592 Wat doe ik bij wormpjes bij kinderen?
+~ wormpjes | aarsmaden | kind heeft jeuk aan de billen
+= Meestal zijn het onschuldige aarsmaden, de kinderarts geeft er een middel tegen. Dat herhaal je na twee weken. Was vaak de handen, houd nagels kort en geef elke dag schoon ondergoed.
+> Wormmiddel herhalen | i14
+# gesund.bund.de | https://gesund.bund.de/madenwuermer-enterobiasis
+
+1593 Hoe lang duurt een keelontsteking?
+~ amandelontsteking | ontstoken amandelen | angina
+= Meestal één tot twee weken. Koude drankjes, ijs en zacht eten doen goed, pijnstillers helpen tegen pijn en koorts. Ga bij hoge koorts, ademnood of als je bijna niet kunt slikken meteen naar de arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/mandelentzuendung
+
+1594 Hoe lang is mazelen besmettelijk?
+~ mazelen | kind met mazelen | mazelenprik
+= Van vier dagen voor tot vier dagen na de uitslag. Mazelen is heel besmettelijk en kan gevaarlijk worden, bel de praktijk eerst op. Twee prikken beschermen.
+> Vaccinatieboekje controleren | m12
+# gesund.bund.de | https://gesund.bund.de/masern
+
+1595 Hoe lang is de bof besmettelijk?
+~ de bof | dikke wangen en koorts | bof bij kinderen
+= Van zeven dagen voor tot negen dagen na de zwelling. Typisch zijn koorts en dikke, pijnlijke wangen. Een prik beschermt ertegen.
+> -
+# gesund.bund.de | https://gesund.bund.de/mumps
+
+1596 Wat helpt tegen migraine?
+~ migraine | migraineaanval | bonkende hoofdpijn aan één kant
+= Ga in een donkere, rustige kamer liggen en koel voorhoofd of nek. Neem een passende pijnstiller vroeg, maar niet te vaak. Een migrainedagboek laat je oorzaken zien, vraag bij veel aanvallen de arts.
+> Migrainedagboek bijhouden | d1
+# gesund.bund.de | https://gesund.bund.de/migraene
+
+1597 Hoe lang duurt een gescheurde spier?
+~ spierscheuring | zweepslag | scheurtje in mijn kuit
+= Twee tot zes weken, soms langer. Stop meteen met sporten, koel, leg een drukverband aan en leg het been hoog. Begin pas weer als niets meer pijn doet.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelfaserriss
+
+1598 Wat doe ik bij een verrekte spier?
+~ spier verrekt | verrekking | lies verrekt
+= Stoppen, koelen, een elastisch verband omdoen en hoog leggen. Na vier tot acht weken kun je hem meestal weer gewoon belasten.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelzerrung
+
+1599 Wat helpt tegen kalknagels?
+~ kalknagel | schimmelnagel | gele dikke teennagel
+= Lak uit de apotheek helpt als het licht is, maar vraagt geduld. Is veel van de nagel aangetast, dan zijn er pillen van de arts. Houd je voeten droog en was sokken op minstens 60 graden.
+> Kalknagel behandelen | d7
+# gesund.bund.de | https://gesund.bund.de/nagelpilz
+
+1600 Wat helpt tegen een bijholteontsteking?
+~ bijholteontsteking | druk achter mijn ogen | voorhoofdsholteontsteking
+= Meestal geneest hij in één tot twee weken vanzelf. Gebruik neusspray maar een paar dagen. Ga bij hevige pijn in het gezicht, een stijve nek of hoge koorts meteen naar de arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/nasennebenhoehlenentzuendung
+
+1601 Wat is netelroos?
+~ netelroos | galbulten | jeukende bulten overal
+= Uitslag met jeukende bulten, vaak na infecties, medicijnen of eten. Pillen tegen allergie verzachten de jeuk. Worden lippen, tong of keel dik of krijg je slecht lucht, bel dan 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/nesselsucht-urtikaria
+
+1602 Wat helpt tegen eczeem?
+~ eczeem | jeukende rode huid | atopisch eczeem
+= Smeer de huid elke dag in, ook als die er goed uitziet. Bij een opvlamming helpt zalf van de arts. Vermijd wat de huid prikkelt, zoals ruwe wol, grote hitte of sigarettenrook.
+> Huid insmeren | d1
+# gesund.bund.de | https://gesund.bund.de/neurodermitis
+
+1603 Gaan nierstenen vanzelf weg?
+~ nierstenen | niersteen uitplassen | pijn in mijn zij door nierstenen
+= Kleine vaak wel, meestal na één tot twee weken met de urine. Grotere moeten worden behandeld. Ga bij heel hevige pijn, koorts of koude rillingen meteen naar de arts of de spoedeisende hulp.
+> -
+# gesund.bund.de | https://gesund.bund.de/nierensteine
+
+1604 Hoe lang is het norovirus besmettelijk?
+~ norovirus | norovirus aansteken | spuugvirus
+= Het meest zolang je ziek bent, en nog minstens twee dagen erna. Het virus kan één tot twee weken in de ontlasting blijven. Was je handen goed en gebruik als het kan een eigen wc.
+> -
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+1605 Wat is de ziekte van Pfeiffer?
+~ pfeiffer | klierkoorts | moe en dikke klieren
+= Een besmettelijke virusziekte met koorts, keelpijn, dikke lymfeklieren en moeheid. Meestal geneest hij na één tot twee weken. Sport vier tot zes weken niet, vanwege de milt.
+> Weer beginnen met sporten | i42
+# gesund.bund.de | https://gesund.bund.de/pfeiffersches-druesenfieber
+
+1606 Wat helpt tegen menstruatiepijn?
+~ buikpijn bij ongesteldheid | ongesteld en kramp | menstruatiekrampen
+= Warmte op je buik, licht bewegen en pijnstillers zoals ibuprofen. Is de pijn heel hevig of wordt die erger, ga dan naar de gynaecoloog.
+> -
+# gesund.bund.de | https://gesund.bund.de/regelschmerzen
+
+1607 Wat helpt bij een prikkelbare darm?
+~ prikkelbaredarmsyndroom | PDS | gevoelige darmen
+= Zoek uit wat je slecht verdraagt, het liefst met een eetdagboek. Eet liever meerdere kleine porties. Laat de klachten één keer door een arts bekijken, gevaarlijk is het niet.
+> Eetdagboek bijhouden | d1
+# gesund.bund.de | https://gesund.bund.de/reizdarmsyndrom
+
+1608 Wat helpt tegen rusteloze benen?
+~ rusteloze benen | benen niet stil kunnen houden in bed | kriebel in mijn benen ’s nachts
+= Opstaan en bewegen helpt meteen, ook masseren doet velen goed. Komt het vaak voor, ga dan naar de arts, soms zit er ijzertekort achter.
+> -
+# gesund.bund.de | https://gesund.bund.de/restless-legs-syndrom
+
+1609 Hoe lang is de vijfde ziekte besmettelijk?
+~ vijfde ziekte | rode wangen kind uitslag | parvovirus
+= Je bent besmettelijk voor de uitslag, zodra die er is meestal niet meer. Ben je zwanger en had je contact, bel dan meteen je gynaecoloog of verloskundige.
+> -
+# gesund.bund.de | https://gesund.bund.de/ringelroeteln
+
+1610 Hoe lang is rodehond besmettelijk?
+~ rodehond | rodehond en zwanger | rubella
+= Een week voor tot ongeveer een week na de uitslag. Voor ongeboren kinderen is het gevaarlijk, bel als je zwanger bent bij contact meteen de praktijk. Een prik beschermt.
+> -
+# gesund.bund.de | https://gesund.bund.de/roeteln
+
+1611 Hoe lang duurt waterpokken?
+~ waterpokken | kind heeft waterpokken | blaasjes over het hele lijf
+= De blaasjes genezen meestal in drie tot vijf dagen. Je bent besmettelijk vanaf één tot twee dagen voor de uitslag tot alles een korst heeft. Houd nagels kort en krab niet.
+> Weer naar opvang of school | i7
+# gesund.bund.de | https://gesund.bund.de/windpocken
+
+1612 Hoe lang duurt kinkhoest?
+~ kinkhoest | hoestbuien met gierend ademhalen | kinkhoest baby
+= Vaak vele weken. Je bent tot drie weken besmettelijk, met antibiotica ongeveer zeven dagen. Voor baby’s is het gevaarlijk, ga bij hoestbuien met ademnood meteen naar de arts.
+> Kinkhoestprik controleren | m12
+# gesund.bund.de | https://gesund.bund.de/keuchhusten
+
+1613 Wat doe ik bij een slijmbeursontsteking?
+~ slijmbeursontsteking | dikke elleboog | ontstoken slijmbeurs schouder
+= Ontzie het gewricht en koel het, dan gaat het meestal vanzelf over. Pijnstillers kunnen helpen. Is de plek rood en heet of heb je koorts, ga dan naar de arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/schleimbeutelentzuendung
+
+1614 Wat helpt bij een peesontsteking?
+~ peesontsteking | pols doet pijn bij bewegen | peesschedeontsteking
+= Ontzie de plek en vermijd de beweging die het heeft veroorzaakt. Dan geneest het meestal in een paar weken. Wordt het niet beter, ga dan naar de arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/sehnenscheidenentzuendung
+
+1615 Wat doe ik als ik mijn enkel heb verzwikt?
+~ enkel verzwikt | door mijn enkel gegaan | enkel verstuikt
+= Rust nemen, koelen, een drukverband omdoen en de voet hoog leggen. Is het na een paar dagen nauwelijks beter of kun je er niet op staan, laat er dan een arts naar kijken.
+> -
+# gesund.bund.de | https://gesund.bund.de/sprunggelenkverstauchung
+
+1616 Wat helpt tegen een tenniselleboog?
+~ tennisarm | tenniselleboog | pijn aan de buitenkant van mijn elleboog
+= Doe minder van wat pijn doet en rek en versterk je onderarm regelmatig. Vaak is het na een paar weken beter, maar het kan ook maanden duren.
+> Onderarm rekken | d1
+# gesund.bund.de | https://gesund.bund.de/tennisarm
+
+1617 Wat helpt tegen tinnitus?
+~ oorsuizen | piep in mijn oor | tinnitus
+= Na een luid concert gaat de piep meestal vanzelf weg. Blijft hij een paar dagen of hoor je slechter, ga dan naar de kno-arts. Bij blijvende tinnitus helpt gedragstherapie om er beter mee te leven.
+> -
+# gesund.bund.de | https://gesund.bund.de/tinnitus
+
+1618 Wat helpt tegen droge ogen?
+~ droge ogen | ogen branden van het scherm | zand in mijn ogen gevoel
+= Neem pauzes van het scherm, knipper bewust en lucht vaak. Kunsttranen uit de apotheek bevochtigen het oog. Vermijd rook.
+> Schermpauze nemen | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-augen
+
+1619 Hoe kom ik van bedwantsen af?
+~ bedwantsen | beten in bed | beestjes in mijn matras
+= Het zekerst met een ongediertebestrijder. Was alles heet, bedwantsen gaan dood vanaf ongeveer 50 graden. Kleine dingen kun je vijf dagen invriezen. De beten jeuken, maar zijn onschuldig.
+> Nog eens op bedwantsen controleren | i14
+# gesund.bund.de | https://gesund.bund.de/bettwanzen
+
+1620 Wat is lactose-intolerantie?
+~ lactose-intolerant | buikpijn van melk | ik kan niet tegen melk
+= Het lichaam kan melksuiker slecht verteren, na melk krijg je een opgeblazen gevoel of buikpijn. Kleine beetjes en gerijpte kaas zoals Parmezaan of oude Gouda gaan meestal goed. Een ademtest bij de arts geeft duidelijkheid.
+> -
+# gesund.bund.de | https://gesund.bund.de/laktoseintoleranz
+
+1621 Wat is een normale lichaamstemperatuur?
+~ normale temperatuur | vanaf hoeveel graden koorts | 37 graden normaal
+= Ongeveer 36 tot 37,4 graden. ’s Ochtends is die iets lager dan ’s avonds. Van koorts spreekt men meestal vanaf 38 graden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6rpertemperatur
+
+1622 Wat is een normaal BMI?
+~ BMI berekenen | ben ik te zwaar | gezond gewicht
+= 18,5 tot onder 25. Je deelt je gewicht in kilo’s door je lengte in meters maal je lengte in meters. Voor kinderen gelden andere waarden, veel spieren vertekenen het resultaat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Body-Mass-Index
+
+1659 Wat helpt tegen hoge bloeddruk?
+~ hoge bloeddruk | bloeddruk verlagen | bloeddruk omlaag krijgen
+= Minder zout en alcohol, meer bewegen, niet roken en afvallen bij overgewicht. Te hoog is hij vanaf 140 over 90. Meet meerdere keren in rust en bespreek de waarden met de arts.
+> Bloeddruk meten | d1
+# gesund.bund.de | https://gesund.bund.de/bluthochdruck
+
+1660 Wat helpt tegen lage bloeddruk?
+~ lage bloeddruk | duizelig bij opstaan | zwart voor mijn ogen
+= Sta langzaam op, drink genoeg en beweeg. Ook steunkousen kunnen helpen. Word je vaak duizelig of val je flauw, ga dan naar de arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/orthostatische-hypotonie
+
+1661 Hoe herken ik ijzertekort?
+~ ijzertekort | bloedarmoede | altijd moe en bleek
+= Typisch zijn moeheid, bleekheid, zwakte en slechte concentratie. Zeker weet je het pas na een bloedtest. Neem ijzertabletten alleen op advies van de arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/blutarmut-anaemie
+
+1662 Wat is een burn-out?
+~ burn-out | helemaal op | opgebrand door werk | overspannen
+= Sterke uitputting door langdurige overbelasting, met afstand tot je werk en minder presteren. Praat er vroeg over met je arts, er kan ook een andere ziekte achter zitten. Plan vaste pauzes in.
+> Pauze inplannen | d1
+# gesund.bund.de | https://gesund.bund.de/burn-out-syndrom
+
+1663 Hoe herken ik een depressie?
+~ depressie | depressief | ik voel me somber | ik zie het niet meer zitten
+= Als je minstens twee weken heel somber bent en geen plezier en geen energie hebt. Dat is een ziekte en goed te behandelen, praat met een arts. In Duitsland kun je altijd praten via 0800 1110111, bij nood 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/depression
+
+1664 Hoe herken ik diabetes?
+~ suikerziekte | diabetes klachten | veel dorst en veel plassen
+= Typisch zijn veel dorst, vaak plassen en moeheid, vaak merk je lang niets. Een bloedtest bij de huisarts geeft duidelijkheid.
+> Bloedsuiker laten controleren | m24
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-2
+
+1665 Wat helpt tegen huisstofmijtallergie?
+~ huisstofmijt | allergisch voor stof | huisstofmijtallergie
+= Hoezen die mijten tegenhouden voor matras, kussen en dekbed. Was het beddengoed vaak en heet, op meer dan 60 graden, en dweil de vloer. Medicijnen verlichten de klachten.
+> Beddengoed heet wassen | d14
+# gesund.bund.de | https://gesund.bund.de/hausstauballergie
+
+1666 Waarom slapen mijn handen?
+~ tintelende vingers | hand slaapt ’s nachts | carpaletunnelsyndroom | dode vingers
+= Vaak drukt er iets bij de pols op de zenuw, dat heet carpaletunnelsyndroom. Een spalk in de nacht helpt meestal als eerste. Komt de gevoelloosheid plotseling met verlamming of spraakproblemen, bel dan 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/karpaltunnelsyndrom
+
+1667 Hoe stop ik met roken?
+~ stoppen met roken | van de sigaret af | nicotinepleisters
+= Kies een vaste dag en gooi dan alles weg wat je eraan herinnert. Nicotinepleisters of kauwgom verzachten het afkicken. Met hulp lukt het vaker, vraag de arts of zorgverzekeraar naar een cursus.
+> Stoppen met roken | i7
+# gesund.bund.de | https://gesund.bund.de/rauchen
+
+1668 Wat helpt tegen een vaginale schimmelinfectie?
+~ schimmelinfectie vagina | candida | jeuk van onderen
+= Zetpillen of crème uit de apotheek, meestal maar een paar dagen. Ga de eerste keer, in de zwangerschap of als het terugkomt naar de gynaecoloog.
+> -
+# gesund.bund.de | https://gesund.bund.de/scheidenpilz
+
+1669 Wat helpt tegen stress?
+~ gestrest | ik heb stress | te druk in mijn hoofd | tot rust komen
+= Beweeg, adem een paar minuten langzaam en diep en neem echte pauzes zonder telefoon. Schrijf op wat je stress geeft en schrap of verschuif er iets van. Ook yoga of meditatie helpt.
+> Korte pauze nemen | d1
+# gesund.bund.de | https://gesund.bund.de/stress
+
+1670 Wat doe ik bij een alcoholvergiftiging?
+~ alcoholvergiftiging | iemand is stomdronken en wordt niet wakker | comazuipen
+= Is iemand niet wakker te krijgen, bel dan meteen 112. Leg de persoon in de stabiele zijligging, dek die toe en blijf erbij. Laat de persoon niet braken en geef geen koffie.
+> -
+# gesund.bund.de | https://gesund.bund.de/alkoholvergiftung
+
+1671 Wat doe ik bij pseudokroep?
+~ pseudokroep | blafhoest kind | kind hoest als een zeehond
+= Blijf rustig en stel je kind gerust, angst maakt de benauwdheid erger. Zet het rechtop en laat koele lucht binnen. Bel bij sterke ademnood meteen 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/pseudokrupp
+
+1672 Wat is de zesde ziekte?
+~ zesde ziekte | driedagenkoorts | hoge koorts en daarna vlekjes
+= Een meestal onschuldige virusinfectie bij baby’s en peuters: drie tot vijf dagen hoge koorts, daarna lichtroze uitslag. Ga bij baby’s onder drie maanden of een stuip meteen naar de arts of bel 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/drei-tage-fieber
+
+1673 Hoe herken ik een longontsteking?
+~ longontsteking | hoge koorts en benauwd | pijn bij het ademen
+= Typisch zijn plotselinge hoge koorts, koude rillingen, hoest en ademnood. Ga daarmee nog dezelfde dag naar de arts, bel bij sterke ademnood 112. Meestal is het na een paar weken over.
+> -
+# gesund.bund.de | https://gesund.bund.de/lungenentzuendung
+
+1674 Hoe herken ik een bloedvergiftiging?
+~ bloedvergiftiging | sepsis | rode streep op mijn arm
+= Aan plotselinge verwardheid, snelle ademhaling, hartkloppingen, koude rillingen en je heel erg ziek voelen. Dat is een noodgeval, bel meteen 112. Alleen een rode streep op de huid is het meestal niet, maar laat er wel een arts naar kijken.
+> -
+# gesund.bund.de | https://gesund.bund.de/sepsis
+
+1675 Hoe herken ik een trombose?
+~ trombosebeen | dik been en pijn in kuit | trombose
+= Meestal wordt één been dik, warm en pijnlijk, vaak bij de kuit. Ga daarmee meteen naar de arts. Bel bij ademnood of pijn op de borst 112. Op lange reizen helpen bewegen en veel drinken.
+> -
+# gesund.bund.de | https://gesund.bund.de/tiefe-venenthrombose-tvt
+
+1676 Wat helpt tegen schouderpijn?
+~ pijn in mijn schouder | schouder doet zeer | arm niet omhoog krijgen
+= Ontzie de schouder even, koel hem en neem zo nodig een pijnstiller. Daarna helpen oefeningen van de fysiotherapeut, een operatie levert meestal niets op.
+> Schouderoefeningen | d1
+# gesund.bund.de | https://gesund.bund.de/schulterschmerzen
+
+1677 Wat helpt tegen een knobbelteen?
+~ hallux valgus | knobbel aan grote teen | scheve grote teen
+= Platte, ruime schoenen en kussentjes of spalken verzachten de pijn. Is die hevig en helpt niets, dan kan een operatie.
+> -
+# gesund.bund.de | https://gesund.bund.de/hallux-valgus
+
+1678 Wat helpt tegen maagpijn?
+~ maagpijn | pijn in mijn maag | last van mijn maag
+= Eet kleine, lichte porties, vermijd alcohol, koffie en roken en leg een kruik op je maag. Bel bij hevige pijn, zwarte ontlasting of bloed braken 112. Duurt het langer, ga dan naar de arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/gastritis
+
+1679 Hoe herken ik galstenen?
+~ galstenen | pijn rechtsboven in mijn buik | galblaas
+= Aan krampende pijn in de bovenbuik, vaak rechts en na vet eten. Velen merken niets en hebben geen behandeling nodig. Ga met koorts, gele huid of heel hevige pijn meteen naar het ziekenhuis.
+> -
+# gesund.bund.de | https://gesund.bund.de/gallensteine
+
+1680 Wat helpt tegen haaruitval?
+~ haaruitval | mijn haar valt uit | kaal worden
+= Het hangt van de oorzaak af, laat die door de huidarts bekijken. Tot ongeveer 100 haren per dag is normaal. Erfelijke haaruitval kunnen middelen zoals minoxidil afremmen, maar alleen zolang je ze gebruikt.
+> -
+# gesund.bund.de | https://gesund.bund.de/anlagebedingter-haarausfall-beim-mann
+
+1681 Wat doe ik bij misselijkheid in de zwangerschap?
+~ zwanger en misselijk | ochtendmisselijkheid | overgeven door zwangerschap
+= Eet al in bed iets droogs, bijvoorbeeld beschuit, en over de dag veel kleine porties. Ook gember kan helpen. Houd je niets meer binnen, ga dan naar de arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/typische-schwangerschaftsbeschwerden
+
+1682 Wat mag je niet eten als je zwanger bent?
+~ zwanger en eten | zwanger sushi | zwanger filet americain | verboden eten zwangerschap
+= Niets rauws van dieren: geen rauw vlees, salami, sushi, rauwe melk of rauwe eieren. Laat alcohol helemaal staan. Neem foliumzuur en jodium op advies van je arts.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-ernaehrung
+
+1683 Mag je sporten als je zwanger bent?
+~ zwanger en sporten | zwanger hardlopen | bewegen in de zwangerschap
+= Ja, als alles normaal verloopt doet bewegen jou en het kind goed. Goed zijn zwemmen, wandelen en fietsen. Doe geen sport met valgevaar en stop als je je niet lekker voelt.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
+
+1922 Hoe val ik gezond af?
+~ afvallen | kilo’s kwijtraken | ik wil afvallen | dieet
+= Langzaam, ongeveer een halve kilo per week. Eet veel groente en eiwit, drink water in plaats van zoet en beweeg elke dag. Vermijd crashdiëten. Bij sterk overgewicht helpt de arts je.
+> Wegen | d7
+# gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
+
+1923 Hoeveel calorieën heb je per dag nodig?
+~ calorieën per dag | calorieën vrouw | calorieën man
+= Volwassen vrouwen ongeveer 1.700 tot 1.900, mannen ongeveer 2.200 tot 2.400 als ze veel zitten. Met veel beweging of zwaar werk meer, op oudere leeftijd iets minder.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/energie/
+
+1924 Hoeveel eiwit heb je per dag nodig?
+~ eiwitten per dag | genoeg proteïne | waar zit veel eiwit in
+= Zo’n 0,8 gram per kilo lichaamsgewicht, vanaf 65 jaar ongeveer 1 gram. Veel zit er in kwark, eieren, vis, vlees, linzen, bonen en tofu.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/protein/
+
+1925 Hoeveel zout per dag is gezond?
+~ zout per dag | te veel zout | minder zout eten
+= Hooguit ongeveer 6 gram, dat is een afgestreken theelepel. Het meeste zit in brood, worst, kaas en kant-en-klaar eten.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/

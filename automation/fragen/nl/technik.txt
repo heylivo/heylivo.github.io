@@ -1,0 +1,485 @@
+128 Hoe vaak maak ik een back-up?
+~ back-up maken | gegevens veiligstellen | reservekopie van mijn bestanden
+= Het liefst elke dag automatisch, anders minstens één keer per maand. Bewaar belangrijke gegevens op twee plekken.
+> Back-up maken | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html
+
+129 Wanneer verander ik mijn wachtwoord?
+~ wachtwoord wijzigen wanneer | moet ik mijn wachtwoord vaak veranderen | wachtwoord uitgelekt
+= Meteen als het gestolen kan zijn. Verder is een lang, eigen wachtwoord voor elk account belangrijker dan vaak wisselen.
+> Wachtwoorden controleren | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+130 Hoe spaar ik de accu van mijn telefoon?
+~ telefoon goed opladen | batterij van mobiel sparen | tot hoeveel procent telefoon laden
+= Laad hem het liefst tussen 20 en 80 procent en laat de telefoon niet in de zon liggen.
+> Accu controleren | m6
+# Heise | https://www.heise.de/tipps-tricks/Akku-schonen-so-laden-Sie-Ihre-Geraete-richtig-4856872.html
+
+131 Hoe krijg ik meer opslag op mijn telefoon?
+~ telefoon vol | opslagruimte vol | geen ruimte meer op mijn telefoon | geheugen vol | ik heb geen ruimte meer op mijn telefoon | mijn telefoon zit vol
+= Verwijder grote video’s en apps die je niet gebruikt. Stel belangrijke foto’s eerst veilig.
+> Telefoon opruimen | m3
+# Tipp
+
+132 Hoe vaak herstart ik de router?
+~ router opnieuw opstarten | modem resetten | router updaten
+= Alleen als het internet langzaam is of uitvalt. Belangrijker is dat updates automatisch worden geïnstalleerd.
+> Router-update controleren | m3
+# Tipp
+
+278 Hoe stel ik mijn foto’s veilig?
+~ foto’s bewaren | foto’s in de cloud | foto’s op harde schijf zetten
+= Zet de automatische back-up in de cloud aan of kopieer ze naar een harde schijf. Het liefst allebei.
+> Foto’s veiligstellen | m1
+# Tipp
+
+279 Hoe vaak doe ik updates?
+~ updates installeren | software bijwerken | moet ik updates doen
+= Het liefst automatisch en meteen, vooral beveiligingsupdates.
+> Updates controleren | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Updates-Browser-Open-Source-Software/Wichtige-Softwareupdates/wichtige-softwareupdates_node.html
+
+280 Hoe maak ik een veilig wachtwoord?
+~ sterk wachtwoord | goed wachtwoord bedenken | wachtwoordmanager
+= Minstens 12 tekens en voor elk account een ander. Een wachtwoordmanager onthoudt ze voor je.
+> Wachtwoorden controleren | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+281 Wat is tweestapsverificatie?
+~ inloggen in twee stappen | tweefactorauthenticatie | extra code bij inloggen
+= Na het wachtwoord heb je nog een code nodig, bijvoorbeeld van je telefoon. Zet het aan voor e-mail en bank.
+> Tweestapsverificatie instellen | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+282 Wat doe ik als mijn telefoon gestolen is?
+~ telefoon gejat | mobiel gestolen | simkaart blokkeren
+= Zoek en vergrendel hem via een ander apparaat, blokkeer de simkaart en verander belangrijke wachtwoorden. Ga dan naar de politie.
+> Nieuwe simkaart bestellen | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/handy-diebstahl
+
+283 Wat doe ik als mijn telefoon in het water is gevallen?
+~ telefoon in de wc gevallen | telefoon nat | mobiel in het water | telefoon in rijst leggen | mijn telefoon is in de wc gevallen | mijn telefoon is nat geworden | telefoon in bad laten vallen
+= Meteen uitzetten, afdrogen en niet opladen. Laat hem aan de lucht drogen, zonder föhn en zonder rijst.
+> Telefoon na het drogen testen | i2
+# t3n | https://t3n.de/news/smartphone-wasserschaden-was-tun-578601/
+
+284 Waarom is mijn wifi zo langzaam?
+~ trage wifi | slecht internet | wifi hapert | internet is traag
+= Zet de router vrij en centraal neer, niet achter meubels. Start hem opnieuw en meet de snelheid er direct naast.
+> Internetsnelheid meten | m6
+# Tipp
+
+285 Hoe lang gaat een laptop mee?
+~ levensduur laptop | oude laptop vervangen | laptop na hoeveel jaar vervangen
+= Meestal ongeveer vijf tot zeven jaar. Een nieuwe accu of ssd kan dat vaak verlengen.
+> Laptop schoonmaken en controleren | m12
+# Tipp
+
+286 Hoe maak ik mijn telefoon schoon?
+~ telefoonscherm schoonmaken | vette vingers op scherm | mobiel reinigen
+= Met een zachte, licht vochtige doek. Geen schuurmiddel, en de aansluitingen moeten droog blijven.
+> Telefoon schoonmaken | d7
+# Tipp
+
+288 Waar lever ik oude telefoons en batterijen in?
+~ lege batterijen weggooien | oude telefoon inleveren | elektrisch afval | waar gooi ik accu’s weg
+= Nooit bij het gewone afval. Batterijen horen in de inzamelbak in de winkel, apparaten bij de milieustraat of in grotere elektronicawinkels.
+> Elektrisch afval wegbrengen | m6
+# Umweltbundesamt | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/alte-elektrogeraete-richtig-entsorgen
+
+289 Hoe vaak zet je de computer uit?
+~ computer afsluiten | pc altijd aan laten | laptop elke dag uitzetten
+= Start hem minstens één keer per week opnieuw, dan worden updates helemaal geïnstalleerd.
+> Computer opnieuw starten | d7
+# Tipp
+
+302 Hoe lang gaat een telefoonaccu mee?
+~ batterij telefoon snel leeg | accu van mobiel versleten | telefoonbatterij vervangen
+= Meestal ongeveer twee tot drie jaar. Is hij heel snel leeg, dan loont vaak een nieuwe accu in plaats van een nieuwe telefoon.
+> Accu laten controleren | m12
+# Tipp
+
+303 Hoe maak ik een schermafbeelding op mijn telefoon?
+~ screenshot maken | schermafdruk | foto van mijn scherm
+= Meestal druk je kort de zijknop en de volume-omlaagknop tegelijk in. Bij een iPhone zonder homeknop zijn het de zijknop en volume omhoog.
+> Schermafbeeldingen opruimen | m3
+# Tipp
+
+304 Wat doe ik als mijn telefoon niet meer reageert?
+~ telefoon vastgelopen | scherm zwart | telefoon gaat niet meer aan | telefoon bevroren
+= Start hem opnieuw en houd de knoppen daarvoor langer ingedrukt. Blijft het scherm zwart, laad hem dan een half uur op en probeer het nog een keer.
+> Telefoon veiligstellen | m1
+# Tipp
+
+305 Hoe verbind ik een koptelefoon via bluetooth?
+~ oordopjes koppelen | bluetooth verbinden | koptelefoon verbindt niet
+= Zet de koptelefoon in de koppelmodus en open op je telefoon de bluetooth-instellingen. Daar tik je op de naam van de koptelefoon.
+> Koptelefoon opladen | d7
+# Tipp
+
+306 Hoe print ik vanaf mijn telefoon?
+~ afdrukken vanaf mobiel | foto printen vanaf telefoon | printer koppelen aan telefoon
+= Telefoon en printer moeten op dezelfde wifi zitten. Open het document, tik op “Delen” en dan op “Afdrukken”.
+> Printerinkt controleren | m3
+# Tipp
+
+307 Hoe leeg ik de prullenbak op de computer?
+~ prullenbak leegmaken | verwijderde bestanden wissen | prullenbak windows
+= Klik met de rechtermuisknop op de prullenbak en kies “Prullenbak leegmaken”. Kijk er eerst in, daarna zijn de bestanden meestal weg.
+> Computer opruimen | m3
+# Tipp
+
+308 Hoe vind ik een bestand terug op de computer?
+~ bestand kwijt | waar is mijn document | gedownload bestand zoeken
+= Druk op de Windows-toets of op de Mac op Command en spatie en typ de naam. Kijk ook in de map “Downloads”.
+> Bestanden ordenen | m3
+# Tipp
+
+309 Hoe houd ik mijn mailbox netjes?
+~ mailbox vol | inbox opruimen | te veel e-mails
+= Meld je af voor nieuwsbrieven die je niet leest en verwijder oude mails met grote bijlagen. Eén keer per maand tien minuten is vaak genoeg.
+> Mailbox opruimen | m1
+# Tipp
+
+310 Wat doe ik als de computer langzaam is?
+~ trage computer | laptop is traag | pc sneller maken
+= Start hem opnieuw en sluit programma’s die je niet nodig hebt. Controleer dan de vrije ruimte en installeer openstaande updates.
+> Computer opruimen | m3
+# Tipp
+
+311 Hoe maak ik toetsenbord en muis schoon?
+~ toetsenbord schoonmaken | kruimels in toetsenbord | muis reinigen
+= Zet het apparaat uit en klop het toetsenbord voorzichtig leeg. Daarna veeg je er met een licht vochtige doek over.
+> Toetsenbord schoonmaken | m3
+# Tipp
+
+312 Hoe deel ik internet vanaf mijn telefoon?
+~ hotspot aanzetten | mobiele hotspot | laptop via telefoon op internet
+= Zet in de instellingen de “Hotspot” aan en verbind het andere apparaat met de wifinaam die je ziet. Het kost data van je bundel.
+> Databundel controleren | m1
+# Tipp
+
+313 Hoe bespaar ik mobiele data?
+~ databundel snel op | data besparen | MB’s op
+= Laad video’s en updates alleen via wifi en zet in de instellingen databesparing aan. Daar zie je ook welke app het meest verbruikt.
+> Dataverbruik controleren | m1
+# Tipp
+
+604 Wat doe ik als de printer niet print?
+~ printer doet het niet | printer offline | strepen op de print | printer reageert niet
+= Zet printer en computer uit en weer aan en controleer papier, inkt en wifi. Verwijder vastgelopen opdrachten. Zie je strepen, start dan de reiniging.
+> Inkt kopen | i3
+# Tipp
+
+605 Wat doe ik als de wifi het niet doet?
+~ geen internet | wifi werkt niet | internet ligt eruit | internetstoring | het internet thuis doet het niet meer | het internet doet het niet
+= Trek de stekker van de router eruit, wacht 30 seconden en steek hem er weer in. Helpt dat na een paar minuten niet, kijk dan op je telefoon of je provider een storing meldt.
+> Internetprovider bellen | i1
+# Tipp
+
+606 Waar vind ik mijn wifi-wachtwoord?
+~ wifi-wachtwoord vergeten | wachtwoord van de router | wificode
+= Het staat meestal onder op de router. Is het veranderd, dan vind je het in de wifi-instellingen van een verbonden telefoon of computer.
+> Wifi-wachtwoord noteren | i1
+# Tipp
+
+607 Hoe deel ik mijn wifi met gasten?
+~ gastnetwerk | wifi voor bezoek | wifi delen met QR-code
+= Zet in de router het gastnetwerk aan, dan blijft je eigen netwerk beschermd. Veel telefoons tonen in de wifi-instellingen ook een QR-code om te scannen.
+> Gastnetwerk instellen | i7
+# Tipp
+
+608 Wat doe ik als ik een wachtwoord ben vergeten?
+~ ik kan niet meer inloggen | wachtwoord herstellen | wachtwoord opnieuw instellen
+= Tik op de inlogpagina op “Wachtwoord vergeten”. Je krijgt dan een e-mail of sms om het opnieuw in te stellen. Bewaar het nieuwe in een wachtwoordmanager.
+> Wachtwoorden ordenen | i7
+# Tipp
+
+609 Hoe vind ik mijn kwijtgeraakte telefoon?
+~ telefoon kwijt | waar is mijn telefoon | zoek mijn iPhone | telefoon opsporen
+= Open op een ander apparaat “Zoek mijn” van Apple of “Vind mijn apparaat” van Google. Daar kun je hem laten overgaan, zoeken en vergrendelen.
+> Telefoon zoeken aanzetten | i1
+# Tipp
+
+610 Hoe zet ik gegevens over naar een nieuwe telefoon?
+~ overstappen op nieuwe telefoon | contacten overzetten | foto’s naar nieuwe telefoon
+= Leg beide telefoons naast elkaar en volg bij het instellen de uitleg voor het overzetten. Maak eerst een back-up, voor WhatsApp ook in de app zelf.
+> Nieuwe telefoon instellen | i3
+# Tipp
+
+611 Wat moet ik doen voor ik mijn oude telefoon verkoop?
+~ telefoon verkopen | telefoon wissen | fabrieksinstellingen herstellen
+= Stel je gegevens veilig, meld je af bij Apple of Google en zet hem terug naar de fabrieksinstellingen. Haal ook de simkaart eruit.
+> Oude telefoon verkopen | i7
+# Tipp
+
+612 Hoe verwijder ik foto’s van mijn telefoon?
+~ foto’s wissen | gewiste foto terughalen | galerij opruimen
+= Selecteer ze in de galerij en tik op de prullenbak. Ze staan dan meestal nog ongeveer 30 dagen bij “Recent verwijderd” en je kunt ze daar terughalen.
+> Foto’s uitzoeken | m3
+# Tipp
+
+613 Hoe verwijder ik een app?
+~ app wissen | app van telefoon halen | app deïnstalleren
+= Houd het icoon ingedrukt en kies “Verwijder app” of “Deïnstalleren”. Een lopend abonnement stopt daar niet mee, dat zeg je apart op.
+> Apps uitzoeken | m3
+# Tipp
+
+614 Hoe verwijder ik mijn account bij Instagram of Facebook?
+~ Facebook verwijderen | Instagram-account wissen | stoppen met sociale media
+= Zoek in de instellingen naar “Account verwijderen”, meestal bij accountbeheer. Download eerst je foto’s. Vaak wordt pas na ongeveer 30 dagen echt gewist.
+> Account verwijderen | i3
+# Tipp
+
+615 Hoe wis ik de cache?
+~ cookies wissen | browsergeschiedenis wissen | cache leegmaken
+= Open in de browser de instellingen, dan privacy en “Browsergegevens wissen”. Daarna moet je op sommige sites opnieuw inloggen.
+> Browsergegevens wissen | m3
+# Tipp
+
+616 Hoe herken ik een nepwinkel op internet?
+~ nep webshop | is deze webshop betrouwbaar | valse winkel online
+= Pas op bij extreem lage prijzen, alleen vooruitbetalen en ontbrekende bedrijfsgegevens. Zoek de naam samen met het woord “ervaringen” of controleer hem bij een consumentenorganisatie.
+> Webshop controleren | i1
+# Tipp
+
+618 Hoe herken ik een virus op de computer?
+~ computer heeft virus | rare pop-ups | malware | virusscan
+= Hij wordt langzaam, toont vreemde vensters of opent zelf pagina’s. Haal hem van internet, doe een volledige virusscan en verander daarna je wachtwoorden op een ander apparaat.
+> Virusscan doen | m1
+# Tipp
+
+619 Hoe maak ik een video kleiner?
+~ video te groot om te versturen | video inkorten | grote video sturen
+= Zet hem in de cloud en stuur alleen de link. Of kort de video in de galerij in en kies een lagere resolutie.
+> Video versturen | i1
+# Tipp
+
+620 Hoe scan ik een document met mijn telefoon?
+~ papier scannen met telefoon | scannen zonder scanner | scan naar pdf
+= Op de iPhone kan het in “Notities” of “Bestanden” via de camera, op Android in Google Drive via “Scannen”. Allebei bewaren als pdf.
+> Papieren scannen | i3
+# Tipp
+
+621 Hoe scan ik een QR-code?
+~ QR-code lezen | qr werkt niet | code scannen met camera
+= Open de camera, houd hem op de code en tik op de link die verschijnt. Kijk eerst of het adres betrouwbaar lijkt.
+> QR-code proberen | i1
+# Tipp
+
+622 Hoe zet ik mijn telefoon ’s nachts stil?
+~ niet storen | telefoon op stil | meldingen ’s nachts uit
+= Stel in de instellingen “Niet storen” met vaste tijden in. De wekker gaat toch af en belangrijke contacten kun je doorlaten.
+> Niet storen instellen | i1
+# Tipp
+
+623 Hoe gaat de accu van mijn laptop langer mee?
+~ laptop snel leeg | batterij laptop sparen | laptop accuduur
+= Maak het scherm donkerder, sluit onnodige programma’s en zet de energiebesparing aan. Voor een lang leven houd je de accu meestal tussen 20 en 80 procent.
+> Laptopaccu controleren | m6
+# Tipp
+
+624 Waarom wordt mijn telefoon heet?
+~ telefoon oververhit | mobiel gloeiend heet | accu opgezwollen
+= Vaak door spelletjes, navigatie, zon of opladen. Haal het hoesje eraf, sluit apps en leg hem in de schaduw, nooit in de koelkast. Zwelt de accu op, gebruik hem dan niet meer.
+> Telefoon laten controleren | i1
+# Tipp
+
+625 Waarom laadt mijn telefoon niet op?
+~ telefoon laadt niet | oplader doet het niet | laadpoort vies
+= Probeer eerst een andere kabel en adapter. Vaak zit er stof in de poort. Haal dat er voorzichtig uit met een houten stokje terwijl de telefoon uitstaat.
+> Laadkabel kopen | i3
+# Tipp
+
+626 Hoe doe ik een videogesprek?
+~ videobellen | online vergadering | camera werkt niet bij videobellen
+= Open de link een paar minuten eerder en test geluid en camera. Ga met je gezicht naar het licht zitten en zet de microfoon uit als je niet praat.
+> Videogesprek testen | i0
+# Tipp
+
+627 Hoe maak ik een e-mailadres aan?
+~ nieuw mailadres | gmail aanmaken | e-mail openen
+= Kies een aanbieder zoals Gmail, GMX of Outlook, neem een eenvoudige naam en een sterk wachtwoord. Vul ook een nummer in om het te kunnen herstellen.
+> E-mailadres instellen | i1
+# Tipp
+
+628 Hoe meld ik me af voor een nieuwsbrief?
+~ nieuwsbrief opzeggen | geen reclamemails meer | spam stoppen
+= Helemaal onder in de mail staat meestal “Afmelden”. Klik bij onbekende afzenders nergens op, maar markeer de mail als spam.
+> Nieuwsbrief afmelden | i7
+# Tipp
+
+629 Welke tv-grootte past bij mijn kamer?
+~ hoeveel inch tv | tv kopen formaat | kijkafstand tv
+= Meet de zitafstand in centimeters en deel die door ongeveer vier. Bij 2,5 meter is dat zo’n 60 inch als je van groot houdt, anders iets minder.
+> Tv opmeten | i7
+# Tipp
+
+1104 Krijg ik geld terug als het internet uitvalt?
+~ vergoeding internetstoring | internet dagen weg | compensatie van provider
+= In Duitsland heb je bij een totale storing vanaf de derde dag na je melding recht op een vergoeding. Meld de storing dus meteen en schrijf de datum op.
+> Bij de internetprovider navragen | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-langsam-oder-ausgefallen-was-betroffene-tun-koennen-12763
+
+1105 Wanneer kan ik mijn telefoonabonnement opzeggen?
+~ mobiel contract opzeggen | opzegtermijn telefoon | van provider wisselen
+= In Duitsland tegen het einde van de minimale looptijd met hooguit één maand opzegtermijn. Daarna kun je er altijd met één maand uit.
+> Telefoonabonnement opzeggen | l35
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/anbieter-wechseln-so-ermitteln-sie-ihren-kuendigungstermin-13709
+
+1106 Kost bellen in het EU-buitenland extra?
+~ roaming | internet in het buitenland | data op vakantie | bellen vanuit Spanje
+= In de EU niet, daar internet en bel je zoals thuis. In Zwitserland, Turkije, op schepen en in het vliegtuig kan het heel duur worden, zet daar dataroaming uit.
+> Dataroaming controleren | l1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internationales-roaming-bei-wlan-und-mobilfunk-kostenfallen-vermeiden-27954
+
+1107 Hoe bescherm ik me tegen ongewilde abonnementen op mijn telefoon?
+~ sms-dienst op rekening | betaalde diensten blokkeren | vreemde kosten op telefoonrekening
+= Laat je provider gratis betaalde diensten van derden blokkeren. Controleer elke maand de rekening en maak meteen schriftelijk bezwaar tegen onbekende posten.
+> Telefoonrekening controleren | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/drittanbietersperre-schutz-vor-ungewollten-abos-12613
+
+1108 Mijn account is gehackt, wat nu?
+~ gehackt | iemand zit in mijn account | Instagram gehackt | vreemde inlog | ik ben gehackt | iemand heeft mijn wachtwoord
+= Verander meteen het wachtwoord, ook overal waar je hetzelfde gebruikt. Zet tweestapsverificatie aan en waarschuw je contacten. Kom je er niet meer in, gebruik dan de hulp van de aanbieder.
+> Wachtwoorden veranderen | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/erste-hilfe-bei-gehackten-onlinekonten-63228
+
+1109 Ik kreeg een “Hoi mam”-bericht, wat is dat?
+~ hoi mam nieuw nummer | WhatsApp-fraude | kind vraagt geld via app | vriend in nood fraude
+= Dat is heel waarschijnlijk oplichting. Maak niets over en bel je kind op het oude nummer. Blokkeer de afzender en meld het bij de politie als je al hebt betaald.
+> Familie waarschuwen voor fraude | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/hallo-mama-hallo-papa-betrugsversuche-ueber-whatsapp-und-sms-72910
+
+1110 Hoe verkoop ik veilig via Marktplaats?
+~ tweedehands verkopen online | oplichting bij verkopen | betaalverzoek van koper | advertentie veilig
+= Schrijf alleen in de chat van het platform en open geen betaallinks die iemand stuurt. Vul nooit kaartgegevens in om geld te krijgen. Het veiligst zijn ophalen en contant betalen.
+> Advertentie controleren | i3
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/betrug-mit-kleinanzeigen-diese-maschen-sollten-sie-kennen-110389
+
+1111 Mijn pakket is niet aangekomen, wat nu?
+~ pakketje kwijt | bestelling niet ontvangen | pakket zoek
+= Ga naar de verkoper, niet naar de pakketdienst. Bij een aankoop in een webshop draagt die in Duitsland het risico tot het pakket bij jou is. Geef een termijn voor een nieuw pakket of geld terug.
+> Bij de verkoper naar het pakket vragen | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083
+
+1112 Kan ik terugsturen zonder originele verpakking?
+~ retour zonder doos | verpakking weggegooid | terugsturen online aankoop
+= Ja, bij online aankopen mag je ook zonder originele verpakking terugsturen. Pak de spullen wel goed in, zodat ze heel aankomen.
+> Pakket terugsturen | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/muss-ich-online-bestellte-ware-in-der-originalverpackung-zurueckschicken-28096
+
+1205 Hoe maak ik mijn oude telefoon sneller?
+~ telefoon is traag | mobiel hapert | oude smartphone sneller
+= Maak minstens tien procent van de opslag vrij, verwijder ongebruikte apps en start opnieuw. Installeer daarna de updates. Helpt dat niet, zet hem dan na een back-up terug naar de fabrieksinstellingen.
+> Telefoon opruimen | m3
+# Tipp
+
+1206 Hoe verander ik mijn beltoon?
+~ ringtone wijzigen | ander geluid voor bellen | beltoon per contact
+= In de instellingen bij “Geluid” vind je “Beltoon”. Voor losse personen kan het in de contacten bij “Wijzig”.
+> Beltoon veranderen | i1
+# Tipp
+
+1207 Hoe maak ik de letters op mijn telefoon groter?
+~ grotere tekst | letters te klein op mobiel | lettergrootte
+= In de instellingen bij “Beeldscherm” en dan “Lettergrootte” of “Tekstgrootte”. Schuif naar rechts tot je alles goed kunt lezen.
+> Lettergrootte instellen | i1
+# Tipp
+
+1208 Hoe zet ik een wekker op mijn telefoon?
+~ wekker zetten | alarm op telefoon | wekker gaat niet af
+= Open de app “Klok”, tik op “Wekker” en dan op het plusje. Hij gaat meestal ook af als de telefoon op stil staat. Controleer eerst het volume.
+> Wekker zetten | d1
+# Tipp
+
+1209 Hoe schrijf ik een bericht in WhatsApp?
+~ appje sturen | spraakbericht sturen | bericht in WhatsApp verwijderen
+= Open een chat, typ onderaan je tekst en druk op het pijltje. De microfoon neemt een spraakbericht op. Om te wissen houd je een bericht ingedrukt en kies je “Verwijderen voor iedereen”.
+> Familie een appje sturen | i1
+# Tipp
+
+1210 Hoe bewaar ik mijn WhatsApp-chats?
+~ back-up van WhatsApp | WhatsApp naar nieuwe telefoon | chats kwijt
+= In WhatsApp bij “Instellingen”, “Chats” en “Chatback-up”. Maak de back-up voor je van telefoon wisselt en meld je op de nieuwe aan met hetzelfde nummer.
+> WhatsApp-chats bewaren | m1
+# Tipp
+
+1211 Hoe blokkeer ik een nummer?
+~ vervelende beller | onbekend nummer blokkeren | iemand blokkeren op WhatsApp
+= Open de oproepenlijst, tik op het nummer en kies “Blokkeren”. In WhatsApp gaat het in de chat bovenaan via de naam. Op dezelfde plek maak je het ongedaan.
+> Geblokkeerde nummers controleren | m6
+# Tipp
+
+1212 Hoe verbind ik mijn telefoon met de tv?
+~ scherm delen op tv | telefoon op televisie zien | HDMI met telefoon
+= Beide apparaten moeten op dezelfde wifi zitten. Trek op de telefoon de snelle instellingen omlaag en tik op “Synchrone weergave” of “Smart View”, kies dan de tv. Anders helpt een HDMI-kabel.
+> HDMI-kabel halen | i3
+# Tipp
+
+1213 Wat doe ik als de tv geen beeld geeft?
+~ tv zwart beeld | televisie doet het niet | afstandsbediening werkt niet | geen signaal tv
+= Haal de stekker er een minuut uit en zet de tv weer aan. Controleer de gekozen ingang, bijvoorbeeld HDMI 1, en de kabels. Reageert de afstandsbediening niet, vervang dan de batterijen.
+> Batterijen voor de afstandsbediening kopen | i1
+# Tipp
+
+1214 Hoe maak ik een pdf?
+~ foto naar pdf | Word opslaan als pdf | pdf maken op telefoon
+= Open het bestand of de foto, kies “Afdrukken” en als printer “Opslaan als pdf”. In Word gaat het via “Opslaan als”.
+> Document als pdf opslaan | i1
+# Tipp
+
+1215 Hoe kopieer en plak ik tekst?
+~ kopiëren en plakken | tekst overnemen | ctrl c ctrl v
+= Op de computer selecteer je de tekst, kopieer je met Ctrl en C en plak je met Ctrl en V. Op de telefoon houd je een woord ingedrukt en tik je op “Kopieer”, dan in het nieuwe veld lang drukken en “Plak”.
+> Tekst kopiëren | i0
+# Tipp
+
+1720 Wat is kunstmatige intelligentie?
+~ AI betekenis | wat is AI | chatbot uitleg
+= Programma’s die van heel veel voorbeelden leren, bijvoorbeeld teksten schrijven of beelden herkennen. Ze klinken vaak zeker, maar kunnen zich vergissen. Controleer belangrijke dingen en vul geen privégegevens in.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz
+
+1721 Wat is de cloud?
+~ cloud uitleg | opslag op internet | iCloud of Google Drive
+= Opslagruimte op internet, je bestanden staan op computers van de aanbieder. Je kunt er met elk apparaat bij en verliest niets als je telefoon kapotgaat. Bescherm het met een sterk wachtwoord en een tweede stap.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cloud_Computing
+
+1722 Wat is een VPN?
+~ vpn uitleg | veilig op openbare wifi | vpn nodig
+= Een beschermde tunnel voor je gegevens op internet. Handig op open wifi, zoals in een café, of om thuis te werken. Gratis aanbieders verkopen vaak je gegevens.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtual_Private_Network
+
+1723 Wat zijn cookies?
+~ cookies accepteren | cookies weigeren | cookiemelding
+= Kleine bestanden die een website in je browser opslaat, bijvoorbeeld voor winkelmandje of reclame. Klik gerust op “Weigeren” of “Alleen noodzakelijke”. Je wist ze in de instellingen van de browser.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/HTTP-Cookie
+
+1724 Wat betekent 5G?
+~ 5g of 4g | lte betekenis | 5g telefoon nodig
+= De vijfde generatie mobiel internet, sneller dan 4G, dat ook LTE heet. Je hebt er een geschikte telefoon, een passend abonnement en ontvangst ter plaatse voor nodig.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/5G
+
+1725 Hoeveel internet heb ik nodig?
+~ internetsnelheid kiezen | hoeveel mbit | snelheid voor streamen
+= Alleen is vaak 50 Mbit per seconde genoeg, voor een gezin met streaming is 100 of meer prettig. Voor een film in 4K rekent men met ongeveer 25. Doe eerst een snelheidstest naast de router.
+> -
+# Tipp
+
+1726 Hoe stel ik een telefoon in voor ouderen?
+~ telefoon voor oma | seniorentelefoon | mobiel makkelijk maken voor opa
+= Grote letters, harde beltoon, alleen de belangrijkste apps op de eerste pagina. Maak favorieten met foto en vul noodcontacten in. Schrijf de drie belangrijkste stappen op een briefje.
+> -
+# Tipp
+
+1727 Hoe zet ik een noodcontact in mijn telefoon?
+~ ICE-nummer | noodcontact instellen | medische gegevens op telefoon
+= Op de iPhone in de app “Gezondheid” bij “Medische ID”, op Android in de instellingen bij “Veiligheid en noodgevallen”. Zo zien hulpverleners je gegevens ook als de telefoon vergrendeld is.
+> Noodcontact invoeren | i1
+# Tipp

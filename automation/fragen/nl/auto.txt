@@ -1,0 +1,197 @@
+68 Hoe vaak controleer je de bandenspanning?
+~ banden oppompen | bandenspanning controleren | lucht in de banden hoe vaak
+= Het liefst elke twee weken en voor lange ritten. Meet bij koude banden.
+> Bandenspanning controleren | d14
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+94 Hoe vaak controleer je het oliepeil?
+~ olie peilen | motorolie controleren | olie bijvullen auto
+= Ongeveer één keer per maand en voor lange ritten. De auto staat daarbij recht. Hoe het precies gaat, staat in het boekje.
+> Oliepeil controleren | m1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-vorbereiten-urlaub/
+
+95 Hoe vaak vervang je ruitenwissers?
+~ ruitenwissers versleten | ruitenwissers strepen | nieuwe wisserbladen
+= Ongeveer één keer per jaar of zodra ze strepen trekken.
+> Ruitenwissers vervangen | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+96 Wanneer moet de airco in de auto nagekeken worden?
+~ airco auto onderhoud | airco koelt niet meer in auto | interieurfilter vervangen
+= Veel garages raden elke twee jaar aan. Het interieurfilter is meestal één keer per jaar aan de beurt.
+> Airco laten nakijken | m24
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/ausstattung/klimaanlage-tipps/
+
+97 Hoe lang gaat een autoaccu mee?
+~ levensduur accu | accu van de auto oud | auto start moeilijk in de winter
+= Meestal ongeveer 5 jaar. Start de motor moeilijk, laat de accu dan voor de winter controleren.
+> Accu controleren | y10-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/
+
+179 Hoe vaak laat je de remmen controleren?
+~ remmen nakijken | remmen piepen | stuur trilt bij het remmen | remblokken versleten
+= Ongeveer één keer per jaar, bijvoorbeeld bij het wisselen van de banden. Schuurt of trilt het bij het remmen, rijd dan meteen naar de garage.
+> Remmen laten controleren | m12
+# Tipp
+
+180 Hoe vaak vervang je de remvloeistof?
+~ remvloeistof verversen | remolie vervangen | remvloeistof oud
+= Meestal elke twee jaar. Precies staat het in het onderhoudsboekje.
+> Remvloeistof vervangen | m24
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+181 Wanneer vervang je de distributieriem?
+~ distributieriem interval | distributieriem gebroken | distributieriem kilometers
+= Dat staat in het onderhoudsboekje en is per auto heel verschillend. Houd je aan de termijn, een breuk kan de motor vernielen.
+> Distributieriem controleren | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+182 Hoe oud mogen autobanden zijn?
+~ leeftijd van banden | oude banden vervangen | DOT-nummer aflezen
+= Na tien jaar moet je ze vervangen, ook als het profiel nog goed is. De leeftijd staat in het DOT-nummer.
+> Leeftijd van de banden controleren | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifenkauf/reifenalter/
+
+184 Wat doe ik bij autopech?
+~ auto staat stil langs de weg | pech op de snelweg | wegenwacht bellen
+= Alarmlichten aan, veiligheidsvest aan en achter de vangrail gaan staan. Zet de gevarendriehoek neer en bel dan de pechhulp.
+> Pechhulp controleren | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/unfall-schaden-panne/panne/autopanne-tipps/
+
+185 Wat doe ik na een ongeluk?
+~ aanrijding gehad | botsing met de auto | schade na ongeval | schadeformulier
+= Zorg voor veiligheid, help gewonden en bel bij gewonden 112. Maak dan foto’s, wissel gegevens uit en meld het snel bij de verzekering.
+> Ongeluk bij de verzekering melden | i1
+# HUK-Coburg | https://www.huk.de/fahrzeuge/ratgeber/unfall-pannen/erste-hilfe.html
+
+186 Hoe vaak was je de auto?
+~ auto wassen | wasstraat | strooizout van de auto
+= Ongeveer één keer per maand. In de winter loont het vaker, want strooizout is slecht voor de auto.
+> Auto wassen | m1
+# Tipp
+
+187 Hoe maak ik de auto winterklaar?
+~ auto klaar voor de winter | banden wisselen | winterbanden erop | auto en vorst
+= Winterbanden, antivries in koel- en ruitensproeierwater, accu en lichten controleren. Leg een ijskrabber en een deken in de auto.
+> Auto winterklaar maken | y10-15
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+188 Hoeveel antivries hoort in het ruitensproeierwater?
+~ ruitensproeier bevroren | antivries mengen | ruitenvloeistof winter
+= Dat hangt van het middel af, de verhouding staat op de fles. In Duitsland moet het, afhankelijk van de streek, tot min 25 graden beschermen.
+> Antivries bijvullen | y11-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+189 Waar zie ik de juiste bandenspanning?
+~ hoeveel bar in de banden | juiste bandenspanning | tabel bandenspanning auto
+= Op de sticker in de bestuurdersdeur of in de tankklep en in het boekje. Met een volle auto heb je meer druk nodig.
+> Bandenspanning aanpassen | i1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+191 Hoe bespaar ik brandstof?
+~ benzine besparen | zuinig rijden | auto verbruikt te veel | diesel besparen
+= Rijd rustig vooruitkijkend en controleer de bandenspanning. Haal onnodig gewicht en dakkoffers eraf.
+> Bandenspanning controleren | m1
+# ADAC | https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/sprit-sparen-tipps/
+
+645 Mijn auto start niet, wat nu?
+~ auto start niet | accu leeg | motor slaat niet aan | starthulp
+= Meestal is de accu leeg. Zet alles uit en laat je starthulp geven: rode kabel van plus naar plus, zwarte van de min van de gever naar kaal metaal bij de motor. Bel anders de pechhulp.
+> Accu laten controleren | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Starthilfekabel
+
+646 Wat betekent een rood lampje in de auto?
+~ waarschuwingslampje brandt | rood lampje op dashboard | motorlampje geel | storingslampje
+= Rood betekent: meteen veilig stoppen en de motor uitzetten. Geel betekent: snel naar de garage. Wat het teken betekent, staat in het instructieboekje.
+> Garage bellen | i1
+# Tipp
+
+647 Wat doe ik bij een lekke band?
+~ lekke band | band plat | band verwisselen | reservewiel
+= Rijd veilig aan de kant, zet de alarmlichten aan, doe het vest aan en zet de driehoek neer. Gebruik dan het reservewiel of de reparatieset of bel de pechhulp.
+> Band laten repareren | i1
+# Tipp
+
+649 Waar let ik op bij het kopen van een tweedehands auto?
+~ occasion kopen | gebruikte auto kopen | proefrit maken
+= Bekijk de auto overdag en droog, maak een proefrit en controleer onderhoudsboekje, roest, banden en keuring. Een aankoopkeuring bij een garage loont.
+> Auto bekijken | i3
+# Tipp
+
+650 Hoe verkoop ik mijn auto?
+~ auto verkopen | auto inruilen of verkopen | advertentie voor mijn auto
+= Maak hem schoon, neem goede foto’s en leg papieren en onderhoudsboekje klaar. Gebruik een schriftelijk contract, geef de auto pas tegen geld mee en meld de verkoop.
+> Auto verkopen | i7
+# Tipp
+
+651 Wat doe ik als het autoslot bevroren is?
+~ autodeur vastgevroren | slot van de auto bevroren | auto gaat niet open door vorst
+= Gebruik slotontdooier, maar laat die niet in de auto liggen. Heet water is schadelijk. Smeer de deurrubbers voor de winter in met een verzorgingsstift.
+> Slotontdooier kopen | y11-01
+# Tipp
+
+652 Hoe worden de autoruiten snel vrij?
+~ ruiten beslagen in de auto | ruiten krabben | ijs op de voorruit | condens in de auto
+= Zet blazer en airco op de ruit en haal natte matten en paraplu’s eruit. Krab buiten alles vrij, een kijkgaatje is niet genoeg.
+> IJskrabber in de auto leggen | y11-01
+# Tipp
+
+653 Hoe krijg ik luchtjes uit de auto?
+~ auto stinkt | rooklucht in de auto | nare geur in auto
+= Stofzuig goed, neem alles af en laat een schaaltje natriumbicarbonaat of koffie een nacht staan. Ruikt de ventilatie, vervang dan het interieurfilter.
+> Auto vanbinnen schoonmaken | m3
+# Tipp
+
+655 Hoe laad ik een elektrische auto goed op?
+~ elektrische auto laden | accu van EV sparen | tot hoeveel procent laden auto
+= Laad dagelijks maar tot ongeveer 80 procent en laat de accu zelden helemaal leeg worden. Voor lange ritten mag hij vol. In de winter wordt het bereik duidelijk kleiner.
+> Elektrische auto laden | i1
+# Tipp
+
+656 Hoe parkeer ik achteruit in?
+~ fileparkeren | achteruit inparkeren | parkeren tussen twee auto’s
+= Ga naast de voorste auto staan, rijd langzaam achteruit en stuur helemaal in als je achterwiel bij zijn achterkant is. Staat de auto ongeveer 45 graden schuin, stuur dan terug.
+> Inparkeren oefenen | i3
+# Tipp
+
+657 Hoe vervoer ik iets groots met de auto?
+~ kast in de auto vervoeren | grote lading | spullen op het dak
+= Leg zware dingen onderin en tegen de achterbank en zet ze vast met spanbanden. Let op de toegestane dakbelasting. Leen voor iets heel groots een bestelbus.
+> Bestelbus huren | i3
+# Tipp
+
+1233 Hoe gebruik ik startkabels?
+~ startkabels aansluiten | starthulp geven | volgorde startkabels
+= Rood op de plus van de lege en dan van de volle accu, zwart op de min van de volle en dan op kaal metaal onder de motorkap van de andere auto. Start eerst de gevende auto. Haal de kabels in omgekeerde volgorde los.
+> Accu laten controleren | i3
+# Tipp
+
+1234 Hoe vul ik ruitensproeiervloeistof bij?
+~ ruitensproeier leeg | ruitenwisservloeistof | waar moet het sproeiwater in
+= Open de motorkap en zoek de dop met het teken van een ruit en waterstraal. Doe er water met reiniger in, in de winter met antivries.
+> Ruitensproeiervloeistof bijvullen | m1
+# Tipp
+
+1235 Hoe vervang ik de ruitenwissers?
+~ wisserblad eraf halen | ruitenwisser monteren | nieuwe ruitenwissers plaatsen
+= Klap de arm omhoog, druk het klemmetje in en trek het oude blad eraf. Het nieuwe klikt hoorbaar vast. Smeren ze alleen, dan helpt vaak afvegen met een vochtige doek.
+> Ruitenwissers vervangen | m12
+# Tipp
+
+1236 Wat doe ik als ik verkeerd heb getankt?
+~ verkeerde brandstof | diesel in benzineauto | benzine in diesel getankt
+= Start de motor in geen geval en zet ook het contact niet aan. Duw de auto aan de kant en bel de pechhulp of een garage, die pompen de tank leeg.
+> -
+# Tipp
+
+1953 Wat doe ik bij gladheid?
+~ gladde wegen | ijzel op de weg | auto slipt | rijden in sneeuw
+= Langzaam rijden, veel afstand houden, rustig sturen en vroeg, voorzichtig remmen. Glijdt de auto: voet van het gas, koppeling in en kijken waar je heen wilt.
+> -
+# Tipp
+
+1954 Wat doe ik na een aanrijding met een dier?
+~ ree aangereden | wild aangereden | dier op de weg geraakt
+= Alarmlichten en vest aan, driehoek neerzetten en de politie bellen, in Duitsland via 110. Raak het dier niet aan en neem het niet mee. Vraag een bewijs voor de verzekering.
+> Aanrijding bij de verzekering melden | i1
+# Tipp

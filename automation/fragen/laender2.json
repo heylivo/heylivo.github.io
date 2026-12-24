@@ -898,5 +898,173 @@ null
 "Svizzera: la moneta"
 ]
 ]
+},
+"nl": {
+"adapter": "Heb ik in {c} een adapter nodig?",
+"alle": [
+"Wat is de hoofdstad van {c}?",
+"Munt van {c}",
+"Landnummer van {c}",
+"Hoeveel inwoners heeft {c}?",
+"Hoe groot is {c}?",
+"Welke taal spreken ze in {c}?",
+"Alarmnummer in {c}",
+"Rijden ze links in {c}?",
+"Waar ligt {c}?",
+"Heb ik in {c} een adapter nodig?",
+"Zit {c} in de EU?"
+],
+"t": [
+[
+"Wat is de hoofdstad van Spanje?",
+"Spanje: de hoofdstad is Madrid."
+],
+[
+"hoofdstad van Duitsland",
+"Duitsland: de hoofdstad is Berlijn."
+],
+[
+"Van welk land is Wenen de hoofdstad?",
+"Wenen is de hoofdstad van dit land: Oostenrijk."
+],
+[
+"Waar ligt Lissabon?",
+"Lissabon is de hoofdstad"
+],
+[
+"Wat is de munt van Zwitserland?",
+"Zwitserland: de munt is"
+],
+[
+"Betaal je in Kroatië met euro?",
+"Kroatië: je betaalt met de euro."
+],
+[
+"Wat is het landnummer van Griekenland?",
+"Griekenland: het landnummer is +30 of 0030."
+],
+[
+"Welk land heeft landnummer +43?",
+"Het landnummer +43 hoort bij: Oostenrijk."
+],
+[
+"Hoeveel inwoners heeft Italië?",
+"Italië – inwoners: ongeveer 59 miljoen."
+],
+[
+"Hoe groot is Portugal?",
+"Portugal: ongeveer 92"
+],
+[
+"Welke taal spreken ze in Brazilië?",
+"Brazilië: de officiële taal is"
+],
+[
+"alarmnummer in de Verenigde Staten",
+"Verenigde Staten: het alarmnummer is 911."
+],
+[
+"Rijden ze links in Engeland?",
+"Verenigd Koninkrijk: ze rijden links."
+],
+[
+"Heb ik in Thailand een adapter nodig?",
+"Thailand: Europese stekkers"
+],
+[
+"Zit Zwitserland in de EU?",
+"Nee, dit land"
+],
+[
+"Is Kroatië lid van de EU?",
+"Ja, dit land"
+],
+[
+"Waar ligt Kenia?",
+"Kenia: een land in Afrika."
+],
+[
+"Wat is het grootste land ter wereld?",
+"Het grootste land ter wereld: Rusland"
+],
+[
+"grootste land van Afrika",
+"Het grootste land in Afrika: Algerije"
+],
+[
+"Welk land heeft de meeste inwoners?",
+"Het land met de meeste inwoners ter wereld: India"
+],
+[
+"Hoeveel landen zijn er op de wereld?",
+"De Verenigde Naties"
+],
+[
+"Hoeveel landen heeft de EU?",
+"De EU telt 27"
+],
+[
+"Wanneer vlieg ik naar Spanje?",
+null
+],
+[
+"Wat voor weer is het in Italië?",
+null
+],
+[
+"Hoe laat is het in Japan?",
+null
+],
+[
+"Wat kost een vlucht naar Spanje?",
+null
+],
+[
+"Heb ik een paspoort nodig voor Turkije?",
+null
+],
+[
+"Waar is mijn paspoort?",
+null
+],
+[
+"Hoe groot is mijn tuin?",
+null
+],
+[
+"Waar is mijn hotel in Parijs?",
+null
+],
+[
+"Hoeveel geld heb ik nodig in Spanje?",
+null
+],
+[
+"En Italië?",
+null
+],
+[
+"Waar ligt de schaar?",
+null
+]
+],
+"f": [
+[
+"Hoofdstad van Spanje",
+"Spanje"
+],
+[
+"En van Italië?",
+"Italië: de hoofdstad is Rome."
+],
+[
+"En de munt?",
+"Italië: je betaalt met de euro."
+],
+[
+"En in Zwitserland?",
+"Zwitserland: de munt"
+]
+]
 }
 }

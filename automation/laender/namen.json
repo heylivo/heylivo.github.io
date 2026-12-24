@@ -143,5 +143,25 @@
    "CZ": "repubblica ceca",
    "CI": "costa d avorio"
   }
+ },
+ "nl": {
+  "n": {
+   "GB": "Verenigd Koninkrijk",
+   "US": "Verenigde Staten",
+   "NL": "Nederland",
+   "CZ": "Tsjechië"
+  },
+  "a": {
+   "US": "usa|vs|amerika|de vs",
+   "GB": "engeland|groot brittannie",
+   "NL": "holland",
+   "AE": "emiraten",
+   "CD": "congo",
+   "VA": "vaticaan",
+   "KR": "zuid korea|korea",
+   "MM": "birma|myanmar",
+   "CZ": "tsjechische republiek",
+   "CI": "ivoorkust"
+  }
  }
 }

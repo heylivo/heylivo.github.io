@@ -1,0 +1,521 @@
+108 Hoe vaak ontworm je een hond?
+~ hond ontwormen | wormenkuur hond | wormen bij hond
+= Vaak wordt vier keer per jaar aangeraden. Het hangt ervan af hoe je hond leeft. Vraag je dierenarts.
+> Hond ontwormen | m3
+# ESCCAP | https://esccap.de/parasiten/wuermer/wie-oft-hunde-entwurmen
+
+109 Hoe vaak moet een kat naar de dierenarts?
+~ kat controle dierenarts | jaarlijkse controle kat | oude kat dierenarts
+= Eén keer per jaar voor controle. Vanaf ongeveer zeven jaar heeft ze extra afspraken nodig, vraag je dierenarts.
+> Kat: dierenarts | m12
+# HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
+
+110 Mag mijn hond chocolade eten?
+~ hond heeft chocolade gegeten | chocola hond | is chocolade giftig voor honden | mijn hond heeft chocola opgegeten | hond heeft een reep chocola opgegeten
+= Nee, chocolade is giftig voor honden. Heeft hij het gegeten, bel dan meteen een dierenarts.
+> Bij de dierenarts navragen | i0
+# Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf
+
+111 Mogen honden druiven eten?
+~ hond heeft druiven gegeten | rozijnen hond | druiven giftig voor hond
+= Nee, druiven en rozijnen kunnen bij honden de nieren beschadigen. Bel meteen een dierenarts als hij ervan heeft gegeten.
+> Bij de dierenarts navragen | i0
+# Kleintierklinik Universität Bern | https://www.kleintierklinik.unibe.ch/e18883/e577296/e577300/pane577303/e577305/Traubenvergiftung_ger.pdf
+
+112 Hoe vaak maak je de kattenbak schoon?
+~ kattenbak verschonen | kattengrit vervangen | kattenbak stinkt
+= Haal poep en klonten elke dag weg. Klontvormend grit elke twee tot vier weken helemaal vervangen, ander grit elke week.
+> Kattengrit vervangen | d14
+# Zooplus | https://www.zooplus.de/magazin/katze/katzenhaltung/umgang-mit-katzenstreu
+
+218 Mogen honden uien eten?
+~ hond heeft ui gegeten | knoflook hond | ui giftig voor hond
+= Nee, uien en knoflook zijn giftig voor honden en katten, ook gekookt. Bel meteen een dierenarts als je dier ervan heeft gegeten.
+> Bij de dierenarts navragen | i0
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/reisen-mit-dem-tier/vergiftung-hund/
+
+219 Mogen katten chocolade eten?
+~ kat heeft chocolade gegeten | chocola kat | chocolade giftig voor katten
+= Nee, chocolade is ook voor katten giftig. Bel meteen een dierenarts als je kat ervan heeft gegeten.
+> Bij de dierenarts navragen | i0
+# Royal Canin | https://www.royalcanin.com/de/cats/health-and-wellbeing/what-foods-are-toxic-for-my-cat
+
+220 Hoe vaak laat je een hond inenten?
+~ hond inenten | vaccinatie hond | prik voor de hond
+= Afhankelijk van de vaccinatie elk jaar of elke drie jaar. De volgende afspraak staat in het vaccinatieboekje, vraag je dierenarts.
+> Hond laten inenten | m12
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/impfung
+
+221 Hoe vaak ontworm je een kat?
+~ kat ontwormen | wormenkuur kat | wormen bij kat
+= Katten die buiten komen minstens vier keer per jaar, binnenkatten één tot twee keer. Of je laat de ontlasting onderzoeken. Vraag je dierenarts.
+> Kat ontwormen | m3
+# ESCCAP | https://www.esccap.de/parasiten/wuermer/wie-oft-katzen-entwurmen
+
+222 Hoe vaak ga je met de hond naar buiten?
+~ hond uitlaten | hoe vaak hond uitlaten | wandelen met de hond | hoe vaak moet de hond eruit | hoe vaak moet ik de hond uitlaten
+= Meestal drie tot vier keer per dag. Hoeveel beweging hij nodig heeft, hangt van leeftijd en ras af.
+> Met de hond naar buiten gaan | d1
+# Tractive | https://tractive.com/blog/de/gut-zu-wissen/gassi-gehen-mit-hund-wie-oft-ist-genug
+
+223 Hoe vaak voer je een hond?
+~ hond eten geven | hoeveel voer voor hond | hond voeren per dag
+= Volwassen honden meestal twee keer per dag, puppy’s drie tot vier keer. De hoeveelheid staat op de verpakking.
+> Hondenvoer kopen | m1
+# Royal Canin | https://www.royalcanin.com/de/dogs/weight-management/healthy-portioning
+
+224 Hoe vaak voer je een kat?
+~ kat eten geven | hoeveel voer voor kat | kat voeren per dag
+= Liever meerdere kleine porties per dag, minstens twee. Vers water moet er altijd zijn.
+> Kattenvoer kopen | m1
+# Zooplus | https://www.zooplus.de/magazin/katze/katzenernaehrung/futtermenge-katze
+
+225 Hoe bescherm ik mijn hond tegen teken?
+~ tekenmiddel hond | tekenband | teken bij honden voorkomen
+= Controleer hem na elke wandeling en vraag je dierenarts naar een tekenmiddel. Let op: sommige middelen voor honden zijn giftig voor katten.
+> Tekenmiddel voor de hond vernieuwen | m1
+# ESCCAP | https://esccap.de/tipps-gegen-zecken
+
+226 Hoe verwijder ik een teek bij de hond?
+~ hond heeft een teek | teek weghalen hond | tekentang
+= Pak hem met een tekentang en trek hem langzaam en gelijkmatig recht omhoog eruit. Gebruik geen olie of lijm. Houd de plek in de gaten.
+> Tekenplek bij de hond bekijken | i7
+# ESCCAP | https://esccap.de/wie-entferne-ich-eine-zecke-richtig
+
+227 Hoe vaak was je een hond?
+~ hond in bad | hond stinkt | hondenshampoo
+= Alleen als hij echt vies is of stinkt. Gebruik dan hondenshampoo, geen shampoo voor mensen.
+> Hond wassen | m3
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-baden
+
+228 Hoe vaak knip je de nagels van een hond?
+~ hondennagels knippen | nagels hond te lang | nagels van de hond
+= Meestal elke vier tot zes weken. Hoor je ze hard tikken op een harde vloer, dan zijn ze te lang.
+> Nagels van de hond controleren | m1
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundekrallen-schneiden
+
+229 Hoe lang kan een hond alleen blijven?
+~ hond alleen thuis | hond de hele dag alleen | puppy alleen laten
+= Hooguit ongeveer vier tot vijf uur, en alleen als hij het heeft geleerd. Puppy’s veel korter.
+> Hondenoppas zoeken | i7
+# web.de | https://web.de/magazine/ratgeber/haustiere/lange-hund-maximal-alleine-41429950
+
+230 Wie zorgt er in de vakantie voor mijn huisdier?
+~ dierenpension | oppas voor mijn kat | huisdier en vakantie
+= Vraag familie en vrienden of boek een dierenpension. Voor de schoolvakanties doe je dat het best meerdere maanden van tevoren.
+> Dierenoppas regelen | l90
+# Tipp
+
+231 Moet je een kat laten chippen?
+~ kat chippen | chip verplicht kat | kat registreren
+= Op veel plekken is het verplicht voor katten die buiten komen, en het helpt altijd bij het terugvinden. Zet de chip ook in een register.
+> Kat laten chippen | i14
+# Stadt Heidelberg | https://www.heidelberg.de/katzenschutz
+
+232 Hoe vaak maak je een aquarium schoon?
+~ water verversen aquarium | aquarium schoonmaken | vissenkom
+= Ongeveer elke één tot twee weken zo’n derde van het water verversen. Nooit alles in één keer.
+> Aquarium: water verversen | d14
+# Zooplus | https://www.zooplus.de/magazin/aquaristik/aquarienpflege-wasseraufbereitung/wasserwechsel-aquarium
+
+233 Hoe vaak maak je een konijnenhok schoon?
+~ konijnenhok verschonen | kooi van konijn | stro vervangen konijn
+= De plashoek elke dag, al het strooisel minstens één keer per week.
+> Hok schoonmaken | d7
+# Bremer Tierschutzverein | https://www.bremer-tierschutzverein.de/fileadmin/user_upload/DOWNLOAD/Infos_rund_ums_Tier_Haustiere/Die_Haltung_von_Zwergkaninchen.pdf
+
+949 Hoe oud wordt een kat?
+~ levensverwachting kat | leeftijd kat | hoe lang leeft een kat
+= Katten kunnen tot 20 jaar oud worden. Met goed voer, beweging en regelmatige bezoeken aan de dierenarts help je haar daarbij.
+> Kat naar de dierenarts | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+950 Hoe oud wordt een hond?
+~ levensverwachting hond | leeftijd hond | hoe lang leeft een hond
+= Ongeveer 8 tot 14 jaar, afhankelijk van ras en grootte. Kleine honden worden meestal ouder dan grote.
+> Hond naar de dierenarts | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+951 Wat kost een hond?
+~ kosten hond per maand | hond uit het asiel prijs | is een hond duur
+= In Duitsland ongeveer 1.200 tot 1.350 euro per jaar voor voer, belasting, verzekering en controle, dus ruim 100 euro per maand. Daar komen dierenartskosten bij. Uit het asiel kost een hond ongeveer 300 tot 550 euro.
+> Geld voor de hond opzijzetten | m1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+952 Wat kost een kat?
+~ kosten kat per maand | kat nemen kosten | is een kat duur
+= In Duitsland ongeveer 800 euro per jaar voor voer, grit en controle, dus bijna 70 euro per maand. Daar komen dierenartskosten bij en eenmalig 200 tot 500 euro voor spullen.
+> Geld voor de kat opzijzetten | m1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+953 Mogen katten melk drinken?
+~ kat melk geven | melk voor de kat | kattenmelk
+= Nee, volwassen katten verdragen koemelk niet goed, want er zit melksuiker in. Geef vers water. Als zeldzame traktatie kan lactosevrije kattenmelk.
+> Vers water voor de kat | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzen-richtig-ernaehren/
+
+954 Welke planten zijn giftig voor katten?
+~ giftige planten kat | kat eet van plant | monstera en katten
+= Heel gevaarlijk zijn lelies, ook hun bloemenwater. Giftig zijn ook scindapsus, lepelplant, monstera, kerstster, tulpen, klimop, rubberplant en aloë vera. Heeft je kat ervan gegeten, bel dan meteen de dierenarts.
+> Planten op gif voor de kat controleren | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+955 Zijn lelies giftig voor katten?
+~ lelie en kat | kat heeft aan lelie geknabbeld | boeket met lelies en kat
+= Ja, extreem. Al heel kleine beetjes of het bloemenwater kunnen de nieren laten uitvallen. Heeft je kat eraan geknabbeld, ga dan meteen naar de dierenarts.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+956 Wat is giftig voor honden?
+~ gevaarlijk eten voor honden | wat mag een hond niet eten | hond giftige dingen
+= Giftig zijn chocolade, koffie, druiven, rozijnen, uien en de zoetstof xylitol, bijvoorbeeld in kauwgom. Ook medicijnen voor mensen zijn gevaarlijk. Bel bij twijfel meteen de dierenarts en neem de verpakking mee.
+> Voerplek op gevaren controleren | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+957 Wat mogen katten niet eten?
+~ giftig eten voor katten | verboden voer kat | gevaarlijk voor de kat
+= Chocolade, koffie, uien, knoflook en bieslook zijn giftig voor katten. Ook medicijnen voor mensen zijn gevaarlijk. Bel bij twijfel meteen de dierenarts.
+> Keuken op gevaren voor de kat controleren | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+958 Wat doe ik als mijn dier iets giftigs heeft gegeten?
+~ huisdier vergiftigd | hond vergiftigd | kat heeft gif binnen
+= Ga meteen naar de dierenarts of dierenkliniek en bel van tevoren. Neem de verpakking of een restje mee. Wacht niet af, sommige gifstoffen werken pas uren later.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+959 Is xylitol giftig voor honden?
+~ hond heeft kauwgom gegeten | zoetstof hond | xylitol hond
+= Ja, heel erg. Al kleine beetjes, bijvoorbeeld uit suikervrije kauwgom, kunnen een levensgevaarlijk lage bloedsuiker veroorzaken. Ga meteen naar de dierenarts.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+960 Mogen honden botten eten?
+~ bot geven aan hond | kippenbotjes hond | hond kluif
+= Liever niet. Honden kunnen zich aan botten verwonden of verstopping krijgen. Kauwstaven uit de dierenwinkel zijn een betere keus.
+> Kauwsnack voor de hond halen | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+961 Mogen honden rauw varkensvlees eten?
+~ rauw vlees hond | varkensvlees hond | hond rauw gehakt
+= Nee, rauw varkensvlees is verboden. Hij kan er de ziekte van Aujeszky van krijgen. Geef varkensvlees alleen helemaal gaar.
+> Hondenvoer halen | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+962 Hoe vaak voer je een puppy?
+~ puppy eten geven | hoeveel maaltijden puppy | puppyvoer
+= Drie tot vier keer per dag. Vanaf ongeveer een half jaar zijn twee maaltijden genoeg.
+> Puppy voeren | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+963 Hoeveel kattenbakken heb ik nodig?
+~ aantal kattenbakken | kattenbak voor twee katten | waar kattenbak neerzetten
+= Altijd één meer dan katten. Bij twee katten dus drie. Zet ze op rustige plekken waar de kat de kamer kan overzien.
+> Kattenbak kopen | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+964 Kun je een kat alleen houden?
+~ één of twee katten | kat eenzaam | tweede kat nemen
+= Beter zijn twee katten die goed met elkaar overweg kunnen, vooral als je veel weg bent. Zo hebben ze altijd gezelschap.
+> In het asiel naar een tweede kat vragen | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+965 Hoe poets ik de tanden van mijn kat?
+~ kat tanden poetsen | kat stinkt uit de bek | gebit van de kat
+= Twee tot drie keer per week is ideaal, met tandpasta voor katten. Laat haar er langzaam aan wennen. Ruikt ze sterk uit de bek, laat dan de dierenarts kijken.
+> Tanden van de kat poetsen | d3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/zahnpflege-und-zahngesundheit-bei-katzen/
+
+966 Wanneer laat je een kat castreren?
+~ kat steriliseren | kater castreren | kosten castratie kat
+= Het liefst rond de geslachtsrijpheid, vaak met ongeveer zes maanden. Je dierenarts zegt het precieze moment. Reken op ongeveer 150 tot 300 euro.
+> Afspraak voor de castratie maken | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/kastration-von-katzen/
+
+967 Hoe bescherm ik mijn dier met oud en nieuw?
+~ hond bang voor vuurwerk | kat en vuurwerk | huisdier oudejaarsavond
+= Laat je dier niet alleen. Sluit ramen en rolluiken, zet radio of tv iets harder en maak een rustig schuilplekje. Doe de hond buiten al dagen ervoor een dubbele lijn om.
+> Rustig plekje voor het dier klaarmaken | y12-30
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/
+
+968 Moet een hond in de auto vastzitten?
+~ hond in de auto vervoeren | hondengordel | bench in de auto
+= Ja, je hond moet vastzitten, want in de auto geldt hij als lading. Neem een bench, een gordel met tuig of een scheidingsrek. Plan pauzes met water.
+> Hondenbeveiliging voor de auto halen | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
+
+969 Mag je een hond in de zomer in de auto laten?
+~ hond in hete auto | hond achterlaten in auto | dier in de zon in de auto
+= Nee, ook niet even en niet met het raam open. Een auto in de zon wordt snel levensgevaarlijk heet. Zie je een dier in nood, zoek dan de eigenaar en bel de politie, in Duitsland via 110.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
+
+970 Hoe lang is een hond zwanger?
+~ drachtige hond | draagtijd hond | hond krijgt puppy’s
+= Ongeveer 63 tot 65 dagen, dus rond de negen weken. Meestal worden er drie tot twaalf puppy’s geboren.
+> Dierenarts bellen over de drachtige hond | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+971 Hoe oud wordt een konijn?
+~ levensverwachting konijn | leeftijd konijn | dwergkonijn leeftijd
+= Dwergkonijnen worden ongeveer acht tot tien jaar oud. Denk dus aan de lange termijn voor je ze neemt.
+> Konijn naar de dierenarts | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+972 Kun je een konijn alleen houden?
+~ konijn alleen | twee konijnen samen | hoeveel ruimte konijn
+= Nee, houd er altijd minstens twee samen. Twee konijnen hebben minstens zes vierkante meter nodig, een gewone kooi is te klein. Mannetjes kunnen het best gecastreerd zijn.
+> Konijnenren plannen | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+973 Wat eten konijnen?
+~ konijn voeren | eten voor konijn | hooi voor konijn
+= Vooral hooi, dat er altijd moet zijn, met vers groen en groente. Granen en brood zijn niets voor ze. Vers water hoort er elke dag bij.
+> Hooi bijvullen | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+974 Hoe oud wordt een cavia?
+~ levensverwachting cavia | leeftijd cavia | hoe lang leeft een cavia
+= Ongeveer zes tot acht jaar.
+> Cavia naar de dierenarts | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+975 Kun je een cavia alleen houden?
+~ cavia alleen | hoeveel cavia’s samen | cavia met konijn
+= Nee, ze leven het liefst in een kleine groep vanaf drie dieren. Ideaal zijn een gecastreerd mannetje en twee vrouwtjes. Zet ze niet samen met konijnen of hamsters.
+> Caviaverblijf plannen | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+976 Wat eten cavia’s?
+~ cavia voeren | eten voor cavia | groente voor cavia
+= Hooi dat altijd klaarligt en elke dag vers groen en groente. Met vers water erbij.
+> Cavia’s voeren | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+977 Hoe oud wordt een hamster?
+~ levensverwachting hamster | leeftijd hamster | goudhamster leeftijd
+= Goudhamsters worden maar ongeveer twee tot drie jaar oud.
+> Hamsterkooi schoonmaken | d7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+978 Is een hamster geschikt voor kinderen?
+~ hamster als huisdier | hamster voor mijn kind | huisdier voor kinderen
+= Eerder niet. Hamsters slapen overdag, zijn ’s nachts luidruchtig en willen niet geknuffeld worden. Ze leven het liefst helemaal alleen, dus nooit twee in één kooi.
+> Over een passend huisdier praten | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+979 Hoe oud wordt een parkiet?
+~ levensverwachting parkiet | leeftijd grasparkiet | hoe lang leeft een parkiet
+= Tot 15 jaar.
+> Parkiet naar de dierenarts | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+980 Kun je een parkiet alleen houden?
+~ parkiet alleen | twee parkieten | grasparkiet eenzaam
+= Nee, minstens twee, want ze hebben andere parkieten nodig. Laat ze elke dag vrij in de kamer vliegen en doe dan de ramen dicht.
+> Parkieten laten vliegen | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+981 Wanneer voer je vogels?
+~ vogels voeren | vogels in de winter bijvoeren | voederhuisje
+= Vooral bij vorst en sneeuw helpt voer de vogels. Houd de voederplek schoon en droog. In streken met veel landbouw kan het het hele jaar zinvol zijn.
+> Vogelvoer bijvullen | d3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/vogelfuetterung/
+
+982 Wat eten vogels in de winter?
+~ vogelvoer | brood voor vogels | zonnebloempitten vogels
+= Mussen en vinken houden van zonnebloempitten en zaden, andere liever van havermout met wat vet. Het voer mag niet gezouten of gekruid zijn. Brood is niet geschikt.
+> Vogelvoer kopen | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/vogelfuetterung/
+
+983 Hoe help ik een egel?
+~ egel gevonden | egel in de winter | zwakke egel | egel in de tuin
+= Geef vers water, maar nooit melk. Jonge egels moeten voor de winterslaap minstens 550 gram wegen, volwassen egels een kilo. Lijkt hij zwak, gewond of loopt hij in de winter rond, bel dan een egelopvang of dierenarts.
+> Naar de egel kijken | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/igel/
+
+984 Wat doe ik als een jong vogeltje uit het nest is gevallen?
+~ jong vogeltje gevonden | vogel uit nest | babyvogel op de grond
+= Kijk eerst van een afstand, want vaak voeren de ouders het verder. Is het gewond, bel dan een vogelopvang of dierenarts. Zit het in gevaar, zet het dan in een struik dichtbij.
+> Naar de vogel kijken | i0
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/jungvoegel/
+
+985 Wat doe ik als mijn kat of hond is weggelopen?
+~ kat weg | hond weggelopen | huisdier vermist | kat al dagen niet thuis
+= Zoek eerst in de buurt en vraag de buren. Meld het bij het asiel, de politie en het register voor huisdieren. Hang briefjes met een foto op.
+> Bij het asiel navragen | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+986 Hoe registreer ik mijn huisdier?
+~ chipnummer registreren | hond aanmelden register | huisdier register
+= Laat je dier bij de dierenarts chippen en meld het nummer dan bij een register voor huisdieren, in Duitsland gratis bij FINDEFIX. Alleen de chip is niet genoeg. Wijzig daar bij een verhuizing je adres.
+> Huisdier registreren | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+987 Hoe help ik dieren bij hitte?
+~ hond en hitte | water voor vogels in de zomer | heet asfalt hond
+= Zet buiten een plat schaaltje met vers water neer en ververs het elke dag. Met de hond ga je vroeg in de ochtend en laat in de avond, nooit op heet asfalt.
+> Waterschaal bijvullen | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/wildtiere-und-hitze/
+
+1257 Mogen honden kaas eten?
+~ hond kaas geven | kaas voor hond | hond heeft kaas gegeten
+= Ja, af en toe een klein stukje is prima.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1258 Mogen honden appels eten?
+~ hond appel geven | appel voor hond | klokhuis hond
+= Ja, een paar rijpe stukjes per dag zijn prima. Haal eerst de pitjes eruit, daarin zit een voorstof van blauwzuur.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-aepfel-essen
+
+1259 Mogen honden avocado eten?
+~ hond avocado | hond heeft avocado gegeten | avocado giftig hond
+= Nee. In avocado zit persine, dat voor honden giftig kan zijn. Heeft je hond ervan gegeten, bel dan de dierenarts.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1260 Mogen honden noten eten?
+~ hond noten | macadamia hond | hond heeft walnoot gegeten
+= Liever niet. Macadamianoten en zwarte walnoten zijn giftig voor honden, al vier macadamia’s kunnen te veel zijn. Heeft hij ze gegeten, bel dan meteen de dierenarts.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-nuesse-essen
+
+1261 Mogen honden bananen eten?
+~ hond banaan | banaan voor hond | hond fruit geven banaan
+= Ja, rijp en geschild. Voor honden onder tien kilo is één stukje per week genoeg, want in bananen zit veel suiker.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-bananen-essen
+
+1262 Mogen honden eieren eten?
+~ hond ei geven | rauw ei hond | gekookt ei voor hond
+= Ja, het liefst gekookt. In rauwe eieren kunnen salmonellabacteriën zitten, die ook honden ziek maken.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-eier-essen
+
+1263 Mogen honden wortels eten?
+~ hond wortel geven | worteltje voor hond | rauwe wortel hond
+= Ja, wortels zijn prima voor honden.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1264 Mogen honden rijst of pasta eten?
+~ hond rijst geven | pasta voor hond | aardappel hond
+= Ja, rijst en pasta mag je hond eten, aardappelen alleen gekookt.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1265 Mogen honden tomaten of paprika eten?
+~ hond tomaat | paprika hond | hond heeft tomaat gegeten
+= Rijpe tomaten wel, maar weinig. Rauwe paprika hoort niet in de bak.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1266 Mogen honden meloen of frambozen eten?
+~ hond meloen | watermeloen hond | frambozen voor hond
+= Meloen en frambozen kunnen in kleine beetjes, meloen zonder pitten. Druiven, rozijnen en citroen zijn verboden.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1267 Wat doe ik als de hond diarree heeft?
+~ hond aan de dunne | hond heeft buikloop | hond braakt
+= Duurt het langer dan 48 uur, zit er bloed bij of lijkt je hond zwak, ga dan naar de dierenarts. Bij puppy’s bel je al na zes uur.
+> Dierenarts bellen | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/durchfall-beim-hund
+
+1268 Wat doe ik als de kat niet eet?
+~ kat eet niet | kat wil niet eten | kat heeft geen trek
+= Eet ze meer dan 24 uur helemaal niets, dan moet ze dringend naar de dierenarts. Dat geldt ook als ze meerdere dagen duidelijk minder eet.
+> Dierenarts bellen | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/appetitlosigkeit
+
+1638 Mogen honden brood eten?
+~ hond brood geven | brood voor hond | hond heeft deeg gegeten
+= Ja, af en toe een klein stukje droog brood kan een gezonde hond geen kwaad. Vers brood met gist of zuurdesem is niets voor hem, rauw deeg is gevaarlijk: dan meteen naar de dierenarts.
+> -
+# Pets Deli | https://www.petsdeli.de/en/magazin/hunde/hunde-ernaehrung/duerfen-hunde-brot-essen
+
+1639 Hoeveel water heeft een hond per dag nodig?
+~ hond drinkt veel | hond drinkt niet | drinkwater hond
+= Ongeveer 60 milliliter per kilo lichaamsgewicht, een hond van 10 kilo dus zo’n 600 milliliter. Bij hitte, sport en droogvoer meer. Drinkt hij opeens veel meer of niets, vraag dan de dierenarts.
+> Waterbak vullen | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-trinkt-nicht-ursachen-behandlung
+
+1640 Mogen katten tonijn eten?
+~ kat tonijn geven | tonijn uit blik kat | vis voor de kat
+= Ja, om de paar weken een kleine portie in eigen vocht. Tonijn in olie of gekruid is niets voor katten. Met nierproblemen kan ze beter geen tonijn krijgen.
+> -
+# familie.de | https://www.familie.de/artikel/duerfen-katzen-thunfisch-essen-oder-ist-er-gefaehrlich--h36xj2v435
+
+1641 Waarom eet mijn kat gras?
+~ kat eet gras | kattengras | kat braakt gras uit
+= Waarschijnlijk helpt het haar om haren en onverteerbare dingen kwijt te raken, helemaal duidelijk is het niet. Geef kattengras en houd giftige planten weg.
+> Nieuw kattengras kopen | d28
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzenernaehrung/das-richtige-katzengras
+
+1642 Hoe leer ik mijn kat af om aan de bank te krabben?
+~ kat krabt aan de bank | krabpaal | kat maakt meubels kapot
+= Zet een stevige krabpaal direct naast de bank en prijs haar als ze hem gebruikt. Dek de plek op de bank een tijd af. Niet mopperen, krabben is belangrijk voor katten.
+> -
+# Tipp
+
+1643 Hoe leer ik mijn hond af om aan de lijn te trekken?
+~ hond trekt aan de lijn | netjes aan de lijn lopen | hond trekt bij wandelen
+= Blijf staan zodra de lijn strak staat en loop pas door als hij los is. Prijs en beloon hem als hij naast je loopt. Oefen kort en elke dag, het duurt een paar weken.
+> Lijn oefenen | d1
+# Tipp
+
+1644 Hoe wordt een puppy zindelijk?
+~ puppy plast in huis | puppy zindelijk maken | hond plast binnen
+= Breng hem na slapen, eten en spelen meteen naar buiten en prijs hem daar. Elke twee uur is een goed ritme. Niet mopperen, veel zijn met vier tot zes maanden zindelijk.
+> -
+# Tipp
+
+1645 Wat heb ik nodig voor een nieuwe kat?
+~ kat in huis nemen | spullen voor een kat | kitten krijgen checklist
+= Reismand, kattenbak met grit, aparte bakjes voor eten en water, krabpaal, voer en een rustig schuilplekje. Maak snel een afspraak bij de dierenarts.
+> Dierenartsafspraak voor de kat | i7
+# Tipp
+
+1646 Wat heb ik nodig voor een puppy?
+~ puppy in huis nemen | spullen voor een hond | checklist puppy
+= Mandje, twee bakken, puppyvoer, lijn met tuig, speelgoed, poepzakjes en een bench voor de auto. Denk aan dierenarts, aansprakelijkheidsverzekering en aanmelden voor de hondenbelasting.
+> Hond voor de belasting aanmelden | i7
+# Tipp
+
+1974 Waarom blaft mijn hond zo veel?
+~ hond blaft de hele tijd | blaffende hond | hond stopt niet met blaffen
+= Vaak uit verveling, angst, om te waken of voor aandacht. Zoek de oorzaak, zorg voor meer beweging en denkwerk en prijs elk rustig moment. Schreeuw niet terug.
+> -
+# Tipp
+
+1975 Hoe leer ik mijn hond zitten?
+~ hond zit leren | hond trainen | commando zit | trucjes voor de hond
+= Houd een snoepje boven zijn neus en beweeg het langzaam naar achteren, dan gaat hij zitten. Zeg op dat moment “zit” en beloon meteen. Liever vijf keer per dag twee minuten dan één keer lang.
+> Met de hond oefenen | d1
+# Tipp
+
+1976 Waarom verhaart mijn hond zo?
+~ hond verliest haar | hondenharen overal | hond in de rui
+= Meestal is het de rui in voorjaar en herfst, die duurt zes tot acht weken. Borstel dan elke dag. Laat kale plekken, jeuk of schilfers door de dierenarts bekijken.
+> Vacht borstelen | d2
+# Tipp
+
+1977 Wat doe ik als de kat niet op de bak gaat?
+~ kat plast naast de bak | kat kan niet plassen | kat plast in huis
+= Kan ze helemaal niet plassen of gilt ze daarbij, ga dan meteen naar de dierenarts, dat is een noodgeval. Doet ze het ernaast: bak schoon houden, rustige plek, ander grit proberen en ook dan de dierenarts vragen.
+> -
+# Tipp
+
+1978 Wat kost een dierenverzekering?
+~ huisdierverzekering | hond verzekeren | kat verzekeren
+= In Duitsland voor een kat vaak vanaf 15 euro, voor een hond vanaf 30 euro per maand, alleen operaties goedkoper. Hoe ouder het dier, hoe duurder. Een aansprakelijkheidsverzekering voor honden is in veel deelstaten verplicht.
+> Dierenverzekering vergelijken | i7
+# Tipp
+
+1979 Hoe laat ik twee katten aan elkaar wennen?
+~ nieuwe kat erbij | katten vechten | katten blazen naar elkaar
+= Langzaam: eerst aparte kamers, dekens ruilen, dan door een hek voeren. Houd ontmoetingen kort en laat blazen gebeuren. Dat duurt dagen tot weken. Elk heeft een eigen bak en een eigen etensbakje nodig.
+> -
+# Tipp

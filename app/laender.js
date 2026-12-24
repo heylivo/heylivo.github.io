@@ -167,6 +167,31 @@
         big: "Il paese più grande {w}: {c}, con circa {x} chilometri quadrati.", small: "Il paese più piccolo {w}: {c}, con circa {x} chilometri quadrati.", most: "Il paese più popoloso {w}: {c}, circa {x}.",
         count: "Le Nazioni Unite contano 193 paesi. Con il Vaticano e la Palestina di solito si arriva a 195.", euCount: "L’UE conta 27 paesi.", euList: "I paesi dell’UE sono {l}."
       }
+    },
+    nl: {
+      loc: "nl-NL", and: " en ", flex: [0, 0], big: ["miljard", "miljard", "miljoen", "miljoen"],
+      fill: "wat|welk|welke|wie|waar|hoe|hoeveel|is|zijn|heeft|hebben|heb|heet|de|het|een|van|voor|uit|in|naar|op|er|je|ik|men|mensen|zeg|me|mij|kun|kan|weet|livo|hey|hoi|alsjeblieft|nu|vandaag|eigenlijk|precies|ongeveer|officiele|land|staat|daar|en|of|ze|dan|gebruiken|gebruikt|welk land",
+      q: {
+        cap: "hoofdstad|hoofdsteden", em: "(?:nood|alarm)nummer|nummer (?:van |voor )(?:de )?(?:politie|ambulance|brandweer)|(?:politie|ambulance) bellen|bel ik (?:de )?(?:politie|ambulance)",
+        tel: "landnummer|landcode|netnummer|kengetal|(?:telefoon|internationale )?code", eu: "(?:lid van |onderdeel van |lidstaat van |hoort (?:bij|tot) |zit(?:ten)? (?:in )?)?(?:de )?(?:eu|europese unie)", cur: "munt|munteenheid|valuta|geld|(?:betaal|betaalt|betalen|betaal je)(?: met| in)?(?: euros?| de euro)?|euro",
+        pop: "inwoners|bevolking|(?:mensen )?(?:wonen|leven|woont)", area: "groot|grootte|oppervlakte|vierkante kilometers?", side: "(?:rijd|rijdt|rijden|gereden)(?: (?:links|rechts))?(?: of (?:links|rechts))?|(?:links|rechts)(?: of (?:links|rechts))?(?: (?:rijd|rijdt|rijden|gereden))?",
+        plug: "(?:reis|wereld)?(?:adapter|stekker)s?|stopcontact(?:en)?|verloopstekker", lang: "ta(?:al|len)|(?:spreekt|spreken|gesproken)", cont: "continent|werelddeel|waar (?:ligt|liggen|is)|ligt(?= *$)|(?:in )?(?:europa|azie|afrika|zuid amerika|noord amerika)"
+      },
+      extra: { cap: "stad", em: "nummer|bel|bellen|telefoon|nood|moet", tel: "telefoon|bellen|nummer|bel|telefoonnummer|code", eu: "lid|nog|al|steeds|deel|hoort|zit|zitten", cur: "betalen|betaal|betaalt|euro|met|accepteren|waarmee|kun|soort", pop: "wonen|leven|woont|aantal|mensen", area: "km2|vierkante|kilometer|qua|oppervlakte", side: "kant|weg|links|rechts|auto|autos|welke|aan|straat|rijden|je",
+        plug: "nodig|moet|mijn|soort|stroom|passen|past|werkt|werken|europese|nederlandse|meenemen|type", lang: "spreken|spreekt|talen|taal|gesproken", cont: "ligt|continent|werelddeel|wereld|kaart" },
+      top: { rx: "land|staat", big: "grootste", small: "kleinste", most: "meeste (?:inwoners|mensen)|grootste bevolking" }, world: "wereld|aarde|hele|qua|oppervlakte|met|ter",
+      count: /^hoeveel landen (?:zijn er|bestaan er|zijn er op de wereld|zijn er in de wereld|heeft de wereld|telt de wereld)(?: op de wereld| ter wereld)?$/, euCount: /^hoeveel (?:landen|leden|lidstaten) (?:heeft de |telt de |zitten er in de |zitten in de |zijn er in de |horen bij de )(?:eu|europese unie)$/, euList: /^(?:welke |wat zijn de |alle )?(?:landen|lidstaten|eu landen)(?: (?:zitten|zijn|horen|liggen))?(?: er)? ?(?:(?:in|van|bij) de (?:eu|europese unie))?$/,
+      cont: { europa: "eu", azie: "as", afrika: "af", "zuid amerika": "sa", "noord amerika": "na", oceanie: "oc" },
+      inC: { eu: "in Europa", as: "in Azië", af: "in Afrika", na: "in Noord-Amerika", sa: "in Zuid-Amerika", oc: "in Oceanië", K: "in het Caribisch gebied, geteld bij Noord-Amerika", "": "ter wereld", EU: "in de EU" },
+      say: {
+        cap: "{C}: de hoofdstad is {x}.", capOf: "{x} is de hoofdstad van dit land: {c}.", disputed: " De status van de stad is internationaal omstreden.", seat: " De regering zit in {x}.", seats: { NL: "Den Haag", BO: "La Paz", ZA: "Pretoria, Kaapstad en Bloemfontein" },
+        cur: "{C}: de munt is {x} ({k}).", eur: "{C}: je betaalt met de euro.", tel: "{C}: het landnummer is {x} of 00{y}.", telOf: "Het landnummer {x} hoort bij: {l}.", pop: "{C} – inwoners: ongeveer {x}.", area: "{C}: ongeveer {x} vierkante kilometer groot.",
+        lang: "{C}: de officiële taal is {l}.", langs: "{C}: de officiële talen zijn {l}.", em: "{C}: het alarmnummer is {x}.", emOr: " of ", emPR: "{C}: de politie bereik je op {p} en de ambulance op {a}.", emNo: "{C}: het alarmnummer weet ik niet zeker. Mobiel werkt 112 vaak. Vraag het bij aankomst in je hotel.",
+        l: "{C}: ze rijden links. Kijk te voet eerst naar rechts.", r: "{C}: ze rijden rechts.", ok: "{C}: Europese stekkers met twee ronde pinnen passen, je hebt geen adapter nodig.", nein: "{C}: Europese stekkers met twee ronde pinnen passen niet, je hebt een adapter nodig.", teils: "{C}: Europese stekkers passen maar deels. Neem voor de zekerheid een adapter mee.",
+        cont: "{C}: een land {x}.", cont2: "{C}: een land {x} en voor een klein deel {y}.", euY: "Ja, dit land hoort bij de EU: {c}.", euN: "Nee, dit land hoort niet bij de EU: {c}.",
+        big: "Het grootste land {w}: {c}, met ongeveer {x} vierkante kilometer.", small: "Het kleinste land {w}: {c}, met ongeveer {x} vierkante kilometer.", most: "Het land met de meeste inwoners {w}: {c}, ongeveer {x}.",
+        count: "De Verenigde Naties tellen 193 landen. Met Vaticaanstad en Palestina kom je meestal op 195.", euCount: "De EU telt 27 landen.", euList: "De EU-landen zijn {l}."
+      }
     }
   };
   var DB = {}, job = {}, mem = null;

@@ -221,6 +221,37 @@
       per: { reis: "di riso secco come contorno", nudeln: "di pasta secca come piatto principale", spaghetti: "di spaghetti secchi come piatto principale", kartoffeln: "di patate come contorno", fleisch: "di carne senza osso", grillfleisch: "di carne", gemuse: "di verdura come contorno", nudelsalat: "di insalata di pasta", kartoffelsalat: "di insalata di patate", blattsalat: "di insalata verde come contorno", suppe: "di zuppa come piatto principale" },
       spoon: { zucker: "di zucchero", mehl: "di farina", butter: "di burro", ol: "d’olio", salz: "di sale" },
       to: " fino a ", kilo: " chili", gram: " grammi", litre: " litri", ml: " ml", coin: ["Testa!", "Croce!"], dieT: "Hai tirato un {n}.", randT: "Scelgo il {n}."
+    },
+    nl: {
+      dec: ",", loc: "nl-NL", and: " en ", is: "{a} is {b}.", is1: "{a} is {b}.", about: "ongeveer ", equals: "Dat is {b}.",
+      num: { nul: 0, twee: 2, drie: 3, vier: 4, vijf: 5, zes: 6, zeven: 7, acht: 8, negen: 9, tien: 10, elf: 11, twaalf: 12, twintig: 20, dertig: 30, veertig: 40, vijftig: 50, zestig: 60, honderd: 100, duizend: 1000, half: 0.5, halve: 0.5, dozijn: 12 },
+      cur: [["euro'?s?|eur|€", "{b} euro"], ["dollars?|usd|\\$", "{b} dollar"]],
+      rx: [[/^(?:hoeveel is |wat is )?(\d+(?:,\d+)?) ?(?:%|procent) korting (?:op|van|over) /, "$1 prozent rabatt auf "], [/^(?:hoeveel is |wat is )?(\d+(?:,\d+)?) ?(?:%|procent) van /, "$1 prozent von "], [/^(?:hoeveel|welk|wat voor) (?:procent|percentage) is (.+?) van (.+)$/, "wie viel prozent sind $1 von $2"], [/^(?:deel|verdeel) (.+) (?:door|over|onder) (.+)$/, "$1 durch $2"], [/(?:tussen|van) (\d+) (?:en|tot) (\d+)$/, "zwischen $1 und $2"]],
+      tr: {
+        hoeveel: "wie viel", "hoeveel is": "wie viel ist", "hoeveel zijn": "wie viel sind", wat: "was", "wat is": "was ist", en: "und", is: "ist", zijn: "sind", maakt: "macht", bereken: "berechne", "reken uit": "berechne", "omrekenen": "", "reken om": "", omgerekend: "", gaan: "", "gaan er": "", er: "", heeft: "", hebben: "", zitten: "", "zitten er": "", zit: "",
+        het: "", de: "", me: "", alsjeblieft: "", precies: "", ongeveer: "", "heb ik nodig": "brauche ich", "heb je nodig": "brauche ich", "heb ik": "brauche ich", nodig: "", "moet ik koken": "koche ich", "kook ik": "koche ich", "neem ik": "nehme ich", "gebruik ik": "nehme ich", moet: "", ik: "ich",
+        een: "ein", "anderhalf": "1.5", anderhalve: "1.5", "een half": "0.5", "een halve": "0.5", "een kwart": "0.25", "in": "in", naar: "in", van: "von", voor: "fur", per: "pro", op: "auf", dan: "dann",
+        keer: "mal", maal: "mal", "vermenigvuldigd met": "mal", "gedeeld door": "durch", plus: "plus", min: "minus", "tot de macht": "hoch", kwadraat: "zum quadrat", "in het kwadraat": "zum quadrat", "tot de derde": "hoch 3", "wortel van": "wurzel aus", "de wortel van": "wurzel aus", "wortel uit": "wurzel aus", "vierkantswortel van": "wurzel aus", "de vierkantswortel van": "wurzel aus",
+        procent: "prozent", met: "mit", korting: "rabatt",
+        personen: "personen", persoon: "person", mensen: "personen", gasten: "gaste", porties: "portionen", volwassenen: "erwachsene",
+        rijst: "reis", pasta: "nudeln", macaroni: "nudeln", spaghetti: "spaghetti", aardappelen: "kartoffeln", aardappels: "kartoffeln", vlees: "fleisch", barbecuevlees: "grillfleisch", "vlees voor de barbecue": "grillfleisch", groente: "gemuse", groenten: "gemuse", pastasalade: "nudelsalat", aardappelsalade: "kartoffelsalat", sla: "blattsalat", salade: "blattsalat", soep: "suppe",
+        suiker: "zucker", meel: "mehl", bloem: "mehl", boter: "butter", olie: "ol", zout: "salz", wegen: "wiegen", weegt: "wiegt",
+        "kop of munt": "kopf oder zahl", "gooi een munt": "wirf eine munze", "gooi een muntje op": "wirf eine munze", "gooi een dobbelsteen": "wurfel", "gooi de dobbelsteen": "wurfel", dobbelsteen: "wurfel", kies: "wahle", zeg: "sag mir", "geef me": "gib mir", getal: "zahl", nummer: "zahl"
+      },
+      un: {
+        mm: ["millimeter", "millimeter", "mm|millimeters?"], cm: ["centimeter", "centimeter", "cm|centimeters?"], m: ["meter", "meter", "m|meters?"], km: ["kilometer", "kilometer", "km|kms|kilometers?"], zoll: ["inch", "inch", "inch(?:es)?|duim"], fuss: ["voet", "voet", "voet|ft"], yard: ["yard", "yard", "yards?"], meile: ["mijl", "mijl", "mijl(?:en)?"], seemeile: ["zeemijl", "zeemijl", "zeemijl(?:en)?"],
+        mg: ["milligram", "milligram", "mg|milligram"], g: ["gram", "gram", "g|gr|gram"], kg: ["kilo", "kilo", "kg|kilo(?:'?s|gram)?"], tonne: ["ton", "ton", "ton(?:nen)?"], lbs: ["lb", "lbs", "lbs?"], unze: ["ounce", "ounce", "oz|ounces?|ons"],
+        ml: ["milliliter", "milliliter", "ml|milliliters?"], cl: ["centiliter", "centiliter", "cl|centiliters?"], dl: ["deciliter", "deciliter", "dl|deciliters?"], l: ["liter", "liter", "l|liters?"], m3: ["kubieke meter", "kubieke meter", "m3|kuub|kubieke meters?"], el: ["eetlepel", "eetlepels", "el|eetlepels?"], tl: ["theelepel", "theelepels", "tl|theelepels?"], tasse: ["kopje", "kopjes", "kopjes?|kop(?:pen)?"], gallone: ["gallon (VS)", "gallon (VS)", "gallons?"],
+        m2: ["vierkante meter", "vierkante meter", "m2|vierkante meters?"], ha: ["hectare", "hectare", "ha|hectares?"], km2: ["vierkante kilometer", "vierkante kilometer", "km2|vierkante kilometers?"],
+        sekunde: ["seconde", "seconden", "seconden?|sec"], minute: ["minuut", "minuten", "minuut|minuten"], stunde: ["uur", "uur", "uur|uren"], tag: ["dag", "dagen", "dag(?:en)?"], woche: ["week", "weken", "week|weken"], monat: ["maand", "maanden", "maand(?:en)?"], jahr: ["jaar", "jaar", "jaar|jaren"],
+        mb: ["megabyte", "megabyte", "mb|mega(?:bytes?)?"], gb: ["gigabyte", "gigabyte", "gb|giga(?:bytes?)?"], tb: ["terabyte", "terabyte", "tb|tera(?:bytes?)?"], "km h": ["km/u", "km/u", "km h|kmh|km/h|km/u|km u|kilometer per uur"], mph: ["mijl per uur", "mijl per uur", "mph|mijl per uur"], "m s": ["meter per seconde", "meter per seconde", "m/s|meter per seconde"],
+        kcal: ["calorie", "calorieën", "kcal|calorie(?:en|s)?"], kj: ["kilojoule", "kilojoule", "kj|kilojoules?"], kw: ["kilowatt", "kilowatt", "kw|kilowatts?"], ps: ["pk", "pk", "pk|paardenkracht(?:en)?"], "grad celsius": ["graad Celsius", "graden Celsius", "(?:gra(?:ad|den) )?(?:celsius|c)"], "grad fahrenheit": ["graad Fahrenheit", "graden Fahrenheit", "(?:gra(?:ad|den) )?(?:fahrenheit|f)"]
+      },
+      rootT: "De wortel van {a} is {b}.", pctOf: "{p} procent van {a} is {b}.", pctUp: "{a} plus {p} procent is {b}.", pctDown: "{a} min {p} procent is {b}. Je bespaart {c}.", pctIs: "{a} is {p} procent van {b}.",
+      perT: "Voor {n} personen ongeveer {a}.", scale: "Voor {n} personen heb je {a} nodig.", spoonT: "{a} is ongeveer {b} gram.", fuel: "Dat is ongeveer {a} liter per 100 kilometer.",
+      per: { reis: "droge rijst als bijgerecht", nudeln: "droge pasta als hoofdgerecht", spaghetti: "droge spaghetti als hoofdgerecht", kartoffeln: "aardappelen als bijgerecht", fleisch: "vlees zonder bot", grillfleisch: "vlees", gemuse: "groente als bijgerecht", nudelsalat: "pastasalade", kartoffelsalat: "aardappelsalade", blattsalat: "groene salade als bijgerecht", suppe: "soep als hoofdgerecht" },
+      spoon: { zucker: "suiker", mehl: "bloem", butter: "boter", ol: "olie", salz: "zout" },
+      to: " tot ", kilo: " kilo", gram: " gram", litre: " liter", ml: " ml", coin: ["Kop!", "Munt!"], dieT: "Je hebt een {n} gegooid.", randT: "Ik kies {n}."
     }
   };
   Object.keys(MORE).forEach(function (l) {

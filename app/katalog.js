@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 44; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 45; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -212,6 +212,37 @@
       never: /(^| )(festivo|festivi|giorno festivo)( |$)|^(e )?(in|a|al) \S+( \S+)?$|(^| )(che ore sono|che ora e|fuso orario|che tempo fa|piove|nevica|quanto fa \d+)( |$)/,
       asks: /^(come|cosa|cos|che|quando|dove|dov|perche|qual\S*|chi|posso|si puo|si possono|devo|bisogna|c e|ci sono|quant\S*|ogni quanto|a che|con cosa|ho|e) ./,
       next: /^((e|o|ma)( (per|con|se|a|in|nel|nella|da|al))?|che ne dici di)( |$)|^(?=come |quando )/
+    },
+    nl: {
+      stop: "wat wie hoe waar waarom wanneer welk welke hoeveel hoelang vaak lang veel weinig is zijn was waren wordt worden werd ben bent heb hebt heeft hebben had kan kun kunt kunnen mag mogen moet moeten moest zal zou zullen wil wilt willen er het een de den der des dit dat deze die en of met van voor tot te ten ter bij in op aan af uit over om na als dan zo ik je jij u hij zij ze we wij jullie ons onze me mij mijn jouw jou uw haar hem hun zich nog ook al toch eigenlijk precies alsjeblieft alstublieft livo hey hoi zeg eens even ongeveer goed juist best beste meest eerder altijd alleen maar ja nee niet geen daar hier doe doen doet gedaan maak maken maakt gemaakt per elk elke ieder iedere alle alles meer minder krijg krijgt krijgen nodig heeft oud jaar jaren dag dagen uur uren minuut minuten duurt duren blijft blijven gaat gaan ga app heylivo door naar tegen sinds vanaf nu dus want",
+      weak: "eten eet drinken drink maand maanden klaar helpt helpen hulp erg slecht nieuw nieuwe geven geef vinden vind snel laten laat vandaag persoon mens mensen keuken kamer huis thuis",
+      common: "iets ander andere anders beginnen begint begin blijkbaar binnenkort brengen denken denk duidelijk buiten binnen echt gewoon soms eindelijk eerst eerste laatste genoeg heel hele hoort waarschijnlijk normaal normale geloof hetzelfde groot grote lelijk horen terwijl ergens iemand kapot weet weten werkt werken klein kleine beetje raar helaas misschien natuurlijk mooi mooie nooit niemand plotseling opeens geprobeerd proberen probleem regelmatig rustig ding dingen erger moeilijk zien zie laat steeds sterk zorgen zoeken zoek tip tips totaal ondanks super advies idee ideeen manier vorm echt weg halen haal zin meteen blijf stoppen stopt vol volle bijna samen man vrouw vriend vriendin zomaar elkaar",
+      same: ["kost kosten kostprijs betalen betaal duur prijs tarief", "gratis kosteloos", "mobiel telefoon gsm smartphone mobieltje", "computer pc laptop", "vervangen wisselen verwisselen vernieuwen ruilen vervang", "schoonmaken poetsen reinigen reinig schoon schoonmaak wassen was", "controleren nakijken checken controle", "herinnering melding meldingen notificatie", "wissen verwijderen verwijder", "ontdooien ontdooi", "account konto", "bon kassabon bonnetje", "geur stank stinkt stinken ruikt ruiken", "verhuizing verhuizen verhuis", "gestolen gejat", "kat poes kater kitten", "portemonnee beurs portefeuille", "baas werkgever chef", "salaris loon", "ontslagen ontslag", "baan werk werkplek", "wc toilet plee", "tv televisie", "fiets rijwiel", "bank sofa", "afval vuilnis vuil", "kind kinderen zoon dochter kindje", "baby zuigeling pasgeborene", "pijn zeer", "dokter huisarts arts", "woning appartement flat", "vakantie reis", "auto wagen", "internet wifi", "aardappel aardappelen aardappels", "tomaat tomaten", "wortel wortels wortelen", "koelkast ijskast", "vriezer diepvries invriezen ingevroren bevriezen", "opzeggen opzegging annuleren", "zwelling gezwollen opgezwollen", "steek gestoken prik", "vlek vlekken", "schimmel beschimmeld beschimmelde schimmelt", "hond honden puppy", "ei eieren eitje", "bewaren bewaar"],
+      end: /(ingen|ing|tjes|tje|jes|je|eren|den|en|es|er|st|d|t|s|e|n)$/,
+      type: {
+        often: /(^| )(hoe vaak|hoe regelmatig|om de hoeveel)( |$)/,
+        keep: /(^| )(houdbaar|houdbaarheid|bewaren|bewaar|bewaar je|goed blijven|goed blijft)( |$)/,
+        long: /(^| )(hoe lang|hoelang|hoeveel (minuten|uur|uren)|duur|duurt)( |$)/,
+        mins: /(^| )(hoeveel (minuten|uur|uren)|(hoe lang|hoelang) .*(koken|kookt|kook|bakken|bak|oven|frituren|garen))( |$)/,
+        bad: /(^| )(nog goed|nog eetbaar|bedorven|over datum|verlopen|beschimmeld\S*|schimmel|rot|nog eten)( |$)/,
+        when: /(^| )(wanneer|hoe laat|welke maand|hoe vroeg|hoe lang van tevoren|beste tijd)( |$)/,
+        much: /(^| )(hoeveel|hoeveelheid)( |$)/,
+        warm: /(^| )(graden|temperatuur|warm|heet|koud)( |$)/,
+        cost: /(^| )(kost|kosten|prijs|duur|betalen|tarief)( |$)/,
+        where: /(^| )(waar|waarheen|waarvandaan)( |$)/,
+        size: /(^| )hoe (oud|groot|zwaar|hoog|ver|diep|snel)( |$)/,
+        who: /(^| )(wie|wiens)( |$)/,
+        may: /(^| )(mag|mogen|toegestaan|verboden|giftig|legaal)( |$)/
+      },
+      mine: /(^| )(mijn|m n|onze|ons|heb ik)( |$)/,
+      howto: /^(hoe (?!lang|laat|vaak|oud|veel)|waarom |wat (doe|moet|kan|mag|helpt|zet|schrijf|betekent|neem|trek) |kan |kun |mag |moet |welke? )|(^| )wat (te doen|doe ik|moet ik doen|kan ik doen)$/,
+      fact: /^(wanneer|in welk jaar) (is|zijn|begint|valt|eindigt|heeft|hebben|was|waren) (?!(mijn|onze|ons|ik|we|wij) )/, plain: /^(wie|wat|waarom|hoe|hoe vaak|moet) /,
+      back: /opzeg|annul|terugg|herroep|ruilen|retour|terugstur/,
+      own: /^wie .*(vandaag|morgen|nu|deze week)( |$)|^wanneer (heb|had|moet|ga|vertrek|vlieg|werk) (ik|we|wij)( |$)|^wanneer (is|zijn|verloopt|verlopen|eindigt|loopt|begint|was|komt) |^hoeveel .*(heb ik|hebben we) (nog|over)|^hoeveel \S+ (nog|tot) |^hoe oud (is|zijn|was|ben) (mijn|onze|ik)( |$)|^hoe lang .*(nog|tot)( |$)/,
+      app: /(^| )(livo|heylivo|app)( |$)/,
+      never: /(^| )(feestdag|feestdagen|vrije dag)( |$)|^(en )?(in|op) \S+( \S+)?$|(^| )(hoe laat is het|tijdzone|tijdverschil|wat voor weer|hoe (is|wordt) het weer|regent het|gaat het regenen|hoe (warm|koud) (is|wordt)|hoeveel is \d+)( |$)/,
+      asks: /^(hoe|wat|wanneer|waar|waarom|welke?|wie|mag|kan|kun|moet|is|zijn|heeft|helpt|hoeveel|hoelang) ./,
+      next: /^((en|of|maar)( (hoe zit het met|wat is er met|bij|voor|met|in|op))?|hoe zit het met|wat dacht je van)( |$)|^(?=hoe |wanneer )/
     }
   };
   var data = {}; // Sprache -> { list, words, n }
@@ -501,8 +532,8 @@
     if (due < t) due = new Date(t.getFullYear() + 1, n - 1, +m[3]);
     return { due: toISO(due), every: 12, everyDays: 0, lead: 7 };
   }
-  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."] };
-  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."] };
+  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."], nl: ["Dat staat op heylivo.com.", "Dat staat hier: {q}.", "Dat is een algemene tip."] };
+  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."], nl: ["Ik weet het niet zeker. Bedoel je: ‘{q}’", "Anders onthoud ik je vraag en leer ik verder."] };
   function give(r) {
     told = r;
     root.livoSource = r.q ? { label: "Quelle: " + r.q, short: r.q, href: r.u || "" } : null;
