@@ -149,7 +149,7 @@
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/schluesseldienste-so-schuetzen-sie-sich-vor-ueberzogen-hohen-rechnungen-6687 | DE
 
 1023 Darf mein Kind allein etwas kaufen?
-~ darf mein kind vom taschengeld kaufen | taschengeldparagraf | kind hat etwas gekauft | kind hat online bestellt | ist ein kauf vom kind gültig | kind hat geld ausgegeben | in app kauf kind
+~ darf mein kind vom taschengeld kaufen | taschengeldparagraf | kind hat etwas gekauft | kind hat online bestellt | ist ein kauf vom kind gültig | kind hat geld ausgegeben | in app kauf kind | was darf ein kind vom taschengeld kaufen | taschengeldparagraph | darf mein kind allein einkaufen | kaufvertrag minderjährige | kind hat teures spiel gekauft | dürfen kinder selbst einkaufen
 = Ja, mit seinem Taschengeld. Größere Käufe, Raten oder Verträge gelten nur, wenn du zustimmst. Hat dein Kind ohne Erlaubnis bestellt, sag dem Händler sofort Bescheid.
 > Händler anschreiben | i0
 # Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__110.html | DE
@@ -243,3 +243,45 @@
 = Wende dich an den Händler, du hast zwei Jahre Gewährleistung. Im ersten Jahr muss er beweisen, dass der Fehler nicht schon beim Kauf da war. Nimm den Kassenbon mit.
 > Kaputtes Gerät reklamieren | i2
 # Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__477.html | DE
+
+1291 Habe ich Anspruch auf Weihnachtsgeld?
+~ weihnachtsgeld | weihnachtsgeld anspruch | bekomme ich weihnachtsgeld | muss der chef weihnachtsgeld zahlen | ist weihnachtsgeld pflicht | kein weihnachtsgeld bekommen | weihnachtsgeld gestrichen
+= Nur, wenn es im Arbeitsvertrag oder Tarifvertrag steht oder dein Chef sich anders dazu verpflichtet hat. Ein allgemeines Gesetz dazu gibt es nicht.
+> Arbeitsvertrag wegen Weihnachtsgeld prüfen | i7
+# Finanztip | https://www.finanztip.de/weihnachtsgeld/ | DE
+
+1292 Wie viel darf man steuerfrei erben?
+~ erbe steuerfrei | freibetrag erbe | erbschaftssteuer freibetrag | wie viel erbe ist steuerfrei | muss ich erbschaftssteuer zahlen | erbschaftsteuer kinder | erbe versteuern | wie viel darf ein kind steuerfrei erben
+= Ehepartner 500.000 Euro, Kinder 400.000 Euro von jedem Elternteil, Enkel meist 200.000 Euro. Geschwister und Freunde haben nur 20.000 Euro frei.
+> Finanzamt über das Erbe informieren | i30
+# Erbschaftsteuergesetz | https://www.gesetze-im-internet.de/erbstg_1974/__16.html | DE
+
+1293 Wie viel darf man steuerfrei verschenken?
+~ schenkung steuerfrei | schenkungssteuer freibetrag | wie viel darf man steuerfrei schenken | geld an kinder verschenken | geld verschenken steuer | schenkung kinder | schenkung alle zehn jahre | muss ich geschenktes geld versteuern
+= Eltern können jedem Kind 400.000 Euro schenken, Ehepartner einander 500.000 Euro, Freunde 20.000 Euro. Alle Schenkungen derselben Person aus zehn Jahren zählen zusammen.
+> Zehn Jahre seit der Schenkung | i3650
+# Erbschaftsteuergesetz | https://www.gesetze-im-internet.de/erbstg_1974/__14.html | DE
+
+1294 Wie hoch ist das Elterngeld?
+~ wie viel elterngeld | elterngeld höhe | wie viel elterngeld bekomme ich | elterngeld berechnen | elterngeld prozent | elterngeld maximal | elterngeld minimum | wie viel geld bekommt man beim elterngeld | wie viel geld gibt es beim elterngeld
+= Meist 65 bis 67 Prozent vom Nettolohn vor der Geburt, mindestens 300 und höchstens 1.800 Euro im Monat. Wer wenig verdient hat, bekommt prozentual mehr.
+> Elterngeld beantragen | i14
+# Bundeselterngeldgesetz | https://www.gesetze-im-internet.de/beeg/__2.html | DE
+
+1295 Wie viel darf ich beim Bürgergeld dazuverdienen?
+~ bürgergeld dazuverdienen | bürgergeld zuverdienst | minijob und bürgergeld | grundsicherung dazuverdienen | wie viel darf ich bei bürgergeld verdienen | grundsicherungsgeld zuverdienst | jobcenter nebenjob
+= Die ersten 100 Euro im Monat bleiben frei, vom Rest darfst du einen Teil behalten. Melde den Job sofort dem Jobcenter.
+> Nebenjob beim Jobcenter melden | i1
+# Zweites Buch Sozialgesetzbuch | https://www.gesetze-im-internet.de/sgb_2/__11b.html | DE
+
+1296 Wie lange ist ein Gutschein gültig?
+~ gutschein | gutschein gültig | gutschein gültigkeit | gutschein abgelaufen | gutschein ohne datum | wie lange gilt ein gutschein | wann verfällt ein gutschein | geschenkgutschein wie lange gültig | verfallen gutscheine | gutschein vom letzten jahr noch gültig | alter gutschein noch gültig | gilt mein alter gutschein noch | wie lange gilt mein gutschein
+= Steht kein Datum darauf, gilt er drei Jahre, gerechnet ab dem Ende des Jahres, in dem er gekauft wurde. Ein Gutschein von 2026 läuft also bis Ende 2029.
+> Gutschein einlösen | l28
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__199.html | DE
+
+1297 Wie lange muss ich Steuerunterlagen aufbewahren?
+~ steuerunterlagen aufbewahren | steuerunterlagen wie lange | wie lange steuerbescheide aufheben | steuerbescheid aufbewahren | belege steuererklärung aufbewahren | darf ich alte steuerunterlagen wegwerfen
+= Als Arbeitnehmer musst du sie meist nicht aufheben. Behalte die Belege aber, bis dein Steuerbescheid endgültig ist. Nur wer sehr viel nebenher einnimmt, muss sie sechs Jahre aufbewahren.
+> Steuerunterlagen aussortieren | m12
+# Abgabenordnung | https://www.gesetze-im-internet.de/ao_1977/__147a.html | DE

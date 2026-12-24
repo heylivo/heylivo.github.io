@@ -13,8 +13,8 @@
 // Läuft auch in Node (automation/fragen/bauen.mjs testet damit). In index.html NACH wissen.js laden.
 
 (function (root) {
-  var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse"];
-  var VERSION = 12; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
+  var VERSION = 13; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -187,7 +187,7 @@
       // - besonders, wenn es Thema eines anderen Eintrags ist ("Hund")
       if (cov < 0.75) s -= q.some(function (x) { return d.index[x] && e.all[x] !== 1; }) ? 0.15 : 0.08;
       // "Wie oft …?" und "Wie lange …?" sind verschiedene Fragen
-      if (T && Object.keys(e.types).length && !Object.keys(T).some(function (k) { return e.types[k]; })) s -= T.where || T.cost || T.who || T.size ? 0.35 : 0.15; // "Wo …?" und "Was kostet …?" erst recht
+      if (T && Object.keys(e.types).length && ((T.cost && !e.types.cost) || !Object.keys(T).some(function (k) { return e.types[k]; }))) s -= T.where || T.cost || T.who || T.size ? 0.35 : 0.15; // "Wo …?" und "Was kostet …?" erst recht
       else if (T && !Object.keys(e.types).length ) s -= T.keep || T.long || T.cost || T.where || T.who || T.size ? 0.2 : 0.08; // Anleitung ohne Angabe zur Dauer: "Wie lange sind gekochte Kartoffeln haltbar?"
       if (kinds) s -= 0.25 * (top - fit) * (fit ? 1 : 0.4);
       out.push({ e: e.r, s: s, n: strong, all: e.all });

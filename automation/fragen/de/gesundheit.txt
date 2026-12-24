@@ -311,7 +311,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Was tun bei einem Wespenstich?
-~ wespenstich | bienenstich insekt | von einer wespe gestochen | wespe hat mich gestochen | biene hat gestochen | insektenstich | mückenstich juckt | insektenstich geschwollen
+~ wespenstich | bienenstich insekt | von einer wespe gestochen | wespe hat mich gestochen | biene hat gestochen | insektenstich | mückenstich juckt | insektenstich geschwollen | was hilft bei einem wespenstich | wespenstich was tun | was hilft gegen wespenstich | bienenstich haut | biene hat mich gestochen | stich ist geschwollen | insektenstich kühlen
 = Meist reicht Kühlen, und die Schwellung geht zurück. Bei Atemnot, Schwindel, Schwellung im Gesicht oder einem Stich im Mund ruf sofort 112.
 > Stich kontrollieren | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -435,3 +435,45 @@
 = Das Hilfetelefon berät Frauen Tag und Nacht, kostenlos und anonym: 116 016. In akuter Gefahr ruf sofort die Polizei unter 110.
 > -
 # Hilfetelefon | https://www.hilfetelefon.de/ | DE
+
+1269 Was hilft gegen Sodbrennen?
+~ sodbrennen | ich habe sodbrennen | sodbrennen was tun | was tun bei sodbrennen | sodbrennen nachts | hausmittel sodbrennen | saures aufstoßen | magensäure kommt hoch
+= Oft helfen kleine Schlucke stilles Wasser und mehrere kleine statt großer Mahlzeiten. Fettes Essen, Kaffee und Alkohol machen es schlimmer. Kommt es regelmäßig oder hält es Tage an, geh zum Arzt.
+> Arzttermin wegen Sodbrennen machen | i7
+# DAK | https://www.dak.de/dak/gesundheit/erkrankungen/symptome/hausmittel-gegen-sodbrennen_144196
+
+1270 Welcher Puls ist normal?
+~ normaler puls | was ist ein normaler puls | ruhepuls | wie hoch sollte der puls sein | puls normal | puls zu hoch | puls bei kindern | puls messen | wie messe ich meinen puls | ist mein puls zu hoch | herzschläge pro minute
+= Bei Erwachsenen sind in Ruhe 60 bis 80 Schläge pro Minute normal, bei Kindern mehr. Zähl 30 Sekunden lang und nimm die Zahl mal zwei. Liegt er in Ruhe immer wieder über 100, lass es beim Arzt klären.
+> Puls messen | d7
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/puls-normal/
+
+1271 Wie lange ist man mit Grippe ansteckend?
+~ grippe ansteckend | wie lange ist grippe ansteckend | wie lange ist man bei grippe ansteckend | influenza ansteckend | ab wann ist grippe ansteckend | grippe ansteckungszeit
+= Vom Tag vor den ersten Beschwerden bis etwa eine Woche danach.
+> Wieder unter Leute gehen | i7
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/grippe-influenza/
+
+1272 Wie lange ist Scharlach ansteckend?
+~ scharlach ansteckend | scharlach | wann wieder in die kita nach scharlach | kind hat scharlach | scharlach antibiotika ansteckend | scharlach wie lange zu hause
+= Mit Antibiotikum ist man etwa 24 Stunden nach der ersten Einnahme nicht mehr ansteckend, ohne Antibiotikum bis zu drei Wochen.
+> In der Kita Bescheid geben | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/scharlach/
+
+1273 Wie lange ist die Hand-Fuß-Mund-Krankheit ansteckend?
+~ hand fuß mund | hand fuß mund krankheit | hand fuß mund ansteckend | hand fuß mund kita | kind hat hand fuß mund | wann in die kita nach hand fuß mund
+= Am stärksten, solange der Ausschlag da ist. Die Gefahr sinkt erst, wenn die Bläschen eingetrocknet sind, so lange bleibt dein Kind besser zu Hause.
+> In der Kita Bescheid geben | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
+
+1274 Was hilft gegen trockene Haut?
+~ trockene haut | haut trocken | trockene hände | trockene haut im winter | haut spannt nach dem duschen | welche seife bei trockener haut | hände sind rissig
+= Dusch kurz und nicht zu heiß, trockne dich gut ab und creme dich mit einer feuchtigkeitsspendenden Creme ohne Parfüm ein. Milde Seife schont die Haut.
+> Haut eincremen | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-haut
+
+1345 Was hilft gegen Verstopfung?
+~ verstopfung | ich habe verstopfung | verstopfung was tun | was tun bei verstopfung | kann nicht auf die toilette | kein stuhlgang | harter stuhlgang | hausmittel verstopfung | verdauung anregen
+= Trink 1,5 bis 2 Liter am Tag, iss viel Gemüse, Obst und Vollkorn und beweg dich. Bei Blut im Stuhl, Erbrechen, starken Bauchschmerzen oder wenn du ungewollt abnimmst, geh zum Arzt.
+> Genug trinken | d1
+# Barmer | https://www.barmer.de/gesundheit-verstehen/wissen/krankheiten-a-z/verstopfung-1529932
