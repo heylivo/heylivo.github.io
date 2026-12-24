@@ -531,3 +531,81 @@
 = Sofort anrufen, neue Ankunftszeit nennen und dich kurz entschuldigen. Beim Arzt fragen, ob es noch passt oder ein neuer Termin besser ist.
 > -
 # Tipp
+
+3316 Was macht ein Notar?
+~ notar aufgabe | wann brauche ich einen notar | notar kosten | notar hauskauf | testament notar
+= Er beurkundet wichtige Verträge und berät beide Seiten neutral. Du brauchst ihn etwa beim Hauskauf, beim Ehevertrag und oft im Grundbuch. Die Kosten sind gesetzlich festgelegt.
+> Notartermin ausmachen | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Notar | DE
+
+3317 Was macht ein Anwalt?
+~ rechtsanwalt | brauche ich einen anwalt | anwalt finden | fachanwalt | erstberatung anwalt
+= Er berät dich bei rechtlichem Streit und vertritt dich, auch vor Gericht. Such einen Fachanwalt für dein Thema und frag vorher nach dem Preis der Erstberatung.
+> Anwalt anrufen | i2
+# Wikipedia | https://de.wikipedia.org/wiki/Rechtsanwalt | DE
+
+3318 Was macht ein Steuerberater?
+~ steuerberater | brauche ich einen steuerberater | lohnsteuerhilfeverein | steuerberater kosten | steuerberater finden
+= Er macht Steuererklärungen, Buchhaltung und Jahresabschlüsse. Für Angestellte reicht oft ein Steuerprogramm oder ein Lohnsteuerhilfeverein, der günstiger ist.
+> Steuerunterlagen sammeln | y01-15
+# Wikipedia | https://de.wikipedia.org/wiki/Lohnsteuerhilfeverein | DE
+
+3319 Was macht ein Informatiker?
+~ informatiker | programmierer werden | softwareentwickler | fachinformatiker | programmieren lernen
+= Er plant und schreibt Programme oder betreut Computersysteme. Der Weg geht über eine dreijährige Ausbildung zum Fachinformatiker oder ein Studium. Zum Ausprobieren passt Python.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fachinformatiker
+
+3320 Wie werde ich Lehrer?
+~ lehrer werden | lehramt | referendariat | quereinstieg lehrer | lehramtsstudium
+= Mit Abitur Lehramt studieren, meist zwei Fächer bis zum Master oder Staatsexamen, danach folgt das Referendariat. In vielen Ländern gibt es auch den Quereinstieg.
+> Bewerbung fürs Studium | y06-01
+# Wikipedia | https://de.wikipedia.org/wiki/Lehramtsstudium | DE
+
+3321 Wie werde ich Arzt?
+~ medizin studieren | arzt werden | medizinstudium dauer | numerus clausus medizin | facharzt ausbildung
+= Medizin studieren, das dauert gut sechs Jahre mit dem praktischen Jahr. Danach dauert die Ausbildung zum Facharzt noch einmal etwa fünf bis sechs Jahre.
+> Bewerbung fürs Studium | y06-01
+# Wikipedia | https://de.wikipedia.org/wiki/Medizinstudium | DE
+
+3322 Wie werde ich Pilot?
+~ pilot werden | pilotenausbildung kosten | verkehrspilot | pilotenschein | flugbegleiter werden
+= An einer Flugschule, meist rund zwei Jahre. Du brauchst gutes Englisch, eine ärztliche Tauglichkeit und oft Abitur. Die Ausbildung kostet häufig 80.000 Euro und mehr.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pilot
+
+3323 Wie werde ich Polizist?
+~ polizist werden | bewerbung polizei | polizei einstellungstest | polizeiausbildung | polizei voraussetzungen
+= Bewirb dich bei der Polizei deines Landes oder der Bundespolizei. Es gibt einen Sport-, Wissens- und Gesundheitstest. Danach folgen Ausbildung oder Studium von etwa zweieinhalb bis drei Jahren.
+> Bewerbung abschicken | i14
+# Tipp
+
+3324 Was ist ein duales Studium?
+~ duales studium | studieren und arbeiten | studium mit gehalt | duale hochschule | praxisphase studium
+= Du studierst und arbeitest abwechselnd in einer Firma und bekommst dabei Gehalt. Bewirb dich früh, oft ein Jahr vorher.
+> Bewerbung duales Studium | y09-01
+# Wikipedia | https://de.wikipedia.org/wiki/Duales_Studium | DE
+
+3325 Was ist ein Bachelor und was ein Master?
+~ bachelor | master studium | bachelorarbeit | wie lange dauert ein bachelor | semester
+= Der Bachelor ist der erste Abschluss an der Uni nach meist sechs bis acht Semestern. Der Master baut darauf auf und dauert zwei bis vier Semester.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bachelor
+
+3326 Welche Schulabschlüsse gibt es?
+~ schulabschluss | abitur | mittlere reife | hauptschulabschluss | fachabitur
+= Hauptschulabschluss nach Klasse neun oder zehn, mittlerer Abschluss nach Klasse zehn, Fachhochschulreife nach Klasse zwölf und Abitur nach zwölf oder 13 Jahren.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulabschluss | DE
+
+3327 Was ist der Bundesfreiwilligendienst?
+~ bundesfreiwilligendienst | fsj | bufdi | freiwilliges soziales jahr | jahr nach der schule
+= Du hilfst meist zwölf Monate in einer sozialen, kulturellen oder Umwelteinrichtung und bekommst Taschengeld. Der BFD steht jedem Alter offen, ein FSJ nur bis 26.
+> Für den Freiwilligendienst bewerben | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Bundesfreiwilligendienst | DE
+
+3328 Was mache ich bei einem Praktikum?
+~ praktikum finden | schülerpraktikum | praktikum bewerbung | praktikumsplatz | praktikum bezahlt
+= Frag drei Monate vorher persönlich oder per Mail an. Sei pünktlich, stell viele Fragen, führ kurz Tagebuch und bitte am Ende um eine Bescheinigung.
+> Praktikum suchen | i7
+# Tipp

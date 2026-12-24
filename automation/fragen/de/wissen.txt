@@ -385,7 +385,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 1367 Wie entsteht Schnee?
-~ schnee entstehung | was ist schnee | warum schneit es | schneeflocke entstehung | wie entstehen schneeflocken | warum ist schnee weiß
+~ schnee entstehung | was ist schnee | warum schneit es | schneeflocke entstehung | wie entstehen schneeflocken
 = In kalten Wolken gefrieren kleinste Tröpfchen an Staubteilchen zu Eiskristallen, die zu Flocken wachsen. Fast alle haben sechs Ecken.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schnee
@@ -919,7 +919,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milchstra%C3%9Fe
 
 1456 Wie alt ist das Universum?
-~ alter universum | wie alt ist das weltall | urknall | was ist der urknall | wann war der urknall | wie ist das universum entstanden
+~ alter universum | wie alt ist das weltall | urknall | wann war der urknall | wie ist das universum entstanden
 = Etwa 13,8 Milliarden Jahre. So lange liegt der Urknall zurück.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Universum
@@ -1945,7 +1945,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Oktoberfest
 
 1847 Wie entsteht Nebel?
-~ nebel | nebel entstehung | wie entstehen wolken | was sind wolken | warum gibt es nebel
+~ nebel | nebel entstehung | was sind wolken | warum gibt es nebel
 = Wenn feuchte Luft abkühlt, wird aus dem unsichtbaren Wasserdampf ein Schleier aus winzigen Tropfen. Am Boden heißt er Nebel, oben am Himmel Wolke.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Nebel
@@ -4697,3 +4697,387 @@
 = 1930 in Uruguay, das Gastgeberland gewann auch gleich.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1930
+
+3252 Was ist der Urknall?
+~ big bang | wie entstand das universum | anfang des universums | was war vor dem urknall
+= Der Beginn des Universums vor etwa 13,8 Milliarden Jahren. Raum, Zeit und Materie entstanden aus einem extrem heißen, dichten Zustand und dehnen sich seitdem aus. Was davor war, weiß niemand.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Urknall
+
+3253 Was ist die Sonne?
+~ sonne stern | woraus besteht die sonne | ist die sonne ein stern | wie alt ist die sonne | wann erlischt die sonne
+= Ein Stern, also eine riesige heiße Kugel aus Wasserstoff und Helium. Sie ist etwa 4,6 Milliarden Jahre alt und reicht noch rund fünf Milliarden Jahre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonne
+
+3254 Was ist ein Meteorit?
+~ meteorit | unterschied meteor meteorit | stein aus dem all | meteoritenkrater nördlinger ries
+= Ein Brocken aus dem All, der auf der Erde angekommen ist. Das Leuchten am Himmel heißt Meteor. Das Nördlinger Ries in Bayern ist so ein Einschlagkrater.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meteorit
+
+3255 Was ist die Relativitätstheorie?
+~ e=mc2 | e gleich mc quadrat | einsteins theorie einfach erklärt | zeit vergeht langsamer
+= Einsteins Lehre von Raum und Zeit: Je schneller du dich bewegst, desto langsamer vergeht für dich die Zeit, und Masse krümmt den Raum. E = mc² heißt: Masse ist Energie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Relativitätstheorie
+
+3256 Was ist Quantenphysik?
+~ quantenphysik | quantenmechanik | schrödingers katze | quanten | quantencomputer
+= Die Physik der allerkleinsten Teilchen. Dort lässt sich vieles nur mit Wahrscheinlichkeiten vorhersagen, und ein Teilchen verhält sich auch wie eine Welle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quantenphysik
+
+3257 Was ist Energie?
+~ energie physik | energieerhaltung | was ist ein joule | energie einfach erklärt | kinetische energie
+= Die Fähigkeit, Arbeit zu verrichten, etwas zu bewegen oder zu erwärmen. Sie geht nie verloren, sie wechselt nur die Form. Gemessen wird sie in Joule.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Energie
+
+3258 Was ist der pH-Wert?
+~ ph wert | säure und base | was ist eine säure | sauer oder basisch | ph wert wasser
+= Er sagt, wie sauer etwas ist: unter 7 sauer wie Zitronensaft, 7 neutral wie reines Wasser, über 7 basisch wie Seife.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/PH-Wert
+
+3259 Was ist das Periodensystem?
+~ periodensystem | chemische elemente | wie viele elemente gibt es | elemente tabelle | chemie elemente
+= Die Tafel aller chemischen Elemente, geordnet nach ihrer Ordnungszahl. Bekannt sind 118.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Periodensystem
+
+3260 Warum rostet Eisen?
+~ rost | wie entsteht rost | warum rostet mein fahrrad | rost verhindern | eisen und wasser
+= Eisen verbindet sich mit Sauerstoff und Wasser zu Eisenoxid, das ist Rost. Trocken halten, ölen oder lackieren verhindert es.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rost
+
+3261 Was bedeutet Karat bei Gold?
+~ goldgehalt | gold 750 | karat | wie rein ist gold
+= Karat zeigt den Goldanteil: 24 Karat ist rein, 18 Karat sind 75 Prozent und 14 Karat 58,5 Prozent, gestempelt als 750 und 585.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feingehalt
+
+3262 Warum ist Schnee weiß?
+~ schnee weiß | schnee farbe | eis durchsichtig schnee weiß | warum ist schnee nicht durchsichtig | schnee farblos
+= Die vielen kleinen Eiskristalle werfen alle Farben des Lichts zurück, und alle zusammen ergeben Weiß. Ein einzelner Kristall ist durchsichtig.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnee
+
+3263 Warum sind Blätter und Gras grün?
+~ gras grün | blätter grün | chlorophyll | blattgrün | warum sind pflanzen grün
+= Wegen des Farbstoffs Chlorophyll. Er nutzt rotes und blaues Licht zum Wachsen und wirft das grüne zurück.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chlorophylle
+
+3264 Warum ist Blut rot?
+~ blut rot | blut farbe | hämoglobin | ist blut blau | warum sind adern blau
+= Wegen des Hämoglobins, einem Farbstoff mit Eisen, der Sauerstoff trägt. Blut ist immer rot, die Adern sehen durch die Haut nur bläulich aus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blut
+
+3265 Warum sind Flamingos rosa?
+~ flamingo rosa | flamingo farbe | rosa vogel | flamingo ein bein | was fressen flamingos
+= Durch ihr Futter: In Krebsen und Algen stecken Carotinoide, die sich in den Federn ablagern. Junge Flamingos sind grau.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flamingos
+
+3266 Warum niesen wir?
+~ niesen | warum muss ich niesen | niesen bei sonne | niesen unterdrücken | mit offenen augen niesen
+= Damit fliegt Staub, Schleim oder ein Reizstoff aus der Nase. Manche Menschen niesen auch, wenn sie ins helle Licht schauen. Halt es nicht zu, sondern nies in den Ellenbogen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Niesen
+
+3267 Warum lachen wir?
+~ lachen | ist lachen gesund | lachen ansteckend | warum ist man kitzelig | kitzeln
+= Lachen verbindet und baut Spannung ab. Es steckt an, darum lachen wir in Gesellschaft viel öfter als allein. Sich selbst kitzeln klappt nicht, weil das Gehirn es erwartet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lachen
+
+3268 Warum müssen wir schlafen?
+~ warum schlafen wir | wozu ist schlaf gut | was passiert im schlaf | schlafphasen
+= Im Schlaf erholt sich der Körper, das Immunsystem arbeitet und das Gehirn sortiert, was du gelernt hast. Leichter Schlaf, Tiefschlaf und Traumschlaf wechseln sich etwa alle 90 Minuten ab.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlaf
+
+3269 Warum werden Finger im Wasser schrumpelig?
+~ schrumpelige finger | finger schrumpeln baden | runzlige finger | waschhaut | haut im wasser
+= Die Nerven ziehen die Blutgefäße in den Fingern zusammen, dadurch faltet sich die Haut. Vermutlich greifst du so im Nassen besser. Nach kurzer Zeit ist es wieder weg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Waschhaut
+
+3270 Warum hört man in der Muschel das Meer rauschen?
+~ muschel meer rauschen | muschel ans ohr halten | rauschen in der muschel | meeresrauschen muschel | schneckenhaus rauschen
+= Es ist nicht das Meer: Die Hohlräume verstärken leise Geräusche aus deiner Umgebung. Mit einer Tasse am Ohr klappt es auch.
+> -
+# Tipp
+
+3271 Warum funkeln Sterne?
+~ sterne blinken | blinkt ein stern | stern oder planet erkennen | stern flackert | heller stern am himmel
+= Unruhige Luft lenkt ihr Licht ständig ein wenig ab. Planeten funkeln kaum: Leuchtet ein heller Punkt ruhig, ist es meist ein Planet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Szintillation_(Astronomie)
+
+3272 Warum ist der Mond manchmal rot?
+~ blutmond | roter mond | mond orange | wann ist mondfinsternis
+= Bei einer Mondfinsternis steht die Erde zwischen Sonne und Mond, und nur rotes Licht wird durch die Lufthülle zu ihm gelenkt. Dicht über dem Horizont wirkt er auch oft orange.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mondfinsternis
+
+3273 Warum sehen wir immer dieselbe Seite vom Mond?
+~ rückseite vom mond | dunkle seite des mondes | dreht sich der mond | andere seite des mondes | mond gebundene rotation
+= Der Mond dreht sich in derselben Zeit einmal um sich selbst, in der er die Erde umrundet. Darum bleibt uns seine Rückseite verborgen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mond
+
+3274 Welche Mondphasen gibt es?
+~ zunehmender mond | abnehmender mond erkennen | neumond | halbmond
+= Neumond, zunehmender Mond, Vollmond und abnehmender Mond, zusammen etwa 29,5 Tage. Merke: Passt die Sichel in ein geschriebenes kleines „a“, nimmt er ab.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mondphase
+
+3275 Wie entsteht ein Echo?
+~ echo | hall | schall kommt zurück | echo in den bergen | wie weit ist die wand echo
+= Eine Felswand oder ein Haus wirft den Schall zurück. Damit du ihn getrennt hörst, muss sie mindestens etwa 17 Meter weg sein.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Echo
+
+3276 Wie entsteht Tau?
+~ tau am morgen | gras ist nass morgens | reif auf dem auto | tautropfen | taupunkt
+= Nachts kühlt der Boden ab, und die Feuchtigkeit der Luft schlägt sich als Tropfen nieder. Ist es unter null Grad, wird daraus Reif.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tau_(Niederschlag)
+
+3277 Wie entstehen Wolken?
+~ wolken entstehung | woraus bestehen wolken | was ist eine wolke | wie schwer ist eine wolke | warum fallen wolken nicht runter
+= Warme, feuchte Luft steigt auf und kühlt ab. Der Wasserdampf wird zu winzigen Tröpfchen oder Eiskristallen, die an Staub haften.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolke
+
+3278 Welche Wolken gibt es?
+~ wolkenarten | schäfchenwolken | gewitterwolke | cirrus cumulus stratus | federwolken
+= Federwolken (Cirrus) hoch oben, Haufenwolken (Cumulus) und Schichtwolken (Stratus). Die hoch aufgetürmte Gewitterwolke heißt Cumulonimbus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolke
+
+3279 Wie entstehen Diamanten?
+~ diamant entstehung | diamant kohlenstoff | edelsteine | diamant karat
+= Aus reinem Kohlenstoff, tief in der Erde unter hohem Druck und bei großer Hitze. Vulkane brachten sie nach oben.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diamant
+
+3280 Wie entsteht Kohle und Erdöl?
+~ erdöl entstehung | kohle entstehung | fossile brennstoffe | wie entsteht erdgas | steinkohle braunkohle
+= Kohle entstand aus Pflanzen in Sümpfen, Erdöl aus winzigen Meerestieren und Algen. Unter Druck und ohne Luft dauerte das viele Millionen Jahre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdöl
+
+3281 Wie entstehen Berge?
+~ berge entstehung | wie sind die alpen entstanden | gebirge entstehung | wachsen berge
+= Wenn Erdplatten zusammenstoßen, falten sie das Gestein hoch. So schob Afrika die Alpen auf, sie heben sich noch heute ein wenig.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alpen
+
+3282 Was ist eine Tropfsteinhöhle?
+~ tropfsteinhöhle | stalaktiten | stalagmiten | tropfstein | unterschied stalaktit stalagmit
+= Wasser löst Kalk und lässt ihn beim Tropfen zurück. Stalaktiten hängen von der Decke, Stalagmiten wachsen vom Boden hoch.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tropfstein
+
+3283 Was ist ein Gletscher?
+~ gletscher | größter gletscher alpen | aletschgletscher | gletscher schmelzen | eisfluss
+= Eine riesige Eismasse aus gepresstem Schnee, die langsam talwärts fließt. Der größte der Alpen ist der Aletschgletscher in der Schweiz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aletschgletscher
+
+3284 Was ist ein Moor?
+~ moor | torf | warum sind moore wichtig | moorleiche | sumpf oder moor
+= Ein ständig nasses Gebiet, in dem sich abgestorbene Pflanzen als Torf ansammeln. Moore speichern sehr viel Kohlenstoff und sind darum wichtig fürs Klima.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Moor
+
+3285 Was ist ein Fjord?
+~ fjord | norwegen fjorde | längster fjord | geirangerfjord | meeresarm
+= Ein tiefer, schmaler Meeresarm, den ein Gletscher ausgeschliffen hat. Bekannt sind die Fjorde in Norwegen, der längste dort ist der Sognefjord.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fjord
+
+3286 Was ist der höchste Wasserfall der Welt?
+~ höchster wasserfall | iguazu | viktoriafälle
+= Der Salto Ángel in Venezuela gehört zu den höchsten. Neu gemessen fällt er 807 Meter tief, ältere Bücher nennen 979 Meter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Salto_Ángel
+
+3287 Was ist der höchste Berg in Griechenland?
+~ olymp | höchster berg griechenlands | berg der götter | olymp höhe | mytikas
+= Der Olymp mit rund 2.918 Metern. In der Sage wohnten dort die Götter um Zeus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olymp
+
+3288 Was ist der längste Tunnel der Welt?
+~ längster tunnel | gotthard basistunnel | gotthardtunnel länge | eurotunnel länge | tunnel nach england
+= Der längste Eisenbahntunnel ist der Gotthard-Basistunnel in der Schweiz mit 57 Kilometern. Der Eurotunnel nach England hat rund 50.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gotthard-Basistunnel
+
+3289 Was ist die längste Brücke der Welt?
+~ längste brücke | brücke china längste | große brücke danyang | längste hängebrücke | golden gate bridge
+= Die Große Brücke Danyang–Kunshan in China, eine Bahnbrücke mit rund 165 Kilometern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Große_Brücke_Danyang–Kunshan
+
+3290 Was ist der schnellste Zug der Welt?
+~ schnellster zug | transrapid | ice geschwindigkeit | maglev | shinkansen
+= Im Test schaffte die Magnetbahn L0 in Japan 603 Kilometer pro Stunde. Der ICE 3 fährt in Deutschland bis zu 300.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Shinkansen-Baureihe_L0
+
+3291 Wie schnell und wie hoch fliegt ein Flugzeug?
+~ flugzeug geschwindigkeit | flugzeug höhe | reiseflughöhe | wie schnell fliegt ein flugzeug | wie hoch fliegt ein flugzeug
+= Ein Verkehrsflugzeug fliegt meist mit 800 bis 900 Kilometern pro Stunde in zehn bis zwölf Kilometern Höhe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reiseflughöhe
+
+3292 Wie viel wiegt das Gehirn?
+~ gehirn energie | nutzen wir nur zehn prozent vom gehirn | gehirn größe
+= Etwa 1,3 bis 1,4 Kilo. Es verbraucht rund ein Fünftel der Energie. Dass wir nur zehn Prozent nutzen, stimmt nicht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zehn-Prozent-Mythos
+
+3293 Welche Tiere sind besonders schlau?
+~ intelligentestes tier | schlaustes tier | schimpansen intelligenz | krähen schlau | delfin intelligenz
+= Schimpansen, Delfine, Elefanten, Raben und Kraken. Krähen bauen Werkzeuge, Elefanten erkennen sich im Spiegel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spiegeltest
+
+3294 Was ist das langsamste Säugetier?
+~ faultier | langsamstes tier | wie schnell ist ein faultier | faultier schlafen | faultier baum
+= Das Dreifinger-Faultier. Es bewegt sich kaum, spart so Energie und kommt nur etwa einmal pro Woche vom Baum, um aufs Klo zu gehen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dreifinger-Faultiere
+
+3295 Was ist das giftigste Tier der Welt?
+~ giftigstes tier | seewespe | pfeilgiftfrosch | giftige qualle
+= Zu den giftigsten zählen die Seewespe, eine Würfelqualle vor Australien, und der Schreckliche Pfeilgiftfrosch.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chironex_fleckeri
+
+3296 Warum haben Giraffen einen langen Hals?
+~ giraffe hals | giraffe halswirbel | giraffe zunge | giraffe trinken
+= So kommen sie an Blätter hoch oben im Baum, und die Männchen kämpfen mit dem Hals. Trotzdem haben sie nur sieben Halswirbel, genau wie wir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Giraffen
+
+3297 Warum haben Elefanten große Ohren?
+~ elefant ohren | elefant rüssel | afrikanischer oder asiatischer elefant | elefanten unterschied | elefant kühlt sich
+= Mit den gut durchbluteten Ohren fächeln sie sich Kühlung zu. Afrikanische Elefanten haben viel größere Ohren als asiatische.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+3298 Warum können Fische unter Wasser atmen?
+~ fische atmen | kiemen | wie atmen fische | schlafen fische | trinken fische
+= Mit den Kiemen holen sie den Sauerstoff aus dem Wasser. Viele Fische ruhen auch, aber mit offenen Augen, denn sie haben keine Lider.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+3299 Wie finden Zugvögel den Weg?
+~ zugvögel orientierung | vogelzug | zugvögel magnetfeld | warum fliegen vögel in v form | zugvögel route
+= Mit Sonne, Sternen, dem Magnetfeld der Erde und Landmarken. In der V-Formation sparen die hinteren Vögel Kraft.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vogelzug
+
+3300 Wie baut eine Spinne ihr Netz?
+~ spinnennetz | spinnenfaden | spinne netz bauen | warum klebt die spinne nicht fest | wie stark ist spinnenseide
+= Sie lässt einen Faden im Wind zu einem Halt treiben, zieht Speichen und danach die klebrige Spirale. Selbst läuft sie über die trockenen Fäden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spinnennetz
+
+3301 Warum leuchten Glühwürmchen?
+~ glühwürmchen | leuchtkäfer | wann leuchten glühwürmchen | tiere die leuchten | biolumineszenz
+= Mit dem Licht locken sie Partner an. Es entsteht durch eine chemische Reaktion im Hinterleib und wird kaum warm. In Deutschland siehst du sie vor allem im Juni und Juli.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leuchtkäfer
+
+3302 Warum stechen Mücken?
+~ mückenstich warum | stechen nur weibliche mücken | was zieht mücken an | mücken blut | stechen männliche mücken
+= Nur die Weibchen stechen, sie brauchen das Blut für ihre Eier. Sie finden dich über Atemluft, Wärme und Körpergeruch.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stechmücken
+
+3303 Wie entstehen Perlen?
+~ perlen entstehung | perle in der muschel | zuchtperlen | perlmutt | echte perlen erkennen
+= Eine Muschel umhüllt einen Eindringling Schicht für Schicht mit Perlmutt. Bei Zuchtperlen setzt der Mensch etwas ein.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Perle
+
+3304 Sind Haie gefährlich?
+~ hai angriff | haie im mittelmeer | wie viele menschen sterben durch haie | hai ostsee
+= Selten: Weltweit enden etwa fünf bis zehn Angriffe im Jahr tödlich, Menschen töten dagegen viele Millionen Haie. Auch im Mittelmeer sind Angriffe extrem selten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haie
+
+3305 Was tun, wenn ich einem Wildschwein begegne?
+~ wildschwein begegnung | wildschwein im wald | wildschwein greift an | wildschwein mit frischlingen | wildschwein im garten
+= Ruhig bleiben, nicht näher gehen und langsam rückwärts Abstand gewinnen. Hund an die Leine, nicht rennen, nie zwischen Bache und Frischlinge geraten.
+> -
+# Tipp
+
+3306 Was tun, wenn ich einem Wolf begegne?
+~ wolf im wald | wolf gefährlich | wolf greift an | angst vor wolf
+= Stehen bleiben, nicht weglaufen, laut sprechen und langsam zurückgehen. Der Hund bleibt an der Leine. Wölfe meiden Menschen meist, melde die Sichtung der zuständigen Stelle.
+> -
+# Tipp
+
+3307 Was fressen Eichhörnchen?
+~ eichhörnchen futter | eichhörnchen füttern | eichhörnchen im garten | eichhörnchen nüsse | futterhaus eichhörnchen
+= Vor allem Nüsse und Samen, dazu Früchte, Knospen und ab und zu Insekten. Im Garten helfen ungesalzene Haselnüsse, Walnüsse und eine Schale Wasser. Mandeln und Gesalzenes nicht.
+> Eichhörnchen füttern | d2
+# Wikipedia | https://de.wikipedia.org/wiki/Eichhörnchen
+
+3308 Was fressen Schnecken?
+~ schnecken futter | haben schnecken zähne | weinbergschnecke | schnecke haus | schnecke als haustier
+= Vor allem Pflanzen, Algen und Verwelktes. Zum Raspeln haben sie eine Zunge mit Tausenden winziger Zähnchen. Das Haus wächst mit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Radula
+
+3309 Was fressen Kühe?
+~ kuh futter | kuh gras heu | wiederkäuen | was frisst eine kuh | kuh kaut
+= Gras, Heu und Silage. Sie kauen alles zweimal: Erst grob schlucken, dann hochwürgen und in Ruhe wiederkäuen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wiederkäuer
+
+3310 Wie viel kann eine Ameise tragen?
+~ ameise stark | ameise gewicht | wie lange lebt eine ameise | ameisenkönigin | wie viele ameisen gibt es
+= Je nach Art etwa das Zehn- bis Fünfzigfache ihres Gewichts. Arbeiterinnen leben Monate bis wenige Jahre, Königinnen oft über zehn Jahre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ameisen
+
+3311 Wie lange lebt ein Marienkäfer?
+~ marienkäfer lebensdauer | marienkäfer überwintern | marienkäfer in der wohnung | was fressen marienkäfer | marienkäfer blattläuse
+= Meist etwa ein Jahr, manche länger. Im Winter schlafen sie in Ritzen. Findest du einen drinnen, setz ihn kühl und geschützt nach draußen. Er frisst täglich viele Blattläuse.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marienkäfer
+
+3312 Wie viele Arme hat ein Tintenfisch?
+~ tintenfisch arme | krake arme | kalmar | unterschied krake tintenfisch | tentakel
+= Eine Krake hat acht Arme. Sepien und Kalmare haben acht Arme und dazu zwei lange Fangarme, also zehn.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tintenfische
+
+3313 Wie heißen Tierkinder?
+~ namen von tierkindern | tierbabys namen | junges vom schaf | junges vom pferd | junges vom schwein
+= Lamm (Schaf), Kitz (Ziege, Reh), Fohlen (Pferd), Kalb (Kuh), Ferkel (Schwein), Frischling (Wildschwein), Welpe (Hund, Wolf, Fuchs) und Küken (Vogel).
+> -
+# Tipp
+
+3314 Wie heißen Männchen und Weibchen bei Tieren?
+~ männlich weiblich tiere namen | wie heißt die frau vom hahn | hengst stute | eber sau | wie heißt das weibchen vom hirsch
+= Hengst und Stute, Stier und Kuh, Eber und Sau, Hahn und Henne, Rüde und Hündin, Kater und Katze, Hirsch und Hirschkuh, Ganter und Gans, Erpel und Ente.
+> -
+# Tipp
+
+3315 Welche Geräusche machen Tiere?
+~ tiergeräusche | was macht der esel | was macht das pferd | wie macht der fuchs | tierlaute
+= Der Hund bellt, die Katze miaut, die Kuh muht, das Pferd wiehert, das Schaf blökt, die Ziege meckert, das Schwein grunzt, der Frosch quakt und die Gans schnattert.
+> -
+# Tipp
