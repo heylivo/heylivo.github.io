@@ -171,3 +171,159 @@
 = Lade Videos und Updates nur im WLAN und schalte in den Einstellungen den Datensparmodus ein. Dort siehst du auch, welche App am meisten verbraucht.
 > Datenverbrauch prüfen | m1
 # Tipp
+
+604 Was mache ich, wenn der Drucker nicht druckt?
+~ drucker druckt nicht | drucker geht nicht | drucker offline | drucker wird nicht gefunden | drucker streikt | mein drucker druckt nicht mehr | drucker streifen | drucker patrone leer
+= Schalte Drucker und Computer aus und wieder ein und prüf Papier, Patrone und WLAN. Lösch hängende Druckaufträge. Bei Streifen starte die Düsenreinigung.
+> Druckerpatrone kaufen | i3
+# Tipp
+
+605 Was mache ich, wenn das WLAN nicht geht?
+~ wlan geht nicht | kein internet | internet geht nicht | internet ausgefallen | wlan funktioniert nicht | kein wlan | router blinkt rot | internet weg
+= Zieh den Stecker des Routers, warte 30 Sekunden und steck ihn wieder ein. Hilft das nach einigen Minuten nicht, schau per Handy, ob dein Anbieter eine Störung meldet.
+> Internetanbieter anrufen | i1
+# Tipp
+
+606 Wo finde ich mein WLAN-Passwort?
+~ wlan passwort vergessen | wlan passwort finden | wie lautet mein wlan passwort | wlan schlüssel | wlan passwort ändern | passwort vom router | wlan passwort herausfinden
+= Es steht meist auf der Unterseite des Routers. Wurde es geändert, findest du es in den WLAN-Einstellungen eines verbundenen Handys oder Computers.
+> WLAN-Passwort notieren | i1
+# Tipp
+
+607 Wie teile ich mein WLAN mit Gästen?
+~ gast wlan einrichten | wlan mit gästen teilen | gäste wlan | wlan qr code | wlan per qr code teilen | besuch will ins wlan | gastzugang einrichten
+= Schalte im Router das Gast-WLAN ein, dann bleibt dein Heimnetz geschützt. Viele Handys zeigen in den WLAN-Einstellungen auch einen QR-Code zum Scannen.
+> Gast-WLAN einrichten | i7
+# Tipp
+
+608 Was mache ich, wenn ich mein Passwort vergessen habe?
+~ mein passwort ist weg | passwort zurücksetzen | komme nicht in mein konto | zugang vergessen | passwort weiß ich nicht mehr
+= Tippe auf der Anmeldeseite auf „Passwort vergessen“. Du bekommst dann eine E-Mail oder SMS zum Zurücksetzen. Speichere das neue in einem Passwort-Manager.
+> Passwörter ordnen | i7
+# Tipp
+
+609 Wie finde ich mein verlorenes Handy?
+~ handy verloren | handy finden | mein handy ist weg | iphone suchen | handy verlegt | handy klingeln lassen | verlorenes handy orten
+= Öffne an einem anderen Gerät „Wo ist?“ von Apple oder „Mein Gerät finden“ von Google. Dort kannst du es klingeln lassen, orten und sperren.
+> Handy-Ortung einschalten | i1
+# Tipp
+
+610 Wie übertrage ich Daten auf ein neues Handy?
+~ neues handy einrichten | daten auf neues handy übertragen | handy umziehen | kontakte übertragen | whatsapp auf neues handy | handy wechseln daten | altes handy auf neues übertragen
+= Leg beide Handys nebeneinander und folge beim Einrichten der Anleitung zum Übertragen. Mach vorher ein Backup, bei WhatsApp auch in der App selbst.
+> Neues Handy einrichten | i3
+# Tipp
+
+611 Was muss ich tun, bevor ich mein altes Handy verkaufe?
+~ handy verkaufen | altes handy verkaufen | handy zurücksetzen | werkseinstellungen handy | handy löschen vor verkauf | daten vom alten handy löschen | handy auf werkseinstellungen
+= Sichere deine Daten, melde dich von Apple oder Google ab und setz es auf Werkseinstellungen zurück. Nimm auch die SIM-Karte heraus.
+> Altes Handy verkaufen | i7
+# Tipp
+
+612 Wie lösche ich Fotos vom Handy?
+~ bilder vom handy löschen | fotos löschen | gelöschte fotos wiederherstellen | bilder wiederherstellen | foto aus versehen gelöscht | gelöschte bilder zurückholen | wie lösche ich bilder
+= Markier sie in der Galerie und tippe auf den Papierkorb. Sie liegen dann meist noch etwa 30 Tage unter „Zuletzt gelöscht“ und lassen sich dort zurückholen.
+> Fotos aussortieren | m3
+# Tipp
+
+613 Wie lösche ich eine App?
+~ app löschen | app deinstallieren | apps entfernen | wie deinstalliere ich eine app | app vom handy entfernen | nicht genutzte apps löschen
+= Halte das App-Symbol gedrückt und wähle „App entfernen“ oder „Deinstallieren“. Ein laufendes Abo endet dadurch nicht, das kündigst du extra.
+> Apps aussortieren | m3
+# Tipp
+
+614 Wie lösche ich mein Konto bei Instagram oder Facebook?
+~ instagram konto löschen | facebook konto löschen | instagram löschen | social media konto löschen | facebook löschen | tiktok konto löschen | account bei instagram löschen
+= Such in den Einstellungen nach „Konto löschen“, meist unter Kontoverwaltung. Lade vorher deine Fotos herunter. Oft wird erst nach etwa 30 Tagen endgültig gelöscht.
+> Konto löschen | i3
+# Tipp
+
+615 Wie lösche ich den Cache?
+~ cache leeren | browser cache leeren | cookies löschen | browserverlauf löschen | verlauf löschen | zwischenspeicher leeren | cache handy leeren
+= Öffne im Browser die Einstellungen, dann Datenschutz und „Browserdaten löschen“. Danach musst du dich auf manchen Seiten neu anmelden.
+> Browserdaten löschen | m3
+# Tipp
+
+616 Wie erkenne ich einen Fake-Shop?
+~ fake shop erkennen | ist der shop seriös | unseriöser online shop | online shop echt | betrug beim online kauf | ist diese seite seriös | fakeshop
+= Vorsicht bei extrem niedrigen Preisen, nur Vorkasse und fehlendem Impressum. Such den Namen mit dem Wort „Erfahrungen“ oder prüf ihn im Fakeshop-Finder der Verbraucherzentrale.
+> Shop prüfen | i1
+# Tipp
+
+617 Was mache ich, wenn ich auf einen Betrugslink geklickt habe?
+~ auf phishing link geklickt | falschen link angeklickt | daten eingegeben betrug | auf betrüger reingefallen | verdächtigen link geöffnet | ich habe auf einen fake link geklickt
+= Gib nichts weiter ein und ändere sofort das betroffene Passwort. Hast du Bankdaten eingegeben, ruf deine Bank an oder den Sperr-Notruf 116 116.
+> Passwörter ändern | i0
+# Sperr-Notruf | https://www.sperr-notruf.de/ | DE
+
+618 Woran erkenne ich Viren auf dem Computer?
+~ computer virus | habe ich einen virus | virus auf dem pc | virenscan machen | trojaner entfernen | schadsoftware entfernen | handy virus | virus entfernen
+= Er wird langsam, zeigt fremde Fenster oder öffnet Seiten von selbst. Trenn das Internet, starte einen vollständigen Virenscan und ändere danach deine Passwörter an einem anderen Gerät.
+> Virenscan machen | m1
+# Tipp
+
+619 Wie mache ich ein Video kleiner?
+~ video zu groß zum verschicken | große datei verschicken | video verschicken zu groß | große dateien senden | foto zu groß für mail | datei zu groß für email | video komprimieren
+= Lade es in einen Cloud-Speicher und schick nur den Link. Oder kürze das Video in der Galerie und wähle eine niedrigere Auflösung.
+> Video verschicken | i1
+# Tipp
+
+620 Wie scanne ich ein Dokument mit dem Handy?
+~ dokument scannen | mit dem handy scannen | pdf vom handy erstellen | dokument als pdf | brief einscannen | unterlagen scannen | scannen ohne scanner
+= Beim iPhone geht das in „Notizen“ oder „Dateien“ über die Kamera, bei Android in Google Drive über „Scannen“. Beides speichert als PDF.
+> Unterlagen scannen | i3
+# Tipp
+
+621 Wie scanne ich einen QR-Code?
+~ qr code scannen | qr code lesen | wie funktioniert ein qr code | qr code mit dem handy | qr code geht nicht | qr code öffnen
+= Öffne die Kamera, halt sie auf den Code und tippe auf den Link, der erscheint. Prüf vorher, ob die Adresse vertrauenswürdig aussieht.
+> QR-Code ausprobieren | i1
+# Tipp
+
+622 Wie schalte ich mein Handy nachts stumm?
+~ handy nachts stumm | nicht stören einschalten | nicht stören modus | handy lautlos nachts | ruhemodus handy | benachrichtigungen nachts aus | handy schlafmodus
+= Stell in den Einstellungen „Nicht stören“ mit festen Zeiten ein. Der Wecker klingelt trotzdem, und wichtige Kontakte kannst du durchlassen.
+> Nicht stören einrichten | i1
+# Tipp
+
+623 Wie verlängere ich die Akkulaufzeit am Laptop?
+~ laptop akku hält nicht | laptop akku schnell leer | akkulaufzeit laptop | laptop akku schonen | laptop akku pflegen | notebook akku laden
+= Mach den Bildschirm dunkler, schließ unnötige Programme und schalte den Energiesparmodus ein. Für ein langes Leben halt den Akku meist zwischen 20 und 80 Prozent.
+> Laptop-Akku prüfen | m6
+# Tipp
+
+624 Warum wird mein Handy heiß?
+~ handy wird heiß | handy überhitzt | handy zu warm | akku wird heiß | handy wird beim laden heiß | smartphone überhitzung
+= Oft sind es Spiele, Navigation, Sonne oder das Laden. Nimm die Hülle ab, beende Apps und leg es in den Schatten, nie in den Kühlschrank. Bläht sich der Akku, benutz es nicht mehr.
+> Handy prüfen lassen | i1
+# Tipp
+
+625 Warum lädt mein Handy nicht?
+~ handy lädt nicht | ladekabel wackelt | handy lädt langsam | ladebuchse reinigen | ladeanschluss kaputt | handy lädt nicht mehr | kabel hält nicht
+= Probier zuerst ein anderes Kabel und Netzteil. Oft steckt Staub in der Buchse, den du bei ausgeschaltetem Handy vorsichtig mit einem Holzstäbchen herausholst.
+> Ladekabel kaufen | i3
+# Tipp
+
+626 Wie mache ich eine Videokonferenz?
+~ videoanruf machen | zoom benutzen | videocall vorbereiten | online meeting vorbereiten | teams meeting | online besprechung | video telefonieren | videotelefonie
+= Öffne den Einladungslink einige Minuten vorher und teste Ton und Kamera. Setz dich mit dem Gesicht zum Licht und schalte das Mikrofon aus, wenn du nicht sprichst.
+> Videocall testen | i0
+# Tipp
+
+627 Wie erstelle ich eine E-Mail-Adresse?
+~ email adresse erstellen | neue mail adresse | email konto einrichten | mail konto anlegen | gmail konto erstellen | e-mail einrichten | kostenlose email adresse
+= Such dir einen Anbieter wie Gmail, GMX oder Outlook aus, wähle einen einfachen Namen und ein starkes Passwort. Trag auch eine Nummer zum Wiederherstellen ein.
+> E-Mail-Adresse einrichten | i1
+# Tipp
+
+628 Wie melde ich mich von einem Newsletter ab?
+~ newsletter abmelden | zu viele werbemails | werbemails abbestellen | spam mails loswerden | zu viel spam | werbung per mail stoppen
+= Ganz unten in der Mail steht meist „Abmelden“. Bei unbekannten Absendern klick nichts an, sondern markier die Mail als Spam.
+> Newsletter abbestellen | i7
+# Tipp
+
+629 Welche Fernsehergröße passt zu meinem Zimmer?
+~ wie groß sollte der fernseher sein | fernseher größe abstand | sitzabstand fernseher | abstand zum fernseher | wie viel zoll fernseher | tv größe berechnen
+= Miss den Sitzabstand in Zentimetern und teil ihn durch etwa vier. Bei 2,5 Metern sind es rund 60 Zoll, wenn du es gern groß magst, sonst etwas weniger.
+> Fernseher ausmessen | i7
+# Tipp
