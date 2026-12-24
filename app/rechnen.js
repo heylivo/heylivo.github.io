@@ -252,12 +252,43 @@
       per: { reis: "droge rijst als bijgerecht", nudeln: "droge pasta als hoofdgerecht", spaghetti: "droge spaghetti als hoofdgerecht", kartoffeln: "aardappelen als bijgerecht", fleisch: "vlees zonder bot", grillfleisch: "vlees", gemuse: "groente als bijgerecht", nudelsalat: "pastasalade", kartoffelsalat: "aardappelsalade", blattsalat: "groene salade als bijgerecht", suppe: "soep als hoofdgerecht" },
       spoon: { zucker: "suiker", mehl: "bloem", butter: "boter", ol: "olie", salz: "zout" },
       to: " tot ", kilo: " kilo", gram: " gram", litre: " liter", ml: " ml", coin: ["Kop!", "Munt!"], dieT: "Je hebt een {n} gegooid.", randT: "Ik kies {n}."
+    },
+    pl: {
+      dec: ",", loc: "pl-PL", and: " i ", is: "{a} to {b}.", is1: "{a} to {b}.", about: "około ", equals: "To {b}.",
+      num: { zero: 0, dwa: 2, dwie: 2, trzy: 3, cztery: 4, piec: 5, szesc: 6, siedem: 7, osiem: 8, dziewiec: 9, dziesiec: 10, jedenascie: 11, dwanascie: 12, dwadziescia: 20, trzydziesci: 30, czterdziesci: 40, piecdziesiat: 50, szescdziesiat: 60, sto: 100, tysiac: 1000, pol: 0.5, tuzin: 12 },
+      cur: [["zlotych|zloty|zlote|zł|zl|pln", "{b} zł"], ["euro|eur|€", "{b} euro"], ["dolarow|dolary|dolar|usd|\\$", "{b} USD"]],
+      rx: [[/(^| )na (\d+) (?=osob|osoby|ludzi|gosci)/g, "$1dla $2 "], [/ ile na (\d+)(?= |$)/, " ile dla $1"], [/^(?:ile (?:to|jest)(?: jest)? )?(\d+(?:,\d+)?) ?(?:%|procent) (?:rabatu|znizki|taniej) (?:od|na|z|przy) /, "$1 prozent rabatt auf "], [/^(?:ile (?:to|jest)(?: jest)? )?(\d+(?:,\d+)?) ?(?:%|procent) (?:z|ze|od) /, "$1 prozent von "], [/^(?:ile|jaki) (?:procent|procentem) (?:to|jest|stanowi) (.+?) (?:z|ze|od) (.+)$/, "wie viel prozent sind $1 von $2"], [/^jakim procentem (?:liczby )?(.+?) jest (.+)$/, "wie viel prozent sind $2 von $1"], [/^podziel (.+) (?:przez|na) (.+)$/, "$1 durch $2"], [/(?:miedzy|od) (\d+) (?:a|i|do) (\d+)$/, "zwischen $1 und $2"]],
+      tr: {
+        ile: "wie viel", "ile to": "wie viel ist", "ile jest": "wie viel ist", "ile to jest": "wie viel ist", "ile bedzie": "wie viel ist", co: "was", "co to jest": "was ist", i: "und", jest: "ist", to: "ist", "to jest": "ist", sa: "sind", daje: "macht", oblicz: "berechne", policz: "berechne", przelicz: "", zamien: "", ma: "", maja: "",
+        mi: "", prosze: "", dokladnie: "", okolo: "", potrzebuje: "brauche ich", potrzeba: "brauche ich", trzeba: "brauche ich", "mam ugotowac": "koche ich", ugotowac: "koche ich", gotowac: "koche ich", wziac: "nehme ich", ja: "ich",
+        jeden: "ein", jedna: "ein", jedno: "ein", poltora: "1.5", poltorej: "1.5", "cwierc": "0.25", w: "in", we: "in", na: "in", z: "von", ze: "von", od: "von", dla: "fur", "przy": "auf", potem: "dann",
+        razy: "mal", "pomnozone przez": "mal", "podzielone przez": "durch", "podzielic przez": "durch", "dzielone przez": "durch", "dzielone na": "durch", plus: "plus", dodac: "plus", minus: "minus", odjac: "minus", "do potegi": "hoch", "do kwadratu": "zum quadrat", "do szescianu": "hoch 3", "pierwiastek z": "wurzel aus", "pierwiastek ze": "wurzel aus", "pierwiastek kwadratowy z": "wurzel aus", "pierwiastek kwadratowy ze": "wurzel aus",
+        procent: "prozent", procentow: "prozent", procenty: "prozent", rabatu: "rabatt", znizki: "rabatt", rabat: "rabatt", znizka: "rabatt",
+        osob: "personen", osoby: "personen", osoba: "person", osobe: "person", ludzi: "personen", gosci: "gaste", porcji: "portionen", porcje: "portionen", doroslych: "erwachsene",
+        ryzu: "reis", ryz: "reis", makaronu: "nudeln", makaron: "nudeln", spaghetti: "spaghetti", ziemniakow: "kartoffeln", ziemniaki: "kartoffeln", kartofli: "kartoffeln", miesa: "fleisch", mieso: "fleisch", "miesa na grilla": "grillfleisch", "miesa na grill": "grillfleisch", warzyw: "gemuse", warzywa: "gemuse", "salatki makaronowej": "nudelsalat", "salatki ziemniaczanej": "kartoffelsalat", salaty: "blattsalat", salatki: "blattsalat", zupy: "suppe", zupa: "suppe",
+        cukru: "zucker", cukier: "zucker", maki: "mehl", maka: "mehl", masla: "butter", maslo: "butter", oleju: "ol", olej: "ol", oliwy: "ol", soli: "salz", sol: "salz", waza: "wiegen", wazy: "wiegt",
+        "orzel czy reszka": "kopf oder zahl", "orzel reszka": "kopf oder zahl", "rzuc moneta": "wirf eine munze", "rzuc kostka": "wurfel", "rzut kostka": "wurfel", kostka: "wurfel", wybierz: "wahle", podaj: "gib mir", "podaj mi": "gib mir", powiedz: "sag mir", liczbe: "zahl", liczba: "zahl", numer: "zahl"
+      },
+      un: {
+        mm: ["milimetr", "milimetrów", "mm|milimetr(?:y|ow|a|ach)?", "milimetry", "milimetra"], cm: ["centymetr", "centymetrów", "cm|centymetr(?:y|ow|a|ach)?", "centymetry", "centymetra"], m: ["metr", "metrów", "m|metr(?:y|ow|a|ach)?", "metry", "metra"], km: ["kilometr", "kilometrów", "km|kilometr(?:y|ow|a|ach)?", "kilometry", "kilometra"], zoll: ["cal", "cali", "cal(?:e|i|a|ach)?", "cale", "cala"], fuss: ["stopa", "stóp", "stop(?:a|y|ach)?|ft", "stopy", "stopy"], yard: ["jard", "jardów", "jard(?:y|ow|a|ach)?", "jardy", "jarda"], meile: ["mila", "mil", "mil(?:a|e|i|ach)?", "mile", "mili"], seemeile: ["mila morska", "mil morskich", "mil(?:a|e|i)? morsk(?:a|ie|ich|iej)", "mile morskie", "mili morskiej"],
+        mg: ["miligram", "miligramów", "mg|miligram(?:y|ow|a|ach)?", "miligramy", "miligrama"], g: ["gram", "gramów", "g|gr|gram(?:y|ow|a|ach)?", "gramy", "grama"], kg: ["kilogram", "kilogramów", "kg|kilo|kilogram(?:y|ow|a|ach)?", "kilogramy", "kilograma"], tonne: ["tona", "ton", "ton(?:a|y|ach)?", "tony", "tony"], lbs: ["funt", "funtów", "funt(?:y|ow|a|ach)?|lbs?", "funty", "funta"], unze: ["uncja", "uncji", "uncj(?:a|e|i|ach)|oz", "uncje", "uncji"],
+        ml: ["mililitr", "mililitrów", "ml|mililitr(?:y|ow|a|ach)?", "mililitry", "mililitra"], cl: ["centylitr", "centylitrów", "cl|centylitr(?:y|ow|a|ach)?", "centylitry", "centylitra"], dl: ["decylitr", "decylitrów", "dl|decylitr(?:y|ow|a|ach)?", "decylitry", "decylitra"], l: ["litr", "litrów", "l|litr(?:y|ow|a|ach)?", "litry", "litra"], m3: ["metr sześcienny", "metrów sześciennych", "m3|metr(?:y|ow|a|ach)? szescienn(?:y|e|ych|ego)", "metry sześcienne", "metra sześciennego"], el: ["łyżka", "łyżek", "lyz(?:ka|ki|ek|kach)(?: stolow(?:a|e|ych))?", "łyżki", "łyżki"], tl: ["łyżeczka", "łyżeczek", "lyzecz(?:ka|ki|ek|kach)", "łyżeczki", "łyżeczki"], tasse: ["szklanka", "szklanek", "szklan(?:ka|ki|ek|kach|ke)|filizan(?:ka|ki|ek)", "szklanki", "szklanki"], gallone: ["galon (USA)", "galonów (USA)", "galon(?:y|ow|a|ach)?", "galony (USA)", "galona (USA)"],
+        m2: ["metr kwadratowy", "metrów kwadratowych", "m2|metr(?:y|ow|a|ach)? kwadratow(?:y|e|ych|ego)", "metry kwadratowe", "metra kwadratowego"], ha: ["hektar", "hektarów", "ha|hektar(?:y|ow|a|ach)?", "hektary", "hektara"], km2: ["kilometr kwadratowy", "kilometrów kwadratowych", "km2|kilometr(?:y|ow|a|ach)? kwadratow(?:y|e|ych|ego)", "kilometry kwadratowe", "kilometra kwadratowego"],
+        sekunde: ["sekunda", "sekund", "sekund(?:a|y|ach)?|sek", "sekundy", "sekundy"], minute: ["minuta", "minut", "minut(?:a|y|ach)?|min", "minuty", "minuty"], stunde: ["godzina", "godzin", "godzin(?:a|y|ach|e)?", "godziny", "godziny"], tag: ["dzień", "dni", "dzien|dni|dniach|dnia", "dni", "dnia"], woche: ["tydzień", "tygodni", "tydzien|tygodni(?:e|a|ach)?", "tygodnie", "tygodnia"], monat: ["miesiąc", "miesięcy", "miesi(?:ac|ace|ecy|aca|acach)", "miesiące", "miesiąca"], jahr: ["rok", "lat", "rok|lata|lat|roku|latach", "lata", "roku"],
+        mb: ["megabajt", "megabajtów", "mb|megabajt(?:y|ow|a|ach)?|mega", "megabajty", "megabajta"], gb: ["gigabajt", "gigabajtów", "gb|gigabajt(?:y|ow|a|ach)?|giga", "gigabajty", "gigabajta"], tb: ["terabajt", "terabajtów", "tb|terabajt(?:y|ow|a|ach)?", "terabajty", "terabajta"], "km h": ["km/h", "km/h", "km h|kmh|km/h|kilometr(?:y|ow|a)? na godzine"], mph: ["mila na godzinę", "mil na godzinę", "mph|mil(?:a|e|i)? na godzine", "mile na godzinę", "mili na godzinę"], "m s": ["metr na sekundę", "metrów na sekundę", "m/s|metr(?:y|ow|a)? na sekunde", "metry na sekundę", "metra na sekundę"],
+        kcal: ["kaloria", "kalorii", "kcal|kalori(?:a|e|i|ach)", "kalorie", "kalorii"], kj: ["kilodżul", "kilodżuli", "kj|kilodzul(?:e|i|a|ach)?", "kilodżule", "kilodżula"], kw: ["kilowat", "kilowatów", "kw|kilowat(?:y|ow|a|ach)?", "kilowaty", "kilowata"], ps: ["koń mechaniczny", "koni mechanicznych", "km mocy|kon(?:ie|i)? mechaniczn(?:y|e|ych)|kon(?:ie|i)", "konie mechaniczne", "konia mechanicznego"], "grad celsius": ["stopień Celsjusza", "stopni Celsjusza", "(?:(?:stopni(?:e|a|ach)?|stopien|grad) )?(?:celsjusza|celsius|c)", "stopnie Celsjusza", "stopnia Celsjusza"], "grad fahrenheit": ["stopień Fahrenheita", "stopni Fahrenheita", "(?:(?:stopni(?:e|a|ach)?|stopien|grad) )?(?:fahrenheita|fahrenheit|f)", "stopnie Fahrenheita", "stopnia Fahrenheita"]
+      },
+      rootT: "Pierwiastek z {a} to {b}.", pctOf: "{p} procent z {a} to {b}.", pctUp: "{a} plus {p} procent to {b}.", pctDown: "{a} minus {p} procent to {b}. Oszczędzasz {c}.", pctIs: "{a} to {p} procent z {b}.",
+      perT: "Na {n} osób około {a}.", scale: "Na {n} osób potrzebujesz: {a}.", spoonT: "{a} to około {b} g.", fuel: "To około {a} l na 100 kilometrów.",
+      per: { reis: "suchego ryżu jako dodatek", nudeln: "suchego makaronu jako danie główne", spaghetti: "suchego spaghetti jako danie główne", kartoffeln: "ziemniaków jako dodatek", fleisch: "mięsa bez kości", grillfleisch: "mięsa", gemuse: "warzyw jako dodatek", nudelsalat: "sałatki makaronowej", kartoffelsalat: "sałatki ziemniaczanej", blattsalat: "zielonej sałaty jako dodatek", suppe: "zupy jako danie główne" },
+      spoon: { zucker: "cukru", mehl: "mąki", butter: "masła", ol: "oleju", salz: "soli" },
+      to: " do ", kilo: " kg", gram: " g", litre: " l", ml: " ml", coin: ["Orzeł!", "Reszka!"], dieT: "Wypadło: {n}.", randT: "Wybieram {n}."
     }
   };
   Object.keys(MORE).forEach(function (l) {
     var M = MORE[l], X = Object.create(L.de), map = {}, rx = [], k;
     ["dec", "loc", "and", "is", "is1", "about", "equals", "num", "rx", "rootT", "pctOf", "pctUp", "pctDown", "pctIs", "perT", "scale", "ofT", "spoonT", "fuel", "to", "kilo", "gram", "litre", "ml", "coin", "dieT", "randT"].forEach(function (f) { if (M[f] !== undefined) X[f] = M[f]; });
-    X.units = L.de.units.map(function (u) { var g = M.un[u[4].split("|")[0]]; return g ? [u[0], u[1], g[0], g[1], u[4]] : null; }).filter(Boolean);
+    X.units = L.de.units.map(function (u) { var g = M.un[u[4].split("|")[0]]; return g ? [u[0], u[1], g[0], g[1], u[4], g[3], g[4]] : null; }).filter(Boolean);
     X.per = {}; for (k in M.per) X.per[k] = [L.de.per[k][0], L.de.per[k][1], M.per[k], L.de.per[k][3]];
     X.spoon = {}; for (k in L.de.spoon) { var w = k.split(" ")[1]; X.spoon[k] = [L.de.spoon[k][0], M.spoon[w]]; }
     X.cur = M.cur.map(function (c) { return [new RegExp("(^|[^\\p{L}])(?:" + c[0] + ")(?![\\p{L}])", "gu"), c[1]]; });
@@ -284,7 +315,7 @@
   function lang() { return typeof LANG !== "undefined" ? LANG : "de"; }
   // klein, ohne Akzente; Zahlen, Rechenzeichen und Prozent bleiben stehen
   function norm(t) {
-    return String(t || "").toLowerCase().replace(/[¿¡]/g, "").replace(/ß/g, "ss").replace(/ς/g, "σ").replace(/œ/g, "oe").replace(/½/g, " 0.5 ").replace(/¼/g, " 0.25 ").replace(/¾/g, " 0.75 ").replace(/²/g, "2").replace(/³/g, "3").replace(/°/g, " grad ")
+    return String(t || "").toLowerCase().replace(/[¿¡]/g, "").replace(/ß/g, "ss").replace(/ς/g, "σ").replace(/œ/g, "oe").replace(/ł/g, "l").replace(/ı/g, "i").replace(/½/g, " 0.5 ").replace(/¼/g, " 0.25 ").replace(/¾/g, " 0.75 ").replace(/²/g, "2").replace(/³/g, "3").replace(/°/g, " grad ")
       .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[×✕]/g, "*").replace(/÷/g, "/").replace(/[–—−]/g, "-").replace(/[?!¿¡„“"”;]+/g, " ").replace(/[.,:]+(?=\s|$)/g, " ").replace(/\s+/g, " ").trim();
   }
   // "1.500,5" / "1,500.5" -> 1500.5
@@ -321,7 +352,10 @@
     all.sort(function (a, b) { return b[0].length - a[0].length; });
     return (unitRx[l] = { map: all, rx: new RegExp("(^|[^\\p{L}\\d])((?:" + NUM + ") ?)?(" + all.map(function (x) { return x[0].replace(/ /g, "[ /]"); }).join("|") + ")(?![\\p{L}\\d])", "gu") });
   }
-  function name(u, n) { return n === 1 ? u[2] : u[3]; }
+  function name(u, n) { // Polnisch: 1 metr, 2 metry, 5 metrów, 1,5 metra
+    if (u[5] && n !== 1) return n % 1 ? u[6] : n % 10 >= 2 && n % 10 <= 4 && !(n % 100 >= 12 && n % 100 <= 14) ? u[5] : u[3];
+    return n === 1 ? u[2] : u[3];
+  }
 
   // ---------- Einheiten ----------
   function units(s, X, l, loose) {

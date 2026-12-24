@@ -1,0 +1,151 @@
+1 Co to jest heylivo?
+~ heylivo co to | do czego służy heylivo | co robi ta aplikacja
+= heylivo pamięta twoje terminy, na przykład dowód osobisty, przegląd auta, umowy i wizyty u lekarza. Livo przypomni ci w porę na telefonie.
+
+2 Jak działa heylivo?
+~ jak używać heylivo | obsługa aplikacji | instrukcja heylivo
+= Powiedz lub wpisz termin, na przykład: „Dentysta 3 listopada o 10”. Wszystko szybko sprawdzasz i zapisujesz. Livo odezwie się w porę.
+
+3 Jaka jest różnica między Hey Livo a Zapytaj Livo?
+~ Hey Livo czy Zapytaj Livo | po co jest Zapytaj Livo | co robi Hey Livo
+= W „Hey Livo” dodajesz terminy. W „Zapytaj Livo” zadajesz pytania, na przykład co cię czeka w tym tygodniu.
+
+5 Jak skontaktować się z pomocą?
+~ kontakt z heylivo | pomoc techniczna aplikacji | mail do heylivo | obsługa klienta
+= Napisz do nas e-mail na hallo@heylivo.com.
+
+6 W jakich językach jest heylivo?
+~ języki aplikacji | czy mogę zmienić język | czy Livo mówi po angielsku
+= W dziesięciu: niemieckim, angielskim, greckim, hiszpańskim, francuskim, włoskim, niderlandzkim, polskim, portugalskim i tureckim.
+
+7 Czy heylivo jest za darmo?
+~ ile kosztuje heylivo | heylivo za darmo | płatna aplikacja
+= Możesz testować heylivo za darmo przez 30 dni. Potem Livo Plus kosztuje 11,99 € za cały rok. To nie jest abonament.
+
+8 Ile kosztuje Livo Plus?
+~ cena Livo Plus | ile płaci się za Plus | koszt wersji Plus
+= 11,99 € za rok, z podatkiem VAT. To mniej niż 1 € miesięcznie. Płacisz raz, nic się samo nie przedłuża.
+
+9 Kiedy zaczyna się okres próbny?
+~ start darmowego miesiąca | okres próbny heylivo | od kiedy liczy się 30 dni
+= Od twojego pierwszego zapisanego terminu. Od tej chwili masz 30 dni.
+
+10 Co się dzieje po okresie próbnym?
+~ koniec okresu próbnego | czy moje terminy znikną po 30 dniach | okres próbny minął
+= Twoje terminy zostają. Możesz je oglądać i usuwać. Do dodawania, zmian i przypomnień potrzebujesz wtedy Livo Plus.
+
+11 Co zawiera Livo Plus?
+~ co daje Plus | funkcje Livo Plus | co mam w wersji Plus
+= Terminy bez limitu, przypomnienia na telefon, dodawanie głosem, widok całego roku i twoje terminy we własnym kalendarzu.
+
+12 Czy Livo Plus przedłuża się automatycznie?
+~ automatyczne przedłużenie Livo Plus | czy Plus to abonament | czy co rok pobierze pieniądze
+= Nie. Płacisz raz za rok i potem sam decydujesz, czy chcesz przedłużyć.
+
+13 Jak wypowiedzieć Livo Plus?
+~ zrezygnować z Livo Plus | wypowiedzenie Plus | zakończyć subskrypcję heylivo
+= Nie musisz niczego wypowiadać. Livo Plus kończy się po roku samo.
+
+14 Jak kupić Livo Plus?
+~ kupno Livo Plus | płatność w aplikacji | włączyć Plus
+= Stuknij w aplikacji „Plus” i najpierw zabezpiecz konto swoim adresem e-mail. Płacisz bezpiecznie przez Stripe.
+
+15 Czy mogę zwrócić Livo Plus?
+~ zwrot pieniędzy za Livo Plus | odstąpić od zakupu Plus | oddać Livo Plus
+= Tak, w ciągu 14 dni od zakupu i bez podania powodu. Napisz na hallo@heylivo.com. Dostaniesz pieniądze z powrotem.
+
+16 Czy mogę przedłużyć Livo Plus przed końcem?
+~ wcześniej przedłużyć Plus | kolejny rok Livo Plus | dokupić rok Plus
+= Tak. Nowy rok zaczyna się dopiero, gdy skończy się obecny. Nie tracisz ani jednego dnia.
+
+17 Czy do testów potrzebuję karty płatniczej?
+~ testować bez karty | karta kredytowa heylivo | czy muszę podać kartę
+= Nie. Testujesz 30 dni bez karty i bez rejestracji.
+
+18 Czy potrzebuję konta?
+~ używać heylivo bez konta | czy muszę się rejestrować | rejestracja w heylivo
+= Nie, możesz zacząć od razu. Tylko dla Livo Plus i drugiego urządzenia zabezpieczasz konto swoim adresem e-mail.
+
+19 Jak zabezpieczyć konto?
+~ zabezpieczyć konto w heylivo | konto z adresem e-mail | kod na maila
+= Stuknij w aplikacji „Zabezpiecz konto” i podaj swój adres e-mail. Dostaniesz kod. Hasło nie jest potrzebne.
+
+20 Nie pamiętam hasła do heylivo
+~ zapomniane hasło heylivo | reset hasła heylivo | nie mogę się zalogować do heylivo
+= W heylivo nie ma haseł. Stuknij „Zaloguj się” i podaj swój adres e-mail. Dostaniesz wtedy kod.
+
+21 Czy mogę używać heylivo na kilku urządzeniach?
+~ heylivo na dwóch telefonach | heylivo na tablecie | to samo konto na drugim urządzeniu
+= Tak. Zabezpiecz konto na pierwszym urządzeniu. Na drugim stuknij „Zaloguj się” i podaj ten sam adres e-mail.
+
+22 Mam nowy telefon, co mam zrobić?
+~ przenieść heylivo na nowy telefon | zmiana telefonu | terminy na nowym telefonie
+= Otwórz heylivo na nowym telefonie, stuknij „Zaloguj się” i podaj swój adres e-mail. Działa to tylko, jeśli konto było wcześniej zabezpieczone.
+
+23 Co się stanie, gdy usunę dane przeglądarki?
+~ wyczyścić pamięć przeglądarki | usunąć ciasteczka | historia przeglądarki skasowana
+= Z zabezpieczonym kontem po prostu logujesz się ponownie. Bez zabezpieczonego konta twoje terminy przepadną.
+
+24 Jak usunąć konto heylivo?
+~ skasować konto heylivo | usunąć moje dane | likwidacja konta
+= Napisz na hallo@heylivo.com, najlepiej z adresu e-mail swojego konta. Pojedyncze terminy usuniesz sam w aplikacji.
+
+25 Jak się wylogować?
+~ wylogować z heylivo | wylogowanie | opuścić konto na tym urządzeniu
+= Stuknij w aplikacji „Konto”, a potem „Wyloguj się na tym urządzeniu”. Twoje terminy zostają zapisane na koncie.
+
+26 Czy heylivo jest na iPhone’a?
+~ heylivo na iPhonie | aplikacja na iOS | dodać heylivo do ekranu początkowego
+= Tak. Otwórz heylivo.com w Safari, stuknij „Udostępnij”, a potem „Do ekranu początkowego”. Wtedy przyjdą też przypomnienia.
+
+27 Czy heylivo jest na Androida?
+~ heylivo na Androidzie | heylivo w Google Play | aplikacja na Samsunga
+= Tak. Otwórz heylivo.com w Chrome, stuknij trzy kropki, a potem „Zainstaluj aplikację”. Aplikacja w Google Play jest w przygotowaniu.
+
+28 Gdzie mogę pobrać heylivo?
+~ pobrać heylivo | zainstalować heylivo | ściągnąć aplikację
+= Nie musisz nic pobierać. heylivo działa prosto w przeglądarce na heylivo.com.
+
+29 Dlaczego nie dostaję przypomnień?
+~ przypomnienia nie przychodzą | brak powiadomień | Livo się nie odzywa
+= Sprawdź, czy przypomnienia w aplikacji są włączone i czy telefon pozwala na powiadomienia. Na iPhonie heylivo musi być na ekranie początkowym.
+
+30 Czy heylivo działa bez internetu?
+~ heylivo offline | aplikacja bez sieci | czy potrzebuję internetu do heylivo
+= Nie, do otwierania i zapisywania potrzebujesz internetu.
+
+31 Dlaczego nie działa wprowadzanie głosem?
+~ mikrofon nie działa w heylivo | Livo mnie nie słyszy | nagrywanie głosu nie działa
+= Zezwól przeglądarce na mikrofon. Jeśli nadal nie działa, po prostu wpisz zdanie.
+
+32 Jak udostępnić termin?
+~ wysłać termin komuś | przypomnienie przez WhatsApp | podzielić się terminem
+= Otwórz przypomnienie i stuknij „Udostępnij”. Możesz je wysłać na przykład przez WhatsApp lub Viber. Odbiorca nie musi się rejestrować.
+
+33 Jak połączyć heylivo z moim kalendarzem?
+~ heylivo w Google Kalendarzu | synchronizacja kalendarza | terminy w Outlooku
+= Z Livo Plus: stuknij w aplikacji „Kalendarz” i wybierz Google, iPhone lub Outlook. Nowe terminy dochodzą same.
+
+34 Dlaczego nowego terminu nie ma w Google Kalendarzu?
+~ brakuje terminu w Google Kalendarzu | kalendarz się nie odświeża | opóźnienie w kalendarzu
+= Google i Outlook pobierają nowe terminy tylko raz lub dwa razy dziennie. Może to więc chwilę potrwać.
+
+35 Czy moje dane w heylivo są bezpieczne?
+~ bezpieczeństwo danych | ochrona danych heylivo | kto widzi moje terminy
+= Twoje terminy leżą na serwerach w UE i widzisz je tylko ty. Wszystkie połączenia są szyfrowane. Nie sprzedajemy danych.
+
+36 Czy w heylivo są reklamy?
+~ reklamy w aplikacji | czy heylivo mnie śledzi | śledzenie w heylivo
+= Nie. Nie ma reklam ani śledzenia.
+
+37 Czy Livo ciągle słucha?
+~ czy Livo mnie podsłuchuje | czy mikrofon jest zawsze włączony | podsłuch w aplikacji
+= Nie. Livo słucha tylko wtedy, gdy stukniesz mikrofon. Mowę na tekst zamienia twoja przeglądarka.
+
+38 Gdzie są zapisane moje dane?
+~ gdzie są serwery | miejsce przechowywania danych | gdzie leżą moje terminy
+= W bazie danych w Irlandii, czyli w UE.
+
+140 Ile terminów mogę zapisać w heylivo?
+~ limit terminów | maksymalna liczba przypomnień | ile wpisów w aplikacji
+= Ile chcesz. Dotyczy to okresu próbnego i Livo Plus.

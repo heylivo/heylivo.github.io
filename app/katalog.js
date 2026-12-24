@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 45; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 46; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -243,6 +243,43 @@
       never: /(^| )(feestdag|feestdagen|vrije dag)( |$)|^(en )?(in|op) \S+( \S+)?$|(^| )(hoe laat is het|tijdzone|tijdverschil|wat voor weer|hoe (is|wordt) het weer|regent het|gaat het regenen|hoe (warm|koud) (is|wordt)|hoeveel is \d+)( |$)/,
       asks: /^(hoe|wat|wanneer|waar|waarom|welke?|wie|mag|kan|kun|moet|is|zijn|heeft|helpt|hoeveel|hoelang) ./,
       next: /^((en|of|maar)( (hoe zit het met|wat is er met|bij|voor|met|in|op))?|hoe zit het met|wat dacht je van)( |$)|^(?=hoe |wanneer )/
+    },
+    pl: {
+      stop: "co kto jak gdzie skad dokad kiedy dlaczego czemu czym czego komu kogo jaki jaka jakie jakiego jakiej jakim jakich ktory ktora ktore ktorego ktorej ktorym ktorych ile iloma czy jest sa byl byla bylo byly bylem bylam byc bedzie beda bede jestem jestes ma maja mam masz mamy mial miala moze moga moge mozesz mozemy mozna musze musi musisz musimy trzeba nalezy powinienem powinnam powinien powinna powinno powinny chce chcesz chcialbym chcialabym wolno sie siebie sobie soba w we z ze za na do od ode o u dla przy po pod nad przed przez bez miedzy i a oraz lub albo ani ale wiec bo zeby aby gdy jesli jezeli jako niz tak nie ja ty on ona ono my wy oni one mi mnie mna ciebie cie ci tobie toba jego jej ich im go mu nam nas nami wam was moj moja moje mojego mojej mojemu moim moich moimi mojemu twoj twoja twoje twojego nasz nasza nasze naszego naszej to ta te ten tego tej temu tym tych tymi ta tam tu tutaj ten jeszcze juz tez takze tylko zawsze bardzo dosc najlepiej najlepszy najlepsza najlepsze dobrze lepiej dokladnie okolo mniej wiecej wiecej wlasciwie prosze livo hej czesc powiedz raz teraz robic robi robie zrobic zrobie zrobi robi zrobilem zrobilam kazdy kazda kazde wszystko wszystkie wszystkich rok roku lat lata dzien dni dnia godzina godziny godzin minuta minuty minut trwa trwaja zostaje dostac dostane dostaje potrzebuje potrzeba potrzebny potrzebna potrzebne potrzebuja app aplikacja heylivo co wtedy no",
+      weak: "pozbyc pozbede pozbylem jesc jem je zjesc pic miesiac miesiace miesiecy miesiacu gotowy gotowe pomaga pomoc pomoze zle nowy nowa nowe dac daje znalezc szybko dzis dzisiaj osoba osob osobe ludzie ludzi kuchnia kuchni pokoj dom domu domowy",
+      common: "cos inny inna inne inaczej zaczac zaczyna widocznie wkrotce przyniesc myslec mysle wyraznie zewnatrz naprawde zwyczajnie czasem czasami wreszcie najpierw pierwszy ostatni ostatnia dosyc wystarczy caly cala cale prawdopodobnie normalny normalne wierze samo duzy duza duze brzydki slyszec gdzies ktos zepsuty zepsul zepsula zepsulo wiem wiedziec dziala dzialac maly mala male troche dziwny dziwne niestety oczywiscie ladny ladne nigdy nikt nagle probowac probowalem problem problemu regularnie spokojnie rzecz rzeczy gorzej trudno widziec widze pozno ciagle mocno zadbac szukac szukam rada rady porada pomysl pomysly sposob forma calkiem wlozyc sens natychmiast przestac przestaje pelny pelna prawie razem mezczyzna kobieta przyjaciel przyjaciolka odrazu strasznie",
+      same: ["kosztuje koszt koszty kosztowac cena ceny zaplacic place drogi drogo oplata", "darmowy bezplatny gratis darmo bezplatnie", "telefon komorka smartfon smartphone komorke komorki", "komputer laptop pc", "wymienic wymiana wymieniac zmienic zmieniac zmiana", "czyscic wyczyscic czyszczenie czyszcze myc umyc mycie sprzatac posprzatac prac wyprac pranie", "sprawdzic sprawdzac kontrola sprawdzam", "przypomnienie przypomnienia powiadomienie powiadomienia przypomniec", "usunac usuwac skasowac kasowac usuniecie", "rozmrozic rozmrazac rozmrazanie", "konto konta", "paragon rachunek kwit", "smierdzi smrod zapach pachnie smierdza", "przeprowadzka przeprowadzic przeprowadzam", "skradziony ukradli kradziez ukradziony skradli", "kot kota koty kotu kotem kotka kociak", "pies psa psy psu psem psow piesek szczeniak", "portfel portmonetka", "szef pracodawca", "pensja wyplata zarobki", "zwolnienie zwolniony", "praca prace pracy robota", "toaleta wc ubikacja kibel sedes", "telewizor tv telewizja", "rower roweru", "kanapa sofa", "smieci odpady", "dziecko dzieci dziecka dziecku dzieciom syn corka", "niemowle noworodek niemowlaka niemowlecia bobas", "bol boli bola", "lekarz lekarza doktor", "mieszkanie mieszkania", "urlop wakacje podroz", "auto samochod samochodu auta", "internet wifi", "ziemniak ziemniaki kartofle", "lodowka lodowce lodowki", "zamrazarka zamrazalnik zamrazarce", "zamrozic mrozic zamrazac mrozenie zamrozenie", "wypowiedziec wypowiedzenie rezygnacja zrezygnowac", "opuchlizna opuchniety spuchniety spuchlo", "ukasic ukaszenie uzadlic uzadlenie uzadlila ugryzl ugryzla", "plama plamy plame", "plesn plesni splesnialy splesniala", "jajko jajka jajek jajko jajeczko", "przechowywac przechowuje przechowywanie trzymac", "pralka pralki pralce pralke", "zmywarka zmywarki zmywarce", "upiec piec pieczenie pieke", "ugotowac gotowac gotowanie gotuje", "swieto swieta swiat", "swieca swiece", "noga nogi noge nodze", "reka rece reki rak", "ucho uszy ucha", "oko oczy oka", "zab zeby zeba zebow", "kleszcz kleszcza", "chleb chleba", "kwiat kwiaty kwiatow", "dach dachu", "drzewo drzewa", "ksiezyc ksiezyca", "ryba ryby rybe", "mieso miesa miesem", "przepis przepisy", "zgubic zgubilem zgubilam zgubiony", "schudnac odchudzac odchudzanie", "zatkany zatkana zatkal zatkala zatkalo zapchany"],
+      end: function (w) { // polnische Beugung: "kawa, kawy, kawę" -> "kaw", "lodówce" -> "lodowk"
+        var m, r = /(?:owaniem|owania|owanie|owaniu|owalem|owalam|ujemy|ujesz|owac|owal|owala|owali|owane|owany|owana|owanych|uje|uja|aniem|ania|anie|aniu|eniem|enia|enie|eniu|alem|alam|ilem|ilam|ylem|ylam|asz|esz|isz|ysz|amy|emy|imy|acie|ecie|icie|aja|aje|ac|ec|ic|yc|ala|alo|ila|ilo|ili|yla|ylo|iami|iach|iego|iemu|ami|ach|owi|owie|ego|emu|ymi|imi|ych|ich|iej|iow|iom|iem|ej|ow|om|em|ym|im|ie|ia|iu|ii|io|a|e|i|o|u|y)$/;
+        if (w.length < 4) return w;
+        if ((m = /^(..+)ek$/.exec(w)) && w.length > 4) return m[1] + "k";
+        for (var i = 1; i < 8; i++) { m = w.slice(i + 2); if (m && r.test(m) && r.exec(m)[0] === m) { w = w.slice(0, i + 2) + (/^i/.test(m) ? "'" : ""); break; } }
+        return w.replace(/(..)ci?'$/, "$1t").replace(/'/, "").replace(/dz$/, "d").replace(/rz$/, "r").replace(/sz$/, "s").replace(/cz$/, "k").replace(/c$/, "k");
+      },
+      type: {
+        often: /(^| )(jak czesto|co ile|ile razy)( |$)/,
+        keep: /(^| )(waznosc|trwalosc|przechowywac|przechowuje|przechowac|trzymac|swiez\S*|wytrzyma|mozna trzymac)( |$)/,
+        long: /(^| )(jak dlugo|ile (minut|godzin|czasu)|ile trwa|ile sie (gotuje|piecze)|ile gotowac|ile piec)( |$)/,
+        mins: /(^| )(ile minut|ile godzin|(jak dlugo|ile) .*(gotowac|gotuje|gotuja|piec|piecze|pieka|smazyc|smaza|dusic))( |$)/,
+        bad: /(^| )(jeszcze dobr\S*|zepsut\S*|po terminie|przeterminowan\S*|splesnial\S*|plesn\S*|popsut\S*|nadaje sie|nadaja sie|jeszcze zjesc)( |$)/,
+        when: /(^| )(kiedy|o ktorej|w ktorym miesiacu|w jakim miesiacu|jak wczesnie|na ile przed|ile wczesniej|najlepsza pora)( |$)/,
+        much: /(^| )(ile|ilosc|jaka ilosc)( |$)/,
+        warm: /(^| )(stopni\S*|temperatur\S*|cieplo|goraco|zimno)( |$)/,
+        cost: /(^| )(kosztuje|kosztuja|koszt\S*|cena|ceny|drogi\S*|zaplacic|place|oplata)( |$)/,
+        where: /(^| )(gdzie|dokad|skad)( |$)/,
+        size: /(^| )(jak (star\S*|duz\S*|ciezk\S*|wysok\S*|daleko|gleboki\S*|szybk\S*)|ile (ma lat|wazy|mierzy))( |$)/,
+        who: /(^| )(kto|kogo|czyj\S*)( |$)/,
+        may: /(^| )(czy mozna|czy moge|czy wolno|wolno|dozwolon\S*|zabronion\S*|trujac\S*|szkodliw\S*|legaln\S*)( |$)/
+      },
+      mine: /(^| )(moj|moja|moje|mojego|mojej|moim|moich|nasz|nasza|nasze|mam)( |$)/,
+      howto: /^(jak (?!dlugo|czesto|star|duz|daleko|pozno)|dlaczego |czemu |co (robic|zrobic|moge|mam|pomaga|oznacza|ubrac|napisac|wziac|powinienem|powinnam) |czy (moge|mozna|musze|trzeba|wolno) |czym |gdzie |jaki\S* )|(^| )co (robic|mam robic|zrobic)$/,
+      fact: /^(kiedy|w ktorym roku) (jest|sa|zaczyna|konczy|wypada|byl|byla|bylo|byly|powstal\S*|upadl) (?!.*(^| )(moj|moja|moje|nasz|nasza|nasze)( |$))|^ile lat (ma|maja) (?!moj|nasz)/, plain: /^(kto|co|dlaczego|jak|jak czesto|czy) /,
+      back: /wypowied|rezygn|odwol|zwrot|anul|odstap|wymien/,
+      own: /^kto .*(dzis|dzisiaj|jutro|teraz|w tym tygodniu)( |$)|^kiedy (mam|musze|mialem|mialam|jade|lece|pracuje|ide|wyjezdzam)( |$)|^kiedy (jest|sa|wygasa|wygasaja|konczy|zaczyna|bylo|byl|byla|uplywa|mija) |^ile .*(mi zostalo|jeszcze mam|zostalo mi)|^ile (dni|tygodni|miesiecy|godzin|minut|czasu|nocy|dnia) (jeszcze|do|zostalo|pozostalo) |^ile lat (ma|mam) (moj|moja|moje|nasz)?|^jak dlugo .*(jeszcze|do)( |$)/,
+      app: /(^| )(livo|heylivo|aplikacj\S*)( |$)/,
+      never: /(^| )(dzien wolny|dni wolne|dni ustawowo|dzien ustawowo)( |$)|^(a |i )?(w|we|na) \S+( \S+)?$|(^| )(ktora (jest )?godzina|strefa czasowa|roznica czasu|jaka (jest |bedzie )?pogoda|czy (pada|bedzie padac)|bedzie padac|jak (cieplo|zimno) (jest|bedzie)|ile (to|jest|to jest) \d+)( |$)/,
+      asks: /^(jak|co|kiedy|gdzie|dlaczego|czemu|jaki\S*|ktor\S*|kto|czy|ile|czym|skad|po co) ./,
+      next: /^((a|i|albo|ale)( (co z|w|na|dla|z|przy|do))?|co z|a co z)( |$)|^(?=jak |kiedy )/
     }
   };
   var data = {}; // Sprache -> { list, words, n }
@@ -258,7 +295,7 @@
   }
   var same = {}, stemmed = {};
   function cut(w, l) {
-    var e = L[l].end, x = w;
+    var e = L[l].end, x = w; if (typeof e === "function") return e(w);
     for (var k = 0; k < 2; k++) { var y = x.replace(e, ""); if (y.length < 4) break; x = y; }
     return x;
   }
@@ -532,8 +569,8 @@
     if (due < t) due = new Date(t.getFullYear() + 1, n - 1, +m[3]);
     return { due: toISO(due), every: 12, everyDays: 0, lead: 7 };
   }
-  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."], nl: ["Dat staat op heylivo.com.", "Dat staat hier: {q}.", "Dat is een algemene tip."] };
-  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."], nl: ["Ik weet het niet zeker. Bedoel je: ‘{q}’", "Anders onthoud ik je vraag en leer ik verder."] };
+  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."], nl: ["Dat staat op heylivo.com.", "Dat staat hier: {q}.", "Dat is een algemene tip."], pl: ["To jest na heylivo.com.", "To jest tutaj: {q}.", "To ogólna wskazówka."] };
+  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."], nl: ["Ik weet het niet zeker. Bedoel je: ‘{q}’", "Anders onthoud ik je vraag en leer ik verder."], pl: ["Nie jestem pewien. Czy chodzi ci o: „{q}”", "W przeciwnym razie zapamiętam twoje pytanie i będę się uczyć."] };
   function give(r) {
     told = r;
     root.livoSource = r.q ? { label: "Quelle: " + r.q, short: r.q, href: r.u || "" } : null;

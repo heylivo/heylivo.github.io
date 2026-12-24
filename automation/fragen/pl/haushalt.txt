@@ -1,0 +1,1163 @@
+50 W ilu stopniach prać ręczniki?
+~ pranie ręczników | temperatura prania ręczników | na ile stopni ręczniki
+= W 60 stopniach. Najpierw spójrz na metkę.
+> Wyprać ręczniki | d7
+# Tipp
+
+51 Jak często zmieniać pościel?
+~ zmiana pościeli | co ile prać pościel | brudna pościel | kiedy zmienić pościel | co ile zmieniać pościel
+= Mniej więcej co dwa tygodnie. Kto mocno się poci lub ma alergię, lepiej niech zmienia co tydzień.
+> Zmienić pościel | d14
+# Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
+
+52 Jak usunąć plamy z czerwonego wina?
+~ wylałem wino na koszulę | wylałam czerwone wino | plama z wina | plama z wina na dywanie | wino na obrusie | rozlałem wino | rozlałam wino
+= Od razu osusz plamę, nie trzyj. Potem spłucz zimną wodą i wkrótce wypierz.
+> Pralnia: dać plamę do sprawdzenia | i2
+# Tipp
+
+53 Jak odkamienić czajnik?
+~ kamień w czajniku | osad w czajniku | czyszczenie czajnika | jak pozbyć się kamienia z czajnika | biały osad w czajniku
+= Wlej wodę z odrobiną kwasku cytrynowego i zostaw na zimno. Potem dobrze wypłucz i raz zagotuj świeżą wodę.
+> Odkamienić czajnik | m2
+# EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
+
+54 Jak prawidłowo wietrzyć?
+~ wietrzenie mieszkania | ile minut wietrzyć zimą | uchylone okno czy otwarte
+= Kilka razy dziennie otwieraj okna na oścież, zamiast je uchylać. Zimą wystarczy około 5 minut.
+> Wietrzyć | d1
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
+
+55 Jaka wilgotność powinna być w mieszkaniu?
+~ wilgotność powietrza | suche powietrze w domu | za wilgotno w pokoju
+= Między 40 a 60 procent. Zimą lepiej mniej niż 50 procent, żeby nie powstała pleśń.
+> Zmierzyć wilgotność powietrza | m1
+# Öko-Test, nach Umweltbundesamt | https://www.oekotest.de/bauen-wohnen/optimal-lueften-im-winter-so-hoch-sollte-die-luftfeuchtigkeit-in-raeumen-sein_11709_1.html
+
+56 Ile stopni powinno być w mieszkaniu?
+~ temperatura w sypialni | temperatura w pokoju | jak ciepło w domu
+= W salonie około 20 stopni, w sypialni co najmniej 16 stopni.
+> Ustawić ogrzewanie | y10-01
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
+
+58 Jak często czyścić okap kuchenny?
+~ filtr okapu | tłusty okap | pochłaniacz kuchenny
+= Metalowy filtr tłuszczu mniej więcej raz w miesiącu. Wiele z nich można myć w zmywarce.
+> Wyczyścić filtr okapu | m1
+# Tipp
+
+59 Jak często wymieniać materac?
+~ nowy materac | stary materac | po ilu latach nowy materac
+= Mniej więcej co 8 do 10 lat.
+> Sprawdzić materac | m12
+# Tipp
+
+83 Jak często czyścić pralkę?
+~ pralka śmierdzi | brudna pralka | umyć pralkę | co zrobić gdy pralka śmierdzi | jak wyczyścić pralkę
+= Mniej więcej raz w miesiącu. Zrób pranie białego w 60 stopniach z proszkiem uniwersalnym. Wytrzyj uszczelkę do sucha, zostaw drzwiczki otwarte i wyczyść filtr.
+> Wyczyścić pralkę | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
+
+84 Jak często myć lodówkę?
+~ czyszczenie lodówki | umyć lodówkę | brudna lodówka
+= Przecieraj ją mniej więcej co 4 tygodnie. Wystarczy ciepła woda z odrobiną płynu do naczyń.
+> Umyć lodówkę | m1
+# Tipp
+
+85 Jak często myć okna?
+~ mycie okien co ile | brudne okna | kiedy myć okna | co ile myje się okna
+= Zwykle wystarczy dwa do czterech razy w roku. Nie myj w pełnym słońcu, bo zostaną smugi.
+> Umyć okna | m3
+# Tipp
+
+86 Kiedy odpowietrzyć kaloryfery?
+~ kaloryfer bulgocze | zimny kaloryfer u góry | odpowietrzanie grzejników
+= Gdy bulgoczą lub u góry są zimne. Najlepiej sprawdź w październiku, a potem spójrz na ciśnienie w instalacji.
+> Odpowietrzyć kaloryfery | y10-01
+# ADAC | https://www.adac.de/rund-ums-haus/energie/spartipps/heizung-entlueften/
+
+87 Jak często wymieniać gąbkę do naczyń?
+~ stara gąbka kuchenna | gąbka do zmywania | śmierdząca gąbka
+= Mniej więcej co tydzień. Po zmywaniu daj jej dobrze wyschnąć.
+> Wymienić gąbkę kuchenną | d7
+# Tipp
+
+151 Jak często czyścić zmywarkę?
+~ zmywarka śmierdzi | czyszczenie zmywarki | umyć zmywarkę
+= Filtr płucz mniej więcej co tydzień. Mniej więcej raz w miesiącu puść ją pustą ze środkiem do zmywarek i w wysokiej temperaturze.
+> Wyczyścić zmywarkę | m1
+# Tipp
+
+152 Jak często sprzątać łazienkę?
+~ mycie łazienki | brudna łazienka | co ile myć łazienkę
+= Raz w tygodniu to dobry rytm. Toaletę i umywalkę śmiało częściej.
+> Posprzątać łazienkę | d7
+# Tipp
+
+153 Jak często odkurzać?
+~ odkurzanie co ile | odkurzanie w tygodniu | ile razy odkurzać
+= Mniej więcej raz lub dwa razy w tygodniu. Ze zwierzętami lub alergią lepiej częściej.
+> Odkurzyć | d7
+# Tipp
+
+154 Jak często prać firanki?
+~ pranie firan | brudne firanki | co ile prać zasłony
+= Mniej więcej raz lub dwa razy w roku. W kuchni lub u palaczy częściej.
+> Wyprać firanki | m6
+# Tipp
+
+155 Jak często prać poduszki i kołdry?
+~ pranie kołdry | pranie poduszki | co ile prać kołdrę
+= Poduszki mniej więcej dwa do trzech razy w roku, kołdry mniej więcej raz w roku. Najpierw spójrz na metkę.
+> Wyprać poduszki i kołdry | m6
+# Tipp
+
+156 Jak odkamienić ekspres do kawy?
+~ kamień w ekspresie | odkamienianie ekspresu | czyszczenie ekspresu do kawy
+= Użyj odkamieniacza, który poleca producent, i potem dobrze przepłucz. Zależnie od wody co jeden do trzech miesięcy.
+> Odkamienić ekspres do kawy | m2
+# Tipp
+
+157 Jak usunąć plamy z kawy?
+~ wylałem kawę na koszulę | wylałam kawę | plama z kawy | jak sprać kawę | plamy po kawie na bluzce
+= Od razu spłucz zimną wodą i osusz. Potem nałóż trochę mydła galasowego, chwilę odczekaj i wypierz.
+> Potraktować plamę jeszcze raz | i1
+# Tipp
+
+158 Jak usunąć tłuste plamy?
+~ plama z oleju | tłusta plama na bluzce | plama z masła | jak sprać olej z ubrania | tłuszcz na spodniach
+= Nałóż na plamę trochę płynu do naczyń, chwilę odczekaj i wypierz.
+> Potraktować plamę jeszcze raz | i1
+# Tipp
+
+159 Jak usunąć plamy z krwi?
+~ krew na ubraniu | krew na prześcieradle | zaplamione krwią | jak sprać krew | krew na materacu
+= Używaj tylko zimnej wody, bo ciepła utrwala plamę. Potem potraktuj mydłem galasowym i wypierz.
+> Potraktować plamę jeszcze raz | i1
+# weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
+
+160 Jak usunąć pleśń w łazience?
+~ grzyb na ścianie | pleśń pod prysznicem | czarne kropki na silikonie | mam pleśń na ścianie | jak pozbyć się pleśni | czarna pleśń w łazience
+= Małe miejsca przetrzyj alkoholem 70- do 80-procentowym, wietrz, bez ognia i papierosów. Gdy powierzchnia przekracza pół metra kwadratowego lub masz alergię, wezwij fachowców.
+> Sprawdzić łazienkę pod kątem pleśni | m1
+# Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
+
+161 Jak często czyścić dywan?
+~ pranie dywanu | brudny dywan | odkurzanie dywanu
+= Odkurzaj mniej więcej raz w tygodniu, a raz w roku wyczyść dokładnie.
+> Wyczyścić dywan | m12
+# Tipp
+
+162 Jak przepchać zatkany odpływ?
+~ zatkany zlew | woda nie spływa | zapchana rura | zatkana umywalka | zatkał się zlew | umywalka się zapchała | ubikacja jest zatkana | zapchana toaleta
+= Najpierw spróbuj przepychaczem i wyczyść syfon. Jeśli to nie pomoże, zadzwoń po hydraulika.
+> Wyczyścić odpływ | m3
+# Tipp
+
+163 Jak często robić przegląd ogrzewania?
+~ przegląd pieca | serwis kotła | konserwacja ogrzewania
+= Z reguły raz w roku, najlepiej latem przed sezonem grzewczym.
+> Zlecić przegląd ogrzewania | m12
+# co2online | https://www.co2online.de/energie-sparen/heizenergie-sparen/heizkosten-sparen/heizungswartung/
+
+164 Kiedy robić wiosenne porządki?
+~ wiosenne sprzątanie | generalne porządki | porządki w marcu
+= Wielu robi je w marcu lub kwietniu. Idź pokój po pokoju i od razu wyrzucaj zbędne rzeczy.
+> Wiosenne porządki | y03-20
+# Tipp
+
+376 Jak usunąć gumę do żucia z ubrania?
+~ guma do żucia na spodniach | przyklejona guma | guma na kurtce | jak odkleić gumę do żucia | wdepnąłem w gumę do żucia
+= Włóż ubranie na około godzinę do zamrażarki. Guma stwardnieje i będzie można ją zeskrobać.
+> Potraktować plamę jeszcze raz | i1
+# Tipp
+
+377 Jak usunąć plamy z trawy?
+~ trawa na spodniach | zielone plamy | plama od trawy
+= Natrzyj je mydłem galasowym, chwilę odczekaj i wypierz jak zwykle.
+> Potraktować plamę jeszcze raz | i1
+# Tipp
+
+378 Jak usunąć długopis z ubrania?
+~ plama z długopisu | tusz na koszuli | atrament na ubraniu
+= Osuszaj plamę odrobiną alkoholu do czyszczenia i podłóż ściereczkę. Potem wypierz i susz dopiero, gdy zniknie.
+> Potraktować plamę jeszcze raz | i1
+# Tipp
+
+379 Jak usunąć plamy z pomidorów?
+~ plama z ketchupu | plama z sosu pomidorowego | keczup na bluzce
+= Od razu spłucz zimną wodą, potem nałóż płyn do naczyń lub mydło galasowe i wypierz. Resztę często wybiela słońce.
+> Potraktować plamę jeszcze raz | i1
+# Tipp
+
+380 Jak usunąć plamy z potu?
+~ żółte plamy pod pachami | pot na koszuli | plamy potu
+= Namocz miejsce w wodzie z kwaskiem cytrynowym lub octem i potem wypierz. Kolorowe rzeczy najpierw sprawdź w niewidocznym miejscu.
+> Potraktować plamę jeszcze raz | i1
+# Tipp
+
+381 Jak usunąć wosk z obrusa?
+~ wosk ze świecy na obrusie | plama z wosku | wosk na ubraniu
+= Daj woskowi stwardnieć i ostrożnie go zeskrob. Potem połóż bibułę i przeprasuj na ciepło, papier wchłonie resztę.
+> Potraktować plamę jeszcze raz | i1
+# Tipp
+
+382 W ilu stopniach prać zwykłe ubrania?
+~ temperatura prania ubrań | na ile stopni nastawić pralkę | pranie koszulek
+= Zwykle wystarczy 30 do 40 stopni. Ręczniki i pościel lepiej w 60 stopniach.
+> Zrobić pranie | d7
+# Tipp
+
+383 Jak prać wełnę?
+~ pranie wełnianego swetra | sweter z wełny | pranie swetra
+= Na zimno lub do 30 stopni w programie do wełny z płynem do wełny. Potem nie wieszaj, tylko susz na płasko.
+> Wyprać sweter | i7
+# Tipp
+
+384 Jak prać kurtkę puchową?
+~ puchówka w pralce | pranie puchu | kurtka z puchem
+= W 30 stopniach w programie delikatnym z płynem do puchu. W suszarce pomagają dwie piłki tenisowe, żeby puch się nie zbił.
+> Wyprać kurtkę zimową | y04-10
+# Tipp
+
+385 Jak często prać dżinsy?
+~ pranie jeansów | co ile prać spodnie | dżinsy w pralce
+= Często wystarczy po pięciu do dziesięciu założeniach. Pierz na lewej stronie w 30 stopniach, wtedy kolor dłużej się trzyma.
+> Wyprać dżinsy | d14
+# Tipp
+
+386 Jak prać buty sportowe?
+~ trampki w pralce | pranie adidasów | brudne tenisówki
+= Materiałowe bez sznurówek w siatce do prania w 30 stopniach. Skórzane tylko przetrzyj na wilgotno. Potem susz na powietrzu, nie na kaloryferze.
+> Wyczyścić buty | m1
+# Tipp
+
+387 Co pomaga na śmierdzące buty?
+~ buty śmierdzą | brzydki zapach z butów | smród w butach
+= Wsyp trochę sody oczyszczonej, zostaw na noc i wytrzep. Nie noś codziennie tej samej pary.
+> Wywietrzyć buty | d7
+# Tipp
+
+388 Jak usunąć kamień z kabiny prysznicowej?
+~ osad na szybie prysznica | zacieki na kabinie | brudna kabina prysznicowa
+= Spryskaj ją rozcieńczonym kwaskiem cytrynowym, chwilę odczekaj i spłucz. Po prysznicu ściągaj wodę, wtedy dłużej zostanie czysta.
+> Umyć kabinę prysznicową | d14
+# Tipp
+
+389 Jak odkamienić słuchawkę prysznicową?
+~ zapchana słuchawka prysznica | prysznic słabo leci | kamień w prysznicu
+= Włóż ją na kilka godzin do wody z kwaskiem cytrynowym lub octem i dobrze wypłucz. Zwykle wystarczy co dwa do trzech miesięcy.
+> Odkamienić słuchawkę prysznicową | m3
+# Tipp
+
+390 Jak wyczyścić piekarnik?
+~ brudny piekarnik | przypalony piekarnik | mycie piekarnika | jak wyczyścić przypalony piekarnik | czym umyć piekarnik
+= Posmaruj go papką z sody i wody, zostaw na noc i wytrzyj na wilgotno. Piekarnik musi być przy tym zimny.
+> Wyczyścić piekarnik | m3
+# Tipp
+
+391 Jak wyczyścić mikrofalówkę?
+~ brudna mikrofala | mycie mikrofalówki | zaschnięte jedzenie w mikrofali
+= Podgrzewaj miskę wody z sokiem z cytryny przez około trzy minuty i zostaw na chwilę zamknięte drzwiczki. Potem wszystko łatwo wytrzesz.
+> Wyczyścić mikrofalówkę | d14
+# Tipp
+
+392 Jak wyczyścić płytę ceramiczną?
+~ przypalona płyta | czyszczenie kuchenki | brudna płyta indukcyjna
+= Daj jej ostygnąć, przypalone resztki zdejmij płasko skrobakiem i przetrzyj płynem do naczyń. Nie używaj mleczka do szorowania.
+> Wyczyścić kuchenkę | d7
+# Tipp
+
+393 Jak często rozmrażać zamrażarkę?
+~ lód w zamrażarce | oblodzony zamrażalnik | rozmrożenie zamrażarki
+= Mniej więcej raz lub dwa razy w roku albo gdy widać wyraźny lód. Z małą ilością lodu zużywa też mniej prądu.
+> Rozmrozić zamrażarkę | m6
+# Tipp
+
+394 Jak często wynosić śmieci?
+~ wyrzucać śmieci | bioodpady latem
+= Zmieszane mniej więcej raz lub dwa razy w tygodniu, bio latem lepiej co dwa dni. Dni wywozu znajdziesz w kalendarzu odpadów swojej gminy.
+> Wynieść śmieci | d7
+# Tipp
+
+395 Co pomaga na muszki owocówki?
+~ muszki w kuchni | owocówki | małe muszki przy owocach | jak pozbyć się muszek owocówek | pełno małych muszek w kuchni
+= Postaw szklankę z octem, odrobiną soku i kroplą płynu do naczyń. Schowaj dojrzałe owoce i wynieś bioodpady.
+> Wynieść bioodpady | d2
+# Tipp
+
+396 Co pomaga na mole w szafie?
+~ mole ubraniowe | dziury w swetrze | mole zjadają ubrania | jak pozbyć się moli z szafy | mam mole w szafie
+= Opróżnij szafę, odkurz ją i wypierz wszystko, co się da. Wełnę włóż w torebce na tydzień do zamrażarki.
+> Sprawdzić szafę na mole | m1
+# Tipp
+
+397 Co pomaga na mole spożywcze?
+~ robaki w mące | mole w kuchni | larwy w kaszy | mole w mące | jak pozbyć się moli z kuchni
+= Wyrzuć zaatakowane jedzenie, odkurz wszystkie szpary i wytrzyj szafki. Zapasy przełóż potem do słoików lub szczelnych puszek.
+> Sprawdzić zapasy | d14
+# Tipp
+
+398 Co pomaga na mrówki w mieszkaniu?
+~ mrówki w kuchni | mrówki w domu | inwazja mrówek | jak pozbyć się mrówek | mam mrówki w domu | mrówki chodzą po kuchni
+= Schowaj otwarte jedzenie, zmyj ich ścieżki wodą z octem i uszczelnij szparę, którą wchodzą.
+> Sprawdzić mrówki | i7
+# Tipp
+
+399 Co pomaga na rybiki?
+~ rybiki cukrowe | srebrne robaczki w łazience | rybiki w łazience | jak pozbyć się rybików | małe srebrne robaki w łazience
+= Utrzymuj łazienkę suchą, bo lubią wilgoć. Wietrz po prysznicu i regularnie odkurzaj szpary i kąty.
+> Przewietrzyć łazienkę | d1
+# Tipp
+
+400 Jak pozbyć się zapachu z lodówki?
+~ śmierdzi w lodówce | brzydki zapach w lodówce | lodówka śmierdzi
+= Przetrzyj ją wodą z octem i wstaw małą miseczkę sody lub mielonej kawy.
+> Umyć lodówkę | m1
+# Tipp
+
+401 Jak dobrze wyprasować koszulę?
+~ prasowanie koszuli | pognieciona koszula | kolejność prasowania
+= Najpierw kołnierzyk, potem mankiety i rękawy, na końcu plecy i przody. Najlepiej idzie, gdy jest lekko wilgotna.
+> Prasowanie | d7
+# Tipp
+
+402 Jak złożyć prześcieradło z gumką?
+~ składanie prześcieradła | prześcieradło na gumce złożyć | zwinąć prześcieradło
+= Włóż wszystkie cztery rogi w siebie, połóż prześcieradło płasko i zagnij okrągłe boki. Potem złóż w prostokąt.
+> Posprzątać szafę z pościelą | m3
+# Tipp
+
+403 Jak zrobić porządek w szafie?
+~ za dużo ubrań | pełna szafa | pozbyć się niepotrzebnych ubrań
+= Wyjmij wszystko i zrób trzy stosy: zostawić, oddać, naprawić. Czego nie nosisz od roku, zwykle może odejść.
+> Zrobić porządek w szafie | m6
+# Tipp
+
+404 Jak utrzymać porządek w mieszkaniu?
+~ bałagan w domu | mam bałagan | ciągły nieporządek
+= Sprzątaj codziennie dziesięć minut i daj każdej rzeczy stałe miejsce. Co trwa krócej niż dwie minuty, zrób od razu.
+> Dziesięć minut sprzątania | d1
+# Tipp
+
+405 Jak zrobić plan sprzątania?
+~ harmonogram sprzątania | podział sprzątania
+= Podziel zadania: codziennie kuchnia, co tydzień łazienka i podłogi, co miesiąc lodówka i okna. Stałe dni ułatwiają sprawę.
+> Sprzątanie | d7
+# Tipp
+
+406 Jak umyć okna bez smug?
+~ smugi na szybach | mycie okien bez zacieków | płyn do mycia okien domowy
+= Weź ciepłą wodę z kroplą płynu do naczyń, ściągnij wodę ściągaczką i wytrzyj brzegi ściereczką.
+> Umyć okna | m3
+# Tipp
+
+407 Jak wyczyścić fugi?
+~ brudne fugi | ciemne fugi między płytkami | czyszczenie fug
+= Nałóż papkę z sody i wody, zostaw na około godzinę i wyszczotkuj starą szczoteczką do zębów.
+> Wyczyścić fugi | m3
+# Tipp
+
+408 Jak dbać o drewniany stół?
+~ olejowanie stołu | pielęgnacja drewna | drewniany blat
+= Przecieraj go tylko lekko wilgotną ściereczką i osusz. Stoły olejowane olejuj na nowo mniej więcej raz lub dwa razy w roku.
+> Naoliwić drewniany stół | m6
+# Tipp
+
+409 Jak wyczyścić kanapę?
+~ brudna sofa | plamy na kanapie | czyszczenie tapicerki
+= Odkurz ją, posyp sodą i po godzinie odkurz znowu. Plamy tylko osuszaj i najpierw sprawdź w niewidocznym miejscu.
+> Wyczyścić kanapę | m3
+# Tipp
+
+410 Jak wyczyścić materac?
+~ brudny materac | odświeżyć materac | soda na materac
+= Odkurz go, posyp sodą, zostaw na kilka godzin i odkurz znowu. Potem dobrze wywietrz i obróć.
+> Wyczyścić materac | m6
+# Tipp
+
+411 Jak wyczyścić srebrne sztućce?
+~ poczerniałe srebro | czyszczenie srebra | ściemniałe sztućce
+= Włóż je z folią aluminiową i łyżką soli do gorącej wody, po kilku minutach znów się błyszczą. Nie rób tak z biżuterią z kamieniami lub perłami.
+> Wyczyścić srebro | m6
+# Tipp
+
+412 Jak prosto powiesić obraz?
+~ na jakiej wysokości obraz | wieszanie obrazu | zawiesić obraz na ścianie
+= Środek obrazu dobrze wygląda na wysokości oczu, czyli około 1,50 metra. Przed wierceniem sprawdź wykrywaczem, czy nie ma tam kabli lub rur.
+> Powiesić obraz | i7
+# Tipp
+
+413 Gdzie zakręcić główny zawór wody?
+~ główny zawór | pęknięta rura | zakręcić wodę w mieszkaniu
+= Zwykle jest w piwnicy przy wodomierzu, w mieszkaniach często w łazience lub kuchni. Przy pękniętej rurze od razu go zakręć i zadzwoń do administracji.
+> Sprawdzić główny zawór wody | m12
+# Tipp
+
+414 Co robić, gdy nie ma prądu?
+~ brak prądu | awaria prądu | zgasło światło w całym domu | prąd wysiadł | wyłączyli prąd | w domu nie ma prądu
+= Najpierw zajrzyj do skrzynki z bezpiecznikami i sprawdź, czy sąsiedzi też nie mają światła. Jeśli ciemna jest cała ulica, zadzwoń do operatora sieci.
+> Sprawdzić latarkę | m6
+# Tipp
+
+439 Co pomaga na komary?
+~ komary w pokoju | pogryzły mnie komary | komar nie daje spać | jak pozbyć się komarów | co na komary w sypialni
+= Najlepiej moskitiera w oknie. Wylewaj stojącą wodę z podstawek i konewek, bo tam składają jaja.
+> Sprawdzić moskitierę | y05-01
+# Tipp
+
+496 Jak usunąć rysy z drewna?
+~ porysowany stół | rysa na podłodze | zadrapanie na meblu
+= Jasne, drobne rysy potrzyj orzechem włoskim i przetrzyj. Głębsze wypełnij twardym woskiem w pasującym kolorze.
+> Naprawić rysy | i7
+# Tipp
+
+497 Jak usunąć ślady wody z drewnianego stołu?
+~ białe kółko na stole | ślad po szklance | plama z wody na drewnie
+= Połóż ściereczkę na plamie i krótko przeprasuj bez pary i niezbyt gorąco. Albo wetrzyj trochę oleju z solą. Najpierw spróbuj w niewidocznym miejscu.
+> Zadbać o drewniany stół | m6
+# Tipp
+
+498 Jak odkleić naklejkę?
+~ usunąć naklejki | klej po naklejce | etykieta na słoiku
+= Podgrzej naklejkę suszarką i powoli ją ściągnij. Resztki kleju schodzą olejem, potem zmyj płynem do naczyń.
+> Usunąć resztki kleju | i1
+# Tipp
+
+499 Jak usunąć flamaster?
+~ marker na stole | dziecko pomalowało ścianę | pisak na meblach
+= Na gładkich powierzchniach pomaga alkohol, na przykład denaturat lub środek dezynfekujący. Najpierw sprawdź w niewidocznym miejscu. Pomalowaną ścianę trzeba często zamalować.
+> Usunąć plamy | i1
+# Tipp
+
+500 Jak usunąć rysy ze szkła?
+~ porysowana szyba | rysa na szkle | polerowanie szkła
+= Drobne rysy można czasem wypolerować białą pastą do zębów i miękką ściereczką. Rysy, które czujesz paznokciem, zwykle zostają.
+> Wypolerować szkło | i7
+# Tipp
+
+501 Jak czyścić stal nierdzewną?
+~ zlew ze stali | matowy zlew | smugi na stali
+= Przecieraj płynem do naczyń w kierunku szlifu i wytrzyj do sucha. Na kamień pomaga kwasek cytrynowy, na połysk kropla oleju na ściereczce.
+> Wyczyścić zlew | d7
+# Tipp
+
+502 Jak dokładnie wyczyścić toaletę?
+~ kamień w toalecie | brudny sedes | czyszczenie ubikacji | żółty osad w WC
+= Zostaw płyn do WC lub kwasek cytrynowy na noc, potem wyszczotkuj i spłucz. Nigdy nie mieszaj środka z chlorem z kwasem, powstaje trujący gaz.
+> Wyczyścić toaletę | d7
+# Wikipedia | https://de.wikipedia.org/wiki/Chlorreiniger
+
+503 Jak usunąć włosy z odpływu?
+~ włosy w odpływie | zapchany prysznic | włosy w brodziku
+= Zdejmij sitko i wyciągnij włosy haczykiem lub plastikową spiralą. Potem spłucz gorącą wodą.
+> Wyczyścić odpływ prysznica | m1
+# Tipp
+
+504 Co pomaga na smród z odpływu?
+~ śmierdzi ze zlewu | śmierdzi z rur | zapach z kanalizacji
+= Wsyp kilka łyżek sody, potem wlej trochę octu, odczekaj i spłucz gorącą wodą. Przy rzadko używanym odpływie często wystarczy szklanka wody, bo wysechł syfon.
+> Wyczyścić odpływ | m1
+# Tipp
+
+505 Jak przechowywać zimowe ubrania?
+~ schować zimowe rzeczy | zimowe ubrania na lato | gdzie trzymać kurtki zimowe
+= Najpierw wszystko wypierz i całkiem wysusz. Potem do zamkniętych pudeł lub worków, chłodno i ciemno, z drewnem cedrowym lub lawendą na mole.
+> Schować zimowe ubrania | y04-15
+# Tipp
+
+506 Jak usunąć kłaczki z ubrań?
+~ zmechacony sweter | kłaki na ubraniu | rolka do ubrań
+= Weź rolkę do ubrań, szeroką taśmę klejącą lub wilgotną gumową rękawiczkę. Kulki usunie golarka do ubrań.
+> Kupić rolkę do ubrań | i7
+# Tipp
+
+507 Co zrobić, żeby pranie się nie skurczyło?
+~ skurczony sweter | ubranie się zbiegło | sweter za mały po praniu | skurczył mi się sweter w praniu | sweter się skurczył
+= Pierz według metki i nie susz wełny ani bawełny na gorąco. Skurczony wełniany sweter możesz namoczyć w letniej wodzie z odżywką do włosów i ostrożnie rozciągnąć.
+> Zwracać uwagę na metki | i7
+# Tipp
+
+508 Jak uratować zafarbowane pranie?
+~ pranie zafarbowało | różowe koszule po praniu | farba puściła w praniu | pranie zrobiło się różowe | zafarbowało mi pranie
+= Nie susz, tylko od razu wypierz jeszcze raz. Często pomaga odbarwiacz, a przy białym środek z wybielaczem tlenowym.
+> Kupić odbarwiacz | i1
+# Tipp
+
+509 Jak wybielić białe pranie?
+~ szare białe ubrania | pożółkłe koszule | białe rzeczy zszarzały
+= Pierz je osobno w proszku uniwersalnym, bo tylko proszek zawiera wybielacz. Ustaw najwyższą temperaturę, na jaką pozwala metka, i nie przepełniaj bębna.
+> Wyprać białe rzeczy | d7
+# Tipp
+
+510 Jak sortować pranie?
+~ segregowanie prania | czy prać kolory razem | białe i kolorowe pranie
+= Oddziel białe, kolorowe i ciemne, a potem według temperatury. Wełnę i delikatne pierz osobno. Nowe ciemne rzeczy za pierwszym razem same.
+> Zrobić pranie | d7
+# Tipp
+
+511 Co oznaczają symbole na metkach?
+~ symbole prania | znaczki na metce | trójkąt na metce
+= Miska to pranie, trójkąt wybielanie, kwadrat suszenie, a żelazko prasowanie. Przekreślenie znaczy: nie robić.
+> Sprawdzić metki | i7
+# Tipp
+
+512 Ile proszku do prania wsypać?
+~ ile płynu do prania | dawkowanie proszku | za dużo proszku
+= Trzymaj się tabeli na opakowaniu. Zależy od twardości wody, zabrudzenia i ilości. Twardość wody poda ci twój dostawca wody.
+> Kupić proszek do prania | m2
+# Tipp
+
+513 Dlaczego moje pranie śmierdzi po praniu?
+~ śmierdzące pranie | pranie pachnie stęchlizną | ręczniki śmierdzą po praniu | pranie śmierdzi stęchlizną | ubrania śmierdzą po wypraniu
+= Zwykle leżało za długo mokre albo w pralce są bakterie. Wieszaj je od razu i raz w miesiącu puść pustą pralkę na gorąco.
+> Wyczyścić pralkę | m1
+# Tipp
+
+514 Jak suszyć pranie w mieszkaniu?
+~ suszenie prania w domu | pranie nie schnie | suszarka w pokoju
+= Wieszaj z odstępami i kilka razy krótko wietrz przy szeroko otwartym oknie. Wcześniej odwiruj na wysokich obrotach, wtedy szybciej wyschnie.
+> Wietrzyć | d1
+# Tipp
+
+515 Jak otworzyć zacięty zamek błyskawiczny?
+~ zamek się zaciął | zacięty suwak | ekspres w kurtce się zaciął
+= Ostrożnie wyciągnij materiał i natrzyj ząbki ołówkiem, mydłem lub woskiem ze świecy. Potem powoli ruszaj suwakiem.
+> Naprawić zamek błyskawiczny | i7
+# Tipp
+
+516 Jak przyszyć guzik?
+~ odpadł mi guzik | przyszywanie guzika | urwany guzik
+= Przejdź podwójną nitką około czterech razy przez dziurki i materiał, niezbyt ciasno. Owiń nitkę kilka razy pod guzikiem i zawiąż od środka.
+> Przyszyć guzik | i3
+# Tipp
+
+517 Jak zakleić dziurę w ścianie?
+~ dziura w ścianie | zaszpachlować dziurę | dziura po kołku
+= Wyskrob luźny materiał, wciśnij masę szpachlową i wygładź. Po wyschnięciu przeszlifuj i zamaluj.
+> Zaszpachlować dziury | i7
+# Tipp
+
+518 Jak dobrze wywiercić dziurę w ścianie?
+~ wiercenie w ścianie | jakie wiertło do kołka | powiesić półkę na ścianie
+= Najpierw sprawdź wykrywaczem, czy nie ma tam prądu lub wody. Wiertło i kołek mają ten sam rozmiar, a dziura jest trochę głębsza niż kołek.
+> Zamontować półkę | i7
+# Tipp
+
+519 Jak pomalować ścianę?
+~ malowanie pokoju | malowanie ścian | odmalować pokój
+= Oklej wszystko i najpierw pomaluj rogi i brzegi. Potem wałkiem pasami, zawsze mokre na mokre. Często trzeba dwóch warstw.
+> Pomalować ścianę | i7
+# Tipp
+
+520 Ile farby potrzebuję do malowania?
+~ ile litrów farby na pokój | wydajność farby | ile farby kupić
+= Pomnóż długość ściany przez wysokość. Litr farby wystarcza na około 6 do 8 metrów kwadratowych i jedną warstwę. Dokładną wartość znajdziesz na wiadrze.
+> Kupić farbę | i7
+# Tipp
+
+521 Co zrobić, gdy drzwi skrzypią?
+~ skrzypiące drzwi | zawiasy skrzypią | piszczące drzwi
+= Daj trochę oleju lub sprayu silikonowego na zawiasy i kilka razy porusz drzwiami. Nadmiar wytrzyj.
+> Naoliwić zawiasy | m12
+# Tipp
+
+522 Jak wymienić żarówkę?
+~ przepalona żarówka | spalona żarówka | wkręcić żarówkę
+= Wyłącz światło, najlepiej też bezpiecznik, i daj żarówce ostygnąć. Zwróć uwagę na gwint, zwykle E27 lub E14, i weź LED.
+> Kupić żarówki LED | i3
+# Tipp
+
+523 Co robić, gdy wybija bezpiecznik?
+~ wywaliło korki | bezpiecznik wyskakuje | korki wybiło | ciągle wybija korki | znowu wywaliło korki | ciągle wyskakuje bezpiecznik
+= Wyjmij z gniazdek wszystkie urządzenia w tej części i włącz bezpiecznik. Potem podłączaj je po kolei. Jeśli znowu wyskoczy, wezwij elektryka.
+> Zadzwonić po elektryka | i1
+# Tipp
+
+524 Co zrobić, gdy kapie z kranu?
+~ cieknący kran | kran kapie | kapiąca bateria | kran przecieka | kapie mi z kranu
+= Często zużyta jest tylko uszczelka lub głowica. Najpierw zakręć zawór pod umywalką, potem wymień część. W wynajętym mieszkaniu powiedz właścicielowi.
+> Naprawić kran | i7
+# Tipp
+
+525 Co zrobić, gdy spłuczka cieknie?
+~ woda leci w toalecie | spłuczka ciągle leci | woda ciągle leje się do sedesu | spłuczka nie przestaje lecieć | w toalecie ciągle leci woda
+= Zwykle uszczelka w spłuczce jest zakamieniona. Zakręć wodę i wyczyść ją lub wymień. W wynajętym mieszkaniu zgłoś to właścicielowi, bo ucieka dużo wody.
+> Naprawić spłuczkę | i3
+# Tipp
+
+526 Jak oszczędzać wodę w domu?
+~ mniejsze zużycie wody | oszczędzanie wody | wysoki rachunek za wodę
+= Bierz krótki prysznic zamiast kąpieli, załóż oszczędną słuchawkę i puszczaj zmywarkę i pralkę tylko pełne. Cieknące krany naprawiaj od razu.
+> Odczytać wodomierz | m1
+# Tipp
+
+527 Jak oszczędzać na ogrzewaniu?
+~ drogie ogrzewanie | niższy rachunek za ogrzewanie | koszty ogrzewania
+= Jeden stopień mniej oszczędza około 6 procent energii. Wietrz krótko zamiast uchylać okno, nic nie stawiaj przed kaloryferem i na noc zamykaj rolety.
+> Sprawdzić ogrzewanie | y10-01
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
+
+528 Jak segregować śmieci?
+~ segregacja odpadów | do którego pojemnika | karton po pizzy gdzie wyrzucić
+= W Niemczech opakowania do żółtego pojemnika, czysty papier do makulatury, odpadki kuchenne do bio, reszta do zmieszanych. Tłuste kartony po pizzy też do zmieszanych.
+> Wynieść śmieci | d7
+# Tipp
+
+529 Gdzie wyrzucić stare baterie?
+~ oddać baterie | gdzie wyrzucić akumulator
+= Do każdego pojemnika na baterie w supermarkecie lub drogerii, nigdy do śmieci domowych. W akumulatorach litowych najpierw zaklej bieguny.
+> Oddać baterie | m6
+# Tipp
+
+530 Gdzie wyrzucić stary olej?
+~ olej po smażeniu | zużyty olej kuchenny | wylać olej do zlewu
+= Nigdy do odpływu. Wlej ostudzony olej do szczelnej butelki i wrzuć ją do zmieszanych lub oddaj w punkcie zbiórki.
+> Wyrzucić stary olej | i7
+# Tipp
+
+531 Gdzie oddać starą farbę?
+~ resztki farby | puszka po farbie | wyrzucić lakier
+= Płynne resztki i lakiery zawieź do punktu zbiórki odpadów. Całkiem zaschnięta farba ścienna zwykle może iść do zmieszanych.
+> Pojechać do punktu zbiórki odpadów | i7
+# Tipp
+
+532 Jak zgłosić odpady wielkogabarytowe?
+~ wywóz starych mebli | stara kanapa do wyrzucenia | gabaryty
+= U firmy odbierającej odpady w twoim mieście, zwykle online. Wystaw wszystko dopiero wieczorem dzień wcześniej. Meble w dobrym stanie możesz oddać za darmo.
+> Wystawić odpady wielkogabarytowe | l1
+# Tipp
+
+533 Gdzie oddać stare ubrania?
+~ używana odzież | oddać ubrania potrzebującym | pojemnik na odzież
+= Rzeczy w dobrym stanie przyjmują sklepy charytatywne lub punkty pomocy, możesz je też sprzedać online. Zniszczone nie pasują do każdego pojemnika, zapytaj w swoim mieście.
+> Oddać ubrania | m6
+# Tipp
+
+534 Jak pozbyć się pająków z mieszkania?
+~ pająk w pokoju | pająki w domu | boję się pająka | jak pozbyć się pająków | duży pająk w sypialni
+= Wynieś je na dwór szklanką i kawałkiem papieru. Moskitiery i regularne odkurzanie kątów odstraszą nowe.
+> Założyć moskitierę | y04-15
+# Tipp
+
+536 Co pomaga na kurz w domu?
+~ dużo kurzu | ciągle jest kurz | ścieranie kurzu
+= Ścieraj lekko wilgotną ściereczką z góry na dół, a potem odkurz. Pomaga też mniej otwartych półek i regularne wietrzenie.
+> Zetrzeć kurz | d7
+# Tipp
+
+537 Jak pakować kartony na przeprowadzkę?
+~ pakowanie przed przeprowadzką | pakowanie książek | kartony przeprowadzkowe pakowanie
+= Ciężkie na dół i do małych kartonów, najwyżej około 15 do 20 kilo. Opisz każdy: pokój i zawartość. Karton z najpotrzebniejszymi rzeczami trzymaj pod ręką.
+> Spakować kartony | i7
+# Tipp
+
+538 Ile kartonów potrzebuję na przeprowadzkę?
+~ liczba kartonów | ile pudeł na przeprowadzkę | kartony ile sztuk
+= Mniej więcej jeden karton na metr kwadratowy mieszkania, przy wielu książkach więcej. Na jedną osobę to często 20 do 40.
+> Załatwić kartony | i7
+# Tipp
+
+539 O czym pamiętać przy przeprowadzce?
+~ przeprowadzam się | co załatwić przy przeprowadzce
+= Wypowiedz na czas stare mieszkanie, załatw pomocników i samochód, zawiadom dostawcę prądu, internetu i bank i zamelduj się. Na poczcie zleć przekierowanie listów.
+> Zaplanować przeprowadzkę | l28
+# Tipp
+
+540 Jak złożyć regał?
+~ składanie mebli | skręcić szafkę | montaż regału
+= Przygotuj wszystkie części i śruby i idź krok po kroku według instrukcji. Śruby dokręć dopiero na końcu, a wysokie regały przymocuj do ściany, żeby się nie przewróciły.
+> Złożyć regał | i7
+# Tipp
+
+541 Jak gładko założyć prześcieradło na łóżko?
+~ zakładanie prześcieradła | powlec kołdrę | ubrać pościel
+= Najpierw naciągnij dwa przeciwległe rogi po skosie, potem pozostałe. Poszwę odwróć na lewą stronę, chwyć od środka rogi, złap nimi kołdrę i strząśnij poszwę w dół.
+> Zmienić pościel | d14
+# Tipp
+
+542 Jak czyścić biżuterię?
+~ czyszczenie złota | brudny pierścionek | ściemniały łańcuszek | jak wyczyścić srebrny łańcuszek | łańcuszek sczerniał
+= Srebro i złoto bez kamieni możesz wykąpać w letniej wodzie z płynem do naczyń i wyczyścić miękką szczoteczką. Perły i miękkie kamienie tylko przetrzyj na wilgotno.
+> Wyczyścić biżuterię | m6
+# Tipp
+
+543 Jak wyczyścić kominek?
+~ czarna szyba kominka | popiół z kominka | brudna szyba w piecu
+= Daj wszystkiemu całkiem ostygnąć. Szybę wyczyścisz wilgotną gazetą z odrobiną zimnego popiołu. Popiół trzymaj kilka dni w metalowym wiadrze, zanim trafi do zmieszanych.
+> Wyczyścić kominek | m1
+# Tipp
+
+544 Jak wyczyścić grill?
+~ brudny ruszt | czyszczenie rusztu | przypalony ruszt
+= Po grillowaniu daj mu się jeszcze na gorąco wypalić i wyszczotkuj ruszt. Uporczywy brud puści przez noc w wilgotnej gazecie.
+> Wyczyścić grill | y04-15
+# Tipp
+
+545 Jak myć panele?
+~ mycie paneli podłogowych | smugi na panelach | laminat na podłodze
+= Najpierw odkurz, a potem przetrzyj tylko lekko wilgotnym mopem, bo od stojącej wody panele puchną. Mało środka, inaczej zostaną smugi.
+> Umyć podłogę | d7
+# Tipp
+
+546 Jak dbać o parkiet?
+~ pielęgnacja parkietu | mycie drewnianej podłogi | olejowana podłoga
+= Odkurzaj ze szczotką i przecieraj tylko lekko wilgotnym mopem ze środkiem do parkietu. Podłogi olejowane potrzebują nowego oleju mniej więcej raz w roku.
+> Zadbać o parkiet | m12
+# Tipp
+
+547 Jak czyścić skórzane meble?
+~ skórzana kanapa | pielęgnacja skóry na meblach | skórzany fotel
+= Zetrzyj kurz lekko wilgotną, miękką ściereczką, a na plamy weź łagodne mydło. Raz lub dwa razy w roku dobrze robi środek do skóry. Najpierw sprawdź w niewidocznym miejscu.
+> Zadbać o skórę mebli | m6
+# Tipp
+
+548 Jak dobrze czyścić buty?
+~ pastowanie butów | czyszczenie zamszu | pasta do butów
+= Zetrzyj brud szczotką, nałóż cienko pastę, daj jej chwilę wsiąknąć i wypoleruj. Zamsz szczotkuj tylko na sucho i zabezpiecz sprayem.
+> Wyczyścić buty | m1
+# Tipp
+
+549 Jak zaimpregnować kurtkę?
+~ kurtka przemaka | impregnat do kurtki | nieprzemakalna kurtka
+= Najpierw ją wypierz, potem równomiernie spryskaj na dworze i wysusz. Przy wielu kurtkach trochę ciepła z suszarki odświeża ochronę.
+> Zaimpregnować kurtkę | y10-01
+# Tipp
+
+550 Jak wysuszyć mokre buty?
+~ przemoczone buty | buty mokre od deszczu | suszenie butów
+= Wyjmij wkładki i wypchaj buty gazetami. Kilka razy je wymień i nie stawiaj butów bezpośrednio na kaloryferze.
+> Zaimpregnować buty | m2
+# Tipp
+
+551 Jak rozciągnąć za ciasne buty?
+~ buty mnie cisną | za małe buty | nowe buty uwierają
+= Noś je w domu z grubymi skarpetami lub użyj prawidła ze sprayem do rozciągania. Skóra ustępuje, tworzywo prawie nie. Inaczej pomoże szewc.
+> Rozchodzić buty | i7
+# Tipp
+
+552 Jak usunąć plamy z rdzy?
+~ rdza na ubraniu | zardzewiała plama | rdza na płytkach
+= Skrop plamę sokiem z cytryny lub kwaskiem cytrynowym, odczekaj i dobrze spłucz. Kolorowy materiał i kamień naturalny najpierw sprawdź.
+> Usunąć plamę z rdzy | i1
+# Tipp
+
+553 Jak usunąć makijaż z ubrania?
+~ podkład na bluzce | szminka na koszuli | plama z tuszu do rzęs
+= Wetrzyj trochę płynu do naczyń lub mydła galasowego w suchą plamę, odczekaj i wypierz normalnie.
+> Kupić mydło galasowe | i7
+# Tipp
+
+554 Jak usunąć plamy z czekolady?
+~ czekolada na ubraniu | plama z kakao | dziecko ubrudzone czekoladą
+= Zeskrob resztki na zimno i spłucz od tyłu zimną wodą. Potem wetrzyj mydło galasowe i wypierz normalnie.
+> Kupić mydło galasowe | i7
+# Tipp
+
+555 Jak usunąć plamy z owoców?
+~ plama z truskawek | plama z jagód | plama z wiśni
+= Od razu przepłucz gorącą wodą, jeśli materiał to zniesie. Potem pomagają sok z cytryny lub mydło galasowe i pralka.
+> Kupić mydło galasowe | i7
+# Tipp
+
+556 Jak usunąć farbę z ubrania?
+~ farba na spodniach | poplamiłem się farbą | poplamiłam się farbą
+= Świeżą farbę ścienną od razu spierz zimną wodą z mydłem. Zaschnięta trudno schodzi, wtedy pomaga denaturat, sprawdzony najpierw na małym miejscu.
+> Usunąć plamy | i1
+# Tipp
+
+557 Jak usunąć lakier do paznokci z dywanu?
+~ rozlany lakier do paznokci | plama z lakieru | lakier na dywanie
+= Ostrożnie osuszaj zmywaczem bez acetonu i ściereczką od zewnątrz do środka. Najpierw sprawdź w niewidocznym miejscu.
+> Usunąć plamy | i1
+# Tipp
+
+558 Co zrobić z plamami moczu na materacu?
+~ zasikany materac | dziecko zsikało się do łóżka | mocz na materacu
+= Osusz je, wetrzyj wodę z odrobiną octu i posyp sodą. Po kilku godzinach odkurz. Na przyszłość chroni ochraniacz na materac.
+> Kupić ochraniacz na materac | i3
+# Tipp
+
+559 Jak pozbyć się zapachu dymu z mieszkania?
+~ śmierdzi papierosami | zapach papierosów w domu | dym w mieszkaniu
+= Długo wietrz na przestrzał, wypierz firanki i tkaniny i postaw miseczki z octem lub sodą. Na stary zapach papierosów często pomaga tylko malowanie.
+> Wyprać firanki | i7
+# Tipp
+
+560 Dlaczego moje okna parują od środka?
+~ zaparowane szyby w domu | woda na szybach | skroplona para na oknie | okna są rano mokre od środka | szyby parują
+= Powietrze jest zbyt wilgotne, a szyba za zimna. Rano i wieczorem wietrz 5 do 10 minut przy szeroko otwartym oknie i wytrzyj wodę, inaczej grozi pleśń.
+> Wietrzyć | d1
+# Tipp
+
+561 Jak dbać o uszczelki okienne?
+~ nieszczelne okno | ciągnie od okna | uszczelka w oknie
+= Przetrzyj gumy i raz w roku posmaruj je sztyftem do uszczelek lub silikonem. Jeśli mimo to ciągnie, naklej taśmę uszczelniającą lub połóż wałek pod oknem.
+> Zadbać o uszczelki okienne | y10-01
+# Tipp
+
+562 Jak otworzyć zakleszczony słoik?
+~ nie mogę odkręcić słoika | słoik się nie otwiera | zakrętka nie puszcza | nie mogę otworzyć słoika | jak odkręcić słoik
+= Uderz płaską dłonią w dno słoika lub potrzymaj wieczko chwilę pod gorącą wodą. Gumowa rękawiczka daje lepszy chwyt.
+> Kupić otwieracz do słoików | i7
+# Tipp
+
+563 Jak odkręcić zapieczoną śrubę?
+~ śruba nie puszcza | zardzewiała śruba | wyrobiony łeb śruby
+= Spryskaj ją olejem penetrującym i trochę odczekaj. Przy zniszczonym łbie włóż gumkę między śrubę a śrubokręt i mocno dociśnij.
+> Kupić olej penetrujący | i3
+# Tipp
+
+564 Jak naostrzyć nożyczki?
+~ tępe nożyczki | ostrzenie nożyczek | nożyczki nie tną
+= Złóż folię aluminiową kilka razy i natnij ją około dziesięciu razy. Dobre nożyczki warto oddać do ostrzenia.
+> Naostrzyć nożyczki | m6
+# Tipp
+
+565 Jak zrobić listę zakupów?
+~ lista na zakupy | planowanie zakupów | zakupy na tydzień
+= Najpierw zaplanuj dania na tydzień i sprawdź, co jeszcze masz. Ułóż listę według półek w sklepie i od razu zapisuj, czego brakuje.
+> Zakupy | d7
+# Tipp
+
+566 Co trzymać w spiżarni?
+~ zapasy w domu | co mieć w szafce kuchennej | podstawowe produkty
+= Makaron, ryż, płatki owsiane, konserwy, olej, mąka i herbata długo się trzymają. Na nagłe sytuacje też woda pitna, świece, baterie i radio.
+> Sprawdzić zapasy | m6
+# Tipp
+
+567 Jak często zmieniać ścierki kuchenne?
+~ brudna ścierka | ściereczki do naczyń | zmywak i ścierka
+= Co najmniej raz w tygodniu, zmywaki lepiej co kilka dni. Pierz w 60 stopniach i po użyciu daj im wyschnąć.
+> Zmienić ścierki kuchenne | d7
+# Tipp
+
+568 Jak często zmieniać ręczniki?
+~ co ile świeży ręcznik | wymiana ręczników | ile razy używać ręcznika
+= Kąpielowe po trzech do czterech użyciach, małe ręczniki mniej więcej dwa razy w tygodniu. Zawsze wieszaj je do wyschnięcia.
+> Zmienić ręczniki | d4
+# Tipp
+
+569 Jak często myć kosz na śmieci?
+~ śmierdzący kosz | brudny pojemnik na śmieci | umyć śmietnik
+= Mniej więcej co jeden do dwóch miesięcy, latem częściej. Połóż gazetę na dnie i zawijaj mokre odpadki, wtedy mniej śmierdzi.
+> Umyć kosz na śmieci | m2
+# Tipp
+
+570 Jak często wymieniać worek w odkurzaczu?
+~ pełny worek odkurzacza | odkurzacz słabo ciągnie | worki do odkurzacza
+= Gdy słabnie ssanie lub zgłasza to wskaźnik, zwykle co jeden do trzech miesięcy. Wyczyść wtedy też filtr i wytnij włosy ze szczotki.
+> Wymienić worek w odkurzaczu | m2
+# Tipp
+
+571 Jak często czyścić filtr pralki?
+~ filtr w pralce | filtr suszarki | kłaczki w filtrze
+= W pralce mniej więcej co dwa do trzech miesięcy, w suszarce po każdym suszeniu. Najpierw podstaw płaską miskę, bo wypłynie woda.
+> Wyczyścić filtr pralki | m3
+# Tipp
+
+1113 Co oznaczają cyfry na kaloryferze?
+~ cyfry na termostacie | termostat na 3 | ustawienia grzejnika
+= To temperatura w pokoju: stopień 1 to około 12 stopni, 2 około 16, 3 około 20, 4 około 24, a 5 około 28. Na 5 nie robi się szybciej ciepło, tylko cieplej.
+> Dobrze ustawić termostaty | m12
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1114 Ile oszczędza jeden stopień mniej przy ogrzewaniu?
+~ obniżyć ogrzewanie o stopień | stopień mniej oszczędność | niższa temperatura w domu oszczędność
+= Około 6 procent energii na ogrzewanie. Już jeden stopień mniej widać więc na rachunku.
+> Zmniejszyć ogrzewanie o stopień | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1115 Kiedy włączyć ogrzewanie?
+~ sezon grzewczy | od kiedy grzać | zimno w mieszkaniu
+= Sezon grzewczy trwa zwykle od października do kwietnia. Włącz, gdy w mieszkaniu stale jest poniżej około 18 stopni, inaczej może powstać pleśń.
+> Sprawdzić ogrzewanie na zimę | y10-01
+# Tipp
+
+1116 Czy na noc wyłączać ogrzewanie?
+~ ogrzewanie w nocy | zakręcić kaloryfer na noc | grzać w nocy
+= Na noc i gdy wychodzisz, zmniejsz je, ale nie wyłączaj całkiem. Dobre jest około 16 do 18 stopni, żeby pokoje nie wystygły i nie powstała pleśń.
+> Zmniejszyć ogrzewanie | d1
+# Tipp
+
+1117 Czy opłaca się elektrownia balkonowa?
+~ panele na balkonie | fotowoltaika balkonowa | panel słoneczny na balkon
+= Często tak, gdy balkon ma dużo słońca i w dzień zużywasz prąd. W Niemczech falownik może mieć do 800 watów. Musisz tylko krótko wpisać ją do rejestru Marktstammdatenregister.
+> Zgłosić elektrownię balkonową | i7
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
+
+1118 Jak utrzymać chłód w mieszkaniu latem?
+~ gorąco w mieszkaniu | schłodzić pokój | upał w domu bez klimatyzacji
+= W dzień trzymaj okna zamknięte i rolety opuszczone, najlepiej z osłoną od zewnątrz. Mocno wietrz w nocy i wcześnie rano. Wentylator robi powietrze przyjemniejszym.
+> Rano opuścić rolety | d1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung/wohnung-kuehlen-was-hilft-gegen-hitze-zu-hause-27952
+
+1119 Kiedy jest cisza nocna?
+~ cisza nocna od której | do której można hałasować | wiercenie w niedzielę
+= W Niemczech zwykle od 22 do 6. W niedziele i święta cisza obowiązuje cały dzień. Szczegóły ustala land, gmina i regulamin domu. Muzykę i urządzenia ma być wtedy słychać tylko u ciebie.
+> Zajrzeć do regulaminu domu | i3
+# Tipp
+
+1120 Co robić z głośnymi sąsiadami?
+~ hałaśliwy sąsiad | sąsiad hałasuje | głośna muzyka u sąsiadów | sąsiad jest za głośny | sąsiedzi hałasują w nocy
+= Najpierw porozmawiaj z nimi uprzejmie, często o tym nie wiedzą. Jeśli to nie pomoże, zapisuj hałasy i powiadom właściciela. Przy dużym hałasie w nocy możesz wezwać służby porządkowe lub policję.
+> Porozmawiać z sąsiadem | i1
+# Tipp
+
+1136 Jak usunąć sierść z kanapy?
+~ sierść psa na sofie | kocie włosy na kanapie | sierść na meblach
+= Najlepiej zwilżoną gumową rękawiczką: przeciągnij, a sierść się zroluje. Resztę zbierze rolka do ubrań lub odkurzacz z końcówką do tapicerki.
+> Odkurzyć kanapę | i7
+# Tipp
+
+1137 Jak wyjąć świecę ze szklanki?
+~ wosk w szkle | resztki świecy w słoiku | słoik po świecy
+= Wstaw szkło na kilka godzin do zamrażarki. Wosk się skurczy i wypadnie. Resztki zejdą gorącą wodą, ale nie wylewaj ich do odpływu.
+> Umyć szkło po świecach | i1
+# Tipp
+
+1138 Jak wyczyścić termos?
+~ osad w termosie | termos śmierdzi | brudny termos w środku
+= Wsyp łyżkę sody lub proszku do pieczenia, zalej gorącą wodą i zostaw otwarty na kilka godzin. Potem dobrze wypłucz i susz otwarty.
+> Wyczyścić termos | m1
+# Tipp
+
+1139 Jak wyczyścić bidon?
+~ butelka na wodę śmierdzi | mycie bidonu | pleśń w bidonie
+= Codziennie gorącą wodą, płynem do naczyń i szczotką do butelek. Jeśli pachnie, zostaw na noc z wodą i łyżeczką sody. Gdy na zakrętce jest pleśń, wymień ją.
+> Umyć bidon | d1
+# Tipp
+
+1140 Jak czyścić drewnianą deskę?
+~ deska do krojenia | deska śmierdzi cebulą | mycie deski z drewna
+= Od razu umyj ją gorącą wodą z płynem i susz na stojąco. Na zapach pomaga sól z połówką cytryny. Nie wkładaj do zmywarki, bo pęknie.
+> Natrzeć drewnianą deskę olejem | m2
+# Tipp
+
+1141 Czego nie wkładać do zmywarki?
+~ co można myć w zmywarce | patelnia w zmywarce | noże w zmywarce
+= Drewno, żeliwo, miedź, ostre noże i patelnie z powłoką lepiej myj ręcznie. Cierpi też cienki kryształ i naczynia ze złotym brzegiem.
+> Sprawdzić sól w zmywarce | m1
+# Tipp
+
+1142 Dlaczego zmywarka nie domywa naczyń?
+~ brudne naczynia po zmywarce | biały osad na szklankach | zmywarka źle myje | naczynia ze zmywarki są brudne | zmywarka nie myje dobrze
+= Zwykle zatkany jest filtr lub zablokowane ramię, więc najpierw tam zajrzyj. Biały osad to kamień, wtedy uzupełnij sól i nabłyszczacz. Nie wkładaj za dużo naraz.
+> Wyczyścić filtr zmywarki | m1
+# Tipp
+
+1143 Dlaczego pralka nie odpompowuje wody?
+~ woda stoi w pralce | pralka nie wiruje | woda została w bębnie | pralka nie wypompowuje wody | pralka stoi pełna wody | pranie jest całe mokre po wirowaniu
+= Zwykle zatkany jest filtr na dole z przodu. Podstaw płaską miskę, powoli go odkręć i wyczyść. Sprawdź też, czy wąż odpływowy nie jest zagięty.
+> Wyczyścić filtr pralki | m3
+# Tipp
+
+1144 Dlaczego pralka cieknie?
+~ woda pod pralką | pralka przecieka | kałuża przy pralce
+= Najpierw zakręć wodę i wyjmij wtyczkę, jeśli podłoga jest sucha. Potem sprawdź uszczelkę drzwi, węże i filtr. Jeśli nic nie znajdziesz, zadzwoń do serwisu.
+> Zadzwonić do serwisu pralki | i1
+# Tipp
+
+1145 Dlaczego pralka skacze?
+~ pralka się przesuwa | pralka trzęsie się przy wirowaniu | pralka chodzi po łazience
+= Zwykle nie stoi równo. Ustaw nóżki tak, żeby nic się nie chwiało, i podłóż gumową matę. W nowej pralce trzeba z tyłu wyjąć śruby transportowe.
+> Wypoziomować pralkę | i1
+# Tipp
+
+1146 Dlaczego kaloryfer nie grzeje?
+~ kaloryfer jest zimny | grzejnik nie działa | zepsute ogrzewanie
+= Często jest w nim powietrze, wtedy pomaga odpowietrzenie. Jeśli nadal jest zimny, może zaciął się trzpień w termostacie: zdejmij głowicę i kilka razy ostrożnie go wciśnij. Gdy zimne są wszystkie, zadzwoń do właściciela lub fachowca.
+> Odpowietrzyć kaloryfery | i1
+# Tipp
+
+1147 Dlaczego lodówka nie chłodzi?
+~ lodówka nie działa | ciepło w lodówce | zepsuta lodówka | lodówka przestała chłodzić | lodówka nie jest zimna
+= Sprawdź wtyczkę, regulator temperatury i czy drzwi dobrze się domykają. Chłodzenie hamuje też gruby lód lub kurz z tyłu na kratce. Wrażliwe jedzenie przechowaj na razie gdzie indziej.
+> Rozmrozić lodówkę | i1
+# Tipp
+
+1148 Co robić, gdy piszczy czujnik dymu?
+~ czujka dymu pika | alarm dymu piszczy | bateria w czujniku dymu
+= Jeśli pika tylko co jakiś czas, bateria jest pusta: od razu wymień. Gdy ma ponad dziesięć lat, potrzebujesz nowego. Przy ciągłym alarmie sprawdź, czy naprawdę się pali, i dzwoń pod 112.
+> Wymienić baterię w czujniku dymu | i1
+# Tipp
+
+1149 Jak zdjąć pierścionek z palca?
+~ pierścionek nie schodzi | obrączka utknęła | zaklinowany pierścionek | nie mogę zdjąć pierścionka | pierścionek utknął na palcu
+= Trzymaj rękę kilka minut w górze i chłodź ją, potem weź mydło lub olej i powoli kręć pierścionkiem. Gdy palec sinieje lub drętwieje, od razu jedź na oddział ratunkowy.
+> Powiększyć pierścionek | i3
+# Tipp
+
+1150 Jak szybko zetrzeć kurz?
+~ szybkie ścieranie kurzu | odkurzyć czy najpierw zetrzeć kurze | czym wycierać kurze
+= Ścieraj z góry na dół lekko wilgotną ściereczką z mikrofibry i dopiero potem odkurz podłogę. Suche ściereczki tylko wzbijają kurz.
+> Zetrzeć kurz | i7
+# Tipp
+
+1151 Jak szybko posprzątać mieszkanie?
+~ szybkie sprzątanie | zaraz przyjdą goście | sprzątanie w pół godziny
+= Najpierw zbierz wszystko, co leży, do kosza, potem umyj łazienkę i kuchnię, a na końcu odkurz. Wietrz przy tym. Nastaw budzik na 30 minut, to pomaga wytrwać.
+> Posprzątać mieszkanie | i7
+# Tipp
+
+1152 Jak usunąć resztki taśmy klejącej?
+~ ślady po taśmie | klej z taśmy | sklejone palce klejem
+= Olejem kuchennym: nałóż, chwilę odczekaj, zetrzyj i przemyj płynem do naczyń. Klej błyskawiczny na palcach puszcza w ciepłej wodzie z mydłem, nigdy nie rozrywaj skóry.
+> Usunąć resztki kleju | i1
+# Tipp
+
+1153 Jak prać kurtkę zimową?
+~ kurtka w pralce | pranie kurtki | brudna kurtka zimowa
+= Spójrz na metkę, zwykle można w 30 stopniach w programie delikatnym z płynem i bez płynu do płukania. Najpierw zapnij wszystkie zamki i opróżnij kieszenie.
+> Wyprać kurtkę zimową | y03-20
+# Tipp
+
+1154 Jak wyprać zasłony bez zagnieceń?
+~ pogniecione firanki | pranie zasłon | zasłony bez prasowania
+= W 30 stopniach w programie delikatnym, bęben tylko do połowy i bez mocnego wirowania. Powieś je jeszcze wilgotne, wtedy same się wygładzą.
+> Wyprać zasłony | m6
+# Tipp
+
+1155 Jak prać pluszaki?
+~ miś do prania | pranie maskotek | przytulanka w pralce
+= Zwykle w 30 stopniach w programie delikatnym w worku do prania, potem susz na powietrzu. Zabawki z baterią lub muzyką tylko przetrzyj na wilgotno.
+> Wyprać pluszaki | m3
+# Tipp
+
+1156 Jak prać odzież sportową?
+~ strój sportowy śmierdzi | pranie ubrań na siłownię | koszulka do biegania pranie
+= W 30 do 40 stopniach z małą ilością środka i bez płynu do płukania, bo skleja włókna. Na zapach pomaga pół godziny moczenia w wodzie z odrobiną octu przed praniem.
+> Wyprać rzeczy sportowe | i3
+# Tipp
+
+1157 Jak prać jedwab?
+~ jedwabna bluzka | pranie jedwabiu | apaszka z jedwabiu
+= Ręcznie w letniej wodzie z płynem do delikatnych tkanin, najwyżej 30 stopni. Nie trzyj i nie wykręcaj, tylko zawiń w ręcznik. Prasuj lekko wilgotny na lewej stronie.
+> Wyprać jedwabną bluzkę | i7
+# Tipp
+
+1158 Jak usunąć plamy z dezodorantu?
+~ białe ślady dezodorantu | dezodorant na czarnej bluzce | plamy z antyperspirantu
+= Białe smugi zetrzyj suchą nylonową pończochą. Stare żółte ślady namocz na godzinę w wodzie z kwaskiem cytrynowym, a potem wypierz jak zwykle.
+> Namoczyć koszule | i1
+# Tipp
+
+1159 Jak usunąć plamy z curry lub musztardy?
+~ plama z musztardy | plama z kurkumy | żółta plama po curry
+= Namocz plamę z mydłem galasowym lub płynem do naczyń i wypierz. Jeśli zostanie żółty ślad, połóż ubranie na słońcu, bo światło wybiela kurkumę.
+> Sprać plamę | i1
+# Tipp
+
+1160 Jak usunąć plamy z lodów?
+~ lody na bluzce | plama z loda | plama z mleka
+= Spłucz zimną wodą, potem weź płyn do naczyń lub mydło galasowe i wypierz normalnie. Gorąca woda utrwala plamy z mleka.
+> Sprać plamę | i1
+# Tipp
+
+1161 Jak usunąć błoto z ubrania?
+~ błoto na spodniach | ubłocone spodnie dziecka | zabłocona kurtka
+= Najpierw daj mu całkiem wyschnąć i wyszczotkuj. Resztę namocz w letniej wodzie ze środkiem do prania. Mokre błoto tylko się rozmazuje.
+> Wyprać ubranie na błoto | i1
+# Tipp
+
+1162 Gdzie trzymać ważne dokumenty?
+~ segregator na dokumenty | porządek w papierach | przechowywanie dokumentów
+= W opisanym segregatorze z przegródkami jak mieszkanie, ubezpieczenia, bank i zdrowie. Dowody i akty włóż do osobnej teczki, którą szybko złapiesz. Najważniejsze dodatkowo sfotografuj.
+> Uporządkować dokumenty | m3
+# Tipp
+
+1728 Ile lat wytrzymuje lodówka?
+~ żywotność lodówki | ile lat działa pralka | naprawić czy kupić nową pralkę
+= Często 10 do 15 lat, pralka i zmywarka około 10 lat. Gdy stary sprzęt się zepsuje, najpierw zapytaj o cenę naprawy. Powyżej połowy ceny nowego rzadko się opłaca.
+> -
+# Tipp
+
+1729 Ile prądu zużywa gospodarstwo domowe?
+~ zużycie prądu | ile kWh rocznie
+= Mniej więcej 1500 kilowatogodzin rocznie w pojedynkę, 2500 we dwoje i 4000 we czworo, bez ciepłej wody z prądu. Swoją wartość znajdziesz na ostatnim rachunku.
+> Odczytać licznik prądu | m1
+# Tipp
+
+1730 Co mieć w domu na wypadek kryzysu?
+~ zapasy na czarną godzinę | zapas wody na kryzys | plecak awaryjny
+= Jedzenie i picie na dziesięć dni, na osobę dwa litry wody dziennie. Do tego latarka, baterie, radio, leki, gotówka i ważne papiery pod ręką.
+> Sprawdzić zapasy awaryjne | m6
+# Tipp
+
+1731 Co robić, gdy się pali?
+~ pożar | pali się olej na patelni | pożar w mieszkaniu | wybuchł pożar | pali się w kuchni | pali się w domu
+= Wyjdź z mieszkania, zamknij drzwi i dzwoń pod 112. Gdy na klatce jest dym, zostań, zamknij drzwi i pokaż się w oknie. Palącego się tłuszczu nigdy nie gaś wodą, przykryj pokrywką i wyłącz kuchenkę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
+
+1732 Co robić, gdy czuć gaz?
+~ śmierdzi gazem | ulatnia się gaz | zapach gazu w mieszkaniu
+= Otwórz okna, nie używaj światła, dzwonka ani ognia. Zakręć główny zawór, wszyscy na zewnątrz i dopiero tam zadzwoń na pogotowie gazowe lub 112.
+> -
+# Tipp
+
+1733 Jak rozpoznać zatrucie czadem?
+~ czad | tlenek węgla | czujnik czadu
+= Ból głowy, zawroty i nudności, często u kilku osób naraz. Tego gazu nie czuć. Od razu wyjdź na powietrze i dzwoń pod 112. Nigdy nie grilluj w mieszkaniu, przy piecyku gazowym lub piecu pomaga czujnik czadu.
+> Sprawdzić czujnik czadu | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffmonoxidintoxikation
+
+1939 Jak urządzić małe mieszkanie?
+~ mały pokój urządzić | kawalerka | mało miejsca w mieszkaniu
+= Mało mebli, które potrafią więcej, na przykład łóżko z szufladami. Jasne kolory, duże lustro i regały do sufitu dają miejsce. Kilka małych lamp robi przytulny nastrój.
+> -
+# Tipp
+
+1940 Jaka lampa jest dość jasna?
+~ ile lumenów | jaka żarówka do pokoju | barwa światła
+= LED o 800 lumenach świeci tak jasno jak dawniej 60 watów, 1500 lumenów jak 100 watów. Ciepła biel 2700 kelwinów pasuje do salonu, neutralna 4000 do kuchni i łazienki.
+> -
+# Tipp
+
+1941 Czego potrzebuję do pierwszego mieszkania?
+~ pierwsze własne mieszkanie | wyprowadzam się od rodziców | wyposażenie mieszkania
+= Łóżko, lodówka, stół, krzesło, garnek, patelnia, naczynia, ręczniki, środki czystości i narzędzia. Zgłoś też prąd, internet i ubezpieczenie OC. Resztę kupuj stopniowo, chętnie używane.
+> Zgłosić prąd i internet | i3
+# Tipp
+
+1942 Jakie ubezpieczenia są naprawdę potrzebne?
+~ ubezpieczenia | czy potrzebuję ubezpieczenia | ubezpieczenie mieszkania
+= W Niemczech prywatne OC jest ważne dla wszystkich, często kosztuje poniżej 100 euro rocznie. Kto pracuje, niech pomyśli o ubezpieczeniu od niezdolności do pracy. Mienie warto ubezpieczyć, gdy kupno od nowa byłoby ciężkie.
+> Sprawdzić ubezpieczenia | m12
+# Tipp
+
+1943 Co robić przy zalaniu mieszkania?
+~ zalało mi mieszkanie | sąsiad mnie zalał | woda leci z sufitu | pękła rura i woda leci | woda kapie z sufitu | cieknie z sufitu
+= Zakręć główny zawór, wyłącz prąd w mokrej części i zbierz wodę. Zrób zdjęcia, zadzwoń do właściciela lub administracji i od razu zgłoś ubezpieczycielowi. Nic nie wyrzucaj, zanim tego nie obejrzy.
+> Zgłosić szkodę ubezpieczycielowi | i1
+# Tipp
+
+1944 Jak zabezpieczyć mieszkanie przed włamaniem?
+~ włamanie do mieszkania | włamali się do mnie | ochrona przed złodziejami
+= Zawsze zamykaj na klucz, nie zostawiaj uchylonych okien i włączaj światło zegarem. W Niemczech policja doradza za darmo. Po włamaniu nic nie dotykaj, dzwoń pod 110 i zablokuj karty pod 116 116.
+> -
+# Tipp
+
+1945 Jak pozbyć się karaluchów?
+~ karaluchy w kuchni | prusaki | karaluch w mieszkaniu | mam karaluchy | w kuchni są karaluchy
+= Szybko wezwij firmę zwalczającą szkodniki i powiadom właściciela. Jedzenie szczelnie zamykaj, wieczorem wycieraj wszystko do sucha i wynoś śmieci. Same pułapki rzadko wystarczą.
+> Jeszcze raz sprawdzić karaluchy | i14
+# Tipp
+
+1946 Jak pozbyć się myszy z mieszkania?
+~ mysz w domu | myszy w kuchni | pułapka na myszy | mam myszy w domu | widziałam mysz w kuchni
+= Postaw pułapki tuż przy ścianie, na przynętę nadaje się krem orzechowy. Jedzenie do puszek, dziury zatkaj wełną stalową. Odchody zbieraj tylko na wilgotno w rękawiczkach.
+> Sprawdzić pułapki na myszy | d1
+# Tipp
+
+1947 Ile kosztuje jedno pranie?
+~ koszt prania | ile prądu bierze pralka | program eco
+= Około 50 do 80 centów przy 40 stopniach, z prądem, wodą i proszkiem. Program eco trwa dłużej, ale dużo oszczędza. Suszarka z pompą ciepła bierze mniej więcej tyle prądu co dwa prania.
+> -
+# Tipp
+
+1948 Jak sprzedać używane rzeczy?
+~ sprzedaż na Vinted | sprzedać stare meble | sprzedawanie ubrań online
+= Zrób jasne zdjęcia na spokojnym tle, uczciwie podaj wymiary i wady i ustaw cenę trochę wyżej. Ubrania dobrze idą przez Vinted, meble do odbioru przez Kleinanzeigen lub OLX.
+> -
+# Tipp

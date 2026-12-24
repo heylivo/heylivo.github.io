@@ -1,0 +1,227 @@
+70 Ile gramów ma łyżka cukru?
+~ łyżka stołowa cukru gramy | waga łyżki cukru
+= Około 12 do 15 gramów.
+> Kupić cukier | i7
+# Tipp
+
+71 Ile gramów ma łyżka mąki?
+~ łyżka stołowa mąki gramy | waga łyżki mąki
+= Około 10 gramów.
+> Kupić mąkę | i7
+# Tipp
+
+72 Ile mililitrów ma szklanka?
+~ pojemność szklanki | szklanka w ml | ile to filiżanka
+= W niemieckich przepisach zwykle około 150 mililitrów, w amerykańskich około 240.
+> Kupić miarkę | i7
+# Tipp
+
+73 Ile centymetrów ma cal?
+~ cal na centymetry | cal w cm
+= 2,54 centymetra.
+> Zapisać wymiary | i1
+# Tipp
+
+74 Ile kilometrów ma mila?
+~ mila na kilometry | mila w km
+= Około 1,6 kilometra.
+> Zaplanować trasę | i1
+# Tipp
+
+75 Ile gramów ma funt?
+~ funt na gramy | funt angielski waga
+= W Niemczech 500 gramów. Funt angielski ma około 454 gramy.
+> Zakupy | i1
+# Tipp
+
+76 Ile tygodni ma rok?
+~ liczba tygodni w roku | rok w tygodniach
+= 52 tygodnie i jeden dzień, w roku przestępnym dwa dni.
+> Zaplanować rok | m12
+# Tipp
+
+77 Ile metrów kwadratowych ma hektar?
+~ hektar na metry | hektar w m2
+= 10 000 metrów kwadratowych.
+> Zmierzyć działkę | i7
+# Tipp
+
+314 Ile tygodni ma miesiąc?
+~ liczba tygodni w miesiącu | miesiąc w tygodniach
+= Około 4,3 tygodnia. Tylko luty ma dokładnie cztery, poza rokiem przestępnym.
+> Zaplanować miesiąc | m1
+# Tipp
+
+315 Ile gramów ma kilogram?
+~ kilo na gramy | kilogram w gramach
+= 1000 gramów.
+> Zakupy | i1
+# Tipp
+
+316 Ile dni ma rok?
+~ liczba dni w roku | rok przestępny ile dni
+= 365 dni, w roku przestępnym 366. Rok przestępny jest zwykle co cztery lata.
+> Zaplanować rok | m12
+# Tipp
+
+317 Ile godzin ma tydzień?
+~ liczba godzin w tygodniu | tydzień w godzinach
+= 168 godzin, czyli siedem razy 24.
+> Zaplanować tydzień | d7
+# Tipp
+
+318 Ile sekund ma godzina?
+~ liczba sekund w godzinie | godzina w sekundach
+= 3600 sekund, czyli 60 razy 60.
+> Zrobić przerwę | d1
+# Tipp
+
+319 Ile mililitrów ma litr?
+~ litr na mililitry | litr w ml
+= 1000 mililitrów.
+> Kupić wodę | d7
+# Tipp
+
+320 Ile mililitrów ma łyżka stołowa?
+~ pojemność łyżki stołowej | łyżka stołowa w ml
+= Około 15 mililitrów.
+> Kupić łyżkę z miarką | i7
+# Tipp
+
+321 Ile mililitrów ma łyżeczka?
+~ pojemność łyżeczki do herbaty | łyżeczka w ml
+= Około 5 mililitrów. Trzy łyżeczki to jedna łyżka stołowa.
+> Kupić łyżkę z miarką | i7
+# Tipp
+
+322 Ile gramów ma łyżeczka soli?
+~ waga łyżeczki soli | łyżeczka soli w gramach
+= Około 5 do 6 gramów.
+> Kupić sól | i7
+# Tipp
+
+323 Ile gramów ma łyżeczka cukru?
+~ waga łyżeczki cukru | łyżeczka cukru w gramach
+= Około 4 do 5 gramów.
+> Kupić cukier | i7
+# Tipp
+
+324 Ile gramów ma łyżka masła?
+~ waga łyżki masła | łyżka masła w gramach
+= Około 12 do 15 gramów.
+> Kupić masło | i7
+# Tipp
+
+325 Ile gramów ma łyżka oleju?
+~ waga łyżki oleju | łyżka oliwy w gramach
+= Około 10 do 13 gramów.
+> Kupić olej | i7
+# Tipp
+
+326 Ile waży jajko?
+~ waga jajka | jajko rozmiar M ile gramów
+= W rozmiarze M 53 do 63 gramów ze skorupką, w rozmiarze L 63 do 73 gramów.
+> Kupić jajka | i7
+# Tipp
+
+327 Ile gramów ma szklanka mąki?
+~ waga szklanki mąki | szklanka mąki w gramach
+= Amerykańska miarka około 120 do 130 gramów. Mała niemiecka filiżanka to raczej 80.
+> Kupić mąkę | i7
+# Tipp
+
+328 Ile gramów ma szklanka cukru?
+~ waga szklanki cukru | szklanka cukru w gramach
+= Amerykańska miarka około 200 gramów.
+> Kupić cukier | i7
+# Tipp
+
+329 Ile centymetrów ma stopa?
+~ stopa na centymetry | stopa jednostka | stopa w cm
+= 30,48 centymetra. Stopa ma dwanaście cali.
+> Zapisać wymiary | i1
+# Tipp
+
+330 Ile kilometrów ma mila morska?
+~ mila morska w km | co to węzeł na morzu
+= 1,852 kilometra. Jeden węzeł to jedna mila morska na godzinę.
+> Zaplanować trasę | i1
+# Tipp
+
+332 Ile litrów ma metr sześcienny?
+~ metr sześcienny wody | kubik wody | m3 na litry
+= 1000 litrów. Na rachunku za wodę zużycie jest zwykle w metrach sześciennych.
+> Odczytać wodomierz | m1
+# Tipp
+
+333 Ile metrów ma kilometr?
+~ kilometr na metry | kilometr w metrach
+= 1000 metrów.
+> Iść na spacer | d1
+# Tipp
+
+334 Jak przeliczyć Fahrenheity na stopnie Celsjusza?
+~ Fahrenheit na Celsjusza | 350 Fahrenheit w piekarniku | przeliczanie temperatury | ile stopni to 100 fahrenheita | ile to 100 fahrenheitów
+= Odejmij 32 i podziel wynik przez 1,8. 350 stopni Fahrenheita w piekarniku to około 175 stopni Celsjusza.
+> Wypróbować przepis | i7
+# Tipp
+
+335 Ile to jest tuzin?
+~ tuzin ile sztuk | pół tuzina
+= Tuzin to 12 sztuk, pół tuzina 6.
+> Kupić jajka | d7
+# Tipp
+
+336 Jak obliczyć metry kwadratowe?
+~ obliczyć powierzchnię pokoju | metraż | długość razy szerokość
+= Długość razy szerokość w metrach. Pokój 4 na 5 metrów ma 20 metrów kwadratowych.
+> Zmierzyć pokój | i1
+# Tipp
+
+337 Jak obliczyć procenty?
+~ liczenie procentów | procent z liczby | jak policzyć rabat
+= Podziel liczbę przez 100 i pomnóż przez wartość procentową. 20 procent z 50 euro to więc 10 euro.
+> Wykorzystać rabat | i1
+# Tipp
+
+1126 Ile waży cebula?
+~ waga cebuli | średnia cebula gramy
+= Średnia cebula waży około 80 do 100 gramów, duża do 150. Dwie średnie to niecałe 200 gramów.
+> Kupić cebulę | i3
+# Tipp
+
+1127 Ile waży ziemniak?
+~ waga ziemniaka | ile ziemniaków to kilo
+= Średni ziemniak waży około 80 do 100 gramów. Kilogram to około 10 do 12 sztuk.
+> Kupić ziemniaki | i3
+# Tipp
+
+1128 Ile waży marchewka?
+~ waga marchewki | ile marchewek to kilo
+= Średnia marchewka waży około 80 do 100 gramów. Kilogram to około 10 do 12 sztuk.
+> Kupić marchew | i3
+# Tipp
+
+1129 Ile waży pomidor?
+~ waga pomidora | ile pomidorów to pół kilo
+= Zwykły pomidor waży około 80 do 100 gramów, koktajlowy około 15. Na 500 gramów potrzebujesz pięciu do sześciu zwykłych.
+> Kupić pomidory | i3
+# Tipp
+
+1130 Ile waży jabłko?
+~ waga jabłka | ile jabłek to kilo
+= Średnie jabłko waży około 150 do 180 gramów. Kilogram to więc około sześć sztuk.
+> Kupić jabłka | i3
+# Tipp
+
+1131 Ile waży banan?
+~ waga banana | ile bananów to kilo
+= Ze skórką około 180 gramów, bez skórki około 120. Kilogram to pięć do sześciu sztuk.
+> Kupić banany | i3
+# Tipp
+
+1132 Ile waży ząbek czosnku?
+~ ząbek czosnku w gramach | czosnek w proszku zamiast ząbka
+= Jeden ząbek waży około 3 do 5 gramów. Zamiast ząbka weź około ćwierć łyżeczki czosnku w proszku.
+> Kupić czosnek | i3
+# Tipp

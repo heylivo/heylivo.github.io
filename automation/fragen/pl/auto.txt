@@ -1,0 +1,197 @@
+68 Jak często sprawdzać ciśnienie w oponach?
+~ sprawdzić ciśnienie opon | pompowanie kół | powietrze w kołach
+= Najlepiej co dwa tygodnie i przed długą trasą. Mierz przy zimnych oponach.
+> Sprawdzić ciśnienie w oponach | d14
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+94 Jak często sprawdzać poziom oleju?
+~ bagnet oleju | olej silnikowy sprawdzić | dolać oleju do auta
+= Około raz w miesiącu i przed długą trasą. Auto stoi wtedy na równym. Jak to zrobić, przeczytasz w instrukcji.
+> Sprawdzić poziom oleju | m1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-vorbereiten-urlaub/
+
+95 Jak często wymieniać wycieraczki?
+~ wymiana wycieraczek co ile | wycieraczki zostawiają smugi
+= Około raz w roku lub gdy zostawiają smugi.
+> Wymienić wycieraczki | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+96 Kiedy zrobić przegląd klimatyzacji w aucie?
+~ serwis klimatyzacji samochodowej | klima w aucie słabo chłodzi | filtr kabinowy kiedy
+= Wiele warsztatów radzi co dwa lata. Filtr kabinowy wymienia się zwykle raz w roku.
+> Serwis klimatyzacji | m24
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/ausstattung/klimaanlage-tipps/
+
+97 Ile wytrzymuje akumulator samochodowy?
+~ żywotność akumulatora | stary akumulator w aucie | kiedy wymienić akumulator | akumulator padł | padł mi akumulator
+= Zwykle około 5 lat. Jeśli silnik ciężko odpala, daj go sprawdzić przed zimą.
+> Sprawdzić akumulator | y10-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/
+
+179 Jak często sprawdzać hamulce?
+~ kontrola hamulców | hamulce piszczą | klocki hamulcowe
+= Około raz w roku, na przykład przy zmianie opon. Jeśli przy hamowaniu coś szoruje lub drży, jedź od razu do warsztatu.
+> Sprawdzić hamulce | m12
+# Tipp
+
+180 Jak często wymieniać płyn hamulcowy?
+~ wymiana płynu hamulcowego | stary płyn hamulcowy
+= Zwykle co dwa lata. Dokładnie podaje to książka serwisowa.
+> Wymienić płyn hamulcowy | m24
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+181 Kiedy wymienić pasek rozrządu?
+~ rozrząd wymiana | pasek rozrządu po ilu kilometrach | zerwany rozrząd
+= To jest w książce serwisowej i zależy bardzo od auta. Trzymaj się terminu, zerwany pasek może zniszczyć silnik.
+> Sprawdzić termin rozrządu | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+182 Ile lat mogą mieć opony?
+~ wiek opon | stare opony | numer DOT na oponie
+= Po dziesięciu latach trzeba je wymienić, nawet jeśli bieżnik jest dobry. Wiek pokazuje numer DOT.
+> Sprawdzić wiek opon | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifenkauf/reifenalter/
+
+184 Co robić, gdy auto się zepsuje na drodze?
+~ awaria samochodu | stoję na poboczu | pomoc drogowa | auto stanęło na autostradzie
+= Włącz światła awaryjne, załóż kamizelkę i stań za barierką. Ustaw trójkąt, a potem zadzwoń po pomoc drogową.
+> Sprawdzić assistance | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/unfall-schaden-panne/panne/autopanne-tipps/
+
+185 Co robić po wypadku?
+~ stłuczka | miałem wypadek | miałam wypadek | ktoś wjechał w moje auto
+= Zabezpiecz miejsce, pomóż rannym i w razie rannych zadzwoń pod 112. Potem zrób zdjęcia, wymień dane i szybko zawiadom ubezpieczyciela.
+> Zgłosić wypadek ubezpieczycielowi | i1
+# HUK-Coburg | https://www.huk.de/fahrzeuge/ratgeber/unfall-pannen/erste-hilfe.html
+
+186 Jak często myć samochód?
+~ mycie auta co ile | myjnia | brudne auto
+= Około raz w miesiącu. Zimą warto częściej, bo sól drogowa szkodzi autu.
+> Umyć samochód | m1
+# Tipp
+
+187 Jak przygotować auto do zimy?
+~ auto na zimę | samochód zimą | przygotowanie samochodu do mrozu
+= Opony zimowe, płyn niezamarzający w chłodnicy i spryskiwaczach, sprawdzony akumulator i światła. Do auta włóż skrobaczkę i koc.
+> Przygotować auto do zimy | y10-15
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+188 Ile płynu niezamarzającego dać do spryskiwaczy?
+~ zamarznięte spryskiwacze | zimowy płyn do spryskiwaczy | proporcje płynu do szyb
+= To zależy od środka, proporcje są na butelce. W Niemczech powinien chronić, zależnie od regionu, do minus 25 stopni.
+> Dolać zimowego płynu | y11-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+189 Gdzie znajdę właściwe ciśnienie opon?
+~ ile bar w oponach | tabelka ciśnienia opon | jakie ciśnienie w kołach | ile powietrza w oponach | jakie ciśnienie powinno być w oponach
+= Na naklejce w drzwiach kierowcy lub pod klapką wlewu paliwa i w instrukcji. Przy pełnym załadunku potrzeba więcej.
+> Dopasować ciśnienie w oponach | i1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+191 Jak oszczędzać paliwo?
+~ auto dużo pali | mniejsze spalanie | oszczędna jazda | drogi diesel
+= Jedź przewidująco i sprawdzaj ciśnienie w oponach. Wyjmij zbędny ciężar i zdejmij bagażnik dachowy.
+> Sprawdzić ciśnienie w oponach | m1
+# ADAC | https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/sprit-sparen-tipps/
+
+645 Auto nie odpala, co robić?
+~ samochód nie chce zapalić | rozładowany akumulator | silnik nie zaskakuje | nie mogę uruchomić auta | auto nie chce odpalić | samochód mi nie odpala rano
+= Zwykle rozładował się akumulator. Wyłącz wszystko i odpal na kable: czerwony od plusa do plusa, czarny od minusa dawcy do gołego metalu przy silniku. Inaczej wezwij pomoc drogową.
+> Sprawdzić akumulator | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Starthilfekabel
+
+646 Co oznacza czerwona kontrolka w aucie?
+~ świeci się kontrolka | żółta kontrolka silnika | lampka na desce rozdzielczej
+= Czerwona znaczy: od razu bezpiecznie stanąć i zgasić silnik. Żółta znaczy: wkrótce do warsztatu. Znaczenie symbolu jest w instrukcji obsługi.
+> Zadzwonić do warsztatu | i1
+# Tipp
+
+647 Co robić, gdy złapię gumę?
+~ przebita opona | kapeć w aucie | flak | zmiana koła
+= Zjedź bezpiecznie na bok, włącz światła awaryjne, załóż kamizelkę i ustaw trójkąt. Potem koło zapasowe, zestaw naprawczy lub pomoc drogowa.
+> Naprawić oponę | i1
+# Tipp
+
+649 Na co uważać przy kupnie używanego auta?
+~ kupić używany samochód | auto z drugiej ręki | sprawdzić auto przed kupnem
+= Obejrzyj auto w dzień i na sucho, zrób jazdę próbną i sprawdź książkę serwisową, rdzę, opony i przegląd. Warto zapłacić za kontrolę w warsztacie.
+> Obejrzeć auto | i3
+# Tipp
+
+650 Jak sprzedać samochód?
+~ sprzedaż auta | ogłoszenie sprzedam auto | umowa sprzedaży samochodu
+= Umyj go, zrób dobre zdjęcia i przygotuj dokumenty oraz książkę serwisową. Spisz umowę, wydaj auto dopiero za pieniądze i zgłoś sprzedaż.
+> Sprzedać auto | i7
+# Tipp
+
+651 Co zrobić, gdy zamarznie zamek w aucie?
+~ zamarznięte drzwi samochodu | nie mogę otworzyć auta zimą | odmrażacz do zamków
+= Użyj odmrażacza do zamków, ale nie trzymaj go w aucie. Gorąca woda szkodzi. Przed zimą posmaruj uszczelki drzwi sztyftem ochronnym.
+> Kupić odmrażacz | y11-01
+# Tipp
+
+652 Jak szybko odparować szyby w aucie?
+~ zaparowane szyby | oszronione szyby | skrobanie szyb
+= Skieruj nawiew i klimatyzację na szybę, wyjmij mokre dywaniki i parasole. Na zewnątrz zeskrob wszystko, mała dziurka nie wystarczy.
+> Włożyć skrobaczkę do auta | y11-01
+# Tipp
+
+653 Jak pozbyć się zapachu w aucie?
+~ w aucie śmierdzi | smród w samochodzie | zapach papierosów w aucie
+= Dokładnie odkurz, wszystko wytrzyj i zostaw na noc miskę z sodą lub kawą. Jeśli śmierdzi nawiew, wymień filtr kabinowy.
+> Posprzątać auto w środku | m3
+# Tipp
+
+655 Jak dobrze ładować auto elektryczne?
+~ ładowanie elektryka | bateria w aucie elektrycznym | zasięg elektryka zimą
+= Na co dzień ładuj tylko do około 80 procent i rzadko rozładowuj do zera. Na długą trasę może być pełna. Zimą zasięg wyraźnie spada.
+> Naładować auto elektryczne | i1
+# Tipp
+
+656 Jak zaparkować tyłem?
+~ parkowanie równoległe | nie umiem parkować | parkowanie między autami
+= Stań obok przedniego auta, cofaj powoli i skręć do końca, gdy twoje tylne koło będzie przy jego tyle. Gdy auto stoi pod kątem około 45 stopni, skręć w drugą stronę.
+> Poćwiczyć parkowanie | i3
+# Tipp
+
+657 Jak przewieźć autem coś dużego?
+~ transport mebli autem | przewieźć lodówkę | bagażnik dachowy ładunek
+= Ciężkie rzeczy połóż nisko i tuż przy tylnej kanapie, i przypnij pasami. Uważaj na dopuszczalny ciężar dachu. Na bardzo duże rzeczy wypożycz auto dostawcze.
+> Wypożyczyć auto dostawcze | i3
+# Tipp
+
+1233 Jak odpalić auto na kable?
+~ kable rozruchowe | pożyczyć prąd od drugiego auta | odpalanie na krótko
+= Czerwony na plus rozładowanego, potem pełnego akumulatora, czarny na minus pełnego, potem na goły metal pod maską drugiego auta. Najpierw odpal auto dawcy. Kable zdejmij w odwrotnej kolejności.
+> Sprawdzić akumulator | i3
+# Tipp
+
+1234 Jak dolać płynu do spryskiwaczy?
+~ spryskiwacze nie pryskają | gdzie wlać płyn do szyb | pusty zbiornik spryskiwaczy
+= Otwórz maskę i znajdź korek ze znakiem szyby i strumienia wody. Wlej wodę z płynem do szyb, zimą niezamarzającym.
+> Dolać płynu do spryskiwaczy | m1
+# Tipp
+
+1235 Jak zmienić wycieraczki?
+~ założyć nowe wycieraczki | pióra wycieraczek | montaż wycieraczek
+= Odchyl ramię, wciśnij mały zaczep i zdejmij stare pióro. Nowe wskakuje ze słyszalnym kliknięciem. Jeśli tylko mażą, często wystarczy przetrzeć je wilgotną szmatką.
+> Wymienić wycieraczki | m12
+# Tipp
+
+1236 Co robić, gdy zatankuję złe paliwo?
+~ benzyna zamiast diesla | zatankowałem złe paliwo | zatankowałam ropę do benzyny
+= W żadnym razie nie uruchamiaj silnika i nie włączaj nawet zapłonu. Zepchnij auto na bok i wezwij pomoc drogową lub warsztat, wypompują zbiornik.
+> -
+# Tipp
+
+1953 Co robić przy gołoledzi?
+~ śliska droga | auto wpada w poślizg | jazda po lodzie
+= Jedź wolno, trzymaj duży odstęp, skręcaj łagodnie i hamuj wcześnie i ostrożnie. W poślizgu: noga z gazu, wciśnij sprzęgło i patrz tam, gdzie chcesz jechać.
+> -
+# Tipp
+
+1954 Co robić po zderzeniu ze zwierzęciem?
+~ potrąciłem sarnę | potrąciłam psa autem | dzik na drodze | zwierzę na drodze
+= Włącz światła awaryjne, załóż kamizelkę, ustaw trójkąt i wezwij policję, w Niemczech pod 110. Nie dotykaj zwierzęcia i nie zabieraj go. Poproś o zaświadczenie dla ubezpieczyciela.
+> Zgłosić ubezpieczycielowi zderzenie ze zwierzęciem | i1
+# Tipp

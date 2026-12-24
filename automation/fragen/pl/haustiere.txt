@@ -1,0 +1,521 @@
+108 Jak często odrobaczać psa?
+~ odrobaczanie psa | tabletki na robaki dla psa | pies ma robaki
+= Często radzi się cztery razy w roku. Zależy to od tego, jak żyje twój pies. Zapytaj weterynarza.
+> Odrobaczyć psa | m3
+# ESCCAP | https://esccap.de/parasiten/wuermer/wie-oft-hunde-entwurmen
+
+109 Jak często chodzić z kotem do weterynarza?
+~ kot u weterynarza | badanie kontrolne kota | kot kontrola
+= Raz w roku na kontrolę. Mniej więcej od siódmego roku życia potrzebuje dodatkowych wizyt, zapytaj weterynarza.
+> Kot: weterynarz | m12
+# HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
+
+110 Czy mój pies może jeść czekoladę?
+~ pies zjadł czekoladę | czekolada dla psa | czekolada trująca dla psa | mój pies zjadł czekoladę | pies zjadł tabliczkę czekolady
+= Nie, czekolada jest dla psów trująca. Jeśli ją zjadł, od razu zadzwoń do weterynarza.
+> Zapytać weterynarza | i0
+# Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf
+
+111 Czy psy mogą jeść winogrona?
+~ pies zjadł winogrona | rodzynki dla psa | pies zjadł rodzynki
+= Nie, winogrona i rodzynki mogą uszkodzić psu nerki. Jeśli je zjadł, od razu zadzwoń do weterynarza.
+> Zapytać weterynarza | i0
+# Kleintierklinik Universität Bern | https://www.kleintierklinik.unibe.ch/e18883/e577296/e577300/pane577303/e577305/Traubenvergiftung_ger.pdf
+
+112 Jak często czyścić kuwetę?
+~ kuweta | wymiana żwirku | żwirek dla kota śmierdzi
+= Kupy i grudki usuwaj codziennie. Żwirek zbrylający wymieniaj całkiem co dwa do czterech tygodni, inny co tydzień.
+> Wymienić żwirek | d14
+# Zooplus | https://www.zooplus.de/magazin/katze/katzenhaltung/umgang-mit-katzenstreu
+
+218 Czy psy mogą jeść cebulę?
+~ pies zjadł cebulę | czosnek dla psa | kot zjadł cebulę
+= Nie, cebula i czosnek są trujące dla psów i kotów, także gotowane. Od razu zadzwoń do weterynarza, jeśli zwierzę je zjadło.
+> Zapytać weterynarza | i0
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/reisen-mit-dem-tier/vergiftung-hund/
+
+219 Czy koty mogą jeść czekoladę?
+~ kot zjadł czekoladę | czekolada dla kota
+= Nie, czekolada jest trująca także dla kotów. Jeśli twój kot ją zjadł, od razu zadzwoń do weterynarza.
+> Zapytać weterynarza | i0
+# Royal Canin | https://www.royalcanin.com/de/cats/health-and-wellbeing/what-foods-are-toxic-for-my-cat
+
+220 Jak często szczepić psa?
+~ szczepienie psa | szczepionka na wściekliznę dla psa | książeczka zdrowia psa
+= Zależnie od szczepionki co roku lub co trzy lata. Następny termin jest w książeczce szczepień, zapytaj weterynarza.
+> Zaszczepić psa | m12
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/impfung
+
+221 Jak często odrobaczać kota?
+~ odrobaczanie kota | tabletka na robaki dla kota | kot ma robaki
+= Koty wychodzące co najmniej cztery razy w roku, domowe raz lub dwa razy. Albo oddaj kał do badania. Zapytaj weterynarza.
+> Odrobaczyć kota | m3
+# ESCCAP | https://www.esccap.de/parasiten/wuermer/wie-oft-katzen-entwurmen
+
+222 Jak często wychodzić z psem?
+~ spacer z psem | ile razy dziennie wyprowadzać psa | wyprowadzanie psa
+= Zwykle trzy do czterech razy dziennie. Ile ruchu potrzebuje, zależy od wieku i rasy.
+> Wyjść z psem | d1
+# Tractive | https://tractive.com/blog/de/gut-zu-wissen/gassi-gehen-mit-hund-wie-oft-ist-genug
+
+223 Jak często karmić psa?
+~ karmienie psa | ile razy dziennie karmić psa | karma dla psa ile
+= Dorosłe psy zwykle dwa razy dziennie, szczeniaki trzy do czterech razy. Ilość jest na opakowaniu.
+> Kupić karmę dla psa | m1
+# Royal Canin | https://www.royalcanin.com/de/dogs/weight-management/healthy-portioning
+
+224 Jak często karmić kota?
+~ karmienie kota | ile razy dziennie karmić kota | karma dla kota ile
+= Lepiej kilka małych porcji dziennie, co najmniej dwie. Świeża woda musi być zawsze.
+> Kupić karmę dla kota | m1
+# Zooplus | https://www.zooplus.de/magazin/katze/katzenernaehrung/futtermenge-katze
+
+225 Jak chronić psa przed kleszczami?
+~ obroża na kleszcze | kleszcze u psa ochrona | krople na kleszcze dla psa
+= Sprawdzaj go po każdym spacerze i zapytaj weterynarza o środek na kleszcze. Uwaga: niektóre środki dla psów są trujące dla kotów.
+> Odnowić ochronę psa przed kleszczami | m1
+# ESCCAP | https://esccap.de/tipps-gegen-zecken
+
+226 Jak wyjąć kleszcza psu?
+~ pies ma kleszcza | usunąć kleszcza u psa | kleszcz w psie
+= Chwyć szczypcami do kleszczy i wyciągnij powoli i równo do góry. Nie używaj oleju ani kleju. Obserwuj to miejsce.
+> Obejrzeć miejsce po kleszczu u psa | i7
+# ESCCAP | https://esccap.de/wie-entferne-ich-eine-zecke-richtig
+
+227 Jak często kąpać psa?
+~ kąpiel psa | pies śmierdzi | szampon dla psa
+= Tylko gdy jest naprawdę brudny lub brzydko pachnie. Użyj szamponu dla psów, nie dla ludzi.
+> Wykąpać psa | m3
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-baden
+
+228 Jak często obcinać psu pazury?
+~ obcinanie pazurów psu | za długie pazury u psa
+= Zwykle co cztery do sześciu tygodni. Jeśli głośno stukają o twardą podłogę, są za długie.
+> Sprawdzić pazury psa | m1
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundekrallen-schneiden
+
+229 Jak długo pies może być sam?
+~ zostawić psa samego | pies sam w domu | pies wyje gdy jest sam
+= Najwyżej około cztery do pięciu godzin i tylko, jeśli się tego nauczył. Szczeniaki dużo krócej.
+> Poszukać opiekuna dla psa | i7
+# web.de | https://web.de/magazine/ratgeber/haustiere/lange-hund-maximal-alleine-41429950
+
+230 Kto zajmie się moim zwierzakiem podczas urlopu?
+~ hotel dla psa | opieka nad kotem na wakacjach | co z psem na urlopie
+= Zapytaj rodzinę i przyjaciół lub zarezerwuj hotel dla zwierząt. W czasie ferii zrób to kilka miesięcy wcześniej.
+> Zorganizować opiekę dla zwierzaka | l90
+# Tipp
+
+231 Czy trzeba czipować kota?
+~ czip dla kota | czipowanie kota | kot bez czipa
+= W wielu miejscach to obowiązek dla kotów wychodzących, a zawsze pomaga w odnalezieniu. Wpisz czip także do rejestru.
+> Zaczipować kota | i14
+# Stadt Heidelberg | https://www.heidelberg.de/katzenschutz
+
+232 Jak często czyścić akwarium?
+~ wymiana wody w akwarium | brudne akwarium | rybki woda
+= Mniej więcej co tydzień lub dwa wymień około jednej trzeciej wody. Nigdy wszystkiego naraz.
+> Akwarium: wymienić wodę | d14
+# Zooplus | https://www.zooplus.de/magazin/aquaristik/aquarienpflege-wasseraufbereitung/wasserwechsel-aquarium
+
+233 Jak często czyścić klatkę królika?
+~ sprzątanie u królika | ściółka dla królika | królik śmierdzi
+= Kącik toaletowy codziennie, całą ściółkę co najmniej raz w tygodniu.
+> Posprzątać klatkę | d7
+# Bremer Tierschutzverein | https://www.bremer-tierschutzverein.de/fileadmin/user_upload/DOWNLOAD/Infos_rund_ums_Tier_Haustiere/Die_Haltung_von_Zwergkaninchen.pdf
+
+949 Ile lat żyje kot?
+~ długość życia kota | jak stary może być kot
+= Koty mogą dożyć nawet 20 lat. Pomagają dobra karma, ruch i regularne wizyty u weterynarza.
+> Kot do weterynarza | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+950 Ile lat żyje pies?
+~ długość życia psa | jak stary może być pies | pies ile żyje
+= Około 8 do 14 lat, zależnie od rasy i wielkości. Małe psy żyją zwykle dłużej niż duże.
+> Pies do weterynarza | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+951 Ile kosztuje pies?
+~ koszty psa miesięcznie | utrzymanie psa | pies ze schroniska cena
+= W Niemczech około 1200 do 1350 euro rocznie na karmę, podatek, ubezpieczenie i profilaktykę, czyli ponad 100 euro miesięcznie. Do tego dochodzi weterynarz. Pies ze schroniska kosztuje około 300 do 550 euro.
+> Odłożyć pieniądze na psa | m1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+952 Ile kosztuje kot?
+~ koszty kota miesięcznie | utrzymanie kota | ile wydaje się na kota
+= W Niemczech około 800 euro rocznie na karmę, żwirek i profilaktykę, czyli prawie 70 euro miesięcznie. Do tego weterynarz i jednorazowo 200 do 500 euro na wyposażenie.
+> Odłożyć pieniądze na kota | m1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+953 Czy koty mogą pić mleko?
+~ mleko dla kota | kot pije mleko | śmietana dla kota
+= Nie, dorosłe koty źle znoszą krowie mleko przez laktozę. Daj świeżą wodę. Jako rzadki przysmak może być mleko dla kotów bez laktozy.
+> Świeża woda dla kota | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzen-richtig-ernaehren/
+
+954 Jakie rośliny są trujące dla kotów?
+~ kwiaty trujące dla kota | kot zjadł kwiatka | bezpieczne rośliny dla kota
+= Bardzo groźne są lilie, także woda z wazonu. Trujące są też epipremnum, skrzydłokwiat, monstera, gwiazda betlejemska, tulipany, bluszcz, fikus i aloes. Jeśli kot coś zjadł, od razu dzwoń do weterynarza.
+> Sprawdzić, czy rośliny są trujące dla kota | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+955 Czy lilie są trujące dla kotów?
+~ kot zjadł lilię | lilia i kot
+= Tak, bardzo. Już małe ilości lub woda z wazonu mogą wywołać niewydolność nerek. Jeśli kot ją podgryzł, jedź od razu do weterynarza.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+956 Co jest trujące dla psów?
+~ czego pies nie może jeść | trujące jedzenie dla psa | zatrucie u psa
+= Czekolada, kawa, winogrona, rodzynki, cebula i słodzik ksylitol, na przykład w gumie do żucia. Groźne są też leki dla ludzi. Przy podejrzeniu od razu dzwoń do weterynarza i weź opakowanie.
+> Sprawdzić zagrożenia przy misce psa | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+957 Czego koty nie mogą jeść?
+~ trujące jedzenie dla kota | zakazane jedzenie dla kota
+= Czekolada, kawa, cebula, czosnek i szczypiorek są dla kotów trujące. Groźne są też leki dla ludzi. Przy podejrzeniu od razu zadzwoń do weterynarza.
+> Sprawdzić zagrożenia dla kota w kuchni | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+958 Co robić, gdy zwierzę zjadło coś trującego?
+~ zwierzę się zatruło | pies zjadł truciznę | kot otruty
+= Jedź od razu do weterynarza lub kliniki i zadzwoń po drodze. Weź opakowanie lub resztkę. Nie czekaj, niektóre trucizny działają dopiero po godzinach.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+959 Czy ksylitol jest trujący dla psów?
+~ pies zjadł gumę do żucia | ksylitol pies | słodzik dla psa
+= Tak, bardzo. Już mała ilość, na przykład z gumy bez cukru, może wywołać groźny dla życia spadek cukru. Jedź od razu do weterynarza.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+960 Czy psy mogą jeść kości?
+~ kość dla psa | kości z kurczaka pies | pies zjadł kość
+= Lepiej nie. Pies może się kością zranić lub dostać zaparcia. Lepsze są gryzaki ze sklepu zoologicznego.
+> Kupić psu gryzak | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+961 Czy psy mogą jeść surową wieprzowinę?
+~ surowe mięso dla psa | wieprzowina dla psa | pies zjadł surowe mięso
+= Nie, surowa wieprzowina jest zakazana. Pies może się przez nią zarazić chorobą Aujeszkyego. Wieprzowinę dawaj tylko całkiem ugotowaną.
+> Kupić karmę dla psa | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+962 Jak często karmić szczeniaka?
+~ karmienie szczeniaka | ile posiłków dla szczeniaka
+= Trzy do czterech razy dziennie. Mniej więcej od pół roku wystarczą dwa posiłki.
+> Nakarmić szczeniaka | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+963 Ile kuwet potrzebuję?
+~ dwa koty ile kuwet | liczba kuwet | gdzie postawić kuwetę
+= Zawsze o jedną więcej niż kotów. Przy dwóch kotach to trzy. Postaw je w spokojnych miejscach, z których kot widzi pokój.
+> Kupić kuwetę | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+964 Czy kot może mieszkać sam?
+~ jeden kot czy dwa | drugi kot | kot się nudzi sam
+= Lepsze są dwa koty, które się lubią, zwłaszcza gdy często cię nie ma. Mają wtedy zawsze towarzystwo.
+> Zapytać w schronisku o drugiego kota | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+965 Jak myć kotu zęby?
+~ zęby kota | kotu śmierdzi z pyszczka | pasta do zębów dla kota
+= Najlepiej dwa do trzech razy w tygodniu, pastą dla kotów. Przyzwyczajaj go powoli. Jeśli mocno pachnie mu z pyszczka, niech obejrzy go weterynarz.
+> Umyć kotu zęby | d3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/zahnpflege-und-zahngesundheit-bei-katzen/
+
+966 Kiedy wykastrować kota?
+~ kastracja kota | sterylizacja kotki | koszt kastracji kota
+= Najlepiej w okolicy dojrzałości płciowej, często w wieku około sześciu miesięcy. Dokładny moment poda weterynarz. W Niemczech kosztuje to około 150 do 300 euro.
+> Umówić kastrację | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/kastration-von-katzen/
+
+967 Jak chronić zwierzę w sylwestra?
+~ pies boi się fajerwerków | petardy i pies | kot w sylwestra
+= Nie zostawiaj zwierzęcia samego. Zamknij okna i rolety, włącz trochę głośniej radio lub telewizor i przygotuj spokojny kącik. Na dworze już dni wcześniej zabezpiecz psa podwójną smyczą.
+> Przygotować spokojne miejsce dla zwierzaka | y12-30
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/
+
+968 Czy pies w aucie musi być przypięty?
+~ pies w samochodzie | pasy dla psa | transporter dla psa
+= Tak, pies musi być zabezpieczony, bo w aucie traktuje się go jak ładunek. Weź transporter, pas z szelkami lub kratę. Zaplanuj przerwy z wodą.
+> Kupić zabezpieczenie dla psa do auta | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
+
+969 Czy można zostawić psa w aucie latem?
+~ pies w gorącym aucie | zostawić psa w samochodzie | pies zamknięty w aucie
+= Nie, nawet na chwilę i nawet z uchylonym oknem. Auto na słońcu szybko robi się śmiertelnie gorące. Gdy widzisz zwierzę w potrzebie, szukaj właściciela i dzwoń na policję, w Niemczech pod 110.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
+
+970 Ile trwa ciąża u psa?
+~ ciąża suki | suka szczenna | poród u psa
+= Około 63 do 65 dni, czyli mniej więcej dziewięć tygodni. Zwykle rodzi się od trzech do dwunastu szczeniąt.
+> Zadzwonić do weterynarza w sprawie suczki | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+971 Ile lat żyje królik?
+~ długość życia królika | królik miniaturka ile żyje
+= Króliki miniaturowe żyją około ośmiu do dziesięciu lat. Myśl więc długofalowo, zanim je kupisz.
+> Królik do weterynarza | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+972 Czy królik może mieszkać sam?
+~ jeden królik | dwa króliki razem | klatka dla królika za mała
+= Nie, trzymaj zawsze co najmniej dwa. Dwa króliki potrzebują przynajmniej sześciu metrów kwadratowych, zwykła klatka jest za mała. Samce powinny być wykastrowane.
+> Zaplanować wybieg dla królików | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+973 Co jedzą króliki?
+~ karma dla królika | jedzenie dla królika | czy królik może chleb
+= Przede wszystkim siano, które powinno być zawsze, do tego świeżą zieleninę i warzywa. Ziarno i chleb się nie nadają. Codziennie świeża woda.
+> Dołożyć siana | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+974 Ile lat żyje świnka morska?
+~ długość życia świnki morskiej | świnka morska ile żyje
+= Około sześć do ośmiu lat.
+> Świnka morska do weterynarza | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+975 Czy świnka morska może mieszkać sama?
+~ jedna świnka morska | ile świnek morskich razem
+= Nie, najlepiej żyją w małej grupie od trzech zwierząt. Idealny jest wykastrowany samiec i dwie samice. Nie łącz ich z królikami ani chomikami.
+> Zaplanować wybieg dla świnek | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+976 Co jedzą świnki morskie?
+~ jedzenie dla świnki morskiej | karma dla świnki morskiej
+= Siano, które leży zawsze pod łapką, i codziennie świeżą zieleninę oraz warzywa. Do tego świeża woda.
+> Nakarmić świnki morskie | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+977 Ile lat żyje chomik?
+~ długość życia chomika | chomik ile żyje
+= Chomiki syryjskie żyją tylko około dwa do trzech lat.
+> Posprzątać klatkę chomika | d7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+978 Czy chomik jest dobry dla dziecka?
+~ chomik dla dzieci | dziecko chce chomika | zwierzątko dla dziecka
+= Raczej nie. Chomiki śpią w dzień, hałasują w nocy i nie lubią przytulania. Najchętniej żyją całkiem same, więc nigdy dwa w jednej klatce.
+> Porozmawiać o zwierzątku | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+979 Ile lat żyje papużka falista?
+~ długość życia papużki | papuga ile żyje
+= Nawet 15 lat.
+> Papużka do weterynarza | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+980 Czy papużka falista może mieszkać sama?
+~ jedna papużka | druga papużka | samotna papuga
+= Nie, co najmniej we dwie, bo potrzebują innych papużek. Codziennie pozwól im polatać po pokoju i zamknij przy tym okna.
+> Wypuścić papużki | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+981 Kiedy dokarmiać ptaki?
+~ dokarmianie ptaków | karmnik dla ptaków | ptaki zimą karmić
+= Pokarm pomaga ptakom głównie w mróz i śnieg. Karmnik utrzymuj w czystości i suchy. W okolicach z dużą ilością pól może to mieć sens cały rok.
+> Dosypać karmy dla ptaków | d3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/vogelfuetterung/
+
+982 Co jedzą ptaki zimą?
+~ karma dla ptaków | słonina dla sikorek | chleb dla ptaków
+= Wróble i zięby lubią ziarna słonecznika i zboża, inne wolą płatki owsiane z odrobiną tłuszczu. Karma nie może być solona ani przyprawiona. Chleb się nie nadaje.
+> Kupić karmę dla ptaków | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/vogelfuetterung/
+
+983 Jak pomóc jeżowi?
+~ jeż w ogrodzie | znalazłem jeża | jeż zimą | co je jeż
+= Daj mu świeżą wodę, nigdy mleka. Młode jeże potrzebują przed zimą co najmniej 550 gramów, dorosłe kilograma. Jeśli jest słaby, ranny lub chodzi zimą, zadzwoń do ośrodka dla jeży lub weterynarza.
+> Zajrzeć do jeża w ogrodzie | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/igel/
+
+984 Co robić, gdy pisklę wypadnie z gniazda?
+~ znalazłem pisklę | młody ptak na ziemi | ptaszek wypadł z gniazda
+= Najpierw obserwuj z daleka, bo rodzice często dalej je karmią. Jeśli jest ranne, zadzwoń do ośrodka dla ptaków lub weterynarza. Jeśli siedzi w niebezpiecznym miejscu, posadź je w pobliskim krzaku.
+> Zajrzeć do ptaka | i0
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/jungvoegel/
+
+985 Co robić, gdy zaginie mi kot lub pies?
+~ zaginął kot | uciekł mi pies | kot nie wrócił do domu | zgubiony pies
+= Szukaj najpierw w pobliżu i pytaj sąsiadów. Zgłoś to w schronisku, na policji i w rejestrze zwierząt. Rozwieś kartki ze zdjęciem.
+> Zapytać w schronisku | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+986 Jak zarejestrować zwierzaka?
+~ rejestr zwierząt | zarejestrować psa | zarejestrować czip
+= Zaczipuj zwierzę u weterynarza i zgłoś numer w rejestrze zwierząt, często jest to bezpłatne. Sam czip nie wystarczy. Po przeprowadzce zmień tam adres.
+> Zarejestrować zwierzaka | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+987 Jak pomóc zwierzętom w upał?
+~ pies w upał | woda dla ptaków latem | gorąco dla zwierząt
+= Postaw na dworze płaską miskę ze świeżą wodą i wymieniaj ją codziennie. Z psem wychodź wcześnie rano i późno wieczorem, nigdy na gorący asfalt.
+> Dolać wody do miski | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/wildtiere-und-hitze/
+
+1257 Czy psy mogą jeść ser?
+~ ser dla psa | pies zjadł ser
+= Tak, mały kawałek od czasu do czasu jest w porządku.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1258 Czy psy mogą jeść jabłka?
+~ jabłko dla psa | pestki jabłka pies
+= Tak, kilka dojrzałych kawałków dziennie jest w porządku. Najpierw usuń pestki, jest w nich związek, z którego powstaje cyjanowodór.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-aepfel-essen
+
+1259 Czy psy mogą jeść awokado?
+~ awokado dla psa | pies zjadł awokado
+= Nie. Awokado zawiera persynę, która może być dla psów trująca. Jeśli twój pies je zjadł, zadzwoń do weterynarza.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1260 Czy psy mogą jeść orzechy?
+~ orzechy dla psa | pies zjadł orzeszki | orzechy makadamia pies
+= Lepiej nie. Orzechy makadamia i czarne orzechy włoskie są dla psów trujące, już cztery makadamie mogą być za dużo. Jeśli je zjadł, od razu dzwoń do weterynarza.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-nuesse-essen
+
+1261 Czy psy mogą jeść banany?
+~ banan dla psa | pies zjadł banana
+= Tak, dojrzałe i obrane. Psu poniżej dziesięciu kilo wystarczy kawałek w tygodniu, bo banany mają dużo cukru.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-bananen-essen
+
+1262 Czy psy mogą jeść jajka?
+~ jajko dla psa | surowe jajko pies
+= Tak, najlepiej gotowane. W surowych mogą być salmonelle, od których chorują też psy.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-eier-essen
+
+1263 Czy psy mogą jeść marchewkę?
+~ marchewka dla psa | surowa marchew pies
+= Tak, marchewka jest dla psów w porządku.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1264 Czy psy mogą jeść ryż lub makaron?
+~ ryż dla psa | makaron dla psa | ziemniaki dla psa
+= Tak, ryż i makaron twój pies może jeść, ziemniaki tylko gotowane.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1265 Czy psy mogą jeść pomidory lub paprykę?
+~ pomidor dla psa | papryka dla psa
+= Dojrzałe pomidory tak, ale niewiele. Surowa papryka nie nadaje się do miski.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1266 Czy psy mogą jeść melona lub maliny?
+~ melon dla psa | arbuz dla psa | owoce dla psa
+= Melon i maliny w małych ilościach tak, melon bez pestek. Winogrona, rodzynki i cytryna są zakazane.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1267 Co robić, gdy pies ma biegunkę?
+~ biegunka u psa | pies ma rozwolnienie | pies ma chory żołądek
+= Jeśli trwa dłużej niż 48 godzin, jest krew lub pies jest osłabiony, idź do weterynarza. Przy szczeniaku zadzwoń tam już po sześciu godzinach.
+> Zadzwonić do weterynarza | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/durchfall-beim-hund
+
+1268 Co robić, gdy kot nie je?
+~ kot nie chce jeść | kot stracił apetyt | kot nic nie zjadł
+= Jeśli nie je nic dłużej niż 24 godziny, musi pilnie do weterynarza. Tak samo, gdy przez kilka dni je wyraźnie mniej.
+> Zadzwonić do weterynarza | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/appetitlosigkeit
+
+1638 Czy psy mogą jeść chleb?
+~ chleb dla psa | pies zjadł surowe ciasto | bułka dla psa
+= Tak, mały kawałek suchego chleba od czasu do czasu nie szkodzi zdrowemu psu. Świeży chleb na drożdżach lub zakwasie nie jest dla niego, a surowe ciasto jest groźne: wtedy od razu do weterynarza.
+> -
+# Pets Deli | https://www.petsdeli.de/en/magazin/hunde/hunde-ernaehrung/duerfen-hunde-brot-essen
+
+1639 Ile wody dziennie potrzebuje pies?
+~ pies mało pije | pies dużo pije | woda dla psa ile
+= Około 60 mililitrów na kilogram wagi, pies ważący 10 kilo więc około 600 mililitrów. W upał, przy sporcie i suchej karmie więcej. Jeśli nagle pije dużo więcej lub wcale, zapytaj weterynarza.
+> Napełnić miskę świeżą wodą | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-trinkt-nicht-ursachen-behandlung
+
+1640 Czy koty mogą jeść tuńczyka?
+~ tuńczyk dla kota | ryba dla kota | kot zjadł tuńczyka z puszki
+= Tak, co kilka tygodni mała porcja w sosie własnym. Tuńczyk w oleju lub przyprawiony nie jest dla kotów. Przy chorych nerkach lepiej nie dawać go wcale.
+> -
+# familie.de | https://www.familie.de/artikel/duerfen-katzen-thunfisch-essen-oder-ist-er-gefaehrlich--h36xj2v435
+
+1641 Dlaczego mój kot je trawę?
+~ kot je trawę | trawa dla kota | kot gryzie kwiatki
+= Prawdopodobnie pomaga mu to pozbyć się sierści i niestrawnych resztek, do końca nie jest to wyjaśnione. Postaw trawę dla kota i trzymaj z dala trujące rośliny.
+> Kupić nową trawę dla kota | d28
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzenernaehrung/das-richtige-katzengras
+
+1642 Jak oduczyć kota drapania kanapy?
+~ kot drapie kanapę | kot niszczy meble | drapak dla kota
+= Postaw stabilny drapak tuż obok kanapy i chwal kota, gdy go używa. Na jakiś czas przykryj to miejsce na kanapie. Nie krzycz, drapanie jest dla kotów ważne.
+> -
+# Tipp
+
+1643 Jak oduczyć psa ciągnięcia na smyczy?
+~ pies ciągnie na smyczy | chodzenie przy nodze | nauka chodzenia na smyczy
+= Stań, gdy smycz się napnie, i idź dalej dopiero, gdy będzie luźna. Pochwała i smakołyk, gdy idzie obok ciebie. Ćwicz krótko i codziennie, trwa to kilka tygodni.
+> Poćwiczyć chodzenie na smyczy | d1
+# Tipp
+
+1644 Jak nauczyć szczeniaka czystości?
+~ szczeniak sika w domu | nauka czystości | szczeniak załatwia się na dywan
+= Po spaniu, jedzeniu i zabawie od razu wychodź z nim i tam go chwal. Dobry rytm to co dwie godziny. Nie krzycz, wiele psów umie to w wieku czterech do sześciu miesięcy.
+> -
+# Tipp
+
+1645 Co jest potrzebne dla nowego kota?
+~ wyprawka dla kota | przygotować dom na kota | bierzemy kota
+= Transporter, kuweta ze żwirkiem, osobne miski na jedzenie i wodę, drapak, karma i spokojny kącik. Szybko umów wizytę u weterynarza.
+> Wizyta u weterynarza z kotem | i7
+# Tipp
+
+1646 Co jest potrzebne dla szczeniaka?
+~ wyprawka dla szczeniaka | bierzemy szczeniaka | nowy piesek zakupy
+= Legowisko, dwie miski, karma dla szczeniąt, smycz z szelkami, zabawki, woreczki na kupy i transporter do auta. Pamiętaj o weterynarzu, ubezpieczeniu i podatku od psa, jeśli u ciebie obowiązuje.
+> Zgłosić psa do podatku | i7
+# Tipp
+
+1974 Dlaczego mój pies tyle szczeka?
+~ pies ciągle szczeka | szczekanie na ludzi | oduczyć psa szczekania
+= Często z nudów, ze strachu, bo pilnuje lub chce uwagi. Znajdź powód, daj mu więcej ruchu i zadań dla głowy i chwal każdą spokojną minutę. Nie krzycz.
+> -
+# Tipp
+
+1975 Jak nauczyć psa komendy siad?
+~ nauczyć psa siadać | tresura psa | komendy dla psa
+= Trzymaj smakołyk nad nosem i prowadź go powoli do tyłu, wtedy pies siada. Powiedz w tym momencie „siad” i od razu nagródź. Lepiej pięć razy dziennie po dwie minuty niż raz długo.
+> Poćwiczyć z psem | d1
+# Tipp
+
+1976 Dlaczego mój pies tak linieje?
+~ pies gubi sierść | sierść psa wszędzie | linienie psa
+= Zwykle to wymiana sierści wiosną i jesienią, trwa sześć do ośmiu tygodni. Szczotkuj go wtedy codziennie. Łyse miejsca, świąd lub łupież pokaż weterynarzowi.
+> Wyszczotkować psa | d2
+# Tipp
+
+1977 Co robić, gdy kot nie korzysta z kuwety?
+~ kot sika poza kuwetą | kot nie może się wysikać | kot sika na łóżko
+= Jeśli nie może siusiać lub przy tym krzyczy, jedź od razu do weterynarza, to nagły przypadek. Jeśli załatwia się obok: czysta kuweta, spokojne miejsce, inny żwirek i też zapytaj weterynarza.
+> -
+# Tipp
+
+1978 Ile kosztuje ubezpieczenie zwierzęcia?
+~ ubezpieczenie dla psa | ubezpieczenie dla kota | polisa na weterynarza
+= W Niemczech dla kota często od 15 euro, dla psa od 30 euro miesięcznie, samo ubezpieczenie operacji taniej. Im starsze zwierzę, tym drożej. Ubezpieczenie od szkód wyrządzonych przez psa jest w wielu krajach związkowych obowiązkowe.
+> Porównać ubezpieczenia dla zwierząt | i7
+# Tipp
+
+1979 Jak zapoznać ze sobą dwa koty?
+~ koty się biją | nowy kot i stary kot | koty na siebie syczą
+= Powoli: najpierw osobne pokoje, zamiana kocyków, potem karmienie przez kratkę. Spotkania krótkie, syczenie trzeba przetrwać. Trwa to od dni do tygodni. Każdy potrzebuje własnej kuwety i miski.
+> -
+# Tipp

@@ -1,0 +1,485 @@
+128 Jak często robić kopię zapasową?
+~ backup | kopia zapasowa danych | zabezpieczyć dane na komputerze
+= Najlepiej automatycznie codziennie, a przynajmniej raz w miesiącu. Ważne dane trzymaj w dwóch miejscach.
+> Zrobić kopię zapasową | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html
+
+129 Kiedy zmienić hasło?
+~ jak często zmieniać hasła | stare hasło | wyciek hasła
+= Od razu, jeśli mogło zostać skradzione. Poza tym długie, osobne hasło do każdego konta jest ważniejsze niż częste zmiany.
+> Sprawdzić hasła | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+130 Jak dbać o baterię telefonu?
+~ oszczędzać baterię w telefonie | ładowanie telefonu przez noc | do ilu procent ładować telefon
+= Ładuj ją w miarę możliwości między 20 a 80 procent i nie zostawiaj telefonu na słońcu.
+> Sprawdzić stan baterii | m6
+# Heise | https://www.heise.de/tipps-tricks/Akku-schonen-so-laden-Sie-Ihre-Geraete-richtig-4856872.html
+
+131 Jak zwolnić miejsce w telefonie?
+~ pamięć telefonu pełna | brak miejsca w telefonie | telefon jest pełny | za mało pamięci | nie mam już miejsca w telefonie | telefon mówi że brak pamięci
+= Usuń duże filmy i aplikacje, których nie używasz. Ważne zdjęcia najpierw zabezpiecz.
+> Zrobić porządek w telefonie | m3
+# Tipp
+
+132 Jak często restartować router?
+~ zrestartować router | router reset co ile | aktualizacja routera
+= Tylko gdy internet jest wolny lub przerywa. Ważniejsze, żeby aktualizacje instalowały się same.
+> Sprawdzić aktualizację routera | m3
+# Tipp
+
+278 Jak zabezpieczyć zdjęcia?
+~ kopia zdjęć | zdjęcia na dysk | nie stracić zdjęć z telefonu
+= Włącz automatyczną kopię w chmurze lub skopiuj zdjęcia na dysk. Najlepiej jedno i drugie.
+> Zabezpieczyć zdjęcia | m1
+# Tipp
+
+279 Jak często robić aktualizacje?
+~ aktualizacja telefonu | aktualizować system | czy instalować aktualizacje
+= Najlepiej automatycznie i od razu, zwłaszcza aktualizacje bezpieczeństwa.
+> Sprawdzić aktualizacje | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Updates-Browser-Open-Source-Software/Wichtige-Softwareupdates/wichtige-softwareupdates_node.html
+
+280 Jak stworzyć bezpieczne hasło?
+~ dobre hasło | silne hasło | menedżer haseł
+= Co najmniej 12 znaków i inne do każdego konta. Menedżer haseł zapamięta je za ciebie.
+> Sprawdzić hasła | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+281 Co to jest logowanie dwuetapowe?
+~ weryfikacja dwuetapowa | 2FA | kod SMS przy logowaniu
+= Po haśle potrzebny jest jeszcze kod, na przykład z telefonu. Włącz je dla poczty i banku.
+> Włączyć logowanie dwuetapowe | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+282 Co robić, gdy ukradną mi telefon?
+~ skradziony telefon | ukradli mi komórkę | zablokować telefon po kradzieży
+= Zlokalizuj i zablokuj go z innego urządzenia, zablokuj kartę SIM i zmień ważne hasła. Potem idź na policję.
+> Zamówić nową kartę SIM | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/handy-diebstahl
+
+283 Co robić, gdy telefon wpadnie do wody?
+~ telefon wpadł do toalety | zalany telefon | mokra komórka | telefon w ryżu | telefon wpadł mi do toalety | telefon wpadł do wody | zalałem telefon | zalałam telefon
+= Od razu wyłącz, wytrzyj i nie ładuj. Niech schnie na powietrzu, bez suszarki i bez ryżu.
+> Sprawdzić telefon po wysuszeniu | i2
+# t3n | https://t3n.de/news/smartphone-wasserschaden-was-tun-578601/
+
+284 Dlaczego moje wifi jest takie wolne?
+~ wolny internet | słaby zasięg wifi | internet się zacina
+= Postaw router na wolnym miejscu pośrodku mieszkania, nie za meblami. Uruchom go ponownie i zmierz prędkość tuż obok.
+> Zmierzyć prędkość internetu | m6
+# Tipp
+
+285 Ile lat wytrzymuje laptop?
+~ żywotność laptopa | stary laptop | czy naprawiać laptopa
+= Zwykle około pięć do siedmiu lat. Nowa bateria lub dysk SSD często przedłużają mu życie.
+> Wyczyścić i sprawdzić laptop | m12
+# Tipp
+
+286 Jak wyczyścić telefon?
+~ brudny ekran telefonu | czyszczenie smartfona | odkazić telefon
+= Miękką, lekko wilgotną ściereczką. Bez środków szorujących, a złącza muszą zostać suche.
+> Wyczyścić telefon | d7
+# Tipp
+
+288 Gdzie wyrzucić stare telefony i baterie?
+~ zużyte baterie | elektrośmieci | oddać stary sprzęt
+= Nigdy do zwykłych śmieci. Baterie do pojemnika w sklepie, urządzenia do punktu zbiórki lub do większych sklepów z elektroniką.
+> Oddać elektrośmieci | m6
+# Umweltbundesamt | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/alte-elektrogeraete-richtig-entsorgen
+
+289 Jak często wyłączać komputer?
+~ restart komputera | zostawiać komputer włączony | komputer w uśpieniu
+= Co najmniej raz w tygodniu uruchom go ponownie, wtedy aktualizacje instalują się do końca.
+> Uruchomić ponownie komputer | d7
+# Tipp
+
+302 Ile wytrzymuje bateria w telefonie?
+~ żywotność baterii telefonu | bateria szybko pada | telefon szybko się rozładowuje | bateria szybko się rozładowuje | telefon ciągle rozładowany | bateria w telefonie nie trzyma
+= Zwykle około dwa do trzech lat. Jeśli szybko pada, często opłaca się nowa bateria zamiast nowego telefonu.
+> Sprawdzić baterię | m12
+# Tipp
+
+303 Jak zrobić zrzut ekranu w telefonie?
+~ screenshot | zrobić zdjęcie ekranu | screen na iPhonie
+= Zwykle naciskasz krótko razem przycisk boczny i ściszania. W iPhonie bez przycisku Home to przycisk boczny i zwiększania głośności.
+> Uporządkować zrzuty ekranu | m3
+# Tipp
+
+304 Co robić, gdy telefon się zawiesi?
+~ telefon nie reaguje | czarny ekran w telefonie | telefon się zaciął
+= Uruchom go ponownie, trzymając przyciski dłużej. Jeśli ekran jest nadal czarny, ładuj go pół godziny i spróbuj jeszcze raz.
+> Zabezpieczyć telefon | m1
+# Tipp
+
+305 Jak połączyć słuchawki przez Bluetooth?
+~ słuchawki bezprzewodowe | sparować słuchawki | słuchawki nie łączą się
+= Włącz w słuchawkach tryb parowania i otwórz w telefonie ustawienia Bluetooth. Tam stuknij nazwę słuchawek.
+> Naładować słuchawki | d7
+# Tipp
+
+306 Jak drukować z telefonu?
+~ wydrukować z komórki | drukarka i telefon | druk przez wifi
+= Telefon i drukarka muszą być w tej samej sieci wifi. Otwórz dokument, stuknij „Udostępnij”, a potem „Drukuj”.
+> Sprawdzić tusz w drukarce | m3
+# Tipp
+
+307 Jak opróżnić kosz na komputerze?
+~ kosz w Windows | usunąć pliki na stałe | pełny kosz na pulpicie
+= Kliknij kosz prawym przyciskiem myszy i wybierz „Opróżnij kosz”. Najpierw zajrzyj do środka, potem pliki zwykle przepadają.
+> Zrobić porządek w komputerze | m3
+# Tipp
+
+308 Jak znaleźć plik na komputerze?
+~ zgubiony plik | gdzie zapisał się dokument | szukam pliku | folder pobrane
+= Naciśnij klawisz Windows, a na Macu Command i spację, i wpisz nazwę. Zajrzyj też do folderu „Pobrane”.
+> Uporządkować pliki | m3
+# Tipp
+
+309 Jak utrzymać porządek w poczcie e-mail?
+~ pełna skrzynka mailowa | za dużo maili | porządek w mailach
+= Wypisz się z newsletterów, których nie czytasz, i usuń stare maile z dużymi załącznikami. Często wystarczy dziesięć minut raz w miesiącu.
+> Uporządkować pocztę | m1
+# Tipp
+
+310 Co robić, gdy komputer jest wolny?
+~ laptop muli | komputer się zacina | przyspieszyć komputer | wolny komputer
+= Uruchom go ponownie i zamknij programy, których nie potrzebujesz. Potem sprawdź wolne miejsce i zainstaluj aktualizacje.
+> Zrobić porządek w komputerze | m3
+# Tipp
+
+311 Jak wyczyścić klawiaturę i mysz?
+~ okruszki w klawiaturze | brudna klawiatura | czyszczenie myszki
+= Wyłącz urządzenie i ostrożnie wytrzep klawiaturę. Potem przetrzyj ją lekko wilgotną ściereczką.
+> Wyczyścić klawiaturę | m3
+# Tipp
+
+312 Jak udostępnić internet z telefonu?
+~ hotspot | internet z komórki na laptop | router z telefonu
+= Włącz w ustawieniach „Hotspot” i połącz drugie urządzenie z podaną nazwą sieci. Zużywa to twój pakiet danych.
+> Sprawdzić pakiet danych | m1
+# Tipp
+
+313 Jak oszczędzać dane komórkowe?
+~ skończył się internet w telefonie | zużycie danych | pakiet internetu za mały
+= Filmy i aktualizacje pobieraj tylko przez wifi i włącz w ustawieniach oszczędzanie danych. Tam zobaczysz też, która aplikacja zużywa najwięcej.
+> Sprawdzić zużycie danych | m1
+# Tipp
+
+604 Co robić, gdy drukarka nie drukuje?
+~ drukarka nie działa | drukarka robi paski | zacięta drukarka
+= Wyłącz i włącz drukarkę oraz komputer, sprawdź papier, tusz i wifi. Usuń zawieszone wydruki. Przy paskach uruchom czyszczenie głowicy.
+> Kupić tusz do drukarki | i3
+# Tipp
+
+605 Co robić, gdy wifi nie działa?
+~ internet nie działa | brak internetu | router miga na czerwono | nie ma internetu w domu | wifi ciągle przerywa | internet ciągle się rozłącza | nie mam internetu w domu
+= Wyjmij wtyczkę routera, poczekaj 30 sekund i włóż ją z powrotem. Jeśli po kilku minutach nie pomoże, sprawdź w telefonie, czy dostawca zgłasza awarię.
+> Zadzwonić do dostawcy internetu | i1
+# Tipp
+
+606 Gdzie znajdę hasło do wifi?
+~ hasło wifi na routerze | zapomniane hasło do wifi | klucz sieci
+= Zwykle jest na spodzie routera. Jeśli było zmienione, znajdziesz je w ustawieniach wifi połączonego telefonu lub komputera.
+> Zapisać hasło do wifi | i1
+# Tipp
+
+607 Jak udostępnić wifi gościom?
+~ wifi dla gości | sieć gościnna | kod QR do wifi
+= Włącz w routerze sieć dla gości, wtedy twoja sieć domowa jest chroniona. Wiele telefonów pokazuje w ustawieniach wifi też kod QR.
+> Ustawić wifi dla gości | i7
+# Tipp
+
+608 Co robić, gdy zapomnę hasła?
+~ nie pamiętam hasła | zapomniane hasło | zresetować hasło | odzyskać hasło | zapomniałem hasła do komputera | zapomniałam hasła | zapomniałem hasła
+= Stuknij na stronie logowania „Nie pamiętam hasła”. Dostaniesz e-mail lub SMS do zmiany. Nowe zapisz w menedżerze haseł.
+> Uporządkować hasła | i7
+# Tipp
+
+609 Jak znaleźć zgubiony telefon?
+~ zgubiłem telefon | zgubiłam telefon | gdzie jest mój telefon | zlokalizować telefon
+= Otwórz na innym urządzeniu „Znajdź” od Apple lub „Znajdź moje urządzenie” od Google. Tam możesz uruchomić dźwięk, zlokalizować telefon i go zablokować.
+> Włączyć lokalizację telefonu | i1
+# Tipp
+
+610 Jak przenieść dane na nowy telefon?
+~ kopiować dane ze starego telefonu | kontakty na nowy telefon | przeniesienie zdjęć na nowy telefon
+= Połóż oba telefony obok siebie i postępuj według instrukcji przy konfiguracji. Wcześniej zrób kopię, w WhatsAppie także w samej aplikacji.
+> Skonfigurować nowy telefon | i3
+# Tipp
+
+611 Co zrobić przed sprzedażą starego telefonu?
+~ sprzedać telefon | przywrócić ustawienia fabryczne | wyczyścić telefon przed oddaniem
+= Zabezpiecz dane, wyloguj się z konta Apple lub Google i przywróć ustawienia fabryczne. Wyjmij też kartę SIM.
+> Sprzedać stary telefon | i7
+# Tipp
+
+612 Jak usunąć zdjęcia z telefonu?
+~ skasować zdjęcia | odzyskać usunięte zdjęcia | ostatnio usunięte
+= Zaznacz je w galerii i stuknij kosz. Zwykle leżą jeszcze około 30 dni w „Ostatnio usunięte” i da się je stamtąd przywrócić.
+> Przejrzeć zdjęcia | m3
+# Tipp
+
+613 Jak usunąć aplikację?
+~ odinstalować aplikację | skasować apkę | niepotrzebna aplikacja
+= Przytrzymaj ikonę aplikacji i wybierz „Usuń aplikację” lub „Odinstaluj”. Trwająca subskrypcja się przez to nie kończy, wypowiadasz ją osobno.
+> Przejrzeć aplikacje | m3
+# Tipp
+
+614 Jak usunąć konto na Instagramie lub Facebooku?
+~ skasować Facebooka | usunąć Instagrama | konto na Facebooku usunąć
+= Poszukaj w ustawieniach „Usuń konto”, zwykle w zarządzaniu kontem. Najpierw pobierz swoje zdjęcia. Często konto znika na dobre dopiero po około 30 dniach.
+> Usunąć konto | i3
+# Tipp
+
+615 Jak wyczyścić pamięć podręczną?
+~ wyczyścić cache | usunąć historię przeglądania | strona się źle ładuje
+= Otwórz ustawienia przeglądarki, potem prywatność i „Usuń dane przeglądania”. Na niektórych stronach trzeba się potem zalogować od nowa.
+> Wyczyścić dane przeglądania | m3
+# Tipp
+
+616 Jak rozpoznać fałszywy sklep internetowy?
+~ fake shop | oszukany sklep online | czy ten sklep jest prawdziwy
+= Uważaj na bardzo niskie ceny, płatność tylko z góry i brak danych firmy. Wyszukaj nazwę ze słowem „opinie”.
+> Sprawdzić sklep | i1
+# Tipp
+
+618 Po czym poznać wirusa na komputerze?
+~ wirus w laptopie | komputer zawirusowany | wyskakują dziwne okna
+= Komputer zwalnia, pokazuje obce okna lub sam otwiera strony. Odłącz internet, zrób pełne skanowanie i zmień potem hasła na innym urządzeniu.
+> Przeskanować komputer | m1
+# Tipp
+
+619 Jak zmniejszyć film?
+~ film za duży do wysłania | wysłać długie wideo | skompresować wideo
+= Wrzuć go do chmury i wyślij tylko link. Albo przytnij film w galerii i wybierz niższą rozdzielczość.
+> Wysłać film | i1
+# Tipp
+
+620 Jak zeskanować dokument telefonem?
+~ skan telefonem | zrobić skan PDF | skaner w telefonie
+= W iPhonie działa to w „Notatkach” lub „Plikach” przez aparat, w Androidzie w Google Drive przez „Skanuj”. Oba zapisują jako PDF.
+> Zeskanować dokumenty | i3
+# Tipp
+
+621 Jak zeskanować kod QR?
+~ kod QR | QR kod telefonem | kwadratowy kod zeskanować
+= Otwórz aparat, skieruj go na kod i stuknij link, który się pojawi. Sprawdź najpierw, czy adres wygląda wiarygodnie.
+> Wypróbować kod QR | i1
+# Tipp
+
+622 Jak wyciszyć telefon na noc?
+~ tryb nie przeszkadzać | telefon na cicho | wyciszenie powiadomień w nocy
+= Ustaw w ustawieniach „Nie przeszkadzać” o stałych godzinach. Budzik i tak zadzwoni, a ważne kontakty możesz przepuścić.
+> Ustawić Nie przeszkadzać | i1
+# Tipp
+
+623 Jak wydłużyć pracę baterii w laptopie?
+~ laptop szybko się rozładowuje | bateria laptopa słaba | oszczędzanie energii laptop
+= Przyciemnij ekran, zamknij zbędne programy i włącz oszczędzanie energii. Dla długiego życia trzymaj baterię zwykle między 20 a 80 procent.
+> Sprawdzić baterię laptopa | m6
+# Tipp
+
+624 Dlaczego telefon się grzeje?
+~ gorący telefon | telefon się przegrzewa | spuchnięta bateria
+= Często to gry, nawigacja, słońce lub ładowanie. Zdejmij etui, zamknij aplikacje i połóż go w cieniu, nigdy w lodówce. Jeśli bateria puchnie, nie używaj go.
+> Oddać telefon do sprawdzenia | i1
+# Tipp
+
+625 Dlaczego telefon się nie ładuje?
+~ telefon nie ładuje | ładowarka nie działa | brudne gniazdo ładowania
+= Wypróbuj najpierw inny kabel i zasilacz. Często w gnieździe jest kurz, który przy wyłączonym telefonie ostrożnie wyjmiesz drewnianym patyczkiem.
+> Kupić kabel do ładowania | i3
+# Tipp
+
+626 Jak zrobić wideokonferencję?
+~ spotkanie na Zoomie | rozmowa wideo | kamera na spotkaniu online
+= Otwórz link kilka minut wcześniej i sprawdź dźwięk oraz kamerę. Usiądź twarzą do światła i wyłączaj mikrofon, gdy nie mówisz.
+> Przetestować wideorozmowę | i0
+# Tipp
+
+627 Jak założyć adres e-mail?
+~ założyć pocztę | nowy mail | skrzynka na Gmailu
+= Wybierz dostawcę, na przykład Gmail lub Outlook, prostą nazwę i mocne hasło. Podaj też numer do odzyskania konta.
+> Założyć adres e-mail | i1
+# Tipp
+
+628 Jak wypisać się z newslettera?
+~ niechciane maile reklamowe | spam w poczcie | zrezygnować z newslettera
+= Na samym dole maila jest zwykle „Wypisz się”. Przy nieznanych nadawcach nic nie klikaj, tylko oznacz mail jako spam.
+> Wypisać się z newslettera | i7
+# Tipp
+
+629 Jaki telewizor pasuje do mojego pokoju?
+~ ile cali telewizor | wielkość telewizora | odległość od telewizora
+= Zmierz odległość od kanapy w centymetrach i podziel ją przez około cztery. Przy 2,5 metra to około 60 cali, jeśli lubisz duży obraz, inaczej trochę mniej.
+> Zmierzyć miejsce na telewizor | i7
+# Tipp
+
+1104 Czy dostanę zwrot, gdy internet nie działa?
+~ awaria internetu odszkodowanie | brak internetu od kilku dni | rekompensata od dostawcy internetu
+= Tak, przy całkowitej awarii w Niemczech należy ci się rekompensata od trzeciego dnia po zgłoszeniu. Zgłoś więc awarię od razu i zapisz datę.
+> Zapytać dostawcę internetu | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-langsam-oder-ausgefallen-was-betroffene-tun-koennen-12763
+
+1105 Kiedy mogę wypowiedzieć umowę na telefon?
+~ wypowiedzenie abonamentu na telefon | umowa z operatorem | zrezygnować z abonamentu komórkowego
+= Na koniec minimalnego okresu, z najwyżej miesięcznym wypowiedzeniem. Potem w Niemczech możesz odejść w każdej chwili z miesięcznym terminem.
+> Wypowiedzieć umowę na telefon | l35
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/anbieter-wechseln-so-ermitteln-sie-ihren-kuendigungstermin-13709
+
+1106 Czy telefon w innych krajach UE kosztuje dodatkowo?
+~ roaming | internet za granicą | dzwonienie z zagranicy
+= W UE nie, tam dzwonisz i surfujesz jak w domu. W Szwajcarii, Turcji, na statkach i w samolocie może być bardzo drogo, wyłącz tam roaming danych.
+> Sprawdzić roaming danych | l1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internationales-roaming-bei-wlan-und-mobilfunk-kostenfallen-vermeiden-27954
+
+1107 Jak chronić się przed niechcianymi płatnymi usługami w telefonie?
+~ premium SMS | dziwne opłaty na rachunku za telefon | blokada usług premium
+= Poproś operatora o bezpłatną blokadę usług innych firm. Co miesiąc sprawdzaj rachunek i od razu reklamuj obce pozycje na piśmie.
+> Sprawdzić rachunek za telefon | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/drittanbietersperre-schutz-vor-ungewollten-abos-12613
+
+1108 Ktoś włamał się na moje konto, co robić?
+~ zhakowane konto | ktoś zna moje hasło | włamanie na Facebooka | przejęte konto
+= Od razu zmień hasło, także wszędzie, gdzie używasz tego samego. Włącz logowanie dwuetapowe i ostrzeż kontakty. Jeśli nie możesz wejść, skorzystaj z pomocy dostawcy.
+> Zmienić hasła | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/erste-hilfe-bei-gehackten-onlinekonten-63228
+
+1109 Dostałem wiadomość „Cześć mamo”, co to jest?
+~ oszustwo na dziecko | wiadomość mamo mam nowy numer | oszustwo na WhatsAppie
+= To prawie na pewno oszustwo. Nic nie przelewaj i zadzwoń do dziecka pod stary numer. Zablokuj nadawcę i zgłoś to policji, jeśli pieniądze już wyszły.
+> Ostrzec rodzinę przed oszustwem | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/hallo-mama-hallo-papa-betrugsversuche-ueber-whatsapp-und-sms-72910
+
+1110 Jak bezpiecznie sprzedawać w ogłoszeniach internetowych?
+~ sprzedaż w internecie | oszustwo przy sprzedaży | sprzedać używane rzeczy online
+= Pisz tylko na czacie platformy i nie otwieraj przysłanych linków do płatności. Nigdy nie podawaj danych karty, żeby dostać pieniądze. Najbezpieczniejszy jest odbiór osobisty i gotówka.
+> Sprawdzić ogłoszenie | i3
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/betrug-mit-kleinanzeigen-diese-maschen-sollten-sie-kennen-110389
+
+1111 Moja paczka nie dotarła, co robić?
+~ zamówienie nie przyszło | paczka zaginęła | sklep nie wysłał towaru
+= Zwróć się do sprzedawcy, nie do kuriera. Przy zakupie online w Niemczech to on ponosi ryzyko, aż paczka będzie u ciebie. Wyznacz mu termin na nową wysyłkę lub zwrot pieniędzy.
+> Zapytać sprzedawcę o paczkę | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083
+
+1112 Czy mogę zwrócić towar bez oryginalnego opakowania?
+~ zwrot bez opakowania | wyrzuciłem karton a chcę oddać | odesłać zakupy z internetu
+= Tak, przy zakupach online możesz odstąpić od umowy także bez oryginalnego opakowania. Zapakuj towar dobrze, żeby doszedł cały.
+> Odesłać paczkę | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/muss-ich-online-bestellte-ware-in-der-originalverpackung-zurueckschicken-28096
+
+1205 Jak przyspieszyć stary telefon?
+~ telefon się zacina | stary smartfon muli | wolny telefon
+= Zwolnij co najmniej dziesięć procent pamięci, usuń nieużywane aplikacje i uruchom telefon ponownie. Potem zainstaluj aktualizacje. Jeśli to nie pomoże, po zrobieniu kopii przywróć ustawienia fabryczne.
+> Zrobić porządek w telefonie | m3
+# Tipp
+
+1206 Jak zmienić dzwonek w telefonie?
+~ dźwięk dzwonka | własny dzwonek | inny dzwonek dla kontaktu
+= W ustawieniach w „Dźwięki” znajdziesz „Dzwonek”. Dla pojedynczych osób zrobisz to w kontaktach w „Edytuj”.
+> Zmienić dzwonek | i1
+# Tipp
+
+1207 Jak powiększyć litery w telefonie?
+~ za małe litery | większa czcionka | nie widzę tekstu w telefonie
+= W ustawieniach w „Ekran”, a potem „Rozmiar czcionki” lub „Rozmiar tekstu”. Przesuń suwak w prawo, aż wszystko dobrze przeczytasz.
+> Ustawić rozmiar liter | i1
+# Tipp
+
+1208 Jak ustawić budzik w telefonie?
+~ budzik | nastawić budzik | alarm rano
+= Otwórz aplikację „Zegar”, stuknij „Budzik”, a potem plus. Zwykle dzwoni także, gdy telefon jest wyciszony. Sprawdź wcześniej głośność.
+> Nastawić budzik | d1
+# Tipp
+
+1209 Jak napisać wiadomość na WhatsAppie?
+~ obsługa WhatsAppa | wiadomość głosowa WhatsApp | usunąć wiadomość dla wszystkich
+= Otwórz czat, wpisz tekst na dole i naciśnij strzałkę. Mikrofon nagrywa wiadomość głosową. Aby usunąć, przytrzymaj wiadomość i wybierz „Usuń dla wszystkich”.
+> Napisać do rodziny na WhatsAppie | i1
+# Tipp
+
+1210 Jak zabezpieczyć czaty z WhatsAppa?
+~ kopia czatów WhatsApp | WhatsApp na nowym telefonie | stracone czaty
+= W WhatsAppie w „Ustawienia”, „Czaty” i „Kopia zapasowa czatów”. Zrób kopię przed zmianą telefonu i zaloguj się na nowym z tym samym numerem.
+> Zabezpieczyć czaty WhatsApp | m1
+# Tipp
+
+1211 Jak zablokować numer?
+~ niechciane telefony | spam telefoniczny | ktoś ciągle do mnie dzwoni
+= Otwórz listę połączeń, stuknij numer i wybierz „Zablokuj”. W WhatsAppie zrobisz to w czacie, na górze przez nazwę. Cofniesz to w tym samym miejscu.
+> Sprawdzić zablokowane numery | m6
+# Tipp
+
+1212 Jak połączyć telefon z telewizorem?
+~ obraz z telefonu na telewizorze | screen mirroring | telefon do TV
+= Oba urządzenia muszą być w tej samej sieci wifi. Rozwiń w telefonie szybkie ustawienia, stuknij „Klonowanie ekranu” lub „Smart View” i wybierz telewizor. Inaczej pomoże kabel HDMI.
+> Kupić kabel HDMI | i3
+# Tipp
+
+1213 Co robić, gdy telewizor nie ma obrazu?
+~ telewizor nie działa | czarny ekran telewizora | pilot nie działa | brak sygnału w TV
+= Wyjmij wtyczkę na minutę i włącz telewizor ponownie. Sprawdź wybrane wejście, na przykład HDMI 1, i kable. Jeśli pilot nie reaguje, wymień baterie.
+> Kupić baterie do pilota | i1
+# Tipp
+
+1214 Jak zrobić plik PDF?
+~ zapisać jako PDF | zamienić zdjęcie na PDF | Word na PDF
+= Otwórz plik lub zdjęcie, wybierz „Drukuj”, a jako drukarkę „Zapisz jako PDF”. W Wordzie zrobisz to przez „Zapisz jako”.
+> Zapisać dokument jako PDF | i1
+# Tipp
+
+1215 Jak skopiować i wkleić tekst?
+~ kopiuj wklej | ctrl c ctrl v | wkleić tekst w telefonie
+= Na komputerze zaznacz tekst, skopiuj przez Ctrl i C i wklej przez Ctrl i V. W telefonie przytrzymaj słowo i stuknij „Kopiuj”, potem w nowym polu przytrzymaj i „Wklej”.
+> Skopiować tekst | i0
+# Tipp
+
+1720 Co to jest sztuczna inteligencja?
+~ AI co to | sztuczna inteligencja prosto | ChatGPT co to
+= Programy, które uczą się z ogromnej liczby przykładów, na przykład piszą teksty lub rozpoznają obrazy. Często brzmią pewnie, ale mogą się mylić. Ważne rzeczy sprawdzaj i nie podawaj prywatnych danych.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz
+
+1721 Co to jest chmura?
+~ chmura internetowa | pliki w chmurze | iCloud czy Google Drive
+= Miejsce na dane w internecie, twoje pliki leżą na komputerach dostawcy. Masz do nich dostęp z każdego urządzenia i nic nie tracisz, gdy telefon się zepsuje. Chroń je mocnym hasłem i drugim etapem logowania.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cloud_Computing
+
+1722 Co to jest VPN?
+~ VPN do czego | czy potrzebuję VPN | bezpieczne wifi w kawiarni
+= Chroniony tunel dla twoich danych w internecie. Przydaje się w otwartym wifi, na przykład w kawiarni, lub do pracy z domu. Darmowi dostawcy często sprzedają twoje dane.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtual_Private_Network
+
+1723 Co to są pliki cookie?
+~ ciasteczka na stronach | akceptować cookies | baner cookies
+= Małe pliki, które strona zapisuje w przeglądarce, na przykład dla koszyka lub reklam. Śmiało klikaj „Odrzuć” albo „Tylko niezbędne”. Usuniesz je w ustawieniach przeglądarki.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/HTTP-Cookie
+
+1724 Co oznacza 5G?
+~ 5G a 4G | LTE co to | sieć piątej generacji
+= Piątą generację sieci komórkowej, szybszą niż 4G, czyli LTE. Potrzebujesz do tego odpowiedniego telefonu, taryfy i zasięgu na miejscu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/5G
+
+1725 Jak szybki internet jest mi potrzebny?
+~ ile megabitów | szybkość internetu dla rodziny | 50 Mbit wystarczy
+= Jednej osobie często wystarczy 50 Mbit na sekundę, dla rodziny ze streamingiem przyjemne jest 100 lub więcej. Na film w 4K liczy się około 25. Najpierw zrób test prędkości obok routera.
+> -
+# Tipp
+
+1726 Jak ustawić telefon dla starszej osoby?
+~ telefon dla babci | telefon dla seniora | smartfon dla dziadka
+= Duże litery, głośny dzwonek, tylko najważniejsze aplikacje na pierwszej stronie. Dodaj ulubionych ze zdjęciem i kontakty alarmowe. Trzy najważniejsze kroki zapisz na kartce.
+> -
+# Tipp
+
+1727 Jak dodać kontakt alarmowy w telefonie?
+~ kontakt ICE | kontakt w nagłym wypadku | dane medyczne w telefonie
+= W iPhonie w aplikacji „Zdrowie” w danych medycznych, w Androidzie w ustawieniach w „Bezpieczeństwo i alarm”. Ratownicy zobaczą je także przy zablokowanym telefonie.
+> Dodać kontakt alarmowy | i1
+# Tipp

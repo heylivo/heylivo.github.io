@@ -490,7 +490,7 @@
       n: { de: "Der 2. Weihnachtstag", en: "Boxing Day", el: "Η Σύναξη της Θεοτόκου", es: "San Esteban", fr: "La Saint-Étienne", it: "Santo Stefano",
         nl: "Tweede Kerstdag", pl: "Drugi dzień świąt" } },
     { d: fx(12, 25), re: { de: "weihnacht|erste[nr]? weihnachtstag", en: "christmas|xmas", el: "χριστουγενν", es: "navidad", fr: "noel", it: "natale",
-        nl: "kerst", pl: "boze narodzenie|bozego narodzenia|swieta bozego|gwiazdk", pt: "natal", tr: "noel" },
+        nl: "kerst", pl: "boze narodzenie|bozego narodzenia|swieta bozego|gwiazdk|do swiat", pt: "natal", tr: "noel" },
       n: { de: "Weihnachten", en: "Christmas", el: "Τα Χριστούγεννα", es: "Navidad", fr: "Noël", it: "Natale", nl: "Kerstmis", pl: "Boże Narodzenie", pt: "O Natal", tr: "Noel" } },
     { d: fx(12, 31), re: { de: "silvester", en: "new year'?s eve|new years eve", el: "παραμονη (τησ )?πρωτοχρονι", es: "nochevieja", fr: "saint.sylvestre|reveillon du (nouvel an|jour de l.an)",
         it: "san silvestro|ultimo dell.anno|vigilia di capodanno", nl: "oudejaars|oud en nieuw", pl: "sylwest", pt: "passagem de ano|vespera de ano novo|reveillon", tr: "yilbasi gecesi|yeni yil gecesi" },

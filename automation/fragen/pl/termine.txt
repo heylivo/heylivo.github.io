@@ -1,0 +1,389 @@
+78 Kiedy umówić się do specjalisty?
+~ wizyta u specjalisty | kolejka do specjalisty | ile wcześniej zapisać się do kardiologa
+= Najlepiej kilka tygodni lub miesięcy wcześniej. Zapytaj też o listę oczekujących, gdyby ktoś zrezygnował.
+> Umówić wizytę u specjalisty | i7
+# Tipp
+
+79 Jak wcześnie odwołać wizytę u lekarza?
+~ odwołać wizytę | nie mogę przyjść do lekarza | opłata za odwołaną wizytę
+= Najlepiej 24 godziny wcześniej lub jeszcze szybciej. Niektóre gabinety pobierają inaczej opłatę.
+> Sprawdzić lub odwołać wizytę | l2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerztinnen-und-kliniken/gebuehr-fuer-verpassten-arzttermin-ist-das-zulaessig-13939
+
+80 Kiedy wysłać zaproszenia na urodziny?
+~ zaproszenia urodzinowe ile wcześniej | zaprosić gości na urodziny
+= Około 3 do 4 tygodni wcześniej. Przy dużej imprezie lepiej 6 do 8 tygodni.
+> Wysłać zaproszenia | l28
+# Tipp
+
+81 Kiedy zarezerwować stolik w restauracji?
+~ rezerwacja stolika | stolik na święta | ile wcześniej rezerwować restaurację
+= W tygodniu często wystarczy kilka dni. Na święta i dla grupy lepiej 2 do 4 tygodni wcześniej.
+> Zarezerwować stolik | l14
+# Tipp
+
+82 Kiedy zamówić fachowca?
+~ szukam hydraulika | umówić majstra | ekipa remontowa ile wcześniej
+= Jak najwcześniej, przy większych pracach często kilka miesięcy wcześniej. Poproś o dwie lub trzy oferty.
+> Zebrać oferty | i7
+# Tipp
+
+141 Kiedy umówić się do fryzjera?
+~ wizyta u fryzjera ile wcześniej | zapisać się do fryzjera | fryzjer przed świętami
+= Zwykle wystarczy tydzień lub dwa wcześniej. Przed świętami lepiej trzy do czterech tygodni.
+> Umówić fryzjera | i7
+# Tipp
+
+142 Jak często chodzić do fryzjera?
+~ co ile podcinać włosy | strzyżenie co ile tygodni | jak często obcinać włosy
+= Krótkie włosy co około 4 do 6 tygodni, długie co około 2 do 3 miesięcy.
+> Fryzjer | d42
+# Tipp
+
+143 Kiedy wysłać kartki świąteczne?
+~ kartki na Boże Narodzenie | do kiedy wysłać kartki | pocztówki świąteczne za granicę
+= Najlepiej w pierwszej połowie grudnia. Kartki do dalekich krajów wyślij już pod koniec listopada.
+> Napisać kartki świąteczne | y11-25
+# Tipp
+
+144 Ile wcześniej zaprasza się na ślub?
+~ zaproszenia ślubne kiedy | kiedy rozdać zaproszenia na wesele | save the date
+= Zaproszenia około 3 do 6 miesięcy wcześniej, kartki „Save the Date” już 6 do 12 miesięcy wcześniej.
+> Wysłać zaproszenia ślubne | l150
+# Tipp
+
+145 Jak zaplanować urodziny?
+~ organizacja urodzin | impreza urodzinowa plan | przygotować przyjęcie urodzinowe
+= Ustal najpierw datę, gości i miejsce. Potem wyślij zaproszenia, a tydzień wcześniej zaplanuj jedzenie i zakupy.
+> Przygotować urodziny | l28
+# Tipp
+
+146 Kiedy zamówić firmę przeprowadzkową?
+~ firma do przeprowadzki | pomoc przy przeprowadzce | ile wcześniej zamówić przeprowadzkę
+= Około 2 do 3 miesięcy wcześniej. Na koniec miesiąca i w soboty wiele firm szybko ma komplet.
+> Zamówić firmę przeprowadzkową | l75
+# Tipp
+
+147 Jak zapamiętać urodziny?
+~ zapominam o urodzinach | nie pamiętam dat urodzin | lista urodzin
+= Wpisz je raz i daj sobie przypominać co roku. Ustaw przypomnienie kilka dni wcześniej, wtedy zostaje czas na prezent.
+> Wpisać urodziny | l5
+# Tipp
+
+148 Jak przygotować się do wizyty u lekarza?
+~ co zabrać do lekarza | pytania do lekarza | przygotowanie do wizyty
+= Weź dokument ubezpieczenia, listę leków i stare wyniki badań. Pytania zapisz sobie wcześniej.
+> Przygotować wizytę u lekarza | l1
+# Tipp
+
+149 Ile wcześniej przyjść na rozmowę kwalifikacyjną?
+~ o której być na rozmowie o pracę | przyjść za wcześnie na rozmowę
+= Około 5 do 10 minut wcześniej. Na dojazd zaplanuj spory zapas.
+> Przygotować rozmowę kwalifikacyjną | l1
+# Tipp
+
+150 Kiedy kupować prezenty na święta?
+~ prezenty gwiazdkowe kiedy | zakupy świąteczne | prezenty pod choinkę
+= Najlepiej w listopadzie. Wybór jest wtedy duży, a paczki dochodzą na czas.
+> Kupić prezenty na święta | y11-15
+# Tipp
+
+683 Jak napisać zaproszenie?
+~ tekst zaproszenia | wzór zaproszenia | treść zaproszenia na imprezę
+= Potrzebne są: okazja, data, godzina, miejsce i do kiedy dać znać. Na przykład: „Kończę 40 lat i chcę świętować z tobą!”
+> Wysłać zaproszenia | l28
+# Tipp
+
+684 Jak grzecznie odwołać spotkanie?
+~ odmówić spotkania | przełożyć spotkanie | nie mogę przyjść jak napisać
+= Jak najwcześniej i krótko: „Niestety nie dam rady we wtorek. Znajdziemy inny termin?” Długie tłumaczenie nie jest potrzebne.
+> Odwołać spotkanie | i0
+# Tipp
+
+685 Jak zaplanować ślub?
+~ organizacja wesela | planowanie ślubu krok po kroku | chcemy się pobrać
+= Zacznij około rok wcześniej od budżetu, listy gości, daty i miejsca. Potem urząd stanu cywilnego, jedzenie, muzyka i zdjęcia, na końcu zaproszenia i plan stołów.
+> Zaplanować ślub | i7
+# Tipp
+
+686 Jak zorganizować pogrzeb?
+~ pogrzeb co załatwić | organizacja pogrzebu | zakład pogrzebowy
+= Wezwij najpierw lekarza, który wystawi kartę zgonu, a potem zadzwoń do zakładu pogrzebowego. Pomoże z dokumentami, urzędem i uroczystością. Poproś o pomoc rodzinę i przyjaciół.
+> Zadzwonić do zakładu pogrzebowego | i0
+# Tipp
+
+687 Jak lepiej zaplanować dzień?
+~ plan dnia | organizacja czasu | nie nadążam z niczym
+= Rano zapisz najwyżej trzy ważne rzeczy i najtrudniejszą zrób pierwszą. Zostaw zapas czasu, a drobiazgi załatw naraz.
+> Zaplanować dzień | d1
+# Tipp
+
+688 Jak przestać odkładać wszystko na później?
+~ prokrastynacja | nie mogę się zabrać do roboty | ciągle odkładam
+= Zacznij tylko na pięć minut, potem często idzie samo. Podziel duże zadania na małe kroki i połóż telefon w innym pokoju.
+> Zrobić mały krok | i1
+# Tipp
+
+689 Jak wyrobić sobie nawyk?
+~ nowy nawyk | przyzwyczaić się do czegoś | dobre nawyki
+= Niech będzie mały i dołącz go do czegoś stałego, na przykład dziesięć przysiadów po myciu zębów. Po kilku tygodniach zwykle idzie samo.
+> Nowy nawyk | d1
+# Tipp
+
+690 Jak mniej zapominać?
+~ ciągle zapominam | słaba pamięć | poprawić pamięć
+= Zapisuj wszystko od razu i odkładaj ważne rzeczy zawsze w to samo miejsce. Terminy najlepiej od razu wpisz jako przypomnienie. Pamięci pomagają sen i ruch.
+> Zapisać otwarte sprawy | d7
+# Tipp
+
+691 Jak znaleźć zgubione klucze?
+~ zgubiłem klucze | zgubiłam klucze | nie mogę znaleźć kluczy | klucze zniknęły
+= Odtwórz w myślach swoją drogę i zajrzyj do toreb, kurtek, auta i lodówki. Zapytaj w biurze rzeczy znalezionych. Jeśli zginął klucz do wynajmowanego mieszkania, powiedz właścicielowi.
+> Zadzwonić do biura rzeczy znalezionych | i1
+# Tipp
+
+692 Co zrobić, gdy zatrzasną się drzwi?
+~ zatrzasnąłem się | zatrzasnęłam klucze w mieszkaniu | nie mogę wejść do domu | ślusarz awaryjny
+= Zapytaj najpierw, kto ma zapasowy klucz. W razie potrzeby wezwij miejscowego ślusarza i ustal cenę z góry. Na przyszłość zostaw klucz u przyjaciół.
+> Zostawić komuś zapasowy klucz | i7
+# Tipp
+
+693 Jak zorganizować zjazd klasowy?
+~ spotkanie klasowe | spotkanie po latach | zjazd absolwentów
+= Zbierzcie we dwójkę lub trójkę wcześnie kontakty i ustalcie datę w ankiecie online. Potem zarezerwujcie miejsce i wyślijcie zaproszenie około trzy miesiące wcześniej.
+> Zorganizować zjazd | i7
+# Tipp
+
+694 Jak przygotować się do egzaminu?
+~ nauka do egzaminu | mam egzamin | plan nauki | sesja
+= Podziel materiał na małe porcje, ucz się w blokach po 25 do 45 minut i sam się odpytuj. Powtórz po dniu i po tygodniu. Wyśpij się przed egzaminem.
+> Nauka | d1
+# Tipp
+
+695 Jak dobrze wygłosić prezentację?
+~ trema przed wystąpieniem | przemówienie | referat przed grupą
+= Na początku powiedz, o czym będzie, podaj najwyżej trzy główne punkty i na końcu je podsumuj. Ćwicz na głos z zegarkiem, mów powoli i rób pauzy.
+> Przećwiczyć prezentację | l3
+# Tipp
+
+696 Jak przygotować się do rozmowy o pracę?
+~ rozmowa kwalifikacyjna | pytania na rozmowie o pracę | mam rozmowę o pracę
+= Przeczytaj stronę firmy i przećwicz krótkie przedstawienie się. Przygotuj przykłady swoich mocnych stron i dwa własne pytania. Ubranie i drogę ustal dzień wcześniej.
+> Przygotować rozmowę kwalifikacyjną | l2
+# Tipp
+
+697 Jak napisać podanie o pracę?
+~ list motywacyjny | aplikować o pracę | zgłoszenie na stanowisko
+= Potrzebujesz krótkiego listu, życiorysu bez luk i świadectw w jednym PDF. Napisz, dlaczego właśnie ty pasujesz do tej pracy, i daj komuś do sprawdzenia.
+> Wysłać podanie o pracę | i3
+# Tipp
+
+698 Jak napisać list?
+~ list urzędowy | pismo formalne | układ listu
+= Na górze nadawca, adres, miejscowość z datą i temat. Potem „Szanowni Państwo”, twoja sprawa i „Z poważaniem” z podpisem.
+> Wysłać list | i1
+# Tipp
+
+700 Jak napisać reklamację?
+~ skarga do firmy | reklamacja wzór | jestem niezadowolony z zakupu
+= Pisz rzeczowo: co, kiedy, numer zamówienia, co poszło źle i czego chcesz. Wyznacz termin około 14 dni i dołącz zdjęcia oraz rachunek.
+> Sprawdzić, czy jest odpowiedź | i14
+# Tipp
+
+702 Jak śledzić paczkę?
+~ gdzie jest moja paczka | paczka nie dotarła | numer przesyłki | kurier nie przyjechał
+= Wpisz numer przesyłki z maila na stronie firmy kurierskiej. Jeśli paczka nie dotrze, zgłoś się do sklepu, bo to on za nią odpowiada.
+> Śledzić paczkę | i2
+# Tipp
+
+703 Jak dobrze wysłać paczkę?
+~ zapakować paczkę | nadać paczkę | wysłać przesyłkę
+= Weź mocny karton, wyłóż go z każdej strony i dobrze zaklej brzegi. Usuń stare etykiety i zachowaj potwierdzenie nadania, aż wszystko dojdzie.
+> Nadać paczkę | i1
+# Tipp
+
+1133 W co się ubrać na ślub?
+~ strój na wesele | sukienka na wesele | garnitur na ślub kolegi
+= Odświętnie, ale nie bardziej rzucająco się w oczy niż para młoda: sukienka, kostium lub garnitur. Biel zostaw pannie młodej. Jeśli zaproszenie podaje dress code, trzymaj się go.
+> Wybrać strój na ślub | l21
+# Tipp
+
+1134 W co się ubrać na pogrzeb?
+~ strój na pogrzeb | jaki kolor na pogrzeb | ubranie żałobne
+= W ciemne, proste ubranie, zwykle czarne, granatowe lub szare. Czasem rodzina prosi o kolory, wtedy jest to w zawiadomieniu.
+> Przygotować strój na pogrzeb | l1
+# Tipp
+
+1135 W co się ubrać na rozmowę o pracę?
+~ strój na rozmowę kwalifikacyjną | ubranie na rozmowę o pracę
+= W coś schludnego, co pasuje do zawodu i w czym dobrze się czujesz. Do biura koszula lub bluzka, w rzemiośle czyste, porządne codzienne ubranie. Przygotuj wszystko wieczorem dzień wcześniej.
+> Przygotować strój na rozmowę | l1
+# Tipp
+
+1221 Co napisać na Nowy Rok?
+~ życzenia noworoczne | życzenia na sylwestra | tekst na Nowy Rok
+= Na przykład: „Szczęśliwego Nowego Roku, dużo zdrowia i radości! Dobrze, że jesteś.” Do 31 grudnia pasuje też „Udanego sylwestra”.
+> Napisać życzenia noworoczne | y12-31
+# Tipp
+
+1222 Co napisać na Wielkanoc?
+~ życzenia wielkanocne | kartka na Wielkanoc | wesołych świąt wielkanocnych tekst
+= Na przykład: „Wesołych Świąt Wielkanocnych! Życzę ci słonecznych dni, kolorowych pisanek i czasu z bliskimi.”
+> Napisać życzenia wielkanocne | l1
+# Tipp
+
+1223 Co napisać na Dzień Matki?
+~ życzenia na Dzień Matki | kartka dla mamy | laurka dla mamy
+= Na przykład: „Kochana Mamo, dziękuję za wszystko, co dla mnie robisz. Kocham cię.” Najbardziej cieszą zwykle kwiaty, śniadanie lub wspólny czas.
+> Napisać kartkę na Dzień Matki | l3
+# Tipp
+
+1224 Co napisać na pożegnanie kolegi z pracy?
+~ kartka pożegnalna | ktoś odchodzi z pracy | życzenia na pożegnanie
+= Na przykład: „Dziękujemy za dobrą współpracę i mnóstwo śmiechu. Na nowej drodze życzymy ci sukcesów i radości. Będzie nam ciebie brakować!”
+> Napisać kartkę pożegnalną | l2
+# Tipp
+
+1225 Jak dobrze przeprosić?
+~ przeprosiny | kłótnia i przeprosiny | powiedzieć przepraszam
+= Powiedz jasno, czego żałujesz, bez „ale”: „Przykro mi, że podniosłem głos.” Zapytaj potem, jak czuje się druga osoba, i posłuchaj. Daj jej czas.
+> Przeprosić | i1
+# Tipp
+
+1227 Jak zaprosić dzieci na urodziny?
+~ zaproszenia na urodziny dziecka | kinderbal zaproszenie | urodziny dla dzieci zaproszenie
+= Wpisz imię, wiek, datę, początek i koniec, miejsce i numer telefonu. Rozdaj zaproszenia około dwa do trzech tygodni wcześniej i zapytaj o alergie.
+> Rozdać zaproszenia na urodziny dziecka | l21
+# Tipp
+
+1697 Jak wynegocjować podwyżkę?
+~ poprosić o podwyżkę | chcę więcej zarabiać | rozmowa o pensji
+= Poproś o osobne spotkanie i zapisz wcześniej swoje osiągnięcia. Podaj kwotę trochę wyższą niż cel. Jeśli się nie uda, zapytaj, co i do kiedy ma się wydarzyć, i od razu umów kolejną rozmowę.
+> Przygotować rozmowę o podwyżce | l7
+# Tipp
+
+1698 Co powiedzieć, gdy pytają o moje słabe strony?
+~ wady na rozmowie o pracę | mocne i słabe strony | pytanie o słabości
+= Podaj prawdziwą, małą słabość i co z nią robisz. Na przykład: „Łatwo się rozpraszam, więc rano planuję trzy ważne zadania.” Przy mocnych stronach zawsze podaj przykład.
+> -
+# Tipp
+
+1699 Jak napisać CV?
+~ życiorys | wzór CV | co wpisać w CV
+= Jedna lub dwie strony, najnowsze na górze: kontakt, doświadczenie, wykształcenie, umiejętności, języki. Zawsze z miesiącem i rokiem. Luki wyjaśnij krótko i szczerze, potem zapisz jako PDF.
+> Zaktualizować CV | m12
+# Tipp
+
+1700 Jak dobrze pracować z domu?
+~ praca zdalna | home office | pracuję w domu i się rozpraszam
+= Zaczynaj codziennie o tej samej porze, najlepiej w stałym miejscu. Pracuj blokami z przerwami i ubierz się normalnie. Po pracy wyłącz komputer i wyjdź na chwilę.
+> Zrobić przerwę i wyjść | d1
+# Tipp
+
+1701 Jak lepiej się skoncentrować?
+~ nie mogę się skupić | brak koncentracji | ciągle się rozpraszam
+= Połóż telefon w innym pokoju i rób tylko jedną rzecz. Pracuj 25 minut, potem 5 minut przerwy, po czterech rundach dłużej. Pomagają też sen i woda.
+> -
+# Tipp
+
+1702 Jak szybko nauczyć się języka?
+~ nauka języka obcego | nauczyć się angielskiego | uczę się niemieckiego
+= Lepiej 15 minut codziennie niż raz w tygodniu długo. Zacznij od najczęstszych słów, mów na głos i oglądaj seriale z napisami. Znajdź kogoś do rozmów.
+> Uczyć się słówek | d1
+# Tipp
+
+1703 Jak nauczyć się czegoś na pamięć?
+~ nauczyć się wiersza | zapamiętać tekst | wkuwanie
+= Małymi kawałkami, na głos i wiele razy. Powtórz wieczorem i zaraz następnego ranka, w międzyczasie pracuje za ciebie sen. Pomagają obrazy lub droga przez mieszkanie.
+> Powtórzyć | i1
+# Tipp
+
+1704 Jak napisać dobrego maila?
+~ mail służbowy | e-mail do urzędu | jak zacząć maila
+= Jasny temat, powitanie i od razu w pierwszym zdaniu twoja sprawa. Krótkie akapity, konkretna prośba z datą, uprzejme zakończenie. Przed wysłaniem przeczytaj go raz na głos.
+> -
+# Tipp
+
+1705 Co robić, gdy się nudzę?
+~ nudzi mi się | nuda | nie mam co robić
+= Zadzwoń do kogoś, wyjdź na spacer lub ugotuj coś nowego. Dobre jest też coś małego, co długo odkładasz: jedna szuflada, porządek w zdjęciach, nowa książka.
+> -
+# Tipp
+
+1706 Co można robić w wakacje?
+~ pomysły na ferie | dzieci w wakacje w domu | zajęcia na wakacje
+= Zapytaj w swoim mieście o program wakacyjny, wiele zajęć jest tanich lub darmowych. W domu: namiot w ogrodzie, basen, muzeum, wycieczka rowerowa, nocowanie u przyjaciół.
+> Sprawdzić program wakacyjny | l21
+# Tipp
+
+1707 Jakie hobby do mnie pasuje?
+~ szukam hobby | nowe zainteresowanie | co robić w wolnym czasie
+= Pomyśl, czego ci brakuje: ruchu, spokoju, ludzi czy pracy rękami. Potem wypróbuj po razie trzy rzeczy, na przykład chór, wspinaczkę, ceramikę, fotografię lub ogród.
+> Wypróbować nowe hobby | i7
+# Tipp
+
+1926 Jak zacząć biegać?
+~ bieganie dla początkujących | chcę zacząć biegać | jogging
+= Na zmianę: minuta biegu, dwie minuty marszu, razem 20 minut. Trzy razy w tygodniu z dniem przerwy, co tydzień trochę dłużej biegiem. Tak wolno, żeby dało się rozmawiać.
+> Iść biegać | d2
+# Tipp
+
+1927 Jakie ćwiczenia mogę robić w domu?
+~ trening w domu | ćwiczenia bez sprzętu | gimnastyka w domu
+= Przysiady, pompki, deska, wykroki i mostek, każde 30 do 40 sekund, trzy rundy. Trwa to 15 minut. Na początek wystarczy dwa razy w tygodniu.
+> Trening w domu | d3
+# Tipp
+
+1928 Jak rozgrzać się przed sportem?
+~ rozgrzewka | rozciąganie przed bieganiem | ćwiczenia na rozgrzewkę
+= Pięć do dziesięciu minut lekkiego biegu lub skakania, potem krążenia i wymachy ramion, bioder i nóg. Długie rozciąganie zostaw na po treningu.
+> -
+# Tipp
+
+1929 Jak znaleźć dobrą siłownię?
+~ siłownia | klub fitness | karnet na siłownię
+= Zrób trening próbny o porze, o której będziesz chodzić. Zwróć uwagę na cenę, długość umowy, dojazd i opiekę. Od razu wpisz datę, do kiedy trzeba wypowiedzieć umowę.
+> Wypowiedzieć siłownię | l30
+# Tipp
+
+1930 Jak ubrać się na imprezę?
+~ strój na imprezę | co założyć na imprezę | smart casual
+= Weź ulubioną rzecz, a resztę dobierz spokojnie. Do „smart casual” pasują ciemne dżinsy lub spodnie materiałowe z koszulą albo bluzką. W razie wątpliwości lepiej trochę elegancko niż za luźno.
+> -
+# Tipp
+
+1931 Jak zawiązać krawat?
+~ wiązanie krawata | węzeł krawata | krawat krok po kroku
+= Szeroki koniec wisi z prawej i jest dłuższy. Raz przez wąski, z tyłu, jeszcze raz z przodu, od dołu przez szyję i z przodu przez pętlę. Czubek kończy się przy pasku.
+> -
+# Tipp
+
+1934 Co pomaga na suche włosy?
+~ przesuszone włosy | rozdwojone końcówki | włosy jak siano
+= Myj je rzadziej, letnią wodą i łagodnym szamponem. Raz w tygodniu maska lub trochę oleju na końcówki. Susz mniej gorącym powietrzem, a rozdwojone końce trzeba obciąć.
+> Maska na włosy | d7
+# Tipp
+
+1935 Co pomaga na tłuste włosy?
+~ przetłuszczające się włosy | włosy szybko się przetłuszczają
+= Myj je, gdy są tłuste, łagodnym szamponem i nie za gorącą wodą. Odżywkę dawaj tylko na długość i rzadko dotykaj włosów. W międzyczasie pomaga suchy szampon.
+> -
+# Tipp
+
+1936 Jak zrobić naturalny makijaż?
+~ delikatny makijaż | makijaż dzienny | malowanie się
+= Najpierw krem, potem odrobina korektora pod oczy, tusz do rzęs, trochę różu i pomadka ochronna. Wszystko dobrze rozetrzyj przy dziennym świetle. Wieczorem zawsze dokładnie zmyj.
+> -
+# Tipp
+
+1937 Jak golić się bez krostek?
+~ krostki po goleniu | podrażnienie po goleniu | golenie nóg
+= Zmiękcz skórę ciepłą wodą, weź piankę, ostrą maszynkę i gol z kierunkiem włosa. Potem spłucz zimną wodą i nałóż krem, bez perfum. Często zmieniaj ostrze.
+> Wymienić ostrze | d14
+# Tipp
+
+1938 Jak przedłużyć trwałość lakieru do paznokci?
+~ lakier odpryskuje | malowanie paznokci | manicure w domu
+= Najpierw odtłuść paznokcie, potem baza, dwie cienkie warstwy koloru i lakier nawierzchniowy, każda dobrze wyschnięta. Do sprzątania zakładaj rękawiczki. Krem do rąk dba też o paznokcie.
+> -
+# Tipp

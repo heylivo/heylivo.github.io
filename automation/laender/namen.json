@@ -163,5 +163,40 @@
    "CZ": "tsjechische republiek",
    "CI": "ivoorkust"
   }
+ },
+ "pl": {
+  "n": {
+   "GB": "Wielka Brytania",
+   "US": "USA",
+   "NL": "Holandia",
+   "CZ": "Czechy",
+   "VA": "Watykan",
+   "CD": "Demokratyczna Republika Konga",
+   "AE": "Zjednoczone Emiraty Arabskie",
+   "CG": "Republika Konga"
+  },
+  "a": {
+   "US": "stany zjednoczone|ameryka|ameryce|usa|stanach",
+   "GB": "anglia|zjednoczone królestwo|brytania",
+   "NL": "niderlandy",
+   "AE": "emiraty|emiratach",
+   "CD": "kongo",
+   "KR": "korea|korea południowa",
+   "MM": "birma|mjanma",
+   "CZ": "republika czeska",
+   "DE": "niemczech|niemiec",
+   "IT": "włoszech|włoch",
+   "HU": "węgrzech|węgier",
+   "PL": "polsce|polski",
+   "CU": "kubie|kuby|kubę",
+   "IR": "iranu|iranie",
+   "IQ": "iraku",
+   "OM": "omanu|omanie",
+   "CY": "cyprze|cypru",
+   "MA": "maroku|maroka",
+   "PE": "peru",
+   "TR": "turcji",
+   "CI": "wybrzeże kości słoniowej"
+  }
  }
 }

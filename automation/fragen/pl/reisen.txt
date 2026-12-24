@@ -1,0 +1,293 @@
+69 Ile płynów można mieć w bagażu podręcznym?
+~ płyny w samolocie | kosmetyki w bagażu podręcznym | 100 ml do samolotu | szampon do samolotu
+= Zwykle pojemniki do 100 mililitrów w przezroczystej torebce o pojemności 1 litra. Na niektórych lotniskach są nowe zasady, zapytaj tam.
+> Spakować bagaż podręczny | l1
+# web.de | https://web.de/magazine/reise/flughaefen-gelten-fluessgkeitsregeln-41968584
+
+113 Kiedy sprawdzić paszport przed urlopem?
+~ ważność paszportu przed wyjazdem | paszport 6 miesięcy ważny
+= Co najmniej 3 miesiące wcześniej. Wiele krajów wymaga, żeby był ważny jeszcze 6 miesięcy po wjeździe.
+> Sprawdzić paszport | l90
+# Leinetal24, nach Auswärtigem Amt | https://www.leinetal24.de/leben/reise/reisepass-urlaub-gueltigkeit-sechs-monate-visum-einreiseerlaubnis-zr-92434507.html
+
+114 Ile wcześniej być na lotnisku?
+~ o której na lotnisko | przyjazd na lotnisko przed lotem
+= W Europie około 2 godziny wcześniej, przy dalekich lotach około 3. Liczy się to, co mówi linia lotnicza.
+> Jechać na lotnisko | l0
+# Tipp
+
+115 Kiedy zaplanować szczepienia przed podróżą?
+~ szczepienia do Afryki | szczepienie przed wyjazdem | medycyna podróży
+= Najlepiej zaraz po rezerwacji, bo niektóre wymagają kilku dawek. Dwa tygodnie przed wyjazdem wszystkie powinny być gotowe.
+> Zapytać o szczepienia | l56
+# Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/impfungen/reiseimpfungen-2010160
+
+116 Co zrobić w domu przed wyjazdem na urlop?
+~ dom przed urlopem | wyjeżdżam co wyłączyć | lista przed wyjazdem
+= Wynieś śmieci, zamknij okna, wyjmij wtyczki, zakręć wodę do pralki. Poproś kogoś o odbieranie poczty.
+> Przygotować dom do urlopu | l1
+# Tipp
+
+117 Od kiedy można odprawić się online?
+~ odprawa online | check-in online | karta pokładowa
+= Zależnie od linii często od 24 do 48 godzin wcześniej, czasem szybciej.
+> Odprawa online | l1
+# Tipp
+
+234 Kiedy najtaniej kupić bilety lotnicze?
+~ tanie loty | bilety lotnicze kiedy kupować | promocje lotów
+= Często około dwa do trzech miesięcy wcześniej, na ferie i dalekie podróże lepiej szybciej. Ustaw sobie alert cenowy.
+> Porównać ceny lotów | i7
+# Tipp
+
+235 Co spakować do walizki?
+~ pakowanie na urlop | lista rzeczy na wakacje | co zabrać na wakacje
+= Dokumenty, karty, leki, ładowarkę, ubrania na każdy dzień i kosmetyki. Ważne rzeczy do bagażu podręcznego.
+> Spakować walizkę | l2
+# Tipp
+
+236 Co włożyć do bagażu podręcznego?
+~ bagaż podręczny lista | powerbank w samolocie | co do samolotu
+= Dokumenty, pieniądze, leki, telefon, ładowarkę i ubranie na zmianę na jeden dzień. Powerbanków nie wolno wkładać do walizki.
+> Spakować bagaż podręczny | l1
+# ADAC | https://www.adac.de/news/reise-powerbanks-flugzeug-2026/
+
+237 Czy potrzebuję ubezpieczenia podróżnego?
+~ ubezpieczenie turystyczne | ubezpieczenie za granicą | choroba na wakacjach
+= Ubezpieczenie zdrowotne na wyjazd zagraniczny prawie zawsze ma sens, bo kasa chorych nie płaci za wszystko. Rocznie kosztuje zwykle niewiele.
+> Wykupić ubezpieczenie zdrowotne na wyjazd | l14
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/geld-versicherungen/krankenversicherung/auslandsreisekrankenversicherung-13885
+
+238 Czy potrzebuję wizy?
+~ wiza do kraju | wniosek o wizę | wjazd bez wizy
+= To zależy od kraju i twojego paszportu. Sprawdź wcześnie na stronie ministerstwa spraw zagranicznych, czasem trwa to kilka tygodni.
+> Sprawdzić wizę | l60
+# Tipp
+
+239 Co robić, gdy walizka nie doleci?
+~ zgubiona walizka | zaginiony bagaż | walizki nie ma na taśmie | zgubili mój bagaż | linia zgubiła moją walizkę
+= Zgłoś to jeszcze na lotnisku przy okienku bagażu i weź formularz. Zachowaj rachunki za to, co musisz dokupić.
+> Zapytać o walizkę | i1
+# Arbeiterkammer Wien | https://wien.arbeiterkammer.at/beratung/konsumentenschutz/reise/unterwegs/fluggastrechte.html
+
+240 Czy dostanę pieniądze za opóźniony lot?
+~ odszkodowanie za lot | opóźniony samolot | odwołany lot
+= W UE często 250 do 600 euro, jeśli dolecisz trzy godziny później lub więcej i winna jest linia. Zażądaj tego na piśmie.
+> Zażądać odszkodowania od linii | i3
+# Finanztip | https://www.finanztip.de/fluggastrechte/
+
+241 Co robić, gdy zgubię dokumenty za granicą?
+~ zgubiony paszport za granicą | skradziony dowód na wakacjach | ukradli mi paszport
+= Idź na policję i zgłoś utratę. Potem ambasada lub konsulat pomoże ci z dokumentem zastępczym.
+> Złożyć wniosek o nowy dokument | i7
+# ADAC | https://www.adac.de/reise-freizeit/ratgeber/reisetipps/pass-verloren/
+
+242 Jak uniknąć jet lagu?
+~ zmiana strefy czasowej zmęczenie | jet lag | zmęczenie po długim locie
+= Przestawiaj się już kilka dni wcześniej, na miejscu dużo bądź na świetle dziennym i od razu żyj według czasu lokalnego.
+> Przestawić godziny snu | l3
+# Tipp
+
+243 Ile gotówki wziąć na urlop?
+~ gotówka za granicą | płacić kartą za granicą | pieniądze na wakacje
+= Zwykle wystarczy gotówka na jeden lub dwa dni i do tego dwie różne karty. Zapytaj bank o opłaty za granicą.
+> Sprawdzić karty i gotówkę | l7
+# Tipp
+
+244 Do kiedy mogę bezpłatnie odwołać hotel?
+~ anulować rezerwację hotelu | rezygnacja z hotelu | zwrot za hotel
+= To jest w twojej rezerwacji, często do jednego do trzech dni przed przyjazdem. Tanich ofert czasem nie da się odwołać.
+> Ostatni dzień na odwołanie | l3
+# Tipp
+
+245 Kiedy kupić najtańsze bilety na pociąg?
+~ tanie bilety kolejowe | bilet na pociąg promocja | pociąg wcześniej kupić
+= Warto kupić wcześnie, w Niemczech tanie bilety są zwykle kilka miesięcy wcześniej. Unikaj podróży w piątek i niedzielę.
+> Kupić bilet na pociąg | l60
+# Tipp
+
+246 Czy mogę zabrać leki do samolotu?
+~ lekarstwa w samolocie | insulina w samolocie | tabletki w bagażu podręcznym
+= Tak, najlepiej w bagażu podręcznym i w oryginalnym opakowaniu. Na mocne leki i strzykawki często potrzebujesz zaświadczenia od lekarza.
+> Wziąć zaświadczenie od lekarza | l14
+# AOK | https://www.aok.de/pk/magazin/reisen/reiseapotheke/reisen-mit-medikamenten-was-darf-im-flugzeug-ins-handgepaeck/
+
+247 Czego potrzebuję na wyjazd autem za granicę?
+~ autem na wakacje | winieta | samochodem za granicę dokumenty
+= Prawo jazdy, dowód rejestracyjny i potwierdzenie ubezpieczenia. Sprawdź wcześniej opłaty, winietę i strefy ekologiczne.
+> Sprawdzić winietę i dokumenty | l14
+# Tipp
+
+630 Jak spakować się oszczędnie?
+~ walizka się nie domyka | zmieścić wszystko do walizki | rolowanie ubrań
+= Miękkie ubrania zroluj, skarpetki włóż do butów, a ciężkie rzeczy na dół przy kółkach. Zaplanuj kolory, które do siebie pasują, wtedy potrzebujesz mniej.
+> Spakować walizkę | i2
+# Tipp
+
+631 Co pomaga na chorobę lokomocyjną?
+~ mdłości w aucie | niedobrze mi w autobusie | choroba morska | dziecko wymiotuje w samochodzie
+= Patrz do przodu na horyzont, usiądź z przodu, nie czytaj i wpuść świeże powietrze. Wcześniej zjedz tylko lekko. O leki zapytaj w aptece.
+> Kupić tabletki na podróż | i3
+# Tipp
+
+632 Kiedy najlepiej podróżować?
+~ najlepszy czas na urlop | w którym miesiącu na urlop | poza sezonem
+= Nad Morzem Śródziemnym maj, czerwiec i wrzesień są przyjemnie ciepłe i tańsze niż środek lata. Poza feriami szkolnymi prawie wszystko jest tańsze i mniej zatłoczone.
+> Zaplanować urlop | y01-15
+# Tipp
+
+633 Jak zaplanować wyjazd do miasta?
+~ city break | zwiedzanie miasta | weekend w mieście
+= Wybierz na dzień dwa lub trzy cele w jednej dzielnicy i zarezerwuj popularne online. Nocleg weź blisko pociągu lub autobusu i zostaw czas na przerwy.
+> Zaplanować wyjazd do miasta | i7
+# Tipp
+
+634 Co włożyć do apteczki podróżnej?
+~ apteczka na wakacje | leki na wyjazd | lekarstwa na urlop
+= Własne leki, coś na ból, gorączkę i biegunkę, plastry, środek do dezynfekcji, krem z filtrem i termometr. Poradź się w aptece.
+> Sprawdzić apteczkę podróżną | l14
+# Tipp
+
+636 Jak znaleźć dobre mieszkanie na wakacje?
+~ apartament na urlop | kwatera wakacyjna | Airbnb | domek na wakacje
+= Czytaj najnowsze opinie, sprawdź położenie na mapie i koszt sprzątania w cenie. Płać tylko przez platformę, nigdy z góry przelewem nieznajomym.
+> Zarezerwować mieszkanie na wakacje | l90
+# Tipp
+
+637 Kiedy zarezerwować letni urlop?
+~ wakacje kiedy rezerwować | first minute | last minute
+= Z dziećmi w czasie ferii najlepiej już w styczniu, wtedy wybór jest duży i są zniżki. Kto jest elastyczny, znajdzie coś też tuż przed wyjazdem.
+> Zarezerwować letni urlop | y01-10
+# Tipp
+
+638 Jak zabezpieczyć dom na czas urlopu?
+~ włamanie podczas urlopu | puste mieszkanie w wakacje | ochrona przed włamaniem
+= Poproś kogoś o opróżnianie skrzynki i użyj wyłączników czasowych do światła. Zamknij wszystkie okna, drzwi na dwa razy, a o urlopie opowiadaj w sieci dopiero po powrocie.
+> Zabezpieczyć dom | l1
+# Tipp
+
+639 Jak przetrwać długą jazdę autem z dziećmi?
+~ dzieci w samochodzie | zabawy w aucie | długa trasa z dzieckiem
+= Zaplanuj przerwę co około dwie godziny i jedź, gdy są zmęczone. Pomagają słuchowiska, zgadywanki, małe przekąski i woda.
+> Przygotować jazdę autem | l1
+# Tipp
+
+640 Co zabrać na kemping?
+~ pod namiot | lista na biwak | co spakować na camping
+= Namiot, śpiwór, karimatę, lampkę, kuchenkę, naczynia, ubranie od deszczu, środek na komary i małą apteczkę. Namiot rozstaw wcześniej raz w domu.
+> Spakować rzeczy na kemping | l3
+# Tipp
+
+641 Co zabrać na plażę?
+~ torba plażowa | na plażę z dziećmi | lista na plażę
+= Krem z filtrem, kapelusz, ręcznik, dużo wody, przekąski, ubranie na zmianę i worek na mokre rzeczy. Nie zapomnij parasola.
+> Spakować torbę plażową | i1
+# Tipp
+
+642 Co zabrać w góry na wędrówkę?
+~ wycieczka w góry | plecak na wędrówkę | trekking lista
+= Rozchodzone buty, dość wody, jedzenie, kurtkę od deszczu, krem z filtrem, plastry, naładowany telefon i mapę. Sprawdź pogodę i powiedz komuś, dokąd idziesz.
+> Przygotować wędrówkę | l1
+# Tipp
+
+643 Jak dostać dobre miejsce w samolocie?
+~ miejsce przy oknie | więcej miejsca na nogi w samolocie | najlepsze miejsca w samolocie
+= Odpraw się online jak najwcześniej. Nad skrzydłami jest najspokojniej, przy przejściu łatwo wyjdziesz, a rzędy przy wyjściach awaryjnych mają więcej miejsca na nogi.
+> Odprawa online | l1
+# Tipp
+
+644 Co pomaga na zatkane uszy w samolocie?
+~ ból uszu w samolocie | ciśnienie w uszach | uszy przy lądowaniu
+= Połykaj, ziewaj lub żuj gumę, zwłaszcza przy lądowaniu. Niemowlętom pomaga picie. Przy silnym przeziębieniu zapytaj wcześniej lekarza.
+> Zabrać gumę do żucia | l1
+# Tipp
+
+1216 Jak zaplanować roadtrip?
+~ objazdówka autem | podróż samochodem trasa | wakacje w trasie
+= Najpierw ustal miejsca, które są dla ciebie ważne, i planuj najwyżej trzy do czterech godzin jazdy dziennie. Pierwszą i ostatnią noc zarezerwuj. Sprawdź opony, olej i opłaty drogowe.
+> Sprawdzić auto przed podróżą | l7
+# Tipp
+
+1217 Jak ubrać się zimą na dwór?
+~ zimno mi na dworze | ubranie na mróz | warstwy zimą
+= Kilka cienkich warstw grzeje lepiej niż jedna gruba: koszulka termiczna, polar lub wełna, na wierzch kurtka od wiatru. Dużo dają czapka, rękawiczki i wełniane skarpety w niezbyt ciasnych butach.
+> Przygotować zimowe ubrania | y11-01
+# Tipp
+
+1218 Co zabrać na narty?
+~ wyjazd na narty | ubranie na narty | ferie zimowe pakowanie
+= Kask, gogle, rękawice, wodoodporną kurtkę i spodnie, skarpety narciarskie i krem z filtrem. Pamiętaj o karnecie i ubezpieczeniu zdrowotnym na wyjazd. Narty i buty wypożyczysz na miejscu.
+> Spakować rzeczy na narty | l3
+# Tipp
+
+1219 Co zabrać na basen?
+~ torba na basen | idę na pływalnię | do sauny co zabrać
+= Strój kąpielowy, ręcznik, klapki, żel pod prysznic, picie i monetę do szafki. Na odkryty basen też krem z filtrem i kapelusz, do sauny drugi duży ręcznik.
+> Spakować torbę na basen | l1
+# Tipp
+
+1220 Co zabrać na piknik?
+~ jedzenie na piknik | kosz piknikowy | piknik w parku
+= Koc, napoje, sztućce, serwetki i worek na śmieci. Pasują wrapy, kanapki, warzywa w słupkach, owoce i sałatka z makaronem. Wkłady chłodzące trzymają świeżość.
+> Przygotować piknik | l1
+# Tipp
+
+1649 Gdzie płaci się w euro?
+~ strefa euro | kraje z euro | które kraje mają euro
+= W 21 krajach UE, od 2026 roku także w Bułgarii. Nie należą do nich na przykład Szwecja, Dania, Polska, Czechy i Węgry.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eurozone
+
+1650 Które kraje należą do strefy Schengen?
+~ Schengen | granice bez kontroli | lista krajów Schengen
+= 29 krajów: większość państw UE oraz Szwajcaria, Norwegia, Islandia i Liechtenstein. Irlandia i Cypr do niej nie należą. Mimo to zawsze miej przy sobie dokument.
+> Spakować dokument | l1
+# Wikipedia | https://de.wikipedia.org/wiki/Schengen-Raum
+
+1651 Jaki adapter podróżny jest mi potrzebny?
+~ przejściówka do gniazdka | adapter do Anglii | gniazdko w USA | wtyczka za granicą
+= W większości krajów Europy żaden. Do Wielkiej Brytanii, Irlandii, na Maltę i Cypr potrzebujesz typu G, do USA typu A lub B, w Szwajcarii pasują płaskie eurowtyczki. Adapter uniwersalny starczy na wszystko.
+> Spakować adapter | l2
+# Tipp
+
+1652 Ile kosztuje walizka w samolocie?
+~ opłata za bagaż | bagaż rejestrowany cena | waga walizki do samolotu | ile walizka może ważyć | ile kilo może mieć walizka
+= Każda linia ustala to sama, często wolno mieć 23 kilo na walizkę. Dokup bagaż od razu online, na lotnisku jest dużo drożej. Zmierz też bagaż podręczny.
+> Dokupić bagaż online | l7
+# Tipp
+
+1987 Dokąd zimą polecieć do słońca?
+~ ciepłe kraje zimą | urlop zimą w cieple | słońce w styczniu
+= Blisko i łagodnie jest na Wyspach Kanaryjskich, Maderze i w Egipcie. Dalej, zimą ciepło i sucho, są Dubaj, Tajlandia i Karaiby.
+> -
+# Tipp
+
+1988 Dokąd pojechać na wakacje z dziećmi?
+~ rodzinne wakacje | urlop z małym dzieckiem | wczasy z dziećmi
+= Sprawdza się krótki dojazd oraz plaża lub zwierzęta: Bałtyk i Morze Północne, Dania, gospodarstwo w górach, Chorwacja lub Majorka. Planuj tylko jedną rzecz dziennie i dość przerw.
+> Zarezerwować rodzinny urlop | l120
+# Tipp
+
+1989 Jak znaleźć tanie auto z wypożyczalni?
+~ wynajem samochodu | wypożyczyć auto na wakacje | kaucja za auto
+= Rezerwuj wcześnie z bezpłatnym odwołaniem, pełnym ubezpieczeniem bez udziału własnego i zasadą „pełny za pełny”. Potrzebujesz karty kredytowej na swoje nazwisko. Przed jazdą zrób zdjęcia auta.
+> Zarezerwować auto | l60
+# Tipp
+
+1990 Co zrobić przy opóźnieniu pociągu?
+~ pociąg się spóźnił | zwrot za opóźniony pociąg | spóźniony pociąg odszkodowanie
+= W Niemczech od 60 minut opóźnienia w miejscu docelowym dostaniesz 25 procent ceny, od 120 minut 50 procent. Złóż wniosek w ciągu trzech miesięcy w aplikacji kolei lub na formularzu.
+> Złożyć wniosek o zwrot za pociąg | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrgastrechte
+
+1991 Co robić przy oparzeniu słonecznym?
+~ spaliłem się na słońcu | spaliłam się na słońcu | czerwona skóra od słońca | za długo na słońcu
+= Zejdź ze słońca, chłodź wilgotnymi okładami i dużo pij, potem nawilżający balsam. Przy pęcherzach, gorączce lub dreszczach idź do lekarza, z niemowlęciem zawsze.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonnenbrand
+
+1992 Co spakować na weekend?
+~ torba na weekend | wyjazd na dwa dni | plecak na weekend
+= Dwie bluzki lub koszulki, spodnie na zmianę, bieliznę na jeden dzień więcej, piżamę, szczoteczkę, ładowarkę, dokumenty, leki i lekką kurtkę od deszczu. Zmieści się w plecaku.
+> Spakować torbę | l1
+# Tipp

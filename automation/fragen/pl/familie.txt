@@ -1,0 +1,527 @@
+118 Jak często mierzyć buty dziecka?
+~ rozmiar buta dziecka | czy buty są za małe | dziecko wyrosło z butów
+= U małych dzieci co około 2 do 3 miesięcy. Z przodu powinno być ponad centymetr miejsca.
+> Zmierzyć buty dziecka | m3
+# Tipp
+
+119 Kiedy szukać miejsca w przedszkolu?
+~ zapisać dziecko do przedszkola | miejsce w żłobku | rekrutacja do przedszkola
+= Jak najwcześniej, często rok wcześniej. Terminy ustala twoje miasto lub gmina.
+> Zapisać dziecko do przedszkola | i7
+# Tipp
+
+120 Kiedy kupić przybory szkolne?
+~ wyprawka szkolna | zakupy do szkoły | zeszyty i plecak kiedy kupić
+= Najlepiej 3 do 4 tygodni przed początkiem szkoły. Wybór jest wtedy jeszcze duży.
+> Kupić przybory szkolne | l28
+# Tipp
+
+121 Jak często robić porządek w zabawkach?
+~ za dużo zabawek | wyrzucić stare zabawki | oddać zabawki
+= Dobrze sprawdza się dwa razy w roku, na przykład przed urodzinami i przed Bożym Narodzeniem.
+> Przejrzeć zabawki | m6
+# Tipp
+
+122 Ile snu potrzebuje dziecko w wieku szkolnym?
+~ sen ucznia | ile godzin śpi dziecko w szkole | o której ma spać uczeń
+= Zwykle 9 do 11 godzin. Pomagają stałe pory wieczorem.
+> Przestawić porę snu | l7
+# DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
+
+249 Kiedy pierwszy raz do dentysty z dzieckiem?
+~ pierwsza wizyta niemowlaka u dentysty | niemowlę u stomatologa
+= Od pierwszego zęba, zwykle w pierwszym roku życia. Potem co około sześć miesięcy.
+> Dentysta dla dziecka | m6
+# AOK | https://www.aok.de/pk/leistungen/kinder-familien/zahnarztbehandlung-kinder/
+
+250 Ile snu potrzebuje niemowlę?
+~ ile śpi noworodek | sen niemowlaka | niemowlę dużo śpi
+= Noworodki około 16 do 18 godzin na dobę, od czterech miesięcy około 14 do 16. Każde dziecko jest inne.
+> Zapisywać pory snu | d1
+# DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
+
+254 Ile kieszonkowego dać dziecku?
+~ kieszonkowe | kieszonkowe od jakiego wieku | tygodniówka dla dziecka
+= Małe kwoty od około sześciu lat co tydzień, od około dziesięciu lat co miesiąc. W Niemczech urzędy do spraw młodzieży wydają tabelę.
+> Wypłacić kieszonkowe | d7
+# DKB, nach Deutschem Jugendinstitut | https://www.dkb.de/finanzwissen/taschengeld
+
+255 Ile czasu przed ekranem jest dobre dla dzieci?
+~ dziecko ciągle ogląda bajki | telewizja dla dzieci ile | tablet dla dziecka | dziecko ciągle przy telefonie
+= Do trzech lat najlepiej wcale, od trzech do sześciu najwyżej 30 minut dziennie. Starsze dzieci potrzebują stałych zasad.
+> Ustalić zasady dla ekranów | m3
+# kindergesundheit-info.de | https://www.kindergesundheit-info.de/themen/medien/alltagstipps/mediennutzung/hoechstdauer/
+
+256 Jak zorganizować urodziny dziecka?
+~ kinderbal | przyjęcie urodzinowe dla dzieci | urodziny syna
+= Zaproś tyle dzieci, ile lat kończy twoje. Zaplanuj dwie do trzech godzin, kilka zabaw i proste jedzenie.
+> Zaplanować urodziny dziecka | l21
+# Tipp
+
+257 Jak często wyparzać butelki dla niemowląt?
+~ sterylizacja butelek | gotować smoczki | wyparzanie butelki
+= W pierwszych trzech do sześciu miesięcy najlepiej raz dziennie. Dokładnie myj je po każdym karmieniu.
+> Wymienić smoczki | m2
+# Öko-Test | https://www.oekotest.de/kinder-familie/Babyflaschen-sterilisieren-Welche-drei-Methoden-am-besten-sind_11794_1.html
+
+259 Jak podzielić obowiązki domowe w rodzinie?
+~ kto sprząta w domu | grafik sprzątania | dzieci pomagają w domu
+= Spiszcie wszystkie zadania i co tydzień dzielcie je na nowo. Także małe dzieci mogą nakryć do stołu lub posprzątać zabawki.
+> Podzielić obowiązki na nowo | d7
+# Tipp
+
+260 Co spakować do torby do szpitala na poród?
+~ torba do porodu | wyprawka do szpitala | rzeczy na porodówkę
+= Dowód, kartę ciąży, wygodne ubranie, kosmetyki i rzeczy dla dziecka. Spakuj ją około sześć tygodni przed terminem.
+> Spakować torbę do szpitala | l42
+# Tipp
+
+261 Jak znaleźć opiekunkę do dziecka?
+~ niania | szukam niani | kto popilnuje dziecka wieczorem
+= Zapytaj przyjaciół i sąsiadów, przedszkole lub agencję. Najpierw umówcie się na poznanie.
+> Poszukać opiekunki | i7
+# Tipp
+
+658 Co napisać na kartce urodzinowej?
+~ życzenia urodzinowe | wszystkiego najlepszego tekst | życzenia na urodziny dla przyjaciółki | życzenia urodzinowe dla koleżanki | co napisać na urodziny | tekst na urodziny
+= Na przykład: „Wszystkiego najlepszego! Życzę ci zdrowia, radości i pięknych chwil w nowym roku życia.” Wspólne wspomnienie sprawi, że kartka będzie osobista.
+> Napisać kartkę urodzinową | l5
+# Tipp
+
+659 Co napisać na kartce ślubnej?
+~ życzenia ślubne | życzenia dla młodej pary | kartka na wesele
+= Na przykład: „Z całego serca wszystkiego najlepszego na nowej drodze życia! Życzymy wam miłości, śmiechu i wielu szczęśliwych lat razem.”
+> Napisać kartkę ślubną | l7
+# Tipp
+
+660 Co napisać na kartce kondolencyjnej?
+~ kondolencje | wyrazy współczucia | co powiedzieć w żałobie
+= Krótko i szczerze, na przykład: „Szczerze ci współczuję. Myślę o tobie i jestem, gdy będziesz mnie potrzebować.” Dobrze robi piękne wspomnienie o tej osobie.
+> Wysłać kondolencje | i1
+# Tipp
+
+661 Co napisać z okazji narodzin dziecka?
+~ życzenia z okazji narodzin | gratulacje dla młodych rodziców | kartka dla noworodka
+= Na przykład: „Serdeczne gratulacje z okazji narodzin! Cieszymy się razem z wami i życzymy waszej małej rodzinie dużo szczęścia i zdrowia.”
+> Wysłać kartkę z okazji narodzin | i2
+# Tipp
+
+662 Co napisać na kartce świątecznej?
+~ życzenia na Boże Narodzenie | życzenia bożonarodzeniowe | życzenia świąteczne tekst
+= Na przykład: „Wesołych Świąt i zdrowego, szczęśliwego Nowego Roku! Życzymy wam spokojnych dni z bliskimi.”
+> Napisać kartki świąteczne | y12-05
+# Tipp
+
+663 Co napisać choremu?
+~ życzenia powrotu do zdrowia | wracaj do zdrowia | kartka dla chorego
+= Na przykład: „Wracaj szybko do zdrowia! Odpoczywaj i daj sobie tyle czasu, ile potrzebujesz. Myślimy o tobie.”
+> Wysłać kartkę choremu | i1
+# Tipp
+
+664 Co podarować na urodziny?
+~ prezent na urodziny | pomysł na prezent | prezent dla żony | prezent dla taty
+= Prawie zawsze cieszy wspólny czas: kolacja, wycieczka lub bilety na koncert. Pomyśl też, o czym ta osoba ostatnio wspominała. Takie pomysły zapisuj od razu.
+> Kupić prezent | l10
+# Tipp
+
+665 Ile pieniędzy dać na ślub?
+~ koperta na wesele | ile do koperty | prezent ślubny ile pieniędzy
+= W Niemczech gość daje często około 50 do 100 euro od osoby, bliska rodzina raczej więcej. Liczy się to, na co cię stać.
+> Przygotować prezent ślubny | l10
+# Tipp
+
+666 Co podarować z okazji narodzin?
+~ prezent dla noworodka | prezent dla młodej mamy | wyprawka w prezencie
+= Praktyczne są ubranka od rozmiaru 68, bon lub ugotowany obiad. Śmiało zapytaj rodziców, czego brakuje.
+> Kupić prezent z okazji narodzin | i7
+# Tipp
+
+667 Co podarować na nowe mieszkanie?
+~ parapetówka prezent | prezent na parapetówkę | chleb i sól
+= Tradycyjnie chleb i sól, do tego pasuje roślina, dobra oliwa lub zestaw narzędzi.
+> Kupić prezent na nowe mieszkanie | i5
+# Tipp
+
+668 Co przynieść, gdy idę w gości?
+~ prezent dla gospodarzy | zaproszenie na kolację co zabrać | idę do kogoś z wizytą
+= Wystarczy drobiazg: kwiaty, wino, czekoladki lub coś zrobionego własnoręcznie. Zapytaj wcześniej, czy możesz przynieść coś do jedzenia.
+> Kupić drobiazg dla gospodarzy | i1
+# Tipp
+
+669 Co robić z dziećmi, gdy pada deszcz?
+~ zabawy w domu | dzieci w domu w deszcz | dzieci się nudzą
+= Zbudujcie bazę z koców, upieczcie ciastka, malujcie, zróbcie poszukiwanie skarbów w mieszkaniu albo idźcie na basen, do muzeum lub biblioteki.
+> Zaplanować wycieczkę | i2
+# Tipp
+
+670 Co można robić w weekend?
+~ pomysły na weekend | dokąd w weekend | plany na niedzielę
+= Wędrówka, targ, muzeum, wycieczka rowerowa, piknik lub wieczór gier z przyjaciółmi. Zaplanuj na stałe tylko jedną rzecz, wtedy zostanie czas na odpoczynek.
+> Zaplanować wycieczkę | i2
+# Tipp
+
+671 Jak uśpić dziecko?
+~ dziecko nie chce spać | dziecko źle zasypia | wieczorny rytuał | maluch nie chce iść do łóżka
+= Pomaga stały porządek: mycie, zęby, czytanie, światło gaśnie, zawsze o tej samej porze. Ekrany wyłącz co najmniej godzinę wcześniej.
+> Wieczorny rytuał | d1
+# Tipp
+
+672 Jak odzwyczaić dziecko od smoczka?
+~ smoczek | pożegnanie ze smoczkiem | dziecko ciągle ze smoczkiem
+= Najpierw zostaw go tylko do zasypiania i wytłumacz pożegnanie. Wiele dzieci chętnie wymienia go u wróżki smoczkowej na prezent.
+> Odzwyczaić od smoczka | i14
+# Tipp
+
+673 Jak odpieluchować dziecko?
+~ nocnik | koniec z pieluchami | dziecko nie woła siku | jak nauczyć dziecko nocnika | dziecko nie chce na nocnik | kiedy odstawić pieluchy
+= Każde dziecko ma swoje tempo, w dzień często udaje się między dwoma a czterema latami. Proponuj nocnik bez nacisku i chwal. W razie obaw zapytaj pediatrę.
+> Zapytać pediatrę | i7
+# Tipp
+
+674 Jak pomóc dziecku w lekcjach?
+~ odrabianie lekcji | zadania domowe z dzieckiem | dziecko nie chce się uczyć
+= Pomagają stałe godziny, spokojne miejsce i krótkie przerwy, ale niech dziecko samo myśli. Jeśli często nie wychodzi, porozmawiaj z nauczycielem.
+> Zadania domowe | d1
+# Tipp
+
+675 Co włożyć do śniadaniówki?
+~ kanapki do szkoły | drugie śniadanie dla dziecka | pudełko śniadaniowe
+= Pełnoziarnisty chleb z serem lub pastą, warzywa w słupkach, owoce i wodę. Słodycze tylko czasem. Niech dziecko wybiera razem z tobą, wtedy mniej wraca.
+> Przygotować śniadaniówkę | d1
+# Tipp
+
+676 Co włożyć do tyty na pierwszy dzień szkoły?
+~ róg obfitości do szkoły | tyta dla pierwszoklasisty
+= Kredki, śniadaniówkę, bidon, książkę, małą grę i coś słodkiego. Ciężkie rzeczy na dół.
+> Przygotować tytę | l21
+# Tipp
+
+677 Jak nauczyć dziecko jeździć na rowerze?
+~ nauka jazdy na rowerze | pierwszy rower | boczne kółka
+= Najłatwiej po rowerku biegowym, często w wieku czterech do pięciu lat. Ćwiczcie na wolnym, równym placu w kasku i trzymaj dziecko za plecy, nie za kierownicę.
+> Poćwiczyć jazdę na rowerze | i7
+# Tipp
+
+678 Jak nauczyć dziecko pływać?
+~ kurs pływania dla dzieci | nauka pływania | lekcje pływania
+= Kurs pływania pasuje zwykle od około pięciu lat. Listy oczekujących są długie, więc zapisz dziecko wcześnie. Nigdy nie zostawiaj dzieci samych przy wodzie, nawet gdy umieją pływać.
+> Zapisać na kurs pływania | i7
+# Tipp
+
+679 Jak przygotować starsze dziecko na rodzeństwo?
+~ zazdrość o rodzeństwo | drugie dziecko w drodze | starszy brat zazdrosny
+= Opowiadaj o tym wcześnie, pozwól pomagać i codziennie miej czas tylko dla starszego. Przy pierwszym spotkaniu pomaga mały prezent od maluszka.
+> Czas ze starszym dzieckiem | d1
+# Tipp
+
+680 Jak urządzić baby shower?
+~ baby shower | przyjęcie dla przyszłej mamy | impreza przed porodem
+= Zwykle cztery do ośmiu tygodni przed terminem porodu. Zaplanuj małe przekąski, kilka zabaw i listę życzeń, żeby nic się nie powtórzyło.
+> Zaplanować baby shower | l28
+# Tipp
+
+681 Jak przygotować dziecko do przedszkola?
+~ adaptacja w przedszkolu | pierwszy dzień w przedszkolu | dziecko płacze w przedszkolu
+= Na adaptację zaplanuj około dwa do czterech tygodni. Pomagają krótkie, jasne pożegnania. Podpisz kapcie, ubrania na zmianę i kurtkę od deszczu.
+> Przygotować start w przedszkolu | l28
+# Tipp
+
+682 Jak znaleźć czas dla siebie?
+~ nie mam czasu dla siebie | chwila tylko dla mnie | zmęczona mama
+= Wpisz sobie stałą godzinę w tygodniu jak termin i zmieniaj się z partnerem, rodziną lub przyjaciółmi. Liczą się też małe przerwy w ciągu dnia.
+> Czas dla siebie | d7
+# Tipp
+
+1059 Od kiedy podawać niemowlęciu papki?
+~ rozszerzanie diety niemowlaka | pierwsza marchewka dla niemowlaka | pierwszy posiłek łyżeczką
+= Najwcześniej po czwartym miesiącu, a najpóźniej na początku siódmego. Dobry moment jest, gdy dziecko siedzi z lekką pomocą i interesuje się twoim jedzeniem. W razie wątpliwości zapytaj pediatrę.
+> Zacząć pierwszą papkę | m1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/beikosteinfuehrung/
+
+1060 Jak długo można trzymać przygotowaną butelkę mleka?
+~ mleko modyfikowane jak długo | resztka mleka w butelce | podgrzać mleko dla niemowlaka
+= Najwyżej dwie godziny, potem mleko trzeba wylać. Najlepiej każdą butelkę przygotuj świeżo i nie podgrzewaj resztek.
+> Dokupić mleko w proszku | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/alltagstipps/0-12-monate/saeuglingsmilch-zubereitung/
+
+1061 Ile powinno pić dziecko?
+~ dziecko mało pije | ile wody dla przedszkolaka
+= Między dwoma a sześcioma latami od około trzech czwartych litra do litra dziennie. Najlepsze są woda i niesłodzona herbata. W upał może być więcej.
+> Napełnić bidon dziecka | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/trinken-getraenke/
+
+1062 Jak często kąpać niemowlę?
+~ kąpiel niemowlaka | kąpiel noworodka | ile razy w tygodniu kąpać dziecko
+= Wystarczy raz lub dwa razy w tygodniu, po pięć do dziesięciu minut. Nigdy nie zostawiaj przy tym dziecka samego, nawet na chwilę.
+> Wykąpać niemowlę | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/baden/
+
+1063 Kiedy odpada pępek u noworodka?
+~ kikut pępowiny | pielęgnacja pępka | pępek ropieje
+= Zwykle w ciągu dwóch tygodni po porodzie. Utrzymuj pępek czysty i suchy. Jeśli jest czerwony, mokry lub brzydko pachnie, pokaż go położnej lub pediatrze.
+> Obejrzeć pępek | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/nabelpflege/
+
+1064 Kiedy niemowlę zaczyna bać się obcych?
+~ lęk przed obcymi | niemowlę płacze u babci | dziecko boi się ludzi
+= Zwykle między sześcioma a ośmioma miesiącami. To normalne i pokazuje, że dziecko rozpoznaje bliskich. Daj mu czas i bądź blisko.
+> Zaplanować spokojną wizytę | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/erste-gefuehle/fremdeln/
+
+1065 Kiedy dziecko mówi pierwsze słowa?
+~ pierwsze słowo dziecka | dziecko jeszcze nie mówi | kiedy dziecko zaczyna mówić
+= Większość dzieci mówi pierwsze słowa między rokiem a półtora roku. Jedne wcześniej, inne potrzebują więcej czasu. Jeśli się martwisz, powiedz o tym na następnym bilansie u pediatry.
+> Porozmawiać z pediatrą o mowie | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/
+
+1066 Ile słów mówi dwulatek?
+~ rozwój mowy dwulatka | dwulatek mało mówi
+= W wieku około 20 miesięcy jest to często między 50 a 200 słów, różnice są więc duże. Dużo mów do dziecka, śpiewaj i czytaj. Jeśli mówi wyraźnie mniej, zapytaj pediatrę.
+> Poczytać książeczkę | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/
+
+1067 Kiedy wyrastają pierwsze zęby?
+~ ząbkowanie | pierwszy ząbek | niemowlę ząbkuje
+= Zwykle między sześcioma a ośmioma miesiącami. U niektórych dzieci wcześniej lub później. Od pierwszego zęba zaczyna się mycie zębów.
+> Kupić szczoteczkę dla niemowlaka | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/zahnentwicklung/
+
+1068 Ile zębów mlecznych ma dziecko?
+~ zęby mleczne | liczba zębów mlecznych
+= Jest 20 zębów mlecznych. W wieku około dwóch i pół roku są zwykle wszystkie.
+> Umówić dziecko do dentysty | m6
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/zahnentwicklung/
+
+1069 Jak powinno spać niemowlę?
+~ niemowlę spać na plecach | bezpieczny sen niemowlaka | śpiworek dla niemowlaka | łóżeczko w sypialni rodziców
+= W pierwszym roku zawsze na plecach, w śpiworku i bez poduszki czy kołdry. Najbezpieczniejsze jest własne łóżeczko w pokoju rodziców. Pokój bez dymu i nie za ciepły.
+> Kupić śpiworek dla niemowlaka | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen/
+
+1070 Kiedy niemowlę przesypia noc?
+~ niemowlę budzi się w nocy | przesypianie nocy | dziecko budzi się co dwie godziny
+= W wieku około sześciu miesięcy wiele dzieci śpi około sześć godzin ciągiem, do pierwszych urodzin sześć do osiem. Krótkie pobudki w nocy są całkiem normalne.
+> Wprowadzić stałą porę snu | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/babyschlaf/
+
+1071 Dlaczego moje niemowlę tyle płacze?
+~ dziecko ciągle płacze | kolka | noworodek nie przestaje płakać | niemowlę krzyczy bez przerwy | dziecko cały czas płacze | niemowlę ciągle płacze | dziecko nie przestaje płakać
+= W pierwszych tygodniach częsty płacz jest normalny, najwięcej około szóstego tygodnia, po trzech miesiącach jest go mniej. Trzymaj dziecko blisko. Nigdy nim nie potrząsaj, to zagraża życiu, i poproś o pomoc, gdy brakuje ci sił.
+> -
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/schreien/
+
+1072 Od kiedy dzieci mogą uczyć się pływać?
+~ wiek na naukę pływania | pięciolatek na basen
+= W wieku około pięciu lat większość dzieci jest gotowa. Kursy są często długo zajęte, zapisz więc dziecko wcześnie. Nawet gdy umie pływać, bądź zawsze przy nim nad wodą.
+> Zapisać dziecko na kurs pływania | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/3-6-jahre/schwimmen-lernen/
+
+1073 Od kiedy dziecko może jeździć na rowerku biegowym?
+~ rowerek biegowy | rowerek biegowy od jakiego wieku
+= Od około dwóch do trzech lat. Dobrze dopasowany kask od samego początku, a ćwiczy się z dala od ruchu.
+> Kupić kask dla dziecka | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/1-3-jahre/spiel-und-fahrzeuge/
+
+1074 Od kiedy niemowlę może być na słońcu?
+~ niemowlę na słońcu | krem z filtrem dla niemowlaka | niemowlę latem
+= W pierwszym roku życia dziecko nie powinno być w pełnym słońcu. Najlepiej chronią cień, lekkie ubranie i kapelusz. Kremu z filtrem w pierwszym roku w miarę możliwości unikaj.
+> Zabrać kapelusz dla niemowlaka | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/sonnenschutz/kinderhaut-schuetzen/
+
+1075 Co to są lęki nocne?
+~ dziecko krzyczy przez sen | lęk nocny | dziecko krzyczy w nocy
+= Dziecko krzyczy w głębokim śnie i nie daje się pocieszyć. Zostań przy nim, pilnuj, żeby się nie zraniło, i poczekaj. Po kilku minutach śpi dalej i rano nic nie pamięta.
+> Zaplanować dziecku spokojny wieczór | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/schlafprobleme/naechtliche-aengste/
+
+1076 Ile snu potrzebuje małe dziecko?
+~ ile śpi dwulatek | sen trzylatka | ile godzin snu maluch
+= Dwulatek około 12 do 13 godzin, trzy- lub czterolatek około 11 do 12. Do dwóch godzin więcej lub mniej jest normalne.
+> Położyć dziecko spać | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/1-6-jahre/schlafbedarf/
+
+1077 Jak długo karmić piersią?
+~ karmienie piersią | do kiedy karmić piersią | odstawić od piersi
+= Idealne jest sześć miesięcy samego karmienia piersią, a co najmniej do początku piątego miesiąca. Potem możesz karmić obok papek, jak długo oboje chcecie.
+> Porozmawiać z położną o karmieniu | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/stillen/
+
+1078 Czy mogę pić kawę, karmiąc piersią?
+~ kawa przy karmieniu piersią | alkohol przy karmieniu piersią | wino a karmienie
+= Kawę tylko w małych ilościach, a z alkoholu najlepiej całkiem zrezygnuj. Jedno i drugie przechodzi do mleka. Pij za to dużo wody.
+> Pić dość wody | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/stillen/ernaehrung-der-mutter/
+
+1079 Do kiedy moczenie nocne jest normalne?
+~ dziecko sika do łóżka | moczenie nocne | mokre łóżko u dziecka
+= Do około pięciu lat jest normalne, potem większość dzieci jest sucha także w nocy. Nie krzycz, dziecko nie robi tego specjalnie. Jeśli potem zdarza się często, zapytaj pediatrę.
+> Zapytać pediatrę o moczenie | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/schlafprobleme/bettnaessen/
+
+1228 W co bawić się z niemowlęciem?
+~ zabawy z niemowlakiem | a kuku | co robić z małym dzieckiem w dzień
+= W zupełności wystarczą: a kuku, zabawy paluszkami, śpiewanie i chustka do chwytania. Gdy nie śpi, kładź dziecko często na brzuchu i połóż zabawkę w zasięgu ręki. Gdy odwraca głowę, potrzebuje przerwy.
+> Pobawić się z niemowlakiem | d1
+# Tipp
+
+1229 Co mogę zrobić z maluchem plastycznego?
+~ prace plastyczne z dziećmi | masa solna | zabawy plastyczne | przepis na masę solną
+= Masa solna zawsze się udaje: dwie szklanki mąki, szklanka soli i szklanka wody, zagnieść, ulepić i wysuszyć. Fajne są też farby do malowania palcami, kasztany i stare gazety.
+> Kupić materiały plastyczne | i3
+# Tipp
+
+1230 Jakie zabawy na urodziny dziecka?
+~ gry na kinderbal | zabawy urodzinowe dla dzieci | gorące krzesła
+= W domu: zabawa w garnek, taniec ze stopem, gorące krzesła i jedzenie czekolady w czapce. Na dworze hitem jest poszukiwanie skarbów. Zaplanuj cztery do pięciu zabaw i przerwę na jedzenie.
+> Przygotować zabawy na urodziny | l3
+# Tipp
+
+1231 Jak radzić sobie z napadem złości u dziecka?
+~ bunt dwulatka | dziecko rzuca się na podłogę | dziecko krzyczy w sklepie | histeria u dziecka
+= Zachowaj spokój, bądź blisko i mów krótko: „Złościsz się, jestem przy tobie.” Rozmawiaj dopiero, gdy się uspokoi. Powodem często są głód i zmęczenie, pomaga przekąska w torbie.
+> Spakować przekąskę na drogę | i1
+# Tipp
+
+1232 Jak zachęcić dziecko do jedzenia warzyw?
+~ dziecko nie je warzyw | niejadek | dziecko wybrzydza przy jedzeniu
+= Podawaj je bez nacisku ciągle od nowa, często potrzeba dziesięciu prób. Niech dziecko pomaga przy zakupach i krojeniu. Dobrze przyjmują się surowe warzywa z sosem i zupy.
+> Kupić warzywa razem z dzieckiem | i3
+# Tipp
+
+1653 Co pomaga na złamane serce?
+~ rozstanie | rzuciła mnie dziewczyna | zostawił mnie chłopak | tęsknię za byłym
+= Pozwól sobie na smutek i rozmawiaj z ludźmi, którzy dobrze na ciebie działają. Schowaj na razie pamiątki, dużo się ruszaj i planuj codziennie coś miłego. Z czasem robi się lżej.
+> Zrobić coś miłego | i2
+# Tipp
+
+1654 Co robić po kłótni?
+~ pokłóciłem się z żoną | pokłóciłam się z mężem | pogodzić się
+= Poczekaj, aż oboje ochłoniecie, i zacznij szczerym zdaniem, na przykład: „Przykro mi, że krzyczałem.” Posłuchaj, zanim zaczniesz się tłumaczyć.
+> -
+# Tipp
+
+1655 Jak znaleźć nowych przyjaciół?
+~ nie mam przyjaciół | czuję się samotny | czuję się samotna | poznać nowych ludzi
+= Chodź regularnie w to samo miejsce, na przykład na kurs, do klubu lub chóru. Przyjaźń rośnie przez spotykanie się. Zrób pierwszy krok i zaproponuj coś konkretnego.
+> Poszukać kursu lub klubu | i3
+# Tipp
+
+1656 Co robić na pierwszej randce?
+~ pierwsza randka | pomysł na randkę | mam dziś randkę
+= Wybierz coś luźnego, przy czym można rozmawiać: kawę, spacer lub targ. Dopytuj i słuchaj. Załóż coś, w czym dobrze się czujesz, i powiedz komuś bliskiemu, gdzie jesteś.
+> -
+# Tipp
+
+1657 O czym można rozmawiać?
+~ tematy do rozmowy | small talk | niezręczna cisza | nie wiem o czym gadać
+= O podróżach, jedzeniu, filmach, hobby i planach na weekend. Zadawaj otwarte pytania, na przykład „Co ci się w tym podobało?”, i opowiadaj też coś o sobie.
+> -
+# Tipp
+
+1658 Co robić w rocznicę?
+~ rocznica związku | pomysł na rocznicę | pierwsza rocznica razem
+= Piękne jest to, co was łączy: miejsce pierwszego spotkania, ulubione danie lub album ze zdjęciami z ostatniego roku. Ręcznie napisany list nic nie kosztuje i zostaje.
+> Przygotować rocznicę | l7
+# Tipp
+
+1710 Co robić, gdy umrze ktoś bliski?
+~ śmierć w rodzinie | zmarł mój ojciec | formalności po śmierci
+= Wezwij najpierw lekarza, wystawi kartę zgonu. Potem prawie we wszystkim pomoże zakład pogrzebowy, także z aktem zgonu z urzędu. Szybko zawiadom ubezpieczenia, bank i pracodawcę.
+> Zawiadomić ubezpieczenia i bank | i3
+# Tipp
+
+1711 Co napisać na rocznicę ślubu?
+~ życzenia na rocznicę ślubu | kartka dla męża na rocznicę
+= Na przykład: „Poślubiłbym cię znowu każdego dnia. Dziękuję za każdy rok z tobą.” Ładne jest też małe wspomnienie, które znacie tylko wy.
+> -
+# Tipp
+
+1712 Co napisać na osiemnaste urodziny?
+~ życzenia na osiemnastkę | osiemnastka kartka | prezent na 18 urodziny
+= Na przykład: „Wszystkiego najlepszego na 18! Od teraz sam decydujesz. Miej odwagę, popełniaj błędy i pamiętaj, kto zawsze jest przy tobie.” Na prezent pasują pieniądze na prawo jazdy lub przeżycie.
+> -
+# Tipp
+
+1713 Co napisać na walentynki?
+~ walentynka tekst | życzenia walentynkowe | pomysł na walentynki
+= Na przykład: „Z tobą nawet zwykły dzień jest piękny.” W zupełności wystarczą wspólne śniadanie, kwiaty lub ręcznie napisana karteczka.
+> Przygotować walentynki | y02-10
+# Tipp
+
+1714 Co napisać na chrzest?
+~ życzenia na chrzciny | kartka na chrzest | prezent na chrzest
+= Na przykład: „Niech twoja droga będzie pełna światła i niech zawsze ktoś trzyma cię za rękę.” Ładne prezenty to bransoletka z imieniem, książka dla dzieci lub pieniądze na konto oszczędnościowe.
+> -
+# Tipp
+
+1715 Co napisać na rozpoczęcie szkoły?
+~ życzenia dla pierwszoklasisty | pierwszy dzień w szkole kartka | prezent dla pierwszaka
+= Na przykład: „Miłej zabawy w szkole! Zdziwisz się, ile się nauczysz.” Na prezent pasują kredki, budzik, bidon lub książka do pierwszego czytania.
+> -
+# Tipp
+
+1716 Co napisać komuś przed egzaminem?
+~ życzenia powodzenia na egzaminie | trzymam kciuki tekst | gratulacje zdany egzamin
+= Przed: „Dużo się uczysz, teraz zaufaj sobie. Trzymam kciuki!” Po: „Udało się! Jestem z ciebie naprawdę dumna, teraz świętujemy.”
+> -
+# Tipp
+
+1718 Od kiedy dziecko może zostać samo w domu?
+~ zostawić dziecko samo | dziecko samo w domu ile lat
+= W Niemczech prawo nie podaje stałego wieku. Wiele dzieci od około sześciu lat daje radę przez krótki czas, od około dziesięciu nawet kilka godzin. Ćwiczcie małymi krokami i zostaw numery telefonów.
+> -
+# Tipp
+
+1719 Od kiedy dziecko powinno mieć telefon?
+~ pierwszy telefon dla dziecka | komórka dla dziecka | smartfon w podstawówce
+= Wiele rodzin czeka do starszych klas, na drogę do szkoły często wystarczy prosty telefon. Ustalcie wcześniej zasady: godziny, aplikacje, w nocy zostaje poza pokojem. Włącz kontrolę rodzicielską.
+> -
+# Tipp
+
+1993 Jakie imiona są popularne?
+~ imię dla dziecka | modne imiona | imię dla dziewczynki | imię dla chłopca
+= W Niemczech od lat na czele są Emilia, Emma, Sophia i Mia oraz Noah, Matteo, Leon i Elias. Wypowiedz imię głośno z nazwiskiem i zawołaj je raz przez całe mieszkanie.
+> -
+# Tipp
+
+1994 W jakie gry można grać w aucie?
+~ gry w podróży | zabawy na drogę | w co bawić się w samochodzie
+= „Widzę coś, czego ty nie widzisz”, „Pakuję walizkę”, zgadywanie rejestracji, zwierzęta od A do Z lub Kim jestem. Do tego przerwa co dwie godziny.
+> -
+# Tipp
+
+1995 Jaka gra jest dobra na wieczór gier?
+~ gry planszowe | planszówka na wieczór | gra dla dwojga | gra dla czterech osób
+= Dla wielu osób: Tabu, Tajniacy lub Activity. We czwórkę: Catan, Azul lub Wizard. We dwoje: szachy, Qwixx lub Patchwork. Zacznijcie od czegoś krótkiego, co wszyscy szybko zrozumieją.
+> Zaplanować wieczór gier | l5
+# Tipp
+
+1996 Jakie są zagadki dla dzieci?
+~ zagadka dla dziecka | zadaj mi zagadkę | łatwe zagadki
+= Oto jedna: Co ma zęby, a nie gryzie? Grzebień! I jeszcze jedna: Co jest tym bardziej mokre, im więcej wyciera? Ręcznik.
+> -
+# Tipp
+
+1997 Co robić w deszczowy dzień?
+~ pada deszcz co robić | deszczowa niedziela | brzydka pogoda pomysły
+= Pieczenie, muzeum, wieczór filmowy pod kocem, porządek w szufladzie albo kalosze i skakanie po kałużach. Z dziećmi: zbudować bazę i czytać w środku.
+> -
+# Tipp
+
+1998 Jakie są dobre postanowienia noworoczne?
+~ postanowienia na nowy rok | co zmienić w nowym roku
+= Więcej ruchu, więcej snu, oszczędzanie, mniej telefonu lub częstsze spotkania z przyjaciółmi. Wybierz tylko jedno, małe i konkretne: „W poniedziałki i czwartki 20 minut spaceru.” Wtedy się utrzyma.
+> Pamiętać o postanowieniu | d7
+# Tipp
+
+1999 Jak spędzić sylwestra w domu?
+~ sylwester w domu | domówka na sylwestra | sylwester z dziećmi
+= Raclette lub fondue, gry, lanie wosku i wspomnienia: najpiękniejsza chwila roku i jedno życzenie na nowy. Z dziećmi możecie wznieść toast już o 20.
+> Przygotować sylwestra | y12-28
+# Tipp
+
+2000 Co robi się w Wigilię?
+~ Wigilia | wieczór wigilijny | sam w Wigilię
+= W Niemczech wielu je sałatkę ziemniaczaną z kiełbaskami, idzie do kościoła lub śpiewa, a potem rozpakowuje prezenty. Jeśli jesteś sam, zadzwoń do kogoś lub poszukaj otwartej wigilii w swoim mieście.
+> -
+# Tipp

@@ -1066,5 +1066,177 @@ null
 "Zwitserland: de munt"
 ]
 ]
+},
+"pl": {
+"adapter": "Czy w {c} potrzebuję adaptera?",
+"alle": [
+"Stolica: {c}",
+"Waluta: {c}",
+"Numer kierunkowy: {c}",
+"Ile mieszkańców ma {c}?",
+"Jak duża jest {c}?",
+"Jaki język urzędowy ma {c}?",
+"Numer alarmowy {c}",
+"Czy w {c} jeździ się po lewej stronie?",
+"Gdzie leży {c}?",
+"Czy w {c} potrzebuję adaptera?",
+"Czy {c} należy do UE?"
+],
+"t": [
+[
+"Jaka jest stolica Hiszpanii?",
+"Hiszpania: stolica to Madryt."
+],
+[
+"stolica Niemiec",
+"Niemcy: stolica to Berlin."
+],
+[
+"Stolicą jakiego kraju jest Wiedeń?",
+"Wiedeń to stolica tego kraju: Austria."
+],
+[
+"Gdzie leży Lizbona?",
+"Lizbona to stolica"
+],
+[
+"Jaka jest waluta w Szwajcarii?",
+"Szwajcaria: waluta to"
+],
+[
+"Czy w Chorwacji płaci się w euro?",
+"Chorwacja: płaci się w euro."
+],
+[
+"Jaki jest numer kierunkowy do Grecji?",
+"Grecja: numer kierunkowy to +30 albo 0030."
+],
+[
+"Jaki kraj ma numer kierunkowy +43?",
+"Numer kierunkowy +43 ma: Austria."
+],
+[
+"Ile mieszkańców mają Włochy?",
+"Włochy – liczba mieszkańców: około 59 mln."
+],
+[
+"Ilu mieszkańców ma Polska?",
+"Polska – liczba mieszkańców"
+],
+[
+"Jak duża jest Portugalia?",
+"Portugalia: powierzchnia to około 92"
+],
+[
+"Jakim językiem mówi się w Brazylii?",
+"Brazylia: język urzędowy to"
+],
+[
+"numer alarmowy w USA",
+"USA: numer alarmowy to 911."
+],
+[
+"Czy w Anglii jeździ się po lewej stronie?",
+"Wielka Brytania: jeździ się po lewej"
+],
+[
+"Czy w Tajlandii potrzebuję adaptera?",
+"Tajlandia: europejskie wtyczki"
+],
+[
+"Czy Szwajcaria należy do UE?",
+"Nie, ten kraj"
+],
+[
+"Czy Chorwacja jest w UE?",
+"Tak, ten kraj"
+],
+[
+"Gdzie leży Kenia?",
+"Kenia: kraj w Afryce."
+],
+[
+"Jaki jest największy kraj na świecie?",
+"Największy kraj na świecie: Rosja"
+],
+[
+"największy kraj w Afryce",
+"Największy kraj w Afryce: Algieria"
+],
+[
+"Który kraj ma najwięcej mieszkańców?",
+"Najludniejszy kraj na świecie: Indie"
+],
+[
+"Ile jest krajów na świecie?",
+"Organizacja Narodów"
+],
+[
+"Ile krajów ma UE?",
+"UE liczy 27"
+],
+[
+"Kiedy lecę do Hiszpanii?",
+null
+],
+[
+"Jaka jest pogoda we Włoszech?",
+null
+],
+[
+"Która godzina jest w Japonii?",
+null
+],
+[
+"Ile kosztuje lot do Hiszpanii?",
+null
+],
+[
+"Czy potrzebuję paszportu do Turcji?",
+null
+],
+[
+"Gdzie jest mój paszport?",
+null
+],
+[
+"Jak duży jest mój ogród?",
+null
+],
+[
+"Gdzie jest mój hotel w Paryżu?",
+null
+],
+[
+"Ile pieniędzy potrzebuję w Hiszpanii?",
+null
+],
+[
+"A Włochy?",
+null
+],
+[
+"Gdzie leżą nożyczki?",
+null
+]
+],
+"f": [
+[
+"Stolica Hiszpanii",
+"Hiszpania"
+],
+[
+"A Włoch?",
+"Włochy: stolica to Rzym."
+],
+[
+"A waluta?",
+"Włochy: płaci się w euro."
+],
+[
+"A w Szwajcarii?",
+"Szwajcaria: waluta"
+]
+]
 }
 }
