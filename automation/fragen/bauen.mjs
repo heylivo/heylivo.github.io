@@ -2,6 +2,7 @@
 //   node automation/fragen/bauen.mjs          prüfen, testen und app/fragen/<Sprache>/*.json schreiben (nur Einträge mit Quelle)
 //   node automation/fragen/bauen.mjs --alle   auch Einträge ohne Quelle ("# ?") - nur zum Ausprobieren, nie live
 //   node automation/fragen/bauen.mjs --test   nur prüfen und testen, nichts schreiben
+//   node automation/fragen/bauen.mjs --nur=de nur eine Sprache (vor dem Livestellen immer alle)
 //
 // Quelltext: automation/fragen/<Sprache>/<Gruppe>.txt, ein Block je Eintrag:
 //   83 Wie oft sollte man die Waschmaschine reinigen?      Nummer (bleibt für immer) und Frage
@@ -17,7 +18,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.join(HERE, "../..");
-const ALL = process.argv.includes("--alle"), DRY = process.argv.includes("--test");
+const ALL = process.argv.includes("--alle"), DRY = process.argv.includes("--test"), ONLY = (process.argv.find((a) => a.startsWith("--nur=")) || "").slice(6);
 const ctx = vm.createContext({ console });
 ctx.globalThis = ctx;
 vm.runInContext(fs.readFileSync(path.join(ROOT, "app/katalog.js"), "utf8"), ctx, { filename: "katalog.js" });
@@ -25,7 +26,7 @@ const K = ctx.livoKatalog._;
 let bad = 0;
 const err = (t) => { bad++; console.log("FEHLER " + t); };
 
-for (const lang of fs.readdirSync(HERE).filter((f) => fs.statSync(path.join(HERE, f)).isDirectory())) {
+for (const lang of fs.readdirSync(HERE).filter((f) => fs.statSync(path.join(HERE, f)).isDirectory() && (!ONLY || f === ONLY))) {
   const rows = [], ids = new Set(), forms = new Map();
   for (const file of fs.readdirSync(path.join(HERE, lang)).filter((f) => f.endsWith(".txt"))) {
     const g = file.slice(0, -4);

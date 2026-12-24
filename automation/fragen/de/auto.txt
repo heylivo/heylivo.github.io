@@ -393,3 +393,225 @@
 = Warnblinker an, Warnweste an, Dreieck aufstellen und die Polizei unter 110 rufen. Fass das Tier nicht an und nimm es nicht mit. Lass dir für die Versicherung eine Bescheinigung geben.
 > Wildunfall der Versicherung melden | i1
 # Tipp
+
+2459 Wann muss mein Auto zur Inspektion?
+~ autoinspektion | serviceintervall | kundendienst auto | wartung fällig | schraubenschlüssel symbol
+= Meist einmal im Jahr oder alle 15.000 bis 30.000 Kilometer. Genau steht es im Serviceheft oder in der Anzeige im Auto.
+> Auto zur Inspektion | m12
+# Tipp
+
+2460 Wann ist ein Ölwechsel fällig?
+~ öl wechseln auto | ölwechsel intervall | motoröl erneuern | wie oft neues öl | ölwechsel wie viel km
+= Je nach Auto etwa alle 15.000 bis 30.000 Kilometer oder einmal im Jahr, bei Longlife-Öl alle zwei Jahre. Es gilt, was im Serviceheft steht.
+> Ölwechsel | m12
+# Tipp
+
+2461 Welches Öl braucht mein Auto?
+~ motoröl sorte | 5w30 | welches motoröl | öl nachkaufen | was bedeutet 5w-30
+= Schau in die Bedienungsanleitung, dort steht die genaue Norm des Herstellers. Diese Norm muss auf der Flasche stehen, 5W-30 allein reicht nicht.
+> Motoröl kaufen | i7
+# Tipp
+
+2462 Wie fülle ich Kühlwasser nach?
+~ kühlflüssigkeit nachfüllen | kühlmittel auto | motor zu heiß | temperaturanzeige rot | kühlwasser leer
+= Nur bei kaltem Motor, sonst verbrühst du dich. Bis zwischen Min und Max füllen, mit dem Kühlmittel aus der Anleitung. Fehlt öfter etwas, ab in die Werkstatt.
+> Kühlwasser prüfen | m3
+# Tipp
+
+2463 Warum quietschen meine Bremsen?
+~ geräusche beim bremsen | bremse schleift | auto quietscht beim bremsen | bremsbeläge abgenutzt
+= Nach Regen ist es oft nur Flugrost, das geht nach ein paar Bremsungen weg. Quietscht oder schleift es weiter, sind vielleicht die Beläge verschlissen: bald in die Werkstatt.
+> Bremsen prüfen lassen | i7
+# Tipp
+
+2464 Warum zieht mein Auto zur Seite?
+~ lenkrad vibriert | auto fährt nicht geradeaus | spur einstellen | auto zieht nach rechts | lenkrad wackelt
+= Prüf zuerst den Reifendruck. Stimmt er, ist oft die Spur verstellt, zum Beispiel nach einem Bordstein. Wackelt das Lenkrad, müssen die Räder ausgewuchtet werden.
+> Spur prüfen lassen | i7
+# Tipp
+
+2465 Was bedeutet die gelbe Motorkontrollleuchte?
+~ motorleuchte an | gelbe lampe im auto | motorsymbol leuchtet | fehlerspeicher auslesen | kontrollleuchte gelb
+= Etwas am Motor oder Abgas stimmt nicht. Leuchtet sie dauernd, fahr vorsichtig und bald in die Werkstatt. Blinkt sie, Gas weg und am besten anhalten und Hilfe rufen.
+> Werkstatt anrufen | i1
+# Tipp
+
+2466 Was mache ich, wenn mein Auto abgeschleppt wurde?
+~ auto weg | auto abgeschleppt wo | abschleppdienst | mein auto steht nicht mehr da | falsch geparkt auto weg
+= Ruf die örtliche Polizei an, nicht den Notruf. Sie sagt dir, wo das Auto steht oder ob es gestohlen sein könnte. Heb alle Rechnungen auf.
+> Auto abholen | i1
+# Tipp
+
+2467 Was mache ich, wenn mein Auto gestohlen wurde?
+~ autodiebstahl | auto geklaut | fahrzeug gestohlen melden | auto aufgebrochen | auto weg gestohlen
+= Ruf sofort die Polizei und erstatte Anzeige. Danach die Versicherung informieren und das Auto bei der Zulassungsstelle abmelden.
+> Versicherung wegen Autodiebstahl anrufen | i0
+# Tipp
+
+2468 Was mache ich, wenn mein Autoschlüssel weg ist?
+~ autoschlüssel verloren | ersatzschlüssel auto | zweitschlüssel | schlüssel vom auto nachmachen | autoschlüssel batterie leer
+= Nimm den Ersatzschlüssel und melde den Verlust der Versicherung. Einen neuen gibt es in der Vertragswerkstatt mit Fahrzeugschein und Ausweis. Oft ist nur die Batterie im Schlüssel leer.
+> Ersatzschlüssel bestellen | i1
+# Tipp
+
+2469 Wie bekomme ich einen Kratzer aus dem Autolack?
+~ lack kratzer entfernen | autopolitur | kratzer im auto | lackstift | schramme am auto
+= Leichte Kratzer gehen mit Autopolitur weg. Spürst du die Kante mit dem Fingernagel, ist er tiefer, dann hilft ein Lackstift oder die Werkstatt. Grundlack sollte nicht lange offen bleiben, sonst rostet es.
+> Lackstift kaufen | i7
+# Tipp
+
+2470 Wie reinige ich das Auto innen?
+~ auto aussaugen | innenraum reinigen | autositze sauber machen | armaturenbrett putzen | auto von innen putzen
+= Müll raus, Matten ausklopfen, von oben nach unten arbeiten: erst abwischen, dann saugen. Flecken auf Sitzen mit Polsterreiniger tupfen und offen trocknen lassen.
+> Auto innen reinigen | m1
+# Tipp
+
+2471 Wie bekomme ich Vogelkot und Insekten vom Auto?
+~ vogeldreck auf dem lack | fliegen auf der frontscheibe | insekten entfernen auto | baumharz auf dem auto | vogelkot lack
+= Schnell entfernen, Vogelkot greift den Lack an. Nasses Tuch einige Minuten auflegen, dann vorsichtig abnehmen, nicht reiben.
+> Auto waschen | i1
+# Tipp
+
+2472 Was bedeuten die Zahlen auf dem Reifen?
+~ reifengröße ablesen | 205/55 r16 | dot nummer | wie alt ist mein reifen | reifenbezeichnung
+= 205/55 R16 heißt: 205 Millimeter breit, Seitenhöhe 55 Prozent der Breite, 16 Zoll Felge. Die vier Ziffern bei DOT zeigen das Alter: 2324 ist die 23. Woche 2024.
+> Reifen prüfen | m6
+# Wikipedia | https://de.wikipedia.org/wiki/DOT-Nummer
+
+2473 Wie lagere ich Reifen richtig?
+~ winterreifen lagern | reifen im keller | sommerreifen aufbewahren | räder mit felgen lagern | reifen stapeln
+= Kühl, trocken und dunkel. Mit Felge stapeln oder aufhängen, ohne Felge stehend lagern und ab und zu drehen. Vorher markieren, wo jeder Reifen war.
+> Reifen einlagern | y04-15
+# Tipp
+
+2474 Wie wechsle ich ein Rad selbst?
+~ reifen selbst wechseln | räder wechseln anleitung | wagenheber ansetzen | radschrauben nachziehen | autoreifen tauschen
+= Fester, ebener Boden, Handbremse an, Schrauben leicht lösen, dann erst anheben. Schrauben über Kreuz festziehen, mit Drehmomentschlüssel, und nach etwa 50 Kilometern nachziehen.
+> Radschrauben nachziehen | i3
+# Tipp
+
+2475 Kann ich mit Sommerreifen im Winter fahren?
+~ winterreifenpflicht | ohne winterreifen fahren | ganzjahresreifen im schnee | alpine symbol | strafe ohne winterreifen
+= Bei Schnee, Glatteis oder Reifglätte nicht, dann brauchst du Reifen mit dem Alpine-Symbol, dem Berg mit Schneeflocke. Ein festes Datum gibt es in Deutschland nicht.
+> Winterreifen aufziehen | y10-10
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__2.html | DE
+
+2476 Wie hoch ist die Kfz-Steuer?
+~ autosteuer | kfz steuer berechnen | steuer fürs auto | elektroauto steuerfrei | was kostet die kraftfahrzeugsteuer
+= Sie hängt von Hubraum, Kraftstoff und CO2-Wert ab. Das Bundesfinanzministerium hat einen kostenlosen Rechner im Internet, die Daten stehen im Fahrzeugschein.
+> Kfz-Steuer prüfen | m12
+# Tipp
+
+2477 Wo steht was im Fahrzeugschein?
+~ fahrzeugschein lesen | zulassungsbescheinigung teil 1 | hsn tsn | schlüsselnummer auto | wo steht die erstzulassung
+= Feld B ist die Erstzulassung, E die Fahrgestellnummer, P.2 die Leistung in Kilowatt. HSN und TSN stehen in den Feldern 2.1 und 2.2.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zulassungsbescheinigung | DE
+
+2478 Wie rechne ich PS in Kilowatt um?
+~ wie viel ps sind 100 kw | leistung auto umrechnen | kilowatt ps rechner
+= Kilowatt mal 1,36 ergibt PS, PS mal 0,735 ergibt Kilowatt. 100 kW sind also 136 PS.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pferdestärke
+
+2479 Wie rechne ich den Spritverbrauch aus?
+~ verbrauch pro 100 km | benzinverbrauch berechnen | was kostet die fahrt sprit | liter auf 100 kilometer | spritkosten rechnen
+= Volltanken, Kilometer merken, wieder volltanken. Liter geteilt durch Kilometer mal 100. Beispiel: 42 Liter auf 600 Kilometer sind 7 Liter pro 100 Kilometer.
+> -
+# Tipp
+
+2480 Wann ist Tanken am billigsten?
+~ günstig tanken | benzinpreis uhrzeit | wann tanken | tankstelle vergleichen | spritpreis app
+= Abends ist es meist günstiger als morgens. Vergleich die Preise mit einer Tank-App und meide Tankstellen an der Autobahn.
+> Preise vergleichen und tanken | i1
+# Tipp
+
+2481 Was mache ich bei einem Steinschlag in der Scheibe?
+~ steinschlag | riss in der frontscheibe | windschutzscheibe kaputt | scheibe reparieren auto | loch in der autoscheibe
+= Kleb ihn mit durchsichtigem Klebeband ab und fahr bald in die Werkstatt. Kleine Schäden lassen sich reparieren, das zahlt die Teilkasko oft ganz. Im Sichtfeld des Fahrers muss die Scheibe getauscht werden.
+> Steinschlag reparieren lassen | i2
+# Tipp
+
+2482 Was mache ich gegen Marder am Auto?
+~ marderschaden | marder im motorraum | kabel angebissen | marderabwehr | marder vertreiben
+= Motorraum gründlich waschen lassen, denn der Geruch lockt andere Marder an. Ein Drahtgitter unter dem Motor oder ein Gerät mit Ultraschall kann helfen. Schäden meldest du der Teilkasko.
+> Motorraum auf Marder prüfen | m1
+# Tipp
+
+2483 Was ist der Unterschied zwischen Teilkasko und Vollkasko?
+~ vollkasko sinnvoll | teilkasko was ist drin | autoversicherung arten | haftpflicht auto | wann lohnt sich vollkasko
+= Haftpflicht ist Pflicht und zahlt Schäden bei anderen. Teilkasko hilft bei Diebstahl, Glas, Sturm und Wild, Vollkasko auch bei selbst verschuldeten Schäden. Vollkasko lohnt sich vor allem bei neuen Autos.
+> Autoversicherung prüfen | y10-15
+# Tipp
+
+2484 Bis wann kann ich die Autoversicherung wechseln?
+~ kfz versicherung kündigen | autoversicherung stichtag | 30 november versicherung | wechselfrist auto
+= Meist bis zum 30. November, wenn der Vertrag bis Jahresende läuft. Wird sie teurer, hast du ab der Mitteilung einen Monat Zeit.
+> Autoversicherung vergleichen | y11-10
+# Bußgeldkatalog.org | https://www.bussgeldkatalog.org/kfz-versicherung-kuendigen/ | DE
+
+2485 Was kostet der Führerschein?
+~ führerschein kosten | fahrschule preis | fahrstunde preis | wie teuer ist die fahrschule | autoführerschein geld
+= Rechne mit etwa 2.500 bis 4.500 Euro, je nach Ort und Zahl der Fahrstunden. Vergleich Fahrschulen nach Grundbetrag, Fahrstunde und Prüfungsgebühr.
+> Fahrschulen vergleichen | i7
+# ADAC | https://www.adac.de/verkehr/rund-um-den-fuehrerschein/erwerb/fuehrerschein-kosten/ | DE
+
+2486 Wie bestehe ich die Theorieprüfung?
+~ führerschein theorie lernen | theorieprüfung fehlerpunkte | durchgefallen theorie | fahrschule lernen app | theoretische prüfung
+= Jeden Tag 30 Minuten mit der App üben, falsche Fragen wiederholen und erst anmelden, wenn du mehrere Probetests fehlerfrei schaffst.
+> Für die Theorieprüfung lernen | d1
+# Tipp
+
+2487 Wie bestehe ich die praktische Fahrprüfung?
+~ fahrprüfung angst | praktische prüfung tipps | führerschein prüfung nervös | prüfungsfahrt | fahrprüfung schulterblick
+= Fahr ruhig und lieber etwas langsamer, mach den Schulterblick deutlich und sprich nach, wenn du etwas nicht verstanden hast. Ein kleiner Fehler ist noch kein Durchfallen.
+> Fahrprüfung vorbereiten | i7
+# Tipp
+
+2488 Wie fahre ich an einem Berg an?
+~ anfahren am berg | motor abgewürgt | auto rollt zurück | handbremse berg | kupplung schleifpunkt
+= Handbremse ziehen, ersten Gang einlegen, etwas Gas geben und die Kupplung bis zum Schleifpunkt kommen lassen. Zieht das Auto, Handbremse lösen.
+> -
+# Tipp
+
+2489 Wie fahre ich in einen Kreisverkehr?
+~ kreisverkehr blinken | kreisel vorfahrt | blinken beim reinfahren | wer hat im kreisverkehr vorfahrt | kreisverkehr regeln
+= Beim Reinfahren nicht blinken, beim Rausfahren rechts blinken. Steht das Schild „Vorfahrt gewähren“ davor, haben die im Kreis Vorfahrt.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__8.html | DE
+
+2490 Was mache ich, wenn hinter mir Blaulicht kommt?
+~ martinshorn hinter mir | krankenwagen vorbeilassen | blaulicht verhalten | feuerwehr kommt von hinten | sirene beim autofahren
+= Ruhig bleiben, blinken und langsam an die Seite fahren. Auf der Autobahn bildest du die Rettungsgasse. Bei Rot darfst du vorsichtig ein Stück über die Haltelinie, um Platz zu machen.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__38.html | DE
+
+2491 Was mache ich bei Aquaplaning?
+~ auto schwimmt auf wasser | autobahn starker regen | aquaplaning verhalten | reifen verlieren halt nässe | bei starkregen fahren
+= Fuß vom Gas, auskuppeln, Lenkrad gerade halten und nicht bremsen, bis die Reifen wieder greifen. Bei starkem Regen langsamer fahren.
+> -
+# Tipp
+
+2492 Ich bin müde beim Fahren, was tun?
+~ sekundenschlaf | müde am steuer | wach bleiben beim autofahren | lange fahrt müde | einschlafen am steuer
+= Halt am nächsten Parkplatz an und schlaf 15 bis 20 Minuten. Offenes Fenster und laute Musik helfen nicht wirklich. Plan alle zwei Stunden eine Pause ein.
+> Pause machen | i0
+# Tipp
+
+2493 Wie lange dauert das Laden eines E-Autos?
+~ elektroauto ladezeit | e-auto an der steckdose | schnellladen | wallbox dauer
+= An der Schnellladesäule meist 20 bis 40 Minuten bis 80 Prozent, an der Wallbox einige Stunden, an der Haushaltssteckdose oft länger als eine Nacht.
+> -
+# Tipp
+
+2494 Wie spare ich beim Parken?
+~ kostenlos parken | parkplatz suchen | park and ride | parkhaus teuer | parken in der innenstadt
+= Such vorher in einer Karten-App nach Park-and-ride am Stadtrand und fahr mit der Bahn weiter. Parkhäuser sind meist teurer, je näher sie am Zentrum liegen.
+> -
+# Tipp
+
+2495 Wie merke ich mir, wo ich geparkt habe?
+~ wo habe ich geparkt | auto nicht mehr finden | parkplatz merken | auto wiederfinden | parkdeck vergessen
+= Mach ein Foto vom Parkdeck oder Straßenschild. In Google Maps kannst du auf deinen Standort tippen und den Parkplatz speichern.
+> Parkschein läuft ab | i0
+# Tipp

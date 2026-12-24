@@ -561,3 +561,339 @@
 = Vögel füttern, schweren Schnee von Zweigen schütteln und Kübel im Winterquartier ab und zu gießen. Bestell Samen, prüf eingelagertes Gemüse und plan die Beete.
 > Samen bestellen | y01-15
 # Tipp
+
+2403 Mein Rasen ist gelb, was tun?
+~ gelber rasen | braune stellen im gras | verbrannter rasen | gras sieht strohig aus
+= Meist fehlt Wasser oder Nährstoffe. Einmal pro Woche lange und tief wässern statt täglich kurz, und beim Mähen mindestens 5 Zentimeter stehen lassen. Im Frühjahr und Herbst düngen.
+> Rasen düngen | m6
+# Tipp
+
+2404 Was hilft gegen Löwenzahn im Rasen?
+~ löwenzahn entfernen | pusteblumen in der wiese loswerden | löwenzahn stechen | unkraut im rasen | klee im rasen
+= Mit einem Unkrautstecher die ganze Wurzel herausholen, am besten nach Regen. Wächst der Rasen dicht, hat Unkraut wenig Platz.
+> Löwenzahn ausstechen | i7
+# Tipp
+
+2405 Was hilft gegen Mehltau?
+~ weißer belag auf den blättern | mehltau rosen | mehltau gurken | pilz an pflanzen | weiße blätter zucchini
+= Befallene Blätter abschneiden und in den Restmüll geben. Die anderen mit einer Mischung aus einem Teil Milch und neun Teilen Wasser besprühen, mehrmals pro Woche. Pflanzen nicht zu eng setzen.
+> Pflanzen gegen Mehltau besprühen | i3
+# Tipp
+
+2406 Was mache ich gegen Braunfäule bei Tomaten?
+~ tomaten braune flecken | tomatenpflanze krank | kraut- und braunfäule | tomaten faulen am strauch | tomatenblätter werden braun
+= Braune Blätter und Früchte sofort entfernen und in den Restmüll geben. Tomaten vor Regen schützen, nur unten gießen und die unteren Blätter abnehmen.
+> Tomaten auf braune Flecken prüfen | i7
+# Tipp
+
+2407 Was bedeutet Ausgeizen bei Tomaten?
+~ tomaten ausgeizen | seitentriebe abmachen | geiztriebe | tomatenpflanze triebe entfernen | wie schneidet man tomaten
+= Du brichst die kleinen Triebe zwischen Stamm und Blatt heraus, solange sie jung sind. Dann steckt die Pflanze ihre Kraft in die Früchte. Bei Busch- und Wildtomaten ist das nicht nötig.
+> Tomaten ausgeizen | d7
+# Tipp
+
+2408 Was sind gute Nachbarn im Gemüsebeet?
+~ mischkultur | welches gemüse passt zusammen | was darf nicht neben tomaten | gemüse nebeneinander pflanzen | beet planen nachbarn
+= Gut zusammen: Möhren und Zwiebeln, Tomaten und Basilikum, Erdbeeren und Knoblauch. Schlecht: Tomaten und Kartoffeln, Bohnen und Zwiebeln.
+> Beet planen | y03-01
+# Tipp
+
+2409 Was ist Fruchtfolge im Garten?
+~ gemüse jedes jahr woanders | beet wechseln | starkzehrer schwachzehrer | fruchtwechsel | nicht immer das gleiche anbauen
+= Pflanz dasselbe Gemüse nicht jedes Jahr an die gleiche Stelle. Erst hungrige Sorten wie Kohl und Tomaten, im nächsten Jahr Möhren oder Salat, danach Bohnen oder Erbsen.
+> Beetplan für dieses Jahr machen | y02-15
+# Tipp
+
+2410 Was kann ich im Februar im Garten machen?
+~ gartenarbeit im februar | was sät man im februar | vorziehen auf der fensterbank | garten ende winter
+= Paprika und Chili auf der Fensterbank vorziehen, Obstbäume an frostfreien Tagen schneiden, Nistkästen aufhängen und Samen kaufen.
+> Paprika vorziehen | y02-15
+# Tipp
+
+2411 Was kann ich im April im Garten machen?
+~ garten april | gartenarbeit im april | was sät man im april | pflanzen im april | gemüse im april
+= Radieschen, Möhren, Spinat und Salat säen, Kartoffeln legen und den Rasen düngen. Tomaten und Gurken bleiben wegen Frost noch drinnen.
+> Gemüse säen | y04-05
+# Tipp
+
+2412 Was kann ich im Mai im Garten machen?
+~ garten mai | gartenarbeit im mai | was pflanzt man im mai | pflanzen nach den eisheiligen | balkon im mai
+= Nach den Eisheiligen Mitte Mai dürfen Tomaten, Gurken, Zucchini und Balkonblumen raus. Bohnen und Kürbis kannst du jetzt direkt säen.
+> Tomaten rauspflanzen | y05-16
+# Tipp
+
+2413 Was kann ich im Juni und Juli noch säen?
+~ garten juni | garten juli | was sät man im sommer | aussaat im juli | gemüse spät säen
+= Buschbohnen, Möhren, Rote Bete, Radieschen, Salat und Mangold gehen noch gut. Im Juli kommen Grünkohl und Chinakohl dazu.
+> Gemüse nachsäen | y07-01
+# Tipp
+
+2414 Was kann ich im August im Garten machen?
+~ garten august | gartenarbeit im august | was pflanzt man im august | feldsalat säen | spinat für den herbst
+= Erdbeeren pflanzen, Feldsalat, Spinat und Radieschen säen und regelmäßig gießen. Abgeerntete Himbeerruten abschneiden.
+> Feldsalat säen | y08-15
+# Tipp
+
+2415 Was kann ich im September und Oktober im Garten machen?
+~ garten september | garten oktober | gartenarbeit im herbst | garten im herbst aufräumen | was tun im oktober garten
+= Blumenzwiebeln und Sträucher pflanzen, Laub vom Rasen harken und empfindliche Töpfe hereinholen. Einen Laubhaufen für Igel liegen lassen.
+> Blumenzwiebeln setzen | y10-01
+# Tipp
+
+2416 Was kann ich im November und Dezember im Garten machen?
+~ garten november | garten dezember | gartenarbeit im winter | barbarazweige schneiden | garten vor dem frost
+= Wasser draußen abstellen, Rosen anhäufeln und Töpfe einpacken. Am 4. Dezember kannst du Kirschzweige schneiden, sie blühen oft zu Weihnachten.
+> Barbarazweige schneiden | y12-04
+# Tipp
+
+2417 Was mache ich mit dem Laub im Herbst?
+~ laub entsorgen | wohin mit herbstlaub | blätter im garten | laub kompostieren | laubhaufen
+= Vom Rasen harken, unter Hecken und auf Beeten darf es liegen bleiben, es schützt den Boden. Kleine Mengen kommen auf den Kompost, der Rest in die Biotonne.
+> Laub harken | i7
+# Tipp
+
+2418 Was darf nicht auf den Kompost?
+~ kompost was darf nicht drauf | darf fleisch in den kompost | gekochtes kompostieren | was gehört in den kompost | zitronenschalen kompost
+= Kein Fleisch, kein Fisch, nichts Gekochtes, keine kranken Pflanzen und kein Katzenstreu. Gut sind Gemüsereste, Kaffeesatz, Eierschalen, Laub und Rasenschnitt in dünnen Schichten.
+> -
+# Tipp
+
+2419 Was ist Mulchen?
+~ rindenmulch | rasenschnitt aufs beet | beet abdecken | mulch wozu | boden im beet bedecken
+= Du bedeckst die Erde mit Rasenschnitt, Laub oder Stroh. So bleibt sie feucht und Unkraut wächst schlechter. Fünf Zentimeter reichen, bei frischem Rasenschnitt nur zwei.
+> Beete mulchen | m3
+# Tipp
+
+2420 Wie säe ich richtig aus?
+~ samen aussäen | aussaat anleitung | wie tief kommen samen | saat keimt nicht | anzuchterde
+= Faustregel: Samen doppelt so tief wie sie dick sind. Lichtkeimer wie Salat und Basilikum nur andrücken. Erde feucht halten, nicht nass.
+> Aussaat gießen | d1
+# Tipp
+
+2421 Warum keimen meine Samen nicht?
+~ samen gehen nicht auf | aussaat klappt nicht | nichts wächst im topf | alte samen | saatgut testen
+= Oft ist es zu kalt, zu nass, zu trocken oder das Saatgut ist alt. Test: Zehn Samen auf feuchtes Küchenpapier legen. Keimen nach zehn Tagen weniger als fünf, kauf neues.
+> Keimprobe ansehen | i10
+# Tipp
+
+2422 Wie topfe ich eine Pflanze um?
+~ umtopfen anleitung | neuer topf für die pflanze | blume in größeren topf | wurzeln wachsen aus dem topf | wie geht umtopfen
+= Der neue Topf sollte rund zwei Zentimeter größer sein und ein Loch haben. Alte Erde abschütteln, Pflanze einsetzen, Erde andrücken und gießen.
+> Pflanzen umtopfen | y03-15
+# Tipp
+
+2423 Was mache ich, wenn ich zu viel gegossen habe?
+~ pflanze ertrunken | staunässe | nasse blumenerde | wurzelfäule | blume steht im wasser
+= Wasser im Übertopf ausleeren und die Pflanze aus der nassen Erde nehmen. Matschige Wurzeln abschneiden, in frische Erde setzen und erst wieder gießen, wenn die Erde oben trocken ist.
+> Pflanze wieder gießen | i7
+# Tipp
+
+2424 Was hilft gegen Schimmel auf der Blumenerde?
+~ weiße schicht auf der blumenerde | schimmelige erde | pilz im blumentopf | erde im topf schimmelt | weißer flaum auf der erde
+= Die obere Schicht wegnehmen und neue Erde drauf, danach seltener gießen. Harte weiße Krusten sind meist nur Kalk vom Leitungswasser.
+> Blumenerde prüfen | i14
+# Tipp
+
+2425 Welche Pflanzen passen ins Bad?
+~ badezimmer pflanze | pflanzen für feuchte räume | grünpflanze im bad | pflanze ohne fenster | farn im bad
+= Farne, Einblatt, Efeutute und Grünlilie mögen feuchte Luft. Ganz ohne Fenster geht auf Dauer keine Pflanze, dann hilft nur eine Pflanzenlampe.
+> -
+# Tipp
+
+2426 Welche Pflanzen passen auf einen sonnigen Südbalkon?
+~ pflanzen für volle sonne | blumen südbalkon | hitzeverträgliche pflanzen | balkonblumen sonne | was wächst in praller sonne
+= Geranien, Petunien, Lavendel, Rosmarin, Kapuzinerkörbchen und Tomaten. An heißen Tagen morgens und abends gießen.
+> Balkon bepflanzen | y05-16
+# Tipp
+
+2427 Welche Pflanzen passen auf einen schattigen Balkon?
+~ nordbalkon pflanzen | blumen für den schatten | balkonblumen ohne sonne | schattenpflanzen | was wächst im schatten
+= Fuchsien, Begonien, Fleißige Lieschen, Efeu, Farne und Funkien. Auch Schnittlauch, Petersilie und Minze kommen mit wenig Sonne aus.
+> Balkon bepflanzen | y05-16
+# Tipp
+
+2428 Wie ziehe ich eine Avocado aus dem Kern?
+~ avocadokern einpflanzen | avocadopflanze ziehen | kern ins wasser stellen | avocado selbst züchten | avocadobaum
+= Kern mit Zahnstochern halb in ein Glas Wasser hängen, die dicke Seite unten. Nach vier bis acht Wochen kommen Wurzeln, dann in Erde setzen. Früchte gibt es bei uns kaum.
+> Wasser beim Avocadokern wechseln | d7
+# Tipp
+
+2429 Wie ziehe ich Kresse oder Sprossen?
+~ kresse säen | kresse auf watte | sprossen ziehen | microgreens | kräuter auf der fensterbank säen
+= Kresse dicht auf feuchte Watte oder Küchenpapier streuen und jeden Tag befeuchten. Nach etwa einer Woche kannst du sie schneiden.
+> Kresse ernten | i7
+# Tipp
+
+2430 Wie wachsen Frühlingszwiebeln nach?
+~ gemüse nachwachsen lassen | regrowing | lauchzwiebeln im glas | salatstrunk ins wasser | gemüsereste neu wachsen
+= Die weißen Enden mit Wurzeln in ein Glas mit etwas Wasser stellen und das Wasser alle zwei Tage wechseln. Nach einer bis zwei Wochen kannst du wieder ernten.
+> Wasser im Glas wechseln | i2
+# Tipp
+
+2431 Wie trockne ich Kräuter?
+~ kräuter haltbar machen | minze trocknen | rosmarin trocknen | kräuterbund aufhängen | tee aus dem garten trocknen
+= Vormittags schneiden, kleine Sträuße binden und kopfüber an einen luftigen, dunklen Ort hängen. Nach ein bis zwei Wochen rascheln sie, dann in ein Schraubglas füllen.
+> Getrocknete Kräuter abfüllen | i14
+# Tipp
+
+2432 Wie trockne ich Blumen?
+~ rosen trocknen | blumenstrauß haltbar machen | trockenblumen | blumen pressen | strauß konservieren
+= Strauß kopfüber an einen dunklen, trockenen Ort hängen, etwa zwei Wochen. Einzelne Blüten zwischen Papier in ein dickes Buch legen.
+> Getrocknete Blumen abnehmen | i14
+# Tipp
+
+2433 Wie schneide ich Kräuter richtig?
+~ basilikum ernten | petersilie abschneiden | kräuter ernten | minze zurückschneiden | schnittlauch schneiden wie
+= Bei Basilikum und Minze ganze Triebspitzen über einem Blattpaar abschneiden, dann wird die Pflanze buschig. Schnittlauch und Petersilie unten abschneiden.
+> Kräuter schneiden | d14
+# Tipp
+
+2434 Wie lege ich eine Blumenwiese an?
+~ wildblumenwiese | bienenwiese säen | blühwiese anlegen | wiese statt rasen | samenmischung wildblumen
+= Gras entfernen, Boden lockern und die Samen im April oder Mai mit Sand mischen und dünn ausstreuen. Andrücken, einige Wochen feucht halten und nur ein- bis zweimal im Jahr mähen.
+> Blumenwiese säen | y04-20
+# Tipp
+
+2435 Wie baue ich ein Insektenhotel?
+~ bienenhotel | insektenhaus bauen | wildbienen helfen | nisthilfe für bienen | insektenhotel wohin
+= Saubere Löcher von drei bis neun Millimetern in trockenes Hartholz bohren, quer zur Maserung. Fest an einen sonnigen, regengeschützten Platz hängen.
+> Insektenhotel aufhängen | y03-01
+# Tipp
+
+2436 Wo hänge ich einen Nistkasten auf?
+~ vogelhaus anbringen | nistkasten meisen | nistkasten reinigen | meisenkasten höhe | brutkasten
+= In zwei bis drei Metern Höhe, das Loch nach Osten oder Südosten, für Katzen schwer erreichbar. Im Herbst das alte Nest herausnehmen.
+> Nistkasten reinigen | y10-01
+# Tipp
+
+2437 Wie vertreibe ich Tauben vom Balkon?
+~ tauben auf dem balkon | taubenkot | taubenabwehr | vögel vom balkon fernhalten | tauben nisten bei mir
+= Kein Futter liegen lassen, Sitzplätze absperren und ein Netz spannen. Liegen schon Eier oder Junge im Nest, darfst du es nicht einfach entfernen, frag dann das Veterinäramt oder einen Tierschutzverein.
+> Taubennetz anbringen | i7
+# Tipp
+
+2438 Was hilft gegen Wühlmäuse?
+~ wühlmaus im garten | löcher im beet | angefressene wurzeln | gänge im rasen | pflanzen von unten angefressen
+= Neue Pflanzen in einen Drahtkorb setzen. Knoblauch und Kaiserkronen sollen sie stören. Prüf zuerst, ob es kein Maulwurf ist, der ist geschützt.
+> Drahtkörbe für Pflanzen kaufen | i7
+# Tipp
+
+2439 Was hilft gegen den Buchsbaumzünsler?
+~ buchsbaum raupen | buchs kahl gefressen | grüne raupen im buchsbaum | gespinst im buchs | buchsbaum stirbt
+= Raupen absammeln oder mit einem scharfen Wasserstrahl herausspülen und auf einer Folie auffangen. Ab März alle zwei Wochen nachsehen, auch innen.
+> Buchsbaum auf Raupen prüfen | d14
+# Tipp
+
+2440 Was hilft gegen Thripse?
+~ silbrige flecken auf blättern | thripse zimmerpflanze | kleine schwarze punkte auf blättern | winzige längliche insekten pflanze | fransenflügler
+= Pflanze allein stellen, abduschen und die Blätter abwischen. Blaue Klebetafeln fangen die fliegenden Tiere. Nach einer Woche wiederholen.
+> Pflanze gegen Thripse abduschen | d7
+# Tipp
+
+2441 Was hilft gegen Wollläuse?
+~ weiße watte an der pflanze | schmierläuse | wolllaus orchidee | weiße klebrige tierchen pflanze | wattebausch auf blättern
+= Pflanze allein stellen und die weißen Knäuel mit einem Wattestäbchen und etwas Spiritus abtupfen. Jede Woche nachsehen, auch in den Blattachseln.
+> Wollläuse kontrollieren | d7
+# Tipp
+
+2442 Was hilft gegen Ameisen im Garten?
+~ ameisen auf der terrasse | ameisenhaufen im rasen | ameisen im hochbeet | ameisennest umsiedeln | ameisen im blumentopf
+= Einen Blumentopf mit Holzwolle oder Erde über das Nest stülpen. Nach etwa einer Woche sind sie eingezogen, dann trägst du sie mindestens 30 Meter weg.
+> Ameisen umsiedeln | i7
+# Tipp
+
+2443 Welches Gemüse ist leicht für Anfänger?
+~ erstes gemüsebeet | garten für anfänger | einfaches gemüse anbauen | was wächst immer | gemüse ohne erfahrung
+= Radieschen, Zucchini, Pflücksalat, Buschbohnen und Mangold. Fang mit einem kleinen Beet an und nimm wenige Sorten.
+> Gemüse säen | y04-10
+# Tipp
+
+2444 Wann ernte ich Zucchini, Gurken und Kürbis?
+~ zucchini ernten | gurken ernten | wann ist der kürbis reif | zucchini zu groß
+= Zucchini und Gurken jung ernten, Zucchini mit 15 bis 20 Zentimetern, dann wachsen neue nach. Ein Kürbis ist reif, wenn der Stiel holzig ist und er beim Klopfen hohl klingt.
+> Zucchini ernten | i2
+# Tipp
+
+2445 Wann ist Erntezeit für Bohnen, Möhren und Zwiebeln?
+~ zwiebeln ernten | möhren ernten | bohnen pflücken | wann sind zwiebeln reif | gemüse ernten wann
+= Zwiebeln, wenn das Laub umknickt und gelb wird. Buschbohnen, wenn sie glatt brechen. Möhren etwa drei Monate nach der Aussaat, zieh zur Probe eine heraus.
+> Zwiebeln ernten | y08-10
+# Tipp
+
+2446 Wann ist Heidelbeer-, Himbeer- und Johannisbeerzeit?
+~ himbeeren saison | heidelbeeren wann reif | johannisbeeren ernten | beeren pflücken wann | beerenzeit
+= Von Juni bis August: Johannisbeeren ab Ende Juni, Himbeeren ab Juni und Herbstsorten bis Oktober, Heidelbeeren von Juli bis September.
+> Beeren pflücken | y07-01
+# Tipp
+
+2447 Wie pflege ich eine Efeutute?
+~ efeutute gießen | kletterpflanze zimmer | epipremnum | efeutute schneiden | hängepflanze pflege
+= Hell ohne pralle Sonne, gießen, wenn die Erde oben trocken ist. Lange Triebe abschneiden und ins Wasser stellen, sie bekommen schnell Wurzeln.
+> Efeutute gießen | d7
+# Tipp
+
+2448 Wie pflege ich eine Glücksfeder?
+~ zamioculcas | glücksfeder gießen | pflanze die nie stirbt | zz pflanze | zamie
+= Sie braucht fast nichts: alle zwei bis drei Wochen gießen und auch dunklere Plätze sind in Ordnung. Zu viel Wasser schadet ihr am meisten.
+> Glücksfeder gießen | d21
+# Tipp
+
+2449 Wie pflege ich einen Ficus?
+~ birkenfeige | gummibaum pflege | ficus verliert blätter | geigenfeige | ficus gießen
+= Heller Platz ohne Zugluft und möglichst nicht umstellen, sonst wirft er Blätter ab. Gießen, wenn die obere Erde trocken ist, Blätter ab und zu abwischen.
+> Ficus gießen | d7
+# Tipp
+
+2450 Wie pflege ich einen Bogenhanf?
+~ sansevieria | schwiegermutterzunge | bogenhanf gießen | bogenhanf umtopfen | pflanze mit schwertblättern
+= Alle zwei bis drei Wochen wenig gießen, im Winter nur einmal im Monat. Er verträgt Sonne und Schatten, aber keine nassen Füße.
+> Bogenhanf gießen | d21
+# Tipp
+
+2451 Wie pflege ich eine Amaryllis?
+~ ritterstern | amaryllis verblüht | amaryllis gießen | amaryllis nächstes jahr | weihnachtsblume zwiebel
+= Wenig gießen und nicht über die Zwiebel. Nach der Blüte nur den Stängel abschneiden, bis August weiter pflegen, dann bis November trocken und dunkel ruhen lassen.
+> Amaryllis wieder gießen | y11-10
+# Tipp
+
+2452 Wie pflege ich Hyazinthen und Narzissen im Topf nach der Blüte?
+~ tulpen verblüht was tun | osterglocken verblüht | frühlingsblumen im topf | narzissen einpflanzen | blumenzwiebeln nach der blüte
+= Verblühtes abschneiden, die Blätter aber stehen lassen, bis sie gelb sind. Dann die Zwiebeln trocken lagern und im Herbst in den Garten setzen.
+> Blumenzwiebeln einpflanzen | y10-01
+# Tipp
+
+2453 Wie pflege ich Oleander?
+~ oleander schneiden | oleander gießen | oleander im topf | oleander blüht nicht
+= Volle Sonne und im Sommer viel Wasser. Im Winter hell und kühl bei fünf bis zehn Grad. Achtung: Alle Teile sind giftig, also Handschuhe tragen und von Kindern und Tieren fernhalten.
+> Oleander reinholen | y11-01
+# Wikipedia | https://de.wikipedia.org/wiki/Oleander
+
+2454 Wie überwintere ich Dahlien?
+~ dahlien ausgraben | dahlienknollen lagern | knollen im keller | gladiolen überwintern | dahlien winter
+= Nach dem ersten Frost die Stiele kürzen und die Knollen ausgraben. Erde abschütteln, trocknen lassen und dunkel bei etwa fünf Grad lagern. Ab Mai wieder einpflanzen.
+> Dahlien ausgraben | y11-01
+# Tipp
+
+2455 Wie pflanze ich eine Hecke?
+~ hecke setzen | heckenpflanzen abstand | sichtschutz hecke | thuja oder liguster | schnell wachsende hecke
+= Am besten im Oktober: Graben ausheben, zwei bis drei Pflanzen pro Meter setzen, andrücken und kräftig gießen. Frag vorher nach dem Abstand zum Nachbarn, er ist je nach Bundesland anders.
+> Hecke pflanzen | y10-10
+# Tipp
+
+2456 Wie repariere ich kahle Stellen im Rasen?
+~ löcher im rasen | rasen ausbessern | kahler rasen | nachsaat
+= Boden aufrauen, Nachsaat streuen, andrücken und zwei bis drei Wochen feucht halten. Gut ist April bis Mai oder September.
+> Rasen nachsäen | y09-05
+# Tipp
+
+2457 Wie pflege ich Gartengeräte?
+~ spaten reinigen | gartenschere schärfen | rost am werkzeug | rasenmäher winter | gartenschere pflegen
+= Erde abbürsten, trocknen und Metall leicht einölen. Scheren vor dem Winter schärfen und trocken aufhängen.
+> Gartengeräte pflegen | y11-05
+# Tipp
+
+2458 Wie viel Erde brauche ich fürs Hochbeet?
+~ hochbeet erde menge | liter erde berechnen | blumenerde wie viel | kubikmeter erde | säcke erde ausrechnen
+= Länge mal Breite mal Höhe in Metern mal 1.000 ergibt Liter. Ein Beet mit 1,5 × 0,8 × 0,3 Metern Erde braucht also 360 Liter, das sind neun Säcke zu 40 Litern.
+> -
+# Tipp
