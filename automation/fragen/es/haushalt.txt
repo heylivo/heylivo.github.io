@@ -1,0 +1,1163 @@
+50 ¿A cuántos grados se lavan las toallas?
+~ lavar toallas | temperatura para toallas
+= A 60 grados. Mira antes la etiqueta.
+> Lavar las toallas | d7
+# Tipp
+
+51 ¿Cada cuánto se cambian las sábanas?
+~ cambiar la ropa de cama | sábanas limpias | lavar las sábanas
+= Cada dos semanas más o menos. Si sudas mucho o tienes alergias, mejor cada semana.
+> Cambiar las sábanas | d14
+# Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
+
+52 ¿Cómo quito manchas de vino tinto?
+~ se me ha caído vino | mancha de vino en el mantel | vino en la camisa
+= Seca la mancha enseguida con toques, sin frotar. Luego aclara con agua fría y lávalo pronto.
+> Mirar la mancha | i2
+# Tipp
+
+53 ¿Cómo quito la cal del hervidor?
+~ descalcificar el hervidor | cal en la tetera eléctrica | manchas blancas en el hervidor
+= Llénalo de agua con un poco de ácido cítrico y deja que actúe en frío. Luego aclara bien y hierve una vez agua limpia.
+> Quitar la cal del hervidor | m2
+# EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
+
+54 ¿Cómo ventilo bien la casa?
+~ ventilar | abrir las ventanas en invierno | aire cargado en casa
+= Abre las ventanas del todo varias veces al día, en vez de dejarlas entornadas. En invierno bastan unos 5 minutos.
+> Ventilar | d1
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
+
+55 ¿Qué humedad es buena en casa?
+~ humedad del aire | casa muy húmeda | aire demasiado seco
+= Entre el 40 y el 60 por ciento. En invierno mejor menos del 50 por ciento, para que no salga moho.
+> Medir la humedad | m1
+# Öko-Test, nach Umweltbundesamt | https://www.oekotest.de/bauen-wohnen/optimal-lueften-im-winter-so-hoch-sollte-die-luftfeuchtigkeit-in-raeumen-sein_11709_1.html
+
+56 ¿Qué temperatura es buena en casa?
+~ grados en el salón | temperatura del dormitorio | a cuánto pongo la calefacción
+= En el salón unos 20 grados, en el dormitorio al menos 16 grados.
+> Ajustar la calefacción | y10-01
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
+
+58 ¿Cada cuánto se limpia el filtro de la campana?
+~ limpiar la campana extractora | filtro de grasa | campana llena de grasa
+= Un filtro de metal, más o menos una vez al mes. Muchos caben en el lavavajillas.
+> Limpiar el filtro de la campana | m1
+# Tipp
+
+59 ¿Cada cuánto se cambia el colchón?
+~ colchón viejo | cuánto dura un colchón | comprar un colchón nuevo
+= Más o menos cada 8 a 10 años.
+> Revisar el colchón | m12
+# Tipp
+
+83 ¿Cada cuánto se limpia la lavadora?
+~ limpiar la lavadora | la lavadora huele mal | moho en la goma de la lavadora
+= Una vez al mes más o menos. Lava ropa blanca a 60 grados con detergente en polvo. Seca la goma, deja la puerta abierta y limpia el filtro.
+> Limpiar la lavadora | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
+
+84 ¿Cada cuánto se limpia la nevera?
+~ limpiar el frigorífico | nevera sucia
+= Pásale un paño más o menos cada 4 semanas. Basta agua templada con un poco de lavavajillas.
+> Limpiar la nevera | m1
+# Tipp
+
+85 ¿Cada cuánto se limpian las ventanas?
+~ limpiar los cristales | ventanas sucias
+= Suele bastar de dos a cuatro veces al año. No las limpies a pleno sol, quedan marcas.
+> Limpiar las ventanas | m3
+# Tipp
+
+86 ¿Cuándo se purgan los radiadores?
+~ purgar la calefacción | el radiador hace ruido | aire en los radiadores | gorgotea la calefacción
+= Cuando hacen ruido de agua o arriba siguen fríos. Míralo mejor en octubre y comprueba luego la presión de la caldera.
+> Purgar los radiadores | y10-01
+# ADAC | https://www.adac.de/rund-ums-haus/energie/spartipps/heizung-entlueften/
+
+87 ¿Cada cuánto se cambia el estropajo?
+~ esponja de cocina | estropajo que huele
+= Más o menos cada semana. Déjalo secar bien después de fregar.
+> Cambiar el estropajo | d7
+# Tipp
+
+151 ¿Cada cuánto se limpia el lavavajillas?
+~ limpiar el lavaplatos | el lavavajillas huele mal
+= Aclara el filtro más o menos cada semana. Una vez al mes ponlo vacío con limpiamáquinas y a temperatura alta.
+> Limpiar el lavavajillas | m1
+# Tipp
+
+152 ¿Cada cuánto se limpia el baño?
+~ limpiar el cuarto de baño | fregar el váter y el lavabo
+= Una vez por semana es un buen ritmo. El inodoro y el lavabo, también más a menudo.
+> Limpiar el baño | d7
+# Tipp
+
+153 ¿Cada cuánto se pasa la aspiradora?
+~ aspirar la casa | pasar el aspirador
+= Una o dos veces por semana más o menos. Con mascotas o alergia, mejor más.
+> Pasar la aspiradora | d7
+# Tipp
+
+154 ¿Cada cuánto se lavan las cortinas?
+~ cortinas sucias | lavar cortinas
+= Una o dos veces al año más o menos. En la cocina o con fumadores, más a menudo.
+> Lavar las cortinas | m6
+# Tipp
+
+155 ¿Cada cuánto se lavan almohadas y edredones?
+~ lavar la almohada | lavar el edredón | almohada amarilla
+= Las almohadas, dos o tres veces al año, los edredones más o menos una vez. Mira antes la etiqueta.
+> Lavar almohadas y edredones | m6
+# Tipp
+
+156 ¿Cómo quito la cal de la cafetera?
+~ descalcificar la cafetera | limpiar la máquina de café | el café sale despacio
+= Usa el producto que recomienda el fabricante y aclara bien después. Según el agua, cada uno a tres meses.
+> Quitar la cal de la cafetera | m2
+# Tipp
+
+157 ¿Cómo quito manchas de café?
+~ se me ha caído el café | café en la camisa
+= Aclara enseguida con agua fría y seca con toques. Luego pon un poco de jabón de hiel, espera un momento y lava.
+> Repasar la mancha | i1
+# Tipp
+
+158 ¿Cómo quito manchas de grasa?
+~ mancha de aceite en la camiseta | grasa en el pantalón | aceite en la ropa | me ha caído aceite en el pantalón | me he manchado de aceite
+= Pon un poco de lavavajillas en la mancha, deja que actúe un momento y lava.
+> Repasar la mancha | i1
+# Tipp
+
+159 ¿Cómo quito manchas de sangre?
+~ sangre en la sábana | sangre en la ropa
+= Usa solo agua fría, porque la caliente fija la mancha. Luego jabón de hiel y a lavar.
+> Repasar la mancha | i1
+# weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
+
+160 ¿Cómo quito el moho del baño?
+~ moho en la pared | manchas negras en la ducha | hongos en el techo del baño
+= Las zonas pequeñas, con alcohol del 70 al 80 por ciento, ventilando, sin fuego y sin fumar. Si es más de medio metro cuadrado o tienes alergias, llama a profesionales.
+> Mirar si hay moho en el baño | m1
+# Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
+
+161 ¿Cada cuánto se limpia la alfombra?
+~ limpiar la moqueta | alfombra sucia
+= Aspírala más o menos una vez por semana y límpiala a fondo una vez al año.
+> Limpiar la alfombra | m12
+# Tipp
+
+162 ¿Cómo desatasco un desagüe?
+~ fregadero atascado | el agua no baja | ducha atascada | tubería tapada | la ducha no traga | el lavabo no traga
+= Prueba primero con un desatascador y limpia el sifón. Si no ayuda, llama a un fontanero.
+> Limpiar el desagüe | m3
+# Tipp
+
+163 ¿Cada cuánto se revisa la calefacción?
+~ revisión de la caldera | mantenimiento de la calefacción
+= Por lo general una vez al año, mejor en verano, antes de la temporada de frío.
+> Revisar la calefacción | m12
+# co2online | https://www.co2online.de/energie-sparen/heizenergie-sparen/heizkosten-sparen/heizungswartung/
+
+164 ¿Cuándo se hace la limpieza de primavera?
+~ limpieza a fondo de la casa | limpieza general
+= Muchos la hacen en marzo o abril. Ve habitación por habitación y aprovecha para tirar cosas.
+> Limpieza de primavera | y03-20
+# Tipp
+
+376 ¿Cómo quito un chicle de la ropa?
+~ chicle pegado en el pantalón | chicle en la tela
+= Mete la prenda más o menos una hora en el congelador. El chicle se pone duro y lo puedes rascar.
+> Repasar la mancha | i1
+# Tipp
+
+377 ¿Cómo quito manchas de hierba?
+~ verde de la hierba en el pantalón | manchas de césped en la ropa
+= Frótalas con jabón de hiel, deja que actúe un momento y lava como siempre.
+> Repasar la mancha | i1
+# Tipp
+
+378 ¿Cómo quito tinta de bolígrafo de la ropa?
+~ mancha de boli | tinta en la camisa
+= Da toques con un poco de alcohol y pon un paño debajo. Luego lava, y sécala solo cuando la mancha haya salido.
+> Repasar la mancha | i1
+# Tipp
+
+379 ¿Cómo quito manchas de tomate?
+~ ketchup en la camiseta | salsa de tomate en la ropa
+= Aclara enseguida con agua fría, pon un poco de lavavajillas o jabón de hiel y lava. El sol suele aclarar lo que quede.
+> Repasar la mancha | i1
+# Tipp
+
+380 ¿Cómo quito manchas de sudor?
+~ cercos en las axilas | sudor en la camisa | camisa amarilla en las axilas
+= Deja la zona en agua con un poco de ácido cítrico o vinagre y lava después. Con ropa de color, prueba antes en un sitio escondido.
+> Repasar la mancha | i1
+# Tipp
+
+381 ¿Cómo quito cera del mantel?
+~ cera de vela en la tela | vela derramada
+= Deja que se ponga dura y ráscala con cuidado. Pon encima papel absorbente y plancha templado, el papel recoge el resto.
+> Repasar la mancha | i1
+# Tipp
+
+382 ¿A cuántos grados se lava la ropa normal?
+~ temperatura de la lavadora | lavar a 30 o 40 | programa de lavadora
+= Casi siempre bastan de 30 a 40 grados. Toallas y sábanas, mejor a 60 grados.
+> Lavar la ropa | d7
+# Tipp
+
+383 ¿Cómo se lava la lana?
+~ lavar un jersey de lana | jersey en la lavadora
+= En frío o hasta 30 grados en el programa de lana con detergente para lana. Después no la cuelgues, sécala tumbada.
+> Lavar el jersey | i7
+# Tipp
+
+384 ¿Cómo se lava un plumífero?
+~ lavar chaqueta de plumas | abrigo de plumas en la lavadora
+= A 30 grados en programa delicado con detergente para plumas. En la secadora ayudan dos pelotas de tenis, para que las plumas no se apelmacen.
+> Lavar la chaqueta | y04-10
+# Tipp
+
+385 ¿Cada cuánto se lavan los vaqueros?
+~ lavar los jeans | tejanos sucios
+= A menudo basta tras cinco a diez usos. Lávalos del revés a 30 grados, así el color dura más.
+> Lavar los vaqueros | d14
+# Tipp
+
+386 ¿Cómo lavo las zapatillas?
+~ zapatillas en la lavadora | deportivas sucias | limpiar zapatillas blancas
+= Las de tela, sin cordones, en una bolsa de lavado a 30 grados. El cuero solo con un paño húmedo. Luego secar al aire, no sobre el radiador.
+> Limpiar las zapatillas | m1
+# Tipp
+
+387 ¿Qué ayuda contra los zapatos que huelen?
+~ me huelen los zapatos | zapatillas apestosas | olor a pies en los zapatos
+= Echa un poco de bicarbonato dentro, deja que actúe toda la noche y sacúdelos. No te pongas cada día el mismo par.
+> Airear los zapatos | d7
+# Tipp
+
+388 ¿Cómo quito la cal de la mampara?
+~ mampara de ducha con manchas | cristal de la ducha blanco
+= Rocíala con ácido cítrico diluido, espera un poco y aclara. Pasa una rasqueta después de ducharte y durará más tiempo clara.
+> Limpiar la mampara | d14
+# Tipp
+
+389 ¿Cómo quito la cal de la alcachofa de la ducha?
+~ ducha con cal | sale poca agua de la ducha
+= Déjala unas horas en agua con ácido cítrico o vinagre y aclara bien. Suele bastar cada dos o tres meses.
+> Quitar la cal de la ducha | m3
+# Tipp
+
+390 ¿Cómo limpio el horno?
+~ horno sucio | grasa quemada en el horno
+= Unta una pasta de bicarbonato y agua, deja que actúe toda la noche y pasa un paño húmedo. El horno tiene que estar frío.
+> Limpiar el horno | m3
+# Tipp
+
+391 ¿Cómo limpio el microondas?
+~ microondas sucio | microondas que huele
+= Calienta un cuenco de agua con zumo de limón unos tres minutos y deja la puerta cerrada un momento. Después todo sale fácil.
+> Limpiar el microondas | d14
+# Tipp
+
+392 ¿Cómo limpio la vitrocerámica?
+~ placa de cocina quemada | vitro sucia
+= Deja que se enfríe, quita lo quemado con una rasqueta plana y repasa con un poco de lavavajillas. Nada de limpiador abrasivo.
+> Limpiar la vitro | d7
+# Tipp
+
+393 ¿Cada cuánto se descongela el congelador?
+~ quitar el hielo del congelador | congelador con mucho hielo
+= Una o dos veces al año más o menos, o cuando se vea bastante hielo. Con poco hielo gasta también menos luz.
+> Descongelar el congelador | m6
+# Tipp
+
+394 ¿Cada cuánto se saca la basura?
+~ tirar la basura | cubo de basura lleno
+= La normal una o dos veces por semana, la orgánica en verano mejor cada dos días. Los días de recogida te los dice tu ayuntamiento.
+> Sacar la basura | d7
+# Tipp
+
+395 ¿Qué ayuda contra las moscas de la fruta?
+~ mosquitas en la cocina | moscas pequeñas en la fruta | cocina llena de mosquitas
+= Pon un vaso con vinagre, algo de zumo y una gota de lavavajillas. Guarda la fruta madura y saca la basura orgánica.
+> Sacar la basura orgánica | d2
+# Tipp
+
+396 ¿Qué ayuda contra las polillas del armario?
+~ polillas en la ropa | agujeros en el jersey
+= Vacía el armario, aspíralo y lava todo lo que se pueda. La lana, una semana en una bolsa en el congelador.
+> Mirar si hay polillas | m1
+# Tipp
+
+397 ¿Qué ayuda contra las polillas de la comida?
+~ bichos en la harina | polillas en la despensa | gorgojos en el arroz
+= Tira los alimentos afectados, aspira todas las rendijas y limpia los armarios. Guarda luego las provisiones en tarros o cajas bien cerradas.
+> Revisar la despensa | d14
+# Tipp
+
+398 ¿Qué ayuda contra las hormigas en casa?
+~ hormigas en la cocina | fila de hormigas
+= Guarda la comida abierta, limpia sus caminos con agua y vinagre y tapa la rendija por donde entran.
+> Mirar si hay hormigas | i7
+# Tipp
+
+399 ¿Qué ayuda contra los pececillos de plata?
+~ pececillos de plata | bichos plateados en el baño
+= Mantén el baño seco, porque les gusta la humedad. Ventila tras la ducha y aspira a menudo rendijas y esquinas.
+> Ventilar el baño | d1
+# Tipp
+
+400 ¿Cómo quito el mal olor de la nevera?
+~ la nevera huele mal | olor en el frigorífico
+= Límpiala con agua y vinagre y pon dentro un cuenquito con bicarbonato o café molido.
+> Limpiar la nevera | m1
+# Tipp
+
+401 ¿Cómo plancho bien una camisa?
+~ planchar camisas | planchar sin arrugas
+= Primero el cuello, luego puños y mangas, al final la espalda y los delanteros. Un poco húmeda va mejor.
+> Planchar | d7
+# Tipp
+
+402 ¿Cómo doblo una sábana bajera?
+~ doblar la sábana ajustable | sábana con goma doblar
+= Mete las cuatro esquinas una dentro de otra, ponla plana y dobla hacia dentro los lados redondos. Luego dóblala en rectángulo.
+> Ordenar el armario de la ropa | m3
+# Tipp
+
+403 ¿Cómo ordeno el armario de la ropa?
+~ demasiada ropa | tirar ropa | armario lleno
+= Sácalo todo y haz tres montones: quedar, dar, arreglar. Lo que no te has puesto en un año casi siempre puede irse.
+> Ordenar el armario | m6
+# Tipp
+
+404 ¿Cómo mantengo la casa ordenada?
+~ casa desordenada | mantener el orden | mucho desorden
+= Recoge diez minutos cada día y da a cada cosa su sitio. Lo que tarda menos de dos minutos, hazlo enseguida.
+> Ordenar diez minutos | d1
+# Tipp
+
+405 ¿Cómo hago un plan de limpieza?
+~ organizar la limpieza | calendario de limpieza | turnos de limpieza
+= Reparte las tareas: cada día la cocina, cada semana baño y suelos, cada mes nevera y ventanas. Con días fijos es más fácil.
+> Limpiar | d7
+# Tipp
+
+406 ¿Cómo limpio las ventanas sin marcas?
+~ cristales con marcas | limpiar cristales sin rayas
+= Usa agua templada con una gota de lavavajillas, pasa una rasqueta por el cristal y seca los bordes con un paño.
+> Limpiar las ventanas | m3
+# Tipp
+
+407 ¿Cómo limpio las juntas de los azulejos?
+~ juntas negras | lechada sucia
+= Pon una pasta de bicarbonato y agua, deja que actúe más o menos una hora y cepilla con un cepillo de dientes viejo.
+> Limpiar las juntas | m3
+# Tipp
+
+408 ¿Cómo cuido una mesa de madera?
+~ cuidar muebles de madera | aceite para madera
+= Pásale un paño apenas húmedo y seca después. Las mesas con aceite, aceitarlas una o dos veces al año.
+> Aceitar la mesa | m6
+# Tipp
+
+409 ¿Cómo limpio un sofá?
+~ sofá con manchas | limpiar la tapicería
+= Aspíralo, echa un poco de bicarbonato y aspira otra vez al cabo de una hora. Las manchas solo con toques, y prueba antes en un sitio escondido.
+> Limpiar el sofá | m3
+# Tipp
+
+410 ¿Cómo limpio un colchón?
+~ limpiar el colchón | colchón que huele
+= Aspíralo, echa bicarbonato, deja que actúe unas horas y aspira otra vez. Luego airéalo bien y dale la vuelta.
+> Limpiar el colchón | m6
+# Tipp
+
+411 ¿Cómo limpio la plata?
+~ cubiertos de plata negros | plata oscura | abrillantar plata
+= Ponla en agua caliente con papel de aluminio y una cucharada de sal, en pocos minutos brilla otra vez. No con joyas con piedras o perlas.
+> Limpiar la plata | m6
+# Tipp
+
+412 ¿Cómo cuelgo un cuadro recto?
+~ colgar un cuadro | altura de los cuadros
+= El centro queda bien a la altura de los ojos, a unos 1,50 metros. Antes de taladrar, mira con un detector si hay cables o tuberías.
+> Colgar el cuadro | i7
+# Tipp
+
+413 ¿Dónde cierro la llave general del agua?
+~ cortar el agua | tubería rota | sale agua de la pared | se ha roto una tubería | reventón de tubería
+= Casi siempre está en el sótano junto al contador, en pisos a menudo en baño o cocina. Si se rompe una tubería, ciérrala enseguida y llama al administrador.
+> Buscar la llave del agua | m12
+# Tipp
+
+414 ¿Qué hago si se va la luz?
+~ apagón | no hay luz en casa | corte de luz
+= Mira primero el cuadro eléctrico y si los vecinos tienen luz. Si está oscura toda la calle, llama a la compañía eléctrica.
+> Revisar la linterna | m6
+# Tipp
+
+439 ¿Qué ayuda contra los mosquitos?
+~ mosquitos por la noche | ahuyentar mosquitos
+= Lo mejor es una mosquitera en la ventana. Vacía el agua parada de platos y regaderas, porque ahí ponen sus huevos.
+> Revisar la mosquitera | y05-01
+# Tipp
+
+496 ¿Cómo quito arañazos de la madera?
+~ rayón en la mesa | mueble rayado | suelo de madera arañado
+= Los arañazos finos y claros, frótalos con una nuez y repasa. Los profundos se rellenan con cera dura del mismo color.
+> Arreglar los arañazos | i7
+# Tipp
+
+497 ¿Cómo quito marcas de agua de una mesa de madera?
+~ cerco de un vaso en la mesa | mancha blanca en la madera
+= Pon un paño sobre la marca y plancha un momento sin vapor y no muy caliente. O frota un poco de aceite con sal. Prueba antes en un sitio escondido.
+> Cuidar la mesa | m6
+# Tipp
+
+498 ¿Cómo quito una pegatina?
+~ restos de pegatina | etiqueta pegada en un tarro
+= Calienta la pegatina con el secador y tira despacio. Los restos salen con aceite de cocina, luego lava con lavavajillas.
+> Quitar restos de pegamento | i1
+# Tipp
+
+499 ¿Cómo quito rotulador?
+~ rotulador permanente | el niño ha pintado la pared
+= En superficies lisas ayuda el alcohol, por ejemplo de quemar o desinfectante. Prueba antes en un sitio escondido. Una pared pintada a menudo hay que repintarla.
+> Quitar manchas | i1
+# Tipp
+
+500 ¿Cómo quito arañazos del cristal?
+~ cristal rayado | reloj rayado
+= Los finos a veces se pulen con pasta de dientes blanca y un paño suave. Los que notas con la uña casi siempre se quedan.
+> Pulir el cristal | i7
+# Tipp
+
+501 ¿Cómo limpio el acero inoxidable?
+~ fregadero de acero con manchas | nevera de acero con huellas
+= Pasa lavavajillas en el sentido de las líneas y seca. Contra la cal ayuda el ácido cítrico, para el brillo una gota de aceite en el paño.
+> Limpiar el fregadero | d7
+# Tipp
+
+502 ¿Cómo limpio a fondo el váter?
+~ sarro en el váter | inodoro amarillo | mezclar lejía
+= Deja actuar limpiador de WC o ácido cítrico toda la noche, cepilla y tira de la cadena. Nunca mezcles lejía con ácido, sale un gas tóxico.
+> Limpiar el váter | d7
+# Wikipedia | https://de.wikipedia.org/wiki/Chlorreiniger
+
+503 ¿Cómo saco pelos del desagüe?
+~ pelos en la ducha | desagüe lleno de pelos
+= Quita la rejilla y saca los pelos con un gancho o una espiral de plástico. Luego echa agua caliente.
+> Limpiar el desagüe de la ducha | m1
+# Tipp
+
+504 ¿Qué ayuda contra el mal olor del desagüe?
+~ el desagüe huele | olor a alcantarilla en el baño | huele mal el fregadero
+= Echa unas cucharadas de bicarbonato y luego un poco de vinagre, espera y aclara con agua caliente. Si se usa poco, a menudo basta un vaso de agua, porque el sifón está seco.
+> Limpiar el desagüe | m1
+# Tipp
+
+505 ¿Cómo guardo la ropa de invierno?
+~ guardar los abrigos | cambio de armario | ropa de temporada
+= Lávalo todo antes y deja que se seque del todo. Luego en cajas o bolsas cerradas, en sitio fresco y oscuro, con cedro o lavanda contra las polillas.
+> Guardar la ropa de invierno | y04-15
+# Tipp
+
+506 ¿Cómo quito pelusas de la ropa?
+~ pelusa en el abrigo | bolitas en el jersey
+= Usa un rodillo quitapelusas, cinta adhesiva ancha o un guante de goma húmedo. Las bolitas las quita una máquina quitapelusas.
+> Comprar un rodillo quitapelusas | i7
+# Tipp
+
+507 ¿Cómo evito que la ropa encoja?
+~ se me ha encogido el jersey | ropa encogida
+= Lava según la etiqueta y no seques lana ni algodón en caliente. Un jersey de lana encogido puedes ponerlo en agua templada con suavizante de pelo y estirarlo con cuidado.
+> Mirar las etiquetas | i7
+# Tipp
+
+508 ¿Cómo salvo la ropa desteñida?
+~ la ropa blanca salió rosa | se ha desteñido la ropa | calcetín rojo en la lavadora | mi camisa blanca ahora es rosa | ropa blanca teñida
+= No la dejes secar, lávala otra vez enseguida. A menudo ayuda un quitacolores, o en lo blanco un producto con oxígeno activo.
+> Comprar quitacolores | i1
+# Tipp
+
+509 ¿Cómo vuelve a ser blanca la ropa blanca?
+~ ropa blanca gris | blanquear la ropa | camisas amarillentas
+= Lávala aparte con detergente completo en polvo, porque solo el polvo lleva blanqueante. Usa la temperatura más alta que permita la etiqueta y no llenes demasiado el tambor.
+> Lavar la ropa blanca | d7
+# Tipp
+
+510 ¿Cómo separo la ropa para lavar?
+~ separar colores | lavar ropa negra y blanca junta
+= Separa blanco, color y oscuro, y después por temperatura. Lana y delicado aparte. La ropa oscura nueva, la primera vez sin nada más.
+> Lavar la ropa | d7
+# Tipp
+
+511 ¿Qué significan los símbolos de lavado?
+~ símbolos de la etiqueta | etiqueta de la ropa | triángulo en la etiqueta
+= El barreño es lavar, el triángulo blanquear, el cuadrado secar y la plancha planchar. Una cruz significa: no hacerlo.
+> Mirar las etiquetas | i7
+# Tipp
+
+512 ¿Cuánto detergente pongo?
+~ dosis de detergente | demasiada espuma en la lavadora
+= Sigue la tabla del envase. Depende de la dureza del agua, la suciedad y la cantidad. La dureza te la dice tu compañía del agua.
+> Comprar detergente | m2
+# Tipp
+
+513 ¿Por qué huele mal mi ropa después de lavar?
+~ la ropa limpia huele a humedad | ropa que apesta recién lavada
+= Casi siempre estuvo húmeda demasiado tiempo o la máquina tiene gérmenes. Tiéndela enseguida y pon la lavadora vacía en caliente una vez al mes.
+> Limpiar la lavadora | m1
+# Tipp
+
+514 ¿Cómo seco la ropa dentro de casa?
+~ tender dentro | ropa que no se seca en invierno
+= Tiéndela con espacio y ventila varias veces un rato con la ventana abierta del todo. Centrifuga antes a muchas vueltas y se secará más rápido.
+> Ventilar | d1
+# Tipp
+
+515 ¿Cómo abro una cremallera atascada?
+~ cremallera enganchada | la cremallera no sube
+= Saca la tela con cuidado y frota los dientes con lápiz, jabón o cera de vela. Luego mueve despacio el tirador.
+> Arreglar la cremallera | i7
+# Tipp
+
+516 ¿Cómo coso un botón?
+~ se me ha caído un botón | coser botones
+= Pasa hilo doble unas cuatro veces por los agujeros y la tela, sin apretar mucho. Da unas vueltas de hilo debajo del botón y haz un nudo por dentro.
+> Coser el botón | i3
+# Tipp
+
+517 ¿Cómo tapo un agujero en la pared?
+~ agujero de un taco | masilla para la pared
+= Quita lo suelto, mete masilla y alísala. Cuando esté seca, líjala fina y pinta encima.
+> Tapar agujeros | i7
+# Tipp
+
+518 ¿Cómo hago bien un agujero en la pared?
+~ taladrar la pared | poner un taco | qué broca uso
+= Mira primero con un detector si hay luz o agua. Broca y taco tienen el mismo tamaño, y el agujero es algo más profundo que el taco.
+> Poner la estantería | i7
+# Tipp
+
+519 ¿Cómo pinto una pared?
+~ pintar una habitación | pintar el salón
+= Tapa todo con cinta y pinta primero esquinas y bordes. Luego con el rodillo por franjas, siempre mojado sobre mojado. A menudo hacen falta dos manos.
+> Pintar la pared | i7
+# Tipp
+
+520 ¿Cuánta pintura necesito para pintar?
+~ litros de pintura | pintura para una habitación
+= Calcula largo por alto de la pared. Un litro de pintura da para unos 6 a 8 metros cuadrados y una mano. En el cubo pone el valor exacto.
+> Comprar pintura | i7
+# Tipp
+
+521 ¿Qué hago si chirría la puerta?
+~ la puerta hace ruido | bisagras que chirrían
+= Pon un poco de aceite o espray de silicona en las bisagras y mueve la puerta unas veces. Limpia lo que sobre.
+> Aceitar las bisagras | m12
+# Tipp
+
+522 ¿Cómo cambio una bombilla?
+~ bombilla fundida | poner una bombilla | casquillo e27
+= Apaga la luz, mejor también el fusible, y deja que se enfríe. Fíjate en el casquillo, casi siempre E27 o E14, y pon una LED.
+> Comprar bombillas LED | i3
+# Tipp
+
+523 ¿Qué hago si salta el fusible?
+~ saltan los plomos | se va la luz al enchufar | salta el diferencial
+= Desenchufa todos los aparatos de esa zona y vuelve a conectar el fusible. Luego enchúfalos uno a uno. Si salta otra vez, llama a un electricista.
+> Llamar al electricista | i1
+# Tipp
+
+524 ¿Qué hago si gotea el grifo?
+~ grifo que gotea | el grifo pierde agua
+= A menudo solo está gastada la junta o el cartucho. Cierra primero la llave bajo el lavabo y cambia la pieza. En un piso de alquiler, avisa al casero.
+> Arreglar el grifo | i7
+# Tipp
+
+525 ¿Qué hago si la cisterna no para de correr?
+~ la cisterna pierde agua | el váter suena todo el rato | la cisterna no deja de sonar
+= Casi siempre la junta de la cisterna tiene cal. Cierra el agua y límpiala o cámbiala. En un piso de alquiler avisa al casero, porque gasta mucha agua.
+> Arreglar la cisterna | i3
+# Tipp
+
+526 ¿Cómo ahorro agua en casa?
+~ gastar menos agua | factura del agua alta
+= Dúchate menos tiempo en vez de bañarte, usa una ducha de ahorro y pon lavadora y lavavajillas solo llenos. Repara enseguida los grifos que gotean.
+> Leer el contador del agua | m1
+# Tipp
+
+527 ¿Cómo ahorro en calefacción?
+~ calefacción muy cara | gastar menos gas
+= Un grado menos ahorra alrededor del 6 por ciento. Ventila poco rato en vez de dejar la ventana entornada, no pongas nada delante de los radiadores y baja las persianas de noche.
+> Revisar la calefacción | y10-01
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
+
+528 ¿Cómo separo bien la basura?
+~ reciclar | en qué contenedor va | caja de pizza contenedor
+= En Alemania: envases al cubo amarillo, papel limpio al del papel, restos de cocina al orgánico y lo demás a la basura normal. Las cajas de pizza con grasa van a la normal.
+> Sacar la basura | d7
+# Tipp
+
+529 ¿Dónde tiro pilas gastadas?
+~ pilas usadas | contenedor de pilas
+= En cualquier caja de recogida del supermercado o la droguería, nunca a la basura de casa. En las de litio, tapa antes los polos con cinta.
+> Llevar las pilas | m6
+# Tipp
+
+530 ¿Dónde tiro el aceite de cocina usado?
+~ aceite de freír viejo | tirar aceite por el fregadero
+= Nunca por el desagüe. Cuando esté frío, ponlo en una botella bien cerrada y tírala a la basura normal o llévala a un punto de recogida.
+> Llevar el aceite usado | i7
+# Tipp
+
+531 ¿Dónde tiro pintura vieja?
+~ restos de pintura | botes de barniz
+= Los restos líquidos y barnices, al punto limpio o al camión de residuos peligrosos. La pintura de pared seca del todo casi siempre puede ir a la basura normal.
+> Ir al punto limpio | i7
+# Tipp
+
+532 ¿Cómo pido la recogida de muebles viejos?
+~ tirar un sofá | recogida de trastos | voluminosos
+= A la empresa de basuras de tu ciudad, casi siempre por internet. Sácalo todo solo la noche antes. Los muebles en buen estado los puedes regalar.
+> Sacar los muebles viejos | l1
+# Tipp
+
+533 ¿Qué hago con la ropa vieja?
+~ donar ropa | ropa usada | contenedor de ropa
+= La que está bien la aceptan tiendas solidarias o roperos, o la vendes por internet. La rota no va en todos los contenedores, pregunta en tu ciudad.
+> Donar ropa | m6
+# Tipp
+
+534 ¿Cómo saco arañas de casa?
+~ araña en la habitación | miedo a las arañas
+= Sácala fuera con un vaso y un papel. Las mosquiteras y aspirar a menudo las esquinas mantienen lejos a otras nuevas.
+> Poner mosquitera | y04-15
+# Tipp
+
+536 ¿Qué ayuda contra el polvo en casa?
+~ limpiar el polvo | mucho polvo
+= Pasa un paño un poco húmedo de arriba abajo y aspira después. También ayudan menos estantes abiertos y ventilar a menudo.
+> Limpiar el polvo | d7
+# Tipp
+
+537 ¿Cómo lleno las cajas de mudanza?
+~ embalar para la mudanza | empaquetar platos
+= Lo pesado abajo y en cajas pequeñas, como mucho unos 15 a 20 kilos. Escribe en cada una habitación y contenido. Deja a mano una caja con lo más necesario.
+> Llenar las cajas de mudanza | i7
+# Tipp
+
+538 ¿Cuántas cajas de mudanza necesito?
+~ número de cajas para mudarse
+= Más o menos una caja por metro cuadrado, con muchos libros más. Para una persona suelen ser de 20 a 40.
+> Conseguir cajas de mudanza | i7
+# Tipp
+
+539 ¿En qué pienso al mudarme?
+~ lista para la mudanza | me mudo de piso | cambio de casa qué hacer
+= Deja a tiempo el piso viejo, busca ayuda y furgoneta, avisa a luz, internet y banco y empadrónate en la nueva dirección. Pide en correos el reenvío de cartas.
+> Planear la mudanza | l28
+# Tipp
+
+540 ¿Cómo monto una estantería?
+~ montar un mueble de ikea | armar una estantería
+= Ordena piezas y tornillos y sigue las instrucciones paso a paso. Aprieta los tornillos solo al final y fija a la pared las estanterías altas para que no vuelquen.
+> Montar la estantería | i7
+# Tipp
+
+541 ¿Cómo pongo bien la sábana bajera?
+~ poner la funda nórdica | hacer la cama
+= Pon primero dos esquinas opuestas y luego las otras. Para el edredón, da la vuelta a la funda, coge las esquinas por dentro, agarra el edredón y sacúdela encima.
+> Cambiar las sábanas | d14
+# Tipp
+
+542 ¿Cómo limpio joyas?
+~ limpiar un anillo de oro | cadena de plata negra
+= Plata y oro sin piedras, en agua templada con un poco de lavavajillas y con un cepillo suave. Las perlas y piedras blandas, solo con un paño húmedo.
+> Limpiar las joyas | m6
+# Tipp
+
+543 ¿Cómo limpio la chimenea?
+~ cristal de la estufa negro | limpiar la estufa de leña
+= Deja que todo se enfríe del todo. El cristal se limpia con papel de periódico húmedo y algo de ceniza fría. Guarda la ceniza unos días en un cubo de metal antes de tirarla.
+> Limpiar la chimenea | m1
+# Tipp
+
+544 ¿Cómo limpio la barbacoa?
+~ parrilla sucia | limpiar la rejilla de la barbacoa
+= Después de asar, deja que se queme lo que quede y cepilla la rejilla. Lo más pegado se suelta de noche envuelto en papel de periódico húmedo.
+> Limpiar la barbacoa | y04-15
+# Tipp
+
+545 ¿Cómo limpio el laminado?
+~ suelo laminado | fregar el laminado
+= Aspira primero y pasa la fregona solo un poco húmeda, porque el agua hincha el laminado. Poco producto, si no quedan marcas.
+> Fregar el suelo | d7
+# Tipp
+
+546 ¿Cómo cuido el parqué?
+~ suelo de madera | fregar el parqué
+= Aspira con cepillo y friega solo un poco húmedo con limpiador para parqué. Los suelos aceitados necesitan aceite nuevo una vez al año más o menos.
+> Cuidar el parqué | m12
+# Tipp
+
+547 ¿Cómo limpio muebles de cuero?
+~ sofá de cuero | cuidar la piel del sofá
+= Quita el polvo con un paño suave un poco húmedo y usa jabón suave para las manchas. Una o dos veces al año les va bien crema para cuero. Prueba antes en un sitio escondido.
+> Cuidar el cuero | m6
+# Tipp
+
+548 ¿Cómo limpio bien los zapatos?
+~ lustrar zapatos | betún | limpiar ante
+= Quita la suciedad con un cepillo, pon poca crema, deja que entre un momento y saca brillo. El ante, solo con cepillo seco y espray protector.
+> Limpiar los zapatos | m1
+# Tipp
+
+549 ¿Cómo impermeabilizo una chaqueta?
+~ mi chaqueta ya no repele el agua | espray impermeable
+= Lávala antes, rocíala fuera por igual y déjala secar. En muchas chaquetas, un poco de calor de la secadora refresca luego la protección.
+> Impermeabilizar la chaqueta | y10-01
+# Tipp
+
+550 ¿Cómo seco zapatos mojados?
+~ zapatos empapados | botas mojadas
+= Saca las plantillas y rellénalos con papel de periódico. Cámbialo unas veces y no los pongas directamente sobre el radiador.
+> Impermeabilizar los zapatos | m2
+# Tipp
+
+551 ¿Cómo ensancho unos zapatos estrechos?
+~ me aprietan los zapatos | zapatos nuevos que hacen daño
+= Llévalos en casa con calcetines gordos o usa una horma con espray para ensanchar. El cuero cede, el plástico apenas. Si no, ayuda el zapatero.
+> Domar los zapatos | i7
+# Tipp
+
+552 ¿Cómo quito manchas de óxido?
+~ óxido en la ropa | mancha de hierro en la piedra
+= Echa zumo de limón o ácido cítrico en la mancha, deja que actúe y aclara bien. Con tela de color y piedra natural, prueba antes.
+> Quitar la mancha de óxido | i1
+# Tipp
+
+553 ¿Cómo quito maquillaje de la ropa?
+~ mancha de pintalabios | base de maquillaje en la camisa
+= Frota un poco de lavavajillas o jabón de hiel en la mancha seca, deja que actúe y lava normal.
+> Comprar jabón de hiel | i7
+# Tipp
+
+554 ¿Cómo quito manchas de chocolate?
+~ chocolate en la camiseta | mancha de cacao
+= Rasca los restos en frío y aclara por detrás con agua fría. Luego frota con jabón de hiel y lava normal.
+> Comprar jabón de hiel | i7
+# Tipp
+
+555 ¿Cómo quito manchas de fruta?
+~ mancha de fresa | mancha de cerezas | zumo en la ropa
+= Aclara enseguida con agua caliente, si la tela lo aguanta. Después ayudan zumo de limón o jabón de hiel y la lavadora.
+> Comprar jabón de hiel | i7
+# Tipp
+
+556 ¿Cómo quito pintura de la ropa?
+~ pintura en el pantalón | manchas de pintura de pared
+= La pintura de pared fresca, lávala enseguida con agua fría y jabón. La seca sale mal, ayuda alcohol de quemar tras probar en un sitio.
+> Quitar manchas | i1
+# Tipp
+
+557 ¿Cómo quito esmalte de uñas de la alfombra?
+~ pintaúñas en la alfombra | esmalte derramado
+= Da toques con cuidado con quitaesmalte sin acetona y un paño, de fuera hacia dentro. Prueba antes en un sitio escondido.
+> Quitar manchas | i1
+# Tipp
+
+558 ¿Qué hago con manchas de orina en el colchón?
+~ pis en el colchón | colchón mojado de pis
+= Sécalas con toques, frota agua con un poco de vinagre y echa después bicarbonato. Aspira al cabo de unas horas. Un protector de colchón ayuda para otra vez.
+> Comprar protector de colchón | i3
+# Tipp
+
+559 ¿Cómo quito el olor a tabaco de casa?
+~ la casa huele a humo | olor a cigarro
+= Ventila mucho rato con corriente, lava cortinas y telas y pon cuencos con vinagre o bicarbonato. Con olor viejo, a menudo solo ayuda volver a pintar.
+> Lavar las cortinas | i7
+# Tipp
+
+560 ¿Por qué se empañan mis ventanas por dentro?
+~ agua en los cristales por la mañana | condensación en las ventanas
+= El aire está muy húmedo y el cristal muy frío. Ventila mañana y noche 5 a 10 minutos con la ventana abierta del todo y seca el agua, si no puede salir moho.
+> Ventilar | d1
+# Tipp
+
+561 ¿Cómo cuido las gomas de las ventanas?
+~ entra aire por la ventana | burlete | corriente de aire en casa
+= Limpia las gomas y ponles una vez al año silicona o un lápiz de cuidado. Si aun así entra aire, pega burlete o pon un tope en el suelo.
+> Cuidar las gomas | y10-01
+# Tipp
+
+562 ¿Cómo abro un tarro muy cerrado?
+~ no puedo abrir el bote | tapa atascada
+= Golpea con la palma el fondo del tarro o pon la tapa un momento bajo agua caliente. Un guante de goma agarra mejor.
+> Comprar un abretarros | i7
+# Tipp
+
+563 ¿Cómo saco un tornillo atascado?
+~ tornillo pasado | tornillo oxidado
+= Echa aceite aflojatodo y espera un poco. Si la cabeza está gastada, pon una goma entre tornillo y destornillador y aprieta fuerte.
+> Comprar aflojatodo | i3
+# Tipp
+
+564 ¿Cómo afilo unas tijeras?
+~ tijeras que no cortan
+= Dobla papel de aluminio varias veces y corta unas diez veces. Con unas tijeras buenas compensa un afilador.
+> Afilar las tijeras | m6
+# Tipp
+
+565 ¿Cómo organizo la lista de la compra?
+~ lista del súper
+= Piensa primero en las comidas de la semana y mira qué queda. Ordena la lista como los pasillos de la tienda y apunta enseguida lo que falte.
+> Hacer la compra | d7
+# Tipp
+
+566 ¿Qué tiene que haber en la despensa?
+~ alimentos básicos | reservas de comida
+= Pasta, arroz, avena, conservas, aceite, harina y té duran mucho. Para emergencias, también agua, velas, pilas y una radio.
+> Revisar la despensa | m6
+# Tipp
+
+567 ¿Cada cuánto se cambian los paños de cocina?
+~ trapos de cocina | bayeta que huele
+= Al menos una vez por semana, las bayetas mejor cada pocos días. Lávalos a 60 grados y deja que se sequen después de usarlos.
+> Cambiar los paños | d7
+# Tipp
+
+568 ¿Cada cuánto se cambian las toallas?
+~ toallas limpias | toalla de baño cuántos usos
+= Las de baño tras tres o cuatro usos, las pequeñas unas dos veces por semana. Cuélgalas siempre para que se sequen.
+> Cambiar las toallas | d4
+# Tipp
+
+569 ¿Cada cuánto se limpia el cubo de basura?
+~ el cubo de basura apesta | gusanos en la basura
+= Cada uno o dos meses más o menos, en verano más a menudo. Pon papel de periódico en el fondo y envuelve los restos húmedos, así huele menos.
+> Limpiar el cubo de basura | m2
+# Tipp
+
+570 ¿Cada cuánto se cambia la bolsa de la aspiradora?
+~ la aspiradora no aspira bien | filtro de la aspiradora
+= Cuando aspire menos o lo diga el indicador, casi siempre cada uno a tres meses. Limpia entonces también el filtro y corta los pelos del cepillo.
+> Cambiar la bolsa de la aspiradora | m2
+# Tipp
+
+571 ¿Cada cuánto se limpia el filtro de pelusas?
+~ filtro de la lavadora | filtro de la secadora
+= En la lavadora cada dos o tres meses más o menos, en la secadora tras cada uso. Pon antes una bandeja debajo, porque sale agua.
+> Limpiar el filtro | m3
+# Tipp
+
+1113 ¿Qué significan los números del radiador?
+~ termostato del radiador | posición 3 de la calefacción
+= Son la temperatura del cuarto: el 1 unos 12 grados, el 2 unos 16, el 3 unos 20, el 4 unos 24 y el 5 unos 28. Con el 5 no se calienta más rápido, solo más.
+> Ajustar los termostatos | m12
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1114 ¿Cuánto se ahorra con un grado menos de calefacción?
+~ bajar un grado la calefacción
+= Más o menos un 6 por ciento de energía. Así que un solo grado ya se nota en la factura.
+> Bajar un grado la calefacción | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1115 ¿Cuándo se enciende la calefacción?
+~ encender la calefacción | temporada de calefacción
+= En Alemania es habitual de octubre a abril. Enciéndela si en casa hay todo el tiempo menos de unos 18 grados, si no, puede salir moho.
+> Revisar la calefacción | y10-01
+# Tipp
+
+1116 ¿Apago la calefacción por la noche?
+~ calefacción de noche | dejar la calefacción encendida
+= Bájala de noche y cuando no estés, pero no la apagues del todo. Van bien unos 16 a 18 grados, para que no se enfríe la casa y no salga moho.
+> Bajar la calefacción | d1
+# Tipp
+
+1117 ¿Compensa una placa solar en el balcón?
+~ paneles solares en el balcón | kit solar | energía solar en casa
+= A menudo sí, si el balcón tiene mucho sol y gastas luz de día. En Alemania se permiten hasta 800 vatios en el inversor. Allí solo tienes que apuntarla en un registro oficial.
+> Registrar la placa solar | i7
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
+
+1118 ¿Cómo mantengo la casa fresca en verano?
+~ casa muy caliente en verano | dormir con calor | piso como un horno
+= De día, ventanas cerradas y persianas bajadas, mejor con protección por fuera. Ventila mucho de noche y muy temprano. Un ventilador hace el aire más agradable.
+> Bajar las persianas | d1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung/wohnung-kuehlen-was-hilft-gegen-hitze-zu-hause-27952
+
+1119 ¿A qué hora empieza el descanso nocturno?
+~ horas de silencio | hasta qué hora puedo hacer ruido | poner música por la noche
+= En Alemania casi siempre de 22 a 6 horas, y los domingos y festivos todo el día. Los detalles los fijan región, municipio y normas de la casa. En otros países puede ser distinto.
+> Mirar las normas de la casa | i3
+# Tipp
+
+1120 ¿Qué hago con vecinos ruidosos?
+~ los vecinos hacen ruido | fiesta en el piso de arriba | música del vecino
+= Habla primero con ellos con amabilidad, a menudo no lo saben. Si no ayuda, apunta los ruidos y avisa al casero. Con mucho ruido de noche puedes llamar a la policía.
+> Hablar con el vecino | i1
+# Tipp
+
+1136 ¿Cómo quito pelos de mascota del sofá?
+~ pelos de perro en el sofá | pelos de gato en la ropa
+= Mejor con un guante de goma húmedo: pásalo por encima y los pelos se enrollan. El resto, con rodillo quitapelusas o aspiradora con boquilla para tapicería.
+> Aspirar el sofá | i7
+# Tipp
+
+1137 ¿Cómo saco la cera de un vaso de vela?
+~ reutilizar el vaso de una vela | restos de cera en el vaso
+= Mételo unas horas en el congelador. La cera se encoge y se cae. Los restos salen con agua caliente, pero no los eches por el desagüe.
+> Limpiar los vasos de vela | i1
+# Tipp
+
+1138 ¿Cómo limpio un termo?
+~ el termo huele | manchas de té en el termo
+= Pon una cucharada de bicarbonato o levadura química, llénalo de agua caliente y déjalo abierto unas horas. Luego aclara bien y deja que se seque abierto.
+> Limpiar el termo | m1
+# Tipp
+
+1139 ¿Cómo limpio una botella de agua?
+~ botella reutilizable huele | moho en la botella
+= Cada día con agua caliente, lavavajillas y un cepillo de botellas. Si huele, déjala toda la noche con agua y una cucharadita de bicarbonato. Si la tapa tiene moho, cámbiala.
+> Limpiar la botella | d1
+# Tipp
+
+1140 ¿Cómo limpio una tabla de madera?
+~ tabla de cortar | la tabla de cortar huele a cebolla
+= Friégala enseguida con agua caliente y lavavajillas y deja que se seque de pie. Contra el olor ayuda sal con medio limón. No va al lavavajillas, se agrieta.
+> Aceitar la tabla | m2
+# Tipp
+
+1141 ¿Qué no se puede meter en el lavavajillas?
+~ sartén en el lavavajillas | cuchillos en el lavavajillas
+= Madera, hierro fundido, cobre, cuchillos afilados y sartenes antiadherentes, mejor a mano. También sufren el cristal fino y la vajilla con borde de oro.
+> Mirar la sal del lavavajillas | m1
+# Tipp
+
+1142 ¿Por qué no quedan limpios mis platos?
+~ el lavavajillas no lava bien | vasos blancos del lavavajillas
+= Casi siempre está atascado el filtro o un aspa no gira, mira primero ahí. La capa blanca es cal, entonces pon sal y abrillantador. No llenes demasiado la máquina.
+> Limpiar el filtro del lavavajillas | m1
+# Tipp
+
+1143 ¿Por qué no desagua mi lavadora?
+~ la lavadora no echa el agua | agua en el tambor
+= Casi siempre está atascado el filtro de abajo. Pon delante una bandeja, ábrelo despacio y límpialo. Mira también si la manguera de salida está doblada.
+> Limpiar el filtro | m3
+# Tipp
+
+1144 ¿Por qué pierde agua mi lavadora?
+~ charco debajo de la lavadora | sale agua de la lavadora
+= Cierra primero el grifo y desenchufa si el suelo está seco. Mira luego la goma de la puerta, las mangueras y el filtro. Si no encuentras nada, llama al servicio técnico.
+> Llamar al servicio técnico | i1
+# Tipp
+
+1145 ¿Por qué se mueve mi lavadora?
+~ la lavadora baila | lavadora vibra mucho al centrifugar
+= Casi siempre no está nivelada. Gira las patas hasta que nada baile y pon una alfombrilla de goma debajo. En una nueva hay que quitar atrás los tornillos de transporte.
+> Nivelar la lavadora | i1
+# Tipp
+
+1146 ¿Por qué no calienta mi radiador?
+~ radiador frío | la calefacción no funciona | caldera averiada
+= A menudo tiene aire, entonces hay que purgarlo. Si sigue frío, quizá está atascada la aguja del termostato: quita el cabezal y púlsala unas veces con cuidado. Si están fríos todos, llama al casero o al técnico.
+> Purgar los radiadores | i1
+# Tipp
+
+1147 ¿Por qué no enfría mi nevera?
+~ la nevera no funciona | frigorífico caliente
+= Mira el enchufe, el regulador y si la puerta cierra bien. También frenan el frío mucho hielo o polvo en la rejilla de atrás. Guarda mientras tanto lo delicado en otro sitio.
+> Descongelar la nevera | i1
+# Tipp
+
+1148 ¿Qué hago si pita el detector de humo?
+~ la alarma de humo pita | detector de humos suena
+= Si pita solo de vez en cuando, la pila está gastada: cámbiala ya. Si tiene más de diez años, necesitas uno nuevo. Si suena sin parar, mira si hay fuego de verdad y llama al 112.
+> Cambiar la pila del detector | i1
+# Tipp
+
+1149 ¿Cómo me saco un anillo del dedo?
+~ anillo atascado | no me sale el anillo | dedo hinchado con anillo | no puedo quitarme el anillo
+= Ten la mano en alto unos minutos y enfríala, luego usa jabón o aceite y gira el anillo despacio. Si el dedo se pone azul o dormido, ve enseguida a urgencias.
+> Agrandar el anillo | i3
+# Tipp
+
+1150 ¿Cómo quito el polvo rápido?
+~ truco para el polvo | quitar polvo de los muebles
+= De arriba abajo con un paño de microfibra un poco húmedo, y solo después aspira el suelo. Los paños secos solo levantan el polvo.
+> Limpiar el polvo | i7
+# Tipp
+
+1151 ¿Cómo limpio la casa rápido?
+~ limpieza rápida | vienen visitas y la casa está sucia
+= Mete primero en una cesta todo lo que esté por medio, limpia luego baño y cocina y aspira al final. Ventila mientras. Pon una alarma de 30 minutos, ayuda a no parar.
+> Limpiar la casa | i7
+# Tipp
+
+1152 ¿Cómo quito restos de celo?
+~ pegamento de cinta adhesiva | pegamento en los dedos | superglue en la piel
+= Con aceite de cocina: ponlo, espera un poco, frota y repasa con lavavajillas. El pegamento instantáneo de los dedos se suelta en agua templada con jabón, nunca tires de la piel.
+> Quitar restos de pegamento | i1
+# Tipp
+
+1153 ¿Cómo lavo un abrigo de invierno?
+~ lavar el anorak | chaqueta de invierno sucia
+= Mira la etiqueta, casi siempre van bien 30 grados en programa delicado con detergente líquido y sin suavizante. Cierra antes las cremalleras y vacía los bolsillos.
+> Lavar el abrigo | y03-20
+# Tipp
+
+1154 ¿Cómo lavo cortinas sin arrugas?
+~ cortinas arrugadas | visillos en la lavadora
+= A 30 grados en programa delicado, con el tambor solo medio lleno y sin centrifugar fuerte. Cuélgalas todavía húmedas y las arrugas se van solas.
+> Lavar las cortinas | m6
+# Tipp
+
+1155 ¿Cómo lavo peluches?
+~ lavar muñecos de peluche | oso de peluche en la lavadora
+= Casi siempre a 30 grados en programa delicado dentro de una bolsa de lavado, luego secar al aire. Los que llevan pilas o música, solo con un paño húmedo.
+> Lavar los peluches | m3
+# Tipp
+
+1156 ¿Cómo lavo bien la ropa de deporte?
+~ la ropa del gimnasio huele | camiseta de deporte apesta
+= De 30 a 40 grados con poco detergente y sin suavizante, porque pega las fibras. Contra el olor ayuda dejarla antes media hora en agua con un poco de vinagre.
+> Lavar la ropa de deporte | i3
+# Tipp
+
+1157 ¿Cómo lavo la seda?
+~ blusa de seda | pañuelo de seda lavar
+= A mano en agua templada con detergente delicado, como mucho 30 grados. Sin frotar ni retorcer, enróllala en una toalla. Plánchala un poco húmeda del revés.
+> Lavar la blusa de seda | i7
+# Tipp
+
+1158 ¿Cómo quito manchas de desodorante?
+~ marcas blancas de desodorante | manchas amarillas en la camisa de desodorante
+= Las marcas blancas, frótalas con una media de nailon seca. Los cercos amarillos viejos, una hora en agua con ácido cítrico y luego a lavar como siempre.
+> Poner las camisas en remojo | i1
+# Tipp
+
+1159 ¿Cómo quito manchas de curry o mostaza?
+~ mancha de cúrcuma | mostaza en la camisa
+= Pon jabón de hiel o lavavajillas en la mancha y lávala. Si queda amarillo, pon la prenda al sol, porque la luz aclara la cúrcuma.
+> Lavar la mancha | i1
+# Tipp
+
+1160 ¿Cómo quito manchas de helado?
+~ helado en el vestido | mancha de leche
+= Da toques con agua fría, pon luego un poco de lavavajillas o jabón de hiel y lava normal. El agua caliente fija las manchas de leche.
+> Lavar la mancha | i1
+# Tipp
+
+1161 ¿Cómo quito barro de la ropa?
+~ pantalón lleno de barro | manchas de tierra
+= Deja primero que se seque del todo y luego cepíllalo. El resto, en remojo en agua templada con detergente. El barro mojado solo se extiende.
+> Lavar la ropa con barro | i1
+# Tipp
+
+1162 ¿Dónde guardo los documentos importantes?
+~ ordenar papeles | organizar documentos | dónde pongo el contrato
+= En una carpeta con apartados como casa, seguro, banco y salud. Documentos de identidad y certificados, en una carpeta aparte que cojas rápido. Haz también fotos de lo más importante.
+> Ordenar los papeles | m3
+# Tipp
+
+1728 ¿Cuánto dura una nevera?
+~ vida útil de una lavadora | cuántos años dura un lavavajillas | reparar o comprar nuevo
+= A menudo de 10 a 15 años, lavadora y lavavajillas unos 10 años. Si se rompe un aparato viejo, pregunta primero el precio del arreglo. Por más de la mitad del precio nuevo casi nunca compensa.
+> -
+# Tipp
+
+1729 ¿Cuánta electricidad gasta una casa?
+~ consumo de luz al año | kilovatios al año | gasto mucha luz
+= En Alemania, más o menos 1.500 kilovatios hora al año una persona, 2.500 dos y 4.000 cuatro, sin agua caliente eléctrica. Tu valor está en la última factura de la luz.
+> Leer el contador de la luz | m1
+# Tipp
+
+1730 ¿Qué hay que tener en casa para emergencias?
+~ kit de emergencia | reserva de agua | prepararse para un apagón
+= Comida y bebida para diez días, dos litros de agua por persona y día. Además linterna, pilas, radio, medicinas, dinero en efectivo y papeles importantes a mano.
+> Revisar la reserva de emergencia | m6
+# Tipp
+
+1731 ¿Qué hago si hay fuego?
+~ incendio en casa | se quema la cocina | sartén ardiendo | aceite en llamas
+= Sal de casa, cierra la puerta y llama al 112. Si hay humo en la escalera, quédate dentro, cierra y asómate a la ventana. Nunca apagues aceite ardiendo con agua, pon la tapa y apaga el fuego.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
+
+1732 ¿Qué hago si huele a gas?
+~ fuga de gas | olor a gas en casa | huele a gas en la cocina
+= Abre las ventanas, no toques luces ni timbres, ninguna llama. Cierra la llave general, todos fuera, y solo fuera llama a urgencias del gas o al 112.
+> -
+# Tipp
+
+1733 ¿Cómo noto una intoxicación por monóxido de carbono?
+~ monóxido de carbono | todos mareados en casa | detector de co
+= Dolor de cabeza, mareo y náuseas, a menudo en varias personas a la vez. El gas no se huele. Sal enseguida al aire y llama al 112. Nunca hagas barbacoa dentro, con estufa o caldera ayuda un detector de CO.
+> Probar el detector de CO | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffmonoxidintoxikation
+
+1939 ¿Cómo decoro un piso pequeño?
+~ amueblar una habitación pequeña | poco espacio en casa
+= Pocos muebles que sirvan para más, por ejemplo una cama con cajones. Colores claros, un espejo grande y estanterías hasta el techo dan espacio. Varias lámparas pequeñas lo hacen acogedor.
+> -
+# Tipp
+
+1940 ¿Qué lámpara da suficiente luz?
+~ cuántos lúmenes | bombilla led equivalente a 60 vatios | luz cálida o fría
+= Una LED de 800 lúmenes da la luz de antes 60 vatios, 1.500 lúmenes como 100 vatios. El blanco cálido de 2.700 kelvin va bien en el salón, el neutro de 4.000 en cocina y baño.
+> -
+# Tipp
+
+1941 ¿Qué necesito para mi primer piso?
+~ independizarme | irme de casa de mis padres | cosas para un piso nuevo
+= Cama, nevera, mesa, silla, olla, sartén, vajilla, toallas, cosas de limpieza y herramientas. Además, contratar luz, internet y seguro de responsabilidad civil. El resto, poco a poco y también usado.
+> Contratar luz e internet | i3
+# Tipp
+
+1942 ¿Qué seguros necesito de verdad?
+~ seguros importantes | qué seguro contrato | seguro del hogar hace falta
+= En Alemania, el de responsabilidad civil es importante para todos, a menudo cuesta menos de 100 euros al año. Quien trabaja debería pensar en el de incapacidad laboral. El del hogar compensa si reponerlo todo te costaría mucho.
+> Revisar los seguros | m12
+# Tipp
+
+1943 ¿Qué hago con daños por agua en casa?
+~ inundación en casa | gotera en el techo | agua del vecino de arriba
+= Cierra la llave general, corta la luz en la zona mojada y recoge el agua. Haz fotos, llama al casero o administrador y avisa enseguida al seguro. No tires nada antes de que lo haya visto.
+> Avisar al seguro | i1
+# Tipp
+
+1944 ¿Cómo protejo mi casa de los ladrones?
+~ me han robado en casa | evitar robos | seguridad en vacaciones casa
+= Cierra siempre con llave, no dejes ventanas entornadas y pon luz con temporizador. La policía aconseja gratis. Si te han robado, no toques nada, en Alemania llama al 110 y bloquea las tarjetas en el 116 116.
+> -
+# Tipp
+
+1945 ¿Cómo elimino las cucarachas?
+~ cucarachas en la cocina | he visto una cucaracha
+= Llama pronto a control de plagas y avisa al casero. Cierra bien los alimentos, deja todo seco por la noche y saca la basura. Solo con trampas de cebo casi nunca basta.
+> Mirar si hay cucarachas | i14
+# Tipp
+
+1946 ¿Cómo echo los ratones de casa?
+~ ratón en la cocina | ratones en casa | cacas de ratón
+= Pon trampas pegadas a la pared, como cebo va bien crema de cacao y avellana. Alimentos en botes, agujeros con lana de acero. Limpia los excrementos en húmedo y con guantes.
+> Mirar las trampas | d1
+# Tipp
+
+1947 ¿Cuánto cuesta poner una lavadora?
+~ precio de un lavado | gasto de la secadora
+= En Alemania unos 50 a 80 céntimos a 40 grados, con luz, agua y detergente. El programa eco tarda más, pero ahorra mucho. Una secadora con bomba de calor gasta más o menos la luz de dos lavados.
+> -
+# Tipp
+
+1948 ¿Cómo vendo cosas usadas?
+~ vender ropa usada | vinted | vender muebles por internet
+= Haz fotos con luz y fondo tranquilo, escribe con sinceridad medidas y defectos y pon el precio un poco más alto. La ropa va bien por Vinted, los muebles para recoger en un portal de anuncios.
+> -
+# Tipp

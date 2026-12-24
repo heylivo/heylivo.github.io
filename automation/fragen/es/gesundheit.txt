@@ -215,7 +215,7 @@
 # gesund.bund.de | https://gesund.bund.de/schlaganfall
 
 722 ¿Qué hago si alguien está inconsciente?
-~ se ha desmayado | no respira | persona en el suelo no reacciona | reanimación
+~ se ha desmayado | no respira | persona en el suelo no reacciona | reanimación | una persona no reacciona
 = Llama al 112 y mira si respira. Si respira, ponlo de lado en posición de seguridad. Si no respira, boca arriba, y empieza enseguida con el masaje cardíaco.
 > Curso de primeros auxilios | i7
 # gesund.bund.de | https://gesund.bund.de/erste-hilfe
@@ -311,7 +311,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/warzen.html
 
 740 ¿Qué ayuda contra los ronquidos?
-~ mi marido ronca | roncar | dejo de respirar durmiendo | apnea
+~ mi marido ronca | roncar | dejo de respirar durmiendo | apnea | mi mujer ronca
 = Duerme de lado en vez de boca arriba y no bebas alcohol por la noche. El sobrepeso suele empeorarlo. Si se corta la respiración o de día tienes mucho sueño, ve al médico.
 > Médico por los ronquidos | i14
 # Wikipedia | https://de.wikipedia.org/wiki/Schnarchen
