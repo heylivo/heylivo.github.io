@@ -969,3 +969,483 @@
 = Najpierw po białych lub brązowych plamach na zębie, potem po dziurze lub bólu. Wcześnie wykryta często da się jeszcze zatrzymać.
 > Kontrola u dentysty | m6
 # gesund.bund.de | https://gesund.bund.de/karies
+
+2130 Coś wpadło mi do oka, co robić?
+~ pył w oku | rzęsa w oku | ciało obce w oku
+= Nie trzyj. Dużo mrugaj lub przepłucz czystą wodą. Jeśli nie wychodzi, idź do okulisty. Przy środku czystości w oku płucz długo i od razu szukaj pomocy.
+> -
+# gesund.bund.de | https://gesund.bund.de/kleine-fremdkoerper-im-auge
+
+2131 Co pomaga na ból kolana?
+~ boli mnie kolano | bolące kolano | ćwiczenia na kolano
+= Krótko je oszczędzaj, potem regularnie ćwicz udo i biodro. Często jest tylko przeciążone. Jeśli jest spuchnięte, zablokowane lub niestabilne, daj je zbadać.
+> Ćwiczenia na kolano | d2
+# gesund.bund.de | https://gesund.bund.de/vorderer-knieschmerz
+
+2132 Co pomaga na żylaki?
+~ pajączki na nogach | grube żyły na nogach | ciężkie nogi
+= Dużo chodź, trzymaj nogi wysoko i nie stój ani nie siedź długo. Pajączki są niegroźne. Jeśli noga robi się gorąca, czerwona i spuchnięta, od razu do lekarza.
+> Poruszać nogami | d1
+# gesund.bund.de | https://gesund.bund.de/krampfadern
+
+2133 Co pomaga na skurcz łydki?
+~ skurcz nogi | skurcze w nocy | łapie mnie skurcz
+= Rozciągnij: przyciągnij palce stopy do siebie lub mocno stań. Pomaga też masaż i picie wody. Jeśli zdarza się bardzo często, zbadaj to.
+> Rozciągnąć łydki | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Muskelkrampf
+
+2134 Jakie produkty mają dużo magnezu?
+~ magnez w jedzeniu | co ma magnez | tabletki z magnezem
+= Orzechy, pełne ziarno, fasola i groch, szpinak i nasiona, na przykład sezam. Zwykła dieta zazwyczaj wystarcza, tabletki prawie nikomu nie są potrzebne.
+> -
+# gesund.bund.de | https://gesund.bund.de/magnesiummangel
+
+2135 Co pomaga przy ataku paniki?
+~ mam atak paniki | napad lęku | uspokoić panikę
+= Sam przejdzie. Wydychaj powoli, dłużej niż wdychasz, i poczuj stopy na ziemi. Jeśli wraca, terapia bardzo pomaga.
+> -
+# gesund.bund.de | https://gesund.bund.de/mit-angst-umgehen
+
+2136 Jak radzić sobie z żałobą?
+~ zmarł ktoś bliski | przeżyć śmierć | tęsknię za zmarłą mamą
+= Smutek może być i nie ma stałego końca. Mimo to spotykaj się z ludźmi i rób drobne dobre rzeczy. Jeśli po długim czasie nie jest lżej, pomaga wsparcie w żałobie lub terapia.
+> Zrobić coś dobrego dla siebie | d7
+# gesund.bund.de | https://gesund.bund.de/mit-trauer-umgehen
+
+2137 Jakie jedzenie często uczula?
+~ alergia pokarmowa | najczęstsze alergeny | uczulenie na jedzenie
+= U dzieci najczęściej orzechy, mleko krowie, soja, pszenica i jajka. Dziennik jedzenia i objawów pomaga znaleźć przyczynę. Gdy puchnie gardło lub brak tchu, od razu 112.
+> Prowadzić dziennik jedzenia | d1
+# gesund.bund.de | https://gesund.bund.de/nahrungsmittelallergie
+
+2138 Jak zapobiegać osteoporozie?
+~ mocne kości | utrata kości | wapń na kości
+= Dużo się ruszaj, jedz wapń, na przykład nabiał i zielone warzywa, i często bywaj na dworze. U kobiet kości słabną szybciej od około 50 lat.
+> Ćwiczenia siłowe | d3
+# gesund.bund.de | https://gesund.bund.de/osteoporose
+
+2139 Jak rozpoznać parkinsona?
+~ objawy parkinsona | trzęsą mi się ręce | drżenie w spoczynku
+= Często po drżeniu w spoczynku, które słabnie przy ruchu, wolnych ruchach i małych krokach. Drżenie ma wiele przyczyn, pokaż to lekarzowi.
+> Zbadać drżenie | i14
+# gesund.bund.de | https://gesund.bund.de/parkinson-erkrankung
+
+2140 Jak rozpoznać demencję?
+~ oznaki demencji | początki alzheimera | tata wszystko zapomina
+= Często zapomina się świeże sprawy, a dawne zostają. Potem dochodzą kłopoty ze słowami i orientacją. Pierwszy krok to lekarz rodzinny.
+> Umówić lekarza rodzinnego | i14
+# gesund.bund.de | https://gesund.bund.de/alzheimer-demenz
+
+2141 Co pomaga na PMS?
+~ napięcie przedmiesiączkowe | zły humor przed okresem | dolegliwości przed okresem
+= Wielu osobom pomaga relaks i ruch. Dziennik pokaże schemat: dolegliwości przychodzą od kilku dni do dwóch tygodni przed okresem. Jeśli bardzo męczą, porozmawiaj z lekarzem.
+> Zapisać dolegliwości | d1
+# gesund.bund.de | https://gesund.bund.de/praemenstruelles-syndrom-pms
+
+2142 Co pomaga na grzybicę skóry?
+~ pierścień na skórze | plama w kształcie pierścienia | grzyb na skórze
+= Krem przeciwgrzybiczy z apteki. Smaruj jeszcze tydzień, gdy skóra już dobrze wygląda. Trzymaj ją suchą i nie dziel ręczników.
+> Krem przeciwgrzybiczy | d1
+# gesund.bund.de | https://gesund.bund.de/ringelflechte-tinea-corporis
+
+2143 Co pogarsza trądzik różowaty?
+~ czerwona twarz | wyzwalacze trądziku różowatego | czerwone policzki po winie
+= Często alkohol, gorące napoje, ostre jedzenie, słońce oraz duży upał lub mróz. Pomaga ochrona przed słońcem i łagodne mycie bez mydła.
+> Posmarować kremem z filtrem | d1
+# gesund.bund.de | https://gesund.bund.de/rosazea
+
+2144 Jak długo trwa salmonella?
+~ zakażenie salmonellą | czy salmonella zaraża | zatrucie salmonellą
+= Zwykle tylko kilka dni. Ważne, żeby dużo pić. Możesz zarażać jeszcze około czterech tygodni, więc dokładnie myj ręce. Przy krwi, wysokiej gorączce lub osłabieniu do lekarza.
+> -
+# gesund.bund.de | https://gesund.bund.de/salmonellose
+
+2145 Jak rozpoznać nadczynność tarczycy?
+~ tarczyca za szybka | tarczyca i chudnięcie | objawy nadczynności
+= Typowe są chudnięcie, pocenie, nerwowość i kołatanie serca. Wyjaśni to badanie krwi.
+> Zbadać krew | i14
+# gesund.bund.de | https://gesund.bund.de/schilddruesenueberfunktion
+
+2146 Jak rozpoznać niedoczynność tarczycy?
+~ tarczyca za wolna | tarczyca i zmęczenie | objawy niedoczynności
+= Często po zmęczeniu, braku sił, wolnym tętnie i zaparciach. Badanie krwi to potwierdza, a leczy się jedną tabletką dziennie.
+> Zbadać tarczycę | m12
+# gesund.bund.de | https://gesund.bund.de/schilddruesenunterfunktion
+
+2147 Czy łuszczyca jest zaraźliwa?
+~ łuszczyca zaraża | łuszczące plamy na skórze | pielęgnacja łuszczycy
+= Nie. To zapalenie skóry, które przychodzi rzutami. Na co dzień pomagają tłuste kremy, a dermatolog ma dobre leki.
+> Posmarować skórę | d1
+# gesund.bund.de | https://gesund.bund.de/schuppenflechte-psoriasis
+
+2148 Co pomaga na napięciowy ból głowy?
+~ ból głowy ze stresu | ucisk w głowie | ból głowy z napięcia
+= Spacer na świeżym powietrzu, olejek miętowy na skronie i relaks. Leki przeciwbólowe najwyżej kilka dni w miesiącu. Sport wytrzymałościowy zapobiega.
+> Wyjść na chwilę | d1
+# gesund.bund.de | https://gesund.bund.de/spannungskopfschmerzen
+
+2149 Czy kuweta jest groźna w ciąży?
+~ ciąża i kot | toksoplazmoza w ciąży | sprzątanie kuwety w ciąży
+= Tak, z powodu toksoplazmozy. Niech ktoś inny codziennie sprząta kuwetę, myj ręce po ogrodzie i kocie i nie jedz surowego mięsa. Sam kot może zostać.
+> -
+# gesund.bund.de | https://gesund.bund.de/toxoplasmose
+
+2150 Co robić przy zapaleniu żył?
+~ czerwona bolesna żyła | zapalenie żyły | zakrzepowe zapalenie żył
+= Niech lekarz szybko to obejrzy, może kryć się za tym zakrzep. Dolegliwości zwykle mijają po kilku dniach. Spuchnięta łydka lub duszność: od razu 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/venenentzuendung
+
+2151 Jak rozpoznać niedobór witaminy B12?
+~ brak B12 | weganizm B12 | mrowienie rąk witamina
+= Po zmęczeniu, bladości lub mrowieniu rąk i stóp. Kto je wegańsko, powinien dodatkowo brać B12. Poziom pokazuje badanie krwi.
+> Wziąć witaminę B12 | d1
+# gesund.bund.de | https://gesund.bund.de/vitamin-b-mangel
+
+2152 Czy trzeba usuwać ósemki?
+~ ząb mądrości | po usunięciu ósemki | wyrwanie ósemki
+= Nie zawsze. Jeśli nie dokuczają i nie szkodzą innym zębom, mogą zostać. Po usunięciu chłodź, jedz miękko i kilka dni nie pal.
+> Zapytać dentystę | i14
+# gesund.bund.de | https://gesund.bund.de/weisheitszaehne
+
+2153 Co pomaga na odparzenia u niemowlęcia?
+~ czerwona pupa dziecka | odparzona pupa | pieluszkowe zapalenie skóry
+= Często przewijaj, myj ciepłą wodą, dawaj skórze powietrze i maść cynkową. Jeśli po jednym, dwóch tygodniach nie jest lepiej lub sączy się, idź do pediatry.
+> Częściej zmieniać pieluszkę | d1
+# gesund.bund.de | https://gesund.bund.de/windeldermatitis
+
+2154 Kiedy zaczyna się menopauza?
+~ wiek menopauzy | uderzenia gorąca | ostatnia miesiączka
+= Zmiany zaczynają się zwykle po czterdziestce. Ostatnia miesiączka przychodzi średnio w wieku 51 lat. Uderzenia gorąca i zły sen są częste i da się je leczyć.
+> -
+# gesund.bund.de | https://gesund.bund.de/wechseljahre
+
+2155 Co pomaga na krwawiące dziąsła?
+~ krwawienie dziąseł | zapalenie dziąseł | krew przy myciu zębów
+= Dalej dokładnie szczotkuj i codziennie używaj nitki lub szczoteczek międzyzębowych, bo zwykle winna jest płytka. Jeśli krwawi dłużej niż dwa tygodnie, idź do dentysty.
+> Użyć nitki dentystycznej | d1
+# gesund.bund.de | https://gesund.bund.de/zahnfleischentzuendung-parodontitis
+
+2161 Jak dobrze myć zęby?
+~ jak długo myć zęby | ile razy dziennie myć zęby | technika mycia zębów
+= Dwa razy dziennie pastą z fluorem, około dwóch minut: najpierw powierzchnie do żucia, potem od zewnątrz, potem od środka. Raz dziennie nitka.
+> Umyć zęby | d1
+# gesund.bund.de | https://gesund.bund.de/zahnvorsorge-mundhygiene
+
+2162 Jestem bardzo smutna po porodzie, co to jest?
+~ baby blues | depresja poporodowa | płacz po porodzie
+= Baby blues jest częsty i mija po kilku dniach. Jeśli trwa dłużej niż dwa tygodnie, może to być depresja. Porozmawiaj z położną lub lekarzem, to się dobrze leczy.
+> Porozmawiać z położną | i2
+# gesund.bund.de | https://gesund.bund.de/wochenbettdepression
+
+2163 Jak zapobiegać upadkom u starszych?
+~ upadki seniorów | babcia często upada | bezpieczny dom dla seniora
+= Usuń luźne dywany, kable i śliskie maty, zadbaj o światło i pewne buty. Pomagają uchwyty w łazience. Najlepiej chroni trening siły i równowagi.
+> Ćwiczyć równowagę | d2
+# gesund.bund.de | https://gesund.bund.de/stuerze-aeltere-menschen
+
+2164 Jak rozpoznać alergię na nikiel?
+~ swędzenie od kolczyków | wysypka od biżuterii | guzik od dżinsów alergia
+= Skóra swędzi i czerwienieje tam, gdzie jest biżuteria lub guzik, zwykle jeden do trzech dni później. Unikaj metalu, pewność da test skórny.
+> -
+# gesund.bund.de | https://gesund.bund.de/kontaktallergie
+
+2165 Czy drzemka w dzień jest dobra?
+~ ile powinna trwać drzemka | krótka drzemka | spanie po południu
+= Tak, jeśli jest krótka: około 20 do 30 minut i nie po 15. Inaczej wieczorem gorzej zaśniesz.
+> Krótka przerwa | d1
+# gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
+
+2172 Co robić przy oparzeniu?
+~ oparzyłem rękę | wrzątek na skórze | oparzenie pierwsza pomoc
+= Od razu chłodź chłodną wodą co najmniej 20 minut, nigdy lodem. Bez masła i mąki, nie przebijaj pęcherzy. Przy dużej powierzchni, na twarzy lub u małych dzieci 112.
+> -
+# Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
+
+2173 Co zrobić z małym skaleczeniem?
+~ skaleczyłem palec | krwawiące skaleczenie | mała rana
+= Opłucz czystą wodą, kilka minut uciskaj czystą ściereczką i naklej plaster. Jeśli rana się rozchodzi, jest głęboka lub coś w niej tkwi, idź do lekarza tego samego dnia. Pomyśl o tężcu.
+> Zmienić plaster | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Wunde
+
+2174 Co pomaga na pęcherze na stopach?
+~ pęcherz od butów | przebić pęcherz | odciski od chodzenia
+= Zostaw je zamknięte, skóra dobrze chroni ranę. Plaster na pęcherze zdejmuje nacisk. Zapobieganie: rozchodź buty i noś suche skarpety.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hautblase
+
+2175 Co pomaga na łupież?
+~ łuszcząca się skóra głowy | szampon przeciwłupieżowy | suchy łupież
+= Przy tłustym łupieżu szampon przeciwłupieżowy. Przy suchym lepiej łagodny, nawilżający szampon lub trochę oleju. Gdy skóra jest czerwona lub po tygodniach bez zmian, do dermatologa.
+> Szampon przeciwłupieżowy | d3
+# Wikipedia | https://de.wikipedia.org/wiki/Kopfschuppen
+
+2176 Co pomaga na spierzchnięte usta?
+~ suche usta | popękane usta | zajady
+= Tłusta pomadka bez zapachu, dużo pić i nie oblizywać, bo wysychają bardziej. Pęknięte kąciki, które się nie goją, pokaż lekarzowi.
+> Zadbać o usta | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Lippenpflegestift
+
+2177 Co pomaga na łamliwe paznokcie?
+~ paznokcie się łamią | słabe paznokcie | rozdwajające się paznokcie
+= Rękawiczki przy sprzątaniu, mało zmywacza i codziennie krem lub olejek, bo często winna jest woda i detergenty. Jeśli się nie poprawia, może to być choroba, zapytaj lekarza.
+> Nakremować paznokcie | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Onychorrhexis
+
+2268 Co robić po ugryzieniu psa lub kota?
+~ pies mnie ugryzł | kot mnie ugryzł | ugryzienie zwierzęcia
+= Od razu dokładnie umyj ranę wodą z mydłem, przykryj i idź do lekarza tego samego dnia, nawet gdy jest mała. Często się zakażają. Od razu pomyśl też o wściekliźnie, zwłaszcza za granicą.
+> -
+# gesund.bund.de | https://gesund.bund.de/tollwut
+
+2797 Co to jest dusznica bolesna?
+~ ból w klatce przy wysiłku | ucisk w klatce | angina pectoris
+= Napady bólu w okolicy serca, często przy wysiłku lub stresie, bo serce dostaje za mało tlenu. Nowy, bardzo silny lub w spoczynku: od razu 112. Poza tym szybko do lekarza.
+> Zbadać serce | i1
+# gesund.bund.de | https://gesund.bund.de/angina-pectoris
+
+2798 Jak rozpoznać niewydolność serca?
+~ słabe serce | woda w nogach | zadyszka na schodach
+= Częste są duszność, wyczerpanie i woda w nogach. Serce pompuje za mało krwi. Idź szybko do lekarza, przy nagłej duszności dzwoń pod 112.
+> Zbadać serce | i2
+# gesund.bund.de | https://gesund.bund.de/herzschwaeche
+
+2799 Co to jest migotanie przedsionków?
+~ nieregularne serce | migotanie | serce a ryzyko udaru
+= Serce bije nieregularnie i często za szybko. Zwykle nie jest to od razu groźne dla życia, ale zwiększa ryzyko udaru. Zbadaj to z EKG u lekarza.
+> Zbadać serce | i2
+# gesund.bund.de | https://gesund.bund.de/vorhofflimmern
+
+2800 Co to są zaburzenia rytmu serca?
+~ serce gubi uderzenie | arytmia | dodatkowe skurcze
+= Serce bije za szybko, za wolno lub nieregularnie. Często jest to niegroźne i nie zawsze trzeba leczyć, ale lekarz powinien sprawdzić. Przy omdleniu, bólu w klatce lub duszności: 112.
+> Zbadać serce | i3
+# gesund.bund.de | https://gesund.bund.de/herzrhythmusstoerung
+
+2801 Co to jest miażdżyca?
+~ zatkane tętnice | zwapnienie żył | blaszki w tętnicach
+= Na ścianach tętnic odkładają się złogi i krew gorzej płynie. Ryzyko to nadciśnienie, palenie, cukrzyca i cholesterol. Chronią ruch i niepalenie.
+> Zbadać krew | m12
+# gesund.bund.de | https://gesund.bund.de/arteriosklerose
+
+2802 Jak rozpoznać zatorowość płucną?
+~ zakrzep w płucu | nagła duszność | kaszel z krwią
+= Nagła duszność, ból przy oddychaniu, czasem kaszel z krwią lub omdlenie. To nagły wypadek: od razu 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/lungenembolie
+
+2803 Co to jest TIA?
+~ mini udar | krótki paraliż | przez chwilę nie mogłem mówić
+= Część mózgu przez chwilę dostaje za mało krwi: paraliż, zaburzenia wzroku lub mowy, które mijają. To i tak nagły przypadek, bo często potem przychodzi udar. Dzwoń od razu pod 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/transitorische-ischaemische-attacke-tia
+
+2804 Co to jest chromanie przestankowe?
+~ łydka boli przy chodzeniu | słabe krążenie w nogach | miażdżyca nóg
+= Do nóg płynie za mało krwi, dlatego łydka boli przy chodzeniu i trzeba stanąć. Idź z tym do lekarza. Pomaga trening chodzenia i niepalenie.
+> Zbadać nogi | i7
+# gesund.bund.de | https://gesund.bund.de/periphere-arterielle-verschlusskrankheit-pavk
+
+2805 Czy można umrzeć na złamane serce?
+~ zespół złamanego serca | serce po stresie | takotsubo
+= Zespół złamanego serca istnieje: po wielkim stresie mięsień serca nagle źle pracuje, głównie u kobiet po menopauzie. Czuje się jak zawał, więc od razu 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/broken-heart-syndrom
+
+2806 Jak rozpoznać wrzód żołądka?
+~ objawy wrzodów | czarny stolec | ból od wrzodów
+= Typowe są ból w górze brzucha, uczucie pełności i nudności. Często winne są bakterie lub leki przeciwbólowe. Idź do lekarza. Przy czarnym stolcu lub wymiotach z krwią od razu 112.
+> Zbadać żołądek | i2
+# gesund.bund.de | https://gesund.bund.de/magengeschwuer
+
+2807 Co to jest dyspepsja czynnościowa?
+~ nerwowy żołądek | drażliwy żołądek | szybko syty
+= Przez miesiące uczucie pełności, ból lub pieczenie w górze brzucha bez innej przyczyny. Ma to 10 do 15 procent dorosłych. Najpierw niech sprawdzi to lekarz.
+> Zbadać żołądek | i7
+# gesund.bund.de | https://gesund.bund.de/reizmagen-funktionelle-dyspepsie
+
+2808 Co to jest choroba Crohna?
+~ Crohn objawy | przewlekłe zapalenie jelit | biegunka od tygodni
+= Trwałe zapalenie jelit z bólem brzucha i biegunką rzutami. Nie da się wyleczyć, ale dobrze się leczy. Biegunka przez kilka tygodni to sprawa dla lekarza.
+> Zbadać jelita | i3
+# gesund.bund.de | https://gesund.bund.de/morbus-crohn
+
+2809 Co to jest wrzodziejące zapalenie jelita?
+~ colitis ulcerosa | krwawa biegunka | zapalenie jelita grubego
+= Trwałe zapalenie odbytnicy lub jelita grubego. W rzucie są skurcze i śluzowa, krwawa biegunka. Krew w stolcu zawsze pokaż lekarzowi.
+> Zbadać jelita | i1
+# gesund.bund.de | https://gesund.bund.de/colitis-ulcerosa
+
+2810 Co to jest zapalenie uchyłków?
+~ uchyłki jelita | ból po lewej na dole brzucha | zapalone uchyłki
+= Małe uwypuklenia ściany jelita są w stanie zapalnym. Typowe są ból po lewej na dole brzucha i gorączka. Idź do lekarza tego samego dnia. Bez zapalenia uchyłki są często niegroźne.
+> Zadzwonić do lekarza | i0
+# gesund.bund.de | https://gesund.bund.de/divertikulitis
+
+2811 Jak rozpoznać przepuklinę pachwinową?
+~ guz w pachwinie | wybrzuszenie przy kaszlu | przepuklina
+= Po wybrzuszeniu w pachwinie przy kaszlu lub dźwiganiu. Pokaż je lekarzowi. Gdy twardnieje i bardzo boli lub wymiotujesz, dzwoń pod 112.
+> Zbadać pachwinę | i5
+# gesund.bund.de | https://gesund.bund.de/hernien
+
+2812 Jak rozpoznać zapalenie trzustki?
+~ zapalona trzustka | silny ból w górze brzucha do pleców | ból trzustki
+= Nagły bardzo silny ból w górze brzucha, często aż do pleców. Częstą przyczyną są kamienie żółciowe lub dużo alkoholu. Leczy się to w szpitalu: 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/entzuendung-der-bauchspeicheldruese
+
+2813 Co pomaga na stłuszczenie wątroby?
+~ tłusta wątroba dieta | złe wyniki wątroby | wyleczyć stłuszczenie
+= Schudnąć, więcej się ruszać, zdrowiej jeść i najlepiej bez alkoholu. Długo nie daje objawów i może się cofnąć. Skontroluj wyniki wątroby u lekarza.
+> Skontrolować wątrobę | m6
+# gesund.bund.de | https://gesund.bund.de/nicht-alkoholische-fettleber
+
+2814 Jak można się zarazić WZW B?
+~ zakażenie żółtaczką typu B | WZW B seks | szczepionka WZW B
+= U nas głównie przez seks bez zabezpieczenia i krew. Chroni szczepionka, dostają ją niemowlęta. Wiele ostrych zakażeń mija samo.
+> Sprawdzić książeczkę szczepień | i14
+# gesund.bund.de | https://gesund.bund.de/hepatitis-b
+
+2815 Czy WZW C jest uleczalne?
+~ leczenie WZW C | WZW C zakażenie | żółtaczka typu C
+= Tak, ponad 95 procent wyzdrowieje dzięki lekom. Przenosi się głównie przez krew. Badanie krwi pokaże, czy je masz.
+> Zrobić badanie krwi | i14
+# gesund.bund.de | https://gesund.bund.de/hepatitis-c
+
+2816 Jak rozpoznać raka jelita grubego?
+~ krew w stolcu | objawy raka jelita | kolonoskopia
+= Możliwe znaki to krew w stolcu, zmieniony rytm wypróżnień i chudnięcie bez powodu. Może to być niegroźne, ale szybko sprawdź. Zapytaj o bezpłatne badania od 50 lat.
+> Umówić badanie jelita | i7
+# gesund.bund.de | https://gesund.bund.de/darmkrebs
+
+2817 Jak rozpoznać raka piersi?
+~ guzek w piersi | objawy raka piersi | samobadanie piersi
+= Zwracaj uwagę na guzki, wgłębienia, wciągnięty sutek lub zmienioną skórę. Większość guzków jest łagodna, ale od razu zadzwoń do lekarza. Wykryty wcześnie często daje się wyleczyć.
+> Zadzwonić do ginekologa | i1
+# gesund.bund.de | https://gesund.bund.de/brustkrebs
+
+2818 Jak rozpoznać raka prostaty?
+~ badanie PSA | badanie prostaty | objawy prostaty
+= Na początku zwykle nic nie czuć. Zapytaj lekarza o badania od 45 lub 50 lat. Wcześniej omów zalety i wady testu PSA.
+> Umówić badanie prostaty | m12
+# gesund.bund.de | https://gesund.bund.de/prostatakrebs
+
+2819 Jak rozpoznać czerniaka?
+~ niebezpieczny pieprzyk | czarny rak skóry | pieprzyk się zmienia
+= Zasada ABCDE: asymetryczny, nierówny brzeg, kilka kolorów, ponad pięć milimetrów lub zmienia się. Jeśli coś pasuje, szybko pokaż to dermatologowi.
+> Zadzwonić do dermatologa | i2
+# gesund.bund.de | https://gesund.bund.de/schwarzer-hautkrebs
+
+2820 Co to jest biały rak skóry?
+~ rak skóry nieczerniakowy | szorstka plama na twarzy | ranka się nie goi
+= Nowotwory skóry, zwykle od dużej ilości słońca, często na twarzy. Szorstkie miejsce lub rankę, która tygodniami się nie goi, pokaż dermatologowi. Wcześnie wykryty dobrze się leczy.
+> Zadzwonić do dermatologa | i5
+# gesund.bund.de | https://gesund.bund.de/weisser-hautkrebs
+
+2821 Jak rozpoznać raka płuc?
+~ objawy raka płuc | kaszel od tygodni | krew przy kaszlu
+= Wcześnie często nic nie czuć. Kaszel, który trwa tygodniami lub się zmienia, krew przy kaszlu i chudnięcie szybko do lekarza. Niepalenie najbardziej obniża ryzyko.
+> Zbadać płuca | i1
+# gesund.bund.de | https://gesund.bund.de/lungenkrebs
+
+2822 Jak chronić się przed rakiem szyjki macicy?
+~ szczepienie HPV | cytologia | badanie szyjki macicy
+= Szczepienie HPV zaleca się dziewczynkom i chłopcom od około 9 lat. Chodź też na cytologię lub test HPV, jak często, zależy od wieku i kraju.
+> Umówić cytologię | m12
+# gesund.bund.de | https://gesund.bund.de/gebaermutterhalskrebs
+
+2823 Jak rozpoznać raka jądra?
+~ guzek w jądrze | twarde jądro | spuchnięte jądro
+= Po stwardnieniu lub powiększeniu jądra, zwykle bez bólu. Od razu idź do urologa, szanse wyleczenia są bardzo dobre. Przy nagłym silnym bólu od razu na SOR.
+> Zadzwonić do urologa | i1
+# gesund.bund.de | https://gesund.bund.de/hodenkrebs
+
+2824 Często chodzę w nocy do toalety, dlaczego?
+~ nocne sikanie | powiększona prostata | wstawanie w nocy na siku
+= U mężczyzn od 50 lat to często łagodnie powiększona prostata. Możliwe też dużo picia wieczorem, cukrzyca lub słaby pęcherz. Sprawdź to u lekarza.
+> Umówić lekarza | i7
+# gesund.bund.de | https://gesund.bund.de/prostatahyperplasie-gutartig
+
+2825 Co pomaga na nietrzymanie moczu?
+~ słaby pęcherz | popuszczanie przy śmiechu | trening pęcherza
+= Trening dna miednicy i pęcherza pomaga wielu osobom, chudnięcie też. Porozmawiaj otwarcie z lekarzem, szanse na poprawę są dobre.
+> Ćwiczyć mięśnie dna miednicy | d1
+# gesund.bund.de | https://gesund.bund.de/inkontinenz-und-blasenschwaeche
+
+2826 Po czym poznać, że nerki są chore?
+~ objawy chorych nerek | słabe nerki | wyniki nerek
+= Na początku nic nie czuć. Przy cukrzycy lub nadciśnieniu regularnie badaj krew i mocz, bo to najczęstsze przyczyny.
+> Zbadać nerki | m12
+# gesund.bund.de | https://gesund.bund.de/chronische-nierenerkrankung
+
+2827 Jaka jest różnica między cukrzycą typu 1 i typu 2?
+~ cukrzyca typu 1 | cukrzyca typu 2 | rodzaje cukrzycy
+= W typie 1 organizm prawie nie wytwarza insuliny, trzeba ją codziennie wstrzykiwać. W typie 2 insulina działa gorzej, często najpierw pomagają ruch, chudnięcie i tabletki.
+> -
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-1
+
+2828 Co to jest cukrzyca ciążowa?
+~ cukier w ciąży | test obciążenia glukozą | wysoki cukier w ciąży
+= Podwyższony cukier we krwi w ciąży. Badanie robi się zwykle między 24. a 28. tygodniem. Zwykle wystarczy zmienić dietę i prawie wszystko przebiega normalnie.
+> Umówić test cukru | i14
+# gesund.bund.de | https://gesund.bund.de/schwangerschaftsdiabetes
+
+2829 Jak dbać o stopy przy cukrzycy?
+~ stopa cukrzycowa | pielęgnacja stóp cukrzyca | rana na stopie cukrzyca
+= Oglądaj je codziennie, także podeszwy, kremuj i noś wygodne buty. Każdą ranę od razu pokaż lekarzowi, przy cukrzycy źle się goi.
+> Obejrzeć stopy | d1
+# gesund.bund.de | https://gesund.bund.de/diabetischer-fuss
+
+2830 Od kiedy ma się niedowagę?
+~ za niskie BMI | jestem za chudy | za mała waga
+= U dorosłych przy BMI poniżej 18,5. Jeśli czujesz się dobrze, często nie jest to problem. Gdy chudniesz bez powodu, idź do lekarza.
+> Sprawdzić wagę | i7
+# gesund.bund.de | https://gesund.bund.de/untergewicht
+
+2831 Co to jest reumatyzm?
+~ reumatoidalne zapalenie stawów | sztywne palce rano | zapalenie stawów
+= Zwykle chodzi o reumatoidalne zapalenie stawów: kilka stawów jest trwale zapalonych, rano często sztywnych. Da się leczyć, ale nie wyleczyć. Im wcześniej do lekarza, tym lepiej.
+> Zbadać stawy | i7
+# gesund.bund.de | https://gesund.bund.de/rheumatoide-arthritis
+
+2832 Co to jest fibromialgia?
+~ ból całego ciała | fibromialgia objawy | przewlekły ból mięśni
+= Trwała choroba bólowa mięśni, stawów i skóry, często ze zmęczeniem i złym snem. Co pomaga, jest różne, często dobrze robi lekki ruch. Poradź się lekarza.
+> Umówić lekarza | i7
+# gesund.bund.de | https://gesund.bund.de/fibromyalgie
+
+2833 Jak rozpoznać zerwanie więzadła krzyżowego?
+~ zerwane więzadło | coś strzeliło w kolanie | niestabilne kolano
+= Często słychać trzask przy skręcie, kolano puchnie i jest chwiejne. Chłodź, trzymaj wysoko i daj zbadać. Nie każde zerwanie trzeba operować.
+> Zbadać kolano | i1
+# gesund.bund.de | https://gesund.bund.de/kreuzbandriss
+
+2834 Jak rozpoznać pękniętą łąkotkę?
+~ uszkodzona łąkotka | nie mogę wyprostować kolana | ból z boku kolana
+= Ból po wewnętrznej lub zewnętrznej stronie kolana, czasem nie da się go do końca wyprostować. Zbadaj to u lekarza. Niektóre pęknięcia goją się bez operacji, na przykład z ortezą.
+> Zbadać kolano | i2
+# gesund.bund.de | https://gesund.bund.de/meniskusriss
+
+2835 Co to jest torbiel Bakera?
+~ guz za kolanem | opuchlizna pod kolanem | płyn za kolanem
+= Za kolanem zbiera się płyn i napina. Często kolano jest uszkodzone. Zwykle znika sama. Gdy łydka nagle puchnie i boli, od razu do lekarza, to może być zakrzepica.
+> Zbadać kolano | i7
+# gesund.bund.de | https://gesund.bund.de/bakerzyste
+
+2836 Co to jest zamrożony bark?
+~ sztywny bark | bark się nie rusza
+= Bark najpierw boli, a potem przez miesiące sztywnieje. Zwykle mija sam, ale może to długo trwać. Pomóc mogą leki przeciwbólowe i fizjoterapia, zapytaj lekarza.
+> Zbadać bark | i7
+# gesund.bund.de | https://gesund.bund.de/schultersteife
+
+2837 Co robić przy złamaniu kości?
+~ złamana ręka | złamana noga | złamanie pierwsza pomoc
+= Nie ruszaj, ułóż tak, jak najmniej boli, i chłodź. Otwartą ranę przykryj jałowo i niczego nie wpychaj. Przy nodze, biodrze, plecach lub otwartym złamaniu 112.
+> -
+# DRK | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/knochenbruch/
+
+2838 Co to jest stenoza kręgosłupa?
+~ zwężony kanał kręgowy | ból pleców przy chodzeniu | ucisk nerwów w plecach
+= Kanał kręgowy jest zwężony i uciska nerwy. Bolą przez to plecy i nogi. Często pomagają ruch, fizjoterapia i leki. Przy paraliżu lub utracie kontroli nad pęcherzem lub jelitami: 112.
+> Zbadać plecy | i7
+# gesund.bund.de | https://gesund.bund.de/spinalkanalstenose

@@ -969,3 +969,483 @@
 = Başta dişte beyaz ya da kahverengi lekelerden, sonra delik veya ağrıdan. Erken fark edilirse çoğu zaman hâlâ durdurulabilir.
 > Diş kontrolü | m6
 # gesund.bund.de | https://gesund.bund.de/karies
+
+2130 Gözüme bir şey kaçtı, ne yapmalıyım?
+~ gözüme toz kaçtı | gözde kirpik | göze yabancı cisim
+= Ovma. Çok göz kırp ya da temiz suyla yıka. Çıkmazsa göz doktoruna git. Göze temizlik maddesi kaçtıysa uzun süre yıka ve hemen yardım al.
+> -
+# gesund.bund.de | https://gesund.bund.de/kleine-fremdkoerper-im-auge
+
+2131 Diz ağrısına ne iyi gelir?
+~ dizim ağrıyor | ağrıyan diz | diz egzersizleri
+= Dizini kısa süre dinlendir, sonra uyluk ve kalça için düzenli egzersiz yap. Çoğu zaman sadece fazla yüklenmiştir. Şiş, kilitli ya da oynaksa baktır.
+> Diz egzersizi yap | d2
+# gesund.bund.de | https://gesund.bund.de/vorderer-knieschmerz
+
+2132 Varise ne iyi gelir?
+~ bacakta kılcal damar | bacakta kalın damar | ağır bacaklar
+= Çok yürü, bacaklarını yukarı kaldır, uzun süre ayakta durma ya da oturma. Kılcal damarlar zararsızdır. Bir bacak sıcak, kırmızı ve şiş olursa hemen doktora git.
+> Bacaklarını hareket ettir | d1
+# gesund.bund.de | https://gesund.bund.de/krampfadern
+
+2133 Baldır krampına ne iyi gelir?
+~ bacağıma kramp girdi | gece krampı | kas krampı
+= Ger: ayak ucunu kendine çek ya da yere sert bas. Masaj ve yeterince su içmek de yardımcı olur. Çok sık oluyorsa baktır.
+> Baldırlarını ger | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Muskelkrampf
+
+2134 Hangi yiyeceklerde çok magnezyum var?
+~ magnezyum içeren besinler | magnezyum zengini yiyecek | magnezyum hapı gerekli mi
+= Kuruyemiş, tam tahıl, fasulye ve bezelye, ıspanak ve susam gibi tohumlar. Normal beslenme genelde yeter, hap neredeyse kimseye gerekmez.
+> -
+# gesund.bund.de | https://gesund.bund.de/magnesiummangel
+
+2135 Panik atakta ne yardımcı olur?
+~ panik atak geçiriyorum | kaygı krizi | paniği yatıştırma
+= Kendiliğinden geçer. Nefesini aldığından daha uzun sürede yavaşça ver ve ayaklarını yerde hisset. Tekrarlarsa terapi çok yardımcı olur.
+> -
+# gesund.bund.de | https://gesund.bund.de/mit-angst-umgehen
+
+2136 Yasla nasıl başa çıkarım?
+~ yakınım öldü | ölüm acısı | ölen annemi özlüyorum
+= Üzülmek doğaldır ve belli bir sonu yoktur. Yine de insanlarla görüş ve iyi gelen küçük şeyler yap. Uzun süre hafiflemezse yas danışmanlığı ya da terapi yardımcı olur.
+> Kendin için iyi bir şey yap | d7
+# gesund.bund.de | https://gesund.bund.de/mit-trauer-umgehen
+
+2137 Hangi yiyecekler sık alerji yapar?
+~ gıda alerjisi | en sık alerjenler | yemeğe alerji
+= Çocuklarda en çok kuruyemiş, inek sütü, soya, buğday ve yumurta. Yemek ve şikâyet günlüğü bulmana yardımcı olur. Boğaz şişer ya da nefes daralırsa hemen 112.
+> Yemek günlüğü tut | d1
+# gesund.bund.de | https://gesund.bund.de/nahrungsmittelallergie
+
+2138 Kemik erimesini nasıl önlerim?
+~ güçlü kemikler | osteoporoz | kemik için kalsiyum
+= Çok hareket et, süt ürünleri ve yeşil sebze gibi kalsiyumlu ye ve sık sık gün ışığına çık. Kadınlarda kemik kaybı 50 yaş civarında hızlanır.
+> Güç egzersizi yap | d3
+# gesund.bund.de | https://gesund.bund.de/osteoporose
+
+2139 Parkinson nasıl anlaşılır?
+~ parkinson belirtileri | ellerim titriyor | dinlenirken titreme
+= Çoğu zaman hareketle azalan dinlenme titremesi, yavaş hareketler ve küçük adımlardan. Titremenin birçok nedeni var, doktora göster.
+> Titremeyi baktır | i14
+# gesund.bund.de | https://gesund.bund.de/parkinson-erkrankung
+
+2140 Bunama nasıl anlaşılır?
+~ demans belirtileri | alzheimer başlangıcı | babam her şeyi unutuyor
+= Genelde yeni olanlar unutulur, eskiler ise hâlâ hatırlanır. Kelime bulma ve yön sorunları eklenir. İlk adım aile hekimidir.
+> Aile hekiminden randevu al | i14
+# gesund.bund.de | https://gesund.bund.de/alzheimer-demenz
+
+2141 Adet öncesi sendromuna ne iyi gelir?
+~ PMS | regl öncesi sinirlilik | regl öncesi şikâyetler
+= Rahatlamak ve hareket etmek birçok kişiye iyi gelir. Günlük tutmak düzeni gösterir: şikâyetler regl öncesi birkaç gün ile iki hafta arasında gelir. Çok zorluyorsa doktorla konuş.
+> Şikâyetleri not et | d1
+# gesund.bund.de | https://gesund.bund.de/praemenstruelles-syndrom-pms
+
+2142 Mantar hastalığına ciltte ne iyi gelir?
+~ ciltte halka şeklinde leke | cilt mantarı
+= Eczaneden mantar kremi. Cilt iyi görünse bile bir hafta daha sür. Kuru tut ve havlunu paylaşma.
+> Mantar kremi sür | d1
+# gesund.bund.de | https://gesund.bund.de/ringelflechte-tinea-corporis
+
+2143 Rozasea neyle kötüleşir?
+~ kırmızı yüz | gül hastalığı | şarapla kızaran yanaklar
+= Çoğu zaman alkol, sıcak içecek, acı yemek, güneş ve aşırı sıcak ya da soğukla. Güneş koruyucu ve sabunsuz yumuşak temizlik yardımcı olur.
+> Güneş kremi sür | d1
+# gesund.bund.de | https://gesund.bund.de/rosazea
+
+2144 Salmonella ne kadar sürer?
+~ salmonella enfeksiyonu | salmonella bulaşıcı mı | salmonella zehirlenmesi
+= Genelde yalnızca birkaç gün. Çok içmek önemli. Yaklaşık dört hafta daha bulaştırabilirsin, o yüzden ellerini iyi yıka. Kan, yüksek ateş ya da halsizlikte doktora git.
+> -
+# gesund.bund.de | https://gesund.bund.de/salmonellose
+
+2145 Hipertiroidi nasıl anlaşılır?
+~ tiroit hızlı çalışıyor | guatr ve zayıflama | hipertiroidi belirtileri
+= Tipik olan kilo kaybı, terleme, sinirlilik ve çarpıntıdır. Doktorda yapılan kan testi netleştirir.
+> Kan testi yaptır | i14
+# gesund.bund.de | https://gesund.bund.de/schilddruesenueberfunktion
+
+2146 Hipotiroidi nasıl anlaşılır?
+~ tiroit yavaş çalışıyor | tiroit ve yorgunluk | hipotiroidi belirtileri
+= Çoğu zaman yorgunluk, isteksizlik, yavaş nabız ve kabızlıktan. Kan testi kesin gösterir, günde bir tabletle tedavi edilir.
+> Tiroit testi yaptır | m12
+# gesund.bund.de | https://gesund.bund.de/schilddruesenunterfunktion
+
+2147 Sedef hastalığı bulaşıcı mı?
+~ sedef bulaşır mı | ciltte pullu lekeler | sedef bakımı
+= Hayır. Alevlenerek gelen bir cilt iltihabıdır. Günlük hayatta yağlı kremler yardımcı olur, cildiyecinin iyi ilaçları vardır.
+> Cildine krem sür | d1
+# gesund.bund.de | https://gesund.bund.de/schuppenflechte-psoriasis
+
+2148 Gerilim tipi baş ağrısına ne iyi gelir?
+~ stresten baş ağrısı | başta basınç | gerginlikten baş ağrısı
+= Temiz havada yürüyüş, şakaklara nane yağı ve rahatlamak. Ağrı kesici ayda en çok birkaç gün. Dayanıklılık sporu önler.
+> Kısa süre dışarı çık | d1
+# gesund.bund.de | https://gesund.bund.de/spannungskopfschmerzen
+
+2149 Hamilelikte kedi kumu tehlikeli mi?
+~ hamile ve kedi | hamilelikte toksoplazma | hamileyken kedi tuvaleti
+= Evet, toksoplazma yüzünden. Kumu her gün başkası temizlesin, bahçe ve kediden sonra ellerini yıka ve çiğ et yeme. Kedi evde kalabilir.
+> -
+# gesund.bund.de | https://gesund.bund.de/toxoplasmose
+
+2150 Damar iltihabında ne yapılır?
+~ flebit | kırmızı ağrılı damar | toplardamar iltihabı
+= Yakında bir doktora göster, arkasında pıhtı olabilir. Şikâyetler genelde birkaç günde azalır. Şiş baldır ya da nefes darlığında hemen 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/venenentzuendung
+
+2151 B12 eksikliği nasıl anlaşılır?
+~ B12 vitamini düşük | vegan B12 | el karıncalanması vitamin
+= Yorgunluk, solgunluk ya da el ve ayakta karıncalanmadan. Vegan beslenen ayrıca B12 almalıdır. Değeri kan testi gösterir.
+> B12 vitamini al | d1
+# gesund.bund.de | https://gesund.bund.de/vitamin-b-mangel
+
+2152 Yirmilik dişler çekilmeli mi?
+~ yirmi yaş dişi | yirmilik diş çekimi sonrası | yirmilik diş ağrısı
+= Her zaman değil. Rahatsız etmiyor ve diğer dişlere zarar vermiyorsa kalabilir. Çekimden sonra soğut, yumuşak ye ve birkaç gün sigara içme.
+> Diş hekimine sor | i14
+# gesund.bund.de | https://gesund.bund.de/weisheitszaehne
+
+2153 Bebeğin pişiğine ne iyi gelir?
+~ pişik | bebek poposu kızarık | bez dermatiti
+= Sık bez değiştir, ılık suyla temizle, cildi havalandır ve çinkolu krem sür. Bir iki haftada geçmez ya da sulanırsa çocuk doktoruna git.
+> Bezi daha sık değiştir | d1
+# gesund.bund.de | https://gesund.bund.de/windeldermatitis
+
+2154 Menopoz ne zaman başlar?
+~ menopoz yaşı | ateş basması | son adet
+= Değişimler genelde kırklı yaşlarda başlar. Son adet ortalama 51 yaşında olur. Ateş basması ve kötü uyku sık görülür ve tedavi edilebilir.
+> -
+# gesund.bund.de | https://gesund.bund.de/wechseljahre
+
+2155 Diş eti kanamasına ne iyi gelir?
+~ diş etim kanıyor | diş eti iltihabı | fırçalarken kan
+= İyi fırçalamaya devam et ve her gün diş ipi ya da ara yüz fırçası kullan, çünkü sebep genelde plaktır. İki haftadan uzun kanarsa diş hekimine git.
+> Diş ipi kullan | d1
+# gesund.bund.de | https://gesund.bund.de/zahnfleischentzuendung-parodontitis
+
+2161 Dişler nasıl doğru fırçalanır?
+~ diş kaç dakika fırçalanır | günde kaç kez diş fırçalanır | fırçalama tekniği
+= Günde iki kez florürlü macunla yaklaşık iki dakika: önce çiğneme yüzeyi, sonra dış, sonra iç. Günde bir kez diş ipi.
+> Dişlerini fırçala | d1
+# gesund.bund.de | https://gesund.bund.de/zahnvorsorge-mundhygiene
+
+2162 Doğumdan sonra çok üzgünüm, bu nedir?
+~ doğum sonrası hüzün | lohusa depresyonu | doğum sonrası ağlama
+= Lohusa hüznü sık görülür ve birkaç günde geçer. İki haftadan uzun sürerse depresyon olabilir. Ebe ya da doktorla konuş, iyi tedavi edilir.
+> Ebeyle konuş | i2
+# gesund.bund.de | https://gesund.bund.de/wochenbettdepression
+
+2163 Yaşlılıkta düşmeler nasıl önlenir?
+~ yaşlılarda düşme | ninem sık düşüyor | yaşlı için güvenli ev
+= Gevşek halı, kablo ve kaygan paspasları kaldır, iyi ışık ve sağlam ayakkabı kullan. Banyoda tutamak yardımcı olur. En iyi koruma güç ve denge çalışmasıdır.
+> Denge çalış | d2
+# gesund.bund.de | https://gesund.bund.de/stuerze-aeltere-menschen
+
+2164 Nikel alerjisi nasıl anlaşılır?
+~ küpe kaşındırıyor | takıdan kızarıklık | kot düğmesi alerjisi
+= Takının ya da düğmenin değdiği yer kaşınır ve kızarır, genelde bir ila üç gün sonra. Metalden kaçın, cilt testi kesinleştirir.
+> -
+# gesund.bund.de | https://gesund.bund.de/kontaktallergie
+
+2165 Öğle uykusu iyi mi?
+~ şekerleme ne kadar sürmeli | kısa uyku | öğleden sonra uyumak
+= Evet, kısaysa: yaklaşık 20 ila 30 dakika ve saat 15'ten sonra değil. Yoksa akşam daha zor uyursun.
+> Kısa mola ver | d1
+# gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
+
+2172 Yanıkta ne yapılır?
+~ elimi yaktım | cilde kaynar su döküldü | yanık ilk yardım
+= Hemen en az 20 dakika serin suyla soğut, asla buzla değil. Tereyağı ve un sürme, kabarcıkları patlatma. Geniş alanda, yüzde ya da küçük çocukta 112.
+> -
+# Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
+
+2173 Küçük bir kesikte ne yapılır?
+~ parmağımı kestim | kanayan kesik | küçük yara
+= Temiz suyla yıka, temiz bezle birkaç dakika bastır ve yara bandı yapıştır. Açık duruyorsa, derinse ya da içinde bir şey varsa aynı gün doktora git. Tetanosu düşün.
+> Yara bandını değiştir | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Wunde
+
+2174 Ayaktaki su toplamasına ne iyi gelir?
+~ ayakkabı vurdu | su toplayan yer patlatılır mı | yürürken su topladı
+= Kapalı bırak, üstündeki deri yarayı iyi korur. Su toplama bandı baskıyı azaltır. Önlemek için ayakkabıyı alıştırarak giy ve kuru çorap kullan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hautblase
+
+2175 Kepeğe ne iyi gelir?
+~ saçta kepek | kepek şampuanı | kuru kepek
+= Yağlı kepekte kepek şampuanı. Kuru kepekte yumuşak, besleyici şampuan ya da biraz yağ daha iyi. Saç derisi kızarıksa ya da haftalarca geçmezse cildiyeye git.
+> Kepek şampuanı kullan | d3
+# Wikipedia | https://de.wikipedia.org/wiki/Kopfschuppen
+
+2176 Çatlak dudağa ne iyi gelir?
+~ kuru dudak | dudak çatlaması | ağız kenarı yarası
+= Kokusuz yağlı dudak kremi, çok su içmek ve yalamamak, çünkü yalamak daha çok kurutur. İyileşmeyen ağız kenarı çatlağını doktora göster.
+> Dudak bakımı yap | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Lippenpflegestift
+
+2177 Kırılan tırnağa ne iyi gelir?
+~ tırnaklarım kırılıyor | zayıf tırnak | tırnak soyulması
+= Temizlikte eldiven, az aseton ve her gün krem ya da yağ, çünkü sebep çoğu zaman su ve temizlik maddesidir. Düzelmezse bir hastalık olabilir, doktora sor.
+> Tırnaklara krem sür | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Onychorrhexis
+
+2268 Köpek ya da kedi ısırığında ne yapılır?
+~ köpek ısırdı | kedi ısırdı | hayvan ısırığı
+= Yarayı hemen su ve sabunla iyice yıka, kapat ve küçük bile olsa aynı gün doktora git. Isırıklar sık iltihaplanır. Türkiye'de ve yurt dışında hemen kuduzu düşün.
+> -
+# gesund.bund.de | https://gesund.bund.de/tollwut
+
+2797 Anjina pektoris nedir?
+~ eforda göğüs ağrısı | göğüste baskı | kalp spazmı
+= Kalbe az oksijen gittiği için çoğu zaman efor ya da streste gelen ağrı atakları. Yeni, çok şiddetli ya da dinlenirken ise hemen 112. Yoksa yakında doktora git.
+> Kalbini kontrol ettir | i1
+# gesund.bund.de | https://gesund.bund.de/angina-pectoris
+
+2798 Kalp yetmezliği nasıl anlaşılır?
+~ zayıf kalp | bacaklarda su | merdivende nefes darlığı
+= Sık görülenler nefes darlığı, bitkinlik ve bacaklarda sudur. Kalp az kan pompalar. Yakında doktora git, ani nefes darlığında 112'yi ara.
+> Kalbini kontrol ettir | i2
+# gesund.bund.de | https://gesund.bund.de/herzschwaeche
+
+2799 Atriyal fibrilasyon nedir?
+~ düzensiz kalp atışı | kalp titremesi | kalp ve inme riski
+= Kalp düzensiz ve çoğu zaman çok hızlı atar. Genelde hemen hayati tehlike değildir ama inme riskini artırır. EKG ile doktora kontrol ettir.
+> Kalbini kontrol ettir | i2
+# gesund.bund.de | https://gesund.bund.de/vorhofflimmern
+
+2800 Kalp ritim bozukluğu nedir?
+~ kalp atlıyor | aritmi | tekleme
+= Kalp çok hızlı, çok yavaş ya da düzensiz atar. Çoğu zaman zararsızdır ve her zaman tedavi gerekmez, ama doktor bakmalı. Bayılma, göğüs ağrısı ya da nefes darlığında 112.
+> Kalbini kontrol ettir | i3
+# gesund.bund.de | https://gesund.bund.de/herzrhythmusstoerung
+
+2801 Damar sertliği nedir?
+~ tıkalı damarlar | ateroskleroz | damarda plak
+= Atardamar duvarlarında birikim olur ve kan daha kötü akar. Riskler tansiyon, sigara, diyabet ve yüksek kolesteroldür. Hareket ve sigarasız yaşam korur.
+> Kan değerlerini kontrol ettir | m12
+# gesund.bund.de | https://gesund.bund.de/arteriosklerose
+
+2802 Akciğer embolisi nasıl anlaşılır?
+~ akciğerde pıhtı | ani nefes darlığı | kanlı öksürük
+= Ani nefes darlığı, nefes alırken ağrı, bazen kanlı öksürük ya da bayılma. Bu acildir: hemen 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/lungenembolie
+
+2803 TİA nedir?
+~ küçük inme | kısa süreli felç | bir an konuşamadım
+= Beynin bir kısmı kısa süre az kan alır: geçen felç, görme ya da konuşma bozukluğu. Yine de acildir, çünkü ardından sık sık inme gelir. Hemen 112'yi ara.
+> -
+# gesund.bund.de | https://gesund.bund.de/transitorische-ischaemische-attacke-tia
+
+2804 Vitrin hastalığı nedir?
+~ yürürken baldır ağrısı | bacaklarda kötü dolaşım | periferik damar hastalığı
+= Bacaklara az kan gider, bu yüzden yürürken baldır ağrır ve durmak gerekir. Doktora git. Yürüyüş antrenmanı ve sigarayı bırakmak yardımcı olur.
+> Bacaklarını kontrol ettir | i7
+# gesund.bund.de | https://gesund.bund.de/periphere-arterielle-verschlusskrankheit-pavk
+
+2805 Kırık kalpten ölünür mü?
+~ kırık kalp sendromu | üzüntüden kalp | takotsubo
+= Kırık kalp sendromu gerçektir: büyük stresten sonra kalp kası aniden bozulur, en çok menopoz sonrası kadınlarda. Kalp krizi gibi hissedilir, o yüzden hemen 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/broken-heart-syndrom
+
+2806 Mide ülseri nasıl anlaşılır?
+~ ülser belirtileri | siyah dışkı | ülser ağrısı
+= Tipik olan üst karın ağrısı, doluluk ve bulantıdır. Sebep çoğu zaman bakteri ya da ağrı kesicidir. Doktora git. Siyah dışkı ya da kan kusmada hemen 112.
+> Mideni kontrol ettir | i2
+# gesund.bund.de | https://gesund.bund.de/magengeschwuer
+
+2807 Hassas mide nedir?
+~ sinirsel mide | fonksiyonel dispepsi | çabuk doyma
+= Aylarca süren doluluk, üst karında ağrı ya da yanma; başka neden bulunmaz. Yetişkinlerin yüzde 10 ila 15'inde vardır. Önce doktora kontrol ettir.
+> Mideni kontrol ettir | i7
+# gesund.bund.de | https://gesund.bund.de/reizmagen-funktionelle-dyspepsie
+
+2808 Crohn hastalığı nedir?
+~ crohn belirtileri | kronik bağırsak iltihabı | haftalardır ishal
+= Ataklarla gelen karın ağrısı ve ishalli kalıcı bağırsak iltihabı. Tamamen geçmez ama iyi tedavi edilir. Haftalarca süren ishalde doktora git.
+> Bağırsağını kontrol ettir | i3
+# gesund.bund.de | https://gesund.bund.de/morbus-crohn
+
+2809 Ülseratif kolit nedir?
+~ kolit belirtileri | kanlı ishal | kalın bağırsak iltihabı
+= Kalın bağırsağın son kısmında ya da tamamında kalıcı iltihap. Atakta kramp ve sümüksü, kanlı ishal olur. Dışkıda kanı mutlaka doktora göster.
+> Bağırsağını kontrol ettir | i1
+# gesund.bund.de | https://gesund.bund.de/colitis-ulcerosa
+
+2810 Divertikülit nedir?
+~ bağırsak keseciği iltihabı | sol alt karın ağrısı | divertikül
+= Bağırsak duvarındaki küçük keseler iltihaplanmıştır. Tipik olan sol alt karın ağrısı ve ateştir. Aynı gün doktora git. İltihapsız olanlar çoğu zaman zararsızdır.
+> Doktoru ara | i0
+# gesund.bund.de | https://gesund.bund.de/divertikulitis
+
+2811 Kasık fıtığı nasıl anlaşılır?
+~ kasıkta şişlik | öksürünce şişlik | kasık yumrusu
+= Öksürünce ya da ağır kaldırınca kasıkta çıkan şişlikten. Doktora göster. Sertleşir, çok ağrır ya da kusarsan 112'yi ara.
+> Kasığını kontrol ettir | i5
+# gesund.bund.de | https://gesund.bund.de/hernien
+
+2812 Pankreas iltihabı nasıl anlaşılır?
+~ pankreatit | üst karından sırta ağrı | pankreas ağrısı
+= Üst karında aniden başlayan, çoğu zaman sırta vuran çok şiddetli ağrı. Sebep sık sık safra taşı ya da çok alkoldür. Hastanede tedavi edilir: 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/entzuendung-der-bauchspeicheldruese
+
+2813 Karaciğer yağlanmasına ne iyi gelir?
+~ yağlı karaciğer diyeti | karaciğer değerleri yüksek | karaciğer yağlanması geçer mi
+= Kilo ver, daha çok hareket et, daha sağlıklı ye ve en iyisi alkol içme. Uzun süre belirti vermez ve gerileyebilir. Karaciğer değerlerini doktora kontrol ettir.
+> Karaciğer değerlerini kontrol ettir | m6
+# gesund.bund.de | https://gesund.bund.de/nicht-alkoholische-fettleber
+
+2814 Hepatit B nasıl bulaşır?
+~ hepatit B bulaşma | hepatit B cinsel yolla | hepatit B aşısı
+= En çok korunmasız cinsel ilişki ve kan yoluyla. Aşı korur, bebeklere yapılır. Birçok akut enfeksiyon kendiliğinden geçer.
+> Aşı kartını kontrol et | i14
+# gesund.bund.de | https://gesund.bund.de/hepatitis-b
+
+2815 Hepatit C iyileşir mi?
+~ hepatit C tedavisi | hepatit C bulaşma | hepatit C geçer mi
+= Evet, yüzde 95'ten fazlası ilaçla iyileşir. En çok kan yoluyla bulaşır. Olup olmadığını kan testi gösterir.
+> Kan testi yaptır | i14
+# gesund.bund.de | https://gesund.bund.de/hepatitis-c
+
+2816 Bağırsak kanseri nasıl anlaşılır?
+~ dışkıda kan | kolon kanseri belirtileri | bağırsak taraması
+= Olası işaretler dışkıda kan, değişen tuvalet düzeni ve istemeden kilo kaybıdır. Zararsız olabilir ama yakında baktır. 50 yaşından itibaren ücretsiz taramayı sor.
+> Tarama randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/darmkrebs
+
+2817 Meme kanseri nasıl anlaşılır?
+~ memede kitle | meme kanseri belirtileri | kendi kendine meme muayenesi
+= Kitle, çukur, içe çekilmiş meme ucu ya da değişen cilde dikkat et. Kitlelerin çoğu iyi huyludur ama hemen doktoru ara. Erken bulunursa çoğu zaman iyileşir.
+> Kadın doğum doktorunu ara | i1
+# gesund.bund.de | https://gesund.bund.de/brustkrebs
+
+2818 Prostat kanseri nasıl anlaşılır?
+~ PSA testi | prostat kontrolü | prostat belirtileri
+= Başta genelde hiçbir şey fark edilmez. 45 ya da 50 yaşından itibaren kontrolü doktora sor. PSA testinin artı ve eksilerini önceden konuş.
+> Prostat kontrolü planla | m12
+# gesund.bund.de | https://gesund.bund.de/prostatakrebs
+
+2819 Kara cilt kanseri nasıl anlaşılır?
+~ tehlikeli ben | melanom | değişen ben
+= ABCDE kuralı: asimetrik, sınırı belirsiz, birkaç renkli, beş milimetreden büyük ya da değişiyor. Biri uyuyorsa yakında cildiyeye göster.
+> Cildiyeyi ara | i2
+# gesund.bund.de | https://gesund.bund.de/schwarzer-hautkrebs
+
+2820 Beyaz cilt kanseri nedir?
+~ melanom dışı cilt kanseri | yüzde pürüzlü leke | iyileşmeyen yara
+= Genelde çok güneşten olan, sık sık yüzde görülen cilt tümörleri. Haftalarca iyileşmeyen pürüzlü ya da yaralı yeri cildiyeye göster. Erken bulunursa iyi tedavi edilir.
+> Cildiyeyi ara | i5
+# gesund.bund.de | https://gesund.bund.de/weisser-hautkrebs
+
+2821 Akciğer kanseri nasıl anlaşılır?
+~ akciğer kanseri belirtileri | haftalardır öksürük | öksürürken kan
+= Başta çoğu zaman fark edilmez. Haftalarca süren ya da değişen öksürük, kanlı balgam ve kilo kaybı çabuk doktora gösterilmeli. Riski en çok sigara içmemek azaltır.
+> Akciğerini kontrol ettir | i1
+# gesund.bund.de | https://gesund.bund.de/lungenkrebs
+
+2822 Rahim ağzı kanserinden nasıl korunurum?
+~ HPV aşısı | smear testi | rahim ağzı taraması
+= HPV aşısı kız ve erkek çocuklara yaklaşık 9 yaşından itibaren önerilir. Smear ya da HPV testine de git, ne sıklıkta olacağı yaşa ve ülkeye bağlıdır.
+> Smear randevusu al | m12
+# gesund.bund.de | https://gesund.bund.de/gebaermutterhalskrebs
+
+2823 Testis kanseri nasıl anlaşılır?
+~ testiste kitle | sert testis | şiş testis
+= Testiste genelde ağrısız bir sertlik ya da büyümeden. Hemen üroloğa git, iyileşme şansı çok yüksektir. Ani şiddetli ağrıda hemen acile.
+> Üroloğu ara | i1
+# gesund.bund.de | https://gesund.bund.de/hodenkrebs
+
+2824 Geceleri sık tuvalete kalkıyorum, neden?
+~ gece idrara çıkma | prostat büyümesi | gece çiş
+= 50 yaş üstü erkeklerde sebep çoğu zaman iyi huylu prostat büyümesidir. Akşam çok içmek, diyabet ya da zayıf mesane de olabilir. Doktora baktır.
+> Doktor randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/prostatahyperplasie-gutartig
+
+2825 İdrar kaçırmaya ne iyi gelir?
+~ zayıf mesane | gülünce idrar kaçırma | mesane eğitimi
+= Pelvik taban ve mesane egzersizi birçok kişiye yardımcı olur, kilo vermek de. Doktorla açıkça konuş, düzelme şansı iyidir.
+> Pelvik taban çalış | d1
+# gesund.bund.de | https://gesund.bund.de/inkontinenz-und-blasenschwaeche
+
+2826 Böbreklerin hasta olduğu nasıl anlaşılır?
+~ böbrek hastalığı belirtileri | zayıf böbrek | böbrek değerleri
+= Başta hiçbir şey fark edilmez. Diyabet ya da tansiyon varsa kan ve idrarını düzenli kontrol ettir, çünkü en sık nedenler bunlardır.
+> Böbreklerini kontrol ettir | m12
+# gesund.bund.de | https://gesund.bund.de/chronische-nierenerkrankung
+
+2827 Tip 1 ve tip 2 diyabet arasındaki fark nedir?
+~ tip 1 diyabet | tip 2 diyabet | şeker hastalığı türleri
+= Tip 1'de vücut neredeyse hiç insülin üretmez, her gün iğne gerekir. Tip 2'de insülin daha kötü etki eder; önce hareket, kilo verme ve haplar yardımcı olur.
+> -
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-1
+
+2828 Gebelik şekeri nedir?
+~ hamilelikte şeker | şeker yükleme testi | gebelik diyabeti
+= Hamilelikte yükselen kan şekeri. Test genelde 24 ile 28. haftalar arasında yapılır. Çoğu zaman beslenmeyi değiştirmek yeter ve neredeyse her şey normal geçer.
+> Şeker testi randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/schwangerschaftsdiabetes
+
+2829 Şeker hastasıyken ayaklarıma nasıl bakarım?
+~ diyabetik ayak | şekerde ayak bakımı | şeker hastası ayakta yara
+= Tabanı da dahil her gün bak, krem sür ve rahat ayakkabı giy. Her yarayı hemen doktora göster, şekerde kötü iyileşir.
+> Ayaklarına bak | d1
+# gesund.bund.de | https://gesund.bund.de/diabetischer-fuss
+
+2830 Kaçtan itibaren zayıf sayılırım?
+~ BMI düşük | çok mu zayıfım | düşük kilo
+= Yetişkinlerde vücut kitle indeksi 18,5'in altındaysa. Kendini iyi hissediyorsan çoğu zaman sorun değil. Nedensiz kilo veriyorsan doktora git.
+> Kilonu kontrol ettir | i7
+# gesund.bund.de | https://gesund.bund.de/untergewicht
+
+2831 Romatizma nedir?
+~ romatoid artrit | sabah parmak tutukluğu | eklem iltihabı
+= Genelde romatoid artrit kastedilir: birkaç eklem kalıcı iltihaplıdır, sabahları serttir. Tedavi edilir ama tamamen geçmez. Doktora ne kadar erken gidersen o kadar iyi.
+> Eklemlerini kontrol ettir | i7
+# gesund.bund.de | https://gesund.bund.de/rheumatoide-arthritis
+
+2832 Fibromiyalji nedir?
+~ her yerim ağrıyor | fibromiyalji belirtileri | kronik kas ağrısı
+= Kas, eklem ve ciltte kalıcı bir ağrı hastalığı; çoğu zaman yorgunluk ve kötü uykuyla. Neyin yardımcı olduğu değişir, hafif hareket sık sık iyi gelir. Doktora danış.
+> Doktor randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/fibromyalgie
+
+2833 Çapraz bağ kopması nasıl anlaşılır?
+~ ön çapraz bağ | dizim çat etti | diz boşalıyor
+= Dönerken sık sık bir ses gelir, diz şişer ve oynak hissedilir. Soğut, yukarı kaldır ve muayene ettir. Her yırtık ameliyat edilmez.
+> Dizini kontrol ettir | i1
+# gesund.bund.de | https://gesund.bund.de/kreuzbandriss
+
+2834 Menisküs yırtığı nasıl anlaşılır?
+~ menisküs yırtılması | dizimi açamıyorum | diz yan ağrısı
+= Dizin iç ya da dış yanında ağrı, bazen tam açılmaz. Doktora baktır. Bazı yırtıklar dizlikle, ameliyatsız iyileşir.
+> Dizini kontrol ettir | i2
+# gesund.bund.de | https://gesund.bund.de/meniskusriss
+
+2835 Baker kisti nedir?
+~ diz arkasında şişlik | diz arkası kist | diz arkasında sıvı
+= Diz arkasında sıvı birikir ve gerer. Çoğu zaman diz hasarlıdır. Genelde kendiliğinden geçer. Baldır aniden şişip ağrırsa hemen doktora, pıhtı olabilir.
+> Dizini kontrol ettir | i7
+# gesund.bund.de | https://gesund.bund.de/bakerzyste
+
+2836 Donuk omuz nedir?
+~ omuz tutulması | donmuş omuz
+= Omuz önce ağrır, sonra aylarca sertleşir. Genelde kendiliğinden iyileşir ama uzun sürebilir. Ağrı kesici ve fizik tedavi yardımcı olabilir, doktora sor.
+> Omzunu kontrol ettir | i7
+# gesund.bund.de | https://gesund.bund.de/schultersteife
+
+2837 Kemik kırığında ne yapılır?
+~ kırık kol | kırık bacak | kırık ilk yardım
+= Oynatma, en az acıyan konumda tut ve soğut. Açık yarayı steril bir şeyle kapat ve hiçbir şeyi geri itme. Bacak, kalça, sırt ya da açık kırıkta 112.
+> -
+# DRK | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/knochenbruch/
+
+2838 Omurilik kanalı daralması nedir?
+~ dar kanal | yürürken bel ağrısı | belde sinir sıkışması
+= Omurga kanalı daralır ve sinirlere bastırır. Bel ve bacakta ağrı yapar. Hareket, fizik tedavi ve ilaç sık sık yardımcı olur. Felç ya da idrar ve dışkı kontrolünün kaybında 112.
+> Belini kontrol ettir | i7
+# gesund.bund.de | https://gesund.bund.de/spinalkanalstenose

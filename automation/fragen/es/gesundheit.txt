@@ -969,3 +969,483 @@
 = Al principio por manchas blancas o marrones en el diente, luego por un agujero o dolor. Si se ve pronto, a menudo aún se puede frenar.
 > Revisión del dentista | m6
 # gesund.bund.de | https://gesund.bund.de/karies
+
+2130 Me ha entrado algo en el ojo, ¿qué hago?
+~ algo en el ojo | polvo en el ojo | pestaña en el ojo
+= No frotes. Parpadea mucho o lava con agua limpia. Si no sale, ve al oculista. Si es un producto de limpieza, enjuaga mucho rato y busca ayuda enseguida.
+> -
+# gesund.bund.de | https://gesund.bund.de/kleine-fremdkoerper-im-auge
+
+2131 ¿Qué ayuda contra el dolor de rodilla?
+~ me duele la rodilla | rodilla dolorida | ejercicios de rodilla
+= Descansa la rodilla poco tiempo y luego haz ejercicios regulares de muslo y cadera. A menudo solo está sobrecargada. Si está hinchada, bloqueada o inestable, que la miren.
+> Ejercicios de rodilla | d2
+# gesund.bund.de | https://gesund.bund.de/vorderer-knieschmerz
+
+2132 ¿Qué ayuda contra las varices?
+~ arañas vasculares | venas gordas en las piernas | piernas pesadas
+= Camina mucho, pon las piernas en alto y no estés mucho rato de pie o sentado. Las arañitas son inofensivas. Si una pierna se pone caliente, roja e hinchada, ve enseguida al médico.
+> Mover las piernas | d1
+# gesund.bund.de | https://gesund.bund.de/krampfadern
+
+2133 ¿Qué ayuda contra un calambre en la pantorrilla?
+~ calambre en la pierna | calambres de noche | se me sube el gemelo
+= Estira: lleva la punta del pie hacia ti o pisa fuerte. También ayudan el masaje y beber bastante. Si pasa muy a menudo, consúltalo.
+> Estirar las pantorrillas | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Muskelkrampf
+
+2134 ¿Qué alimentos tienen mucho magnesio?
+~ magnesio en la comida | alimentos ricos en magnesio | necesito pastillas de magnesio
+= Frutos secos, integrales, legumbres, espinacas y semillas como el sésamo. Con una dieta normal suele bastar, casi nadie necesita pastillas.
+> -
+# gesund.bund.de | https://gesund.bund.de/magnesiummangel
+
+2135 ¿Qué ayuda en un ataque de pánico?
+~ tengo un ataque de pánico | ataque de ansiedad | calmar el pánico
+= Se pasa solo. Suelta el aire despacio, más largo que al tomarlo, y siente los pies en el suelo. Si vuelve, una terapia ayuda muy bien.
+> -
+# gesund.bund.de | https://gesund.bund.de/mit-angst-umgehen
+
+2136 ¿Cómo llevo el duelo?
+~ se ha muerto alguien | superar una muerte | echo de menos a mi madre que murió
+= El duelo está permitido y no tiene un final fijo. Aun así, queda con gente y haz cosas pequeñas que te sienten bien. Si con el tiempo no mejora, ayudan el apoyo al duelo o la terapia.
+> Hacer algo bueno para mí | d7
+# gesund.bund.de | https://gesund.bund.de/mit-trauer-umgehen
+
+2137 ¿Qué alimentos dan alergia a menudo?
+~ alergia alimentaria | alérgenos más comunes | alergia a la comida
+= En niños sobre todo frutos secos, leche de vaca, soja, trigo y huevo. Un diario de comidas y síntomas ayuda a encontrarlo. Si se hincha la garganta o falta el aire, 112 enseguida.
+> Llevar un diario de comidas | d1
+# gesund.bund.de | https://gesund.bund.de/nahrungsmittelallergie
+
+2138 ¿Cómo prevengo la osteoporosis?
+~ huesos fuertes | pérdida de hueso | calcio para los huesos
+= Muévete mucho, come calcio, por ejemplo lácteos y verdura verde, y sal a menudo a la luz del día. En las mujeres el hueso se pierde más rápido desde los 50 más o menos.
+> Ejercicios de fuerza | d3
+# gesund.bund.de | https://gesund.bund.de/osteoporose
+
+2139 ¿Cómo reconozco el párkinson?
+~ síntomas de párkinson | me tiemblan las manos | temblor en reposo
+= A menudo por temblor en reposo que baja al moverse, movimientos lentos y pasos cortos. El temblor tiene muchas causas, que lo mire tu médico.
+> Consultar el temblor | i14
+# gesund.bund.de | https://gesund.bund.de/parkinson-erkrankung
+
+2140 ¿Cómo reconozco la demencia?
+~ señales de demencia | primeros síntomas de alzhéimer | mi padre se olvida de todo
+= Suele olvidarse lo reciente, mientras que lo antiguo sigue ahí. Luego vienen problemas con las palabras y para orientarse. El primer paso es el médico de cabecera.
+> Pedir cita médica | i14
+# gesund.bund.de | https://gesund.bund.de/alzheimer-demenz
+
+2141 ¿Qué ayuda con el síndrome premenstrual?
+~ SPM | mal humor antes de la regla | molestias antes de la regla
+= Relajarse y moverse hace bien a muchas. Un diario muestra el patrón: las molestias llegan de unos días a dos semanas antes de la regla. Si te pesa mucho, háblalo con tu médico.
+> Anotar molestias | d1
+# gesund.bund.de | https://gesund.bund.de/praemenstruelles-syndrom-pms
+
+2142 ¿Qué ayuda contra la tiña?
+~ hongos en la piel | mancha en forma de anillo | tratar la tiña
+= Una crema antihongos de la farmacia. Sigue una semana más cuando la piel ya se vea bien. Mantenla seca y no compartas toallas.
+> Crema antihongos | d1
+# gesund.bund.de | https://gesund.bund.de/ringelflechte-tinea-corporis
+
+2143 ¿Qué empeora la rosácea?
+~ cara roja | desencadenantes rosácea | mejillas rojas con vino
+= Suelen ser el alcohol, bebidas calientes, picante, sol y mucho calor o frío. Ayudan la protección solar y una limpieza suave sin jabón.
+> Ponerse protector solar | d1
+# gesund.bund.de | https://gesund.bund.de/rosazea
+
+2144 ¿Cuánto dura una salmonelosis?
+~ infección por salmonela | salmonela contagiosa | intoxicación por salmonela
+= Suele durar unos días. Beber mucho es importante. Puedes contagiar aún unas cuatro semanas, así que lávate bien las manos. Con sangre, fiebre alta o debilidad, al médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/salmonellose
+
+2145 ¿Cómo reconozco el hipertiroidismo?
+~ tiroides acelerada | tiroides y adelgazar | síntomas hipertiroidismo
+= Lo típico es adelgazar, sudar, estar nervioso y tener taquicardias. Un análisis de sangre lo aclara.
+> Hacerse un análisis | i14
+# gesund.bund.de | https://gesund.bund.de/schilddruesenueberfunktion
+
+2146 ¿Cómo reconozco el hipotiroidismo?
+~ tiroides lenta | tiroides y cansancio | síntomas hipotiroidismo
+= A menudo por cansancio, poca energía, pulso lento y estreñimiento. Un análisis de sangre lo confirma y se trata con una pastilla al día.
+> Revisar la tiroides | m12
+# gesund.bund.de | https://gesund.bund.de/schilddruesenunterfunktion
+
+2147 ¿La psoriasis es contagiosa?
+~ psoriasis se pega | placas en la piel | cuidado de la psoriasis
+= No. Es una inflamación de la piel que viene por brotes. Las cremas grasas ayudan en el día a día, y el dermatólogo tiene buenos tratamientos.
+> Ponerse crema | d1
+# gesund.bund.de | https://gesund.bund.de/schuppenflechte-psoriasis
+
+2148 ¿Qué ayuda contra el dolor de cabeza tensional?
+~ dolor de cabeza por estrés | presión en la cabeza | cefalea tensional
+= Un paseo al aire libre, aceite de menta en las sienes y relajarse. Calmantes como mucho pocos días al mes. El deporte de resistencia previene.
+> Salir un rato | d1
+# gesund.bund.de | https://gesund.bund.de/spannungskopfschmerzen
+
+2149 ¿Es peligroso el arenero del gato en el embarazo?
+~ embarazada con gato | toxoplasmosis embarazo | limpiar arena embarazada
+= Sí, por la toxoplasmosis. Que otra persona limpie el arenero a diario, lávate las manos después del jardín y del gato y no comas carne cruda. El gato puede quedarse.
+> -
+# gesund.bund.de | https://gesund.bund.de/toxoplasmose
+
+2150 ¿Qué hacer con una vena inflamada?
+~ flebitis | vena roja y dolorosa | inflamación de venas
+= Que la vea pronto un médico, puede haber un coágulo detrás. Las molestias suelen bajar en unos días. Pantorrilla hinchada o falta de aire: 112 enseguida.
+> -
+# gesund.bund.de | https://gesund.bund.de/venenentzuendung
+
+2151 ¿Cómo reconozco la falta de vitamina B12?
+~ déficit de B12 | vegano B12 | hormigueo en las manos vitamina
+= Por cansancio, palidez u hormigueo en manos y pies. Quien come vegano debe tomar B12 aparte. Un análisis de sangre muestra el valor.
+> Tomar vitamina B12 | d1
+# gesund.bund.de | https://gesund.bund.de/vitamin-b-mangel
+
+2152 ¿Hay que sacar las muelas del juicio?
+~ muela del juicio | después de sacar la muela del juicio | extracción muela
+= No siempre. Si no molestan ni dañan otros dientes, pueden quedarse. Después de sacarlas: frío, comida blanda y unos días sin fumar.
+> Preguntar al dentista | i14
+# gesund.bund.de | https://gesund.bund.de/weisheitszaehne
+
+2153 ¿Qué ayuda contra el culito irritado del bebé?
+~ dermatitis del pañal | escozor del pañal | culito rojo
+= Cambia a menudo, limpia con agua tibia, deja aire en la piel y usa pomada de zinc. Si en una o dos semanas no mejora o supura, ve al pediatra.
+> Cambiar más el pañal | d1
+# gesund.bund.de | https://gesund.bund.de/windeldermatitis
+
+2154 ¿Cuándo empieza la menopausia?
+~ edad de la menopausia | sofocos | última regla
+= Los cambios suelen empezar en los cuarenta. La última regla llega de media a los 51. Los sofocos y dormir mal son frecuentes y se pueden tratar.
+> -
+# gesund.bund.de | https://gesund.bund.de/wechseljahre
+
+2155 ¿Qué ayuda contra el sangrado de encías?
+~ me sangran las encías | encías inflamadas | sangre al cepillarme
+= Sigue cepillando bien y usa a diario hilo dental o cepillitos, casi siempre es por la placa. Si sangra más de dos semanas, ve al dentista.
+> Usar hilo dental | d1
+# gesund.bund.de | https://gesund.bund.de/zahnfleischentzuendung-parodontitis
+
+2161 ¿Cómo me cepillo bien los dientes?
+~ cuánto tiempo cepillarse | cuántas veces lavarse los dientes | técnica de cepillado
+= Dos veces al día con pasta con flúor, unos dos minutos: primero donde masticas, luego por fuera, luego por dentro. Hilo dental una vez al día.
+> Cepillarse los dientes | d1
+# gesund.bund.de | https://gesund.bund.de/zahnvorsorge-mundhygiene
+
+2162 Estoy muy triste después del parto, ¿qué es?
+~ baby blues | depresión posparto | lloro después del parto
+= La tristeza posparto es frecuente y pasa en unos días. Si dura más de dos semanas puede ser depresión. Habla con la matrona o el médico, se trata bien.
+> Hablar con la matrona | i2
+# gesund.bund.de | https://gesund.bund.de/wochenbettdepression
+
+2163 ¿Cómo evito caídas en personas mayores?
+~ prevenir caídas ancianos | la abuela se cae | casa segura para mayores
+= Quita alfombras sueltas, cables y esteras resbaladizas, buena luz y zapatos firmes. Ayudan asideros en el baño. Lo que más protege es entrenar fuerza y equilibrio.
+> Entrenar el equilibrio | d2
+# gesund.bund.de | https://gesund.bund.de/stuerze-aeltere-menschen
+
+2164 ¿Cómo reconozco una alergia al níquel?
+~ me pican los pendientes | sarpullido por bisutería | botón del pantalón alergia
+= La piel pica y se pone roja donde está la joya o el botón, casi siempre de uno a tres días después. Evita el metal, una prueba de piel lo aclara.
+> -
+# gesund.bund.de | https://gesund.bund.de/kontaktallergie
+
+2165 ¿Es buena la siesta?
+~ cuánto debe durar la siesta | siesta corta | dormir por la tarde
+= Sí, si es corta: unos 20 a 30 minutos y no después de las 15 horas. Si no, te costará más dormirte por la noche.
+> Pausa corta | d1
+# gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
+
+2172 ¿Qué hacer con una quemadura?
+~ me he quemado la mano | agua hirviendo en la piel | primeros auxilios quemadura
+= Enfría enseguida con agua fresca al menos 20 minutos, nunca con hielo. Ni mantequilla ni harina, y no abras ampollas. Si es grande, en la cara o en niños pequeños, 112.
+> -
+# Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
+
+2173 ¿Qué hago con un corte pequeño?
+~ me he cortado el dedo | corte que sangra | herida pequeña
+= Lava con agua limpia, aprieta unos minutos con un paño limpio y pon una tirita. Si está abierta, es profunda o tiene algo dentro, ve al médico el mismo día. Piensa en el tétanos.
+> Cambiar la tirita | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Wunde
+
+2174 ¿Qué ayuda contra las ampollas en los pies?
+~ ampolla por zapatos | reventar una ampolla | ampollas de caminar
+= Déjalas cerradas, la piel protege bien la herida. Un apósito para ampollas quita presión. Para prevenir: estrena los zapatos poco a poco y usa calcetines secos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hautblase
+
+2175 ¿Qué ayuda contra la caspa?
+~ cuero cabelludo con escamas | champú anticaspa | caspa seca
+= Con caspa grasa, un champú anticaspa. Con caspa seca, mejor uno suave e hidratante o un poco de aceite. Si el cuero cabelludo está rojo o no mejora en semanas, al dermatólogo.
+> Champú anticaspa | d3
+# Wikipedia | https://de.wikipedia.org/wiki/Kopfschuppen
+
+2176 ¿Qué ayuda contra los labios secos?
+~ labios agrietados | labios cortados | comisuras agrietadas
+= Bálsamo graso sin perfume, beber mucho y no lamerlos, eso los seca más. Las comisuras agrietadas que no curan las debe ver un médico.
+> Cuidar los labios | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Lippenpflegestift
+
+2177 ¿Qué ayuda contra las uñas quebradizas?
+~ se me rompen las uñas | uñas débiles | uñas que se abren
+= Guantes al limpiar, poco quitaesmalte y crema o aceite a diario, porque suelen ser el agua y los limpiadores. Si no mejora puede haber una enfermedad, pregunta al médico.
+> Crema en las uñas | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Onychorrhexis
+
+2268 ¿Qué hacer tras una mordedura de perro o gato?
+~ me ha mordido un perro | me mordió el gato | mordisco de animal
+= Lava enseguida la herida a fondo con agua y jabón, cúbrela y ve al médico el mismo día, aunque sea pequeña. Se infectan a menudo. En el extranjero piensa enseguida en la rabia.
+> -
+# gesund.bund.de | https://gesund.bund.de/tollwut
+
+2797 ¿Qué es la angina de pecho?
+~ dolor en el pecho al esforzarme | opresión en el pecho | angina corazón
+= Ataques de dolor en la zona del corazón, a menudo con esfuerzo o estrés, porque le llega poco oxígeno. Si es nuevo, muy fuerte o en reposo, 112 enseguida. Si no, pronto al médico.
+> Revisar el corazón | i1
+# gesund.bund.de | https://gesund.bund.de/angina-pectoris
+
+2798 ¿Cómo reconozco una insuficiencia cardíaca?
+~ corazón débil | agua en las piernas | me ahogo al subir escaleras
+= Son frecuentes la falta de aire, el agotamiento y el agua en las piernas. El corazón bombea poca sangre. Ve pronto al médico, y si te falta el aire de repente, 112.
+> Revisar el corazón | i2
+# gesund.bund.de | https://gesund.bund.de/herzschwaeche
+
+2799 ¿Qué es la fibrilación auricular?
+~ corazón irregular | fibrilación | riesgo de ictus por el corazón
+= El corazón late irregular y a menudo demasiado rápido. No suele ser un peligro inmediato, pero aumenta el riesgo de ictus. Que lo revisen con un electrocardiograma.
+> Revisar el corazón | i2
+# gesund.bund.de | https://gesund.bund.de/vorhofflimmern
+
+2800 ¿Qué son las arritmias?
+~ el corazón se salta un latido | extrasístoles | latidos irregulares
+= El corazón late demasiado rápido, demasiado lento o irregular. A menudo es inofensivo y no siempre se trata, pero debe verlo un médico. Con desmayo, dolor en el pecho o falta de aire, 112.
+> Revisar el corazón | i3
+# gesund.bund.de | https://gesund.bund.de/herzrhythmusstoerung
+
+2801 ¿Qué es la arteriosclerosis?
+~ arterias obstruidas | arterias calcificadas | placa en las arterias
+= En las paredes de las arterias se acumulan depósitos y la sangre fluye peor. Riesgos: tensión alta, tabaco, diabetes y colesterol. Moverse y no fumar protegen.
+> Hacerse un análisis | m12
+# gesund.bund.de | https://gesund.bund.de/arteriosklerose
+
+2802 ¿Cómo reconozco una embolia pulmonar?
+~ coágulo en el pulmón | falta de aire repentina | toser sangre
+= Falta de aire repentina, dolor al respirar, a veces tos con sangre o desmayo. Es una emergencia: 112 enseguida.
+> -
+# gesund.bund.de | https://gesund.bund.de/lungenembolie
+
+2803 ¿Qué es un AIT?
+~ mini ictus | parálisis breve | no podía hablar un momento
+= Una parte del cerebro recibe poca sangre un rato: parálisis o problemas de vista o habla que se pasan. Aun así es una emergencia, porque a menudo sigue un ictus. Llama enseguida al 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/transitorische-ischaemische-attacke-tia
+
+2804 ¿Qué es la claudicación intermitente?
+~ me duele la pantorrilla al andar | mala circulación en las piernas | enfermedad arterial periférica
+= A las piernas les llega poca sangre, por eso duele la pantorrilla al caminar y hay que parar. Ve al médico. Ayudan entrenar la marcha y no fumar.
+> Revisar las piernas | i7
+# gesund.bund.de | https://gesund.bund.de/periphere-arterielle-verschlusskrankheit-pavk
+
+2805 ¿Se puede morir de pena?
+~ síndrome del corazón roto | takotsubo
+= El síndrome del corazón roto existe: tras mucho estrés el músculo del corazón falla de repente, sobre todo en mujeres tras la menopausia. Se siente como un infarto, así que 112 enseguida.
+> -
+# gesund.bund.de | https://gesund.bund.de/broken-heart-syndrom
+
+2806 ¿Cómo reconozco una úlcera de estómago?
+~ úlcera síntomas | heces negras | dolor de úlcera
+= Lo típico es dolor en la parte alta del vientre, pesadez y náuseas. Suelen ser bacterias o calmantes. Ve al médico. Con heces negras o vómitos de sangre, 112 enseguida.
+> Revisar el estómago | i2
+# gesund.bund.de | https://gesund.bund.de/magengeschwuer
+
+2807 ¿Qué es la dispepsia funcional?
+~ estómago nervioso | estómago irritable | lleno con poca comida
+= Durante meses pesadez, dolor o ardor arriba en el vientre sin encontrar otra causa. La tiene del 10 al 15 por ciento de los adultos. Primero que lo revise un médico.
+> Revisar el estómago | i7
+# gesund.bund.de | https://gesund.bund.de/reizmagen-funktionelle-dyspepsie
+
+2808 ¿Qué es la enfermedad de Crohn?
+~ crohn síntomas | inflamación crónica del intestino | diarrea durante semanas
+= Una inflamación crónica del intestino con dolor y diarrea por brotes. No se cura, pero se trata bien. Con diarrea de varias semanas, ve al médico.
+> Revisar el intestino | i3
+# gesund.bund.de | https://gesund.bund.de/morbus-crohn
+
+2809 ¿Qué es la colitis ulcerosa?
+~ colitis síntomas | diarrea con sangre | colon inflamado
+= Una inflamación crónica del recto o del colon. En los brotes hay retortijones y diarrea con moco y sangre. La sangre en las heces siempre la debe ver un médico.
+> Revisar el intestino | i1
+# gesund.bund.de | https://gesund.bund.de/colitis-ulcerosa
+
+2810 ¿Qué es la diverticulitis?
+~ divertículos inflamados | dolor abajo a la izquierda del vientre | divertículos
+= Pequeñas bolsas de la pared del intestino se han inflamado. Lo típico es dolor abajo a la izquierda y fiebre. Ve al médico el mismo día. Sin inflamación suelen ser inofensivas.
+> Llamar al médico | i0
+# gesund.bund.de | https://gesund.bund.de/divertikulitis
+
+2811 ¿Cómo reconozco una hernia inguinal?
+~ bulto en la ingle | hernia en la ingle | bulto al toser
+= Por un bulto en la ingle que sale al toser o levantar peso. Que lo mire un médico. Si se pone duro y duele mucho o vomitas, llama al 112.
+> Revisar la ingle | i5
+# gesund.bund.de | https://gesund.bund.de/hernien
+
+2812 ¿Cómo reconozco una pancreatitis?
+~ páncreas inflamado | dolor fuerte arriba hasta la espalda | dolor de páncreas
+= Dolor muy fuerte y repentino en la parte alta del vientre, a menudo hasta la espalda. Suele ser por piedras en la vesícula o mucho alcohol. Se trata en el hospital: 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/entzuendung-der-bauchspeicheldruese
+
+2813 ¿Qué ayuda contra el hígado graso?
+~ dieta hígado graso | valores del hígado altos | curar hígado graso
+= Adelgazar, moverse más, comer más sano y mejor nada de alcohol. No da molestias durante mucho tiempo y puede recuperarse. Controla tus valores con el médico.
+> Controlar el hígado | m6
+# gesund.bund.de | https://gesund.bund.de/nicht-alkoholische-fettleber
+
+2814 ¿Cómo se contagia la hepatitis B?
+~ contagio hepatitis B | hepatitis B sexo | vacuna hepatitis B
+= Aquí sobre todo por sexo sin protección y por la sangre. La vacuna protege y se recomienda a todos los bebés. Muchas infecciones agudas curan solas.
+> Revisar la cartilla de vacunas | i14
+# gesund.bund.de | https://gesund.bund.de/hepatitis-b
+
+2815 ¿Se cura la hepatitis C?
+~ tratamiento hepatitis C | hepatitis C contagio | curar hepatitis C
+= Sí, más del 95 por ciento se cura con medicinas. Se transmite sobre todo por la sangre. Un análisis muestra si la tienes.
+> Hacerse un análisis | i14
+# gesund.bund.de | https://gesund.bund.de/hepatitis-c
+
+2816 ¿Cómo reconozco un cáncer de colon?
+~ sangre en las heces | síntomas cáncer de colon | prueba del colon
+= Posibles señales son sangre en las heces, cambios al ir al baño y adelgazar sin querer. Puede ser inofensivo, pero consúltalo pronto. Pregunta por las pruebas gratuitas a partir de los 50.
+> Pedir prueba de colon | i7
+# gesund.bund.de | https://gesund.bund.de/darmkrebs
+
+2817 ¿Cómo reconozco un cáncer de mama?
+~ bulto en el pecho | señales cáncer de mama | autoexploración
+= Fíjate en bultos, hundimientos, un pezón hacia dentro o cambios en la piel. La mayoría de los bultos son benignos, pero llama enseguida al médico. A tiempo se cura a menudo.
+> Llamar al ginecólogo | i1
+# gesund.bund.de | https://gesund.bund.de/brustkrebs
+
+2818 ¿Cómo reconozco un cáncer de próstata?
+~ prueba PSA | revisión de próstata | síntomas próstata
+= Al principio casi no se nota. Pregunta a tu médico por la revisión desde los 45 o 50 años. Comenta antes las ventajas y desventajas de la prueba PSA.
+> Pedir revisión de próstata | m12
+# gesund.bund.de | https://gesund.bund.de/prostatakrebs
+
+2819 ¿Cómo reconozco un melanoma?
+~ lunar peligroso | cáncer de piel negro | lunar que cambia
+= Regla ABCDE: asimétrico, borde borroso, varios colores, más de cinco milímetros o cambia. Si algo coincide, que lo vea pronto un dermatólogo.
+> Llamar al dermatólogo | i2
+# gesund.bund.de | https://gesund.bund.de/schwarzer-hautkrebs
+
+2820 ¿Qué es el cáncer de piel no melanoma?
+~ cáncer de piel blanco | mancha áspera en la cara | herida que no cura
+= Tumores de la piel, casi siempre por mucho sol, a menudo en la cara. Enseña al dermatólogo una zona áspera o herida que no cura en semanas. A tiempo se trata bien.
+> Llamar al dermatólogo | i5
+# gesund.bund.de | https://gesund.bund.de/weisser-hautkrebs
+
+2821 ¿Cómo reconozco un cáncer de pulmón?
+~ síntomas cáncer de pulmón | tos durante semanas | sangre al toser
+= Al principio a menudo no se nota nada. Una tos que dura semanas o cambia, sangre al toser y adelgazar deben verse pronto. No fumar es lo que más baja el riesgo.
+> Revisar los pulmones | i1
+# gesund.bund.de | https://gesund.bund.de/lungenkrebs
+
+2822 ¿Cómo me protejo del cáncer de cuello de útero?
+~ vacuna VPH | citología | prueba de Papanicolaou
+= La vacuna del VPH se recomienda a niñas y niños desde los 9 años más o menos. Ve a las citologías o pruebas de VPH, cada cuánto depende de tu país y edad.
+> Pedir citología | m12
+# gesund.bund.de | https://gesund.bund.de/gebaermutterhalskrebs
+
+2823 ¿Cómo reconozco un cáncer de testículo?
+~ bulto en el testículo | testículo duro | testículo hinchado
+= Por una dureza o aumento del testículo, casi siempre sin dolor. Ve enseguida al urólogo, se cura muy bien. Con dolor fuerte y repentino, a urgencias.
+> Llamar al urólogo | i1
+# gesund.bund.de | https://gesund.bund.de/hodenkrebs
+
+2824 Voy mucho al baño por la noche, ¿por qué?
+~ orinar de noche | próstata agrandada | levantarme a hacer pis
+= En hombres desde los 50 suele ser la próstata agrandada, algo benigno. También beber mucho por la noche, diabetes o vejiga débil. Consúltalo con el médico.
+> Pedir cita médica | i7
+# gesund.bund.de | https://gesund.bund.de/prostatahyperplasie-gutartig
+
+2825 ¿Qué ayuda contra la incontinencia?
+~ vejiga débil | se me escapa el pis | ejercicios de vejiga
+= Entrenar el suelo pélvico y la vejiga ayuda a muchos, también adelgazar. Háblalo sin vergüenza con el médico, suele mejorar.
+> Entrenar el suelo pélvico | d1
+# gesund.bund.de | https://gesund.bund.de/inkontinenz-und-blasenschwaeche
+
+2826 ¿Cómo noto que los riñones están enfermos?
+~ enfermedad renal síntomas | riñones débiles | valores del riñón
+= Al principio no se nota. Con diabetes o tensión alta, controla sangre y orina con regularidad, porque son las causas más frecuentes.
+> Controlar los riñones | m12
+# gesund.bund.de | https://gesund.bund.de/chronische-nierenerkrankung
+
+2827 ¿Qué diferencia hay entre la diabetes tipo 1 y tipo 2?
+~ diabetes tipo 1 | diabetes tipo 2 | tipos de diabetes
+= En la tipo 1 el cuerpo casi no produce insulina y hay que inyectarla a diario. En la tipo 2 la insulina actúa peor, y a menudo ayudan primero moverse, adelgazar y pastillas.
+> -
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-1
+
+2828 ¿Qué es la diabetes gestacional?
+~ diabetes en el embarazo | prueba del azúcar embarazo | azúcar alta embarazada
+= Azúcar alta en el embarazo. La prueba se suele ofrecer entre las semanas 24 y 28. Casi siempre basta con cambiar la dieta y todo va normal.
+> Pedir la prueba del azúcar | i14
+# gesund.bund.de | https://gesund.bund.de/schwangerschaftsdiabetes
+
+2829 ¿Cómo cuido mis pies con diabetes?
+~ pie diabético | cuidado de pies diabetes | herida en el pie diabetes
+= Míralos cada día, también la planta, ponles crema y lleva zapatos cómodos. Enseña cualquier herida enseguida al médico, con diabetes cura mal.
+> Mirar los pies | d1
+# gesund.bund.de | https://gesund.bund.de/diabetischer-fuss
+
+2830 ¿Desde cuándo se tiene bajo peso?
+~ IMC bajo | estoy demasiado delgado | peso insuficiente
+= En adultos con un IMC por debajo de 18,5. Si te sientes bien, a menudo no es problema. Si adelgazas sin motivo, ve al médico.
+> Consultar el peso | i7
+# gesund.bund.de | https://gesund.bund.de/untergewicht
+
+2831 ¿Qué es el reuma?
+~ artritis reumatoide | dedos rígidos por la mañana | articulaciones inflamadas
+= Casi siempre se habla de artritis reumatoide: varias articulaciones inflamadas de forma crónica, rígidas por la mañana. Se trata, pero no se cura. Cuanto antes vayas al médico, mejor.
+> Revisar las articulaciones | i7
+# gesund.bund.de | https://gesund.bund.de/rheumatoide-arthritis
+
+2832 ¿Qué es la fibromialgia?
+~ dolor en todo el cuerpo | fibromialgia síntomas | dolor muscular crónico
+= Una enfermedad de dolor crónico en músculos, articulaciones y piel, a menudo con cansancio y mal sueño. Lo que ayuda varía, el movimiento suave suele ir bien. Pide consejo al médico.
+> Pedir cita médica | i7
+# gesund.bund.de | https://gesund.bund.de/fibromyalgie
+
+2833 ¿Cómo reconozco una rotura de ligamento cruzado?
+~ ligamento cruzado roto | la rodilla hizo crac | rodilla inestable
+= A menudo cruje al girar, la rodilla se hincha y se siente inestable. Frío, en alto y que la vea un médico. No todas las roturas se operan.
+> Revisar la rodilla | i1
+# gesund.bund.de | https://gesund.bund.de/kreuzbandriss
+
+2834 ¿Cómo reconozco una rotura de menisco?
+~ menisco roto | no puedo estirar la rodilla | dolor en un lado de la rodilla
+= Dolor en el lado interior o exterior de la rodilla, a veces no se estira del todo. Que lo vea un médico. Algunas roturas curan sin operar, por ejemplo con una rodillera.
+> Revisar la rodilla | i2
+# gesund.bund.de | https://gesund.bund.de/meniskusriss
+
+2835 ¿Qué es un quiste de Baker?
+~ bulto detrás de la rodilla | hinchazón en la corva | líquido detrás de la rodilla
+= Se junta líquido detrás de la rodilla y tira. A menudo la rodilla está dañada. Suele irse solo. Si la pantorrilla se hincha de golpe y duele, al médico enseguida, puede ser una trombosis.
+> Revisar la rodilla | i7
+# gesund.bund.de | https://gesund.bund.de/bakerzyste
+
+2836 ¿Qué es el hombro congelado?
+~ hombro rígido | capsulitis
+= El hombro primero duele y luego se pone rígido durante meses. Suele curar solo, pero puede tardar mucho. Calmantes y fisioterapia pueden ayudar, pregunta al médico.
+> Revisar el hombro | i7
+# gesund.bund.de | https://gesund.bund.de/schultersteife
+
+2837 ¿Qué hacer con un hueso roto?
+~ brazo roto | fractura primeros auxilios | pierna rota
+= No lo muevas, déjalo en la postura que menos duela y enfría. Cubre una herida abierta con algo estéril y no empujes nada. En pierna, cadera, espalda o fractura abierta, 112.
+> -
+# DRK | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/knochenbruch/
+
+2838 ¿Qué es la estenosis espinal?
+~ canal de la columna estrecho | dolor de espalda al andar | nervios apretados en la espalda
+= El canal de la columna está estrecho y aprieta los nervios. Eso da dolor en espalda y piernas. A menudo ayudan ejercicio, fisioterapia y medicinas. Con parálisis o si fallan vejiga o intestino, 112.
+> Revisar la espalda | i7
+# gesund.bund.de | https://gesund.bund.de/spinalkanalstenose
