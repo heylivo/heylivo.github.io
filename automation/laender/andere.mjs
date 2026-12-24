@@ -22,7 +22,7 @@ for (const l of process.argv.slice(3).length ? process.argv.slice(3) : ["en", "e
     if (reg.of(iso) !== n) alt.add(reg.of(iso));
     let h = (O.h || {})[iso]; const k = Object.values(cap[iso] || {});
     if (!h) { const x = k.find((y) => y.de === c[5]) || k.find((y) => y.de && (y.de.startsWith(c[5]) || c[5].startsWith(y.de))) || (k.length === 1 ? k[0] : null); h = x && x[l]; if (!h) { h = c[5]; miss.push(l + " Hauptstadt " + iso + " " + c[5] + " " + k.map((y) => y.de)); } }
-    const sp = c[15].split(",").filter(Boolean).map((x) => { const y = (O.l || {})[x] || (own.code[x] && la.of(own.code[x])) || lng[x]?.[l]; if (!y) miss.push(l + " Sprache " + x); return y || null; }).filter(Boolean);
+    const sp = c[15].split(",").filter(Boolean).map((x) => { const y = (O.l || {})[x] || (own.code[x] && la.of(own.code[x])) || lng[x]?.[l]; if (!y) miss.push(l + " Sprache " + x); return y ? (y[0].toUpperCase() + y.slice(1)).replace(/ (γλώσσα|γλώσσες|language|languages)$/, "") : null; }).filter(Boolean);
     return [iso, n, [...alt].join("|"), (O.the || "").split(" ").includes(iso) ? "the " + n : "", 0, h, "", c[8] ? cu.of(c[8]) : "", c[8], c[9], c[10], c[11], c[12].split("|").map((x) => CONT[x]).join("|"), c[13], c[14], sp.join(","), c[16], c[17]];
   });
   fs.writeFileSync(path.join(APP, l + ".json"), JSON.stringify({ l: rows, r: [], b: [], k: {} }));

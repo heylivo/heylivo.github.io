@@ -1,4 +1,398 @@
-{"en":{"adapter":"Do I need an adapter in {c}?","alle":["What is the capital of {c}?","Currency of {c}","Dialling code {c}","How many people live in {c}?","How big is {c}?","Which language do they speak in {c}?","Emergency number in {c}","Do they drive on the left in {c}?","Where is {c}?","Do I need an adapter in {c}?","Is {c} in the EU?"],
-"t":[["What's the capital of Spain?","The capital of Spain is Madrid."],["capital of the Netherlands","The capital of the Netherlands is Amsterdam. The government"],["What is Vienna the capital of?","Vienna is the capital of Austria."],["Which country is Madrid the capital of?","Madrid is the capital of Spain."],["Where is Lisbon?","Lisbon is the capital of Portugal."],["What currency do they use in Switzerland?","The currency of Switzerland is the Swiss Franc (CHF)."],["Can I pay with euros in Croatia?","You pay with the euro in Croatia."],["What's the dialling code for Greece?","The dialling code for Greece is +30 or 0030."],["Which country has the code +43?","The code +43 belongs to Austria."],["Population of Italy","About 59 million people live in Italy."],["How many people live in Germany","About 8"],["How big is Portugal?","Portugal covers about 92"],["What language is spoken in Brazil?","The official language of Brazil: Portuguese."],["emergency number in the USA","The emergency number in the United States is 911."],["Do they drive on the left in England?","In the United Kingdom people drive on the left."],["Do I need a plug adapter in Thailand?","In Thailand European plugs only"],["Is Switzerland in the EU?","No, Switzerland is not"],["Is Croatia a member of the EU?","Yes, Croatia"],["Where is Kenya?","Kenya is in Africa."],["What continent is Egypt on?","Egypt is in Africa."],["What is the largest country in the world?","The largest country in the world is Russia"],["biggest country in Africa","The largest country in Africa is Algeria"],["Smallest country in Europe","The smallest country in Europe is Vatican"],["Which country has the most people?","The country with the most people in the world is India"],["How many countries are there?","The United Nations"],["How many countries are in the EU?","The EU has 27"],["Which countries are in the EU?","The EU countries are"],
-["When am I flying to Spain?",null],["What's the weather in Italy?",null],["What time is it in Japan?",null],["How much is a flight to Spain?",null],["How much is 100 euros in Switzerland?",null],["Do I need a passport for Turkey?",null],["Where is my passport?",null],["Emergency number",null],["How big is my garden?",null],["What's on in Berlin today?",null],["When is the public holiday in Spain?",null],["How much money do I need in Spain?",null],["Which language am I learning?",null],["How far is it to France?",null],["And Italy?",null],["Where are the scissors?",null],["Where is my hotel in Paris?",null],["Biggest city in Germany",null]],
-"f":[["Capital of Spain","The capital of Spain"],["And of Italy?","The capital of Italy is Rome."],["And the currency?","You pay with the euro in Italy."],["And in Switzerland?","The currency of Switzerland"],["And how many people live there?","About 9.1 million"]]}}
+{
+"en": {
+"adapter": "Do I need an adapter in {c}?",
+"alle": [
+"What is the capital of {c}?",
+"Currency of {c}",
+"Dialling code {c}",
+"How many people live in {c}?",
+"How big is {c}?",
+"Which language do they speak in {c}?",
+"Emergency number in {c}",
+"Do they drive on the left in {c}?",
+"Where is {c}?",
+"Do I need an adapter in {c}?",
+"Is {c} in the EU?"
+],
+"t": [
+[
+"What's the capital of Spain?",
+"The capital of Spain is Madrid."
+],
+[
+"capital of the Netherlands",
+"The capital of the Netherlands is Amsterdam. The government"
+],
+[
+"What is Vienna the capital of?",
+"Vienna is the capital of Austria."
+],
+[
+"Which country is Madrid the capital of?",
+"Madrid is the capital of Spain."
+],
+[
+"Where is Lisbon?",
+"Lisbon is the capital of Portugal."
+],
+[
+"What currency do they use in Switzerland?",
+"The currency of Switzerland is the Swiss Franc (CHF)."
+],
+[
+"Can I pay with euros in Croatia?",
+"You pay with the euro in Croatia."
+],
+[
+"What's the dialling code for Greece?",
+"The dialling code for Greece is +30 or 0030."
+],
+[
+"Which country has the code +43?",
+"The code +43 belongs to Austria."
+],
+[
+"Population of Italy",
+"About 59 million people live in Italy."
+],
+[
+"How many people live in Germany",
+"About 8"
+],
+[
+"How big is Portugal?",
+"Portugal covers about 92"
+],
+[
+"What language is spoken in Brazil?",
+"The official language of Brazil: Portuguese."
+],
+[
+"emergency number in the USA",
+"The emergency number in the United States is 911."
+],
+[
+"Do they drive on the left in England?",
+"In the United Kingdom people drive on the left."
+],
+[
+"Do I need a plug adapter in Thailand?",
+"In Thailand European plugs only"
+],
+[
+"Is Switzerland in the EU?",
+"No, Switzerland is not"
+],
+[
+"Is Croatia a member of the EU?",
+"Yes, Croatia"
+],
+[
+"Where is Kenya?",
+"Kenya is in Africa."
+],
+[
+"What continent is Egypt on?",
+"Egypt is in Africa."
+],
+[
+"What is the largest country in the world?",
+"The largest country in the world is Russia"
+],
+[
+"biggest country in Africa",
+"The largest country in Africa is Algeria"
+],
+[
+"Smallest country in Europe",
+"The smallest country in Europe is Vatican"
+],
+[
+"Which country has the most people?",
+"The country with the most people in the world is India"
+],
+[
+"How many countries are there?",
+"The United Nations"
+],
+[
+"How many countries are in the EU?",
+"The EU has 27"
+],
+[
+"Which countries are in the EU?",
+"The EU countries are"
+],
+[
+"When am I flying to Spain?",
+null
+],
+[
+"What's the weather in Italy?",
+null
+],
+[
+"What time is it in Japan?",
+null
+],
+[
+"How much is a flight to Spain?",
+null
+],
+[
+"How much is 100 euros in Switzerland?",
+null
+],
+[
+"Do I need a passport for Turkey?",
+null
+],
+[
+"Where is my passport?",
+null
+],
+[
+"Emergency number",
+null
+],
+[
+"How big is my garden?",
+null
+],
+[
+"What's on in Berlin today?",
+null
+],
+[
+"When is the public holiday in Spain?",
+null
+],
+[
+"How much money do I need in Spain?",
+null
+],
+[
+"Which language am I learning?",
+null
+],
+[
+"How far is it to France?",
+null
+],
+[
+"And Italy?",
+null
+],
+[
+"Where are the scissors?",
+null
+],
+[
+"Where is my hotel in Paris?",
+null
+],
+[
+"Biggest city in Germany",
+null
+]
+],
+"f": [
+[
+"Capital of Spain",
+"The capital of Spain"
+],
+[
+"And of Italy?",
+"The capital of Italy is Rome."
+],
+[
+"And the currency?",
+"You pay with the euro in Italy."
+],
+[
+"And in Switzerland?",
+"The currency of Switzerland"
+],
+[
+"And how many people live there?",
+"About 9.1 million"
+]
+]
+},
+"el": {
+"adapter": "Χρειάζομαι αντάπτορα σε {c};",
+"alle": [
+"Πρωτεύουσα {c}",
+"Νόμισμα {c}",
+"Κωδικός κλήσης {c}",
+"Πληθυσμός {c}",
+"Πόσο μεγάλη είναι {c};",
+"Τι γλώσσα μιλάνε σε {c};",
+"Αριθμός έκτακτης ανάγκης {c}",
+"Οδηγούν αριστερά σε {c};",
+"Πού βρίσκεται {c};",
+"Χρειάζομαι αντάπτορα σε {c};",
+"Είναι {c} στην ΕΕ;"
+],
+"t": [
+[
+"Ποια είναι η πρωτεύουσα της Ισπανίας;",
+"Ισπανία – πρωτεύουσα: Μαδρίτη."
+],
+[
+"Ποια είναι η πρωτεύουσα της Γερμανίας;",
+"Γερμανία – πρωτεύουσα: Βερολίνο."
+],
+[
+"Πρωτεύουσα της Ολλανδίας",
+"Ολλανδία – πρωτεύουσα: Άμστερνταμ. Έδρα"
+],
+[
+"Σε ποια χώρα είναι πρωτεύουσα η Βιέννη;",
+"Βιέννη: είναι πρωτεύουσα στη χώρα Αυστρία."
+],
+[
+"Τι νόμισμα έχει η Ελβετία;",
+"Ελβετία – νόμισμα:"
+],
+[
+"Με τι πληρώνουν στην Κροατία;",
+"Κροατία: πληρώνεις με ευρώ."
+],
+[
+"Ποιος είναι ο κωδικός κλήσης της Γερμανίας;",
+"Γερμανία – κωδικός κλήσης: +49 ή 0049."
+],
+[
+"Ποια χώρα έχει τον κωδικό +43;",
+"Κωδικός +43: Αυστρία."
+],
+[
+"Πόσους κατοίκους έχει η Ιταλία;",
+"Ιταλία: περίπου 59 εκατομμύρια κάτοικοι."
+],
+[
+"Πόσο μεγάλη είναι η Πορτογαλία;",
+"Πορτογαλία – έκταση"
+],
+[
+"Τι γλώσσα μιλάνε στη Βραζιλία;",
+"Βραζιλία – επίσημη γλώσσα: Πορτογαλικά."
+],
+[
+"Αριθμός έκτακτης ανάγκης στην Αμερική",
+"ΗΠΑ – αριθμός έκτακτης ανάγκης: 911."
+],
+[
+"Οδηγούν αριστερά στην Αγγλία;",
+"Ηνωμένο Βασίλειο: οδηγούν αριστερά."
+],
+[
+"Χρειάζομαι αντάπτορα στην Ταϊλάνδη;",
+"Ταϊλάνδη: τα δικά μας"
+],
+[
+"Είναι η Ελβετία στην ΕΕ;",
+"Όχι"
+],
+[
+"Είναι η Κροατία μέλος της ΕΕ;",
+"Ναι"
+],
+[
+"Πού βρίσκεται η Κένυα;",
+"Κένυα: βρίσκεται στην Αφρική."
+],
+[
+"Ποια είναι η μεγαλύτερη χώρα στον κόσμο;",
+"Η μεγαλύτερη χώρα στον κόσμο: Ρωσία"
+],
+[
+"Μεγαλύτερη χώρα της Αφρικής",
+"Η μεγαλύτερη χώρα στην Αφρική: Αλγερία"
+],
+[
+"Ποια είναι η μικρότερη χώρα του κόσμου;",
+"Η μικρότερη χώρα στον κόσμο: Βατικανό"
+],
+[
+"Ποια χώρα έχει τους περισσότερους κατοίκους;",
+"Η χώρα με τους περισσότερους κατοίκους στον κόσμο: Ινδία"
+],
+[
+"Πόσες χώρες υπάρχουν;",
+"Τα Ηνωμένα Έθνη"
+],
+[
+"Πόσες χώρες έχει η ΕΕ;",
+"Η ΕΕ έχει 27"
+],
+[
+"Ποιες χώρες είναι στην ΕΕ;",
+"Οι χώρες της ΕΕ:"
+],
+[
+"Πότε πετάω για Ισπανία;",
+null
+],
+[
+"Τι καιρό κάνει στην Ιταλία;",
+null
+],
+[
+"Τι ώρα είναι στην Ιαπωνία;",
+null
+],
+[
+"Πόσο κοστίζει μια πτήση για Ισπανία;",
+null
+],
+[
+"Χρειάζομαι διαβατήριο για την Τουρκία;",
+null
+],
+[
+"Πού είναι το διαβατήριό μου;",
+null
+],
+[
+"Πόσο μεγάλος είναι ο κήπος μου;",
+null
+],
+[
+"Πού είναι το ξενοδοχείο μου στο Παρίσι;",
+null
+],
+[
+"Πόσα λεφτά χρειάζομαι στην Ισπανία;",
+null
+],
+[
+"Και η Ιταλία;",
+null
+],
+[
+"Πού είναι το ψαλίδι;",
+null
+]
+],
+"f": [
+[
+"Πρωτεύουσα της Ισπανίας",
+"Ισπανία"
+],
+[
+"Και της Ιταλίας;",
+"Ιταλία – πρωτεύουσα: Ρώμη."
+],
+[
+"Και το νόμισμα;",
+"Ιταλία: πληρώνεις με ευρώ."
+],
+[
+"Και στην Ελβετία;",
+"Ελβετία – νόμισμα"
+]
+]
+}
+}

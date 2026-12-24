@@ -7,7 +7,7 @@
 // Daten: app/laender/<sprache>.json, gebaut aus Wikidata, Weltbank (Einwohner) und Wikipedia (Kennzeichen) mit automation/laender/
 // Zeile: [ISO, Name, andere Namen, Dativ mit Artikel, "auf"?, Hauptstadt, Zusatz, Währung, Code, Vorwahl, Einwohner, km², Kontinent, Fahrseite, Stecker, Sprachen, Notruf, EU?]
 (function (root) {
-  var VERSION = 2;
+  var VERSION = 3;
   var L = {
     de: {
       loc: "de-DE",
@@ -67,12 +67,37 @@
         big: "The largest country {w} is {c}, with about {x} square kilometres.", small: "The smallest country {w} is {c}, with about {x} square kilometres.", most: "The country with the most people {w} is {c}: about {x}.",
         count: "The United Nations has 193 countries. With the Vatican and Palestine, 195 are often counted.", euCount: "The EU has 27 member countries.", euList: "The EU countries are {l}."
       }
+    },
+    el: {
+      loc: "el-GR", and: " και ", flex: [1, 3, 4], big: ["δισεκατομμύριο", "δισεκατομμύρια", "εκατομμύριο", "εκατομμύρια"],
+      fill: "ποια|ποιο|ποιοσ|ποιεσ|ποιουσ|ποιον|τι|που|πωσ|ποσο|ειναι|εχει|εχουν|ο|η|το|οι|τα|του|τησ|των|τον|την|τη|τισ|τουσ|σε|στο|στη|στην|στον|στα|στισ|στουσ|με|για|απο|και|να|μου|πεσ|ενα|μια|χωρα|χωρασ|κρατοσ|livo|λιβο|hey|παρακαλω|σημερα|ακριβωσ|περιπου|λεγεται|ξερεισ|υπαρχει|εκει|επισημη|επισημο|θα",
+      q: {
+        cap: "πρωτευουσα(?:σ)?", em: "(?:αριθμοσ|αριθμο|τηλεφωνο|νουμερο) (?:εκτακτησ αναγκησ|αναγκησ|αστυνομιασ|ασθενοφορου)|εκτακτη αναγκη|εκτακτησ αναγκησ",
+        tel: "(?:τηλεφωνικοσ |διεθνησ )?(?:κωδικοσ|κωδικο)(?: κλησησ| χωρασ| τηλεφωνου)?|προθεμα", eu: "(?:μελοσ |μεσα |ανηκει )*(?:τησ |στην |στη )?(?:εε|ευρωπαικη ενωση|ευρωπαικησ ενωσησ)", cur: "νομισμα|νομισματα|λεφτα|(?:πληρωνω|πληρωνουν|πληρωνουμε|πληρωνεισ)(?: με)?(?: ευρω)?|ευρω",
+        pop: "πληθυσμοσ|πληθυσμο|κατοικοι|κατοικουσ|ποσοι (?:ανθρωποι )?(?:μενουν|ζουν)|ποσο κοσμο", area: "ποσο μεγαλ(?:η|ο|οσ|α|εσ)|εκταση|τετραγωνικα χιλιομετρα", side: "οδηγουν(?: (?:αριστερα|δεξια))?(?: η (?:αριστερα|δεξια))?|οδηγω (?:αριστερα|δεξια)|(?:αριστερα|δεξια)",
+        plug: "ανταπτορα|ανταπτορασ|πριζα|πριζεσ|φισ|μετασχηματιστη", lang: "γλωσσα|γλωσσεσ|μιλανε|μιλουν|μιλαει", cont: "ηπειρο|ηπειροσ|που (?:ειναι|βρισκεται|βρισκονται|πεφτει)|(?:στην )?(?:ευρωπη|ασια|αφρικη)"
+      },
+      extra: { cap: "πολη", em: "καλω|παιρνω|αριθμοσ|αριθμο|τηλεφωνο|αστυνομια|ασθενοφορο|καλεσω|παρω", tel: "τηλεφωνο|κωδικοσ|κωδικο|αριθμοσ|καλω|παρω", eu: "μελοσ|μεσα|ακομα|ανηκει", cur: "πληρωνω|πληρωνουν|ευρω|χρησιμοποιουν|χρησιμοποιει|μπορω|πληρωσω|ισχυει", pop: "κατοικουσ|κατοικοι|ποσουσ|ποσοι|ανθρωποι|ζουν|μενουν", area: "μεγαλη|εκταση|τετραγωνικα|χιλιομετρα|ποσα", side: "δρομο|αριστερα|δεξια|οδηγουν|αυτοκινητα|πλευρα|ποια|οδηγω|η",
+        plug: "χρειαζομαι|ταξιδι|τυπο|ρευμα|εχουν|χρειαζεται|κανει|δικο", lang: "μιλανε|μιλουν|ποιεσ|γλωσσεσ|γλωσσα", cont: "ανηκει|βρισκεται|ηπειρο|χαρτη|βρισκονται|κοσμο" },
+      top: { rx: "χωρα|χωρεσ|κρατοσ", big: "(?:πιο )?μεγαλυτερη|πιο μεγαλη|μεγαλυτερο", small: "μικροτερη|πιο μικρη|μικροτερο", most: "(?:τουσ )?περισσοτερουσ (?:κατοικουσ|ανθρωπουσ)|μεγαλυτερο πληθυσμο|πιο πολλουσ (?:κατοικουσ|ανθρωπουσ)" }, world: "κοσμου|κοσμο|γησ|γη|ολου|σε|εκταση",
+      count: /^ποσεσ χωρεσ (?:υπαρχουν|εχει|υπαρχουν στον|εχει ο)(?: στον)?(?: κοσμο| κοσμοσ)?$/, euCount: /^ποσ(?:εσ χωρεσ|α μελη|α κρατη) (?:εχει|ειναι|ανηκουν|υπαρχουν)(?: (?:η|στην|στη))? (?:εε|ευρωπαικη ενωση)$/, euList: /^(?:ποιεσ (?:ειναι )?(?:οι )?)?χωρεσ(?: (?:ειναι|ανηκουν))? (?:τησ |στην |στη )?(?:εε|ευρωπαικησ ενωσησ|ευρωπαικη ενωση)$/,
+      cont: { "ευρωπησ": "eu", "ευρωπη": "eu", "ασιασ": "as", "ασια": "as", "αφρικησ": "af", "αφρικη": "af", "νοτιασ αμερικησ": "sa", "νοτια αμερικη": "sa", "βορειασ αμερικησ": "na", "βορεια αμερικη": "na", "ωκεανιασ": "oc", "ωκεανια": "oc" },
+      inC: { eu: "στην Ευρώπη", as: "στην Ασία", af: "στην Αφρική", na: "στη Βόρεια Αμερική", sa: "στη Νότια Αμερική", oc: "στην Ωκεανία", K: "στην Καραϊβική και ανήκει στη Βόρεια Αμερική", "": "στον κόσμο", EU: "στην ΕΕ" },
+      say: {
+        cap: "{C} – πρωτεύουσα: {x}.", capOf: "{x}: είναι πρωτεύουσα στη χώρα {c}.", disputed: " Το καθεστώς της πόλης αμφισβητείται διεθνώς.", seat: " Έδρα της κυβέρνησης: {x}.", seats: { NL: "Χάγη", BO: "Λα Πας", ZA: "Πρετόρια, Κέιπ Τάουν και Μπλουμφοντέιν" },
+        cur: "{C} – νόμισμα: {x} ({k}).", eur: "{C}: πληρώνεις με ευρώ.", tel: "{C} – κωδικός κλήσης: {x} ή 00{y}.", telOf: "Κωδικός {x}: {l}.", pop: "{C}: περίπου {x} κάτοικοι.", area: "{C} – έκταση: περίπου {x} τετραγωνικά χιλιόμετρα.",
+        lang: "{C} – επίσημη γλώσσα: {l}.", langs: "{C} – επίσημες γλώσσες: {l}.", em: "{C} – αριθμός έκτακτης ανάγκης: {x}.", emOr: " ή ", emPR: "{C} – αστυνομία: {p}, ασθενοφόρο: {a}.", emNo: "{C}: τον αριθμό έκτακτης ανάγκης δεν τον ξέρω με σιγουριά. Από κινητό συχνά δουλεύει το 112. Ρώτα καλύτερα στο ξενοδοχείο μόλις φτάσεις.",
+        l: "{C}: οδηγούν αριστερά. Όταν περπατάς, κοίτα πρώτα δεξιά.", r: "{C}: οδηγούν δεξιά.", ok: "{C}: τα δικά μας φις ταιριάζουν, δεν χρειάζεσαι αντάπτορα.", nein: "{C}: τα δικά μας φις δεν ταιριάζουν, χρειάζεσαι αντάπτορα.", teils: "{C}: τα δικά μας φις ταιριάζουν μόνο εν μέρει. Πάρε για σιγουριά έναν αντάπτορα.",
+        cont: "{C}: βρίσκεται {x}.", cont2: "{C}: βρίσκεται {x} και με ένα μικρότερο κομμάτι {y}.", euY: "Ναι, είναι μέλος της ΕΕ: {c}.", euN: "Όχι, δεν είναι μέλος της ΕΕ: {c}.",
+        big: "Η μεγαλύτερη χώρα {w}: {c}, με περίπου {x} τετραγωνικά χιλιόμετρα.", small: "Η μικρότερη χώρα {w}: {c}, με περίπου {x} τετραγωνικά χιλιόμετρα.", most: "Η χώρα με τους περισσότερους κατοίκους {w}: {c}, περίπου {x}.",
+        count: "Τα Ηνωμένα Έθνη έχουν 193 χώρες. Μαζί με το Βατικανό και την Παλαιστίνη συχνά μετράμε 195.", euCount: "Η ΕΕ έχει 27 χώρες.", euList: "Οι χώρες της ΕΕ: {l}."
+      }
     }
   };
   var DB = {}, job = {}, mem = null;
   function lang() { return typeof LANG !== "undefined" ? LANG : "de"; }
   function norm(t) {
-    return String(t || "").toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'`´ʻ]/g, " ").replace(/(\d)[.](?=\d)/g, "$1").replace(/ı/g, "i").replace(/ł/g, "l").replace(/[^a-z0-9+а-яα-ω]+/g, " ").replace(/\s+/g, " ").trim();
+    return String(t || "").toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'`´ʻ]/g, " ").replace(/(\d)[.](?=\d)/g, "$1").replace(/ı/g, "i").replace(/ł/g, "l").replace(/ς/g, "σ").replace(/[^a-z0-9+а-яα-ω]+/g, " ").replace(/\s+/g, " ").trim();
   }
   function esc(x) { return x.replace(/[+]/g, "\\+"); }
   // Tabelle merken: Namen (längste zuerst), damit "Guinea-Bissau" vor "Guinea" gefunden wird
@@ -219,10 +244,11 @@
   function rx(x) { return new RegExp("(^| )(?:" + x + ")(?= |$)"); }
   function cut(s, m) { return (s.slice(0, m.index) + " " + s.slice(m.index + m[0].length)).replace(/\s+/g, " ").trim(); }
   function flexed(n, X) { // "Hiszpania" -> auch "Hiszpanii": jedes längere Wort darf am Ende anders lauten
-    return n.split(" ").map(function (w) { return w.length < 5 || !X.flex[1] ? esc(w) : esc(w.slice(0, w.length - X.flex[0])) + "[a-zα-ω]{0," + X.flex[1] + "}"; }).join(" ");
+    return n.split(" ").map(function (w) { return w.length < (X.flex[2] || 5) || !X.flex[1] ? esc(w) : esc(w.slice(0, w.length - X.flex[0])) + "[a-zα-ω]{0," + X.flex[1] + "}"; }).join(" ");
   }
   function prep(l, D, X) {
-    D.rx = D.names.map(function (x) { return [rx(flexed(x[0], X)), x[1]]; });
+    D.rx = D.names.map(function (x) { return [rx(esc(x[0])), x[1]]; });
+    if (X.flex[1]) D.rx = D.rx.concat(D.names.map(function (x) { return [rx(flexed(x[0], X)), x[1]]; })); // erst wörtlich (Ιράν vor Ιράκ), dann gebeugt
     D.caps2 = D.all.map(function (o) { return [norm(o.cap), o]; }).filter(function (x) { return x[0]; }).sort(function (a, b) { return b[0].length - a[0].length; }).map(function (x) { return [rx(flexed(x[0], X) + (x[0] === "washington d c" ? "|washington" : "")), x[1]]; });
     X.qx = Object.keys(X.q).map(function (k) { return [k, new RegExp("(^| )(?:" + X.q[k] + ")(?= |$)")]; });
     D.ready = 1;
@@ -244,7 +270,7 @@
     var list = function (a) { return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + X.and + a[a.length - 1]; };
     if (X.euCount.test(s)) return T.euCount;
     if (X.count.test(s)) return T.count;
-    if (X.euList.test(s) && /(^| )(eu|european|ee|ue|ευρωπαικ\S*|europe\S*|unii|uniao|ab|avrupa) ?/.test(s)) return fillIn(T.euList, null, { l: list(D.all.filter(function (o) { return o.eu; }).map(function (o) { return o.dat; })) });
+    if (X.euList.test(s) && /(^| )(eu|european|ee|εε|ue|ευρωπαικ\S*|europe\S*|unii|uniao|ab|avrupa) ?/.test(s)) return fillIn(T.euList, null, { l: list(D.all.filter(function (o) { return o.eu; }).map(function (o) { return o.dat; })) });
     // Vorwahl -> Land
     if ((m = /(?:^| )(?:\+|00) ?(\d{1,4})(?= |$)/.exec(s)) && (r = cut(s, m)) && bare(r.replace(rx(X.q.tel), " "), X, X.extra.tel)) {
       f = D.all.filter(function (c) { return c.tel === "+" + m[1]; });
