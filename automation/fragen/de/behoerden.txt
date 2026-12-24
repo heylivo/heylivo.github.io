@@ -6,9 +6,9 @@
 
 134 Wie lange dauert ein neuer Reisepass?
 ~ reisepass dauer | reisepass beantragen wie lange dauert es | wie lange auf reisepass warten | express reisepass | wann ist der neue reisepass fertig
-= In Deutschland meist einige Wochen, vor den Ferien länger. Mit Aufpreis geht es per Express schneller.
+= In Deutschland etwa vier bis fünf Wochen, vor den Ferien oft länger. Mit Aufpreis geht es per Express in wenigen Tagen.
 > Reisepass abholen | i28
-# ?
+# Stadt München | https://stadt.muenchen.de/service/info/reisepass/1063453/
 
 135 Was muss ich bei einem Umzug alles ummelden?
 ~ umzug ummelden | wo muss ich mich ummelden | adresse ändern umzug | checkliste ummelden umzug | wem muss ich meine neue adresse mitteilen
@@ -20,7 +20,7 @@
 ~ kassenbon aufheben | wie lange quittungen aufheben | kassenzettel aufbewahren | wie lange rechnung für garantie aufheben | bon verblasst
 = Bei Geräten mindestens zwei Jahre, solange du Mängel melden kannst. Mach ein Foto, weil Bons verblassen.
 > Gewährleistung endet | i730
-# ?
+# Verbraucherzentrale Niedersachsen | https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/aufbewahrungsfristen-kann-das-weg-120019
 
 137 Wie oft sollte ich meine Versicherungen prüfen?
 ~ versicherungen prüfen | versicherungen vergleichen wie oft | welche versicherungen überprüfen | wann versicherungen prüfen | versicherungscheck
@@ -44,55 +44,55 @@
 ~ ummelden frist | wohnsitz ummelden | anmeldung neue wohnung frist | wohnsitz anmelden
 = In Deutschland zwei Wochen nach dem Einzug. Du brauchst Ausweis und die Bestätigung vom Vermieter.
 > Wohnsitz ummelden | i7
-# ? DE
+# Bundesmeldegesetz, § 17 | https://www.gesetze-im-internet.de/bmg/__17.html | DE
 
 291 Wie kündige ich meine Wohnung?
 ~ wohnung kündigen | mietvertrag kündigen | kündigungsfrist wohnung
 = In Deutschland schriftlich mit drei Monaten Frist. Die Kündigung muss bis zum dritten Werktag des Monats beim Vermieter sein.
 > Wohnung kündigen | i7
-# ? DE
+# Bürgerliches Gesetzbuch, § 573c | https://www.gesetze-im-internet.de/bgb/__573c.html | DE
 
 292 Bis wann muss ich den Führerschein umtauschen?
 ~ führerschein umtauschen | alter führerschein frist | führerschein umtausch pflicht
 = In Deutschland gestaffelt, spätestens bis zum 19. Januar 2033. Deine Frist hängt vom Geburtsjahr oder vom Ausstellungsjahr ab.
 > Führerschein umtauschen | i30
-# ? DE
+# Bundesregierung | https://www.bundesregierung.de/breg-de/aktuelles/faq-fuehrerschein-umtausch-1842574 | DE
 
 293 Wie bekomme ich eine Geburtsurkunde?
 ~ geburtsurkunde beantragen | neue geburtsurkunde | geburtsurkunde bestellen
 = Beim Standesamt des Geburtsorts, oft auch online. Du brauchst deinen Ausweis und zahlst eine kleine Gebühr.
 > Geburtsurkunde beantragen | i7
-# ? DE
+# BayernPortal | https://www.bayernportal.de/dokumente/leistung/0624583194180 | DE
 
 294 Wie beantrage ich ein Führungszeugnis?
 ~ führungszeugnis beantragen | polizeiliches führungszeugnis | führungszeugnis dauer
-= Beim Bürgeramt oder online beim Bundesamt für Justiz. Es kommt meist nach ein bis zwei Wochen per Post.
+= Beim Bürgeramt oder schneller online beim Bundesamt für Justiz. Es kommt per Post, rechne mit drei bis vier Wochen.
 > Führungszeugnis beantragen | i1
-# ? DE
+# Stadt Bremen | https://www.service.bremen.de/dienstleistungen/fuehrungszeugnis-beantragen-8371 | DE
 
 295 Was mache ich, wenn mein Ausweis gestohlen wurde?
 ~ ausweis gestohlen | personalausweis verloren | ausweis verloren | perso weg
 = Melde es der Polizei und dem Bürgeramt und sperr die Online-Funktion unter 116 116. Beantrage dann einen neuen.
 > Neuen Ausweis beantragen | i1
-# ? DE
+# Stadt München | https://stadt.muenchen.de/service/info/verlust-oder-diebstahl-personalausweis/1076889/ | DE
 
 296 Wie lange kann ich Einspruch gegen einen Bescheid einlegen?
 ~ einspruch bescheid frist | widerspruch frist | steuerbescheid einspruch | bescheid widersprechen
 = In Deutschland meist einen Monat. Die genaue Frist steht am Ende des Bescheids.
 > Einspruch einlegen | i14
-# ? DE
+# Abgabenordnung, § 355 | https://www.gesetze-im-internet.de/ao_1977/__355.html | DE
 
 297 Wann muss ich mich arbeitslos melden?
 ~ arbeitslos melden | arbeitsuchend melden | arbeitslosengeld beantragen | gekündigt was tun
 = Arbeitsuchend spätestens drei Monate vor dem Ende oder binnen drei Tagen nach der Kündigung. Arbeitslos spätestens am ersten Tag ohne Arbeit.
 > Arbeitsuchend melden | i1
-# ? DE
+# Agentur für Arbeit | https://www.arbeitsagentur.de/vor-ort/bielefeld/leitfaden | DE
 
 298 Wie oft sollte ich mein Testament prüfen?
 ~ testament prüfen | testament schreiben | testament ändern
 = Alle paar Jahre und nach Heirat, Geburt oder Trennung. Ein eigenes Testament muss in Deutschland ganz von Hand geschrieben und unterschrieben sein.
 > Testament prüfen | m36
-# ? DE
+# Bürgerliches Gesetzbuch, § 2247 | https://www.gesetze-im-internet.de/bgb/__2247.html | DE
 
 299 Brauche ich eine Vorsorgevollmacht?
 ~ vorsorgevollmacht | patientenverfügung | betreuungsverfügung | vollmacht für den notfall
@@ -104,10 +104,10 @@
 ~ unterlagen aufbewahren | dokumente aufheben wie lange | welche papiere wegwerfen | ordner ausmisten
 = Urkunden, Zeugnisse und Rentenunterlagen für immer. Verträge, bis sie enden und noch etwa drei Jahre.
 > Unterlagen aussortieren | m12
-# ?
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/aufbewahrungspflichten-welche-unterlagen-muss-ich-wie-lange-behalten-84296
 
 301 Wie richte ich einen Nachsendeauftrag ein?
 ~ nachsendeauftrag | post nachsenden | nachsendeauftrag wann | nachsendeauftrag stellen
-= Online bei der Deutschen Post oder in der Filiale, am besten zwei Wochen vor dem Umzug.
+= Online bei der Deutschen Post oder in der Filiale, am besten zwei bis drei Wochen vor dem Umzug, spätestens fünf Werktage vorher.
 > Nachsendeauftrag einrichten | l14
-# ? DE
+# Deutsche Post | https://www.deutschepost.de/de/n/nachsendeservice/haeufige-fragen.html | DE

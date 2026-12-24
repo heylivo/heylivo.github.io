@@ -2,7 +2,7 @@
 ~ notruf nummer | welche nummer bei notfall | nummer der polizei | nummer der feuerwehr | wie rufe ich einen krankenwagen | notrufnummer rettungsdienst
 = Die 112 für Feuerwehr und Rettungsdienst, in der ganzen EU und kostenlos. Die Polizei erreichst du in Deutschland unter 110.
 > Notfallnummern aufschreiben | i1
-# ?
+# Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
 61 Welche Nummer hat der ärztliche Bereitschaftsdienst?
 ~ ärztlicher notdienst nummer | bereitschaftsdienst arzt | arzt am wochenende | arzt nachts erreichen | nummer 116117 | praxis zu wohin am feiertag
@@ -26,25 +26,25 @@
 ~ wie viel schlaf braucht man | wie viele stunden soll ich schlafen | schlafdauer erwachsene | wie lange schlafen ist gesund
 = Die meisten brauchen 7 bis 9 Stunden.
 > Früher ins Bett | d1
-# ?
+# AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
 
 65 Wie oft sollte man die Zahnbürste wechseln?
 ~ zahnbürste wechseln | wann neue zahnbürste | wie lange benutzt man eine zahnbürste | bürstenkopf wechseln | elektrische zahnbürste aufsatz wechseln
 = Etwa alle drei Monate, oder früher, wenn die Borsten abstehen.
 > Zahnbürste wechseln | m3
-# ?
+# Barmer | https://www.barmer.de/gesundheit-verstehen/koerper/zahn/zahnpflege-1054732
 
 66 Wie lange sollte man Hände waschen?
 ~ hände waschen wie lange | wie wäscht man hände richtig | wie viele sekunden hände waschen
-= Mindestens 20 Sekunden, mit Seife.
+= 20 bis 30 Sekunden, mit Seife. Danach gut abspülen.
 > Seife nachkaufen | m1
-# ?
+# Gesundheitsportal Österreich | https://www.gesundheit.gv.at/krankheiten/immunsystem/haendewaschen.html
 
 103 Wie oft sollte man zum Zahnarzt gehen?
 ~ zahnarzt wie oft | wie oft zahnarzt kontrolle | wie oft zur zahnkontrolle | bonusheft zahnarzt wie oft
 = Zur Kontrolle meist ein- bis zweimal im Jahr. In Deutschland zählt das jährliche Datum für dein Bonusheft.
 > Zahnarzt-Kontrolle | m6
-# ?
+# Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
 
 104 Wie oft muss man Tetanus auffrischen?
 ~ tetanus auffrischen | tetanusimpfung wie oft | wie lange hält tetanus | wann tetanus impfen | wundstarrkrampf impfung auffrischen
@@ -56,7 +56,7 @@
 ~ hausapotheke prüfen | hausapotheke kontrollieren | abgelaufene medikamente aussortieren | hausapotheke wie oft überprüfen
 = Einmal im Jahr. Sortiere Abgelaufenes aus und ersetze, was fehlt.
 > Hausapotheke prüfen | m12
-# ?
+# Öko-Test | https://www.oekotest.de/gesundheit-medikamente/Hausapotheke-Warum-sie-nicht-ins-Badezimmer-gehoert_15356_1.html
 
 106 Wann ist die beste Zeit für die Grippeimpfung?
 ~ grippeimpfung wann | wann gegen grippe impfen | beste zeit grippeimpfung | grippe impfung monat
@@ -66,39 +66,39 @@
 
 107 Wie oft sollte man die Augen prüfen lassen?
 ~ augen testen lassen wie oft | sehtest wie oft | wie oft zum augenarzt | wie oft zum optiker | augenarzt kontrolle
-= Mit Brille etwa alle ein bis zwei Jahre. Siehst du plötzlich schlechter, geh sofort zum Arzt.
-> Augen prüfen lassen | m24
-# ?
+= Mit Brille am besten einmal im Jahr. Siehst du plötzlich schlechter, geh sofort zum Arzt.
+> Augen prüfen lassen | m12
+# PTAheute | https://www.ptaheute.de/aktuelles/2025/08/26/sind-regelmaessige-sehtests-sinnvoll
 
 206 Wie oft sollte man zum Hautkrebs-Screening?
 ~ hautkrebs screening | hautscreening wie oft | muttermale kontrollieren lassen | hautkrebsvorsorge
 = Ab 35 zahlen die gesetzlichen Kassen in Deutschland alle zwei Jahre eine Untersuchung. Verändert sich ein Muttermal, geh gleich hin.
 > Hautkrebs-Screening | m24
-# ? DE
+# Kassenärztliche Bundesvereinigung | https://www.kbv.de/praxis/patientenversorgung/praevention/hautkrebs-frueherkennung | DE
 
 207 Wie oft kann ich zum Check-up beim Hausarzt?
 ~ check up hausarzt | gesundheitsuntersuchung wie oft | vorsorgeuntersuchung hausarzt | check up 35
 = Mit gesetzlicher Kasse in Deutschland ab 35 alle drei Jahre. Zwischen 18 und 34 gibt es ihn einmal.
 > Check-up beim Hausarzt | m36
-# ? DE
+# Bundesgesundheitsministerium | https://www.bundesgesundheitsministerium.de/checkup/ | DE
 
 208 Wie viele Schritte sollte man am Tag gehen?
 ~ schritte am tag | 10000 schritte | wie viel gehen am tag
-= Schon 7.000 bis 8.000 Schritte tun gut. Es müssen nicht 10.000 sein, und jeder Schritt mehr zählt.
+= Schon 7.000 Schritte tun gut. Es müssen nicht 10.000 sein.
 > Spazieren gehen | d1
-# ?
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/bewegung-7000-schritte/
 
 209 Wie viel Sport sollte man pro Woche machen?
 ~ sport pro woche | wie oft sport machen | wie viel bewegung ist gesund | wie oft trainieren
-= Erwachsene sollten sich mindestens 150 Minuten pro Woche bewegen, dazu zweimal Kraftübungen.
+= Erwachsene sollten sich mindestens 150 Minuten pro Woche bewegen, zum Beispiel zügig gehen.
 > Sport machen | d7
-# ?
+# Weltgesundheitsorganisation | https://www.who.int/news-room/fact-sheets/detail/physical-activity
 
 210 Wie oft sollte man Zahnseide benutzen?
 ~ zahnseide wie oft | zahnzwischenräume reinigen | interdentalbürste wie oft
 = Am besten einmal am Tag, zum Beispiel abends vor dem Zähneputzen.
 > Zahnseide benutzen | d1
-# ?
+# KKH | https://www.kkh.de/leistungen/zahn/zahnpflege/erwachsene
 
 211 Wie oft sollte man zur Zahnreinigung?
 ~ professionelle zahnreinigung | zahnreinigung wie oft | pzr abstand
@@ -110,34 +110,34 @@
 ~ erkältung dauer | wie lange erkältet | schnupfen wie lange | wann geht die erkältung weg
 = Meist eine bis zwei Wochen. Hast du hohes Fieber, Atemnot oder wird es schlimmer, geh zum Arzt.
 > Arzt anrufen, wenn es nicht besser ist | i7
-# ?
+# gesund.bund.de | https://gesund.bund.de/erkaeltung
 
 213 Wie nehme ich Medikamente richtig ein?
 ~ medikamente einnehmen | tabletten nicht vergessen | medikamente regelmäßig nehmen | tabletten einnahme
-= Immer zur gleichen Zeit und so, wie es Arzt oder Packungsbeilage sagen. Hast du eine Einnahme vergessen, frag in der Apotheke.
+= So, wie es Arzt oder Packungsbeilage sagen. Hast du eine Einnahme vergessen, nimm nie die doppelte Menge, sondern frag in der Apotheke.
 > Medikamente nehmen | d1
-# ?
+# AOK | https://www.aok.de/pk/uni/inhalt/so-wirken-medikamente-richtig/
 
 214 Was gehört in die Hausapotheke?
 ~ hausapotheke inhalt | hausapotheke zusammenstellen | hausapotheke checkliste
-= Pflaster und Verbandsmaterial, Fieberthermometer, Wunddesinfektion, Mittel gegen Schmerzen und Durchfall, dazu deine eigenen Medikamente.
+= Pflaster, Verbandsmaterial und Wundspray, dazu Mittel gegen Fieber, Schmerzen und Durchfall. Lass dich in der Apotheke beraten.
 > Hausapotheke auffüllen | m12
-# ?
+# Barmer | https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/fruehjahrsputz-in-der-hausapotheke-1153704
 
 215 Wo entsorge ich alte Medikamente?
 ~ medikamente entsorgen | abgelaufene tabletten wegwerfen | alte tabletten entsorgen
-= In Deutschland meist im Restmüll, gut verpackt. Wirf sie nie in die Toilette. Manche Apotheken nehmen sie an.
+= Nie in die Toilette. In Deutschland je nach Ort gut verpackt in den Restmüll, sonst zum Schadstoffmobil oder Recyclinghof. Manche Apotheken nehmen sie an.
 > Alte Medikamente entsorgen | m12
-# ? DE
+# aponet.de | https://www.aponet.de/artikel/hausapotheke-checken-so-lagern-und-entsorgen-sie-medikamente-richtig-31509 | DE
 
 216 Wie schütze ich mich vor Sonnenbrand?
 ~ sonnenbrand vermeiden | sonnencreme wie oft | sonnencreme nachcremen | sonnenschutz
 = Mittags im Schatten bleiben, Kleidung tragen und reichlich Sonnencreme nehmen. Etwa alle zwei Stunden und nach dem Baden nachcremen.
 > Sonnencreme kaufen | y05-01
-# ?
+# Bundesinstitut für Risikobewertung | https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/
 
 217 Wo finde ich meinen Impfpass?
 ~ impfpass verloren | impfausweis weg | impfpass prüfen | impfungen überprüfen
 = Frag in deiner Hausarztpraxis. Dort stehen viele Impfungen in der Akte, und du kannst einen neuen Pass bekommen.
 > Impfpass prüfen lassen | m12
-# ?
+# Barmer | https://www.barmer.de/gesundheit-verstehen/medizin/impfen/impfpass-1054664

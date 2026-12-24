@@ -2,7 +2,7 @@
 ~ notgroschen wie viel | wie hoch sollte der notgroschen sein | wie viel geld zurücklegen für notfälle | notreserve geld | wie viele monatsgehälter sparen
 = Oft werden 2 bis 3 Monatsgehälter empfohlen. Leg es so an, dass du jederzeit herankommst.
 > Notgroschen aufstocken | m1
-# ?
+# t3n, nach Verbraucherzentrale | https://t3n.de/news/notgroschen-sparen-geld-krisenfall-1636456/
 
 99 Wie oft sollte ich meine Kontoauszüge prüfen?
 ~ kontoauszug prüfen | wie oft kontoauszug kontrollieren | falsche abbuchung konto | konto kontrollieren wie oft
@@ -32,13 +32,13 @@
 ~ geld sparen | wie kann ich mehr sparen | tipps zum sparen | monatlich sparen
 = Richte gleich nach dem Gehalt einen Dauerauftrag auf ein Sparkonto ein. Was weg ist, gibst du nicht aus.
 > Sparrate prüfen | m6
-# ?
+# Finanztip | https://www.finanztip.de/daily/wie-viel-solltest-du-sparen-die-50-30-20-regel/
 
 193 Wie viel sollte man vom Gehalt sparen?
 ~ wie viel prozent sparen | sparquote | 50 30 20 regel | wie viel vom gehalt zurücklegen
 = Eine bekannte Faustregel ist 50 Prozent für Festes, 30 für Wünsche und 20 zum Sparen. Fang ruhig kleiner an.
 > Sparrate überweisen | m1
-# ?
+# Sparkasse | https://www.sparkasse.de/pk/ratgeber/finanzplanung/finanzen-und-haushalt/50-30-20-regel.html
 
 194 Wie komme ich aus dem Dispo?
 ~ dispo ausgleichen | konto überzogen | dispokredit loswerden | aus den schulden kommen
@@ -56,13 +56,13 @@
 ~ kontoauszüge aufbewahren | kontoauszug wie lange aufheben | alte kontoauszüge wegwerfen
 = Privat sind mindestens drei Jahre sinnvoll. So lange laufen in Deutschland viele Ansprüche.
 > Alte Kontoauszüge aussortieren | m12
-# ? DE
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/aufbewahrungspflichten-welche-unterlagen-muss-ich-wie-lange-behalten-84296 | DE
 
 197 Wann muss ich die Steuererklärung abgeben?
 ~ steuererklärung frist | steuererklärung bis wann | abgabefrist steuer | steuer abgeben wann
 = In Deutschland meist bis zum 31. Juli des Folgejahres. Mit Steuerberatung hast du länger Zeit.
 > Steuererklärung abgeben | y07-31
-# ? DE
+# Finanztip | https://www.finanztip.de/steuererklaerung/steuererklaerung-frist/ | DE
 
 198 Welche Belege brauche ich für die Steuererklärung?
 ~ belege steuererklärung | unterlagen für die steuer | steuerunterlagen sammeln | was brauche ich für die steuererklärung
@@ -74,13 +74,13 @@
 ~ girokonto wechseln | bank wechseln | konto umziehen | kontowechsel
 = Eröffne zuerst das neue Konto. Banken in der EU müssen dir beim Umzug der Daueraufträge und Lastschriften helfen.
 > Altes Konto prüfen und kündigen | i60
-# ?
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/banken-muessen-beim-kontowechsel-helfen-13051
 
 200 Wie spare ich Strom?
 ~ strom sparen | stromkosten senken | stromverbrauch senken | stromfresser finden
-= Stell den Kühlschrank auf 7 Grad, wasch bei 30 Grad und schalte Stand-by ab. LED-Lampen brauchen viel weniger Strom.
+= Stell den Kühlschrank auf 7 Grad, wasch bei 30 Grad und schalte Geräte ganz aus statt auf Stand-by.
 > Stromzähler ablesen | m1
-# ?
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/strom-sparen-im-haushalt-einfache-tipps-10734
 
 201 Wann muss ich den Stromzähler ablesen?
 ~ stromzähler ablesen | zählerstand melden | zählerstand notieren | gaszähler ablesen
@@ -92,7 +92,7 @@
 ~ rechnung verjährung | verjährungsfrist rechnung | alte rechnung noch bezahlen
 = In Deutschland meist nach drei Jahren. Die Frist beginnt am Ende des Jahres, in dem die Forderung entstanden ist.
 > Offene Rechnungen prüfen | y12-15
-# ? DE
+# Bürgerliches Gesetzbuch, §§ 195 und 199 | https://www.gesetze-im-internet.de/bgb/__199.html | DE
 
 203 Wie viel Trinkgeld gibt man?
 ~ trinkgeld wie viel | trinkgeld restaurant | trinkgeld prozent | trinkgeld friseur
@@ -104,7 +104,7 @@
 ~ phishing erkennen | gefälschte mail von der bank | betrug per e-mail | verdächtige mail
 = Sie macht Druck und will Daten oder einen Klick. Klick nichts an und ruf deine Bank unter der bekannten Nummer an.
 > Passwörter prüfen | m6
-# ?
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Spam-Phishing-Co/Passwortdiebstahl-durch-Phishing/Wie-erkenne-ich-Phishing-in-E-Mails-und-auf-Webseiten/wie-erkenne-ich-phishing-in-e-mails-und-auf-webseiten_node.html
 
 205 Was sollte ich beim Einkaufen im Supermarkt beachten?
 ~ beim einkaufen sparen | günstig einkaufen | lebensmittel günstig einkaufen | einkaufsliste schreiben

@@ -6,9 +6,9 @@
 
 68 Wie oft sollte man den Reifendruck prüfen?
 ~ reifendruck prüfen | wann reifendruck kontrollieren | luftdruck reifen wie oft | reifen aufpumpen wie oft
-= Etwa einmal im Monat und vor langen Fahrten. Miss bei kalten Reifen.
-> Reifendruck prüfen | m1
-# ?
+= Am besten alle zwei Wochen und vor langen Fahrten. Miss bei kalten Reifen.
+> Reifendruck prüfen | d14
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
 
 93 Wann wechselt man auf Winterreifen?
 ~ winterreifen wann | ab wann winterreifen | winterreifen pflicht | wann reifen wechseln | sommerreifen wann wechseln
@@ -44,7 +44,7 @@
 ~ tüv wie oft | hauptuntersuchung wie oft | tüv abstand | wann neuer tüv | wie oft tüv
 = In Deutschland ein neues Auto nach drei Jahren, danach alle zwei Jahre. Den Monat siehst du auf der Plakette hinten.
 > TÜV | m24
-# ? DE
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/hu-und-au/hu-und-au/ | DE
 
 179 Wie oft sollte man die Bremsen prüfen lassen?
 ~ bremsen prüfen | bremsbeläge wechseln wann | bremsen quietschen | bremsen kontrollieren lassen
@@ -66,9 +66,9 @@
 
 182 Wie alt dürfen Autoreifen sein?
 ~ reifen alter | wie lange halten autoreifen | reifen zu alt | dot nummer reifen
-= Nach etwa 8 bis 10 Jahren solltest du sie ersetzen, auch wenn das Profil noch gut ist. Das Alter zeigt die DOT-Nummer.
+= Nach zehn Jahren solltest du sie ersetzen, auch wenn das Profil noch gut ist. Das Alter zeigt die DOT-Nummer.
 > Reifenalter prüfen | m12
-# ?
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifenkauf/reifenalter/
 
 183 Was gehört in den Verbandskasten?
 ~ verbandskasten auto | verbandskasten abgelaufen | verbandkasten ablaufdatum | verbandskasten prüfen
@@ -80,7 +80,7 @@
 ~ autopanne | auto liegen geblieben | panne auf der autobahn | pannendienst rufen
 = Warnblinker an, Warnweste anziehen und hinter die Leitplanke gehen. Stell das Warndreieck auf und ruf dann den Pannendienst.
 > Pannenhilfe-Mitgliedschaft prüfen | m12
-# ?
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/unfall-schaden-panne/panne/autopanne-tipps/
 
 185 Was mache ich nach einem Unfall?
 ~ autounfall was tun | unfall gehabt | blechschaden was tun | nach einem autounfall
