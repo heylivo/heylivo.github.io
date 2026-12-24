@@ -27,3 +27,99 @@
 = Klumpen jeden Tag entfernen. Die ganze Streu etwa alle ein bis vier Wochen wechseln, je nach Sorte.
 > Katzenstreu wechseln | d14
 # ?
+
+218 Dürfen Hunde Zwiebeln essen?
+~ hund zwiebeln gefressen | zwiebel giftig hund | darf mein hund zwiebeln essen | knoblauch giftig für hunde
+= Nein, Zwiebeln und Knoblauch sind für Hunde und Katzen giftig, auch gekocht. Ruf sofort eine Tierarztpraxis an, wenn dein Tier welche gefressen hat.
+> Beim Tierarzt nachfragen | i0
+# ?
+
+219 Dürfen Katzen Schokolade essen?
+~ katze schokolade | katze hat schokolade gefressen | schokolade giftig für katzen | darf meine katze schokolade essen
+= Nein, Schokolade ist auch für Katzen giftig. Ruf sofort eine Tierarztpraxis an, wenn deine Katze welche gefressen hat.
+> Beim Tierarzt nachfragen | i0
+# ?
+
+220 Wie oft muss man einen Hund impfen?
+~ hund impfen | hundeimpfung wie oft | hund impfung auffrischen | tollwut impfung hund | wann muss der hund geimpft werden
+= Je nach Impfung jedes Jahr oder alle drei Jahre. Der nächste Termin steht im Impfpass, frag deine Tierarztpraxis.
+> Hund impfen lassen | m12
+# ?
+
+221 Wie oft muss man eine Katze entwurmen?
+~ katze entwurmen | katze wurmkur wie oft | entwurmung katze
+= Freigänger etwa alle drei Monate oder öfter, reine Wohnungskatzen oft ein- bis zweimal im Jahr. Frag deine Tierarztpraxis.
+> Katze entwurmen | m3
+# ?
+
+222 Wie oft sollte man mit dem Hund rausgehen?
+~ hund gassi gehen wie oft | wie oft gassi | wie lange mit dem hund spazieren | hund wie oft raus
+= Meist mindestens dreimal am Tag, zusammen ein bis zwei Stunden. Es hängt von Alter und Rasse ab.
+> Mit dem Hund rausgehen | d1
+# ?
+
+223 Wie oft füttert man einen Hund?
+~ hund füttern wie oft | hund fütterung am tag | wie oft hund fressen geben
+= Erwachsene Hunde meist zweimal am Tag, Welpen drei- bis viermal. Die Menge steht auf der Packung.
+> Hundefutter kaufen | m1
+# ?
+
+224 Wie oft füttert man eine Katze?
+~ katze füttern wie oft | katzen fütterung am tag | wie oft katze fressen geben
+= Lieber mehrere kleine Portionen am Tag, mindestens zwei. Frisches Wasser muss immer da sein.
+> Katzenfutter kaufen | m1
+# ?
+
+225 Wie schütze ich meinen Hund vor Zecken?
+~ hund zecken | zeckenschutz hund | zeckenmittel hund wie oft | zecken beim hund
+= Such ihn nach jedem Spaziergang ab. Mittel gegen Zecken wirken je nach Produkt einige Wochen bis Monate, frag deine Tierarztpraxis.
+> Zeckenschutz Hund erneuern | m1
+# ?
+
+226 Wie entferne ich eine Zecke beim Hund?
+~ zecke entfernen hund | zecke beim hund ziehen | hund hat eine zecke
+= Mit einer Zeckenzange nah an der Haut fassen und langsam gerade herausziehen. Kein Öl und keinen Kleber benutzen. Beobachte die Stelle.
+> Zeckenstelle beim Hund ansehen | i7
+# ?
+
+227 Wie oft sollte man einen Hund baden?
+~ hund baden | hund waschen wie oft | hund shampoo wie oft
+= Nur wenn er wirklich schmutzig ist oder riecht. Nimm dann Hundeshampoo, kein Shampoo für Menschen.
+> Hund baden | m3
+# ?
+
+228 Wie oft muss man einem Hund die Krallen schneiden?
+~ hund krallen schneiden | krallen kürzen hund | krallen hund zu lang
+= Wenn du sie auf dem Boden klacken hörst, sind sie oft zu lang. Prüf sie etwa einmal im Monat.
+> Krallen beim Hund prüfen | m1
+# ?
+
+229 Wie lange kann ein Hund allein bleiben?
+~ hund allein lassen | hund alleine zu hause | wie viele stunden hund allein
+= Höchstens etwa vier bis fünf Stunden, und nur, wenn er es gelernt hat. Welpen viel kürzer.
+> Hundesitter suchen | i7
+# ?
+
+230 Wer kümmert sich im Urlaub um mein Haustier?
+~ haustier im urlaub | tierpension buchen | katzensitter urlaub | hund im urlaub unterbringen
+= Frag Familie und Freunde oder buch eine Tierpension. In den Ferien solltest du das mehrere Monate vorher tun.
+> Tierbetreuung organisieren | l90
+# ?
+
+231 Muss man eine Katze chippen lassen?
+~ katze chippen | katze registrieren | katze chip pflicht | hund chippen
+= In vielen Orten ist es für Freigänger Pflicht, und es hilft immer beim Wiederfinden. Trag den Chip auch in ein Register ein.
+> Katze chippen lassen | i14
+# ?
+
+232 Wie oft reinigt man ein Aquarium?
+~ aquarium reinigen | aquarium wasser wechseln | wasserwechsel aquarium wie oft | aquarium putzen
+= Etwa jede bis jede zweite Woche ein Viertel bis ein Drittel des Wassers wechseln. Nie alles auf einmal.
+> Aquarium: Wasser wechseln | d14
+# ?
+
+233 Wie oft reinigt man einen Kaninchenstall?
+~ kaninchenstall reinigen | hamsterkäfig reinigen | käfig sauber machen | meerschweinchen käfig reinigen
+= Die Toilettenecke jeden Tag oder jeden zweiten Tag, den ganzen Stall etwa einmal pro Woche. Beim Hamster lass etwas alte Streu drin.
+> Käfig reinigen | d7
+# ?

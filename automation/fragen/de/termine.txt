@@ -27,3 +27,63 @@
 = So früh wie möglich, für größere Arbeiten oft Monate vorher. Hol zwei bis drei Angebote ein.
 > Angebote einholen | i7
 # ?
+
+141 Wann sollte man einen Friseurtermin ausmachen?
+~ friseur termin wie lange vorher | wie früh friseurtermin buchen | friseur vor weihnachten buchen | friseurtermin vor feiertagen
+= Meist reichen ein bis zwei Wochen vorher. Vor Feiertagen besser drei bis vier Wochen.
+> Friseurtermin ausmachen | i7
+# ?
+
+142 Wie oft sollte man zum Friseur gehen?
+~ haare schneiden wie oft | wie oft haare schneiden lassen | friseur abstand | spitzen schneiden wie oft
+= Kurze Haare etwa alle 4 bis 6 Wochen, lange Haare etwa alle 2 bis 3 Monate.
+> Friseur | d42
+# ?
+
+143 Wann verschickt man Weihnachtskarten?
+~ weihnachtskarten verschicken wann | weihnachtspost wann abschicken | bis wann weihnachtskarten schreiben
+= Am besten in der ersten Dezemberhälfte. Karten in ferne Länder schickst du schon Ende November ab.
+> Weihnachtskarten schreiben | y11-25
+# ?
+
+144 Wie lange vorher lädt man zur Hochzeit ein?
+~ hochzeitseinladung wann verschicken | einladung hochzeit wie früh | save the date wann verschicken
+= Einladungen etwa 3 bis 6 Monate vorher, „Save the Date“-Karten schon 6 bis 12 Monate vorher.
+> Hochzeitseinladungen verschicken | l150
+# ?
+
+145 Wie plane ich eine Geburtstagsfeier?
+~ geburtstagsfeier planen | geburtstag feiern checkliste | party planen checkliste | geburtstagsparty vorbereiten
+= Lege zuerst Datum, Gäste und Ort fest. Verschicke dann die Einladungen und plane eine Woche vorher Essen und Einkauf.
+> Geburtstagsfeier vorbereiten | l28
+# ?
+
+146 Wann sollte man Umzugshelfer oder eine Umzugsfirma buchen?
+~ umzugsfirma buchen wann | umzugsunternehmen wie früh buchen | umzugswagen mieten wann | transporter für umzug reservieren
+= Etwa 2 bis 3 Monate vorher. Am Monatsende und an Samstagen sind viele früh ausgebucht.
+> Umzugsfirma buchen | l75
+# ?
+
+147 Wie merke ich mir Geburtstage?
+~ geburtstage nicht vergessen | geburtstage merken | ich vergesse immer geburtstage | geburtstagskalender führen
+= Trag sie einmal ein und lass dich jedes Jahr erinnern. Stell die Erinnerung ein paar Tage vorher, dann bleibt Zeit für ein Geschenk.
+> Geburtstag eintragen | l5
+# ?
+
+148 Wie bereite ich mich auf einen Arzttermin vor?
+~ arzttermin vorbereiten | was zum arzt mitnehmen | was brauche ich beim arzttermin | fragen an den arzt aufschreiben
+= Nimm die Versichertenkarte, deine Medikamentenliste und alte Befunde mit. Schreib deine Fragen vorher auf.
+> Arzttermin vorbereiten | l1
+# ?
+
+149 Wie früh sollte man zu einem Vorstellungsgespräch da sein?
+~ vorstellungsgespräch wie früh da sein | bewerbungsgespräch pünktlich | wann zum vorstellungsgespräch erscheinen
+= Etwa 5 bis 10 Minuten vorher. Plane für die Anfahrt genug Reserve ein.
+> Vorstellungsgespräch vorbereiten | l1
+# ?
+
+150 Wann sollte man Weihnachtsgeschenke kaufen?
+~ weihnachtsgeschenke kaufen wann | geschenke für weihnachten besorgen | weihnachtsgeschenke rechtzeitig
+= Am besten im November. Dann ist die Auswahl groß und Pakete kommen rechtzeitig an.
+> Weihnachtsgeschenke kaufen | y11-15
+# ?

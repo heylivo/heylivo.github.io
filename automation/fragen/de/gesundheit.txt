@@ -69,3 +69,75 @@
 = Mit Brille etwa alle ein bis zwei Jahre. Siehst du plötzlich schlechter, geh sofort zum Arzt.
 > Augen prüfen lassen | m24
 # ?
+
+206 Wie oft sollte man zum Hautkrebs-Screening?
+~ hautkrebs screening | hautscreening wie oft | muttermale kontrollieren lassen | hautkrebsvorsorge
+= Ab 35 zahlen die gesetzlichen Kassen in Deutschland alle zwei Jahre eine Untersuchung. Verändert sich ein Muttermal, geh gleich hin.
+> Hautkrebs-Screening | m24
+# ? DE
+
+207 Wie oft kann ich zum Check-up beim Hausarzt?
+~ check up hausarzt | gesundheitsuntersuchung wie oft | vorsorgeuntersuchung hausarzt | check up 35
+= Mit gesetzlicher Kasse in Deutschland ab 35 alle drei Jahre. Zwischen 18 und 34 gibt es ihn einmal.
+> Check-up beim Hausarzt | m36
+# ? DE
+
+208 Wie viele Schritte sollte man am Tag gehen?
+~ schritte am tag | 10000 schritte | wie viel gehen am tag
+= Schon 7.000 bis 8.000 Schritte tun gut. Es müssen nicht 10.000 sein, und jeder Schritt mehr zählt.
+> Spazieren gehen | d1
+# ?
+
+209 Wie viel Sport sollte man pro Woche machen?
+~ sport pro woche | wie oft sport machen | wie viel bewegung ist gesund | wie oft trainieren
+= Erwachsene sollten sich mindestens 150 Minuten pro Woche bewegen, dazu zweimal Kraftübungen.
+> Sport machen | d7
+# ?
+
+210 Wie oft sollte man Zahnseide benutzen?
+~ zahnseide wie oft | zahnzwischenräume reinigen | interdentalbürste wie oft
+= Am besten einmal am Tag, zum Beispiel abends vor dem Zähneputzen.
+> Zahnseide benutzen | d1
+# ?
+
+211 Wie oft sollte man zur Zahnreinigung?
+~ professionelle zahnreinigung | zahnreinigung wie oft | pzr abstand
+= Oft ein- bis zweimal im Jahr. Deine Zahnarztpraxis sagt dir, was für dich passt.
+> Zahnreinigung | m12
+# ?
+
+212 Wie lange dauert eine Erkältung?
+~ erkältung dauer | wie lange erkältet | schnupfen wie lange | wann geht die erkältung weg
+= Meist eine bis zwei Wochen. Hast du hohes Fieber, Atemnot oder wird es schlimmer, geh zum Arzt.
+> Arzt anrufen, wenn es nicht besser ist | i7
+# ?
+
+213 Wie nehme ich Medikamente richtig ein?
+~ medikamente einnehmen | tabletten nicht vergessen | medikamente regelmäßig nehmen | tabletten einnahme
+= Immer zur gleichen Zeit und so, wie es Arzt oder Packungsbeilage sagen. Hast du eine Einnahme vergessen, frag in der Apotheke.
+> Medikamente nehmen | d1
+# ?
+
+214 Was gehört in die Hausapotheke?
+~ hausapotheke inhalt | hausapotheke zusammenstellen | hausapotheke checkliste
+= Pflaster und Verbandsmaterial, Fieberthermometer, Wunddesinfektion, Mittel gegen Schmerzen und Durchfall, dazu deine eigenen Medikamente.
+> Hausapotheke auffüllen | m12
+# ?
+
+215 Wo entsorge ich alte Medikamente?
+~ medikamente entsorgen | abgelaufene tabletten wegwerfen | alte tabletten entsorgen
+= In Deutschland meist im Restmüll, gut verpackt. Wirf sie nie in die Toilette. Manche Apotheken nehmen sie an.
+> Alte Medikamente entsorgen | m12
+# ? DE
+
+216 Wie schütze ich mich vor Sonnenbrand?
+~ sonnenbrand vermeiden | sonnencreme wie oft | sonnencreme nachcremen | sonnenschutz
+= Mittags im Schatten bleiben, Kleidung tragen und reichlich Sonnencreme nehmen. Etwa alle zwei Stunden und nach dem Baden nachcremen.
+> Sonnencreme kaufen | y05-01
+# ?
+
+217 Wo finde ich meinen Impfpass?
+~ impfpass verloren | impfausweis weg | impfpass prüfen | impfungen überprüfen
+= Frag in deiner Hausarztpraxis. Dort stehen viele Impfungen in der Akte, und du kannst einen neuen Pass bekommen.
+> Impfpass prüfen lassen | m12
+# ?

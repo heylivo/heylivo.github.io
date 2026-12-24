@@ -39,3 +39,75 @@
 = In Deutschland 10 Jahre. Wer beim Antrag unter 24 ist, bekommt ihn für 6 Jahre.
 > Personalausweis prüfen | m12
 # Auswärtiges Amt | https://www.auswaertiges-amt.de/de/reisepaesse-personalausweise-1908354 | DE
+
+290 Wie lange habe ich Zeit, mich umzumelden?
+~ ummelden frist | wohnsitz ummelden | anmeldung neue wohnung frist | wohnsitz anmelden
+= In Deutschland zwei Wochen nach dem Einzug. Du brauchst Ausweis und die Bestätigung vom Vermieter.
+> Wohnsitz ummelden | i7
+# ? DE
+
+291 Wie kündige ich meine Wohnung?
+~ wohnung kündigen | mietvertrag kündigen | kündigungsfrist wohnung
+= In Deutschland schriftlich mit drei Monaten Frist. Die Kündigung muss bis zum dritten Werktag des Monats beim Vermieter sein.
+> Wohnung kündigen | i7
+# ? DE
+
+292 Bis wann muss ich den Führerschein umtauschen?
+~ führerschein umtauschen | alter führerschein frist | führerschein umtausch pflicht
+= In Deutschland gestaffelt, spätestens bis zum 19. Januar 2033. Deine Frist hängt vom Geburtsjahr oder vom Ausstellungsjahr ab.
+> Führerschein umtauschen | i30
+# ? DE
+
+293 Wie bekomme ich eine Geburtsurkunde?
+~ geburtsurkunde beantragen | neue geburtsurkunde | geburtsurkunde bestellen
+= Beim Standesamt des Geburtsorts, oft auch online. Du brauchst deinen Ausweis und zahlst eine kleine Gebühr.
+> Geburtsurkunde beantragen | i7
+# ? DE
+
+294 Wie beantrage ich ein Führungszeugnis?
+~ führungszeugnis beantragen | polizeiliches führungszeugnis | führungszeugnis dauer
+= Beim Bürgeramt oder online beim Bundesamt für Justiz. Es kommt meist nach ein bis zwei Wochen per Post.
+> Führungszeugnis beantragen | i1
+# ? DE
+
+295 Was mache ich, wenn mein Ausweis gestohlen wurde?
+~ ausweis gestohlen | personalausweis verloren | ausweis verloren | perso weg
+= Melde es der Polizei und dem Bürgeramt und sperr die Online-Funktion unter 116 116. Beantrage dann einen neuen.
+> Neuen Ausweis beantragen | i1
+# ? DE
+
+296 Wie lange kann ich Einspruch gegen einen Bescheid einlegen?
+~ einspruch bescheid frist | widerspruch frist | steuerbescheid einspruch | bescheid widersprechen
+= In Deutschland meist einen Monat. Die genaue Frist steht am Ende des Bescheids.
+> Einspruch einlegen | i14
+# ? DE
+
+297 Wann muss ich mich arbeitslos melden?
+~ arbeitslos melden | arbeitsuchend melden | arbeitslosengeld beantragen | gekündigt was tun
+= Arbeitsuchend spätestens drei Monate vor dem Ende oder binnen drei Tagen nach der Kündigung. Arbeitslos spätestens am ersten Tag ohne Arbeit.
+> Arbeitsuchend melden | i1
+# ? DE
+
+298 Wie oft sollte ich mein Testament prüfen?
+~ testament prüfen | testament schreiben | testament ändern
+= Alle paar Jahre und nach Heirat, Geburt oder Trennung. Ein eigenes Testament muss in Deutschland ganz von Hand geschrieben und unterschrieben sein.
+> Testament prüfen | m36
+# ? DE
+
+299 Brauche ich eine Vorsorgevollmacht?
+~ vorsorgevollmacht | patientenverfügung | betreuungsverfügung | vollmacht für den notfall
+= Sie ist für jeden Erwachsenen sinnvoll. Sonst entscheidet im Ernstfall vielleicht ein Gericht, wer für dich handelt.
+> Vorsorgevollmacht prüfen | m24
+# ?
+
+300 Welche Unterlagen muss ich wie lange aufheben?
+~ unterlagen aufbewahren | dokumente aufheben wie lange | welche papiere wegwerfen | ordner ausmisten
+= Urkunden, Zeugnisse und Rentenunterlagen für immer. Verträge, bis sie enden und noch etwa drei Jahre.
+> Unterlagen aussortieren | m12
+# ?
+
+301 Wie richte ich einen Nachsendeauftrag ein?
+~ nachsendeauftrag | post nachsenden | nachsendeauftrag wann | nachsendeauftrag stellen
+= Online bei der Deutschen Post oder in der Filiale, am besten zwei Wochen vor dem Umzug.
+> Nachsendeauftrag einrichten | l14
+# ? DE

@@ -1061,6 +1061,11 @@
     if (daily) { speak(null, daily); return daily; }
     var sure = force ? wissenSure(text) : null;
     if (sure) { kind = window.livoKind === "talk" ? "talk" : "wissen"; speak(null, sure); return sure; } // Unterhaltung aus der Datenbank: "talk"
+    // "Wann wurde das Telefon erfunden?" fragt nach der Geschichte, nicht nach dem eigenen Handyvertrag
+    if (force && PAST[LANG] && PAST[LANG].test(simple(text))) {
+      var past = wissenReply(text) || noted();
+      if (past) { if (window.livoNoted) kind = "help:miss"; speak(null, past); return past; }
+    }
     // Reihenfolge: Reise (travel.js), Tag und Termine mit Wetter (day.js), Wetter (weather.js). Ein Fehler dort darf "Frag Livo" nie lahmlegen.
     if (force) ["livoTravel", "livoDay", "livoWeather"].some(function (f) {
       try { w = typeof window[f] === "function" ? window[f](text, simple(text)) : null; } catch (e) { w = null; }
@@ -1137,6 +1142,7 @@
     pt: "Isso ainda não sei. Vou guardar a sua pergunta e continuar a aprender. Talvez consiga responder na próxima semana.",
     tr: "Bunu henüz bilmiyorum. Sorunu aklımda tutuyorum ve öğrenmeye devam ediyorum. Belki gelecek hafta cevaplayabilirim."
   };
+  var PAST = { de: /^wann (wurde|wurden|starb|entstand|lebte)(?!.* mein)/, en: /^when (was|were|did) (?!.*my ).*(invented|built|founded|born|discovered|die)$/ };
   function noted() { return window.livoNoted ? LEARN[LANG] || LEARN.en : ""; }
   function wissenReply(text) {
     window.livoNoted = false;
@@ -1235,7 +1241,8 @@
     // Nicht verstanden oder "geht leider nicht": erst die Wissensdatenbank (wissen.js), die meldet sonst die Frage
     if (!hit && lost && (lost.k === "miss" || lost.k === "no")) { var kb = wissenReply(text); if (kb) return kb; if (noted()) { kind = "help:miss"; return noted(); } }
     // "Meine Waschmaschine stinkt": keine eigene Frist gefunden, aber vielleicht eine Alltagsantwort (katalog.js)
-    if (!hit && lost && lost.k === "none") { var kat = katalog("late", text); if (kat) return kat; }
+    if (!hit && lost && lost.k === "none") { var kat = katalog("late", text); if (kat) return kat;
+      if (askMode && window.livoWissen && livoWissen.pet(text)) { kat = wissenReply(text) || noted(); if (kat) { if (window.livoNoted) kind = "help:miss"; return kat; } } }
     if (!hit && lost) kind = "help:" + lost.k;
     return hit || (lost ? lost.t : answerText(""));
   }

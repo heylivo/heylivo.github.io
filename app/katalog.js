@@ -29,7 +29,8 @@
       end: /(ungen|ung|ern|en|er|es|em|et|st|e|n|s|t)$/,
       type: {
         often: /(^| )(wie (oft|haufig|regelmassig)|in welchen abstanden|welchem abstand)( |$)/,
-        long: /(^| )(wie lang|wie lange|haltbar|haltbarkeit|halt|halten|dauert|dauer)( |$)/,
+        keep: /(^| )(haltbar|haltbarkeit|halt|halten|aufheben|aufbewahren)( |$)/, // "Wie lange hält …?", nicht "Wie lange kochen …?"
+        long: /(^| )(wie lang|wie lange|wie viele (minuten|stunden)|dauert|dauer)( |$)/,
         when: /(^| )(wann|wie fruh|wie zeitig|bis wann|ab wann|welche[nmr]? (monat|jahreszeit|zeitpunkt)|beste zeit)( |$)/,
         much: /(^| )(wie viel|wieviel|wie viele|wieviele|menge)( |$)/,
         warm: /(^| )(grad|temperatur|warm|heiss|kalt)( |$)/,
@@ -77,6 +78,7 @@
   function typesOf(t, l) {
     var s = simple(t), T = L[l].type, out = {}, any = false;
     Object.keys(T).forEach(function (k) { if (T[k].test(s)) { out[k] = 1; any = true; } });
+    if (out.keep) delete out.long;
     return any ? out : null;
   }
 
@@ -89,6 +91,7 @@
         var w = words(f, l).map(function (x) { return stem(x, l); }), t = typesOf(f, l);
         w.forEach(function (x) { all[x] = 1; });
         if (t) Object.keys(t).forEach(function (k) { types[k] = 1; });
+        w.t = t;
         return w;
       });
       Object.keys(all).forEach(function (x) { d.df[x] = (d.df[x] || 0) + 1; });
@@ -146,6 +149,8 @@
         var both = 0, sumF = 0;
         f.forEach(function (x) { var w = weight(d, x); sumF += w; if (q.indexOf(x) >= 0) both += w; });
         var s = sumF ? 2 * both / (sumQ + sumF) : 0;
+        // nur ein Inhaltswort: dann muss auch die Art der Frage passen ("Eier: wie viele Minuten?" / "Eier: Haltbarkeit")
+        if (q.length < 2 && T && !Object.keys(T).some(function (k) { return f.t && f.t[k]; })) s -= 0.35;
         if (s > top) top = s;
       });
       // nur ein Inhaltswort ("Wie lange hält ein Kühlschrank?"): eine Formulierung muss genau dazu passen

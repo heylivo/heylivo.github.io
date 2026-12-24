@@ -102,7 +102,27 @@
     t = t.split(/\s+/).filter(function (w) { return w && !drop[simple(w).replace(/[^\p{L}]/gu, "")]; }).join(" ").replace(/\s+/g, " ").trim();
     return t.slice(0, 200);
   }
+  // "Darf mein Hund Zwiebeln essen?" ist eine allgemeine Frage: gemeldet wird sie ohne "mein" (seit 24.12.2026, vom Nutzer so gewünscht).
+  // Fragen nach einem Zeitpunkt ("Wann muss mein Hund zum Tierarzt?") bleiben persönlich. Auf dem vereinfachten Text.
+  var PET = {
+    de: /(^| )(?:mein|meine|meinen|meinem|meiner) ((?:hund|katze|kater|welpe|kaninchen|hamster|meerschweinchen|vogel|wellensittich|pferd|haustier)\S*)/g,
+    en: /(^| )my ((?:dog|cat|puppy|kitten|rabbit|hamster|guinea pig|bird|horse|pet)\S*)/g,
+    el: /(^| )((?:σκυλ|γατ|κουταβ|κουνελ|χαμστερ|πουλ|αλογ|κατοικιδι)\S*) μου(?= |$)/g,
+    es: /(^| )mi ((?:perr|gat|cachorr|conej|hamster|pajar|caball|mascota)\S*)/g,
+    fr: /(^| )(?:mon|ma) ((?:chien|chat|chiot|lapin|hamster|oiseau|cheval)\S*)/g,
+    it: /(^| )(?:mio|mia) ((?:can|gatt|cucciol|conigli|cricet|uccell|cavall)\S*)/g,
+    nl: /(^| )mijn ((?:hond|kat|poes|puppy|konijn|hamster|vogel|paard|huisdier)\S*)/g,
+    pl: /(^| )(?:moj|moja|moje|mojego|mojej|mojemu) ((?:pies|psa|psu|kot|szczeni|krolik|chomik|kon)\S*)/g,
+    pt: /(^| )(?:meu|minha) ((?:cao|cachorr|cadela|gat|coelh|hamster|passar|caval)\S*)/g,
+    tr: /(^| )benim ((?:kopeg|kedi|yavru|tavsan|hamster|kus|at)\S*)/g
+  };
+  var WHEN = /(^| )(wann|when|ποτε|cuando|quand|quando|wanneer|kiedy|ne zaman)( |$)/;
+  function pet(text) {
+    var q = simple(text), p = PET[lang()], r = p && !WHEN.test(q) ? q.replace(p, "$1$2") : q;
+    return r !== q ? r : null;
+  }
   function log(text) {
+    text = pet(text) || text;
     var db = client(), l = lang(), q = simple(text);
     if (!db || (MINE[l] || MINE.en).test(q)) return false;
     var c = clean(text);
@@ -130,7 +150,7 @@
   }
 
   root.livoWissen = {
-    load: load, tokens: tokens, score: score, best: best, simple: simple, clean: clean,
+    pet: pet, load: load, tokens: tokens, score: score, best: best, simple: simple, clean: clean,
     // Antwort aus der Datenbank (Quelle in livoSource für app.js) - sonst null, und die Frage wird gemeldet
     reply: function (text) {
       var l = lang(), e = best(text, entries(), l);

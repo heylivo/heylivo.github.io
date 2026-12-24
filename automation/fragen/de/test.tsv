@@ -72,38 +72,38 @@
 124	in welchem monat schneidet man rosen
 125	wann dürfen tomaten nach draußen
 127	wie oft soll ich pflanzen umtopfen
-128	wie oft soll ich mein handy sichern
+128,278	wie oft soll ich mein handy sichern
 129	wie oft soll ich passwörter wechseln
 130	bis wie viel prozent soll ich mein handy laden
 131	mein handyspeicher ist voll
 133	wie früh muss ich einen neuen personalausweis beantragen
 134	wie lange dauert es bis der reisepass fertig ist
 136	wie lange soll ich quittungen aufbewahren
-0	darf mein hund zwiebeln essen
+218	darf mein hund zwiebeln essen
 0	darf mein hund käse essen
-0	darf meine katze schokolade essen
+219	darf meine katze schokolade essen
 0	dürfen kaninchen weintrauben essen
 0	darf mein hund äpfel essen
-0	wie oft muss man eine katze entwurmen
-0	wie lange muss eine kartoffel kochen
+221	wie oft muss man eine katze entwurmen
+165	wie lange muss eine kartoffel kochen
 0	wie lange hält joghurt im kühlschrank
 0	wie lange kann man fisch einfrieren
-0	wie viel kartoffeln pro person
+166	wie viel kartoffeln pro person
 0	wie viel gramm hat ein esslöffel butter
 0	wie viel gramm hat ein teelöffel salz
-0	wie oft sollte man die spülmaschine reinigen
-0	wie oft sollte man den teppich reinigen
-0	wie entferne ich kaffeeflecken
-0	wie oft sollte man die gardinen waschen
+151	wie oft sollte man die spülmaschine reinigen
+161	wie oft sollte man den teppich reinigen
+157	wie entferne ich kaffeeflecken
+154	wie oft sollte man die gardinen waschen
 0	wie lange hält ein kühlschrank
 0	wie lange hält eine waschmaschine
-0	wann schneidet man lavendel
-0	wann pflanzt man kartoffeln
-0	wann schneidet man die hecke
+267	wann schneidet man lavendel
+269	wann pflanzt man kartoffeln
+262	wann schneidet man die hecke
 0	wie oft muss man masern auffrischen
-0	wie viel schlaf braucht ein baby
+250	wie viel schlaf braucht ein baby
 0	wie viel schlaf braucht ein hund
-0	wie oft bremsen prüfen
+179	wie oft bremsen prüfen
 0	wie lange hält eine handybatterie im auto
 0	wie viele kilometer sind eine seemeile
 0	wie viele tage hat ein jahr
@@ -138,7 +138,7 @@
 0	wie lösche ich mein instagram konto
 0	was kostet ein neuer reisepass
 0	wo beantrage ich einen reisepass
-0	wie oft muss mein auto zum tüv
+178	wie oft muss mein auto zum tüv
 # zweite Runde: erst nach dem Einstellen der Suche geschrieben
 7	ist livo gratis oder muss ich zahlen
 12	verlängert sich das abo von alleine
@@ -165,18 +165,64 @@
 0	sind tulpen giftig für katzen
 0	wie lange hält eine zahnbürste mit batterie
 0	wie oft sollte man die spülmaschine entkalken
-0	wann schneidet man hortensien
+268	wann schneidet man hortensien
 0	wie lange muss ich nudeln kochen
 0	wie viel wasser braucht eine waschmaschine
 0	wie viel wasser trinkt ein hund am tag
-0	wie oft sollte man die heizung warten lassen
+163	wie oft sollte man die heizung warten lassen
 0	wie lange ist ein führerschein gültig
 0	wie lange muss man steuerbescheide aufbewahren
 0	ist die barmer app kostenlos
 0	wie lösche ich mein paypal konto
 0	wo kann ich tulpen kaufen
-0	wann muss der hund geimpft werden
+220	wann muss der hund geimpft werden
 0	wie viel kostet ein zahnarztbesuch
 0	darf ich mit fieber sport machen
 0	wann habe ich friseur
 0	wie lange fliegt man nach athen
+# dritte Runde: zu den Einträgen 141 bis 301
+147	wie kann ich mir geburtstage besser merken
+153	wie häufig soll ich staubsaugen
+156	unsere kaffeemaschine ist verkalkt
+160	was hilft gegen schimmel in der dusche
+162	mein waschbecken ist verstopft
+168	sind eier nach vier wochen noch gut
+174	bei welcher kerntemperatur ist hähnchen gar
+180	alle wie viele jahre bremsflüssigkeit wechseln
+184	mein auto ist liegen geblieben
+197	bis wann muss die steuererklärung fertig sein
+203	wie viel prozent trinkgeld gibt man
+206	wie oft zur hautkrebsvorsorge
+212	wie viele tage dauert ein schnupfen
+222	wie oft muss ein hund am tag raus
+229	wie lange darf ein hund alleine bleiben
+240	mein flug hatte verspätung bekomme ich geld
+247	welche papiere brauche ich mit dem auto im ausland
+252	bis wann elterngeld beantragen
+255	wie lange dürfen kinder fernsehen
+263	wie oft soll ich den rasen mähen
+273	wie oft orchideen wasser geben
+282	mein handy wurde geklaut
+290	wie viele tage habe ich zum ummelden
+291	wie kündige ich meinen mietvertrag
+292	wann muss mein alter führerschein getauscht werden
+0	darf mein hund bananen essen
+0	darf meine katze milch trinken
+0	wie oft muss man ein pferd entwurmen
+0	wie oft füttert man fische
+0	wie lange müssen möhren kochen
+0	wie lange sind gekochte kartoffeln haltbar
+0	wie lange kann man brot einfrieren und wieder auftauen
+0	wie bekomme ich grasflecken raus
+0	wann schneidet man oliven
+0	wann pflanzt man erdbeeren
+0	wie oft muss man den ofen kehren lassen
+0	wie viel taschengeld bekommt ein student
+0	wie kündige ich mein fitnessstudio
+0	wie melde ich mein gewerbe ab
+0	wie lange hält ein e-bike akku
+0	wie beantrage ich wohngeld
+0	wann wird die hecke geliefert
+0	wann ist elternabend
+0	wie lange dauert der film
+0	wie lange sind muscheln haltbar

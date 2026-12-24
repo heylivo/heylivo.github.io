@@ -93,3 +93,81 @@
 = Sauber abgefüllt und verschlossen etwa ein Jahr. Geöffnet gehört sie in den Kühlschrank und hält einige Wochen.
 > Marmelade aufbrauchen | i365
 # ?
+
+165 Wie lange müssen Kartoffeln kochen?
+~ kartoffeln kochen | kartoffeln kochzeit | salzkartoffeln wie lange | pellkartoffeln wie lange
+= Salzkartoffeln etwa 20 Minuten, Pellkartoffeln je nach Größe etwa 20 bis 30. Sie sind gar, wenn ein Messer leicht hineingeht.
+> Kartoffeln einkaufen | i7
+# ?
+
+166 Wie viel Kartoffeln rechnet man pro Person?
+~ kartoffeln pro person | wie viel gramm kartoffeln pro person | kartoffelmenge für 4 personen
+= Etwa 200 bis 250 Gramm als Beilage und 400 bis 500 Gramm als Hauptgericht.
+> Kartoffeln einkaufen | i7
+# ?
+
+167 Wie viel Fleisch rechnet man pro Person?
+~ fleisch pro person | wie viel gramm fleisch pro person | braten pro person menge | grillfleisch pro person
+= Etwa 150 bis 200 Gramm ohne Knochen. Beim Grillen eher 250 bis 300 Gramm.
+> Fleisch einkaufen | i7
+# ?
+
+168 Wie lange sind rohe Eier haltbar?
+~ eier haltbarkeit | rohe eier wie lange haltbar | eier im kühlschrank wie lange | sind die eier noch gut
+= Etwa 28 Tage ab dem Legen, das Datum steht auf der Packung. Danach nur noch gut durchgegart essen.
+> Eier aufbrauchen | i14
+# ?
+
+169 Wie lange sind gekochte Eier haltbar?
+~ hartgekochte eier haltbar | gekochte eier wie lange | ostereier wie lange haltbar
+= Mit heiler Schale im Kühlschrank etwa zwei Wochen, ist die Schale beschädigt, nur wenige Tage.
+> Gekochte Eier aufbrauchen | i7
+# ?
+
+170 Wie bewahrt man Brot auf?
+~ brot aufbewahren | brot lagern | brot frisch halten | brot wird schnell hart
+= Bei Zimmertemperatur in einem Brotkasten oder Papierbeutel. Im Kühlschrank wird es schneller altbacken.
+> Brot kaufen | d7
+# ?
+
+171 Wie bewahrt man Kartoffeln auf?
+~ kartoffeln lagern | kartoffeln aufbewahren | kartoffeln keimen
+= Dunkel, kühl und trocken. Grüne Stellen und Keime großzügig wegschneiden, stark grüne Kartoffeln nicht essen.
+> Kartoffeln aussortieren | m1
+# ?
+
+172 Wie lange halten sich Nudeln im Kühlschrank?
+~ gekochte nudeln haltbar | nudeln vom vortag | gekochte nudeln wie lange
+= Gekochte Nudeln etwa 3 bis 4 Tage, gut verschlossen.
+> Nudeln aufbrauchen | i3
+# ?
+
+173 Wie lange hält gekochter Reis im Kühlschrank?
+~ gekochter reis haltbar | reis vom vortag | reis aufwärmen | reisreste wie lange
+= Etwa zwei Tage. Kühl ihn schnell ab und erhitze ihn vor dem Essen gut.
+> Reis aufbrauchen | i2
+# ?
+
+174 Wie heiß muss Hähnchen innen sein?
+~ hähnchen kerntemperatur | kerntemperatur geflügel | hähnchen durchgegart | hühnchen wie viel grad innen
+= Mindestens 70 Grad im Inneren für zwei Minuten. Es darf nicht mehr rosa sein.
+> Fleischthermometer kaufen | i7
+# ?
+
+175 Wie lange kann man Gemüse einfrieren?
+~ gemüse einfrieren | gefrorenes gemüse haltbar | gemüse im gefrierfach wie lange
+= Die meisten Sorten etwa 6 bis 12 Monate. Koch sie vorher kurz ab, dann bleiben Farbe und Geschmack.
+> Gemüse aus dem Gefrierfach verbrauchen | m6
+# ?
+
+176 Was kann ich statt Eiern beim Backen nehmen?
+~ ei ersatz backen | eier ersetzen | backen ohne ei | kein ei im haus
+= Für ein Ei zum Beispiel eine halbe zerdrückte Banane oder etwa 80 Gramm Apfelmus. Das klappt gut bei Rührkuchen.
+> Eier einkaufen | i1
+# ?
+
+177 Wie plane ich das Essen für die Woche?
+~ wochenplan essen | essensplan machen | was koche ich diese woche | mahlzeiten planen
+= Such dir an einem festen Tag fünf Gerichte aus, schreib eine Liste und kauf einmal ein. Plane einen Tag für Reste ein.
+> Essensplan machen | d7
+# ?

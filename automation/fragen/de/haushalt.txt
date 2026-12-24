@@ -87,3 +87,87 @@
 = Etwa jede Woche. Lass ihn nach dem Spülen gut trocknen.
 > Küchenschwamm wechseln | d7
 # ?
+
+151 Wie oft sollte man die Spülmaschine reinigen?
+~ spülmaschine reinigen | geschirrspüler reinigen | spülmaschine stinkt | sieb der spülmaschine reinigen | geschirrspüler riecht
+= Das Sieb etwa jede Woche ausspülen. Etwa einmal im Monat leer mit Maschinenreiniger und bei hoher Temperatur laufen lassen.
+> Spülmaschine reinigen | m1
+# ?
+
+152 Wie oft sollte man das Bad putzen?
+~ bad putzen | badezimmer putzen wie oft | toilette putzen wie oft | wann bad reinigen
+= Einmal pro Woche ist ein guter Rhythmus. Toilette und Waschbecken ruhig auch öfter.
+> Bad putzen | d7
+# ?
+
+153 Wie oft sollte man staubsaugen?
+~ staubsaugen wie oft | wie oft wohnung saugen | wann staub saugen
+= Etwa ein- bis zweimal pro Woche. Mit Haustieren oder Allergie besser öfter.
+> Staubsaugen | d7
+# ?
+
+154 Wie oft sollte man Gardinen waschen?
+~ gardinen waschen | vorhänge waschen | wie oft vorhänge waschen | gardinen reinigen
+= Etwa ein- bis zweimal im Jahr. In der Küche oder bei Rauchern öfter.
+> Gardinen waschen | m6
+# ?
+
+155 Wie oft sollte man Kissen und Decken waschen?
+~ bettdecke waschen | kopfkissen waschen wie oft | daunendecke waschen | bettdecken waschen wie oft
+= Kopfkissen etwa zwei- bis dreimal im Jahr, Bettdecken etwa einmal im Jahr. Schau vorher auf das Etikett.
+> Kissen und Decken waschen | m6
+# ?
+
+156 Wie entkalke ich die Kaffeemaschine?
+~ kaffeemaschine entkalken | wie oft kaffeemaschine entkalken | kaffeevollautomat entkalken | kaffeemaschine verkalkt
+= Nimm das Entkalkungsmittel, das der Hersteller empfiehlt, und spüle danach gut nach. Je nach Wasser alle ein bis drei Monate.
+> Kaffeemaschine entkalken | m2
+# ?
+
+157 Wie bekomme ich Kaffeeflecken raus?
+~ kaffeeflecken entfernen | kaffeefleck | kaffee auf dem hemd | kaffee auf dem teppich
+= Sofort mit kaltem Wasser ausspülen und abtupfen. Danach etwas Gallseife auftragen, kurz einwirken lassen und waschen.
+> Fleck nachbehandeln | i1
+# ?
+
+158 Wie bekomme ich Fettflecken raus?
+~ fettflecken entfernen | fettfleck | ölfleck auf der hose | fett auf der kleidung
+= Etwas Spülmittel auf den Fleck geben, kurz einwirken lassen und dann waschen.
+> Fleck nachbehandeln | i1
+# ?
+
+159 Wie bekomme ich Blutflecken raus?
+~ blutflecken entfernen | blutfleck | blut aus kleidung waschen | blut auf dem bettlaken
+= Nimm nur kaltes Wasser, denn warmes macht den Fleck fest. Danach mit Gallseife behandeln und waschen.
+> Fleck nachbehandeln | i1
+# ?
+
+160 Wie entferne ich Schimmel im Bad?
+~ schimmel im bad | schimmel in der dusche | schimmel an den fugen | schimmel entfernen
+= Kleine Stellen mit 70- bis 80-prozentigem Alkohol abwischen, dabei lüften und nicht rauchen. Ist die Fläche größer als ein halber Quadratmeter, hol Fachleute.
+> Bad auf Schimmel prüfen | m1
+# ?
+
+161 Wie oft sollte man den Teppich reinigen?
+~ teppich reinigen | teppich waschen wie oft | teppichboden reinigen
+= Etwa einmal pro Woche saugen und einmal im Jahr gründlich reinigen.
+> Teppich reinigen | m12
+# ?
+
+162 Wie bekomme ich einen verstopften Abfluss frei?
+~ abfluss verstopft | abfluss reinigen | waschbecken läuft nicht ab | rohr verstopft
+= Versuch es zuerst mit einer Saugglocke und reinige den Siphon. Hilft das nicht, ruf einen Installateur.
+> Abfluss reinigen | m3
+# ?
+
+163 Wie oft muss die Heizung gewartet werden?
+~ heizung warten lassen | heizungswartung wie oft | gasheizung wartung | therme warten lassen
+= In der Regel einmal im Jahr, am besten im Sommer oder Herbst.
+> Heizung warten lassen | m12
+# ?
+
+164 Wann macht man den Frühjahrsputz?
+~ frühjahrsputz | frühjahrsputz checkliste | wann frühjahrsputz machen
+= Viele machen ihn im März oder April. Geh Raum für Raum vor und sortiere gleich aus.
+> Frühjahrsputz | y03-20
+# ?

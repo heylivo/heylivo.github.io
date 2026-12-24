@@ -8,7 +8,7 @@
 //   ~ waschmaschine stinkt | waschmaschine reinigen        weitere Formulierungen
 //   = Etwa einmal im Monat ...                             Antwort, höchstens 3 Sätze
 //   > Waschmaschine reinigen | m1                          Erinnerung (Rhythmus siehe app/katalog.js), Pflicht außer bei heylivo
-//   # Quelle | https://... | DE                            Quelle, Link, Land (nur dort zeigen); "# ?" = noch nicht geprüft
+//   # Quelle | https://... | DE                            Quelle, Link, Land (nur dort zeigen); "# ?" oder "# ? DE" = noch nicht geprüft
 // Testfragen: automation/fragen/<Sprache>/test.tsv: Nummer (mehrere mit Komma; 0 = Livo darf nicht aus dem Katalog antworten), Tab, Frage.
 import fs from "node:fs";
 import path from "node:path";
@@ -36,7 +36,7 @@ for (const lang of fs.readdirSync(HERE).filter((f) => fs.statSync(path.join(HERE
         if (c === "~") r.f.push(...p.filter(Boolean));
         else if (c === "=") r.a = v;
         else if (c === ">") r.e = p;
-        else if (c === "#") { if (v === "?") r.open = true; else { r.q = p[0]; if (p[1]) r.u = p[1]; if (p[2]) r.l = p[2]; } }
+        else if (c === "#") { if (v[0] === "?") { r.open = true; if (v.slice(1).trim()) r.l = v.slice(1).trim(); } else { r.q = p[0]; if (p[1]) r.u = p[1]; if (p[2]) r.l = p[2]; } }
         else { const m = /^(\d+) (.+)$/.exec(line); if (!m) { err(`${where}: Zeile "${line}"`); continue; } r.i = +m[1]; r.f = [m[2]]; }
       }
       if (!r.i || !r.a) { err(`${where}: Nummer oder Antwort fehlt`); continue; }

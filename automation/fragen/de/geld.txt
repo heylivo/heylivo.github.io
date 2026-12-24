@@ -27,3 +27,87 @@
 = Schreib einen Monat lang alle Ausgaben auf und ordne sie nach Gruppen. Dann siehst du, wo du sparen kannst.
 > Haushaltsbuch auswerten | m1
 # ?
+
+192 Wie spare ich am besten Geld?
+~ geld sparen | wie kann ich mehr sparen | tipps zum sparen | monatlich sparen
+= Richte gleich nach dem Gehalt einen Dauerauftrag auf ein Sparkonto ein. Was weg ist, gibst du nicht aus.
+> Sparrate prüfen | m6
+# ?
+
+193 Wie viel sollte man vom Gehalt sparen?
+~ wie viel prozent sparen | sparquote | 50 30 20 regel | wie viel vom gehalt zurücklegen
+= Eine bekannte Faustregel ist 50 Prozent für Festes, 30 für Wünsche und 20 zum Sparen. Fang ruhig kleiner an.
+> Sparrate überweisen | m1
+# ?
+
+194 Wie komme ich aus dem Dispo?
+~ dispo ausgleichen | konto überzogen | dispokredit loswerden | aus den schulden kommen
+= Ein Dispo ist teuer. Frag deine Bank nach einem günstigeren Ratenkredit und zahl feste Beträge zurück. Hilfe gibt es kostenlos bei Schuldnerberatungen.
+> Schuldnerberatung anrufen | i7
+# ?
+
+195 Was mache ich bei einer Mahnung?
+~ mahnung bekommen | mahnung was tun | zahlungserinnerung erhalten | rechnung vergessen zu bezahlen
+= Prüf zuerst, ob die Forderung stimmt und schon bezahlt ist. Wenn sie stimmt, zahl sofort, sonst widersprich schriftlich.
+> Mahnung erledigen | i1
+# ?
+
+196 Wie lange sollte man Kontoauszüge aufheben?
+~ kontoauszüge aufbewahren | kontoauszug wie lange aufheben | alte kontoauszüge wegwerfen
+= Privat sind mindestens drei Jahre sinnvoll. So lange laufen in Deutschland viele Ansprüche.
+> Alte Kontoauszüge aussortieren | m12
+# ? DE
+
+197 Wann muss ich die Steuererklärung abgeben?
+~ steuererklärung frist | steuererklärung bis wann | abgabefrist steuer | steuer abgeben wann
+= In Deutschland meist bis zum 31. Juli des Folgejahres. Mit Steuerberatung hast du länger Zeit.
+> Steuererklärung abgeben | y07-31
+# ? DE
+
+198 Welche Belege brauche ich für die Steuererklärung?
+~ belege steuererklärung | unterlagen für die steuer | steuerunterlagen sammeln | was brauche ich für die steuererklärung
+= Lohnsteuerbescheinigung, Versicherungen, Spenden, Handwerker, Fahrten und Arbeitsmittel. Sammle alles das ganze Jahr in einem Ordner.
+> Steuerbelege sortieren | m3
+# ?
+
+199 Wie wechsle ich mein Girokonto?
+~ girokonto wechseln | bank wechseln | konto umziehen | kontowechsel
+= Eröffne zuerst das neue Konto. Banken in der EU müssen dir beim Umzug der Daueraufträge und Lastschriften helfen.
+> Altes Konto prüfen und kündigen | i60
+# ?
+
+200 Wie spare ich Strom?
+~ strom sparen | stromkosten senken | stromverbrauch senken | stromfresser finden
+= Stell den Kühlschrank auf 7 Grad, wasch bei 30 Grad und schalte Stand-by ab. LED-Lampen brauchen viel weniger Strom.
+> Stromzähler ablesen | m1
+# ?
+
+201 Wann muss ich den Stromzähler ablesen?
+~ stromzähler ablesen | zählerstand melden | zählerstand notieren | gaszähler ablesen
+= Wenn der Anbieter dich bittet, außerdem bei Umzug, Anbieterwechsel und Preisänderung. Mach ein Foto vom Zählerstand.
+> Stromzähler ablesen | m12
+# ?
+
+202 Wann verjährt eine Rechnung?
+~ rechnung verjährung | verjährungsfrist rechnung | alte rechnung noch bezahlen
+= In Deutschland meist nach drei Jahren. Die Frist beginnt am Ende des Jahres, in dem die Forderung entstanden ist.
+> Offene Rechnungen prüfen | y12-15
+# ? DE
+
+203 Wie viel Trinkgeld gibt man?
+~ trinkgeld wie viel | trinkgeld restaurant | trinkgeld prozent | trinkgeld friseur
+= In Deutschland etwa 5 bis 10 Prozent, wenn du zufrieden warst. Es ist freiwillig.
+> Bargeld abheben | i1
+# ? DE
+
+204 Wie erkenne ich eine Phishing-Mail?
+~ phishing erkennen | gefälschte mail von der bank | betrug per e-mail | verdächtige mail
+= Sie macht Druck und will Daten oder einen Klick. Klick nichts an und ruf deine Bank unter der bekannten Nummer an.
+> Passwörter prüfen | m6
+# ?
+
+205 Was sollte ich beim Einkaufen im Supermarkt beachten?
+~ beim einkaufen sparen | günstig einkaufen | lebensmittel günstig einkaufen | einkaufsliste schreiben
+= Schreib eine Liste, geh nicht hungrig los und vergleiche den Grundpreis pro Kilo. Er steht klein auf dem Preisschild.
+> Einkaufsliste schreiben | d7
+# ?
