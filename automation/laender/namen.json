@@ -123,5 +123,25 @@
    "CZ": "republique tcheque",
    "CI": "cote d ivoire"
   }
+ },
+ "it": {
+  "n": {
+   "GB": "Regno Unito",
+   "US": "Stati Uniti",
+   "NL": "Paesi Bassi",
+   "CZ": "Cechia"
+  },
+  "a": {
+   "US": "usa|america|stati uniti d america",
+   "GB": "inghilterra|gran bretagna",
+   "NL": "olanda",
+   "AE": "emirati",
+   "CD": "congo",
+   "VA": "vaticano|citta del vaticano",
+   "KR": "corea",
+   "MM": "birmania|myanmar",
+   "CZ": "repubblica ceca",
+   "CI": "costa d avorio"
+  }
  }
 }

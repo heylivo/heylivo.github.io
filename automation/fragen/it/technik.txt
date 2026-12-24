@@ -1,0 +1,485 @@
+128 Ogni quanto conviene fare un backup?
+~ fare una copia di sicurezza | salvare i dati del computer | backup del telefono | non perdere i file
+= Meglio in automatico ogni giorno, altrimenti almeno una volta al mese. Tieni i dati importanti in due posti.
+> Fare il backup | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html
+
+129 Quando conviene cambiare la password?
+~ ogni quanto cambiare password | nuova password quando | password vecchia da cambiare
+= Subito, se potrebbe essere stata rubata. Altrimenti una password lunga e diversa per ogni account conta più del cambiarla spesso.
+> Controllare le password | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+130 Come faccio durare la batteria del cellulare?
+~ preservare la batteria del telefono | caricare bene il cellulare | fino a quanto caricare il telefono
+= Caricala se puoi tra 20 e 80 per cento e non lasciare il telefono al sole.
+> Controllare la batteria | m6
+# Heise | https://www.heise.de/tipps-tricks/Akku-schonen-so-laden-Sie-Ihre-Geraete-richtig-4856872.html
+
+131 Come libero spazio sul telefono?
+~ memoria piena | spazio esaurito sul cellulare | il telefono dice memoria insufficiente | fare spazio sullo smartphone
+= Cancella i video grandi e le app che non usi. Prima salva le foto importanti.
+> Fare ordine nel telefono | m3
+# Tipp
+
+132 Ogni quanto si riavvia il router?
+~ riavviare il modem | spegnere e riaccendere il router | resettare il modem quando
+= Solo se internet è lento o non va. È più importante che gli aggiornamenti si installino da soli.
+> Controllare gli aggiornamenti del router | m3
+# Tipp
+
+278 Come salvo le mie foto?
+~ non perdere le foto | backup delle foto | mettere le foto al sicuro | foto nel cloud
+= Attiva il salvataggio automatico nel cloud o copiale su un disco esterno. Meglio tutti e due.
+> Salvare le foto | m1
+# Tipp
+
+279 Ogni quanto faccio gli aggiornamenti?
+~ aggiornare il telefono | aggiornamento software | installare gli update | aggiornare il computer
+= Meglio in automatico e subito, soprattutto quelli di sicurezza.
+> Controllare gli aggiornamenti | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Updates-Browser-Open-Source-Software/Wichtige-Softwareupdates/wichtige-softwareupdates_node.html
+
+280 Come creo una password sicura?
+~ password forte | scegliere una buona password | password difficile da indovinare
+= Almeno 12 caratteri e una diversa per ogni account. Un gestore di password le ricorda per te.
+> Controllare le password | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+281 Cos’è l’accesso a due fattori?
+~ autenticazione a due fattori | verifica in due passaggi | codice di accesso sul telefono | 2fa
+= Dopo la password serve ancora un codice, per esempio dal telefono. Attivalo per e-mail e banca.
+> Attivare l’accesso a due fattori | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+282 Cosa faccio se mi hanno rubato il cellulare?
+~ telefono rubato | mi hanno rubato il telefono | furto dello smartphone | bloccare il telefono rubato
+= Localizzalo e bloccalo da un altro dispositivo, blocca la SIM e cambia le password importanti. Poi vai dalla polizia.
+> Ordinare una nuova SIM | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/handy-diebstahl
+
+283 Cosa faccio se il telefono è caduto in acqua?
+~ cellulare bagnato | telefono nel water | acqua nel cellulare | asciugare lo smartphone
+= Spegnilo subito, asciugalo e non caricarlo. Lascialo asciugare all’aria, senza phon e senza riso.
+> Provare il telefono asciutto | i2
+# t3n | https://t3n.de/news/smartphone-wasserschaden-was-tun-578601/
+
+284 Perché il mio wifi è così lento?
+~ internet lento | connessione lenta | il wifi prende male | segnale debole in camera
+= Metti il router libero e al centro della casa, non dietro ai mobili. Riavvialo e misura la velocità proprio lì accanto.
+> Misurare la velocità di internet | m6
+# Tipp
+
+285 Quanto dura un portatile?
+~ durata di un laptop | quando cambiare il computer portatile | vita media di un notebook
+= Di solito circa cinque o sette anni. Una batteria nuova o un SSD spesso gli allungano la vita.
+> Pulire e controllare il portatile | m12
+# Tipp
+
+286 Come pulisco il telefono?
+~ pulire lo schermo del cellulare | disinfettare lo smartphone | schermo pieno di ditate
+= Con un panno morbido, appena umido. Niente prodotti abrasivi, e le prese devono restare asciutte.
+> Pulire il telefono | d7
+# Tipp
+
+288 Dove butto vecchi cellulari e batterie?
+~ smaltire le pile | buttare un vecchio telefono | rifiuti elettronici | dove buttare le batterie scariche
+= Mai nei rifiuti di casa. Le pile vanno nel contenitore in negozio, gli apparecchi all’isola ecologica o nei grandi negozi di elettronica.
+> Portare via i rifiuti elettronici | m6
+# Umweltbundesamt | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/alte-elektrogeraete-richtig-entsorgen
+
+289 Ogni quanto si spegne il computer?
+~ riavviare il pc | lasciare il computer sempre acceso | spegnere il pc ogni sera
+= Riavvialo almeno una volta a settimana, così finisce di installare gli aggiornamenti.
+> Riavviare il computer | d7
+# Tipp
+
+302 Quanto dura la batteria di un cellulare?
+~ cambiare la batteria del telefono | durata batteria smartphone | il telefono si scarica subito
+= Di solito circa due o tre anni. Se si scarica molto in fretta, spesso conviene una batteria nuova invece di un telefono nuovo.
+> Far controllare la batteria | m12
+# Tipp
+
+303 Come faccio uno screenshot sul telefono?
+~ catturare lo schermo | foto dello schermo | fare uno screen | schermata del cellulare
+= Di solito premi insieme per un attimo il tasto laterale e quello per abbassare il volume. Sull’iPhone senza tasto Home sono il tasto laterale e volume su.
+> Fare ordine negli screenshot | m3
+# Tipp
+
+304 Cosa faccio se il telefono non risponde più?
+~ cellulare bloccato | telefono impallato | schermo nero | il telefono non si accende
+= Riavvialo tenendo premuti i tasti più a lungo. Se lo schermo resta nero, caricalo mezz’ora e riprova.
+> Salvare i dati del telefono | m1
+# Tipp
+
+305 Come collego le cuffie con il Bluetooth?
+~ abbinare gli auricolari | cuffie bluetooth non si collegano | connettere gli airpods
+= Metti le cuffie in modalità abbinamento e apri le impostazioni Bluetooth sul telefono. Lì tocchi il nome delle cuffie.
+> Caricare le cuffie | d7
+# Tipp
+
+306 Come stampo dal telefono?
+~ stampare dal cellulare | stampare una foto dallo smartphone | collegare la stampante al telefono
+= Telefono e stampante devono essere nello stesso wifi. Apri il documento, tocca «Condividi» e poi «Stampa».
+> Controllare le cartucce | m3
+# Tipp
+
+307 Come svuoto il cestino del computer?
+~ cancellare i file dal cestino | eliminare per sempre i file | cestino pieno sul pc
+= Clicca con il tasto destro sul cestino e scegli «Svuota cestino». Prima guardaci dentro, dopo i file di solito sono persi.
+> Fare ordine nel computer | m3
+# Tipp
+
+308 Come ritrovo un file sul computer?
+~ cercare un documento sul pc | non trovo un file | dove è finito il file scaricato
+= Premi il tasto Windows, o sul Mac comando e spazio, e scrivi il nome. Guarda anche nella cartella «Download».
+> Mettere in ordine i file | m3
+# Tipp
+
+309 Come tengo in ordine la casella e-mail?
+~ troppe mail | posta elettronica piena | ripulire la posta | cancellare vecchie mail
+= Disdici le newsletter che non leggi e cancella le vecchie mail con allegati grandi. Spesso bastano dieci minuti una volta al mese.
+> Fare ordine nella posta | m1
+# Tipp
+
+310 Cosa faccio se il computer è lento?
+~ pc lentissimo | velocizzare il computer | il portatile si blocca | il computer ci mette tanto
+= Riavvialo e chiudi i programmi che non ti servono. Poi controlla lo spazio libero e installa gli aggiornamenti in attesa.
+> Fare ordine nel computer | m3
+# Tipp
+
+311 Come pulisco tastiera e mouse?
+~ briciole nella tastiera | tasti sporchi | pulire la tastiera del pc
+= Spegni l’apparecchio e scuoti piano la tastiera a testa in giù. Poi passa un panno appena umido.
+> Pulire la tastiera | m3
+# Tipp
+
+312 Come condivido internet dal telefono?
+~ hotspot | usare il cellulare come modem | tethering | internet dal telefono al computer
+= Attiva l’«Hotspot» nelle impostazioni e collega l’altro dispositivo al nome del wifi che vedi. Consuma i tuoi giga.
+> Controllare i giga | m1
+# Tipp
+
+313 Come risparmio giga?
+~ finisco sempre i giga | consumare meno dati | risparmio dati | traffico dati esaurito
+= Scarica video e aggiornamenti solo in wifi e attiva il risparmio dati nelle impostazioni. Lì vedi anche quale app consuma di più.
+> Controllare il consumo di dati | m1
+# Tipp
+
+604 Cosa faccio se la stampante non stampa?
+~ la stampante non va | stampante non risponde | righe sulla stampa | stampante offline
+= Spegni e riaccendi stampante e computer e controlla carta, cartuccia e wifi. Cancella le stampe bloccate. Se vedi righe, avvia la pulizia delle testine.
+> Comprare la cartuccia | i3
+# Tipp
+
+605 Cosa faccio se il wifi non va?
+~ internet non funziona | niente connessione | non ho internet | il modem lampeggia rosso
+= Stacca la spina del router, aspetta 30 secondi e riattaccala. Se dopo qualche minuto non va, guarda dal telefono se il gestore segnala un guasto.
+> Chiamare il gestore internet | i1
+# Tipp
+
+606 Dove trovo la password del wifi?
+~ chiave del wifi | non ricordo la password del wifi | codice del modem
+= Di solito è sotto il router. Se è stata cambiata, la trovi nelle impostazioni wifi di un telefono o computer già collegato.
+> Segnare la password del wifi | i1
+# Tipp
+
+607 Come do il wifi agli ospiti?
+~ rete ospiti | condividere il wifi con gli amici | qr code del wifi
+= Attiva la rete ospiti nel router, così la tua rete resta protetta. Molti telefoni mostrano nelle impostazioni wifi anche un codice QR da inquadrare.
+> Attivare la rete ospiti | i7
+# Tipp
+
+608 Cosa faccio se ho dimenticato una password?
+~ recuperare la password di un sito | non ricordo la password della mail | reimpostare una password
+= Tocca «Password dimenticata» nella pagina di accesso. Ricevi un’e-mail o un SMS per reimpostarla. Salva quella nuova in un gestore di password.
+> Mettere in ordine le password | i7
+# Tipp
+
+609 Come ritrovo il mio telefono perso?
+~ ho perso il cellulare | trova il mio iphone | localizzare lo smartphone | non trovo il telefono
+= Su un altro dispositivo apri «Dov’è» di Apple o «Trova il mio dispositivo» di Google. Lì puoi farlo suonare, localizzarlo e bloccarlo.
+> Attivare la localizzazione del telefono | i1
+# Tipp
+
+610 Come trasferisco i dati su un telefono nuovo?
+~ passare tutto sul nuovo cellulare | cambio telefono dati | configurare lo smartphone nuovo
+= Metti i due telefoni vicini e segui le istruzioni di trasferimento durante la configurazione. Prima fai un backup, per WhatsApp anche nell’app stessa.
+> Configurare il telefono nuovo | i3
+# Tipp
+
+611 Cosa devo fare prima di vendere il mio vecchio telefono?
+~ vendere il cellulare usato | ripristinare il telefono | cancellare tutto dal telefono
+= Salva i tuoi dati, esci da Apple o Google e riportalo alle impostazioni di fabbrica. Togli anche la SIM.
+> Vendere il vecchio telefono | i7
+# Tipp
+
+612 Come cancello le foto dal telefono?
+~ eliminare immagini dal cellulare | recuperare foto cancellate | svuotare la galleria
+= Selezionale nella galleria e tocca il cestino. Di solito restano ancora circa 30 giorni in «Eliminati di recente» e da lì si possono recuperare.
+> Scegliere le foto da tenere | m3
+# Tipp
+
+613 Come elimino un’app?
+~ disinstallare un’applicazione | togliere un’app dal telefono | rimuovere un programma dal cellulare
+= Tieni premuta l’icona e scegli «Rimuovi app» o «Disinstalla». Un abbonamento attivo non finisce così, quello lo disdici a parte.
+> Eliminare le app inutili | m3
+# Tipp
+
+614 Come elimino il mio account Instagram o Facebook?
+~ cancellarsi da facebook | togliere instagram | chiudere il profilo social
+= Cerca «Elimina account» nelle impostazioni, di solito nella gestione dell’account. Prima scarica le tue foto. Spesso viene cancellato davvero solo dopo circa 30 giorni.
+> Eliminare l’account | i3
+# Tipp
+
+615 Come svuoto la cache?
+~ cancellare la cronologia | eliminare i dati del browser | pulire il browser
+= Apri le impostazioni del browser, poi privacy e «Cancella dati di navigazione». Dopo dovrai accedere di nuovo ad alcuni siti.
+> Cancellare i dati del browser | m3
+# Tipp
+
+616 Come riconosco un negozio online falso?
+~ sito truffa | shop falso | questo negozio online è affidabile | comprare online senza truffe
+= Attento a prezzi troppo bassi, solo pagamento anticipato e nessun dato dell’azienda. Cerca il nome con la parola «recensioni» prima di comprare.
+> Controllare il negozio online | i1
+# Tipp
+
+618 Come capisco se il computer ha un virus?
+~ virus sul pc | malware | il computer apre finestre da solo | finestre strane sullo schermo
+= Diventa lento, mostra finestre strane o apre pagine da solo. Stacca internet, avvia una scansione completa e poi cambia le password da un altro dispositivo.
+> Fare la scansione antivirus | m1
+# Tipp
+
+619 Come rimpicciolisco un video?
+~ video troppo grande da inviare | comprimere un video | mandare un video lungo
+= Caricalo in un cloud e manda solo il link. Oppure accorcialo nella galleria e scegli una risoluzione più bassa.
+> Inviare il video | i1
+# Tipp
+
+620 Come scansiono un documento con il telefono?
+~ fare una scansione con il cellulare | documento in pdf dal telefono | scanner sullo smartphone
+= Sull’iPhone va con la fotocamera in «Note» o «File», su Android in Google Drive con «Scansiona». Tutti e due salvano in PDF.
+> Scansionare i documenti | i3
+# Tipp
+
+621 Come leggo un codice QR?
+~ scansionare un qr code | inquadrare il codice | aprire un qr
+= Apri la fotocamera, inquadra il codice e tocca il link che appare. Prima guarda se l’indirizzo sembra affidabile.
+> Provare un codice QR | i1
+# Tipp
+
+622 Come silenzio il telefono di notte?
+~ non disturbare | notifiche di notte | modalità silenziosa notturna | il telefono suona mentre dormo
+= Imposta «Non disturbare» con orari fissi nelle impostazioni. La sveglia suona lo stesso e puoi far passare i contatti importanti.
+> Impostare Non disturbare | i1
+# Tipp
+
+623 Come faccio durare di più la batteria del portatile?
+~ il laptop si scarica subito | autonomia del notebook | batteria del computer portatile
+= Abbassa la luminosità, chiudi i programmi inutili e attiva il risparmio energetico. Per farla vivere a lungo tienila di solito tra 20 e 80 per cento.
+> Controllare la batteria del portatile | m6
+# Tipp
+
+624 Perché il mio telefono scotta?
+~ cellulare caldo | smartphone che si surriscalda | telefono bollente | batteria gonfia
+= Spesso sono giochi, navigatore, sole o la ricarica. Togli la cover, chiudi le app e mettilo all’ombra, mai in frigo. Se la batteria si gonfia, non usarlo più.
+> Far controllare il telefono | i1
+# Tipp
+
+625 Perché il mio telefono non si carica?
+~ il cellulare non prende la carica | caricatore non funziona | presa di ricarica sporca
+= Prova prima un altro cavo e un altro caricatore. Spesso c’è polvere nella presa: toglila piano con uno stecchino di legno a telefono spento.
+> Comprare un cavo di ricarica | i3
+# Tipp
+
+626 Come faccio una videoconferenza?
+~ videochiamata di lavoro | riunione online | partecipare a una call | zoom come funziona
+= Apri il link dell’invito qualche minuto prima e prova audio e video. Siediti con il viso verso la luce e spegni il microfono quando non parli.
+> Provare la videochiamata | i0
+# Tipp
+
+627 Come creo un indirizzo e-mail?
+~ aprire una casella di posta | fare una mail nuova | creare un account gmail
+= Scegli un servizio come Gmail, GMX o Outlook, un nome semplice e una password forte. Aggiungi anche un numero per il recupero.
+> Creare l’indirizzo e-mail | i1
+# Tipp
+
+628 Come mi cancello da una newsletter?
+~ disiscriversi dalle mail | troppa pubblicità per mail | non voglio più ricevere mail
+= In fondo alla mail c’è di solito «Annulla iscrizione». Con mittenti sconosciuti non cliccare niente, ma segna la mail come spam.
+> Cancellarsi dalla newsletter | i7
+# Tipp
+
+629 Che televisore va bene per la mia stanza?
+~ quanti pollici per il tv | grandezza della tv | distanza dal televisore
+= Misura la distanza dal divano in centimetri e dividila per circa quattro. Con 2,5 metri sono circa 60 pollici se ti piace grande, altrimenti un po’ meno.
+> Misurare lo spazio per la TV | i7
+# Tipp
+
+1104 Ricevo dei soldi se internet non funziona per giorni?
+~ rimborso per guasto internet | risarcimento linea guasta | linea interrotta da giorni
+= In Germania sì: con un guasto totale ti spetta un indennizzo dal terzo giorno dopo la segnalazione. Segnala quindi subito il guasto e scrivi la data.
+> Chiedere al gestore internet | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-langsam-oder-ausgefallen-was-betroffene-tun-koennen-12763
+
+1105 Quando posso disdire il contratto del cellulare?
+~ disdetta del cellulare | cambiare operatore telefonico | vincolo contratto telefonico | uscire dal contratto telefonico
+= In Germania alla fine della durata minima, con al massimo un mese di preavviso. Dopo puoi uscirne in ogni momento con un mese di preavviso.
+> Disdire il contratto del cellulare | l35
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/anbieter-wechseln-so-ermitteln-sie-ihren-kuendigungstermin-13709
+
+1106 Usare il telefono in un altro paese UE costa di più?
+~ roaming in europa | telefonare dall’estero | giga all’estero | roaming in svizzera
+= Nell’UE no, lì navighi e telefoni come a casa. In Svizzera, in Turchia, sulle navi e in aereo può costare molto: lì spegni il roaming dei dati.
+> Controllare il roaming dei dati | l1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internationales-roaming-bei-wlan-und-mobilfunk-kostenfallen-vermeiden-27954
+
+1107 Come mi proteggo dagli abbonamenti non voluti sul telefono?
+~ servizi a pagamento attivati da soli | addebiti strani sulla sim | bloccare i servizi premium
+= Fai attivare gratis dal tuo operatore il blocco dei servizi di terzi. Controlla la fattura ogni mese e contesta subito per iscritto le voci sconosciute.
+> Controllare la fattura del telefono | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/drittanbietersperre-schutz-vor-ungewollten-abos-12613
+
+1108 Il mio account è stato violato, che faccio?
+~ mi hanno hackerato | profilo rubato | qualcuno usa il mio account | instagram hackerato
+= Cambia subito la password, anche ovunque usi la stessa. Attiva l’accesso a due fattori e avvisa i tuoi contatti. Se non riesci a entrare, usa l’assistenza del servizio.
+> Cambiare le password | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/erste-hilfe-bei-gehackten-onlinekonten-63228
+
+1109 Ho ricevuto un messaggio «Ciao mamma», cos’è?
+~ ciao mamma ho cambiato numero | truffa del figlio al telefono | messaggio da un numero sconosciuto che si dice mio figlio
+= Molto probabilmente è una truffa. Non versare niente e chiama tuo figlio al vecchio numero. Blocca il mittente e, se hai già pagato, denuncia tutto alla polizia.
+> Avvisare la famiglia della truffa | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/hallo-mama-hallo-papa-betrugsversuche-ueber-whatsapp-und-sms-72910
+
+1110 Come vendo in sicurezza su un sito di annunci?
+~ vendere l’usato online | truffe negli annunci | vendere su internet cose usate
+= Scrivi solo nella chat della piattaforma e non aprire link di pagamento che ti mandano. Non inserire mai i dati della carta per ricevere soldi. La cosa più sicura è ritiro e contanti.
+> Controllare l’annuncio | i3
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/betrug-mit-kleinanzeigen-diese-maschen-sollten-sie-kennen-110389
+
+1111 Il mio pacco non è arrivato, che faccio?
+~ pacco perso | ordine mai arrivato | consegnato ma non ho ricevuto niente | merce non ricevuta
+= Rivolgiti al venditore, non al corriere. In Germania, se compri da un negozio online, il rischio è suo finché il pacco non è da te. Dagli un termine per la sostituzione o il rimborso.
+> Chiedere al venditore del pacco | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083
+
+1112 Posso restituire senza la confezione originale?
+~ reso senza scatola | ho buttato la scatola | rimandare un acquisto senza imballo
+= Sì, per gli acquisti online puoi recedere anche senza confezione originale. Imballa però bene la merce, così arriva intera.
+> Rispedire il pacco | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/muss-ich-online-bestellte-ware-in-der-originalverpackung-zurueckschicken-28096
+
+1205 Come rendo più veloce il mio vecchio telefono?
+~ cellulare lento | il telefono si blocca sempre | velocizzare lo smartphone
+= Libera almeno il dieci per cento della memoria, elimina le app inutili e riavvia. Poi installa gli aggiornamenti. Se non basta, salva tutto e riportalo alle impostazioni di fabbrica.
+> Fare ordine nel telefono | m3
+# Tipp
+
+1206 Come cambio la suoneria?
+~ suoneria del cellulare | mettere una canzone come suoneria | suoneria diversa per una persona
+= Nelle impostazioni, sotto «Suoni», trovi «Suoneria». Per singole persone va nei contatti con «Modifica».
+> Cambiare la suoneria | i1
+# Tipp
+
+1207 Come ingrandisco le scritte sul telefono?
+~ caratteri più grandi | scritte troppo piccole sul cellulare | non riesco a leggere lo schermo
+= Nelle impostazioni sotto «Schermo» e poi «Dimensione carattere» o «Dimensione testo». Sposta il cursore a destra finché leggi bene.
+> Impostare la grandezza del testo | i1
+# Tipp
+
+1208 Come metto la sveglia sul telefono?
+~ impostare la sveglia | sveglia del cellulare | svegliarmi alle sette con il telefono
+= Apri l’app «Orologio», tocca «Sveglia» e poi il più. Di solito suona anche se il telefono è silenzioso. Prima controlla il volume.
+> Mettere la sveglia | d1
+# Tipp
+
+1209 Come scrivo un messaggio su WhatsApp?
+~ usare whatsapp | mandare un vocale | cancellare un messaggio su whatsapp | whatsapp per principianti
+= Apri una chat, scrivi il testo in basso e premi la freccia. Il microfono registra un vocale. Per cancellare tieni premuto un messaggio e scegli «Elimina per tutti».
+> Scrivere alla famiglia su WhatsApp | i1
+# Tipp
+
+1210 Come salvo le mie chat di WhatsApp?
+~ backup di whatsapp | whatsapp sul telefono nuovo | non perdere le chat
+= In WhatsApp sotto «Impostazioni», «Chat» e «Backup delle chat». Fallo prima di cambiare telefono e sul nuovo accedi con lo stesso numero.
+> Salvare le chat di WhatsApp | m1
+# Tipp
+
+1211 Come blocco un numero?
+~ bloccare un contatto | chiamate moleste | telefonate pubblicitarie | bloccare qualcuno su whatsapp
+= Apri l’elenco delle chiamate, tocca il numero e scegli «Blocca». Su WhatsApp va nella chat, in alto sul nome. Per sbloccare fai lo stesso.
+> Controllare i numeri bloccati | m6
+# Tipp
+
+1212 Come collego il telefono alla TV?
+~ vedere il cellulare sulla televisione | duplicare lo schermo | trasmettere dal telefono al tv
+= I due dispositivi devono essere nello stesso wifi. Sul telefono apri le impostazioni rapide e tocca «Duplica schermo» o «Smart View», poi scegli la TV. Altrimenti aiuta un cavo HDMI.
+> Comprare un cavo HDMI | i3
+# Tipp
+
+1213 Cosa faccio se la TV non ha immagine?
+~ televisore senza segnale | tv nera ma si sente | il telecomando non funziona | la televisione non si accende
+= Stacca la spina per un minuto e riaccendi la TV. Controlla l’ingresso scelto, per esempio HDMI 1, e i cavi. Se il telecomando non risponde, cambia le pile.
+> Comprare le pile del telecomando | i1
+# Tipp
+
+1214 Come faccio un PDF?
+~ salvare in pdf | trasformare una foto in pdf | convertire un documento in pdf | da word a pdf
+= Apri il file o la foto, scegli «Stampa» e come stampante «Salva come PDF». In Word va con «Salva con nome».
+> Salvare il documento in PDF | i1
+# Tipp
+
+1215 Come copio e incollo un testo?
+~ copia e incolla | incollare un testo | ctrl c ctrl v | copiare sul cellulare
+= Sul computer selezioni il testo, copi con Ctrl e C e incolli con Ctrl e V. Sul telefono tieni premuta una parola e tocca «Copia», poi premi a lungo nel nuovo campo e scegli «Incolla».
+> Copiare il testo | i0
+# Tipp
+
+1720 Cos’è l’intelligenza artificiale?
+~ ia cosa significa | chatgpt cos’è | intelligenza artificiale spiegata facile | ai significato
+= Programmi che imparano da tantissimi esempi, per esempio a scrivere testi o riconoscere immagini. Sembrano spesso sicuri, ma possono sbagliare. Controlla le cose importanti e non inserire dati privati.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz
+
+1721 Cos’è il cloud?
+~ a cosa serve il cloud | icloud cos’è | google drive cos’è | archiviazione online
+= Spazio di memoria su internet, i tuoi file stanno sui computer del fornitore. Ci arrivi da ogni dispositivo e non perdi niente se il telefono si rompe. Proteggilo con una password forte e un secondo fattore.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cloud_Computing
+
+1722 Cos’è una VPN?
+~ a cosa serve una vpn | vpn gratuita | wifi pubblico sicuro
+= Un tunnel protetto per i tuoi dati su internet. È utile nel wifi aperto, per esempio al bar, o per lavorare da casa. I servizi gratuiti spesso vendono i tuoi dati.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtual_Private_Network
+
+1723 Cosa sono i cookie?
+~ accettare i cookie | rifiutare i cookie | banner dei cookie | cookie sui siti
+= Piccoli file che un sito salva nel tuo browser, per esempio per carrello o pubblicità. Clicca pure su «Rifiuta» o «Solo necessari». Li puoi cancellare nelle impostazioni del browser.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/HTTP-Cookie
+
+1724 Cosa significa 5G?
+~ differenza tra 4g e 5g | 5g cos’è | mi serve il 5g | lte cosa vuol dire
+= La quinta generazione della rete mobile, più veloce del 4G, che si chiama anche LTE. Ti servono un telefono adatto, una tariffa adatta e la copertura sul posto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/5G
+
+1725 Che velocità di internet mi serve?
+~ quanti mega servono | 50 o 100 mega | internet per una famiglia | velocità per lo streaming
+= Da soli bastano spesso 50 Mbit al secondo, per una famiglia con streaming sono comodi 100 o più. Per un film in 4K si calcolano circa 25. Prima fai uno speed test vicino al router.
+> -
+# Tipp
+
+1726 Come preparo un cellulare per una persona anziana?
+~ telefono per i nonni | smartphone per anziani | semplificare il telefono | cellulare facile per la nonna
+= Scritte grandi, suoneria forte, solo le app più importanti nella prima pagina. Crea preferiti con la foto e inserisci i contatti d’emergenza. Scrivi i tre passi più importanti su un foglietto.
+> -
+# Tipp
+
+1727 Come inserisco un contatto d’emergenza nel telefono?
+~ contatto ice | cartella clinica iphone | numero d’emergenza sul cellulare | chi chiamare se mi succede qualcosa
+= Sull’iPhone nell’app «Salute» sotto «Cartella clinica», su Android nelle impostazioni sotto «Sicurezza ed emergenza». Così chi ti soccorre vede i dati anche a telefono bloccato.
+> Inserire il contatto d’emergenza | i1
+# Tipp

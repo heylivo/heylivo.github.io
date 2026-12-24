@@ -1,0 +1,1163 @@
+50 A quanti gradi si lavano gli asciugamani?
+~ lavare gli asciugamani | temperatura per asciugamani | asciugamani in lavatrice
+= A 60 gradi. Prima guarda l’etichetta.
+> Lavare gli asciugamani | d7
+# Tipp
+
+51 Ogni quanto si cambiano le lenzuola?
+~ cambiare il letto | lavare le lenzuola | biancheria da letto ogni quanto
+= Circa ogni due settimane. Chi suda molto o ha allergie le cambia meglio ogni settimana.
+> Cambiare le lenzuola | d14
+# Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
+
+52 Come tolgo una macchia di vino rosso?
+~ vino sulla tovaglia | ho versato il vino | vino rosso sulla camicia
+= Tampona subito la macchia e non strofinare. Poi sciacqua con acqua fredda e lava presto.
+> Lavanderia: far vedere la macchia | i2
+# Tipp
+
+53 Come tolgo il calcare dal bollitore?
+~ decalcificare il bollitore | bollitore pieno di calcare | acido citrico nel bollitore
+= Metti acqua con un po’ di acido citrico e lascia agire a freddo. Poi sciacqua bene e fai bollire una volta acqua pulita.
+> Decalcificare il bollitore | m2
+# EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
+
+54 Come arieggio bene la casa?
+~ cambiare aria in casa | aprire le finestre d’inverno | finestra a ribalta o spalancata
+= Apri le finestre del tutto più volte al giorno, invece di lasciarle a ribalta. In inverno bastano circa 5 minuti.
+> Arieggiare | d1
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
+
+55 Quanta umidità ci dovrebbe essere in casa?
+~ umidità giusta in casa | aria troppo secca | aria umida in camera | igrometro valori
+= Tra 40 e 60 per cento. In inverno è meglio sotto il 50 per cento, così non si forma la muffa.
+> Misurare l’umidità | m1
+# Öko-Test, nach Umweltbundesamt | https://www.oekotest.de/bauen-wohnen/optimal-lueften-im-winter-so-hoch-sollte-die-luftfeuchtigkeit-in-raeumen-sein_11709_1.html
+
+56 Che temperatura ci dovrebbe essere in casa?
+~ quanti gradi in soggiorno | temperatura camera da letto | gradi giusti in casa d’inverno
+= In soggiorno circa 20 gradi, in camera da letto almeno 16 gradi.
+> Regolare il riscaldamento | y10-01
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
+
+58 Ogni quanto si pulisce il filtro della cappa?
+~ pulire la cappa della cucina | filtro antigrasso | cappa unta
+= Un filtro antigrasso di metallo circa una volta al mese. Molti vanno in lavastoviglie.
+> Pulire il filtro della cappa | m1
+# Tipp
+
+59 Ogni quanto si cambia il materasso?
+~ quanto dura un materasso | materasso vecchio | nuovo materasso quando
+= Circa ogni 8–10 anni.
+> Controllare il materasso | m12
+# Tipp
+
+83 Ogni quanto si pulisce la lavatrice?
+~ la lavatrice puzza | pulizia della lavatrice | muffa nella guarnizione della lavatrice
+= Circa una volta al mese. Lava dei capi bianchi a 60 gradi con detersivo completo in polvere. Asciuga la guarnizione, lascia lo sportello aperto e pulisci il filtro.
+> Pulire la lavatrice | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
+
+84 Ogni quanto si pulisce il frigorifero?
+~ pulire il frigo | lavare il frigorifero | frigo sporco
+= Passalo circa ogni 4 settimane. Basta acqua calda con un po’ di detersivo per piatti.
+> Pulire il frigorifero | m1
+# Tipp
+
+85 Ogni quanto si puliscono le finestre?
+~ lavare i vetri | pulire i vetri di casa | finestre sporche
+= Di solito bastano due o quattro volte all’anno. Non pulire in pieno sole, altrimenti restano aloni.
+> Pulire le finestre | m3
+# Tipp
+
+86 Quando si sfiata il termosifone?
+~ spurgare i termosifoni | aria nel termosifone | il radiatore gorgoglia
+= Quando gorgoglia o in alto resta freddo. Controlla meglio in ottobre e dopo guarda la pressione dell’impianto.
+> Sfiatare il termosifone | y10-01
+# ADAC | https://www.adac.de/rund-ums-haus/energie/spartipps/heizung-entlueften/
+
+87 Ogni quanto si cambia la spugna della cucina?
+~ spugna dei piatti | la spugna puzza | buttare la spugnetta
+= Circa ogni settimana. Dopo i piatti lasciala asciugare bene.
+> Cambiare la spugna | d7
+# Tipp
+
+151 Ogni quanto si pulisce la lavastoviglie?
+~ la lavastoviglie puzza | pulire il filtro della lavastoviglie | pulizia lavastoviglie
+= Sciacqua il filtro circa ogni settimana. Circa una volta al mese falla andare vuota con un detergente apposito ad alta temperatura.
+> Pulire la lavastoviglie | m1
+# Tipp
+
+152 Ogni quanto si pulisce il bagno?
+~ pulire il bagno | pulizia del bagno | lavare wc e lavandino
+= Una volta a settimana è un buon ritmo. Wc e lavandino anche più spesso.
+> Pulire il bagno | d7
+# Tipp
+
+153 Ogni quanto si passa l’aspirapolvere?
+~ passare l’aspirapolvere | aspirare i pavimenti | aspirapolvere quante volte a settimana
+= Circa una o due volte a settimana. Con animali o allergie meglio più spesso.
+> Passare l’aspirapolvere | d7
+# Tipp
+
+154 Ogni quanto si lavano le tende?
+~ lavare le tende | tende ingiallite | tende della cucina unte
+= Circa una o due volte all’anno. In cucina o se si fuma più spesso.
+> Lavare le tende | m6
+# Tipp
+
+155 Ogni quanto si lavano cuscini e piumoni?
+~ lavare il piumone | lavare i cuscini | cuscino ingiallito
+= I cuscini circa due o tre volte all’anno, i piumoni circa una volta all’anno. Prima guarda l’etichetta.
+> Lavare cuscini e piumoni | m6
+# Tipp
+
+156 Come decalcifico la macchina del caffè?
+~ calcare nella macchina del caffè | pulire la macchina espresso | spia calcare macchina caffè
+= Usa il decalcificante consigliato dal produttore e poi risciacqua bene. Secondo l’acqua ogni 1–3 mesi.
+> Decalcificare la macchina del caffè | m2
+# Tipp
+
+157 Come tolgo le macchie di caffè?
+~ caffè sulla camicia | ho versato il caffè | macchia di caffè sul tappeto
+= Sciacqua subito con acqua fredda e tampona. Poi metti un po’ di sapone di fiele, lascia agire poco e lava.
+> Trattare la macchia | i1
+# Tipp
+
+158 Come tolgo le macchie di grasso?
+~ macchia d’olio sui vestiti | unto sulla maglietta | macchia di burro
+= Metti un po’ di detersivo per piatti sulla macchia, lascia agire poco e poi lava.
+> Trattare la macchia | i1
+# Tipp
+
+159 Come tolgo le macchie di sangue?
+~ sangue sulle lenzuola | sangue sui vestiti | macchia di sangue secca
+= Usa solo acqua fredda, perché quella calda fissa la macchia. Poi tratta con sapone di fiele e lava.
+> Trattare la macchia | i1
+# weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
+
+160 Come tolgo la muffa dal bagno?
+~ muffa nella doccia | macchie nere in bagno | muffa sul muro | muffa sul silicone
+= Pulisci le piccole macchie con alcol al 70–80 per cento, arieggia, niente fiamme e non fumare. Se è più di mezzo metro quadrato o hai allergie, chiama degli esperti.
+> Controllare la muffa in bagno | m1
+# Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
+
+161 Ogni quanto si pulisce il tappeto?
+~ pulire il tappeto | lavare la moquette | tappeto sporco
+= Aspiralo circa una volta a settimana e puliscilo a fondo una volta all’anno.
+> Pulire il tappeto | m12
+# Tipp
+
+162 Come libero uno scarico intasato?
+~ lavandino intasato | scarico otturato | l’acqua non scende | sturare il lavandino
+= Prova prima con una ventosa e pulisci il sifone. Se non basta, chiama un idraulico.
+> Pulire lo scarico | m3
+# Tipp
+
+163 Ogni quanto si fa la manutenzione del riscaldamento?
+~ controllo della caldaia | revisione caldaia | manutenzione caldaia annuale
+= Di regola una volta all’anno, meglio in estate prima dei mesi freddi.
+> Far controllare il riscaldamento | m12
+# co2online | https://www.co2online.de/energie-sparen/heizenergie-sparen/heizkosten-sparen/heizungswartung/
+
+164 Quando si fanno le pulizie di primavera?
+~ pulizie di pasqua | grandi pulizie | pulizia a fondo della casa
+= Molti le fanno a marzo o aprile. Vai stanza per stanza ed elimina subito il superfluo.
+> Pulizie di primavera | y03-20
+# Tipp
+
+376 Come tolgo una gomma da masticare dai vestiti?
+~ chewing gum sui pantaloni | gomma attaccata alla giacca | gomma da masticare sui jeans
+= Metti il capo circa un’ora in freezer. La gomma si indurisce e puoi grattarla via.
+> Trattare la macchia | i1
+# Tipp
+
+377 Come tolgo le macchie d’erba?
+~ erba sui pantaloni | macchie verdi sui jeans | ginocchia verdi di erba
+= Strofinale con sapone di fiele, lascia agire poco e lava il capo come al solito.
+> Trattare la macchia | i1
+# Tipp
+
+378 Come tolgo la penna dai vestiti?
+~ macchia di biro | inchiostro sulla camicia | penna a sfera sul tessuto
+= Tampona la macchia con un po’ di alcol e metti un panno sotto. Poi lava e asciuga solo quando è sparita.
+> Trattare la macchia | i1
+# Tipp
+
+379 Come tolgo le macchie di pomodoro?
+~ macchia di sugo | ketchup sulla maglietta | salsa di pomodoro sulla tovaglia
+= Sciacqua subito con acqua fredda, poi metti un po’ di detersivo per piatti o sapone di fiele e lava. Il sole spesso schiarisce il resto.
+> Trattare la macchia | i1
+# Tipp
+
+380 Come tolgo le macchie di sudore?
+~ aloni sotto le ascelle | sudore sulla camicia | macchie gialle di sudore
+= Lascia la parte in acqua con un po’ di acido citrico o aceto e poi lava. Con i capi colorati prova prima in un punto nascosto.
+> Trattare la macchia | i1
+# Tipp
+
+381 Come tolgo la cera dalla tovaglia?
+~ cera di candela sul tessuto | cera sulla tovaglia | macchia di candela
+= Lascia indurire la cera e grattala via piano. Poi metti sopra carta assorbente e passa il ferro caldo: la carta assorbe il resto.
+> Trattare la macchia | i1
+# Tipp
+
+382 A quanti gradi si lavano i vestiti normali?
+~ temperatura lavatrice vestiti | lavare a 30 o 40 | quanti gradi per il bucato
+= Di solito bastano 30–40 gradi. Asciugamani e lenzuola meglio a 60 gradi.
+> Fare il bucato | d7
+# Tipp
+
+383 Come si lava la lana?
+~ lavare un maglione di lana | lana in lavatrice | maglione delicato lavaggio
+= A freddo o fino a 30 gradi nel programma lana con detersivo per lana. Poi non appenderla, ma asciugala distesa.
+> Lavare il maglione | i7
+# Tipp
+
+384 Come si lava un piumino?
+~ lavare la giacca di piume | piumino in lavatrice | piume a grumi dopo il lavaggio
+= A 30 gradi nel programma delicato con detersivo per piume. Nell’asciugatrice aiutano due palline da tennis, così le piume non fanno grumi.
+> Lavare la giacca invernale | y04-10
+# Tipp
+
+385 Ogni quanto si lavano i jeans?
+~ lavare i jeans | jeans che scoloriscono | jeans quante volte prima di lavarli
+= Spesso basta dopo 5–10 volte che li porti. Lavali al rovescio a 30 gradi, così il colore dura di più.
+> Lavare i jeans | d14
+# Tipp
+
+386 Come lavo le scarpe da ginnastica?
+~ sneakers in lavatrice | pulire le scarpe di tela | scarpe da tennis sporche
+= Quelle di tela senza lacci in una rete a 30 gradi. Quelle di pelle solo con un panno umido. Poi asciugale all’aria, non sul termosifone.
+> Pulire le scarpe | m1
+# Tipp
+
+387 Cosa aiuta contro le scarpe che puzzano?
+~ cattivo odore nelle scarpe | scarpe maleodoranti | puzza di piedi nelle scarpe
+= Metti dentro un po’ di bicarbonato, lascialo una notte e scuotilo via. Non portare lo stesso paio ogni giorno.
+> Far prendere aria alle scarpe | d7
+# Tipp
+
+388 Come tolgo il calcare dal vetro della doccia?
+~ box doccia opaco | macchie d’acqua sulla doccia | vetro doccia bianco di calcare
+= Spruzza acido citrico diluito, lascia agire poco e sciacqua. Dopo la doccia passa il tergivetro, così resta chiaro più a lungo.
+> Pulire il vetro della doccia | d14
+# Tipp
+
+389 Come decalcifico il soffione della doccia?
+~ soffione intasato | la doccia spruzza storto | calcare nel soffione
+= Mettilo alcune ore in acqua con acido citrico o aceto e sciacqualo bene. Di solito basta ogni due o tre mesi.
+> Decalcificare il soffione | m3
+# Tipp
+
+390 Come pulisco il forno?
+~ forno incrostato | forno bruciato e sporco | bicarbonato nel forno
+= Spalma dentro una pasta di bicarbonato e acqua, lasciala una notte e togli tutto con un panno umido. Il forno deve essere freddo.
+> Pulire il forno | m3
+# Tipp
+
+391 Come pulisco il microonde?
+~ microonde sporco | schizzi nel microonde | microonde che puzza
+= Scalda una ciotola d’acqua con succo di limone per circa tre minuti e lascia lo sportello chiuso ancora un po’. Poi si pulisce tutto facilmente.
+> Pulire il microonde | d14
+# Tipp
+
+392 Come pulisco un piano in vetroceramica?
+~ piano cottura bruciato | piano a induzione sporco | raschietto per vetroceramica
+= Lascialo raffreddare, togli il bruciato con un raschietto tenuto piatto e ripassa con un po’ di detersivo per piatti. Non usare creme abrasive.
+> Pulire i fornelli | d7
+# Tipp
+
+393 Ogni quanto si sbrina il congelatore?
+~ sbrinare il freezer | ghiaccio nel congelatore | freezer pieno di ghiaccio
+= Circa una o due volte all’anno o quando si è formato molto ghiaccio. Con poco ghiaccio consuma anche meno corrente.
+> Sbrinare il congelatore | m6
+# Tipp
+
+394 Ogni quanto si porta fuori la spazzatura?
+~ buttare la spazzatura | portare giù i rifiuti | umido che puzza
+= L’indifferenziato circa una o due volte a settimana, l’umido d’estate meglio ogni due giorni. I giorni del ritiro sono nel calendario dei rifiuti del comune.
+> Portare fuori la spazzatura | d7
+# Tipp
+
+395 Cosa aiuta contro i moscerini della frutta?
+~ moscerini in cucina | moscerini sulla frutta | trappola con aceto
+= Metti un bicchiere con aceto, un po’ di succo e una goccia di detersivo per piatti. Togli la frutta matura e porta fuori l’umido.
+> Portare fuori l’umido | d2
+# Tipp
+
+396 Cosa aiuta contro le tarme nell’armadio?
+~ buchi nei maglioni | tarme dei vestiti | farfalline nell’armadio
+= Svuota l’armadio, aspiralo e lava tutto ciò che si può. La lana mettila una settimana in freezer in un sacchetto.
+> Controllare le tarme nell’armadio | m1
+# Tipp
+
+397 Cosa aiuta contro le farfalline del cibo?
+~ farfalline nella farina | tarme della dispensa | vermi nel riso
+= Butta i cibi colpiti, aspira tutte le fessure e pulisci gli armadi. Poi tieni le scorte in vasi o barattoli ben chiusi.
+> Controllare le scorte | d14
+# Tipp
+
+398 Cosa aiuta contro le formiche in casa?
+~ formiche in cucina | invasione di formiche | fila di formiche
+= Togli il cibo aperto, pulisci i loro percorsi con acqua e aceto e chiudi la fessura da cui entrano.
+> Controllare le formiche | i7
+# Tipp
+
+399 Cosa aiuta contro i pesciolini d’argento?
+~ insetti argentati in bagno | lepisma | pesciolini d’argento in bagno
+= Tieni il bagno asciutto, perché amano l’umido. Arieggia dopo la doccia e aspira spesso fessure e angoli.
+> Arieggiare il bagno | d1
+# Tipp
+
+400 Come tolgo gli odori dal frigorifero?
+~ il frigo puzza | cattivo odore nel frigo | puzza di pesce nel frigorifero
+= Puliscilo con acqua e aceto e mettici dentro una ciotolina di bicarbonato o caffè in polvere.
+> Pulire il frigorifero | m1
+# Tipp
+
+401 Come si stira bene una camicia?
+~ stirare le camicie | imparare a stirare | pieghe sulla camicia
+= Prima il colletto, poi polsini e maniche, alla fine schiena e davanti. Leggermente umida viene meglio.
+> Stirare | d7
+# Tipp
+
+402 Come si piega un lenzuolo con gli angoli?
+~ piegare il lenzuolo con elastico | lenzuolo elasticizzato piegare | piegare la biancheria
+= Infila i quattro angoli uno nell’altro, stendi il lenzuolo e ripiega i lati curvi. Poi piegalo in un rettangolo.
+> Mettere in ordine l’armadio della biancheria | m3
+# Tipp
+
+403 Come faccio ordine nell’armadio?
+~ decluttering dell’armadio | troppi vestiti | eliminare i vestiti vecchi
+= Tira fuori tutto e fai tre mucchi: tenere, dare via, riparare. Quello che non porti da un anno di solito può andare.
+> Svuotare l’armadio | m6
+# Tipp
+
+404 Come tengo la casa in ordine?
+~ casa sempre in disordine | tenere in ordine | consigli per l’ordine
+= Riordina dieci minuti ogni giorno e dai a ogni cosa un posto fisso. Quello che richiede meno di due minuti fallo subito.
+> Riordinare dieci minuti | d1
+# Tipp
+
+405 Come faccio un piano delle pulizie?
+~ programma delle pulizie | pulire casa con metodo | organizzare le faccende
+= Dividi i compiti: ogni giorno la cucina, ogni settimana bagno e pavimenti, ogni mese frigo e finestre. Con giorni fissi è più facile.
+> Pulire | d7
+# Tipp
+
+406 Come pulisco i vetri senza aloni?
+~ aloni sui vetri | vetri brillanti | tergivetro come si usa
+= Usa acqua calda con una goccia di detersivo per piatti, passa il tergivetro e asciuga i bordi con un panno.
+> Pulire le finestre | m3
+# Tipp
+
+407 Come pulisco le fughe delle piastrelle?
+~ fughe nere | fughe sporche in bagno | sbiancare le fughe
+= Spalma una pasta di bicarbonato e acqua, lasciala circa un’ora e strofina con un vecchio spazzolino.
+> Pulire le fughe | m3
+# Tipp
+
+408 Come curo un tavolo di legno?
+~ tavolo in legno manutenzione | oliare il legno | legno opaco
+= Passalo solo con un panno appena umido e asciuga. I tavoli oliati vanno oliati di nuovo circa una o due volte all’anno.
+> Oliare il tavolo di legno | m6
+# Tipp
+
+409 Come pulisco un divano?
+~ divano sporco | macchie sul divano | lavare il divano di stoffa
+= Aspiralo, metti un po’ di bicarbonato e dopo un’ora aspira di nuovo. Le macchie solo tamponarle e provare prima in un punto nascosto.
+> Pulire il divano | m3
+# Tipp
+
+410 Come pulisco un materasso?
+~ materasso sporco | macchie gialle sul materasso | igienizzare il materasso
+= Aspiralo, metti del bicarbonato, lascia agire alcune ore e aspira di nuovo. Poi fagli prendere aria e giralo.
+> Pulire il materasso | m6
+# Tipp
+
+411 Come pulisco le posate d’argento?
+~ argento annerito | lucidare l’argento | argento nero
+= Mettile con un foglio di alluminio e un cucchiaio di sale in acqua calda, dopo pochi minuti brillano di nuovo. Non con gioielli con pietre o perle.
+> Lucidare l’argento | m6
+# Tipp
+
+412 Come appendo un quadro dritto?
+~ appendere un quadro | altezza dei quadri | quadro storto
+= Il centro del quadro sta bene all’altezza degli occhi, cioè circa a 1,50 metri. Prima di forare controlla con un rilevatore se ci sono cavi o tubi.
+> Appendere il quadro | i7
+# Tipp
+
+413 Dove si chiude il rubinetto principale dell’acqua?
+~ chiudere l’acqua generale | valvola dell’acqua | tubo rotto
+= Di solito è in cantina vicino al contatore, negli appartamenti spesso in bagno o in cucina. Se si rompe un tubo chiudilo subito e chiama l’amministratore.
+> Controllare il rubinetto principale | m12
+# Tipp
+
+414 Cosa faccio se va via la corrente?
+~ blackout | è saltata la luce | casa senza elettricità | manca la luce
+= Guarda prima il quadro elettrico e se anche i vicini sono al buio. Se è buia tutta la strada, chiama il gestore della rete.
+> Controllare la torcia | m6
+# Tipp
+
+439 Cosa aiuta contro le zanzare?
+~ zanzare in camera | non riesco a dormire per le zanzare | punture di zanzara evitare
+= Aiuta soprattutto una zanzariera alla finestra. Svuota l’acqua ferma da sottovasi e annaffiatoi, perché lì depongono le uova.
+> Controllare la zanzariera | y05-01
+# Tipp
+
+496 Come tolgo i graffi dal legno?
+~ graffio sul tavolo | mobile graffiato | parquet graffiato
+= Sui graffi chiari e sottili strofina una noce e poi passa un panno. Quelli più profondi riempili con cera dura del colore giusto.
+> Riparare i graffi | i7
+# Tipp
+
+497 Come tolgo le macchie d’acqua dal tavolo di legno?
+~ alone bianco sul tavolo | segno del bicchiere sul legno | cerchio sul tavolo
+= Metti un panno sulla macchia e passa il ferro per poco, senza vapore e non troppo caldo. Oppure strofina olio e sale. Prova prima in un punto nascosto.
+> Curare il tavolo di legno | m6
+# Tipp
+
+498 Come tolgo gli adesivi?
+~ etichetta appiccicata | resti di colla | staccare un’etichetta
+= Scalda l’adesivo con il phon e staccalo piano. I resti di colla vanno via con olio da cucina, poi lava con detersivo per piatti.
+> Togliere i resti di colla | i1
+# Tipp
+
+499 Come tolgo il pennarello?
+~ pennarello indelebile | pennarello sul muro | il bimbo ha scritto sul tavolo
+= Sulle superfici lisce aiuta l’alcol, per esempio alcol denaturato o disinfettante. Prova prima in un punto nascosto. Un muro spesso va ridipinto.
+> Togliere le macchie | i1
+# Tipp
+
+500 Come tolgo i graffi dal vetro?
+~ vetro graffiato | graffio sullo specchio | lucidare un vetro
+= I graffi sottili a volte si lucidano con dentifricio bianco e un panno morbido. Quelli che senti con l’unghia di solito restano.
+> Lucidare il vetro | i7
+# Tipp
+
+501 Come pulisco l’acciaio inox?
+~ lavello opaco | macchie sull’acciaio | lucidare il lavandino
+= Passa detersivo per piatti nel verso della satinatura e asciuga. Contro il calcare aiuta l’acido citrico, per la lucentezza una goccia d’olio sul panno.
+> Pulire il lavello | d7
+# Tipp
+
+502 Come pulisco il wc a fondo?
+~ calcare nel water | water ingiallito | disincrostare il gabinetto
+= Lascia agire una notte detergente per wc o acido citrico, poi spazzola e tira l’acqua. Non mescolare mai prodotti al cloro con acidi, si forma un gas tossico.
+> Pulire il wc | d7
+# Wikipedia | https://de.wikipedia.org/wiki/Chlorreiniger
+
+503 Come tolgo i capelli dallo scarico?
+~ capelli nella doccia | scarico della doccia lento | groviglio di capelli nel tubo
+= Togli la griglia e tira fuori i capelli con un gancio o una spirale di plastica. Poi versa acqua calda.
+> Pulire lo scarico della doccia | m1
+# Tipp
+
+504 Cosa aiuta contro la puzza dallo scarico?
+~ il lavandino puzza | odore di fogna in bagno | cattivo odore dal tubo
+= Metti qualche cucchiaio di bicarbonato e poi un po’ di aceto, aspetta e sciacqua con acqua calda. Se lo scarico si usa poco, spesso basta un bicchiere d’acqua, perché il sifone è asciutto.
+> Pulire lo scarico | m1
+# Tipp
+
+505 Come conservo i vestiti invernali?
+~ cambio di stagione | mettere via i maglioni | riporre i cappotti
+= Prima lava tutto e fai asciugare del tutto. Poi in scatole o sacchi chiusi, al fresco e al buio, con legno di cedro o lavanda contro le tarme.
+> Riporre i vestiti invernali | y04-15
+# Tipp
+
+506 Come tolgo i pelucchi dai vestiti?
+~ pelucchi sul maglione | palline sulla lana | peli sulla giacca
+= Usa un rullo adesivo, nastro largo o un guanto di gomma umido. Le palline si tolgono con un levapelucchi.
+> Comprare il rullo adesivo | i7
+# Tipp
+
+507 Come evito che i vestiti si restringano?
+~ maglione infeltrito | maglione ristretto | vestito rimpicciolito in lavatrice
+= Lava secondo l’etichetta e non asciugare a caldo lana e cotone. Un maglione di lana ristretto puoi metterlo in acqua tiepida con balsamo e allargarlo piano.
+> Guardare le etichette | i7
+# Tipp
+
+508 Come salvo il bucato che si è colorato?
+~ bucato rosa | vestiti macchiati di colore in lavatrice | calzino rosso nel bianco
+= Non farlo asciugare, lavalo subito di nuovo. Spesso aiuta uno smacchiatore di colore, o per il bianco un prodotto con sbiancante a ossigeno.
+> Comprare lo smacchiatore di colore | i1
+# Tipp
+
+509 Come torna bianco il bucato bianco?
+~ bianco ingrigito | magliette ingiallite | sbiancare le lenzuola
+= Lavalo a parte con detersivo completo in polvere, perché solo la polvere contiene sbiancante. Usa la temperatura più alta permessa e non riempire troppo il cestello.
+> Lavare il bucato bianco | d7
+# Tipp
+
+510 Come divido bene il bucato?
+~ separare i colori | lavare insieme bianchi e colorati | dividere i panni
+= Separa bianchi, colorati e scuri e poi per temperatura. Lana e capi delicati a parte. I capi scuri nuovi la prima volta da soli.
+> Fare il bucato | d7
+# Tipp
+
+511 Cosa significano i simboli di lavaggio?
+~ simboli sull’etichetta | triangolo sull’etichetta dei vestiti | etichetta dei vestiti cosa vuol dire
+= La vaschetta è per il lavaggio, il triangolo per candeggiare, il quadrato per asciugare e il ferro per stirare. Una croce vuol dire: non farlo.
+> Controllare le etichette | i7
+# Tipp
+
+512 Quanto detersivo metto?
+~ dose del detersivo | troppo detersivo | durezza dell’acqua detersivo
+= Segui la tabella sulla confezione. Dipende da durezza dell’acqua, sporco e quantità. La durezza te la dice il tuo fornitore d’acqua.
+> Comprare il detersivo | m2
+# Tipp
+
+513 Perché il mio bucato puzza dopo il lavaggio?
+~ panni che sanno di muffa | asciugamani che puzzano | odore di umido sui vestiti
+= Di solito è rimasto umido troppo a lungo o la lavatrice è sporca dentro. Stendilo subito e fai andare la lavatrice vuota ad alta temperatura una volta al mese.
+> Pulire la lavatrice | m1
+# Tipp
+
+514 Come asciugo il bucato in casa?
+~ stendere i panni d’inverno | stendino in casa | panni che non asciugano
+= Stendilo con spazio tra i capi e arieggia più volte per poco con la finestra spalancata. Prima centrifuga ad alti giri, così asciuga più in fretta.
+> Arieggiare | d1
+# Tipp
+
+515 Come sblocco una cerniera incastrata?
+~ zip bloccata | la lampo non scorre | chiusura lampo incastrata
+= Tira fuori piano la stoffa e passa sui denti matita, sapone o cera di candela. Poi muovi il cursore lentamente.
+> Riparare la cerniera | i7
+# Tipp
+
+516 Come si cuce un bottone?
+~ attaccare un bottone | si è staccato un bottone | ricucire il bottone della camicia
+= Passa il filo doppio circa quattro volte nei buchi e nella stoffa, non troppo stretto. Avvolgi il filo qualche volta sotto il bottone e fai il nodo all’interno.
+> Cucire il bottone | i3
+# Tipp
+
+517 Come chiudo un buco nel muro?
+~ stuccare il muro | buco del chiodo | riparare la parete
+= Togli il materiale che si stacca, premi dentro lo stucco e lisciali. Quando è asciutto carteggia fine e dipingi sopra.
+> Stuccare i buchi | i7
+# Tipp
+
+518 Come faccio bene un buco nel muro?
+~ usare il trapano | forare la parete | tassello nel muro
+= Controlla prima con un rilevatore se ci sono corrente o acqua. Punta e tassello hanno la stessa misura, e il buco è un po’ più profondo del tassello.
+> Montare la mensola | i7
+# Tipp
+
+519 Come si dipinge una parete?
+~ imbiancare una stanza | pitturare il muro | tinteggiare casa
+= Copri tutto con il nastro e dipingi prima angoli e bordi. Poi con il rullo a strisce, sempre bagnato su bagnato. Spesso servono due mani.
+> Dipingere la parete | i7
+# Tipp
+
+520 Quanta pittura mi serve per dipingere?
+~ litri di pittura per una stanza | quanta vernice comprare | resa della pittura
+= Calcola la lunghezza delle pareti per l’altezza. Un litro basta per circa 6–8 metri quadrati e una mano. Il valore esatto è sul secchio.
+> Comprare la pittura | i7
+# Tipp
+
+521 Cosa fare se la porta cigola?
+~ cerniera che cigola | porta rumorosa | oliare i cardini
+= Metti un po’ d’olio o spray al silicone sui cardini e muovi la porta qualche volta. Togli l’eccesso.
+> Oliare i cardini | m12
+# Tipp
+
+522 Come cambio una lampadina?
+~ sostituire la lampadina | lampadina fulminata | luce bruciata
+= Spegni la luce, meglio anche l’interruttore generale, e lascia raffreddare la lampadina. Guarda l’attacco, di solito E27 o E14, e prendi un LED.
+> Comprare le lampadine LED | i3
+# Tipp
+
+523 Cosa faccio se salta il salvavita?
+~ è scattato l’interruttore | salta la corrente quando accendo il forno | fusibile saltato
+= Stacca tutti gli apparecchi di quella zona e riaccendi l’interruttore. Poi riattaccali uno per uno. Se scatta ancora, chiama un elettricista.
+> Chiamare l’elettricista | i1
+# Tipp
+
+524 Cosa fare se il rubinetto gocciola?
+~ rubinetto che perde | goccia d’acqua dal lavandino | cambiare la guarnizione del rubinetto
+= Spesso è solo consumata la guarnizione o la cartuccia. Chiudi prima la valvola sotto il lavandino, poi cambia il pezzo. Se sei in affitto avvisa il proprietario.
+> Riparare il rubinetto | i7
+# Tipp
+
+525 Cosa fare se lo sciacquone perde acqua?
+~ water che scorre sempre | cassetta del wc rotta | lo sciacquone non si ferma
+= Di solito c’è calcare sulla guarnizione nella cassetta. Chiudi l’acqua e puliscila o cambiala. In affitto avvisa il proprietario, perché si spreca molta acqua.
+> Riparare lo sciacquone | i3
+# Tipp
+
+526 Come risparmio acqua in casa?
+~ bolletta dell’acqua alta | consumare meno acqua | soffione a risparmio
+= Fai docce più brevi invece del bagno, usa un soffione a risparmio e fai andare lavastoviglie e lavatrice solo piene. Ripara subito i rubinetti che gocciolano.
+> Leggere il contatore dell’acqua | m1
+# Tipp
+
+527 Come risparmio sul riscaldamento?
+~ riscaldamento troppo caro | bolletta del gas alta | scaldare casa spendendo meno
+= Un grado in meno fa risparmiare circa il 6 per cento di energia. Arieggia per poco e non a ribalta, non mettere niente davanti ai termosifoni e di notte chiudi le tapparelle.
+> Controllare il riscaldamento | y10-01
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
+
+528 Come separo bene i rifiuti?
+~ raccolta differenziata | dove butto il cartone della pizza | dove va la plastica
+= In Germania gli imballaggi vanno nel bidone giallo, la carta pulita nella carta, gli scarti di cucina nell’umido e il resto nell’indifferenziato. I cartoni della pizza unti vanno nell’indifferenziato.
+> Portare fuori la spazzatura | d7
+# Tipp
+
+529 Dove butto le pile usate?
+~ pile esauste | riciclare le batterie | contenitore delle pile
+= In ogni contenitore al supermercato o in negozio, mai nei rifiuti di casa. Alle batterie al litio copri prima i poli con il nastro.
+> Consegnare le pile | m6
+# Tipp
+
+530 Dove butto l’olio usato?
+~ olio di frittura vecchio | smaltire l’olio da cucina | olio fritto nel lavandino
+= Mai nello scarico. Quando è freddo versalo in una bottiglia ben chiusa e mettila nell’indifferenziato o portala a un punto di raccolta.
+> Smaltire l’olio usato | i7
+# Tipp
+
+531 Dove butto la vecchia pittura?
+~ smaltire la vernice | barattoli di pittura avanzata | resti di colore
+= I resti liquidi e le vernici portali all’isola ecologica o alla raccolta di rifiuti pericolosi. In Germania la pittura da muro del tutto secca di solito va nell’indifferenziato.
+> Andare all’isola ecologica | i7
+# Tipp
+
+532 Come prenoto il ritiro degli ingombranti?
+~ buttare un divano | rifiuti ingombranti | ritiro mobili vecchi
+= Dall’azienda dei rifiuti della tua città, di solito online. Metti fuori tutto solo la sera prima. I mobili ancora buoni puoi regalarli.
+> Mettere fuori gli ingombranti | l1
+# Tipp
+
+533 Come do via i vestiti vecchi?
+~ donare i vestiti | dove portare gli abiti usati | cassonetto dei vestiti
+= Quelli in buono stato li prendono negozi solidali o centri di raccolta, oppure li vendi online. Quelli rotti non vanno in ogni cassonetto degli abiti, chiedi al tuo comune.
+> Donare i vestiti | m6
+# Tipp
+
+534 Come mando via i ragni da casa?
+~ ragno in camera | ho paura dei ragni | ragnatele in casa
+= Portali fuori con un bicchiere e un pezzo di carta. Zanzariere e aspirapolvere negli angoli tengono lontani quelli nuovi.
+> Montare la zanzariera | y04-15
+# Tipp
+
+536 Cosa aiuta contro la polvere in casa?
+~ casa piena di polvere | polvere ovunque | ridurre la polvere
+= Passa un panno appena umido dall’alto verso il basso e poi aspira. Aiutano anche meno scaffali aperti e arieggiare spesso.
+> Togliere la polvere | d7
+# Tipp
+
+537 Come riempio gli scatoloni per il trasloco?
+~ imballare per il trasloco | fare gli scatoloni | impacchettare la casa
+= Le cose pesanti in basso e in scatole piccole, al massimo circa 15–20 chili. Scrivi su ognuna stanza e contenuto. Tieni a portata una scatola con l’essenziale.
+> Preparare gli scatoloni | i7
+# Tipp
+
+538 Quanti scatoloni mi servono?
+~ numero di scatole per il trasloco | scatoloni per un bilocale | quante scatole per traslocare
+= All’incirca uno per metro quadrato di casa, con molti libri di più. Per una persona sono spesso 20–40.
+> Procurarsi gli scatoloni | i7
+# Tipp
+
+539 A cosa penso quando cambio casa?
+~ lista per il trasloco | traslocare | cambiare casa cosa fare prima
+= Disdici la vecchia casa in tempo, trova aiuto e un furgone, avvisa luce, internet e banca e cambia residenza. Attiva l’inoltro della posta.
+> Organizzare il trasloco | l28
+# Tipp
+
+540 Come monto uno scaffale?
+~ montare un mobile | istruzioni ikea | scaffale da montare
+= Prepara tutti i pezzi e le viti e segui le istruzioni passo per passo. Stringi le viti solo alla fine e fissa gli scaffali alti al muro perché non cadano.
+> Montare lo scaffale | i7
+# Tipp
+
+541 Come metto bene il lenzuolo con gli angoli sul letto?
+~ rifare il letto | infilare il copripiumino | lenzuolo che si sfila
+= Metti prima due angoli opposti in diagonale, poi gli altri. Per il piumone gira la federa al rovescio, prendi gli angoli da dentro, afferra il piumone e scuotila sopra.
+> Cambiare le lenzuola | d14
+# Tipp
+
+542 Come pulisco i gioielli?
+~ collana d’argento nera | pulire l’oro | lucidare un anello
+= Argento e oro senza pietre puoi metterli in acqua tiepida con un po’ di detersivo per piatti e pulirli con uno spazzolino morbido. Perle e pietre tenere solo con un panno umido.
+> Pulire i gioielli | m6
+# Tipp
+
+543 Come pulisco il camino?
+~ vetro della stufa nero | pulire la stufa a legna | cenere del camino
+= Lascia raffreddare tutto. Il vetro si pulisce con carta di giornale umida e un po’ di cenere fredda. Tieni la cenere qualche giorno in un secchio di metallo prima di buttarla nell’indifferenziato.
+> Pulire il camino | m1
+# Tipp
+
+544 Come pulisco la griglia?
+~ barbecue sporco | griglia incrostata | pulire il bbq
+= Dopo aver grigliato lasciala bruciare ancora calda e spazzola la grata. Lo sporco duro si stacca durante la notte in carta di giornale umida.
+> Pulire la griglia | y04-15
+# Tipp
+
+545 Come pulisco il laminato?
+~ lavare il pavimento in laminato | aloni sul laminato | laminato gonfio
+= Prima aspira e poi passa solo un panno appena umido, perché l’acqua ferma fa gonfiare il laminato. Usa poco detergente, altrimenti restano aloni.
+> Lavare il pavimento | d7
+# Tipp
+
+546 Come curo il parquet?
+~ lavare il parquet | parquet opaco | olio per parquet
+= Aspira con la spazzola e passa solo un panno appena umido con detergente per parquet. I pavimenti oliati hanno bisogno di olio nuovo circa una volta all’anno.
+> Curare il parquet | m12
+# Tipp
+
+547 Come pulisco i mobili in pelle?
+~ divano di pelle | pulire la pelle | crema per pelle
+= Togli la polvere con un panno morbido appena umido e per le macchie usa sapone delicato. Una o due volte all’anno fa bene una crema per pelle. Prova prima in un punto nascosto.
+> Curare la pelle | m6
+# Tipp
+
+548 Come si puliscono bene le scarpe?
+~ lucidare le scarpe | lucido da scarpe | pulire il camoscio
+= Spazzola via lo sporco, stendi poco lucido, lascialo assorbire e poi lucida. Il camoscio solo spazzolarlo a secco e proteggerlo con uno spray.
+> Pulire le scarpe | m1
+# Tipp
+
+549 Come impermeabilizzo una giacca?
+~ giacca che prende acqua | spray impermeabilizzante | rendere impermeabile la giacca
+= Prima lavala, poi spruzzala in modo uniforme all’aperto e lasciala asciugare. A molte giacche un po’ di calore dell’asciugatrice rinnova la protezione.
+> Impermeabilizzare la giacca | y10-01
+# Tipp
+
+550 Come asciugo le scarpe bagnate?
+~ scarpe fradice | scarpe zuppe di pioggia | asciugare gli scarponi
+= Togli le solette e riempi le scarpe con carta di giornale. Cambiala qualche volta e non metterle direttamente sul termosifone.
+> Impermeabilizzare le scarpe | m2
+# Tipp
+
+551 Come allargo le scarpe strette?
+~ scarpe che fanno male | scarpe troppo piccole | ammorbidire le scarpe nuove
+= Portale in casa con calze spesse o usa una forma con spray per allargare. La pelle cede, la plastica quasi per niente. Altrimenti aiuta il calzolaio.
+> Portare le scarpe nuove in casa | i7
+# Tipp
+
+552 Come tolgo le macchie di ruggine?
+~ ruggine sui vestiti | ruggine sulle piastrelle | alone di ruggine
+= Metti sulla macchia succo di limone o acido citrico, lascia agire e sciacqua bene. Con tessuti colorati e pietra naturale prova prima.
+> Togliere la macchia di ruggine | i1
+# Tipp
+
+553 Come tolgo il trucco dai vestiti?
+~ fondotinta sulla camicia | rossetto sulla maglia | macchia di mascara
+= Strofina un po’ di detersivo per piatti o sapone di fiele sulla macchia asciutta, lascia agire e poi lava normalmente.
+> Comprare il sapone di fiele | i7
+# Tipp
+
+554 Come tolgo le macchie di cioccolato?
+~ cioccolata sulla maglietta | gelato al cioccolato sui vestiti | nutella sulla tovaglia
+= Gratta via i resti freddi e sciacqua dal rovescio con acqua fredda. Poi strofina con sapone di fiele e lava normalmente.
+> Comprare il sapone di fiele | i7
+# Tipp
+
+555 Come tolgo le macchie di frutta?
+~ macchia di fragole | macchia di ciliegie | frutti di bosco sulla camicia
+= Sciacqua subito con acqua calda, se il tessuto la sopporta. Poi aiutano succo di limone o sapone di fiele e la lavatrice.
+> Comprare il sapone di fiele | i7
+# Tipp
+
+556 Come tolgo la vernice dai vestiti?
+~ pittura sui pantaloni | tempera sulla maglia | macchia di colore
+= La pittura da muro fresca lavala subito con acqua fredda e sapone. Quella secca è difficile, allora aiuta l’alcol provato prima in un punto.
+> Togliere le macchie | i1
+# Tipp
+
+557 Come tolgo lo smalto dal tappeto?
+~ smalto per unghie sulla moquette | smalto rovesciato | macchia di smalto
+= Tampona piano con solvente senza acetone e un panno, da fuori verso dentro. Prova prima in un punto nascosto.
+> Togliere le macchie | i1
+# Tipp
+
+558 Cosa faccio con la pipì sul materasso?
+~ macchia di urina sul materasso | pipì del bimbo sul letto | odore di urina materasso
+= Tampona finché è asciutto, strofina acqua con un po’ di aceto e poi metti del bicarbonato. Dopo alcune ore aspira. Un coprimaterasso protegge in futuro.
+> Comprare il coprimaterasso | i3
+# Tipp
+
+559 Come tolgo l’odore di fumo dalla casa?
+~ puzza di sigaretta in casa | odore di fumo sulle tende | casa di un fumatore
+= Arieggia a lungo facendo corrente, lava tende e tessuti e metti ciotoline con aceto o bicarbonato. Con vecchio odore di sigarette spesso serve solo ridipingere.
+> Lavare le tende | i7
+# Tipp
+
+560 Perché i miei vetri si appannano dentro?
+~ condensa sulle finestre | vetri bagnati al mattino | acqua sui vetri
+= L’aria è troppo umida e il vetro troppo freddo. Arieggia mattina e sera 5–10 minuti con la finestra spalancata e asciuga l’acqua, altrimenti arriva la muffa.
+> Arieggiare | d1
+# Tipp
+
+561 Come curo le guarnizioni delle finestre?
+~ spifferi dalla finestra | entra aria dalle finestre | guarnizione vecchia
+= Pulisci le gomme e una volta all’anno passaci uno stick protettivo o silicone. Se entra ancora aria, metti del nastro isolante o un paraspifferi.
+> Curare le guarnizioni | y10-01
+# Tipp
+
+562 Come apro un vasetto che non si apre?
+~ barattolo incastrato | coperchio bloccato | aprire un vasetto di marmellata
+= Dai un colpo con il palmo sul fondo o tieni un attimo il coperchio sotto l’acqua calda. Un guanto di gomma dà più presa.
+> Comprare un apribarattoli | i7
+# Tipp
+
+563 Come svito una vite bloccata?
+~ vite spanata | vite arrugginita | vite che non gira
+= Spruzza olio sbloccante e aspetta un po’. Se la testa è rovinata, metti un elastico tra vite e cacciavite e premi forte.
+> Comprare l’olio sbloccante | i3
+# Tipp
+
+564 Come affilo le forbici?
+~ forbici che non tagliano | forbici senza filo | affilare in casa
+= Piega più volte un foglio di alluminio e taglialo circa dieci volte. Per forbici buone conviene un arrotino.
+> Affilare le forbici | m6
+# Tipp
+
+565 Come organizzo la lista della spesa?
+~ fare la lista della spesa | cosa comprare al supermercato | dimentico sempre qualcosa quando compro
+= Pensa prima ai piatti della settimana e guarda cosa c’è ancora. Ordina la lista secondo gli scaffali del negozio e scrivi subito quello che finisce.
+> Fare la spesa | d7
+# Tipp
+
+566 Cosa ci vuole in dispensa?
+~ scorte in casa | cibi a lunga conservazione | dispensa base
+= Pasta, riso, fiocchi d’avena, conserve, olio, farina e tè durano a lungo. Per le emergenze anche acqua, candele, pile e una radio.
+> Controllare le scorte | m6
+# Tipp
+
+567 Ogni quanto si cambiano gli strofinacci?
+~ canovacci da cucina | lavare gli strofinacci | panno dei piatti
+= Almeno una volta a settimana, le pezzuole per i piatti meglio ogni pochi giorni. Lavali a 60 gradi e lasciali asciugare dopo l’uso.
+> Cambiare gli strofinacci | d7
+# Tipp
+
+568 Ogni quanto si cambiano gli asciugamani?
+~ cambiare l’asciugamano | telo da bagno ogni quanto | asciugamano delle mani
+= I teli da bagno dopo tre o quattro usi, gli asciugamani piccoli circa due volte a settimana. Appendili sempre ad asciugare.
+> Cambiare gli asciugamani | d4
+# Tipp
+
+569 Ogni quanto si pulisce il bidone dei rifiuti?
+~ bidone che puzza | vermi nel bidone | lavare la pattumiera
+= Circa ogni uno o due mesi, d’estate più spesso. Metti carta di giornale sul fondo e avvolgi i rifiuti umidi, così puzza meno.
+> Pulire il bidone | m2
+# Tipp
+
+570 Ogni quanto si cambia il sacchetto dell’aspirapolvere?
+~ sacchetto pieno | l’aspirapolvere non aspira | filtro dell’aspirapolvere
+= Quando aspira meno o lo segnala la spia, di solito ogni 1–3 mesi. Pulisci allora anche il filtro e taglia i capelli dalla spazzola.
+> Cambiare il sacchetto dell’aspirapolvere | m2
+# Tipp
+
+571 Ogni quanto si pulisce il filtro della lavatrice?
+~ filtro dell’asciugatrice | filtro lanugine | dove si trova il filtro della lavatrice
+= In lavatrice circa ogni due o tre mesi, nell’asciugatrice dopo ogni uso. Metti prima sotto una bacinella bassa, perché esce acqua.
+> Pulire il filtro della lavatrice | m3
+# Tipp
+
+1113 Cosa significano i numeri sul termosifone?
+~ valvola termostatica numeri | termosifone su 3 | a quanto metto il termosifone
+= Indicano la temperatura della stanza: livello 1 circa 12 gradi, livello 2 circa 16, livello 3 circa 20, livello 4 circa 24 e livello 5 circa 28. Sul 5 non scalda più in fretta, solo di più.
+> Regolare i termostati | m12
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1114 Quanto si risparmia con un grado in meno di riscaldamento?
+~ abbassare il termostato di un grado | un grado in meno risparmio | scaldare meno conviene
+= Circa il 6 per cento dell’energia. Già un grado in meno si nota quindi in bolletta.
+> Abbassare il riscaldamento di un grado | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1115 Quando si accende il riscaldamento?
+~ accendere i termosifoni | inizio dei mesi freddi | riscaldamento da quando
+= In Germania di solito si scalda da ottobre ad aprile. Accendi se in casa resta a lungo sotto circa 18 gradi, altrimenti può formarsi la muffa.
+> Preparare il riscaldamento per l’inverno | y10-01
+# Tipp
+
+1116 Di notte spegnere o lasciare acceso il riscaldamento?
+~ termosifoni di notte | riscaldamento quando non ci sono | abbassare il riscaldamento la notte
+= Abbassalo di notte e quando sei fuori, ma non spegnerlo del tutto. Vanno bene circa 16–18 gradi, così le stanze non si raffreddano troppo e non nasce la muffa.
+> Abbassare il riscaldamento | d1
+# Tipp
+
+1117 Conviene un pannello solare da balcone?
+~ fotovoltaico da balcone | mini impianto solare | pannelli solari sul balcone
+= Spesso sì, se il balcone ha molto sole e di giorno si usa corrente. In Germania sono permessi fino a 800 watt all’inverter. Devi solo registrarlo in breve nel registro degli impianti.
+> Registrare il pannello da balcone | i7
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
+
+1118 Come tengo fresca la casa d’estate?
+~ casa troppo calda | rinfrescare senza condizionatore | caldo in mansarda
+= Di giorno tieni chiuse finestre e tapparelle, meglio con protezioni all’esterno. Di notte e al mattino presto arieggia bene. Un ventilatore rende l’aria più piacevole.
+> Abbassare le tapparelle al mattino | d1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung/wohnung-kuehlen-was-hilft-gegen-hitze-zu-hause-27952
+
+1119 Da che ora bisogna fare silenzio di notte?
+~ orario del silenzio | silenzio notturno | musica alta fino a che ora
+= In Germania di solito dalle 22 alle 6. Di domenica e nei festivi c’è silenzio tutto il giorno. I dettagli li fissano Land, comune e regolamento di casa. Musica e apparecchi si devono sentire solo da te.
+> Leggere il regolamento di casa | i3
+# Tipp
+
+1120 Cosa faccio con i vicini rumorosi?
+~ vicini che fanno rumore | musica alta dei vicini | lite con il vicino
+= Parlaci prima con gentilezza, spesso non lo sanno. Se non serve, scrivi un diario dei rumori e avvisa il proprietario. In Germania con forte rumore di notte puoi chiamare l’ufficio comunale o la polizia.
+> Parlare con il vicino | i1
+# Tipp
+
+1136 Come tolgo i peli degli animali dal divano?
+~ peli di gatto sul divano | peli di cane sui vestiti | divano pieno di peli
+= Meglio con un guanto di gomma umido: passalo sopra e i peli si arrotolano. Il resto lo toglie un rullo adesivo o l’aspirapolvere con la bocchetta per tessuti.
+> Aspirare il divano | i7
+# Tipp
+
+1137 Come tolgo una candela dal bicchiere?
+~ resti di cera nel vasetto | riusare i vasetti delle candele | cera attaccata al vetro
+= Metti il bicchiere qualche ora in freezer. La cera si restringe e cade fuori. I resti vanno via con acqua calda, ma non buttarli nello scarico.
+> Pulire i vasetti delle candele | i1
+# Tipp
+
+1138 Come pulisco un thermos?
+~ thermos che puzza | macchie di tè nel thermos | lavare la borraccia termica
+= Metti dentro un cucchiaio di bicarbonato o lievito per dolci, riempi con acqua calda e lascialo aperto qualche ora. Poi sciacqua bene e fai asciugare aperto.
+> Pulire il thermos | m1
+# Tipp
+
+1139 Come pulisco una borraccia?
+~ borraccia che puzza | muffa nella borraccia | lavare la bottiglia d’acqua
+= Ogni giorno con acqua calda, detersivo per piatti e uno scovolino. Se puzza, lasciala una notte con acqua e un cucchiaino di bicarbonato. Se il tappo ha muffa, cambialo.
+> Lavare la borraccia | d1
+# Tipp
+
+1140 Come pulisco un tagliere di legno?
+~ tagliere che puzza di cipolla | igienizzare il tagliere | tagliere crepato
+= Lavalo subito con acqua calda e detersivo per piatti e fallo asciugare in piedi. Contro gli odori aiuta sale con mezzo limone. Non va in lavastoviglie, altrimenti si spacca.
+> Oliare il tagliere | m2
+# Tipp
+
+1141 Cosa non va in lavastoviglie?
+~ padella in lavastoviglie | legno in lavastoviglie | coltelli in lavastoviglie
+= Legno, ghisa, rame, coltelli affilati e padelle antiaderenti lavali meglio a mano. Anche cristallo sottile e piatti con bordo d’oro si rovinano.
+> Controllare il sale della lavastoviglie | m1
+# Tipp
+
+1142 Perché i miei piatti non vengono puliti?
+~ la lavastoviglie lava male | piatti opachi | bicchieri con patina bianca
+= Di solito il filtro è intasato o un braccio è bloccato, quindi guarda prima lì. La patina bianca viene dal calcare: aggiungi sale e brillantante. Non riempire troppo la macchina.
+> Pulire il filtro della lavastoviglie | m1
+# Tipp
+
+1143 Perché la mia lavatrice non scarica l’acqua?
+~ acqua ferma in lavatrice | la lavatrice non centrifuga | lavatrice piena d’acqua
+= Di solito è intasato il filtro in basso davanti. Metti lì una bacinella bassa, svitalo piano e puliscilo. Controlla anche se il tubo di scarico è piegato.
+> Pulire il filtro della lavatrice | m3
+# Tipp
+
+1144 Perché la mia lavatrice perde acqua?
+~ acqua sotto la lavatrice | la lavatrice allaga | perdita dalla lavatrice
+= Chiudi prima il rubinetto e stacca la spina, se il pavimento è asciutto. Poi controlla guarnizione, tubi e filtro. Se non trovi niente, chiama l’assistenza.
+> Chiamare l’assistenza della lavatrice | i1
+# Tipp
+
+1145 Perché la mia lavatrice si sposta?
+~ la lavatrice balla | lavatrice che vibra | lavatrice rumorosa in centrifuga
+= Di solito non è in piano. Regola i piedini finché non balla più niente e metti sotto un tappetino di gomma. In una macchina nuova vanno tolte dietro le viti di trasporto.
+> Mettere in piano la lavatrice | i1
+# Tipp
+
+1146 Perché il mio termosifone non scalda?
+~ termosifone freddo | radiatore freddo sotto | un termosifone non funziona
+= Spesso c’è aria dentro, allora aiuta sfiatarlo. Se resta freddo, forse è bloccato il perno del termostato: togli la testina e premi piano il perno qualche volta. Se sono freddi tutti, chiama il proprietario o il tecnico.
+> Sfiatare il termosifone | i1
+# Tipp
+
+1147 Perché il mio frigorifero non raffredda?
+~ frigo caldo | il frigorifero non fa freddo | frigo rotto
+= Controlla spina, temperatura e se lo sportello chiude bene. Anche molto ghiaccio o polvere dietro sulla griglia frenano il freddo. Intanto metti altrove i cibi delicati.
+> Sbrinare il frigorifero | i1
+# Tipp
+
+1148 Cosa fare se il rilevatore di fumo suona?
+~ allarme antincendio che fa bip | rilevatore di fumo batteria scarica | il rilevatore fischia di notte
+= Se fa solo un bip ogni tanto, la batteria è scarica: cambiala subito. Se ha più di dieci anni, te ne serve uno nuovo. Se suona di continuo, controlla prima se brucia davvero e poi chiama il 112.
+> Cambiare la batteria del rilevatore | i1
+# Tipp
+
+1149 Come tolgo un anello dal dito?
+~ anello bloccato | anello troppo stretto | dito gonfio con l’anello
+= Tieni la mano in alto qualche minuto e raffreddala, poi usa sapone o olio e gira piano l’anello. Se il dito diventa blu o non lo senti, vai subito al pronto soccorso.
+> Far allargare l’anello | i3
+# Tipp
+
+1150 Come tolgo la polvere in fretta?
+~ spolverare veloce | panno per la polvere | polvere sui mobili
+= Passa un panno in microfibra appena umido dall’alto verso il basso e solo dopo aspira il pavimento. I panni asciutti sollevano solo la polvere.
+> Togliere la polvere | i7
+# Tipp
+
+1151 Come pulisco casa in fretta?
+~ arrivano ospiti e la casa è sporca | pulizie veloci | pulire casa in mezz’ora
+= Metti prima in un cesto tutto quello che è in giro, poi pulisci bagno e cucina e alla fine aspira. Intanto arieggia. Metti un timer di 30 minuti, aiuta a non fermarsi.
+> Pulire casa | i7
+# Tipp
+
+1152 Come tolgo i resti di nastro adesivo?
+~ colla dello scotch | nastro adesivo appiccicoso | colla istantanea sulle dita
+= Con olio da cucina: mettilo, aspetta poco, strofina e ripassa con detersivo per piatti. La colla istantanea sulle dita si scioglie in acqua calda e sapone, non tirare mai la pelle.
+> Togliere i resti di colla | i1
+# Tipp
+
+1153 Come lavo una giacca invernale?
+~ lavare il giaccone | giacca a vento in lavatrice | giubbotto sporco
+= Guarda l’etichetta, di solito vanno 30 gradi nel programma delicato con detersivo liquido e senza ammorbidente. Prima chiudi tutte le cerniere e svuota le tasche.
+> Lavare la giacca invernale | y03-20
+# Tipp
+
+1154 Come lavo le tende senza pieghe?
+~ tende stropicciate | tende in lavatrice | tende lisce senza stirare
+= A 30 gradi nel programma delicato, cestello pieno solo a metà e senza forte centrifuga. Appendile ancora umide, così le pieghe si distendono da sole.
+> Lavare le tende | m6
+# Tipp
+
+1155 Come lavo i peluche?
+~ orsacchiotto in lavatrice | pupazzi sporchi | peluche del bimbo
+= Di solito a 30 gradi nel programma delicato dentro un sacchetto, poi asciugali all’aria. Quelli con batteria o musica solo con un panno umido.
+> Lavare i peluche | m3
+# Tipp
+
+1156 Come lavo bene i vestiti sportivi?
+~ abbigliamento tecnico lavaggio | tuta che puzza di sudore | lavare i vestiti della palestra
+= A 30–40 gradi con poco detersivo e senza ammorbidente, perché incolla le fibre. Contro l’odore aiuta metterli prima mezz’ora in acqua con un po’ di aceto.
+> Lavare i vestiti sportivi | i3
+# Tipp
+
+1157 Come lavo la seta?
+~ camicetta di seta | foulard di seta lavare | seta in lavatrice
+= A mano in acqua tiepida con detersivo delicato, al massimo a 30 gradi. Non strofinare e non strizzare, ma arrotolala in un asciugamano. Stirala un po’ umida al rovescio.
+> Lavare la camicetta di seta | i7
+# Tipp
+
+1158 Come tolgo le macchie di deodorante?
+~ strisce bianche di deodorante | aloni gialli di deodorante | deodorante sulla maglia nera
+= Le strisce bianche si tolgono con una calza di nylon asciutta. I vecchi aloni gialli lasciali un’ora in acqua con acido citrico e poi lavali come al solito.
+> Mettere a bagno le camicie | i1
+# Tipp
+
+1159 Come tolgo le macchie di curry o senape?
+~ macchia di curcuma | senape sulla camicia | macchia gialla di curry
+= Tratta la macchia con sapone di fiele o detersivo per piatti e lava. Se resta del giallo, metti il capo al sole, perché la luce schiarisce la curcuma.
+> Lavare via la macchia | i1
+# Tipp
+
+1160 Come tolgo le macchie di gelato?
+~ gelato sulla maglietta | macchia di gelato alla fragola | gelato sui vestiti del bimbo
+= Tampona con acqua fredda, poi usa un po’ di detersivo per piatti o sapone di fiele e lava normalmente. L’acqua calda fissa le macchie di latte.
+> Lavare via la macchia | i1
+# Tipp
+
+1161 Come tolgo il fango dai vestiti?
+~ pantaloni infangati | terra sui vestiti | fango sulle scarpe del bimbo
+= Prima lascialo asciugare del tutto e poi spazzolalo via. Il resto mettilo a bagno in acqua tiepida con detersivo. Il fango bagnato si spalma soltanto.
+> Lavare i vestiti infangati | i1
+# Tipp
+
+1162 Dove tengo i documenti importanti?
+~ archiviare i documenti | raccoglitore per le carte | disordine tra le carte di casa
+= In un raccoglitore con etichette come casa, assicurazione, banca e salute. Documenti d’identità e atti in una cartella a parte che prendi subito. In più fotografa le cose più importanti.
+> Ordinare i documenti | m3
+# Tipp
+
+1728 Quanto dura un frigorifero?
+~ durata degli elettrodomestici | quanto dura una lavatrice | riparare o comprare nuovo
+= Spesso 10–15 anni, lavatrice e lavastoviglie circa 10 anni. Se un vecchio apparecchio è rotto, chiedi prima il prezzo della riparazione. Sopra la metà del prezzo nuovo conviene di rado.
+> -
+# Tipp
+
+1729 Quanta corrente consuma una famiglia?
+~ consumo medio di elettricità | kwh all’anno | consumo di luce per una persona
+= In Germania circa 1500 chilowattora all’anno da soli, 2500 in due e 4000 in quattro, senza acqua calda elettrica. Il tuo valore è sull’ultima bolletta della luce.
+> Leggere il contatore della luce | m1
+# Tipp
+
+1730 Cosa bisogna avere in casa per le emergenze?
+~ scorte di emergenza | kit di emergenza | prepararsi a un blackout
+= Cibo e bevande per dieci giorni, a persona due litri d’acqua al giorno. In più torcia, pile, radio, farmaci, contanti e documenti importanti a portata di mano.
+> Controllare le scorte di emergenza | m6
+# Tipp
+
+1731 Cosa faccio se c’è un incendio?
+~ la casa brucia | fuoco in cucina | olio in fiamme | incendio nel palazzo
+= Esci di casa, chiudi la porta e chiama il 112. Se c’è fumo sulle scale resta dentro, chiudi la porta e fatti vedere alla finestra. Mai acqua sull’olio che brucia: coperchio sopra e fornello spento.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
+
+1732 Cosa fare se si sente odore di gas?
+~ puzza di gas | fuga di gas | perdita di gas in cucina
+= Finestre aperte, niente luce né campanello, niente fiamme. Chiudi il rubinetto del gas, tutti fuori e solo fuori chiama il pronto intervento del gas o il 112.
+> -
+# Tipp
+
+1733 Come mi accorgo di un avvelenamento da monossido di carbonio?
+~ monossido sintomi | avvelenamento da stufa | rilevatore di monossido
+= Mal di testa, vertigini e nausea, spesso in più persone insieme. Il gas non ha odore. Subito fuori all’aria e chiama il 112. Mai grigliare in casa; con caldaia o stufa aiuta un rilevatore di CO.
+> Provare il rilevatore di CO | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffmonoxidintoxikation
+
+1939 Come arredo una casa piccola?
+~ arredare un monolocale | poco spazio in casa | stanza piccola idee
+= Pochi mobili che fanno di più, per esempio un letto con cassetti. Colori chiari, un grande specchio e scaffali fino al soffitto danno spazio. Più lampade piccole la rendono accogliente.
+> -
+# Tipp
+
+1940 Quale lampadina è abbastanza luminosa?
+~ quanti lumen servono | luce calda o fredda | 60 watt in lumen | kelvin della luce
+= Un LED da 800 lumen è luminoso come una volta 60 watt, 1500 lumen come 100 watt. La luce calda da 2700 Kelvin va bene in soggiorno, quella neutra da 4000 in cucina e bagno.
+> -
+# Tipp
+
+1941 Cosa mi serve per la prima casa?
+~ andare a vivere da solo | prima casa cosa comprare | lista per la nuova casa
+= Letto, frigorifero, tavolo, sedia, pentola, padella, piatti, asciugamani, prodotti per pulire e attrezzi. Poi attiva luce, internet e assicurazione di responsabilità civile. Il resto un po’ alla volta, anche usato.
+> Attivare luce e internet | i3
+# Tipp
+
+1942 Quali assicurazioni mi servono davvero?
+~ polizze importanti | assicurazione responsabilità civile | assicurazioni inutili o utili
+= In Germania la responsabilità civile privata è importante per tutti e costa spesso meno di 100 euro all’anno. Chi lavora dovrebbe pensare all’invalidità. Quella sui mobili conviene se ricomprare tutto ti peserebbe molto.
+> Controllare le assicurazioni | m12
+# Tipp
+
+1943 Cosa fare con un danno d’acqua?
+~ casa allagata | acqua dal soffitto | tubo rotto danni | infiltrazione d’acqua
+= Chiudi il rubinetto principale, togli la corrente nella zona bagnata e asciuga l’acqua. Fai foto, chiama proprietario o amministratore e avvisa subito l’assicurazione. Non buttare niente prima che l’abbia visto.
+> Segnalare il danno all’assicurazione | i1
+# Tipp
+
+1944 Come proteggo la casa dai ladri?
+~ furto in casa | sono entrati i ladri | sicurezza della casa
+= Chiudi sempre a chiave, non lasciare finestre a ribalta e usa luci con timer. In Germania la polizia consiglia gratis. Se sono entrati i ladri non toccare niente, chiama lì il 110 e blocca le carte al 116 116.
+> -
+# Tipp
+
+1945 Come elimino gli scarafaggi?
+~ blatte in cucina | scarafaggio in casa | ho visto una blatta
+= Chiama presto un disinfestatore e avvisa il proprietario. Chiudi bene i cibi, la sera asciuga tutto e porta fuori i rifiuti. Le sole trappole con esca bastano di rado.
+> Ricontrollare gli scarafaggi | i14
+# Tipp
+
+1946 Come elimino i topi in casa?
+~ topo in cucina | escrementi di topo | trappola per topi
+= Metti le trappole vicino al muro, come esca va bene la crema di nocciole. Cibi in barattoli, buchi chiusi con lana d’acciaio. Gli escrementi puliscili solo umidi e con i guanti.
+> Controllare le trappole | d1
+# Tipp
+
+1947 Quanto costa un lavaggio in lavatrice?
+~ consumo della lavatrice | lavare costa quanto | programma eco lavatrice conviene
+= In Germania circa 50–80 centesimi a 40 gradi, con corrente, acqua e detersivo. Il programma eco dura di più ma fa risparmiare molto. Un’asciugatrice con pompa di calore consuma circa come due lavaggi.
+> -
+# Tipp
+
+1948 Come vendo le mie cose usate?
+~ vendere vestiti usati | vinted come funziona | vendere mobili usati
+= Fai foto chiare su uno sfondo semplice, scrivi con onestà misure e difetti e metti un prezzo un po’ più alto. I vestiti vanno bene su Vinted, i mobili da ritirare sui siti di annunci.
+> -
+# Tipp

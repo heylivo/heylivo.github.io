@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 42; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 43; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -181,6 +181,37 @@
       never: /(^| )(jours? feries?|ferie)( |$)|^(et )?(en|a|au) \S+( \S+)?$|(^| )(quelle heure est il|decalage horaire|fuseau horaire|quel temps fait il|va t il pleuvoir|il pleut|il neige|combien (font|fait) \d+)( |$)/,
       asks: /^(comment|que|qu|quand|ou|pourquoi|quel\S*|qui|puis je|peut on|est ce|dois je|faut il|y a t il|combien|tous les combien|a quel\S*|avec quoi|je peux|je dois|j ai|c est) ./,
       next: /^((et|ou|mais)( (pour|dans|avec|si|chez|au|en))?|qu en est il)( |$)|^(?=comment |quand )/
+    },
+    it: {
+      stop: "che chi cosa cos come quando dove dov perche per quanto quanta quanti quante quant quale quali qual e sono era erano essere sei siamo stato stata sta stanno stai sto c ci ho hai ha hanno abbiamo avere avuto aver posso puo puoi possono possiamo potrei potrebbe devo deve devi devono dobbiamo dovrei dovrebbe bisogna serve servono necessario fa fanno fare faccio fai fatto voglio vuole vorrei volere il lo la i gli le un uno una dei delle degli del dello della dell di d da dal dalla dai dalle in nel nella nei nelle nell a al allo alla ai agli alle all con senza su sul sulla sui sulle fra tra o ed ma se non ne piu meno molto anche ancora gia sempre mai bene meglio correttamente esattamente circa io tu lui lei noi voi loro mi ti si vi me te mio mia miei mie tuo tua tuoi tue suo sua suoi sue nostro nostra questo questa questi queste quello quella quelli quelle quel qui li la favore livo hey ehi dimmi volta volte adesso ora allora poi ogni tutto tutta tutti tutte anno anni giorno giorni ore minuto minuti dura durano durare tempo mantiene conserva va vado andare vanno metto mettere app heylivo prima dopo",
+      weak: "mangiare mangio bere mese mesi pronto aiuta aiutano aiuto cattivo buono dare trovare veloce velocemente oggi persona persone cucina camera casa",
+      common: "qualcosa altro altra altri diverso cominciare iniziare inizio sembra presto portare pensare chiaramente fuori davvero veramente semplicemente finalmente primo ultimo abbastanza intero intera appartiene normalmente normale credere stesso stessa grande grandi brutto sentire mentre qualche alcuni sapere so funziona piccolo piccola poco strano purtroppo forse attenzione naturalmente bello bella nessuno passare passa improvvisamente provare problema regolarmente tranquillo cose peggio difficile vedere tardi continuamente forte preoccupa cercare consiglio consigli idea idee modo forma super totale togliere niente bisogno voglia subito rimane rimangono resta restano smette smettere troppo pieno piena tanto tanta marito moglie amico amica fidanzato fidanzata quasi insieme",
+      same: ["tosse tossire tossisce", "russa russare russo", "pancia stomaco addome", "vomito vomitare vomita", "costa costare costo costano prezzo pagare caro tariffa", "gratis gratuito gratuitamente", "cellulare telefono telefonino smartphone", "computer pc portatile laptop", "cambiare sostituire cambio rinnovare", "pulire lavare pulizia lavaggio pulisco lavo", "controllare controllo verificare", "promemoria notifica avviso notifiche", "cancellare eliminare", "scongelare scongelo", "account profilo", "fattura ricevuta scontrino bolletta", "odore puzza puzzano puzzare odora", "trasloco traslocare cambio casa", "viaggio vacanza vacanze viaggiare ferie", "lavoro impiego posto", "stipendio paga salario busta", "licenziato licenziamento", "bagno wc water gabinetto toilette", "televisione tele tv televisore", "bici bicicletta", "divano sofa", "rifiuti spazzatura immondizia pattumiera", "bambino bambina bambini figlio figlia figli bimbo bimba neonato bebe", "male dolore dolori doloroso fa male", "medico dottore dottoressa", "appartamento alloggio", "auto macchina automobile vettura", "internet wifi rete", "capo datore azienda ditta", "patate patata", "frigo frigorifero", "congelare freezer congelatore surgelare congelato congelati surgelati", "disdire disdetta recesso annullare", "rotto rotta rotti", "gonfio gonfia gonfiore", "puntura punto punge pungere", "macchia macchie", "gatto gatti gatta gattino", "cane cani cagna cagnolino", "muffa ammuffito ammuffita ammuffiti ammuffite"],
+      end: /(azioni|azione|amento|amenti|imento|ando|endo|ate|ati|ata|ato|ute|uti|uta|uto|ite|iti|ita|ito|iamo|are|ere|ire|ano|ono|chi|che|ghi|ghe|ci|gi|a|o|e|i)$/,
+      type: {
+        often: /(^| )(ogni quanto|ogni quanti|con che frequenza|quante volte)( |$)/,
+        keep: /(^| )(si conserva|si conservano|conservo|conservare|conservazione|tenere|scade|scadono|si mantiene|si mantengono|quanti giorni|dura|durano)( |$)/,
+        long: /(^| )(quanto (tempo|dura|durano|ci mette|ci vuole)|quant[ie] (minuti|ore)|durata)( |$)/,
+        mins: /(^| )(quant[ie] (minuti|ore)|quanto tempo .*(cuocere|cuoce|cuociono|bollire|forno|friggere)|quanto (cuoce|cuociono))/,
+        bad: /(^| )(scadut\S*|andat[oaie] a male|marci\S*|muffa|ammuffit\S*|avariat\S*|ancora buon\S*|si puo ancora mangiare)( |$)/,
+        when: /(^| )(quando|a che ora|in che mese|in quale mese|quanto tempo prima|quanto prima|momento migliore)( |$)/,
+        much: /(^| )(quanto|quanta|quanti|quante|quantita)( |$)/,
+        warm: /(^| )(gradi|temperatura|caldo|calda|freddo|fredda|calore)( |$)/,
+        cost: /(^| )(costa|costano|prezzo|costo|caro|cara|pagare|tariffa)( |$)/,
+        where: /(^| )(dove|dov)( |$)/,
+        size: /(^| )(quant e (alto|alta|grande|lungo|lunga|profondo|veloce|largo)|quanto (alto|alta|grande|lungo|distante|veloce)|quanti anni ha|pesa|misura)( |$)/,
+        who: /(^| )(chi (e|ha|sono|era|puo|deve|paga|canta))( |$)/,
+        may: /(^| )(permesso|consentito|vietato|vietata|legale|illegale|velenos\S*|tossic\S*)( |$)/
+      },
+      mine: /(^| )(mio|mia|miei|mie|nostro|nostra|ho)( |$)/,
+      howto: /^(come |perche |cosa (devo|posso|si|bisogna|fare|metto|scrivo|significa|dico) ?|che cosa |che (significa|vuol) |posso |si puo |si possono |devo |bisogna |qual e |cos e |che cos e )/,
+      fact: /^(quando|in che anno|in quale anno) (e|sono|era|inizia|comincia|cade|finisce|si|ha|hanno|c) (?!(il mio|la mia|i miei|le mie|mio|mia|nostro|nostra) )/, plain: /^(chi|cosa|che|perche|come|ogni quanto|con che frequenza|bisogna) /,
+      back: /disdi|annull|rimbors|recess|cambi|reso|restitu/,
+      own: /^chi .*(oggi|domani|adesso)( |$)|^quando (ho|avevo|devo|vado|parto|avro)( |$)|^quando (e|sono|scade|scadono|finisce|termina|inizia|comincia|era) |^quanto .*(mi resta|mi rimane|manca|mancano)( |$)|^quant(i|e) .*(mancano|mi restano|mi rimangono)( |$)|^quanti anni ha( |$)/,
+      app: /(^| )(livo|heylivo|app|applicazione)( |$)/,
+      never: /(^| )(festivo|festivi|giorno festivo)( |$)|^(e )?(in|a|al) \S+( \S+)?$|(^| )(che ore sono|che ora e|fuso orario|che tempo fa|piove|nevica|quanto fa \d+)( |$)/,
+      asks: /^(come|cosa|cos|che|quando|dove|dov|perche|qual\S*|chi|posso|si puo|si possono|devo|bisogna|c e|ci sono|quant\S*|ogni quanto|a che|con cosa|ho|e) ./,
+      next: /^((e|o|ma)( (per|con|se|a|in|nel|nella|da|al))?|che ne dici di)( |$)|^(?=come |quando )/
     }
   };
   var data = {}; // Sprache -> { list, words, n }
@@ -470,8 +501,8 @@
     if (due < t) due = new Date(t.getFullYear() + 1, n - 1, +m[3]);
     return { due: toISO(due), every: 12, everyDays: 0, lead: 7 };
   }
-  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."] };
-  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."] };
+  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."] };
+  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."] };
   function give(r) {
     told = r;
     root.livoSource = r.q ? { label: "Quelle: " + r.q, short: r.q, href: r.u || "" } : null;

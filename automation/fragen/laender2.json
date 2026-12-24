@@ -730,5 +730,173 @@ null
 "Suisse : la monnaie"
 ]
 ]
+},
+"it": {
+"adapter": "Mi serve un adattatore in {c}?",
+"alle": [
+"Qual è la capitale di {c}?",
+"Moneta di {c}",
+"Prefisso di {c}",
+"Quanti abitanti ha {c}?",
+"Quanto è grande {c}?",
+"Che lingua si parla in {c}?",
+"Numero di emergenza in {c}",
+"Si guida a sinistra in {c}?",
+"Dove si trova {c}?",
+"Mi serve un adattatore in {c}?",
+"{c} è nell’UE?"
+],
+"t": [
+[
+"Qual è la capitale della Spagna?",
+"Spagna: la capitale è Madrid."
+],
+[
+"capitale della Germania",
+"Germania: la capitale è Berlino."
+],
+[
+"Di quale paese è la capitale Vienna?",
+"Vienna è la capitale di questo paese: Austria."
+],
+[
+"Dove si trova Lisbona?",
+"Lisbona è la capitale"
+],
+[
+"Qual è la moneta della Svizzera?",
+"Svizzera: la moneta è"
+],
+[
+"Si paga in euro in Croazia?",
+"Croazia: si paga in euro."
+],
+[
+"Qual è il prefisso della Grecia?",
+"Grecia: il prefisso è +30 o 0030."
+],
+[
+"Quale paese ha il prefisso +43?",
+"Il prefisso +43 è di questo paese: Austria."
+],
+[
+"Quanti abitanti ha l’Italia?",
+"Italia – abitanti: circa 59 milioni."
+],
+[
+"Quanto è grande il Portogallo?",
+"Portogallo: circa 92"
+],
+[
+"Che lingua si parla in Brasile?",
+"Brasile: la lingua ufficiale è"
+],
+[
+"numero di emergenza negli Stati Uniti",
+"Stati Uniti: il numero di emergenza è 911."
+],
+[
+"Si guida a sinistra in Inghilterra?",
+"Regno Unito: si guida a sinistra."
+],
+[
+"Mi serve un adattatore in Thailandia?",
+"Thailandia: le spine"
+],
+[
+"La Svizzera è nell’UE?",
+"No, questo paese"
+],
+[
+"La Croazia è membro dell’UE?",
+"Sì, questo paese"
+],
+[
+"Dove si trova il Kenya?",
+"Kenya: un paese dell’Africa."
+],
+[
+"Qual è il paese più grande del mondo?",
+"Il paese più grande del mondo: Russia"
+],
+[
+"paese più grande dell’Africa",
+"Il paese più grande dell’Africa: Algeria"
+],
+[
+"Quale paese ha più abitanti?",
+"Il paese più popoloso del mondo: India"
+],
+[
+"Quanti paesi ci sono nel mondo?",
+"Le Nazioni Unite"
+],
+[
+"Quanti paesi ha l’UE?",
+"L’UE conta 27"
+],
+[
+"Quando parto per la Spagna?",
+null
+],
+[
+"Che tempo fa in Italia?",
+null
+],
+[
+"Che ore sono in Giappone?",
+null
+],
+[
+"Quanto costa un volo per la Spagna?",
+null
+],
+[
+"Mi serve il passaporto per la Turchia?",
+null
+],
+[
+"Dov’è il mio passaporto?",
+null
+],
+[
+"Quanto è grande il mio giardino?",
+null
+],
+[
+"Dov’è il mio hotel a Parigi?",
+null
+],
+[
+"Quanti soldi mi servono in Spagna?",
+null
+],
+[
+"E l’Italia?",
+null
+],
+[
+"Dove sono le forbici?",
+null
+]
+],
+"f": [
+[
+"Capitale della Spagna",
+"Spagna"
+],
+[
+"E dell’Italia?",
+"Italia: la capitale è Roma."
+],
+[
+"E la moneta?",
+"Italia: si paga in euro."
+],
+[
+"E in Svizzera?",
+"Svizzera: la moneta"
+]
+]
 }
 }

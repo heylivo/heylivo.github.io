@@ -1,0 +1,545 @@
+123 Ogni quanto si annaffiano le piante da appartamento?
+~ dare acqua alle piante in casa | annaffiare le piante | quanta acqua alle piante d’appartamento
+= Molte circa una volta a settimana. Infila un dito nella terra: se sopra è asciutta, annaffia.
+> Annaffiare le piante | d7
+# Tipp
+
+124 Quando si potano le rose?
+~ potatura delle rose | tagliare le rose | come potare un roseto
+= In primavera, quando fiorisce la forsizia. Taglia in obliquo, poco sopra una gemma.
+> Potare le rose | y03-20
+# Leinetal24 | https://www.leinetal24.de/leben/wohnen/gehoelze-rueckschnitt-fruehjahr-rosen-lavendel-kraeuter-straeucher-sommerflieder-april-fuenf-zr-92183832.html
+
+125 Quando si piantano i pomodori all’aperto?
+~ mettere i pomodori nell’orto | trapiantare i pomodori | pomodori fuori quando
+= In Germania solo dopo i Santi di ghiaccio, quindi da metà maggio. I pomodori non sopportano il gelo.
+> Piantare i pomodori | y05-16
+# Heidelberg24 | https://www.heidelberg24.de/ratgeber/die-eisheiligen-2026-abhaerten-tomaten-pflanzen-wann-koennen-sie-ins-freie-zr-94274885.html
+
+126 Quando si piantano i bulbi di tulipano?
+~ piantare i tulipani | bulbi in autunno | a che profondità i tulipani
+= Da settembre a novembre, a una profondità di circa il doppio dell’altezza del bulbo.
+> Piantare i tulipani | y10-01
+# Gartenjournal | https://www.gartenjournal.net/tulpen-pflanzen
+
+127 Ogni quanto si rinvasano le piante da appartamento?
+~ rinvasare | cambiare il vaso alle piante | vaso più grande quando
+= Circa ogni due anni, meglio in primavera. Prendi un vaso un po’ più grande.
+> Rinvasare le piante | m24
+# Tipp
+
+263 Ogni quanto si taglia il prato?
+~ tagliare l’erba | tosare il prato | altezza del prato
+= Da primavera ad autunno circa una volta a settimana. Non tagliare mai più di un terzo dell’altezza.
+> Tagliare il prato | d7
+# Gartenjournal | https://www.gartenjournal.net/rasen-maehen
+
+264 Quando si concima il prato?
+~ concime per il prato | fertilizzare l’erba | concimare l’erba
+= La prima volta in primavera, poi in estate e in autunno. Dopo annaffia bene.
+> Concimare il prato | y04-10
+# Tipp
+
+265 Quando si arieggia il prato?
+~ scarificare il prato | arieggiatore | togliere il feltro dal prato
+= Meglio in aprile o maggio, quando l’erba cresce e il terreno è asciutto.
+> Arieggiare il prato | y04-20
+# Gartenjournal | https://www.gartenjournal.net/gartenarbeit-april
+
+266 Quando si potano gli alberi da frutto?
+~ potare il melo | potatura del ciliegio | potare il pero | tagliare i rami degli alberi da frutta
+= Melo e pero di solito a fine inverno in giorni senza gelo. I ciliegi meglio in estate dopo il raccolto.
+> Potare gli alberi da frutto | y02-15
+# Gartenjournal | https://www.gartenjournal.net/obstbaeume-schneiden
+
+267 Quando si pota la lavanda?
+~ tagliare la lavanda | potatura lavanda | lavanda sfiorita
+= Molto in primavera e poco dopo la fioritura in estate. Non tagliare nel legno vecchio.
+> Potare la lavanda | y03-25
+# Gartenjournal | https://www.gartenjournal.net/lavendel-schneiden
+
+268 Quando si potano le ortensie?
+~ tagliare le ortensie | potatura ortensia | togliere i fiori secchi dell’ortensia
+= In primavera. Alle ortensie comuni togli solo i fiori vecchi, quelle paniculate e arborescenti puoi accorciarle molto.
+> Potare le ortensie | y03-10
+# Gartenjournal | https://www.gartenjournal.net/hortensien-schneiden
+
+269 Quando si piantano le patate?
+~ seminare le patate | mettere le patate nell’orto | patate da semina
+= Da metà aprile circa, quando il terreno ha almeno 7 gradi.
+> Piantare le patate | y04-15
+# Tipp
+
+270 Quando si seminano insalata e ravanelli?
+~ seminare la lattuga | seminare i ravanelli | insalata nell’orto
+= Da marzo o aprile all’aperto. Semina di nuovo ogni due o tre settimane, così raccogli sempre.
+> Seminare ancora i ravanelli | d21
+# Tipp
+
+271 Quando si seminano i pomodori in casa?
+~ semina dei pomodori | semenzaio di pomodori | far germogliare i pomodori
+= Da fine febbraio a fine marzo su un davanzale luminoso e caldo.
+> Seminare i pomodori | y03-05
+# Gartenjournal | https://www.gartenjournal.net/tomaten-vorziehen
+
+272 Ogni quanto si annaffiano i pomodori?
+~ acqua ai pomodori | irrigare i pomodori | dare acqua alle piante di pomodoro
+= Nei giorni caldi ogni giorno, meglio al mattino e solo sulla terra. Le foglie bagnate fanno ammalare la pianta.
+> Annaffiare i pomodori | d1
+# Gartenjournal | https://www.gartenjournal.net/tomaten-giessen
+
+273 Ogni quanto si annaffiano le orchidee?
+~ dare acqua all’orchidea | bagnare le orchidee | immergere l’orchidea
+= Immergile circa una volta a settimana e lasciale sgocciolare bene. Nel vaso non deve restare acqua.
+> Immergere le orchidee | d7
+# Utopia | https://utopia.de/ratgeber/orchideen-nicht-zu-oft-giessen-diese-haeufigkeit-ist-ideal_558766/
+
+274 Ogni quanto si concimano le piante da appartamento?
+~ concime per piante in casa | fertilizzante piante d’appartamento | dare il concime alle piante
+= Da marzo a settembre circa ogni una o due settimane, in inverno poco o niente.
+> Concimare le piante da appartamento | d14
+# Tipp
+
+275 Quando preparo il giardino per l’inverno?
+~ giardino in inverno | lavori autunnali in giardino | proteggere le piante dal gelo
+= In ottobre o novembre. Chiudi l’acqua fuori, proteggi i vasi e porta dentro le piante delicate.
+> Preparare il giardino per l’inverno | y10-25
+# Tipp
+
+276 Quando si portano dentro le piante in vaso?
+~ ritirare i vasi dal balcone | piante da esterno in casa d’inverno | ricoverare le piante
+= Prima del primo gelo, di solito in ottobre. Per la maggior parte è ideale un posto luminoso e fresco.
+> Portare dentro le piante in vaso | y10-10
+# Gartenjournal | https://www.gartenjournal.net/kuebelpflanzen-ueberwintern
+
+277 Come elimino gli afidi?
+~ pidocchi delle piante | insetti verdi sulle rose | afidi sulle foglie | sapone contro i pidocchi
+= Lavali via con l’acqua o usa una soluzione leggera di acqua e sapone molle. Ripeti dopo qualche giorno.
+> Trattare ancora gli afidi | i4
+# Tipp
+
+415 Quando si raccolgono le patate?
+~ raccolta delle patate | patate pronte da raccogliere | cavare le patate
+= Le precoci da giugno circa, le tardive da agosto a ottobre. Per conservarle aspetta circa due settimane, finché la pianta è tutta secca.
+> Raccogliere le patate | y08-25
+# Tipp
+
+416 Quando si raccolgono i pomodori?
+~ pomodori maturi | pomodori verdi far maturare | raccolta pomodori
+= Da luglio a ottobre circa, quando sono ben colorati e cedono un poco. I pomodori verdi maturano in casa accanto a una mela.
+> Raccogliere i pomodori | d2
+# Tipp
+
+417 Quando si piantano le fragole?
+~ piantare le fragole | piantine di fragole | fragole nell’orto
+= Meglio in luglio e agosto, così l’anno dopo danno molti frutti. Va bene anche in primavera, ma il primo raccolto è più piccolo.
+> Piantare le fragole | y08-01
+# Tipp
+
+418 Quando si seminano le carote?
+~ semina carote | carote nell’orto | le carote non spuntano
+= Da marzo a giugno direttamente nell’aiuola. Prima che spuntino le foglie passano spesso tre o quattro settimane.
+> Seminare le carote | y04-01
+# Tipp
+
+419 Quando si piantano i cetrioli?
+~ cetrioli nell’orto | seminare i cetrioli | trapiantare i cetrioli
+= In Germania all’aperto dopo i Santi di ghiaccio di metà maggio, i cetrioli vogliono caldo. In casa puoi seminarli da aprile.
+> Piantare i cetrioli | y05-18
+# Tipp
+
+420 Quando si piantano le zucchine?
+~ zucchine nell’orto | seminare le zucchine | trapiantare le zucchine
+= In Germania da metà maggio all’aperto, in casa seminale da aprile. Una o due piante bastano per una famiglia.
+> Piantare le zucchine | y05-18
+# Tipp
+
+421 Quando si piantano i peperoni?
+~ peperoni nell’orto | seminare i peperoni | trapiantare i peperoni
+= In Germania da metà maggio all’aperto. In casa seminali già da febbraio, perché crescono piano.
+> Seminare i peperoni | y02-15
+# Tipp
+
+422 Quando si piantano le cipolle?
+~ bulbilli di cipolla | cipolle nell’orto | interrare le cipolle
+= I bulbilli da marzo ad aprile. La punta deve spuntare ancora un po’ dalla terra.
+> Piantare le cipolle | y03-25
+# Tipp
+
+423 Quando si pianta l’aglio?
+~ aglio nell’orto | piantare gli spicchi d’aglio | coltivare l’aglio
+= Meglio in ottobre, così le teste diventano più grandi. Si può ancora anche in febbraio o marzo.
+> Piantare l’aglio | y10-10
+# Tipp
+
+424 Quando si semina il prato?
+~ seminare l’erba | nuovo prato | rifare il prato
+= Meglio da aprile a maggio o in settembre. Tieni la terra umida per tre settimane.
+> Seminare il prato | y09-01
+# Tipp
+
+425 Ogni quanto si annaffia il prato?
+~ irrigare il prato | dare acqua all’erba | prato secco
+= Con il secco una o due volte a settimana, ma abbondante. Al mattino presto evapora meno acqua.
+> Annaffiare il prato | d4
+# Tipp
+
+426 A che ora si annaffia meglio il giardino?
+~ annaffiare mattina o sera | irrigare l’orto quando | orario migliore per annaffiare
+= Meglio al mattino presto. Annaffia più di rado ma tanto, direttamente alle radici.
+> Annaffiare il giardino | d2
+# Tipp
+
+427 Ogni quanto si annaffiano le piante sul balcone?
+~ acqua ai fiori del balcone | annaffiare i vasi in terrazzo | fiori sul balcone in estate
+= D’estate di solito ogni giorno, con il gran caldo mattina e sera. Se non sei sicuro, infila un dito nella terra.
+> Annaffiare le piante del balcone | d1
+# Tipp
+
+428 Quando si mettono i fiori sul balcone?
+~ balcone fiorito | piantare i fiori sul terrazzo | fiori da balcone in primavera
+= In Germania dopo i Santi di ghiaccio di metà maggio. Viole del pensiero e primule possono stare fuori già da marzo.
+> Piantare i fiori sul balcone | y05-16
+# Tipp
+
+429 Come faccio il compost?
+~ compostaggio | compostiera | fare il concime con gli scarti | cosa mettere nel compost
+= Mescola cose umide come scarti di verdura con cose secche come foglie e rametti. Carne e cibi cotti non ci vanno. Dopo circa un anno è maturo.
+> Rivoltare il compost | m6
+# Tipp
+
+430 Cosa aiuta contro le lumache in giardino?
+~ lumache nell’orto | le lumache mangiano l’insalata | limacce | eliminare le chiocciole
+= Raccoglile la sera, annaffia al mattino invece che alla sera e proteggi le piante giovani con una barriera antilumache.
+> Raccogliere le lumache | d1
+# Tipp
+
+431 Cosa aiuta contro i moscerini nella terra dei fiori?
+~ moscerini nelle piante | sciaridi | moscerini neri nei vasi
+= Lascia asciugare bene la terra in superficie e mettici sopra uno strato di sabbia. Le trappole adesive gialle catturano i moscerini.
+> Controllare la terra dei vasi | d7
+# Tipp
+
+432 Perché la mia pianta ha le foglie gialle?
+~ foglie che ingialliscono | pianta malata foglie gialle | foglie gialle sul ficus
+= Di solito riceve troppa acqua. Lascia asciugare la terra, svuota il sottovaso e mettila in un posto più luminoso.
+> Controllare le piante | d7
+# Tipp
+
+433 Come tengo freschi più a lungo i fiori recisi?
+~ far durare un mazzo di fiori | fiori nel vaso | bouquet appassito | rose recise
+= Taglia i gambi in obliquo e cambia l’acqua ogni due giorni. Non mettere il vaso vicino alla frutta o al sole.
+> Cambiare l’acqua ai fiori | d2
+# Tipp
+
+434 Chi annaffia le mie piante quando sono in vacanza?
+~ piante durante le ferie | innaffiare le piante quando non ci sono | piante da sole per due settimane
+= Chiedi a vicini o amici. Per una o due settimane aiutano anche coni di terracotta con una bottiglia d’acqua e un posto senza sole diretto.
+> Sistemare le piante prima delle vacanze | l2
+# Tipp
+
+435 Quando preparo il laghetto per l’inverno?
+~ laghetto in inverno | pesci nel laghetto gelato | laghetto da giardino in autunno
+= In ottobre o novembre. Togli le foglie, porta dentro la pompa e metti un galleggiante antighiaccio sull’acqua se ci sono pesci.
+> Preparare il laghetto per l’inverno | y10-20
+# Tipp
+
+436 Come curo un albero di Natale?
+~ albero di natale vero | l’albero di natale perde gli aghi | abete in casa
+= Taglia di nuovo il tronco in basso e dagli acqua ogni giorno, il primo giorno molta. Non metterlo vicino al termosifone.
+> Dare acqua all’albero di Natale | d1
+# Tipp
+
+437 Quando si compra l’albero di Natale?
+~ comprare l’abete | albero di natale quanto prima | quando prendere l’albero
+= Circa una o due settimane prima della vigilia. Fino al momento di montarlo resta più fresco fuori nella rete.
+> Comprare l’albero di Natale | y12-12
+# Tipp
+
+438 Quando si toglie l’albero di Natale?
+~ disfare l’albero | buttare l’albero di natale | smontare l’albero dopo l’epifania
+= Molti lo tolgono dopo il 6 gennaio. Il giorno del ritiro lo trovi nel calendario dei rifiuti del tuo comune. Prima togli tutte le decorazioni.
+> Togliere l’albero di Natale | y01-07
+# Tipp
+
+572 Come moltiplico le piante con le talee?
+~ fare una talea | far radicare un ramo | riprodurre una pianta
+= Taglia un rametto sano in obliquo sotto un nodo e togli le foglie in basso. Mettilo in acqua o in terra umida in un posto luminoso.
+> Invasare le talee | i28
+# Tipp
+
+573 Ogni quanto si annaffiano i cactus?
+~ dare acqua al cactus | annaffiare le piante grasse | succulente quanta acqua
+= D’estate circa ogni due o tre settimane, quando la terra è tutta asciutta. D’inverno quasi per niente. Troppa acqua li fa marcire.
+> Annaffiare i cactus | d21
+# Tipp
+
+574 Ogni quanto si annaffia una monstera?
+~ cura della monstera | monstera acqua | monstera dove metterla
+= Circa una volta a settimana, quando i primi centimetri di terra sono asciutti. Le piace la luce, ma senza sole forte.
+> Annaffiare la monstera | d7
+# Tipp
+
+575 Come curo un’orchidea dopo la fioritura?
+~ orchidea sfiorita | tagliare il ramo dell’orchidea | far rifiorire l’orchidea
+= Taglia lo stelo sopra il secondo o terzo nodo finché è verde. Gli steli secchi si tolgono del tutto. Mettila in un posto luminoso e non troppo caldo.
+> Immergere l’orchidea | d7
+# Tipp
+
+576 Come curo una stella di Natale?
+~ poinsettia | stella di natale perde le foglie | stella di natale quanta acqua
+= Mettila in un posto luminoso senza correnti e annaffia solo quando la terra è asciutta. Non lasciare acqua nel portavaso.
+> Annaffiare la stella di Natale | d4
+# Tipp
+
+577 Come curo il basilico del supermercato?
+~ il basilico muore sempre | basilico in vaso | far durare il basilico
+= Dividi il vaso in due o tre più piccoli e mettili alla luce e al caldo. Annaffia da sotto e taglia le punte intere invece delle singole foglie.
+> Annaffiare il basilico | d2
+# Tipp
+
+578 Quali piante hanno bisogno di poca luce?
+~ piante per stanze buie | piante per il bagno | piante da ombra in casa
+= Sansevieria, zamioculcas, spatifillo, pothos e aspidistra si accontentano di poca luce. Senza luce del giorno non cresce nessuna.
+> Annaffiare le piante da appartamento | d7
+# Tipp
+
+579 Quali piante da appartamento sono facili?
+~ piante resistenti | non ho il pollice verde | pianta che non muore | piante per principianti
+= Sansevieria, zamioculcas, falangio e pothos perdonano quasi tutto. Di solito basta annaffiare ogni una o due settimane.
+> Annaffiare le piante da appartamento | d14
+# Tipp
+
+580 Perché la mia pianta ha le foglie cadenti?
+~ foglie afflosciate | pianta moscia | la pianta sta morendo | pianta appassita
+= Tocca la terra con un dito. Se è asciutta, metti il vaso un attimo nell’acqua. Se è bagnata, era troppa: rinvasa in terra nuova e asciutta.
+> Controllare la pianta | i2
+# Tipp
+
+581 Perché la mia pianta ha le punte marroni?
+~ foglie secche in punta | punte delle foglie marroni | foglie bruciate ai bordi
+= Di solito l’aria è troppo secca o c’era poca acqua, a volte troppo concime. Spruzzala ogni tanto e annaffia in modo più regolare.
+> Spruzzare le piante | d7
+# Tipp
+
+582 Cosa aiuta contro il ragnetto rosso?
+~ acari sulle piante | ragnatele sottili sulle foglie | ragnetti sulla pianta
+= Fai una bella doccia alla pianta, anche sotto le foglie, e chiudila qualche giorno in un sacchetto trasparente. Gli acari non amano l’aria umida.
+> Controllare la pianta | i7
+# Tipp
+
+583 Cosa aiuta contro la cocciniglia?
+~ cocciniglie sulle piante | puntini marroni sui rami | pianta appiccicosa
+= Separa la pianta, togli gli insetti con un cotton fioc bagnato nell’alcol e ripeti ogni settimana.
+> Controllare la pianta | i7
+# Tipp
+
+585 Cosa aiuta contro il muschio nel prato?
+~ muschio nell’erba | togliere il muschio | prato pieno di muschio
+= Arieggia in primavera, concima e risemina i punti vuoti. Non tagliare troppo corto e usa la calce solo se il terreno è troppo acido.
+> Arieggiare il prato | y04-15
+# Tipp
+
+587 Quando fioriscono i tulipani?
+~ fioritura dei tulipani | quando fioriscono i crochi | quando fioriscono i narcisi
+= I tulipani di solito da aprile a maggio, i crochi da febbraio o marzo e i narcisi da marzo ad aprile.
+> Piantare i bulbi di tulipano | y10-01
+# Tipp
+
+588 Quando è la stagione delle fragole?
+~ fragole di stagione | mese delle fragole | raccogliere fragole quando
+= In Germania di solito da metà maggio a fine luglio.
+> Raccogliere le fragole | y05-20
+# Tipp
+
+589 Quando è la stagione degli asparagi?
+~ asparagi di stagione | fino a quando ci sono gli asparagi | mese degli asparagi
+= In Germania circa da metà aprile al 24 giugno, il giorno di San Giovanni.
+> Comprare gli asparagi | y04-20
+# Tipp
+
+590 Quando è la stagione delle ciliegie?
+~ ciliegie di stagione | mese delle ciliegie | fioritura dei ciliegi
+= In Germania le ciliegie mature ci sono di solito da giugno a inizio agosto. Gli alberi fioriscono in aprile e maggio.
+> Raccogliere le ciliegie | y06-15
+# Tipp
+
+591 Quando è la stagione dei funghi?
+~ andare a funghi | raccogliere porcini quando | funghi nel bosco
+= Soprattutto da agosto a ottobre, dopo la pioggia e con temperature miti. Mangia solo funghi che conosci con certezza o falli controllare da un esperto.
+> Andare a funghi | y09-01
+# Wikipedia | https://de.wikipedia.org/wiki/Pilzberater
+
+592 Quando è la stagione della zucca?
+~ zucca matura | raccogliere le zucche | zucca di stagione
+= Si raccoglie da fine agosto al primo gelo. È matura quando il gambo è legnoso e suona vuota se la batti.
+> Raccogliere la zucca | y09-15
+# Tipp
+
+593 Quando si raccolgono le mele?
+~ raccolta delle mele | mele mature | stagione delle mele
+= Secondo la varietà da agosto a ottobre. Una mela matura si stacca facilmente girandola. Conservale al fresco e lontano dall’altra frutta.
+> Raccogliere le mele | y09-15
+# Tipp
+
+594 Quando si potano i lamponi?
+~ tagliare i lamponi | potatura lamponi | canne dei lamponi
+= Ai lamponi estivi tagli a terra le canne che hanno già dato frutto, subito dopo il raccolto. Quelli autunnali si tagliano tutti a fine inverno.
+> Potare i lamponi | y02-20
+# Tipp
+
+595 Quando si pianta un albero?
+~ piantare un albero in giardino | mettere a dimora un albero | stagione per piantare alberi
+= Meglio in autunno, da ottobre al primo gelo. Le piante in vaso si possono mettere quasi tutto l’anno, se annaffi bene.
+> Piantare un albero | y10-15
+# Tipp
+
+596 Come preparo un’aiuola rialzata?
+~ orto rialzato | riempire un cassone per l’orto | aiuola alta strati
+= In basso rami grossi, poi foglie e sfalci, sopra compost semimaturo e in cima almeno 20 centimetri di terriccio. Meglio farlo in autunno o in primavera.
+> Riempire l’aiuola rialzata | y03-15
+# Tipp
+
+597 Quali verdure crescono sul balcone?
+~ orto sul balcone | verdura in vaso | coltivare sul terrazzo
+= Insalata da taglio, ravanelli, erbe, fragole, pomodori nani e peperoni crescono bene in vaso. Vogliono sole, vasi grandi e d’estate acqua ogni giorno.
+> Piantare sul balcone | y05-15
+# Tipp
+
+598 Cosa si pianta in autunno?
+~ lavori di ottobre in giardino | fiori autunnali | piantare a ottobre
+= Bulbi come tulipani e crochi, e poi alberi, arbusti, aglio e piante perenni. Per il balcone vanno bene erica, astri e ciclamini.
+> Piantare i bulbi | y10-01
+# Tipp
+
+599 Cosa posso seminare a marzo?
+~ orto a marzo | semine di marzo | cosa si semina a inizio primavera
+= In casa pomodori, peperoni e melanzane. Fuori vanno carote, ravanelli, spinaci, piselli e cipolle, appena il terreno non è più gelato.
+> Seminare le verdure | y03-10
+# Tipp
+
+600 Quando finiscono i Santi di ghiaccio?
+~ santi di ghiaccio | gelate di maggio | ultimo gelo in primavera
+= I Santi di ghiaccio vanno dall’11 al 15 maggio, l’ultimo giorno è la Fredda Sofia. Dopo le gelate notturne sono rare e le piante delicate possono stare fuori.
+> Piantare i fiori sul balcone | y05-16
+# Tipp
+
+601 Come concimo con i fondi di caffè?
+~ fondi del caffè per le piante | caffè come concime | riusare i fondi di caffè
+= Asciugali bene, altrimenti fanno muffa, e mescolane un po’ alla terra. Piacciono a rose, ortensie e pomodori. Alle piante in casa solo pochi.
+> Concimare le piante | m1
+# Tipp
+
+602 Come faccio passare l’inverno ai gerani?
+~ gerani in inverno | ritirare i gerani | svernare i gerani
+= Portali dentro prima del primo gelo, accorciali e mettili in un posto luminoso e fresco, a circa 5–10 gradi. Annaffia pochissimo.
+> Portare dentro i gerani | y10-10
+# Tipp
+
+603 Come tengo i gatti lontani dall’aiuola?
+~ il gatto dei vicini fa i bisogni in giardino | allontanare i gatti dall’orto | gatti nell’aiuola
+= Copri la terra nuda con corteccia, pigne o piante fitte e tienila umida. Lavanda e ruta non piacciono a molti gatti.
+> Coprire l’aiuola | i7
+# Tipp
+
+1195 Come curo un’aloe vera?
+~ aloe vera quanta acqua | aloe foglie molli | pianta di aloe
+= Mettila in un posto molto luminoso e annaffia solo quando la terra è tutta asciutta, d’inverno basta una volta al mese. Foglie molli e marroni indicano di solito troppa acqua.
+> Annaffiare l’aloe vera | i21
+# Tipp
+
+1196 Come curo una yucca?
+~ tronchetto yucca foglie gialle | yucca quanta acqua | palma yucca in casa
+= Vuole molta luce e poca acqua: annaffia solo quando la terra sopra è asciutta. Qualche foglia gialla in basso è normale, tante vengono da troppa acqua.
+> Annaffiare la yucca | i10
+# Tipp
+
+1197 Come curo uno spatifillo?
+~ spatifillo foglie cadenti | spathiphyllum | giglio della pace
+= Tieni la terra un po’ umida e mettilo alla luce, ma senza sole diretto. Le foglie cadenti dicono che ha sete, dopo l’acqua si rialzano presto.
+> Annaffiare lo spatifillo | i5
+# Tipp
+
+1198 Come curo un bonsai?
+~ bonsai quanta acqua | potare un bonsai | bonsai perde le foglie
+= Annaffialo appena la superficie della terra si asciuga, meglio immergendo un attimo il vaso. Vuole molta luce. Accorcia spesso i nuovi rametti a due foglie.
+> Annaffiare il bonsai | i2
+# Tipp
+
+1199 Come curo un ciclamino?
+~ ciclamino in casa | ciclamino appassito | ciclamino quanta acqua
+= Mettilo in un posto luminoso e fresco, meglio a circa 15 gradi. Versa l’acqua nel sottovaso, non sul tubero, e dopo mezz’ora butta quella che resta.
+> Annaffiare il ciclamino | i3
+# Tipp
+
+1200 Come curo un cactus in inverno?
+~ cactus d’inverno | cactus di natale | piante grasse in inverno
+= Mettilo in un posto luminoso e fresco e da novembre a febbraio quasi non annaffiarlo. Il cactus di Natale è diverso: in fiore vuole un po’ d’acqua regolarmente.
+> Annaffiare di nuovo il cactus | y03-01
+# Tipp
+
+1201 Quando si potano gli arbusti?
+~ potare i cespugli | tagliare la siepe | potare il lillà | potatura della forsizia
+= Quelli che fioriscono presto, come forsizia e lillà, subito dopo la fioritura, quelli estivi come la buddleia in febbraio o marzo. In Germania i tagli forti sono vietati da marzo a settembre, quelli leggeri no.
+> Potare la buddleia | y02-20
+# Tipp
+
+1202 Quando si piantano i girasoli?
+~ seminare i girasoli | girasoli in giardino | semi di girasole nella terra
+= Da metà aprile a maggio direttamente nell’aiuola, a circa tre centimetri di profondità e al sole. Proteggi le piantine dalle lumache.
+> Seminare i girasoli | y04-20
+# Tipp
+
+1203 Quando si piantano le erbe aromatiche?
+~ piantare il prezzemolo | erbe sul davanzale | piantare il basilico | orto di erbe
+= Quelle robuste come erba cipollina, prezzemolo e timo da marzo o aprile, il basilico in Germania solo dopo metà maggio. Su un davanzale luminoso va bene tutto l’anno.
+> Piantare le erbe aromatiche | y04-10
+# Tipp
+
+1204 Come tengo umide le piante durante le vacanze?
+~ irrigazione fai da te | bottiglia capovolta nel vaso | filo di cotone per annaffiare
+= Toglile dal sole e annaffia bene poco prima. Una bottiglia piena capovolta nella terra o un filo di cotone da un secchio d’acqua le tiene umide circa una settimana.
+> Annaffiare prima delle vacanze | l1
+# Tipp
+
+1980 Come curo una rosa in vaso?
+~ rose in vaso | rosa sul balcone | rosa in terrazzo
+= Vaso profondo almeno 40 centimetri, posto al sole e acqua regolare, mai sulle foglie. Concima da aprile a luglio. Taglia i fiori sfioriti, così ne arrivano di nuovi.
+> Concimare la rosa | m1
+# Tipp
+
+1981 Come curo un ulivo?
+~ olivo in vaso | ulivo in inverno | potare l’ulivo | pianta di olivo sul balcone
+= Il più possibile al sole e annaffia solo quando la terra è asciutta. D’inverno mettilo in un posto luminoso e fresco, a 5–10 gradi. Potalo in primavera, prima che germogli.
+> Portare dentro l’ulivo | y10-20
+# Tipp
+
+1982 Come curo una pianta di limone?
+~ limone in vaso | limone foglie gialle | concime per agrumi | pianta di limoni in inverno
+= Molto sole, acqua con poco calcare e da aprile a settembre ogni settimana concime per agrumi. D’inverno alla luce a circa 5–12 gradi. Le foglie gialle indicano spesso poco ferro.
+> Concimare il limone | d7
+# Tipp
+
+1983 Come curo un’ortensia?
+~ ortensia non fiorisce | ortensia blu | ortensie quanta acqua | ortensia in vaso
+= Mezz’ombra, terra acida e molta acqua, meglio piovana. Se non fiorisce, di solito è stata potata troppo. Diventa blu con l’allume del garden center.
+> Annaffiare l’ortensia | d2
+# Tipp
+
+1984 Come coltivo il peperoncino?
+~ piantare i peperoncini | seminare il peperoncino | pianta di peperoncino
+= Semina da febbraio in casa a 25 gradi. In Germania da metà maggio le piante possono stare fuori, al sole e riparate. Raccogli quando hanno preso il loro colore e usa i guanti quando li tagli.
+> Seminare il peperoncino | y02-10
+# Tipp
+
+1985 Quali fiori vanno bene per le api?
+~ aiutare le api | fiori per api e farfalle | giardino per le api | prato fiorito
+= Lavanda, girasoli, fiordalisi, salvia, timo e in primavera i crochi. Scegli fiori semplici, solo lì trovano il nettare. Non spruzzare niente e metti una ciotola bassa d’acqua con dei sassi.
+> Seminare il prato fiorito | y04-15
+# Tipp
+
+1986 Cosa faccio in giardino a gennaio?
+~ giardino a gennaio | orto in gennaio | lavori invernali in giardino
+= Dai da mangiare agli uccelli, scuoti la neve pesante dai rami e ogni tanto annaffia i vasi al riparo. Ordina i semi, controlla le verdure conservate e progetta le aiuole.
+> Ordinare i semi | y01-15
+# Tipp

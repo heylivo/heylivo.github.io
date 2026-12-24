@@ -1,0 +1,845 @@
+60 Qual è il numero di emergenza?
+~ chiamare l’ambulanza | numero dei pompieri | chi chiamo in caso di emergenza | numero della polizia
+= Il 112 per pompieri e ambulanza, in tutta l’UE e gratis. La polizia in Germania risponde al 110.
+> -
+# Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
+
+63 Quanto bisogna bere al giorno?
+~ quanta acqua al giorno | bevo troppo poco | litri d’acqua al giorno
+= Gli adulti sani circa 1,5 litri al giorno. Con il caldo e lo sport serve di più.
+> Bere acqua | d1
+# AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
+
+64 Quante ore di sonno servono a un adulto?
+~ quanto devo dormire | ore di sonno per notte | dormire sei ore basta
+= Alla maggior parte servono 7–9 ore.
+> Andare a letto prima | d1
+# AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
+
+65 Ogni quanto si cambia lo spazzolino?
+~ spazzolino vecchio | testina dello spazzolino elettrico | quando buttare lo spazzolino
+= Circa ogni tre mesi, o prima se le setole sono piegate.
+> Cambiare lo spazzolino | m3
+# Barmer | https://www.barmer.de/gesundheit-verstehen/koerper/zahn/zahnpflege-1054732
+
+66 Per quanto tempo si lavano le mani?
+~ lavarsi bene le mani | quanti secondi lavare le mani | igiene delle mani
+= 20–30 secondi, con il sapone. Poi sciacqua bene.
+> Comprare il sapone | m1
+# Gesundheitsportal Österreich | https://www.gesundheit.gv.at/krankheiten/immunsystem/haendewaschen.html
+
+103 Ogni quanto si va dal dentista?
+~ controllo dal dentista | visita dentistica ogni quanto | quando andare dal dentista
+= Per il controllo di solito una o due volte all’anno. In Germania la visita annuale conta per il libretto bonus.
+> Controllo dal dentista | m6
+# Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
+
+104 Ogni quanto si rifà il vaccino contro il tetano?
+~ richiamo antitetanica | tetano dopo una ferita | antitetanica scaduta
+= Da adulti di regola ogni 10 anni. Con una ferita fai controllare la protezione dal medico.
+> Richiamo del tetano | m120
+# AOK | https://www.aok.de/pk/leistungen/impfungen/erwachsene/
+
+105 Ogni quanto si controlla l’armadietto dei medicinali?
+~ medicine scadute | buttare i farmaci scaduti | fare ordine tra le medicine
+= Una volta all’anno. Togli i farmaci scaduti e sostituisci ciò che manca.
+> Controllare l’armadietto dei medicinali | m12
+# Öko-Test | https://www.oekotest.de/gesundheit-medikamente/Hausapotheke-Warum-sie-nicht-ins-Badezimmer-gehoert_15356_1.html
+
+107 Ogni quanto si fa controllare la vista?
+~ visita oculistica | controllo degli occhi | andare dall’oculista | occhiali nuovi quando
+= Con gli occhiali meglio una volta all’anno. Se di colpo vedi peggio, vai subito dal medico.
+> Far controllare la vista | m12
+# PTAheute | https://www.ptaheute.de/aktuelles/2025/08/26/sind-regelmaessige-sehtests-sinnvoll
+
+208 Quanti passi al giorno bisogna fare?
+~ camminare quanto al giorno | 10000 passi | contapassi obiettivo
+= Già 7000 passi fanno bene. Non devono essere per forza 10.000.
+> Andare a passeggio | d1
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/bewegung-7000-schritte/
+
+209 Quanto sport bisogna fare a settimana?
+~ movimento alla settimana | allenarsi quante volte | quanta attività fisica
+= Gli adulti dovrebbero muoversi almeno 150 minuti a settimana, per esempio camminando a passo svelto.
+> Fare sport | d7
+# Weltgesundheitsorganisation | https://www.who.int/news-room/fact-sheets/detail/physical-activity
+
+210 Ogni quanto si usa il filo interdentale?
+~ filo interdentale quando | pulire tra i denti | scovolino
+= Meglio una volta al giorno, per esempio la sera prima di lavare i denti.
+> Usare il filo interdentale | d1
+# KKH | https://www.kkh.de/leistungen/zahn/zahnpflege/erwachsene
+
+211 Ogni quanto si fa la pulizia dei denti?
+~ igiene dentale professionale | togliere il tartaro | detartrasi ogni quanto
+= Spesso una o due volte all’anno. Il tuo dentista ti dice cosa va bene per te.
+> Pulizia dei denti | m12
+# AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
+
+212 Quanto dura un raffreddore?
+~ sono raffreddato | raffreddore che non passa | quanto dura il raffreddamento
+= Di solito una o due settimane. Con febbre alta, affanno o se peggiora, vai dal medico.
+> Chiamare il medico se non migliora | i7
+# gesund.bund.de | https://gesund.bund.de/erkaeltung
+
+213 Come prendo bene i farmaci?
+~ ho dimenticato la pastiglia | prendere le medicine | saltata una dose di medicina
+= Come dicono il medico o il foglietto illustrativo. Se hai dimenticato una dose, non prenderne mai il doppio, ma chiedi in farmacia.
+> Prendere i farmaci | d1
+# AOK | https://www.aok.de/pk/uni/inhalt/so-wirken-medikamente-richtig/
+
+214 Cosa va nell’armadietto dei medicinali?
+~ farmacia di casa | medicine da avere in casa | kit di pronto soccorso per casa
+= Cerotti, bende e spray per ferite, e poi qualcosa contro febbre, dolore e diarrea. Fatti consigliare in farmacia.
+> Riempire l’armadietto dei medicinali | m12
+# Barmer | https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/fruehjahrsputz-in-der-hausapotheke-1153704
+
+216 Come mi proteggo dalle scottature solari?
+~ protezione solare | ogni quanto rimettere la crema solare | fattore di protezione
+= A mezzogiorno stai all’ombra, copriti e usa molta crema solare. Rimettila circa ogni due ore e dopo il bagno.
+> Comprare la crema solare | y05-01
+# Bundesinstitut für Risikobewertung | https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/
+
+217 Dove trovo il mio libretto delle vaccinazioni?
+~ ho perso il libretto dei vaccini | certificato vaccinale | quali vaccini ho fatto
+= Chiedi al tuo medico di base. Lì molte vaccinazioni sono nella cartella e puoi avere un nuovo libretto.
+> Far controllare le vaccinazioni | m12
+# Barmer | https://www.barmer.de/gesundheit-verstehen/medizin/impfen/impfpass-1054664
+
+704 Cosa aiuta contro il mal di testa?
+~ ho mal di testa | mi fa male la testa | cefalea | testa che scoppia
+= Spesso aiutano riposo, aria fresca, rilassarsi e bere, per poco tempo anche un antidolorifico. Se ti servono pastiglie più di dieci giorni al mese, vai dal medico. Con un dolore improvviso e fortissimo chiama il 112.
+> Tenere un diario del mal di testa | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/spannungskopfschmerzen.html
+
+705 Cosa fare con il sangue dal naso?
+~ mi esce sangue dal naso | epistassi | naso che sanguina
+= Siediti dritto, piega un po’ la testa in avanti e stringi forte le narici per qualche minuto. Se sanguina ancora, serve un medico, in Germania per esempio al 116117.
+> Chiamare il medico | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
+
+706 Da quanto un bambino ha la febbre?
+~ febbre nei bambini | il bimbo scotta | neonato con febbre | mio figlio ha 39
+= Nei bambini da 38,5 gradi, nei neonati sotto i tre mesi già da 38 gradi. Un neonato così piccolo con febbre va sempre visitato dal medico, e anche ogni bambino che non beve più.
+> Misurare la febbre | i0
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/fieber-bei-kindern.html
+
+707 Cosa aiuta contro il mal di gola?
+~ ho mal di gola | gola infiammata | mi fa male deglutire | gola che brucia
+= Di solito passa con il raffreddore in una o due settimane. Un tè caldo fa bene a molti, contro i dolori forti possono aiutare ibuprofene o paracetamolo. Se peggiora, vai dal medico.
+> Controllare se serve il medico | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+708 Cosa aiuta contro la tosse?
+~ ho la tosse | tosse secca | tosse che non passa | miele per la tosse
+= La tosse di solito passa da sola in alcune settimane. Un po’ di miele la sera può aiutare i bambini sopra un anno, ai neonati è vietato. Se dura più di otto settimane o respiri male, vai dal medico.
+> Controllare la tosse | i21
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+709 Per quanto tempo posso usare lo spray nasale?
+~ dipendenza da spray nasale | naso chiuso | gocce per il naso quanti giorni
+= Lo spray decongestionante al massimo una settimana di fila, altrimenti poi il naso si chiude ancora di più. Un raffreddore passa di solito in una o due settimane.
+> Smettere lo spray nasale | i6
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+710 Gli antibiotici aiutano contro il raffreddore?
+~ antibiotico per l’influenza | serve l’antibiotico | antibiotico contro i virus
+= Di norma no. I raffreddori vengono quasi sempre da virus, e gli antibiotici agiscono solo contro i batteri.
+> Controllare se serve il medico | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bei-erkaeltungen-antibiotika-nehmen-oder-nicht.html
+
+711 Cosa aiuta contro la diarrea?
+~ ho la diarrea | mal di pancia e diarrea | dissenteria | cosa mangiare con la diarrea
+= Bevi molto, di solito passa dopo qualche giorno. Con vertigini, sangue, febbre o se è forte, senti un medico. Con bambini piccoli e anziani meglio prima.
+> Osservare la diarrea | i2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/durchfall.html
+
+712 Per quanto si è contagiosi con l’influenza intestinale?
+~ gastroenterite contagiosa | virus intestinale quanto dura | vomito e diarrea contagio
+= Con il norovirus i disturbi passano di solito dopo uno o due giorni. Poi resta a casa ancora 48 ore e lavati le mani con molta cura per due settimane.
+> Tornare al lavoro o all’asilo | i3
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+713 Cosa aiuta contro il mal di schiena?
+~ mi fa male la schiena | lombalgia | colpo della strega | schiena bloccata
+= Resta in movimento, è la cosa che aiuta di più. Di solito passa da solo in giorni o settimane. Con intorpidimento, paralisi o problemi alla vescica vai subito dal medico.
+> Esercizi per la schiena | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html
+
+714 Cosa aiuta contro il dolore al collo?
+~ collo bloccato | torcicollo | mi fa male il collo | cervicale
+= Continua a muoverti come al solito, anche se tira. Di solito passa in una o due settimane. Con febbre alta e forte mal di testa devi andare subito dal medico.
+> Esercizi per il collo | d1
+# gesund.bund.de | https://gesund.bund.de/nackenschmerzen
+
+715 Come tolgo una zecca?
+~ zecca sulla pelle | mi ha morso una zecca | puntura di zecca | staccare la zecca
+= Tirala via piano con la pinzetta o la tessera per zecche, senza schiacciarla, e non usare olio o colla. Osserva il punto per alcune settimane. Se il rossore si allarga o hai la febbre, vai dal medico.
+> Controllare la puntura di zecca | i14
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
+
+716 Cosa aiuta contro i pidocchi?
+~ pidocchi in testa | mio figlio ha i pidocchi | lendini | pettine per pidocchi
+= Di solito si consigliano prodotti con olio di silicone dalla farmacia. Dopo pettina i capelli bagnati con balsamo e pettinino, ciocca per ciocca, e ricontrolla. Avvisa asilo o scuola.
+> Controllare il trattamento per i pidocchi | i8
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
+
+717 Cosa aiuta ad addormentarsi?
+~ non riesco a dormire | insonnia | mi sveglio di notte | prendere sonno
+= Vai a letto sempre alla stessa ora, la sera mangia leggero ed evita caffè, alcol e schermi fino a tardi. Se dura per settimane, parlane con il medico.
+> Ora di andare a letto | d1
+# gesund.bund.de | https://gesund.bund.de/gut-schlafen
+
+718 Cosa fare con il grande caldo?
+~ ondata di caldo | troppo caldo in casa | colpo di calore prevenire | caldo e anziani
+= Bevi abbastanza, a mezzogiorno stai all’ombra, porta un cappello e tieni fresca la casa con le tapparelle chiuse. Se qualcuno è confuso o sviene, chiama subito il 112.
+> Bere abbastanza | d1
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+719 Cosa fare con un’insolazione?
+~ colpo di sole | colpo di calore | mal di testa dopo il sole | troppo sole e nausea
+= Porta la persona in un posto fresco e falla bere molto, finché è sveglia. Misura la temperatura. Se è confusa o perde i sensi, chiama subito il 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+720 Quali sono i segni di un infarto?
+~ sintomi infarto | dolore al petto | dolore al braccio sinistro | come riconoscere un attacco di cuore
+= Forte dolore o pressione al petto per più di cinque minuti, spesso fino a braccio, schiena o mandibola, con affanno, nausea o sudore freddo. Chiama subito il 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/herzinfarkt
+
+721 Quali sono i segni di un ictus?
+~ sintomi ictus | bocca storta | non riesce a parlare all’improvviso | colpo apoplettico
+= Debolezza o intorpidimento improvvisi, un angolo della bocca che cade o problemi a parlare o vedere. Chiama subito il 112 già al primo sospetto.
+> -
+# gesund.bund.de | https://gesund.bund.de/schlaganfall
+
+722 Cosa fare se qualcuno è svenuto?
+~ persona priva di sensi | massaggio cardiaco | posizione laterale di sicurezza | non risponde più
+= Chiama il 112 e controlla il respiro. Se respira, mettila in posizione laterale di sicurezza. Se non respira, mettila sulla schiena e comincia subito il massaggio cardiaco.
+> Prenotare un corso di primo soccorso | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+723 Cosa fare con una ferita che sanguina molto?
+~ emorragia | taglio profondo | mi sono tagliato | fermare il sangue
+= Premi forte un panno pulito sulla ferita e poi fai una fasciatura stretta. Se non smette o c’è molto sangue, chiama il 112.
+> Riempire la cassetta del pronto soccorso | i1
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+724 Cosa fare se un bambino soffoca con qualcosa?
+~ boccone di traverso | bimbo che non respira | manovra di disostruzione | ha ingoiato una monetina
+= Se riesce ancora a tossire, lascialo tossire. Se non respira, chiama il 112, piegalo in avanti e dai colpi forti tra le scapole.
+> Corso di primo soccorso per bambini | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-kindern
+
+725 Cosa fare in caso di avvelenamento?
+~ centro antiveleni | ha bevuto detersivo | ingerito qualcosa di tossico | intossicazione
+= Con segni gravi come svenimento o affanno chiama subito il 112. Altrimenti chiama il centro antiveleni della tua zona e tieni pronta la confezione.
+> -
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-vergiftungen
+
+726 Quale pressione è normale?
+~ valori della pressione | pressione arteriosa giusta | pressione alta da quanto
+= Negli adulti sotto 140 su 90. Se a riposo è più volte sopra, fallo controllare dal medico.
+> Misurare la pressione | d7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
+
+729 Cosa aiuta contro il singhiozzo?
+~ ho il singhiozzo | far passare il singhiozzo | singhiozzo che non smette
+= Spesso aiuta trattenere il respiro per circa 30 secondi o bere piano a piccoli sorsi. Se non smette a lungo, chiedi al medico.
+> Controllare il singhiozzo | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
+
+730 Cosa aiuta contro i dolori muscolari dopo lo sport?
+~ muscoli indolenziti | acido lattico | gambe doloranti dopo la palestra
+= Passano di solito da soli in circa quattro giorni. Riposa i muscoli e muoviti solo poco, il calore fa bene a molti. Lo stretching non li previene quasi.
+> Riprendere l’allenamento | i4
+# Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
+
+731 Cosa aiuta contro i postumi di una sbornia?
+~ ho bevuto troppo | mal di testa dopo l’alcol | dopo sbornia rimedi
+= Tempo, sonno e molta acqua, meglio con sali minerali, perché l’alcol toglie liquidi al corpo. La prossima volta bevi acqua tra un bicchiere e l’altro.
+> Bere molto | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
+
+732 Cosa fare per una puntura di vespa?
+~ mi ha punto una vespa | puntura d’ape | puntura gonfia | allergia alle vespe
+= Di solito basta raffreddare e il gonfiore passa. Con affanno, vertigini, gonfiore al viso o una puntura in bocca chiama subito il 112.
+> Controllare la puntura | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
+
+733 Come prendo abbastanza vitamina D?
+~ carenza di vitamina d | vitamina d dal sole | pastiglie di vitamina d
+= Di solito basta esporre viso, mani e braccia al sole senza protezione per qualche minuto due o tre volte a settimana. Se ti servono pastiglie, meglio chiederlo al medico.
+> Uscire all’aperto | d2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/vitamin-d-mangel.html
+
+734 Quanto caffè al giorno fa bene?
+~ quanti caffè al giorno | troppa caffeina | caffè in gravidanza quanto
+= Per gli adulti sani vanno bene fino a 400 milligrammi di caffeina al giorno, cioè circa quattro tazze. In gravidanza e in allattamento resta sotto i 200 milligrammi.
+> Meno caffè | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Coffein
+
+735 Quanta frutta e verdura bisogna mangiare al giorno?
+~ cinque porzioni al giorno | mangiare più verdura | porzioni di frutta
+= Almeno cinque porzioni al giorno, una porzione sta nella tua mano. Meglio di tanti colori e di stagione.
+> Comprare frutta e verdura | d3
+# Deutsche Gesellschaft für Ernährung | https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/
+
+736 Quanto alcol va ancora bene?
+~ bere vino ogni giorno | quanta birra al giorno | bevo troppo alcol
+= Meglio niente. A basso rischio sono al massimo 12 grammi al giorno per le donne e 24 grammi per gli uomini. 12 grammi sono circa una birra piccola. Se sei preoccupato, trovi aiuto dal medico di base.
+> Giorno senza alcol | d2
+# gesund.bund.de | https://gesund.bund.de/alkohol
+
+737 Cosa aiuta contro l’alito cattivo?
+~ alitosi | alito pesante | mi puzza la bocca
+= Lava bene i denti, pulisci anche tra i denti e la lingua e bevi abbastanza. Al mattino è normale. Se resta lo stesso, vai dal dentista.
+> Visita dal dentista | i7
+# gesund.bund.de | https://gesund.bund.de/mundgeruch
+
+738 Cosa aiuta contro il piede d’atleta?
+~ micosi ai piedi | funghi ai piedi | prurito tra le dita dei piedi
+= Una crema senza ricetta dalla farmacia, secondo il prodotto per una settimana o per 3–6 settimane. Tieni i piedi asciutti e lava calzini e asciugamani ad almeno 60 gradi.
+> Mettere la crema per i funghi | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-hilft-gegen-fusspilz.html
+
+739 Come elimino le verruche?
+~ verruca sul piede | porro sulla mano | togliere una verruca
+= La maggior parte è innocua e sparisce da sola col tempo, ma possono volerci mesi. In farmacia ci sono prodotti adatti. Se non sei sicuro, falle vedere dal medico.
+> Controllare la verruca | m1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/warzen.html
+
+740 Cosa aiuta contro il russare?
+~ russo di notte | mio marito russa | apnea notturna
+= Dormi sul fianco invece che sulla schiena e la sera non bere alcol. Il sovrappeso spesso peggiora. Se il respiro si ferma o di giorno sei molto stanco, vai dal medico.
+> Visita medica per il russare | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen
+
+741 Cosa aiuta contro la febbre da fieno?
+~ allergia al polline | starnuti in primavera | rinite allergica | occhi che prudono
+= Con molto polline tieni chiuse le finestre e lava i capelli prima di dormire. In farmacia ci sono prodotti contro i disturbi, e il medico può valutare un vaccino antiallergico.
+> Controllare il polline | d1
+# gesund.bund.de | https://gesund.bund.de/heuschnupfen
+
+742 Ho l’influenza o un raffreddore?
+~ differenza tra influenza e raffreddore | sintomi influenza | influenza o covid
+= L’influenza inizia di solito di colpo con febbre, tosse e mal di gola, il raffreddore più piano. Solo un test dà certezza. Resta a casa qualche giorno.
+> Chiamare il medico | i2
+# gesund.bund.de | https://gesund.bund.de/covid-19-erkaeltung-grippe
+
+743 Quanto dura una congiuntivite?
+~ occhio rosso | occhi appiccicosi | congiuntivite contagiosa
+= Da virus o batteri è contagiosa, ma di solito guarisce da sola. Lavati spesso le mani e usa un asciugamano tuo. Con forti dolori o se vedi peggio, vai subito dall’oculista.
+> Controllare l’occhio | i3
+# gesund.bund.de | https://gesund.bund.de/bindehautentzuendung
+
+744 Cosa aiuta contro un’afta in bocca?
+~ afte | ulcera in bocca | bollicina bianca sulla gengiva
+= Le afte fanno male, ma di solito guariscono da sole. Evita piccante e acido. Se non guarisce in più di due settimane, falla vedere dal medico.
+> Controllare l’afta | i14
+# gesund.bund.de | https://gesund.bund.de/aphthen
+
+745 Cosa fare con la cistite?
+~ cistite | bruciore quando faccio pipì | infezione alla vescica | devo urinare di continuo
+= Una forma semplice guarisce in molte donne anche senza antibiotici, il medico aiuta a decidere. Con febbre, dolore ai reni, in gravidanza e per gli uomini vai subito dal medico.
+> Visita medica | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/akute-blasenentzuendung.html
+
+1269 Cosa aiuta contro il bruciore di stomaco?
+~ reflusso | acidità di stomaco | mi brucia lo stomaco dopo mangiato
+= Spesso aiutano piccoli sorsi d’acqua naturale e più pasti piccoli invece di grandi. Cibi grassi, caffè e alcol peggiorano. Se viene spesso o dura giorni, vai dal medico.
+> Visita per il bruciore di stomaco | i7
+# DAK | https://www.dak.de/dak/gesundheit/erkrankungen/symptome/hausmittel-gegen-sodbrennen_144196
+
+1270 Quale polso è normale?
+~ battiti al minuto normali | battito cardiaco a riposo | frequenza cardiaca
+= Negli adulti a riposo sono normali 60–80 battiti al minuto, nei bambini di più. Conta per 30 secondi e moltiplica per due. Se a riposo è spesso sopra 100, fallo chiarire dal medico.
+> Misurare il polso | d7
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/puls-normal/
+
+1271 Per quanto si è contagiosi con l’influenza?
+~ influenza contagio giorni | influenza quando non è più contagiosa | tornare al lavoro dopo l’influenza
+= Dal giorno prima dei primi disturbi fino a circa una settimana dopo.
+> Tornare tra la gente | i7
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/grippe-influenza/
+
+1272 Per quanto è contagiosa la scarlattina?
+~ scarlattina contagio | mio figlio ha la scarlattina | scarlattina quando tornare a scuola
+= Con l’antibiotico non si è più contagiosi dopo circa 24 ore dalla prima dose, senza antibiotico fino a tre settimane.
+> Avvisare l’asilo | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/scharlach/
+
+1273 Per quanto è contagiosa la malattia mani-piedi-bocca?
+~ bollicine su mani e piedi del bimbo | mani piedi bocca asilo | virus coxsackie
+= Soprattutto finché c’è l’eruzione. Il rischio cala solo quando le vescicole sono secche, fino ad allora tuo figlio resta meglio a casa.
+> Avvisare l’asilo | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
+
+1274 Cosa aiuta contro la pelle secca?
+~ pelle che si squama | mani screpolate | pelle che tira | crema idratante
+= Fai docce brevi e non troppo calde, asciugati bene e metti una crema idratante senza profumo. Un sapone delicato rispetta la pelle.
+> Mettere la crema | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-haut
+
+1345 Cosa aiuta contro la stitichezza?
+~ sono stitico | stipsi | non riesco ad andare in bagno | intestino pigro
+= Bevi 1,5–2 litri al giorno, mangia molta verdura, frutta e cereali integrali e muoviti. Con sangue nelle feci, vomito, forti dolori alla pancia o se perdi peso senza volerlo, vai dal medico.
+> Bere abbastanza | d1
+# Barmer | https://www.barmer.de/gesundheit-verstehen/wissen/krankheiten-a-z/verstopfung-1529932
+
+1576 Quanto dura una bronchite?
+~ bronchite sintomi | tosse con catarro | bronchi infiammati
+= Da alcuni giorni a settimane, poi di solito guarisce da sola. Riposati e bevi abbastanza. Con affanno, febbre alta o se non migliora, vai dal medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-bronchitis
+
+1577 Quanto dura un’otite?
+~ mal d’orecchio | mio figlio ha male all’orecchio | otite media
+= Di solito due o tre giorni, poi passa da sola. Aiutano antidolorifici per bambini e molto riposo. Con neonati, febbre alta o liquido dall’orecchio fallo vedere dal pediatra.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-mittelohrentzuendung
+
+1578 Come riconosco un’appendicite?
+~ dolore in basso a destra alla pancia | sintomi appendicite | appendice infiammata
+= Tipici sono forti dolori alla pancia che spesso si spostano in basso a destra, con nausea e febbre. Vai subito dal medico o al pronto soccorso, con dolori fortissimi chiama il 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/blinddarmentzuendung
+
+1579 Come riconosco la borreliosi?
+~ malattia di lyme | macchia rossa dopo la zecca | eritema migrante
+= Di solito da un rossore intorno alla puntura che si allarga piano dopo giorni o settimane. Allora vai dal medico, la borreliosi si cura con antibiotici.
+> Riguardare la puntura di zecca | i14
+# gesund.bund.de | https://gesund.bund.de/borreliose
+
+1580 Cosa aiuta contro lo sperone calcaneare?
+~ dolore al tallone | fascite plantare | mi fa male il tallone al mattino
+= Allunga spesso piede e polpaccio, porta scarpe ben ammortizzate e riposa il tallone. Il freddo calma il dolore. Se dopo alcune settimane non passa, fai vedere il piede dal medico.
+> Allungare piede e polpaccio | d1
+# gesund.bund.de | https://gesund.bund.de/fersensporn
+
+1581 Cosa fare con un’unghia incarnita?
+~ unghia del piede incarnita | alluce infiammato | unghia che entra nella pelle
+= Porta scarpe larghe e taglia l’unghia dritta, non tonda e non troppo corta. Se è rosso, gonfio o c’è pus, vai dal medico o dal podologo. Con il diabete vacci subito.
+> -
+# gesund.bund.de | https://gesund.bund.de/eingewachsener-nagel-onychocryptosis
+
+1582 Quali sono i segni di una commozione cerebrale?
+~ botta in testa | ho battuto la testa | trauma cranico sintomi | il bimbo ha battuto la testa
+= Mal di testa, vertigini o nausea, a volte solo dopo uno o due giorni. Fallo controllare dal medico e non restare da solo. Con svenimento, vomito, convulsioni o confusione chiama il 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/gehirnerschuetterung-erwachsene
+
+1583 Cosa aiuta contro un orzaiolo?
+~ brufolo sulla palpebra | palpebra gonfia | occhio gonfio e dolente
+= Lascialo stare e non toccare l’occhio, di solito sparisce da solo. Lavati spesso le mani. Se cresce, fa molto male o vedi peggio, vai dall’oculista.
+> -
+# gesund.bund.de | https://gesund.bund.de/gerstenkorn-und-hagelkorn-augenlidentzuendung
+
+1584 Quanto dura un attacco di gotta?
+~ gotta all’alluce | acido urico alto | alluce rosso e dolorante
+= Di solito una o due settimane, poi passa da solo. Raffredda l’articolazione e tienila in alto, contro il dolore aiutano i farmaci del medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/gicht
+
+1585 Il fuoco di Sant’Antonio è contagioso?
+~ herpes zoster | fuoco di sant’antonio sintomi | vescicole dolorose sul fianco
+= Sì, finché tutte le vescicole hanno fatto la crosta, di solito 5–7 giorni. Gli altri prendono allora la varicella, se non l’hanno avuta. Vai presto dal medico, va sempre curato.
+> -
+# gesund.bund.de | https://gesund.bund.de/guertelrose
+
+1586 Cosa aiuta contro le emorroidi?
+~ emorroidi rimedi | sangue sulla carta igienica | prurito all’ano
+= Evita la stitichezza e non spingere in bagno: bevi molto, tanta frutta, verdura e cereali integrali. Le pomate possono calmare per poco. Sangue nelle feci o sulla carta fallo sempre controllare dal medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/haemorrhoiden
+
+1587 Cosa fare con una perdita improvvisa dell’udito?
+~ non sento più da un orecchio | sordità improvvisa | orecchio ovattato di colpo
+= Vai al più presto dall’otorino se di colpo senti male da un orecchio e non passa in pochi minuti. Spesso l’udito torna da solo. Se hai anche vertigini, vai subito.
+> -
+# gesund.bund.de | https://gesund.bund.de/hoersturz
+
+1588 Cosa aiuta contro i calli ai piedi?
+~ callo sul dito del piede | occhio di pernice | duroni
+= Togli la pressione da quel punto, così sparisce piano. Porta scarpe larghe, ammorbidisci la pelle dura in un pediluvio caldo e limala con delicatezza. Con il diabete fallo fare sempre dal podologo.
+> -
+# gesund.bund.de | https://gesund.bund.de/huehnerauge
+
+1589 Cosa aiuta contro la raucedine?
+~ ho perso la voce | sono senza voce | voce roca | laringite
+= Riposa la voce e parla poco, non sussurrare nemmeno. Bevi abbastanza e non fumare. Di solito passa entro due settimane, se dura più di tre settimane vai dal medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/kehlkopfentzuendung-laryngitis
+
+1590 Cosa fare con la scabbia?
+~ scabbia sintomi | prurito forte di notte | acari della scabbia
+= Vai dal medico, la scabbia richiede una crema o pastiglie con ricetta. Si curano tutti quelli che hanno avuto stretto contatto di pelle. Lava la biancheria ad almeno 50 gradi, il resto tre giorni in un sacco di plastica.
+> -
+# gesund.bund.de | https://gesund.bund.de/kraetze
+
+1591 Quanto dura l’herpes labiale?
+~ febbre sulle labbra | herpes sul labbro | bollicina sul labbro
+= Circa una o due settimane, guarisce da solo. Una crema della farmacia aiuta soprattutto proprio all’inizio. Non toccare le vescicole e non baciare nessuno, soprattutto non i neonati.
+> -
+# gesund.bund.de | https://gesund.bund.de/lippenherpes-herpes-labialis
+
+1592 Cosa fare se un bambino ha i vermi?
+~ ossiuri | vermi nelle feci del bambino | prurito al sedere del bimbo
+= Di solito sono ossiuri innocui, il pediatra prescrive un farmaco. Si ripete dopo due settimane. Lavare spesso le mani, unghie corte, cambiare le mutande ogni giorno.
+> Ripetere il farmaco per i vermi | i14
+# gesund.bund.de | https://gesund.bund.de/madenwuermer-enterobiasis
+
+1593 Quanto dura una tonsillite?
+~ tonsille gonfie | placche in gola | tonsille infiammate
+= Di solito una o due settimane. Fanno bene bevande fredde, gelato e cibi morbidi, gli antidolorifici aiutano contro dolore e febbre. Con febbre alta, affanno o se quasi non riesci a deglutire, vai subito dal medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/mandelentzuendung
+
+1594 Per quanto è contagioso il morbillo?
+~ morbillo contagio | morbillo sintomi | macchie rosse morbillo
+= Da quattro giorni prima fino a quattro giorni dopo l’eruzione. Il morbillo è molto contagioso e può diventare pericoloso, telefona prima allo studio medico. Due vaccini proteggono.
+> Controllare il libretto dei vaccini | m12
+# gesund.bund.de | https://gesund.bund.de/masern
+
+1595 Per quanto sono contagiosi gli orecchioni?
+~ parotite | orecchioni sintomi | guance gonfie e febbre
+= Da sette giorni prima fino a nove giorni dopo il gonfiore. Tipiche sono febbre e guance gonfie e dolenti. Un vaccino protegge.
+> -
+# gesund.bund.de | https://gesund.bund.de/mumps
+
+1596 Cosa aiuta contro l’emicrania?
+~ ho l’emicrania | attacco di emicrania | emicrania con aura
+= Sdraiati in una stanza buia e tranquilla e raffredda fronte o nuca. Prendi presto un antidolorifico adatto, ma non troppo spesso. Un diario mostra le cause, con attacchi frequenti chiedi al medico.
+> Tenere il diario dell’emicrania | d1
+# gesund.bund.de | https://gesund.bund.de/migraene
+
+1597 Quanto dura uno strappo muscolare?
+~ strappo al polpaccio | muscolo strappato | lesione muscolare tempi
+= Da due a sei settimane, a volte di più. Smetti subito con lo sport, raffredda, fai una fasciatura e tieni la gamba in alto. Riprendi solo quando non fa più male niente.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelfaserriss
+
+1598 Cosa fare con uno stiramento?
+~ stiramento muscolare | mi sono stirato un muscolo | muscolo tirato
+= Fermati, raffredda, metti una benda elastica e tieni in alto. Dopo quattro o otto settimane di solito puoi riprendere come prima.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelzerrung
+
+1599 Cosa aiuta contro i funghi alle unghie?
+~ onicomicosi | unghia gialla e spessa | fungo dell’unghia
+= Gli smalti della farmacia aiutano nei casi leggeri, ma serve pazienza. Se è colpita gran parte dell’unghia, il medico dà delle pastiglie. Tieni i piedi asciutti e lava i calzini ad almeno 60 gradi.
+> Curare il fungo dell’unghia | d7
+# gesund.bund.de | https://gesund.bund.de/nagelpilz
+
+1600 Cosa aiuta contro la sinusite?
+~ seni nasali infiammati | dolore alla fronte e naso chiuso | sinusite rimedi
+= Di solito guarisce da sola in una o due settimane. Usa lo spray decongestionante solo pochi giorni. Con forti dolori al viso, collo rigido o febbre alta vai subito dal medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/nasennebenhoehlenentzuendung
+
+1601 Cos’è l’orticaria?
+~ pomfi sulla pelle | pelle con bolle che prudono | reazione allergica sulla pelle
+= Un’eruzione con pomfi che prudono, spesso dopo infezioni, farmaci o cibi. Le pastiglie contro l’allergia calmano il prurito. Se si gonfiano labbra, lingua o gola o respiri male, chiama il 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/nesselsucht-urtikaria
+
+1602 Cosa aiuta contro la dermatite atopica?
+~ eczema | neurodermite | pelle che prude e si arrossa | dermatite del bambino
+= Metti la crema ogni giorno, anche quando la pelle sembra a posto. Nelle fasi acute aiutano pomate del medico. Evita ciò che irrita, per esempio lana ruvida, gran caldo o fumo di sigaretta.
+> Mettere la crema | d1
+# gesund.bund.de | https://gesund.bund.de/neurodermitis
+
+1603 I calcoli renali vanno via da soli?
+~ calcoli ai reni | colica renale | sassolini nei reni
+= Quelli piccoli spesso sì, di solito dopo una o due settimane con l’urina. I più grandi vanno curati. Con dolori fortissimi, febbre o brividi vai subito dal medico o al pronto soccorso.
+> -
+# gesund.bund.de | https://gesund.bund.de/nierensteine
+
+1604 Per quanto è contagioso il norovirus?
+~ norovirus contagio | norovirus in famiglia | virus del vomito
+= Soprattutto finché stai male e ancora almeno due giorni dopo. Il virus può restare nelle feci per una o due settimane. Lavare bene le mani e, se possibile, usare un bagno a parte.
+> -
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+1605 Cos’è la mononucleosi?
+~ malattia del bacio | mononucleosi sintomi | linfonodi gonfi e stanchezza
+= Una malattia virale contagiosa con febbre, mal di gola, linfonodi gonfi e stanchezza. Di solito guarisce dopo una o due settimane. Niente sport per 4–6 settimane, per via della milza.
+> Riprendere lo sport | i42
+# gesund.bund.de | https://gesund.bund.de/pfeiffersches-druesenfieber
+
+1606 Cosa aiuta contro i dolori mestruali?
+~ mal di pancia da ciclo | crampi mestruali | ciclo doloroso
+= Calore sulla pancia, movimento leggero e antidolorifici come l’ibuprofene. Se i dolori sono molto forti o peggiorano, vai dalla ginecologa.
+> -
+# gesund.bund.de | https://gesund.bund.de/regelschmerzen
+
+1607 Cosa aiuta con l’intestino irritabile?
+~ colon irritabile | pancia gonfia sempre | colite nervosa
+= Scopri cosa tolleri male, meglio con un diario di quello che mangi. Meglio più porzioni piccole. Fai chiarire una volta i disturbi dal medico, l’intestino irritabile non è pericoloso.
+> Tenere il diario alimentare | d1
+# gesund.bund.de | https://gesund.bund.de/reizdarmsyndrom
+
+1608 Cosa aiuta contro le gambe senza riposo?
+~ gambe irrequiete | sindrome delle gambe senza riposo | formicolio alle gambe di notte
+= Alzarsi e muoversi aiuta subito, a molti fa bene anche un massaggio. Se succede spesso, vai dal medico, a volte c’è sotto una carenza di ferro.
+> -
+# gesund.bund.de | https://gesund.bund.de/restless-legs-syndrom
+
+1609 Per quanto è contagiosa la quinta malattia?
+~ megaloeritema | eritema infettivo | guance rosse nel bambino
+= Si è contagiosi prima dell’eruzione, quando appare di solito non più. Se sei incinta e hai avuto un contatto, chiama subito la tua ginecologa.
+> -
+# gesund.bund.de | https://gesund.bund.de/ringelroeteln
+
+1610 Per quanto è contagiosa la rosolia?
+~ rosolia contagio | rosolia in gravidanza | rosolia sintomi
+= Da una settimana prima fino a circa una settimana dopo l’eruzione. È pericolosa per i bambini non ancora nati, chi è incinta dopo un contatto chiami subito il medico. Un vaccino protegge.
+> -
+# gesund.bund.de | https://gesund.bund.de/roeteln
+
+1611 Quanto dura la varicella?
+~ varicella contagio | mio figlio ha la varicella | vescicole che prudono nel bambino
+= Le vescicole guariscono di solito in 3–5 giorni. Si è contagiosi da uno o due giorni prima dell’eruzione finché tutto ha la crosta. Unghie corte e non grattare.
+> Tornare all’asilo o a scuola | i7
+# gesund.bund.de | https://gesund.bund.de/windpocken
+
+1612 Quanto dura la pertosse?
+~ tosse canina | tosse convulsa | pertosse contagio
+= Spesso molte settimane. Si è contagiosi fino a tre settimane, con l’antibiotico circa sette giorni. Per i neonati è pericolosa, con attacchi di tosse e affanno vai subito dal medico.
+> Controllare il vaccino per la pertosse | m12
+# gesund.bund.de | https://gesund.bund.de/keuchhusten
+
+1613 Cosa fare con una borsite?
+~ gomito gonfio | infiammazione della borsa | borsite alla spalla
+= Riposa l’articolazione e raffreddala, di solito passa da sola. Possono aiutare gli antidolorifici. Se è rosso e caldo o hai la febbre, vai dal medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/schleimbeutelentzuendung
+
+1614 Cosa aiuta contro la tendinite?
+~ tendine infiammato | dolore al polso | tendinite al polso | mi fa male il polso col mouse
+= Riposa la parte ed evita il movimento che l’ha causata. Allora guarisce di solito in poche settimane. Se non migliora, vai dal medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/sehnenscheidenentzuendung
+
+1615 Cosa fare se mi sono slogato la caviglia?
+~ storta al piede | distorsione caviglia | caviglia gonfia | ho preso una storta
+= Fermati, raffredda, metti una fasciatura e tieni il piede in alto. Se dopo qualche giorno va poco meglio o non riesci ad appoggiarlo, fai visitare il piede.
+> -
+# gesund.bund.de | https://gesund.bund.de/sprunggelenkverstauchung
+
+1616 Cosa aiuta contro il gomito del tennista?
+~ epicondilite | dolore al gomito | mi fa male il gomito
+= Fai meno di ciò che fa male e allunga e rinforza spesso l’avambraccio. Spesso va meglio dopo alcune settimane, ma possono volerci anche mesi.
+> Allungare l’avambraccio | d1
+# gesund.bund.de | https://gesund.bund.de/tennisarm
+
+1617 Cosa aiuta contro l’acufene?
+~ fischio nell’orecchio | ronzio nelle orecchie | orecchie che fischiano dopo un concerto
+= Dopo un concerto rumoroso il fischio di solito va via da solo. Se resta qualche giorno o senti peggio, vai dall’otorino. Con un acufene continuo una terapia comportamentale aiuta a conviverci meglio.
+> -
+# gesund.bund.de | https://gesund.bund.de/tinnitus
+
+1618 Cosa aiuta contro gli occhi secchi?
+~ occhi che bruciano | occhi stanchi al computer | lacrime artificiali
+= Fai pause dallo schermo, sbatti le palpebre di proposito e arieggia spesso. Le lacrime artificiali della farmacia inumidiscono l’occhio. Evita il fumo.
+> Fare una pausa dallo schermo | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-augen
+
+1619 Come elimino le cimici dei letti?
+~ cimici nel letto | punture in fila sulla pelle | insetti nel materasso
+= Il modo più sicuro è un disinfestatore. Lava la biancheria calda, le cimici muoiono da circa 50 gradi. Le piccole cose puoi congelarle per cinque giorni. Le punture prudono, ma sono innocue.
+> Ricontrollare le cimici | i14
+# gesund.bund.de | https://gesund.bund.de/bettwanzen
+
+1620 Cos’è l’intolleranza al lattosio?
+~ non digerisco il latte | mal di pancia dopo il latte | senza lattosio cosa mangiare
+= Il corpo digerisce male lo zucchero del latte, dopo il latte arrivano gonfiore o mal di pancia. Piccole quantità e formaggi stagionati come il parmigiano vanno spesso bene. Un test del respiro dal medico chiarisce.
+> -
+# gesund.bund.de | https://gesund.bund.de/laktoseintoleranz
+
+1621 Qual è la temperatura corporea normale?
+~ 37 è febbre | febbre da quanti gradi | temperatura del corpo
+= Circa 36–37,4 gradi. Al mattino è un po’ più bassa che alla sera. Di febbre si parla di solito da 38 gradi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6rpertemperatur
+
+1622 Qual è un BMI normale?
+~ calcolare l’imc | indice di massa corporea | sono in sovrappeso | peso forma
+= Da 18,5 a meno di 25. Si calcola il peso in chili diviso l’altezza in metri per l’altezza in metri. Per i bambini valgono altri valori, tanti muscoli falsano il risultato.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Body-Mass-Index
+
+1659 Cosa aiuta contro la pressione alta?
+~ ho la pressione alta | ipertensione | abbassare la pressione
+= Meno sale e alcol, più movimento, non fumare e con il sovrappeso dimagrire. È troppo alta da 140 su 90. Misurala più volte a riposo e parla dei valori con il medico.
+> Misurare la pressione | d1
+# gesund.bund.de | https://gesund.bund.de/bluthochdruck
+
+1660 Cosa aiuta contro la pressione bassa?
+~ ho la pressione bassa | mi gira la testa quando mi alzo | ipotensione
+= Alzati piano, bevi abbastanza e muoviti. Possono aiutare anche le calze elastiche. Se ti gira spesso la testa o svieni, vai dal medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/orthostatische-hypotonie
+
+1661 Come riconosco una carenza di ferro?
+~ ferro basso | anemia sintomi | sono sempre stanca e pallida
+= Tipici sono stanchezza, pallore, debolezza e poca concentrazione. La certezza arriva solo con un esame del sangue. Prendi pastiglie di ferro solo su consiglio del medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/blutarmut-anaemie
+
+1662 Cos’è un burnout?
+~ esaurimento nervoso | esausto dal lavoro | non ce la faccio più al lavoro
+= Forte esaurimento per un lungo sovraccarico, con distacco dal lavoro e meno rendimento. Parlane presto con il medico, sotto può esserci anche un’altra malattia. Prevedi pause fisse.
+> Prevedere una pausa | d1
+# gesund.bund.de | https://gesund.bund.de/burn-out-syndrom
+
+1663 Come riconosco una depressione?
+~ sono depresso | sono sempre triste | non ho voglia di niente | sintomi depressione
+= Se per almeno due settimane sei molto giù, senza gioia e senza forze. È una malattia e si cura bene, parla con un medico. In Germania puoi parlare con qualcuno sempre allo 0800 1110111, in emergenza al 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/depression
+
+1664 Come riconosco il diabete?
+~ sintomi diabete | ho sempre sete | glicemia alta
+= Tipici sono molta sete, urinare spesso e stanchezza, spesso a lungo non si nota niente. Un esame del sangue dal medico di base chiarisce.
+> Far controllare la glicemia | m24
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-2
+
+1665 Cosa aiuta contro l’allergia alla polvere?
+~ allergia agli acari | starnuti al mattino a letto | coprimaterasso antiacaro
+= Fodere antiacaro per materasso, cuscino e coperta. Lava spesso le lenzuola a caldo, sopra i 60 gradi, e passa il panno umido sul pavimento. I farmaci calmano i disturbi.
+> Lavare a caldo le lenzuola | d14
+# gesund.bund.de | https://gesund.bund.de/hausstauballergie
+
+1666 Perché mi si addormentano le mani?
+~ formicolio alle mani | tunnel carpale | mano intorpidita di notte
+= Spesso qualcosa preme sul nervo del polso, si chiama sindrome del tunnel carpale. All’inizio aiuta di solito un tutore di notte. Se l’intorpidimento arriva di colpo con paralisi o problemi a parlare, chiama il 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/karpaltunnelsyndrom
+
+1667 Come smetto di fumare?
+~ voglio smettere di fumare | dire addio alle sigarette | cerotti alla nicotina | astinenza da nicotina
+= Fissa un giorno e poi butta tutto ciò che te lo ricorda. Cerotti o gomme alla nicotina calmano l’astinenza. Con un aiuto riesce più spesso, chiedi un corso al medico o alla cassa malattia.
+> Iniziare a non fumare | i7
+# gesund.bund.de | https://gesund.bund.de/rauchen
+
+1668 Cosa aiuta contro la candida vaginale?
+~ prurito intimo | candida | infezione vaginale da funghi
+= Ovuli o crema dalla farmacia, di solito solo per pochi giorni. La prima volta, in gravidanza o se ritorna, vai dalla ginecologa.
+> -
+# gesund.bund.de | https://gesund.bund.de/scheidenpilz
+
+1669 Cosa aiuta contro lo stress?
+~ sono stressato | troppo stress | come rilassarsi | calmare i nervi
+= Muoviti, respira piano e a fondo per qualche minuto e fai vere pause senza telefono. Scrivi cosa ti stressa e togli o rimanda qualcosa. Aiutano anche yoga o meditazione.
+> Fare una breve pausa | d1
+# gesund.bund.de | https://gesund.bund.de/stress
+
+1670 Cosa fare con un’intossicazione da alcol?
+~ coma etilico | ha bevuto troppo e non si sveglia | amico ubriaco svenuto
+= Se una persona non si sveglia, chiama subito il 112. Mettila in posizione laterale di sicurezza, coprila e resta lì. Non farla vomitare e non darle caffè.
+> -
+# gesund.bund.de | https://gesund.bund.de/alkoholvergiftung
+
+1671 Cosa fare con lo pseudocroup?
+~ laringite del bambino di notte | tosse abbaiante | croup
+= Resta calmo e tranquillizza il bambino, la paura peggiora il respiro. Mettilo seduto dritto e fai entrare aria fresca. Se respira molto male, chiama subito il 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/pseudokrupp
+
+1672 Cos’è la febbre dei tre giorni?
+~ sesta malattia | roseola | macchie dopo la febbre nel bimbo
+= Un’infezione virale quasi sempre innocua in neonati e bambini piccoli: 3–5 giorni di febbre alta, poi un’eruzione rosa chiaro. Sotto i tre mesi o con una convulsione subito dal medico o 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/drei-tage-fieber
+
+1673 Come riconosco una polmonite?
+~ polmonite sintomi | febbre alta e tosse | infezione ai polmoni
+= Tipici sono febbre alta improvvisa, brividi, tosse e affanno. Vai dal medico lo stesso giorno, con forte affanno chiama il 112. Di solito passa dopo alcune settimane.
+> -
+# gesund.bund.de | https://gesund.bund.de/lungenentzuendung
+
+1674 Come riconosco una setticemia?
+~ sepsi | sepsi sintomi | striscia rossa sulla pelle | infezione del sangue
+= Da confusione improvvisa, respiro veloce, cuore che corre, brividi e forte malessere. È un’emergenza, chiama subito il 112. Una striscia rossa sulla pelle da sola di solito non lo è, ma va vista dal medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/sepsis
+
+1675 Come riconosco una trombosi?
+~ gamba gonfia e calda | coagulo nella gamba | dolore al polpaccio dopo il volo
+= Di solito una gamba diventa gonfia, calda e fa male, spesso al polpaccio. Vai subito dal medico. Con affanno o dolore al petto chiama il 112. Nei lunghi viaggi aiutano movimento e molta acqua.
+> -
+# gesund.bund.de | https://gesund.bund.de/tiefe-venenthrombose-tvt
+
+1676 Cosa aiuta contro il dolore alla spalla?
+~ mi fa male la spalla | non riesco ad alzare il braccio | spalla bloccata
+= Riposa la spalla per poco, raffreddala e se serve prendi un antidolorifico. Poi aiutano gli esercizi di fisioterapia, un’operazione di solito non serve a niente.
+> Esercizi per la spalla | d1
+# gesund.bund.de | https://gesund.bund.de/schulterschmerzen
+
+1677 Cosa aiuta contro l’alluce valgo?
+~ osso sporgente sul piede | alluce storto | cipolla al piede
+= Scarpe basse e larghe e cuscinetti o tutori calmano il dolore. Se è forte e niente aiuta, si può pensare a un’operazione.
+> -
+# gesund.bund.de | https://gesund.bund.de/hallux-valgus
+
+1678 Cosa aiuta contro il mal di stomaco?
+~ mi fa male lo stomaco | dolore allo stomaco | crampi allo stomaco | gastrite
+= Mangia porzioni piccole e leggere, evita alcol, caffè e fumo e metti una borsa dell’acqua calda. Con dolori forti, feci nere o vomito con sangue chiama il 112. Se dura a lungo, vai dal medico.
+> -
+# gesund.bund.de | https://gesund.bund.de/gastritis
+
+1679 Come riconosco i calcoli biliari?
+~ calcoli alla cistifellea | colica biliare | dolore a destra dopo mangiato
+= Da crampi nella parte alta della pancia, spesso a destra e dopo cibi grassi. Molti non sentono niente e non devono curarsi. Con febbre, pelle gialla o dolori fortissimi vai subito in ospedale.
+> -
+# gesund.bund.de | https://gesund.bund.de/gallensteine
+
+1680 Cosa aiuta contro la caduta dei capelli?
+~ perdo i capelli | calvizie | capelli che cadono | stempiatura
+= Dipende dalla causa, falla chiarire dal dermatologo. Fino a circa 100 capelli al giorno sono normali. La caduta ereditaria si può frenare con prodotti come il minoxidil, ma solo finché li usi.
+> -
+# gesund.bund.de | https://gesund.bund.de/anlagebedingter-haarausfall-beim-mann
+
+1681 Cosa fare con la nausea in gravidanza?
+~ nausea mattutina | incinta e vomito | nausee del primo trimestre
+= Mangia già a letto qualcosa di secco, per esempio una fetta biscottata, e durante il giorno tante piccole porzioni. Può aiutare anche lo zenzero. Se non trattieni più niente, vai dalla dottoressa.
+> -
+# gesund.bund.de | https://gesund.bund.de/typische-schwangerschaftsbeschwerden
+
+1682 Cosa non si può mangiare in gravidanza?
+~ cibi vietati in gravidanza | incinta sushi | salame in gravidanza | toxoplasmosi cosa evitare
+= Niente di crudo di origine animale: carne cruda, salame, sushi, latte crudo e uova crude. L’alcol va evitato del tutto. Prendi acido folico e iodio su consiglio della tua dottoressa.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-ernaehrung
+
+1683 Si può fare sport in gravidanza?
+~ palestra in gravidanza | incinta e correre | nuoto in gravidanza
+= Sì, se tutto va bene il movimento fa bene a te e al bambino. Vanno bene nuoto, camminate e bici. Lascia gli sport con rischio di cadute e fermati se non ti senti bene.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
+
+1922 Come dimagrisco in modo sano?
+~ perdere peso | voglio dimagrire | dieta | perdere la pancia
+= Piano, circa mezzo chilo a settimana. Mangia molte verdure e proteine, bevi acqua invece di bibite dolci e muoviti ogni giorno. Evita le diete drastiche. Con forte sovrappeso ti aiuta il medico.
+> Pesarsi | d7
+# gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
+
+1923 Quante calorie servono al giorno?
+~ fabbisogno calorico | calorie per una donna | calorie per un uomo
+= Alle donne adulte circa 1700–1900, agli uomini circa 2200–2400, se stanno molto seduti. Con tanto movimento o lavoro pesante di più, da anziani un po’ meno.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/energie/
+
+1924 Quante proteine servono al giorno?
+~ proteine al giorno | fabbisogno di proteine | cibi ricchi di proteine
+= Circa 0,8 grammi per chilo di peso, dai 65 anni circa 1 grammo. Ne contengono molte ricotta magra, uova, pesce, carne, lenticchie, fagioli e tofu.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/protein/
+
+1925 Quanto sale al giorno fa bene?
+~ troppo sale | mangiare meno sale | sale quanti grammi al giorno
+= Al massimo circa 6 grammi, cioè un cucchiaino raso. La maggior parte è in pane, salumi, formaggio e piatti pronti.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/
