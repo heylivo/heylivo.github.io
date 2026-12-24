@@ -1,0 +1,485 @@
+128 ¿Cada cuánto hago una copia de seguridad?
+~ hacer un backup | guardar mis datos | copia del ordenador
+= Mejor automática cada día, si no, al menos una vez al mes. Guarda lo importante en dos sitios.
+> Hacer una copia de seguridad | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html
+
+129 ¿Cuándo cambio mi contraseña?
+~ cambiar claves | cada cuánto se cambia la contraseña | contraseña robada
+= Enseguida, si pueden haberla robado. Si no, una contraseña larga y propia para cada cuenta importa más que cambiarla mucho.
+> Revisar contraseñas | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+130 ¿Cómo cuido la batería del móvil?
+~ la batería del móvil se gasta rápido | cargar el móvil por la noche | móvil sin batería enseguida
+= Cárgala si puedes entre el 20 y el 80 por ciento y no dejes el móvil al sol.
+> Mirar el estado de la batería | m6
+# Heise | https://www.heise.de/tipps-tricks/Akku-schonen-so-laden-Sie-Ihre-Geraete-richtig-4856872.html
+
+131 ¿Cómo consigo más espacio en el móvil?
+~ memoria llena | almacenamiento lleno | no me caben más fotos | liberar espacio en el teléfono
+= Borra vídeos grandes y apps que no uses. Guarda antes las fotos importantes.
+> Ordenar el móvil | m3
+# Tipp
+
+132 ¿Cada cuánto reinicio el router?
+~ reiniciar el router | apagar el router por la noche | resetear el router
+= Solo cuando internet va lento o falla. Más importante es que las actualizaciones se instalen solas.
+> Mirar actualizaciones del router | m3
+# Tipp
+
+278 ¿Cómo guardo mis fotos con seguridad?
+~ copia de las fotos | no perder mis fotos | pasar fotos al ordenador | fotos en la nube
+= Activa la copia automática en la nube o cópialas a un disco duro. Mejor las dos cosas.
+> Guardar las fotos | m1
+# Tipp
+
+279 ¿Cada cuánto hago actualizaciones?
+~ actualizar el móvil | actualización de seguridad | hace falta actualizar
+= Mejor automáticas y enseguida, sobre todo las de seguridad.
+> Mirar actualizaciones | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Updates-Browser-Open-Source-Software/Wichtige-Softwareupdates/wichtige-softwareupdates_node.html
+
+280 ¿Cómo creo una contraseña segura?
+~ contraseña fuerte | buena clave | ejemplo de contraseña | gestor de contraseñas
+= Al menos 12 caracteres y una distinta para cada cuenta. Un gestor de contraseñas las recuerda por ti.
+> Revisar contraseñas | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+281 ¿Qué es la verificación en dos pasos?
+~ doble factor | autenticación de dos factores | código por sms al entrar | 2fa
+= Después de la contraseña hace falta otro código, por ejemplo del móvil. Actívala para el correo y el banco.
+> Activar la verificación en dos pasos | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+282 ¿Qué hago si me han robado el móvil?
+~ robo del móvil | bloquear el móvil robado | teléfono robado
+= Localízalo y bloquéalo desde otro dispositivo, bloquea la tarjeta SIM y cambia las contraseñas importantes. Luego ve a la policía.
+> Pedir una SIM nueva | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/handy-diebstahl
+
+283 ¿Qué hago si se me ha caído el móvil al agua?
+~ móvil mojado | teléfono en el váter | agua en el móvil | arroz para el móvil
+= Apágalo enseguida, sécalo y no lo cargues. Déjalo secar al aire, sin secador y sin arroz.
+> Probar el móvil ya seco | i2
+# t3n | https://t3n.de/news/smartphone-wasserschaden-was-tun-578601/
+
+284 ¿Por qué va tan lento mi wifi?
+~ internet lento | wifi débil | mala señal de wifi | la película se para todo el rato
+= Pon el router libre y en el centro, no detrás de muebles. Reinícialo y mide la velocidad justo al lado.
+> Medir la velocidad de internet | m6
+# Tipp
+
+285 ¿Cuánto dura un portátil?
+~ vida de un portátil | portátil viejo | cuándo comprar un ordenador nuevo
+= Casi siempre unos cinco a siete años. Una batería nueva o un disco SSD puede alargarlo.
+> Limpiar y revisar el portátil | m12
+# Tipp
+
+286 ¿Cómo limpio mi móvil?
+~ pantalla sucia | limpiar la pantalla | desinfectar el teléfono
+= Con un paño suave y apenas húmedo. Nada abrasivo, y las conexiones deben quedar secas.
+> Limpiar el móvil | d7
+# Tipp
+
+288 ¿Dónde tiro móviles viejos y baterías?
+~ reciclar el móvil | tirar pilas | chatarra electrónica | aparatos rotos dónde llevar
+= Nunca a la basura normal. Las pilas van al contenedor de la tienda, los aparatos al punto limpio o a grandes tiendas de electrónica.
+> Llevar los aparatos viejos | m6
+# Umweltbundesamt | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/alte-elektrogeraete-richtig-entsorgen
+
+289 ¿Cada cuánto apago el ordenador?
+~ reiniciar el pc | dejar el ordenador encendido | apagar el portátil
+= Reinícialo al menos una vez por semana, así se terminan de instalar las actualizaciones.
+> Reiniciar el ordenador | d7
+# Tipp
+
+302 ¿Cuánto dura la batería de un móvil?
+~ cambiar la batería del móvil | vida de la batería del teléfono | batería del móvil vieja
+= Casi siempre unos dos o tres años. Si se vacía muy rápido, a menudo compensa una batería nueva en vez de otro móvil.
+> Revisar la batería | m12
+# Tipp
+
+303 ¿Cómo hago una captura de pantalla en el móvil?
+~ pantallazo | screenshot | foto de la pantalla
+= Casi siempre pulsas a la vez un momento el botón lateral y el de bajar volumen. En el iPhone sin botón de inicio son el lateral y el de subir volumen.
+> Ordenar las capturas | m3
+# Tipp
+
+304 ¿Qué hago si el móvil no responde?
+~ móvil bloqueado | no me va el móvil | mi móvil no funciona | pantalla negra | el teléfono se ha quedado colgado | móvil congelado
+= Reinícialo manteniendo pulsados los botones más tiempo. Si la pantalla sigue negra, cárgalo media hora y prueba otra vez.
+> Hacer copia del móvil | m1
+# Tipp
+
+305 ¿Cómo conecto unos auriculares por Bluetooth?
+~ emparejar auriculares | conectar los cascos al móvil | bluetooth no encuentra los auriculares
+= Pon los auriculares en modo de emparejamiento y abre los ajustes de Bluetooth en el móvil. Allí tocas el nombre de los auriculares.
+> Cargar los auriculares | d7
+# Tipp
+
+306 ¿Cómo imprimo desde el móvil?
+~ imprimir con el teléfono | conectar la impresora al móvil | sacar una foto por la impresora
+= El móvil y la impresora deben estar en el mismo wifi. Abre el documento, toca «Compartir» y luego «Imprimir».
+> Mirar los cartuchos | m3
+# Tipp
+
+307 ¿Cómo vacío la papelera del ordenador?
+~ borrar archivos del todo | eliminar definitivamente | papelera de reciclaje
+= Haz clic derecho en la papelera y elige «Vaciar papelera». Mira antes dentro, después los archivos casi siempre se pierden.
+> Ordenar el ordenador | m3
+# Tipp
+
+308 ¿Cómo encuentro un archivo en el ordenador?
+~ no encuentro un documento | dónde se ha guardado | buscar un archivo | carpeta de descargas
+= Pulsa la tecla Windows, o en el Mac Comando y espacio, y escribe el nombre. Mira también en «Descargas».
+> Ordenar archivos | m3
+# Tipp
+
+309 ¿Cómo mantengo limpio mi correo?
+~ bandeja de entrada llena | demasiados correos | ordenar el email
+= Date de baja de boletines que no lees y borra correos viejos con archivos grandes. A menudo bastan diez minutos al mes.
+> Ordenar el correo | m1
+# Tipp
+
+310 ¿Qué hago si el ordenador va lento?
+~ el pc tarda mucho | portátil lento | acelerar el ordenador
+= Reinícialo y cierra los programas que no necesites. Mira luego el espacio libre e instala las actualizaciones pendientes.
+> Ordenar el ordenador | m3
+# Tipp
+
+311 ¿Cómo limpio el teclado y el ratón?
+~ migas en el teclado | teclado sucio | teclas pegajosas
+= Apaga el aparato y sacude el teclado con cuidado. Después pasa un paño apenas húmedo.
+> Limpiar el teclado | m3
+# Tipp
+
+312 ¿Cómo comparto internet desde el móvil?
+~ hotspot | punto de acceso | usar los datos del móvil en el portátil
+= Activa en los ajustes el punto de acceso y conecta el otro dispositivo a ese wifi. Gasta tus datos.
+> Mirar los datos | m1
+# Tipp
+
+313 ¿Cómo ahorro datos del móvil?
+~ me quedo sin datos | gasto muchos datos | gigas agotados
+= Descarga vídeos y actualizaciones solo con wifi y activa el ahorro de datos en los ajustes. Allí ves también qué app gasta más.
+> Mirar el consumo de datos | m1
+# Tipp
+
+604 ¿Qué hago si la impresora no imprime?
+~ la impresora no funciona | impresora atascada | imprime con rayas | impresora sin conexión
+= Apaga y enciende impresora y ordenador y revisa papel, cartucho y wifi. Borra los trabajos pendientes. Si salen rayas, haz la limpieza de cabezales.
+> Comprar cartuchos | i3
+# Tipp
+
+605 ¿Qué hago si no funciona el wifi?
+~ no tengo internet | se ha ido internet | sin conexión en casa | el router no va
+= Desenchufa el router, espera 30 segundos y enchúfalo otra vez. Si en unos minutos no va, mira con el móvil si tu compañía tiene una avería.
+> Llamar a la compañía de internet | i1
+# Tipp
+
+606 ¿Dónde encuentro la contraseña del wifi?
+~ clave del wifi | no sé la contraseña de internet | ver la contraseña del router
+= Casi siempre está debajo del router. Si la cambiaste, la ves en los ajustes de wifi de un móvil u ordenador conectado.
+> Apuntar la contraseña del wifi | i1
+# Tipp
+
+607 ¿Cómo comparto mi wifi con invitados?
+~ wifi para invitados | red de invitados | código qr del wifi
+= Activa en el router el wifi de invitados, así tu red sigue protegida. Muchos móviles muestran en los ajustes de wifi un código QR para escanear.
+> Activar el wifi de invitados | i7
+# Tipp
+
+608 ¿Qué hago si he olvidado una contraseña?
+~ no me acuerdo de la contraseña | restablecer contraseña | recuperar la clave de mi correo
+= Toca «He olvidado mi contraseña» en la página de acceso. Recibes un correo o SMS para cambiarla. Guarda la nueva en un gestor de contraseñas.
+> Ordenar contraseñas | i7
+# Tipp
+
+609 ¿Cómo encuentro mi móvil perdido?
+~ he perdido el móvil | localizar el teléfono | hacer sonar el móvil | dónde está mi móvil
+= Abre en otro dispositivo «Buscar» de Apple o «Encontrar mi dispositivo» de Google. Allí puedes hacerlo sonar, localizarlo y bloquearlo.
+> Activar la localización del móvil | i1
+# Tipp
+
+610 ¿Cómo paso los datos a un móvil nuevo?
+~ cambiar de móvil | pasar contactos al teléfono nuevo | transferir fotos al móvil nuevo
+= Pon los dos móviles juntos y sigue las instrucciones al configurarlo. Haz antes una copia de seguridad, en WhatsApp también dentro de la app.
+> Configurar el móvil nuevo | i3
+# Tipp
+
+611 ¿Qué hago antes de vender mi móvil viejo?
+~ vender el teléfono | borrar todo del móvil | restablecer de fábrica
+= Guarda tus datos, cierra la sesión de Apple o Google y restablécelo de fábrica. Saca también la tarjeta SIM.
+> Vender el móvil viejo | i7
+# Tipp
+
+612 ¿Cómo borro fotos del móvil?
+~ eliminar fotos | recuperar fotos borradas | borré una foto sin querer
+= Márcalas en la galería y toca la papelera. Suelen quedar unos 30 días en «Eliminadas recientemente» y desde ahí se recuperan.
+> Escoger fotos | m3
+# Tipp
+
+613 ¿Cómo borro una app?
+~ desinstalar una aplicación | quitar un programa del móvil | eliminar aplicaciones
+= Mantén pulsado el icono y elige «Eliminar app» o «Desinstalar». Una suscripción activa no termina con eso, la cancelas aparte.
+> Escoger apps | m3
+# Tipp
+
+614 ¿Cómo borro mi cuenta de Instagram o Facebook?
+~ eliminar instagram | darme de baja de facebook | cerrar cuenta redes sociales
+= Busca «eliminar cuenta» en los ajustes. Descarga antes tus fotos. A menudo no se borra del todo hasta pasados unos 30 días.
+> Borrar la cuenta | i3
+# Tipp
+
+615 ¿Cómo borro la caché?
+~ limpiar el navegador | vaciar caché | borrar historial del navegador
+= Abre los ajustes del navegador, luego privacidad y «Borrar datos de navegación». Después tendrás que volver a entrar en algunas páginas.
+> Borrar datos del navegador | m3
+# Tipp
+
+616 ¿Cómo reconozco una tienda online falsa?
+~ tienda falsa | es fiable esta web | estafa comprando por internet | web demasiado barata
+= Cuidado con precios bajísimos, solo pago por adelantado y sin datos de contacto. Busca el nombre con la palabra «opiniones».
+> Comprobar la tienda | i1
+# Tipp
+
+618 ¿Cómo sé si mi ordenador tiene un virus?
+~ virus en el pc | salen ventanas raras | malware | antivirus
+= Va lento, muestra ventanas raras o abre páginas solo. Corta internet, haz un análisis completo y cambia luego tus contraseñas desde otro dispositivo.
+> Hacer un análisis de virus | m1
+# Tipp
+
+619 ¿Cómo reduzco el tamaño de un vídeo?
+~ vídeo demasiado grande | comprimir un vídeo | el vídeo no se envía
+= Súbelo a la nube y envía solo el enlace. O recorta el vídeo en la galería y elige menos resolución.
+> Enviar el vídeo | i1
+# Tipp
+
+620 ¿Cómo escaneo un documento con el móvil?
+~ escanear con el teléfono | pasar un papel a pdf | escáner móvil
+= En el iPhone con «Notas» o «Archivos» y la cámara, en Android en Google Drive con «Escanear». Las dos guardan en PDF.
+> Escanear papeles | i3
+# Tipp
+
+621 ¿Cómo escaneo un código QR?
+~ leer un qr | abrir código qr | para qué es el cuadradito de puntos
+= Abre la cámara, apunta al código y toca el enlace que sale. Mira antes si la dirección parece de fiar.
+> Probar un código QR | i1
+# Tipp
+
+622 ¿Cómo silencio el móvil por la noche?
+~ no molestar | que no suene el teléfono de noche | quitar el sonido mientras duermo
+= Pon en los ajustes «No molestar» con horas fijas. La alarma suena igual y puedes dejar pasar contactos importantes.
+> Configurar No molestar | i1
+# Tipp
+
+623 ¿Cómo dura más la batería del portátil?
+~ la batería del portátil se acaba rápido | ahorrar batería en el portátil | portátil siempre enchufado
+= Baja el brillo, cierra programas y activa el ahorro de energía. Para que viva mucho, tenla casi siempre entre el 20 y el 80 por ciento.
+> Mirar la batería del portátil | m6
+# Tipp
+
+624 ¿Por qué se calienta mi móvil?
+~ el teléfono quema | móvil caliente | batería hinchada
+= A menudo son juegos, navegación, sol o la carga. Quita la funda, cierra apps y ponlo a la sombra, nunca en la nevera. Si la batería se hincha, no lo uses más.
+> Revisar el móvil | i1
+# Tipp
+
+625 ¿Por qué no carga mi móvil?
+~ el cargador no funciona | el móvil no se carga | puerto de carga sucio
+= Prueba primero otro cable y cargador. A menudo hay polvo en el conector, sácalo con cuidado con un palillo de madera y el móvil apagado.
+> Comprar un cable de carga | i3
+# Tipp
+
+626 ¿Cómo hago una videollamada?
+~ videoconferencia | reunión online | zoom cómo funciona | hacer una llamada con cámara
+= Abre el enlace unos minutos antes y prueba sonido y cámara. Siéntate de cara a la luz y apaga el micrófono cuando no hables.
+> Probar la videollamada | i0
+# Tipp
+
+627 ¿Cómo creo una dirección de correo?
+~ abrir una cuenta de email | correo nuevo | hacerme un gmail
+= Elige un proveedor como Gmail, GMX u Outlook, un nombre sencillo y una contraseña fuerte. Pon también un teléfono para recuperarla.
+> Crear el correo | i1
+# Tipp
+
+628 ¿Cómo me doy de baja de un boletín?
+~ cancelar newsletter | demasiada publicidad en el correo | correo no deseado | spam
+= Al final del correo suele poner «Darse de baja». Si no conoces al remitente, no pulses nada y márcalo como spam.
+> Darse de baja del boletín | i7
+# Tipp
+
+629 ¿Qué tamaño de televisor va con mi habitación?
+~ cuántas pulgadas de tele | tele demasiado grande | distancia al televisor
+= Mide la distancia al sofá en centímetros y divídela entre cuatro más o menos. Con 2,5 metros son unas 60 pulgadas si te gusta grande, si no, algo menos.
+> Medir para el televisor | i7
+# Tipp
+
+1104 ¿Me devuelven dinero si falla internet?
+~ avería de internet indemnización | días sin internet | compensación compañía de internet
+= En Alemania sí: con un corte total te corresponde una compensación desde el tercer día después de avisar. Avisa enseguida y apunta la fecha.
+> Preguntar a la compañía de internet | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-langsam-oder-ausgefallen-was-betroffene-tun-koennen-12763
+
+1105 ¿Cuándo puedo cancelar mi contrato de móvil?
+~ permanencia del móvil | cambiar de compañía de teléfono | baja de la línea
+= En Alemania, al final de la permanencia con un mes de aviso como mucho. Después puedes salir en cualquier momento con un mes de aviso.
+> Cancelar el contrato del móvil | l35
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/anbieter-wechseln-so-ermitteln-sie-ihren-kuendigungstermin-13709
+
+1106 ¿Cuesta más usar el móvil en otros países de la UE?
+~ roaming | usar datos en el extranjero | internet en suiza móvil | llamar desde turquía
+= En la UE no, allí navegas y llamas como en casa. En Suiza, Turquía, en barcos y en el avión puede salir muy caro, apaga allí los datos en itinerancia.
+> Mirar la itinerancia de datos | l1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internationales-roaming-bei-wlan-und-mobilfunk-kostenfallen-vermeiden-27954
+
+1107 ¿Cómo me protejo de suscripciones no deseadas en el móvil?
+~ cobros raros en la factura del móvil | servicios de terceros | sms premium
+= Pide gratis a tu operador que bloquee los servicios de terceros. Mira la factura cada mes y reclama enseguida por escrito lo que no sea tuyo.
+> Revisar la factura del móvil | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/drittanbietersperre-schutz-vor-ungewollten-abos-12613
+
+1108 Me han hackeado la cuenta, ¿qué hago?
+~ cuenta pirateada | alguien entró en mi correo | hackearon mi instagram | no puedo entrar me han cambiado la clave
+= Cambia enseguida la contraseña, también donde uses la misma. Activa la verificación en dos pasos y avisa a tus contactos. Si ya no puedes entrar, usa la ayuda del proveedor.
+> Cambiar contraseñas | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/erste-hilfe-bei-gehackten-onlinekonten-63228
+
+1109 He recibido un mensaje de «Hola mamá», ¿qué es?
+~ mi hijo me escribe desde otro número | estafa del hijo en apuros | mamá se me ha roto el móvil
+= Es casi seguro una estafa. No envíes dinero y llama a tu hijo al número de siempre. Bloquea al remitente y ve a la policía si ya has pagado.
+> Avisar a la familia de la estafa | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/hallo-mama-hallo-papa-betrugsversuche-ueber-whatsapp-und-sms-72910
+
+1110 ¿Cómo vendo con seguridad en anuncios de segunda mano?
+~ vender en wallapop | vender cosas usadas | estafa al vender por internet
+= Escribe solo en el chat de la plataforma y no abras enlaces de pago que te manden. Nunca des datos de tu tarjeta para cobrar. Lo más seguro es recoger y pagar en mano.
+> Revisar el anuncio | i3
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/betrug-mit-kleinanzeigen-diese-maschen-sollten-sie-kennen-110389
+
+1111 Mi paquete no ha llegado, ¿qué hago?
+~ pedido no entregado | pone entregado y no lo tengo | paquete perdido
+= Escribe al vendedor, no a la mensajería. En compras online él tiene el riesgo hasta que el paquete está en tus manos. Dale un plazo para reponerlo o devolver el dinero.
+> Preguntar al vendedor por el paquete | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083
+
+1112 ¿Puedo devolver algo sin la caja original?
+~ devolver sin embalaje | tiré la caja y quiero devolverlo | devolución de compra online
+= Sí, en compras online puedes devolverlo también sin la caja original. Embálalo bien para que llegue entero.
+> Devolver el paquete | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/muss-ich-online-bestellte-ware-in-der-originalverpackung-zurueckschicken-28096
+
+1205 ¿Cómo hago más rápido mi móvil viejo?
+~ el móvil va lento | teléfono lento | acelerar el móvil
+= Libera al menos el diez por ciento de la memoria, borra apps sin usar y reinicia. Luego instala las actualizaciones. Si no ayuda, haz copia y restablécelo de fábrica.
+> Ordenar el móvil | m3
+# Tipp
+
+1206 ¿Cómo cambio el tono de llamada?
+~ poner otra melodía | sonido del móvil | canción cuando me llaman
+= En los ajustes, en «Sonidos», está «Tono de llamada». Para una persona concreta, en contactos con «Editar».
+> Cambiar el tono | i1
+# Tipp
+
+1207 ¿Cómo hago más grande la letra del móvil?
+~ no veo bien las letras del móvil | texto más grande | letra pequeña en el teléfono
+= En los ajustes, en «Pantalla» y luego «Tamaño del texto». Mueve la barra a la derecha hasta que leas bien.
+> Ajustar el tamaño de letra | i1
+# Tipp
+
+1208 ¿Cómo pongo una alarma en el móvil?
+~ despertador | que me despierte el móvil | poner el despertador a las siete
+= Abre la app «Reloj», toca «Alarma» y luego el más. Casi siempre suena aunque el móvil esté en silencio. Mira antes el volumen.
+> Poner la alarma | d1
+# Tipp
+
+1209 ¿Cómo escribo un mensaje en WhatsApp?
+~ mandar un whatsapp | nota de voz | borrar un mensaje de whatsapp
+= Abre un chat, escribe abajo y pulsa la flecha. El micrófono graba un audio. Para borrar, mantén pulsado el mensaje y elige «Eliminar para todos».
+> Escribir a la familia por WhatsApp | i1
+# Tipp
+
+1210 ¿Cómo guardo mis chats de WhatsApp?
+~ copia de seguridad de whatsapp | pasar whatsapp al móvil nuevo | no perder las conversaciones
+= En WhatsApp, en «Ajustes», «Chats» y «Copia de seguridad». Hazla antes de cambiar de móvil y entra en el nuevo con el mismo número.
+> Guardar los chats de WhatsApp | m1
+# Tipp
+
+1211 ¿Cómo bloqueo un número?
+~ llamadas molestas | bloquear a alguien | no quiero que me llame | desbloquear un contacto
+= Abre la lista de llamadas, toca el número y elige «Bloquear». En WhatsApp se hace en el chat, arriba en el nombre. En el mismo sitio lo deshaces.
+> Revisar números bloqueados | m6
+# Tipp
+
+1212 ¿Cómo conecto el móvil al televisor?
+~ ver el móvil en la tele | duplicar pantalla | pasar fotos a la tele | chromecast
+= Los dos deben estar en el mismo wifi. Baja los ajustes rápidos del móvil y toca «Duplicar pantalla» o «Smart View», luego elige el televisor. Si no, ayuda un cable HDMI.
+> Comprar un cable HDMI | i3
+# Tipp
+
+1213 ¿Qué hago si la tele no tiene imagen?
+~ la televisión no se ve | pantalla negra en la tele | sin señal | el mando no funciona
+= Desenchúfala un minuto y enciéndela otra vez. Revisa la entrada elegida, por ejemplo HDMI 1, y los cables. Si no responde el mando, cambia las pilas.
+> Comprar pilas para el mando | i1
+# Tipp
+
+1214 ¿Cómo hago un PDF?
+~ crear un pdf | convertir a pdf | guardar como pdf | pasar word a pdf
+= Abre el archivo o la foto, elige «Imprimir» y como impresora «Guardar como PDF». En Word, con «Guardar como».
+> Guardar el documento en PDF | i1
+# Tipp
+
+1215 ¿Cómo copio y pego texto?
+~ copiar y pegar | control c control v | copiar texto en el móvil
+= En el ordenador marcas el texto, copias con Ctrl y C y pegas con Ctrl y V. En el móvil mantén pulsada una palabra y toca «Copiar», luego pulsa largo en el campo nuevo y «Pegar».
+> Copiar texto | i0
+# Tipp
+
+1720 ¿Qué es la inteligencia artificial?
+~ ia qué es | chatgpt | cómo funciona la ia
+= Programas que aprenden de muchísimos ejemplos, por ejemplo a escribir textos o reconocer imágenes. Suenan muy seguros, pero se pueden equivocar. Comprueba lo importante y no des datos privados.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz
+
+1721 ¿Qué es la nube?
+~ almacenamiento en la nube | icloud y google drive | guardar en la nube es seguro
+= Espacio en internet, tus archivos están en ordenadores del proveedor. Entras desde cualquier dispositivo y no pierdes nada si se rompe el móvil. Protégela con contraseña fuerte y segundo factor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cloud_Computing
+
+1722 ¿Qué es una VPN?
+~ vpn para qué sirve | wifi público seguro | navegar protegido
+= Un túnel protegido para tus datos en internet. Sirve en un wifi abierto, por ejemplo en un café, o para trabajar desde casa. Las gratuitas a menudo venden tus datos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtual_Private_Network
+
+1723 ¿Qué son las cookies?
+~ aceptar cookies | rechazar cookies | aviso de cookies en las webs
+= Pequeños archivos que una web guarda en tu navegador, por ejemplo para el carrito o la publicidad. Pulsa tranquilamente «Rechazar» o «Solo necesarias». Se borran en los ajustes del navegador.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/HTTP-Cookie
+
+1724 ¿Qué significa 5G?
+~ diferencia 4g y 5g | lte | internet móvil rápido
+= La quinta generación de telefonía móvil, más rápida que el 4G, que también se llama LTE. Necesitas un móvil y una tarifa compatibles y cobertura en tu zona.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/5G
+
+1725 ¿Cuánta velocidad de internet necesito?
+~ megas para casa | internet para ver películas | cuántos megas contrato
+= Para una persona suelen bastar 50 Mbit por segundo, para una familia que ve series son cómodos 100 o más. Para una película en 4K se calculan unos 25. Haz primero una prueba junto al router.
+> -
+# Tipp
+
+1726 ¿Cómo preparo un móvil para personas mayores?
+~ móvil para la abuela | teléfono fácil para mis padres | simplificar el móvil
+= Letra grande, tono alto y solo las apps más importantes en la primera pantalla. Pon favoritos con foto y contactos de emergencia. Escribe los tres pasos más importantes en un papel.
+> -
+# Tipp
+
+1727 ¿Cómo pongo un contacto de emergencia en el móvil?
+~ datos médicos en el móvil | ficha médica | a quién llamar en caso de accidente
+= En el iPhone en la app «Salud», en «Datos médicos», en Android en los ajustes, en «Seguridad y emergencias». Así los ven quienes te ayuden aunque el móvil esté bloqueado.
+> Poner el contacto de emergencia | i1
+# Tipp

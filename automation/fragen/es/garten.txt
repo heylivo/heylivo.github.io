@@ -1,0 +1,545 @@
+123 ¿Cada cuánto se riegan las plantas de interior?
+~ regar las plantas de casa | cuánta agua necesitan mis plantas | tierra seca en la maceta
+= Muchas, más o menos una vez por semana. Mete el dedo en la tierra: si arriba está seca, riega.
+> Regar las plantas | d7
+# Tipp
+
+124 ¿Cuándo se podan los rosales?
+~ podar rosas | cortar el rosal
+= En primavera, cuando florece la forsitia. Corta en diagonal, justo por encima de una yema.
+> Podar los rosales | y03-20
+# Leinetal24 | https://www.leinetal24.de/leben/wohnen/gehoelze-rueckschnitt-fruehjahr-rosen-lavendel-kraeuter-straeucher-sommerflieder-april-fuenf-zr-92183832.html
+
+125 ¿Cuándo se plantan los tomates fuera?
+~ plantar tomateras | tomates en el huerto | sacar los tomates al balcón
+= En Alemania no antes de mediados de mayo, en zonas cálidas mucho antes. Los tomates no aguantan las heladas.
+> Plantar los tomates | y05-16
+# Heidelberg24 | https://www.heidelberg24.de/ratgeber/die-eisheiligen-2026-abhaerten-tomaten-pflanzen-wann-koennen-sie-ins-freie-zr-94274885.html
+
+126 ¿Cuándo se plantan los bulbos de tulipán?
+~ plantar tulipanes | enterrar bulbos | a qué profundidad van los bulbos
+= De septiembre a noviembre, más o menos al doble de profundidad de lo que mide el bulbo.
+> Plantar tulipanes | y10-01
+# Gartenjournal | https://www.gartenjournal.net/tulpen-pflanzen
+
+127 ¿Cada cuánto se trasplantan las plantas de interior?
+~ cambiar de maceta | planta en maceta pequeña | las raíces salen de la maceta
+= Cada dos años más o menos, mejor en primavera. Usa una maceta un poco más grande.
+> Trasplantar las plantas | m24
+# Tipp
+
+263 ¿Cada cuánto se corta el césped?
+~ cortar la hierba | segar el jardín | césped muy alto
+= De primavera a otoño, una vez por semana más o menos. No cortes nunca más de un tercio de la altura.
+> Cortar el césped | d7
+# Gartenjournal | https://www.gartenjournal.net/rasen-maehen
+
+264 ¿Cuándo se abona el césped?
+~ abono para el césped | fertilizar la hierba
+= La primera vez en primavera, luego en verano y en otoño. Después riega bien.
+> Abonar el césped | y04-10
+# Tipp
+
+265 ¿Cuándo se escarifica el césped?
+~ escarificar | airear el césped | quitar la hierba muerta del césped
+= Mejor en abril o mayo, cuando el césped crece y el suelo está seco.
+> Escarificar el césped | y04-20
+# Gartenjournal | https://www.gartenjournal.net/gartenarbeit-april
+
+266 ¿Cuándo se podan los árboles frutales?
+~ podar el manzano | podar un cerezo | podar el peral
+= Manzano y peral casi siempre al final del invierno, en días sin helada. Los cerezos, mejor en verano después de la cosecha.
+> Podar los frutales | y02-15
+# Gartenjournal | https://www.gartenjournal.net/obstbaeume-schneiden
+
+267 ¿Cuándo se poda la lavanda?
+~ podar lavanda | cortar el espliego
+= Fuerte en primavera y un poco después de la flor en verano. No cortes en la madera vieja.
+> Podar la lavanda | y03-25
+# Gartenjournal | https://www.gartenjournal.net/lavendel-schneiden
+
+268 ¿Cuándo se podan las hortensias?
+~ podar hortensias | cortar las flores secas de la hortensia
+= En primavera. En las hortensias comunes quita solo las flores viejas, las paniculadas y las arborescentes se pueden cortar mucho.
+> Podar las hortensias | y03-10
+# Gartenjournal | https://www.gartenjournal.net/hortensien-schneiden
+
+269 ¿Cuándo se plantan las patatas?
+~ sembrar patatas | patatas en el huerto | plantar papas
+= Más o menos desde mediados de abril, cuando el suelo tiene al menos 7 grados. En zonas cálidas, antes.
+> Plantar patatas | y04-15
+# Tipp
+
+270 ¿Cuándo se siembran la lechuga y los rábanos?
+~ sembrar lechugas | sembrar rabanitos | lechuga en el huerto
+= Fuera desde marzo o abril. Siembra otra vez cada dos o tres semanas y cosecharás sin parar.
+> Sembrar más rábanos | d21
+# Tipp
+
+271 ¿Cuándo se hace el semillero de tomates?
+~ sembrar tomates en casa | semillas de tomate | semillero en la ventana
+= Desde finales de febrero hasta finales de marzo, en una ventana con luz y calor.
+> Semillero de tomates | y03-05
+# Gartenjournal | https://www.gartenjournal.net/tomaten-vorziehen
+
+272 ¿Cada cuánto se riegan los tomates?
+~ regar las tomateras | agua para los tomates
+= En días cálidos, cada día, mejor por la mañana y solo en la tierra. Las hojas mojadas enferman.
+> Regar los tomates | d1
+# Gartenjournal | https://www.gartenjournal.net/tomaten-giessen
+
+273 ¿Cada cuánto se riegan las orquídeas?
+~ regar una orquídea | agua para la orquídea | sumergir la orquídea
+= Más o menos una vez por semana: sumérgela y deja que escurra bien. No debe quedar agua en la maceta.
+> Regar las orquídeas | d7
+# Utopia | https://utopia.de/ratgeber/orchideen-nicht-zu-oft-giessen-diese-haeufigkeit-ist-ideal_558766/
+
+274 ¿Cada cuánto se abonan las plantas de interior?
+~ abono para plantas de casa | fertilizante para macetas
+= De marzo a septiembre, cada una o dos semanas, en invierno casi nada o nada.
+> Abonar las plantas | d14
+# Tipp
+
+275 ¿Cuándo preparo el jardín para el invierno?
+~ jardín en invierno | proteger el jardín del frío | cerrar el agua de fuera
+= En octubre o noviembre. Corta el agua de fuera, protege las macetas y mete dentro las plantas delicadas.
+> Preparar el jardín para el invierno | y10-25
+# Tipp
+
+276 ¿Cuándo meto dentro las plantas en maceta?
+~ guardar las macetas en invierno | proteger las plantas de la helada | plantas de la terraza con frío
+= Antes de la primera helada, a menudo en octubre. Para la mayoría va bien un sitio claro y fresco.
+> Meter las macetas | y10-10
+# Gartenjournal | https://www.gartenjournal.net/kuebelpflanzen-ueberwintern
+
+277 ¿Cómo quito los pulgones?
+~ pulgones en las rosas | bichitos verdes en la planta | eliminar pulgón
+= Échalos con un chorro de agua o usa una solución suave de agua y jabón potásico. Repite a los pocos días.
+> Tratar otra vez los pulgones | i4
+# Tipp
+
+415 ¿Cuándo se cosechan las patatas?
+~ recoger patatas | sacar las patatas de la tierra
+= Las tempranas desde junio, las tardías de agosto a octubre. Para guardarlas espera unas dos semanas, hasta que la mata esté del todo seca.
+> Cosechar patatas | y08-25
+# Tipp
+
+416 ¿Cuándo se cosechan los tomates?
+~ recoger tomates | tomates verdes que no maduran | madurar tomates en casa
+= De julio a octubre más o menos, cuando tienen todo su color y ceden un poco. Los verdes maduran dentro, al lado de una manzana.
+> Cosechar tomates | d2
+# Tipp
+
+417 ¿Cuándo se plantan las fresas?
+~ plantar fresas | fresas en el balcón | plantar frutillas
+= Mejor en julio y agosto, así dan mucho al año siguiente. En primavera también se puede, pero la primera cosecha es menor.
+> Plantar fresas | y08-01
+# Tipp
+
+418 ¿Cuándo se siembran las zanahorias?
+~ sembrar zanahorias | zanahorias en el huerto
+= De marzo a junio, directamente en el huerto. Las primeras hojas a menudo tardan tres o cuatro semanas.
+> Sembrar zanahorias | y04-01
+# Tipp
+
+419 ¿Cuándo se plantan los pepinos?
+~ sembrar pepinos | pepinos en el huerto
+= Fuera a mediados de mayo, porque necesitan calor. Dentro puedes sembrarlos desde abril.
+> Plantar pepinos | y05-18
+# Tipp
+
+420 ¿Cuándo se plantan los calabacines?
+~ sembrar calabacín | calabacines en el huerto
+= Fuera desde mediados de mayo, en semillero dentro desde abril. Con una o dos plantas basta para una familia.
+> Plantar calabacines | y05-18
+# Tipp
+
+421 ¿Cuándo se plantan los pimientos?
+~ sembrar pimientos | pimientos en maceta
+= Fuera desde mediados de mayo. El semillero hazlo ya desde febrero, porque crecen despacio.
+> Semillero de pimientos | y02-15
+# Tipp
+
+422 ¿Cuándo se plantan las cebollas?
+~ plantar cebollas | cebollas en el huerto
+= Los bulbitos, de marzo a abril. La punta asoma un poquito de la tierra.
+> Plantar cebollas | y03-25
+# Tipp
+
+423 ¿Cuándo se planta el ajo?
+~ plantar ajos | sembrar dientes de ajo
+= Mejor en octubre, así las cabezas salen más grandes. En febrero o marzo también se puede.
+> Plantar ajo | y10-10
+# Tipp
+
+424 ¿Cuándo se siembra el césped?
+~ sembrar hierba | poner césped nuevo | semillas de césped
+= Mejor de abril a mayo o en septiembre. Mantén la tierra húmeda tres semanas.
+> Sembrar césped | y09-01
+# Tipp
+
+425 ¿Cada cuánto se riega el césped?
+~ regar el césped | la hierba se pone amarilla | césped seco
+= Si no llueve, una o dos veces por semana, pero mucho. Temprano por la mañana se evapora menos.
+> Regar el césped | d4
+# Tipp
+
+426 ¿A qué hora se riega el jardín?
+~ mejor hora para regar | regar por la mañana o por la noche | regar el huerto
+= Mejor temprano por la mañana. Riega menos veces pero mucho, directo a las raíces.
+> Regar el jardín | d2
+# Tipp
+
+427 ¿Cada cuánto se riegan las plantas del balcón?
+~ regar el balcón | macetas de la terraza en verano | jardineras secas
+= En verano casi cada día, con mucho calor por la mañana y por la noche. Si dudas, mete el dedo en la tierra.
+> Regar el balcón | d1
+# Tipp
+
+428 ¿Cuándo se planta el balcón?
+~ flores para el balcón | poner plantas en el balcón | jardineras en primavera
+= Cuando ya no hiela, en Alemania a mediados de mayo. Pensamientos y prímulas pueden salir ya desde marzo.
+> Plantar el balcón | y05-16
+# Tipp
+
+429 ¿Cómo hago compost?
+~ compostar | compostera | restos de verdura para abono
+= Mezcla material húmedo, como restos de verdura, con seco, como hojas y ramitas. Nada de carne ni comida cocinada. Está listo en un año más o menos.
+> Remover el compost | m6
+# Tipp
+
+430 ¿Qué ayuda contra los caracoles y babosas del jardín?
+~ babosas en el huerto | caracoles se comen la lechuga | eliminar babosas
+= Recógelos por la noche, riega por la mañana y no por la noche y protege las plantas jóvenes con una valla para caracoles.
+> Recoger caracoles | d1
+# Tipp
+
+431 ¿Qué ayuda contra los mosquitos de la tierra?
+~ mosquitas en las macetas | moscas pequeñas en la tierra de las plantas | bichitos que vuelan en mis plantas
+= Deja secar bien la tierra por arriba y echa una capa de arena. Las trampas amarillas con pegamento atrapan las mosquitas.
+> Mirar la tierra de las plantas | d7
+# Tipp
+
+432 ¿Por qué tiene hojas amarillas mi planta?
+~ hojas amarillas | la planta se pone amarilla
+= Casi siempre recibe demasiada agua. Deja secar la tierra, vacía el plato y ponla donde haya más luz.
+> Revisar las plantas | d7
+# Tipp
+
+433 ¿Cómo duran más las flores cortadas?
+~ ramo de flores en agua | flores frescas en el jarrón | las rosas se marchitan enseguida
+= Corta los tallos en diagonal y cambia el agua cada dos días. No pongas el jarrón junto a la fruta ni al sol.
+> Cambiar el agua de las flores | d2
+# Tipp
+
+434 ¿Quién riega mis plantas en vacaciones?
+~ plantas solas en vacaciones | regar cuando no estoy
+= Pregunta a vecinos o amigos. Para una o dos semanas ayudan también conos de barro con una botella de agua y un sitio sin sol directo.
+> Dejar listas las plantas antes del viaje | l2
+# Tipp
+
+435 ¿Cuándo preparo el estanque para el invierno?
+~ estanque en invierno | peces del estanque con hielo
+= En octubre o noviembre. Quita las hojas, guarda la bomba y, si hay peces, pon en el agua un flotador contra el hielo.
+> Preparar el estanque para el invierno | y10-20
+# Tipp
+
+436 ¿Cómo cuido un árbol de Navidad?
+~ el abeto pierde agujas | regar el árbol de navidad | árbol natural de navidad
+= Corta un poco el tronco por abajo y dale agua cada día, el primer día mucha. No lo pongas junto al radiador.
+> Regar el árbol de Navidad | d1
+# Tipp
+
+437 ¿Cuándo se compra el árbol de Navidad?
+~ comprar un abeto | comprar árbol navideño
+= Una o dos semanas antes de Nochebuena. Hasta montarlo, aguanta más fresco fuera y dentro de la red.
+> Comprar el árbol de Navidad | y12-12
+# Tipp
+
+438 ¿Cuándo se quita el árbol de Navidad?
+~ desmontar el árbol | tirar el árbol de navidad | quitar los adornos navideños
+= Muchos lo quitan después del 6 de enero. El día de recogida te lo dice tu ayuntamiento. Quita antes todos los adornos.
+> Quitar el árbol de Navidad | y01-07
+# Tipp
+
+572 ¿Cómo multiplico plantas con esquejes?
+~ sacar un esqueje | reproducir una planta | esqueje en agua
+= Corta un brote sano en diagonal debajo de un nudo y quita las hojas de abajo. Ponlo en agua o en tierra húmeda en un sitio con luz.
+> Plantar los esquejes | i28
+# Tipp
+
+573 ¿Cada cuánto se riegan los cactus?
+~ regar un cactus | agua para el cactus | mi cactus está blando
+= En verano cada dos o tres semanas, cuando la tierra esté del todo seca. En invierno, casi nada. Demasiada agua los pudre.
+> Regar los cactus | d21
+# Tipp
+
+574 ¿Cada cuánto se riega una monstera?
+~ cuidar una monstera | costilla de adán riego
+= Más o menos una vez por semana, cuando los primeros centímetros de tierra estén secos. Le gusta la luz, pero sin sol fuerte.
+> Regar la monstera | d7
+# Tipp
+
+575 ¿Cómo cuido una orquídea después de la flor?
+~ la orquídea ya no tiene flores | cortar el tallo de la orquídea | que la orquídea vuelva a florecer
+= Corta el tallo por encima del segundo o tercer nudo mientras esté verde. Los tallos secos se quitan enteros. Ponla con luz y sin demasiado calor.
+> Regar la orquídea | d7
+# Tipp
+
+576 ¿Cómo cuido una flor de Pascua?
+~ poinsettia | la flor de pascua pierde las hojas | regar la flor de pascua
+= Ponla con luz y sin corrientes de aire y riega solo cuando la tierra esté seca. Que no quede agua en el macetero.
+> Regar la flor de Pascua | d4
+# Tipp
+
+577 ¿Cómo cuido la albahaca del supermercado?
+~ la albahaca se muere | albahaca en maceta | regar la albahaca
+= Divide la planta en dos o tres macetas pequeñas y ponlas con luz y calor. Riega por abajo y corta puntas enteras en vez de hojas sueltas.
+> Regar la albahaca | d2
+# Tipp
+
+578 ¿Qué plantas necesitan poca luz?
+~ planta para una habitación oscura | plantas para el baño sin sol | planta de sombra interior
+= Sansevieria, zamioculca, espatifilo, potos y aspidistra viven con poca luz. Sin nada de luz natural no crece ninguna.
+> Regar las plantas | d7
+# Tipp
+
+579 ¿Qué plantas de interior son fáciles de cuidar?
+~ plantas resistentes | se me mueren todas las plantas | planta para principiantes
+= Sansevieria, zamioculca, cinta y potos perdonan casi todo. A menudo basta regar cada una o dos semanas.
+> Regar las plantas | d14
+# Tipp
+
+580 ¿Por qué se le caen las hojas a mi planta?
+~ planta mustia | hojas caídas | planta triste
+= Toca la tierra con el dedo. Si está seca, pon la maceta un rato en agua. Si está mojada, fue demasiada: pásala a tierra nueva y seca.
+> Revisar la planta | i2
+# Tipp
+
+581 ¿Por qué tiene mi planta las puntas marrones?
+~ puntas secas de las hojas | hojas marrones | bordes secos en la planta
+= A menudo el aire es muy seco o faltó agua, a veces sobra abono. Pulverízala de vez en cuando y riega con más regularidad.
+> Pulverizar las plantas | d7
+# Tipp
+
+582 ¿Qué ayuda contra la araña roja?
+~ ácaros en las plantas | telarañas finas en la planta
+= Dúchala bien, también por debajo de las hojas, y métela unos días en una bolsa transparente. A la araña roja no le gusta el aire húmedo.
+> Revisar la planta | i7
+# Tipp
+
+583 ¿Qué ayuda contra las cochinillas de las plantas?
+~ cochinilla | bultitos marrones en el tallo | hojas pegajosas en la planta
+= Separa la planta, quita los bichos con un bastoncillo mojado en alcohol y repítelo cada semana.
+> Revisar la planta | i7
+# Tipp
+
+585 ¿Qué ayuda contra el musgo en el césped?
+~ musgo en el jardín | césped lleno de musgo
+= Escarifica en primavera, abona y resiembra las calvas. No cortes demasiado corto y echa cal solo si el suelo es muy ácido.
+> Escarificar el césped | y04-15
+# Tipp
+
+587 ¿Cuándo florecen los tulipanes?
+~ época de los tulipanes | cuándo salen los narcisos | flores de primavera
+= Los tulipanes casi siempre de abril a mayo, los crocos desde febrero o marzo y los narcisos de marzo a abril.
+> Plantar bulbos de tulipán | y10-01
+# Tipp
+
+588 ¿Cuándo es la temporada de fresas?
+~ época de fresas | cuándo hay fresas
+= En Alemania casi siempre de mediados de mayo a finales de julio. En el sur empieza bastante antes.
+> Recoger fresas | y05-20
+# Tipp
+
+589 ¿Cuándo es la temporada de espárragos?
+~ época de espárragos | espárragos frescos cuándo
+= En Alemania, de mediados de abril al 24 de junio, día de San Juan. En el sur empieza antes.
+> Comprar espárragos | y04-20
+# Tipp
+
+590 ¿Cuándo es la temporada de cerezas?
+~ época de cerezas | cuándo maduran las cerezas
+= En Alemania hay cerezas maduras de junio a principios de agosto. Los cerezos florecen allí en abril y mayo. En el sur, todo antes.
+> Recoger cerezas | y06-15
+# Tipp
+
+591 ¿Cuándo es la temporada de setas?
+~ época de setas | ir a buscar setas | recoger hongos en el bosque
+= Sobre todo de agosto a octubre, después de la lluvia y con temperaturas suaves. Come solo setas que conozcas con seguridad o que haya revisado un experto.
+> Buscar setas | y09-01
+# Wikipedia | https://de.wikipedia.org/wiki/Pilzberater
+
+592 ¿Cuándo es la temporada de calabazas?
+~ cosechar calabazas | calabaza madura cómo saberlo
+= Se cosechan desde finales de agosto hasta la primera helada. Está madura si el rabo parece madera y suena hueca al golpearla.
+> Cosechar calabazas | y09-15
+# Tipp
+
+593 ¿Cuándo se cosechan las manzanas?
+~ recoger manzanas | época de manzanas | manzana madura en el árbol
+= Según la variedad, de agosto a octubre. Una manzana madura se suelta fácil con un giro. Guárdalas en fresco y lejos de otra fruta.
+> Recoger manzanas | y09-15
+# Tipp
+
+594 ¿Cuándo se podan las frambuesas?
+~ podar frambuesos | cortar las cañas de frambuesa
+= En las de verano corta a ras de suelo las cañas que ya dieron fruto, justo después de la cosecha. Las de otoño se cortan enteras al final del invierno.
+> Podar los frambuesos | y02-20
+# Tipp
+
+595 ¿Cuándo se planta un árbol?
+~ plantar un árbol en el jardín | mejor época para plantar árboles
+= Mejor en otoño, de octubre a la primera helada. Los que vienen en maceta van casi todo el año si riegas bien.
+> Plantar un árbol | y10-15
+# Tipp
+
+596 ¿Cómo preparo un bancal elevado?
+~ mesa de cultivo | llenar un bancal | huerto elevado
+= Abajo ramas gruesas, luego hojas y restos verdes, encima compost a medio hacer y arriba unos 20 centímetros de tierra. Mejor en otoño o en primavera.
+> Llenar el bancal | y03-15
+# Tipp
+
+597 ¿Qué verduras crecen en el balcón?
+~ huerto en el balcón | huerto urbano | verduras en macetas
+= Lechuga de corte, rábanos, hierbas, fresas, tomates bajos y pimientos crecen bien en macetas. Necesitan sol, recipientes grandes y agua cada día en verano.
+> Plantar el balcón | y05-15
+# Tipp
+
+598 ¿Qué se planta en otoño?
+~ plantas de otoño | qué siembro en octubre | flores para el otoño
+= Bulbos como tulipanes y crocos, además árboles, arbustos, ajo y plantas vivaces. Para el balcón van bien brezo, ásteres y ciclámenes.
+> Plantar bulbos | y10-01
+# Tipp
+
+599 ¿Qué puedo sembrar en marzo?
+~ sembrar en primavera | huerto en marzo | qué se siembra ahora en el huerto
+= Dentro, tomates, pimientos y berenjenas. Fuera, zanahorias, rábanos, espinacas, guisantes y cebollas en cuanto el suelo no esté helado.
+> Sembrar verduras | y03-10
+# Tipp
+
+600 ¿Cuándo pasan los Santos de Hielo?
+~ santos de hielo | últimas heladas de mayo | peligro de helada en primavera
+= Los Santos de Hielo van del 11 al 15 de mayo. Después las heladas de noche son raras y lo delicado puede salir fuera.
+> Plantar el balcón | y05-16
+# Tipp
+
+601 ¿Cómo abono con posos de café?
+~ posos de café para plantas | café en las macetas | abono casero
+= Sécalos bien, porque si no se enmohecen, y mezcla un poco con la tierra. Les gusta a rosales, hortensias y tomates. En plantas de interior, muy poco.
+> Abonar las plantas | m1
+# Tipp
+
+602 ¿Cómo paso los geranios el invierno?
+~ geranios en invierno | guardar geranios | proteger los geranios del frío
+= Mételos antes de la primera helada, recórtalos y ponlos con luz y en fresco, a unos 5 a 10 grados. Riega muy poco.
+> Meter los geranios | y10-10
+# Tipp
+
+603 ¿Cómo alejo a los gatos del huerto?
+~ gatos en mi jardín | el gato hace sus cosas en las flores | ahuyentar gatos
+= Cubre la tierra libre con corteza, piñas o plantas tupidas y mantenla húmeda. A muchos gatos no les gustan la lavanda ni la ruda.
+> Cubrir el huerto | i7
+# Tipp
+
+1195 ¿Cómo cuido un aloe vera?
+~ regar el aloe vera | aloe con hojas blandas | sábila
+= Ponlo con mucha luz y riega solo cuando la tierra esté del todo seca, en invierno basta una vez al mes. Hojas blandas y marrones suelen ser exceso de agua.
+> Regar el aloe vera | i21
+# Tipp
+
+1196 ¿Cómo cuido una yuca?
+~ yuca de interior | palmera con hojas amarillas | regar la yuca
+= Necesita mucha luz y poca agua: riega cuando la tierra de arriba esté seca. Hojas amarillas abajo son normales, muchas vienen de demasiada agua.
+> Regar la yuca | i10
+# Tipp
+
+1197 ¿Cómo cuido un espatifilo?
+~ espatifilo hojas caídas | regar el lirio de la paz | cuna de moisés
+= Mantén la tierra un poco húmeda y ponlo con luz, pero sin sol directo. Si se le caen las hojas tiene sed, y tras regarlo se levanta pronto.
+> Regar el espatifilo | i5
+# Tipp
+
+1198 ¿Cómo cuido un bonsái?
+~ regar un bonsai | podar un bonsai | mi bonsai se seca
+= Riégalo en cuanto se seque la superficie, mejor sumergiendo un momento la bandeja. Necesita mucha luz. Recorta los brotes nuevos a dos hojas con regularidad.
+> Regar el bonsái | i2
+# Tipp
+
+1199 ¿Cómo cuido un ciclamen?
+~ ciclamen mustio | regar el ciclamen | violeta de los alpes
+= Ponlo con luz y en fresco, mejor a unos 15 grados. Echa el agua en el plato, no sobre el bulbo, y tira la que sobre a la media hora.
+> Regar el ciclamen | i3
+# Tipp
+
+1200 ¿Cómo cuido un cactus en invierno?
+~ cactus en invierno | cactus de navidad | regar el cactus con frío
+= Ponlo con luz y en fresco y no lo riegues casi nada de noviembre a febrero. El cactus de Navidad es distinto: en flor necesita algo de agua con regularidad.
+> Volver a regar el cactus | y03-01
+# Tipp
+
+1201 ¿Cuándo se podan los arbustos?
+~ podar setos | recortar el seto | podar las lilas
+= Los que florecen pronto, como forsitia y lila, justo tras la flor, los de verano en febrero o marzo. En Alemania las podas fuertes están prohibidas de marzo a septiembre por los nidos.
+> Podar los arbustos | y02-20
+# Tipp
+
+1202 ¿Cuándo se plantan los girasoles?
+~ sembrar girasoles | pipas de girasol plantar
+= Desde mediados de abril hasta mayo directamente en la tierra, a unos tres centímetros y en un sitio con sol. Protege las plantitas de los caracoles.
+> Sembrar girasoles | y04-20
+# Tipp
+
+1203 ¿Cuándo se plantan las hierbas aromáticas?
+~ plantar perejil | sembrar hierbas de cocina | romero y tomillo en maceta
+= Las resistentes, como cebollino, perejil y tomillo, desde marzo o abril, la albahaca solo desde mediados de mayo. En una ventana con luz, todo el año.
+> Plantar hierbas | y04-10
+# Tipp
+
+1204 ¿Cómo mantengo húmedas las plantas en vacaciones?
+~ riego automático casero | botella de agua en la maceta | que no se sequen las plantas
+= Quítalas del sol y riega bien justo antes. Una botella llena boca abajo en la tierra o un hilo de algodón desde un cubo de agua las mantiene húmedas una semana más o menos.
+> Regar las plantas antes del viaje | l1
+# Tipp
+
+1980 ¿Cómo cuido un rosal en maceta?
+~ rosal en el balcón | rosas en maceta | mi rosal no da flores
+= Maceta honda de al menos 40 centímetros, sol y riego regular, nunca sobre las hojas. Abona de abril a julio. Corta las flores pasadas y saldrán nuevas.
+> Abonar el rosal | m1
+# Tipp
+
+1981 ¿Cómo cuido un olivo en maceta?
+~ olivo en el balcón | regar un olivo | olivo pierde hojas
+= Todo el sol posible y riega cuando la tierra esté seca. En invierno con luz y en fresco, a 5 a 10 grados. Pódalo en primavera, antes de que brote.
+> Meter el olivo | y10-20
+# Tipp
+
+1982 ¿Cómo cuido un limonero?
+~ limonero en maceta | limonero hojas amarillas | abono para el limonero
+= Mucho sol, agua con poca cal y abono para cítricos cada semana de abril a septiembre. En invierno con luz, a unos 5 a 12 grados. Las hojas amarillas suelen indicar falta de hierro.
+> Abonar el limonero | d7
+# Tipp
+
+1983 ¿Cómo cuido una hortensia?
+~ la hortensia no florece | hortensia azul | regar la hortensia
+= Media sombra, tierra ácida y mucha agua, mejor de lluvia. Si no florece, casi siempre se podó demasiado. Se vuelve azul con alumbre de la tienda de jardinería.
+> Regar la hortensia | d2
+# Tipp
+
+1984 ¿Cómo cultivo guindillas?
+~ plantar chiles | sembrar guindilla | pimiento picante en maceta
+= Siembra dentro desde febrero a 25 grados. Desde mediados de mayo pueden salir, con sol y protegidas. Recógelas cuando tengan su color y ponte guantes al cortarlas.
+> Sembrar guindillas | y02-10
+# Tipp
+
+1985 ¿Qué flores son buenas para las abejas?
+~ ayudar a las abejas | flores para abejas y mariposas | jardín para insectos
+= Lavanda, girasol, aciano, salvia, tomillo y crocos en primavera. Elige flores sencillas, solo ahí encuentran néctar. No eches venenos y pon un plato llano de agua con piedras.
+> Sembrar flores | y04-15
+# Tipp
+
+1986 ¿Qué hago en enero en el jardín?
+~ jardín en enero | huerto en enero | trabajos de jardín en invierno
+= Da de comer a los pájaros, sacude la nieve pesada de las ramas y riega de vez en cuando las macetas guardadas. Pide semillas, revisa la verdura almacenada y planea el huerto.
+> Pedir semillas | y01-15
+# Tipp

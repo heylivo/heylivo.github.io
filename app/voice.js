@@ -1323,12 +1323,15 @@ function cleanTitle(s, L) {
   return capitalize(s);
 }
 
+// "Hund impfen" ist nicht die Tetanus-Vorlage, sondern eine eigene Erinnerung
+var TETANUS = /t[eé]tan|τέτανο|τετανικ|t[ęe]ż/;
+var ANIMAL = / (?:hund|katze|kater|welpe|kaninchen|dogs?|cats?|puppy|kitten|rabbit|can[ei]|gatt[oiae]|cucciol|coniglio|σκύλο|σκυλ|γάτα|γατ|κουτάβι|κουνέλι|perr[oa]|gat[oa]|cachorr|conejo|chien|chat(?:te|on)?s? |chiot|lapin|hond|kat(?:ten)? |poes|puppy|konijn|cão|cães|cadela|coelho|köpe|kedi|tavşan|ps[aiy] |psu |pies |kot[aiy]? |szczeni|królik)/;
 function detectTemplate(text, L) {
   L = L || lexFor();
   var low = " " + lowerOf(prepare(text, L), L) + " ";
   for (var i = 0; i < L.keywords.length; i++) {
     for (var j = 0; j < L.keywords[i][1].length; j++) {
-      if (low.indexOf(L.keywords[i][1][j]) >= 0) return L.keywords[i][0];
+      if (low.indexOf(L.keywords[i][1][j]) >= 0) return L.keywords[i][0] === "tetanus" && !TETANUS.test(low) && ANIMAL.test(low) ? "eigene" : L.keywords[i][0];
     }
   }
   return "eigene";

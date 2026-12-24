@@ -1,0 +1,527 @@
+118 ¿Cada cuánto se miden los zapatos de los niños?
+~ talla de zapatos niño | zapatos pequeños al niño | medir el pie del niño
+= En niños pequeños cada 2 o 3 meses. Delante debe sobrar algo más de un centímetro.
+> Medir los zapatos | m3
+# Tipp
+
+119 ¿Cuándo busco plaza de guardería?
+~ apuntar al niño a la guardería | plaza en la escuela infantil | lista de espera guardería
+= Lo antes posible, a menudo un año antes. Los plazos los fija tu ciudad o municipio.
+> Pedir plaza de guardería | i7
+# Tipp
+
+120 ¿Cuándo compro el material escolar?
+~ vuelta al cole | comprar mochila | libros y cuadernos del cole
+= Mejor 3 o 4 semanas antes de que empiece el curso. Entonces hay todavía mucho donde elegir.
+> Comprar el material escolar | l28
+# Tipp
+
+121 ¿Cada cuánto se ordenan los juguetes?
+~ demasiados juguetes | regalar juguetes viejos | ordenar el cuarto de los niños
+= Dos veces al año va bien, por ejemplo antes del cumpleaños y antes de Navidad.
+> Ordenar los juguetes | m6
+# Tipp
+
+122 ¿Cuántas horas duerme un niño en edad escolar?
+~ sueño de los niños | a qué hora se acuesta un niño | mi hijo duerme poco
+= Casi siempre entre 9 y 11 horas. Ayudan los horarios fijos por la noche.
+> Cambiar la hora de dormir | l7
+# DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
+
+249 ¿Cuándo va un bebé por primera vez al dentista?
+~ primer dentista del bebé | dentista para niños
+= Desde el primer diente, a menudo en el primer año. Después, cada seis meses más o menos.
+> Dentista del niño | m6
+# AOK | https://www.aok.de/pk/leistungen/kinder-familien/zahnarztbehandlung-kinder/
+
+250 ¿Cuántas horas duerme un bebé?
+~ sueño del bebé | cuánto duerme un recién nacido
+= Los recién nacidos unas 16 a 18 horas al día, desde los cuatro meses unas 14 a 16. Cada niño es distinto.
+> Apuntar las horas de sueño | d1
+# DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
+
+254 ¿Cuánta paga le doy a mi hijo?
+~ paga semanal | dinero de bolsillo | cuánto dinero se da a un niño
+= Pequeñas cantidades desde los seis años por semana, desde los diez por mes. En Alemania las oficinas de menores publican una tabla.
+> Dar la paga | d7
+# DKB, nach Deutschem Jugendinstitut | https://www.dkb.de/finanzwissen/taschengeld
+
+255 ¿Cuánto tiempo de pantalla es bueno para los niños?
+~ tablet niños | mi hijo está todo el día con el móvil | cuánta tele puede ver un niño
+= Con menos de tres años mejor nada, de tres a seis como mucho 30 minutos al día. Los mayores necesitan reglas fijas.
+> Hablar de las reglas de pantalla | m3
+# kindergesundheit-info.de | https://www.kindergesundheit-info.de/themen/medien/alltagstipps/mediennutzung/hoechstdauer/
+
+256 ¿Cómo organizo un cumpleaños infantil?
+~ fiesta de cumpleaños de mi hijo | celebrar el cumple de la niña
+= Invita a tantos niños como años cumple. Calcula dos o tres horas, unos juegos y comida sencilla.
+> Planear el cumpleaños | l21
+# Tipp
+
+257 ¿Cada cuánto se hierven los biberones?
+~ esterilizar biberones | limpiar el biberón | hervir el chupete
+= En los primeros tres a seis meses, mejor una vez al día. Lavarlos bien, después de cada toma.
+> Cambiar tetinas y chupetes | m2
+# Öko-Test | https://www.oekotest.de/kinder-familie/Babyflaschen-sterilisieren-Welche-drei-Methoden-am-besten-sind_11794_1.html
+
+259 ¿Cómo reparto las tareas de casa en la familia?
+~ nadie me ayuda en casa | tareas del hogar para niños | repartir la limpieza
+= Apuntad todas las tareas y repartidlas de nuevo cada semana. También los pequeños pueden poner la mesa o recoger juguetes.
+> Repartir las tareas | d7
+# Tipp
+
+260 ¿Qué llevo en la bolsa del hospital para el parto?
+~ maleta para dar a luz | bolsa para el parto | qué llevo al paritorio
+= Documento de identidad, cartilla del embarazo, ropa cómoda, neceser y cosas para el bebé. Prepárala unas seis semanas antes de la fecha.
+> Preparar la bolsa del hospital | l42
+# Tipp
+
+261 ¿Cómo encuentro canguro?
+~ buscar niñera | quién cuida a mis hijos esta noche | babysitter
+= Pregunta a amigos y vecinos, en la guardería o en una agencia. Quedad antes para conoceros.
+> Buscar canguro | i7
+# Tipp
+
+658 ¿Cómo escribo una felicitación de cumpleaños?
+~ texto para tarjeta de cumpleaños | felicitar el cumple | mensaje de feliz cumpleaños
+= Por ejemplo: «¡Muchas felicidades! Te deseo salud, alegría y momentos bonitos en este nuevo año de vida». Un recuerdo vuestro la hace personal.
+> Escribir la tarjeta de cumpleaños | l5
+# Tipp
+
+659 ¿Qué se escribe en una tarjeta de boda?
+~ felicitación de boda | mensaje para los novios
+= Por ejemplo: «¡Felicidades de corazón por vuestra boda! Os deseamos amor, risas y muchos años felices juntos».
+> Escribir la tarjeta de boda | l7
+# Tipp
+
+660 ¿Qué se escribe en una tarjeta de pésame?
+~ dar el pésame | mensaje de condolencias | qué digo cuando muere alguien
+= Breve y sincero, por ejemplo: «Mi más sentido pésame. Pienso en ti y estoy aquí si me necesitas». Un recuerdo bonito de la persona hace bien.
+> Enviar la tarjeta de pésame | i1
+# Tipp
+
+661 ¿Qué se escribe en una tarjeta de nacimiento?
+~ felicitar por un bebé | mensaje a los padres de un recién nacido
+= Por ejemplo: «¡Enhorabuena por el nacimiento! Nos alegramos con vosotros y deseamos a vuestra pequeña familia mucha felicidad y salud».
+> Enviar la tarjeta de nacimiento | i2
+# Tipp
+
+662 ¿Qué se escribe en una tarjeta de Navidad?
+~ felicitación navideña | mensaje de navidad | felicitar las fiestas
+= Por ejemplo: «¡Feliz Navidad y un año nuevo sano y feliz! Os deseamos días tranquilos con gente querida».
+> Escribir las tarjetas de Navidad | y12-05
+# Tipp
+
+663 ¿Qué se escribe para desear que alguien se mejore?
+~ que te mejores mensaje | tarjeta para un enfermo | desear pronta recuperación
+= Por ejemplo: «¡Que te mejores! Descansa y tómate el tiempo que necesites. Pensamos en ti».
+> Enviar una tarjeta de ánimo | i1
+# Tipp
+
+664 ¿Qué regalo por un cumpleaños?
+~ ideas de regalo | no sé qué regalar | regalo para mi madre
+= El tiempo juntos casi siempre gusta: una comida, una excursión o entradas para un concierto. O piensa en qué ha mencionado hace poco. Apunta esas ideas enseguida.
+> Comprar el regalo | l10
+# Tipp
+
+665 ¿Cuánto dinero se regala en una boda?
+~ regalo de boda dinero | sobre para los novios | cuánto doy en una boda
+= En Alemania, como invitado a menudo unos 50 a 100 euros por persona, en otros países es costumbre dar más. La familia cercana suele dar más. Cuenta lo que tú puedas.
+> Preparar el regalo de boda | l10
+# Tipp
+
+666 ¿Qué regalo por un nacimiento?
+~ regalo para un bebé | regalo para recién nacido
+= Son prácticos la ropa desde la talla 68, un vale o una comida ya hecha. Pregunta tranquilamente a los padres qué les falta.
+> Comprar el regalo del bebé | i7
+# Tipp
+
+667 ¿Qué regalo para una casa nueva?
+~ regalo de inauguración | regalo para una mudanza | estrenan piso qué llevo
+= En Alemania es tradición pan y sal, y van bien una planta, un buen aceite de oliva o un juego de herramientas.
+> Comprar el regalo de la casa | i5
+# Tipp
+
+668 ¿Qué llevo si me invitan a casa?
+~ detalle para los anfitriones | me han invitado a cenar qué llevo
+= Basta un detalle: flores, vino, bombones o algo hecho por ti. Pregunta antes si puedes llevar algo de comer.
+> Comprar un detalle | i1
+# Tipp
+
+669 ¿Qué hago con los niños si llueve?
+~ niños aburridos en casa | planes con niños lluvia | actividades en casa para niños
+= Haced una cabaña, galletas, dibujos o una búsqueda del tesoro en casa, o id a la piscina cubierta, a un museo o a la biblioteca.
+> Planear una excursión | i2
+# Tipp
+
+670 ¿Qué puedo hacer el fin de semana?
+~ plan para el fin de semana | ideas para el sábado
+= Una caminata, un mercado, un museo, una ruta en bici, un pícnic o juegos con amigos. Fija solo una cosa, así queda tiempo para descansar.
+> Planear una excursión | i2
+# Tipp
+
+671 ¿Cómo hago que mi hijo se duerma?
+~ mi hijo no se quiere dormir | rutina de noche para niños | niño despierto hasta tarde
+= Ayuda una rutina: lavarse, dientes, cuento, luz apagada, siempre a la misma hora. Las pantallas se apagan al menos una hora antes.
+> Rutina de noche | d1
+# Tipp
+
+672 ¿Cómo le quito el chupete a mi hijo?
+~ dejar el chupete | mi niña no suelta el chupe
+= Déjalo primero solo para dormirse y explícale la despedida. A muchos niños les gusta cambiarlo por un regalo del hada de los chupetes.
+> Dejar el chupete | i14
+# Tipp
+
+673 ¿Cómo dejan los niños el pañal?
+~ quitar el pañal | aprender a usar el orinal | operación pañal
+= Cada niño va a su ritmo, de día suele lograrse entre los dos y los cuatro años. Ofrece el orinal sin presión y felicítalo. Si te preocupa, pregunta al pediatra.
+> Preguntar al pediatra | i7
+# Tipp
+
+674 ¿Cómo ayudo a mi hijo con los deberes?
+~ mi hijo no hace los deberes | tareas del colegio | hacer los deberes sin peleas
+= Ayuda con horarios fijos, un sitio tranquilo y pausas cortas, pero deja que piense él. Si a menudo no funciona, habla con su profe.
+> Deberes | d1
+# Tipp
+
+675 ¿Qué pongo en la fiambrera del cole?
+~ almuerzo para el colegio | bocadillo para el recreo | merienda sana para niños
+= Pan integral con queso o paté vegetal, palitos de verdura, fruta y agua. Dulces solo a veces. Deja que elija también, así vuelve menos comida.
+> Preparar la fiambrera | d1
+# Tipp
+
+676 ¿Qué se pone en el cucurucho del primer día de cole?
+~ cucurucho escolar alemán | schultüte | regalo primer día de colegio
+= Es una costumbre alemana: lápices, fiambrera, botella, un libro, un juego pequeño y algo dulce. Pon lo pesado abajo.
+> Hacer el cucurucho escolar | l21
+# Tipp
+
+677 ¿Cómo aprende mi hijo a montar en bici?
+~ enseñar a ir en bicicleta | quitar los ruedines | bici sin ruedas pequeñas
+= Lo más fácil es tras la bici sin pedales, a menudo con cuatro o cinco años. Practica en un sitio llano y libre, con casco, y sujeta por la espalda, no por el manillar.
+> Practicar con la bici | i7
+# Tipp
+
+678 ¿Cómo aprende a nadar mi hijo?
+~ curso de natación niños | clases de natación | enseñar a nadar a un niño
+= Un curso suele ir bien desde los cinco años. Las listas de espera son largas, así que apúntalo pronto. Nunca dejes solo a un niño junto al agua, tampoco si ya sabe nadar algo.
+> Apuntar a natación | i7
+# Tipp
+
+679 ¿Cómo preparo a mi hijo para un hermanito?
+~ celos del hermano mayor | contar que viene un bebé | segundo hijo cómo decírselo al mayor
+= Cuéntaselo pronto, deja que ayude y dedica cada día un rato solo al mayor. Un regalito de parte del bebé ayuda en el primer encuentro.
+> Tiempo con el mayor | d1
+# Tipp
+
+680 ¿Cómo se organiza un baby shower?
+~ fiesta del bebé antes de nacer | fiesta para una embarazada
+= Casi siempre de cuatro a ocho semanas antes de la fecha del parto. Prepara algo de picar, unos juegos y una lista de deseos para que nada llegue repetido.
+> Planear el baby shower | l28
+# Tipp
+
+681 ¿Cómo preparo el primer día de guardería?
+~ adaptación a la guardería | mi hijo llora en la guardería | empezar la escuela infantil
+= Calcula unas dos a cuatro semanas de adaptación. Ayudan despedidas cortas y claras. Pon el nombre en zapatillas, ropa de cambio y chubasquero.
+> Preparar la guardería | l28
+# Tipp
+
+682 ¿Cómo encuentro tiempo para mí?
+~ no tengo tiempo para nada | descansar de los niños | madre agotada
+= Apúntate una hora fija por semana como si fuera una cita y túrnate con pareja, familia o amigos. Las pausas pequeñas del día también cuentan.
+> Tiempo para mí | d7
+# Tipp
+
+1059 ¿Desde cuándo come papilla un bebé?
+~ primera papilla | alimentación complementaria | dar puré al bebé
+= Como pronto después del cuarto mes y como tarde al empezar el séptimo. Buen momento: se sienta con algo de ayuda y le interesa tu comida. Si dudas, pregunta al pediatra.
+> Empezar con la papilla | m1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/beikosteinfuehrung/
+
+1060 ¿Cuánto tiempo se guarda un biberón?
+~ biberón preparado cuánto aguanta | recalentar el biberón | leche sobrante del bebé
+= Como mucho dos horas, después se tira la leche. Mejor prepara cada biberón al momento y no recalientes los restos.
+> Comprar leche en polvo | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/alltagstipps/0-12-monate/saeuglingsmilch-zubereitung/
+
+1061 ¿Cuánto bebe un niño al día?
+~ mi hijo bebe poca agua | agua para niños | cuánto líquido necesita un niño
+= De dos a seis años, unos tres cuartos de litro a un litro al día. Lo mejor es agua e infusión sin azúcar. Con calor puede ser más.
+> Llenar la botella del niño | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/trinken-getraenke/
+
+1062 ¿Cada cuánto se baña a un bebé?
+~ bañar al bebé | baño del recién nacido | lavar al bebé
+= Basta una o dos veces por semana, de cinco a diez minutos. No dejes nunca solo al bebé en el baño, ni un momento.
+> Bañar al bebé | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/baden/
+
+1063 ¿Cuándo se cae el cordón umbilical?
+~ ombligo del bebé | ombligo rojo recién nacido | curar el ombligo
+= Casi siempre en las dos primeras semanas. Mantén el ombligo limpio y seco. Si se pone rojo, está húmedo o huele, enséñaselo a la matrona o al pediatra.
+> Mirar el ombligo | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/nabelpflege/
+
+1064 ¿Cuándo empieza un bebé a extrañar a los desconocidos?
+~ el bebé llora con extraños | angustia ante extraños | el bebé solo quiere estar con mamá
+= Casi siempre entre los seis y los ocho meses. Es normal y muestra que reconoce a su gente. Dale tiempo y quédate cerca.
+> Planear una visita tranquila | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/erste-gefuehle/fremdeln/
+
+1065 ¿Cuándo dice un niño sus primeras palabras?
+~ mi hijo todavía no habla | primeras palabras del bebé
+= La mayoría entre el año y el año y medio. Algunos antes, otros necesitan más. Si te preocupa, coméntalo en la próxima revisión.
+> Hablar del lenguaje en la revisión | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/
+
+1066 ¿Cuántas palabras dice un niño de dos años?
+~ mi hijo de dos años habla poco | vocabulario de un niño pequeño
+= Con unos 20 meses suelen ser entre 50 y 200 palabras, varía mucho. Habla mucho con él, canta y lee cuentos. Si dice muchas menos, pregunta al pediatra.
+> Leer un cuento | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/
+
+1067 ¿Cuándo le salen los dientes a un bebé?
+~ primeros dientes | dentición del bebé | el bebé babea y muerde todo
+= Casi siempre entre los seis y los ocho meses, a veces antes o después. Desde el primer diente empieza el cepillado.
+> Comprar cepillo para el bebé | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/zahnentwicklung/
+
+1068 ¿Cuántos dientes de leche tiene un niño?
+~ dientes de leche | número de dientes de leche
+= Son 20 dientes de leche. Con unos dos años y medio casi siempre están todos.
+> Cita con el dentista infantil | m6
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/zahnentwicklung/
+
+1069 ¿Cómo tiene que dormir un bebé?
+~ bebé boca arriba o boca abajo | muerte súbita prevenir | saco de dormir bebé
+= El primer año siempre boca arriba, en saco de dormir y sin almohada ni manta. Lo más seguro es su propia cuna en el cuarto de los padres, sin humo y no muy caliente.
+> Comprar saco de dormir | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen/
+
+1070 ¿Cuándo duerme un bebé toda la noche?
+~ el bebé se despierta mucho por la noche | bebé duerme de un tirón
+= Con unos seis meses muchos duermen unas seis horas seguidas, hacia el año de seis a ocho. Despertarse un momento por la noche es normal.
+> Poner hora fija de dormir | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/babyschlaf/
+
+1071 ¿Por qué llora tanto mi bebé?
+~ mi bebé no para de llorar | calmar a un bebé | cólicos del bebé | no aguanto el llanto del bebé
+= En las primeras semanas es normal llorar mucho, sobre todo hacia la sexta, y a los tres meses baja. Tenlo cerca de ti. Nunca lo sacudas, es mortal, y pide ayuda si no puedes más.
+> -
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/schreien/
+
+1072 ¿Desde cuándo pueden aprender a nadar los niños?
+~ edad para aprender a nadar | con cuántos años nadan los niños
+= Con unos cinco años la mayoría está lista. Los cursos se llenan pronto, así que apunta a tu hijo con tiempo. Junto al agua tienes que estar siempre con él.
+> Apuntar al curso de natación | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/3-6-jahre/schwimmen-lernen/
+
+1073 ¿Desde cuándo usa un niño la bici sin pedales?
+~ bicicleta de equilibrio | correpasillos edad
+= Más o menos desde los dos o tres años. Con casco adecuado desde el principio y lejos del tráfico.
+> Comprar casco infantil | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/1-3-jahre/spiel-und-fahrzeuge/
+
+1074 ¿Desde cuándo puede estar un bebé al sol?
+~ bebé en la playa | crema solar para bebés | bebé y sol
+= El primer año no debe estar al sol directo. Sombra, ropa ligera y gorro protegen mejor. En ese año evita en lo posible la crema solar.
+> Meter el gorro del bebé | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/sonnenschutz/kinderhaut-schuetzen/
+
+1075 ¿Qué son los terrores nocturnos?
+~ mi hijo grita dormido | niño grita por la noche y no despierta | pesadillas del niño
+= Tu hijo grita en pleno sueño profundo y no se deja consolar. Quédate, cuida de que no se haga daño y espera. A los pocos minutos sigue durmiendo y por la mañana no se acuerda.
+> Planear una noche tranquila | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/schlafprobleme/naechtliche-aengste/
+
+1076 ¿Cuántas horas duerme un niño pequeño?
+~ sueño niño de dos años | siesta del niño | cuánto duerme un niño de tres años
+= Con dos años unas 12 a 13 horas, con tres o cuatro unas 11 a 12. Hasta dos horas más o menos son normales.
+> Acostar al niño | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/1-6-jahre/schlafbedarf/
+
+1077 ¿Cuánto tiempo se da el pecho?
+~ lactancia materna duración | dejar de dar el pecho | amamantar hasta cuándo
+= Lo ideal son seis meses solo con pecho, al menos hasta el comienzo del quinto mes. Luego puedes seguir junto a la papilla mientras os guste a los dos.
+> Hablar con la matrona | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/stillen/
+
+1078 ¿Puedo tomar café si doy el pecho?
+~ café y lactancia | alcohol durante la lactancia | beber vino dando el pecho
+= Café solo en pequeñas cantidades, y alcohol mejor nada. Las dos cosas pasan a la leche. Bebe mucha agua.
+> Beber agua suficiente | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/stillen/ernaehrung-der-mutter/
+
+1079 ¿Hasta cuándo es normal mojar la cama?
+~ mi hijo se hace pis en la cama | enuresis | pis por la noche niño
+= Hasta los cinco años más o menos es normal. No lo riñas, no lo hace aposta. Si después pasa a menudo, pregunta al pediatra.
+> Hablar con el pediatra | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/schlafprobleme/bettnaessen/
+
+1228 ¿A qué juego con un bebé?
+~ juegos para bebés | entretener a un bebé | estimular al bebé
+= Cucú-tras, juegos de dedos, cantar y un pañuelo para agarrar bastan. Ponlo mucho boca abajo cuando esté despierto, con juguetes a mano. Si gira la cabeza, necesita una pausa.
+> Jugar con el bebé | d1
+# Tipp
+
+1229 ¿Qué manualidades hago con un niño pequeño?
+~ manualidades para niños | masa de sal | pintar con niños
+= La masa de sal siempre sale: amasa dos tazas de harina, una de sal y una de agua, dale forma y déjala secar. También gustan pintura de dedos, castañas y revistas viejas.
+> Comprar material de manualidades | i3
+# Tipp
+
+1230 ¿Qué juegos hago en un cumpleaños infantil?
+~ juegos para fiesta de niños | animar un cumpleaños
+= Dentro: el juego de las sillas, la estatua, la olla escondida. Fuera, una búsqueda del tesoro es lo mejor. Planea cuatro o cinco juegos y una pausa para comer.
+> Preparar los juegos del cumpleaños | l3
+# Tipp
+
+1231 ¿Qué hago con una rabieta?
+~ mi hijo se tira al suelo | rabietas de los dos años | niño grita en el supermercado
+= Mantén la calma, quédate cerca y habla poco: «Estás enfadado, estoy aquí». Habla cuando se calme. A menudo es hambre o sueño, ayuda llevar algo de comer.
+> Llevar algo de picar | i1
+# Tipp
+
+1232 ¿Cómo hago que mi hijo coma verdura?
+~ mi hijo no come verdura | niño come mal | niña quisquillosa con la comida
+= Ofrécela sin presión una y otra vez, a menudo hacen falta diez intentos. Que ayude a comprar y a cortar. Gustan la verdura cruda con salsa y las sopas.
+> Comprar verdura con el niño | i3
+# Tipp
+
+1653 ¿Qué ayuda con el mal de amores?
+~ me ha dejado mi novio | ruptura | corazón roto | superar una separación
+= Deja salir la tristeza y habla con gente que te haga bien. Guarda los recuerdos de momento, muévete mucho y planea algo bonito cada día. Con el tiempo pesa menos.
+> Hacer algo bonito | i2
+# Tipp
+
+1654 ¿Qué hago después de una pelea?
+~ he discutido con mi pareja | pedir perdón | hacer las paces | me he enfadado con una amiga
+= Espera a que los dos estéis tranquilos y empieza con una frase sincera, por ejemplo: «Siento haber gritado». Escucha antes de explicarte.
+> -
+# Tipp
+
+1655 ¿Cómo hago amigos nuevos?
+~ conocer gente | me siento solo | no tengo amigos en esta ciudad
+= Ve a menudo al mismo sitio, por ejemplo un curso, un club o un coro. La amistad crece al verse una y otra vez. Da tú el primer paso y propón algo concreto.
+> Buscar un curso o club | i3
+# Tipp
+
+1656 ¿Qué hago en una primera cita?
+~ primera cita ideas | quedar con alguien por primera vez | cita romántica
+= Elige algo relajado donde se pueda hablar: café, paseo o mercado. Pregunta y escucha. Ponte ropa cómoda para ti y di a alguien de confianza dónde estás.
+> -
+# Tipp
+
+1657 ¿De qué se puede hablar?
+~ temas de conversación | romper el hielo | no sé qué decir
+= De viajes, comida, películas, aficiones y planes para el fin de semana. Haz preguntas abiertas como «¿Qué te gustó de eso?» y cuenta también algo de ti.
+> -
+# Tipp
+
+1658 ¿Qué se hace en un aniversario?
+~ aniversario de pareja ideas | celebrar que llevamos un año juntos
+= Es bonito lo que os une: el lugar donde os conocisteis, vuestra comida favorita o un álbum del último año. Una carta escrita a mano no cuesta nada y queda.
+> Preparar el aniversario | l7
+# Tipp
+
+1710 ¿Qué hago si ha muerto un familiar?
+~ ha fallecido mi padre | trámites por defunción | funeraria
+= Llama primero a un médico, que certifica la muerte. Después una funeraria te ayuda con casi todo, también con el registro civil. Avisa pronto a seguros, banco y trabajo.
+> Avisar a seguros y banco | i3
+# Tipp
+
+1711 ¿Qué se escribe en un aniversario de boda?
+~ felicitar aniversario de boda | mensaje para mi marido aniversario
+= Por ejemplo: «Me casaría contigo otra vez cada día. Gracias por cada año a tu lado». También es bonito un pequeño recuerdo que solo conocéis los dos.
+> -
+# Tipp
+
+1712 ¿Qué se escribe para un 18 cumpleaños?
+~ mayoría de edad felicitación | cumple 18 años regalo
+= Por ejemplo: «¡Feliz 18! Ahora decides tú. Ten valor, equivócate y no olvides quién estará siempre a tu lado». Como regalo van bien dinero para el carné de conducir o una experiencia.
+> -
+# Tipp
+
+1713 ¿Qué se escribe en San Valentín?
+~ mensaje de san valentín | día de los enamorados | carta de amor
+= Por ejemplo: «Contigo hasta un día normal es bonito». Bastan un desayuno juntos, flores o una nota escrita a mano.
+> Preparar San Valentín | y02-10
+# Tipp
+
+1714 ¿Qué se escribe para un bautizo?
+~ felicitar un bautizo | regalo de bautizo
+= Por ejemplo: «Que tu camino esté lleno de luz y siempre haya una mano que sostenga la tuya». Buenos regalos son una pulsera con el nombre, un cuento o dinero para su cuenta.
+> -
+# Tipp
+
+1715 ¿Qué se escribe cuando un niño empieza el colegio?
+~ felicitar por el primer día de cole | empieza primaria mensaje
+= Por ejemplo: «¡Pásalo genial en el cole! Te va a sorprender todo lo que aprendes». Como regalo van bien lápices, un despertador, una botella o un libro para empezar a leer.
+> -
+# Tipp
+
+1716 ¿Qué se escribe para un examen?
+~ desear suerte en un examen | felicitar por aprobar | mucha suerte mensaje
+= Antes: «Has estudiado mucho, ahora confía en ti. ¡Mucha suerte!». Después: «¡Conseguido! Estoy muy orgulloso de ti, ahora toca celebrar».
+> -
+# Tipp
+
+1718 ¿Desde cuándo puede quedarse un niño solo en casa?
+~ dejar al niño solo | edad para quedarse solo en casa
+= En Alemania la ley no fija una edad. Muchos niños aguantan un ratito desde los seis años y varias horas desde los diez. Practicad poco a poco y deja números de teléfono.
+> -
+# Tipp
+
+1719 ¿Cuándo le doy un móvil a mi hijo?
+~ primer móvil para niños | edad para tener móvil | mi hija quiere un móvil
+= Muchas familias esperan hasta la secundaria, para el camino al cole suele bastar un teléfono sencillo. Acordad antes reglas: horarios, apps y de noche fuera del cuarto. Activa el control parental.
+> -
+# Tipp
+
+1993 ¿Qué nombres están de moda?
+~ nombres para bebé | elegir nombre | nombres de niña bonitos | nombres de niño
+= En Alemania van delante desde hace años Emilia, Emma, Sophia y Mia, y Noah, Matteo, Leon y Elias. Di el nombre en alto con vuestro apellido y grítalo una vez por la casa.
+> -
+# Tipp
+
+1994 ¿A qué se juega en el coche?
+~ juegos para el viaje | ya llegamos papá
+= «Veo, veo», «En mi maleta llevo», adivinar matrículas, animales de la A a la Z o quién soy. Y una pausa cada dos horas.
+> -
+# Tipp
+
+1995 ¿Cuál es un buen juego para una noche de juegos?
+~ juegos de mesa | juego para jugar con amigos | juego para dos
+= Para muchos: Tabú, Código Secreto o Activity. Para cuatro: Catan, Azul o Wizard. Para dos: ajedrez, Qwixx o Patchwork. Empezad con algo corto que todos entiendan rápido.
+> Planear la noche de juegos | l5
+# Tipp
+
+1996 ¿Qué adivinanzas hay para niños?
+~ adivinanza | dime un acertijo | acertijos infantiles
+= Aquí va una: ¿qué tiene dientes y no puede morder? ¡Un peine! Y otra: ¿qué se moja más cuanto más seca? ¡Una toalla!
+> -
+# Tipp
+
+1997 ¿Qué se hace en un día de lluvia?
+~ plan para un día lluvioso | domingo de lluvia | tarde en casa ideas
+= Hacer un bizcocho, ir a un museo, cine con manta, ordenar un cajón o ponerse botas y saltar charcos. Con niños: una cabaña y cuentos dentro.
+> -
+# Tipp
+
+1998 ¿Qué buenos propósitos hay para el año nuevo?
+~ propósitos de año nuevo | cambiar algo este año
+= Moverse más, dormir más, ahorrar, menos móvil o ver más a los amigos. Elige solo uno, pequeño y fijo: «Lunes y jueves, 20 minutos a caminar». Así dura.
+> Pensar en el propósito | d7
+# Tipp
+
+1999 ¿Cómo celebro la Nochevieja en casa?
+~ nochevieja en casa ideas | fin de año con niños | cena de fin de año
+= Raclette o fondue, juegos y un repaso: lo mejor del año y un deseo para el nuevo. Con niños podéis brindar ya a las 20 horas.
+> Preparar la Nochevieja | y12-28
+# Tipp
+
+2000 ¿Qué se hace en Nochebuena?
+~ celebrar la nochebuena | solo en navidad | cena de nochebuena
+= En Alemania muchos cenan ensalada de patata con salchichas, van a la iglesia o cantan y luego abren los regalos. Si te toca pasarla sin compañía, llama a alguien o busca una celebración abierta en tu ciudad.
+> -
+# Tipp
