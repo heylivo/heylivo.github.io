@@ -562,5 +562,173 @@ null
 "Suiza: la moneda"
 ]
 ]
+},
+"fr": {
+"adapter": "Ai-je besoin d’un adaptateur en {c} ?",
+"alle": [
+"Quelle est la capitale de {c} ?",
+"Monnaie de {c}",
+"Indicatif de {c}",
+"Combien d’habitants a {c} ?",
+"Quelle est la superficie de {c} ?",
+"Quelle langue parle-t-on en {c} ?",
+"Numéro d’urgence en {c}",
+"Roule-t-on à gauche en {c} ?",
+"Où se trouve {c} ?",
+"Ai-je besoin d’un adaptateur en {c} ?",
+"{c} est-il dans l’UE ?"
+],
+"t": [
+[
+"Quelle est la capitale de l’Espagne ?",
+"Espagne : la capitale est Madrid."
+],
+[
+"capitale de l’Allemagne",
+"Allemagne : la capitale est Berlin."
+],
+[
+"De quel pays Vienne est-elle la capitale ?",
+"Vienne est la capitale de ce pays : Autriche."
+],
+[
+"Où se trouve Lisbonne ?",
+"Lisbonne est la capitale"
+],
+[
+"Quelle est la monnaie de la Suisse ?",
+"Suisse : la monnaie est"
+],
+[
+"Paie-t-on en euros en Croatie ?",
+"Croatie : on paie en euros."
+],
+[
+"Quel est l’indicatif de la Grèce ?",
+"Grèce : l’indicatif est +30 ou 0030."
+],
+[
+"Quel pays a l’indicatif +43 ?",
+"L’indicatif +43 correspond à ce pays : Autriche."
+],
+[
+"Combien d’habitants a l’Italie ?",
+"Italie – habitants : environ 59 millions."
+],
+[
+"Quelle est la taille du Portugal ?",
+"Portugal : environ 92"
+],
+[
+"Quelle langue parle-t-on au Brésil ?",
+"Brésil : la langue officielle est"
+],
+[
+"numéro d’urgence aux États-Unis",
+"États-Unis : le numéro d’urgence est le 911."
+],
+[
+"Roule-t-on à gauche en Angleterre ?",
+"Royaume-Uni : on roule à gauche."
+],
+[
+"Ai-je besoin d’un adaptateur en Thaïlande ?",
+"Thaïlande : les fiches"
+],
+[
+"La Suisse est-elle dans l’UE ?",
+"Non, ce pays"
+],
+[
+"La Croatie est-elle membre de l’UE ?",
+"Oui, ce pays"
+],
+[
+"Où se trouve le Kenya ?",
+"Kenya : un pays d’Afrique."
+],
+[
+"Quel est le plus grand pays du monde ?",
+"Le plus grand pays du monde : Russie"
+],
+[
+"plus grand pays d’Afrique",
+"Le plus grand pays d’Afrique : Algérie"
+],
+[
+"Quel pays a le plus d’habitants ?",
+"Le pays le plus peuplé du monde : Inde"
+],
+[
+"Combien de pays y a-t-il dans le monde ?",
+"Les Nations unies"
+],
+[
+"Combien de pays compte l’UE ?",
+"L’UE compte 27"
+],
+[
+"Quand est-ce que je pars en Espagne ?",
+null
+],
+[
+"Quel temps fait-il en Italie ?",
+null
+],
+[
+"Quelle heure est-il au Japon ?",
+null
+],
+[
+"Combien coûte un vol pour l’Espagne ?",
+null
+],
+[
+"Ai-je besoin d’un passeport pour la Turquie ?",
+null
+],
+[
+"Où est mon passeport ?",
+null
+],
+[
+"Quelle est la taille de mon jardin ?",
+null
+],
+[
+"Où est mon hôtel à Paris ?",
+null
+],
+[
+"De combien d’argent ai-je besoin en Espagne ?",
+null
+],
+[
+"Et l’Italie ?",
+null
+],
+[
+"Où sont les ciseaux ?",
+null
+]
+],
+"f": [
+[
+"Capitale de l’Espagne",
+"Espagne"
+],
+[
+"Et de l’Italie ?",
+"Italie : la capitale est Rome."
+],
+[
+"Et la monnaie ?",
+"Italie : on paie en euros."
+],
+[
+"Et en Suisse ?",
+"Suisse : la monnaie"
+]
+]
 }
 }

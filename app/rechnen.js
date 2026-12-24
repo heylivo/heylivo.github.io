@@ -159,6 +159,37 @@
       per: { reis: "de arroz seco como guarnición", nudeln: "de pasta seca como plato principal", spaghetti: "de espaguetis secos como plato principal", kartoffeln: "de patatas como guarnición", fleisch: "de carne sin hueso", grillfleisch: "de carne", gemuse: "de verdura como guarnición", nudelsalat: "de ensalada de pasta", kartoffelsalat: "de ensalada de patata", blattsalat: "de ensalada verde como guarnición", suppe: "de sopa como plato principal" },
       spoon: { zucker: "de azúcar", mehl: "de harina", butter: "de mantequilla", ol: "de aceite", salz: "de sal" },
       to: " a ", kilo: " kilos", gram: " gramos", litre: " litros", ml: " ml", coin: ["¡Cara!", "¡Cruz!"], dieT: "Has sacado un {n}.", randT: "Elijo el {n}."
+    },
+    fr: {
+      dec: ",", loc: "fr-FR", and: " et ", is: "{a} font {b}.", is1: "{a} fait {b}.", about: "environ ", equals: "Cela fait {b}.",
+      num: { zero: 0, deux: 2, trois: 3, quatre: 4, cinq: 5, six: 6, sept: 7, huit: 8, neuf: 9, dix: 10, onze: 11, douze: 12, vingt: 20, trente: 30, quarante: 40, cinquante: 50, soixante: 60, cent: 100, mille: 1000, demi: 0.5, demie: 0.5, "demi-heure": 0.5, douzaine: 12 },
+      cur: [["euros?|eur|€", "{b} euros"], ["dollars?|usd|\\$", "{b} dollars"]],
+      rx: [[/^(?:combien (?:font|fait) )?(?:une )?(?:reduction|remise|rabais) de (\d+(?:,\d+)?) ?(?:%|pour ?cent) sur /, "$1 prozent rabatt auf "], [/^(?:combien (?:font|fait) )?(\d+(?:,\d+)?) ?(?:%|pour ?cent) de (?:reduction|remise|rabais) sur /, "$1 prozent rabatt auf "], [/^quel pourcentage (?:represente(?:nt)?|est|font) (.+?) (?:de|sur) (.+)$/, "wie viel prozent sind $1 von $2"], [/^(?:combien (?:font|fait) )?(\d+(?:,\d+)?) ?(?:%|pour ?cent) de /, "$1 prozent von "], [/^(?:divise|partage) (.+) (?:entre|par|en) (.+)$/, "$1 durch $2"], [/entre (\d+) et (\d+)$/, "zwischen $1 und $2"], [/d'oeufs?/, "oeuf"], [/d'huile/g, "de huile"], [/(^| )d'/g, "$1de "], [/(^| )l'/g, "$1la "]],
+      tr: {
+        combien: "wie viel", "combien de": "wie viel", "combien font": "wie viel sind", "combien fait": "wie viel ist", "quelle quantite de": "wie viel", quoi: "was", que: "was", est: "ist", sont: "sind", font: "sind", fait: "ist", calcule: "berechne", "calcule-moi": "berechne", convertis: "", convertir: "", "y a-t-il": "", "il y a": "", a: "in", ont: "",
+        le: "", la: "", les: "", me: "", "s'il te plait": "", "s'il vous plait": "", exactement: "", environ: "", "me faut-il": "brauche ich", "faut-il": "brauche ich", "il faut": "brauche ich", "il me faut": "brauche ich", "ai-je besoin": "brauche ich", "j'ai besoin": "brauche ich", "je cuis": "koche ich", "je fais": "koche ich", "je mets": "nehme ich", "je prends": "nehme ich", "dois-je prevoir": "brauche ich", prevoir: "brauche ich", "faut-il prevoir": "brauche ich",
+        un: "ein", une: "ein", "un et demi": "1.5", "une et demie": "1.5", "un quart de": "0.25", en: "in", dans: "in", de: "von", du: "von", des: "von", pour: "fur", et: "und", puis: "dann",
+        fois: "mal", "multiplie par": "mal", "divise par": "durch", sur: "durch", plus: "plus", moins: "minus", "a la puissance": "hoch", puissance: "hoch", "au carre": "zum quadrat", "au cube": "hoch 3", "racine carree de": "wurzel aus", "la racine carree de": "wurzel aus", "racine de": "wurzel aus", "la racine de": "wurzel aus",
+        "pour cent": "prozent", pourcent: "prozent", avec: "mit", "de reduction": "rabatt", "de remise": "rabatt",
+        personnes: "personen", personne: "person", invites: "gaste", portions: "portionen", adultes: "erwachsene",
+        riz: "reis", pates: "nudeln", nouilles: "nudeln", spaghettis: "spaghetti", spaghetti: "spaghetti", "pommes de terre": "kartoffeln", patates: "kartoffeln", viande: "fleisch", "viande pour le barbecue": "grillfleisch", "viande pour barbecue": "grillfleisch", "viande a griller": "grillfleisch", legumes: "gemuse", legume: "gemuse", "salade de pates": "nudelsalat", "salade de pommes de terre": "kartoffelsalat", salade: "blattsalat", soupe: "suppe",
+        sucre: "zucker", farine: "mehl", beurre: "butter", huile: "ol", sel: "salz", pesent: "wiegen", pese: "wiegt",
+        "pile ou face": "kopf oder zahl", "lance une piece": "wirf eine munze", "lancez une piece": "wirf eine munze", "lance un de": "wurfel", "lancez un de": "wurfel", "lance le de": "wurfel", "lance les des": "wurfel", choisis: "wahle", dis: "sag", "dis-moi": "sag mir", "donne-moi": "gib mir", nombre: "zahl", chiffre: "zahl"
+      },
+      un: {
+        mm: ["millimètre", "millimètres", "mm|millimetres?"], cm: ["centimètre", "centimètres", "cm|centimetres?"], m: ["mètre", "mètres", "m|metres?"], km: ["kilomètre", "kilomètres", "km|kms|kilometres?"], zoll: ["pouce", "pouces", "pouces?"], fuss: ["pied", "pieds", "pieds?|ft"], yard: ["yard", "yards", "yards?"], meile: ["mile", "miles", "miles?"], seemeile: ["mille marin", "milles marins", "milles? marins?|milles? nautiques?"],
+        mg: ["milligramme", "milligrammes", "mg|milligrammes?"], g: ["gramme", "grammes", "g|gr|grammes?"], kg: ["kilo", "kilos", "kg|kilos?|kilogrammes?"], tonne: ["tonne", "tonnes", "tonnes?"], lbs: ["livre anglaise", "livres anglaises", "livres? anglaises?|lbs?"], unze: ["once", "onces", "onces?|oz"],
+        ml: ["millilitre", "millilitres", "ml|millilitres?"], cl: ["centilitre", "centilitres", "cl|centilitres?"], dl: ["décilitre", "décilitres", "dl|decilitres?"], l: ["litre", "litres", "l|litres?"], m3: ["mètre cube", "mètres cubes", "m3|metres? cubes?"], el: ["cuillère à soupe", "cuillères à soupe", "cuill?eres? a soupe|cuillerees? a soupe|cas|c a s"], tl: ["cuillère à café", "cuillères à café", "cuill?eres? a cafe|cuillerees? a cafe|cac|c a c"], tasse: ["tasse", "tasses", "tasses?"], gallone: ["gallon (US)", "gallons (US)", "gallons?"],
+        m2: ["mètre carré", "mètres carrés", "m2|metres? carres?"], ha: ["hectare", "hectares", "ha|hectares?"], km2: ["kilomètre carré", "kilomètres carrés", "km2|kilometres? carres?"],
+        sekunde: ["seconde", "secondes", "secondes?"], minute: ["minute", "minutes", "min|minutes?"], stunde: ["heure", "heures", "heures?"], tag: ["jour", "jours", "jours?"], woche: ["semaine", "semaines", "semaines?"], monat: ["mois", "mois", "mois"], jahr: ["an", "ans", "ans?|annees?"],
+        mb: ["mégaoctet", "mégaoctets", "mo|mb|megaoctets?"], gb: ["gigaoctet", "gigaoctets", "go|gb|gigaoctets?"], tb: ["téraoctet", "téraoctets", "to|tb|teraoctets?"], "km h": ["km/h", "km/h", "km h|kmh|km/h|kilometres? (?:par heure|heure)|kilometres?-heure"], mph: ["miles par heure", "miles par heure", "mph|miles par heure"], "m s": ["mètres par seconde", "mètres par seconde", "m/s|metres par seconde"],
+        kcal: ["calorie", "calories", "kcal|calories?"], kj: ["kilojoule", "kilojoules", "kj|kilojoules?"], kw: ["kilowatt", "kilowatts", "kw|kilowatts?"], ps: ["cheval (ch)", "chevaux (ch)", "ch|cv|cheval|chevaux|hp"], "grad celsius": ["degré Celsius", "degrés Celsius", "(?:degres? |grad )?(?:celsius|c)"], "grad fahrenheit": ["degré Fahrenheit", "degrés Fahrenheit", "(?:degres? |grad )?(?:fahrenheit|f)"]
+      },
+      rootT: "La racine carrée de {a} est {b}.", pctOf: "{p} pour cent de {a} font {b}.", pctUp: "{a} plus {p} pour cent font {b}.", pctDown: "{a} moins {p} pour cent font {b}. Vous économisez {c}.", pctIs: "{a} représente {p} pour cent de {b}.",
+      perT: "Pour {n} personnes, environ {a}.", scale: "Pour {n} personnes, il vous faut {a}.", ofT: "de ", spoonT: "{a} font environ {b} grammes.", fuel: "Cela fait environ {a} litres aux 100 kilomètres.",
+      per: { reis: "de riz sec en accompagnement", nudeln: "de pâtes sèches en plat principal", spaghetti: "de spaghettis secs en plat principal", kartoffeln: "de pommes de terre en accompagnement", fleisch: "de viande sans os", grillfleisch: "de viande", gemuse: "de légumes en accompagnement", nudelsalat: "de salade de pâtes", kartoffelsalat: "de salade de pommes de terre", blattsalat: "de salade verte en accompagnement", suppe: "de soupe en plat principal" },
+      spoon: { zucker: "de sucre", mehl: "de farine", butter: "de beurre", ol: "d’huile", salz: "de sel" },
+      to: " à ", kilo: " kilos", gram: " grammes", litre: " litres", ml: " ml", coin: ["Pile !", "Face !"], dieT: "Vous avez fait un {n}.", randT: "Je choisis le {n}."
     }
   };
   Object.keys(MORE).forEach(function (l) {
@@ -191,7 +222,7 @@
   function lang() { return typeof LANG !== "undefined" ? LANG : "de"; }
   // klein, ohne Akzente; Zahlen, Rechenzeichen und Prozent bleiben stehen
   function norm(t) {
-    return String(t || "").toLowerCase().replace(/[¿¡]/g, "").replace(/ß/g, "ss").replace(/ς/g, "σ").replace(/½/g, " 0.5 ").replace(/¼/g, " 0.25 ").replace(/¾/g, " 0.75 ").replace(/²/g, "2").replace(/³/g, "3").replace(/°/g, " grad ")
+    return String(t || "").toLowerCase().replace(/[¿¡]/g, "").replace(/ß/g, "ss").replace(/ς/g, "σ").replace(/œ/g, "oe").replace(/½/g, " 0.5 ").replace(/¼/g, " 0.25 ").replace(/¾/g, " 0.75 ").replace(/²/g, "2").replace(/³/g, "3").replace(/°/g, " grad ")
       .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[×✕]/g, "*").replace(/÷/g, "/").replace(/[–—−]/g, "-").replace(/[?!¿¡„“"”;]+/g, " ").replace(/[.,:]+(?=\s|$)/g, " ").replace(/\s+/g, " ").trim();
   }
   // "1.500,5" / "1,500.5" -> 1500.5

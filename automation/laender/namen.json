@@ -103,5 +103,25 @@
    "TR": "turquia",
    "CI": "costa de marfil"
   }
+ },
+ "fr": {
+  "n": {
+   "GB": "Royaume-Uni",
+   "US": "États-Unis",
+   "NL": "Pays-Bas",
+   "CZ": "Tchéquie"
+  },
+  "a": {
+   "US": "usa|amerique|etats unis d amerique",
+   "GB": "angleterre|grande bretagne",
+   "NL": "hollande",
+   "AE": "emirats",
+   "CD": "congo",
+   "VA": "vatican",
+   "KR": "coree",
+   "MM": "myanmar|birmanie",
+   "CZ": "republique tcheque",
+   "CI": "cote d ivoire"
+  }
  }
 }

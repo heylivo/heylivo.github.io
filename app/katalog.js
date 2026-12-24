@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 37; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 38; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -150,6 +150,37 @@
       never: /(^| )(festivos?|feriados?)( |$)|^(y )?en \S+( \S+)?$|(^| )(que hora es|diferencia horaria|zona horaria|que tiempo hace|va a llover|llueve|nieva|cuant(o|a) (es|son|hace) \d+)( |$)/,
       asks: /^(como|que|cuando|donde|por que|cual|cuales|quien|puedo|puede|se|debo|hay|es|son|tengo|cuant\S+|cada cuanto|necesito|con que) ./,
       next: /^((y|o|pero)( (que pasa con|con|para|en|si))?|que (tal|pasa) con)( |$)|^(?=como |cuando )/
+    },
+    fr: {
+      stop: "que qu qui quoi quel quelle quels quelles comment quand ou pourquoi car combien est ce sont etait etre suis es sommes etes c s n d l j t m ete a ont ai as avez avons avoir eu il elle on y puis peut peux peuvent pouvez pouvons pouvoir dois doit doivent devez devons devrais devrait faut fallait besoin fait font faire fais faites veux voudrais veut vouloir le la les un une des du de et si avec sans pour par mais en au aux dans sur sous chez avant depuis jusqu jusque entre selon non ni ne pas tres plus moins aussi je tu nous vous ils elles me te se lui leur nos mon ma mes ton ta tes son sa ses notre votre vos cet cette ces cela ca ceci ici la deja encore toujours jamais bien mieux correctement exactement environ svp plait livo hey dis fois maintenant alors chaque tout toute tous toutes an ans annee jour jours heure heures minute minutes dure durent durer temps longtemps garde gardent sert va vais aller mets mettre met app heylivo soi puisje est il elle",
+      weak: "manger mange boire mois pret aide aident mauvais donner trouver vite rapide aujourd hui personne personnes cuisine chambre maison",
+      common: "tient tiennent reste restent rester porte trop crois plein pleine beaucoup sens arrete arreter femme mari copain copine epouse epoux quelque chose autre autres different commencer commence semble bientot apporter penser clairement vraiment simplement parfois enfin premier dernier assez entier appartient normalement normal croire meme grand grande laid entendre pendant certain savoir sais fonctionne petit petite peu bizarre malheureusement peut-etre attention naturellement joli personne passer passe arrive soudain essayer probleme regulierement tranquille choses pire beau difficile voir tard constamment fort inquiete chercher conseil conseils astuce astuces idee idees maniere facon forme super total enlever truc rien coup besoin envie gros grosse",
+      same: ["toux tousse tousser", "ronfle ronfler ronflement ronflements", "ventre estomac bidon", "vomi vomit vomir vomissement vomissements", "tordu plie", "coute couter cout prix payer cher tarif", "gratuit gratuitement gratis", "portable telephone smartphone mobile gsm", "ordinateur pc laptop ordi", "changer remplacer renouveler change", "nettoyer laver nettoyage lavage nettoie lave", "verifier controler controle verification", "rappel notification alerte rappels notifications", "effacer supprimer", "decongeler decongelation", "compte session", "ticket facture recu quittance", "sent sentir odeur pue puer", "demenagement demenager demenage", "voyage vacances voyager", "travail emploi boulot job", "salaire paie paye", "licencie licenciement vire", "toilettes wc toilette cuvette", "television tele tv", "velo bicyclette", "canape sofa divan", "dechets ordures poubelle poubelles", "enfant fils fille enfants bebe filles gamin", "mal douleur douleurs douloureux", "medecin docteur", "appartement logement appart", "voiture auto vehicule bagnole", "internet wifi", "chef patron employeur entreprise", "patates patate", "frigo refrigerateur frigidaire", "congeler congelateur congele congelee congelation surgeler", "apprendre", "attacher nouer noeud", "gonfle gonflee enfle enflee gonflement", "piqure pique piquee piqures", "resilier resiliation annuler annulation", "four cuisiniere", "casse cassee brise abime", "taches tache", "chat chats chatte chaton", "chien chiens chienne chiot"],
+      end: /(issements|issement|ations|ation|ements|ement|issent|issez|ions|iez|antes|ants|ante|ant|euses|euse|eurs|eur|ees|ee|er|ez|ir|es|ent|e|s|x|i|a|u)$/,
+      type: {
+        often: /(^| )(tous les combien|a quelle frequence|combien de fois)( |$)/,
+        keep: /(^| )(se (garde|gardent|conserve|conservent|perime)|conserver|conserve|conservation|garder|stocker|ranger|perime|combien de jours|tient|tiennent)( |$)/,
+        long: /(^| )(combien de (temps|minutes|heures)|duree|dure|durent|met(tent)? a)( |$)/,
+        mins: /(^| )(combien de (minutes|heures)|combien de temps .*(cuire|cuit|cuisson|bouillir|rotir|frire|four))/,
+        bad: /(^| )(perime\S*|pourri\S*|mauvais etat|moisi\S*|moisissure|passe|abime\S*|encore bons?|encore bonnes?|encore mangeables?)( |$)/,
+        when: /(^| )(quand|a quelle heure|quel mois|a quel moment|combien de temps (a l avance|avant)|meilleur moment)( |$)/,
+        much: /(^| )(combien|quantite|quelle quantite)( |$)/,
+        warm: /(^| )(degres|temperature|chaud|chaude|froid|froide|chaleur)( |$)/,
+        cost: /(^| )(coute|coutent|prix|cout|cher|chere|payer|tarif)( |$)/,
+        where: /(^| )(ou (est|sont|se|puis|trouver|mettre|ranger|jeter|aller|acheter|faire|poser|placer|va|vont|vit|vivent|pleut)|a quel endroit|d ou)( |$)/,
+        size: /(^| )(quelle (est la )?(hauteur|taille|distance|longueur|profondeur|vitesse|largeur)|quel age|mesure|pese|pesent)( |$)/,
+        who: /(^| )(qui (est|a|sont|etait|etaient|peut|doit|paie|chante|sera))( |$)/,
+        may: /(^| )(permis|autorise|autorisee|interdit|interdite|toxique|toxiques|legal|veneneux|veneneuse)( |$)/
+      },
+      mine: /(^| )(mon|ma|mes|notre|nos|j ai)( |$)/,
+      howto: /^(comment |pourquoi |que (faire|dois|puis|faut|peut|mettre|ecrire|dire|signifie) ?|qu (est ce|y) |puis je |peut on |est ce que |dois je |faut il |je peux |je dois |quel est |quelle est )/,
+      fact: /^(quand|en quelle annee) (est|sont|etait|commence|tombe|finit|se|a|ont|s) (?!(mon|ma|mes|notre|nos) )/, plain: /^(qui|que|qu|pourquoi|comment|tous les combien|a quelle frequence|faut il) /,
+      back: /resili|annul|rembours|retract|echang|retour/,
+      own: /^qui .*(aujourd hui|demain|maintenant)( |$)|^quand (ai je|avais je|dois je|vais je|est ce que je|j ai|je)( |$)|^quand (est|sont|expire|finit|se termine|commence|etait) |^combien .*(il me reste|me reste t il|reste t il|encore)( |$)|^quel age a( |$)|^combien( .*)? (jusqu|avant)( |$)/,
+      app: /(^| )(livo|heylivo|app|appli|application)( |$)/,
+      never: /(^| )(jours? feries?|ferie)( |$)|^(et )?(en|a|au) \S+( \S+)?$|(^| )(quelle heure est il|decalage horaire|fuseau horaire|quel temps fait il|va t il pleuvoir|il pleut|il neige|combien (font|fait) \d+)( |$)/,
+      asks: /^(comment|que|qu|quand|ou|pourquoi|quel\S*|qui|puis je|peut on|est ce|dois je|faut il|y a t il|combien|tous les combien|a quel\S*|avec quoi|je peux|je dois|j ai|c est) ./,
+      next: /^((et|ou|mais)( (pour|dans|avec|si|chez|au|en))?|qu en est il)( |$)|^(?=comment |quand )/
     }
   };
   var data = {}; // Sprache -> { list, words, n }
@@ -160,7 +191,7 @@
     t = String(t || "").toLowerCase();
     if (/^[a-z0-9 ]*$/.test(t)) return t.replace(/ +/g, " ").trim(); // schon einfach: spart beim Laden viel Zeit
     return t.replace(/[äöü]/gi, function (c) { return { "ä": "a", "ö": "o", "ü": "u" }[c.toLowerCase()]; })
-      .normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/ß/g, "ss").replace(/ł/g, "l").replace(/ς/g, "σ")
+      .normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/ß/g, "ss").replace(/ł/g, "l").replace(/ς/g, "σ").replace(/œ/g, "oe").replace(/ı/g, "i")
       .replace(/[^\p{L}\d]+/gu, " ").trim();
   }
   var same = {}, stemmed = {};
@@ -439,8 +470,8 @@
     if (due < t) due = new Date(t.getFullYear() + 1, n - 1, +m[3]);
     return { due: toISO(due), every: 12, everyDays: 0, lead: 7 };
   }
-  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."] };
-  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."] };
+  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."] };
+  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."] };
   function give(r) {
     told = r;
     root.livoSource = r.q ? { label: "Quelle: " + r.q, short: r.q, href: r.u || "" } : null;

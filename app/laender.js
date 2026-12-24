@@ -117,6 +117,31 @@
         big: "El país más grande {w}: {c}, con unos {x} kilómetros cuadrados.", small: "El país más pequeño {w}: {c}, con unos {x} kilómetros cuadrados.", most: "El país con más habitantes {w}: {c}, unos {x}.",
         count: "Naciones Unidas tiene 193 países. Con el Vaticano y Palestina se suelen contar 195.", euCount: "La UE tiene 27 países.", euList: "Los países de la UE son {l}."
       }
+    },
+    fr: {
+      loc: "fr-FR", and: " et ", flex: [0, 0], big: ["milliard", "milliards", "million", "millions"],
+      fill: "que|qu|quel|quelle|quels|quelles|qui|ou|comment|combien|est|ce|sont|c|s|se|a|t|il|elle|on|y|ont|le|la|les|l|un|une|des|du|de|d|en|au|aux|pour|par|avec|moi|dis|peux|tu|vous|pouvez|dire|livo|hey|plait|te|stp|svp|maintenant|aujourd|hui|exactement|environ|officielle|officiel|pays|etat|appelle|sais|et|ou|si|j|ai|je|trouve|utilise|dans|sur",
+      q: {
+        cap: "capitales?", em: "(?:numero|telephone) (?:d |de |de la )?(?:urgences?|police|l ambulance|ambulance|secours)|urgences?|appel(?:er|le|le t on)? (?:la police|une ambulance|l ambulance|les secours)",
+        tel: "indicatif(?: telephonique| international)?|prefixe(?: telephonique| international)?|code (?:telephonique|pays)", eu: "(?:membre de |partie de |dans )?(?:l )?(?:ue|union europeenne)", cur: "monnaie|devise|quel argent|(?:paie|paye|payer|paient|payent)(?: t on)?(?: avec| en)?(?: des| l)?(?: euros?)?|euros?",
+        pop: "habitants|population|combien de (?:gens|personnes) (?:vivent|habitent)|(?:gens|personnes) (?:vivent|habitent)", area: "grand|grande|taille|superficie|surface|etendue|kilometres carres", side: "(?:conduit|conduire|roule|rouler|conduis)(?: t on| on)?(?: a)?(?: (?:gauche|droite))?(?: ou(?: a)? (?:gauche|droite))?",
+        plug: "adaptateurs?|prises?(?: electriques?)?|prises? de courant", lang: "langues?|(?:parle|parlent)", cont: "continent|ou (?:se trouve(?:nt)?|se situe|est|sont)(?: t)?(?: il| elle)?|(?:en )?(?:europe|asie|afrique|amerique du sud|amerique du nord)"
+      },
+      extra: { cap: "ville", em: "numero|appelle|appeler|telephone|urgence|composer|j", tel: "telephone|appeler|numero|telephonique|code|composer", eu: "membre|toujours|encore|deja|partie|fait|appartient", cur: "payer|paie|paye|euro|accepte|besoin|utilisent", pop: "vivent|habitent|nombre|gens|personnes|compte", area: "km2|kilometres|carres|mesure|fait", side: "cote|route|gauche|droite|voitures|quel",
+        plug: "besoin|faut|me|type|courant|mon|fonctionne|vont|va|europeennes|francaises|emporter|types", lang: "parle|parlent|langues|langue", cont: "trouve|continent|situe|situee|monde|carte" },
+      top: { rx: "pays|etat|etats", big: "plus grand|plus vaste", small: "plus petit", most: "(?:le )?plus (?:d )?(?:habitants|peuple|de population|de gens)" }, world: "monde|terre|tout|superficie|avec|compte",
+      count: /^combien (?:de |y a t il de |existe t il de )pays (?:y a t il|existe t il|il y a|existent)?(?: ?(?:dans le|au) monde)?$/, euCount: /^combien (?:de |y a t il de )(?:pays|membres|etats membres) (?:y a t il dans|il y a dans|compte|dans|a|sont dans|font partie de) l (?:ue|union europeenne)$/, euList: /^(?:quels sont les |quels |les )?pays (?:membres )?(?:de l|(?:sont )?dans l|font partie de l) (?:ue|union europeenne)$/,
+      cont: { europe: "eu", asie: "as", afrique: "af", "amerique du sud": "sa", "amerique du nord": "na", oceanie: "oc" },
+      inC: { eu: "d’Europe", as: "d’Asie", af: "d’Afrique", na: "d’Amérique du Nord", sa: "d’Amérique du Sud", oc: "d’Océanie", K: "des Caraïbes, compté avec l’Amérique du Nord", "": "du monde", EU: "de l’UE" },
+      say: {
+        cap: "{C} : la capitale est {x}.", capOf: "{x} est la capitale de ce pays : {c}.", disputed: " Le statut de la ville est contesté au niveau international.", seat: " Le gouvernement siège à {x}.", seats: { NL: "La Haye", BO: "La Paz", ZA: "Pretoria, Le Cap et Bloemfontein" },
+        cur: "{C} : la monnaie est {x} ({k}).", eur: "{C} : on paie en euros.", tel: "{C} : l’indicatif est {x} ou 00{y}.", telOf: "L’indicatif {x} correspond à ce pays : {l}.", pop: "{C} – habitants : environ {x}.", area: "{C} : environ {x} kilomètres carrés de superficie.",
+        lang: "{C} : la langue officielle est {l}.", langs: "{C} : les langues officielles sont {l}.", em: "{C} : le numéro d’urgence est le {x}.", emOr: " ou le ", emPR: "{C} : la police est au {p} et l’ambulance au {a}.", emNo: "{C} : je ne connais pas le numéro d’urgence avec certitude. Avec un portable, le 112 marche souvent. Demandez à l’hôtel dès votre arrivée.",
+        l: "{C} : on roule à gauche. À pied, regardez d’abord à droite.", r: "{C} : on roule à droite.", ok: "{C} : les fiches européennes à deux broches rondes conviennent, pas besoin d’adaptateur.", nein: "{C} : les fiches européennes à deux broches rondes ne conviennent pas, il vous faut un adaptateur.", teils: "{C} : les fiches européennes ne conviennent qu’en partie. Emportez un adaptateur par précaution.",
+        cont: "{C} : un pays {x}.", cont2: "{C} : un pays {x} et, pour une plus petite partie, {y}.", euY: "Oui, ce pays est membre de l’UE : {c}.", euN: "Non, ce pays n’est pas membre de l’UE : {c}.",
+        big: "Le plus grand pays {w} : {c}, avec environ {x} kilomètres carrés.", small: "Le plus petit pays {w} : {c}, avec environ {x} kilomètres carrés.", most: "Le pays le plus peuplé {w} : {c}, environ {x}.",
+        count: "Les Nations unies comptent 193 pays. Avec le Vatican et la Palestine, on arrive en général à 195.", euCount: "L’UE compte 27 pays.", euList: "Les pays de l’UE sont {l}."
+      }
     }
   };
   var DB = {}, job = {}, mem = null;
