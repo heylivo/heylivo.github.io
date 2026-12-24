@@ -8,19 +8,19 @@
 ~ ärztlicher notdienst nummer | bereitschaftsdienst arzt | arzt am wochenende | arzt nachts erreichen | nummer 116117 | praxis zu wohin am feiertag
 = In Deutschland die 116 117, wenn die Praxis zu ist und es nicht lebensbedrohlich ist. In Lebensgefahr wähle die 112.
 > Hausarzt anrufen | i1
-# Bundesgesundheitsministerium
+# Bundesgesundheitsministerium | https://www.bundesgesundheitsministerium.de/ministerium/meldungen/2019/bereitschaftsdienst.html | DE
 
 62 Wo kann ich meine Bankkarte sperren lassen?
 ~ karte verloren | bankkarte sperren | ec karte verloren was tun | kreditkarte sperren | girokarte gestohlen | nummer karte sperren
 = In Deutschland rund um die Uhr unter 116 116. Einige Banken haben eine eigene Nummer. Oft geht es auch in der Banking-App.
 > Neue Karte bei der Bank prüfen | i7
-# Sparkasse, Verbraucherzentrale
+# Sparkasse | https://www.sparkasse.de/service/karte-sperren.html | DE
 
 63 Wie viel sollte man am Tag trinken?
 ~ wie viel wasser am tag trinken | wie viel liter wasser pro tag | tägliche trinkmenge | wie viel soll ich trinken | genug wasser trinken
 = Gesunde Erwachsene etwa 1,5 Liter am Tag. Bei Hitze und Sport brauchst du mehr.
 > Wasser trinken | d1
-# DGE
+# AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
 
 64 Wie viele Stunden Schlaf braucht ein Erwachsener?
 ~ wie viel schlaf braucht man | wie viele stunden soll ich schlafen | schlafdauer erwachsene | wie lange schlafen ist gesund
@@ -50,7 +50,7 @@
 ~ tetanus auffrischen | tetanusimpfung wie oft | wie lange hält tetanus | wann tetanus impfen | wundstarrkrampf impfung auffrischen
 = Als Erwachsener in der Regel alle 10 Jahre. Lass bei einer Wunde deinen Impfschutz ärztlich prüfen.
 > Tetanus auffrischen | m120
-# ?
+# AOK | https://www.aok.de/pk/leistungen/impfungen/erwachsene/
 
 105 Wie oft sollte man die Hausapotheke prüfen?
 ~ hausapotheke prüfen | hausapotheke kontrollieren | abgelaufene medikamente aussortieren | hausapotheke wie oft überprüfen
@@ -62,7 +62,7 @@
 ~ grippeimpfung wann | wann gegen grippe impfen | beste zeit grippeimpfung | grippe impfung monat
 = In Deutschland von Oktober bis Mitte Dezember. Ob sie für dich sinnvoll ist, sagt dir deine Arztpraxis.
 > Grippeimpfung | y10-01
-# ?
+# Bundesregierung | https://www.bundesregierung.de/breg-de/themen/tipps-fuer-verbraucher/faq-grippe-2137668 | DE
 
 107 Wie oft sollte man die Augen prüfen lassen?
 ~ augen testen lassen wie oft | sehtest wie oft | wie oft zum augenarzt | wie oft zum optiker | augenarzt kontrolle

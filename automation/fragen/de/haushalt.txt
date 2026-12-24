@@ -26,25 +26,25 @@
 ~ richtig lüften | wie oft lüften | wie lange lüften im winter | stoßlüften wie lange | fenster kippen oder stoßlüften
 = Öffne die Fenster mehrmals am Tag ganz, statt sie zu kippen. Im Winter reichen etwa 5 Minuten.
 > Lüften | d1
-# Umweltbundesamt, nach Presseberichten
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
 
 55 Wie hoch sollte die Luftfeuchtigkeit in der Wohnung sein?
 ~ luftfeuchtigkeit wohnung | ideale luftfeuchtigkeit | wie viel prozent luftfeuchtigkeit | luftfeuchtigkeit schlafzimmer | zu hohe luftfeuchtigkeit
 = Zwischen 40 und 60 Prozent. Im Winter ist weniger als 50 Prozent besser, damit kein Schimmel entsteht.
 > Luftfeuchtigkeit messen | m1
-# Umweltbundesamt, nach Öko-Test
+# Öko-Test, nach Umweltbundesamt | https://www.oekotest.de/bauen-wohnen/optimal-lueften-im-winter-so-hoch-sollte-die-luftfeuchtigkeit-in-raeumen-sein_11709_1.html
 
 56 Wie warm sollte es in der Wohnung sein?
 ~ raumtemperatur | ideale raumtemperatur | wie viel grad im schlafzimmer | wie viel grad im wohnzimmer | wie warm im schlafzimmer
 = Im Wohnzimmer etwa 20 Grad, im Schlafzimmer mindestens 16 Grad.
 > Heizung einstellen | y10-01
-# Umweltbundesamt, nach Presseberichten
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
 
 57 Wann muss man Rauchmelder austauschen?
 ~ rauchmelder austauschen | wie lange hält ein rauchmelder | lebensdauer rauchmelder | wann rauchmelder erneuern | rauchmelder ersetzen
 = Spätestens nach 10 Jahren. Das Datum steht meist auf der Rückseite.
 > Rauchmelder austauschen | m120
-# Verbraucherzentrale
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/rauchmelder-austauschen-wann-es-noetig-ist-und-worauf-sie-achten-sollten-116728 | DE
 
 58 Wie oft sollte man den Backofenfilter oder die Dunstabzugshaube reinigen?
 ~ dunstabzugshaube reinigen | fettfilter reinigen wie oft | filter dunstabzugshaube sauber machen | wie oft dunstabzug putzen

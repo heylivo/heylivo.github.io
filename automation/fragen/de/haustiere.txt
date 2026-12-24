@@ -2,7 +2,7 @@
 ~ hund entwurmen | wurmkur hund wie oft | hund entwurmung abstand | wann hund entwurmen
 = Oft wird viermal im Jahr geraten. Es hängt davon ab, wie dein Hund lebt. Frag deine Tierarztpraxis.
 > Hund entwurmen | m3
-# ?
+# ESCCAP | https://esccap.de/parasiten/wuermer/wie-oft-hunde-entwurmen
 
 109 Wie oft sollte eine Katze zum Tierarzt?
 ~ katze tierarzt wie oft | wie oft mit der katze zum tierarzt | katze impfen kontrolle tierarzt | vorsorge katze tierarzt
@@ -14,13 +14,13 @@
 ~ hund schokolade gefressen | ist schokolade giftig für hunde | hund hat schokolade gegessen | dürfen hunde schokolade | schokolade hund gefährlich
 = Nein, Schokolade ist für Hunde giftig. Hat er welche gefressen, ruf sofort eine Tierarztpraxis an.
 > Beim Tierarzt nachfragen | i0
-# ?
+# Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf
 
 111 Dürfen Hunde Weintrauben essen?
 ~ hund weintrauben gefressen | sind weintrauben giftig für hunde | dürfen hunde trauben essen | hund rosinen gefressen | darf mein hund trauben fressen
 = Nein, Weintrauben und Rosinen können bei Hunden die Nieren schädigen. Ruf sofort eine Tierarztpraxis an, wenn er welche gefressen hat.
 > Beim Tierarzt nachfragen | i0
-# ?
+# Kleintierklinik Universität Bern | https://www.kleintierklinik.unibe.ch/e18883/e577296/e577300/pane577303/e577305/Traubenvergiftung_ger.pdf
 
 112 Wie oft muss man das Katzenklo reinigen?
 ~ katzenklo reinigen | katzenklo sauber machen | katzenstreu wechseln | wie oft katzenstreu wechseln | katzentoilette reinigen
