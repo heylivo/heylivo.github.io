@@ -2121,3 +2121,51 @@
 = Viele Optiker sammeln alte Brillen und geben sie an Menschen, die sich keine leisten können. Frag bei deinem Optiker nach.
 > Brille abgeben | i7
 # Tipp
+
+3891 Wie finde ich den Sicherungskasten?
+~ sicherungskasten | fi schalter | sicherung wieder reinmachen | strom weg in einem zimmer
+= Er ist meist im Flur, Keller oder Treppenhaus. Drück den Schalter, der unten steht, wieder hoch. Fliegt er gleich wieder raus, zieh alle Stecker und ruf den Elektriker.
+> Elektriker anrufen | i0
+# Tipp
+
+3892 Wie wechsle ich eine Silikonfuge?
+~ silikonfuge erneuern | bad neu abdichten | silikon glatt ziehen
+= Alte Fuge mit Cuttermesser und Silikonentferner lösen, alles trocknen, mit Klebeband abkleben und Silikon gleichmäßig einspritzen. Mit Spülwasser am Finger glätten, 24 Stunden nicht duschen.
+> Fuge trocken lassen | i1
+# Tipp
+
+3893 Wie verlege ich Fliesen?
+~ fliesen verlegen | fliesen legen | fliesenkleber | verfugen | badezimmer fliesen selber
+= Untergrund sauber und eben machen, Kleber mit der Zahnkelle auftragen, Fliesen mit Abstandskreuzen andrücken. Nach einem Tag verfugen. Im Bad vorher abdichten.
+> Fliesen verfugen | i1
+# Tipp
+
+3894 Wie reinige ich das Bügeleisen?
+~ bügeleisen reinigen | bügeleisen klebt | bügeleisen verkalkt | brauner fleck bügeleisen | bügeleisen sohle
+= Lauwarm mit feuchtem Tuch und etwas Natronpaste abwischen, nie kratzen. Gegen Kalk Wasser mit Entkalker einfüllen, dampfen lassen und mit klarem Wasser nachspülen.
+> Bügeleisen entkalken | m3
+# Tipp
+
+3895 Wie putze ich Marmor?
+~ marmor reinigen | marmorfleck | natursteinplatte putzen | marmor kein essig | granit reinigen
+= Nur mit warmem Wasser und Steinseife oder etwas Neutralseife. Essig, Zitrone und Kalkreiniger greifen ihn an und machen matte Flecken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marmor
+
+3896 Wie putze ich meine Brille richtig?
+~ brille putzen | brille reinigen | brille beschlägt | schlieren auf der brille | brillenputztuch
+= Unter lauwarmem Wasser abspülen, einen Tropfen Spülmittel mit den Fingern verteilen, abspülen und mit Mikrofasertuch trocknen. Nie mit T-Shirt oder Küchenpapier, das kratzt.
+> Brille putzen | d1
+# Tipp
+
+3897 Wie wasche ich Kissen?
+~ kopfkissen reinigen | federkissen waschen | gelbe flecken kissen | kissen in der waschmaschine
+= Zwei Kissen zusammen bei 60 Grad mit wenig flüssigem Waschmittel waschen, wenn das Etikett es erlaubt. Dann mit zwei Tennisbällen im Trockner trocknen, bis die Füllung locker ist.
+> Kissen waschen | m6
+# Tipp
+
+3898 Was gehört in den Notfallrucksack?
+~ notfallrucksack | notgepäck | fluchtrucksack | katastrophe vorbereiten
+= Ausweise und wichtige Papiere als Kopie, Bargeld, Medikamente, Wasser, Essen für zwei Tage, Taschenlampe, Batterieradio, Powerbank, Verbandszeug, warme Kleidung und Hygieneartikel.
+> Notfallrucksack prüfen | m12
+# Bundesamt für Bevölkerungsschutz | https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Notgepaeck/notgepaeck_node.html

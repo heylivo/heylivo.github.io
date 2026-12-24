@@ -1915,7 +1915,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Voltasche_S%C3%A4ule
 
 1842 Wer hat das Papier erfunden?
-~ papier erfindung | woraus wird papier gemacht | wie wird papier hergestellt | wer hat das geld erfunden
+~ papier erfindung | wie wird papier hergestellt | wer hat das geld erfunden
 = Die Chinesen, vor rund 2.000 Jahren. Heute macht man es vor allem aus Holzfasern und Altpapier.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Papier
@@ -5537,3 +5537,345 @@
 = Ein Deutschkurs für Zugewanderte mit meist 600 Stunden Sprache und 100 Stunden über Leben und Recht in Deutschland. Den Antrag stellst du beim BAMF, Kursanbieter helfen dabei.
 > Integrationskurs anmelden | i3
 # Wikipedia | https://de.wikipedia.org/wiki/Integrationskurs | DE
+
+3834 Wie entsteht ein Tornado?
+~ windhose | wirbelsturm rüssel | unterschied tornado hurrikan | tornado deutschland
+= In einer großen Gewitterwolke beginnt aufsteigende Luft sich schnell zu drehen, bis ein Rüssel den Boden erreicht. Ein Hurrikan ist viel größer und entsteht über warmem Meer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tornado
+
+3835 Was ist El Niño?
+~ el nino | la nina | wetterphänomen pazifik | warmes meer südamerika | klimaphänomen
+= Alle paar Jahre wird der Pazifik vor Südamerika ungewöhnlich warm. Das bringt an manchen Orten Starkregen, an anderen Dürre. Das kalte Gegenstück heißt La Niña.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/El_Niño
+
+3836 Was ist der Golfstrom?
+~ golfstrom | meeresströmung | warmwasserheizung europas | golfstrom europa klima | nordatlantikstrom
+= Eine warme Strömung im Atlantik, die vom Golf von Mexiko Richtung Europa fließt. Ihre Wärme macht unsere Winter milder als in Kanada auf gleicher Höhe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Golfstrom
+
+3837 Was ist Permafrost?
+~ permafrost | dauerfrostboden | gefrorener boden sibirien | permafrost taut
+= Boden, der mindestens zwei Jahre am Stück gefroren bleibt, etwa in Sibirien und Alaska. Taut er durch die Erwärmung, werden Gase frei und Häuser sacken ab.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Permafrostboden
+
+3838 Was ist eine Oase?
+~ oase | wasser in der wüste | oase sahara | palmen in der wüste
+= Ein grüner Fleck in der Wüste, an dem Wasser aus Quelle, Brunnen oder Fluss kommt. Dort wachsen Dattelpalmen, und Menschen und Tiere können leben.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oase
+
+3839 Was ist ein Flussdelta?
+~ delta | flussdelta | nildelta | flussmündung | donaudelta
+= Eine breite Mündung, bei der sich ein Fluss in viele Arme teilt, weil er Sand und Schlamm ablagert. Bekannt sind die Deltas von Nil und Donau.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flussdelta
+
+3840 Was ist ein Atoll?
+~ atoll | malediven inseln | ringförmige insel | koralleninsel | lagune
+= Ein Ring aus Korallenriffen um eine Lagune im Meer. Er bleibt übrig, wenn eine Vulkaninsel langsam versinkt. Die Malediven bestehen aus Atollen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atoll
+
+3841 Was ist Plankton?
+~ plankton | was fressen wale | kleine lebewesen im meer | krill | algen im meer
+= Winzige Pflanzen und Tiere, die im Wasser treiben. Sie sind die Nahrung vieler Fische und mancher Wale und liefern einen großen Teil unseres Sauerstoffs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Plankton
+
+3842 Was ist Fotosynthese?
+~ pflanzen und licht
+= Pflanzen machen mit Sonnenlicht aus Wasser und CO₂ Zucker für sich selbst. Dabei geben sie Sauerstoff ab, den wir atmen. Das Blattgrün fängt das Licht ein.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Photosynthese
+
+3843 Was ist DNA?
+~ erbgut | gene | doppelhelix | dna test
+= Der Bauplan in fast jeder Zelle, aufgebaut wie eine gedrehte Leiter. Er bestimmt zum Beispiel die Augenfarbe. Eine Hälfte kommt von der Mutter, eine vom Vater.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Desoxyribonukleinsäure
+
+3844 Was ist elektrischer Strom?
+~ elektrizität | elektronen | volt ampere watt | unterschied volt und ampere
+= Winzige Teilchen, die Elektronen, bewegen sich durch einen Leiter wie Kupfer. Volt ist der Druck, Ampere die Menge, Watt die Leistung. Arbeite nie an Leitungen unter Strom.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elektrischer_Strom
+
+3845 Was ist Magnetismus?
+~ nordpol südpol magnet | magnetfeld der erde
+= Eine Kraft, die Eisen, Nickel und Kobalt anzieht. Jeder Magnet hat zwei Pole: Gleiche stoßen sich ab, verschiedene ziehen sich an. Auch die Erde ist ein Magnet, darum funktioniert der Kompass.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
+
+3846 Was ist Kernfusion?
+~ kernfusion | fusionsreaktor | wie erzeugt die sonne energie | unterschied kernfusion kernspaltung | energie der zukunft
+= Kleine Atomkerne verschmelzen und geben sehr viel Energie ab, so leuchtet die Sonne. Kraftwerke, die das nutzen, werden noch erforscht. Bei der Kernspaltung werden dagegen große Kerne zerteilt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kernfusion
+
+3847 Was ist ein Satellit?
+~ satellit | wie funktioniert ein satellit | wettersatellit | gps satellit | wie viele satelliten gibt es
+= Ein Gerät, das um die Erde kreist, zum Beispiel für Wetter, Fernsehen oder Navigation. Er fällt nicht herunter, weil er sehr schnell um die Erde fliegt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Satellit_(Raumfahrt)
+
+3848 Was ist Dunkle Materie?
+~ dunkle materie | unsichtbare materie | woraus besteht das weltall | dunkle energie
+= Ein unsichtbarer Stoff im All, den man nur an seiner Anziehungskraft auf Sterne bemerkt. Was es genau ist, weiß noch niemand.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dunkle_Materie
+
+3849 Was besagt die Relativitätstheorie?
+~ einstein theorie
+= Zeit und Raum sind nicht für alle gleich: Je schneller man sich bewegt, desto langsamer vergeht die Zeit. Einstein hat das 1905 und 1915 beschrieben, GPS muss es einrechnen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Relativitätstheorie
+
+3850 Was ist ein Laser?
+~ laser | laserpointer gefährlich | laserstrahl | wofür braucht man laser | lasern augen
+= Ein sehr gebündelter, starker Lichtstrahl. Er schneidet Metall, liest Barcodes und hilft bei Operationen. Leuchte damit nie jemandem in die Augen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laser
+
+3851 Wie funktioniert Röntgen?
+~ röntgenbild | röntgenstrahlen | ist röntgen gefährlich | wer erfand röntgen
+= Strahlen gehen durch weiches Gewebe hindurch, Knochen halten sie auf und erscheinen hell. Wilhelm Conrad Röntgen entdeckte sie 1895. Sag vor einer Aufnahme, wenn du schwanger sein könntest.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Röntgenstrahlung
+
+3852 Was macht ein Generator?
+~ generator | dynamo | wie wird strom erzeugt | notstromaggregat | stromerzeuger
+= Er macht aus Bewegung Strom, indem sich ein Magnet in einer Drahtspule dreht. So arbeiten Windrad, Kraftwerk und Fahrraddynamo. Betreib Notstromgeräte nur draußen, die Abgase sind tödlich.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elektrischer_Generator
+
+3853 Was ist Wasserstoff?
+~ wasserstoff | wasserstoffauto | h2 | grüner wasserstoff | leichtestes element
+= Das leichteste und häufigste Element im Weltall. Mit Sauerstoff wird es zu Wasser. „Grüner“ Wasserstoff wird mit Ökostrom gemacht und kann Industrie und Lastwagen antreiben.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
+
+3854 Was ist Helium?
+~ helium | luftballon gas | helium stimme | warum fliegt ein ballon | helium einatmen gefährlich
+= Ein Gas, das leichter als Luft ist, darum steigen Ballons damit. Atme es nie direkt aus der Flasche ein, das kann tödlich enden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Helium
+
+3855 Was ist Stickstoff?
+~ stickstoff | stickstoff dünger | flüssiger stickstoff | zusammensetzung luft
+= Ein Gas ohne Farbe und Geruch, das rund 78 Prozent der Luft ausmacht. Pflanzen brauchen ihn als Dünger. Flüssig ist er minus 196 Grad kalt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stickstoff
+
+3856 Was ist Ozon?
+~ ozon | ozonwerte hoch | ozon im sommer | ozonloch unterschied | ozon einatmen
+= Ein Gas aus drei Sauerstoffatomen. Oben in der Luft schützt es vor UV-Strahlen, unten am Boden reizt es an heißen Tagen Augen und Lunge. Treib dann mittags keinen Sport.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ozon
+
+3857 Was ist CO₂?
+~ treibhausgas | kohlensäure im wasser
+= Kohlendioxid, ein Gas, das wir ausatmen und das beim Verbrennen von Öl, Kohle und Gas entsteht. Zu viel davon erwärmt die Erde. Im Sprudelwasser macht es die Bläschen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffdioxid
+
+3858 Warum ist Kohlenmonoxid so gefährlich?
+~ grill in der wohnung | gasheizung defekt kopfschmerzen
+= Du riechst und siehst es nicht, und es kann in Minuten töten. Es entsteht beim Grillen drinnen und bei defekter Heizung. Bei Kopfweh und Schwindel sofort raus und 112 rufen.
+> CO-Melder testen | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffmonoxid
+
+3859 Was ist Methan?
+~ methan | kühe methan | erdgas bestandteil | biogas | treibhausgas kühe
+= Ein brennbares Gas und der Hauptteil von Erdgas. Es entsteht auch in Kuhmägen, Reisfeldern und auf Müllhalden und heizt das Klima viel stärker auf als CO₂.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Methan
+
+3860 Woraus besteht Plastik?
+~ plastik | kunststoff | wie lange braucht plastik zum verrotten | mikroplastik | plastik herstellen
+= Meist aus Erdöl. Es ist leicht und haltbar, zerfällt in der Natur aber erst in vielen Jahrzehnten bis Jahrhunderten zu Mikroplastik.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kunststoff
+
+3861 Woraus besteht Glas?
+~ glas herstellung | woraus wird glas gemacht | quarzsand | wie wird glas gemacht | glasbläser
+= Vor allem aus Quarzsand, Soda und Kalk, die bei etwa 1.500 Grad schmelzen. Altglas lässt sich immer wieder neu einschmelzen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glas
+
+3862 Woraus besteht Beton?
+~ beton | unterschied zement beton | beton mischen | zement | beton trocknen wie lange
+= Aus Zement, Wasser, Sand und Kies. Zement ist nur der Kleber darin. Betreten kannst du ihn oft nach ein bis zwei Tagen, ganz fest ist er nach 28 Tagen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Beton
+
+3863 Woraus besteht Stahl?
+~ stahl | unterschied eisen stahl | edelstahl | rostfreier stahl | stahl herstellung
+= Aus Eisen mit ein wenig Kohlenstoff, das macht ihn hart und trotzdem formbar. Mit Chrom wird daraus Edelstahl, der kaum rostet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stahl
+
+3864 Woraus wird Aluminium gemacht?
+~ aluminium | bauxit | alu recycling | alu herstellung | ist alu magnetisch
+= Aus dem Erz Bauxit, und das braucht sehr viel Strom. Beim Recycling spart man rund 95 Prozent davon, wirf Aluverpackungen also in die Gelbe Tonne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aluminium
+
+3865 Warum ist Gold so wertvoll?
+~ gold | goldpreis | echtes gold erkennen | 585 gold bedeutung
+= Es ist selten, rostet nicht und lässt sich gut formen. 585 heißt, dass 58,5 Prozent reines Gold enthalten sind. Reines Gold hat 24 Karat und ist für Ringe zu weich.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gold
+
+3866 Woher kommt Seide?
+~ seide | seidenraupe | echte seide erkennen | seidenbluse
+= Vom Kokon der Seidenraupe, ein Faden kann viele Hundert Meter lang sein. Wasch Seide mit der Hand kalt und mit mildem Mittel und trockne sie nicht in der Sonne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seide
+
+3867 Woraus wird Leder gemacht?
+~ leder | echtes leder erkennen | gerben | kunstleder unterschied
+= Aus Tierhaut, meist vom Rind, die beim Gerben haltbar wird. Echtes Leder hat unregelmäßige Poren. Ein- bis zweimal im Jahr mit Lederfett pflegen, dann bleibt es weich.
+> Leder pflegen | m6
+# Wikipedia | https://de.wikipedia.org/wiki/Leder
+
+3868 Woher kommt Baumwolle?
+~ baumwolle | baumwolle eingelaufen | bio baumwolle | baumwolle waschen | stoff aus pflanzen
+= Aus den Samenhaaren der Baumwollpflanze, sie wächst zum Beispiel in Indien, China und den USA. Der Stoff ist hautfreundlich und waschbar, heiß läuft er aber oft ein.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Baumwolle
+
+3869 Was ist Kaschmir?
+~ kaschmir | cashmere | kaschmirpullover waschen | kaschmir knötchen | teurer pullover ziege
+= Das feine Unterhaar der Kaschmirziege. Es ist sehr weich, warm und teuer. Wasch es kalt mit Wollmittel, trockne es liegend und zupf Knötchen mit einem Kamm ab.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaschmirwolle
+
+3870 Was ist Gore-Tex?
+~ goretex | gore tex | wasserdichte jacke | atmungsaktiv
+= Eine hauchdünne Schicht mit winzigen Poren: Regen kommt nicht hinein, Schweiß als Dampf aber hinaus. Wasch die Jacke mit Spezialmittel ohne Weichspüler und imprägniere sie neu.
+> Jacke imprägnieren | m12
+# Wikipedia | https://de.wikipedia.org/wiki/Gore-Tex
+
+3871 Woher kommt Gummi?
+~ gummi | kautschuk | latex | gummibaum | latexallergie
+= Naturgummi kommt aus dem Milchsaft des Kautschukbaums, dem Latex. Durch Erhitzen mit Schwefel wird er elastisch. Vieles wird heute aus Erdöl nachgemacht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gummi
+
+3872 Wie ist Erdöl entstanden?
+~ erdöl | wie entsteht öl | rohöl | benzin aus erdöl | barrel öl liter
+= Aus winzigen Meerestieren und Algen, die vor Millionen Jahren unter Schlamm, Druck und Wärme umgewandelt wurden. Daraus macht man Benzin, Heizöl und Plastik. Ein Barrel sind rund 159 Liter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdöl
+
+3873 Wie ist Kohle entstanden?
+~ kohle | steinkohle braunkohle unterschied | kohlebergbau | woraus besteht kohle | kohleausstieg
+= Aus Bäumen und Pflanzen, die vor Millionen Jahren im Sumpf versanken und stark gepresst wurden. Steinkohle ist älter und brennt heißer als Braunkohle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohle
+
+3874 Woraus wird Papier gemacht?
+~ papier | papier herstellung | wie wird papier gemacht | altpapier recycling | din a4 maße
+= Aus Holzfasern oder Altpapier, die mit Wasser zu Brei verrührt, gepresst und getrocknet werden. Recyclingpapier spart viel Holz, Wasser und Energie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Papier
+
+3875 Wie wirkt Seife?
+~ seife | seife selber machen | warum macht seife sauber | kernseife | hände waschen seife
+= Ihre Teilchen halten mit einem Ende Fett und mit dem anderen Wasser fest. So wird Schmutz weggespült, und viele Viren gehen kaputt. Wasch die Hände 20 bis 30 Sekunden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seife
+
+3876 Wie hält Parfüm länger?
+~ parfüm | parfum | parfüm auftragen | duft hält nicht
+= Sprüh es auf eingecremte Haut an Hals und Handgelenke und reib nicht. Eau de Parfum hält länger als Eau de Toilette, weil mehr Duftöl darin ist. Kühl und dunkel lagern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Parfüm
+
+3877 Was ist Osmose?
+~ osmose | osmoseanlage | warum platzen kirschen bei regen | halbdurchlässige membran
+= Wasser wandert durch eine feine Haut dorthin, wo mehr Salz oder Zucker gelöst ist. Deshalb platzen reife Kirschen bei Regen und zieht gesalzene Gurke Wasser.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Osmose
+
+3878 Wer war Shakespeare?
+~ shakespeare | romeo und julia autor | william shakespeare | sein oder nicht sein
+= Der berühmteste englische Dichter, 1564 in Stratford-upon-Avon getauft und 1616 gestorben. Von ihm stammen „Romeo und Julia“, „Hamlet“ und „Macbeth“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/William_Shakespeare
+
+3879 Wer war Odysseus?
+~ odysseus | odyssee | ithaka | held von troja | penelope | zyklop
+= Ein kluger König aus der griechischen Sage. Er erfand die List mit dem hölzernen Pferd vor Troja und irrte dann zehn Jahre umher, bis er zu Penelope nach Ithaka heimkam.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Odysseus
+
+3880 Wer war Herakles?
+~ herakles | herkules | zwölf aufgaben | sohn des zeus | stärkster held griechenland
+= Der stärkste Held der griechischen Sage und Sohn des Zeus. Er musste zwölf schwere Aufgaben lösen, etwa die vielköpfige Hydra besiegen. Bei den Römern heißt er Herkules.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herakles
+
+3881 Wer ist Athene?
+~ athene | göttin der weisheit | athena | eule göttin | schutzgöttin athen
+= Die griechische Göttin der Weisheit und Beschützerin von Athen. Sie kam der Sage nach fertig gerüstet aus dem Kopf von Zeus. Ihr Zeichen ist die Eule.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Athene
+
+3882 Wer ist Thor?
+~ thor | donnergott | hammer thor | nordische götter | donnerstag herkunft | odin
+= Der Donnergott der Germanen, Sohn von Odin. Mit seinem Hammer Mjölnir kämpft er gegen Riesen. Nach ihm, auch Donar genannt, heißt der Donnerstag.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Thor
+
+3883 Wer war Buddha?
+~ siddhartha gautama | gründer buddhismus | erleuchtung | dicker buddha
+= Siddhartha Gautama, der vor rund 2.500 Jahren in Nordindien lebte. Er fand durch Meditation zur Erleuchtung und begründete den Buddhismus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Siddhartha_Gautama
+
+3884 Was ist der Islam?
+~ muslime | mohammed
+= Eine Weltreligion mit einem Gott, Allah. Ihr Buch ist der Koran, ihr Prophet Mohammed. Gläubige beten fünfmal am Tag, fasten im Ramadan und reisen möglichst einmal nach Mekka.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Islam
+
+3885 Was ist das Christentum?
+~ christentum | christen | jesus christus | katholisch evangelisch unterschied
+= Die größte Religion der Welt. Christen glauben, dass Jesus Gottes Sohn ist, der am Kreuz starb und auferstand. Ihr Buch ist die Bibel, große Kirchen sind katholisch, evangelisch und orthodox.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Christentum
+
+3886 Was ist Philosophie?
+~ philosophie | philosoph | sinn des lebens frage | philosophieren | liebe zur weisheit
+= Das Nachdenken über große Fragen: Was ist wahr, was ist gut, wie soll man leben? Das Wort ist griechisch und heißt „Liebe zur Weisheit“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Philosophie
+
+3887 Was ist der Unterschied zwischen Psychologe und Psychiater?
+~ psychologie | psychologe | psychiater | psychotherapeut unterschied | was macht ein psychologe
+= Ein Psychiater ist Arzt und darf Medikamente verschreiben. Ein Psychologe hat studiert, wie Menschen denken und fühlen. Therapien machen beide nur mit Zusatzausbildung als Psychotherapeut.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Psychiater
+
+3888 Was ist Soziologie?
+~ soziologie | soziologe | gesellschaft wissenschaft | soziologie studieren
+= Die Wissenschaft davon, wie Menschen zusammenleben: Familie, Arbeit, Gruppen und Ungleichheit. Sie arbeitet viel mit Umfragen und Statistik.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Soziologie
+
+3889 Was macht ein Archäologe?
+~ archäologie | archäologe | ausgrabung | alte scherben gefunden | troja schliemann
+= Er gräbt Überreste früherer Menschen aus und erforscht, wie sie gelebt haben. Findest du selbst etwas Altes im Boden, lass es liegen und melde es der Denkmalbehörde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Archäologie
+
+3890 Was ist der Unterschied zwischen Astrologie und Astronomie?
+~ astrologie | astronomie | sternenkunde | sterndeutung | stimmen horoskope
+= Astronomie ist die Wissenschaft von Sternen und Planeten. Astrologie deutet daraus Charakter und Zukunft, wissenschaftlich belegt ist das nicht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Astrologie
