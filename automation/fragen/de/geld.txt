@@ -335,7 +335,7 @@
 # Tipp
 
 1970 Lohnt sich eine BahnCard?
-~ bahncard | bahncard 25 | bahncard 50 | bahncard kündigen | deutschlandticket | was kostet das deutschlandticket
+~ bahncard | bahncard 25 | bahncard 50 | bahncard kündigen
 = Ja, wenn du mehr sparst, als sie kostet: Rechne deine Fahrten im Jahr zusammen. Sie verlängert sich von selbst, kündige rechtzeitig. Für viele Nahverkehrsfahrten passt das Deutschlandticket besser.
 > BahnCard kündigen | l42
 # Tipp
@@ -357,3 +357,147 @@
 = Sie bestimmen, wie viel Steuer monatlich vom Lohn abgeht. Ledige haben 1, Alleinerziehende 2, Ehepaare 4 und 4 oder 3 und 5, der Zweitjob hat 6. Nach der Steuererklärung gleicht sich das meist aus.
 > -
 # Einkommensteuergesetz | https://www.gesetze-im-internet.de/estg/__38b.html | DE
+
+2671 Wie hoch ist der Grundfreibetrag?
+~ ab wann zahlt man steuern | steuerfrei verdienen | wie viel darf man steuerfrei verdienen | grundfreibetrag 2026 | einkommen ohne steuer
+= Seit 2026 bleiben 12.348 Euro zu versteuerndes Einkommen im Jahr steuerfrei, bei Ehepaaren zusammen das Doppelte.
+> -
+# Einkommensteuergesetz | https://www.gesetze-im-internet.de/estg/__32a.html | DE
+
+2672 Wie viel Zinsen sind steuerfrei?
+~ freistellungsauftrag | sparerpauschbetrag | sparer-pauschbetrag | steuer auf zinsen | kapitalertragsteuer vermeiden
+= 1.000 Euro im Jahr pro Person, bei Ehepaaren 2.000 Euro. Stell bei deiner Bank einen Freistellungsauftrag, sonst zieht sie die Steuer gleich ab.
+> Freistellungsauftrag prüfen | m12
+# Einkommensteuergesetz | https://www.gesetze-im-internet.de/estg/__20.html | DE
+
+2673 Wie hoch ist die Pendlerpauschale?
+~ entfernungspauschale | fahrt zur arbeit absetzen | kilometer steuer | arbeitsweg steuererklärung | fahrtkosten steuer
+= 38 Cent pro Kilometer einfache Strecke und Arbeitstag, auch mit Bahn oder Fahrrad. Beispiel: 20 Kilometer an 200 Tagen sind 1.520 Euro.
+> Fahrten zur Arbeit für die Steuer notieren | m12
+# Einkommensteuergesetz | https://www.gesetze-im-internet.de/estg/__9.html | DE
+
+2674 Wie viel kann ich fürs Homeoffice absetzen?
+~ homeoffice pauschale | arbeitszimmer steuer | von zuhause arbeiten steuer | tagespauschale homeoffice | homeoffice tage zählen
+= 6 Euro pro Tag, höchstens 1.260 Euro im Jahr. Notier dir die Tage. Das gilt auch ohne eigenes Arbeitszimmer.
+> Homeoffice-Tage notieren | m1
+# Einkommensteuergesetz | https://www.gesetze-im-internet.de/estg/__4.html | DE
+
+2675 Kann ich Handwerker von der Steuer absetzen?
+~ handwerkerkosten steuer | putzhilfe absetzen | haushaltsnahe dienstleistungen | handwerkerrechnung steuererklärung | gärtner absetzen
+= Ja, 20 Prozent der Arbeitskosten: bei Handwerkern höchstens 1.200 Euro im Jahr, bei Hilfen im Haushalt höchstens 4.000 Euro. Wichtig sind eine Rechnung und Überweisung, nicht bar.
+> Handwerkerrechnungen für die Steuer sammeln | m12
+# Einkommensteuergesetz | https://www.gesetze-im-internet.de/estg/__35a.html | DE
+
+2676 Wie viel darf ich im Ehrenamt verdienen?
+~ ehrenamtspauschale | übungsleiterpauschale | trainer im verein geld | aufwandsentschädigung steuerfrei | ehrenamt steuer
+= Als Trainer oder Betreuer 3.300 Euro im Jahr steuerfrei, für andere Ehrenämter 960 Euro.
+> -
+# Einkommensteuergesetz | https://www.gesetze-im-internet.de/estg/__3.html | DE
+
+2677 Ist mein Geld auf der Bank sicher?
+~ einlagensicherung | bank pleite | geld weg wenn bank pleite | 100.000 euro gesichert | wie sicher ist mein konto
+= Bis 100.000 Euro pro Person und Bank sind gesetzlich geschützt. Hast du mehr, verteil es auf mehrere Banken.
+> -
+# Einlagensicherungsgesetz | https://www.gesetze-im-internet.de/einsig/__8.html | DE
+
+2678 Bekomme ich ein Konto trotz Schulden?
+~ basiskonto | konto ohne schufa | bank lehnt konto ab | konto für jeden | jedermannkonto
+= Ja, jeder mit rechtmäßigem Aufenthalt in der EU hat Anspruch auf ein Basiskonto. Die Bank muss es innerhalb von zehn Geschäftstagen anbieten.
+> Basiskonto beantragen | i3
+# Zahlungskontengesetz | https://www.gesetze-im-internet.de/zkg/__31.html | DE
+
+2679 Mein Konto wurde gepfändet, was tun?
+~ pfändungsschutzkonto | konto gesperrt wegen schulden | geld auf dem konto gepfändet
+= Lass dein Konto sofort bei der Bank in ein P-Konto umwandeln, darauf hast du ein Recht. Dann bleibt ein Grundbetrag im Monat geschützt. Hol dir Hilfe bei einer kostenlosen Schuldnerberatung.
+> Schuldnerberatung anrufen | i1
+# Zivilprozessordnung | https://www.gesetze-im-internet.de/zpo/__850k.html | DE
+
+2680 Wie lange dauert eine Privatinsolvenz?
+~ privatinsolvenz | restschuldbefreiung | schuldenfrei werden | verbraucherinsolvenz | überschuldet
+= Drei Jahre, danach werden die restlichen Schulden meist erlassen. Geh zuerst zu einer anerkannten Schuldnerberatung, sie ist oft kostenlos.
+> Schuldnerberatung anrufen | i3
+# Insolvenzordnung | https://www.gesetze-im-internet.de/inso/__287.html | DE
+
+2681 Wie kündige ich ein Abo im Internet?
+~ kündigungsbutton | abo online kündigen | fitnessstudio kündigen online | vertrag im internet kündigen | streaming abo beenden
+= Auf der Webseite muss ein gut sichtbarer Knopf wie „Verträge hier kündigen“ stehen. Fehlt er, darfst du jederzeit ohne Frist kündigen. Speicher die Bestätigung.
+> Kündigung prüfen | i7
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__312k.html | DE
+
+2682 Wie lange läuft ein Vertrag nach der Mindestlaufzeit weiter?
+~ vertrag verlängert sich automatisch | automatische verlängerung | abo verlängert um ein jahr | mindestlaufzeit vorbei | stillschweigende verlängerung
+= Neuere Verträge laufen dann nur unbefristet weiter und du kannst jederzeit mit höchstens einem Monat Frist kündigen. Das gilt für Verträge ab März 2022.
+> Vertrag kündigen | i14
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__309.html | DE
+
+2683 Was kostet Schwarzfahren?
+~ ohne fahrschein erwischt | ticket vergessen kontrolle | fahrkarte vergessen | erhöhtes beförderungsentgelt | 60 euro bahn
+= Bis zu 60 Euro. Hattest du ein gültiges persönliches Ticket nur nicht dabei, zeig es innerhalb einer Woche vor, dann wird es deutlich günstiger.
+> Ticket nachträglich vorzeigen | i2
+# Verordnung über Beförderungsbedingungen | https://www.gesetze-im-internet.de/befbedv/__9.html | DE
+
+2684 Wie viel Pfand gibt es auf Flaschen und Dosen?
+~ flaschenpfand | pfand dose | pfandflasche wert | 8 cent pfand | 25 cent pfand
+= 25 Cent auf Einwegflaschen und Dosen. Bei Mehrweg sind es meist 8 Cent für Bier und 15 Cent für Wasser- und Saftflaschen.
+> Pfand wegbringen | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Flaschenpfand | DE
+
+2685 Wie viele Zigaretten darf ich aus dem Urlaub mitbringen?
+~ zollfrei einkaufen | alkohol mitbringen zoll | freimenge zoll | stange zigaretten urlaub | was darf man aus der türkei mitbringen
+= Aus Ländern außerhalb der EU ab 17 Jahren 200 Zigaretten und 1 Liter Schnaps. Andere Waren sind bis 430 Euro bei Flugreisen frei, mit Auto oder Bahn bis 300 Euro.
+> -
+# Zoll | https://www.zoll.de/DE/Privatpersonen/Reisen/Rueckkehr-aus-einem-Nicht-EU-Staat/Zoll-und-Steuern/Reisefreimengen/reisefreimengen_node.html | DE
+
+2686 Wie finde ich günstige Angebote?
+~ preisvergleich | rabattcode | angebote finden | billiger kaufen
+= Vergleich Preise auf einem Vergleichsportal und schau dir den Preisverlauf an. Viele Rabatte sind nur auf den Listenpreis gerechnet. Schlaf eine Nacht drüber.
+> Preis noch einmal vergleichen | i1
+# Tipp
+
+2687 Wie teile ich Kosten unter Freunden auf?
+~ rechnung teilen | geld ausgelegt | urlaubskasse | wer schuldet wem | gemeinsame ausgaben app
+= Alle Ausgaben zusammenzählen und durch die Personen teilen, wer weniger gezahlt hat, gleicht aus. Bei Reisen hilft eine App wie Splitwise.
+> Ausgelegtes Geld zurückholen | i3
+# Tipp
+
+2688 Ich habe einem Freund Geld geliehen, was nun?
+~ geld verliehen | freund zahlt nicht zurück | geld leihen freunde | schuldschein | schulden eintreiben freund
+= Vereinbart schriftlich, wie viel und bis wann, auch kleine Raten helfen. Eine kurze Nachricht mit Datum reicht als Beleg.
+> Geliehenes Geld zurückfordern | i14
+# Tipp
+
+2689 Wie bringe ich Kindern den Umgang mit Geld bei?
+~ kinder und geld | taschengeld lernen | sparschwein | kind spart | kindern sparen beibringen
+= Festes Taschengeld am gleichen Tag, das Kind darf selbst entscheiden und auch Fehler machen. Drei Gläser helfen: ausgeben, sparen, schenken.
+> Taschengeld geben | d7
+# Tipp
+
+2690 Wie spare ich für den Urlaub?
+~ urlaubskasse sparen | geld für reise zurücklegen | urlaub finanzieren | sparen auf ein ziel | reisekasse
+= Teil den Preis durch die Monate bis zur Reise und richte gleich nach dem Gehalt einen Dauerauftrag ein. 1.200 Euro in zehn Monaten sind 120 Euro im Monat.
+> Geld für den Urlaub zurücklegen | m1
+# Tipp
+
+2691 Was ist die 50-30-20-Regel?
+~ gehalt aufteilen | budget regel | wie viel für miete ausgeben | geld einteilen
+= 50 Prozent vom Netto für Wohnen und Nötiges, 30 Prozent für Wünsche, 20 Prozent zum Sparen. Bei teurer Miete pass die Zahlen an.
+> Monatsbudget prüfen | m1
+# Tipp
+
+2692 Welche Kosten vergisst man oft im Jahr?
+~ jährliche kosten | unerwartete rechnungen | jahresausgaben | versicherung jährlich abgebucht | geld reicht nicht im januar
+= Versicherungen, Kfz-Steuer, Nebenkosten-Nachzahlung, Geschenke, TÜV und Rundfunkbeitrag. Zähl sie zusammen und leg jeden Monat ein Zwölftel zurück.
+> Geld für Jahreskosten zurücklegen | m1
+# Tipp
+
+2781 Was kostet das Deutschlandticket?
+~ deutschlandticket preis | d-ticket | 49 euro ticket | monatskarte bus und bahn | deutschlandticket 2027
+= Ab Januar 2027 kostet es 66,80 Euro im Monat, bis Ende 2026 noch 63 Euro. Es gilt in Bussen und Bahnen im Nahverkehr, nicht im ICE oder IC, und ist monatlich kündbar.
+> Deutschlandticket prüfen | m1
+# Bundesregierung | https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074 | DE
+
+2782 Wann ist Black Friday?
+~ black friday | cyber monday | black week | rabatte im november | schnäppchen november
+= Am Freitag nach dem vierten Donnerstag im November. Der Montag danach ist Cyber Monday.
+> Angebote am Black Friday ansehen | y11-20
+# Wikipedia | https://de.wikipedia.org/wiki/Black_Friday | DE
