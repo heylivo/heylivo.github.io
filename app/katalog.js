@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 41; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 42; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -176,7 +176,7 @@
       howto: /^(comment |pourquoi |que (faire|dois|puis|faut|peut|mettre|ecrire|dire|signifie) ?|qu (est ce|y) |puis je |peut on |est ce que |dois je |faut il |je peux |je dois |quel est |quelle est )/,
       fact: /^(quand|en quelle annee) (est|sont|etait|commence|tombe|finit|se|a|ont|s) (?!(mon|ma|mes|notre|nos) )/, plain: /^(qui|que|qu|pourquoi|comment|tous les combien|a quelle frequence|faut il) /,
       back: /resili|annul|rembours|retract|echang|retour/,
-      own: /^qui .*(aujourd hui|demain|maintenant)( |$)|^quand (ai je|avais je|dois je|vais je|est ce que je|j ai|je)( |$)|^quand (est|sont|expire|finit|se termine|commence|etait) |^combien .*(il me reste|me reste t il|reste t il|encore)( |$)|^quel age a( |$)|^combien( .*)? (jusqu|avant)( |$)/,
+      own: /^qui .*(aujourd hui|demain|maintenant)( |$)|^quand (ai je|avais je|dois je|vais je|est ce que je|j ai|je)( |$)|^quand (est|sont|expire|finit|se termine|commence|etait) |^combien .*(il me reste|me reste t il|reste t il|encore)( |$)(?!acceptable)|^quel age a( |$)|^combien( .*)? (jusqu|avant)( |$)(?!\S+(er|ir|re) )/,
       app: /(^| )(livo|heylivo|app|appli|application)( |$)/,
       never: /(^| )(jours? feries?|ferie)( |$)|^(et )?(en|a|au) \S+( \S+)?$|(^| )(quelle heure est il|decalage horaire|fuseau horaire|quel temps fait il|va t il pleuvoir|il pleut|il neige|combien (font|fait) \d+)( |$)/,
       asks: /^(comment|que|qu|quand|ou|pourquoi|quel\S*|qui|puis je|peut on|est ce|dois je|faut il|y a t il|combien|tous les combien|a quel\S*|avec quoi|je peux|je dois|j ai|c est) ./,
