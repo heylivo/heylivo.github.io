@@ -119,7 +119,7 @@
 # Tipp
 
 326 Wie viel wiegt ein Ei?
-~ ei gewicht | ei gramm | wie viel gramm hat ein ei | gewicht ei größe m | eier größe m gramm | wie schwer ist ein ei | größe l ei gewicht
+~ ei gewicht | ei gramm | wie viel gramm hat ein ei | gewicht ei größe m | eier größe m gramm | wie schwer ist ein ei | größe l ei gewicht | wie viel wiegt ein hühnerei | gewicht ei | was wiegt ein hühnerei | ei größe m gewicht | eier größen | wie viel wiegt ein ei ohne schale | was bedeutet größe m bei eiern
 = In Größe M 53 bis 63 Gramm mit Schale, in Größe L 63 bis 73 Gramm.
 > Eier einkaufen | i7
 # Tipp
@@ -188,4 +188,46 @@
 ~ prozent berechnen | prozent ausrechnen | prozentrechnung | wie viel sind 20 prozent von 50 | rabatt ausrechnen | prozent im kopf rechnen | zehn prozent von etwas
 = Teile die Zahl durch 100 und nimm sie mal den Prozentwert. 20 Prozent von 50 Euro sind also 10 Euro.
 > Rabatt nutzen | i1
+# Tipp
+
+1126 Wie viel wiegt eine Zwiebel?
+~ gewicht zwiebel | wie schwer ist eine zwiebel | zwiebel gramm | wie viel gramm hat eine zwiebel | was wiegt eine zwiebel | eine zwiebel in gramm | wie viele zwiebeln sind 200 gramm | eine große zwiebel wie viel gramm | wie viele gramm sind zwei zwiebeln | zwei zwiebeln in gramm
+= Eine mittlere Zwiebel wiegt etwa 80 bis 100 Gramm, eine große bis zu 150. Zwei mittlere sind also knapp 200 Gramm.
+> Zwiebeln einkaufen | i3
+# Tipp
+
+1127 Wie viel wiegt eine Kartoffel?
+~ gewicht kartoffel | wie schwer ist eine kartoffel | kartoffel gramm | wie viele kartoffeln sind ein kilo | wie viel gramm hat eine kartoffel | was wiegt eine kartoffel | wie viele kartoffeln sind 500 gramm | eine kartoffel in gramm
+= Eine mittlere Kartoffel wiegt etwa 80 bis 100 Gramm. Ein Kilo sind also rund 10 bis 12 Stück.
+> Kartoffeln einkaufen | i3
+# Tipp
+
+1128 Wie viel wiegt eine Möhre?
+~ gewicht möhre | wie schwer ist eine karotte | karotte gramm | wie viel gramm hat eine möhre | wie viele möhren sind 500 gramm | was wiegt eine karotte | eine möhre in gramm | wie viele karotten sind ein kilo
+= Eine mittlere Möhre wiegt etwa 80 bis 100 Gramm. Ein Kilo sind rund 10 bis 12 Stück.
+> Möhren einkaufen | i3
+# Tipp
+
+1129 Wie viel wiegt eine Tomate?
+~ gewicht tomate | wie schwer ist eine tomate | tomate gramm | wie viel gramm hat eine tomate | wie viele tomaten sind 500 gramm | was wiegt eine tomate | wie viele tomaten sind ein kilo | cherrytomate gewicht
+= Eine normale Tomate wiegt etwa 80 bis 100 Gramm, eine Kirschtomate etwa 15. Für 500 Gramm brauchst du fünf bis sechs normale.
+> Tomaten einkaufen | i3
+# Tipp
+
+1130 Wie viel wiegt ein Apfel?
+~ gewicht apfel | wie schwer ist ein apfel | apfel gramm | wie viel gramm hat ein apfel | wie viele äpfel sind ein kilo | was wiegt ein apfel | ein apfel in gramm | wie viele äpfel sind 500 gramm
+= Ein mittlerer Apfel wiegt etwa 150 bis 180 Gramm. Ein Kilo sind also rund sechs Stück.
+> Äpfel einkaufen | i3
+# Tipp
+
+1131 Wie viel wiegt eine Banane?
+~ gewicht banane | wie schwer ist eine banane | banane gramm | wie viel gramm hat eine banane | was wiegt eine banane | banane ohne schale gewicht | wie viele bananen sind ein kilo
+= Mit Schale etwa 180 Gramm, ohne Schale etwa 120. Ein Kilo sind fünf bis sechs Stück.
+> Bananen einkaufen | i3
+# Tipp
+
+1132 Wie viel ist eine Knoblauchzehe in Gramm?
+~ gewicht knoblauchzehe | wie viel wiegt eine knoblauchzehe | knoblauchzehe gramm | eine zehe knoblauch wie viel | wie viel knoblauchpulver für eine zehe | knoblauchpulver statt knoblauch | wie viel pulver ersetzt eine knoblauchzehe
+= Eine Zehe wiegt etwa 3 bis 5 Gramm. Statt einer Zehe nimmst du etwa einen viertel Teelöffel Knoblauchpulver.
+> Knoblauch einkaufen | i3
 # Tipp

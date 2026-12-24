@@ -191,7 +191,7 @@
 # Tipp
 
 671 Wie bringe ich mein Kind zum Einschlafen?
-~ kind schläft nicht ein | kind einschlafen | kind will nicht schlafen | einschlafritual | abendritual kinder | kind geht nicht ins bett | kleinkind schläft nicht ein
+~ kind schläft nicht ein | kind einschlafen | kind will nicht schlafen | einschlafritual | abendritual kinder | kind geht nicht ins bett | kleinkind schläft nicht ein | mein kind schläft nicht ein | mein sohn schläft abends nicht ein
 = Ein fester Ablauf hilft: waschen, Zähne putzen, vorlesen, Licht aus, immer zur gleichen Zeit. Bildschirme gehören mindestens eine Stunde vorher aus.
 > Abendritual | d1
 # Tipp
@@ -261,3 +261,135 @@
 = Trag dir eine feste Stunde pro Woche wie einen Termin ein und tausch dich mit Partner, Familie oder Freunden ab. Kleine Pausen am Tag zählen auch.
 > Zeit für mich | d7
 # Tipp
+
+1059 Ab wann bekommt ein Baby Brei?
+~ wann mit beikost anfangen | ab wann beikost | ab wann darf ein baby brei essen | ab welchem monat brei | wann fängt man mit brei an | beikost starten wann | ab wann darf mein baby gemüse essen | ab wann füttert man babys zu | erster brei baby | wann bekommt das baby den ersten brei | ab wann darf mein baby möhrenbrei | ab wann karottenbrei baby
+= Frühestens nach dem vierten Monat und spätestens zu Beginn des siebten Monats. Gut ist der Start, wenn dein Baby mit etwas Hilfe sitzt und sich für dein Essen interessiert. Bist du unsicher, frag die Kinderärztin oder den Kinderarzt.
+> Mit dem ersten Brei anfangen | m1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/beikosteinfuehrung/
+
+1060 Wie lange kann man ein Fläschchen aufheben?
+~ wie lange hält angerührte babymilch | wie lange ist säuglingsmilch haltbar | kann ich babymilch wieder aufwärmen | fläschchen noch mal aufwärmen | reste vom fläschchen aufheben | wie lange darf man ein fläschchen stehen lassen | kann ich fläschchen vorbereiten | fertige babymilch aufbewahren | milchflasche baby wie lange haltbar
+= Höchstens zwei Stunden, danach gehört die Milch weggeschüttet. Bereite jedes Fläschchen am besten frisch zu und wärme Reste nicht noch einmal auf.
+> Pulvermilch nachkaufen | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/alltagstipps/0-12-monate/saeuglingsmilch-zubereitung/
+
+1061 Wie viel sollte ein Kind trinken?
+~ wie viel wasser braucht ein kind | wie viel trinken kinder am tag | trinkmenge kind | wie viel soll mein kind am tag trinken | wie viel liter kind trinken | mein kind trinkt zu wenig | wie viel trinkt ein kleinkind | trinkmenge kleinkind | wie viel muss ein dreijähriger trinken
+= Zwischen zwei und sechs Jahren etwa einen Dreiviertelliter bis einen Liter am Tag. Am besten sind Wasser und ungesüßter Tee. An heißen Tagen darf es mehr sein.
+> Trinkflasche für das Kind füllen | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/trinken-getraenke/
+
+1062 Wie oft badet man ein Baby?
+~ wie oft muss man ein baby baden | wie oft soll ich mein baby baden | baby baden wie oft in der woche | muss ein baby jeden tag gebadet werden | baby jeden tag baden | wie lange badet man ein baby | wie lange darf ein baby in der badewanne bleiben | säugling baden wie oft
+= Ein- bis zweimal in der Woche reicht, jeweils fünf bis zehn Minuten. Lass dein Baby dabei nie allein, auch nicht für einen Moment.
+> Baby baden | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/baden/
+
+1063 Wann fällt der Nabel beim Baby ab?
+~ nabelschnur baby wann ab | wann fällt die nabelschnur ab | nabelschnurrest abfallen | wie lange dauert es bis der nabel abfällt | nabel baby pflegen | nabelpflege baby | bauchnabel neugeborenes pflege | wie pflege ich den nabel vom baby
+= Meist innerhalb von zwei Wochen nach der Geburt. Halte den Nabel sauber und trocken. Wird er rot, nass oder riecht er, zeig ihn der Hebamme oder dem Kinderarzt.
+> Nabel anschauen | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/nabelpflege/
+
+1064 Wann fangen Babys an zu fremdeln?
+~ ab wann fremdeln babys | fremdeln baby wann | mein baby fremdelt | in welchem alter fremdeln babys | baby weint bei fremden | baby hat angst vor fremden | warum fremdelt mein baby | fremdeln was tun
+= Meist zwischen sechs und acht Monaten. Das ist normal und zeigt, dass dein Baby vertraute Menschen erkennt. Lass ihm Zeit und bleib in seiner Nähe.
+> Ruhigen Besuch planen | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/erste-gefuehle/fremdeln/
+
+1065 Wann spricht ein Kind die ersten Wörter?
+~ ab wann sprechen kinder | wann fangen kinder an zu sprechen | erstes wort baby wann | ab wann sagt ein baby mama | wann sagt ein baby das erste wort | wann lernen babys sprechen | in welchem alter sprechen kinder | mein kind spricht noch nicht | ab wann reden kinder
+= Die meisten Kinder sagen die ersten Wörter zwischen einem und anderthalb Jahren. Manche sind früher dran, andere brauchen länger. Machst du dir Sorgen, sprich es bei der nächsten U-Untersuchung an.
+> Sprechen bei der U-Untersuchung ansprechen | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/
+
+1066 Wie viele Wörter spricht ein Kind mit zwei Jahren?
+~ wortschatz kind 2 jahre | wie viele wörter kann ein zweijähriger | wie viele worte sollte ein kind mit 2 sprechen | wortschatz zweijährige | wie viele wörter mit 20 monaten | wie viel spricht ein zweijähriges kind | wortschatz kleinkind
+= Mit etwa 20 Monaten sind es oft zwischen 50 und 200 Wörter, die Spanne ist also groß. Sprich viel mit deinem Kind, sing und lies vor. Spricht es deutlich weniger, frag in der Kinderarztpraxis nach.
+> Bilderbuch vorlesen | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/
+
+1067 Wann bekommt ein Baby die ersten Zähne?
+~ erste zähne baby wann | ab wann zahnen babys | wann fangen babys an zu zahnen | wann kommt der erste zahn | in welchem monat kommen die ersten zähne | ab welchem alter bekommen babys zähne | baby zahnt wann | wann bekommen babys zähne
+= Meist zwischen sechs und acht Monaten. Manche Babys sind früher oder später dran. Ab dem ersten Zahn beginnt das Zähneputzen.
+> Babyzahnbürste besorgen | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/zahnentwicklung/
+
+1068 Wie viele Milchzähne hat ein Kind?
+~ anzahl milchzähne | wann sind alle milchzähne da | wie viele zähne hat ein kleinkind | wann ist das milchgebiss vollständig | wann hat ein kind alle zähne | milchzähne wie viele | wie viele zähne hat ein kind mit 3
+= Es sind 20 Milchzähne. Mit etwa zweieinhalb Jahren sind sie meist alle da.
+> Zahnarzttermin fürs Kind machen | m6
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/zahnentwicklung/
+
+1069 Wie soll ein Baby schlafen?
+~ baby auf dem bauch schlafen | darf ein baby auf dem bauch schlafen | schlafposition baby | baby auf dem rücken schlafen | darf ein baby mit kissen schlafen | ab wann kissen für kinder | ab wann decke fürs baby | schlafsack oder decke baby | wie schläft ein baby sicher | plötzlicher kindstod vorbeugen
+= Im ersten Jahr immer auf dem Rücken, im Schlafsack und ohne Kissen oder Decke. Am sichersten ist ein eigenes Bett im Zimmer der Eltern. Das Zimmer sollte rauchfrei und nicht zu warm sein.
+> Passenden Babyschlafsack besorgen | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen/
+
+1070 Wann schläft ein Baby durch?
+~ ab wann schlafen babys durch | baby durchschlafen ab wann | mein baby schläft nicht durch | wann schlafen babys die nacht durch | wie lange schläft ein baby am stück | baby wacht nachts oft auf | ab welchem monat schläft ein baby durch
+= Mit etwa sechs Monaten schlafen viele Babys rund sechs Stunden am Stück, bis zum ersten Geburtstag dann sechs bis acht. Nachts kurz aufzuwachen ist ganz normal.
+> Feste Schlafenszeit einführen | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/babyschlaf/
+
+1071 Warum schreit mein Baby so viel?
+~ baby schreit viel | mein baby schreit ständig | baby hört nicht auf zu schreien | baby beruhigen | wie beruhige ich mein baby | wann hört das schreien beim baby auf | schreibaby was tun | baby weint die ganze zeit | wie lange schreien babys | baby lässt sich nicht beruhigen
+= In den ersten Wochen ist viel Schreien normal, um die sechste Woche am meisten und nach drei Monaten wird es weniger. Halte dein Baby nah bei dir. Schüttle es nie, das ist lebensgefährlich, und hol dir Hilfe, wenn dir die Kraft ausgeht.
+> -
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/schreien/
+
+1072 Ab wann können Kinder schwimmen lernen?
+~ ab wann schwimmkurs | wann seepferdchen machen | ab welchem alter schwimmen lernen | schwimmkurs ab wann | ab wann seepferdchen | in welchem alter lernen kinder schwimmen | wann soll mein kind schwimmen lernen | kind schwimmkurs alter
+= Mit etwa fünf Jahren sind die meisten Kinder so weit. Schwimmkurse sind oft lange voll, melde dein Kind also früh an. Auch mit Seepferdchen musst du am Wasser immer dabei sein.
+> Kind zum Schwimmkurs anmelden | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/3-6-jahre/schwimmen-lernen/
+
+1073 Ab wann kann ein Kind Laufrad fahren?
+~ laufrad ab wann | ab welchem alter laufrad | ab wann roller fahren kind | kinderroller ab wann | laufrad alter | mit wie viel jahren laufrad | ab wann ist ein laufrad sinnvoll | ab wann kann ein kind roller fahren
+= Etwa ab zwei bis drei Jahren. Ein passender Helm gehört von Anfang an dazu, und geübt wird abseits vom Verkehr.
+> Kinderhelm besorgen | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/1-3-jahre/spiel-und-fahrzeuge/
+
+1074 Ab wann darf ein Baby in die Sonne?
+~ baby in die sonne | darf ein baby in der sonne sein | sonnencreme baby | ab wann sonnencreme fürs baby | darf man babys mit sonnencreme eincremen | sonnenschutz baby | baby im sommer schützen | baby sonne schatten
+= Im ersten Lebensjahr gehört dein Baby gar nicht in die direkte Sonne. Schatten, leichte Kleidung und ein Sonnenhut schützen am besten. Auf Sonnencreme solltest du im ersten Jahr möglichst verzichten.
+> Sonnenhut fürs Baby einpacken | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/sonnenschutz/kinderhaut-schuetzen/
+
+1075 Was ist der Nachtschreck?
+~ kind schreit nachts und lässt sich nicht beruhigen | nachtschreck kind | nachtschreck was tun | mein kind schreit im schlaf | kind wacht nachts schreiend auf | pavor nocturnus | kind schreit nachts plötzlich | unterschied nachtschreck albtraum
+= Beim Nachtschreck schreit dein Kind im Tiefschlaf und lässt sich nicht trösten. Bleib da, pass auf, dass es sich nicht verletzt, und warte ab. Nach einigen Minuten schläft es weiter und weiß morgens nichts davon.
+> Ruhigen Abend für das Kind planen | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/schlafprobleme/naechtliche-aengste/
+
+1076 Wie viel Schlaf braucht ein Kleinkind?
+~ wie viele stunden schläft ein kleinkind | schlafbedarf zweijährige | wie viel schlaf braucht ein zweijähriger | wie viel schlaf mit 3 jahren | schlafbedarf kleinkind | wie lange schläft ein dreijähriges kind | wie viel schläft ein kind mit 2 | wie viel schlaf braucht ein kindergartenkind
+= Mit zwei Jahren etwa 12 bis 13 Stunden, mit drei oder vier Jahren etwa 11 bis 12. Bis zu zwei Stunden mehr oder weniger sind normal.
+> Kind ins Bett bringen | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/1-6-jahre/schlafbedarf/
+
+1077 Wie lange sollte man stillen?
+~ wie lange stillen | stillen wie viele monate | wie lange soll ich mein baby stillen | stillen dauer | wie lange voll stillen | stillen empfehlung monate | wann abstillen | wann soll ich abstillen | bis wann stillt man
+= Ideal sind sechs Monate volles Stillen, mindestens aber bis zum Beginn des fünften Monats. Danach kannst du neben dem Brei weiterstillen, so lange ihr beide mögt.
+> Mit der Hebamme über das Stillen sprechen | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/stillen/
+
+1078 Darf ich in der Stillzeit Kaffee trinken?
+~ kaffee stillzeit | stillen und kaffee | darf man beim stillen alkohol trinken | alkohol stillzeit | stillen alkohol | darf ich beim stillen ein glas wein trinken | was darf man beim stillen nicht trinken | wie viel kaffee beim stillen
+= Kaffee nur in kleinen Mengen, und auf Alkohol verzichtest du am besten ganz. Beides geht in die Muttermilch über. Trink dafür viel Wasser.
+> Genug Wasser trinken | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/stillen/ernaehrung-der-mutter/
+
+1079 Bis wann ist Bettnässen normal?
+~ mein kind macht ins bett | kind macht nachts ins bett | bettnässen kind | bettnässen bis welches alter | kind nässt ein | fünfjähriger macht noch ins bett | ab wann sind kinder nachts trocken | kind nachts trocken wann | mein sohn ist fünf und noch nicht trocken nachts | meine tochter ist nachts noch nicht trocken
+= Bis etwa fünf Jahre ist es normal, dann sind die meisten Kinder auch nachts trocken. Schimpfe nicht, dein Kind macht es nicht mit Absicht. Passiert es danach noch oft, frag in der Kinderarztpraxis.
+> Kinderarzt auf das Bettnässen ansprechen | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/schlafprobleme/bettnaessen/
+
+1080 Wie hoch ist das Kindergeld?
+~ wie viel kindergeld bekomme ich | kindergeld höhe | kindergeld 2026 | wie viel kindergeld gibt es | wie viel kindergeld für zwei kinder | kindergeld pro kind | wie viel euro kindergeld | kindergeld betrag
+= 2026 sind es 259 Euro im Monat für jedes Kind. Ob sich der Betrag geändert hat, siehst du bei der Familienkasse.
+> Kindergeld-Eingang prüfen | m1
+# Bundesagentur für Arbeit | https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld/kindergeld-anspruch-hoehe-dauer | DE

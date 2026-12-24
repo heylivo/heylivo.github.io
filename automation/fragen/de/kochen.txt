@@ -35,7 +35,7 @@
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/mindesthaltbarkeitsdatum
 
 45 Welche Temperatur sollte der Gefrierschrank haben?
-~ gefrierschrank temperatur | wie viel grad im gefrierfach | wie kalt muss der gefrierschrank sein | gefriertruhe temperatur | tiefkühler temperatur | gefriertruhe wie viel grad | gefrierfach einstellen
+~ gefrierschrank temperatur | wie viel grad im gefrierfach | wie kalt muss der gefrierschrank sein | gefriertruhe temperatur | tiefkühler temperatur | gefriertruhe wie viel grad | gefrierfach einstellen | welche temperatur gehört in den gefrierschrank | gefrierfach wie viel grad | gefrierschrank einstellen | wie viel grad gefriertruhe | temperatur tiefkühltruhe
 = Minus 18 Grad.
 > Gefrierschrank abtauen | m12
 # Verbraucherzentrale Niedersachsen | https://www.verbraucherzentrale-niedersachsen.de/wissen/lebensmittel/gesund-ernaehren/tipps-und-tricks-beim-einfrieren-und-auftauen-120371
@@ -161,8 +161,8 @@
 # Verbraucherzentrale Niedersachsen | https://www.verbraucherzentrale-niedersachsen.de/wissen/lebensmittel/gesund-ernaehren/tipps-und-tricks-beim-einfrieren-und-auftauen-120371
 
 176 Was kann ich statt Eiern beim Backen nehmen?
-~ ei ersatz backen | eier ersetzen | backen ohne ei | kein ei im haus | ei ersatz beim backen | kuchen ohne eier | keine eier im haus kuchen | ersatz für eier im teig | vegan backen ohne ei
-= Für ein Ei zum Beispiel eine halbe zerdrückte Banane oder etwa 80 Gramm Apfelmus. Das klappt gut bei Rührkuchen.
+~ ei ersatz backen | eier ersetzen | backen ohne ei | kein ei im haus | ei ersatz beim backen | kuchen ohne eier | keine eier im haus kuchen | ersatz für eier im teig | vegan backen ohne ei | womit kann ich eier beim backen ersetzen | ei ersatz | kuchen ohne ei | was statt ei im kuchen | keine eier im haus | ei ersetzen backen | veganer eiersatz | apfelmus statt ei
+= Für ein Ei nimmst du etwa 80 Gramm Apfelmus oder eine halbe zerdrückte Banane. Auch ein Esslöffel geschrotete Leinsamen mit drei Esslöffeln Wasser hält den Teig zusammen.
 > Eier einkaufen | i1
 # Tipp
 
@@ -251,19 +251,19 @@
 # Tipp
 
 351 Was kann ich statt Sahne nehmen?
-~ sahne ersatz | sahne ersetzen | ersatz für sahne | keine sahne im haus | soße ohne sahne | milch statt sahne | leichte alternative zu sahne
-= Zum Kochen gehen Milch mit etwas Butter, Frischkäse oder Kokosmilch. Steif schlagen kannst du diese aber nicht.
+~ sahne ersatz | sahne ersetzen | ersatz für sahne | keine sahne im haus | soße ohne sahne | milch statt sahne | leichte alternative zu sahne | womit kann ich sahne ersetzen | was statt sahne | kochen ohne sahne | alternative zu sahne
+= In Soßen gehen Milch mit etwas Stärke, Frischkäse, Schmand oder Kokosmilch. Zum Aufschlagen klappt das nicht, dafür brauchst du Sahne mit mindestens 30 Prozent Fett.
 > Sahne einkaufen | i1
 # Tipp
 
 352 Was kann ich statt Backpulver nehmen?
-~ backpulver ersatz | kein backpulver im haus | backpulver ersetzen | natron statt backpulver | ersatz für backpulver | backpulver durch natron ersetzen
-= Natron mit etwas Säure, zum Beispiel einem halben Teelöffel Natron und einem Esslöffel Zitronensaft oder Essig für 500 Gramm Mehl.
+~ backpulver ersatz | kein backpulver im haus | backpulver ersetzen | natron statt backpulver | ersatz für backpulver | backpulver durch natron ersetzen | womit kann ich backpulver ersetzen | kuchen ohne backpulver | backpulver weglassen | was statt backpulver | kann ich backpulver weglassen | backpulver vergessen
+= Mit Natron und etwas Säure: ein halber Teelöffel Natron und zwei Esslöffel Essig oder Zitronensaft auf 250 Gramm Mehl. Bei Biskuit reicht auch gut aufgeschlagenes Ei.
 > Backpulver einkaufen | i1
 # Tipp
 
 353 Was kann ich statt Butter beim Backen nehmen?
-~ butter ersatz backen | butter ersetzen | öl statt butter | margarine statt butter | keine butter im haus | kuchen ohne butter | butter durch öl ersetzen
+~ butter ersatz backen | butter ersetzen | öl statt butter | margarine statt butter | keine butter im haus | kuchen ohne butter | butter durch öl ersetzen | womit kann ich butter ersetzen | butter ersatz | was statt butter zum backen | backen mit öl statt butter | wie viel öl statt butter
 = Margarine in der gleichen Menge oder Öl, dann nimm nur etwa 80 Gramm Öl statt 100 Gramm Butter. Für Rührkuchen klappt das gut.
 > Butter einkaufen | i1
 # Tipp
@@ -659,8 +659,8 @@
 # Tipp
 
 483 Was kann ich statt Hefe nehmen?
-~ hefe ersetzen | ersatz für hefe | keine hefe da | brot ohne hefe | hefeersatz | backen ohne hefe | pizza ohne hefe
-= Backpulver oder Natron mit etwas Zitronensaft lassen den Teig auch aufgehen. Er schmeckt dann eher wie Brötchen aus Quark-Öl-Teig.
+~ hefe ersetzen | ersatz für hefe | keine hefe da | brot ohne hefe | hefeersatz | backen ohne hefe | pizza ohne hefe | womit kann ich hefe ersetzen | hefe ersatz | hefeteig ohne hefe | keine hefe im haus | trockenhefe statt frischer hefe | wie viel trockenhefe für einen würfel hefe | was statt hefe | pizzateig ohne hefe | brot backen ohne hefe
+= Ein Päckchen Trockenhefe ersetzt einen halben Würfel frische. Hast du gar keine Hefe, geht Backpulver, etwa ein Päckchen auf 500 Gramm Mehl. Der Teig wird dann nicht ganz so luftig.
 > Hefe kaufen | i3
 # Tipp
 
@@ -2121,3 +2121,33 @@
 = Ganz unten über dem Gemüsefach ist es am kältesten, dort liegen Fleisch und Fisch. In die Mitte kommen Milchprodukte, nach oben Käse und Reste. Butter und Getränke passen in die Tür, Obst und Gemüse ins Fach.
 > Kühlschrank aufräumen | m1
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/tipps-fuer-zu-hause/richtig-lagern
+
+1121 Kann man warmes Essen in den Kühlschrank stellen?
+~ heißes essen in den kühlschrank | warmes essen kühlschrank | darf man heißes in den kühlschrank stellen | essen abkühlen lassen vor dem kühlschrank | wie lange essen abkühlen lassen | suppe heiß in den kühlschrank | wann kommt gekochtes essen in den kühlschrank
+= Lass es erst abkühlen, aber höchstens etwa zwei Stunden, dann gehört es in den Kühlschrank. In flachen Schalen geht es schneller. Heißes Essen erwärmt sonst die anderen Lebensmittel.
+> Essen in den Kühlschrank stellen | i1
+# Tipp
+
+1122 Wie koche ich Kürbis?
+~ kürbis kochen | wie lange kocht kürbis | kürbis zubereiten | hokkaido kochen | muss man hokkaido schälen | kürbis schälen | wie bereite ich kürbis zu | kürbis im ofen | wie lange braucht kürbis im ofen | butternut kochen
+= In Würfeln braucht er im Topf etwa 15 Minuten, im Ofen bei 200 Grad etwa 30. Hokkaido kannst du mit Schale essen, Butternut schälst du besser. Schmeckt er bitter, iss ihn nicht.
+> Kürbis einkaufen | i1
+# Tipp
+
+1123 Wie mache ich Joghurt selbst?
+~ joghurt selber machen | joghurt selbst herstellen | naturjoghurt machen | wie macht man joghurt | joghurt ohne joghurtbereiter | joghurt aus milch machen | selbstgemachter joghurt
+= Erwärme einen Liter H-Milch auf etwa 45 Grad und rühr drei Löffel Naturjoghurt ein. Füll alles in saubere Gläser und halte es acht Stunden warm, zum Beispiel im Ofen mit Licht. Danach kommt er in den Kühlschrank.
+> Joghurt in den Kühlschrank stellen | i1
+# Tipp
+
+1124 Wie schneide ich Lauch?
+~ lauch schneiden | lauch waschen | lauch putzen | wie wasche ich lauch | porree putzen | porree schneiden | was isst man vom lauch | kann man das grüne vom lauch essen | wie bekomme ich den sand aus dem lauch
+= Schneide die Wurzel und welke Blätter ab und halbiere die Stange der Länge nach. Wasch den Sand zwischen den Schichten heraus und schneide dann Ringe. Auch das Hellgrüne schmeckt gut.
+> Lauch einkaufen | i1
+# Tipp
+
+1125 Womit kann ich Speisestärke ersetzen?
+~ speisestärke ersatz | keine stärke im haus | mehl statt stärke | soße ohne stärke binden | was statt speisestärke | maisstärke ersetzen | kartoffelstärke ersetzen
+= Mit Mehl, davon brauchst du etwa doppelt so viel. Rühr es erst mit kaltem Wasser glatt und lass die Soße dann ein paar Minuten kochen.
+> Speisestärke einkaufen | i1
+# Tipp

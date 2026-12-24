@@ -11,7 +11,7 @@
 # Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
 
 52 Wie bekomme ich Rotweinflecken raus?
-~ rotwein fleck entfernen | rotwein auf dem teppich | rotwein auf der bluse was tun | wie entferne ich rotwein | rotweinfleck | rotweinflecken auf dem hemd | rotwein verschüttet | rotweinfleck entfernen | rotwein aus tischdecke entfernen
+~ rotwein fleck entfernen | rotwein auf dem teppich | rotwein auf der bluse was tun | wie entferne ich rotwein | rotweinfleck | rotweinflecken auf dem hemd | rotwein verschüttet | rotweinfleck entfernen | rotwein aus tischdecke entfernen | rotwein auf hemd gekippt | wein auf hose verschüttet
 = Tupfe den Fleck sofort ab und reibe nicht. Dann mit kaltem Wasser ausspülen und bald waschen.
 > Reinigung: Fleck prüfen lassen | i2
 # Tipp
@@ -383,7 +383,7 @@
 # Tipp
 
 411 Wie reinige ich Silberbesteck?
-~ silber putzen | silber angelaufen | silberbesteck reinigen | silberschmuck reinigen | schmuck reinigen | angelaufenes silber | silberkette reinigen
+~ silber putzen | silber angelaufen | silberbesteck reinigen | silberschmuck reinigen | schmuck reinigen | angelaufenes silber | silberkette reinigen | wie putze ich silberne ohrringe | silberkette schwarz geworden | silberschmuck angelaufen | silberring putzen | silber ohrringe reinigen | wie wird silberschmuck wieder sauber | schmuck aus silber putzen | angelaufenes silber reinigen
 = Leg es mit Alufolie und einem Esslöffel Salz in heißes Wasser, nach wenigen Minuten glänzt es wieder. Nicht bei Schmuck mit Steinen oder Perlen.
 > Silber putzen | m6
 # Tipp
@@ -866,4 +866,52 @@
 ~ flusensieb waschmaschine | waschmaschine pumpt nicht ab | trockner sieb reinigen | flusensieb trockner | waschmaschine zieht kein wasser ab
 = Bei der Waschmaschine etwa alle zwei bis drei Monate, beim Trockner nach jedem Lauf. Stell vorher eine flache Schale unter, denn es kommt Wasser heraus.
 > Flusensieb reinigen | m3
+# Tipp
+
+1113 Was bedeuten die Zahlen am Heizkörper?
+~ heizung stufe 3 wie viel grad | zahlen am thermostat | heizung stufe 3 | heizkörper stufen temperatur | welche stufe heizung | was bedeutet stufe 2 an der heizung | thermostat stufe 3 grad | wie viel grad ist stufe 4 | heizung auf welche stufe stellen | wie stelle ich das thermostat ein | welche stufe muss die heizung für 20 grad haben | welche heizungsstufe für 20 grad
+= Sie stehen für die Raumtemperatur: Stufe 1 sind etwa 12 Grad, Stufe 2 etwa 16, Stufe 3 etwa 20, Stufe 4 etwa 24 und Stufe 5 etwa 28. Auf Stufe 5 wird es nicht schneller warm, nur wärmer.
+> Thermostate richtig einstellen | m12
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1114 Wie viel spart ein Grad weniger beim Heizen?
+~ ein grad weniger heizen | 1 grad weniger heizen ersparnis | heizung ein grad runter | wie viel heizkosten spare ich mit einem grad | heizung niedriger stellen lohnt sich das | ein grad weniger spart wie viel prozent | lohnt es sich die heizung runterzudrehen
+= Etwa 6 Prozent Heizenergie. Schon ein Grad weniger macht sich also auf der Rechnung bemerkbar.
+> Heizung ein Grad niedriger stellen | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1115 Wann schaltet man die Heizung ein?
+~ heizung einschalten wann | ab wann heizen | wann beginnt die heizperiode | ab wann heizung anmachen | wann heizung anstellen | heizperiode wann | ab welcher temperatur heizen | wann heizung wieder ausschalten
+= Üblich ist die Heizperiode von Oktober bis April. Dreh auf, wenn es in der Wohnung dauerhaft unter etwa 18 Grad bleibt, sonst kann Schimmel entstehen.
+> Heizung für den Winter prüfen | y10-01
+# Tipp
+
+1116 Heizung nachts ausschalten oder anlassen?
+~ heizung nachts ausmachen | soll ich die heizung nachts runterdrehen | heizung nachts abdrehen | heizung nachts an oder aus | heizung über nacht | nachts heizen ja oder nein | heizung aus wenn ich nicht da bin | heizung runterdrehen im urlaub
+= Dreh sie nachts und bei Abwesenheit herunter, aber nicht ganz aus. Etwa 16 bis 18 Grad sind gut, damit die Räume nicht auskühlen und kein Schimmel entsteht.
+> Heizung herunterdrehen | d1
+# Tipp
+
+1117 Lohnt sich ein Balkonkraftwerk?
+~ balkonkraftwerk | balkonkraftwerk erlaubt | balkonkraftwerk anmelden | solar auf dem balkon | wie groß darf ein balkonkraftwerk sein | balkonkraftwerk wie viel watt | muss ich ein balkonkraftwerk anmelden | solaranlage balkon | balkonsolar anmelden
+= Oft ja, wenn der Balkon viel Sonne bekommt und tagsüber Strom gebraucht wird. In Deutschland sind bis 800 Watt am Wechselrichter erlaubt. Du musst es nur kurz im Marktstammdatenregister eintragen.
+> Balkonkraftwerk anmelden | i7
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
+
+1118 Wie halte ich die Wohnung im Sommer kühl?
+~ wohnung kühlen | was hilft gegen hitze in der wohnung | wie kühle ich mein zimmer | schlafzimmer kühlen sommer | hitze wohnung was tun | wohnung kühl halten | zimmer kühlen ohne klimaanlage | dachwohnung kühlen | es ist zu heiß in der wohnung
+= Halte tagsüber die Fenster zu und die Rollläden unten, am besten mit Sonnenschutz außen. Lüfte nachts und früh am Morgen kräftig durch. Ein Ventilator macht die Luft angenehmer.
+> Rollläden morgens herunterlassen | d1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung/wohnung-kuehlen-was-hilft-gegen-hitze-zu-hause-27952
+
+1119 Wann ist Nachtruhe?
+~ nachtruhe | ab wann ist nachtruhe | nachtruhe uhrzeit | ab wann muss man leise sein | bis wann darf man laut sein | nachtruhe von wann bis wann | ab wann darf man nicht mehr laut sein | darf ich abends staubsaugen | ruhezeiten | waschmaschine nachts erlaubt | kann ich nachts um 11 noch wäsche waschen | darf ich nachts wäsche waschen
+= Meist von 22 bis 6 Uhr. An Sonn- und Feiertagen gilt den ganzen Tag Ruhe. Genaues regeln Land, Gemeinde und Hausordnung. Musik und Geräte sollten dann nur in deiner Wohnung zu hören sein.
+> In die Hausordnung schauen | i3
+# Tipp
+
+1120 Was mache ich bei lauten Nachbarn?
+~ laute nachbarn | nachbar ist zu laut | nachbarn machen lärm | lärm vom nachbarn | ruhestörung | nachbar laute musik | was tun gegen laute nachbarn | ruhestörung melden | nachbarn streiten laut
+= Sprich zuerst freundlich mit ihnen, oft wissen sie nichts davon. Hilft das nicht, führ ein Lärmprotokoll und informiere den Vermieter. Bei starkem Lärm in der Nacht kannst du das Ordnungsamt oder die Polizei rufen.
+> Mit dem Nachbarn sprechen | i1
 # Tipp

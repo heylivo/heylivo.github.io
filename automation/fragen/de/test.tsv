@@ -234,7 +234,7 @@
 0	darf meine katze thunfisch essen
 0	wann ist der tüv termin
 1005	wann muss ich die miete zahlen
-0	wie viel kostet ein tüv
+1102	wie viel kostet ein tüv
 0	wie viel kostet eine geburtsurkunde
 376	wie bekomme ich kaugummi aus der hose
 0	wie lange ist ein visum gültig
@@ -337,7 +337,7 @@
 432	meine pflanze hat gelbe blätter
 0	wann wird der müll abgeholt
 0	wann ist müllabfuhr
-0	wie viel gramm hat ein apfel
+1130	wie viel gramm hat ein apfel
 0	wie viele zähne hat ein mensch
 0	wie lange kocht man hummer
 474	wie lange muss ein braten in den ofen
@@ -403,14 +403,14 @@
 # Neue Fallen 24.12.
 0	wer putzt bei uns das bad
 609	wo finde ich mein handy
-0	was ziehe ich zur hochzeit an
+1133	was ziehe ich zur hochzeit an
 0	wie viele leute kommen zur feier
 0	wer hat mein auto
 0	hat der supermarkt offen
 0	welcher tag ist heute
 0	wie viel gramm zucker sind in cola
 0	wann wurde die waschmaschine erfunden
-0	wie alt muss man für den führerschein sein
+1094	wie alt muss man für den führerschein sein
 414	was mache ich wenn der strom weg ist
 53	wie kriege ich den kalk aus dem wasserkocher raus
 348	der kuchen klebt in der form fest
@@ -435,3 +435,23 @@
 0	wann läuft meine garantie ab
 0	wo kaufe ich pilze
 0	sind erdbeeren gesund
+1061	wieviel muss meine tochter am tag trinken
+1071	baby schreit seit stunden
+1067	wann bekommt meine tochter zähne
+1069	darf mein baby schon auf dem bauch schlafen
+1092	wie teuer ist ein neuer perso
+1093	wo kann ich ein passbild machen
+1095	ab wann darf mein sohn moped fahren
+62	ich finde meine ec karte nicht mehr
+1118	es ist so heiß im schlafzimmer
+1120	mein nachbar hört nachts laut musik
+1134	was soll ich zur beerdigung tragen
+1091	wann bekomme ich mein gehalt
+0	wie hoch ist die miete
+0	wann muss ich zum tüv
+0	wann ist mein kind geboren
+0	wie lange läuft mein handyvertrag
+0	wann läuft mein personalausweis ab
+0	wie viel wiegt ein elefant
+0	wie viel wiegt eine melone
+0	ab wann darf man heiraten
