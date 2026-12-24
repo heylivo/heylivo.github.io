@@ -1,47 +1,191 @@
 70 Wie viel Gramm hat ein Esslöffel Zucker?
-~ esslöffel zucker gramm | 1 el zucker in gramm | wie viel wiegt ein esslöffel zucker
+~ esslöffel zucker gramm | 1 el zucker in gramm | wie viel wiegt ein esslöffel zucker | zucker el in gramm | 1 el zucker | ein löffel zucker wie viel gramm
 = Etwa 12 bis 15 Gramm.
 > Zucker einkaufen | i7
 # Tipp
 
 71 Wie viel Gramm hat ein Esslöffel Mehl?
-~ esslöffel mehl gramm | 1 el mehl in gramm | wie viel wiegt ein esslöffel mehl
+~ esslöffel mehl gramm | 1 el mehl in gramm | wie viel wiegt ein esslöffel mehl | mehl el in gramm | 1 el mehl | ein löffel mehl wie viel gramm
 = Etwa 10 Gramm.
 > Mehl einkaufen | i7
 # Tipp
 
 72 Wie viele Milliliter hat eine Tasse?
-~ tasse in ml | wie viel ml ist eine tasse | 1 cup in ml | wie groß ist eine tasse im rezept
+~ tasse in ml | wie viel ml ist eine tasse | 1 cup in ml | wie groß ist eine tasse im rezept | eine tasse wie viel ml | cup in ml | wie groß ist eine tasse in rezepten | 1 cup milliliter
 = In deutschen Rezepten meist etwa 150 Milliliter, in amerikanischen rund 240.
 > Messbecher kaufen | i7
 # Tipp
 
 73 Wie viele Zentimeter hat ein Zoll?
-~ zoll in cm | wie viel cm ist ein zoll | 1 inch in cm | zoll umrechnen
+~ zoll in cm | wie viel cm ist ein zoll | 1 inch in cm | zoll umrechnen | wieviel cm hat 1 zoll | 1 zoll in zentimeter | inch in cm | wie groß ist ein zoll
 = 2,54 Zentimeter.
 > Maße notieren | i1
 # Tipp
 
 74 Wie viele Kilometer sind eine Meile?
-~ meile in km | wie viel km ist eine meile | meilen in kilometer umrechnen | wie lang ist eine meile
+~ meile in km | wie viel km ist eine meile | meilen in kilometer umrechnen | wie lang ist eine meile | 1 meile in kilometer | wie viele km sind eine meile | meilen umrechnen
 = Etwa 1,6 Kilometer.
 > Strecke planen | i1
 # Tipp
 
 75 Wie viel Gramm hat ein Pfund?
-~ pfund in gramm | wie viel gramm ist ein pfund | 1 pfund in kg | englisches pfund gramm
+~ pfund in gramm | wie viel gramm ist ein pfund | 1 pfund in kg | englisches pfund gramm | 1 pfund in gramm | ein pfund wie viel gramm | lbs in gramm
 = In Deutschland 500 Gramm. Das englische Pfund hat etwa 454 Gramm.
 > Einkaufen | i1
 # Tipp
 
 76 Wie viele Wochen hat ein Jahr?
-~ wochen im jahr | wie viele wochen im jahr | anzahl wochen jahr
+~ wochen im jahr | wie viele wochen im jahr | anzahl wochen jahr | wie viele wochen hat das jahr | anzahl wochen im jahr | kalenderwochen im jahr
 = 52 Wochen und einen Tag, im Schaltjahr zwei Tage.
 > Jahresplanung machen | m12
 # Tipp
 
 77 Wie viele Quadratmeter hat ein Hektar?
-~ hektar in quadratmeter | wie viel qm ist ein hektar | wie groß ist ein hektar
+~ hektar in quadratmeter | wie viel qm ist ein hektar | wie groß ist ein hektar | 1 hektar in m2 | ein hektar quadratmeter
 = 10.000 Quadratmeter.
 > Grundstück vermessen lassen | i7
+# Tipp
+
+314 Wie viele Wochen hat ein Monat?
+~ wochen im monat | ein monat wie viele wochen | monat in wochen | hat jeder monat vier wochen | wie viele wochen sind ein monat | 4 wochen oder ein monat
+= Etwa 4,3 Wochen. Nur der Februar hat genau vier, außer im Schaltjahr.
+> Monatsplanung machen | m1
+# Tipp
+
+315 Wie viel Gramm hat ein Kilo?
+~ kilo in gramm | 1 kilo in gramm | ein kilogramm wie viel gramm | kg in g | kilogramm in gramm | wie viel gramm sind ein kilogramm
+= 1.000 Gramm.
+> Einkaufen | i1
+# Tipp
+
+316 Wie viele Tage hat ein Jahr?
+~ tage im jahr | anzahl tage im jahr | wie viele tage sind ein jahr | schaltjahr wie viele tage | hat das jahr 365 tage | 365 oder 366 tage
+= 365 Tage, im Schaltjahr 366. Ein Schaltjahr gibt es meist alle vier Jahre.
+> Jahresplanung machen | m12
+# Tipp
+
+317 Wie viele Stunden hat eine Woche?
+~ stunden in der woche | eine woche wie viele stunden | woche in stunden | stunden pro woche insgesamt | wie viele stunden sind eine woche | wie viele stunden sind in einer woche | 7 tage in stunden
+= 168 Stunden, also sieben mal 24.
+> Wochenplan machen | d7
+# Tipp
+
+318 Wie viele Sekunden hat eine Stunde?
+~ stunde in sekunden | eine stunde wie viele sekunden | sekunden pro stunde | 1 stunde in sekunden | wie viele sekunden sind eine stunde
+= 3.600 Sekunden, also 60 mal 60.
+> Pause machen | d1
+# Tipp
+
+319 Wie viele Milliliter hat ein Liter?
+~ liter in milliliter | 1 liter in ml | ein liter wie viel ml | ml in liter umrechnen | wie viel ml sind ein liter | milliliter pro liter
+= 1.000 Milliliter.
+> Wasser kaufen | d7
+# Tipp
+
+320 Wie viele Milliliter hat ein Esslöffel?
+~ esslöffel in ml | 1 el in ml | esslöffel wie viel ml | el in milliliter | ein esslöffel wasser wie viel | ein löffel öl wie viel ml
+= Etwa 15 Milliliter.
+> Messlöffel kaufen | i7
+# Tipp
+
+321 Wie viele Milliliter hat ein Teelöffel?
+~ teelöffel in ml | 1 tl in ml | teelöffel wie viel ml | tl in milliliter | ein teelöffel wie viel | wie viel passt in einen teelöffel
+= Etwa 5 Milliliter. Drei Teelöffel sind also ein Esslöffel.
+> Messlöffel kaufen | i7
+# Tipp
+
+322 Wie viel Gramm hat ein Teelöffel Salz?
+~ teelöffel salz gramm | 1 tl salz | salz tl in gramm | ein teelöffel salz wie viel gramm | tl salz in g
+= Etwa 5 bis 6 Gramm.
+> Salz einkaufen | i7
+# Tipp
+
+323 Wie viel Gramm hat ein Teelöffel Zucker?
+~ teelöffel zucker gramm | 1 tl zucker | zucker tl in gramm | ein teelöffel zucker wie viel gramm | tl zucker in g
+= Etwa 4 bis 5 Gramm.
+> Zucker einkaufen | i7
+# Tipp
+
+324 Wie viel Gramm hat ein Esslöffel Butter?
+~ esslöffel butter gramm | 1 el butter | butter el in gramm | ein löffel butter wie viel gramm | el butter in g | butter abmessen ohne waage
+= Etwa 12 bis 15 Gramm.
+> Butter einkaufen | i7
+# Tipp
+
+325 Wie viel Gramm hat ein Esslöffel Öl?
+~ esslöffel öl gramm | 1 el öl | öl el in gramm | ein löffel öl wie viel gramm | el olivenöl in gramm | olivenöl esslöffel gramm
+= Etwa 10 bis 13 Gramm.
+> Öl einkaufen | i7
+# Tipp
+
+326 Wie viel wiegt ein Ei?
+~ ei gewicht | ei gramm | wie viel gramm hat ein ei | gewicht ei größe m | eier größe m gramm | wie schwer ist ein ei | größe l ei gewicht
+= In Größe M 53 bis 63 Gramm mit Schale, in Größe L 63 bis 73 Gramm.
+> Eier einkaufen | i7
+# Tipp
+
+327 Wie viel Gramm hat eine Tasse Mehl?
+~ tasse mehl gramm | mehl tasse in gramm | eine tasse mehl wie viel gramm | cup mehl in gramm | cup flour gramm | 1 cup mehl
+= Eine amerikanische Tasse etwa 120 bis 130 Gramm. Bei einer kleinen deutschen Kaffeetasse sind es eher 80.
+> Mehl einkaufen | i7
+# Tipp
+
+328 Wie viel Gramm hat eine Tasse Zucker?
+~ tasse zucker gramm | zucker tasse in gramm | eine tasse zucker wie viel gramm | cup zucker in gramm | cup sugar gramm | 1 cup zucker
+= Eine amerikanische Tasse etwa 200 Gramm.
+> Zucker einkaufen | i7
+# Tipp
+
+329 Wie viele Zentimeter hat ein Fuß?
+~ fuß in cm | 1 fuß in zentimeter | feet in cm | ein fuß wie viele zentimeter | foot in cm | fuß in meter umrechnen
+= 30,48 Zentimeter. Ein Fuß hat zwölf Zoll.
+> Maße notieren | i1
+# Tipp
+
+330 Wie viele Kilometer sind eine Seemeile?
+~ seemeile in km | 1 seemeile in kilometer | knoten in kmh | nautische meile | seemeile wie viele kilometer | wie lang ist eine seemeile
+= 1,852 Kilometer. Ein Knoten ist eine Seemeile pro Stunde.
+> Strecke planen | i1
+# Tipp
+
+331 Wie viele Quadratmeter hat ein Ar?
+~ ar in quadratmeter | 1 ar in m2 | ein ar wie viele quadratmeter | wie groß ist ein ar | ar und hektar unterschied | 100 quadratmeter sind ein ar
+= 100 Quadratmeter. Hundert Ar sind ein Hektar.
+> Grundstück vermessen lassen | i7
+# Tipp
+
+332 Wie viele Liter hat ein Kubikmeter?
+~ kubikmeter in liter | 1 kubikmeter in liter | m3 in liter | ein kubikmeter wasser wie viel liter | liter in kubikmeter umrechnen | wie viele liter sind ein kubikmeter
+= 1.000 Liter. Auf der Wasserrechnung steht der Verbrauch meist in Kubikmetern.
+> Wasserzähler ablesen | m1
+# Tipp
+
+333 Wie viele Meter hat ein Kilometer?
+~ kilometer in meter | 1 km in meter | ein kilometer wie viele meter | km in m | wie viele meter sind ein kilometer
+= 1.000 Meter.
+> Spazieren gehen | d1
+# Tipp
+
+334 Wie rechnet man Fahrenheit in Celsius um?
+~ fahrenheit in celsius | fahrenheit umrechnen | 350 fahrenheit in celsius | grad fahrenheit in grad celsius | celsius in fahrenheit | wie viel celsius sind 100 fahrenheit | celsius und fahrenheit | fahrenheit grad celsius umrechnung
+= Zieh 32 ab und teile das Ergebnis durch 1,8. 350 Grad Fahrenheit im Backofen sind also etwa 175 Grad Celsius.
+> Rezept ausprobieren | i7
+# Tipp
+
+335 Wie viel ist ein Dutzend?
+~ dutzend | ein dutzend wie viele | dutzend eier | halbes dutzend | was bedeutet dutzend | wie viele eier sind ein dutzend
+= Ein Dutzend sind 12 Stück, ein halbes Dutzend 6.
+> Eier einkaufen | d7
+# Tipp
+
+336 Wie berechne ich Quadratmeter?
+~ quadratmeter berechnen | fläche berechnen | wie viele quadratmeter hat mein zimmer | raumgröße ausrechnen | quadratmeter ausrechnen | fläche vom zimmer | wohnfläche berechnen
+= Länge mal Breite in Metern. Ein Zimmer mit 4 mal 5 Metern hat 20 Quadratmeter.
+> Raum ausmessen | i1
+# Tipp
+
+337 Wie rechne ich Prozent aus?
+~ prozent berechnen | prozent ausrechnen | prozentrechnung | wie viel sind 20 prozent von 50 | rabatt ausrechnen | prozent im kopf rechnen | zehn prozent von etwas
+= Teile die Zahl durch 100 und nimm sie mal den Prozentwert. 20 Prozent von 50 Euro sind also 10 Euro.
+> Rabatt nutzen | i1
 # Tipp

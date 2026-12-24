@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse"];
-  var VERSION = 2; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 3; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -25,7 +25,7 @@
       weak: "essen fressen trinken aufziehen monat monaten fertig hilft hilfe schlimm neu neue neuen neues geben gegeben benutzen kaufen finden schnell lassen bleiben gehen geht heute person kopf",
       // gleiche Bedeutung (Wortstämme): das erste Wort steht für alle
       same: ["kost bezahl zahl teuer preis", "gratis kostenlos umsonst", "handy telefon smartphone iphonehandy", "computer laptop pc notebook", "wechsel austausch tausch erneuer ersetz",
-        "reinig putz sauber saubermach", "pruf uberpruf kontrollier kontroll check", "erinner benachrichtig push", "losch entfern", "auftau tau", "konto account", "quitt kassenbo bon kassenzettel", "gegoss giess", "nutz benutz verwend"],
+        "reinig putz sauber saubermach", "pruf uberpruf kontrollier kontroll check", "erinner benachrichtig push", "losch entfern", "auftau tau", "konto account", "quitt kassenbo bon kassenzettel", "gegoss giess", "nutz benutz verwend", "gestohlen geklaut"],
       end: /(ungen|ung|ern|en|er|es|em|et|st|e|n|s|t)$/,
       type: {
         often: /(^| )(wie (oft|haufig|regelmassig)|in welchen abstanden|welchem abstand)( |$)/,
@@ -40,7 +40,7 @@
       },
       mine: /(^| )(mein|meine|meinen|meinem|meiner|meines|habe ich|hab ich)( |$)/,
       // "Wann ist Zahnarzt?", "Wann muss ich zum Flughafen?" meint die eigenen Fristen oder den Kalender
-      own: /^wann (ist|sind|war|habe|hab|hatte|muss ich (zum|zur|in|nach)|kommt)( |$)/, app: /(^| )(livo|heylivo|app)( |$)/
+      own: /^wann (ist|sind|war|habe|hab|hatte|muss ich (zum|zur|in|nach)|kommt|(geht|fahrt|startet|fliegt|lauft|endet) (mein|meine|unser|unsere))( |$)|^wie (viel|viele|lange|lang)( .*)? (noch )?bis (zu|zum|zur|mein|meine|meinem|meiner)( |$)/, app: /(^| )(livo|heylivo|app)( |$)/
     }
   };
   var data = {}; // Sprache -> { list, words, n }
@@ -168,6 +168,8 @@
     var l = lang(), d = data[l];
     if (!d) return null;
     var s = simple(text), x = d.exact[s];
+    // "Wann ist die U7?" zuerst in den eigenen Fristen suchen, erst zum Schluss (LATE) allgemein antworten
+    if (x && o.min > LATE && !o.group && L[l].own.test(s)) return null;
     if (x) return (x.g === "heylivo") === (o.group === "heylivo") ? x : null; // wörtlich dieselbe Frage
     if (!o.group && L[l].own.test(s)) return null;
     var r = rank(text, l, d, o.group), a = r[0], b = r[1], named = L[l].app.test(s);

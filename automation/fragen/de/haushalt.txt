@@ -1,173 +1,413 @@
 50 Bei wie viel Grad wäscht man Handtücher?
-~ handtücher waschen temperatur | wie heiß handtücher waschen | handtücher wie viel grad | handtücher 40 oder 60 grad
+~ handtücher waschen temperatur | wie heiß handtücher waschen | handtücher wie viel grad | handtücher 40 oder 60 grad | mit wie viel grad handtücher waschen | handtücher waschen grad | frottee waschen wie heiß
 = Bei 60 Grad. Schau vorher auf das Etikett.
 > Handtücher waschen | d7
 # Tipp
 
 51 Wie oft sollte man Bettwäsche wechseln?
-~ bettwäsche wechseln | wie oft bett neu beziehen | wie oft bettwäsche waschen | wann bettwäsche wechseln | bettlaken wechseln wie oft
+~ bettwäsche wechseln | wie oft bett neu beziehen | wie oft bettwäsche waschen | wann bettwäsche wechseln | bettlaken wechseln wie oft | bett neu beziehen wie oft | wie oft bettbezug waschen | wann bettwäsche waschen
 = Etwa alle zwei Wochen. Wer viel schwitzt oder Allergien hat, wechselt besser jede Woche.
 > Bettwäsche wechseln | d14
 # Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
 
 52 Wie bekomme ich Rotweinflecken raus?
-~ rotwein fleck entfernen | rotwein auf dem teppich | rotwein auf der bluse was tun | wie entferne ich rotwein | rotweinfleck
+~ rotwein fleck entfernen | rotwein auf dem teppich | rotwein auf der bluse was tun | wie entferne ich rotwein | rotweinfleck | rotweinflecken auf dem hemd | rotwein verschüttet | rotweinfleck entfernen | rotwein aus tischdecke entfernen
 = Tupfe den Fleck sofort ab und reibe nicht. Dann mit kaltem Wasser ausspülen und bald waschen.
 > Reinigung: Fleck prüfen lassen | i2
 # Tipp
 
 53 Wie entkalke ich den Wasserkocher?
-~ wasserkocher entkalken | wasserkocher verkalkt | kalk im wasserkocher | wie oft wasserkocher entkalken | wasserkocher reinigen
+~ wasserkocher entkalken | wasserkocher verkalkt | kalk im wasserkocher | wie oft wasserkocher entkalken | wasserkocher reinigen | wasserkocher ist verkalkt was hilft | wasserkocher mit zitronensäure entkalken | wasserkocher sauber bekommen
 = Fülle Wasser mit etwas Zitronensäure ein und lass es kalt einwirken. Danach gut ausspülen und einmal frisches Wasser aufkochen.
 > Wasserkocher entkalken | m2
 # EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
 
 54 Wie lüfte ich richtig?
-~ richtig lüften | wie oft lüften | wie lange lüften im winter | stoßlüften wie lange | fenster kippen oder stoßlüften
+~ richtig lüften | wie oft lüften | wie lange lüften im winter | stoßlüften wie lange | fenster kippen oder stoßlüften | wohnung lüften im winter | wie viele minuten lüften | querlüften | wann soll ich lüften | schlafzimmer lüften
 = Öffne die Fenster mehrmals am Tag ganz, statt sie zu kippen. Im Winter reichen etwa 5 Minuten.
 > Lüften | d1
 # Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
 
 55 Wie hoch sollte die Luftfeuchtigkeit in der Wohnung sein?
-~ luftfeuchtigkeit wohnung | ideale luftfeuchtigkeit | wie viel prozent luftfeuchtigkeit | luftfeuchtigkeit schlafzimmer | zu hohe luftfeuchtigkeit
+~ luftfeuchtigkeit wohnung | ideale luftfeuchtigkeit | wie viel prozent luftfeuchtigkeit | luftfeuchtigkeit schlafzimmer | zu hohe luftfeuchtigkeit | welche luftfeuchtigkeit ist gut | welche luftfeuchtigkeit ist normal | optimale luftfeuchtigkeit in räumen | zu trockene luft in der wohnung | hygrometer welcher wert
 = Zwischen 40 und 60 Prozent. Im Winter ist weniger als 50 Prozent besser, damit kein Schimmel entsteht.
 > Luftfeuchtigkeit messen | m1
 # Öko-Test, nach Umweltbundesamt | https://www.oekotest.de/bauen-wohnen/optimal-lueften-im-winter-so-hoch-sollte-die-luftfeuchtigkeit-in-raeumen-sein_11709_1.html
 
 56 Wie warm sollte es in der Wohnung sein?
-~ raumtemperatur | ideale raumtemperatur | wie viel grad im schlafzimmer | wie viel grad im wohnzimmer | wie warm im schlafzimmer
+~ raumtemperatur | ideale raumtemperatur | wie viel grad im schlafzimmer | wie viel grad im wohnzimmer | wie warm im schlafzimmer | heizung auf wie viel grad stellen | optimale temperatur wohnzimmer | wie warm im kinderzimmer | temperatur im bad | wie weit heizung im winter aufdrehen
 = Im Wohnzimmer etwa 20 Grad, im Schlafzimmer mindestens 16 Grad.
 > Heizung einstellen | y10-01
 # Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
 
 57 Wann muss man Rauchmelder austauschen?
-~ rauchmelder austauschen | wie lange hält ein rauchmelder | lebensdauer rauchmelder | wann rauchmelder erneuern | rauchmelder ersetzen
+~ rauchmelder austauschen | wie lange hält ein rauchmelder | lebensdauer rauchmelder | wann rauchmelder erneuern | rauchmelder ersetzen | nach wie vielen jahren rauchmelder tauschen | rauchmelder zu alt | rauchmelder wie viele jahre | rauchmelder ablaufdatum | feuermelder austauschen | rauchmelder nach zehn jahren ersetzen | sind meine rauchmelder zu alt
 = Spätestens nach 10 Jahren. Das Datum steht meist auf der Rückseite.
 > Rauchmelder austauschen | m120
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/rauchmelder-austauschen-wann-es-noetig-ist-und-worauf-sie-achten-sollten-116728 | DE
 
 58 Wie oft sollte man den Backofenfilter oder die Dunstabzugshaube reinigen?
-~ dunstabzugshaube reinigen | fettfilter reinigen wie oft | filter dunstabzugshaube sauber machen | wie oft dunstabzug putzen
+~ dunstabzugshaube reinigen | fettfilter reinigen wie oft | filter dunstabzugshaube sauber machen | wie oft dunstabzug putzen | fettfilter reinigen | filter dunstabzug wie oft | dunstabzugshaube filter spülmaschine | abzugshaube sauber machen
 = Einen Fettfilter aus Metall etwa einmal im Monat. Viele passen in die Spülmaschine.
 > Fettfilter reinigen | m1
 # Tipp
 
 59 Wie oft sollte man die Matratze wechseln?
-~ matratze wechseln | wie lange hält eine matratze | wann neue matratze kaufen | lebensdauer matratze | matratze austauschen
+~ matratze wechseln | wie lange hält eine matratze | wann neue matratze kaufen | lebensdauer matratze | matratze austauschen | wie alt darf eine matratze sein | neue matratze wann | matratze lebensdauer | wie viele jahre hält eine matratze
 = Etwa alle 8 bis 10 Jahre.
 > Matratze prüfen | m12
 # Tipp
 
 83 Wie oft sollte man die Waschmaschine reinigen?
-~ waschmaschine stinkt | waschmaschine riecht was tun | waschmaschine sauber machen | waschmaschine reinigen | flusensieb reinigen | waschmaschine muffig
+~ waschmaschine stinkt | waschmaschine riecht was tun | waschmaschine sauber machen | waschmaschine reinigen | flusensieb reinigen | waschmaschine muffig | waschmaschine müffelt | waschmaschine riecht unangenehm | schimmel in der waschmaschine
 = Etwa einmal im Monat. Wasch dafür weiße Wäsche bei 60 Grad mit Vollwaschmittel als Pulver. Wisch die Türdichtung trocken, lass die Tür offen und reinige das Flusensieb.
 > Waschmaschine reinigen | m1
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
 
 84 Wie oft sollte man den Kühlschrank reinigen?
-~ kühlschrank reinigen | kühlschrank putzen | wann kühlschrank sauber machen | kühlschrank auswischen wie oft | kühlschrank stinkt
+~ kühlschrank reinigen | kühlschrank putzen | wann kühlschrank sauber machen | kühlschrank auswischen wie oft | kühlschrank stinkt | kühlschrank auswischen | kühlschrank sauber machen wie oft | wann kühlschrank putzen
 = Etwa alle 4 Wochen auswischen. Warmes Wasser mit etwas Spülmittel genügt.
 > Kühlschrank reinigen | m1
 # Tipp
 
 85 Wie oft sollte man Fenster putzen?
-~ fenster putzen | wie oft fenster putzen | wann fenster putzen | fenster streifenfrei putzen
+~ fenster putzen | wie oft fenster putzen | wann fenster putzen | fenster streifenfrei putzen | wie oft im jahr fenster putzen | fensterputzen abstand
 = Zwei- bis viermal im Jahr reicht meist. Putze nicht in der prallen Sonne, sonst gibt es Streifen.
 > Fenster putzen | m3
 # Tipp
 
 86 Wann entlüftet man die Heizung?
-~ heizung entlüften | wie oft heizung entlüften | heizung gluckert | heizkörper wird nicht warm entlüften | heizkörper entlüften
+~ heizung entlüften | wie oft heizung entlüften | heizung gluckert | heizkörper wird nicht warm entlüften | heizkörper entlüften | heizkörper gluckert | heizung wird nicht warm | heizkörper oben kalt | heizung macht geräusche | wie entlüfte ich die heizung
 = Wenn sie gluckert oder oben kalt bleibt. Prüf das am besten im Oktober und schau danach auf den Druck der Anlage.
 > Heizung entlüften | y10-01
 # ADAC | https://www.adac.de/rund-ums-haus/energie/spartipps/heizung-entlueften/
 
 87 Wie oft sollte man den Küchenschwamm wechseln?
-~ küchenschwamm wechseln | spülschwamm wie oft wechseln | wann küchenschwamm wegwerfen | spüllappen wechseln
+~ küchenschwamm wechseln | spülschwamm wie oft wechseln | wann küchenschwamm wegwerfen | spüllappen wechseln | spülschwamm austauschen | spüllappen wechseln wie oft | schwamm in der küche wie lange benutzen | spültuch waschen
 = Etwa jede Woche. Lass ihn nach dem Spülen gut trocknen.
 > Küchenschwamm wechseln | d7
 # Tipp
 
 151 Wie oft sollte man die Spülmaschine reinigen?
-~ spülmaschine reinigen | geschirrspüler reinigen | spülmaschine stinkt | sieb der spülmaschine reinigen | geschirrspüler riecht
+~ spülmaschine reinigen | geschirrspüler reinigen | spülmaschine stinkt | sieb der spülmaschine reinigen | geschirrspüler riecht | sieb in der spülmaschine reinigen | spülmaschine riecht
 = Das Sieb etwa jede Woche ausspülen. Etwa einmal im Monat leer mit Maschinenreiniger und bei hoher Temperatur laufen lassen.
 > Spülmaschine reinigen | m1
 # Tipp
 
 152 Wie oft sollte man das Bad putzen?
-~ bad putzen | badezimmer putzen wie oft | toilette putzen wie oft | wann bad reinigen
+~ bad putzen | badezimmer putzen wie oft | toilette putzen wie oft | wann bad reinigen | badezimmer reinigen wie oft | klo putzen wie oft | dusche putzen wie oft
 = Einmal pro Woche ist ein guter Rhythmus. Toilette und Waschbecken ruhig auch öfter.
 > Bad putzen | d7
 # Tipp
 
 153 Wie oft sollte man staubsaugen?
-~ staubsaugen wie oft | wie oft wohnung saugen | wann staub saugen
+~ staubsaugen wie oft | wie oft wohnung saugen | wann staub saugen | staubsaugen | wie oft staub saugen | wie häufig wohnung saugen | wie oft saugen mit hund | boden saugen wie oft
 = Etwa ein- bis zweimal pro Woche. Mit Haustieren oder Allergie besser öfter.
 > Staubsaugen | d7
 # Tipp
 
 154 Wie oft sollte man Gardinen waschen?
-~ gardinen waschen | vorhänge waschen | wie oft vorhänge waschen | gardinen reinigen
+~ gardinen waschen | vorhänge waschen | wie oft vorhänge waschen | gardinen reinigen | vorhänge waschen wie oft | vorhänge reinigen | gardinen waschen wie oft im jahr
 = Etwa ein- bis zweimal im Jahr. In der Küche oder bei Rauchern öfter.
 > Gardinen waschen | m6
 # Tipp
 
 155 Wie oft sollte man Kissen und Decken waschen?
-~ bettdecke waschen | kopfkissen waschen wie oft | daunendecke waschen | bettdecken waschen wie oft
+~ bettdecke waschen | kopfkissen waschen wie oft | daunendecke waschen | bettdecken waschen wie oft | kissen waschen | bettdecke waschen wie oft | wann bettdecke waschen
 = Kopfkissen etwa zwei- bis dreimal im Jahr, Bettdecken etwa einmal im Jahr. Schau vorher auf das Etikett.
 > Kissen und Decken waschen | m6
 # Tipp
 
 156 Wie entkalke ich die Kaffeemaschine?
-~ kaffeemaschine entkalken | wie oft kaffeemaschine entkalken | kaffeevollautomat entkalken | kaffeemaschine verkalkt
+~ kaffeemaschine entkalken | wie oft kaffeemaschine entkalken | kaffeevollautomat entkalken | kaffeemaschine verkalkt | unsere kaffeemaschine ist verkalkt | kalk in der kaffeemaschine
 = Nimm das Entkalkungsmittel, das der Hersteller empfiehlt, und spüle danach gut nach. Je nach Wasser alle ein bis drei Monate.
 > Kaffeemaschine entkalken | m2
 # Tipp
 
 157 Wie bekomme ich Kaffeeflecken raus?
-~ kaffeeflecken entfernen | kaffeefleck | kaffee auf dem hemd | kaffee auf dem teppich
+~ kaffeeflecken entfernen | kaffeefleck | kaffee auf dem hemd | kaffee auf dem teppich | kaffeefleck entfernen | kaffee verschüttet | kaffeeflecken aus kleidung | kaffee auf der hose
 = Sofort mit kaltem Wasser ausspülen und abtupfen. Danach etwas Gallseife auftragen, kurz einwirken lassen und waschen.
 > Fleck nachbehandeln | i1
 # Tipp
 
 158 Wie bekomme ich Fettflecken raus?
-~ fettflecken entfernen | fettfleck | ölfleck auf der hose | fett auf der kleidung
+~ fettflecken entfernen | fettfleck | ölfleck auf der hose | fett auf der kleidung | fettfleck entfernen | ölfleck aus kleidung | öl auf dem t-shirt | fett auf der hose | butterfleck entfernen
 = Etwas Spülmittel auf den Fleck geben, kurz einwirken lassen und dann waschen.
 > Fleck nachbehandeln | i1
 # Tipp
 
 159 Wie bekomme ich Blutflecken raus?
-~ blutflecken entfernen | blutfleck | blut aus kleidung waschen | blut auf dem bettlaken
+~ blutflecken entfernen | blutfleck | blut aus kleidung waschen | blut auf dem bettlaken | blutfleck entfernen | blut auf der bettwäsche | blut auf dem laken | blut auf der matratze
 = Nimm nur kaltes Wasser, denn warmes macht den Fleck fest. Danach mit Gallseife behandeln und waschen.
 > Fleck nachbehandeln | i1
 # weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
 
 160 Wie entferne ich Schimmel im Bad?
-~ schimmel im bad | schimmel in der dusche | schimmel an den fugen | schimmel entfernen
+~ schimmel im bad | schimmel in der dusche | schimmel an den fugen | schimmel entfernen | was hilft gegen schimmel in der dusche | schimmel an der wand entfernen | schwarze flecken in der dusche | schimmel in den fugen
 = Kleine Stellen mit 70- bis 80-prozentigem Alkohol abwischen, dabei lüften, kein Feuer und nicht rauchen. Ist die Fläche größer als ein halber Quadratmeter oder hast du Allergien, hol Fachleute.
 > Bad auf Schimmel prüfen | m1
 # Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
 
 161 Wie oft sollte man den Teppich reinigen?
-~ teppich reinigen | teppich waschen wie oft | teppichboden reinigen
+~ teppich reinigen | teppich waschen wie oft | teppichboden reinigen | teppich saugen wie oft | teppich sauber machen
 = Etwa einmal pro Woche saugen und einmal im Jahr gründlich reinigen.
 > Teppich reinigen | m12
 # Tipp
 
 162 Wie bekomme ich einen verstopften Abfluss frei?
-~ abfluss verstopft | abfluss reinigen | waschbecken läuft nicht ab | rohr verstopft
+~ abfluss verstopft | abfluss reinigen | waschbecken läuft nicht ab | rohr verstopft | mein waschbecken ist verstopft | dusche läuft nicht ab | abfluss stinkt
 = Versuch es zuerst mit einer Saugglocke und reinige den Siphon. Hilft das nicht, ruf einen Installateur.
 > Abfluss reinigen | m3
 # Tipp
 
 163 Wie oft muss die Heizung gewartet werden?
-~ heizung warten lassen | heizungswartung wie oft | gasheizung wartung | therme warten lassen
+~ heizung warten lassen | heizungswartung wie oft | gasheizung wartung | therme warten lassen | heizungswartung | gasheizung wartung wie oft | wann heizung warten lassen
 = In der Regel einmal im Jahr, am besten im Sommer vor der Heizzeit.
 > Heizung warten lassen | m12
 # co2online | https://www.co2online.de/energie-sparen/heizenergie-sparen/heizkosten-sparen/heizungswartung/
 
 164 Wann macht man den Frühjahrsputz?
-~ frühjahrsputz | frühjahrsputz checkliste | wann frühjahrsputz machen
+~ frühjahrsputz | frühjahrsputz checkliste | wann frühjahrsputz machen | frühjahrsputz wann | großputz im frühling
 = Viele machen ihn im März oder April. Geh Raum für Raum vor und sortiere gleich aus.
 > Frühjahrsputz | y03-20
+# Tipp
+
+376 Wie bekomme ich Kaugummi aus der Kleidung?
+~ kaugummi entfernen | kaugummi aus der hose | kaugummi in der kleidung | kaugummi klebt an der hose | kaugummi aus stoff | kaugummi am schuh | kaugummi in der jacke
+= Leg das Kleidungsstück etwa eine Stunde ins Gefrierfach. Der Kaugummi wird hart, dann kannst du ihn abkratzen.
+> Fleck nachbehandeln | i1
+# Tipp
+
+377 Wie bekomme ich Grasflecken raus?
+~ grasflecken entfernen | grasfleck | grasflecken hose | gras auf der jeans | grasflecken aus kleidung | grüne flecken auf der hose
+= Reib sie mit Gallseife ein, lass das kurz einwirken und wasch das Teil wie gewohnt.
+> Fleck nachbehandeln | i1
+# Tipp
+
+378 Wie bekomme ich Kugelschreiber aus der Kleidung?
+~ kugelschreiber entfernen | kulifleck | tinte auf dem hemd | kugelschreiber auf der bluse | tintenfleck entfernen | kuli auf der hose | stift ausgelaufen
+= Tupfe den Fleck mit etwas Reinigungsalkohol ab und leg ein Tuch darunter. Danach waschen und erst trocknen, wenn er weg ist.
+> Fleck nachbehandeln | i1
+# Tipp
+
+379 Wie bekomme ich Tomatenflecken raus?
+~ tomatensoße fleck | tomatenflecken entfernen | ketchup fleck | ketchup auf dem t-shirt | tomatensoße auf dem hemd | tomatenfleck
+= Sofort mit kaltem Wasser ausspülen, dann etwas Spülmittel oder Gallseife auftragen und waschen. Sonne bleicht den Rest oft aus.
+> Fleck nachbehandeln | i1
+# Tipp
+
+380 Wie bekomme ich Schweißflecken raus?
+~ schweißflecken entfernen | gelbe flecken unter den achseln | deoflecken | schweißfleck hemd | gelbe ränder am t-shirt | schweiß aus kleidung | deo flecken auf schwarz
+= Weich die Stelle in Wasser mit etwas Zitronensäure oder Essig ein und wasch sie danach. Bei bunten Sachen erst an einer versteckten Stelle testen.
+> Fleck nachbehandeln | i1
+# Tipp
+
+381 Wie bekomme ich Kerzenwachs aus dem Tischtuch?
+~ wachs entfernen | kerzenwachs auf der tischdecke | wachs aus stoff | wachsfleck | wachs auf der hose | kerzenwachs entfernen | wachs bügeln
+= Lass das Wachs hart werden und kratz es vorsichtig ab. Leg dann Löschpapier darauf und bügle warm darüber, das Papier saugt den Rest auf.
+> Fleck nachbehandeln | i1
+# Tipp
+
+382 Bei wie viel Grad wäscht man normale Kleidung?
+~ wäsche waschen grad | wie heiß wäsche waschen | kleidung waschen temperatur | buntwäsche grad | t-shirts wie viel grad | 30 oder 40 grad waschen | waschen welche temperatur
+= Meist reichen 30 bis 40 Grad. Handtücher und Bettwäsche besser bei 60 Grad.
+> Wäsche waschen | d7
+# Tipp
+
+383 Wie wäscht man Wolle?
+~ wolle waschen | wollpullover waschen | pullover eingelaufen | wollpulli waschen grad | kaschmir waschen | strickpullover waschen | wolle in der waschmaschine
+= Kalt oder bis 30 Grad im Wollprogramm mit Wollwaschmittel. Danach nicht aufhängen, sondern liegend trocknen.
+> Pullover waschen | i7
+# Tipp
+
+384 Wie wäscht man eine Daunenjacke?
+~ daunenjacke waschen | winterjacke waschen | daunenjacke trocknen | jacke waschen wie oft | daunen verklumpt | winterjacke in die waschmaschine
+= Bei 30 Grad im Schonprogramm mit Daunenwaschmittel. Im Trockner helfen zwei Tennisbälle, damit die Daunen nicht verklumpen.
+> Winterjacke waschen | y04-10
+# Tipp
+
+385 Wie oft sollte man Jeans waschen?
+~ jeans waschen | jeans wie oft tragen | jeans waschen wie oft | jeans auf links waschen | jeans waschen grad | hose wie oft waschen
+= Etwa nach fünf bis zehnmal Tragen reicht oft. Wasch sie auf links bei 30 Grad, dann bleibt die Farbe länger.
+> Jeans waschen | d14
+# Tipp
+
+386 Wie wasche ich Turnschuhe?
+~ turnschuhe waschen | schuhe in der waschmaschine | sneaker reinigen | sneaker waschen | weiße schuhe sauber machen | schuhe putzen | turnschuhe sauber bekommen
+= Stoffschuhe ohne Schnürsenkel in einem Wäschenetz bei 30 Grad. Leder wischst du nur feucht ab. Danach an der Luft trocknen, nicht auf der Heizung.
+> Schuhe reinigen | m1
+# Tipp
+
+387 Was hilft gegen stinkende Schuhe?
+~ schuhe stinken | schuhe riechen | schuhgeruch | geruch in den schuhen | stinkende turnschuhe | schuhe geruch entfernen | natron in schuhe
+= Streu etwas Natron hinein, lass es über Nacht wirken und klopf es aus. Trag nicht jeden Tag dasselbe Paar.
+> Schuhe lüften | d7
+# Tipp
+
+388 Wie bekomme ich Kalk von der Duschwand?
+~ kalk dusche | duschwand reinigen | kalkflecken dusche | glasdusche reinigen | kalk entfernen bad | duschkabine sauber machen | wasserflecken dusche
+= Sprüh sie mit verdünnter Zitronensäure ein, lass das kurz wirken und spül es ab. Nach dem Duschen abziehen, dann bleibt sie länger klar.
+> Duschwand reinigen | d14
+# Tipp
+
+389 Wie entkalke ich den Duschkopf?
+~ duschkopf entkalken | duschkopf verkalkt | duschkopf reinigen | brause verkalkt | wasserhahn entkalken | perlator reinigen | kalk am wasserhahn
+= Leg ihn einige Stunden in Wasser mit Zitronensäure oder Essig und spül ihn gut aus. Alle zwei bis drei Monate reicht meist.
+> Duschkopf entkalken | m3
+# Tipp
+
+390 Wie reinige ich den Backofen?
+~ backofen reinigen | backofen sauber machen | ofen putzen | backofen eingebrannt | backofen mit natron reinigen | backofen wie oft reinigen | fett im backofen
+= Streich einen Brei aus Natron und Wasser hinein, lass ihn über Nacht wirken und wisch ihn feucht aus. Der Ofen muss dabei kalt sein.
+> Backofen reinigen | m3
+# Tipp
+
+391 Wie reinige ich die Mikrowelle?
+~ mikrowelle reinigen | mikrowelle sauber machen | mikrowelle stinkt | mikrowelle mit zitrone reinigen | mikrowelle putzen | essensreste in der mikrowelle
+= Erhitz eine Schale Wasser mit Zitronensaft etwa drei Minuten und lass die Tür kurz zu. Danach wischst du alles leicht aus.
+> Mikrowelle reinigen | d14
+# Tipp
+
+392 Wie reinige ich ein Cerankochfeld?
+~ ceranfeld reinigen | kochfeld reinigen | herd putzen | herdplatte sauber machen | eingebranntes auf dem ceranfeld | induktionsfeld reinigen | herd reinigen
+= Lass es abkühlen, zieh Eingebranntes mit einem Schaber flach ab und wisch mit etwas Spülmittel nach. Nimm keine Scheuermilch.
+> Herd reinigen | d7
+# Tipp
+
+393 Wie oft taut man den Gefrierschrank ab?
+~ gefrierschrank abtauen | gefrierfach abtauen | gefrierschrank vereist | eis im gefrierfach | gefriertruhe abtauen wie oft | wann gefrierschrank abtauen | gefrierschrank enteisen
+= Etwa ein- bis zweimal im Jahr oder wenn sich deutlich Eis gebildet hat. Mit wenig Eis verbraucht er auch weniger Strom.
+> Gefrierschrank abtauen | m6
+# Tipp
+
+394 Wie oft sollte man den Müll rausbringen?
+~ müll rausbringen | müll wie oft | biomüll stinkt | mülleimer reinigen | müll stinkt
+= Restmüll etwa ein- bis zweimal pro Woche, Biomüll im Sommer besser alle zwei Tage. Die Abholtage stehen im Abfallkalender deiner Gemeinde.
+> Müll rausbringen | d7
+# Tipp
+
+395 Was hilft gegen Fruchtfliegen?
+~ fruchtfliegen | fruchtfliegen loswerden | obstfliegen | kleine fliegen in der küche | fruchtfliegenfalle | obstfliegen bekämpfen | fliegen am obst
+= Stell ein Glas mit Essig, etwas Saft und einem Tropfen Spülmittel auf. Räum reifes Obst weg und bring den Biomüll raus.
+> Biomüll rausbringen | d2
+# Tipp
+
+396 Was hilft gegen Motten im Kleiderschrank?
+~ kleidermotten | motten im schrank | motten in der kleidung | löcher im pullover | motten bekämpfen | mottenschutz | motten loswerden
+= Räum den Schrank aus, sauge ihn und wasch alles, was geht. Wolle legst du für eine Woche in einer Tüte ins Gefrierfach.
+> Schrank auf Motten prüfen | m1
+# Tipp
+
+397 Was hilft gegen Lebensmittelmotten?
+~ lebensmittelmotten | motten in der küche | motten im mehl | mehlmotten | motten im vorratsschrank | maden im mehl | kleine würmer im müsli
+= Wirf befallene Lebensmittel weg, sauge alle Ritzen und wisch die Schränke aus. Vorräte danach in Gläser oder feste Dosen füllen.
+> Vorräte kontrollieren | d14
+# Tipp
+
+398 Was hilft gegen Ameisen in der Wohnung?
+~ ameisen in der wohnung | ameisen in der küche | ameisen bekämpfen | ameisenstraße | ameisen loswerden | ameisen im haus
+= Räum offene Lebensmittel weg, wisch die Laufwege mit Essigwasser ab und dichte die Ritze ab, durch die sie kommen.
+> Ameisen kontrollieren | i7
+# Tipp
+
+399 Was hilft gegen Silberfische?
+~ silberfische | silberfische im bad | silberfischchen bekämpfen | silberfische loswerden | kleine silberne tiere im bad | silberfische in der wohnung
+= Halte das Bad trocken, denn sie mögen es feucht. Lüfte nach dem Duschen und sauge Ritzen und Ecken regelmäßig aus.
+> Bad durchlüften | d1
+# Tipp
+
+400 Wie werde ich Gerüche im Kühlschrank los?
+~ geruch im kühlschrank | kühlschrank riecht | kühlschrank geruch neutralisieren | natron im kühlschrank | kühlschrank riecht nach käse
+= Wisch ihn mit Essigwasser aus und stell eine kleine Schale Natron oder Kaffeepulver hinein.
+> Kühlschrank reinigen | m1
+# Tipp
+
+401 Wie bügle ich ein Hemd richtig?
+~ hemd bügeln | bügeln anleitung | hemden bügeln | bluse bügeln | hemd ohne falten | reihenfolge hemd bügeln | bügeln lernen
+= Zuerst Kragen, dann Manschetten und Ärmel, zuletzt Rücken und Vorderteile. Leicht feucht geht es am besten.
+> Bügeln | d7
+# Tipp
+
+402 Wie falte ich ein Spannbettlaken?
+~ spannbettlaken falten | spannbetttuch zusammenlegen | spannbettlaken zusammenlegen | bettlaken falten | laken mit gummizug falten
+= Steck alle vier Ecken ineinander, leg das Laken flach hin und schlag die runden Seiten ein. Dann faltest du es zum Rechteck.
+> Wäscheschrank aufräumen | m3
+# Tipp
+
+403 Wie miste ich den Kleiderschrank aus?
+~ kleiderschrank ausmisten | kleidung aussortieren | zu viele klamotten | kleiderschrank aufräumen | alte kleidung weggeben | kleidung spenden | klamotten ausmisten
+= Nimm alles heraus und mach drei Stapel: behalten, weggeben, reparieren. Was du ein Jahr nicht getragen hast, kann meist weg.
+> Kleiderschrank ausmisten | m6
+# Tipp
+
+404 Wie halte ich die Wohnung ordentlich?
+~ wohnung aufräumen | ordnung halten | wie räume ich auf | chaos in der wohnung | aufräumen tipps | ordnung zu hause | keine zeit zum aufräumen
+= Räum jeden Tag zehn Minuten auf und gib jedem Ding einen festen Platz. Was weniger als zwei Minuten dauert, machst du sofort.
+> Zehn Minuten aufräumen | d1
+# Tipp
+
+405 Wie erstelle ich einen Putzplan?
+~ putzplan | wochenplan putzen | putzen einteilen | haushaltsplan | wann putze ich was | putzroutine
+= Teil die Aufgaben auf: täglich Küche, wöchentlich Bad und Böden, monatlich Kühlschrank und Fenster. Feste Tage machen es leichter.
+> Putzen | d7
+# Tipp
+
+406 Wie putze ich Fenster ohne Streifen?
+~ streifenfreie fenster | fenster ohne streifen | schlieren am fenster | fensterputzen tipps | fenster putzen womit | glas streifenfrei
+= Nimm warmes Wasser mit einem Tropfen Spülmittel, zieh das Glas mit einem Abzieher ab und trockne die Ränder mit einem Tuch.
+> Fenster putzen | m3
+# Tipp
+
+407 Wie reinige ich Fliesenfugen?
+~ fugen reinigen | fliesenfugen sauber machen | fugen dunkel | fugen bad reinigen | schmutzige fugen | fugen mit natron
+= Streich einen Brei aus Natron und Wasser darauf, lass ihn etwa eine Stunde wirken und bürste mit einer alten Zahnbürste nach.
+> Fugen reinigen | m3
+# Tipp
+
+408 Wie pflege ich einen Holztisch?
+~ holztisch pflegen | holz ölen | holztisch ölen wie oft | wasserflecken auf holz | holzmöbel pflegen | tisch aus holz reinigen | ränder auf dem holztisch
+= Wisch ihn nur nebelfeucht und trocken nach. Geölte Tische etwa ein- bis zweimal im Jahr neu ölen.
+> Holztisch ölen | m6
+# Tipp
+
+409 Wie reinige ich ein Sofa?
+~ sofa reinigen | couch reinigen | polster reinigen | sofa flecken | sofa sauber machen | stoffsofa reinigen | couch flecken entfernen
+= Sauge es ab, streu etwas Natron darauf und sauge es nach einer Stunde wieder ab. Flecken nur tupfen und vorher an einer versteckten Stelle testen.
+> Sofa reinigen | m3
+# Tipp
+
+410 Wie reinige ich eine Matratze?
+~ matratze reinigen | matratze flecken | matratze sauber machen | matratze stinkt | matratze lüften | matratze mit natron reinigen | flecken auf der matratze
+= Sauge sie ab, streu Natron darauf, lass es einige Stunden wirken und sauge es wieder ab. Danach gut lüften und wenden.
+> Matratze reinigen | m6
+# Tipp
+
+411 Wie reinige ich Silberbesteck?
+~ silber putzen | silber angelaufen | silberbesteck reinigen | silberschmuck reinigen | schmuck reinigen | angelaufenes silber | silberkette reinigen
+= Leg es mit Alufolie und einem Esslöffel Salz in heißes Wasser, nach wenigen Minuten glänzt es wieder. Nicht bei Schmuck mit Steinen oder Perlen.
+> Silber putzen | m6
+# Tipp
+
+412 Wie hänge ich ein Bild gerade auf?
+~ bild aufhängen | bilder aufhängen höhe | bild gerade aufhängen | nagel in die wand | wie hoch hängt man bilder | bild ohne bohren
+= Die Bildmitte hängt gut auf Augenhöhe, also etwa 1,50 Meter. Prüf vor dem Bohren mit einem Leitungssucher, ob dort Kabel oder Rohre sind.
+> Bild aufhängen | i7
+# Tipp
+
+413 Wo stelle ich den Hauptwasserhahn ab?
+~ wasser abstellen | hauptwasserhahn | wasserrohrbruch was tun | wasser läuft aus | wasserschaden was tun | rohr geplatzt | hauptwasserhahn finden
+= Meist sitzt er im Keller beim Wasserzähler, in Wohnungen oft in Bad oder Küche. Dreh ihn bei einem Rohrbruch sofort zu und ruf die Hausverwaltung an.
+> Hauptwasserhahn prüfen | m12
+# Tipp
+
+414 Was mache ich bei einem Stromausfall?
+~ stromausfall | strom weg | kein strom | licht geht nicht | sicherung rausgeflogen | sicherung raus | strom ausgefallen | bei uns ist der strom weg | plötzlich kein strom | ganze straße ohne strom
+= Schau zuerst im Sicherungskasten nach und ob auch die Nachbarn kein Licht haben. Ist die ganze Straße dunkel, ruf den Netzbetreiber an.
+> Taschenlampe prüfen | m6
+# Tipp
+
+439 Was hilft gegen Mücken?
+~ mücken im schlafzimmer | stechmücken | mückenschutz | mücken nachts | mücken vertreiben | mückenstiche vermeiden | stechmücken loswerden | fliegengitter
+= Am besten hilft ein Fliegengitter am Fenster. Leere stehendes Wasser aus Untertöpfen und Gießkannen, denn dort legen sie ihre Eier ab.
+> Fliegengitter prüfen | y05-01
 # Tipp
