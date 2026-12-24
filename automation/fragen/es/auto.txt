@@ -1,0 +1,197 @@
+68 ¿Cada cuánto reviso la presión de los neumáticos?
+~ presión de las ruedas | inflar los neumáticos | mirar el aire de las ruedas
+= Mejor cada dos semanas y antes de viajes largos. Mide con los neumáticos fríos.
+> Revisar la presión de los neumáticos | d14
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+94 ¿Cada cuánto reviso el aceite del coche?
+~ nivel de aceite | mirar el aceite | varilla del aceite | falta aceite en el motor
+= Más o menos una vez al mes y antes de viajes largos. El coche debe estar en llano. Cómo se hace exactamente está en el manual.
+> Revisar el aceite | m1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-vorbereiten-urlaub/
+
+95 ¿Cada cuánto cambio los limpiaparabrisas?
+~ escobillas del coche | los limpias dejan rayas | escobillas gastadas
+= Más o menos una vez al año o en cuanto dejen rayas.
+> Cambiar los limpiaparabrisas | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+96 ¿Cuándo se revisa el aire acondicionado del coche?
+~ recargar el aire del coche | el aire del coche no enfría | filtro de habitáculo
+= Muchos talleres aconsejan cada dos años. El filtro del habitáculo toca casi siempre una vez al año.
+> Revisar el aire acondicionado | m24
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/ausstattung/klimaanlage-tipps/
+
+97 ¿Cuánto dura la batería del coche?
+~ vida de la batería del coche | batería vieja | cuándo cambiar la batería del coche
+= Casi siempre unos 5 años. Si el motor arranca con dificultad, hazla revisar antes del invierno.
+> Revisar la batería | y10-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/
+
+179 ¿Cada cuánto se revisan los frenos?
+~ los frenos chirrían | pastillas de freno | revisión de frenos | el coche vibra al frenar
+= Más o menos una vez al año, por ejemplo al cambiar las ruedas. Si roza o vibra al frenar, ve enseguida al taller.
+> Revisar los frenos | m12
+# Tipp
+
+180 ¿Cada cuánto se cambia el líquido de frenos?
+~ cambiar líquido de frenos | líquido de freno viejo
+= Casi siempre cada dos años. El dato exacto está en el libro de mantenimiento.
+> Cambiar el líquido de frenos | m24
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+181 ¿Cuándo se cambia la correa de distribución?
+~ correa del motor | correa de distribución kilómetros | se rompió la correa
+= Está en el libro de mantenimiento y varía mucho según el coche. Respeta la fecha, si se rompe puede destrozar el motor.
+> Mirar la fecha de la correa | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+182 ¿Cuántos años pueden tener los neumáticos?
+~ caducidad de los neumáticos | ruedas viejas | número dot
+= A los diez años conviene cambiarlos, aunque el dibujo esté bien. La edad la indica el número DOT.
+> Mirar la edad de los neumáticos | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifenkauf/reifenalter/
+
+184 ¿Qué hago si se me avería el coche?
+~ avería en carretera | el coche me ha dejado tirado | llamar a la grúa | coche parado en la autopista
+= Enciende las luces de emergencia, ponte el chaleco y sal detrás del quitamiedos. Señaliza la avería como pida tu país y llama a la asistencia.
+> Revisar el seguro de asistencia | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/unfall-schaden-panne/panne/autopanne-tipps/
+
+185 ¿Qué hago después de un accidente?
+~ he tenido un accidente de coche | choque con otro coche | parte amistoso | golpe con el coche
+= Protege el lugar, ayuda a los heridos y llama al 112 si los hay. Luego haz fotos, intercambia los datos y avisa pronto al seguro.
+> Dar parte al seguro | i1
+# HUK-Coburg | https://www.huk.de/fahrzeuge/ratgeber/unfall-pannen/erste-hilfe.html
+
+186 ¿Cada cuánto se lava el coche?
+~ lavar el coche | limpiar el coche por fuera | túnel de lavado
+= Más o menos una vez al mes. En invierno compensa más a menudo, porque la sal de la carretera daña el coche.
+> Lavar el coche | m1
+# Tipp
+
+187 ¿Cómo preparo el coche para el invierno?
+~ coche en invierno | coche a punto para la nieve | antes del frío revisar el coche
+= Neumáticos de invierno, anticongelante en el radiador y en el limpiaparabrisas, batería y luces. Lleva un rascador y una manta en el coche.
+> Preparar el coche para el invierno | y10-15
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+188 ¿Cuánto anticongelante pongo en el limpiaparabrisas?
+~ líquido limpiaparabrisas congelado | anticongelante para el agua del limpia | mezcla anticongelante
+= Depende del producto, la mezcla está en la botella. En Alemania, según la zona, debería proteger hasta menos 25 grados.
+> Rellenar anticongelante | y11-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+189 ¿Dónde veo la presión correcta de los neumáticos?
+~ cuántos bares llevan mis ruedas | pegatina de presión | tabla de presión neumáticos
+= En la pegatina de la puerta del conductor o en la tapa del depósito, y en el manual. Con el coche cargado hace falta más presión.
+> Ajustar la presión | i1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+191 ¿Cómo ahorro gasolina?
+~ gastar menos combustible | el coche consume mucho | conducir eficiente | ahorrar diésel
+= Conduce con previsión y revisa la presión de los neumáticos. Quita peso innecesario y el cofre del techo.
+> Revisar la presión de los neumáticos | m1
+# ADAC | https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/sprit-sparen-tipps/
+
+645 Mi coche no arranca, ¿qué hago?
+~ mi coche no arranca | el coche no arranca | el coche no enciende | motor no arranca | batería descargada | el coche solo hace clic
+= Casi siempre es la batería. Apaga todo y pide arranque con pinzas: cable rojo de positivo a positivo, negro del negativo del otro coche a metal limpio del motor. Si no, llama a la asistencia.
+> Revisar la batería | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Starthilfekabel
+
+646 ¿Qué significa una luz roja en el coche?
+~ testigo rojo | luz del salpicadero | luz amarilla del motor | se ha encendido una luz en el coche
+= Rojo significa: para enseguida en un sitio seguro y apaga el motor. Amarillo: ve pronto al taller. Qué indica cada símbolo está en el manual.
+> Llamar al taller | i1
+# Tipp
+
+647 ¿Qué hago si pincho una rueda?
+~ he pinchado | rueda pinchada | pinchazo | neumático desinflado | se me ha pinchado la rueda
+= Apártate a un sitio seguro, pon las luces de emergencia y el chaleco y señaliza. Luego pon la rueda de repuesto o usa el kit, o llama a la asistencia.
+> Reparar el neumático | i1
+# Tipp
+
+649 ¿En qué me fijo al comprar un coche usado?
+~ coche de segunda mano | comprar coche de ocasión | revisar un coche usado
+= Míralo de día y en seco, pruébalo y revisa libro de mantenimiento, óxido, ruedas e inspección técnica. Merece la pena una revisión en un taller.
+> Ver el coche | i3
+# Tipp
+
+650 ¿Cómo vendo mi coche?
+~ vender coche | poner el coche en venta | papeles para vender el coche
+= Límpialo, haz buenas fotos y ten listos los papeles y el libro de mantenimiento. Firma un contrato por escrito, entrega el coche solo contra el dinero y comunica la venta.
+> Vender el coche | i7
+# Tipp
+
+651 ¿Qué hago si la cerradura del coche está congelada?
+~ puerta del coche helada | no abre el coche por el hielo | descongelar cerradura
+= Usa espray descongelante, pero no lo dejes dentro del coche. El agua caliente hace daño. Antes del invierno unta las gomas de las puertas con un protector.
+> Comprar descongelante | y11-01
+# Tipp
+
+652 ¿Cómo desempaño rápido los cristales del coche?
+~ cristales empañados | parabrisas con hielo | quitar el vaho del coche
+= Dirige el aire y el climatizador al cristal y saca alfombrillas y paraguas mojados. Rasca fuera todo el hielo, un agujerito no basta.
+> Poner el rascador en el coche | y11-01
+# Tipp
+
+653 ¿Cómo quito el mal olor del coche?
+~ el coche huele mal | olor a tabaco en el coche | coche huele a humedad
+= Aspira a fondo, limpia todo y deja un cuenco con bicarbonato o café durante la noche. Si huele la ventilación, cambia el filtro del habitáculo.
+> Limpiar el coche por dentro | m3
+# Tipp
+
+655 ¿Cómo cargo bien un coche eléctrico?
+~ cargar coche eléctrico | batería del coche eléctrico | autonomía en invierno
+= En el día a día carga solo hasta un 80 por ciento y evita vaciar la batería. Para viajes largos puede estar llena. En invierno baja bastante la autonomía.
+> Cargar el coche eléctrico | i1
+# Tipp
+
+656 ¿Cómo aparco marcha atrás?
+~ aparcar en línea | aparcamiento en paralelo | estacionar de culo
+= Ponte junto al coche de delante, retrocede despacio y gira a tope cuando tu rueda trasera llegue a su parte de atrás. Cuando estés a unos 45 grados, gira al otro lado.
+> Practicar el aparcamiento | i3
+# Tipp
+
+657 ¿Cómo transporto algo grande en el coche?
+~ llevar un mueble en el coche | cargar la baca | carga en el techo | sujetar la carga
+= Pon lo pesado abajo y pegado al asiento trasero, y sujétalo con correas. Respeta la carga máxima del techo. Para cosas muy grandes alquila una furgoneta.
+> Alquilar una furgoneta | i3
+# Tipp
+
+1233 ¿Cómo arranco el coche con pinzas?
+~ pasar corriente a otro coche | cables de batería orden | puentear la batería
+= Rojo al positivo de la batería vacía y luego de la llena, negro al negativo de la llena y luego a metal limpio del otro coche. Arranca primero el coche que ayuda. Quita los cables en orden inverso.
+> Revisar la batería | i3
+# Tipp
+
+1234 ¿Cómo relleno el agua del limpiaparabrisas?
+~ no sale agua en el parabrisas | depósito del limpia | echar agua al limpiaparabrisas
+= Abre el capó y busca el tapón con el dibujo de un cristal y un chorro. Echa agua con limpiador, en invierno con anticongelante.
+> Rellenar el limpiaparabrisas | m1
+# Tipp
+
+1235 ¿Cómo cambio las escobillas del limpiaparabrisas?
+~ poner escobillas nuevas | quitar los limpias | montar limpiaparabrisas
+= Levanta el brazo, aprieta la pestaña y saca la escobilla vieja. La nueva encaja con un clic. Si solo emborronan, a menudo basta con pasarles un paño húmedo.
+> Cambiar los limpiaparabrisas | m12
+# Tipp
+
+1236 ¿Qué hago si he repostado el combustible equivocado?
+~ puse gasolina en un diésel | eché diésel por error | me equivoqué en la gasolinera
+= No arranques el motor de ninguna manera ni pongas el contacto. Empuja el coche a un lado y llama a la asistencia o a un taller, ellos vacían el depósito.
+> -
+# Tipp
+
+1953 ¿Qué hago si hay hielo en la carretera?
+~ placas de hielo | conducir con hielo | el coche patina
+= Conduce despacio, deja mucha distancia, gira suave y frena pronto y con cuidado. Si el coche patina: suelta el acelerador, pisa el embrague y mira hacia donde quieres ir.
+> -
+# Tipp
+
+1954 ¿Qué hago si atropello a un animal?
+~ accidente con un animal | choqué con un jabalí | atropellé un corzo
+= Luces de emergencia, chaleco, señaliza y llama a la policía, en Alemania al 110. No toques al animal ni te lo lleves. Pide un justificante para el seguro.
+> Dar parte del accidente al seguro | i1
+# Tipp

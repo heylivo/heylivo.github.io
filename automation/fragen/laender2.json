@@ -394,5 +394,173 @@ null
 "Ελβετία – νόμισμα"
 ]
 ]
+},
+"es": {
+"adapter": "¿Necesito un adaptador en {c}?",
+"alle": [
+"¿Cuál es la capital de {c}?",
+"Moneda de {c}",
+"Prefijo de {c}",
+"¿Cuántos habitantes tiene {c}?",
+"¿Cómo de grande es {c}?",
+"¿Qué idioma se habla en {c}?",
+"Número de emergencias en {c}",
+"¿Se conduce por la izquierda en {c}?",
+"¿Dónde está {c}?",
+"¿Necesito un adaptador en {c}?",
+"¿Está {c} en la UE?"
+],
+"t": [
+[
+"¿Cuál es la capital de España?",
+"España: la capital es Madrid."
+],
+[
+"capital de Alemania",
+"Alemania: la capital es Berlín."
+],
+[
+"¿De qué país es capital Viena?",
+"Viena es la capital de este país: Austria."
+],
+[
+"¿Dónde está Lisboa?",
+"Lisboa es la capital"
+],
+[
+"¿Qué moneda tiene Suiza?",
+"Suiza: la moneda es"
+],
+[
+"¿Se paga con euros en Croacia?",
+"Croacia: se paga con el euro."
+],
+[
+"¿Cuál es el prefijo de Grecia?",
+"Grecia: el prefijo es +30 o 0030."
+],
+[
+"¿Qué país tiene el prefijo +43?",
+"El prefijo +43 es de Austria."
+],
+[
+"¿Cuántos habitantes tiene Italia?",
+"Italia – habitantes: unos 59 millones."
+],
+[
+"¿Cómo de grande es Portugal?",
+"Portugal: unos 92"
+],
+[
+"¿Qué idioma se habla en Brasil?",
+"Brasil: el idioma oficial es Portugués."
+],
+[
+"número de emergencias en Estados Unidos",
+"Estados Unidos: el número de emergencias es 911."
+],
+[
+"¿Se conduce por la izquierda en Inglaterra?",
+"Reino Unido: se conduce por la izquierda."
+],
+[
+"¿Necesito un adaptador en Tailandia?",
+"Tailandia: los enchufes"
+],
+[
+"¿Está Suiza en la UE?",
+"No, no es miembro"
+],
+[
+"¿Croacia es miembro de la UE?",
+"Sí, es miembro"
+],
+[
+"¿Dónde está Kenia?",
+"Kenia: país de África."
+],
+[
+"¿Cuál es el país más grande del mundo?",
+"El país más grande del mundo: Rusia"
+],
+[
+"país más grande de África",
+"El país más grande de África: Argelia"
+],
+[
+"¿Qué país tiene más habitantes?",
+"El país con más habitantes del mundo: India"
+],
+[
+"¿Cuántos países hay en el mundo?",
+"Naciones Unidas"
+],
+[
+"¿Cuántos países tiene la UE?",
+"La UE tiene 27"
+],
+[
+"¿Cuándo vuelo a España?",
+null
+],
+[
+"¿Qué tiempo hace en Italia?",
+null
+],
+[
+"¿Qué hora es en Japón?",
+null
+],
+[
+"¿Cuánto cuesta un vuelo a España?",
+null
+],
+[
+"¿Necesito pasaporte para Turquía?",
+null
+],
+[
+"¿Dónde está mi pasaporte?",
+null
+],
+[
+"¿Cómo de grande es mi jardín?",
+null
+],
+[
+"¿Dónde está mi hotel en París?",
+null
+],
+[
+"¿Cuánto dinero necesito en España?",
+null
+],
+[
+"¿Y Italia?",
+null
+],
+[
+"¿Dónde están las tijeras?",
+null
+]
+],
+"f": [
+[
+"Capital de España",
+"España"
+],
+[
+"¿Y de Italia?",
+"Italia: la capital es Roma."
+],
+[
+"¿Y la moneda?",
+"Italia: se paga con el euro."
+],
+[
+"¿Y en Suiza?",
+"Suiza: la moneda"
+]
+]
 }
 }

@@ -83,5 +83,25 @@
    "Aymara": "Αϊμάρα",
    "Kurdisch": "Κουρδικά"
   }
+ },
+ "es": {
+  "n": {
+   "GB": "Reino Unido",
+   "US": "Estados Unidos",
+   "NL": "Países Bajos"
+  },
+  "a": {
+   "US": "eeuu|ee uu|america|usa",
+   "GB": "inglaterra|gran bretaña",
+   "NL": "holanda",
+   "AE": "emiratos",
+   "CD": "congo",
+   "VA": "vaticano",
+   "KR": "corea",
+   "MM": "birmania",
+   "CZ": "república checa|chequia",
+   "TR": "turquia",
+   "CI": "costa de marfil"
+  }
  }
 }

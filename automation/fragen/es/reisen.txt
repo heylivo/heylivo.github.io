@@ -1,0 +1,293 @@
+69 ¿Cuánto líquido puedo llevar en el equipaje de mano?
+~ líquidos en el avión | champú en la maleta de mano | botella de agua en el control | cien mililitros avión
+= Casi siempre envases de hasta 100 mililitros en una bolsa transparente de 1 litro. En algunos aeropuertos hay reglas nuevas, pregunta allí.
+> Preparar el equipaje de mano | l1
+# web.de | https://web.de/magazine/reise/flughaefen-gelten-fluessgkeitsregeln-41968584
+
+113 ¿Cuándo miro el pasaporte antes de un viaje?
+~ validez del pasaporte para viajar | me vale el pasaporte | pasaporte seis meses de validez
+= Al menos 3 meses antes. Muchos países piden que siga siendo válido 6 meses después de entrar.
+> Revisar el pasaporte | l90
+# Leinetal24, nach Auswärtigem Amt | https://www.leinetal24.de/leben/reise/reisepass-urlaub-gueltigkeit-sechs-monate-visum-einreiseerlaubnis-zr-92434507.html
+
+114 ¿Con cuánta antelación voy al aeropuerto?
+~ a qué hora estar en el aeropuerto | llegar antes del vuelo | tengo un vuelo a qué hora salgo
+= Dentro de Europa unas 2 horas antes, en vuelos largos unas 3. Cuenta lo que diga tu aerolínea.
+> Salir hacia el aeropuerto | l0
+# Tipp
+
+115 ¿Cuándo planeo las vacunas para un viaje?
+~ vacunas de viaje | vacunarme para tailandia | vacunas para viajar a áfrica
+= Mejor justo después de reservar, porque algunas necesitan varias dosis. Dos semanas antes de salir deberían estar todas puestas.
+> Pedir consejo sobre vacunas | l56
+# Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/impfungen/reiseimpfungen-2010160
+
+116 ¿Qué dejo hecho en casa antes de las vacaciones?
+~ dejar la casa lista | nos vamos de viaje qué apago | lista antes de salir de vacaciones
+= Saca la basura, cierra ventanas, desenchufa y corta el agua de la lavadora. Pide a alguien que mire el correo.
+> Dejar la casa lista | l1
+# Tipp
+
+117 ¿Cuándo se puede hacer el check-in online?
+~ facturar online | sacar la tarjeta de embarque | check in desde cuándo
+= Según la aerolínea, a menudo desde 24 a 48 horas antes, a veces antes.
+> Hacer el check-in | l1
+# Tipp
+
+234 ¿Cuándo son más baratos los vuelos?
+~ vuelos baratos | mejor momento para comprar el billete de avión | billetes de avión precio
+= A menudo unos dos o tres meses antes, para vacaciones y viajes lejanos mejor antes. Ponte una alerta de precio.
+> Comparar precios de vuelos | i7
+# Tipp
+
+235 ¿Qué meto en la maleta?
+~ hacer la maleta | lista para la maleta | qué me llevo de viaje
+= Documentación, tarjetas, medicinas, cargador, ropa para cada día y neceser. Lo importante va en el equipaje de mano.
+> Hacer la maleta | l2
+# Tipp
+
+236 ¿Qué llevo en el equipaje de mano?
+~ maleta de cabina | mochila para el avión | power bank en el avión
+= Documentación, dinero, medicinas, móvil, cargador y ropa para un día. Las baterías externas no pueden ir en la maleta facturada.
+> Preparar el equipaje de mano | l1
+# ADAC | https://www.adac.de/news/reise-powerbanks-flugzeug-2026/
+
+237 ¿Necesito un seguro de viaje?
+~ seguro médico en el extranjero | enfermar en el extranjero | tarjeta sanitaria europea basta
+= Un seguro médico para el extranjero casi siempre merece la pena, porque la sanidad pública no lo paga todo. Suele costar poco al año.
+> Contratar un seguro de viaje | l14
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/geld-versicherungen/krankenversicherung/auslandsreisekrankenversicherung-13885
+
+238 ¿Necesito un visado?
+~ visa para viajar | requisitos de entrada | puedo entrar sin visado
+= Depende del país y de tu pasaporte. Míralo pronto en el Ministerio de Exteriores, a veces tarda varias semanas.
+> Revisar el visado | l60
+# Tipp
+
+239 ¿Qué hago si no llega mi maleta?
+~ maleta perdida | equipaje perdido | la aerolínea perdió mi maleta | equipaje retrasado
+= Avisa aún en el aeropuerto, en el mostrador de equipajes, y pide el formulario. Guarda los recibos de lo que tengas que comprar.
+> Preguntar por la maleta | i1
+# Arbeiterkammer Wien | https://wien.arbeiterkammer.at/beratung/konsumentenschutz/reise/unterwegs/fluggastrechte.html
+
+240 ¿Me dan dinero si se retrasa el vuelo?
+~ vuelo retrasado | indemnización por retraso | vuelo cancelado | reclamar a la aerolínea
+= En la UE a menudo de 250 a 600 euros, si llegas tres horas tarde o más y la culpa es de la aerolínea. Pídelo por escrito.
+> Reclamar a la aerolínea | i3
+# Finanztip | https://www.finanztip.de/fluggastrechte/
+
+241 ¿Qué hago si pierdo la documentación en el extranjero?
+~ perdí el pasaporte de viaje | me robaron el pasaporte | sin dni en el extranjero
+= Ve a la policía y denuncia la pérdida. Luego la embajada o el consulado te ayuda con un documento provisional.
+> Solicitar documentación nueva | i7
+# ADAC | https://www.adac.de/reise-freizeit/ratgeber/reisetipps/pass-verloren/
+
+242 ¿Cómo evito el jet lag?
+~ cambio de horario al viajar | no duermo tras un vuelo largo | diferencia horaria cansancio
+= Adáptate ya unos días antes, busca mucha luz de día al llegar y sigue enseguida el horario local.
+> Cambiar las horas de sueño | l3
+# Tipp
+
+243 ¿Cuánto dinero en efectivo llevo de vacaciones?
+~ dinero para el viaje | pagar con tarjeta en el extranjero | efectivo para viajar
+= Suele bastar para uno o dos días, además de dos tarjetas distintas. Pregunta a tu banco por las comisiones fuera.
+> Revisar tarjetas y efectivo | l7
+# Tipp
+
+244 ¿Hasta cuándo puedo cancelar gratis un hotel?
+~ cancelar reserva de hotel | anular hotel | cancelación gratuita
+= Lo pone en tu reserva, a menudo hasta uno o tres días antes de llegar. Las tarifas baratas a veces no se pueden cancelar.
+> Último día para cancelar | l3
+# Tipp
+
+245 ¿Cuándo se consiguen los mejores billetes de tren?
+~ billete de tren barato | tren con descuento | comprar tren con antelación
+= Reservar pronto compensa, los precios baratos suelen salir varios meses antes. Si puedes, no viajes en viernes ni domingo.
+> Comprar el billete de tren | l60
+# Tipp
+
+246 ¿Puedo llevar medicinas en el avión?
+~ medicamentos en el equipaje de mano | insulina en el avión | pastillas en la maleta
+= Sí, mejor en el equipaje de mano y en su caja original. Para medicinas fuertes y jeringuillas suele hacer falta un certificado médico.
+> Pedir el certificado médico | l14
+# AOK | https://www.aok.de/pk/magazin/reisen/reiseapotheke/reisen-mit-medikamenten-was-darf-im-flugzeug-ins-handgepaeck/
+
+247 ¿Qué necesito para viajar en coche al extranjero?
+~ conducir en otro país | viñeta de autopista | papeles del coche para viajar
+= Carnet de conducir, papeles del coche y la tarjeta del seguro. Mira antes peajes, viñeta y zonas de bajas emisiones.
+> Revisar viñeta y papeles | l14
+# Tipp
+
+630 ¿Cómo hago la maleta ocupando poco?
+~ no me cabe todo en la maleta | doblar ropa para viajar | maleta pequeña trucos
+= Enrolla la ropa blanda, mete calcetines en los zapatos y pon lo pesado abajo, junto a las ruedas. Elige colores que combinen y necesitarás menos.
+> Hacer la maleta | i2
+# Tipp
+
+631 ¿Qué ayuda contra el mareo al viajar?
+~ me mareo en el coche | mareo en el barco | mareo en autobús | niño se marea en el coche
+= Mira hacia delante, al horizonte, siéntate delante, no leas y deja entrar aire. Antes come ligero. Para medicinas pregunta en la farmacia.
+> Comprar pastillas para el mareo | i3
+# Tipp
+
+632 ¿Cuál es la mejor época para viajar?
+~ cuándo ir de vacaciones | viajar en temporada baja | mejor mes para ir a la playa
+= En el Mediterráneo, mayo, junio y septiembre son cálidos y más baratos que el pleno verano. Fuera de las vacaciones escolares casi todo cuesta menos y hay menos gente.
+> Planear las vacaciones | y01-15
+# Tipp
+
+633 ¿Cómo planeo una escapada a una ciudad?
+~ viaje de fin de semana a una ciudad | visitar una ciudad | ruta por la ciudad
+= Elige dos o tres sitios al día en un mismo barrio y reserva antes lo más popular. Busca alojamiento cerca del metro o bus y deja tiempo para descansar.
+> Planear la escapada | i7
+# Tipp
+
+634 ¿Qué llevo en el botiquín de viaje?
+~ botiquín para vacaciones | medicinas para viajar | farmacia de viaje
+= Tus medicinas, algo contra dolor, fiebre y diarrea, tiritas, desinfectante, protector solar y un termómetro. Pide consejo en la farmacia.
+> Revisar el botiquín de viaje | l14
+# Tipp
+
+636 ¿Cómo encuentro un buen apartamento de vacaciones?
+~ alquilar casa de vacaciones | apartamento turístico | estafa alquiler vacacional
+= Lee las opiniones más recientes, mira la zona en el mapa y si la limpieza va incluida. Paga solo por la plataforma, nunca por transferencia previa a desconocidos.
+> Reservar el apartamento | l90
+# Tipp
+
+637 ¿Cuándo reservo las vacaciones de verano?
+~ reservar verano | ofertas de última hora | descuento por reservar pronto
+= Con niños y en vacaciones escolares, mejor ya en enero: hay más oferta y descuento por reservar pronto. Si eres flexible, también encuentras algo a última hora.
+> Reservar las vacaciones de verano | y01-10
+# Tipp
+
+638 ¿Cómo protejo la casa en vacaciones?
+~ ladrones en vacaciones | evitar robos en casa | casa sola en verano
+= Pide a alguien que vacíe el buzón y usa temporizadores para la luz. Cierra todas las ventanas y la puerta con dos vueltas, y cuenta el viaje en internet solo al volver.
+> Asegurar la casa | l1
+# Tipp
+
+639 ¿Qué hago en un viaje largo en coche con niños?
+~ niños aburridos en el coche | viajar con niños en coche | entretener a los niños en el viaje
+= Planea una pausa cada dos horas más o menos y sal cuando tengan sueño. Ayudan los audiocuentos, las adivinanzas, algo de picar y agua.
+> Preparar el viaje en coche | l1
+# Tipp
+
+640 ¿Qué llevo de camping?
+~ lista para acampar | ir de acampada | cosas para la tienda de campaña
+= Tienda, saco, esterilla, linterna, hornillo, vajilla, ropa de lluvia, antimosquitos y un pequeño botiquín. Monta la tienda antes una vez en casa.
+> Preparar las cosas de camping | l3
+# Tipp
+
+641 ¿Qué llevo a la playa?
+~ bolsa de playa | día de playa lista | cosas para la playa
+= Crema solar, sombrero, toalla, mucha agua, algo de picar, ropa para cambiarte y una bolsa para lo mojado. No olvides la sombrilla.
+> Preparar la bolsa de playa | i1
+# Tipp
+
+642 ¿Qué llevo para una excursión de senderismo?
+~ mochila para la montaña | ruta de montaña | caminar por el monte
+= Zapatos ya usados, agua suficiente, comida, chubasquero, protección solar, tiritas, el móvil cargado y un mapa. Mira antes el tiempo y di a alguien adónde vas.
+> Preparar la excursión | l1
+# Tipp
+
+643 ¿Cómo consigo un buen asiento en el avión?
+~ mejor asiento del avión | ventanilla o pasillo | más espacio para las piernas
+= Haz el check-in online cuanto antes. Sobre las alas se mueve menos, en el pasillo sales fácil y en las filas de emergencia hay más sitio para las piernas.
+> Hacer el check-in | l1
+# Tipp
+
+644 ¿Qué ayuda contra la presión en los oídos en el avión?
+~ se me taponan los oídos al volar | dolor de oídos en el avión | oídos al aterrizar
+= Traga, bosteza o masca chicle, sobre todo al aterrizar. A los bebés les ayuda beber. Con un resfriado fuerte pregunta antes a tu médico.
+> Meter chicles en la bolsa | l1
+# Tipp
+
+1216 ¿Cómo planeo un viaje por carretera?
+~ ruta en coche | road trip | recorrer un país en coche
+= Decide primero los sitios que más te importan y planea como mucho tres o cuatro horas de coche al día. Reserva la primera y la última noche. Revisa antes ruedas, aceite y peajes.
+> Revisar el coche para el viaje | l7
+# Tipp
+
+1217 ¿Cómo me visto en invierno para salir?
+~ ropa de abrigo | vestirse por capas | tengo frío en la calle | ropa para la nieve
+= Varias capas finas abrigan más que una gorda: camiseta técnica, luego forro o lana y fuera una chaqueta cortavientos. Gorro, guantes y calcetines de lana en zapatos no muy justos ayudan mucho.
+> Preparar la ropa de invierno | y11-01
+# Tipp
+
+1218 ¿Qué llevo para esquiar?
+~ ropa de esquí | viaje a la nieve | lista para esquiar
+= Casco, gafas, guantes, chaqueta y pantalón impermeables, calcetines de esquí y crema solar. Piensa en el forfait y en el seguro médico. Esquís y botas se pueden alquilar allí.
+> Preparar las cosas de esquí | l3
+# Tipp
+
+1219 ¿Qué llevo a la piscina?
+~ bolsa para la piscina | ir a nadar qué llevo | cosas para el spa
+= Bañador, toalla, chanclas, gel, bebida y una moneda para la taquilla. En la piscina al aire libre también crema solar y sombrero, para la sauna otra toalla grande.
+> Preparar la bolsa de la piscina | l1
+# Tipp
+
+1220 ¿Qué llevo a un picnic?
+~ comida para el picnic | comer en el parque | merienda en el campo
+= Manta, bebidas, cubiertos, servilletas y una bolsa de basura. Van bien wraps, bocadillos, palitos de verdura, fruta y ensalada de pasta. Los acumuladores de frío lo mantienen fresco.
+> Preparar el picnic | l1
+# Tipp
+
+1649 ¿Dónde se usa el euro?
+~ países con euro | zona euro | qué países tienen el euro
+= En 21 países de la UE, desde 2026 también en Bulgaria. No lo tienen, por ejemplo, Suecia, Dinamarca, Polonia, Chequia y Hungría.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eurozone
+
+1650 ¿Qué países son del espacio Schengen?
+~ schengen | viajar sin controles de frontera | controles en la frontera
+= 29 países: la mayoría de la UE y además Suiza, Noruega, Islandia y Liechtenstein. Irlanda y Chipre no están. Lleva de todos modos siempre tu documentación.
+> Llevar la documentación | l1
+# Wikipedia | https://de.wikipedia.org/wiki/Schengen-Raum
+
+1651 ¿Qué adaptador de enchufe necesito?
+~ enchufes en inglaterra | adaptador para estados unidos | enchufe universal
+= En la mayoría de Europa, ninguno. Para Gran Bretaña, Irlanda, Malta y Chipre necesitas el tipo G, para EE. UU. el A o B, y en Suiza entran los enchufes planos europeos. Un adaptador universal sirve en todas partes.
+> Llevar el adaptador | l2
+# Tipp
+
+1652 ¿Cuánto cuesta facturar una maleta?
+~ precio de la maleta en el avión | equipaje facturado | peso máximo de la maleta
+= Lo decide cada aerolínea, a menudo se permiten 23 kilos por maleta. Añádela ya online, en el aeropuerto sale mucho más cara. Mide también tu equipaje de mano.
+> Añadir la maleta online | l7
+# Tipp
+
+1987 ¿Adónde vuelo en invierno para tener sol?
+~ vacaciones al sol en invierno | destino cálido en enero | calor en diciembre
+= Cerca y con clima suave: Canarias, Madeira y Egipto. Más lejos hace calor seco en invierno en Dubái, Tailandia y el Caribe.
+> -
+# Tipp
+
+1988 ¿Adónde voy de vacaciones con niños?
+~ vacaciones en familia | destino con niños pequeños | viajar con bebé
+= Va bien un viaje corto y playa o animales: Mar del Norte y Báltico, Dinamarca, una granja en la montaña, Croacia o Mallorca. Planea solo una cosa al día y pausas de sobra.
+> Reservar las vacaciones en familia | l120
+# Tipp
+
+1989 ¿Cómo encuentro un coche de alquiler barato?
+~ alquilar un coche | rent a car | coche de alquiler franquicia
+= Reserva pronto con cancelación gratis, seguro a todo riesgo sin franquicia y norma «lleno/lleno». Necesitas una tarjeta de crédito a tu nombre. Haz fotos del coche antes de salir.
+> Reservar el coche de alquiler | l60
+# Tipp
+
+1990 ¿Qué hago si se retrasa el tren?
+~ tren con retraso | reclamar retraso del tren | perdí el enlace por retraso
+= En Alemania te devuelven el 25 por ciento del precio desde 60 minutos de retraso al llegar, y el 50 por ciento desde 120 minutos. Pídelo a la compañía de tren antes de tres meses.
+> Reclamar a la compañía de tren | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrgastrechte
+
+1991 ¿Qué hago si me he quemado con el sol?
+~ quemadura solar | piel roja por el sol | insolación piel | me quemé en la playa
+= Sal del sol, refresca con paños húmedos y bebe mucho, luego loción hidratante. Con ampollas, fiebre o escalofríos ve al médico, con bebés siempre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonnenbrand
+
+1992 ¿Qué meto en la bolsa para un fin de semana?
+~ maleta para dos días | equipaje fin de semana | mochila para una escapada
+= Dos camisetas, un pantalón de recambio, ropa interior para un día más, pijama, cepillo de dientes, cargador, documentación, medicinas y una chaqueta de lluvia ligera. Todo cabe en una mochila.
+> Preparar la bolsa | l1
+# Tipp

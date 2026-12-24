@@ -1,0 +1,395 @@
+78 ¿Con cuánta antelación pido cita con un especialista?
+~ cita con el especialista | pedir hora con el dermatólogo | lista de espera especialista | cuándo pedir cita médica
+= Mejor de varias semanas a meses antes. Pregunta también por una lista de espera por si alguien cancela.
+> Pedir cita con el especialista | i7
+# Tipp
+
+79 ¿Con cuánta antelación se cancela una cita médica?
+~ anular cita del médico | no puedo ir al médico | cancelar el dentista | avisar que no voy a la cita
+= Si puedes, 24 horas antes, mejor aún más pronto. Algunas consultas cobran si no.
+> Revisar o cancelar la cita | l2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerztinnen-und-kliniken/gebuehr-fuer-verpassten-arzttermin-ist-das-zulaessig-13939
+
+80 ¿Cuándo se envían las invitaciones de cumpleaños?
+~ invitar a mi cumpleaños | mandar invitaciones | con cuántas semanas invito a la fiesta
+= Unas 3 o 4 semanas antes. Para una fiesta grande, mejor de 6 a 8 semanas.
+> Enviar las invitaciones | l28
+# Tipp
+
+81 ¿Cuándo reservo mesa en un restaurante?
+~ reservar mesa | reserva para cenar | cuántos días antes llamo al restaurante
+= Entre semana suelen bastar unos días. Para festivos y grupos, mejor de 2 a 4 semanas antes.
+> Reservar mesa | l14
+# Tipp
+
+82 ¿Cuándo llamo a un profesional para una obra en casa?
+~ contratar albañil | buscar fontanero o electricista | pedir presupuesto obra | reforma con qué antelación
+= Lo antes posible, para trabajos grandes a menudo meses antes. Pide dos o tres presupuestos.
+> Pedir presupuestos | i7
+# Tipp
+
+141 ¿Cuándo pido hora en la peluquería?
+~ reservar peluquería | cita con el peluquero | hora para cortarme el pelo
+= Suele bastar con una o dos semanas. Antes de fiestas, mejor tres o cuatro semanas.
+> Pedir hora en la peluquería | i7
+# Tipp
+
+142 ¿Cada cuánto hay que cortarse el pelo?
+~ cada cuánto ir a la peluquería | corte de pelo frecuencia | cuándo toca cortar las puntas
+= El pelo corto cada 4 a 6 semanas, el largo cada 2 o 3 meses.
+> Peluquería | d42
+# Tipp
+
+143 ¿Cuándo se mandan las felicitaciones de Navidad?
+~ enviar postales navideñas | tarjetas de navidad cuándo | christmas por correo
+= Mejor en la primera mitad de diciembre. A países lejanos, ya a finales de noviembre.
+> Escribir las tarjetas de Navidad | y11-25
+# Tipp
+
+144 ¿Con cuánta antelación se invita a una boda?
+~ invitaciones de boda | save the date | cuándo mandar las invitaciones de la boda
+= Las invitaciones de 3 a 6 meses antes, el «save the date» ya de 6 a 12 meses antes.
+> Enviar las invitaciones de boda | l150
+# Tipp
+
+145 ¿Cómo organizo una fiesta de cumpleaños?
+~ planear un cumpleaños | preparar mi fiesta | celebrar el cumple | ideas para organizar una fiesta
+= Fija primero fecha, invitados y lugar. Luego manda las invitaciones y planea la comida y la compra una semana antes.
+> Preparar la fiesta de cumpleaños | l28
+# Tipp
+
+146 ¿Cuándo reservo la empresa de mudanzas?
+~ contratar mudanza | ayudantes para la mudanza | cuánto antes pido el camión de mudanza
+= Unos 2 o 3 meses antes. A fin de mes y los sábados muchas están llenas pronto.
+> Reservar la empresa de mudanzas | l75
+# Tipp
+
+147 ¿Cómo me acuerdo de los cumpleaños?
+~ siempre olvido los cumpleaños | recordar cumpleaños | lista de cumpleaños
+= Apúntalos una vez y deja que te avisen cada año. Pon el aviso unos días antes, así hay tiempo para un regalo.
+> Apuntar el cumpleaños | l5
+# Tipp
+
+148 ¿Cómo me preparo para una cita médica?
+~ qué llevar al médico | preparar la visita al doctor | preguntas para el médico
+= Lleva la tarjeta sanitaria, la lista de tus medicinas e informes anteriores. Apunta antes tus preguntas.
+> Preparar la cita médica | l1
+# Tipp
+
+149 ¿Con cuánta antelación llego a una entrevista de trabajo?
+~ a qué hora llegar a la entrevista | llegar pronto a la entrevista | puntualidad entrevista
+= Unos 5 a 10 minutos antes. Calcula tiempo de sobra para el camino.
+> Preparar la entrevista de trabajo | l1
+# Tipp
+
+150 ¿Cuándo compro los regalos de Navidad?
+~ compras de navidad | regalos navideños cuándo | comprar los reyes
+= Mejor en noviembre. Hay más para elegir y los paquetes llegan a tiempo.
+> Comprar los regalos de Navidad | y11-15
+# Tipp
+
+683 ¿Cómo escribo una invitación?
+~ texto para invitar | qué pongo en la invitación | ejemplo de invitación | redactar invitación
+= Pon el motivo, fecha, hora, lugar y hasta cuándo confirmar. Por ejemplo: «¡Cumplo 40 y quiero celebrarlo contigo!»
+> Enviar las invitaciones | l28
+# Tipp
+
+684 ¿Cómo cancelo una cita con educación?
+~ anular una cita educadamente | excusa para no ir | no puedo ir qué escribo | decir que no a una cita
+= Lo antes posible y breve: «Lo siento, el martes no puedo. ¿Buscamos otra fecha?» No hace falta una explicación larga.
+> Cancelar la cita | i0
+# Tipp
+
+685 ¿Cómo organizo una boda?
+~ planear boda | preparativos de boda | lista para la boda | nos casamos por dónde empezamos
+= Empieza un año antes con presupuesto, invitados, fecha y lugar. Luego vienen los papeles, la comida, la música y las fotos, y al final invitaciones y mesas.
+> Organizar la boda | i7
+# Tipp
+
+686 ¿Cómo organizo un entierro?
+~ ha muerto un familiar qué hago | organizar funeral | llamar a la funeraria | fallecimiento en casa pasos
+= Llama primero a un médico para el certificado de defunción y luego a una funeraria. Te ayuda con los papeles y la ceremonia. Deja que familia y amigos te apoyen.
+> Llamar a la funeraria | i0
+# Tipp
+
+687 ¿Cómo organizo mejor mi día?
+~ no me da tiempo a nada | planificar el día | gestionar mi tiempo | ser más productivo
+= Por la mañana apunta como mucho tres cosas importantes y haz primero la más difícil. Deja huecos y junta las tareas pequeñas.
+> Planear el día | d1
+# Tipp
+
+688 ¿Cómo dejo de aplazar las cosas?
+~ procrastinar | siempre lo dejo para mañana | no consigo empezar | pereza para hacer tareas
+= Empieza solo cinco minutos, luego suele ir solo. Divide lo grande en pasos pequeños y deja el móvil en otra habitación.
+> Hacer un paso pequeño | i1
+# Tipp
+
+689 ¿Cómo creo un hábito nuevo?
+~ acostumbrarme a algo | crear una rutina | coger el hábito de hacer deporte | cambiar costumbres
+= Hazlo pequeño y únelo a algo fijo, por ejemplo diez sentadillas después de lavarte los dientes. A las pocas semanas suele salir solo.
+> Nuevo hábito | d1
+# Tipp
+
+690 ¿Cómo olvido menos cosas?
+~ se me olvida todo | mala memoria | mejorar la memoria | soy muy despistado
+= Apúntalo todo enseguida y deja lo importante siempre en el mismo sitio. Las citas, mejor directamente como recordatorio. Dormir y moverse ayuda a la memoria.
+> Apuntar lo pendiente | d7
+# Tipp
+
+691 ¿Cómo encuentro las llaves perdidas?
+~ he perdido las llaves | no encuentro mis llaves | dónde estarán las llaves | objetos perdidos llaves
+= Repasa tus pasos y mira en bolsos, chaquetas, coche y hasta en la nevera. Pregunta en objetos perdidos. Si es de un piso alquilado, avisa al casero.
+> Llamar a objetos perdidos | i1
+# Tipp
+
+692 Me he quedado fuera de casa, ¿qué hago?
+~ me dejé las llaves dentro | cerrajero | la puerta se ha cerrado | no puedo entrar en casa
+= Pregunta primero quién tiene una llave de repuesto. Si no, llama a un cerrajero de tu zona y pide antes el precio cerrado. Deja en el futuro una llave a un amigo.
+> Dejar una llave de repuesto | i7
+# Tipp
+
+693 ¿Cómo organizo un reencuentro de clase?
+~ quedada de antiguos alumnos | reunión de excompañeros | fiesta de antiguos compañeros
+= Buscad los contactos con tiempo entre dos o tres y elegid la fecha por internet. Reservad el sitio y mandad la invitación unos tres meses antes.
+> Organizar el reencuentro | i7
+# Tipp
+
+694 ¿Cómo me preparo para un examen?
+~ estudiar para un examen | técnicas de estudio | tengo un examen | aprobar un examen
+= Reparte la materia en días, estudia en bloques de 25 a 45 minutos y pregúntate a ti mismo. Repasa al día siguiente y a la semana. Duerme bien antes.
+> Estudiar | d1
+# Tipp
+
+695 ¿Cómo hago una buena presentación?
+~ hablar en público | dar una charla | exposición oral | nervios al presentar
+= Di al principio de qué va, da como mucho tres ideas y resúmelas al final. Ensaya en voz alta con reloj, habla despacio y haz pausas.
+> Ensayar la presentación | l3
+# Tipp
+
+696 ¿Cómo me preparo para una entrevista de trabajo?
+~ entrevista laboral consejos | tengo una entrevista | preguntas de entrevista
+= Lee la web de la empresa y ensaya una presentación corta de ti. Piensa ejemplos de tus puntos fuertes y dos preguntas tuyas. Decide ropa y camino el día antes.
+> Preparar la entrevista | l2
+# Tipp
+
+697 ¿Cómo escribo una candidatura de trabajo?
+~ carta de presentación | solicitar un empleo | solicitud de trabajo | postular a un puesto
+= Necesitas una carta corta, un currículum sin huecos y tus títulos en un PDF. Escribe por qué encajas justo en ese puesto y deja que alguien lo revise.
+> Enviar la candidatura | i3
+# Tipp
+
+698 ¿Cómo escribo una carta?
+~ redactar una carta formal | estructura de una carta | escribir a una empresa
+= Arriba tus datos, la dirección, lugar y fecha y el asunto. Luego «Estimados señores», lo que quieres y «Atentamente» con tu firma.
+> Enviar la carta | i1
+# Tipp
+
+700 ¿Cómo escribo una reclamación?
+~ quejarme por escrito | poner una queja | carta de reclamación | el producto llegó mal
+= Sé concreto: qué, cuándo, número de pedido, qué falló y qué quieres. Da un plazo de unos 14 días y adjunta fotos y factura.
+> Mirar si han respondido | i14
+# Tipp
+
+702 ¿Cómo sigo mi paquete?
+~ dónde está mi pedido | seguimiento de envío | mi paquete no llega | número de seguimiento
+= Escribe el número de seguimiento del correo de envío en la web de la mensajería. Si no llega, escribe a la tienda, ella es tu contacto.
+> Seguir el paquete | i2
+# Tipp
+
+703 ¿Cómo envío bien un paquete?
+~ mandar un paquete | embalar un paquete | preparar un envío
+= Usa una caja fuerte, rellena alrededor y cierra bien los bordes con cinta. Quita etiquetas viejas y guarda el resguardo hasta que llegue todo.
+> Llevar el paquete a correos | i1
+# Tipp
+
+1133 ¿Qué me pongo para una boda?
+~ ropa para una boda | vestido de invitada | traje para boda | cómo ir vestido a una boda
+= Elegante, pero sin llamar más la atención que los novios: vestido o traje. El blanco es de la novia. Si la invitación indica un código de vestir, síguelo.
+> Elegir la ropa para la boda | l21
+# Tipp
+
+1134 ¿Qué me pongo para un funeral?
+~ ropa para un entierro | cómo vestir en un funeral | color para el velatorio
+= Ropa oscura y sencilla, casi siempre negra, azul oscuro o gris. A veces la familia pide colores, entonces lo avisa.
+> Preparar la ropa para el funeral | l1
+# Tipp
+
+1135 ¿Qué me pongo para una entrevista de trabajo?
+~ ropa para la entrevista | cómo ir vestido a una entrevista | vestimenta entrevista laboral
+= Algo cuidado que pegue con el trabajo y con lo que estés a gusto. En oficina, camisa o blusa; en un oficio, ropa normal limpia. Déjalo todo listo la noche antes.
+> Preparar la ropa para la entrevista | l1
+# Tipp
+
+1221 ¿Qué escribo para felicitar el Año Nuevo?
+~ felicitar año nuevo | mensaje de fin de año | frases de año nuevo | feliz año texto
+= Por ejemplo: «¡Feliz Año Nuevo! Te deseo salud, alegría y muchos momentos bonitos. Qué suerte tenerte.»
+> Escribir felicitaciones de Año Nuevo | y12-31
+# Tipp
+
+1222 ¿Qué escribo para felicitar la Pascua?
+~ felices pascuas mensaje | frases de pascua | felicitar semana santa
+= Por ejemplo: «¡Felices Pascuas! Te deseo días de sol, muchos huevos de colores y tiempo con tu gente.»
+> Escribir felicitaciones de Pascua | l1
+# Tipp
+
+1223 ¿Qué escribo para el Día de la Madre?
+~ mensaje para mamá | tarjeta día de la madre | frase para mi madre | qué regalo el día de la madre
+= Por ejemplo: «Querida mamá, gracias por todo lo que haces por mí. Te quiero.» Flores, un desayuno o pasar tiempo juntos es lo que más ilusión hace.
+> Escribir la tarjeta del Día de la Madre | l3
+# Tipp
+
+1224 ¿Qué escribo en una tarjeta de despedida a un compañero?
+~ despedida de un colega | mensaje de despedida trabajo | se va un compañero qué le pongo
+= Por ejemplo: «Gracias por el buen trabajo juntos y por tantas risas. Te deseo mucho éxito y alegría en tu nuevo camino. ¡Te echaremos de menos!»
+> Escribir la tarjeta de despedida | l2
+# Tipp
+
+1225 ¿Cómo pido perdón bien?
+~ disculparme | pedir disculpas | he metido la pata | cómo hago las paces
+= Di claro lo que sientes, sin «pero»: «Siento haber gritado.» Pregunta luego cómo está la otra persona y escucha. Dale tiempo.
+> Pedir perdón | i1
+# Tipp
+
+1227 ¿Cómo invito a un cumpleaños infantil?
+~ invitación cumpleaños niños | texto cumple de mi hijo | invitar a los amigos de mi hija
+= Pon nombre, edad, fecha, inicio y final, lugar y un teléfono. Reparte las invitaciones dos o tres semanas antes y pregunta por alergias.
+> Repartir las invitaciones del cumple | l21
+# Tipp
+
+1697 ¿Cómo negocio un aumento de sueldo?
+~ pedir más sueldo | quiero ganar más | subida de salario | hablar con el jefe de dinero
+= Pide una reunión y apunta antes lo que has logrado. Di una cifra algo más alta que tu meta. Si no sale, pregunta qué debe pasar y para cuándo, y fija otra fecha.
+> Preparar la charla sobre el sueldo | l7
+# Tipp
+
+1698 ¿Qué digo si me preguntan por mis defectos?
+~ mis debilidades en la entrevista | puntos débiles entrevista | fortalezas y debilidades
+= Di un defecto real y pequeño y qué haces contra él. Por ejemplo: «Me disperso, por eso cada mañana planeo tres tareas importantes.» Con los puntos fuertes da siempre un ejemplo.
+> -
+# Tipp
+
+1699 ¿Cómo escribo un currículum?
+~ hacer un cv | currículum vitae | ejemplo de currículum | actualizar mi cv
+= Una o dos páginas, lo más nuevo primero: contacto, experiencia, formación, conocimientos, idiomas. Siempre con mes y año. Explica los huecos breve y sinceramente, y guárdalo en PDF.
+> Actualizar el currículum | m12
+# Tipp
+
+1700 ¿Cómo trabajo bien desde casa?
+~ teletrabajo consejos | trabajar en casa | home office | me distraigo teletrabajando
+= Empieza cada día a la misma hora, en un sitio fijo. Trabaja en bloques con pausas y vístete de verdad. Al acabar, apaga el ordenador y sal un rato.
+> Hacer una pausa y salir | d1
+# Tipp
+
+1701 ¿Cómo me concentro mejor?
+~ no me puedo concentrar | concentración | me distraigo con todo | técnica pomodoro
+= Deja el móvil en otra habitación y haz una sola cosa. Trabaja 25 minutos y descansa 5, tras cuatro rondas más tiempo. Dormir y beber agua también ayuda.
+> -
+# Tipp
+
+1702 ¿Cómo aprendo rápido un idioma?
+~ aprender inglés | aprender alemán | estudiar idiomas | mejorar mi inglés
+= Mejor 15 minutos cada día que mucho una vez por semana. Empieza con las palabras más usadas, habla en voz alta y ve series con subtítulos. Busca a alguien con quien hablar.
+> Aprender vocabulario | d1
+# Tipp
+
+1703 ¿Cómo aprendo algo de memoria?
+~ memorizar un texto | aprenderme un poema | aprender de memoria rápido
+= En trozos pequeños, en voz alta y muchas veces. Repasa por la noche y a la mañana siguiente, el sueño trabaja por ti. Ayudan las imágenes o un recorrido por la casa.
+> Repasar | i1
+# Tipp
+
+1704 ¿Cómo escribo un buen correo electrónico?
+~ redactar un email | correo formal | escribir un mail al jefe
+= Asunto claro, un saludo y lo que quieres ya en la primera frase. Párrafos cortos, una petición concreta con fecha y una despedida amable. Léelo en voz alta antes de enviarlo.
+> -
+# Tipp
+
+1705 ¿Qué hago si me aburro?
+~ estoy aburrido | aburrimiento | ideas para pasar el rato | no sé qué hacer
+= Llama a alguien, sal a dar una vuelta o cocina algo nuevo. También va bien algo pequeño pendiente: un cajón, ordenar fotos, empezar un libro.
+> -
+# Tipp
+
+1706 ¿Qué se puede hacer en las vacaciones escolares?
+~ planes con niños en vacaciones | actividades de verano | niños en casa todo el día
+= Pregunta en tu ayuntamiento por las actividades, muchas son baratas o gratis. En casa: acampar en el jardín, piscina, museo, bici, dormir en casa de amigos.
+> Mirar las actividades de vacaciones | l21
+# Tipp
+
+1707 ¿Qué afición me va?
+~ buscar un hobby | nuevo pasatiempo | qué hago en mi tiempo libre | ideas de hobbies
+= Piensa qué te falta: movimiento, calma, gente o algo con las manos. Prueba luego tres cosas una vez, por ejemplo coro, escalada, cerámica, fotografía o jardín.
+> Probar una afición nueva | i7
+# Tipp
+
+1926 ¿Cómo empiezo a correr?
+~ empezar a hacer running | correr para principiantes | quiero correr y me ahogo
+= Alterna: un minuto corriendo, dos andando, 20 minutos en total. Tres veces por semana con un día de descanso entre medias, cada semana un poco más. Tan despacio que puedas hablar.
+> Salir a correr | d2
+# Tipp
+
+1927 ¿Qué ejercicios puedo hacer en casa?
+~ entrenar en casa | gimnasia en casa | ejercicio sin aparatos | ponerme en forma en casa
+= Sentadillas, flexiones, plancha, zancadas y puente, de 30 a 40 segundos cada uno, tres rondas. Son 15 minutos. Dos veces por semana basta para empezar.
+> Entrenar en casa | d3
+# Tipp
+
+1928 ¿Cómo caliento antes del deporte?
+~ calentamiento | estirar antes de correr | calentar los músculos
+= De cinco a diez minutos de trote suave o saltos, luego círculos con brazos, cadera y piernas. Los estiramientos largos, mejor después.
+> -
+# Tipp
+
+1929 ¿Cómo encuentro un buen gimnasio?
+~ elegir gimnasio | apuntarme al gimnasio | qué gimnasio me conviene
+= Haz una prueba a la hora a la que irías siempre. Fíjate en precio, permanencia, distancia y monitores. Apunta enseguida hasta cuándo tienes que darte de baja.
+> Darse de baja del gimnasio | l30
+# Tipp
+
+1930 ¿Qué me pongo para una fiesta?
+~ ropa de fiesta | cómo arreglarme para salir | smart casual qué es | look para una fiesta
+= Elige una prenda que te encante y el resto discreto. Para «smart casual» va un vaquero oscuro o pantalón de tela con camisa o blusa. Si dudas, mejor un poco más elegante.
+> -
+# Tipp
+
+1931 ¿Cómo hago el nudo de la corbata?
+~ anudar una corbata | ponerme la corbata | nudo de corbata fácil
+= El lado ancho cuelga a la derecha y más largo. Pásalo sobre el estrecho, por detrás, otra vez por delante, de abajo arriba por el cuello y por el lazo. La punta acaba en el cinturón.
+> -
+# Tipp
+
+1932 ¿Cómo sé mi talla de zapato?
+~ medir el pie | qué número calzo | talla de zapatos
+= Ponte por la tarde sobre un papel, dibuja el pie y mide lo más largo. Suma 1,5 centímetros y multiplica por 1,5: con 25 centímetros es más o menos el 40.
+> -
+# Tipp
+
+1934 ¿Qué ayuda contra el pelo seco?
+~ cabello seco | puntas abiertas | pelo estropeado | hidratar el pelo
+= Lávalo menos, con agua templada y champú suave. Una vez por semana mascarilla o un poco de aceite en las puntas. Menos secador caliente, y las puntas abiertas solo se arreglan cortando.
+> Mascarilla para el pelo | d7
+# Tipp
+
+1935 ¿Qué ayuda contra el pelo graso?
+~ cabello graso | se me engrasa el pelo enseguida | raíces grasas | pelo sucio al día siguiente
+= Lávalo cuando esté graso, con champú suave y agua no muy caliente. Usa acondicionador solo en las puntas y tócate poco el pelo. Entre lavados ayuda el champú en seco.
+> -
+# Tipp
+
+1936 ¿Cómo me maquillo de forma natural?
+~ maquillaje natural | maquillarme para el día | maquillaje sencillo
+= Primero crema, luego un poco de corrector bajo los ojos, máscara, algo de colorete y bálsamo de labios. Difumínalo con luz de día. Por la noche desmaquíllate siempre bien.
+> -
+# Tipp
+
+1937 ¿Cómo me afeito sin granitos?
+~ irritación al afeitar | granos por el afeitado | pelos enquistados | depilarme sin irritación
+= Ablanda la piel con agua tibia, usa espuma y una cuchilla afilada en el sentido del pelo. Aclara con agua fría y ponte crema, sin perfume. Cambia a menudo la cuchilla.
+> Cambiar la cuchilla | d14
+# Tipp
+
+1938 ¿Cómo hago que dure el esmalte de uñas?
+~ pintarme las uñas | se me salta el esmalte | esmalte duradero
+= Desengrasa las uñas, luego base, dos capas finas de color y una de brillo, dejando secar bien cada una. Ponte guantes al limpiar. La crema de manos cuida también las uñas.
+> -
+# Tipp

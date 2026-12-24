@@ -128,11 +128,42 @@
       per: { reis: "ξερό ρύζι για συνοδευτικό", nudeln: "ξερά ζυμαρικά για κυρίως πιάτο", spaghetti: "ξερά σπαγγέτι για κυρίως πιάτο", kartoffeln: "πατάτες για συνοδευτικό", fleisch: "κρέας χωρίς κόκαλα", gemuse: "λαχανικά για συνοδευτικό", nudelsalat: "μακαρονοσαλάτα", kartoffelsalat: "πατατοσαλάτα", blattsalat: "πράσινη σαλάτα για συνοδευτικό", suppe: "σούπα για κυρίως πιάτο" },
       spoon: { zucker: "ζάχαρη", mehl: "αλεύρι", butter: "βούτυρο", ol: "λάδι", salz: "αλάτι" },
       to: " με ", kilo: " κιλά", gram: " γραμμάρια", litre: " λίτρα", ml: " ml", coin: ["Κορώνα!", "Γράμματα!"], dieT: "Έφερες {n}.", randT: "Διαλέγω το {n}."
+    },
+    es: {
+      dec: ",", loc: "es-ES", and: " y ", is: "{a} son {b}.", is1: "{a} es {b}.", about: "aproximadamente ", equals: "Da {b}.",
+      num: { cero: 0, dos: 2, tres: 3, cuatro: 4, cinco: 5, seis: 6, siete: 7, ocho: 8, nueve: 9, diez: 10, once: 11, doce: 12, veinte: 20, treinta: 30, cuarenta: 40, cincuenta: 50, sesenta: 60, cien: 100, mil: 1000, medio: 0.5, media: 0.5, docena: 12 },
+      cur: [["euros?|eur|€", "{b} euros"], ["dolares|dolar|usd|\\$", "{b} dólares"]],
+      rx: [[/^(?:cuanto (?:es|son) )?(?:un )?(?:descuento del )?(\d+(?:,\d+)?) ?(?:%|por ciento) (?:de descuento |de rebaja )(?:en|de|sobre|a) /, "$1 prozent rabatt auf "], [/^(?:cuanto (?:es|son) )?(?:un )?descuento del (\d+(?:,\d+)?) ?(?:%|por ciento) (?:en|de|sobre|a) /, "$1 prozent rabatt auf "], [/^que (?:porcentaje|tanto por ciento) (?:es|son) (?:el )?(.+?) de (?:los |las )?(.+)$/, "wie viel prozent sind $1 von $2"], [/^(?:cuanto (?:es|son) )?el (\d+(?:,\d+)?) ?(?:%|por ciento) de /, "$1 prozent von "], [/^(?:divide|reparte) (.+) (?:entre|por) (.+)$/, "$1 durch $2"], [/entre (?:el )?(\d+) y (?:el )?(\d+)$/, "zwischen $1 und $2"], [/ entre (\d)/, " durch $1"]],
+      tr: {
+        cuanto: "wie viel", cuanta: "wie viel", cuantos: "wie viel", cuantas: "wie viel", que: "was", es: "ist", son: "sind", hacen: "macht", da: "macht", dan: "macht", "cuanto es": "wie viel ist", "cuanto son": "wie viel sind", "cuanto da": "wie viel ist", "cuantos son": "wie viel sind", calcula: "berechne", "calcula me": "berechne", calculame: "berechne", convierte: "", convertir: "", pasa: "", hay: "", tiene: "", tienen: "",
+        el: "", la: "", los: "", las: "", lo: "", me: "", por_favor: "", "por favor": "", exactamente: "", aproximadamente: "", necesito: "brauche ich", hace_falta: "brauche ich", "hacen falta": "brauche ich", necesitamos: "brauche ich", se_necesita: "brauche ich", cuezo: "koche ich", cocino: "koche ich", pongo: "nehme ich", echo: "nehme ich",
+        un: "ein", una: "ein", "uno y medio": "1.5", "una y media": "1.5", "un cuarto de": "0.25", en: "in", a: "in", de: "von", del: "von", para: "fur", y: "und", luego: "dann",
+        por: "mal", veces: "mal", "multiplicado por": "mal", "dividido entre": "durch", "dividido por": "durch", mas: "plus", menos: "minus", "elevado a": "hoch", "al cuadrado": "zum quadrat", "al cubo": "hoch 3", "raiz cuadrada de": "wurzel aus", "la raiz cuadrada de": "wurzel aus", "raiz de": "wurzel aus", "la raiz de": "wurzel aus",
+        "por ciento": "prozent", con: "mit", descuento: "rabatt", "de descuento": "rabatt",
+        personas: "personen", persona: "person", invitados: "gaste", raciones: "portionen", porciones: "portionen", adultos: "erwachsene",
+        arroz: "reis", pasta: "nudeln", macarrones: "nudeln", espaguetis: "spaghetti", patatas: "kartoffeln", papas: "kartoffeln", carne: "fleisch", "carne para barbacoa": "grillfleisch", "carne para la barbacoa": "grillfleisch", verdura: "gemuse", verduras: "gemuse", "ensalada de pasta": "nudelsalat", "ensalada de patata": "kartoffelsalat", "ensalada de patatas": "kartoffelsalat", ensalada: "blattsalat", sopa: "suppe",
+        azucar: "zucker", harina: "mehl", mantequilla: "butter", aceite: "ol", sal: "salz", pesan: "wiegen", pesa: "wiegt",
+        "cara o cruz": "kopf oder zahl", "lanza una moneda": "wirf eine munze", "tira una moneda": "wirf eine munze", "lanza un dado": "wurfel", "tira un dado": "wurfel", "tira el dado": "wurfel", "tira los dados": "wurfel", dado: "wurfel", elige: "wahle", di: "sag", dime: "sag mir", dame: "gib mir", numero: "zahl"
+      },
+      un: {
+        mm: ["milímetro", "milímetros", "mm|milimetros?"], cm: ["centímetro", "centímetros", "cm|centimetros?"], m: ["metro", "metros", "m|metros?"], km: ["kilómetro", "kilómetros", "km|kms|kilometros?"], zoll: ["pulgada", "pulgadas", "pulgadas?"], fuss: ["pie", "pies", "pies?|ft"], yard: ["yarda", "yardas", "yardas?"], meile: ["milla", "millas", "millas?"], seemeile: ["milla náutica", "millas náuticas", "millas? nauticas?"],
+        mg: ["miligramo", "miligramos", "mg|miligramos?"], g: ["gramo", "gramos", "g|gr|gramos?"], kg: ["kilo", "kilos", "kg|kilos?|kilogramos?"], tonne: ["tonelada", "toneladas", "toneladas?"], lbs: ["libra", "libras", "libras?|lbs?"], unze: ["onza", "onzas", "onzas?|oz"],
+        ml: ["mililitro", "mililitros", "ml|mililitros?"], cl: ["centilitro", "centilitros", "cl|centilitros?"], dl: ["decilitro", "decilitros", "dl"], l: ["litro", "litros", "l|litros?"], m3: ["metro cúbico", "metros cúbicos", "m3|metros? cubicos?"], el: ["cucharada", "cucharadas", "cucharadas?(?: soperas?)?"], tl: ["cucharadita", "cucharaditas", "cucharaditas?"], tasse: ["taza", "tazas", "tazas?"], gallone: ["galón (EE. UU.)", "galones (EE. UU.)", "galon|galones"],
+        m2: ["metro cuadrado", "metros cuadrados", "m2|metros? cuadrados?"], ha: ["hectárea", "hectáreas", "ha|hectareas?"], km2: ["kilómetro cuadrado", "kilómetros cuadrados", "km2|kilometros? cuadrados?"],
+        sekunde: ["segundo", "segundos", "segundos?"], minute: ["minuto", "minutos", "min|minutos?"], stunde: ["hora", "horas", "horas?"], tag: ["día", "días", "dias?"], woche: ["semana", "semanas", "semanas?"], monat: ["mes", "meses", "mes|meses"], jahr: ["año", "años", "anos?"],
+        mb: ["megabyte", "megabytes", "mb|megabytes?"], gb: ["gigabyte", "gigabytes", "gb|gigabytes?"], tb: ["terabyte", "terabytes", "tb|terabytes?"], "km h": ["km/h", "km/h", "km h|kmh|km/h|kilometros por hora"], mph: ["millas por hora", "millas por hora", "mph|millas por hora"], "m s": ["metros por segundo", "metros por segundo", "m/s|metros por segundo"],
+        kcal: ["caloría", "calorías", "kcal|calorias?"], kj: ["kilojulio", "kilojulios", "kj|kilojulios?"], kw: ["kilovatio", "kilovatios", "kw|kilovatios?"], ps: ["caballo (CV)", "caballos (CV)", "cv|caballos?|ps|hp"], "grad celsius": ["grado Celsius", "grados Celsius", "(?:grados? |grad )?(?:celsius|centigrados?|c)"], "grad fahrenheit": ["grado Fahrenheit", "grados Fahrenheit", "(?:grados? |grad )?(?:fahrenheit|f)"]
+      },
+      rootT: "La raíz cuadrada de {a} es {b}.", pctOf: "El {p} por ciento de {a} es {b}.", pctUp: "{a} más el {p} por ciento son {b}.", pctDown: "{a} menos el {p} por ciento son {b}. Ahorras {c}.", pctIs: "{a} es el {p} por ciento de {b}.",
+      perT: "Para {n} personas, unos {a}.", scale: "Para {n} personas necesitas {a}.", ofT: "de ", spoonT: "{a} son unos {b} gramos.", fuel: "Son unos {a} litros a los 100 kilómetros.",
+      per: { reis: "de arroz seco como guarnición", nudeln: "de pasta seca como plato principal", spaghetti: "de espaguetis secos como plato principal", kartoffeln: "de patatas como guarnición", fleisch: "de carne sin hueso", grillfleisch: "de carne", gemuse: "de verdura como guarnición", nudelsalat: "de ensalada de pasta", kartoffelsalat: "de ensalada de patata", blattsalat: "de ensalada verde como guarnición", suppe: "de sopa como plato principal" },
+      spoon: { zucker: "de azúcar", mehl: "de harina", butter: "de mantequilla", ol: "de aceite", salz: "de sal" },
+      to: " a ", kilo: " kilos", gram: " gramos", litre: " litros", ml: " ml", coin: ["¡Cara!", "¡Cruz!"], dieT: "Has sacado un {n}.", randT: "Elijo el {n}."
     }
   };
   Object.keys(MORE).forEach(function (l) {
     var M = MORE[l], X = Object.create(L.de), map = {}, rx = [], k;
-    ["dec", "loc", "and", "is", "is1", "about", "equals", "num", "rx", "rootT", "pctOf", "pctUp", "pctDown", "pctIs", "perT", "scale", "spoonT", "fuel", "to", "kilo", "gram", "litre", "ml", "coin", "dieT", "randT"].forEach(function (f) { if (M[f] !== undefined) X[f] = M[f]; });
+    ["dec", "loc", "and", "is", "is1", "about", "equals", "num", "rx", "rootT", "pctOf", "pctUp", "pctDown", "pctIs", "perT", "scale", "ofT", "spoonT", "fuel", "to", "kilo", "gram", "litre", "ml", "coin", "dieT", "randT"].forEach(function (f) { if (M[f] !== undefined) X[f] = M[f]; });
     X.units = L.de.units.map(function (u) { var g = M.un[u[4].split("|")[0]]; return g ? [u[0], u[1], g[0], g[1], u[4]] : null; }).filter(Boolean);
     X.per = {}; for (k in M.per) X.per[k] = [L.de.per[k][0], L.de.per[k][1], M.per[k], L.de.per[k][3]];
     X.spoon = {}; for (k in L.de.spoon) { var w = k.split(" ")[1]; X.spoon[k] = [L.de.spoon[k][0], M.spoon[w]]; }
@@ -160,7 +191,7 @@
   function lang() { return typeof LANG !== "undefined" ? LANG : "de"; }
   // klein, ohne Akzente; Zahlen, Rechenzeichen und Prozent bleiben stehen
   function norm(t) {
-    return String(t || "").toLowerCase().replace(/ß/g, "ss").replace(/ς/g, "σ").replace(/½/g, " 0.5 ").replace(/¼/g, " 0.25 ").replace(/¾/g, " 0.75 ").replace(/²/g, "2").replace(/³/g, "3").replace(/°/g, " grad ")
+    return String(t || "").toLowerCase().replace(/[¿¡]/g, "").replace(/ß/g, "ss").replace(/ς/g, "σ").replace(/½/g, " 0.5 ").replace(/¼/g, " 0.25 ").replace(/¾/g, " 0.75 ").replace(/²/g, "2").replace(/³/g, "3").replace(/°/g, " grad ")
       .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[×✕]/g, "*").replace(/÷/g, "/").replace(/[–—−]/g, "-").replace(/[?!¿¡„“"”;]+/g, " ").replace(/[.,:]+(?=\s|$)/g, " ").replace(/\s+/g, " ").trim();
   }
   // "1.500,5" / "1,500.5" -> 1500.5
@@ -304,7 +335,7 @@
   function kitchen(s, X) {
     var m, n, P = "(?:" + X.person + ")";
     // "300 g Mehl für 4 Personen, wie viel für 6?"
-    if ((m = new RegExp("^(?:ein |das )?(?:rezept )?(?:mit )?(?:ich brauche )?(" + NUM + ") ?([^\\s\\d]+)?(?: ([^\\s\\d]+))? (?:reichen |ist |sind )?fur (\\d+)(?: " + P + ")? (?:und )?(?:wie ?viele? (?:brauche ich |sind das |ist das )?)?(?:fur|auf) (\\d+)(?: " + P + ")?$").exec(s))) {
+    if ((m = new RegExp("^(?:ein |das )?(?:rezept )?(?:mit )?(?:ich brauche )?(" + NUM + ") ?([^\\s\\d]+)?(?: (?:von )?([^\\s\\d]+))? (?:reichen |ist |sind )?fur (\\d+)(?: " + P + ")? (?:und )?(?:wie ?viele? (?:brauche ich |sind das |ist das )?)?(?:fur|auf) (\\d+)(?: " + P + ")?$").exec(s))) {
       var a = toNum(m[1], X), from = +m[4], to = +m[5];
       if (!from || !to) return null;
       n = a * to / from;
@@ -313,7 +344,7 @@
       if (X.words && what && /^(ist|sind|mal|plus|minus|durch|in|von|auf|und)$/.test(what)) return null;
       var word = what ? X.words ? source(what) : what.charAt(0).toUpperCase() + what.slice(1) : "";
       word = { Ol: "Öl", Kase: "Käse", Nusse: "Nüsse", Mohren: "Möhren", Apfel: "Äpfel" }[word] || word;
-      return X.scale.replace("{n}", to).replace("{a}", (same(round(n), n) ? "" : X.about) + show(n, X) + (u ? " " + name(u, n) : "") + (word ? " " + word : ""));
+      return X.scale.replace("{n}", to).replace("{a}", (same(round(n), n) ? "" : X.about) + show(n, X) + (u ? " " + name(u, n) : "") + (word ? " " + (u && X.ofT ? X.ofT : "") + word : ""));
     }
     if ((m = new RegExp("^(?:wie ?viel|wie ?viele|wieviele)(?: (?:gramm|kilo|g|kg))? ([a-z]+)(?: (?:brauche|brauch|koche|rechne|nehme|benotige|braucht|kocht|rechnet|nimmt)(?: ich| man)?)?(?: ich| man)? ?fur (\\d+) " + P + "$").exec(s)) && X.per[m[1]]) {
       n = +m[2];

@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 31; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 32; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -119,6 +119,37 @@
       never: /(^| )αργι(α|εσ|ων)( |$)|^(και )?(σε|στο|στη|στην|στον|στα|στισ) \S+( \S+)?$|(^| )(τι ωρα ειναι|διαφορα ωρασ|ζωνη ωρασ|τι καιρο|πωσ (ειναι|θα ειναι) ο καιροσ|βρεχει|θα βρεξει|χιονιζει|ποσ(ο|α|οι|εσ) (κανει|ειναι) \d+)( |$)/,
       asks: /^(πωσ|τι|ποτε|που|γιατι|ποι\S+|μπορ\S+|πρεπει|ειναι|εχει|υπαρχ\S+|κανει|χρειαζ\S+|ποσ\S+|επιτρεπ\S+|καθε ποτε) ./,
       next: /^((και|η|αλλα)( (τι γινεται με|με|για|σε|στα|στισ|στουσ))?|τι γινεται με)( |$)|^(?=πωσ |ποτε )/
+    },
+    es: {
+      stop: "que quien quienes cual cuales como cuando donde porque por cuanto cuanta cuantos cuantas es son era ser esta estan estoy estar fue hay ha han he haber tengo tiene tienen tener puedo puede pueden podemos poder debo debe deben deberia hay necesito necesita necesitan hace hacen hacer hago quiero quiere el la los las lo un una unos unas al del de y e o u con sin para pero en a ante desde hasta entre sobre segun si no ni tan muy mas menos yo tu el ella nosotros ellos me te se le les nos mi mis tu tus su sus esto esta este estos estas eso esa ese aqui alli ya todavia aun solo siempre nunca bien mejor correctamente exactamente aproximadamente por favor livo hey dime oye vez veces ahora entonces cada todo toda todos todas ano anos dia dias hora horas minuto minutos dura duran durar tiempo mantiene conserva sirve ir va voy pongo poner app heylivo",
+      weak: "comer como come beber mes meses listo ayuda ayudan malo nuevo nueva dar encontrar rapido hoy persona personas cocina habitacion casa",
+      common: "algo otro otra diferente empezar parece pronto traer pensar claramente fuera realmente simplemente a veces finalmente primero ultimo bastante entero pertenece normalmente creer mismo misma grande feo oir mientras alguno roto rota saber funciona pequeno poco raro lamentablemente quizas atencion naturalmente bonito nadie normal pasar pasa paso repente intento problema regularmente tranquilo cosa cosas peor hermoso dificil ver tarde constantemente fuerte preocupa buscar consejo consejos idea ideas manera forma super total quitar",
+      same: ["cuesta costar coste precio pagar caro barato tarifa", "gratis gratuito", "movil telefono celular smartphone", "ordenador computadora portatil pc laptop", "cambiar sustituir renovar reemplazar", "limpiar lavar limpieza lavado", "comprobar revisar control", "recordatorio notificacion aviso", "borrar eliminar quitar", "descongelar", "cuenta sesion", "recibo factura ticket", "huele oler olor apesta", "mudanza mudarse mudo", "viaje vacaciones viajar", "trabajo empleo puesto", "sueldo salario nomina", "despedido despido", "bano vater inodoro wc", "television tele tv", "bici bicicleta", "sofa", "basura residuos", "nino nina hijo hija ninos bebe", "duele dolor doler", "medico doctor", "piso apartamento vivienda", "coche auto carro", "internet wifi", "jefe empresa", "patatas papas patata papa", "judias alubias frijoles", "melocoton durazno", "calabacin calabacines", "nevera frigorifico refrigerador", "congelar congelador congelado", "aprender", "cancelar rescindir baja"],
+      end: /(aciones|acion|ando|iendo|adas|ados|idas|idos|ada|ado|ida|ido|amos|emos|imos|ces|es|ar|er|ir|an|en|as|os|a|o|e|s|z)$/,
+      type: {
+        often: /(^| )(cada cuanto|con que frecuencia|cuantas veces|cada cuantos)( |$)/,
+        keep: /(^| )(dura|duran|conserva|conservan|conservo|guardo|guardar|aguanta|aguantan|almacen\S*|caduca)( |$)/,
+        long: /(^| )(cuanto (tiempo|dura|duran|tarda|tardan)|cuant(os|as) (minutos|horas)|duracion)( |$)/,
+        mins: /(^| )(cuant(os|as) (minutos|horas)|cuanto tiempo .*(cocer|cuece|cuezo|hornear|asar|freir|hervir))/,
+        bad: /(^| )(estropead\S*|caducad\S*|malo|mala|mal estado|moho|pasad\S*|todavia se puede comer)( |$)/,
+        when: /(^| )(cuando|a que hora|que mes|con cuanta antelacion|con cuanto tiempo|mejor momento)( |$)/,
+        much: /(^| )(cuant(o|a|os|as)|cantidad)( |$)/,
+        warm: /(^| )(grados|temperatura|calor|caliente|frio)( |$)/,
+        cost: /(^| )(cuesta|cuestan|precio|coste|caro|pagar|vale)( |$)/,
+        where: /(^| )(donde|adonde)( |$)/,
+        size: /(^| )(que (tan )?(altura|edad|tamano|distancia|longitud|profundidad|velocidad)|(como|cuanto) (de )?(grande|alto|alta|lejos|largo|larga|profundo|rapido|mide|pesa)|cuantos anos)( |$)/,
+        who: /(^| )(quien|quienes)( |$)/,
+        may: /(^| )(permitido|prohibido|toxic\S*|venenos\S*|legal)( |$)/
+      },
+      mine: /(^| )(mi|mis|nuestr\S*|tengo)( |$)/,
+      howto: /^(como |por que |que (hago|puedo|debo|se |necesito|ayuda|hay que|escribo|digo|pongo) ?|puedo |se puede |tengo que |debo |cual es )/,
+      fact: /^cuando (es|son|fue|empieza|cae|termino|se) (?!(mi|mis|nuestr\S*) )/, plain: /^(quien|que|por que|como|cada cuanto|hay que) /,
+      back: /cancel|devol|reembols|desist|cambi/,
+      own: /^quien .*(hoy|manana|ahora)( |$)|^cuando (tengo|tenia|tuve|voy|debo|he|toca|me toca)( |$)|^cuando (es|son|caduca|vence|termina|empieza|acaba|era) |^cuant(o|a|os|as) .*(me queda|me quedan|faltan?)( |$)|^cuantos anos (tiene|tengo)( |$)|^cuant(o|os|as)( .*)? (hasta|para que)( |$)/,
+      app: /(^| )(livo|heylivo|app|aplicacion)( |$)/,
+      never: /(^| )(festivos?|feriados?)( |$)|^(y )?en \S+( \S+)?$|(^| )(que hora es|diferencia horaria|zona horaria|que tiempo hace|va a llover|llueve|nieva|cuant(o|a) (es|son|hace) \d+)( |$)/,
+      asks: /^(como|que|cuando|donde|por que|cual|cuales|quien|puedo|puede|se|debo|hay|es|son|tengo|cuant\S+|cada cuanto|necesito|con que) ./,
+      next: /^((y|o|pero)( (que pasa con|con|para|en|si))?|que (tal|pasa) con)( |$)|^(?=como |cuando )/
     }
   };
   var data = {}; // Sprache -> { list, words, n }
@@ -408,8 +439,8 @@
     if (due < t) due = new Date(t.getFullYear() + 1, n - 1, +m[3]);
     return { due: toISO(due), every: 12, everyDays: 0, lead: 7 };
   }
-  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."] };
-  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."] };
+  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."] };
+  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."] };
   function give(r) {
     told = r;
     root.livoSource = r.q ? { label: "Quelle: " + r.q, short: r.q, href: r.u || "" } : null;
