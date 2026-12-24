@@ -395,7 +395,7 @@
 # Tipp
 
 414 ¿Qué hago si se va la luz?
-~ apagón | no hay luz en casa | corte de luz
+~ apagón | no hay luz en casa | corte de luz | me he quedado sin luz
 = Mira primero el cuadro eléctrico y si los vecinos tienen luz. Si está oscura toda la calle, llama a la compañía eléctrica.
 > Revisar la linterna | m6
 # Tipp
@@ -1097,7 +1097,7 @@
 # Tipp
 
 1733 ¿Cómo noto una intoxicación por monóxido de carbono?
-~ monóxido de carbono | todos mareados en casa | detector de co
+~ monóxido de carbono | todos mareados en casa | detector de co | monóxido en casa
 = Dolor de cabeza, mareo y náuseas, a menudo en varias personas a la vez. El gas no se huele. Sal enseguida al aire y llama al 112. Nunca hagas barbacoa dentro, con estufa o caldera ayuda un detector de CO.
 > Probar el detector de CO | m1
 # Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffmonoxidintoxikation
