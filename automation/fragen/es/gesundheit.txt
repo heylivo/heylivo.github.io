@@ -1,0 +1,845 @@
+60 ¿Cuál es el número de emergencias?
+~ número de emergencia | a qué número llamo si hay un accidente | llamar a una ambulancia | teléfono de los bomberos
+= El 112 para bomberos y ambulancia, en toda la UE y gratis. A la policía en Alemania la llamas al 110.
+> -
+# Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
+
+63 ¿Cuánta agua se bebe al día?
+~ cuántos litros de agua | beber suficiente | bebo muy poca agua
+= Un adulto sano, más o menos 1,5 litros al día. Con calor y deporte necesitas más.
+> Beber agua | d1
+# AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
+
+64 ¿Cuántas horas duerme un adulto?
+~ horas de sueño | cuánto hay que dormir | dormir seis horas es poco
+= La mayoría necesita de 7 a 9 horas.
+> Acostarse antes | d1
+# AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
+
+65 ¿Cada cuánto se cambia el cepillo de dientes?
+~ cepillo de dientes viejo | cuánto dura un cepillo de dientes
+= Cada tres meses más o menos, o antes si las cerdas se abren.
+> Cambiar el cepillo de dientes | m3
+# Barmer | https://www.barmer.de/gesundheit-verstehen/koerper/zahn/zahnpflege-1054732
+
+66 ¿Cuánto tiempo hay que lavarse las manos?
+~ lavarse bien las manos | segundos para lavar las manos
+= De 20 a 30 segundos, con jabón. Después aclara bien.
+> Comprar jabón | m1
+# Gesundheitsportal Österreich | https://www.gesundheit.gv.at/krankheiten/immunsystem/haendewaschen.html
+
+103 ¿Cada cuánto se va al dentista?
+~ revisión del dentista | ir al dentista
+= Para la revisión, casi siempre una o dos veces al año. En Alemania cuenta la visita anual para el cuadernillo de bonificación.
+> Revisión del dentista | m6
+# Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
+
+104 ¿Cada cuánto se refuerza la vacuna del tétanos?
+~ vacuna del tétanos | refuerzo del tétanos | me he cortado con un clavo oxidado
+= En adultos, por lo general cada 10 años. Si tienes una herida, que un médico revise tus vacunas.
+> Refuerzo del tétanos | m120
+# AOK | https://www.aok.de/pk/leistungen/impfungen/erwachsene/
+
+105 ¿Cada cuánto reviso el botiquín?
+~ medicinas caducadas en casa | ordenar el botiquín
+= Una vez al año. Quita lo caducado y repón lo que falte.
+> Revisar el botiquín | m12
+# Öko-Test | https://www.oekotest.de/gesundheit-medikamente/Hausapotheke-Warum-sie-nicht-ins-Badezimmer-gehoert_15356_1.html
+
+107 ¿Cada cuánto se revisa la vista?
+~ ir al oculista | revisar las gafas | veo peor
+= Con gafas, mejor una vez al año. Si de repente ves peor, ve enseguida al médico.
+> Revisar la vista | m12
+# PTAheute | https://www.ptaheute.de/aktuelles/2025/08/26/sind-regelmaessige-sehtests-sinnvoll
+
+208 ¿Cuántos pasos hay que andar al día?
+~ pasos diarios | diez mil pasos | caminar cada día
+= Ya 7.000 pasos sientan bien. No tienen que ser 10.000.
+> Salir a caminar | d1
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/bewegung-7000-schritte/
+
+209 ¿Cuánto deporte se hace por semana?
+~ minutos de ejercicio a la semana | hacer ejercicio cuánto | cuántas veces voy al gimnasio
+= Los adultos deberían moverse al menos 150 minutos por semana, por ejemplo andando a buen paso.
+> Hacer deporte | d7
+# Weltgesundheitsorganisation | https://www.who.int/news-room/fact-sheets/detail/physical-activity
+
+210 ¿Cada cuánto se usa el hilo dental?
+~ seda dental | limpiar entre los dientes
+= Mejor una vez al día, por ejemplo por la noche antes de cepillarte.
+> Usar hilo dental | d1
+# KKH | https://www.kkh.de/leistungen/zahn/zahnpflege/erwachsene
+
+211 ¿Cada cuánto se hace una limpieza dental?
+~ limpieza de boca | quitar el sarro | limpieza profesional de dientes
+= A menudo una o dos veces al año. Tu dentista te dice qué te conviene.
+> Limpieza dental | m12
+# AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
+
+212 ¿Cuánto dura un resfriado?
+~ catarro | estoy resfriado | constipado cuántos días | mocos y tos
+= Casi siempre de una a dos semanas. Con fiebre alta, falta de aire o si empeoras, ve al médico.
+> Llamar al médico si no mejora | i7
+# gesund.bund.de | https://gesund.bund.de/erkaeltung
+
+213 ¿Cómo tomo bien los medicamentos?
+~ se me ha olvidado la pastilla | olvidé tomar la medicina | tomar pastillas
+= Como digan el médico o el prospecto. Si olvidaste una toma, nunca tomes el doble, pregunta en la farmacia.
+> Tomar los medicamentos | d1
+# AOK | https://www.aok.de/pk/uni/inhalt/so-wirken-medikamente-richtig/
+
+214 ¿Qué tiene que haber en el botiquín?
+~ botiquín de casa | medicinas básicas en casa
+= Tiritas, vendas y espray para heridas, además de algo contra fiebre, dolor y diarrea. Pide consejo en la farmacia.
+> Rellenar el botiquín | m12
+# Barmer | https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/fruehjahrsputz-in-der-hausapotheke-1153704
+
+216 ¿Cómo evito quemarme con el sol?
+~ protegerse del sol | crema solar cada cuánto | protección solar
+= Al mediodía quédate a la sombra, lleva ropa y usa mucha crema solar. Repite más o menos cada dos horas y después del baño.
+> Comprar crema solar | y05-01
+# Bundesinstitut für Risikobewertung | https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/
+
+217 ¿Dónde está mi cartilla de vacunación?
+~ he perdido la cartilla de vacunas | qué vacunas tengo puestas
+= Pregunta a tu médico de cabecera. Allí constan muchas vacunas en tu historial y te pueden dar una cartilla nueva.
+> Revisar la cartilla de vacunación | m12
+# Barmer | https://www.barmer.de/gesundheit-verstehen/medizin/impfen/impfpass-1054664
+
+704 ¿Qué ayuda contra el dolor de cabeza?
+~ me duele la cabeza | dolor de cabeza fuerte | jaqueca por tensión
+= A menudo ayudan descanso, aire fresco, relajarse y beber bastante, por poco tiempo también un analgésico. Si necesitas pastillas más de diez días al mes, ve al médico. Si el dolor es repentino y muy fuerte, llama al 112.
+> Apuntar los dolores de cabeza | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/spannungskopfschmerzen.html
+
+705 ¿Qué hago si me sangra la nariz?
+~ hemorragia nasal | sangre por la nariz | la nariz no para de sangrar
+= Siéntate recto, inclina la cabeza un poco hacia delante y aprieta fuerte las aletas de la nariz unos minutos. Si sigue sangrando, necesitas un médico, en Alemania por ejemplo en el 116117.
+> Llamar al médico | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
+
+706 ¿Cuándo tiene fiebre un niño?
+~ mi hijo tiene fiebre | fiebre en bebés | temperatura alta niño | a partir de cuántos grados es fiebre
+= En niños desde 38,5 grados, en bebés de menos de tres meses ya desde 38 grados. A un bebé tan pequeño con fiebre lo tiene que ver siempre un médico, y también a todo niño que ya no bebe.
+> Medir la fiebre | i0
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/fieber-bei-kindern.html
+
+707 ¿Qué ayuda contra el dolor de garganta?
+~ me duele la garganta | garganta irritada | me duele al tragar
+= Casi siempre se va con el resfriado en una o dos semanas. El té templado sienta bien a muchos, con dolor fuerte pueden ayudar ibuprofeno o paracetamol. Si empeora, ve al médico.
+> Pensar en ir al médico | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+708 ¿Qué ayuda contra la tos?
+~ no paro de toser | tos seca | tos por la noche | jarabe casero
+= La tos suele irse sola en unas semanas. Un poco de miel por la noche puede ayudar a niños de más de un año, a los bebés no se les da. Si dura más de ocho semanas o respiras mal, ve al médico.
+> Vigilar la tos | i21
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+709 ¿Cuánto tiempo puedo usar espray nasal?
+~ nariz tapada | gotas para la nariz | adicción al spray nasal
+= El espray descongestivo, como mucho una semana seguida, si no, la nariz se tapa todavía más. Un resfriado suele irse en una o dos semanas.
+> Dejar el espray nasal | i6
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+710 ¿Sirven los antibióticos para un resfriado?
+~ antibiótico para la gripe | amoxicilina catarro
+= Normalmente no. Los resfriados casi siempre son por virus, y los antibióticos solo actúan contra bacterias.
+> Pensar en ir al médico | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bei-erkaeltungen-antibiotika-nehmen-oder-nicht.html
+
+711 ¿Qué ayuda contra la diarrea?
+~ tengo diarrea | voy mucho al baño | descomposición | gastroenteritis qué tomar
+= Bebe mucho, casi siempre pasa en unos días. Con mareo, sangre, fiebre o si es fuerte, pide consejo médico. Con niños pequeños y personas mayores, mejor antes.
+> Vigilar la diarrea | i2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/durchfall.html
+
+712 ¿Cuánto tiempo se contagia una gastroenteritis?
+~ virus del estómago contagio | volver al trabajo después de vomitar | gastroenteritis niños guardería
+= Con norovirus, las molestias suelen pasar en uno o dos días. Quédate después 48 horas más en casa y lávate las manos muy bien durante dos semanas.
+> Volver al trabajo o a la guardería | i3
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+713 ¿Qué ayuda con el dolor de espalda?
+~ me duele la espalda | lumbago | dolor de riñones por mala postura | espalda bloqueada
+= Sigue en movimiento, es lo que más ayuda. Casi siempre se va solo en días o semanas. Con entumecimiento, parálisis o problemas de vejiga, ve enseguida al médico.
+> Ejercicios de espalda | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html
+
+714 ¿Qué ayuda con el dolor de cuello?
+~ me duele el cuello | tortícolis | cervicales | cuello rígido
+= Sigue moviéndote como siempre, aunque tire. Suele irse en una o dos semanas. Con fiebre alta y mucho dolor de cabeza tienes que ir enseguida al médico.
+> Ejercicios de cuello | d1
+# gesund.bund.de | https://gesund.bund.de/nackenschmerzen
+
+715 ¿Cómo me quito una garrapata?
+~ me ha picado una garrapata | tengo una garrapata en la pierna | garrapata en la piel
+= Sácala despacio con tarjeta o pinzas, sin aplastarla, y sin aceite ni pegamento. Vigila la zona unas semanas. Si la rojez crece o tienes fiebre, ve al médico.
+> Mirar la picadura de garrapata | i14
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
+
+716 ¿Qué ayuda contra los piojos?
+~ mi hijo tiene piojos | liendres | quitar piojos
+= Casi siempre se recomiendan productos con aceite de silicona de la farmacia. Peina luego el pelo mojado con acondicionador y lendrera, mechón a mechón, y vuelve a revisarlo. Avisa en la guardería o el cole.
+> Repasar los piojos | i8
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
+
+717 ¿Qué ayuda para dormirse?
+~ no puedo dormir | insomnio | doy vueltas en la cama | me cuesta conciliar el sueño
+= Acuéstate siempre a la misma hora, cena ligero y evita café, alcohol y pantallas tarde. Si dura semanas, habla con tu médico.
+> Hora de dormir | d1
+# gesund.bund.de | https://gesund.bund.de/gut-schlafen
+
+718 ¿Qué hago con mucho calor?
+~ ola de calor | casa muy caliente | refrescarse
+= Bebe bastante, quédate a la sombra al mediodía, lleva sombrero y mantén la casa fresca con las persianas bajadas. Si alguien se confunde o se desmaya, llama enseguida al 112.
+> Beber suficiente | d1
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+719 ¿Qué hago con una insolación?
+~ golpe de calor | mareado por el sol | demasiado sol en la cabeza
+= Lleva a la persona a un sitio fresco y dale mucho de beber mientras esté despierta. Mide la temperatura. Si está confusa o inconsciente, llama enseguida al 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+720 ¿Qué señales tiene un infarto?
+~ dolor en el pecho | presión en el pecho | ataque al corazón | me duele el brazo izquierdo
+= Dolor fuerte o presión en el pecho más de cinco minutos, a menudo hasta el brazo, la espalda o la mandíbula, con falta de aire, náuseas o sudor frío. Llama enseguida al 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/herzinfarkt
+
+721 ¿Qué señales tiene un ictus?
+~ derrame cerebral | boca torcida | no puede hablar de repente | brazo dormido de golpe
+= Debilidad o entumecimiento repentino, la boca caída de un lado o problemas para hablar o ver. Llama enseguida al 112, ya con la sospecha.
+> -
+# gesund.bund.de | https://gesund.bund.de/schlaganfall
+
+722 ¿Qué hago si alguien está inconsciente?
+~ se ha desmayado | no respira | persona en el suelo no reacciona | reanimación
+= Llama al 112 y mira si respira. Si respira, ponlo de lado en posición de seguridad. Si no respira, boca arriba, y empieza enseguida con el masaje cardíaco.
+> Curso de primeros auxilios | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+723 ¿Qué hago con una herida que sangra mucho?
+~ corte profundo | me he cortado y no para la sangre | vendaje de presión
+= Aprieta fuerte un paño limpio sobre la herida y pon luego un vendaje de presión. Si no para o hay mucha sangre, llama al 112.
+> Rellenar el botiquín | i1
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+724 ¿Qué hago si un niño se atraganta?
+~ mi hijo se ha tragado algo | niño no puede respirar | atragantarse
+= Si todavía puede toser, deja que tosa. Si no le entra aire, llama al 112, inclínalo hacia delante y dale golpes fuertes entre los omóplatos.
+> Primeros auxilios para niños | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-kindern
+
+725 ¿Qué hago en una intoxicación?
+~ se ha bebido un producto de limpieza | ha comido una planta venenosa | envenenamiento | centro de toxicología
+= Con señales graves como inconsciencia o falta de aire, llama enseguida al 112. Si no, llama al centro de toxicología de tu zona y ten el envase a mano.
+> -
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-vergiftungen
+
+726 ¿Qué tensión arterial es normal?
+~ tensión normal | presión arterial valores | tensión 15 9
+= En adultos, por debajo de 140 a 90. Si en reposo sale más alta varias veces, que lo mire un médico.
+> Medir la tensión | d7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
+
+729 ¿Qué ayuda contra el hipo?
+~ tengo hipo | quitar el hipo
+= A menudo ayuda aguantar la respiración unos 30 segundos o beber despacio a sorbitos. Si no para en mucho tiempo, pregunta al médico.
+> Vigilar el hipo | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
+
+730 ¿Qué ayuda contra las agujetas?
+~ tengo agujetas | me duelen los músculos después del deporte | dolor muscular
+= Se van solas casi siempre en unos cuatro días. Cuida los músculos y muévete solo un poco, el calor sienta bien a muchos. Estirar apenas las evita.
+> Volver a entrenar | i4
+# Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
+
+731 ¿Qué ayuda contra la resaca?
+~ tengo resaca | bebí demasiado anoche | dolor de cabeza por alcohol
+= Tiempo, dormir y mucha agua, mejor con minerales, porque el alcohol quita líquido al cuerpo. La próxima vez bebe agua entre copa y copa.
+> Beber mucho | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
+
+732 ¿Qué hago con una picadura de avispa?
+~ me ha picado una abeja | picadura hinchada | avispa en la boca
+= Casi siempre basta enfriar y la hinchazón baja. Con falta de aire, mareo, cara hinchada o una picadura en la boca, llama enseguida al 112.
+> Mirar la picadura | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
+
+733 ¿Cómo consigo suficiente vitamina D?
+~ falta de vitamina d | vitamina d en invierno | sol y vitamina d
+= Suele bastar poner cara, manos y brazos al sol sin crema unos minutos, dos o tres veces por semana. Si necesitas pastillas, acláralo con un médico.
+> Salir fuera | d2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/vitamin-d-mangel.html
+
+734 ¿Cuánto café al día es sano?
+~ cuántos cafés al día | demasiado café | cafeína embarazo
+= Hasta 400 miligramos de cafeína al día no se consideran un problema para adultos sanos, son unas cuatro tazas. Embarazadas y madres que dan el pecho, menos de 200 miligramos.
+> Menos café | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Coffein
+
+735 ¿Cuánta fruta y verdura se come al día?
+~ cinco piezas al día | raciones de fruta | comer más verdura
+= Al menos cinco raciones al día, una ración cabe en tu mano. Mejor de muchos colores y de temporada.
+> Comprar fruta y verdura | d3
+# Deutsche Gesellschaft für Ernährung | https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/
+
+736 ¿Cuánto alcohol es todavía aceptable?
+~ cuánto se puede beber | una cerveza al día es mala | copa de vino diaria
+= Lo mejor es nada. De bajo riesgo se consideran como mucho 12 gramos al día para mujeres y 24 gramos para hombres. 12 gramos son más o menos una cerveza pequeña. Si te preocupa, tu médico te ayuda.
+> Día sin alcohol | d2
+# gesund.bund.de | https://gesund.bund.de/alkohol
+
+737 ¿Qué ayuda contra el mal aliento?
+~ me huele la boca | halitosis | aliento por la mañana
+= Cepíllate bien, limpia también entre los dientes y la lengua y bebe bastante. Por la mañana es normal. Si sigue, ve al dentista.
+> Cita con el dentista | i7
+# gesund.bund.de | https://gesund.bund.de/mundgeruch
+
+738 ¿Qué ayuda contra el pie de atleta?
+~ hongos en los pies | pican los dedos de los pies | pies con hongos
+= Una crema sin receta de la farmacia, según el producto una semana o de tres a seis semanas. Mantén los pies secos y lava calcetines y toallas al menos a 60 grados.
+> Crema para los hongos | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-hilft-gegen-fusspilz.html
+
+739 ¿Cómo quito las verrugas?
+~ verruga en la mano | verruga en el pie | papiloma en la planta
+= La mayoría son inofensivas y con el tiempo se van solas, pero puede tardar meses. En la farmacia hay productos. Lo que no esté claro, que lo vea un médico.
+> Mirar la verruga | m1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/warzen.html
+
+740 ¿Qué ayuda contra los ronquidos?
+~ mi marido ronca | roncar | dejo de respirar durmiendo | apnea
+= Duerme de lado en vez de boca arriba y no bebas alcohol por la noche. El sobrepeso suele empeorarlo. Si se corta la respiración o de día tienes mucho sueño, ve al médico.
+> Médico por los ronquidos | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen
+
+741 ¿Qué ayuda contra la alergia al polen?
+~ alergia en primavera | estornudo todo el rato | ojos llorosos por el polen | fiebre del heno
+= Con mucho polen, ventanas cerradas, y lávate el pelo antes de dormir. En la farmacia hay remedios contra las molestias, y tu médico puede ver si te conviene una vacuna de alergia.
+> Mirar el nivel de polen | d1
+# gesund.bund.de | https://gesund.bund.de/heuschnupfen
+
+742 ¿Tengo gripe o resfriado?
+~ diferencia gripe y catarro | síntomas de la gripe | fiebre de repente y dolor de cuerpo
+= La gripe suele empezar de golpe con fiebre, tos y dolor de garganta, el resfriado más despacio. Seguro solo lo dice un test. Quédate unos días en casa.
+> Llamar al médico | i2
+# gesund.bund.de | https://gesund.bund.de/covid-19-erkaeltung-grippe
+
+743 ¿Cuánto dura una conjuntivitis?
+~ ojo rojo | ojo pegado por la mañana | ojo con legañas
+= Por virus o bacterias es contagiosa, pero suele curarse sola. Lávate mucho las manos y usa tu propia toalla. Con mucho dolor o si ves peor, ve enseguida al oculista.
+> Mirar el ojo | i3
+# gesund.bund.de | https://gesund.bund.de/bindehautentzuendung
+
+744 ¿Qué ayuda contra una llaga en la boca?
+~ afta | tengo una llaga | herida en la lengua
+= Las aftas duelen, pero casi siempre se curan solas. Evita lo picante y lo ácido. Si no se cura en más de dos semanas, que la vea un médico.
+> Mirar la llaga | i14
+# gesund.bund.de | https://gesund.bund.de/aphthen
+
+745 ¿Qué hago con una cistitis?
+~ infección de orina | me escuece al orinar | ganas de orinar todo el rato
+= Una sencilla se cura en muchas mujeres también sin antibióticos, el médico te ayuda a decidir. Con fiebre, dolor en los riñones, en el embarazo y en hombres, ve enseguida al médico.
+> Cita con el médico | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/akute-blasenentzuendung.html
+
+1269 ¿Qué ayuda contra el ardor de estómago?
+~ acidez | reflujo | me arde el estómago
+= A menudo ayudan sorbitos de agua sin gas y varias comidas pequeñas en vez de grandes. Grasa, café y alcohol lo empeoran. Si vuelve a menudo o dura días, ve al médico.
+> Médico por el ardor | i7
+# DAK | https://www.dak.de/dak/gesundheit/erkrankungen/symptome/hausmittel-gegen-sodbrennen_144196
+
+1270 ¿Qué pulso es normal?
+~ pulsaciones por minuto | frecuencia cardíaca normal | el corazón me late rápido
+= En adultos en reposo son normales de 60 a 80 latidos por minuto, en niños más. Cuenta 30 segundos y multiplica por dos. Si en reposo pasa a menudo de 100, que lo mire un médico.
+> Medir el pulso | d7
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/puls-normal/
+
+1271 ¿Cuánto tiempo se contagia la gripe?
+~ contagio de la gripe | gripe días contagiosa
+= Desde el día antes de las primeras molestias hasta una semana después más o menos.
+> Volver a ver gente | i7
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/grippe-influenza/
+
+1272 ¿Cuánto tiempo se contagia la escarlatina?
+~ escarlatina guardería | escarlatina contagio
+= Con antibiótico, unas 24 horas después de la primera toma ya no se contagia, sin antibiótico hasta tres semanas.
+> Avisar en la guardería | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/scharlach/
+
+1273 ¿Cuánto tiempo se contagia la enfermedad de manos, pies y boca?
+~ boca mano pie | virus de manos pies y boca | ampollas en las manos del niño
+= Lo que más mientras hay sarpullido. El riesgo baja cuando las ampollas se han secado, hasta entonces mejor que tu hijo se quede en casa.
+> Avisar en la guardería | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
+
+1274 ¿Qué ayuda contra la piel seca?
+~ manos secas | piel áspera | piel agrietada | se me pela la piel
+= Dúchate poco rato y no muy caliente, sécate bien y ponte crema hidratante sin perfume. Un jabón suave cuida la piel.
+> Ponerse crema | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-haut
+
+1345 ¿Qué ayuda contra el estreñimiento?
+~ no puedo ir al baño | estoy estreñido | tránsito lento
+= Bebe de 1,5 a 2 litros al día, come mucha verdura, fruta e integral y muévete. Con sangre en las heces, vómitos, mucho dolor de tripa o si adelgazas sin querer, ve al médico.
+> Beber suficiente | d1
+# Barmer | https://www.barmer.de/gesundheit-verstehen/wissen/krankheiten-a-z/verstopfung-1529932
+
+1576 ¿Cuánto dura una bronquitis?
+~ bronquitis | tos con flemas | pitidos en el pecho
+= De unos días a semanas, luego suele curarse sola. Descansa y bebe bastante. Con falta de aire, fiebre alta o si no mejora, ve al médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-bronchitis
+
+1577 ¿Cuánto dura una otitis?
+~ me duele el oído | infección de oído | niño con dolor de oído
+= Casi siempre dos o tres días, luego pasa sola. Ayudan analgésicos para niños y mucho descanso. Con bebés, fiebre alta o si sale líquido del oído, que lo vea el pediatra.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-mittelohrentzuendung
+
+1578 ¿Cómo reconozco una apendicitis?
+~ dolor abajo a la derecha de la tripa | apéndice | dolor fuerte en el lado derecho
+= Es típico un dolor fuerte de tripa que a menudo baja hacia la derecha, con náuseas y fiebre. Ve enseguida al médico o a urgencias, si el dolor es muy fuerte, llama al 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/blinddarmentzuendung
+
+1579 ¿Cómo reconozco la borreliosis?
+~ enfermedad de lyme | mancha roja tras una garrapata | círculo rojo en la piel
+= Casi siempre por una rojez alrededor de la picadura que crece despacio a los días o semanas. Ve entonces al médico, se trata con antibióticos.
+> Mirar otra vez la picadura | i14
+# gesund.bund.de | https://gesund.bund.de/borreliose
+
+1580 ¿Qué ayuda contra el espolón?
+~ me duele el talón | fascitis plantar | dolor de talón al levantarme
+= Estira a menudo pie y pantorrilla, lleva zapatos acolchados y descansa el talón. El frío alivia. Si no se va en unas semanas, que lo vea un médico.
+> Estirar pie y pantorrilla | d1
+# gesund.bund.de | https://gesund.bund.de/fersensporn
+
+1581 ¿Qué hago con una uña encarnada?
+~ uña clavada en el dedo | uñero | me duele el dedo gordo del pie
+= Lleva zapatos anchos y corta la uña recta, ni redonda ni demasiado corta. Si la zona está roja, hinchada o con pus, ve al médico o al podólogo. Con diabetes, ve enseguida.
+> -
+# gesund.bund.de | https://gesund.bund.de/eingewachsener-nagel-onychocryptosis
+
+1582 ¿Qué señales tiene una conmoción cerebral?
+~ golpe en la cabeza | me he dado en la cabeza | el niño se ha caído de cabeza
+= Dolor de cabeza, mareo o náuseas, a veces solo tras uno o dos días. Que lo mire un médico y no te quedes sin compañía. Con desmayo, vómitos, convulsiones o confusión, llama al 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/gehirnerschuetterung-erwachsene
+
+1583 ¿Qué ayuda contra un orzuelo?
+~ bultito en el párpado | orzuelo | grano en el ojo
+= Déjalo tranquilo y no te toques el ojo, casi siempre se va solo. Lávate mucho las manos. Si crece, duele mucho o ves peor, ve al oculista.
+> -
+# gesund.bund.de | https://gesund.bund.de/gerstenkorn-und-hagelkorn-augenlidentzuendung
+
+1584 ¿Cuánto dura un ataque de gota?
+~ gota | dedo gordo hinchado y rojo | ácido úrico alto dolor
+= Casi siempre de una a dos semanas, luego pasa solo. Enfría la articulación y ponla en alto, contra el dolor ayudan medicinas del médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/gicht
+
+1585 ¿Es contagioso el herpes zóster?
+~ culebrilla | herpes zóster contagio | zona con ampollas en la espalda
+= Sí, hasta que todas las ampollas tengan costra, casi siempre de cinco a siete días. Otros pueden coger entonces varicela si no la han pasado. Ve pronto al médico, siempre debería tratarse.
+> -
+# gesund.bund.de | https://gesund.bund.de/guertelrose
+
+1586 ¿Qué ayuda contra las hemorroides?
+~ almorranas | sangre en el papel del váter | me pica el ano
+= Evita el estreñimiento y no aprietes en el baño: beber mucho, fruta, verdura e integral. Las pomadas alivian por poco tiempo. La sangre en las heces o en el papel, que la vea siempre un médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/haemorrhoiden
+
+1587 ¿Qué hago con una sordera repentina?
+~ de repente no oigo de un oído | oído taponado de golpe | pérdida de oído repentina
+= Ve lo antes posible al otorrino si de golpe oyes mal de un oído y no pasa en minutos. A menudo el oído vuelve solo. Con mareo, ve enseguida.
+> -
+# gesund.bund.de | https://gesund.bund.de/hoersturz
+
+1588 ¿Qué ayuda contra los callos?
+~ callo en el pie | ojo de gallo | dureza en el dedo del pie
+= Quita la presión de la zona y poco a poco desaparece. Lleva zapatos anchos, ablanda la dureza en agua templada y retírala con suavidad. Con diabetes, eso lo hace siempre un podólogo.
+> -
+# gesund.bund.de | https://gesund.bund.de/huehnerauge
+
+1589 ¿Qué ayuda contra la ronquera?
+~ estoy ronco | sin voz | afónico
+= Cuida la voz y habla poco, tampoco susurres. Bebe bastante y no fumes. Suele irse en dos semanas como mucho, si dura más de tres semanas, ve al médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/kehlkopfentzuendung-laryngitis
+
+1590 ¿Qué hago con la sarna?
+~ sarna | picor por la noche en la piel | escabiosis
+= Ve al médico, la sarna necesita crema o pastillas con receta. Se tratan todos los que tuvieron contacto estrecho de piel. Lava la ropa al menos a 50 grados, lo demás, tres días en una bolsa de plástico.
+> -
+# gesund.bund.de | https://gesund.bund.de/kraetze
+
+1591 ¿Cuánto dura un herpes labial?
+~ calentura en el labio | pupa en la boca | ampollas en el labio
+= De una a dos semanas, se cura solo. Una crema de la farmacia ayuda sobre todo muy al principio. No toques las ampollas y no beses a nadie, sobre todo a bebés.
+> -
+# gesund.bund.de | https://gesund.bund.de/lippenherpes-herpes-labialis
+
+1592 ¿Qué hago si un niño tiene lombrices?
+~ mi hijo tiene gusanos | le pica el culo por la noche | oxiuros
+= Casi siempre son oxiuros inofensivos, el pediatra receta un remedio. Se repite a las dos semanas. Lavar mucho las manos, uñas cortas y ropa interior limpia cada día.
+> Repetir el remedio de lombrices | i14
+# gesund.bund.de | https://gesund.bund.de/madenwuermer-enterobiasis
+
+1593 ¿Cuánto dura una amigdalitis?
+~ anginas | placas en la garganta | amígdalas inflamadas
+= Casi siempre de una a dos semanas. Sientan bien bebidas frías, helado y comida blanda, los analgésicos ayudan contra dolor y fiebre. Con fiebre alta, falta de aire o si apenas puedes tragar, ve enseguida al médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/mandelentzuendung
+
+1594 ¿Cuánto tiempo se contagia el sarampión?
+~ sarampión | manchas rojas y fiebre | vacuna del sarampión
+= Desde cuatro días antes hasta cuatro días después del sarpullido. Es muy contagioso y puede ser peligroso, llama antes de ir a la consulta. Dos vacunas protegen.
+> Mirar la cartilla de vacunación | m12
+# gesund.bund.de | https://gesund.bund.de/masern
+
+1595 ¿Cuánto tiempo se contagian las paperas?
+~ paperas | mejillas hinchadas y fiebre | parotiditis
+= Desde siete días antes hasta nueve días después de la hinchazón. Son típicas la fiebre y las mejillas hinchadas y doloridas. Una vacuna protege.
+> -
+# gesund.bund.de | https://gesund.bund.de/mumps
+
+1596 ¿Qué ayuda contra la migraña?
+~ tengo migraña | dolor de cabeza con náuseas y luz | ataque de migraña
+= Túmbate en un cuarto oscuro y tranquilo y enfría frente o nuca. Toma pronto un analgésico adecuado, pero no demasiado a menudo. Un diario muestra tus causas, con ataques frecuentes pregunta al médico.
+> Diario de migraña | d1
+# gesund.bund.de | https://gesund.bund.de/migraene
+
+1597 ¿Cuánto dura una rotura de fibras?
+~ desgarro muscular | tirón fuerte en la pantorrilla | rotura muscular
+= De dos a seis semanas, a veces más. Para enseguida el deporte, enfría, pon un vendaje de presión y la pierna en alto. No empieces otra vez hasta que no duela nada.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelfaserriss
+
+1598 ¿Qué hago con una distensión muscular?
+~ tirón muscular | me ha dado un tirón | músculo estirado de más
+= Para, enfría, pon una venda elástica y ponlo en alto. Tras cuatro a ocho semanas casi siempre puedes hacer lo de siempre.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelzerrung
+
+1599 ¿Qué ayuda contra los hongos en las uñas?
+~ uña amarilla del pie | onicomicosis | uña gruesa y amarilla
+= Los esmaltes de la farmacia ayudan si es leve, pero hace falta paciencia. Si está afectada mucha uña, hay pastillas del médico. Pies secos y calcetines al menos a 60 grados.
+> Tratar la uña | d7
+# gesund.bund.de | https://gesund.bund.de/nagelpilz
+
+1600 ¿Qué ayuda contra la sinusitis?
+~ sinusitis | presión en la cara y mocos | dolor entre los ojos
+= Suele curarse sola en una o dos semanas. Usa espray descongestivo solo unos días. Con mucho dolor en la cara, nuca rígida o fiebre alta, ve enseguida al médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/nasennebenhoehlenentzuendung
+
+1601 ¿Qué es la urticaria?
+~ ronchas en la piel | habones que pican | sarpullido con picor de repente
+= Un sarpullido con ronchas que pican, a menudo tras infecciones, medicinas o alimentos. Las pastillas para la alergia alivian el picor. Si se hinchan labios, lengua o garganta o te falta el aire, llama al 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/nesselsucht-urtikaria
+
+1602 ¿Qué ayuda contra la dermatitis atópica?
+~ neurodermitis | eccema | piel atópica | brote de eccema
+= Ponte crema cada día, también cuando la piel esté bien. En un brote ayudan pomadas del médico. Evita lo que irrita, por ejemplo lana áspera, mucho calor o humo de tabaco.
+> Ponerse crema | d1
+# gesund.bund.de | https://gesund.bund.de/neurodermitis
+
+1603 ¿Se van solas las piedras del riñón?
+~ cálculos renales | cólico nefrítico | piedra en el riñón
+= Las pequeñas a menudo sí, casi siempre en una o dos semanas con la orina. Las grandes hay que tratarlas. Con dolor muy fuerte, fiebre o escalofríos, ve enseguida al médico o a urgencias.
+> -
+# gesund.bund.de | https://gesund.bund.de/nierensteine
+
+1604 ¿Cuánto tiempo se contagia el norovirus?
+~ norovirus | contagio de vómitos y diarrea en casa
+= Lo que más mientras estás enfermo, y al menos dos días después. El virus puede quedar una o dos semanas en las heces. Lávate bien las manos y usa si puedes un baño aparte.
+> -
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+1605 ¿Qué es la mononucleosis?
+~ enfermedad del beso | ganglios hinchados y cansancio | fiebre glandular
+= Una enfermedad vírica contagiosa con fiebre, dolor de garganta, ganglios hinchados y cansancio. Suele curarse en una o dos semanas. No hagas deporte de cuatro a seis semanas, por el bazo.
+> Volver a hacer deporte | i42
+# gesund.bund.de | https://gesund.bund.de/pfeiffersches-druesenfieber
+
+1606 ¿Qué ayuda contra el dolor de regla?
+~ dolor menstrual | me duele la tripa por la regla | cólicos menstruales
+= Calor en la tripa, movimiento suave y analgésicos como ibuprofeno. Si el dolor es muy fuerte o empeora, ve al ginecólogo.
+> -
+# gesund.bund.de | https://gesund.bund.de/regelschmerzen
+
+1607 ¿Qué ayuda con el colon irritable?
+~ intestino irritable | siempre tengo gases y dolor de tripa
+= Descubre qué te sienta mal, mejor con un diario de comidas. Come varias raciones pequeñas. Que un médico lo aclare una vez, peligroso no es.
+> Diario de comidas | d1
+# gesund.bund.de | https://gesund.bund.de/reizdarmsyndrom
+
+1608 ¿Qué ayuda contra las piernas inquietas?
+~ síndrome de piernas inquietas | no puedo tener las piernas quietas | hormigueo en las piernas de noche
+= Levantarse y moverse ayuda enseguida, y a muchos también un masaje. Si pasa a menudo, ve al médico, a veces falta hierro.
+> -
+# gesund.bund.de | https://gesund.bund.de/restless-legs-syndrom
+
+1609 ¿Cuánto tiempo se contagia el eritema infeccioso?
+~ quinta enfermedad | mejillas rojas niño virus | parvovirus embarazo
+= Se contagia antes del sarpullido, cuando aparece casi siempre ya no. Si estás embarazada y tuviste contacto, llama enseguida a tu ginecólogo.
+> -
+# gesund.bund.de | https://gesund.bund.de/ringelroeteln
+
+1610 ¿Cuánto tiempo se contagia la rubeola?
+~ rubeola | rubeola y embarazo
+= Desde una semana antes hasta una semana después del sarpullido más o menos. Es peligrosa para los bebés no nacidos, una embarazada con contacto debe llamar enseguida al médico. Una vacuna protege.
+> -
+# gesund.bund.de | https://gesund.bund.de/roeteln
+
+1611 ¿Cuánto dura la varicela?
+~ varicela | ampollas que pican en un niño | varicela contagio
+= Las ampollas suelen curarse en tres a cinco días. Se contagia desde uno o dos días antes del sarpullido hasta que todo tenga costra. Uñas cortas y no rascar.
+> Volver a la guardería o al cole | i7
+# gesund.bund.de | https://gesund.bund.de/windpocken
+
+1612 ¿Cuánto dura la tos ferina?
+~ tos ferina | ataques de tos bebé | tosferina contagio
+= A menudo muchas semanas. Se contagia hasta tres semanas, con antibiótico unos siete días. Para los bebés es peligrosa, con ataques de tos y falta de aire ve enseguida al médico.
+> Mirar la vacuna de la tos ferina | m12
+# gesund.bund.de | https://gesund.bund.de/keuchhusten
+
+1613 ¿Qué hago con una bursitis?
+~ bursitis | codo hinchado | rodilla hinchada con líquido
+= Descansa la articulación y enfríala, suele irse sola. Pueden ayudar analgésicos. Si la zona está roja y caliente o tienes fiebre, ve al médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/schleimbeutelentzuendung
+
+1614 ¿Qué ayuda con una tendinitis en la muñeca?
+~ tendinitis | tendón inflamado | me duele la muñeca
+= Descansa la zona y evita el movimiento que la causó. Así suele curarse en pocas semanas. Si no mejora, ve al médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/sehnenscheidenentzuendung
+
+1615 ¿Qué hago si me he torcido el tobillo?
+~ esguince de tobillo | tobillo hinchado | pie torcido
+= Para, enfría, pon un vendaje de presión y el pie en alto. Si tras unos días apenas mejora o no puedes apoyar el pie, que lo vea un médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/sprunggelenkverstauchung
+
+1616 ¿Qué ayuda contra el codo de tenista?
+~ codo de tenista | me duele el codo | epicondilitis
+= Haz menos de lo que duele y estira y fortalece el antebrazo con regularidad. A menudo mejora en unas semanas, pero puede tardar meses.
+> Estirar el antebrazo | d1
+# gesund.bund.de | https://gesund.bund.de/tennisarm
+
+1617 ¿Qué ayuda contra los acúfenos?
+~ tinnitus | pitido en el oído | me zumban los oídos
+= Después de un concierto ruidoso el pitido suele irse solo. Si sigue unos días u oyes peor, ve al otorrino. Si es permanente, una terapia de conducta ayuda a vivir mejor con él.
+> -
+# gesund.bund.de | https://gesund.bund.de/tinnitus
+
+1618 ¿Qué ayuda contra los ojos secos?
+~ ojos secos | me pican los ojos de la pantalla | ojos cansados
+= Haz pausas de la pantalla, parpadea a conciencia y ventila a menudo. Las lágrimas artificiales de la farmacia humedecen el ojo. Evita el humo.
+> Pausa de pantalla | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-augen
+
+1619 ¿Cómo elimino las chinches de la cama?
+~ chinches | picaduras en fila por la noche | bichos en el colchón
+= Lo más seguro es un profesional de control de plagas. Lava la ropa caliente, las chinches mueren desde unos 50 grados. Las cosas pequeñas las puedes congelar cinco días. Las picaduras pican, pero son inofensivas.
+> Revisar otra vez las chinches | i14
+# gesund.bund.de | https://gesund.bund.de/bettwanzen
+
+1620 ¿Qué es la intolerancia a la lactosa?
+~ la leche me sienta mal | gases después de beber leche | intolerante a la lactosa
+= El cuerpo digiere mal el azúcar de la leche, y tras tomarla vienen gases o dolor de tripa. Pequeñas cantidades y quesos curados como parmesano o gouda viejo suelen sentar bien. Una prueba de aliento lo aclara.
+> -
+# gesund.bund.de | https://gesund.bund.de/laktoseintoleranz
+
+1621 ¿Cuál es la temperatura normal del cuerpo?
+~ temperatura corporal | 37 grados es fiebre | fiebre adultos desde cuándo
+= Entre 36 y 37,4 grados más o menos. Por la mañana es algo más baja que por la noche. Se habla de fiebre casi siempre desde 38 grados.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6rpertemperatur
+
+1622 ¿Qué IMC es normal?
+~ índice de masa corporal | calcular el imc | peso ideal
+= De 18,5 a menos de 25. Divide tu peso en kilos entre tu altura en metros por tu altura en metros. Para niños hay otros valores, y mucho músculo altera el resultado.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Body-Mass-Index
+
+1659 ¿Qué ayuda contra la tensión alta?
+~ hipertensión | bajar la tensión | tengo la presión alta
+= Menos sal y alcohol, más movimiento, no fumar y adelgazar si te sobra peso. Está demasiado alta desde 140 a 90. Mídela varias veces en reposo y habla con el médico.
+> Medir la tensión | d1
+# gesund.bund.de | https://gesund.bund.de/bluthochdruck
+
+1660 ¿Qué ayuda contra la tensión baja?
+~ tensión baja | me mareo al levantarme | hipotensión
+= Levántate despacio, bebe bastante y muévete. También pueden ayudar las medias de compresión. Si te mareas a menudo o te desmayas, ve al médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/orthostatische-hypotonie
+
+1661 ¿Cómo reconozco la falta de hierro?
+~ anemia | hierro bajo | siempre cansado y pálido
+= Son típicos el cansancio, la palidez, la debilidad y la poca concentración. Seguro solo se sabe con un análisis de sangre. Toma hierro solo si lo aconseja el médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/blutarmut-anaemie
+
+1662 ¿Qué es el burnout?
+~ estoy quemado del trabajo | agotamiento laboral | síndrome del trabajador quemado
+= Agotamiento fuerte tras mucho tiempo de exceso, con distancia interior al trabajo y menos rendimiento. Habla pronto con tu médico, puede haber otra enfermedad detrás. Planea pausas fijas.
+> Planear una pausa | d1
+# gesund.bund.de | https://gesund.bund.de/burn-out-syndrom
+
+1663 ¿Cómo reconozco una depresión?
+~ estoy deprimido | no tengo ganas de nada | siempre triste | todo me da igual
+= Si durante al menos dos semanas estás muy abatido, sin alegría y sin fuerza. Es una enfermedad y se trata bien, habla con un médico. En Alemania puedes hablar siempre con alguien en el 0800 1110111, en una emergencia 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/depression
+
+1664 ¿Cómo reconozco la diabetes?
+~ síntomas de diabetes | mucha sed y orinar mucho | azúcar alto en sangre
+= Son típicos mucha sed, orinar a menudo y cansancio, pero muchas veces no se nota nada. Un análisis de sangre con tu médico lo aclara.
+> Mirar el azúcar | m24
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-2
+
+1665 ¿Qué ayuda contra la alergia a los ácaros?
+~ alergia al polvo | estornudo en la cama | ácaros del colchón
+= Fundas antiácaros para colchón, almohada y edredón. Lava la ropa de cama a menudo y caliente, a más de 60 grados, y friega el suelo. Las medicinas alivian.
+> Lavar la ropa de cama caliente | d14
+# gesund.bund.de | https://gesund.bund.de/hausstauballergie
+
+1666 ¿Por qué se me duermen las manos?
+~ manos dormidas por la noche | hormigueo en los dedos | túnel carpiano
+= A menudo algo aprieta el nervio en la muñeca, se llama túnel carpiano. Casi siempre ayuda primero una férula de noche. Si el entumecimiento viene de golpe con parálisis o problemas al hablar, llama al 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/karpaltunnelsyndrom
+
+1667 ¿Cómo dejo de fumar?
+~ quiero dejar el tabaco | ganas de fumar | parches de nicotina
+= Fija un día y tira entonces todo lo que te lo recuerde. Los parches o chicles de nicotina alivian la abstinencia. Con ayuda sale más a menudo, pregunta al médico o a tu seguro por un curso.
+> Dejar de fumar | i7
+# gesund.bund.de | https://gesund.bund.de/rauchen
+
+1668 ¿Qué ayuda contra los hongos vaginales?
+~ candidiasis | picor vaginal | flujo blanco y picor
+= Óvulos o crema de la farmacia, casi siempre solo unos días. La primera vez, en el embarazo o si vuelve, ve al ginecólogo.
+> -
+# gesund.bund.de | https://gesund.bund.de/scheidenpilz
+
+1669 ¿Qué ayuda contra el estrés?
+~ estoy estresado | relajarme | no puedo desconectar | nervios
+= Muévete, respira unos minutos despacio y hondo y haz pausas de verdad sin móvil. Apunta qué te estresa y quita o aplaza algo. También ayudan yoga o meditación.
+> Hacer una pausa corta | d1
+# gesund.bund.de | https://gesund.bund.de/stress
+
+1670 ¿Qué hago con una intoxicación etílica?
+~ coma etílico | borracho que no se despierta | amigo muy bebido
+= Si no hay forma de despertar a alguien, llama enseguida al 112. Ponlo de lado en posición de seguridad, tápalo y quédate. No le hagas vomitar ni le des café.
+> -
+# gesund.bund.de | https://gesund.bund.de/alkoholvergiftung
+
+1671 ¿Qué hago con un ataque de laringitis en un niño?
+~ pseudocrup | tos de perro en un niño | niño con tos ronca de noche | laringitis infantil
+= Mantén la calma y tranquiliza a tu hijo, el miedo empeora la falta de aire. Siéntalo recto y deja entrar aire fresco. Si le falta mucho el aire, llama enseguida al 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/pseudokrupp
+
+1672 ¿Qué es la fiebre de los tres días?
+~ exantema súbito | fiebre alta y luego sarpullido bebé | roséola
+= Una infección vírica casi siempre inofensiva en bebés y niños pequeños: de tres a cinco días de fiebre alta y luego un sarpullido rosado. En bebés de menos de tres meses o con convulsiones, enseguida al médico o 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/drei-tage-fieber
+
+1673 ¿Cómo reconozco una neumonía?
+~ pulmonía | fiebre alta con tos y falta de aire | neumonía síntomas
+= Son típicos fiebre alta de golpe, escalofríos, tos y falta de aire. Ve al médico ese mismo día, si te falta mucho el aire, llama al 112. Suele superarse en unas semanas.
+> -
+# gesund.bund.de | https://gesund.bund.de/lungenentzuendung
+
+1674 ¿Cómo reconozco una sepsis?
+~ infección en la sangre | raya roja en la piel desde la herida | septicemia
+= Por confusión repentina, respiración rápida, corazón acelerado, escalofríos y un malestar muy fuerte. Es una emergencia, llama enseguida al 112. Una raya roja sola casi nunca lo es, pero debe verla un médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/sepsis
+
+1675 ¿Cómo reconozco una trombosis?
+~ pierna hinchada y caliente | coágulo en la pierna | trombosis en el avión
+= Casi siempre una pierna se hincha, está caliente y duele, a menudo en la pantorrilla. Ve enseguida al médico. Con falta de aire o dolor en el pecho, llama al 112. En viajes largos ayudan moverse y beber mucho.
+> -
+# gesund.bund.de | https://gesund.bund.de/tiefe-venenthrombose-tvt
+
+1676 ¿Qué ayuda contra el dolor de hombro?
+~ me duele el hombro | no puedo levantar el brazo | hombro congelado
+= Descansa el hombro poco tiempo, enfríalo y toma un analgésico si hace falta. Después ayudan ejercicios de fisioterapia, una operación casi nunca aporta nada.
+> Ejercicios de hombro | d1
+# gesund.bund.de | https://gesund.bund.de/schulterschmerzen
+
+1677 ¿Qué ayuda contra los juanetes?
+~ juanete | hueso del dedo gordo del pie | hallux valgus
+= Zapatos planos y anchos y almohadillas o férulas alivian el dolor. Si es fuerte y nada ayuda, se puede pensar en operar.
+> -
+# gesund.bund.de | https://gesund.bund.de/hallux-valgus
+
+1678 ¿Qué ayuda contra el dolor de estómago?
+~ me duele el estómago | gastritis | me duele la barriga
+= Come raciones pequeñas y ligeras, evita alcohol, café y tabaco y ponte una bolsa de agua caliente. Con dolor fuerte, heces negras o vómito con sangre, llama al 112. Si dura, ve al médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/gastritis
+
+1679 ¿Cómo reconozco los cálculos biliares?
+~ piedras en la vesícula | dolor tras comer grasa | cólico biliar
+= Por dolores como calambres en la parte alta de la tripa, a menudo a la derecha y tras comer graso. Muchos no notan nada y no necesitan tratamiento. Con fiebre, piel amarilla o dolor muy fuerte, ve enseguida al hospital.
+> -
+# gesund.bund.de | https://gesund.bund.de/gallensteine
+
+1680 ¿Qué ayuda contra la caída del pelo?
+~ se me cae el pelo | calvicie | pierdo mucho pelo en la ducha
+= Depende de la causa, que la aclare un dermatólogo. Hasta unos 100 pelos al día es normal. La caída hereditaria se puede frenar con productos como minoxidil, pero solo mientras se usan.
+> -
+# gesund.bund.de | https://gesund.bund.de/anlagebedingter-haarausfall-beim-mann
+
+1681 ¿Qué hago con las náuseas del embarazo?
+~ embarazada y vomito | náuseas matutinas | ganas de vomitar embarazo
+= Come algo seco ya en la cama, por ejemplo pan tostado, y muchas raciones pequeñas durante el día. También puede ayudar el jengibre. Si no retienes nada, ve al médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/typische-schwangerschaftsbeschwerden
+
+1682 ¿Qué no se puede comer en el embarazo?
+~ sushi embarazada | jamón embarazo | alimentos prohibidos embarazada | puede una embarazada comer queso
+= Nada crudo de origen animal: ni carne cruda, ni salami, ni sushi, ni leche cruda, ni huevos crudos. Alcohol, nada en absoluto. Toma ácido fólico y yodo según te diga tu médico.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-ernaehrung
+
+1683 ¿Se puede hacer deporte en el embarazo?
+~ ejercicio embarazada | nadar embarazada | gimnasio en el embarazo
+= Sí, si todo va normal, moverte os sienta bien a ti y al bebé. Van bien nadar, andar y la bici. Deja los deportes con riesgo de caída y para si te sientes mal.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
+
+1922 ¿Cómo adelgazo de forma sana?
+~ perder peso | quiero bajar de peso | dieta | perder barriga
+= Despacio, más o menos medio kilo por semana. Come mucha verdura y proteína, bebe agua en vez de dulce y muévete cada día. Evita las dietas milagro. Con mucho sobrepeso te ayuda el médico.
+> Pesarme | d7
+# gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
+
+1923 ¿Cuántas calorías se necesitan al día?
+~ calorías diarias | consumo de calorías mujer | calorías para no engordar
+= Las mujeres adultas unas 1.700 a 1.900, los hombres unas 2.200 a 2.400, si pasan mucho tiempo sentados. Con mucho movimiento o trabajo duro más, con la edad algo menos.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/energie/
+
+1924 ¿Cuánta proteína se necesita al día?
+~ proteínas al día | gramos de proteína | alimentos con mucha proteína
+= Unos 0,8 gramos por kilo de peso, desde los 65 años más o menos 1 gramo. Hay mucha en requesón, huevos, pescado, carne, lentejas, alubias y tofu.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/protein/
+
+1925 ¿Cuánta sal al día es sana?
+~ demasiada sal | gramos de sal al día | comer con menos sal
+= Como mucho unos 6 gramos, es una cucharadita rasa. La mayor parte está en pan, embutido, queso y platos preparados.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/
