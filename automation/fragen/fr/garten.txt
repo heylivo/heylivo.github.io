@@ -1,0 +1,545 @@
+123 Tous les combien arroser les plantes d’intérieur ?
+~ arroser les plantes | quand arroser mes plantes | trop d’eau pour ma plante
+= Beaucoup environ une fois par semaine. Mettez le doigt dans la terre : si le dessus est sec, arrosez.
+> Arroser les plantes | d7
+# Tipp
+
+124 Quand tailler les rosiers ?
+~ tailler les roses | taille des rosiers | couper un rosier
+= Au printemps, quand le forsythia fleurit. Coupez en biais, juste au-dessus d’un bourgeon.
+> Tailler les rosiers | y03-20
+# Leinetal24 | https://www.leinetal24.de/leben/wohnen/gehoelze-rueckschnitt-fruehjahr-rosen-lavendel-kraeuter-straeucher-sommerflieder-april-fuenf-zr-92183832.html
+
+125 Quand planter les tomates dehors ?
+~ planter des tomates | repiquer les tomates | tomates au jardin quand
+= En Allemagne, seulement après les Saints de Glace, donc à partir de mi-mai. Les tomates ne supportent pas le gel.
+> Planter les tomates | y05-16
+# Heidelberg24 | https://www.heidelberg24.de/ratgeber/die-eisheiligen-2026-abhaerten-tomaten-pflanzen-wann-koennen-sie-ins-freie-zr-94274885.html
+
+126 Quand planter les bulbes de tulipes ?
+~ planter des tulipes | bulbes d’automne | profondeur des bulbes de tulipes
+= De septembre à novembre, à une profondeur d’environ deux fois la hauteur du bulbe.
+> Planter les tulipes | y10-01
+# Gartenjournal | https://www.gartenjournal.net/tulpen-pflanzen
+
+127 Tous les combien rempoter les plantes ?
+~ rempoter une plante | pot trop petit | changer de pot
+= Environ tous les deux ans, de préférence au printemps. Prenez un pot un peu plus grand.
+> Rempoter les plantes | m24
+# Tipp
+
+263 Tous les combien tondre la pelouse ?
+~ tondre le gazon | hauteur de tonte | première tonte
+= Du printemps à l’automne, environ une fois par semaine. Ne coupez jamais plus d’un tiers de la hauteur.
+> Tondre la pelouse | d7
+# Gartenjournal | https://www.gartenjournal.net/rasen-maehen
+
+264 Quand mettre de l’engrais sur la pelouse ?
+~ engrais gazon | nourrir la pelouse | fertiliser le gazon
+= Une première fois au printemps, puis en été et en automne. Arrosez bien ensuite.
+> Mettre de l’engrais sur la pelouse | y04-10
+# Tipp
+
+265 Quand scarifier la pelouse ?
+~ scarifier le gazon | scarificateur | aérer la pelouse
+= De préférence en avril ou mai, quand le gazon pousse et que le sol est sec.
+> Scarifier la pelouse | y04-20
+# Gartenjournal | https://www.gartenjournal.net/gartenarbeit-april
+
+266 Quand tailler les arbres fruitiers ?
+~ tailler un pommier | tailler un cerisier | taille du poirier
+= Pommiers et poiriers en général à la fin de l’hiver, un jour sans gel. Les cerisiers plutôt en été après la récolte.
+> Tailler les arbres fruitiers | y02-15
+# Gartenjournal | https://www.gartenjournal.net/obstbaeume-schneiden
+
+267 Quand tailler la lavande ?
+~ couper la lavande | lavande défleurie | taille de la lavande
+= Fortement au printemps et légèrement après la floraison en été. Ne coupez pas dans le vieux bois.
+> Tailler la lavande | y03-25
+# Gartenjournal | https://www.gartenjournal.net/lavendel-schneiden
+
+268 Quand tailler les hortensias ?
+~ taille des hortensias | couper les hortensias | hortensia fleurs fanées
+= Au printemps. Sur les hortensias classiques, coupez juste les vieilles fleurs ; les paniculés et arborescents supportent une forte taille.
+> Tailler les hortensias | y03-10
+# Gartenjournal | https://www.gartenjournal.net/hortensien-schneiden
+
+269 Quand planter les pommes de terre ?
+~ planter des patates | mettre les pommes de terre en terre
+= Environ à partir de mi-avril, quand le sol a au moins 7 degrés.
+> Planter les pommes de terre | y04-15
+# Tipp
+
+270 Quand semer la salade et les radis ?
+~ semer des radis | semer de la laitue | semis de salade
+= Dehors à partir de mars ou avril. Ressemez toutes les deux à trois semaines, vous récoltez alors sans arrêt.
+> Ressemer des radis | d21
+# Tipp
+
+271 Quand semer les tomates à l’intérieur ?
+~ semis de tomates | faire ses plants de tomates | tomates sur le rebord de fenêtre
+= De fin février à fin mars, sur un rebord de fenêtre clair et chaud.
+> Semer les tomates | y03-05
+# Gartenjournal | https://www.gartenjournal.net/tomaten-vorziehen
+
+272 Tous les combien arroser les tomates ?
+~ arroser les tomates | mes tomates ont soif | tomates en pot arrosage
+= Par temps chaud, tous les jours, de préférence le matin et seulement au pied. Les feuilles mouillées rendent malade.
+> Arroser les tomates | d1
+# Gartenjournal | https://www.gartenjournal.net/tomaten-giessen
+
+273 Tous les combien arroser une orchidée ?
+~ arroser les orchidées | orchidée dans l’eau | bain d’orchidée
+= Environ une fois par semaine, trempez-la et laissez bien égoutter. L’eau ne doit pas rester dans le pot.
+> Baigner l’orchidée | d7
+# Utopia | https://utopia.de/ratgeber/orchideen-nicht-zu-oft-giessen-diese-haeufigkeit-ist-ideal_558766/
+
+274 Tous les combien mettre de l’engrais aux plantes d’intérieur ?
+~ engrais plantes vertes | fertiliser les plantes d’intérieur | engrais en hiver
+= De mars à septembre, environ toutes les une à deux semaines ; en hiver, à peine ou pas du tout.
+> Mettre de l’engrais aux plantes | d14
+# Tipp
+
+275 Quand préparer le jardin pour l’hiver ?
+~ jardin en hiver | fermer l’eau dehors avant l’hiver | protéger les plantes du gel
+= En octobre ou novembre. Coupez l’eau dehors, protégez les pots et rentrez les plantes fragiles.
+> Préparer le jardin pour l’hiver | y10-25
+# Tipp
+
+276 Quand rentrer les plantes en pot ?
+~ rentrer les plantes | plantes en pot avant le gel | laurier-rose en hiver
+= Avant le premier gel, en général en octobre. Un endroit clair et frais est idéal pour la plupart.
+> Rentrer les plantes en pot | y10-10
+# Gartenjournal | https://www.gartenjournal.net/kuebelpflanzen-ueberwintern
+
+277 Comment me débarrasser des pucerons ?
+~ pucerons sur mes roses | pucerons | petites bêtes vertes sur les plantes | savon noir contre les pucerons
+= Chassez-les au jet d’eau ou prenez une solution douce d’eau et de savon noir. Recommencez après quelques jours.
+> Traiter encore les pucerons | i4
+# Tipp
+
+415 Quand récolter les pommes de terre ?
+~ récolte des pommes de terre | arracher les patates
+= Les précoces environ dès juin, les tardives d’août à octobre. Pour les conserver, attendez environ deux semaines, jusqu’à ce que le feuillage soit tout fané.
+> Récolter les pommes de terre | y08-25
+# Tipp
+
+416 Quand récolter les tomates ?
+~ cueillir les tomates | faire mûrir des tomates vertes | tomates pas mûres
+= D’environ juillet à octobre, quand elles sont bien colorées et cèdent un peu. Les vertes mûrissent à l’intérieur à côté d’une pomme.
+> Récolter les tomates | d2
+# Tipp
+
+417 Quand planter des fraisiers ?
+~ planter des fraises | fraisiers au jardin
+= De préférence en juillet et août, ils donnent bien l’année suivante. Au printemps, cela va aussi, mais la première récolte est plus petite.
+> Planter les fraisiers | y08-01
+# Tipp
+
+418 Quand semer les carottes ?
+~ semis de carottes | semer des carottes au jardin
+= De mars à juin, directement en terre. Les premières feuilles mettent souvent trois à quatre semaines à sortir.
+> Semer les carottes | y04-01
+# Tipp
+
+419 Quand planter les concombres ?
+~ planter des concombres | semer des concombres
+= Dehors après les Saints de Glace, mi-mai, car ils aiment la chaleur. À l’intérieur, semez dès avril.
+> Planter les concombres | y05-18
+# Tipp
+
+420 Quand planter les courgettes ?
+~ planter des courgettes | semer des courgettes
+= Dehors dès mi-mai, semis à l’intérieur dès avril. Un ou deux pieds suffisent pour une famille.
+> Planter les courgettes | y05-18
+# Tipp
+
+421 Quand planter les poivrons ?
+~ planter des poivrons | semer des poivrons
+= Dehors dès mi-mai. Semez-les à l’intérieur dès février, car ils poussent lentement.
+> Semer les poivrons | y02-15
+# Tipp
+
+422 Quand planter les oignons ?
+~ planter des oignons | bulbilles d’oignons
+= Les petits bulbes de mars à avril. La pointe dépasse encore un peu de la terre.
+> Planter les oignons | y03-25
+# Tipp
+
+423 Quand planter l’ail ?
+~ planter de l’ail | faire pousser de l’ail
+= De préférence en octobre, les têtes deviennent plus grosses. En février ou mars, cela va encore.
+> Planter l’ail | y10-10
+# Tipp
+
+424 Quand semer du gazon ?
+~ semer la pelouse | nouvelle pelouse | ressemer le gazon
+= De préférence d’avril à mai ou en septembre. Gardez la terre humide pendant trois semaines.
+> Semer le gazon | y09-01
+# Tipp
+
+425 Tous les combien arroser la pelouse ?
+~ arroser le gazon | pelouse sèche | ma pelouse jaunit
+= En période sèche, une à deux fois par semaine, mais abondamment. Tôt le matin, il s’évapore le moins d’eau.
+> Arroser la pelouse | d4
+# Tipp
+
+426 Quel est le meilleur moment pour arroser le jardin ?
+~ arroser le matin ou le soir | arroser le jardin en été
+= Tôt le matin. Arrosez plutôt moins souvent et abondamment, directement aux racines.
+> Arroser le jardin | d2
+# Tipp
+
+427 Tous les combien arroser les plantes du balcon ?
+~ arroser le balcon | fleurs du balcon en été | jardinières arrosage
+= En été, en général tous les jours ; par forte chaleur, matin et soir. En cas de doute, mettez le doigt dans la terre.
+> Arroser le balcon | d1
+# Tipp
+
+428 Quand planter les fleurs du balcon ?
+~ fleurir le balcon | jardinières au printemps | géraniums dehors quand
+= Après les Saints de Glace, mi-mai. Les pensées et primevères peuvent sortir dès mars.
+> Fleurir le balcon | y05-16
+# Tipp
+
+429 Comment faire un compost ?
+~ composter | que mettre au compost | bac à compost
+= Mélangez l’humide, comme les épluchures, et le sec, comme les feuilles et brindilles. Ni viande ni plats cuits. Il est prêt après environ un an.
+> Retourner le compost | m6
+# Tipp
+
+430 Que faire contre les limaces au jardin ?
+~ limaces | escargots mangent ma salade | chasser les limaces
+= Ramassez-les le soir, arrosez le matin plutôt que le soir et protégez les jeunes plants avec une barrière à limaces.
+> Ramasser les limaces | d1
+# Tipp
+
+431 Que faire contre les petites mouches dans la terre des plantes ?
+~ moucherons dans le terreau | sciarides | mouches noires dans mes plantes
+= Laissez bien sécher le dessus de la terre et mettez une couche de sable. Des pièges collants jaunes attrapent les mouches.
+> Vérifier le terreau | d7
+# Tipp
+
+432 Pourquoi ma plante a-t-elle des feuilles jaunes ?
+~ feuilles jaunes | ma plante jaunit | plante malade
+= Le plus souvent, elle a trop d’eau. Laissez sécher la terre, videz la soucoupe et mettez-la plus à la lumière.
+> Contrôler les plantes | d7
+# Tipp
+
+433 Comment garder les fleurs coupées plus longtemps ?
+~ bouquet qui fane | faire durer un bouquet | eau du vase
+= Coupez les tiges en biais et changez l’eau tous les deux jours. Ne mettez pas le vase près des fruits ni au soleil.
+> Changer l’eau des fleurs | d2
+# Tipp
+
+434 Qui arrose mes plantes pendant les vacances ?
+~ plantes pendant les vacances | faire arroser mes plantes
+= Demandez à des voisins ou amis. Pour une ou deux semaines, des cônes en argile avec une bouteille d’eau et un endroit sans soleil direct aident aussi.
+> Préparer les plantes avant les vacances | l2
+# Tipp
+
+435 Quand préparer le bassin du jardin pour l’hiver ?
+~ bassin en hiver | poissons du bassin en hiver | pompe du bassin
+= En octobre ou novembre. Enlevez les feuilles, rentrez la pompe et posez un flotteur antigel s’il y a des poissons.
+> Préparer le bassin pour l’hiver | y10-20
+# Tipp
+
+436 Comment garder un sapin de Noël frais ?
+~ le sapin perd ses aiguilles | arroser le sapin de Noël | entretenir le sapin
+= Sciez le bas du tronc et donnez-lui de l’eau chaque jour, beaucoup le premier jour. Ne le mettez pas près du radiateur.
+> Arroser le sapin | d1
+# Tipp
+
+437 Quand acheter un sapin de Noël ?
+~ acheter le sapin | sapin de Noël quand
+= Environ une à deux semaines avant le réveillon. D’ici là, il reste le plus frais dehors dans son filet.
+> Acheter le sapin | y12-12
+# Tipp
+
+438 Quand enlever le sapin de Noël ?
+~ jeter le sapin | ramassage des sapins | démonter le sapin
+= Beaucoup le démontent après le 6 janvier. Le jour de ramassage est dans le calendrier des déchets de votre commune. Enlevez avant toutes les décorations.
+> Démonter le sapin | y01-07
+# Tipp
+
+572 Comment faire des boutures ?
+~ bouturer une plante | multiplier une plante | bouture dans l’eau
+= Coupez une tige saine en biais sous un nœud et enlevez les feuilles du bas. Mettez-la dans l’eau ou une terre humide, à un endroit clair.
+> Rempoter les boutures | i28
+# Tipp
+
+573 Tous les combien arroser un cactus ?
+~ arroser les cactus | mon cactus pourrit | eau pour cactus
+= En été, environ toutes les deux à trois semaines, quand la terre est toute sèche. En hiver, presque pas. Trop d’eau le fait pourrir.
+> Arroser le cactus | d21
+# Tipp
+
+574 Tous les combien arroser un monstera ?
+~ monstera | entretien du monstera | arroser le monstera
+= Environ une fois par semaine, quand les premiers centimètres de terre sont secs. Il aime la lumière, mais pas le plein soleil.
+> Arroser le monstera | d7
+# Tipp
+
+575 Comment entretenir une orchidée après la floraison ?
+~ orchidée défleurie | couper la tige de l’orchidée | faire refleurir l’orchidée
+= Coupez la tige au-dessus du deuxième ou troisième nœud tant qu’elle est verte. Les tiges sèches s’enlèvent entièrement. Endroit clair et pas trop chaud.
+> Baigner l’orchidée | d7
+# Tipp
+
+576 Comment entretenir un poinsettia ?
+~ poinsettia | étoile de Noël plante | mon poinsettia perd ses feuilles
+= Mettez-le à la lumière sans courant d’air et arrosez seulement quand la terre est sèche. Pas d’eau au fond du cache-pot.
+> Arroser le poinsettia | d4
+# Tipp
+
+577 Comment garder le basilic du supermarché ?
+~ basilic en pot | mon basilic meurt | entretien du basilic
+= Divisez le pot en deux ou trois petits et mettez-les au clair et au chaud. Arrosez par le bas et coupez des pointes entières plutôt que des feuilles.
+> Arroser le basilic | d2
+# Tipp
+
+578 Quelles plantes supportent peu de lumière ?
+~ plante pour pièce sombre | plante salle de bains sans fenêtre | plantes d’ombre intérieur
+= Sansevière, zamioculcas, spathiphyllum, pothos et aspidistra se contentent de peu de lumière. Sans aucune lumière du jour, aucune ne pousse.
+> Arroser les plantes | d7
+# Tipp
+
+579 Quelles plantes d’intérieur sont faciles ?
+~ plante facile d’entretien | plante pour débutant | je tue toutes mes plantes
+= Sansevière, zamioculcas, chlorophytum et pothos pardonnent presque tout. En général, arroser toutes les une à deux semaines suffit.
+> Arroser les plantes | d14
+# Tipp
+
+580 Pourquoi ma plante laisse-t-elle tomber ses feuilles ?
+~ plante qui pend | feuilles molles | ma plante est toute flétrie
+= Touchez la terre. Si elle est sèche, mettez le pot un moment dans l’eau. Si elle est trempée, c’était trop : rempotez dans une terre fraîche et sèche.
+> Vérifier la plante | i2
+# Tipp
+
+581 Pourquoi ma plante a-t-elle le bout des feuilles brun ?
+~ pointes brunes | feuilles sèches au bout | bouts de feuilles marron
+= Le plus souvent, l’air est trop sec ou il manquait d’eau, parfois il y a trop d’engrais. Vaporisez de temps en temps et arrosez plus régulièrement.
+> Vaporiser les plantes | d7
+# Tipp
+
+582 Que faire contre les araignées rouges sur les plantes ?
+~ araignées rouges | toiles fines sur ma plante | acariens des plantes
+= Douchez bien la plante, aussi sous les feuilles, et mettez-la quelques jours dans un sac transparent. Ces acariens n’aiment pas l’air humide.
+> Contrôler la plante | i7
+# Tipp
+
+583 Que faire contre les cochenilles ?
+~ cochenilles | points bruns collants sur ma plante | insectes collants plante
+= Isolez la plante, essuyez les insectes avec un coton-tige trempé dans l’alcool à brûler et recommencez chaque semaine.
+> Contrôler la plante | i7
+# Tipp
+
+585 Que faire contre la mousse dans la pelouse ?
+~ mousse dans le gazon | antimousse pelouse | enlever la mousse
+= Scarifiez au printemps, mettez de l’engrais et ressemez les endroits nus. Ne tondez pas trop court et n’apportez du calcaire que si le sol est trop acide.
+> Scarifier la pelouse | y04-15
+# Tipp
+
+587 Quand fleurissent les tulipes ?
+~ floraison des tulipes | floraison des crocus | floraison des jonquilles
+= Les tulipes en général d’avril à mai, les crocus dès février ou mars et les narcisses de mars à avril.
+> Planter des bulbes de tulipes | y10-01
+# Tipp
+
+588 Quelle est la saison des fraises ?
+~ saison des fraises | fraises quand
+= En Allemagne, en général de mi-mai à fin juillet.
+> Cueillir des fraises | y05-20
+# Tipp
+
+589 Quelle est la saison des asperges ?
+~ saison des asperges | asperges quand
+= En Allemagne, d’environ mi-avril au 24 juin, la Saint-Jean.
+> Acheter des asperges | y04-20
+# Tipp
+
+590 Quelle est la saison des cerises ?
+~ saison des cerises | floraison des cerisiers
+= Les cerises mûres, en général de juin à début août. Les arbres fleurissent en avril et mai.
+> Cueillir des cerises | y06-15
+# Tipp
+
+591 Quelle est la saison des champignons ?
+~ cueillir des champignons | champignons en forêt | cèpes quand
+= Surtout d’août à octobre, après la pluie et par temps doux. Ne mangez que ceux que vous connaissez avec certitude ou faites-les vérifier par un spécialiste.
+> Aller aux champignons | y09-01
+# Wikipedia | https://de.wikipedia.org/wiki/Pilzberater
+
+592 Quelle est la saison des courges ?
+~ saison des potirons | récolter une courge | courge mûre comment savoir
+= On les récolte de fin août au premier gel. Elle est mûre quand la queue est dure comme du bois et qu’elle sonne creux.
+> Récolter la courge | y09-15
+# Tipp
+
+593 Quand récolter les pommes ?
+~ récolte des pommes | cueillir des pommes | conserver des pommes du jardin
+= Selon la variété, d’août à octobre. Une pomme mûre se détache facilement en la tournant. Gardez-les au frais, à l’écart des autres fruits.
+> Récolter les pommes | y09-15
+# Tipp
+
+594 Quand tailler les framboisiers ?
+~ tailler les framboises | couper les framboisiers
+= Pour les framboisiers d’été, coupez au ras du sol les tiges récoltées, juste après la récolte. Ceux d’automne se coupent entièrement à la fin de l’hiver.
+> Tailler les framboisiers | y02-20
+# Tipp
+
+595 Quand planter un arbre ?
+~ planter un arbre | planter un arbre fruitier | planter un arbuste
+= De préférence en automne, d’octobre au premier gel. Les plants en pot vont presque toute l’année si vous arrosez bien.
+> Planter l’arbre | y10-15
+# Tipp
+
+596 Comment remplir un potager surélevé ?
+~ potager surélevé | bac potager | carré potager
+= En bas de grosses branches, puis feuilles et déchets verts, par-dessus du compost à moitié mûr et en haut une bonne vingtaine de centimètres, plus de 20, de terreau. Le mieux est en automne ou au printemps.
+> Remplir le potager surélevé | y03-15
+# Tipp
+
+597 Quels légumes poussent sur un balcon ?
+~ légumes sur le balcon | potager de balcon | tomates sur le balcon
+= Salade à couper, radis, herbes, fraises, tomates naines et poivrons poussent bien en pot. Il leur faut du soleil, de grands bacs et de l’eau chaque jour en été.
+> Planter le balcon | y05-15
+# Tipp
+
+598 Que planter en automne ?
+~ plantations d’automne | fleurs d’automne pour le balcon | planter en octobre
+= Des bulbes comme tulipes et crocus, des arbres, des arbustes, de l’ail et des vivaces. Pour le balcon, bruyère, asters et cyclamens vont bien.
+> Planter des bulbes | y10-01
+# Tipp
+
+599 Que semer en mars ?
+~ semis de mars | potager en mars | jardin au mois de mars
+= À l’intérieur : tomates, poivrons et aubergines. Dehors : carottes, radis, épinards, pois et oignons, dès que le sol n’est plus gelé.
+> Semer des légumes | y03-10
+# Tipp
+
+600 Quand sont les Saints de Glace ?
+~ Saints de Glace | dernières gelées | sainte Sophie
+= En Allemagne, du 11 au 15 mai ; le dernier jour s’appelle la « froide Sophie ». Ensuite, les gelées nocturnes sont rares et les plantes fragiles peuvent sortir.
+> Fleurir le balcon | y05-16
+# Tipp
+
+601 Comment utiliser le marc de café comme engrais ?
+~ marc de café au jardin | marc de café plantes | café comme engrais
+= Séchez-le bien, sinon il moisit, et mélangez-en un peu à la terre. Rosiers, hortensias et tomates aiment cela. Très peu pour les plantes d’intérieur.
+> Mettre de l’engrais aux plantes | m1
+# Tipp
+
+602 Comment faire passer l’hiver aux géraniums ?
+~ géraniums en hiver | garder les géraniums | hivernage des géraniums
+= Rentrez-les avant le premier gel, taillez-les et mettez-les au clair et au frais, à environ 5 à 10 degrés. Arrosez très peu.
+> Rentrer les géraniums | y10-10
+# Tipp
+
+603 Comment éloigner les chats des plates-bandes ?
+~ chats dans mon potager | le chat du voisin fait dans mon jardin | répulsif chat jardin
+= Couvrez la terre nue d’écorces, de pommes de pin ou de plantes serrées et gardez-la humide. Beaucoup de chats n’aiment pas la lavande et la rue.
+> Couvrir la plate-bande | i7
+# Tipp
+
+1195 Comment entretenir un aloe vera ?
+~ aloe vera | arroser l’aloe vera | aloe vera feuilles molles
+= Mettez-le très au clair et arrosez seulement quand la terre est toute sèche ; en hiver, une fois par mois suffit. Des feuilles brunes et molles signalent en général trop d’eau.
+> Arroser l’aloe vera | i21
+# Tipp
+
+1196 Comment entretenir un yucca ?
+~ yucca | palmier d’intérieur | yucca feuilles jaunes
+= Il lui faut beaucoup de lumière et peu d’eau : arrosez quand le dessus de la terre est sec. Quelques feuilles jaunes en bas sont normales, beaucoup viennent de trop d’eau.
+> Arroser le yucca | i10
+# Tipp
+
+1197 Comment entretenir un spathiphyllum ?
+~ spathiphyllum | fleur de lune plante | spathiphyllum feuilles tombantes
+= Gardez la terre légèrement humide et mettez-le au clair, sans soleil direct. Des feuilles qui pendent veulent dire soif ; après l’arrosage, elles se redressent vite.
+> Arroser le spathiphyllum | i5
+# Tipp
+
+1198 Comment entretenir un bonsaï ?
+~ bonsaï | arroser un bonsaï | tailler un bonsaï
+= Arrosez dès que le dessus de la terre sèche, de préférence en trempant brièvement la coupe. Il veut beaucoup de lumière. Taillez régulièrement les nouvelles pousses à deux feuilles.
+> Arroser le bonsaï | i2
+# Tipp
+
+1199 Comment entretenir un cyclamen ?
+~ cyclamen | arroser un cyclamen | cyclamen qui fane
+= Au clair et au frais, de préférence à environ 15 degrés. Arrosez dans la soucoupe, pas sur le bulbe, et videz l’eau restante après une demi-heure.
+> Arroser le cyclamen | i3
+# Tipp
+
+1200 Comment entretenir un cactus en hiver ?
+~ cactus en hiver | cactus de Noël | arroser le cactus en hiver
+= Au clair et au frais, presque sans eau de novembre à février. Le cactus de Noël est différent : pendant la floraison, il veut régulièrement un peu d’eau.
+> Arroser de nouveau le cactus | y03-01
+# Tipp
+
+1201 Quand tailler les arbustes ?
+~ tailler le forsythia | tailler le lilas | tailler une haie
+= Ceux qui fleurissent au printemps, comme forsythia et lilas, juste après la floraison ; ceux d’été, comme le buddleia, en février ou mars. En Allemagne, les fortes tailles sont interdites de mars à septembre, les légères non.
+> Tailler le buddleia | y02-20
+# Tipp
+
+1202 Quand planter des tournesols ?
+~ semer des tournesols | tournesols au jardin
+= De mi-avril à mai directement en terre, à environ trois centimètres de profondeur, au soleil. Protégez les jeunes plants des limaces.
+> Semer les tournesols | y04-20
+# Tipp
+
+1203 Quand planter des herbes aromatiques ?
+~ herbes aromatiques | planter du persil | planter du thym
+= Les robustes comme ciboulette, persil et thym dès mars ou avril, le basilic seulement après les Saints de Glace, mi-mai. Sur un rebord de fenêtre clair, cela va toute l’année.
+> Planter les herbes | y04-10
+# Tipp
+
+1204 Comment garder les plantes humides pendant les vacances ?
+~ arrosage automatique avec une bouteille | arroser sans être là | bouteille retournée dans le pot
+= Éloignez-les du soleil et arrosez bien juste avant. Une bouteille pleine retournée dans la terre ou un fil de coton dans un seau d’eau les garde humides environ une semaine.
+> Arroser les plantes avant les vacances | l1
+# Tipp
+
+1980 Comment entretenir un rosier en pot ?
+~ rosier en pot | rose en pot | rosier sur le balcon
+= Un pot profond d’au moins 40 centimètres, du soleil et un arrosage régulier, jamais sur les feuilles. Engrais d’avril à juillet. Coupez les fleurs fanées, il en vient alors de nouvelles.
+> Mettre de l’engrais au rosier | m1
+# Tipp
+
+1981 Comment entretenir un olivier ?
+~ olivier en pot | olivier en hiver | tailler un olivier
+= Le plus de soleil possible, et arrosez seulement quand la terre est sèche. En hiver, au clair et au frais, à 5 à 10 degrés. Taillez au printemps, avant les nouvelles pousses.
+> Rentrer l’olivier | y10-20
+# Tipp
+
+1982 Comment entretenir un citronnier ?
+~ citronnier en pot | citronnier feuilles jaunes | citronnier en hiver
+= Beaucoup de soleil, de l’eau peu calcaire et, d’avril à septembre, de l’engrais pour agrumes chaque semaine. L’hiver au clair, à environ 5 à 12 degrés. Des feuilles jaunes montrent souvent un manque de fer.
+> Mettre de l’engrais au citronnier | d7
+# Tipp
+
+1983 Comment entretenir un hortensia ?
+~ hortensia qui ne fleurit pas | hortensia bleu | arroser un hortensia
+= Mi-ombre, terre acide et beaucoup d’eau, de préférence de pluie. S’il ne fleurit pas, il a souvent été trop taillé. Il devient bleu avec de l’alun de la jardinerie.
+> Arroser l’hortensia | d2
+# Tipp
+
+1984 Comment cultiver des piments ?
+~ planter des piments | semer du piment | récolter des piments
+= Semez dès février à l’intérieur, à 25 degrés. Dès mi-mai, les plants peuvent sortir, au soleil et à l’abri. Récoltez quand ils ont leur couleur, et mettez des gants pour les couper.
+> Semer les piments | y02-10
+# Tipp
+
+1985 Quelles fleurs sont bonnes pour les abeilles ?
+~ fleurs pour les abeilles | aider les abeilles | prairie fleurie
+= Lavande, tournesols, bleuets, sauge, thym et crocus au printemps. Prenez des fleurs simples, elles seules offrent du nectar. Ne traitez pas et posez une coupelle d’eau avec des cailloux.
+> Semer une prairie fleurie | y04-15
+# Tipp
+
+1986 Que faire au jardin en janvier ?
+~ jardin en janvier | janvier au potager | jardinage en hiver
+= Nourrir les oiseaux, secouer la neige lourde des branches et arroser parfois les pots à l’abri. Commandez des graines, contrôlez les légumes stockés et prévoyez les plates-bandes.
+> Commander des graines | y01-15
+# Tipp

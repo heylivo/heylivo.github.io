@@ -1,0 +1,521 @@
+108 Tous les combien vermifuger un chien ?
+~ vermifuge chien | mon chien a des vers | vermifuger mon chien
+= On conseille souvent quatre fois par an. Cela dépend de la vie de votre chien. Demandez à votre vétérinaire.
+> Vermifuger le chien | m3
+# ESCCAP | https://esccap.de/parasiten/wuermer/wie-oft-hunde-entwurmen
+
+109 Tous les combien emmener un chat chez le vétérinaire ?
+~ chat chez le vétérinaire | visite vétérinaire du chat | contrôle du chat
+= Une fois par an pour un contrôle. À partir d’environ sept ans, il lui faut plus de rendez-vous, demandez à votre vétérinaire.
+> Chat : vétérinaire | m12
+# HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
+
+110 Mon chien peut-il manger du chocolat ?
+~ mon chien a mangé du chocolat | chocolat toxique pour chien | chien et chocolat
+= Non, le chocolat est toxique pour les chiens. S’il en a mangé, appelez tout de suite un vétérinaire.
+> Demander au vétérinaire | i0
+# Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf
+
+111 Les chiens peuvent-ils manger du raisin ?
+~ mon chien a mangé du raisin | raisins secs chien | raisin toxique pour chien
+= Non, le raisin et les raisins secs peuvent abîmer les reins du chien. Appelez tout de suite un vétérinaire s’il en a mangé.
+> Demander au vétérinaire | i0
+# Kleintierklinik Universität Bern | https://www.kleintierklinik.unibe.ch/e18883/e577296/e577300/pane577303/e577305/Traubenvergiftung_ger.pdf
+
+112 Tous les combien nettoyer la litière du chat ?
+~ changer la litière | litière qui sent | litière agglomérante
+= Enlevez crottes et boules chaque jour. Changez la litière agglomérante toutes les deux à quatre semaines, les autres chaque semaine.
+> Changer la litière | d14
+# Zooplus | https://www.zooplus.de/magazin/katze/katzenhaltung/umgang-mit-katzenstreu
+
+218 Les chiens peuvent-ils manger des oignons ?
+~ mon chien a mangé des oignons | ail toxique pour chien | oignon chat
+= Non, l’oignon et l’ail sont toxiques pour les chiens et les chats, même cuits. Appelez tout de suite un vétérinaire si votre animal en a mangé.
+> Demander au vétérinaire | i0
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/reisen-mit-dem-tier/vergiftung-hund/
+
+219 Les chats peuvent-ils manger du chocolat ?
+~ mon chat a mangé du chocolat | chocolat toxique pour chat | chat et chocolat
+= Non, le chocolat est aussi toxique pour les chats. Appelez tout de suite un vétérinaire si votre chat en a mangé.
+> Demander au vétérinaire | i0
+# Royal Canin | https://www.royalcanin.com/de/cats/health-and-wellbeing/what-foods-are-toxic-for-my-cat
+
+220 Tous les combien vacciner un chien ?
+~ vaccin du chien | rappel de vaccin chien | faire vacciner mon chien
+= Selon le vaccin, chaque année ou tous les trois ans. La prochaine date est dans le carnet de vaccination, demandez à votre vétérinaire.
+> Faire vacciner le chien | m12
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/impfung
+
+221 Tous les combien vermifuger un chat ?
+~ vermifuge chat | mon chat a des vers | vermifuger mon chat
+= S’il sort, au moins quatre fois par an ; s’il vit en appartement, une à deux fois. Ou faites analyser les selles. Demandez à votre vétérinaire.
+> Vermifuger le chat | m3
+# ESCCAP | https://www.esccap.de/parasiten/wuermer/wie-oft-katzen-entwurmen
+
+222 Tous les combien sortir le chien ?
+~ combien de promenades par jour chien | sortir le chien | promener mon chien
+= En général trois à quatre fois par jour. La quantité d’exercice dépend de l’âge et de la race.
+> Sortir le chien | d1
+# Tractive | https://tractive.com/blog/de/gut-zu-wissen/gassi-gehen-mit-hund-wie-oft-ist-genug
+
+223 Combien de fois par jour nourrir un chien ?
+~ repas du chien | nourrir mon chien | quantité de croquettes chien
+= Un chien adulte en général deux fois par jour, un chiot trois à quatre fois. La quantité est sur le paquet.
+> Acheter des croquettes pour chien | m1
+# Royal Canin | https://www.royalcanin.com/de/dogs/weight-management/healthy-portioning
+
+224 Combien de fois par jour nourrir un chat ?
+~ repas du chat | nourrir mon chat | quantité de croquettes chat
+= Plutôt plusieurs petites portions par jour, au moins deux. Il lui faut toujours de l’eau fraîche.
+> Acheter à manger pour le chat | m1
+# Zooplus | https://www.zooplus.de/magazin/katze/katzenernaehrung/futtermenge-katze
+
+225 Comment protéger mon chien des tiques ?
+~ antitique chien | tiques chien | collier antitique
+= Inspectez-le après chaque promenade et demandez un produit à votre vétérinaire. Attention : certains produits pour chiens sont toxiques pour les chats.
+> Renouveler l’antitique du chien | m1
+# ESCCAP | https://esccap.de/tipps-gegen-zecken
+
+226 Comment enlever une tique à mon chien ?
+~ mon chien a une tique | tire-tique | retirer une tique du chien
+= Saisissez-la avec un tire-tique et tirez lentement et régulièrement vers le haut. Ni huile ni colle. Surveillez l’endroit.
+> Regarder l’endroit de la tique du chien | i7
+# ESCCAP | https://esccap.de/wie-entferne-ich-eine-zecke-richtig
+
+227 Tous les combien laver un chien ?
+~ donner un bain au chien | mon chien pue | shampooing pour chien
+= Seulement s’il est vraiment sale ou sent mauvais. Prenez alors un shampooing pour chiens, pas pour humains.
+> Laver le chien | m3
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-baden
+
+228 Tous les combien couper les griffes du chien ?
+~ griffes du chien | griffes trop longues | couper les ongles du chien
+= En général toutes les quatre à six semaines. Si vous les entendez claquer fort sur le sol dur, elles sont trop longues.
+> Vérifier les griffes du chien | m1
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundekrallen-schneiden
+
+229 Combien de temps un chien peut-il rester seul ?
+~ laisser le chien seul | chien seul toute la journée | mon chien pleure quand je pars
+= Au plus quatre à cinq heures environ, et seulement s’il l’a appris. Un chiot beaucoup moins.
+> Trouver une garde pour le chien | i7
+# web.de | https://web.de/magazine/ratgeber/haustiere/lange-hund-maximal-alleine-41429950
+
+230 Qui garde mon animal pendant les vacances ?
+~ faire garder mon chat | pension pour chien | garde d’animaux vacances
+= Demandez à la famille et aux amis ou réservez une pension. Pendant les vacances scolaires, faites-le plusieurs mois avant.
+> Organiser la garde de l’animal | l90
+# Tipp
+
+231 Faut-il pucer un chat ?
+~ puce électronique chat | faire pucer mon chat | identification du chat
+= Dans beaucoup d’endroits, c’est obligatoire s’il sort, et cela aide toujours à le retrouver. Inscrivez aussi la puce dans un registre.
+> Faire pucer le chat | i14
+# Stadt Heidelberg | https://www.heidelberg.de/katzenschutz
+
+232 Tous les combien nettoyer un aquarium ?
+~ changer l’eau de l’aquarium | nettoyer l’aquarium | eau verte dans l’aquarium
+= Environ toutes les une à deux semaines, changez à peu près un tiers de l’eau. Jamais tout d’un coup.
+> Aquarium : changer l’eau | d14
+# Zooplus | https://www.zooplus.de/magazin/aquaristik/aquarienpflege-wasseraufbereitung/wasserwechsel-aquarium
+
+233 Tous les combien nettoyer la cage du lapin ?
+~ cage du lapin | litière du lapin | clapier sale
+= Le coin toilettes chaque jour, toute la litière au moins une fois par semaine.
+> Nettoyer la cage | d7
+# Bremer Tierschutzverein | https://www.bremer-tierschutzverein.de/fileadmin/user_upload/DOWNLOAD/Infos_rund_ums_Tier_Haustiere/Die_Haltung_von_Zwergkaninchen.pdf
+
+949 Combien de temps vit un chat ?
+~ âge d’un chat | espérance de vie du chat | vieux chat
+= Un chat peut vivre jusqu’à 20 ans. Une bonne nourriture, du mouvement et des visites régulières chez le vétérinaire l’y aident.
+> Chat chez le vétérinaire | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+950 Combien de temps vit un chien ?
+~ âge d’un chien | espérance de vie du chien | vieux chien
+= Environ 8 à 14 ans selon la race et la taille. Les petits chiens vivent en général plus longtemps que les grands.
+> Chien chez le vétérinaire | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+951 Combien coûte un chien ?
+~ prix d’un chien | budget chien par mois | adopter un chien au refuge prix
+= Comptez en Allemagne environ 1 200 à 1 350 euros par an pour nourriture, taxe, assurance et prévention, donc un peu plus de 100 euros par mois, plus le vétérinaire. Au refuge, un chien coûte environ 300 à 550 euros.
+> Mettre de l’argent de côté pour le chien | m1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+952 Combien coûte un chat ?
+~ prix d’un chat | budget chat par mois | adopter un chat coût
+= Comptez environ 800 euros par an pour nourriture, litière et prévention, donc presque 70 euros par mois. S’y ajoutent le vétérinaire et une fois 200 à 500 euros d’équipement.
+> Mettre de l’argent de côté pour le chat | m1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+953 Les chats peuvent-ils boire du lait ?
+~ lait pour chat | donner du lait au chat | mon chat a bu du lait
+= Non, les chats adultes supportent mal le lait de vache, car il contient du lactose. Donnez-lui de l’eau fraîche. En friandise rare, le lait pour chats sans lactose convient.
+> Eau fraîche pour le chat | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzen-richtig-ernaehren/
+
+954 Quelles plantes sont toxiques pour les chats ?
+~ plantes dangereuses pour chat | mon chat a mangé une plante | plante toxique chat
+= Très dangereux : les lys, même l’eau du vase. Toxiques aussi : pothos, spathiphyllum, monstera, poinsettia, tulipes, lierre, caoutchouc et aloe vera. Si votre chat en a mangé, appelez tout de suite le vétérinaire.
+> Vérifier les plantes pour le chat | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+955 Les lys sont-ils toxiques pour les chats ?
+~ lys et chat | mon chat a mangé du lys | bouquet de lys avec un chat
+= Oui, extrêmement. De très petites quantités ou l’eau du vase peuvent bloquer les reins. Si votre chat en a grignoté, allez tout de suite chez le vétérinaire.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+956 Qu’est-ce qui est toxique pour les chiens ?
+~ aliments interdits au chien | poison pour chien | que ne pas donner à un chien
+= Chocolat, café, raisin, raisins secs, oignons et xylitol, par exemple dans le chewing-gum. Les médicaments pour humains aussi. En cas de doute, appelez tout de suite le vétérinaire et emportez l’emballage.
+> Vérifier les dangers pour le chien | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+957 Que ne doivent pas manger les chats ?
+~ aliments interdits au chat | poison pour chat | que ne pas donner à un chat
+= Chocolat, café, oignons, ail et ciboulette sont toxiques pour les chats. Les médicaments pour humains sont aussi dangereux. En cas de doute, appelez tout de suite le vétérinaire.
+> Vérifier les dangers pour le chat | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+958 Que faire si mon animal a mangé quelque chose de toxique ?
+~ mon chien est empoisonné | mon chat s’est empoisonné | chien a mangé de la mort-aux-rats
+= Allez tout de suite chez le vétérinaire ou à la clinique et appelez avant. Emportez l’emballage ou un reste. N’attendez pas, certains poisons n’agissent que des heures plus tard.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+959 Le xylitol est-il toxique pour les chiens ?
+~ xylitol chien | mon chien a mangé un chewing-gum | sucre de bouleau chien
+= Oui, très. De petites quantités, par exemple d’un chewing-gum sans sucre, peuvent causer une hypoglycémie mortelle. Allez tout de suite chez le vétérinaire.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+960 Les chiens peuvent-ils manger des os ?
+~ os pour chien | donner un os au chien | os de poulet chien
+= Plutôt pas. Les os peuvent blesser les chiens ou les constiper. Des bâtonnets à mâcher du commerce sont un meilleur choix.
+> Acheter des friandises à mâcher | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+961 Les chiens peuvent-ils manger du porc cru ?
+~ porc cru chien | viande crue chien | viande hachée crue chien
+= Non, le porc cru est interdit. Il peut transmettre la maladie d’Aujeszky. Donnez-lui du porc seulement bien cuit.
+> Acheter à manger pour le chien | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+962 Combien de fois par jour nourrir un chiot ?
+~ repas du chiot | nourrir un chiot | chiot combien de repas
+= Trois à quatre fois par jour. À partir d’environ six mois, deux repas suffisent.
+> Nourrir le chiot | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+963 Combien de litières faut-il pour mes chats ?
+~ nombre de litières | litière pour deux chats | où mettre la litière
+= Toujours une de plus que de chats. Pour deux chats, donc trois. Mettez-les à des endroits calmes, d’où le chat voit la pièce.
+> Acheter une litière | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+964 Peut-on avoir un seul chat ?
+~ chat seul à la maison | faut-il un deuxième chat | mon chat s’ennuie
+= Deux chats qui s’entendent bien, c’est mieux, surtout si vous êtes souvent absent. Ils ont alors toujours de la compagnie.
+> Demander un deuxième chat au refuge | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+965 Comment brosser les dents de mon chat ?
+~ dents du chat | mon chat a mauvaise haleine | tartre chat
+= Deux à trois fois par semaine est idéal, avec un dentifrice pour chats. Habituez-le lentement. S’il sent fort de la gueule, faites-le voir au vétérinaire.
+> Brosser les dents du chat | d3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/zahnpflege-und-zahngesundheit-bei-katzen/
+
+966 Quand faire castrer ou stériliser un chat ?
+~ stérilisation chat | castration chat prix | faire opérer mon chat
+= De préférence autour de la puberté, souvent à environ six mois. Votre vétérinaire vous dira le moment exact. Comptez environ 150 à 300 euros.
+> Prendre rendez-vous pour la stérilisation | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/kastration-von-katzen/
+
+967 Comment protéger mon animal au nouvel an ?
+~ chien peur des pétards | chat peur des feux d’artifice | animal au réveillon
+= Ne le laissez pas seul. Fermez fenêtres et volets, mettez la radio ou la télé un peu plus fort et préparez un coin calme. Dehors, attachez le chien doublement déjà quelques jours avant.
+> Préparer un coin calme pour l’animal | y12-30
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/
+
+968 Faut-il attacher un chien en voiture ?
+~ chien en voiture | ceinture pour chien | transporter un chien
+= Oui, il doit être attaché, car il compte comme un chargement. Prenez une caisse, une ceinture avec harnais ou une grille. Prévoyez des pauses avec de l’eau.
+> Acheter une sécurité auto pour le chien | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
+
+969 Peut-on laisser un chien dans la voiture en été ?
+~ chien enfermé dans une voiture | chien dans la voiture au soleil | chien coup de chaleur voiture
+= Non, même pas un instant et même fenêtre ouverte. Au soleil, une voiture devient vite mortellement chaude. Si vous voyez un animal en danger, cherchez le maître et appelez la police, le 110 en Allemagne.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
+
+970 Combien de temps dure la gestation d’une chienne ?
+~ ma chienne est enceinte | chienne pleine durée | naissance des chiots
+= Environ 63 à 65 jours, soit à peu près neuf semaines. En général, trois à douze chiots naissent.
+> Appeler le vétérinaire pour la chienne | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+971 Combien de temps vit un lapin ?
+~ âge d’un lapin | espérance de vie du lapin nain
+= Les lapins nains vivent environ huit à dix ans. Pensez donc à long terme avant d’en prendre.
+> Lapin chez le vétérinaire | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+972 Peut-on avoir un seul lapin ?
+~ lapin seul | deux lapins ensemble | taille de l’enclos du lapin
+= Non, toujours au moins deux ensemble. Deux lapins ont besoin d’au moins six mètres carrés, une cage normale est trop petite. Les mâles devraient être castrés.
+> Prévoir l’enclos des lapins | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+973 Que mangent les lapins ?
+~ nourriture pour lapin | que donner à mon lapin | foin lapin
+= Surtout du foin, toujours à disposition, plus de la verdure et des légumes. Ni graines ni pain. De l’eau fraîche chaque jour.
+> Remettre du foin | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+974 Combien de temps vit un cochon d’Inde ?
+~ âge d’un cochon d’Inde | espérance de vie cochon d’Inde
+= Environ six à huit ans.
+> Cochon d’Inde chez le vétérinaire | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+975 Peut-on avoir un seul cochon d’Inde ?
+~ cochon d’Inde seul | combien de cochons d’Inde ensemble
+= Non, ils vivent le mieux en petit groupe d’au moins trois. L’idéal : un mâle castré et deux femelles. Ne les mettez pas avec des lapins ou des hamsters.
+> Prévoir l’enclos des cochons d’Inde | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+976 Que mangent les cochons d’Inde ?
+~ nourriture cochon d’Inde | que donner au cochon d’Inde
+= Du foin toujours à disposition, et chaque jour de la verdure et des légumes. Avec de l’eau fraîche.
+> Nourrir le cochon d’Inde | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+977 Combien de temps vit un hamster ?
+~ âge d’un hamster | espérance de vie du hamster
+= Un hamster doré ne vit qu’environ deux à trois ans.
+> Nettoyer la cage du hamster | d7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+978 Un hamster convient-il aux enfants ?
+~ hamster pour enfant | mon enfant veut un hamster | quel animal pour un enfant
+= Plutôt pas. Il dort le jour, fait du bruit la nuit et n’aime pas les câlins. Il préfère vivre tout seul, donc jamais deux dans une cage.
+> Parler d’un animal adapté | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+979 Combien de temps vit une perruche ?
+~ âge d’une perruche | espérance de vie de la perruche
+= Jusqu’à 15 ans.
+> Perruche chez le vétérinaire | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+980 Peut-on avoir une seule perruche ?
+~ perruche seule | deux perruches | laisser voler la perruche
+= Non, au moins deux, car elles ont besoin d’autres perruches. Laissez-les voler chaque jour dans la pièce, fenêtres fermées.
+> Laisser voler les perruches | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+981 Quand nourrir les oiseaux du jardin ?
+~ nourrir les oiseaux | mangeoire à oiseaux | graines pour oiseaux en hiver
+= Surtout par gel et neige, la nourriture les aide. Gardez la mangeoire propre et sèche. Dans les régions très agricoles, cela peut être utile toute l’année.
+> Remplir la mangeoire | d3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/vogelfuetterung/
+
+982 Que mangent les oiseaux en hiver ?
+~ que donner aux oiseaux | pain pour les oiseaux | boules de graisse
+= Moineaux et pinsons aiment les graines de tournesol, d’autres plutôt des flocons d’avoine avec un peu de graisse. Rien de salé ni d’épicé. Le pain ne convient pas.
+> Acheter des graines pour oiseaux | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/vogelfuetterung/
+
+983 Comment aider un hérisson ?
+~ hérisson blessé | hérisson en hiver dehors | j’ai trouvé un hérisson
+= De l’eau fraîche, mais jamais de lait. Avant l’hiver, un jeune doit peser au moins 550 grammes, un adulte un kilo. S’il semble faible, blessé ou se promène en hiver, appelez un centre pour hérissons ou un vétérinaire.
+> Voir le hérisson au jardin | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/igel/
+
+984 Que faire si un oisillon est tombé du nid ?
+~ oisillon tombé | j’ai trouvé un bébé oiseau | petit oiseau par terre
+= Observez-le d’abord de loin, car ses parents le nourrissent souvent encore. S’il est blessé, appelez un centre pour oiseaux ou un vétérinaire. S’il est en danger, posez-le dans un buisson proche.
+> Aller voir l’oiseau | i0
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/jungvoegel/
+
+985 Que faire si mon chat ou mon chien s’est enfui ?
+~ mon chat a disparu | mon chien s’est sauvé | animal perdu | je ne retrouve plus mon chat
+= Cherchez d’abord tout près et demandez aux voisins. Prévenez le refuge, la police et le registre d’animaux, en Allemagne par exemple FINDEFIX. Collez des affiches avec photo.
+> Appeler le refuge | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+986 Comment enregistrer mon animal ?
+~ registre des animaux | enregistrer la puce de mon chien | puce déclaration
+= Faites pucer l’animal chez le vétérinaire, puis inscrivez le numéro gratuitement dans un registre, en Allemagne par exemple FINDEFIX. La puce seule ne suffit pas. Changez-y votre adresse si vous déménagez.
+> Enregistrer l’animal | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+987 Comment aider les animaux quand il fait très chaud ?
+~ animaux canicule | chien et chaleur | eau pour les oiseaux en été
+= Mettez dehors une coupelle plate d’eau fraîche et changez-la chaque jour. Sortez le chien tôt le matin et tard le soir, jamais sur l’asphalte chaud.
+> Remplir la coupelle d’eau | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/wildtiere-und-hitze/
+
+1257 Les chiens peuvent-ils manger du fromage ?
+~ fromage chien | donner du fromage au chien
+= Oui, un petit morceau de temps en temps ne pose pas de problème.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1258 Les chiens peuvent-ils manger des pommes ?
+~ pomme chien | donner une pomme au chien | pépins de pomme chien
+= Oui, quelques morceaux mûrs par jour, sans souci. Enlevez avant les pépins, ils contiennent un précurseur du cyanure.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-aepfel-essen
+
+1259 Les chiens peuvent-ils manger de l’avocat ?
+~ avocat chien | mon chien a mangé un avocat
+= Non. L’avocat contient de la persine, qui peut être toxique pour les chiens. Si votre chien en a mangé, appelez le vétérinaire.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1260 Les chiens peuvent-ils manger des noix ?
+~ noix chien | noix de macadamia chien | cacahuètes chien
+= Plutôt pas. Les noix de macadamia et les noix noires sont toxiques pour les chiens, quatre macadamias peuvent déjà être trop. S’il en a mangé, appelez tout de suite le vétérinaire.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-nuesse-essen
+
+1261 Les chiens peuvent-ils manger des bananes ?
+~ banane chien | donner une banane au chien
+= Oui, mûre et épluchée. Pour un chien de moins de dix kilos, un morceau par semaine suffit, car la banane est très sucrée.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-bananen-essen
+
+1262 Les chiens peuvent-ils manger des œufs ?
+~ œuf chien | œuf cru chien | donner un œuf au chien
+= Oui, de préférence cuits. Les œufs crus peuvent contenir des salmonelles, qui rendent aussi les chiens malades.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-eier-essen
+
+1263 Les chiens peuvent-ils manger des carottes ?
+~ carotte chien | donner une carotte au chien
+= Oui, les carottes conviennent aux chiens.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1264 Les chiens peuvent-ils manger du riz ou des pâtes ?
+~ riz chien | pâtes chien | pommes de terre chien
+= Oui, votre chien peut manger du riz et des pâtes, les pommes de terre seulement cuites.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1265 Les chiens peuvent-ils manger des tomates ou des poivrons ?
+~ tomate chien | poivron chien
+= Des tomates mûres oui, mais très peu. Le poivron cru n’a rien à faire dans la gamelle.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1266 Les chiens peuvent-ils manger du melon ou des framboises ?
+~ melon chien | pastèque chien | framboises chien
+= Melon et framboises en petites quantités, le melon sans pépins. Raisin, raisins secs et citron sont interdits.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1267 Que faire si mon chien a la diarrhée ?
+~ diarrhée chien | mon chien a la diarrhée | chiot diarrhée | sang dans les selles du chien
+= Si elle dure plus de 48 heures, s’il y a du sang ou si votre chien semble faible, allez chez le vétérinaire. Pour un chiot, appelez déjà après six heures.
+> Appeler le vétérinaire | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/durchfall-beim-hund
+
+1268 Que faire si mon chat ne mange plus ?
+~ mon chat ne mange pas | chat sans appétit | le chat refuse ses croquettes | mon chat ne mange plus | mon chat ne mange plus depuis hier
+= S’il ne mange rien pendant plus de 24 heures, il doit vite aller chez le vétérinaire. C’est valable aussi s’il mange nettement moins pendant plusieurs jours.
+> Appeler le vétérinaire | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/appetitlosigkeit
+
+1638 Les chiens peuvent-ils manger du pain ?
+~ pain chien | pain dur chien | pâte à pain chien
+= Oui, un petit morceau de pain sec de temps en temps ne nuit pas à un chien en bonne santé. Pas de pain frais à la levure ou au levain ; la pâte crue est dangereuse : tout de suite chez le vétérinaire.
+> -
+# Pets Deli | https://www.petsdeli.de/en/magazin/hunde/hunde-ernaehrung/duerfen-hunde-brot-essen
+
+1639 Combien d’eau un chien boit-il par jour ?
+~ mon chien boit beaucoup | mon chien ne boit pas | eau par jour chien
+= Environ 60 millilitres par kilo, donc à peu près 600 millilitres pour un chien de 10 kilos. Plus s’il fait chaud, s’il court ou mange des croquettes. S’il boit soudain beaucoup plus ou plus du tout, demandez au vétérinaire.
+> Remplir la gamelle d’eau | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-trinkt-nicht-ursachen-behandlung
+
+1640 Les chats peuvent-ils manger du thon ?
+~ thon chat | thon en boîte chat
+= Oui, une petite portion au naturel toutes les quelques semaines. Le thon à l’huile ou assaisonné n’est pas pour les chats. En cas de problème de reins, mieux vaut ne pas en donner.
+> -
+# familie.de | https://www.familie.de/artikel/duerfen-katzen-thunfisch-essen-oder-ist-er-gefaehrlich--h36xj2v435
+
+1641 Pourquoi mon chat mange-t-il de l’herbe ?
+~ chat herbe | herbe à chat | mon chat vomit de l’herbe
+= Sans doute pour se débarrasser des poils et de ce qu’il ne digère pas, ce n’est pas tout à fait prouvé. Proposez de l’herbe à chat et éloignez les plantes toxiques.
+> Acheter de l’herbe à chat | d28
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzenernaehrung/das-richtige-katzengras
+
+1642 Comment empêcher mon chat de griffer le canapé ?
+~ chat griffe le canapé | mon chat abîme les meubles | griffoir
+= Mettez un griffoir solide juste à côté du canapé et félicitez-le quand il l’utilise. Couvrez l’endroit un moment. Ne grondez pas, griffer est important pour un chat.
+> -
+# Tipp
+
+1643 Comment empêcher mon chien de tirer en laisse ?
+~ mon chien tire sur la laisse | marcher en laisse | éduquer le chien à la laisse
+= Arrêtez-vous dès que la laisse se tend et repartez quand elle est souple. Félicitez-le et récompensez-le quand il marche à côté. Entraînez-vous peu mais chaque jour, il faut quelques semaines.
+> S’entraîner à la laisse | d1
+# Tipp
+
+1644 Comment rendre un chiot propre ?
+~ chiot fait pipi à l’intérieur | apprendre la propreté au chiot | mon chiot fait partout
+= Sortez-le juste après le sommeil, le repas et le jeu et félicitez-le dehors. Toutes les deux heures est un bon rythme. Ne grondez pas, beaucoup sont propres à quatre à six mois.
+> -
+# Tipp
+
+1645 De quoi ai-je besoin pour un nouveau chat ?
+~ adopter un chat liste | accueillir un chaton | équipement pour chat
+= Caisse de transport, litière, gamelles séparées pour manger et boire, arbre à chat, nourriture et un coin calme. Prenez vite rendez-vous chez le vétérinaire.
+> Rendez-vous vétérinaire pour le chat | i7
+# Tipp
+
+1646 De quoi ai-je besoin pour un chiot ?
+~ adopter un chiot liste | accueillir un chiot | équipement pour chiot
+= Panier, deux gamelles, nourriture pour chiot, laisse et harnais, jouets, sacs à crottes et une caisse pour la voiture. Pensez au vétérinaire, à l’assurance et, en Allemagne, à la taxe sur les chiens.
+> Déclarer le chien aux impôts | i7
+# Tipp
+
+1974 Pourquoi mon chien aboie-t-il autant ?
+~ mon chien aboie tout le temps | aboiements | chien qui aboie la nuit
+= Souvent par ennui, par peur, pour garder ou pour attirer l’attention. Trouvez le déclencheur, donnez-lui plus de mouvement et d’occupation et félicitez chaque minute calme. Ne criez pas en retour.
+> -
+# Tipp
+
+1975 Comment apprendre assis à mon chien ?
+~ dressage assis | apprendre un ordre au chien | éduquer mon chien
+= Tenez une friandise au-dessus de son nez et reculez-la lentement, il s’assoit alors. Dites « assis » à ce moment et récompensez tout de suite. Mieux vaut cinq fois deux minutes par jour qu’une longue séance.
+> S’entraîner avec le chien | d1
+# Tipp
+
+1976 Pourquoi mon chien perd-il autant de poils ?
+~ poils de chien partout | mue du chien | brosser le chien
+= C’est en général la mue du printemps et de l’automne, qui dure six à huit semaines. Brossez-le alors chaque jour. Zones sans poils, démangeaisons ou pellicules : montrez-les au vétérinaire.
+> Brosser le chien | d2
+# Tipp
+
+1977 Que faire si mon chat ne va pas à sa litière ?
+~ chat fait pipi à côté | mon chat n’arrive pas à uriner | chat malpropre | mon chat fait pipi sur le canapé | mon chat fait pipi partout
+= S’il n’arrive pas du tout à uriner ou crie, allez tout de suite chez le vétérinaire, c’est une urgence. S’il fait à côté : litière propre, endroit calme, autre litière, et demandez aussi au vétérinaire.
+> -
+# Tipp
+
+1978 Combien coûte une assurance pour animaux ?
+~ assurance chien | assurance chat | mutuelle pour animaux
+= Pour un chat, souvent dès 15 euros, pour un chien dès 30 euros par mois ; moins cher pour les opérations seules. Plus l’animal est vieux, plus c’est cher. En Allemagne, la responsabilité civile du chien est obligatoire dans beaucoup de Länder.
+> Comparer les assurances pour animaux | i7
+# Tipp
+
+1979 Comment habituer deux chats l’un à l’autre ?
+~ présenter un deuxième chat | mes chats se battent | nouveau chat à la maison
+= Lentement : d’abord des pièces séparées, échangez les couvertures, puis nourrissez-les à travers une grille. Des rencontres courtes, et supportez qu’ils crachent. Cela prend des jours ou des semaines. Chacun sa litière et sa gamelle.
+> -
+# Tipp
