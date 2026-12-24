@@ -884,12 +884,12 @@
   // Woher kommt die letzte Antwort? (kind aus greeting.js)
   function why(l, sure) {
     var last = window.livoLast, k = last ? last.kind : "";
-    if ((k === "katalog" || k === "about") && window.livoKatalog && livoKatalog.why()) return { t: livoKatalog.why(), keep: 1 }; // Fragenkatalog: Quelle nennen
+    if ((k === "katalog" || k === "about") && window.livoKatalog && livoKatalog.why()) return { t: livoKatalog.why(), keep: 1, why: 1 }; // Fragenkatalog: Quelle nennen
     var key = !last ? "none" : /^help:(change|del|done|add)$/.test(k) ? "howto" : k === "help:no" ? "no" : k === "help:miss" ? "miss" :
       k === "help:none" ? "own" : /^help:(rem|lang)$/.test(k) ? "none" : /^help:/.test(k) ? "talk" : k === "day" || l.W[k] ? k : "own";
     if (sure && (key === "talk" || key === "none")) return { t: l.R.sure.trim(), keep: 1 }; // "Mir geht's gut!" - "Echt?" - "Ja!"
     var why = key === "day" ? l.W.own + " " + l.W.weather : l.W[key]; // "Wie wird mein Tag?": Einträge und Wetter
-    return { t: (sure ? l.R.sure : "") + fill(l, why), keep: 1 };
+    return { t: (sure ? l.R.sure : "") + fill(l, why), keep: 1, why: 1 };
   }
   function moodReply(l, mood, back) {
     var parts = [say(l, mood)];

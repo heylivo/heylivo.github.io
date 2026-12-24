@@ -974,7 +974,7 @@ function understand(text, spoken) {
       var say = document.querySelector("#sayForm input[name=say]");
       if (say) { say.placeholder = t("voice.type"); say.autocomplete = "off"; }
     }
-    // Antwort aus der Wissensdatenbank (wissen.js): klein "Wikipedia" darunter, verlinkt auf den Artikel - die Lizenz
+    // Nur nach "Warum?" (greeting.js): klein "Wikipedia" darunter, verlinkt auf den Artikel - die Lizenz
     // (CC BY-SA) verlangt Nennung und Link je Text. Voller Name ("Quelle: Wikipedia – Reisepass") als Titel für Bildschirmleser.
     var src = window.livoSource;
     if (answer && heard && src && src.label) {

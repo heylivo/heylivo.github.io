@@ -1004,7 +1004,10 @@
     kind = "own";
     var r = answerAll(text, force, spoken);
     if (force && kind !== "keep") window.livoGuessed = window.livoGuess; // gilt für die nächste Antwort ("Ja")
-    if (force && r && kind !== "keep") window.livoLast = { q: text, t: r, kind: kind, at: Date.now(), n: askNo, offer: window.livoOffer };
+    // Quelle nicht unter der Antwort zeigen (24.12.2026 auf Wunsch, wie beim Wetter) - nur wer "Warum?" fragt, bekommt sie mit Link
+    var src = window.livoSource;
+    if (kind !== "keep") window.livoSource = null;
+    if (force && r && kind !== "keep") window.livoLast = { q: text, t: r, kind: kind, at: Date.now(), n: askNo, offer: window.livoOffer, src: src };
     return r;
   };
   function lastAnswer(my, text, k) { // späte Antwort (Wetter, Reise, Tag) als letzte Antwort merken
@@ -1033,6 +1036,7 @@
       ++askNo; // eine noch laufende Wetterantwort überschreibt das nicht mehr
       if (talk.go && window.livoLast && livoLast.offer) { window.livoOffer = livoLast.offer; window.livoGo = "open"; }
       kind = talk.keep ? "keep" : "talk";
+      if (talk.why && window.livoLast) window.livoSource = livoLast.src || null;
       if (!talk.mute) speak(null, talk.t);
       return talk.t;
     }
