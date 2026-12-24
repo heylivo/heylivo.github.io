@@ -1,0 +1,2291 @@
+1302 How many planets are there?
+~ number of planets | planets in the solar system | name the planets | is pluto a planet
+= Eight: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Pluto hasn't counted since 2006.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Planet
+
+1303 How far away is the moon?
+~ distance to the moon | how far is the moon | moon distance
+= About 384,400 kilometres (239,000 miles) on average.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mond
+
+1304 How far away is the sun?
+~ distance to the sun | how far is the sun | how long does sunlight take to reach earth
+= About 150 million kilometres (93 million miles). Its light takes a good eight minutes to reach us.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonne
+
+1305 How hot is the sun?
+~ temperature of the sun | sun temperature
+= About 5,500 °C (9,900 °F) at the surface, and many millions of degrees inside.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonne
+
+1306 How fast is light?
+~ speed of light | how fast does light travel
+= About 300,000 kilometres (186,000 miles) per second. It reaches the moon in about 1.3 seconds.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lichtgeschwindigkeit
+
+1307 How fast is sound?
+~ speed of sound | how far away is the thunderstorm | seconds between lightning and thunder | how far away is the lightning
+= About 343 metres per second. Count the seconds between lightning and thunder: divided by three you get the distance in kilometres, divided by five in miles.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schallgeschwindigkeit
+
+1308 Why is the sky blue?
+~ blue sky reason | what makes the sky blue | why is the sunset red
+= Air scatters blue light much more than red, so blue comes from everywhere. In the evening the light's path through the air is longer, and mostly red is left.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rayleigh-Streuung
+
+1309 How old is the Earth?
+~ age of the earth | how old is our planet
+= About 4.5 billion years.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erde
+
+1310 How big is the Earth?
+~ size of the earth | circumference of the earth | diameter of the earth
+= It's about 40,000 kilometres (24,900 miles) around the equator, and the diameter is about 12,700 kilometres (7,900 miles).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erde
+
+1311 How many people live in the world?
+~ world population | how many people are there on earth | population of the world
+= About 8.4 billion (as of 2026).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weltbev%C3%B6lkerung
+
+1312 How many continents are there?
+~ name the continents | number of continents | biggest continent | smallest continent
+= Usually seven are counted: Asia, Africa, North America, South America, Antarctica, Europe and Australia. Asia is the largest, Australia the smallest.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kontinent
+
+1313 What is the largest ocean?
+~ biggest ocean | how many oceans are there | name the oceans
+= The Pacific, and it's also the deepest. Depending on how you count there are three to five oceans: Pacific, Atlantic, Indian Ocean and often the two polar oceans.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ozean
+
+1314 Where is the sea deepest?
+~ deepest point in the ocean | how deep is the ocean | mariana trench depth
+= In the Mariana Trench in the Pacific, it's about 11,000 metres (36,000 ft) deep there.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marianengraben
+
+1315 What is the highest mountain in the world?
+~ tallest mountain in the world | how high is mount everest | highest mountain | mount everest height
+= Mount Everest in the Himalayas, at about 8,849 metres (29,032 ft).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mount_Everest
+
+1316 What is the highest mountain in Germany?
+~ germany's highest mountain | zugspitze height | how high is the zugspitze
+= The Zugspitze in Bavaria, at 2,962 metres (9,718 ft).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zugspitze
+
+1317 What is the largest lake in Germany?
+~ germany's biggest lake | where is lake constance
+= Lake Constance. It lies between Germany, Austria and Switzerland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bodensee
+
+1318 What is the longest river in the world?
+~ longest river | is the nile the longest river | nile or amazon longer
+= Usually the Nile is named. That isn't quite certain: depending on the measurement the Amazon is ahead.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_l%C3%A4ngsten_Fl%C3%BCsse_der_Erde
+
+1319 How long is the Rhine?
+~ length of the rhine | where does the rhine start | rhine river length
+= About 1,230 kilometres (765 miles). It rises in Switzerland and flows into the North Sea in the Netherlands.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rhein
+
+1320 How tall is the Eiffel Tower?
+~ eiffel tower height | how high is the eiffel tower | where is the eiffel tower
+= 330 metres (1,083 ft) with its antenna. It stands in Paris.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
+
+1321 What is the tallest building in the world?
+~ highest building in the world | how tall is the burj khalifa | tallest skyscraper
+= The Burj Khalifa in Dubai, at 828 metres (2,717 ft).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Burj_Khalifa
+
+1322 What are the seven wonders of the world?
+~ seven wonders | ancient wonders | list the wonders of the world
+= The Pyramids of Giza, Hanging Gardens, Temple of Artemis at Ephesus, Statue of Zeus, Mausoleum at Halicarnassus, Colossus of Rhodes and Lighthouse of Alexandria. Only the pyramids still stand.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weltwunder
+
+1323 What is the largest animal in the world?
+~ biggest animal in the world | how big is a blue whale | heaviest animal
+= The blue whale. It grows up to 33 metres (108 ft) long and weighs up to 200 tonnes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blauwal
+
+1324 What is the largest land animal?
+~ biggest land animal | how big is an elephant
+= The African elephant. Big bulls grow almost four metres (13 ft) tall and weigh several tonnes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Afrikanischer_Elefant
+
+1325 What is the fastest animal in the world?
+~ fastest animal | fastest land animal | how fast is a cheetah | how fast is a peregrine falcon | which animal is the fastest on earth | which animal is the fastest
+= The peregrine falcon, diving at more than 320 km/h (200 mph). On land it's the cheetah at a good 90 km/h (56 mph), but only for a few seconds.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wanderfalke
+
+1326 Do a ladybird's spots show its age?
+~ ladybug spots age | ladybird spots | how old is a ladybug
+= No, that's a mistake. The number of spots belongs to the species and stays the same for life.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marienk%C3%A4fer
+
+1327 How many teeth does a person have?
+~ number of teeth | how many teeth do adults have | how many milk teeth | how many baby teeth
+= Adults have 32 including the wisdom teeth, the milk teeth number 20.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zahn
+
+1328 When did the Berlin Wall fall?
+~ fall of the berlin wall | when was the berlin wall built | berlin wall date
+= On 9 November 1989. It was built in August 1961.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
+
+1329 When was the first moon landing?
+~ moon landing date | who was the first man on the moon | first person on the moon | apollo 11
+= On 20 July 1969 with Apollo 11. Neil Armstrong was the first to step on the moon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
+
+1330 When was the Second World War?
+~ world war 2 dates | when did world war two end | when did ww2 start | when was world war 2
+= From 1 September 1939 to 2 September 1945. In Europe it already ended on 8 May 1945.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zweiter_Weltkrieg
+
+1331 When did the Titanic sink?
+~ titanic sinking date | titanic year | what year did the titanic sink
+= In the night to 15 April 1912, on its first voyage.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Titanic_(Schiff)
+
+1332 Who invented the car?
+~ inventor of the car | who built the first car | who invented the automobile
+= 1886 counts as the year of birth, that's when Carl Benz applied for the patent on his motor car.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Benz_Patent-Motorwagen_Nummer_1
+
+1333 Who invented the telephone?
+~ inventor of the telephone | who invented the phone | did bell invent the telephone
+= Several inventors were involved. Philipp Reis showed his "Telephon" in Frankfurt in 1861, Alexander Graham Bell got the patent in 1876.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erfindung_des_Telefons
+
+1334 Who invented the printing press?
+~ inventor of printing | who was gutenberg | who invented book printing
+= Johannes Gutenberg from Mainz. In the 15th century he was the first in Europe to print with movable metal type.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Johannes_Gutenberg
+
+1335 Who discovered penicillin?
+~ inventor of penicillin | who invented penicillin | when was penicillin discovered
+= Alexander Fleming in 1928. A mould on his culture dish kept the bacteria away.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Penicilline
+
+1336 Who painted the Mona Lisa?
+~ mona lisa painter | where is the mona lisa | who made the mona lisa
+= Leonardo da Vinci, at the beginning of the 16th century. The painting hangs in the Louvre in Paris.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mona_Lisa
+
+1337 Who wrote Faust?
+~ author of faust | faust writer
+= Johann Wolfgang von Goethe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die.
+
+1338 How many cards are in a skat deck?
+~ skat cards | skat deck
+= 32 cards. In Skat each of the three players gets ten, and two stay on the table as the skat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Skat
+
+1339 How long is a football match?
+~ how long is a soccer game | football match length | how long does a football match last | half time length football
+= 90 minutes, two halves of 45. Add up to 15 minutes of half-time and stoppage time.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fu%C3%9Fball
+
+1340 How many players are in a football team?
+~ soccer team players | players on a football team | how many players on a soccer team
+= Eleven on the pitch, one of them is the goalkeeper.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fu%C3%9Fball
+
+1341 Who is the football world champion?
+~ who won the world cup | world cup winner 2026 | soccer world champion | who has won the most world cups | which country won the world cup | which country won the last world cup
+= Spain, 1-0 against Argentina in the 2026 final. Brazil has the most titles with five.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft
+
+1342 How long is a marathon?
+~ marathon distance | half marathon distance | how many miles is a marathon | how many kilometres is a marathon
+= 42.195 kilometres (26.2 miles). A half marathon is exactly half, so a good 21 kilometres (13.1 miles).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marathonlauf
+
+1343 How often are the Olympic Games?
+~ how often are the olympics | olympics every how many years | when were the first modern olympics
+= Summer and Winter Games each take place every four years. The first modern Games were in 1896.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Spiele
+
+1344 Which colours make green?
+~ how do i mix green | what colors make green | mix green
+= Yellow and blue. More yellow makes it lighter, more blue darker.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Farbmischung
+
+1346 When was the First World War?
+~ world war 1 dates | when was ww1 | when did world war one start
+= From 1914 to 1918.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erster_Weltkrieg
+
+1347 How tall is Cologne Cathedral?
+~ cologne cathedral height | how high is the cologne cathedral
+= A good 157 metres (515 ft). The towers were finished in 1880.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6lner_Dom
+
+1348 How long is the Danube?
+~ length of the danube | danube river length | where does the danube end
+= About 2,850 kilometres (1,770 miles). It flows into the Black Sea.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Donau
+
+1349 Who invented the light bulb?
+~ inventor of the light bulb | did edison invent the light bulb
+= Several inventors worked on it, above all Joseph Swan and Thomas Alva Edison. Edison made it famous.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gl%C3%BChlampe
+
+1350 Who wrote Hamlet?
+~ author of hamlet | hamlet writer
+= William Shakespeare, around the year 1600.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamlet
+
+1351 How long is a handball match?
+~ handball game length | how long does a handball game last
+= 60 minutes, two halves of 30.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Handball
+
+1352 How many players are in a handball team?
+~ handball team players | players on a handball team
+= Seven on the court, one of them in goal.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Handball
+
+1353 How many federal states does Germany have?
+~ german states | number of german states | how many states are in germany
+= 16. Three of them are city states: Berlin, Hamburg and Bremen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Land_(Deutschland)
+
+1354 How many bones does the human body have?
+~ number of bones | how many bones do humans have | how many bones does a baby have
+= Adults usually have a little more than 200. Babies have over 300, some grow together later.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Skelett_des_Menschen
+
+1355 What is the longest bone in the body?
+~ longest bone | smallest bone in the body | biggest bone in the body
+= The thigh bone. The smallest is the stirrup bone in the ear.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oberschenkelknochen
+
+1356 What is the largest organ of the human body?
+~ biggest organ | largest human organ | is skin an organ
+= The skin, in adults it measures up to two square metres.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haut
+
+1357 How much blood does a person have?
+~ how many litres of blood | blood in the human body | how much blood is in the body
+= Adults have about 4.5 to 6 litres.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutvolumen
+
+1358 Which blood types are there?
+~ blood groups | blood types | most common blood type | rarest blood type
+= A, B, AB and O, each with a positive or negative Rhesus factor. In Germany A and O are the most common, AB is rare.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/AB0-System
+
+1359 How many seconds are in a day?
+~ seconds in a day | how many minutes are in a day | seconds per day
+= 86,400 seconds, that's 1,440 minutes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tag
+
+1360 When is the next leap year?
+~ leap year | how often is a leap year | why are there leap years | what is a leap year
+= Every four years, the next is 2028. February then has 29 days, because the Earth takes a little longer than 365 days to go round the sun.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schaltjahr
+
+1361 How many time zones are there?
+~ number of time zones | time zones in the world
+= Basically 24, one per hour. Because some countries use half or quarter hours, there are really more.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeitzone
+
+1362 How long does the Earth take to go around the sun?
+~ earth around the sun | earth orbit time | how long is an earth year
+= About 365 days and six hours.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdbahn
+
+1363 How long does the moon take to go around the Earth?
+~ moon orbit time | moon around the earth | how long from full moon to full moon
+= A good 27 days. From full moon to full moon about 29 and a half days pass.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mond
+
+1364 Why are there tides?
+~ high tide and low tide | what causes tides | how long between high and low tide | what causes high tide
+= Mainly the moon pulls the water, and the sun adds to it. High and low water are a good six hours apart.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
+
+1365 How does a rainbow form?
+~ what makes a rainbow | rainbow colours | colors of the rainbow | how is a rainbow made
+= Raindrops bend sunlight and split it into its colours, from red through yellow, green and blue to violet. You see it when the sun is behind you.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
+
+1366 How does a thunderstorm form?
+~ what causes thunder | how does lightning form | what is lightning | why does it thunder
+= Warm, damp air rises quickly and the clouds become electrically charged. Lightning evens out the charge, and the suddenly heated air expands with a bang: that's the thunder.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gewitter
+
+1367 How does snow form?
+~ how is snow made | why do snowflakes have six corners | what is snow made of
+= In cold clouds tiny droplets freeze on specks of dust into ice crystals, which grow into flakes. Almost all have six corners.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnee
+
+1368 Why is the sea salty?
+~ why is the ocean salty | salt in the sea | how much salt is in seawater
+= Rivers have been washing salts out of rock for ages. In the sea only the water evaporates and the salt stays. On average it's about 35 grams per kilo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meerwasser
+
+1369 What is special about the Dead Sea?
+~ dead sea | why do you float in the dead sea | how salty is the dead sea | lowest place on earth
+= It's a lake with about 30 percent salt, so you float on top. Its shore lies more than 420 metres (1,380 ft) below sea level, lower than any other place on land.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Totes_Meer
+
+1370 What is the largest lake in the world?
+~ biggest lake | deepest lake in the world | largest lake
+= The Caspian Sea, even though it's called a sea. The deepest lake is Lake Baikal in Siberia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaspisches_Meer
+
+1371 What is the largest desert in the world?
+~ biggest desert | how big is the sahara | largest desert
+= The Sahara is the largest hot desert, a good nine million square kilometres (3.5 million sq mi). If you count ice deserts, Antarctica is ahead.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sahara
+
+1372 What is the largest island in the world?
+~ biggest island | largest island | who does greenland belong to
+= Greenland, politically it belongs to Denmark. The largest German island is Rügen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gr%C3%B6nland
+
+1373 What is the highest mountain in Europe?
+~ europe's highest mountain | how high is mont blanc | tallest mountain in europe
+= In the Alps it's Mont Blanc at about 4,800 metres (15,750 ft). If you count the Caucasus as Europe, it's Mount Elbrus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mont_Blanc
+
+1374 What is the highest mountain in Africa?
+~ africa's highest mountain | how high is kilimanjaro | tallest mountain in africa
+= Kilimanjaro in Tanzania, at just under 5,900 metres (19,340 ft).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kilimandscharo
+
+1375 What is the highest mountain in Austria?
+~ austria's highest mountain | how high is the grossglockner
+= The Großglockner, at 3,798 metres (12,461 ft).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gro%C3%9Fglockner
+
+1376 What is the highest mountain in Switzerland?
+~ switzerland's highest mountain | how high is the matterhorn
+= The Dufourspitze at 4,634 metres (15,203 ft). The Matterhorn is a little lower at 4,478 metres (14,692 ft).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dufourspitze
+
+1377 What is the longest river in Germany?
+~ germany's longest river | longest river in europe
+= Within Germany it's the Rhine with about 865 kilometres (537 miles). Europe's longest river is the Volga.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rhein
+
+1378 How long is the Elbe?
+~ length of the elbe | where does the elbe start | elbe river length
+= About 1,100 kilometres (680 miles). It rises in the Czech Giant Mountains and flows into the North Sea near Cuxhaven.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elbe
+
+1379 What is the largest country in the world?
+~ biggest country | smallest country in the world | largest country by area
+= By area Russia. The smallest is Vatican City.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vatikanstadt
+
+1380 What is the largest city in Germany?
+~ germany's biggest city | how many people live in berlin | population of berlin | biggest german cities
+= Berlin with about 3.7 million people. After it come Hamburg, Munich and Cologne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Gro%C3%9Fst%C3%A4dte_in_Deutschland
+
+1381 What is the oldest city in Germany?
+~ germany's oldest city | oldest german town
+= Usually Trier is named, founded by the Romans more than 2,000 years ago. Worms, Kempten and Augsburg also make the claim.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trier
+
+1382 How tall is the Berlin TV Tower?
+~ berlin tv tower height | tallest building in germany | fernsehturm height
+= 368 metres (1,207 ft). It's the tallest structure in Germany.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Berliner_Fernsehturm
+
+1383 What is the tallest church in the world?
+~ highest church tower | tallest church tower | how tall is ulm minster | sagrada familia height
+= For a long time it was Ulm Minster at about 161.5 metres (530 ft). By now the Sagrada Família in Barcelona has overtaken it.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia
+
+1384 How long is the Great Wall of China?
+~ great wall of china length | can you see the great wall from the moon | chinese wall
+= With all its sections more than 21,000 kilometres (13,000 miles). You can't see it from the moon, that's a myth.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chinesische_Mauer
+
+1385 Where is the Colosseum?
+~ how old is the colosseum | who built the colosseum | colosseum rome
+= In Rome. It was begun almost 2,000 years ago under Emperor Vespasian and opened in the year 80.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kolosseum
+
+1386 How tall is the Statue of Liberty?
+~ statue of liberty height | where is the statue of liberty | who gave the statue of liberty
+= About 93 metres (305 ft) with its base, the figure alone about 46 metres (151 ft). It was a gift from France to the USA and stands in New York.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Freiheitsstatue
+
+1387 Why is the Tower of Pisa leaning?
+~ leaning tower of pisa | how tall is the tower of pisa | why does the tower of pisa lean
+= The ground beneath it is too soft and gave way during building. It's about 55 metres (180 ft) tall and leans by around four degrees.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa
+
+1388 Who built Neuschwanstein Castle?
+~ neuschwanstein | where is neuschwanstein castle | castle of king ludwig
+= King Ludwig the Second of Bavaria, from 1869. It stands near Füssen in the Allgäu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schloss_Neuschwanstein
+
+1389 Who was the first German chancellor?
+~ first chancellor of germany | who was konrad adenauer
+= Of the Federal Republic it was Konrad Adenauer, from 1949 to 1963.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Konrad_Adenauer
+
+1390 Who was the first female German chancellor?
+~ first woman chancellor | how long was merkel chancellor | who is angela merkel
+= Angela Merkel, from 2005 to 2021.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Angela_Merkel
+
+1391 Since when has there been the euro?
+~ when was the euro introduced | euro introduction | when did the euro start
+= As cash since 1 January 2002, on accounts since 1999. One euro was 1.95583 German marks.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Euro
+
+1392 When was the Federal Republic of Germany founded?
+~ foundation of west germany | when was germany founded
+= 1949. The Basic Law was announced on 23 May, East Germany followed on 7 October 1949.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutschland
+
+1393 When was German reunification?
+~ german reunification date | when was germany reunited | day of german unity meaning
+= On 3 October 1990. That's why this day is a public holiday in Germany.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tag_der_Deutschen_Einheit
+
+1394 When was the French Revolution?
+~ french revolution dates | storming of the bastille | what is bastille day
+= It began in 1789, on 14 July the people of Paris stormed the Bastille. 14 July is still France's national holiday today.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Franz%C3%B6sische_Revolution
+
+1395 Who discovered America?
+~ discovery of america | when did columbus discover america | were the vikings in america
+= Christopher Columbus reached it in 1492. The Vikings had been there about 500 years earlier, and above all people had long been living there.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Christoph_Kolumbus
+
+1396 Who was Albert Einstein?
+~ albert einstein | what did einstein discover | what is e=mc2
+= A physicist from Ulm, known for the theory of relativity and the formula E = mc². He got the Nobel Prize for explaining the photoelectric effect.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
+
+1397 Who was Mozart?
+~ wolfgang amadeus mozart | when did mozart live | what did mozart compose
+= A composer from Salzburg who lived from 1756 to 1791. Well-known works are "The Magic Flute" and "Eine kleine Nachtmusik".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
+
+1398 Who was Beethoven?
+~ ludwig van beethoven | when did beethoven live | was beethoven deaf
+= A composer from Bonn who lived from 1770 to 1827 and became almost deaf. The European anthem comes from his 9th Symphony.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ludwig_van_Beethoven
+
+1399 Who was Goethe?
+~ johann wolfgang von goethe | what did goethe write | when did goethe live
+= The best-known German poet, born in Frankfurt in 1749, died in Weimar in 1832. He wrote "Faust", for example.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe
+
+1400 Who wrote Romeo and Juliet?
+~ author of romeo and juliet | where is romeo and juliet set
+= William Shakespeare. The play is set in Verona in Italy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Romeo_und_Julia
+
+1401 Who wrote The Little Mermaid?
+~ author of the little mermaid | who wrote the ugly duckling | hans christian andersen
+= The Dane Hans Christian Andersen. "The Ugly Duckling" and "The Emperor's New Clothes" are his too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hans_Christian_Andersen
+
+1402 Who were the Brothers Grimm?
+~ brothers grimm | who wrote hansel and gretel | grimm fairy tales | who wrote little red riding hood
+= Jacob and Wilhelm Grimm. They collected fairy tales such as "Little Red Riding Hood" and "Hansel and Gretel" and published them from 1812.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Br%C3%BCder_Grimm
+
+1403 Who wrote Harry Potter?
+~ harry potter author | how many harry potter books are there | when did harry potter come out
+= J. K. Rowling. There are seven books, the first came out in 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Harry_Potter
+
+1404 Who wrote Pippi Longstocking?
+~ pippi longstocking author | astrid lindgren
+= The Swede Astrid Lindgren. "Emil of Lönneberga", "Ronia, the Robber's Daughter" and "The Children of Noisy Village" are hers too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Astrid_Lindgren
+
+1405 Who painted the Sistine Chapel?
+~ sistine chapel painter | where is the sistine chapel | michelangelo ceiling
+= The famous ceiling is by Michelangelo. The chapel is in the Vatican, and the Pope is elected there too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sixtinische_Kapelle
+
+1406 Who painted The Starry Night?
+~ starry night painter | who was van gogh | who painted the sunflowers
+= Vincent van Gogh from the Netherlands, in 1889. The "Sunflowers" are his too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vincent_van_Gogh
+
+1407 Who invented the internet?
+~ inventor of the internet | when was the internet invented | who invented the world wide web
+= It has grown since 1969 out of the Arpanet in the USA. Tim Berners-Lee developed the World Wide Web with its pages in Geneva from 1989.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Internets
+
+1408 Who invented the bicycle?
+~ inventor of the bicycle | who invented the bike | when was the bike invented
+= Karl Drais built the running machine in 1817, its forerunner. Pedals only came later.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrrad
+
+1409 Who invented the aeroplane?
+~ who invented the airplane | first flight | who were the wright brothers | inventor of the plane | who built the first airplane | who built the first plane
+= The Wright brothers managed the first controlled powered flight in 1903. Otto Lilienthal flew earlier with gliders.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Br%C3%BCder_Wright
+
+1410 Who invented the computer?
+~ inventor of the computer | who built the first computer | first computer
+= Konrad Zuse built the first working programmable computer, the Z3, in Berlin in 1941.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zuse_Z3
+
+1411 Who invented jeans?
+~ inventor of jeans | when were jeans invented | who was levi strauss
+= Levi Strauss and the tailor Jacob Davis. Their trousers with rivets got the patent in 1873.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jeans
+
+1412 Who invented the zip?
+~ who invented the zipper | inventor of the zipper
+= Several inventors worked on it. Gideon Sundbäck developed the modern zip around 1913.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rei%C3%9Fverschluss
+
+1413 Who brought the potato to Europe?
+~ where do potatoes come from | origin of the potato | when did potatoes come to europe
+= Spanish seafarers in the 16th century. It comes from the Andes in South America.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
+
+1414 Where does the doner kebab come from?
+~ origin of the doner kebab | who invented the doner | is doner from berlin
+= The meat on the turning spit comes from Turkey. As a snack in bread it became known in Berlin from the 1970s.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/D%C3%B6ner_Kebab
+
+1415 Where does pizza come from?
+~ origin of pizza | who invented pizza | why is it called margherita
+= From Naples in Italy. The Margherita is said to be named after Queen Margherita, with the colours of the Italian flag.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pizza
+
+1416 What is the smallest mammal?
+~ smallest mammal in the world | smallest animal
+= The Etruscan shrew is the lightest, at about two grams. The shortest is the bumblebee bat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Etruskerspitzmaus
+
+1417 What is the largest bird in the world?
+~ biggest bird | how tall is an ostrich | how fast is an ostrich | can ostriches fly
+= The ostrich, it grows up to 2.5 metres (8 ft) tall and more. It can't fly, but it runs at about 70 km/h (43 mph).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Afrikanischer_Strau%C3%9F
+
+1418 What is the smallest bird in the world?
+~ smallest bird | tiniest bird
+= The bee hummingbird from Cuba, about six centimetres (2.4 in) long.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienenelfe
+
+1419 How tall is a giraffe?
+~ giraffe height | tallest animal | how many neck bones does a giraffe have
+= Up to six metres (20 ft), no animal is taller. Despite its long neck it has only seven neck bones, like almost all mammals.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Giraffen
+
+1420 How many legs does a spider have?
+~ spider legs | is a spider an insect | how many legs does an insect have
+= Eight. Insects have six, so a spider isn't an insect.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spinnentiere
+
+1421 How many legs does a millipede have?
+~ millipede legs | does a millipede have a thousand legs | centipede legs
+= Most have far fewer than a thousand, often under 100 to a few hundred. One species from Australia manages more than 1,300, though.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eumillipes_persephone
+
+1422 How many hearts does an octopus have?
+~ octopus hearts | how many arms does an octopus have | what colour is octopus blood
+= Three. It also has eight arms and blue blood.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kraken
+
+1423 How long do cats sleep?
+~ how much does a cat sleep | cat sleeps a lot | my cat sleeps all day | how many hours do cats sleep
+= About 12 to 16 hours a day, older cats and kittens often more.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+1424 How old do turtles get?
+~ how old do tortoises get | tortoise lifespan | oldest tortoise
+= Many live 50 years and more, giant tortoises even well over 100. The tortoise Jonathan on St Helena hatched around 1832.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jonathan_(Schildkr%C3%B6te)
+
+1425 How long does a bee live?
+~ bee lifespan | how long does a queen bee live
+= In summer only a few weeks, winter bees several months, a queen a few years.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Westliche_Honigbiene
+
+1426 How long does a fly live?
+~ fly lifespan | housefly lifespan
+= A housefly usually lives just a few weeks.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stubenfliege
+
+1427 Why do cats purr?
+~ cat purring | why does my cat purr | what does purring mean
+= Mostly because they feel good. But they also purr to calm themselves, for example when afraid or in pain.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnurren
+
+1428 Which birds migrate in winter?
+~ migratory birds | which birds fly south | where do birds go in winter
+= Swallows, storks, cuckoos and nightingales, for example. They often spend the winter in Africa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zugvogel
+
+1429 What do hedgehogs do in winter?
+~ hedgehog hibernation | which animals hibernate | when do hedgehogs hibernate
+= They hibernate, usually from about November to March or April. Bats, marmots and dormice do so too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Winterschlaf
+
+1430 What is air made of?
+~ composition of air | how much oxygen is in the air | what does air consist of
+= About 78 percent nitrogen and 21 percent oxygen. The rest is argon and traces of other gases such as CO2.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luft
+
+1431 What is H2O?
+~ what does h2o mean | chemical formula of water | what is water made of
+= Water. Each particle consists of two hydrogen atoms and one oxygen atom.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasser
+
+1432 What is CO2?
+~ carbon dioxide | what does co2 mean | where does co2 come from
+= Carbon dioxide, a colourless gas. It forms when we breathe and when oil, gas and coal burn, and it heats up the Earth.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffdioxid
+
+1433 What is the hardest material in nature?
+~ hardest material | how hard is a diamond | what is a diamond made of
+= Diamond, it has the highest hardness of 10 on the Mohs scale. It's made of pure carbon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diamant
+
+1434 What is pi?
+~ value of pi | pi number | what does pi mean
+= The circle number, about 3.14159. It says how often a circle's diameter fits into its circumference.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreiszahl
+
+1435 How do I calculate the area of a circle?
+~ area of a circle | circumference of a circle | circle formula
+= Radius times radius times 3.14. You get the circumference with diameter times 3.14.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreis
+
+1436 What is a prime number?
+~ prime numbers | is 1 a prime number | list of prime numbers
+= A number that can only be divided by 1 and itself, for example 2, 3, 5, 7, 11, 13, 17 and 19. The 1 doesn't count.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Primzahl
+
+1437 How many zeros are in a million?
+~ zeros in a million | zeros in a billion | how many zeros does a billion have | how many millions are in a billion
+= A million has 6 zeros, a billion 9 and a trillion 12. So a billion is a thousand million.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zahlennamen
+
+1438 How do Roman numerals work?
+~ roman numerals | read roman numbers | what is 2026 in roman numerals | roman number for 50
+= I is 1, V is 5, X is 10, L is 50, C is 100, D is 500 and M is 1,000. A smaller number in front is subtracted: IV is 4. The year 2026 is written MMXXVI.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/R%C3%B6mische_Zahlschrift
+
+1439 How many rings are in the Olympic symbol?
+~ olympic rings | olympic rings colours | what do the olympic rings mean
+= Five, in blue, yellow, black, green and red. They stand for the united continents.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Ringe
+
+1440 How many squares does a chessboard have?
+~ chessboard squares | how many chess pieces are there | how many pawns in chess
+= 64, alternating light and dark. Each player has 16 pieces, eight of them pawns.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schach
+
+1441 How long is a basketball game?
+~ basketball game length | how many players in a basketball team | how high is a basketball hoop
+= Four times 10 minutes, in the NBA four times 12. Five players per team are on the court, and the hoop hangs at 3.05 metres (10 ft).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Basketball
+
+1442 How many players are in a volleyball team?
+~ volleyball players | how many points in a volleyball set | volleyball rules
+= Six on the court, two in beach volleyball. A set goes to 25 points with a two-point lead.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Volleyball
+
+1443 How long is an ice hockey game?
+~ hockey game length | how many players on a hockey team | ice hockey periods
+= Three times 20 minutes. Five skaters and a goalkeeper per team are on the ice.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eishockey
+
+1444 How does scoring work in tennis?
+~ tennis scoring | how do you count in tennis | what is deuce | how many games in a set
+= 15, 30, 40, game. 40 all is called deuce, then you need two points in a row. Whoever has six games with a lead of two wins the set.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tennis
+
+1445 What is offside in football?
+~ offside rule | explain offside | what does offside mean | offside in soccer
+= A player is offside if they're closer to the opponent's goal than both the ball and the second-last opponent when the ball is played. It doesn't apply in your own half or at a throw-in.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Abseitsregel
+
+1446 How often has Germany won the World Cup?
+~ germany world cup titles | german world cup wins | when did germany win the world cup
+= Four times: 1954, 1974, 1990 and 2014.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft
+
+1448 What does FYI mean?
+~ fyi | what does asap mean | asap meaning | fyi meaning
+= "For your information". ASAP means "as soon as possible".
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/FYI
+
+1449 What is the greenhouse effect?
+~ greenhouse effect | climate change explained | why is the earth getting warmer | what is climate change
+= Gases such as CO2 let sunlight in but hold heat back. Without them the Earth would be icy. Because people give off far more of them, it keeps getting warmer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Treibhauseffekt
+
+1450 What is the ozone layer?
+~ ozone layer | ozone hole | what does the ozone layer do
+= A layer about 15 to 30 kilometres (9 to 19 miles) up that protects us from harmful UV light. Since CFCs were banned worldwide, it has been slowly recovering.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ozonschicht
+
+1451 What is a full moon?
+~ full moon meaning | why is there a full moon | is the moon waxing or waning | moon phases
+= The Earth is then between the sun and the moon, and we see the whole lit side. In the northern half of the world, the moon is growing when its right side is bright.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mondphase
+
+1452 What is a solar eclipse?
+~ solar eclipse | what is a lunar eclipse | eclipse of the sun
+= The moon moves between the sun and the Earth and covers the sun. In a lunar eclipse the Earth's shadow falls on the moon. Never look at the sun without eclipse glasses.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonnenfinsternis
+
+1453 What is a shooting star?
+~ shooting stars | perseids | when can i see shooting stars | what is a meteor
+= A speck of dust from space that burns up in the atmosphere. You see many every year around 12 August, those are the Perseids.
+> Watch the shooting stars | y08-12
+# Wikipedia | https://de.wikipedia.org/wiki/Perseiden
+
+1454 Which planet is the largest?
+~ biggest planet | smallest planet | how big is jupiter
+= Jupiter, its diameter is about eleven times that of the Earth. The smallest is Mercury.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jupiter_(Planet)
+
+1455 What is the Milky Way?
+~ milky way | our galaxy | how many stars are there in the milky way
+= Our galaxy with at least 100 billion stars, one of which is the sun. In the sky you see it as a bright band.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milchstra%C3%9Fe
+
+1456 How old is the universe?
+~ age of the universe | when was the big bang
+= About 13.8 billion years. That's how long ago the Big Bang was.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Universum
+
+1457 When did the dinosaurs die out?
+~ dinosaur extinction | why did the dinosaurs die out | what killed the dinosaurs
+= About 66 million years ago, probably mainly because of a huge asteroid. Birds descend from them.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dinosaurier
+
+1458 How long have humans existed?
+~ age of mankind | how old is humanity | where do humans come from
+= Modern humans have existed for about 300,000 years, the oldest finds come from Africa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mensch
+
+1459 Who was the oldest person in the world?
+~ oldest person ever | oldest human | how old was the oldest person
+= Jeanne Calment from France, she lived to be 122.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jeanne_Calment
+
+1460 Who was the tallest person in the world?
+~ tallest man ever | tallest human | how tall was the tallest man
+= Robert Wadlow from the USA, at 2.72 metres (8 ft 11 in).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Robert_Wadlow
+
+1461 How many languages are there?
+~ number of languages | most spoken language | languages in the world
+= About 7,000. English is the most spoken, by native speakers Chinese is ahead.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sprache
+
+1462 How many letters are in the alphabet?
+~ letters in the alphabet | what are the vowels | how many vowels are there
+= 26. The vowels are A, E, I, O and U. German adds Ä, Ö, Ü and ß.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutsches_Alphabet
+
+1463 Which religion has the most followers?
+~ largest religion | biggest religion in the world | world religions | how many world religions are there
+= Christianity with over two billion, then Islam. Hinduism, Buddhism and Judaism are usually counted as world religions too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weltreligion
+
+1464 What do people celebrate at Christmas?
+~ meaning of christmas | why do we celebrate christmas | what is christmas
+= Christians celebrate the birth of Jesus. For many today it's above all a festival with family, a tree and presents.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachten
+
+1465 What do people celebrate at Easter?
+~ meaning of easter | why do we celebrate easter | why does the date of easter change | what is easter
+= Christians celebrate that Jesus rose from the dead. Easter falls on the first Sunday after the first full moon in spring, so the date changes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ostern
+
+1466 What do people celebrate at Pentecost?
+~ meaning of pentecost | what is whitsun | what is pentecost
+= Christians celebrate the Holy Spirit coming to the disciples. It's the 50th day of the Easter season. Ascension Day, ten days earlier, is about Jesus returning to God.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pfingsten
+
+1467 What do people celebrate on St Nicholas Day?
+~ who was saint nicholas | meaning of saint nicholas day | st nicholas boots
+= They remember Bishop Nicholas of Myra, who helped the poor and children. In Germany children put their boots outside the door on the evening of 5 December.
+> Fill the boots for St Nicholas | y12-05
+# Wikipedia | https://de.wikipedia.org/wiki/Nikolaustag
+
+1468 What is Ramadan?
+~ meaning of ramadan | how long is ramadan | what do muslims do in ramadan
+= The month of fasting for Muslims: for 29 or 30 days they eat and drink nothing between dawn and sunset. At the end comes Eid al-Fitr.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ramadan
+
+1469 What is Halloween?
+~ meaning of halloween | where does halloween come from | why do we celebrate halloween
+= The evening before All Saints' Day, 31 October. The custom comes from Ireland and grew big in the USA. Children go from house to house in costume.
+> Buy sweets for Halloween | y10-28
+# Wikipedia | https://de.wikipedia.org/wiki/Halloween
+
+1470 Why do we have April Fools' Day?
+~ april fools origin | april fools day | where does april fools come from
+= Nobody knows exactly where the custom comes from. For centuries people have been fooling others with made-up stories on 1 April.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aprilscherz
+
+1471 Where does Mother's Day come from?
+~ origin of mother's day | who invented mother's day
+= From the USA, where Anna Marie Jarvis campaigned for it. In Germany it has existed since 1922 or 1923, on the second Sunday in May.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Muttertag
+
+1472 What does LOL mean?
+~ lol | what does omg mean | what does brb mean | lol meaning
+= "Laughing out loud". OMG means "oh my God", BRB "be right back".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lol
+
+1473 How far away is Mars?
+~ distance to mars | why is mars red | mars distance
+= It changes all the time, because both planets circle the sun. On average it's 228 million kilometres (142 million miles) from the sun. It's red because its dust contains iron oxide, so rust.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mars_(Planet)
+
+1474 Who is the German chancellor?
+~ chancellor of germany | who is chancellor | current german chancellor
+= Friedrich Merz, since 6 May 2025 (as of December 2026).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bundeskanzler_(Deutschland)
+
+1475 Who is the German president?
+~ president of germany | federal president | current german president
+= Frank-Walter Steinmeier, since 2017 (as of December 2026). His second term ends in March 2027.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bundespr%C3%A4sident_(Deutschland)
+
+1476 Who is the Pope?
+~ name of the pope | current pope | what is the pope's name | where is the pope from
+= Leo the Fourteenth, since 8 May 2025. His name is Robert Prevost and he comes from the USA.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Papst
+
+1477 How often is the Bundestag elected?
+~ next german election | german federal election | when is the next german election
+= Normally every four years. The last election was on 23 February 2025, the next regular one is in early 2029.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bundestagswahl
+
+1478 What are the first and second vote in Germany?
+~ german first vote second vote | german voting system | which vote is more important in germany
+= With the first vote you choose a person from your constituency, with the second a party. The second vote decides how many seats a party gets, so it matters more.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bundestagswahlrecht
+
+1479 What is the five percent threshold?
+~ five percent hurdle | 5 percent rule bundestag
+= A party only gets into the Bundestag if it wins at least five percent of the second votes. This keeps too many small parties from sitting in it.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sperrklausel
+
+1480 How many countries are in the EU?
+~ eu member states | number of eu countries | eu countries | is the uk in the eu
+= 27. The United Kingdom left in 2020.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union
+
+1481 What does NATO mean?
+~ what is nato | how many countries are in nato | nato members
+= North Atlantic Treaty Organization, a defence alliance of Europe and North America with 32 members.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/NATO
+
+1482 What is the UN?
+~ united nations | how many countries are in the un | where is the un headquarters
+= The United Nations: 193 states work together there for peace and human rights. The headquarters is in New York.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vereinte_Nationen
+
+1483 What is inflation?
+~ inflation explained | what does inflation mean | why is everything getting more expensive
+= Prices rise in general and you get less for your money. In the eurozone about two percent a year counts as stable.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Inflation
+
+1484 What is GDP?
+~ gross domestic product | what does gdp mean | gdp explained
+= Gross domestic product: the value of all goods and services a country produces in a year.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bruttoinlandsprodukt
+
+1485 What is a share?
+~ what is a stock | shares explained | what is a dividend | how do stocks work
+= A small part of a company. If it does well the value can rise, and some pay you part of the profit, the dividend. But the value can also fall sharply.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aktie
+
+1486 What is an ETF?
+~ etf explained | what does etf mean | how does an etf work
+= A fund that copies a stock index such as the DAX, so it holds many shares at once. That spreads the risk, but the value can still fall.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/B%C3%B6rsengehandelter_Fonds
+
+1487 What is the difference between gross and net?
+~ gross and net | gross vs net pay | what does net mean | what does gross salary mean
+= Gross is the full amount, net is what's left. On wages, taxes and social contributions are taken off.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nettoentgelt
+
+1489 What does quantity mean?
+~ quantity meaning | quality or quantity | difference between quality and quantity
+= The amount. Quality, on the other hand, means how good something is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quantit%C3%A4t
+
+1490 What is an adjective?
+~ adjective | what is a noun | what is a verb | adjective noun verb
+= A describing word: it says what something is like, for example "fast" or "blue". A noun names something ("dog"), a verb says what happens ("run").
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Adjektiv
+
+1501 What does PS mean for cars?
+~ horsepower to kilowatt | how many kw is one ps | what is horsepower | 100 ps in kw
+= Metric horsepower, the power of the engine. 1 PS is 0.735 kilowatts, so 100 PS is about 74 kilowatts.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pferdest%C3%A4rke
+
+1502 What does P.S. mean at the end of a letter?
+~ ps in a letter | postscript meaning | what does ps stand for
+= "Postscript": something you thought of after signing.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Postskriptum
+
+1503 What does feng shui mean?
+~ feng shui | feng shui explained | what is feng shui
+= A teaching from China on arranging rooms so that you feel good in them. Literally it means "wind and water".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feng_Shui
+
+1504 What star sign am I?
+~ zodiac signs | star signs | zodiac dates | what is my star sign | horoscope signs
+= Aries from 21/3, Taurus 21/4, Gemini 21/5, Cancer 22/6, Leo 23/7, Virgo 24/8, Libra 24/9, Scorpio 24/10, Sagittarius 23/11, Capricorn 22/12, Aquarius 21/1, Pisces 20/2 (day/month). It can shift by a day.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tierkreiszeichen
+
+1505 Which wedding anniversaries are there?
+~ wedding anniversary names | silver wedding years | golden wedding years | 25 years married | 50 years married
+= The most important: 25 years silver, 50 gold, 60 diamond. In Germany 10 years are the rose wedding, 65 iron, and five years wood.
+> Celebrate our wedding anniversary | l14
+# Wikipedia | https://de.wikipedia.org/wiki/Hochzeitstag
+
+1506 What do the colours of roses mean?
+~ rose colour meaning | red roses meaning | yellow roses meaning | white roses meaning
+= Red stands for love, pink for affection and thanks, white for loyalty and innocence, yellow often for friendship.
+> Buy flowers | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Blumensprache
+
+1507 Which colours make brown?
+~ mix brown | what colors make brown | how do i mix brown | how do i mix purple
+= Brown comes from orange with a little black or blue. You mix purple from red and blue, orange from red and yellow.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Braun
+
+1508 What are the primary colours?
+~ primary colors | basic colours | three primary colours
+= In a paint box yellow, red and blue, in printing yellow, magenta and cyan. On a screen red, green and blue are mixed.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grundfarbe
+
+1509 What senses does a human have?
+~ five senses | how many senses are there | name the five senses
+= Sight, hearing, smell, taste and touch. There's also the sense of balance, for example.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sinn_(Wahrnehmung)
+
+1510 What precious metals are there?
+~ precious metals | what does 585 gold mean | what does 925 silver mean | 14 carat gold
+= Above all gold, silver and platinum. The number in jewellery is the share in thousandths: 585 means 58.5 percent gold (14 carat), 925 means 92.5 percent silver.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feingehalt
+
+1511 What is amber?
+~ amber stone | how do i recognise real amber | is my amber real
+= Hardened tree resin, many millions of years old. You often find it on the Baltic Sea. Real amber is light and floats in very salty water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bernstein
+
+1512 What is the tallest tree in the world?
+~ highest tree | tallest tree | hyperion tree
+= A coast redwood in California called "Hyperion", at about 116 metres (380 ft).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hyperion_(Baum)
+
+1513 How deep can a human dive?
+~ diving record | how deep can you dive | free diving depth
+= Without equipment professionals on a sled manage more than 200 metres (656 ft). Recreational divers with a tank usually stay above 40 metres (130 ft). Never try it alone.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Apnoetauchen
+
+1514 Where does it rain the most?
+~ rainiest place on earth | wettest place in the world | most rain in the world
+= In Mawsynram and Cherrapunji in India about 12 metres (39 ft) of rain fall per year. One millimetre of rain is one litre on every square metre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mawsynram
+
+1515 At what wind speed is it a storm?
+~ when is it a storm | beaufort scale | wind force storm | when is it a hurricane force wind
+= From force 9, that's 75 km/h (47 mph). Hurricane force starts at 12, so from 118 km/h (73 mph).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Beaufortskala
+
+1516 How does a volcano form?
+~ volcano explained | what is lava | difference between magma and lava | highest volcano in europe
+= Molten rock rises from inside the Earth and breaks through. Underground it's called magma, outside lava. Europe's highest active volcano is Etna on Sicily.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vulkan
+
+1517 What is a tsunami?
+~ tsunami explained | what causes a tsunami | what to do in a tsunami
+= A giant sea wave, usually after an undersea earthquake. If the sea suddenly pulls far back, run to high ground at once.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tsunami
+
+1518 Who was Cleopatra?
+~ cleopatra | when did cleopatra live
+= The last queen of ancient Egypt, she died in 30 BC.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kleopatra_VII.
+
+1519 Who was Julius Caesar?
+~ julius caesar | when was caesar murdered | ides of march
+= A Roman general and politician. He was murdered on the Ides of March, 15 March 44 BC. The German word "Kaiser" comes from his name.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gaius_Iulius_Caesar
+
+1520 Who was Napoleon?
+~ napoleon bonaparte | where did napoleon die | battle of waterloo
+= A French general and emperor, born on Corsica. He lost at Waterloo in 1815 and died on the island of St Helena in 1821.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Napoleon_Bonaparte
+
+1521 Who was Martin Luther?
+~ martin luther | what is the reformation | 95 theses
+= A monk and professor from Wittenberg. His 95 theses of 1517 started the Reformation, and the Protestant church grew out of it.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin_Luther
+
+1522 Who was Anne Frank?
+~ anne frank | anne frank diary | where did anne frank hide
+= A Jewish girl from Frankfurt. She hid from the Nazis with her family in Amsterdam and wrote her diary there. She died in the Bergen-Belsen camp in 1945.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anne_Frank
+
+1523 Who was Martin Luther King?
+~ martin luther king | i have a dream speech | when was martin luther king killed
+= A pastor from the USA who fought peacefully for equal rights for Black people. He gave the speech "I Have a Dream" in 1963 and was murdered in 1968.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin_Luther_King
+
+1524 Who was Nelson Mandela?
+~ nelson mandela | how long was mandela in prison
+= He fought against apartheid in South Africa, spent 27 years in prison for it and became the country's first Black president in 1994.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nelson_Mandela
+
+1525 Who was Marie Curie?
+~ marie curie | what did marie curie discover | first woman nobel prize
+= A scientist from Poland. She discovered polonium and radium and was the first woman to win a Nobel Prize, later even a second one.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marie_Curie
+
+1526 Who was Leonardo da Vinci?
+~ leonardo da vinci | who painted the last supper | when did leonardo da vinci live
+= A painter, researcher and inventor from Italy who lived from 1452 to 1519. The "Mona Lisa" and "The Last Supper" are his.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leonardo_da_Vinci
+
+1527 Who was Picasso?
+~ pablo picasso | who painted guernica | famous picasso paintings
+= A painter from Spain who mostly lived in France. "Guernica" and his dove of peace are well known.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pablo_Picasso
+
+1528 Who was Bach?
+~ johann sebastian bach | when did bach live | who wrote the christmas oratorio
+= A composer from Eisenach who lived from 1685 to 1750 and worked in Leipzig for a long time. The Christmas Oratorio is his.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Johann_Sebastian_Bach
+
+1529 Who wrote Silent Night?
+~ silent night origin | silent night composer | where does silent night come from
+= The words are by Joseph Mohr, the music by Franz Xaver Gruber. It was first heard at Christmas 1818 in Oberndorf near Salzburg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stille_Nacht,_heilige_Nacht
+
+1530 Who sang Last Christmas?
+~ last christmas singer | last christmas wham | when did last christmas come out
+= Wham!, the duo with George Michael, in 1984.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Last_Christmas
+
+1531 Which film has won the most Oscars?
+~ most oscars | movie with the most oscars | how many oscars did titanic win
+= Three films share the record with eleven Oscars: "Ben-Hur", "Titanic" and "The Lord of the Rings: The Return of the King".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oscar
+
+1532 What are the names of the seven dwarfs?
+~ seven dwarfs names | snow white dwarfs | name the seven dwarfs
+= In the fairy tale they have no names. At Disney they're Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy and Dopey.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schneewittchen_und_die_sieben_Zwerge_(1937)
+
+1533 What are the names of the Three Wise Men?
+~ three wise men names | three kings | what does c+m+b mean
+= Caspar, Melchior and Balthasar. The letters C+M+B on the door stand for "Christus mansionem benedicat": may Christ bless this house.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sternsinger
+
+1534 Which instruments belong to an orchestra?
+~ orchestra instruments | instruments in an orchestra | string instruments
+= Strings such as violins and cellos, woodwind such as flute and clarinet, brass such as trumpet and horn, plus percussion such as timpani.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orchester
+
+1535 How many keys does a piano have?
+~ piano keys | how many strings does a guitar have | how many strings does a violin have
+= 88: 52 white and 36 black. A guitar usually has six strings, a violin four.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klavier
+
+1537 What does c/o mean in an address?
+~ c/o meaning | care of meaning | how do i use c/o
+= "Care of". You write it when someone gets mail at another person's address, for example "c/o Miller".
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/c/o
+
+1538 Why do leaves fall in autumn?
+~ why do trees lose their leaves | why do leaves turn yellow | why do leaves change colour in fall
+= In winter hardly any water comes from the frozen ground, and without leaves the tree loses less. Before that it draws back the green, so you see yellow and red.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laubfall
+
+1539 How old can a tree get?
+~ oldest tree in the world | how old do oaks get | how do i tell the age of a tree
+= Oaks several hundred years, some pines in California over 4,800 years. On a felled tree you count the rings.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Langlebige_Kiefer
+
+1540 How hot can it get on Earth?
+~ hottest temperature ever | coldest temperature ever | hottest place on earth | coldest place on earth
+= The highest measured value is 56.7 °C (134 °F) in Death Valley in the USA, the lowest minus 89.2 °C (minus 128.6 °F) in Antarctica.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Temperaturextrema
+
+1541 How strong can an earthquake be?
+~ strongest earthquake | richter scale | biggest earthquake ever
+= The strongest one measured was 9.5 in Chile in 1960. One step more means about 32 times as much energy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdbeben_von_Valdivia_1960
+
+1542 What are the names of Santa's reindeer?
+~ santa's reindeer | reindeer names | rudolph reindeer
+= Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner and Blitzen. Rudolph with the red nose came later.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsmann
+
+1543 How many people live in Hamburg?
+~ population of hamburg | how big is hamburg
+= Just under 1.9 million. That makes it Germany's second-largest city.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamburg
+
+1544 How many people live in Munich?
+~ population of munich | how big is munich
+= About 1.5 million. Munich is the capital of Bavaria and Germany's third-largest city.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/M%C3%BCnchen
+
+1545 How many people live in Cologne?
+~ population of cologne | how big is cologne
+= A good million. Cologne is the largest city in North Rhine-Westphalia and Germany's fourth-largest.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6ln
+
+1546 How many people live in Vienna?
+~ population of vienna | how big is vienna
+= A good two million. Vienna is Austria's capital and largest city.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wien
+
+1547 What is the largest city in Switzerland?
+~ switzerland's biggest city | is zurich the capital of switzerland
+= Zurich with a good 400,000 people. But the federal city with government and parliament is Bern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Z%C3%BCrich
+
+1548 What is the largest city in the world?
+~ biggest city in the world | most populated city | how many people live in tokyo
+= Tokyo is often named, about 37 million people live there. If you count cities that have grown together, Guangzhou with Shenzhen in China leads with almost 70 million.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Metropolregionen_der_Welt
+
+1549 Where is the Reeperbahn?
+~ what to do in hamburg | hamburg sights | visit hamburg | things to do in hamburg
+= In Hamburg, in the St. Pauli district. Also worth seeing: the harbour, the Speicherstadt, Miniatur Wunderland and the Elbphilharmonie.
+> Plan a trip to Hamburg | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Hamburg
+
+1550 What can I do in Berlin?
+~ things to do in Berlin | berlin sights | visit berlin | what should i see in Berlin | berlin tips | what is there to see in Berlin
+= Brandenburg Gate, Reichstag with its dome, Museum Island, East Side Gallery and TV Tower. For the Reichstag dome you have to register beforehand, entry is free.
+> Register for the Reichstag dome | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Berlin
+
+1551 What can I do in Munich?
+~ things to do in Munich | munich sights | visit munich | what should i see in Munich | munich tips | what is there to see in Munich
+= Marienplatz with its chiming clock, Viktualienmarkt, English Garden, Frauenkirche, Deutsches Museum and Olympic Park.
+> Plan a trip to Munich | i14
+# Wikipedia | https://de.wikipedia.org/wiki/M%C3%BCnchen
+
+1552 What can I do in Cologne?
+~ things to do in Cologne | cologne sights | visit cologne | what should i see in Cologne | cologne tips | what is there to see in Cologne
+= Climb the cathedral, cross the Hohenzollern Bridge with its love locks, visit the chocolate museum and sit by the Rhine in the old town.
+> Plan a trip to Cologne | i14
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6ln
+
+1553 What can I do in Dresden?
+~ things to do in Dresden | dresden sights | visit dresden | what should i see in Dresden | dresden tips | what is there to see in Dresden
+= Frauenkirche, Zwinger, Semperoper, Royal Palace with the Green Vault and the meadows by the Elbe. Saxon Switzerland is close by.
+> Plan a trip to Dresden | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Dresden
+
+1554 What can I do in Vienna?
+~ things to do in Vienna | vienna sights | visit vienna | what should i see in Vienna | vienna tips | what is there to see in Vienna
+= St Stephen's Cathedral, Schönbrunn Palace, Hofburg, Prater with its giant wheel and Naschmarkt. And a slice of Sachertorte in a coffee house belongs to it.
+> Plan a trip to Vienna | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Wien
+
+1555 What can I do in Paris?
+~ things to do in Paris | paris sights | visit paris | what should i see in Paris | paris tips | what is there to see in Paris
+= Eiffel Tower, Louvre, Notre-Dame, Arc de Triomphe and Montmartre with Sacré-Cœur. Best book tickets for the Eiffel Tower and the Louvre online beforehand.
+> Book tickets for Paris | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Paris
+
+1556 What can I do in Rome?
+~ things to do in Rome | rome sights | visit rome | what should i see in Rome | rome tips | what is there to see in Rome
+= Colosseum, Roman Forum, Trevi Fountain, Pantheon, Spanish Steps and St Peter's Basilica. Better book tickets for the Colosseum and the Vatican Museums beforehand.
+> Book tickets for Rome | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Rom
+
+1557 What can I do in London?
+~ things to do in London | london sights | visit london | what should i see in London | london tips | what is there to see in London
+= Big Ben, the Tower and Tower Bridge, Buckingham Palace, London Eye and the British Museum, which is free.
+> Plan a trip to London | l28
+# Wikipedia | https://de.wikipedia.org/wiki/London
+
+1558 What can I do in Barcelona?
+~ things to do in Barcelona | barcelona sights | visit barcelona | what should i see in Barcelona | barcelona tips | what is there to see in Barcelona
+= Sagrada Família, Park Güell, the Ramblas, the Gothic Quarter and the city beach. Book tickets for Sagrada Família and Park Güell beforehand.
+> Book tickets for Barcelona | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Barcelona
+
+1559 What can I do in Athens?
+~ things to do in Athens | athens sights | visit athens | what should i see in Athens | athens tips | what is there to see in Athens
+= The Acropolis with the Parthenon, the Acropolis Museum, the old town of Plaka, the ancient Agora and Mount Lycabettus with its view over the city.
+> Plan a trip to Athens | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Athen
+
+1560 What can I do in Istanbul?
+~ things to do in Istanbul | istanbul sights | visit istanbul | what should i see in Istanbul | istanbul tips | what is there to see in Istanbul
+= Hagia Sophia, Blue Mosque, Topkapi Palace, Grand Bazaar and a boat trip on the Bosphorus.
+> Plan a trip to Istanbul | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Istanbul
+
+1561 What can I do in Amsterdam?
+~ things to do in Amsterdam | amsterdam sights | visit amsterdam | what should i see in Amsterdam | amsterdam tips | what is there to see in Amsterdam
+= A canal cruise, Rijksmuseum, Van Gogh Museum, Anne Frank House and Vondelpark. Tickets for the Anne Frank House are only sold online and in advance.
+> Book tickets for Amsterdam | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Amsterdam
+
+1562 What can I do in New York?
+~ things to do in New York | new york sights | visit new york | what should i see in New York | new york tips | what is there to see in New York
+= Statue of Liberty, Central Park, Times Square, Empire State Building and Brooklyn Bridge. If you're travelling from Europe, think of the ESTA entry permit in time.
+> Apply for ESTA | l28
+# Wikipedia | https://de.wikipedia.org/wiki/New_York_City
+
+1563 Where is Majorca?
+~ mallorca | where is mallorca | which country does mallorca belong to | capital of mallorca
+= In the Mediterranean. It's the largest of the Balearic Islands and belongs to Spain, the capital is Palma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mallorca
+
+1564 Which Canary Islands are there?
+~ canary islands | names of the canary islands | where are the canary islands
+= Tenerife, Fuerteventura, Gran Canaria, Lanzarote, La Palma, La Gomera, El Hierro and La Graciosa. They lie off Africa and belong to Spain.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kanarische_Inseln
+
+1565 Which Greek islands are there?
+~ greek islands | largest greek island | how many greek islands are there
+= The largest is Crete, followed by Euboea, Lesbos and Rhodes. Corfu, Kos, Santorini and Mykonos are popular too. In all there are several thousand.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_griechischer_Inseln
+
+1566 Which North Sea islands are there in Germany?
+~ german north sea islands | north sea islands | where is sylt
+= East Frisia has Borkum, Juist, Norderney, Baltrum, Langeoog, Spiekeroog and Wangerooge. In North Frisia are Sylt, Föhr and Amrum, and far out Heligoland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ostfriesische_Inseln
+
+1567 Which Baltic Sea islands are there in Germany?
+~ german baltic islands | baltic sea islands | where is usedom
+= Rügen, Usedom, Fehmarn, Hiddensee and Poel. Rügen is the largest.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_deutscher_Inseln
+
+1568 Which countries border Germany?
+~ germany's neighbours | neighbouring countries of germany | how many countries border germany
+= Nine: Denmark, Poland, Czechia, Austria, Switzerland, France, Luxembourg, Belgium and the Netherlands.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutschland
+
+1569 Which countries are on the Mediterranean?
+~ mediterranean countries | countries on the mediterranean sea
+= Among others Spain, France, Italy, Croatia, Greece, Turkey, Cyprus, Malta, Israel, Egypt, Tunisia, Algeria and Morocco.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mittelmeer
+
+1570 Which countries belong to the United Kingdom?
+~ countries in the uk | difference between great britain and the uk | is ireland part of the uk | great britain countries
+= England, Scotland, Wales and Northern Ireland. Great Britain means only the island with the first three. Ireland is a country of its own.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich
+
+1571 How many states does the USA have?
+~ number of us states | how many stars are on the american flag | biggest us state | how many states are in america
+= 50, so the flag has 50 stars. The largest is Alaska. The 13 stripes stand for the founding colonies.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vereinigte_Staaten
+
+1572 Who is the president of the USA?
+~ us president | american president | who was the first president of the usa | current us president
+= Donald Trump, since 20 January 2025 for the second time (as of December 2026). Elections are every four years, the first president was George Washington.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Pr%C3%A4sidenten_der_Vereinigten_Staaten
+
+1573 Who is the King of England?
+~ king of england | british king | how long did queen elizabeth reign | who is next in line to the throne
+= Charles the Third, since September 2022. His mother Elizabeth the Second reigned for 70 years before him. William is next in line.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charles_III.
+
+1574 When was Brexit?
+~ brexit date | when did the uk leave the eu | brexit referendum
+= The United Kingdom left the EU on 31 January 2020, the vote was already in 2016. An EU identity card is usually no longer enough to enter, so check the rules before you travel.
+> Check the passport | l28
+# Wikipedia | https://de.wikipedia.org/wiki/EU-Austritt_des_Vereinigten_K%C3%B6nigreichs
+
+1575 How many muscles does the human body have?
+~ number of muscles | biggest muscle | strongest muscle
+= Every healthy person has 656 muscles. The largest is the big buttock muscle, the strongest the chewing muscle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Muskel
+
+1796 How do I play Mau-Mau?
+~ mau mau rules | mau-mau card game
+= Everyone gets five cards and in turn puts down one that matches in suit or value. If you can't, you draw. Often: on a 7 the next draws two, on an 8 they skip, with a jack you name a suit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mau-Mau_(Kartenspiel)
+
+1797 How do I play Uno?
+~ uno rules | how many cards in uno | when do i have to say uno
+= Everyone gets seven cards and puts down one with the same colour, number or symbol. If you can't, draw one. With your second-to-last card you must call "Uno", or you draw penalty cards.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uno_(Kartenspiel)
+
+1798 How do I play Yahtzee?
+~ yahtzee rules | how many points is a yahtzee | kniffel rules | full house yahtzee points
+= Roll five dice up to three times, then enter a result. From 63 points at the top you get 35 extra. A Yahtzee, five of a kind, gives 50 points, a full house 25.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kniffel
+
+1799 How do I play chess?
+~ chess rules | how does the knight move | learn chess | what is checkmate
+= Two players with 16 pieces each, White starts. The aim is to attack the king so it can't escape: checkmate. Only the knight jumps over other pieces, the rook moves straight, the bishop diagonally.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schach
+
+1800 How do I play Ludo?
+~ ludo rules | rules for ludo | mensch ärgere dich nicht rules
+= Everyone has four pieces and brings them into play with a six. If you hit another player's piece, it goes back to the start. Whoever first has all four home wins.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mensch_%C3%A4rgere_Dich_nicht
+
+1801 How do I play Stop the Bus?
+~ categories game | scattergories rules | city country river game | stop the bus rules
+= One says the alphabet silently, another calls stop. Then everyone finds a city, a country, a river and so on with that letter. Same answers give 5 points, unique ones 10.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stadt,_Land,_Fluss
+
+1802 How do I play poker?
+~ poker rules | poker hands | texas hold'em rules | what beats a flush | poker hand ranking
+= In Texas Hold'em everyone gets two cards plus five open ones. The best five cards win. From the top: royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, pair.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Texas_Hold%E2%80%99em
+
+1803 How does sudoku work?
+~ sudoku rules | how do i solve sudoku | sudoku tips
+= Fill in the numbers 1 to 9 so that each appears exactly once in every row, column and small square. Start where many numbers are already there.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sudoku
+
+1804 How do I play table tennis?
+~ table tennis rules | ping pong rules | how many points in table tennis
+= A game goes to 11 points with a two-point lead. The serve changes every two points and must first bounce on your own side. You play to three or four winning games.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tischtennis
+
+1805 How do I play badminton?
+~ badminton rules | how many points in badminton
+= Best of three games to 21 points, with a two-point lead. Every rally counts.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Badminton
+
+1806 How long is a swimming pool lane?
+~ swimming pool length | how many lengths is a kilometre | how long is an olympic pool | how many laps is a kilometer | how many lengths do i swim for one kilometre | how many lengths for one kilometre
+= Usually 25 metres in indoor pools, 50 metres at the Olympics. So a kilometre is 40 lengths in the small pool and 20 in the big one.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwimmbecken
+
+1807 What is a triathlon?
+~ triathlon distances | ironman distances | how long is an ironman
+= Swimming, cycling and running straight after each other. At the Olympics it's 1.5, 40 and 10 kilometres. The Ironman is 3.86, 180 and 42 kilometres (2.4, 112 and 26.2 miles).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Triathlon
+
+1808 What is the Tour de France?
+~ tour de france | what does the yellow jersey mean | how long is the tour de france
+= The best-known cycling race in the world, over about three weeks every July. The rider with the best overall time wears the yellow jersey.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tour_de_France
+
+1809 What is Formula 1?
+~ formula one | who has the most formula 1 titles | f1 record champion
+= The highest class in motor racing, with Grands Prix all round the world. Michael Schumacher and Lewis Hamilton have seven titles each, that's the record.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Formel_1
+
+1810 What is the Champions League?
+~ champions league | who has won the most champions league titles | champions league record winner
+= The most important competition for football clubs in Europe. The record winner is Real Madrid with 15 titles.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/UEFA_Champions_League
+
+1811 Who has won the most German football titles?
+~ record german champion | most bundesliga titles | how many teams are in the bundesliga
+= FC Bayern Munich, by a long way. 18 clubs play in the Bundesliga over 34 match days.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga
+
+1812 What is a penalty in football?
+~ penalty kick | how far is a penalty | penalty shootout | how does a penalty shootout work
+= A shot from eleven metres (12 yards) alone against the goalkeeper, after a foul in the box. If a knockout match is still level after extra time, both teams first take five each.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elfmeter
+
+1813 Who wrote the Bible?
+~ author of the bible | what is the bible | old and new testament
+= Many people over many centuries. It consists of the Old and the New Testament, the New one tells of Jesus and the first Christians.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bibel
+
+1814 What are the Ten Commandments?
+~ ten commandments | list the ten commandments
+= Basic rules from the Bible that Moses received from God. For example: no other gods, keep the holy day, honour father and mother, don't kill, don't steal, don't lie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zehn_Gebote
+
+1815 What is the Quran?
+~ what is the koran | how many suras does the quran have | quran
+= The holy book of Islam. For Muslims it holds the word of God, which the Prophet Muhammad received. It has 114 suras, so chapters.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Koran
+
+1816 What is Hanukkah?
+~ hanukkah | what is chanukah | how long is hanukkah | meaning of hanukkah
+= The Jewish festival of lights, usually in December. It lasts eight days, and every evening one more light is lit on the candlestick.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chanukka
+
+1817 What do people celebrate at Corpus Christi?
+~ meaning of corpus christi | what is corpus christi
+= The Catholic Church celebrates that Jesus is present in bread and wine, often with processions. It always falls on the Thursday 60 days after Easter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fronleichnam
+
+1818 What do people celebrate on Ascension Day?
+~ meaning of ascension day | what is ascension day
+= That Jesus went up to heaven after rising from the dead, 40 days after Easter. In Germany it's also Father's Day.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Christi_Himmelfahrt
+
+1819 What is carnival?
+~ meaning of carnival | what is mardi gras | german carnival | when does carnival end
+= The lively time before Lent, with costumes and parades. On the Rhine it's called Karneval, in Bavaria Fasching. It ends on Ash Wednesday.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karneval,_Fastnacht_und_Fasching
+
+1820 What do people celebrate on All Saints' Day?
+~ meaning of all saints day | what is all saints day | what is all souls day
+= On 1 November the Catholic Church remembers all saints. Many visit their family's graves and put up candles. The next day is All Souls' Day for all the dead.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Allerheiligen
+
+1821 What do people celebrate on New Year's Eve?
+~ meaning of new year's eve | why do we have fireworks on new year's eve | why is new year's eve called silvester
+= The last day of the year. In Germany it's called Silvester after Pope Sylvester I, who died on 31 December 335. Noise and fire were once meant to drive away evil spirits.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Silvester
+
+1822 What do people celebrate on 1 May?
+~ labour day meaning | what is may day | why is the first of may a holiday
+= Labour Day. It recalls workers who fought for the eight-hour day in the USA from 1886. There are also customs such as the maypole and dancing into May.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erster_Mai
+
+1823 What is International Women's Day?
+~ women's day | meaning of women's day
+= A day for women's rights, every year on 8 March. In Berlin and Mecklenburg-Western Pomerania it's a public holiday.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internationaler_Frauentag
+
+1824 What does the Advent wreath mean?
+~ advent wreath | why four candles in advent | who invented the advent wreath
+= Its four candles show how close Christmas is: one more is lit each Advent Sunday. Johann Hinrich Wichern invented it in Hamburg in 1839 for children in his home.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Adventskranz
+
+1825 Why do we have a Christmas tree?
+~ origin of the christmas tree | where does the christmas tree come from | who invented the christmas tree
+= Evergreen branches have long stood for life in winter. The decorated tree in the house spread from Germany into the whole world from the 16th century.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsbaum
+
+1826 Who was Socrates?
+~ socrates | plato and aristotle | who was plato | who was aristotle
+= A Greek philosopher who lived in Athens from 469 to 399 BC. He made people think by asking questions. Plato was his pupil, Aristotle was Plato's.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sokrates
+
+1827 Who was Alexander the Great?
+~ alexander the great | when did alexander the great live
+= A king of Macedon who lived from 356 to 323 BC. In a few years he conquered an empire reaching as far as India.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alexander_der_Gro%C3%9Fe
+
+1828 Which Greek gods are there?
+~ greek gods | greek god of the sea | who is zeus | greek goddess of love | list of greek gods
+= Zeus is the highest, plus Hera, Poseidon for the sea, Athena for wisdom, Aphrodite for love, Apollo, Artemis, Ares, Hermes, Hephaestus and Demeter. They lived on Olympus, Hades in the underworld.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zw%C3%B6lfg%C3%B6tter
+
+1829 Who was Charlemagne?
+~ charlemagne | charles the great | when was charlemagne crowned
+= A king of the Franks who was crowned emperor in Rome in the year 800. He ruled large parts of Western Europe, his favourite city was Aachen. He died in 814.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karl_der_Gro%C3%9Fe
+
+1830 Who was Otto von Bismarck?
+~ bismarck | first chancellor of the german empire
+= The first chancellor of the German Empire, from 1871 to 1890. The empire was formed under him in 1871, and he introduced health insurance and pensions.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Otto_von_Bismarck
+
+1831 Who was Adolf Hitler?
+~ adolf hitler | who was hitler | what was the holocaust
+= The dictator of Germany from 1933 to 1945. He started the Second World War and is responsible for the Holocaust, the murder of around six million Jews and millions of other people.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holocaust
+
+1832 What was the GDR?
+~ east germany | what was east germany | what was the stasi | what was the ddr
+= The second German state in the east, from 1949 to 1990. The SED party ruled it, for a long time there were no free elections, and from 1961 the Wall stood. The Stasi watched the people.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Demokratische_Republik
+
+1833 What was the Cold War?
+~ cold war | when was the cold war | cold war explained
+= The long conflict between the USA and the Soviet Union with their allies, from about 1947 to 1989. Both built up huge arsenals but never fought each other directly.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kalter_Krieg
+
+1834 When were the Middle Ages?
+~ middle ages | when was the medieval period | how long did the middle ages last
+= Roughly from 500 to 1500. Before that was antiquity with the Greeks and Romans, after it the modern era began.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mittelalter
+
+1835 When was the Stone Age?
+~ stone age | when did the stone age end | bronze age
+= It began more than two and a half million years ago and ended in Central Europe a good 4,000 years ago. After it came the Bronze Age and Iron Age.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steinzeit
+
+1836 Who built the pyramids?
+~ how old are the pyramids | biggest pyramid | how tall is the great pyramid | pyramids of giza
+= Thousands of workers in ancient Egypt, as tombs for the kings. The largest is the Great Pyramid in Giza, about 4,500 years old and once about 146 metres (480 ft) tall.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cheops-Pyramide
+
+1837 Who were the Vikings?
+~ vikings | when did the vikings live | where did the vikings come from
+= Seafarers, traders and warriors from Scandinavia, from about 790 to 1070. They got as far as Iceland, Greenland and North America.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wikinger
+
+1838 Who invented the steam engine?
+~ inventor of the steam engine | did james watt invent the steam engine
+= Thomas Newcomen built the first useful one in 1712. James Watt made it much better from 1769, and the age of factories really began.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dampfmaschine
+
+1839 Who invented television?
+~ inventor of the television | who invented the tv | when was the tv invented
+= Many people together: Paul Nipkow had the first idea in 1884, John Logie Baird showed the first pictures in the 1920s.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Fernsehens
+
+1840 Who invented the mobile phone?
+~ who invented the cell phone | first mobile phone | when did the first iphone come out | when was the cell phone invented
+= Martin Cooper of Motorola made the first call with one in 1973. The first mobile phone was on sale from 1983, the first iPhone came in 2007.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mobiltelefon
+
+1841 Who invented electricity?
+~ inventor of electricity | who discovered electricity | who invented the battery
+= Nobody, electricity occurs in nature, for example as lightning. Alessandro Volta built the first battery around 1800, then many researchers made it usable.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Voltasche_S%C3%A4ule
+
+1842 Who invented paper?
+~ inventor of paper | what is paper made of | where was paper invented
+= The Chinese, about 2,000 years ago. Today it's made mainly from wood fibres and waste paper.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Papier
+
+1843 Who invented Coca-Cola?
+~ inventor of coca cola | who invented coke | when was coca cola invented
+= The pharmacist John Stith Pemberton from Atlanta, in 1886. He first sold it as a remedy for tiredness and headaches.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Coca-Cola
+
+1844 Who invented the currywurst?
+~ inventor of the currywurst | where does currywurst come from
+= Probably Herta Heuwer in 1949 at her snack stand in Berlin. Hamburg and the Ruhr area claim it too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Currywurst
+
+1845 Who invented LEGO?
+~ inventor of lego | where does lego come from | what does lego mean
+= Ole Kirk Christiansen from Denmark founded the company in 1932. The brick as we know it has existed since 1958. The name stands for the Danish for "play well".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lego
+
+1846 Who invented the Oktoberfest?
+~ origin of the oktoberfest | what is oktoberfest | when is oktoberfest | why is oktoberfest in september
+= It began in 1810 with the wedding of Crown Prince Ludwig and Princess Therese in Munich. It runs from mid-September to the first Sunday in October.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oktoberfest
+
+1847 How does fog form?
+~ what is fog | why is there fog | what causes fog | difference between fog and cloud
+= When damp air cools, the invisible water vapour turns into a veil of tiny drops. On the ground it's called fog, up in the sky a cloud.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nebel
+
+1848 How does wind form?
+~ what causes wind | why is there wind | where does wind come from
+= The sun warms the Earth unevenly, so air pressure differs everywhere. Air flows from high to low pressure, and we feel that as wind.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wind
+
+1849 How does hail form?
+~ what causes hail | what is hail | why does it hail
+= In thunderclouds grains of ice are whirled up again and again. New water freezes on until they're too heavy and fall. From five millimetres (0.2 in) it's called hail.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hagel
+
+1850 What are the northern lights?
+~ northern lights | aurora borealis | when can i see the northern lights | where can i see the northern lights
+= A glow in the sky, mostly green, when particles from the sun hit the atmosphere. You see them best from September to March far north, for example in Norway or Iceland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Polarlicht
+
+1851 What causes earthquakes?
+~ how does an earthquake form | what to do in an earthquake | why are there earthquakes
+= Plates of the Earth's crust push against each other, get stuck and suddenly break loose. If you feel one: under a sturdy table, away from windows, hold on until it stops.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdbeben
+
+1852 What is a hurricane?
+~ hurricane | difference between hurricane and tornado | what is a typhoon | what is a tornado
+= A tropical storm in the Atlantic with more than 118 km/h (73 mph). In East Asia the same storm is called a typhoon. A tornado is much smaller, lasts only minutes and forms at thunderstorms.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hurrikan
+
+1853 What is photosynthesis?
+~ photosynthesis | how do plants make oxygen | photosynthesis explained
+= With sunlight, plants turn water and carbon dioxide into sugar. They give off oxygen, which we breathe. It happens in the green pigment chlorophyll.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Photosynthese
+
+1854 What is DNA?
+~ dna | what does dna do | how many chromosomes do humans have | what are genes
+= The building plan of every living thing, it's in almost every cell. In humans it's spread over 46 chromosomes, half from the mother and half from the father.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chromosom
+
+1855 What is a virus?
+~ difference between virus and bacteria | do antibiotics help against viruses | what are bacteria
+= A tiny germ that can only multiply in living cells, for example with flu. Bacteria are living things of their own. Antibiotics only help against bacteria, not viruses.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Viren
+
+1856 How long is a pregnancy?
+~ how long are you pregnant | pregnancy weeks | how many weeks is a pregnancy | how many months pregnant
+= About 40 weeks, counted from the first day of the last period. Only about four in a hundred babies come exactly on the due date.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwangerschaft
+
+1857 How many ribs does a person have?
+~ number of ribs | do men have fewer ribs than women | how many ribs do humans have
+= 24, so twelve pairs, the same in women and men.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rippe
+
+1858 How often does the heart beat per day?
+~ heartbeats per day | how heavy is the heart | where is the heart | how many times does a heart beat
+= About 100,000 times, at around 70 beats a minute. It sits almost in the middle of the chest, a little to the left, and weighs about 300 grams.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herz
+
+1859 How long is the intestine?
+~ length of the intestine | how long are the bowels | how long does digestion take
+= The small intestine is three to five metres (10 to 16 ft) long, the large one about one and a half (5 ft). It usually takes one to three days until food comes out again.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/D%C3%BCnndarm
+
+1860 Why do we yawn?
+~ why is yawning contagious | what causes yawning | why do i yawn
+= It isn't fully clear. We often yawn when tired or bored, perhaps it makes us more awake. It really is contagious, even for dogs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/G%C3%A4hnen
+
+1861 Why do we dream?
+~ why do i dream | what are dreams | what is rem sleep
+= Nobody knows for sure. The brain probably sorts experiences and feelings at night. We dream most vividly in REM sleep, when the eyes move quickly.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Traum
+
+1862 Why does hair turn grey?
+~ grey hair cause | why do i get grey hair | when does hair go grey | gray hair reason
+= Over the years the hair root makes less pigment, called melanin. When it starts is mostly inherited, often between 30 and 40.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Graues_Haar
+
+1863 How fast does hair grow?
+~ hair growth per month | does cutting hair make it grow faster | how fast do nails grow
+= About one centimetre (0.4 in) a month. Regular cutting doesn't make it faster, just tidier. Fingernails grow about three millimetres (0.1 in) a month.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haar
+
+1864 How many dog breeds are there?
+~ number of dog breeds | smallest dog breed | dog breeds
+= About 350 to 400, depending on the association. The smallest is the Chihuahua. If you're looking for a dog, time, exercise and space matter more than looks.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hunderasse
+
+1865 Can dogs see colours?
+~ are dogs colour blind | dog vision | what colors can dogs see
+= Yes, but fewer than we do: they see blue and yellow well, red and green hardly at all. They see movement and in dim light better, though.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+1866 Why do zebras have stripes?
+~ zebra stripes | what are zebra stripes for
+= The best evidence is for protection against biting flies, which land less well on stripes. Every zebra has its own pattern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zebra
+
+1867 How much does an elephant eat?
+~ elephant food per day | how heavy is an elephant | what do elephants eat
+= About 150 kilos (330 lb) of plants a day, and it often drinks over 100 litres (26 gal) of water. A big bull weighs up to six tonnes. African elephants have bigger ears than Asian ones.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+1868 Where do penguins live?
+~ penguins | can penguins fly | do polar bears eat penguins | do penguins live at the north pole
+= In the southern half of the world, many in Antarctica. Polar bears live in the north, so they never meet. Penguins can't fly but dive very well.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pinguine
+
+1869 What are baby animals called?
+~ baby animal names | what is a baby deer called | what is a baby horse called | what is a baby sheep called
+= A baby deer is a fawn, a horse's a foal, a cow's a calf, a sheep's a lamb, a pig's a piglet, a cat's a kitten and a dog's a puppy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reh
+
+1870 What do hedgehogs eat?
+~ feed a hedgehog | can hedgehogs drink milk | hedgehog in the garden food
+= Beetles, larvae, earthworms and other small animals. Never give them milk, it makes them ill. Cat food and a shallow bowl of water help weak ones.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Braunbrustigel
+
+1871 How many species of animals are there?
+~ number of animal species | how many kinds of animals exist | how many species are there on earth
+= About two million species of animals and plants have been described, very many of them insects. There are probably many millions more that nobody knows.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Artenvielfalt
+
+1872 What can I do in Frankfurt?
+~ things to do in Frankfurt | frankfurt sights | visit frankfurt | what should i see in Frankfurt | frankfurt tips | what is there to see in Frankfurt
+= Römerberg with the new old town, Main Tower with its view over the city, the museum embankment, Palmengarten and Goethe House. In the evening, cider in Sachsenhausen fits.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frankfurt_am_Main
+
+1873 What can I do in Leipzig?
+~ things to do in Leipzig | leipzig sights | visit leipzig | what should i see in Leipzig | leipzig tips | what is there to see in Leipzig
+= Monument to the Battle of the Nations, zoo with Gondwanaland, St Thomas Church with Bach's grave, St Nicholas Church and the arcades in the centre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leipzig
+
+1874 What can I do in Nuremberg?
+~ things to do in Nuremberg | nuremberg sights | visit nuremberg | what should i see in Nuremberg | nuremberg tips | what is there to see in Nuremberg
+= Imperial Castle, main market with the Beautiful Fountain, Albrecht Dürer House and in Advent the Christkindlesmarkt. Try the small sausages.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/N%C3%BCrnberg
+
+1875 What can I do in Heidelberg?
+~ things to do in Heidelberg | heidelberg sights | visit heidelberg | what should i see in Heidelberg | heidelberg tips | what is there to see in Heidelberg
+= Castle with the Great Barrel, old town, Old Bridge and the Philosophers' Walk with the best view. A funicular goes up to the castle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Heidelberg
+
+1876 What can I do in Prague?
+~ things to do in Prague | prague sights | visit prague | what should i see in Prague | prague tips | what is there to see in Prague
+= Charles Bridge early in the morning, Prague Castle with St Vitus Cathedral, Old Town Square with the astronomical clock and the Jewish Quarter. You pay in korunas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prag
+
+1877 What can I do in Budapest?
+~ things to do in Budapest | budapest sights | visit budapest | what should i see in Budapest | budapest tips | what is there to see in Budapest
+= Castle district with Fisherman's Bastion, the Parliament on the Danube, Chain Bridge and a thermal bath such as Széchenyi. You pay in forints.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Budapest
+
+1878 What can I do in Lisbon?
+~ things to do in Lisbon | lisbon sights | visit lisbon | what should i see in Lisbon | lisbon tips | what is there to see in Lisbon
+= Alfama on foot, Belém Tower, Jerónimos Monastery, tram 28 and a viewpoint at sunset. Eat pastéis de nata with it.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lissabon
+
+1879 What can I do in Madrid?
+~ things to do in Madrid | madrid sights | visit madrid | what should i see in Madrid | madrid tips | what is there to see in Madrid
+= Prado with famous paintings, Retiro Park, Royal Palace, Plaza Mayor and tapas in the evening. Many museums are free in the last hours of the day.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Madrid
+
+1880 What can I do in Venice?
+~ things to do in Venice | venice sights | visit venice | what should i see in Venice | venice tips | what is there to see in Venice
+= St Mark's Square with the basilica, Doge's Palace, Rialto Bridge and the islands of Murano and Burano. Take the vaporetto instead of a pricey gondola. On some days day visitors pay an entry fee, check beforehand.
+> Check the entry fee for Venice | l7
+# Wikipedia | https://de.wikipedia.org/wiki/Venedig
+
+1881 What can I do in Copenhagen?
+~ things to do in Copenhagen | copenhagen sights | visit copenhagen | what should i see in Copenhagen | copenhagen tips | what is there to see in Copenhagen
+= The colourful harbour of Nyhavn, Tivoli Gardens, Rosenborg Castle and the Little Mermaid. It's all easiest by bike.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kopenhagen
+
+1882 What can I do in Thessaloniki?
+~ things to do in Thessaloniki | thessaloniki sights | visit thessaloniki | what should i see in Thessaloniki | thessaloniki tips | what is there to see in Thessaloniki
+= White Tower, a walk by the sea, Aristotelous Square, Arch of Galerius and the upper town with its view over the city. Plus the good food at the markets.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Thessaloniki
+
+1883 What can I do in Crete?
+~ things to do in Crete | crete sights | visit crete | what should i see in Crete | crete tips | what is there to see in Crete
+= Palace of Knossos, Samaria Gorge, the old town of Chania and beaches such as Elafonisi and Balos. Rent a car, distances are long.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreta
+
+1884 What can I do in Strasbourg?
+~ things to do in Strasbourg | strasbourg sights | visit strasbourg | what should i see in Strasbourg | strasbourg tips | what is there to see in Strasbourg
+= Cathedral with a view, the Petite France quarter, a boat trip and in Advent the Christmas market. With it, tarte flambée.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stra%C3%9Fburg
+
+1885 What can I do in Zurich?
+~ things to do in Zurich | zurich sights | visit zurich | what should i see in Zurich | zurich tips | what is there to see in Zurich
+= Old town with Grossmünster, Lake Zurich, Bahnhofstrasse and the local mountain Uetliberg with a view of the Alps.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Z%C3%BCrich
+
+1886 What can I do in Salzburg?
+~ things to do in Salzburg | salzburg sights | visit salzburg | what should i see in Salzburg | salzburg tips | what is there to see in Salzburg
+= Hohensalzburg Fortress, Getreidegasse with Mozart's birthplace, the cathedral and Mirabell Palace with its garden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Salzburg
+
+1887 How do I say thank you in Greek?
+~ thank you in greek | hello in greek | good morning in greek | yes in greek | greek words
+= "Efcharistó" is thank you, "parakaló" please, "kaliméra" good morning and "yássu" hello. "Ne" means yes, "óchi" no.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Neugriechische_Sprache
+
+1888 How do I say thank you in Turkish?
+~ thank you in turkish | hello in turkish | please in turkish | yes in turkish | turkish words
+= "Teşekkür ederim" is thank you, "merhaba" hello, "lütfen" please. "Evet" means yes, "hayır" no.
+> -
+# Tipp
+
+1889 How do I say thank you in Spanish?
+~ thank you in spanish | hello in spanish | please in spanish | the bill please in spanish | spanish words
+= "Gracias" is thank you, "hola" hello, "por favor" please. You ask for the bill with "La cuenta, por favor".
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/gracias
+
+1890 How do I say thank you in Italian?
+~ thank you in italian | hello in italian | please in italian | the bill please in italian | italian words
+= "Grazie" is thank you, "ciao" hello, "per favore" please, "buongiorno" good day. You ask for the bill with "Il conto, per favore".
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/grazie
+
+1891 How do I say thank you in French?
+~ thank you in french | hello in french | please in french | french words
+= "Merci" is thank you, "bonjour" good day, "s'il vous plaît" please. "I love you" is "Je t'aime".
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/merci
+
+1892 How do I say thank you in Polish?
+~ thank you in polish | hello in polish | please in polish | polish words
+= "Dziękuję" is thank you, "dzień dobry" good day, "cześć" hello, "proszę" please.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/dzi%C4%99kuj%C4%99
+
+1893 How do I say I love you in other languages?
+~ i love you in other languages | i love you in german | i love you in spanish | i love you in greek | i love you in italian
+= German "Ich liebe dich", Spanish "Te quiero", Italian "Ti amo", French "Je t'aime", Greek "S'agapó", Turkish "Seni seviyorum".
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/ich_liebe_dich
+
+1895 What does it mean to cross your fingers?
+~ cross your fingers meaning | fingers crossed | why do we cross our fingers | what does fingers crossed mean
+= To wish someone luck. In Germany people press their thumbs instead.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/jemandem_die_Daumen_dr%C3%BCcken
+
+1896 What does it mean to put your foot in it?
+~ put your foot in your mouth meaning | put your foot in it meaning | i put my foot in it
+= To say or do something embarrassing by accident that annoys others. What helps best: apologise briefly and laugh along.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/ins_Fettn%C3%A4pfchen_treten
+
+1898 What does butterflies in your stomach mean?
+~ butterflies in the stomach | how do i know i am in love | am i in love
+= You're in love, or excited, and feel it as a tingle. It's also typical that you think of the person all the time and look forward to every message.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/Schmetterlinge_im_Bauch_haben
+
+1900 Which fairy tales are there?
+~ fairy tales | list of fairy tales | famous fairy tales
+= By the Brothers Grimm for example Little Red Riding Hood, Hansel and Gretel, Snow White, Cinderella, Rapunzel, Mother Holle, Sleeping Beauty and The Frog Prince.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grimms_M%C3%A4rchen
+
+1901 What is a palindrome?
+~ palindrome | palindrome examples | words that read the same backwards
+= A word that's the same forwards and backwards, for example level, radar, noon, Anna or racecar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Palindrom
+
+1902 What is irony?
+~ irony | difference between irony and sarcasm | what is sarcasm | irony example
+= You say the opposite of what you mean, such as "Lovely weather!" when it rains. Sarcasm is sharper mockery that's meant to hurt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ironie
+
+1903 What is a synonym?
+~ synonym | what is an antonym | synonym example | difference between synonym and antonym
+= A word with the same or a very similar meaning, such as "big" and "large". The opposite is called an antonym, for example "hot" and "cold".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Synonymie
+
+1906 What is the Pythagorean theorem?
+~ pythagoras | pythagoras theorem | a squared plus b squared | pythagorean formula
+= In a right-angled triangle a² + b² = c², where c is the longest side. If the short sides are 3 and 4, the long one is 5.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Satz_des_Pythagoras
+
+1907 How do I calculate volume?
+~ volume formula | volume of a cylinder | volume of a box | how many cubic centimetres are in a litre
+= For a box length times width times height. For a cylinder radius times radius times 3.14 times height. 1,000 cubic centimetres are one litre, so divide centimetre values by 1,000.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Volumen
+
+1908 How do I calculate the average?
+~ calculate the average | average formula | what is the median | how do i work out the mean
+= Add up all the values and divide by how many there are. For 2, 3 and 1 that's 6 divided by 3, so 2. The median is the value right in the middle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arithmetisches_Mittel
+
+1909 What is the order of operations?
+~ order of operations | multiplication before addition | pemdas | bodmas
+= First multiply and divide, then add and subtract. Brackets always come first. So 2 + 3 × 4 is 14 and not 20.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Operatorrangfolge
+
+1910 What colour do blue and red make?
+~ blue and red mixed | red and yellow make | what colour do red and yellow make | how do i mix orange | how do i mix pink
+= Purple. Red and yellow make orange, red and white pink, black and white grey.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Violett
+
+1911 What is a light year?
+~ light year | how long is a light year | how far is a light year | nearest star
+= Not a time but a distance: as far as light gets in a year, about 9.5 trillion kilometres (5.9 trillion miles). The nearest star after the sun is a good four light years away.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lichtjahr
+
+1912 What is a black hole?
+~ black hole | how does a black hole form | black hole explained
+= A place in space with such strong gravity that not even light escapes. It often forms when a very big star collapses at the end.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwarzes_Loch
+
+1913 Who was the first person in space?
+~ first man in space | first woman in space | who was yuri gagarin
+= Yuri Gagarin from the Soviet Union on 12 April 1961. The first woman was Valentina Tereshkova in 1963.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Juri_Alexejewitsch_Gagarin
+
+1914 What is gravity?
+~ gravity | who discovered gravity | how strong is gravity on the moon | why do things fall down
+= The force that pulls masses towards each other, so everything falls to the ground. Isaac Newton described it in the 17th century. On the moon it's only about a sixth as strong.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gravitation
+
+1915 At what temperature does water boil?
+~ boiling point of water | when does water freeze | freezing point of water | what temperature does water freeze
+= At 100 °C (212 °F), a little earlier on high mountains. It freezes at 0 °C (32 °F).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Siedepunkt
+
+1916 Why does ice float on water?
+~ ice floats | why does ice float | why do bottles burst in the freezer
+= Because water expands when it freezes and so gets lighter than liquid water. That's also why full bottles burst in the freezer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
+
+1917 What is a compromise?
+~ compromise | what is democracy | what is a dictatorship | difference between democracy and dictatorship
+= Both sides give way a little so that a solution suits everyone. In a democracy, where the people elect their government, it's part of daily life. In a dictatorship one person decides alone.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
+
+1918 What is the German Basic Law?
+~ basic law | german constitution | what is the grundgesetz | article 1 basic law
+= Germany's constitution, since 23 May 1949. Article 1 begins: "Human dignity shall be inviolable."
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grundgesetz_f%C3%BCr_die_Bundesrepublik_Deutschland
+
+1919 What does the Bundesrat do?
+~ bundesrat | difference between bundestag and bundesrat | how many members does the bundestag have | what is the bundestag
+= It represents Germany's 16 states and votes on many laws. The Bundestag is elected by the people and since 2025 has had 630 members.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutscher_Bundestag
+
+1920 What do the colours of the German flag mean?
+~ german flag colours | german flag meaning | why is the german flag black red gold
+= Black, red and gold go back to the freedom movement in the 19th century, and the Lützow Free Corps made them known. They stand for unity and freedom.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Deutschlands
+
+1921 What is the German national anthem called?
+~ german national anthem | german anthem | who wrote the german national anthem
+= The Deutschlandlied, and only the third verse is sung: "Einigkeit und Recht und Freiheit". The words are by Hoffmann von Fallersleben, the tune by Joseph Haydn.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutschlandlied
+
+2001 What is a square root?
+~ square root | square root of 144 | square numbers | how do i calculate a square root | square root of 9
+= The number that multiplied by itself gives the original number. The square root of 9 is 3, of 144 it's 12. Square numbers are 1, 4, 9, 16, 25, 36, 49, 64, 81, 100.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quadratwurzel
