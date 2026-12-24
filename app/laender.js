@@ -7,7 +7,7 @@
 // Daten: app/laender/<sprache>.json, gebaut aus Wikidata, Weltbank (Einwohner) und Wikipedia (Kennzeichen) mit automation/laender/
 // Zeile: [ISO, Name, andere Namen, Dativ mit Artikel, "auf"?, Hauptstadt, Zusatz, Währung, Code, Vorwahl, Einwohner, km², Kontinent, Fahrseite, Stecker, Sprachen, Notruf, EU?]
 (function (root) {
-  var VERSION = 1;
+  var VERSION = 2;
   var L = {
     de: {
       loc: "de-DE",
@@ -40,10 +40,39 @@
       cont: { europa: "Europa", asien: "Asien", afrika: "Afrika", sudamerika: "Südamerika", nordamerika: "Nordamerika", ozeanien: "Ozeanien" }
     }
   };
+  // Andere Sprachen: q = Stichworte je Frage, fill/extra = Füllwörter, flex = [so viele Buchstaben am Ende weg, so viele dürfen folgen] für gebeugte Ländernamen,
+  // say = Sätze ({c} Land, {C} am Satzanfang). Daten: app/laender/<sprache>.json aus automation/laender/andere.mjs. Kennzeichen und Bundesländer gibt es nur auf Deutsch.
+  var MORE = {
+    en: {
+      loc: "en-GB", and: " and ", flex: [0, 0], big: ["billion", "billion", "million", "million"],
+      fill: "what|which|who|where|how|is|are|s|do|does|did|you|people|they|we|i|the|a|an|of|for|from|in|to|on|at|it|its|there|has|have|got|tell|me|please|can|name|know|by|and|or|country|state|livo|hey|currently|now|today|exactly|about|roughly|official|use|used|call|called|if|be",
+      q: {
+        cap: "capital(?: city)?|seat of government", em: "emergency (?:number|numbers|call|phone number)|(?:police|ambulance|fire brigade|fire department) number|number (?:for|of) the (?:police|ambulance|fire brigade)|call the (?:police|ambulance)|call an ambulance",
+        tel: "(?:dialling|dialing|calling|country|area|phone|telephone|international) (?:phone |calling |dialling |dialing )?code|(?:phone |country )?prefix", eu: "(?:member (?:state )?(?:of|in) |part of |belong to |in )?(?:the )?(?:eu|european union)(?: member| country| state)*",
+        cur: "currency|currencies|money|(?:pay with|pay in|pay)(?: euros?)?|euros?", pop: "population|inhabitants|how many people|people live|number of people", area: "how (?:big|large)|size|area|square (?:kilometres|kilometers|miles)", side: "(?:drive|driving|drives|traffic)(?: on)?(?: the)?(?: (?:left|right))?(?: or(?: the)? (?:left|right))?(?: hand)?(?: side)?|side of the road",
+        plug: "(?:power |plug |travel |socket )?(?:adapters?|adaptors?|plugs?|sockets?|power outlets?)", lang: "languages?|(?:speak|spoken)", cont: "continent|where(?: exactly)? (?:is|are)|part of (?:europe|asia|africa)|(?:in|located in) (?:europe|asia|africa|south america|north america)"
+      },
+      extra: { cap: "city", em: "emergency|dial|ring|call|number", tel: "code|dial|telephone|phone|number", eu: "member|still|already|part", cur: "pay|with|kind|accept|euro|take|need|sort", pop: "many|live|lives|living|number", area: "km2|many|big|large|square|size", side: "side|road|left|right|cars|which|hand|street|should",
+        plug: "need|type|kind|power|will|my|fit|european|work|types", lang: "speak|spoken|languages|language|many", cont: "located|continent|situated|lie|part|world|map|find" },
+      top: { rx: "(?:country|countries|state|nation)", big: "largest|biggest", small: "smallest", most: "most (?:people|populous|populated|inhabitants)|(?:largest|biggest|highest) population" }, world: "world|earth|whole|with|by|area|live",
+      count: /^how many countries (?:are there|are there in the world|are in the world|exist|exist in the world|does the world have)$/, euCount: /^how many (?:countries|members|member states) (?:are (?:there )?in the (?:eu|european union)|(?:does|has) the (?:eu|european union)(?: have)?)$/, euList: /^(?:which|what|all|name the|list the|what are the)?(?: 27)? ?(?:countries|eu countries|members|member states)(?: (?:are|belong))?(?: (?:in|to|of) the (?:eu|european union))?$/,
+      cont: { europe: "eu", asia: "as", africa: "af", "south america": "sa", "north america": "na", oceania: "oc" },
+      inC: { eu: "in Europe", as: "in Asia", af: "in Africa", na: "in North America", sa: "in South America", oc: "in Oceania", K: "in the Caribbean and counts as North America", "": "in the world", EU: "in the EU" },
+      say: {
+        cap: "The capital of {c} is {x}.", capOf: "{x} is the capital of {c}.", disputed: " The city's status is internationally disputed.", seat: " The government sits in {x}.", seats: { NL: "The Hague", BO: "La Paz", ZA: "Pretoria, Cape Town and Bloemfontein" },
+        cur: "The currency of {c} is the {x} ({k}).", eur: "You pay with the euro in {c}.", tel: "The dialling code for {c} is {x} or 00{y}.", telOf: "The code {x} belongs to {l}.", pop: "About {x} people live in {c}.", area: "{C} covers about {x} square kilometres ({y} square miles).",
+        lang: "The official language of {c}: {l}.", langs: "The official languages of {c}: {l}.", em: "The emergency number in {c} is {x}.", emOr: " or ", emPR: "In {c} you reach the police on {p} and an ambulance on {a}.", emNo: "I don't know the emergency number in {c} for certain. On a mobile 112 often works. Best ask at your hotel when you arrive.",
+        l: "In {c} people drive on the left. As a pedestrian look right first.", r: "In {c} people drive on the right.", ok: "In {c} the usual European plugs with two round pins fit.", nein: "In {c} European plugs with two round pins don't fit, you need a travel adapter.", teils: "In {c} European plugs only fit partly. Take a travel adapter to be safe.",
+        cont: "{C} is {x}.", cont2: "{C} is {x} and with a smaller part {y}.", euY: "Yes, {c} is a member of the EU.", euN: "No, {c} is not a member of the EU.",
+        big: "The largest country {w} is {c}, with about {x} square kilometres.", small: "The smallest country {w} is {c}, with about {x} square kilometres.", most: "The country with the most people {w} is {c}: about {x}.",
+        count: "The United Nations has 193 countries. With the Vatican and Palestine, 195 are often counted.", euCount: "The EU has 27 member countries.", euList: "The EU countries are {l}."
+      }
+    }
+  };
   var DB = {}, job = {}, mem = null;
   function lang() { return typeof LANG !== "undefined" ? LANG : "de"; }
   function norm(t) {
-    return String(t || "").toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'`´ʻ]/g, " ").replace(/(\d)[.](?=\d)/g, "$1").replace(/[^a-z0-9+а-яα-ω]+/g, " ").replace(/\s+/g, " ").trim();
+    return String(t || "").toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'`´ʻ]/g, " ").replace(/(\d)[.](?=\d)/g, "$1").replace(/ı/g, "i").replace(/ł/g, "l").replace(/[^a-z0-9+а-яα-ω]+/g, " ").replace(/\s+/g, " ").trim();
   }
   function esc(x) { return x.replace(/[+]/g, "\\+"); }
   // Tabelle merken: Namen (längste zuerst), damit "Guinea-Bissau" vor "Guinea" gefunden wird
@@ -70,7 +99,7 @@
   }
   function load() {
     var l = lang();
-    if (!L[l] || job[l] || typeof fetch !== "function") return job[l] || null;
+    if (!(L[l] || MORE[l]) || job[l] || typeof fetch !== "function") return job[l] || null;
     return (job[l] = fetch("laender/" + l + ".json?v=" + VERSION).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
       .then(function (d) { put(l, d); }).catch(function () { job[l] = null; }));
   }
@@ -186,8 +215,86 @@
     return null;
   }
 
+  // ---------- andere Sprachen ----------
+  function rx(x) { return new RegExp("(^| )(?:" + x + ")(?= |$)"); }
+  function cut(s, m) { return (s.slice(0, m.index) + " " + s.slice(m.index + m[0].length)).replace(/\s+/g, " ").trim(); }
+  function flexed(n, X) { // "Hiszpania" -> auch "Hiszpanii": jedes längere Wort darf am Ende anders lauten
+    return n.split(" ").map(function (w) { return w.length < 5 || !X.flex[1] ? esc(w) : esc(w.slice(0, w.length - X.flex[0])) + "[a-zα-ω]{0," + X.flex[1] + "}"; }).join(" ");
+  }
+  function prep(l, D, X) {
+    D.rx = D.names.map(function (x) { return [rx(flexed(x[0], X)), x[1]]; });
+    D.caps2 = D.all.map(function (o) { return [norm(o.cap), o]; }).filter(function (x) { return x[0]; }).sort(function (a, b) { return b[0].length - a[0].length; }).map(function (x) { return [rx(flexed(x[0], X) + (x[0] === "washington d c" ? "|washington" : "")), x[1]]; });
+    X.qx = Object.keys(X.q).map(function (k) { return [k, new RegExp("(^| )(?:" + X.q[k] + ")(?= |$)")]; });
+    D.ready = 1;
+  }
+  function seek(s, list) {
+    for (var i = 0; i < list.length; i++) { var m = list[i][0].exec(s); if (m) return { o: list[i][1], rest: cut(s, m) }; }
+    return null;
+  }
+  function bare(s, X, more) { return s.split(" ").every(function (w) { return !w || rx(X.fill + (more ? "|" + more : "")).test(w); }); }
+  function other(text, l, X, D) {
+    if (!D.ready) prep(l, D, X);
+    var s = norm(text), T = X.say, m, f, i, o, r, w;
+    if (!s || s.length > 110) return null;
+    var fillIn = function (t, o, v) {
+      var c = o ? o.dat : ""; v = v || {}; v.c = c; v.C = up(c);
+      return t.replace(/\{(\w+)\}/g, function (a, k) { return v[k] !== undefined ? v[k] : a; });
+    };
+    var big = function (n) { return n >= 1e9 ? (Math.round(n / 1e8) / 10).toLocaleString(X.loc) + " " + X.big[n < 1.05e9 ? 0 : 1] : n >= 1e6 ? (n < 1e7 ? Math.round(n / 1e5) / 10 : Math.round(n / 1e6)).toLocaleString(X.loc) + " " + X.big[n < 1.05e6 ? 2 : 3] : round(n, X); };
+    var list = function (a) { return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + X.and + a[a.length - 1]; };
+    if (X.euCount.test(s)) return T.euCount;
+    if (X.count.test(s)) return T.count;
+    if (X.euList.test(s) && /(^| )(eu|european|ee|ue|ευρωπαικ\S*|europe\S*|unii|uniao|ab|avrupa) ?/.test(s)) return fillIn(T.euList, null, { l: list(D.all.filter(function (o) { return o.eu; }).map(function (o) { return o.dat; })) });
+    // Vorwahl -> Land
+    if ((m = /(?:^| )(?:\+|00) ?(\d{1,4})(?= |$)/.exec(s)) && (r = cut(s, m)) && bare(r.replace(rx(X.q.tel), " "), X, X.extra.tel)) {
+      f = D.all.filter(function (c) { return c.tel === "+" + m[1]; });
+      return f.length ? fillIn(T.telOf, null, { x: "+" + m[1], l: list(f.map(function (c) { return c.dat; })) }) : null;
+    }
+    // größtes, kleinstes, bevölkerungsreichstes Land
+    var kind = rx(X.top.most).test(s) ? "most" : rx(X.top.big).test(s) ? "big" : rx(X.top.small).test(s) ? "small" : "";
+    if (kind && rx(X.top.rx).test(s)) {
+      r = cut(cut(s, rx(X.top[kind]).exec(s)), rx(X.top.rx).exec(cut(s, rx(X.top[kind]).exec(s))) || { index: 0, 0: "" });
+      w = "";
+      Object.keys(X.cont).sort(function (a, b) { return b.length - a.length; }).forEach(function (k) { if (!w && (m = rx(k).exec(r))) { w = X.cont[k]; r = cut(r, m); } });
+      if (!w && (m = rx(X.q.eu).exec(r))) { w = "EU"; r = cut(r, m); }
+      if (bare(r, X, X.world)) {
+        f = D.all.filter(function (o) { return !w || (w === "EU" ? o.eu : o.cont.indexOf(w) >= 0); }).sort(function (a, b) { return kind === "most" ? b.pop - a.pop : b.area - a.area; });
+        o = kind === "small" ? f[f.length - 1] : f[0];
+        mem = { o: o, id: kind === "most" ? "pop" : "area", at: Date.now() };
+        return fillIn(T[kind], o, { w: X.inC[w], x: kind === "most" ? big(o.pop) : km2(o.area, X) });
+      }
+    }
+    var want = function (t) { for (var j = 0; j < X.qx.length; j++) { var y = X.qx[j][1].exec(t); if (y) return { id: X.qx[j][0], rest: cut(t, y) }; } return null; };
+    f = seek(s, D.rx);
+    i = want(f ? f.rest : s);
+    if (!f && i && /^(cap|cont)$/.test(i.id) && (f = seek(s, D.caps2))) {                                      // "Wien ist die Hauptstadt von …?", "Wo liegt Madrid?"
+      if (!bare(f.rest.replace(rx(X.q[i.id]), " "), X, X.extra[i.id] + "|" + X.q.cap)) return null;
+      mem = { o: f.o, id: "cap", at: Date.now() };
+      return up(fillIn(T.capOf, f.o, { x: f.o.cap }));
+    }
+    var last = root.livoLast, fresh = mem && Date.now() - mem.at < 600000 && last && last.kind === "land";
+    if (f && !i && fresh && bare(f.rest, X)) i = { id: mem.id, rest: "" };
+    if (!f && i && fresh && new RegExp("^" + X.and.trim() + " ").test(s)) f = { o: mem.o, rest: s };
+    if (!f || !i || !bare(i.rest, X, X.extra[i.id])) return null;
+    o = f.o; r = null;
+    if (i.id === "cap") r = fillIn(T.cap, o, { x: o.cap }) + (/^(IL|PS)$/.test(o.iso) ? T.disputed : T.seats[o.iso] ? fillIn(T.seat, o, { x: T.seats[o.iso] }) : "");
+    if (i.id === "cur" && o.cur) r = o.code === "EUR" ? fillIn(T.eur, o) : fillIn(T.cur, o, { x: o.cur, k: o.code });
+    if (i.id === "tel" && o.tel) r = fillIn(T.tel, o, { x: o.tel, y: o.tel.slice(1) });
+    if (i.id === "pop") r = fillIn(T.pop, o, { x: big(o.pop) });
+    if (i.id === "area") r = fillIn(T.area, o, { x: km2(o.area, X), y: km2(o.area / 2.589988, X) });
+    if (i.id === "lang" && o.lang.length) r = fillIn(o.lang.length > 1 ? T.langs : T.lang, o, { l: list(o.lang) });
+    if (i.id === "em") { m = /^P(\d+) R(\d+)$/.exec(o.em); r = m ? fillIn(T.emPR, o, { p: m[1], a: m[2] }) : fillIn(o.em ? T.em : T.emNo, o, { x: (o.em || "").replace("|", T.emOr) }); }
+    if (i.id === "side" && o.side) r = fillIn(T[o.side], o);
+    if (i.id === "plug" && o.plug) r = fillIn(T[o.plug === "flach" ? "teils" : o.plug], o);
+    if (i.id === "cont") r = o.cont[1] && o.cont[1] !== "K" ? fillIn(T.cont2, o, { x: X.inC[o.cont[0]], y: X.inC[o.cont[1]] }) : fillIn(T.cont, o, { x: X.inC[o.cont[1] === "K" ? "K" : o.cont[0]] });
+    if (i.id === "eu") r = fillIn(o.eu ? T.euY : T.euN, o);
+    if (r) mem = { o: o, id: i.id, at: Date.now() };
+    return r;
+  }
+
   function answer(text) {
     var l = lang(), X = L[l], D = DB[l], m, f, i, o;
+    if (MORE[l] && D) return other(text, l, MORE[l], D);
     if (!X || !D) return null;
     var s = norm(text);
     if (!s || s.length > 110) return null;

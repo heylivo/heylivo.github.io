@@ -7,7 +7,9 @@
 //   "Wirf eine Münze", "Würfle", "Zahl zwischen 1 und 10"                                                      -> Zufall
 // Es muss immer der GANZE Satz passen (nach Abzug der Füllwörter) - sonst null, und es geht weiter wie bisher.
 // Ein einfaches "ein/eine" ("Wie viel Gramm hat ein Pfund?") beantwortet zuerst der Fragenkatalog, livoRechnen(text, true) danach.
-// Währungen macht travel.js, Datum und Uhrzeit datefacts.js. Je Sprache ein Block in L; ohne Block passiert nichts.
+// Währungen macht travel.js, Datum und Uhrzeit datefacts.js.
+// Andere Sprachen (Block MORE): Die Frage wird Wort für Wort in die deutsche Form gebracht (tr, un), gerechnet wird mit denselben Regeln,
+// und die Antwort kommt aus den Sätzen der Sprache. Ohne Block passiert nichts.
 // Läuft auch in Node (automation/fragen/rechnen.test.mjs). In index.html NACH katalog.js laden.
 (function (root) {
   var L = {
@@ -55,11 +57,76 @@
       spoon: { "e zucker": [13.5, "Zucker"], "e mehl": [10, "Mehl"], "e butter": [13.5, "Butter"], "e ol": [11.5, "Öl"], "t salz": [5.5, "Salz"], "t zucker": [4.5, "Zucker"] }, spoonT: "{a} sind etwa {b} Gramm.",
       fuel: "Das sind etwa {a} Liter auf 100 Kilometer.",
       coin: ["Kopf!", "Zahl!"], coinQ: /^((wirf|werfe?) (mal )?(bitte )?(eine |ne )?(munze)|kopf oder zahl|munze werfen|munzwurf)$/,
+      to: " bis ", kilo: " Kilo", gram: " Gramm", litre: " Liter", ml: " Milliliter",
       dieT: "Du hast eine {n} gewürfelt.", dieQ: /^(wurfel|wurfle|wurfeln)( mal| bitte| fur mich)*$|^wirf (einen|den) wurfel$/,
-      randT: "Ich nehme die {n}.", randQ: /^(?:(?:sag|nenn|nenne|wahle?|such|gib)(?: mir)? )?(?:mal )?(?:eine |ne )?(?:zufallige )?(?:zahl|zufallszahl) (?:zwischen|von) (\d+) (?:und|bis) (\d+)(?: aus)?$/
+      randT: "Ich nehme die {n}.", randQ: /^(?:(?:sag|nenn|nenne|wahle?|such|gib)(?: mir)? )?(?:mal )?(?:eine? |ne )?(?:zufallige )?(?:zahl|zufallszahl) (?:zwischen|von) (\d+) (?:und|bis) (\d+)(?: aus)?$/
     }
   };
 
+  // un: deutsche Kurzform der Einheit -> [Einzahl, Mehrzahl, Schreibweisen ohne Akzente]; tr: Wort oder Wendung -> deutsche Form ("" = Füllwort)
+  // rx: [Regel, Ersatz] vor dem Übersetzen; num: Zahlwörter; cur: [Schreibweisen, Muster der Antwort]
+  var MORE = {
+    en: {
+      dec: ".", loc: "en-GB", and: " and ", is: "{a} is {b}.", is1: "{a} is {b}.", about: "about ", equals: "That makes {b}.",
+      num: { zero: 0, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, hundred: 100, thousand: 1000, half: 0.5, quarter: 0.25, dozen: 12 },
+      cur: [["euros?|eur|€", "{b} euros"], ["dollars?|usd|\\$", "${b}"], ["gbp|£", "£{b}"]],
+      rx: [[/(\d) ?(%|percent|per cent) off$/, "$1 prozent rabatt"], [/(%|percent|per cent) (?:off|discount on|discount off)(?: of)? /, "prozent rabatt auf "], [/(\d) (feet|foot|ft) \d.*$/, "$&"], [/^(?:split|divide|share) (.+) (?:between|by|among) (.+)$/, "$1 durch $2"], [/(between|from) (\d+) (?:and|to) (\d+)$/, "zwischen $2 und $3"], [/(\d)(?:st|nd|rd|th) power/, "$1"], [/^what(?:'s| is) my (?:fuel )?consumption /, "verbrauch "]],
+      tr: {
+        "what's": "was ist", "what is": "was ist", "what are": "was sind", what: "was", how: "wie", much: "viel", many: "viel", is: "ist", are: "sind", "how much is": "wie viel ist", "how much are": "wie viel sind", "how much does": "wie viel", make: "macht", makes: "macht", equals: "macht", equal: "macht", calculate: "berechne", "work out": "berechne", "work out how much": "wie viel",
+        convert: "", converted: "", "convert to": "in", "converted to": "in", have: "", has: "", does: "", do: "", there: "", the: "", it: "", please: "", can: "", you: "", tell: "", me: "", hey: "", about: "", roughly: "", exactly: "", i: "ich", need: "brauche", "do i need": "brauche ich", "should i cook": "koche ich", "do i cook": "koche ich", "should i use": "nehme ich",
+        a: "ein", an: "ein", one: "ein", "half a": "0.5", "half an": "0.5", "a half": "0.5", "one and a half": "1.5", "a quarter of an": "0.25", "two and a half": "2.5", "three quarters of an": "0.75", "in": "in", into: "in", to: "in", as: "in", of: "von", "for": "fur", per: "pro", on: "auf", over: "auf", and: "und", then: "dann", that: "das", now: "",
+        times: "mal", "multiplied by": "mal", "divided by": "durch", by: "mal", plus: "plus", minus: "minus", less: "minus", "to the power of": "hoch", squared: "zum quadrat", cubed: "hoch 3", "square root of": "wurzel aus", "the square root of": "wurzel aus", "root of": "wurzel aus",
+        percent: "prozent", "per cent": "prozent", "what percent": "wie viel prozent", "what percentage": "wie viel prozent", "what percentage of": "wie viel prozent von", "with": "mit", discount: "rabatt", off: "rabatt", "reduced by": "reduziert um",
+        people: "personen", persons: "personen", person: "person", guests: "gaste", adults: "erwachsene", portions: "portionen", servings: "portionen",
+        rice: "reis", pasta: "nudeln", noodles: "nudeln", spaghetti: "spaghetti", potatoes: "kartoffeln", meat: "fleisch", "barbecue meat": "grillfleisch", "bbq meat": "grillfleisch", vegetables: "gemuse", "pasta salad": "nudelsalat", "potato salad": "kartoffelsalat", salad: "blattsalat", soup: "suppe",
+        sugar: "zucker", flour: "mehl", butter: "butter", oil: "ol", salt: "salz", weigh: "wiegen", weighs: "wiegt",
+        "flip a coin": "wirf eine munze", "toss a coin": "wirf eine munze", "heads or tails": "kopf oder zahl", "coin flip": "munzwurf", "roll a dice": "wurfel", "roll a die": "wurfel", "roll the dice": "wurfel", "throw a dice": "wurfel", dice: "wurfel",
+        pick: "wahle", choose: "wahle", give: "gib", "give me": "gib mir", say: "sag", "random number": "zahl", number: "zahl"
+      },
+      un: {
+        mm: ["millimetre", "millimetres", "mm|millimet(?:re|er)s?"], cm: ["centimetre", "centimetres", "cm|centimet(?:re|er)s?"], dm: ["decimetre", "decimetres", "dm"], m: ["metre", "metres", "m|met(?:re|er)s?"], km: ["kilometre", "kilometres", "km|kms|kilomet(?:re|er)s?"],
+        zoll: ["inch", "inches", "inch|inches"], fuss: ["foot", "feet", "foot|feet|ft"], yard: ["yard", "yards", "yards?|yd"], meile: ["mile", "miles", "miles?|mi"], seemeile: ["nautical mile", "nautical miles", "nautical miles?"],
+        mg: ["milligram", "milligrams", "mg|milligrams?"], g: ["gram", "grams", "g|gr|grams?|grammes?"], kg: ["kilo", "kilos", "kg|kgs|kilos?|kilograms?"], tonne: ["tonne", "tonnes", "tonnes?|metric tons?"], lbs: ["pound", "pounds", "lbs?|pounds?"], unze: ["ounce", "ounces", "oz|ounces?"],
+        ml: ["millilitre", "millilitres", "ml|millilit(?:re|er)s?"], cl: ["centilitre", "centilitres", "cl|centilit(?:re|er)s?"], dl: ["decilitre", "decilitres", "dl"], l: ["litre", "litres", "l|lit(?:re|er)s?"], m3: ["cubic metre", "cubic metres", "m3|cubic met(?:re|er)s?"], el: ["tablespoon", "tablespoons", "tbsp|tablespoons?"], tl: ["teaspoon", "teaspoons", "tsp|teaspoons?"], tasse: ["cup", "cups", "cups?"], gallone: ["US gallon", "US gallons", "(?:us )?gallons?|gal"],
+        cm2: ["square centimetre", "square centimetres", "cm2|square centimet(?:re|er)s?"], m2: ["square metre", "square metres", "m2|sqm|square met(?:re|er)s?"], ha: ["hectare", "hectares", "ha|hectares?"], km2: ["square kilometre", "square kilometres", "km2|square kilomet(?:re|er)s?"],
+        sekunde: ["second", "seconds", "seconds?|secs?"], minute: ["minute", "minutes", "minutes?|mins?"], stunde: ["hour", "hours", "hours?|hrs?"], tag: ["day", "days", "days?"], woche: ["week", "weeks", "weeks?"], monat: ["month", "months", "months?"], jahr: ["year", "years", "years?"],
+        mb: ["megabyte", "megabytes", "mb|megabytes?"], gb: ["gigabyte", "gigabytes", "gb|gigabytes?"], tb: ["terabyte", "terabytes", "tb|terabytes?"], "km h": ["km/h", "km/h", "km h|kmh|kph|km/h|kilomet(?:re|er)s per hour"], mph: ["mph", "mph", "mph|miles per hour"], "m s": ["metres per second", "metres per second", "m/s|met(?:re|er)s per second"],
+        kcal: ["calorie", "calories", "kcal|calories?"], kj: ["kilojoule", "kilojoules", "kj|kilojoules?"], kw: ["kilowatt", "kilowatts", "kw|kilowatts?"], ps: ["PS (metric horsepower)", "PS (metric horsepower)", "ps|hp|horsepower|bhp"], "grad celsius": ["degree Celsius", "degrees Celsius", "(?:degrees? |grad )?(?:celsius|centigrade|c)"], "grad fahrenheit": ["degree Fahrenheit", "degrees Fahrenheit", "(?:degrees? |grad )?(?:fahrenheit|f)"]
+      },
+      rootT: "The square root of {a} is {b}.", pctOf: "{p} percent of {a} is {b}.", pctUp: "{a} plus {p} percent is {b}.", pctDown: "{a} minus {p} percent is {b}. You save {c}.", pctIs: "{a} is {p} percent of {b}.",
+      perT: "For {n} people about {a}.", scale: "For {n} people you need {a}.", spoonT: "{a} is about {b} grams.", fuel: "That's about {a} litres per 100 kilometres.",
+      per: { reis: "of dry rice as a side dish", nudeln: "of dry pasta as a main course", spaghetti: "of dry spaghetti as a main course", kartoffeln: "of potatoes as a side dish", fleisch: "of meat without bones", grillfleisch: "of meat", gemuse: "of vegetables as a side dish", nudelsalat: "of pasta salad", kartoffelsalat: "of potato salad", blattsalat: "of green salad as a side dish", suppe: "of soup as a main course" },
+      spoon: { zucker: "of sugar", mehl: "of flour", butter: "of butter", ol: "of oil", salz: "of salt" },
+      to: " to ", kilo: " kilos", gram: " grams", litre: " litres", ml: " millilitres", coin: ["Heads!", "Tails!"], dieT: "You rolled a {n}.", randT: "I'll take {n}."
+    }
+  };
+  Object.keys(MORE).forEach(function (l) {
+    var M = MORE[l], X = Object.create(L.de), map = {}, rx = [], k;
+    ["dec", "loc", "and", "is", "is1", "about", "equals", "num", "rx", "rootT", "pctOf", "pctUp", "pctDown", "pctIs", "perT", "scale", "spoonT", "fuel", "to", "kilo", "gram", "litre", "ml", "coin", "dieT", "randT"].forEach(function (f) { if (M[f] !== undefined) X[f] = M[f]; });
+    X.units = L.de.units.map(function (u) { var g = M.un[u[4].split("|")[0]]; return g ? [u[0], u[1], g[0], g[1], u[4]] : null; }).filter(Boolean);
+    X.per = {}; for (k in M.per) X.per[k] = [L.de.per[k][0], L.de.per[k][1], M.per[k], L.de.per[k][3]];
+    X.spoon = {}; for (k in L.de.spoon) { var w = k.split(" ")[1]; X.spoon[k] = [L.de.spoon[k][0], M.spoon[w]]; }
+    X.cur = M.cur.map(function (c) { return [new RegExp("(^|[^\\p{L}])(?:" + c[0] + ")(?![\\p{L}])", "gu"), c[1]]; });
+    for (k in M.un) rx.push([M.un[k][2], k]);
+    for (k in M.tr) rx.push([k.replace(/[.*+?^${}()|[\]\\\/]/g, "\\$&"), M.tr[k]]);
+    rx.sort(function (a, b) { return b[0].split(" ").length - a[0].split(" ").length || b[0].length - a[0].length; });
+    X.words = new RegExp("(^| )(?:" + rx.map(function (r) { return "(" + r[0] + ")"; }).join("|") + ")(?= |$)", "g");
+    X.wordTo = rx.map(function (r) { return r[1]; });
+    L[l] = X;
+  });
+  // "how many minutes are 3 hours" -> "wie viel minute sind 3 stunde"
+  var used = {};
+  function german(s, X, raw) {
+    used = {};
+    if (!X.words) return s;
+    s = s.replace(/[’´`]/g, "'");
+    (X.rx || []).forEach(function (r) { s = s.replace(r[0], r[1]); });
+    s = s.replace(/(\d)(?=\p{L})/gu, "$1 ").replace(/(\d) ?\/ ?(?=\p{L})/gu, "$1 / ").replace(/\bm 2\b/g, "m2").replace(/\bm 3\b/g, "m3");
+    return s.replace(X.words, function (m, a) {
+      for (var i = 0; i < X.wordTo.length; i++) if (arguments[i + 2] !== undefined) { used[X.wordTo[i]] = m.trim(); return a + X.wordTo[i]; }
+      return m;
+    }).replace(/\s+/g, " ").trim();
+  }
   function lang() { return typeof LANG !== "undefined" ? LANG : "de"; }
   // klein, ohne Akzente; Zahlen, Rechenzeichen und Prozent bleiben stehen
   function norm(t) {
@@ -121,7 +188,7 @@
     var a = from[0], b = to[0];
     if (a.u === b.u || a.u[0] !== b.u[0] || isNaN(a.n)) return null;
     var n = neg ? -a.n : a.n, v;
-    mem = { from: show(n, X, true).split(X.dec === "," ? "." : ",").join("") + " " + a.u[4].split("|")[0] };
+    mem = { from: String(n).replace(".", X.dec) + " " + a.u[4].split("|")[0] };
     if (a.u[0] === "c") v = a.u[1] === 1 ? n * 9 / 5 + 32 : (n - 32) * 5 / 9;
     else if (n < 0) return null;
     else v = n * a.u[1] / b.u[1];
@@ -152,10 +219,15 @@
     var r = sum();
     return bad || i < tok.length || !isFinite(r) || Math.abs(r) > 1e15 ? null : r;
   }
-  function money(n, X) { return X.moneyT.replace("{b}", (Math.round(n * 100) / 100).toLocaleString(X.loc, { minimumFractionDigits: same(n, Math.round(n)) ? 0 : 2, maximumFractionDigits: 2 })); }
+  // Betrag erkennen: gibt den Satz ohne Währung zurück und merkt sich in E.t das Muster der Antwort
+  function coins(s, X, E) {
+    (X.cur || [[X.money, X.moneyT]]).forEach(function (c) { s = s.replace(c[0], function () { E.t = E.t || c[1]; return X.cur ? arguments[1] + " " : " "; }); });
+    return s.replace(/\s+/g, " ").trim();
+  }
+  function money(n, X, t) { return t.replace("{b}", (Math.round(n * 100) / 100).toLocaleString(X.loc, { minimumFractionDigits: same(n, Math.round(n)) ? 0 : 2, maximumFractionDigits: 2 })); }
   function arith(s, X) {
-    var asked = X.pre.test(s + " "), t = (s + " ").replace(X.pre, "").trim(), eur = false, m;
-    t = t.replace(X.money, function () { eur = true; return " "; }).replace(/\s+/g, " ").trim();
+    var asked = X.pre.test(s + " "), t = (s + " ").replace(X.pre, "").trim(), E = {}, eur, m;
+    t = coins(t, X, E); eur = E.t;
     if ((m = X.root.exec(t))) { var q = toNum(m[1], X), w = Math.sqrt(q); return isNaN(w) ? null : X.rootT.replace("{a}", show(q, X)).replace("{b}", (same(round(w), w) ? "" : X.about) + show(w, X)); }
     // "120 Euro durch 4 Personen", "4 Meter mal 5 Meter"
     t = t.replace(new RegExp(" (?:" + X.person + ")$"), "");
@@ -168,18 +240,18 @@
     if (!/\d ?[-+*/^] ?[-(]?\d/.test(t) && !/\^/.test(t)) return null;
     if (!/^[\d\s.,+\-*/^()]+$/.test(t)) return null;
     // "24/12", "10-12" und "24.12" sind eher ein Datum - nur mit "Was ist …" oder mit Worten rechnen
-    if (!asked && said === t && /^\d+ ?[-/] ?\d+$/.test(t) && !/ [-/] /.test(t)) return null;
+    if (!asked && said === t && /^\d+ ?[-/] ?\d+(?: ?[-/] ?\d+)?$/.test(t) && !/ [-/] /.test(t)) return null;
     var r = calc(t, X);
     if (r === null) return null;
     mem = { val: r, eur: eur };
-    return X.equals.replace("{b}", eur ? money(r, X) : (same(round(r), r) || Number.isInteger(r) ? "" : X.about) + show(r, X, Number.isInteger(r)));
+    return X.equals.replace("{b}", eur ? money(r, X, eur) : (same(round(r), r) || Number.isInteger(r) ? "" : X.about) + show(r, X, Number.isInteger(r)));
   }
 
   // ---------- Prozent ----------
   function percent(s, X) {
     if (!new RegExp(X.pct).test(s)) return null;
-    var eur = false, t = s.replace(X.money, function () { eur = true; return " "; }).replace(/%/g, " % ").replace(/\s+/g, " ").trim(), m, P = X.pct, N = "(" + NUM + ")";
-    var v = function (n) { return eur ? money(n, X) : show(n, X); };
+    var E = {}, t = coins(s, X, E).replace(/%/g, " % ").replace(/\s+/g, " ").trim(), m, P = X.pct, N = "(" + NUM + ")";
+    var v = function (n) { return E.t ? money(n, X, E.t) : show(n, X); };
     t = (t + " ").replace(X.pre, "").trim();
     if ((m = new RegExp("^" + N + " ?" + P + " (?:von|aus) " + N + "$").exec(t))) { var p = toNum(m[1], X), a = toNum(m[2], X); return X.pctOf.replace("{p}", show(p, X)).replace("{a}", v(a)).replace("{b}", v(a * p / 100)); }
     if ((m = new RegExp("^" + N + " (?:" + X.pctUpW + ") " + N + " ?" + P + "$").exec(t)) || (m = new RegExp("^(?:" + X.pctUpW + ") " + N + "$").exec(t))) { var a1 = toNum(m[1], X), p1 = toNum(m[2], X); return X.pctUp.replace("{p}", show(p1, X)).replace("{a}", v(a1)).replace("{b}", v(a1 * (1 + p1 / 100))); }
@@ -197,18 +269,19 @@
   // ---------- Küche und Auto ----------
   function span(a, b, X, ml) { // 720, 960 -> "720 bis 960 Gramm", 900, 1200 -> "0,9 bis 1,2 Kilo"
     var big = b >= 1000, f = function (x) { return show(big ? Math.round(x / 100) / 10 : Math.round(x), X); };
-    return f(a) + " bis " + f(b) + (big ? (ml ? " Liter" : " Kilo") : ml ? " Milliliter" : " Gramm");
+    return f(a) + X.to + f(b) + (big ? (ml ? X.litre : X.kilo) : ml ? X.ml : X.gram);
   }
   function kitchen(s, X) {
     var m, n, P = "(?:" + X.person + ")";
     // "300 g Mehl für 4 Personen, wie viel für 6?"
-    if ((m = new RegExp("^(?:ein |das )?(?:rezept )?(?:mit )?(?:ich brauche )?(" + NUM + ") ?([a-z]+)?(?: ([a-z]+))? (?:reichen |ist |sind )?fur (\\d+)(?: " + P + ")? (?:und )?(?:wie ?viele? (?:brauche ich |sind das |ist das )?)?(?:fur|auf) (\\d+)(?: " + P + ")?$").exec(s))) {
+    if ((m = new RegExp("^(?:ein |das )?(?:rezept )?(?:mit )?(?:ich brauche )?(" + NUM + ") ?([^\\s\\d]+)?(?: ([^\\s\\d]+))? (?:reichen |ist |sind )?fur (\\d+)(?: " + P + ")? (?:und )?(?:wie ?viele? (?:brauche ich |sind das |ist das )?)?(?:fur|auf) (\\d+)(?: " + P + ")?$").exec(s))) {
       var a = toNum(m[1], X), from = +m[4], to = +m[5];
       if (!from || !to) return null;
       n = a * to / from;
       var u = X.units.filter(function (y) { return m[2] && ("|" + y[4] + "|").indexOf("|" + m[2] + "|") >= 0; })[0], what = u ? m[3] : m[2];
       if (!u && m[3]) return null;
-      var word = what ? what.charAt(0).toUpperCase() + what.slice(1) : "";
+      if (X.words && what && /^(ist|sind|mal|plus|minus|durch|in|von|auf|und)$/.test(what)) return null;
+      var word = what ? X.words ? source(what) : what.charAt(0).toUpperCase() + what.slice(1) : "";
       word = { Ol: "Öl", Kase: "Käse", Nusse: "Nüsse", Mohren: "Möhren", Apfel: "Äpfel" }[word] || word;
       return X.scale.replace("{n}", to).replace("{a}", (same(round(n), n) ? "" : X.about) + show(n, X) + (u ? " " + name(u, n) : "") + (word ? " " + word : ""));
     }
@@ -218,11 +291,11 @@
       var f = X.per[m[1]];
       return X.perT.replace("{n}", n).replace("{a}", span(f[0] * n, f[1] * n, X, f[3]) + " " + f[2]);
     }
-    if ((m = /^(?:wie ?viel(?: gramm)? (?:sind|ist|wiegen|wiegt|haben|hat) )?(\d+(?:[.,]\d+)?) ?(el|essloffel|tl|teeloffel|tasse|tassen) ([a-z]+)(?: (?:in|zu) (?:gramm|g))?$/.exec(s)) && (/gramm|\bg\b|wieg/.test(s))) {
+    if ((m = /^(?:wie ?viel(?: gramm| g)? (?:sind|ist|wiegen|wiegt|haben|hat) )?(\d+(?:[.,]\d+)?) ?(el|essloffel|tl|teeloffel|tasse|tassen) (?:von )?([a-z]+)(?: (?:in|zu) (?:gramm|g))?$/.exec(s)) && (/gramm|(^| )g( |$)|wieg/.test(s))) {
       var k = /^e/.test(m[2]) ? "e" : /^t(l|e)/.test(m[2]) ? "t" : "c", q = X.spoon[k + " " + m[3]];
       n = toNum(m[1], X);
       if (!q) return null;
-      return X.spoonT.replace("{a}", show(n, X) + " " + { e: "Esslöffel", t: "Teelöffel", c: n === 1 ? "Tasse" : "Tassen" }[k] + " " + q[1]).replace("{b}", show(Math.round(n * q[0]), X));
+      return X.spoonT.replace("{a}", show(n, X) + " " + name(X.units.filter(function (y) { return y[4].split("|")[0] === { e: "el", t: "tl", c: "tasse" }[k]; })[0], n) + " " + q[1]).replace("{b}", show(Math.round(n * q[0]), X));
     }
     if ((m = new RegExp("^(?:was ist mein verbrauch (?:bei )?|verbrauch (?:bei )?|wie hoch ist (?:der|mein) verbrauch (?:bei )?)?(" + NUM + ") ?(?:l|liter) (?:auf|fur|bei|und) (" + NUM + ") ?(?:km|kilometer|kilometern)$").exec(s))) {
       var li = toNum(m[1], X), km = toNum(m[2], X);
@@ -246,15 +319,23 @@
     if (m[1] === "in" && mem && mem.from) return mem.from + " in " + m[2];
     if (m[1] === "fur" && /^\d+/.test(m[2])) return lastS.replace(/fur \d+(?!.*fur \d)/, "fur " + /^\d+/.exec(m[2])[0]);
     if (m[3] && /(prozent|%)/.test(lastS)) return lastS.replace(new RegExp(NUM + "(?= ?(prozent|%))"), m[3]);
-    if (m[4] && mem && mem.val !== undefined) return String(mem.val).replace(".", X.dec) + (mem.eur ? " euro " : " ") + m[4];
+    if (m[4] && mem && mem.val !== undefined) return String(mem.val).replace(".", X.dec) + (mem.eur ? (X.cur ? mem.eur.replace("{b}", "").trim() : "euro") + " " : " ").replace(/^(?! )/, " ") + m[4];
     return s;
   }
 
+  // Zutat wieder so schreiben, wie sie in der Frage stand
+  function source(w) {
+    var src = used[w] || w, x = said.split(/[\s,;.?!]+/).filter(function (t) { return norm(t) === src; })[0];
+    return x || src;
+  }
+  var said = "";
   root.livoRechnen = function (text, loose) {
     var l = lang(), X = L[l];
     if (!X) return null;
     var s = norm(text);
     if (!s || s.length > 120) return null;
+    said = String(text);
+    s = german(s, X);
     s = digits(s.replace(X.halfOne, "$1$2"), X);
     s = follow(s, X);
     var old = mem;

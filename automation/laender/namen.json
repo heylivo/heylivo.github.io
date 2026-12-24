@@ -1,0 +1,42 @@
+{
+ "code": {
+  "Berberisch": "ber",
+  "Chinesisch": "zh",
+  "Norwegisch": "no",
+  "Rätoromanisch": "rm",
+  "Ndebele": "nd",
+  "Zulu": "zu"
+ },
+ "en": {
+  "the": "US GB NL PH BS MV SC CD CG DO CF AE KM SB MH GM",
+  "a": {
+   "US": "usa|united states of america|america|the states|u s|us",
+   "GB": "uk|great britain|britain|england|u k",
+   "NL": "holland",
+   "AE": "uae|emirates",
+   "CZ": "czech republic",
+   "MM": "burma",
+   "CI": "ivory coast",
+   "TR": "turkiye|turkey",
+   "KR": "korea",
+   "MK": "macedonia",
+   "SZ": "swaziland",
+   "CD": "congo|dr congo|democratic republic of the congo",
+   "CG": "republic of the congo",
+   "VA": "vatican",
+   "PS": "palestine",
+   "BA": "bosnia",
+   "CV": "cabo verde|cape verde",
+   "TL": "east timor"
+  },
+  "n": {
+   "TR": "Turkey",
+   "CD": "Democratic Republic of the Congo",
+   "CG": "Republic of the Congo",
+   "MM": "Myanmar",
+   "PS": "Palestine",
+   "CI": "Ivory Coast",
+   "GM": "Gambia"
+  }
+ }
+}
