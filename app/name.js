@@ -13,7 +13,7 @@
     de: { hello: "Hallo {name}! ", hello0: "Hallo! ", who: "Hallo! Wie darf ich dich nennen? Tipp deinen Vornamen unten ein – oder frag einfach los.", ph: "Dein Vorname",
           nice: "Schön, dich kennenzulernen, {name}! Was möchtest du wissen?", gone: "Okay, ich habe deinen Namen vergessen.",
           set: /^(ich heisse|ich heiße|mein name ist|mein vorname ist|nenn mich|nenne mich)\s+/, forget: /(vergiss|losch|losche|entfern)\S* (\S+ )*(name|namen)(\s|$)/, hi: "hallo hi hey servus moin danke" },
-    en: { hello: "Hi {name}! ", hello0: "Hi! ", who: "Hi! What should I call you? Type your first name below – or just ask away.", ph: "Your first name",
+    en: { hello: "Hello {name}! ", hello0: "Hello! ", who: "Hi! What should I call you? Type your first name below – or just ask away.", ph: "Your first name",
           nice: "Nice to meet you, {name}! What would you like to know?", gone: "Okay, I've forgotten your name.",
           set: /^(my name is|my first name is|call me|i'm called|i am called)\s+/, forget: /(forget|delete|remove) (\S+ )*name/, hi: "hello hi hey thanks" },
     el: { hello: "Γεια σου {name}! ", hello0: "Γεια σου! ", who: "Γεια σου! Πώς να σε λέω; Γράψε το μικρό σου όνομα από κάτω – ή απλώς ρώτα με.", ph: "Το μικρό σου όνομα",
@@ -61,7 +61,13 @@
   function X() { return N[LANG] || N.en; }
   function K() { return window.livoKit; }
   function read(k) { try { var n = localStorage.getItem(k); return n && n.trim() ? n.trim() : ""; } catch (e) { return ""; } }
-  function get() { return read(KEY + "." + LANG) || read(KEY); }
+  // Bekannte Vornamen auf Griechisch: "George" wird "Γιώργος" (Anrede "Γιώργο")
+  var GREEK = {};
+  ("Γιώργος:george georg giorgos georgios jorge jörg yiorgos giorgio|Μαρία:maria marie mary|Ειρήνη:irini eirini irene irena|Γιάννης:giannis yannis jannis ioannis john johannes hans|Κώστας:kostas costas|Κωνσταντίνος:konstantinos konstantin constantin|Δημήτρης:dimitris dimitrios dimitri|Νίκος:nikos|Νικόλας:nikolas nicolas nikolaus nicholas|Ελένη:eleni helena helene helen elena|Κατερίνα:katerina katharina catherine katarina|Αλέξανδρος:alexandros alexander|Αλέξης:alexis alex|Βασίλης:vasilis vassilis|Παναγιώτης:panagiotis|Χρήστος:christos|Χριστίνα:christina kristina|Σοφία:sofia sophia sophie|Άννα:anna anne|Μιχάλης:michalis michael|Πέτρος:petros peter|Παύλος:pavlos paul|Ανδρέας:andreas andrew|Στέλιος:stelios|Σπύρος:spiros spyros|Θανάσης:thanasis|Θωμάς:thomas|Στέφανος:stefanos stefan stephan steven|Βασιλική:vasiliki|Γεωργία:georgia|Δέσποινα:despina|Αγγελική:angeliki angelika|Μάρκος:markos markus marcus mark marco|Λουκάς:loukas lukas lucas luca|Αντώνης:antonis anton antonio|Ηλίας:ilias elias|Φωτεινή:fotini foteini|Παρασκευή:paraskevi|Ευαγγελία:evangelia|Αναστασία:anastasia|Εύα:eva|Μαργαρίτα:margarita margarete|Δανιήλ:daniel|Μάριος:marios mario").split("|").forEach(function (x) { var p = x.split(":"); p[1].split(" ").forEach(function (w) { GREEK[w] = p[0]; }); });
+  function get() {
+    var n = read(KEY + "." + LANG) || read(KEY);
+    return LANG === "el" && Object.prototype.hasOwnProperty.call(GREEK, n.toLowerCase()) ? GREEK[n.toLowerCase()] : n;
+  }
   function asked() { try { return localStorage.getItem(ASKED) === "1"; } catch (e) { return true; } }
   function greek(n) { return /[Ͱ-Ͽἀ-῿]/.test(n); }
   // Gemerkter Name in fremder Schrift und in dieser Sprache noch nicht gefragt?
