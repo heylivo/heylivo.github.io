@@ -1,0 +1,2717 @@
+39 Yumurta kaç dakikada haşlanır?
+~ rafadan yumurta | katı yumurta kaç dakika | yumurta haşlama süresi | kayısı kıvamında yumurta
+= Rafadan yaklaşık 5, sarısı kremsi yaklaşık 7, katı yaklaşık 10 dakika. Kaynar sudaki orta boy yumurta için geçerlidir.
+> Yumurta haşla | m1
+# Tipp
+
+40 Pilav için ne kadar su gerekir?
+~ pirinç su oranı | bir bardak pirince kaç bardak su | pilav suyu ölçüsü
+= Pirincin yaklaşık iki katı su. Bir bardak pirince iki bardak su.
+> Pirinç al | i7
+# Tipp
+
+41 Kişi başı ne kadar makarna gerekir?
+~ makarna kaç gram kişi başı | dört kişiye ne kadar makarna | bir kişilik makarna
+= Ana yemek olarak kuru yaklaşık 100-125 gram.
+> Makarna al | i7
+# Tipp
+
+42 Kişi başı ne kadar pirinç gerekir?
+~ pilav kaç gram kişi başı | dört kişiye ne kadar pirinç | bir kişilik pilav
+= Yan yemek olarak kuru yaklaşık 60-80 gram.
+> Pirinç al | i7
+# Tipp
+
+43 Makarna suyuna ne kadar tuz konur?
+~ makarna suyu tuzu | makarnaya kaç kaşık tuz | makarnayı tuzlamak
+= Litre başına yaklaşık 10 gram. Bu neredeyse iki çay kaşığıdır.
+> Tuz al | i7
+# Tipp
+
+44 Buzdolabı kaç derece olmalı?
+~ buzdolabı sıcaklığı | buzdolabı ayarı | dolap kaçta durmalı
+= En fazla 7 derece.
+> Buzdolabı sıcaklığına bak | m3
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/mindesthaltbarkeitsdatum
+
+45 Dondurucu kaç derece olmalı?
+~ buzluk kaç derece | derin dondurucu sıcaklığı | dondurucu ayarı
+= Eksi 18 derece.
+> Dondurucuyu erit | m12
+# Verbraucherzentrale Niedersachsen | https://www.verbraucherzentrale-niedersachsen.de/wissen/lebensmittel/gesund-ernaehren/tipps-und-tricks-beim-einfrieren-und-auftauen-120371
+
+46 Artan yemek buzdolabında kaç gün dayanır?
+~ dünkü yemek yenir mi | kalan yemek | pişmiş yemek kaç gün durur
+= Genelde 2-3 gün. Çabuk soğusun, yemeden önce iyice ısıt.
+> Artan yemeği bitir | i2
+# inFranken | https://www.infranken.de/ratgeber/verbraucher/meal-prep-so-lange-ist-vorgekochtes-essen-haltbar-art-6414168
+
+47 Tavsiye edilen tüketim tarihi ne demek?
+~ son kullanma tarihi geçti yenir mi | tett ne demek | tarihi geçmiş ürün
+= O tarihe kadar üretici tam kaliteyi garanti eder. Birçoğu sonra da iyidir: bak, kokla, tat. «Son kullanma tarihi» yazıyorsa sonra yeme.
+> Kileri kontrol et | m3
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/mindesthaltbarkeitsdatum
+
+48 Ekmek dondurulur mu?
+~ ekmek dondurmak | ekmeği buzluğa koymak | donmuş ekmeği çözmek
+= Evet, en iyisi dilimli, böylece yalnız gerekeni çözersin. İyi kapalı poşette altı aya kadar dayanır. Dilimler doğrudan tost makinesine girer.
+> Dondurucudaki ekmeği tüket | m3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/brot
+
+49 200 derece alt üst ısı fanlıda kaç derece?
+~ fanlı fırın çevirme | fansız fırın kaç derece | turbo fırın ayarı
+= Yaklaşık 180 derece. Fanlıda fırını yaklaşık 20 derece düşük ayarlarsın.
+> Fırını temizle | m3
+# Tipp
+
+88 Et ne kadar dondurulabilir?
+~ et buzlukta kaç ay durur | eti dondurmak | donmuş et ne zamana kadar | et derin dondurucuda ne kadar dayanır
+= Dana ve tavuk yaklaşık yedi ila on ay, yağsız domuz beş ila yedi, kıyma en fazla üç ay. Pakete tarihi yaz.
+> Dondurucudaki eti tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fleisch
+
+89 Et nasıl doğru çözülür?
+~ donmuş eti çözdürmek | tavuğu buzluktan çıkarmak | et çözdürme
+= Gece boyu buzdolabında, üstü kapalı tabakta. Çıkan suyu dök ve sonra ellerini yıka.
+> Eti buzdolabına koy | l1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/fleisch-haltbarkeit-und-lagerung-58928
+
+90 Açılmış süt ne kadar dayanır?
+~ süt kaç gün durur | süt bozuldu mu | açık süt
+= Buzdolabında yaklaşık 3-4 gün. Kötü kokuyorsa, tadı acıysa ya da topaklıysa dök.
+> Sütü bitir | i3
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/milch-alles-wichtige-zu-haltbarkeit-und-lagerung-58934
+
+91 Noel kurabiyeleri ne zaman yapılır?
+~ yılbaşı kurabiyesi | noel için pişirmek | noel kurabiyesi ne kadar önce
+= Birçoğu kasım sonunda başlar. Zencefilli kurabiyeler daha erken olabilir, zamanla yumuşar.
+> Kurabiye yap | y11-25
+# Tipp
+
+92 Ev reçeli ne kadar dayanır?
+~ reçel kaç ay dayanır | açılmış reçel | ev yapımı marmelat
+= Temiz, kapalı kavanozda yaklaşık bir yıl. Açılınca buzdolabına girer ve birkaç hafta dayanır.
+> Reçeli bitir | i365
+# Tipp
+
+165 Patates kaç dakikada haşlanır?
+~ patates haşlama süresi | kabuklu patates haşlamak | patates pişti mi
+= Soyulmuş yaklaşık 20, kabuklu büyüklüğüne göre yaklaşık 20-30 dakika. Bıçak kolay giriyorsa olmuştur.
+> Patates al | i7
+# Tipp
+
+166 Kişi başı ne kadar patates gerekir?
+~ patates kaç gram kişi başı | dört kişiye kaç patates | bir kişilik patates
+= Yan yemek olarak yaklaşık 200-250, ana yemek olarak 400-500 gram.
+> Patates al | i7
+# Tipp
+
+167 Kişi başı ne kadar et gerekir?
+~ et kaç gram kişi başı | mangal için kişi başı et | on kişiye ne kadar et
+= Kemiksiz yaklaşık 150-200 gram. Mangalda daha çok 250-300 gram.
+> Et al | i7
+# Tipp
+
+168 Çiğ yumurta ne kadar dayanır?
+~ yumurta kaç gün dayanır | yumurtanın tarihi geçti | yumurta son kullanma
+= Yumurtlandıktan sonra yaklaşık 28 gün, tarih kutuda yazar. Sonra yalnızca iyi pişmiş ye.
+> Yumurtaları tüket | i14
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
+
+169 Haşlanmış yumurta ne kadar dayanır?
+~ haşlanmış yumurta kaç gün | katı yumurta buzdolabında | paskalya yumurtası kaç gün
+= Kabuğu sağlamsa buzdolabında yaklaşık iki ila dört hafta, kabuğu çatlaksa yalnızca birkaç gün.
+> Haşlanmış yumurtaları tüket | i7
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
+
+170 Ekmek nasıl saklanır?
+~ ekmek bayatlamasın | ekmek buzdolabına konur mu | ekmeği nerede saklamalı
+= Oda sıcaklığında ekmek kutusunda ya da kâğıt torbada. Buzdolabında daha çabuk bayatlar.
+> Ekmek al | d7
+# Tipp
+
+171 Patates nasıl saklanır?
+~ patates filizlenmesin | patatesi nerede saklamalı | patates buzdolabına konur mu
+= Karanlık, serin ve kuru. Filizleri ve yeşil yerleri bolca kes, çok yeşil patatesi yeme.
+> Patatesleri ayıkla | m1
+# Bundesinstitut für Risikobewertung | https://www.bfr.bund.de/presseinformation/solanin-in-kartoffeln-gruene-und-stark-keimende-knollen-sollten-aussortiert-werden/
+
+172 Haşlanmış makarna buzdolabında ne kadar dayanır?
+~ dünkü makarna yenir mi | pişmiş makarna kaç gün | kalan makarna dolapta
+= İyi kapalı yaklaşık 3-4 gün.
+> Makarnayı bitir | i3
+# Öko-Test | https://www.oekotest.de/essen-trinken/nudeln-richtig-lagern-so-vermeiden-sie-keime-und-klumpen_601686_1.html
+
+173 Pişmiş pilav buzdolabında ne kadar dayanır?
+~ dünkü pilav yenir mi | pilav kaç gün durur | kalan pilav dolapta
+= Yalnızca yaklaşık bir gün. Piştikten sonra çabuk soğut ve yemeden önce yeniden iyice ısıt.
+> Pilavı bitir | i1
+# inFranken, nach Verbraucherzentrale | https://www.infranken.de/ratgeber/verbraucher/essensreste-sicher-aufwaermen-was-bei-pilzen-reis-und-pizza-gilt-art-6409239
+
+174 Tavuğun içi kaç derecede pişmiş olur?
+~ tavuk pişti mi | tavuk iç sıcaklığı | tavuk pembe kaldı
+= Ortası en az iki dakika boyunca en az 70 derece. Artık pembe olmamalı.
+> Mutfak termometresi al | i7
+# Bundesinstitut für Risikobewertung | https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/
+
+175 Sebze ne kadar dondurulabilir?
+~ donmuş sebze kaç ay | sebze dondurmak | sebzeyi buzluğa atmak
+= Çoğu yaklaşık 6-12 ay. Önce kısa haşla, böylece rengi ve tadı kalır.
+> Dondurucudaki sebzeyi tüket | m6
+# Verbraucherzentrale Niedersachsen | https://www.verbraucherzentrale-niedersachsen.de/wissen/lebensmittel/gesund-ernaehren/tipps-und-tricks-beim-einfrieren-und-auftauen-120371
+
+176 Hamur işinde yumurta yerine ne kullanılır?
+~ yumurtasız kek | yumurta yok ne koyayım | yumurta yerine
+= Bir yumurta için yaklaşık 80 gram elma püresi ya da yarım ezilmiş muz. Bir kaşık öğütülmüş keten tohumu üç kaşık suyla da hamuru bağlar.
+> Yumurta al | i1
+# Tipp
+
+177 Haftanın yemeklerini nasıl planlarım?
+~ haftalık yemek planı | yemek listesi hazırlamak | haftalık menü
+= Sabit bir günde beş yemek seç, liste yap ve bir kez alışverişe çık. Bir günü kalanlara ayır.
+> Menüyü planla | d7
+# Tipp
+
+338 Makarna kaç dakikada haşlanır?
+~ makarna haşlama süresi | spagetti kaç dakika | makarna pişti mi
+= Genelde 8-12 dakika, tam süre pakette yazar. Bir dakika önce tadına bak, diri kalır.
+> Makarna al | i7
+# Tipp
+
+339 Pirinç kaç dakikada pişer?
+~ pilav kaç dakika | pirinç pişirme süresi | esmer pirinç kaç dakika
+= Beyazı yaklaşık 12-20, esmeri yaklaşık 30-40 dakika. Sonra ateşsiz biraz dinlensin.
+> Pirinç al | i7
+# Tipp
+
+340 Havuç kaç dakikada haşlanır?
+~ havuç haşlama süresi | havuç pişirmek | havuç yumuşamadı
+= Dilimli yaklaşık 8-10, bütün yaklaşık 15-20 dakika.
+> Havuç al | i7
+# Tipp
+
+341 Brokoli kaç dakikada haşlanır?
+~ brokoli haşlama süresi | brokoli pişirmek | brokoli diri kalsın
+= Çiçekler hâlinde yaklaşık 4-6 dakika. Böyle diri ve yemyeşil kalır.
+> Brokoli al | i7
+# Tipp
+
+342 Karnabahar kaç dakikada haşlanır?
+~ karnabahar haşlama süresi | karnabahar pişirmek | bütün karnabahar
+= Çiçekler hâlinde yaklaşık 8-10, bütün yaklaşık 20-25 dakika.
+> Karnabahar al | i7
+# Tipp
+
+343 Kuşkonmaz kaç dakikada pişer?
+~ kuşkonmaz haşlama süresi | kuşkonmaz pişirmek | yeşil kuşkonmaz kaç dakika
+= Beyazı yaklaşık 12-18, yeşili yaklaşık 6-10 dakika. Kalınlar daha uzun ister.
+> Kuşkonmaz al | y04-20
+# Tipp
+
+344 Mercimek kaç dakikada pişer?
+~ mercimek haşlama süresi | kırmızı mercimek kaç dakika | yeşil mercimek ıslatılır mı
+= Kırmızısı yaklaşık 10-15, kahverengi ya da yeşili yaklaşık 25-45 dakika. Islatmak neredeyse hiç gerekmez.
+> Mercimek al | i7
+# Tipp
+
+345 Koçan mısır kaç dakikada haşlanır?
+~ haşlanmış mısır | mısır kaç dakika | süt mısır haşlama
+= Tazesi kaynar suda yaklaşık 10-15 dakika. Tuzu ancak sonra at, yoksa taneler sertleşir.
+> Mısır al | i7
+# Tipp
+
+346 Fırında patates nasıl yapılır?
+~ elma dilim patates | kumpir nasıl yapılır | fırın patates kaç dakika
+= Dilimli 200 derecede yaklaşık 35-45 dakika, bütün yaklaşık bir saat. Önce biraz yağ ve tuzla karıştır.
+> Patates al | i7
+# Tipp
+
+347 Kekin piştiğini nasıl anlarım?
+~ kürdan testi | kek pişti mi | kekin içi çiğ kaldı
+= Ortasına kürdan batır. Hamur yapışmıyorsa olmuştur.
+> Kek yap | i7
+# Tipp
+
+348 Kek kalıptan nasıl çıkarılır?
+~ kek kalıba yapıştı | keki kalıptan çıkarmak | kek dağıldı
+= Yaklaşık 10 dakika soğusun, kenarından bıçak geçir. Bir dahaki sefere kalıbı iyi yağla ve un serp.
+> Kalıbı yağla | i7
+# Tipp
+
+349 Mayalı hamurum neden kabarmıyor?
+~ hamurum kabarmadı | maya tutmadı | mayalı hamur sert oldu
+= Genelde sıvı çok sıcaktı ya da maya eskiydi. Ilık süt ve sıcak bir yerde yaklaşık bir saat yardım eder.
+> Maya al | i7
+# Tipp
+
+350 Bir küp yaş maya kaç paket kuru maya eder?
+~ yaş maya kuru maya çevirme | yaş maya yerine kuru maya | kuru maya ölçüsü
+= İki paket kuru maya. Bir paket genelde 500 gram una yeter.
+> Maya al | i7
+# Tipp
+
+351 Krema yerine ne kullanılır?
+~ krema yok ne koyayım | krema yerine süt | sosta krema yerine
+= Sosta biraz nişastalı süt, krem peynir, ekşi krema ya da hindistan cevizi sütü olur. Çırpmak için uymaz, orada en az yüzde 30 yağlı krema gerekir.
+> Krema al | i1
+# Tipp
+
+352 Kabartma tozu yerine ne kullanılır?
+~ kabartma tozu yok | kabartma tozu yerine karbonat | kabartma tozsuz kek
+= Karbonat ve ekşi bir şey: 250 gram una yarım çay kaşığı karbonat ve iki kaşık sirke ya da limon suyu. Hafif keklerde iyi çırpılmış yumurta da yeter.
+> Kabartma tozu al | i1
+# Tipp
+
+353 Hamur işinde tereyağı yerine ne kullanılır?
+~ tereyağı yok kek | tereyağı yerine sıvı yağ | tereyağı yerine margarin
+= Aynı miktarda margarin ya da sıvı yağ; 100 gram tereyağı yerine yalnızca yaklaşık 80 gram sıvı yağ. Kek için iyi olur.
+> Tereyağı al | i1
+# Tipp
+
+354 Tuzlu olan çorba nasıl kurtarılır?
+~ yemeğe çok tuz attım | yemek tuzlu oldu | çorba çok tuzlu | çorba tuzlu oldu | yemeğe fazla tuz attım | yemek çok tuzlu
+= Sıvı ekle, örneğin su, tuzsuz et suyu ya da krema. Yahnide daha çok patates de yardım eder.
+> Çorbayı çoğalt | i0
+# Tipp
+
+355 Yemek çok acı olduysa ne yapmalıyım?
+~ yemeğe çok biber attım | acı yemek nasıl düzelir | ağzım yandı acıdan
+= Yoğurt, krema ya da hindistan cevizi sütü acıyı yumuşatır. Biraz şeker ya da diğer malzemelerden fazlası da yardım eder.
+> Yoğurt al | i1
+# Tipp
+
+356 Sos nasıl koyulaştırılır?
+~ sosum sulu oldu | sos koyulaştırmak | nişastayla bağlamak
+= Bir kaşık nişastayı biraz soğuk suyla karıştır, kaynayan sosa dök ve biraz daha pişir.
+> Nişasta al | i7
+# Tipp
+
+357 Domatesin kabuğu nasıl soyulur?
+~ domates soymak | domates kabuğu | domatesi haşlayıp soymak
+= Üstüne çarpı at, yaklaşık 30 saniye kaynar suya, sonra soğuk suya koy. Kabuk o zaman kolay çıkar.
+> Domates al | i7
+# Tipp
+
+358 Avokado nasıl çabuk olgunlaşır?
+~ avokadom sert | avokado olgunlaştırmak | sert avokado
+= Elma ya da muzla kâğıt torbaya koy. Genelde bir ila üç günde yumuşar.
+> Avokadoya bak | i2
+# Tipp
+
+359 Kesilmiş avokado nasıl yeşil kalır?
+~ avokado karardı | yarım avokado saklamak | avokado kararmasın
+= Limon suyu sür, çekirdeğini bırak ve iyi kapalı buzdolabına koy. En iyisi ertesi gün ye.
+> Avokadoyu tüket | i1
+# Tipp
+
+360 Muz nasıl saklanır?
+~ muz kararmasın | muz buzdolabına konur mu | muzlar çabuk kararıyor
+= Oda sıcaklığında ve elmanın yanında değil, yoksa çabuk olgunlaşır. Kararanlar muzlu ekmeğe iyi gider.
+> Muz al | d7
+# Tipp
+
+361 Taze otlar nasıl taze kalır?
+~ maydanoz saklamak | dereotu soldu | nane taze kalsın
+= Çiçek gibi bir bardak suya koy ya da nemli sar ve buzdolabına al. Doğranmışını da dondurabilirsin.
+> Taze ot al | d7
+# Tipp
+
+362 Marul nasıl daha uzun dayanır?
+~ marul saklamak | marul soldu | salata yaprakları taze kalsın
+= Nemli beze sarılı, sebze çekmecesinde. Solmuş yapraklar soğuk suda çoğu zaman yeniden çıtır olur.
+> Marul al | d7
+# Tipp
+
+363 Soğan ve sarımsak nerede saklanır?
+~ soğan nasıl saklanır | sarımsak nasıl saklanır | soğan filizlendi
+= Kuru, karanlık ve havadar, ama buzdolabında değil. Patatesin yanına koyma, yoksa ikisi de çabuk bozulur.
+> Soğan al | m1
+# Tipp
+
+364 Domates nerede saklanır?
+~ domates nasıl saklanır | domates buzdolabına konur mu | domatesler çabuk yumuşuyor
+= En iyisi oda sıcaklığında; buzdolabında tadını kaybeder.
+> Domates al | d7
+# Tipp
+
+365 Bayat ekmekle ne yapılır?
+~ bayat ekmek değerlendirme | kuru ekmek | ekmek içi tarifleri
+= Kruton, galeta unu ya da yumurtalı ekmek yap. Küflü ekmek ise her zaman tamamen çöpe.
+> Ekmeği değerlendir | d7
+# Tipp
+
+366 Mangalın yanına ne gider?
+~ mangal yanına salata | barbekü yan yemekleri | mangalda ne yapılır
+= Patates salatası, yeşil salata, mısır, sebze şiş ve ekmek iyi gider. Kişi başı iki yan yemek hesapla.
+> Mangalı hazırla | l1
+# Tipp
+
+367 Kişi başı ne kadar salata gerekir?
+~ salata kaç gram kişi başı | on kişiye ne kadar salata | salata miktarı
+= Yeşil salata yan yemek olarak yaklaşık 50-75 gram. Makarna ya da patates salatası yaklaşık 200-250 gram.
+> Salata al | i1
+# Tipp
+
+368 Kişi başı ne kadar sebze gerekir?
+~ sebze kaç gram kişi başı | dört kişiye ne kadar sebze | sebze miktarı
+= Yan yemek olarak yaklaşık 150-200 gram.
+> Sebze al | d7
+# Tipp
+
+369 Kişi başı ne kadar çorba gerekir?
+~ çorba kaç mililitre kişi başı | on kişiye kaç litre çorba | çorba miktarı
+= Başlangıç olarak yaklaşık 250, ana yemek olarak yaklaşık 400-500 mililitre.
+> Çorba yap | i7
+# Tipp
+
+370 Fincan başına ne kadar kahve konur?
+~ filtre kahve ölçüsü | kahve kaç kaşık | kaç gram kahve
+= Filtre kahve için fincan başına yaklaşık bir tepeleme kaşık ya da 6-8 gram.
+> Kahve al | m1
+# Tipp
+
+371 Çay ne kadar demlenir?
+~ çay demleme süresi | yeşil çay kaç dakika | bitki çayı kaç dakika
+= Siyah çay yaklaşık 3-5, yeşil çay 2-3, bitki çayları 5-10 dakika. Yeşil çaya kaynar su dökme.
+> Çay al | m1
+# Tipp
+
+372 Parti için ne kadar içecek gerekir?
+~ kişi başı kaç litre içecek | partide içecek miktarı | kaç şişe içecek lazım
+= Bir akşam için kişi başı yaklaşık 1,5-2 litre hesapla. Mağazada dolu şişeleri geri verebilir misin diye sor.
+> İçecek al | l3
+# Tipp
+
+373 Mutfak bıçağı nasıl bilenir?
+~ bıçak kesmiyor | bıçak bilemek | körelen bıçak
+= Bileme taşıyla yatık açıda, iki yüzü sırayla. Pişirmeden önce çoğu zaman masat yeter. Bıçağı hep vücudundan uzağa doğru çek.
+> Bıçakları bile | m3
+# Tipp
+
+374 Yanmış tava nasıl temizlenir?
+~ tava yandı | tencerenin dibi tuttu | yanık tencere | yemeğin dibi tuttu | pilav tencereye yapıştı
+= İçinde biraz su ve bir kaşık karbonat kaynat, soğusun. Sonra neredeyse hepsi çıkar. Yapışmaz tavayı kazıma.
+> Tavayı temizle | i0
+# Tipp
+
+375 Fırın ne kadar önceden ısıtılır?
+~ fırını ısıtmak | ön ısıtma gerekli mi | fırın kaç dakikada ısınır
+= 200 derece için yaklaşık 10-15 dakika. Fırın yemeklerinde çoğu zaman gerekmez, kek ve pizzada gerekir.
+> Fırını temizle | m3
+# Tipp
+
+440 Ananas nasıl kesilir?
+~ ananas soymak | ananas doğramak | ananas nasıl açılır
+= Üstten ve alttan bir dilim kes ve dik koy. Kabuğu yukarıdan aşağı al, dörde böl ve sert ortasını çıkar.
+> Ananas al | i3
+# Tipp
+
+441 Mango nasıl kesilir?
+~ mango soymak | mango doğramak | mango çekirdeği
+= Yassı çekirdeğin sağından ve solundan kes. Etine kare kare çizik at, kabuğu dışa doğru bastır ve küpleri kes.
+> Mango al | i3
+# Tipp
+
+442 Mangonun olgun olduğunu nasıl anlarım?
+~ mango olgun mu | sert mango | mango olgunlaştırmak
+= Sap kısmı tatlı kokar ve basınca biraz esner. Rengi pek bir şey söylemez. Sert mango oda sıcaklığında olgunlaşır.
+> Mangoya bak | i3
+# Tipp
+
+443 Kavun karpuz olgun mu nasıl anlarım?
+~ iyi karpuz nasıl seçilir | kavun olgun mu | karpuz seçmek
+= Olgun karpuz vurunca tok ses verir ve yere değdiği yerde sarı lekesi vardır. Tatlı kavun sap kısmında güzel kokar.
+> Kavun al | i3
+# Tipp
+
+444 Omlet nasıl yapılır?
+~ omlet tarifi | peynirli omlet | kahvaltıya omlet
+= İki üç yumurtayı biraz tuzla çırp. Tereyağında orta ateşte altı tutana kadar pişir, sonra ikiye katla.
+> Yumurta al | i3
+# Tipp
+
+445 Çırpılmış yumurta nasıl yapılır?
+~ sahanda çırpma yumurta | scrambled egg | kremalı yumurta
+= Kişi başı iki yumurtayı biraz süt ve tuzla çırp. Tereyağında kısık ateşte pişsin, yavaş yavaş topla.
+> Yumurta al | i3
+# Tipp
+
+446 Sahanda yumurta nasıl yapılır?
+~ yumurta kırmak | göz yumurta | tavada yumurta
+= Biraz yağ ya da tereyağını orta ateşte ısıt ve yumurtaları kır. Yaklaşık 3-4 dakikada beyazı pişer.
+> Yumurta al | i3
+# Tipp
+
+447 Krep nasıl yapılır?
+~ krep tarifi | pankek nasıl yapılır | akıtma tarifi
+= 250 gram un, yarım litre süt, 2-3 yumurta ve bir tutam tuzu karıştır. Hamur biraz dinlensin, sonra kızgın yağda ince pişir.
+> Krep yap | i7
+# Tipp
+
+448 Waffle nasıl yapılır?
+~ waffle tarifi | waffle hamuru | evde waffle
+= 125 gram yumuşak tereyağını 100 gram şeker ve 3 yumurtayla çırp. 250 gram un, 1 çay kaşığı kabartma tozu ve 200 mililitre süt ekle, waffle makinesine koy.
+> Waffle yap | i7
+# Tipp
+
+449 Pizza hamuru nasıl yapılır?
+~ pizza hamuru tarifi | evde pizza | pizza yapmak | pizza hamuruna ne konur | pizza hamuru yapmak istiyorum
+= 500 gram un, bir paket kuru maya, yaklaşık 300 mililitre ılık su, 1 çay kaşığı tuz ve 2 kaşık yağı yoğur. Yaklaşık bir saat kabarsın.
+> Pizza yap | i7
+# Tipp
+
+450 Pizza fırında kaç dakika pişer?
+~ pizza kaç derecede | donmuş pizza kaç dakika | ev pizzası pişirme
+= Ev yapımı en yüksek ısıda yaklaşık 10-15 dakika, genelde 220-250 derece. Donmuş pizzada pakette yazan geçerlidir.
+> Pizza yap | i7
+# Tipp
+
+451 Patates püresi nasıl yapılır?
+~ püre tarifi | patates ezmesi | pürem yapış yapış oldu
+= Unlu patatesi yumuşayana kadar haşla ve ez. Sıcak süt ve tereyağı, sonra tuz ve muskat ekle. Blender kullanma, yapışkan olur.
+> Patates al | i7
+# Tipp
+
+452 Tavada patates nasıl yapılır?
+~ kavrulmuş patates | soğanlı patates tava | bratkartoffeln
+= En iyisi bir gün önce haşlanmış patates kullan. Dilimleri kızgın yağda sürekli çevirmeden kızart. Soğan ve pastırma ancak sonra girer.
+> Önceden patates haşla | i1
+# Tipp
+
+453 Domates sosu nasıl yapılır?
+~ domates sosu tarifi | makarna sosu | domatesli sos
+= Soğan ve sarımsağı zeytinyağında kavur. Doğranmış domatesi ekle, yaklaşık 20 dakika kısık pişsin; tuz, karabiber ve bir tutam şeker at.
+> Domates al | i3
+# Tipp
+
+454 Salata sosu nasıl yapılır?
+~ salata sosu tarifi | sirke yağ oranı | vinaigrette
+= Bir ölçü sirkeyi üç ölçü yağla karıştır. Biraz hardal, tuz, karabiber ve bir tutam şeker ekle, iyice çalkala.
+> Salata al | i3
+# Tipp
+
+455 Sebze suyu nasıl yapılır?
+~ sebze bulyonu | evde bulyon | sebze suyu tarifi
+= Havuç, kereviz, pırasa ve soğanı defne ve tane karabiberle yaklaşık bir saat kısık kaynat. Sonra süz, tuzu en son at.
+> Bulyon için sebze al | i3
+# Tipp
+
+456 Krema nasıl çırpılır?
+~ krema çırpmak | krem şanti | kremam tutmadı
+= Krema, kap ve çırpıcı iyice soğuk olmalı. Orta hızda çırp ve tepeler oluşunca dur, yoksa tereyağı olur.
+> Krema al | i3
+# Tipp
+
+457 Yumurta akı nasıl kar gibi çırpılır?
+~ yumurta beyazı köpürtmek | yumurta akı kabarmıyor | beze için yumurta akı
+= Kap ve çırpıcı temiz ve yağsız olmalı, hiç sarı karışmamalı. Bir tutam tuz ya da biraz limon suyu yardım eder.
+> Yumurta al | i3
+# Tipp
+
+458 Yumurtanın sarısı beyazından nasıl ayrılır?
+~ yumurta ayırmak | yumurta sarısı | yumurtanın akını ayırmak
+= Yumurtayı kır ve sarısını bir kabuk yarısından diğerine aktar, beyazı aşağı insin. Her yumurtayı ayrı bir fincanın üstünde ayır.
+> Yumurta al | i3
+# Tipp
+
+459 Ağlamadan soğan nasıl doğranır?
+~ soğan gözümü yakıyor | soğan doğramak | soğan keserken gözyaşı
+= Çok keskin bıçak kullan ve soğanı önce biraz buzdolabına koy. Kökünü sona bırak ve ağzından nefes al.
+> Bıçakları bile | m2
+# Tipp
+
+460 Eldeki soğan kokusu nasıl çıkar?
+~ ellerim soğan kokuyor | ellerim sarımsak kokuyor | elden koku çıkarmak
+= Ellerini soğuk suyla paslanmaz çeliğe, örneğin evyeye sürt. Limon suyu da yardım eder.
+> Çelik sabun al | i7
+# Tipp
+
+461 Sarımsak kokan ağza ne iyi gelir?
+~ sarımsak yedim ağzım kokuyor | sarımsak kokusu nefes | döner sonrası ağız kokusu
+= Maydanoz, nane ya da elma ye ve bir bardak süt iç. Tamamen ancak birkaç saat sonra geçer.
+> Maydanoz al | i3
+# Tipp
+
+462 Biftek nasıl pişirilir?
+~ steak nasıl yapılır | biftek kaç dakika | orta pişmiş et
+= Buzdolabından zamanında çıkar ve çok kızgın yağda pişir. 2-3 santim kalınlıkta orta pişmiş için her yüzü 2-3 dakika, sonra dinlensin.
+> Biftek al | i3
+# Tipp
+
+463 Pilav nasıl tane tane olur?
+~ pilavım lapa oluyor | tane tane pilav | pilav yapmanın püf noktası
+= Pirinci su berrak akana kadar süzgeçte yıka. Kapağı kapalı kısık ateşte pişir, karıştırma ve sonunda 5 dakika dinlendir.
+> Pirinç al | i7
+# Tipp
+
+464 Bugün ne pişirsem?
+~ akşam yemeğine ne yapsam | bugün ne yesek | yemek fikri | akşama ne pişirsem | akşam yemeği fikirleri
+= Hızlısı: domatesli makarna, sebzeli omlet, yoğurt soslu fırın patates ya da mercimek çorbası. Önce buzdolabında neyin yakında bitmesi gerektiğine bak.
+> Haftalık menüyü planla | d7
+# Tipp
+
+465 Kahvaltıda ne yiyebilirim?
+~ kahvaltıya ne hazırlasam | sağlıklı kahvaltı | kahvaltı fikirleri
+= Örneğin meyveli yoğurtlu yulaf, yumurtalı tam buğday ekmeği ya da müsli. Buzdolabında gece bekleyen yulaf sabah hazırdır.
+> Kahvaltıyı hazırla | i1
+# Tipp
+
+466 Gece yulafı nasıl hazırlanır?
+~ overnight oats | buzdolabında yulaf | akşamdan yulaf hazırlamak
+= Bir ölçü yulaf ezmesini iki ölçü süt ya da yoğurtla karıştır ve gece buzdolabına koy. Sabah taze meyve ekle.
+> Yulafı hazırla | i1
+# Tipp
+
+467 Yulaf lapası nasıl yapılır?
+~ porridge | sıcak yulaf ezmesi | sütlü yulaf
+= Bir ölçü yulafı iki üç ölçü süt ya da suyla kısa kaynat. Kısık ateşte yaklaşık 5 dakika şişsin ve karıştır.
+> Yulaf al | i7
+# Tipp
+
+468 Soğuk çay nasıl yapılır?
+~ ice tea | evde buzlu çay | limonlu soğuk çay
+= Siyah ya da meyve çayını koyu demle ve soğusun. Sonra limon suyu, buz, nane ve isteğine göre tatlı bir şey ekle.
+> Çay al | i7
+# Tipp
+
+469 Limonata nasıl yapılır?
+~ limonata tarifi | ev limonatası | naneli limonata
+= 3-4 limonun suyunu yaklaşık 80 gram şeker ve bir litre soğuk suyla karıştır. Nane ve buz ekle, hazır.
+> Limon al | i7
+# Tipp
+
+470 Sıcak şarap nasıl yapılır?
+~ glühwein | sıcak şarap tarifi | tarçınlı şarap
+= Kırmızı şarabı portakal dilimi, tarçın, karanfil ve biraz şekerle ısıt. Kaynamamalı. Çocuklara şarap yerine üzüm suyu ve meyve çayı.
+> Sıcak şarap malzemesi al | y12-01
+# Tipp
+
+471 Tavuk çorbası nasıl yapılır?
+~ tavuk çorbası tarifi | tavuk suyuna çorba | hastaya çorba
+= Tavuğu sebze ve tuzla soğuk suya koy, yaklaşık iki saat kısık pişsin. Eti kemikten ayır ve şehriye ekle.
+> Çorbalık tavuk al | i3
+# Tipp
+
+472 Meyaneye ne kadar un konur?
+~ un kavurmak sos için | tereyağı un oranı | meyane nasıl yapılır
+= Aynı miktarda tereyağı ve un, örneğin yarım litre süt ya da et suyuna 40'ar gram. Tereyağını erit, unu karıştır ve sıvıyı azar azar ekle.
+> Un al | i7
+# Tipp
+
+473 Şnitzel nasıl panelenir?
+~ şinitzel yapmak | tavuk pane | galeta ununa bulamak
+= Önce una, sonra çırpılmış yumurtaya, en son galeta ununa bastırmadan bula. Sonra bol kızgın yağda altın sarısı kızart.
+> Şnitzellik et al | i3
+# Tipp
+
+474 Rosto fırında ne kadar pişer?
+~ fırında et kaç saat | rosto kaç derecede | kuzu fırında kaç saat
+= Ete ve büyüklüğe göre yaklaşık 160-180 derecede 1,5-3 saat. En güvenlisi et termometresidir.
+> Rostoyu hazırla | i1
+# Tipp
+
+475 Kek kaç derecede pişer?
+~ kek kaç dakika | kek fırın ısısı | keki kaçta pişirmeli
+= Genelde alt üst ısıda 180, fanlıda 160 derecede yaklaşık 50-60 dakika. Sonunda kürdan testi yap.
+> Kek yap | i7
+# Tipp
+
+476 Muffin kaç dakikada pişer?
+~ muffin kaç derecede | cupcake pişirme süresi | top kek
+= Alt üst ısıda 180 derecede yaklaşık 20-25 dakika. Kürdana hamur yapışmıyorsa olmuştur.
+> Muffin yap | i7
+# Tipp
+
+477 Peynirli pastam neden çatlıyor?
+~ cheesecake çatladı | peynirli kek çöktü | cheesecake çatlamasın
+= Genelde çok sıcaktı ya da çok çabuk soğudu. En fazla 160-170 derecede pişir ve kapak biraz açıkken yavaşça soğut.
+> Peynirli pasta yap | i7
+# Tipp
+
+478 Çikolata nasıl eritilir?
+~ benmari | çikolata eritmek | çikolata topaklandı
+= Doğra ve benmaride, sıcak ama kaynamayan suda yavaşça erit. İçine su girmemeli, yoksa topaklanır.
+> Çikolata al | i7
+# Tipp
+
+479 Süt yerine ne kullanılır?
+~ süt yok ne koyayım | sütsüz kek | yulaf sütü olur mu
+= Hamur işinde aynı miktarda yulaf, soya ya da badem içeceği olur. Hiç yoksa biraz tereyağı ya da kremalı su işe yarar.
+> Süt al | i1
+# Tipp
+
+480 Un yerine ne kullanılır?
+~ unsuz kek | un yok ne koyayım | glutensiz un
+= Öğütülmüş yulaf ya da kuruyemiş birçok kekte olur. Sos koyulaştırmak için nişasta kullan, yarısı yeter.
+> Un al | i1
+# Tipp
+
+481 Şeker yerine ne kullanılır?
+~ şekersiz kek | şeker yerine bal | doğal tatlandırıcı
+= Olgun muz, elma püresi, hurma ya da bal da tatlandırır. Baldan biraz az kullan ve hamura daha az sıvı koy.
+> Muz al | i3
+# Tipp
+
+482 Nişasta yerine ne kullanılır?
+~ nişasta yok ne koyayım | nişasta yerine un | çorbayı nişastasız koyulaştırmak
+= Koyulaştırmak için un da olur, yaklaşık iki katı gerekir. İnce rendelenmiş patates de çorbayı koyulaştırır.
+> Nişasta al | i3
+# Tipp
+
+483 Maya yerine ne kullanılır?
+~ mayasız ekmek | maya yok ne koyayım | maya yerine kabartma tozu
+= Bir paket kuru maya yarım küp yaş mayanın yerini tutar. Hiç yoksa kabartma tozu olur, 500 gram una bir paket. Hamur o kadar hafif olmaz.
+> Maya al | i3
+# Tipp
+
+484 Limon suyu yerine ne kullanılır?
+~ limon yok ne koyayım | limon yerine sirke | limon tuzu olur mu
+= Yumuşak bir sirke ya da misket limonu suyu da ekşilik verir. Sirkeden biraz az kullan.
+> Limon al | i3
+# Tipp
+
+485 Artan yumurta aklarıyla ne yapılır?
+~ kalan yumurta beyazı | yumurta akı değerlendirme | yumurta akıyla tarif
+= Beze, hindistan cevizli kurabiye ya da omlet yap. Çiğ olarak buz kalıbında da dondurulur.
+> Yumurta aklarını kullan | i1
+# Tipp
+
+486 Artan haşlanmış patatesle ne yapılır?
+~ kalan patates | haşlanmış patates değerlendirme | dünden kalan patates
+= Tavada patates, patates salatası, patatesli omlet ya da çorba yap.
+> Patatesleri kullan | i1
+# Tipp
+
+487 Patates salatası nasıl yapılır?
+~ patates salatası tarifi | mayonezli patates salatası | alman patates salatası
+= Haşlanmış sert patatesi hâlâ ılıkken dilimle. Üstüne sıcak et suyu, sirke, yağ, hardal ve soğan dök ya da sonra mayonez karıştır.
+> Patates salatasını hazırla | i1
+# Tipp
+
+488 Hangi patates ne için kullanılır?
+~ unlu patates | kızartmalık patates | püre için hangi patates
+= Sert olanlar salata ve tavaya; unlular püre, patates topu ve çorbaya. Ortası neredeyse her şeye olur.
+> Patates al | i7
+# Tipp
+
+489 Fırında kremalı patates nasıl güzel olur?
+~ patates graten | kremalı patates fırında | patates dizmesi
+= Fırın kabına ince çiğ patatesi kat kat diz, üstüne baharatlı krema ve süt dök. 180 derecede yaklaşık 60 dakika, peyniri ancak sona doğru koy.
+> Kremalı patatesi hazırla | i7
+# Tipp
+
+490 Makarna nasıl diri (al dente) kalır?
+~ al dente makarna | makarnam yapışıyor | makarna hamur gibi oldu
+= Pakette yazandan bir dakika az haşla ve başta karıştır. Soğuk sudan geçirme, hemen sosla karıştır.
+> Makarna al | i7
+# Tipp
+
+491 Kinoa nasıl pişirilir?
+~ kinoa tarifi | kinoa kaç dakika | kinoa acı oldu
+= Sıcak suyla durula, yoksa acı olur. Bir ölçü kinoayı iki ölçü suda yaklaşık 15 dakika pişir ve biraz şişsin.
+> Kinoa al | i7
+# Tipp
+
+492 Kuskus nasıl hazırlanır?
+~ kuskus tarifi | bulgur nasıl pişirilir | kuskus kaç dakika
+= Aynı miktarda sıcak et suyu dök ve üstü kapalı yaklaşık 5 dakika şişsin. Bulgur iki kat sıvı ve yaklaşık 10-15 dakika ister.
+> Kuskus al | i7
+# Tipp
+
+493 Mantar tavada nasıl güzel kızarır?
+~ mantar sote | mantar kavurmak | mantar su saldı
+= Çok kızgın tavada azar azar, kızarana kadar pişir. Tuzu en son at, yoksa su bırakır.
+> Mantar al | i2
+# Tipp
+
+494 Mantar yıkanır mı?
+~ mantar nasıl temizlenir | mantar kirli | mantarı suya sokmak
+= Yalnızca fırça ya da bezle temizlemek daha iyi, çünkü su çeker. Çok kumluysa çok kısa durula.
+> Mantar al | i2
+# Tipp
+
+495 Taze fasulye kaç dakikada pişer?
+~ fasulye haşlama süresi | çiğ fasulye zehirli mi | yeşil fasulye pişirmek
+= Yaklaşık 10-15 dakika. Asla çiğ yeme, çünkü çiğken zehirlidir.
+> Taze fasulye al | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Gartenbohne
+
+753 Elma nasıl saklanır?
+~ elma saklamak | elma nerede durmalı | elma buzdolabına konur mu | elma taze kalsın
+= En iyisi serin, karanlık ve üst üste koymadan. Bir haftadan uzun duracaksa buzdolabına koy. Diğer meyvelerden uzak tut, çünkü olgunlaşma gazı onları çabuk eskitir.
+> Elmayı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/a/apfel
+
+754 Elma ne kadar dayanır?
+~ elma kaç gün dayanır | elma ne zamana kadar yenir | elma dayanma süresi | buzdolabında elma kaç gün
+= Oda sıcaklığında yaklaşık 10 gün. Serin ve karanlık yerde üç ila beş ay bile.
+> Elmayı tüket | i10
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/a/apfel
+
+755 Elma dondurulur mu?
+~ elma dondurmak | elma buzluğa konur mu | donmuş elma | elma derin dondurucuda kaç ay
+= Evet, donmuş olarak altı ila on iki ay dayanır. Önce parçalara kes, çünkü çözülünce yumuşar; kek ya da püre için iyidir.
+> Dondurucudaki elmayı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/a/apfel
+
+756 Elma bozulmuş mu nasıl anlarım?
+~ elma bozuldu mu | elma küflendi | elma tarihi geçmiş | eski elma atılır mı
+= Küf açık işarettir, o zaman elma çöpe gider. Tek tek kahverengi yerleri kesip kalanıyla püre yapabilirsin.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/a/apfel
+
+757 Kayısı nasıl saklanır?
+~ kayısı saklamak | kayısı nerede durmalı | kayısı buzdolabına konur mu | kayısı taze kalsın
+= Olgunlar sebze çekmecesine. Sertler önce oda sıcaklığında olgunlaşabilir. Diğer meyvelerden uzak tut.
+> Kayısıyı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/a/aprikose
+
+758 Kayısı ne kadar dayanır?
+~ kayısı kaç gün dayanır | kayısı ne zamana kadar yenir | kayısı dayanma süresi | buzdolabında kayısı kaç gün
+= Sebze çekmecesinde dört ila yedi gün, oda sıcaklığında yalnızca bir iki gün.
+> Kayısıyı tüket | i4
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/a/aprikose
+
+759 Kayısı dondurulur mu?
+~ kayısı dondurmak | kayısı buzluğa konur mu | donmuş kayısı | kayısı derin dondurucuda kaç ay
+= Evet, ikiye bölünmüş ve çekirdeksiz sekiz ila on iki ay dayanır. Önce iki üç saat ayrı ayrı dondur, böylece yapışmaz.
+> Dondurucudaki kayısıyı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/a/aprikose
+
+760 Patlıcan nasıl saklanır?
+~ patlıcan saklamak | patlıcan nerede durmalı | patlıcan buzdolabına konur mu | patlıcan taze kalsın
+= Buzdolabı pek iyi gelmez, soğuğu sevmez. Serin bir bodrum ya da kilerde, diğer sebzelerden uzakta daha iyi durur.
+> Patlıcanı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/a/aubergine
+
+761 Patlıcan ne kadar dayanır?
+~ patlıcan kaç gün dayanır | patlıcan ne zamana kadar yenir | patlıcan dayanma süresi | buzdolabında patlıcan kaç gün
+= İyi saklasan da yalnızca birkaç gün. O yüzden yakında pişir.
+> Patlıcanı tüket | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/a/aubergine
+
+762 Patlıcan bozulmuş mu nasıl anlarım?
+~ patlıcan bozuldu mu | patlıcan küflendi | patlıcan tarihi geçmiş | eski patlıcan atılır mı
+= Çok yumuşaksa ya da mantar gibi kokuyorsa bozuktur. Gerisi sertse içindeki küçük kahverengi lekeleri kesebilirsin.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/a/aubergine
+
+763 Armut nasıl saklanır?
+~ armut saklamak | armut nerede durmalı | armut buzdolabına konur mu | armut taze kalsın
+= Serin, karanlık ve üst üste koymadan. Çok olgunlar sebze çekmecesine, en iyisi kâğıt torbada.
+> Armudu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/birne
+
+764 Armut ne kadar dayanır?
+~ armut kaç gün dayanır | armut ne zamana kadar yenir | armut dayanma süresi | buzdolabında armut kaç gün
+= Olgunlar yalnızca birkaç gün. Sertler serinde bir ila üç ay.
+> Armudu tüket | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/birne
+
+765 Armut dondurulur mu?
+~ armut dondurmak | armut buzluğa konur mu | donmuş armut | armut derin dondurucuda kaç ay
+= Evet, yaklaşık altı ila on iki ay dayanır. Çözülünce yumuşar, kek ya da püre için daha iyidir.
+> Dondurucudaki armudu tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/birne
+
+766 Karnabahar nasıl saklanır?
+~ karnabahar saklamak | karnabahar nerede durmalı | karnabahar buzdolabına konur mu | karnabahar taze kalsın
+= Sebze çekmecesinde, serin ve karanlıkta. Elma ya da domatesin yanına koyma, çabuk solar.
+> Karnabaharı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/blumenkohl
+
+767 Karnabahar ne kadar dayanır?
+~ karnabahar kaç gün dayanır | karnabahar ne zamana kadar yenir | karnabahar dayanma süresi | buzdolabında karnabahar kaç gün
+= Çiğ, sebze çekmecesinde yaklaşık iki üç gün. Pişmişi de buzdolabında üç güne kadar.
+> Karnabaharı tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/blumenkohl
+
+768 Karnabahar dondurulur mu?
+~ karnabahar dondurmak | karnabahar buzluğa konur mu | donmuş karnabahar | karnabahar derin dondurucuda kaç ay
+= Evet, çok iyi olur. Çiçeklerini önce birkaç dakika haşla, soğuk suyla soğut ve havasız kapat. Böyle altı ila on iki ay dayanır.
+> Dondurucudaki karnabaharı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/blumenkohl
+
+769 Taze fasulye nasıl saklanır?
+~ taze fasulye saklamak | taze fasulye nerede durmalı | taze fasulye buzdolabına konur mu | taze fasulye taze kalsın
+= Sıkıştırmadan ve kuru, kutu ya da poşette sebze çekmecesinde. Elma ya da domatesin yanında olmasın.
+> Taze fasulyeyi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/bohnen-gruen
+
+770 Taze fasulye ne kadar dayanır?
+~ taze fasulye kaç gün dayanır | taze fasulye ne zamana kadar yenir | taze fasulye dayanma süresi | buzdolabında taze fasulye kaç gün
+= Tazeyken sebze çekmecesinde yalnızca bir iki gün.
+> Taze fasulyeyi tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/bohnen-gruen
+
+771 Taze fasulye dondurulur mu?
+~ taze fasulye dondurmak | taze fasulye buzluğa konur mu | donmuş taze fasulye | taze fasulye derin dondurucuda kaç ay
+= Evet, o zaman 15 aya kadar dayanır. Önce birkaç dakika haşla, soğut ve iyi süz. Çözüldükten sonra yeniden pişmeli.
+> Dondurucudaki taze fasulyeyi tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/bohnen-gruen
+
+772 Küçük ekmek nasıl saklanır?
+~ küçük ekmek saklamak | küçük ekmek nerede durmalı | küçük ekmek buzdolabına konur mu | küçük ekmek taze kalsın | sandviç ekmeği nasıl saklanır
+= Oda sıcaklığında kâğıt torbada ya da ekmek kutusunda. Buzdolabı fazla nemlidir, havasız kapalıyken de yumuşar.
+> Küçük ekmeği kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/broetchen
+
+773 Küçük ekmek dondurulur mu?
+~ küçük ekmek dondurmak | küçük ekmek buzluğa konur mu | donmuş küçük ekmek | küçük ekmek derin dondurucuda kaç ay | sandviç ekmeği dondurulur mu
+= Evet, sorunsuz. Olabildiğince tazeyken kapalı poşette dondur. Çözmek için kısa süre fırına koy.
+> Dondurucudaki küçük ekmeği tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/broetchen
+
+774 Brokoli nasıl saklanır?
+~ brokoli saklamak | brokoli nerede durmalı | brokoli buzdolabına konur mu | brokoli taze kalsın
+= Sebze çekmecesinde, en iyisi nemli beze sarılı. Elma ve domatesten uzakta daha uzun yeşil kalır.
+> Brokoliyi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/brokkoli
+
+775 Brokoli ne kadar dayanır?
+~ brokoli kaç gün dayanır | brokoli ne zamana kadar yenir | brokoli dayanma süresi | buzdolabında brokoli kaç gün
+= Aldıktan sonra iki üç gün içinde pişir.
+> Brokoliyi tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/brokkoli
+
+776 Brokoli dondurulur mu?
+~ brokoli dondurmak | brokoli buzluğa konur mu | donmuş brokoli | brokoli derin dondurucuda kaç ay
+= Evet, yaklaşık altı ila on iki ay dayanır. Çiçeklerini önce birkaç dakika haşla, soğuk suyla soğut ve havasız kapat.
+> Dondurucudaki brokoliyi tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/brokkoli
+
+777 Böğürtlen nasıl saklanır?
+~ böğürtlen saklamak | böğürtlen nerede durmalı | böğürtlen buzdolabına konur mu | böğürtlen taze kalsın
+= Yıkamadan, tabakta yan yana buzdolabında. Yemeden hemen önce yıka, çünkü ıslakken çabuk küflenir.
+> Böğürtleni kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/brombeeren
+
+778 Böğürtlen ne kadar dayanır?
+~ böğürtlen kaç gün dayanır | böğürtlen ne zamana kadar yenir | böğürtlen dayanma süresi | buzdolabında böğürtlen kaç gün
+= Buzdolabında bir iki gün. Yeni toplanmışı en lezzetlisidir.
+> Böğürtleni tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/brombeeren
+
+779 Böğürtlen dondurulur mu?
+~ böğürtlen dondurmak | böğürtlen buzluğa konur mu | donmuş böğürtlen | böğürtlen derin dondurucuda kaç ay
+= Evet, on iki aya kadar. İyi kurula ve önce tabakta ayrı ayrı dondur.
+> Dondurucudaki böğürtleni tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/brombeeren
+
+780 Tereyağı nasıl saklanır?
+~ tereyağı saklamak | tereyağı nerede durmalı | tereyağı buzdolabına konur mu | tereyağı taze kalsın
+= Buzdolabının kapağında en üstte, kapalı bir tereyağı kabında. Böyle kolay sürülür ve koku çekmez.
+> Tereyağını kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/butter
+
+781 Tereyağı ne kadar dayanır?
+~ tereyağı kaç gün dayanır | tereyağı ne zamana kadar yenir | tereyağı dayanma süresi | buzdolabında tereyağı kaç gün
+= Buzdolabında haftalarca, oda sıcaklığında yalnızca birkaç gün.
+> Tereyağını tüket | i21
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/butter
+
+782 Tereyağı dondurulur mu?
+~ tereyağı dondurmak | tereyağı buzluğa konur mu | donmuş tereyağı | tereyağı derin dondurucuda kaç ay
+= Evet, paketinde bile sorunsuz. Küçük porsiyonlar pratiktir. Buzdolabında çöz.
+> Dondurucudaki tereyağını tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/butter
+
+783 Mısır gevreği nasıl saklanır?
+~ mısır gevreği saklamak | mısır gevreği nerede durmalı | mısır gevreği buzdolabına konur mu | mısır gevreği taze kalsın
+= Kuru ve karanlıkta, sıkı kapalı kutuda. Buzdolabı fazla nemlidir, orada yumuşar.
+> Mısır gevreğini kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/c/cornflakes
+
+784 Mısır gevreği bozulmuş mu nasıl anlarım?
+~ mısır gevreği bozuldu mu | mısır gevreği küflendi | mısır gevreği tarihi geçmiş | eski mısır gevreği atılır mı
+= Bayat ya da acı kokuyorsa, nemliyse ya da böcek görürsen çöpe. Hâlâ çıtırsa tarihinden sonra da yiyebilirsin.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/c/cornflakes
+
+785 Salata sosu nasıl saklanır?
+~ salata sosu saklamak | salata sosu nerede durmalı | salata sosu buzdolabına konur mu | salata sosu taze kalsın
+= Kapalı kavanozda, buzdolabının kapağında. Doğranmış otları yemeden hemen önce ekle.
+> Salata sosunu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/d/dressing
+
+786 Salata sosu ne kadar dayanır?
+~ salata sosu kaç gün dayanır | salata sosu ne zamana kadar yenir | salata sosu dayanma süresi | buzdolabında salata sosu kaç gün
+= Sirke ve yağlısı buzdolabında yaklaşık on gün, sütlü ya da yoğurtlusu yaklaşık üç gün. Çiğ yumurtalıysa 24 saat içinde ye.
+> Salata sosunu tüket | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/d/dressing
+
+787 Yumurta nasıl saklanır?
+~ yumurta saklamak | yumurta nerede durmalı | yumurta buzdolabına konur mu | yumurta taze kalsın
+= Buzdolabında en fazla yedi derecede ama kapakta olmasın, çünkü orada sıcaklık değişir. Güçlü kokan yiyeceklerin yanına koyma.
+> Yumurtayı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/eier
+
+788 Yumurta dondurulur mu?
+~ yumurta dondurmak | yumurta buzluğa konur mu | donmuş yumurta | yumurta derin dondurucuda kaç ay
+= Evet ama kabuğuyla değil. Sarısını ve beyazını ayrı dondur, sarıya biraz tuz ya da şeker karıştır. Sarısı altı ila on, beyazı yaklaşık on iki ay dayanır.
+> Dondurucudaki yumurtayı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/eier
+
+789 Bezelye nasıl saklanır?
+~ bezelye saklamak | bezelye nerede durmalı | bezelye buzdolabına konur mu | bezelye taze kalsın
+= Tazesi sebze çekmecesine, elma ve domatesten iyice uzağa.
+> Bezelyeyi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/erbsen
+
+790 Bezelye ne kadar dayanır?
+~ bezelye kaç gün dayanır | bezelye ne zamana kadar yenir | bezelye dayanma süresi | buzdolabında bezelye kaç gün
+= Tazesi buzdolabında yalnızca bir iki gün. Kurusu en az bir yıl.
+> Bezelyeyi tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/erbsen
+
+791 Bezelye dondurulur mu?
+~ bezelye dondurmak | bezelye buzluğa konur mu | donmuş bezelye | bezelye derin dondurucuda kaç ay
+= Evet, 15 aya kadar. Önce kısa haşla ve soğuk suyla soğut, böylece yemyeşil kalır.
+> Dondurucudaki bezelyeyi tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/erbsen
+
+792 Çilek nasıl saklanır?
+~ çilek saklamak | çilek nerede durmalı | çilek buzdolabına konur mu | çilek taze kalsın
+= Yıkamadan ve sapıyla sebze çekmecesinde. Yemeden hemen önce yıka.
+> Çileği kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/erdbeeren
+
+793 Çilek ne kadar dayanır?
+~ çilek kaç gün dayanır | çilek ne zamana kadar yenir | çilek dayanma süresi | buzdolabında çilek kaç gün
+= Buzdolabında en fazla iki gün. Olabildiğince taze ye.
+> Çileği tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/erdbeeren
+
+794 Çilek dondurulur mu?
+~ çilek dondurmak | çilek buzluğa konur mu | donmuş çilek | çilek derin dondurucuda kaç ay
+= Evet, on aya kadar. Yıka ve kurula, tabakta iki saat ayrı ayrı dondur, sonra poşete al.
+> Dondurucudaki çileği tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/erdbeeren
+
+795 Çilek bozulmuş mu nasıl anlarım?
+~ çilek bozuldu mu | çilek küflendi | çilek tarihi geçmiş | eski çilek atılır mı
+= Küflü ya da ezilmiş olanlar tamamen çöpe. Kesmek yetmez, çünkü küf görünmeden bütün meyvede olabilir.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/erdbeeren
+
+796 Sirke nasıl saklanır?
+~ sirke saklamak | sirke nerede durmalı | sirke buzdolabına konur mu | sirke taze kalsın
+= Serin, karanlık ve iyi kapalı, dolapta. Buzdolabı gerekmez.
+> Sirkeyi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/essig
+
+797 Sirke ne kadar dayanır?
+~ sirke kaç gün dayanır | sirke ne zamana kadar kullanılır | sirke dayanma süresi | buzdolabında sirke kaç gün
+= İyi kapalıysa yıllarca. Şişedeki iplikler sirke anasıdır ve zarar vermez.
+> Sirkeyi tüket | i365
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/essig
+
+798 Rezene nasıl saklanır?
+~ rezene saklamak | rezene nerede durmalı | rezene buzdolabına konur mu | rezene taze kalsın
+= Buzdolabında, nemli beze sarılı. Böyle kurumaz ve sertleşmez.
+> Rezeneyi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fenchel
+
+799 Rezene ne kadar dayanır?
+~ rezene kaç gün dayanır | rezene ne zamana kadar yenir | rezene dayanma süresi | buzdolabında rezene kaç gün
+= Buzdolabında iki haftaya kadar, dışarıda yalnızca iki üç gün.
+> Rezeneyi tüket | i7
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fenchel
+
+800 Rezene dondurulur mu?
+~ rezene dondurmak | rezene buzluğa konur mu | donmuş rezene | rezene derin dondurucuda kaç ay
+= Evet, en az altı ay dayanır. Önce kısa haşla ve soğuk suyla soğut.
+> Dondurucudaki rezeneyi tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fenchel
+
+801 Balık nasıl saklanır?
+~ balık saklamak | balık nerede durmalı | balık buzdolabına konur mu | balık taze kalsın
+= Buzdolabının en altında, sebze çekmecesinin üstünde, cam ya da porselen tabakta üstü kapalı. En son al ve soğutucu çanta götür.
+> Balığı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fisch
+
+802 Balık ne kadar dayanır?
+~ balık kaç gün dayanır | balık ne zamana kadar yenir | balık dayanma süresi | buzdolabında balık kaç gün
+= Çiğ buzdolabında yaklaşık bir gün, pişmiş en fazla iki gün dayanır. Pakette hep son kullanma tarihine bak.
+> Balığı tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fisch
+
+803 Tavuk nasıl saklanır?
+~ tavuk saklamak | tavuk nerede durmalı | tavuk buzdolabına konur mu | tavuk taze kalsın | hindi nasıl saklanır | çiğ tavuğu buzdolabında nereye koymalı | tavuk dolapta nerede durmalı
+= Buzdolabının en altında, sıfır ila dört derecede ve iyi sarılı. Çiğ tavuk başka yiyeceklere değmemeli.
+> Tavuğu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
+
+804 Tavuk ne kadar dayanır?
+~ tavuk kaç gün dayanır | tavuk ne zamana kadar yenir | tavuk dayanma süresi | buzdolabında tavuk kaç gün | hindi ne kadar dayanır
+= Çiğ buzdolabında bir iki gün, pişmiş iki üç gün. Paketteki son kullanma tarihi her zaman geçerlidir.
+> Tavuğu tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
+
+805 Tavuk dondurulur mu?
+~ tavuk dondurmak | tavuk buzluğa konur mu | donmuş tavuk | tavuk derin dondurucuda kaç ay | hindi dondurulur mu
+= Evet, yedi ila on ay dayanır. Buzdolabında yavaşça çöz ve bıraktığı suyu dök.
+> Dondurucudaki tavuğu tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
+
+806 Baharat nasıl saklanır?
+~ baharat saklamak | baharat nerede durmalı | baharat buzdolabına konur mu | baharat taze kalsın
+= Kuru, karanlık ve iyi kapalı dolapta ama ocağın hemen üstünde değil. Orada ısı ve buhar bozar.
+> Baharatı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gewuerze
+
+807 Baharat ne kadar dayanır?
+~ baharat kaç gün dayanır | baharat ne zamana kadar yenir | baharat dayanma süresi | buzdolabında baharat kaç gün
+= Uzun süre ama öğütülmüşler bütün olanlardan çabuk koku kaybeder. Kokla: neredeyse kokmuyorsa yenisi gerekir.
+> Baharatı tüket | i365
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gewuerze
+
+808 Kıvırcık lahana nasıl saklanır?
+~ kıvırcık lahana saklamak | kıvırcık lahana nerede durmalı | kıvırcık lahana buzdolabına konur mu | kıvırcık lahana taze kalsın | kale nasıl saklanır
+= Yıkamadan, nemli beze sarılı sebze çekmecesinde. Sekiz derecenin altında birkaç gün dışarıda da durabilir.
+> Kıvırcık lahanayı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gruenkohl
+
+809 Kıvırcık lahana ne kadar dayanır?
+~ kıvırcık lahana kaç gün dayanır | kıvırcık lahana ne zamana kadar yenir | kıvırcık lahana dayanma süresi | buzdolabında kıvırcık lahana kaç gün | kale ne kadar dayanır
+= Çiğ buzdolabında yedi güne kadar, pişmiş yaklaşık üç gün daha.
+> Kıvırcık lahanayı tüket | i5
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gruenkohl
+
+810 Kıvırcık lahana bozulmuş mu nasıl anlarım?
+~ kıvırcık lahana bozuldu mu | kıvırcık lahana küflendi | kıvırcık lahana tarihi geçmiş | eski kıvırcık lahana atılır mı | kale bozulmuş mu
+= Vıcık vıcık, kahverengi ya da ekşi kokuluysa çöpe. Tek tek sarı yaprakları ayırabilirsin.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gruenkohl
+
+811 Salatalık nasıl saklanır?
+~ salatalık saklamak | salatalık nerede durmalı | salatalık buzdolabına konur mu | salatalık taze kalsın | hıyar nasıl saklanır
+= Karanlık ve biraz serin, örneğin bodrumda. Sebze çekmecesinde bir ila üç gün olur. Elma ve domatesin yanında olmasın.
+> Salatalığı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gurke-salatgurke-1
+
+812 Salatalık ne kadar dayanır?
+~ salatalık kaç gün dayanır | salatalık ne zamana kadar yenir | salatalık dayanma süresi | buzdolabında salatalık kaç gün | hıyar ne kadar dayanır
+= İyi saklanırsa yaklaşık bir hafta.
+> Salatalığı tüket | i5
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gurke-salatgurke-1
+
+813 Salatalık bozulmuş mu nasıl anlarım?
+~ salatalık bozuldu mu | salatalık küflendi | salatalık tarihi geçmiş | eski salatalık atılır mı | hıyar bozulmuş mu
+= Küflüyse salatalığın tamamı çöpe. Yalnızca uçları yumuşaksa yakında ye.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gurke-salatgurke-1
+
+814 Kıyma nasıl saklanır?
+~ kıyma saklamak | kıyma nerede durmalı | kıyma buzdolabına konur mu | kıyma taze kalsın
+= Buzdolabının en altında, sıfır ila dört derecede. Eve götürürken soğutucu çanta kullan.
+> Kıymayı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/h/hackfleisch
+
+815 Kıyma ne kadar dayanır?
+~ kıyma kaç gün dayanır | kıyma ne zamana kadar yenir | kıyma dayanma süresi | buzdolabında kıyma kaç gün
+= Çiğ en fazla bir gün, iyi pişmiş buzdolabında iki güne kadar. Paketliyi son kullanma tarihinden sonra yeme.
+> Kıymayı tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/h/hackfleisch
+
+816 Kıyma dondurulur mu?
+~ kıyma dondurmak | kıyma buzluğa konur mu | donmuş kıyma | kıyma derin dondurucuda kaç ay
+= Evet, yağsızı üç aya kadar, yağlısı yalnızca yaklaşık iki hafta. Yassı ve porsiyonlar hâlinde dondur, buzdolabında çöz.
+> Dondurucudaki kıymayı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/h/hackfleisch
+
+817 Yaban mersini nasıl saklanır?
+~ yaban mersini saklamak | yaban mersini nerede durmalı | yaban mersini buzdolabına konur mu | yaban mersini taze kalsın
+= Sebze çekmecesinde, sığ bir tabakta yan yana ve üstü kâğıt havluyla örtülü.
+> Yaban mersinini kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/h/heidelbeeren
+
+818 Yaban mersini ne kadar dayanır?
+~ yaban mersini kaç gün dayanır | yaban mersini ne zamana kadar yenir | yaban mersini dayanma süresi | buzdolabında yaban mersini kaç gün
+= Buzdolabında yalnızca birkaç gün.
+> Yaban mersinini tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/h/heidelbeeren
+
+819 Yaban mersini dondurulur mu?
+~ yaban mersini dondurmak | yaban mersini buzluğa konur mu | donmuş yaban mersini | yaban mersini derin dondurucuda kaç ay
+= Evet, o zaman aylarca dayanır. Önce tabakta ayrı ayrı dondur.
+> Dondurucudaki yaban mersinini tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/h/heidelbeeren
+
+820 Yaban mersini bozulmuş mu nasıl anlarım?
+~ yaban mersini bozuldu mu | yaban mersini küflendi | yaban mersini tarihi geçmiş | eski yaban mersini atılır mı
+= Küflü ya da ezilmiş olanlar çöpe, hemen yanındakiler de.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/h/heidelbeeren
+
+821 Ahududu nasıl saklanır?
+~ ahududu saklamak | ahududu nerede durmalı | ahududu buzdolabına konur mu | ahududu taze kalsın
+= Sebze çekmecesinde, sığ bir tabakta yan yana. Böyle ezilmez.
+> Ahududuyu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/h/himbeeren
+
+822 Ahududu ne kadar dayanır?
+~ ahududu kaç gün dayanır | ahududu ne zamana kadar yenir | ahududu dayanma süresi | buzdolabında ahududu kaç gün
+= Buzdolabında en fazla üç gün.
+> Ahududuyu tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/h/himbeeren
+
+823 Ahududu dondurulur mu?
+~ ahududu dondurmak | ahududu buzluğa konur mu | donmuş ahududu | ahududu derin dondurucuda kaç ay
+= Evet, en az altı ay. Tamamen kuru olmalı. Önce iki üç saat ayrı ayrı dondur.
+> Dondurucudaki ahududuyu tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/h/himbeeren
+
+824 Yoğurt nasıl saklanır?
+~ yoğurt saklamak | yoğurt nerede durmalı | yoğurt buzdolabına konur mu | yoğurt taze kalsın
+= İyi kapalı, buzdolabının orta rafında, güçlü kokan yiyeceklerden uzakta.
+> Yoğurdu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/j/joghurt-quark-und-sahne
+
+825 Yoğurt ne kadar dayanır?
+~ yoğurt kaç gün dayanır | yoğurt ne zamana kadar yenir | yoğurt dayanma süresi | buzdolabında yoğurt kaç gün
+= Açılmışı buzdolabında genelde dört ila altı gün. Kapalısı tarihinden sonra da çoğu zaman iyidir.
+> Yoğurdu tüket | i4
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/j/joghurt-quark-und-sahne
+
+826 Yoğurt bozulmuş mu nasıl anlarım?
+~ yoğurt bozuldu mu | yoğurt küflendi | yoğurt tarihi geçmiş | eski yoğurt atılır mı
+= Bak, kokla ve biraz tat: her zamanki gibiyse iyidir. Küf varsa kabın tamamı çöpe.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/j/joghurt-quark-und-sahne
+
+827 Peynir nasıl saklanır?
+~ peynir saklamak | peynir nerede durmalı | peynir buzdolabına konur mu | peynir taze kalsın
+= Buzdolabının üst rafında, kâğıtta ya da peynir kabında, havasız değil. Ekmek kırıntısı olmasın, yoksa çabuk küflenir.
+> Peyniri kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kaese
+
+828 Peynir ne kadar dayanır?
+~ peynir kaç gün dayanır | peynir ne zamana kadar yenir | peynir dayanma süresi | buzdolabında peynir kaç gün
+= Yumuşak ve dilimli olan yaklaşık bir hafta, sert peynir parça hâlinde üç haftaya kadar.
+> Peyniri tüket | i7
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kaese
+
+829 Patates ne kadar dayanır?
+~ patates kaç gün dayanır | patates ne zamana kadar yenir | patates dayanma süresi | buzdolabında patates kaç gün
+= Normal bir evde yalnızca birkaç hafta. En uzun serin, karanlık ve havadar yerde dayanır.
+> Patatesi tüket | i21
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kartoffel
+
+830 Patates bozulmuş mu nasıl anlarım?
+~ patates bozuldu mu | patates küflendi | patates tarihi geçmiş | eski patates atılır mı
+= Yumuşak, çürük ya da çok yeşil olanlar çöpe. Yeni filizleniyorsa yakında tüket, filizleri ve yeşil yerleri bolca kes.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kartoffel
+
+831 Kurabiye nasıl saklanır?
+~ kurabiye saklamak | kurabiye nerede durmalı | kurabiye buzdolabına konur mu | kurabiye taze kalsın
+= Tamamen soğusun, sonra kutuya. Çıtırlar teneke kutuda, yumuşaklar plastik kutuda taze kalır. Her çeşidi ayrı sakla.
+> Kurabiyeyi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kekse-und-gebaeck
+
+832 Kurabiye dondurulur mu?
+~ kurabiye dondurmak | kurabiye buzluğa konur mu | donmuş kurabiye | kurabiye derin dondurucuda kaç ay
+= Evet, neredeyse hepsi. Yalnızca çikolata kaplı olanlar iyi olmaz. Oda sıcaklığında çöz.
+> Dondurucudaki kurabiyeyi tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kekse-und-gebaeck
+
+833 Kiraz nasıl saklanır?
+~ kiraz saklamak | kiraz nerede durmalı | kiraz buzdolabına konur mu | kiraz taze kalsın
+= Sebze çekmecesinde, en iyisi sapıyla. Yemeden hemen önce yıka.
+> Kirazı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kirschen
+
+834 Kiraz ne kadar dayanır?
+~ kiraz kaç gün dayanır | kiraz ne zamana kadar yenir | kiraz dayanma süresi | buzdolabında kiraz kaç gün
+= Buzdolabında yaklaşık iki üç gün.
+> Kirazı tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kirschen
+
+835 Kiraz dondurulur mu?
+~ kiraz dondurmak | kiraz buzluğa konur mu | donmuş kiraz | kiraz derin dondurucuda kaç ay
+= Evet, o zaman aylarca dayanır. Önce yıka, kurula ve çekirdeğini çıkar.
+> Dondurucudaki kirazı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kirschen
+
+836 Kiraz bozulmuş mu nasıl anlarım?
+~ kiraz bozuldu mu | kiraz küflendi | kiraz tarihi geçmiş | eski kiraz atılır mı
+= Vıcık ya da kahverengi yerler ve küf bozuk olduğunu gösterir. Tazesi serttir ve sapı yeşildir.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kirschen
+
+837 Kivi nasıl saklanır?
+~ kivi saklamak | kivi nerede durmalı | kivi buzdolabına konur mu | kivi taze kalsın
+= Sertler oda sıcaklığında, elmanın yanında daha çabuk olgunlaşır. Olgunlar sebze çekmecesine.
+> Kiviyi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kiwi
+
+838 Kivi ne kadar dayanır?
+~ kivi kaç gün dayanır | kivi ne zamana kadar yenir | kivi dayanma süresi | buzdolabında kivi kaç gün
+= Olgunlar buzdolabında iki haftaya kadar, kesilmişler bir iki gün.
+> Kiviyi tüket | i10
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kiwi
+
+839 Kivi dondurulur mu?
+~ kivi dondurmak | kivi buzluğa konur mu | donmuş kivi | kivi derin dondurucuda kaç ay
+= Evet, soyulmuş ve parça hâlinde aylarca dayanır. Sonra yumuşar, içecek karışımlarına iyi gider.
+> Dondurucudaki kiviyi tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kiwi
+
+840 Sarımsak ne kadar dayanır?
+~ sarımsak kaç gün dayanır | sarımsak ne zamana kadar yenir | sarımsak dayanma süresi | buzdolabında sarımsak kaç gün
+= Tazesi kuru ve havadar yerde iki aya kadar, kurusu altı ila on iki ay. Soyulmuş dişleri yakında tüket.
+> Sarımsağı tüket | i30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/knoblauch
+
+841 Lahana nasıl saklanır?
+~ lahana saklamak | lahana nerede durmalı | lahana buzdolabına konur mu | lahana taze kalsın
+= Serin ve karanlık, bodrumda ya da sebze çekmecesinde. Elma ve domatesin yanında olmasın.
+> Lahanayı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kohlgemuese
+
+842 Lahana ne kadar dayanır?
+~ lahana kaç gün dayanır | lahana ne zamana kadar yenir | lahana dayanma süresi | buzdolabında lahana kaç gün
+= Beyaz ve kırmızı lahana buzdolabında üç dört hafta, Çin lahanası yaklaşık bir hafta.
+> Lahanayı tüket | i21
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kohlgemuese
+
+843 Lahana dondurulur mu?
+~ lahana dondurmak | lahana buzluğa konur mu | donmuş lahana | lahana derin dondurucuda kaç ay
+= Evet, yaklaşık altı ila on iki ay dayanır. Önce kısa haşla, soğuk suyla soğut ve iyi süz.
+> Dondurucudaki lahanayı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kohlgemuese
+
+844 Alabaş nasıl saklanır?
+~ alabaş saklamak | alabaş nerede durmalı | alabaş buzdolabına konur mu | alabaş taze kalsın | yer lahanası nasıl saklanır
+= Yapraklarını kes ve yumrusunu sebze çekmecesine koy.
+> Alabaşı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kohlrabi
+
+845 Alabaş ne kadar dayanır?
+~ alabaş kaç gün dayanır | alabaş ne zamana kadar yenir | alabaş dayanma süresi | buzdolabında alabaş kaç gün | yer lahanası ne kadar dayanır
+= Buzdolabında bir haftaya kadar.
+> Alabaşı tüket | i7
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kohlrabi
+
+846 Konserve nasıl saklanır?
+~ konserve saklamak | konserve nerede durmalı | konserve buzdolabına konur mu | konserve taze kalsın
+= Serin, kuru ve karanlık yerde, örneğin bodrumda. Açılınca kalanı kapaklı kaba al ve buzdolabına koy.
+> Konserveyi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/konservendosen
+
+847 Konserve ne kadar dayanır?
+~ konserve kaç gün dayanır | konserve ne zamana kadar yenir | konserve dayanma süresi | buzdolabında konserve kaç gün
+= Hasarsız kutular çoğu zaman tarihinden yıllar sonra da iyidir. Yemeden önce bak ve kokla.
+> Konserveyi tüket | i365
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/konservendosen
+
+848 Konserve bozulmuş mu nasıl anlarım?
+~ konserve bozuldu mu | konserve küflendi | konserve tarihi geçmiş | eski konserve atılır mı
+= Şişmiş ya da çok ezilmiş kutu açılmadan çöpe gider. Lütfen tadına bakma.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/konservendosen
+
+849 Bal kabağı nasıl saklanır?
+~ bal kabağı saklamak | bal kabağı nerede durmalı | bal kabağı buzdolabına konur mu | bal kabağı taze kalsın
+= Bütün olanlar 10-13 derecelik kuru ve havadar odada iyi durur. Sapını bırak.
+> Bal kabağını kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kuerbis
+
+850 Bal kabağı ne kadar dayanır?
+~ bal kabağı kaç gün dayanır | bal kabağı ne zamana kadar yenir | bal kabağı dayanma süresi | buzdolabında bal kabağı kaç gün
+= Bütün ve serinde aylarca dayanır. Kesilmişi iyi örtülü, buzdolabında iki güne kadar.
+> Bal kabağını tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kuerbis
+
+851 Bal kabağı dondurulur mu?
+~ bal kabağı dondurmak | bal kabağı buzluğa konur mu | donmuş bal kabağı | bal kabağı derin dondurucuda kaç ay
+= Evet, beş aya kadar. Parçalara kes, kısa haşla ve soğuk suyla soğut.
+> Dondurucudaki bal kabağını tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kuerbis
+
+852 Pırasa nasıl saklanır?
+~ pırasa saklamak | pırasa nerede durmalı | pırasa buzdolabına konur mu | pırasa taze kalsın
+= Yıkamadan sebze çekmecesinde, tereyağı ve elmadan uzakta, çünkü koku verir.
+> Pırasayı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/l/lauch/porree
+
+853 Pırasa ne kadar dayanır?
+~ pırasa kaç gün dayanır | pırasa ne zamana kadar yenir | pırasa dayanma süresi | buzdolabında pırasa kaç gün
+= Çiğ buzdolabında bir haftaya kadar, pişmiş üç güne kadar.
+> Pırasayı tüket | i5
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/l/lauch/porree
+
+854 Pırasa dondurulur mu?
+~ pırasa dondurmak | pırasa buzluğa konur mu | donmuş pırasa | pırasa derin dondurucuda kaç ay
+= Evet, altı ila sekiz ay. Yıka, kes, kısa haşla ve soğut. Pişirmek için çözmek gerekmez.
+> Dondurucudaki pırasayı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/l/lauch/porree
+
+855 Un nasıl saklanır?
+~ un saklamak | un nerede durmalı | un buzdolabına konur mu | un taze kalsın
+= Kuru, karanlık ve çok sıcak olmayan yerde. Açılmışı sıkı kapalı kutuya al, nemden ve güveden korur.
+> Unu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/m/mehl-und-backzutaten
+
+856 Un ne kadar dayanır?
+~ un kaç gün dayanır | un ne zamana kadar yenir | un dayanma süresi | buzdolabında un kaç gün
+= Kuru ve iyi kapalıysa çoğu zaman tarihinden çok sonrasına kadar. Zamanla yalnızca daha az kabarır. Tam buğday unu beyazdan kısa dayanır.
+> Unu tüket | i180
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/m/mehl-und-backzutaten
+
+857 Un bozulmuş mu nasıl anlarım?
+~ un bozuldu mu | un küflendi | un tarihi geçmiş | eski un atılır mı
+= Bayat ya da acı kokuyorsa, topaklıysa ya da ince iplikler görürsen çöpe. Yoksa tarihinden sonra da çoğu zaman iyidir.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/m/mehl-und-backzutaten
+
+858 Havuç nasıl saklanır?
+~ havuç saklamak | havuç nerede durmalı | havuç buzdolabına konur mu | havuç taze kalsın
+= Yeşilini al ve sebze çekmecesine koy. Serin bodrumda kum dolu kutuda da uzun dayanır.
+> Havucu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/m/moehren
+
+859 Havuç ne kadar dayanır?
+~ havuç kaç gün dayanır | havuç ne zamana kadar yenir | havuç dayanma süresi | buzdolabında havuç kaç gün
+= Sebze çekmecesinde yaklaşık yedi ila on gün.
+> Havucu tüket | i7
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/m/moehren
+
+860 Havuç dondurulur mu?
+~ havuç dondurmak | havuç buzluğa konur mu | donmuş havuç | havuç derin dondurucuda kaç ay
+= Evet, yaklaşık dokuz ay. Küçük kes, kısa haşla ve soğuk suyla soğut.
+> Dondurucudaki havucu tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/m/moehren
+
+861 Havuç bozulmuş mu nasıl anlarım?
+~ havuç bozuldu mu | havuç küflendi | havuç tarihi geçmiş | eski havuç atılır mı
+= Küf ya da koyu lekeler varsa çöpe. Yumuşaklar hâlâ iyidir: gece bir bardak suya koy, yeniden çıtır olur.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/m/moehren
+
+862 Müsli nasıl saklanır?
+~ müsli saklamak | müsli nerede durmalı | müsli buzdolabına konur mu | müsli taze kalsın
+= Kuru, karanlık ve sıkı kapalı kutuda. Böyle ne nem ne güve girer.
+> Müsliyi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/m/muesli
+
+863 Müsli ne kadar dayanır?
+~ müsli kaç gün dayanır | müsli ne zamana kadar yenir | müsli dayanma süresi | buzdolabında müsli kaç gün
+= Açılmışı yaklaşık dört ila altı ay, kapalısı yaklaşık bir yıl.
+> Müsliyi tüket | i120
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/m/muesli
+
+864 Kuruyemiş nasıl saklanır?
+~ kuruyemiş saklamak | kuruyemiş nerede durmalı | kuruyemiş buzdolabına konur mu | kuruyemiş taze kalsın | ceviz nasıl saklanır | fındık nasıl saklanır
+= Kabuklular serin, kuru ve havadar yeri sever. Kabuksuz ya da öğütülmüş olanlar kapalı kutuda buzdolabında dursun.
+> Kuruyemişi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/n/nuesse
+
+865 Kuruyemiş ne kadar dayanır?
+~ kuruyemiş kaç gün dayanır | kuruyemiş ne zamana kadar yenir | kuruyemiş dayanma süresi | buzdolabında kuruyemiş kaç gün | ceviz ne kadar dayanır | fındık ne kadar dayanır
+= Kabuklu aylarca, kabuksuz ya da öğütülmüş yaklaşık dört hafta.
+> Kuruyemişi tüket | i28
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/n/nuesse
+
+866 Kuruyemiş dondurulur mu?
+~ kuruyemiş dondurmak | kuruyemiş buzluğa konur mu | donmuş kuruyemiş | kuruyemiş derin dondurucuda kaç ay | ceviz dondurulur mu | fındık dondurulur mu
+= Evet, on iki aya kadar. İyice ve havasız kapat.
+> Dondurucudaki kuruyemişi tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/n/nuesse
+
+867 Kuruyemiş bozulmuş mu nasıl anlarım?
+~ kuruyemiş bozuldu mu | kuruyemiş küflendi | kuruyemiş tarihi geçmiş | eski kuruyemiş atılır mı | ceviz bozulmuş mu | fındık bozulmuş mu
+= Tadı acıysa, bayat kokuyorsa ya da küf görürsen çöpe. Kabuğun içinde tıkırdıyorsa eskidir.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/n/nuesse
+
+868 Kuru makarna nasıl saklanır?
+~ kuru makarna saklamak | kuru makarna nerede durmalı | kuru makarna buzdolabına konur mu | kuru makarna taze kalsın
+= Kuru ve iyi kapalı, dolapta. Haşlanmışı buzdolabına girer.
+> Kuru makarnayı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/n/nudeln
+
+869 Kuru makarna ne kadar dayanır?
+~ kuru makarna kaç gün dayanır | kuru makarna ne zamana kadar yenir | kuru makarna dayanma süresi | buzdolabında kuru makarna kaç gün
+= Kuru durursa çoğu zaman tarihinden yıllar sonrasına kadar. Tam buğdaylısı yaklaşık altı ay.
+> Kuru makarnayı tüket | i180
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/n/nudeln
+
+870 Sıvı yağ nasıl saklanır?
+~ sıvı yağ saklamak | sıvı yağ nerede durmalı | sıvı yağ buzdolabına konur mu | sıvı yağ taze kalsın | zeytinyağı nasıl saklanır
+= Karanlık ve 20 derecenin altında, yani ocağın yanında değil. Keten yağı buzdolabına girer. Soğuktan oluşan pullar zarar vermez.
+> Sıvı yağı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/o/oel
+
+871 Sıvı yağ ne kadar dayanır?
+~ sıvı yağ kaç gün dayanır | sıvı yağ ne zamana kadar kullanılır | sıvı yağ dayanma süresi | buzdolabında sıvı yağ kaç gün | zeytinyağı ne kadar dayanır
+= Açılmış şişeyi dört ila altı haftada tüket. Kapalısı altı ila on iki ay dayanır.
+> Sıvı yağı tüket | i28
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/o/oel
+
+872 Sıvı yağ bozulmuş mu nasıl anlarım?
+~ sıvı yağ bozuldu mu | sıvı yağ küflendi | sıvı yağ tarihi geçmiş | eski sıvı yağ atılır mı | zeytinyağı bozulmuş mu
+= Kokusu ya da tadı acıysa at. Bozuk yağ iyi kapalı olarak normal çöpe gider, gidere değil.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/o/oel
+
+873 Portakal nasıl saklanır?
+~ portakal saklamak | portakal nerede durmalı | portakal buzdolabına konur mu | portakal taze kalsın | mandalina nasıl saklanır
+= Meyve kâsesinde ya da kilerde; buzdolabı pek iyi değil, çünkü orada tadını kaybeder.
+> Portakalı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/o/orange
+
+874 Portakal ne kadar dayanır?
+~ portakal kaç gün dayanır | portakal ne zamana kadar yenir | portakal dayanma süresi | buzdolabında portakal kaç gün | mandalina ne kadar dayanır
+= Olgunlar yaklaşık on gün dayanır. Küf var mı diye sık bak.
+> Portakalı tüket | i7
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/o/orange
+
+875 Portakal bozulmuş mu nasıl anlarım?
+~ portakal bozuldu mu | portakal küflendi | portakal tarihi geçmiş | eski portakal atılır mı | mandalina bozulmuş mu
+= Küflü ya da çürük yer varsa meyvenin tamamı çöpe. Buruşuk kabuk ise kötü işaret değildir.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/o/orange
+
+876 Biber nasıl saklanır?
+~ biber saklamak | biber nerede durmalı | biber buzdolabına konur mu | biber taze kalsın | dolmalık biber nasıl saklanır
+= Kilerde serin ve karanlıkta, çünkü çok soğuğu sevmez. Kesilmişi buzdolabına girer.
+> Biberi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/paprika
+
+877 Biber ne kadar dayanır?
+~ biber kaç gün dayanır | biber ne zamana kadar yenir | biber dayanma süresi | buzdolabında biber kaç gün | dolmalık biber ne kadar dayanır
+= Bütünü bir haftaya kadar, kesilmişi birkaç gün.
+> Biberi tüket | i5
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/paprika
+
+878 Biber bozulmuş mu nasıl anlarım?
+~ biber bozuldu mu | biber küflendi | biber tarihi geçmiş | eski biber atılır mı | dolmalık biber bozulmuş mu
+= İçinde küf ya da kahverengi leke varsa at. Buruşanı yalnızca su kaybetmiştir, sosa ya da fırın yemeğine iyi gider.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/paprika
+
+879 Şeftali nasıl saklanır?
+~ şeftali saklamak | şeftali nerede durmalı | şeftali buzdolabına konur mu | şeftali taze kalsın | nektarin nasıl saklanır
+= Olgunlar buzdolabına. Sertler oda sıcaklığında, elmanın yanında daha çabuk olgunlaşır.
+> Şeftaliyi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/pfirsich
+
+880 Şeftali ne kadar dayanır?
+~ şeftali kaç gün dayanır | şeftali ne zamana kadar yenir | şeftali dayanma süresi | buzdolabında şeftali kaç gün | nektarin ne kadar dayanır
+= Olgunken buzdolabında birkaç gün dayanır.
+> Şeftaliyi tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/pfirsich
+
+881 Şeftali dondurulur mu?
+~ şeftali dondurmak | şeftali buzluğa konur mu | donmuş şeftali | şeftali derin dondurucuda kaç ay | nektarin dondurulur mu
+= Evet, bir yıla kadar. Önce kabuğunu ve çekirdeğini çıkar.
+> Dondurucudaki şeftaliyi tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/pfirsich
+
+882 Erik nasıl saklanır?
+~ erik saklamak | erik nerede durmalı | erik buzdolabına konur mu | erik taze kalsın
+= Olgunlar sebze çekmecesine, hamlar oda sıcaklığında olgunlaşır. Yemeden hemen önce yıka.
+> Eriği kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/pflaume
+
+883 Erik ne kadar dayanır?
+~ erik kaç gün dayanır | erik ne zamana kadar yenir | erik dayanma süresi | buzdolabında erik kaç gün
+= Buzdolabında bir ila üç gün.
+> Eriği tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/pflaume
+
+884 Erik dondurulur mu?
+~ erik dondurmak | erik buzluğa konur mu | donmuş erik | erik derin dondurucuda kaç ay
+= Evet, yaklaşık altı ila on iki ay. Çekirdeğini çıkar ve önce iki üç saat ayrı ayrı dondur.
+> Dondurucudaki eriği tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/pflaume
+
+885 Mantar nasıl saklanır?
+~ mantar saklamak | mantar nerede durmalı | mantar buzdolabına konur mu | mantar taze kalsın | kültür mantarı nasıl saklanır
+= Sebze çekmecesinde havadar, en iyisi kâğıt torbada. Plastikte daha çabuk bozulur.
+> Mantarı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/pilze
+
+886 Mantar ne kadar dayanır?
+~ mantar kaç gün dayanır | mantar ne zamana kadar yenir | mantar dayanma süresi | buzdolabında mantar kaç gün | kültür mantarı ne kadar dayanır
+= Tazesi bir iki gün, pişmişi buzdolabında en fazla bir gün.
+> Mantarı tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/pilze
+
+887 Mantar bozulmuş mu nasıl anlarım?
+~ mantar bozuldu mu | mantar küflendi | mantar tarihi geçmiş | eski mantar atılır mı | kültür mantarı bozulmuş mu
+= Kötü kokuyor, yapışkan ya da küflüyse çöpe. Tazesi serttir, taşımadan kalan ezikler önemli değildir.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/pilze
+
+888 Ayva nasıl saklanır?
+~ ayva saklamak | ayva nerede durmalı | ayva buzdolabına konur mu | ayva taze kalsın
+= Serin, kuru ve biraz aralıklı, bodrumda ya da sebze çekmecesinde.
+> Ayvayı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/q/quitten
+
+889 Ayva ne kadar dayanır?
+~ ayva kaç gün dayanır | ayva ne zamana kadar yenir | ayva dayanma süresi | buzdolabında ayva kaç gün
+= İyi saklanırsa sekiz haftaya kadar.
+> Ayvayı tüket | i30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/q/quitten
+
+890 Ayva dondurulur mu?
+~ ayva dondurmak | ayva buzluğa konur mu | donmuş ayva | ayva derin dondurucuda kaç ay
+= Evet, en az altı ay. Önce soy, çekirdeklerini çıkar ve kısa haşla.
+> Dondurucudaki ayvayı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/q/quitten
+
+891 Turp nasıl saklanır?
+~ turp saklamak | turp nerede durmalı | turp buzdolabına konur mu | turp taze kalsın
+= Yapraklarını kes ve turpları sebze çekmecesine koy. Böyle kurumaz.
+> Turpu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/radieschen
+
+892 Turp ne kadar dayanır?
+~ turp kaç gün dayanır | turp ne zamana kadar yenir | turp dayanma süresi | buzdolabında turp kaç gün
+= Buzdolabında bir haftaya kadar.
+> Turpu tüket | i5
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/radieschen
+
+893 Çiğ pirinç nasıl saklanır?
+~ çiğ pirinç saklamak | çiğ pirinç nerede durmalı | çiğ pirinç buzdolabına konur mu | çiğ pirinç taze kalsın | pirinç nasıl saklanır
+= Oda sıcaklığında karanlık ve kuru, en iyisi sıkı kapalı kutuda.
+> Çiğ pirinci kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/reis
+
+894 Çiğ pirinç ne kadar dayanır?
+~ çiğ pirinç kaç gün dayanır | çiğ pirinç ne zamana kadar yenir | çiğ pirinç dayanma süresi | buzdolabında çiğ pirinç kaç gün | pirinç ne kadar dayanır
+= Beyazı kuru yerde çoğu zaman yıllarca. Esmeri yalnızca yaklaşık bir yıl, çünkü daha yağlıdır.
+> Çiğ pirinci tüket | i365
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/reis
+
+895 Çiğ pirinç bozulmuş mu nasıl anlarım?
+~ çiğ pirinç bozuldu mu | çiğ pirinç küflendi | çiğ pirinç tarihi geçmiş | eski çiğ pirinç atılır mı | pirinç bozulmuş mu
+= Acı kokuyorsa ya da güve görürsen çöpe. O zaman yanındakilere de bak.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/reis
+
+896 Ravent nasıl saklanır?
+~ ravent saklamak | ravent nerede durmalı | ravent buzdolabına konur mu | ravent taze kalsın
+= Nemli beze sarılı, buzdolabında.
+> Raventi kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/rhabarber
+
+897 Ravent ne kadar dayanır?
+~ ravent kaç gün dayanır | ravent ne zamana kadar yenir | ravent dayanma süresi | buzdolabında ravent kaç gün
+= Buzdolabında yaklaşık iki üç gün.
+> Raventi tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/rhabarber
+
+898 Ravent dondurulur mu?
+~ ravent dondurmak | ravent buzluğa konur mu | donmuş ravent | ravent derin dondurucuda kaç ay
+= Evet, çok iyi olur. Önce yıka, soy ve parçalara kes.
+> Dondurucudaki raventi tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/rhabarber
+
+899 Dana eti nasıl saklanır?
+~ dana eti saklamak | dana eti nerede durmalı | dana eti buzdolabına konur mu | dana eti taze kalsın | sığır eti nasıl saklanır
+= Üstü kapalı, buzdolabının en altında, sıfır ila dört derecede.
+> Dana etini kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/rindfleisch
+
+900 Dana eti ne kadar dayanır?
+~ dana eti kaç gün dayanır | dana eti ne zamana kadar yenir | dana eti dayanma süresi | buzdolabında dana eti kaç gün | sığır eti ne kadar dayanır
+= Çiğ bir iki gün, pişmiş iki üç gün. Pakette son kullanma tarihi geçerlidir.
+> Dana etini tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/rindfleisch
+
+901 Dana eti dondurulur mu?
+~ dana eti dondurmak | dana eti buzluğa konur mu | donmuş dana eti | dana eti derin dondurucuda kaç ay | sığır eti dondurulur mu
+= Evet, yedi ila on ay. Havasız kapat ve buzdolabında çöz.
+> Dondurucudaki dana etini tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/rindfleisch
+
+902 Brüksel lahanası nasıl saklanır?
+~ Brüksel lahanası saklamak | Brüksel lahanası nerede durmalı | Brüksel lahanası buzdolabına konur mu | Brüksel lahanası taze kalsın
+= Yıkamadan, nemli bezde sebze çekmecesinde; elma ve domatesin yanında değil.
+> Brüksel lahanasını kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/rosenkohl
+
+903 Brüksel lahanası ne kadar dayanır?
+~ Brüksel lahanası kaç gün dayanır | Brüksel lahanası ne zamana kadar yenir | Brüksel lahanası dayanma süresi | buzdolabında Brüksel lahanası kaç gün
+= Çiğ bir haftaya kadar, pişmiş buzdolabında yaklaşık üç gün.
+> Brüksel lahanasını tüket | i5
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/rosenkohl
+
+904 Brüksel lahanası bozulmuş mu nasıl anlarım?
+~ Brüksel lahanası bozuldu mu | Brüksel lahanası küflendi | Brüksel lahanası tarihi geçmiş | eski Brüksel lahanası atılır mı
+= Küf, siyah leke ya da kötü koku varsa çöpe. Sarı yapraklar yalnızca şunu söyler: yakında pişir.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/r/rosenkohl
+
+905 Meyve suyu nasıl saklanır?
+~ meyve suyu saklamak | meyve suyu nerede durmalı | meyve suyu buzdolabına konur mu | meyve suyu taze kalsın
+= Kapalısı kilerde, açılmışı buzdolabının kapağında. Mağazanın soğuk bölümünden alınan hep soğukta durmalı.
+> Meyve suyunu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/saft-und-smoothie
+
+906 Meyve suyu ne kadar dayanır?
+~ meyve suyu kaç gün dayanır | meyve suyu ne zamana kadar kullanılır | meyve suyu dayanma süresi | buzdolabında meyve suyu kaç gün
+= Açılmışı buzdolabında yalnızca birkaç gün. Taze sıkılmışı 48 saat içinde içmek daha iyi.
+> Meyve suyunu tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/saft-und-smoothie
+
+907 Tuz nasıl saklanır?
+~ tuz saklamak | tuz nerede durmalı | tuz buzdolabına konur mu | tuz taze kalsın
+= Oda sıcaklığında kuru yerde, buzdolabında değil.
+> Tuzu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/salz
+
+908 Tuz ne kadar dayanır?
+~ tuz kaç gün dayanır | tuz ne zamana kadar yenir | tuz dayanma süresi | buzdolabında tuz kaç gün
+= Sınırsız. En fazla topaklanır. Paketteki tarih yalnızca topaklanma önleyici içindir.
+> Tuzu tüket | i365
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/salz
+
+909 Ekşi krema nasıl saklanır?
+~ ekşi krema saklamak | ekşi krema nerede durmalı | ekşi krema buzdolabına konur mu | ekşi krema taze kalsın
+= İyi kapalı, buzdolabında.
+> Ekşi kremayı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/sauermilchprodukte
+
+910 Ekşi krema ne kadar dayanır?
+~ ekşi krema kaç gün dayanır | ekşi krema ne zamana kadar yenir | ekşi krema dayanma süresi | buzdolabında ekşi krema kaç gün
+= Açılmışı buzdolabında yalnızca birkaç gün. Kapalısı çoğu zaman tarihinden haftalar sonra da iyidir.
+> Ekşi kremayı tüket | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/sauermilchprodukte
+
+911 Salam nasıl saklanır?
+~ salam saklamak | salam nerede durmalı | salam buzdolabına konur mu | salam taze kalsın | sucuk nasıl saklanır | jambon nasıl saklanır
+= İyi sarılı, buzdolabının ortasında, dört ila yedi derecede. Bütün salam serin ve kuru yerde asılı da durabilir.
+> Salamı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schinken-und-wurst
+
+912 Salam ne kadar dayanır?
+~ salam kaç gün dayanır | salam ne zamana kadar yenir | salam dayanma süresi | buzdolabında salam kaç gün | sucuk ne kadar dayanır | jambon ne kadar dayanır
+= Dilimli yaklaşık üç, parça hâlinde yaklaşık altı gün. Şarküteriden alınanı iki günde yemek daha iyi.
+> Salamı tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schinken-und-wurst
+
+913 Salam dondurulur mu?
+~ salam dondurmak | salam buzluğa konur mu | donmuş salam | salam derin dondurucuda kaç ay | sucuk dondurulur mu | sosis dondurulur mu
+= Evet ama kendi paketinde değil. İyi kapanan poşet ya da kutuyu havasız kullan.
+> Dondurucudaki salamı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schinken-und-wurst
+
+914 Çikolata nasıl saklanır?
+~ çikolata saklamak | çikolata nerede durmalı | çikolata buzdolabına konur mu | çikolata taze kalsın
+= 12-18 derecede karanlık ve kuru, iyi sarılı. Buzdolabına koyma, orada beyazlaşır.
+> Çikolatayı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schokolade
+
+915 Çikolata dondurulur mu?
+~ çikolata dondurmak | çikolata buzluğa konur mu | donmuş çikolata | çikolata derin dondurucuda kaç ay
+= Evet, havasız iyi kapalı. Kapalı pakette çöz, yoksa nem çeker.
+> Dondurucudaki çikolatayı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schokolade
+
+916 Çikolata bozulmuş mu nasıl anlarım?
+~ çikolata bozuldu mu | çikolata küflendi | çikolata tarihi geçmiş | eski çikolata atılır mı
+= Beyaz tabaka zararsızdır, yalnızca yağ ya da şekerdir. Kokusu ya da tadı acıysa at.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schokolade
+
+917 Domuz eti nasıl saklanır?
+~ domuz eti saklamak | domuz eti nerede durmalı | domuz eti buzdolabına konur mu | domuz eti taze kalsın
+= Üstü kapalı, buzdolabının en altında, sıfır ila dört derecede.
+> Domuz etini kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schweinefleisch
+
+918 Domuz eti ne kadar dayanır?
+~ domuz eti kaç gün dayanır | domuz eti ne zamana kadar yenir | domuz eti dayanma süresi | buzdolabında domuz eti kaç gün
+= Parça hâlinde bir iki gün, doğranmış en fazla bir gün. Pakette son kullanma tarihi geçerlidir.
+> Domuz etini tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schweinefleisch
+
+919 Domuz eti dondurulur mu?
+~ domuz eti dondurmak | domuz eti buzluğa konur mu | donmuş domuz eti | domuz eti derin dondurucuda kaç ay
+= Evet, yağsızı beş ila yedi ay, yağlısı yalnızca iki üç ay. Buzdolabında yavaşça çöz.
+> Dondurucudaki domuz etini tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schweinefleisch
+
+920 Kuşkonmaz nasıl saklanır?
+~ kuşkonmaz saklamak | kuşkonmaz nerede durmalı | kuşkonmaz buzdolabına konur mu | kuşkonmaz taze kalsın
+= Beyazı nemli beze sarılı sebze çekmecesinde. Yeşili en iyisi buzdolabında az suda dik dursun.
+> Kuşkonmazı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/spargel
+
+921 Kuşkonmaz ne kadar dayanır?
+~ kuşkonmaz kaç gün dayanır | kuşkonmaz ne zamana kadar yenir | kuşkonmaz dayanma süresi | buzdolabında kuşkonmaz kaç gün
+= Soyulmamış iki üç gün, soyulmuş en fazla bir gün.
+> Kuşkonmazı tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/spargel
+
+922 Kuşkonmaz bozulmuş mu nasıl anlarım?
+~ kuşkonmaz bozuldu mu | kuşkonmaz küflendi | kuşkonmaz tarihi geçmiş | eski kuşkonmaz atılır mı
+= Bayat kokuyorsa, çok yumuşaksa ya da ucundan sıvı çıkıyorsa çöpe. Tazesi birbirine sürtünce gıcırdar.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/spargel
+
+923 Bektaşi üzümü nasıl saklanır?
+~ bektaşi üzümü saklamak | bektaşi üzümü nerede durmalı | bektaşi üzümü buzdolabına konur mu | bektaşi üzümü taze kalsın
+= Yıkamadan sığ bir tabakta buzdolabında.
+> Bektaşi üzümünü kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/stachelbeere
+
+924 Bektaşi üzümü ne kadar dayanır?
+~ bektaşi üzümü kaç gün dayanır | bektaşi üzümü ne zamana kadar yenir | bektaşi üzümü dayanma süresi | buzdolabında bektaşi üzümü kaç gün
+= Olgunken buzdolabında bir iki gün.
+> Bektaşi üzümünü tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/stachelbeere
+
+925 Bektaşi üzümü dondurulur mu?
+~ bektaşi üzümü dondurmak | bektaşi üzümü buzluğa konur mu | donmuş bektaşi üzümü | bektaşi üzümü derin dondurucuda kaç ay
+= Evet, o zaman aylarca dayanır. Yıka, kurula ve önce ayrı ayrı dondur.
+> Dondurucudaki bektaşi üzümünü tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/stachelbeere
+
+926 Çay nasıl saklanır?
+~ çay saklamak | çay nerede durmalı | çay buzdolabına konur mu | çay taze kalsın
+= Kuru ve karanlık, sıkı kapalı kutuda; buzdolabında değil.
+> Çayı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/t/tee
+
+927 Çay ne kadar dayanır?
+~ çay kaç gün dayanır | çay ne zamana kadar kullanılır | çay dayanma süresi | buzdolabında çay kaç gün
+= Siyah çay ve poşetler yaklaşık iki üç yıl, yeşil çay 12-18 ay, bitki çayları bir iki yıl.
+> Çayı tüket | i365
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/t/tee
+
+928 Tost ekmeği nasıl saklanır?
+~ tost ekmeği saklamak | tost ekmeği nerede durmalı | tost ekmeği buzdolabına konur mu | tost ekmeği taze kalsın
+= Kendi poşetinde iyi kapalı, serin ve kuru yerde.
+> Tost ekmeğini kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/t/toast
+
+929 Tost ekmeği ne kadar dayanır?
+~ tost ekmeği kaç gün dayanır | tost ekmeği ne zamana kadar yenir | tost ekmeği dayanma süresi | buzdolabında tost ekmeği kaç gün
+= Yaklaşık beş ila yedi gün.
+> Tost ekmeğini tüket | i5
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/t/toast
+
+930 Tost ekmeği dondurulur mu?
+~ tost ekmeği dondurmak | tost ekmeği buzluğa konur mu | donmuş tost ekmeği | tost ekmeği derin dondurucuda kaç ay
+= Evet, dondurucu poşetinde yaklaşık üç ay. Dilimler donmuş hâlde doğrudan tost makinesine girer.
+> Dondurucudaki tost ekmeğini tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/t/toast
+
+931 Tofu nasıl saklanır?
+~ tofu saklamak | tofu nerede durmalı | tofu buzdolabına konur mu | tofu taze kalsın
+= Buzdolabında; açıldıktan sonra en iyisi kutuda suyun içinde. Suyu düzenli değiştir.
+> Tofuyu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/t/tofu
+
+932 Domates ne kadar dayanır?
+~ domates kaç gün dayanır | domates ne zamana kadar yenir | domates dayanma süresi | buzdolabında domates kaç gün
+= Oda sıcaklığında dört ila yedi gün. Buzdolabında tadını kaybeder.
+> Domatesi tüket | i4
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/t/tomate
+
+933 Domates bozulmuş mu nasıl anlarım?
+~ domates bozuldu mu | domates küflendi | domates tarihi geçmiş | eski domates atılır mı
+= Küflenenler tamamen çöpe, çünkü sporlar meyveye dağılır. Küçük ezikleri kesebilirsin.
+> Kileri kontrol et | d30
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/t/tomate
+
+934 Üzüm nasıl saklanır?
+~ üzüm saklamak | üzüm nerede durmalı | üzüm buzdolabına konur mu | üzüm taze kalsın
+= Sebze çekmecesinde serin ve karanlık. Kuru olmalı, yoksa küflenir.
+> Üzümü kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/t/trauben
+
+935 Üzüm ne kadar dayanır?
+~ üzüm kaç gün dayanır | üzüm ne zamana kadar yenir | üzüm dayanma süresi | buzdolabında üzüm kaç gün
+= Yaklaşık bir hafta, iyice kuruysa iki haftaya kadar.
+> Üzümü tüket | i7
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/t/trauben
+
+936 Üzüm dondurulur mu?
+~ üzüm dondurmak | üzüm buzluğa konur mu | donmuş üzüm | üzüm derin dondurucuda kaç ay
+= Evet, on iki aya kadar. Donmuşu yazın serin bir atıştırmalık da olur.
+> Dondurucudaki üzümü tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/t/trauben
+
+937 Pancar nasıl saklanır?
+~ pancar saklamak | pancar nerede durmalı | pancar buzdolabına konur mu | pancar taze kalsın | kırmızı pancar nasıl saklanır
+= Yapraksız sebze çekmecesinde ya da karanlık bodrumda nemli kumda. Plastikte kolay küflenir.
+> Pancarı kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/w/wurzelgemuese
+
+938 Pancar ne kadar dayanır?
+~ pancar kaç gün dayanır | pancar ne zamana kadar yenir | pancar dayanma süresi | buzdolabında pancar kaç gün | kırmızı pancar ne kadar dayanır
+= Buzdolabında yaklaşık sekiz gün, pişmişi iki üç gün.
+> Pancarı tüket | i7
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/w/wurzelgemuese
+
+939 Pancar dondurulur mu?
+~ pancar dondurmak | pancar buzluğa konur mu | donmuş pancar | pancar derin dondurucuda kaç ay | kırmızı pancar dondurulur mu
+= Evet, on iki aya kadar. Önce üç ila beş dakika haşla ve soğuk suyla soğut.
+> Dondurucudaki pancarı tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/w/wurzelgemuese
+
+940 Limon nasıl saklanır?
+~ limon saklamak | limon nerede durmalı | limon buzdolabına konur mu | limon taze kalsın
+= Serin bir odada havadar, buzdolabı pek iyi değil. Kesilmişi alüminyum folyoyla örtme.
+> Limonu kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/z/zitrusfruechte
+
+941 Limon ne kadar dayanır?
+~ limon kaç gün dayanır | limon ne zamana kadar yenir | limon dayanma süresi | buzdolabında limon kaç gün
+= İyi saklanırsa haftalarca.
+> Limonu tüket | i14
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/z/zitrusfruechte
+
+942 Limon dondurulur mu?
+~ limon dondurmak | limon buzluğa konur mu | donmuş limon | limon derin dondurucuda kaç ay
+= Evet, bütün, dilim ya da suyu olarak. Önce yıka. Çözülünce yumuşar ve kolay sıkılır.
+> Dondurucudaki limonu tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/z/zitrusfruechte
+
+943 Sakız kabağı nasıl saklanır?
+~ sakız kabağı saklamak | sakız kabağı nerede durmalı | sakız kabağı buzdolabına konur mu | sakız kabağı taze kalsın | kabak nasıl saklanır
+= Serin ve karanlık bir yerde, örneğin bodrumda. Kısa süre için sebze çekmecesi de olur. Kesilmişi buzdolabına girer.
+> Sakız kabağını kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/z/zucchini
+
+944 Sakız kabağı ne kadar dayanır?
+~ sakız kabağı kaç gün dayanır | sakız kabağı ne zamana kadar yenir | sakız kabağı dayanma süresi | buzdolabında sakız kabağı kaç gün | kabak ne kadar dayanır
+= Yaklaşık bir hafta, kesilmişi yalnızca iki gün.
+> Sakız kabağını tüket | i5
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/z/zucchini
+
+945 Sakız kabağı dondurulur mu?
+~ sakız kabağı dondurmak | sakız kabağı buzluğa konur mu | donmuş sakız kabağı | sakız kabağı derin dondurucuda kaç ay | kabak dondurulur mu
+= Evet, dört aya kadar. Dilimle, kısa haşla ve soğuk suyla soğut.
+> Dondurucudaki sakız kabağını tüket | i90
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/z/zucchini
+
+946 Şeker nasıl saklanır?
+~ şeker saklamak | şeker nerede durmalı | şeker buzdolabına konur mu | şeker taze kalsın
+= Sıkı kapalı kutuda kuru yerde, ocağın ya da fırının yanında değil. Yoksa topaklanır.
+> Şekeri kontrol et | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/z/zucker
+
+947 Şeker ne kadar dayanır?
+~ şeker kaç gün dayanır | şeker ne zamana kadar yenir | şeker dayanma süresi | buzdolabında şeker kaç gün
+= Kuru kalırsa neredeyse sınırsız.
+> Şekeri tüket | i365
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/z/zucker
+
+948 Soğan ne kadar dayanır?
+~ soğan kaç gün dayanır | soğan ne zamana kadar yenir | soğan dayanma süresi | buzdolabında soğan kaç gün
+= Mutfakta genelde birkaç hafta, serin ve havadar bodrumda türüne göre dokuz aya kadar.
+> Soğanı tüket | i21
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/z/zwiebeln
+
+1024 Balık dondurulur mu?
+~ balık dondurmak | balık buzluğa konur mu | donmuş balık | balık derin dondurucuda kaç ay
+= Evet, olabildiğince taze ve havasız iyi kapalı. O zaman aylarca dayanır, yağlısı yağsızdan kısa. Buzdolabında çöz ve yeniden dondurma.
+> Dondurucudaki balığı tüket | i60
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/fisch-alles-zu-haltbarkeit-und-lagerung-58927
+
+1025 Füme somon ne kadar dayanır?
+~ füme somon kaç gün dayanır | füme somon ne zamana kadar yenir | füme somon dayanma süresi | buzdolabında füme somon kaç gün
+= Buzdolabında yaklaşık iki ila dört gün. Pakette tarih geçerlidir, açılınca yakında ye.
+> Füme somonu tüket | i2
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fisch
+
+1026 Yumurtanın hâlâ iyi olduğunu nasıl anlarım?
+~ yumurta testi | yumurta suda yüzüyor | yumurta bozuk mu
+= Bir bardak suya koy. Dipte kalırsa tazedir. Yüzerse eskidir. Tarihinden sonra yumurtayı yalnızca iyi pişmiş ye, çürük kokuyorsa at.
+> Yumurtaları tüket | i5
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/eier
+
+1027 Küflü ekmek yenir mi?
+~ ekmekte küf var | ekmek küflendi | küflü yeri kessem
+= Hayır, ekmeğin tamamını at. Küçük lekede bile küf çoğu zaman görünmeden her yerdedir. Sonra ekmek kutusunu sirkeli suyla temizle.
+> Ekmek kutusunu temizle | d14
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/b/brot
+
+1028 Küflü peynir yenir mi?
+~ peynirde küf var | kaşar küflendi | küflü yeri kesilir mi
+= Sert parça peynirde küçük yeri bolca, yaklaşık bir santim kes. Yumuşak, dilimli ya da birkaç lekeli olanın hepsi çöpe. Camembert'in kendi küfü elbette iyidir.
+> Peyniri tüket | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kaese
+
+1029 Küflü reçel yenir mi?
+~ reçelde küf var | reçel küflendi | reçelin üstünde beyazlık
+= Hayır, kavanozun tamamını at. Hep temiz kaşık kullan, o zaman çabuk küflenmez.
+> Reçel al | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/konfituere-und-marmelade
+
+1030 Filizlenmiş patates yenir mi?
+~ patates filizlendi | yeşil patates zehirli mi | patateste göz çıktı
+= Evet, yalnızca küçük filizi ya da az yeşil yeri varsa. İkisini de bolca kes. Çok yeşil ya da çok filizli olanlar çöpe.
+> Patatesleri tüket | i3
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kartoffel
+
+1031 Haşlanmış patates ne kadar dayanır?
+~ haşlanmış patates kaç gün | pişmiş patates buzdolabında | dünkü patates yenir mi
+= Buzdolabında bir iki gün. Uzun süre ılık bırakma, çünkü bozuk olduğu belli olmaz.
+> Haşlanmış patatesleri tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/k/kartoffel
+
+1032 Ketçap ne kadar dayanır?
+~ açılmış ketçap | hardal ne kadar dayanır | mayonez ne kadar dayanır
+= Açılmışı buzdolabında birkaç ay, temiz kaşıkla alırsan. Hardal ve hazır soslar için de geçerli. Mayonezde pakette yazana bak.
+> Soslara bak | m2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/ketchup-senf-und-co-haltbarkeit-und-lagerung-von-fertigsaucen-58926
+
+1033 Bebekler bal yiyebilir mi?
+~ bebeğe bal | bal kaç yaşında verilir | bir yaşından küçüğe bal
+= Hayır, ancak birinci yaş gününden sonra. Balda bebekler için tehlikeli bakteriler olabilir.
+> Çocuğum artık bal yiyebilir | l0
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/honig-gesund-oder-bedenklich-90918
+
+1034 Bal ne kadar dayanır?
+~ bal bozulur mu | bal şekerlendi | donmuş bal
+= İyi kapalı, karanlık ve kuruysa çok uzun, çoğu zaman yıllarca. Sertleştiyse kavanozu sıcak değil ılık suya koy. Böyle yeniden akışkan olur.
+> Kileri kontrol et | m6
+# Tipp
+
+1035 Açılmış şarap ne kadar dayanır?
+~ açık şarap kaç gün | kırmızı şarap açıldıktan sonra | köpüklü şarap kaç gün
+= İyi kapalı, beyazı buzdolabında yaklaşık üç ila beş gün, kırmızısı iki ila beş gün. Köpüklü şarabın gazı bir iki günde gider. Kalanı sosa iyi gider.
+> Açık şarabı bitir | i3
+# Tipp
+
+1036 Kahve nasıl saklanır?
+~ kahve bayatlamasın | kahve buzdolabına konur mu | çekirdek kahve saklama
+= Havasız kapalı, karanlık ve kuru dolapta, buzdolabında değil. Açılmış öğütülmüş kahve yaklaşık iki üç hafta gerçekten lezzetlidir, çekirdek daha uzun.
+> Kahve al | i21
+# Tipp
+
+1037 Kahvem neden acı oluyor?
+~ kahve acı | kahvem yanık tadıyor | acı kahve neden
+= Genelde su çok sıcaktı, kahve çok ince ya da fazlaydı veya uzun süre sıcak kaldı. Kaynadıktan biraz sonraki suyu kullan ve daha kalın öğüt. Makineyi de temizle.
+> Kahve makinesini temizle | m1
+# Tipp
+
+1038 Pirinç pişirmeden önce yıkanır mı?
+~ pirinci yıkamak | basmati yıkanır mı | pirincin nişastası
+= Basmati ve yaseminde değer, daha az yapışır. Su neredeyse berrak akana kadar durula. Sütlaç ve risotto pirinci yıkanmaz, kremsi kalmalı.
+> Pirinç al | i3
+# Tipp
+
+1039 Havucu soymak gerekir mi?
+~ havuç soyulur mu | havucu kabuklu yemek | havuç kabuğu
+= Hayır, iyi yıkayıp fırçalamak yeter. Yalnızca kabuğu eski, topraklı ya da acıysa soy.
+> Havuç al | i3
+# Tipp
+
+1040 Muz dondurulur mu?
+~ muz dondurmak | muz buzluğa konur mu | donmuş muz | muz derin dondurucuda kaç ay
+= Evet, soyulmuş ve parça hâlinde. Donmuşu içeceklere ya da kremalı dondurmaya çekebilirsin. Kararanlar muzlu ekmeğe ya da pankeke de iyi gider.
+> Dondurucudaki muzu tüket | i1
+# Tipp
+
+1041 Çorba dondurulur mu?
+~ çorba dondurmak | çorba buzluğa konur mu | donmuş çorba | çorba derin dondurucuda kaç ay
+= Evet, çok iyi olur. Soğusun, porsiyonlara böl ve kapta biraz boşluk bırak. İki üç ayda en lezzetlidir. Krema ve makarnayı çözdükten sonra ekle.
+> Dondurucudaki çorbayı tüket | i60
+# Tipp
+
+1042 Kek dondurulur mu?
+~ kek dondurmak | kek buzluğa konur mu | donmuş kek | kek derin dondurucuda kaç ay | pasta dondurulur mu
+= Evet; kuru kek, mayalı çörek ve muffin çok iyi, en iyisi dilim hâlinde. Yaklaşık üç ay dayanır. Kremalı ya da jöleli pastalar çözülünce su bırakır.
+> Dondurucudaki keki tüket | i60
+# Tipp
+
+1043 Kek ne kadar dayanır?
+~ kek kaç gün taze kalır | pasta kaç gün dayanır | kek nasıl saklanır
+= Kuru kek iyi örtülü yaklaşık üç ila beş gün, meyveli bir iki gün. Kremalı pastalar buzdolabına girer ve bir iki günde yenmeli.
+> Pastayı bitir | i2
+# Tipp
+
+1044 Peynir dondurulur mu?
+~ peynir dondurmak | peynir buzluğa konur mu | donmuş peynir | peynir derin dondurucuda kaç ay
+= Evet, en iyisi rendelenmiş ya da dilimli. İki üç ay dayanır, sonra biraz ufalanır; pizza ve fırın yemeği için birebirdir.
+> Dondurucudaki peyniri tüket | i60
+# Tipp
+
+1045 Süt dondurulur mu?
+~ süt dondurmak | süt buzluğa konur mu | donmuş süt | süt derin dondurucuda kaç ay
+= Evet ama şişeyi tam doldurma, çünkü genleşir. Buzdolabında çözdükten sonra iyi salla. Daha çok kahve, kek ve sosa uyar. Krema sonradan çırpılmaz.
+> Dondurucudaki sütü tüket | i30
+# Tipp
+
+1046 Patates dondurulur mu?
+~ patates dondurmak | patates buzluğa konur mu | donmuş patates | patates derin dondurucuda kaç ay
+= Çiği hayır, vıcık ve tatlımsı olur. Buna karşılık püre, kroket ve çorba iyi donar.
+> Dondurucudaki patatesi tüket | i60
+# Tipp
+
+1047 Haşlanmış makarna dondurulur mu?
+~ haşlanmış makarna dondurmak | haşlanmış makarna buzluğa konur mu | donmuş haşlanmış makarna | haşlanmış makarna derin dondurucuda kaç ay
+= Evet, biraz az haşla, yoksa çözülünce yumuşar. Soslu ya da lazanya olarak daha iyi olur. İki üç ay lezzetli kalır.
+> Dondurucudaki haşlanmış makarnayı tüket | i60
+# Tipp
+
+1048 Domates dondurulur mu?
+~ domates dondurmak | domates buzluğa konur mu | donmuş domates | domates derin dondurucuda kaç ay
+= Evet, bütün ya da parça hâlinde. Çözülünce yumuşar ama sos ve çorba için birebirdir. Kabuğu o zaman kolay soyulur.
+> Dondurucudaki domatesi tüket | i90
+# Tipp
+
+1049 Biber dondurulur mu?
+~ biber dondurmak | biber buzluğa konur mu | donmuş biber | biber derin dondurucuda kaç ay | dolmalık biber dondurulur mu
+= Evet, yıka, şerit kes ve yassı dondur. Donmuş hâlde tavaya girer. Salatalık ve marul uygun değil, vıcıklaşır.
+> Dondurucudaki biberi tüket | i90
+# Tipp
+
+1050 Taze otlar dondurulur mu?
+~ taze otlar dondurmak | taze otlar buzluğa konur mu | donmuş taze otlar | taze otlar derin dondurucuda kaç ay | maydanoz dondurulur mu
+= Evet, doğranmış olarak kutuda ya da biraz su veya yağla buz kalıbında. Böylece sos ve çorba için hep küçük porsiyonun olur.
+> Dondurucudaki taze otları tüket | i1
+# Tipp
+
+1051 Zencefil dondurulur mu?
+~ zencefil dondurmak | zencefil buzluğa konur mu | donmuş zencefil | zencefil derin dondurucuda kaç ay
+= Evet, donmuşken rendeleyebilirsin bile. Tazesi beze sarılı sebze çekmecesinde yaklaşık iki üç hafta dayanır.
+> Dondurucudaki zencefili tüket | i14
+# Tipp
+
+1052 Avokado dondurulur mu?
+~ avokado dondurmak | avokado buzluğa konur mu | donmuş avokado | avokado derin dondurucuda kaç ay
+= Evet, en iyisi biraz limon suyuyla ezilmiş. Parça hâlinde yumuşar, yalnızca sos ya da içeceğe uyar.
+> Dondurucudaki avokadoyu tüket | i60
+# Tipp
+
+1053 Mantar yeniden ısıtılır mı?
+~ mantarlı yemek ısıtmak | dünkü mantar yenir mi | mantar ertesi gün
+= Evet, piştikten sonra çabuk buzdolabına girdiyse. Ertesi gün ye ve iyice ısıt.
+> Mantarları ye | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/p/pilze
+
+1054 Çikolatadaki beyaz tabaka nedir?
+~ çikolata beyazladı | çikolatada küf mü | çikolatanın üstü gri
+= Küf değil, sıcakta ya da nemde yüzeye çıkan yağ ya da şekerdir. Rahatça yiyebilir ya da hamur işinde kullanabilirsin.
+> Çikolatayı tüket | i7
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schokolade
+
+1055 Yumuşayan havuç nasıl çıtır olur?
+~ havuçlar pörsüdü | pörsümüş havuç | lastik gibi havuç
+= Gece bir bardak suya koy, yeniden çıtır olur. Yumuşakları doğrudan da pişirebilirsin.
+> Havuçları tüket | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/m/moehren
+
+1056 Buruşan elmalarla ne yapılır?
+~ elma püresi | pörsümüş elma | elma kompostosu
+= Püre yap: soy, doğra, az suyla yaklaşık 15 dakika pişir ve ez. Elmalı kek ya da elmalı krep de iyi olur.
+> Elma püresi yap | i1
+# Tipp
+
+1057 Hangi yiyecekler buzdolabına konmaz?
+~ buzdolabına ne konmaz | buzdolabı dışında ne durur | hangi meyve dolapta durmaz
+= Domates, patates, soğan, sarımsak, muz, narenciye, avokado ve ekmek dışarıda daha iyi durur. Soğukta tadını kaybeder ya da çabuk bozulur.
+> Kileri düzenle | i1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/tipps-fuer-zu-hause/richtig-lagern
+
+1058 Buzdolabı nasıl doğru yerleştirilir?
+~ buzdolabı düzeni | et hangi rafta durur | buzdolabı rafları
+= En alt, sebze çekmecesinin üstü en soğuktur: oraya et ve balık. Ortaya süt ürünleri, üste peynir ve artanlar. Tereyağı ve içecek kapağa, meyve sebze çekmeceye.
+> Buzdolabını düzenle | m1
+# Zu gut für die Tonne | https://www.zugutfuerdietonne.de/tipps-fuer-zu-hause/richtig-lagern
+
+1121 Sıcak yemek buzdolabına konur mu?
+~ yemeği sıcak dolaba koymak | yemek soğumadan dolap | sıcak çorba buzdolabı
+= Önce soğusun ama en fazla yaklaşık iki saat, sonra buzdolabına koy. Sığ kaplarda daha hızlıdır. Yoksa sıcak yemek diğer yiyecekleri ısıtır.
+> Yemeği buzdolabına koy | i1
+# Tipp
+
+1122 Bal kabağı nasıl pişirilir?
+~ kabak kaç dakika pişer | fırında bal kabağı | hokkaido kabağı soyulur mu
+= Küp küp tencerede yaklaşık 15, fırında 200 derecede yaklaşık 30 dakika ister. Hokkaido kabuğuyla yenir, bal kabağı ise soyulmuş daha iyi. Tadı acıysa yeme.
+> Bal kabağı al | i1
+# Tipp
+
+1123 Evde yoğurt nasıl yapılır?
+~ yoğurt mayalamak | ev yoğurdu | yoğurdum tutmadı
+= Bir litre uzun ömürlü sütü yaklaşık 45 dereceye ısıt ve üç kaşık sade yoğurt karıştır. Temiz kavanozlarda sekiz saat sıcak tut, örneğin ışığı yanan fırında. Sonra buzdolabına.
+> Yoğurdu buzdolabına koy | i1
+# Tipp
+
+1124 Pırasa nasıl kesilir?
+~ pırasa temizlemek | pırasada kum | pırasa doğramak
+= Kökünü ve solmuş yapraklarını kes, boyuna yar. Katların arasındaki kumu yıka, sonra halka halka kes. Açık yeşil kısmı da lezzetlidir.
+> Pırasa al | i1
+# Tipp
+
+1125 Mısır nişastası yerine ne kullanılır?
+~ mısır nişastası yok | mısır nişastası yerine un | maizena yerine
+= Un; yaklaşık iki katı gerekir. Önce soğuk suyla karıştır, sonra sos birkaç dakika pişsin.
+> Nişasta al | i1
+# Tipp
+
+1163 Lazanya nasıl yapılır?
+~ lazanya tarifi | evde lazanya yapmak | lazanya malzemeleri | canım lazanya istiyor
+= Kıymalı sos, yaprak ve beşameli kat kat koy, en üste sos ve peynir. 180 derecede yaklaşık 40 dakika pişir. Haşlanmamış yapraklar biraz daha sos ister.
+> Lazanya malzemesi al | i1
+# Tipp
+
+1164 Bolonez sos nasıl yapılır?
+~ bolonez sos tarifi | evde bolonez sos yapmak | bolonez sos malzemeleri | canım bolonez sos istiyor | kıymalı makarna tarifi | kıymalı makarna nasıl yapılır
+= Kıymayı iyice kavur; soğan, havuç ve kereviz ekle. Salça ve konserve domatesle en az 30 dakika, tercihen iki saat kısık ateşte. Tuz, karabiber ve kekik.
+> Bolonez malzemesi al | i1
+# Tipp
+
+1165 Karbonara nasıl yapılır?
+~ karbonara tarifi | evde karbonara yapmak | karbonara malzemeleri | canım karbonara istiyor | karbonara makarna tarifi | karbonara makarna nasıl yapılır
+= Kişi başı bir yumurtayı bol rendelenmiş pecorino ya da parmesanla çırp. Pastırmayı kızart, sıcak makarnayı karıştır ve yumurtadan önce tencereyi ateşten al. Biraz makarna suyu kremsi yapar, krema gerekmez.
+> Karbonara malzemesi al | i1
+# Tipp
+
+1166 Köfte nasıl yapılır?
+~ köfte tarifi | evde köfte yapmak | köfte malzemeleri | canım köfte istiyor | ızgara köfte tarifi | ızgara köfte nasıl yapılır
+= 500 gram kıymayı ıslatılmış ekmek, bir yumurta, bir soğan, hardal, tuz ve karabiberle yoğur. Orta ateşte her yüzünü yaklaşık beş dakika, içi pembe kalmayana kadar pişir.
+> Köfte malzemesi al | i1
+# Tipp
+
+1167 Gulaş nasıl yapılır?
+~ gulaş tarifi | evde gulaş yapmak | gulaş malzemeleri | canım gulaş istiyor | etli yahni tarifi | etli yahni nasıl yapılır
+= Eti azar azar kavur, aynı miktarda soğan, kırmızı biber ve et suyu ekle. Dana iki ila iki buçuk saat pişer. Sertse yalnızca biraz daha zaman ister.
+> Gulaş malzemesi al | i1
+# Tipp
+
+1168 Chili con carne nasıl yapılır?
+~ chili con carne tarifi | evde chili con carne yapmak | chili con carne malzemeleri | canım chili con carne istiyor | meksika fasulyesi tarifi | meksika fasulyesi nasıl yapılır
+= Kıymayı soğan ve biberle kavur, sonra domates, barbunya, mısır, kimyon ve acı biber. En az 30 dakika kısık ateşte pişsin. Ertesi gün daha da lezzetlidir.
+> Chili malzemesi al | i1
+# Tipp
+
+1169 Köri nasıl yapılır?
+~ köri tarifi | evde köri yapmak | köri malzemeleri | canım köri istiyor | körili tavuk tarifi | körili tavuk nasıl yapılır
+= Bir kaşık köri ezmesini kavur, bir kutu hindistan cevizi sütü dök ve sebzeyi ya da tavuğu içinde 10-15 dakika pişir. Misket limonu ve soya sosuyla tatlandır, pirinçle ver.
+> Köri malzemesi al | i1
+# Tipp
+
+1170 Patates çorbası nasıl yapılır?
+~ patates çorbası tarifi | evde patates çorbası yapmak | patates çorbası malzemeleri | canım patates çorbası istiyor
+= Patates, havuç ve pırasayı et suyunda yaklaşık 20 dakika pişir ve bir kısmını ez. Krema, mercanköşk, tuz ve karabiber ekle. Sosisleri en son yalnızca ısıtmak için koy.
+> Patates çorbası malzemesi al | i1
+# Tipp
+
+1171 Mercimek çorbası nasıl yapılır?
+~ mercimek çorbası tarifi | evde mercimek çorbası yapmak | mercimek çorbası malzemeleri | canım mercimek çorbası istiyor | mercimek yemeği tarifi | mercimek yemeği nasıl yapılır
+= Soğan, havuç ve kerevizi kavur, sonra mercimek ve et suyu. Kırmızısı yaklaşık 15, yeşili yaklaşık 40 dakika ister. En sonda biraz sirke ya da limon tamamlar.
+> Mercimek çorbası malzemesi al | i1
+# Tipp
+
+1172 Makarna salatası nasıl yapılır?
+~ makarna salatası tarifi | evde makarna salatası yapmak | makarna salatası malzemeleri | canım makarna salatası istiyor
+= Makarnayı her zamankinden biraz yumuşak haşla ve ılıkken sosla karıştır, böylece tadını çeker. Bezelye, biber, salatalık ve peynir uyar. Yiyene kadar soğukta dursun.
+> Makarna salatası malzemesi al | i1
+# Tipp
+
+1173 Guacamole nasıl yapılır?
+~ guacamole tarifi | evde guacamole yapmak | guacamole malzemeleri | canım guacamole istiyor | avokado sosu tarifi | avokado sosu nasıl yapılır
+= İki olgun avokadoyu misket limonu suyu, tuz, biraz soğan, domates ve kişnişle ez. Üstüne değecek şekilde streç koy, böylece daha uzun yeşil kalır.
+> Avokado al | i1
+# Tipp
+
+1174 Humus nasıl yapılır?
+~ humus tarifi | evde humus yapmak | humus malzemeleri | canım humus istiyor | nohut ezmesi tarifi | nohut ezmesi nasıl yapılır
+= Bir kutu nohudu iki kaşık tahin, limon suyu, sarımsak, tuz ve biraz buzlu suyla çek. Soğuk su kremsi yapar.
+> Nohut al | i1
+# Tipp
+
+1175 Cacık nasıl yapılır?
+~ cacık tarifi | evde cacık yapmak | cacık malzemeleri | canım cacık istiyor | tzatziki tarifi | tzatziki nasıl yapılır
+= Salatalığı rendele, tuzla ve on dakika sonra iyi sık. Süzme yoğurt, sarımsak, zeytinyağı ve biraz sirkeyle karıştır. Buzdolabında bir saat daha lezzetli yapar.
+> Cacık malzemesi al | i1
+# Tipp
+
+1176 Patlamış mısır nasıl yapılır?
+~ patlamış mısır tarifi | evde patlamış mısır yapmak | patlamış mısır malzemeleri | canım patlamış mısır istiyor | popcorn tarifi | popcorn nasıl yapılır
+= Büyük tencerede üç kaşık yağı ısıt, bir kat mısır koy ve kapağı kapat. Arada salla, neredeyse patlamayınca ateşten al. Tuzu ya da şekeri ancak o zaman ekle.
+> Patlatmalık mısır al | i1
+# Tipp
+
+1177 Basit kek nasıl yapılır?
+~ basit kek tarifi | evde basit kek yapmak | basit kek malzemeleri | canım basit kek istiyor | kolay kek tarifi | kolay kek nasıl yapılır | kek tarifi | kek nasıl yapılır
+= 250 gram yumuşak tereyağını 200 gram şeker ve dört yumurtayla çırp. Sonra 300 gram un, bir paket kabartma tozu ve biraz süt. 175 derecede yaklaşık 50 dakika.
+> Kek malzemesi al | i1
+# Tipp
+
+1178 Kurabiye nasıl yapılır?
+~ kurabiye tarifi | evde kurabiye yapmak | kurabiye malzemeleri | canım kurabiye istiyor | tereyağlı kurabiye tarifi | tereyağlı kurabiye nasıl yapılır
+= 300 gram un, 200 gram soğuk tereyağı ve 100 gram şekeri bir yumurtayla yoğur, bir saat soğut. Kes ve 180 derecede sekiz ila on dakika, kenarı açık altın olana kadar pişir.
+> Kurabiye malzemesi al | i1
+# Tipp
+
+1179 Kurabiyeler nasıl yumuşak ya da çıtır kalır?
+~ kurabiyelerim sertleşti | kurabiye yumuşadı | kurabiye kutusu
+= Teneke kutuda, her çeşit ayrı. Çok sert zencefilli kurabiye kutuya konan elma parçasıyla yumuşar. Yumuşayan kurabiyeyi 150 derecede kısa fırınla.
+> Kurabiye kutusuna bak | i7
+# Tipp
+
+1180 Ev ekmeği nasıl yapılır?
+~ ev ekmeği tarifi | evde ev ekmeği yapmak | ev ekmeği malzemeleri | canım ev ekmeği istiyor | ekmek tarifi | ekmek nasıl yapılır
+= 500 gram un, 350 mililitre ılık su, bir paket kuru maya ve iki çay kaşığı tuzu karıştır. Bir saat kabarsın, 220 derecede yaklaşık 40 dakika pişir. Altına vurunca boş ses veriyorsa olmuştur.
+> Un ve maya al | i1
+# Tipp
+
+1181 Reçel nasıl yapılır?
+~ reçel tarifi | evde reçel yapmak | reçel malzemeleri | canım reçel istiyor | çilek reçeli tarifi | çilek reçeli nasıl yapılır
+= Bir kilo meyveyi 500 gram 2:1 reçel şekeriyle sürekli karıştırarak dört dakika fokur fokur kaynat. Soğuk tabakta donuyor mu dene ve sıcakken temiz kavanozlara koy.
+> Reçel şekeri al | i1
+# Tipp
+
+1182 Çok olgun muzlarla ne yapılır?
+~ muzlu ekmek | kararmış muz değerlendirme | banana bread | fazla olgun muzları ne yapayım | kararmış muz
+= En iyisi muzlu ekmek: üç muzu ez; iki yumurta, 100 mililitre yağ, 80 gram şeker, 250 gram un ve bir paket kabartma tozuyla karıştır. 175 derecede yaklaşık 50 dakika. Ya da soyup dondur.
+> Muzlu ekmek yap | i1
+# Tipp
+
+1183 Artan pilavla ne yapılır?
+~ kalan pilav değerlendirme | dünden kalan pilav | pilavı değerlendirmek
+= Yumurta, sebze ve soya sosuyla kuvvetli kavur. Önemli olan piştikten hemen sonra buzdolabına girmiş ve en fazla bir günlük olmasıdır.
+> Pilavı kullan | i1
+# Tipp
+
+1184 Artan makarnayla ne yapılır?
+~ kalan makarna değerlendirme | dünden kalan makarna | makarnayı değerlendirmek
+= En hızlısı yumurta ve peynirle kızartmak. Ya da fırınla: makarna, sebze, iki yumurtalı krema ve peynir, 180 derecede yaklaşık 30 dakika.
+> Makarnayı kullan | i1
+# Tipp
+
+1185 Misafir gelince ne pişireyim?
+~ misafire yemek | davet yemeği | akşama misafirim var
+= En iyisi önceden hazırlanabilen bir şey: lazanya, chili, gulaş ya da büyük tencerede köri. Yanına salata ve ekmek, tatlı olarak buzdolabından bir krema. Alerjileri önceden sor.
+> Misafir için alışveriş yap | l1
+# Tipp
+
+1186 Noel'de ne pişireyim?
+~ noel yemeği | noel menüsü | noel sofrası
+= Noel gecesi sosisli patates salatası, raclette ya da fondü gibi basit bir şey olur. Bayram günlerine rosto, kaz ya da kırmızı lahanalı somon uyar. Et ve balığı zamanında sipariş et.
+> Noel yemeği için alışveriş yap | y12-18
+# Tipp
+
+1187 Yılbaşı gecesi ne pişireyim?
+~ yılbaşı yemeği | yılbaşı menüsü | yılbaşı sofrası
+= Raclette ve fondü idealdir, çünkü herkes sofrada birliktedir. Raclette için kişi başı yaklaşık 200 gram peynir ve 200 gram patates; yanına sebze, jambon ve sos.
+> Yılbaşı alışverişi yap | y12-29
+# Tipp
+
+1188 Kaz fırında ne kadar pişer?
+~ kaz kızartması | hindi fırında kaç saat | kaz kaç derecede
+= 160 derecede kilo başına yaklaşık bir saat, dört kiloluk kaz yaklaşık dört saat. Kendi suyunu tekrar tekrar üstüne dök. Budundan berrak su çıkınca olmuştur.
+> Kazı sipariş et | y12-05
+# Tipp
+
+1189 Patates topu (knödel) nasıl hazırlanır?
+~ knödel | patates köftesi haşlama | knödel dağılıyor
+= Sıcak tuzlu suda beklet, fokur fokur kaynamamalı. Yaklaşık 15-20 dakikada yüzeye çıkar ve hazırdır. Önce bir deneme topu yap, gerekirse biraz nişasta yardım eder.
+> Patates topu al | i1
+# Tipp
+
+1190 Kırmızı lahana yemeği nasıl yapılır?
+~ rotkohl | elmalı kırmızı lahana | kırmızı lahana pişirmek
+= İnce kesip soğan ve elmayla kavur; sirke, biraz şeker, karanfil ve defneyle bir saat pişir. Yeniden ısıtılınca daha da lezzetlidir.
+> Kırmızı lahana al | i1
+# Tipp
+
+1191 Balık nasıl iyi pişirilir?
+~ balık kızartmak | tavada somon | balık tavaya yapışıyor
+= Somonu deri tarafında yaklaşık dört, sonra diğer yüzünde iki dakika. Fırında 180 derecede 15-20 dakika ister. Çatalla kolay ayrılıyorsa olmuştur.
+> Balık al | i1
+# Tipp
+
+1192 Tavuk göğsü nasıl kuru olmaz?
+~ tavuk göğsüm kuru oluyor | sulu tavuk göğsü | tavuk göğsü kaç dakika
+= Her yüzünü üç dört dakika kuvvetli kızart, sonra kapağı kapalı kısık ateşte yaklaşık beş dakika daha pişir. İçinde hiç pembe kalmamalı. Sonra biraz dinlensin.
+> Tavuk göğsü al | i1
+# Tipp
+
+1193 Sıcak çikolata nasıl yapılır?
+~ sıcak çikolata tarifi | evde sıcak çikolata yapmak | sıcak çikolata malzemeleri | canım sıcak çikolata istiyor | kakao tarifi | kakao nasıl yapılır
+= İki çay kaşığı kakao ve şekeri biraz soğuk sütle karıştır, sonra bir fincan sıcak süt dök. Bir parça bitter çikolatayla daha kremsi olur.
+> Kakao al | i1
+# Tipp
+
+1194 Smoothie nasıl yapılır?
+~ smoothie tarifi | evde smoothie yapmak | smoothie malzemeleri | canım smoothie istiyor | meyveli içecek tarifi | meyveli içecek nasıl yapılır
+= Bir muzu bir avuç meyve ve yaklaşık 200 mililitre su, süt ya da yoğurtla çek. Yeşili için ıspanak ekle. En iyisi hemen iç.
+> Smoothie için meyve al | i3
+# Tipp
+
+1734 Tiramisu nasıl yapılır?
+~ tiramisu tarifi | evde tiramisu yapmak | tiramisu malzemeleri | canım tiramisu istiyor
+= 250 g mascarpone, 200 g çırpılmış krema ve 60 g şekeri karıştır. Kedi dillerini kısa süre soğuk kahveye batır ve kremayla kat kat koy. En az dört saat soğut, sonra üstüne kakao.
+> -
+# Tipp
+
+1735 Elmalı kek nasıl yapılır?
+~ elmalı kek tarifi | evde elmalı kek yapmak | elmalı kek malzemeleri | canım elmalı kek istiyor | elmalı pasta tarifi | elmalı pasta nasıl yapılır
+= 125 g yumuşak tereyağı, 125 g şeker ve 3 yumurtayı çırp, 200 g un ve 2 çay kaşığı kabartma tozu ekle. Kalıba koy, üstüne dilimli 4 elma. 180 derecede yaklaşık 45 dakika.
+> -
+# Tipp
+
+1736 Peynirli pasta nasıl yapılır?
+~ peynirli pasta tarifi | evde peynirli pasta yapmak | peynirli pasta malzemeleri | canım peynirli pasta istiyor | cheesecake tarifi | cheesecake nasıl yapılır
+= 1 kg quark ya da krem peynir, 200 g şeker, 4 yumurta, 125 g yumuşak tereyağı ve 1 paket vanilyalı pudingi karıştır. 160 derecede yaklaşık 60 dakika pişir. Kapağı açık fırında yavaşça soğusun.
+> -
+# Tipp
+
+1737 Mermer kek nasıl yapılır?
+~ mermer kek tarifi | evde mermer kek yapmak | mermer kek malzemeleri | canım mermer kek istiyor | kakaolu kek tarifi | kakaolu kek nasıl yapılır
+= 250 g tereyağı, 200 g şeker ve 4 yumurtayı çırp, 400 g un, 1 paket kabartma tozu ve 150 ml süt ekle. Üçte birini kakaoyla renklendir ve iki hamuru kat kat koy. 175 derecede yaklaşık 60 dakika.
+> -
+# Tipp
+
+1738 Brownie nasıl yapılır?
+~ brownie tarifi | evde brownie yapmak | brownie malzemeleri | canım brownie istiyor | ıslak kek tarifi | ıslak kek nasıl yapılır
+= 200 g bitter çikolatayı 150 g tereyağıyla erit; 200 g şeker, 3 yumurta ve 100 g unu karıştır. 180 derecede yaklaşık 20-25 dakika. Ortası biraz yumuşak kalabilir.
+> -
+# Tipp
+
+1739 Tarçınlı rulo nasıl yapılır?
+~ tarçınlı rulo tarifi | evde tarçınlı rulo yapmak | tarçınlı rulo malzemeleri | canım tarçınlı rulo istiyor | tarçınlı çörek tarifi | tarçınlı çörek nasıl yapılır
+= 500 g un, 1 küp maya, 250 ml ılık süt, 80 g şeker ve 80 g tereyağından hamur kabarsın. Aç, tereyağı, şeker ve tarçın sür, sar ve kes. 180 derecede 20 dakika.
+> -
+# Tipp
+
+1740 Vanilyalı ay kurabiyesi nasıl yapılır?
+~ vanilyalı ay kurabiyesi tarifi | evde vanilyalı ay kurabiyesi yapmak | vanilyalı ay kurabiyesi malzemeleri | canım vanilyalı ay kurabiyesi istiyor | vanillekipferl tarifi | vanillekipferl nasıl yapılır
+= 280 g un, 200 g soğuk tereyağı, 100 g öğütülmüş badem ve 80 g şekeri yoğur, bir saat soğut. Ay biçimi ver ve 175 derecede yaklaşık 12 dakika pişir. Hâlâ ılıkken vanilyalı şekere bula.
+> -
+# Tipp
+
+1741 Zencefilli kurabiye nasıl yapılır?
+~ zencefilli kurabiye tarifi | evde zencefilli kurabiye yapmak | zencefilli kurabiye malzemeleri | canım zencefilli kurabiye istiyor | lebkuchen tarifi | lebkuchen nasıl yapılır
+= 250 g balı 100 g şeker ve 100 g tereyağıyla ısıt. 500 g un, 1 yumurta, baharat ve 2 çay kaşığı karbonat ekle, gece dinlensin. Kes ve 180 derecede yaklaşık 12 dakika pişir.
+> -
+# Tipp
+
+1742 Şeker kaplaması nasıl yapılır?
+~ şeker kaplaması tarifi | evde şeker kaplaması yapmak | şeker kaplaması malzemeleri | canım şeker kaplaması istiyor | pudra şekerli sos tarifi | pudra şekerli sos nasıl yapılır
+= 200 g pudra şekerini 2-3 kaşık su ya da limon suyuyla karıştır. Kaşıktan koyu akmalı. Çok sulu: daha fazla pudra şekeri, çok koyu: birkaç damla su.
+> -
+# Tipp
+
+1743 Çikolatalı mus nasıl yapılır?
+~ çikolatalı mus tarifi | evde çikolatalı mus yapmak | çikolatalı mus malzemeleri | canım çikolatalı mus istiyor | mousse tarifi | mousse nasıl yapılır
+= 200 g bitter çikolatayı erit ve biraz soğusun. 400 g kremayı çırp ve dikkatle karıştır. En az üç saat soğut. Üstü kapalı yaklaşık iki gün dayanır.
+> -
+# Tipp
+
+1744 Sütlaç nasıl yapılır?
+~ sütlaç tarifi | evde sütlaç yapmak | sütlaç malzemeleri | canım sütlaç istiyor
+= 1 litre sütü bir tutam tuz ve 2 kaşık şekerle kaynat, 250 g yuvarlak pirinç ekle. Çok kısık ateşte 30 dakika, sık sık karıştırarak. Dört kişiye yeter, tarçın ve şekerle ver.
+> -
+# Tipp
+
+1745 İrmik maması nasıl yapılır?
+~ irmik maması tarifi | evde irmik maması yapmak | irmik maması malzemeleri | canım irmik maması istiyor | sütlü irmik tarifi | sütlü irmik nasıl yapılır
+= 500 ml sütü bir tutam tuzla kaynat ve 60 g buğday irmiğini sürekli karıştırarak ekle. Kısık ateşte beş dakika şişsin ve tatlandır. İki kişiye yeter.
+> -
+# Tipp
+
+1746 Kaiserschmarrn nasıl yapılır?
+~ kaiserschmarrn tarifi | evde kaiserschmarrn yapmak | kaiserschmarrn malzemeleri | canım kaiserschmarrn istiyor | avusturya pankeki tarifi | avusturya pankeki nasıl yapılır
+= 4 yumurtayı ayır; sarıları 200 ml süt, 125 g un ve 2 kaşık şekerle karıştır, çırpılmış akları ekle. Tereyağında pişir, çevir, parçala ve pudra şekeriyle kızart.
+> -
+# Tipp
+
+1747 Patates kızartması nasıl yapılır?
+~ patates kızartması tarifi | evde patates kızartması yapmak | patates kızartması malzemeleri | canım patates kızartması istiyor | fırında patates kızartması tarifi | fırında patates kızartması nasıl yapılır
+= Patatesi çubuk kes, 30 dakika soğuk suda beklet ve iyi kurula. 2 kaşık yağla karıştır, 200 derecede fanlı fırında yaklaşık 30 dakika pişir, bir kez çevir. Tuzu ancak sonra at.
+> -
+# Tipp
+
+1748 Patates mücveri nasıl yapılır?
+~ patates mücveri tarifi | evde patates mücveri yapmak | patates mücveri malzemeleri | canım patates mücveri istiyor | patates pankeki tarifi | patates pankeki nasıl yapılır
+= 1 kg patates ve 1 soğanı rendele, iyi sık. 2 yumurta, 3 kaşık un ve tuz ekle. Kızgın yağda her yüzünü yaklaşık dört dakika pişir. Elma püresiyle iyi gider.
+> -
+# Tipp
+
+1749 Peynirli spätzle nasıl yapılır?
+~ peynirli spätzle tarifi | evde peynirli spätzle yapmak | peynirli spätzle malzemeleri | canım peynirli spätzle istiyor | alman eriştesi tarifi | alman eriştesi nasıl yapılır
+= 400 g un, 4 yumurta, 150 ml su ve tuzu hamur kabarcıklanana kadar çırp. Kaynar suya rendele ve yüzenleri al. 250 g dağ peyniriyle kat kat koy, üstüne kızarmış soğan.
+> -
+# Tipp
+
+1750 Risotto nasıl yapılır?
+~ risotto tarifi | evde risotto yapmak | risotto malzemeleri | canım risotto istiyor | risotto yapmak istiyorum
+= Soğanı tereyağında kavur, 300 g risotto pirinci ve biraz beyaz şarap ekle. Yaklaşık 1 litre sıcak et suyunu azar azar dökerek yaklaşık 20 dakika karıştır. En sonda tereyağı ve parmesan. Dört kişiye yeter.
+> -
+# Tipp
+
+1751 Paella nasıl yapılır?
+~ paella tarifi | evde paella yapmak | paella malzemeleri | canım paella istiyor
+= Tavuk ve biberi kızart; sarımsak ve domates, sonra 300 g yuvarlak pirinç ve safran ekle. 900 ml et suyu dök ve 20 dakika karıştırmadan bırak. Karidesleri son beş dakikada üstüne koy.
+> -
+# Tipp
+
+1752 Musakka nasıl yapılır?
+~ musakka tarifi | evde musakka yapmak | musakka malzemeleri | canım musakka istiyor | fırında musakka tarifi | fırında musakka nasıl yapılır
+= Dilimli patlıcanları önce fırınla. Domatesli tarçınlı kıymayla kat kat koy, üstüne beşamel. 180 derecede yaklaşık 45 dakika, kesmeden önce 20 dakika dinlensin.
+> -
+# Tipp
+
+1753 Yunan salatası nasıl yapılır?
+~ yunan salatası tarifi | evde yunan salatası yapmak | yunan salatası malzemeleri | canım yunan salatası istiyor
+= Domates, salatalık, biber ve kırmızı soğanı iri kes, üstüne zeytin ve iyi bir parça beyaz peynir. Zeytinyağı, biraz sirke, tuz ve kekik. Marul girmez.
+> -
+# Tipp
+
+1754 Gyros nasıl yapılır?
+~ gyros tarifi | evde gyros yapmak | gyros malzemeleri | canım gyros istiyor
+= Domuz boynu ya da tavuk şeritlerini zeytinyağı, kekik, kırmızı biber, sarımsak ve tuzla marine et, en iyisi gece boyu. Kuvvetli ateşte kızart; pide, cacık, domates ve soğanla ver.
+> -
+# Tipp
+
+1755 Döner nasıl yapılır?
+~ döner tarifi | evde döner yapmak | döner malzemeleri | canım döner istiyor | tavuk döner tarifi | tavuk döner nasıl yapılır
+= İnce et şeritlerini yoğurt, kırmızı biber, kimyon ve sarımsakla marine et ve kuvvetli kızart. Sıcak pidede marul, kırmızı lahana, domates ve soğanla. Sos: yoğurt, sarımsak, tuz, otlar.
+> -
+# Tipp
+
+1756 Hamburger nasıl yapılır?
+~ hamburger tarifi | evde hamburger yapmak | hamburger malzemeleri | canım hamburger istiyor | burger tarifi | burger nasıl yapılır
+= Köfte başına yaklaşık 150 g dana kıymayı bastır ve ancak tavada tuzla. Her yüzünü üç dört dakika, ortası pişene kadar kızart. Ekmeği biraz kızart ve doldur.
+> -
+# Tipp
+
+1757 Dürüm nasıl yapılır?
+~ dürüm tarifi | evde dürüm yapmak | dürüm malzemeleri | canım dürüm istiyor | wrap tarifi | wrap nasıl yapılır
+= Yufkaları biraz ısıt, krem peynir ya da yoğurt sosu sür. Ortaya marul, biber, mısır ve tavuk, fasulye ya da falafel. Kenarları katla ve sıkı sar.
+> -
+# Tipp
+
+1758 Falafel nasıl yapılır?
+~ falafel tarifi | evde falafel yapmak | falafel malzemeleri | canım falafel istiyor
+= 250 g kuru nohudu gece suda beklet, haşlama. Soğan, sarımsak, maydanoz ve kimyonla çek, bir saat soğut. Top yap ve kızgın yağda üç dört dakika kızart.
+> -
+# Tipp
+
+1759 Suşi nasıl yapılır?
+~ suşi tarifi | evde suşi yapmak | suşi malzemeleri | canım suşi istiyor | sushi tarifi | sushi nasıl yapılır
+= Suşi pirincini pişir, pirinç sirkesi, şeker ve tuz ekle, soğusun. Yosun yaprağına ince yay, üstüne salatalık, avokado ya da somon; sıkı sar ve kes. Çiğ balıklıysa aynı gün ye.
+> -
+# Tipp
+
+1760 Kızarmış pilav nasıl yapılır?
+~ kızarmış pilav tarifi | evde kızarmış pilav yapmak | kızarmış pilav malzemeleri | canım kızarmış pilav istiyor | çin pilavı tarifi | çin pilavı nasıl yapılır
+= Bir gün önceki soğuk pilavı kullan, daha iyi olur. Sebzeyi kuvvetli kavur, pilavı ekle, kenara it, iki yumurta pişir ve soya sosuyla karıştır. On dakika sürer.
+> -
+# Tipp
+
+1761 Kiş nasıl yapılır?
+~ kiş tarifi | evde kiş yapmak | kiş malzemeleri | canım kiş istiyor | quiche tarifi | quiche nasıl yapılır
+= Tart hamurunu kalıba ser, üstüne 200 g pastırma ya da sebze. 3 yumurtayı 200 g krema ve 150 g peynirle karıştırıp dök. 180 derecede yaklaşık 40 dakika.
+> -
+# Tipp
+
+1762 Flammkuchen nasıl yapılır?
+~ flammkuchen tarifi | evde flammkuchen yapmak | flammkuchen malzemeleri | canım flammkuchen istiyor | alsas pidesi tarifi | alsas pidesi nasıl yapılır
+= 250 g un, 125 ml su, 2 kaşık yağ ve tuzu yoğur, çok ince aç. Crème fraîche, soğan ve pastırma koy. 250 derecede yaklaşık on dakika.
+> -
+# Tipp
+
+1763 Peynir fondüsü nasıl yapılır?
+~ peynir fondüsü tarifi | evde peynir fondüsü yapmak | peynir fondüsü malzemeleri | canım peynir fondüsü istiyor | raclette tarifi | raclette nasıl yapılır | fondü tarifi | fondü nasıl yapılır
+= Kişi başı 200 g peynir, yarısı gruyère yarısı vacherin. Tencereyi sarımsakla ov, beyaz şarabı ısıt, peyniri biraz nişastayla erit ve karıştır. Raclette için de yaklaşık 200 g hesapla.
+> -
+# Tipp
+
+1764 Fondü için ne kadar et gerekir?
+~ et fondüsü | fondüye hangi et | fondü kişi başı et
+= Kişi başı yaklaşık 200-250 g. Küçük küpler hâlinde dana bonfile, tavuk ve hindi iyi gider. Çiğ et için ayrı çatal ve tabak kullan; sos, ekmek ve salata koy.
+> -
+# Tipp
+
+1765 Sauerbraten nasıl yapılır?
+~ sauerbraten tarifi | evde sauerbraten yapmak | sauerbraten malzemeleri | canım sauerbraten istiyor | ekşili rosto tarifi | ekşili rosto nasıl yapılır
+= Dana etini üç ila beş gün buzdolabında sirke, kırmızı şarap, sebze ve baharatta beklet. Sonra her yanını kızart ve marinesiyle yaklaşık iki buçuk saat pişir. Patates topu ve kırmızı lahanayla.
+> Rostoyu marineye koy | l4
+# Tipp
+
+1766 Et sarması nasıl yapılır?
+~ et sarması tarifi | evde et sarması yapmak | et sarması malzemeleri | canım et sarması istiyor | dana rulo tarifi | dana rulo nasıl yapılır
+= Ete hardal sür, pastırma, soğan ve turşu koy, sıkı sar. Her yanını iyi kızart, et suyu ve kırmızı şarap dök. Kapağı kapalı yaklaşık iki saat, yumuşayana kadar pişir.
+> -
+# Tipp
+
+1767 Beyaz soslu köfte nasıl yapılır?
+~ beyaz soslu köfte tarifi | evde beyaz soslu köfte yapmak | beyaz soslu köfte malzemeleri | canım beyaz soslu köfte istiyor | königsberger klopse tarifi | königsberger klopse nasıl yapılır
+= 500 g kıyma, yumurta, ıslatılmış ekmek ve soğandan köfte yap. Kaynamayan sıcak et suyunda 15 dakika. Tereyağı, un, o su, krema ve kapariyle açık renk sos yap.
+> -
+# Tipp
+
+1768 Beşamel sos nasıl yapılır?
+~ beşamel sos tarifi | evde beşamel sos yapmak | beşamel sos malzemeleri | canım beşamel sos istiyor | beyaz sos tarifi | beyaz sos nasıl yapılır
+= 30 g tereyağını erit ve 30 g unu kısa kavur. Yarım litre soğuk süt ya da et suyunu azar azar ekle, beş dakika kısık pişsin. Topaklanırsa süzgeç ya da blender yardım eder.
+> -
+# Tipp
+
+1769 Et sosu nasıl yapılır?
+~ et sosu tarifi | evde et sosu yapmak | et sosu malzemeleri | canım et sosu istiyor | rosto sosu tarifi | rosto sosu nasıl yapılır
+= Soğan, havuç ve kerevizi kuvvetli kızart, salçayı kısa kavur. Kırmızı şarap ve et suyu dök, 30 dakika kısık ateşte ve süz. Soğuk tereyağı ya da biraz nişastayla bağla.
+> -
+# Tipp
+
+1770 Pesto nasıl yapılır?
+~ pesto tarifi | evde pesto yapmak | pesto malzemeleri | canım pesto istiyor
+= 50 g fesleğen, 30 g çam fıstığı, 50 g parmesan, bir diş sarımsak ve 100 ml zeytinyağını kısa çek. Üstü yağla kaplı buzdolabında yaklaşık bir hafta dayanır. Ayçiçeği içi de olur.
+> -
+# Tipp
+
+1771 Mayonez nasıl yapılır?
+~ mayonez tarifi | evde mayonez yapmak | mayonez malzemeleri | canım mayonez istiyor
+= 1 çok taze yumurta, 1 çay kaşığı hardal, biraz limon ve 200 ml yağ yüksek bir kaba. Blenderi en dibe koy ve yavaşça yukarı çek. Aynı gün ye, hamileler için çiğ yumurtasız daha iyi.
+> -
+# Tipp
+
+1772 Otlu tereyağı nasıl yapılır?
+~ otlu tereyağı tarifi | evde otlu tereyağı yapmak | otlu tereyağı malzemeleri | canım otlu tereyağı istiyor | baharatlı tereyağı tarifi | baharatlı tereyağı nasıl yapılır
+= 250 g yumuşak tereyağını doğranmış otlar, bir diş sarımsak, tuz ve birkaç damla limonla karıştır. Streçte rulo yap ve soğut. Dondurucuda yaklaşık üç ay dayanır.
+> -
+# Tipp
+
+1773 Lahana salatası nasıl yapılır?
+~ lahana salatası tarifi | evde lahana salatası yapmak | lahana salatası malzemeleri | canım lahana salatası istiyor | coleslaw tarifi | coleslaw nasıl yapılır
+= 1 küçük beyaz lahanayı çok ince kes, 1 çay kaşığı tuzla kuvvetli ov ve 30 dakika beklet. Sirke, yağ, biraz şeker ve kimyonla karıştır. Ertesi gün daha da lezzetlidir.
+> -
+# Tipp
+
+1774 Bal kabağı çorbası nasıl yapılır?
+~ bal kabağı çorbası tarifi | evde bal kabağı çorbası yapmak | bal kabağı çorbası malzemeleri | canım bal kabağı çorbası istiyor | kabak çorbası tarifi | kabak çorbası nasıl yapılır
+= 1 hokkaido kabağını kabuğuyla doğra, soğan ve zencefille kavur. 1 litre et suyunda 20 dakika pişir ve çek. Hindistan cevizi sütü ya da krema, tuz ve biraz limon ekle.
+> -
+# Tipp
+
+1775 Soğan çorbası nasıl yapılır?
+~ soğan çorbası tarifi | evde soğan çorbası yapmak | soğan çorbası malzemeleri | canım soğan çorbası istiyor
+= 1 kg soğanı halka kes, tereyağında 30 dakika yavaşça kızart. Beyaz şarap ve 1 litre et suyu dök, 20 dakika kısık ateşte. Üstüne ekmek ve peynir koy, kısa süre ızgarada tut.
+> -
+# Tipp
+
+1776 Şakşuka nasıl yapılır?
+~ şakşuka tarifi | evde şakşuka yapmak | şakşuka malzemeleri | canım şakşuka istiyor | menemen tarifi | menemen nasıl yapılır
+= Soğan, biber ve sarımsağı kavur; bir kutu domates, kimyon ve kırmızı biber ekle, on dakika kısık ateşte. Çukur aç, dört yumurta kır ve kapağı kapalı altı dakika pişsin.
+> -
+# Tipp
+
+1777 Yumurtalı ekmek nasıl yapılır?
+~ yumurtalı ekmek tarifi | evde yumurtalı ekmek yapmak | yumurtalı ekmek malzemeleri | canım yumurtalı ekmek istiyor | fransız tostu tarifi | fransız tostu nasıl yapılır
+= 2 yumurtayı 150 ml süt, biraz şeker ve tarçınla çırp. Dört dilim tost ya da bayat ekmeği batır. Tereyağında her yüzünü yaklaşık üç dakika kızart.
+> -
+# Tipp
+
+1778 Sarımsaklı ekmek nasıl yapılır?
+~ sarımsaklı ekmek tarifi | evde sarımsaklı ekmek yapmak | sarımsaklı ekmek malzemeleri | canım sarımsaklı ekmek istiyor
+= Baget ekmeğe kesikler at; yumuşak tereyağı, sarımsak, maydanoz ve tuzla doldur. Alüminyum folyoda 200 derecede 10 dakika, sonra çıtır olsun diye açık beş dakika.
+> -
+# Tipp
+
+1779 Bruschetta nasıl yapılır?
+~ bruschetta tarifi | evde bruschetta yapmak | bruschetta malzemeleri | canım bruschetta istiyor | domatesli ekmek tarifi | domatesli ekmek nasıl yapılır
+= Domatesi küçük doğra; fesleğen, zeytinyağı ve tuzla karıştır. Ciabatta ekmeğini kızart, bir diş sarımsak sür ve domatesi yemeden hemen önce koy, yoksa yumuşar.
+> -
+# Tipp
+
+1780 Küçük ekmek nasıl yapılır?
+~ küçük ekmek tarifi | evde küçük ekmek yapmak | küçük ekmek malzemeleri | canım küçük ekmek istiyor | poğaça ekmeği tarifi | poğaça ekmeği nasıl yapılır
+= 500 g un, 1 paket kuru maya, 300 ml ılık su ve 2 çay kaşığı tuzu yoğur, bir saat kabarsın. Şekil ver, 20 dakika dinlensin ve fırında su kabıyla 220 derecede yaklaşık 18 dakika pişir.
+> -
+# Tipp
+
+1781 Çubuk ekmek nasıl yapılır?
+~ çubuk ekmek tarifi | evde çubuk ekmek yapmak | çubuk ekmek malzemeleri | canım çubuk ekmek istiyor | kamp ateşinde ekmek tarifi | kamp ateşinde ekmek nasıl yapılır
+= 500 g un, 1 paket kuru maya, 300 ml ılık su, 1 çay kaşığı tuz ve biraz yağı yoğur, bir saat kabarsın. Çubuğa ince sar ve alevde değil, közün üstünde çevir.
+> -
+# Tipp
+
+1782 Çok kişiye nasıl yemek yapılır?
+~ kalabalığa yemek | yirmi kişilik yemek | toplu yemek
+= Büyük tencerelik bir şey yap: chili, gulaş, köri ya da tepside lazanya. Çoğu bir gün önceden hazırlanır. Kişi başı 300-400 g hesapla, etsiz bir şey de olsun.
+> Yemek için alışveriş yap | l2
+# Tipp
+
+1783 Acelem varsa ne pişireyim?
+~ çabuk yemek | pratik yemek | 15 dakikada yemek
+= Sarımsaklı yağlı spagetti, ekmekle çırpılmış yumurta, dürüm, kızarmış pilav ya da pestolu makarna. Hepsi yaklaşık 15 dakikada hazır. Evde hep makarna, yumurta ve donmuş sebze olsun.
+> -
+# Tipp
+
+1784 Etsiz ne pişireyim?
+~ vejetaryen yemek | et yemiyorum ne pişirsem | sebze yemeği fikirleri
+= Örneğin mercimekli köri, sebzeli lazanya, şakşuka, risotto ya da beyaz peynirli fırın sebze. Mercimek, fasulye, yumurta, tofu ve kuruyemiş doyurur.
+> -
+# Tipp
+
+1785 Çocuklar için ne pişireyim?
+~ çocuk yemeği | çocuklar ne yer | çocuğa yemek fikri
+= Genelde sevilir: domatesli makarna, krep, püre, ev yapımı balık çubuğu ya da mini pizza. Sosa havuç ya da kabak rendele ve yardım etsinler.
+> -
+# Tipp
+
+1786 Paskalya'da ne pişireyim?
+~ paskalya yemeği | kuzu budu | paskalya kahvaltısı
+= Almanya'da klasik olan taze fasulyeli ve patatesli kuzu bududur. 180 derecede 500 g başına yaklaşık 25 dakika ister, sonra biraz dinlenir. Geç kahvaltıya tatlı örgü çörek, yumurta ve somon uyar.
+> -
+# Tipp
+
+1787 Paskalya yumurtası nasıl boyanır?
+~ yumurta boyamak | doğal yumurta boyası | soğan kabuğuyla yumurta
+= Yumurtayı on dakika haşla ve ılıkken boyaya koy, biraz sirke rengi koyulaştırır. Doğal: kahverengi için soğan kabuğu, mavi için kırmızı lahana, sarı için zerdeçal. Yağla parlar.
+> Paskalya yumurtası boya | l2
+# Tipp
+
+1788 Mangal nasıl iyi yapılır?
+~ mangal yakmak | kömür yakmak | ızgara yapmak
+= Kömürü yak ve açık gri olana kadar bekle, yaklaşık 30 dakika. Yiyeceği ancak o zaman koy. Sebze ve tavuk kenara, ateşe asla ispirto dökme. Tavuk ve kıyma hep iyice pişsin.
+> -
+# Tipp
+
+1789 Airfryer nasıl kullanılır?
+~ fritöz yağsız | airfryer kaç derece | airfryer tarifleri
+= Genelde 180-200 derece ve fırından yaklaşık beşte bir daha kısa süre. Fazla doldurma ve yarısında salla. Patates kızartması, tavuk, sebze ve küçük ekmek iyi olur.
+> -
+# Tipp
+
+1790 Tavuk fırında ne kadar pişer?
+~ bütün tavuk kaç dakika | fırında but kaç dakika | fırın tavuk
+= 1,2 kiloluk bütün tavuk fanlıda 180 derecede yaklaşık 70, butlar yaklaşık 45 dakika. Berrak su çıkıyorsa ya da içi 75 dereceyse olmuştur. Yağ, tuz ve kırmızı biber sür.
+> -
+# Tipp
+
+1791 Somon fırında ne kadar pişer?
+~ fırında somon kaç dakika | somon kaç derecede | somon fileto pişirme
+= 180 derecede kalınlığına göre yaklaşık 12-15 dakika. Tavada deri tarafı dört, sonra diğer yüzü iki dakika. Kolay ayrılıyorsa olmuştur.
+> -
+# Tipp
+
+1792 Fırında sebze nasıl yapılır?
+~ fırında sebze tarifi | evde fırında sebze yapmak | fırında sebze malzemeleri | canım fırında sebze istiyor
+= Sebzeyi eşit parçalara kes, yağ, tuz ve biberiyeyle karıştır. 200 derecede yaklaşık 30 dakika; patates ve havucu on dakika önce koy. Üstüne beyaz peynir iyi gider.
+> -
+# Tipp
+
+1793 Hangi yemekle ne içilir?
+~ balıkla hangi şarap | etle hangi şarap | yemeğin yanına içecek
+= Balık ve tavukla beyaz şarap, kırmızı et ve peynirle kırmızı şarap, acıyla bira ya da tatlımsı beyaz iyi gider. Beyaz yaklaşık 8-12, kırmızı 16-18 derecede içilir.
+> -
+# Tipp
+
+1794 Sofra nasıl kurulur?
+~ çatal hangi tarafta | masa düzeni | bıçak sağda mı
+= Çatal solda, bıçak sağda keskin yüzü tabağa doğru, kaşık onun sağında. Bardaklar sağ üstte. Çatal bıçak dıştan içe doğru kullanılır.
+> -
+# Tipp
+
+1795 Nasıl sağlıklı beslenirim?
+~ sağlıklı beslenme | dengeli beslenmek | daha sağlıklı yemek
+= Bol sebze, meyve, tam tahıl ve baklagil; kuruyemiş ve iyi yağ. Az şeker, tuz, işlenmiş et ve hazır yemek. Su iç ve yavaş ye. Her gün kusursuz olması gerekmez.
+> Meyve sebze al | d7
+# Tipp

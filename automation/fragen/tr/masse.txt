@@ -1,0 +1,233 @@
+70 Bir yemek kaşığı şeker kaç gram?
+~ yemek kaşığı şeker gram | 1 kaşık şeker ağırlığı | bir çorba kaşığı şeker
+= Yaklaşık 12-15 gram.
+> Şeker al | i7
+# Tipp
+
+71 Bir yemek kaşığı un kaç gram?
+~ yemek kaşığı un gram | 1 kaşık un ağırlığı | bir çorba kaşığı un
+= Yaklaşık 10 gram.
+> Un al | i7
+# Tipp
+
+72 Bir bardak kaç mililitre?
+~ 1 cup kaç ml | bir fincan kaç mililitre | tarifte bardak ölçüsü
+= Alman tariflerinde genelde yaklaşık 150 mililitre, Amerikan tariflerinde yaklaşık 240.
+> Ölçü kabı al | i7
+# Tipp
+
+73 Bir inç kaç santimetre?
+~ 1 inç kaç cm | inç santim çevirme | inç ne kadar eder
+= 2,54 santimetre.
+> Ölçüleri yaz | i1
+# Tipp
+
+74 Bir mil kaç kilometre?
+~ 1 mil kaç km | mil kilometre çevirme | mil ne kadar eder
+= Yaklaşık 1,6 kilometre.
+> Rotayı planla | i1
+# Tipp
+
+75 Bir libre kaç gram?
+~ 1 pound kaç gram | yarım kilo kaç gram | pfund kaç gram
+= Almanya'da 500 gramdır. İngiliz libresi yaklaşık 454 gramdır.
+> Alışverişi yap | i1
+# Tipp
+
+76 Bir yılda kaç hafta var?
+~ yılda kaç hafta | 1 yıl kaç hafta | bir sene kaç hafta eder
+= 52 hafta ve bir gün, artık yılda iki gün.
+> Yılı planla | m12
+# Tipp
+
+77 Bir hektar kaç metrekare?
+~ 1 hektar kaç m2 | hektar metrekare çevirme | hektar ne kadar eder
+= 10.000 metrekare.
+> Araziyi ölç | i7
+# Tipp
+
+314 Bir ayda kaç hafta var?
+~ ayda kaç hafta | 1 ay kaç hafta | ay kaç haftadan oluşur
+= Yaklaşık 4,3 hafta. Yalnızca şubat tam dört haftadır, artık yıl hariç.
+> Ayı planla | m1
+# Tipp
+
+315 Bir kilo kaç gram?
+~ 1 kg kaç gram | kilo gram çevirme | kilogram kaç gramdır
+= 1.000 gram.
+> Alışverişi yap | i1
+# Tipp
+
+316 Bir yılda kaç gün var?
+~ yıl kaç gün | 1 sene kaç gün | artık yıl kaç gün
+= 365 gün, artık yılda 366. Neredeyse her dört yılda bir artık yıl olur.
+> Yılı planla | m12
+# Tipp
+
+317 Bir haftada kaç saat var?
+~ 1 hafta kaç saat | hafta kaç saat eder | haftanın toplam saati
+= 168 saat, yani yedi çarpı 24.
+> Haftayı planla | d7
+# Tipp
+
+318 Bir saatte kaç saniye var?
+~ 1 saat kaç saniye | saat saniye çevirme | bir saat kaç saniye eder
+= 3.600 saniye, yani 60 çarpı 60.
+> Ara ver | d1
+# Tipp
+
+319 Bir litre kaç mililitre?
+~ 1 l kaç ml | litre mililitre çevirme | litre kaç mililitre eder
+= 1.000 mililitre.
+> Su al | d7
+# Tipp
+
+320 Bir yemek kaşığı kaç mililitre?
+~ yemek kaşığı kaç ml | çorba kaşığı mililitre | 1 yemek kaşığı sıvı
+= Yaklaşık 15 mililitre.
+> Ölçü kaşığı al | i7
+# Tipp
+
+321 Bir çay kaşığı kaç mililitre?
+~ çay kaşığı kaç ml | tatlı kaşığı kaç ml | 1 çay kaşığı sıvı
+= Yaklaşık 5 mililitre. Üç tanesi bir yemek kaşığı eder.
+> Ölçü kaşığı al | i7
+# Tipp
+
+322 Bir çay kaşığı tuz kaç gram?
+~ çay kaşığı tuz gram | 1 çay kaşığı tuz ağırlığı | tatlı kaşığı tuz
+= Yaklaşık 5-6 gram.
+> Tuz al | i7
+# Tipp
+
+323 Bir çay kaşığı şeker kaç gram?
+~ çay kaşığı şeker gram | 1 çay kaşığı şeker ağırlığı | tatlı kaşığı şeker
+= Yaklaşık 4-5 gram.
+> Şeker al | i7
+# Tipp
+
+324 Bir yemek kaşığı tereyağı kaç gram?
+~ yemek kaşığı tereyağı gram | 1 kaşık tereyağı ağırlığı | bir kaşık margarin kaç gram
+= Yaklaşık 12-15 gram.
+> Tereyağı al | i7
+# Tipp
+
+325 Bir yemek kaşığı yağ kaç gram?
+~ yemek kaşığı sıvı yağ gram | 1 kaşık zeytinyağı kaç gram | bir kaşık yağın ağırlığı
+= Yaklaşık 10-13 gram.
+> Yağ al | i7
+# Tipp
+
+326 Bir yumurta kaç gram?
+~ yumurta ağırlığı | yumurta ne kadar gelir | m boy yumurta kaç gram
+= M boy kabuğuyla 53-63 gram, L boy 63-73 gram.
+> Yumurta al | i7
+# Tipp
+
+327 Bir bardak un kaç gram?
+~ 1 su bardağı un gram | 1 cup un kaç gram | bir fincan un
+= Bir Amerikan bardağı yaklaşık 120-130 gram. Küçük bir kahve fincanı daha çok 80.
+> Un al | i7
+# Tipp
+
+328 Bir bardak şeker kaç gram?
+~ 1 su bardağı şeker gram | 1 cup şeker kaç gram | bir fincan şeker
+= Bir Amerikan bardağı yaklaşık 200 gram.
+> Şeker al | i7
+# Tipp
+
+329 Bir ayak (feet) kaç santimetre?
+~ 1 feet kaç cm | foot santim çevirme | ayak ölçüsü feet
+= 30,48 santimetre. Bir ayak on iki inçtir.
+> Ölçüleri yaz | i1
+# Tipp
+
+330 Bir deniz mili kaç kilometre?
+~ 1 deniz mili kaç km | bir knot kaç km | deniz mili ne kadar eder
+= 1,852 kilometre. Bir knot, saatte bir deniz milidir.
+> Rotayı planla | i1
+# Tipp
+
+331 Bir ar kaç metrekare?
+~ 1 ar kaç m2 | ar ne kadar eder | ar metrekare çevirme
+= 100 metrekare. Yüz ar bir hektar eder.
+> Araziyi ölç | i7
+# Tipp
+
+332 Bir metreküp kaç litre?
+~ 1 m3 kaç litre | metreküp litre çevirme | bir küp su kaç litre
+= 1.000 litre. Su faturasında tüketim genelde metreküp olarak yazar.
+> Su sayacını oku | m1
+# Tipp
+
+333 Bir kilometre kaç metre?
+~ 1 km kaç metre | kilometre metre çevirme | kilometre ne kadar eder
+= 1.000 metre.
+> Yürüyüşe çık | d1
+# Tipp
+
+334 Fahrenhayt Celsius'a nasıl çevrilir?
+~ fahrenheit kaç derece | 350 fahrenheit | fırın fahrenheit çevirme
+= 32 çıkar ve sonucu 1,8'e böl. Fırında 350 derece Fahrenhayt yaklaşık 175 derece Celsius eder.
+> Tarifi dene | i7
+# Tipp
+
+335 Bir düzine kaç tane?
+~ düzine kaç eder | 1 düzine yumurta | yarım düzine
+= Bir düzine 12, yarım düzine 6'dır.
+> Yumurta al | d7
+# Tipp
+
+336 Metrekare nasıl hesaplanır?
+~ odanın metrekaresi | alan hesaplamak | m2 hesabı | oda ölçmek
+= Boy çarpı en, metre olarak. 4'e 5 metrelik bir oda 20 metrekaredir.
+> Odayı ölç | i1
+# Tipp
+
+337 Yüzde nasıl hesaplanır?
+~ yüzde hesabı | indirim hesaplamak | yüzde alma formülü
+= Sayıyı 100'e böl ve yüzdeyle çarp. 50 euronun yüzde 20'si 10 eurodur.
+> İndirimden yararlan | i1
+# Tipp
+
+1126 Bir soğan kaç gram?
+~ soğan ağırlığı | 200 gram soğan kaç tane | orta boy soğan
+= Orta boy yaklaşık 80-100 gram, büyük olan 150'ye kadar. İki orta boy neredeyse 200 gram eder.
+> Soğan al | i3
+# Tipp
+
+1127 Bir patates kaç gram?
+~ patates ağırlığı | 1 kilo patates kaç tane | orta boy patates
+= Orta boy yaklaşık 80-100 gram. Bir kilo yaklaşık 10-12 tanedir.
+> Patates al | i3
+# Tipp
+
+1128 Bir havuç kaç gram?
+~ havuç ağırlığı | 1 kilo havuç kaç tane | orta boy havuç
+= Orta boy yaklaşık 80-100 gram. Bir kilo yaklaşık 10-12 tanedir.
+> Havuç al | i3
+# Tipp
+
+1129 Bir domates kaç gram?
+~ domates ağırlığı | 500 gram domates kaç tane | orta boy domates
+= Normal bir domates yaklaşık 80-100 gram, kiraz domates yaklaşık 15. 500 gram için beş altı normal domates gerekir.
+> Domates al | i3
+# Tipp
+
+1130 Bir elma kaç gram?
+~ elma ağırlığı | 1 kilo elma kaç tane | orta boy elma
+= Orta boy yaklaşık 150-180 gram. Bir kilo yaklaşık altı tanedir.
+> Elma al | i3
+# Tipp
+
+1131 Bir muz kaç gram?
+~ muz ağırlığı | 1 kilo muz kaç tane | kabuksuz muz
+= Kabuklu yaklaşık 180, kabuksuz yaklaşık 120 gram. Bir kilo beş altı tanedir.
+> Muz al | i3
+# Tipp
+
+1132 Bir diş sarımsak kaç gram?
+~ sarımsak dişi ağırlığı | sarımsak yerine toz sarımsak | 1 diş sarımsak
+= Bir diş yaklaşık 3-5 gramdır. Bir diş yerine çeyrek çay kaşığı sarımsak tozu kullan.
+> Sarımsak al | i3
+# Tipp

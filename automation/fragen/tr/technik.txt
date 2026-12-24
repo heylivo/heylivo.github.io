@@ -1,0 +1,485 @@
+128 Ne sıklıkla yedek almalıyım?
+~ yedekleme yapmak | verileri yedeklemek | bilgisayar yedeği | backup
+= En iyisi her gün otomatik, değilse en az ayda bir. Önemli şeyleri iki yerde sakla.
+> Yedek al | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html
+
+129 Şifremi ne zaman değiştirmeliyim?
+~ şifre değiştirmek | parola ne sıklıkla değişir | şifrem çalınmış olabilir
+= Çalınmış olabilirse hemen. Yoksa her hesaba uzun ve ayrı bir şifre, sık değiştirmekten daha önemlidir.
+> Şifreleri kontrol et | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+130 Telefonumun pilini nasıl korurum?
+~ telefon şarjı nasıl yapılmalı | gece şarjda bırakmak | pil ömrünü uzatmak
+= Olursa yüzde 20 ile 80 arasında şarj et ve telefonu güneşte bırakma.
+> Pil durumuna bak | m6
+# Heise | https://www.heise.de/tipps-tricks/Akku-schonen-so-laden-Sie-Ihre-Geraete-richtig-4856872.html
+
+131 Telefonda nasıl yer açarım?
+~ telefon hafızası dolu | depolama alanı yetersiz | telefonumda yer kalmadı
+= Büyük videoları ve kullanmadığın uygulamaları sil. Önemli fotoğrafları önce yedekle.
+> Telefonu toparla | m3
+# Tipp
+
+132 Modem ne sıklıkla yeniden başlatılır?
+~ modemi kapatıp açmak | router reset | modem kapatmak iyi mi
+= Yalnızca internet yavaşsa ya da kesiliyorsa. Güncellemelerin kendiliğinden yüklenmesi daha önemlidir.
+> Modem güncellemesine bak | m3
+# Tipp
+
+278 Fotoğraflarımı nasıl güvenle saklarım?
+~ fotoğraf yedeklemek | resimlerim kaybolmasın | fotoğrafları buluta atmak
+= Buluta otomatik yedeklemeyi aç ya da harici diske kopyala. En iyisi ikisi birden.
+> Fotoğrafları yedekle | m1
+# Tipp
+
+279 Güncellemeler ne sıklıkla yapılır?
+~ telefon güncellemesi | windows güncelleme | güncelleme yapmalı mıyım
+= En iyisi otomatik ve hemen, özellikle güvenlik güncellemeleri.
+> Güncellemelere bak | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Updates-Browser-Open-Source-Software/Wichtige-Softwareupdates/wichtige-softwareupdates_node.html
+
+280 Güvenli bir şifre nasıl oluşturulur?
+~ güçlü parola | iyi şifre örneği | şifre nasıl olmalı | şifre yöneticisi
+= En az 12 karakter ve her hesaba ayrı. Şifre yöneticisi hepsini senin yerine hatırlar.
+> Şifreleri kontrol et | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+281 İki adımlı doğrulama nedir?
+~ iki faktörlü doğrulama | 2fa | iki aşamalı giriş
+= Şifreden sonra bir kod daha gerekir, örneğin telefondan. E-posta ve banka için aç.
+> İki adımlı doğrulamayı aç | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+282 Telefonum çalınırsa ne yapmalıyım?
+~ telefonum çalındı | telefonumu çaldılar | çalınan telefonu kilitlemek
+= Başka cihazdan yerini bul ve kilitle, SIM kartı kapattır ve önemli şifreleri değiştir. Sonra polise git.
+> Yeni SIM kart iste | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/handy-diebstahl
+
+283 Telefonum suya düşerse ne yapmalıyım?
+~ telefonum suya düştü | telefon ıslandı | telefona su kaçtı | telefon denize düştü
+= Hemen kapat, kurula ve şarj etme. Havada kurumaya bırak; saç kurutma makinesi ve pirinç kullanma.
+> Kuruyan telefonu dene | i2
+# t3n | https://t3n.de/news/smartphone-wasserschaden-was-tun-578601/
+
+284 Wifi'm neden bu kadar yavaş?
+~ internet yavaş | kablosuz ağ çekmiyor | wifi zayıf | internet donuyor
+= Modemi açıkta ve ortada tut, mobilyanın arkasına koyma. Yeniden başlat ve hızı hemen yanında ölç.
+> İnternet hızını ölç | m6
+# Tipp
+
+285 Dizüstü bilgisayar kaç yıl dayanır?
+~ laptop ömrü | eski laptop | dizüstü ne zaman yenilenir
+= Genelde yaklaşık beş ila yedi yıl. Yeni pil ya da SSD disk ömrünü uzatabilir.
+> Dizüstünü temizle ve kontrol et | m12
+# Tipp
+
+286 Telefonumu nasıl temizlerim?
+~ telefon ekranı kirli | ekran silmek | telefonu dezenfekte etmek
+= Yumuşak ve hafif nemli bezle. Çizen bir şey kullanma, girişler kuru kalsın.
+> Telefonu temizle | d7
+# Tipp
+
+288 Eski telefonlar ve piller nereye atılır?
+~ pil çöpe atılır mı | elektronik atık | eski cihazları atmak | bozuk laptop nereye verilir
+= Asla normal çöpe değil. Piller mağazadaki kutuya, cihazlar geri dönüşüm merkezine ya da büyük elektronik mağazalarına.
+> Eski cihazları götür | m6
+# Umweltbundesamt | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/alte-elektrogeraete-richtig-entsorgen
+
+289 Bilgisayar ne sıklıkla kapatılmalı?
+~ bilgisayarı açık bırakmak | pc hep açık | bilgisayarı yeniden başlatmak
+= En az haftada bir yeniden başlat, böylece güncellemeler tamamlanır.
+> Bilgisayarı yeniden başlat | d7
+# Tipp
+
+302 Telefon pili kaç yıl dayanır?
+~ telefon bataryası ömrü | telefon pili çabuk bitiyor | telefon bataryası değiştirmek
+= Genelde yaklaşık iki üç yıl. Çok çabuk bitiyorsa yeni telefon yerine yeni pil çoğu zaman değer.
+> Pili kontrol et | m12
+# Tipp
+
+303 Telefonda ekran görüntüsü nasıl alınır?
+~ screenshot almak | ekran fotoğrafı | iphone ekran görüntüsü
+= Genelde yan tuşla ses kısma tuşuna aynı anda kısaca basarsın. Ana ekran tuşu olmayan iPhone'da yan tuş ve ses açma.
+> Ekran görüntülerini toparla | m3
+# Tipp
+
+304 Telefon donarsa ne yapmalıyım?
+~ telefonum dondu | telefon tepki vermiyor | telefon açılmıyor | ekran siyah | telefonum çalışmıyor | telefonum açılmıyor
+= Tuşlara daha uzun basarak yeniden başlat. Ekran siyah kalırsa yarım saat şarj et ve tekrar dene.
+> Telefonu yedekle | m1
+# Tipp
+
+305 Bluetooth kulaklık nasıl bağlanır?
+~ kulaklık eşleştirmek | kablosuz kulaklık bağlanmıyor | telefona kulaklık bağlamak
+= Kulaklığı eşleştirme moduna al ve telefonda Bluetooth ayarlarını aç. Orada kulaklığın adına dokun.
+> Kulaklığı şarj et | d7
+# Tipp
+
+306 Telefondan nasıl yazdırırım?
+~ telefondan çıktı almak | telefonu yazıcıya bağlamak | cepten yazdırma
+= Telefon ve yazıcı aynı wifi'de olmalı. Belgeyi aç, «Paylaş»a, sonra «Yazdır»a dokun.
+> Kartuşlara bak | m3
+# Tipp
+
+307 Bilgisayarda çöp kutusu nasıl boşaltılır?
+~ geri dönüşüm kutusu | silinen dosyaları tamamen silmek | masaüstü çöp kutusu
+= Çöp kutusuna sağ tıkla ve «Boşalt»ı seç. Önce içine bak, sonra dosyalar çoğu zaman gider.
+> Bilgisayarı toparla | m3
+# Tipp
+
+308 Bilgisayarda bir dosyayı nasıl bulurum?
+~ dosyamı bulamıyorum | indirdiğim dosya nerede | belge aramak bilgisayar
+= Windows tuşuna, Mac'te Komut ve boşluğa bas ve adını yaz. «İndirilenler»e de bak.
+> Dosyaları düzenle | m3
+# Tipp
+
+309 E-posta kutumu nasıl düzenli tutarım?
+~ gelen kutum dolu | çok fazla mail | maillerimi temizlemek
+= Okumadığın bültenlerden çık ve büyük dosyalı eski postaları sil. Çoğu zaman ayda on dakika yeter.
+> E-postaları düzenle | m1
+# Tipp
+
+310 Bilgisayar yavaşlarsa ne yapmalıyım?
+~ bilgisayarım yavaş | pc kasıyor | laptop çok yavaş | bilgisayar donuyor
+= Yeniden başlat ve gereksiz programları kapat. Sonra boş alana bak ve bekleyen güncellemeleri yükle.
+> Bilgisayarı toparla | m3
+# Tipp
+
+311 Klavye ve fare nasıl temizlenir?
+~ klavyem kirli | klavyede kırıntı var | mouse temizliği
+= Cihazı kapat ve klavyeyi dikkatlice silkele. Sonra hafif nemli bezle sil.
+> Klavyeyi temizle | m3
+# Tipp
+
+312 Telefondan internet nasıl paylaşılır?
+~ hotspot açmak | mobil erişim noktası | telefonun internetini laptopa vermek
+= Ayarlardan erişim noktasını aç ve diğer cihazı o wifi'ye bağla. Senin verini harcar.
+> Mobil veriye bak | m1
+# Tipp
+
+313 Mobil veriden nasıl tasarruf ederim?
+~ internet paketim hemen bitiyor | gb bitti | veri tasarrufu
+= Videoları ve güncellemeleri yalnızca wifi'de indir ve ayarlardan veri tasarrufunu aç. Hangi uygulamanın çok harcadığını da orada görürsün.
+> Veri kullanımına bak | m1
+# Tipp
+
+604 Yazıcı yazdırmıyorsa ne yapmalıyım?
+~ yazıcı çalışmıyor | yazıcı çizgili basıyor | yazıcı bağlanmıyor
+= Yazıcıyı ve bilgisayarı kapatıp aç; kâğıda, kartuşa ve wifi'ye bak. Bekleyen işleri sil. Çizgi çıkıyorsa kafa temizliği yap.
+> Kartuş al | i3
+# Tipp
+
+605 Wifi çalışmıyorsa ne yapmalıyım?
+~ internet yok | internetim kesildi | wifi bağlanmıyor | modem çalışmıyor
+= Modemin fişini çek, 30 saniye bekle ve tak. Birkaç dakikada gelmezse telefondan şirketinde arıza var mı bak.
+> İnternet şirketini ara | i1
+# Tipp
+
+606 Wifi şifresini nerede bulurum?
+~ wifi şifremi unuttum | modem şifresi | kablosuz ağ parolası
+= Genelde modemin altında yazar. Değiştirdiysen bağlı bir telefonun ya da bilgisayarın wifi ayarlarında görürsün.
+> Wifi şifresini yaz | i1
+# Tipp
+
+607 Wifi'yi misafirlerle nasıl paylaşırım?
+~ misafir wifi | misafire internet şifresi vermek | wifi karekodu
+= Modemde misafir ağını aç, böylece kendi ağın korunur. Birçok telefon wifi ayarlarında taratmak için karekod gösterir.
+> Misafir wifi'sini aç | i7
+# Tipp
+
+608 Bir sitenin şifresini unuttuysam ne yapmalıyım?
+~ instagram şifremi unuttum | hesabıma giriş yapamıyorum | şifre sıfırlamak
+= Giriş sayfasında «Şifremi unuttum»a dokun. Değiştirmek için e-posta ya da SMS gelir. Yenisini şifre yöneticisine kaydet.
+> Şifreleri düzenle | i7
+# Tipp
+
+609 Kaybolan telefonumu nasıl bulurum?
+~ telefonumu kaybettim | telefonum nerede | telefonu çaldırmak | telefonumu bulamıyorum
+= Başka cihazda Apple'ın «Bul» ya da Google'ın «Cihazımı Bul» sayfasını aç. Orada çaldırabilir, yerini görebilir ve kilitleyebilirsin.
+> Telefon bulmayı aç | i1
+# Tipp
+
+610 Verileri yeni telefona nasıl aktarırım?
+~ telefon değiştirirken aktarım | eski telefondan yeniye geçmek | rehberi yeni telefona taşımak
+= İki telefonu yan yana koy ve kurulumdaki adımları izle. Önce yedek al, WhatsApp'ta uygulamanın içinden de.
+> Yeni telefonu kur | i3
+# Tipp
+
+611 Eski telefonumu satmadan önce ne yapmalıyım?
+~ telefon satmak | telefonu sıfırlamak | fabrika ayarları
+= Verilerini yedekle, Apple ya da Google hesabından çık ve fabrika ayarlarına döndür. SIM kartı da çıkar.
+> Eski telefonu sat | i7
+# Tipp
+
+612 Telefondan fotoğraf nasıl silinir?
+~ resimleri silmek | sildiğim fotoğrafı geri getirmek | galeri temizlemek
+= Galeride seç ve çöp kutusuna dokun. Genelde yaklaşık 30 gün «Son silinenler»de kalır, oradan geri alınır.
+> Fotoğrafları ayıkla | m3
+# Tipp
+
+613 Bir uygulama nasıl silinir?
+~ uygulama kaldırmak | app silmek | telefondan program kaldırmak
+= Simgeye uzun bas ve «Uygulamayı sil» ya da «Kaldır»ı seç. Süren bir abonelik bununla bitmez, onu ayrıca iptal et.
+> Uygulamaları ayıkla | m3
+# Tipp
+
+614 Instagram ya da Facebook hesabımı nasıl silerim?
+~ instagram hesabı kapatmak | facebook silmek | tiktok hesabımı silmek
+= Ayarlarda «hesabı sil»i ara. Önce fotoğraflarını indir. Çoğu zaman ancak yaklaşık 30 gün sonra tamamen silinir.
+> Hesabı sil | i3
+# Tipp
+
+615 Önbellek nasıl temizlenir?
+~ cache silmek | tarayıcı geçmişini silmek | çerez temizlemek
+= Tarayıcı ayarlarını, sonra gizliliği ve «Tarama verilerini temizle»yi aç. Sonra bazı sitelere yeniden giriş yapman gerekir.
+> Tarayıcı verilerini temizle | m3
+# Tipp
+
+616 Sahte bir internet mağazasını nasıl anlarım?
+~ güvenilir site mi | dolandırıcı alışveriş sitesi | sahte site
+= Aşırı ucuz fiyat, yalnızca ön ödeme ve iletişim bilgisi olmaması şüphelidir. Adını «yorumlar» kelimesiyle ara.
+> Mağazayı kontrol et | i1
+# Tipp
+
+618 Bilgisayarımda virüs var mı nasıl anlarım?
+~ bilgisayara virüs girdi | bilgisayarda garip pencereler | virüs taraması
+= Yavaştır, garip pencereler gösterir ya da kendi kendine sayfa açar. İnterneti kes, tam tarama yap ve sonra şifrelerini başka cihazdan değiştir.
+> Virüs taraması yap | m1
+# Tipp
+
+619 Video boyutu nasıl küçültülür?
+~ video çok büyük gönderemiyorum | video sıkıştırmak | uzun video göndermek
+= Buluta yükle ve yalnızca bağlantıyı gönder. Ya da galeride videoyu kısalt ve daha düşük çözünürlük seç.
+> Videoyu gönder | i1
+# Tipp
+
+620 Telefonla belge nasıl taranır?
+~ telefonla tarama | kâğıdı pdf yapmak | evrak taratmak telefondan
+= iPhone'da «Notlar» ya da «Dosyalar» ve kamerayla, Android'de Google Drive'da «Tara» ile. İkisi de PDF kaydeder.
+> Evrakları tara | i3
+# Tipp
+
+621 Karekod nasıl okutulur?
+~ qr kod okutmak | qr kodu taratmak | karekod okumuyor
+= Kamerayı aç, koda tut ve çıkan bağlantıya dokun. Önce adres güvenilir görünüyor mu bak.
+> Karekod dene | i1
+# Tipp
+
+622 Telefonu gece nasıl sessize alırım?
+~ rahatsız etme modu | gece bildirim gelmesin | telefon gece çalmasın
+= Ayarlarda «Rahatsız Etmeyin»i sabit saatlerle kur. Alarm yine çalar, önemli kişilere izin verebilirsin.
+> Rahatsız Etmeyin'i kur | i1
+# Tipp
+
+623 Dizüstünün şarjı nasıl daha uzun gider?
+~ laptop şarjı çabuk bitiyor | laptop pili | dizüstü pil tasarrufu
+= Parlaklığı kıs, programları kapat ve pil tasarrufunu aç. Uzun ömür için çoğunlukla yüzde 20 ile 80 arasında tut.
+> Dizüstü piline bak | m6
+# Tipp
+
+624 Telefonum neden ısınıyor?
+~ telefon çok sıcak | telefon yanıyor | telefon şarjda ısınıyor | pil şişti
+= Çoğu zaman oyun, navigasyon, güneş ya da şarj yüzünden. Kılıfı çıkar, uygulamaları kapat ve gölgeye koy, asla buzdolabına değil. Pil şişerse artık kullanma.
+> Telefonu kontrol et | i1
+# Tipp
+
+625 Telefonum neden şarj olmuyor?
+~ telefon şarj almıyor | şarj kablosu temassız | şarj girişi bozuk
+= Önce başka kablo ve adaptör dene. Çoğu zaman girişte toz vardır; telefon kapalıyken tahta kürdanla dikkatlice çıkar.
+> Şarj kablosu al | i3
+# Tipp
+
+626 Görüntülü görüşme nasıl yapılır?
+~ zoom toplantısı | görüntülü arama | videolu konuşma | teams toplantısı
+= Bağlantıyı birkaç dakika önce aç, sesi ve kamerayı dene. Yüzün ışığa dönük otur ve konuşmuyorken mikrofonu kapat.
+> Görüntülü görüşmeyi dene | i0
+# Tipp
+
+627 E-posta adresi nasıl açılır?
+~ gmail hesabı açmak | yeni mail adresi | mail hesabı oluşturmak
+= Gmail, GMX ya da Outlook gibi bir sağlayıcı, basit bir ad ve güçlü bir şifre seç. Kurtarma için telefon da ekle.
+> E-posta aç | i1
+# Tipp
+
+628 Bültenden nasıl çıkarım?
+~ reklam mailleri | spam mail geliyor | mail aboneliğinden ayrılmak
+= E-postanın sonunda genelde «Abonelikten çık» yazar. Göndereni tanımıyorsan hiçbir şeye tıklama, spam olarak işaretle.
+> Bültenden çık | i7
+# Tipp
+
+629 Odama kaç inç televizyon uyar?
+~ televizyon boyutu | televizyon kaç ekran olmalı | tv mesafesi
+= Koltuğa olan mesafeyi santimetre olarak ölç ve yaklaşık dörde böl. 2,5 metrede büyük seversen yaklaşık 60 inç, yoksa biraz daha küçük.
+> Televizyon için ölç | i7
+# Tipp
+
+1104 İnternet kesilirse para iadesi alır mıyım?
+~ internet arızası tazminat | internetim günlerdir yok | internet kesintisi para iadesi
+= Almanya'da evet: tamamen kesilirse, bildirdikten sonraki üçüncü günden itibaren tazminat hakkın var. Hemen bildir ve tarihi yaz.
+> İnternet şirketine sor | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-langsam-oder-ausgefallen-was-betroffene-tun-koennen-12763
+
+1105 Cep telefonu sözleşmemi ne zaman iptal edebilirim?
+~ hattımı kapatmak | telefon aboneliğini iptal etmek | operatör değiştirmek
+= Almanya'da sözleşme süresinin sonunda, en fazla bir ay önceden bildirerek. Sonrasında her zaman bir ay önceden haber verip çıkabilirsin.
+> Telefon sözleşmesini iptal et | l35
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/anbieter-wechseln-so-ermitteln-sie-ihren-kuendigungstermin-13709
+
+1106 Diğer AB ülkelerinde telefon kullanmak daha pahalı mı?
+~ roaming ücreti | yurt dışında internet kullanmak | veri dolaşımı
+= AB'de hayır, orada evdeki gibi kullanırsın. İsviçre, Türkiye, gemi ve uçakta çok pahalı olabilir, orada veri dolaşımını kapat.
+> Veri dolaşımına bak | l1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internationales-roaming-bei-wlan-und-mobilfunk-kostenfallen-vermeiden-27954
+
+1107 Telefonda istemediğim aboneliklerden nasıl korunurum?
+~ telefon faturasında bilinmeyen ücret | faturama abonelik eklenmiş | üçüncü taraf ücretleri
+= Operatöründen üçüncü taraf hizmetlerini ücretsiz kapatmasını iste. Faturaya her ay bak ve senin olmayanı hemen yazılı olarak itiraz et.
+> Telefon faturasını kontrol et | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/drittanbietersperre-schutz-vor-ungewollten-abos-12613
+
+1108 Hesabım çalındı, ne yapmalıyım?
+~ instagram hesabım hacklendi | hesabım ele geçirildi | whatsapp hesabım çalındı | hacklendim
+= Hemen şifreyi değiştir, aynısını kullandığın yerlerde de. İki adımlı doğrulamayı aç ve tanıdıklarına haber ver. Giremiyorsan sağlayıcının yardımını kullan.
+> Şifreleri değiştir | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/erste-hilfe-bei-gehackten-onlinekonten-63228
+
+1109 «Merhaba anne» mesajı aldım, bu nedir?
+~ çocuğum yeni numaradan yazıyor | whatsapp dolandırıcılığı | anne yeni numaram bu
+= Neredeyse kesin dolandırıcılıktır. Para gönderme ve çocuğunu bildiğin numaradan ara. Göndereni engelle, ödediysen polise git.
+> Aileyi dolandırıcılığa karşı uyar | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/hallo-mama-hallo-papa-betrugsversuche-ueber-whatsapp-und-sms-72910
+
+1110 İkinci el ilanlarda nasıl güvenle satarım?
+~ ikinci el satış | ilan vermek | kleinanzeigen | ilanda dolandırılmak
+= Yalnızca platformun mesajından yaz ve gelen ödeme bağlantılarını açma. Para almak için asla kart bilgisi verme. En güvenlisi elden teslim ve nakit.
+> İlana bak | i3
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/betrug-mit-kleinanzeigen-diese-maschen-sollten-sie-kennen-110389
+
+1111 Paketim gelmedi, ne yapmalıyım?
+~ kargom gelmedi | paket kayboldu | teslim edildi yazıyor ama yok
+= Kargoya değil, satıcıya yaz. İnternet alışverişinde paket eline geçene kadar risk ondadır. Yenisi ya da para iadesi için süre ver.
+> Satıcıya paketi sor | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083
+
+1112 Orijinal kutusu olmadan iade edebilir miyim?
+~ kutusuz iade | kutusunu attım iade olur mu | ambalajsız geri göndermek
+= Evet, internet alışverişinde orijinal kutu olmadan da iade edebilirsin. Sağlam gitsin diye iyi paketle.
+> Paketi iade et | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/muss-ich-online-bestellte-ware-in-der-originalverpackung-zurueckschicken-28096
+
+1205 Eski telefonumu nasıl hızlandırırım?
+~ telefonum yavaş | telefon kasıyor | telefon donuyor takılıyor
+= Hafızanın en az yüzde onunu boşalt, kullanılmayan uygulamaları sil ve yeniden başlat. Sonra güncellemeleri yükle. Olmazsa yedekle ve fabrika ayarına döndür.
+> Telefonu toparla | m3
+# Tipp
+
+1206 Zil sesi nasıl değiştirilir?
+~ telefon melodisi | zil sesini değiştirmek | kişiye özel zil sesi
+= Ayarlarda «Sesler» altında «Zil sesi» var. Tek bir kişi için rehberde «Düzenle» ile.
+> Zil sesini değiştir | i1
+# Tipp
+
+1207 Telefonda yazıyı nasıl büyütürüm?
+~ yazılar çok küçük | yazı boyutu büyütmek | telefonda okuyamıyorum
+= Ayarlarda «Ekran», sonra «Yazı boyutu». İyi okuyana kadar çubuğu sağa kaydır.
+> Yazı boyutunu ayarla | i1
+# Tipp
+
+1208 Telefonda alarm nasıl kurulur?
+~ çalar saat kurmak | sabah alarmı | telefonu uyandırmaya ayarlamak
+= «Saat» uygulamasını aç, «Alarm»a, sonra artıya dokun. Telefon sessizdeyken de genelde çalar. Önce ses düzeyine bak.
+> Alarmı kur | d1
+# Tipp
+
+1209 WhatsApp'ta nasıl mesaj yazarım?
+~ whatsapp kullanmak | sesli mesaj göndermek | whatsapp mesajı silmek
+= Bir sohbet aç, alta yaz ve oka dokun. Mikrofon ses kaydeder. Silmek için mesaja uzun bas ve «Herkesten sil»i seç.
+> Aileye WhatsApp'tan yaz | i1
+# Tipp
+
+1210 WhatsApp sohbetlerimi nasıl yedeklerim?
+~ whatsapp yedeği | whatsapp mesajlarını yeni telefona taşımak | whatsapp sohbet yedekleme
+= WhatsApp'ta «Ayarlar», «Sohbetler» ve «Sohbet yedeği». Telefon değiştirmeden önce yap ve yenisinde aynı numarayla gir.
+> WhatsApp sohbetlerini yedekle | m1
+# Tipp
+
+1211 Bir numara nasıl engellenir?
+~ birini engellemek | whatsapp engelleme | reklam aramalarını engellemek
+= Arama listesini aç, numaraya dokun ve «Engelle»yi seç. WhatsApp'ta sohbetin üstündeki addan yapılır. Aynı yerden kaldırırsın.
+> Engellenen numaralara bak | m6
+# Tipp
+
+1212 Telefonu televizyona nasıl bağlarım?
+~ ekran yansıtma | telefonu tv'ye yansıtmak | televizyonda telefon görüntüsü
+= İkisi aynı wifi'de olmalı. Telefonda hızlı ayarları aç, «Ekranı yansıt» ya da «Smart View»a dokun ve televizyonu seç. Olmazsa HDMI kablosu yardım eder.
+> HDMI kablosu al | i3
+# Tipp
+
+1213 Televizyonda görüntü yoksa ne yapmalıyım?
+~ televizyon açılmıyor | tv sinyal yok | televizyon ekranı siyah | kumanda çalışmıyor
+= Bir dakika fişten çek ve yeniden aç. Seçili girişe, örneğin HDMI 1'e ve kablolara bak. Kumanda çalışmıyorsa pillerini değiştir.
+> Kumandaya pil al | i1
+# Tipp
+
+1214 PDF nasıl yapılır?
+~ dosyayı pdf'e çevirmek | word pdf yapma | fotoğrafı pdf yapmak
+= Dosyayı ya da fotoğrafı aç, «Yazdır»ı seç ve yazıcı olarak «PDF olarak kaydet»i seç. Word'de «Farklı kaydet» ile.
+> Belgeyi PDF kaydet | i1
+# Tipp
+
+1215 Metin nasıl kopyalanıp yapıştırılır?
+~ kopyala yapıştır | ctrl c ctrl v | telefonda yazı kopyalamak
+= Bilgisayarda metni seç, Ctrl ve C ile kopyala, Ctrl ve V ile yapıştır. Telefonda bir kelimeye uzun bas, «Kopyala»ya dokun, sonra yeni alana uzun bas ve «Yapıştır».
+> Metni kopyala | i0
+# Tipp
+
+1720 Yapay zekâ nedir?
+~ yapay zeka ne demek | ai nedir | yapay zekâ nasıl çalışır | chatgpt nedir
+= Çok sayıda örnekten öğrenen programlar; örneğin metin yazmayı ya da resim tanımayı. Çok emin konuşurlar ama yanılabilirler. Önemli şeyleri kontrol et, özel bilgi verme.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz
+
+1721 Bulut nedir?
+~ cloud ne demek | bulut depolama | icloud nedir
+= İnternette yer, dosyaların sağlayıcının bilgisayarlarında durur. Her cihazdan girersin ve telefon bozulunca bir şey kaybolmaz. Güçlü şifre ve ikinci adımla koru.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cloud_Computing
+
+1722 VPN nedir?
+~ vpn ne işe yarar | vpn gerekli mi | ücretsiz vpn güvenli mi
+= İnternette verilerin için korumalı bir tünel. Açık wifi'de, örneğin kafede ya da evden çalışırken işe yarar. Ücretsizleri çoğu zaman verini satar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtual_Private_Network
+
+1723 Çerezler nedir?
+~ internet çerezi ne demek | cookie kabul etmek | çerezleri reddetmek
+= Bir sitenin tarayıcına kaydettiği küçük dosyalar, örneğin sepet ya da reklam için. Rahatça «Reddet»e ya da «Yalnızca gerekli»ye dokun. Tarayıcı ayarlarından silinir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/HTTP-Cookie
+
+1724 5G ne demek?
+~ 5g nedir | 4g ile 5g farkı | lte nedir
+= Mobil iletişimin beşinci nesli, LTE de denen 4G'den hızlıdır. Uygun telefon, uygun tarife ve bölgende kapsama gerekir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/5G
+
+1725 Kaç Mbit internet bana yeter?
+~ evde internet hızı | ne kadar hızlı internet lazım | netflix için internet hızı
+= Bir kişiye genelde saniyede 50 Mbit yeter, dizi izleyen aileye 100 ya da fazlası rahattır. 4K film için yaklaşık 25 sayılır. Önce modemin yanında test yap.
+> -
+# Tipp
+
+1726 Yaşlılar için telefon nasıl ayarlanır?
+~ anneme telefon ayarlamak | dedem için akıllı telefon | yaşlılar için kolay telefon
+= Büyük yazı, yüksek zil sesi ve ilk ekranda yalnızca en önemli uygulamalar. Fotoğraflı sık aranan kişiler ve acil durum kişisi ekle. En önemli üç adımı kâğıda yaz.
+> -
+# Tipp
+
+1727 Telefona acil durum kişisi nasıl eklenir?
+~ acil durum bilgisi | kilit ekranı acil numara | acil kişi eklemek
+= iPhone'da «Sağlık» uygulamasında «Tıbbi kimlik», Android'de ayarlarda «Güvenlik ve acil durum». Telefon kilitliyken de yardım edenler görür.
+> Acil durum kişisini ekle | i1
+# Tipp

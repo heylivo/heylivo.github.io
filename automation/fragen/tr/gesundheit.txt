@@ -1,0 +1,845 @@
+60 Acil durum numarası kaç?
+~ ambulans numarası | itfaiye numarası | polis numarası | acilde kimi ararım | 112 mi 110 mu
+= İtfaiye ve ambulans için 112; bütün AB'de geçerli ve ücretsizdir. Almanya'da polisi 110'dan ararsın.
+> -
+# Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
+
+63 Günde ne kadar su içilmeli?
+~ kaç litre su içmeli | su içmek | günlük su ihtiyacı | kaç bardak su
+= Sağlıklı bir yetişkin günde yaklaşık 1,5 litre. Sıcakta ve sporda daha çok gerekir.
+> Su iç | d1
+# AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
+
+64 Yetişkin kaç saat uyumalı?
+~ kaç saat uyku yeter | az uyuyorum | günde kaç saat uyku
+= Çoğunun 7-9 saate ihtiyacı var.
+> Daha erken yat | d1
+# AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
+
+65 Diş fırçası ne sıklıkla değişir?
+~ diş fırçası ömrü | yeni diş fırçası | elektrikli diş fırçası başlığı
+= Yaklaşık üç ayda bir, kılları açılırsa daha erken.
+> Diş fırçasını değiştir | m3
+# Barmer | https://www.barmer.de/gesundheit-verstehen/koerper/zahn/zahnpflege-1054732
+
+66 Eller ne kadar süre yıkanmalı?
+~ el yıkama süresi | el nasıl yıkanır | kaç saniye el yıkanır
+= 20-30 saniye, sabunla. Sonra iyi durula.
+> Sabun al | m1
+# Gesundheitsportal Österreich | https://www.gesundheit.gv.at/krankheiten/immunsystem/haendewaschen.html
+
+103 Diş hekimine ne sıklıkla gidilir?
+~ diş kontrolü | dişçiye yılda kaç kez | diş doktoru kontrolü
+= Kontrol için genelde yılda bir iki kez. Almanya'da yıllık kontrol bonus defteri için sayılır.
+> Diş kontrolü | m6
+# Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
+
+104 Tetanos aşısı ne sıklıkla yenilenir?
+~ tetanos aşısı | paslı çivi battı | tetanos kaç yıl korur
+= Yetişkinlerde genelde 10 yılda bir. Yaran varsa aşılarına bir doktor baksın.
+> Tetanos aşısını yenile | m120
+# AOK | https://www.aok.de/pk/leistungen/impfungen/erwachsene/
+
+105 Ecza dolabına ne sıklıkla bakılır?
+~ süresi geçmiş ilaçlar | ilaç dolabını düzenlemek | eski ilaçları atmak
+= Yılda bir. Süresi geçenleri çıkar, eksikleri tamamla.
+> Ecza dolabına bak | m12
+# Öko-Test | https://www.oekotest.de/gesundheit-medikamente/Hausapotheke-Warum-sie-nicht-ins-Badezimmer-gehoert_15356_1.html
+
+107 Göz ne sıklıkla kontrol edilir?
+~ göz doktoru | göz muayenesi | gözlük numarası | iyi göremiyorum
+= Gözlüklüysen en iyisi yılda bir. Birden daha kötü görüyorsan hemen doktora git.
+> Göz kontrolü | m12
+# PTAheute | https://www.ptaheute.de/aktuelles/2025/08/26/sind-regelmaessige-sehtests-sinnvoll
+
+208 Günde kaç adım atılmalı?
+~ 10000 adım | günlük adım sayısı | yürümek sağlıklı mı
+= 7.000 adım bile iyi gelir. 10.000 olması gerekmez.
+> Yürüyüşe çık | d1
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/bewegung-7000-schritte/
+
+209 Haftada ne kadar spor yapılmalı?
+~ spor ne sıklıkla | haftada kaç gün spor | ne kadar hareket gerekli
+= Yetişkinler haftada en az 150 dakika hareket etmeli, örneğin tempolu yürüyüşle.
+> Spor yap | d7
+# Weltgesundheitsorganisation | https://www.who.int/news-room/fact-sheets/detail/physical-activity
+
+210 Diş ipi ne sıklıkla kullanılır?
+~ diş ipi kullanmak | diş arası temizliği | arayüz fırçası
+= En iyisi günde bir, örneğin akşam fırçalamadan önce.
+> Diş ipi kullan | d1
+# KKH | https://www.kkh.de/leistungen/zahn/zahnpflege/erwachsene
+
+211 Diş taşı temizliği ne sıklıkla yapılır?
+~ diş temizliği | diş taşı aldırmak | profesyonel diş temizliği
+= Çoğu zaman yılda bir iki kez. Sana neyin uyduğunu diş hekimin söyler.
+> Diş temizliği | m12
+# AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
+
+212 Soğuk algınlığı ne kadar sürer?
+~ nezle oldum | burnum akıyor | nezle kaç günde geçer | üşüttüm
+= Genelde bir iki hafta. Yüksek ateş, nefes darlığı ya da kötüleşme olursa doktora git.
+> Geçmezse doktoru ara | i7
+# gesund.bund.de | https://gesund.bund.de/erkaeltung
+
+213 İlaçlarımı nasıl doğru alırım?
+~ ilacımı almayı unuttum | ilaç aç mı tok mu | ilaç saatleri
+= Doktorun ya da prospektüsün dediği gibi. Bir dozu unuttuysan asla iki kat alma, eczaneye sor.
+> İlaçları al | d1
+# AOK | https://www.aok.de/pk/uni/inhalt/so-wirken-medikamente-richtig/
+
+214 Ecza dolabında ne bulunmalı?
+~ evde hangi ilaçlar olmalı | ilk yardım kutusu | ecza dolabı listesi
+= Yara bandı, sargı ve yara spreyi, ayrıca ateş, ağrı ve ishal için bir şey. Eczaneye danış.
+> Ecza dolabını tamamla | m12
+# Barmer | https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/fruehjahrsputz-in-der-hausapotheke-1153704
+
+216 Güneş yanığını nasıl önlerim?
+~ güneşten korunmak | güneş kremi ne sıklıkla | kaç faktör krem
+= Öğlen gölgede kal, kıyafet giy ve bol güneş kremi sür. Yaklaşık iki saatte bir ve yüzdükten sonra yenile.
+> Güneş kremi al | y05-01
+# Bundesinstitut für Risikobewertung | https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/
+
+217 Aşı kartım nerede?
+~ aşı karnemi kaybettim | aşı kartımı bulamıyorum | hangi aşıları oldum
+= Aile hekimine sor. Birçok aşı dosyanda kayıtlıdır ve sana yeni kart verebilir.
+> Aşı kartına bak | m12
+# Barmer | https://www.barmer.de/gesundheit-verstehen/medizin/impfen/impfpass-1054664
+
+704 Baş ağrısına ne iyi gelir?
+~ başım ağrıyor | başım çatlıyor | baş ağrısı ilacı | baş ağrısı nasıl geçer
+= Dinlenmek, temiz hava, gevşemek ve yeterince içmek çoğu zaman yardım eder, kısa süre ağrı kesici de. Ayda on günden fazla ilaç gerekiyorsa doktora git. Ağrı birden ve çok şiddetliyse 112'yi ara.
+> Baş ağrılarını yaz | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/spannungskopfschmerzen.html
+
+705 Burnum kanarsa ne yapmalıyım?
+~ burun kanaması | burnum kanıyor | burun kanamasını durdurmak
+= Dik otur, başını biraz öne eğ ve burun kanatlarını birkaç dakika sıkıca bastır. Kanama sürerse doktor gerekir, Almanya'da örneğin 116117.
+> Doktoru ara | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
+
+706 Çocukta ateş kaç dereceden başlar?
+~ çocuğumun ateşi var | bebeğim ateşlendi | ateş kaç olursa doktora | ateşi 39
+= Çocuklarda 38,5 dereceden, üç ayın altındaki bebeklerde 38 dereceden. Bu kadar küçük ateşli bebeği hep doktor görmeli, artık içmeyen her çocuğu da.
+> Ateşi ölç | i0
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/fieber-bei-kindern.html
+
+707 Boğaz ağrısına ne iyi gelir?
+~ boğazım ağrıyor | boğazım yanıyor | yutkunurken ağrı
+= Genelde nezleyle birlikte bir iki haftada geçer. Ilık çay birçoğuna iyi gelir, kuvvetli ağrıda ibuprofen ya da parasetamol yardım edebilir. Kötüleşirse doktora git.
+> Doktoru düşün | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+708 Öksürüğe ne iyi gelir?
+~ öksürüyorum | kuru öksürük | gece öksürüğü | çocuğum öksürüyor | öksürüğüm geçmiyor | sürekli öksürüyorum
+= Öksürük genelde birkaç haftada kendiliğinden geçer. Akşam biraz bal bir yaşından büyük çocuklara yardım edebilir, bebeklere verilmez. Sekiz haftadan uzun sürerse ya da zor nefes alıyorsan doktora git.
+> Öksürüğü gözle | i21
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+709 Burun spreyini ne kadar kullanabilirim?
+~ burun damlası | burnum tıkalı | burun spreyi bağımlılığı
+= Burun açıcı sprey en fazla bir hafta üst üste, yoksa burun daha çok tıkanır. Nezle genelde bir iki haftada geçer.
+> Burun spreyini bırak | i6
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+710 Antibiyotik soğuk algınlığına işe yarar mı?
+~ nezle için antibiyotik | gripte antibiyotik | antibiyotik ne zaman gerekir
+= Normalde hayır. Soğuk algınlığı neredeyse hep virüstendir, antibiyotik ise yalnızca bakterilere etki eder.
+> Doktoru düşün | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bei-erkaeltungen-antibiotika-nehmen-oder-nicht.html
+
+711 İshale ne iyi gelir?
+~ ishal oldum | karnım bozuldu | ishal nasıl geçer | ishalde ne yenir
+= Çok iç, genelde birkaç günde geçer. Baş dönmesi, kan, ateş varsa ya da çok kuvvetliyse doktora danış. Küçük çocuklarda ve yaşlılarda daha erken.
+> İshali gözle | i2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/durchfall.html
+
+712 Mide bağırsak gribi ne kadar bulaşıcı?
+~ kusma ve ishal bulaşır mı | midemi üşüttüm işe gidebilir miyim | mide gribi
+= Norovirüste şikâyetler genelde bir iki günde geçer. Sonra 48 saat daha evde kal ve iki hafta ellerini çok iyi yıka.
+> İşe ya da kreşe dön | i3
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+713 Sırt ağrısına ne iyi gelir?
+~ sırtım ağrıyor | belim ağrıyor | bel ağrısı | belim tutuldu
+= Hareket etmeye devam et, en çok bu yardım eder. Genelde günler ya da haftalar içinde kendiliğinden geçer. Uyuşma, felç ya da idrar sorunu varsa hemen doktora git.
+> Sırt egzersizleri | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html
+
+714 Boyun ağrısına ne iyi gelir?
+~ boynum tutuldu | ensem ağrıyor | boyun tutulması
+= Çekse bile her zamanki gibi hareket et. Genelde bir iki haftada geçer. Yüksek ateş ve kuvvetli baş ağrısı varsa hemen doktora gitmelisin.
+> Boyun egzersizleri | d1
+# gesund.bund.de | https://gesund.bund.de/nackenschmerzen
+
+715 Üzerimdeki keneyi nasıl çıkarırım?
+~ kene ısırdı | kene yapıştı | kene çıkarma | bacağımda kene var
+= Kartla ya da cımbızla, ezmeden yavaşça çek; yağ ve yapıştırıcı kullanma. Yeri birkaç hafta gözle. Kızarıklık büyür ya da ateşin çıkarsa doktora git.
+> Kene yerine bak | i14
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
+
+716 Bitlere ne iyi gelir?
+~ çocuğumda bit var | saç biti | bit ilacı | sirke temizliği
+= Genelde eczaneden silikon yağlı ürünler önerilir. Sonra ıslak saçı kremle, bit tarağıyla tutam tutam tara ve yeniden kontrol et. Kreşe ya da okula haber ver.
+> Bitleri yeniden kontrol et | i8
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
+
+717 Uykuya dalmaya ne yardım eder?
+~ uyuyamıyorum | uykusuzluk | gece uyku tutmuyor | uykum kaçtı
+= Hep aynı saatte yat, akşam hafif ye ve geç saatte kahve, alkol ve ekrandan kaçın. Haftalarca sürerse doktorunla konuş.
+> Uyku saati | d1
+# gesund.bund.de | https://gesund.bund.de/gut-schlafen
+
+718 Çok sıcakta ne yapmalıyım?
+~ sıcak dalgası | hava çok sıcak | sıcaktan bunaldım | evi serin tutmak
+= Yeterince iç, öğlen gölgede kal, şapka tak ve panjurları indirerek evi serin tut. Biri şaşkınlaşır ya da bayılırsa hemen 112'yi ara.
+> Yeterince iç | d1
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+719 Güneş çarpmasında ne yapmalıyım?
+~ güneş çarptı | sıcak çarpması | güneşte kaldım başım dönüyor
+= Kişiyi serin yere götür ve uyanık olduğu sürece bol içir. Ateşini ölç. Şaşkın ya da bilinçsizse hemen 112'yi ara.
+> -
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+720 Kalp krizinin belirtileri neler?
+~ göğsüm ağrıyor | göğsümde baskı var | kalp krizi mi geçiriyorum | sol kolum ağrıyor | göğsümde sıkışma var | göğsüm sıkışıyor | göğsümde baskı
+= Beş dakikadan uzun göğüs ağrısı ya da baskısı; çoğu zaman kola, sırta ya da çeneye vurur; nefes darlığı, bulantı ya da soğuk ter olur. Hemen 112'yi ara.
+> -
+# gesund.bund.de | https://gesund.bund.de/herzinfarkt
+
+721 İnmenin belirtileri neler?
+~ felç belirtisi | yüzüm uyuştu | ağzı kaydı | birden konuşamıyor
+= Birden güçsüzlük ya da uyuşma, ağzın bir yana kayması ya da konuşma ve görme sorunu. Daha şüphede hemen 112'yi ara.
+> -
+# gesund.bund.de | https://gesund.bund.de/schlaganfall
+
+722 Biri bayıldıysa ne yapmalıyım?
+~ bilinci kapalı | kalp masajı | ilk yardım bayılma | nefes almıyor | biri tepki vermiyor | sokakta baygın biri var | adam yerde yatıyor kıpırdamıyor
+= 112'yi ara ve nefes alıyor mu bak. Alıyorsa yan yatır. Almıyorsa sırtüstü yatır ve hemen kalp masajına başla.
+> İlk yardım kursu | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+723 Çok kanayan yarada ne yapmalıyım?
+~ yaram çok kanıyor | elimi derin kestim | kanama durmuyor
+= Temiz bir bezi yaraya sıkıca bastır, sonra basınçlı sargı yap. Durmuyorsa ya da kan çoksa 112'yi ara.
+> Ecza dolabını tamamla | i1
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+724 Çocuğun boğazına bir şey kaçarsa ne yapmalıyım?
+~ çocuk boğuluyor | boğazına yemek kaçtı | bebek boğazına bir şey kaçırdı
+= Hâlâ öksürebiliyorsa öksürsün. Nefes alamıyorsa 112'yi ara, öne eğ ve kürek kemiklerinin arasına kuvvetlice vur.
+> Çocuk ilk yardımı | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-kindern
+
+725 Zehirlenmede ne yapmalıyım?
+~ çocuğum deterjan içti | yanlış ilaç içtim | zehir danışma | besin zehirlenmesi
+= Bilinç kaybı ya da nefes darlığı gibi ağır belirtilerde hemen 112'yi ara. Yoksa bölgendeki zehir danışma merkezini ara, paketi elinde tut.
+> -
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-vergiftungen
+
+726 Hangi tansiyon normaldir?
+~ tansiyonum kaç olmalı | normal tansiyon | tansiyon değerleri
+= Yetişkinlerde 140'a 90'ın altı. Dinlenirken birkaç kez daha yüksek çıkarsa doktor baksın.
+> Tansiyonu ölç | d7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
+
+729 Hıçkırığa ne iyi gelir?
+~ hıçkırık tuttu | hıçkırığım geçmiyor | hıçkırık nasıl durur
+= Çoğu zaman yaklaşık 30 saniye nefes tutmak ya da küçük yudumlarla yavaş su içmek yardım eder. Uzun süre durmazsa doktora sor.
+> Hıçkırığı gözle | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
+
+730 Kas ağrısına ne iyi gelir?
+~ spordan sonra kaslarım ağrıyor | hamlık | her yerim tutuldu spordan
+= Genelde yaklaşık dört günde kendiliğinden geçer. Kasları yorma, az hareket et, sıcak birçoğuna iyi gelir. Esnemek neredeyse hiç önlemez.
+> Yeniden spor yap | i4
+# Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
+
+731 Akşamdan kalmaya ne iyi gelir?
+~ çok içtim | alkolden sonra başım ağrıyor | akşamdan kaldım
+= Zaman, uyku ve bol su, en iyisi mineralli, çünkü alkol vücuttan su alır. Bir dahaki sefere kadehler arasında su iç.
+> Çok su iç | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
+
+732 Arı sokarsa ne yapmalıyım?
+~ beni arı soktu | eşek arısı soktu | yaban arısı | arı sokması şişti
+= Genelde soğutmak yeter ve şişlik iner. Nefes darlığı, baş dönmesi, yüz şişmesi ya da ağız içinde sokma varsa hemen 112'yi ara.
+> Sokulan yere bak | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
+
+733 Yeterince D vitaminini nasıl alırım?
+~ d vitamini eksikliği | d vitaminim düşük | d vitamini hapı | d vitaminim eksik
+= Haftada iki üç kez yüzü, elleri ve kolları kremsiz birkaç dakika güneşe tutmak genelde yeter. Hap gerekip gerekmediğini doktorla konuş.
+> Dışarı çık | d2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/vitamin-d-mangel.html
+
+734 Günde ne kadar kahve sağlıklı?
+~ çok kahve içiyorum | günde kaç fincan kahve | kafein ne kadar zararlı
+= Sağlıklı yetişkinler için günde 400 miligram kafeine kadar sorun sayılmaz, yaklaşık dört fincan eder. Hamile ve emzirenler 200 miligramın altında kalmalı.
+> Daha az kahve | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Coffein
+
+735 Günde ne kadar meyve ve sebze yenmeli?
+~ günde beş porsiyon | kaç porsiyon sebze | meyve ne kadar yenmeli
+= Günde en az beş porsiyon, bir porsiyon avucuna sığar. En iyisi renk renk ve mevsiminde.
+> Meyve sebze al | d3
+# Deutsche Gesellschaft für Ernährung | https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/
+
+736 Ne kadar alkol hâlâ kabul edilir?
+~ alkol zararlı mı | her gün bira içmek | çok mu içiyorum
+= En iyisi hiç. Az riskli sayılan, günde kadınlar için en fazla 12, erkekler için 24 gramdır. 12 gram yaklaşık bir küçük biradır. Endişen varsa doktorun yardım eder.
+> Alkolsüz gün | d2
+# gesund.bund.de | https://gesund.bund.de/alkohol
+
+737 Ağız kokusuna ne iyi gelir?
+~ ağzım kokuyor | nefesim kokuyor | sabah ağız kokusu
+= İyi fırçala, diş aralarını ve dili de temizle, yeterince iç. Sabahları normaldir. Sürerse diş hekimine git.
+> Diş hekimi randevusu | i7
+# gesund.bund.de | https://gesund.bund.de/mundgeruch
+
+738 Ayak mantarına ne iyi gelir?
+~ ayak parmak arası kaşınıyor | ayağımda mantar var | mantar kremi
+= Eczaneden reçetesiz krem; ürüne göre bir hafta ya da üç ila altı hafta. Ayakları kuru tut, çorap ve havluları en az 60 derecede yıka.
+> Mantar kremi sür | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-hilft-gegen-fusspilz.html
+
+739 Siğilden nasıl kurtulurum?
+~ siğilim var | elimde siğil çıktı | ayak tabanında siğil | siğil ilacı
+= Çoğu zararsızdır ve zamanla kendiliğinden geçer, ama aylar sürebilir. Eczanede ürünler var. Emin olmadığını doktora göster.
+> Siğile bak | m1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/warzen.html
+
+740 Horlamaya ne iyi gelir?
+~ horluyorum | eşim horluyor | horlama nasıl geçer | karım horluyor | kocam çok horluyor
+= Sırtüstü yerine yan yat ve akşam alkol içme. Fazla kilo genelde kötüleştirir. Nefesin duruyorsa ya da gündüz çok uykuluysan doktora git.
+> Horlama için doktor | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen
+
+741 Polen alerjisine ne iyi gelir?
+~ saman nezlesi | polen alerjim var | bahar alerjisi | gözlerim kaşınıyor hapşırıyorum | alerjim var burnum akıyor | bahar gelince hapşırıyorum
+= Polen çokken pencereleri kapalı tut ve yatmadan saçını yıka. Eczanede şikâyetlere karşı ilaç var, doktorun alerji aşısı uyar mı bakabilir.
+> Polen durumuna bak | d1
+# gesund.bund.de | https://gesund.bund.de/heuschnupfen
+
+742 Grip miyim, soğuk algınlığı mı?
+~ grip belirtileri | grip mi nezle mi | gribim mi var
+= Grip genelde ateş, öksürük ve boğaz ağrısıyla birden başlar, soğuk algınlığı daha yavaş. Kesin olarak yalnızca test söyler. Birkaç gün evde kal.
+> Doktoru ara | i2
+# gesund.bund.de | https://gesund.bund.de/covid-19-erkaeltung-grippe
+
+743 Göz iltihabı ne kadar sürer?
+~ gözüm kızardı ve akıyor | konjonktivit | gözüm çapaklanıyor
+= Virüs ya da bakteridense bulaşıcıdır ama genelde kendiliğinden iyileşir. Ellerini sık yıka ve kendi havlunu kullan. Kuvvetli ağrıda ya da kötü görürsen hemen göz doktoruna git.
+> Göze bak | i3
+# gesund.bund.de | https://gesund.bund.de/bindehautentzuendung
+
+744 Ağızdaki yaraya ne iyi gelir?
+~ aft çıktı | ağzımda aft var | dilimde yara | dudak içinde yara
+= Aft ağrır ama genelde kendiliğinden iyileşir. Acı ve ekşiden kaçın. İki haftadan uzun sürede iyileşmezse doktor baksın.
+> Yaraya bak | i14
+# gesund.bund.de | https://gesund.bund.de/aphthen
+
+745 İdrar yolu iltihabında ne yapmalıyım?
+~ sistit | çişimi yaparken yanıyor | idrar yaparken ağrı | sık sık tuvalete gidiyorum
+= Basit olanı birçok kadında antibiyotiksiz de iyileşir, karar vermende doktor yardım eder. Ateş, böbrek ağrısı, hamilelik varsa ve erkeklerde hemen doktora.
+> Doktor randevusu | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/akute-blasenentzuendung.html
+
+1269 Mide yanmasına ne iyi gelir?
+~ midem yanıyor | reflü | mide ekşimesi | boğazıma asit geliyor
+= Çoğu zaman küçük yudumlarla su ve büyük yerine birkaç küçük öğün yardım eder. Yağ, kahve ve alkol kötüleştirir. Sık gelir ya da günlerce sürerse doktora git.
+> Mide yanması için doktor | i7
+# DAK | https://www.dak.de/dak/gesundheit/erkrankungen/symptome/hausmittel-gegen-sodbrennen_144196
+
+1270 Hangi nabız normaldir?
+~ nabzım kaç olmalı | kalbim hızlı atıyor | dakikada kaç atış
+= Yetişkinlerde dinlenirken dakikada 60-80 atış normaldir, çocuklarda daha çok. 30 saniye say ve ikiyle çarp. Dinlenirken sık sık 100'ü geçiyorsa doktor baksın.
+> Nabzı ölç | d7
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/puls-normal/
+
+1271 Grip ne kadar süre bulaşıcı?
+~ gripken işe gitmek | grip kaç gün bulaşır | gripten sonra ne zaman çıkabilirim
+= İlk şikâyetlerden bir gün önce başlar, yaklaşık bir hafta sonrasına kadar.
+> Yeniden insan içine çık | i7
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/grippe-influenza/
+
+1272 Kızıl hastalığı ne kadar süre bulaşıcı?
+~ çocuğum kızıl oldu | kızıl kaç gün bulaşır | kızılda kreş
+= Antibiyotikle ilk dozdan yaklaşık 24 saat sonra bulaşmaz, antibiyotiksiz üç haftaya kadar.
+> Kreşe haber ver | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/scharlach/
+
+1273 El ayak ağız hastalığı ne kadar süre bulaşıcı?
+~ çocuğumun ağzında ve ellerinde kabarcık | el ayak ağız kaç gün | el ayak ağız kreş
+= En çok döküntü varken. Kabarcıklar kuruyunca risk azalır, o zamana kadar çocuğun evde kalsın.
+> Kreşe haber ver | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
+
+1274 Cilt kuruluğuna ne iyi gelir?
+~ cildim kuru | ellerim çatladı | kuru eller | cildim pul pul
+= Kısa ve çok sıcak olmayan suyla yıkan, iyi kurulan ve parfümsüz nemlendirici sür. Yumuşak sabun cildi korur.
+> Krem sür | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-haut
+
+1345 Kabızlığa ne iyi gelir?
+~ kabız oldum | tuvalete çıkamıyorum | kabızlık nasıl geçer | günlerdir tuvalete çıkamıyorum | büyük tuvaletimi yapamıyorum
+= Günde 1,5-2 litre iç, bol sebze, meyve ve tam tahıl ye ve hareket et. Dışkıda kan, kusma, kuvvetli karın ağrısı ya da istemeden kilo kaybı varsa doktora git.
+> Yeterince iç | d1
+# Barmer | https://www.barmer.de/gesundheit-verstehen/wissen/krankheiten-a-z/verstopfung-1529932
+
+1576 Bronşit ne kadar sürer?
+~ bronşit oldum | balgamlı öksürük | bronşit kaç günde geçer
+= Birkaç günden haftalara kadar, sonra genelde kendiliğinden iyileşir. Dinlen ve yeterince iç. Nefes darlığı, yüksek ateş varsa ya da düzelmezse doktora git.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-bronchitis
+
+1577 Kulak iltihabı ne kadar sürer?
+~ kulağım ağrıyor | çocuğumun kulağı ağrıyor | orta kulak iltihabı
+= Genelde iki üç gün, sonra kendiliğinden geçer. Çocuklar için ağrı kesici ve bol dinlenme yardım eder. Bebeklerde, yüksek ateşte ya da kulak akarsa çocuk doktoru görsün.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-mittelohrentzuendung
+
+1578 Apandisiti nasıl anlarım?
+~ karnımın sağ altı ağrıyor | apandisit belirtisi | apandisim mi patladı
+= Tipik olan, çoğu zaman sağ alta inen kuvvetli karın ağrısı, bulantı ve ateştir. Hemen doktora ya da acile git, ağrı çok kuvvetliyse 112'yi ara.
+> -
+# gesund.bund.de | https://gesund.bund.de/blinddarmentzuendung
+
+1579 Lyme hastalığını nasıl anlarım?
+~ keneden sonra kızarıklık | borelyoz | lyme belirtileri
+= Genelde ısırık yerinin çevresinde günler ya da haftalar sonra yavaşça büyüyen kızarıklıktan. O zaman doktora git, antibiyotikle tedavi edilir.
+> Isırık yerine tekrar bak | i14
+# gesund.bund.de | https://gesund.bund.de/borreliose
+
+1580 Topuk dikenine ne iyi gelir?
+~ topuğum ağrıyor | sabah topuk ağrısı | topuk dikeni
+= Ayağını ve baldırını sık esnet, yumuşak ayakkabı giy ve topuğu dinlendir. Soğuk rahatlatır. Birkaç haftada geçmezse doktor görsün.
+> Ayağı ve baldırı esnet | d1
+# gesund.bund.de | https://gesund.bund.de/fersensporn
+
+1581 Batık tırnakta ne yapmalıyım?
+~ tırnağım battı | ayak tırnağı batması | tırnak kenarı iltihaplandı
+= Geniş ayakkabı giy ve tırnağı düz kes, yuvarlak ya da çok kısa değil. Yer kızarık, şiş ya da iltihaplıysa doktora veya podoloğa git. Şeker hastasıysan hemen git.
+> -
+# gesund.bund.de | https://gesund.bund.de/eingewachsener-nagel-onychocryptosis
+
+1582 Beyin sarsıntısının belirtileri neler?
+~ başımı çarptım | kafamı vurdum | çocuk başının üstüne düştü
+= Baş ağrısı, baş dönmesi ya da bulantı, bazen ancak bir iki gün sonra. Doktor baksın ve yalnız kalma. Bayılma, kusma, kasılma ya da şaşkınlık varsa 112'yi ara.
+> -
+# gesund.bund.de | https://gesund.bund.de/gehirnerschuetterung-erwachsene
+
+1583 Arpacığa ne iyi gelir?
+~ gözümde arpacık çıktı | göz kapağım şişti | göz kapağında sivilce
+= Rahat bırak ve göze dokunma, genelde kendiliğinden geçer. Ellerini sık yıka. Büyür, çok ağrır ya da kötü görürsen göz doktoruna git.
+> -
+# gesund.bund.de | https://gesund.bund.de/gerstenkorn-und-hagelkorn-augenlidentzuendung
+
+1584 Gut atağı ne kadar sürer?
+~ gut hastalığı | ayak başparmağım şişti ve ağrıyor | ürik asit yüksek
+= Genelde bir iki hafta, sonra kendiliğinden geçer. Eklemi soğut ve yükseğe koy, ağrıya doktorun ilaçları yardım eder.
+> -
+# gesund.bund.de | https://gesund.bund.de/gicht
+
+1585 Zona bulaşıcı mı?
+~ zona oldum | belimde kabarcıklar | zona hastalığı
+= Evet, bütün kabarcıklar kabuk bağlayana kadar, genelde beş ila yedi gün. Suçiçeği geçirmemiş olanlar o zaman suçiçeği kapabilir. Hemen doktora git, zona her zaman tedavi edilmeli.
+> -
+# gesund.bund.de | https://gesund.bund.de/guertelrose
+
+1586 Hemoroide ne iyi gelir?
+~ basur | makatta kaşıntı | tuvalette kan geldi
+= Kabızlıktan kaçın ve tuvalette ıkınma: çok su, meyve, sebze ve tam tahıl. Merhemler kısa süre rahatlatır. Dışkıda ya da kâğıtta kan varsa hep doktor baksın.
+> -
+# gesund.bund.de | https://gesund.bund.de/haemorrhoiden
+
+1587 Ani işitme kaybında ne yapmalıyım?
+~ kulağım birden duymuyor | bir kulağım tıkandı duymuyorum | ani sağırlık
+= Bir kulağın birden kötü duyuyor ve dakikalar içinde geçmiyorsa olabildiğince çabuk kulak burun boğaz doktoruna git. İşitme çoğu zaman kendiliğinden döner. Baş dönmesi varsa hemen git.
+> -
+# gesund.bund.de | https://gesund.bund.de/hoersturz
+
+1588 Nasıra ne iyi gelir?
+~ ayağımda nasır var | nasır bandı | ayak parmağında sert deri
+= Yerdeki baskıyı kaldır, yavaş yavaş geçer. Geniş ayakkabı giy, sertliği ılık suda yumuşat ve nazikçe al. Şeker hastasıysan bunu hep podolog yapsın.
+> -
+# gesund.bund.de | https://gesund.bund.de/huehnerauge
+
+1589 Ses kısıklığına ne iyi gelir?
+~ sesim kısıldı | sesim gitti | sesim çıkmıyor
+= Sesini koru ve az konuş, fısıldama da. Yeterince iç ve sigara içme. Genelde en geç iki haftada geçer, üç haftadan uzun sürerse doktora git.
+> -
+# gesund.bund.de | https://gesund.bund.de/kehlkopfentzuendung-laryngitis
+
+1590 Uyuzda ne yapmalıyım?
+~ uyuz oldum | gece kaşıntısı uyuz | uyuz hastalığı
+= Doktora git, uyuz reçeteli krem ya da hap ister. Yakın ten teması olan herkes tedavi edilir. Çamaşırı en az 50 derecede yıka, gerisi üç gün plastik poşette kalsın.
+> -
+# gesund.bund.de | https://gesund.bund.de/kraetze
+
+1591 Uçuk ne kadar sürer?
+~ dudağımda uçuk çıktı | uçuk kremi | uçuk nasıl geçer
+= Bir iki hafta, kendiliğinden iyileşir. Eczaneden krem en çok en başta yardım eder. Kabarcıklara dokunma ve kimseyi öpme, özellikle bebekleri.
+> -
+# gesund.bund.de | https://gesund.bund.de/lippenherpes-herpes-labialis
+
+1592 Çocukta kurt varsa ne yapmalıyım?
+~ çocuğumun poposu kaşınıyor | kıl kurdu | bağırsak kurdu çocuk
+= Genelde zararsız kıl kurdudur, çocuk doktoru ilaç yazar. İki hafta sonra tekrarlanır. Elleri sık yıka, tırnaklar kısa ve iç çamaşırı her gün temiz olsun.
+> Kurt ilacını tekrarla | i14
+# gesund.bund.de | https://gesund.bund.de/madenwuermer-enterobiasis
+
+1593 Bademcik iltihabı ne kadar sürer?
+~ bademciklerim şişti | bademcik iltihabım var | yutamıyorum
+= Genelde bir iki hafta. Soğuk içecek, dondurma ve yumuşak yemek iyi gelir, ağrı ve ateşe ağrı kesici yardım eder. Yüksek ateş, nefes darlığı varsa ya da neredeyse yutamıyorsan hemen doktora.
+> -
+# gesund.bund.de | https://gesund.bund.de/mandelentzuendung
+
+1594 Kızamık ne kadar süre bulaşıcı?
+~ kızamık oldum | çocuğumda kızamık | kızamık kaç gün bulaşır
+= Döküntüden dört gün önce başlar, dört gün sonrasına kadar. Çok bulaşıcıdır ve tehlikeli olabilir, gitmeden önce muayenehaneyi ara. İki aşı korur.
+> Aşı kartına bak | m12
+# gesund.bund.de | https://gesund.bund.de/masern
+
+1595 Kabakulak ne kadar süre bulaşıcı?
+~ kabakulak oldum | yanağım şişti kabakulak | kabakulak kaç gün bulaşır
+= Şişlikten yedi gün önce başlar, dokuz gün sonrasına kadar. Ateş ve şiş, ağrılı yanaklar tipiktir. Aşı korur.
+> -
+# gesund.bund.de | https://gesund.bund.de/mumps
+
+1596 Migrene ne iyi gelir?
+~ migrenim tuttu | migren atağı | başımın yarısı ağrıyor
+= Karanlık, sessiz bir odada uzan, alnını ya da enseni soğut. Uygun ağrı kesiciyi erken al ama çok sık değil. Günlük tutmak nedenlerini gösterir, sık ataklarda doktora sor.
+> Migren günlüğü | d1
+# gesund.bund.de | https://gesund.bund.de/migraene
+
+1597 Kas yırtığı ne kadar sürer?
+~ kasım yırtıldı | baldırımda yırtık | kas yırtılması iyileşme
+= İki ila altı hafta, bazen daha uzun. Sporu hemen bırak, soğut, basınçlı sargı yap ve bacağı yükseğe koy. Hiç ağrı kalmayana kadar yeniden başlama.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelfaserriss
+
+1598 Kas çekmesinde ne yapmalıyım?
+~ kasım çekti | kasığım çekti | kas zorlanması
+= Dur, soğut, elastik bandaj sar ve yükseğe koy. Dört ila sekiz hafta sonra genelde her zamankini yapabilirsin.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelzerrung
+
+1599 Tırnak mantarına ne iyi gelir?
+~ ayak tırnağım sarardı | tırnağım kalınlaştı | tırnak mantarı ilacı
+= Hafifse eczaneden cilalar yardım eder ama sabır ister. Tırnağın çoğu etkilendiyse doktorun hapı var. Ayaklar kuru, çoraplar en az 60 derecede.
+> Tırnağı ilaçla | d7
+# gesund.bund.de | https://gesund.bund.de/nagelpilz
+
+1600 Sinüzite ne iyi gelir?
+~ sinüzit oldum | alnımda baskı var burnum tıkalı | yüzüm ağrıyor sinüs
+= Genelde bir iki haftada kendiliğinden iyileşir. Burun açıcı spreyi yalnızca birkaç gün kullan. Kuvvetli yüz ağrısı, ense sertliği ya da yüksek ateş varsa hemen doktora.
+> -
+# gesund.bund.de | https://gesund.bund.de/nasennebenhoehlenentzuendung
+
+1601 Kurdeşen nedir?
+~ ürtiker | vücudumda kaşıntılı kabarıklıklar | kurdeşen döktüm
+= Kaşıntılı kabarıklıklarla döküntüdür; çoğu zaman enfeksiyon, ilaç ya da yiyecekten sonra. Alerji hapları kaşıntıyı azaltır. Dudak, dil ya da boğaz şişerse veya nefesin daralırsa 112'yi ara.
+> -
+# gesund.bund.de | https://gesund.bund.de/nesselsucht-urtikaria
+
+1602 Egzamaya ne iyi gelir?
+~ egzamam var | atopik dermatit | nörodermit | cildim kaşınıyor egzama
+= Cildin iyiyken de her gün krem sür. Alevlenmede doktorun merhemleri yardım eder. Tahriş edenden kaçın, örneğin sert yün, çok sıcak ya da sigara dumanı.
+> Krem sür | d1
+# gesund.bund.de | https://gesund.bund.de/neurodermitis
+
+1603 Böbrek taşı kendiliğinden düşer mi?
+~ böbrek taşım var | taş düşürmek | böbreğim ağrıyor taş
+= Küçükler çoğu zaman evet, genelde bir iki haftada idrarla. Büyükler tedavi ister. Çok kuvvetli ağrı, ateş ya da titreme varsa hemen doktora ya da acile.
+> -
+# gesund.bund.de | https://gesund.bund.de/nierensteine
+
+1604 Norovirüs ne kadar süre bulaşıcı?
+~ norovirüs kaç gün bulaşır | kusma virüsü | norovirüs belirtileri
+= En çok hastayken, sonrasında en az iki gün daha. Virüs dışkıda bir iki hafta kalabilir. Ellerini iyi yıka ve olursa ayrı tuvalet kullan.
+> -
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+1605 Öpücük hastalığı nedir?
+~ mononükleoz | öpüşme hastalığı | pfeiffer ateşi
+= Ateş, boğaz ağrısı, şiş lenf bezleri ve yorgunlukla bulaşıcı bir virüs hastalığı. Genelde bir iki haftada iyileşir. Dalak yüzünden dört ila altı hafta spor yapma.
+> Yeniden spor yap | i42
+# gesund.bund.de | https://gesund.bund.de/pfeiffersches-druesenfieber
+
+1606 Adet sancısına ne iyi gelir?
+~ adet ağrısı | regl sancısı | karnım ağrıyor adetliyim
+= Karına sıcak, hafif hareket ve ibuprofen gibi ağrı kesici. Ağrı çok kuvvetliyse ya da artıyorsa kadın doktoruna git.
+> -
+# gesund.bund.de | https://gesund.bund.de/regelschmerzen
+
+1607 Hassas bağırsağa ne iyi gelir?
+~ irritabl bağırsak | spastik kolon | bağırsaklarım hassas
+= Sana neyin dokunduğunu bul, en iyisi beslenme günlüğüyle. Birkaç küçük öğün ye. Bir kez doktor açıklığa kavuştursun, tehlikeli değildir.
+> Beslenme günlüğü | d1
+# gesund.bund.de | https://gesund.bund.de/reizdarmsyndrom
+
+1608 Huzursuz bacaklara ne iyi gelir?
+~ gece bacaklarım rahat durmuyor | huzursuz bacak sendromu | bacaklarım karıncalanıyor gece
+= Kalkıp hareket etmek hemen yardım eder, birçoğuna masaj da. Sık oluyorsa doktora git, bazen demir eksiktir.
+> -
+# gesund.bund.de | https://gesund.bund.de/restless-legs-syndrom
+
+1609 Beşinci hastalık ne kadar süre bulaşıcı?
+~ çocuğumun yanakları kıpkırmızı | tokat yanağı hastalığı | beşinci hastalık hamilelik
+= Döküntüden önce bulaşır, çıktığında genelde artık bulaşmaz. Hamileysen ve temasın olduysa hemen kadın doktorunu ara.
+> -
+# gesund.bund.de | https://gesund.bund.de/ringelroeteln
+
+1610 Kızamıkçık ne kadar süre bulaşıcı?
+~ kızamıkçık oldum | kızamıkçık hamilelik | kızamıkçık kaç gün bulaşır
+= Döküntüden yaklaşık bir hafta önce başlar, bir hafta sonrasına kadar. Doğmamış bebek için tehlikelidir, teması olan hamile hemen doktoru aramalı. Aşı korur.
+> -
+# gesund.bund.de | https://gesund.bund.de/roeteln
+
+1611 Suçiçeği ne kadar sürer?
+~ çocuğum suçiçeği oldu | suçiçeği kaç günde geçer | suçiçeği bulaşır mı
+= Kabarcıklar genelde üç ila beş günde iyileşir. Döküntüden bir iki gün önce başlayıp hepsi kabuk bağlayana kadar bulaşır. Tırnaklar kısa olsun, kaşıma.
+> Kreşe ya da okula dön | i7
+# gesund.bund.de | https://gesund.bund.de/windpocken
+
+1612 Boğmaca ne kadar sürer?
+~ boğmaca oldum | nöbet nöbet öksürük | boğmaca bulaşır mı
+= Çoğu zaman haftalarca. Üç haftaya kadar bulaşır, antibiyotikle yaklaşık yedi gün. Bebekler için tehlikelidir, öksürük nöbeti ve nefes darlığında hemen doktora.
+> Boğmaca aşısına bak | m12
+# gesund.bund.de | https://gesund.bund.de/keuchhusten
+
+1613 Bursitte ne yapmalıyım?
+~ dirseğim şişti | eklem kesesi iltihabı | dizim şişti bursit
+= Eklemi dinlendir ve soğut, genelde kendiliğinden geçer. Ağrı kesici yardım edebilir. Yer kızarık ve sıcaksa ya da ateşin varsa doktora git.
+> -
+# gesund.bund.de | https://gesund.bund.de/schleimbeutelentzuendung
+
+1614 El bileğindeki tendon iltihabına ne iyi gelir?
+~ bileğim ağrıyor | tendinit | el bileği ağrısı bilgisayardan
+= Yeri dinlendir ve buna yol açan hareketten kaçın. Böyle genelde birkaç haftada iyileşir. Düzelmezse doktora git.
+> -
+# gesund.bund.de | https://gesund.bund.de/sehnenscheidenentzuendung
+
+1615 Ayak bileğim burkulursa ne yapmalıyım?
+~ ayağımı burktum | ayağım döndü | bileğim şişti burkulma
+= Dur, soğut, basınçlı sargı yap ve ayağı yükseğe koy. Birkaç günde pek düzelmezse ya da ayağına basamıyorsan doktor görsün.
+> -
+# gesund.bund.de | https://gesund.bund.de/sprunggelenkverstauchung
+
+1616 Tenisçi dirseğine ne iyi gelir?
+~ dirseğim ağrıyor | tenisçi dirseği | kol ağrısı dirsek dışı
+= Ağrıtanı daha az yap, ön kolu düzenli olarak esnet ve güçlendir. Çoğu zaman birkaç haftada düzelir ama aylar sürebilir.
+> Ön kolu esnet | d1
+# gesund.bund.de | https://gesund.bund.de/tennisarm
+
+1617 Kulak çınlamasına ne iyi gelir?
+~ kulağım çınlıyor | tinnitus | kulağımda uğultu var
+= Gürültülü konserden sonra çınlama genelde kendiliğinden geçer. Birkaç gün sürer ya da kötü duyarsan kulak burun boğaz doktoruna git. Kalıcıysa davranış terapisi onunla yaşamayı kolaylaştırır.
+> -
+# gesund.bund.de | https://gesund.bund.de/tinnitus
+
+1618 Göz kuruluğuna ne iyi gelir?
+~ gözlerim kuru | gözlerim yanıyor | ekrandan gözüm ağrıyor
+= Ekrana ara ver, bilerek göz kırp ve sık havalandır. Eczaneden suni gözyaşı gözü nemlendirir. Dumandan kaçın.
+> Ekran arası | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-augen
+
+1619 Tahta kurularından nasıl kurtulurum?
+~ yatakta böcek var | tahta kurusu ısırığı | otelden tahta kurusu
+= En güvenlisi profesyonel ilaçlama. Çamaşırı sıcak yıka, tahta kuruları yaklaşık 50 dereceden ölür. Küçük eşyayı beş gün dondurabilirsin. Isırıklar kaşınır ama zararsızdır.
+> Tahta kurusuna tekrar bak | i14
+# gesund.bund.de | https://gesund.bund.de/bettwanzen
+
+1620 Laktoz intoleransı nedir?
+~ süt içince karnım ağrıyor | süt dokunuyor | laktoz hassasiyeti
+= Vücut süt şekerini zor sindirir, sütten sonra gaz ya da karın ağrısı olur. Az miktar ve parmesan ya da eski gouda gibi eski peynirler genelde dokunmaz. Nefes testi açıklığa kavuşturur.
+> -
+# gesund.bund.de | https://gesund.bund.de/laktoseintoleranz
+
+1621 Normal vücut sıcaklığı kaçtır?
+~ vücut ısısı kaç derece | 36 derece normal mi | normal ateş kaç
+= Yaklaşık 36 ile 37,4 derece arası. Sabah akşamdan biraz düşüktür. Genelde 38 dereceden itibaren ateş denir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6rpertemperatur
+
+1622 Hangi vücut kitle indeksi normaldir?
+~ vki hesaplama | bmi kaç olmalı | ideal kilom kaç
+= 18,5 ile 25'in altı. Kilonu metre olarak boyuna, sonra yine boyuna böl. Çocuklar için başka değerler var, çok kas sonucu değiştirir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Body-Mass-Index
+
+1659 Yüksek tansiyona ne iyi gelir?
+~ tansiyonum yüksek | tansiyonu düşürmek | tansiyonum çıktı
+= Daha az tuz ve alkol, daha çok hareket, sigara içmemek ve fazla kilon varsa vermek. 140'a 90'dan itibaren fazla yüksektir. Dinlenirken birkaç kez ölç ve doktorla konuş.
+> Tansiyonu ölç | d1
+# gesund.bund.de | https://gesund.bund.de/bluthochdruck
+
+1660 Düşük tansiyona ne iyi gelir?
+~ tansiyonum düşük | tansiyonum düştü | ayağa kalkınca başım dönüyor
+= Yavaş kalk, yeterince iç ve hareket et. Varis çorabı da yardım edebilir. Sık başın dönüyor ya da bayılıyorsan doktora git.
+> -
+# gesund.bund.de | https://gesund.bund.de/orthostatische-hypotonie
+
+1661 Demir eksikliğini nasıl anlarım?
+~ demirim düşük | kansızlık | hep yorgunum ve solgunum
+= Yorgunluk, solgunluk, güçsüzlük ve dikkat dağınıklığı tipiktir. Kesin olarak yalnızca kan tahlili gösterir. Demiri ancak doktor önerirse al.
+> -
+# gesund.bund.de | https://gesund.bund.de/blutarmut-anaemie
+
+1662 Tükenmişlik nedir?
+~ burnout | işten tükendim | artık gücüm kalmadı
+= Uzun süreli aşırı yükten sonra ağır bitkinlik, işe karşı soğuma ve daha az verim. Erken doktorunla konuş, arkasında başka bir hastalık olabilir. Sabit aralar planla.
+> Ara planla | d1
+# gesund.bund.de | https://gesund.bund.de/burn-out-syndrom
+
+1663 Depresyonu nasıl anlarım?
+~ depresyondayım | hiçbir şeyden zevk almıyorum | hep mutsuzum | kendimi çok kötü hissediyorum
+= En az iki hafta çok çökkün, neşesiz ve güçsüzsen. Bu bir hastalıktır ve iyi tedavi edilir, doktorla konuş. Almanya'da 0800 1110111'de her zaman biriyle konuşabilirsin, acilde 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/depression
+
+1664 Şeker hastalığını nasıl anlarım?
+~ diyabet belirtileri | çok susuyorum | şekerim mi var | kan şekeri yüksek
+= Çok susama, sık idrar ve yorgunluk tipiktir ama çoğu zaman hiçbir şey fark edilmez. Doktorunda kan tahlili açıklığa kavuşturur.
+> Şekerine baktır | m24
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-2
+
+1665 Ev tozu akarı alerjisine ne iyi gelir?
+~ toz alerjisi | akar alerjisi | sabahları hapşırıyorum
+= Yatak, yastık ve yorgana akar geçirmez kılıf. Çarşafı sık ve sıcak, 60 derecenin üstünde yıka ve yerleri sil. İlaçlar rahatlatır.
+> Çarşafı sıcak yıka | d14
+# gesund.bund.de | https://gesund.bund.de/hausstauballergie
+
+1666 Ellerim neden uyuşuyor?
+~ gece elim uyuşuyor | karpal tünel | parmaklarım karıncalanıyor
+= Çoğu zaman bilekte sinire bir şey baskı yapar, buna karpal tünel denir. Genelde önce gece takılan atel yardım eder. Uyuşma birden, felç ya da konuşma sorunuyla gelirse 112'yi ara.
+> -
+# gesund.bund.de | https://gesund.bund.de/karpaltunnelsyndrom
+
+1667 Sigarayı nasıl bırakırım?
+~ sigara bırakmak | sigaraya son | nikotin bandı | sigarayı bırakamıyorum
+= Bir gün belirle ve o gün onu hatırlatan her şeyi at. Nikotin bandı ya da sakızı yoksunluğu hafifletir. Yardımla daha sık başarılır, doktora ya da sigortana kurs sor.
+> Sigarayı bırak | i7
+# gesund.bund.de | https://gesund.bund.de/rauchen
+
+1668 Vajinal mantara ne iyi gelir?
+~ vajinal kaşıntı | genital mantar | kadınlarda mantar
+= Eczaneden fitil ya da krem, genelde yalnızca birkaç gün. İlk kezse, hamileysen ya da tekrar ediyorsa kadın doktoruna git.
+> -
+# gesund.bund.de | https://gesund.bund.de/scheidenpilz
+
+1669 Strese ne iyi gelir?
+~ çok stresliyim | stresten kurtulmak | bunaldım | sakinleşmek istiyorum
+= Hareket et, birkaç dakika yavaş ve derin nefes al ve telefonsuz gerçek aralar ver. Seni neyin strese soktuğunu yaz, bir şeyi çıkar ya da ertele. Yoga ya da meditasyon da yardım eder.
+> Kısa ara ver | d1
+# gesund.bund.de | https://gesund.bund.de/stress
+
+1670 Alkol zehirlenmesinde ne yapmalıyım?
+~ arkadaşım çok içti uyanmıyor | alkol koması | çok sarhoş ne yapmalı
+= Biri bir türlü uyandırılamıyorsa hemen 112'yi ara. Yan yatır, ört ve yanında kal. Kusturma, kahve verme.
+> -
+# gesund.bund.de | https://gesund.bund.de/alkoholvergiftung
+
+1671 Çocukta krup nöbetinde ne yapmalıyım?
+~ çocuğum havlar gibi öksürüyor | gece nefes darlığı çocuk | yalancı krup
+= Sakin ol ve çocuğunu yatıştır, korku nefes darlığını artırır. Dik oturt ve temiz hava aldır. Nefesi çok daralırsa hemen 112'yi ara.
+> -
+# gesund.bund.de | https://gesund.bund.de/pseudokrupp
+
+1672 Üç gün ateşi nedir?
+~ altıncı hastalık | roseola | ateşten sonra döküntü bebek
+= Bebeklerde ve küçük çocuklarda genelde zararsız bir virüs enfeksiyonu: üç ila beş gün yüksek ateş, sonra pembe döküntü. Üç aydan küçük bebekte ya da kasılmada hemen doktora veya 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/drei-tage-fieber
+
+1673 Zatürreyi nasıl anlarım?
+~ zatürre belirtileri | akciğer iltihabı | nefes alınca göğsüm ağrıyor
+= Birden yüksek ateş, titreme, öksürük ve nefes darlığı tipiktir. Aynı gün doktora git, nefesin çok daralırsa 112'yi ara. Genelde birkaç haftada atlatılır.
+> -
+# gesund.bund.de | https://gesund.bund.de/lungenentzuendung
+
+1674 Kan zehirlenmesini nasıl anlarım?
+~ sepsis | kan zehirlenmesi belirtileri | yaradan kırmızı çizgi
+= Birden şaşkınlık, hızlı nefes, hızlı kalp atışı, titreme ve çok ağır hastalık hissi. Bu acildir, hemen 112'yi ara. Yalnızca kırmızı bir çizgi nadiren odur ama doktor görmeli.
+> -
+# gesund.bund.de | https://gesund.bund.de/sepsis
+
+1675 Damar tıkanıklığını (tromboz) nasıl anlarım?
+~ bacağım şişti ve ağrıyor | tromboz belirtileri | bacakta pıhtı
+= Genelde bir bacak şişer, sıcaktır ve ağrır, çoğu zaman baldırda. Hemen doktora git. Nefes darlığı ya da göğüs ağrısı varsa 112'yi ara. Uzun yolda hareket ve bol su yardım eder.
+> -
+# gesund.bund.de | https://gesund.bund.de/tiefe-venenthrombose-tvt
+
+1676 Omuz ağrısına ne iyi gelir?
+~ omzum ağrıyor | kolumu kaldıramıyorum | donuk omuz
+= Omzu kısa süre dinlendir, soğut ve gerekirse ağrı kesici al. Sonra fizyoterapi egzersizleri yardım eder, ameliyatın nadiren faydası olur.
+> Omuz egzersizleri | d1
+# gesund.bund.de | https://gesund.bund.de/schulterschmerzen
+
+1677 Ayak başparmağı çıkıntısına ne iyi gelir?
+~ halluks valgus | ayağımda kemik çıktı | ayak kemik çıkıntısı
+= Düz ve geniş ayakkabı, yastıkçık ya da atel ağrıyı azaltır. Çoksa ve hiçbir şey yardım etmiyorsa ameliyat düşünülebilir.
+> -
+# gesund.bund.de | https://gesund.bund.de/hallux-valgus
+
+1678 Mide ağrısına ne iyi gelir?
+~ midem ağrıyor | mideme kramp giriyor | gastrit
+= Küçük ve hafif öğünler ye, alkol, kahve ve sigaradan kaçın, sıcak su torbası koy. Kuvvetli ağrı, siyah dışkı ya da kanlı kusmada 112'yi ara. Sürerse doktora git.
+> -
+# gesund.bund.de | https://gesund.bund.de/gastritis
+
+1679 Safra kesesi taşını nasıl anlarım?
+~ safra taşı | safra kesem ağrıyor | yağlı yemekten sonra karın ağrısı
+= Üst karında, çoğu zaman sağda ve yağlı yemekten sonra kramp gibi ağrılardan. Birçoğu hiçbir şey fark etmez ve tedavi gerekmez. Ateş, sarı cilt ya da çok kuvvetli ağrıda hemen hastaneye.
+> -
+# gesund.bund.de | https://gesund.bund.de/gallensteine
+
+1680 Saç dökülmesine ne iyi gelir?
+~ saçlarım dökülüyor | kelleşiyorum | saç dökülmesi
+= Nedenine bağlı, cilt doktoru açıklığa kavuştursun. Günde yaklaşık 100 tele kadar normaldir. Kalıtsal dökülme minoksidil gibi ürünlerle yavaşlatılabilir ama yalnızca kullanıldığı sürece.
+> -
+# gesund.bund.de | https://gesund.bund.de/anlagebedingter-haarausfall-beim-mann
+
+1681 Hamilelik bulantısında ne yapmalıyım?
+~ hamileyim midem bulanıyor | sabah bulantısı | gebelikte kusma
+= Daha yataktayken kuru bir şey ye, örneğin kızarmış ekmek, gün içinde de çok küçük öğünler. Zencefil de yardım edebilir. Hiçbir şey tutamıyorsan doktora git.
+> -
+# gesund.bund.de | https://gesund.bund.de/typische-schwangerschaftsbeschwerden
+
+1682 Hamilelikte ne yenmez?
+~ hamileyken yasak yiyecekler | hamileyken suşi | gebelikte beslenme
+= Hayvansal çiğ hiçbir şey: çiğ et, salam, suşi, çiğ süt, çiğ yumurta yok. Alkol kesinlikle hiç. Folik asit ve iyodu doktorunun dediği gibi al.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-ernaehrung
+
+1683 Hamilelikte spor yapılır mı?
+~ hamileyken yürüyüş | gebelikte egzersiz | hamileyken yüzmek
+= Evet, her şey normal gidiyorsa hareket sana da bebeğe de iyi gelir. Yüzme, yürüyüş ve bisiklet uygundur. Düşme riski olan sporları bırak, kendini kötü hissedersen dur.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
+
+1922 Sağlıklı nasıl kilo veririm?
+~ zayıflamak istiyorum | kilo vermek | diyet | göbeğimi eritmek
+= Yavaş, haftada yaklaşık yarım kilo. Bol sebze ve protein ye, tatlı içecek yerine su iç ve her gün hareket et. Mucize diyetlerden kaçın. Kilon çok fazlaysa doktor yardım eder.
+> Tartıl | d7
+# gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
+
+1923 Günde kaç kaloriye ihtiyaç var?
+~ günlük kalori ihtiyacı | kaç kalori almalıyım | kalori hesabı
+= Çok oturan yetişkin kadınlar yaklaşık 1.700-1.900, erkekler yaklaşık 2.200-2.400. Çok hareket ya da ağır işte daha fazla, yaşla biraz daha az.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/energie/
+
+1924 Günde ne kadar proteine ihtiyaç var?
+~ günlük protein ihtiyacı | protein hangi yiyeceklerde | kaç gram protein
+= Kilo başına yaklaşık 0,8 gram, 65 yaşından sonra yaklaşık 1 gram. Lor, yumurta, balık, et, mercimek, fasulye ve tofuda çoktur.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/protein/
+
+1925 Günde ne kadar tuz sağlıklı?
+~ tuz zararlı mı | günlük tuz miktarı | çok tuzlu yiyorum
+= En fazla yaklaşık 6 gram, bu silme bir çay kaşığıdır. Çoğu ekmek, sucuk-salam, peynir ve hazır yemektedir.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/

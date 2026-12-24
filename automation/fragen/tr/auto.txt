@@ -1,0 +1,197 @@
+68 Lastik basıncı ne sıklıkla kontrol edilir?
+~ lastik havası | lastikleri şişirmek | tekerleklerin havasına bakmak
+= En iyisi iki haftada bir ve uzun yoldan önce. Lastikler soğukken ölç.
+> Lastik basıncını kontrol et | d14
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+94 Araba yağı ne sıklıkla kontrol edilir?
+~ motor yağı seviyesi | yağa bakmak | yağ çubuğu | motorda yağ eksik
+= Yaklaşık ayda bir ve uzun yoldan önce. Araba düz yerde dursun. Tam olarak nasıl yapıldığı kılavuzda yazar.
+> Motor yağını kontrol et | m1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-vorbereiten-urlaub/
+
+95 Silecekler ne sıklıkla değişir?
+~ araba silecekleri | silecek iz bırakıyor | eskimiş silecek
+= Yaklaşık yılda bir ya da iz bırakmaya başlayınca.
+> Silecekleri değiştir | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+96 Araba kliması ne zaman bakıma girer?
+~ klima gazı doldurmak | araba kliması soğutmuyor | polen filtresi
+= Birçok servis iki yılda bir önerir. Polen filtresi genelde yılda bir değişir.
+> Klimayı kontrol ettir | m24
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/ausstattung/klimaanlage-tipps/
+
+97 Araba aküsü ne kadar dayanır?
+~ akü ömrü | eski akü | akü ne zaman değişir
+= Çoğu zaman yaklaşık 5 yıl. Motor zor çalışıyorsa kıştan önce kontrol ettir.
+> Aküyü kontrol ettir | y10-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/
+
+179 Frenler ne sıklıkla kontrol edilir?
+~ frenler ötüyor | fren balatası | fren bakımı | fren yapınca araba titriyor
+= Yaklaşık yılda bir, örneğin lastik değişiminde. Fren sürtüyor ya da titriyorsa hemen servise git.
+> Frenleri kontrol ettir | m12
+# Tipp
+
+180 Fren hidroliği ne sıklıkla değişir?
+~ fren sıvısı değişimi | eski fren hidroliği
+= Çoğu zaman iki yılda bir. Kesin bilgi bakım defterinde yazar.
+> Fren hidroliğini değiştir | m24
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+181 Triger kayışı ne zaman değişir?
+~ motor kayışı | triger kayışı kaç kilometrede | triger koptu
+= Bakım defterinde yazar ve arabaya göre çok değişir. Tarihe uy, koparsa motoru bozabilir.
+> Triger tarihine bak | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+182 Lastikler en fazla kaç yaşında olabilir?
+~ lastik son kullanma | eski lastikler | dot numarası
+= On yılda değiştirmek gerekir, dişleri iyi olsa bile. Yaşını DOT numarası gösterir.
+> Lastiklerin yaşına bak | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifenkauf/reifenalter/
+
+184 Arabam bozulursa ne yapmalıyım?
+~ yolda kaldım | araba yolda bıraktı | çekici çağırmak | otoyolda araba durdu
+= Dörtlüleri yak, yeleği giy ve bariyerin arkasına geç. Arızayı ülkenin kuralına göre işaretle ve yol yardımını ara.
+> Yol yardımı sigortasına bak | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/unfall-schaden-panne/panne/autopanne-tipps/
+
+185 Kazadan sonra ne yapmalıyım?
+~ trafik kazası yaptım | başka arabayla çarpıştım | kaza tutanağı | arabaya çarptım
+= Yeri güvene al, yaralılara yardım et ve yaralı varsa 112'yi ara. Sonra fotoğraf çek, bilgileri alıp ver ve sigortaya hemen bildir.
+> Kazayı sigortaya bildir | i1
+# HUK-Coburg | https://www.huk.de/fahrzeuge/ratgeber/unfall-pannen/erste-hilfe.html
+
+186 Araba ne sıklıkla yıkanır?
+~ araba yıkamak | arabanın dışını temizlemek | oto yıkama
+= Yaklaşık ayda bir. Kışın daha sık olsun, çünkü yoldaki tuz arabaya zarar verir.
+> Arabayı yıka | m1
+# Tipp
+
+187 Arabayı kışa nasıl hazırlarım?
+~ kışın araba | araba kış bakımı | soğuklar gelmeden araba
+= Kış lastiği, radyatörde ve cam suyunda antifriz, akü ve farlar. Arabada kazıyıcı ve battaniye bulundur.
+> Arabayı kışa hazırla | y10-15
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+188 Cam suyuna ne kadar antifriz konur?
+~ cam suyu dondu | cam suyu antifrizi | antifriz karışımı
+= Ürüne göre değişir, karışım şişede yazar. Almanya'da bölgeye göre eksi 25 dereceye kadar korumalı.
+> Cam suyuna antifriz koy | y11-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+189 Doğru lastik basıncını nerede bulurum?
+~ lastiğe kaç bar basılır | basınç etiketi | lastik basınç tablosu
+= Sürücü kapısındaki ya da depo kapağındaki etikette ve kılavuzda. Araba yüklüyken daha fazla hava gerekir.
+> Lastik havasını ayarla | i1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+191 Nasıl yakıt tasarrufu yaparım?
+~ daha az benzin harcamak | araba çok yakıyor | ekonomik sürüş | mazottan tasarruf
+= İleriyi görerek sür ve lastik basıncına bak. Gereksiz yükü ve tavan bagajını çıkar.
+> Lastik basıncını kontrol et | m1
+# ADAC | https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/sprit-sparen-tipps/
+
+645 Arabam çalışmıyor, ne yapmalıyım?
+~ araba çalışmıyor | araba marş basmıyor | motor çalışmıyor | akü bitti | araba sadece tık ediyor | arabam çalışmıyor
+= Çoğu zaman aküdür. Her şeyi kapat ve takviye iste: kırmızı kablo artıdan artıya, siyah diğer arabanın eksisinden motorun boş metaline. Olmazsa yol yardımını ara.
+> Aküyü kontrol ettir | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Starthilfekabel
+
+646 Arabada kırmızı ışık ne demek?
+~ kırmızı uyarı lambası | gösterge ışığı | sarı motor ışığı | arabada bir lamba yandı
+= Kırmızı: hemen güvenli bir yerde dur ve motoru kapat. Sarı: yakında servise git. Hangi işaretin ne olduğu kılavuzda yazar.
+> Servisi ara | i1
+# Tipp
+
+647 Lastiğim patlarsa ne yapmalıyım?
+~ lastik patladı | patlak lastik | lastik indi | tekerleğim patladı
+= Güvenli bir yere çek, dörtlüleri yak, yeleği giy ve uyarı koy. Sonra yedek lastiği tak ya da tamir kitini kullan, olmazsa yol yardımını ara.
+> Lastiği tamir ettir | i1
+# Tipp
+
+649 İkinci el araba alırken neye dikkat edilir?
+~ ikinci el araç | kullanılmış araba almak | ikinci el araba kontrolü
+= Gündüz ve kuru havada bak, dene; bakım defteri, pas, lastik ve muayeneyi kontrol et. Bir serviste inceletmek değer.
+> Arabaya bak | i3
+# Tipp
+
+650 Arabamı nasıl satarım?
+~ araba satmak | arabayı satışa koymak | araba satış evrakı
+= Temizle, iyi fotoğraflar çek, evrakı ve bakım defterini hazırla. Yazılı sözleşme yap, arabayı yalnızca para karşılığında ver ve satışı bildir.
+> Arabayı sat | i7
+# Tipp
+
+651 Araba kilidi donarsa ne yapılır?
+~ araba kapısı dondu | buzdan kapı açılmıyor | kilit çözmek
+= Buz çözücü sprey kullan ama onu arabada bırakma. Sıcak su zarar verir. Kıştan önce kapı lastiklerine koruyucu sür.
+> Buz çözücü al | y11-01
+# Tipp
+
+652 Araba camının buğusu nasıl hızlı gider?
+~ camlar buğulanıyor | ön cam buzlu | araba camı buharı
+= Havayı ve klimayı cama ver, ıslak paspas ve şemsiyeyi çıkar. Dışarıdaki buzu tamamen kazı, küçük bir delik yetmez.
+> Kazıyıcıyı arabaya koy | y11-01
+# Tipp
+
+653 Arabadaki kötü koku nasıl gider?
+~ araba kötü kokuyor | arabada sigara kokusu | araba nem kokuyor
+= İyice süpür, her yeri sil ve gece boyunca bir kap karbonat ya da kahve bırak. Havalandırma kokuyorsa polen filtresini değiştir.
+> Arabanın içini temizle | m3
+# Tipp
+
+655 Elektrikli araba nasıl doğru şarj edilir?
+~ elektrikli araba şarjı | elektrikli araç bataryası | kışın menzil
+= Günlük hayatta yalnızca yüzde 80'e kadar şarj et ve bataryayı bitirme. Uzun yol için dolu olabilir. Kışın menzil epey düşer.
+> Elektrikli arabayı şarj et | i1
+# Tipp
+
+656 Geri geri nasıl park edilir?
+~ paralel park | iki araba arasına park | geri park etmek
+= Öndeki arabanın yanında dur, yavaşça geri git ve arka tekerin onun arkasına gelince direksiyonu tam kır. Yaklaşık 45 derecede ters yöne çevir.
+> Park etmeyi çalış | i3
+# Tipp
+
+657 Arabada büyük bir eşyayı nasıl taşırım?
+~ arabayla mobilya taşımak | tavan bagajına yük | yükü bağlamak
+= Ağır olanı alta ve arka koltuğa dayayarak koy, kayışla bağla. Tavanın en fazla yüküne uy. Çok büyük eşya için minibüs kirala.
+> Minibüs kirala | i3
+# Tipp
+
+1233 Arabaya takviye nasıl yapılır?
+~ başka arabadan akım vermek | akü kablosu sırası | aküye takviye
+= Kırmızıyı önce boş akünün artısına, sonra dolunun artısına; siyahı dolunun eksisine, sonra diğer arabanın boş metaline tak. Önce yardım eden araba çalışsın. Kabloları ters sırayla çıkar.
+> Aküyü kontrol ettir | i3
+# Tipp
+
+1234 Cam suyu nasıl doldurulur?
+~ ön cama su gelmiyor | cam suyu deposu | silecek suyu eklemek
+= Kaputu aç ve üzerinde cam ve fıskiye resmi olan kapağı bul. Temizleyicili su koy, kışın antifrizle.
+> Cam suyunu doldur | m1
+# Tipp
+
+1235 Silecek nasıl değiştirilir?
+~ yeni silecek takmak | sileceği çıkarmak | silecek montajı
+= Kolu kaldır, tırnağa bas ve eski sileceği çıkar. Yenisi tık diye oturur. Yalnızca bulandırıyorsa nemli bezle silmek çoğu zaman yeter.
+> Silecekleri değiştir | m12
+# Tipp
+
+1236 Yanlış yakıt aldıysam ne yapmalıyım?
+~ dizele benzin koydum | yanlışlıkla mazot koydum | benzinlikte yanlış yakıt
+= Motoru kesinlikle çalıştırma, kontağı da açma. Arabayı kenara ittir ve yol yardımını ya da servisi ara, onlar depoyu boşaltır.
+> -
+# Tipp
+
+1953 Yol buzluysa ne yapmalıyım?
+~ gizli buzlanma | buzda araba kullanmak | araba kayıyor
+= Yavaş sür, bol mesafe bırak, yumuşak dön, erken ve dikkatli fren yap. Araba kayarsa gazı bırak, debriyaja bas ve gitmek istediğin yöne bak.
+> -
+# Tipp
+
+1954 Bir hayvana çarparsam ne yapmalıyım?
+~ hayvanla kaza | domuza çarptım | karacaya çarptım
+= Dörtlüleri yak, yeleği giy, uyarı koy ve polisi ara, Almanya'da 110. Hayvana dokunma, götürme. Sigorta için bir belge iste.
+> Kazayı sigortaya bildir | i1
+# Tipp

@@ -242,6 +242,31 @@
         big: "O maior país {w}: {c}, com cerca de {x} quilómetros quadrados.", small: "O país mais pequeno {w}: {c}, com cerca de {x} quilómetros quadrados.", most: "O país com mais habitantes {w}: {c}, cerca de {x}.",
         count: "As Nações Unidas têm 193 países. Com o Vaticano e a Palestina, costumam contar-se 195.", euCount: "A UE tem 27 países.", euList: "Os países da UE são {l}."
       }
+    },
+    tr: {
+      loc: "tr-TR", and: " ve ", and2: "peki|ya", flex: [0, 5, 4], big: ["milyar", "milyar", "milyon", "milyon"],
+      fill: "hangi|hangisi|hangisidir|ne|nedir|nelerdir|kac|kactir|nasil|mi|mu|midir|mudur|var|bir|bu|en|ve|ile|icin|da|de|ta|te|dan|den|tan|ten|in|un|nin|nun|ya|ye|yi|yu|na|i|u|a|e|si|su|olan|olarak|olur|su an|simdi|bugun|lutfen|bana|soyle|soyler|misin|livo|hey|tam|yaklasik|ulke\\S*|devlet\\S*|sehir\\S*|sehri\\S*|peki|resmi|acaba|adi|isim|ismi|kadar|biliyor|musun|orada",
+      q: {
+        cap: "baskent\\S*", em: "(?:acil(?: durum| yardim| cagri)?|polis\\S*|ambulans\\S*|imdat)(?: (?:numara\\S*|telefon\\S*|hatti))?",
+        tel: "(?:ulke |telefon |alan |uluslararasi )*kod\\S*", eu: "(?:ab|avrupa birligi\\S*)(?: (?:uyesi|uye|ye uye|ne uye|de|nde|parcasi))?", cur: "para\\S*|euro\\S*|doviz\\S*",
+        pop: "nufus\\S*|kac (?:kisi|insan)|(?:kisi|insan) (?:yasiyor|yasar)", area: "yuz ?olcum\\S*|buyuklug\\S*|buyuk|kac kilometrekare|alani", side: "trafik\\S*|(?:sag|sol)dan|direksiyon\\S*",
+        plug: "adaptor\\S*|priz\\S*|fis\\S*", lang: "dil\\S*|konusul\\S*", cont: "nerede\\S*|hangi kitada|kitasi|haritada"
+      },
+      extra: { cap: "neresi|sehir", em: "numara\\S*|telefon\\S*|ara\\S*|cagir\\S*|hatti", tel: "telefon\\S*|numara\\S*|ara\\S*|uluslararasi", eu: "uye\\S*|hala|parca\\S*|nde|dahil|icinde", cur: "birim\\S*|gec\\S*|ode\\S*|kullan\\S*|euro|birimi", pop: "yas\\S*|kisi|insan|milyon|sayisi|nufusu", area: "kilometrekare\\S*|buyuk|kare|yuzolcumu", side: "ak\\S*|sur\\S*|gid\\S*|araba\\S*|arac\\S*|soldan|sagdan|taraf\\S*|yol\\S*|hangi",
+        plug: "lazim|gerek\\S*|ihtiyac\\S*|uy\\S*|tip\\S*|tur\\S*|elektrik\\S*|benim|seyahat", lang: "resmi|konus\\S*|ana", cont: "bulun\\S*|yer\\S*|kita\\S*|al\\S*|dunyada" },
+      top: { rx: "ulke\\S*|devlet\\S*", big: "en buyuk", small: "en kucuk", most: "en kalabalik|en cok nufus\\S*|nufusu en (?:cok|fazla|buyuk|kalabalik)(?: olan)?|en fazla nufus\\S*" }, world: "dunya\\S*|sahip|yuzolcum\\S*",
+      count: /^dunya(?: |)da (?:toplam )?kac ulke (?:var|vardir|bulunuyor)$/, euCount: /^(?:ab|avrupa birligi)(?: ?(?:nin|de|da|nde))? kac (?:ulke|uye|uyesi|ulkesi)(?: (?:var|vardir|bulunuyor|ulke var))?$/, euList: /^(?:(?:ab|avrupa birligi)(?: (?:nin|de|nde|deki|ne|ye))?(?: uye(?:si)?)?(?: olan)? ulke\S*|hangi ulkeler (?:ab|avrupa birligi)(?: (?:de|nde|uyesi|ye uye|ne uye)))(?: (?:hangileri|nelerdir|neler|hangileridir))?$/,
+      cont: { "avrupa\\S*": "eu", "asya\\S*": "as", "afrika\\S*": "af", "guney amerika\\S*": "sa", "kuzey amerika\\S*": "na", "okyanusya\\S*": "oc" },
+      inC: { eu: "Avrupa'daki", as: "Asya'daki", af: "Afrika'daki", na: "Kuzey Amerika'daki", sa: "Güney Amerika'daki", oc: "Okyanusya'daki", K: "Karayipler'deki (Kuzey Amerika'dan sayılır)", "": "Dünyadaki", EU: "AB'deki" },
+      say: {
+        cap: "{C}: başkent {x}.", capOf: "{x} şu ülkenin başkenti: {c}.", disputed: " Şehrin statüsü uluslararası alanda tartışmalı.", seat: " Hükümetin merkezi: {x}.", seats: { NL: "Lahey", BO: "La Paz", ZA: "Pretoria, Cape Town ve Bloemfontein" },
+        cur: "{C}: para birimi {x} ({k}).", eur: "{C}: ödemeler euro ile yapılır.", tel: "{C}: ülke kodu {x} ya da 00{y}.", telOf: "{x} kodu şu ülkenin: {l}.", pop: "{C}: nüfusu yaklaşık {x}.", area: "{C}: yüzölçümü yaklaşık {x} kilometrekare.",
+        lang: "{C}: resmî dil {l}.", langs: "{C}: resmî diller {l}.", em: "{C}: acil durum numarası {x}.", emOr: " veya ", emPR: "{C}: polis {p}, ambulans {a}.", emNo: "{C}: acil durum numarasını kesin bilmiyorum. Cep telefonuyla çoğu zaman 112 çalışır. Varınca otelde sor.",
+        l: "{C}: trafik soldan akar. Yürürken önce sağa bak.", r: "{C}: trafik sağdan akar.", ok: "{C}: Avrupa'daki iki yuvarlak uçlu fişler uyar, adaptör gerekmez.", nein: "{C}: Avrupa'daki iki yuvarlak uçlu fişler uymaz, adaptör gerekir.", teils: "{C}: Avrupa fişleri her yerde uymaz. Tedbir olarak bir adaptör götür.",
+        cont: "{C}: {x} bir ülke.", cont2: "{C}: {x} bir ülke. Küçük bir bölümü ise {y} topraklarda.", euY: "Evet, AB üyesi: {c}.", euN: "Hayır, AB üyesi değil: {c}.",
+        big: "{w} en büyük ülke: {c}, yaklaşık {x} kilometrekare.", small: "{w} en küçük ülke: {c}, yaklaşık {x} kilometrekare.", most: "{w} en kalabalık ülke: {c}, yaklaşık {x} kişi.",
+        count: "Birleşmiş Milletler'in 193 üyesi var. Vatikan ve Filistin ile çoğu zaman 195 ülke sayılır.", euCount: "AB'nin 27 üye ülkesi var.", euList: "AB ülkeleri şunlar: {l}."
+      }
     }
   };
   var DB = {}, job = {}, mem = null;

@@ -1,0 +1,395 @@
+78 Uzman doktordan ne kadar önce randevu alınır?
+~ uzman doktor randevusu | cildiyeden randevu almak | uzman bekleme listesi | doktor randevusu ne zaman alınır
+= En iyisi haftalar, hatta aylar önce. Biri iptal ederse diye bekleme listesini de sor.
+> Uzmandan randevu al | i7
+# Tipp
+
+79 Doktor randevusu ne kadar önce iptal edilir?
+~ doktor randevusunu iptal etmek | doktora gidemiyorum | dişçi iptal | randevuya gelemeyeceğimi bildirmek
+= Mümkünse 24 saat önce, daha erken olursa daha iyi. Bazı muayenehaneler yoksa ücret ister.
+> Randevuyu kontrol et ya da iptal et | l2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerztinnen-und-kliniken/gebuehr-fuer-verpassten-arzttermin-ist-das-zulaessig-13939
+
+80 Doğum günü davetiyeleri ne zaman gönderilir?
+~ doğum günüme davet etmek | davetiye yollamak | partiye kaç hafta önce çağırılır
+= Yaklaşık 3-4 hafta önce. Büyük bir kutlama için 6-8 hafta önce daha iyi.
+> Davetiyeleri gönder | l28
+# Tipp
+
+81 Restoranda masayı ne zaman ayırtırım?
+~ masa ayırtmak | akşam yemeği rezervasyonu | restoranı kaç gün önce ararım
+= Hafta içi çoğu zaman birkaç gün yeter. Bayramlar ve gruplar için 2-4 hafta önce daha iyi.
+> Masa ayırt | l14
+# Tipp
+
+82 Evdeki iş için ustayı ne zaman ararım?
+~ usta tutmak | tesisatçı ya da elektrikçi bulmak | tadilat için teklif almak | tadilat ne kadar önceden
+= Olabildiğince erken, büyük işlerde çoğu zaman aylar önce. İki üç teklif al.
+> Teklif iste | i7
+# Tipp
+
+141 Kuaförden ne zaman randevu alırım?
+~ kuaför randevusu | berber randevusu | saç kestirmek için randevu
+= Çoğu zaman bir iki hafta yeter. Bayramlardan önce üç dört hafta daha iyi.
+> Kuaförden randevu al | i7
+# Tipp
+
+142 Saç ne sıklıkla kesilir?
+~ kaç haftada bir kuaföre gidilir | saç kesim aralığı | saç uçlarını ne zaman aldırmalı
+= Kısa saç her 4-6 haftada, uzun saç her 2-3 ayda bir.
+> Kuaför | d42
+# Tipp
+
+143 Noel kartları ne zaman gönderilir?
+~ noel kartı yollamak | yılbaşı kartları ne zaman | postayla kart göndermek
+= En iyisi aralığın ilk yarısında. Uzak ülkelere kasım sonunda bile olur.
+> Kartları yaz | y11-25
+# Tipp
+
+144 Düğüne ne kadar önceden davet edilir?
+~ düğün davetiyesi | save the date | düğün davetiyeleri ne zaman dağıtılır
+= Davetiyeler 3-6 ay önce, «save the date» ise 6-12 ay önce.
+> Düğün davetiyelerini gönder | l150
+# Tipp
+
+145 Doğum günü partisi nasıl düzenlenir?
+~ doğum günü planlamak | parti hazırlamak | doğum günümü kutlamak | parti düzenleme fikirleri
+= Önce tarihi, konukları ve yeri belirle. Sonra davetiyeleri gönder, yemek ve alışverişi bir hafta önce planla.
+> Doğum günü partisini hazırla | l28
+# Tipp
+
+146 Nakliye firması ne zaman ayarlanır?
+~ nakliyeci tutmak | taşınmaya yardımcı bulmak | taşınma kamyonu ne kadar önce
+= Yaklaşık 2-3 ay önce. Ay sonunda ve cumartesileri birçoğu erkenden dolar.
+> Nakliye firmasını ayarla | l75
+# Tipp
+
+147 Doğum günlerini nasıl hatırlarım?
+~ doğum günlerini hep unutuyorum | doğum günü hatırlatma | doğum günü listesi
+= Bir kez kaydet, her yıl sana hatırlatılsın. Uyarıyı birkaç gün öncesine koy, hediye için zamanın olsun.
+> Doğum gününü kaydet | l5
+# Tipp
+
+148 Doktor randevusuna nasıl hazırlanırım?
+~ doktora ne götürülür | muayeneye hazırlık | doktora sorulacak sorular
+= Sağlık kartını, ilaçlarının listesini ve eski raporları götür. Sorularını önceden yaz.
+> Doktor randevusuna hazırlan | l1
+# Tipp
+
+149 İş görüşmesine ne kadar erken gidilir?
+~ görüşmeye saat kaçta gitmeli | mülakata erken varmak | iş görüşmesinde dakiklik
+= 5-10 dakika önce. Yol için bolca zaman ayır.
+> İş görüşmesine hazırlan | l1
+# Tipp
+
+150 Noel hediyelerini ne zaman almalıyım?
+~ noel alışverişi | yılbaşı hediyesi ne zaman alınır | hediyeleri erken almak
+= En iyisi kasımda. Seçenek daha çok olur, paketler de zamanında gelir.
+> Hediyeleri al | y11-15
+# Tipp
+
+683 Davetiye nasıl yazılır?
+~ davet metni | davetiyeye ne yazayım | davetiye örneği | davet mesajı yazmak
+= Nedeni, tarihi, saati, yeri ve ne zamana kadar haber verileceğini yaz. Örneğin: «40 yaşıma giriyorum ve seninle kutlamak istiyorum!»
+> Davetiyeleri gönder | l28
+# Tipp
+
+684 Bir randevuyu kibarca nasıl iptal ederim?
+~ kibarca iptal etmek | gitmemek için bahane | gelemiyorum ne yazayım | davete hayır demek
+= Olabildiğince erken ve kısa: «Üzgünüm, salı günü gelemiyorum. Başka bir gün bulalım mı?» Uzun açıklama gerekmez.
+> Randevuyu iptal et | i0
+# Tipp
+
+685 Düğün nasıl planlanır?
+~ düğün organize etmek | düğün hazırlıkları | düğün listesi | evleniyoruz nereden başlayalım
+= Bir yıl önce bütçe, konuklar, tarih ve yerle başla. Sonra evraklar, yemek, müzik ve fotoğraf, en sonda davetiyeler ve masalar gelir.
+> Düğünü planla | i7
+# Tipp
+
+686 Cenaze nasıl düzenlenir?
+~ bir yakınım öldü ne yapmalıyım | cenaze işlemleri | cenaze firmasını aramak | evde vefat adımlar
+= Önce ölüm belgesi için bir doktoru, sonra bir cenaze firmasını ara. Evraklarda ve törende yardım eder. Ailen ve dostların sana destek olsun.
+> Cenaze firmasını ara | i0
+# Tipp
+
+687 Günümü nasıl daha iyi planlarım?
+~ hiçbir şeye yetişemiyorum | gün planı | zaman yönetimi | daha verimli olmak
+= Sabah en fazla üç önemli şey yaz ve en zorunu önce yap. Boşluk bırak, küçük işleri bir araya topla.
+> Günü planla | d1
+# Tipp
+
+688 İşleri ertelemeyi nasıl bırakırım?
+~ erteleme hastalığı | hep yarına bırakıyorum | bir türlü başlayamıyorum | işlere üşeniyorum
+= Yalnızca beş dakika başla, gerisi çoğu zaman gelir. Büyük işi küçük adımlara böl ve telefonu başka odaya bırak.
+> Küçük bir adım at | i1
+# Tipp
+
+689 Yeni bir alışkanlık nasıl edinilir?
+~ bir şeye alışmak | rutin oluşturmak | spor alışkanlığı kazanmak | alışkanlık değiştirmek
+= Küçük tut ve sabit bir şeye bağla, örneğin diş fırçaladıktan sonra on çömelme. Birkaç hafta sonra çoğu zaman kendiliğinden olur.
+> Yeni alışkanlık | d1
+# Tipp
+
+690 Nasıl daha az unuturum?
+~ her şeyi unutuyorum | hafızam kötü | hafızayı güçlendirmek | çok unutkanım
+= Her şeyi hemen yaz ve önemli eşyayı hep aynı yere koy. Randevuları doğrudan hatırlatma yap. Uyku ve hareket hafızaya iyi gelir.
+> Yapılacakları yaz | d7
+# Tipp
+
+691 Kaybolan anahtarları nasıl bulurum?
+~ anahtarımı kaybettim | anahtarlarımı bulamıyorum | anahtar nerede olabilir | kayıp eşya anahtar
+= Adımlarını geriye doğru düşün; çantalara, ceketlere, arabaya, hatta buzdolabına bak. Kayıp eşya bürosuna sor. Kiralık evinse ev sahibine haber ver.
+> Kayıp eşya bürosunu ara | i1
+# Tipp
+
+692 Kapıda kaldım, ne yapmalıyım?
+~ anahtarı içeride unuttum | çilingir | kapı kapandı dışarıda kaldım | eve giremiyorum
+= Önce kimde yedek anahtar olduğuna bak. Yoksa yakındaki bir çilingiri ara ve önceden net fiyat iste. İleride bir arkadaşına anahtar bırak.
+> Yedek anahtar bırak | i7
+# Tipp
+
+693 Sınıf buluşması nasıl düzenlenir?
+~ eski sınıf arkadaşlarıyla buluşma | mezunlar buluşması | okul arkadaşları toplantısı
+= İki üç kişi zamanında adresleri toplayın ve tarihi internetten seçtirin. Yeri ayırtın, daveti yaklaşık üç ay önce gönderin.
+> Buluşmayı planla | i7
+# Tipp
+
+694 Sınava nasıl hazırlanırım?
+~ sınava çalışmak | ders çalışma teknikleri | sınavım var | sınavı geçmek
+= Konuları günlere böl, 25-45 dakikalık bloklarla çalış ve kendine soru sor. Ertesi gün ve bir hafta sonra tekrar et. Önceki gece iyi uyu.
+> Ders çalış | d1
+# Tipp
+
+695 İyi bir sunum nasıl yapılır?
+~ topluluk önünde konuşmak | konuşma yapmak | sözlü sunum | sunum heyecanı
+= Başta konuyu söyle, en fazla üç fikir ver ve sonda özetle. Saat tutarak yüksek sesle prova yap, yavaş konuş ve ara ver.
+> Sunumu prova et | l3
+# Tipp
+
+696 İş görüşmesine nasıl hazırlanırım?
+~ mülakat tavsiyeleri | iş görüşmem var | mülakat soruları
+= Firmanın sitesini oku ve kısa bir tanıtım çalış. Güçlü yanların için örnek, kendin için iki soru düşün. Kıyafeti ve yolu bir gün önce belirle.
+> Görüşmeye hazırlan | l2
+# Tipp
+
+697 İş başvurusu nasıl yazılır?
+~ ön yazı | işe başvurmak | başvuru mektubu | ilana başvurmak
+= Kısa bir ön yazı, boşluksuz bir özgeçmiş ve belgelerin tek PDF'te olsun. Neden tam o işe uyduğunu yaz ve birine okut.
+> Başvuruyu gönder | i3
+# Tipp
+
+698 Mektup nasıl yazılır?
+~ resmî mektup yazmak | mektup düzeni | bir firmaya yazmak
+= Üste bilgilerin, alıcı adresi, yer, tarih ve konu. Sonra «Sayın yetkili», isteğin ve «Saygılarımla» ile imzan.
+> Mektubu gönder | i1
+# Tipp
+
+700 Şikâyet yazısı nasıl yazılır?
+~ yazılı şikâyet | şikâyet etmek | itiraz mektubu | ürün bozuk geldi
+= Net ol: ne, ne zaman, sipariş numarası, sorun ne ve ne istiyorsun. Yaklaşık 14 gün süre ver, fotoğraf ve faturayı ekle.
+> Cevap geldi mi bak | i14
+# Tipp
+
+702 Paketimi nasıl takip ederim?
+~ siparişim nerede | kargo takip | paketim gelmiyor | takip numarası
+= Gönderi e-postasındaki takip numarasını kargonun sitesine yaz. Gelmezse mağazaya yaz, muhatabın odur.
+> Paketi takip et | i2
+# Tipp
+
+703 Bir paketi nasıl düzgün gönderirim?
+~ kargo göndermek | paketlemek | kargo hazırlamak
+= Sağlam bir kutu kullan, etrafını doldur ve kenarları bantla iyi kapat. Eski etiketleri çıkar, fişi paket varana kadar sakla.
+> Paketi kargoya ver | i1
+# Tipp
+
+1133 Düğüne ne giyilir?
+~ düğün kıyafeti | düğün için elbise | düğün için takım elbise | düğüne ne giysem
+= Şık ama gelin ve damattan fazla dikkat çekmeyen bir şey: elbise ya da takım. Beyaz gelinindir. Davetiyede kıyafet kuralı varsa ona uy.
+> Düğün kıyafetini seç | l21
+# Tipp
+
+1134 Cenazeye ne giyilir?
+~ cenaze kıyafeti | cenazede nasıl giyinilir | taziye için renk
+= Koyu ve sade; genelde siyah, lacivert ya da gri. Bazen aile renkli giyinmeyi ister, o zaman haber verir.
+> Cenaze kıyafetini hazırla | l1
+# Tipp
+
+1135 İş görüşmesine ne giyilir?
+~ görüşme kıyafeti | mülakata ne giysem | mülakat için kıyafet
+= İşe uygun, bakımlı ve içinde rahat ettiğin bir şey. Büroda gömlek ya da bluz, ustalık işinde temiz günlük kıyafet. Hepsini akşamdan hazırla.
+> Görüşme kıyafetini hazırla | l1
+# Tipp
+
+1221 Yeni yıl için ne yazılır?
+~ yeni yıl kutlaması | yılbaşı mesajı | yeni yıl sözleri | mutlu yıllar metni
+= Örneğin: «Mutlu yıllar! Sana sağlık, neşe ve bol bol güzel an diliyorum. İyi ki varsın.»
+> Yeni yıl mesajlarını yaz | y12-31
+# Tipp
+
+1222 Paskalya için ne yazılır?
+~ paskalya mesajı | paskalya sözleri | paskalya kutlaması
+= Örneğin: «Mutlu Paskalyalar! Sana güneşli günler, rengârenk yumurtalar ve sevdiklerinle bol zaman diliyorum.»
+> Paskalya mesajlarını yaz | l1
+# Tipp
+
+1223 Anneler Günü için ne yazılır?
+~ anneme mesaj | anneler günü kartı | annem için güzel söz | anneler günü ne alsam
+= Örneğin: «Canım annem, benim için yaptığın her şey için teşekkür ederim. Seni seviyorum.» En çok çiçek, bir kahvaltı ya da birlikte geçen zaman sevindirir.
+> Anneler Günü kartını yaz | l3
+# Tipp
+
+1224 Ayrılan iş arkadaşına karta ne yazılır?
+~ iş arkadaşına veda | iş yeri veda mesajı | iş arkadaşım ayrılıyor ne yazayım
+= Örneğin: «Güzel iş birliği ve onca kahkaha için teşekkürler. Yeni yolunda bol başarı ve neşe diliyorum. Seni özleyeceğiz!»
+> Veda kartını yaz | l2
+# Tipp
+
+1225 Nasıl güzel özür dilerim?
+~ özür dilemek | af dilemek | kalbini kırdım | nasıl barışırım
+= Neye üzüldüğünü açıkça söyle, «ama» demeden: «Bağırdığım için özür dilerim.» Sonra karşındakinin nasıl olduğunu sor ve dinle. Ona zaman ver.
+> Özür dile | i1
+# Tipp
+
+1227 Çocuk doğum gününe nasıl davet edilir?
+~ çocuk doğum günü davetiyesi | çocuğumun doğum günü metni | kızımın arkadaşlarını çağırmak
+= Ad, yaş, tarih, başlangıç ve bitiş, yer ve bir telefon yaz. Davetiyeleri iki üç hafta önce dağıt ve alerjileri sor.
+> Doğum günü davetiyelerini dağıt | l21
+# Tipp
+
+1697 Maaş zammı nasıl istenir?
+~ daha fazla maaş istemek | zam istiyorum | maaş artışı | patronla para konuşmak
+= Bir görüşme iste ve başardıklarını önceden yaz. Hedefinden biraz yüksek bir rakam söyle. Olmazsa neyin ne zamana kadar gerektiğini sor ve yeni bir tarih belirle.
+> Maaş görüşmesine hazırlan | l7
+# Tipp
+
+1698 Zayıf yönlerim sorulursa ne derim?
+~ mülakatta zayıf yönler | güçlü ve zayıf yönler | görüşmede eksiklerim
+= Küçük ve gerçek bir zayıflık söyle, buna karşı ne yaptığını da ekle. Örneğin: «Dağılıyorum, bu yüzden her sabah üç önemli iş planlıyorum.» Güçlü yönlerde hep örnek ver.
+> -
+# Tipp
+
+1699 Özgeçmiş nasıl yazılır?
+~ cv hazırlamak | cv nasıl olmalı | özgeçmiş örneği | cv'mi güncellemek
+= Bir iki sayfa, en yenisi üstte: iletişim, deneyim, eğitim, beceriler, diller. Hep ay ve yılla. Boşlukları kısa ve dürüst açıkla, PDF olarak kaydet.
+> Özgeçmişi güncelle | m12
+# Tipp
+
+1700 Evden nasıl iyi çalışılır?
+~ evden çalışma tavsiyeleri | uzaktan çalışma | home office | evde çalışırken dikkatim dağılıyor
+= Her gün aynı saatte, sabit bir yerde başla. Aralarla bloklar hâlinde çalış ve gerçekten giyin. Bitince bilgisayarı kapat ve biraz dışarı çık.
+> Ara ver ve dışarı çık | d1
+# Tipp
+
+1701 Nasıl daha iyi odaklanırım?
+~ konsantre olamıyorum | konsantrasyon | dikkatim hemen dağılıyor | pomodoro tekniği
+= Telefonu başka odaya koy ve tek bir iş yap. 25 dakika çalış, 5 dakika dinlen, dört turdan sonra daha uzun ara ver. Uyku ve su da yardım eder.
+> -
+# Tipp
+
+1702 Bir dili nasıl hızlı öğrenirim?
+~ ingilizce öğrenmek | almanca öğrenmek | dil çalışmak | ingilizcemi geliştirmek
+= Haftada bir çok çalışmaktansa her gün 15 dakika daha iyi. En çok kullanılan kelimelerle başla, sesli konuş ve altyazılı dizi izle. Konuşacak birini bul.
+> Kelime çalış | d1
+# Tipp
+
+1703 Bir şeyi nasıl ezberlerim?
+~ metin ezberlemek | şiir ezberlemek | hızlı ezber
+= Küçük parçalar hâlinde, yüksek sesle ve sık sık. Akşam ve ertesi sabah tekrar et, uyku senin yerine çalışır. Resimler ya da evin içinde hayalî bir yürüyüş yardım eder.
+> Tekrar et | i1
+# Tipp
+
+1704 İyi bir e-posta nasıl yazılır?
+~ mail yazmak | resmî e-posta | patrona mail
+= Net bir konu, bir selam ve isteğin daha ilk cümlede. Kısa paragraflar, tarihli somut bir rica ve nazik bir kapanış. Göndermeden önce sesli oku.
+> -
+# Tipp
+
+1705 Canım sıkılıyor, ne yapabilirim?
+~ çok sıkıldım | can sıkıntısı | vakit geçirme fikirleri | ne yapsam bilmiyorum
+= Birini ara, dışarıda bir tur at ya da yeni bir şey pişir. Küçük, bekleyen bir iş de iyi gelir: bir çekmece, fotoğrafları düzenlemek, bir kitaba başlamak.
+> -
+# Tipp
+
+1706 Okul tatilinde ne yapılır?
+~ tatilde çocuklarla etkinlik | yaz etkinlikleri | çocuklar bütün gün evde
+= Belediyendeki etkinlikleri sor, çoğu ucuz ya da ücretsizdir. Evde: bahçede çadır, havuz, müze, bisiklet, arkadaşta kalmak.
+> Tatil etkinliklerine bak | l21
+# Tipp
+
+1707 Bana hangi hobi uyar?
+~ hobi bulmak | yeni bir uğraş | boş zamanımda ne yapsam | hobi fikirleri
+= Neyin eksik olduğunu düşün: hareket, huzur, insan ya da el işi. Sonra üç şeyi birer kez dene, örneğin koro, tırmanış, seramik, fotoğraf ya da bahçe.
+> Yeni bir hobi dene | i7
+# Tipp
+
+1926 Koşmaya nasıl başlarım?
+~ koşuya başlamak | yeni başlayanlar için koşu | koşmak istiyorum nefesim kesiliyor
+= Değiştirerek yap: bir dakika koş, iki dakika yürü, toplam 20 dakika. Haftada üç kez, arada bir gün dinlen, her hafta biraz artır. Konuşabilecek kadar yavaş koş.
+> Koşuya çık | d2
+# Tipp
+
+1927 Evde hangi egzersizleri yapabilirim?
+~ evde spor | evde jimnastik | aletsiz egzersiz | evde forma girmek
+= Çömelme, şınav, plank, hamle ve köprü; her biri 30-40 saniye, üç tur. 15 dakika eder. Başlangıçta haftada iki kez yeter.
+> Evde spor yap | d3
+# Tipp
+
+1928 Spordan önce nasıl ısınırım?
+~ ısınma hareketleri | koşudan önce esneme | kasları ısıtmak
+= Beş on dakika hafif koşu ya da zıplama, sonra kol, kalça ve bacaklarla daireler. Uzun esnemeler sonrasında daha iyi.
+> -
+# Tipp
+
+1929 İyi bir spor salonu nasıl bulunur?
+~ spor salonu seçmek | spor salonuna yazılmak | bana hangi salon uyar
+= Hep gideceğin saatte bir deneme antrenmanı yap. Fiyata, sözleşme süresine, mesafeye ve antrenörlere bak. Ne zamana kadar iptal edebileceğini hemen yaz.
+> Spor salonunu iptal et | l30
+# Tipp
+
+1930 Partiye ne giyilir?
+~ parti kıyafeti | gece çıkarken ne giysem | smart casual nedir | parti kombini
+= Çok sevdiğin tek bir parça seç, gerisi sade kalsın. «Smart casual» için koyu kot ya da kumaş pantolon ile gömlek ya da bluz uyar. Emin değilsen biraz daha şık ol.
+> -
+# Tipp
+
+1931 Kravat nasıl bağlanır?
+~ kravat düğümü | kravat takmak | kolay kravat bağlama
+= Geniş uç sağda ve daha uzun dursun. Dar ucun üstünden, arkasından, yine önünden geçir, boyundan aşağıdan yukarı çıkar ve ilmekten geçir. Ucu kemere denk gelir.
+> -
+# Tipp
+
+1932 Ayakkabı numaramı nasıl bilirim?
+~ ayak ölçmek | kaç numara giyiyorum | ayakkabı bedeni
+= Akşam bir kâğıda bas, ayağını çiz ve en uzun yeri ölç. 1,5 santimetre ekle ve 1,5 ile çarp: 25 santimetre yaklaşık 40 numara eder.
+> -
+# Tipp
+
+1934 Kuru saça ne iyi gelir?
+~ saçlarım kuru | kırık saç uçları | yıpranmış saç | saça nem vermek
+= Daha seyrek, ılık suyla ve yumuşak şampuanla yıka. Haftada bir maske ya da uçlara biraz yağ. Sıcak kurutmayı azalt, kırık uçlar yalnızca kesilerek gider.
+> Saç maskesi | d7
+# Tipp
+
+1935 Yağlı saça ne iyi gelir?
+~ saçım hemen yağlanıyor | yağlı saç dipleri | saç ertesi gün kirli
+= Yağlandığında, yumuşak şampuanla ve çok sıcak olmayan suyla yıka. Kremi yalnızca uçlara sür ve saçına az dokun. Arada kuru şampuan yardım eder.
+> -
+# Tipp
+
+1936 Doğal makyaj nasıl yapılır?
+~ günlük makyaj | hafif makyaj | sade makyaj
+= Önce krem, sonra göz altına biraz kapatıcı, rimel, biraz allık ve dudak balmı. Gün ışığında dağıt. Akşam mutlaka iyice temizle.
+> -
+# Tipp
+
+1937 Sivilcesiz nasıl tıraş olurum?
+~ tıraş tahrişi | tıraştan sonra sivilce | batık tüyler | tahriş olmadan tüy almak
+= Cildi ılık suyla yumuşat, köpük kullan ve keskin bıçakla tüyün yönünde tıraş ol. Soğuk suyla durula ve parfümsüz krem sür. Bıçağı sık değiştir.
+> Tıraş bıçağını değiştir | d14
+# Tipp
+
+1938 Ojenin uzun kalması için ne yapılır?
+~ tırnak boyamak | ojem hemen soyuluyor | kalıcı oje
+= Tırnağın yağını al, sonra baz, iki ince kat renk ve parlak üst kat; her biri iyice kurusun. Temizlikte eldiven tak. El kremi tırnağa da iyi gelir.
+> -
+# Tipp

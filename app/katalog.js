@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 47; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 48; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -311,6 +311,46 @@
       never: /(^| )(feriados?)( |$)|^(e )?(em|no|na) \S+( \S+)?$|(^| )(que horas sao|diferenca horaria|fuso horario|que tempo faz|vai chover|chove|neva|quant(o|a) (e|sao|da) \d+)( |$)/,
       asks: /^(como|o que|que|quando|onde|porque|por que|qual|quais|quem|posso|pode|devo|ha|e|sao|tenho|quant\S+|com que|preciso|a que) ./,
       next: /^((e|ou|mas)( (com|para|em|se|no|na))?|que tal|e quanto a)( |$)|^(?=como |quando )/
+    },
+    tr: {
+      stop: "ne nasil neden nicin niye hangi hangisi hangileri kac kaci kacta kaca nerede nerden nereden nereye zaman zamanda zamanlarda kadar sik siklikla siklikta mi mu miyim muyum misin musun midir mudur bir bu su o ve veya ya da de ta te ki dan den tan ten ile icin gibi ama fakat eger ben sen biz siz onlar benim senin onun bizim sizin onlarin bana sana ona bize size beni seni onu bizi bende sende bunu bunun buna var yok degil olan olarak olur olurum oldu olmali olmasi oluyor olsun olacak olunur en cok daha az her hic sonra once beri artik simdi hala zaten sadece bile gerek gerekir gerekiyor gerekli lazim etmek eder edilir ediyor etmeli etmeliyim ederim edebilirim edebilir yap yapilir yapmali yapmaliyim yaparim yapabilirim yapmak yapiyorum yapayim yapar yapmam yapabilir yapacagim dogru iyi tam yaklasik lutfen livo hey heylivo app soyle diye sey nin nun in un yi yu ye na ni nu ne si su im um gun gunde gunu saat saatte dakika yil yilda ayda haftada surer sure suresi dayanir kere defa kez ara arada olabilir peki acaba bunlar gereken en iyisi",
+      weak: "yemek yemeli yenir yiyebilir icmek icilir ay aylar hazir yardim yardimci kotu yeni ver vermek bul bulmak hizli bugun insan kisi insanlar mutfak mutfakta oda ev evde evi",
+      common: "bazi baska digeri farkli baslamak baslar gorunuyor yakinda getirmek dusunmek net disarida gercekten basitce bazen nihayet ilk birinci son yeterince butun tamam galiba normalde inanmak ayni buyuk cirkin duymak sirada biri bozuldu bozuk bilmek calisiyor calismiyor kucuk biraz garip maalesef belki tabii guzel kimse normal birden denedim denemek sorun duzenli sakin seyler daha kotu zor gormek gec surekli guclu dert aramak tavsiye oneri oneriler fikir fikirler yol sekil tamamen cikarmak istiyorum ister isterim istemiyor",
+      same: ["fiyat fiyati ucret ucreti tutar maliyet maliyeti pahali ucuz", "ucretsiz bedava", "telefon telefonu cep akilli", "bilgisayar laptop pc dizustu", "degistirmek degistirilir degistir degisim yenilemek yenilenir", "temizlemek temizlenir temizlik temizlerim yikamak yikanir yikarim", "kontrol denetim", "hatirlatma bildirim uyari", "silmek silinir sil kaldir kaldirmak", "hesap hesabi", "fis makbuz", "koku kokuyor kokusu koku", "tasinma tasinmak tasiniyorum", "tatil seyahat gezi", "is isyeri", "maas ucretim aylik", "tuvalet klozet wc", "televizyon tv", "bisiklet bisikletim", "cop atik", "cocuk cocugum cocugu oglum kizim", "agri agriyor agrisi agriyan agrir", "doktor hekim", "daire apartman konut", "araba arabam arac otomobil arabami", "internet wifi", "patron isveren", "buzdolabi dolap dolapta", "dondurmak dondurulur donmus dondurucu dondurucuda buzluk buzlukta buzluga", "ogrenmek ogrenirim ogrenilir", "bebek bebegim bebegimin", "kedi kedim kedimin", "kopek kopegim kopegimin", "esim karim kocam"],
+      end: function (w) { // türkische Endungen: "kedim, kedinin, kedilere" -> "ked", "buzdolabında" -> "buzdolap"
+        var r3 = /(larimiz|lerimiz|lariniz|leriniz|larinin|lerinin|larinda|lerinde|larindan|lerinden|larina|lerine|larini|lerini|larim|lerim|larin|lerin|larda|lerde|lardan|lerden|lara|lere|lari|leri|lar|ler|imizin|umuzun|imiz|umuz|iniz|unuz|sinin|sunun|sinda|sinde|sunda|sunde|sindan|sinden|sina|sine|sini|sunu|imin|umun|inin|unun|inda|inde|unda|unde|indan|inden|undan|unden|nin|nun|dan|den|tan|ten|im|um|in|un|yi|yu|ya|ye|si|su|da|de|i|u|a|e)$/;
+        var r4 = /(abilirim|ebilirim|abilir|ebilir|iyorum|uyorum|iyoruz|iyorsun|iyorlar|iyor|uyor|maliyim|meliyim|mali|meli|mayan|meyen|madan|meden|mak|mek|masi|mesi|mam|mem|maz|mez|digi|dugu|tigi|tugu|diginda|diysa|mis|mus|misim|mistir|dim|dum|tim|tum|di|du|ti|tu|dir|dur|tir|tur|ilir|ulur|inir|unur|anir|enir|irim|urum|arim|erim|ince|unca|arken|erken|ken|ip|up|ali|eli|an|en|ar|er|ir|ur|ma|me|ta|te|na|ne|nda|nde|ndan|nden|li|lu|siz|suz|ca|ce)$/;
+        for (var k = 0; k < 4; k++) {
+          var m = r4.exec(w), n = r3.exec(w), a = m && w.length - m[0].length >= 4 ? m[0].length : 0, b = n && w.length - n[0].length >= 3 ? n[0].length : 0;
+          if (!a && !b) break;
+          w = w.slice(0, w.length - Math.max(a, b));
+        }
+        return w.replace(/g$/, "k").replace(/b$/, "p").replace(/d$/, "t").slice(0, 5);
+      },
+      type: {
+        often: /(^| )(ne siklik\S*|ne kadar sik|(gunde|haftada|ayda|yilda|senede|gun|hafta) kac (kez|kere|defa|gun)|kac (gunde|haftada|ayda|yilda|senede|saatte) bir|kac (kez|kere|defa))( |$)/,
+        keep: /(^| )(dayan\S*|sakla\S*|bozulmadan|raf omru|muhafaza|tazeligini|son kullanma)( |$)/,
+        long: /(^| )(ne kadar (sure\S*|zaman\S*)|kac (dakika\S*|saat|gun|hafta|ay|yil)(?! (bir|kac|once))|sure|suresi|surer)( |$)/,
+        mins: /(^| )(kac (dakika|saat)\S*|ne kadar (sure\S* )?(pis\S*|haslan\S*|kayna\S*|kizar\S*))( |$)/,
+        bad: /(^| )(bozul\S*|bozuk|bayat\S*|kuf\S*|tarihi gec\S*|hala (iyi|yenir)|cur\S*)( |$)/,
+        when: /(^| )(ne zaman\S*|hangi (ay\S*|mevsim\S*)|ne kadar once\S*|kac (gun|hafta|ay) once\S*|saat kacta)( |$)/,
+        much: /(^| )(ne kadar(?! (sure\S*|zaman\S*|sik|once\S*|dayan\S*|buyuk|uzun|yuksek|agir|uzak|derin|hizli))|kac|miktar\S*)( |$)/,
+        warm: /(^| )(derece\S*|sicaklik\S*|sicak|soguk|isi)( |$)/,
+        cost: /(^| )(ne kadara|kaca|fiyat\S*|ucret(i|ler\S*)?|pahali|ucuz|maliyet\S*|kac (para|lira|euro)|mal olur|tutar)( |$)/,
+        where: /(^| )(nerede\S*|nereye|nereden|nerden|nerde)( |$)/,
+        size: /(^| )(ne kadar (buyuk|uzun|yuksek|agir|uzak|derin|hizli)|kac (yasinda|metre\S*|kilometre\S*|kilo)|boyu|yuksekligi|uzunlugu|agirligi)( |$)/,
+        who: /(^| )(kim|kimin|kimdir|kimler)( |$)/,
+        may: /(^| )(yasak\S*|zehirli\S*|izin|izinli|serbest|yasal|zararli)( |$)/
+      },
+      mine: /(^| )(benim|bizim|benimki)( |$)/,
+      howto: /(^| )(nasil|neden|nicin|niye|ne (yap\S*|iyi gelir|ise yarar|demek|yazilir|giyilir)|mi|mu|miyim|muyum|hangi)( |$)/,
+      fact: /ne zaman .*(il|ul|in|un|an|en)(ir|ur|di|du)( .*)?$|ne zaman (kuruldu|bitti|basladi|yikildi|batti|oldu|cikti|kutlanir)( |$)|kac yil yasar/, plain: /^(kim|neden|nicin|niye) |(^| )(nedir|ne demek)( |$)/,
+      back: /iptal|iade|cay\S*|degis/,
+      own: /(^| )(bugun|yarin|su an|simdi) .*kim|(^| )kim .*(bugun|yarin|su an|simdi)( |$)|ne zaman(dir|di)?$|^\S+ ne zaman(?! (\S+ )*\S+(ir|ur|ar|er|mali|meli|maliyim|meliyim)$)( |$)|ne zaman (var|gidiyor\S*|gidecegim|gelecek|geliyor|bitiyor|doluyor|basliyor|sona eriyor|gitmem lazim)( |$)|^(?!(bir )?(yilda|ayda|haftada|gunde|yil|ay|hafta|gun) )(.* )?(kac|ne kadar) (gun\S*|hafta\S*|ay\S*|saat\S*|zaman\S*|sure\S*) (kaldi|var|kalmis)( |$)|(im|um|imiz|umuz) (kac yasinda|ne zaman)( |$)/,
+      app: /(^| )(livo\S*|heylivo\S*|uygulama\S*|app)( |$)/,
+      never: /(^| )dun(ku)? .*(kazan|yen|gol|mac)|(^| )(resmi tatil\S*|bayram ne zaman|tatil gun\S*)( |$)|^\S+ (da|de|ta|te)$|(^| )(saat kac|saat farki|hava nasil|hava kac|yagmur (yagacak|yagiyor)|yagacak mi|\d+ (kac|ne) (eder|yapar))( |$)/,
+      asks: /(^| )(ne|nasil|neden|nicin|niye|kim\S*|hangi\S*|kac\S*|nere\S*|mi|mu|miyim|muyum|midir|mudur|nedir)( |$)/,
+      next: /^(peki( ya)?|ya)( |$)|^(?=nasil |ne zaman |ne siklikla )/
     }
   };
   var data = {}; // Sprache -> { list, words, n }
@@ -600,8 +640,8 @@
     if (due < t) due = new Date(t.getFullYear() + 1, n - 1, +m[3]);
     return { due: toISO(due), every: 12, everyDays: 0, lead: 7 };
   }
-  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."], nl: ["Dat staat op heylivo.com.", "Dat staat hier: {q}.", "Dat is een algemene tip."], pl: ["To jest na heylivo.com.", "To jest tutaj: {q}.", "To ogólna wskazówka."], pt: ["É o que diz heylivo.com.", "Está escrito aqui: {q}.", "É um conselho geral."] };
-  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."], nl: ["Ik weet het niet zeker. Bedoel je: ‘{q}’", "Anders onthoud ik je vraag en leer ik verder."], pl: ["Nie jestem pewien. Czy chodzi ci o: „{q}”", "W przeciwnym razie zapamiętam twoje pytanie i będę się uczyć."], pt: ["Não tenho a certeza. Quis dizer: «{q}»", "Se não, guardo a sua pergunta e continuo a aprender."] };
+  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."], nl: ["Dat staat op heylivo.com.", "Dat staat hier: {q}.", "Dat is een algemene tip."], pl: ["To jest na heylivo.com.", "To jest tutaj: {q}.", "To ogólna wskazówka."], pt: ["É o que diz heylivo.com.", "Está escrito aqui: {q}.", "É um conselho geral."], tr: ["heylivo.com'da böyle yazıyor.", "Burada yazıyor: {q}.", "Bu genel bir tavsiye."] };
+  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."], nl: ["Ik weet het niet zeker. Bedoel je: ‘{q}’", "Anders onthoud ik je vraag en leer ik verder."], pl: ["Nie jestem pewien. Czy chodzi ci o: „{q}”", "W przeciwnym razie zapamiętam twoje pytanie i będę się uczyć."], pt: ["Não tenho a certeza. Quis dizer: «{q}»", "Se não, guardo a sua pergunta e continuo a aprender."], tr: ["Emin değilim. Şunu mu demek istedin: «{q}»", "Değilse sorunu not ediyorum ve öğrenmeye devam ediyorum."] };
   function give(r) {
     told = r;
     root.livoSource = r.q ? { label: "Quelle: " + r.q, short: r.q, href: r.u || "" } : null;

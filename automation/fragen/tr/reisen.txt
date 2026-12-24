@@ -1,0 +1,293 @@
+69 El bagajına ne kadar sıvı alabilirim?
+~ uçakta sıvı | uçağa şampuan almak | 100 ml kuralı | kabine su almak | kabine şampuan alabilir miyim | el bagajında şampuan
+= Genelde 1 litrelik şeffaf poşette en fazla 100 mililitrelik kaplar. Bazı havaalanlarında yeni kurallar var, orada sor.
+> El bagajını hazırla | l1
+# web.de | https://web.de/magazine/reise/flughaefen-gelten-fluessgkeitsregeln-41968584
+
+113 Seyahatten önce pasaportuma ne zaman bakmalıyım?
+~ pasaport geçerlilik süresi | pasaport 6 ay kuralı | tatil öncesi pasaport kontrolü | pasaport kaç ay geçerli olmalı
+= En az 3 ay önce. Birçok ülke, girişten sonra 6 ay daha geçerli olmasını ister.
+> Pasaportu kontrol et | l90
+# Leinetal24, nach Auswärtigem Amt | https://www.leinetal24.de/leben/reise/reisepass-urlaub-gueltigkeit-sechs-monate-visum-einreiseerlaubnis-zr-92434507.html
+
+114 Havaalanına ne kadar erken gitmeliyim?
+~ uçuştan kaç saat önce | havalimanına kaçta varmalıyım | uçağa yetişmek | uçağa ne kadar önce gitmeli | uçaktan kaç saat önce orada olmalıyım
+= Avrupa içinde yaklaşık 2 saat, uzun uçuşlarda yaklaşık 3 saat önce. Havayolunun dediği geçerlidir.
+> Havaalanına yola çık | l0
+# Tipp
+
+115 Seyahat aşılarını ne zaman planlamalıyım?
+~ tatil için aşı | yurt dışına aşı | afrika için aşı
+= En iyisi rezervasyondan hemen sonra, çünkü bazıları birkaç doz ister. Yola çıkmadan iki hafta önce hepsi yapılmış olmalı.
+> Aşı için danış | l56
+# Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/impfungen/reiseimpfungen-2010160
+
+116 Tatilden önce evde ne yapmalıyım?
+~ tatile çıkarken ev | evden ayrılmadan kontrol listesi | yola çıkmadan evde yapılacaklar
+= Çöpü çıkar, pencereleri kapat, fişleri çek ve çamaşır makinesinin suyunu kapat. Birinden posta kutusuna bakmasını iste.
+> Evi tatile hazırla | l1
+# Tipp
+
+117 Online check-in ne zaman yapılır?
+~ uçuş check-in | internetten check-in | biniş kartı almak
+= Havayoluna göre genelde 24-48 saat önceden, bazen daha erken.
+> Check-in yap | l1
+# Tipp
+
+234 Uçak biletleri ne zaman en ucuz?
+~ ucuz uçak bileti | uçuş fiyatları | uçak biletini ne zaman almalı
+= Çoğu zaman yaklaşık iki üç ay önce; tatil dönemi ve uzak yerler için daha erken. Fiyat alarmı kur.
+> Uçuş fiyatlarını karşılaştır | i7
+# Tipp
+
+235 Bavula ne koymalıyım?
+~ bavul hazırlamak | valiz listesi | tatile ne götürmeliyim | valizime ne alayım
+= Kimlik, kartlar, ilaçlar, şarj aleti, her güne kıyafet ve bakım çantası. Önemli şeyler el bagajına girer.
+> Bavulu hazırla | l2
+# Tipp
+
+236 El bagajına ne koymalıyım?
+~ kabin bagajı listesi | uçağa yanıma ne alayım | powerbank uçakta
+= Kimlik, para, ilaçlar, telefon, şarj aleti ve bir günlük kıyafet. Taşınabilir bataryalar bagaja verilen valize konmaz.
+> El bagajını hazırla | l1
+# ADAC | https://www.adac.de/news/reise-powerbanks-flugzeug-2026/
+
+237 Seyahat sigortası gerekli mi?
+~ yurt dışı sağlık sigortası | tatil sigortası | seyahat sağlık sigortası
+= Yurt dışı sağlık sigortası neredeyse her zaman değer, çünkü kamu sigortası her şeyi ödemez. Yılda genelde az tutar.
+> Seyahat sigortası yaptır | l14
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/geld-versicherungen/krankenversicherung/auslandsreisekrankenversicherung-13885
+
+238 Vize gerekiyor mu?
+~ vize almak | hangi ülke vize istiyor | vize başvurusu
+= Ülkeye ve pasaportuna bağlı. Erkenden Dışişleri Bakanlığı'nın sayfasına bak, bazen birkaç hafta sürer.
+> Vizeyi kontrol et | l60
+# Tipp
+
+239 Bavulum gelmezse ne yapmalıyım?
+~ valizim kayboldu | bagaj kayıp | bavulum havaalanında çıkmadı
+= Daha havaalanındayken bagaj bankosuna bildir ve formu iste. Almak zorunda kaldığın şeylerin fişlerini sakla.
+> Bavulu sor | i1
+# Arbeiterkammer Wien | https://wien.arbeiterkammer.at/beratung/konsumentenschutz/reise/unterwegs/fluggastrechte.html
+
+240 Uçuş gecikirse para alır mıyım?
+~ uçak rötar tazminatı | uçağım gecikti | uçuş iptal edildi para iadesi | rötar yaptı | uçuşum rötar yaptı | uçak gecikmesi tazminat | uçağım iptal oldu para alır mıyım
+= AB'de çoğu zaman 250-600 euro; üç saat ya da daha geç varırsan ve suç havayolundaysa. Yazılı olarak iste.
+> Havayolundan tazminat iste | i3
+# Finanztip | https://www.finanztip.de/fluggastrechte/
+
+241 Yurt dışında kimliğimi kaybedersem ne yapmalıyım?
+~ yurt dışında pasaport çalındı | tatilde pasaportumu kaybettim | konsolosluk geçici belge
+= Polise git ve kaybı bildir. Sonra elçilik ya da konsolosluk geçici bir belgeyle yardım eder.
+> Yeni kimlik başvurusu yap | i7
+# ADAC | https://www.adac.de/reise-freizeit/ratgeber/reisetipps/pass-verloren/
+
+242 Jet lag nasıl önlenir?
+~ saat farkı yorgunluğu | jetlag oldum | uçuştan sonra uyku düzeni
+= Birkaç gün önceden alışmaya başla, varınca bol gün ışığı al ve hemen oranın saatine uy.
+> Uyku saatini kaydır | l3
+# Tipp
+
+243 Tatile ne kadar nakit almalıyım?
+~ tatilde para | yurt dışında kart mı nakit mi | döviz almak
+= Çoğu zaman bir iki günlük yeter, yanında iki ayrı kart olsun. Yurt dışı ücretlerini bankana sor.
+> Kartları ve nakdi kontrol et | l7
+# Tipp
+
+244 Oteli ne zamana kadar ücretsiz iptal edebilirim?
+~ otel iptali | otel rezervasyonunu iptal etmek | booking iptal süresi
+= Rezervasyonunda yazar, çoğu zaman varıştan bir ila üç gün öncesine kadar. Ucuz fiyatlar bazen iptal edilemez.
+> Son iptal günü | l3
+# Tipp
+
+245 En uygun tren bileti ne zaman bulunur?
+~ ucuz tren bileti | tren bileti almak | tren bileti ne zaman ucuz
+= Erken almak değer; ucuz fiyatlar genelde birkaç ay önce çıkar. Olursa cuma ve pazar günü yola çıkma.
+> Tren biletini al | l60
+# Tipp
+
+246 Uçağa ilaç alabilir miyim?
+~ uçakta ilaç | uçakta insülin | ilaçla yurt dışına çıkmak
+= Evet, en iyisi el bagajında ve kendi kutusunda. Güçlü ilaçlar ve iğneler için genelde doktor raporu gerekir.
+> Doktor raporu iste | l14
+# AOK | https://www.aok.de/pk/magazin/reisen/reiseapotheke/reisen-mit-medikamenten-was-darf-im-flugzeug-ins-handgepaeck/
+
+247 Arabayla yurt dışına çıkarken ne gerekir?
+~ arabayla avrupa | otoyol vinyeti | arabayla sınırdan geçmek | yeşil kart
+= Ehliyet, ruhsat ve sigorta kartı. Yol ücretlerine, vinyete ve çevre bölgelerine önceden bak.
+> Vinyeti ve evrakı kontrol et | l14
+# Tipp
+
+630 Bavulu nasıl az yer kaplayacak şekilde hazırlarım?
+~ bavula sığmıyor | kıyafet rulo yapmak | valize yer açmak
+= Yumuşak kıyafetleri rulo yap, çorapları ayakkabılara koy, ağırları alta, tekerleklerin yanına yerleştir. Uyumlu renkler seçersen daha az gerekir.
+> Bavulu hazırla | i2
+# Tipp
+
+631 Araç tutmasına ne iyi gelir?
+~ arabada midem bulanıyor | yol tutması | deniz tutması | otobüste mide bulantısı | yolda kusuyorum
+= İleriye, ufka bak, önde otur, okuma ve temiz hava al. Öncesinde hafif ye. İlaç için eczaneye danış.
+> Bulantı ilacı al | i3
+# Tipp
+
+632 Tatil için en iyi zaman ne zaman?
+~ tatile hangi ay gidilir | en uygun tatil ayı | sezon dışı tatil
+= Akdeniz'de mayıs, haziran ve eylül sıcaktır ve yazın ortasından ucuzdur. Okul tatilleri dışında neredeyse her şey daha az tutar, kalabalık da azdır.
+> Tatili planla | y01-15
+# Tipp
+
+633 Kısa bir şehir gezisini nasıl planlarım?
+~ hafta sonu şehir turu | şehir gezisi | iki günde ne gezilir
+= Günde aynı semtte iki üç yer seç ve en gözde olanları önceden ayırt. Metroya ya da otobüse yakın kal, dinlenmeye zaman bırak.
+> Şehir gezisini planla | i7
+# Tipp
+
+634 Seyahat ecza çantasına ne konur?
+~ tatil için ilaçlar | yol eczanesi | yanıma hangi ilaçları alayım
+= Kendi ilaçların, ağrı, ateş ve ishal için bir şey, yara bandı, dezenfektan, güneş kremi ve termometre. Eczaneye danış.
+> Ecza çantasını kontrol et | l14
+# Tipp
+
+636 İyi bir tatil evi nasıl bulunur?
+~ yazlık kiralamak | kiralık tatil evi | airbnb seçmek
+= En yeni yorumları oku, haritada çevreye bak ve temizliğin dahil olup olmadığına dikkat et. Yalnızca platform üzerinden öde, tanımadığına asla önceden havale yapma.
+> Tatil evini ayırt | l90
+# Tipp
+
+637 Yaz tatilini ne zaman ayırtmalıyım?
+~ erken rezervasyon | yaz tatili rezervasyonu | son dakika tatil
+= Çocuklarla ve okul tatilinde en iyisi ocakta: seçenek çok, erken rezervasyon indirimi var. Esneksen son dakikada da bir şey bulunur.
+> Yaz tatilini ayırt | y01-10
+# Tipp
+
+638 Tatildeyken evi nasıl korurum?
+~ tatilde hırsız | eve hırsız girmesin | ev boşken güvenlik
+= Birine posta kutusunu boşalttır ve ışıklar için zaman ayarlı priz kullan. Bütün pencereleri kapat, kapıyı iki kez kilitle ve geziyi internette ancak dönünce anlat.
+> Evi güvene al | l1
+# Tipp
+
+639 Çocuklarla uzun araba yolculuğunda ne yapmalıyım?
+~ çocukla uzun yol | arabada çocuk oyalamak | arabada sıkılan çocuk
+= Yaklaşık iki saatte bir mola planla ve uykulu oldukları saatte yola çık. Sesli kitap, bilmece, atıştırmalık ve su yardım eder.
+> Araba yolculuğunu hazırla | l1
+# Tipp
+
+640 Kampa ne götürülür?
+~ kamp listesi | kamp malzemeleri | çadır tatili
+= Çadır, uyku tulumu, mat, fener, ocak, tabak çanak, yağmurluk, sinek kovucu ve küçük bir ecza çantası. Çadırı önce evde bir kez kur.
+> Kamp eşyasını hazırla | l3
+# Tipp
+
+641 Plaja ne götürülür?
+~ plaj çantası | denize giderken ne alınır | sahile yanıma ne alayım
+= Güneş kremi, şapka, havlu, bol su, atıştırmalık, yedek kıyafet ve ıslaklar için poşet. Şemsiyeyi unutma.
+> Plaj çantasını hazırla | i1
+# Tipp
+
+642 Doğa yürüyüşüne ne götürülür?
+~ yürüyüş çantası | dağ yürüyüşü | trekking için ne lazım
+= Alışılmış ayakkabı, yeterince su, yiyecek, yağmurluk, güneş koruması, yara bandı, şarjlı telefon ve harita. Önce havaya bak ve birine nereye gittiğini söyle.
+> Yürüyüşü hazırla | l1
+# Tipp
+
+643 Uçakta iyi bir yer nasıl bulunur?
+~ uçakta koltuk seçmek | uçakta en iyi koltuk | cam kenarı mı koridor mu
+= Online check-in'i olabildiğince erken yap. Kanat üstünde daha az sallanır, koridordan rahat çıkarsın, acil çıkış sıralarında bacağa daha çok yer vardır.
+> Check-in yap | l1
+# Tipp
+
+644 Uçakta kulak basıncına ne iyi gelir?
+~ uçakta kulağım tıkanıyor | uçakta kulak ağrısı | inişte kulaklar
+= Yutkun, esne ya da sakız çiğne, özellikle inişte. Bebeklere içmek yardım eder. Kuvvetli nezlede önce doktoruna sor.
+> Çantaya sakız koy | l1
+# Tipp
+
+1216 Arabayla gezi turu nasıl planlanır?
+~ road trip | arabayla tur | araba ile tatil rotası
+= Önce en önemli yerleri belirle ve günde en fazla üç dört saat yol planla. İlk ve son geceyi ayırt. Lastiğe, yağa ve yol ücretlerine önceden bak.
+> Arabayı yola hazırla | l7
+# Tipp
+
+1217 Kışın dışarı çıkarken nasıl giyinmeliyim?
+~ soğukta ne giymeli | kat kat giyinmek | dışarıda üşüyorum
+= Birkaç ince kat, tek kalın kattan daha sıcak tutar: içte terletmeyen atlet, sonra polar ya da yün, dışta rüzgâr geçirmeyen ceket. Bere, eldiven ve dar olmayan ayakkabıda yün çorap çok yardım eder.
+> Kışlıkları hazırla | y11-01
+# Tipp
+
+1218 Kayak tatiline ne götürülür?
+~ kayak listesi | kayağa giderken ne alınır | kayak kıyafeti
+= Kask, gözlük, eldiven, su geçirmez ceket ve pantolon, kayak çorabı ve güneş kremi. Kayak kartını ve sağlık sigortasını düşün. Kayak ve ayakkabı orada kiralanır.
+> Kayak eşyasını hazırla | l3
+# Tipp
+
+1219 Havuza ne götürülür?
+~ havuz çantası | yüzmeye giderken ne alınır | saunaya ne götürülür
+= Mayo, havlu, terlik, duş jeli, içecek ve dolap için bozuk para. Açık havuzda güneş kremi ve şapka da, saunaya ikinci bir büyük havlu.
+> Havuz çantasını hazırla | l1
+# Tipp
+
+1220 Pikniğe ne götürülür?
+~ piknik listesi | piknik yiyecekleri | piknik için ne hazırlasam
+= Örtü, içecek, çatal bıçak, peçete ve çöp poşeti. Dürüm, sandviç, sebze çubukları, meyve ve makarna salatası iyi gider. Soğutucu aküler serin tutar.
+> Pikniği hazırla | l1
+# Tipp
+
+1649 Euro nerede kullanılıyor?
+~ hangi ülkelerde euro var | euro bölgesi | euro kullanan ülkeler
+= 21 AB ülkesinde, 2026'dan beri Bulgaristan'da da. İsveç, Danimarka, Polonya, Çekya ve Macaristan'da örneğin yok.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eurozone
+
+1650 Schengen'de hangi ülkeler var?
+~ schengen bölgesi | schengen nedir | schengen ülkeleri
+= 29 ülke: AB'nin çoğu, ayrıca İsviçre, Norveç, İzlanda ve Liechtenstein. İrlanda ve Kıbrıs yok. Yine de kimliğin hep yanında olsun.
+> Kimliği yanına al | l1
+# Wikipedia | https://de.wikipedia.org/wiki/Schengen-Raum
+
+1651 Hangi priz adaptörü lazım?
+~ yurt dışı adaptörü | ingiltere prizi | amerika prizi | priz uymuyor
+= Avrupa'nın çoğunda hiçbiri. Büyük Britanya, İrlanda, Malta ve Kıbrıs için G tipi, ABD için A ya da B gerekir; İsviçre'ye yassı Avrupa fişi uyar. Evrensel adaptör her yerde işe yarar.
+> Adaptörü al | l2
+# Tipp
+
+1652 Bagaj vermek ne kadar tutar?
+~ bagaj ücreti | kaç kilo bagaj hakkım var | fazla bagaj | 23 kilo valiz
+= Her havayolu kendi belirler, genelde valiz başına 23 kiloya izin verilir. Bagajı internetten ekle, havaalanında çok daha pahalıdır. El bagajını da ölç.
+> Bagajı internetten ekle | l7
+# Tipp
+
+1987 Kışın güneş için nereye gidilir?
+~ kışın sıcak yerler | kışın tatil | aralıkta sıcak nereler
+= Yakın ve ılıman: Kanarya Adaları, Madeira ve Mısır. Daha uzakta Dubai, Tayland ve Karayipler kışın sıcak ve kurudur.
+> -
+# Tipp
+
+1988 Çocuklarla tatile nereye gidilir?
+~ çocuklu tatil | aile tatili | çocuk dostu tatil yeri
+= Kısa yol ve plaj ya da hayvanlar iyi gelir: Kuzey Denizi ve Baltık, Danimarka, dağda bir çiftlik, Hırvatistan ya da Mayorka. Günde tek bir şey ve bol mola planla.
+> Aile tatilini ayırt | l120
+# Tipp
+
+1989 Ucuz kiralık araba nasıl bulunur?
+~ araba kiralamak | araç kiralama | rent a car
+= Erken ayırt; ücretsiz iptal, muafiyetsiz tam kasko ve «dolu al, dolu ver» kuralı olsun. Kendi adına kredi kartı gerekir. Yola çıkmadan arabanın fotoğraflarını çek.
+> Kiralık arabayı ayırt | l60
+# Tipp
+
+1990 Tren gecikirse ne yapabilirim?
+~ trenim gecikti | tren rötarı | tren bileti iadesi
+= Almanya'da varışta 60 dakika gecikmeden itibaren ücretin yüzde 25'i, 120 dakikadan itibaren yüzde 50'si geri verilir. Üç ay içinde demiryolu şirketinden iste.
+> Demiryolundan para iste | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrgastrechte
+
+1991 Güneş yanığında ne yapmalıyım?
+~ güneşte yandım | güneş yanığı | sırtım yandı güneşten
+= Güneşten çık, ıslak bezle serinlet, çok su iç, sonra nemlendirici losyon sür. Su toplama, ateş ya da titreme varsa doktora git; bebekle her zaman.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonnenbrand
+
+1992 Hafta sonu çantasına ne koyarım?
+~ hafta sonu kaçamağı | iki gecelik çanta | sırt çantası hazırlamak
+= İki tişört, bir yedek pantolon, bir gün fazlası çamaşır, pijama, diş fırçası, şarj aleti, kimlik, ilaçlar ve hafif bir yağmurluk. Hepsi bir sırt çantasına sığar.
+> Çantayı hazırla | l1
+# Tipp

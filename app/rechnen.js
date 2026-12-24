@@ -314,6 +314,46 @@
       per: { reis: "de arroz seco como acompanhamento", nudeln: "de massa seca como prato principal", spaghetti: "de esparguete seco como prato principal", kartoffeln: "de batatas como acompanhamento", fleisch: "de carne sem osso", grillfleisch: "de carne", gemuse: "de legumes como acompanhamento", nudelsalat: "de salada de massa", kartoffelsalat: "de salada de batata", blattsalat: "de salada verde como acompanhamento", suppe: "de sopa como prato principal" },
       spoon: { zucker: "de açúcar", mehl: "de farinha", butter: "de manteiga", ol: "de óleo", salz: "de sal" },
       to: " a ", kilo: " quilos", gram: " gramas", litre: " litros", ml: " ml", coin: ["Cara!", "Coroa!"], dieT: "Saiu o {n}.", randT: "Escolho o {n}."
+    },
+    tr: {
+      dec: ",", loc: "tr-TR", and: " ", is: "{a}, {b} eder.", is1: "{a}, {b} eder.", about: "yaklaşık ", equals: "Sonuç: {b}.",
+      num: { sifir: 0, iki: 2, uc: 3, dort: 4, bes: 5, alti: 6, yedi: 7, sekiz: 8, dokuz: 9, on: 10, yirmi: 20, otuz: 30, kirk: 40, elli: 50, altmis: 60, yuz: 100, bin: 1000, yarim: 0.5, ceyrek: 0.25, duzine: 12 },
+      cur: [["euro(?:nun|yu|ya|dan|da)?|avro|eur|€", "{b} euro"], ["(?:turk )?lira(?:nin|yi|ya|dan|da|si)?|tl|₺", "{b} lira"], ["dolar(?:in|i|a|dan|da)?|usd|\\$", "{b} dolar"]],
+      rx: [[/'[a-z]+/g, ""], [/(\d)(?:nin|nun|in|un|si|su|ye|ya|yi|yu|i|u|e|a|den|dan|ten|tan|de|da|te|ta)(?= |$)/g, "$1"], [/(^| )on iki(?= |$)/g, "$112"], [/(^| )on bes(?= |$)/g, "$115"], [/(^| )on(?= (?:bir|uc|dort|alti|yedi|sekiz|dokuz)( |$))/g, "$1§"],
+        [/^(?:bana )?(\d+) kisi\S*(?: icin)? (\d\S*) (\S+) (\S+)(?: ise| varsa| gerekiyorsa| lazimsa)? (\d+) kisi\S*(?: icin)? (?:ne kadar|kac \S+)(?: \S+)?$/, "$2 $3 $4 fur $1 personen wie viel fur $5"],
+        [/^(\d+) kisi\S*(?: icin)? (?:ne kadar|kac (?:gram|kilo)|kac) (.+?)(?: (?:gerek\S*|lazim|koy\S*|pisir\S*|olur|hazirla\S*|al\S*|yeter))*$/, "wie viel $2 fur $1 personen"], [/^(?:ne kadar|kac (?:gram|kilo)|kac) (.+?)(?: (?:gerek\S*|lazim))? (\d+) kisi\S*(?: icin)?(?: \S+)?$/, "wie viel $1 fur $2 personen"],
+        [/(?:%|yuzde) ?(\d+(?:,\d+)?)/, "$1 prozent"], [/^(\d\S*) (\d\S*) (?:un |in |nin )?yuzde (?:kaci|kac|kacidir|kactir)$/, "wie viel prozent sind $1 von $2"],
+        [/^(.*\d.*?) (?:kac eder|kac yapar|kac ediyor|kac olur|ne eder|ne yapar|ne kadar eder|ne kadar yapar|ne kadar|kactir|kac|nedir)$/, "wie viel ist $1"],
+        [/^(wie viel ist )?(\d\S*(?: (?:euro\S*|lira\S*|tl|dolar\S*))?) (\d\S*) prozent$/, "$3 prozent von $2"], [/^(wie viel ist )?(\d\S*(?: (?:euro\S*|lira\S*|tl|dolar\S*))?)(?: icin| uzerinden)? (\d\S*) prozent (?:indirim\S*|indirimli)(?: \S+)?$/, "$3 prozent rabatt auf $2"], [/^(\d\S*) prozent (?:indirim\S*) (\d\S*(?: (?:euro\S*|lira\S*|tl|dolar\S*))?)$/, "$1 prozent rabatt auf $2"],
+        [/^(wie viel ist )?(\d\S*) (?:sayisinin )?karekok\S*$/, "wurzel aus $2"], [/^karekok (\d\S*)$/, "wurzel aus $1"], [/^(wie viel ist )?(\d\S*) karesi$/, "wie viel ist $2 zum quadrat"], [/^(wie viel ist )?(\d\S*) kupu$/, "wie viel ist $2 hoch 3"],
+        [/^(\d\S*(?: (?:euro\S*|lira\S*|tl|dolar\S*))?) (\d+) (?:bol|bolersek|bolersem|bolunce|bolunurse)$/, "$1 durch $2"], [/^(wie viel ist )?(\d\S*) (?:ile|ve) (\d\S*) (?:toplami|toplam)$/, "wie viel ist $2 plus $3"], [/^(\d\S*) (\d\S*) (?:cikar|cikarsa|cikarirsam|cikarsam)(?: .*)?$/, "$1 minus $2"],
+        [/^(\d+) (?:ile|ve|den|dan) (\d+) aras\S* (?:rastgele )?(?:bir )?(?:rastgele )?(?:sayi|rakam)(?: \S+)?$/, "zahl zwischen $1 und $2"],
+        [/^(\d\S*) (yemek kasigi|cay kasigi) (\S+) kac gram(?:dir| eder| yapar| gelir)?$/, "$1 $2 $3 in gramm"], [/^(\d+) km\S* (\d\S*) (?:l|litre)(?: yak\S*)?$/, "$2 l auf $1 km"],
+        [/^peki (?:ya )?kac (\S+)(?: eder| yapar)?$/, "und in $1"], [/^peki (?:ya )?(\d+) kisi\S*(?: icin)?$/, "und fur $1 personen"], [/^peki (?:ya )?(\d+) prozent$/, "und $1 prozent"]],
+      tr: {
+        kac: "wie viel", "kac tane": "wie viel", "ne kadar": "wie viel", eder: "macht", yapar: "macht", olur: "macht", ediyor: "macht", var: "", olarak: "", cevir: "", "cevir misin": "", cevirir: "", hesapla: "", "hesaplar misin": "", lutfen: "", bana: "", yaklasik: "", tam: "", ise: "",
+        bir: "ein", "bir bucuk": "1.5", ve: "und", ile: "und", sonra: "dann",
+        kere: "mal", carpi: "mal", kez: "mal", defa: "mal", bolu: "durch", arti: "plus", eksi: "minus", uzeri: "hoch",
+        indirim: "rabatt",
+        kisi: "personen", kisiye: "personen", misafir: "gaste",
+        pirinc: "reis", pilav: "reis", "pilavlik pirinc": "reis", makarna: "nudeln", spagetti: "spaghetti", patates: "kartoffeln", et: "fleisch", "mangal eti": "grillfleisch", "mangalda et": "grillfleisch", "izgara eti": "grillfleisch", "mangal icin et": "grillfleisch", sebze: "gemuse", "makarna salatasi": "nudelsalat", "patates salatasi": "kartoffelsalat", salata: "blattsalat", corba: "suppe",
+        seker: "zucker", un: "mehl", tereyagi: "butter", yag: "ol", zeytinyagi: "ol", "sivi yag": "ol", tuz: "salz",
+        "yazi mi tura mi": "kopf oder zahl", "yazi tura": "kopf oder zahl", "yazi tura at": "kopf oder zahl", "yazi tura atar misin": "kopf oder zahl", "para at": "wirf eine munze", "zar at": "wurfel", "bir zar at": "wurfel", "zar atar misin": "wurfel", zar: "wurfel", sayi: "zahl"
+      },
+      un: {
+        mm: ["milimetre", "milimetre", "mm|milimetre(?:ye|dir)?"], cm: ["santimetre", "santimetre", "cm|santim(?:etre)?(?:ye|dir)?"], m: ["metre", "metre", "m|metre(?:ye|dir)?"], km: ["kilometre", "kilometre", "km|kilometre(?:ye|dir)?"], zoll: ["inç", "inç", "inc(?:i|tir)?|inch"], fuss: ["fit", "fit", "fit|feet|ft|ayak"], yard: ["yarda", "yarda", "yarda|yard"], meile: ["mil", "mil", "mil(?:i|e|dir)?"], seemeile: ["deniz mili", "deniz mili", "deniz mili(?:ni)?"],
+        mg: ["miligram", "miligram", "mg|miligram"], g: ["gram", "gram", "g|gr|gram(?:a|dir)?"], kg: ["kilo", "kilo", "kg|kilo(?:gram)?(?:yu|ya|dur)?"], tonne: ["ton", "ton", "ton(?:u|a|dur)?"], lbs: ["libre", "libre", "libre|pound|lbs?"], unze: ["ons", "ons", "ons|oz"],
+        ml: ["mililitre", "mililitre", "ml|mililitre(?:ye|dir)?"], cl: ["santilitre", "santilitre", "cl|santilitre"], dl: ["desilitre", "desilitre", "dl|desilitre"], l: ["litre", "litre", "l|lt|litre(?:ye|dir)?"], m3: ["metreküp", "metreküp", "m3|metrekup"], el: ["yemek kaşığı", "yemek kaşığı", "yemek kasigi"], tl: ["çay kaşığı", "çay kaşığı", "cay kasigi"], gallone: ["galon (ABD)", "galon (ABD)", "galon(?:u|dur)?"],
+        m2: ["metrekare", "metrekare", "m2|metrekare"], ha: ["hektar", "hektar", "ha|hektar"], km2: ["kilometrekare", "kilometrekare", "km2|kilometrekare"],
+        sekunde: ["saniye", "saniye", "sn|saniye(?:dir)?"], minute: ["dakika", "dakika", "dk|dakika(?:yi|dir)?"], stunde: ["saat", "saat", "saat(?:i|e|tir)?"], tag: ["gün", "gün", "gun(?:e|dur)?"], woche: ["hafta", "hafta", "hafta(?:dir)?"], monat: ["ay", "ay", "ay(?:dir)?"], jahr: ["yıl", "yıl", "yil(?:dir)?|sene"],
+        mb: ["megabayt", "megabayt", "mb|megabayt|megabyte"], gb: ["gigabayt", "gigabayt", "gb|gigabayt|gigabyte"], tb: ["terabayt", "terabayt", "tb|terabayt|terabyte"], "km h": ["km/sa", "km/sa", "km h|kmh|km/h|km/sa|km/s"], mph: ["mil/saat", "mil/saat", "mph"], "m s": ["metre/saniye", "metre/saniye", "m/s|m/sn"],
+        kcal: ["kalori", "kalori", "kcal|kalori(?:dir)?"], kj: ["kilojul", "kilojul", "kj|kilojul"], kw: ["kilovat", "kilovat", "kw|kilovat|kilowatt"], ps: ["beygir", "beygir", "hp|beygir|beygir gucu"], "grad celsius": ["santigrat derece", "santigrat derece", "(?:derece |grad )?(?:celsius|santigrat|selsiyus|c)|santigrat derece"], "grad fahrenheit": ["fahrenhayt", "fahrenhayt", "(?:derece |grad )?(?:fahrenheit|fahrenhayt|f)"]
+      },
+      rootT: "{a} sayısının karekökü {b}.", pctOf: "{a} üzerinden yüzde {p}: {b}.", pctUp: "{a} artı yüzde {p}: {b}.", pctDown: "{a} eksi yüzde {p}: {b}. Kazancın {c}.", pctIs: "{b} üzerinden {a}: yüzde {p}.",
+      perT: "{n} kişi için yaklaşık {a}.", scale: "{n} kişi için {a} gerekir.", ofT: "", spoonT: "{a}, yaklaşık {b} gram gelir.", fuel: "100 kilometrede yaklaşık {a} litre eder.",
+      per: { reis: "kuru pirinç, yan yemek olarak", nudeln: "kuru makarna, ana yemek olarak", spaghetti: "kuru spagetti, ana yemek olarak", kartoffeln: "patates, yan yemek olarak", fleisch: "kemiksiz et", grillfleisch: "et", gemuse: "sebze, yan yemek olarak", nudelsalat: "makarna salatası", kartoffelsalat: "patates salatası", blattsalat: "yeşil salata, yan yemek olarak", suppe: "çorba, ana yemek olarak" },
+      spoon: { zucker: "şeker", mehl: "un", butter: "tereyağı", ol: "yağ", salz: "tuz" },
+      to: " ila ", kilo: " kilo", gram: " gram", litre: " litre", ml: " mililitre", coin: ["Yazı!", "Tura!"], dieT: "{n} geldi.", randT: "{n} diyorum."
     }
   };
   Object.keys(MORE).forEach(function (l) {

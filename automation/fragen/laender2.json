@@ -1406,5 +1406,173 @@ null
 "Suíça: a moeda"
 ]
 ]
+},
+"tr": {
+"adapter": "{c} için adaptör lazım mı?",
+"alle": [
+"{c} başkenti neresi?",
+"{c} para birimi",
+"{c} ülke kodu",
+"{c} nüfusu kaç?",
+"{c} yüzölçümü",
+"{c} resmî dili ne?",
+"{c} acil durum numarası",
+"{c} trafik soldan mı akıyor?",
+"{c} nerede?",
+"{c} için adaptör lazım mı?",
+"{c} AB üyesi mi?"
+],
+"t": [
+[
+"Türkiye'nin başkenti neresi?",
+"Türkiye: başkent Ankara."
+],
+[
+"Almanya'nın başkenti",
+"Almanya: başkent Berlin."
+],
+[
+"Viyana hangi ülkenin başkenti?",
+"Viyana şu ülkenin başkenti: Avusturya."
+],
+[
+"Madrid nerede?",
+"Madrid şu ülkenin başkenti"
+],
+[
+"İsviçre'nin para birimi ne?",
+"İsviçre: para birimi"
+],
+[
+"Hırvatistan'da euro geçiyor mu?",
+"Hırvatistan: ödemeler euro ile yapılır."
+],
+[
+"Yunanistan'ın telefon kodu kaç?",
+"Yunanistan: ülke kodu +30 ya da 0030."
+],
+[
+"+43 hangi ülkenin kodu?",
+"+43 kodu şu ülkenin: Avusturya."
+],
+[
+"İtalya'nın nüfusu kaç?",
+"İtalya: nüfusu yaklaşık 59 milyon."
+],
+[
+"Türkiye ne kadar büyük?",
+"Türkiye: yüzölçümü yaklaşık"
+],
+[
+"Brezilya'da hangi dil konuşulur?",
+"Brezilya: resmî dil Portekizce."
+],
+[
+"Amerika'da acil durum numarası",
+"Amerika Birleşik Devletleri: acil durum numarası 911."
+],
+[
+"İngiltere'de trafik soldan mı akıyor?",
+"Birleşik Krallık: trafik soldan akar."
+],
+[
+"Tayland için adaptör lazım mı?",
+"Tayland: Avrupa"
+],
+[
+"İsviçre AB'de mi?",
+"Hayır, AB üyesi değil"
+],
+[
+"Hırvatistan AB üyesi mi?",
+"Evet, AB üyesi"
+],
+[
+"Kenya nerede?",
+"Kenya: Afrika'daki bir ülke."
+],
+[
+"Dünyanın en büyük ülkesi hangisi?",
+"Dünyadaki en büyük ülke: Rusya"
+],
+[
+"Afrika'nın en büyük ülkesi",
+"Afrika'daki en büyük ülke: Cezayir"
+],
+[
+"En kalabalık ülke hangisi?",
+"Dünyadaki en kalabalık ülke: Hindistan"
+],
+[
+"Dünyada kaç ülke var?",
+"Birleşmiş Milletler"
+],
+[
+"AB'de kaç ülke var?",
+"AB'nin 27"
+],
+[
+"İspanya'ya ne zaman uçuyorum?",
+null
+],
+[
+"İtalya'da hava nasıl?",
+null
+],
+[
+"Japonya'da saat kaç?",
+null
+],
+[
+"İspanya'ya uçak bileti ne kadar?",
+null
+],
+[
+"Türkiye için pasaport lazım mı?",
+null
+],
+[
+"Pasaportum nerede?",
+null
+],
+[
+"Bahçem ne kadar büyük?",
+null
+],
+[
+"Paris'teki otelim nerede?",
+null
+],
+[
+"İspanya'da ne kadar para harcarım?",
+null
+],
+[
+"Peki İtalya?",
+null
+],
+[
+"Makas nerede?",
+null
+]
+],
+"f": [
+[
+"İspanya'nın başkenti",
+"İspanya"
+],
+[
+"Peki İtalya?",
+"İtalya: başkent Roma."
+],
+[
+"Peki para birimi?",
+"İtalya: ödemeler euro ile yapılır."
+],
+[
+"Peki İsviçre?",
+"İsviçre: para birimi"
+]
+]
 }
 }

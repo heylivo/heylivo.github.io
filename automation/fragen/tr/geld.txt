@@ -1,0 +1,119 @@
+98 Acil durum için ne kadar para ayırmalıyım?
+~ kenarda ne kadar para olmalı | acil durum parası | yedek akçe | birikim ne kadar olmalı
+= Genelde 2-3 aylık maaş önerilir. İstediğin an çekebileceğin bir yerde dursun.
+> Acil durum parasını artır | m1
+# t3n, nach Verbraucherzentrale | https://t3n.de/news/notgroschen-sparen-geld-krisenfall-1636456/
+
+99 Banka hareketlerini ne sıklıkla kontrol etmeliyim?
+~ hesap hareketleri | hesap özetine bakmak | hesabımdan bilmediğim para çekildi
+= En az ayda bir. Senin olmayan bir çekim varsa hemen bankana haber ver.
+> Hesabı kontrol et | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/falsche-kontoabbuchungen-wo-geld-unbemerkt-verloren-geht-33087
+
+100 Kullanmadığım abonelikleri nasıl bulurum?
+~ gereksiz abonelikler | abonelikten çıkmak | hesabımdan her ay para gidiyor
+= Son 12 ayın çekimlerine bak ve bütün abonelikleri yaz. Kullanmadıklarını iptal et.
+> Abonelikleri gözden geçir | m6
+# Tipp
+
+101 Elektrik şirketini ne zaman karşılaştırmalıyım?
+~ elektrik tarifesi değiştirmek | daha ucuz elektrik | elektrik sağlayıcısı
+= Yılda bir kez, en iyisi fiyat garantisi ya da sözleşme süresi bitmeden.
+> Elektrik tarifesini karşılaştır | m12
+# Finanztip | https://www.finanztip.de/stromanbieter-wechseln/
+
+102 Harcamalarımı yazmaya nasıl başlarım?
+~ bütçe tutmak | gider defteri | param nereye gidiyor | aylık bütçe
+= Bir ay boyunca bütün harcamaları yaz ve gruplara ayır. Böylece nereden kısabileceğini görürsün.
+> Harcamaları gözden geçir | m1
+# Tipp
+
+192 En iyi nasıl para biriktiririm?
+~ para biriktirmek | tasarruf yapmak | param kalmıyor | birikim yapmak istiyorum
+= Maaştan hemen sonra birikim hesabına otomatik havale kur. Ortada olmayan para harcanmaz.
+> Birikime bak | m6
+# Finanztip | https://www.finanztip.de/daily/wie-viel-solltest-du-sparen-die-50-30-20-regel/
+
+193 Maaşın ne kadarı biriktirilmeli?
+~ yüzde kaç biriktirmeli | 50 30 20 kuralı | her ay ne kadar kenara koymalı
+= Bilinen bir kural: yüzde 50 sabit giderler, 30 istekler, 20 birikim. Daha azıyla da rahatça başla.
+> Birikimi aktar | m1
+# Sparkasse | https://www.sparkasse.de/pk/ratgeber/finanzplanung/finanzen-und-haushalt/50-30-20-regel.html
+
+194 Eksi hesaptan nasıl çıkarım?
+~ hesabım ekside | kredili hesap | borçtan kurtulmak | borçlarım var
+= Eksi hesap pahalıdır. Bankandan daha ucuz bir kredi sor ve sabit tutarlarla öde. Ücretsiz borç danışmanları var.
+> Borç danışmanını ara | i7
+# Finanztip | https://www.finanztip.de/girokonto/dispo-ueberzogen-umschulden
+
+195 Ödeme ihtarı gelirse ne yapmalıyım?
+~ ihtarname | faturayı ödemeyi unuttum | ödeme hatırlatması | icra mektubu geldi
+= Önce doğru mu ve ödenmiş mi bak. Doğruysa hemen öde, değilse yazılı cevap ver. Almanya'da mahkemeden ödeme emri gelirse yalnızca 14 günün var.
+> İhtarı hallet | i1
+# Verbraucherzentrale Niedersachsen | https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/unterschied-zwischen-mahnung-und-mahnbescheid-119842
+
+198 Vergi beyannamesi için hangi belgeler gerekir?
+~ vergi için evrak | vergi iadesi belgeleri | vergi beyanı hazırlamak | vergi beyannamesi hazırlamak
+= Maaş belgesi, sigortalar, bağışlar, evdeki usta işleri, işe gidiş yolu ve iş malzemesi. Hepsini yıl boyu bir dosyada topla.
+> Vergi belgelerini düzenle | m3
+# Finanztip | https://www.finanztip.de/steuererklaerung/
+
+199 Bankamı nasıl değiştiririm?
+~ başka bankaya geçmek | yeni banka hesabı | hesap taşımak
+= Önce yeni hesabı aç. AB'deki bankalar düzenli ödemelerini taşımana yardım etmek zorunda.
+> Eski hesabı kontrol et ve kapat | i60
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/banken-muessen-beim-kontowechsel-helfen-13051
+
+200 Nasıl elektrik tasarrufu yaparım?
+~ elektrik faturası yüksek | daha az elektrik harcamak | elektrikten kısmak
+= Buzdolabını 7 dereceye ayarla, 30 derecede yıka ve cihazları bekletmede bırakmak yerine tamamen kapat.
+> Sayacı oku | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/strom-sparen-im-haushalt-einfache-tipps-10734
+
+201 Elektrik sayacını ne zaman okumalıyım?
+~ sayaç okumak | sayaç numarasını bildirmek | elektrik saati
+= Şirket isteyince; ayrıca taşınınca, şirket ya da fiyat değişince. Rakamın fotoğrafını çek.
+> Sayacı oku | m12
+# Finanztip | https://www.finanztip.de/stromzaehler/stromzaehler-ablesen/
+
+204 Oltalama e-postasını nasıl anlarım?
+~ sahte mail | dolandırıcı mesajı | bankadan şüpheli mesaj | phishing nedir | bankadan garip mesaj geldi | sahte banka mesajı | bankadan şüpheli sms
+= Acele ettirir ve bilgi ya da tıklama ister. Hiçbir şeye tıklama, bankanı bildiğin numaradan ara.
+> Şifreleri kontrol et | m6
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Spam-Phishing-Co/Passwortdiebstahl-durch-Phishing/Wie-erkenne-ich-Phishing-in-E-Mails-und-auf-Webseiten/wie-erkenne-ich-phishing-in-e-mails-und-auf-webseiten_node.html
+
+205 Market alışverişinde neye dikkat edilir?
+~ markette tasarruf | kilo fiyatı | alışveriş listesi | markete aç gitmek
+= Liste yaz, aç gitme ve kilo fiyatını karşılaştır. Etikette küçük yazar.
+> Alışveriş listesini yaz | d7
+# Tipp
+
+1632 Restoran rezervasyonuna gitmesem olur mu?
+~ rezervasyona gitmemek | ayırttığım masaya gidemiyorum | restoran rezervasyon iptali
+= Olabildiğince erken iptal etmek daha iyi. Bazı restoranlar habersiz gelmeyenden ücret alır ve bunu rezervasyonda yazar.
+> Rezervasyonu iptal et | l1
+# Tipp
+
+1968 Büyük bir alışverişi nasıl planlarım?
+~ pahalı bir şey almak | almalı mıyım almamalı mıyım | düşünmeden alışveriş | gereksiz alışveriş
+= Önce bekle: küçük şeylerde bir gün, büyüklerde bir ay. Ne kadar kullanacağını ve kullanım başına kaça geldiğini düşün. Sonra üç fiyat karşılaştır.
+> Alışverişi yeniden düşün | i7
+# Tipp
+
+1969 Market alışverişinden nasıl tasarruf ederim?
+~ ucuz alışveriş | yemek masrafını azaltmak | gıda çok pahalı | market masrafı
+= Haftanın yemeklerini planla, liste yap ve aç gitme. Kilo fiyatını karşılaştır, market markalarını seç. Almanya'da yalnız yaşayan birçok kişiye ayda yaklaşık 200-300 euro yeter.
+> Haftalık alışverişi planla | d7
+# Tipp
+
+1971 Taksitle ödeme nasıl çalışır?
+~ taksit yapmak | taksitli alışveriş | faiz oranı | sonra öde
+= Fiyatı parça parça ödersin, çoğu zaman faizle. Yıllık toplam faiz oranına bak, her şey onun içindedir. Çok sayıda küçük taksit kolay karışır, her birini kaydet.
+> Taksiti öde | m1
+# Tipp
+
+1972 Saat ücretimi nasıl hesaplarım?
+~ saatte ne kadar kazanıyorum | maaştan saat ücreti | saatlik ücret hesabı
+= Aylık maaş çarpı 3, bölü 13, bölü haftalık saat. 40 saatte 3.000 euro yaklaşık 17,30 euro eder. Haftada 40 saat, ayda yaklaşık 173 saattir.
+> -
+# Tipp
