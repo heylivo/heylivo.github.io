@@ -1,0 +1,1163 @@
+50 A quantos graus se lavam as toalhas?
+~ lavar toalhas | temperatura para toalhas
+= A 60 graus. Veja antes a etiqueta.
+> Lavar as toalhas | d7
+# Tipp
+
+51 De quanto em quanto tempo se trocam os lençóis?
+~ mudar a roupa da cama | lençóis limpos | lavar os lençóis
+= Mais ou menos de duas em duas semanas. Se transpira muito ou tem alergias, melhor todas as semanas.
+> Trocar os lençóis | d14
+# Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
+
+52 Como tiro nódoas de vinho tinto?
+~ entornei vinho | nódoa de vinho na toalha | vinho na camisa | mancha de vinho
+= Seque logo a nódoa com toques, sem esfregar. Depois passe por água fria e lave depressa.
+> Ver a nódoa | i2
+# Tipp
+
+53 Como tiro o calcário do jarro elétrico?
+~ descalcificar o jarro elétrico | calcário na chaleira | manchas brancas na chaleira
+= Encha-o com água e um pouco de ácido cítrico e deixe atuar a frio. Depois passe bem por água e ferva uma vez água limpa.
+> Tirar o calcário do jarro | m2
+# EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
+
+54 Como arejo bem a casa?
+~ arejar | abrir as janelas no inverno | ar pesado em casa
+= Abra as janelas de par em par várias vezes por dia, em vez de as deixar entreabertas. No inverno bastam uns 5 minutos.
+> Arejar | d1
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
+
+55 Que humidade é boa em casa?
+~ humidade do ar | casa muito húmida | ar seco demais
+= Entre 40 e 60 por cento. No inverno melhor menos de 50 por cento, para não aparecer bolor.
+> Medir a humidade | m1
+# Öko-Test, nach Umweltbundesamt | https://www.oekotest.de/bauen-wohnen/optimal-lueften-im-winter-so-hoch-sollte-die-luftfeuchtigkeit-in-raeumen-sein_11709_1.html
+
+56 Que temperatura é boa em casa?
+~ graus na sala | temperatura do quarto | a quanto ponho o aquecimento
+= Na sala uns 20 graus, no quarto pelo menos 16 graus.
+> Ajustar o aquecimento | y10-01
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
+
+58 De quanto em quanto tempo se limpa o filtro do exaustor?
+~ limpar o exaustor | filtro de gordura | exaustor cheio de gordura
+= Um filtro de metal, mais ou menos uma vez por mês. Muitos cabem na máquina de lavar loiça.
+> Limpar o filtro do exaustor | m1
+# Tipp
+
+59 De quanto em quanto tempo se troca o colchão?
+~ colchão velho | quanto dura um colchão | comprar um colchão novo
+= Mais ou menos a cada 8 a 10 anos.
+> Ver o colchão | m12
+# Tipp
+
+83 De quanto em quanto tempo se limpa a máquina de lavar roupa?
+~ limpar a máquina de lavar | a máquina de lavar cheira mal | bolor na borracha da máquina
+= Mais ou menos uma vez por mês. Lave roupa branca a 60 graus com detergente em pó. Seque a borracha, deixe a porta aberta e limpe o filtro.
+> Limpar a máquina de lavar | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
+
+84 De quanto em quanto tempo se limpa o frigorífico?
+~ limpar o frigorífico | frigorífico sujo
+= Passe-lhe um pano mais ou menos a cada 4 semanas. Basta água morna com um pouco de detergente da loiça.
+> Limpar o frigorífico | m1
+# Tipp
+
+85 De quanto em quanto tempo se limpam as janelas?
+~ limpar os vidros | janelas sujas
+= Costuma bastar duas a quatro vezes por ano. Não as limpe em pleno sol, ficam marcas.
+> Limpar as janelas | m3
+# Tipp
+
+86 Quando se purgam os radiadores?
+~ purgar o aquecimento | o radiador faz barulho | ar nos radiadores | o aquecimento gorgoleja
+= Quando fazem barulho de água ou continuam frios em cima. Veja-o de preferência em outubro e confira depois a pressão da caldeira.
+> Purgar os radiadores | y10-01
+# ADAC | https://www.adac.de/rund-ums-haus/energie/spartipps/heizung-entlueften/
+
+87 De quanto em quanto tempo se troca a esponja da loiça?
+~ esponja de cozinha | esponja que cheira mal
+= Mais ou menos todas as semanas. Deixe-a secar bem depois de lavar a loiça.
+> Trocar a esponja | d7
+# Tipp
+
+151 De quanto em quanto tempo se limpa a máquina de lavar loiça?
+~ limpar a máquina da loiça | a máquina da loiça cheira mal
+= Passe o filtro por água mais ou menos todas as semanas. Uma vez por mês ponha-a a trabalhar vazia com produto de limpeza e a temperatura alta.
+> Limpar a máquina da loiça | m1
+# Tipp
+
+152 De quanto em quanto tempo se limpa a casa de banho?
+~ limpar a casa de banho | lavar a sanita e o lavatório
+= Uma vez por semana é um bom ritmo. A sanita e o lavatório, também mais vezes.
+> Limpar a casa de banho | d7
+# Tipp
+
+153 De quanto em quanto tempo se aspira?
+~ aspirar a casa | passar o aspirador
+= Mais ou menos uma ou duas vezes por semana. Com animais ou alergia, melhor mais.
+> Aspirar | d7
+# Tipp
+
+154 De quanto em quanto tempo se lavam os cortinados?
+~ cortinados sujos | lavar cortinas
+= Mais ou menos uma ou duas vezes por ano. Na cozinha ou com fumadores, mais vezes.
+> Lavar os cortinados | m6
+# Tipp
+
+155 De quanto em quanto tempo se lavam almofadas e edredões?
+~ lavar a almofada | lavar o edredão | almofada amarela
+= As almofadas, duas ou três vezes por ano, os edredões mais ou menos uma vez. Veja antes a etiqueta.
+> Lavar almofadas e edredões | m6
+# Tipp
+
+156 Como tiro o calcário da máquina de café?
+~ descalcificar a máquina de café | limpar a cafeteira | o café sai devagar
+= Use o produto que o fabricante recomenda e passe bem por água depois. Conforme a água, a cada um a três meses.
+> Tirar o calcário da máquina de café | m2
+# Tipp
+
+157 Como tiro nódoas de café?
+~ entornei o café | café na camisa
+= Passe logo por água fria e seque com toques. Depois ponha um pouco de sabão de fel, espere um momento e lave.
+> Rever a nódoa | i1
+# Tipp
+
+158 Como tiro nódoas de gordura?
+~ nódoa de óleo na camisola | gordura nas calças | azeite na roupa | caiu-me óleo nas calças | caiu-me azeite nas calças | manchei-me com azeite
+= Ponha um pouco de detergente da loiça na nódoa, deixe atuar um momento e lave.
+> Rever a nódoa | i1
+# Tipp
+
+159 Como tiro nódoas de sangue?
+~ sangue no lençol | sangue na roupa
+= Use só água fria, porque a quente fixa a nódoa. Depois sabão de fel e lavar.
+> Rever a nódoa | i1
+# weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
+
+160 Como tiro o bolor da casa de banho?
+~ bolor na parede | manchas pretas no duche | fungos no teto da casa de banho
+= As zonas pequenas, com álcool de 70 a 80 por cento, a arejar, sem chamas e sem fumar. Se for mais de meio metro quadrado ou tiver alergias, chame profissionais.
+> Ver se há bolor na casa de banho | m1
+# Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
+
+161 De quanto em quanto tempo se limpa o tapete?
+~ limpar a alcatifa | tapete sujo
+= Aspire-o mais ou menos uma vez por semana e limpe-o a fundo uma vez por ano.
+> Limpar o tapete | m12
+# Tipp
+
+162 Como desentupo um cano?
+~ lava-loiça entupido | a água não desce | duche entupido | cano entupido | o duche não escoa | o ralo do duche está entupido | a água do lavatório não desce | o cano está entupido
+= Experimente primeiro com um desentupidor e limpe o sifão. Se não ajudar, chame um canalizador.
+> Limpar o ralo | m3
+# Tipp
+
+163 De quanto em quanto tempo se faz a revisão do aquecimento?
+~ revisão da caldeira | manutenção do aquecimento
+= Em geral uma vez por ano, de preferência no verão, antes da época do frio.
+> Rever o aquecimento | m12
+# co2online | https://www.co2online.de/energie-sparen/heizenergie-sparen/heizkosten-sparen/heizungswartung/
+
+164 Quando se fazem as limpezas da primavera?
+~ limpeza a fundo da casa | limpeza geral
+= Muitos fazem-nas em março ou abril. Vá divisão a divisão e aproveite para deitar coisas fora.
+> Limpezas da primavera | y03-20
+# Tipp
+
+376 Como tiro uma pastilha elástica da roupa?
+~ chiclete colada nas calças | pastilha no tecido
+= Meta a peça mais ou menos uma hora no congelador. A pastilha fica dura e pode raspá-la.
+> Rever a nódoa | i1
+# Tipp
+
+377 Como tiro nódoas de relva?
+~ verde da relva nas calças | manchas de relva na roupa
+= Esfregue-as com sabão de fel, deixe atuar um momento e lave como sempre.
+> Rever a nódoa | i1
+# Tipp
+
+378 Como tiro tinta de esferográfica da roupa?
+~ nódoa de caneta | tinta na camisa
+= Dê toques com um pouco de álcool e ponha um pano por baixo. Depois lave, e só a seque quando a nódoa tiver saído.
+> Rever a nódoa | i1
+# Tipp
+
+379 Como tiro nódoas de tomate?
+~ ketchup na camisola | molho de tomate na roupa
+= Passe logo por água fria, ponha um pouco de detergente da loiça ou sabão de fel e lave. O sol costuma clarear o que ficar.
+> Rever a nódoa | i1
+# Tipp
+
+380 Como tiro nódoas de suor?
+~ manchas nas axilas | suor na camisa | camisa amarela nas axilas
+= Deixe a zona em água com um pouco de ácido cítrico ou vinagre e lave depois. Com roupa de cor, experimente antes num sítio escondido.
+> Rever a nódoa | i1
+# Tipp
+
+381 Como tiro cera da toalha de mesa?
+~ cera de vela no tecido | vela derramada
+= Deixe endurecer e raspe com cuidado. Ponha por cima papel absorvente e passe a ferro morno, o papel recolhe o resto.
+> Rever a nódoa | i1
+# Tipp
+
+382 A quantos graus se lava a roupa normal?
+~ temperatura da máquina de lavar | lavar a 30 ou 40 | programa da máquina
+= Quase sempre bastam 30 a 40 graus. Toalhas e lençóis, melhor a 60 graus.
+> Lavar a roupa | d7
+# Tipp
+
+383 Como se lava a lã?
+~ lavar uma camisola de lã | camisola na máquina
+= A frio ou até 30 graus no programa de lã com detergente para lã. Depois não a pendure, seque-a estendida.
+> Lavar a camisola | i7
+# Tipp
+
+384 Como se lava um casaco de penas?
+~ lavar blusão de penas | kispo na máquina
+= A 30 graus em programa delicado com detergente para penas. Na máquina de secar ajudam duas bolas de ténis, para as penas não se colarem.
+> Lavar o casaco | y04-10
+# Tipp
+
+385 De quanto em quanto tempo se lavam as calças de ganga?
+~ lavar os jeans | gangas sujas
+= Muitas vezes basta ao fim de cinco a dez utilizações. Lave-as do avesso a 30 graus, assim a cor dura mais.
+> Lavar as calças de ganga | d14
+# Tipp
+
+386 Como lavo os ténis?
+~ ténis na máquina de lavar | sapatilhas sujas | limpar ténis brancos
+= Os de pano, sem atacadores, num saco de lavagem a 30 graus. O couro só com um pano húmido. Depois secar ao ar, não sobre o radiador.
+> Limpar os ténis | m1
+# Tipp
+
+387 O que ajuda contra sapatos que cheiram mal?
+~ cheiram-me mal os sapatos | ténis malcheirosos | cheiro a pés nos sapatos
+= Deite um pouco de bicarbonato lá dentro, deixe atuar toda a noite e sacuda-os. Não calce todos os dias o mesmo par.
+> Arejar os sapatos | d7
+# Tipp
+
+388 Como tiro o calcário do resguardo do duche?
+~ resguardo do duche com manchas | vidro do duche branco
+= Borrife-o com ácido cítrico diluído, espere um pouco e passe por água. Passe um rodo depois do duche e ficará limpo mais tempo.
+> Limpar o resguardo | d14
+# Tipp
+
+389 Como tiro o calcário do chuveiro?
+~ chuveiro com calcário | sai pouca água do chuveiro
+= Deixe-o algumas horas em água com ácido cítrico ou vinagre e passe bem por água. Costuma bastar a cada dois ou três meses.
+> Tirar o calcário do chuveiro | m3
+# Tipp
+
+390 Como limpo o forno?
+~ forno sujo | gordura queimada no forno
+= Barre com uma pasta de bicarbonato e água, deixe atuar toda a noite e passe um pano húmido. O forno tem de estar frio.
+> Limpar o forno | m3
+# Tipp
+
+391 Como limpo o micro-ondas?
+~ micro-ondas sujo | micro-ondas que cheira mal
+= Aqueça uma taça de água com sumo de limão uns três minutos e deixe a porta fechada um momento. Depois sai tudo com facilidade.
+> Limpar o micro-ondas | d14
+# Tipp
+
+392 Como limpo a placa vitrocerâmica?
+~ placa do fogão queimada | vitrocerâmica suja
+= Deixe arrefecer, tire o queimado com um raspador plano e passe um pouco de detergente da loiça. Nada de produto abrasivo.
+> Limpar a placa | d7
+# Tipp
+
+393 De quanto em quanto tempo se descongela o congelador?
+~ tirar o gelo do congelador | congelador com muito gelo
+= Mais ou menos uma ou duas vezes por ano, ou quando se vir bastante gelo. Com pouco gelo gasta também menos luz.
+> Descongelar o congelador | m6
+# Tipp
+
+394 De quanto em quanto tempo se leva o lixo?
+~ deitar o lixo fora | balde do lixo cheio
+= O normal uma ou duas vezes por semana, o orgânico no verão melhor de dois em dois dias. Os dias da recolha diz-lhos o seu município.
+> Levar o lixo | d7
+# Tipp
+
+395 O que ajuda contra as moscas da fruta?
+~ mosquinhas na cozinha | moscas pequenas na fruta | a cozinha está cheia de mosquinhas | cozinha cheia de mosquinhas
+= Ponha um copo com vinagre, algum sumo e uma gota de detergente da loiça. Guarde a fruta madura e leve o lixo orgânico.
+> Levar o lixo orgânico | d2
+# Tipp
+
+396 O que ajuda contra as traças da roupa?
+~ traças no armário | buracos na camisola
+= Esvazie o armário, aspire-o e lave tudo o que se puder. A lã, uma semana num saco no congelador.
+> Ver se há traças | m1
+# Tipp
+
+397 O que ajuda contra as traças da comida?
+~ bichos na farinha | traças na despensa | gorgulho no arroz
+= Deite fora os alimentos afetados, aspire todas as frestas e limpe os armários. Guarde depois as provisões em frascos ou caixas bem fechadas.
+> Ver a despensa | d14
+# Tipp
+
+398 O que ajuda contra as formigas em casa?
+~ formigas na cozinha | carreiro de formigas
+= Guarde a comida aberta, limpe os caminhos delas com água e vinagre e tape a fresta por onde entram.
+> Ver se há formigas | i7
+# Tipp
+
+399 O que ajuda contra os peixinhos-de-prata?
+~ peixinhos de prata | bichos prateados na casa de banho
+= Mantenha a casa de banho seca, porque gostam de humidade. Areje depois do duche e aspire muitas vezes frestas e cantos.
+> Arejar a casa de banho | d1
+# Tipp
+
+400 Como tiro o mau cheiro do frigorífico?
+~ o frigorífico cheira mal | cheiro no frigorífico
+= Limpe-o com água e vinagre e ponha lá dentro uma tacinha com bicarbonato ou café moído.
+> Limpar o frigorífico | m1
+# Tipp
+
+401 Como passo bem uma camisa a ferro?
+~ passar camisas | passar a ferro sem vincos
+= Primeiro o colarinho, depois punhos e mangas, no fim as costas e as frentes. Um pouco húmida é mais fácil.
+> Passar a ferro | d7
+# Tipp
+
+402 Como dobro um lençol de baixo com elástico?
+~ dobrar o lençol ajustável | lençol com elástico dobrar
+= Meta os quatro cantos uns dentro dos outros, ponha-o plano e dobre para dentro os lados redondos. Depois dobre-o em retângulo.
+> Arrumar o armário da roupa de casa | m3
+# Tipp
+
+403 Como arrumo o roupeiro?
+~ roupa a mais | deitar roupa fora | armário cheio
+= Tire tudo e faça três montes: ficar, dar, arranjar. O que não vestiu num ano quase sempre pode ir.
+> Arrumar o roupeiro | m6
+# Tipp
+
+404 Como mantenho a casa arrumada?
+~ casa desarrumada | manter a ordem | muita desarrumação
+= Arrume dez minutos todos os dias e dê a cada coisa o seu lugar. O que demora menos de dois minutos, faça-o logo.
+> Arrumar dez minutos | d1
+# Tipp
+
+405 Como faço um plano de limpeza?
+~ organizar a limpeza | calendário de limpeza | turnos de limpeza
+= Divida as tarefas: todos os dias a cozinha, todas as semanas casa de banho e chão, todos os meses frigorífico e janelas. Com dias fixos é mais fácil.
+> Limpar | d7
+# Tipp
+
+406 Como limpo as janelas sem marcas?
+~ vidros com marcas | limpar vidros sem riscos
+= Use água morna com uma gota de detergente da loiça, passe um rodo pelo vidro e seque os bordos com um pano.
+> Limpar as janelas | m3
+# Tipp
+
+407 Como limpo as juntas dos azulejos?
+~ juntas pretas | betume sujo
+= Ponha uma pasta de bicarbonato e água, deixe atuar mais ou menos uma hora e escove com uma escova de dentes velha.
+> Limpar as juntas | m3
+# Tipp
+
+408 Como cuido de uma mesa de madeira?
+~ cuidar de móveis de madeira | óleo para madeira
+= Passe-lhe um pano mal húmido e seque depois. As mesas oleadas, oleá-las uma ou duas vezes por ano.
+> Olear a mesa | m6
+# Tipp
+
+409 Como limpo um sofá?
+~ sofá com manchas | limpar os estofos
+= Aspire-o, deite um pouco de bicarbonato e volte a aspirar ao fim de uma hora. As nódoas só com toques, e experimente antes num sítio escondido.
+> Limpar o sofá | m3
+# Tipp
+
+410 Como limpo um colchão?
+~ limpar o colchão | colchão que cheira mal
+= Aspire-o, deite bicarbonato, deixe atuar algumas horas e aspire outra vez. Depois areje-o bem e vire-o.
+> Limpar o colchão | m6
+# Tipp
+
+411 Como limpo a prata?
+~ talheres de prata pretos | prata escura | polir prata
+= Ponha-a em água quente com papel de alumínio e uma colher de sopa de sal, em poucos minutos volta a brilhar. Não com joias com pedras ou pérolas.
+> Limpar a prata | m6
+# Tipp
+
+412 Como penduro um quadro direito?
+~ pendurar um quadro | altura dos quadros
+= O centro fica bem à altura dos olhos, a uns 1,50 metros. Antes de furar, veja com um detetor se há cabos ou canos.
+> Pendurar o quadro | i7
+# Tipp
+
+413 Onde fecho a torneira geral da água?
+~ cortar a água | cano rebentado | sai água da parede | rebentou um cano
+= Quase sempre está na cave junto ao contador, em apartamentos muitas vezes na casa de banho ou na cozinha. Se rebentar um cano, feche-a logo e ligue ao administrador.
+> Procurar a torneira da água | m12
+# Tipp
+
+414 O que faço se faltar a luz?
+~ apagão | não há luz em casa | falha de luz | fiquei sem luz | corte de eletricidade | faltou a luz
+= Veja primeiro o quadro elétrico e se os vizinhos têm luz. Se a rua toda estiver às escuras, ligue para a companhia de eletricidade.
+> Ver a lanterna | m6
+# Tipp
+
+439 O que ajuda contra os mosquitos?
+~ mosquitos à noite | melgas no quarto | afugentar mosquitos | tenho mosquitos no quarto | mosquitos no quarto
+= O melhor é uma rede mosquiteira na janela. Esvazie a água parada de pratos e regadores, porque é aí que põem os ovos.
+> Ver a rede mosquiteira | y05-01
+# Tipp
+
+496 Como tiro riscos da madeira?
+~ risco na mesa | móvel riscado | chão de madeira arranhado
+= Os riscos finos e claros, esfregue-os com uma noz e passe um pano. Os profundos enchem-se com cera dura da mesma cor.
+> Arranjar os riscos | i7
+# Tipp
+
+497 Como tiro marcas de água de uma mesa de madeira?
+~ marca de copo na mesa | mancha branca na madeira
+= Ponha um pano sobre a marca e passe o ferro um instante sem vapor e não muito quente. Ou esfregue um pouco de óleo com sal. Experimente antes num sítio escondido.
+> Cuidar da mesa | m6
+# Tipp
+
+498 Como tiro um autocolante?
+~ restos de autocolante | etiqueta colada num frasco
+= Aqueça o autocolante com o secador e puxe devagar. Os restos saem com óleo de cozinha, depois lave com detergente da loiça.
+> Tirar restos de cola | i1
+# Tipp
+
+499 Como tiro marcador?
+~ marcador permanente | a criança riscou a parede
+= Em superfícies lisas ajuda o álcool, por exemplo etílico ou desinfetante. Experimente antes num sítio escondido. Uma parede riscada muitas vezes tem de ser pintada de novo.
+> Tirar manchas | i1
+# Tipp
+
+500 Como tiro riscos do vidro?
+~ vidro riscado | relógio riscado
+= Os finos às vezes polem-se com pasta de dentes branca e um pano macio. Os que sente com a unha quase sempre ficam.
+> Polir o vidro | i7
+# Tipp
+
+501 Como limpo o aço inoxidável?
+~ lava-loiça de inox com manchas | frigorífico de inox com dedadas
+= Passe detergente da loiça no sentido das linhas e seque. Contra o calcário ajuda o ácido cítrico, para o brilho uma gota de óleo no pano.
+> Limpar o lava-loiça | d7
+# Tipp
+
+502 Como limpo a fundo a sanita?
+~ sujidade entranhada na sanita | sanita amarela | misturar lixívia
+= Deixe atuar produto de WC ou ácido cítrico toda a noite, escove e puxe o autoclismo. Nunca misture lixívia com ácido, forma-se um gás tóxico.
+> Limpar a sanita | d7
+# Wikipedia | https://de.wikipedia.org/wiki/Chlorreiniger
+
+503 Como tiro cabelos do ralo?
+~ cabelos no duche | ralo cheio de cabelos
+= Tire a grelha e puxe os cabelos com um gancho ou uma espiral de plástico. Depois deite água quente.
+> Limpar o ralo do duche | m1
+# Tipp
+
+504 O que ajuda contra o mau cheiro do ralo?
+~ o ralo cheira mal | cheiro a esgoto na casa de banho | o lava-loiça cheira mal
+= Deite umas colheres de bicarbonato e depois um pouco de vinagre, espere e passe água quente. Se se usa pouco, muitas vezes basta um copo de água, porque o sifão está seco.
+> Limpar o ralo | m1
+# Tipp
+
+505 Como guardo a roupa de inverno?
+~ guardar os casacos | mudança de estação no armário | roupa da estação
+= Lave tudo antes e deixe secar totalmente. Depois em caixas ou sacos fechados, em sítio fresco e escuro, com cedro ou alfazema contra as traças.
+> Guardar a roupa de inverno | y04-15
+# Tipp
+
+506 Como tiro cotão da roupa?
+~ cotão no casaco | borbotos na camisola
+= Use um rolo tira-cotão, fita-cola larga ou uma luva de borracha húmida. Os borbotos tira-os uma máquina própria.
+> Comprar um rolo tira-cotão | i7
+# Tipp
+
+507 Como evito que a roupa encolha?
+~ encolheu-me a camisola | roupa encolhida
+= Lave conforme a etiqueta e não seque lã nem algodão a quente. Uma camisola de lã encolhida pode pô-la em água morna com amaciador de cabelo e esticá-la com cuidado.
+> Ver as etiquetas | i7
+# Tipp
+
+508 Como salvo a roupa tingida?
+~ a roupa branca saiu cor-de-rosa | a roupa largou tinta | meia vermelha na máquina | a minha camisa branca ficou rosa | a minha camisa branca ficou cor-de-rosa | roupa branca manchada de cor
+= Não a deixe secar, lave-a logo outra vez. Muitas vezes ajuda um removedor de tinta, ou no branco um produto com oxigénio ativo.
+> Comprar removedor de tinta | i1
+# Tipp
+
+509 Como volta a ficar branca a roupa branca?
+~ roupa branca cinzenta | branquear a roupa | camisas amareladas
+= Lave-a à parte com detergente completo em pó, porque só o pó tem branqueador. Use a temperatura mais alta que a etiqueta permita e não encha demais o tambor.
+> Lavar a roupa branca | d7
+# Tipp
+
+510 Como separo a roupa para lavar?
+~ separar cores | lavar roupa preta e branca junta
+= Separe branco, cor e escuro, e depois por temperatura. Lã e delicado à parte. A roupa escura nova, a primeira vez sozinha.
+> Lavar a roupa | d7
+# Tipp
+
+511 O que significam os símbolos de lavagem?
+~ símbolos da etiqueta | etiqueta da roupa | triângulo na etiqueta
+= A tina é lavar, o triângulo branquear, o quadrado secar e o ferro passar. Uma cruz significa: não fazer.
+> Ver as etiquetas | i7
+# Tipp
+
+512 Quanto detergente ponho?
+~ dose de detergente | espuma a mais na máquina
+= Siga a tabela da embalagem. Depende da dureza da água, da sujidade e da quantidade. A dureza diz-lha a companhia da água.
+> Comprar detergente | m2
+# Tipp
+
+513 Porque cheira mal a minha roupa depois de lavada?
+~ a roupa limpa cheira a mofo | roupa malcheirosa acabada de lavar
+= Quase sempre esteve húmida tempo demais ou a máquina tem germes. Estenda-a logo e ponha a máquina vazia a quente uma vez por mês.
+> Limpar a máquina de lavar | m1
+# Tipp
+
+514 Como seco a roupa dentro de casa?
+~ estender dentro de casa | roupa que não seca no inverno
+= Estenda-a com espaço e areje várias vezes um bocado com a janela toda aberta. Centrifugue antes a muitas rotações e secará mais depressa.
+> Arejar | d1
+# Tipp
+
+515 Como abro um fecho-éclair preso?
+~ fecho encravado | o fecho não sobe | zíper preso
+= Solte o tecido com cuidado e esfregue os dentes com lápis, sabão ou cera de vela. Depois mexa devagar o cursor.
+> Arranjar o fecho | i7
+# Tipp
+
+516 Como coso um botão?
+~ caiu-me um botão | coser botões
+= Passe linha dupla umas quatro vezes pelos furos e pelo tecido, sem apertar muito. Dê umas voltas de linha por baixo do botão e faça um nó por dentro.
+> Coser o botão | i3
+# Tipp
+
+517 Como tapo um buraco na parede?
+~ buraco de bucha | massa para a parede
+= Tire o que está solto, meta massa e alise-a. Quando estiver seca, lixe fino e pinte por cima.
+> Tapar buracos | i7
+# Tipp
+
+518 Como faço bem um furo na parede?
+~ furar a parede | pôr uma bucha | que broca uso
+= Veja primeiro com um detetor se há luz ou água. Broca e bucha têm o mesmo tamanho, e o furo é um pouco mais fundo do que a bucha.
+> Pôr a prateleira | i7
+# Tipp
+
+519 Como pinto uma parede?
+~ pintar um quarto | pintar a sala
+= Tape tudo com fita e pinte primeiro cantos e bordos. Depois com o rolo por faixas, sempre molhado sobre molhado. Muitas vezes são precisas duas demãos.
+> Pintar a parede | i7
+# Tipp
+
+520 De quanta tinta preciso para pintar?
+~ litros de tinta | tinta para um quarto
+= Calcule comprimento vezes altura da parede. Um litro de tinta dá para uns 6 a 8 metros quadrados e uma demão. No balde está o valor exato.
+> Comprar tinta | i7
+# Tipp
+
+521 O que faço se a porta chiar?
+~ a porta range | dobradiças que chiam
+= Ponha um pouco de óleo ou spray de silicone nas dobradiças e mexa a porta umas vezes. Limpe o que sobrar.
+> Olear as dobradiças | m12
+# Tipp
+
+522 Como troco uma lâmpada?
+~ lâmpada fundida | pôr uma lâmpada | casquilho e27
+= Apague a luz, de preferência também o disjuntor, e deixe arrefecer. Repare no casquilho, quase sempre E27 ou E14, e ponha uma LED.
+> Comprar lâmpadas LED | i3
+# Tipp
+
+523 O que faço se o disjuntor disparar?
+~ saltou o quadro | vai-se a luz ao ligar um aparelho | o diferencial dispara
+= Desligue todos os aparelhos dessa zona e volte a ligar o disjuntor. Depois ligue-os um a um. Se disparar outra vez, chame um eletricista.
+> Ligar ao eletricista | i1
+# Tipp
+
+524 O que faço se a torneira pinga?
+~ torneira a pingar | a torneira perde água
+= Muitas vezes só está gasta a borracha ou o cartucho. Feche primeiro a água por baixo do lavatório e troque a peça. Numa casa arrendada, avise o senhorio.
+> Arranjar a torneira | i7
+# Tipp
+
+525 O que faço se o autoclismo não para de correr?
+~ o autoclismo perde água | a sanita está sempre a correr | o autoclismo não deixa de fazer barulho | o autoclismo não para
+= Quase sempre a borracha do autoclismo tem calcário. Feche a água e limpe-a ou troque-a. Numa casa arrendada avise o senhorio, porque gasta muita água.
+> Arranjar o autoclismo | i3
+# Tipp
+
+526 Como poupo água em casa?
+~ gastar menos água | fatura da água alta
+= Tome duches mais curtos em vez de banhos, use um chuveiro económico e ponha as máquinas só cheias. Repare logo as torneiras que pingam.
+> Ler o contador da água | m1
+# Tipp
+
+527 Como poupo no aquecimento?
+~ aquecimento muito caro | gastar menos gás
+= Um grau a menos poupa cerca de 6 por cento. Areje pouco tempo em vez de deixar a janela entreaberta, não ponha nada à frente dos radiadores e baixe as persianas à noite.
+> Rever o aquecimento | y10-01
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
+
+528 Como separo bem o lixo?
+~ reciclar | em que contentor vai | caixa de pizza contentor
+= Na Alemanha: embalagens no contentor amarelo, papel limpo no do papel, restos de cozinha no orgânico e o resto no lixo normal. As caixas de pizza com gordura vão para o normal.
+> Levar o lixo | d7
+# Tipp
+
+529 Onde deito pilhas gastas?
+~ pilhas usadas | pilhão
+= Em qualquer caixa de recolha do supermercado ou da drogaria, nunca no lixo de casa. Nas de lítio, tape antes os polos com fita-cola.
+> Levar as pilhas | m6
+# Tipp
+
+530 Onde deito o óleo de cozinha usado?
+~ óleo de fritar velho | deitar óleo no lava-loiça
+= Nunca pelo cano. Quando estiver frio, ponha-o numa garrafa bem fechada e deite-a no lixo normal ou leve-a a um ponto de recolha.
+> Levar o óleo usado | i7
+# Tipp
+
+531 Onde deito tinta velha?
+~ restos de tinta | latas de verniz
+= Os restos líquidos e vernizes, no ecocentro ou no camião de resíduos perigosos. A tinta de parede toda seca quase sempre pode ir no lixo normal.
+> Ir ao ecocentro | i7
+# Tipp
+
+532 Como peço a recolha de móveis velhos?
+~ deitar fora um sofá | recolha de monos | objetos volumosos
+= À empresa de resíduos da sua cidade, quase sempre pela internet. Ponha tudo na rua só na véspera à noite. Os móveis em bom estado pode dá-los.
+> Pôr os móveis velhos na rua | l1
+# Tipp
+
+533 O que faço com a roupa velha?
+~ doar roupa | roupa usada | contentor de roupa
+= A que está boa aceitam-na lojas solidárias, ou venda-a pela internet. A rota não vai em todos os contentores, pergunte na sua cidade.
+> Doar roupa | m6
+# Tipp
+
+534 Como tiro aranhas de casa?
+~ aranha no quarto | medo de aranhas
+= Leve-a para fora com um copo e um papel. As redes mosquiteiras e aspirar muitas vezes os cantos mantêm outras novas longe.
+> Pôr rede mosquiteira | y04-15
+# Tipp
+
+536 O que ajuda contra o pó em casa?
+~ limpar o pó | muito pó
+= Passe um pano um pouco húmido de cima para baixo e aspire depois. Também ajudam menos prateleiras abertas e arejar muitas vezes.
+> Limpar o pó | d7
+# Tipp
+
+537 Como encho as caixas da mudança?
+~ empacotar para a mudança | embrulhar pratos
+= O que é pesado em baixo e em caixas pequenas, no máximo uns 15 a 20 quilos. Escreva em cada uma divisão e conteúdo. Deixe à mão uma caixa com o mais necessário.
+> Encher as caixas da mudança | i7
+# Tipp
+
+538 De quantas caixas de mudança preciso?
+~ número de caixas para a mudança
+= Mais ou menos uma caixa por metro quadrado, com muitos livros mais. Para uma pessoa costumam ser 20 a 40.
+> Arranjar caixas de mudança | i7
+# Tipp
+
+539 Em que penso ao mudar de casa?
+~ lista para a mudança | vou mudar de casa | mudança de apartamento o que fazer
+= Rescinda a tempo a casa antiga, arranje ajuda e carrinha, avise luz, internet e banco e registe a nova morada. Peça nos correios o reencaminhamento das cartas.
+> Planear a mudança | l28
+# Tipp
+
+540 Como monto uma estante?
+~ montar um móvel do ikea | armar uma estante
+= Separe peças e parafusos e siga as instruções passo a passo. Aperte os parafusos só no fim e fixe à parede as estantes altas para não tombarem.
+> Montar a estante | i7
+# Tipp
+
+541 Como ponho bem o lençol de baixo?
+~ pôr a capa do edredão | fazer a cama
+= Ponha primeiro dois cantos opostos e depois os outros. Para o edredão, vire a capa do avesso, pegue nos cantos por dentro, agarre o edredão e sacuda-a por cima.
+> Trocar os lençóis | d14
+# Tipp
+
+542 Como limpo joias?
+~ limpar um anel de ouro | fio de prata preto
+= Prata e ouro sem pedras, em água morna com um pouco de detergente da loiça e com uma escova macia. As pérolas e pedras moles, só com um pano húmido.
+> Limpar as joias | m6
+# Tipp
+
+543 Como limpo a lareira?
+~ vidro da salamandra preto | limpar o fogão a lenha
+= Deixe arrefecer tudo totalmente. O vidro limpa-se com papel de jornal húmido e alguma cinza fria. Guarde a cinza alguns dias num balde de metal antes de a deitar fora.
+> Limpar a lareira | m1
+# Tipp
+
+544 Como limpo o grelhador?
+~ grelha suja | limpar a grelha do churrasco
+= Depois de grelhar, deixe queimar o que ficou e escove a grelha. O mais agarrado solta-se de noite embrulhado em papel de jornal húmido.
+> Limpar o grelhador | y04-15
+# Tipp
+
+545 Como limpo o chão laminado?
+~ chão flutuante | lavar o laminado
+= Aspire primeiro e passe a esfregona só um pouco húmida, porque a água incha o laminado. Pouco produto, senão ficam marcas.
+> Lavar o chão | d7
+# Tipp
+
+546 Como cuido do parquet?
+~ chão de madeira | lavar o parquet
+= Aspire com escova e lave só um pouco húmido com produto para parquet. Os soalhos oleados precisam de óleo novo mais ou menos uma vez por ano.
+> Cuidar do parquet | m12
+# Tipp
+
+547 Como limpo móveis de couro?
+~ sofá de couro | cuidar da pele do sofá
+= Tire o pó com um pano macio um pouco húmido e use sabão suave para as nódoas. Uma ou duas vezes por ano faz-lhes bem creme para couro. Experimente antes num sítio escondido.
+> Cuidar do couro | m6
+# Tipp
+
+548 Como limpo bem os sapatos?
+~ engraxar sapatos | graxa | limpar camurça
+= Tire a sujidade com uma escova, ponha pouca graxa, deixe entrar um momento e dê brilho. A camurça, só com escova seca e spray protetor.
+> Limpar os sapatos | m1
+# Tipp
+
+549 Como impermeabilizo um casaco?
+~ o meu casaco já não repele a água | spray impermeável
+= Lave-o antes, borrife-o por fora de forma igual e deixe secar. Em muitos casacos, um pouco de calor da máquina de secar renova depois a proteção.
+> Impermeabilizar o casaco | y10-01
+# Tipp
+
+550 Como seco sapatos molhados?
+~ sapatos encharcados | botas molhadas
+= Tire as palmilhas e encha-os com papel de jornal. Troque-o umas vezes e não os ponha diretamente sobre o radiador.
+> Impermeabilizar os sapatos | m2
+# Tipp
+
+551 Como alargo uns sapatos apertados?
+~ apertam-me os sapatos | sapatos novos que magoam
+= Calce-os em casa com meias grossas ou use uma forma com spray para alargar. O couro cede, o plástico quase nada. Senão, ajuda o sapateiro.
+> Amaciar os sapatos | i7
+# Tipp
+
+552 Como tiro manchas de ferrugem?
+~ ferrugem na roupa | mancha de ferro na pedra
+= Deite sumo de limão ou ácido cítrico na mancha, deixe atuar e passe bem por água. Com tecido de cor e pedra natural, experimente antes.
+> Tirar a mancha de ferrugem | i1
+# Tipp
+
+553 Como tiro maquilhagem da roupa?
+~ nódoa de batom | base de maquilhagem na camisa
+= Esfregue um pouco de detergente da loiça ou sabão de fel na nódoa seca, deixe atuar e lave normalmente.
+> Comprar sabão de fel | i7
+# Tipp
+
+554 Como tiro nódoas de chocolate?
+~ chocolate na camisola | nódoa de cacau
+= Raspe os restos a frio e passe por água fria pelo avesso. Depois esfregue com sabão de fel e lave normalmente.
+> Comprar sabão de fel | i7
+# Tipp
+
+555 Como tiro nódoas de fruta?
+~ nódoa de morango | nódoa de cerejas | sumo na roupa
+= Passe logo por água quente, se o tecido aguentar. Depois ajudam sumo de limão ou sabão de fel e a máquina.
+> Comprar sabão de fel | i7
+# Tipp
+
+556 Como tiro tinta da roupa?
+~ tinta nas calças | manchas de tinta de parede
+= A tinta de parede fresca, lave-a logo com água fria e sabão. A seca sai mal, ajuda álcool etílico depois de experimentar num sítio.
+> Tirar manchas | i1
+# Tipp
+
+557 Como tiro verniz das unhas do tapete?
+~ verniz no tapete | verniz derramado
+= Dê toques com cuidado com removedor sem acetona e um pano, de fora para dentro. Experimente antes num sítio escondido.
+> Tirar manchas | i1
+# Tipp
+
+558 O que faço com manchas de urina no colchão?
+~ chichi no colchão | colchão molhado de chichi
+= Seque-as com toques, esfregue água com um pouco de vinagre e deite depois bicarbonato. Aspire ao fim de algumas horas. Um protetor de colchão ajuda para a próxima.
+> Comprar protetor de colchão | i3
+# Tipp
+
+559 Como tiro o cheiro a tabaco de casa?
+~ a casa cheira a fumo | cheiro a cigarro
+= Areje muito tempo com corrente, lave cortinados e tecidos e ponha taças com vinagre ou bicarbonato. Com cheiro antigo, muitas vezes só ajuda pintar de novo.
+> Lavar os cortinados | i7
+# Tipp
+
+560 Porque ficam as minhas janelas embaciadas por dentro?
+~ água nos vidros de manhã | condensação nas janelas
+= O ar está muito húmido e o vidro muito frio. Areje de manhã e à noite 5 a 10 minutos com a janela toda aberta e seque a água, senão pode aparecer bolor.
+> Arejar | d1
+# Tipp
+
+561 Como cuido das borrachas das janelas?
+~ entra ar pela janela | fita de vedação | corrente de ar em casa
+= Limpe as borrachas e ponha-lhes uma vez por ano silicone ou um stick próprio. Se mesmo assim entrar ar, cole fita de vedação ou ponha um rolo no chão.
+> Cuidar das borrachas | y10-01
+# Tipp
+
+562 Como abro um frasco muito fechado?
+~ não consigo abrir o frasco | tampa presa
+= Bata com a palma no fundo do frasco ou ponha a tampa um momento debaixo de água quente. Uma luva de borracha agarra melhor.
+> Comprar um abre-frascos | i7
+# Tipp
+
+563 Como tiro um parafuso preso?
+~ parafuso moído | parafuso enferrujado
+= Deite óleo desbloqueante e espere um pouco. Se a cabeça estiver gasta, ponha um elástico entre parafuso e chave e carregue com força.
+> Comprar óleo desbloqueante | i3
+# Tipp
+
+564 Como afio uma tesoura?
+~ tesoura que não corta
+= Dobre papel de alumínio várias vezes e corte umas dez vezes. Com uma tesoura boa compensa um amolador.
+> Afiar a tesoura | m6
+# Tipp
+
+565 Como organizo a lista de compras?
+~ fazer a lista das compras | lista do supermercado
+= Pense primeiro nas refeições da semana e veja o que resta. Ordene a lista como os corredores da loja e anote logo o que faltar.
+> Fazer as compras | d7
+# Tipp
+
+566 O que deve haver na despensa?
+~ alimentos básicos | reservas de comida
+= Massa, arroz, aveia, conservas, azeite, farinha e chá duram muito. Para emergências, também água, velas, pilhas e um rádio.
+> Ver a despensa | m6
+# Tipp
+
+567 De quanto em quanto tempo se trocam os panos de cozinha?
+~ panos da loiça | pano que cheira mal
+= Pelo menos uma vez por semana, os panos de limpeza melhor de poucos em poucos dias. Lave-os a 60 graus e deixe-os secar depois de usar.
+> Trocar os panos | d7
+# Tipp
+
+568 De quanto em quanto tempo se trocam as toalhas?
+~ toalhas limpas | toalha de banho quantas utilizações
+= As de banho ao fim de três ou quatro utilizações, as pequenas umas duas vezes por semana. Pendure-as sempre para secarem.
+> Trocar as toalhas | d4
+# Tipp
+
+569 De quanto em quanto tempo se lava o balde do lixo?
+~ o balde do lixo cheira mal | larvas no lixo
+= Mais ou menos a cada um ou dois meses, no verão mais vezes. Ponha papel de jornal no fundo e embrulhe os restos húmidos, assim cheira menos.
+> Lavar o balde do lixo | m2
+# Tipp
+
+570 De quanto em quanto tempo se troca o saco do aspirador?
+~ o aspirador não aspira bem | filtro do aspirador
+= Quando aspirar menos ou o indicador disser, quase sempre a cada um a três meses. Limpe então também o filtro e corte os cabelos da escova.
+> Trocar o saco do aspirador | m2
+# Tipp
+
+571 De quanto em quanto tempo se limpa o filtro da máquina?
+~ filtro da máquina de lavar roupa | filtro da máquina de secar
+= Na de lavar mais ou menos a cada dois ou três meses, na de secar depois de cada uso. Ponha antes um tabuleiro por baixo, porque sai água.
+> Limpar o filtro | m3
+# Tipp
+
+1113 O que significam os números do radiador?
+~ termóstato do radiador | posição 3 do aquecimento
+= São a temperatura da divisão: o 1 uns 12 graus, o 2 uns 16, o 3 uns 20, o 4 uns 24 e o 5 uns 28. Com o 5 não aquece mais depressa, só mais.
+> Ajustar os termóstatos | m12
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1114 Quanto se poupa com um grau a menos de aquecimento?
+~ baixar um grau o aquecimento
+= Mais ou menos 6 por cento de energia. Ou seja, um só grau já se nota na fatura.
+> Baixar um grau o aquecimento | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1115 Quando se liga o aquecimento?
+~ ligar o aquecimento | época do aquecimento
+= Na Alemanha é habitual de outubro a abril. Ligue-o se em casa houver sempre menos de uns 18 graus, senão pode aparecer bolor.
+> Rever o aquecimento | y10-01
+# Tipp
+
+1116 Desligo o aquecimento à noite?
+~ aquecimento de noite | deixar o aquecimento ligado
+= Baixe-o à noite e quando não estiver, mas não o desligue de todo. Resultam bem uns 16 a 18 graus, para a casa não arrefecer e não aparecer bolor.
+> Baixar o aquecimento | d1
+# Tipp
+
+1117 Compensa um painel solar na varanda?
+~ painéis solares na varanda | kit solar | energia solar em casa
+= Muitas vezes sim, se a varanda tem muito sol e gasta luz de dia. Na Alemanha são permitidos até 800 watts no inversor. Lá só tem de o inscrever num registo oficial.
+> Registar o painel solar | i7
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
+
+1118 Como mantenho a casa fresca no verão?
+~ casa muito quente no verão | dormir com calor | apartamento como um forno
+= De dia, janelas fechadas e persianas descidas, melhor com proteção por fora. Areje muito à noite e de manhã cedo. Uma ventoinha torna o ar mais agradável.
+> Descer as persianas | d1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung/wohnung-kuehlen-was-hilft-gegen-hitze-zu-hause-27952
+
+1119 A que horas começa o silêncio noturno?
+~ horas de silêncio | até que horas posso fazer barulho | pôr música à noite
+= Na Alemanha quase sempre das 22 às 6 horas, e aos domingos e feriados o dia todo. Os pormenores fixam-nos região, município e regras do prédio. Noutros países pode ser diferente.
+> Ver as regras do prédio | i3
+# Tipp
+
+1120 O que faço com vizinhos barulhentos?
+~ os vizinhos fazem barulho | festa no andar de cima | música do vizinho
+= Fale primeiro com eles com simpatia, muitas vezes não sabem. Se não ajudar, anote os ruídos e avise o senhorio. Com muito barulho à noite pode chamar a polícia.
+> Falar com o vizinho | i1
+# Tipp
+
+1136 Como tiro pelos de animais do sofá?
+~ pelos de cão no sofá | pelos de gato na roupa
+= De preferência com uma luva de borracha húmida: passe-a por cima e os pelos enrolam-se. O resto, com rolo tira-cotão ou aspirador com bocal para estofos.
+> Aspirar o sofá | i7
+# Tipp
+
+1137 Como tiro a cera de um copo de vela?
+~ reutilizar o copo de uma vela | restos de cera no copo
+= Meta-o algumas horas no congelador. A cera encolhe e cai. Os restos saem com água quente, mas não os deite pelo cano.
+> Limpar os copos de vela | i1
+# Tipp
+
+1138 Como limpo uma garrafa térmica?
+~ o termo cheira mal | manchas de chá no termo
+= Ponha uma colher de sopa de bicarbonato ou fermento em pó, encha-a com água quente e deixe-a aberta algumas horas. Depois passe bem por água e deixe secar aberta.
+> Limpar a garrafa térmica | m1
+# Tipp
+
+1139 Como limpo uma garrafa de água?
+~ garrafa reutilizável cheira mal | bolor na garrafa
+= Todos os dias com água quente, detergente da loiça e uma escova de garrafas. Se cheirar, deixe-a toda a noite com água e uma colher de chá de bicarbonato. Se a tampa tiver bolor, troque-a.
+> Limpar a garrafa | d1
+# Tipp
+
+1140 Como limpo uma tábua de madeira?
+~ tábua de cortar | a tábua cheira a cebola
+= Lave-a logo com água quente e detergente da loiça e deixe-a secar de pé. Contra o cheiro ajuda sal com meio limão. Não vai à máquina, racha.
+> Olear a tábua | m2
+# Tipp
+
+1141 O que não se pode pôr na máquina da loiça?
+~ frigideira na máquina da loiça | facas na máquina da loiça
+= Madeira, ferro fundido, cobre, facas afiadas e frigideiras antiaderentes, melhor à mão. Também sofrem o vidro fino e a loiça com rebordo de ouro.
+> Ver o sal da máquina da loiça | m1
+# Tipp
+
+1142 Porque não fica limpa a minha loiça?
+~ a máquina da loiça não lava bem | copos baços da máquina
+= Quase sempre está entupido o filtro ou um braço não roda, veja primeiro aí. A camada branca é calcário, então ponha sal e abrilhantador. Não encha demais a máquina.
+> Limpar o filtro da máquina da loiça | m1
+# Tipp
+
+1143 Porque não escoa a água a minha máquina de lavar?
+~ a máquina de lavar não deita a água | água no tambor
+= Quase sempre está entupido o filtro em baixo. Ponha um tabuleiro à frente, abra-o devagar e limpe-o. Veja também se a mangueira de saída está dobrada.
+> Limpar o filtro | m3
+# Tipp
+
+1144 Porque perde água a minha máquina de lavar?
+~ poça debaixo da máquina de lavar | sai água da máquina | a máquina de lavar verte
+= Feche primeiro a torneira e desligue-a da tomada se o chão estiver seco. Veja depois a borracha da porta, as mangueiras e o filtro. Se não encontrar nada, chame a assistência técnica.
+> Ligar à assistência técnica | i1
+# Tipp
+
+1145 Porque se mexe a minha máquina de lavar?
+~ a máquina de lavar anda | a máquina vibra muito a centrifugar
+= Quase sempre não está nivelada. Rode os pés até nada abanar e ponha um tapete de borracha por baixo. Numa nova é preciso tirar atrás os parafusos de transporte.
+> Nivelar a máquina de lavar | i1
+# Tipp
+
+1146 Porque não aquece o meu radiador?
+~ radiador frio | o aquecimento não funciona | caldeira avariada
+= Muitas vezes tem ar, então é preciso purgá-lo. Se continuar frio, talvez esteja preso o pino do termóstato: tire a cabeça e carregue nele umas vezes com cuidado. Se estiverem todos frios, ligue ao senhorio ou ao técnico.
+> Purgar os radiadores | i1
+# Tipp
+
+1147 Porque não arrefece o meu frigorífico?
+~ o frigorífico não funciona | frigorífico quente
+= Veja a ficha, o regulador e se a porta fecha bem. Também travam o frio muito gelo ou pó na grelha de trás. Entretanto guarde o que é delicado noutro sítio.
+> Descongelar o frigorífico | i1
+# Tipp
+
+1148 O que faço se o detetor de fumo apitar?
+~ o alarme de fumo apita | detetor de fumo toca | o detetor de fumo não para de apitar | o detetor de fumo apita
+= Se só apita de vez em quando, a pilha está gasta: troque-a já. Se tiver mais de dez anos, precisa de um novo. Se tocar sem parar, veja se há mesmo fogo e ligue para o 112.
+> Trocar a pilha do detetor | i1
+# Tipp
+
+1149 Como tiro um anel do dedo?
+~ anel preso | o anel não sai | dedo inchado com anel | não consigo tirar o anel
+= Tenha a mão ao alto alguns minutos e arrefeça-a, depois use sabão ou óleo e rode o anel devagar. Se o dedo ficar azul ou dormente, vá logo às urgências.
+> Alargar o anel | i3
+# Tipp
+
+1150 Como tiro o pó depressa?
+~ truque para o pó | tirar pó dos móveis
+= De cima para baixo com um pano de microfibra um pouco húmido, e só depois aspire o chão. Os panos secos só levantam o pó.
+> Limpar o pó | i7
+# Tipp
+
+1151 Como limpo a casa depressa?
+~ limpeza rápida | vêm visitas e a casa está suja
+= Meta primeiro num cesto tudo o que estiver pelo meio, limpe depois casa de banho e cozinha e aspire no fim. Areje entretanto. Ponha um alarme de 30 minutos, ajuda a não parar.
+> Limpar a casa | i7
+# Tipp
+
+1152 Como tiro restos de fita-cola?
+~ cola de fita adesiva | cola nos dedos | supercola na pele
+= Com óleo de cozinha: ponha-o, espere um pouco, esfregue e passe detergente da loiça. A supercola dos dedos solta-se em água morna com sabão, nunca puxe a pele.
+> Tirar restos de cola | i1
+# Tipp
+
+1153 Como lavo um casaco de inverno?
+~ lavar o anoraque | casaco de inverno sujo
+= Veja a etiqueta, quase sempre resultam bem 30 graus em programa delicado com detergente líquido e sem amaciador. Feche antes os fechos e esvazie os bolsos.
+> Lavar o casaco | y03-20
+# Tipp
+
+1154 Como lavo cortinados sem vincos?
+~ cortinados amarrotados | cortinas na máquina
+= A 30 graus em programa delicado, com o tambor só meio cheio e sem centrifugar forte. Pendure-os ainda húmidos e os vincos saem sozinhos.
+> Lavar os cortinados | m6
+# Tipp
+
+1155 Como lavo peluches?
+~ lavar bonecos de peluche | urso de peluche na máquina
+= Quase sempre a 30 graus em programa delicado dentro de um saco de lavagem, depois secar ao ar. Os que têm pilhas ou música, só com um pano húmido.
+> Lavar os peluches | m3
+# Tipp
+
+1156 Como lavo bem a roupa de desporto?
+~ a roupa do ginásio cheira mal | camisola de desporto malcheirosa
+= A 30 a 40 graus com pouco detergente e sem amaciador, porque cola as fibras. Contra o cheiro ajuda deixá-la antes meia hora em água com um pouco de vinagre.
+> Lavar a roupa de desporto | i3
+# Tipp
+
+1157 Como lavo a seda?
+~ blusa de seda | lenço de seda lavar
+= À mão em água morna com detergente delicado, no máximo 30 graus. Sem esfregar nem torcer, enrole-a numa toalha. Passe-a a ferro um pouco húmida do avesso.
+> Lavar a blusa de seda | i7
+# Tipp
+
+1158 Como tiro manchas de desodorizante?
+~ marcas brancas de desodorizante | manchas amarelas na camisa do desodorizante
+= As marcas brancas, esfregue-as com uma meia de nylon seca. As manchas amarelas antigas, uma hora em água com ácido cítrico e depois lavar como sempre.
+> Pôr as camisas de molho | i1
+# Tipp
+
+1159 Como tiro nódoas de caril ou mostarda?
+~ nódoa de curcuma | mostarda na camisa
+= Ponha sabão de fel ou detergente da loiça na nódoa e lave. Se ficar amarelo, ponha a peça ao sol, porque a luz clareia a curcuma.
+> Lavar a nódoa | i1
+# Tipp
+
+1160 Como tiro nódoas de gelado?
+~ gelado no vestido | nódoa de leite
+= Dê toques com água fria, ponha depois um pouco de detergente da loiça ou sabão de fel e lave normalmente. A água quente fixa as nódoas de leite.
+> Lavar a nódoa | i1
+# Tipp
+
+1161 Como tiro lama da roupa?
+~ calças cheias de lama | manchas de terra
+= Deixe primeiro secar totalmente e depois escove-a. O resto, de molho em água morna com detergente. A lama molhada só se espalha.
+> Lavar a roupa com lama | i1
+# Tipp
+
+1162 Onde guardo os documentos importantes?
+~ ordenar documentos | organizar papelada | onde ponho o contrato
+= Numa pasta com separadores como casa, seguros, banco e saúde. Documentos de identificação e certidões, numa pasta à parte que pegue depressa. Tire também fotos do mais importante.
+> Arrumar os papéis | m3
+# Tipp
+
+1728 Quanto dura um frigorífico?
+~ vida útil de uma máquina de lavar | quantos anos dura uma máquina da loiça | reparar ou comprar novo
+= Muitas vezes 10 a 15 anos, as máquinas de lavar roupa e loiça uns 10 anos. Se um aparelho velho avariar, pergunte primeiro o preço do arranjo. Por mais de metade do preço novo quase nunca compensa.
+> -
+# Tipp
+
+1729 Quanta eletricidade gasta uma casa?
+~ consumo de luz por ano | quilowatts por ano | gasto muita luz
+= Na Alemanha, mais ou menos 1.500 quilowatts-hora por ano uma pessoa, 2.500 duas e 4.000 quatro, sem água quente elétrica. O seu valor está na última fatura da luz.
+> Ler o contador da luz | m1
+# Tipp
+
+1730 O que se deve ter em casa para emergências?
+~ kit de emergência | reserva de água | preparar-se para um apagão
+= Comida e bebida para dez dias, dois litros de água por pessoa e dia. Além disso lanterna, pilhas, rádio, medicamentos, dinheiro vivo e papéis importantes à mão.
+> Ver a reserva de emergência | m6
+# Tipp
+
+1731 O que faço se houver fogo?
+~ incêndio em casa | a cozinha está a arder | frigideira a arder | óleo em chamas
+= Saia de casa, feche a porta e ligue para o 112. Se houver fumo na escada, fique lá dentro, feche e vá à janela. Nunca apague óleo a arder com água, ponha a tampa e desligue o lume.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
+
+1732 O que faço se cheirar a gás?
+~ fuga de gás | cheiro a gás em casa | acho que cheira a gás na cozinha | cheira a gás na cozinha | sinto cheiro a gás
+= Abra as janelas, não toque em luzes nem campainhas, nenhuma chama. Feche a torneira geral, todos para fora, e só lá fora ligue para o piquete do gás ou o 112.
+> -
+# Tipp
+
+1733 Como noto uma intoxicação por monóxido de carbono?
+~ monóxido de carbono | todos com tonturas em casa | detetor de co | monóxido em casa
+= Dor de cabeça, tonturas e náuseas, muitas vezes em várias pessoas ao mesmo tempo. O gás não se cheira. Saia logo para o ar e ligue para o 112. Nunca faça churrasco dentro de casa, com salamandra ou caldeira ajuda um detetor de CO.
+> Testar o detetor de CO | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffmonoxidintoxikation
+
+1939 Como mobilo um apartamento pequeno?
+~ mobilar um quarto pequeno | pouco espaço em casa | decorar casa pequena
+= Poucos móveis que sirvam para mais, por exemplo uma cama com gavetas. Cores claras, um espelho grande e estantes até ao teto dão espaço. Vários candeeiros pequenos tornam-no acolhedor.
+> -
+# Tipp
+
+1940 Que lâmpada dá luz suficiente?
+~ quantos lúmens | lâmpada led equivalente a 60 watts | luz quente ou fria
+= Uma LED de 800 lúmens dá a luz de antigamente 60 watts, 1.500 lúmens como 100 watts. O branco quente de 2.700 kelvin fica bem na sala, o neutro de 4.000 na cozinha e casa de banho.
+> -
+# Tipp
+
+1941 De que preciso para a minha primeira casa?
+~ ir viver sozinho | sair de casa dos pais | coisas para uma casa nova
+= Cama, frigorífico, mesa, cadeira, tacho, frigideira, loiça, toalhas, coisas de limpeza e ferramentas. Além disso, contratar luz, internet e seguro de responsabilidade civil. O resto, pouco a pouco e também usado.
+> Contratar luz e internet | i3
+# Tipp
+
+1942 De que seguros preciso mesmo?
+~ seguros importantes | que seguro faço | o seguro do recheio é preciso
+= Na Alemanha, o de responsabilidade civil é importante para todos, muitas vezes custa menos de 100 euros por ano. Quem trabalha devia pensar no de incapacidade para o trabalho. O do recheio compensa se repor tudo lhe custasse muito.
+> Rever os seguros | m12
+# Tipp
+
+1943 O que faço com danos por água em casa?
+~ inundação em casa | pinga do teto | água do vizinho de cima
+= Feche a torneira geral, corte a luz na zona molhada e apanhe a água. Tire fotos, ligue ao senhorio ou administrador e avise logo o seguro. Não deite nada fora antes de ele ver.
+> Avisar o seguro | i1
+# Tipp
+
+1944 Como protejo a minha casa dos ladrões?
+~ assaltaram-me a casa | evitar assaltos | segurança da casa
+= Feche sempre à chave, não deixe janelas entreabertas e ponha luz com temporizador. A polícia aconselha grátis. Se foi assaltado, não toque em nada, na Alemanha ligue para o 110 e bloqueie os cartões no 116 116.
+> -
+# Tipp
+
+1945 Como elimino as baratas?
+~ baratas na cozinha | vi uma barata
+= Chame depressa o controlo de pragas e avise o senhorio. Feche bem os alimentos, deixe tudo seco à noite e leve o lixo. Só com armadilhas de isco quase nunca chega.
+> Ver se há baratas | i14
+# Tipp
+
+1946 Como tiro os ratos de casa?
+~ rato na cozinha | ratos em casa | cocós de rato
+= Ponha armadilhas encostadas à parede, como isco resulta bem creme de cacau e avelã. Alimentos em caixas, buracos com palha de aço. Limpe os excrementos a húmido e com luvas.
+> Ver as armadilhas | d1
+# Tipp
+
+1947 Quanto custa pôr uma máquina de roupa?
+~ preço de uma lavagem | gasto da máquina de secar
+= Na Alemanha uns 50 a 80 cêntimos a 40 graus, com luz, água e detergente. O programa eco demora mais, mas poupa muito. Uma máquina de secar com bomba de calor gasta mais ou menos a luz de duas lavagens.
+> -
+# Tipp
+
+1948 Como vendo coisas usadas?
+~ vender roupa usada | vinted | vender móveis pela internet
+= Tire fotos com luz e fundo calmo, escreva com sinceridade medidas e defeitos e ponha o preço um pouco mais alto. A roupa vende-se bem pela Vinted, os móveis para levantar num portal de anúncios.
+> -
+# Tipp

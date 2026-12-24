@@ -1,0 +1,521 @@
+108 De quanto em quanto tempo se desparasita um cão?
+~ desparasitar o cão | o meu cão tem lombrigas | comprimido para as lombrigas do cão
+= Costuma aconselhar-se quatro vezes por ano. Depende de como vive o seu cão. Pergunte no veterinário.
+> Desparasitar o cão | m3
+# ESCCAP | https://esccap.de/parasiten/wuermer/wie-oft-hunde-entwurmen
+
+109 De quanto em quanto tempo vai um gato ao veterinário?
+~ consulta do gato | levar o gato ao veterinário | check-up do gato
+= Uma vez por ano para a consulta de rotina. A partir de uns sete anos precisa de mais visitas, pergunte no veterinário.
+> Gato: veterinário | m12
+# HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
+
+110 O meu cão pode comer chocolate?
+~ o meu cão comeu chocolate | chocolate e cães | o cão comeu um bombom | cão cacau
+= Não, o chocolate é tóxico para os cães. Se comeu, ligue logo para um veterinário.
+> Perguntar ao veterinário | i0
+# Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf
+
+111 Os cães podem comer uvas?
+~ o meu cão comeu uvas | passas e cães | uva cão perigo
+= Não, as uvas e as passas podem prejudicar os rins dos cães. Ligue logo para um veterinário se comeu.
+> Perguntar ao veterinário | i0
+# Kleintierklinik Universität Bern | https://www.kleintierklinik.unibe.ch/e18883/e577296/e577300/pane577303/e577305/Traubenvergiftung_ger.pdf
+
+112 De quanto em quanto tempo se limpa a caixa de areia do gato?
+~ limpar a areia do gato | trocar a areia | a caixa de areia cheira mal
+= Tire cocós e torrões todos os dias. A areia aglomerante troca-se toda a cada duas a quatro semanas, a outra todas as semanas.
+> Trocar a areia do gato | d14
+# Zooplus | https://www.zooplus.de/magazin/katze/katzenhaltung/umgang-mit-katzenstreu
+
+218 Os cães podem comer cebola?
+~ o meu cão comeu cebola | alho e cães | cebola gato
+= Não, a cebola e o alho são tóxicos para cães e gatos, também cozinhados. Ligue logo para um veterinário se o seu animal comeu.
+> Perguntar ao veterinário | i0
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/reisen-mit-dem-tier/vergiftung-hund/
+
+219 Os gatos podem comer chocolate?
+~ o meu gato comeu chocolate | chocolate e gatos | gato cacau
+= Não, o chocolate também é tóxico para os gatos. Ligue logo para um veterinário se o seu gato comeu.
+> Perguntar ao veterinário | i0
+# Royal Canin | https://www.royalcanin.com/de/cats/health-and-wellbeing/what-foods-are-toxic-for-my-cat
+
+220 De quanto em quanto tempo se vacina um cão?
+~ vacinas do cão | vacina da raiva cão | calendário de vacinas do cachorro
+= Conforme a vacina, todos os anos ou de três em três anos. A próxima data está no boletim, pergunte no veterinário.
+> Vacinar o cão | m12
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/impfung
+
+221 De quanto em quanto tempo se desparasita um gato?
+~ desparasitar o gato | o meu gato tem lombrigas | vermes no gato
+= Se anda na rua, pelo menos quatro vezes por ano, se vive só em casa, uma ou duas. Ou mande analisar as fezes. Pergunte no veterinário.
+> Desparasitar o gato | m3
+# ESCCAP | https://www.esccap.de/parasiten/wuermer/wie-oft-katzen-entwurmen
+
+222 Quantas vezes levo o cão à rua?
+~ passeios do cão | passear o cão | de quanto exercício precisa o meu cão
+= Quase sempre três ou quatro vezes por dia. De quanto movimento precisa depende da idade e da raça.
+> Passear o cão | d1
+# Tractive | https://tractive.com/blog/de/gut-zu-wissen/gassi-gehen-mit-hund-wie-oft-ist-genug
+
+223 Quantas vezes por dia come um cão?
+~ dar de comer ao cão | refeições do cão | quanta ração dou ao cão
+= Os adultos quase sempre duas vezes por dia, os cachorros três ou quatro. A quantidade está na embalagem.
+> Comprar comida para o cão | m1
+# Royal Canin | https://www.royalcanin.com/de/dogs/weight-management/healthy-portioning
+
+224 Quantas vezes por dia come um gato?
+~ dar de comer ao gato | refeições do gato | quanta ração dou ao gato
+= De preferência várias porções pequenas por dia, pelo menos duas. Deve haver sempre água fresca.
+> Comprar comida para o gato | m1
+# Zooplus | https://www.zooplus.de/magazin/katze/katzenernaehrung/futtermenge-katze
+
+225 Como protejo o meu cão das carraças?
+~ prevenir carraças no cão | coleira contra carraças | pipeta para o cão
+= Veja-o depois de cada passeio e pergunte ao veterinário por um antiparasitário. Atenção: alguns produtos para cães são tóxicos para os gatos.
+> Renovar o antiparasitário | m1
+# ESCCAP | https://esccap.de/tipps-gegen-zecken
+
+226 Como tiro uma carraça ao meu cão?
+~ o meu cão tem uma carraça | arrancar carraça | carraça agarrada ao cão
+= Pegue nela com uma pinça para carraças e puxe para cima devagar e sem parar. Nem óleo nem cola. Vigie o sítio.
+> Ver o sítio da carraça | i7
+# ESCCAP | https://esccap.de/wie-entferne-ich-eine-zecke-richtig
+
+227 De quanto em quanto tempo se dá banho a um cão?
+~ lavar o cão | o meu cão cheira mal | champô para cães
+= Só quando estiver muito sujo ou cheirar. Use champô para cães, não o das pessoas.
+> Dar banho ao cão | m3
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-baden
+
+228 De quanto em quanto tempo se cortam as unhas ao cão?
+~ cortar as unhas do cão | unhas compridas do cão | o cão faz barulho com as unhas
+= Quase sempre a cada quatro a seis semanas. Se soam alto em chão duro, estão demasiado compridas.
+> Ver as unhas do cão | m1
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundekrallen-schneiden
+
+229 Quanto tempo pode um cão ficar sozinho?
+~ deixar o cão sozinho em casa | o meu cão chora quando saio | cão sozinho enquanto trabalho
+= No máximo umas quatro ou cinco horas, e só se aprendeu a isso. Os cachorros, muito menos.
+> Procurar quem fique com o cão | i7
+# web.de | https://web.de/magazine/ratgeber/haustiere/lange-hund-maximal-alleine-41429950
+
+230 Quem cuida do meu animal nas férias?
+~ onde deixo o cão nas férias | hotel canino | pet sitter para gatos | hotel para animais
+= Pergunte a família e amigos ou reserve um hotel para animais. Nas férias convém fazê-lo vários meses antes.
+> Organizar quem cuida do animal | l90
+# Tipp
+
+231 É preciso pôr chip no gato?
+~ microchip gato | identificar o gato | chip obrigatório gato
+= Em muitos sítios é obrigatório, e ajuda sempre a encontrá-lo. Inscreva o chip também num registo.
+> Pôr chip no gato | i14
+# Stadt Heidelberg | https://www.heidelberg.de/katzenschutz
+
+232 De quanto em quanto tempo se limpa um aquário?
+~ limpar o aquário | mudar a água dos peixes | água turva no aquário
+= Todas as semanas ou de duas em duas mude cerca de um terço da água. Nunca toda de uma vez.
+> Aquário: mudar a água | d14
+# Zooplus | https://www.zooplus.de/magazin/aquaristik/aquarienpflege-wasseraufbereitung/wasserwechsel-aquarium
+
+233 De quanto em quanto tempo se limpa a gaiola do coelho?
+~ limpar a coelheira | a gaiola do coelho cheira mal | trocar a cama do coelho
+= O canto onde faz as necessidades, todos os dias, e a cama toda pelo menos uma vez por semana.
+> Limpar a gaiola | d7
+# Bremer Tierschutzverein | https://www.bremer-tierschutzverein.de/fileadmin/user_upload/DOWNLOAD/Infos_rund_ums_Tier_Haustiere/Die_Haltung_von_Zwergkaninchen.pdf
+
+949 Quantos anos vive um gato?
+~ esperança de vida de um gato | idade dos gatos | até que idade chega um gato
+= Os gatos podem chegar aos 20 anos. Ajudam a boa comida, o movimento e as visitas ao veterinário.
+> Levar o gato ao veterinário | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+950 Quantos anos vive um cão?
+~ esperança de vida de um cão | idade dos cães | até que idade chega um cão | quanto vive um cão pequeno
+= Cerca de 8 a 14 anos, conforme a raça e o tamanho. Os cães pequenos costumam viver mais do que os grandes.
+> Levar o cão ao veterinário | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+951 Quanto custa ter um cão?
+~ despesas de um cão | adotar um cão preço | cão por mês dinheiro
+= Na Alemanha conte com uns 1.200 a 1.350 euros por ano para comida, imposto, seguro e prevenção, um pouco mais de 100 euros por mês. Acresce o veterinário. No canil custa lá uns 300 a 550 euros.
+> Juntar dinheiro para o cão | m1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+952 Quanto custa ter um gato?
+~ despesas de um gato | adotar um gato preço | gato por mês dinheiro
+= Na Alemanha conte com uns 800 euros por ano para comida, areia e prevenção, quase 70 euros por mês. Acrescem o veterinário e uma vez 200 a 500 euros para o equipamento.
+> Juntar dinheiro para o gato | m1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+953 Os gatos podem beber leite?
+~ dar leite ao gato | gato leite de vaca | leite para gatinhos
+= Não, aos gatos adultos o leite de vaca não faz bem porque tem lactose. Dê-lhe água fresca. Como prémio raro serve leite para gatos sem lactose.
+> Água fresca para o gato | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzen-richtig-ernaehren/
+
+954 Que plantas são tóxicas para os gatos?
+~ plantas venenosas gato | o meu gato rói as plantas | planta perigosa para gatos
+= Muito perigosos são os lírios, também a água da jarra. Tóxicas são ainda potos, espatifilo, costela-de-adão, estrela-do-natal, tulipa, hera, ficus e aloé vera. Se comeu alguma, ligue logo para o veterinário.
+> Rever as plantas por causa do gato | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+955 Os lírios são venenosos para os gatos?
+~ o meu gato roeu um lírio | açucenas e gatos | lírio gato
+= Sim, muitíssimo. Uma quantidade mínima ou a água da jarra pode provocar falência renal. Se o seu gato o roeu, vá logo ao veterinário.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+956 O que é tóxico para os cães?
+~ alimentos proibidos para cães | o que não pode comer um cão | veneno para cães
+= Chocolate, café, uvas, passas, cebola e o adoçante xilitol, por exemplo em pastilhas elásticas. Também os medicamentos das pessoas. Se suspeitar de algo, ligue logo para o veterinário e leve a embalagem.
+> Rever perigos na taça do cão | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+957 O que não podem comer os gatos?
+~ alimentos proibidos para gatos | o que é tóxico para um gato | comida perigosa gato
+= O chocolate, o café, a cebola, o alho e o cebolinho são tóxicos para os gatos. Também os medicamentos das pessoas. Se suspeitar de algo, ligue logo para o veterinário.
+> Rever a cozinha por causa do gato | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+958 O que faço se o meu animal comeu algo tóxico?
+~ o meu cão envenenou-se | o meu gato comeu veneno | intoxicação animal | o cão comeu um comprimido
+= Vá logo ao veterinário ou à clínica e ligue antes. Leve a embalagem ou um resto. Não espere, alguns venenos atuam horas depois.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+959 O xilitol é tóxico para os cães?
+~ o meu cão comeu uma pastilha elástica | pastilha sem açúcar cão | adoçante cão
+= Sim, muito. Uma pequena quantidade, por exemplo de uma pastilha sem açúcar, pode causar uma descida de açúcar mortal. Vá logo ao veterinário.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+960 Os cães podem comer ossos?
+~ dar um osso ao cão | osso de frango cão | cão osso cozido
+= Melhor não. Com os ossos podem ferir-se ou ficar com prisão de ventre. Os palitos de roer da loja são melhor opção.
+> Comprar algo para roer | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+961 Os cães podem comer porco cru?
+~ carne crua para cães | o meu cão comeu carne de porco | javali cru cão
+= Não, o porco cru é proibido. Com ele pode apanhar a doença de Aujeszky. Dê-lhe porco só muito bem passado.
+> Comprar comida para o cão | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+962 Quantas vezes por dia come um cachorro?
+~ alimentar um cachorro | refeições do cachorro | cãozinho bebé comida
+= Três ou quatro vezes por dia. Mais ou menos a partir do meio ano bastam duas refeições.
+> Dar de comer ao cachorro | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+963 De quantas caixas de areia preciso?
+~ caixas de areia para dois gatos | areão para vários gatos | onde ponho a caixa de areia
+= Sempre mais uma do que gatos. Com dois gatos são três. Ponha-as em sítios calmos de onde o gato veja a divisão.
+> Comprar uma caixa de areia | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+964 Um gato pode viver sozinho?
+~ um gato ou dois | gato aborrecido em casa | companhia para o meu gato
+= É melhor ter dois gatos que se deem bem, sobretudo se passa muito tempo fora. Assim têm sempre companhia.
+> Perguntar por um segundo gato | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+965 Como lavo os dentes ao meu gato?
+~ mau hálito do gato | pasta de dentes para gatos | escovar os dentes ao gato
+= O ideal é duas ou três vezes por semana, com pasta para gatos. Habitue-o pouco a pouco. Se a boca cheirar muito, leve-o ao veterinário.
+> Lavar os dentes ao gato | d3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/zahnpflege-und-zahngesundheit-bei-katzen/
+
+966 Quando se castra um gato?
+~ esterilizar gata | castrar o gato preço | gata com cio
+= De preferência perto da maturidade sexual, muitas vezes com uns seis meses. O veterinário diz-lhe a altura exata. Na Alemanha custa cerca de 150 a 300 euros.
+> Marcar a castração | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/kastration-von-katzen/
+
+967 Como protejo o meu animal dos foguetes?
+~ cão com medo do fogo de artifício | animal na passagem de ano | o meu cão treme com os petardos
+= Não deixe o animal sozinho. Feche janelas e persianas, ponha o rádio ou a televisão um pouco mais alto e prepare um canto calmo. Na rua, prenda o cão com dupla segurança já dias antes.
+> Preparar um canto calmo | y12-30
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/
+
+968 O cão tem de ir preso no carro?
+~ levar o cão no carro | cinto para cães | transportadora carro | viajar com cão
+= Sim, tem de ir seguro. Use uma transportadora, um cinto com arnês ou uma grade. Planeie pausas com água.
+> Comprar proteção para o cão no carro | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
+
+969 Pode-se deixar o cão no carro no verão?
+~ cão fechado num carro | cão no carro com calor | vi um cão dentro de um carro ao sol
+= Não, nem um momento nem com o vidro aberto. Um carro ao sol torna-se mortal muito depressa. Se vir um animal em perigo, procure o dono e chame a polícia, na Alemanha pelo 110.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
+
+970 Quanto dura a gravidez de uma cadela?
+~ cadela prenhe | gestação cadela | quando tem a minha cadela os filhotes | quantos cachorros nascem
+= Cerca de 63 a 65 dias, ou seja, umas nove semanas. Costumam nascer três a doze cachorros.
+> Ligar para o veterinário por causa da cadela | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+971 Quantos anos vive um coelho?
+~ esperança de vida de um coelho | idade dos coelhos anões
+= Os coelhos anões vivem uns oito a dez anos. Pense a longo prazo antes de ter um.
+> Levar o coelho ao veterinário | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+972 Um coelho pode viver sozinho?
+~ um coelho ou dois | espaço para coelhos | coelho sozinho na gaiola
+= Não, tenha sempre pelo menos dois juntos. Dois coelhos precisam no mínimo de seis metros quadrados, uma gaiola normal é pequena. Os machos deviam ser castrados.
+> Planear o espaço do coelho | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+973 O que comem os coelhos?
+~ comida para coelhos | dar de comer ao coelho | pão para coelhos
+= Sobretudo feno, que deve haver sempre, e também folhas verdes e legumes. Cereais e pão não são para eles. Água fresca todos os dias.
+> Encher o feno | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+974 Quantos anos vive um porquinho-da-índia?
+~ esperança de vida de um porquinho-da-índia | idade dos porquinhos-da-índia
+= Cerca de seis a oito anos.
+> Levar o porquinho-da-índia ao veterinário | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+975 Um porquinho-da-índia pode viver sozinho?
+~ um porquinho-da-índia ou dois | grupo de porquinhos-da-índia | porquinho-da-índia com coelho
+= Não, vivem melhor num grupo pequeno de três ou mais. O ideal é um macho castrado e duas fêmeas. Não os junte a coelhos nem a hamsters.
+> Planear o espaço dos porquinhos-da-índia | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+976 O que comem os porquinhos-da-índia?
+~ comida para porquinhos-da-índia | dar de comer ao porquinho-da-índia | legumes para porquinhos-da-índia
+= Feno sempre à mão, e todos os dias folhas verdes e legumes. Além disso, água fresca.
+> Dar de comer aos porquinhos-da-índia | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+977 Quantos anos vive um hamster?
+~ esperança de vida de um hamster | idade dos hamsters
+= Os hamsters dourados vivem só uns dois ou três anos.
+> Limpar a gaiola do hamster | d7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+978 Um hamster é um bom animal para crianças?
+~ hamster para a minha filha | animal de estimação para crianças | que animal escolho para o meu filho
+= Nem por isso. Dormem de dia, fazem barulho à noite e não querem mimos. Preferem viver sozinhos, por isso nunca dois numa gaiola.
+> Falar sobre o animal certo | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+979 Quantos anos vive um periquito?
+~ esperança de vida de um periquito | idade dos periquitos
+= Até 15 anos.
+> Levar o periquito ao veterinário | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+980 Um periquito pode viver sozinho?
+~ um periquito ou dois | periquito triste | deixar voar o periquito
+= Não, no mínimo dois, porque precisam de outros periquitos. Deixe-os voar todos os dias pela sala com as janelas fechadas.
+> Deixar voar os periquitos | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+981 Quando se dá de comer aos pássaros?
+~ alimentar pássaros no jardim | comedouro de pássaros | comida para aves no inverno
+= A comida ajuda-os sobretudo com gelo e neve. Tenha o comedouro limpo e seco. Em zonas com muita agricultura pode ajudar o ano todo.
+> Encher a comida dos pássaros | d3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/vogelfuetterung/
+
+982 O que comem os pássaros no inverno?
+~ sementes para pássaros | pão para pássaros | sementes de girassol para pardais
+= Os pardais e tentilhões gostam de sementes de girassol e grãos, outros mais de aveia com alguma gordura. Sem sal nem temperos. O pão não é adequado.
+> Comprar comida para pássaros | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/vogelfuetterung/
+
+983 Como ajudo um ouriço?
+~ encontrei um ouriço | ouriço no jardim | ouriço fraco | ouriço no inverno
+= Dê-lhe água fresca, mas nunca leite. Antes de hibernar, os jovens precisam de pelo menos 550 gramas e os adultos de um quilo. Se estiver fraco, ferido ou andar à solta no inverno, ligue para um centro de recuperação ou para o veterinário.
+> Ver o ouriço do jardim | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/igel/
+
+984 O que faço se um passarinho caiu do ninho?
+~ encontrei um pássaro bebé | passarinho no chão | pássaro ferido
+= Observe-o primeiro de longe, porque muitas vezes os pais continuam a alimentá-lo. Se estiver ferido, ligue para um centro de aves ou para o veterinário. Se correr perigo, ponha-o num arbusto próximo.
+> Ver como está o pássaro | i0
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/jungvoegel/
+
+985 O que faço se o meu gato ou cão se perdeu?
+~ o meu gato não volta | o meu cão fugiu | animal perdido | cão desaparecido
+= Procure primeiro por perto e pergunte aos vizinhos. Avise a associação de animais, a polícia e o registo de animais. Afixe cartazes com foto.
+> Perguntar na associação de animais | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+986 Como registo o meu animal?
+~ registar o chip | inscrever o cão | registo de animais
+= O veterinário põe o chip e depois inscreve o número num registo de animais, na Alemanha grátis por exemplo na FINDEFIX. Só o chip não chega. Mude lá a morada se mudar de casa.
+> Registar o animal | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+987 Como ajudo os animais com o calor?
+~ cão com calor | água para os pássaros no verão | onda de calor animais
+= Ponha lá fora um prato raso com água fresca e mude-a todos os dias. Passeie o cão muito cedo e tarde, nunca em alcatrão quente.
+> Encher o prato de água | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/wildtiere-und-hitze/
+
+1257 Os cães podem comer queijo?
+~ queijo para cães | o meu cão comeu queijo
+= Sim, um bocadinho de vez em quando não faz mal.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1258 Os cães podem comer maçã?
+~ maçã para cães | caroços de maçã cão
+= Sim, uns pedaços maduros por dia estão bem. Tire antes as sementes, têm um precursor do ácido cianídrico.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-aepfel-essen
+
+1259 Os cães podem comer abacate?
+~ abacate para cães | o meu cão comeu abacate
+= Não. O abacate tem persina, que pode ser tóxica para os cães. Se comeu, ligue para o veterinário.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1260 Os cães podem comer nozes?
+~ frutos secos para cães | macadâmia cão | o meu cão comeu uma noz
+= Melhor não. As macadâmias e as nozes-pretas são tóxicas para os cães, já quatro macadâmias podem ser demais. Se comeu, ligue logo para o veterinário.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-nuesse-essen
+
+1261 Os cães podem comer banana?
+~ banana para cães | casca de banana cão
+= Sim, madura e descascada. Para cães com menos de dez quilos basta um pedaço por semana, porque tem muito açúcar.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-bananen-essen
+
+1262 Os cães podem comer ovo?
+~ ovo cru para cães | ovo cozido cão
+= Sim, de preferência cozido. Nos ovos crus pode haver salmonelas, que também adoecem os cães.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-eier-essen
+
+1263 Os cães podem comer cenoura?
+~ cenoura para cães | legumes para cães
+= Sim, a cenoura faz bem aos cães.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1264 Os cães podem comer arroz ou massa?
+~ arroz para cães | massa para cães | batata cozida cão
+= Sim, o seu cão pode comer arroz e massa, e batata só cozida.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1265 Os cães podem comer tomate ou pimento?
+~ tomate para cães | pimento cão
+= Tomate maduro sim, mas pouco. O pimento cru não vai para a taça.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1266 Os cães podem comer melão, melancia ou framboesas?
+~ melancia para cães | fruta para cães | que fruta pode comer o meu cão
+= O melão, a melancia e as framboesas servem em pouca quantidade, sem sementes. Uvas, passas e limão são proibidos.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1267 O que faço se o meu cão tiver diarreia?
+~ cão com diarreia | cocó mole do cão | o meu cão está mal da barriga
+= Se durar mais de 48 horas, houver sangue ou o cão estiver fraco, vá ao veterinário. Com cachorros convém ligar logo às seis horas.
+> Ligar para o veterinário | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/durchfall-beim-hund
+
+1268 O que faço se o meu gato não comer?
+~ gato sem apetite | o meu gato não quer comer | gato não prova a comida
+= Se não comer nada durante mais de 24 horas, tem de ir com urgência ao veterinário. Também se há vários dias come muito menos.
+> Ligar para o veterinário | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/appetitlosigkeit
+
+1638 Os cães podem comer pão?
+~ pão para cães | pão duro cão | o meu cão comeu massa crua
+= Sim, um bocadinho de pão seco de vez em quando não faz mal a um cão saudável. O pão fresco com fermento não é para ele, e a massa crua é perigosa: então logo ao veterinário.
+> -
+# Pets Deli | https://www.petsdeli.de/en/magazin/hunde/hunde-ernaehrung/duerfen-hunde-brot-essen
+
+1639 Quanta água bebe um cão por dia?
+~ o meu cão bebe muito | o meu cão não bebe | água para cães
+= Cerca de 60 mililitros por quilo de peso, um cão de 10 quilos uns 600 mililitros. Com calor, desporto e ração seca, mais. Se de repente beber muito mais ou nada, pergunte ao veterinário.
+> Encher o bebedouro | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-trinkt-nicht-ursachen-behandlung
+
+1640 Os gatos podem comer atum?
+~ atum para gatos | lata de atum gato | peixe para gatos
+= Sim, com semanas de intervalo uma porção pequena ao natural. O atum em óleo ou com temperos não é para gatos. Com problemas de rins, melhor nada.
+> -
+# familie.de | https://www.familie.de/artikel/duerfen-katzen-thunfisch-essen-oder-ist-er-gefaehrlich--h36xj2v435
+
+1641 Porque é que o meu gato come erva?
+~ gato come relva | erva-gateira | o meu gato vomita erva
+= Provavelmente ajuda-o a deitar fora pelos e o que não digere, totalmente claro não está. Ofereça-lhe erva para gatos e afaste as plantas tóxicas.
+> Comprar erva para gatos | d28
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzenernaehrung/das-richtige-katzengras
+
+1642 Como evito que o meu gato arranhe o sofá?
+~ o meu gato estraga o sofá | arranhador | gato arranha os móveis
+= Ponha um arranhador firme mesmo ao lado do sofá e elogie-o quando o usar. Tape durante um tempo essa parte do sofá. Não o repreenda, arranhar é importante para os gatos.
+> -
+# Tipp
+
+1643 Como ensino o meu cão a não puxar a trela?
+~ o meu cão puxa a trela | passear sem puxões | educar o cão trela
+= Pare assim que a trela esticar e siga só quando estiver folgada. Um prémio quando andar ao seu lado. Treine pouco tempo e todos os dias, demora algumas semanas.
+> Treinar com a trela | d1
+# Tipp
+
+1644 Como ensino um cachorro a fazer chichi na rua?
+~ o cachorro faz chichi em casa | chichi no chão cachorro | educar um cachorro
+= Leve-o à rua logo depois de dormir, comer e brincar, e elogie-o lá. De duas em duas horas é um bom ritmo. Não o repreenda, muitos aprendem com quatro a seis meses.
+> -
+# Tipp
+
+1645 De que preciso para um gato novo?
+~ adotar um gato o que comprar | primeiro gato | coisas para um gatinho
+= Transportadora, caixa com areia, comedouro e bebedouro separados, arranhador, comida e um canto calmo. Marque cedo o veterinário.
+> Consulta do gato no veterinário | i7
+# Tipp
+
+1646 De que preciso para um cachorro?
+~ adotar um cão o que comprar | primeiro cão | coisas para um cachorro
+= Cama, duas taças, comida de cachorro, trela com arnês, brinquedos, sacos para os cocós e uma transportadora para o carro. Pense em veterinário e seguro, e na Alemanha no imposto sobre cães.
+> Registar o cão | i7
+# Tipp
+
+1974 Porque ladra tanto o meu cão?
+~ o meu cão ladra muito | cão ladra à noite | os vizinhos queixam-se dos latidos | o cão do vizinho não para de ladrar
+= Muitas vezes por tédio, medo, guarda ou para pedir atenção. Procure o que o provoca, dê-lhe mais movimento e jogos de pensar e premeie cada minuto calmo. Não lhe grite.
+> -
+# Tipp
+
+1975 Como ensino o meu cão a sentar-se?
+~ ensinar truques ao cão | cão senta | treinar o cão
+= Ponha um prémio por cima do nariz dele e leve-o devagar para trás, então senta-se. Diga nesse momento «senta» e premeie-o. Melhor cinco vezes por dia dois minutos do que uma vez muito tempo.
+> Treinar com o cão | d1
+# Tipp
+
+1976 Porque larga tanto pelo o meu cão?
+~ pelos de cão pela casa toda | muda de pelo do cão | escovar o cão
+= Quase sempre é a muda da primavera e do outono, dura seis a oito semanas. Escove-o então todos os dias. Falhas no pelo, comichão ou caspa deve ver o veterinário.
+> Escovar o cão | d2
+# Tipp
+
+1977 O que faço se o meu gato não usa a caixa de areia?
+~ o meu gato faz chichi fora | gato não consegue urinar | gato urina na cama
+= Se não consegue urinar ou mia ao fazê-lo, vá logo ao veterinário, é uma urgência. Se faz fora: caixa limpa, sítio calmo, experimente outra areia e pergunte também ao veterinário.
+> -
+# Tipp
+
+1978 Quanto custa um seguro para animais?
+~ seguro para cães | seguro veterinário | seguro para gatos
+= Na Alemanha, para um gato muitas vezes a partir de 15 euros e para um cão a partir de 30 euros por mês, só cirurgias mais barato. Quanto mais velho o animal, mais caro. O seguro de responsabilidade civil para cães é obrigatório em muitas zonas.
+> Comparar seguros para animais | i7
+# Tipp
+
+1979 Como habituo dois gatos a viver juntos?
+~ apresentar um gato novo | os meus gatos lutam | segundo gato em casa
+= Devagar: primeiro divisões separadas, troque as mantas, depois dê-lhes de comer através de uma grade. Encontros curtos e aguente os bufos. Demora dias ou semanas. Cada um precisa da sua caixa e do seu prato.
+> -
+# Tipp

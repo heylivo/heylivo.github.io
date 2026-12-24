@@ -1,0 +1,197 @@
+68 De quanto em quanto tempo verifico a pressão dos pneus?
+~ pressão dos pneus | encher os pneus | ver o ar das rodas
+= De preferência a cada duas semanas e antes de viagens longas. Meça com os pneus frios.
+> Verificar a pressão dos pneus | d14
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+94 De quanto em quanto tempo verifico o óleo do carro?
+~ nível do óleo | ver o óleo | vareta do óleo | falta óleo no motor
+= Mais ou menos uma vez por mês e antes de viagens longas. O carro deve estar num sítio plano. Como se faz ao certo está no manual.
+> Verificar o óleo | m1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-vorbereiten-urlaub/
+
+95 De quanto em quanto tempo troco as escovas do limpa-vidros?
+~ escovas do carro | o limpa para-brisas deixa riscos | escovas gastas
+= Mais ou menos uma vez por ano ou assim que deixem riscos.
+> Trocar as escovas do limpa-vidros | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+96 Quando se revê o ar condicionado do carro?
+~ carregar o ar condicionado do carro | o ar do carro não arrefece | filtro do habitáculo
+= Muitas oficinas aconselham a cada dois anos. O filtro do habitáculo troca-se quase sempre uma vez por ano.
+> Rever o ar condicionado | m24
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/ausstattung/klimaanlage-tipps/
+
+97 Quanto dura a bateria do carro?
+~ vida da bateria do carro | bateria velha | quando trocar a bateria do carro | quantos anos dura uma bateria de carro
+= Quase sempre cerca de 5 anos. Se o motor pega com dificuldade, mande vê-la antes do inverno.
+> Verificar a bateria | y10-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/
+
+179 De quanto em quanto tempo se veem os travões?
+~ os travões chiam | pastilhas de travão | revisão dos travões | o carro vibra ao travar
+= Mais ou menos uma vez por ano, por exemplo ao trocar os pneus. Se raspar ou vibrar ao travar, vá logo à oficina.
+> Verificar os travões | m12
+# Tipp
+
+180 De quanto em quanto tempo se troca o líquido dos travões?
+~ trocar o óleo dos travões | fluido de travões velho
+= Quase sempre a cada dois anos. O dado exato está no livro de manutenção.
+> Trocar o líquido dos travões | m24
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+181 Quando se troca a correia de distribuição?
+~ correia do motor | correia de distribuição quilómetros | partiu-se a correia
+= Está no livro de manutenção e varia muito conforme o carro. Respeite a data, se partir pode destruir o motor.
+> Ver a data da correia | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+182 Que idade podem ter os pneus?
+~ validade dos pneus | pneus velhos | número dot
+= Aos dez anos convém trocá-los, mesmo que o piso esteja bom. A idade está no número DOT.
+> Ver a idade dos pneus | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifenkauf/reifenalter/
+
+184 O que faço se o carro avariar?
+~ avaria na estrada | o carro deixou-me apeado | chamar o reboque | carro parado na autoestrada
+= Ligue os quatro piscas, vista o colete e saia para trás da proteção lateral. Sinalize a avaria como manda o país onde está e ligue para a assistência.
+> Verificar o seguro de assistência | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/unfall-schaden-panne/panne/autopanne-tipps/
+
+185 O que faço depois de um acidente?
+~ tive um acidente de carro | choque com outro carro | declaração amigável | batida de carro
+= Proteja o local, ajude os feridos e ligue para o 112 se os houver. Depois tire fotos, troque os dados e avise depressa o seguro.
+> Participar ao seguro | i1
+# HUK-Coburg | https://www.huk.de/fahrzeuge/ratgeber/unfall-pannen/erste-hilfe.html
+
+186 De quanto em quanto tempo se lava o carro?
+~ lavar o carro | limpar o carro por fora | lavagem automática
+= Mais ou menos uma vez por mês. No inverno compensa mais vezes, porque o sal da estrada estraga o carro.
+> Lavar o carro | m1
+# Tipp
+
+187 Como preparo o carro para o inverno?
+~ carro no inverno | carro pronto para a neve | antes do frio rever o carro
+= Pneus de inverno, anticongelante no radiador e no limpa-vidros, bateria e luzes. Leve um raspador e uma manta no carro.
+> Preparar o carro para o inverno | y10-15
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+188 Quanto anticongelante ponho no limpa-vidros?
+~ líquido do limpa-vidros congelado | anticongelante para a água do limpa-vidros | mistura anticongelante
+= Depende do produto, a mistura está na garrafa. Na Alemanha, conforme a zona, deve proteger até menos 25 graus.
+> Atestar anticongelante | y11-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+189 Onde vejo a pressão certa dos pneus?
+~ quantos bares levam os meus pneus | autocolante da pressão | tabela de pressão dos pneus
+= No autocolante da porta do condutor ou na tampa do depósito, e no manual. Com o carro carregado é preciso mais pressão.
+> Acertar a pressão | i1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+191 Como poupo gasolina?
+~ gastar menos combustível | o carro gasta muito | condução económica | poupar gasóleo
+= Conduza com antecipação e verifique a pressão dos pneus. Tire peso desnecessário e a mala do tejadilho.
+> Verificar a pressão dos pneus | m1
+# ADAC | https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/sprit-sparen-tipps/
+
+645 O meu carro não pega, o que faço?
+~ o meu carro não pega | o carro não pega | o carro não liga | o motor não arranca | bateria descarregada | o carro só faz clique
+= Quase sempre é a bateria. Desligue tudo e peça arranque com cabos: vermelho de positivo a positivo, preto do negativo do outro carro a metal limpo do motor. Senão, ligue para a assistência.
+> Verificar a bateria | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Starthilfekabel
+
+646 O que significa uma luz vermelha no carro?
+~ luz de aviso vermelha | luz do painel | luz amarela do motor | acendeu-se uma luz no carro
+= Vermelho significa: pare já num sítio seguro e desligue o motor. Amarelo: vá em breve à oficina. O que indica cada símbolo está no manual.
+> Ligar para a oficina | i1
+# Tipp
+
+647 O que faço se tiver um furo?
+~ furei um pneu | pneu furado | furo no pneu | pneu em baixo | rebentou-me um pneu
+= Encoste num sítio seguro, ligue os quatro piscas, vista o colete e sinalize. Depois ponha a roda suplente ou use o kit, ou ligue para a assistência.
+> Reparar o pneu | i1
+# Tipp
+
+649 A que presto atenção ao comprar um carro usado?
+~ carro em segunda mão | comprar carro usado | ver um carro usado
+= Veja-o de dia e em seco, experimente-o e confira o livro de manutenção, ferrugem, pneus e inspeção. Vale a pena uma verificação numa oficina.
+> Ver o carro | i3
+# Tipp
+
+650 Como vendo o meu carro?
+~ vender carro | pôr o carro à venda | papéis para vender o carro
+= Limpe-o, tire boas fotos e tenha prontos os documentos e o livro de manutenção. Faça um contrato por escrito, entregue o carro só contra o dinheiro e comunique a venda.
+> Vender o carro | i7
+# Tipp
+
+651 O que faço se a fechadura do carro estiver congelada?
+~ porta do carro gelada | o carro não abre por causa do gelo | descongelar a fechadura
+= Use spray descongelante, mas não o deixe dentro do carro. A água quente faz estragos. Antes do inverno passe um protetor nas borrachas das portas.
+> Comprar descongelante | y11-01
+# Tipp
+
+652 Como desembacio depressa os vidros do carro?
+~ vidros embaciados | para-brisas com gelo | tirar o embaciado do carro
+= Dirija o ar e o ar condicionado ao vidro e tire tapetes e guarda-chuvas molhados. Raspe todo o gelo por fora, um buraquinho não chega.
+> Pôr o raspador no carro | y11-01
+# Tipp
+
+653 Como tiro o mau cheiro do carro?
+~ o carro cheira mal | cheiro a tabaco no carro | carro cheira a mofo
+= Aspire a fundo, limpe tudo e deixe uma taça com bicarbonato ou café durante a noite. Se cheirar a ventilação, troque o filtro do habitáculo.
+> Limpar o carro por dentro | m3
+# Tipp
+
+655 Como carrego bem um carro elétrico?
+~ carregar carro elétrico | bateria do carro elétrico | autonomia no inverno
+= No dia a dia carregue só até 80 por cento e evite esvaziar a bateria. Para viagens longas pode estar cheia. No inverno a autonomia baixa bastante.
+> Carregar o carro elétrico | i1
+# Tipp
+
+656 Como estaciono de marcha atrás?
+~ estacionar em paralelo | estacionamento em linha | fazer marcha atrás para um lugar
+= Ponha-se ao lado do carro da frente, recue devagar e vire tudo quando a sua roda traseira chegar à traseira dele. Quando estiver a uns 45 graus, vire para o outro lado.
+> Treinar o estacionamento | i3
+# Tipp
+
+657 Como transporto algo grande no carro?
+~ levar um móvel no carro | carregar o tejadilho | carga no tejadilho | prender a carga
+= Ponha o que é pesado em baixo e encostado ao banco traseiro, e prenda-o com cintas. Respeite a carga máxima do tejadilho. Para coisas muito grandes alugue uma carrinha.
+> Alugar uma carrinha | i3
+# Tipp
+
+1233 Como ligo o carro com cabos de bateria?
+~ dar corrente a outro carro | cabos de bateria ordem | fazer ponte na bateria
+= Vermelho no positivo da bateria vazia e depois da cheia, preto no negativo da cheia e depois a metal limpo do outro carro. Ligue primeiro o carro que ajuda. Tire os cabos pela ordem inversa.
+> Verificar a bateria | i3
+# Tipp
+
+1234 Como encho a água do limpa-vidros?
+~ não sai água no para-brisas | depósito do limpa-vidros | pôr água no limpa-vidros
+= Abra o capô e procure a tampa com o desenho de um vidro e um jato. Ponha água com detergente próprio, no inverno com anticongelante.
+> Encher o limpa-vidros | m1
+# Tipp
+
+1235 Como monto as escovas novas do limpa-vidros?
+~ pôr escovas novas | tirar as escovas velhas | montar limpa para-brisas
+= Levante o braço, aperte a patilha e tire a escova velha. A nova encaixa com um clique. Se só borram, muitas vezes basta passar-lhes um pano húmido.
+> Trocar as escovas do limpa-vidros | m12
+# Tipp
+
+1236 O que faço se abasteci com o combustível errado?
+~ pus gasolina num diesel | meti gasóleo por engano | enganei-me na bomba de gasolina
+= Não ligue o motor de maneira nenhuma nem dê à chave. Empurre o carro para o lado e ligue para a assistência ou uma oficina, eles esvaziam o depósito.
+> -
+# Tipp
+
+1953 O que faço se houver gelo na estrada?
+~ estrada gelada | conduzir com gelo | o carro derrapa
+= Conduza devagar, deixe muita distância, vire suavemente e trave cedo e com cuidado. Se o carro derrapar: largue o acelerador, carregue na embraiagem e olhe para onde quer ir.
+> -
+# Tipp
+
+1954 O que faço se atropelar um animal?
+~ acidente com um animal | bati num javali | atropelei um corço
+= Quatro piscas, colete, sinalize e chame a polícia, na Alemanha pelo 110. Não toque no animal nem o leve. Peça um comprovativo para o seguro.
+> Participar o acidente ao seguro | i1
+# Tipp

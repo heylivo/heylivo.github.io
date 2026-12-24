@@ -1,0 +1,485 @@
+128 De quanto em quanto tempo faço uma cópia de segurança?
+~ fazer um backup | guardar os meus ficheiros em segurança | cópia do computador
+= De preferência automática todos os dias, senão pelo menos uma vez por mês. Guarde o importante em dois sítios.
+> Fazer uma cópia de segurança | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html
+
+129 De quanto em quanto tempo se muda a palavra-passe?
+~ mudar senhas | quando devo mudar a senha | palavra-passe roubada
+= Logo, se puder ter sido roubada. Senão, uma palavra-passe longa e própria para cada conta importa mais do que mudá-la muito.
+> Rever palavras-passe | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+130 Como cuido da bateria do telemóvel?
+~ a bateria do telemóvel gasta-se depressa | carregar o telemóvel à noite | telemóvel logo sem bateria
+= Carregue-a, se puder, entre 20 e 80 por cento e não deixe o telemóvel ao sol.
+> Ver o estado da bateria | m6
+# Heise | https://www.heise.de/tipps-tricks/Akku-schonen-so-laden-Sie-Ihre-Geraete-richtig-4856872.html
+
+131 Como arranjo mais espaço no telemóvel?
+~ memória cheia | armazenamento cheio | não cabem mais fotos | libertar espaço no telefone
+= Apague vídeos grandes e apps que não usa. Guarde antes as fotos importantes.
+> Arrumar o telemóvel | m3
+# Tipp
+
+132 De quanto em quanto tempo reinicio o router?
+~ reiniciar o router | desligar o router à noite | fazer reset ao router
+= Só quando a internet está lenta ou falha. Mais importante é que as atualizações se instalem sozinhas.
+> Ver atualizações do router | m3
+# Tipp
+
+278 Como guardo as minhas fotos em segurança?
+~ cópia das fotos | não perder as minhas fotos | passar fotos para o computador | fotos na nuvem
+= Ligue a cópia automática na nuvem ou copie-as para um disco externo. Melhor as duas coisas.
+> Guardar as fotos | m1
+# Tipp
+
+279 De quanto em quanto tempo faço atualizações?
+~ atualizar o telemóvel | atualização de segurança | é preciso atualizar
+= De preferência automáticas e logo, sobretudo as de segurança.
+> Ver atualizações | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Updates-Browser-Open-Source-Software/Wichtige-Softwareupdates/wichtige-softwareupdates_node.html
+
+280 Como crio uma palavra-passe segura?
+~ palavra-passe forte | boa senha | exemplo de palavra-passe | gestor de palavras-passe
+= Pelo menos 12 caracteres e uma diferente para cada conta. Um gestor de palavras-passe lembra-se delas por si.
+> Rever palavras-passe | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+281 O que é a verificação em dois passos?
+~ duplo fator | autenticação de dois fatores | código por sms ao entrar | 2fa
+= Depois da palavra-passe é preciso outro código, por exemplo do telemóvel. Ative-a para o email e o banco.
+> Ativar a verificação em dois passos | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+282 O que faço se me roubaram o telemóvel?
+~ roubo do telemóvel | bloquear o telemóvel roubado | telefone roubado
+= Localize-o e bloqueie-o a partir de outro dispositivo, bloqueie o cartão SIM e mude as palavras-passe importantes. Depois vá à polícia.
+> Pedir um SIM novo | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/handy-diebstahl
+
+283 O que faço se o telemóvel caiu à água?
+~ telemóvel molhado | telefone na sanita | água no telemóvel | arroz para o telemóvel
+= Desligue-o logo, seque-o e não o carregue. Deixe-o secar ao ar, sem secador e sem arroz.
+> Experimentar o telemóvel já seco | i2
+# t3n | https://t3n.de/news/smartphone-wasserschaden-was-tun-578601/
+
+284 Porque está o meu wifi tão lento?
+~ internet lenta | wifi fraco | mau sinal de wifi | o filme está sempre a parar
+= Ponha o router livre e no centro, não atrás de móveis. Reinicie-o e meça a velocidade mesmo ao lado.
+> Medir a velocidade da internet | m6
+# Tipp
+
+285 Quanto dura um portátil?
+~ vida de um portátil | portátil velho | quando comprar um computador novo
+= Quase sempre uns cinco a sete anos. Uma bateria nova ou um disco SSD podem prolongá-la.
+> Limpar e rever o portátil | m12
+# Tipp
+
+286 Como limpo o meu telemóvel?
+~ ecrã sujo | limpar o ecrã | desinfetar o telefone
+= Com um pano macio e mal húmido. Nada abrasivo, e as ligações devem ficar secas.
+> Limpar o telemóvel | d7
+# Tipp
+
+288 Onde deito telemóveis velhos e pilhas?
+~ reciclar o telemóvel | deitar fora pilhas | lixo eletrónico | aparelhos avariados onde levar
+= Nunca no lixo normal. As pilhas vão para o pilhão da loja, os aparelhos para o ecocentro ou grandes lojas de eletrónica.
+> Levar os aparelhos velhos | m6
+# Umweltbundesamt | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/alte-elektrogeraete-richtig-entsorgen
+
+289 De quanto em quanto tempo desligo o computador?
+~ reiniciar o pc | deixar o computador ligado | desligar o portátil
+= Reinicie-o pelo menos uma vez por semana, assim as atualizações acabam de se instalar.
+> Reiniciar o computador | d7
+# Tipp
+
+302 Quanto dura a bateria de um telemóvel?
+~ trocar a bateria do telemóvel | vida da bateria do telefone | bateria do telemóvel velha
+= Quase sempre uns dois ou três anos. Se se esvazia muito depressa, muitas vezes compensa uma bateria nova em vez de outro telemóvel.
+> Verificar a bateria | m12
+# Tipp
+
+303 Como faço uma captura de ecrã no telemóvel?
+~ print do ecrã | screenshot | foto do ecrã
+= Quase sempre carrega ao mesmo tempo um instante no botão lateral e no de baixar o volume. No iPhone sem botão principal são o lateral e o de aumentar o volume.
+> Arrumar as capturas | m3
+# Tipp
+
+304 O que faço se o telemóvel não responde?
+~ telemóvel bloqueado | o meu telemóvel não funciona | ecrã preto | o telefone encravou | telemóvel congelado | o telemóvel não dá
+= Reinicie-o mantendo os botões premidos mais tempo. Se o ecrã continuar preto, carregue-o meia hora e tente outra vez.
+> Fazer cópia do telemóvel | m1
+# Tipp
+
+305 Como ligo auriculares por Bluetooth?
+~ emparelhar auriculares | ligar os auscultadores ao telemóvel | o bluetooth não encontra os auriculares
+= Ponha os auriculares em modo de emparelhamento e abra as definições de Bluetooth no telemóvel. Aí toque no nome dos auriculares.
+> Carregar os auriculares | d7
+# Tipp
+
+306 Como imprimo a partir do telemóvel?
+~ imprimir com o telefone | ligar a impressora ao telemóvel | pôr uma foto na impressora
+= O telemóvel e a impressora devem estar no mesmo wifi. Abra o documento, toque em «Partilhar» e depois em «Imprimir».
+> Ver os tinteiros | m3
+# Tipp
+
+307 Como esvazio a reciclagem do computador?
+~ apagar ficheiros de vez | eliminar definitivamente | esvaziar o lixo do computador
+= Clique com o botão direito na reciclagem e escolha «Esvaziar reciclagem». Veja antes o que lá está, depois os ficheiros quase sempre se perdem.
+> Arrumar o computador | m3
+# Tipp
+
+308 Como encontro um ficheiro no computador?
+~ não encontro um documento | onde ficou guardado | procurar um ficheiro | pasta das transferências
+= Carregue na tecla Windows, ou no Mac Comando e espaço, e escreva o nome. Veja também em «Transferências».
+> Arrumar ficheiros | m3
+# Tipp
+
+309 Como mantenho limpo o meu email?
+~ caixa de entrada cheia | emails a mais | arrumar o email
+= Cancele newsletters que não lê e apague emails antigos com ficheiros grandes. Muitas vezes bastam dez minutos por mês.
+> Arrumar o email | m1
+# Tipp
+
+310 O que faço se o computador está lento?
+~ o pc demora muito | portátil lento | acelerar o computador
+= Reinicie-o e feche os programas de que não precisa. Veja depois o espaço livre e instale as atualizações pendentes.
+> Arrumar o computador | m3
+# Tipp
+
+311 Como limpo o teclado e o rato?
+~ migalhas no teclado | teclado sujo | teclas pegajosas
+= Desligue o aparelho e sacuda o teclado com cuidado. Depois passe um pano mal húmido.
+> Limpar o teclado | m3
+# Tipp
+
+312 Como partilho internet do telemóvel?
+~ hotspot | ponto de acesso | usar os dados do telemóvel no portátil
+= Ligue nas definições o ponto de acesso e ligue o outro dispositivo a esse wifi. Gasta os seus dados.
+> Ver os dados | m1
+# Tipp
+
+313 Como poupo dados do telemóvel?
+~ fico sem dados | gasto muitos dados | gigas esgotados
+= Descarregue vídeos e atualizações só com wifi e ative a poupança de dados nas definições. Aí vê também que app gasta mais.
+> Ver o consumo de dados | m1
+# Tipp
+
+604 O que faço se a impressora não imprime?
+~ a impressora não funciona | impressora encravada | imprime com riscas | impressora sem ligação
+= Desligue e ligue impressora e computador e veja papel, tinteiro e wifi. Apague os trabalhos pendentes. Se saírem riscas, faça a limpeza das cabeças.
+> Comprar tinteiros | i3
+# Tipp
+
+605 O que faço se o wifi não funciona?
+~ não tenho internet | a internet foi-se | sem ligação em casa | o router não dá
+= Desligue o router da tomada, espere 30 segundos e ligue-o outra vez. Se em poucos minutos não der, veja com o telemóvel se a operadora tem uma avaria.
+> Ligar para a operadora de internet | i1
+# Tipp
+
+606 Onde encontro a palavra-passe do wifi?
+~ senha do wifi | não sei a palavra-passe da internet | ver a senha do router
+= Quase sempre está por baixo do router. Se a mudou, vê-a nas definições de wifi de um telemóvel ou computador ligado.
+> Anotar a palavra-passe do wifi | i1
+# Tipp
+
+607 Como partilho o meu wifi com convidados?
+~ wifi para convidados | rede de visitas | código qr do wifi
+= Ligue no router o wifi de convidados, assim a sua rede continua protegida. Muitos telemóveis mostram nas definições de wifi um código QR para ler.
+> Ligar o wifi de convidados | i7
+# Tipp
+
+608 O que faço se me esqueci de uma palavra-passe?
+~ não me lembro da palavra-passe | repor a palavra-passe | recuperar a senha do meu email
+= Toque em «Esqueci-me da palavra-passe» na página de entrada. Recebe um email ou SMS para a mudar. Guarde a nova num gestor de palavras-passe.
+> Arrumar palavras-passe | i7
+# Tipp
+
+609 Como encontro o meu telemóvel perdido?
+~ perdi o telemóvel | localizar o telefone | fazer tocar o telemóvel | onde está o meu telemóvel | perdi o meu telemóvel
+= Abra noutro dispositivo «Encontrar» da Apple ou «Encontrar o Meu Dispositivo» da Google. Aí pode fazê-lo tocar, localizá-lo e bloqueá-lo.
+> Ligar a localização do telemóvel | i1
+# Tipp
+
+610 Como passo os dados para um telemóvel novo?
+~ mudar de telemóvel | passar contactos para o telefone novo | transferir fotos para o telemóvel novo
+= Ponha os dois telemóveis lado a lado e siga as instruções ao configurá-lo. Faça antes uma cópia de segurança, no WhatsApp também dentro da app.
+> Configurar o telemóvel novo | i3
+# Tipp
+
+611 O que faço antes de vender o meu telemóvel velho?
+~ vender o telefone | apagar tudo do telemóvel | repor definições de fábrica
+= Guarde os seus dados, termine a sessão da Apple ou Google e reponha as definições de fábrica. Tire também o cartão SIM.
+> Vender o telemóvel velho | i7
+# Tipp
+
+612 Como apago fotos do telemóvel?
+~ eliminar fotos | recuperar fotos apagadas | apaguei uma foto sem querer
+= Marque-as na galeria e toque no caixote do lixo. Costumam ficar uns 30 dias em «Apagados recentemente» e daí recuperam-se.
+> Escolher fotos | m3
+# Tipp
+
+613 Como apago uma app?
+~ desinstalar uma aplicação | tirar um programa do telemóvel | eliminar aplicações
+= Mantenha o ícone premido e escolha «Remover app» ou «Desinstalar». Uma assinatura ativa não termina com isso, cancele-a à parte.
+> Escolher apps | m3
+# Tipp
+
+614 Como apago a minha conta do Instagram ou Facebook?
+~ eliminar instagram | sair do facebook de vez | fechar conta redes sociais
+= Procure «eliminar conta» nas definições. Descarregue antes as suas fotos. Muitas vezes só se apaga de vez passados uns 30 dias.
+> Apagar a conta | i3
+# Tipp
+
+615 Como apago a cache?
+~ limpar o navegador | esvaziar a cache | apagar o histórico do navegador
+= Abra as definições do navegador, depois privacidade e «Limpar dados de navegação». Depois terá de voltar a entrar em algumas páginas.
+> Limpar dados do navegador | m3
+# Tipp
+
+616 Como reconheço uma loja online falsa?
+~ loja falsa | este site é de confiança | burla a comprar pela internet | site barato demais
+= Cuidado com preços baixíssimos, só pagamento adiantado e sem contactos. Procure o nome com a palavra «opiniões».
+> Verificar a loja | i1
+# Tipp
+
+618 Como sei se o meu computador tem um vírus?
+~ vírus no pc | aparecem janelas estranhas | malware | antivírus
+= Fica lento, mostra janelas estranhas ou abre páginas sozinho. Corte a internet, faça uma análise completa e depois mude as palavras-passe a partir de outro dispositivo.
+> Fazer uma análise de vírus | m1
+# Tipp
+
+619 Como reduzo o tamanho de um vídeo?
+~ vídeo grande demais | comprimir um vídeo | o vídeo não se envia
+= Ponha-o na nuvem e envie só a ligação. Ou corte o vídeo na galeria e escolha menos resolução.
+> Enviar o vídeo | i1
+# Tipp
+
+620 Como digitalizo um documento com o telemóvel?
+~ digitalizar com o telefone | passar um papel para pdf | scanner no telemóvel
+= No iPhone com «Notas» ou «Ficheiros» e a câmara, no Android no Google Drive com «Digitalizar». Ambos guardam em PDF.
+> Digitalizar papéis | i3
+# Tipp
+
+621 Como leio um código QR?
+~ ler um qr | abrir código qr | para que é o quadradinho com pontos
+= Abra a câmara, aponte ao código e toque na ligação que aparece. Veja antes se o endereço parece de confiança.
+> Experimentar um código QR | i1
+# Tipp
+
+622 Como silencio o telemóvel à noite?
+~ não incomodar | que o telefone não toque de noite | tirar o som enquanto durmo
+= Ponha nas definições «Não incomodar» com horas fixas. O despertador toca na mesma e pode deixar passar contactos importantes.
+> Configurar Não incomodar | i1
+# Tipp
+
+623 Como dura mais a bateria do portátil?
+~ a bateria do portátil acaba depressa | poupar bateria no portátil | portátil sempre ligado à corrente
+= Baixe o brilho, feche programas e ative a poupança de energia. Para que viva muito, tenha-a quase sempre entre 20 e 80 por cento.
+> Ver a bateria do portátil | m6
+# Tipp
+
+624 Porque aquece o meu telemóvel?
+~ o telefone queima | telemóvel quente | bateria inchada
+= Muitas vezes são jogos, navegação, sol ou o carregamento. Tire a capa, feche apps e ponha-o à sombra, nunca no frigorífico. Se a bateria inchar, não o use mais.
+> Verificar o telemóvel | i1
+# Tipp
+
+625 Porque não carrega o meu telemóvel?
+~ o carregador não funciona | o telemóvel não carrega | entrada de carregamento suja
+= Experimente primeiro outro cabo e carregador. Muitas vezes há pó na entrada, tire-o com cuidado com um palito de madeira e o telemóvel desligado.
+> Comprar um cabo de carregamento | i3
+# Tipp
+
+626 Como faço uma videochamada?
+~ videoconferência | reunião online | zoom como funciona | fazer uma chamada com câmara
+= Abra a ligação uns minutos antes e teste som e câmara. Sente-se virado para a luz e desligue o microfone quando não fala.
+> Testar a videochamada | i0
+# Tipp
+
+627 Como crio um endereço de email?
+~ abrir uma conta de email | email novo | fazer um gmail
+= Escolha um fornecedor como Gmail, GMX ou Outlook, um nome simples e uma palavra-passe forte. Indique também um telefone para a recuperar.
+> Criar o email | i1
+# Tipp
+
+628 Como cancelo uma newsletter?
+~ deixar de receber newsletter | publicidade a mais no email | correio não desejado | spam
+= No fim do email costuma estar «Cancelar subscrição». Se não conhece o remetente, não carregue em nada e marque-o como spam.
+> Cancelar a newsletter | i7
+# Tipp
+
+629 Que tamanho de televisor combina com a minha sala?
+~ quantas polegadas de televisão | televisão grande demais | distância ao televisor
+= Meça a distância ao sofá em centímetros e divida-a por cerca de quatro. Com 2,5 metros são umas 60 polegadas se gosta de grande, senão um pouco menos.
+> Medir para o televisor | i7
+# Tipp
+
+1104 Devolvem-me dinheiro se a internet falhar?
+~ avaria de internet indemnização | dias sem internet | compensação da operadora
+= Na Alemanha sim: com um corte total cabe-lhe uma compensação a partir do terceiro dia depois de avisar. Avise logo e anote a data.
+> Perguntar à operadora de internet | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-langsam-oder-ausgefallen-was-betroffene-tun-koennen-12763
+
+1105 Com que aviso se cancela um contrato de telemóvel?
+~ fidelização do telemóvel | mudar de operadora | cancelar o tarifário
+= Na Alemanha, no fim da fidelização com um mês de aviso no máximo. Depois pode sair a qualquer momento com um mês de aviso.
+> Cancelar o contrato do telemóvel | l35
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/anbieter-wechseln-so-ermitteln-sie-ihren-kuendigungstermin-13709
+
+1106 Custa mais usar o telemóvel noutros países da UE?
+~ roaming | usar dados no estrangeiro | internet na suíça telemóvel | ligar da turquia
+= Na UE não, aí navega e telefona como em casa. Na Suíça, na Turquia, em barcos e no avião pode ficar muito caro, desligue aí os dados em roaming.
+> Ver o roaming de dados | l1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internationales-roaming-bei-wlan-und-mobilfunk-kostenfallen-vermeiden-27954
+
+1107 Como me protejo de assinaturas indesejadas no telemóvel?
+~ cobranças estranhas na fatura do telemóvel | serviços de terceiros | sms de valor acrescentado
+= Peça grátis à operadora que bloqueie os serviços de terceiros. Veja a fatura todos os meses e reclame logo por escrito o que não é seu.
+> Ver a fatura do telemóvel | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/drittanbietersperre-schutz-vor-ungewollten-abos-12613
+
+1108 Piratearam a minha conta, o que faço?
+~ conta pirateada | alguém entrou no meu email | hackearam o meu instagram | não consigo entrar mudaram-me a senha
+= Mude logo a palavra-passe, também onde usa a mesma. Ative a verificação em dois passos e avise os seus contactos. Se já não consegue entrar, use a ajuda do fornecedor.
+> Mudar palavras-passe | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/erste-hilfe-bei-gehackten-onlinekonten-63228
+
+1109 Recebi uma mensagem «Olá mãe», o que é?
+~ o meu filho escreve-me de outro número | burla do filho em apuros | mãe estraguei o telemóvel | olá pai olá mãe
+= É quase de certeza uma burla. Não envie dinheiro e ligue ao seu filho para o número de sempre. Bloqueie o remetente e vá à polícia se já pagou.
+> Avisar a família da burla | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/hallo-mama-hallo-papa-betrugsversuche-ueber-whatsapp-und-sms-72910
+
+1110 Como vendo com segurança em anúncios de segunda mão?
+~ vender no olx | vender coisas usadas | burla ao vender pela internet
+= Escreva só no chat da plataforma e não abra ligações de pagamento que lhe mandem. Nunca dê dados do cartão para receber. O mais seguro é entregar e receber em mão.
+> Rever o anúncio | i3
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/betrug-mit-kleinanzeigen-diese-maschen-sollten-sie-kennen-110389
+
+1111 A minha encomenda não chegou, o que faço?
+~ encomenda não entregue | diz entregue e não a tenho | pacote perdido
+= Escreva ao vendedor, não à transportadora. Nas compras online é ele que tem o risco até a encomenda estar nas suas mãos. Dê-lhe um prazo para a repor ou devolver o dinheiro.
+> Perguntar ao vendedor pela encomenda | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083
+
+1112 Posso devolver algo sem a caixa original?
+~ devolver sem embalagem | deitei fora a caixa e quero devolver | devolução de compra online
+= Sim, nas compras online pode devolvê-lo também sem a caixa original. Embale-o bem para chegar inteiro.
+> Devolver a encomenda | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/muss-ich-online-bestellte-ware-in-der-originalverpackung-zurueckschicken-28096
+
+1205 Como torno mais rápido o meu telemóvel velho?
+~ o telemóvel está lento | telefone lento | acelerar o telemóvel
+= Liberte pelo menos dez por cento da memória, apague apps sem uso e reinicie. Depois instale as atualizações. Se não ajudar, faça cópia e reponha as definições de fábrica.
+> Arrumar o telemóvel | m3
+# Tipp
+
+1206 Como mudo o toque de chamada?
+~ pôr outra melodia | som do telemóvel | música quando me ligam
+= Nas definições, em «Sons», está «Toque». Para uma pessoa concreta, nos contactos com «Editar».
+> Mudar o toque | i1
+# Tipp
+
+1207 Como aumento a letra do telemóvel?
+~ não vejo bem as letras do telemóvel | texto maior | letra pequena no telefone
+= Nas definições, em «Ecrã» e depois «Tamanho do texto». Mova a barra para a direita até ler bem.
+> Ajustar o tamanho da letra | i1
+# Tipp
+
+1208 Como ponho um despertador no telemóvel?
+~ alarme | que o telemóvel me acorde | pôr o despertador para as sete
+= Abra a app «Relógio», toque em «Alarme» e depois no mais. Quase sempre toca mesmo com o telemóvel em silêncio. Veja antes o volume.
+> Pôr o despertador | d1
+# Tipp
+
+1209 Como escrevo uma mensagem no WhatsApp?
+~ mandar um whatsapp | mensagem de voz | apagar uma mensagem do whatsapp
+= Abra uma conversa, escreva em baixo e carregue na seta. O microfone grava um áudio. Para apagar, mantenha a mensagem premida e escolha «Eliminar para todos».
+> Escrever à família pelo WhatsApp | i1
+# Tipp
+
+1210 Como guardo as minhas conversas do WhatsApp?
+~ cópia de segurança do whatsapp | passar o whatsapp para o telemóvel novo | não perder as conversas
+= No WhatsApp, em «Definições», «Conversas» e «Cópia de segurança». Faça-a antes de trocar de telemóvel e entre no novo com o mesmo número.
+> Guardar as conversas do WhatsApp | m1
+# Tipp
+
+1211 Como bloqueio um número?
+~ chamadas incómodas | bloquear alguém | não quero que me ligue | desbloquear um contacto
+= Abra a lista de chamadas, toque no número e escolha «Bloquear». No WhatsApp faz-se na conversa, em cima no nome. No mesmo sítio desfaz-se.
+> Rever números bloqueados | m6
+# Tipp
+
+1212 Como ligo o telemóvel ao televisor?
+~ ver o telemóvel na televisão | espelhar o ecrã | passar fotos para a televisão | chromecast
+= Os dois devem estar no mesmo wifi. Puxe para baixo as definições rápidas do telemóvel e toque em «Transmitir» ou «Smart View», depois escolha o televisor. Senão, ajuda um cabo HDMI.
+> Comprar um cabo HDMI | i3
+# Tipp
+
+1213 O que faço se a televisão não tem imagem?
+~ a televisão não dá | ecrã preto na televisão | sem sinal | o comando não funciona
+= Desligue-a da tomada um minuto e ligue-a outra vez. Veja a entrada escolhida, por exemplo HDMI 1, e os cabos. Se o comando não responde, troque as pilhas.
+> Comprar pilhas para o comando | i1
+# Tipp
+
+1214 Como faço um PDF?
+~ criar um pdf | converter em pdf | guardar como pdf | passar word para pdf
+= Abra o ficheiro ou a foto, escolha «Imprimir» e como impressora «Guardar como PDF». No Word, com «Guardar como».
+> Guardar o documento em PDF | i1
+# Tipp
+
+1215 Como copio e colo texto?
+~ copiar e colar | control c control v | copiar texto no telemóvel
+= No computador marca o texto, copia com Ctrl e C e cola com Ctrl e V. No telemóvel mantenha uma palavra premida e toque em «Copiar», depois carregue muito tempo no campo novo e «Colar».
+> Copiar texto | i0
+# Tipp
+
+1720 O que é a inteligência artificial?
+~ ia o que é | chatgpt | como funciona a ia
+= Programas que aprendem com muitíssimos exemplos, por exemplo a escrever textos ou reconhecer imagens. Soam muito seguros, mas podem enganar-se. Verifique o importante e não dê dados privados.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz
+
+1721 O que é a nuvem na informática?
+~ armazenamento na nuvem | icloud e google drive | guardar na nuvem é seguro
+= Espaço na internet, os seus ficheiros estão em computadores do fornecedor. Acede a partir de qualquer dispositivo e não perde nada se o telemóvel se estragar. Proteja-a com palavra-passe forte e segundo fator.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cloud_Computing
+
+1722 O que é uma VPN?
+~ vpn para que serve | wifi público seguro | navegar protegido
+= Um túnel protegido para os seus dados na internet. Serve num wifi aberto, por exemplo num café, ou para trabalhar a partir de casa. As gratuitas muitas vezes vendem os seus dados.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtual_Private_Network
+
+1723 O que são cookies?
+~ aceitar cookies | rejeitar cookies | aviso de cookies nos sites
+= Pequenos ficheiros que um site guarda no seu navegador, por exemplo para o carrinho ou a publicidade. Carregue à vontade em «Rejeitar» ou «Só necessários». Apagam-se nas definições do navegador.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/HTTP-Cookie
+
+1724 O que significa 5G?
+~ diferença 4g e 5g | lte | internet móvel rápida
+= A quinta geração da rede móvel, mais rápida do que o 4G, que também se chama LTE. Precisa de um telemóvel e um tarifário compatíveis e de cobertura na sua zona.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/5G
+
+1725 De que velocidade de internet preciso?
+~ megas para casa | internet para ver filmes | quantos megas contrato
+= Para uma pessoa costumam bastar 50 Mbit por segundo, para uma família que vê séries são confortáveis 100 ou mais. Para um filme em 4K contam-se uns 25. Faça primeiro um teste junto ao router.
+> -
+# Tipp
+
+1726 Como preparo um telemóvel para pessoas mais velhas?
+~ telemóvel para a avó | telefone fácil para os meus pais | simplificar o telemóvel
+= Letra grande, toque alto e só as apps mais importantes no primeiro ecrã. Ponha favoritos com foto e contactos de emergência. Escreva os três passos mais importantes num papel.
+> -
+# Tipp
+
+1727 Como ponho um contacto de emergência no telemóvel?
+~ dados médicos no telemóvel | ficha médica | a quem ligar em caso de acidente
+= No iPhone na app «Saúde», em «Ficha médica», no Android nas definições, em «Segurança e emergência». Assim quem o ajudar vê-os mesmo com o telemóvel bloqueado.
+> Pôr o contacto de emergência | i1
+# Tipp

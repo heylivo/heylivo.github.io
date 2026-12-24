@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 46; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 47; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -280,6 +280,37 @@
       never: /(^| )(dzien wolny|dni wolne|dni ustawowo|dzien ustawowo)( |$)|^(a |i )?(w|we|na) \S+( \S+)?$|(^| )(ktora (jest )?godzina|strefa czasowa|roznica czasu|jaka (jest |bedzie )?pogoda|czy (pada|bedzie padac)|bedzie padac|jak (cieplo|zimno) (jest|bedzie)|ile (to|jest|to jest) \d+)( |$)/,
       asks: /^(jak|co|kiedy|gdzie|dlaczego|czemu|jaki\S*|ktor\S*|kto|czy|ile|czym|skad|po co) ./,
       next: /^((a|i|albo|ale)( (co z|w|na|dla|z|przy|do))?|co z|a co z)( |$)|^(?=jak |kiedy )/
+    },
+    pt: {
+      stop: "que quem qual quais como quando onde aonde porque por quanto quanta quantos quantas e sao era ser esta estao estou estar foi ha tenho tem temos ter posso pode podem podemos poder devo deve devem deveria preciso precisa precisam faz fazem fazer faco quero quer a o as os um uma uns umas ao aos do da dos das de no na nos nas num numa dum duma ou com sem para pelo pela pelos pelas mas em ate desde entre sobre segundo se nao nem tao muito mais menos eu tu voce ele ela eles elas me te lhe lhes meu minha meus minhas seu sua seus suas teu tua isto este estes estas isso esse essa aquele aquela aqui ali ja ainda so sempre nunca bem melhor corretamente exatamente aproximadamente favor livo hey diga vez vezes agora entao cada todo toda todos todas ano anos dia dias hora horas minuto minutos dura duram durar tempo mantem conserva serve ir vai vou por ponho app heylivo cerca la lo",
+      weak: "comer como come beber mes meses pronto ajuda ajudam ajudar mau dar encontrar rapido hoje pessoa pessoas cozinha quarto casa",
+      common: "algo outro outra diferente comecar parece cedo trazer pensar claramente fora realmente simplesmente finalmente primeiro ultimo bastante inteiro pertence normalmente acreditar mesmo mesma grande feio ouvir enquanto algum alguma saber funciona pequeno pouco estranho infelizmente talvez atencao naturalmente bonito ninguem normal passar passa passo repente tento tentar problema regularmente calmo coisa coisas pior lindo dificil ver tarde constantemente forte preocupa procurar conselho conselhos dica dicas ideia ideias maneira forma super total tirar",
+      same: ["custa custar custo custam preco pagar caro barato tarifa", "gratis gratuito", "telemovel telefone celular smartphone", "computador portatil pc laptop", "mudar trocar substituir renovar", "limpar lavar limpeza lavagem", "verificar rever controlar", "lembrete notificacao aviso", "apagar eliminar remover", "conta sessao", "recibo fatura talao", "cheira cheiro fede", "mudanca", "viagem ferias viajar", "trabalho emprego posto", "salario ordenado vencimento", "despedido despedimento demissao", "sanita retrete wc banheiro", "televisao tele tv", "bicicleta bici", "lixo residuos", "crianca filho filha criancas bebe filhos", "doi dor doer doem dores", "medico doutor", "apartamento habitacao", "carro automovel", "internet wifi", "chefe empresa patrao", "batatas batata", "feijao feijoes", "frigorifico geladeira", "congelar congelador congelado", "aprender", "cancelar rescindir"],
+      end: /(acoes|acao|ando|endo|indo|adas|ados|idas|idos|ada|ado|ida|ido|amos|emos|imos|oes|aes|ais|eis|ens|res|ar|er|ir|am|em|ao|as|os|es|a|o|e|s|r)$/,
+      type: {
+        often: /(^| )(com que frequencia|quantas vezes|de quanto em quanto tempo|de quant[oa]s em quant[oa]s)( |$)/,
+        keep: /(^| )(dura|duram|conserva|conservam|conservo|guardo|guardar|aguenta|aguentam|armazen\S*|caduca|validade)( |$)/,
+        long: /(^| )(quanto (tempo|dura|duram|demora|demoram)|quant(os|as) (minutos|horas)|duracao)( |$)/,
+        mins: /(^| )(quant(os|as) (minutos|horas)|quanto tempo .*(cozer|coze|cozo|cozem|assar|fritar|ferver|forno))/,
+        bad: /(^| )(estragad\S*|fora de prazo|fora do prazo|bolor|mofo|passad\S*|ainda (esta|estao) bo\S*|ainda se pode comer)( |$)/,
+        when: /(^| )(quando|a que horas|que mes|em que mes|com quanta antecedencia|com quanto tempo|melhor altura)( |$)/,
+        much: /(^| )(quant(o|a|os|as)|quantidade)( |$)/,
+        warm: /(^| )(graus|temperatura|calor|quente|frio)( |$)/,
+        cost: /(^| )(custa|custam|preco|custo|caro|pagar|vale)( |$)/,
+        where: /(^| )(onde|aonde)( |$)/,
+        size: /(^| )(que (altura|idade|tamanho|distancia|comprimento|profundidade|velocidade)|qual (e )?(a|o) (altura|tamanho|distancia|comprimento|profundidade|velocidade)|quanto (mede|pesa)|quantos anos)( |$)/,
+        who: /(^| )(quem)( |$)/,
+        may: /(^| )(permitido|proibido|toxic\S*|venenos\S*|legal)( |$)/
+      },
+      mine: /(^| )(meu|minha|meus|minhas|noss\S*|tenho)( |$)/,
+      howto: /^(como |porque |por que |o que (faco|posso|devo|se |preciso|ajuda|e preciso|escrevo|digo|ponho) ?|posso |pode se |tenho (que|de) |devo |qual e )/,
+      fact: /^quando (e|sao|foi|comeca|calha|acabou|terminou|se) (?!((o|a|os|as) )?(meu|minha|meus|minhas|noss\S*) )/, plain: /^(quem|o que|que|porque|por que|como|com que frequencia|e preciso) /,
+      back: /cancel|devol|reembols|desist|troc/,
+      own: /^quem .*(hoje|amanha|agora)( |$)|^quando (tenho|tinha|tive|vou|devo)( |$)|^quando (e|sao|caduca|expira|vence|termina|comeca|acaba|era|foi) |^quant(o|a|os|as) (tempo |dias |semanas |meses |horas |noites )?.*(me resta|me restam|faltam?)( |$)|^quantos anos (tem|tenho|faz)( |$)|^quant(o|os|as) (tempo|dias|semanas|meses|horas|noites)( .*)? (ate|para)( |$)/,
+      app: /(^| )(livo|heylivo|app|aplicacao)( |$)/,
+      never: /(^| )(feriados?)( |$)|^(e )?(em|no|na) \S+( \S+)?$|(^| )(que horas sao|diferenca horaria|fuso horario|que tempo faz|vai chover|chove|neva|quant(o|a) (e|sao|da) \d+)( |$)/,
+      asks: /^(como|o que|que|quando|onde|porque|por que|qual|quais|quem|posso|pode|devo|ha|e|sao|tenho|quant\S+|com que|preciso|a que) ./,
+      next: /^((e|ou|mas)( (com|para|em|se|no|na))?|que tal|e quanto a)( |$)|^(?=como |quando )/
     }
   };
   var data = {}; // Sprache -> { list, words, n }
@@ -569,8 +600,8 @@
     if (due < t) due = new Date(t.getFullYear() + 1, n - 1, +m[3]);
     return { due: toISO(due), every: 12, everyDays: 0, lead: 7 };
   }
-  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."], nl: ["Dat staat op heylivo.com.", "Dat staat hier: {q}.", "Dat is een algemene tip."], pl: ["To jest na heylivo.com.", "To jest tutaj: {q}.", "To ogólna wskazówka."] };
-  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."], nl: ["Ik weet het niet zeker. Bedoel je: ‘{q}’", "Anders onthoud ik je vraag en leer ik verder."], pl: ["Nie jestem pewien. Czy chodzi ci o: „{q}”", "W przeciwnym razie zapamiętam twoje pytanie i będę się uczyć."] };
+  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."], nl: ["Dat staat op heylivo.com.", "Dat staat hier: {q}.", "Dat is een algemene tip."], pl: ["To jest na heylivo.com.", "To jest tutaj: {q}.", "To ogólna wskazówka."], pt: ["É o que diz heylivo.com.", "Está escrito aqui: {q}.", "É um conselho geral."] };
+  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."], nl: ["Ik weet het niet zeker. Bedoel je: ‘{q}’", "Anders onthoud ik je vraag en leer ik verder."], pl: ["Nie jestem pewien. Czy chodzi ci o: „{q}”", "W przeciwnym razie zapamiętam twoje pytanie i będę się uczyć."], pt: ["Não tenho a certeza. Quis dizer: «{q}»", "Se não, guardo a sua pergunta e continuo a aprender."] };
   function give(r) {
     told = r;
     root.livoSource = r.q ? { label: "Quelle: " + r.q, short: r.q, href: r.u || "" } : null;

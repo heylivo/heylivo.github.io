@@ -1,0 +1,65 @@
+133 Quando peço um novo cartão de cidadão?
+~ renovar o cartão de cidadão | bilhete de identidade caducado | o meu cartão de cidadão caduca em breve | documento de identificação novo
+= Cerca de 6 a 8 semanas antes de caducar. Marque a ida ao serviço de preferência ainda mais cedo.
+> Renovar o cartão de cidadão | l56
+# Stadt Bonn | https://www.bonn.de/vv/produkte/Personalausweis-oder-Reisepass-abholen
+
+134 Quanto demora um passaporte novo?
+~ renovar o passaporte | passaporte urgente | tirar o passaporte | passaporte caducado
+= Na Alemanha cerca de quatro ou cinco semanas, antes das férias muitas vezes mais. Pagando mais, com urgência demora poucos dias.
+> Levantar o passaporte | i28
+# Stadt München | https://stadt.muenchen.de/service/info/reisepass/1063453/
+
+135 Que mudanças de morada faço ao mudar de casa?
+~ registar a nova morada | avisar da mudança | alteração de morada | a quem aviso se mudar de casa
+= Registo de morada, banco, seguros, empregador, luz, internet e carro. Peça também nos correios o reencaminhamento das cartas.
+> Alterar a morada | l0
+# Tipp
+
+136 Quanto tempo guardo um talão de compra?
+~ guardar o recibo | garantia sem talão | conservar faturas de compras
+= Em aparelhos pelo menos dois anos, enquanto puder reclamar defeitos. Tire uma foto, porque os talões apagam-se.
+> Termina a garantia | i730
+# Verbraucherzentrale Niedersachsen | https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/aufbewahrungsfristen-kann-das-weg-120019
+
+137 De quanto em quanto tempo revejo os meus seguros?
+~ comparar seguros | tenho seguros a mais | pago muito de seguro | rever as apólices
+= A cada dois ou três anos e sempre depois de uma mudança, um casamento ou o nascimento de um filho.
+> Rever os seguros | m24
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/check-welche-versicherungen-brauche-ich-113573
+
+299 Preciso de uma procuração preventiva?
+~ quem decide por mim se adoecer | procuração de saúde | documento para quando não puder decidir | procuração para os meus filhos
+= Faz sentido para qualquer adulto. Senão, em caso grave talvez seja um tribunal a decidir quem age por si.
+> Rever a procuração preventiva | m24
+# Justizministerium NRW | https://www.justiz.nrw/BS/lebenslagen/familie/Betreuungsverfahren/vorsorgevollmacht
+
+300 Quanto tempo guardo papéis importantes?
+~ que documentos posso deitar fora | arquivar papéis | arrumar documentos | guardar contratos
+= Diplomas, certidões e papéis da reforma, para sempre. Os contratos, até acabarem e mais uns três anos.
+> Arrumar os papéis | m12
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/aufbewahrungspflichten-welche-unterlagen-muss-ich-wie-lange-behalten-84296
+
+1962 Como apresento uma queixa à polícia?
+~ denunciar um roubo | roubaram-me | ir à polícia | queixa pela internet | roubaram-me a bicicleta
+= Em qualquer esquadra ou, em muitos sítios, pela internet. Leve identificação, fotos e talões, e numa bicicleta o número do quadro. Em perigo ligue para o 112, na Alemanha também para o 110.
+> Participar o roubo ao seguro | i1
+# Tipp
+
+1965 Pode-se fazer churrasco na varanda?
+~ grelhar na varanda | churrasco no terraço | assar carne na varanda | os vizinhos queixam-se do fumo
+= Na Alemanha quase sempre sim, se o contrato não o proibir e não entrar fumo em casa do vizinho. Melhor elétrico ou a gás. No parque, só onde for permitido.
+> -
+# Tipp
+
+1966 Posso fumar na varanda?
+~ fumar no terraço | o vizinho fuma na varanda | fumo de tabaco do vizinho
+= Na Alemanha, em princípio sim. Se o fumo incomodar muito os vizinhos, um juiz pode fixar horários. O melhor é entenderem-se.
+> -
+# Tipp
+
+1967 Onde vejo quando passa a recolha do lixo?
+~ recolha do lixo | em que dia levam o papel | calendário dos resíduos | quando passa o camião do lixo
+= Está no calendário de resíduos do seu município, muitas vezes também numa app. Registe os dias uma vez e eu lembro-o na véspera à noite.
+> Pôr o contentor do lixo na rua | d14
+# Tipp
