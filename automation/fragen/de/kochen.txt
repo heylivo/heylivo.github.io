@@ -2105,7 +2105,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/m/moehren
 
 1056 Was mache ich mit schrumpeligen Äpfeln?
-~ äpfel schrumpelig | alte äpfel verwerten | zu viele äpfel | was mache ich mit vielen äpfeln | apfelmus kochen | wie mache ich apfelmus | apfelreste verwerten
+~ äpfel schrumpelig | alte äpfel verwerten | zu viele äpfel | was mache ich mit vielen äpfeln | apfelmus kochen | apfelreste verwerten
 = Koch daraus Apfelmus: Schälen, würfeln, mit wenig Wasser etwa 15 Minuten weich kochen und pürieren. Auch Apfelkuchen oder Pfannkuchen mit Apfel gelingen damit gut.
 > Apfelmus kochen | i1
 # Tipp
@@ -2219,7 +2219,7 @@
 # Tipp
 
 1174 Wie mache ich Hummus?
-~ hummus rezept | hummus selber machen | kichererbsen dip | hummus cremig | hummus ohne tahini | hummus machen | was kann ich aus kichererbsen machen | kichererbsen rezept
+~ hummus rezept | hummus selber machen | kichererbsen dip | hummus cremig | hummus ohne tahini | hummus machen | kichererbsen rezept
 = Püriere eine Dose Kichererbsen mit zwei Esslöffeln Tahini, Zitronensaft, Knoblauch, Salz und etwas eiskaltem Wasser. Das kalte Wasser macht ihn cremig.
 > Kichererbsen einkaufen | i1
 # Tipp
@@ -2297,7 +2297,7 @@
 # Tipp
 
 1187 Was koche ich an Silvester?
-~ silvester essen | silvester essen ideen | raclette zutaten | was braucht man für raclette | fondue zutaten | raclette wie viel käse pro person | silvesteressen | fingerfood silvester | wie viel käse raclette
+~ silvester essen | silvester essen ideen | raclette zutaten | fondue zutaten | raclette wie viel käse pro person | silvesteressen | fingerfood silvester | wie viel käse raclette
 = Raclette und Fondue sind ideal, weil alle zusammen am Tisch sitzen. Für Raclette rechne pro Person etwa 200 Gramm Käse und 200 Gramm Kartoffeln, dazu Gemüse, Schinken und Soßen.
 > Einkaufen für Silvester | y12-29
 # Tipp
@@ -3254,4 +3254,22 @@
 ~ billig kochen | günstige gerichte | kochen mit wenig geld | essen für 5 euro | was kochen am monatsende
 = Günstig und gut sind Linsen, Kartoffeln, Nudeln, Eier, Kohl und Haferflocken. Mit Wochenplan und Einkaufszettel wirfst du weniger weg, das spart am meisten.
 > Wochenplan schreiben | d7
+# Tipp
+
+2783 Was braucht man für Raclette?
+~ raclette ideen | raclette einkaufsliste | was gehört zu raclette | raclette vegetarisch
+= Raclettekäse, kleine gekochte Kartoffeln, Paprika, Pilze, Mais, Zwiebeln, Ananas, Schinken oder Hähnchen. Dazu Essiggurken, Brot und Soßen. Rechne pro Person 200 g Käse und 250 g Kartoffeln.
+> -
+# Tipp
+
+2784 Wie mache ich Apfelmus?
+~ apfelkompott | apfelmus ohne zucker | äpfel einkochen | apfelbrei | viele äpfel verwerten
+= Ein Kilo Äpfel schälen, klein schneiden und mit einem Schuss Wasser und Zitrone 15 Minuten weich kochen. Zerdrücken und nach Geschmack Zimt und Zucker dazu. Heiß in saubere Gläser gefüllt hält es Monate.
+> -
+# Tipp
+
+2785 Was kann ich aus Kichererbsen machen?
+~ kichererbsen aus der dose | kichererbsen kochen wie lange | kichererbsen rösten | eintopf mit kichererbsen | kichererbsencurry
+= Curry mit Kokosmilch, Hummus, Salat oder im Ofen 30 Minuten geröstet als Snack. Getrocknete weichst du über Nacht ein und kochst sie etwa eine Stunde.
+> -
 # Tipp

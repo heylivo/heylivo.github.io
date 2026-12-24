@@ -139,7 +139,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Afrikanischer_Elefant
 
 1325 Was ist das schnellste Tier der Welt?
-~ schnellstes tier | schnellstes tier der welt | welches tier ist das schnellste | wie schnell ist ein gepard | schnellstes landtier | wie schnell fliegt ein wanderfalke | welches tier ist am schnellsten | welches tier auf der welt ist am schnellsten
+~ schnellstes tier | schnellstes tier der welt | welches tier ist das schnellste | schnellstes landtier | wie schnell fliegt ein wanderfalke | welches tier ist am schnellsten | welches tier auf der welt ist am schnellsten
 = Der Wanderfalke, im Sturzflug schafft er mehr als 320 km/h. An Land ist es der Gepard mit gut 90 km/h, aber nur für wenige Sekunden.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wanderfalke
@@ -829,7 +829,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Schach
 
 1441 Wie lange dauert ein Basketballspiel?
-~ basketball dauer | basketball spielzeit | wie viele spieler beim basketball | basketball mannschaft spieler | wie hoch hängt ein basketballkorb | basketballkorb höhe
+~ basketball dauer | basketball spielzeit | wie viele spieler beim basketball | basketball mannschaft spieler | basketballkorb höhe
 = Viermal 10 Minuten, in der NBA viermal 12. Auf dem Feld stehen fünf Spieler je Team, der Korb hängt in 3,05 Metern Höhe.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Basketball
@@ -871,7 +871,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/MfG
 
 1448 Was bedeutet FYI?
-~ fyi | fyi bedeutung | was heißt fyi | was bedeutet asap | was heißt asap | asap bedeutung | was bedeutet tbd
+~ fyi | fyi bedeutung | was heißt fyi | was heißt asap | asap bedeutung | was bedeutet tbd
 = „For your information“, auf Deutsch: zu deiner Information. ASAP heißt „so schnell wie möglich“.
 > -
 # Wiktionary | https://de.wiktionary.org/wiki/FYI
@@ -961,7 +961,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Deutsches_Alphabet
 
 1463 Welche Religion hat die meisten Anhänger?
-~ größte religion der welt | größte religion | weltreligionen | welche weltreligionen gibt es | wie viele weltreligionen gibt es | die fünf weltreligionen
+~ größte religion der welt | größte religion | weltreligionen | wie viele weltreligionen gibt es | die fünf weltreligionen
 = Das Christentum mit über zwei Milliarden, danach der Islam. Als Weltreligionen zählt man meist auch Hinduismus, Buddhismus und Judentum.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Weltreligion
@@ -1201,7 +1201,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Postskriptum
 
 1503 Was bedeutet Feng Shui?
-~ feng shui | feng shui bedeutung | was ist feng shui | feng shui schlafzimmer | was ist yoga | yoga bedeutung
+~ feng shui | feng shui bedeutung | was ist feng shui | feng shui schlafzimmer | yoga bedeutung
 = Eine Lehre aus China, nach der man Räume so einrichtet, dass man sich darin wohlfühlt. Wörtlich heißt es „Wind und Wasser“.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Feng_Shui
@@ -2065,13 +2065,13 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Zebra
 
 1867 Wie viel frisst ein Elefant?
-~ elefant | wie alt wird ein elefant | unterschied afrikanischer indischer elefant | elefant gewicht
+~ elefant | unterschied afrikanischer indischer elefant | elefant gewicht
 = Rund 150 Kilo Pflanzen am Tag, dazu trinkt er oft über 100 Liter Wasser. Ein großer Bulle wiegt bis zu sechs Tonnen. Afrikanische Elefanten haben größere Ohren als asiatische.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 1868 Wo leben Pinguine?
-~ pinguine | wo gibt es pinguine | fressen eisbären pinguine | wo leben eisbären | können pinguine fliegen
+~ pinguine | wo gibt es pinguine | fressen eisbären pinguine | können pinguine fliegen
 = Auf der Südhalbkugel, viele in der Antarktis. Eisbären leben im Norden, darum treffen sie sich nie. Fliegen können Pinguine nicht, aber sehr gut tauchen.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Pinguine
@@ -2281,7 +2281,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Ironie
 
 1903 Was ist ein Synonym?
-~ synonym | gegenteil von synonym | antonym | was ist eine metapher | metapher
+~ synonym | gegenteil von synonym | antonym | metapher
 = Ein Wort mit gleicher oder sehr ähnlicher Bedeutung, etwa „Apfelsine“ und „Orange“. Das Gegenteil heißt Antonym, zum Beispiel „heiß“ und „kalt“.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Synonymie
@@ -2341,7 +2341,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Schwarzes_Loch
 
 1913 Wer war der erste Mensch im All?
-~ erster mensch im weltall | juri gagarin | erster deutscher im all | erste frau im all | was ist die iss
+~ erster mensch im weltall | juri gagarin | erster deutscher im all | erste frau im all
 = Juri Gagarin aus der Sowjetunion am 12. April 1961. Die erste Frau war 1963 Walentina Tereschkowa, der erste Deutsche 1978 Sigmund Jähn.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Juri_Alexejewitsch_Gagarin
@@ -2365,7 +2365,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 Was ist ein Kompromiss?
-~ kompromiss | was ist demokratie | demokratie einfach erklärt | was ist eine diktatur | was bedeutet demokratie
+~ kompromiss | demokratie einfach erklärt | was ist eine diktatur | was bedeutet demokratie
 = Beide geben etwas nach, damit eine Lösung für alle passt. In der Demokratie, also wenn das Volk seine Regierung wählt, gehört das zum Alltag. In einer Diktatur bestimmt einer allein.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -4091,3 +4091,63 @@
 = In der Antarktis: An der Station Wostok wurden 1983 minus 89,2 Grad gemessen. Der kälteste bewohnte Ort ist Oimjakon in Russland.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wostok-Station
+
+2786 Welche Weltreligionen gibt es?
+~ welche religionen gibt es | unterschied christentum islam
+= Christentum, Islam, Hinduismus, Buddhismus und Judentum. Judentum, Christentum und Islam glauben an einen einzigen Gott und gehen auf Abraham zurück.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weltreligion
+
+2787 Was ist die ISS?
+~ raumstation | internationale raumstation | wie hoch fliegt die iss | leben im weltall | astronauten station
+= Die Internationale Raumstation. Sie fliegt in etwa 400 Kilometern Höhe und umrundet die Erde in rund 93 Minuten. Seit November 2000 leben dort ständig Menschen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internationale_Raumstation
+
+2788 Wie alt wird ein Elefant?
+~ lebenserwartung elefant | elefanten alter | wie lange lebt ein elefant | ältester elefant | elefant jahre
+= Elefanten werden etwa 60 bis 70 Jahre alt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+2789 Wie schnell ist ein Gepard?
+~ gepard geschwindigkeit | schnellste raubkatze | gepard km/h | schnellster läufer im tierreich | wie schnell läuft ein gepard
+= Er schafft kurz etwa 93 Kilometer pro Stunde, oft liest man auch höhere Werte. Nach wenigen Hundert Metern ist er erschöpft.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gepard
+
+2790 Wo leben Eisbären?
+~ eisbär lebensraum | eisbären pinguine | größtes raubtier an land | eisbär gewicht | haben eisbären schwarze haut
+= Rund um den Nordpol, also in der Arktis. Pinguinen begegnen sie nie, die leben auf der Südhalbkugel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eisbär
+
+2791 Was ist eine Metapher?
+~ metapher beispiel | stilmittel | bildliche sprache | vergleich und metapher | rhetorische mittel
+= Ein Sprachbild: Man benutzt ein Wort im übertragenen Sinn, zum Beispiel „ein Meer von Blumen“. Beim Vergleich steht „wie“ dabei.
+> -
+# Tipp
+
+2792 Was bedeutet ASAP?
+~ asap | so schnell wie möglich abkürzung | englische abkürzungen büro | tbd bedeutung | eod bedeutung
+= „As soon as possible“, also so schnell wie möglich. TBD heißt „wird noch geklärt“, EOD „bis Feierabend“.
+> -
+# Tipp
+
+2793 Was ist Demokratie?
+~ herrschaft des volkes | monarchie unterschied | diktatur
+= Das Volk entscheidet, meist indem es wählt. Regierung, Parlament und Gerichte sind getrennt und kontrollieren sich. In einer Diktatur entscheidet einer oder eine Gruppe allein.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Demokratie
+
+2794 Wie hoch hängt ein Basketballkorb?
+~ basketball korb höhe | volleyballnetz höhe | tischtennisplatte maße | netzhöhe volleyball | wie lang ist eine tischtennisplatte
+= Der Korb hängt in 3,05 Metern Höhe. Das Volleyballnetz ist bei Männern 2,43 und bei Frauen 2,24 Meter hoch. Eine Tischtennisplatte misst 2,74 × 1,525 Meter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Volleyball
+
+2795 Was ist Yoga?
+~ yoga für anfänger | yoga übungen | sonnengruß | pilates unterschied | yoga zu hause
+= Übungen für Körper, Atem und Ruhe, ursprünglich aus Indien. Zum Anfangen reichen zehn Minuten am Tag auf einer Matte, zum Beispiel mit Katze-Kuh, herabschauendem Hund und Kindhaltung.
+> Yoga machen | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Yoga
