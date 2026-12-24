@@ -1,0 +1,845 @@
+60 Quel est le numéro d’urgence ?
+~ numéro des secours | appeler les pompiers | numéro de la police | appeler le samu
+= Le 112 pour les pompiers et les secours, dans toute l’UE et gratuit. En Allemagne, la police répond au 110.
+> -
+# Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
+
+63 Combien faut-il boire par jour ?
+~ combien d’eau par jour | litres d’eau par jour | boire assez
+= Un adulte en bonne santé environ 1,5 litre par jour. Plus par forte chaleur et pour le sport.
+> Boire de l’eau | d1
+# AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
+
+64 Combien d’heures de sommeil pour un adulte ?
+~ combien dormir par nuit | sommeil adulte | est-ce que je dors assez
+= La plupart ont besoin de 7 à 9 heures.
+> Se coucher plus tôt | d1
+# AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
+
+65 Tous les combien changer de brosse à dents ?
+~ changer ma brosse à dents | brosse à dents usée | nouvelle brosse à dents
+= Environ tous les trois mois, ou plus tôt si les poils s’écartent.
+> Changer de brosse à dents | m3
+# Barmer | https://www.barmer.de/gesundheit-verstehen/koerper/zahn/zahnpflege-1054732
+
+66 Combien de temps se laver les mains ?
+~ bien se laver les mains | lavage des mains | savon mains combien de secondes
+= 20 à 30 secondes, avec du savon. Rincez bien ensuite.
+> Racheter du savon | m1
+# Gesundheitsportal Österreich | https://www.gesundheit.gv.at/krankheiten/immunsystem/haendewaschen.html
+
+103 Tous les combien aller chez le dentiste ?
+~ contrôle chez le dentiste | visite chez le dentiste combien de fois | dentiste une fois par an
+= Pour un contrôle, en général une à deux fois par an. En Allemagne, la date annuelle compte pour votre carnet de bonus.
+> Contrôle chez le dentiste | m6
+# Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
+
+104 Tous les combien refaire le vaccin du tétanos ?
+~ rappel tétanos | vaccin tétanos | tétanos valable combien de temps
+= Pour un adulte, en général tous les 10 ans. En cas de plaie, faites vérifier votre protection par un médecin.
+> Rappel du tétanos | m120
+# AOK | https://www.aok.de/pk/leistungen/impfungen/erwachsene/
+
+105 Tous les combien vérifier la pharmacie de la maison ?
+~ trier la pharmacie | médicaments périmés | vérifier les médicaments
+= Une fois par an. Retirez ce qui est périmé et remplacez ce qui manque.
+> Vérifier la pharmacie | m12
+# Öko-Test | https://www.oekotest.de/gesundheit-medikamente/Hausapotheke-Warum-sie-nicht-ins-Badezimmer-gehoert_15356_1.html
+
+107 Tous les combien faire contrôler ses yeux ?
+~ contrôle de la vue | ophtalmo combien de fois | examen des yeux
+= Avec des lunettes, de préférence une fois par an. Si vous voyez soudain moins bien, allez tout de suite chez le médecin.
+> Faire contrôler les yeux | m12
+# PTAheute | https://www.ptaheute.de/aktuelles/2025/08/26/sind-regelmaessige-sehtests-sinnvoll
+
+208 Combien de pas faire par jour ?
+~ nombre de pas par jour | dix mille pas | marcher combien par jour
+= Déjà 7 000 pas font du bien. Il n’en faut pas forcément 10 000.
+> Aller marcher | d1
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/bewegung-7000-schritte/
+
+209 Combien de sport par semaine ?
+~ faire du sport combien de fois | activité physique par semaine | bouger assez
+= Un adulte devrait bouger au moins 150 minutes par semaine, par exemple marcher d’un bon pas.
+> Faire du sport | d7
+# Weltgesundheitsorganisation | https://www.who.int/news-room/fact-sheets/detail/physical-activity
+
+210 Tous les combien passer le fil dentaire ?
+~ fil dentaire | utiliser du fil dentaire | nettoyer entre les dents
+= De préférence une fois par jour, par exemple le soir avant le brossage.
+> Passer le fil dentaire | d1
+# KKH | https://www.kkh.de/leistungen/zahn/zahnpflege/erwachsene
+
+211 Tous les combien faire un détartrage ?
+~ détartrage | nettoyage des dents chez le dentiste | tartre sur les dents
+= Souvent une à deux fois par an. Votre dentiste vous dira ce qui vous convient.
+> Détartrage | m12
+# AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
+
+212 Combien de temps dure un rhume ?
+~ rhume durée | j’ai un rhume | nez bouché depuis des jours
+= En général une à deux semaines. Avec une forte fièvre, du mal à respirer ou si cela empire, allez chez le médecin.
+> Appeler le médecin si pas mieux | i7
+# gesund.bund.de | https://gesund.bund.de/erkaeltung
+
+213 Comment bien prendre ses médicaments ?
+~ j’ai oublié de prendre mon médicament | oubli de comprimé | prendre un médicament avant ou après manger
+= Comme le disent le médecin ou la notice. Si vous avez oublié une prise, ne prenez jamais la double dose, demandez à la pharmacie.
+> Prendre les médicaments | d1
+# AOK | https://www.aok.de/pk/uni/inhalt/so-wirken-medikamente-richtig/
+
+214 Que mettre dans la pharmacie de la maison ?
+~ trousse à pharmacie | médicaments à avoir chez soi | armoire à pharmacie
+= Pansements, bandages et spray pour plaies, plus de quoi traiter fièvre, douleur et diarrhée. Demandez conseil à la pharmacie.
+> Compléter la pharmacie | m12
+# Barmer | https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/fruehjahrsputz-in-der-hausapotheke-1153704
+
+216 Comment me protéger des coups de soleil ?
+~ éviter un coup de soleil | crème solaire | se protéger du soleil
+= À midi, restez à l’ombre, portez des vêtements et mettez beaucoup de crème solaire. Remettez-en environ toutes les deux heures et après la baignade.
+> Acheter de la crème solaire | y05-01
+# Bundesinstitut für Risikobewertung | https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/
+
+217 Où est mon carnet de vaccination ?
+~ carnet de vaccination perdu | retrouver mes vaccins | nouveau carnet de vaccination
+= Demandez à votre médecin traitant. Beaucoup de vaccins sont dans votre dossier, et vous pouvez avoir un nouveau carnet.
+> Faire vérifier le carnet de vaccination | m12
+# Barmer | https://www.barmer.de/gesundheit-verstehen/medizin/impfen/impfpass-1054664
+
+704 Que faire contre le mal de tête ?
+~ mal de tête | j’ai mal à la tête | maux de tête | j’ai mal à la tête depuis ce matin
+= Repos, air frais, détente et boire assez aident souvent, parfois aussi un antidouleur. S’il vous faut des comprimés plus de dix jours par mois, voyez un médecin. Douleur soudaine et très forte : appelez le 112.
+> Noter les maux de tête | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/spannungskopfschmerzen.html
+
+705 Que faire quand on saigne du nez ?
+~ je saigne du nez | saignement de nez | arrêter un saignement de nez
+= Asseyez-vous droit, penchez un peu la tête en avant et pincez fort les narines quelques minutes. Si cela continue, il faut un médecin, en Allemagne par exemple au 116117.
+> Appeler le médecin | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
+
+706 À partir de combien un enfant a-t-il de la fièvre ?
+~ fièvre enfant | mon enfant a de la fièvre | bébé a de la fièvre | température bébé | ma fille a 39 de fièvre | mon fils a 39 de fièvre | mon bébé a 38 de fièvre
+= Chez l’enfant dès 38,5 degrés, chez un bébé de moins de trois mois déjà dès 38 degrés. Un si jeune bébé fiévreux doit toujours voir un médecin, tout comme un enfant qui ne boit plus.
+> Prendre la température | i0
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/fieber-bei-kindern.html
+
+707 Que faire contre le mal de gorge ?
+~ mal de gorge | j’ai mal à la gorge | gorge irritée
+= En général, il part avec le rhume en une à deux semaines. Une tisane chaude fait du bien à beaucoup, l’ibuprofène ou le paracétamol peuvent aider. Si cela empire, allez chez le médecin.
+> Voir si un médecin est nécessaire | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+708 Que faire contre la toux ?
+~ toux | je tousse | toux sèche | mon enfant tousse la nuit
+= Elle passe en général seule en quelques semaines. Un peu de miel le soir peut aider les enfants de plus d’un an, jamais les bébés. Si elle dure plus de huit semaines ou si vous respirez mal, allez chez le médecin.
+> Surveiller la toux | i21
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+709 Combien de temps prendre un spray nasal ?
+~ spray nasal | gouttes pour le nez | dépendance au spray nasal
+= Un spray décongestionnant au plus une semaine d’affilée, sinon le nez gonfle encore plus après. Un rhume passe en général en une à deux semaines.
+> Arrêter le spray nasal | i6
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+710 Les antibiotiques aident-ils contre un rhume ?
+~ antibiotiques rhume | antibiotique contre un virus | faut-il un antibiotique
+= Normalement non. Les rhumes viennent en général de virus, et les antibiotiques n’agissent que contre les bactéries.
+> Voir si un médecin est nécessaire | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bei-erkaeltungen-antibiotika-nehmen-oder-nicht.html
+
+711 Que faire contre la diarrhée ?
+~ diarrhée | j’ai la diarrhée | selles liquides
+= Buvez beaucoup, elle passe alors en général en quelques jours. Avec vertiges, sang, fièvre ou si elle est forte, voyez un médecin. Pour les petits et les personnes âgées, plutôt plus tôt.
+> Surveiller la diarrhée | i2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/durchfall.html
+
+712 Combien de temps une gastro est-elle contagieuse ?
+~ gastro contagion | gastro-entérite | retourner au travail après une gastro
+= Avec le norovirus, les troubles passent en général en un à deux jours. Restez ensuite encore 48 heures à la maison et lavez-vous très bien les mains pendant deux semaines.
+> Retour au travail ou à la crèche | i3
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+713 Que faire contre le mal de dos ?
+~ mal de dos | j’ai mal au dos | lumbago | dos bloqué
+= Continuez à bouger, c’est ce qui aide le mieux. En général, cela passe seul en quelques jours ou semaines. Avec perte de sensibilité, paralysie ou problèmes de vessie, allez tout de suite chez le médecin.
+> Exercices pour le dos | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html
+
+714 Que faire contre le mal de nuque ?
+~ douleur au cou | j’ai mal au cou | torticolis | nuque raide
+= Bougez comme d’habitude, même si cela tire. Cela passe en général en une à deux semaines. Avec une forte fièvre et de gros maux de tête, allez tout de suite chez le médecin.
+> Exercices pour la nuque | d1
+# gesund.bund.de | https://gesund.bund.de/nackenschmerzen
+
+715 Comment enlever une tique ?
+~ piqûre de tique | j’ai une tique | tique sur la peau
+= Retirez-la lentement avec une carte à tiques ou une pince, sans l’écraser, sans huile ni colle. Surveillez l’endroit quelques semaines. Si la rougeur grandit ou si vous avez de la fièvre, allez chez le médecin.
+> Contrôler la piqûre de tique | i14
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
+
+716 Que faire contre les poux ?
+~ poux | mon enfant a des poux | lentes dans les cheveux
+= On conseille en général des produits à l’huile de silicone de la pharmacie. Passez ensuite le peigne à poux mèche par mèche sur cheveux mouillés avec de l’après-shampooing et recontrôlez. Prévenez la crèche ou l’école.
+> Contrôler les poux | i8
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
+
+717 Que faire pour m’endormir plus vite ?
+~ je n’arrive pas à dormir | insomnie | je dors mal
+= Couchez-vous toujours à la même heure, mangez léger le soir et évitez café, alcool et écrans tard. Si cela dure des semaines, parlez-en à votre médecin.
+> Heure du coucher | d1
+# gesund.bund.de | https://gesund.bund.de/gut-schlafen
+
+718 Que faire en cas de forte chaleur ?
+~ canicule | il fait trop chaud | supporter la chaleur
+= Buvez assez, restez à l’ombre à midi, portez un chapeau et gardez le logement frais, volets fermés. Si quelqu’un est confus ou s’évanouit, appelez tout de suite le 112.
+> Boire assez | d1
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+719 Que faire en cas d’insolation ?
+~ insolation | coup de chaleur | trop de soleil sur la tête
+= Amenez la personne au frais et faites-la boire beaucoup tant qu’elle est éveillée. Prenez sa température. En cas de confusion ou d’évanouissement, appelez tout de suite le 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+720 Quels sont les signes d’un infarctus ?
+~ infarctus | crise cardiaque | douleur dans la poitrine | poitrine serrée
+= Forte douleur ou pression dans la poitrine plus de cinq minutes, souvent jusqu’au bras, au dos ou à la mâchoire, avec essoufflement, nausée ou sueurs froides. Appelez tout de suite le 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/herzinfarkt
+
+721 Quels sont les signes d’un AVC ?
+~ AVC | attaque cérébrale | bouche de travers | bras soudain paralysé
+= Faiblesse ou engourdissement soudain, un coin de bouche qui tombe, ou du mal à parler ou à voir. Appelez le 112 dès le moindre doute.
+> -
+# gesund.bund.de | https://gesund.bund.de/schlaganfall
+
+722 Que faire si quelqu’un est inconscient ?
+~ personne inconsciente | quelqu’un s’est évanoui | il ne respire plus | massage cardiaque
+= Appelez le 112 et vérifiez la respiration. S’il respire, mettez-le en position latérale de sécurité. Sinon, allongez-le sur le dos et commencez tout de suite le massage cardiaque.
+> Réserver un cours de premiers secours | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+723 Que faire si une plaie saigne beaucoup ?
+~ plaie qui saigne | coupure profonde | arrêter le sang | je me suis coupé
+= Appuyez fort avec un linge propre, puis posez un pansement compressif. Si cela ne s’arrête pas ou s’il y a beaucoup de sang, appelez le 112.
+> Compléter la trousse de secours | i1
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+724 Que faire si un enfant s’étouffe ?
+~ enfant qui s’étouffe | avaler de travers | mon enfant a avalé une pièce
+= S’il peut encore tousser, laissez-le tousser. S’il n’a plus d’air, appelez le 112, penchez-le en avant et tapez fort entre les omoplates.
+> Cours de premiers secours enfants | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-kindern
+
+725 Que faire en cas d’empoisonnement ?
+~ intoxication | mon enfant a bu un produit | centre antipoison | avalé du détergent
+= Avec des signes graves comme évanouissement ou mal à respirer, appelez tout de suite le 112. Sinon, appelez le centre antipoison de votre région et gardez l’emballage à portée.
+> -
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-vergiftungen
+
+726 Quelle tension est normale ?
+~ tension normale | ma tension est à 15 | valeurs de tension
+= Chez l’adulte, moins de 140 sur 90. Si elle dépasse plusieurs fois au repos, faites-la contrôler par un médecin.
+> Mesurer la tension | d7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
+
+729 Que faire contre le hoquet ?
+~ hoquet | j’ai le hoquet | arrêter le hoquet
+= Souvent, retenir son souffle environ 30 secondes ou boire lentement de petites gorgées aide. S’il dure très longtemps, demandez à un médecin.
+> Voir si le hoquet est passé | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
+
+730 Que faire contre les courbatures ?
+~ courbatures | muscles douloureux après le sport | j’ai mal partout après le sport
+= Elles passent en général seules en quatre jours environ. Ménagez les muscles et bougez doucement, la chaleur fait du bien à beaucoup. S’étirer ne les évite guère.
+> Reprendre l’entraînement | i4
+# Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
+
+731 Que faire contre la gueule de bois ?
+~ gueule de bois | trop bu hier | lendemain de fête
+= Du temps, du sommeil et beaucoup d’eau, de préférence avec des minéraux, car l’alcool déshydrate. La prochaine fois, buvez de l’eau entre les verres.
+> Boire beaucoup | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
+
+732 Que faire pour une piqûre de guêpe ?
+~ piqûre de guêpe | piqué par une abeille | piqûre de frelon
+= En général, refroidir suffit et le gonflement diminue. En cas de mal à respirer, vertiges, visage gonflé ou piqûre dans la bouche, appelez tout de suite le 112.
+> Contrôler la piqûre | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
+
+733 Comment avoir assez de vitamine D ?
+~ vitamine D | manque de vitamine D | soleil et vitamine D
+= En général, exposer visage, mains et bras au soleil quelques minutes sans crème, deux à trois fois par semaine, suffit. Pour des comprimés, voyez avec un médecin.
+> Sortir au soleil | d2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/vitamin-d-mangel.html
+
+734 Combien de café par jour est sain ?
+~ trop de café | combien de tasses de café | caféine par jour
+= Jusqu’à 400 milligrammes de caféine par jour sont sans danger pour un adulte en bonne santé, soit environ quatre tasses. Enceinte ou en allaitant, restez sous 200 milligrammes.
+> Moins de café | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Coffein
+
+735 Combien de fruits et légumes par jour ?
+~ cinq fruits et légumes | portion de légumes | manger assez de fruits
+= Au moins cinq portions par jour, une portion tient dans la main. De préférence variés et de saison.
+> Acheter fruits et légumes | d3
+# Deutsche Gesellschaft für Ernährung | https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/
+
+736 Combien d’alcool est encore acceptable ?
+~ alcool par jour | est-ce que je bois trop | verre de vin par jour
+= De préférence aucun. Le risque est faible jusqu’à 12 grammes par jour pour les femmes et 24 grammes pour les hommes. 12 grammes, c’est environ une petite bière. En cas de souci, votre médecin aide.
+> Jour sans alcool | d2
+# gesund.bund.de | https://gesund.bund.de/alkohol
+
+737 Que faire contre la mauvaise haleine ?
+~ mauvaise haleine | je sens mauvais de la bouche | haleine du matin
+= Brossez bien, nettoyez aussi entre les dents et la langue et buvez assez. Le matin, c’est normal. Si elle reste, allez chez le dentiste.
+> Rendez-vous chez le dentiste | i7
+# gesund.bund.de | https://gesund.bund.de/mundgeruch
+
+738 Que faire contre une mycose des pieds ?
+~ mycose des pieds | pied d’athlète | ça gratte entre les orteils
+= Une crème sans ordonnance de la pharmacie, selon le produit une semaine ou trois à six semaines. Gardez les pieds secs et lavez chaussettes et serviettes à au moins 60 degrés.
+> Mettre la crème pour les pieds | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-hilft-gegen-fusspilz.html
+
+739 Comment me débarrasser des verrues ?
+~ verrue | verrue plantaire | enlever une verrue
+= La plupart sont bénignes et disparaissent seules, mais cela peut durer des mois. Il existe des produits en pharmacie. Faites voir au médecin ce qui n’est pas clair.
+> Contrôler la verrue | m1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/warzen.html
+
+740 Que faire contre le ronflement ?
+~ je ronfle | mon mari ronfle | ronflements | apnée du sommeil
+= Dormez sur le côté plutôt que sur le dos et ne buvez pas d’alcool le soir. Le surpoids l’aggrave souvent. Si la respiration s’arrête ou si vous êtes très fatigué le jour, allez chez le médecin.
+> Médecin pour le ronflement | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen
+
+741 Que faire contre le rhume des foins ?
+~ rhume des foins | allergie au pollen | yeux qui grattent au printemps
+= Quand il y a beaucoup de pollen, fermez les fenêtres et lavez-vous les cheveux avant de dormir. La pharmacie a de quoi soulager, et le médecin peut étudier une désensibilisation.
+> Vérifier le pollen | d1
+# gesund.bund.de | https://gesund.bund.de/heuschnupfen
+
+742 Ai-je une grippe ou un rhume ?
+~ grippe ou rhume | symptômes de la grippe | j’ai la grippe
+= Une grippe commence en général d’un coup avec fièvre, toux et mal de gorge, un rhume plutôt lentement. Seul un test est sûr. Restez quelques jours à la maison.
+> Appeler le médecin | i2
+# gesund.bund.de | https://gesund.bund.de/covid-19-erkaeltung-grippe
+
+743 Combien de temps dure une conjonctivite ?
+~ conjonctivite | œil rouge | œil collé le matin
+= Due à un virus ou à des bactéries, elle est contagieuse mais guérit en général seule. Lavez-vous souvent les mains et utilisez votre propre serviette. Forte douleur ou vue qui baisse : allez tout de suite chez l’ophtalmo.
+> Contrôler l’œil | i3
+# gesund.bund.de | https://gesund.bund.de/bindehautentzuendung
+
+744 Que faire contre un aphte ?
+~ aphte | bouton dans la bouche | bouche douloureuse | j’ai un bouton sur la langue
+= Les aphtes font mal, mais guérissent en général seuls. Évitez l’épicé et l’acide. Si cela ne guérit pas en deux semaines, montrez-le à un médecin.
+> Contrôler l’aphte | i14
+# gesund.bund.de | https://gesund.bund.de/aphthen
+
+745 Que faire en cas de cystite ?
+~ cystite | infection urinaire | ça brûle quand je fais pipi
+= Une cystite simple guérit chez beaucoup de femmes sans antibiotique, un médecin aide à décider. Avec fièvre, douleurs aux reins, enceinte ou si vous êtes un homme, allez tout de suite chez le médecin.
+> Rendez-vous chez le médecin | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/akute-blasenentzuendung.html
+
+1269 Que faire contre les brûlures d’estomac ?
+~ brûlures d’estomac | reflux | remontées acides
+= De petites gorgées d’eau plate et plusieurs petits repas aident souvent. Le gras, le café et l’alcool aggravent. Si c’est régulier ou dure des jours, allez chez le médecin.
+> Médecin pour les brûlures d’estomac | i7
+# DAK | https://www.dak.de/dak/gesundheit/erkrankungen/symptome/hausmittel-gegen-sodbrennen_144196
+
+1270 Quel pouls est normal ?
+~ pouls normal | fréquence cardiaque au repos | mon cœur bat vite
+= Chez l’adulte au repos, 60 à 80 battements par minute, plus chez l’enfant. Comptez 30 secondes et multipliez par deux. S’il dépasse souvent 100 au repos, voyez un médecin.
+> Mesurer le pouls | d7
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/puls-normal/
+
+1271 Combien de temps la grippe est-elle contagieuse ?
+~ contagion de la grippe | contagieux avec la grippe | isolement grippe
+= De la veille des premiers signes jusqu’à environ une semaine après.
+> Revoir du monde | i7
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/grippe-influenza/
+
+1272 Combien de temps la scarlatine est-elle contagieuse ?
+~ scarlatine | scarlatine école | mon enfant a la scarlatine
+= Avec un antibiotique, on n’est plus contagieux environ 24 heures après la première prise ; sans antibiotique, jusqu’à trois semaines.
+> Prévenir la crèche | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/scharlach/
+
+1273 Combien de temps le pied-main-bouche est-il contagieux ?
+~ pied-main-bouche | syndrome pieds mains bouche | boutons mains et bouche enfant
+= Surtout tant que les boutons sont là. Le risque ne baisse que quand les cloques ont séché, gardez l’enfant à la maison jusque-là.
+> Prévenir la crèche | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
+
+1274 Que faire contre la peau sèche ?
+~ peau sèche | mains sèches | peau qui tire
+= Douchez-vous peu de temps et pas trop chaud, séchez bien et mettez une crème hydratante sans parfum. Un savon doux ménage la peau.
+> Mettre de la crème | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-haut
+
+1345 Que faire contre la constipation ?
+~ constipation | je suis constipé | je n’arrive pas à aller aux toilettes
+= Buvez 1,5 à 2 litres par jour, mangez beaucoup de légumes, fruits et céréales complètes et bougez. Avec du sang, des vomissements, un fort mal de ventre ou une perte de poids, allez chez le médecin.
+> Boire assez | d1
+# Barmer | https://www.barmer.de/gesundheit-verstehen/wissen/krankheiten-a-z/verstopfung-1529932
+
+1576 Combien de temps dure une bronchite ?
+~ bronchite | bronchite qui dure | j’ai une bronchite
+= De quelques jours à quelques semaines, puis elle guérit en général seule. Reposez-vous et buvez assez. Avec du mal à respirer, une forte fièvre ou si rien ne s’améliore, allez chez le médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-bronchitis
+
+1577 Combien de temps dure une otite ?
+~ otite | mal à l’oreille | mon enfant a mal à l’oreille
+= En général deux à trois jours, puis elle passe seule. Un antidouleur pour enfants et beaucoup de repos aident. Bébé, forte fièvre ou oreille qui coule : voyez le pédiatre.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-mittelohrentzuendung
+
+1578 Comment reconnaître une appendicite ?
+~ appendicite | douleur en bas à droite du ventre | crise d’appendicite
+= Un fort mal de ventre qui passe souvent en bas à droite, avec nausée et fièvre. Allez tout de suite chez le médecin ou aux urgences ; si la douleur est très forte, appelez le 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/blinddarmentzuendung
+
+1579 Comment reconnaître la maladie de Lyme ?
+~ maladie de Lyme | rougeur après une tique | borréliose
+= En général à une rougeur autour de la piqûre, qui grandit lentement après des jours ou des semaines. Allez alors chez le médecin, elle se soigne avec des antibiotiques.
+> Regarder encore la piqûre de tique | i14
+# gesund.bund.de | https://gesund.bund.de/borreliose
+
+1580 Que faire contre une épine calcanéenne ?
+~ épine calcanéenne | mal au talon | talon douloureux le matin
+= Étirez régulièrement pied et mollet, portez des chaussures qui amortissent et ménagez le talon. Le froid calme la douleur. Si elle reste après quelques semaines, montrez le pied à un médecin.
+> Étirer pied et mollet | d1
+# gesund.bund.de | https://gesund.bund.de/fersensporn
+
+1581 Que faire contre un ongle incarné ?
+~ ongle incarné | ongle du gros orteil qui rentre dans la peau | orteil infecté
+= Portez des chaussures larges et coupez l’ongle droit, ni rond ni trop court. Si c’est rouge, gonflé ou avec du pus, voyez un médecin ou un podologue. En cas de diabète, allez-y tout de suite.
+> -
+# gesund.bund.de | https://gesund.bund.de/eingewachsener-nagel-onychocryptosis
+
+1582 Quels sont les signes d’une commotion cérébrale ?
+~ commotion cérébrale | je me suis cogné la tête | tombé sur la tête
+= Mal de tête, vertige ou nausée, parfois seulement après un à deux jours. Faites voir un médecin et ne restez pas seul. Évanouissement, vomissements, convulsions ou confusion : appelez le 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/gehirnerschuetterung-erwachsene
+
+1583 Que faire contre un orgelet ?
+~ orgelet | bouton sur la paupière | compère loriot
+= Laissez-le tranquille et ne touchez pas l’œil, il disparaît en général seul. Lavez-vous souvent les mains. S’il grossit, fait très mal ou si vous voyez moins bien, allez chez l’ophtalmo.
+> -
+# gesund.bund.de | https://gesund.bund.de/gerstenkorn-und-hagelkorn-augenlidentzuendung
+
+1584 Combien de temps dure une crise de goutte ?
+~ goutte | crise de goutte | gros orteil rouge et douloureux
+= En général une à deux semaines, puis elle passe seule. Refroidissez l’articulation et surélevez-la ; contre la douleur, des médicaments du médecin aident.
+> -
+# gesund.bund.de | https://gesund.bund.de/gicht
+
+1585 Le zona est-il contagieux ?
+~ zona | zona contagion | j’ai un zona
+= Oui, jusqu’à ce que toutes les cloques aient une croûte, en général cinq à sept jours. Les autres attrapent alors la varicelle s’ils ne l’ont pas eue. Allez vite chez le médecin, il faut toujours le traiter.
+> -
+# gesund.bund.de | https://gesund.bund.de/guertelrose
+
+1586 Que faire contre les hémorroïdes ?
+~ hémorroïdes | ça fait mal quand je m’assois | sang sur le papier toilette
+= Évitez la constipation et ne poussez pas aux toilettes : buvez beaucoup, mangez fruits, légumes et céréales complètes. Les pommades soulagent un peu. Du sang se montre toujours à un médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/haemorrhoiden
+
+1587 Que faire en cas de surdité soudaine ?
+~ surdité brusque | je n’entends plus d’une oreille | perte d’audition soudaine
+= Allez vite chez l’ORL si vous entendez soudain mal d’une oreille et que cela ne passe pas en quelques minutes. L’ouïe revient souvent seule. Avec des vertiges, allez-y tout de suite.
+> -
+# gesund.bund.de | https://gesund.bund.de/hoersturz
+
+1588 Que faire contre un cor au pied ?
+~ cor au pied | œil-de-perdrix | durillon
+= Soulagez l’endroit, il régresse alors lentement. Portez des chaussures larges, ramollissez la corne dans un bain de pieds chaud et retirez-la doucement. En cas de diabète, toujours chez le podologue.
+> -
+# gesund.bund.de | https://gesund.bund.de/huehnerauge
+
+1589 Que faire quand on n’a plus de voix ?
+~ extinction de voix | je suis enroué | plus de voix | laryngite
+= Ménagez votre voix et parlez peu, sans chuchoter non plus. Buvez assez et ne fumez pas. Cela passe en général en deux semaines au plus ; après trois semaines, allez chez le médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/kehlkopfentzuendung-laryngitis
+
+1590 Que faire en cas de gale ?
+~ gale | gale traitement | démangeaisons la nuit gale
+= Allez chez le médecin, il faut une crème ou des comprimés sur ordonnance. On traite tous ceux qui ont eu un contact étroit. Lavez le linge à au moins 50 degrés, enfermez le reste trois jours dans un sac plastique.
+> -
+# gesund.bund.de | https://gesund.bund.de/kraetze
+
+1591 Combien de temps dure un bouton de fièvre ?
+~ bouton de fièvre | herpès labial | herpès sur la lèvre
+= Environ une à deux semaines, il guérit seul. Une crème de la pharmacie aide surtout au tout début. Ne touchez pas les cloques et n’embrassez personne, surtout pas les bébés.
+> -
+# gesund.bund.de | https://gesund.bund.de/lippenherpes-herpes-labialis
+
+1592 Que faire si un enfant a des vers ?
+~ vers chez l’enfant | oxyures | mon enfant se gratte les fesses
+= Ce sont en général des oxyures sans gravité, le pédiatre prescrit un produit. On le répète après deux semaines. Lavez souvent les mains, ongles courts, culotte propre chaque jour.
+> Répéter le vermifuge | i14
+# gesund.bund.de | https://gesund.bund.de/madenwuermer-enterobiasis
+
+1593 Combien de temps dure une angine ?
+~ angine | angine durée | amygdales gonflées
+= En général une à deux semaines. Boissons froides, glace et aliments mous font du bien, un antidouleur aide contre douleur et fièvre. Forte fièvre, mal à respirer ou à avaler : tout de suite chez le médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/mandelentzuendung
+
+1594 Combien de temps la rougeole est-elle contagieuse ?
+~ rougeole | vaccin rougeole | mon enfant a la rougeole
+= De quatre jours avant à quatre jours après l’éruption. Elle est très contagieuse et peut être grave, appelez le cabinet avant d’y aller. Deux vaccins protègent.
+> Vérifier le carnet de vaccination | m12
+# gesund.bund.de | https://gesund.bund.de/masern
+
+1595 Combien de temps les oreillons sont-ils contagieux ?
+~ oreillons | joues gonflées et fièvre | oreillons enfant
+= De sept jours avant à neuf jours après le gonflement. Typiques : fièvre et joues gonflées et douloureuses. Un vaccin protège.
+> -
+# gesund.bund.de | https://gesund.bund.de/mumps
+
+1596 Que faire contre la migraine ?
+~ migraine | crise de migraine | j’ai une migraine
+= Allongez-vous dans une pièce sombre et calme et refroidissez front ou nuque. Prenez tôt un antidouleur adapté, mais pas trop souvent. Un carnet montre vos déclencheurs ; si les crises sont fréquentes, voyez le médecin.
+> Tenir un carnet de migraine | d1
+# gesund.bund.de | https://gesund.bund.de/migraene
+
+1597 Combien de temps dure une déchirure musculaire ?
+~ déchirure musculaire | claquage | claquage au mollet
+= Deux à six semaines, parfois plus. Arrêtez tout de suite le sport, refroidissez, mettez un bandage serré et surélevez la jambe. Ne reprenez que quand plus rien ne fait mal.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelfaserriss
+
+1598 Que faire en cas d’élongation ?
+~ élongation | muscle étiré | je me suis fait mal au muscle
+= Arrêtez, refroidissez, mettez une bande élastique et surélevez. Après quatre à huit semaines, vous pouvez en général bouger comme avant.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelzerrung
+
+1599 Que faire contre une mycose des ongles ?
+~ mycose des ongles | ongle jaune | champignon à l’ongle
+= Les vernis de la pharmacie aident si c’est léger, mais il faut de la patience. Si une grande partie est touchée, le médecin donne des comprimés. Pieds secs, chaussettes lavées à au moins 60 degrés.
+> Traiter la mycose des ongles | d7
+# gesund.bund.de | https://gesund.bund.de/nagelpilz
+
+1600 Que faire contre une sinusite ?
+~ sinusite | sinus bouchés | pression dans le front et les joues
+= Elle guérit en général seule en une à deux semaines. Pas plus de quelques jours de spray décongestionnant. Forte douleur au visage, nuque raide ou forte fièvre : tout de suite chez le médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/nasennebenhoehlenentzuendung
+
+1601 Qu’est-ce que l’urticaire ?
+~ urticaire | plaques qui démangent | boutons partout qui grattent
+= Des plaques qui démangent, souvent après une infection, un médicament ou un aliment. Des comprimés contre l’allergie calment. Si lèvres, langue ou gorge gonflent ou si vous respirez mal, appelez le 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/nesselsucht-urtikaria
+
+1602 Que faire contre l’eczéma ?
+~ eczéma | dermatite atopique | peau rouge qui démange
+= Mettez de la crème chaque jour, même quand la peau va bien. En poussée, des pommades du médecin aident. Évitez ce qui irrite : grosse laine, forte chaleur ou fumée.
+> Mettre de la crème | d1
+# gesund.bund.de | https://gesund.bund.de/neurodermitis
+
+1603 Les calculs rénaux partent-ils seuls ?
+~ calculs rénaux | colique néphrétique | pierre au rein
+= Les petits souvent oui, en une à deux semaines avec les urines. Les gros se soignent. Très forte douleur, fièvre ou frissons : allez tout de suite chez le médecin ou aux urgences.
+> -
+# gesund.bund.de | https://gesund.bund.de/nierensteine
+
+1604 Combien de temps le norovirus est-il contagieux ?
+~ norovirus | virus de la gastro | norovirus contagion
+= Surtout tant que vous êtes malade, et encore au moins deux jours après. Le virus peut rester une à deux semaines dans les selles. Lavez-vous bien les mains et prenez si possible des toilettes à part.
+> -
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+1605 Qu’est-ce que la mononucléose ?
+~ mononucléose | maladie du baiser | mononucléose et sport
+= Une maladie virale contagieuse avec fièvre, mal de gorge, ganglions gonflés et fatigue. Elle guérit en général en une à deux semaines. Pas de sport pendant quatre à six semaines, à cause de la rate.
+> Reprendre le sport | i42
+# gesund.bund.de | https://gesund.bund.de/pfeiffersches-druesenfieber
+
+1606 Que faire contre les règles douloureuses ?
+~ règles douloureuses | mal au ventre pendant les règles | douleurs de règles
+= Chaleur sur le ventre, mouvement doux et antidouleurs comme l’ibuprofène. Si la douleur est très forte ou augmente, allez chez la gynécologue.
+> -
+# gesund.bund.de | https://gesund.bund.de/regelschmerzen
+
+1607 Que faire en cas de côlon irritable ?
+~ côlon irritable | intestin irritable | ventre gonflé après manger
+= Trouvez ce que vous supportez mal, de préférence avec un carnet alimentaire. Mangez plutôt plusieurs petites portions. Faites vérifier une fois par un médecin ; ce n’est pas dangereux.
+> Tenir un carnet alimentaire | d1
+# gesund.bund.de | https://gesund.bund.de/reizdarmsyndrom
+
+1608 Que faire contre les jambes sans repos ?
+~ jambes sans repos | impatiences dans les jambes | jambes qui bougent la nuit
+= Se lever et bouger aide tout de suite, un massage fait aussi du bien à beaucoup. Si c’est fréquent, voyez un médecin, un manque de fer est parfois la cause.
+> -
+# gesund.bund.de | https://gesund.bund.de/restless-legs-syndrom
+
+1609 Combien de temps la cinquième maladie est-elle contagieuse ?
+~ cinquième maladie | mégalérythème | joues rouges enfant maladie
+= On est contagieux avant l’éruption, en général plus une fois qu’elle est là. Si vous êtes enceinte et avez eu un contact, appelez tout de suite votre gynécologue.
+> -
+# gesund.bund.de | https://gesund.bund.de/ringelroeteln
+
+1610 Combien de temps la rubéole est-elle contagieuse ?
+~ rubéole | rubéole enceinte | vaccin rubéole
+= D’une semaine avant à environ une semaine après l’éruption. Elle est dangereuse pour l’enfant à naître : enceinte, appelez tout de suite le cabinet après un contact. Un vaccin protège.
+> -
+# gesund.bund.de | https://gesund.bund.de/roeteln
+
+1611 Combien de temps dure la varicelle ?
+~ varicelle | mon enfant a la varicelle | varicelle contagion
+= Les cloques guérissent en général en trois à cinq jours. On est contagieux d’un à deux jours avant l’éruption jusqu’à ce que tout ait une croûte. Gardez les ongles courts et ne grattez pas.
+> Retour à la crèche ou à l’école | i7
+# gesund.bund.de | https://gesund.bund.de/windpocken
+
+1612 Combien de temps dure la coqueluche ?
+~ coqueluche | coqueluche bébé | vaccin coqueluche
+= Souvent beaucoup de semaines. On est contagieux jusqu’à trois semaines, avec antibiotique environ sept jours. Elle est dangereuse pour les bébés : quintes avec mal à respirer, tout de suite chez le médecin.
+> Vérifier le vaccin coqueluche | m12
+# gesund.bund.de | https://gesund.bund.de/keuchhusten
+
+1613 Que faire en cas de bursite ?
+~ bursite | coude gonflé | genou gonflé bursite
+= Ménagez l’articulation et refroidissez-la, cela passe en général seul. Un antidouleur peut aider. Si c’est rouge et chaud ou si vous avez de la fièvre, allez chez le médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/schleimbeutelentzuendung
+
+1614 Que faire contre une tendinite ?
+~ tendinite | tendinite au poignet | tendon enflammé
+= Ménagez l’endroit et évitez le geste qui l’a causée. Elle guérit alors en général en quelques semaines. Sinon, allez chez le médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/sehnenscheidenentzuendung
+
+1615 Que faire si je me suis tordu la cheville ?
+~ entorse | cheville foulée | cheville gonflée | je me suis tordu le pied
+= Pause, froid, bandage serré et pied surélevé. Si cela ne va guère mieux après quelques jours ou si vous ne pouvez pas poser le pied, faites-le examiner.
+> -
+# gesund.bund.de | https://gesund.bund.de/sprunggelenkverstauchung
+
+1616 Que faire contre un tennis elbow ?
+~ tennis elbow | mal au coude | épicondylite
+= Faites moins ce qui fait mal, étirez et renforcez régulièrement l’avant-bras. C’est souvent mieux après quelques semaines, mais cela peut durer des mois.
+> Étirer l’avant-bras | d1
+# gesund.bund.de | https://gesund.bund.de/tennisarm
+
+1617 Que faire contre les acouphènes ?
+~ acouphènes | sifflement dans les oreilles | oreilles qui bourdonnent
+= Après un concert bruyant, cela passe en général seul. Si cela dure quelques jours ou si vous entendez moins bien, allez chez l’ORL. S’ils restent, une thérapie comportementale aide à mieux vivre avec.
+> -
+# gesund.bund.de | https://gesund.bund.de/tinnitus
+
+1618 Que faire contre les yeux secs ?
+~ yeux secs | yeux qui brûlent devant l’écran | larmes artificielles
+= Faites des pauses d’écran, clignez souvent des yeux et aérez. Des larmes artificielles de la pharmacie humidifient l’œil. Évitez la fumée.
+> Pause d’écran | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-augen
+
+1619 Comment me débarrasser des punaises de lit ?
+~ punaises de lit | piqûres au réveil | punaises dans le matelas
+= Le plus sûr : un professionnel. Lavez le linge très chaud, elles meurent dès environ 50 degrés. Les petites choses peuvent aller cinq jours au congélateur. Les piqûres démangent mais sont sans danger.
+> Recontrôler les punaises de lit | i14
+# gesund.bund.de | https://gesund.bund.de/bettwanzen
+
+1620 Qu’est-ce que l’intolérance au lactose ?
+~ intolérance au lactose | je ne supporte pas le lait | mal au ventre après le lait
+= Le corps digère mal le sucre du lait, d’où ballonnements ou mal de ventre. De petites quantités et du fromage affiné comme le parmesan ou le vieux gouda passent en général bien. Un test respiratoire chez le médecin le confirme.
+> -
+# gesund.bund.de | https://gesund.bund.de/laktoseintoleranz
+
+1621 Quelle est la température normale du corps ?
+~ température normale | 37 de température | fièvre à partir de combien
+= Environ 36 à 37,4 degrés. Un peu moins le matin que le soir. On parle en général de fièvre à partir de 38 degrés.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6rpertemperatur
+
+1622 Quel est un IMC normal ?
+~ IMC | calculer mon IMC | indice de masse corporelle
+= De 18,5 à moins de 25. Divisez votre poids en kilos par la taille en mètres multipliée par elle-même. Pour les enfants, d’autres valeurs comptent, et beaucoup de muscles faussent le résultat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Body-Mass-Index
+
+1659 Que faire contre l’hypertension ?
+~ hypertension | tension trop haute | faire baisser la tension
+= Moins de sel et d’alcool, plus de mouvement, ne pas fumer et perdre du poids si besoin. Elle est trop haute dès 140 sur 90. Mesurez plusieurs fois au repos et parlez-en au médecin.
+> Mesurer la tension | d1
+# gesund.bund.de | https://gesund.bund.de/bluthochdruck
+
+1660 Que faire contre une tension basse ?
+~ tension basse | hypotension | vertige en me levant
+= Levez-vous lentement, buvez assez et bougez. Des bas de contention peuvent aussi aider. Si vous avez souvent des vertiges ou tombez, allez chez le médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/orthostatische-hypotonie
+
+1661 Comment reconnaître un manque de fer ?
+~ manque de fer | carence en fer | anémie
+= Fatigue, pâleur, faiblesse et peu de concentration sont typiques. Seule une prise de sang est sûre. Ne prenez du fer que sur conseil du médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/blutarmut-anaemie
+
+1662 Qu’est-ce qu’un burn-out ?
+~ burn-out | épuisé par le travail | épuisement professionnel
+= Un fort épuisement après une longue surcharge, avec une distance envers le travail et moins de résultats. Parlez-en tôt à votre médecin, une autre maladie peut se cacher derrière. Prévoyez des pauses fixes.
+> Prévoir une pause | d1
+# gesund.bund.de | https://gesund.bund.de/burn-out-syndrom
+
+1663 Comment reconnaître une dépression ?
+~ dépression | je suis déprimé | je n’ai plus envie de rien | toujours triste
+= Si pendant au moins deux semaines vous êtes très abattu, sans joie ni force. C’est une maladie qui se soigne bien, parlez à un médecin. En Allemagne, une écoute existe jour et nuit au 0800 1110111 ; en urgence, le 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/depression
+
+1664 Comment reconnaître le diabète ?
+~ diabète | symptômes du diabète | toujours soif
+= Forte soif, uriner souvent et fatigue sont typiques, mais on ne remarque souvent rien pendant longtemps. Une prise de sang chez le médecin le montre.
+> Faire contrôler la glycémie | m24
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-2
+
+1665 Que faire contre l’allergie à la poussière ?
+~ allergie aux acariens | allergie à la poussière | éternuer le matin au lit
+= Des housses anti-acariens pour matelas, oreiller et couette. Lavez souvent le linge de lit à plus de 60 degrés et passez la serpillière humide. Des médicaments soulagent.
+> Laver le linge de lit chaud | d14
+# gesund.bund.de | https://gesund.bund.de/hausstauballergie
+
+1666 Pourquoi mes mains s’endorment-elles ?
+~ fourmis dans les mains | mains engourdies la nuit | canal carpien
+= Souvent, quelque chose appuie sur le nerf au poignet, c’est le syndrome du canal carpien. Une attelle la nuit aide en général d’abord. Engourdissement soudain avec paralysie ou mal à parler : appelez le 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/karpaltunnelsyndrom
+
+1667 Comment arrêter de fumer ?
+~ arrêter la cigarette | j’arrête de fumer | patch à la nicotine
+= Fixez un jour précis et jetez alors tout ce qui rappelle le tabac. Patchs ou gommes à la nicotine adoucissent le manque. Avec de l’aide, cela marche plus souvent, demandez au médecin ou à la caisse maladie.
+> Commencer l’arrêt du tabac | i7
+# gesund.bund.de | https://gesund.bund.de/rauchen
+
+1668 Que faire contre une mycose vaginale ?
+~ mycose vaginale | démangeaisons intimes | champignons intimes
+= Ovules ou crème de la pharmacie, en général pour quelques jours seulement. La première fois, enceinte ou si elle revient, allez chez la gynécologue.
+> -
+# gesund.bund.de | https://gesund.bund.de/scheidenpilz
+
+1669 Que faire contre le stress ?
+~ stress | je suis stressé | me détendre | me calmer
+= Bougez, respirez quelques minutes lentement et profondément et faites de vraies pauses sans portable. Notez ce qui vous stresse et supprimez ou reportez-en une partie. Yoga ou méditation aident aussi.
+> Faire une courte pause | d1
+# gesund.bund.de | https://gesund.bund.de/stress
+
+1670 Que faire en cas de coma éthylique ?
+~ intoxication à l’alcool | coma éthylique | trop bu et ne se réveille pas
+= Si on n’arrive pas à réveiller la personne, appelez tout de suite le 112. Position latérale de sécurité, une couverture, et restez là. Ne la faites pas vomir et ne donnez pas de café.
+> -
+# gesund.bund.de | https://gesund.bund.de/alkoholvergiftung
+
+1671 Que faire en cas de faux croup ?
+~ faux croup | laryngite de l’enfant | mon enfant tousse comme un chien
+= Restez calme et rassurez l’enfant, la peur aggrave le manque d’air. Asseyez-le droit et laissez entrer de l’air frais. S’il respire très mal, appelez tout de suite le 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/pseudokrupp
+
+1672 Qu’est-ce que la roséole ?
+~ roséole | fièvre de trois jours | boutons après la fièvre bébé
+= Une infection virale en général bénigne des bébés et petits enfants : trois à cinq jours de forte fièvre, puis une éruption rose pâle. Bébé de moins de trois mois ou convulsions : tout de suite médecin ou 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/drei-tage-fieber
+
+1673 Comment reconnaître une pneumonie ?
+~ pneumonie | infection des poumons | forte fièvre et frissons
+= Forte fièvre soudaine, frissons, toux et mal à respirer sont typiques. Allez chez le médecin le jour même ; si vous respirez très mal, appelez le 112. Elle est en général passée en quelques semaines.
+> -
+# gesund.bund.de | https://gesund.bund.de/lungenentzuendung
+
+1674 Comment reconnaître une septicémie ?
+~ septicémie | empoisonnement du sang | trait rouge sur la peau
+= À une confusion soudaine, une respiration rapide, le cœur qui s’emballe, des frissons et un très fort malaise. C’est une urgence, appelez tout de suite le 112. Un trait rouge seul ne l’est en général pas, mais montrez-le au médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/sepsis
+
+1675 Comment reconnaître une thrombose ?
+~ thrombose | phlébite | mollet gonflé et chaud
+= En général, une jambe gonfle, chauffe et fait mal, souvent au mollet. Allez tout de suite chez le médecin. Mal à respirer ou douleur dans la poitrine : appelez le 112. En long voyage, bougez et buvez beaucoup.
+> -
+# gesund.bund.de | https://gesund.bund.de/tiefe-venenthrombose-tvt
+
+1676 Que faire contre le mal d’épaule ?
+~ douleur à l’épaule | j’ai mal à l’épaule | épaule bloquée
+= Ménagez un peu l’épaule, refroidissez-la et prenez au besoin un antidouleur. Ensuite, des exercices de kiné aident ; une opération n’apporte en général rien.
+> Exercices pour l’épaule | d1
+# gesund.bund.de | https://gesund.bund.de/schulterschmerzen
+
+1677 Que faire contre un hallux valgus ?
+~ hallux valgus | oignon au pied | gros orteil de travers
+= Des chaussures plates et larges et des coussinets ou attelles soulagent. Si la douleur est forte et que rien n’aide, une opération est possible.
+> -
+# gesund.bund.de | https://gesund.bund.de/hallux-valgus
+
+1678 Que faire contre le mal d’estomac ?
+~ mal à l’estomac | mal au ventre | j’ai mal au ventre
+= Mangez de petites portions légères, évitez alcool, café et tabac et posez une bouillotte. Forte douleur, selles noires ou vomissement de sang : appelez le 112. Si cela dure, allez chez le médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/gastritis
+
+1679 Comment reconnaître des calculs biliaires ?
+~ calculs biliaires | pierres à la vésicule | douleur en haut à droite du ventre
+= À des crampes en haut du ventre, souvent à droite et après un repas gras. Beaucoup ne sentent rien et n’ont besoin de rien. Fièvre, peau jaune ou très forte douleur : tout de suite à l’hôpital.
+> -
+# gesund.bund.de | https://gesund.bund.de/gallensteine
+
+1680 Que faire contre la chute de cheveux ?
+~ chute de cheveux | je perds mes cheveux | calvitie
+= Cela dépend de la cause, voyez un dermatologue. Jusqu’à environ 100 cheveux par jour, c’est normal. La chute héréditaire peut être freinée par le minoxidil, mais seulement tant qu’on en prend.
+> -
+# gesund.bund.de | https://gesund.bund.de/anlagebedingter-haarausfall-beim-mann
+
+1681 Que faire contre les nausées de grossesse ?
+~ nausées enceinte | vomir enceinte | nausée du matin grossesse
+= Mangez déjà au lit quelque chose de sec, comme une biscotte, et beaucoup de petites portions dans la journée. Le gingembre peut aussi aider. Si vous ne gardez plus rien, allez chez le médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/typische-schwangerschaftsbeschwerden
+
+1682 Que ne faut-il pas manger enceinte ?
+~ aliments interdits enceinte | enceinte et sushi | fromage enceinte | manger pendant la grossesse | je suis enceinte puis-je manger du camembert | camembert enceinte
+= Rien d’animal cru : ni viande crue, ni salami, ni sushi, ni lait cru, ni œufs crus. Pas du tout d’alcool. Prenez acide folique et iode selon l’avis de votre médecin.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-ernaehrung
+
+1683 Peut-on faire du sport enceinte ?
+~ sport grossesse | courir enceinte | nager enceinte
+= Oui, si tout se passe normalement, bouger fait du bien à vous et à l’enfant. Bien : nager, marcher, faire du vélo. Évitez les sports avec risque de chute et arrêtez si vous vous sentez mal.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
+
+1922 Comment perdre du poids sainement ?
+~ maigrir | perdre des kilos | régime | je veux perdre du ventre
+= Lentement, environ un demi-kilo par semaine. Mangez beaucoup de légumes et de protéines, buvez de l’eau plutôt que du sucré et bougez chaque jour. Évitez les régimes éclair. En cas de fort surpoids, le médecin aide.
+> Se peser | d7
+# gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
+
+1923 Combien de calories faut-il par jour ?
+~ calories par jour | besoin en calories | combien de calories pour une femme
+= Une femme adulte environ 1 700 à 1 900, un homme environ 2 200 à 2 400, s’ils sont beaucoup assis. Plus avec beaucoup de mouvement ou un travail dur, un peu moins avec l’âge.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/energie/
+
+1924 Combien de protéines par jour ?
+~ protéines par jour | aliments riches en protéines | manger assez de protéines
+= Environ 0,8 gramme par kilo de poids, dès 65 ans environ 1 gramme. Il y en a beaucoup dans fromage blanc, œufs, poisson, viande, lentilles, haricots et tofu.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/protein/
+
+1925 Combien de sel par jour est sain ?
+~ sel par jour | trop de sel | manger moins salé
+= Au plus environ 6 grammes, soit une cuillère à café rase. La plus grande part vient du pain, de la charcuterie, du fromage et des plats préparés.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/

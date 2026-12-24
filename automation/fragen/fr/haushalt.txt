@@ -1,0 +1,1163 @@
+50 À combien de degrés laver les serviettes ?
+~ laver les serviettes | serviettes de bain machine | température serviettes
+= À 60 degrés. Regardez d’abord l’étiquette.
+> Laver les serviettes | d7
+# Tipp
+
+51 Tous les combien changer les draps ?
+~ changer les draps | laver le linge de lit | draps combien de temps
+= Environ toutes les deux semaines. Si vous transpirez beaucoup ou avez des allergies, mieux vaut chaque semaine.
+> Changer les draps | d14
+# Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
+
+52 Comment enlever une tache de vin rouge ?
+~ tache de vin rouge | vin sur la nappe | vin renversé sur ma chemise | du vin rouge sur mon canapé | vin rouge sur le tapis
+= Tamponnez tout de suite sans frotter. Rincez ensuite à l’eau froide et lavez vite.
+> Pressing : faire voir la tache | i2
+# Tipp
+
+53 Comment détartrer la bouilloire ?
+~ détartrer la bouilloire | calcaire dans la bouilloire | bouilloire entartrée
+= Mettez de l’eau avec un peu d’acide citrique et laissez agir à froid. Rincez bien ensuite et faites bouillir une fois de l’eau fraîche.
+> Détartrer la bouilloire | m2
+# EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
+
+54 Comment bien aérer ?
+~ aérer la chambre | aérer en hiver | ouvrir les fenêtres combien de temps
+= Ouvrez les fenêtres en grand plusieurs fois par jour au lieu de les entrouvrir. En hiver, environ 5 minutes suffisent.
+> Aérer | d1
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
+
+55 Quel taux d’humidité dans un logement ?
+~ humidité de l’air | air trop humide | air trop sec à la maison
+= Entre 40 et 60 pour cent. En hiver, moins de 50 pour cent est mieux, pour éviter les moisissures.
+> Mesurer l’humidité | m1
+# Öko-Test, nach Umweltbundesamt | https://www.oekotest.de/bauen-wohnen/optimal-lueften-im-winter-so-hoch-sollte-die-luftfeuchtigkeit-in-raeumen-sein_11709_1.html
+
+56 Quelle température dans un logement ?
+~ température du salon | température de la chambre | il fait froid chez moi combien de degrés
+= Au salon environ 20 degrés, dans la chambre au moins 16 degrés.
+> Régler le chauffage | y10-01
+# Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
+
+58 Tous les combien nettoyer le filtre de la hotte ?
+~ filtre de hotte | hotte grasse | dégraisser la hotte
+= Un filtre à graisse en métal environ une fois par mois. Beaucoup vont au lave-vaisselle.
+> Nettoyer le filtre de la hotte | m1
+# Tipp
+
+59 Tous les combien changer de matelas ?
+~ durée de vie d’un matelas | matelas usé | nouveau matelas
+= Environ tous les 8 à 10 ans.
+> Vérifier le matelas | m12
+# Tipp
+
+83 Tous les combien nettoyer la machine à laver ?
+~ nettoyer la machine à laver | machine à laver qui sent mauvais | joint moisi machine à laver
+= Environ une fois par mois. Lavez du blanc à 60 degrés avec une lessive complète en poudre. Essuyez le joint, laissez la porte ouverte et nettoyez le filtre.
+> Nettoyer la machine à laver | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
+
+84 Tous les combien nettoyer le frigo ?
+~ nettoyer le frigo | laver le réfrigérateur | frigo sale
+= Essuyez-le environ toutes les 4 semaines. De l’eau chaude avec un peu de liquide vaisselle suffit.
+> Nettoyer le frigo | m1
+# Tipp
+
+85 Tous les combien laver les vitres ?
+~ laver les vitres | faire les carreaux | fenêtres sales
+= Deux à quatre fois par an suffisent en général. Pas en plein soleil, sinon il y a des traces.
+> Laver les vitres | m3
+# Tipp
+
+86 Quand purger les radiateurs ?
+~ purger un radiateur | radiateur qui glougloute | radiateur froid en haut
+= Quand ils glougloutent ou restent froids en haut. Vérifiez de préférence en octobre et regardez ensuite la pression de l’installation.
+> Purger les radiateurs | y10-01
+# ADAC | https://www.adac.de/rund-ums-haus/energie/spartipps/heizung-entlueften/
+
+87 Tous les combien changer l’éponge ?
+~ éponge de cuisine | éponge qui sent | changer l’éponge à vaisselle
+= Environ chaque semaine. Laissez-la bien sécher après la vaisselle.
+> Changer l’éponge | d7
+# Tipp
+
+151 Tous les combien nettoyer le lave-vaisselle ?
+~ nettoyer le lave-vaisselle | lave-vaisselle qui sent mauvais | filtre du lave-vaisselle
+= Rincez le filtre environ chaque semaine. Environ une fois par mois, faites-le tourner vide, avec un nettoyant et à haute température.
+> Nettoyer le lave-vaisselle | m1
+# Tipp
+
+152 Tous les combien nettoyer la salle de bains ?
+~ ménage de la salle de bains | nettoyer le lavabo | laver la salle de bains
+= Une fois par semaine est un bon rythme. Toilettes et lavabo plus souvent si vous voulez.
+> Nettoyer la salle de bains | d7
+# Tipp
+
+153 Tous les combien passer l’aspirateur ?
+~ passer l’aspirateur | aspirer le sol | aspirateur combien de fois
+= Environ une à deux fois par semaine. Avec des animaux ou une allergie, plutôt plus souvent.
+> Passer l’aspirateur | d7
+# Tipp
+
+154 Tous les combien laver les rideaux ?
+~ laver les rideaux | rideaux jaunis | voilages
+= Environ une à deux fois par an. Dans la cuisine ou chez des fumeurs, plus souvent.
+> Laver les rideaux | m6
+# Tipp
+
+155 Tous les combien laver oreillers et couettes ?
+~ laver un oreiller | laver la couette | oreiller jauni
+= Les oreillers environ deux à trois fois par an, la couette environ une fois par an. Regardez d’abord l’étiquette.
+> Laver oreillers et couettes | m6
+# Tipp
+
+156 Comment détartrer la machine à café ?
+~ détartrer la cafetière | machine à café entartrée | détartrage de la machine à expresso
+= Prenez le détartrant conseillé par le fabricant et rincez bien ensuite. Selon l’eau, tous les un à trois mois.
+> Détartrer la machine à café | m2
+# Tipp
+
+157 Comment enlever une tache de café ?
+~ tache de café | café sur ma chemise | café renversé
+= Rincez tout de suite à l’eau froide et tamponnez. Mettez ensuite un peu de savon au fiel, laissez agir et lavez.
+> Retraiter la tache | i1
+# Tipp
+
+158 Comment enlever une tache de graisse ?
+~ tache de gras | huile sur mon pantalon | tache d’huile
+= Mettez un peu de liquide vaisselle sur la tache, laissez agir un moment, puis lavez.
+> Retraiter la tache | i1
+# Tipp
+
+159 Comment enlever une tache de sang ?
+~ tache de sang | sang sur les draps | sang séché
+= Prenez seulement de l’eau froide, l’eau chaude fixe la tache. Traitez ensuite au savon au fiel et lavez.
+> Retraiter la tache | i1
+# weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
+
+160 Comment enlever la moisissure dans la salle de bains ?
+~ moisissure salle de bains | joints noirs de douche | moisi au plafond | taches noires sur le mur
+= Essuyez les petites surfaces avec de l’alcool à 70 ou 80 pour cent, en aérant, sans flamme et sans fumer. Au-delà d’un demi-mètre carré ou si vous êtes allergique, appelez un professionnel.
+> Contrôler les moisissures | m1
+# Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
+
+161 Tous les combien nettoyer un tapis ?
+~ nettoyer le tapis | laver un tapis | shampouiner la moquette
+= Aspirez-le environ une fois par semaine et nettoyez-le à fond une fois par an.
+> Nettoyer le tapis | m12
+# Tipp
+
+162 Comment déboucher un évier ?
+~ évier bouché | lavabo bouché | canalisation bouchée | l’eau ne s’écoule plus | mes toilettes sont bouchées | déboucher les toilettes | WC bouchés
+= Essayez d’abord avec une ventouse et nettoyez le siphon. Si cela n’aide pas, appelez un plombier.
+> Nettoyer l’évier | m3
+# Tipp
+
+163 Tous les combien faire entretenir la chaudière ?
+~ entretien de la chaudière | révision du chauffage | faire vérifier la chaudière
+= En général une fois par an, de préférence en été avant la saison froide.
+> Faire entretenir la chaudière | m12
+# co2online | https://www.co2online.de/energie-sparen/heizenergie-sparen/heizkosten-sparen/heizungswartung/
+
+164 Quand faire le ménage de printemps ?
+~ ménage de printemps | grand ménage | grand nettoyage
+= Beaucoup le font en mars ou avril. Avancez pièce par pièce et triez en même temps.
+> Ménage de printemps | y03-20
+# Tipp
+
+376 Comment enlever un chewing-gum d’un vêtement ?
+~ chewing-gum sur mon pantalon | chewing-gum collé | chewing-gum tissu
+= Mettez le vêtement environ une heure au congélateur. Le chewing-gum durcit, vous pouvez alors le gratter.
+> Retraiter la tache | i1
+# Tipp
+
+377 Comment enlever une tache d’herbe ?
+~ tache d’herbe | herbe sur un pantalon | pantalon de foot vert
+= Frottez-la au savon au fiel, laissez agir un peu et lavez comme d’habitude.
+> Retraiter la tache | i1
+# Tipp
+
+378 Comment enlever une tache de stylo ?
+~ tache de stylo | encre sur ma chemise | stylo bille sur un vêtement
+= Tamponnez avec un peu d’alcool ménager, un linge dessous. Lavez ensuite et ne séchez que quand la tache est partie.
+> Retraiter la tache | i1
+# Tipp
+
+379 Comment enlever une tache de tomate ?
+~ tache de tomate | sauce tomate sur mon tee-shirt | tache de ketchup
+= Rincez tout de suite à l’eau froide, puis liquide vaisselle ou savon au fiel, et lavez. Le soleil efface souvent le reste.
+> Retraiter la tache | i1
+# Tipp
+
+380 Comment enlever des traces de transpiration ?
+~ taches de transpiration | auréoles sous les bras | chemise jaunie aux aisselles
+= Faites tremper l’endroit dans de l’eau avec un peu d’acide citrique ou de vinaigre, puis lavez. Sur les couleurs, testez d’abord à un endroit caché.
+> Retraiter la tache | i1
+# Tipp
+
+381 Comment enlever de la cire d’une nappe ?
+~ cire de bougie sur la nappe | tache de cire | bougie renversée
+= Laissez durcir la cire et grattez-la avec précaution. Posez du papier absorbant et repassez au chaud, le papier boit le reste.
+> Retraiter la tache | i1
+# Tipp
+
+382 À combien de degrés laver les vêtements ?
+~ température de lavage | laver à 30 ou 40 | laver le linge à combien
+= En général, 30 à 40 degrés suffisent. Serviettes et draps plutôt à 60 degrés.
+> Faire une lessive | d7
+# Tipp
+
+383 Comment laver la laine ?
+~ laver un pull en laine | pull en laine machine | laine qui rétrécit
+= À froid ou jusqu’à 30 degrés, programme laine et lessive pour laine. Ne le suspendez pas, faites-le sécher à plat.
+> Laver le pull | i7
+# Tipp
+
+384 Comment laver une doudoune ?
+~ laver une doudoune | veste en duvet machine | duvet en boule
+= À 30 degrés, programme délicat, avec une lessive pour duvet. Au sèche-linge, deux balles de tennis évitent les paquets.
+> Laver la doudoune | y04-10
+# Tipp
+
+385 Tous les combien laver un jean ?
+~ laver un jean | jean qui déteint | laver mon jean
+= Après cinq à dix ports, cela suffit souvent. Lavez-le à l’envers à 30 degrés, la couleur dure plus longtemps.
+> Laver le jean | d14
+# Tipp
+
+386 Comment laver des baskets ?
+~ laver mes baskets | chaussures de sport sales | baskets blanches
+= Celles en tissu sans lacets, dans un filet, à 30 degrés. Le cuir s’essuie juste humide. Séchez à l’air, pas sur le radiateur.
+> Nettoyer les chaussures | m1
+# Tipp
+
+387 Que faire contre les chaussures qui puent ?
+~ chaussures qui sentent mauvais | baskets qui puent | odeur de pieds dans les chaussures
+= Mettez un peu de bicarbonate dedans, laissez agir une nuit et secouez. Ne portez pas la même paire chaque jour.
+> Aérer les chaussures | d7
+# Tipp
+
+388 Comment enlever le calcaire de la paroi de douche ?
+~ paroi de douche | traces d’eau sur la vitre de douche | calcaire douche
+= Vaporisez de l’acide citrique dilué, laissez agir un peu et rincez. Passez la raclette après la douche, elle reste claire plus longtemps.
+> Nettoyer la paroi de douche | d14
+# Tipp
+
+389 Comment détartrer le pommeau de douche ?
+~ pommeau de douche bouché | calcaire pommeau | douche qui coule mal
+= Laissez-le quelques heures dans de l’eau avec de l’acide citrique ou du vinaigre et rincez bien. Tous les deux à trois mois suffisent en général.
+> Détartrer le pommeau | m3
+# Tipp
+
+390 Comment nettoyer le four ?
+~ four sale | graisse brûlée dans le four | nettoyer mon four
+= Étalez une pâte de bicarbonate et d’eau, laissez agir une nuit et essuyez avec un chiffon humide. Le four doit être froid.
+> Nettoyer le four | m3
+# Tipp
+
+391 Comment nettoyer le micro-ondes ?
+~ micro-ondes sale | laver le micro-ondes | micro-ondes qui sent
+= Chauffez un bol d’eau avec du jus de citron environ trois minutes et laissez la porte fermée un moment. Tout s’essuie ensuite facilement.
+> Nettoyer le micro-ondes | d14
+# Tipp
+
+392 Comment nettoyer une plaque vitrocéramique ?
+~ plaque vitrocéramique | plaque de cuisson brûlée | nettoyer l’induction
+= Laissez-la refroidir, retirez le brûlé à plat avec un grattoir et essuyez avec un peu de liquide vaisselle. Pas de crème abrasive.
+> Nettoyer la plaque | d7
+# Tipp
+
+393 Tous les combien dégivrer le congélateur ?
+~ dégivrer le congélateur | glace dans le congélateur | congélateur plein de givre
+= Environ une à deux fois par an ou quand il y a nettement de la glace. Avec peu de glace, il consomme aussi moins.
+> Dégivrer le congélateur | m6
+# Tipp
+
+394 Tous les combien sortir les poubelles ?
+~ sortir les poubelles | poubelle qui sent
+= Les ordures environ une à deux fois par semaine, les biodéchets en été plutôt tous les deux jours. Les jours de collecte sont dans le calendrier de votre commune.
+> Sortir les poubelles | d7
+# Tipp
+
+395 Que faire contre les mouches des fruits ?
+~ mouches des fruits | moucherons dans la cuisine | drosophiles
+= Posez un verre avec du vinaigre, un peu de jus et une goutte de liquide vaisselle. Rangez les fruits mûrs et sortez les biodéchets.
+> Sortir les biodéchets | d2
+# Tipp
+
+396 Que faire contre les mites dans l’armoire ?
+~ mites de vêtements | trous dans mes pulls | mites dans la penderie
+= Videz l’armoire, aspirez-la et lavez tout ce qui peut l’être. La laine va une semaine au congélateur dans un sac.
+> Contrôler les mites | m1
+# Tipp
+
+397 Que faire contre les mites alimentaires ?
+~ mites alimentaires | petits vers dans la farine | papillons dans la cuisine
+= Jetez les aliments touchés, aspirez toutes les fentes et essuyez les placards. Mettez ensuite les réserves dans des bocaux ou des boîtes solides.
+> Contrôler les réserves | d14
+# Tipp
+
+398 Que faire contre les fourmis dans la maison ?
+~ fourmis dans la cuisine | invasion de fourmis | chasser les fourmis
+= Rangez la nourriture ouverte, essuyez leurs chemins à l’eau vinaigrée et bouchez la fente par où elles entrent.
+> Contrôler les fourmis | i7
+# Tipp
+
+399 Que faire contre les poissons d’argent ?
+~ poissons d’argent | petites bêtes argentées salle de bains | lépismes
+= Gardez la salle de bains sèche, car ils aiment l’humidité. Aérez après la douche et aspirez souvent fentes et coins.
+> Aérer la salle de bains | d1
+# Tipp
+
+400 Comment enlever les odeurs du frigo ?
+~ frigo qui sent mauvais | odeur dans le réfrigérateur | mauvaise odeur frigo
+= Essuyez-le à l’eau vinaigrée et mettez-y un petit bol de bicarbonate ou de café moulu.
+> Nettoyer le frigo | m1
+# Tipp
+
+401 Comment repasser une chemise ?
+~ repasser une chemise | repassage | chemise froissée
+= D’abord le col, puis poignets et manches, enfin le dos et les devants. Légèrement humide, c’est le plus facile.
+> Repasser | d7
+# Tipp
+
+402 Comment plier un drap-housse ?
+~ plier un drap-housse | ranger les draps-housses | pliage drap
+= Glissez les quatre coins l’un dans l’autre, posez le drap à plat et rabattez les bords ronds. Pliez-le ensuite en rectangle.
+> Ranger l’armoire à linge | m3
+# Tipp
+
+403 Comment trier mes vêtements ?
+~ trier mon armoire | trop de vêtements | vider la penderie
+= Sortez tout et faites trois piles : garder, donner, réparer. Ce que vous n’avez pas porté depuis un an peut en général partir.
+> Trier l’armoire | m6
+# Tipp
+
+404 Comment garder la maison rangée ?
+~ maison en désordre | rester ordonné | ranger la maison
+= Rangez dix minutes chaque jour et donnez à chaque chose une place fixe. Ce qui prend moins de deux minutes se fait tout de suite.
+> Ranger dix minutes | d1
+# Tipp
+
+405 Comment faire un planning de ménage ?
+~ planning de ménage | organiser le ménage | programme de ménage
+= Répartissez : cuisine chaque jour, salle de bains et sols chaque semaine, frigo et vitres chaque mois. Des jours fixes facilitent les choses.
+> Faire le ménage | d7
+# Tipp
+
+406 Comment laver les vitres sans traces ?
+~ traces sur les vitres | vitres sans traces | raclette vitres
+= Eau chaude avec une goutte de liquide vaisselle, passez la raclette et séchez les bords avec un chiffon.
+> Laver les vitres | m3
+# Tipp
+
+407 Comment nettoyer les joints de carrelage ?
+~ joints de carrelage | joints sales | blanchir les joints
+= Étalez une pâte de bicarbonate et d’eau, laissez agir environ une heure et frottez avec une vieille brosse à dents.
+> Nettoyer les joints | m3
+# Tipp
+
+408 Comment entretenir une table en bois ?
+~ table en bois | huiler une table | entretien du bois
+= Essuyez-la juste un peu humide, puis séchez. Les tables huilées se réhuilent environ une à deux fois par an.
+> Huiler la table | m6
+# Tipp
+
+409 Comment nettoyer un canapé ?
+~ canapé sale | tache sur le canapé | nettoyer le tissu du canapé
+= Aspirez-le, saupoudrez un peu de bicarbonate et aspirez-le après une heure. Tamponnez seulement les taches et testez d’abord à un endroit caché.
+> Nettoyer le canapé | m3
+# Tipp
+
+410 Comment nettoyer un matelas ?
+~ nettoyer mon matelas | matelas sale | matelas qui sent
+= Aspirez-le, saupoudrez du bicarbonate, laissez agir quelques heures et aspirez de nouveau. Aérez bien ensuite et retournez-le.
+> Nettoyer le matelas | m6
+# Tipp
+
+411 Comment nettoyer l’argenterie ?
+~ argenterie noircie | couverts en argent | argent terni
+= Mettez-la avec du papier alu et une cuillère à soupe de sel dans l’eau chaude, elle brille après quelques minutes. Pas pour les bijoux avec pierres ou perles.
+> Nettoyer l’argenterie | m6
+# Tipp
+
+412 Comment accrocher un tableau droit ?
+~ accrocher un tableau | hauteur d’un tableau | pendre un cadre
+= Le milieu du tableau va bien à hauteur des yeux, donc environ 1,50 mètre. Avant de percer, vérifiez avec un détecteur s’il y a des câbles ou tuyaux.
+> Accrocher le tableau | i7
+# Tipp
+
+413 Où couper l’arrivée d’eau ?
+~ couper l’eau | robinet d’arrêt général | tuyau qui fuit | fuite d’eau
+= En général à la cave près du compteur, en appartement souvent dans la salle de bains ou la cuisine. En cas de fuite, fermez-le tout de suite et appelez le gestionnaire.
+> Vérifier le robinet d’arrêt | m12
+# Tipp
+
+414 Que faire en cas de panne de courant ?
+~ panne de courant | plus d’électricité | coupure d’électricité
+= Regardez d’abord le tableau électrique et si les voisins sont aussi sans lumière. Si toute la rue est noire, appelez le gestionnaire du réseau.
+> Vérifier la lampe de poche | m6
+# Tipp
+
+439 Que faire contre les moustiques ?
+~ moustiques | moustique dans la chambre | éloigner les moustiques
+= Le mieux est une moustiquaire à la fenêtre. Videz l’eau des soucoupes et des arrosoirs, ils y pondent leurs œufs.
+> Vérifier la moustiquaire | y05-01
+# Tipp
+
+496 Comment enlever des rayures sur du bois ?
+~ rayure sur le parquet | rayures meuble | table rayée
+= Pour les rayures claires et fines, frottez avec une noix et essuyez. Les plus profondes se comblent à la cire dure de la bonne couleur.
+> Réparer les rayures | i7
+# Tipp
+
+497 Comment enlever une auréole d’eau sur le bois ?
+~ trace d’eau sur la table | rond de verre sur le bois | auréole blanche table
+= Posez un linge et repassez un instant, sans vapeur et pas trop chaud. Ou frottez un peu d’huile et de sel. Essayez d’abord à un endroit caché.
+> Entretenir la table en bois | m6
+# Tipp
+
+498 Comment enlever un autocollant ?
+~ autocollant collé | étiquette sur un bocal | décoller un sticker
+= Chauffez-le au sèche-cheveux et tirez doucement. Les restes de colle partent à l’huile de cuisine, puis au liquide vaisselle.
+> Enlever les restes de colle | i1
+# Tipp
+
+499 Comment enlever du feutre ?
+~ feutre sur la table | marqueur indélébile | mon enfant a dessiné sur le mur
+= Sur les surfaces lisses, l’alcool aide, par exemple alcool à brûler ou désinfectant. Testez d’abord à un endroit caché. Un mur dessiné doit souvent être repeint.
+> Enlever les taches | i1
+# Tipp
+
+500 Comment enlever des rayures sur du verre ?
+~ verre rayé | rayure sur une vitre | polir du verre
+= Les fines se polissent parfois avec du dentifrice blanc et un chiffon doux. Celles que vous sentez avec l’ongle restent en général.
+> Polir le verre | i7
+# Tipp
+
+501 Comment nettoyer l’inox ?
+~ évier en inox | traces sur l’inox | faire briller l’inox
+= Essuyez au liquide vaisselle dans le sens du grain et séchez. Contre le calcaire, de l’acide citrique ; pour la brillance, une goutte d’huile sur le chiffon.
+> Nettoyer l’évier | d7
+# Tipp
+
+502 Comment nettoyer les toilettes à fond ?
+~ toilettes sales | calcaire dans les WC | cuvette jaunie
+= Laissez agir un gel WC ou de l’acide citrique une nuit, brossez et rincez. Ne mélangez jamais javel et acide, cela fait un gaz toxique.
+> Nettoyer les toilettes | d7
+# Wikipedia | https://de.wikipedia.org/wiki/Chlorreiniger
+
+503 Comment enlever les cheveux de la douche ?
+~ cheveux dans la bonde | douche bouchée | bonde de douche
+= Retirez la grille et tirez les cheveux avec un crochet ou un furet en plastique. Rincez ensuite à l’eau chaude.
+> Nettoyer la bonde | m1
+# Tipp
+
+504 Que faire si l’évier sent mauvais ?
+~ mauvaise odeur évier | ça sent les égouts | odeur de canalisation
+= Versez quelques cuillères de bicarbonate, puis un peu de vinaigre, attendez et rincez à l’eau chaude. Si l’évier sert peu, un verre d’eau suffit souvent, car le siphon est sec.
+> Nettoyer l’évier | m1
+# Tipp
+
+505 Comment ranger les vêtements d’hiver ?
+~ ranger les habits d’hiver | stocker les manteaux | vêtements hors saison
+= Lavez tout avant et laissez bien sécher. Puis dans des boîtes ou housses fermées, au frais et au noir, avec du cèdre ou de la lavande contre les mites.
+> Ranger les vêtements d’hiver | y04-15
+# Tipp
+
+506 Comment enlever les peluches des vêtements ?
+~ peluches sur mon pull | bouloches | poils sur mon manteau noir
+= Prenez un rouleau adhésif, du gros scotch ou un gant en caoutchouc humide. Un rasoir anti-bouloches enlève les bouloches.
+> Acheter un rouleau anti-peluches | i7
+# Tipp
+
+507 Comment éviter que le linge rétrécisse ?
+~ pull rétréci | vêtement rétréci au lavage | linge qui rétrécit
+= Lavez selon l’étiquette et ne séchez pas laine et coton au chaud. Un pull en laine rétréci peut tremper dans de l’eau tiède avec de l’après-shampooing, puis être étiré doucement.
+> Regarder les étiquettes | i7
+# Tipp
+
+508 Comment sauver du linge qui a déteint ?
+~ linge déteint | mon blanc est devenu rose | chaussette rouge dans le blanc
+= Ne le séchez pas, relavez-le tout de suite. Un décolorant ou, pour le blanc, un produit à l’oxygène actif aide souvent.
+> Acheter un décolorant | i1
+# Tipp
+
+509 Comment ravoir du linge blanc ?
+~ linge grisâtre | blanchir le linge | blanc devenu gris
+= Lavez-le à part avec une lessive complète en poudre, car seule la poudre contient un agent blanchissant. Prenez la plus haute température permise et ne remplissez pas trop.
+> Laver le blanc | d7
+# Tipp
+
+510 Comment trier le linge ?
+~ trier le linge | séparer blanc et couleurs | laver le noir avec les couleurs
+= Séparez blanc, couleurs et foncé, puis selon la température. Laine et délicat à part. Le foncé neuf seul la première fois.
+> Faire une lessive | d7
+# Tipp
+
+511 Que veulent dire les symboles de lavage ?
+~ symboles de lavage | étiquette de vêtement | triangle barré étiquette
+= La cuve veut dire laver, le triangle blanchir, le carré sécher et le fer repasser. Une croix veut dire : ne pas le faire.
+> Regarder les étiquettes | i7
+# Tipp
+
+512 Combien de lessive mettre ?
+~ dose de lessive | quantité de lessive | trop de lessive
+= Suivez le tableau sur le paquet. Il dépend de la dureté de l’eau, de la saleté et de la quantité. Votre fournisseur d’eau vous donne la dureté.
+> Acheter de la lessive | m2
+# Tipp
+
+513 Pourquoi mon linge sent-il mauvais après le lavage ?
+~ linge qui sent l’humidité | linge qui pue | odeur de moisi sur le linge
+= En général, il est resté humide trop longtemps ou la machine est pleine de germes. Étendez-le tout de suite et faites tourner la machine vide à chaud une fois par mois.
+> Nettoyer la machine à laver | m1
+# Tipp
+
+514 Comment sécher le linge dans l’appartement ?
+~ sécher le linge à l’intérieur | linge qui ne sèche pas | étendre le linge en hiver
+= Étendez-le en laissant de la place et aérez plusieurs fois un moment, fenêtre grande ouverte. Essorez avant à grande vitesse, il sèche plus vite.
+> Aérer | d1
+# Tipp
+
+515 Comment débloquer une fermeture éclair ?
+~ fermeture éclair coincée | zip bloqué | ma fermeture éclair ne remonte plus
+= Retirez doucement le tissu et frottez les dents avec un crayon, du savon ou de la cire. Bougez ensuite lentement le curseur.
+> Réparer la fermeture éclair | i7
+# Tipp
+
+516 Comment coudre un bouton ?
+~ recoudre un bouton | bouton tombé | j’ai perdu un bouton de chemise
+= Passez environ quatre fois un fil double par les trous et le tissu, sans trop serrer. Enroulez le fil quelques fois sous le bouton et nouez-le à l’intérieur.
+> Coudre le bouton | i3
+# Tipp
+
+517 Comment boucher un trou dans le mur ?
+~ reboucher un trou | trou dans le mur | enduit mural
+= Grattez ce qui ne tient pas, mettez de l’enduit et lissez. Une fois sec, poncez finement et peignez par-dessus.
+> Reboucher les trous | i7
+# Tipp
+
+518 Comment percer un trou dans le mur ?
+~ percer un mur | mettre une cheville | fixer une étagère au mur
+= Vérifiez d’abord avec un détecteur s’il y a courant ou eau. Mèche et cheville ont la même taille, et le trou est un peu plus profond que la cheville.
+> Fixer l’étagère | i7
+# Tipp
+
+519 Comment peindre un mur ?
+~ peindre une pièce | repeindre la chambre | peinture au rouleau
+= Protégez tout et commencez par les coins et les bords. Puis au rouleau, par bandes, toujours sur peinture encore fraîche. Il faut souvent deux couches.
+> Peindre le mur | i7
+# Tipp
+
+520 Combien de peinture faut-il pour un mur ?
+~ quantité de peinture | litres de peinture par mètre carré | pot de peinture pour une chambre
+= Multipliez la longueur du mur par la hauteur. Un litre suffit pour environ 6 à 8 mètres carrés et une couche. La valeur exacte est sur le pot.
+> Acheter de la peinture | i7
+# Tipp
+
+521 Que faire si une porte grince ?
+~ porte qui grince | charnière qui grince | porte qui couine
+= Mettez un peu d’huile ou de spray silicone sur les charnières et bougez la porte plusieurs fois. Essuyez le surplus.
+> Huiler les charnières | m12
+# Tipp
+
+522 Comment changer une ampoule ?
+~ changer une ampoule | ampoule grillée | culot E27
+= Éteignez la lumière, de préférence aussi le disjoncteur, et laissez refroidir l’ampoule. Regardez le culot, en général E27 ou E14, et prenez une LED.
+> Acheter des LED | i3
+# Tipp
+
+523 Que faire si le disjoncteur saute ?
+~ disjoncteur qui saute | les plombs ont sauté | le courant saute tout le temps
+= Débranchez tous les appareils de cette zone et réenclenchez. Rebranchez-les un par un. S’il saute encore, appelez un électricien.
+> Appeler l’électricien | i1
+# Tipp
+
+524 Que faire si le robinet goutte ?
+~ robinet qui goutte | robinet qui fuit | joint de robinet
+= Souvent, seul le joint ou la cartouche est usé. Fermez d’abord le robinet d’arrêt sous le lavabo, puis changez la pièce. En location, prévenez le propriétaire.
+> Réparer le robinet | i7
+# Tipp
+
+525 Que faire si la chasse d’eau coule sans arrêt ?
+~ chasse d’eau qui coule | WC qui fuit | l’eau coule dans les toilettes
+= En général, le joint du réservoir est entartré. Coupez l’eau et nettoyez-le ou changez-le. En location, prévenez le propriétaire, car cela gaspille beaucoup d’eau.
+> Réparer la chasse d’eau | i3
+# Tipp
+
+526 Comment économiser l’eau à la maison ?
+~ économiser l’eau | facture d’eau trop élevée | consommer moins d’eau
+= Douche courte plutôt que bain, pommeau économique, lave-vaisselle et machine à laver seulement pleins. Réparez tout de suite les robinets qui gouttent.
+> Relever le compteur d’eau | m1
+# Tipp
+
+527 Comment économiser sur le chauffage ?
+~ économiser le chauffage | chauffage trop cher | baisser la facture de chauffage
+= Un degré de moins économise environ 6 pour cent d’énergie. Aérez peu de temps et en grand, ne mettez rien devant les radiateurs et fermez les volets la nuit.
+> Vérifier le chauffage | y10-01
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
+
+528 Comment trier les déchets ?
+~ tri des déchets | poubelle jaune | carton de pizza dans quelle poubelle
+= En Allemagne : emballages dans la poubelle jaune, papier propre avec le papier, restes de cuisine dans les biodéchets, le reste aux ordures. Les cartons de pizza gras vont aux ordures.
+> Sortir les poubelles | d7
+# Tipp
+
+529 Où jeter les piles usagées ?
+~ piles vides | recycler les piles | batterie au lithium à jeter
+= Dans un bac de collecte au supermarché, jamais dans la poubelle. Pour les batteries au lithium, couvrez avant les pôles avec du scotch.
+> Rapporter les piles | m6
+# Tipp
+
+530 Où jeter l’huile de cuisine usagée ?
+~ huile de friture usagée | jeter l’huile | vieille huile
+= Jamais dans l’évier. Versez-la refroidie dans une bouteille bien fermée et mettez-la aux ordures ou dans un point de collecte.
+> Jeter la vieille huile | i7
+# Tipp
+
+531 Où jeter la vieille peinture ?
+~ pots de peinture | reste de peinture | jeter du vernis
+= Les restes liquides et vernis vont à la déchetterie ou au camion des produits dangereux. En Allemagne, une peinture murale toute sèche peut en général aller aux ordures.
+> Aller à la déchetterie | i7
+# Tipp
+
+532 Comment faire enlever les encombrants ?
+~ encombrants | se débarrasser d’un vieux canapé | ramassage des encombrants
+= Auprès du service des déchets de votre ville, en général en ligne. Ne sortez tout que la veille au soir. Les meubles en bon état peuvent être donnés.
+> Sortir les encombrants | l1
+# Tipp
+
+533 Comment me débarrasser de vieux vêtements ?
+~ donner des vêtements | vêtements usés | borne à vêtements
+= Les associations prennent ce qui est en bon état, ou vendez-le en ligne. Ce qui est abîmé ne va pas dans toutes les bornes, demandez à votre ville.
+> Donner les vêtements | m6
+# Tipp
+
+534 Comment faire sortir les araignées de la maison ?
+~ araignée dans ma chambre | j’ai peur des araignées | araignées à la maison
+= Mettez-les dehors avec un verre et une feuille de papier. Des moustiquaires et l’aspirateur régulier dans les coins éloignent les nouvelles.
+> Poser une moustiquaire | y04-15
+# Tipp
+
+536 Que faire contre la poussière ?
+~ poussière à la maison | trop de poussière | faire la poussière
+= Essuyez de haut en bas avec un chiffon un peu humide, puis aspirez. Moins d’étagères ouvertes et une aération régulière aident aussi.
+> Faire la poussière | d7
+# Tipp
+
+537 Comment remplir les cartons de déménagement ?
+~ cartons de déménagement | faire les cartons | emballer la vaisselle
+= Le lourd en bas et dans de petits cartons, au plus environ 15 à 20 kilos. Notez pièce et contenu sur chacun. Gardez un carton avec l’essentiel à portée.
+> Faire les cartons | i7
+# Tipp
+
+538 Combien de cartons faut-il pour déménager ?
+~ nombre de cartons déménagement | cartons pour un studio | combien de cartons
+= En gros un carton par mètre carré, plus si vous avez beaucoup de livres. Pour une personne, c’est souvent 20 à 40.
+> Acheter des cartons | i7
+# Tipp
+
+539 À quoi penser pour un déménagement ?
+~ je déménage | liste déménagement | préparer un déménagement
+= Donnez congé à temps, réservez aides et camionnette, prévenez électricité, Internet et banque et déclarez votre nouvelle adresse. Faites aussi suivre le courrier.
+> Prévoir le déménagement | l28
+# Tipp
+
+540 Comment monter une étagère ?
+~ monter un meuble | meuble en kit | étagère Ikea
+= Préparez toutes les pièces et vis et suivez la notice pas à pas. Serrez les vis seulement à la fin et fixez les étagères hautes au mur pour qu’elles ne basculent pas.
+> Monter l’étagère | i7
+# Tipp
+
+541 Comment mettre une housse de couette facilement ?
+~ housse de couette | mettre un drap-housse | faire le lit
+= Pour le drap-housse, d’abord deux coins opposés en diagonale, puis les autres. Pour la couette, retournez la housse, prenez les coins de l’intérieur, attrapez la couette et secouez.
+> Changer les draps | d14
+# Tipp
+
+542 Comment nettoyer des bijoux ?
+~ nettoyer une bague | bijou terni | nettoyer de l’or
+= Argent et or sans pierres : bain d’eau tiède avec un peu de liquide vaisselle et brosse douce. Perles et pierres tendres s’essuient juste humides.
+> Nettoyer les bijoux | m6
+# Tipp
+
+543 Comment nettoyer la cheminée ?
+~ vitre du poêle noire | poêle à bois | cendres de cheminée
+= Laissez tout refroidir. La vitre se nettoie avec du papier journal humide et un peu de cendre froide. Gardez la cendre quelques jours dans un seau en métal avant de la jeter.
+> Nettoyer le poêle | m1
+# Tipp
+
+544 Comment nettoyer le barbecue ?
+~ grille de barbecue | barbecue sale | grille brûlée
+= Laissez-le brûler encore chaud après la cuisson et brossez la grille. Le plus tenace se détache en une nuit dans du papier journal humide.
+> Nettoyer le barbecue | y04-15
+# Tipp
+
+545 Comment nettoyer un sol stratifié ?
+~ sol stratifié | laver le stratifié | traces sur le stratifié
+= Aspirez d’abord, puis passez une serpillière à peine humide, car l’eau le fait gonfler. Peu de produit, sinon il y a des traces.
+> Laver le sol | d7
+# Tipp
+
+546 Comment entretenir un parquet ?
+~ parquet | huiler le parquet | laver le parquet
+= Aspirez avec une brosse et essuyez à peine humide avec un produit pour parquet. Les sols huilés veulent de l’huile environ une fois par an.
+> Entretenir le parquet | m12
+# Tipp
+
+547 Comment nettoyer des meubles en cuir ?
+~ canapé en cuir | entretenir le cuir | tache sur le cuir
+= Essuyez la poussière avec un chiffon doux à peine humide, les taches avec un savon doux. Un soin pour cuir une à deux fois par an fait du bien. Testez d’abord à un endroit caché.
+> Entretenir le cuir | m6
+# Tipp
+
+548 Comment cirer des chaussures ?
+~ cirer mes chaussures | cirage | nettoyer le daim
+= Brossez la saleté, mettez une fine couche de cirage, laissez pénétrer un peu et faites briller. Le daim se brosse à sec et se protège avec un spray.
+> Cirer les chaussures | m1
+# Tipp
+
+549 Comment imperméabiliser une veste ?
+~ imperméabiliser | veste qui prend l’eau | spray imperméabilisant
+= Lavez-la avant, vaporisez-la partout dehors et laissez sécher. Pour beaucoup de vestes, un peu de chaleur du sèche-linge ravive la protection.
+> Imperméabiliser la veste | y10-01
+# Tipp
+
+550 Comment sécher des chaussures mouillées ?
+~ chaussures trempées | sécher mes baskets | chaussures mouillées par la pluie
+= Retirez les semelles et bourrez-les de papier journal. Changez-le plusieurs fois et ne les mettez pas directement sur le radiateur.
+> Imperméabiliser les chaussures | m2
+# Tipp
+
+551 Comment élargir des chaussures trop serrées ?
+~ chaussures trop petites | chaussures qui serrent | assouplir des chaussures
+= Portez-les à la maison avec de grosses chaussettes ou prenez un embauchoir avec un spray. Le cuir cède, le synthétique à peine. Sinon, le cordonnier aide.
+> Faire les chaussures | i7
+# Tipp
+
+552 Comment enlever une tache de rouille ?
+~ tache de rouille | rouille sur un vêtement | rouille sur le carrelage
+= Mettez du jus de citron ou de l’acide citrique, laissez agir et rincez bien. Sur un tissu coloré ou la pierre naturelle, testez avant.
+> Enlever la rouille | i1
+# Tipp
+
+553 Comment enlever du maquillage d’un vêtement ?
+~ fond de teint sur ma chemise | rouge à lèvres sur le col | tache de maquillage
+= Frottez un peu de liquide vaisselle ou de savon au fiel sur la tache sèche, laissez agir et lavez normalement.
+> Acheter du savon au fiel | i7
+# Tipp
+
+554 Comment enlever une tache de chocolat ?
+~ tache de chocolat | chocolat sur le tee-shirt | chocolat fondu sur mon pantalon
+= Grattez les restes à froid et rincez par l’envers à l’eau froide. Frottez ensuite au savon au fiel et lavez normalement.
+> Acheter du savon au fiel | i7
+# Tipp
+
+555 Comment enlever une tache de fruit ?
+~ tache de fruit | tache de cerise | tache de fraise | tache de myrtille
+= Rincez tout de suite à l’eau très chaude si le tissu le supporte. Ensuite, jus de citron ou savon au fiel, puis la machine.
+> Acheter du savon au fiel | i7
+# Tipp
+
+556 Comment enlever de la peinture d’un vêtement ?
+~ peinture sur mon pantalon | tache de peinture | peinture séchée sur un vêtement
+= Fraîche, une peinture murale part tout de suite à l’eau froide et au savon. Séchée, c’est difficile, l’alcool à brûler aide, à tester d’abord.
+> Enlever les taches | i1
+# Tipp
+
+557 Comment enlever du vernis à ongles d’un tapis ?
+~ vernis à ongles renversé | vernis sur le tapis | vernis sur la moquette
+= Tamponnez doucement avec un dissolvant sans acétone et un linge, de l’extérieur vers l’intérieur. Testez avant à un endroit caché.
+> Enlever les taches | i1
+# Tipp
+
+558 Que faire contre une tache d’urine sur le matelas ?
+~ pipi sur le matelas | tache jaune matelas | matelas mouillé
+= Tamponnez, frottez avec de l’eau et un peu de vinaigre, puis saupoudrez de bicarbonate. Aspirez après quelques heures. Une alèse protège à l’avenir.
+> Acheter une alèse | i3
+# Tipp
+
+559 Comment enlever l’odeur de tabac ?
+~ odeur de cigarette | appartement qui sent le tabac | odeur de fumée
+= Aérez longtemps en courant d’air, lavez rideaux et tissus et posez des coupelles de vinaigre ou de bicarbonate. Contre une vieille odeur, souvent seule une nouvelle peinture aide.
+> Laver les rideaux | i7
+# Tipp
+
+560 Pourquoi y a-t-il de la buée sur mes fenêtres ?
+~ buée sur les vitres | condensation | fenêtres mouillées le matin
+= L’air est trop humide et la vitre trop froide. Aérez matin et soir 5 à 10 minutes, fenêtre grande ouverte, et essuyez l’eau, sinon la moisissure menace.
+> Aérer | d1
+# Tipp
+
+561 Comment entretenir les joints de fenêtre ?
+~ joint de fenêtre | courant d’air par la fenêtre | fenêtre qui laisse passer l’air
+= Nettoyez les caoutchoucs et passez une fois par an un stick d’entretien ou du silicone. S’il y a encore de l’air, collez un joint adhésif ou posez un boudin.
+> Entretenir les joints de fenêtre | y10-01
+# Tipp
+
+562 Comment ouvrir un bocal trop serré ?
+~ bocal qui ne s’ouvre pas | couvercle coincé | je n’arrive pas à ouvrir le pot
+= Tapez du plat de la main sur le fond ou passez le couvercle un moment sous l’eau chaude. Un gant en caoutchouc aide à tenir.
+> Acheter un ouvre-bocal | i7
+# Tipp
+
+563 Comment desserrer une vis bloquée ?
+~ vis bloquée | vis foirée | vis rouillée
+= Vaporisez du dégrippant et attendez un peu. Si la tête est abîmée, mettez un élastique entre la vis et le tournevis et appuyez fort.
+> Acheter du dégrippant | i3
+# Tipp
+
+564 Comment aiguiser des ciseaux ?
+~ ciseaux qui ne coupent plus | affûter des ciseaux | ciseaux émoussés
+= Pliez du papier alu plusieurs fois et coupez-le environ dix fois. Pour de bons ciseaux, un affûteur vaut la peine.
+> Aiguiser les ciseaux | m6
+# Tipp
+
+565 Comment organiser une liste de courses ?
+~ liste de courses | organiser les courses | oublier quelque chose au supermarché
+= Prévoyez d’abord les plats de la semaine et regardez ce qui reste. Classez la liste selon les rayons et notez tout de suite ce qui manque.
+> Faire les courses | d7
+# Tipp
+
+566 Que garder dans le placard à provisions ?
+~ provisions | réserve de nourriture | placard de cuisine quoi acheter
+= Pâtes, riz, flocons d’avoine, conserves, huile, farine et thé se gardent longtemps. Pour les urgences : eau potable, bougies, piles et une radio.
+> Vérifier les provisions | m6
+# Tipp
+
+567 Tous les combien changer les torchons ?
+~ torchons de cuisine | laver les torchons | lavette qui sent
+= Au moins une fois par semaine, les lavettes plutôt tous les quelques jours. Lavez-les à 60 degrés et laissez-les sécher après usage.
+> Changer les torchons | d7
+# Tipp
+
+568 Tous les combien changer les serviettes ?
+~ changer les serviettes | serviette de bain combien de fois | serviette qui sent mauvais
+= Les draps de bain après trois à quatre usages, les petites serviettes environ deux fois par semaine. Étendez-les toujours pour sécher.
+> Changer les serviettes | d4
+# Tipp
+
+569 Tous les combien nettoyer la poubelle ?
+~ laver la poubelle | poubelle qui pue | asticots dans la poubelle
+= Environ tous les un à deux mois, plus souvent en été. Mettez du papier journal au fond et emballez les déchets humides, elle sent alors moins.
+> Nettoyer la poubelle | m2
+# Tipp
+
+570 Tous les combien changer le sac d’aspirateur ?
+~ sac d’aspirateur | aspirateur qui n’aspire plus | aspirateur sans puissance
+= Quand il aspire moins ou que le voyant le dit, en général tous les un à trois mois. Nettoyez alors aussi le filtre et coupez les cheveux de la brosse.
+> Changer le sac d’aspirateur | m2
+# Tipp
+
+571 Tous les combien nettoyer le filtre de la machine à laver ?
+~ filtre machine à laver | filtre du sèche-linge | nettoyer le filtre à peluches
+= Pour la machine à laver, environ tous les deux à trois mois ; pour le sèche-linge, après chaque usage. Mettez avant un plat dessous, car de l’eau coule.
+> Nettoyer le filtre | m3
+# Tipp
+
+1113 Que veulent dire les chiffres sur le radiateur ?
+~ chiffres du thermostat | thermostat sur 3 | radiateur sur 5
+= Ils donnent la température : le 1 fait environ 12 degrés, le 2 environ 16, le 3 environ 20, le 4 environ 24 et le 5 environ 28. Sur 5, cela ne chauffe pas plus vite, seulement plus.
+> Bien régler les thermostats | m12
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1114 Combien économise un degré de moins ?
+~ un degré de moins chauffage | baisser le chauffage d’un degré | économie un degré
+= Environ 6 pour cent d’énergie de chauffage. Un seul degré se voit donc déjà sur la facture.
+> Baisser le chauffage d’un degré | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
+
+1115 Quand allumer le chauffage ?
+~ allumer le chauffage | saison de chauffage | chauffage en octobre
+= En Allemagne, en général d’octobre à avril. Allumez quand il fait durablement moins de 18 degrés environ chez vous, sinon la moisissure peut venir.
+> Vérifier le chauffage avant l’hiver | y10-01
+# Tipp
+
+1116 Faut-il éteindre le chauffage la nuit ?
+~ éteindre le chauffage la nuit | chauffage en mon absence | couper le chauffage pendant les vacances
+= Baissez-le la nuit et en votre absence, sans l’éteindre tout à fait. Environ 16 à 18 degrés vont bien, pour que les pièces ne refroidissent pas et qu’il n’y ait pas de moisissure.
+> Baisser le chauffage | d1
+# Tipp
+
+1117 Un panneau solaire de balcon vaut-il la peine ?
+~ panneau solaire balcon | kit solaire | produire son électricité sur le balcon
+= Souvent oui, si le balcon a beaucoup de soleil et que vous consommez le jour. En Allemagne, jusqu’à 800 watts à l’onduleur sont permis, il faut juste une courte inscription au registre officiel.
+> Déclarer le panneau solaire | i7
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
+
+1118 Comment garder la maison fraîche en été ?
+~ rafraîchir l’appartement | trop chaud dans la chambre | dormir quand il fait chaud
+= Le jour, fenêtres et volets fermés, de préférence avec une protection à l’extérieur. Aérez fort la nuit et tôt le matin. Un ventilateur rend l’air plus agréable.
+> Baisser les volets le matin | d1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung/wohnung-kuehlen-was-hilft-gegen-hitze-zu-hause-27952
+
+1119 À quelle heure commence le tapage nocturne ?
+~ tapage nocturne | heures de silence | bruit après 22 heures | tondre le dimanche
+= En Allemagne, le silence vaut en général de 22 à 6 heures, et toute la journée le dimanche et les jours fériés. Région, commune et règlement de l’immeuble précisent. Musique et appareils ne doivent alors s’entendre que chez vous.
+> Lire le règlement de l’immeuble | i3
+# Tipp
+
+1120 Que faire avec des voisins bruyants ?
+~ voisins bruyants | mon voisin fait du bruit | musique chez le voisin | mon voisin écoute de la musique toute la nuit
+= Parlez-leur d’abord gentiment, souvent ils ne le savent pas. Sinon, notez les bruits et informez le propriétaire. En cas de fort bruit la nuit, vous pouvez appeler la commune ou la police.
+> Parler au voisin | i1
+# Tipp
+
+1136 Comment enlever les poils d’animaux du canapé ?
+~ poils de chat sur le canapé | poils de chien canapé | poils d’animaux partout
+= Le mieux : un gant en caoutchouc humide, passez-le dessus et les poils s’enroulent. Un rouleau adhésif ou l’aspirateur avec la brosse à tissus prend le reste.
+> Aspirer le canapé | i7
+# Tipp
+
+1137 Comment enlever un reste de bougie du verre ?
+~ reste de bougie dans un verre | réutiliser un pot de bougie | cire dans un verre
+= Mettez le verre quelques heures au congélateur. La cire se rétracte et tombe. Les restes partent à l’eau chaude, mais pas dans l’évier.
+> Nettoyer les verres à bougie | i1
+# Tipp
+
+1138 Comment nettoyer un thermos ?
+~ thermos qui sent | thermos taché | nettoyer une bouteille isotherme
+= Mettez une cuillère à soupe de bicarbonate ou de levure chimique, remplissez d’eau chaude et laissez ouvert quelques heures. Rincez bien et laissez sécher ouvert.
+> Nettoyer le thermos | m1
+# Tipp
+
+1139 Comment nettoyer une gourde ?
+~ gourde qui sent mauvais | moisissure dans la gourde | laver une gourde
+= Chaque jour à l’eau chaude avec du liquide vaisselle et un goupillon. Si elle sent, laissez-la une nuit avec de l’eau et une cuillère à café de bicarbonate. Bouchon moisi : changez-le.
+> Laver la gourde | d1
+# Tipp
+
+1140 Comment nettoyer une planche en bois ?
+~ planche à découper en bois | planche qui sent l’oignon | laver une planche en bois
+= Lavez-la tout de suite à l’eau chaude avec du liquide vaisselle et faites-la sécher debout. Contre l’odeur, du sel avec un demi-citron. Pas au lave-vaisselle, sinon elle se fend.
+> Huiler la planche en bois | m2
+# Tipp
+
+1141 Qu’est-ce qui ne va pas au lave-vaisselle ?
+~ interdit au lave-vaisselle | poêle au lave-vaisselle | couteaux au lave-vaisselle
+= Lavez plutôt à la main bois, fonte, cuivre, bons couteaux et poêles antiadhésives. Le cristal fin et la vaisselle à bord doré souffrent aussi.
+> Vérifier le sel du lave-vaisselle | m1
+# Tipp
+
+1142 Pourquoi ma vaisselle n’est-elle pas propre ?
+~ lave-vaisselle qui lave mal | traces blanches sur les verres | vaisselle encore sale
+= En général, le filtre est bouché ou un bras bloqué, regardez d’abord là. Un voile blanc vient du calcaire : remettez sel et liquide de rinçage. Ne chargez pas trop.
+> Nettoyer le filtre du lave-vaisselle | m1
+# Tipp
+
+1143 Pourquoi ma machine à laver ne vidange-t-elle pas ?
+~ machine à laver ne vidange plus | eau dans le tambour | machine à laver pleine d’eau
+= En général, le filtre en bas à l’avant est bouché. Mettez un plat devant, ouvrez-le lentement et nettoyez-le. Vérifiez aussi si le tuyau d’évacuation est plié.
+> Nettoyer le filtre | m3
+# Tipp
+
+1144 Pourquoi ma machine à laver fuit-elle ?
+~ machine à laver qui fuit | eau sous la machine à laver | flaque devant la machine
+= Fermez d’abord le robinet et débranchez-la, si le sol est sec. Vérifiez ensuite joint de porte, tuyaux et filtre. Si vous ne trouvez rien, appelez le dépannage.
+> Appeler le dépannage | i1
+# Tipp
+
+1145 Pourquoi ma machine à laver bouge-t-elle ?
+~ machine à laver qui bouge | machine qui saute à l’essorage | machine à laver qui vibre
+= En général, elle n’est pas droite. Réglez les pieds jusqu’à ce que rien ne bouge et mettez un tapis en caoutchouc dessous. Sur une neuve, retirez les vis de transport à l’arrière.
+> Mettre la machine de niveau | i1
+# Tipp
+
+1146 Pourquoi mon radiateur ne chauffe-t-il pas ?
+~ radiateur froid | radiateur qui ne chauffe pas | le chauffage ne marche pas
+= Souvent, il y a de l’air, purgez-le alors. S’il reste froid, la tige du thermostat est peut-être coincée : retirez la tête et appuyez doucement dessus. Si tous sont froids, appelez propriétaire ou chauffagiste.
+> Purger les radiateurs | i1
+# Tipp
+
+1147 Pourquoi mon frigo ne refroidit-il plus ?
+~ frigo en panne | frigo qui ne fait plus de froid | réfrigérateur chaud
+= Vérifiez la prise, le réglage et si la porte ferme bien. Beaucoup de glace ou de poussière sur la grille arrière freine aussi le froid. Mettez entre-temps les aliments fragiles ailleurs.
+> Dégivrer le frigo | i1
+# Tipp
+
+1148 Que faire si le détecteur de fumée bipe ?
+~ détecteur de fumée bipe | alarme incendie qui sonne | pile du détecteur de fumée
+= S’il bipe seulement de temps en temps, la pile est vide : changez-la tout de suite. S’il a plus de dix ans, il en faut un neuf. S’il sonne sans arrêt, vérifiez s’il y a le feu et appelez alors le 112.
+> Changer la pile du détecteur | i1
+# Tipp
+
+1149 Comment enlever une bague coincée ?
+~ bague coincée | ma bague ne sort plus | doigt gonflé avec une bague
+= Levez la main quelques minutes et refroidissez-la, puis tournez doucement la bague avec du savon ou de l’huile. Doigt bleu ou insensible : tout de suite aux urgences.
+> Faire agrandir la bague | i3
+# Tipp
+
+1150 Comment enlever vite la poussière ?
+~ dépoussiérer vite | chiffon microfibre | épousseter
+= Essuyez de haut en bas avec une microfibre un peu humide et aspirez le sol seulement après. Un chiffon sec soulève juste la poussière.
+> Faire la poussière | i7
+# Tipp
+
+1151 Comment faire le ménage rapidement ?
+~ ménage rapide | invités dans une heure | nettoyer vite l’appartement
+= Mettez d’abord tout ce qui traîne dans un panier, puis salle de bains et cuisine, et l’aspirateur en dernier. Aérez en même temps. Un minuteur de 30 minutes aide à tenir.
+> Faire le ménage | i7
+# Tipp
+
+1152 Comment enlever des traces de scotch ?
+~ traces de scotch | reste de colle | super glue sur les doigts
+= Avec de l’huile de cuisine : appliquer, attendre un peu, frotter et essuyer au liquide vaisselle. La colle forte sur les doigts part dans l’eau chaude savonneuse, ne tirez jamais sur la peau.
+> Enlever les restes de colle | i1
+# Tipp
+
+1153 Comment laver un manteau d’hiver ?
+~ laver un manteau | manteau d’hiver machine | laver ma parka
+= Regardez l’étiquette, en général 30 degrés en programme délicat avec une lessive liquide, sans adoucissant. Fermez avant toutes les fermetures et videz les poches.
+> Laver le manteau | y03-20
+# Tipp
+
+1154 Comment laver des rideaux sans plis ?
+~ rideaux sans plis | rideaux froissés | essorage des rideaux
+= À 30 degrés en programme délicat, tambour à moitié plein et sans fort essorage. Accrochez-les encore humides, les plis partent alors seuls.
+> Laver les rideaux | m6
+# Tipp
+
+1155 Comment laver une peluche ?
+~ laver un doudou | peluche en machine | doudou sale
+= En général à 30 degrés en programme délicat dans un filet, puis sécher à l’air. Avec pile ou musique, essuyez seulement humide.
+> Laver les peluches | m3
+# Tipp
+
+1156 Comment laver des vêtements de sport ?
+~ vêtements de sport qui puent | laver un legging | maillot de sport odeur
+= À 30 ou 40 degrés avec peu de lessive et sans adoucissant, il colle les fibres. Contre l’odeur, faites-les tremper avant une demi-heure dans de l’eau avec un peu de vinaigre.
+> Laver les affaires de sport | i3
+# Tipp
+
+1157 Comment laver la soie ?
+~ laver un chemisier en soie | soie à la main | foulard en soie
+= À la main dans l’eau tiède avec une lessive douce, au plus 30 degrés. Ni frotter ni tordre, roulez-la dans une serviette. Repassez-la un peu humide, à l’envers.
+> Laver le chemisier en soie | i7
+# Tipp
+
+1158 Comment enlever des traces de déodorant ?
+~ traces de déodorant | marques blanches sur mon tee-shirt noir | déodorant sur la chemise
+= Les traces blanches partent en frottant avec un bas nylon sec. Les vieux bords jaunes trempent une heure dans de l’eau avec de l’acide citrique, puis lavage normal.
+> Faire tremper les chemises | i1
+# Tipp
+
+1159 Comment enlever une tache de curry ou de moutarde ?
+~ tache de curry | tache de moutarde | tache de curcuma
+= Faites tremper avec du savon au fiel ou du liquide vaisselle et rincez. S’il reste du jaune, mettez-le au soleil, la lumière efface le curcuma.
+> Laver la tache | i1
+# Tipp
+
+1160 Comment enlever une tache de glace ?
+~ tache de glace au chocolat | glace sur la robe | tache de lait
+= Tamponnez à l’eau froide, prenez un peu de liquide vaisselle ou de savon au fiel et lavez normalement. L’eau chaude fixe les taches de lait.
+> Laver la tache | i1
+# Tipp
+
+1161 Comment enlever de la boue d’un vêtement ?
+~ tache de boue | pantalon plein de boue | terre sur les vêtements
+= Laissez-la d’abord bien sécher, puis brossez. Faites tremper le reste dans l’eau tiède avec de la lessive. La boue mouillée s’étale seulement.
+> Laver les affaires boueuses | i1
+# Tipp
+
+1162 Où ranger les documents importants ?
+~ ranger mes papiers | classer les papiers | paperasse
+= Dans un classeur étiqueté : logement, assurance, banque, santé. Pièces d’identité et actes vont dans une pochette à part, vite à portée. Photographiez aussi le plus important.
+> Trier les papiers | m3
+# Tipp
+
+1728 Combien de temps dure un frigo ?
+~ durée de vie d’un frigo | durée de vie machine à laver | réparer ou racheter
+= Souvent 10 à 15 ans, machine à laver et lave-vaisselle environ 10 ans. Si un vieil appareil est en panne, demandez d’abord le prix de la réparation. Au-delà de la moitié du neuf, elle vaut rarement la peine.
+> -
+# Tipp
+
+1729 Combien d’électricité consomme un foyer ?
+~ consommation d’électricité | kWh par an | électricité pour deux personnes
+= En gros 1 500 kilowattheures par an seul, 2 500 à deux et 4 000 à quatre, sans eau chaude électrique. Votre valeur est sur la dernière facture.
+> Relever le compteur électrique | m1
+# Tipp
+
+1730 Que garder chez soi en cas d’urgence ?
+~ réserve d’urgence | kit d’urgence | se préparer à une crise
+= À manger et à boire pour dix jours, deux litres d’eau par personne et par jour. Plus lampe, piles, radio, médicaments, espèces et papiers importants à portée.
+> Vérifier la réserve d’urgence | m6
+# Tipp
+
+1731 Que faire en cas d’incendie ?
+~ il y a le feu | incendie dans l’appartement | huile en feu | ça brûle dans la cuisine
+= Sortez, fermez la porte et appelez le 112. S’il y a de la fumée dans l’escalier, restez dedans, porte fermée, et montrez-vous à la fenêtre. Jamais d’eau sur l’huile en feu : couvercle dessus et plaque éteinte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
+
+1732 Que faire si ça sent le gaz ?
+~ odeur de gaz | fuite de gaz | ça sent le gaz | ça sent le gaz chez moi
+= Ouvrez les fenêtres, pas de lumière, pas de sonnette, pas de flamme. Fermez le robinet principal, tout le monde sort, et appelez seulement dehors le dépannage gaz ou le 112.
+> -
+# Tipp
+
+1733 Comment reconnaître une intoxication au monoxyde de carbone ?
+~ monoxyde de carbone | intoxication au CO | maux de tête à cause du poêle
+= Mal de tête, vertige et nausée, souvent chez plusieurs personnes à la fois. Ce gaz ne sent rien. Sortez tout de suite et appelez le 112. Jamais de barbecue dedans ; avec poêle ou chaudière à gaz, un détecteur de CO aide.
+> Tester le détecteur de CO | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffmonoxidintoxikation
+
+1939 Comment aménager un petit appartement ?
+~ petit appartement | aménager un studio | gagner de la place
+= Peu de meubles qui servent à plusieurs choses, comme un lit avec tiroirs. Couleurs claires, un grand miroir et des étagères jusqu’au plafond font de la place. Plusieurs petites lampes rendent chaleureux.
+> -
+# Tipp
+
+1940 Quelle ampoule éclaire assez ?
+~ lumens | équivalent 60 watts LED | blanc chaud ou blanc froid
+= Une LED de 800 lumens éclaire comme autrefois 60 watts, 1 500 lumens comme 100 watts. Blanc chaud à 2 700 kelvins pour le salon, blanc neutre à 4 000 pour cuisine et salle de bains.
+> -
+# Tipp
+
+1941 De quoi ai-je besoin pour mon premier appartement ?
+~ premier appartement | emménager seul | quoi acheter pour un premier logement
+= Lit, frigo, table, chaise, casserole, poêle, vaisselle, serviettes, produits de ménage et outils. Plus électricité, Internet et responsabilité civile. Achetez le reste peu à peu, volontiers d’occasion.
+> Prendre électricité et Internet | i3
+# Tipp
+
+1942 Quelles assurances me faut-il vraiment ?
+~ assurances utiles | responsabilité civile | assurance habitation utile
+= En Allemagne, une responsabilité civile privée est importante pour tous, souvent moins de 100 euros par an. Si vous travaillez, pensez à l’assurance invalidité. L’assurance du mobilier vaut la peine si tout racheter vous serait dur.
+> Vérifier les assurances | m12
+# Tipp
+
+1943 Que faire en cas de dégât des eaux ?
+~ dégât des eaux | inondation dans l’appartement | eau qui coule du plafond
+= Fermez l’eau, coupez le courant dans la zone mouillée et épongez. Faites des photos, appelez propriétaire ou gestionnaire et prévenez tout de suite l’assurance. Ne jetez rien avant qu’elle l’ait vu.
+> Déclarer le dégât à l’assurance | i1
+# Tipp
+
+1944 Comment protéger mon logement des cambrioleurs ?
+~ cambriolage | on a cambriolé ma maison | sécuriser ma porte
+= Fermez toujours à clé, ne laissez aucune fenêtre entrouverte et mettez une lampe sur minuterie. La police conseille gratuitement. En cas de cambriolage en Allemagne : ne rien toucher, appeler le 110 et bloquer les cartes au 116 116.
+> -
+# Tipp
+
+1945 Comment me débarrasser des cafards ?
+~ cafards | cafard dans la cuisine | blattes
+= Appelez vite un professionnel et prévenez le propriétaire. Fermez bien les aliments, essuyez tout à sec le soir et sortez les poubelles. Les pièges seuls suffisent rarement.
+> Recontrôler les cafards | i14
+# Tipp
+
+1946 Comment me débarrasser des souris ?
+~ souris dans la maison | souris dans la cuisine | piège à souris
+= Posez des pièges tout contre le mur, la pâte à tartiner est un bon appât. Aliments dans des boîtes, trous bouchés à la laine d’acier. Essuyez les crottes seulement humides, avec des gants.
+> Contrôler les pièges à souris | d1
+# Tipp
+
+1947 Combien coûte une lessive ?
+~ prix d’une machine | coût d’un lavage | le sèche-linge consomme combien
+= En Allemagne, environ 50 à 80 centimes à 40 degrés, avec électricité, eau et lessive. Le programme éco dure plus longtemps mais économise beaucoup. Un sèche-linge à pompe à chaleur consomme environ comme deux lavages.
+> -
+# Tipp
+
+1948 Comment vendre des affaires d’occasion ?
+~ vendre sur Vinted | vendre mes meubles | vendre des vêtements d’occasion
+= Photos claires devant un fond calme, dimensions et défauts dits honnêtement, prix un peu plus haut au départ. Les vêtements partent bien sur Vinted, les meubles à venir chercher par petites annonces.
+> -
+# Tipp
