@@ -4,7 +4,7 @@
 //   "Notruf in den USA", "Fährt man in England links?", "Brauche ich in Thailand einen Adapter?", "Ist die Schweiz in der EU?",
 //   "Hauptstadt von Bayern", "Wofür steht das Kennzeichen HN?", "Größtes Land in Afrika" und die Nachfrage "Und Italien?" / "Und die Währung?"
 // Es muss immer der GANZE Satz passen (Land + Frage + Füllwörter) - bleibt ein Wort übrig, null, und es geht weiter wie bisher.
-// Daten: app/laender/<sprache>.json, gebaut aus Wikidata, Weltbank (Einwohner) und Wikipedia (Kennzeichen) mit automation/fragen/laender/
+// Daten: app/laender/<sprache>.json, gebaut aus Wikidata, Weltbank (Einwohner) und Wikipedia (Kennzeichen) mit automation/laender/
 // Zeile: [ISO, Name, andere Namen, Dativ mit Artikel, "auf"?, Hauptstadt, Zusatz, Währung, Code, Vorwahl, Einwohner, km², Kontinent, Fahrseite, Stecker, Sprachen, Notruf, EU?]
 (function (root) {
   var VERSION = 1;

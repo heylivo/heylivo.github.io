@@ -305,7 +305,7 @@
 # Tipp
 
 360 Wie lagere ich Bananen?
-~ bananen lagern | bananen werden schnell braun | bananen aufbewahren | bananen im kühlschrank | braune bananen verwerten | bananen länger frisch | was mache ich mit braunen bananen
+~ bananen lagern | bananen werden schnell braun | bananen aufbewahren | bananen im kühlschrank | bananen länger frisch
 = Bei Zimmertemperatur und nicht neben Äpfeln, sonst reifen sie schneller. Braune Bananen eignen sich gut für Bananenbrot.
 > Bananen einkaufen | d7
 # Tipp
@@ -2009,7 +2009,7 @@
 # Tipp
 
 1040 Kann man Bananen einfrieren?
-~ bananen einfrieren | banane einfrieren | braune bananen einfrieren | reife bananen verwerten | überreife bananen | was mache ich mit reifen bananen
+~ bananen einfrieren | banane einfrieren | braune bananen einfrieren | reife bananen verwerten | was mache ich mit reifen bananen
 = Ja, geschält und in Stücken. Gefroren kannst du sie für Smoothies oder cremiges Eis pürieren. Braune Bananen passen auch gut in Bananenbrot oder Pfannkuchen.
 > Bananen verwerten | i1
 # Tipp
@@ -2150,4 +2150,196 @@
 ~ speisestärke ersatz | keine stärke im haus | mehl statt stärke | soße ohne stärke binden | was statt speisestärke | maisstärke ersetzen | kartoffelstärke ersetzen
 = Mit Mehl, davon brauchst du etwa doppelt so viel. Rühr es erst mit kaltem Wasser glatt und lass die Soße dann ein paar Minuten kochen.
 > Speisestärke einkaufen | i1
+# Tipp
+
+1163 Wie mache ich Lasagne?
+~ lasagne rezept | lasagne machen | wie lange lasagne im ofen | lasagne schichten | lasagneplatten vorkochen | lasagne ofen temperatur | wie viel grad lasagne | muss man lasagneplatten vorkochen
+= Schichte Hackfleischsoße, Platten und Béchamelsoße, zuletzt Soße und Käse. Back sie bei 180 Grad etwa 40 Minuten. Platten ohne Vorkochen brauchen etwas mehr Soße.
+> Zutaten für Lasagne einkaufen | i1
+# Tipp
+
+1164 Wie mache ich eine Bolognese?
+~ bolognese rezept | spaghetti bolognese | hackfleischsoße machen | wie lange kocht bolognese | bolognese kochen | nudeln mit hackfleischsoße | ragu machen
+= Brate Hackfleisch kräftig an, dann Zwiebel, Möhre und Sellerie dazu. Mit Tomatenmark und Dosentomaten mindestens 30 Minuten köcheln, besser zwei Stunden. Mit Salz, Pfeffer und Oregano würzen.
+> Zutaten für Bolognese einkaufen | i1
+# Tipp
+
+1165 Wie mache ich Carbonara?
+~ carbonara rezept | spaghetti carbonara | carbonara ohne sahne | pasta carbonara | carbonara ei stockt | kommt sahne in die carbonara
+= Verquirl pro Person ein Ei mit viel geriebenem Pecorino oder Parmesan. Brate Speck an, misch die heißen Nudeln darunter und nimm den Topf vom Herd, bevor das Ei dazukommt. Etwas Nudelwasser macht es cremig, Sahne braucht es nicht.
+> Zutaten für Carbonara einkaufen | i1
+# Tipp
+
+1166 Wie mache ich Frikadellen?
+~ frikadellen rezept | buletten machen | fleischpflanzerl machen | hackbällchen machen | frikadellen fallen auseinander | frikadellen braten wie lange | hackfleisch würzen
+= Misch 500 Gramm Hack mit einem eingeweichten Brötchen, einem Ei, einer Zwiebel, Senf, Salz und Pfeffer. Brate sie bei mittlerer Hitze von jeder Seite etwa fünf Minuten, bis sie innen nicht mehr rosa sind.
+> Zutaten für Frikadellen einkaufen | i1
+# Tipp
+
+1167 Wie mache ich Gulasch?
+~ gulasch rezept | gulasch kochen | wie lange kocht gulasch | gulasch wird nicht weich | gulasch zubereiten | rindergulasch | gulasch zäh
+= Brate das Fleisch in kleinen Portionen kräftig an, dann gleich viel Zwiebeln, Paprikapulver und Brühe dazu. Rindergulasch schmort zwei bis zweieinhalb Stunden. Ist es zäh, braucht es einfach noch Zeit.
+> Zutaten für Gulasch einkaufen | i1
+# Tipp
+
+1168 Wie mache ich Chili con Carne?
+~ chili con carne rezept | chili kochen | chili con carne für viele | chili sin carne | wie lange kocht chili | chili machen
+= Brate Hackfleisch mit Zwiebeln und Paprika an, dann kommen Tomaten, Kidneybohnen, Mais, Kreuzkümmel und Chili dazu. Lass es mindestens 30 Minuten köcheln. Am nächsten Tag schmeckt es noch besser.
+> Zutaten für Chili einkaufen | i1
+# Tipp
+
+1169 Wie mache ich ein Curry?
+~ curry kochen | gemüsecurry rezept | hähnchencurry | curry mit kokosmilch | curry machen | schnelles curry | currypaste wie viel
+= Brate einen Esslöffel Currypaste an, gieß eine Dose Kokosmilch dazu und lass Gemüse oder Hähnchen darin etwa zehn bis fünfzehn Minuten garen. Mit Limette und Sojasoße abschmecken, dazu Reis.
+> Zutaten für Curry einkaufen | i1
+# Tipp
+
+1170 Wie mache ich eine Kartoffelsuppe?
+~ kartoffelsuppe rezept | kartoffelsuppe kochen | wie lange kocht kartoffelsuppe | cremige kartoffelsuppe | kartoffelsuppe mit würstchen
+= Koch Kartoffeln, Möhren und Lauch in Brühe etwa 20 Minuten weich und püriere einen Teil davon. Mit Sahne, Majoran, Salz und Pfeffer abschmecken. Würstchen am Ende nur warm werden lassen.
+> Zutaten für Kartoffelsuppe einkaufen | i1
+# Tipp
+
+1171 Wie mache ich eine Linsensuppe?
+~ linsensuppe rezept | linsensuppe kochen | linseneintopf machen | linsen kochen suppe | rote linsensuppe | muss man linsen einweichen
+= Brate Zwiebel, Möhre und Sellerie an, dann Linsen und Brühe dazu. Rote Linsen brauchen etwa 15 Minuten, Tellerlinsen etwa 40. Ein Schuss Essig am Ende macht sie rund.
+> Zutaten für Linsensuppe einkaufen | i1
+# Tipp
+
+1172 Wie mache ich einen Nudelsalat?
+~ nudelsalat rezept | nudelsalat machen | nudelsalat für 10 personen | nudelsalat mit mayo | nudelsalat ohne mayo | schneller nudelsalat | nudelsalat zum grillen
+= Koch die Nudeln etwas weicher als sonst und misch sie noch warm mit der Soße, dann nehmen sie den Geschmack auf. Dazu passen Erbsen, Paprika, Gurke und Käse. Stell ihn bis zum Essen kalt.
+> Zutaten für Nudelsalat einkaufen | i1
+# Tipp
+
+1173 Wie mache ich Guacamole?
+~ guacamole rezept | guacamole machen | avocado dip | avocadocreme | guacamole aufbewahren
+= Zerdrück zwei reife Avocados mit Limettensaft, Salz, etwas Zwiebel, Tomate und Koriander. Leg Frischhaltefolie direkt darauf, dann bleibt sie länger grün.
+> Avocados einkaufen | i1
+# Tipp
+
+1174 Wie mache ich Hummus?
+~ hummus rezept | hummus selber machen | kichererbsen dip | hummus cremig | hummus ohne tahini | hummus machen | was kann ich aus kichererbsen machen | kichererbsen rezept
+= Püriere eine Dose Kichererbsen mit zwei Esslöffeln Tahini, Zitronensaft, Knoblauch, Salz und etwas eiskaltem Wasser. Das kalte Wasser macht ihn cremig.
+> Kichererbsen einkaufen | i1
+# Tipp
+
+1175 Wie mache ich Tzatziki?
+~ tzatziki rezept | zaziki machen | tsatsiki selber machen | gurkenjoghurt | zaziki wässrig | tzatziki machen
+= Reib eine Gurke, salz sie und drück sie nach zehn Minuten gut aus. Misch sie mit griechischem Joghurt, Knoblauch, Olivenöl und etwas Essig. Eine Stunde im Kühlschrank macht ihn besser.
+> Zutaten für Tzatziki einkaufen | i1
+# Tipp
+
+1176 Wie mache ich Popcorn?
+~ popcorn machen | popcorn im topf | popcorn selber machen | popcorn in der mikrowelle | süßes popcorn | wie viel mais für popcorn
+= Erhitze drei Esslöffel Öl in einem großen Topf, gib eine Schicht Popcornmais hinein und mach den Deckel zu. Rüttel ab und zu und nimm den Topf weg, wenn es kaum noch ploppt. Dann erst Salz oder Zucker dazu.
+> Popcornmais einkaufen | i1
+# Tipp
+
+1177 Wie backe ich einen einfachen Kuchen?
+~ einfacher kuchen | rührkuchen rezept | schneller kuchen | kuchen backen einfach | kuchen für anfänger | kuchen mit wenig zutaten | marmorkuchen | kastenkuchen rezept | rezept für einen schnellen kuchen | kuchenrezept | welchen kuchen kann ich backen
+= Rühr 250 Gramm weiche Butter mit 200 Gramm Zucker und vier Eiern schaumig. Dann 300 Gramm Mehl, ein Päckchen Backpulver und etwas Milch dazu. Bei 175 Grad etwa 50 Minuten backen.
+> Zutaten für Kuchen einkaufen | i1
+# Tipp
+
+1178 Wie backe ich Plätzchen?
+~ plätzchen rezept | ausstechplätzchen | kekse backen | mürbeteig kekse | wie lange plätzchen backen | plätzchen backen temperatur | weihnachtsplätzchen einfach | butterplätzchen | wie viel grad für plätzchen | plätzchen wie viel grad
+= Knete 300 Gramm Mehl, 200 Gramm kalte Butter und 100 Gramm Zucker mit einem Ei zusammen und stell den Teig eine Stunde kalt. Ausstechen und bei 180 Grad acht bis zehn Minuten backen, bis die Ränder hellgold sind.
+> Zutaten für Plätzchen einkaufen | i1
+# Tipp
+
+1179 Wie bleiben Plätzchen weich oder knusprig?
+~ plätzchen werden hart | kekse werden weich | lebkuchen weich bekommen | plätzchen dose | kekse knusprig halten | harte plätzchen wieder weich
+= In einer Blechdose, jede Sorte für sich. Zu harte Lebkuchen werden mit einem Stück Apfel in der Dose weich. Weich gewordene Kekse backst du kurz bei 150 Grad auf.
+> Plätzchendose prüfen | i7
+# Tipp
+
+1180 Wie backe ich Brot selbst?
+~ brot backen | brot selber backen | einfaches brot rezept | brot backen temperatur | wie lange brot backen | brot ohne kneten | woran erkenne ich ob das brot fertig ist
+= Misch 500 Gramm Mehl, 350 Milliliter lauwarmes Wasser, ein Päckchen Trockenhefe und zwei Teelöffel Salz. Eine Stunde gehen lassen und bei 220 Grad etwa 40 Minuten backen. Klingt der Boden beim Klopfen hohl, ist es fertig.
+> Mehl und Hefe einkaufen | i1
+# Tipp
+
+1181 Wie mache ich Marmelade?
+~ marmelade kochen | marmelade selber machen | erdbeermarmelade | gelierzucker verhältnis | gelierzucker 2 zu 1 | marmelade wird nicht fest | gelierprobe | konfitüre machen
+= Koch ein Kilo Obst mit 500 Gramm Gelierzucker 2:1 unter Rühren vier Minuten sprudelnd. Gelierprobe auf einem kalten Teller machen und die Masse dann heiß in saubere Gläser füllen.
+> Gelierzucker einkaufen | i1
+# Tipp
+
+1182 Was mache ich mit überreifen Bananen?
+~ bananenbrot rezept | bananenbrot | bananen zu braun | was tun mit reifen bananen | bananenkuchen | braune bananen verwerten | überreife bananen | was mache ich mit braunen bananen
+= Am besten Bananenbrot: drei Bananen zerdrücken, mit zwei Eiern, 100 Millilitern Öl, 80 Gramm Zucker, 250 Gramm Mehl und einem Päckchen Backpulver verrühren. Bei 175 Grad etwa 50 Minuten backen. Oder du frierst sie geschält für Smoothies ein.
+> Bananenbrot backen | i1
+# Tipp
+
+1183 Was mache ich mit übrigem Reis?
+~ gebratener reis | reis übrig | reste von reis verwerten | was tun mit gekochtem reis | bratreis machen
+= Brate ihn mit Ei, Gemüse und Sojasoße kräftig an. Wichtig ist, dass er gleich nach dem Kochen in den Kühlschrank kam und nur etwa einen Tag alt ist.
+> Reisreste aufbrauchen | i1
+# Tipp
+
+1184 Was mache ich mit übrigen Nudeln?
+~ nudelauflauf | nudelreste verwerten | nudeln übrig | was tun mit gekochten nudeln | nudeln anbraten | nudelauflauf rezept
+= Am schnellsten anbraten mit Ei und Käse. Oder mach einen Auflauf: Nudeln, Gemüse, Sahne mit zwei Eiern und Käse, bei 180 Grad etwa 30 Minuten.
+> Nudelreste aufbrauchen | i1
+# Tipp
+
+1185 Was koche ich, wenn Gäste kommen?
+~ essen für gäste | was koche ich für besuch | gäste bekochen | menü für gäste | was kann man für viele leute kochen | essen für 10 personen | essen zum vorbereiten für gäste | was koche ich für 8 personen
+= Am besten etwas, das du vorher fertig machen kannst: Lasagne, Chili, Gulasch oder ein großes Curry. Dazu Salat und Brot und als Nachtisch eine Creme aus dem Kühlschrank. Frag vorher nach Allergien.
+> Einkaufen für die Gäste | l1
+# Tipp
+
+1186 Was koche ich an Weihnachten?
+~ weihnachtsessen ideen | was essen an heiligabend | weihnachtsmenü | essen heiligabend | was kocht man an weihnachten | kartoffelsalat mit würstchen heiligabend | einfaches weihnachtsessen
+= An Heiligabend geht es einfach mit Kartoffelsalat und Würstchen, Raclette oder Fondue. Für die Feiertage passen Braten, Gans oder Lachs mit Rotkohl und Klößen. Bestell Fleisch und Fisch rechtzeitig.
+> Einkaufen fürs Weihnachtsessen | y12-18
+# Tipp
+
+1187 Was koche ich an Silvester?
+~ silvester essen | silvester essen ideen | raclette zutaten | was braucht man für raclette | fondue zutaten | raclette wie viel käse pro person | silvesteressen | fingerfood silvester | wie viel käse raclette
+= Raclette und Fondue sind ideal, weil alle zusammen am Tisch sitzen. Für Raclette rechne pro Person etwa 200 Gramm Käse und 200 Gramm Kartoffeln, dazu Gemüse, Schinken und Soßen.
+> Einkaufen für Silvester | y12-29
+# Tipp
+
+1188 Wie lange braucht eine Gans im Ofen?
+~ gans im ofen wie lange | gänsebraten | weihnachtsgans zubereiten | gans braten temperatur | ente im ofen wie lange | ente braten | wie lange brät eine gans | wann ist die gans fertig
+= Rechne mit etwa einer Stunde pro Kilo bei 160 Grad, eine Gans von vier Kilo also rund vier Stunden. Begieß sie immer wieder mit Bratensaft. Fertig ist sie, wenn aus der Keule klarer Saft kommt.
+> Gans bestellen | y12-05
+# Tipp
+
+1189 Wie bereite ich Klöße zu?
+~ klöße kochen | knödel kochen | wie lange kochen klöße | knödel fallen auseinander | semmelknödel machen | kartoffelknödel | klöße zerfallen | wie lange ziehen knödel
+= Lass sie in heißem Salzwasser ziehen, es darf nicht sprudelnd kochen. Nach etwa 15 bis 20 Minuten schwimmen sie oben und sind fertig. Mach erst einen Probekloß, bei Bedarf hilft etwas Stärke.
+> Klöße einkaufen | i1
+# Tipp
+
+1190 Wie koche ich Rotkohl?
+~ rotkohl kochen | blaukraut machen | rotkohl rezept | wie lange kocht rotkohl | rotkraut zubereiten | rotkohl mit apfel
+= Dünste ihn fein geschnitten mit Zwiebel und Apfel an und lass ihn mit Essig, etwas Zucker, Nelken und Lorbeer eine Stunde schmoren. Aufgewärmt schmeckt er noch besser.
+> Rotkohl einkaufen | i1
+# Tipp
+
+1191 Wie koche ich Fisch richtig?
+~ fisch braten | lachs braten | wie lange lachs braten | fisch im ofen | wie lange lachs im ofen | lachs im ofen temperatur | fisch klebt an der pfanne | wann ist fisch gar | forelle zubereiten
+= Lachs brätst du auf der Hautseite etwa vier Minuten und dann noch zwei auf der anderen. Im Ofen braucht er bei 180 Grad 15 bis 20 Minuten. Er ist gar, wenn er sich leicht mit der Gabel teilen lässt.
+> Fisch einkaufen | i1
+# Tipp
+
+1192 Wie brate ich Hähnchenbrust saftig?
+~ hähnchenbrust braten | hähnchenbrust trocken | wie lange hähnchenbrust braten | hähnchenbrust im ofen | hühnchen braten | hähnchenfilet zubereiten
+= Brate sie von jeder Seite etwa drei bis vier Minuten scharf an und lass sie dann bei kleiner Hitze mit Deckel gut fünf Minuten weitergaren. Innen darf nichts mehr rosa sein. Danach kurz ruhen lassen.
+> Hähnchenbrust einkaufen | i1
+# Tipp
+
+1193 Wie mache ich heiße Schokolade?
+~ heiße schokolade | kakao machen | kakao kochen | heiße schokolade selber machen | trinkschokolade | kakao klumpt
+= Rühr zwei Teelöffel Kakao und Zucker mit etwas kalter Milch glatt und gieß dann eine Tasse heiße Milch dazu. Noch cremiger wird es mit einem Stück Zartbitterschokolade.
+> Kakao einkaufen | i1
+# Tipp
+
+1194 Wie mache ich Smoothies?
+~ smoothie rezept | smoothie machen | grüner smoothie | smoothie ohne mixer | gesunder smoothie | smoothie mit banane | smoothie zutaten
+= Mix eine Banane mit einer Handvoll Obst und etwa 200 Millilitern Wasser, Milch oder Joghurt. Für einen grünen Smoothie kommt Spinat dazu. Trink ihn am besten gleich.
+> Obst für Smoothies einkaufen | i3
 # Tipp

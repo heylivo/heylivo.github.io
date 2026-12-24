@@ -77,7 +77,7 @@
 # Tipp
 
 86 Wann entlüftet man die Heizung?
-~ heizung entlüften | wie oft heizung entlüften | heizung gluckert | heizkörper wird nicht warm entlüften | heizkörper entlüften | heizkörper gluckert | heizung wird nicht warm | heizkörper oben kalt | heizung macht geräusche | wie entlüfte ich die heizung
+~ heizung entlüften | wie oft heizung entlüften | heizung gluckert | heizkörper wird nicht warm entlüften | heizkörper entlüften | heizkörper gluckert | heizkörper oben kalt | heizung macht geräusche | wie entlüfte ich die heizung
 = Wenn sie gluckert oder oben kalt bleibt. Prüf das am besten im Oktober und schau danach auf den Druck der Anlage.
 > Heizung entlüften | y10-01
 # ADAC | https://www.adac.de/rund-ums-haus/energie/spartipps/heizung-entlueften/
@@ -863,7 +863,7 @@
 # Tipp
 
 571 Wie oft sollte man das Flusensieb reinigen?
-~ flusensieb waschmaschine | waschmaschine pumpt nicht ab | trockner sieb reinigen | flusensieb trockner | waschmaschine zieht kein wasser ab
+~ flusensieb waschmaschine | trockner sieb reinigen | flusensieb trockner | waschmaschine zieht kein wasser ab
 = Bei der Waschmaschine etwa alle zwei bis drei Monate, beim Trockner nach jedem Lauf. Stell vorher eine flache Schale unter, denn es kommt Wasser heraus.
 > Flusensieb reinigen | m3
 # Tipp
@@ -914,4 +914,166 @@
 ~ laute nachbarn | nachbar ist zu laut | nachbarn machen lärm | lärm vom nachbarn | ruhestörung | nachbar laute musik | was tun gegen laute nachbarn | ruhestörung melden | nachbarn streiten laut
 = Sprich zuerst freundlich mit ihnen, oft wissen sie nichts davon. Hilft das nicht, führ ein Lärmprotokoll und informiere den Vermieter. Bei starkem Lärm in der Nacht kannst du das Ordnungsamt oder die Polizei rufen.
 > Mit dem Nachbarn sprechen | i1
+# Tipp
+
+1136 Wie bekomme ich Haustierhaare vom Sofa?
+~ katzenhaare entfernen | hundehaare vom sofa entfernen | tierhaare von der kleidung | hundehaare aus dem teppich | katzenhaare auf dem sofa | tierhaare entfernen | was hilft gegen hundehaare | tierhaare aus dem auto | haare vom hund überall
+= Am besten mit einem angefeuchteten Gummihandschuh: darüberstreichen, und die Haare rollen sich zusammen. Den Rest holt eine Fusselrolle oder der Staubsauger mit Polsterdüse.
+> Sofa absaugen | i7
+# Tipp
+
+1137 Wie bekomme ich eine Kerze aus dem Glas?
+~ wachs aus dem glas entfernen | kerzenglas sauber machen | kerzenreste aus glas | wachsreste im glas | wachs aus kerzenglas lösen | teelichtglas reinigen | kerzenglas wiederverwenden
+= Stell das Glas ein paar Stunden ins Gefrierfach. Das Wachs zieht sich zusammen und fällt heraus. Reste gehen mit heißem Wasser ab, aber nicht in den Abfluss damit.
+> Kerzengläser reinigen | i1
+# Tipp
+
+1138 Wie reinige ich eine Thermoskanne?
+~ thermoskanne reinigen | thermosflasche reinigen | thermoskanne stinkt | teeflecken in der kanne | kaffeekanne innen braun | isolierkanne reinigen | teekanne reinigen | kaffeerand in der kanne | meine thermoskanne riecht nach kaffee | thermoskanne riecht
+= Gib einen Esslöffel Natron oder Backpulver hinein, füll sie mit heißem Wasser auf und lass sie ein paar Stunden offen stehen. Danach gut ausspülen und offen trocknen lassen.
+> Thermoskanne reinigen | m1
+# Tipp
+
+1139 Wie reinige ich eine Trinkflasche?
+~ trinkflasche reinigen | trinkflasche stinkt | wie oft trinkflasche waschen | schimmel in der trinkflasche | trinkflasche sauber machen | wasserflasche reinigen | trinkflasche riecht komisch
+= Jeden Tag mit heißem Wasser, Spülmittel und einer Flaschenbürste. Riecht sie, lass sie über Nacht mit Wasser und einem Teelöffel Natron stehen. Zeigt der Deckel Schimmel, tausch ihn aus.
+> Trinkflasche spülen | d1
+# Tipp
+
+1140 Wie reinige ich ein Holzbrett?
+~ holzbrett reinigen | schneidebrett reinigen | schneidebrett aus holz pflegen | holzbrett stinkt nach zwiebel | schneidebrett sauber machen | darf holz in die spülmaschine | holzbrett spülmaschine | holzbrett ölen
+= Spül es gleich heiß mit Spülmittel ab und lass es stehend trocknen. Gegen Geruch hilft Salz mit einer halben Zitrone. In die Spülmaschine darf es nicht, sonst reißt es.
+> Holzbrett mit Öl einreiben | m2
+# Tipp
+
+1141 Was darf nicht in die Spülmaschine?
+~ darf eine pfanne in die spülmaschine | spülmaschine verboten | messer in die spülmaschine | alufolie spülmaschine | kupfer spülmaschine | gusseisen spülmaschine | was gehört nicht in die spülmaschine | scharfe messer spülmaschine
+= Holz, Gusseisen, Kupfer, scharfe Messer und beschichtete Pfannen spülst du besser mit der Hand. Auch dünnes Kristallglas und Geschirr mit Goldrand leiden.
+> Spülmaschinensalz prüfen | m1
+# Tipp
+
+1142 Warum wird mein Geschirr nicht sauber?
+~ spülmaschine wird nicht sauber | geschirr nicht sauber | spülmaschine reinigt schlecht | gläser trüb aus der spülmaschine | weiße flecken auf gläsern | spülmaschine weißer belag | gläser werden milchig | spülmaschine trocknet nicht | geschirr bleibt nass | meine gläser sind nach dem spülen trüb | trübe gläser | gläser trüb
+= Meist ist das Sieb verstopft oder ein Sprüharm blockiert, also zuerst dort nachsehen. Weißer Belag kommt von Kalk, dann fülle Salz und Klarspüler nach. Räum die Maschine nicht zu voll ein.
+> Sieb der Spülmaschine reinigen | m1
+# Tipp
+
+1143 Warum pumpt meine Waschmaschine nicht ab?
+~ wasser steht in der waschmaschine | waschmaschine schleudert nicht | waschmaschine bleibt stehen | flusensieb verstopft | waschmaschine läuft nicht leer | waschmaschine geht nicht auf | waschmaschine öffnet nicht | waschmaschine pumpt nicht ab
+= Meist ist das Flusensieb unten an der Front verstopft. Stell eine flache Schale davor, dreh es langsam auf und reinige es. Prüf auch, ob der Ablaufschlauch geknickt ist.
+> Flusensieb reinigen | m3
+# Tipp
+
+1144 Warum läuft meine Waschmaschine aus?
+~ waschmaschine läuft aus | waschmaschine undicht | wasser vor der waschmaschine | waschmaschine verliert wasser | pfütze unter der waschmaschine | waschmaschine leckt
+= Dreh zuerst den Wasserhahn zu und zieh den Stecker, wenn der Boden trocken ist. Prüf dann Türdichtung, Schläuche und Flusensieb. Findest du nichts, ruf den Kundendienst.
+> Kundendienst für die Waschmaschine anrufen | i1
+# Tipp
+
+1145 Warum wandert meine Waschmaschine?
+~ waschmaschine wandert | waschmaschine ruckelt | waschmaschine laut beim schleudern | waschmaschine hüpft | waschmaschine vibriert | waschmaschine wackelt | die waschmaschine macht so einen lärm beim schleudern | waschmaschine macht lärm | waschmaschine schleudert laut
+= Meist steht sie nicht gerade. Dreh die Füße so, dass nichts mehr wackelt, und leg eine Gummimatte darunter. Bei einer neuen Maschine müssen hinten die Transportschrauben heraus.
+> Waschmaschine ausrichten | i1
+# Tipp
+
+1146 Warum heizt mein Heizkörper nicht?
+~ heizkörper bleibt kalt | heizung geht nicht | heizkörper nur oben warm | heizung nur halb warm | eine heizung wird nicht warm | heizkörper kalt trotz aufgedreht | heizung wird nicht warm
+= Oft ist Luft darin, dann hilft Entlüften. Bleibt er kalt, klemmt vielleicht der Stift im Thermostat: Kopf abnehmen und den Stift ein paar Mal vorsichtig drücken. Sind alle Heizkörper kalt, ruf den Vermieter oder Heizungsbauer.
+> Heizung entlüften | i1
+# Tipp
+
+1147 Warum kühlt mein Kühlschrank nicht?
+~ kühlschrank kühlt nicht | kühlschrank wird nicht kalt | kühlschrank kaputt | kühlschrank zu warm | kühlschrank läuft ständig | kühlschrank brummt | wasser im kühlschrank
+= Prüf Stecker, Temperaturregler und ob die Tür dicht schließt. Eine dicke Eisschicht oder Staub hinten am Gitter bremst die Kühlung auch. Bring empfindliche Lebensmittel inzwischen woanders unter.
+> Kühlschrank abtauen | i1
+# Tipp
+
+1148 Was tun, wenn der Rauchmelder piept?
+~ rauchmelder piept | rauchmelder piepst | rauchmelder piept alle 30 sekunden | rauchmelder ausschalten | feuermelder piept | rauchmelder batterie wechseln | rauchmelder geht nachts los | rauchmelder fehlalarm
+= Piept er nur ab und zu, ist die Batterie leer: gleich tauschen. Ist er älter als zehn Jahre, brauchst du einen neuen. Bei Daueralarm prüf zuerst, ob es wirklich brennt, und ruf dann 112.
+> Batterie im Rauchmelder tauschen | i1
+# Tipp
+
+1149 Wie bekomme ich einen Ring vom Finger?
+~ ring geht nicht ab | ring steckt fest | ring vom finger bekommen | ring sitzt zu fest | finger geschwollen ring | ring klemmt am finger | mein ring geht nicht mehr runter | ring geht nicht runter | ring abbekommen
+= Halte die Hand ein paar Minuten hoch und kühl sie, dann nimm Seife oder Öl und dreh den Ring langsam ab. Wird der Finger blau oder taub, geh sofort in die Notaufnahme.
+> Ring größer machen lassen | i3
+# Tipp
+
+1150 Wie werde ich Staub schnell los?
+~ richtig staub wischen | staub wischen reihenfolge | wie oft staub wischen | staub entfernen | womit staub wischen | staub auf möbeln | in welcher reihenfolge putzt man
+= Wisch von oben nach unten mit einem leicht feuchten Mikrofasertuch und saug erst danach den Boden. Trockene Tücher wirbeln den Staub nur auf.
+> Staub wischen | i7
+# Tipp
+
+1151 Wie putze ich die Wohnung schnell?
+~ schnell aufräumen | wohnung in 30 minuten putzen | besuch kommt gleich putzen | schnell putzen | in einer stunde putzen | besuch kommt wohnung unordentlich | schnell sauber machen | wo fange ich beim putzen an | wie mache ich schnell sauber bevor besuch kommt | wohnung sauber machen bevor gäste kommen
+= Räum zuerst alles Herumliegende in einen Korb, putz dann Bad und Küche und saug zum Schluss. Lüfte dabei. Stell dir einen Wecker auf 30 Minuten, das hilft beim Dranbleiben.
+> Wohnung putzen | i7
+# Tipp
+
+1152 Wie bekomme ich Tesa-Reste ab?
+~ kleber entfernen | klebstoff von glas entfernen | kleberückstände entfernen | tesafilm reste | sekundenkleber entfernen | sekundenkleber an den fingern | kleber von den fingern | doppelseitiges klebeband entfernen
+= Mit Speiseöl: auftragen, kurz warten, abreiben und mit Spülmittel nachwischen. Sekundenkleber an den Fingern löst sich in warmem Seifenwasser, zieh die Haut nie auseinander.
+> Klebereste entfernen | i1
+# Tipp
+
+1153 Wie wasche ich eine Winterjacke?
+~ jacke waschen | skijacke waschen | softshelljacke waschen | regenjacke waschen | wie oft jacke waschen | outdoorjacke waschen
+= Schau aufs Etikett, meist gehen 30 Grad im Schonprogramm mit flüssigem Waschmittel und ohne Weichspüler. Mach vorher alle Reißverschlüsse zu und leere die Taschen.
+> Winterjacke waschen | y03-20
+# Tipp
+
+1154 Wie wasche ich Vorhänge ohne Falten?
+~ vorhänge waschen ohne bügeln | gardinen waschen wie viel grad | gardinen faltenfrei | vorhänge aufhängen nass | gardinen bügeln | vorhänge waschen temperatur
+= Bei 30 Grad im Schonprogramm, die Trommel nur halb voll und ohne starkes Schleudern. Häng sie noch feucht auf, dann ziehen sich die Falten von selbst glatt.
+> Vorhänge waschen | m6
+# Tipp
+
+1155 Wie wasche ich Stofftiere?
+~ kuscheltier waschen | plüschtier waschen | stofftier in die waschmaschine | teddy waschen | kuscheltier reinigen | stofftiere sauber machen | kuscheltier trocknen
+= Meist bei 30 Grad im Schonprogramm in einem Wäschebeutel, danach an der Luft trocknen. Tiere mit Batterie oder Musik wischst du nur feucht ab.
+> Kuscheltiere waschen | m3
+# Tipp
+
+1156 Wie wasche ich Sportkleidung richtig?
+~ sportsachen waschen | sportkleidung stinkt | sportkleidung waschen | funktionskleidung waschen | trikot waschen | sportshirt riecht nach dem waschen | weichspüler sportkleidung
+= Bei 30 bis 40 Grad mit wenig Waschmittel und ohne Weichspüler, denn der verklebt die Fasern. Gegen Geruch hilft es, die Sachen vorher eine halbe Stunde in Wasser mit etwas Essig zu legen.
+> Sportsachen waschen | i3
+# Tipp
+
+1157 Wie wasche ich Seide?
+~ seide waschen | seidenbluse waschen | seidenkissen waschen | seide in die waschmaschine | seidentuch waschen | seide bügeln
+= Von Hand in lauwarmem Wasser mit Feinwaschmittel, höchstens 30 Grad. Nicht reiben und nicht wringen, sondern in ein Handtuch rollen. Bügle sie leicht feucht von links.
+> Seidenbluse waschen | i7
+# Tipp
+
+1158 Wie entferne ich Deoflecken?
+~ deoflecken entfernen | weiße flecken unter den achseln | deo flecken schwarze kleidung | deorückstände entfernen | deoflecken hemd
+= Weiße Streifen reibst du mit einem trockenen Nylonstrumpf ab. Alte gelbe Ränder weichst du eine Stunde in Wasser mit Zitronensäure ein und wäschst sie dann wie gewohnt.
+> Hemden einweichen | i1
+# Tipp
+
+1159 Wie bekomme ich Curry- oder Senfflecken raus?
+~ curry fleck entfernen | kurkuma fleck | senffleck entfernen | curryflecken aus der kleidung | kurkuma flecken entfernen | gelbe flecken vom curry | senf auf dem hemd
+= Weich den Fleck mit Gallseife oder Spülmittel ein und wasch ihn aus. Bleibt ein gelber Rest, leg das Teil in die Sonne, denn Licht bleicht Kurkuma aus.
+> Fleck auswaschen | i1
+# Tipp
+
+1160 Wie bekomme ich Eisflecken raus?
+~ eiscreme fleck | eisflecken entfernen | milchfleck entfernen | sahnefleck entfernen | joghurt fleck kleidung | milch auf dem sofa verschüttet | milchgeruch aus teppich
+= Tupf ihn mit kaltem Wasser aus, nimm dann etwas Spülmittel oder Gallseife und wasch das Teil normal. Heißes Wasser macht Milchflecken fest.
+> Fleck auswaschen | i1
+# Tipp
+
+1161 Wie bekomme ich Schlamm aus der Kleidung?
+~ schlammflecken entfernen | matschhose waschen | dreckige hose schlamm | erdflecken entfernen | matsch auf der jacke | lehm aus kleidung | schlamm auf schuhen
+= Lass ihn erst ganz trocknen und bürste ihn dann ab. Den Rest weichst du in lauwarmem Wasser mit Waschmittel ein. Nasser Schlamm verschmiert nur.
+> Matschkleidung waschen | i1
+# Tipp
+
+1162 Wo bewahre ich wichtige Dokumente auf?
+~ dokumente aufbewahren | wichtige unterlagen ordnen | ordner anlegen | papierkram ordnen | unterlagen sortieren | dokumente sicher aufbewahren | wie sortiere ich meine unterlagen | papiere ordnen | notfallmappe
+= In einem beschrifteten Ordner mit Fächern wie Wohnung, Versicherung, Bank und Gesundheit. Ausweise und Urkunden kommen in eine eigene Mappe, die du schnell greifen kannst. Fotografier das Wichtigste zusätzlich.
+> Unterlagen sortieren | m3
 # Tipp

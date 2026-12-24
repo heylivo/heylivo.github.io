@@ -23,7 +23,7 @@
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-vorbereiten-urlaub/
 
 95 Wie oft sollte man Scheibenwischer wechseln?
-~ scheibenwischer wechseln | wischerblätter wechseln | wann scheibenwischer austauschen | scheibenwischer schmieren | wie oft neue scheibenwischer | scheibenwischer erneuern | scheibenwischer lebensdauer | wischer machen streifen
+~ wischerblätter wechseln | wann scheibenwischer austauschen | scheibenwischer schmieren | wie oft neue scheibenwischer | scheibenwischer erneuern | scheibenwischer lebensdauer | wischer machen streifen
 = Etwa einmal im Jahr oder sobald sie Schlieren ziehen.
 > Scheibenwischer wechseln | m12
 # Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
@@ -125,7 +125,7 @@
 # ADAC | https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/sprit-sparen-tipps/
 
 645 Mein Auto springt nicht an, was tun?
-~ batterie leer auto | autobatterie leer | auto startet nicht | auto klackt beim starten | motor springt nicht an | auto überbrücken | starthilfe geben | auto springt nicht an
+~ batterie leer auto | autobatterie leer | auto startet nicht | auto klackt beim starten | motor springt nicht an | auto springt nicht an
 = Meist ist die Batterie leer. Schalte alles aus und lass dir Starthilfe geben: rotes Kabel von Plus zu Plus, schwarzes vom Spenderminus an blankes Metall am Motor. Sonst ruf den Pannendienst.
 > Autobatterie prüfen lassen | i1
 # Wikipedia | https://de.wikipedia.org/wiki/Starthilfekabel
@@ -213,3 +213,27 @@
 = Ab zwei Monaten Verspätung kostet es 15 Euro, ab vier Monaten 25 Euro und ab acht Monaten 60 Euro und einen Punkt. Mach gleich einen Termin, denn bei einem Unfall kann es Ärger mit der Versicherung geben.
 > Termin für den TÜV machen | i1
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/hu-und-au/tuev-kosten/ | DE
+
+1233 Wie überbrücke ich eine Autobatterie?
+~ starthilfekabel anschließen | starthilfe reihenfolge | überbrückungskabel richtig anschließen | batterie leer starthilfe | autobatterie leer was tun | wie gibt man starthilfe | starthilfe geben | auto überbrücken
+= Rot an den Pluspol der leeren und dann der vollen Batterie, Schwarz an den Minuspol der vollen und dann an blankes Metall im Motorraum des anderen Autos. Starte zuerst das Spenderauto. Nimm die Kabel in umgekehrter Reihenfolge ab.
+> Autobatterie prüfen lassen | i3
+# Tipp
+
+1234 Wie fülle ich Wischwasser nach?
+~ wischwasser nachfüllen | scheibenwaschwasser auffüllen | wo kommt das wischwasser rein | wischwasser leer | scheibenwischwasser auto | scheibenreiniger auffüllen
+= Öffne die Motorhaube und such den Deckel mit dem Zeichen einer Scheibe und Wasserstrahl. Füll Wasser mit Reiniger ein, im Winter mit Frostschutz.
+> Wischwasser nachfüllen | m1
+# Tipp
+
+1235 Wie wechsle ich die Scheibenwischer?
+~ scheibenwischer quietschen | wischblätter tauschen | welche scheibenwischer passen | scheibenwischer rubbeln | scheibenwischer wechseln
+= Klapp den Arm hoch, drück die kleine Klammer und zieh das alte Blatt ab. Das neue rastet hörbar ein. Schmieren sie nur, reicht oft Abwischen mit einem feuchten Tuch.
+> Scheibenwischer wechseln | m12
+# Tipp
+
+1236 Was mache ich, wenn ich falsch getankt habe?
+~ falsch getankt | benzin statt diesel getankt | diesel statt benzin getankt | falscher sprit | falschen kraftstoff getankt | super statt diesel
+= Starte den Motor auf keinen Fall und schalte auch die Zündung nicht ein. Schieb das Auto zur Seite und ruf den Pannendienst oder eine Werkstatt, sie pumpen den Tank leer.
+> -
+# Tipp
