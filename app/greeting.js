@@ -1003,6 +1003,7 @@
   window.livoAnswer = function (text, force, spoken) {
     kind = "own";
     var r = answerAll(text, force, spoken);
+    if (force && kind !== "keep") window.livoGuessed = window.livoGuess; // gilt für die nächste Antwort ("Ja")
     if (force && r && kind !== "keep") window.livoLast = { q: text, t: r, kind: kind, at: Date.now(), n: askNo, offer: window.livoOffer };
     return r;
   };
@@ -1015,6 +1016,7 @@
     window.livoSource = null; // Quelle einer Antwort aus der Wissensdatenbank (app.js zeigt den Link)
     window.livoOffer = null; // "Erinnerung eintragen" nur unter der Antwort, die es anbietet (notice.js)
     window.livoGo = null;
+    window.livoGuess = null; askedText = text;
     // Vorname (name.js): Antwort auf "Wie darf ich dich nennen?", "Ich heiße …", "Vergiss meinen Namen"
     var named = null;
     try { named = force && window.livoName ? livoName.handle(text, simple(text)) : null; } catch (e) { named = null; }
@@ -1034,6 +1036,12 @@
       if (!talk.mute) speak(null, talk.t);
       return talk.t;
     }
+    // Rechnen (rechnen.js): "5 Meilen in Kilometer", "20 Prozent von 80", "Wie viel Reis für 6 Personen?"
+    var sum = force ? rechnen(text) : null;
+    if (sum) { ++askNo; speak(null, sum); return sum; }
+    // Nachfrage zu einer Antwort aus dem Fragenkatalog: "Und bei Katzen?", "Und wie oft?"
+    var more = force ? katalog("next", text) : null;
+    if (more) { ++askNo; speak(null, more); return more; }
     if (force) {
       var merged = null;
       try { merged = followUp(text); } catch (e) { merged = null; }
@@ -1049,6 +1057,8 @@
     // "Das geht leider nicht" (k "no", z. B. "Erzähl mir einen Witz"): erst in der Wissensdatenbank nach einer gelernten
     // Antwort suchen (Unterhaltung, seit 23.12.2026) - sonst meldet wissenReply die Frage für den Montags-Ablauf
     if (help && help.k === "no") { var learned = wissenReply(text); if (learned) { speak(null, learned); return learned; } }
+    var wide = force && general(text);
+    if (wide) help = null;
     if (help) { kind = "help:" + help.k; speak(null, help.t); return help.t; }
     // Kündigen, Widerrufen, Zurückgeben, Stornieren (notice.js): "Bis wann muss ich meinen Handyvertrag kündigen?"
     var notice = null;
@@ -1059,13 +1069,17 @@
     // Davor der Fragenkatalog (katalog.js): geprüfte Alltagsantworten mit "Erinnerung eintragen"
     var daily = force ? katalog("sure", text) : null;
     if (daily) { speak(null, daily); return daily; }
+    sum = force ? rechnen(text, true) : null; // "Wie viele Zentimeter hat ein Yard?"
+    if (sum) { speak(null, sum); return sum; }
     var sure = force ? wissenSure(text) : null;
     if (sure) { kind = window.livoKind === "talk" ? "talk" : "wissen"; speak(null, sure); return sure; } // Unterhaltung aus der Datenbank: "talk"
     // "Wann wurde das Telefon erfunden?" fragt nach der Geschichte, nicht nach dem eigenen Handyvertrag
     if (force && PAST[LANG] && PAST[LANG].test(simple(text))) {
       var past = wissenReply(text) || noted();
-      if (past) { if (window.livoNoted) kind = "help:miss"; speak(null, past); return past; }
+      if (past) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; speak(null, past); return past; }
     }
+    // "Wie baut man ein Regal?" ist nie eine eigene Frist: Wissen, "Meinst du …?" oder ehrlich "weiß ich nicht"
+    if (wide) { var know = wissenReply(text) || noted() || wide; if (know === wide || window.livoNoted || window.livoGuess) kind = "help:miss"; speak(null, know); return know; }
     // Reihenfolge: Reise (travel.js), Tag und Termine mit Wetter (day.js), Wetter (weather.js). Ein Fehler dort darf "Frag Livo" nie lahmlegen.
     if (force) ["livoTravel", "livoDay", "livoWeather"].some(function (f) {
       try { w = typeof window[f] === "function" ? window[f](text, simple(text)) : null; } catch (e) { w = null; }
@@ -1128,6 +1142,18 @@
     if (r) kind = f === "app" ? "about" : "katalog";
     return r;
   }
+  // Allgemeine Frage mit "man" oder "Warum ist …?" (je Sprache: Muster, Ausnahmen, Satz, wenn niemand etwas weiß)
+  var GENERAL = { de: [/^(wie|wo|woher|womit|warum|wieso|weshalb|was|welche[rnms]?) (?!viele? |spat |warm |kalt |heiss ).*(^| )man( |$)|^(warum|wieso|weshalb) (ist|sind|hat|haben|gibt|wird|werden) /, /(^| )(mein\S*|termine?|fristen?|heute|morgen|woche|wochenende|livo|heylivo|app|ich|feiertage?)( |$)/, "Das weiß ich leider noch nicht."] };
+  function general(text) {
+    var g = GENERAL[LANG], s = simple(text);
+    try { return askMode && g && g[0].test(s) && !g[1].test(s) && !(window.livoPlaces && livoPlaces.use() && livoPlaces.isWeather(s)) ? g[2] : ""; } catch (e) { return ""; }
+  }
+  function rechnen(text, loose) {
+    var r = null;
+    try { r = askMode && typeof livoRechnen === "function" ? livoRechnen(text, loose) : null; } catch (e) { r = null; }
+    if (r) kind = "calc";
+    return r;
+  }
   // Nicht gewusst, aber zum Lernen gemeldet (wissen.js): ehrlich sagen, ohne die Antwort zu versprechen - der Ablauf
   // livo-wissen.yml läuft jeden Montag und findet nicht zu jeder Frage etwas (seit 24.12.2026)
   var LEARN = {
@@ -1143,7 +1169,14 @@
     tr: "Bunu henüz bilmiyorum. Sorunu aklımda tutuyorum ve öğrenmeye devam ediyorum. Belki gelecek hafta cevaplayabilirim."
   };
   var PAST = { de: /^wann (wurde|wurden|starb|entstand|lebte)(?!.* mein)/, en: /^when (was|were|did) (?!.*my ).*(invented|built|founded|born|discovered|die)$/ };
-  function noted() { return window.livoNoted ? LEARN[LANG] || LEARN.en : ""; }
+  // Vorher fragen, ob etwas Ähnliches gemeint war: "Meinst du: „…?“" - "Ja" (talk.js) stellt diese Frage
+  var askedText = "";
+  function noted() {
+    var g = null;
+    try { g = askMode && window.livoKatalog ? livoKatalog.guess(askedText, window.livoNoted) : null; } catch (e) { g = null; }
+    if (g) { window.livoGuess = g; return g.t; }
+    return window.livoNoted ? LEARN[LANG] || LEARN.en : "";
+  }
   function wissenReply(text) {
     window.livoNoted = false;
     var r = katalog("late", text);
@@ -1226,7 +1259,7 @@
     var wa = W.q.test(s) && whenAnswer(s);
     if (wa && !(wa === W.none && exDate)) { // "Wann ist morgen was?" -> den Tag beantworten
       // "Wann wurde das Telefon erfunden?" ist keine eigene Frist: erst die Wissensdatenbank (wissen.js)
-      if (wa === W.none) { var known = wissenReply(text) || noted(); if (known) { if (window.livoNoted) kind = "help:miss"; return known; } }
+      if (wa === W.none) { var known = wissenReply(text) || noted(); if (known) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; return known; } }
       return wa;
     }
     // ein Tag: heute, morgen, übermorgen, am Sonntag, am 17. Januar (wie die Spracheingabe Daten liest)
@@ -1242,7 +1275,7 @@
     if (!hit && lost && (lost.k === "miss" || lost.k === "no")) { var kb = wissenReply(text); if (kb) return kb; if (noted()) { kind = "help:miss"; return noted(); } }
     // "Meine Waschmaschine stinkt": keine eigene Frist gefunden, aber vielleicht eine Alltagsantwort (katalog.js)
     if (!hit && lost && lost.k === "none") { var kat = katalog("late", text); if (kat) return kat;
-      if (askMode && window.livoWissen && livoWissen.pet(text)) { kat = wissenReply(text) || noted(); if (kat) { if (window.livoNoted) kind = "help:miss"; return kat; } } }
+      if (askMode && window.livoWissen && livoWissen.pet(text)) { kat = wissenReply(text) || noted(); if (kat) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; return kat; } } }
     if (!hit && lost) kind = "help:" + lost.k;
     return hit || (lost ? lost.t : answerText(""));
   }

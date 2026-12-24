@@ -92,7 +92,7 @@
         own: "So steht es in deinen Einträgen.", weather: "So sagt es die Vorhersage des norwegischen Wetterdienstes MET Norway.",
         travel: "Das rechne ich auf deinem Handy aus. Die Wechselkurse kommen von der Europäischen Zentralbank.",
         plan: "Ich rechne mit den landesweiten Feiertagen deines Landes – wie in „{year}“.", fact: "Das rechne ich mit dem Kalender aus.",
-        wissen: "So steht es bei Wikipedia.", notice: "Ich rechne das aus dem Datum und der Frist aus.",
+        wissen: "So steht es bei Wikipedia.", calc: "Das habe ich gerade auf deinem Handy ausgerechnet.", notice: "Ich rechne das aus dem Datum und der Frist aus.",
         howto: "Damit nichts aus Versehen passiert: Ein Hörfehler könnte sonst einen Termin löschen. Deshalb änderst du Einträge selbst.",
         no: "Ich bin eine Erinnerungs-App. Ich kenne deine Termine, das Wetter und den Kalender – aber ich kann nicht telefonieren, im Internet suchen oder Musik abspielen.",
         miss: "Ich verstehe nur bestimmte Fragen – zum Beispiel zu deinen Terminen, zum Wetter, zu Feiertagen und Uhrzeiten.",
@@ -867,10 +867,13 @@
       .replace(/\{plan\}/g, l.plan.replace("{y}", planYear())).replace(/\{year\}/g, typeof t === "function" ? t("year.title") : "");
   }
   function say(l, key) { return fill(l, pick(l.R[key], key)); }
+  var lastGuess = null;
   // Ein Angebot von Livo gilt nur, solange es die letzte Antwort ist (höchstens 10 Minuten)
   function pending() {
     var last = window.livoLast;
     if (last && (last.kind === "notice" || last.kind === "katalog") && last.offer && Date.now() - last.at < 600000) return { k: "offer" };
+    // "Meinst du: …?" (katalog.js): "Ja" stellt die vorgeschlagene Frage
+    if (last && lastGuess && last.t === lastGuess.t && Date.now() - last.at < 600000) return { k: "guess" };
     if (!pend || !last || last.t !== pend.t || Date.now() - pend.at > 600000) return null;
     return pend;
   }
@@ -904,6 +907,7 @@
     var m = use(), l = L[LANG];
     if (!m) return null;
     var raw = norm(s || ""), q = soft(m, raw), asked = /[?¿;]\s*$/.test(String(text).trim());
+    lastGuess = window.livoGuessed || null;
     if (!raw) return null;
     if (!q) q = raw; // nur Füllwörter ("echt?", "wirklich?")
     var p = pending(), hit = function (k) { return m[k].test(raw) || m[k].test(q); };
@@ -911,6 +915,7 @@
     if (p && p.k !== "mood") {
       if (hit("yes")) {
         pend = null;
+        if (p.k === "guess") return { ask: lastGuess.q };
         if (p.k === "offer") return { t: l.R.go, go: "open" };
         var H = typeof livoHelpTexts === "function" ? livoHelpTexts()[LANG] : null;
         return { ask: p.k === "today" ? l.today : (H && H.ex[0]) || l.today };

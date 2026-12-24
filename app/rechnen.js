@@ -1,0 +1,266 @@
+// heylivo: Rechnen mit "Frag Livo" (seit 24.12.2026) - auf dem Gerät, ohne Internet und ohne KI.
+//   "Wie viel sind 5 Meilen in Kilometer?", "180 Fahrenheit in Celsius", "Wie viele Minuten sind 3 Stunden?"   -> Einheiten
+//   "Was ist 12 mal 15?", "120 Euro geteilt durch 4", "Wurzel aus 144"                                         -> Grundrechnen
+//   "20 Prozent von 80", "80 Euro minus 20 Prozent", "Wie viel Prozent sind 20 von 80?"                        -> Prozent
+//   "Wie viel Reis für 6 Personen?", "300 g Mehl für 4 Personen, wie viel für 6?", "3 Esslöffel Zucker in Gramm" -> Küche
+//   "40 Liter auf 600 km"                                                                                      -> Verbrauch
+//   "Wirf eine Münze", "Würfle", "Zahl zwischen 1 und 10"                                                      -> Zufall
+// Es muss immer der GANZE Satz passen (nach Abzug der Füllwörter) - sonst null, und es geht weiter wie bisher.
+// Ein einfaches "ein/eine" ("Wie viel Gramm hat ein Pfund?") beantwortet zuerst der Fragenkatalog, livoRechnen(text, true) danach.
+// Währungen macht travel.js, Datum und Uhrzeit datefacts.js. Je Sprache ein Block in L; ohne Block passiert nichts.
+// Läuft auch in Node (automation/fragen/rechnen.test.mjs). In index.html NACH katalog.js laden.
+(function (root) {
+  var L = {
+    de: {
+      dec: ",", loc: "de-DE", and: " und ",
+      next: /^(?:und )?(?:dann )?(?:das )?(?:(in|fur) (.+)|(\S+) (?:prozent|%)|((?:plus|minus|mal|geteilt durch|durch|weniger) .+))$/, // Nachfrage: "Und in Meter?", "Und für 8 Personen?", "Und 30 Prozent?", "Mal 3"
+      num: { null: 0, zwei: 2, drei: 3, vier: 4, funf: 5, sechs: 6, sieben: 7, acht: 8, neun: 9, zehn: 10, elf: 11, zwolf: 12, zwanzig: 20, dreissig: 30, vierzig: 40, funfzig: 50, sechzig: 60, hundert: 100, tausend: 1000, "ein halb": 0.5, halb: 0.5, halbe: 0.5, halber: 0.5, halbes: 0.5, halben: 0.5, eineinhalb: 1.5, anderthalb: 1.5, zweieinhalb: 2.5, dreieinhalb: 3.5, dreiviertel: 0.75, viertel: 0.25 },
+      halfOne: /(^| )(?:ein|eine|einen|einem|einer) (halb\S*|viertel|dreiviertel)(?= |$)/g,
+      one: "ein|eine|einen|einem|einer|eines",
+      fill: "wie|viel|viele|wieviel|wieviele|was|ist|sind|hat|haben|ergibt|ergeben|gibt|macht|machen|entspricht|entsprechen|das|der|die|in|im|zu|umgerechnet|umrechnen|rechne|berechne|rechnen|mir|bitte|mal|kannst|du|um|aus|nach|passen|von|es|denn|genau|ungefahr|etwa|livo|hey|sag|heisst|bedeutet|man|ich|wenn",
+      is: "{a} sind {b}.", is1: "{a} ist {b}.", about: "etwa ", equals: "Das ergibt {b}.",
+      // Einheit: [Art, Faktor zur Grundeinheit, Einzahl, Mehrzahl, Schreibweisen (vereinfacht)]
+      units: [
+        ["l", 0.001, "Millimeter", "Millimeter", "mm|millimeter|millimetern"], ["l", 0.01, "Zentimeter", "Zentimeter", "cm|zentimeter|zentimetern|centimeter"], ["l", 0.1, "Dezimeter", "Dezimeter", "dm|dezimeter"],
+        ["l", 1, "Meter", "Meter", "m|meter|metern"], ["l", 1000, "Kilometer", "Kilometer", "km|kilometer|kilometern"], ["l", 0.0254, "Zoll", "Zoll", "zoll|inch|inches"],
+        ["l", 0.3048, "Fuß", "Fuß", "fuss|feet|foot|ft"], ["l", 0.9144, "Yard", "Yards", "yard|yards"], ["l", 1609.344, "Meile", "Meilen", "meile|meilen|miles|mile"], ["l", 1852, "Seemeile", "Seemeilen", "seemeile|seemeilen"],
+        ["g", 0.001, "Milligramm", "Milligramm", "mg|milligramm"], ["g", 1, "Gramm", "Gramm", "g|gr|gramm"], ["g", 1000, "Kilo", "Kilo", "kg|kilo|kilos|kilogramm"], ["g", 1000000, "Tonne", "Tonnen", "tonne|tonnen"],
+        ["g", 500, "Pfund", "Pfund", "pfund"], ["g", 50000, "Zentner", "Zentner", "zentner"], ["g", 453.59237, "englisches Pfund", "englische Pfund", "lbs|lb|pounds|englische pfund|amerikanische pfund"], ["g", 28.349523, "Unze", "Unzen", "unze|unzen|oz|ounces"],
+        ["v", 1, "Milliliter", "Milliliter", "ml|milliliter|millilitern"], ["v", 10, "Zentiliter", "Zentiliter", "cl|zentiliter"], ["v", 100, "Deziliter", "Deziliter", "dl|deziliter"], ["v", 1000, "Liter", "Liter", "l|liter|litern"],
+        ["v", 1000000, "Kubikmeter", "Kubikmeter", "m3|kubikmeter|kubikmetern|kubik"], ["v", 15, "Esslöffel", "Esslöffel", "el|essloffel"], ["v", 5, "Teelöffel", "Teelöffel", "tl|teeloffel"], ["v", 250, "Tasse", "Tassen", "tasse|tassen"], ["v", 3785.411784, "Gallone", "Gallonen", "gallone|gallonen|gallon|gallons"],
+        ["a", 0.0001, "Quadratzentimeter", "Quadratzentimeter", "cm2|quadratzentimeter"], ["a", 1, "Quadratmeter", "Quadratmeter", "m2|qm|quadratmeter|quadratmetern"], ["a", 100, "Ar", "Ar", "ar"], ["a", 10000, "Hektar", "Hektar", "ha|hektar"], ["a", 1000000, "Quadratkilometer", "Quadratkilometer", "km2|quadratkilometer"],
+        ["t", 1, "Sekunde", "Sekunden", "sekunde|sekunden|sek"], ["t", 60, "Minute", "Minuten", "minute|minuten|min"], ["t", 3600, "Stunde", "Stunden", "stunde|stunden|std"], ["t", 86400, "Tag", "Tage", "tag|tage|tagen"], ["t", 604800, "Woche", "Wochen", "woche|wochen"],
+        ["y", 1, "Monat", "Monate", "monat|monate|monaten"], ["y", 12, "Jahr", "Jahre", "jahr|jahre|jahren"],
+        ["d", 1, "Megabyte", "Megabyte", "mb|megabyte"], ["d", 1000, "Gigabyte", "Gigabyte", "gb|gigabyte"], ["d", 1000000, "Terabyte", "Terabyte", "tb|terabyte"],
+        ["s", 1, "km/h", "km/h", "km h|kmh|stundenkilometer|kilometer pro stunde"], ["s", 1.609344, "Meilen pro Stunde", "Meilen pro Stunde", "mph|meilen pro stunde"], ["s", 3.6, "Meter pro Sekunde", "Meter pro Sekunde", "m s|meter pro sekunde"],
+        ["e", 1, "Kalorie", "Kalorien", "kcal|kalorie|kalorien|kilokalorien"], ["e", 0.2390057, "Kilojoule", "Kilojoule", "kj|kilojoule"],
+        ["p", 1, "Kilowatt", "Kilowatt", "kw|kilowatt"], ["p", 0.73549875, "PS", "PS", "ps"],
+        ["c", 1, "Grad Celsius", "Grad Celsius", "grad celsius|celsius|c"], ["c", 2, "Grad Fahrenheit", "Grad Fahrenheit", "grad fahrenheit|fahrenheit|f"]
+      ],
+      ops: [[/\b(geteilt durch|dividiert durch|durch)\b/g, "/"], [/\b(multipliziert mit|mal)\b/g, "*"], [/\b(plus|und)\b/g, "+"], [/\b(minus|weniger)\b/g, "-"], [/\bhoch\b/g, "^"], [/\bzum quadrat\b/g, "^2"]],
+      root: /^(?:quadrat)?wurzel (?:aus|von) (\S+)$/, rootT: "Die Wurzel aus {a} ist {b}.",
+      pre: /^(hey )?(livo )?(bitte )?(wie ?viel (?:ist|sind|ergibt|ergeben|macht|gibt)|was (?:ist|sind|ergibt|ergeben|macht|gibt)|rechne(?: mir)?(?: mal)?(?: aus)?|berechne|teile?|wie ?viel) /,
+      money: /(?:euro|eur|€)/g, moneyT: "{b} Euro",
+      pct: "(?:prozent|%)",
+      pctOf: "{p} Prozent von {a} sind {b}.", pctUp: "{a} plus {p} Prozent sind {b}.", pctDown: "{a} minus {p} Prozent sind {b}. Du sparst {c}.", pctIs: "{a} von {b} sind {p} Prozent.",
+      pctUpW: "plus|und", pctDownW: "minus|weniger|abzuglich|mit|bei|reduziert um", offW: "(?: rabatt| nachlass| reduziert| weniger)?",
+      person: "personen|person|leute|leuten|gaste|gasten|erwachsene|portionen|mann",
+      // Menge je Person in Gramm (ml bei Suppe) - dieselben Werte wie im Fragenkatalog (kochen.txt)
+      per: {
+        reis: [60, 80, "trockener Reis als Beilage"], nudeln: [100, 125, "trockene Nudeln als Hauptgericht"], spaghetti: [100, 125, "trockene Spaghetti als Hauptgericht"], pasta: [100, 125, "trockene Pasta als Hauptgericht"],
+        kartoffeln: [200, 250, "Kartoffeln als Beilage"], fleisch: [150, 200, "Fleisch ohne Knochen"], grillfleisch: [250, 300, "Fleisch"], gemuse: [150, 200, "Gemüse als Beilage"],
+        nudelsalat: [200, 250, "Nudelsalat"], kartoffelsalat: [200, 250, "Kartoffelsalat"], blattsalat: [50, 75, "Blattsalat als Beilage"], suppe: [400, 500, "Suppe als Hauptgericht", 1]
+      }, perT: "Für {n} Personen etwa {a}.",
+      scale: "Für {n} Personen brauchst du {a}.",
+      spoon: { "e zucker": [13.5, "Zucker"], "e mehl": [10, "Mehl"], "e butter": [13.5, "Butter"], "e ol": [11.5, "Öl"], "t salz": [5.5, "Salz"], "t zucker": [4.5, "Zucker"] }, spoonT: "{a} sind etwa {b} Gramm.",
+      fuel: "Das sind etwa {a} Liter auf 100 Kilometer.",
+      coin: ["Kopf!", "Zahl!"], coinQ: /^((wirf|werfe?) (mal )?(bitte )?(eine |ne )?(munze)|kopf oder zahl|munze werfen|munzwurf)$/,
+      dieT: "Du hast eine {n} gewürfelt.", dieQ: /^(wurfel|wurfle|wurfeln)( mal| bitte| fur mich)*$|^wirf (einen|den) wurfel$/,
+      randT: "Ich nehme die {n}.", randQ: /^(?:(?:sag|nenn|nenne|wahle?|such|gib)(?: mir)? )?(?:mal )?(?:eine |ne )?(?:zufallige )?(?:zahl|zufallszahl) (?:zwischen|von) (\d+) (?:und|bis) (\d+)(?: aus)?$/
+    }
+  };
+
+  function lang() { return typeof LANG !== "undefined" ? LANG : "de"; }
+  // klein, ohne Akzente; Zahlen, Rechenzeichen und Prozent bleiben stehen
+  function norm(t) {
+    return String(t || "").toLowerCase().replace(/ß/g, "ss").replace(/½/g, " 0.5 ").replace(/¼/g, " 0.25 ").replace(/¾/g, " 0.75 ").replace(/²/g, "2").replace(/³/g, "3").replace(/°/g, " grad ")
+      .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[×✕]/g, "*").replace(/÷/g, "/").replace(/[–—−]/g, "-").replace(/[?!¿¡„“"”;]+/g, " ").replace(/[.,:]+(?=\s|$)/g, " ").replace(/\s+/g, " ").trim();
+  }
+  // "1.500,5" / "1,500.5" -> 1500.5
+  function toNum(s, X) {
+    s = String(s);
+    var d = X.dec, g = d === "," ? "." : ",";
+    if (d === "," && /^\d+\.\d{1,2}$/.test(s)) return +s;                 // "2.5" mit Punkt getippt
+    if (d === "." && /^\d+,\d{1,2}$/.test(s)) return +s.replace(",", ".");
+    s = s.split(g).join("").replace(d, ".");
+    return /^\d+(\.\d+)?$/.test(s) ? +s : NaN;
+  }
+  function round(n) {
+    if (!n) return 0;
+    var a = Math.abs(n), k = a >= 1000 ? 0 : a >= 100 ? 1 : a >= 1 ? 2 : 3 - Math.floor(Math.log(a) / Math.LN10);
+    var f = Math.pow(10, Math.min(k, 12));
+    return Math.round(n * f) / f;
+  }
+  function show(n, X, exact) {
+    var v = exact ? Math.round(n * 1e6) / 1e6 : round(n);
+    return v.toLocaleString(X.loc, { maximumFractionDigits: 12 });
+  }
+  function same(a, b) { return Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(a)); }
+  var NUM = "\\d+(?:[.,]\\d+)*";
+
+  // Zahlwörter -> Ziffern ("drei" -> 3, "zwei einhalb" nicht)
+  function digits(s, X) {
+    return s.split(" ").map(function (w) { return Object.prototype.hasOwnProperty.call(X.num, w) ? String(X.num[w]).replace(".", X.dec) : w; }).join(" ");
+  }
+  var unitRx = {};
+  function unitsOf(l) {
+    if (unitRx[l]) return unitRx[l];
+    var all = [];
+    L[l].units.forEach(function (u) { u[4].split("|").forEach(function (n) { all.push([n, u]); }); });
+    all.sort(function (a, b) { return b[0].length - a[0].length; });
+    return (unitRx[l] = { map: all, rx: new RegExp("(^|[^\\p{L}\\d])((?:" + NUM + ") ?)?(" + all.map(function (x) { return x[0].replace(/ /g, "[ /]"); }).join("|") + ")(?![\\p{L}\\d])", "gu") });
+  }
+  function name(u, n) { return n === 1 ? u[2] : u[3]; }
+
+  // ---------- Einheiten ----------
+  function units(s, X, l, loose) {
+    var U = unitsOf(l), found = [], one = false;
+    var t = s.replace(new RegExp("(^| )(?:" + X.one + ")(?= )", "g"), function (m, a) { one = true; return a + "1"; });
+    if (one && !loose) t = s;
+    var rest = t.replace(U.rx, function (m, a, n, w) {
+      w = w.replace(/\//g, " ");
+      found.push({ u: U.map.filter(function (x) { return x[0] === w; })[0][1], n: n ? toNum(n.trim(), X) : null });
+      return a + "§";
+    });
+    if (found.length !== 2) return null;
+    var from = found.filter(function (f) { return f.n !== null; }), to = found.filter(function (f) { return f.n === null; });
+    if (from.length !== 1 || !to.length) return null;
+    var neg = /(^| )(?:minus |-)§/.test(rest);
+    var F = new RegExp("^(?:" + X.fill + "|§|" + (neg ? "minus|-§" : "§") + ")$");
+    if (!rest.split(" ").every(function (w) { return !w || F.test(w); })) return null;
+    var a = from[0], b = to[0];
+    if (a.u === b.u || a.u[0] !== b.u[0] || isNaN(a.n)) return null;
+    var n = neg ? -a.n : a.n, v;
+    mem = { from: show(n, X, true).split(X.dec === "," ? "." : ",").join("") + " " + a.u[4].split("|")[0] };
+    if (a.u[0] === "c") v = a.u[1] === 1 ? n * 9 / 5 + 32 : (n - 32) * 5 / 9;
+    else if (n < 0) return null;
+    else v = n * a.u[1] / b.u[1];
+    var r = a.u[0] === "c" ? Math.round(v * 10) / 10 : round(v), txt = show(r, X) + " " + name(b.u, r);
+    // "90 Minuten in Stunden" -> 1 Stunde und 30 Minuten
+    if (a.u[0] === "t" && v > 1 && !same(v, Math.round(v))) {
+      var small = X.units.filter(function (u) { return u[0] === "t" && u[1] < b.u[1]; }).pop(), whole = Math.floor(v + 1e-9), part = small && Math.round((v - whole) * b.u[1] / small[1] * 100) / 100;
+      if (small && part === Math.round(part)) return X.is.replace("{a}", show(n, X) + " " + name(a.u, n)).replace("{b}", whole + " " + name(b.u, whole) + X.and + part + " " + name(small, part));
+    }
+    return (n === 1 ? X.is1 : X.is).replace("{a}", show(n, X) + " " + name(a.u, n)).replace("{b}", (same(r, v) ? "" : X.about) + txt);
+  }
+
+  // ---------- Grundrechnen ----------
+  function calc(src, X) { // + - * / ^ und Klammern; null bei Fehler
+    var tok = src.match(new RegExp(NUM + "|[-+*/^()]", "g")) || [], i = 0, bad = false;
+    if (tok.join("") !== src.replace(/\s/g, "")) return null;
+    function atom() {
+      var t = tok[i++], v;
+      if (t === "(") { v = sum(); if (tok[i++] !== ")") bad = true; return v; }
+      if (t === "-") return -atom();
+      v = t === undefined ? NaN : toNum(t, X);
+      if (isNaN(v)) bad = true;
+      return v;
+    }
+    function pow() { var v = atom(); if (tok[i] === "^") { i++; v = Math.pow(v, pow()); } return v; }
+    function mul() { var v = pow(); while (tok[i] === "*" || tok[i] === "/") { var o = tok[i++], w = pow(); if (o === "/" && !w) bad = true; v = o === "*" ? v * w : v / w; } return v; }
+    function sum() { var v = mul(); while (tok[i] === "+" || tok[i] === "-") { var o = tok[i++], w = mul(); v = o === "+" ? v + w : v - w; } return v; }
+    var r = sum();
+    return bad || i < tok.length || !isFinite(r) || Math.abs(r) > 1e15 ? null : r;
+  }
+  function money(n, X) { return X.moneyT.replace("{b}", (Math.round(n * 100) / 100).toLocaleString(X.loc, { minimumFractionDigits: same(n, Math.round(n)) ? 0 : 2, maximumFractionDigits: 2 })); }
+  function arith(s, X) {
+    var asked = X.pre.test(s + " "), t = (s + " ").replace(X.pre, "").trim(), eur = false, m;
+    t = t.replace(X.money, function () { eur = true; return " "; }).replace(/\s+/g, " ").trim();
+    if ((m = X.root.exec(t))) { var q = toNum(m[1], X), w = Math.sqrt(q); return isNaN(w) ? null : X.rootT.replace("{a}", show(q, X)).replace("{b}", (same(round(w), w) ? "" : X.about) + show(w, X)); }
+    // "120 Euro durch 4 Personen", "4 Meter mal 5 Meter"
+    t = t.replace(new RegExp(" (?:" + X.person + ")$"), "");
+    var area = /^(\S+) (?:m|meter) (?:mal|x|\*) (\S+) (?:m|meter)$/.exec(t.replace(/(\d)(m)\b/g, "$1 $2"));
+    if (area) { var A = toNum(area[1], X) * toNum(area[2], X); return isNaN(A) ? null : X.equals.replace("{b}", show(A, X) + " " + name(X.units.filter(function (u) { return u[0] === "a" && u[1] === 1; })[0], 2)); }
+    var said = t;
+    if (!asked && /(^| )und( |$)/.test(t)) return null; // "zwölf und drei" ohne "Was ist" nicht zusammenzählen
+    X.ops.forEach(function (o) { t = t.replace(o[0], o[1]); });
+    t = t.replace(/(\d) ?x ?(?=\d)/g, "$1*").replace(/(\d) : (?=\d)/g, "$1/").replace(/=\s*$/, "").trim();
+    if (!/\d ?[-+*/^] ?[-(]?\d/.test(t) && !/\^/.test(t)) return null;
+    if (!/^[\d\s.,+\-*/^()]+$/.test(t)) return null;
+    // "24/12", "10-12" und "24.12" sind eher ein Datum - nur mit "Was ist …" oder mit Worten rechnen
+    if (!asked && said === t && /^\d+ ?[-/] ?\d+$/.test(t) && !/ [-/] /.test(t)) return null;
+    var r = calc(t, X);
+    if (r === null) return null;
+    mem = { val: r, eur: eur };
+    return X.equals.replace("{b}", eur ? money(r, X) : (same(round(r), r) || Number.isInteger(r) ? "" : X.about) + show(r, X, Number.isInteger(r)));
+  }
+
+  // ---------- Prozent ----------
+  function percent(s, X) {
+    if (!new RegExp(X.pct).test(s)) return null;
+    var eur = false, t = s.replace(X.money, function () { eur = true; return " "; }).replace(/%/g, " % ").replace(/\s+/g, " ").trim(), m, P = X.pct, N = "(" + NUM + ")";
+    var v = function (n) { return eur ? money(n, X) : show(n, X); };
+    t = (t + " ").replace(X.pre, "").trim();
+    if ((m = new RegExp("^" + N + " ?" + P + " (?:von|aus) " + N + "$").exec(t))) { var p = toNum(m[1], X), a = toNum(m[2], X); return X.pctOf.replace("{p}", show(p, X)).replace("{a}", v(a)).replace("{b}", v(a * p / 100)); }
+    if ((m = new RegExp("^" + N + " (?:" + X.pctUpW + ") " + N + " ?" + P + "$").exec(t)) || (m = new RegExp("^(?:" + X.pctUpW + ") " + N + "$").exec(t))) { var a1 = toNum(m[1], X), p1 = toNum(m[2], X); return X.pctUp.replace("{p}", show(p1, X)).replace("{a}", v(a1)).replace("{b}", v(a1 * (1 + p1 / 100))); }
+    var a2, p2;
+    if ((m = new RegExp("^" + N + " (?:" + X.pctDownW + ") " + N + " ?" + P + X.offW + "$").exec(t))) { a2 = toNum(m[1], X); p2 = toNum(m[2], X); }
+    else if ((m = new RegExp("^" + N + " ?" + P + " (?:rabatt|nachlass) (?:auf|von|bei) " + N + "$").exec(t))) { p2 = toNum(m[1], X); a2 = toNum(m[2], X); }
+    if (m) return p2 > 100 ? null : X.pctDown.replace("{p}", show(p2, X)).replace("{a}", v(a2)).replace("{b}", v(a2 * (1 - p2 / 100))).replace("{c}", v(a2 * p2 / 100));
+    if ((m = new RegExp("^(?:wie ?viel )?" + P + " (?:sind |ist |macht |von )?" + N + " von " + N + "$").exec(t)) || (m = new RegExp("^" + N + " von " + N + " in " + P + "$").exec(t))) {
+      var x = toNum(m[1], X), y = toNum(m[2], X);
+      return y ? X.pctIs.replace("{a}", v(x)).replace("{b}", v(y)).replace("{p}", (same(round(100 * x / y), 100 * x / y) ? "" : X.about) + show(100 * x / y, X)) : null;
+    }
+    return null;
+  }
+
+  // ---------- Küche und Auto ----------
+  function span(a, b, X, ml) { // 720, 960 -> "720 bis 960 Gramm", 900, 1200 -> "0,9 bis 1,2 Kilo"
+    var big = b >= 1000, f = function (x) { return show(big ? Math.round(x / 100) / 10 : Math.round(x), X); };
+    return f(a) + " bis " + f(b) + (big ? (ml ? " Liter" : " Kilo") : ml ? " Milliliter" : " Gramm");
+  }
+  function kitchen(s, X) {
+    var m, n, P = "(?:" + X.person + ")";
+    // "300 g Mehl für 4 Personen, wie viel für 6?"
+    if ((m = new RegExp("^(?:ein |das )?(?:rezept )?(?:mit )?(?:ich brauche )?(" + NUM + ") ?([a-z]+)?(?: ([a-z]+))? (?:reichen |ist |sind )?fur (\\d+)(?: " + P + ")? (?:und )?(?:wie ?viele? (?:brauche ich |sind das |ist das )?)?(?:fur|auf) (\\d+)(?: " + P + ")?$").exec(s))) {
+      var a = toNum(m[1], X), from = +m[4], to = +m[5];
+      if (!from || !to) return null;
+      n = a * to / from;
+      var u = X.units.filter(function (y) { return m[2] && ("|" + y[4] + "|").indexOf("|" + m[2] + "|") >= 0; })[0], what = u ? m[3] : m[2];
+      if (!u && m[3]) return null;
+      var word = what ? what.charAt(0).toUpperCase() + what.slice(1) : "";
+      word = { Ol: "Öl", Kase: "Käse", Nusse: "Nüsse", Mohren: "Möhren", Apfel: "Äpfel" }[word] || word;
+      return X.scale.replace("{n}", to).replace("{a}", (same(round(n), n) ? "" : X.about) + show(n, X) + (u ? " " + name(u, n) : "") + (word ? " " + word : ""));
+    }
+    if ((m = new RegExp("^(?:wie ?viel|wie ?viele|wieviele)(?: (?:gramm|kilo|g|kg))? ([a-z]+)(?: (?:brauche|brauch|koche|rechne|nehme|benotige|braucht|kocht|rechnet|nimmt)(?: ich| man)?)?(?: ich| man)? ?fur (\\d+) " + P + "$").exec(s)) && X.per[m[1]]) {
+      n = +m[2];
+      if (n < 2 || n > 500) return null;
+      var f = X.per[m[1]];
+      return X.perT.replace("{n}", n).replace("{a}", span(f[0] * n, f[1] * n, X, f[3]) + " " + f[2]);
+    }
+    if ((m = /^(?:wie ?viel(?: gramm)? (?:sind|ist|wiegen|wiegt|haben|hat) )?(\d+(?:[.,]\d+)?) ?(el|essloffel|tl|teeloffel|tasse|tassen) ([a-z]+)(?: (?:in|zu) (?:gramm|g))?$/.exec(s)) && (/gramm|\bg\b|wieg/.test(s))) {
+      var k = /^e/.test(m[2]) ? "e" : /^t(l|e)/.test(m[2]) ? "t" : "c", q = X.spoon[k + " " + m[3]];
+      n = toNum(m[1], X);
+      if (!q) return null;
+      return X.spoonT.replace("{a}", show(n, X) + " " + { e: "Esslöffel", t: "Teelöffel", c: n === 1 ? "Tasse" : "Tassen" }[k] + " " + q[1]).replace("{b}", show(Math.round(n * q[0]), X));
+    }
+    if ((m = new RegExp("^(?:was ist mein verbrauch (?:bei )?|verbrauch (?:bei )?|wie hoch ist (?:der|mein) verbrauch (?:bei )?)?(" + NUM + ") ?(?:l|liter) (?:auf|fur|bei|und) (" + NUM + ") ?(?:km|kilometer|kilometern)$").exec(s))) {
+      var li = toNum(m[1], X), km = toNum(m[2], X);
+      return km && li / km < 1 ? X.fuel.replace("{a}", show(Math.round(1000 * li / km) / 10, X)) : null;
+    }
+    return null;
+  }
+  function chance(s, X) {
+    var m;
+    if (X.coinQ.test(s)) return X.coin[Math.random() < 0.5 ? 0 : 1];
+    if (X.dieQ.test(s)) return X.dieT.replace("{n}", 1 + Math.floor(Math.random() * 6));
+    if ((m = X.randQ.exec(s)) && +m[1] < +m[2]) return X.randT.replace("{n}", +m[1] + Math.floor(Math.random() * (m[2] - m[1] + 1)));
+    return null;
+  }
+
+  // Nachfrage zur letzten Rechnung: "5 Meilen in Kilometer" - "Und in Meter?"; "12 mal 15" - "Mal 3"; "20 Prozent von 80" - "Und 30 Prozent?"
+  var mem = null, lastS = "";
+  function follow(s, X) {
+    var last = root.livoLast, m = X.next.exec(s);
+    if (!m || !last || last.kind !== "calc" || Date.now() - last.at > 600000) return s;
+    if (m[1] === "in" && mem && mem.from) return mem.from + " in " + m[2];
+    if (m[1] === "fur" && /^\d+/.test(m[2])) return lastS.replace(/fur \d+(?!.*fur \d)/, "fur " + /^\d+/.exec(m[2])[0]);
+    if (m[3] && /(prozent|%)/.test(lastS)) return lastS.replace(new RegExp(NUM + "(?= ?(prozent|%))"), m[3]);
+    if (m[4] && mem && mem.val !== undefined) return String(mem.val).replace(".", X.dec) + (mem.eur ? " euro " : " ") + m[4];
+    return s;
+  }
+
+  root.livoRechnen = function (text, loose) {
+    var l = lang(), X = L[l];
+    if (!X) return null;
+    var s = norm(text);
+    if (!s || s.length > 120) return null;
+    s = digits(s.replace(X.halfOne, "$1$2"), X);
+    s = follow(s, X);
+    var old = mem;
+    mem = null;
+    var r = percent(s, X) || units(s, X, l, loose) || arith(s, X) || kitchen(s, X) || chance(s, X);
+    if (r) lastS = s; else mem = old;
+    return r;
+  };
+})(typeof window !== "undefined" ? window : globalThis);
