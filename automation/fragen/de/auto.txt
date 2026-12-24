@@ -669,3 +669,93 @@
 = Höchstens 30, bis das Schild die Zone aufhebt, und es gilt rechts vor links. In der Spielstraße (blaues Schild) fährst du nur Schrittgeschwindigkeit.
 > -
 # Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__45.html | DE
+
+3757 Was bedeutet die rote Öllampe?
+~ ölkanne symbol | rote lampe ölkännchen | öldruck lampe | öl warnleuchte
+= Sofort sicher anhalten und den Motor ausmachen, der Öldruck ist zu niedrig. Prüf den Ölstand nach fünf Minuten. Geht die Lampe nach dem Nachfüllen nicht aus, ruf den Pannendienst.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öldruckkontrollleuchte
+
+3758 Wie schleppe ich ein Auto ab?
+~ auto abschleppen | abschleppseil | auto ziehen | abschleppen autobahn | abschleppen regeln
+= Zündung an, damit das Lenkrad frei ist, beide Autos mit Warnblinker, langsam anfahren und das Seil straff halten. Von der Autobahn musst du an der nächsten Ausfahrt runter.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__15a.html
+
+3759 Was tun bei Aquaplaning?
+~ auto schwimmt auf | starkregen autobahn | auto rutscht bei regen | reifen auf wasser
+= Runter vom Gas, Kupplung treten oder Automatik auf N, das Lenkrad gerade halten und nicht hart bremsen. Fahr bei starkem Regen langsamer und achte auf gutes Profil.
+> Reifenprofil prüfen | m3
+# Wikipedia | https://de.wikipedia.org/wiki/Aquaplaning
+
+3760 Was tun, wenn ein Falschfahrer gemeldet wird?
+~ falschfahrer | geisterfahrer | auto kommt mir entgegen autobahn | falschfahrer im radio
+= Langsamer werden, ganz rechts fahren, nicht überholen und Abstand halten. Fahr beim nächsten Parkplatz raus, bis die Entwarnung kommt. Siehst du selbst einen, ruf 110.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Falschfahrer
+
+3761 Wie entferne ich Harz vom Auto?
+~ baumharz auto | harz auf dem lack | klebrige tropfen vom baum auto | harz lösen
+= Harz mit einem warmen, feuchten Tuch einweichen und sanft abreiben, nie kratzen. Bleibt etwas, hilft Harzentferner. Danach den Lack waschen und wachsen.
+> Auto waschen | i1
+# Tipp
+
+3762 Wie bekomme ich Rauchgeruch aus dem Auto?
+~ zigarettengeruch auto | auto stinkt nach rauch | gestank im auto | nikotingeruch
+= Aschenbecher leeren, alles saugen, Scheiben und Himmel feucht abwischen und den Innenraumfilter wechseln. Über Nacht eine Schale Kaffeepulver oder Natron hineinstellen.
+> Auto lüften | d1
+# Tipp
+
+3763 Was bedeutet Rauch aus dem Auspuff?
+~ auspuff qualmt | weißer rauch auspuff | blauer rauch auspuff | schwarzer rauch auspuff | auto raucht hinten
+= Etwas weißer Dampf bei Kälte ist normal. Blau heißt meist, dass Öl verbrennt, schwarz zu viel Sprit. Dichter weißer Rauch im warmen Zustand kann eine kaputte Dichtung sein: ab in die Werkstatt.
+> Werkstatt anrufen | i1
+# Tipp
+
+3764 Wann muss der Zahnriemen gewechselt werden?
+~ zahnriemen wechsel | zahnriemen kosten | steuerkette
+= Das ist je nach Auto verschieden, nach Kilometern oder nach Jahren. Der genaue Wert steht im Serviceheft. Reißt er, ist oft der ganze Motor kaputt.
+> Zahnriemen prüfen | m12
+# Wikipedia | https://de.wikipedia.org/wiki/Zahnriemen
+
+3765 Was ist ein Hybridauto?
+~ hybridauto | plug in hybrid | unterschied hybrid elektro | hybrid laden | lohnt sich ein hybrid
+= Ein Auto mit Verbrennungsmotor und Elektromotor. Ein Plug-in-Hybrid lädt auch an der Steckdose und fährt kurze Strecken rein elektrisch. Er lohnt sich nur, wenn du wirklich oft lädst.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hybridelektrokraftfahrzeug
+
+3766 Was ist eine Wallbox?
+~ wallbox | ladestation zu hause | elektroauto zu hause laden | wallbox installieren | wallbox anmelden
+= Eine Ladestation für das Elektroauto an der eigenen Wand, viel schneller und sicherer als eine normale Steckdose. Einbauen darf sie nur ein Elektriker, beim Netzbetreiber wird sie angemeldet.
+> Elektriker anrufen | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Wallbox
+
+3767 Muss mein Hund im Auto gesichert sein?
+~ hund ohne gurt auto | hundebox auto pflicht | hund auf der rückbank | strafe hund im auto
+= Ja, Tiere gelten als Ladung und müssen gesichert sein, sonst droht ein Bußgeld. Gut sind eine Box im Kofferraum, ein Trenngitter oder ein Geschirr mit Gurt.
+> Hundebox einpacken | i0
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__22.html | DE
+
+3768 Welches Licht muss am Fahrrad sein?
+~ fahrradlicht pflicht | fahrrad beleuchtung | fahrrad ohne licht | reflektoren fahrrad | stvzo fahrrad
+= Vorn ein weißes, hinten ein rotes Licht, dazu Reflektoren vorn, hinten, an Pedalen und Rädern. Lichter zum Abnehmen sind erlaubt, bei Dunkelheit müssen sie dran sein.
+> Fahrradlicht aufladen | d14
+# Straßenverkehrs-Zulassungs-Ordnung | https://www.gesetze-im-internet.de/stvzo_2012/__67.html | DE
+
+3769 Muss ich einen Fahrradhelm tragen?
+~ fahrradhelm pflicht | radfahren ohne helm | helm beim e-bike | fahrradhelm kinder
+= In Deutschland gibt es für Fahrrad und Pedelec keine Helmpflicht. Er schützt bei einem Sturz aber den Kopf, trag ihn also immer. Nach einem Unfall brauchst du einen neuen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrradhelm | DE
+
+3770 Wie mache ich mein Fahrrad winterfest?
+~ rad im winter fahren | kette im winter | fahrrad überwintern
+= Putzen, Kette ölen, Licht und Bremsen prüfen, Reifen mit etwas weniger Luft fahren. Bleibt es stehen, stell es trocken hin, pump es auf und nimm den Akku mit ins Haus.
+> Fahrrad winterfest machen | y11-01
+# Tipp
+
+3771 Wie stelle ich die Fahrradbremse nach?
+~ fahrradbremse einstellen | fahrrad bremst schlecht | bremsbeläge fahrrad wechseln | bremszug nachstellen
+= Dreh an der kleinen Schraube am Bremshebel heraus, dann greift die Bremse früher. Sind die Beläge fast glatt, tausch sie. Bist du unsicher, lass es in der Werkstatt machen.
+> Bremsen prüfen | m3
+# Tipp

@@ -605,7 +605,7 @@
 # Tipp
 
 1963 Wie viel Abstand muss eine Hecke zum Nachbarn haben?
-~ hecke grenze nachbar | baum an der grenze | äste vom nachbarn | überhängende äste | darf ich äste vom nachbarn abschneiden
+~ hecke grenze nachbar | baum an der grenze | äste vom nachbarn | überhängende äste
 = Das regelt jedes Bundesland anders, oft sind es 50 Zentimeter bis 2 Meter. Überhängende Äste darfst du abschneiden, wenn sie stören und der Nachbar trotz Frist nichts tut.
 > Nachbar eine Frist setzen | l14
 # Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__910.html | DE
@@ -897,3 +897,171 @@
 = Jahresverbrauch von der letzten Rechnung in zwei Vergleichsportale eingeben und auf kurze Laufzeit und Preisgarantie achten. Der neue Anbieter kündigt für dich, der Strom fällt nie aus.
 > Stromvertrag vergleichen | m12
 # Bundesnetzagentur | https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/start.html | DE
+
+3721 Wie melde ich mein Auto ab?
+~ fahrzeug stilllegen | kfz abmelden online | kennzeichen entwerten | auto außer betrieb setzen
+= Bei der Zulassungsstelle oder online mit Ausweis-App. Du brauchst den Fahrzeugschein und die Kennzeichen. Steuer und Versicherung enden dann automatisch.
+> Auto abmelden | i1
+# Fahrzeug-Zulassungsverordnung | https://www.gesetze-im-internet.de/fzv_2023/__16.html | DE
+
+3722 Wie melde ich mein Auto an?
+~ auto zulassen | zulassungsstelle unterlagen | gebrauchtwagen anmelden
+= Hol dir zuerst die eVB-Nummer von der Versicherung. Dann mit Ausweis, Fahrzeugschein, Fahrzeugbrief, TÜV-Bericht und Kontonummer zur Zulassungsstelle. Buch vorher einen Termin.
+> Termin Zulassungsstelle | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrzeugzulassung | DE
+
+3723 Wie melde ich einen Wildunfall?
+~ wildschwein vor das auto gelaufen | zusammenstoß mit tier | wildschaden versicherung
+= Warnblinker an, Unfallstelle sichern und die Polizei unter 110 rufen, auch wenn das Tier weg ist. Fass das Tier nicht an. Lass dir für die Versicherung eine Bescheinigung geben.
+> Versicherung anrufen | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Wildunfall | DE
+
+3724 Wie zeige ich einen Diebstahl an?
+~ diebstahl anzeigen | fahrrad geklaut | geldbeutel gestohlen | onlinewache
+= Bei jeder Polizeiwache oder online über die Internetwache deines Bundeslandes. Für die Versicherung brauchst du das Aktenzeichen. Karten sperrst du sofort unter 116 116.
+> Versicherung melden | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Onlinewache | DE
+
+3725 Wen rufe ich bei Lärm an?
+~ lärmbelästigung melden | nachbar zu laut | laute party nachbar | musik nachts zu laut
+= Klingle zuerst freundlich. Hilft das nicht, ruf nachts die örtliche Polizeiwache an, tagsüber das Ordnungsamt. Bei Dauerärger schreib ein Lärmprotokoll für den Vermieter.
+> Lärmprotokoll schreiben | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Ruhestörung | DE
+
+3726 Gibt es noch eine Mittagsruhe?
+~ ruhezeiten mittags | von 13 bis 15 uhr ruhe | darf ich mittags bohren | ruhezeit hausordnung
+= Ein Gesetz für ganz Deutschland gibt es nicht. Oft steht sie aber in der Hausordnung oder in Regeln der Gemeinde, meist von 13 bis 15 Uhr. Schau dort nach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mittagsruhe | DE
+
+3727 Was tun, wenn der Nachbarshund ständig bellt?
+~ hundegebell vom nachbarn | hund bellt nachts | hund bellt den ganzen tag | bellender hund ruhestörung
+= Sprich zuerst mit dem Halter, oft weiß er es gar nicht. Als zu viel gilt oft mehr als eine halbe Stunde am Tag oder zehn Minuten am Stück in Ruhezeiten. Schreib Zeiten auf und wende dich an das Ordnungsamt.
+> Lärmprotokoll schreiben | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Hundegebell | DE
+
+3728 Darf ich Äste vom Nachbarn abschneiden?
+~ zweige hängen über den zaun | baum vom nachbarn ragt rüber | überhang | wurzeln vom nachbarbaum
+= Ja, wenn sie dich stören und du dem Nachbarn vorher eine angemessene Frist zum Schneiden gesetzt hast. Steht der Baum unter Schutz, frag zuerst die Gemeinde.
+> Frist prüfen | i28
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__910.html | DE
+
+3729 Brauche ich eine Genehmigung für ein Gartenhaus?
+~ gartenhaus genehmigung | gartenhaus größe erlaubt | schuppen bauen erlaubt | gerätehaus baugenehmigung
+= Kleine meist nicht, große schon. Die Grenze ist je Bundesland anders: in Hessen 30, in Bayern 75 Kubikmeter. Frag vor dem Kauf kurz beim Bauamt.
+> Bauamt anrufen | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Gartenhaus | DE
+
+3730 Wann brauche ich eine Baugenehmigung?
+~ baugenehmigung | bauantrag | anbau genehmigung | carport genehmigung | bauamt
+= Für Neubau, größere Anbauten und oft auch, wenn du Räume anders nutzt. Die Regeln stehen in der Bauordnung deines Landes. Frag beim Bauamt, bevor du anfängst, sonst droht der Rückbau.
+> Bauamt anrufen | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Baugenehmigung | DE
+
+3731 Wo gebe ich Fundsachen ab?
+~ etwas gefunden | fundsachen | schlüssel gefunden
+= Im Fundbüro der Stadt oder bei der Polizei. Melden musst du alles, was mehr als zehn Euro wert ist. Meldet sich sechs Monate niemand, darfst du es behalten.
+> Fundsache abgeben | i0
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__973.html | DE
+
+3732 Wie melde ich einen Todesfall?
+~ verstorbenen abmelden | tod melden standesamt | todesfall erste schritte
+= Zuerst stellt ein Arzt den Totenschein aus. Spätestens am dritten Werktag muss das Standesamt Bescheid wissen, das übernimmt meist der Bestatter. Bestell gleich mehrere Sterbeurkunden.
+> Standesamt | i2
+# Personenstandsgesetz | https://www.gesetze-im-internet.de/pstg/__28.html | DE
+
+3733 Was ist ein Erbschein?
+~ erbschein | erbschein beantragen | nachlassgericht | brauche ich einen erbschein | beweis erbe
+= Ein amtliches Papier, das zeigt, wer erbt. Du beantragst ihn beim Nachlassgericht oder Notar. Mit notariellem Testament brauchst du ihn oft gar nicht, frag erst die Bank.
+> Nachlassgericht anrufen | i3
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__2353.html | DE
+
+3734 Was macht ein rechtlicher Betreuer?
+~ rechtlicher betreuer | gesetzliche betreuung | vormund für erwachsene | betreuungsgericht | betreuer für die mutter
+= Er regelt Geld, Behörden oder Gesundheit für einen Erwachsenen, der das selbst nicht mehr kann. Das Betreuungsgericht bestellt ihn, gegen den freien Willen geht es nicht. Eine Vorsorgevollmacht macht ihn meist unnötig.
+> Vorsorgevollmacht schreiben | i14
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__1814.html | DE
+
+3735 Was ist eine Sorgerechtsverfügung?
+~ sorgerechtsverfügung | wer bekommt mein kind wenn ich sterbe | vormund für mein kind | testament für kinder | kind absichern todesfall
+= Darin legen Eltern fest, wer sich um ihr Kind kümmert, wenn beide sterben. Schreib sie ganz von Hand, mit Datum und Unterschrift, wie ein Testament. Rede vorher mit der Person.
+> Sorgerechtsverfügung schreiben | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Sorgerechtsverfügung | DE
+
+3736 Was ist ein Widerspruch?
+~ widerspruch einlegen | bescheid ist falsch | gegen bescheid wehren | widerspruch behörde
+= So wehrst du dich gegen einen Bescheid der Behörde. Du hast einen Monat Zeit. Schreib „Hiermit lege ich Widerspruch ein“ mit Datum und Unterschrift, die Gründe kannst du nachreichen.
+> Widerspruch abschicken | i7
+# Verwaltungsgerichtsordnung | https://www.gesetze-im-internet.de/vwgo/__70.html | DE
+
+3737 Was ist ein Einschreiben?
+~ einschreiben | einwurf einschreiben | einschreiben mit rückschein | kündigung per einschreiben | brief mit nachweis
+= Ein Brief, bei dem die Post die Zustellung nachweist. Beim Einwurf-Einschreiben landet er im Briefkasten, beim Übergabe-Einschreiben wird unterschrieben. Für Kündigungen passt der Einwurf gut.
+> Einschreiben abschicken | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Einschreiben | DE
+
+3738 Wie beantrage ich Pflegegeld?
+~ pflegegeld beantragen | pflegekasse anrufen | mutter braucht pflege geld
+= Ruf bei der Krankenkasse an, dort sitzt die Pflegekasse, und stell den Antrag gleich. Geld gibt es ab dem Monat des Antrags. Dann kommt ein Gutachter nach Hause, schreib bis dahin auf, wobei Hilfe nötig ist.
+> Pflegekasse anrufen | i0
+# Sozialgesetzbuch XI | https://www.gesetze-im-internet.de/sgb_11/__33.html | DE
+
+3739 Wie beantrage ich einen Schwerbehindertenausweis?
+~ behindertenausweis | versorgungsamt
+= Beim Versorgungsamt, vielerorts online. Leg Arztberichte bei. Den Ausweis gibt es ab einem Grad der Behinderung von 50, er bringt zum Beispiel mehr Urlaub und Kündigungsschutz.
+> Antrag Versorgungsamt | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Schwerbehindertenausweis | DE
+
+3740 Wann muss ich die Rente beantragen?
+~ rente beantragen | rentenantrag stellen | kommt die rente automatisch | altersrente antrag | rente drei monate vorher
+= Etwa drei Monate vorher, von allein kommt sie nicht. Du hast danach noch drei Monate Zeit, sonst geht Geld verloren. Bei der Rentenversicherung hilft man dir kostenlos.
+> Rente beantragen | i7
+# Sozialgesetzbuch VI | https://www.gesetze-im-internet.de/sgb_6/__99.html | DE
+
+3741 Ab wann hat mein Kind Anspruch auf einen Kitaplatz?
+~ kitaplatz beantragen | rechtsanspruch kita | krippenplatz | kein kitaplatz bekommen | kind in der kita anmelden
+= Ab dem ersten Geburtstag. Melde es früh bei der Stadt oder im Kita-Portal an, oft schon ein Jahr vorher. Bekommst du keinen Platz, wende dich ans Jugendamt.
+> Kitaplatz anmelden | i7
+# Sozialgesetzbuch VIII | https://www.gesetze-im-internet.de/sgb_8/__24.html | DE
+
+3742 Wo lasse ich ein Dokument beglaubigen?
+~ dokument beglaubigen | beglaubigte kopie | zeugnis beglaubigen lassen | kopie beglaubigen kosten | unterschrift beglaubigen
+= Kopien von Zeugnissen beglaubigt meist das Bürgeramt für wenige Euro. Bring Original und Kopie mit. Für wichtige Unterschriften, etwa beim Grundbuch, brauchst du einen Notar.
+> Termin Bürgeramt | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Beglaubigung | DE
+
+3743 Wie wechsle ich die Steuerklasse?
+~ steuerklasse 4 | steuerklasse ändern elster
+= Verheiratete stellen den Antrag online über ELSTER oder mit Formular beim Finanzamt. Er gilt ab dem nächsten Monat. Vor Elterngeld lohnt es sich, früh zu wechseln.
+> Steuerklasse wechseln | i7
+# Einkommensteuergesetz | https://www.gesetze-im-internet.de/estg/__39.html | DE
+
+3744 Was ist ELSTER?
+~ elster | elster anmelden | steuererklärung online abgeben | elster zertifikat | mein elster
+= Das kostenlose Online-Portal der Finanzämter für deine Steuererklärung. Melde dich früh an, der Code zum Freischalten kommt per Post und braucht einige Tage.
+> Bei ELSTER anmelden | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Elster_(Software) | DE
+
+3745 Was ist die BundID?
+~ bundid | bund id konto | online amt anmelden | anträge online stellen | konto für behörden
+= Ein Konto, mit dem du dich online bei Behörden ausweist und Anträge stellst. Am besten verbindest du es mit deinem Personalausweis und der PIN.
+> BundID anlegen | i1
+# Wikipedia | https://de.wikipedia.org/wiki/BundID | DE
+
+3746 Wo finde ich meine Krankenversichertennummer?
+~ krankenversicherungsnummer | versichertennummer krankenkasse | nummer auf der gesundheitskarte | kvnr
+= Vorn auf deiner Gesundheitskarte. Sie beginnt mit einem Buchstaben, danach kommen neun Ziffern. Sie bleibt gleich, auch wenn du die Kasse wechselst.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Krankenversichertennummer | DE
+
+3747 Wo bekomme ich einen internationalen Führerschein?
+~ internationaler führerschein | führerschein für usa | führerschein im ausland | führerscheinstelle | führerschein thailand
+= Bei der Führerscheinstelle, mit Ausweis, Kartenführerschein und Passfoto. Er gilt drei Jahre und nur zusammen mit dem deutschen. In der EU brauchst du ihn nicht.
+> Internationalen Führerschein holen | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Internationaler_Führerschein | DE
+
+3748 Was tun, wenn der Führerschein weg ist?
+~ führerschein verloren | führerschein geklaut | neuer führerschein beantragen | ersatzführerschein | führerschein verlust
+= Melde es der Führerscheinstelle und beantrage einen neuen, mit Ausweis und Passfoto. Bei Diebstahl zuerst zur Polizei. Bis er da ist, bekommst du meist ein vorläufiges Papier.
+> Führerscheinstelle anrufen | i0
+# Fahrerlaubnis-Verordnung | https://www.gesetze-im-internet.de/fev_2010/__25.html | DE
