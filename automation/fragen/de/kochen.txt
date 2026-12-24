@@ -2321,7 +2321,7 @@
 # Tipp
 
 1191 Wie koche ich Fisch richtig?
-~ fisch braten | lachs braten | wie lange lachs braten | fisch im ofen | wie lange lachs im ofen | lachs im ofen temperatur | fisch klebt an der pfanne | wann ist fisch gar | forelle zubereiten
+~ fisch braten | lachs braten | wie lange lachs braten | fisch im ofen | wie lange lachs im ofen | lachs im ofen temperatur | fisch klebt an der pfanne | wann ist fisch gar | forelle zubereiten | wie brate ich lachs
 = Lachs brätst du auf der Hautseite etwa vier Minuten und dann noch zwei auf der anderen. Im Ofen braucht er bei 180 Grad 15 bis 20 Minuten. Er ist gar, wenn er sich leicht mit der Gabel teilen lässt.
 > Fisch einkaufen | i1
 # Tipp
@@ -2342,4 +2342,376 @@
 ~ smoothie rezept | smoothie machen | grüner smoothie | smoothie ohne mixer | gesunder smoothie | smoothie mit banane | smoothie zutaten
 = Mix eine Banane mit einer Handvoll Obst und etwa 200 Millilitern Wasser, Milch oder Joghurt. Für einen grünen Smoothie kommt Spinat dazu. Trink ihn am besten gleich.
 > Obst für Smoothies einkaufen | i3
+# Tipp
+
+1734 Wie mache ich Tiramisu?
+~ tiramisu rezept | tiramisu ohne ei | tiramisu zutaten | wie lange muss tiramisu ziehen
+= 250 g Mascarpone mit 200 g steifer Sahne und 60 g Zucker verrühren. Löffelbiskuits kurz in kalten Espresso tauchen, abwechselnd mit der Creme schichten. Mindestens vier Stunden kühlen, dann Kakao darüber.
+> -
+# Tipp
+
+1735 Wie backe ich Apfelkuchen?
+~ apfelkuchen rezept | apfelkuchen einfach | apfelkuchen mit streuseln | gedeckter apfelkuchen | schneller apfelkuchen
+= 125 g weiche Butter, 125 g Zucker und 3 Eier schaumig rühren, 200 g Mehl und 2 TL Backpulver dazu. In die Form, 4 Äpfel in Spalten darauf. Bei 180 Grad etwa 45 Minuten backen.
+> -
+# Tipp
+
+1736 Wie backe ich Käsekuchen?
+~ käsekuchen rezept | käsekuchen ohne boden | käsekuchen einfach | quarkkuchen
+= 1 kg Quark, 200 g Zucker, 4 Eier, 125 g weiche Butter und 1 Päckchen Vanillepudding verrühren. In die Form geben und bei 160 Grad etwa 60 Minuten backen. Im offenen Ofen langsam abkühlen lassen.
+> -
+# Tipp
+
+1737 Wie backe ich Marmorkuchen?
+~ marmorkuchen rezept | saftiger marmorkuchen | marmorkuchen einfach
+= 250 g Butter, 200 g Zucker und 4 Eier schaumig rühren, 400 g Mehl, 1 Päckchen Backpulver und 150 ml Milch dazu. Ein Drittel mit Kakao färben, beides schichten. Bei 175 Grad etwa 60 Minuten.
+> -
+# Tipp
+
+1738 Wie backe ich Brownies?
+~ brownies rezept | saftige brownies | schokoladenkuchen rezept | schokokuchen einfach
+= 200 g dunkle Schokolade mit 150 g Butter schmelzen, 200 g Zucker, 3 Eier und 100 g Mehl einrühren. Bei 180 Grad etwa 20 bis 25 Minuten backen. In der Mitte dürfen sie noch etwas weich sein.
+> -
+# Tipp
+
+1739 Wie backe ich Zimtschnecken?
+~ zimtschnecken rezept | zimtschnecken einfach | franzbrötchen
+= Hefeteig aus 500 g Mehl, 1 Würfel Hefe, 250 ml lauwarmer Milch, 80 g Zucker und 80 g Butter gehen lassen. Ausrollen, Butter, Zucker und Zimt darauf, rollen und schneiden. Bei 180 Grad 20 Minuten.
+> -
+# Tipp
+
+1740 Wie mache ich Vanillekipferl?
+~ vanillekipferl rezept | kipferl | vanillekipferl brechen | vanillekipferl teig bröselt
+= 280 g Mehl, 200 g kalte Butter, 100 g gemahlene Mandeln und 80 g Zucker verkneten, eine Stunde kühlen. Kipferl formen, bei 175 Grad etwa 12 Minuten backen. Noch warm in Vanillezucker wälzen.
+> -
+# Tipp
+
+1741 Wie mache ich Lebkuchen?
+~ lebkuchen rezept | lebkuchen weich | lebkuchenteig | lebkuchenhaus | lebkuchenmänner
+= 250 g Honig mit 100 g Zucker und 100 g Butter erwärmen. 500 g Mehl, 1 Ei, Lebkuchengewürz und 2 TL Natron dazu, über Nacht ruhen lassen. Ausstechen, bei 180 Grad etwa 12 Minuten backen.
+> -
+# Tipp
+
+1742 Wie mache ich Zuckerguss?
+~ zuckerguss | puderzucker glasur | kuchenglasur | schokoladenglasur | zitronenguss
+= 200 g Puderzucker mit 2 bis 3 Esslöffeln Wasser oder Zitronensaft glatt rühren. Er soll dick vom Löffel laufen. Zu dünn: mehr Puderzucker, zu dick: ein paar Tropfen Saft.
+> -
+# Tipp
+
+1743 Wie mache ich Mousse au Chocolat?
+~ mousse au chocolat | schokomousse | schokoladenmousse rezept | nachtisch schokolade
+= 200 g dunkle Schokolade schmelzen und etwas abkühlen lassen. 400 g Sahne steif schlagen und vorsichtig unterheben. Mindestens drei Stunden kühlen. Hält zugedeckt etwa zwei Tage.
+> -
+# Tipp
+
+1744 Wie mache ich Milchreis?
+~ milchreis rezept | milchreis kochen | milchreis wie viel milch | milchreis brennt an
+= 1 Liter Milch mit einer Prise Salz und 2 Esslöffeln Zucker aufkochen, 250 g Milchreis dazu. Auf kleinster Stufe 30 Minuten quellen lassen, oft umrühren. Reicht für vier, mit Zimt und Zucker.
+> -
+# Tipp
+
+1745 Wie mache ich Grießbrei?
+~ grießbrei rezept | griesbrei | grießbrei wie viel grieß | grieß kochen
+= 500 ml Milch mit einer Prise Salz aufkochen, 60 g Weichweizengrieß unter Rühren einstreuen. Fünf Minuten auf kleiner Stufe quellen lassen und süßen. Reicht für zwei.
+> -
+# Tipp
+
+1746 Wie mache ich Kaiserschmarrn?
+~ kaiserschmarrn rezept | kaiserschmarren | kaiserschmarrn fluffig
+= 4 Eier trennen, Eigelb mit 200 ml Milch, 125 g Mehl und 2 Esslöffeln Zucker verrühren, Eischnee unterheben. In Butter stocken lassen, wenden, zerreißen und mit Puderzucker bräunen.
+> -
+# Tipp
+
+1747 Wie mache ich Pommes selbst?
+~ pommes selber machen | pommes im ofen | pommes heißluftfritteuse | knusprige pommes | süßkartoffelpommes
+= Kartoffeln in Stifte schneiden, 30 Minuten in kaltes Wasser legen und gut abtrocknen. Mit 2 Esslöffeln Öl mischen und bei 200 Grad Umluft etwa 30 Minuten backen, einmal wenden. Erst danach salzen.
+> -
+# Tipp
+
+1748 Wie mache ich Kartoffelpuffer?
+~ kartoffelpuffer rezept | reibekuchen | reibekuchen rezept | reiberdatschi
+= 1 kg Kartoffeln und 1 Zwiebel reiben und gut ausdrücken. 2 Eier, 3 Esslöffel Mehl und Salz dazu. Portionsweise in heißem Öl auf jeder Seite etwa vier Minuten braten. Dazu passt Apfelmus.
+> -
+# Tipp
+
+1749 Wie mache ich Käsespätzle?
+~ käsespätzle rezept | spätzle selber machen | spätzleteig | spätzle rezept
+= 400 g Mehl, 4 Eier, 150 ml Wasser und Salz schlagen, bis der Teig Blasen wirft. In kochendes Wasser schaben, oben schwimmende Spätzle herausheben. Mit 250 g Bergkäse schichten, Röstzwiebeln darauf.
+> -
+# Tipp
+
+1750 Wie mache ich ein Risotto?
+~ risotto rezept | risotto kochen | risotto wie viel brühe | risotto cremig
+= Zwiebel in Butter andünsten, 300 g Risottoreis dazu, mit etwas Weißwein ablöschen. Rund 1 Liter heiße Brühe nach und nach einrühren, etwa 20 Minuten. Zum Schluss Butter und Parmesan. Reicht für vier.
+> -
+# Tipp
+
+1751 Wie mache ich Paella?
+~ paella rezept | paella kochen | paella mit huhn | spanische reispfanne
+= Hähnchen und Paprika anbraten, Knoblauch und Tomate dazu, dann 300 g Rundkornreis und Safran. Mit 900 ml Brühe aufgießen und 20 Minuten ohne Rühren garen. Garnelen in den letzten fünf Minuten auflegen.
+> -
+# Tipp
+
+1752 Wie mache ich Moussaka?
+~ moussaka rezept | griechischer auflauf | auberginenauflauf
+= Auberginen in Scheiben im Ofen vorbacken. Mit Hackfleisch in Tomatensoße und Zimt schichten, Béchamelsoße darüber. Bei 180 Grad etwa 45 Minuten backen und vor dem Schneiden 20 Minuten ruhen lassen.
+> -
+# Tipp
+
+1753 Wie mache ich einen griechischen Salat?
+~ griechischer salat | bauernsalat | griechischer salat rezept | choriatiki
+= Tomaten, Gurke, Paprika und rote Zwiebel grob schneiden, Oliven und ein großes Stück Feta darauf. Mit Olivenöl, etwas Essig, Salz und Oregano würzen. Kopfsalat gehört nicht hinein.
+> -
+# Tipp
+
+1754 Wie mache ich Gyros selbst?
+~ gyros rezept | gyros selber machen | gyrosgewürz | gyros marinade | souvlaki rezept
+= Schweinenacken oder Hähnchen in Streifen mit Olivenöl, Oregano, Paprika, Knoblauch, Thymian und Salz marinieren, am besten über Nacht. Scharf anbraten, mit Pita, Tzatziki, Tomate und Zwiebel servieren.
+> -
+# Tipp
+
+1755 Wie mache ich Döner selbst?
+~ döner selber machen | döner rezept | döner zu hause | dönersoße
+= Dünne Fleischstreifen mit Joghurt, Paprika, Kreuzkümmel und Knoblauch marinieren und scharf braten. In warmes Fladenbrot mit Salat, Rotkohl, Tomate und Zwiebel. Soße: Joghurt, Knoblauch, Salz, Kräuter.
+> -
+# Tipp
+
+1756 Wie mache ich Burger?
+~ burger rezept | burger patty | hamburger selber machen | burger braten wie lange | cheeseburger
+= Pro Burger etwa 150 g Rinderhack flach drücken, erst in der Pfanne salzen. Auf jeder Seite drei bis vier Minuten braten, bis die Mitte durch ist. Brötchen kurz anrösten, dann belegen.
+> -
+# Tipp
+
+1757 Wie mache ich Wraps?
+~ wraps rezept | wrap füllung | tortilla füllen | burrito rezept | wrap rollen
+= Fladen kurz erwärmen, mit Frischkäse oder Joghurtsoße bestreichen. In die Mitte Salat, Paprika, Mais und Hähnchen, Bohnen oder Falafel. Seiten einklappen und fest aufrollen.
+> -
+# Tipp
+
+1758 Wie mache ich Falafel?
+~ falafel rezept | kichererbsenbällchen | falafel zerfallen
+= 250 g trockene Kichererbsen über Nacht einweichen, nicht kochen. Mit Zwiebel, Knoblauch, Petersilie und Kreuzkümmel mixen, eine Stunde kühlen. Kugeln formen und in heißem Öl drei bis vier Minuten frittieren.
+> -
+# Tipp
+
+1759 Wie mache ich Sushi?
+~ sushi rezept | sushi selber machen | sushireis | sushi reis kochen | kann man sushi am nächsten tag essen
+= Sushireis kochen, mit Reisessig, Zucker und Salz würzen und abkühlen lassen. Dünn auf ein Noriblatt, Gurke, Avocado oder Lachs darauf, fest rollen und schneiden. Mit rohem Fisch am selben Tag essen.
+> -
+# Tipp
+
+1760 Wie mache ich gebratenen Reis?
+~ bratreis | gebratener reis mit ei | asiatische reispfanne | egg fried rice
+= Kalten Reis vom Vortag nehmen, der wird am besten. Gemüse scharf anbraten, Reis dazu, zur Seite schieben, zwei Eier stocken lassen und mit Sojasoße mischen. Dauert zehn Minuten.
+> -
+# Tipp
+
+1761 Wie mache ich eine Quiche?
+~ quiche rezept | quiche lorraine | herzhafte tarte | zwiebelkuchen
+= Mürbeteig in die Form legen, 200 g Speck oder Gemüse darauf. 3 Eier mit 200 g Sahne und 150 g Käse verrühren und darübergießen. Bei 180 Grad etwa 40 Minuten backen.
+> -
+# Tipp
+
+1762 Wie mache ich Flammkuchen?
+~ flammkuchen rezept | flammkuchenteig | elsässer flammkuchen
+= 250 g Mehl, 125 ml Wasser, 2 Esslöffel Öl und Salz verkneten und sehr dünn ausrollen. Mit Crème fraîche, Zwiebeln und Speck belegen. Bei 250 Grad etwa zehn Minuten backen.
+> -
+# Tipp
+
+1763 Wie mache ich Käsefondue?
+~ käsefondue rezept | fondue | käsefondue wie viel käse
+= Pro Person 200 g Käse, halb Gruyère und halb Vacherin. Topf mit Knoblauch ausreiben, Weißwein erhitzen, Käse mit etwas Stärke darin schmelzen und rühren. Für Raclette rechnet man auch etwa 200 g.
+> -
+# Tipp
+
+1764 Wie viel Fleisch braucht man für Fondue?
+~ fondue fleisch pro person | fleischfondue | fondue welches fleisch | fondue brühe oder öl | was braucht man für fondue
+= Etwa 200 bis 250 g pro Person. Gut sind Rinderfilet, Hähnchen und Pute in kleinen Würfeln. Nimm für rohes Fleisch eine eigene Gabel und einen eigenen Teller, dazu Soßen, Brot und Salat.
+> -
+# Tipp
+
+1765 Wie mache ich Sauerbraten?
+~ sauerbraten rezept | sauerbraten einlegen | sauerbraten wie lange einlegen | rheinischer sauerbraten
+= Rindfleisch drei bis fünf Tage in Essig, Rotwein, Wurzelgemüse und Gewürzen im Kühlschrank einlegen. Dann rundum anbraten und mit der Beize etwa zweieinhalb Stunden schmoren. Dazu Klöße und Rotkohl.
+> Sauerbraten einlegen | l4
+# Tipp
+
+1766 Wie mache ich Rinderrouladen?
+~ rouladen rezept | rouladen füllung | rouladen wie lange schmoren | rouladen im ofen
+= Fleisch mit Senf bestreichen, Speck, Zwiebel und Gurke darauf, fest rollen. Rundum kräftig anbraten, mit Brühe und Rotwein aufgießen. Etwa zwei Stunden zugedeckt schmoren, bis sie weich sind.
+> -
+# Tipp
+
+1767 Wie mache ich Königsberger Klopse?
+~ königsberger klopse | klopse | kapernsoße
+= 500 g Hack mit Ei, eingeweichtem Brötchen und Zwiebel zu Klopsen formen. In heißer Brühe 15 Minuten ziehen lassen. Aus Butter, Mehl, der Brühe, Sahne und Kapern eine helle Soße rühren.
+> -
+# Tipp
+
+1768 Wie mache ich eine helle Soße?
+~ béchamelsoße | bechamel | helle soße | mehlschwitze soße | käsesoße | soße klumpt
+= 30 g Butter schmelzen, 30 g Mehl kurz mitrösten. Einen halben Liter kalte Milch oder Brühe nach und nach einrühren und fünf Minuten köcheln. Bei Klumpen hilft ein Sieb oder der Pürierstab.
+> -
+# Tipp
+
+1769 Wie mache ich eine Bratensoße?
+~ bratensoße | soße ohne braten | dunkle soße | soße zum braten | bratensoße binden
+= Zwiebel, Möhre und Sellerie kräftig rösten, Tomatenmark kurz mitrösten. Mit Rotwein ablöschen, Brühe dazu, 30 Minuten köcheln und durchsieben. Mit kalter Butter oder etwas Stärke binden.
+> -
+# Tipp
+
+1770 Wie mache ich Pesto?
+~ pesto rezept | basilikumpesto | pesto selber machen | pesto ohne pinienkerne | bärlauchpesto | wie lange hält pesto
+= 50 g Basilikum, 30 g Pinienkerne, 50 g Parmesan, eine Knoblauchzehe und 100 ml Olivenöl kurz mixen. Mit Öl bedeckt hält es im Kühlschrank etwa eine Woche. Sonnenblumenkerne gehen auch.
+> -
+# Tipp
+
+1771 Wie mache ich Mayonnaise?
+~ mayonnaise selber machen | mayo | mayonnaise ohne ei | mayonnaise gerinnt | aioli selber machen
+= 1 sehr frisches Ei, 1 Teelöffel Senf, etwas Zitrone und 200 ml Öl in einen hohen Becher. Pürierstab ganz unten ansetzen und langsam hochziehen. Am selben Tag essen, für Schwangere lieber ohne rohes Ei.
+> -
+# Tipp
+
+1772 Wie mache ich Kräuterbutter?
+~ kräuterbutter rezept | knoblauchbutter | kräuterbutter zum grillen | kräuterbutter einfrieren
+= 250 g weiche Butter mit gehackten Kräutern, einer Knoblauchzehe, Salz und einem Spritzer Zitrone verrühren. In Folie zur Rolle formen und kühlen. Im Gefrierfach hält sie etwa drei Monate.
+> -
+# Tipp
+
+1773 Wie mache ich Krautsalat?
+~ krautsalat rezept | coleslaw | weißkohlsalat | kohlsalat
+= 1 kleinen Weißkohl fein hobeln, mit 1 Teelöffel Salz kräftig kneten und 30 Minuten ziehen lassen. Mit Essig, Öl, etwas Zucker und Kümmel mischen. Am nächsten Tag schmeckt er noch besser.
+> -
+# Tipp
+
+1774 Wie mache ich eine Kürbissuppe?
+~ kürbissuppe rezept | hokkaido suppe | kürbiscremesuppe | kürbissuppe mit kokosmilch
+= 1 Hokkaido samt Schale würfeln, mit Zwiebel und Ingwer anbraten. Mit 1 Liter Brühe 20 Minuten kochen und pürieren. Mit Kokosmilch oder Sahne, Salz und etwas Zitrone abschmecken.
+> -
+# Tipp
+
+1775 Wie mache ich eine Zwiebelsuppe?
+~ zwiebelsuppe rezept | französische zwiebelsuppe | zwiebelsuppe überbacken
+= 1 kg Zwiebeln in Ringen 30 Minuten langsam in Butter bräunen. Mit Weißwein ablöschen, 1 Liter Brühe dazu, 20 Minuten köcheln. Brot und Käse darauf und kurz überbacken.
+> -
+# Tipp
+
+1776 Wie mache ich Shakshuka?
+~ shakshuka rezept | eier in tomatensoße | schakschuka
+= Zwiebel, Paprika und Knoblauch anbraten, eine Dose Tomaten, Kreuzkümmel und Paprikapulver dazu, zehn Minuten köcheln. Mulden machen, vier Eier hinein und zugedeckt sechs Minuten stocken lassen.
+> -
+# Tipp
+
+1777 Wie mache ich French Toast?
+~ french toast | arme ritter | arme ritter rezept | altes toast verwerten
+= 2 Eier mit 150 ml Milch, etwas Zucker und Zimt verquirlen. Vier Scheiben Toast oder altes Brot darin wenden. In Butter auf jeder Seite etwa drei Minuten goldbraun braten.
+> -
+# Tipp
+
+1778 Wie mache ich Knoblauchbrot?
+~ knoblauchbrot rezept | knoblauchbaguette | kräuterbaguette | baguette zum grillen
+= Baguette einschneiden, weiche Butter mit Knoblauch, Petersilie und Salz verrühren und in die Schlitze streichen. In Alufolie bei 200 Grad 10 Minuten backen, dann offen fünf Minuten knusprig werden lassen.
+> -
+# Tipp
+
+1779 Wie mache ich Bruschetta?
+~ bruschetta rezept | tomatenbrot italienisch | italienische vorspeise
+= Tomaten fein würfeln, mit Basilikum, Olivenöl und Salz mischen. Ciabatta rösten, mit einer Knoblauchzehe abreiben und die Tomaten erst kurz vor dem Essen darauf geben, sonst wird es weich.
+> -
+# Tipp
+
+1780 Wie backe ich Brötchen selbst?
+~ brötchen backen | brötchen selber machen | sonntagsbrötchen | schnelle brötchen | quarkbrötchen
+= 500 g Mehl, 1 Päckchen Trockenhefe, 300 ml lauwarmes Wasser und 2 Teelöffel Salz verkneten, eine Stunde gehen lassen. Formen, 20 Minuten ruhen, bei 220 Grad etwa 18 Minuten backen, dazu Wasser in den Ofen.
+> -
+# Tipp
+
+1781 Wie mache ich Stockbrot?
+~ stockbrot | stockbrotteig | stockbrot rezept | lagerfeuer brot
+= 500 g Mehl, 1 Päckchen Trockenhefe, 300 ml lauwarmes Wasser, 1 Teelöffel Salz und etwas Öl verkneten, eine Stunde gehen lassen. Dünn um den Stock wickeln und über der Glut drehen, nicht in der Flamme.
+> -
+# Tipp
+
+1782 Wie koche ich für viele Leute?
+~ kochen für 20 personen | essen für viele gäste | partyessen | was kochen für 10 personen | buffet ideen | fingerfood ideen
+= Nimm etwas aus einem großen Topf: Chili, Gulasch, Curry oder Lasagne vom Blech. Das meiste geht am Tag vorher. Rechne 300 bis 400 g pro Person und hab etwas ohne Fleisch dabei.
+> Einkaufen für das Essen | l2
+# Tipp
+
+1783 Was koche ich, wenn es schnell gehen muss?
+~ schnelles essen | essen in 10 minuten | schnelle gerichte | was essen wenn nichts da ist | einfache gerichte
+= Spaghetti mit Knoblauch und Öl, Rührei mit Brot, Wraps, gebratener Reis oder Nudeln mit Pesto. Alles in etwa 15 Minuten fertig. Halte dafür immer Nudeln, Eier und Tiefkühlgemüse da.
+> -
+# Tipp
+
+1784 Was koche ich ohne Fleisch?
+~ vegetarische gerichte | vegetarisch kochen | essen ohne fleisch | vegane gerichte | vegetarisches abendessen
+= Zum Beispiel Linsencurry, Gemüselasagne, Shakshuka, Risotto, Käsespätzle oder Ofengemüse mit Feta. Satt machen dich Linsen, Bohnen, Eier, Tofu und Nüsse.
+> -
+# Tipp
+
+1785 Was koche ich für Kinder?
+~ essen für kinder | kindergerichte | was essen kinder gern | mittagessen für kinder | gesundes essen für kinder
+= Fast immer gut: Nudeln mit Tomatensoße, Pfannkuchen, Kartoffelpüree, Fischstäbchen selbst gemacht oder Mini-Pizza. Reib Möhre oder Zucchini in die Soße und lass sie mithelfen.
+> -
+# Tipp
+
+1786 Was koche ich an Ostern?
+~ osteressen | ostern menü | osterlamm | lammbraten | was isst man an ostern | osterbrunch
+= Klassisch ist Lammkeule mit grünen Bohnen und Kartoffeln. Bei 180 Grad braucht sie etwa 25 Minuten pro 500 g und dann etwas Ruhe. Zum Brunch passen Hefezopf, Eier und Lachs.
+> -
+# Tipp
+
+1787 Wie färbe ich Ostereier?
+~ ostereier färben | eier färben | ostereier natürlich färben | eier mit zwiebelschalen färben
+= Eier zehn Minuten hart kochen und warm in die Farbe legen, ein Schuss Essig macht sie kräftiger. Natürlich geht es mit Zwiebelschalen für Braun, Rotkohl für Blau und Kurkuma für Gelb. Mit Öl glänzen sie.
+> Ostereier färben | l2
+# Tipp
+
+1788 Wie grille ich richtig?
+~ grillen tipps | holzkohle anzünden | grill anzünden | wann ist die kohle fertig | würstchen grillen | grillen anfänger
+= Kohle anzünden und warten, bis sie weiß-grau ist, etwa 30 Minuten. Erst dann auflegen. Gemüse und Geflügel an den Rand, nie Spiritus nachgießen. Geflügel und Hack immer ganz durchgaren.
+> -
+# Tipp
+
+1789 Wie benutze ich eine Heißluftfritteuse?
+~ heißluftfritteuse | airfryer | airfryer temperatur | heißluftfritteuse pommes wie lange | was kann man in der heißluftfritteuse machen
+= Meist 180 bis 200 Grad und etwa ein Fünftel kürzer als im Backofen. Leg nicht zu viel auf einmal hinein und schüttle nach der Hälfte. Gut werden Pommes, Hähnchen, Gemüse und Brötchen.
+> -
+# Tipp
+
+1790 Wie lange braucht ein Hähnchen im Ofen?
+~ brathähnchen | ganzes hähnchen im ofen | hähnchen ofen wie lange | grillhähnchen | hähnchenschenkel im ofen
+= Ein ganzes mit 1,2 Kilo etwa 70 Minuten bei 180 Grad Umluft, Schenkel etwa 45 Minuten. Fertig ist es, wenn klarer Saft austritt oder innen 75 Grad sind. Mit Öl, Salz und Paprika einreiben.
+> -
+# Tipp
+
+1791 Wie lange braucht Lachs im Ofen?
+~ lachs im ofen | lachsfilet ofen | lachs wie lange braten
+= Bei 180 Grad etwa 12 bis 15 Minuten, je nach Dicke. In der Pfanne vier Minuten auf der Haut, dann zwei auf der anderen Seite. Fertig ist er, wenn er sich leicht zerteilen lässt.
+> -
+# Tipp
+
+1792 Wie mache ich Ofengemüse?
+~ ofengemüse | gemüse im ofen | gemüse backen wie lange | ofengemüse rezept | blechgemüse
+= Gemüse in gleich große Stücke schneiden, mit Öl, Salz und Rosmarin mischen. Bei 200 Grad etwa 30 Minuten backen, Kartoffeln und Möhren zehn Minuten früher hinein. Feta darüber passt gut.
+> -
+# Tipp
+
+1793 Was trinkt man zu welchem Essen?
+~ welcher wein zu fisch | welcher wein zu fleisch | welcher wein passt | weißwein oder rotwein | wein temperatur
+= Zu Fisch und Geflügel passt Weißwein, zu dunklem Fleisch und Käse Rotwein, zu Scharfem Bier oder ein süßlicher Weißwein. Weiß trinkt man bei etwa 8 bis 12 Grad, Rot bei 16 bis 18.
+> -
+# Tipp
+
+1794 Wie deckt man einen Tisch?
+~ tisch decken | besteck richtig legen | welche seite gabel | wo liegt das messer | wie faltet man servietten | welches besteck zuerst
+= Gabel links, Messer rechts mit der Schneide zum Teller, Löffel rechts daneben. Gläser stehen oben rechts. Gegessen wird mit dem Besteck von außen nach innen.
+> -
+# Tipp
+
+1795 Wie esse ich gesund?
+~ gesund ernähren | was ist gesund | gesunde snacks | wie ernähre ich mich gesund
+= Viel Gemüse, Obst, Vollkorn und Hülsenfrüchte, dazu Nüsse und gutes Öl. Wenig Zucker, Salz, Wurst und Fertiges. Trink Wasser und iss langsam. Es muss nicht jeden Tag perfekt sein.
+> Obst und Gemüse einkaufen | d7
 # Tipp
