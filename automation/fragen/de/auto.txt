@@ -615,3 +615,57 @@
 = Mach ein Foto vom Parkdeck oder Straßenschild. In Google Maps kannst du auf deinen Standort tippen und den Parkplatz speichern.
 > Parkschein läuft ab | i0
 # Tipp
+
+3374 Wie viel Alkohol darf man am Steuer haben?
+~ wie viel promille | darf ich nach einem bier fahren | alkohol fahranfänger
+= Weniger als 0,5 Promille, in der Probezeit und unter 21 gar nichts. Schon ab 0,3 droht bei Fahrfehlern oder Unfall eine Strafe. Am sichersten ist: Wer fährt, trinkt nicht.
+> -
+# Straßenverkehrsgesetz | https://www.gesetze-im-internet.de/stvg/__24a.html | DE
+
+3375 Darf ich mit Flip-Flops oder barfuß Auto fahren?
+~ flip flops auto | barfuß auto fahren | schuhe beim autofahren | mit high heels fahren | sandalen auto
+= Ein direktes Verbot gibt es für private Fahrten nicht. Bei einem Unfall kannst du aber eine Mitschuld bekommen. Leg dir ein festes Paar Schuhe ins Auto.
+> Schuhe ins Auto legen | i1
+# bussgeldkatalog.org | https://www.bussgeldkatalog.org/barfuss-autofahren/ | DE
+
+3376 Was tun, wenn der Motor zu heiß wird?
+~ motor überhitzt | kühlwasser temperatur rot | auto dampft | kühlmittel nachfüllen
+= Heizung voll aufdrehen, sicher anhalten und Motor abstellen. Öffne den Kühlwasserdeckel nie, solange er heiß ist, es spritzt heraus. Nach dem Abkühlen nachfüllen oder den Pannendienst rufen.
+> Werkstatt anrufen | i0
+# Tipp
+
+3377 Brauche ich einen Fahrradhelm?
+~ helmpflicht | fahrradhelm | fahrrad ohne helm | kinder helm fahrrad | helm e-bike
+= Pflicht ist er in Deutschland für Fahrrad und normales E-Bike nicht, er schützt aber gut vor Kopfverletzungen. Beim schnellen S-Pedelec bis 45 km/h musst du einen tragen.
+> Fahrradhelm kaufen | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrradhelm | DE
+
+3378 Darf ich im Auto schlafen?
+~ im auto übernachten | im auto schlafen erlaubt | wildcampen auto | eine nacht auf dem parkplatz | wohnmobil parkplatz übernachten
+= Ja, eine Nacht auf einem erlaubten Parkplatz, um wieder fit zu werden. Tisch, Stühle und Markise bleiben drin, sonst gilt es als Camping. Nie bei laufendem Motor schlafen.
+> -
+# bussgeldkatalog.org | https://www.bussgeldkatalog.org/im-auto-schlafen/ | DE
+
+3379 Brauche ich eine Umweltplakette?
+~ umweltplakette | grüne plakette | umweltzone | wo bekomme ich die umweltplakette | in die umweltzone fahren
+= Ja, für die Umweltzone in vielen großen Städten, meist die grüne. Du bekommst sie bei der Zulassungsstelle, beim TÜV oder in der Werkstatt für wenige Euro.
+> Umweltplakette kaufen | i2
+# Wikipedia | https://de.wikipedia.org/wiki/Umweltzone | DE
+
+3380 Brauche ich für Österreich eine Vignette?
+~ vignette österreich | maut österreich | autobahn österreich gebühr | pickerl | digitale vignette
+= Ja, für Autobahnen und Schnellstraßen: für einen Tag, zehn Tage, zwei Monate oder ein Jahr. Es gibt nur noch die digitale. Manche Tunnel und Pässe wie der Brenner kosten extra.
+> Vignette kaufen | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/
+
+3381 Brauche ich für die Schweiz eine Vignette?
+~ vignette schweiz | maut schweiz | autobahn schweiz gebühr | schweizer vignette preis | vignette 40 franken
+= Ja, für die Autobahn. Es gibt nur die Jahresvignette für 40 Franken, als Kleber oder digital. Sie gilt vom 1. Dezember des Vorjahres bis zum 31. Januar des Folgejahres.
+> Vignette kaufen | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/schweiz/
+
+3382 Was gilt in einer Tempo-30-Zone?
+~ tempo 30 | tempo 30 zone | spielstraße geschwindigkeit | verkehrsberuhigter bereich | zone 30 vorfahrt
+= Höchstens 30, bis das Schild die Zone aufhebt, und es gilt rechts vor links. In der Spielstraße (blaues Schild) fährst du nur Schrittgeschwindigkeit.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__45.html | DE
