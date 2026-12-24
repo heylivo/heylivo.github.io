@@ -1641,3 +1641,327 @@
 = Taze köpüğü hemen asetonla sil, sertleşen yalnızca kazınır. Tutkal ılık su ve deterjanla çıkar. Silikonu maket bıçağıyla kes ve çek.
 > -
 # Tipp
+
+3020 Mobilya nasıl boyanır?
+~ eski dolap boyama | şifonyer rengini değiştirme | ahşap mobilya boyama
+= Temizle, hafif zımparala, tozunu al, astar sür ve ruloyla iki ince kat boya. Katlar arasında kurut, en son vernik at.
+> -
+# Tipp
+
+3021 Ahşap nasıl zımparalanır?
+~ hangi zımpara kâğıdı | masa zımparalama | zımpara numarası ahşap
+= Hep damar yönünde: önce 80, sonra 120, en son 180 ila 240 numara. Tozu iyice al, sonra yağla ya da vernikle. Maske tak.
+> -
+# Tipp
+
+3022 Yağlı bezleri çöpe atabilir miyim?
+~ bezir yağlı bez | bez kendi kendine yandı | ahşap yağı bezi
+= Buruşturulmuş halde hayır: bezir ya da ahşap yağlı bezler kendiliğinden tutuşabilir. Dışarıda düz serip kurut ya da su dolu kapalı metal kaba koy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leinöl
+
+3023 Kaç çoklu priz birbirine takılır?
+~ çoklu prize çoklu priz | aşırı yüklü uzatma | uzatma kablosu kaç watt
+= Bir çoklu prizi başka birine asla takma. En fazla yük üstünde yazar. Çamaşır makinesi, kurutucu, ocak ve fanlı ısıtıcı doğrudan duvar prizine takılır.
+> -
+# Tipp
+
+3024 Örümcek ağı, kül ve isi ne yapmalıyım?
+~ şömine külü nereye | soba camı temizleme | duvarda is
+= Külü metal kovada iki gün soğut, sonra normal çöpe at. Soba camını nemli kâğıt ve biraz külle ov. Duvardaki isi süpürgeyle çek, silme.
+> Külü at | i2
+# Tipp
+
+3025 Nevresim nasıl yıkanır?
+~ çarşaf kaç derecede | yorgan kılıfı yıkama | yeni nevresim yıkanır mı
+= Pamuklu 60 derecede, hassas kumaş 40 derecede. Düğmeleri kapat, ters çevir ve makineyi tıkma. Yeni nevresimi kullanmadan önce yıka.
+> Nevresimleri yıka | d14
+# Tipp
+
+3026 Ciltten veya fayanstan saç boyası nasıl çıkar?
+~ alnımda saç boyası | banyoda boya lekesi | elde saç boyası
+= Ciltte hemen su ve sabun, sonra biraz yağ ya da makyaj temizleyici. Fayansta diş macunu veya alkol. Bir dahaki sefere saç çizgisine vazelin sür.
+> -
+# Tipp
+
+3027 Saçımı evde nasıl boyarım?
+~ evde saç boyama | dip boyası | kendi saçını boyama
+= İki gün önce cildinin küçük bir yerinde dene. Eldiven tak, kuru saçta diplerden başla ve kutudaki süreye uy, aşma. Yanarsa hemen yıka.
+> Dip boyası yap | m1
+# Tipp
+
+3028 Kendi kâkülümü nasıl keserim?
+~ kâkül uzadı | perçem kısaltma | evde kâkül kesme
+= Saç kuru olsun, az al ve makası dik tut. Bir fazla kesmektense beş küçük kesik daha iyi. Islak saç daha uzun görünür.
+> Kâkülü kısalt | m1
+# Tipp
+
+3029 Saç ne sıklıkla yıkanmalı?
+~ her gün saç yıkama | yağlı saç kaç günde | haftada kaç kez saç
+= Genelde haftada iki üç kez yeter. Yağlı saç yumuşak şampuanla daha sık. Yalnızca saç derisini köpürt, köpük uçları da temizler.
+> Saçını yıka | d3
+# Tipp
+
+3030 Kıvırcık saça nasıl bakılır?
+~ bukle bakımı | kıvırcık saç tarama | kabaran bukleler
+= Yalnızca ıslakken bol kremle, parmakla ya da geniş tarakla aç. Ovma, tişörtle sık ve havada ya da difüzörle kurut.
+> -
+# Tipp
+
+3031 Sakala nasıl bakılır?
+~ sakal bakımı | sakal yağı | sakal düzeltme
+= Haftada iki üç kez yumuşak şampuanla yıka, iyice kurut, biraz sakal yağı sür ve tara. Kuruyken düzelt, boyun çizgisi âdemelmasının iki parmak üstünde.
+> Sakalı düzelt | d7
+# Tipp
+
+3032 Oje nasıl düzgün sürülür?
+~ çizgisiz oje | oje taşıyor | oje çabuk kurutma
+= Yağı sil, alt kat sür, sonra üç hamle: orta, sol, sağ. İki ince kat bir kalın kattan iyi durur. İki dakika sonra soğuk su kurutmaya yardımcı olur.
+> -
+# Tipp
+
+3033 Hangi parfüm uzun süre kalır?
+~ parfüm kalıcılığı | eau de parfum mu toilette mi | parfüm kaç yıl dayanır
+= Eau de parfum, eau de toilette'ten uzun kalır. Bilek ve boyun gibi sıcak yerlere sık, ovma. Karanlık ve serinde bir şişe yaklaşık üç yıl dayanır.
+> -
+# Tipp
+
+3034 Hangi renkler uyumlu?
+~ renk uyumu | mavi ile ne gider | kıyafet renkleri
+= Sakin bir ana renk, ikinci bir renk ve az miktarda canlı bir renk: yaklaşık yüzde 60, 30 ve 10. Mavi; beyaz, bej ve turuncuyla, gri neredeyse her şeyle uyar.
+> -
+# Tipp
+
+3035 Hangi duvar rengi odayı büyük gösterir?
+~ küçük oda boyama | odayı geniş göstermek | açık renk küçük ev
+= Açık, soğuk renkler ve beyaz tavan. Pencerenin karşısına büyük ayna daha çok ışık verir. Yere kadar uzun perdeler odayı yüksek gösterir.
+> -
+# Tipp
+
+3036 Odayı nasıl sıcak ve rahat yaparım?
+~ sıcacık dekorasyon | sıcak ışık | şirin oturma odası
+= Tavanda tek güçlü ışık yerine birkaç küçük sıcak lamba, yastıklar, halı, bitkiler ve gruplanmış resimler. Sıcak beyaz 2.700 kelvin demektir.
+> -
+# Tipp
+
+3037 Yılbaşı veya Noel için ev nasıl süslenir?
+~ yılbaşı süsleri | portakal dilimi kurutma | Noel süsleme fikirleri
+= Çam dalları, mumlar, portakal dilimleri ve ışıklar yeter. Dilimleri fırında 80 derecede yaklaşık üç saat kurut. Mumları asla yalnız yanar bırakma.
+> Süsleri çıkar | y11-28
+# Tipp
+
+3038 Noel süsleri ne zaman kaldırılır?
+~ çam ağacı ne zaman toplanır | süs ışıkları ne zamana kadar | yılbaşı süslerini kaldırma
+= Avrupa'da birçok kişi 6 Ocak'tan sonra toplar, geleneğe göre 2 Şubat'a kadar kalabilir. Kutuların üstünü yaz, seneye daha hızlı olur.
+> Süsleri kaldır | y01-07
+# Wikipedia | https://de.wikipedia.org/wiki/Mariä_Lichtmess
+
+3039 İyi bir ustayı nasıl bulurum?
+~ güvenilir tesisatçı | teklif karşılaştırma | tamirci arama
+= Komşulara sor, iki üç yazılı teklif al ve yol ile saat ücretini sor. Her şeyi önceden ödeme, iş bitince faturayla öde.
+> Teklif al | i7
+# Tipp
+
+3042 Ev teslim tutanağına ne yazılır?
+~ daire teslimi | anahtar teslimi | kiralık ev teslim tutanağı
+= Her odanın durumu, tüm kusurlar, sayaç değerleri, anahtar sayısı, tarih ve imzalar. Fotoğraf çek ve bir tanık götür.
+> Sayaçları not et | i0
+# Tipp
+
+3454 Evdeki farelere ne iyi gelir?
+~ mutfakta fare | fare yakalama | fare pisliği
+= Yiyeceği kutuda tut, delikleri çelik yünüyle kapat, duvar boyunca fındık ezmeli kapan kur. Pisliği eldivenle nemli bezle sil, süpürgeyle çekme. Çoksa ilaçlama firması çağır.
+> Kapanları kontrol et | d1
+# Tipp
+
+3455 Güvelere ne iyi gelir?
+~ mutfak güvesi | güve deliği
+= Mutfak güvesi: bulaşan her şeyi at, dolabı sil, erzağı kavanoza koy. Elbise güvesi: yünü bir hafta dondur ya da dayanıyorsa 60 derecede yıka. İkisine de asalak yaban arıları yarar.
+> Erzağı kontrol et | i14
+# Tipp
+
+3456 Hamam böceğine ne iyi gelir?
+~ mutfakta hamam böceği | evde hamam böceği | hamam böceği istilası
+= Yazın pencere yanında görülen tek böcek zararsız bir orman türü olabilir. Birkaç tane ya da gece mutfakta görürsen ilaçlama firmasını ara ve ev sahibine haber ver.
+> İlaçlama firmasını ara | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Bernstein-Waldschabe
+
+3457 Gardırobumu nasıl düzenlerim?
+~ çok fazla kıyafet | giysi ayıklama | dolap düzeni
+= Her şeyi çıkar, üç yığın yap: kalsın, verilsin, kararsız. Bir yıldır giymediğin gidebilir. Sonra türe ve renge göre as, sevdiklerin göz hizasında.
+> Gardırobu ayıkla | m6
+# Tipp
+
+3522 Yumuşatıcı gerekli mi?
+~ havluda yumuşatıcı | yumuşatıcı yerine ne | yumuşatıcı kullanmalı mıyım
+= Hayır. Havlular daha az su çeker, spor giysiler zarar görür. İyice silkeleyince, rüzgârda ya da kısa süre kurutucuda yumuşarlar.
+> -
+# Tipp
+
+3523 Bulaşık makinesi iyi yıkamıyor, ne yapmalıyım?
+~ bulaşık makinesi filtresi
+= Filtreyi temizle, fıskiyeleri kürdanla aç, tuz ve parlatıcı ekle, tabakları iç içe koyma. Ayda bir boş olarak en yüksek ısıda makine temizleyiciyle çalıştır.
+> Bulaşık makinesini temizle | m1
+# Tipp
+
+3525 Pizza kutusu hangi çöpe atılır?
+~ yağlı karton geri dönüşüm | pizza kartonu | fiş kâğıda atılır mı
+= Temizse kâğıda, çok yağlı ya da peynirliyse normal çöpe. Kullanılmış mendil, yağlı kâğıt havlu ve çoğu kasa fişi de normal çöpe gider.
+> -
+# Tipp
+
+3526 Fayansa nasıl delik açılır?
+~ fayans delme | fayans çatlıyor | fayans matkap ucu
+= Kâğıt bant yapıştır, yeri işaretle ve fayans ucuyla darbesiz, yavaşça del. Fayansı geçince beton ucuna geç. En iyisi derz arasıdır, boru üstünü asla delme.
+> -
+# Tipp
+
+3529 Lamba nasıl bağlanır?
+~ lamba kabloları | tavan lambası bağlantısı | faz ve nötr
+= Emin değilsen elektrikçiye yaptır. Sigortayı mutlaka kapat ve kontrol kalemiyle bak. Mavi maviye, sarı yeşil topraktır. Fişli lamba değiştirmek risksizdir.
+> Elektrikçiyi ara | i1
+# Tipp
+
+3530 Evdeki sigara kokusuna ne iyi gelir?
+~ duman kokusu giderme | duvarda nikotin
+= Uzun süre havalandır, perde ve battaniyeleri yıka, düz yüzeyleri sirkeli suyla sil, kâselere kahve ya da karbonat koy. Duvarda çoğu zaman yalnızca yalıtım boyası işe yarar.
+> -
+# Tipp
+
+3531 Toza karşı ne yapılır?
+~ tozlu ev | toz çabuk geliyor | toz alma
+= Kuru değil nemli bezle, yukarıdan aşağıya sil, en son süpür. Nevresimi sık yıka, kumaşları azalt, açık rafları kapat. Yüzde 40 ila 60 nemde daha az uçar.
+> Toz al | d7
+# Tipp
+
+3532 Isı pompası nedir?
+~ ısı pompası nasıl çalışır | ısı pompası ile ısınma | ısı pompası elektrik tüketimi
+= Havadan, topraktan ya da sudan ısı alan bir ısıtma; tersine çalışan buzdolabı gibi. Bir kilovatsaat elektrikten yaklaşık üç dört kilovatsaat ısı yapar.
+> Enerji danışmanlığı al | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Wärmepumpe
+
+3533 Güneş paneli sistemi nedir?
+~ çatıda güneş paneli | güneş enerjisi kârlı mı | kendi elektriğim
+= Çatıdaki hücreler ışığı elektriğe çevirir. En çok, çoğunu kendin kullanırsan kazandırır. Üç teklif al ve çatıyı kontrol ettir.
+> Güneş paneli teklifi al | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Photovoltaikanlage
+
+3534 Akıllı ev nedir?
+~ smart home | telefonla ışık kontrolü | ev otomasyonu
+= Işık, ısıtma ya da panjur gibi telefonla veya sesle yönettiğin cihazlar. Tek sistemle başla, güncellemelere ve güçlü şifrelere dikkat et.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smart_Home
+
+3535 Alet çantasında neler olmalı?
+~ temel aletler | ilk alet çantası | evde hangi aletler
+= Çekiç, iki boy tornavida, pense, alyan anahtarı, su terazisi, metre, maket bıçağı, bant, vidalı dübel ve akülü tornavida. Gerisini ödünç alabilirsin.
+> -
+# Tipp
+
+3536 Kiralık ev nasıl bulunur?
+~ daire arama | ev kiralama ipuçları | ev bulmak
+= Birkaç sitede bildirim aç, hızlı ve kişisel yaz, tanıdıklarına haber ver. Maaş bordrosu ve göstermek için kimliğin hazır olsun. Evi görmeden asla para ödeme.
+> Yeni ilanlara bak | d1
+# Tipp
+
+3537 Ev gezerken nelere bakmalıyım?
+~ ev görmeye gitmek | ev sahibine sorular | kiralık ev kontrol listesi
+= Köşelerde küf, pencereler, su basıncı, telefon çekimi, gürültü ve bodrum. Aidatı, ısıtmayı ve enerji belgesini sor. Fotoğraf çek ve mümkünse bir kez akşam uğra.
+> Ev gezmeye hazırlan | l1
+# Tipp
+
+3539 Kardan adam nasıl yapılır?
+~ çocuklarla kardan adam | kar yapışmıyor | kardan adam yapma
+= Sıfır derece civarında ıslak, yapışkan kar gerekir. Yukarı doğru küçülen üç top yuvarla, boşlukları karla doldur. Havuç, taş, dal ve eski bir şapka ekle.
+> -
+# Tipp
+
+3540 Evdeki fazlalıklardan nasıl kurtulurum?
+~ çok fazla eşya | sadeleşme | ev toplama
+= Günde yalnızca bir çekmece ya da dolap. Sor: kullanıyor muyum, seviyor muyum, yine alır mıyım? Üç kutu: kalsın, verilsin, atılsın. Kutuyu aynı gün götür.
+> Bir çekmeceyi ayıkla | d1
+# Tipp
+
+3716 Eski araba lastikleri nereye verilir?
+~ lastik atma | lastik geri dönüşümü | kullanılmış lastik
+= Lastikçi değişimde alır. Birçok atık merkezi de kabul eder. Doğaya atmak yasak ve pahalıdır.
+> Eski lastikleri teslim et | i7
+# Tipp
+
+3718 Eski bisikleti ne yapmalıyım?
+~ bisikletten kurtulma | bisiklet bağışı | bozuk bisiklet
+= Çalışıyorsa birine ver ya da bir derneğe bağışla. Hurdayı atık merkezi veya hurdacı alır. Önce kilidini çıkar.
+> Bisikleti götür | i7
+# Tipp
+
+3719 Eski kitapları ne yapmalıyım?
+~ kitap bağışı | kitaplardan kurtulma | kitap kâğıt atığı mı
+= İyi olanları kütüphaneye, okula ya da ikinci el mağazaya ver. Yıprananlar kâğıda gider, sert kapağını önce ayır.
+> Kitapları götür | i7
+# Tipp
+
+3720 Eski gözlüğümü ne yapmalıyım?
+~ gözlük bağışı | gözlük geri dönüşümü | kullanmadığım gözlük
+= Birçok gözlükçü eski gözlükleri alamayan insanlar için toplar. Kendi gözlükçüne sor.
+> Gözlüğü ver | i7
+# Tipp
+
+3891 Sigorta kutusu nerede?
+~ bir odada elektrik yok
+= Genelde koridorda, bodrumda ya da merdivende. Aşağıda duran şalteri yukarı kaldır. Hemen yine atarsa bütün fişleri çek ve elektrikçiyi ara.
+> Elektrikçiyi ara | i0
+# Tipp
+
+3893 Fayans nasıl döşenir?
+~ yere seramik döşeme | banyo fayansı | fayans yapıştırıcısı
+= Zemin temiz ve düz olsun, yapıştırıcıyı dişli malayla sür, fayansları artılarla bastır. Bir gün sonra derz yap. Banyoda önce su yalıtımı.
+> Derz yap | i1
+# Tipp
+
+3894 Ütü nasıl temizlenir?
+~ ütü yapışıyor | yanık ütü tabanı | ütüde kireç
+= Ilıkken nemli bez ve biraz karbonat macunuyla sil, asla kazıma. Kireç için kireç çözücülü su doldur, buhar ver ve temiz suyla durula.
+> Ütünün kirecini temizle | m3
+# Tipp
+
+3895 Mermer nasıl temizlenir?
+~ mermer tezgâh | mermerde leke | mermer zemin
+= Yalnızca ılık su ve taş sabunu ya da biraz nötr sabunla. Sirke, limon ve kireç çözücü onu bozar, mat leke bırakır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marmor
+
+3896 Gözlük nasıl temizlenir?
+~ kirli gözlük | gözlük camı çizmeden silme | gözlükte iz
+= Ilık suda durula, parmaklarınla bir damla bulaşık deterjanı yay, durula ve mikrofiberle kurula. Tişört ya da kâğıt havlu kullanma, çizer.
+> Gözlüğü temizle | d1
+# Tipp
+
+3897 Yastık nasıl yıkanır?
+~ yastık makinede | sararmış yastık | kuş tüyü yastık yıkama
+= Etiketi izin veriyorsa iki yastığı birlikte 60 derecede az sıvı deterjanla yıka. Sonra dolgu kabarana kadar iki tenis topuyla kurut.
+> Yastıkları yıka | m6
+# Tipp
+
+3898 Acil durum çantasında neler olmalı?
+~ tahliye çantası | afet çantası listesi
+= Önemli belgelerin kopyası, nakit, ilaç, su, iki günlük yiyecek, el feneri, pilli radyo, powerbank, ilk yardım malzemesi, sıcak giysi ve hijyen ürünleri.
+> Acil durum çantasını kontrol et | m12
+# Bundesamt für Bevölkerungsschutz | https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Notgepaeck/notgepaeck_node.html
+
+3955 Elektrik sayacı nasıl okunur?
+~ sayaç okuma | sayaç numarası | endeks bildirme
+= Sayaç numarasını ve virgülden önceki kWh değerini not et. Dijital sayaçta tüketim genelde 1.8.0'da görünür. Tarihli fotoğraf çek ve değeri şirkete bildir.
+> Sayacı oku | y12-31
+# Tipp
+
+3957 Hidrolik dengeleme nedir?
+~ petek ayarı | petekler eşit ısınmıyor | bazı odalar soğuk
+= Tesisatçı her peteğe tam gereken kadar su gidecek şekilde ayarlar. Böylece bütün odalar eşit ısınır ve enerji tasarrufu olur.
+> Tesisatçıyı ara | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Hydraulischer_Abgleich
+
+3958 Merkezi bölge ısıtması nedir?
+~ bölgesel ısıtma | kazansız ısınma | santralden ısı
+= Sıcak su bir santralden ya da çöp yakma tesisinden borularla eve gelir. Kendi kazanın gerekmez, ama genelde şirket değiştiremezsin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fernwärme

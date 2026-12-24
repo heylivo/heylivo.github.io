@@ -1641,3 +1641,327 @@
 = La espuma fresca se quita enseguida con acetona, la seca solo rascando. La cola sale con agua caliente y lavavajillas. La silicona se corta con un cúter y se arranca.
 > -
 # Tipp
+
+3020 ¿Cómo pinto muebles?
+~ repintar un mueble | cambiar el color de una cómoda | pintar un armario viejo
+= Limpia, lija un poco, quita el polvo, aplica imprimación y da dos capas finas con rodillo. Deja secar entre capas y termina con barniz transparente.
+> -
+# Tipp
+
+3021 ¿Cómo lijo bien la madera?
+~ qué lija usar para madera | lijar una mesa | grano de lija
+= Siempre en el sentido de la veta: primero grano 80, luego 120 y al final 180 a 240. Quita bien el polvo y después aceite o barniz. Usa mascarilla al lijar.
+> -
+# Tipp
+
+3022 ¿Puedo tirar trapos con aceite a la basura?
+~ trapos con aceite de linaza | un trapo se incendia solo | trapos con aceite de madera
+= Arrugados no, los trapos con aceite de linaza o de madera pueden arder solos. Déjalos secar extendidos al aire libre o mételos en un recipiente metálico cerrado con agua.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leinöl
+
+3023 ¿Cuántas regletas puedo conectar juntas?
+~ enchufar una regleta en otra | ladrón sobrecargado | alargador límite
+= Nunca conectes una regleta a otra. La carga máxima está escrita en la regleta. Lavadora, secadora, cocina y calefactor van directos a la pared.
+> -
+# Tipp
+
+3024 ¿Qué hago con telarañas, ceniza y hollín?
+~ tirar la ceniza de la chimenea | limpiar el cristal de la chimenea | hollín en la pared
+= Deja enfriar la ceniza dos días en un cubo de metal y luego al resto. Frota el cristal con papel húmedo y un poco de ceniza. El hollín de la pared se aspira, no se frota.
+> Tirar la ceniza | i2
+# Tipp
+
+3025 ¿Cómo lavo bien la ropa de cama?
+~ a qué temperatura las sábanas | lavar fundas nórdicas | sábanas nuevas lavar antes
+= Algodón a 60 grados, telas delicadas a 40. Cierra los botones, dale la vuelta y no llenes demasiado el tambor. Lava la ropa nueva antes de usarla.
+> Lavar las sábanas | d14
+# Tipp
+
+3026 ¿Cómo quito el tinte de la piel o los azulejos?
+~ tinte de pelo en la frente | manchas de tinte en el baño | tinte en las manos
+= En la piel, agua y jabón enseguida, luego un poco de aceite o desmaquillante. En azulejos, pasta de dientes o alcohol. La próxima vez ponte vaselina en el nacimiento del pelo.
+> -
+# Tipp
+
+3027 ¿Cómo me tiño el pelo en casa?
+~ teñirse sola | retocar las raíces | tinte casero
+= Dos días antes pruébalo en un trocito de piel. Ponte guantes, empieza por la raíz con el pelo seco y respeta el tiempo del envase, no más. Si quema, acláralo enseguida.
+> Retocar las raíces | m1
+# Tipp
+
+3028 ¿Cómo me corto el flequillo?
+~ recortar el flequillo | flequillo largo | cortarse el flequillo sola
+= Con el pelo seco, poca cantidad y la tijera en vertical. Mejor cinco cortes pequeños que uno de más. Mojado el pelo parece más largo.
+> Recortar el flequillo | m1
+# Tipp
+
+3029 ¿Cada cuánto hay que lavarse el pelo?
+~ lavarse el pelo a diario | pelo graso cuántas veces | frecuencia de lavado del pelo
+= Suele bastar dos o tres veces por semana. Con pelo graso, más a menudo y con champú suave. Enjabona solo el cuero cabelludo, la espuma limpia el resto.
+> Lavar el pelo | d3
+# Tipp
+
+3030 ¿Cómo cuido los rizos?
+~ pelo rizado | desenredar rizos | rizos encrespados
+= Desenrédalos solo mojados, con mucho acondicionador y los dedos o un peine ancho. No frotes, exprime con una camiseta y seca al aire o con difusor.
+> -
+# Tipp
+
+3031 ¿Cómo cuido la barba?
+~ cuidado de la barba | aceite para barba | recortar bien la barba
+= Lávala dos o tres veces por semana con champú suave, sécala bien, masajea un poco de aceite y péinala. Recórtala seca, con la línea del cuello dos dedos por encima de la nuez.
+> Recortar la barba | d7
+# Tipp
+
+3032 ¿Cómo me pinto bien las uñas?
+~ esmalte sin manchas | pintauñas a rayas | secar el esmalte rápido
+= Limpia la grasa, base y luego tres pasadas: centro, izquierda, derecha. Dos capas finas aguantan más que una gruesa. A los dos minutos el agua fría ayuda a secar.
+> -
+# Tipp
+
+3033 ¿Qué perfume dura más?
+~ que el perfume dure | eau de parfum o toilette | cuánto dura un frasco de perfume
+= El eau de parfum dura más que el eau de toilette. Pulveriza en zonas cálidas como muñecas y cuello, sin frotar. A oscuras y fresco, un frasco dura unos tres años.
+> -
+# Tipp
+
+3034 ¿Qué colores combinan?
+~ combinar colores | con qué va el azul | colores de ropa que pegan
+= Un color principal tranquilo, un segundo y un poco de uno fuerte: más o menos 60, 30 y 10 por ciento. El azul va con blanco, beige y naranja, el gris con casi todo.
+> -
+# Tipp
+
+3035 ¿Qué color de pared agranda una habitación?
+~ pintar una habitación pequeña | que el cuarto parezca más grande | colores claros piso pequeño
+= Colores claros y fríos y el techo blanco. Un espejo grande frente a la ventana da más luz. Las cortinas largas hasta el suelo hacen que parezca más alta.
+> -
+# Tipp
+
+3036 ¿Cómo hago acogedora una habitación?
+~ decorar acogedor | luz cálida | salón acogedor
+= Varias lámparas pequeñas y cálidas en vez de una fuerte en el techo, cojines, alfombra, plantas y cuadros en grupo. Blanco cálido son 2.700 kelvin.
+> -
+# Tipp
+
+3037 ¿Cómo decoro la casa en Navidad?
+~ ideas de decoración navideña | secar rodajas de naranja | adornos de Navidad
+= Bastan ramas de abeto, velas, rodajas de naranja y guirnaldas de luces. Seca las rodajas en el horno a 80 grados unas tres horas. Nunca dejes velas encendidas solas.
+> Sacar los adornos de Navidad | y11-28
+# Tipp
+
+3038 ¿Cuándo se quita la decoración de Navidad?
+~ quitar el árbol de Navidad | hasta cuándo las luces | guardar el belén
+= Muchos la quitan después de Reyes, el 6 de enero, y por tradición puede quedarse hasta la Candelaria, el 2 de febrero. Etiqueta las cajas y el año que viene irá más rápido.
+> Guardar los adornos | y01-07
+# Wikipedia | https://de.wikipedia.org/wiki/Mariä_Lichtmess
+
+3039 ¿Cómo encuentro un buen profesional para reformas?
+~ buscar fontanero de confianza | comparar presupuestos | manitas
+= Pregunta a los vecinos, pide dos o tres presupuestos por escrito y qué cuestan el desplazamiento y la hora. No pagues todo por adelantado, sino al terminar y con factura.
+> Pedir presupuestos | i7
+# Tipp
+
+3042 ¿Qué va en el acta de entrega de un piso?
+~ devolver el piso | entrega de llaves | inventario al dejar el piso
+= El estado de cada habitación, todos los daños, lecturas de contadores, número de llaves, fecha y firmas. Haz fotos y lleva un testigo.
+> Anotar los contadores | i0
+# Tipp
+
+3454 ¿Qué ayuda contra los ratones en casa?
+~ ratones en la cocina | atrapar un ratón | excrementos de ratón
+= Comida en botes, tapa agujeros con lana de acero y pon trampas junto a la pared con crema de frutos secos. Limpia los excrementos en húmedo y con guantes, no aspires. Si hay muchos, llama a control de plagas.
+> Revisar las trampas | d1
+# Tipp
+
+3455 ¿Qué ayuda contra las polillas?
+~ polillas de la ropa | agujeros de polilla
+= De la despensa: tira todo lo afectado, limpia el armario y guarda en tarros. De la ropa: congela la lana una semana o lávala a 60 grados si lo aguanta. Contra las dos sirven las avispas parásitas.
+> Revisar la despensa | i14
+# Tipp
+
+3456 ¿Qué ayuda contra las cucarachas?
+~ cucaracha en la cocina | hay cucarachas en mi piso | plaga de cucarachas
+= Una sola cerca de la ventana en verano puede ser una especie de campo inofensiva. Si ves varias, o de noche en la cocina, llama a control de plagas y avisa al casero.
+> Llamar a control de plagas | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Bernstein-Waldschabe
+
+3457 ¿Cómo ordeno mi armario?
+~ hacer limpieza del armario | organizar la ropa
+= Saca todo y haz tres montones: quedar, regalar, dudoso. Lo que no te has puesto en un año puede irse. Luego cuelga por tipo y color, lo favorito a la altura de los ojos.
+> Hacer limpieza del armario | m6
+# Tipp
+
+3522 ¿Necesito suavizante?
+~ suavizante en toallas | alternativa al suavizante | usar suavizante o no
+= No. Hace que las toallas absorban menos y daña la ropa de deporte. Quedan suaves si las sacudes fuerte, las secas al viento o un rato en la secadora.
+> -
+# Tipp
+
+3523 El lavavajillas no lava bien, ¿qué hago?
+~ platos salen sucios | lavavajillas huele mal | limpiar el filtro del lavavajillas
+= Limpia el filtro, destapa los brazos con un palillo, repón sal y abrillantador y no encajes los platos. Una vez al mes ponlo vacío a la temperatura máxima con limpiamáquinas.
+> Limpiar el lavavajillas | m1
+# Tipp
+
+3525 ¿A qué basura va una caja de pizza?
+~ cartón con grasa | reciclar tickets
+= Limpia, al papel; muy grasienta o con queso, a la basura normal. Pañuelos usados, papel de cocina con grasa y la mayoría de tickets también van a la basura normal.
+> -
+# Tipp
+
+3526 ¿Cómo hago un agujero en un azulejo?
+~ taladrar azulejos | el azulejo se rompe al taladrar | broca para azulejos
+= Pega cinta de carrocero, marca el punto y taladra despacio con broca para azulejo y sin percutor. Al pasar el azulejo, cambia a la broca de pared. Mejor en la junta y nunca sobre tuberías.
+> -
+# Tipp
+
+3529 ¿Cómo conecto una lámpara?
+~ cables de la lámpara | conectar un plafón | fase y neutro
+= Si dudas, que lo haga un electricista. Quita siempre el automático y compruébalo con un tester. Azul con azul, el verde y amarillo es la tierra. Cambiar una lámpara con enchufe no tiene riesgo.
+> Llamar al electricista | i1
+# Tipp
+
+3530 ¿Qué ayuda contra el olor a tabaco en casa?
+~ el piso huele a humo | quitar olor a cigarrillo | nicotina en las paredes
+= Ventila mucho rato, lava cortinas y mantas, limpia lo liso con agua y vinagre y pon cuencos con café o bicarbonato. En las paredes a menudo solo sirve una pintura aislante.
+> -
+# Tipp
+
+3531 ¿Qué ayuda contra el polvo?
+~ mucho polvo en casa | el polvo vuelve enseguida | quitar bien el polvo
+= Limpia en húmedo, no en seco, de arriba abajo, y aspira al final. Lava a menudo la ropa de cama, ten menos textiles y cierra estanterías. Con 40 a 60 por ciento de humedad vuela menos.
+> Quitar el polvo | d7
+# Tipp
+
+3532 ¿Qué es una bomba de calor?
+~ cómo funciona la bomba de calor | calefacción con bomba de calor | aerotermia
+= Una calefacción que saca calor del aire, la tierra o el agua, como una nevera al revés. De un kilovatio hora de luz saca unos tres a cuatro de calor.
+> Pedir asesoría energética | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Wärmepumpe
+
+3533 ¿Qué es una instalación fotovoltaica?
+~ placas solares en el tejado | merecen la pena las placas | producir mi propia luz
+= Células solares en el tejado convierten la luz en electricidad. Compensa más si usas mucha tú mismo. Pide tres presupuestos y haz revisar el tejado.
+> Pedir presupuestos solares | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Photovoltaikanlage
+
+3534 ¿Qué es una casa inteligente?
+~ domótica | controlar luces con el móvil | smart home
+= Aparatos de casa que controlas con el móvil o la voz, como luz, calefacción o persianas. Empieza con un solo sistema y cuida las actualizaciones y contraseñas seguras.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smart_Home
+
+3535 ¿Qué debe tener una caja de herramientas?
+~ herramientas básicas | primera caja de herramientas | qué herramientas necesito
+= Martillo, destornilladores de dos tamaños, alicates, llaves Allen, nivel, metro, cúter, cinta, tacos con tornillos y un atornillador a batería. Lo demás se puede pedir prestado.
+> -
+# Tipp
+
+3536 ¿Cómo encuentro piso?
+~ buscar piso de alquiler | consejos para alquilar | encontrar apartamento
+= Pon alertas en varios portales, contesta rápido y de forma personal y díselo a todos tus conocidos. Ten listos nóminas, contrato y DNI para enseñar. Nunca pagues antes de ver el piso.
+> Mirar pisos nuevos | d1
+# Tipp
+
+3537 ¿En qué me fijo al visitar un piso?
+~ visita de un piso | preguntas al casero | qué mirar en un piso
+= Mira si hay moho en las esquinas, ventanas, presión del agua, cobertura, ruido y trastero. Pregunta por gastos, calefacción y certificado energético. Haz fotos y, si puedes, vuelve una vez por la noche.
+> Preparar la visita | l1
+# Tipp
+
+3539 ¿Cómo hago un muñeco de nieve?
+~ muñeco de nieve con niños | la nieve no se pega | construir un muñeco
+= Necesitas nieve húmeda y pegajosa, a unos cero grados. Haz rodar tres bolas, más pequeñas hacia arriba, y rellena los huecos. Añade zanahoria, piedras, ramas y un sombrero viejo.
+> -
+# Tipp
+
+3540 ¿Cómo hago limpieza de trastos?
+~ deshacerse de cosas | tengo demasiadas cosas | ordenar la casa
+= Solo un cajón o un armario al día. Pregúntate: ¿lo uso, me encanta, lo compraría otra vez? Tres cajas: quedar, regalar, tirar. Llévate la caja el mismo día.
+> Vaciar un cajón | d1
+# Tipp
+
+3716 ¿Dónde llevo neumáticos viejos?
+~ tirar neumáticos | reciclar ruedas | ruedas usadas
+= El taller se los queda al cambiarlos, a veces por unos euros. Muchos puntos limpios también los aceptan. Tirarlos al campo está prohibido y sale caro.
+> Entregar neumáticos | i7
+# Tipp
+
+3718 ¿Qué hago con mi bicicleta vieja?
+~ deshacerse de una bici | donar bicicleta | bici rota
+= Si aún rueda, regálala o dónala a un taller solidario. La chatarra va al punto limpio, casi siempre gratis. Quita antes el candado.
+> Llevar la bici | i7
+# Tipp
+
+3719 ¿Qué hago con libros viejos?
+~ donar libros | deshacerse de libros | tirar libros al papel
+= Deja los buenos en una estantería pública o dalos a una tienda solidaria o a un rastro. Los rotos van al papel, quitando antes la tapa dura.
+> Llevar los libros | i7
+# Tipp
+
+3720 ¿Qué hago con mis gafas viejas?
+~ donar gafas | reciclar gafas | gafas que ya no uso
+= Muchas ópticas recogen gafas viejas para personas que no pueden pagarlas. Pregunta en tu óptica.
+> Entregar las gafas | i7
+# Tipp
+
+3891 ¿Cómo encuentro el cuadro de luz?
+~ ha saltado el automático | se fue la luz en una habitación
+= Suele estar en la entrada, el sótano o la escalera. Sube el interruptor que está bajado. Si vuelve a saltar, desenchufa todo y llama al electricista.
+> Llamar al electricista | i0
+# Tipp
+
+3893 ¿Cómo pongo azulejos o baldosas?
+~ alicatar | poner baldosas en el suelo | cemento cola
+= Base limpia y lisa, extiende la cola con llana dentada y presiona las piezas con crucetas. Pon la lechada al día siguiente. En el baño, impermeabiliza antes.
+> Rellenar las juntas | i1
+# Tipp
+
+3894 ¿Cómo limpio la plancha?
+~ la plancha se pega | base de la plancha quemada | plancha con cal
+= Con la plancha tibia, paño húmedo y un poco de pasta de bicarbonato, nunca rasques. Contra la cal, llena con agua y descalcificador, echa vapor y aclara con agua limpia.
+> Descalcificar la plancha | m3
+# Tipp
+
+3895 ¿Cómo limpio el mármol?
+~ encimera de mármol | manchas en mármol | suelo de mármol
+= Solo con agua tibia y jabón para piedra o un poco de jabón neutro. Vinagre, limón y antical lo atacan y dejan manchas mates.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marmor
+
+3896 ¿Cómo limpio bien mis gafas?
+~ gafas con manchas | limpiar gafas sin rayarlas | cristales de las gafas sucios
+= Pásalas por agua tibia, reparte una gota de lavavajillas con los dedos, aclara y seca con microfibra. Nunca con camiseta ni papel de cocina, eso raya.
+> Limpiar las gafas | d1
+# Tipp
+
+3897 ¿Cómo lavo almohadas?
+~ almohada en la lavadora | lavar almohada de plumas
+= Dos almohadas juntas a 60 grados con poco detergente líquido, si la etiqueta lo permite. Luego en la secadora con dos pelotas de tenis hasta que el relleno quede suelto.
+> Lavar las almohadas | m6
+# Tipp
+
+3898 ¿Qué va en una mochila de emergencia?
+~ mochila de evacuación | preparar mochila emergencia
+= Documentos en copia, dinero en efectivo, medicinas, agua, comida para dos días, linterna, radio a pilas, batería externa, botiquín, ropa de abrigo e higiene.
+> Revisar la mochila de emergencia | m12
+# Bundesamt für Bevölkerungsschutz | https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Notgepaeck/notgepaeck_node.html
+
+3955 ¿Cómo leo el contador de la luz?
+~ número del contador | enviar la lectura
+= Anota el número del contador y la cifra antes de la coma en kWh. En los digitales el consumo suele salir en 1.8.0. Haz una foto con la fecha y manda la lectura a tu compañía.
+> Leer el contador | y12-31
+# Tipp
+
+3957 ¿Qué es el equilibrado hidráulico?
+~ equilibrar radiadores | radiadores que no calientan igual | calefacción desigual
+= El técnico ajusta que cada radiador reciba justo el agua que necesita. Así todas las habitaciones se calientan igual y ahorras energía.
+> Llamar al técnico de calefacción | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Hydraulischer_Abgleich
+
+3958 ¿Qué es la calefacción urbana?
+~ red de calor | calefacción de distrito | calefacción sin caldera
+= El agua caliente llega por tuberías desde una central o una incineradora. No necesitas caldera, pero normalmente no puedes cambiar de compañía.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fernwärme
