@@ -260,7 +260,8 @@
   }
   // Aussprache: im griechischen Satz liest die Stimme "Livo" wie "Leivo" - griechisch geschrieben ("Λίβο") klingt es
   // richtig. Nur gesprochen, am Bildschirm bleibt "Livo".
-  function sayable(text) { return LANG === "el" ? String(text).replace(/Livo/g, "Λίβο") : text; }
+  // Ebenso "ρώτα με" am Satzende: als ein Wort gelesen zieht die Stimme das "με" nicht in die Länge.
+  function sayable(text) { return LANG === "el" ? String(text).replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
   // read: "Vorlesen" - eigenes Tempo (READ_RATE), also eigene Ansage, auch im Gerät
   function cloudId(text, read) { return location.origin + "/livo-tts/" + LANG + (read ? "-read" : "") + "/" + encodeURIComponent(sayable(text)); }
   // Ansage holen - Promise auf das MP3 (Blob) oder null
