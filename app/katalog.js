@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 14; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 15; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -53,7 +53,7 @@
       fact: / (beste zeit|moglich|schlecht|verdorben|reif|verjahrt|raus|erste zahn)( |$)/, // "Wann ist Reis schlecht?" ist trotz "Wann ist" keine eigene Frist
       back: /kundig|widerruf|zuruck|umtausch|retour|ruckgabe|stornier/, // sonst antwortet notice.js
       own: /^wer .*(heute|morgen|gerade|diese woche)( |$)|^wann (heirate|arbeite|fliege|fahre|gehe|treffe|verreise) (ich|wir)( |$)|^wann (ist|sind|war|habe|hab|hatte|muss ich (zum|zur|in|nach)|kommt|(geht|fahrt|startet|fliegt|lauft|endet) (mein|meine|unser|unsere))( |$)|^wie viel\S* .*hab(e)? ich noch$|^wie alt (ist|sind|bin|war) (mein|meine|unser|unsere|ich)( |$)|^wie (viel|viele|lange|lang)( .*)? (noch )?bis (zu|zum|zur|mein|meine|meinem|meiner)( |$)/, app: /(^| )(livo|heylivo|app)( |$)/,
-      never: /^wie (wird|werde) (man|ich) \S+$|^(bis )?wann .*(^| )mein\S* .*kundig/, // "Wie wird man Arzt?"
+      never: /^tag der deutschen einheit$|^(und )?in \S+( \S+)?$|(^| )(wie spat|wie ?viel uhr|uhrzeit|zeitverschiebung|wie (ist|wird) (das|es) (wetter|warm|kalt)|regnet es (heute|morgen|in)|wie (warm|kalt) (ist|wird))( |$)|^wie (wird|werde) (man|ich) \S+$|^(bis )?wann .*(^| )mein\S* .*kundig/, // "Wie wird man Arzt?"
       asks: /^(wie|was|wann|wo|woher|wohin|warum|wieso|welche[rnms]?|wer|darf|durfen|kann|konnen|muss|mussen|soll|sollte|ist|sind|gibt|hilft|braucht|brauche) ./, // nur auf Fragen zurückfragen
       next: /^((und|oder|aber)( (was ist mit|wie ist es (mit|bei)|wie sieht es (mit|bei)|bei|fur|mit))?|was ist mit|wie ist es (mit|bei)|wie sieht es (mit|bei))( |$)|^(?=wie |wann )/ // Nachfrage: "Und bei Katzen?"
     }
@@ -314,7 +314,7 @@
     // meinen Handyvertrag kündigen?" fragt nach dem eigenen Vertrag.
     exact: function (text) {
       var l = lang(), d = data[l], s = simple(text), x = d && d.exact[s], T = x && typesOf(text, l);
-      if (!x || x.g === "heylivo" || (L[l].own.test(s) && !L[l].fact.test(s))) return null;
+      if (!x || x.g === "heylivo" || L[l].never.test(s) || (L[l].own.test(s) && !L[l].fact.test(s))) return null;
       if (s.split(" ").length < (L[l].back.test(s) ? 3 : 4)) return null; // Stichwörter suchen zuerst in den eigenen Fristen
       return T && (T.when || T.long) && L[l].mine.test(s.replace("habe ich", "")) ? null : give(x);
     },

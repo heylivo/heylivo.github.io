@@ -1043,6 +1043,8 @@
     // Rechnen (rechnen.js): "5 Meilen in Kilometer", "20 Prozent von 80", "Wie viel Reis für 6 Personen?"
     var sum = force ? rechnen(text) : null;
     if (sum) { ++askNo; speak(null, sum); return sum; }
+    var same = force ? katalog("exact", text) : null; // wörtlich eine Frage aus dem Katalog - vor Länderwissen ("Was bedeutet PS beim Auto?" ist nicht Pirmasens), Bedienung und Fristen
+    if (same) { ++askNo; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, same); return same; }
     // Nachfrage zu einer Antwort aus dem Fragenkatalog: "Und bei Katzen?", "Und wie oft?"
     var country = force ? land(text) : null; // Länderwissen (laender.js): "Hauptstadt von Spanien", "Vorwahl Griechenland"
     if (country) return country;
@@ -1058,8 +1060,6 @@
     // Fragen zu heylivo selbst (katalog.js) vor Bedienung und Kündigung: "Ist heylivo kostenlos?", "Wie kündige ich Livo Plus?"
     var about = force ? katalog("app", text) : null;
     if (about) { speak(null, about); return about; }
-    var same = force ? katalog("exact", text) : null; // wörtlich eine Frage aus dem Katalog
-    if (same) { speak(null, same); return same; }
     // Fragen zur Bedienung und "Das geht leider nicht" (help.js) zuerst: "Kann ich einen Termin ändern?"
     try { help = force && typeof livoHelp === "function" ? livoHelp(text, simple(text)) : null; } catch (e) { help = null; }
     // "Das geht leider nicht" (k "no", z. B. "Erzähl mir einen Witz"): erst in der Wissensdatenbank nach einer gelernten

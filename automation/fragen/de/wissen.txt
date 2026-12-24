@@ -299,3 +299,1341 @@
 = Sieben auf dem Feld, einer davon steht im Tor.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Handball
+
+1353 Wie viele Bundesländer hat Deutschland?
+~ bundesländer deutschland | anzahl bundesländer | wie viele bundesländer gibt es | bundesländer anzahl | wie viele länder hat die bundesrepublik
+= 16. Drei davon sind Stadtstaaten: Berlin, Hamburg und Bremen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Land_(Deutschland)
+
+1354 Wie viele Knochen hat der Mensch?
+~ anzahl knochen | wie viele knochen hat ein mensch | knochen mensch anzahl | wie viele knochen haben babys | wie viele knochen hat ein baby
+= Erwachsene haben meist etwas mehr als 200. Babys haben über 300, einige wachsen später zusammen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Skelett_des_Menschen
+
+1355 Was ist der längste Knochen im Körper?
+~ längster knochen | größter knochen im körper | oberschenkelknochen | welcher knochen ist der längste | kleinster knochen im körper
+= Der Oberschenkelknochen. Der kleinste ist der Steigbügel im Ohr.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oberschenkelknochen
+
+1356 Was ist das größte Organ des Menschen?
+~ größtes organ | welches organ ist das größte | schwerstes organ | größtes organ im körper | haut organ
+= Die Haut, sie misst bei Erwachsenen bis zu zwei Quadratmeter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haut
+
+1357 Wie viel Blut hat ein Mensch?
+~ blutmenge | wie viel liter blut hat ein mensch | wie viele liter blut | blut menge körper | liter blut im körper
+= Erwachsene haben etwa 4,5 bis 6 Liter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutvolumen
+
+1358 Welche Blutgruppen gibt es?
+~ blutgruppen | blutgruppe | welche blutgruppe ist die häufigste | häufigste blutgruppe | seltenste blutgruppe | wie viele blutgruppen gibt es
+= A, B, AB und 0, jeweils mit Rhesusfaktor positiv oder negativ. In Deutschland sind A und 0 am häufigsten, AB ist selten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/AB0-System
+
+1359 Wie viele Sekunden hat ein Tag?
+~ sekunden pro tag | wie viele minuten hat ein tag | minuten pro tag | ein tag in sekunden | tag in minuten
+= 86.400 Sekunden, das sind 1.440 Minuten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tag
+
+1360 Wann ist Schaltjahr?
+~ schaltjahr | nächstes schaltjahr | wann ist das nächste schaltjahr | war 2024 ein schaltjahr | warum gibt es schaltjahre | alle wie viele jahre ist schaltjahr | 29 februar wann
+= Alle vier Jahre, das nächste ist 2028. Dann hat der Februar 29 Tage, weil die Erde für eine Runde um die Sonne etwas länger als 365 Tage braucht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schaltjahr
+
+1361 Wie viele Zeitzonen gibt es?
+~ zeitzonen | anzahl zeitzonen | zeitzonen welt | wie viele zeitzonen hat die erde | wie viele zeitzonen hat russland
+= Grundsätzlich 24, eine je Stunde. Weil manche Länder halbe oder Viertelstunden nutzen, sind es in Wirklichkeit mehr.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeitzone
+
+1362 Wie lange braucht die Erde um die Sonne?
+~ erde um die sonne dauer | wie lange dauert eine umrundung der sonne | wie schnell ist die erde | warum hat ein jahr 365 tage | umlaufzeit erde
+= Rund 365 Tage und sechs Stunden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdbahn
+
+1363 Wie lange braucht der Mond um die Erde?
+~ mond um die erde dauer | mondumlauf | wie lange dauert ein mondzyklus | wie oft ist vollmond | vollmond abstand | wie viele tage zwischen vollmond
+= Gut 27 Tage. Von Vollmond zu Vollmond vergehen etwa 29 einhalb Tage.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mond
+
+1364 Warum gibt es Ebbe und Flut?
+~ ebbe und flut | gezeiten | wie entstehen ebbe und flut | was ist ebbe | was ist flut | wie oft ist flut | wie entstehen gezeiten
+= Vor allem der Mond zieht das Wasser an, dazu kommt die Sonne. Zwischen Hochwasser und Niedrigwasser liegen gut sechs Stunden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
+
+1365 Wie entsteht ein Regenbogen?
+~ regenbogen | regenbogen entstehung | wann sieht man einen regenbogen | farben vom regenbogen | regenbogen farben | welche farben hat der regenbogen | warum gibt es regenbogen
+= Regentropfen brechen das Sonnenlicht und zerlegen es in seine Farben, von Rot über Gelb, Grün und Blau bis Violett. Du siehst ihn, wenn die Sonne hinter dir steht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
+
+1366 Wie entsteht ein Gewitter?
+~ gewitter entstehung | warum blitzt es | warum donnert es | was ist ein blitz | wie entsteht ein blitz | wie entsteht donner | wieso donnert es
+= Warme, feuchte Luft steigt schnell auf, dabei laden sich die Wolken elektrisch auf. Der Blitz gleicht die Spannung aus, und die plötzlich erhitzte Luft dehnt sich mit einem Knall aus: Das ist der Donner.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gewitter
+
+1367 Wie entsteht Schnee?
+~ schnee entstehung | was ist schnee | warum schneit es | schneeflocke entstehung | wie entstehen schneeflocken | warum ist schnee weiß
+= In kalten Wolken gefrieren kleinste Tröpfchen an Staubteilchen zu Eiskristallen, die zu Flocken wachsen. Fast alle haben sechs Ecken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnee
+
+1368 Warum ist das Meer salzig?
+~ meer salzig | wieso ist meerwasser salzig | warum ist salz im meer | wie viel salz ist im meer | salzgehalt meer | woher kommt das salz im meer
+= Flüsse waschen seit Urzeiten Salze aus dem Gestein, im Meer verdunstet nur das Wasser, und das Salz bleibt. Im Schnitt sind es etwa 35 Gramm pro Kilo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meerwasser
+
+1369 Was ist das Besondere am Toten Meer?
+~ totes meer | warum heißt es totes meer | warum schwimmt man im toten meer oben | tiefster see der welt an land | tiefster punkt an land | wo liegt das tote meer
+= Das Tote Meer ist ein See mit rund 30 Prozent Salz, darum treibt man oben. Sein Ufer liegt mehr als 420 Meter unter dem Meeresspiegel, tiefer als jeder andere Ort an Land.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Totes_Meer
+
+1370 Was ist der größte See der Welt?
+~ größter see der welt | welcher see ist der größte | kaspisches meer | größter see | tiefster see der welt | baikalsee
+= Das Kaspische Meer, obwohl es „Meer“ heißt. Der tiefste See ist der Baikalsee in Sibirien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaspisches_Meer
+
+1371 Was ist die größte Wüste der Welt?
+~ größte wüste | größte wüste der welt | welche wüste ist die größte | wie groß ist die sahara | sahara | größte trockenwüste
+= Die Sahara ist die größte Trockenwüste, gut neun Millionen Quadratkilometer groß. Zählt man Eiswüsten mit, liegt die Antarktis vorn.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sahara
+
+1372 Was ist die größte Insel der Welt?
+~ größte insel | größte insel der welt | welche insel ist die größte | grönland | wie groß ist grönland | größte insel deutschlands | rügen größe
+= Grönland, es gehört politisch zu Dänemark. Die größte deutsche Insel ist Rügen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gr%C3%B6nland
+
+1373 Was ist der höchste Berg Europas?
+~ höchster berg europas | höchster berg in europa | mont blanc | wie hoch ist der mont blanc | höchster berg der alpen | größter berg der alpen
+= In den Alpen ist es der Mont Blanc mit rund 4.800 Metern. Zählt man den Kaukasus zu Europa, ist es der Elbrus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mont_Blanc
+
+1374 Was ist der höchste Berg Afrikas?
+~ höchster berg afrikas | höchster berg in afrika | kilimandscharo | wie hoch ist der kilimandscharo | wo liegt der kilimandscharo
+= Der Kilimandscharo in Tansania mit knapp 5.900 Metern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kilimandscharo
+
+1375 Was ist der höchste Berg Österreichs?
+~ höchster berg österreichs | höchster berg in österreich | großglockner | wie hoch ist der großglockner | großglockner höhe
+= Der Großglockner mit 3.798 Metern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gro%C3%9Fglockner
+
+1376 Was ist der höchste Berg der Schweiz?
+~ höchster berg der schweiz | höchster berg in der schweiz | dufourspitze | matterhorn höhe | wie hoch ist das matterhorn | matterhorn
+= Die Dufourspitze mit 4.634 Metern. Das Matterhorn ist mit 4.478 Metern etwas niedriger.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dufourspitze
+
+1377 Was ist der längste Fluss in Deutschland?
+~ längster fluss deutschlands | längster fluss in deutschland | welcher fluss ist der längste in deutschland | längster fluss europas | wolga länge
+= Innerhalb Deutschlands ist es der Rhein mit rund 865 Kilometern. Der längste Fluss Europas ist die Wolga.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rhein
+
+1378 Wie lang ist die Elbe?
+~ elbe länge | länge elbe | wo entspringt die elbe | wo mündet die elbe | wie viele kilometer hat die elbe
+= Rund 1.100 Kilometer. Sie entspringt in Tschechien im Riesengebirge und mündet bei Cuxhaven in die Nordsee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elbe
+
+1379 Was ist das größte Land der Welt?
+~ größtes land der welt | flächenmäßig größtes land | kleinstes land der welt | kleinster staat der welt | welches land ist das größte | welches land ist das kleinste
+= Nach Fläche Russland. Das kleinste ist die Vatikanstadt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vatikanstadt
+
+1380 Was ist die größte Stadt Deutschlands?
+~ größte stadt deutschlands | größte stadt in deutschland | welche stadt ist die größte in deutschland | zweitgrößte stadt deutschlands | größte städte deutschlands | wie viele einwohner hat berlin | einwohner berlin
+= Berlin mit rund 3,7 Millionen Einwohnern. Danach kommen Hamburg, München und Köln.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Gro%C3%9Fst%C3%A4dte_in_Deutschland
+
+1381 Was ist die älteste Stadt Deutschlands?
+~ älteste stadt deutschlands | älteste stadt in deutschland | welche stadt ist die älteste | trier alter | wie alt ist trier
+= Meist wird Trier genannt, gegründet von den Römern vor mehr als 2.000 Jahren. Auch Worms, Kempten und Augsburg erheben den Anspruch.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trier
+
+1382 Wie hoch ist der Berliner Fernsehturm?
+~ berliner fernsehturm | fernsehturm berlin höhe | höchstes gebäude deutschlands | höchstes bauwerk deutschlands | höchster turm deutschlands | wie hoch ist der fernsehturm
+= 368 Meter. Er ist das höchste Bauwerk Deutschlands.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Berliner_Fernsehturm
+
+1383 Was ist der höchste Kirchturm der Welt?
+~ höchster kirchturm der welt | höchster kirchturm | ulmer münster | wie hoch ist das ulmer münster | höchste kirche der welt
+= Lange war es das Ulmer Münster mit rund 161,5 Metern. Inzwischen hat die Sagrada Família in Barcelona es überholt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia
+
+1384 Wie lang ist die Chinesische Mauer?
+~ chinesische mauer | chinesische mauer länge | kann man die chinesische mauer vom mond aus sehen | wie alt ist die chinesische mauer | große mauer china
+= Mit allen Abschnitten mehr als 21.000 Kilometer. Vom Mond aus kann man sie nicht sehen, das ist ein Märchen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chinesische_Mauer
+
+1385 Wo steht das Kolosseum?
+~ kolosseum | kolosseum rom | wie alt ist das kolosseum | wer hat das kolosseum gebaut | kolosseum erbaut
+= In Rom. Es wurde vor fast 2.000 Jahren unter Kaiser Vespasian begonnen und im Jahr 80 eröffnet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kolosseum
+
+1386 Wie hoch ist die Freiheitsstatue?
+~ freiheitsstatue | freiheitsstatue höhe | wo steht die freiheitsstatue | wer hat den usa die freiheitsstatue geschenkt | woher kommt die freiheitsstatue
+= Mit Sockel rund 93 Meter, die Figur allein etwa 46 Meter. Frankreich hat sie den USA geschenkt, sie steht in New York.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Freiheitsstatue
+
+1387 Warum ist der Turm von Pisa schief?
+~ schiefer turm von pisa | turm von pisa | wieso ist der schiefe turm schief | wie schief ist der turm von pisa | wo steht der schiefe turm | wie hoch ist der schiefe turm von pisa
+= Der Boden darunter ist zu weich und gab schon beim Bau nach. Er ist etwa 55 Meter hoch und steht um rund vier Grad schief.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa
+
+1388 Wer hat Schloss Neuschwanstein gebaut?
+~ neuschwanstein | schloss neuschwanstein | wer ließ neuschwanstein bauen | wo steht neuschwanstein | märchenschloss bayern | wann wurde neuschwanstein gebaut
+= König Ludwig der Zweite von Bayern, ab 1869. Es steht bei Füssen im Allgäu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schloss_Neuschwanstein
+
+1389 Wer war der erste Bundeskanzler?
+~ erster bundeskanzler | erster kanzler deutschlands | wer war konrad adenauer | konrad adenauer | wann war adenauer kanzler
+= Konrad Adenauer, von 1949 bis 1963.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Konrad_Adenauer
+
+1390 Wer war die erste Bundeskanzlerin?
+~ erste bundeskanzlerin | angela merkel | wie lange war merkel kanzlerin | von wann bis wann war merkel kanzlerin | wann war merkel bundeskanzlerin
+= Angela Merkel, von 2005 bis 2021.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Angela_Merkel
+
+1391 Seit wann gibt es den Euro?
+~ euro einführung | wann kam der euro | wann wurde der euro eingeführt | euro bargeld seit wann | wie lange gibt es den euro | wie viele mark sind ein euro | mark in euro
+= Als Bargeld seit dem 1. Januar 2002, auf Konten schon seit 1999. Ein Euro entsprach 1,95583 Mark.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Euro
+
+1392 Wann wurde die Bundesrepublik gegründet?
+~ gründung bundesrepublik | wann wurde deutschland gegründet | grundgesetz seit wann | wann trat das grundgesetz in kraft | wann wurde die ddr gegründet | gründung ddr
+= 1949. Das Grundgesetz wurde am 23. Mai verkündet, die DDR folgte am 7. Oktober 1949.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutschland
+
+1393 Wann war die Wiedervereinigung?
+~ wiedervereinigung | wann war die deutsche einheit | warum ist der 3 oktober feiertag | was wird am 3 oktober gefeiert | seit wann ist deutschland wiedervereint
+= Am 3. Oktober 1990. Deshalb ist dieser Tag als Tag der Deutschen Einheit Feiertag.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tag_der_Deutschen_Einheit
+
+1394 Wann war die Französische Revolution?
+~ französische revolution | sturm auf die bastille | wann begann die französische revolution | was feiern die franzosen am 14 juli | französischer nationalfeiertag
+= Sie begann 1789, am 14. Juli stürmten Pariser die Bastille. Der 14. Juli ist bis heute Nationalfeiertag in Frankreich.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Franz%C3%B6sische_Revolution
+
+1395 Wer hat Amerika entdeckt?
+~ amerika entdeckt | wann wurde amerika entdeckt | christoph kolumbus | kolumbus | wann kam kolumbus nach amerika | entdecker amerikas
+= Christoph Kolumbus erreichte es 1492. Die Wikinger waren schon etwa 500 Jahre früher dort, und vor allem lebten dort längst Menschen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Christoph_Kolumbus
+
+1396 Wer war Albert Einstein?
+~ albert einstein | einstein | was hat einstein erfunden | relativitätstheorie | wer hat die relativitätstheorie aufgestellt | was bedeutet e mc2 | wofür bekam einstein den nobelpreis
+= Ein Physiker aus Ulm, bekannt für die Relativitätstheorie und die Formel E = mc². Den Nobelpreis bekam er für die Erklärung des photoelektrischen Effekts.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
+
+1397 Wer war Mozart?
+~ mozart | wolfgang amadeus mozart | wann lebte mozart | wo wurde mozart geboren | was hat mozart komponiert | woher kam mozart
+= Ein Komponist aus Salzburg, er lebte von 1756 bis 1791. Bekannt sind zum Beispiel „Die Zauberflöte“ und „Eine kleine Nachtmusik“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
+
+1398 Wer war Beethoven?
+~ beethoven | ludwig van beethoven | wo wurde beethoven geboren | war beethoven taub | von wem ist die ode an die freude | europahymne | wann lebte beethoven
+= Ein Komponist aus Bonn, er lebte von 1770 bis 1827 und wurde fast taub. Aus seiner 9. Sinfonie stammt die Europahymne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ludwig_van_Beethoven
+
+1399 Wer war Goethe?
+~ goethe | johann wolfgang von goethe | wann lebte goethe | wo wurde goethe geboren | was hat goethe geschrieben | woher kam goethe
+= Der bekannteste deutsche Dichter, geboren 1749 in Frankfurt, gestorben 1832 in Weimar. Er schrieb zum Beispiel „Faust“ und den „Erlkönig“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe
+
+1400 Wer hat Romeo und Julia geschrieben?
+~ romeo und julia | wer schrieb romeo und julia | von wem ist romeo und julia | wo spielt romeo und julia | autor romeo und julia
+= William Shakespeare. Das Stück spielt in Verona in Italien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Romeo_und_Julia
+
+1401 Wer hat Die kleine Meerjungfrau geschrieben?
+~ hans christian andersen | die kleine meerjungfrau | wer schrieb die kleine meerjungfrau | märchen von andersen | das hässliche entlein von wem | wer schrieb des kaisers neue kleider
+= Der Däne Hans Christian Andersen. Von ihm sind auch „Das hässliche Entlein“ und „Des Kaisers neue Kleider“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hans_Christian_Andersen
+
+1402 Wer waren die Brüder Grimm?
+~ brüder grimm | gebrüder grimm | grimms märchen | wer hat rotkäppchen geschrieben | wer hat hänsel und gretel geschrieben | wie hießen die brüder grimm
+= Jacob und Wilhelm Grimm. Sie sammelten Märchen wie „Rotkäppchen“ und „Hänsel und Gretel“ und gaben sie ab 1812 heraus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Br%C3%BCder_Grimm
+
+1403 Wer hat Harry Potter geschrieben?
+~ harry potter autorin | wer schrieb harry potter | von wem ist harry potter | wie viele harry potter bücher gibt es | joanne k rowling | wie viele bände hat harry potter
+= Joanne K. Rowling. Es gibt sieben Bände, der erste erschien 1997 auf Englisch.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Harry_Potter
+
+1404 Wer hat Pippi Langstrumpf geschrieben?
+~ pippi langstrumpf | wer schrieb pippi langstrumpf | astrid lindgren | bücher von astrid lindgren | von wem ist michel aus lönneberga | wie heißt das pferd von pippi
+= Die Schwedin Astrid Lindgren. Von ihr sind auch „Michel“, „Ronja Räubertochter“ und „Die Kinder aus Bullerbü“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Astrid_Lindgren
+
+1405 Wer hat die Sixtinische Kapelle gemalt?
+~ sixtinische kapelle | michelangelo | wer malte die sixtinische kapelle | wo ist die sixtinische kapelle | erschaffung adams maler
+= Das berühmte Deckenbild ist von Michelangelo. Sie steht im Vatikan, dort wird auch der Papst gewählt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sixtinische_Kapelle
+
+1406 Wer hat die Sternennacht gemalt?
+~ sternennacht van gogh | vincent van gogh | van gogh | wer malte die sonnenblumen | warum hat van gogh sein ohr abgeschnitten | van gogh bilder
+= Vincent van Gogh aus den Niederlanden, im Jahr 1889. Von ihm sind auch die „Sonnenblumen“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vincent_van_Gogh
+
+1407 Wer hat das Internet erfunden?
+~ internet erfinder | seit wann gibt es das internet | wer hat das world wide web erfunden | tim berners lee | wann wurde das internet erfunden
+= Es wuchs seit 1969 aus dem Arpanet in den USA. Das World Wide Web mit Webseiten entwickelte Tim Berners-Lee ab 1989 in Genf.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Internets
+
+1408 Wer hat das Fahrrad erfunden?
+~ fahrrad erfinder | wer erfand das fahrrad | karl drais fahrrad | laufmaschine | wann wurde das fahrrad erfunden
+= Karl Drais baute 1817 die Laufmaschine, den Vorläufer. Pedale kamen erst später dazu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrrad
+
+1409 Wer hat das Flugzeug erfunden?
+~ flugzeug erfinder | erster motorflug | brüder wright | wer erfand das flugzeug | otto lilienthal | wann flog das erste flugzeug
+= Den ersten gesteuerten Motorflug schafften die Brüder Wright 1903. Otto Lilienthal flog schon vorher mit Gleitern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Br%C3%BCder_Wright
+
+1410 Wer hat den Computer erfunden?
+~ computer erfinder | wer erfand den computer | konrad zuse | erster computer der welt | wann wurde der computer erfunden
+= Konrad Zuse baute 1941 in Berlin den ersten funktionsfähigen programmierbaren Rechner, die Z3.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zuse_Z3
+
+1411 Wer hat die Jeans erfunden?
+~ jeans erfinder | levi strauss | wer erfand die jeans | woher kommt die jeans | wann wurde die jeans erfunden
+= Levi Strauss und der Schneider Jacob Davis. Ihre Hose mit Nieten bekam 1873 das Patent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jeans
+
+1412 Wer hat den Reißverschluss erfunden?
+~ reißverschluss erfinder | wer erfand den reißverschluss | wann wurde der reißverschluss erfunden | seit wann gibt es reißverschlüsse
+= Mehrere Erfinder arbeiteten daran, den modernen Reißverschluss entwickelte Gideon Sundbäck um 1913.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rei%C3%9Fverschluss
+
+1413 Wer hat die Kartoffel nach Europa gebracht?
+~ kartoffel herkunft | woher kommt die kartoffel | seit wann gibt es kartoffeln in europa | friedrich der große kartoffeln | woher stammt die kartoffel
+= Spanische Seefahrer im 16. Jahrhundert. Sie stammt aus den Anden in Südamerika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
+
+1414 Woher kommt der Döner?
+~ döner erfunden | wer hat den döner erfunden | döner herkunft | kommt der döner aus berlin | döner kebab erfinder
+= Das Fleisch am Drehspieß kommt aus der Türkei. Als Imbiss im Brot wurde er ab den 1970er-Jahren in Berlin bekannt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/D%C3%B6ner_Kebab
+
+1415 Woher kommt die Pizza?
+~ pizza herkunft | wer hat die pizza erfunden | pizza margherita erfunden | warum heißt die pizza margherita | pizza ursprung
+= Aus Neapel in Italien. Die Margherita soll nach Königin Margherita benannt sein, mit den Farben der italienischen Fahne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pizza
+
+1416 Was ist das kleinste Säugetier?
+~ kleinstes säugetier | kleinstes säugetier der welt | kleinstes tier mit fell | etruskerspitzmaus | schweinsnasenfledermaus
+= Unter den Säugetieren ist die Etruskerspitzmaus mit etwa zwei Gramm das leichteste. Am kürzesten ist die Schweinsnasenfledermaus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Etruskerspitzmaus
+
+1417 Was ist der größte Vogel der Welt?
+~ größter vogel | größter vogel der welt | welcher vogel ist der größte | wie schnell ist ein strauß | strauß vogel | kann ein strauß fliegen
+= Der Strauß, er wird bis zu 2,5 Meter und mehr hoch. Fliegen kann er nicht, aber rund 70 km/h schnell laufen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Afrikanischer_Strau%C3%9F
+
+1418 Was ist der kleinste Vogel der Welt?
+~ kleinster vogel | kleinster vogel der welt | welcher vogel ist der kleinste | bienenelfe | kolibri größe | kleinster vogel deutschlands
+= Die Bienenelfe, ein Kolibri aus Kuba, etwa sechs Zentimeter lang.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienenelfe
+
+1419 Wie hoch wird eine Giraffe?
+~ giraffe größe | wie groß ist eine giraffe | höchstes tier der welt | größtes tier an land höhe | giraffe hals länge | wie viele halswirbel hat eine giraffe
+= Bis zu sechs Meter, kein Tier ist höher. Trotz des langen Halses hat sie wie fast alle Säugetiere nur sieben Halswirbel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Giraffen
+
+1420 Wie viele Beine hat eine Spinne?
+~ spinne beine | anzahl beine spinne | ist eine spinne ein insekt | wie viele beine hat ein insekt | spinne oder insekt | insekt beine anzahl
+= Acht. Insekten haben sechs, darum ist eine Spinne kein Insekt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spinnentiere
+
+1421 Wie viele Beine hat ein Tausendfüßer?
+~ tausendfüßler beine | tausendfüßer | hat ein tausendfüßler tausend beine | tier mit den meisten beinen | tausendfüßler anzahl beine
+= Die meisten haben deutlich weniger als tausend, oft unter 100 bis einige Hundert. Eine Art aus Australien schafft aber mehr als 1.300.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eumillipes_persephone
+
+1422 Wie viele Herzen hat ein Oktopus?
+~ oktopus herzen | hat ein krake drei herzen | krake herzen | wie viele arme hat ein oktopus | tintenfisch herzen | wie viele arme hat ein krake
+= Drei. Dazu hat er acht Arme und blaues Blut.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kraken
+
+1423 Wie lange schläft eine Katze?
+~ wie viel schläft eine katze | katze schlaf stunden | wie viele stunden schläft eine katze | katze schläft den ganzen tag | warum schlafen katzen so viel
+= Etwa 12 bis 16 Stunden am Tag, ältere Katzen und Kätzchen oft mehr.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+1424 Wie alt werden Schildkröten?
+~ schildkröte alter | wie alt wird eine schildkröte | ältestes tier der welt | wie alt wird eine riesenschildkröte | schildkröte jonathan
+= Viele werden 50 Jahre und älter, Riesenschildkröten sogar weit über 100. Die Schildkröte Jonathan auf St. Helena schlüpfte um 1832.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jonathan_(Schildkr%C3%B6te)
+
+1425 Wie lange lebt eine Biene?
+~ biene lebensdauer | wie alt wird eine biene | wie lange lebt eine bienenkönigin | stirbt eine biene nach dem stich | bienen alter | wie viele bienen hat ein volk
+= Im Sommer nur wenige Wochen, Winterbienen mehrere Monate, eine Königin einige Jahre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Westliche_Honigbiene
+
+1426 Wie lange lebt eine Fliege?
+~ fliege lebensdauer | wie alt wird eine fliege | stubenfliege alter | wie lange leben fliegen | eintagsfliege wie lange
+= Eine Stubenfliege wird meist nur ein paar Wochen alt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stubenfliege
+
+1427 Warum schnurren Katzen?
+~ katze schnurrt | schnurren bedeutung | wieso schnurrt meine katze | warum schnurrt eine katze | katze schnurrt bei schmerzen
+= Meist, weil sie sich wohlfühlen. Sie schnurren aber auch zur Beruhigung, etwa bei Angst oder Schmerzen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnurren
+
+1428 Welche Vögel ziehen im Winter weg?
+~ zugvögel | welche vögel sind zugvögel | wann fliegen die vögel in den süden | wohin fliegen zugvögel | wann kommen die zugvögel zurück | wann kommen die störche zurück
+= Zum Beispiel Schwalben, Störche, Kuckuck und Nachtigall. Sie überwintern oft in Afrika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zugvogel
+
+1429 Was machen Igel im Winter?
+~ igel winterschlaf | wann gehen igel in den winterschlaf | igel im winter | wie lange schläft ein igel | welche tiere machen winterschlaf | winterschlaf tiere
+= Sie halten Winterschlaf, meist etwa von November bis März oder April. Auch Fledermäuse, Murmeltiere und Siebenschläfer tun das.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Winterschlaf
+
+1430 Woraus besteht Luft?
+~ luft zusammensetzung | wie viel sauerstoff ist in der luft | bestandteile luft | sauerstoffgehalt luft | was ist in der luft | stickstoff in der luft
+= Zu etwa 78 Prozent aus Stickstoff und 21 Prozent aus Sauerstoff. Der Rest sind Argon und Spuren anderer Gase wie CO2.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luft
+
+1431 Was ist H2O?
+~ h2o | was bedeutet h2o | chemische formel wasser | formel für wasser | woraus besteht wasser | wasser formel
+= Wasser. Jedes Teilchen besteht aus zwei Wasserstoffatomen und einem Sauerstoffatom.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasser
+
+1432 Was ist CO2?
+~ co2 | was bedeutet co2 | kohlendioxid | kohlenstoffdioxid | warum ist co2 schlecht | wo entsteht co2
+= Kohlendioxid, ein farbloses Gas. Es entsteht beim Atmen und beim Verbrennen von Öl, Gas und Kohle und heizt die Erde auf.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffdioxid
+
+1433 Was ist das härteste Material der Natur?
+~ härtestes material | härtester stein | diamant härte | wie hart ist ein diamant | woraus besteht ein diamant | woraus ist ein diamant
+= Der Diamant, er hat die höchste Härte 10 auf der Mohsskala. Er besteht aus reinem Kohlenstoff.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diamant
+
+1434 Was ist Pi?
+~ pi | zahl pi | kreiszahl | wie viel ist pi | was ist die kreiszahl | pi nachkommastellen
+= Die Kreiszahl, rund 3,14159. So oft passt der Durchmesser eines Kreises in seinen Umfang.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreiszahl
+
+1435 Wie berechnet man die Fläche eines Kreises?
+~ kreisfläche berechnen | fläche kreis formel | kreis flächeninhalt | formel kreisfläche | kreisumfang berechnen | umfang kreis formel
+= Radius mal Radius mal 3,14. Den Umfang bekommst du mit Durchmesser mal 3,14.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreis
+
+1436 Was ist eine Primzahl?
+~ primzahl | primzahlen | ist 1 eine primzahl | kleinste primzahl | primzahlen bis 20 | primzahlen bis 100
+= Eine Zahl, die nur durch 1 und sich selbst teilbar ist, zum Beispiel 2, 3, 5, 7, 11, 13, 17 und 19. Die 1 zählt nicht dazu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Primzahl
+
+1437 Wie viele Nullen hat eine Million?
+~ nullen million | wie viele nullen hat eine milliarde | nullen milliarde | was kommt nach milliarde | wie viele nullen hat eine billion | was kommt nach million | million milliarde billion
+= Eine Million hat 6 Nullen, eine Milliarde 9 und eine Billion 12.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zahlennamen
+
+1438 Wie rechnet man römische Zahlen?
+~ römische zahlen | römische ziffern | was bedeutet xiv | was bedeutet mm bei römischen zahlen | römische zahl 50 | römische zahl 100 | wie schreibt man 2026 römisch
+= I ist 1, V ist 5, X ist 10, L ist 50, C ist 100, D ist 500 und M ist 1.000. Steht eine kleinere Zahl davor, zieht man sie ab: IV ist 4. Das Jahr 2026 schreibt man MMXXVI.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/R%C3%B6mische_Zahlschrift
+
+1439 Wie viele Ringe hat das Olympiazeichen?
+~ olympische ringe | olympiaringe | bedeutung olympische ringe | wie viele olympische ringe gibt es | welche farben haben die olympischen ringe | wofür stehen die olympischen ringe
+= Fünf, in Blau, Gelb, Schwarz, Grün und Rot. Sie stehen für die verbundenen Erdteile.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Ringe
+
+1440 Wie viele Felder hat ein Schachbrett?
+~ schachbrett felder | schach felder anzahl | wie viele figuren hat schach | schachfiguren anzahl | wie viele bauern gibt es beim schach | schach figuren
+= 64, abwechselnd hell und dunkel. Jeder Spieler hat 16 Figuren, davon acht Bauern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schach
+
+1441 Wie lange dauert ein Basketballspiel?
+~ basketball dauer | basketball spielzeit | wie viele spieler beim basketball | basketball mannschaft spieler | wie hoch hängt ein basketballkorb | basketballkorb höhe
+= Viermal 10 Minuten, in der NBA viermal 12. Auf dem Feld stehen fünf Spieler je Team, der Korb hängt in 3,05 Metern Höhe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Basketball
+
+1442 Wie viele Spieler hat eine Volleyballmannschaft?
+~ volleyball spieler | wie viele spieler beim volleyball | volleyball wie viele sätze | volleyball mannschaft anzahl | volleyball punkte pro satz
+= Sechs auf dem Feld, beim Beachvolleyball zwei. Ein Satz geht bis 25 Punkte mit zwei Punkten Vorsprung.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Volleyball
+
+1443 Wie lange dauert ein Eishockeyspiel?
+~ eishockey dauer | eishockey spielzeit | wie viele spieler beim eishockey | eishockey drittel | eishockey mannschaft spieler
+= Dreimal 20 Minuten. Auf dem Eis stehen fünf Feldspieler und ein Torwart je Team.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eishockey
+
+1444 Wie zählt man beim Tennis?
+~ tennis punkte | tennis zählweise | warum zählt man beim tennis 15 30 40 | was ist ein tiebreak | was heißt einstand | tennis regeln
+= 15, 30, 40, Spiel. Bei 40 zu 40 heißt es Einstand, dann braucht man zwei Punkte Vorsprung. Wer sechs Spiele mit zwei Vorsprung hat, gewinnt den Satz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tennis
+
+1445 Was ist Abseits beim Fußball?
+~ abseits | abseitsregel | abseits erklärt | wann ist abseits | abseits einfach erklärt | wie funktioniert abseits
+= Ein Spieler steht im Abseits, wenn er beim Zuspiel näher am gegnerischen Tor ist als der Ball und der vorletzte Gegner. In der eigenen Hälfte und beim Einwurf gilt das nicht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Abseitsregel
+
+1446 Wie oft war Deutschland Weltmeister?
+~ deutschland weltmeister | wann war deutschland weltmeister | wie oft hat deutschland die wm gewonnen | fußball weltmeister deutschland jahre | wm titel deutschland | wann war deutschland zuletzt weltmeister
+= Viermal: 1954, 1974, 1990 und 2014.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft
+
+1447 Was bedeutet MfG?
+~ mfg | mfg bedeutung | was heißt mfg | was bedeutet lg | lg bedeutung | was heißt lg | was bedeutet vg | was heißt vg | abkürzung grüße
+= Mit freundlichen Grüßen. LG heißt liebe Grüße und VG viele Grüße. In wichtigen Briefen schreibst du es besser aus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/MfG
+
+1448 Was bedeutet FYI?
+~ fyi | fyi bedeutung | was heißt fyi | was bedeutet asap | was heißt asap | asap bedeutung | was bedeutet tbd
+= „For your information“, auf Deutsch: zu deiner Information. ASAP heißt „so schnell wie möglich“.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/FYI
+
+1449 Was ist der Treibhauseffekt?
+~ treibhauseffekt | klimawandel | was ist der klimawandel | warum wird es wärmer | erderwärmung | wie entsteht der klimawandel | ursache klimawandel
+= Gase wie CO2 lassen Sonnenlicht herein, halten aber Wärme zurück. Ohne sie wäre es auf der Erde eisig. Weil der Mensch viel mehr davon ausstößt, wird es immer wärmer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Treibhauseffekt
+
+1450 Was ist die Ozonschicht?
+~ ozonschicht | ozonloch | was ist das ozonloch | wofür ist die ozonschicht gut | schließt sich das ozonloch
+= Eine Schicht in etwa 15 bis 30 Kilometern Höhe, die uns vor schädlichem UV-Licht schützt. Seit FCKW weltweit verboten wurden, erholt sie sich langsam.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ozonschicht
+
+1451 Was ist Vollmond?
+~ mondphasen | was ist neumond | was ist ein halbmond | warum nimmt der mond ab | zunehmender mond erkennen | abnehmender mond | wie erkenne ich ob der mond zunimmt
+= Dann steht die Erde zwischen Sonne und Mond, und wir sehen die ganze beleuchtete Seite. Ist die rechte Seite hell, nimmt der Mond bei uns zu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mondphase
+
+1452 Was ist eine Sonnenfinsternis?
+~ sonnenfinsternis | mondfinsternis | was ist eine mondfinsternis | wie entsteht eine sonnenfinsternis | unterschied sonnenfinsternis mondfinsternis | sonnenfinsternis erklärung
+= Der Mond schiebt sich zwischen Sonne und Erde und verdeckt die Sonne. Bei der Mondfinsternis fällt der Schatten der Erde auf den Mond. Schau nie ohne Schutzbrille in die Sonne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonnenfinsternis
+
+1453 Was ist eine Sternschnuppe?
+~ sternschnuppe | sternschnuppen | wann sieht man sternschnuppen | perseiden | wann sind die perseiden | sternschnuppen august | beste zeit für sternschnuppen
+= Ein Staubkorn aus dem All, das in der Atmosphäre verglüht. Viele siehst du jedes Jahr um den 12. August, das sind die Perseiden.
+> Sternschnuppen anschauen | y08-12
+# Wikipedia | https://de.wikipedia.org/wiki/Perseiden
+
+1454 Welcher Planet ist der größte?
+~ größter planet | größter planet im sonnensystem | jupiter | wie groß ist jupiter | kleinster planet | welcher planet ist der kleinste
+= Der Jupiter, sein Durchmesser ist etwa elfmal so groß wie der der Erde. Der kleinste ist der Merkur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jupiter_(Planet)
+
+1455 Was ist die Milchstraße?
+~ milchstraße | wie heißt unsere galaxie | wie viele sterne hat die milchstraße | wie viele sterne gibt es | was ist eine galaxie
+= Unsere Galaxie mit mindestens 100 Milliarden Sternen, einer davon ist die Sonne. Am Himmel siehst du sie als helles Band.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milchstra%C3%9Fe
+
+1456 Wie alt ist das Universum?
+~ alter universum | wie alt ist das weltall | urknall | was ist der urknall | wann war der urknall | wie ist das universum entstanden
+= Etwa 13,8 Milliarden Jahre. So lange liegt der Urknall zurück.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Universum
+
+1457 Wann starben die Dinosaurier aus?
+~ dinosaurier | wann lebten die dinosaurier | warum starben die dinosaurier aus | dinosaurier ausgestorben | wie lange ist es her dass dinosaurier lebten | t rex
+= Vor etwa 66 Millionen Jahren, wohl vor allem durch einen riesigen Asteroiden. Die Vögel stammen von ihnen ab.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dinosaurier
+
+1458 Wie alt ist der Mensch?
+~ seit wann gibt es menschen | wann entstand der mensch | homo sapiens seit wann | wie lange gibt es menschen | woher kommt der mensch
+= Den heutigen Menschen gibt es seit etwa 300.000 Jahren, die ältesten Funde stammen aus Afrika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mensch
+
+1459 Wer war der älteste Mensch der Welt?
+~ ältester mensch | ältester mensch der welt | wie alt wurde der älteste mensch | jeanne calment | wie alt kann ein mensch werden
+= Jeanne Calment aus Frankreich, sie wurde 122 Jahre alt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jeanne_Calment
+
+1460 Wer war der größte Mensch der Welt?
+~ größter mensch | größter mensch der welt | robert wadlow | wie groß war der größte mensch | größter mann der welt
+= Robert Wadlow aus den USA mit 2,72 Metern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Robert_Wadlow
+
+1461 Wie viele Sprachen gibt es?
+~ anzahl sprachen | wie viele sprachen gibt es auf der welt | meistgesprochene sprache | welche sprache wird am meisten gesprochen | meistgesprochene sprache der welt
+= Rund 7.000. Am meisten gesprochen wird Englisch, nach Muttersprachlern liegt Chinesisch vorn.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sprache
+
+1462 Wie viele Buchstaben hat das Alphabet?
+~ alphabet | buchstaben alphabet | anzahl buchstaben | wie viele buchstaben gibt es | deutsches alphabet | wie viele vokale gibt es | welche vokale gibt es
+= 26, im Deutschen kommen Ä, Ö, Ü und ß dazu. Vokale sind A, E, I, O und U.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutsches_Alphabet
+
+1463 Welche Religion hat die meisten Anhänger?
+~ größte religion der welt | größte religion | weltreligionen | welche weltreligionen gibt es | wie viele weltreligionen gibt es | die fünf weltreligionen
+= Das Christentum mit über zwei Milliarden, danach der Islam. Als Weltreligionen zählt man meist auch Hinduismus, Buddhismus und Judentum.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weltreligion
+
+1464 Was feiert man an Weihnachten?
+~ warum feiern wir weihnachten | bedeutung weihnachten | woher kommt der weihnachtsbaum | seit wann gibt es weihnachtsbäume | wer bringt die geschenke | warum gibt es weihnachtsgeschenke
+= Christen feiern die Geburt von Jesus. Für viele ist es heute vor allem ein Fest mit Familie, Baum und Geschenken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachten
+
+1465 Was feiert man an Ostern?
+~ warum feiern wir ostern | bedeutung ostern | warum bringt der hase die eier | woher kommt der osterhase | warum gibt es ostereier | warum ist ostern immer anders
+= Christen feiern, dass Jesus auferstanden ist. Ostern liegt am ersten Sonntag nach dem ersten Vollmond im Frühling, darum wechselt das Datum.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ostern
+
+1466 Was feiert man an Pfingsten?
+~ pfingsten bedeutung | warum feiern wir pfingsten | was bedeutet pfingsten | warum ist pfingstmontag frei | was ist christi himmelfahrt | himmelfahrt bedeutung
+= Christen feiern, dass der Heilige Geist zu den Jüngern kam. Es liegt am 50. Tag der Osterzeit. An Christi Himmelfahrt, zehn Tage vorher, geht es um die Rückkehr von Jesus zu Gott.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pfingsten
+
+1467 Was feiert man am Nikolaustag?
+~ nikolaus | nikolaustag bedeutung | warum feiern wir nikolaus | wer war der nikolaus | wann stellt man die stiefel raus | stiefel vor die tür | wann ist nikolaustag
+= Man denkt an Bischof Nikolaus von Myra, der Armen und Kindern half. Kinder stellen am Abend des 5. Dezember die Stiefel vor die Tür.
+> Stiefel für Nikolaus füllen | y12-05
+# Wikipedia | https://de.wikipedia.org/wiki/Nikolaustag
+
+1468 Was ist Ramadan?
+~ ramadan | ramadan bedeutung | fastenmonat | zuckerfest | was ist das zuckerfest | warum fasten muslime | wie lange dauert ramadan
+= Der Fastenmonat der Muslime: 29 oder 30 Tage lang essen und trinken sie zwischen Morgendämmerung und Sonnenuntergang nichts. Am Ende steht das Zuckerfest.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ramadan
+
+1469 Was ist Halloween?
+~ halloween | halloween bedeutung | woher kommt halloween | warum feiert man halloween | süßes oder saures | wann ist halloween
+= Der Abend vor Allerheiligen, am 31. Oktober. Der Brauch kommt aus Irland und wurde in den USA groß. Kinder ziehen verkleidet um die Häuser.
+> Süßigkeiten für Halloween kaufen | y10-28
+# Wikipedia | https://de.wikipedia.org/wiki/Halloween
+
+1470 Warum gibt es Aprilscherze?
+~ aprilscherz | 1 april | was ist am 1 april | woher kommt der aprilscherz | april april | in den april schicken
+= Woher der Brauch kommt, weiß niemand genau. Seit Jahrhunderten schickt man am 1. April andere mit erfundenen Geschichten „in den April“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aprilscherz
+
+1471 Woher kommt der Muttertag?
+~ muttertag herkunft | muttertag bedeutung | seit wann gibt es den muttertag | wer hat den muttertag erfunden | warum feiern wir muttertag
+= Aus den USA, dort setzte sich Anna Marie Jarvis dafür ein. In Deutschland gibt es ihn seit 1922 oder 1923, er ist am zweiten Sonntag im Mai.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Muttertag
+
+1472 Was bedeutet LOL?
+~ lol | lol bedeutung | was heißt lol | was heißt rofl | was bedeutet omg | was heißt omg | internet abkürzungen | was bedeutet brb
+= „Laughing out loud“, also laut lachen. OMG heißt „oh my God“, BRB „bin gleich zurück“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lol
+
+1473 Wie weit ist der Mars entfernt?
+~ mars entfernung | entfernung zum mars | wie lange dauert ein flug zum mars | warum ist der mars rot | gibt es leben auf dem mars | mars
+= Das ändert sich ständig, denn beide Planeten umkreisen die Sonne. Von der Sonne ist er im Schnitt 228 Millionen Kilometer weg. Rot ist er, weil sein Staub Eisenoxid enthält, also Rost.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mars_(Planet)
+
+1474 Wer ist Bundeskanzler?
+~ wer ist gerade bundeskanzler | wer ist der bundeskanzler | wer ist der aktuelle bundeskanzler | wie heißt der bundeskanzler | wer ist kanzler | friedrich merz | seit wann ist merz kanzler
+= Friedrich Merz, seit dem 6. Mai 2025 (Stand Dezember 2026).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bundeskanzler_(Deutschland)
+
+1475 Wer ist Bundespräsident?
+~ wer ist der bundespräsident | wer ist gerade bundespräsident | wie heißt der bundespräsident | frank walter steinmeier | seit wann ist steinmeier bundespräsident | wann wird der neue bundespräsident gewählt
+= Frank-Walter Steinmeier, seit 2017 (Stand Dezember 2026). Seine zweite Amtszeit endet im März 2027.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bundespr%C3%A4sident_(Deutschland)
+
+1476 Wie heißt der Papst?
+~ papst | wer ist papst | wer ist der papst | aktueller papst | wie heißt der aktuelle papst | papst leo | seit wann ist leo papst
+= Leo der Vierzehnte, seit dem 8. Mai 2025. Er heißt Robert Prevost und kommt aus den USA.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Papst
+
+1477 Wie oft wird der Bundestag gewählt?
+~ bundestagswahl wann | wann ist die nächste bundestagswahl | bundestagswahl wie oft | wie lange dauert eine legislaturperiode | legislaturperiode bundestag | alle wie viele jahre wird gewählt
+= Normalerweise alle vier Jahre. Die letzte Wahl war am 23. Februar 2025, die nächste ist regulär Anfang 2029.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bundestagswahl
+
+1478 Was ist die Erst- und Zweitstimme?
+~ erststimme zweitstimme | zweitstimme bedeutung | erststimme bedeutung | welche stimme ist wichtiger | unterschied erststimme zweitstimme | wie wählt man bei der bundestagswahl
+= Mit der Erststimme wählst du eine Person aus deinem Wahlkreis, mit der Zweitstimme eine Partei. Die Zweitstimme entscheidet, wie viele Sitze eine Partei bekommt, und ist darum wichtiger.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bundestagswahlrecht
+
+1479 Was ist die Fünf-Prozent-Hürde?
+~ fünf prozent hürde | 5 prozent hürde | sperrklausel | warum gibt es die 5 prozent hürde | wann kommt eine partei in den bundestag
+= Eine Partei kommt nur in den Bundestag, wenn sie mindestens fünf Prozent der Zweitstimmen bekommt. So sollen nicht zu viele kleine Parteien darin sitzen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sperrklausel
+
+1480 Wie viele Länder sind in der EU?
+~ eu länder anzahl | wie viele eu länder gibt es | wie viele mitglieder hat die eu | eu mitglieder | welche länder sind in der eu | eu staaten
+= 27. Großbritannien ist 2020 ausgetreten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union
+
+1481 Was bedeutet NATO?
+~ nato | nato bedeutung | was ist die nato | wie viele länder sind in der nato | nato mitglieder | wofür steht nato
+= Nordatlantikpakt-Organisation, ein Verteidigungsbündnis aus Europa und Nordamerika mit 32 Mitgliedern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/NATO
+
+1482 Was ist die UNO?
+~ uno | un | vereinte nationen | was sind die vereinten nationen | wie viele länder sind in der uno | uno mitglieder | wo sitzt die uno
+= Die Vereinten Nationen: 193 Staaten arbeiten dort für Frieden und Menschenrechte zusammen. Der Hauptsitz ist in New York.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vereinte_Nationen
+
+1483 Was ist Inflation?
+~ inflation | was bedeutet inflation | inflation einfach erklärt | warum wird alles teurer | warum steigen die preise | was ist deflation
+= Die Preise steigen allgemein, und du bekommst für dein Geld weniger. Als stabil gelten in der Eurozone etwa zwei Prozent im Jahr.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Inflation
+
+1484 Was ist das Bruttoinlandsprodukt?
+~ bruttoinlandsprodukt | bip | was ist das bip | bip bedeutung | was bedeutet bip | wirtschaftsleistung
+= Der Wert aller Waren und Dienstleistungen, die ein Land in einem Jahr herstellt. Kurz heißt es BIP.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bruttoinlandsprodukt
+
+1485 Was ist eine Aktie?
+~ aktie | was sind aktien | aktien einfach erklärt | was ist die börse | was ist eine dividende | was ist der dax | dax bedeutung
+= Ein kleiner Anteil an einer Firma. Läuft sie gut, kann der Wert steigen, und manche zahlen dir einen Teil vom Gewinn, die Dividende. Der Wert kann aber auch stark fallen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aktie
+
+1486 Was ist ein ETF?
+~ etf | etf bedeutung | was sind etfs | etf einfach erklärt | etf erklärung | ist ein etf sicher | etf sparplan
+= Ein Fonds, der einen Börsenindex wie den DAX nachbildet, also viele Aktien auf einmal enthält. Das streut das Risiko, der Wert kann aber trotzdem fallen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/B%C3%B6rsengehandelter_Fonds
+
+1487 Was ist der Unterschied zwischen brutto und netto?
+~ brutto netto | brutto oder netto | was ist brutto | was ist netto | was heißt netto | brutto bedeutung | bruttolohn nettolohn
+= Brutto ist der volle Betrag, netto das, was übrig bleibt. Beim Lohn gehen Steuern und Sozialabgaben ab.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nettoentgelt
+
+1488 Wie hoch ist die Mehrwertsteuer?
+~ mehrwertsteuer | umsatzsteuer | mehrwertsteuer deutschland | wie viel prozent mehrwertsteuer | mehrwertsteuer lebensmittel | ermäßigte mehrwertsteuer | wann 7 prozent mehrwertsteuer
+= In Deutschland 19 Prozent, für die meisten Lebensmittel, Bücher und Zeitungen 7 Prozent.
+> -
+# Umsatzsteuergesetz | https://www.gesetze-im-internet.de/ustg_1980/__12.html | DE
+
+1489 Was bedeutet Quantität?
+~ quantität | qualität quantität unterschied | was ist quantität | quantität bedeutung | quantitativ qualitativ
+= Die Menge. Qualität meint dagegen, wie gut etwas ist.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quantit%C3%A4t
+
+1490 Was ist ein Adjektiv?
+~ adjektiv | wiewort | was sind adjektive | adjektiv beispiele | was ist ein wiewort | was ist ein verb | was ist ein nomen | wortarten
+= Ein Wiewort: Es sagt, wie etwas ist, zum Beispiel „schnell“ oder „blau“. Ein Nomen benennt etwas („Hund“), ein Verb sagt, was passiert („laufen“).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Adjektiv
+
+1491 Welche vier Fälle gibt es?
+~ vier fälle | die vier fälle | fälle deutsch | nominativ genitiv dativ akkusativ | dativ oder akkusativ | welcher fall ist wem | wie heißen die vier fälle | was ist der genitiv
+= Nominativ (wer oder was?), Genitiv (wessen?), Dativ (wem?) und Akkusativ (wen oder was?).
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kasus
+
+1492 Schreibt man seit oder seid?
+~ seit oder seid | seid oder seit | wann schreibt man seid | wann schreibt man seit | seit seid unterschied
+= „Seit“ mit t meint eine Zeit: „seit gestern“. „Seid“ mit d kommt von „sein“: „Ihr seid nett.“
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/seid
+
+1493 Schreibt man wieder oder wider?
+~ wieder oder wider | wider oder wieder | widerspiegeln oder wiederspiegeln | wann schreibt man wider | widerspruch oder wiederspruch
+= „Wieder“ heißt noch einmal, „wider“ heißt gegen. Darum schreibt man „Widerspruch“ und „widerspiegeln“, aber „Wiederholung“.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/wider
+
+1494 Wie schreibt man im Voraus?
+~ im voraus oder im vorraus | im voraus | vorraus oder voraus | voraus schreibweise | wie schreibt man voraussichtlich | schreibt man voraus mit zwei r
+= Mit einem r: „im Voraus“, genauso „voraussichtlich“ und „Voraussetzung“.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/Voraus
+
+1495 Wie schreibt man Standard?
+~ standard oder standart | standart | standard schreibweise | schreibt man standard mit t
+= Mit d am Ende: „Standard“. Eine „Standarte“ ist eine Fahne.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/Standard
+
+1496 Heißt es wegen dem oder wegen des?
+~ wegen dem oder wegen des | wegen mit genitiv | wegen dativ oder genitiv | wegen dem wetter | wegen des wetters
+= In gutem Schriftdeutsch „wegen des Wetters“, also mit Genitiv. In der Umgangssprache hört man oft „wegen dem“.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/wegen
+
+1497 Heißt es größer als oder größer wie?
+~ als oder wie | größer als oder wie | größer wie | vergleich als wie | wann als und wann wie | besser als oder besser wie
+= „Größer als“, denn bei einem Unterschied steht „als“. Ist es gleich, steht „wie“: „so groß wie du“.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/als
+
+1498 Was bedeutet z. B.?
+~ z b bedeutung | was heißt z b | was bedeutet usw | usw bedeutung | was heißt usw | was bedeutet etc | was heißt etc | was bedeutet bzw | was heißt bzw | was bedeutet d h
+= Zum Beispiel. „Usw.“ und „etc.“ heißen „und so weiter“, „bzw.“ heißt „beziehungsweise“ und „d. h.“ heißt „das heißt“.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/usw.
+
+1499 Was bedeutet i. A. in Briefen?
+~ i a bedeutung | was heißt i a | was heißt i v | i v bedeutung | was bedeutet ppa | im auftrag | in vertretung | was bedeutet i a unter einem brief
+= „Im Auftrag“: Jemand unterschreibt für eine andere Person. „I. V.“ heißt „in Vertretung“ oder „in Vollmacht“.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/i._A.
+
+1500 Was bedeutet zzgl.?
+~ zzgl bedeutung | zzgl | was heißt zzgl | was heißt inkl | inkl bedeutung | was heißt exkl | was heißt ca | abkürzung ca
+= „Zuzüglich“, das kommt also noch zum Preis dazu. „Inkl.“ heißt „inklusive“, das ist schon drin. „Ca.“ heißt „ungefähr“.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/zzgl.
+
+1501 Was bedeutet PS beim Auto?
+~ ps auto | ps in kw | kw in ps | was ist ps | pferdestärke | wie viel kw sind 100 ps | was bedeutet kw beim auto | umrechnung ps kw
+= Pferdestärke, die Leistung des Motors. 1 PS sind 0,735 Kilowatt, 100 PS also rund 74 Kilowatt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pferdest%C3%A4rke
+
+1502 Was bedeutet P.S. am Ende eines Briefs?
+~ p s brief | ps bedeutung brief | was heißt ps im brief | postskriptum | was bedeutet postskriptum | ps unter einem brief
+= „Postskriptum“, auf Deutsch Nachschrift: etwas, das dir nach der Unterschrift noch eingefallen ist.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Postskriptum
+
+1503 Was bedeutet Feng Shui?
+~ feng shui | feng shui bedeutung | was ist feng shui | feng shui schlafzimmer | was ist yoga | yoga bedeutung
+= Eine Lehre aus China, nach der man Räume so einrichtet, dass man sich darin wohlfühlt. Wörtlich heißt es „Wind und Wasser“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feng_Shui
+
+1504 Welches Sternzeichen bin ich?
+~ sternzeichen | sternzeichen daten | welches sternzeichen hat man im mai | sternzeichen liste | welche sternzeichen gibt es | sternzeichen nach geburtstag | tierkreiszeichen
+= Widder ab 21.3., Stier 21.4., Zwillinge 21.5., Krebs 22.6., Löwe 23.7., Jungfrau 24.8., Waage 24.9., Skorpion 24.10., Schütze 23.11., Steinbock 22.12., Wassermann 21.1., Fische 20.2. Je nach Jahr kann es sich um einen Tag verschieben.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tierkreiszeichen
+
+1505 Welche Hochzeitstage gibt es?
+~ hochzeitstage | hochzeitstage namen | silberhochzeit | wann ist goldene hochzeit | goldene hochzeit | wie viele jahre ist diamantene hochzeit | hölzerne hochzeit | rosenhochzeit | petersilienhochzeit
+= Die wichtigsten: 10 Jahre Rosenhochzeit, 25 Silber, 50 Gold, 60 Diamant und 65 Eisen. Fünf Jahre heißen Holzhochzeit.
+> Hochzeitstag feiern | l14
+# Wikipedia | https://de.wikipedia.org/wiki/Hochzeitstag
+
+1506 Welche Farbe bedeutet was bei Rosen?
+~ rosen farben bedeutung | rote rosen bedeutung | gelbe rosen bedeutung | weiße rosen bedeutung | welche rosenfarbe wofür | was bedeuten gelbe rosen
+= Rot steht für Liebe, Rosa für Zuneigung und Dank, Weiß für Treue und Unschuld, Gelb oft für Freundschaft.
+> Blumen kaufen | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Blumensprache
+
+1507 Welche Farben ergeben Braun?
+~ braun mischen | wie mischt man braun | welche farben mischt man für braun | wie macht man braun | welche farben ergeben lila | lila mischen | welche farben ergeben orange | orange mischen | wie macht man lila | wie macht man orange
+= Braun wird aus Orange mit etwas Schwarz oder Blau. Lila mischst du aus Rot und Blau, Orange aus Rot und Gelb.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Braun
+
+1508 Was sind die Grundfarben?
+~ grundfarben | primärfarben | welche grundfarben gibt es | aus welchen farben kann man alle mischen | komplementärfarben | was sind komplementärfarben
+= Im Malkasten Gelb, Rot und Blau, beim Drucken Gelb, Magenta und Cyan. Am Bildschirm mischt man aus Rot, Grün und Blau.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grundfarbe
+
+1509 Welche Sinne hat der Mensch?
+~ fünf sinne | sinne des menschen | wie viele sinne hat der mensch | die fünf sinne | welche sinnesorgane gibt es
+= Sehen, Hören, Riechen, Schmecken und Fühlen. Dazu kommt zum Beispiel der Gleichgewichtssinn.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sinn_(Wahrnehmung)
+
+1510 Welche Edelmetalle gibt es?
+~ edelmetalle | was ist weißgold | was bedeutet 585 gold | 585 gold | was bedeutet 925 silber | 925 silber | wie viel karat hat 585 gold | 333 gold | 750 gold
+= Vor allem Gold, Silber und Platin. Die Zahl im Schmuck nennt den Anteil in Tausendstel: 585 heißt 58,5 Prozent Gold (14 Karat), 925 heißt 92,5 Prozent Silber.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feingehalt
+
+1511 Was ist Bernstein?
+~ bernstein | woher kommt bernstein | wo findet man bernstein | bernstein erkennen | wie erkenne ich echten bernstein | ist bernstein ein stein
+= Hart gewordenes Harz von Bäumen, viele Millionen Jahre alt. Du findest ihn oft an der Ostsee. Echter Bernstein ist leicht und schwimmt in stark gesalzenem Wasser.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bernstein
+
+1512 Was ist der höchste Baum der Welt?
+~ höchster baum der welt | mammutbaum höhe | wie hoch wird ein mammutbaum | küstenmammutbaum | größter baum der erde
+= Ein Küstenmammutbaum in Kalifornien, der „Hyperion“, mit rund 116 Metern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hyperion_(Baum)
+
+1513 Wie tief kann ein Mensch tauchen?
+~ tauchen rekord | apnoe rekord | wie lange kann ein mensch die luft anhalten | luft anhalten rekord | wie tief kann man ohne flasche tauchen
+= Ohne Gerät schaffen Profis mit einem Schlitten mehr als 200 Meter. Sporttaucher mit Flasche bleiben meist über 40 Metern. Versuch so etwas nie allein.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Apnoetauchen
+
+1514 Wo regnet es am meisten?
+~ regenreichster ort der welt | wo regnet es am meisten auf der welt | was bedeutet liter pro quadratmeter regen | ein millimeter regen | regen millimeter bedeutung | wo regnet es nie
+= In Mawsynram und Cherrapunji in Indien fallen rund 12 Meter Regen im Jahr. Ein Millimeter Regen ist ein Liter auf jedem Quadratmeter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mawsynram
+
+1515 Ab welcher Windstärke ist es ein Sturm?
+~ windstärke sturm | ab wann ist es ein orkan | orkan geschwindigkeit | sturm km h | beaufort skala | windstärke 10 | ab wann spricht man von sturm | windstärke 12
+= Ab Windstärke 9, das sind 75 km/h. Orkan heißt es ab Stärke 12, also ab 118 km/h.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Beaufortskala
+
+1516 Wie entsteht ein Vulkan?
+~ vulkan | vulkan entstehung | warum brechen vulkane aus | was ist lava | unterschied lava magma | gibt es vulkane in deutschland | höchster vulkan europas | wie heiß ist lava
+= Flüssiges Gestein steigt aus dem Erdinneren nach oben und bricht durch. Unter der Erde heißt es Magma, draußen Lava. Der höchste aktive Vulkan Europas ist der Ätna auf Sizilien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vulkan
+
+1517 Was ist ein Tsunami?
+~ tsunami | wie entsteht ein tsunami | tsunami entstehung | tsunami 2004 | wie schnell ist ein tsunami | was tun bei einem tsunami
+= Eine riesige Meereswelle, meist nach einem Seebeben. Zieht sich das Meer plötzlich weit zurück, lauf sofort auf eine Anhöhe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tsunami
+
+1518 Wer war Kleopatra?
+~ kleopatra | wann lebte kleopatra | kleopatra ägypten | letzte königin ägyptens | wer war die letzte pharaonin | wie starb kleopatra
+= Die letzte Königin des alten Ägypten, sie starb im Jahr 30 vor Christus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kleopatra_VII.
+
+1519 Wer war Julius Cäsar?
+~ julius cäsar | cäsar | gaius julius caesar | wann lebte cäsar | wer hat cäsar ermordet | woher kommt das wort kaiser | wann wurde cäsar ermordet
+= Ein römischer Feldherr und Politiker. Er wurde an den Iden des März, am 15. März 44 vor Christus, ermordet. Von seinem Namen kommt das Wort „Kaiser“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gaius_Iulius_Caesar
+
+1520 Wer war Napoleon?
+~ napoleon | napoleon bonaparte | wann lebte napoleon | wo starb napoleon | schlacht bei waterloo | wann war die schlacht bei waterloo
+= Ein französischer General und Kaiser, geboren auf Korsika. Er verlor 1815 bei Waterloo und starb 1821 auf der Insel St. Helena.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Napoleon_Bonaparte
+
+1521 Wer war Martin Luther?
+~ martin luther | reformation | was ist die reformation | was ist der reformationstag | warum ist reformationstag feiertag | 95 thesen | wann war die reformation
+= Ein Mönch und Professor aus Wittenberg. Mit seinen 95 Thesen von 1517 begann die Reformation, daraus entstand die evangelische Kirche.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin_Luther
+
+1522 Wer war Anne Frank?
+~ anne frank | tagebuch der anne frank | wo versteckte sich anne frank | wann starb anne frank | anne frank haus
+= Ein jüdisches Mädchen aus Frankfurt. Sie versteckte sich mit ihrer Familie in Amsterdam vor den Nazis und schrieb dort ihr Tagebuch. 1945 starb sie im Lager Bergen-Belsen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anne_Frank
+
+1523 Wer war Martin Luther King?
+~ martin luther king | i have a dream | wer sagte i have a dream | wann war i have a dream | wann wurde martin luther king ermordet
+= Ein Pfarrer aus den USA, der friedlich für gleiche Rechte von Schwarzen kämpfte. 1963 hielt er die Rede „I Have a Dream“, 1968 wurde er ermordet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin_Luther_King
+
+1524 Wer war Nelson Mandela?
+~ nelson mandela | wie lange war mandela im gefängnis | apartheid | was war die apartheid | wann wurde mandela präsident
+= Er kämpfte in Südafrika gegen die Rassentrennung, saß dafür 27 Jahre im Gefängnis und wurde 1994 der erste schwarze Präsident des Landes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nelson_Mandela
+
+1525 Wer war Marie Curie?
+~ marie curie | wer hat radium entdeckt | erste frau mit nobelpreis | marie curie nobelpreis | was hat marie curie entdeckt
+= Eine Forscherin aus Polen. Sie entdeckte Polonium und Radium und bekam als erste Frau einen Nobelpreis, später sogar einen zweiten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marie_Curie
+
+1526 Wer war Leonardo da Vinci?
+~ leonardo da vinci wer | was hat leonardo da vinci erfunden | wann lebte leonardo da vinci | das letzte abendmahl maler | wer malte das abendmahl
+= Ein Maler, Forscher und Erfinder aus Italien, er lebte von 1452 bis 1519. Von ihm sind die „Mona Lisa“ und „Das Abendmahl“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leonardo_da_Vinci
+
+1527 Wer war Picasso?
+~ picasso | pablo picasso | picasso bilder | was hat picasso gemalt | guernica | woher kam picasso | wer malte die friedenstaube
+= Ein Maler aus Spanien, der meist in Frankreich lebte. Bekannt sind „Guernica“ und seine Friedenstaube.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pablo_Picasso
+
+1528 Wer war Bach?
+~ bach komponist | johann sebastian bach | wo wurde bach geboren | wann lebte bach | weihnachtsoratorium von wem | wer komponierte das weihnachtsoratorium
+= Ein Komponist aus Eisenach, er lebte von 1685 bis 1750 und arbeitete lange in Leipzig. Von ihm ist das Weihnachtsoratorium.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Johann_Sebastian_Bach
+
+1529 Wer hat Stille Nacht geschrieben?
+~ stille nacht | stille nacht herkunft | woher kommt stille nacht | wer komponierte stille nacht | ältestes weihnachtslied | stille nacht heilige nacht
+= Der Text ist von Joseph Mohr, die Musik von Franz Xaver Gruber. Zum ersten Mal erklang es Weihnachten 1818 in Oberndorf bei Salzburg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stille_Nacht,_heilige_Nacht
+
+1530 Wer sang Last Christmas?
+~ last christmas | last christmas von wem | wham | von wem ist last christmas | wann kam last christmas raus | george michael weihnachten
+= Wham!, das Duo mit George Michael, im Jahr 1984.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Last_Christmas
+
+1531 Welcher Film hat die meisten Oscars?
+~ meiste oscars | film mit den meisten oscars | oscars rekord | wie viele oscars hat titanic | erfolgreichster film | erfolgreichster film aller zeiten
+= Drei Filme teilen sich den Rekord mit elf Oscars: „Ben Hur“, „Titanic“ und „Der Herr der Ringe: Die Rückkehr des Königs“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oscar
+
+1532 Wie heißen die Zwerge von Schneewittchen?
+~ schneewittchen zwerge | die sieben zwerge namen | sieben zwerge | wie heißen die sieben zwerge | namen der zwerge
+= Im Märchen haben sie keine Namen. Bei Disney heißen sie Chef, Brummbär, Happy, Hatschi, Pimpel, Schlafmütz und Seppl.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schneewittchen_und_die_sieben_Zwerge_(1937)
+
+1533 Wie heißen die Heiligen Drei Könige?
+~ heilige drei könige | caspar melchior balthasar | was bedeutet c m b | 20 c m b | sternsinger | wann kommen die sternsinger | was schreiben die sternsinger an die tür
+= Caspar, Melchior und Balthasar. Die Buchstaben C+M+B an der Tür stehen für „Christus mansionem benedicat“: Christus segne dieses Haus.
+> Geld für die Sternsinger bereitlegen | y01-05
+# Wikipedia | https://de.wikipedia.org/wiki/Sternsinger
+
+1534 Welche Instrumente gehören zu einem Orchester?
+~ orchester instrumente | instrumentengruppen | welche instrumente gibt es | blasinstrumente beispiele | streichinstrumente beispiele | schlaginstrumente
+= Streicher wie Geigen und Celli, Holzbläser wie Flöte und Klarinette, Blechbläser wie Trompete und Horn, dazu Schlagzeug wie die Pauken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orchester
+
+1535 Wie viele Tasten hat ein Klavier?
+~ klavier tasten | anzahl tasten klavier | wie viele schwarze tasten hat ein klavier | wie viele weiße tasten hat ein klavier | gitarre saiten | wie viele saiten hat eine gitarre | wie viele saiten hat eine geige
+= 88: 52 weiße und 36 schwarze. Eine Gitarre hat meist sechs Saiten, eine Geige vier.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klavier
+
+1536 Schreibt man das oder dass?
+~ das oder dass | dass oder das | wann schreibt man dass | wann schreibt man dass mit zwei s | das dass regel | dass mit doppel s
+= Kannst du „dieses“, „jenes“ oder „welches“ dafür einsetzen, schreibst du „das“. Sonst schreibst du „dass“: „Ich weiß, dass du kommst.“
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/dass
+
+1537 Was bedeutet c/o in der Adresse?
+~ c o | c o adresse | c o bedeutung | was heißt c o | care of | brief an jemanden bei einer anderen adresse
+= „Care of“, auf Deutsch „wohnhaft bei“. Du schreibst es, wenn jemand Post an einer fremden Adresse bekommt, zum Beispiel „c/o Müller“.
+> -
+# Wiktionary | https://de.wiktionary.org/wiki/c/o
+
+1538 Warum fallen im Herbst die Blätter?
+~ blätter herbst | warum werden blätter bunt | warum verlieren bäume ihre blätter | warum werden blätter im herbst gelb | wieso fällt das laub | laub warum bunt
+= Im Winter kommt aus dem gefrorenen Boden kaum Wasser, ohne Blätter verdunstet der Baum weniger. Vorher zieht er das Blattgrün zurück, darum sieht man Gelb und Rot.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laubfall
+
+1539 Wie alt kann ein Baum werden?
+~ alter baum bestimmen | wie alt wird eine eiche | baum alter | jahresringe zählen | wie bestimmt man das alter eines baums | ältester baum der welt
+= Eichen mehrere Hundert Jahre, manche Kiefern in Kalifornien über 4.800 Jahre. Am gefällten Baum zählst du die Jahresringe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Langlebige_Kiefer
+
+1540 Wie heiß kann es auf der Erde werden?
+~ heißester ort der welt | höchste temperatur der welt | hitzerekord | kältester ort der welt | kälterekord | niedrigste temperatur der welt
+= Der höchste gemessene Wert sind 56,7 Grad im Death Valley in den USA, der niedrigste minus 89,2 Grad in der Antarktis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Temperaturextrema
+
+1541 Wie stark kann ein Erdbeben sein?
+~ richterskala | erdbeben stärke | stärkstes erdbeben | was ist die richterskala | erdbeben skala | wie entstehen erdbeben | warum gibt es erdbeben
+= Das stärkste gemessene war 1960 in Chile mit 9,5. Eine Stufe mehr bedeutet etwa 32-mal so viel Energie. Sie entstehen meist, wenn sich Erdplatten ruckartig verschieben.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdbeben_von_Valdivia_1960
+
+1542 Wie heißen die Rentiere vom Weihnachtsmann?
+~ rentiere weihnachtsmann | rudolph rentier | namen der rentiere | wie viele rentiere hat der weihnachtsmann | rentier mit der roten nase
+= Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner und Blitzen. Rudolph mit der roten Nase kam später dazu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsmann
+
+1543 Wie viele Einwohner hat Hamburg?
+~ einwohner hamburg | wie groß ist hamburg | hamburg einwohnerzahl
+= Knapp 1,9 Millionen. Damit ist es die zweitgrößte Stadt Deutschlands.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamburg
+
+1544 Wie viele Einwohner hat München?
+~ einwohner münchen | wie groß ist münchen | münchen einwohnerzahl | landeshauptstadt bayern
+= Rund 1,5 Millionen. München ist die Hauptstadt von Bayern und die drittgrößte Stadt Deutschlands.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/M%C3%BCnchen
+
+1545 Wie viele Einwohner hat Köln?
+~ einwohner köln | wie groß ist köln | köln einwohnerzahl | größte stadt in nrw | größte stadt nordrhein westfalens
+= Gut eine Million. Köln ist die größte Stadt in Nordrhein-Westfalen und die viertgrößte Deutschlands.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6ln
+
+1546 Wie viele Einwohner hat Wien?
+~ einwohner wien | wie groß ist wien | wien einwohnerzahl | größte stadt österreichs
+= Gut zwei Millionen. Wien ist die Hauptstadt und größte Stadt Österreichs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wien
+
+1547 Was ist die größte Stadt der Schweiz?
+~ größte stadt der schweiz | einwohner zürich | wie viele einwohner hat zürich | hauptstadt schweiz zürich oder bern
+= Zürich mit gut 400.000 Einwohnern. Bundesstadt mit Regierung und Parlament ist aber Bern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Z%C3%BCrich
+
+1548 Was ist die größte Stadt der Welt?
+~ größte stadt der welt | welche stadt ist die größte der welt | größte metropole | tokio einwohner | wie viele einwohner hat tokio | stadt mit den meisten einwohnern
+= Oft wird Tokio genannt, dort leben rund 37 Millionen Menschen. Zählt man zusammengewachsene Städte, liegt Guangzhou mit Shenzhen in China vorn, mit fast 70 Millionen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Metropolregionen_der_Welt
+
+1549 Wo ist die Reeperbahn?
+~ reeperbahn | hamburg sehenswürdigkeiten | was kann man in hamburg machen | elbphilharmonie | was muss man in hamburg sehen
+= In Hamburg im Stadtteil St. Pauli. Sehenswert sind dort auch der Hafen, die Speicherstadt, das Miniatur Wunderland und die Elbphilharmonie.
+> Ausflug nach Hamburg planen | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Hamburg
+
+1550 Was kann man in Berlin machen?
+~ berlin sehenswürdigkeiten | was muss man in berlin sehen | brandenburger tor | ausflug berlin | was sollte man sich in berlin anschauen | reichstag kuppel besuchen | museumsinsel
+= Brandenburger Tor, Reichstag mit Kuppel, Museumsinsel, East Side Gallery und Fernsehturm. Für die Reichstagskuppel musst du dich vorher anmelden, der Eintritt ist frei.
+> Anmeldung für die Reichstagskuppel | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Berlin
+
+1551 Was kann man in München machen?
+~ münchen sehenswürdigkeiten | was muss man in münchen sehen | ausflug münchen | marienplatz | englischer garten | frauenkirche münchen
+= Marienplatz mit Glockenspiel, Viktualienmarkt, Englischer Garten, Frauenkirche, Deutsches Museum und Olympiapark.
+> Ausflug nach München planen | i14
+# Wikipedia | https://de.wikipedia.org/wiki/M%C3%BCnchen
+
+1552 Was kann man in Köln machen?
+~ köln sehenswürdigkeiten | was muss man in köln sehen | ausflug köln | liebesschlösser brücke | schokoladenmuseum köln
+= Den Dom besteigen, über die Hohenzollernbrücke mit den Liebesschlössern gehen, das Schokoladenmuseum besuchen und am Rhein in der Altstadt sitzen.
+> Ausflug nach Köln planen | i14
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6ln
+
+1553 Was kann man in Dresden machen?
+~ dresden sehenswürdigkeiten | was muss man in dresden sehen | frauenkirche dresden | zwinger dresden | semperoper | ausflug dresden
+= Frauenkirche, Zwinger, Semperoper, Residenzschloss mit dem Grünen Gewölbe und die Elbwiesen. In der Nähe liegt die Sächsische Schweiz.
+> Ausflug nach Dresden planen | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Dresden
+
+1554 Was kann man in Wien machen?
+~ wien sehenswürdigkeiten | was muss man in wien sehen | ausflug wien | schönbrunn | prater | stephansdom
+= Stephansdom, Schloss Schönbrunn, Hofburg, Prater mit Riesenrad und Naschmarkt. Und ein Stück Sachertorte im Kaffeehaus gehört dazu.
+> Reise nach Wien planen | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Wien
+
+1555 Was kann man in Paris machen?
+~ paris sehenswürdigkeiten | was muss man in paris sehen | reise paris | louvre | notre dame | montmartre | arc de triomphe
+= Eiffelturm, Louvre, Notre-Dame, Arc de Triomphe und das Viertel Montmartre mit Sacré-Cœur. Tickets für Eiffelturm und Louvre buchst du am besten vorher online.
+> Tickets für Paris buchen | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Paris
+
+1556 Was kann man in Rom machen?
+~ rom sehenswürdigkeiten | was muss man in rom sehen | reise rom | trevi brunnen | petersdom | pantheon rom | spanische treppe
+= Kolosseum, Forum Romanum, Trevi-Brunnen, Pantheon, Spanische Treppe und der Petersdom. Tickets fürs Kolosseum und die Vatikanischen Museen buchst du besser vorher.
+> Tickets für Rom buchen | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Rom
+
+1557 Was kann man in London machen?
+~ london sehenswürdigkeiten | was muss man in london sehen | reise london | big ben | tower bridge | buckingham palace | london eye
+= Big Ben, Tower und Tower Bridge, Buckingham Palace, London Eye und das British Museum, das keinen Eintritt kostet.
+> Reise nach London planen | l28
+# Wikipedia | https://de.wikipedia.org/wiki/London
+
+1558 Was kann man in Barcelona machen?
+~ barcelona sehenswürdigkeiten | was muss man in barcelona sehen | reise barcelona | sagrada familia | park güell | ramblas
+= Sagrada Família, Park Güell, die Ramblas, das Gotische Viertel und der Stadtstrand. Tickets für Sagrada Família und Park Güell vorher buchen.
+> Tickets für Barcelona buchen | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Barcelona
+
+1559 Was kann man in Athen machen?
+~ athen sehenswürdigkeiten | was muss man in athen sehen | reise athen | akropolis | parthenon | plaka athen
+= Die Akropolis mit dem Parthenon, das Akropolismuseum, die Altstadt Plaka, die antike Agora und den Berg Lykabettus mit Blick über die Stadt.
+> Reise nach Athen planen | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Athen
+
+1560 Was kann man in Istanbul machen?
+~ istanbul sehenswürdigkeiten | was muss man in istanbul sehen | reise istanbul | hagia sophia | blaue moschee | großer basar
+= Hagia Sophia, Blaue Moschee, Topkapi-Palast, Großer Basar und eine Bootsfahrt auf dem Bosporus.
+> Reise nach Istanbul planen | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Istanbul
+
+1561 Was kann man in Amsterdam machen?
+~ amsterdam sehenswürdigkeiten | was muss man in amsterdam sehen | reise amsterdam | grachtenfahrt | rijksmuseum | van gogh museum
+= Eine Grachtenfahrt, Rijksmuseum, Van-Gogh-Museum, Anne-Frank-Haus und Vondelpark. Fürs Anne-Frank-Haus gibt es Karten nur online und vorher.
+> Tickets für Amsterdam buchen | l28
+# Wikipedia | https://de.wikipedia.org/wiki/Amsterdam
+
+1562 Was kann man in New York machen?
+~ new york sehenswürdigkeiten | was muss man in new york sehen | reise new york | empire state building | times square | central park
+= Freiheitsstatue, Central Park, Times Square, Empire State Building und Brooklyn Bridge. Denk rechtzeitig an die Einreisegenehmigung ESTA.
+> ESTA beantragen | l28
+# Wikipedia | https://de.wikipedia.org/wiki/New_York_City
+
+1563 Wo liegt Mallorca?
+~ mallorca | hauptstadt mallorca | wie groß ist mallorca | ist mallorca spanien | ballermann | balearen | welche inseln gehören zu den balearen
+= Im Mittelmeer. Es ist die größte Insel der Balearen und gehört zu Spanien, die Hauptstadt ist Palma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mallorca
+
+1564 Welche Kanarischen Inseln gibt es?
+~ kanarische inseln | kanaren | wie viele kanarische inseln gibt es | teneriffa | gran canaria | wo liegen die kanaren | höchster berg spaniens
+= Teneriffa, Fuerteventura, Gran Canaria, Lanzarote, La Palma, La Gomera, El Hierro und La Graciosa. Sie liegen vor Afrika und gehören zu Spanien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kanarische_Inseln
+
+1565 Welche griechischen Inseln gibt es?
+~ griechische inseln | größte griechische insel | wie viele inseln hat griechenland | kreta | rhodos | korfu | santorin | welche griechische insel ist die größte
+= Die größte ist Kreta, dann folgen Euböa, Lesbos und Rhodos. Beliebt sind auch Korfu, Kos, Santorin und Mykonos. Insgesamt sind es mehrere Tausend.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_griechischer_Inseln
+
+1566 Welche Nordseeinseln gibt es?
+~ nordseeinseln | deutsche nordseeinseln | ostfriesische inseln | nordfriesische inseln | sylt | welche ostfriesischen inseln gibt es | merksatz ostfriesische inseln
+= Ostfriesland hat Borkum, Juist, Norderney, Baltrum, Langeoog, Spiekeroog und Wangerooge. In Nordfriesland liegen Sylt, Föhr und Amrum, weit draußen Helgoland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ostfriesische_Inseln
+
+1567 Welche Ostseeinseln gibt es?
+~ ostseeinseln | deutsche ostseeinseln | rügen | usedom | fehmarn | hiddensee | größte ostseeinsel deutschlands
+= In Deutschland Rügen, Usedom, Fehmarn, Hiddensee und Poel. Rügen ist die größte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_deutscher_Inseln
+
+1568 Welche Länder grenzen an Deutschland?
+~ nachbarländer deutschland | wie viele nachbarländer hat deutschland | nachbarstaaten deutschlands | grenzländer deutschland | an wie viele länder grenzt deutschland
+= Neun: Dänemark, Polen, Tschechien, Österreich, die Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutschland
+
+1569 Welche Länder liegen am Mittelmeer?
+~ mittelmeer länder | länder am mittelmeer | wie tief ist das mittelmeer | an welchen meeren liegt italien | wie groß ist das mittelmeer
+= Unter anderem Spanien, Frankreich, Italien, Kroatien, Griechenland, die Türkei, Zypern, Malta, Israel, Ägypten, Tunesien, Algerien und Marokko.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mittelmeer
+
+1570 Welche Länder gehören zum Vereinigten Königreich?
+~ vereinigtes königreich | unterschied england großbritannien | großbritannien england unterschied | ist schottland ein land | gehört irland zu großbritannien | uk länder
+= England, Schottland, Wales und Nordirland. Großbritannien meint nur die Insel mit den ersten drei. Irland ist ein eigener Staat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich
+
+1571 Wie viele Bundesstaaten haben die USA?
+~ bundesstaaten usa | wie viele bundesstaaten hat amerika | größter bundesstaat usa | warum hat die us flagge 50 sterne | sterne us flagge | streifen us flagge bedeutung | was ist der größte bundesstaat der usa
+= 50, darum hat die Flagge 50 Sterne. Der größte ist Alaska. Die 13 Streifen stehen für die Gründerkolonien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vereinigte_Staaten
+
+1572 Wer ist Präsident der USA?
+~ us präsident | wer ist der präsident von amerika | wer ist der amerikanische präsident | donald trump | wie oft wird der us präsident gewählt | wer war der erste präsident der usa | george washington
+= Donald Trump, seit dem 20. Januar 2025 zum zweiten Mal (Stand Dezember 2026). Gewählt wird alle vier Jahre, der erste Präsident war George Washington.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Pr%C3%A4sidenten_der_Vereinigten_Staaten
+
+1573 Wer ist König von England?
+~ könig von england | wer ist der britische könig | king charles | wer wird nächster könig von england | wie lange war die queen königin | wann starb die queen | wie heißt der englische könig
+= Charles der Dritte, seit September 2022. Seine Mutter Elisabeth die Zweite regierte davor 70 Jahre. Nach ihm ist William an der Reihe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charles_III.
+
+1574 Wann war der Brexit?
+~ brexit | was ist der brexit | ist großbritannien noch in der eu | wann ist großbritannien aus der eu ausgetreten | brexit datum | brauche ich für england einen reisepass
+= Am 31. Januar 2020 trat Großbritannien aus der EU aus, abgestimmt wurde schon 2016. Für die Einreise reicht der Personalausweis meist nicht mehr, schau vor der Reise beim Auswärtigen Amt nach.
+> Reisepass prüfen | l28
+# Wikipedia | https://de.wikipedia.org/wiki/EU-Austritt_des_Vereinigten_K%C3%B6nigreichs
+
+1575 Wie viele Muskeln hat der Mensch?
+~ anzahl muskeln | wie viele muskeln hat man | muskeln im körper | wie viele muskeln hat der körper | größter muskel
+= Jeder gesunde Mensch hat 656 Muskeln. Der größte ist der große Gesäßmuskel, der stärkste der Kaumuskel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Muskel

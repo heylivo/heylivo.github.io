@@ -40,6 +40,7 @@ for (const lang of fs.readdirSync(HERE).filter((f) => fs.statSync(path.join(HERE
         else if (c === "#") { if (v[0] === "?") { r.open = true; if (v.slice(1).trim()) r.l = v.slice(1).trim(); } else { if (p[0] === "Tipp") r.tip = true; else r.q = p[0]; if (p[1]) r.u = p[1]; if (p[2]) r.l = p[2]; } }
         else { const m = /^(\d+) (.+)$/.exec(line); if (!m) { err(`${where}: Zeile "${line}"`); continue; } r.i = +m[1]; r.f = [m[2]]; }
       }
+      if ((r.q && (r.q.length > 70 || /[#;]|^[A-Z]:/.test(r.q))) || (r.u && !/^https:\/\/\S+$/.test(r.u)) || (r.q && !r.u)) err(`${where}: Quelle sieht falsch aus`); // z. B. zwei zusammengerutschte Zeilen
       if (!r.i || !r.a) { err(`${where}: Nummer oder Antwort fehlt`); continue; }
       if (ids.has(r.i)) err(`${where}: Nummer doppelt`);
       ids.add(r.i);
