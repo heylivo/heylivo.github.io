@@ -870,7 +870,7 @@
   // Ein Angebot von Livo gilt nur, solange es die letzte Antwort ist (höchstens 10 Minuten)
   function pending() {
     var last = window.livoLast;
-    if (last && last.kind === "notice" && last.offer && Date.now() - last.at < 600000) return { k: "offer" };
+    if (last && (last.kind === "notice" || last.kind === "katalog") && last.offer && Date.now() - last.at < 600000) return { k: "offer" };
     if (!pend || !last || last.t !== pend.t || Date.now() - pend.at > 600000) return null;
     return pend;
   }
@@ -881,6 +881,7 @@
   // Woher kommt die letzte Antwort? (kind aus greeting.js)
   function why(l, sure) {
     var last = window.livoLast, k = last ? last.kind : "";
+    if ((k === "katalog" || k === "about") && window.livoKatalog && livoKatalog.why()) return { t: livoKatalog.why(), keep: 1 }; // Fragenkatalog: Quelle nennen
     var key = !last ? "none" : /^help:(change|del|done|add)$/.test(k) ? "howto" : k === "help:no" ? "no" : k === "help:miss" ? "miss" :
       k === "help:none" ? "own" : /^help:(rem|lang)$/.test(k) ? "none" : /^help:/.test(k) ? "talk" : k === "day" || l.W[k] ? k : "own";
     if (sure && (key === "talk" || key === "none")) return { t: l.R.sure.trim(), keep: 1 }; // "Mir geht's gut!" - "Echt?" - "Ja!"

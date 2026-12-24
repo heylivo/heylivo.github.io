@@ -1,0 +1,29 @@
+98 Wie viel Geld sollte ich als Notgroschen haben?
+~ notgroschen wie viel | wie hoch sollte der notgroschen sein | wie viel geld zurücklegen für notfälle | notreserve geld | wie viele monatsgehälter sparen
+= Oft werden 2 bis 3 Monatsgehälter empfohlen. Leg es so an, dass du jederzeit herankommst.
+> Notgroschen aufstocken | m1
+# ?
+
+99 Wie oft sollte ich meine Kontoauszüge prüfen?
+~ kontoauszug prüfen | wie oft kontoauszug kontrollieren | falsche abbuchung konto | konto kontrollieren wie oft
+= Mindestens einmal im Monat. Melde eine falsche Abbuchung sofort deiner Bank.
+> Kontoauszug prüfen | m1
+# ?
+
+100 Wie finde ich unnötige Abos?
+~ abos kündigen die ich nicht nutze | abos finden | welche abos habe ich vergessen | unnötige abos kündigen | abo übersicht machen
+= Geh die Abbuchungen der letzten 12 Monate durch und schreib alle Abos auf. Kündige, was du nicht nutzt.
+> Abos prüfen | m6
+# ?
+
+101 Wann sollte ich den Stromanbieter vergleichen?
+~ stromanbieter wechseln wann | stromanbieter vergleichen | stromtarif vergleichen | wie oft stromanbieter wechseln | gasanbieter vergleichen
+= Einmal im Jahr, am besten bevor deine Preisgarantie oder die Mindestlaufzeit endet.
+> Stromtarif vergleichen | m12
+# ?
+
+102 Wie fange ich mit einem Haushaltsbuch an?
+~ haushaltsbuch führen | haushaltsbuch anfangen | ausgaben im blick behalten | ausgaben aufschreiben | wie führe ich ein haushaltsbuch
+= Schreib einen Monat lang alle Ausgaben auf und ordne sie nach Gruppen. Dann siehst du, wo du sparen kannst.
+> Haushaltsbuch auswerten | m1
+# ?

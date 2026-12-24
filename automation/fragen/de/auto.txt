@@ -1,0 +1,41 @@
+67 Wie viel Profil müssen Reifen haben?
+~ reifen profiltiefe | mindestprofiltiefe reifen | wie viel millimeter profil | profiltiefe winterreifen | wann reifen abgefahren
+= In Deutschland mindestens 1,6 Millimeter. Bei Winterreifen sind 4 Millimeter besser.
+> Reifenprofil prüfen | m6
+# ?
+
+68 Wie oft sollte man den Reifendruck prüfen?
+~ reifendruck prüfen | wann reifendruck kontrollieren | luftdruck reifen wie oft | reifen aufpumpen wie oft
+= Etwa einmal im Monat und vor langen Fahrten. Miss bei kalten Reifen.
+> Reifendruck prüfen | m1
+# ?
+
+93 Wann wechselt man auf Winterreifen?
+~ winterreifen wann | ab wann winterreifen | winterreifen pflicht | wann reifen wechseln | sommerreifen wann wechseln
+= Die Faustregel ist von Oktober bis Ostern. In Deutschland sind sie bei Schnee, Eis und Glätte Pflicht.
+> Winterreifen aufziehen | y10-01
+# ?
+
+94 Wie oft sollte man den Ölstand prüfen?
+~ ölstand prüfen | motoröl kontrollieren | wie oft öl kontrollieren | öl im auto prüfen wie oft
+= Etwa einmal im Monat und vor langen Fahrten. Das Auto steht dabei eben. Wie es genau geht, steht im Handbuch.
+> Ölstand prüfen | m1
+# ?
+
+95 Wie oft sollte man Scheibenwischer wechseln?
+~ scheibenwischer wechseln | wischerblätter wechseln | wann scheibenwischer austauschen | scheibenwischer schmieren
+= Etwa einmal im Jahr oder sobald sie Schlieren ziehen.
+> Scheibenwischer wechseln | m12
+# ?
+
+96 Wann muss die Klimaanlage im Auto gewartet werden?
+~ klimaanlage auto wartung | klimaanlage auto wie oft warten | klimaanlage auto stinkt | innenraumfilter wechseln wie oft | klimaservice auto
+= Viele Werkstätten raten alle zwei Jahre dazu. Der Innenraumfilter ist meist einmal im Jahr dran.
+> Klimaanlage warten | m24
+# ?
+
+97 Wie lange hält eine Autobatterie?
+~ autobatterie lebensdauer | autobatterie wie lange haltbar | wann autobatterie wechseln | auto springt schlecht an batterie
+= Meist etwa 5 Jahre. Startet der Motor nur noch schwer, lass sie vor dem Winter prüfen.
+> Autobatterie prüfen | y10-01
+# ?

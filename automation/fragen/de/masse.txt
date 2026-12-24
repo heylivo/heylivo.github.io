@@ -1,0 +1,47 @@
+70 Wie viel Gramm hat ein Esslöffel Zucker?
+~ esslöffel zucker gramm | 1 el zucker in gramm | wie viel wiegt ein esslöffel zucker
+= Etwa 12 bis 15 Gramm.
+> Zucker einkaufen | i7
+# ?
+
+71 Wie viel Gramm hat ein Esslöffel Mehl?
+~ esslöffel mehl gramm | 1 el mehl in gramm | wie viel wiegt ein esslöffel mehl
+= Etwa 10 Gramm.
+> Mehl einkaufen | i7
+# ?
+
+72 Wie viele Milliliter hat eine Tasse?
+~ tasse in ml | wie viel ml ist eine tasse | 1 cup in ml | wie groß ist eine tasse im rezept
+= In deutschen Rezepten meist etwa 150 Milliliter, in amerikanischen rund 240.
+> Messbecher kaufen | i7
+# ?
+
+73 Wie viele Zentimeter hat ein Zoll?
+~ zoll in cm | wie viel cm ist ein zoll | 1 inch in cm | zoll umrechnen
+= 2,54 Zentimeter.
+> Maße notieren | i1
+# ?
+
+74 Wie viele Kilometer sind eine Meile?
+~ meile in km | wie viel km ist eine meile | meilen in kilometer umrechnen | wie lang ist eine meile
+= Etwa 1,6 Kilometer.
+> Strecke planen | i1
+# ?
+
+75 Wie viel Gramm hat ein Pfund?
+~ pfund in gramm | wie viel gramm ist ein pfund | 1 pfund in kg | englisches pfund gramm
+= In Deutschland 500 Gramm. Das englische Pfund hat etwa 454 Gramm.
+> Einkaufen | i1
+# ?
+
+76 Wie viele Wochen hat ein Jahr?
+~ wochen im jahr | wie viele wochen im jahr | anzahl wochen jahr
+= 52 Wochen und einen Tag, im Schaltjahr zwei Tage.
+> Jahresplanung machen | m12
+# ?
+
+77 Wie viele Quadratmeter hat ein Hektar?
+~ hektar in quadratmeter | wie viel qm ist ein hektar | wie groß ist ein hektar
+= 10.000 Quadratmeter.
+> Grundstück vermessen lassen | i7
+# ?

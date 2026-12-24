@@ -784,6 +784,7 @@ function showVoice(ask) {
   }
   // Server-Stimme schon aufwecken, während man spricht - sonst kommt die erste Antwort mit der Browser-Stimme
   if (ask && typeof livoWarm === "function") livoWarm();
+  if (ask && window.livoKatalog) livoKatalog.load(); // Fragenkatalog (katalog.js), erst hier und jede Gruppe für sich
   if (ask && window.livoWissen) livoWissen.load(); // Wissensdatenbank laden (wissen.js), höchstens alle 12 Stunden neu
   pendingSaid = "";
   document.getElementById("sayForm").addEventListener("submit", function (e) {
@@ -985,7 +986,7 @@ function understand(text, spoken) {
     var offer = window.livoOffer;
     function openOffer() {
       if (!canEdit()) return showPlus();
-      showDraft({ tpl: "eigene", title: offer.title, due: offer.due, time: "", every: 0, from: "due", lead: 7, renew: false }, full);
+      showDraft({ tpl: "eigene", title: offer.title, due: offer.due, time: "", every: offer.every || 0, everyDays: offer.everyDays || 0, from: "due", lead: offer.lead == null ? 7 : offer.lead, renew: false }, full);
     }
     // Kurze Antwort "Ja" auf "Soll ich eine Erinnerung eintragen?" (greeting.js setzt livoGo): Formular gleich öffnen.
     // Gespeichert wird weiter erst, wenn der Nutzer dort tippt.

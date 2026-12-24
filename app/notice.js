@@ -274,6 +274,7 @@
     }).join(" ");
   }
 
+  window.livoAddLabel = function () { return T().add; }; // Knopf "Erinnerung eintragen", auch für katalog.js
   window.livoNotice = function (text, s) {
     if (!ready() || !N[LANG]) return null;
     var X = T(), q = s || K().simple(text);

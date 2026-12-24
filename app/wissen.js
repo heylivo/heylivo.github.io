@@ -104,11 +104,13 @@
   }
   function log(text) {
     var db = client(), l = lang(), q = simple(text);
-    if (!db || (MINE[l] || MINE.en).test(q)) return;
+    if (!db || (MINE[l] || MINE.en).test(q)) return false;
     var c = clean(text);
-    if (c.split(" ").length < 2 || sent[c]) return;
+    if (c.split(" ").length < 2) return false;
+    if (sent[c]) return true;
     sent[c] = 1;
-    try { db.from("livo_fragen").insert({ text: c, lang: l, land: country() || null }).then(function () {}, function () {}); } catch (e) {}
+    try { db.from("livo_fragen").insert({ text: c, lang: l, land: country() || null }).then(function () {}, function () {}); } catch (e) { return false; }
+    return true;
   }
 
   // Einträge in der Sprache der App, für alle Länder oder das Land aus "Jahr im Blick"
@@ -133,7 +135,7 @@
     reply: function (text) {
       var l = lang(), e = best(text, entries(), l);
       if (e && e.antwort) return give(e, l);
-      log(text);
+      root.livoNoted = log(text); // true = gemeldet: dann sagt Livo "Ich merke mir deine Frage" (greeting.js)
       return null;
     },
     // Vor der Fristensuche (greeting.js): nur eine allgemeine Frage, die fast genau zu einem Eintrag passt (ab 0,85).

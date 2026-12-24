@@ -1041,6 +1041,9 @@
       lastAsk = { text: text, at: Date.now(), w: false };
     }
     var my = ++askNo, w = null, help = null;
+    // Fragen zu heylivo selbst (katalog.js) vor Bedienung und Kündigung: "Ist heylivo kostenlos?", "Wie kündige ich Livo Plus?"
+    var about = force ? katalog("app", text) : null;
+    if (about) { speak(null, about); return about; }
     // Fragen zur Bedienung und "Das geht leider nicht" (help.js) zuerst: "Kann ich einen Termin ändern?"
     try { help = force && typeof livoHelp === "function" ? livoHelp(text, simple(text)) : null; } catch (e) { help = null; }
     // "Das geht leider nicht" (k "no", z. B. "Erzähl mir einen Witz"): erst in der Wissensdatenbank nach einer gelernten
@@ -1053,6 +1056,9 @@
     if (notice) { kind = "notice"; speak(null, notice); return notice; }
     // Wissensdatenbank (wissen.js) vor der Fristensuche - nur fast genaue Treffer zu allgemeinen Fragen:
     // "Wie lange ist ein Reisepass gültig?" (sonst nennt die Fristensuche den eigenen Reisepass)
+    // Davor der Fragenkatalog (katalog.js): geprüfte Alltagsantworten mit "Erinnerung eintragen"
+    var daily = force ? katalog("sure", text) : null;
+    if (daily) { speak(null, daily); return daily; }
     var sure = force ? wissenSure(text) : null;
     if (sure) { kind = window.livoKind === "talk" ? "talk" : "wissen"; speak(null, sure); return sure; } // Unterhaltung aus der Datenbank: "talk"
     // Reihenfolge: Reise (travel.js), Tag und Termine mit Wetter (day.js), Wetter (weather.js). Ein Fehler dort darf "Frag Livo" nie lahmlegen.
@@ -1110,8 +1116,32 @@
 
   // Wissensdatenbank (wissen.js) - nur in "Frag Livo"; ein Fehler dort darf nie stören.
   // wissenReply: Antwort oder null (meldet die Frage, wenn nichts passt); wissenSure: nur fast genaue, allgemeine Treffer
-  function wissenReply(text) {
+  // katalog(f, text): f = "app", "sure" oder "late" - setzt auch Quelle und Erinnerungs-Angebot
+  function katalog(f, text) {
     var r = null;
+    try { r = askMode && window.livoKatalog ? livoKatalog[f](text) : null; } catch (e) { r = null; }
+    if (r) kind = f === "app" ? "about" : "katalog";
+    return r;
+  }
+  // Nicht gewusst, aber zum Lernen gemeldet (wissen.js): ehrlich sagen, ohne die Antwort zu versprechen - der Ablauf
+  // livo-wissen.yml läuft jeden Montag und findet nicht zu jeder Frage etwas (seit 24.12.2026)
+  var LEARN = {
+    de: "Das weiß ich heute noch nicht. Ich merke mir deine Frage und lerne dazu. Vielleicht kann ich sie dir nächste Woche beantworten.",
+    en: "I don't know that yet. I'll remember your question and keep learning. Maybe I can answer it next week.",
+    el: "Αυτό δεν το ξέρω ακόμα. Κρατάω την ερώτησή σου και μαθαίνω. Ίσως μπορέσω να σου απαντήσω την επόμενη εβδομάδα.",
+    es: "Eso todavía no lo sé. Me guardo tu pregunta y sigo aprendiendo. Quizá pueda responderte la próxima semana.",
+    fr: "Je ne le sais pas encore. Je retiens votre question et je continue d'apprendre. Je pourrai peut-être y répondre la semaine prochaine.",
+    it: "Questo non lo so ancora. Mi segno la tua domanda e continuo a imparare. Forse potrò risponderti la prossima settimana.",
+    nl: "Dat weet ik nog niet. Ik onthoud je vraag en leer bij. Misschien kan ik hem volgende week beantwoorden.",
+    pl: "Tego jeszcze nie wiem. Zapamiętam twoje pytanie i będę się uczyć. Może odpowiem na nie w przyszłym tygodniu.",
+    pt: "Isso ainda não sei. Vou guardar a sua pergunta e continuar a aprender. Talvez consiga responder na próxima semana.",
+    tr: "Bunu henüz bilmiyorum. Sorunu aklımda tutuyorum ve öğrenmeye devam ediyorum. Belki gelecek hafta cevaplayabilirim."
+  };
+  function noted() { return window.livoNoted ? LEARN[LANG] || LEARN.en : ""; }
+  function wissenReply(text) {
+    window.livoNoted = false;
+    var r = katalog("late", text);
+    if (r) return r;
     try { r = askMode && window.livoWissen ? livoWissen.reply(text) : null; } catch (e) { r = null; }
     if (r) kind = window.livoKind === "talk" ? "talk" : "wissen";
     return r;
@@ -1190,7 +1220,7 @@
     var wa = W.q.test(s) && whenAnswer(s);
     if (wa && !(wa === W.none && exDate)) { // "Wann ist morgen was?" -> den Tag beantworten
       // "Wann wurde das Telefon erfunden?" ist keine eigene Frist: erst die Wissensdatenbank (wissen.js)
-      if (wa === W.none) { var known = wissenReply(text); if (known) return known; }
+      if (wa === W.none) { var known = wissenReply(text) || noted(); if (known) { if (window.livoNoted) kind = "help:miss"; return known; } }
       return wa;
     }
     // ein Tag: heute, morgen, übermorgen, am Sonntag, am 17. Januar (wie die Spracheingabe Daten liest)
@@ -1203,7 +1233,9 @@
     // Nichts davon erkannt: nur bei "Was steht an?" die Liste, sonst sagt Livo, dass sie die Frage nicht verstanden hat (help.js)
     try { lost = !hit && askMode && typeof livoUnsure === "function" ? livoUnsure(text, s, W.stop + " " + (TOPIC_STOP[LANG] || "")) : null; } catch (e) { lost = null; }
     // Nicht verstanden oder "geht leider nicht": erst die Wissensdatenbank (wissen.js), die meldet sonst die Frage
-    if (!hit && lost && (lost.k === "miss" || lost.k === "no")) { var kb = wissenReply(text); if (kb) return kb; }
+    if (!hit && lost && (lost.k === "miss" || lost.k === "no")) { var kb = wissenReply(text); if (kb) return kb; if (noted()) { kind = "help:miss"; return noted(); } }
+    // "Meine Waschmaschine stinkt": keine eigene Frist gefunden, aber vielleicht eine Alltagsantwort (katalog.js)
+    if (!hit && lost && lost.k === "none") { var kat = katalog("late", text); if (kat) return kat; }
     if (!hit && lost) kind = "help:" + lost.k;
     return hit || (lost ? lost.t : answerText(""));
   }

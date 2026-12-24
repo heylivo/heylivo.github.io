@@ -1,0 +1,89 @@
+50 Bei wie viel Grad wäscht man Handtücher?
+~ handtücher waschen temperatur | wie heiß handtücher waschen | handtücher wie viel grad | handtücher 40 oder 60 grad
+= Bei 60 Grad. Schau vorher auf das Etikett.
+> Handtücher waschen | d7
+# ?
+
+51 Wie oft sollte man Bettwäsche wechseln?
+~ bettwäsche wechseln | wie oft bett neu beziehen | wie oft bettwäsche waschen | wann bettwäsche wechseln | bettlaken wechseln wie oft
+= Etwa alle zwei Wochen. Wer viel schwitzt oder Allergien hat, wechselt besser jede Woche.
+> Bettwäsche wechseln | d14
+# ?
+
+52 Wie bekomme ich Rotweinflecken raus?
+~ rotwein fleck entfernen | rotwein auf dem teppich | rotwein auf der bluse was tun | wie entferne ich rotwein | rotweinfleck
+= Tupfe den Fleck sofort ab und reibe nicht. Dann mit kaltem Wasser ausspülen und bald waschen.
+> Reinigung: Fleck prüfen lassen | i2
+# ?
+
+53 Wie entkalke ich den Wasserkocher?
+~ wasserkocher entkalken | wasserkocher verkalkt | kalk im wasserkocher | wie oft wasserkocher entkalken | wasserkocher reinigen
+= Fülle Wasser mit etwas Zitronensäure ein und lass es kalt einwirken. Danach gut ausspülen und einmal frisches Wasser aufkochen.
+> Wasserkocher entkalken | m2
+# ?
+
+54 Wie lüfte ich richtig?
+~ richtig lüften | wie oft lüften | wie lange lüften im winter | stoßlüften wie lange | fenster kippen oder stoßlüften
+= Öffne die Fenster mehrmals am Tag ganz, statt sie zu kippen. Im Winter reichen etwa 5 Minuten.
+> Lüften | d1
+# Umweltbundesamt, nach Presseberichten
+
+55 Wie hoch sollte die Luftfeuchtigkeit in der Wohnung sein?
+~ luftfeuchtigkeit wohnung | ideale luftfeuchtigkeit | wie viel prozent luftfeuchtigkeit | luftfeuchtigkeit schlafzimmer | zu hohe luftfeuchtigkeit
+= Zwischen 40 und 60 Prozent. Im Winter ist weniger als 50 Prozent besser, damit kein Schimmel entsteht.
+> Luftfeuchtigkeit messen | m1
+# Umweltbundesamt, nach Öko-Test
+
+56 Wie warm sollte es in der Wohnung sein?
+~ raumtemperatur | ideale raumtemperatur | wie viel grad im schlafzimmer | wie viel grad im wohnzimmer | wie warm im schlafzimmer
+= Im Wohnzimmer etwa 20 Grad, im Schlafzimmer mindestens 16 Grad.
+> Heizung einstellen | y10-01
+# Umweltbundesamt, nach Presseberichten
+
+57 Wann muss man Rauchmelder austauschen?
+~ rauchmelder austauschen | wie lange hält ein rauchmelder | lebensdauer rauchmelder | wann rauchmelder erneuern | rauchmelder ersetzen
+= Spätestens nach 10 Jahren. Das Datum steht meist auf der Rückseite.
+> Rauchmelder austauschen | m120
+# Verbraucherzentrale
+
+58 Wie oft sollte man den Backofenfilter oder die Dunstabzugshaube reinigen?
+~ dunstabzugshaube reinigen | fettfilter reinigen wie oft | filter dunstabzugshaube sauber machen | wie oft dunstabzug putzen
+= Einen Fettfilter aus Metall etwa einmal im Monat. Viele passen in die Spülmaschine.
+> Fettfilter reinigen | m1
+# ?
+
+59 Wie oft sollte man die Matratze wechseln?
+~ matratze wechseln | wie lange hält eine matratze | wann neue matratze kaufen | lebensdauer matratze | matratze austauschen
+= Etwa alle 8 bis 10 Jahre.
+> Matratze prüfen | m12
+# ?
+
+83 Wie oft sollte man die Waschmaschine reinigen?
+~ waschmaschine stinkt | waschmaschine riecht was tun | waschmaschine sauber machen | waschmaschine reinigen | flusensieb reinigen | waschmaschine muffig
+= Etwa einmal im Monat leer bei 60 Grad laufen lassen. Wisch auch die Türdichtung trocken und reinige das Flusensieb.
+> Waschmaschine reinigen | m1
+# ?
+
+84 Wie oft sollte man den Kühlschrank reinigen?
+~ kühlschrank reinigen | kühlschrank putzen | wann kühlschrank sauber machen | kühlschrank auswischen wie oft | kühlschrank stinkt
+= Etwa alle 4 Wochen auswischen. Warmes Wasser mit etwas Spülmittel genügt.
+> Kühlschrank reinigen | m1
+# ?
+
+85 Wie oft sollte man Fenster putzen?
+~ fenster putzen | wie oft fenster putzen | wann fenster putzen | fenster streifenfrei putzen
+= Zwei- bis viermal im Jahr reicht meist. Putze nicht in der prallen Sonne, sonst gibt es Streifen.
+> Fenster putzen | m3
+# ?
+
+86 Wann entlüftet man die Heizung?
+~ heizung entlüften | wie oft heizung entlüften | heizung gluckert | heizkörper wird nicht warm entlüften | heizkörper entlüften
+= Einmal im Jahr, am besten vor dem Winter, oder wenn sie gluckert. Schau danach auf den Wasserdruck der Anlage.
+> Heizung entlüften | m12
+# ?
+
+87 Wie oft sollte man den Küchenschwamm wechseln?
+~ küchenschwamm wechseln | spülschwamm wie oft wechseln | wann küchenschwamm wegwerfen | spüllappen wechseln
+= Etwa jede Woche. Lass ihn nach dem Spülen gut trocknen.
+> Küchenschwamm wechseln | d7
+# ?

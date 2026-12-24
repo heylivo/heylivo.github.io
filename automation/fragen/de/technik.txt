@@ -1,0 +1,29 @@
+128 Wie oft sollte ich ein Backup machen?
+~ backup machen | datensicherung wie oft | wie oft daten sichern | handy backup wie oft | wie oft computer sichern
+= Am besten automatisch jeden Tag, sonst mindestens einmal im Monat. Heb wichtige Daten an zwei Orten auf.
+> Backup machen | m1
+# ?
+
+129 Wann sollte ich mein Passwort ändern?
+~ passwort ändern | wie oft passwort ändern | passwort wechseln wie oft | wann passwörter ändern | sicheres passwort
+= Sofort, wenn es gestohlen sein könnte. Sonst ist ein langes, eigenes Passwort für jedes Konto wichtiger als häufiges Wechseln.
+> Passwörter prüfen | m6
+# ?
+
+130 Wie schone ich den Handy-Akku?
+~ handy akku schonen | akku länger haltbar | handy akku schnell leer | wie lade ich mein handy richtig | akku nicht über 80 prozent laden
+= Lade ihn möglichst zwischen 20 und 80 Prozent und lass das Handy nicht in der Sonne liegen.
+> Akkuzustand prüfen | m6
+# ?
+
+131 Wie bekomme ich mehr Speicher auf dem Handy?
+~ handy speicher voll | speicherplatz freigeben handy | handy aufräumen | speicher auf dem handy freimachen
+= Lösche große Videos und Apps, die du nicht nutzt. Sichere wichtige Fotos vorher.
+> Handy aufräumen | m3
+# ?
+
+132 Wie oft sollte man den Router neu starten?
+~ router neu starten | wlan langsam router | wie oft router neustarten | internet langsam was tun | fritzbox neu starten
+= Nur wenn das Internet langsam ist oder ausfällt. Wichtiger ist, dass Updates automatisch installiert werden.
+> Router-Update prüfen | m3
+# ?

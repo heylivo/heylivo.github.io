@@ -1,0 +1,239 @@
+// heylivo: Fragenkatalog in "Frag Livo" (seit 24.12.2026) - ohne KI, ohne Datenbank, die Suche läuft auf dem Gerät.
+//   "Wie oft sollte man die Waschmaschine reinigen?" -> Antwort + Knopf "Erinnerung eintragen" (jeden Monat)
+//   "Ist heylivo kostenlos?"                        -> Fragen zu heylivo selbst (Gruppe "heylivo"), vor Bedienung und Kündigung
+// Einträge: app/fragen/<Sprache>/<Gruppe>.json, gebaut und geprüft mit automation/fragen/bauen.mjs - dort ändern, nie hier.
+//   { i: Nr, f: [Frage, weitere Formulierungen], a: Antwort, e: [Titel, Rhythmus], q: Quelle, u: Link, l: Land }
+//   Rhythmus: m1 = jeden Monat, m12 = jedes Jahr, d7 = jede Woche, y10-01 = jedes Jahr am 1. Oktober, i7 = einmal in 7 Tagen,
+//   l28 = 28 Tage vor einem Datum, das der Nutzer im Formular einträgt
+// Geladen wird erst beim Öffnen von "Frag Livo", jede Gruppe für sich. Fehlt eine Gruppe, geht alles andere weiter.
+//
+// Suche: seltene Wörter zählen mehr als häufige ("Schokolade" mehr als "Hund"), und Wörter, die der Katalog nicht kennt,
+// zählen voll dagegen. Darum bekommt "Darf mein Hund Zwiebeln essen?" nicht die Antwort zur Schokolade.
+// Lieber keine Antwort als eine falsche: Sind zwei Einträge fast gleich gut, antwortet Livo nicht aus dem Katalog.
+// Läuft auch in Node (automation/fragen/bauen.mjs testet damit). In index.html NACH wissen.js laden.
+
+(function (root) {
+  var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse"];
+  var VERSION = 1; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06;
+  // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
+  // Nur Sprachen, die hier stehen, haben einen Katalog.
+  var L = {
+    de: {
+      stop: "bis ab was wer wie wo wann warum wieso weshalb welche welcher welches welchen welchem wieviel viel viele lange oft haufig ist sind war waren wird werden wurde hat habe haben hast hatte kann kannst konnen konnte muss musst mussen darf durfen soll sollte sollten sollen soll gibt gibts es ein eine einen einem einer eines der die das den dem des dies diese dieser und oder mit von vom zu zum zur bei beim im in ins am an auf aus fur uber um nach vor als so ich du er sie wir ihr mir mich dir dich man mein meine meinen meinem meiner meines dein deine sich noch auch schon denn eigentlich genau bitte livo hey sag sage mal etwa ungefahr richtig besten am eher immer nur ja nein da dann dafur damit tun machen mache macht pro jede jeden jedes alle damit wenn ob nicht mehr sein bekomme brauche braucht brauchen brauch gut gute ideal ideale alt jahr jahre jahren tag tage tagen taglich stunde stunden minute minuten vorher halt halten haltbar haltbarkeit dauer dauert app heylivo kommen komme kommt stelle nehmen nehme will mochte wollen",
+      // schwache Wörter: zählen nur ein Drittel (sagen wenig über das Thema)
+      weak: "essen fressen trinken aufziehen monat monaten fertig hilft hilfe schlimm neu neue neuen neues geben gegeben benutzen kaufen finden schnell lassen bleiben gehen geht heute person kopf",
+      // gleiche Bedeutung (Wortstämme): das erste Wort steht für alle
+      same: ["kost bezahl zahl teuer preis", "gratis kostenlos umsonst", "handy telefon smartphone iphonehandy", "computer laptop pc notebook", "wechsel austausch tausch erneuer ersetz",
+        "reinig putz sauber saubermach", "pruf uberpruf kontrollier kontroll check", "erinner benachrichtig push", "losch entfern", "auftau tau", "konto account", "quitt kassenbo bon kassenzettel", "gegoss giess", "nutz benutz verwend"],
+      end: /(ungen|ung|ern|en|er|es|em|et|st|e|n|s|t)$/,
+      type: {
+        often: /(^| )(wie (oft|haufig|regelmassig)|in welchen abstanden|welchem abstand)( |$)/,
+        long: /(^| )(wie lang|wie lange|haltbar|haltbarkeit|halt|halten|dauert|dauer)( |$)/,
+        when: /(^| )(wann|wie fruh|wie zeitig|bis wann|ab wann|welche[nmr]? (monat|jahreszeit|zeitpunkt)|beste zeit)( |$)/,
+        much: /(^| )(wie viel|wieviel|wie viele|wieviele|menge)( |$)/,
+        warm: /(^| )(grad|temperatur|warm|heiss|kalt)( |$)/,
+        cost: /(^| )(kostet|kosten|teuer|preis)( |$)/,
+        where: /(^| )(wo|woher|wohin)( |$)/,
+        may: /(^| )(darf|durfen|giftig|erlaubt)( |$)/
+      },
+      mine: /(^| )(mein|meine|meinen|meinem|meiner|meines|habe ich|hab ich)( |$)/,
+      // "Wann ist Zahnarzt?", "Wann muss ich zum Flughafen?" meint die eigenen Fristen oder den Kalender
+      own: /^wann (ist|sind|war|habe|hab|hatte|muss ich (zum|zur|in|nach)|kommt)( |$)/, app: /(^| )(livo|heylivo|app)( |$)/
+    }
+  };
+  var data = {}; // Sprache -> { list, words, n }
+  var job = {};
+
+  function lang() { return typeof LANG !== "undefined" ? LANG : "de"; }
+  function simple(t) {
+    return String(t || "").replace(/[äöü]/gi, function (c) { return { "ä": "a", "ö": "o", "ü": "u" }[c.toLowerCase()]; })
+      .normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/ß/g, "ss").replace(/ł/g, "l").replace(/ς/g, "σ")
+      .replace(/[^\p{L}\d]+/gu, " ").trim();
+  }
+  var same = {};
+  function cut(w, l) {
+    var e = L[l].end, x = w;
+    for (var k = 0; k < 2; k++) { var y = x.replace(e, ""); if (y.length < 4) break; x = y; }
+    return x;
+  }
+  function stem(w, l) {
+    if (!same[l]) { same[l] = Object.create(null); L[l].same.forEach(function (g) { g = g.split(" "); g.forEach(function (x) { same[l][cut(x, l)] = g[0]; }); }); }
+    var x = cut(w, l);
+    return same[l][x] || x;
+  }
+  var stops = {};
+  function stopOf(l) {
+    if (!stops[l]) { stops[l] = {}; L[l].stop.split(" ").forEach(function (w) { stops[l][w] = 1; }); }
+    return stops[l];
+  }
+  function words(t, l) {
+    var st = stopOf(l), seen = {};
+    return simple(t).split(" ").filter(function (w) { return w.length > 1 && !st[w]; }).filter(function (w) {
+      var x = stem(w, l);
+      return seen[x] ? false : (seen[x] = 1);
+    });
+  }
+  function typesOf(t, l) {
+    var s = simple(t), T = L[l].type, out = {}, any = false;
+    Object.keys(T).forEach(function (k) { if (T[k].test(s)) { out[k] = 1; any = true; } });
+    return any ? out : null;
+  }
+
+  // Einträge für die Suche vorbereiten
+  function build(l, rows) {
+    var d = { l: l, list: [], exact: Object.create(null), df: Object.create(null), n: rows.length };
+    rows.forEach(function (r) {
+      var all = {}, types = {};
+      var forms = r.f.map(function (f) {
+        var w = words(f, l).map(function (x) { return stem(x, l); }), t = typesOf(f, l);
+        w.forEach(function (x) { all[x] = 1; });
+        if (t) Object.keys(t).forEach(function (k) { types[k] = 1; });
+        return w;
+      });
+      Object.keys(all).forEach(function (x) { d.df[x] = (d.df[x] || 0) + 1; });
+      d.list.push({ r: r, forms: forms, all: all, types: types });
+      r.f.forEach(function (f) { d.exact[simple(f)] = r; });
+    });
+    d.index = Object.create(null);
+    d.list.forEach(function (e, i) { Object.keys(e.all).forEach(function (x) { (d.index[x] = d.index[x] || []).push(i); }); });
+    return d;
+  }
+  var weaks = {};
+  function weight(d, x) {
+    var l = d.l;
+    if (!weaks[l]) { weaks[l] = Object.create(null); L[l].weak.split(" ").forEach(function (w) { weaks[l][stem(w, l)] = 1; }); }
+    return (weaks[l][x] ? 0.33 : 1) * Math.log(1 + Math.max(d.n, 200) / (d.df[x] || 1));
+  }
+  function near(a, b) { // höchstens ein Buchstabe anders, zu viel, zu wenig oder vertauscht
+    if (Math.abs(a.length - b.length) > 1 || a === b) return a === b;
+    var i = 0, p = a.length - 1, q = b.length - 1;
+    while (i < a.length && a[i] === b[i]) i++;
+    while (p >= i && q >= i && a[p] === b[q]) { p--; q--; }
+    return (p - i < 1 && q - i < 1) || (p - i === 1 && q - i === 1 && a[i] === b[q] && a[p] === b[i]);
+  }
+  // Wörter der Frage: bekannte bleiben, "Backofenreinigung" -> "Backofen" + "Reinigung", Tippfehler -> das bekannte Wort
+  function queryWords(t, l, d) {
+    var out = [];
+    function add(x) { if (out.indexOf(x) < 0) out.push(x); }
+    words(t, l).forEach(function (w) {
+      var x = stem(w, l);
+      if (d.index[x]) return add(x);
+      for (var i = 4; i <= w.length - 4; i++) {
+        var a = w.slice(0, i), b = stem(w.slice(i), l), c = [stem(a, l), stem(a.replace(/[sn]$/, ""), l)].filter(function (y) { return d.index[y]; })[0];
+        if (c && d.index[b]) { add(c); add(b); return; }
+      }
+      if (x.length >= 6) {
+        var hit = Object.keys(d.index).filter(function (y) { return y.length >= 6 && near(x, y); });
+        if (hit.length === 1) return add(hit[0]);
+      }
+      add(x);
+    });
+    return out;
+  }
+  // Die besten Einträge: [{ e, s }], s = 0 … 1
+  function rank(text, l, d, group) {
+    var q = queryWords(text, l, d), T = typesOf(text, l), sumQ = 0, cand = {}, out = [];
+    if (!q.length) return out;
+    var strong = q.filter(function (x) { return weight(d, x) > 0.4 * weight(d, ""); }).length; // ohne schwache Wörter
+    q.forEach(function (x) { sumQ += weight(d, x); (d.index[x] || []).forEach(function (i) { cand[i] = 1; }); });
+    Object.keys(cand).forEach(function (i) {
+      var e = d.list[i], top = 0, cov = 0;
+      if (group ? e.r.g !== group : e.r.g === "heylivo") return;
+      q.forEach(function (x) { if (e.all[x] === 1) cov += weight(d, x); });
+      cov /= sumQ;
+      e.forms.forEach(function (f) {
+        var both = 0, sumF = 0;
+        f.forEach(function (x) { var w = weight(d, x); sumF += w; if (q.indexOf(x) >= 0) both += w; });
+        var s = sumF ? 2 * both / (sumQ + sumF) : 0;
+        if (s > top) top = s;
+      });
+      // nur ein Inhaltswort ("Wie lange hält ein Kühlschrank?"): eine Formulierung muss genau dazu passen
+      var s = q.length < 2 ? top : 0.65 * top + 0.35 * cov;
+      // Ein wichtiges Wort der Frage kommt im Eintrag gar nicht vor ("Wie viel Wasser trinkt ein Hund am Tag?")
+      // - besonders, wenn es Thema eines anderen Eintrags ist ("Hund")
+      if (cov < 0.75) s -= q.some(function (x) { return d.index[x] && e.all[x] !== 1; }) ? 0.15 : 0.08;
+      // "Wie oft …?" und "Wie lange …?" sind verschiedene Fragen
+      if (T && Object.keys(e.types).length && !Object.keys(T).some(function (k) { return e.types[k]; })) s -= T.where || T.cost ? 0.35 : 0.15; // "Wo …?" und "Was kostet …?" erst recht
+      out.push({ e: e.r, s: s, n: strong });
+    });
+    return out.sort(function (a, b) { return b.s - a.s; });
+  }
+  function find(text, o) {
+    var l = lang(), d = data[l];
+    if (!d) return null;
+    var s = simple(text), x = d.exact[s];
+    if (x) return (x.g === "heylivo") === (o.group === "heylivo") ? x : null; // wörtlich dieselbe Frage
+    if (!o.group && L[l].own.test(s)) return null;
+    var r = rank(text, l, d, o.group), a = r[0], b = r[1], named = L[l].app.test(s);
+    if (!a || a.s < (o.group && named ? APP : o.min)) return null;
+    // "Was kostet das?" ohne heylivo, Livo oder App: nicht raten
+    // ein einzelnes Wort ("Zahnarzt") ist eine Suche in den eigenen Fristen
+    if (a.n < 2 && (o.group ? !named || (!typesOf(text, l) && s.split(" ").length < 4) : !typesOf(text, l))) return null;
+    if (b && a.s - b.s < GAP && (a.s < 0.97 || b.s >= 0.97)) return null;
+    return a.e;
+  }
+
+  function country() {
+    try { var c = typeof holidayCountry === "function" ? holidayCountry() : ""; if (c) return c; } catch (e) {}
+    return typeof HOLIDAY_DEFAULT !== "undefined" ? HOLIDAY_DEFAULT[lang()] || "" : "";
+  }
+  function put(l, rows) {
+    var c = country();
+    data[l] = build(l, rows.filter(function (r) { return !r.l || !c || r.l === c; }));
+  }
+  function load() {
+    var l = lang();
+    if (!L[l] || job[l] || typeof fetch !== "function") return job[l] || null;
+    var miss = 0;
+    return (job[l] = Promise.all(GROUPS.map(function (g) {
+      return fetch("fragen/" + l + "/" + g + ".json?v=" + VERSION).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+        .then(function (a) { a.forEach(function (x) { x.g = g; }); return a; }).catch(function () { miss++; return []; });
+    })).then(function (all) {
+      put(l, [].concat.apply([], all));
+      if (miss) job[l] = null; // beim nächsten Öffnen noch einmal versuchen
+    }));
+  }
+
+  // Rhythmus -> Vorgabe für das Formular (app.js)
+  function plan(code) {
+    var m = /^([mdiyl])(\d+)(?:-(\d+))?$/.exec(code || ""), t = today(), n, due;
+    if (!m) return null;
+    n = +m[2];
+    if (m[1] === "m") return { due: toISO(addMonths(t, n)), every: n, everyDays: 0, lead: n >= 6 ? 7 : 1 };
+    if (m[1] === "d") return { due: toISO(addDays(t, n)), every: 0, everyDays: n, lead: 0 };
+    if (m[1] === "i") return { due: toISO(addDays(t, n)), every: 0, everyDays: 0, lead: 0 };
+    if (m[1] === "l") return { due: "", every: 0, everyDays: 0, lead: n };
+    due = new Date(t.getFullYear(), n - 1, +m[3]);
+    if (due < t) due = new Date(t.getFullYear() + 1, n - 1, +m[3]);
+    return { due: toISO(due), every: 12, everyDays: 0, lead: 7 };
+  }
+  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."] };
+  function give(r) {
+    told = r;
+    root.livoSource = r.q ? { label: "Quelle: " + r.q, short: r.q, href: r.u || "" } : null;
+    var p = r.e ? plan(r.e[1]) : null;
+    if (p) { p.title = r.e[0]; p.label = typeof livoAddLabel === "function" ? livoAddLabel() : "+"; root.livoOffer = p; }
+    return r.a;
+  }
+
+  root.livoKatalog = {
+    load: load,
+    // Fragen zu heylivo selbst - vor Bedienung, Kündigung und Fristen
+    app: function (text) { var r = find(text, { min: SURE, group: "heylivo" }); return r ? give(r) : null; },
+    // Alltagsfragen vor der Fristensuche. Persönliche Fragen ("Wann ist mein Zahnarzttermin?") nur, wenn nach "wie oft",
+    // "wie viel" oder "darf" gefragt ist ("Wie oft muss ich meine Heizung entlüften?")
+    sure: function (text) {
+      var l = lang(), T = L[l] && typesOf(text, l);
+      if (L[l] && L[l].mine.test(simple(text)) && !(T && (T.often || T.much || T.may))) return null;
+      var r = find(text, { min: SURE });
+      return r ? give(r) : null;
+    },
+    // Ganz am Ende, wenn sonst niemand antwortet: etwas großzügiger
+    late: function (text) { var r = find(text, { min: LATE }); return r ? give(r) : null; },
+    // "Warum?" / "Woher weißt du das?" (talk.js): die Quelle der letzten Antwort
+    why: function () { return told ? (told.g === "heylivo" ? WHY[lang()][0] : WHY[lang()][told.q ? 1 : 2].replace("{q}", told.q)) : ""; },
+    // für automation/fragen/bauen.mjs
+    _: { put: function (l, rows) { data[l] = build(l, rows); }, rank: function (t, l, g) { return rank(t, l, data[l], g); }, find: function (t, o) { return find(t, o); }, groups: GROUPS, SURE: SURE, LATE: LATE }
+  };
+})(typeof window !== "undefined" ? window : globalThis);

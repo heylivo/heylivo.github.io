@@ -1,0 +1,71 @@
+60 Welche Nummer hat der Notruf?
+~ notruf nummer | welche nummer bei notfall | nummer der polizei | nummer der feuerwehr | wie rufe ich einen krankenwagen | notrufnummer rettungsdienst
+= Die 112 für Feuerwehr und Rettungsdienst, in der ganzen EU und kostenlos. Die Polizei erreichst du in Deutschland unter 110.
+> Notfallnummern aufschreiben | i1
+# ?
+
+61 Welche Nummer hat der ärztliche Bereitschaftsdienst?
+~ ärztlicher notdienst nummer | bereitschaftsdienst arzt | arzt am wochenende | arzt nachts erreichen | nummer 116117 | praxis zu wohin am feiertag
+= In Deutschland die 116 117, wenn die Praxis zu ist und es nicht lebensbedrohlich ist. In Lebensgefahr wähle die 112.
+> Hausarzt anrufen | i1
+# Bundesgesundheitsministerium
+
+62 Wo kann ich meine Bankkarte sperren lassen?
+~ karte verloren | bankkarte sperren | ec karte verloren was tun | kreditkarte sperren | girokarte gestohlen | nummer karte sperren
+= In Deutschland rund um die Uhr unter 116 116. Einige Banken haben eine eigene Nummer. Oft geht es auch in der Banking-App.
+> Neue Karte bei der Bank prüfen | i7
+# Sparkasse, Verbraucherzentrale
+
+63 Wie viel sollte man am Tag trinken?
+~ wie viel wasser am tag trinken | wie viel liter wasser pro tag | tägliche trinkmenge | wie viel soll ich trinken | genug wasser trinken
+= Gesunde Erwachsene etwa 1,5 Liter am Tag. Bei Hitze und Sport brauchst du mehr.
+> Wasser trinken | d1
+# DGE
+
+64 Wie viele Stunden Schlaf braucht ein Erwachsener?
+~ wie viel schlaf braucht man | wie viele stunden soll ich schlafen | schlafdauer erwachsene | wie lange schlafen ist gesund
+= Die meisten brauchen 7 bis 9 Stunden.
+> Früher ins Bett | d1
+# ?
+
+65 Wie oft sollte man die Zahnbürste wechseln?
+~ zahnbürste wechseln | wann neue zahnbürste | wie lange benutzt man eine zahnbürste | bürstenkopf wechseln | elektrische zahnbürste aufsatz wechseln
+= Etwa alle drei Monate, oder früher, wenn die Borsten abstehen.
+> Zahnbürste wechseln | m3
+# ?
+
+66 Wie lange sollte man Hände waschen?
+~ hände waschen wie lange | wie wäscht man hände richtig | wie viele sekunden hände waschen
+= Mindestens 20 Sekunden, mit Seife.
+> Seife nachkaufen | m1
+# ?
+
+103 Wie oft sollte man zum Zahnarzt gehen?
+~ zahnarzt wie oft | wie oft zahnarzt kontrolle | wie oft zur zahnkontrolle | bonusheft zahnarzt wie oft
+= Zur Kontrolle meist ein- bis zweimal im Jahr. In Deutschland zählt das jährliche Datum für dein Bonusheft.
+> Zahnarzt-Kontrolle | m6
+# ?
+
+104 Wie oft muss man Tetanus auffrischen?
+~ tetanus auffrischen | tetanusimpfung wie oft | wie lange hält tetanus | wann tetanus impfen | wundstarrkrampf impfung auffrischen
+= Als Erwachsener in der Regel alle 10 Jahre. Lass bei einer Wunde deinen Impfschutz ärztlich prüfen.
+> Tetanus auffrischen | m120
+# ?
+
+105 Wie oft sollte man die Hausapotheke prüfen?
+~ hausapotheke prüfen | hausapotheke kontrollieren | abgelaufene medikamente aussortieren | hausapotheke wie oft überprüfen
+= Einmal im Jahr. Sortiere Abgelaufenes aus und ersetze, was fehlt.
+> Hausapotheke prüfen | m12
+# ?
+
+106 Wann ist die beste Zeit für die Grippeimpfung?
+~ grippeimpfung wann | wann gegen grippe impfen | beste zeit grippeimpfung | grippe impfung monat
+= In Deutschland von Oktober bis Mitte Dezember. Ob sie für dich sinnvoll ist, sagt dir deine Arztpraxis.
+> Grippeimpfung | y10-01
+# ?
+
+107 Wie oft sollte man die Augen prüfen lassen?
+~ augen testen lassen wie oft | sehtest wie oft | wie oft zum augenarzt | wie oft zum optiker | augenarzt kontrolle
+= Mit Brille etwa alle ein bis zwei Jahre. Siehst du plötzlich schlechter, geh sofort zum Arzt.
+> Augen prüfen lassen | m24
+# ?
