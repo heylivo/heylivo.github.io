@@ -1,0 +1,521 @@
+108 How often should I deworm my dog?
+~ deworm a dog | dog worming how often | worming tablets dog | dog has worms
+= Four times a year is often recommended. It depends on how your dog lives. Ask your vet.
+> Deworm the dog | m3
+# ESCCAP | https://esccap.de/parasiten/wuermer/wie-oft-hunde-entwurmen
+
+109 How often should a cat go to the vet?
+~ cat vet how often | cat check-up | when to take my cat to the vet
+= Once a year for a check-up. From about seven years it needs extra visits, ask your vet.
+> Cat: vet | m12
+# HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
+
+110 Can my dog eat chocolate?
+~ dog ate chocolate | chocolate poisonous for dogs | is chocolate toxic to dogs | my dog has eaten chocolate
+= No, chocolate is poisonous for dogs. If yours has eaten some, call a vet at once.
+> Check with the vet | i0
+# Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf
+
+111 Can dogs eat grapes?
+~ dog ate grapes | are raisins bad for dogs | grapes poisonous dogs | dog ate raisins
+= No, grapes and raisins can damage a dog's kidneys. Call a vet at once if yours has eaten some.
+> Check with the vet | i0
+# Kleintierklinik Universität Bern | https://www.kleintierklinik.unibe.ch/e18883/e577296/e577300/pane577303/e577305/Traubenvergiftung_ger.pdf
+
+112 How often should I clean the litter tray?
+~ clean the litter box | change cat litter how often | cat litter how often | scoop the litter box
+= Remove droppings and clumps every day. Change clumping litter completely every two to four weeks, other litter every week.
+> Change the cat litter | d14
+# Zooplus | https://www.zooplus.de/magazin/katze/katzenhaltung/umgang-mit-katzenstreu
+
+218 Can dogs eat onions?
+~ dog ate onion | is garlic poisonous for dogs | onions toxic dogs | can cats eat onions
+= No, onions and garlic are poisonous for dogs and cats, even cooked. Call a vet at once if your pet has eaten some.
+> Check with the vet | i0
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/reisen-mit-dem-tier/vergiftung-hund/
+
+219 Can cats eat chocolate?
+~ cat ate chocolate | is chocolate poisonous for cats | chocolate toxic cats
+= No, chocolate is poisonous for cats too. Call a vet at once if your cat has eaten some.
+> Check with the vet | i0
+# Royal Canin | https://www.royalcanin.com/de/cats/health-and-wellbeing/what-foods-are-toxic-for-my-cat
+
+220 How often should a dog be vaccinated?
+~ dog vaccination how often | vaccinate my dog | dog jabs | rabies vaccination dog
+= Every year or every three years, depending on the vaccine. The next date is in the vaccination record, ask your vet.
+> Have the dog vaccinated | m12
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/impfung
+
+221 How often should I deworm my cat?
+~ deworm a cat | cat worming how often | worming tablets cat | indoor cat worms
+= Outdoor cats at least four times a year, indoor cats once or twice. Or have a stool sample tested. Ask your vet.
+> Deworm the cat | m3
+# ESCCAP | https://www.esccap.de/parasiten/wuermer/wie-oft-katzen-entwurmen
+
+222 How often should I walk my dog?
+~ walk the dog how often | how much exercise does a dog need | how long to walk a dog | dog walks per day
+= Usually three to four times a day. How much exercise it needs depends on age and breed.
+> Walk the dog | d1
+# Tractive | https://tractive.com/blog/de/gut-zu-wissen/gassi-gehen-mit-hund-wie-oft-ist-genug
+
+223 How often should I feed a dog?
+~ feed the dog how often | how much food for a dog | dog meals per day
+= Adult dogs usually twice a day, puppies three to four times. The amount is on the pack.
+> Buy dog food | m1
+# Royal Canin | https://www.royalcanin.com/de/dogs/weight-management/healthy-portioning
+
+224 How often should I feed a cat?
+~ feed the cat how often | how much food for a cat | cat meals per day
+= Several small portions a day are best, at least two. Fresh water must always be there.
+> Buy cat food | m1
+# Zooplus | https://www.zooplus.de/magazin/katze/katzenernaehrung/futtermenge-katze
+
+225 How do I protect my dog from ticks?
+~ tick protection dog | ticks dog | tick collar | flea and tick treatment
+= Check it after every walk and ask your vet for a tick treatment. Careful: some dog products are poisonous for cats.
+> Renew the dog's tick protection | m1
+# ESCCAP | https://esccap.de/tipps-gegen-zecken
+
+226 How do I remove a tick from my dog?
+~ tick on my dog | remove a tick dog | dog has a tick | pull out a tick dog
+= Grab it with a tick tool and pull it up slowly and evenly. Don't use oil or glue. Keep an eye on the spot.
+> Look at the tick bite | i7
+# ESCCAP | https://esccap.de/wie-entferne-ich-eine-zecke-richtig
+
+227 How often should I bathe a dog?
+~ bathe the dog | wash my dog | dog bath how often | dog smells
+= Only when it's really dirty or smells. Then use dog shampoo, not shampoo for people.
+> Bathe the dog | m3
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-baden
+
+228 How often should I trim my dog's nails?
+~ dog nails | cut dog claws | trim dog nails how often | dog nails too long
+= Usually every four to six weeks. If you hear them clicking loudly on a hard floor, they're too long.
+> Check the dog's nails | m1
+# Zooplus | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundekrallen-schneiden
+
+229 How long can a dog be left alone?
+~ dog home alone | leave the dog alone how long | can i leave my dog alone all day
+= Four to five hours at most, and only if it has learned to. Puppies much less.
+> Find a dog sitter | i7
+# web.de | https://web.de/magazine/ratgeber/haustiere/lange-hund-maximal-alleine-41429950
+
+230 Who looks after my pet when I'm on holiday?
+~ pet sitter | pet care holiday | cat sitter | dog boarding | where does my dog go during the holidays
+= Ask family and friends or book a pet hotel. For school holidays do it several months ahead.
+> Arrange pet care | l90
+# Tipp
+
+231 Does a cat have to be microchipped?
+~ microchip a cat | chip my cat | is a cat chip compulsory | cat microchip law
+= In many places it's compulsory for outdoor cats, and it always helps to find them again. Add the chip number to a pet register too.
+> Have the cat chipped | i14
+# Stadt Heidelberg | https://www.heidelberg.de/katzenschutz
+
+232 How often should I clean an aquarium?
+~ clean the aquarium | fish tank cleaning | aquarium water change | fish tank water how often
+= Change about a third of the water every week or two. Never all of it at once.
+> Aquarium: change water | d14
+# Zooplus | https://www.zooplus.de/magazin/aquaristik/aquarienpflege-wasseraufbereitung/wasserwechsel-aquarium
+
+233 How often should I clean a rabbit hutch?
+~ clean the rabbit hutch | rabbit cage cleaning | clean guinea pig cage | hamster cage cleaning
+= The toilet corner every day, all the bedding at least once a week.
+> Clean the cage | d7
+# Bremer Tierschutzverein | https://www.bremer-tierschutzverein.de/fileadmin/user_upload/DOWNLOAD/Infos_rund_ums_Tier_Haustiere/Die_Haltung_von_Zwergkaninchen.pdf
+
+949 How old do cats get?
+~ cat lifespan | how long do cats live | life expectancy cat
+= Cats can live up to 20 years. Good food, exercise and regular vet visits help.
+> Cat to the vet | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+950 How old do dogs get?
+~ dog lifespan | how long do dogs live | life expectancy dog
+= About 8 to 14 years, depending on breed and size. Small dogs usually live longer than big ones.
+> Dog to the vet | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+951 How much does a dog cost?
+~ cost of a dog | dog costs per month | how expensive is a dog | can i afford a dog
+= In Germany about 1,200 to 1,350 euros a year for food, tax, insurance and check-ups, so a good 100 euros a month. Vet bills come on top. A dog from a shelter costs about 300 to 550 euros.
+> Set money aside for the dog | m1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+952 How much does a cat cost?
+~ cost of a cat | cat costs per month | how expensive is a cat | can i afford a cat
+= In Germany about 800 euros a year for food, litter and check-ups, so nearly 70 euros a month. Vet bills come on top, plus 200 to 500 euros once for equipment.
+> Set money aside for the cat | m1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+953 Can cats drink milk?
+~ cat milk | is milk bad for cats | milk for my cat
+= No, adult cats don't tolerate cow's milk well because it contains lactose. Give fresh water. Lactose-free cat milk is fine as a rare treat.
+> Fresh water for the cat | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzen-richtig-ernaehren/
+
+954 Which plants are poisonous for cats?
+~ plants toxic to cats | cat ate a plant | cat safe plants | houseplants poisonous cats
+= Lilies are very dangerous, even their vase water. Pothos, peace lily, monstera, poinsettia, tulips, ivy, rubber plant and aloe vera are poisonous too. If your cat has eaten any, call the vet at once.
+> Check plants for the cat's safety | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+955 Are lilies poisonous for cats?
+~ lilies cats | cat ate lily | lily toxic cat
+= Yes, extremely. Even tiny amounts or the vase water can cause kidney failure. If your cat nibbled on one, go to the vet immediately.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+956 What is poisonous for dogs?
+~ toxic foods for dogs | what can dogs not eat | foods bad for dogs | dog poison
+= Chocolate, coffee, grapes, raisins, onions and the sweetener xylitol, for example in chewing gum. Human medicines are dangerous too. If you suspect something, call the vet at once and take the pack along.
+> Check the feeding area | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+957 What can cats not eat?
+~ toxic foods for cats | foods bad for cats | what is poisonous for cats
+= Chocolate, coffee, onions, garlic and chives are poisonous for cats. Human medicines are dangerous too. If you suspect something, call the vet at once.
+> Check the kitchen for dangers | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
+
+958 What do I do if my pet ate something poisonous?
+~ dog ate something poisonous | pet poisoned | dog poisoned | cat poisoned | poisoning pet
+= Go straight to the vet or animal hospital and call ahead. Take the pack or a leftover with you. Don't wait, some poisons only work hours later.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+959 Is xylitol poisonous for dogs?
+~ xylitol dog | dog ate chewing gum | dog ate sugar free gum | birch sugar dogs
+= Yes, very. Even small amounts, such as from sugar-free gum, can cause life-threatening low blood sugar. Go to the vet immediately.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
+
+960 Can dogs eat bones?
+~ bones for dogs | dog ate a bone | chicken bones dog | can my dog have a bone
+= Better not. Bones can injure dogs or cause constipation. Chew sticks from a pet shop are the better choice.
+> Get a chew for the dog | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+961 Can dogs eat raw pork?
+~ raw pork dog | can dogs eat pork | raw meat for dogs
+= No, raw pork is off limits. Dogs can catch Aujeszky's disease from it. Only give pork that is fully cooked.
+> Get dog food | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+962 How often should I feed a puppy?
+~ feed a puppy | puppy meals per day | puppy feeding schedule
+= Three to four times a day. From about six months, two meals are enough.
+> Feed the puppy | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hunde-richtig-ernaehren/
+
+963 How many litter trays do I need?
+~ number of litter boxes | how many litter boxes for two cats | litter tray place
+= Always one more than you have cats, so three for two cats. Put them in quiet spots where the cat can see the room.
+> Buy a litter tray | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+964 Can I keep just one cat?
+~ single cat | one cat or two | is my cat lonely | keep a cat alone
+= Two cats that get on well are better, especially if you're out a lot. Then they always have company.
+> Ask the shelter about a second cat | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
+
+965 How do I brush my cat's teeth?
+~ cat teeth cleaning | brush cat teeth | cat has bad breath | dental care cat
+= Two to three times a week is ideal, with toothpaste for cats. Get it used to it slowly. If its breath smells strongly, have the vet take a look.
+> Brush the cat's teeth | d3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/zahnpflege-und-zahngesundheit-bei-katzen/
+
+966 When should a cat be neutered?
+~ neuter a cat | spay my cat | castrate a cat | when to spay a cat | cost of neutering a cat
+= Best around sexual maturity, often at about six months. Your vet will tell you the right time. In Germany it costs about 150 to 300 euros.
+> Make the neutering appointment | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/kastration-von-katzen/
+
+967 How do I protect my pet from fireworks?
+~ dog afraid of fireworks | fireworks pets | new year's eve dog | cat scared of fireworks
+= Don't leave your pet alone. Close windows and shutters, turn the radio or TV up a little and set up a quiet retreat. Outside, secure your dog with a double lead days before.
+> Prepare a quiet place for the pet | y12-30
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/
+
+968 Does a dog have to be secured in the car?
+~ dog in the car | dog seat belt | transport a dog by car | driving with a dog
+= In many countries, including Germany, yes, and it's always safer. Use a transport box, a belt with harness or a dog guard. Plan breaks with water.
+> Get a car harness for the dog | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
+
+969 Can I leave a dog in the car in summer?
+~ dog in hot car | leave the dog in the car | dog locked in a car
+= No, not even briefly and not with an open window. A car in the sun quickly gets deadly hot. If you see an animal in distress, look for the owner and call the police.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
+
+970 How long is a dog pregnant?
+~ dog pregnancy | gestation dog | my dog is pregnant | how many puppies does a dog have
+= About 63 to 65 days, so around nine weeks. Usually three to twelve puppies are born.
+> Call the vet about the pregnant dog | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+971 How old do rabbits get?
+~ rabbit lifespan | how long do rabbits live
+= Dwarf rabbits live about eight to ten years. So plan for the long term before you get any.
+> Rabbit to the vet | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+972 Can I keep a single rabbit?
+~ keep one rabbit | how much space does a rabbit need | is my rabbit lonely
+= No, always keep at least two together. Two rabbits need at least six square metres, a normal cage is too small. Males should be neutered.
+> Plan the rabbit enclosure | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+973 What do rabbits eat?
+~ rabbit food | what to feed a rabbit | can rabbits eat bread
+= Mainly hay, which should always be there, plus fresh greens and vegetables. Grain and bread are not for them. Fresh water every day.
+> Refill the hay | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/zwergkaninchen/
+
+974 How old do guinea pigs get?
+~ guinea pig lifespan | how long do guinea pigs live
+= About six to eight years.
+> Guinea pig to the vet | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+975 Can I keep a single guinea pig?
+~ keep one guinea pig | how many guinea pigs together | is my guinea pig lonely
+= No, they live best in a small group of three or more. Ideal are one neutered male and two females. Don't put them with rabbits or hamsters.
+> Plan the guinea pig enclosure | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+976 What do guinea pigs eat?
+~ guinea pig food | what to feed a guinea pig
+= Hay that is always there, and fresh greens and vegetables every day. Plus fresh water.
+> Feed the guinea pigs | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/meerschweinchen/
+
+977 How old do hamsters get?
+~ hamster lifespan | how long do hamsters live
+= Golden hamsters only live about two to three years.
+> Clean the hamster cage | d7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+978 Is a hamster a good pet for children?
+~ hamster for kids | good pet for children | hamster as a pet | which pet for my child
+= Not really. Hamsters sleep in the day, are noisy at night and don't like cuddles. They prefer to live alone, so never two in one cage.
+> Talk about a suitable pet | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+979 How old do budgies get?
+~ budgie lifespan | how long do budgies live | parakeet lifespan
+= Up to 15 years.
+> Budgie to the vet | m12
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+980 Can I keep a single budgie?
+~ keep one budgie | is my budgie lonely | how many budgies
+= No, keep at least two, because they need other budgies. Let them fly freely in the room every day with the windows closed.
+> Let the budgies fly | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+981 When should I feed the birds?
+~ feed birds when | bird feeding in winter | feed garden birds | bird feeder
+= Food helps birds most in frost and snow. Keep the feeding place clean and dry. In areas with a lot of farming it can make sense all year.
+> Refill the bird food | d3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/vogelfuetterung/
+
+982 What do birds eat in winter?
+~ bird food winter | what to feed birds | can birds eat bread | food for robins
+= Sparrows and finches like sunflower seeds and grain, others prefer oats with a little fat. Nothing salted or seasoned. Bread isn't suitable.
+> Buy bird food | i3
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/vogelfuetterung/
+
+983 How do I help a hedgehog?
+~ found a hedgehog | hedgehog in the garden | hedgehog food | hedgehog in winter
+= Give it fresh water, but never milk. Before hibernation young ones need at least 550 grams, adults a kilo. If it seems weak or hurt or is out in winter, call a hedgehog rescue or a vet.
+> Check on the hedgehog | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/igel/
+
+984 What do I do if a baby bird fell out of its nest?
+~ found a baby bird | baby bird on the ground | injured bird | bird fell out of nest
+= Watch it from a distance first, because the parents often keep feeding it. If it's hurt, call a bird rescue or a vet. If it's in danger, put it in a nearby bush.
+> Check on the bird | i0
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/jungvoegel/
+
+985 What do I do if my pet has run away?
+~ my cat is missing | lost dog | my dog ran away | lost cat | cat hasn't come home
+= Search nearby first and ask the neighbours. Tell the animal shelter, the police and the pet register where the chip is listed. Put up notes with a photo.
+> Ask at the animal shelter | i1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+986 How do I register my pet?
+~ register a pet | register a microchip | pet register | change address pet chip
+= Have the vet chip your pet, then enter the number in a pet register. The chip alone isn't enough. Change your address there when you move.
+> Register the pet | i7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
+
+987 How do I help animals in the heat?
+~ pets in the heat | dog in summer heat | water for birds in summer | hot weather animals
+= Put out a flat bowl of fresh water and change it every day. Walk the dog early in the morning and late in the evening, never on hot tarmac.
+> Fill up the water bowl | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/wildtiere-und-hitze/
+
+1257 Can dogs eat cheese?
+~ cheese for dogs | is cheese bad for dogs | dog ate cheese
+= Yes, a small piece now and then is fine.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1258 Can dogs eat apples?
+~ apples for dogs | are apples good for dogs | apple seeds dog
+= Yes, a few ripe pieces a day are fine. Take out the seeds first, they contain a precursor of cyanide.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-aepfel-essen
+
+1259 Can dogs eat avocado?
+~ avocado dogs | dog ate avocado | is avocado toxic to dogs
+= No. Avocados contain persin, which can be poisonous for dogs. If yours has eaten some, call the vet.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1260 Can dogs eat nuts?
+~ nuts for dogs | dog ate macadamia nuts | can dogs eat peanuts | walnuts dog
+= Better not. Macadamia nuts and black walnuts are poisonous for dogs, even four macadamias can be too many. If yours has eaten any, call the vet at once.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-nuesse-essen
+
+1261 Can dogs eat bananas?
+~ banana for dogs | are bananas good for dogs
+= Yes, ripe and peeled. For dogs under ten kilos one piece a week is enough, because bananas have a lot of sugar.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-bananen-essen
+
+1262 Can dogs eat eggs?
+~ egg for dogs | raw egg dog | boiled egg dog
+= Yes, ideally boiled. Raw eggs can contain salmonella, which makes dogs ill too.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-eier-essen
+
+1263 Can dogs eat carrots?
+~ carrots for dogs | raw carrot dog
+= Yes, carrots are fine for dogs.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1264 Can dogs eat rice or pasta?
+~ rice for dogs | pasta for dogs | can dogs eat potatoes | can dogs eat noodles
+= Yes, your dog may eat rice and pasta, and potatoes only when cooked.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1265 Can dogs eat tomatoes or peppers?
+~ tomatoes for dogs | bell pepper dog | are tomatoes bad for dogs
+= Ripe tomatoes yes, but only a little. Raw peppers don't belong in the bowl.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1266 Can dogs eat melon or raspberries?
+~ watermelon for dogs | can dogs eat strawberries | fruit for dogs | berries for dogs
+= Melon and raspberries are fine in small amounts, melon without seeds. Grapes, raisins and lemon are off limits.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/welche-menschlichen-nahrungsmittel-sind-schlecht-fuer-den-hund
+
+1267 What do I do if my dog has diarrhoea?
+~ dog diarrhea | dog has diarrhoea | dog upset stomach | dog runny poo
+= If it lasts more than 48 hours, there's blood or your dog seems weak, go to the vet. With puppies, call after just six hours.
+> Call the vet | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/durchfall-beim-hund
+
+1268 What do I do if my cat won't eat?
+~ cat not eating | cat won't eat | cat lost appetite | cat hasn't eaten
+= If it eats nothing at all for more than 24 hours, it urgently needs a vet. The same goes if it eats much less for several days.
+> Call the vet | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/appetitlosigkeit
+
+1638 Can dogs eat bread?
+~ bread for dogs | dog ate dough | dog ate bread
+= Yes, a small piece of dry bread now and then doesn't harm a healthy dog. Fresh yeast or sourdough bread isn't for dogs, and raw dough is dangerous: go to the vet at once.
+> -
+# Pets Deli | https://www.petsdeli.de/en/magazin/hunde/hunde-ernaehrung/duerfen-hunde-brot-essen
+
+1639 How much water does a dog need per day?
+~ dog water per day | dog doesn't drink | dog drinks a lot | how much should a dog drink
+= About 60 millilitres per kilo of body weight, so a 10-kilo dog around 600. More in heat, with sport and dry food. If it suddenly drinks much more or nothing at all, ask the vet.
+> Refill the water bowl | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-trinkt-nicht-ursachen-behandlung
+
+1640 Can cats eat tuna?
+~ tuna for cats | is tuna bad for cats | canned tuna cat
+= Yes, a small portion in its own juice every few weeks. Tuna in oil or with seasoning isn't for cats. A cat with kidney problems had better not have any.
+> -
+# familie.de | https://www.familie.de/artikel/duerfen-katzen-thunfisch-essen-oder-ist-er-gefaehrlich--h36xj2v435
+
+1641 Why does my cat eat grass?
+~ cat eats grass | cat grass | is grass good for cats
+= It probably helps it get rid of hair and things it can't digest, but it isn't fully understood. Offer cat grass and keep poisonous plants away.
+> Buy new cat grass | d28
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzenernaehrung/das-richtige-katzengras
+
+1642 How do I stop my cat scratching the sofa?
+~ cat scratches the sofa | cat scratching furniture | cat scratching post | cat scratches the couch
+= Put a sturdy scratching post right next to the sofa and praise it when it uses it. Cover the spot on the sofa for a while. Don't scold, scratching matters to cats.
+> -
+# Tipp
+
+1643 How do I stop my dog pulling on the lead?
+~ dog pulls on the leash | leash training | lead training dog | dog pulling
+= Stop as soon as the lead goes tight and only walk on when it's loose. Praise and a treat when it walks beside you. Practise briefly every day, it takes a few weeks.
+> Practise walking on the lead | d1
+# Tipp
+
+1644 How do I house-train a puppy?
+~ house train a puppy | puppy pees in the house | potty train a puppy | puppy toilet training
+= Take it out right after sleeping, eating and playing and praise it there. Every two hours is a good rhythm. Don't scold, many are house-trained at four to six months.
+> -
+# Tipp
+
+1645 What do I need for a new cat?
+~ getting a cat | new kitten checklist | cat supplies | we are getting a cat
+= Carrier, litter tray with litter, separate bowls for food and water, scratching post, food and a quiet retreat. Make a vet appointment soon.
+> Vet appointment for the cat | i7
+# Tipp
+
+1646 What do I need for a puppy?
+~ getting a puppy | new puppy checklist | puppy supplies | getting a dog
+= Bed, two bowls, puppy food, lead with harness, toys, poo bags and a box for the car. Think of the vet, liability insurance and registering your dog where it's required.
+> Register the dog | i7
+# Tipp
+
+1974 Why does my dog bark so much?
+~ dog barks a lot | stop my dog barking | dog won't stop barking
+= Often from boredom, fear, guarding or for attention. Find the trigger, give more exercise and brain games and praise every quiet minute. Don't shout back.
+> -
+# Tipp
+
+1975 How do I teach my dog to sit?
+~ teach a dog sit | train my dog | dog training basics | puppy training
+= Hold a treat over its nose and move it slowly back, then it sits down. Say “sit” at that moment and reward at once. Better two minutes five times a day than one long session.
+> Practise with the dog | d1
+# Tipp
+
+1976 Why does my dog shed so much?
+~ dog sheds a lot | dog losing hair | dog moulting | dog hair loss
+= Usually it's the coat change in spring and autumn, which takes six to eight weeks. Brush daily then. Let the vet look at bald patches, itching or flakes.
+> Brush the coat | d2
+# Tipp
+
+1977 What do I do if my cat won't use the litter tray?
+~ cat pees outside the litter box | cat can't pee | cat pees on the bed | cat not using litter tray
+= If it can't pee at all or cries while trying, go to the vet immediately, that's an emergency. If it goes elsewhere: keep the tray clean, choose a quiet spot, try other litter and ask the vet too.
+> -
+# Tipp
+
+1978 How much does pet insurance cost?
+~ pet insurance | dog insurance cost | cat insurance | is pet insurance worth it
+= In Germany often from 15 euros a month for a cat and 30 for a dog, surgery-only cover is cheaper. The older the pet, the more it costs.
+> Compare pet insurance | i7
+# Tipp
+
+1979 How do I introduce two cats?
+~ introduce a new cat | second cat introduction | cats don't get along | cats fighting
+= Slowly: first separate rooms, swap blankets, then feed them through a grid. Keep meetings short and put up with hissing. It takes days to weeks. Each needs its own tray and bowl.
+> -
+# Tipp

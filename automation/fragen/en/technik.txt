@@ -1,0 +1,485 @@
+128 How often should I back up my data?
+~ make a backup | how do i back up my computer | backup how often | save my data
+= Ideally automatically every day, otherwise at least once a month. Keep important data in two places.
+> Make a backup | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html
+
+129 When should I change my password?
+~ change my password how often | change password | do i need to change my password regularly
+= At once if it might have been stolen. Otherwise a long, different password for each account matters more than frequent changes.
+> Check passwords | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+130 How do I make my phone battery last longer?
+~ phone battery care | protect phone battery | charge phone overnight | phone battery drains fast
+= Charge it between 20 and 80 percent if you can, and don't leave the phone in the sun.
+> Check the battery health | m6
+# Heise | https://www.heise.de/tipps-tricks/Akku-schonen-so-laden-Sie-Ihre-Geraete-richtig-4856872.html
+
+131 How do I get more storage on my phone?
+~ phone storage full | free up space on phone | no storage left | memory full
+= Delete big videos and apps you don't use. Back up important photos first.
+> Tidy up the phone | m3
+# Tipp
+
+132 How often should I restart the router?
+~ restart the router | reboot router how often | reset the router
+= Only when the internet is slow or fails. It's more important that updates install automatically.
+> Check router updates | m3
+# Tipp
+
+278 How do I back up my photos?
+~ back up photos | save my photos | photos in the cloud | keep my pictures safe
+= Turn on automatic cloud backup or copy them to a hard drive. Best do both.
+> Back up photos | m1
+# Tipp
+
+279 How often should I install updates?
+~ software updates | install updates | do i need to update my phone | system update
+= Best automatically and right away, especially security updates.
+> Check updates | m1
+# BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Updates-Browser-Open-Source-Software/Wichtige-Softwareupdates/wichtige-softwareupdates_node.html
+
+280 How do I create a secure password?
+~ strong password | safe password | password tips | password manager | good password
+= At least 12 characters and a different one for every account. A password manager remembers them for you.
+> Check passwords | m6
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+281 What is two-factor authentication?
+~ two factor authentication | 2fa | two step verification | turn on 2fa
+= After the password you also need a code, for example from your phone. Turn it on for email and banking.
+> Set up two-factor login | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/starke-passwoerter-so-gehts-11672
+
+282 What do I do if my phone was stolen?
+~ phone stolen | stolen phone | someone stole my phone | block my sim card
+= Locate and lock it from another device, block the SIM card and change important passwords. Then go to the police.
+> Order a new SIM card | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/handy-diebstahl
+
+283 What do I do if my phone fell into water?
+~ phone fell in water | wet phone | phone in the toilet | phone got wet | rice for wet phone
+= Switch it off at once, dry it and don't charge it. Let it air dry, without a hairdryer and without rice.
+> Test the phone after drying | i2
+# t3n | https://t3n.de/news/smartphone-wasserschaden-was-tun-578601/
+
+284 Why is my wifi so slow?
+~ slow wifi | internet is slow | slow internet | improve wifi signal | bad wifi
+= Put the router in an open, central spot, not behind furniture. Restart it and measure the speed right next to it.
+> Measure the internet speed | m6
+# Tipp
+
+285 How long does a laptop last?
+~ laptop lifespan | how old can a laptop get | when to buy a new laptop | how long does a computer last
+= Usually about five to seven years. A new battery or an SSD can often extend that.
+> Clean and check the laptop | m12
+# Tipp
+
+286 How do I clean my phone?
+~ clean my phone | clean phone screen | disinfect phone | clean the display
+= With a soft, slightly damp cloth. No abrasive cleaners, and keep the ports dry.
+> Clean the phone | d7
+# Tipp
+
+288 Where do I dispose of old phones?
+~ recycle old phone | dispose of electronics | old electronics recycling | e-waste
+= Never in household waste. Take batteries to the collection box in a shop, and devices to the recycling centre or bigger electronics shops.
+> Drop off electronic waste | m6
+# Umweltbundesamt | https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/alte-elektrogeraete-richtig-entsorgen
+
+289 How often should I shut down my computer?
+~ shut down computer | turn off the computer every night | restart computer how often
+= Restart it at least once a week, then updates finish installing.
+> Restart the computer | d7
+# Tipp
+
+302 How long does a phone battery last?
+~ phone battery lifespan | new phone battery | replace phone battery | battery worn out
+= Usually about two to three years. If it empties very fast, a new battery is often better than a new phone.
+> Have the battery checked | m12
+# Tipp
+
+303 How do I take a screenshot on my phone?
+~ take a screenshot | screenshot iphone | screenshot android | how to screenshot
+= Usually press the side button and volume down briefly together. On an iPhone without a home button it's the side button and volume up.
+> Tidy up screenshots | m3
+# Tipp
+
+304 What do I do if my phone is frozen?
+~ phone frozen | phone not responding | phone screen black | phone won't turn on
+= Restart it by holding the buttons down longer. If the screen stays black, charge it for half an hour and try again.
+> Back up the phone | m1
+# Tipp
+
+305 How do I connect Bluetooth headphones?
+~ connect headphones | bluetooth pairing | pair bluetooth headphones | headphones won't connect | connect airpods
+= Put the headphones in pairing mode and open the Bluetooth settings on your phone. Tap the name of the headphones there.
+> Charge the headphones | d7
+# Tipp
+
+306 How do I print from my phone?
+~ print from phone | print from iphone | wireless printing | print a photo from my phone
+= Phone and printer must be on the same wifi. Open the document, tap “Share” and then “Print”.
+> Check the printer ink | m3
+# Tipp
+
+307 How do I empty the recycle bin on my computer?
+~ empty the recycle bin | empty trash on mac | delete files permanently
+= Right-click the recycle bin and choose “Empty”. Look inside first, afterwards the files are usually gone.
+> Tidy up the computer | m3
+# Tipp
+
+308 How do I find a file on my computer?
+~ find a file | where is my download | lost file on computer | search files
+= Press the Windows key, or Command and Space on a Mac, and type the name. Look in the “Downloads” folder too.
+> Sort the files | m3
+# Tipp
+
+309 How do I keep my inbox tidy?
+~ clean up my inbox | inbox full | too many emails | organise emails
+= Unsubscribe from newsletters you don't read and delete old emails with big attachments. Ten minutes a month is often enough.
+> Tidy up the inbox | m1
+# Tipp
+
+310 What do I do if my computer is slow?
+~ computer slow | slow laptop | speed up my computer | pc is slow | computer freezes
+= Restart it and close programs you don't need. Then check the free storage and install open updates.
+> Tidy up the computer | m3
+# Tipp
+
+311 How do I clean my keyboard and mouse?
+~ clean keyboard | clean my mouse | crumbs in keyboard | sticky keyboard
+= Switch the device off and gently tap out the keyboard. Then wipe it with a slightly damp cloth.
+> Clean the keyboard | m3
+# Tipp
+
+312 How do I share my phone's internet?
+~ hotspot | mobile hotspot | tethering | use phone as hotspot | share mobile data
+= Turn on the “hotspot” in the settings and connect the other device to the wifi name shown. It uses your mobile data.
+> Check the data allowance | m1
+# Tipp
+
+313 How do I save mobile data?
+~ save mobile data | use less data | data used up | data saver mode
+= Load videos and updates only on wifi and turn on data saver in the settings. There you also see which app uses the most.
+> Check data usage | m1
+# Tipp
+
+604 What do I do if the printer won't print?
+~ printer not printing | printer not working | printer offline | printer prints streaks
+= Switch printer and computer off and on, and check paper, ink and wifi. Delete stuck print jobs. If there are streaks, run the nozzle cleaning.
+> Buy printer ink | i3
+# Tipp
+
+605 What do I do if the wifi doesn't work?
+~ wifi not working | no internet | internet is down | wifi won't connect | internet not working
+= Unplug the router, wait 30 seconds and plug it back in. If that doesn't help after a few minutes, check on your phone if your provider reports an outage.
+> Call the internet provider | i1
+# Tipp
+
+606 Where do I find my wifi password?
+~ wifi password | forgot my wifi password | what is my wifi password | network key
+= It's usually on the bottom of the router. If it was changed, look in the wifi settings of a phone or computer that's connected.
+> Write down the wifi password | i1
+# Tipp
+
+607 How do I share my wifi with guests?
+~ share wifi | guest wifi | wifi qr code | give guests my wifi password
+= Turn on the guest wifi in the router, then your home network stays protected. Many phones also show a QR code to scan in the wifi settings.
+> Set up guest wifi | i7
+# Tipp
+
+608 What do I do if I forgot my password?
+~ forgot password | reset password | can't log in | password not working
+= Tap “Forgot password” on the sign-in page. You'll get an email or text to reset it. Save the new one in a password manager.
+> Sort the passwords | i7
+# Tipp
+
+609 How do I find my lost phone?
+~ lost my phone | find my phone | where is my phone | track my phone
+= On another device open “Find My” from Apple or “Find My Device” from Google. There you can make it ring, locate it and lock it.
+> Turn on phone tracking | i1
+# Tipp
+
+610 How do I transfer data to a new phone?
+~ transfer data to new phone | set up new phone | move from android to iphone | copy contacts to new phone
+= Put both phones next to each other and follow the transfer steps during setup. Make a backup first, in WhatsApp also inside the app.
+> Set up the new phone | i3
+# Tipp
+
+611 What do I need to do before selling my old phone?
+~ sell my old phone | factory reset phone | reset phone to factory settings | erase my phone
+= Back up your data, sign out of Apple or Google and reset it to factory settings. Take out the SIM card too.
+> Sell the old phone | i7
+# Tipp
+
+612 How do I delete photos from my phone?
+~ delete photos | recover deleted photos | deleted photos by mistake | clean up photos
+= Select them in the gallery and tap the bin. They usually stay in “Recently deleted” for about 30 days and can be restored there.
+> Sort out photos | m3
+# Tipp
+
+613 How do I delete an app?
+~ delete an app | uninstall an app | remove app from phone
+= Hold the app icon and choose “Remove app” or “Uninstall”. That doesn't end a running subscription, you cancel that separately.
+> Sort out apps | m3
+# Tipp
+
+614 How do I delete my Instagram or Facebook account?
+~ delete instagram | delete facebook account | close my facebook | deactivate instagram | delete tiktok account
+= Search the settings for “Delete account”, usually under account management. Download your photos first. Final deletion often comes after about 30 days.
+> Delete the account | i3
+# Tipp
+
+615 How do I clear the cache?
+~ clear cache | clear browser cache | delete cookies | clear browsing history
+= Open the browser settings, then privacy and “Clear browsing data”. After that you have to sign in again on some sites.
+> Clear the browser data | m3
+# Tipp
+
+616 How do I recognise a fake shop?
+~ fake shop | is this shop real | is this website a scam | online shop scam
+= Beware of extremely low prices, only advance payment and missing company details. Search the shop's name with the word “reviews” before you buy.
+> Check the shop | i1
+# Tipp
+
+618 How do I notice a virus on my computer?
+~ computer virus | virus on my laptop | malware | my computer is infected | remove virus
+= It gets slow, shows strange windows or opens pages by itself. Disconnect the internet, run a full virus scan and then change your passwords on another device.
+> Run a virus scan | m1
+# Tipp
+
+619 How do I make a video smaller?
+~ compress a video | video too big to send | send a large video | video file too large
+= Upload it to cloud storage and just send the link. Or trim the video in the gallery and choose a lower resolution.
+> Send the video | i1
+# Tipp
+
+620 How do I scan a document with my phone?
+~ scan a document | scan with phone | scan to pdf | scan document iphone
+= On an iPhone it works in “Notes” or “Files” with the camera, on Android in Google Drive under “Scan”. Both save it as a PDF.
+> Scan documents | i3
+# Tipp
+
+621 How do I scan a QR code?
+~ scan a qr code | qr code scanner | how do qr codes work | read a qr code
+= Open the camera, point it at the code and tap the link that appears. Check first if the address looks trustworthy.
+> Try a QR code | i1
+# Tipp
+
+622 How do I silence my phone at night?
+~ do not disturb | silence phone | mute phone at night | turn off notifications at night
+= Set “Do not disturb” with fixed times in the settings. The alarm still rings, and you can let important contacts through.
+> Set up do not disturb | i1
+# Tipp
+
+623 How do I extend my laptop's battery life?
+~ laptop battery | laptop battery drains fast | laptop battery life | save laptop battery
+= Dim the screen, close programs you don't need and turn on power saving. For a long life keep the battery mostly between 20 and 80 percent.
+> Check the laptop battery | m6
+# Tipp
+
+624 Why is my phone getting hot?
+~ phone hot | phone overheating | hot phone while charging | phone gets warm
+= Often it's games, navigation, sun or charging. Take off the case, close apps and put it in the shade, never in the fridge. If the battery swells, stop using it.
+> Have the phone checked | i1
+# Tipp
+
+625 Why is my phone not charging?
+~ phone won't charge | phone not charging | charging port dirty | charger not working
+= Try another cable and charger first. Often there's dust in the port, which you can carefully remove with a wooden stick while the phone is off.
+> Buy a charging cable | i3
+# Tipp
+
+626 How do I join a video call?
+~ video call | zoom meeting | video conference | microsoft teams call | video meeting tips
+= Open the invitation link a few minutes early and test sound and camera. Sit facing the light and mute yourself when you're not speaking.
+> Test the video call | i0
+# Tipp
+
+627 How do I create an email address?
+~ new email address | create an email account | set up gmail | open an email account
+= Pick a provider like Gmail or Outlook, choose a simple name and a strong password. Add a recovery number too.
+> Set up the email address | i1
+# Tipp
+
+628 How do I unsubscribe from a newsletter?
+~ unsubscribe | stop spam emails | too much spam | newsletter unsubscribe
+= There's usually an “Unsubscribe” link at the very bottom of the email. With unknown senders don't click anything, mark it as spam.
+> Unsubscribe from newsletters | i7
+# Tipp
+
+629 What size TV suits my room?
+~ tv size | how big should my tv be | tv size and distance | which tv size
+= Divide your viewing distance in centimetres by about four. At 2.5 metres (8 feet) that's around 60 inches if you like it big, otherwise a little less.
+> Measure for the TV | i7
+# Tipp
+
+1104 Do I get money back if the internet is down?
+~ internet outage compensation | refund for internet outage | internet down for days
+= In Germany yes: for a complete outage you're due compensation from the third day after reporting it. Rules differ elsewhere. Report the fault at once and note the date.
+> Ask the internet provider | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-langsam-oder-ausgefallen-was-betroffene-tun-koennen-12763
+
+1105 When can I cancel my phone contract?
+~ cancel phone contract | mobile contract notice period | end my phone contract | cancel my mobile contract
+= In Germany at the end of the minimum term with one month's notice at most, and after that any time with one month's notice. Elsewhere check your contract.
+> Cancel the phone contract | l35
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/anbieter-wechseln-so-ermitteln-sie-ihren-kuendigungstermin-13709
+
+1106 Does my phone cost extra abroad in the EU?
+~ roaming charges | data roaming | phone abroad | roaming in the eu | use my phone abroad
+= With an EU contract not within the EU, you surf and call like at home. In Switzerland, Turkey, on ships and planes it can get very expensive, so turn data roaming off there.
+> Check data roaming | l1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internationales-roaming-bei-wlan-und-mobilfunk-kostenfallen-vermeiden-27954
+
+1107 How do I protect myself from unwanted phone subscriptions?
+~ unwanted subscription on my phone bill | charges on my phone bill | third party charges | premium sms
+= Ask your mobile provider to block third-party charges, in many countries that's free. Check the bill every month and dispute unknown items in writing at once.
+> Check the phone bill | m1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/drittanbietersperre-schutz-vor-ungewollten-abos-12613
+
+1108 My account was hacked, what do I do?
+~ hacked | my account was hacked | instagram hacked | facebook hacked | someone is in my account
+= Change the password at once, also everywhere else you use it. Turn on two-factor login and warn your contacts. If you can't get in, use the provider's help pages.
+> Change passwords | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/erste-hilfe-bei-gehackten-onlinekonten-63228
+
+1109 I got a “Hi Mum” message, what is it?
+~ hi mum scam | hi mom text | hello mum new number | scam message whatsapp | someone pretends to be my child
+= Very likely a scam. Don't transfer anything and call your child on the old number. Block the sender, and report it to the police if you've already paid.
+> Warn the family about the scam | i1
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/hallo-mama-hallo-papa-betrugsversuche-ueber-whatsapp-und-sms-72910
+
+1110 How do I sell safely online?
+~ sell safely online | marketplace scam | safe payment online ads | buyer sends me a link
+= Only write in the platform's chat and don't open payment links someone sends you. Never enter card details to receive money. Pick-up and cash are safest.
+> Check the ad | i3
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/betrug-mit-kleinanzeigen-diese-maschen-sollten-sie-kennen-110389
+
+1111 My parcel hasn't arrived, what do I do?
+~ parcel not arrived | package lost | package not delivered | lost parcel | delivery missing
+= Contact the seller, not the carrier. If you buy from an online shop in the EU or UK, the seller bears the risk until it reaches you. Set a deadline for a replacement or refund.
+> Ask the seller about the parcel | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083
+
+1112 Can I return something without the original packaging?
+~ return without original packaging | return without box | threw away the box return
+= For online purchases in the EU, yes, you can withdraw without the original packaging. But pack the item well so it arrives in one piece.
+> Send the parcel back | i2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/muss-ich-online-bestellte-ware-in-der-originalverpackung-zurueckschicken-28096
+
+1205 How do I make my old phone faster?
+~ speed up my phone | phone is slow | slow phone | old phone lagging
+= Free at least ten percent of the storage, delete unused apps and restart it. Then install updates. If that doesn't help, back up and reset to factory settings.
+> Tidy up the phone | m3
+# Tipp
+
+1206 How do I change my ringtone?
+~ change ringtone | set a ringtone | different ringtone for a contact
+= In the settings under “Sound” you'll find “Ringtone”. For single people do it in the contacts under “Edit”.
+> Change the ringtone | i1
+# Tipp
+
+1207 How do I make the text on my phone bigger?
+~ bigger text on phone | font size | make letters bigger | text too small | increase font size
+= In the settings under “Display”, then “Font size” or “Text size”. Move the slider to the right until you can read everything well.
+> Set the font size | i1
+# Tipp
+
+1208 How do I set an alarm on my phone?
+~ set an alarm | alarm clock on phone | does the alarm ring on silent | alarm didn't ring
+= Open the “Clock” app, tap “Alarm” and then the plus. It usually rings even when the phone is on silent. Check the volume first.
+> Set the alarm | d1
+# Tipp
+
+1209 How do I write a message on WhatsApp?
+~ send a whatsapp message | whatsapp voice message | delete a whatsapp message | use whatsapp
+= Open a chat, type your text at the bottom and tap the arrow. The microphone records a voice message. To delete one, hold it and choose “Delete for everyone”.
+> Write to the family on WhatsApp | i1
+# Tipp
+
+1210 How do I back up my WhatsApp chats?
+~ whatsapp backup | move whatsapp to a new phone | save whatsapp chats | restore whatsapp
+= In WhatsApp under “Settings”, “Chats” and “Chat backup”. Back up before changing phones and sign in on the new one with the same number.
+> Back up WhatsApp chats | m1
+# Tipp
+
+1211 How do I block a number?
+~ block a number | block a caller | stop spam calls | block someone on whatsapp | unblock a number
+= Open the call list, tap the number and choose “Block”. In WhatsApp tap the name at the top of the chat. You undo it in the same place.
+> Check blocked numbers | m6
+# Tipp
+
+1212 How do I connect my phone to the TV?
+~ connect phone to tv | screen mirroring | cast to tv | mirror iphone to tv | smart view
+= Both must be on the same wifi. Pull down the quick settings on your phone, tap “Screen mirroring” or “Smart View” and pick the TV. Otherwise use an HDMI cable.
+> Get an HDMI cable | i3
+# Tipp
+
+1213 What do I do if the TV has no picture?
+~ tv no picture | tv not working | tv no signal | tv screen black | remote control not working
+= Unplug it for a minute and switch the TV back on. Check the chosen input, such as HDMI 1, and the cables. If the remote doesn't react, change the batteries.
+> Buy remote control batteries | i1
+# Tipp
+
+1214 How do I make a PDF?
+~ make a pdf | save as pdf | convert to pdf | photo to pdf | word to pdf
+= Open the file or photo, choose “Print” and as the printer “Save as PDF”. In Word it works with “Save as”.
+> Save the document as a PDF | i1
+# Tipp
+
+1215 How do I copy and paste text?
+~ copy and paste | copy text | paste text | copy paste on phone | ctrl c ctrl v
+= On a computer select the text, copy with Ctrl and C and paste with Ctrl and V. On a phone hold a word and tap “Copy”, then hold in the new field and tap “Paste”.
+> Copy the text | i0
+# Tipp
+
+1720 What is artificial intelligence?
+~ what is ai | artificial intelligence | how does ai work | what is chatgpt | is ai dangerous
+= Programs that learn from very many examples, for instance to write text or recognise pictures. They often sound sure but can be wrong. Check what matters and don't enter private data.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz
+
+1721 What is the cloud?
+~ cloud storage | what is cloud storage | how does the cloud work | is the cloud safe
+= Storage on the internet: your files are on a provider's computers. You can reach them from any device and lose nothing if your phone breaks. Protect it with a strong password and a second factor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cloud_Computing
+
+1722 What is a VPN?
+~ vpn | do i need a vpn | how does a vpn work | free vpn
+= A protected tunnel for your data on the internet. It's useful in open wifi, like in a café, or for working from home. Free providers often sell your data.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtual_Private_Network
+
+1723 What are cookies on websites?
+~ cookies | accept cookies | cookie banner | should i accept cookies | what are internet cookies
+= Small files a website stores in your browser, for example for the shopping basket or ads. Feel free to click “Reject” or “Necessary only”. You can delete them in the browser settings.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/HTTP-Cookie
+
+1724 What does 5G mean?
+~ 5g | what is 5g | difference between 4g and 5g | what is lte
+= The fifth generation of mobile networks, faster than 4G, which is also called LTE. You need a suitable phone, a suitable plan and coverage where you are.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/5G
+
+1725 How much internet speed do I need?
+~ internet speed | how many mbps do i need | mbps for streaming | good internet speed
+= Alone 50 Mbit per second is often enough, for a family with streaming 100 or more is comfortable. A 4K film needs about 25. Do a speed test next to the router first.
+> -
+# Tipp
+
+1726 How do I set up a phone for older people?
+~ phone for seniors | phone for grandma | set up phone for elderly | easy phone for parents
+= Big text, louder ringtone, only the most important apps on the first page. Add favourites with photos and enter emergency contacts. Write the three most important steps on a note.
+> -
+# Tipp
+
+1727 How do I add an emergency contact on my phone?
+~ emergency contact | medical id iphone | emergency information phone | ice contact
+= On an iPhone in the “Health” app under “Medical ID”, on Android in the settings under “Safety and emergency”. Then helpers see it even when the phone is locked.
+> Add an emergency contact | i1
+# Tipp

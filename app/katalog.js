@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 20; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 21; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -81,11 +81,11 @@
       },
       mine: /(^| )(my|mine|our|do i have|have i got)( |$)/,
       howto: /^(how (do|can|should|to) |why |what (do|can|should) i |can i |may i |should i |do i need |which )|(^| )what (to do|can i do|should i do|do i do)$/,
-      fact: / (best time|possible|bad|spoiled|ripe|first tooth)( |$)/,
+      fact: /^when (is|are|does|do) (?!(my|our|i (?!have to )|we) )/, plain: /(^| )should i( |$)|^(who|what|why|how do) /, // exact(): word for word in the catalogue, so "When is strawberry season?" is no own deadline
       back: /cancel|return|refund|withdraw|exchange/,
       own: /^who .*(today|tomorrow|right now|this week)( |$)|^when (am|do|did|will) (i|we)( |$)|^when (is|are|was|were|does|do|did|will) (the |my |our )?|^how (many|much) .*(do i have|have i) left$|^how old (is|are|am|was) (my|our|i)( |$)|^how (many|much|long)( .*)? (until|till|to go)( |$)/,
       app: /(^| )(livo|heylivo|app)( |$)/,
-      never: /^(labou?r|independence|memorial|boxing) day$|(^| )(bank|public) holidays?( |$)|^(and )?in \S+( \S+)?$|(^| )(what time is it|time zone|time difference|how (is|will) (the weather|it)|what s the weather|will it rain|is it raining|how (warm|cold|hot) (is|will))( |$)|^what s the time/,
+      never: /^(labou?r|independence|memorial|boxing) day$|(^| )(bank|public) holidays?( |$)|^(and )?in \S+( \S+)?$|(^| )(what time is it|time zone|time difference|how (is|will) (the weather|it)|\d+ (times|plus|minus|divided|x|percent of)|what s the weather|will it rain|is it raining|how (warm|cold|hot) (is|will))( |$)|^what s the time/,
       asks: /^(how|what|when|where|why|which|who|may|can|could|must|should|is|are|do|does|need|will) ./,
       next: /^((and|or|but)( (what|how) about| with| for| in)?|(what|how) about)( |$)|^(?=how |when )/
     }
@@ -348,7 +348,7 @@
       var l = lang(), d = data[l], s = simple(text), x = d && d.exact[s], T = x && typesOf(text, l);
       if (!x || x.g === "heylivo" || L[l].never.test(s) || (L[l].own.test(s) && !L[l].fact.test(s))) return null;
       if (s.split(" ").length < (L[l].back.test(s) ? 3 : 4)) return null; // Stichwörter suchen zuerst in den eigenen Fristen
-      return T && (T.when || T.long) && L[l].mine.test(s.replace("habe ich", "")) ? null : give(x);
+      return T && (T.when || T.long) && !(L[l].plain && L[l].plain.test(s)) && L[l].mine.test(s.replace("habe ich", "")) ? null : give(x);
     },
     sure: function (text) {
       var l = lang(), T = L[l] && typesOf(text, l);

@@ -1,0 +1,527 @@
+118 How often should I measure my child's shoe size?
+~ check children's shoes | kids shoe size how often | do my child's shoes still fit | how much room in kids shoes
+= With small children about every 2 to 3 months. There should be a good centimetre of space at the front.
+> Measure the children's shoes | m3
+# Tipp
+
+119 When should I look for a nursery place?
+~ apply for daycare when | when to register for kindergarten | find a nursery place | childcare place how early
+= As early as possible, often a year ahead. Your town sets the deadlines.
+> Apply for a nursery place | i7
+# Tipp
+
+120 When should I buy school supplies?
+~ school supplies when to buy | back to school shopping | buy school things
+= Best 3 to 4 weeks before school starts. Then there's still plenty of choice.
+> Buy school supplies | l28
+# Tipp
+
+121 How often should I sort out toys?
+~ declutter toys | sort out toys | too many toys | clear out the playroom
+= Twice a year works well, for example before the birthday and before Christmas.
+> Sort out the toys | m6
+# Tipp
+
+122 How many hours of sleep does a school child need?
+~ sleep for school children | how much sleep does a 7 year old need | bedtime for school kids | how much sleep does a 10 year old need
+= Usually 9 to 11 hours. Fixed times in the evening help.
+> Adjust the bedtime | l7
+# DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
+
+249 When should a baby first go to the dentist?
+~ first dentist visit baby | baby dentist when | child's first dental check
+= From the first tooth, usually in the first year. After that about every six months.
+> Dentist for the child | m6
+# AOK | https://www.aok.de/pk/leistungen/kinder-familien/zahnarztbehandlung-kinder/
+
+250 How much sleep does a baby need?
+~ baby sleep hours | how much does a newborn sleep | how long should a baby sleep | newborn sleep
+= Newborns about 16 to 18 hours a day, from four months about 14 to 16. Every child is different.
+> Write down sleeping times | d1
+# DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
+
+254 How much pocket money is right?
+~ pocket money | how much allowance for kids | pocket money by age | allowance for a 10 year old
+= Small amounts every week from about age six, monthly from about ten. Choose a sum you can keep up and let your child decide how to spend it.
+> Pay the pocket money | d7
+# DKB, nach Deutschem Jugendinstitut | https://www.dkb.de/finanzwissen/taschengeld
+
+255 How much screen time is good for children?
+~ screen time kids | how much tv for children | screen time by age | how long can my child watch tv
+= Under three ideally none, from three to six at most 30 minutes a day. Older children need clear rules.
+> Talk about media rules | m3
+# kindergesundheit-info.de | https://www.kindergesundheit-info.de/themen/medien/alltagstipps/mediennutzung/hoechstdauer/
+
+256 How do I organise a children's birthday party?
+~ kids birthday party | plan a children's party | children's birthday ideas | organise a kids party
+= Invite as many children as your child's new age. Plan two to three hours, a few games and simple food.
+> Plan the children's party | l21
+# Tipp
+
+257 How often should I sterilise baby bottles?
+~ sterilise bottles | boil baby bottles | clean baby bottles | how long to sterilise bottles
+= In the first three to six months ideally once a day. Clean them thoroughly after every feed.
+> Replace teats and dummies | m2
+# Öko-Test | https://www.oekotest.de/kinder-familie/Babyflaschen-sterilisieren-Welche-drei-Methoden-am-besten-sind_11794_1.html
+
+259 How do we share the housework in the family?
+~ share chores | divide housework | chores for kids | family chore chart
+= Write down all the tasks and share them out again every week. Even small children can set the table or tidy toys.
+> Share out the chores again | d7
+# Tipp
+
+260 What do I need in my hospital bag for the birth?
+~ hospital bag | what to pack for the hospital birth | labour bag | hospital bag checklist
+= ID, maternity notes, comfortable clothes, wash things and clothes for the baby. Pack it about six weeks before the due date.
+> Pack the hospital bag | l42
+# Tipp
+
+261 How do I find a babysitter?
+~ find a babysitter | babysitter wanted | looking for a babysitter | good babysitter
+= Ask friends and neighbours, the nursery or an agency. Arrange a first meeting beforehand.
+> Look for a babysitter | i7
+# Tipp
+
+658 How do I write a birthday card?
+~ birthday card | what to write in a birthday card | birthday wishes | happy birthday text | birthday message
+= For example: “Happy birthday! I wish you health, lots of joy and wonderful moments in your new year.” A shared memory makes it personal.
+> Write the birthday card | l5
+# Tipp
+
+659 What do I write in a wedding card?
+~ wedding card | wedding wishes | wedding message | congratulations on your wedding
+= For example: “Congratulations on your wedding! We wish you love, laughter and many happy years together.”
+> Write the wedding card | l7
+# Tipp
+
+660 What do I write in a sympathy card?
+~ condolence card | sympathy card | condolences message | what to say when someone dies
+= Short and honest, for example: “I'm so sorry for your loss. I'm thinking of you and I'm here if you need me.” A nice memory of the person helps.
+> Send a sympathy card | i1
+# Tipp
+
+661 What do I write in a new baby card?
+~ new baby card | congratulations on the baby | baby card message | birth congratulations
+= For example: “Congratulations on your new baby! We're so happy for you and wish your little family lots of joy and health.”
+> Send a new baby card | i2
+# Tipp
+
+662 What do I write in a Christmas card?
+~ christmas card text | christmas wishes | merry christmas message | christmas greetings
+= For example: “Merry Christmas and a happy, healthy New Year! We wish you peaceful days with the people you love.”
+> Write Christmas cards | y12-05
+# Tipp
+
+663 What do I write in a get well card?
+~ get well soon card | get well wishes | message for someone who is ill | get well message
+= For example: “Get well soon! Rest and take all the time you need. We're thinking of you.”
+> Send a get well card | i1
+# Tipp
+
+664 What should I give for a birthday?
+~ birthday present ideas | gift ideas | what to give someone for their birthday | birthday gift for a friend | present for my mum
+= Time together almost always goes down well: a meal, a day out or concert tickets. Or think of what the person mentioned lately. Write such ideas down at once.
+> Get a present | l10
+# Tipp
+
+665 How much money should I give for a wedding?
+~ wedding gift money | how much to give at a wedding | cash gift wedding | wedding present amount
+= As a guest often about 50 to 100 euros per person, close family usually more. What counts is what suits you.
+> Get the wedding present | l10
+# Tipp
+
+666 What should I give for a new baby?
+~ baby gift ideas | newborn present | gift for new parents | baby shower gift
+= Practical gifts are clothes for three months and older, a voucher or a home-cooked meal. Feel free to ask the parents what's missing.
+> Get a baby present | i7
+# Tipp
+
+667 What should I give as a housewarming gift?
+~ housewarming present | housewarming gift ideas | gift for a new home | moving in present
+= Bread and salt are traditional. A plant, a nice bottle of olive oil or a tool set go well with it.
+> Get a housewarming present | i5
+# Tipp
+
+668 What should I bring as a guest?
+~ what to bring to a dinner | small gift for the host | host gift | invited to dinner what to bring
+= Something small is enough: flowers, wine, chocolates or something homemade. Ask beforehand if you can bring some food.
+> Get a gift for the host | i1
+# Tipp
+
+669 What can I do with kids when it rains?
+~ rainy day with kids | indoor activities for kids | kids are bored | rainy day activities children
+= Build a den, bake biscuits, paint, do a treasure hunt at home, or go to the indoor pool, a museum or the library.
+> Plan an outing | i2
+# Tipp
+
+670 What can I do at the weekend?
+~ weekend ideas | things to do at the weekend | what to do on sunday | day trip ideas
+= A hike, a market, a museum, a bike ride, a picnic or a games night with friends. Plan just one fixed thing, then there's time to rest.
+> Plan an outing | i2
+# Tipp
+
+671 How do I get my child to sleep?
+~ child won't sleep | bedtime routine | my child doesn't want to go to bed | put a child to sleep
+= A fixed routine helps: wash, brush teeth, read, lights out, always at the same time. Screens off at least an hour before.
+> Bedtime routine | d1
+# Tipp
+
+672 How do I wean my child off the dummy?
+~ get rid of the pacifier | stop using a dummy | pacifier weaning | dummy fairy
+= First keep it for falling asleep only and explain the goodbye. Many children like to swap it for a present from the dummy fairy.
+> Say goodbye to the dummy | i14
+# Tipp
+
+673 How do children get potty trained?
+~ potty training | toilet training | when are children dry | my child won't use the potty
+= Every child has its own pace, often it works in the daytime between two and four years. Offer the potty without pressure and give praise. If you're worried, ask the children's doctor.
+> Ask the children's doctor | i7
+# Tipp
+
+674 How do I help my child with homework?
+~ help with homework | homework struggles | my child won't do homework | homework tips
+= Help with fixed times, a quiet place and short breaks, but let your child think. If it often doesn't work, talk to the teacher.
+> Homework | d1
+# Tipp
+
+675 What belongs in a lunch box?
+~ lunch box ideas | packed lunch for school | healthy lunch box | school snack ideas
+= Wholemeal bread with cheese or a spread, vegetable sticks, fruit and water. Sweets only now and then. Let your child help choose, then less comes back.
+> Prepare the lunch box | d1
+# Tipp
+
+676 What do I put in a school cone?
+~ school cone | german school cone | first day of school gift | schultuete
+= Pencils, a lunch box, a drinking bottle, a book, a small game and something sweet. Put heavy things at the bottom.
+> Make the school cone | l21
+# Tipp
+
+677 How does my child learn to ride a bike?
+~ teach my child to ride a bike | learn to cycle child | child bike riding | ride a bike without training wheels
+= It's easiest after a balance bike, often at four to five years. Practise on an empty, flat space with a helmet and hold their back, not the handlebars.
+> Practise cycling | i7
+# Tipp
+
+678 How does my child learn to swim?
+~ swimming lessons child | teach my child to swim | swimming course for kids
+= A swimming course usually suits children from about five. Waiting lists are long, so sign up early. Never leave children alone near water, even if they can swim.
+> Sign up for swimming lessons | i7
+# Tipp
+
+679 How do I prepare a sibling for the new baby?
+~ prepare older child for baby | second baby sibling | jealous sibling | big brother jealous of baby
+= Tell them early, let them help and take time every day just for the older child. A small present from the baby helps at the first meeting.
+> Time with the older child | d1
+# Tipp
+
+680 How do you celebrate a baby shower?
+~ baby shower | baby shower ideas | when is a baby shower | plan a baby shower
+= Usually four to eight weeks before the due date. Plan small snacks, a few games and a wish list, so nothing comes twice.
+> Plan the baby shower | l28
+# Tipp
+
+681 How do I prepare for the start of nursery?
+~ starting nursery | first day at kindergarten | settling in at daycare | child cries at nursery
+= Allow about two to four weeks for settling in. Short, clear goodbyes help. Label slippers, spare clothes and rain jacket with the name.
+> Prepare for the nursery start | l28
+# Tipp
+
+682 How do I find time for myself?
+~ time for myself | me time | no time for myself | i need a break
+= Put a fixed hour a week in your calendar like an appointment and take turns with your partner, family or friends. Small breaks in the day count too.
+> Time for myself | d7
+# Tipp
+
+1059 When can a baby start solid food?
+~ start solids | first baby food | when to start weaning | baby porridge when | introduce solid food
+= After the fourth month at the earliest and by the start of the seventh at the latest. It's a good time when your baby sits with a little help and is curious about your food. If unsure, ask the children's doctor.
+> Start with solid food | m1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/beikosteinfuehrung/
+
+1060 How long can I keep a baby bottle?
+~ keep formula milk | leftover baby milk | how long is formula good | reheat a baby bottle
+= Two hours at most, then the milk must be thrown away. It's best to make every bottle fresh, and never reheat leftovers.
+> Buy more formula | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/alltagstipps/0-12-monate/saeuglingsmilch-zubereitung/
+
+1061 How much should a child drink?
+~ how much water for kids | how much should a 4 year old drink | child doesn't drink enough
+= Between two and six years about three quarters of a litre to one litre a day. Water and unsweetened tea are best. On hot days it can be more.
+> Fill the child's water bottle | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/trinken-getraenke/
+
+1062 How often should I bathe a baby?
+~ bathe the baby | baby bath how often | how long to bathe a baby | newborn bath
+= Once or twice a week is enough, five to ten minutes each time. Never leave your baby alone, not even for a moment.
+> Bathe the baby | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/baden/
+
+1063 When does the umbilical cord fall off?
+~ umbilical cord stump | belly button newborn | navel care baby | cord stump smells
+= Usually within two weeks of birth. Keep the navel clean and dry. If it gets red, wet or smells, show it to the midwife or children's doctor.
+> Look at the navel | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/nabelpflege/
+
+1064 When do babies become shy of strangers?
+~ stranger anxiety | baby cries with strangers | separation anxiety baby | baby is clingy
+= Usually between six and eight months. It's normal and shows that your baby recognises familiar people. Give it time and stay close.
+> Plan a quiet visit | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/erste-gefuehle/fremdeln/
+
+1065 When does a child say its first words?
+~ first words baby | when do babies talk | my child doesn't talk yet | when does a baby say mama
+= Most children say their first words between one and one and a half years. Some are earlier, others need longer. If you're worried, mention it at the next check-up.
+> Mention speech at the check-up | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/
+
+1066 How many words does a two year old say?
+~ two year old vocabulary | how many words at 2 | speech development 2 years | my 2 year old doesn't talk much
+= At about 20 months it's often between 50 and 200 words, so the range is wide. Talk, sing and read a lot with your child. If it's far fewer, ask the children's doctor.
+> Read a picture book | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/
+
+1067 When does a baby get its first teeth?
+~ first teeth baby | when do babies teethe | teething age | baby teething
+= Usually between six and eight months. Some babies are earlier or later. Start brushing with the very first tooth.
+> Get a baby toothbrush | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/zahnentwicklung/
+
+1068 How many milk teeth does a child have?
+~ baby teeth number | number of milk teeth | when are all baby teeth in
+= 20 milk teeth. They're usually all there at about two and a half years.
+> Make a dentist appointment for the child | m6
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/zahnentwicklung/
+
+1069 How should a baby sleep?
+~ safe sleep baby | baby sleeping position | can my baby sleep on its tummy | baby blanket or sleeping bag
+= In the first year always on its back, in a sleeping bag, without pillow or blanket. Safest is its own cot in the parents' room. Keep the room smoke-free and not too warm.
+> Get a fitting baby sleeping bag | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen/
+
+1070 When does a baby sleep through the night?
+~ baby sleep through the night | baby wakes up at night | when do babies sleep all night
+= At about six months many babies sleep around six hours in a row, by their first birthday six to eight. Waking up briefly at night is quite normal.
+> Introduce a fixed bedtime | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/babyschlaf/
+
+1071 Why does my baby cry so much?
+~ baby cries a lot | baby won't stop crying | crying baby what to do | colic baby
+= Lots of crying is normal at first, most around week six, and less after three months. Hold your baby close. Never shake it, that is life-threatening, and get help if your strength runs out.
+> -
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/schreien/
+
+1072 At what age can children learn to swim?
+~ when can kids learn to swim | swimming lessons what age | learn to swim age
+= Most children are ready at about five. Courses fill up early, so sign up in good time. Always stay close to the water, even when your child can swim.
+> Sign the child up for swimming | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/3-6-jahre/schwimmen-lernen/
+
+1073 At what age can a child ride a balance bike?
+~ balance bike age | balance bike from what age | when to buy a balance bike
+= From about two to three years. A well-fitting helmet belongs to it from the start, and practise away from traffic.
+> Get a child's helmet | i3
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/1-3-jahre/spiel-und-fahrzeuge/
+
+1074 When can a baby go in the sun?
+~ baby in the sun | sunscreen for babies | can a baby wear sun cream | newborn sun
+= In its first year your baby should not be in direct sun at all. Shade, light clothes and a sun hat protect best. Avoid sun cream in the first year if you can.
+> Pack the baby's sun hat | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/sonnenschutz/kinderhaut-schuetzen/
+
+1075 What are night terrors?
+~ night terrors | child screams at night | night terror child | toddler screaming in sleep
+= Your child screams in deep sleep and can't be comforted. Stay there, make sure it doesn't get hurt, and wait. After a few minutes it sleeps on and remembers nothing in the morning.
+> Plan a calm evening for the child | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/schlafprobleme/naechtliche-aengste/
+
+1076 How much sleep does a toddler need?
+~ toddler sleep | how much sleep does a 2 year old need | how much sleep does a 3 year old need
+= At two years about 12 to 13 hours, at three or four about 11 to 12. Up to two hours more or less is normal.
+> Put the child to bed | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/1-6-jahre/schlafbedarf/
+
+1077 How long should I breastfeed?
+~ breastfeeding how long | when to stop breastfeeding | breastfeed for how many months
+= Ideally six months of full breastfeeding, at least until the start of the fifth month. After that you can carry on alongside solid food as long as you both like.
+> Talk to the midwife about breastfeeding | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/stillen/
+
+1078 Can I drink coffee while breastfeeding?
+~ coffee while breastfeeding | alcohol while breastfeeding | caffeine breastfeeding | breastfeeding what not to drink
+= Only small amounts of coffee, and it's best to avoid alcohol completely. Both pass into breast milk. Drink plenty of water instead.
+> Drink enough water | d1
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/ernaehrung/stillen/ernaehrung-der-mutter/
+
+1079 Until when is bedwetting normal?
+~ bedwetting | child wets the bed | bed wetting age | my son wets the bed
+= Until about five it's normal, then most children are dry at night too. Don't scold, your child doesn't do it on purpose. If it still happens often after that, ask the children's doctor.
+> Ask the doctor about bedwetting | i7
+# kindergesundheit-info.de (BIÖG) | https://www.kindergesundheit-info.de/themen/schlafen/schlafprobleme/bettnaessen/
+
+1228 What can I play with a baby?
+~ play with a baby | games for babies | baby activities | tummy time
+= Peekaboo, finger games, singing and a cloth to grab are enough. Put your baby on its tummy often while awake, with toys in reach. If it turns away, it needs a break.
+> Play with the baby | d1
+# Tipp
+
+1229 What can I make with a toddler?
+~ crafts for toddlers | salt dough | crafts for kids | crafting with children | salt dough recipe
+= Salt dough always works: knead two cups of flour, one cup of salt and one cup of water, shape it and let it dry. Finger paint, chestnuts and old magazines are fun too.
+> Get craft supplies | i3
+# Tipp
+
+1230 Which games suit a children's birthday party?
+~ party games for kids | birthday party games | games for a kids party | treasure hunt
+= Indoors musical chairs, musical statues and pass the parcel work well. Outdoors a treasure hunt is the hit. Plan four to five games and a food break.
+> Prepare the party games | l3
+# Tipp
+
+1231 How do I deal with a tantrum?
+~ tantrum | toddler tantrum | terrible twos | my child is screaming in the shop | angry child
+= Stay calm and close and keep it short: “You're angry, I'm here.” Talk about it only once your child has calmed down. Hunger and tiredness are often the cause, a snack in your bag helps.
+> Pack a snack for the way | i1
+# Tipp
+
+1232 How do I get my child to eat vegetables?
+~ child won't eat vegetables | picky eater | fussy eater | vegetables for kids
+= Offer them again and again without pressure, it often takes ten tries. Let your child help shop and cut. Raw vegetables with a dip and soups go down well.
+> Buy vegetables with the child | i3
+# Tipp
+
+1653 What helps with heartbreak?
+~ heartbreak | break up | my girlfriend left me | my boyfriend broke up with me | get over a breakup | lovesick
+= Let yourself be sad and talk to people who are good for you. Put reminders away for now, move a lot and plan something nice every day. It gets easier with time.
+> Do something nice | i2
+# Tipp
+
+1654 What do I do after an argument?
+~ after a fight | we had a fight | make up after an argument | argument with my partner
+= Wait until you're both calm, then start with an honest sentence, for example: “I'm sorry I was loud.” Listen before you explain yourself.
+> -
+# Tipp
+
+1655 How do I find new friends?
+~ make friends | find friends | i have no friends | meet new people | i am lonely
+= Go to the same place regularly, such as a class, club or choir. Friendship grows from meeting again. Take the first step and suggest something specific.
+> Look at a class or club | i3
+# Tipp
+
+1656 What do I do on a first date?
+~ first date | first date ideas | first date tips | what to wear on a date
+= Pick something relaxed where you can talk: coffee, a walk or a market. Ask questions and listen. Wear what you feel good in and tell a friend where you are.
+> -
+# Tipp
+
+1657 What can we talk about?
+~ conversation topics | small talk topics | things to talk about | what to talk about on a date | how to do small talk
+= Travel, food, films, hobbies and weekend plans. Ask open questions like “What did you like about it?” and tell something about yourself too.
+> -
+# Tipp
+
+1658 What do we do for our anniversary?
+~ anniversary ideas | relationship anniversary | ideas for our anniversary | anniversary gift
+= Something that connects you is nice: where you first met, your favourite meal or a photo book of the last year. A handwritten letter costs nothing and lasts.
+> Prepare the anniversary | l7
+# Tipp
+
+1710 What do I do when a relative has died?
+~ someone died what to do | death in the family | my father died | what to do after a death
+= First call a doctor, who issues the medical certificate. Then a funeral director helps with almost everything, including the death certificate. Tell insurers, the bank and the employer soon.
+> Inform insurers and bank | i3
+# Tipp
+
+1711 What do I write for a wedding anniversary?
+~ wedding anniversary wishes | wedding anniversary card | wedding anniversary message
+= For example: “I'd marry you again every single day. Thank you for every year with you.” A little memory only you two know is lovely too.
+> -
+# Tipp
+
+1712 What do I write for an 18th birthday?
+~ 18th birthday wishes | 18th birthday card | 18th birthday gift
+= For example: “Happy 18th! From now on you decide. Be brave, make mistakes and never forget who's always there for you.” Good gifts are money for driving lessons or an experience.
+> -
+# Tipp
+
+1713 What do I write for Valentine's Day?
+~ valentine's card | valentine's day message | valentine's day ideas | valentine wishes
+= For example: “With you even an ordinary day is beautiful.” Breakfast together, flowers or a handwritten note are plenty.
+> Prepare for Valentine's Day | y02-10
+# Tipp
+
+1714 What do I write for a christening?
+~ christening card | baptism wishes | baptism gift | christening present
+= For example: “May your path be full of light, and may someone always hold your hand.” Lovely gifts are a bracelet with the name, a children's book or money for a savings account.
+> -
+# Tipp
+
+1715 What do I write for the first day of school?
+~ first day of school wishes | starting school card | first day at school message
+= For example: “Have fun at school! You'll be amazed at everything you learn.” Good gifts are pencils, an alarm clock, a drinking bottle or a first reading book.
+> -
+# Tipp
+
+1716 What do I write before an exam?
+~ good luck message | exam good luck | congratulations on passing | passed exam message
+= Before: “You've studied hard, now trust yourself. Fingers crossed!” Afterwards: “You did it! I'm so proud of you, now let's celebrate.”
+> -
+# Tipp
+
+1718 At what age can a child stay home alone?
+~ child home alone age | leave my child home alone | can my 8 year old stay home alone
+= Many children manage a short time from about six, and several hours from about ten. The law differs by country, so check yours. Practise in small steps and leave phone numbers.
+> -
+# Tipp
+
+1719 At what age should a child get a phone?
+~ first phone for kids | when should my child get a smartphone | child phone age | phone rules for kids
+= Many families wait until secondary school, a simple phone is often enough for the way to school. Agree rules first: times, apps, and it stays out of the bedroom at night. Set up parental controls.
+> -
+# Tipp
+
+1993 Which first names are popular?
+~ popular baby names | baby names | name for my baby | girl names | boy names
+= In Germany Emilia, Emma, Sophia and Mia, and Noah, Matteo, Leon and Elias have led for years. Say the name aloud with your surname and call it once across the flat.
+> -
+# Tipp
+
+1994 Which games can we play in the car?
+~ car games | games for a long drive | kids in the car bored | road trip games
+= “I spy with my little eye”, “I packed my bag”, number plate games, animals from A to Z or Who am I. And a break every two hours.
+> -
+# Tipp
+
+1995 What is a good game for a games night?
+~ board game ideas | games night | good board games | party games for adults | two player games
+= For many: Taboo, Codenames or Activity. For four: Catan, Azul or Wizard. For two: chess, Qwixx or Patchwork. Start with something short that everyone understands quickly.
+> Plan the games night | l5
+# Tipp
+
+1996 Which riddles are there for children?
+~ riddle | tell me a riddle | riddles for kids | brain teaser
+= Here's one: What has teeth but can't bite? A comb! And another: What gets wetter the more it dries? A towel.
+> -
+# Tipp
+
+1997 What can we do on a rainy day?
+~ rainy day | rainy day ideas | what to do when it rains | bad weather activities
+= Bake, visit a museum, have a film night under a blanket, clear out a drawer, or put on wellies and jump in puddles. With kids: build a den and read in it.
+> -
+# Tipp
+
+1998 Which New Year's resolutions are good?
+~ new year's resolutions | resolution ideas | how to keep a resolution
+= Move more, sleep more, save money, use your phone less or meet friends more often. Take only one and make it small and fixed: “A 20-minute walk on Mondays and Thursdays.” Then it lasts.
+> Remember the resolution | d7
+# Tipp
+
+1999 How do I celebrate New Year's Eve at home?
+~ new year's eve at home | new year's eve ideas | new year's eve with kids | nye party at home
+= Raclette or fondue, games, and a look back: the best moment of the year and a wish for the new one. With children you can toast at 8 pm.
+> Prepare New Year's Eve | y12-28
+# Tipp
+
+2000 What do people do on Christmas Eve?
+~ christmas eve | christmas eve traditions | alone on christmas | christmas eve ideas
+= In Germany many eat potato salad with sausages, go to church or sing and then open presents. If you're alone, call someone or look for an open celebration in your town.
+> -
+# Tipp

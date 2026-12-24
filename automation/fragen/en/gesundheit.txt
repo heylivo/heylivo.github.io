@@ -1,0 +1,845 @@
+60 What is the emergency number?
+~ emergency number | call an ambulance | number for the fire brigade | police number | which number for emergencies
+= 112 works in the whole EU and is free, also in the UK. The UK also uses 999, the USA and Canada 911, Australia 000.
+> -
+# Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
+
+63 How much should I drink per day?
+~ how much water per day | water intake | how many glasses of water a day | drink enough water
+= Healthy adults about 1.5 litres a day. In heat and with sport you need more.
+> Drink water | d1
+# AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
+
+64 How many hours of sleep does an adult need?
+~ how much sleep do i need | hours of sleep adults | is 6 hours of sleep enough | how long should i sleep
+= Most people need 7 to 9 hours.
+> Go to bed earlier | d1
+# AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
+
+65 How often should I change my toothbrush?
+~ change toothbrush | new toothbrush how often | replace toothbrush head
+= About every three months, or earlier if the bristles stick out.
+> Change the toothbrush | m3
+# Barmer | https://www.barmer.de/gesundheit-verstehen/koerper/zahn/zahnpflege-1054732
+
+66 How long should I wash my hands?
+~ wash hands how long | hand washing seconds | how to wash hands properly
+= 20 to 30 seconds, with soap. Rinse well afterwards.
+> Buy more soap | m1
+# Gesundheitsportal Österreich | https://www.gesundheit.gv.at/krankheiten/immunsystem/haendewaschen.html
+
+103 How often should I go to the dentist?
+~ dentist how often | dental check-up how often | how often to have teeth checked
+= For a check-up usually once or twice a year.
+> Dental check-up | m6
+# Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
+
+104 How often do I need a tetanus booster?
+~ tetanus booster | tetanus shot how often | tetanus jab | is my tetanus still valid
+= As an adult usually every 10 years. If you have a wound, have a doctor check your protection.
+> Tetanus booster | m120
+# AOK | https://www.aok.de/pk/leistungen/impfungen/erwachsene/
+
+105 How often should I check my medicine cabinet?
+~ check the medicine cabinet | first aid kit check how often | expired medicine at home
+= Once a year. Sort out what has expired and replace what's missing.
+> Check the medicine cabinet | m12
+# Öko-Test | https://www.oekotest.de/gesundheit-medikamente/Hausapotheke-Warum-sie-nicht-ins-Badezimmer-gehoert_15356_1.html
+
+107 How often should I have my eyes tested?
+~ eye test how often | eye check | sight test | optician how often
+= With glasses ideally once a year. If your sight suddenly gets worse, see a doctor at once.
+> Have eyes tested | m12
+# PTAheute | https://www.ptaheute.de/aktuelles/2025/08/26/sind-regelmaessige-sehtests-sinnvoll
+
+208 How many steps should I walk per day?
+~ steps per day | 10000 steps | how many steps a day | daily steps
+= Even 7,000 steps do you good. It doesn't have to be 10,000.
+> Go for a walk | d1
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/bewegung-7000-schritte/
+
+209 How much exercise should I do per week?
+~ exercise per week | how much sport | how often should i exercise | minutes of exercise
+= Adults should move at least 150 minutes a week, for example brisk walking.
+> Do sport | d7
+# Weltgesundheitsorganisation | https://www.who.int/news-room/fact-sheets/detail/physical-activity
+
+210 How often should I floss?
+~ floss how often | dental floss | floss before or after brushing
+= Best once a day, for example in the evening before brushing.
+> Floss | d1
+# KKH | https://www.kkh.de/leistungen/zahn/zahnpflege/erwachsene
+
+211 How often should I have my teeth professionally cleaned?
+~ professional teeth cleaning | dental cleaning how often | dental hygienist how often
+= Often once or twice a year. Your dentist will tell you what suits you.
+> Teeth cleaning | m12
+# AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
+
+212 How long does a cold last?
+~ cold how long | common cold duration | i have a cold | cold won't go away
+= Usually one to two weeks. If you have high fever, trouble breathing or it gets worse, see a doctor.
+> Call the doctor if it isn't better | i7
+# gesund.bund.de | https://gesund.bund.de/erkaeltung
+
+213 How do I take medicine correctly?
+~ take medicine | missed a dose | forgot to take my pill | take tablets with food
+= As your doctor or the leaflet says. If you missed a dose, never take double, ask at the pharmacy.
+> Take the medicine | d1
+# AOK | https://www.aok.de/pk/uni/inhalt/so-wirken-medikamente-richtig/
+
+214 What belongs in a medicine cabinet?
+~ medicine cabinet checklist | home first aid kit | what medicines at home
+= Plasters, bandages and wound spray, plus something for fever, pain and diarrhoea. Get advice at the pharmacy.
+> Refill the medicine cabinet | m12
+# Barmer | https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/fruehjahrsputz-in-der-hausapotheke-1153704
+
+216 How do I protect myself from sunburn?
+~ prevent sunburn | sun cream how often | sun protection | which spf
+= Stay in the shade at midday, wear clothes and use plenty of sun cream. Reapply about every two hours and after swimming.
+> Buy sun cream | y05-01
+# Bundesinstitut für Risikobewertung | https://www.bfr.bund.de/fragen-und-antworten/thema/sonnencreme-und-co-gibt-es-gesundheitliche-risiken/
+
+217 Where do I find my vaccination record?
+~ vaccination record | lost vaccination card | vaccine passport | which vaccinations do i have
+= Ask at your doctor's. Many vaccinations are in your file there, and you can get a new record.
+> Have the vaccination record checked | m12
+# Barmer | https://www.barmer.de/gesundheit-verstehen/medizin/impfen/impfpass-1054664
+
+704 What helps with headaches?
+~ headache | migraine | my head hurts | get rid of a headache
+= Rest, fresh air, relaxing and drinking enough often help, for a short time also a painkiller. If you need tablets more than ten days a month, see a doctor. With sudden, very strong pain call 112, 999 or 911.
+> Keep a headache diary | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/spannungskopfschmerzen.html
+
+705 What do I do about a nosebleed?
+~ nosebleed | my nose is bleeding | stop a nosebleed | nose bleeding
+= Sit upright, lean your head slightly forward and pinch your nostrils firmly for several minutes. If it still bleeds, get medical help.
+> Call the doctor | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
+
+706 When does a child have a fever?
+~ child fever | fever in babies | baby has a fever | child temperature | when to see a doctor with fever child
+= In children from 38.5 °C (101.3 °F), in babies under three months from 38 °C (100.4 °F). A baby that young with a fever must always see a doctor, and so must any child who stops drinking.
+> Take the temperature | i0
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/fieber-bei-kindern.html
+
+707 What helps with a sore throat?
+~ sore throat | my throat hurts | throat pain | sore throat remedy
+= It usually goes away with the cold in one to two weeks. Warm tea helps many, for strong pain ibuprofen or paracetamol can help. If it gets worse, see a doctor.
+> Check for a doctor's appointment | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+708 What helps with a cough?
+~ cough | dry cough | child cough | cough won't go away | coughing at night
+= A cough usually clears up by itself in a few weeks. A little honey in the evening can help children over one, babies must not have any. If it lasts over eight weeks or you can't breathe well, see a doctor.
+> Check the cough | i21
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+709 How long can I use nasal spray?
+~ nasal spray how long | nasal spray addiction | blocked nose spray | nose spray
+= Decongestant nasal spray for a week at most in one go, otherwise the nose swells up even more afterwards. A cold usually clears in one to two weeks.
+> Stop the nasal spray | i6
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
+
+710 Do antibiotics help with a cold?
+~ antibiotics for a cold | antibiotics flu | do i need antibiotics
+= Usually not. Colds mostly come from viruses, and antibiotics only work against bacteria.
+> Check for a doctor's appointment | i7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bei-erkaeltungen-antibiotika-nehmen-oder-nicht.html
+
+711 What helps with diarrhoea?
+~ diarrhea | diarrhoea | upset stomach | loose stools | stop diarrhea
+= Drink a lot, then it usually passes after a few days. With dizziness, blood, fever or if it's severe, get medical advice. For small children and older people, better sooner.
+> Watch the diarrhoea | i2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/durchfall.html
+
+712 How long is a stomach bug contagious?
+~ stomach bug | stomach flu contagious | norovirus how long | gastroenteritis
+= With norovirus symptoms usually fade after one to two days. Stay at home another 48 hours and wash your hands very thoroughly for two weeks.
+> Back to work or nursery | i3
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+713 What helps with back pain?
+~ back pain | my back hurts | lower back pain | back ache
+= Keep moving, that helps most. It usually goes away by itself after days or weeks. With numbness, paralysis or bladder problems see a doctor at once.
+> Back exercises | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html
+
+714 What helps with neck pain?
+~ neck pain | stiff neck | my neck hurts | tense neck
+= Keep moving as normal, even if it pulls. It usually fades in one to two weeks. With high fever and strong headache you must see a doctor at once.
+> Neck exercises | d1
+# gesund.bund.de | https://gesund.bund.de/nackenschmerzen
+
+715 How do I remove a tick?
+~ remove a tick | tick bite | i have a tick | tick on my skin
+= Pull it out slowly with a tick card or tweezers without squeezing it, and use no oil or glue. Watch the spot for a few weeks. If the redness spreads or you get a fever, see a doctor.
+> Check the tick bite | i14
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
+
+716 What helps against head lice?
+~ head lice | lice | child has lice | nits | get rid of lice
+= Products with silicone oil from the pharmacy are usually recommended. Afterwards comb wet hair with conditioner and a lice comb, strand by strand, and check again. Tell the nursery or school.
+> Check the lice treatment | i8
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
+
+717 What helps me fall asleep?
+~ can't sleep | fall asleep faster | insomnia | sleep better | i can't fall asleep
+= Always go to bed at the same time, eat lightly in the evening and avoid coffee, alcohol and late screen light. If it goes on for weeks, talk to your doctor.
+> Bedtime | d1
+# gesund.bund.de | https://gesund.bund.de/gut-schlafen
+
+718 What do I do in extreme heat?
+~ heatwave | hot weather tips | too hot outside | heat wave tips | cool down in the heat
+= Drink enough, stay in the shade at midday, wear a hat and keep your home cool with closed blinds. If someone gets confused or faints, call 112, 999 or 911 at once.
+> Drink enough | d1
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+719 What do I do about sunstroke?
+~ sunstroke | heat stroke | too much sun headache | heat exhaustion
+= Bring the person to a cool place and give them plenty to drink while they're awake. Take their temperature. If they're confused or unconscious, call 112, 999 or 911 at once.
+> -
+# gesund.bund.de | https://gesund.bund.de/hitze-und-gesundheit
+
+720 What are the signs of a heart attack?
+~ heart attack symptoms | chest pain | heart attack signs | pain in my chest and arm
+= Strong pain or pressure in the chest for more than five minutes, often into the arm, back or jaw, plus trouble breathing, nausea or cold sweat. Call 112, 999 or 911 at once.
+> -
+# gesund.bund.de | https://gesund.bund.de/herzinfarkt
+
+721 What are the signs of a stroke?
+~ stroke symptoms | stroke signs | face drooping | sudden numbness | fast test stroke
+= Sudden weakness or numbness, a drooping corner of the mouth or trouble speaking or seeing. Call 112, 999 or 911 at once, even if you only suspect it.
+> -
+# gesund.bund.de | https://gesund.bund.de/schlaganfall
+
+722 What do I do if someone is unconscious?
+~ someone is unconscious | recovery position | cpr | someone fainted | person not breathing
+= Call 112, 999 or 911 and check their breathing. If they breathe, put them in the recovery position. If not, lay them on their back and start chest compressions at once.
+> Book a first aid course | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+723 What do I do about a badly bleeding wound?
+~ heavy bleeding | deep cut | bleeding won't stop | stop bleeding | cut my finger
+= Press a clean cloth firmly on the wound and then put on a pressure bandage. If it doesn't stop or there's a lot of blood, call 112, 999 or 911.
+> Refill the first aid kit | i1
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe
+
+724 What do I do if a child is choking?
+~ child choking | baby choking | someone is choking | choking first aid
+= If it can still cough, let it cough. If it can't breathe, call 112, 999 or 911, bend it forward and hit firmly between the shoulder blades.
+> First aid course for children | i7
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-kindern
+
+725 What do I do in case of poisoning?
+~ poisoning | poison control | child swallowed something poisonous | swallowed cleaner | poison helpline
+= With severe signs such as unconsciousness or trouble breathing call 112, 999 or 911 at once. Otherwise call the poison helpline in your area and keep the packaging ready.
+> -
+# gesund.bund.de | https://gesund.bund.de/erste-hilfe-bei-vergiftungen
+
+726 What blood pressure is normal?
+~ normal blood pressure | blood pressure too high | high blood pressure | blood pressure values
+= For adults below 140 over 90. If it's above that several times at rest, have a doctor check it.
+> Measure blood pressure | d7
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
+
+729 What helps with hiccups?
+~ hiccups | stop hiccups | get rid of hiccups | hiccups won't stop
+= It often helps to hold your breath for about 30 seconds or slowly take small sips. If they don't stop for a long time, ask a doctor.
+> Check the hiccups | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
+
+730 What helps with sore muscles?
+~ sore muscles | muscle soreness | muscle ache after sport | doms
+= They usually go away by themselves in about four days. Rest the muscles and move only lightly, warmth does many people good. Stretching hardly prevents them.
+> Train again | i4
+# Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
+
+731 What helps with a hangover?
+~ hangover | hungover | hangover cure | drank too much
+= Time, sleep and lots of water, ideally with minerals, because alcohol draws fluid from the body. Next time drink water in between.
+> Drink a lot | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
+
+732 What do I do about a wasp sting?
+~ wasp sting | bee sting | stung by a wasp | insect sting | hornet sting
+= Cooling is usually enough and the swelling goes down. With trouble breathing, dizziness, a swollen face or a sting in the mouth call 112, 999 or 911 at once.
+> Check the sting | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
+
+733 How do I get enough vitamin D?
+~ vitamin d | vitamin d deficiency | do i need vitamin d tablets | vitamin d in winter
+= It's usually enough to have face, hands and arms in the sun without sun cream for a few minutes two or three times a week. Ask a doctor whether you need tablets.
+> Go outside | d2
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/vitamin-d-mangel.html
+
+734 How much coffee per day is healthy?
+~ how much coffee | too much coffee | coffee per day | caffeine per day | how many cups of coffee
+= Up to 400 milligrams of caffeine a day is considered safe for healthy adults, about four cups. In pregnancy and while breastfeeding stay under 200 milligrams.
+> Less coffee | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Coffein
+
+735 How much fruit and vegetables should I eat per day?
+~ five a day | fruit and vegetables per day | portions of vegetables | healthy eating fruit
+= At least five portions a day, one portion fits in your hand. Best colourful and in season.
+> Buy fruit and vegetables | d3
+# Deutsche Gesellschaft für Ernährung | https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/
+
+736 How much alcohol is still okay?
+~ how much alcohol is safe | alcohol per day | how much wine a day | too much alcohol
+= Best none. Low risk means at most 12 grams a day for women and 24 grams for men. 12 grams is about one small beer. If you're worried, your doctor can help.
+> Alcohol-free day | d2
+# gesund.bund.de | https://gesund.bund.de/alkohol
+
+737 What helps against bad breath?
+~ bad breath | halitosis | my breath smells | morning breath
+= Brush thoroughly, clean between your teeth and your tongue too and drink enough. In the morning it's normal. If it stays, see a dentist.
+> Dentist appointment | i7
+# gesund.bund.de | https://gesund.bund.de/mundgeruch
+
+738 What helps against athlete's foot?
+~ athlete's foot | foot fungus | itchy feet | fungus between toes
+= An over-the-counter cream from the pharmacy, for one week or three to six weeks depending on the product. Keep feet dry and wash socks and towels at 60 °C (140 °F) or more.
+> Apply the cream | d1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-hilft-gegen-fusspilz.html
+
+739 How do I get rid of warts?
+~ warts | wart on my finger | verruca | remove a wart
+= Most are harmless and disappear by themselves in time, but it can take months. The pharmacy has treatments. Have anything unclear looked at by a doctor.
+> Check the wart | m1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/warzen.html
+
+740 What helps against snoring?
+~ snoring | stop snoring | my husband snores | my partner snores
+= Sleep on your side instead of your back and drink no alcohol in the evening. Being overweight often makes it worse. If breathing stops or you're very tired in the day, see a doctor.
+> Doctor's appointment about snoring | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen
+
+741 What helps with hay fever?
+~ hay fever | pollen allergy | seasonal allergies | itchy eyes pollen
+= Keep windows closed when there's a lot of pollen and wash your hair before bed. The pharmacy has remedies, and your doctor can check if desensitisation makes sense.
+> Check the pollen count | d1
+# gesund.bund.de | https://gesund.bund.de/heuschnupfen
+
+742 Do I have the flu or a cold?
+~ flu or cold | flu symptoms | difference between flu and cold | influenza
+= Flu usually starts suddenly with fever, cough and sore throat, a cold more slowly. Only a test shows it for sure. Stay at home for a few days.
+> Call the doctor | i2
+# gesund.bund.de | https://gesund.bund.de/covid-19-erkaeltung-grippe
+
+743 How long does conjunctivitis last?
+~ conjunctivitis | pink eye | red eye | eye infection | is pink eye contagious
+= If it's from viruses or bacteria it's contagious but usually heals by itself. Wash your hands often and use your own towel. With strong pain or worse sight see an eye doctor right away.
+> Check the eye | i3
+# gesund.bund.de | https://gesund.bund.de/bindehautentzuendung
+
+744 What helps with a mouth ulcer?
+~ mouth ulcer | canker sore | sore in my mouth | aphthous ulcer
+= They hurt but usually heal by themselves. Avoid spicy and sour food. If it doesn't heal for more than two weeks, have a doctor look at it.
+> Check the mouth ulcer | i14
+# gesund.bund.de | https://gesund.bund.de/aphthen
+
+745 What do I do about a bladder infection?
+~ bladder infection | uti | cystitis | burning when i pee | urinary tract infection
+= A simple one often heals without antibiotics in women, a doctor helps you decide. With fever, pain near the kidneys, in pregnancy and in men, see a doctor right away.
+> Doctor's appointment | i1
+# Gesundheitsinformation.de | https://www.gesundheitsinformation.de/akute-blasenentzuendung.html
+
+1269 What helps with heartburn?
+~ heartburn | acid reflux | stomach acid | burning in my chest after eating
+= Small sips of still water and several small meals instead of big ones often help. Fatty food, coffee and alcohol make it worse. If it comes regularly or lasts for days, see a doctor.
+> Doctor's appointment about heartburn | i7
+# DAK | https://www.dak.de/dak/gesundheit/erkrankungen/symptome/hausmittel-gegen-sodbrennen_144196
+
+1270 What pulse is normal?
+~ normal pulse | resting heart rate | heart rate normal | pulse too high
+= For adults 60 to 80 beats a minute at rest is normal, for children more. Count for 30 seconds and double it. If it's often over 100 at rest, have a doctor check it.
+> Measure the pulse | d7
+# ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/puls-normal/
+
+1271 How long is the flu contagious?
+~ flu contagious | how long am i contagious with flu | influenza infectious
+= From the day before the first symptoms until about a week after.
+> Be among people again | i7
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/grippe-influenza/
+
+1272 How long is scarlet fever contagious?
+~ scarlet fever | scarlet fever contagious | scarlet fever back to school
+= With antibiotics you're no longer contagious about 24 hours after the first dose, without them for up to three weeks.
+> Tell the nursery | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/scharlach/
+
+1273 How long is hand, foot and mouth disease contagious?
+~ hand foot and mouth disease | hand foot mouth contagious | blisters hands and mouth child
+= Most while the rash is there. The risk only drops once the blisters have dried, so your child had better stay at home until then.
+> Tell the nursery | i1
+# infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
+
+1274 What helps with dry skin?
+~ dry skin | dry hands | cracked hands | flaky skin | itchy dry skin
+= Shower briefly and not too hot, dry yourself well and use a moisturising cream without perfume. Mild soap is kinder to the skin.
+> Moisturise the skin | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-haut
+
+1345 What helps with constipation?
+~ constipation | constipated | can't go to the toilet | hard stool
+= Drink 1.5 to 2 litres a day, eat lots of vegetables, fruit and wholegrain and move. With blood in the stool, vomiting, strong stomach pain or unwanted weight loss, see a doctor.
+> Drink enough | d1
+# Barmer | https://www.barmer.de/gesundheit-verstehen/wissen/krankheiten-a-z/verstopfung-1529932
+
+1576 How long does bronchitis last?
+~ bronchitis | bronchitis duration | acute bronchitis
+= A few days to weeks, then it usually heals by itself. Rest and drink enough. With trouble breathing, high fever or if it doesn't get better, see a doctor.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-bronchitis
+
+1577 How long does an ear infection last?
+~ ear infection | earache | child ear pain | my ear hurts | middle ear infection
+= Usually two to three days, then it fades by itself. Children's painkillers and lots of rest help. With babies, high fever or fluid from the ear, let the children's doctor look.
+> -
+# gesund.bund.de | https://gesund.bund.de/akute-mittelohrentzuendung
+
+1578 How do I recognise appendicitis?
+~ appendicitis | appendicitis symptoms | pain lower right abdomen | appendix pain
+= Typical is strong stomach pain that often moves to the lower right, plus nausea and fever. Go to a doctor or A&E at once, with very strong pain call 112, 999 or 911.
+> -
+# gesund.bund.de | https://gesund.bund.de/blinddarmentzuendung
+
+1579 How do I recognise Lyme disease?
+~ lyme disease | lyme disease rash | red ring tick bite | symptoms of lyme
+= Usually by redness around the bite that slowly grows after days to weeks. See a doctor then, Lyme disease is treated with antibiotics.
+> Look at the tick bite again | i14
+# gesund.bund.de | https://gesund.bund.de/borreliose
+
+1580 What helps with a heel spur?
+~ heel spur | heel pain | plantar fasciitis | my heel hurts
+= Stretch foot and calf regularly, wear well-cushioned shoes and rest the heel. Cooling eases the pain. If it doesn't go after a few weeks, have a doctor look at the foot.
+> Stretch foot and calf | d1
+# gesund.bund.de | https://gesund.bund.de/fersensporn
+
+1581 What do I do about an ingrown toenail?
+~ ingrown toenail | toenail growing in | toe infected nail
+= Wear wide shoes and cut the nail straight, not round and not too short. If it's red, swollen or has pus, see a doctor or podiatrist. With diabetes go at once.
+> -
+# gesund.bund.de | https://gesund.bund.de/eingewachsener-nagel-onychocryptosis
+
+1582 What are the signs of concussion?
+~ concussion | concussion symptoms | hit my head | head injury
+= Headache, dizziness or nausea, sometimes only after one or two days. Have a doctor check it and don't stay alone. With unconsciousness, vomiting, cramps or confusion call 112, 999 or 911.
+> -
+# gesund.bund.de | https://gesund.bund.de/gehirnerschuetterung-erwachsene
+
+1583 What helps with a stye?
+~ stye | stye on my eye | lump on eyelid
+= Leave it alone and don't touch your eye, it usually disappears by itself. Wash your hands often. If it grows, hurts a lot or you see worse, go to an eye doctor.
+> -
+# gesund.bund.de | https://gesund.bund.de/gerstenkorn-und-hagelkorn-augenlidentzuendung
+
+1584 How long does a gout attack last?
+~ gout | gout attack | gout in the big toe
+= Usually one to two weeks, then it fades by itself. Cool the joint and raise it, medicine from the doctor helps with the pain.
+> -
+# gesund.bund.de | https://gesund.bund.de/gicht
+
+1585 Is shingles contagious?
+~ shingles | shingles rash | how long is shingles contagious
+= Yes, until all blisters have crusted over, usually five to seven days. Others can then get chickenpox if they never had it. See a doctor quickly, it should always be treated.
+> -
+# gesund.bund.de | https://gesund.bund.de/guertelrose
+
+1586 What helps with haemorrhoids?
+~ hemorrhoids | haemorrhoids | piles | itchy bottom
+= Avoid constipation and don't push on the toilet: drink a lot, eat fruit, vegetables and wholegrain. Creams can ease it for a short time. Always have blood in the stool or on the paper checked.
+> -
+# gesund.bund.de | https://gesund.bund.de/haemorrhoiden
+
+1587 What do I do about sudden hearing loss?
+~ sudden hearing loss | can't hear in one ear | deaf in one ear suddenly
+= See an ear doctor as soon as you can if you suddenly hear badly in one ear and it isn't over within minutes. Hearing often returns by itself. With dizziness go at once.
+> -
+# gesund.bund.de | https://gesund.bund.de/hoersturz
+
+1588 What helps with corns?
+~ corns on my feet | corn on my toe | calluses
+= Take the pressure off, then it slowly goes. Wear wide shoes, soften the hard skin in a warm foot bath and gently remove it. With diabetes always leave that to a podiatrist.
+> -
+# gesund.bund.de | https://gesund.bund.de/huehnerauge
+
+1589 What helps with hoarseness?
+~ hoarse | lost my voice | hoarse voice | no voice
+= Rest your voice and speak little, don't whisper either. Drink enough and don't smoke. It's usually gone within two weeks, if it lasts over three weeks, see a doctor.
+> -
+# gesund.bund.de | https://gesund.bund.de/kehlkopfentzuendung-laryngitis
+
+1590 What do I do about scabies?
+~ scabies | scabies treatment | itchy rash between fingers
+= See a doctor, scabies needs a cream or tablets on prescription. Everyone with close skin contact is treated. Wash laundry at 50 °C (122 °F) or more, keep other things in a plastic bag for three days.
+> -
+# gesund.bund.de | https://gesund.bund.de/kraetze
+
+1591 How long does a cold sore last?
+~ cold sore | cold sores | herpes on my lip | lip blister
+= Around one to two weeks, it heals by itself. A pharmacy cream helps most at the very start. Don't touch the blisters and kiss nobody, above all no babies.
+> -
+# gesund.bund.de | https://gesund.bund.de/lippenherpes-herpes-labialis
+
+1592 What do I do if my child has worms?
+~ worms in children | pinworms | threadworms | child itchy bottom at night
+= They're usually harmless pinworms, the children's doctor prescribes a treatment. It's repeated after two weeks. Wash hands often, keep nails short, change underwear daily.
+> Repeat the worm treatment | i14
+# gesund.bund.de | https://gesund.bund.de/madenwuermer-enterobiasis
+
+1593 How long does tonsillitis last?
+~ tonsillitis | swollen tonsils | tonsils hurt
+= Usually one to two weeks. Cold drinks, ice cream and soft food feel good, painkillers help with pain and fever. With high fever, trouble breathing or if you can hardly swallow, see a doctor at once.
+> -
+# gesund.bund.de | https://gesund.bund.de/mandelentzuendung
+
+1594 How long is measles contagious?
+~ measles | measles symptoms | measles vaccination
+= From four days before to four days after the rash. Measles is very contagious and can be dangerous, so call the practice first. Two vaccinations protect you.
+> Check the vaccination record | m12
+# gesund.bund.de | https://gesund.bund.de/masern
+
+1595 How long is mumps contagious?
+~ mumps | mumps symptoms | swollen cheeks
+= From seven days before to nine days after the swelling. Fever and thick, painful cheeks are typical. A vaccination protects you.
+> -
+# gesund.bund.de | https://gesund.bund.de/mumps
+
+1596 What helps with a migraine?
+~ migraine attack | migraine remedy | migraine triggers
+= Lie down in a dark, quiet room and cool your forehead or neck. Take a suitable painkiller early but not too often. A migraine diary shows your triggers, ask a doctor if attacks are frequent.
+> Keep a migraine diary | d1
+# gesund.bund.de | https://gesund.bund.de/migraene
+
+1597 How long does a torn muscle take to heal?
+~ torn muscle | torn muscle fibre | pulled calf muscle | muscle tear
+= Two to six weeks, sometimes longer. Stop sport at once, cool it, put on a pressure bandage and raise the leg. Only start again when nothing hurts.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelfaserriss
+
+1598 What do I do about a pulled muscle?
+~ pulled muscle | muscle strain | strained muscle
+= Stop, cool it, put on an elastic bandage and raise it. After four to eight weeks you can usually put normal weight on it again.
+> -
+# gesund.bund.de | https://gesund.bund.de/muskelzerrung
+
+1599 What helps with nail fungus?
+~ nail fungus | fungal nail infection | yellow toenails
+= Lacquers from the pharmacy help mild cases but need patience. If much of the nail is affected, a doctor has tablets. Keep feet dry and wash socks at 60 °C (140 °F) or more.
+> Treat the nail fungus | d7
+# gesund.bund.de | https://gesund.bund.de/nagelpilz
+
+1600 What helps with a sinus infection?
+~ sinus infection | sinusitis | blocked sinuses | sinus pain
+= It usually heals by itself in one to two weeks. Use decongestant nasal spray for only a few days. With strong face pain, a stiff neck or high fever see a doctor at once.
+> -
+# gesund.bund.de | https://gesund.bund.de/nasennebenhoehlenentzuendung
+
+1601 What are hives?
+~ hives | itchy welts | skin rash itchy | allergic rash
+= An itchy rash with raised welts, often after infections, medicines or food. Allergy tablets ease the itching. If lips, tongue or throat swell or you can't breathe well, call 112, 999 or 911.
+> -
+# gesund.bund.de | https://gesund.bund.de/nesselsucht-urtikaria
+
+1602 What helps with eczema?
+~ eczema | atopic dermatitis | itchy eczema | eczema child
+= Moisturise the skin every day, even when it looks good. During a flare-up creams from the doctor help. Avoid what irritates the skin, such as rough wool, great heat or cigarette smoke.
+> Moisturise the skin | d1
+# gesund.bund.de | https://gesund.bund.de/neurodermitis
+
+1603 Do kidney stones go away by themselves?
+~ kidney stones | kidney stone pain | pass a kidney stone
+= Small ones often do, usually within one to two weeks with the urine. Bigger ones need treatment. With very strong pain, fever or shivering see a doctor or go to A&E at once.
+> -
+# gesund.bund.de | https://gesund.bund.de/nierensteine
+
+1604 How long is norovirus contagious?
+~ norovirus contagious | vomiting bug contagious | how long after vomiting am i contagious
+= Most while you're ill and for at least two days after. The virus can stay in the stool for one to two weeks. Wash hands thoroughly and use your own toilet if you can.
+> -
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+1605 What is glandular fever?
+~ glandular fever | mono | mononucleosis | kissing disease
+= A contagious viral illness with fever, sore throat, swollen lymph nodes and tiredness. It usually heals after one to two weeks. Do no sport for four to six weeks, because of the spleen.
+> Start sport again | i42
+# gesund.bund.de | https://gesund.bund.de/pfeiffersches-druesenfieber
+
+1606 What helps with period pain?
+~ period pain | period cramps | menstrual cramps | stomach cramps period
+= Warmth on your tummy, light movement and painkillers such as ibuprofen. If the pain is very strong or getting worse, see a gynaecologist.
+> -
+# gesund.bund.de | https://gesund.bund.de/regelschmerzen
+
+1607 What helps with irritable bowel syndrome?
+~ irritable bowel syndrome | ibs | bloating | bloated stomach
+= Find out what doesn't agree with you, ideally with a food diary. Eat several small portions. Have the symptoms checked by a doctor once, irritable bowel isn't dangerous.
+> Keep a food diary | d1
+# gesund.bund.de | https://gesund.bund.de/reizdarmsyndrom
+
+1608 What helps with restless legs?
+~ restless legs | restless leg syndrome | twitching legs at night
+= Getting up and moving helps at once, massage does many good too. If it happens often, see a doctor, sometimes a lack of iron is behind it.
+> -
+# gesund.bund.de | https://gesund.bund.de/restless-legs-syndrom
+
+1609 How long is slapped cheek disease contagious?
+~ slapped cheek | fifth disease | parvovirus
+= You're contagious before the rash, and usually no longer once it's there. If you're pregnant and had contact, call your gynaecologist straight away.
+> -
+# gesund.bund.de | https://gesund.bund.de/ringelroeteln
+
+1610 How long is rubella contagious?
+~ rubella | german measles | rubella pregnancy
+= From one week before to about one week after the rash. It's dangerous for unborn babies, so pregnant women should call their doctor at once after contact. A vaccination protects you.
+> -
+# gesund.bund.de | https://gesund.bund.de/roeteln
+
+1611 How long does chickenpox last?
+~ chickenpox | chicken pox | chickenpox contagious | itchy blisters child
+= The blisters usually heal in three to five days. You're contagious from one to two days before the rash until everything has crusted over. Keep nails short and don't scratch.
+> Back to nursery or school | i7
+# gesund.bund.de | https://gesund.bund.de/windpocken
+
+1612 How long does whooping cough last?
+~ whooping cough | pertussis | whooping cough contagious
+= Often many weeks. You're contagious for up to three weeks, with antibiotics about seven days. It's dangerous for babies, so with coughing fits and trouble breathing see a doctor at once.
+> Check the whooping cough vaccination | m12
+# gesund.bund.de | https://gesund.bund.de/keuchhusten
+
+1613 What do I do about bursitis?
+~ bursitis | swollen elbow | inflamed bursa
+= Rest the joint and cool it, then it usually goes by itself. Painkillers can help. If the spot is red and hot or you have a fever, see a doctor.
+> -
+# gesund.bund.de | https://gesund.bund.de/schleimbeutelentzuendung
+
+1614 What helps with tendonitis?
+~ tendonitis | tendinitis | wrist hurts | inflamed tendon | wrist pain
+= Rest it and avoid the movement that caused it. Then it usually heals in a few weeks. If it doesn't get better, see a doctor.
+> -
+# gesund.bund.de | https://gesund.bund.de/sehnenscheidenentzuendung
+
+1615 What do I do if I sprained my ankle?
+~ sprained ankle | twisted my ankle | swollen ankle | rolled my ankle
+= Take a break, cool it, put on a pressure bandage and raise the foot. If it's hardly better after a few days or you can't put weight on it, have a doctor examine it.
+> -
+# gesund.bund.de | https://gesund.bund.de/sprunggelenkverstauchung
+
+1616 What helps with tennis elbow?
+~ tennis elbow | elbow pain | golfer's elbow
+= Do less of what hurts, and stretch and strengthen your forearm regularly. It's often better after a few weeks but can take months.
+> Stretch the forearm | d1
+# gesund.bund.de | https://gesund.bund.de/tennisarm
+
+1617 What helps with tinnitus?
+~ tinnitus | ringing in my ears | ears ringing after concert
+= After a loud concert the ringing usually goes by itself. If it stays a few days or you hear worse, see an ear doctor. For lasting tinnitus, behavioural therapy helps you live better with it.
+> -
+# gesund.bund.de | https://gesund.bund.de/tinnitus
+
+1618 What helps with dry eyes?
+~ dry eyes | burning eyes | tired eyes | eyes hurt from the screen
+= Take breaks from the screen, blink on purpose and air the room often. Artificial tears from the pharmacy moisten the eye. Avoid smoke.
+> Take a screen break | d1
+# gesund.bund.de | https://gesund.bund.de/trockene-augen
+
+1619 How do I get rid of bed bugs?
+~ bed bugs | bed bug bites | bugs in my mattress
+= A pest controller is the surest way. Wash laundry hot, bed bugs die from about 50 °C (122 °F). Small things can go in the freezer for five days. The bites itch but are harmless.
+> Check for bed bugs again | i14
+# gesund.bund.de | https://gesund.bund.de/bettwanzen
+
+1620 What is lactose intolerance?
+~ lactose intolerance | lactose intolerant | stomach ache after milk | lactose free
+= The body can't digest milk sugar well, so milk causes wind or tummy ache. Small amounts and mature cheese like Parmesan or old Gouda are usually fine. A breath test at the doctor's makes it clear.
+> -
+# gesund.bund.de | https://gesund.bund.de/laktoseintoleranz
+
+1621 What is normal body temperature?
+~ normal body temperature | normal temperature | what temperature is a fever | is 37.5 a fever
+= About 36 to 37.4 °C (96.8 to 99.3 °F). It's a little lower in the morning than in the evening. From 38 °C (100.4 °F) it's usually called a fever.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6rpertemperatur
+
+1622 What is a normal BMI?
+~ bmi | normal bmi | calculate bmi | healthy weight | ideal weight
+= 18.5 to under 25. Divide your weight in kilos by your height in metres times your height in metres. Children have other values, and lots of muscle distorts the result.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Body-Mass-Index
+
+1659 What helps with high blood pressure?
+~ lower blood pressure | hypertension | reduce blood pressure
+= Less salt and alcohol, more exercise, no smoking and losing weight if you're overweight. It's too high from 140 over 90. Measure several times at rest and talk to your doctor.
+> Measure blood pressure | d1
+# gesund.bund.de | https://gesund.bund.de/bluthochdruck
+
+1660 What helps with low blood pressure?
+~ low blood pressure | dizzy when standing up | blood pressure too low
+= Stand up slowly, drink enough and move. Support stockings can help too. If you often feel dizzy or faint, see a doctor.
+> -
+# gesund.bund.de | https://gesund.bund.de/orthostatische-hypotonie
+
+1661 How do I recognise iron deficiency?
+~ iron deficiency | low iron | anaemia symptoms | iron tablets
+= Tiredness, paleness, weakness and poor concentration are typical. Only a blood test shows it for sure. Take iron tablets only on a doctor's advice.
+> -
+# gesund.bund.de | https://gesund.bund.de/blutarmut-anaemie
+
+1662 What is burnout?
+~ burnout | burnout symptoms | exhausted from work | overworked
+= Severe exhaustion from too much for too long, plus inner distance from work and lower performance. Talk to your doctor early, another illness can be behind it. Plan fixed breaks.
+> Plan a break | d1
+# gesund.bund.de | https://gesund.bund.de/burn-out-syndrom
+
+1663 How do I recognise depression?
+~ depression | am i depressed | depression symptoms | i feel sad all the time | i am sad
+= If you feel very low for at least two weeks, with no joy and no energy. It's an illness and can be treated well, so talk to a doctor. In an emergency call 112, 999 or 911.
+> -
+# gesund.bund.de | https://gesund.bund.de/depression
+
+1664 How do I recognise diabetes?
+~ diabetes | diabetes symptoms | blood sugar too high | always thirsty
+= Strong thirst, passing water often and tiredness are typical, but for a long time many notice nothing. A blood test at your doctor's makes it clear.
+> Have blood sugar checked | m24
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-2
+
+1665 What helps with a dust mite allergy?
+~ dust mite allergy | house dust allergy | dust allergy | mites in the bed
+= Mite-proof covers for mattress, pillow and duvet. Wash bed linen often and hot, above 60 °C (140 °F), and mop the floor damp. Medicine eases the symptoms.
+> Wash bed linen hot | d14
+# gesund.bund.de | https://gesund.bund.de/hausstauballergie
+
+1666 Why do my hands fall asleep?
+~ hands fall asleep | numb hands | tingling fingers | carpal tunnel
+= Often something presses on the nerve at the wrist, called carpal tunnel syndrome. A splint at night usually helps first. If numbness comes suddenly with paralysis or trouble speaking, call 112, 999 or 911.
+> -
+# gesund.bund.de | https://gesund.bund.de/karpaltunnelsyndrom
+
+1667 How do I stop smoking?
+~ stop smoking | quit smoking | give up smoking | nicotine withdrawal | quit vaping
+= Pick a fixed day and then throw away everything that reminds you. Nicotine patches or gum ease withdrawal. With help it works more often, so ask your doctor or health service about a course.
+> Start to stop smoking | i7
+# gesund.bund.de | https://gesund.bund.de/rauchen
+
+1668 What helps with thrush?
+~ vaginal thrush | yeast infection | vaginal itching | thrush treatment
+= Pessaries or cream from the pharmacy, usually for just a few days. The first time, in pregnancy or if it comes back, see a gynaecologist.
+> -
+# gesund.bund.de | https://gesund.bund.de/scheidenpilz
+
+1669 What helps with stress?
+~ stress | i'm stressed | reduce stress | calm down | relax | how do i relax
+= Move, breathe slowly and deeply for a few minutes and take real breaks without your phone. Write down what stresses you and drop or postpone some of it. Yoga or meditation help too.
+> Take a short break | d1
+# gesund.bund.de | https://gesund.bund.de/stress
+
+1670 What do I do about alcohol poisoning?
+~ alcohol poisoning | someone drank too much | drunk and won't wake up
+= If someone can't be woken, call 112, 999 or 911 at once. Put them in the recovery position, cover them and stay with them. Don't make them vomit and give no coffee.
+> -
+# gesund.bund.de | https://gesund.bund.de/alkoholvergiftung
+
+1671 What do I do about croup?
+~ croup | barking cough child | child can't breathe at night
+= Stay calm and soothe your child, fear makes breathing harder. Sit it upright and let cool air in. With severe trouble breathing call 112, 999 or 911 at once.
+> -
+# gesund.bund.de | https://gesund.bund.de/pseudokrupp
+
+1672 What is three-day fever?
+~ three day fever | roseola | sixth disease | rash after fever baby
+= A usually harmless virus in babies and toddlers: three to five days of high fever, then a pale red rash. With babies under three months or a seizure see a doctor at once or call 112, 999 or 911.
+> -
+# gesund.bund.de | https://gesund.bund.de/drei-tage-fieber
+
+1673 How do I recognise pneumonia?
+~ pneumonia | pneumonia symptoms | lung infection
+= Sudden high fever, shivering, cough and trouble breathing are typical. See a doctor the same day, with severe trouble breathing call 112, 999 or 911. It's usually over after a few weeks.
+> -
+# gesund.bund.de | https://gesund.bund.de/lungenentzuendung
+
+1674 How do I recognise blood poisoning?
+~ blood poisoning | sepsis | sepsis symptoms | red line on my arm
+= By sudden confusion, fast breathing, a racing heart, shivering and feeling very ill. It's an emergency, call 112, 999 or 911 at once. A red line on the skin alone usually isn't it, but have a doctor look.
+> -
+# gesund.bund.de | https://gesund.bund.de/sepsis
+
+1675 How do I recognise a blood clot in the leg?
+~ blood clot | thrombosis | deep vein thrombosis | swollen painful leg
+= Usually one leg gets thick, warm and painful, often at the calf. See a doctor at once. With trouble breathing or chest pain call 112, 999 or 911. On long trips move and drink a lot.
+> -
+# gesund.bund.de | https://gesund.bund.de/tiefe-venenthrombose-tvt
+
+1676 What helps with shoulder pain?
+~ shoulder pain | my shoulder hurts | frozen shoulder
+= Rest the shoulder briefly, cool it and take a painkiller if needed. After that physiotherapy exercises help, an operation usually brings nothing.
+> Shoulder exercises | d1
+# gesund.bund.de | https://gesund.bund.de/schulterschmerzen
+
+1677 What helps with a bunion?
+~ bunion | hallux valgus | big toe crooked
+= Flat, wide shoes and pads or splints ease the pain. If it's strong and nothing helps, an operation is an option.
+> -
+# gesund.bund.de | https://gesund.bund.de/hallux-valgus
+
+1678 What helps with stomach ache?
+~ stomach ache | stomach pain | tummy ache | my stomach hurts | gastritis
+= Eat small, light portions, avoid alcohol, coffee and smoking and use a hot-water bottle. With strong pain, black stool or vomiting blood call 112, 999 or 911. If it lasts longer, see a doctor.
+> -
+# gesund.bund.de | https://gesund.bund.de/gastritis
+
+1679 How do I recognise gallstones?
+~ gallstones | gallbladder pain | pain upper right abdomen
+= By cramp-like pain in the upper belly, often on the right and after fatty food. Many notice nothing and need no treatment. With fever, yellow skin or very strong pain go to hospital at once.
+> -
+# gesund.bund.de | https://gesund.bund.de/gallensteine
+
+1680 What helps against hair loss?
+~ hair loss | losing hair | going bald | my hair is falling out
+= It depends on the cause, so see a skin doctor. Up to about 100 hairs a day is normal. Hereditary hair loss can be slowed by products such as minoxidil, but only while you use them.
+> -
+# gesund.bund.de | https://gesund.bund.de/anlagebedingter-haarausfall-beim-mann
+
+1681 What do I do about morning sickness?
+~ morning sickness | nausea in pregnancy | pregnant and nauseous
+= Eat something dry in bed, such as rusks, and many small portions through the day. Ginger can help too. If you can't keep anything down, see your doctor.
+> -
+# gesund.bund.de | https://gesund.bund.de/typische-schwangerschaftsbeschwerden
+
+1682 What can't I eat during pregnancy?
+~ foods to avoid in pregnancy | pregnancy diet | can i eat sushi when pregnant | pregnant what not to eat
+= Nothing raw from animals: no raw meat, no salami, no sushi, no raw milk, no raw eggs. Avoid alcohol completely. Take folic acid and iodine as your doctor advises.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-ernaehrung
+
+1683 Can I do sport during pregnancy?
+~ exercise during pregnancy | sport when pregnant | pregnant and running
+= Yes, if everything is going normally, exercise is good for you and the baby. Swimming, walking and cycling are good. Avoid sports with a risk of falling and stop if you feel unwell.
+> -
+# gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
+
+1922 How do I lose weight in a healthy way?
+~ lose weight | weight loss tips | how to lose belly fat | diet | how much weight can i lose per week
+= Slowly, about half a kilo (1 lb) a week. Eat lots of vegetables and protein, drink water instead of sweet drinks and move every day. Avoid crash diets. If you're very overweight, your doctor can help.
+> Weigh myself | d7
+# gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
+
+1923 How many calories do I need per day?
+~ calories per day | daily calories | calorie intake | how many calories should i eat
+= Adult women about 1,700 to 1,900, men about 2,200 to 2,400 if they mostly sit. More with lots of exercise or heavy work, a little less in old age.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/energie/
+
+1924 How much protein do I need per day?
+~ protein per day | daily protein | high protein foods | foods with protein
+= Around 0.8 grams per kilo of body weight, from age 65 about 1 gram. Quark, eggs, fish, meat, lentils, beans and tofu have a lot.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/protein/
+
+1925 How much salt per day is healthy?
+~ salt per day | too much salt | daily salt intake
+= At most about 6 grams, that's a level teaspoon. Most of it hides in bread, sausage, cheese and ready meals.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/

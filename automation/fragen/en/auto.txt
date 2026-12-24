@@ -1,0 +1,197 @@
+68 How often should I check the tyre pressure?
+~ check tire pressure | tyre pressure how often | pump up the tyres
+= Ideally every two weeks and before long trips. Measure when the tyres are cold.
+> Check the tyre pressure | d14
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+94 How often should I check the oil level?
+~ check the oil | check engine oil | oil level car how often
+= About once a month and before long trips. Park the car on level ground. The handbook shows how.
+> Check the oil level | m1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-vorbereiten-urlaub/
+
+95 How often should I change windscreen wipers?
+~ change wiper blades how often | windshield wipers smear | new wipers when
+= About once a year or as soon as they leave streaks.
+> Change the wipers | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+96 When does the car's air conditioning need a service?
+~ car air conditioning service | regas car aircon | car ac smells | cabin filter change
+= Many garages recommend it every two years. The cabin filter is usually due once a year.
+> Service the air conditioning | m24
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/ausstattung/klimaanlage-tipps/
+
+97 How long does a car battery last?
+~ car battery lifespan | replace car battery when | car battery weak
+= Usually about 5 years. If the engine starts with difficulty, have it checked before winter.
+> Check the car battery | y10-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/
+
+179 How often should I have the brakes checked?
+~ brakes check how often | brake pads worn | brakes squeak | car brakes grinding
+= About once a year, for example when changing tyres. If braking grinds or vibrates, go to the garage at once.
+> Have the brakes checked | m12
+# Tipp
+
+180 How often is the brake fluid changed?
+~ change brake fluid | brake fluid how often
+= Usually every two years. The service book has the details.
+> Change the brake fluid | m24
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+181 When does the timing belt need changing?
+~ timing belt | cambelt change | when to replace the timing belt
+= The service book tells you, and it varies a lot by car. Keep to the date, because a snapped belt can destroy the engine.
+> Check the timing belt date | m12
+# Motor1 | https://de.motor1.com/news/713133/reifen-bremsen-ol-ubersicht-wechselintervalle/
+
+182 How old can car tyres be?
+~ tyre age | how old can tires be | dot number tyre | when to replace tyres
+= Replace them after ten years, even if the tread is still good. The DOT number shows their age.
+> Check the tyre age | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifenkauf/reifenalter/
+
+184 What do I do if my car breaks down?
+~ car broke down | breakdown on the motorway | car stopped working on the road
+= Hazard lights on, put on a high-vis vest and go behind the barrier. Put up the warning triangle if it's safe, then call breakdown service.
+> Check the breakdown cover | m12
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/unfall-schaden-panne/panne/autopanne-tipps/
+
+185 What do I do after a car accident?
+~ car accident | i had an accident | car crash what to do | someone hit my car
+= Secure the scene, help the injured and call 112, 999 or 911 if anyone is hurt. Then take photos, swap details and tell your insurance soon.
+> Report the accident to the insurance | i1
+# HUK-Coburg | https://www.huk.de/fahrzeuge/ratgeber/unfall-pannen/erste-hilfe.html
+
+186 How often should I wash the car?
+~ wash the car | car wash how often | clean the car
+= About once a month. In winter more often pays off, because road salt harms the car.
+> Wash the car | m1
+# Tipp
+
+187 How do I get my car ready for winter?
+~ winterise car | car winter check | prepare car for winter
+= Winter tyres, antifreeze in the coolant and washer fluid, check battery and lights. Put an ice scraper and a blanket in the car.
+> Get the car ready for winter | y10-15
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+188 How much antifreeze goes in the washer fluid?
+~ washer fluid antifreeze | screenwash mix | screen wash winter | windshield washer fluid freezes
+= It depends on the product, the mix is on the bottle. In Germany it should protect down to about minus 25 °C (minus 13 °F), depending on the region.
+> Top up the antifreeze | y11-01
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
+
+189 Where do I find the right tyre pressure?
+~ correct tyre pressure | what tyre pressure do i need | tire pressure for my car
+= On the sticker in the driver's door or fuel flap and in the handbook. With a full load you need more pressure.
+> Adjust the tyre pressure | i1
+# ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
+
+191 How do I save fuel?
+~ save petrol | save gas driving | use less fuel | fuel saving tips
+= Drive with foresight and check the tyre pressure. Remove needless weight and roof boxes.
+> Check the tyre pressure | m1
+# ADAC | https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/sprit-sparen-tipps/
+
+645 What do I do if my car won't start?
+~ car won't start | my car doesn't start | engine won't start | car battery dead | flat car battery
+= Usually the battery is flat. Switch everything off and get a jump start: red from plus to plus, black from the donor's minus to bare metal on the engine. Otherwise call breakdown service.
+> Have the car battery checked | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Starthilfekabel
+
+646 What does a red warning light in the car mean?
+~ red warning light | warning light dashboard | engine light on | yellow warning light car | check engine light
+= Red means: stop safely at once and turn off the engine. Yellow means: go to the garage soon. The handbook explains each symbol.
+> Call the garage | i1
+# Tipp
+
+647 What do I do with a flat tyre?
+~ flat tyre | flat tire | puncture car | change a tyre
+= Pull over safely, hazard lights on, put on a vest and set up the warning triangle if it's safe. Then use the spare wheel or repair kit, or call breakdown service.
+> Have the tyre repaired | i1
+# Tipp
+
+649 What should I look for when buying a used car?
+~ buying a used car | second hand car tips | used car checklist
+= See it dry and in daylight, take a test drive and check service book, rust, tyres and inspection. A check at a garage is worth it.
+> View the car | i3
+# Tipp
+
+650 How do I sell my car?
+~ sell my car | sell a used car | private car sale
+= Clean it, take good photos and have papers and service book ready. Use a written contract, hand it over only against payment and report the sale.
+> Sell the car | i7
+# Tipp
+
+651 What do I do if the car lock is frozen?
+~ frozen car lock | car door frozen | de-ice car door
+= Use lock de-icer, but don't keep it in the car. Hot water does damage. Rub the door seals with a care stick before winter.
+> Buy de-icer | y11-01
+# Tipp
+
+652 How do I clear the car windows quickly?
+~ car windows foggy | windscreen fogged up | scrape ice off car | frozen windshield
+= Point fan and air conditioning at the windscreen and take out wet mats and umbrellas. Outside scrape everything clear, a peephole isn't enough.
+> Put the ice scraper in the car | y11-01
+# Tipp
+
+653 How do I get smells out of the car?
+~ car smells | bad smell in car | smoke smell in the car | wet dog smell car
+= Vacuum thoroughly, wipe everything and leave a bowl of baking soda or coffee overnight. If the vents smell, change the cabin filter.
+> Clean the car inside | m3
+# Tipp
+
+655 How do I charge an electric car properly?
+~ charge an electric car | ev charging | charge ev to 80 percent | electric car range winter
+= Day to day only charge to about 80 percent and rarely let the battery run empty. For long trips it can be full. In winter the range drops clearly.
+> Charge the electric car | i1
+# Tipp
+
+656 How do I parallel park?
+~ parallel parking | reverse parking | how to park a car | parking tips
+= Stop beside the front car, reverse slowly and turn fully when your rear wheel is level with its back. At about 45 degrees, steer the other way.
+> Practise parking | i3
+# Tipp
+
+657 How do I transport something big by car?
+~ transport furniture by car | roof load | secure a load | carry a mattress on the car
+= Put heavy things low and right against the back seat and strap them down. Mind the roof load limit. For very big things rent a van.
+> Rent a van | i3
+# Tipp
+
+1233 How do I jump-start a car?
+~ jump start a car | jumper cables | jump leads order | connect jumper cables
+= Red to plus of the flat and then of the full battery, black to minus of the full one and then to bare metal in the other car's engine bay. Start the donor car first. Remove the leads in reverse order.
+> Have the car battery checked | i3
+# Tipp
+
+1234 How do I top up the washer fluid?
+~ refill washer fluid | top up screen wash | windshield washer empty | where does the wiper fluid go
+= Open the bonnet and find the cap with the windscreen and water symbol. Fill in water with cleaner, in winter with antifreeze.
+> Top up the washer fluid | m1
+# Tipp
+
+1235 How do I change the windscreen wipers?
+~ replace wiper blades | fit new wipers | change windshield wipers
+= Lift the arm, press the little clip and pull off the old blade. The new one clicks in. If they only smear, wiping them with a damp cloth is often enough.
+> Change the wipers | m12
+# Tipp
+
+1236 What do I do if I filled up with the wrong fuel?
+~ wrong fuel | petrol in a diesel car | diesel in petrol car | put the wrong gas in my car
+= Don't start the engine and don't even switch on the ignition. Push the car aside and call breakdown service or a garage, they'll pump out the tank.
+> -
+# Tipp
+
+1953 What do I do on icy roads?
+~ icy roads | black ice | car skids | drive on ice | driving in snow
+= Drive slowly, keep a big distance, steer gently and brake early and softly. If the car skids: foot off the gas, clutch down and look where you want to go.
+> -
+# Tipp
+
+1954 What do I do if I hit a wild animal?
+~ hit a deer | hit an animal with the car | deer accident | wildlife accident
+= Hazard lights and vest on, warning triangle up if it's safe, and call the police. Don't touch the animal or take it with you. Ask for a certificate for your insurance.
+> Report the accident to the insurance | i1
+# Tipp
