@@ -1151,7 +1151,7 @@
     return r;
   }
   // Allgemeine Frage mit "man" oder "Warum ist …?" (je Sprache: Muster, Ausnahmen, Satz, wenn niemand etwas weiß)
-  var GENERAL = { de: [/^(wie|wo|woher|womit|warum|wieso|weshalb|was|welche[rnms]?) (?!viele? |spat |warm |kalt |heiss ).*(^| )man( |$)|^(warum|wieso|weshalb) (ist|sind|hat|haben|gibt|wird|werden) /, /(^| )(mein\S*|termine?|fristen?|heute|morgen|woche|wochenende|livo|heylivo|app|ich|feiertage?)( |$)/, "Das weiß ich leider noch nicht."], en: [/^(how|where|with what|why|what|which) (?!many |much |late |old |is |are |s ).*(^| )(one|people|you)( |$)|^why (is|are|do|does|did|has|have|was|were) /, /(^| )(my|mine|appointments?|deadlines?|reminders?|today|tomorrow|week|weekend|livo|heylivo|app|i|we|holidays?|are you|do you|can you|did you|will you|have you|would you)( |$)/, "Unfortunately I don't know that yet."] };
+  var GENERAL = { de: [/^(wie|wo|woher|womit|warum|wieso|weshalb|was|welche[rnms]?) (?!viele? |spat |warm |kalt |heiss ).*(^| )man( |$)|^(warum|wieso|weshalb) (ist|sind|hat|haben|gibt|wird|werden) /, /(^| )(mein\S*|termine?|fristen?|heute|morgen|woche|wochenende|livo|heylivo|app|ich|feiertage?)( |$)/, "Das weiß ich leider noch nicht."], en: [/^(how|where|with what|why|what|which) (?!many |much |late |old |is |are |s ).*(^| )(one|people|you)( |$)|^why (is|are|do|does|did|has|have|was|were) /, /(^| )(my|mine|appointments?|deadlines?|reminders?|today|tomorrow|week|weekend|livo|heylivo|app|i|we|holidays?|are you|do you|can you|did you|will you|have you|would you)( |$)/, "Unfortunately I don't know that yet."], el: [/^(γιατι|πωσ|που) (ειναι|εχει|εχουν|γινεται|γινονται|κανει|κανουν|λεμε|λενε|τρωμε) /, /(^| )(μου|μασ|ραντεβου|προθεσμι\S*|υπενθυμισ\S*|σημερα|αυριο|εβδομαδα|σαββατοκυριακο|livo|heylivo|λιβο|εφαρμογη|εχω|αργι\S*|εισαι|κανεισ)( |$)/, "Δυστυχώς δεν το ξέρω ακόμα."] };
   function general(text) {
     var g = GENERAL[LANG], s = simple(text);
     try { return askMode && g && g[0].test(s) && !g[1].test(s) && !(window.livoPlaces && livoPlaces.use() && livoPlaces.isWeather(s)) ? g[2] : ""; } catch (e) { return ""; }
@@ -1182,7 +1182,7 @@
     pt: "Isso ainda não sei. Vou guardar a sua pergunta e continuar a aprender. Talvez consiga responder na próxima semana.",
     tr: "Bunu henüz bilmiyorum. Sorunu aklımda tutuyorum ve öğrenmeye devam ediyorum. Belki gelecek hafta cevaplayabilirim."
   };
-  var PAST = { de: /^wann (wurde|wurden|starb|entstand|lebte)(?!.* mein)/, en: /^when (was|were|did) (?!.*my ).*(invented|built|founded|born|discovered|die)$/ };
+  var PAST = { de: /^wann (wurde|wurden|starb|entstand|lebte)(?!.* mein)/, en: /^when (was|were|did) (?!.*my ).*(invented|built|founded|born|discovered|die)$/, el: /^ποτε (εφευρεθηκε|χτιστηκε|ιδρυθηκε|γεννηθηκε|πεθανε|ανακαλυφθηκε|εγινε)(?!.* μου( |$))/ };
   // Vorher fragen, ob etwas Ähnliches gemeint war: "Meinst du: „…?“" - "Ja" (talk.js) stellt diese Frage
   var askedText = "";
   function noted() {
