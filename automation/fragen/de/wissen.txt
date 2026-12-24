@@ -5791,7 +5791,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Seife
 
 3876 Wie hält Parfüm länger?
-~ parfüm | parfum | parfüm auftragen | duft hält nicht
+~ parfüm | parfum | duft hält nicht
 = Sprüh es auf eingecremte Haut an Hals und Handgelenke und reib nicht. Eau de Parfum hält länger als Eau de Toilette, weil mehr Duftöl darin ist. Kühl und dunkel lagern.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Parfüm
@@ -5879,3 +5879,87 @@
 = Astronomie ist die Wissenschaft von Sternen und Planeten. Astrologie deutet daraus Charakter und Zukunft, wissenschaftlich belegt ist das nicht.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Astrologie
+
+3969 Was ist ein Geysir?
+~ geysir | springquelle | heiße quelle island | yellowstone geysir | wasserfontäne aus der erde
+= Eine heiße Quelle, die immer wieder Wasser und Dampf in die Höhe schießt. Vulkane heizen das Wasser tief im Boden auf. Bekannt sind Island und Yellowstone in den USA.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geysir
+
+3970 Was ist ein Nationalpark?
+~ nationalpark | ältester nationalpark | nationalparks deutschland | naturschutzgebiet unterschied | yellowstone
+= Ein großes Schutzgebiet, in dem die Natur Vorrang hat. Der erste war 1872 Yellowstone in den USA, in Deutschland 1970 der Bayerische Wald. Bleib auf den Wegen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nationalpark
+
+3971 Wie funktioniert eine Schleuse?
+~ schleuse | schiff aufzug | schleuse kanal | schiff bergauf | schleusenkammer
+= Das Schiff fährt in eine Kammer, die Tore gehen zu und Wasser fließt ein oder ab, bis die Höhe passt. So überwinden Schiffe Höhenunterschiede.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schleuse
+
+3972 Was ist ein Knoten beim Schiff?
+~ 1 knoten | seemeile | wie schnell ist ein schiff | knoten umrechnen
+= Ein Maß für die Geschwindigkeit: 1 Knoten ist eine Seemeile pro Stunde, also 1,852 km/h. 20 Knoten sind rund 37 km/h.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Knoten_(Einheit)
+
+3973 Wie taucht ein U-Boot?
+~ u-boot | unterseeboot | wie tief taucht ein u-boot | tauchtank
+= Es lässt Wasser in seine Tanks, wird schwerer und sinkt. Zum Auftauchen drückt Luft das Wasser wieder hinaus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/U-Boot
+
+3974 Was ist ein Zeppelin?
+~ zeppelin | luftschiff | hindenburg unglück | zeppelin friedrichshafen | graf zeppelin
+= Ein langes Luftschiff mit festem Gerüst, das durch leichtes Gas schwebt. Nach dem Brand der „Hindenburg“ 1937 war die große Zeit vorbei. Heute kann man am Bodensee wieder mitfliegen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeppelin
+
+3975 Warum kann ein Hubschrauber fliegen?
+~ hubschrauber | helikopter | wie fliegt ein hubschrauber | rotor hubschrauber | heckrotor
+= Seine Rotorblätter drehen sich schnell und drücken Luft nach unten, so hebt er ab. Der kleine Rotor hinten verhindert, dass er sich selbst im Kreis dreht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hubschrauber
+
+3976 Was ist Legasthenie?
+~ legasthenie | lese rechtschreib schwäche | lrs | kind kann nicht richtig schreiben | legasthenie test
+= Lesen und Schreiben fallen dauerhaft schwer, mit Intelligenz hat das nichts zu tun. Rede mit der Schule, es gibt Förderung und oft mehr Zeit bei Arbeiten.
+> Schule ansprechen | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Legasthenie
+
+3977 Was ist Dyskalkulie?
+~ dyskalkulie | rechenschwäche | matheschwäche | dyskalkulie test
+= Eine Rechenschwäche: Mengen und Zahlen sind schwer zu begreifen. Je früher ein Kind gezielt geübt wird, desto besser. Sprich mit der Schule oder dem Kinderarzt.
+> Schule ansprechen | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Dyskalkulie
+
+3978 Wann gilt man als hochbegabt?
+~ hochbegabung | iq 130 | hochbegabtes kind | iq test | mensa verein
+= Meist ab einem IQ von 130, das sind etwa zwei von hundert Menschen. Sicher zeigt es nur ein Test beim Psychologen, Tests im Internet taugen dafür nicht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hochbegabung
+
+3979 Was ist Montessori?
+~ montessori | montessori schule | montessori kindergarten | hilf mir es selbst zu tun | unterschied montessori waldorf
+= Eine Erziehung nach der Ärztin Maria Montessori: Kinder wählen selbst, was sie üben, und lernen in ihrem Tempo. Das Motto ist „Hilf mir, es selbst zu tun“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Montessoripädagogik
+
+3980 Was ist eine Waldorfschule?
+~ waldorfschule | waldorf | rudolf steiner schule | eurythmie | waldorf kindergarten
+= Eine freie Schule nach Rudolf Steiner mit viel Kunst, Handwerk und lange ohne Noten. Kritiker bemängeln Steiners unwissenschaftliche Lehre dahinter. Schau dir den Tag der offenen Tür an.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Waldorfpädagogik
+
+3981 Wie führe ich Small Talk?
+~ was sage ich auf einer party | peinliche stille
+= Fang mit dem an, was euch verbindet: Ort, Essen, Anlass. Stell offene Fragen wie „Woher kennst du die Gastgeber?“ und hör gut zu. Politik und Geld lass erst weg.
+> -
+# Tipp
+
+3982 Was hilft gegen Prüfungsangst?
+~ blackout in der prüfung | angst vor der klausur | aufregung prüfung
+= Früh lernen, unter echten Bedingungen üben und am Tag davor aufhören. In der Prüfung langsam ausatmen und mit der leichtesten Aufgabe beginnen. Bei starker Angst hilft die Schulpsychologie.
+> Lernen | d1
+# Tipp

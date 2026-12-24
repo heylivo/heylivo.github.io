@@ -845,7 +845,7 @@
 # Tipp
 
 2973 Was ist der Unterschied zwischen RAM und Festplatte?
-~ arbeitsspeicher | ram | ssd | festplatte oder ssd | wie viel ram brauche ich
+~ arbeitsspeicher | ram | ssd | festplatte oder ssd
 = RAM ist der Arbeitsspeicher für alles, was gerade läuft, nach dem Ausschalten ist er leer. Festplatte oder SSD speichern dauerhaft. Für normale Arbeit reichen meist 16 GB RAM.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
@@ -1167,3 +1167,165 @@
 = Eine kleine Datei, mit der eine Webseite dich wiedererkennt. „Nur notwendige“ reicht fast immer, der Rest dient meist der Werbung.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/HTTP-Cookie
+
+3918 Was ist Phishing?
+~ gefälschte mail | falsche bank sms | link in sms angeklickt | betrug per mail
+= Betrüger schicken falsche Nachrichten von Bank oder Paketdienst, um Passwörter zu stehlen. Klick keinen Link an, ruf die Seite selbst auf. Schon passiert? Passwort ändern und Bank anrufen.
+> Passwort ändern | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Phishing
+
+3919 Was ist ein Trojaner?
+~ schadsoftware | virus auf dem computer | handy gehackt | unterschied virus trojaner
+= Ein Schadprogramm, das sich als nützliche Datei tarnt. Installiere Apps nur aus dem offiziellen Store, öffne keine fremden Anhänge und halte Updates aktuell.
+> Updates installieren | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Trojanisches_Pferd_(Computerprogramm)
+
+3920 Was ist eine Firewall?
+~ firewall | brauche ich eine firewall | firewall windows | firewall router | schutz vor hackern
+= Ein Schutz, der unerwünschte Verbindungen aus dem Internet blockt. In Windows, Mac und Router ist sie schon drin, lass sie einfach an.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Firewall
+
+3921 Was ist NFC?
+~ kontaktlos bezahlen handy | nfc aktivieren | nfc chip | handy an die kasse halten
+= Funk über wenige Zentimeter. Damit bezahlst du kontaktlos mit Karte oder Handy und liest den Personalausweis aus. Einschalten kannst du es in den Einstellungen unter Verbindungen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Near_Field_Communication
+
+3922 Was ist WLAN?
+~ wlan | unterschied wlan und internet | wifi | wlan einrichten | 5 ghz oder 2,4 ghz
+= Das Funknetz deines Routers zu Hause, über das Geräte ohne Kabel ins Internet kommen. 5 GHz ist schneller, 2,4 GHz reicht weiter. Nutze immer ein langes Passwort.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wireless_Local_Area_Network
+
+3923 Was ist ein Server?
+~ server | webserver | server down bedeutung | was macht ein server | nas zu hause
+= Ein Computer, der rund um die Uhr Daten für andere bereithält, etwa Webseiten oder E-Mails. „Server down“ heißt, er ist ausgefallen, dann hilft nur warten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Server
+
+3924 Was ist Open Source?
+~ open source | freie software | kostenlose programme | libreoffice | quellcode offen
+= Programme, deren Bauplan jeder ansehen, nutzen und verbessern darf. Beispiele sind Firefox, LibreOffice und Linux, meist sind sie kostenlos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Open_Source
+
+3925 Was ist Linux?
+~ ubuntu | linux statt windows | alter laptop linux | linux für anfänger
+= Ein freies Betriebssystem wie Windows, nur kostenlos und sparsam. Mit Linux Mint oder Ubuntu läuft oft auch ein alter Laptop wieder gut. Teste es zuerst vom USB-Stick.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Linux
+
+3926 Was macht ein Prozessor?
+~ prozessor | cpu | wie viele kerne | prozessor laptop welcher | rechenkern
+= Er ist das Rechenherz von Computer und Handy und führt alle Befehle aus. Für Büro und Internet reicht ein Modell der Mittelklasse, für Spiele zählt auch die Grafikkarte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozessor
+
+3927 Wie viel RAM brauche ich?
+~ 8 oder 16 gb ram | ram unterschied speicher | laptop zu wenig arbeitsspeicher
+= Für Internet und Büro reichen acht Gigabyte, besser sind 16. RAM ist das Kurzzeitgedächtnis: Was offen ist, liegt dort. Fotos und Dateien liegen auf der Festplatte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+3928 Was ist HDMI?
+~ hdmi | laptop an fernseher anschließen | hdmi kein signal
+= Ein Kabel, das Bild und Ton zusammen überträgt, etwa vom Laptop zum Fernseher. Kommt kein Bild, wähle am Fernseher mit „Source“ den richtigen Eingang.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/High_Definition_Multimedia_Interface
+
+3929 Was ist besser, OLED oder LED?
+~ oled | oled fernseher | led oder oled | qled | einbrennen oled
+= OLED zeigt echtes Schwarz und starke Farben, ideal für Filme am Abend. LED ist günstiger und heller, gut für sonnige Räume. Standbilder können bei OLED einbrennen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Organische_Leuchtdiode
+
+3930 Lohnt sich ein 4K-Fernseher?
+~ 4k | uhd | fernseher auflösung | 8k
+= Ab etwa 50 Zoll oder wenn du nah sitzt, ja, dann siehst du mehr Details. 4K hat viermal so viele Bildpunkte wie Full HD. Für kleine Geräte reicht Full HD.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/4K_(Bildauflösung)
+
+3931 Was ist Virtual Reality?
+~ virtual reality | vr brille | virtuelle realität | unterschied ar und vr | vr übelkeit
+= Mit einer Brille stehst du mitten in einer Computerwelt. Bei AR siehst du die echte Welt mit eingeblendeten Bildern. Wird dir schlecht, mach sofort eine Pause.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtuelle_Realität
+
+3932 Was ist eine Blockchain?
+~ nft | kryptowährung technik | digitale kette | nft kaufen
+= Eine digitale Liste, die auf vielen Computern gleichzeitig liegt und deshalb schwer zu fälschen ist. Bitcoin läuft darauf. NFTs sind Besitzscheine darin, viele davon sind heute kaum noch etwas wert.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blockchain
+
+3933 Was ist Matter?
+~ matter standard | smart home standard | thread | geräte verschiedener hersteller verbinden | matter kompatibel
+= Ein gemeinsamer Standard fürs Smart Home. Lampen und Steckdosen mit dem Matter-Zeichen laufen mit Apple, Google, Amazon und Samsung zusammen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matter_(Standard)
+
+3934 Was ist ein E-Reader?
+~ e-reader | ebook reader | e-book | e-ink | kindle oder tolino | digitales buch lesen
+= Ein leichtes Gerät für digitale Bücher. Das Display wirkt wie Papier, blendet in der Sonne nicht und der Akku hält Wochen. Mit manchen leihst du E-Books bei der Bibliothek aus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E-Book-Reader
+
+3935 Was ist maschinelles Lernen?
+~ machine learning | maschinelles lernen | wie lernt eine ki | computer lernt aus beispielen | training ki
+= Ein Computer lernt aus vielen Beispielen statt aus festen Regeln. Zeigt man ihm tausende Katzenbilder, erkennt er später neue Katzen. So arbeiten Spamfilter und Übersetzer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maschinelles_Lernen
+
+3936 Wie funktioniert ein Touchscreen?
+~ touchscreen | handy reagiert nicht auf finger | touch mit handschuhen | display reagiert nicht | touchscreen spinnt
+= Dein Finger leitet Strom und verändert ein feines elektrisches Feld auf dem Glas, das Gerät misst die Stelle. Mit normalen Handschuhen geht es darum nicht. Reagiert er nicht, putzen und neu starten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+3937 Wie funktioniert ein Akku?
+~ akku | lithium ionen akku | warum wird der akku schlechter | akku schonen
+= Beim Laden wandern Lithium-Teilchen auf eine Seite, beim Benutzen zurück. Mit der Zeit klappt das schlechter. Schonend ist es zwischen 20 und 80 Prozent und ohne Hitze.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator
+
+3938 Wie funktioniert ein Induktionsherd?
+~ induktionsherd | induktion töpfe | topf wird nicht erkannt induktion | induktion oder ceran | herd brummt
+= Ein Magnetfeld macht direkt den Topfboden heiß, nicht die Platte. Das ist schnell und spart Strom. Der Topf muss magnetisch sein: Bleibt ein Magnet am Boden haften, passt er.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Induktionskochfeld
+
+3939 Wie funktioniert eine Thermoskanne?
+~ thermoskanne | thermoskanne hält nicht warm | isolierkanne | thermobecher
+= Zwischen zwei Wänden ist fast keine Luft, dadurch geht kaum Wärme verloren. Spül sie vorher mit heißem Wasser aus, dann bleibt der Tee länger heiß.
+> Thermoskanne füllen | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Isolierkanne
+
+3940 Wie funktioniert eine Kamera?
+~ kamera | wie entsteht ein foto | blende und belichtungszeit | iso kamera | spiegelreflex oder systemkamera
+= Licht fällt durch die Linse auf einen Sensor, der es in ein Bild umrechnet. Blende, Belichtungszeit und ISO bestimmen, wie hell es wird. Fang mit der Automatik an.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Digitalkamera
+
+3941 Wie funktioniert ein 3D-Drucker?
+~ 3d drucker | 3d druck | filament | 3d drucker für anfänger | etwas in 3d drucken lassen
+= Er baut ein Teil aus dünnen Schichten auf, meist aus geschmolzenem Kunststoff. Modelle lädst du kostenlos aus dem Netz. Ohne eigenes Gerät druckt oft die Bücherei oder ein Repair-Café.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/3D-Druck
+
+3942 Wie funktioniert ein Aufzug?
+~ aufzug | fahrstuhl | im aufzug stecken geblieben | aufzug abgestürzt | fahrstuhl notruf
+= Ein Motor zieht die Kabine am Seil, ein Gegengewicht hilft dabei. Steckst du fest, drück lange den Notrufknopf und warte ruhig. Klettere nie selbst heraus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aufzugsanlage
+
+3943 Wer hat den Klettverschluss erfunden?
+~ klettverschluss | klettverschluss hält nicht mehr | erfinder klettverschluss | wie funktioniert klettverschluss
+= Der Schweizer George de Mestral. Kletten im Fell seines Hundes brachten ihn darauf: kleine Haken greifen in Schlaufen. Hält er schlecht, bürste Fusseln mit einem Kamm heraus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klettverschluss
+
+3944 Wie funktioniert ein Benzinmotor?
+~ motor auto | benzinmotor | ottomotor | viertaktmotor | unterschied benziner diesel
+= Ein Gemisch aus Benzin und Luft wird im Zylinder gezündet und drückt einen Kolben nach unten. Das dreht die Räder. Ein Diesel zündet ohne Kerze, nur durch Druck und Hitze.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ottomotor
