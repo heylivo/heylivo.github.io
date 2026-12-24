@@ -1,0 +1,389 @@
+78 How far in advance should I book a specialist?
+~ when should i book a specialist appointment | how early to book a specialist | specialist appointment waiting time
+= Ideally a few weeks to months ahead. Ask for a waiting list too, in case someone cancels.
+> Book the specialist | i7
+# Tipp
+
+79 How early should I cancel a doctor's appointment?
+~ cancel doctor's appointment how early | cancel an appointment in time | when to cancel a medical appointment
+= At least 24 hours before, earlier is better. Some practices charge a fee otherwise.
+> Check or cancel the appointment | l2
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerztinnen-und-kliniken/gebuehr-fuer-verpassten-arzttermin-ist-das-zulaessig-13939
+
+80 When should I send birthday invitations?
+~ how early to send birthday invitations | birthday invitations how many weeks before | when to invite people to a party
+= About 3 to 4 weeks before. For a big party, better 6 to 8 weeks.
+> Send the invitations | l28
+# Tipp
+
+81 How early should I book a table at a restaurant?
+~ when to book a table | book a restaurant how far in advance | restaurant reservation how early
+= On weekdays a few days are often enough. For holidays and groups, better 2 to 4 weeks ahead.
+> Book a table | l14
+# Tipp
+
+82 How early should I hire a tradesperson?
+~ when to book a builder | how far in advance to book a plumber | how do i find a good builder | get quotes from builders
+= As early as possible, for bigger jobs often months ahead. Get two or three quotes.
+> Get quotes | i7
+# Tipp
+
+141 How early should I book a haircut?
+~ when to book a haircut | book a hairdresser how early | hairdresser appointment how far in advance
+= One to two weeks ahead is usually enough. Before holidays, better three to four weeks.
+> Book a haircut | i7
+# Tipp
+
+142 How often should I get a haircut?
+~ how often to cut hair | how often to go to the hairdresser | haircut how many weeks
+= Short hair about every 4 to 6 weeks, long hair about every 2 to 3 months.
+> Haircut | d42
+# Tipp
+
+143 When should I send Christmas cards?
+~ when to post christmas cards | last date for christmas cards | christmas cards how early
+= Best in the first half of December. Send cards to faraway countries by the end of November.
+> Write Christmas cards | y11-25
+# Tipp
+
+144 How early should wedding invitations go out?
+~ when to send wedding invitations | when to send save the dates | wedding invitations how many months before
+= Invitations about 3 to 6 months before, save-the-date cards 6 to 12 months before.
+> Send wedding invitations | l150
+# Tipp
+
+145 How do I plan a birthday party?
+~ plan a birthday party | organise a birthday party | birthday party checklist | what do i need for a birthday party
+= Fix the date, guests and place first. Then send the invitations, and plan food and shopping a week ahead.
+> Prepare the birthday party | l28
+# Tipp
+
+146 When should I book a moving company?
+~ when to book movers | how early to hire a removal company | book a moving van how far in advance | how far ahead should i book movers
+= About 2 to 3 months ahead. Many are booked out early at the end of the month and on Saturdays.
+> Book the movers | l75
+# Tipp
+
+147 How do I remember birthdays?
+~ remember birthdays | i always forget birthdays | never forget a birthday
+= Enter them once and get a reminder every year. Set it a few days early, so there's time for a present.
+> Add a birthday | l5
+# Tipp
+
+148 How do I prepare for a doctor's appointment?
+~ prepare for a doctor's visit | what to bring to the doctor | questions for the doctor
+= Bring your insurance card, a list of your medicines and old results. Write down your questions beforehand.
+> Prepare for the doctor | l1
+# Tipp
+
+149 How early should I arrive for a job interview?
+~ arrive at an interview how early | how many minutes early for an interview
+= About 5 to 10 minutes early. Plan plenty of time for the journey.
+> Prepare for the interview | l1
+# Tipp
+
+150 When should I buy Christmas presents?
+~ when to start christmas shopping | buy christmas gifts how early | best time for christmas shopping
+= Best in November. Then there's plenty of choice and parcels arrive in time.
+> Buy Christmas presents | y11-15
+# Tipp
+
+683 How do I write an invitation?
+~ write an invitation | invitation text | what goes in an invitation | invitation wording
+= Say what, when, where and by when to reply. For example: “I'm turning 40 and I'd love to celebrate with you!”
+> Send the invitations | l28
+# Tipp
+
+684 How do I cancel an appointment politely?
+~ cancel politely | how to say i can't make it | politely decline an invitation | cancel a meeting politely
+= As early and briefly as you can: “I'm sorry, I can't make it on Tuesday. Could we find another time?” You don't need a long explanation.
+> Cancel the appointment | i0
+# Tipp
+
+685 How do I plan a wedding?
+~ plan a wedding | wedding checklist | wedding planning where to start | how long does it take to plan a wedding
+= Start about a year ahead with budget, guest list, date and venue. Then come the paperwork, food, music and photos, and finally invitations and the seating plan.
+> Plan the wedding | i7
+# Tipp
+
+686 How do I plan a funeral?
+~ plan a funeral | organise a funeral | what to do for a funeral | funeral checklist
+= First call a doctor for the death certificate, then a funeral director. They help with the papers and the service. Let family and friends help you.
+> Call the funeral director | i0
+# Tipp
+
+687 How do I plan my day better?
+~ plan my day | better time management | organise my day | time management tips | how to be more organised
+= In the morning, write down no more than three important things and do the hardest first. Leave some buffer and bundle small tasks.
+> Plan the day | d1
+# Tipp
+
+688 How do I stop procrastinating?
+~ stop procrastinating | procrastination | i keep putting things off | beat procrastination
+= Start for just five minutes, then it often runs by itself. Break big things into small steps and put your phone in another room.
+> Do one small step | i1
+# Tipp
+
+689 How do I build a new habit?
+~ build a habit | start a new habit | how long does it take to form a habit | create a routine
+= Make it small and tie it to something fixed, like ten squats after brushing your teeth. After a few weeks it usually runs by itself.
+> New habit | d1
+# Tipp
+
+690 How can I forget less?
+~ i forget everything | improve my memory | how to remember things | i'm so forgetful
+= Write everything down at once and keep important things in the same place. Add appointments as reminders right away. Sleep and exercise help your memory.
+> Write down open tasks | d7
+# Tipp
+
+691 How do I find my lost keys?
+~ i lost my keys | can't find my keys | lost keys what to do | where are my keys
+= Go back in your mind and check pockets, jackets, the car and the fridge. Ask at the lost property office. If it's a rented flat, tell your landlord.
+> Call the lost property office | i1
+# Tipp
+
+692 What do I do if I'm locked out?
+~ locked out | i locked myself out | locked out of my house | no key what to do | i'm locked out of my flat | i forgot my key | i can't get into my house
+= First ask who has a spare key. Otherwise call a local locksmith and agree a fixed price beforehand. In future, leave a key with friends.
+> Leave a spare key with someone | i7
+# Tipp
+
+693 How do I organise a class reunion?
+~ class reunion | plan a school reunion | organise a reunion
+= Two or three of you gather the contacts early and vote on a date online. Then book the place and send the invitation about three months ahead.
+> Organise the reunion | i7
+# Tipp
+
+694 How do I prepare for an exam?
+~ prepare for an exam | study tips | how to study better | revise for a test | exam tomorrow what to do
+= Split the material into small days, study in blocks of 25 to 45 minutes and quiz yourself. Repeat after a day and after a week. Sleep well before the exam.
+> Study | d1
+# Tipp
+
+695 How do I give a good presentation?
+~ presentation tips | give a talk | how to present well | nervous before a presentation
+= Say at the start what it's about, make three main points at most and sum them up. Practise aloud with a clock, speak slowly and pause.
+> Practise the presentation | l3
+# Tipp
+
+696 How do I prepare for a job interview?
+~ prepare for an interview | job interview tips | interview preparation | what to say in an interview
+= Read the company's website and practise a short introduction. Think of examples of your strengths and two questions of your own. Sort out clothes and route the day before.
+> Prepare for the interview | l2
+# Tipp
+
+697 How do I write a job application?
+~ write a job application | cover letter | what goes in an application | write a cover letter
+= You need a short cover letter, a complete CV and your certificates as one PDF. Say why you fit this very job, and let someone proofread it.
+> Send the application | i3
+# Tipp
+
+698 How do I write a formal letter?
+~ write a letter | formal letter format | how to start a letter | how to end a letter
+= At the top: your address, theirs, the date and the subject. Then “Dear Sir or Madam”, your message, and “Yours faithfully” with your signature.
+> Send the letter | i1
+# Tipp
+
+700 How do I write a complaint?
+~ write a complaint | complaint letter | complain about a product | complaint email
+= Stay factual: what, when, order number, what went wrong and what you want. Set a deadline of about 14 days and add photos and the receipt.
+> Check for a reply | i14
+# Tipp
+
+702 How do I track my parcel?
+~ track my parcel | where is my parcel | track a package | where is my package
+= Enter the tracking number from the shipping email on the carrier's website. If it doesn't arrive, contact the shop, they're responsible.
+> Track the parcel | i2
+# Tipp
+
+703 How do I send a parcel properly?
+~ send a parcel | pack a parcel | how to pack a package | ship a package safely
+= Take a strong box, pad it all around and tape the edges well. Remove old labels and keep the receipt until everything has arrived.
+> Take the parcel to the post office | i1
+# Tipp
+
+1133 What do I wear to a wedding?
+~ wedding guest outfit | what to wear to a wedding | can i wear white to a wedding | can i wear black to a wedding
+= Something festive, but not flashier than the couple: a dress or a suit. White is for the bride. If the invitation names a dress code, follow it.
+> Choose the wedding outfit | l21
+# Tipp
+
+1134 What do I wear to a funeral?
+~ funeral clothes | what to wear to a funeral | do i have to wear black to a funeral
+= Dark, simple clothes, usually black, navy or grey. Sometimes the family asks for bright colours, then it says so in the invitation.
+> Lay out clothes for the funeral | l1
+# Tipp
+
+1135 What do I wear to a job interview?
+~ interview outfit | what to wear to an interview | interview clothes
+= Something neat that suits the job and feels comfortable. A shirt or blouse for the office, clean everyday clothes for a trade. Lay it out the evening before.
+> Lay out clothes for the interview | l1
+# Tipp
+
+1221 What do I write for New Year?
+~ new year wishes | happy new year text | new year message | new year greetings
+= For example: “Happy New Year! I wish you health, happiness and lots of good moments. I'm glad you're in my life.”
+> Write New Year wishes | y12-31
+# Tipp
+
+1222 What do I write for Easter?
+~ easter wishes | happy easter text | easter message | easter card
+= For example: “Happy Easter! I wish you sunny days, lots of colourful eggs and time with the people you love.”
+> Write Easter wishes | l1
+# Tipp
+
+1223 What do I write for Mother's Day?
+~ mother's day card | mother's day message | mother's day gift | what to give for mother's day
+= For example: “Dear Mum, thank you for everything you do for me. I love you.” Flowers, breakfast or time together usually make her happiest.
+> Write a Mother's Day card | l3
+# Tipp
+
+1224 What do I write in a farewell card for a colleague?
+~ farewell card | goodbye message to a colleague | leaving card | what to write in a leaving card | retirement card
+= For example: “Thank you for the great teamwork and all the laughs. I wish you every success and joy on your new path. We'll miss you!”
+> Write the farewell card | l2
+# Tipp
+
+1225 How do I apologise properly?
+~ apologise | how to say sorry | apology text | i want to say sorry
+= Say clearly what you're sorry for, without a “but”: “I'm sorry I raised my voice.” Then ask how the other person feels, and listen. Give them time.
+> Apologise | i1
+# Tipp
+
+1227 How do I invite children to a birthday party?
+~ children's birthday invitation | kids party invitation | invitation for a kids birthday
+= Write the name, age, date, start and end, place and a phone number. Hand out the invitations two to three weeks ahead and ask about allergies.
+> Hand out the party invitations | l21
+# Tipp
+
+1697 How do I ask for a pay rise?
+~ ask for a raise | pay rise | negotiate salary | salary negotiation | how do i get more money at work
+= Ask for a separate meeting and write down what you've achieved. Name a figure slightly above your goal. If it's a no, ask what has to happen by when and fix the next talk.
+> Prepare the salary talk | l7
+# Tipp
+
+1698 What do I say when asked about my weaknesses?
+~ weaknesses in an interview | strengths and weaknesses | what are my strengths | interview question weaknesses
+= Name a real, small weakness and what you do about it. For example: “I get lost in details, so I plan three key tasks each morning.” For strengths, always give an example.
+> -
+# Tipp
+
+1699 How do I write a CV?
+~ write a cv | what goes in a cv | cv format | how do i write a resume | gap in my cv
+= One to two pages, newest first: contact, work experience, education, skills, languages. Always give month and year. Explain gaps briefly and honestly, then save as a PDF.
+> Update the CV | m12
+# Tipp
+
+1700 How do I work well from home?
+~ work from home tips | home office tips | stay focused at home | distracted working from home
+= Start at the same time every day, ideally at a fixed desk. Work in blocks with breaks and get properly dressed. When you finish, switch off and go outside.
+> Take a break outside | d1
+# Tipp
+
+1701 How can I concentrate better?
+~ i can't concentrate | improve concentration | focus better | pomodoro | how to focus
+= Put your phone in another room and do just one thing. Work 25 minutes, rest 5, and rest longer after four rounds. Enough sleep and water help too.
+> -
+# Tipp
+
+1702 How do I learn a language quickly?
+~ learn a language | learn german | learn spanish | how long does it take to learn a language | learn vocabulary | learn greek
+= Better 15 minutes every day than a long session once a week. Start with the most common words, speak aloud and watch series with subtitles. Find someone to talk to.
+> Learn vocabulary | d1
+# Tipp
+
+1703 How do I learn something by heart?
+~ memorise a text | learn a poem | memorise something quickly | learn by heart
+= In small pieces, aloud and again and again. Repeat in the evening and first thing next morning, sleep does the rest. Pictures or a walk through your home help you remember.
+> Repeat it | i1
+# Tipp
+
+1704 How do I write a good email?
+~ write an email | formal email | how to start an email | how to end an email | professional email
+= A clear subject, a greeting, then your point in the very first sentence. Short paragraphs, one clear request with a date, a friendly ending. Read it aloud before sending.
+> -
+# Tipp
+
+1705 What can I do when I'm bored?
+~ i'm bored | bored | what to do when bored | boredom | what can i do right now | i am so bored | i have nothing to do
+= Call someone, go for a walk or cook something new. Or do something small you've been putting off: a drawer, sorting photos, starting a book.
+> -
+# Tipp
+
+1706 What can we do in the school holidays?
+~ holiday ideas for kids | what to do in the summer holidays | school holiday activities | things to do with kids in the holidays
+= Ask your town about holiday activities, many are cheap or free. At home: camping in the garden, pool, museum day, bike tour, sleepover with friends.
+> Look at holiday activities | l21
+# Tipp
+
+1707 Which hobby suits me?
+~ find a hobby | hobby ideas | new hobby | what hobbies are there
+= Think about what you're missing: movement, calm, people or using your hands. Then try three things once each, like a choir, climbing, pottery, photography or gardening.
+> Try a new hobby | i7
+# Tipp
+
+1926 How do I start running?
+~ start running | running for beginners | start jogging | running plan for beginners | how often should i run | how do i begin with running | learn to run
+= Alternate: run one minute, walk two, 20 minutes in total. Three times a week with rest days, a little longer each week. Slow enough to still talk.
+> Go for a run | d2
+# Tipp
+
+1927 Which exercises can I do at home?
+~ workout at home | exercises without equipment | home workout | ab exercises | fitness at home
+= Squats, push-ups, planks, lunges and bridges, 30 to 40 seconds each, three rounds. That takes 15 minutes. Twice a week is enough to start.
+> Workout at home | d3
+# Tipp
+
+1928 How do I warm up before exercise?
+~ warm up | warm up exercises | stretch before or after exercise | should i stretch before running
+= Five to ten minutes of easy running or hopping, then circle and swing arms, hips and legs. Keep long stretches for after your workout.
+> -
+# Tipp
+
+1929 How do I find a good gym?
+~ gym membership | choose a gym | gym contract | cancel gym membership
+= Do a trial session at the time you'd normally go. Look at price, contract length, distance and support. Note right away by when you'd have to cancel.
+> Cancel the gym | l30
+# Tipp
+
+1930 What should I wear to a party?
+~ party outfit | what should i wear today | outfit ideas | dress code | what does smart casual mean
+= Pick one favourite piece and keep the rest calm. For “smart casual”, dark jeans or trousers with a shirt or blouse work well. If in doubt, dress slightly smarter.
+> -
+# Tipp
+
+1931 How do I tie a tie?
+~ tie a tie | tie knot | easy tie knot | how long should a tie be
+= Wide end on the right and longer. Cross it over the narrow end, round behind, over the front again, up through the neck and down through the loop. The tip ends at your belt.
+> -
+# Tipp
+
+1934 What helps dry hair?
+~ dry hair | split ends | hair mask | frizzy hair | make hair shiny
+= Wash it less often, lukewarm and with mild shampoo. Use a mask or a little oil in the ends once a week. Less heat, and for split ends only cutting helps.
+> Hair mask | d7
+# Tipp
+
+1935 What helps greasy hair?
+~ greasy hair | oily hair | how often should i wash my hair | dry shampoo
+= Wash it when it's greasy, with mild shampoo and not too hot. Use conditioner only on the lengths and touch your hair less. Dry shampoo helps in between.
+> -
+# Tipp
+
+1936 How do I do natural make-up?
+~ natural make up | make up for beginners | makeup tips | cover dark circles | order of makeup
+= Cream first, a little concealer under the eyes, mascara, some blusher and lip balm. Blend everything well in daylight. Always take it off properly at night.
+> -
+# Tipp
+
+1937 How do I shave without razor bumps?
+~ razor burn | shaving bumps | how to shave properly | shave legs | ingrown hairs
+= Soften the skin with warm water, use foam and a sharp blade, and shave in the direction of growth. Rinse with cold water and moisturise. Change the blade often.
+> Change the razor blade | d14
+# Tipp
+
+1938 How do I make nail polish last longer?
+~ nail polish chips | paint my nails | nail polish drying | manicure at home | brittle nails
+= Remove grease first, then base coat, two thin layers of colour and top coat, letting each dry well. Wear gloves when cleaning. Hand cream is good for nails too.
+> -
+# Tipp

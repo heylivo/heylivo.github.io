@@ -1151,7 +1151,7 @@
     return r;
   }
   // Allgemeine Frage mit "man" oder "Warum ist …?" (je Sprache: Muster, Ausnahmen, Satz, wenn niemand etwas weiß)
-  var GENERAL = { de: [/^(wie|wo|woher|womit|warum|wieso|weshalb|was|welche[rnms]?) (?!viele? |spat |warm |kalt |heiss ).*(^| )man( |$)|^(warum|wieso|weshalb) (ist|sind|hat|haben|gibt|wird|werden) /, /(^| )(mein\S*|termine?|fristen?|heute|morgen|woche|wochenende|livo|heylivo|app|ich|feiertage?)( |$)/, "Das weiß ich leider noch nicht."] };
+  var GENERAL = { de: [/^(wie|wo|woher|womit|warum|wieso|weshalb|was|welche[rnms]?) (?!viele? |spat |warm |kalt |heiss ).*(^| )man( |$)|^(warum|wieso|weshalb) (ist|sind|hat|haben|gibt|wird|werden) /, /(^| )(mein\S*|termine?|fristen?|heute|morgen|woche|wochenende|livo|heylivo|app|ich|feiertage?)( |$)/, "Das weiß ich leider noch nicht."], en: [/^(how|where|with what|why|what|which) (?!many |much |late |old |is |are |s ).*(^| )(one|people|you)( |$)|^why (is|are|do|does|did|has|have|was|were) /, /(^| )(my|mine|appointments?|deadlines?|reminders?|today|tomorrow|week|weekend|livo|heylivo|app|i|we|holidays?|are you|do you|can you|did you|will you|have you|would you)( |$)/, "Unfortunately I don't know that yet."] };
   function general(text) {
     var g = GENERAL[LANG], s = simple(text);
     try { return askMode && g && g[0].test(s) && !g[1].test(s) && !(window.livoPlaces && livoPlaces.use() && livoPlaces.isWeather(s)) ? g[2] : ""; } catch (e) { return ""; }

@@ -17,7 +17,7 @@
     de: {
       q: /wetter|(^|[\s'])(regen|regnet|regnen|regne|regnerisch|schirm|regenschirm|schneit|schneien|schnee|gewitter|gewittert|sonnig|windig|sturmisch|bewolkt|nebel|neblig|frost)(\s|$)|wie (warm|kalt|heiss)|(^|[\s'])(wird|ist) es (\S+ ){0,3}(warm|kalt|heiss)(\s|$)|temperatur|wie ?viel grad|scheint (\S+ ){0,3}sonne/,
       umb: /schirm/, rain: /regnet|regnen|(^|\s)regen(\s|$)|regnerisch/, snow: /schnei|schnee/, now: /(^|[\s'])(jetzt|gerade|momentan|aktuell)(\s|$)/,
-      set: /^(?:mein(?:e)? (?:ort|stadt|wohnort)|ich wohne|ich bin)(?: ist| heisst| in| auf)* (.+)$/, preps: "in im auf bei an",
+      set: /^(?:mein(?:e)? (?:ort|stadt|wohnort)|ich wohne|ich bin(?= (?:in|auf|bei) ))(?: ist| heisst| in| auf)* (.+)$/, preps: "in im auf bei an",
       stop: "wie was wird werden ist es das der die den dem ein eine einen heute morgen ubermorgen abend nachmittag vormittag mittag nacht fruh jetzt gerade aktuell brauche brauch ich man muss soll mitnehmen nehmen mit und oder bitte livo hey hallo draussen warm kalt heiss sonne scheint scheinen wochenende woche nachste nachsten nachstes kommende kommenden diese diesen dieses am im um uhr bis tage tagen tag grad viel vorhersage denn mal sag mir gibt sein so fur von aussehen aus sieht noch wann wieder",
       sky: ["sonnig", "klar", "meist sonnig", "wechselnd bewölkt", "bewölkt", "neblig"], range: "{a} bis {b} Grad", one: "{a} Grad", minus: "minus ",
       rainN: "Regen", snowN: "Schnee", sleetN: "Schneeregen", thunderN: "Gewitter", from: "ab {t} Uhr {r}", around: "gegen {t} Uhr {r}", dry: "trocken", windy: "windig", storm: "stürmisch", nowW: "jetzt",
@@ -30,7 +30,7 @@
     en: {
       q: /weather|forecast|(^|[\s'])(rain|rains|raining|rainy|umbrella|snow|snows|snowing|sunny|windy|cloudy|foggy|thunderstorms?)(\s|$)|how (hot|cold|warm)|temperature|how many degrees|(^|[\s'])(be|is it) (hot|cold|warm)(\s|$)/,
       umb: /umbrella/, rain: /(^|\s)rain/, snow: /(^|\s)snow/, now: /(^|[\s'])(now|right now|currently)(\s|$)/,
-      set: /^(?:my (?:place|town|city|location)|i live|i am|i'm)(?: is| in| on)* (.+)$/, preps: "in at on for",
+      set: /^(?:my (?:place|town|city|location)|i live|(?:i am|i'm)(?= in ))(?: is| in| on)* (.+)$/, preps: "in at on for",
       stop: "what what's whats how will would is it be the a an today tomorrow tonight morning afternoon evening night now right currently do does i we need take bring should to and or please livo hey hi outside hot cold warm like going gonna there weekend week next this coming day days after at on in for degrees many much get me tell of my with again when",
       sky: ["sunny", "clear", "mostly sunny", "partly cloudy", "cloudy", "foggy"], range: "{a} to {b} degrees", one: "{a} degrees", one1: "{a} degree", minus: "minus ",
       rainN: "rain", snowN: "snow", sleetN: "sleet", thunderN: "thunderstorms", from: "{r} from {t}", around: "{r} around {t}", dry: "dry", windy: "windy", storm: "stormy", nowW: "now",
@@ -43,7 +43,7 @@
     el: {
       q: /καιρ(οσ|ο|ου)(\s|$)|βρε(χ|ξ)|βροχ|ομπρελ|χιον|λιακαδα|ηλιο(σ)?(\s|$)|θερμοκρασι|ποσουσ βαθμουσ|(^|[\s'])(κρυο|ζεστη)(\s|$)|καταιγιδ|συννεφ/, not: /ποσ(ο|ον) καιρο/,
       umb: /ομπρελ/, rain: /βρε(χ|ξ)|βροχ/, snow: /χιον/, now: /(^|\s)τωρα(\s|$)/,
-      set: /^(?:η πολη μου|το μεροσ μου|μενω|ειμαι)(?: ειναι| σε| στη| στην| στο| στον| στα| στισ| στουσ| η| ο| το| τα| οι)* (.+)$/, preps: "σε στη στην στο στον στα στισ στουσ",
+      set: /^(?:η πολη μου|το μεροσ μου|μενω|ειμαι(?= (?:σε|στη|στην|στο|στον|στα|στισ|στουσ) ))(?: ειναι| σε| στη| στην| στο| στον| στα| στισ| στουσ| η| ο| το| τα| οι)* (.+)$/, preps: "σε στη στην στο στον στα στισ στουσ",
       stop: "τι πωσ ποιοσ ποια ποσο ποσουσ βαθμουσ θα ειναι εχει κανει κανεισ ο η το τα τη την τον οι του τησ των σημερα αυριο μεθαυριο αποψε πρωι μεσημερι απογευμα βραδυ νυχτα τωρα χρειαζομαι χρειαστω να παρω μαζι μου και παρακαλω livo λιβο γεια εξω κρυο ζεστη ηλιο ηλιοσ σαββατοκυριακο εβδομαδα επομενη αυτη αυτο μερα μερεσ για με σε πεσ ξανα ποτε",
       sky: ["ηλιοφάνεια", "ξαστεριά", "κυρίως ηλιοφάνεια", "λίγα σύννεφα", "συννεφιά", "ομίχλη"], range: "{a} έως {b} βαθμοί", one: "{a} βαθμοί", one1: "{a} βαθμός", minus: "μείον ",
       rainN: "βροχή", snowN: "χιόνι", sleetN: "χιονόνερο", thunderN: "καταιγίδες", from: "{r} από {t}", around: "{r} κατά {t}", dry: "χωρίς βροχή", windy: "δυνατός αέρας", storm: "πολύ δυνατός αέρας", nowW: "τώρα",
@@ -56,7 +56,7 @@
     es: {
       q: /que tiempo|^tiempo (en|para) |el tiempo (en|para|de|hoy|manana|este|el|esta)|como (esta|estara|sera) el tiempo|pronostico|(^|[\s'])(lluvia|llueve|llover|llovera|paraguas|nieve|nieva|nevar|nevara|soleado|nublado|tormentas?)(\s|$)|temperatura|cuantos grados|(hace|hara|va a hacer) (\S+ )?(frio|calor|sol)(\s|$)/, not: /(^|[\s'])(tengo|tenemos|tienes) tiempo|tiempo libre|cuanto tiempo/,
       umb: /paraguas/, rain: /lluvia|lluev|llover/, snow: /(^|[\s'])(nieve|nieva|nevar)/, now: /(^|\s)ahora(\s|$)/,
-      set: /^(?:mi (?:ciudad|lugar|pueblo)|vivo|estoy)(?: es| en)* (.+)$/, preps: "en para",
+      set: /^(?:mi (?:ciudad|lugar|pueblo)|vivo|estoy(?= en ))(?: es| en)* (.+)$/, preps: "en para",
       stop: "que como cual hace hara va a hacer hay habra el la los las un una hoy manana pasado noche tarde mediodia ahora necesito necesitare llevar debo me tengo y o por favor livo hey oye fuera frio calor sol fin de semana proxima proximo esta este dia dias sera estara esta tiempo del en para al cuantos grados dime otra vez cuando",
       sky: ["soleado", "despejado", "mayormente soleado", "parcialmente nublado", "nublado", "con niebla"], range: "de {a} a {b} grados", one: "{a} grados", one1: "{a} grado", minus: "menos ",
       rainN: "lluvia", snowN: "nieve", sleetN: "aguanieve", thunderN: "tormentas", from: "{r} desde {t}", around: "{r} hacia {t}", dry: "sin lluvia", windy: "con viento", storm: "con viento muy fuerte", nowW: "ahora",
@@ -69,7 +69,7 @@
     fr: {
       q: /meteo|quel temps|temps (fait-il|fera|qu.il)|(^|[\s'])(pluie|pleut|pleuvoir|pleuvra|pleuvra-t-il|parapluie|neige|neigera|neiger|orages?|ensoleille|nuageux)(\s|$)|temperature|combien de degres|(fait|fera|fera-t-il|fait-il|faire) (\S+ )?(froid|chaud|beau)(\s|$)/,
       umb: /parapluie/, rain: /(^|[\s'])(pluie|pleut|pleuv)/, snow: /neig/, now: /maintenant|actuellement|en ce moment/,
-      set: /^(?:ma ville|mon lieu|j'habite|je suis)(?: est| a| au| aux| en)* (.+)$/, preps: "a au aux en sur pour",
+      set: /^(?:ma ville|mon lieu|j'habite|je suis(?= (?:a|au|aux|en) ))(?: est| a| au| aux| en)* (.+)$/, preps: "a au aux en sur pour",
       stop: "quel quelle quels est ce que qu'il qu'est-ce qu'est il elle fait fera fera-t-il fait-il faire va-t-il va temps le la les un une du de des aujourd'hui demain apres-demain soir matin midi apres-midi nuit maintenant actuellement moment ai-je j'ai besoin d'un dois-je prendre faut-il mon et ou s'il te plait vous livo hey dehors froid chaud beau week-end weekend semaine prochaine prochain cette ce jour jours combien degres pour en a au dis-moi quand encore comment sera",
       sky: ["ensoleillé", "clair", "plutôt ensoleillé", "partiellement nuageux", "nuageux", "brumeux"], range: "{a} à {b} degrés", one: "{a} degrés", one1: "{a} degré", minus: "moins ",
       rainN: "pluie", snowN: "neige", sleetN: "neige fondue", thunderN: "orages", from: "{r} à partir de {t}", around: "{r} vers {t}", dry: "sans pluie", windy: "venteux", storm: "vent très fort", nowW: "maintenant",
@@ -82,7 +82,7 @@
     it: {
       q: /che tempo|(^|\s)meteo(\s|$)|previsioni|(^|[\s'])(piove|piovera|pioggia|piovere|ombrello|neve|nevica|nevichera|nevicare|temporal[ei]|soleggiato|nuvoloso)(\s|$)|temperatura|quanti gradi|(^|[\s'])(fa|fara) (freddo|caldo)/, not: /ho tempo|tempo libero|quanto tempo/,
       umb: /ombrello/, rain: /piov|pioggia/, snow: /(^|[\s'])(neve|nevic)/, now: /(^|[\s'])(adesso|ora)(\s|$)/,
-      set: /^(?:la mia citta|il mio luogo|abito|vivo|sono)(?: e| a| ad| in)* (.+)$/, preps: "a ad in per alle all sull",
+      set: /^(?:la mia citta|il mio luogo|abito|vivo|sono(?= (?:a|ad|in) ))(?: e| a| ad| in)* (.+)$/, preps: "a ad in per alle all sull",
       stop: "che come cosa fa fara sara e il la lo le gli i un una oggi domani dopodomani stasera stamattina mattina pomeriggio sera notte adesso ora mi serve servira devo prendere portare l'ombrello ho bisogno di dell'ombrello per favore livo ehi fuori freddo caldo sole fine settimana weekend prossima prossimo questa questo giorno giorni quanti gradi ci per a in del nel tempo dimmi quando ancora",
       sky: ["soleggiato", "sereno", "prevalentemente soleggiato", "parzialmente nuvoloso", "nuvoloso", "nebbioso"], range: "da {a} a {b} gradi", one: "{a} gradi", one1: "{a} grado", minus: "meno ",
       rainN: "pioggia", snowN: "neve", sleetN: "nevischio", thunderN: "temporali", from: "{r} dalle {t}", around: "{r} verso le {t}", dry: "senza pioggia", windy: "ventoso", storm: "vento molto forte", nowW: "adesso",
@@ -95,7 +95,7 @@
     nl: {
       q: /^weer (in|op|voor) |(^|[\s'])(het weer|weerbericht|weersverwachting|regen|regent|regenen|regenachtig|paraplu|sneeuw|sneeuwt|sneeuwen|zonnig|onweer|onweert|mistig|bewolkt)(\s|$)|wat voor weer|hoe (warm|koud|heet)|temperatuur|hoeveel graden|(^|\s)wordt het (\S+ ){0,3}(warm|koud|heet)/,
       umb: /paraplu/, rain: /(^|\s)regen/, snow: /sneeuw/, now: /(^|[\s'])(nu|momenteel)(\s|$)/,
-      set: /^(?:mijn (?:plaats|stad|woonplaats)|ik woon|ik ben)(?: is| in| op)* (.+)$/, preps: "in op bij voor",
+      set: /^(?:mijn (?:plaats|stad|woonplaats)|ik woon|ik ben(?= (?:in|op) ))(?: is| in| op)* (.+)$/, preps: "in op bij voor",
       stop: "hoe wat wordt is het de een vandaag morgen overmorgen vanavond vanmiddag vanochtend avond middag ochtend nacht nu momenteel gaat heb ik nodig moet mee meenemen en of alsjeblieft livo hey hoi buiten warm koud heet zon schijnt weekend week volgende komende deze dit dag dagen graden hoeveel er voor weer in op bij van zeg wanneer",
       sky: ["zonnig", "helder", "overwegend zonnig", "half bewolkt", "bewolkt", "mistig"], range: "{a} tot {b} graden", one: "{a} graden", one1: "{a} graad", minus: "min ",
       rainN: "regen", snowN: "sneeuw", sleetN: "natte sneeuw", thunderN: "onweer", from: "vanaf {t} {r}", around: "rond {t} {r}", dry: "droog", windy: "veel wind", storm: "stormachtig", nowW: "nu",
@@ -108,7 +108,7 @@
     pl: {
       q: /pogod|(^|[\s'])(deszcz|deszczu|pada|padac|padalo|popada|parasol|parasola|parasolka|parasolke|snieg|sniegu|burza|burze|slonecznie|mgla)(\s|$)|temperatur|ile stopni|(^|[\s'])(jest|bedzie) (\S+ ){0,2}(zimno|cieplo|goraco)/,
       umb: /parasol/, rain: /deszcz|(^|[\s'])(pada|padac|popada)(\s|$)/, snow: /snieg/, now: /(^|\s)teraz(\s|$)/,
-      set: /^(?:moje miasto|moja miejscowosc|mieszkam|jestem)(?: to| jest| w| we| na)* (.+)$/, preps: "w we na dla",
+      set: /^(?:moje miasto|moja miejscowosc|mieszkam|jestem(?= (?:w|we|na) ))(?: to| jest| w| we| na)* (.+)$/, preps: "w we na dla",
       stop: "jaka jaki jak co czy bedzie jest ma dzis dzisiaj jutro pojutrze wieczorem rano po poludniu noc noca teraz potrzebuje potrzebny wziac zabrac mam musze i lub prosze livo hej na dworze zimno cieplo goraco slonce weekend weekendzie tydzien tygodniu przyszlym tym dzien dni ile stopni w we dla do padac pogoda pogode powiedz kiedy znow",
       sky: ["słonecznie", "bezchmurnie", "przeważnie słonecznie", "częściowe zachmurzenie", "pochmurno", "mgliście"], range: "od {a} do {b} stopni", one: "{a} stopni", one1: "{a} stopień", few: "{a} stopnie", minus: "minus ",
       rainN: "deszcz", snowN: "śnieg", sleetN: "deszcz ze śniegiem", thunderN: "burze", from: "{r} od {t}", around: "{r} około {t}", dry: "bez deszczu", windy: "wietrznie", storm: "bardzo silny wiatr", nowW: "teraz",
@@ -121,7 +121,7 @@
     pt: {
       q: /que tempo|como (esta|vai estar|estara|sera) o tempo|o tempo (em|no|na|para|hoje|amanha)|previsao|meteorolog|(^|[\s'])(chuva|chove|chover|chovera|guarda-chuva|neve|neva|nevar|trovoadas?|nublado)(\s|$)|temperatura|quantos graus|(^|[\s'])(esta|vai estar|estara|faz|fara) (frio|calor|sol)(\s|$)/, not: /tenho tempo|tempo livre|quanto tempo/,
       umb: /guarda-chuva/, rain: /chuva|chov/, snow: /(^|[\s'])(neve|neva)/, now: /(^|\s)agora(\s|$)/,
-      set: /^(?:a minha cidade|a minha localidade|o meu lugar|moro|vivo|estou)(?: e| em| no| na| nos| nas)* (.+)$/, preps: "em no na nos nas para",
+      set: /^(?:a minha cidade|a minha localidade|o meu lugar|moro|vivo|estou(?= (?:em|no|na|nos|nas) ))(?: e| em| no| na| nos| nas)* (.+)$/, preps: "em no na nos nas para",
       stop: "que como qual vai estar esta estara sera faz fara fazer o a os as um uma hoje amanha depois de noite tarde manha agora preciso precisarei levar devo do da e ou por favor livo ola la fora frio calor sol fim semana proxima proximo este dia dias quantos graus tempo em no na para diz quando outra vez",
       sky: ["sol", "céu limpo", "sol com poucas nuvens", "parcialmente nublado", "nublado", "nevoeiro"], range: "{a} a {b} graus", one: "{a} graus", one1: "{a} grau", minus: "menos ",
       rainN: "chuva", snowN: "neve", sleetN: "chuva com neve", thunderN: "trovoadas", from: "{r} a partir das {t}", around: "{r} por volta das {t}", dry: "sem chuva", windy: "ventoso", storm: "vento muito forte", nowW: "agora",

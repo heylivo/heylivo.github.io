@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 19; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 20; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -56,6 +56,38 @@
       never: /^tag der (deutschen einheit|arbeit)$|^wann (wird|werden|kommt|ist) .*(mull|sack|tonne|papier)|(^| )feiertage?( .*)? (sind|gibt|hat|ist) (im|es|in|am|heute|morgen)( |$)|^welche feiertage|^wie heiss(t|en) (mein|unser)|visum gultig|^(und )?in \S+( \S+)?$|(^| )(wie spat|wie ?viel uhr|uhrzeit|zeitverschiebung|wie (ist|wird) (das|es) (wetter|warm|kalt)|regnet es (heute|morgen|in)|wie (warm|kalt) (ist|wird))( |$)|^wie (wird|werde) (man|ich) \S+$|^(bis )?wann .*(^| )mein\S* .*kundig/, // "Wie wird man Arzt?"
       asks: /^(wie|was|wann|wo|woher|wohin|warum|wieso|welche[rnms]?|wer|darf|durfen|kann|konnen|muss|mussen|soll|sollte|ist|sind|gibt|hilft|braucht|brauche) ./, // nur auf Fragen zurückfragen
       next: /^((und|oder|aber)( (was ist mit|wie ist es (mit|bei)|wie sieht es (mit|bei)|bei|fur|mit))?|was ist mit|wie ist es (mit|bei)|wie sieht es (mit|bei))( |$)|^(?=wie |wann )/ // Nachfrage: "Und bei Katzen?"
+    },
+    en: {
+      stop: "until till by from what who whom whose how where when why which much many long often is are was were be been being will would has have had do does did can could must should may might shall there it its a an the this that these those and or with of to at in into on onto out off over for about around after before than as so i you he she we they me my mine your yours his her our their us them one also yet still already actually exactly please livo hey tell say once roughly right best better rather always only yes no not then done doing make makes making per each every all if more need needs needed good ideal old year years day days hour hours minute minutes keep keeps last lasts kept take takes took get gets got getting want wants app heylivo come comes re ve ll some any use up",
+      weak: "eat eating drink month months ready help helps bad new give find quickly fast let stay go goes going today person people kitchen living room house home",
+      common: "anything something else different start apparently stop soon bring brings think why clearly outside inside really simply sometimes finally first last extra quite whole gone belong like likely loved did done seen yesterday became usually believe same big large ugly here fetch hear them meanwhile somehow somewhere someone broken know works small little strange totally short leave leaves unfortunately leaning lying loose maybe notice possibly most now next naturally nice never nobody normal normally though top properly pack happen happens happened suddenly tried trying problem regularly correct quiet thing things manage worse beautiful hard see since self set sensible nevertheless late constantly stands strong place put worry search looking great actual tip tips total despite super advice idea ideas way ways",
+      same: ["cost pay price expensive cheap fee", "free gratis", "phone mobile cell smartphone cellphone", "computer laptop pc notebook", "change replace swap renew exchange", "clean wash scrub", "check inspect test", "remind notify notification push", "delete remove erase", "thaw defrost", "account login", "receipt bill", "smell stink odour odor", "move moving relocate", "substitute alternative instead", "stolen nicked", "cat kitten kitty", "wallet purse", "boss employer manager", "salary wage pay", "fired dismissed sacked", "job work workplace",
+        "toilet loo wc bathroom", "tv television telly", "bike bicycle cycle", "sofa couch", "rubbish trash garbage waste bin", "kid child son daughter children", "train railway", "ache pain hurt sore", "doctor gp physician", "flat apartment", "courgette zucchini", "aubergine eggplant", "vacation holiday trip", "gram gramm g", "centimetre centimeter cm", "metre meter", "litre liter", "millilitre milliliter ml", "kilometre kilometer km", "resume cv", "colour color"],
+      end: /(ings|ing|ies|ed|es|s|ly|e|y)$/,
+      type: {
+        often: /(^| )(how (often|frequently|many times)|how regularly)( |$)/,
+        keep: /(^| )(shelf life|keep|keeps|last|lasts|stored|store|good for)( |$)/,
+        long: /(^| )(how long|how many (minutes|hours)|duration)( |$)/,
+        mins: /(^| )(how many (minutes|hours)|how long (do|does|should|to|must) .*(cook|boil|bake|roast|take|fry))( |$)/,
+        bad: /(^| )(still good|still ok|still safe|gone off|gone bad|spoiled|spoilt|expired|mouldy|moldy)( |$)|^can (i|you) still (eat|drink|use) /,
+        when: /(^| )(when|how early|how soon|what time|which month|best time|how far in advance)( |$)/,
+        much: /(^| )(how much|how many|amount)( |$)/,
+        warm: /(^| )(degrees|temperature|warm|hot|cold)( |$)/,
+        cost: /(^| )(cost|costs|expensive|price|charge)( |$)/,
+        where: /(^| )where( |$)/,
+        size: /(^| )how (old|big|tall|heavy|high|far|deep|fast)( |$)/,
+        who: /(^| )(who|whom|whose)( |$)/,
+        may: /(^| )(may|allowed|toxic|poisonous|legal)( |$)/
+      },
+      mine: /(^| )(my|mine|our|do i have|have i got)( |$)/,
+      howto: /^(how (do|can|should|to) |why |what (do|can|should) i |can i |may i |should i |do i need |which )|(^| )what (to do|can i do|should i do|do i do)$/,
+      fact: / (best time|possible|bad|spoiled|ripe|first tooth)( |$)/,
+      back: /cancel|return|refund|withdraw|exchange/,
+      own: /^who .*(today|tomorrow|right now|this week)( |$)|^when (am|do|did|will) (i|we)( |$)|^when (is|are|was|were|does|do|did|will) (the |my |our )?|^how (many|much) .*(do i have|have i) left$|^how old (is|are|am|was) (my|our|i)( |$)|^how (many|much|long)( .*)? (until|till|to go)( |$)/,
+      app: /(^| )(livo|heylivo|app)( |$)/,
+      never: /^(labou?r|independence|memorial|boxing) day$|(^| )(bank|public) holidays?( |$)|^(and )?in \S+( \S+)?$|(^| )(what time is it|time zone|time difference|how (is|will) (the weather|it)|what s the weather|will it rain|is it raining|how (warm|cold|hot) (is|will))( |$)|^what s the time/,
+      asks: /^(how|what|when|where|why|which|who|may|can|could|must|should|is|are|do|does|need|will) ./,
+      next: /^((and|or|but)( (what|how) about| with| for| in)?|(what|how) about)( |$)|^(?=how |when )/
     }
   };
   var data = {}; // Sprache -> { list, words, n }
@@ -294,8 +326,8 @@
     if (due < t) due = new Date(t.getFullYear() + 1, n - 1, +m[3]);
     return { due: toISO(due), every: 12, everyDays: 0, lead: 7 };
   }
-  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."] };
-  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."] };
+  var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."] };
+  var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."] };
   function give(r) {
     told = r;
     root.livoSource = r.q ? { label: "Quelle: " + r.q, short: r.q, href: r.u || "" } : null;
