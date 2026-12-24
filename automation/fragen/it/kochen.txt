@@ -179,7 +179,7 @@
 # Tipp
 
 339 Quanto cuoce il riso?
-~ tempo di cottura del riso | riso integrale minuti | bollire il riso
+~ tempo di cottura del riso | riso integrale minuti | bollire il riso | come cucino il riso
 = Riso bianco circa 12–20 minuti, integrale circa 30–40. Poi lascialo riposare un attimo senza fuoco.
 > Comprare il riso | i7
 # Tipp
@@ -545,7 +545,7 @@
 # Tipp
 
 464 Cosa posso cucinare oggi?
-~ cosa mangio stasera | idee per cena | cosa preparo per pranzo | non so cosa cucinare
+~ cosa mangio stasera | idee per cena | cosa preparo per pranzo | non so cosa cucinare | non so cosa fare da mangiare | cosa faccio da mangiare | che cucino stasera | cosa cucino stasera | cosa cucino oggi
 = Veloci sono pasta al pomodoro, omelette con verdure, patate al forno con yogurt o una zuppa di lenticchie. Guarda prima cosa va finito in frigo.
 > Pianificare i pasti della settimana | d7
 # Tipp
@@ -1691,7 +1691,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schinken-und-wurst
 
 912 Quanto durano i salumi?
-~ per quanto si conservano i salumi | salumi quanti giorni in frigo | salumi scaduti | fino a quando mangiare i salumi | quanto dura il prosciutto
+~ per quanto si conservano i salumi | salumi quanti giorni in frigo | salumi scaduti | fino a quando mangiare i salumi | quanto dura il prosciutto | quanto dura il prosciutto aperto
 = A fette circa tre giorni, in un pezzo circa sei giorni. Quelli del banco meglio entro due giorni.
 > Finire i salumi | i2
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/s/schinken-und-wurst
@@ -2237,7 +2237,7 @@
 # Tipp
 
 1177 Come si fa una torta semplice?
-~ ricetta torta facile | torta morbida | ciambellone | torta per la colazione
+~ ricetta torta facile | torta morbida | ciambellone | torta per la colazione | come faccio una torta | voglio fare una torta
 = Monta 250 grammi di burro morbido con 200 grammi di zucchero e quattro uova. Poi 300 grammi di farina, una bustina di lievito e un po’ di latte. In forno a 175 gradi circa 50 minuti.
 > Comprare gli ingredienti per la torta | i1
 # Tipp
@@ -2441,7 +2441,7 @@
 # Tipp
 
 1750 Come si fa il risotto?
-~ ricetta risotto | preparare il risotto | risotto fatto in casa | ingredienti per risotto | ricetta risotto alla parmigiana | fare il risotto alla parmigiana
+~ ricetta risotto | preparare il risotto | risotto fatto in casa | ingredienti per risotto | ricetta risotto al vino bianco | fare il risotto al vino bianco
 = Soffriggi una cipolla nel burro, unisci 300 g di riso per risotti, un po’ di vino bianco. Versa poco alla volta circa 1 litro di brodo caldo, circa 20 minuti. Alla fine burro e parmigiano. Per quattro.
 > -
 # Tipp

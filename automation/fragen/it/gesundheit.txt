@@ -1,5 +1,5 @@
 60 Qual è il numero di emergenza?
-~ chiamare l’ambulanza | numero dei pompieri | chi chiamo in caso di emergenza | numero della polizia
+~ chiamare l’ambulanza | numero dei pompieri | chi chiamo in caso di emergenza | numero della polizia | che numero ha il pronto soccorso | numero di emergenza
 = Il 112 per pompieri e ambulanza, in tutta l’UE e gratis. La polizia in Germania risponde al 110.
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
@@ -185,7 +185,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Cosa aiuta ad addormentarsi?
-~ non riesco a dormire | insonnia | mi sveglio di notte | prendere sonno
+~ non riesco a dormire | insonnia | mi sveglio di notte | prendere sonno | come faccio a dormire meglio | ho dormito male
 = Vai a letto sempre alla stessa ora, la sera mangia leggero ed evita caffè, alcol e schermi fino a tardi. Se dura per settimane, parlane con il medico.
 > Ora di andare a letto | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -245,7 +245,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
 
 729 Cosa aiuta contro il singhiozzo?
-~ ho il singhiozzo | far passare il singhiozzo | singhiozzo che non smette
+~ ho il singhiozzo | far passare il singhiozzo | singhiozzo che non smette | il neonato ha il singhiozzo | non mi passa il singhiozzo
 = Spesso aiuta trattenere il respiro per circa 30 secondi o bere piano a piccoli sorsi. Se non smette a lungo, chiedi al medico.
 > Controllare il singhiozzo | i1
 # Wikipedia | https://de.wikipedia.org/wiki/Schluckauf

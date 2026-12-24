@@ -239,7 +239,7 @@
 # Tipp
 
 388 Come tolgo il calcare dal vetro della doccia?
-~ box doccia opaco | macchie d’acqua sulla doccia | vetro doccia bianco di calcare
+~ box doccia opaco | macchie d’acqua sulla doccia | vetro doccia bianco di calcare | come si toglie il calcare | macchie di calcare in bagno
 = Spruzza acido citrico diluito, lascia agire poco e sciacqua. Dopo la doccia passa il tergivetro, così resta chiaro più a lungo.
 > Pulire il vetro della doccia | d14
 # Tipp
@@ -299,7 +299,7 @@
 # Tipp
 
 398 Cosa aiuta contro le formiche in casa?
-~ formiche in cucina | invasione di formiche | fila di formiche
+~ formiche in cucina | invasione di formiche | fila di formiche | ho le formiche in cucina | formiche in casa
 = Togli il cibo aperto, pulisci i loro percorsi con acqua e aceto e chiudi la fessura da cui entrano.
 > Controllare le formiche | i7
 # Tipp
@@ -1145,7 +1145,7 @@
 # Tipp
 
 1946 Come elimino i topi in casa?
-~ topo in cucina | escrementi di topo | trappola per topi
+~ topo in cucina | escrementi di topo | trappola per topi | ho un topo in casa | ho visto un topo
 = Metti le trappole vicino al muro, come esca va bene la crema di nocciole. Cibi in barattoli, buchi chiusi con lana d’acciaio. Gli escrementi puliscili solo umidi e con i guanti.
 > Controllare le trappole | d1
 # Tipp
