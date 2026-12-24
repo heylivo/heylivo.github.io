@@ -3185,7 +3185,7 @@
 # Tipp
 
 2256 Was bedeutet Blanchieren, Dünsten oder Schmoren?
-~ unterschied dünsten und schmoren | blanchieren | was heißt pochieren | kochbegriffe | ablöschen bedeutung
+~ unterschied dünsten und schmoren | blanchieren | kochbegriffe | ablöschen bedeutung
 = Blanchieren: kurz kochen, dann in Eiswasser. Dünsten: mit wenig Fett und Flüssigkeit garen. Schmoren: erst anbraten, dann lange zugedeckt in Flüssigkeit garen. Pochieren: in heißem Wasser ziehen lassen.
 > -
 # Tipp
@@ -3507,3 +3507,261 @@
 = Rund 52 Kalorien je 100 Gramm, ein mittelgroßer Apfel hat also etwa 80 bis 100.
 > Obst essen | d1
 # Wikipedia | https://de.wikipedia.org/wiki/Kulturapfel
+
+3791 Wodurch kann ich Eier ersetzen?
+~ ei ersetzen | eier sind alle | backen ohne eier
+= Beim Backen ersetzt eine halbe zerdrückte Banane oder drei Esslöffel Apfelmus ein Ei. Auch ein Esslöffel Leinsamen, zehn Minuten in drei Esslöffeln Wasser gequollen, bindet gut.
+> Eier kaufen | i1
+# Tipp
+
+3792 Wodurch kann ich Butter ersetzen?
+~ keine butter mehr da | butter alternative
+= Beim Backen nimmst du statt 100 Gramm Butter etwa 80 Gramm Öl oder die gleiche Menge Margarine. In Rührkuchen geht auch Apfelmus für die Hälfte.
+> Butter kaufen | i1
+# Tipp
+
+3793 Wodurch kann ich Sahne ersetzen?
+~ sahne alternative | sahneersatz
+= In Soßen passen Milch mit etwas Speisestärke, Frischkäse oder Hafercreme. Zum Schlagen geht gut gekühlte Kokosmilch aus der Dose, nur der feste Teil.
+> Sahne kaufen | i1
+# Tipp
+
+3794 Wodurch kann ich Backpulver ersetzen?
+~ kein backpulver da | backen ohne backpulver | backtriebmittel
+= Nimm einen Teelöffel Natron mit zwei Esslöffeln Essig oder Zitronensaft auf 500 Gramm Mehl. Dann den Teig sofort in den Ofen. Auch steif geschlagenes Eiweiß lockert.
+> Backpulver kaufen | i1
+# Tipp
+
+3795 Wodurch kann ich Mehl ersetzen?
+~ glutenfrei backen | mehl alternative | gemahlene haferflocken statt mehl
+= Fein gemahlene Haferflocken oder Mandeln gehen in Rührkuchen und Pfannkuchen. Zum Binden von Soßen reicht halb so viel Speisestärke. Für Hefeteig brauchst du richtiges Mehl.
+> Mehl kaufen | i1
+# Tipp
+
+3796 Wodurch kann ich Zucker ersetzen?
+~ honig statt zucker | gesund süßen
+= Reife Banane oder Datteln süßen Kuchen und Müsli. Honig süßt stärker, nimm etwa drei Viertel und etwas weniger Flüssigkeit. Kein Honig für Babys unter einem Jahr.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Honig
+
+3797 Wodurch kann ich Milch ersetzen?
+~ hafermilch statt milch
+= Im gleichen Verhältnis durch Hafer-, Soja- oder Mandeldrink. In Pfannkuchen und Kuchen klappt auch Wasser mit einem Löffel Öl oder Sahne.
+> Milch kaufen | i1
+# Tipp
+
+3798 Was koche ich mit Zucchini?
+~ zucchini zubereiten | zu viele zucchini | zucchini pfanne | zucchini verwerten
+= In Scheiben braten mit Knoblauch und Feta, als Puffer reiben oder mit Tomaten in die Nudelsoße. Zu viele? Gerieben einfrieren oder als Suppe pürieren.
+> Zucchini kaufen | i1
+# Tipp
+
+3799 Was koche ich ohne Kohlenhydrate?
+~ low carb abendessen | essen ohne kohlenhydrate | low carb rezept | abends ohne kohlenhydrate | gericht ohne nudeln
+= Omelett mit Gemüse, Salat mit Huhn, Ofenlachs mit Brokkoli oder Zucchininudeln mit Soße. Blumenkohl gerieben und kurz gebraten ersetzt den Reis.
+> Einkaufen | i1
+# Tipp
+
+3800 Was mache ich mit übrigem Eigelb?
+~ eigelb übrig | eigelb verwerten | eigelb reste | dotter verbrauchen
+= Für Pudding, Carbonara, Mürbeteig oder zum Bestreichen von Gebäck. Mit etwas Wasser bedeckt hält es im Kühlschrank bis zum nächsten Tag.
+> Eigelb verbrauchen | i1
+# Tipp
+
+3801 Wie wasche ich Salat richtig?
+~ salat waschen | salat putzen | sand im salat | salatschleuder | schnecke im salat
+= Blätter einzeln in kaltem Wasser schwenken, nicht einweichen, und trocken schleudern. Sonst rutscht das Dressing ab. Schneiden oder zupfen erst nach dem Waschen.
+> -
+# Tipp
+
+3802 Wie mache ich Muffins?
+~ muffins backen | muffin rezept | blaubeermuffins | schokomuffins | muffins werden trocken
+= 250 Gramm Mehl, zwei Teelöffel Backpulver, 120 Gramm Zucker, zwei Eier, 100 Milliliter Öl und 200 Milliliter Milch nur kurz verrühren. Bei 180 Grad etwa 20 bis 25 Minuten backen.
+> Muffins aus dem Ofen | i0
+# Tipp
+
+3803 Wie mache ich Brownies?
+~ brownies | brownie rezept | brownies innen weich | brownies backen
+= 200 Gramm Schokolade mit 150 Gramm Butter schmelzen, 200 Gramm Zucker, drei Eier und 100 Gramm Mehl unterrühren. Bei 180 Grad rund 25 Minuten backen, innen soll es noch feucht sein.
+> Brownies aus dem Ofen | i0
+# Tipp
+
+3804 Wie mache ich Polenta?
+~ polenta | maisgrieß kochen | polenta schnitten | polenta klumpt | cremige polenta
+= Einen Teil Maisgrieß in vier Teile kochende Brühe rühren und bei kleiner Hitze quellen lassen, Zeit steht auf der Packung. Butter und Parmesan dazu. Kalte Reste in Scheiben braten.
+> -
+# Tipp
+
+3805 Wie grille ich Gemüse?
+~ gemüse grillen | gemüsespieße | maiskolben grillen | zucchini vom grill | vegetarisch grillen
+= Dicke Scheiben schneiden, mit Öl und Salz einpinseln und bei mittlerer Hitze drei bis fünf Minuten je Seite grillen. Mais und Kartoffeln vorher kurz vorkochen.
+> -
+# Tipp
+
+3806 Was ist Tofu?
+~ tofu | woraus besteht tofu
+= Ein fester „Käse“ aus Sojamilch mit viel Eiweiß. Allein schmeckt er mild: Presse ihn aus, lege ihn in Sojasoße ein und brate ihn knusprig.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tofu
+
+3807 Was ist Seitan?
+~ seitan | fleischersatz aus weizen | seitan gluten | seitan selber machen | weizeneiweiß
+= Fleischersatz aus Weizeneiweiß mit bissfester Struktur. Bei Zöliakie ist er tabu, denn er besteht fast nur aus Gluten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seitan
+
+3808 Was ist Tempeh?
+~ tempeh | fermentierte sojabohnen | unterschied tofu tempeh | tempeh zubereiten
+= Gekochte Sojabohnen, die mit einem Edelpilz zu einem festen Block gereift sind. Er kommt aus Indonesien und schmeckt nussig, am besten in Scheiben gebraten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tempeh
+
+3809 Was ist Umami?
+~ umami | fünfter geschmack | herzhafter geschmack | geschmacksrichtungen | glutamat geschmack
+= Die fünfte Geschmacksrichtung neben süß, sauer, salzig und bitter: herzhaft und würzig. Du findest sie in Parmesan, Tomaten, Pilzen und Sojasoße.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umami
+
+3810 Was heißt vegan?
+~ vegan | unterschied vegan vegetarisch | was essen veganer | veganer essen kein honig | vegan leben
+= Vegan heißt ganz ohne Tierisches, also auch ohne Milch, Eier und Honig. Vegetarier essen nur kein Fleisch und keinen Fisch. Wer vegan lebt, braucht Vitamin B12 als Tablette.
+> Vitamin B12 nehmen | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Veganismus
+
+3811 Was heißt pochieren?
+~ pochiertes ei | fisch pochieren
+= Sanft in heißem Wasser unter dem Siedepunkt garen. Für ein Ei: Schuss Essig ins Wasser, das Ei aus einer Tasse hineingleiten lassen, drei bis vier Minuten ziehen lassen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pochieren
+
+3812 Was ist Sous-vide?
+~ sous vide | fleisch im vakuum garen | vakuumgaren | steak sous vide | sous vide stick
+= Essen wird im Vakuumbeutel bei niedriger, genauer Temperatur im Wasserbad gegart. Fleisch wird so gleichmäßig rosa und zart. Zum Schluss kurz scharf anbraten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vakuumgaren
+
+3813 Was ist Sauerteig?
+~ sauerteig | brot mit sauerteig | roggenbrot sauerteig
+= Ein Teig aus Mehl und Wasser, den Milchsäurebakterien und Hefen aufgehen lassen. Zum Ansetzen fünf Tage lang täglich Mehl und Wasser zugeben, danach einmal pro Woche füttern.
+> Sauerteig füttern | d7
+# Wikipedia | https://de.wikipedia.org/wiki/Sauerteig
+
+3814 Was ist Natron?
+~ natron | unterschied natron backpulver | natron zum putzen | kaiser natron | wofür ist natron gut
+= Ein weißes Pulver, das mit Säure schäumt. Es lockert Teig mit Buttermilch, nimmt Gerüche auf und löst Angebranntes. Backpulver ist Natron mit eingebauter Säure.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Natriumhydrogencarbonat
+
+3815 Was ist Hefe?
+~ hefe | trockenhefe oder frische hefe | wie viel hefe | hefe geht nicht auf
+= Winzige Pilze, die Zucker in Gas verwandeln, so geht der Teig auf. Ein halber Würfel frische Hefe entspricht einem Tütchen Trockenhefe und reicht für 500 Gramm Mehl. Heiße Milch tötet sie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backhefe
+
+3816 Was ist Gelatine?
+~ gelatine | blattgelatine auflösen | gelatine schwein | ersatz für gelatine | gelatine klumpt
+= Ein Mittel zum Festwerden aus Haut und Knochen von Schwein oder Rind. Kalt einweichen, warm auflösen, nie kochen. Ohne Tier gelingt es mit Agar-Agar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gelatine
+
+3817 Was ist Agar-Agar?
+~ agar agar | pflanzliche gelatine | agar agar dosierung | vegane gelatine | gelieren ohne gelatine
+= Ein pflanzliches Geliermittel aus Algen. Es muss kurz aufkochen und wird beim Abkühlen fest. Ein Teelöffel reicht für etwa einen halben Liter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Agar
+
+3818 Was ist Kurkuma?
+~ kurkuma | gelbwurz | kurkuma flecken | goldene milch | kurkuma wirkung
+= Eine gelbe Wurzel aus Asien, die auch im Currypulver steckt. Sie schmeckt erdig und färbt stark, trag beim Schneiden Handschuhe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kurkuma
+
+3819 Warum ist Safran so teuer?
+~ safran | safran teuer | teuerstes gewürz | safran verwenden | safranfäden
+= Er wird von Hand aus den Blüten einer Krokusart gezupft, und für ein Kilo braucht man weit über 100.000 Blüten. Ein paar Fäden in warmem Wasser reichen für Risotto oder Paella.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Safran
+
+3820 Woher kommt Vanille?
+~ vanille | vanilleschote auskratzen | vanillezucker selber machen | unterschied vanille vanillin | vanille orchidee
+= Sie ist die Frucht einer Orchidee, viel davon kommt aus Madagaskar. Vanillin ist der nachgemachte, billige Geschmack. Leere Schoten in Zucker gelegt ergeben Vanillezucker.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vanille_(Gewürz)
+
+3821 Welcher Zimt ist besser?
+~ zimt | ceylon zimt | cassia zimt | cumarin | zu viel zimt
+= Ceylon-Zimt, denn er enthält kaum Cumarin, das in großer Menge der Leber schadet. Im billigen Cassia-Zimt steckt mehr davon. Für viel Zimt, etwa im Milchreis, nimm Ceylon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zimt
+
+3822 Was ist Sojasoße?
+~ sojasoße | sojasauce gluten | helle oder dunkle sojasoße | sojasoße ersatz | tamari
+= Eine salzige Würzsoße aus vergorenen Sojabohnen, Weizen, Wasser und Salz. Helle ist salziger, dunkle milder und färbt stärker. Ohne Weizen gibt es Tamari.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sojasauce
+
+3823 Was ist Miso?
+~ miso | misopaste | misosuppe | miso verwenden | japanische paste
+= Eine würzige japanische Paste aus vergorenen Sojabohnen mit Reis oder Gerste. Rühr sie erst am Ende in die heiße Suppe und koch sie nicht mehr.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Miso
+
+3824 Was ist Tahini?
+~ tahini | tahin | sesampaste | sesammus selber machen | hummus zutat
+= Eine Creme aus gemahlenem Sesam. Sie gehört in Hummus und schmeckt mit Zitrone, Wasser und Knoblauch als Soße. Wer Sesam nicht verträgt, lässt sie weg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tahina
+
+3825 Was ist der Unterschied zwischen Mozzarella und Feta?
+~ mozzarella | feta | büffelmozzarella | schafskäse | echter feta griechenland
+= Mozzarella ist mild und weich, aus Büffel- oder Kuhmilch und schmilzt gut. Feta ist salzig und krümelig, aus Schaf- und Ziegenmilch. Nur Käse aus Griechenland darf in der EU Feta heißen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feta
+
+3826 Was ist Parmesan?
+~ parmesan | parmigiano reggiano | grana padano unterschied | parmesan rinde | hartkäse zum reiben
+= Ein harter Käse aus Norditalien, der mindestens zwölf Monate reift. Die Rinde kannst du in der Suppe mitkochen, sie gibt viel Geschmack. Vegetarisch ist er wegen des Labs nicht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Parmesan
+
+3827 Was ist Kaviar?
+~ kaviar | fischeier | stör | warum ist kaviar teuer | forellenkaviar
+= Die gesalzenen Eier vom Stör. Er ist teuer, weil der Fisch viele Jahre braucht, bis er Eier hat. Günstiger ist Kaviar von Lachs, Forelle oder Seehase.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaviar
+
+3828 Was sind Trüffel?
+~ trüffel | trüffel pilz | trüffelschwein | trüffelöl | warum sind trüffel teuer
+= Seltene Pilze, die unter der Erde an Baumwurzeln wachsen. Hunde suchen sie am Geruch. Man hobelt sie roh dünn über Nudeln oder Ei. Trüffelöl enthält meist nur Aroma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trüffel
+
+3829 Was ist der Unterschied zwischen Cappuccino und Latte macchiato?
+~ cappuccino | espresso unterschied | milchkaffee unterschied | flat white
+= Cappuccino ist ein Espresso mit wenig Milch und viel Schaum. Beim Latte macchiato kommt viel heiße Milch ins Glas und der Espresso obendrauf. Ein Flat White hat feineren Schaum und mehr Kaffee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cappuccino
+
+3830 Was ist Matcha?
+~ matcha | matcha zubereiten | matcha latte | grünes teepulver | matcha koffein
+= Fein gemahlener Grüntee aus Japan. Einen Gramm mit 80 Grad heißem Wasser schaumig schlagen, für Latte dann warme Milch dazu. Er enthält Koffein, also lieber nicht spät am Abend.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matcha
+
+3831 Was ist Chai?
+~ chai | chai latte | indischer gewürztee | masala chai rezept | chai selber machen
+= Indischer Schwarztee mit Milch und Gewürzen wie Kardamom, Zimt, Ingwer und Nelken. Koch alles zusammen ein paar Minuten auf und süße es.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Masala_chai
+
+3832 Was ist der Unterschied zwischen Champagner und Sekt?
+~ champagner | sekt oder prosecco | schaumwein unterschied | crémant | prosecco
+= Champagner kommt nur aus der Champagne in Frankreich und gärt in der Flasche. Sekt ist Schaumwein, oft aus Deutschland, Prosecco kommt aus Norditalien. Alle gut gekühlt trinken.
+> Sekt kalt stellen | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Champagner
+
+3833 Wie mixt man Aperol Spritz?
+~ aperol spritz | aperol spritz rezept | spritz mischen | hugo cocktail | aperol
+= Viel Eis ins Weinglas, drei Teile Prosecco, zwei Teile Aperol und ein Teil Sprudelwasser, dazu eine Orangenscheibe. Danach kein Auto mehr fahren.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aperol
