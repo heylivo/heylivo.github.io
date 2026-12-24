@@ -1040,6 +1040,8 @@
     var sum = force ? rechnen(text) : null;
     if (sum) { ++askNo; speak(null, sum); return sum; }
     // Nachfrage zu einer Antwort aus dem Fragenkatalog: "Und bei Katzen?", "Und wie oft?"
+    var country = force ? land(text) : null; // Länderwissen (laender.js): "Hauptstadt von Spanien", "Vorwahl Griechenland"
+    if (country) return country;
     var more = force ? katalog("next", text) : null;
     if (more) { ++askNo; speak(null, more); return more; }
     if (force) {
@@ -1147,6 +1149,12 @@
   function general(text) {
     var g = GENERAL[LANG], s = simple(text);
     try { return askMode && g && g[0].test(s) && !g[1].test(s) && !(window.livoPlaces && livoPlaces.use() && livoPlaces.isWeather(s)) ? g[2] : ""; } catch (e) { return ""; }
+  }
+  function land(text) {
+    var r = null;
+    try { r = askMode && window.livoLand ? livoLand.answer(text) : null; } catch (e) { r = null; }
+    if (r) kind = "land";
+    return r;
   }
   function rechnen(text, loose) {
     var r = null;

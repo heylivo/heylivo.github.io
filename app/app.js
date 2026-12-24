@@ -784,6 +784,7 @@ function showVoice(ask) {
   }
   // Server-Stimme schon aufwecken, während man spricht - sonst kommt die erste Antwort mit der Browser-Stimme
   if (ask && typeof livoWarm === "function") livoWarm();
+  if (ask && window.livoLand) livoLand.load(); // Länderwissen (laender.js)
   if (ask && window.livoKatalog) livoKatalog.load(); // Fragenkatalog (katalog.js), erst hier und jede Gruppe für sich
   if (ask && window.livoWissen) livoWissen.load(); // Wissensdatenbank laden (wissen.js), höchstens alle 12 Stunden neu
   pendingSaid = "";
