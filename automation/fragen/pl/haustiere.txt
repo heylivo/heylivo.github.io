@@ -837,3 +837,69 @@
 = Do największych należą wilczarz irlandzki i dog niemiecki, około 80 centymetrów w kłębie. Chihuahua to najmniejsza rasa.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Chihuahua_(Hunderasse)
+
+3097 Jaka jest największa rasa kota?
+~ największy kot | największa rasa kotów | wielkość maine coona
+= Maine coon należy do największych kotów domowych, kocury ważą często siedem kilo i więcej.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maine-Coon-Katze
+
+3098 Co jedzą chomiki?
+~ karma dla chomika | co dać chomikowi | dieta chomika
+= Ziarna, nasiona, zielonkę i warzywa, do tego trochę białka zwierzęcego, jak mączniki. Słodycze i dropsy jogurtowe nie należą do miski.
+> Nakarmić chomika | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+3099 Jak duża musi być klatka dla chomika?
+~ klatka dla chomika | wielkość klatki chomika | kołowrotek dla chomika
+= Co najmniej metr kwadratowy podłogi i 70 centymetrów wysokości, z grubą ściółką do kopania. Zwykłe klatki są o wiele za małe. W kołowrotku plecy muszą być proste.
+> Wyczyścić klatkę chomika | d7
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
+
+3100 Co jedzą papużki faliste?
+~ karma dla papużki | co dać papużce | proso dla papużek
+= Codziennie świeże zioła, trawy i warzywa, świeżą wodę i jedną do dwóch łyżeczek ziarna na ptaka. Proso w kolbach rzadko, tuczy.
+> Zmienić ptakom wodę | d1
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
+
+3101 Jakie ryby dla początkujących?
+~ ryby dla początkujących | pierwsze akwarium jakie ryby | łatwe ryby akwariowe
+= Gupiki, platki lub kiryski w akwarium od około 60 litrów. Niech woda dojrzewa trzy do czterech tygodni, zanim wpuścisz ryby.
+> Wpuścić ryby | i28
+# Tipp
+
+3102 Co jedzą żółwie?
+~ karma dla żółwia | co dać żółwiowi | dieta żółwia
+= Żółwie lądowe jedzą głównie dzikie zioła, jak mniszek, koniczyna i babka. Nie służą im owoce, makaron i mięso. Żółwie wodne potrzebują innego jedzenia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Landschildkröte
+
+3103 Czy wolno karmić kaczki?
+~ karmić kaczki | chleb dla kaczek | kaczki na stawie
+= Lepiej nie, w wielu miejscach to zabronione. Chleb pęcznieje w żołądku i brudzi wodę.
+> -
+# Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/entenfuetterung/
+
+3983 Dlaczego pies macha ogonem?
+~ pies macha ogonem | co znaczy machanie ogonem | pies merda ogonem
+= Jest pobudzony, często z radości, ale czasem z niepokoju. Patrz na całe ciało: gdy jest luźne, cieszy się, gdy sztywne, trzymaj dystans.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+3984 Jak długo kury wysiadują jajka?
+~ kiedy wykluwają się kurczaki | kura wysiaduje jajka | ile dni siedzi kwoka
+= Około 21 dni, potem wykluwają się pisklęta. W tym czasie kwoka prawie ciągle siedzi na jajkach i je obraca.
+> Wyklucie piskląt | i21
+# Wikipedia | https://de.wikipedia.org/wiki/Haushuhn
+
+3985 Jak długo trwa ciąża klaczy?
+~ źrebna klacz | ciąża konia | kiedy urodzi się źrebak
+= Około jedenastu miesięcy, zwykle około 336 dni. Źrebak przychodzi często nocą i już po około godzinie stoi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauspferd
+
+3986 Jak szybko biega koń?
+~ prędkość konia | koń w galopie | prędkość konia wyścigowego
+= Stępem około pięciu do siedmiu, kłusem około 15, a galopem zwykle 25 do 50 km/h. Konie wyścigowe osiągają na krótko do 70 km/h.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauspferd

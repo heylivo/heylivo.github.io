@@ -393,3 +393,399 @@
 = Desengrasa las uñas, luego base, dos capas finas de color y una de brillo, dejando secar bien cada una. Ponte guantes al limpiar. La crema de manos cuida también las uñas.
 > -
 # Tipp
+
+3104 ¿Cómo aviso por correo de que estoy enfermo?
+~ avisar de que estoy enfermo | correo al jefe por enfermedad | faltar al trabajo por enfermedad
+= Así: «Buenos días, hoy estoy enfermo y no puedo ir a trabajar. Voy al médico y aviso en cuanto sepa cuánto va a durar. Un saludo».
+> Enviar el aviso de baja | i0
+# Tipp
+
+3106 ¿Cómo preparo la reunión de evaluación con mi jefe?
+~ evaluación de desempeño | reunión anual con el jefe | entrevista de evaluación
+= Apunta tres logros, un deseo y una pregunta abierta. Lleva ejemplos y resume al final lo que habéis acordado.
+> Preparar la reunión | l3
+# Tipp
+
+3107 ¿Qué hago si discuto con compañeros de trabajo?
+~ problemas con un compañero | conflicto en el trabajo | acoso laboral
+= Háblalo tranquilo y a solas: «He notado que…, me gustaría…». Si no ayuda, acude al jefe o al comité. Si hay acoso, apunta todo con fecha.
+> Tener la conversación | i2
+# Tipp
+
+3108 ¿Cómo me despido de mis compañeros?
+~ despedida de compañeros | último día de trabajo
+= Breve y amable: «Hoy es mi último día. Gracias por este buen tiempo y por vuestra ayuda. Me gustaría seguir en contacto». Lleva una tarta y tu número privado.
+> Llevar una tarta | i7
+# Tipp
+
+3109 ¿Qué escribo en el mensaje de ausencia?
+~ mensaje de ausencia | respuesta automática vacaciones | fuera de la oficina
+= Por ejemplo: «Estaré fuera hasta el 15 de agosto y no leeré correos. En casos urgentes, contacte con la señora López en…». Actívalo el último día antes de las vacaciones.
+> Activar el mensaje de ausencia | l1
+# Tipp
+
+3110 ¿Cómo encuentro un trabajo nuevo?
+~ buscar trabajo | encontrar empleo | dónde busco trabajo
+= Busca en portales y en la oficina de empleo, díselo a conocidos y escribe directamente a empresas. Crea alertas y preséntate cada semana a varios puestos.
+> Escribir candidaturas | d7
+# Tipp
+
+3111 ¿Cómo pregunto por mi candidatura?
+~ preguntar por mi candidatura | no contestan a mi solicitud | estado de mi candidatura
+= A las dos semanas está bien un correo corto: «Quisiera preguntar con cortesía por el estado de mi candidatura como… Sigo muy interesado».
+> Preguntar a la empresa | i14
+# Tipp
+
+3112 ¿Cómo rechazo una oferta de trabajo?
+~ rechazar una oferta | decir que no a un trabajo | renunciar a un puesto ofrecido
+= Rápido, amable y breve: «Muchas gracias por la oferta. Me he decidido por otro puesto y les deseo todo lo mejor».
+> -
+# Tipp
+
+3113 ¿Qué pregunto yo en la entrevista de trabajo?
+~ preguntas para la entrevista | qué preguntar al empresario | mis preguntas en la entrevista
+= Por ejemplo: ¿Cómo es un día típico? ¿Cómo es la formación inicial? ¿Qué debo lograr en los primeros meses? ¿Y qué pasa después de esta charla?
+> -
+# Tipp
+
+3114 ¿Cómo hablo de mí en una entrevista?
+~ háblame de ti | presentarme en la entrevista | hablar de mí mismo
+= Dos minutos: qué haces ahora, qué aprendiste antes y por qué quieres trabajar justo aquí. Nombra un resultado del que estés orgulloso y ensáyalo en voz alta.
+> -
+# Tipp
+
+3115 ¿Cómo llevo bien el primer día en un trabajo nuevo?
+~ primer día de trabajo | empleo nuevo qué llevar | presentarme a los compañeros nuevos
+= Llega diez minutos antes, preséntate a todos por tu nombre y apunta mucho. La empresa suele pedir documento de identidad, número fiscal, seguridad social y datos del banco.
+> Papeles para el trabajo | l3
+# Tipp
+
+3116 ¿Cómo acepto una invitación por escrito?
+~ aceptar una invitación | confirmar asistencia | escribir que vamos
+= Da las gracias, acepta con claridad y repite la fecha: «Muchas gracias por la invitación. Iremos encantados el 12 de mayo, dos personas».
+> Enviar la confirmación | i2
+# Tipp
+
+3117 ¿Cómo dirijo una reunión?
+~ dirigir una reunión | moderar una reunión | preparar reunión de equipo
+= Envía antes un objetivo claro y tres puntos. Respeta el tiempo y apunta al final quién hace qué y hasta cuándo.
+> Preparar la reunión de equipo | l1
+# Tipp
+
+3118 ¿Cómo escribo un acta?
+~ escribir un acta | acta de reunión | notas de la reunión
+= Fecha, asistentes, temas, acuerdos y tareas con nombre y plazo. Con algo breve suele bastar. Envíala el mismo día.
+> Enviar el acta | i0
+# Tipp
+
+3119 ¿Cómo organizo mi semana?
+~ organizar la semana | planificar la semana | plan semanal
+= Dedica 15 minutos el domingo: apunta las citas, fija las tres tareas más importantes y deja huecos. Lo difícil, en tus horas más despiertas.
+> Planificar la semana | d7
+# Tipp
+
+3120 ¿Cómo me pongo buenas metas?
+~ ponerme metas | cumplir objetivos | buenos propósitos
+= Pequeñas, medibles y con fecha: no «más deporte», sino «correr 20 minutos martes y viernes». Escríbelo y mira cada mes cómo va.
+> Revisar las metas | m1
+# Tipp
+
+3121 ¿Cómo estoy listo a tiempo por la mañana?
+~ listo a tiempo por la mañana | siempre con prisas por la mañana | rutina de mañana rápida
+= Prepara ropa, bolso y desayuno por la noche y planea salir diez minutos antes. Pon el despertador lejos de la mano.
+> Preparar el bolso | d1
+# Tipp
+
+3122 ¿Qué hago si llego tarde?
+~ llego tarde | tarde a una cita | no llego a tiempo
+= Llama enseguida, di la nueva hora y discúlpate brevemente. En el médico pregunta si aún puede ser o es mejor otra cita.
+> -
+# Tipp
+
+3319 ¿Qué hace un informático?
+~ informático | trabajar en informática | ser programador
+= Planea y escribe programas o cuida sistemas informáticos. Se llega con una formación profesional o una carrera. Para probar va bien Python.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fachinformatiker
+
+3322 ¿Cómo me hago piloto?
+~ ser piloto | formación de piloto | cuánto cuesta ser piloto
+= En una escuela de vuelo, casi siempre unos dos años. Necesitas buen inglés, certificado médico y a menudo bachillerato. La formación suele costar decenas de miles de euros.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pilot
+
+3323 ¿Cómo me hago policía?
+~ ser policía | entrar en la policía | pruebas de policía
+= Preséntate a las plazas de la policía de tu país o región. Suele haber pruebas físicas, de conocimientos y médicas. Después viene la formación.
+> Enviar la solicitud | i14
+# Tipp
+
+3325 ¿Qué es un grado y qué es un máster?
+~ grado universitario | qué es un máster | diferencia entre grado y máster
+= El grado es el primer título de la universidad, casi siempre tras tres o cuatro años. El máster va después y dura de uno a dos años.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bachelor
+
+3328 ¿Cómo hago unas prácticas?
+~ buscar prácticas | prácticas en empresa | hacer prácticas
+= Pregunta tres meses antes en persona o por correo. Sé puntual, pregunta mucho, lleva un pequeño diario y pide un certificado al final.
+> Buscar prácticas | i7
+# Tipp
+
+3412 ¿Cómo gano seguridad en mí mismo?
+~ más seguridad en mí mismo | poca autoestima | tener más confianza
+= Proponte cada semana una cosa pequeña que te dé un poco de miedo y apunta lo que salió bien. Ponte recto, habla algo más despacio y no te compares con fotos de internet.
+> Reto de la semana | d7
+# Tipp
+
+3413 ¿Cómo dejo de darle vueltas a todo?
+~ dejar de darle vueltas | pensar demasiado | no paro de preocuparme
+= Escríbelo todo y pon 15 minutos al día de «tiempo para preocuparme»; después se acabó. Moverte ayuda enseguida. Si dura semanas, habla con tu médico.
+> -
+# Tipp
+
+3414 ¿Cómo me calmo rápido?
+~ calmarme rápido | estoy muy nervioso | respiración para calmarme
+= Inspira cuatro segundos y suelta el aire en seis a ocho, durante dos minutos. Nota los pies en el suelo y nombra cinco cosas que ves. El agua fría en las manos también ayuda.
+> -
+# Tipp
+
+3415 ¿Qué ayuda contra el miedo escénico?
+~ miedo escénico | miedo a hablar en público | nervios antes de una presentación
+= Ensaya la primera frase hasta que salga sola y suelta el aire despacio antes. Busca una cara amable en la sala. Un poco de nervios te despierta y es normal.
+> Ensayar la presentación | l1
+# Tipp
+
+3416 ¿Qué ayuda contra la nostalgia de casa?
+~ echo de menos mi casa | nostalgia de casa | niño echa de menos a sus padres
+= Pequeños rituales de casa, horas fijas para llamar en vez de escribir todo el rato y una cosa al día con otros. A los niños les ayuda un peluche o una foto. Suele mejorar en pocos días.
+> -
+# Tipp
+
+3417 ¿Cómo me motivo?
+~ motivarme | no tengo motivación
+= Empieza con solo cinco minutos, casi siempre luego sale. Déjalo todo listo por la noche y queda con alguien. Después, un pequeño premio.
+> Empezar cinco minutos | i0
+# Tipp
+
+3418 ¿Cómo ayudo a alguien con depresión?
+~ ayudar a alguien con depresión | amigo deprimido | mi pareja tiene depresión
+= Escucha, tómalo en serio y no digas «Anímate». Ayuda con la cita del médico y sigue en contacto. Si habla de morir, no la dejes sola y llama al 112.
+> Volver a escribirle | i2
+# gesund.bund.de | https://gesund.bund.de/depression
+
+3419 ¿Cómo empiezo a meditar?
+~ empezar a meditar | aprender a meditar | meditación para principiantes
+= Siéntate cómodo, pon cinco minutos y fíjate solo en tu respiración. Si los pensamientos se van, tráelos de vuelta con cariño. Mejor poco cada día que mucho de vez en cuando.
+> Meditar | d1
+# Tipp
+
+3420 ¿Cómo empiezo con el yoga?
+~ empezar yoga | yoga para principiantes | yoga en casa
+= Con un vídeo de 15 minutos para principiantes, dos o tres veces por semana en una esterilla que no resbale. Gato-vaca, perro boca abajo y postura del niño son un buen comienzo. Puede tirar, nunca pinchar.
+> Yoga | d3
+# Tipp
+
+3421 ¿Qué es el pilates?
+~ pilates | ejercicios de pilates | pilates o yoga
+= Un entrenamiento tranquilo para vientre, espalda y postura, creado por Joseph Pilates. Los ejercicios son pequeños y precisos. Se hace en esterilla o en máquinas.
+> Pilates | d7
+# Wikipedia | https://de.wikipedia.org/wiki/Pilates
+
+3422 ¿Qué es el HIIT?
+~ HIIT | entrenamiento por intervalos | intervalos de alta intensidad
+= Tramos cortos y muy intensos con pausas, por ejemplo 30 segundos a tope y 30 tranquilos, de diez a 15 veces. Dos veces por semana basta. Con problemas de corazón, pregunta antes al médico.
+> Entrenamiento por intervalos | d3
+# Wikipedia | https://de.wikipedia.org/wiki/Hochintensives_Intervalltraining
+
+3423 ¿Cómo gano músculo?
+~ ganar músculo | entrenamiento de fuerza | ponerme más fuerte
+= Entrena todo el cuerpo dos o tres veces por semana: sentadillas, flexiones, remo. Las últimas repeticiones deben costar. Sube despacio, come bastante proteína y duerme bien.
+> Entrenamiento de fuerza | d3
+# Tipp
+
+3424 ¿Cómo hago bien las flexiones?
+~ hacer flexiones | flexiones de brazos | técnica de flexiones
+= Manos algo más abiertas que los hombros, abdomen y glúteos firmes, cuerpo recto como una tabla. Baja hasta casi el suelo. Al principio, en la pared o de rodillas.
+> Flexiones | d2
+# Tipp
+
+3425 ¿Qué como antes y después del deporte?
+~ comer antes del deporte | comida después de entrenar | qué comer antes de correr
+= Dos horas antes, algo ligero como avena o pan; justo antes, como mucho un plátano. Después, proteína con hidratos, por ejemplo yogur con fruta. Bebe suficiente.
+> -
+# Tipp
+
+3426 ¿Cómo aprendo a tocar la guitarra?
+~ aprender guitarra | guitarra para principiantes | primeros acordes
+= Aprende primero tres acordes: sol, re y mi menor, con ellos salen ya muchas canciones. Practica despacio 15 minutos al día con metrónomo. Las yemas solo duelen las primeras semanas.
+> Practicar guitarra | d1
+# Tipp
+
+3427 ¿Cómo aprendo a tocar el piano?
+~ aprender piano | piano para principiantes | tocar el piano solo
+= Con un teclado de teclas contrapesadas, un libro o una app y, mejor, algunas clases para la postura. Practica primero cada mano sola, luego las dos, de 15 a 20 minutos al día.
+> Practicar piano | d1
+# Tipp
+
+3428 ¿Cómo aprendo a bailar?
+~ aprender a bailar | baile para principiantes | no sé bailar
+= Escucha primero el ritmo y muévete con él. Lo más rápido es un paso lateral sencillo o un vals lento. Un curso inicial o vídeos cortos en casa bastan para la primera fiesta.
+> Practicar baile | d3
+# Tipp
+
+3429 ¿Cómo aprendo a cantar mejor?
+~ cantar mejor | aprender a cantar | ejercicios de canto
+= Respira hondo hacia el vientre, calienta tarareando y grábate para oírte. Practica diez minutos al día en un tono cómodo. Si pica la garganta, para.
+> Practicar canto | d1
+# Tipp
+
+3430 ¿Cómo aprendo a cocinar?
+~ aprender a cocinar | cocina para principiantes | no sé cocinar
+= Aprende bien cinco platos: pasta con tomate, verduras al horno, tortilla, curri y sopa. Corta todo antes de freír y prueba una y otra vez al sazonar.
+> Cocinar un plato nuevo | d7
+# Tipp
+
+3431 ¿Cómo hago mejores fotos con el móvil?
+~ mejores fotos con el móvil | sacar fotos bonitas | trucos para fotos
+= Limpia la lente, luz de lado, acércate en vez de usar zoom y no pongas el motivo justo en el centro. Tócalo en la pantalla para enfocar. Haz varias y guarda una.
+> -
+# Tipp
+
+3432 ¿Cómo fotografío la luna con el móvil?
+~ foto de la luna | fotografiar la luna | fotografiar estrellas
+= Apoya bien el móvil, usa el zoom, toca la luna y baja el brillo hasta ver dibujos. El temporizador evita que tiemble. Para estrellas ayuda el modo noche.
+> -
+# Tipp
+
+3433 ¿Cómo leo más libros?
+~ leer más | leer más libros | hábito de lectura
+= Lee diez páginas cada noche, son unos doce libros al año. Deja el libro en la almohada y el móvil lejos. Si uno no te gusta, déjalo.
+> Leer diez páginas | d1
+# Tipp
+
+3434 ¿Qué libros hay que haber leído?
+~ libros imprescindibles | recomendación de libro | buenos libros
+= Gustan mucho «El principito», «1984», «El viejo y el mar», «El perfume», «La metamorfosis» y «Crónica de una muerte anunciada». Ninguno es muy gordo.
+> -
+# Tipp
+
+3435 ¿Qué películas hay que haber visto?
+~ películas imprescindibles | recomendación de película | clásicos del cine
+= Clásicos son «El padrino», «Forrest Gump», «La vida es bella», «Regreso al futuro», «Titanic», «La vida de los otros» e «Intocable».
+> -
+# Tipp
+
+3436 ¿Cómo hago malabares?
+~ aprender malabares | malabares con tres pelotas | malabarismo
+= Primero una pelota en arco a la altura de los ojos, luego dos: lanza la segunda cuando la primera esté arriba. Después añade la tercera. Practicar sobre la cama ahorra agacharse.
+> Practicar malabares | d1
+# Tipp
+
+3437 ¿Cómo resuelvo un cubo de Rubik?
+~ cubo de Rubik | resolver el cubo mágico | solución del cubo
+= Capa por capa: cruz blanca, esquinas blancas, fila del medio, cruz amarilla, cara amarilla, últimas esquinas y aristas. Aprende los giros con un vídeo, lleva unos días.
+> -
+# Tipp
+
+3438 ¿Me enseñas un truco de magia fácil?
+~ truco de magia | truco con números | magia para niños
+= Truco de números: piensa un número, dóblalo, suma diez, divide entre dos y resta tu número. Siempre sale cinco.
+> -
+# Tipp
+
+3439 ¿Cómo se teje?
+~ aprender a tejer | punto para principiantes | tejer una bufanda
+= Empieza con lana gorda y agujas del seis: monta 30 puntos y teje solo del derecho, sale una bufanda. Montar los puntos se ve mejor en un vídeo.
+> -
+# Tipp
+
+3440 ¿Cómo se hace ganchillo?
+~ aprender ganchillo | crochet para principiantes | tejer con ganchillo
+= Un nudo corredizo, una cadeneta y vuelta en filas de punto bajo. Usa lana lisa y clara y un ganchillo del cinco. Un agarrador es una buena primera pieza.
+> -
+# Tipp
+
+3441 ¿Cómo dibujo una cara?
+~ dibujar una cara | dibujar un retrato | aprender a dibujar
+= Dibuja un huevo. Los ojos van justo a media altura, la nariz a la mitad de lo que queda abajo, la boca un poco debajo. Entre los ojos cabe otro ojo.
+> -
+# Tipp
+
+3442 ¿Cómo hago un avión de papel?
+~ avión de papel | doblar un avión | avioncito de papel
+= Dobla la hoja a lo largo y ábrela, esquinas de arriba al centro y otra vez los bordes inclinados al centro. Cierra y dobla las alas hacia abajo. Levanta un poco la parte de atrás y vuela más lejos.
+> -
+# Tipp
+
+3443 ¿Cómo hago un barco de papel?
+~ barco de papel | doblar un barquito | gorro de papel
+= Dobla la hoja por la mitad, esquinas de arriba al centro y sube las tiras de abajo: es el gorro. Ábrelo y aplástalo en cuadrado, sube los dos lados, vuelve a abrir en cuadrado y tira de las puntas.
+> -
+# Tipp
+
+3444 ¿Cómo hago pompas de jabón en casa?
+~ pompas de jabón | hacer burbujas | líquido para pompas
+= Mezcla con cuidado medio litro de agua, 50 mililitros de lavavajillas y dos cucharadas de azúcar y déjalo unas horas. Las gigantes salen con dos palos y un cordón de lana.
+> -
+# Tipp
+
+3445 ¿Cómo hago un farolillo?
+~ hacer un farolillo | farolillo para niños | farol de papel
+= Recorta ventanas en una tira de cartulina y pega papel de seda de colores, enróllala y pégala a una caja redonda como base. Un alambre de asa y un palo con lucecita.
+> Hacer un farolillo | y11-04
+# Tipp
+
+3446 ¿Cómo hago un calendario de adviento?
+~ calendario de adviento casero | hacer calendario de adviento | rellenar calendario de adviento
+= Numera 24 bolsitas o calcetines y sujétalos a una cuerda con pinzas. Puedes meter dulces, acertijos, té, vales o fotos. Empieza a mediados de noviembre.
+> Hacer el calendario de adviento | y11-14
+# Tipp
+
+3447 ¿Cómo tallo una calabaza?
+~ tallar una calabaza | calabaza de Halloween | cara en la calabaza
+= Corta la tapa en diagonal, vacíala con una cuchara, dibuja la cara y corta con un cuchillo pequeño lejos de ti. Límpiala por dentro con agua y vinagre y tarda más en enmohecer. Una luz LED es más segura.
+> Comprar una calabaza | y10-24
+# Tipp
+
+3448 ¿Cómo hago estrellas de Navidad?
+~ estrellas de Navidad de papel | estrella con bolsas de papel | estrella para la ventana
+= Pega de siete a nueve bolsas de papel por la base y el centro, corta en punta los lados abiertos, ábrelas en abanico y ciérralas. Ya tienes una estrella grande.
+> Hacer estrellas | y11-25
+# Tipp
+
+3449 ¿Qué me pongo con 10 grados?
+~ ropa para 10 grados | 10 grados qué me pongo | chaqueta a 10 grados
+= Camiseta de manga larga, jersey y chaqueta de entretiempo, pantalón largo y zapatos cerrados. Con viento o lluvia, también bufanda.
+> -
+# Tipp
+
+3450 ¿Qué me pongo con 20 grados?
+~ ropa para 20 grados | 20 grados qué me pongo | pantalón corto a 20 grados
+= Al sol basta camiseta y pantalón largo o ligero. Lleva una chaqueta fina para la sombra y la noche.
+> -
+# Tipp
+
+3451 ¿Qué me pongo para ir al teatro o la ópera?
+~ ropa para el teatro | qué ponerse para la ópera | vestirse para el teatro
+= Con ir arreglado basta: pantalón oscuro o falda con camisa o blusa y zapatos limpios. En estrenos, mejor traje o vestido. Los vaqueros suelen valer si el resto es elegante.
+> -
+# Tipp
+
+3452 ¿Qué bicicleta me conviene?
+~ qué bici me conviene | comprar una bicicleta | talla de cuadro de bici
+= Ciudad: urbana; rutas: trekking; monte: mountain bike; velocidad: de carretera. La talla de una trekking es más o menos entrepierna por 0,66. Pruébala siempre y pide consejo.
+> Probar la bicicleta | i7
+# Tipp
+
+3453 ¿Qué música ayuda a relajarse?
+~ música relajante | música para calmarme | música para dormir
+= Piano tranquilo, sonidos de la naturaleza, clásica o lofi con unas 60 pulsaciones por minuto y sin letra. Pon el temporizador para que se apague de noche.
+> -
+# Tipp
+
+3520 ¿Cómo afino una guitarra?
+~ afinar la guitarra | guitarra desafinada | app para afinar
+= Con una app gratuita: de la cuerda más gruesa a la más fina, mi, la, re, sol, si, mi. Gira despacio desde abajo hasta la nota. Repasa la afinación antes de tocar.
+> Cambiar las cuerdas de la guitarra | m3
+# Wikipedia | https://de.wikipedia.org/wiki/Gitarre

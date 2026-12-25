@@ -387,3 +387,399 @@
 = Najpierw odtłuść paznokcie, potem baza, dwie cienkie warstwy koloru i lakier nawierzchniowy, każda dobrze wyschnięta. Do sprzątania zakładaj rękawiczki. Krem do rąk dba też o paznokcie.
 > -
 # Tipp
+
+3104 Jak napisać maila, że jestem chory?
+~ mail, że jestem chory | powiadomić szefa o chorobie | zgłoszenie choroby w pracy
+= Na przykład: „Dzień dobry, jestem dziś chory i nie mogę pracować. Idę do lekarza i dam znać, gdy będę wiedzieć, jak długo to potrwa. Pozdrawiam”.
+> Wysłać zgłoszenie choroby | i0
+# Tipp
+
+3106 Jak przygotować się do rozmowy rocznej z szefem?
+~ rozmowa okresowa | rozmowa oceniająca | ocena pracownika przygotowanie
+= Zapisz trzy sukcesy, jedno życzenie i jedno otwarte pytanie. Przynieś przykłady i na koniec podsumuj, co ustaliliście.
+> Przygotować rozmowę | l3
+# Tipp
+
+3107 Co robić przy konflikcie z kolegami z pracy?
+~ kłótnia z kolegą z pracy | konflikt w pracy | mobbing w pracy
+= Porozmawiaj spokojnie w cztery oczy: „Zauważyłem, że…, chciałbym…”. Jeśli to nie pomaga, włącz szefa lub związek. Przy mobbingu zapisuj wszystko z datą.
+> Porozmawiać z kolegą | i2
+# Tipp
+
+3108 Jak pożegnać się z kolegami z pracy?
+~ pożegnanie z kolegami | ostatni dzień w pracy | wiadomość pożegnalna
+= Krótko i miło: „Dziś jest mój ostatni dzień. Dziękuję za dobry czas i waszą pomoc. Chętnie zostanę w kontakcie”. Do tego ciasto i prywatny numer.
+> Przynieść ciasto | i7
+# Tipp
+
+3109 Co napisać w wiadomości o nieobecności?
+~ wiadomość o nieobecności | autoodpowiedź urlop | autoresponder tekst
+= Na przykład: „Nie ma mnie do 15 sierpnia i nie czytam maili. W pilnych sprawach pomoże pani Nowak pod numerem…”. Włącz ją w ostatnim dniu przed urlopem.
+> Włączyć autoodpowiedź | l1
+# Tipp
+
+3110 Jak znaleźć nową pracę?
+~ znaleźć pracę | szukam pracy | gdzie szukać ofert pracy
+= Szukaj na portalach i w urzędzie pracy, powiedz znajomym i pisz wprost do firm. Ustaw powiadomienia i co tydzień wyślij kilka zgłoszeń.
+> Napisać podania | d7
+# Tipp
+
+3111 Jak zapytać o moją aplikację?
+~ zapytać o moją aplikację | brak odpowiedzi na CV | co z moim zgłoszeniem
+= Po dwóch tygodniach krótki mail jest w porządku: „Chciałbym uprzejmie zapytać, na jakim etapie jest moja aplikacja na stanowisko… Nadal jestem bardzo zainteresowany”.
+> Zapytać w firmie | i14
+# Tipp
+
+3112 Jak odrzucić ofertę pracy?
+~ odrzucić ofertę pracy | odmówić pracy | rezygnacja z propozycji pracy
+= Szybko, miło i krótko: „Bardzo dziękuję za ofertę. Zdecydowałem się na inne stanowisko i życzę wszystkiego dobrego”.
+> -
+# Tipp
+
+3113 O co pytać na rozmowie o pracę?
+~ o co zapytać pracodawcę | moje pytania do firmy
+= Na przykład: Jak wygląda typowy dzień? Jak przebiega wdrożenie? Co mam osiągnąć w pierwszych miesiącach? I co dalej po tej rozmowie?
+> -
+# Tipp
+
+3114 Jak opowiedzieć o sobie na rozmowie?
+~ proszę opowiedzieć o sobie | przedstawić się na rozmowie | co powiedzieć o sobie
+= Dwie minuty: co robisz teraz, czego nauczyłeś się wcześniej i dlaczego chcesz pracować właśnie tu. Podaj wynik, z którego jesteś dumny, i przećwicz na głos.
+> -
+# Tipp
+
+3115 Jak dobrze przeżyć pierwszy dzień w nowej pracy?
+~ pierwszy dzień w pracy | nowa praca co zabrać | przedstawić się nowym kolegom
+= Przyjdź dziesięć minut wcześniej, przedstaw się wszystkim i dużo notuj. Firma potrzebuje zwykle dowodu, numeru PESEL i numeru konta.
+> Dokumenty do pracy | l3
+# Tipp
+
+3116 Jak napisać, że przyjmuję zaproszenie?
+~ przyjąć zaproszenie | potwierdzić przybycie | napisać, że przyjdziemy
+= Podziękuj, jasno potwierdź i powtórz datę: „Dziękujemy za zaproszenie. Bardzo chętnie przyjdziemy 12 maja w dwie osoby”.
+> Wysłać potwierdzenie | i2
+# Tipp
+
+3117 Jak prowadzić zebranie?
+~ prowadzić zebranie | prowadzenie spotkania | przygotować zebranie zespołu
+= Wyślij wcześniej jasny cel i trzy punkty. Pilnuj czasu i zapisz na koniec, kto co robi i do kiedy.
+> Przygotować zebranie | l1
+# Tipp
+
+3118 Jak napisać protokół?
+~ napisać protokół | protokół ze spotkania | notatka z zebrania
+= Data, uczestnicy, tematy, decyzje i zadania z nazwiskiem i terminem. Zwykle krótko wystarczy. Wyślij jeszcze tego samego dnia.
+> Wysłać protokół | i0
+# Tipp
+
+3119 Jak zorganizować tydzień?
+~ zorganizować tydzień | zaplanować tydzień | plan tygodnia
+= Weź w niedzielę 15 minut: wpisz terminy, wybierz trzy najważniejsze zadania i zostaw luki. Trudne rzeczy rób wtedy, gdy masz najwięcej energii.
+> Zaplanować tydzień | d7
+# Tipp
+
+3120 Jak stawiać sobie dobre cele?
+~ stawiać sobie cele | osiągać cele | dobre postanowienia
+= Małe, mierzalne i z datą: nie „więcej sportu”, tylko „we wtorki i piątki 20 minut biegu”. Zapisz to i co miesiąc sprawdzaj, jak idzie.
+> Sprawdzić cele | m1
+# Tipp
+
+3121 Jak rano wyjść na czas?
+~ rano gotowy na czas | rano ciągle w pośpiechu | szybka poranna rutyna
+= Przygotuj ubranie, torbę i śniadanie wieczorem i zaplanuj wyjście dziesięć minut wcześniej. Budzik postaw poza zasięgiem ręki.
+> Spakować torbę | d1
+# Tipp
+
+3122 Co robić, gdy się spóźnię?
+~ spóźnię się | spóźnienie na wizytę | nie zdążę na czas
+= Od razu zadzwoń, podaj nową godzinę i krótko przeproś. U lekarza zapytaj, czy jeszcze pasuje, czy lepiej nowy termin.
+> -
+# Tipp
+
+3319 Co robi informatyk?
+~ informatyk | praca w informatyce | zostać programistą
+= Planuje i pisze programy albo opiekuje się systemami komputerowymi. Droga prowadzi przez technikum lub studia. Na próbę dobry jest Python.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fachinformatiker
+
+3322 Jak zostać pilotem?
+~ zostać pilotem | szkolenie na pilota | ile kosztuje szkolenie pilota
+= W szkole lotniczej, zwykle około dwóch lat. Potrzebny jest dobry angielski, badania lekarskie i często matura. Szkolenie kosztuje często równowartość dziesiątek tysięcy euro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pilot
+
+3323 Jak zostać policjantem?
+~ zostać policjantem | praca w policji | testy do policji
+= Zgłoś się do policji w swoim kraju. Zwykle jest test sprawności, wiedzy i badania lekarskie. Potem jest szkolenie.
+> Wysłać zgłoszenie | i14
+# Tipp
+
+3325 Co to jest licencjat, a co magister?
+~ licencjat | co to jest magister | różnica licencjat i magister
+= Licencjat to pierwszy stopień studiów, zwykle po trzech latach. Magister jest kolejnym stopniem i trwa około dwóch lat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bachelor
+
+3328 Jak zorganizować praktyki?
+~ znaleźć praktyki | staż w firmie | odbyć praktyki
+= Zapytaj trzy miesiące wcześniej osobiście lub mailem. Bądź punktualnie, dużo pytaj, prowadź krótki dziennik i na koniec poproś o zaświadczenie.
+> Szukać praktyk | i7
+# Tipp
+
+3412 Jak zyskać pewność siebie?
+~ więcej pewności siebie | mała pewność siebie | niska samoocena
+= Co tydzień wybierz małą rzecz, której się trochę boisz, i zapisz, co się udało. Stój prosto, mów trochę wolniej i nie porównuj się ze zdjęciami w sieci.
+> Wyzwanie tygodnia | d7
+# Tipp
+
+3413 Jak przestać się zamartwiać?
+~ przestać się zamartwiać | za dużo myślę | myśli krążą w głowie
+= Zapisz wszystko i ustaw 15 minut dziennie na „zamartwianie”, potem koniec. Ruch pomaga od razu. Jeśli nie mija tygodniami, porozmawiaj z lekarzem.
+> -
+# Tipp
+
+3414 Jak szybko się uspokoić?
+~ szybko się uspokoić | jestem bardzo zdenerwowany | oddech na uspokojenie
+= Wdech cztery sekundy, wydech sześć do ośmiu, przez dwie minuty. Poczuj stopy na podłodze i nazwij pięć rzeczy, które widzisz. Zimna woda na dłonie też pomaga.
+> -
+# Tipp
+
+3415 Co pomaga na tremę?
+~ trema | boję się wystąpienia | stres przed prezentacją
+= Ćwicz pierwsze zdanie, aż przyjdzie samo, i wcześniej długo wypuść powietrze. Znajdź na sali życzliwą twarz. Trochę tremy pobudza i jest normalne.
+> Przećwiczyć wystąpienie | l1
+# Tipp
+
+3416 Co pomaga na tęsknotę za domem?
+~ tęsknię za domem | tęsknota za domem | dziecko tęskni za rodzicami
+= Małe zwyczaje z domu, stałe pory telefonu zamiast ciągłego pisania i codziennie coś z innymi. Dzieciom pomaga pluszak lub zdjęcie. Zwykle po kilku dniach jest lżej.
+> -
+# Tipp
+
+3417 Jak się zmotywować?
+~ zmotywować się | brak motywacji | nie mogę zacząć
+= Zacznij od pięciu minut, zwykle potem idzie. Przygotuj wszystko wieczorem i umów się z kimś. Potem mała nagroda.
+> Zacząć pięć minut | i0
+# Tipp
+
+3418 Jak pomóc osobie z depresją?
+~ pomóc komuś z depresją | przyjaciel ma depresję | mój partner ma depresję
+= Słuchaj, traktuj to poważnie i nie mów „Weź się w garść”. Pomóż umówić lekarza i bądź w kontakcie. Gdy ktoś mówi o śmierci, nie zostawiaj go samego i dzwoń pod 112.
+> Odezwać się ponownie | i2
+# gesund.bund.de | https://gesund.bund.de/depression
+
+3419 Jak zacząć medytować?
+~ zacząć medytować | nauka medytacji | medytacja dla początkujących
+= Usiądź wygodnie, ustaw pięć minut i zwracaj uwagę tylko na oddech. Gdy myśli uciekną, łagodnie je przywołaj. Lepiej krótko codziennie niż długo i rzadko.
+> Medytować | d1
+# Tipp
+
+3420 Jak zacząć jogę?
+~ zacząć jogę | joga dla początkujących | joga w domu
+= Z 15-minutowym filmem dla początkujących, dwa-trzy razy w tygodniu na macie, która się nie ślizga. Koci grzbiet, pies z głową w dół i pozycja dziecka to dobry start. Może ciągnąć, nigdy kłuć.
+> Joga | d3
+# Tipp
+
+3421 Co to jest pilates?
+~ pilates | ćwiczenia pilates | pilates czy joga
+= Spokojny trening brzucha, pleców i postawy, wymyślony przez Josepha Pilatesa. Ćwiczenia są małe i dokładne. Robi się je na macie lub przyrządach.
+> Pilates | d7
+# Wikipedia | https://de.wikipedia.org/wiki/Pilates
+
+3422 Co to jest HIIT?
+~ HIIT | trening interwałowy | trening o wysokiej intensywności
+= Krótkie, bardzo ciężkie odcinki z przerwami, na przykład 30 sekund na maksa, 30 sekund spokojnie, dziesięć do 15 razy. Dwa razy w tygodniu wystarczy. Przy chorobie serca najpierw zapytaj lekarza.
+> Trening interwałowy | d3
+# Wikipedia | https://de.wikipedia.org/wiki/Hochintensives_Intervalltraining
+
+3423 Jak zbudować mięśnie?
+~ zbudować mięśnie | trening siłowy dla początkujących | być silniejszym
+= Dwa-trzy razy w tygodniu ćwicz całe ciało: przysiady, pompki, wiosłowanie. Ostatnie powtórzenia mają być ciężkie. Zwiększaj powoli, jedz dość białka i dobrze śpij.
+> Trening siłowy | d3
+# Tipp
+
+3424 Jak dobrze robić pompki?
+~ robić pompki | pompki dla początkujących | technika pompek
+= Dłonie trochę szerzej niż barki, brzuch i pośladki napięte, ciało proste jak deska. Zejdź tuż nad podłogę. Na początek przy ścianie lub na kolanach.
+> Pompki | d2
+# Tipp
+
+3425 Co jeść przed treningiem i po nim?
+~ jedzenie przed treningiem | posiłek po treningu | co zjeść przed bieganiem
+= Dwie godziny przed coś lekkiego, jak płatki owsiane lub chleb, tuż przed najwyżej banan. Potem białko z węglowodanami, na przykład twaróg z owocami. Pij dość dużo.
+> -
+# Tipp
+
+3426 Jak nauczyć się grać na gitarze?
+~ nauka gry na gitarze | gitara dla początkujących | pierwsze akordy
+= Najpierw trzy chwyty: G, D i e-moll, na nich zagrasz już wiele piosenek. Ćwicz codziennie 15 minut powoli z metronomem. Opuszki bolą tylko w pierwszych tygodniach.
+> Ćwiczyć gitarę | d1
+# Tipp
+
+3427 Jak nauczyć się grać na pianinie?
+~ nauka gry na pianinie | pianino dla początkujących | samemu grać na pianinie
+= Z klawiaturą o ważonych klawiszach, książką lub aplikacją i najlepiej kilkoma lekcjami dla postawy. Ćwicz najpierw każdą rękę osobno, potem obie, 15 do 20 minut dziennie.
+> Ćwiczyć pianino | d1
+# Tipp
+
+3428 Jak nauczyć się tańczyć?
+~ nauka tańca | taniec dla początkujących | nie umiem tańczyć
+= Najpierw słuchaj rytmu i kołysz się. Najszybciej idzie prosty krok w bok lub walc angielski. Kurs dla początkujących lub krótkie filmy w domu wystarczą na pierwszą zabawę.
+> Ćwiczyć taniec | d3
+# Tipp
+
+3429 Jak lepiej śpiewać?
+~ lepiej śpiewać | nauka śpiewu | ćwiczenia głosu
+= Oddychaj głęboko do brzucha, rozgrzej głos mruczeniem i nagraj się, żeby się usłyszeć. Ćwicz dziesięć minut dziennie na wygodnej wysokości. Gdy drapie w gardle, przestań.
+> Ćwiczyć śpiew | d1
+# Tipp
+
+3430 Jak nauczyć się gotować?
+~ nauka gotowania | gotowanie dla początkujących | nie umiem gotować
+= Naucz się dobrze pięciu dań: makaron z sosem pomidorowym, warzywa z piekarnika, omlet, curry i zupa. Pokrój wszystko przed smażeniem i ciągle próbuj przy przyprawianiu.
+> Ugotować nowe danie | d7
+# Tipp
+
+3431 Jak robić ładniejsze zdjęcia telefonem?
+~ ładniejsze zdjęcia telefonem | robić dobre zdjęcia | porady do zdjęć
+= Przetrzyj obiektyw, światło z boku, podejdź bliżej zamiast zoomu i nie stawiaj motywu dokładnie w środku. Dotknij go, będzie ostry. Zrób kilka i zostaw jedno.
+> -
+# Tipp
+
+3432 Jak sfotografować księżyc telefonem?
+~ zdjęcie księżyca | fotografować księżyc | fotografować gwiazdy
+= Oprzyj mocno telefon, użyj zoomu, dotknij księżyca i obniż jasność, aż zobaczysz wzory. Samowyzwalacz zapobiega drżeniu. Na gwiazdy pomaga tryb nocny.
+> -
+# Tipp
+
+3433 Jak czytać więcej książek?
+~ czytać więcej | czytać więcej książek | nawyk czytania
+= Czytaj co wieczór dziesięć stron, to około dwunastu książek rocznie. Połóż książkę na poduszce, a telefon odłóż. Jeśli któraś ci się nie podoba, przerwij.
+> Przeczytać dziesięć stron | d1
+# Tipp
+
+3434 Jakie książki warto przeczytać?
+~ książki, które trzeba przeczytać | polecana książka | dobre książki
+= Lubiane są „Mały Książę”, „1984”, „Stary człowiek i morze”, „Pachnidło”, „Przemiana” i „Solaris”. Żadna nie jest bardzo gruba.
+> -
+# Tipp
+
+3435 Jakie filmy trzeba zobaczyć?
+~ filmy, które trzeba zobaczyć | polecany film | klasyka kina
+= Klasyki to „Ojciec chrzestny”, „Forrest Gump”, „Życie jest piękne”, „Powrót do przyszłości”, „Titanic”, „Życie na podsłuchu” i „Nietykalni”.
+> -
+# Tipp
+
+3436 Jak żonglować?
+~ nauka żonglowania | żonglować trzema piłkami | żonglerka
+= Najpierw jedna piłka łukiem na wysokości oczu, potem dwie: rzuć drugą, gdy pierwsza jest u góry. Potem dodaj trzecią. Nad łóżkiem mniej się schylasz.
+> Ćwiczyć żonglowanie | d1
+# Tipp
+
+3437 Jak ułożyć kostkę Rubika?
+~ kostka Rubika | ułożyć kostkę | rozwiązanie kostki
+= Warstwa po warstwie: biały krzyż, białe rogi, środkowy rząd, żółty krzyż, żółta ściana, ostatnie rogi i krawędzie. Naucz się ruchów z filmu, to trwa kilka dni.
+> -
+# Tipp
+
+3438 Pokażesz mi prostą sztuczkę magiczną?
+~ sztuczka magiczna | sztuczka z liczbami | magia dla dzieci
+= Sztuczka z liczbami: pomyśl liczbę, podwój ją, dodaj dziesięć, podziel przez dwa i odejmij swoją liczbę. Zawsze wychodzi pięć.
+> -
+# Tipp
+
+3439 Jak się robi na drutach?
+~ nauka robienia na drutach | druty dla początkujących | szalik na drutach
+= Zacznij od grubej wełny i drutów numer sześć: nabierz 30 oczek i rób tylko prawe, wyjdzie szalik. Nabieranie najlepiej pokaże film.
+> -
+# Tipp
+
+3440 Jak się szydełkuje?
+~ nauka szydełkowania | szydełko dla początkujących | pierwsza robótka szydełkiem
+= Pętelka początkowa, łańcuszek i z powrotem rzędami półsłupków. Weź gładką, jasną włóczkę i szydełko numer pięć. Łapka do garnków to dobra pierwsza praca.
+> -
+# Tipp
+
+3441 Jak narysować twarz?
+~ narysować twarz | narysować portret | nauka rysowania
+= Narysuj jajko. Oczy są dokładnie w połowie wysokości, nos w połowie poniżej, usta trochę pod nosem. Między oczami zmieści się jeszcze jedno oko.
+> -
+# Tipp
+
+3442 Jak zrobić samolot z papieru?
+~ samolot z papieru | złożyć samolot | papierowy samolocik
+= Złóż kartkę wzdłuż i otwórz, górne rogi do środka, potem skosy znów do środka. Złóż i odegnij skrzydła w dół. Tył lekko podegnij, wtedy leci dalej.
+> -
+# Tipp
+
+3443 Jak zrobić statek z papieru?
+~ statek z papieru | złożyć łódkę | czapka z papieru
+= Złóż kartkę na pół, górne rogi do środka, paski na dole do góry: to czapka. Spłaszcz ją w kwadrat, oba boki do góry, znów kwadrat i rozciągnij czubki.
+> -
+# Tipp
+
+3444 Jak zrobić bańki mydlane?
+~ bańki mydlane | płyn do baniek | puszczać bańki
+= Delikatnie wymieszaj pół litra wody z 50 mililitrami płynu do naczyń i dwiema łyżkami cukru i zostaw na kilka godzin. Olbrzymie robi się dwoma patykami i wełnianym sznurkiem.
+> -
+# Tipp
+
+3445 Jak zrobić lampion?
+~ zrobić lampion | lampion dla dzieci | papierowa latarenka
+= W pasku kartonu wytnij okienka, naklej kolorową bibułę, zwiń i przyklej do okrągłego pudełka po serze. Drut jako uchwyt i kijek z lampką.
+> Zrobić lampion | y11-04
+# Tipp
+
+3446 Jak zrobić kalendarz adwentowy?
+~ kalendarz adwentowy własnej roboty | zrobić kalendarz adwentowy | czym wypełnić kalendarz adwentowy
+= Ponumeruj 24 torebki lub skarpety i przypnij do sznurka. Włóż słodycze, zagadki, herbatę, bony lub zdjęcia. Zacznij w połowie listopada.
+> Zrobić kalendarz adwentowy | y11-14
+# Tipp
+
+3447 Jak wyciąć dynię?
+~ wyciąć dynię | dynia na Halloween | twarz w dyni
+= Wytnij wieko na skos, wydrąż łyżką, narysuj twarz i tnij małym nożem od siebie. Wytrzyj środek wodą z octem, później spleśnieje. Lampka LED jest bezpieczniejsza.
+> Kupić dynię | y10-24
+# Tipp
+
+3448 Jak zrobić gwiazdy świąteczne z papieru?
+~ gwiazdy z papieru | gwiazda z papierowych torebek | gwiazda do okna
+= Sklej siedem do dziewięciu papierowych torebek na dnie i pośrodku, otwarte końce przytnij w szpic, rozłóż i zamknij. Gotowa duża gwiazda.
+> Zrobić gwiazdy | y11-25
+# Tipp
+
+3449 Co założyć przy 10 stopniach?
+~ ubranie na 10 stopni | 10 stopni co założyć | kurtka przy 10 stopniach
+= Koszulka z długim rękawem, sweter i kurtka przejściowa, długie spodnie i zakryte buty. Przy wietrze lub deszczu jeszcze szalik.
+> -
+# Tipp
+
+3450 Co założyć przy 20 stopniach?
+~ ubranie na 20 stopni | 20 stopni co założyć | krótkie spodnie przy 20 stopniach
+= W słońcu wystarczy T-shirt i długie lub lekkie spodnie. Weź cienką kurtkę na cień i wieczór.
+> -
+# Tipp
+
+3451 Co założyć do teatru lub opery?
+~ strój do teatru | co założyć do opery | jak się ubrać do teatru
+= Wystarczy schludnie: ciemne spodnie lub spódnica z koszulą lub bluzką, czyste buty. Na premierę garnitur lub sukienka. Dżinsy często są w porządku, gdy reszta jest elegancka.
+> -
+# Tipp
+
+3452 Jaki rower do mnie pasuje?
+~ kupić rower | rozmiar ramy roweru
+= Miasto: miejski, wycieczki: trekkingowy, las: górski, szybkość: szosowy. Rama trekkingowego to około długość nogi po wewnętrznej razy 0,66. Zawsze zrób jazdę próbną i spytaj o radę.
+> Zrobić jazdę próbną | i7
+# Tipp
+
+3453 Jaka muzyka pomaga się odprężyć?
+~ muzyka relaksacyjna | muzyka na uspokojenie | muzyka do zasypiania
+= Spokojne pianino, odgłosy natury, klasyka lub lofi, około 60 uderzeń na minutę i bez słów. Ustaw wyłącznik czasowy, żeby nocą zgasła.
+> -
+# Tipp
+
+3520 Jak nastroić gitarę?
+~ nastroić gitarę | gitara rozstrojona | aplikacja do strojenia
+= Bezpłatną aplikacją: od najgrubszej do najcieńszej struny E, A, D, G, H, E. Kręć powoli od dołu do dźwięku. Sprawdź strój przed każdym graniem.
+> Wymienić struny gitary | m3
+# Wikipedia | https://de.wikipedia.org/wiki/Gitarre

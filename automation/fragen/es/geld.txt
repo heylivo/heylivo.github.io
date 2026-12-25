@@ -117,3 +117,21 @@
 = Sueldo mensual por 3, entre 13, entre las horas semanales. 3.000 euros con 40 horas son unos 17,30 euros. 40 horas por semana son unas 173 al mes.
 > -
 # Tipp
+
+2686 ¿Cómo encuentro buenas ofertas?
+~ encontrar ofertas | comparar precios | es real este descuento
+= Compara en un comparador de precios y mira cómo ha ido el precio. Muchos descuentos se calculan solo sobre el precio de lista. Consúltalo con la almohada.
+> Comparar otra vez el precio | i1
+# Tipp
+
+2687 ¿Cómo reparto gastos entre amigos?
+~ repartir gastos con amigos | dividir la cuenta del viaje | quién debe a quién
+= Suma todos los gastos y divide entre las personas; quien pagó menos compensa. En viajes ayuda una app como Splitwise.
+> Recuperar el dinero adelantado | i3
+# Tipp
+
+2688 He prestado dinero a un amigo, ¿y ahora?
+~ presté dinero a un amigo | mi amigo no me devuelve el dinero | recuperar dinero prestado
+= Acordad por escrito cuánto y hasta cuándo, también ayudan plazos pequeños. Un mensaje corto con fecha basta como prueba.
+> Reclamar el dinero prestado | i14
+# Tipp
