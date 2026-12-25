@@ -483,3 +483,189 @@
 = iPhone'da «Sağlık» uygulamasında «Tıbbi kimlik», Android'de ayarlarda «Güvenlik ve acil durum». Telefon kilitliyken de yardım edenler görür.
 > Acil durum kişisini ekle | i1
 # Tipp
+
+2070 Bilgisayarda ekran görüntüsü nasıl alınır?
+~ bilgisayarda ekran görüntüsü | Windows ekran görüntüsü | Mac ekran görüntüsü
+= Windows: Windows tuşu + Shift + S ve alanı seç. Mac: Shift + Cmd + 4.
+> -
+# Tipp
+
+2071 Hangi klavye kısayollarını bilmeliyim?
+~ klavye kısayolları | klavyeyle kopyala yapıştır | klavyeyle geri al
+= Ctrl+C kopyala, Ctrl+V yapıştır, Ctrl+Z geri al, Ctrl+F bul, Ctrl+S kaydet, Ctrl+A hepsini seç. Mac'te Ctrl yerine Cmd.
+> -
+# Tipp
+
+2072 @ işareti nasıl yapılır?
+~ et işareti yapmak | kuyruklu a nerede | klavyede euro işareti
+= Türkçe Q klavyede AltGr + Q, Mac'te Alt + Q. Telefonda sayı klavyesindedir. Euro işareti AltGr + E.
+> -
+# Tipp
+
+2073 Bilgisayarım neden ses vermiyor?
+~ bilgisayarda ses yok | laptopta ses yok | bilgisayar hoparlörü çalışmıyor
+= Hoparlör simgesine tıkla: kısık mı veya yanlış cihaz mı seçili? Fişleri kontrol et ve yeniden başlat. Çoğu zaman hâlâ Bluetooth kulaklık bağlıdır.
+> -
+# Tipp
+
+2074 Mavi ekranda ne yapmalıyım?
+~ mavi ekran | Windows mavi ekran hatası | bilgisayar mavi ekran veriyor
+= Yeniden başlat ve güncelle. Tekrar olursa yeni cihazları çıkar ve son yüklenen programları kaldır. Verilerini yakında yedekle ve hata kodunu yaz.
+> Verileri yedekle | i1
+# Tipp
+
+2075 Laptop açılmıyorsa ne yapmalıyım?
+~ laptop açılmıyor | dizüstü başlamıyor | laptop ekranı siyah
+= Şarj aletini tak, diğer her şeyi çıkar ve açma tuşunu 20 ile 30 saniye basılı tut. Sonra normal aç. Hiç ışık yanmazsa priz ve şarj aletini kontrol et.
+> -
+# Tipp
+
+2076 İkinci ekranı nasıl bağlarım?
+~ ikinci ekran | laptopa ek monitör | ekranı genişletmek
+= HDMI, DisplayPort veya USB-C kabloyla. Windows'ta Windows tuşu + P'ye bas ve “Genişlet”i seç.
+> -
+# Tipp
+
+2077 Ne kadar depolama alanı gerekir?
+~ ne kadar depolama | 128 GB yeter mi | telefon ve laptop hafızası
+= Çoğu kişiye telefonda 128 GB, laptopta 512 GB yeter. Çok video çekiyor veya oyun oynuyorsan iki katını al.
+> -
+# Tipp
+
+2078 Yeni telefon alırken neye bakmalıyım?
+~ yeni telefon almak | hangi telefonu almalı | telefon alma önerileri
+= En çok kaç yıl güncelleme alacağına bak. Sonra pil, en az 128 GB hafıza ve eline uyan boy. Geçen yılın modelleri çoğu zaman çok daha ucuzdur.
+> Telefon fiyatlarını karşılaştır | i7
+# Tipp
+
+2079 Laptop alırken neye bakmalıyım?
+~ laptop almak | hangi laptopu almalı | okul için laptop
+= Günlük iş ve okul için 16 GB bellek ve 512 GB SSD yeter. Ağırlık, parlak ekran ve pile bak. Yenilenmiş cihazlar çoğu zaman iyi alışveriştir.
+> Laptopları karşılaştır | i7
+# Tipp
+
+2080 İkinci el telefon almaya değer mi?
+~ ikinci el telefon | yenilenmiş telefon | kullanılmış cep telefonu
+= Çoğu zaman evet: mağazadan yenilenmiş hem ucuz hem garantilidir. Pil durumuna ve güncellemelere bak. Kişiden sadece eski hesap çıkış yapmışsa al.
+> -
+# Tipp
+
+2081 Telefonun saatini nasıl ayarlarım?
+~ telefonun saatini ayarlamak | telefon yanlış saat gösteriyor | telefon saatini değiştirmek
+= Ayarlarda “Tarih ve saat” bölümünde otomatik saati aç. O zaman gezide de doğru olur.
+> -
+# Tipp
+
+2082 Büyük dosyaları nasıl gönderirim?
+~ büyük dosya göndermek | video göndermek için çok büyük | dosya e-posta için büyük
+= Google Drive, iCloud veya OneDrive gibi buluta yükle ve bağlantıyı gönder. WeTransfer de olur. WhatsApp'ta “Belge” olarak gönder, kalite kalır.
+> -
+# Tipp
+
+2083 Telefondaki fotoğrafları bilgisayara nasıl aktarırım?
+~ telefondan bilgisayara fotoğraf | fotoğrafları bilgisayara kopyalamak | telefon resimleri laptopta
+= Kabloyu tak, telefonun kilidini aç ve erişime izin ver. Resimler DCIM klasöründedir. Kablosuz olarak bulutla olur.
+> Fotoğrafları bilgisayara kaydet | m1
+# Tipp
+
+2084 Telefonda fotoğraf nasıl düzenlenir?
+~ fotoğraf düzenlemek | fotoğraf kırpmak | resmi döndürmek
+= Fotoğrafı aç ve “Düzenle”ye dokun. Kırpabilir, döndürebilir ve parlaklığı değiştirebilirsin. Aslı genelde geri alınır.
+> -
+# Tipp
+
+2086 Grup araması nasıl yapılır?
+~ grup araması | birkaç kişiyle görüntülü arama | WhatsApp grup araması
+= WhatsApp'ta grubu aç ve üstte telefon veya kameraya dokun. iPhone'da artı işaretiyle FaceTime da olur.
+> -
+# Tipp
+
+2087 Silinen WhatsApp mesajını nasıl okurum?
+~ silinen WhatsApp mesajı | silinen sohbeti geri yüklemek | mesajları geri getirmek
+= Genelde artık okunmaz. Kendi sildiğin sohbetler sadece yedekle döner: uygulamayı yeniden kur ve yedeği yükle. Fazlasını vaat eden uygulamalar çoğu zaman dolandırıcılıktır.
+> WhatsApp yedeğine bak | m1
+# Tipp
+
+2088 WhatsApp mesajını herkesten nasıl silerim?
+~ herkesten sil | WhatsApp mesajını geri çekmek | gönderilen mesajı düzeltmek
+= Mesaja basılı tut, sile dokun ve “Herkesten sil”i seç. Sadece sınırlı süre olur. Gönderdikten kısa süre sonra düzenleyebilirsin de.
+> -
+# Tipp
+
+2089 WhatsApp tikleri ne demek?
+~ WhatsApp tikleri | mavi tik | okundu bilgisini kapatmak
+= Bir gri tik: gönderildi. İki gri: ulaştı. İki mavi: okundu. Okundu bilgisini ayarlarda gizlilikten kapatırsın.
+> -
+# Tipp
+
+2090 Birinin beni engellediğini nasıl anlarım?
+~ biri beni engelledi | WhatsApp'ta engellendim | engellendim mi
+= Hiçbir uygulama kesin söyleyemez. İşaretler: mesaj tek tikte kalır, profil resmi ve “son görülme” yoktur. Ama başka nedenleri de olabilir.
+> -
+# Tipp
+
+2091 Çağrı yönlendirme nasıl yapılır?
+~ çağrı yönlendirme | aramaları yönlendirmek | yönlendirmeyi kapatmak
+= Telefon ayarlarında “Çağrı yönlendirme” bölümüne diğer numarayı yaz. Neredeyse bütün ağlarda #002# arayınca kapanır.
+> -
+# Tipp
+
+2092 Sesli mesaj kutusu nasıl kurulur?
+~ sesli mesaj kutusu | telesekreteri kapatmak | telefonda telesekreter
+= Tuş takımında 1'e basılı tut veya “Sesli mesaj”a dokun ve sesi izle. Çağrı yönlendirme veya operatörünün uygulamasıyla kapatırsın.
+> -
+# Tipp
+
+2093 Gizli numarayla nasıl ararım?
+~ gizli numarayla aramak | numaramı gizlemek | özel numara araması
+= Numaradan önce #31# çevir. Kalıcı olarak telefon ayarlarında “Arayan kimliği” bölümünden olur.
+> -
+# Tipp
+
+2094 eSIM nedir?
+~ eSIM | dijital SIM kart | gezi için eSIM
+= Telefonun içinde hazır dijital SIM karttır. Sadece operatörün QR kodunu okutursun. Tatilde kullanışlıdır, normal numaran kalır.
+> -
+# Tipp
+
+2095 SIM kart kilitlenirse ne yapmalıyım?
+~ SIM kart kilitlendi | PUK kodu | üç kez yanlış PIN
+= Üç yanlış PIN'den sonra PUK gerekir. SIM kartın zarfında veya operatör hesabında yazar. On yanlış PUK'tan sonra kart kalıcı kilitlenir.
+> -
+# Tipp
+
+2096 Telefonda ebeveyn denetimi nasıl açılır?
+~ ebeveyn denetimi | Family Link | telefonda çocuk kilidi
+= Android: Google'ın “Family Link” uygulaması. iPhone: Ayarlar, “Ekran Süresi”. Orada saatleri, izinli uygulamaları ve satın almayı belirlersin.
+> Çocukla ekran süresini konuş | m3
+# Tipp
+
+2097 Bilgisayar masaüstünü nasıl düzenlerim?
+~ masaüstünü düzenlemek | dosyaları düzenlemek | indirilenler klasörünü boşaltmak
+= Birkaç büyük klasör yap: ev, para, aile, iş. Dosya adını tarihle başlat, örneğin 2026-12-24. “İndirilenler”i ayda bir boşalt.
+> İndirilenleri düzenle | m1
+# Tipp
+
+2098 Laptopu wifi'ye nasıl bağlarım?
+~ laptopu wifiye bağlamak | laptop wifi bulmuyor | laptopta kablosuz internet
+= Sağ altta wifi simgesine tıkla, ağını seç ve modemin şifresini yaz. Ağ görünmüyorsa çoğu zaman wifi kapalı veya uçak modu açıktır.
+> -
+# Tipp
+
+2099 Bir odada wifi'yi nasıl güçlendiririm?
+~ odada wifi güçlendirmek | wifi tekrarlayıcı | üst katta wifi zayıf
+= Modemi yüksek ve ortada tut. Yetmezse yarı yola tekrarlayıcı koy veya mesh sistem al. İkinci cihaza kadar kabloyla en hızlısı olur.
+> -
+# Tipp
+
+2100 Telefonuma hangi şarj aleti uygun?
+~ telefona hangi şarj aleti | fazla watt telefona zararlı mı | USB-C şarj aleti
+= USB-C ile neredeyse hepsi uyar. Telefon sadece dayandığı kadar akım alır, fazla watt zarar vermez. CE işaretli marka şarj aleti kullan.
+> -
+# Tipp
+
+2101 Kulaklık nasıl temizlenir?
+~ kulaklık temizlemek | kulak içi kulaklık temizliği | kulaklık sesi az geliyor
+= Silikon uçları çıkar ve sabunlu suyla yıka. Izgarayı yumuşak fırçayla kuru temizle, su girmesin. Ses azsa ızgara çoğu zaman tıkalıdır.
+> Kulaklığı temizle | m1
+# Tipp

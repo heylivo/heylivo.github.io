@@ -483,3 +483,189 @@
 = Sull’iPhone nell’app «Salute» sotto «Cartella clinica», su Android nelle impostazioni sotto «Sicurezza ed emergenza». Così chi ti soccorre vede i dati anche a telefono bloccato.
 > Inserire il contatto d’emergenza | i1
 # Tipp
+
+2070 Come faccio uno screenshot al computer?
+~ screenshot al computer | screenshot Windows | schermata su Mac
+= Windows: tasto Windows + Maiusc + S e traccia l'area. Mac: Maiusc + Cmd + 4.
+> -
+# Tipp
+
+2071 Quali scorciatoie da tastiera conviene sapere?
+~ scorciatoie da tastiera | copia e incolla con la tastiera | annullare con la tastiera
+= Ctrl+C copia, Ctrl+V incolla, Ctrl+Z annulla, in quasi tutti i programmi Ctrl+F cerca e Ctrl+A seleziona tutto. Sul Mac Cmd al posto di Ctrl.
+> -
+# Tipp
+
+2072 Come scrivo la chiocciola?
+~ scrivere la chiocciola | dov'è la chiocciola | simbolo dell'euro sulla tastiera
+= Windows: AltGr + ò. Mac: Alt + ò. Sul telefono è nella tastiera dei numeri. L'euro su Windows è AltGr + E.
+> -
+# Tipp
+
+2073 Perché il computer non ha audio?
+~ computer senza audio | portatile senza suono | casse del PC non funzionano
+= Clicca sull'icona dell'altoparlante: è muto o è scelto un altro dispositivo? Poi controlla i cavi e riavvia. Spesso sono ancora collegate cuffie Bluetooth.
+> -
+# Tipp
+
+2074 Che faccio con la schermata blu?
+~ schermata blu | errore schermo blu Windows | il PC si blocca con schermo blu
+= Riavvia e aggiorna. Se torna, stacca i dispositivi nuovi e togli gli ultimi programmi installati. Salva presto i dati e annota il codice di errore.
+> Salvare i dati | i1
+# Tipp
+
+2075 Che faccio se il portatile non si accende?
+~ portatile non si accende | portatile non parte | schermo del portatile nero
+= Collega l'alimentatore, stacca il resto e tieni premuto il tasto di accensione 20-30 secondi. Poi avvia normalmente. Se non si accende nessuna luce, controlla presa e alimentatore.
+> -
+# Tipp
+
+2076 Come collego un secondo monitor?
+~ secondo monitor | secondo schermo per portatile | estendere lo schermo
+= Con cavo HDMI, DisplayPort o USB-C. In Windows premi tasto Windows + P e scegli «Estendi».
+> -
+# Tipp
+
+2077 Quanta memoria mi serve?
+~ 128 GB bastano | spazio per telefono e portatile
+= A quasi tutti bastano 128 GB sul telefono e 512 GB sul portatile. Se fai molti video o giochi, prendi il doppio.
+> -
+# Tipp
+
+2078 A cosa guardo quando compro un telefono?
+~ comprare un telefono | quale telefono comprare | consigli acquisto telefono
+= Soprattutto a quanti anni riceve aggiornamenti. Poi batteria, almeno 128 GB e la misura in mano. I modelli dell'anno scorso costano spesso molto meno.
+> Confrontare offerte di telefoni | i7
+# Tipp
+
+2079 A cosa guardo quando compro un portatile?
+~ comprare un portatile | quale portatile comprare | portatile per la scuola
+= Per ogni giorno e la scuola bastano 16 GB di RAM e 512 GB SSD. Guarda peso, schermo luminoso e batteria. I ricondizionati sono spesso un buon affare.
+> Confrontare portatili | i7
+# Tipp
+
+2080 Conviene un telefono usato?
+~ telefono usato | telefono ricondizionato | cellulare di seconda mano
+= Spesso sì: ricondizionato in negozio costa meno e hai la garanzia. Controlla la batteria e gli aggiornamenti. Da un privato solo se il vecchio account è scollegato.
+> -
+# Tipp
+
+2081 Come cambio l'ora sul telefono?
+~ cambiare l'ora sul telefono | il telefono ha l'ora sbagliata | regolare l'orologio del telefono
+= Nelle impostazioni, «Data e ora», attiva l'ora automatica. Così è giusta anche con l'ora legale e in viaggio.
+> -
+# Tipp
+
+2082 Come invio file grandi?
+~ inviare file grandi | video troppo grande | file troppo grande per la mail
+= Caricali in un cloud come Google Drive, iCloud o OneDrive e manda il link. Va bene anche WeTransfer. Su WhatsApp invia come «Documento», così resta la qualità.
+> -
+# Tipp
+
+2083 Come passo le foto dal telefono al computer?
+~ foto dal telefono al computer | copiare foto sul PC | immagini del telefono sul portatile
+= Collega il cavo, sblocca il telefono e permetti l'accesso. Le foto sono nella cartella DCIM. Senza cavo si fa con il cloud.
+> Salvare le foto sul computer | m1
+# Tipp
+
+2084 Come modifico una foto sul telefono?
+~ modificare una foto | ritagliare una foto | ruotare un'immagine
+= Apri la foto e tocca «Modifica». Puoi ritagliare, ruotare e cambiare la luminosità. L'originale di solito si può ripristinare.
+> -
+# Tipp
+
+2086 Come faccio una chiamata di gruppo?
+~ chiamata di gruppo | videochiamata con più persone | chiamata di gruppo WhatsApp
+= Apri il gruppo in WhatsApp e tocca in alto il telefono o la telecamera. Su iPhone va anche con FaceTime e il più.
+> -
+# Tipp
+
+2087 Come leggo un messaggio WhatsApp cancellato?
+~ leggere messaggio WhatsApp cancellato | ripristinare una chat | recuperare messaggi
+= Di solito non si può. Le tue chat cancellate tornano solo con un backup: reinstalla l'app e caricalo. Le app che promettono di più sono spesso truffe.
+> Controllare il backup WhatsApp | m1
+# Tipp
+
+2088 Come cancello un messaggio WhatsApp per tutti?
+~ eliminare messaggio per tutti | ritirare un messaggio WhatsApp | correggere un messaggio inviato
+= Tieni premuto il messaggio, tocca elimina e «Elimina per tutti». Funziona solo per un tempo limitato. Poco dopo l'invio puoi anche modificarlo.
+> -
+# Tipp
+
+2089 Cosa vogliono dire le spunte di WhatsApp?
+~ spunte WhatsApp | spunte blu | disattivare conferme di lettura
+= Una spunta grigia: inviato. Due grigie: arrivato. Due blu: letto. Le conferme di lettura si tolgono nelle impostazioni, privacy.
+> -
+# Tipp
+
+2090 Come capisco se qualcuno mi ha bloccato?
+~ qualcuno mi ha bloccato | bloccato su WhatsApp | sono bloccato
+= Nessuna app te lo dice con certezza. Indizi: resta una sola spunta, niente foto profilo e niente «ultimo accesso». Ma può avere altri motivi.
+> -
+# Tipp
+
+2091 Come devio le chiamate?
+~ deviazione di chiamata | trasferire le chiamate | togliere la deviazione
+= Nelle impostazioni del telefono, «Deviazione chiamate», scrivi l'altro numero. Su quasi tutte le reti si toglie chiamando #002#.
+> -
+# Tipp
+
+2092 Come imposto la segreteria telefonica?
+~ segreteria telefonica | togliere la segreteria | casella vocale
+= Tieni premuto 1 sulla tastiera o tocca «Segreteria» e segui la voce. La togli con la deviazione di chiamata o con l'app del gestore.
+> -
+# Tipp
+
+2093 Come chiamo con numero nascosto?
+~ chiamare con numero nascosto | nascondere il numero | chiamata anonima
+= Prima del numero digita #31# dal cellulare, *67# dal fisso in Italia. Per sempre nelle impostazioni del telefono, «ID chiamante».
+> -
+# Tipp
+
+2094 Che cos'è una eSIM?
+~ eSIM | scheda SIM digitale | eSIM per viaggiare
+= Una scheda SIM digitale già nel telefono. Basta inquadrare un codice QR del gestore. Comoda in vacanza perché tieni il tuo numero.
+> -
+# Tipp
+
+2095 Che faccio se la SIM è bloccata?
+~ SIM bloccata | codice PUK | PIN sbagliato tre volte
+= Dopo tre PIN sbagliati serve il PUK. È sulla tessera della SIM o nell'area clienti del gestore. Dopo dieci PUK sbagliati la scheda è bloccata per sempre.
+> -
+# Tipp
+
+2096 Come attivo il controllo genitori sul telefono?
+~ controllo genitori | Family Link | blocco bambini telefono
+= Android: l'app «Family Link» di Google. iPhone: Impostazioni, «Tempo di utilizzo». Lì decidi orari, app permesse e acquisti.
+> Parlare con il bambino del tempo davanti allo schermo | m3
+# Tipp
+
+2097 Come metto in ordine il desktop del computer?
+~ ordinare il desktop | organizzare i file | svuotare la cartella download
+= Fai poche cartelle grandi: casa, soldi, famiglia, lavoro. Comincia i nomi con la data, come 2026-12-24. Svuota «Download» una volta al mese.
+> Riordinare i download | m1
+# Tipp
+
+2098 Come collego il portatile al wifi?
+~ collegare il portatile al wifi | il portatile non trova il wifi | wifi sul portatile
+= Clicca sull'icona wifi in basso a destra, scegli la tua rete e scrivi la password del router. Se manca, spesso il wifi è spento o è attiva la modalità aereo.
+> -
+# Tipp
+
+2099 Come miglioro il wifi in una stanza?
+~ migliorare il wifi in una stanza | ripetitore wifi | wifi debole al piano di sopra
+= Metti il router in alto e al centro. Se non basta, un ripetitore a metà strada o un sistema mesh. Con il cavo fino al secondo apparecchio è più veloce.
+> -
+# Tipp
+
+2100 Quale caricabatterie va bene per il mio telefono?
+~ quale caricabatterie per il telefono | troppi watt rovinano il telefono | caricatore USB-C
+= Con USB-C va bene quasi tutto. Il telefono prende solo la corrente che regge, quindi più watt non fanno danni. Usa caricatori di marca con il marchio CE.
+> -
+# Tipp
+
+2101 Come pulisco le cuffie?
+~ pulire le cuffie | pulire gli auricolari | cuffie con volume basso
+= Togli i gommini di silicone e lavali con acqua e sapone. La griglia va pulita a secco con una spazzola morbida, senza acqua. Se si sente piano, spesso è otturata.
+> Pulire le cuffie | m1
+# Tipp

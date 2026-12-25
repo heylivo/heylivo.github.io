@@ -483,3 +483,189 @@
 = Sur iPhone, dans l’appli « Santé », sous « Fiche médicale » ; sur Android, dans les réglages, sous « Sécurité et urgence ». Les secours voient alors vos données même si le portable est verrouillé.
 > Enregistrer un contact d’urgence | i1
 # Tipp
+
+2070 Comment faire une capture d'écran sur ordinateur ?
+~ capture d'écran sur ordinateur | capture d'écran Windows | capture d'écran Mac
+= Windows : touche Windows + Maj + S puis tracez la zone. Mac : Maj + Cmd + 4.
+> -
+# Tipp
+
+2071 Quels raccourcis clavier faut-il connaître ?
+~ raccourcis clavier | copier-coller au clavier | annuler au clavier
+= Ctrl+C copier, Ctrl+V coller, Ctrl+Z annuler, Ctrl+F chercher, Ctrl+S enregistrer, Ctrl+A tout sélectionner. Sur Mac, Cmd au lieu de Ctrl.
+> -
+# Tipp
+
+2072 Comment taper l'arobase ?
+~ taper l'arobase | où est l'arobase | symbole euro au clavier
+= Clavier français : AltGr + à (la touche 0). Sur Mac, la touche @ est en haut à gauche. Sur téléphone, elle est sur le clavier des chiffres. L'euro est AltGr + E.
+> -
+# Tipp
+
+2073 Pourquoi mon ordinateur n'a-t-il pas de son ?
+~ pas de son sur l'ordinateur | portable sans son | haut-parleurs du PC muets
+= Cliquez sur l'icône du haut-parleur : est-il muet ou un autre appareil choisi ? Vérifiez les prises et redémarrez. Souvent un casque Bluetooth est encore connecté.
+> -
+# Tipp
+
+2074 Que faire en cas d'écran bleu ?
+~ écran bleu | erreur écran bleu Windows | PC plante avec écran bleu
+= Redémarrez et faites les mises à jour. Si cela revient, débranchez les nouveaux appareils et retirez les derniers programmes. Sauvegardez vite et notez le code d'erreur.
+> Sauvegarder les données | i1
+# Tipp
+
+2075 Que faire si mon portable PC ne s'allume pas ?
+~ ordinateur portable ne s'allume pas | portable ne démarre pas | écran du portable noir
+= Branchez le chargeur, débranchez le reste et tenez le bouton 20 à 30 secondes. Puis démarrez normalement. Si aucun voyant ne s'allume, vérifiez la prise et le chargeur.
+> -
+# Tipp
+
+2076 Comment brancher un deuxième écran ?
+~ deuxième écran | second écran pour portable | étendre l'affichage
+= Avec un câble HDMI, DisplayPort ou USB-C. Sous Windows, touche Windows + P puis « Étendre ».
+> -
+# Tipp
+
+2077 Combien de stockage me faut-il ?
+~ combien de stockage | 128 Go suffisent | mémoire téléphone et ordinateur
+= Pour la plupart, 128 Go sur le téléphone et 512 Go sur l'ordinateur suffisent. Beaucoup de vidéos ou de jeux : prenez le double.
+> -
+# Tipp
+
+2078 À quoi faire attention en achetant un téléphone ?
+~ acheter un téléphone | quel téléphone acheter | conseils achat téléphone
+= Surtout au nombre d'années de mises à jour. Puis la batterie, au moins 128 Go et la taille en main. Les modèles de l'an dernier sont souvent bien moins chers.
+> Comparer les téléphones | i7
+# Tipp
+
+2079 À quoi faire attention en achetant un ordinateur portable ?
+~ acheter un ordinateur portable | quel ordinateur portable acheter | ordinateur pour l'école
+= Pour le quotidien et l'école, 16 Go de mémoire et 512 Go de SSD suffisent. Regardez le poids, un écran lumineux et la batterie. Le reconditionné est souvent un bon achat.
+> Comparer les ordinateurs portables | i7
+# Tipp
+
+2080 Un téléphone d'occasion vaut-il le coup ?
+~ téléphone d'occasion | téléphone reconditionné | mobile de seconde main
+= Souvent oui : reconditionné chez un vendeur, c'est moins cher et garanti. Vérifiez la batterie et les mises à jour. À un particulier, seulement si l'ancien compte est déconnecté.
+> -
+# Tipp
+
+2081 Comment régler l'heure du téléphone ?
+~ régler l'heure du téléphone | mauvaise heure sur le téléphone | changer l'heure du portable
+= Dans les réglages, « Date et heure », activez l'heure automatique. Elle sera juste aussi au changement d'heure et en voyage.
+> -
+# Tipp
+
+2082 Comment envoyer de gros fichiers ?
+~ envoyer de gros fichiers | fichier trop gros pour un mail
+= Mettez-les dans un cloud comme Google Drive, iCloud ou OneDrive et envoyez le lien. WeTransfer marche aussi. Sur WhatsApp, envoyez en « Document » pour garder la qualité.
+> -
+# Tipp
+
+2083 Comment transférer mes photos du téléphone à l'ordinateur ?
+~ photos du téléphone vers l'ordinateur | copier des photos sur le PC | images du téléphone sur le portable
+= Branchez le câble, déverrouillez le téléphone et autorisez l'accès. Les images sont dans le dossier DCIM. Sans câble, passez par le cloud.
+> Sauvegarder les photos sur l'ordinateur | m1
+# Tipp
+
+2084 Comment retoucher une photo sur le téléphone ?
+~ retoucher une photo | recadrer une photo | tourner une image
+= Ouvrez la photo et touchez « Modifier ». Vous pouvez recadrer, tourner et changer la luminosité. L'original se récupère en général.
+> -
+# Tipp
+
+2086 Comment faire un appel de groupe ?
+~ appel de groupe | appel vidéo à plusieurs | appel de groupe WhatsApp
+= Dans WhatsApp, ouvrez le groupe et touchez en haut le téléphone ou la caméra. Sur iPhone, FaceTime marche aussi avec le plus.
+> -
+# Tipp
+
+2087 Comment lire un message WhatsApp supprimé ?
+~ lire un message WhatsApp supprimé | restaurer une discussion | récupérer des messages
+= Le plus souvent, c'est impossible. Vos discussions ne reviennent qu'avec une sauvegarde : réinstallez l'appli et chargez-la. Les applis qui promettent plus sont souvent des arnaques.
+> Vérifier la sauvegarde WhatsApp | m1
+# Tipp
+
+2088 Comment supprimer un message WhatsApp pour tous ?
+~ supprimer pour tout le monde | retirer un message WhatsApp | corriger un message envoyé
+= Restez appuyé sur le message, touchez supprimer puis « Supprimer pour tout le monde ». Cela ne marche qu'un temps limité. Juste après l'envoi, vous pouvez aussi le modifier.
+> -
+# Tipp
+
+2089 Que veulent dire les coches WhatsApp ?
+~ coches WhatsApp | coches bleues | désactiver les confirmations de lecture
+= Une coche grise : envoyé. Deux grises : arrivé. Deux bleues : lu. Les confirmations de lecture se coupent dans les réglages, confidentialité.
+> -
+# Tipp
+
+2090 Comment savoir si quelqu'un m'a bloqué ?
+~ quelqu'un m'a bloqué | bloqué sur WhatsApp | suis-je bloqué
+= Aucune appli ne le dit avec certitude. Indices : une seule coche, pas de photo de profil ni de « vu à ». Mais il peut y avoir d'autres raisons.
+> -
+# Tipp
+
+2091 Comment renvoyer mes appels ?
+~ renvoi d'appel | transférer mes appels | désactiver le renvoi
+= Dans les réglages du téléphone, « Renvoi d'appel », entrez l'autre numéro. Sur presque tous les réseaux, on le coupe en appelant #002#.
+> -
+# Tipp
+
+2092 Comment configurer la messagerie vocale ?
+~ messagerie vocale | désactiver la messagerie | répondeur du téléphone
+= Restez appuyé sur le 1 du clavier ou touchez « Messagerie » et suivez la voix. Vous la coupez avec le renvoi d'appel ou l'appli de votre opérateur.
+> -
+# Tipp
+
+2093 Comment appeler en numéro masqué ?
+~ appeler en numéro masqué | cacher mon numéro | appel anonyme
+= Composez #31# avant le numéro, en France aussi depuis un fixe. Pour toujours, dans les réglages du téléphone sous « Identité de l'appelant ».
+> -
+# Tipp
+
+2094 Qu'est-ce qu'une eSIM ?
+~ eSIM | carte SIM numérique | eSIM pour voyager
+= Une carte SIM numérique déjà dans le téléphone. Vous scannez juste un QR code de l'opérateur. Pratique en vacances, car vous gardez votre numéro.
+> -
+# Tipp
+
+2095 Que faire si la carte SIM est bloquée ?
+~ carte SIM bloquée | code PUK | PIN faux trois fois
+= Après trois PIN faux, il faut le PUK. Il est dans le courrier de la SIM ou dans votre espace client. Après dix PUK faux, la carte est bloquée pour toujours.
+> -
+# Tipp
+
+2096 Comment activer le contrôle parental sur le téléphone ?
+~ contrôle parental | Family Link | sécurité enfant téléphone
+= Android : l'appli « Family Link » de Google. iPhone : Réglages, « Temps d'écran ». Vous y fixez horaires, applis permises et achats.
+> Parler du temps d'écran avec l'enfant | m3
+# Tipp
+
+2097 Comment ranger le bureau de mon ordinateur ?
+~ ranger le bureau de l'ordinateur | organiser mes fichiers | vider les téléchargements
+= Faites peu de gros dossiers : maison, argent, famille, travail. Commencez les noms par la date, comme 2026-12-24. Videz « Téléchargements » une fois par mois.
+> Ranger les téléchargements | m1
+# Tipp
+
+2098 Comment connecter l'ordinateur portable au wifi ?
+~ connecter le portable au wifi | l'ordinateur ne trouve pas le wifi | wifi sur l'ordinateur
+= Cliquez sur l'icône wifi en bas à droite, choisissez votre réseau et entrez le mot de passe de la box. S'il manque, le wifi est souvent coupé ou le mode avion actif.
+> -
+# Tipp
+
+2099 Comment améliorer le wifi dans une pièce ?
+~ améliorer le wifi dans une pièce | répéteur wifi | wifi faible à l'étage
+= Placez la box en hauteur et au centre. Sinon, mettez un répéteur à mi-chemin ou un système mesh. Un câble jusqu'au second appareil est le plus rapide.
+> -
+# Tipp
+
+2100 Quel chargeur convient à mon téléphone ?
+~ quel chargeur pour mon téléphone | plus de watts abîment le téléphone | chargeur USB-C
+= En USB-C, presque tous vont. Le téléphone ne prend que ce qu'il supporte, plus de watts ne l'abîme donc pas. Prenez des chargeurs de marque avec le marquage CE.
+> -
+# Tipp
+
+2101 Comment nettoyer des écouteurs ?
+~ nettoyer des écouteurs | nettoyer un casque | écouteurs trop faibles
+= Retirez les embouts en silicone et lavez-les à l'eau savonneuse. Nettoyez la grille à sec avec une brosse douce, sans eau. S'ils sont faibles, la grille est souvent bouchée.
+> Nettoyer les écouteurs | m1
+# Tipp

@@ -483,3 +483,189 @@
 = On an iPhone in the “Health” app under “Medical ID”, on Android in the settings under “Safety and emergency”. Then helpers see it even when the phone is locked.
 > Add an emergency contact | i1
 # Tipp
+
+2070 How do I take a screenshot on a computer?
+~ screenshot on a computer | screenshot Windows | screenshot Mac
+= Windows: Windows key + Shift + S and drag the area. Mac: Shift + Cmd + 4.
+> -
+# Tipp
+
+2071 Which keyboard shortcuts should I know?
+~ keyboard shortcuts | copy and paste with the keyboard | undo shortcut
+= Ctrl+C copy, Ctrl+V paste, Ctrl+Z undo, Ctrl+F find, Ctrl+S save, Ctrl+A select all. On a Mac use Cmd instead of Ctrl.
+> -
+# Tipp
+
+2072 How do I type the @ sign?
+~ type the at sign | where is the @ key | euro sign on the keyboard
+= US keyboard: Shift + 2. British keyboard: Shift + the key next to Enter with '. On a phone it's on the number keyboard. The euro sign is AltGr + 4 in the UK.
+> -
+# Tipp
+
+2073 Why does my computer have no sound?
+~ no sound on the computer | laptop has no sound | PC speakers don't work
+= Click the speaker icon: is it muted or the wrong device selected? Then check the plugs and restart. Often Bluetooth headphones are still connected.
+> -
+# Tipp
+
+2074 What do I do about a blue screen?
+~ blue screen | Windows blue screen error | PC crashes with a blue screen
+= Restart and install updates. If it comes back, unplug new devices and remove recently installed programs. Back up your data soon and note the error code.
+> Back up the data | i1
+# Tipp
+
+2075 What do I do if my laptop won't turn on?
+~ laptop won't turn on | laptop doesn't start | laptop screen stays black
+= Plug in the charger, unplug everything else and hold the power button for 20 to 30 seconds. Then start normally. If no light comes on, check the socket and charger.
+> -
+# Tipp
+
+2076 How do I connect a second monitor?
+~ connect a second monitor | second screen for laptop | extend the display
+= Connect it with an HDMI, DisplayPort or USB-C cable. In Windows press Windows key + P and choose “Extend”.
+> -
+# Tipp
+
+2077 How much storage do I need?
+~ how much storage | 128 GB enough | storage for phone and laptop
+= For most people 128 GB on the phone and 512 GB on the laptop is enough. If you make many videos or play games, take double.
+> -
+# Tipp
+
+2078 What do I look for when buying a new phone?
+~ buying a new phone | which phone should I buy | phone buying tips
+= Look above all at how many years it gets updates. Then battery, at least 128 GB storage and the size in your hand. Last year's models are often much cheaper.
+> Compare phone offers | i7
+# Tipp
+
+2079 What do I look for when buying a laptop?
+~ buying a laptop | which laptop should I buy | laptop for school
+= For everyday use and school 16 GB of memory and a 512 GB SSD are enough. Look at weight, a bright display and battery. Refurbished devices are often a good buy.
+> Compare laptops | i7
+# Tipp
+
+2080 Is a used phone worth it?
+~ used phone | refurbished phone | second-hand mobile
+= Often yes: refurbished from a dealer is cheaper and you have rights if it's faulty. Check battery health and how long it gets updates. Buy privately only if the old account is signed out.
+> -
+# Tipp
+
+2081 How do I set the time on my phone?
+~ set the time on my phone | phone shows the wrong time | change the clock on the phone
+= In settings under “Date and time” switch on automatic time. Then it's right even when the clocks change and when you travel.
+> -
+# Tipp
+
+2082 How do I send large files?
+~ send large files | file too big for email
+= Upload them to a cloud such as Google Drive, iCloud or OneDrive and send the link. Services like WeTransfer also work. On WhatsApp send as “Document” to keep the quality.
+> -
+# Tipp
+
+2083 How do I transfer photos from my phone to the computer?
+~ photos from phone to computer | copy pictures to the PC | phone pictures on the laptop
+= Connect the cable, unlock the phone and allow access. Then you find the pictures in the DCIM folder. Without a cable it works through the cloud.
+> Save photos to the computer | m1
+# Tipp
+
+2084 How do I edit a photo on my phone?
+~ edit a photo | crop a photo | rotate a picture on the phone
+= Open the photo and tap “Edit”. There you can crop, rotate and change the brightness. You can usually restore the original.
+> -
+# Tipp
+
+2086 How do I make a group call?
+~ group call | video call with several people | group call WhatsApp
+= Open the group in WhatsApp and tap the phone or camera at the top. On an iPhone it also works with FaceTime using the plus.
+> -
+# Tipp
+
+2087 How do I read a deleted WhatsApp message?
+~ read deleted WhatsApp message | restore a deleted chat | get messages back
+= Usually you can't. You only get your own deleted chats back with a backup: reinstall the app and load the backup. Apps that promise more are often scams.
+> Check the WhatsApp backup | m1
+# Tipp
+
+2088 How do I delete a WhatsApp message for everyone?
+~ delete message for everyone | take back a WhatsApp message | edit a sent message
+= Press and hold the message, tap delete and “Delete for everyone”. That only works for a limited time. Shortly after sending you can also edit it.
+> -
+# Tipp
+
+2089 What do the ticks on WhatsApp mean?
+~ WhatsApp ticks | blue ticks | turn off read receipts
+= One grey tick: sent. Two grey: arrived. Two blue: read. You turn off read receipts in the settings under privacy.
+> -
+# Tipp
+
+2090 How do I know if someone blocked me?
+~ someone blocked me | blocked on WhatsApp | am I blocked
+= No app can tell you for sure. Signs are: messages stay at one tick, no profile picture and no “last seen”. But that can have other reasons too.
+> -
+# Tipp
+
+2091 How do I set up call forwarding?
+~ call forwarding | divert calls | turn off call forwarding
+= In the phone settings under “Call forwarding” enter the other number. On most mobile networks you turn it off by calling #002#.
+> -
+# Tipp
+
+2092 How do I set up voicemail?
+~ set up voicemail | turn off voicemail | answering machine on the phone
+= Hold down 1 on the dial pad or tap “Voicemail” and follow the instructions. You can turn it off through call forwarding or your provider's app.
+> -
+# Tipp
+
+2093 How do I call with a hidden number?
+~ call with a hidden number | withhold my number | hide caller ID
+= In the UK dial 141 before the number, in the USA *67, on many European mobiles #31#. Permanently it works in the phone settings under “Caller ID”.
+> -
+# Tipp
+
+2094 What is an eSIM?
+~ eSIM | digital SIM card | eSIM for travel
+= A built-in digital SIM card. You just scan a QR code from the provider. Handy on holiday because you keep your normal number.
+> -
+# Tipp
+
+2095 What do I do if my SIM card is locked?
+~ SIM card locked | PUK code | wrong PIN three times
+= After three wrong PINs you need the PUK. It's in the letter with the SIM card or in your account with the provider. After ten wrong PUKs the card is locked for good.
+> -
+# Tipp
+
+2096 How do I turn on parental controls on a phone?
+~ parental controls | Family Link | child lock on the phone
+= Android: the “Family Link” app from Google. iPhone: Settings, “Screen Time”. There you set times, allowed apps and purchases.
+> Talk about screen time with the child | m3
+# Tipp
+
+2097 How do I tidy my computer desktop?
+~ tidy my desktop | organise files on the computer | clean up downloads folder
+= Make a few big folders, for example home, money, family, work. Start file names with the date, such as 2026-12-24. Empty the “Downloads” folder once a month.
+> Tidy up downloads | m1
+# Tipp
+
+2098 How do I connect my laptop to wifi?
+~ connect laptop to wifi | laptop doesn't find the wifi | wifi on the laptop
+= Click the wifi icon at the bottom right, choose your network and enter the password from the router. If the network is missing, wifi is often off or flight mode is on.
+> -
+# Tipp
+
+2099 How do I improve wifi in one room?
+~ improve wifi in a room | wifi repeater | weak wifi upstairs
+= Put the router high up and in the middle. If that isn't enough, set a repeater halfway or use a mesh system. A cable to the second device is fastest.
+> -
+# Tipp
+
+2100 Which charger fits my phone?
+~ more watts bad for the phone | USB-C charger
+= With USB-C almost any one fits. The phone only takes as much power as it can handle, so more watts do no harm. Use brand chargers with a CE or UKCA mark.
+> -
+# Tipp
+
+2101 How do I clean headphones?
+~ clean headphones | clean earbuds | earphones too quiet
+= Take off the silicone tips and wash them in soapy water. Clean the mesh dry with a soft brush, let no water in. If they're quiet, the mesh is often blocked.
+> Clean the headphones | m1
+# Tipp

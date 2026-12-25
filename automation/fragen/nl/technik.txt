@@ -483,3 +483,189 @@
 = Op de iPhone in de app “Gezondheid” bij “Medische ID”, op Android in de instellingen bij “Veiligheid en noodgevallen”. Zo zien hulpverleners je gegevens ook als de telefoon vergrendeld is.
 > Noodcontact invoeren | i1
 # Tipp
+
+2070 Hoe maak ik een screenshot op de computer?
+~ screenshot op de computer | screenshot Windows | schermafbeelding Mac
+= Windows: Windows-toets + Shift + S en sleep het vlak. Mac: Shift + Cmd + 4.
+> -
+# Tipp
+
+2071 Welke sneltoetsen moet ik kennen?
+~ sneltoetsen | kopiëren en plakken met toetsen | ongedaan maken met toetsen
+= Ctrl+C kopiëren, Ctrl+V plakken, Ctrl+Z ongedaan maken, Ctrl+F zoeken, Ctrl+S opslaan, Ctrl+A alles selecteren. Op de Mac gebruik je Cmd in plaats van Ctrl.
+> -
+# Tipp
+
+2072 Hoe typ ik een apenstaartje?
+~ apenstaartje typen | waar zit het apenstaartje | euroteken op het toetsenbord
+= Op het gewone toetsenbord in Nederland: Shift + 2. Op de telefoon staat het bij de cijfers. Het euroteken is AltGr + 5.
+> -
+# Tipp
+
+2073 Waarom heeft mijn computer geen geluid?
+~ computer geen geluid | laptop geen geluid | speakers van de pc doen het niet
+= Klik op het luidsprekertje: staat het uit of is het verkeerde apparaat gekozen? Controleer de stekkers en start opnieuw op. Vaak is er nog een Bluetooth-koptelefoon verbonden.
+> -
+# Tipp
+
+2074 Wat doe ik bij een blauw scherm?
+~ blauw scherm | blauw scherm Windows fout | pc crasht met blauw scherm
+= Start opnieuw op en installeer updates. Komt het terug, haal nieuwe apparaten los en verwijder de laatst geïnstalleerde programma's. Bewaar snel je gegevens en noteer de foutcode.
+> Back-up maken | i1
+# Tipp
+
+2075 Wat doe ik als mijn laptop niet aangaat?
+~ laptop gaat niet aan | laptop start niet op | laptopscherm blijft zwart
+= Sluit de oplader aan, haal al het andere los en houd de aan-knop 20 tot 30 seconden ingedrukt. Start dan gewoon op. Brandt er geen lampje, controleer stopcontact en oplader.
+> -
+# Tipp
+
+2076 Hoe sluit ik een tweede scherm aan?
+~ tweede scherm | extra monitor voor laptop | scherm uitbreiden
+= Met een HDMI-, DisplayPort- of USB-C-kabel. Druk in Windows op Windows-toets + P en kies ‘Uitbreiden’.
+> -
+# Tipp
+
+2077 Hoeveel opslag heb ik nodig?
+~ hoeveel opslag | is 128 GB genoeg | opslagruimte telefoon en laptop
+= Voor de meeste mensen is 128 GB op de telefoon en 512 GB op de laptop genoeg. Maak je veel video's of game je, neem dan het dubbele.
+> -
+# Tipp
+
+2078 Waar let ik op bij een nieuwe telefoon?
+~ nieuwe telefoon kopen | welke telefoon kopen | tips telefoon kopen
+= Vooral hoeveel jaar hij updates krijgt. Daarna de accu, minstens 128 GB opslag en hoe groot hij in je hand is. Modellen van vorig jaar zijn vaak veel goedkoper.
+> Telefoons vergelijken | i7
+# Tipp
+
+2079 Waar let ik op bij een laptop?
+~ laptop kopen | welke laptop kopen | laptop voor school
+= Voor elke dag en school zijn 16 GB geheugen en een SSD van 512 GB genoeg. Let op gewicht, een helder scherm en de accu. Refurbished is vaak een goede koop.
+> Laptops vergelijken | i7
+# Tipp
+
+2080 Is een gebruikte telefoon de moeite waard?
+~ gebruikte telefoon | refurbished telefoon | tweedehands mobiel
+= Vaak wel: refurbished in de winkel is goedkoper en je hebt garantie. Controleer de accu en hoelang er updates komen. Koop alleen van iemand als het oude account is afgemeld.
+> -
+# Tipp
+
+2081 Hoe zet ik de tijd op mijn telefoon goed?
+~ tijd op telefoon instellen | telefoon geeft verkeerde tijd | klok van de telefoon aanpassen
+= Zet in de instellingen bij ‘Datum en tijd’ de automatische tijd aan. Dan klopt hij ook bij zomertijd en op reis.
+> -
+# Tipp
+
+2082 Hoe verstuur ik grote bestanden?
+~ grote bestanden versturen | video te groot om te sturen | bestand te groot voor de mail
+= Zet ze in een cloud zoals Google Drive, iCloud of OneDrive en stuur de link. WeTransfer kan ook. Stuur bij WhatsApp als ‘Document’, dan blijft de kwaliteit goed.
+> -
+# Tipp
+
+2083 Hoe zet ik foto's van mijn telefoon op de computer?
+~ foto's van telefoon naar computer | foto's kopiëren naar de pc | telefoonfoto's op de laptop
+= Sluit de kabel aan, ontgrendel de telefoon en sta toegang toe. De foto's staan in de map DCIM. Zonder kabel kan het via de cloud.
+> Foto's op de computer zetten | m1
+# Tipp
+
+2084 Hoe bewerk ik een foto op mijn telefoon?
+~ foto bewerken | foto bijsnijden | foto draaien op de telefoon
+= Open de foto en tik op ‘Bewerken’. Daar kun je bijsnijden, draaien en de helderheid veranderen. Het origineel kun je meestal terughalen.
+> -
+# Tipp
+
+2086 Hoe bel ik met een groep?
+~ groepsgesprek | videobellen met meer mensen | groepsgesprek WhatsApp
+= Open in WhatsApp de groep en tik bovenaan op de telefoon of camera. Op de iPhone kan het ook met FaceTime via het plusje.
+> -
+# Tipp
+
+2087 Hoe lees ik een verwijderd WhatsApp-bericht?
+~ verwijderd WhatsApp-bericht lezen | chat herstellen | berichten terughalen
+= Meestal kan dat niet meer. Je eigen gewiste chats krijg je alleen terug met een back-up: installeer de app opnieuw en laad die. Apps die meer beloven zijn vaak oplichterij.
+> WhatsApp-back-up nakijken | m1
+# Tipp
+
+2088 Hoe verwijder ik een WhatsApp-bericht voor iedereen?
+~ verwijderen voor iedereen | WhatsApp-bericht intrekken | verstuurd bericht aanpassen
+= Houd het bericht ingedrukt, tik op verwijderen en ‘Verwijderen voor iedereen’. Dat kan maar een beperkte tijd. Kort na het versturen kun je het ook bewerken.
+> -
+# Tipp
+
+2089 Wat betekenen de vinkjes bij WhatsApp?
+~ WhatsApp-vinkjes | blauwe vinkjes | leesbevestiging uitzetten
+= Eén grijs vinkje: verstuurd. Twee grijze: aangekomen. Twee blauwe: gelezen. Leesbevestigingen zet je uit in de instellingen bij privacy.
+> -
+# Tipp
+
+2090 Hoe weet ik of iemand mij heeft geblokkeerd?
+~ iemand heeft mij geblokkeerd | geblokkeerd op WhatsApp | ben ik geblokkeerd
+= Geen app kan het zeker zeggen. Tekenen: berichten blijven op één vinkje, geen profielfoto en geen ‘laatst gezien’. Maar dat kan ook andere redenen hebben.
+> -
+# Tipp
+
+2091 Hoe schakel ik mijn telefoon door?
+~ oproepen doorschakelen | doorschakelen | doorschakelen uitzetten
+= Vul in de telefooninstellingen bij ‘Doorschakelen’ het andere nummer in. Bij bijna alle netwerken zet je het uit door #002# te bellen.
+> -
+# Tipp
+
+2092 Hoe stel ik mijn voicemail in?
+~ voicemail instellen | voicemail uitzetten | antwoordapparaat telefoon
+= Houd de 1 op het toetsenbord ingedrukt of tik op ‘Voicemail’ en volg de stem. Uitzetten kan via doorschakelen of de app van je provider.
+> -
+# Tipp
+
+2093 Hoe bel ik anoniem?
+~ anoniem bellen | nummer verbergen | bellen met afgeschermd nummer
+= Toets #31# voor het nummer, met een vaste lijn vaak *31*. Voor altijd kan het in de telefooninstellingen bij ‘Nummerweergave’.
+> -
+# Tipp
+
+2094 Wat is een e-sim?
+~ eSIM | digitale simkaart | e-sim voor op reis
+= Een ingebouwde digitale simkaart. Je scant alleen een QR-code van de provider. Handig op vakantie, want je houdt je gewone nummer.
+> -
+# Tipp
+
+2095 Wat doe ik als mijn simkaart geblokkeerd is?
+~ simkaart geblokkeerd | pukcode | drie keer verkeerde pincode sim
+= Na drie verkeerde pincodes heb je de pukcode nodig. Die staat in de brief bij de simkaart of in je klantaccount. Na tien verkeerde pukcodes is de kaart voorgoed geblokkeerd.
+> -
+# Tipp
+
+2096 Hoe zet ik ouderlijk toezicht aan op de telefoon?
+~ ouderlijk toezicht | Family Link | kinderslot op de telefoon
+= Android: de app ‘Family Link’ van Google. iPhone: Instellingen, ‘Schermtijd’. Daar stel je tijden, toegestane apps en aankopen in.
+> Schermtijd met het kind bespreken | m3
+# Tipp
+
+2097 Hoe ruim ik het bureaublad van mijn computer op?
+~ bureaublad opruimen | bestanden ordenen | map downloads legen
+= Maak een paar grote mappen: huis, geld, gezin, werk. Begin bestandsnamen met de datum, zoals 2026-12-24. Maak ‘Downloads’ één keer per maand leeg.
+> Downloads opruimen | m1
+# Tipp
+
+2098 Hoe verbind ik mijn laptop met wifi?
+~ laptop met wifi verbinden | laptop vindt de wifi niet | wifi op de laptop
+= Klik rechtsonder op het wifi-teken, kies je netwerk en vul het wachtwoord van de router in. Ontbreekt het netwerk, dan staat vaak de wifi uit of de vliegtuigstand aan.
+> -
+# Tipp
+
+2099 Hoe verbeter ik de wifi in een kamer?
+~ wifi in een kamer verbeteren | wifi-versterker | slechte wifi boven
+= Zet de router hoog en in het midden. Is dat niet genoeg, zet dan een versterker halverwege of neem een mesh-systeem. Met een kabel naar het tweede apparaat gaat het het snelst.
+> -
+# Tipp
+
+2100 Welke oplader past bij mijn telefoon?
+~ welke oplader voor mijn telefoon | meer watt slecht voor de telefoon | USB-C-oplader
+= Met USB-C past bijna alles. De telefoon neemt alleen de stroom die hij aankan, dus meer watt kan geen kwaad. Neem opladers van een merk met CE-keurmerk.
+> -
+# Tipp
+
+2101 Hoe maak ik oordopjes schoon?
+~ oordopjes schoonmaken | koptelefoon schoonmaken | oortjes te zacht
+= Haal de siliconen dopjes eraf en was ze met zeepwater. Maak het roostertje droog schoon met een zacht borsteltje, geen water erin. Klinken ze zacht, dan zit het vaak verstopt.
+> Oordopjes schoonmaken | m1
+# Tipp

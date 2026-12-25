@@ -483,3 +483,189 @@
 = W iPhonie w aplikacji „Zdrowie” w danych medycznych, w Androidzie w ustawieniach w „Bezpieczeństwo i alarm”. Ratownicy zobaczą je także przy zablokowanym telefonie.
 > Dodać kontakt alarmowy | i1
 # Tipp
+
+2070 Jak zrobić zrzut ekranu na komputerze?
+~ zrzut ekranu na komputerze | zrzut ekranu Windows | zrzut ekranu Mac
+= Windows: klawisz Windows + Shift + S i zaznacz obszar. Mac: Shift + Cmd + 4.
+> -
+# Tipp
+
+2071 Jakie skróty klawiszowe warto znać?
+~ skróty klawiszowe | kopiuj i wklej klawiaturą | cofnij klawiaturą
+= Ctrl+C kopiuj, Ctrl+V wklej, Ctrl+Z cofnij, Ctrl+F szukaj, Ctrl+S zapisz, Ctrl+A zaznacz wszystko. Na Macu zamiast Ctrl jest Cmd.
+> -
+# Tipp
+
+2072 Jak napisać małpę @?
+~ napisać małpę | gdzie jest znak małpa | znak euro na klawiaturze
+= Na polskiej klawiaturze: Shift + 2. W telefonie jest na klawiaturze z cyframi. Znak euro to AltGr + U.
+> -
+# Tipp
+
+2073 Dlaczego komputer nie ma dźwięku?
+~ komputer bez dźwięku | laptop bez dźwięku | głośniki PC nie działają
+= Kliknij ikonę głośnika: jest wyciszony czy wybrane złe urządzenie? Sprawdź wtyczki i uruchom ponownie. Często są jeszcze połączone słuchawki Bluetooth.
+> -
+# Tipp
+
+2074 Co robić przy niebieskim ekranie?
+~ niebieski ekran | błąd niebieski ekran Windows | PC zawiesza się na niebiesko
+= Uruchom ponownie i zrób aktualizacje. Jeśli wróci, odłącz nowe urządzenia i usuń ostatnio zainstalowane programy. Zrób kopię danych i zapisz kod błędu.
+> Zrobić kopię danych | i1
+# Tipp
+
+2075 Co robić, gdy laptop się nie włącza?
+~ laptop się nie włącza | laptop nie startuje | czarny ekran laptopa
+= Podłącz zasilacz, odłącz resztę i trzymaj przycisk zasilania 20 do 30 sekund. Potem włącz normalnie. Jeśli nic nie świeci, sprawdź gniazdko i zasilacz.
+> -
+# Tipp
+
+2076 Jak podłączyć drugi monitor?
+~ drugi monitor | drugi ekran do laptopa | rozszerzyć ekran
+= Kablem HDMI, DisplayPort lub USB-C. W Windows naciśnij klawisz Windows + P i wybierz „Rozszerz”.
+> -
+# Tipp
+
+2077 Ile pamięci potrzebuję?
+~ czy 128 GB wystarczy | pamięć w telefonie i laptopie
+= Większości wystarczy 128 GB w telefonie i 512 GB w laptopie. Jeśli robisz dużo filmów lub grasz, weź dwa razy tyle.
+> -
+# Tipp
+
+2078 Na co uważać przy zakupie telefonu?
+~ zakup telefonu | jaki telefon kupić | porady zakup telefonu
+= Przede wszystkim na to, ile lat dostaje aktualizacje. Potem bateria, minimum 128 GB i rozmiar w dłoni. Zeszłoroczne modele są często dużo tańsze.
+> Porównać telefony | i7
+# Tipp
+
+2079 Na co uważać przy zakupie laptopa?
+~ zakup laptopa | jaki laptop kupić | laptop do szkoły
+= Na co dzień i do szkoły wystarczy 16 GB RAM i 512 GB SSD. Zwróć uwagę na wagę, jasny ekran i baterię. Odnowione urządzenia to często dobry zakup.
+> Porównać laptopy | i7
+# Tipp
+
+2080 Czy opłaca się używany telefon?
+~ używany telefon | odnowiony telefon | telefon z drugiej ręki
+= Często tak: odnowiony w sklepie jest tańszy i masz prawa przy wadach. Sprawdź baterię i aktualizacje. Od osoby prywatnej tylko, gdy stare konto jest wylogowane.
+> -
+# Tipp
+
+2081 Jak ustawić godzinę w telefonie?
+~ ustawić godzinę w telefonie | telefon pokazuje złą godzinę | zmienić zegar w telefonie
+= W ustawieniach „Data i godzina” włącz czas automatyczny. Wtedy jest dobry też przy zmianie czasu i w podróży.
+> -
+# Tipp
+
+2082 Jak wysłać duże pliki?
+~ wysłać duże pliki | plik za duży na maila
+= Wrzuć je do chmury, jak Google Drive, iCloud lub OneDrive, i wyślij link. Działa też WeTransfer. W WhatsAppie wyślij jako „Dokument”, wtedy jakość zostaje.
+> -
+# Tipp
+
+2083 Jak przenieść zdjęcia z telefonu na komputer?
+~ zdjęcia z telefonu na komputer | skopiować zdjęcia na PC | zdjęcia z telefonu na laptopie
+= Podłącz kabel, odblokuj telefon i zezwól na dostęp. Zdjęcia są w folderze DCIM. Bez kabla działa chmura.
+> Zapisać zdjęcia na komputerze | m1
+# Tipp
+
+2084 Jak edytować zdjęcie w telefonie?
+~ edytować zdjęcie | przyciąć zdjęcie | obrócić zdjęcie
+= Otwórz zdjęcie i dotknij „Edytuj”. Możesz przyciąć, obrócić i zmienić jasność. Oryginał zwykle da się przywrócić.
+> -
+# Tipp
+
+2086 Jak zrobić rozmowę grupową?
+~ rozmowa grupowa | wideo z kilkoma osobami | rozmowa grupowa WhatsApp
+= W WhatsAppie otwórz grupę i dotknij u góry słuchawki lub kamery. Na iPhonie działa też FaceTime z plusem.
+> -
+# Tipp
+
+2087 Jak przeczytać usuniętą wiadomość WhatsApp?
+~ przeczytać usuniętą wiadomość WhatsApp | przywrócić czat | odzyskać wiadomości
+= Zwykle już się nie da. Własne usunięte czaty wracają tylko z kopii: zainstaluj aplikację od nowa i wczytaj kopię. Aplikacje, które obiecują więcej, to często oszustwo.
+> Sprawdzić kopię WhatsApp | m1
+# Tipp
+
+2088 Jak usunąć wiadomość WhatsApp u wszystkich?
+~ usuń u wszystkich | cofnąć wiadomość WhatsApp | poprawić wysłaną wiadomość
+= Przytrzymaj wiadomość, dotknij usuń i „Usuń u wszystkich”. Działa tylko przez pewien czas. Krótko po wysłaniu możesz ją też edytować.
+> -
+# Tipp
+
+2089 Co znaczą ptaszki w WhatsAppie?
+~ ptaszki WhatsApp | niebieskie ptaszki | wyłączyć potwierdzenia przeczytania
+= Jeden szary: wysłano. Dwa szare: doszło. Dwa niebieskie: przeczytano. Potwierdzenia wyłączysz w ustawieniach prywatności.
+> -
+# Tipp
+
+2090 Skąd wiem, że ktoś mnie zablokował?
+~ ktoś mnie zablokował | zablokowany na WhatsAppie | czy jestem zablokowany
+= Żadna aplikacja nie powie na pewno. Oznaki: zostaje jeden ptaszek, brak zdjęcia i brak „ostatnio”. Ale mogą być też inne powody.
+> -
+# Tipp
+
+2091 Jak ustawić przekierowanie połączeń?
+~ przekierowanie połączeń | przekierować rozmowy | wyłączyć przekierowanie
+= W ustawieniach telefonu „Przekierowanie połączeń” wpisz drugi numer. W prawie każdej sieci wyłączysz je, dzwoniąc pod #002#.
+> -
+# Tipp
+
+2092 Jak ustawić pocztę głosową?
+~ poczta głosowa | wyłączyć pocztę głosową | sekretarka w telefonie
+= Przytrzymaj 1 na klawiaturze telefonu lub dotknij „Poczta głosowa” i słuchaj poleceń. Wyłączysz ją przez przekierowanie lub aplikację operatora.
+> -
+# Tipp
+
+2093 Jak zadzwonić z ukrytym numerem?
+~ zadzwonić z ukrytym numerem | ukryć mój numer | anonimowe połączenie
+= Wybierz #31# przed numerem. Na stałe ustawisz to w ustawieniach telefonu „Identyfikator rozmówcy”.
+> -
+# Tipp
+
+2094 Co to jest eSIM?
+~ eSIM | cyfrowa karta SIM | eSIM na wyjazd
+= Wbudowana cyfrowa karta SIM. Skanujesz tylko kod QR od operatora. Praktyczna na urlopie, bo zachowujesz swój numer.
+> -
+# Tipp
+
+2095 Co robić, gdy karta SIM jest zablokowana?
+~ zablokowana karta SIM | kod PUK | trzy razy zły PIN
+= Po trzech złych PIN-ach potrzebny jest PUK. Jest na karcie od SIM lub na koncie u operatora. Po dziesięciu złych PUK-ach karta jest zablokowana na zawsze.
+> -
+# Tipp
+
+2096 Jak włączyć kontrolę rodzicielską w telefonie?
+~ kontrola rodzicielska | Family Link | blokada dla dziecka w telefonie
+= Android: aplikacja „Family Link” od Google. iPhone: Ustawienia, „Czas przed ekranem”. Tam ustalasz godziny, dozwolone aplikacje i zakupy.
+> Porozmawiać z dzieckiem o czasie przed ekranem | m3
+# Tipp
+
+2097 Jak uporządkować pulpit komputera?
+~ uporządkować pulpit | porządek w plikach | opróżnić folder pobrane
+= Zrób kilka dużych folderów: dom, pieniądze, rodzina, praca. Nazwy zaczynaj od daty, na przykład 2026-12-24. Raz w miesiącu opróżnij „Pobrane”.
+> Uporządkować pobrane | m1
+# Tipp
+
+2098 Jak połączyć laptopa z wifi?
+~ połączyć laptopa z wifi | laptop nie widzi wifi | wifi w laptopie
+= Kliknij ikonę wifi na dole po prawej, wybierz sieć i wpisz hasło z routera. Gdy sieci brak, często wifi jest wyłączone lub włączony tryb samolotowy.
+> -
+# Tipp
+
+2099 Jak poprawić wifi w jednym pokoju?
+~ poprawić wifi w pokoju | wzmacniacz wifi | słabe wifi na piętrze
+= Postaw router wysoko i na środku. Jeśli to mało, daj wzmacniacz w połowie drogi lub system mesh. Najszybciej jest z kablem do drugiego urządzenia.
+> -
+# Tipp
+
+2100 Jaka ładowarka pasuje do mojego telefonu?
+~ jaka ładowarka do telefonu | czy więcej watów szkodzi telefonowi | ładowarka USB-C
+= Z USB-C pasuje prawie każda. Telefon bierze tylko tyle prądu, ile znosi, więc więcej watów nie szkodzi. Bierz markowe ładowarki ze znakiem CE.
+> -
+# Tipp
+
+2101 Jak czyścić słuchawki?
+~ czyścić słuchawki | czyszczenie słuchawek dousznych | słuchawki za cicho grają
+= Zdejmij silikonowe nakładki i umyj wodą z mydłem. Siateczkę czyść na sucho miękką szczoteczką, bez wody. Gdy grają cicho, siatka jest często zatkana.
+> Wyczyścić słuchawki | m1
+# Tipp
