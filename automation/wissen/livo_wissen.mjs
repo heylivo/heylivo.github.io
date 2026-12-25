@@ -148,6 +148,9 @@ async function wikipedia(lang, q, sugg) {
   return out.sort((a, b) => b.score - a.score).slice(0, 2);
 }
 
+// "Iss" liest die deutsche Stimme falsch vor (Nutzer, 25.12.2026) - wie im Fragenkatalog (automation/fragen/bauen.mjs)
+const ISS = /(^|[^a-zäöüß])iss([^a-zäöüß]|$)/i, issFalsch = (lang, a) => lang === "de" && ISS.test(a);
+
 // ---------- Sprachmodell (Ollama im Ablauf) ----------
 async function chat(system, user, model = MODEL, temperature = 0) {
   const body = { model, stream: false, format: "json", options: { temperature, num_ctx: 4096 },
@@ -176,7 +179,7 @@ async function ask(lang, question, ctxItems) {
   const context = ctxItems.map(c => `[${c.id}] ${c.title ? `Wikipedia "${c.title}"` : "heylivo"}: ${c.text}`).join("\n\n");
   const system = `You write short FAQ answers for the app heylivo (it reminds people of deadlines and appointments).
 Use ONLY facts from CONTEXT. If CONTEXT does not clearly answer the QUESTION, set "antwort" to "". Never invent numbers, dates or names.
-Write the answer in ${LANGNAME[lang]}: factual, at most two short sentences, no lists, no legal or medical advice, do not mention the context or sources.
+Write the answer in ${LANGNAME[lang]}: factual, at most two short sentences, no lists, no legal or medical advice, do not mention the context or sources.${lang === "de" ? ' Never use the imperative "Iss" (the voice of the app misreads it); write "Am besten isst du ..." instead.' : ""}
 Also write "frage": the question as a general FAQ question in ${LANGNAME[lang]}, without personal details (no names, no "my"), and "varianten": up to 3 short alternative phrasings in ${LANGNAME[lang]}.
 If the question is about the user's own data, appointments or contacts, or is not a real question, set "personal" to true.
 "quelle" is the id of the context item you used, e.g. "W1" or "H2".
@@ -297,6 +300,7 @@ async function main() {
     const res = checked(out, items, q, g.lang);
     // zweite Prüfung durch das Sprachmodell (verify) - erst dann geht die Antwort von selbst in die App
     const ok = res ? await verify(g.lang, g.land, q, res.antwort, res.src.text) : null;
+    if (ok && ok.ok && issFalsch(g.lang, res.antwort)) { ok.ok = false; ok.grund = ISS_GRUND; }
     if (res) {
       // bestanden: live (in der App); von der zweiten Prüfung abgelehnt: pruefen - nicht in der App, aber in der
       // Übersicht mit Grund, "/ok 12" gibt sie trotzdem frei (sonst nach 90 Tagen gelöscht)
@@ -413,6 +417,7 @@ function talkChecked(out, lang, message) {
   if (lang === "en" && /\b(i'll|i will|i'm going to|let me|me too|same here|i can (find|check|look|remind|play|search|order|call|book|set|show|get)|help(ing)? you (remember|find|check|get|keep track|not forget)|remind you when|remember when to)\b/i
     .test(a.replace(/[’‘`´]/g, "'"))) return { ok: false, grund: "verspricht etwas oder „ich auch“" };
   if (!sameLang(a, lang)) return { ok: false, grund: "falsche Sprache" };
+  if (issFalsch(lang, a)) return { ok: false, grund: ISS_GRUND };
   // Griechisch: Livo duzt wie die App - nie "σας" (nach simple() "σασ") oder die Mehrzahl-/Sie-Form ("Ντυθείτε", "μείνετε",
   // "πάρτε", "είστε")
   if (lang === "el" && /(^|\s)σασ(\s|$)|\S(ετε|ειτε|ατε|αστε|ηστε|ειστε|ξτε|ψτε|στε|ντε|ρτε)(\s|$)/.test(W.simple(a))) return { ok: false, grund: "Sie-Form" };
@@ -438,6 +443,7 @@ async function toEnglish(lang, q) {
   return t ? t[0] : null;
 }
 const FAIL = "Übersetzung fehlgeschlagen";
+const ISS_GRUND = "„Iss“ liest die Stimme falsch vor";
 const VIA_DE = new Set(["el", "tr"]);
 // Das große Modell schreibt nur Englisch; alle anderen Sprachen gehen über DeepL hin und zurück
 async function talkAny(lang, message, model) {
@@ -470,7 +476,8 @@ async function gespraech() {
     // schon beantwortet (ähnliche Frage im selben Monat): nicht doppelt
     if (W.best(e.frage, known.filter(k => k.lang === e.lang), e.lang)) { upd.push({ id: e.id, status: "keine", quelle: "gespraech:doppelt" }); stats.doppelt++; continue; }
     if (isJoke(e.frage)) { upd.push({ id: e.id, status: "keine", quelle: "gespraech:witz" }); stats.witz++; continue; }
-    const r = await talkAny(e.lang, e.frage, TALK_MODEL);
+    let r = await talkAny(e.lang, e.frage, TALK_MODEL);
+    if (!r.ok && String(r.grund).includes(ISS_GRUND)) r = await talkAny(e.lang, e.frage, TALK_MODEL); // noch einmal anders formulieren
     if (r.grund === FAIL) { stats.offen++; continue; } // DeepL nicht erreichbar: nächsten Monat noch einmal
     if (r.ok) {
       upd.push({ id: e.id, status: "live", land: null, frage: r.frage, varianten: r.varianten, antwort: r.antwort, quelle: "gespraech" });
