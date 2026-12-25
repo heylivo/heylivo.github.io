@@ -46,6 +46,7 @@ for (const lang of fs.readdirSync(HERE).filter((f) => fs.statSync(path.join(HERE
       if (ids.has(r.i)) err(`${where}: Nummer doppelt`);
       ids.add(r.i);
       if (r.a.length > 260) err(`${where}: Antwort zu lang (${r.a.length})`);
+      if (/\/de\/|^de/.test(where) && /(^|[^a-zäöüß])iss([^a-zäöüß]|$)/i.test(r.a)) err(`${where}: "Iss" liest die Stimme falsch vor - umformulieren`);
       if (g !== "heylivo" && !r.noPlan && !(r.e && r.e[0] && /^([mdil]\d+|y\d\d-\d\d)$/.test(r.e[1]))) err(`${where}: Erinnerung fehlt oder falsch`);
       if (g !== "heylivo" && !r.q && !r.tip) r.open = true;
       if (g === "gesundheit" && r.tip) err(`${where}: Gesundheit nur mit Quelle, nicht als Tipp`);

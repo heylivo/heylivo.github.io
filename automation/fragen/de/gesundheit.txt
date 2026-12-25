@@ -222,7 +222,7 @@
 
 717 Was hilft beim Einschlafen?
 ~ ich kann nicht schlafen | einschlafen | schlecht schlafen | ich schlafe schlecht | schlafprobleme | besser schlafen | schneller einschlafen | schlafstörungen | nachts wach liegen | ich liege nachts wach
-= Geh immer zur gleichen Zeit ins Bett, iss abends leicht und meide Kaffee, Alkohol und spätes Bildschirmlicht. Hält es wochenlang an, sprich mit deiner Ärztin oder deinem Arzt.
+= Geh immer zur gleichen Zeit ins Bett, nimm abends nur eine leichte Mahlzeit und meide Kaffee, Alkohol und spätes Bildschirmlicht. Hält es wochenlang an, sprich mit deiner Ärztin oder deinem Arzt.
 > Schlafenszeit | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
 
@@ -474,7 +474,7 @@
 
 1345 Was hilft gegen Verstopfung?
 ~ verstopfung | ich habe verstopfung | verstopfung was tun | was tun bei verstopfung | kann nicht auf die toilette | kein stuhlgang | harter stuhlgang | hausmittel verstopfung | verdauung anregen
-= Trink 1,5 bis 2 Liter am Tag, iss viel Gemüse, Obst und Vollkorn und beweg dich. Bei Blut im Stuhl, Erbrechen, starken Bauchschmerzen oder wenn du ungewollt abnimmst, geh zum Arzt.
+= Trink 1,5 bis 2 Liter am Tag, beweg dich und setz auf viel Gemüse, Obst und Vollkorn. Bei Blut im Stuhl, Erbrechen, starken Bauchschmerzen oder wenn du ungewollt abnimmst, geh zum Arzt.
 > Genug trinken | d1
 # Barmer | https://www.barmer.de/gesundheit-verstehen/wissen/krankheiten-a-z/verstopfung-1529932
 
@@ -666,7 +666,7 @@
 
 1607 Was hilft bei Reizdarm?
 ~ reizdarm | reizdarmsyndrom | reizdarm symptome | ständig bauchschmerzen | blähungen und bauchschmerzen | reizdarm ernährung
-= Finde heraus, was du schlecht verträgst, am besten mit einem Ernährungstagebuch. Iss lieber mehrere kleine Portionen. Lass die Beschwerden einmal ärztlich abklären, gefährlich ist ein Reizdarm nicht.
+= Finde heraus, was du schlecht verträgst, am besten mit einem Ernährungstagebuch. Besser sind mehrere kleine Portionen. Lass die Beschwerden einmal ärztlich abklären, gefährlich ist ein Reizdarm nicht.
 > Ernährungstagebuch führen | d1
 # gesund.bund.de | https://gesund.bund.de/reizdarmsyndrom
 
@@ -876,7 +876,7 @@
 
 1678 Was hilft gegen Magenschmerzen?
 ~ magenschmerzen | gastritis | magenschleimhautentzündung | mein magen tut weh | bauchschmerzen was tun | magen verstimmt
-= Iss kleine, leichte Portionen, meide Alkohol, Kaffee und Rauchen und leg dir eine Wärmflasche auf. Bei starken Schmerzen, schwarzem Stuhl oder Bluterbrechen ruf 112. Dauert es länger, geh zum Arzt.
+= Nimm nur kleine, leichte Mahlzeiten, meide Alkohol, Kaffee und Rauchen und leg dir eine Wärmflasche auf. Bei starken Schmerzen, schwarzem Stuhl oder Bluterbrechen ruf 112. Dauert es länger, geh zum Arzt.
 > -
 # gesund.bund.de | https://gesund.bund.de/gastritis
 
@@ -894,7 +894,7 @@
 
 1681 Was tun bei Übelkeit in der Schwangerschaft?
 ~ schwangerschaftsübelkeit | morgenübelkeit | schwanger und mir ist schlecht | übelkeit schwanger
-= Iss schon im Bett etwas Trockenes, zum Beispiel Zwieback, und über den Tag viele kleine Portionen. Auch Ingwer kann helfen. Behältst du nichts mehr bei dir, geh zur Ärztin.
+= Knabber schon im Bett etwas Trockenes, zum Beispiel Zwieback, und nimm über den Tag viele kleine Portionen. Auch Ingwer kann helfen. Behältst du nichts mehr bei dir, geh zur Ärztin.
 > -
 # gesund.bund.de | https://gesund.bund.de/typische-schwangerschaftsbeschwerden
 
@@ -930,7 +930,7 @@
 
 1922 Wie nehme ich gesund ab?
 ~ abnehmen | schnell abnehmen | gesund abnehmen | wie nehme ich ab | diät | wie verliere ich bauchfett | gewicht verlieren
-= Langsam, etwa ein halbes Kilo pro Woche. Iss viel Gemüse und Eiweiß, trink Wasser statt Süßem und beweg dich jeden Tag. Meide Crash-Diäten. Bei starkem Übergewicht hilft dir der Arzt.
+= Langsam, etwa ein halbes Kilo pro Woche. Setz auf viel Gemüse und Eiweiß, trink Wasser statt Süßem und beweg dich jeden Tag. Meide Crash-Diäten. Bei starkem Übergewicht hilft dir der Arzt.
 > Wiegen | d7
 # gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
 
@@ -1128,7 +1128,7 @@
 
 2138 Wie beuge ich Osteoporose vor?
 ~ knochen stärken | knochenschwund | calcium für die knochen | brüchige knochen im alter | osteoporose vorbeugen
-= Beweg dich viel, iss kalziumreich, zum Beispiel Milchprodukte und grünes Gemüse, und geh oft ins Tageslicht. Bei Frauen beschleunigt sich der Knochenabbau etwa ab 50.
+= Beweg dich viel, nimm genug Kalzium zu dir, zum Beispiel Milchprodukte und grünes Gemüse, und geh oft ins Tageslicht. Bei Frauen beschleunigt sich der Knochenabbau etwa ab 50.
 > Kraftübungen machen | d3
 # gesund.bund.de | https://gesund.bund.de/osteoporose
 
@@ -1194,7 +1194,7 @@
 
 2149 Ist Katzenklo in der Schwangerschaft gefährlich?
 ~ schwanger und katze | toxoplasmose | katzenklo schwanger wer macht sauber | schwanger rohes fleisch | gartenarbeit schwanger
-= Ja, wegen Toxoplasmose. Lass andere das Katzenklo täglich reinigen, wasch dir nach Garten und Katze die Hände und iss kein rohes Fleisch. Die Katze selbst darf bleiben.
+= Ja, wegen Toxoplasmose. Lass andere das Katzenklo täglich reinigen, wasch dir nach Garten und Katze die Hände und verzichte auf rohes Fleisch. Die Katze selbst darf bleiben.
 > -
 # gesund.bund.de | https://gesund.bund.de/toxoplasmose
 
@@ -2574,7 +2574,7 @@
 
 3605 Was hilft gegen Schlaflosigkeit?
 ~ schlafstörung | wache nachts auf | einschlafprobleme | liege stundenlang wach
-= Steh jeden Tag zur selben Zeit auf, iss abends leicht und lass Alkohol und späten Kaffee weg. Geht es über einen Monat so, sprich mit dem Arzt.
+= Steh jeden Tag zur selben Zeit auf, nimm abends nur eine leichte Mahlzeit und lass Alkohol und späten Kaffee weg. Geht es über einen Monat so, sprich mit dem Arzt.
 > Feste Schlafenszeit | d1
 # gesund.bund.de | https://gesund.bund.de/schlafstoerungen
 
