@@ -129,3 +129,27 @@
 = Ustalcie na piśmie ile i do kiedy, małe raty też pomagają. Krótka wiadomość z datą wystarczy jako dowód.
 > Poprosić o zwrot pieniędzy | i14
 # Tipp
+
+2689 Jak nauczyć dzieci obchodzenia się z pieniędzmi?
+~ nauczyć dziecko o pieniądzach | kieszonkowe do nauki oszczędzania | dziecko wydaje wszystko
+= Stałe kieszonkowe w ten sam dzień, dziecko samo decyduje i może popełniać błędy. Pomagają trzy słoiki: wydać, oszczędzić, podarować.
+> Dać kieszonkowe | d7
+# Tipp
+
+2690 Jak oszczędzać na urlop?
+~ oszczędzać na urlop | fundusz wakacyjny | odkładać na podróż
+= Podziel cenę przez miesiące do wyjazdu i ustaw stałe zlecenie zaraz po wypłacie. 1200 w dziesięć miesięcy to 120 miesięcznie.
+> Odłożyć na urlop | m1
+# Tipp
+
+2691 Co to jest zasada 50-30-20?
+~ podzielić wypłatę | zasada budżetu
+= 50 procent pensji netto na mieszkanie i potrzeby, 30 procent na zachcianki, 20 procent na oszczędności. Przy drogim czynszu dopasuj liczby.
+> Sprawdzić budżet miesięczny | m1
+# Tipp
+
+2692 O jakich kosztach w roku często się zapomina?
+~ koszty roczne | zapomniane wydatki | rachunki raz w roku
+= Ubezpieczenia, podatek od nieruchomości, dopłaty za ogrzewanie, prezenty, przegląd auta i wyprawka szkolna. Zsumuj je i co miesiąc odkładaj jedną dwunastą.
+> Odłożyć na koszty roczne | m1
+# Tipp

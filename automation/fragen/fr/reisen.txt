@@ -291,3 +291,177 @@
 = Deux hauts, un pantalon de rechange, des sous-vêtements pour un jour de plus, pyjama, brosse à dents, chargeur, pièce d’identité, médicaments et une veste de pluie légère. Tout tient dans un sac à dos.
 > Faire le sac | l1
 # Tipp
+
+2496 Que faire à Stuttgart ?
+~ que voir à Stuttgart | visiter Stuttgart | voyage à Stuttgart
+= Le musée Mercedes-Benz, le musée Porsche, le zoo Wilhelma et la place Schlossplatz.
+> Préparer Stuttgart | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Stuttgart
+
+2497 Que faire à Brême ?
+~ que voir à Brême | visiter Brême | voyage à Brême
+= L'hôtel de ville et la statue de Roland, les Musiciens de Brême, le quartier Schnoor et la Böttcherstraße.
+> Préparer Brême | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Bremen
+
+2498 Que faire à Hanovre ?
+~ que voir à Hanovre | visiter Hanovre | voyage à Hanovre
+= Les jardins de Herrenhausen, le nouvel hôtel de ville et sa coupole, le lac Maschsee et le zoo.
+> Préparer Hanovre | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Hannover
+
+2499 Que faire à Düsseldorf ?
+~ que voir à Düsseldorf | visiter Düsseldorf | voyage à Düsseldorf
+= La vieille ville et les bords du Rhin, la Königsallee, la tour du Rhin et le port des médias.
+> Préparer Düsseldorf | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Düsseldorf
+
+2500 Que faire à Florence ?
+~ que voir à Florence | visiter Florence | voyage à Florence
+= La cathédrale et sa coupole, les Offices, le Ponte Vecchio et le David de Michel-Ange à l'Accademia. Réservez les billets avant.
+> Préparer Florence | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Florenz
+
+2501 Que faire à Milan ?
+~ que voir à Milan | visiter Milan | voyage à Milan
+= La cathédrale et sa terrasse, la galerie Vittorio Emanuele II, la Scala et « La Cène » de Léonard de Vinci. Pour elle, réservez très tôt.
+> Préparer Milan | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Mailand
+
+2502 Que faire à Stockholm ?
+~ que voir à Stockholm | visiter Stockholm | voyage à Stockholm
+= La vieille ville Gamla Stan, le musée Vasa, le musée en plein air Skansen et un tour en bateau dans l'archipel.
+> Préparer Stockholm | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Stockholm
+
+2503 Que faire à Dublin ?
+~ que voir à Dublin | visiter Dublin | voyage à Dublin
+= Trinity College et le Livre de Kells, la Guinness Storehouse, Temple Bar et le château de Dublin.
+> Préparer Dublin | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Dublin
+
+2504 Que faire à Édimbourg ?
+~ que voir à Édimbourg | visiter Édimbourg | voyage à Édimbourg
+= Le château, le Royal Mile, la colline Arthur's Seat avec vue sur la ville et les grands festivals en août.
+> Préparer Édimbourg | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Edinburgh
+
+2505 Que faire à Bruxelles ?
+~ que voir à Bruxelles | visiter Bruxelles | voyage à Bruxelles
+= La Grand-Place, l'Atomium, Manneken-Pis et bien sûr gaufres et chocolat.
+> Préparer Bruxelles | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Brüssel
+
+2506 Que faire à Varsovie ou Cracovie ?
+~ que voir à Cracovie | visiter Varsovie | voyage en Pologne
+= À Cracovie, la place du marché et le château du Wawel ; à Varsovie, la vieille ville reconstruite et le palais de la Culture. On paie en zlotys.
+> Préparer la Pologne | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Krakau
+
+2507 Que faire à Rhodes ?
+~ que voir à Rhodes | visiter Rhodes | vacances à Rhodes
+= La vieille ville des chevaliers, l'acropole de Lindos et la vallée des Papillons.
+> Préparer Rhodes | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Rhodos
+
+2508 Que faire à Corfou ?
+~ que voir à Corfou | visiter Corfou | vacances à Corfou
+= La vieille ville de Corfou, le palais Achilleion de l'impératrice Sissi et les criques de Paleokastritsa.
+> Préparer Corfou | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Korfu
+
+2509 Que faire à Majorque ?
+~ que voir à Majorque | visiter Majorque | vacances à Majorque
+= La cathédrale de Palma, la serra de Tramuntana, les villages de Valldemossa et Sóller et les grottes du Drach à Porto Cristo.
+> Préparer une excursion à Majorque | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Mallorca
+
+2510 Que faire à Dubaï ?
+~ que voir à Dubaï | visiter Dubaï | voyage à Dubaï
+= Le Burj Khalifa, le Dubai Mall et ses fontaines, les vieux marchés du Creek et un tour dans le désert. L'été est très chaud, mieux vaut novembre à mars.
+> Préparer Dubaï | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Dubai
+
+2511 Quels sont les plus beaux marchés de Noël ?
+~ plus beaux marchés de Noël | aller au marché de Noël | quand ouvrent les marchés de Noël
+= Strasbourg, Colmar, Nuremberg, Dresde, Cologne et Vienne sont connus. Beaucoup ouvrent fin novembre et ferment juste avant ou après Noël.
+> Visiter un marché de Noël | y11-28
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsmarkt
+
+2512 Où faire de la randonnée en Allemagne ?
+~ randonnée en Allemagne | sentiers en Allemagne | marcher en Allemagne
+= Dans le Harz, en Forêt-Noire, dans l'Allgäu et en Suisse saxonne. Les grands sentiers connus sont le Rheinsteig et le Rennsteig.
+> Préparer la randonnée | i7
+# Tipp
+
+2513 Quels parcs d'attractions en Allemagne ?
+~ parcs d'attractions Allemagne | parc de loisirs Allemagne | Europa-Park
+= Le plus grand est Europa-Park à Rust. Phantasialand à Brühl, Heide Park à Soltau et Legoland à Günzburg plaisent aussi.
+> Préparer le parc d'attractions | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Europa-Park
+
+2514 Que voir en Forêt-Noire ?
+~ que faire en Forêt-Noire | visiter la Forêt-Noire | voyage en Forêt-Noire
+= Les cascades de Triberg, le lac Titisee, le Feldberg et le musée en plein air Vogtsbauernhof.
+> Préparer la Forêt-Noire | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Schwarzwald
+
+2515 Que voir au lac de Constance ?
+~ que faire au lac de Constance | visiter le lac de Constance | île de Mainau
+= L'île aux fleurs de Mainau, la vieille ville de Lindau, Meersburg et les maisons sur pilotis d'Unteruhldingen.
+> Préparer le lac de Constance | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Bodensee
+
+2516 Comment trouver un hôtel pas cher ?
+~ hôtel pas cher | bon prix pour un hôtel | réserver un hôtel moins cher
+= Comparez sur deux sites puis demandez directement à l'hôtel, c'est souvent le même prix ou avec petit-déjeuner. Du dimanche au jeudi, c'est moins cher dans les lieux de vacances.
+> Réserver l'hôtel | i7
+# Tipp
+
+2517 Quel pourboire laisser à l'étranger ?
+~ pourboire à l'étranger | pourboire aux États-Unis | pourboire en voyage
+= Aux États-Unis, 18 à 20 pour cent sont habituels. En Europe du Sud, arrondissez ou laissez 5 à 10 pour cent. Au Japon, on n'en donne pas.
+> -
+# Tipp
+
+2518 Comment se salue-t-on en Grèce ?
+~ mots importants en grec | santé en grec
+= « Yassou » pour une personne, « yassas » pour plusieurs ou par politesse. « Efcharistó » veut dire merci, « parakaló » s'il vous plaît et « yamas » santé.
+> -
+# Tipp
+
+2519 Quels mots utiles en espagnol ?
+~ mots importants en espagnol
+= « Hola » bonjour, « gracias » merci, « por favor » s'il vous plaît, « la cuenta, por favor » l'addition s'il vous plaît et « ¿Dónde está el baño? » où sont les toilettes ?
+> -
+# Tipp
+
+2520 Quels mots utiles en italien ?
+~ mots importants en italien
+= « Buongiorno » bonjour, « grazie » merci, « per favore » s'il vous plaît, « il conto, per favore » l'addition s'il vous plaît et « Dov'è il bagno? » où sont les toilettes ?
+> -
+# Tipp
+
+2522 Quels mots utiles en turc ?
+~ mots importants en turc | l'addition en turc
+= « Merhaba » bonjour, « teşekkürler » merci, « lütfen » s'il vous plaît, « hesap lütfen » l'addition s'il vous plaît et « Tuvalet nerede? » où sont les toilettes ?
+> -
+# Tipp
+
+3463 Que faire à Potsdam ?
+~ que voir à Potsdam | visiter Potsdam | château de Sanssouci
+= Le château et le parc de Sanssouci, le quartier hollandais, le château de Cecilienhof, le musée Barberini et le parc du cinéma de Babelsberg.
+> Préparer Potsdam | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Potsdam
+
+3465 Que faire à Lübeck ?
+~ que voir à Lübeck | visiter Lübeck | voyage à Lübeck
+= La porte Holstentor et la vieille ville sur son île, le massepain de Niederegger, le musée de la Hanse et la plage de Travemünde.
+> Préparer Lübeck | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Lübeck
+
+3479 Comment visiter le château de Neuschwanstein ?
+~ château de Neuschwanstein | que voir dans l'Allgäu | château de conte en Bavière
+= Il est près de Füssen dans l'Allgäu, réservez les billets en ligne avant. Tout près : la gorge de Breitachklamm et le mont Nebelhorn à Oberstdorf.
+> Réserver les billets du château | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Allgäu

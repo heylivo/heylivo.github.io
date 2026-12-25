@@ -129,3 +129,27 @@
 = Accordatevi per iscritto su quanto ed entro quando, aiutano anche piccole rate. Un breve messaggio con la data basta come prova.
 > Chiedere i soldi prestati | i14
 # Tipp
+
+2689 Come insegno ai bambini a usare i soldi?
+~ insegnare i soldi ai bambini | paghetta per imparare a risparmiare | mio figlio spende tutto
+= Paghetta fissa lo stesso giorno, il bambino decide da solo e può sbagliare. Aiutano tre barattoli: spendere, risparmiare, regalare.
+> Dare la paghetta | d7
+# Tipp
+
+2690 Come risparmio per le vacanze?
+~ risparmiare per le vacanze | fondo vacanze | mettere da parte per un viaggio
+= Dividi il prezzo per i mesi che mancano e imposta un bonifico automatico subito dopo lo stipendio. 1.200 euro in dieci mesi sono 120 euro al mese.
+> Mettere da parte per le vacanze | m1
+# Tipp
+
+2691 Che cos'è la regola 50-30-20?
+~ dividere lo stipendio | regola del bilancio
+= 50 per cento del netto per casa e necessità, 30 per cento per i desideri, 20 per cento per risparmiare. Se l'affitto è caro, adatta i numeri.
+> Controllare il bilancio del mese | m1
+# Tipp
+
+2692 Quali spese dell'anno si dimenticano spesso?
+~ spese annuali | spese dimenticate | pagamenti una volta all'anno
+= Assicurazioni, bollo auto, conguagli, regali, revisione e spese scolastiche. Sommale e metti da parte ogni mese un dodicesimo.
+> Mettere da parte per le spese annuali | m1
+# Tipp

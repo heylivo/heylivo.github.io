@@ -291,3 +291,183 @@
 = Two tops, a spare pair of trousers, underwear for one extra day, nightwear, toothbrush, charger, ID, medicines and a light rain jacket. It all fits in a backpack.
 > Pack the bag | l1
 # Tipp
+
+2496 What can I do in Stuttgart?
+~ Stuttgart sights | visit Stuttgart | trip to Stuttgart
+= The Mercedes-Benz Museum, the Porsche Museum, the Wilhelma zoo and the Schlossplatz square.
+> Plan Stuttgart | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Stuttgart
+
+2497 What can I do in Bremen?
+~ Bremen sights | visit Bremen | trip to Bremen
+= The town hall and the Roland statue, the Town Musicians, the Schnoor quarter and Böttcherstraße.
+> Plan Bremen | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Bremen
+
+2498 What can I do in Hanover?
+~ Hanover sights | visit Hanover | trip to Hanover
+= The Herrenhausen Gardens, the New Town Hall with its dome, the Maschsee lake and the zoo.
+> Plan Hanover | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Hannover
+
+2499 What can I do in Düsseldorf?
+~ Düsseldorf sights | visit Düsseldorf | trip to Düsseldorf
+= The old town and the Rhine promenade, Königsallee, the Rhine Tower and the Media Harbour.
+> Plan Düsseldorf | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Düsseldorf
+
+2500 What can I do in Florence?
+~ Florence sights | visit Florence | trip to Florence
+= The cathedral with its dome, the Uffizi, the Ponte Vecchio bridge and Michelangelo's David in the Accademia. Book tickets beforehand.
+> Plan Florence | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Florenz
+
+2501 What can I do in Milan?
+~ Milan sights | visit Milan | trip to Milan
+= The cathedral with its roof terrace, the Galleria Vittorio Emanuele II, La Scala and Leonardo's “Last Supper”. For that you need a ticket long in advance.
+> Plan Milan | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Mailand
+
+2502 What can I do in Stockholm?
+~ Stockholm sights | visit Stockholm | trip to Stockholm
+= The old town Gamla Stan, the Vasa Museum, the open-air museum Skansen and a boat trip to the archipelago.
+> Plan Stockholm | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Stockholm
+
+2503 What can I do in Dublin?
+~ Dublin sights | visit Dublin | trip to Dublin
+= Trinity College with the Book of Kells, the Guinness Storehouse, Temple Bar and Dublin Castle.
+> Plan Dublin | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Dublin
+
+2504 What can I do in Edinburgh?
+~ Edinburgh sights | visit Edinburgh | trip to Edinburgh
+= Edinburgh Castle, the Royal Mile, the hill Arthur's Seat with a view over the city and the big festivals in August.
+> Plan Edinburgh | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Edinburgh
+
+2505 What can I do in Brussels?
+~ Brussels sights | visit Brussels | trip to Brussels
+= The Grand-Place, the Atomium, Manneken Pis and of course waffles and chocolate.
+> Plan Brussels | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Brüssel
+
+2506 What can I do in Warsaw or Krakow?
+~ Krakow sights | visit Warsaw | trip to Poland
+= In Krakow the market square and Wawel Castle, in Warsaw the rebuilt old town and the Palace of Culture. You pay in złoty.
+> Plan the Poland trip | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Krakau
+
+2507 What can I do on Rhodes?
+~ Rhodes sights | visit Rhodes | holiday on Rhodes
+= The old town of the knights, the acropolis of Lindos and the Valley of the Butterflies.
+> Plan Rhodes | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Rhodos
+
+2508 What can I do on Corfu?
+~ Corfu sights | visit Corfu | holiday on Corfu
+= Corfu's old town, Empress Sisi's Achilleion palace and the bays of Paleokastritsa.
+> Plan Corfu | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Korfu
+
+2509 What can I do on Majorca?
+~ Majorca sights | visit Mallorca | holiday on Majorca
+= Palma's cathedral, the Tramuntana mountains, the villages of Valldemossa and Sóller and the Drach caves near Porto Cristo.
+> Plan a Majorca trip | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Mallorca
+
+2510 What can I do in Dubai?
+~ Dubai sights | visit Dubai | trip to Dubai
+= The Burj Khalifa, the Dubai Mall with its fountains, the old markets on the Creek and a desert tour. Summer is very hot, November to March is better.
+> Plan Dubai | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Dubai
+
+2511 Which are the most beautiful Christmas markets?
+~ best Christmas markets | Christmas market trip | when do Christmas markets open
+= Well known are Nuremberg, Dresden, Cologne, Strasbourg and Vienna. Many open in late November and end just before Christmas.
+> Visit a Christmas market | y11-28
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsmarkt
+
+2512 Where can I go hiking in Germany?
+~ hiking in Germany | hiking trails Germany | best walks in Germany
+= In the Harz, the Black Forest, the Allgäu and Saxon Switzerland. Well-known long trails are the Rheinsteig and the Rennsteig.
+> Plan the hike | i7
+# Tipp
+
+2513 Which theme parks are there in Germany?
+~ theme parks Germany | amusement park Germany | Europa-Park
+= The biggest is Europa-Park in Rust. Phantasialand in Brühl, Heide Park in Soltau and Legoland in Günzburg are popular too.
+> Plan the theme park | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Europa-Park
+
+2514 What is there to see in the Black Forest?
+~ Black Forest sights | visit the Black Forest | trip to the Black Forest
+= The Triberg waterfalls, Lake Titisee, the Feldberg mountain and the open-air museum Vogtsbauernhof.
+> Plan the Black Forest | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Schwarzwald
+
+2515 What is there to see at Lake Constance?
+~ Lake Constance sights | visit Lake Constance | Mainau island
+= The flower island of Mainau, the old town of Lindau, Meersburg and the lake dwellings in Unteruhldingen.
+> Plan Lake Constance | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Bodensee
+
+2516 How do I get a cheap hotel?
+~ cheap hotel | find a hotel deal | book a hotel cheaper
+= Compare prices on two sites and then ask the hotel directly, that's often the same price or with breakfast. Sunday to Thursday is cheaper in holiday places.
+> Book the hotel | i7
+# Tipp
+
+2517 How much do I tip abroad?
+~ tip abroad | how much tip in the USA | tipping in Italy or Spain
+= In the USA 18 to 20 percent is usual. In southern Europe you round up or give 5 to 10 percent. In Japan you give none.
+> -
+# Tipp
+
+2518 How do people greet each other in Greece?
+~ important words in Greek | cheers in Greek
+= “Yassou” is hello to one person, “Yassas” to several or politely. “Efcharistó” is thanks, “parakaló” please and “Yámas” cheers.
+> -
+# Tipp
+
+2519 Which words do I need in Spanish?
+~ important words in Spanish
+= “Hola” hello, “gracias” thanks, “por favor” please, “la cuenta, por favor” the bill please and “¿Dónde está el baño?” where is the toilet?
+> -
+# Tipp
+
+2520 Which words do I need in Italian?
+~ important words in Italian
+= “Buongiorno” good day, “grazie” thanks, “per favore” please, “il conto, per favore” the bill please and “Dov'è il bagno?” where is the toilet?
+> -
+# Tipp
+
+2521 Which words do I need in French?
+~ important words in French | the bill please in French
+= “Bonjour” good day, “merci” thanks, “s'il vous plaît” please, “l'addition, s'il vous plaît” the bill please and “Où sont les toilettes ?” where is the toilet?
+> -
+# Tipp
+
+2522 Which words do I need in Turkish?
+~ important words in Turkish | the bill please in Turkish
+= “Merhaba” hello, “teşekkürler” thanks, “lütfen” please, “hesap lütfen” the bill please and “Tuvalet nerede?” where is the toilet?
+> -
+# Tipp
+
+3463 What can I do in Potsdam?
+~ Potsdam sights | visit Potsdam | Sanssouci palace
+= Visit Sanssouci palace and park, the Dutch Quarter, Cecilienhof palace, the Barberini Museum and the Babelsberg film park.
+> Plan Potsdam | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Potsdam
+
+3465 What can I do in Lübeck?
+~ Lübeck sights | visit Lübeck | trip to Lübeck
+= See the Holstentor gate and the old town island, eat marzipan at Niederegger, visit the Hansa Museum and go to the beach in Travemünde.
+> Plan Lübeck | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Lübeck
+
+3479 How do I visit Neuschwanstein Castle?
+~ Neuschwanstein Castle | what to do in the Allgäu | fairytale castle in Bavaria
+= The castle is near Füssen in the Allgäu, book tickets online beforehand. Close by are the Breitachklamm gorge and the Nebelhorn mountain in Oberstdorf.
+> Book the castle tickets | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Allgäu

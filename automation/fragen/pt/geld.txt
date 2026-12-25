@@ -135,3 +135,27 @@
 = Combinem por escrito quanto e até quando, pequenas prestações também ajudam. Uma mensagem curta com data chega como prova.
 > Pedir o dinheiro de volta | i14
 # Tipp
+
+2689 Como ensino as crianças a lidar com dinheiro?
+~ ensinar crianças sobre dinheiro | semanada para aprender a poupar | o meu filho gasta tudo
+= Semanada certa no mesmo dia, a criança decide sozinha e pode errar. Ajudam três frascos: gastar, poupar, oferecer.
+> Dar a semanada | d7
+# Tipp
+
+2690 Como poupo para as férias?
+~ poupar para as férias | fundo para férias | pôr dinheiro de lado para uma viagem
+= Divida o preço pelos meses que faltam e crie uma transferência automática logo a seguir ao ordenado. 1.200 euros em dez meses são 120 euros por mês.
+> Pôr de lado para as férias | m1
+# Tipp
+
+2691 O que é a regra 50-30-20?
+~ dividir o ordenado | regra do orçamento
+= 50 por cento do líquido para casa e necessidades, 30 por cento para desejos, 20 por cento para poupar. Se a renda for cara, adapte os números.
+> Rever o orçamento do mês | m1
+# Tipp
+
+2692 Que despesas do ano se esquecem muitas vezes?
+~ despesas anuais | despesas esquecidas | contas uma vez por ano
+= Seguros, IUC, IMI, prendas, inspeção do carro e material escolar. Some tudo e ponha de lado todos os meses um doze avos.
+> Pôr de lado para despesas anuais | m1
+# Tipp

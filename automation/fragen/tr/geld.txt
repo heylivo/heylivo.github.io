@@ -135,3 +135,27 @@
 = Ne kadar ve ne zamana kadar olduğunu yazılı konuşun, küçük taksit de olur. Tarihli kısa bir mesaj kanıt olarak yeter.
 > Borcu geri iste | i14
 # Tipp
+
+2689 Çocuklara para kullanmayı nasıl öğretirim?
+~ çocuğa parayı öğretmek | harçlıkla birikim öğretmek | çocuğum bütün parasını harcıyor
+= Aynı gün sabit harçlık ver, çocuk kendisi karar versin ve hata yapabilsin. Üç kavanoz yardımcı olur: harcamak, biriktirmek, hediye etmek.
+> Harçlık ver | d7
+# Tipp
+
+2690 Tatil için nasıl para biriktiririm?
+~ tatil için para biriktirmek | tatil parası ayırmak | gezi için kenara para
+= Fiyatı geziye kadar olan aylara böl ve maaştan hemen sonra otomatik ödeme kur. On ayda 1.200 euro, ayda 120 euro eder.
+> Tatil parasını ayır | m1
+# Tipp
+
+2691 50-30-20 kuralı nedir?
+~ maaşı bölmek | bütçe kuralı
+= Net maaşın yüzde 50'si ev ve ihtiyaçlara, yüzde 30'u isteklere, yüzde 20'si birikime. Kira yüksekse sayıları uyarla.
+> Aylık bütçeye bak | m1
+# Tipp
+
+2692 Yılda hangi masraflar sık unutulur?
+~ yıllık masraflar | unutulan giderler | yılda bir gelen faturalar
+= Sigortalar, araç vergisi, emlak vergisi, hediyeler, araç muayenesi ve okul masrafı. Topla ve her ay on ikide birini ayır.
+> Yıllık masraflar için para ayır | m1
+# Tipp
