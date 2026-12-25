@@ -1095,3 +1095,141 @@
 = De bescherming van je persoonlijke gegevens. In de EU mag je elk bedrijf vragen wat het over je bewaart en het laten wissen. Het moet binnen een maand antwoorden.
 > Antwoord van het bedrijf nakijken | m1
 # Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung
+
+3920 Wat is een firewall?
+~ firewall | heb ik een firewall nodig | firewall uitzetten
+= Bescherming die ongewenste verbindingen van internet tegenhoudt. Windows, Mac en router hebben hem al, laat hem gewoon aan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Firewall
+
+3922 Wat is wifi?
+~ 5 GHz of 2,4 GHz | draadloos netwerk
+= Het radionetwerk van je router thuis dat apparaten zonder kabel online brengt. 5 GHz is sneller, 2,4 GHz komt verder. Neem altijd een lang wachtwoord.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wireless_Local_Area_Network
+
+3923 Wat is een server?
+~ server down | server reageert niet
+= Een computer die dag en nacht gegevens klaarhoudt voor anderen, zoals websites of mail. ‘Server down’ betekent dat hij uitgevallen is, dan helpt alleen wachten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Server
+
+3924 Wat is open source?
+~ open source | vrije software | voorbeelden van open source
+= Programma's waarvan iedereen de code mag bekijken, gebruiken en verbeteren. Voorbeelden zijn Firefox, LibreOffice en Linux, meestal gratis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Open_Source
+
+3925 Wat is Linux?
+~ Linux Mint of Ubuntu | Linux op een oude laptop
+= Een vrij besturingssysteem zoals Windows, maar gratis en licht. Met Linux Mint of Ubuntu loopt een oude laptop vaak weer goed. Probeer het eerst vanaf een usb-stick.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Linux
+
+3926 Wat doet een processor?
+~ processor | wat is een CPU | welke processor heb ik nodig
+= Het rekenhart van computer en telefoon dat alle opdrachten uitvoert. Voor kantoor en internet is een middenklasser genoeg, voor games telt ook de videokaart.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozessor
+
+3927 Hoeveel RAM heb ik nodig?
+~ hoeveel RAM | 8 of 16 GB RAM | meer geheugen voor de laptop
+= Voor internet en kantoor is 8 gigabyte genoeg, 16 is beter. RAM is het kortetermijngeheugen: wat open is, staat daar. Foto's en bestanden staan op de schijf.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+3928 Wat is HDMI?
+~ laptop op tv aansluiten met kabel | geen beeld via HDMI
+= Een kabel die beeld en geluid samen doorgeeft, bijvoorbeeld van laptop naar tv. Geen beeld? Kies op de tv met ‘Source’ de juiste ingang.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/High_Definition_Multimedia_Interface
+
+3930 Loont een 4K-tv?
+~ 4K-tv | 4K of Full HD | zie je verschil met 4K
+= Vanaf zo'n 50 inch of als je dichtbij zit wel, je ziet meer details. 4K heeft vier keer zoveel beeldpunten als Full HD. Voor kleine tv's is Full HD genoeg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/4K_(Bildauflösung)
+
+3931 Wat is virtual reality?
+~ virtual reality | VR-bril | verschil tussen VR en AR
+= Met een bril sta je midden in een computerwereld. Bij AR zie je de echte wereld met beelden erbij. Word je misselijk, neem dan meteen pauze.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtuelle_Realität
+
+3932 Wat is een blockchain?
+~ blockchain | wat is een NFT | blockchain simpel uitgelegd
+= Een digitale lijst die op veel computers tegelijk staat en daardoor moeilijk te vervalsen is. Bitcoin werkt ermee. NFT's zijn eigendomsbewijzen daarin, veel ervan zijn bijna niets meer waard.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blockchain
+
+3933 Wat is Matter?
+~ Matter smart home | standaard voor smart home | welke slimme lampen werken samen
+= Een gezamenlijke standaard voor het slimme huis. Lampen en stekkers met het Matter-logo werken met Apple, Google, Amazon en Samsung.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matter_(Standard)
+
+3934 Wat is een e-reader?
+~ e-reader | Kindle of tablet | apparaat voor e-books
+= Een licht apparaat voor digitale boeken. Het scherm lijkt op papier, spiegelt niet in de zon en de accu gaat weken mee. Met sommige leen je e-books van de bibliotheek.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E-Book-Reader
+
+3935 Wat is machine learning?
+~ machine learning | hoe leert een computer | zelflerende computer
+= Een computer leert van veel voorbeelden in plaats van vaste regels. Na duizenden kattenfoto's herkent hij nieuwe katten. Zo werken spamfilters en vertalers.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maschinelles_Lernen
+
+3936 Hoe werkt een touchscreen?
+~ touchscreen | touchscreen reageert niet | touchscreen met handschoenen
+= Je vinger geleidt stroom en verandert een fijn elektrisch veld op het glas, het apparaat meet de plek. Daarom werkt het niet met gewone handschoenen. Reageert het niet, maak schoon en start opnieuw.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+3937 Hoe werkt een accu?
+~ lithiumaccu | laden tussen 20 en 80 procent
+= Bij het laden gaan lithiumdeeltjes naar één kant, bij gebruik terug. Na een tijd lukt dat slechter. Het zachtst is tussen 20 en 80 procent en zonder hitte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator
+
+3938 Hoe werkt een inductiekookplaat?
+~ inductiekookplaat | pan voor inductie | inductie of keramisch
+= Een magneetveld verhit direct de bodem van de pan. Dat is snel en spaart stroom. De pan moet magnetisch zijn: blijft een magneet aan de bodem hangen, dan past hij.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Induktionskochfeld
+
+3939 Hoe werkt een thermoskan?
+~ thermoskan | thee lang warm houden | thermosfles
+= Tussen twee wanden zit bijna geen lucht, dus gaat er weinig warmte verloren. Spoel hem eerst om met heet water, dan blijft de thee langer warm.
+> Thermoskan vullen | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Isolierkanne
+
+3940 Hoe werkt een camera?
+~ diafragma sluitertijd ISO | leren fotograferen
+= Licht valt door de lens op een sensor die er een foto van maakt. Diafragma, sluitertijd en ISO bepalen hoe licht hij wordt. Begin met de automatische stand.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Digitalkamera
+
+3941 Hoe werkt een 3D-printer?
+~ 3D-printer | 3D-printen | waar kan ik 3D-printen
+= Hij bouwt iets op uit dunne laagjes, meestal gesmolten plastic. Modellen download je gratis. Zonder eigen printer kan het vaak bij de bibliotheek of een repaircafé.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/3D-Druck
+
+3942 Hoe werkt een lift?
+~ vast in de lift | lift staat stil
+= Een motor trekt de cabine aan een kabel, een tegengewicht helpt mee. Zit je vast, druk lang op de noodknop en wacht rustig. Klim er nooit zelf uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aufzugsanlage
+
+3943 Wie heeft klittenband uitgevonden?
+~ klittenband | uitvinder van klittenband | klittenband plakt niet meer
+= De Zwitser George de Mestral. Klitten in de vacht van zijn hond brachten hem op het idee: haakjes die in lusjes grijpen. Plakt het slecht, kam dan de pluisjes eruit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klettverschluss
+
+3944 Hoe werkt een benzinemotor?
+~ benzinemotor | verschil tussen benzine en diesel | hoe werkt een automotor
+= Een mengsel van benzine en lucht wordt in de cilinder ontstoken en duwt een zuiger omlaag. Zo draaien de wielen. Een diesel ontsteekt zonder bougie, door druk en hitte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ottomotor

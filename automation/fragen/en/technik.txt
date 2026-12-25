@@ -1095,3 +1095,141 @@
 = The protection of your personal details. In the EU and UK you may ask any company what it stores about you and demand deletion. It must answer within a month.
 > Check the company's answer | m1
 # Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung
+
+3920 What is a firewall?
+~ firewall | do I need a firewall | turn off the firewall
+= Protection that blocks unwanted connections from the internet. Windows, Mac and router already have one, just leave it on.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Firewall
+
+3922 What is wifi?
+~ 5 GHz or 2.4 GHz | wireless network explained
+= Your router's radio network at home that gets devices online without a cable. 5 GHz is faster, 2.4 GHz reaches further. Always use a long password.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wireless_Local_Area_Network
+
+3923 What is a server?
+~ server down meaning | server not responding
+= A computer that keeps data ready for others round the clock, such as websites or email. “Server down” means it has failed, then you can only wait.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Server
+
+3924 What is open source?
+~ open source | free software | examples of open source
+= Programs whose blueprint anyone may view, use and improve. Examples are Firefox, LibreOffice and Linux, usually free of charge.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Open_Source
+
+3925 What is Linux?
+~ Linux Mint or Ubuntu | Linux on an old laptop
+= A free operating system like Windows that needs little power. With Linux Mint or Ubuntu an old laptop often runs well again. Try it from a USB stick first.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Linux
+
+3926 What does a processor do?
+~ processor | CPU explained | which processor do I need
+= It's the calculating heart of computer and phone and carries out all commands. For office and internet a mid-range model is enough, for games the graphics card matters too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozessor
+
+3927 How much RAM do I need?
+~ how much RAM | 8 or 16 GB RAM | more memory for the laptop
+= 8 gigabytes are enough for internet and office, 16 are better. RAM is short-term memory: whatever is open sits there. Photos and files are on the hard drive.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+3928 What is HDMI?
+~ connect laptop to TV by cable | no picture through HDMI
+= A cable that carries picture and sound together, for example from laptop to TV. If there's no picture, choose the right input on the TV with “Source”.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/High_Definition_Multimedia_Interface
+
+3930 Is a 4K TV worth it?
+~ 4K TV | 4K or Full HD | does 4K make sense
+= From about 50 inches or if you sit close, yes, you see more detail. 4K has four times as many pixels as Full HD. For small sets Full HD is enough.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/4K_(Bildauflösung)
+
+3931 What is virtual reality?
+~ virtual reality | VR headset | difference between VR and AR
+= With a headset you stand in the middle of a computer world. With AR you see the real world with added pictures. If you feel sick, take a break at once.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtuelle_Realität
+
+3932 What is a blockchain?
+~ blockchain | what is an NFT | blockchain explained simply
+= A digital list stored on many computers at once and so hard to fake. Bitcoin runs on it. NFTs are ownership certificates in it, many are hardly worth anything today.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blockchain
+
+3933 What is Matter?
+~ Matter smart home | smart home standard | which smart lamps work together
+= A shared standard for the smart home. Lamps and plugs with the Matter logo work with Apple, Google, Amazon and Samsung.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matter_(Standard)
+
+3934 What is an e-reader?
+~ e-reader | Kindle or tablet | device for e-books
+= A light device for digital books. The display looks like paper, doesn't glare in the sun and the battery lasts weeks. With some you can borrow e-books from the library.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E-Book-Reader
+
+3935 What is machine learning?
+~ machine learning | how does a computer learn | machine learning explained simply
+= A computer learns from many examples instead of fixed rules. Show it thousands of cat pictures and later it recognises new cats. Spam filters and translators work this way.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maschinelles_Lernen
+
+3936 How does a touchscreen work?
+~ touchscreen | touchscreen not responding | touchscreen with gloves
+= Your finger conducts electricity and changes a fine electric field on the glass, the device measures the spot. That's why normal gloves don't work. If it doesn't react, clean it and restart.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+3937 How does a rechargeable battery work?
+~ rechargeable battery | lithium battery explained | charge gently 20 to 80 per cent
+= When charging, lithium particles move to one side, when used they move back. Over time that works less well. Gentle is between 20 and 80 per cent and without heat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator
+
+3938 How does an induction hob work?
+~ induction hob | pan for induction | induction or ceramic
+= A magnetic field heats the pan base directly, not the plate. That's quick and saves power. The pan must be magnetic: if a magnet sticks to the base, it fits.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Induktionskochfeld
+
+3939 How does a thermos flask work?
+~ thermos flask | keep tea hot for long | vacuum flask
+= There's almost no air between two walls, so hardly any heat is lost. Rinse it with hot water first, then the tea stays hot longer.
+> Fill the flask | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Isolierkanne
+
+3940 How does a camera work?
+~ how a camera works | aperture shutter ISO | learn to take photos
+= Light falls through the lens onto a sensor that turns it into a picture. Aperture, exposure time and ISO decide how bright it gets. Start with automatic mode.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Digitalkamera
+
+3941 How does a 3D printer work?
+~ 3D printer | 3D printing | where can I print in 3D
+= It builds a part from thin layers, usually melted plastic. You can download models for free. Without your own device the library or a repair café often prints.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/3D-Druck
+
+3942 How does a lift work?
+~ how a lift works | stuck in the lift | elevator
+= A motor pulls the cabin on a rope and a counterweight helps. If you're stuck, press the emergency button for a while and wait calmly. Never climb out yourself.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aufzugsanlage
+
+3943 Who invented Velcro?
+~ Velcro | hook and loop fastener | Velcro no longer sticks
+= The Swiss George de Mestral. Burrs in his dog's fur gave him the idea: small hooks grip loops. If it holds badly, comb the fluff out.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klettverschluss
+
+3944 How does a petrol engine work?
+~ petrol engine | difference between petrol and diesel | how a car engine works
+= A mix of petrol and air is lit in the cylinder and pushes a piston down. That turns the wheels. A diesel fires without a spark plug, just through pressure and heat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ottomotor

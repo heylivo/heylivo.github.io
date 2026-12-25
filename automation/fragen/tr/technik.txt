@@ -1095,3 +1095,141 @@
 = Kişisel bilgilerinin korunmasıdır. Her firmaya senin hakkında ne sakladığını sorabilir ve silinmesini isteyebilirsin. Türkiye'de en geç 30 günde cevap vermelidir.
 > Firmanın cevabına bak | m1
 # Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung
+
+3920 Güvenlik duvarı nedir?
+~ güvenlik duvarı | firewall | güvenlik duvarı gerekli mi
+= İnternetten istenmeyen bağlantıları engelleyen korumadır. Windows, Mac ve modemde zaten vardır, açık bırak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Firewall
+
+3922 Wifi nedir?
+~ 5 GHz mi 2,4 GHz mi | kablosuz ağ
+= Modeminin evdeki radyo ağıdır, cihazlar kablosuz internete girer. 5 GHz daha hızlıdır, 2,4 GHz daha uzağa gider. Hep uzun şifre kullan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wireless_Local_Area_Network
+
+3923 Sunucu nedir?
+~ server çöktü | sunucu yanıt vermiyor
+= Web siteleri veya e-postalar gibi verileri gece gündüz başkaları için hazır tutan bilgisayardır. “Sunucu çöktü” arızalı demektir, sadece beklenir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Server
+
+3924 Açık kaynak nedir?
+~ açık kaynak | özgür yazılım | açık kaynak örnekleri
+= Kodunu herkesin görüp kullanabildiği ve geliştirebildiği programlardır. Örnekler: Firefox, LibreOffice ve Linux, genelde bedavadır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Open_Source
+
+3925 Linux nedir?
+~ Linux Mint mi Ubuntu mu | eski laptopta Linux
+= Windows gibi bir işletim sistemidir ama bedava ve hafiftir. Linux Mint veya Ubuntu ile eski laptop çoğu zaman yine iyi çalışır. Önce USB bellekten dene.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Linux
+
+3926 İşlemci ne yapar?
+~ işlemci | CPU nedir | hangi işlemci gerekir
+= Bilgisayar ve telefonun hesap yapan kalbidir, bütün komutları yürütür. Ofis ve internet için orta sınıf yeter, oyunlarda ekran kartı da önemlidir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozessor
+
+3927 Ne kadar RAM gerekir?
+~ ne kadar RAM | 8 mi 16 GB RAM mi | laptopa bellek eklemek
+= İnternet ve ofis için 8 gigabayt yeter, 16 daha iyidir. RAM kısa süreli bellektir: açık olanlar oradadır. Fotoğraf ve dosyalar disktedir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+3928 HDMI nedir?
+~ laptopu kabloyla televizyona bağlamak | HDMI görüntü yok
+= Görüntü ve sesi birlikte taşıyan kablodur, örneğin laptoptan televizyona. Görüntü yoksa televizyonda “Source” ile doğru girişi seç.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/High_Definition_Multimedia_Interface
+
+3930 4K televizyon almaya değer mi?
+~ 4K televizyon | 4K mı Full HD mi | 4K farkı görülür mü
+= Yaklaşık 50 inçten itibaren veya yakın oturuyorsan evet, daha çok ayrıntı görürsün. 4K, Full HD'nin dört katı piksele sahiptir. Küçük ekrana Full HD yeter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/4K_(Bildauflösung)
+
+3931 Sanal gerçeklik nedir?
+~ sanal gerçeklik | VR gözlük | VR ile AR farkı
+= Gözlükle bilgisayar dünyasının ortasında durursun. AR'da gerçek dünyayı eklenmiş resimlerle görürsün. Miden bulanırsa hemen ara ver.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtuelle_Realität
+
+3932 Blockchain nedir?
+~ blockchain | NFT nedir | blok zinciri
+= Aynı anda birçok bilgisayarda duran, bu yüzden sahtesi zor yapılan dijital listedir. Bitcoin bununla çalışır. NFT'ler içindeki mülkiyet belgeleridir, birçoğu bugün neredeyse değersizdir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blockchain
+
+3933 Matter nedir?
+~ Matter akıllı ev | akıllı ev standardı | hangi akıllı lambalar uyumlu
+= Akıllı ev için ortak standarttır. Matter işaretli lamba ve prizler Apple, Google, Amazon ve Samsung ile çalışır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matter_(Standard)
+
+3934 E-kitap okuyucu nedir?
+~ e-kitap okuyucu | Kindle mı tablet mi | dijital kitap cihazı
+= Dijital kitaplar için hafif cihazdır. Ekranı kağıt gibidir, güneşte parlamaz ve pili haftalarca gider. Geceleri okumak için ışığı kısılabilir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E-Book-Reader
+
+3935 Makine öğrenmesi nedir?
+~ makine öğrenmesi | machine learning | bilgisayar nasıl öğrenir
+= Bilgisayar sabit kurallar yerine çok sayıda örnekten öğrenir. Binlerce kedi resminden sonra yeni kedileri tanır. Spam filtreleri ve çeviriciler böyle çalışır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maschinelles_Lernen
+
+3936 Dokunmatik ekran nasıl çalışır?
+~ dokunmatik ekran | dokunmatik ekran çalışmıyor | eldivenle dokunmatik ekran
+= Parmağın elektrik iletir ve camdaki ince elektrik alanını değiştirir, cihaz yeri ölçer. Bu yüzden normal eldivenle olmaz. Tepki vermezse sil ve yeniden başlat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+3937 Şarjlı pil nasıl çalışır?
+~ şarjlı pil | lityum pil | yüzde 20 ile 80 arası şarj
+= Şarjda lityum parçacıkları bir tarafa gider, kullanınca geri döner. Zamanla bu zorlaşır. En iyisi yüzde 20 ile 80 arası ve sıcaktan uzak tutmaktır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator
+
+3938 İndüksiyonlu ocak nasıl çalışır?
+~ indüksiyonlu ocak | indüksiyon tenceresi | indüksiyon mu seramik mi
+= Manyetik alan doğrudan tencerenin tabanını ısıtır. Hızlıdır ve elektrik tasarrufu yapar. Tencere manyetik olmalı: mıknatıs tabana yapışırsa uyar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Induktionskochfeld
+
+3939 Termos nasıl çalışır?
+~ termos | çayı uzun süre sıcak tutmak | termos matara
+= İki duvar arasında neredeyse hava yoktur, bu yüzden az ısı kaçar. Önce sıcak suyla çalkala, çay daha uzun sıcak kalır.
+> Termosu doldur | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Isolierkanne
+
+3940 Fotoğraf makinesi nasıl çalışır?
+~ fotoğraf makinesi | diyafram enstantane ISO | fotoğraf çekmeyi öğrenmek
+= Işık mercekten sensöre düşer ve resme çevrilir. Diyafram, süre ve ISO ne kadar aydınlık olacağını belirler. Otomatikle başla.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Digitalkamera
+
+3941 3D yazıcı nasıl çalışır?
+~ 3D yazıcı | üç boyutlu yazıcı | nerede 3D baskı yaptırabilirim
+= Parçayı ince katmanlarla kurar, genelde erimiş plastikten. Modeller internetten bedava iner. Kendi cihazın yoksa bir atölye veya baskı servisi basar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/3D-Druck
+
+3942 Asansör nasıl çalışır?
+~ asansör çalışması | asansörde kaldım | asansör durdu
+= Motor kabini halatla çeker, karşı ağırlık yardım eder. İçeride kalırsan acil düğmesine uzun bas ve sakin bekle. Asla kendin çıkma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aufzugsanlage
+
+3943 Cırt cırtı kim icat etti?
+~ cırt cırt | cırt cırt bandı | cırt cırt tutmuyor
+= İsviçreli George de Mestral. Köpeğinin tüyündeki pıtraklar fikir verdi: küçük kancalar halkalara tutunur. Kötü tutuyorsa tüyleri tarakla çıkar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klettverschluss
+
+3944 Benzinli motor nasıl çalışır?
+~ benzinli motor | benzin ile dizel farkı | araba motoru çalışması
+= Benzin ve hava karışımı silindirde ateşlenir ve pistonu iter. Bu tekerlekleri döndürür. Dizel bujisiz, sadece basınç ve ısıyla ateşlenir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ottomotor

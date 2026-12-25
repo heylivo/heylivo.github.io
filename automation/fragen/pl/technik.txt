@@ -1095,3 +1095,141 @@
 = Ochrona twoich danych osobowych. W UE możesz zapytać każdą firmę, co o tobie trzyma, i żądać usunięcia. Musi odpowiedzieć w miesiąc.
 > Sprawdzić odpowiedź firmy | m1
 # Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung
+
+3920 Co to jest firewall?
+~ firewall | zapora sieciowa | czy potrzebuję zapory
+= Ochrona, która blokuje niechciane połączenia z internetu. Windows, Mac i router już ją mają, po prostu zostaw włączoną.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Firewall
+
+3922 Co to jest wifi?
+~ 5 GHz czy 2,4 GHz | sieć bezprzewodowa
+= Sieć radiowa twojego routera, która łączy urządzenia bez kabla. 5 GHz jest szybsze, 2,4 GHz sięga dalej. Używaj zawsze długiego hasła.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wireless_Local_Area_Network
+
+3923 Co to jest serwer?
+~ serwer nie działa | serwer nie odpowiada
+= Komputer, który dzień i noc trzyma dane dla innych, na przykład strony lub maile. Gdy „serwer leży”, ma awarię i można tylko czekać.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Server
+
+3924 Co to jest open source?
+~ open source | wolne oprogramowanie | przykłady open source
+= Programy, których kod każdy może oglądać, używać i poprawiać. Przykłady to Firefox, LibreOffice i Linux, zwykle za darmo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Open_Source
+
+3925 Co to jest Linux?
+~ Linux Mint czy Ubuntu | Linux na starym laptopie
+= Wolny system operacyjny jak Windows, ale darmowy i lekki. Z Linux Mint lub Ubuntu stary laptop często znów działa dobrze. Najpierw wypróbuj z pendrive'a.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Linux
+
+3926 Co robi procesor?
+~ procesor | co to jest CPU | jaki procesor wybrać
+= To liczące serce komputera i telefonu, wykonuje wszystkie polecenia. Do biura i internetu wystarczy średnia klasa, do gier liczy się też karta graficzna.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozessor
+
+3927 Ile RAM potrzebuję?
+~ ile RAM | 8 czy 16 GB RAM | więcej pamięci w laptopie
+= Do internetu i biura wystarczy 8 gigabajtów, lepiej 16. RAM to pamięć krótka: jest w niej to, co otwarte. Zdjęcia i pliki są na dysku.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+3928 Co to jest HDMI?
+~ podłączyć laptop do telewizora kablem | brak obrazu przez HDMI
+= Kabel, który przenosi razem obraz i dźwięk, na przykład z laptopa do telewizora. Gdy nie ma obrazu, wybierz w telewizorze właściwe wejście przez „Source”.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/High_Definition_Multimedia_Interface
+
+3930 Czy opłaca się telewizor 4K?
+~ telewizor 4K | 4K czy Full HD | czy widać różnicę 4K
+= Od około 50 cali albo gdy siedzisz blisko, tak, widać więcej szczegółów. 4K ma cztery razy więcej punktów niż Full HD. Do małych wystarczy Full HD.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/4K_(Bildauflösung)
+
+3931 Co to jest wirtualna rzeczywistość?
+~ wirtualna rzeczywistość | gogle VR | różnica między VR a AR
+= W goglach stoisz w środku komputerowego świata. Przy AR widzisz prawdziwy świat z dodanymi obrazami. Gdy robi ci się niedobrze, od razu zrób przerwę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtuelle_Realität
+
+3932 Co to jest blockchain?
+~ blockchain | co to jest NFT | blockchain prosto wyjaśniony
+= Cyfrowa lista na wielu komputerach naraz, dlatego trudno ją sfałszować. Działa na niej Bitcoin. NFT to w niej dowody własności, wiele z nich jest dziś prawie nic niewarte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blockchain
+
+3933 Co to jest Matter?
+~ Matter smart home | standard inteligentny dom | które inteligentne lampy działają razem
+= Wspólny standard inteligentnego domu. Lampy i gniazdka ze znakiem Matter działają z Apple, Google, Amazon i Samsung.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matter_(Standard)
+
+3934 Co to jest czytnik e-booków?
+~ czytnik e-booków | Kindle czy tablet | urządzenie do e-książek
+= Lekkie urządzenie do książek cyfrowych. Ekran wygląda jak papier, nie razi w słońcu, a bateria trzyma tygodniami. Na niektórych czytasz e-booki z biblioteki.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E-Book-Reader
+
+3935 Co to jest uczenie maszynowe?
+~ uczenie maszynowe | machine learning | jak uczy się komputer
+= Komputer uczy się z wielu przykładów zamiast stałych reguł. Po tysiącach zdjęć kotów rozpozna nowe koty. Tak działają filtry spamu i tłumacze.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maschinelles_Lernen
+
+3936 Jak działa ekran dotykowy?
+~ ekran dotykowy | ekran dotykowy nie reaguje | ekran dotykowy w rękawiczkach
+= Palec przewodzi prąd i zmienia delikatne pole elektryczne na szkle, urządzenie mierzy miejsce. Dlatego w zwykłych rękawiczkach nie działa. Gdy nie reaguje, wyczyść i uruchom ponownie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+3937 Jak działa akumulator?
+~ akumulator działanie | bateria litowa | ładować między 20 a 80 procent
+= Przy ładowaniu cząstki litu idą na jedną stronę, przy używaniu wracają. Z czasem idzie to gorzej. Najłagodniej między 20 a 80 procent i bez ciepła.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator
+
+3938 Jak działa płyta indukcyjna?
+~ płyta indukcyjna | garnki na indukcję | indukcja czy ceramiczna
+= Pole magnetyczne grzeje od razu dno garnka. To szybkie i oszczędza prąd. Garnek musi być magnetyczny: jeśli magnes trzyma się dna, pasuje.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Induktionskochfeld
+
+3939 Jak działa termos?
+~ długo gorąca herbata | kubek termiczny
+= Między dwiema ściankami prawie nie ma powietrza, więc ucieka mało ciepła. Najpierw przepłucz go gorącą wodą, wtedy herbata dłużej jest gorąca.
+> Napełnić termos | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Isolierkanne
+
+3940 Jak działa aparat fotograficzny?
+~ aparat fotograficzny | przysłona czas ISO | nauczyć się fotografować
+= Światło pada przez obiektyw na czujnik, który robi z niego obraz. Przysłona, czas i ISO decydują o jasności. Zacznij od trybu automatycznego.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Digitalkamera
+
+3941 Jak działa drukarka 3D?
+~ drukarka 3D | druk 3D | gdzie wydrukować w 3D
+= Buduje przedmiot z cienkich warstw, zwykle ze stopionego plastiku. Modele pobierzesz za darmo. Bez własnej drukarki często pomaga biblioteka lub fablab.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/3D-Druck
+
+3942 Jak działa winda?
+~ utknąłem w windzie | winda stoi
+= Silnik ciągnie kabinę na linie, pomaga przeciwwaga. Gdy utkniesz, długo naciskaj przycisk alarmowy i spokojnie czekaj. Nigdy nie wychodź bez pomocy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aufzugsanlage
+
+3943 Kto wynalazł rzep?
+~ rzep | zapięcie na rzep | rzep już nie trzyma
+= Szwajcar George de Mestral. Rzepy w sierści jego psa podsunęły mu pomysł: małe haczyki chwytają pętelki. Gdy słabo trzyma, wyczesz kłaczki grzebieniem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klettverschluss
+
+3944 Jak działa silnik benzynowy?
+~ silnik benzynowy | różnica między benzyną a dieslem | jak działa silnik samochodu
+= Mieszanka benzyny i powietrza zapala się w cylindrze i pcha tłok w dół. To obraca koła. Diesel zapala się bez świecy, od ciśnienia i ciepła.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ottomotor

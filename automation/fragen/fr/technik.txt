@@ -1095,3 +1095,141 @@
 = La protection de vos informations personnelles. Dans l'UE, vous pouvez demander à toute entreprise ce qu'elle garde sur vous et exiger l'effacement. Elle doit répondre en un mois.
 > Vérifier la réponse de l'entreprise | m1
 # Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung
+
+3920 Qu'est-ce qu'un pare-feu ?
+~ pare-feu | firewall | faut-il un pare-feu
+= Une protection qui bloque les connexions non voulues d'internet. Windows, Mac et la box en ont déjà une, laissez-la simplement activée.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Firewall
+
+3922 Qu'est-ce que le wifi ?
+~ c'est quoi le wifi | 5 GHz ou 2,4 GHz | réseau sans fil
+= Le réseau radio de votre box qui connecte les appareils sans câble. 5 GHz est plus rapide, 2,4 GHz porte plus loin. Prenez toujours un long mot de passe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wireless_Local_Area_Network
+
+3923 Qu'est-ce qu'un serveur informatique ?
+~ serveur informatique | serveur en panne | le serveur ne répond pas
+= Un ordinateur qui garde des données prêtes jour et nuit pour d'autres, comme des sites ou des mails. S'il est en panne, il faut juste attendre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Server
+
+3924 Qu'est-ce que l'open source ?
+~ open source | logiciel libre | exemples open source
+= Des programmes dont chacun peut voir, utiliser et améliorer le code. Exemples : Firefox, LibreOffice et Linux, le plus souvent gratuits.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Open_Source
+
+3925 Qu'est-ce que Linux ?
+~ c'est quoi Linux | Linux Mint ou Ubuntu | Linux sur un vieux portable
+= Un système d'exploitation libre comme Windows, mais gratuit et léger. Avec Linux Mint ou Ubuntu, un vieux portable remarche souvent bien. Essayez d'abord depuis une clé USB.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Linux
+
+3926 À quoi sert un processeur ?
+~ processeur | c'est quoi le CPU | quel processeur choisir
+= C'est le cœur de calcul de l'ordinateur et du téléphone. Pour le bureau et internet, un modèle moyen suffit, pour les jeux la carte graphique compte aussi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozessor
+
+3927 Combien de RAM me faut-il ?
+~ combien de RAM | 8 ou 16 Go de RAM | plus de mémoire pour le portable
+= Pour internet et le bureau, 8 gigaoctets suffisent, 16 c'est mieux. La RAM est la mémoire courte : ce qui est ouvert s'y trouve. Photos et fichiers sont sur le disque.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+3928 Qu'est-ce que le HDMI ?
+~ c'est quoi le HDMI | brancher le portable à la télé par câble | pas d'image en HDMI
+= Un câble qui transporte image et son ensemble, par exemple du portable à la télé. Sans image, choisissez la bonne entrée sur la télé avec « Source ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/High_Definition_Multimedia_Interface
+
+3930 Une télé 4K vaut-elle le coup ?
+~ télé 4K | 4K ou Full HD | voit-on la différence 4K
+= Dès 50 pouces environ ou si vous êtes près, oui, il y a plus de détails. La 4K a quatre fois plus de pixels que le Full HD. Pour une petite télé, le Full HD suffit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/4K_(Bildauflösung)
+
+3931 Qu'est-ce que la réalité virtuelle ?
+~ réalité virtuelle | casque VR | différence entre VR et AR
+= Avec un casque, vous êtes au milieu d'un monde d'ordinateur. En AR, vous voyez le vrai monde avec des images ajoutées. Si vous avez la nausée, faites tout de suite une pause.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtuelle_Realität
+
+3932 Qu'est-ce qu'une blockchain ?
+~ blockchain | c'est quoi un NFT | chaîne de blocs
+= Une liste numérique présente sur beaucoup d'ordinateurs à la fois, donc difficile à falsifier. Bitcoin l'utilise. Les NFT y sont des titres de propriété, beaucoup ne valent presque plus rien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blockchain
+
+3933 Qu'est-ce que Matter ?
+~ Matter maison connectée | standard smart home | quelles lampes connectées vont ensemble
+= Un standard commun pour la maison connectée. Les lampes et prises avec le logo Matter marchent avec Apple, Google, Amazon et Samsung.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matter_(Standard)
+
+3934 Qu'est-ce qu'une liseuse ?
+~ liseuse | Kindle ou tablette | appareil pour livres numériques
+= Un appareil léger pour livres numériques. L'écran ressemble à du papier, n'éblouit pas au soleil et la batterie tient des semaines. Avec certaines, on emprunte à la bibliothèque.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E-Book-Reader
+
+3935 Qu'est-ce que l'apprentissage automatique ?
+~ apprentissage automatique | machine learning | comment un ordinateur apprend
+= Un ordinateur apprend avec beaucoup d'exemples au lieu de règles fixes. Après des milliers de photos de chats, il reconnaît de nouveaux chats. Filtres anti-spam et traducteurs font ainsi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maschinelles_Lernen
+
+3936 Comment marche un écran tactile ?
+~ écran tactile | écran tactile ne répond pas | écran tactile avec des gants
+= Votre doigt conduit le courant et change un champ électrique sur le verre, l'appareil mesure l'endroit. D'où l'échec avec des gants normaux. S'il ne réagit pas, nettoyez et redémarrez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+3937 Comment marche une batterie ?
+~ batterie rechargeable | batterie au lithium | charger entre 20 et 80 pour cent
+= En charge, des particules de lithium vont d'un côté, à l'usage elles reviennent. Avec le temps, cela marche moins bien. Ménagez-la : entre 20 et 80 pour cent et sans chaleur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator
+
+3938 Comment marche une plaque à induction ?
+~ plaque à induction | casserole pour induction | induction ou vitrocéramique
+= Un champ magnétique chauffe directement le fond de la casserole. C'est rapide et économe. Elle doit être magnétique : si un aimant colle dessous, elle convient.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Induktionskochfeld
+
+3939 Comment marche une bouteille thermos ?
+~ thermos | garder le thé chaud | bouteille isotherme
+= Entre deux parois il n'y a presque pas d'air, donc peu de chaleur se perd. Rincez-la d'abord à l'eau chaude, le thé reste chaud plus longtemps.
+> Remplir le thermos | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Isolierkanne
+
+3940 Comment marche un appareil photo ?
+~ appareil photo fonctionnement | ouverture vitesse ISO | apprendre la photo
+= La lumière passe par l'objectif sur un capteur qui en fait une image. Ouverture, temps de pose et ISO règlent la luminosité. Commencez en automatique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Digitalkamera
+
+3941 Comment marche une imprimante 3D ?
+~ imprimante 3D | impression 3D | où imprimer en 3D
+= Elle construit une pièce en fines couches, souvent en plastique fondu. Des modèles gratuits se trouvent en ligne. Sans appareil, une médiathèque ou un fablab imprime souvent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/3D-Druck
+
+3942 Comment marche un ascenseur ?
+~ ascenseur fonctionnement | bloqué dans l'ascenseur | ascenseur en panne
+= Un moteur tire la cabine par un câble, un contrepoids l'aide. Si vous êtes bloqué, appuyez longtemps sur l'appel d'urgence et attendez au calme. Ne sortez jamais seul.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aufzugsanlage
+
+3943 Qui a inventé le velcro ?
+~ velcro | bande velcro | le velcro ne tient plus
+= Le Suisse George de Mestral. Des fruits de bardane dans le poil de son chien lui ont donné l'idée : de petits crochets dans des boucles. S'il tient mal, retirez les peluches au peigne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klettverschluss
+
+3944 Comment marche un moteur à essence ?
+~ moteur à essence | différence essence et diesel | moteur de voiture fonctionnement
+= Un mélange d'essence et d'air s'enflamme dans le cylindre et pousse un piston. Cela fait tourner les roues. Un diesel s'enflamme sans bougie, par pression et chaleur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ottomotor

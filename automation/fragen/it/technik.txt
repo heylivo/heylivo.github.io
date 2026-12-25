@@ -1095,3 +1095,141 @@
 = La tutela dei tuoi dati personali. Nell'UE puoi chiedere a ogni azienda che cosa conserva su di te e farlo cancellare. Deve rispondere entro un mese.
 > Controllare la risposta dell'azienda | m1
 # Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung
+
+3920 Che cos'è un firewall?
+~ firewall | mi serve un firewall | spegnere il firewall
+= Una protezione che blocca le connessioni non volute da internet. Windows, Mac e router ce l'hanno già, lasciala accesa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Firewall
+
+3922 Che cos'è il wifi?
+~ 5 GHz o 2,4 GHz | rete senza fili
+= La rete radio del tuo router che collega i dispositivi senza cavo. 5 GHz è più veloce, 2,4 GHz arriva più lontano. Usa sempre una password lunga.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wireless_Local_Area_Network
+
+3923 Che cos'è un server?
+~ server giù | il server non risponde
+= Un computer che tiene pronti dati per altri giorno e notte, come siti o mail. «Server giù» vuol dire che è guasto: si può solo aspettare.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Server
+
+3924 Che cos'è l'open source?
+~ open source | software libero | esempi open source
+= Programmi di cui tutti possono vedere, usare e migliorare il codice. Esempi: Firefox, LibreOffice e Linux, di solito gratis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Open_Source
+
+3925 Che cos'è Linux?
+~ Linux Mint o Ubuntu | Linux su un vecchio portatile
+= Un sistema operativo libero come Windows, ma gratis e leggero. Con Linux Mint o Ubuntu un vecchio portatile spesso va di nuovo bene. Provalo prima da chiavetta USB.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Linux
+
+3926 Che cosa fa un processore?
+~ processore | che cos'è la CPU | quale processore mi serve
+= È il cuore che calcola in computer e telefono ed esegue i comandi. Per ufficio e internet basta uno di fascia media, per i giochi conta anche la scheda grafica.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozessor
+
+3927 Quanta RAM mi serve?
+~ quanta RAM | 8 o 16 GB di RAM | più memoria per il portatile
+= Per internet e ufficio bastano 8 giga, meglio 16. La RAM è la memoria breve: lì sta ciò che è aperto. Foto e file sono sul disco.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+3928 Che cos'è l'HDMI?
+~ collegare il portatile alla TV con cavo | nessuna immagine HDMI
+= Un cavo che porta immagine e suono insieme, per esempio dal portatile alla TV. Se non c'è immagine, scegli sulla TV l'ingresso giusto con «Source».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/High_Definition_Multimedia_Interface
+
+3930 Conviene una TV 4K?
+~ TV 4K | 4K o Full HD | si vede la differenza 4K
+= Da circa 50 pollici o se siedi vicino sì, vedi più dettagli. Il 4K ha quattro volte i pixel del Full HD. Per TV piccole basta il Full HD.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/4K_(Bildauflösung)
+
+3931 Che cos'è la realtà virtuale?
+~ realtà virtuale | visore VR | differenza tra VR e AR
+= Con un visore sei dentro un mondo creato dal computer. Con l'AR vedi il mondo vero con immagini aggiunte. Se ti viene nausea, fai subito una pausa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtuelle_Realität
+
+3932 Che cos'è una blockchain?
+~ blockchain | che cos'è un NFT | blockchain spiegata semplice
+= Una lista digitale che sta su molti computer insieme e quindi è difficile da falsificare. Bitcoin ci gira sopra. Gli NFT sono titoli di proprietà, molti oggi non valgono quasi nulla.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blockchain
+
+3933 Che cos'è Matter?
+~ Matter casa intelligente | standard smart home | quali lampade smart vanno insieme
+= Uno standard comune per la casa intelligente. Lampade e prese con il logo Matter vanno con Apple, Google, Amazon e Samsung.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matter_(Standard)
+
+3934 Che cos'è un e-reader?
+~ e-reader | Kindle o tablet | lettore di ebook
+= Un apparecchio leggero per libri digitali. Lo schermo sembra carta, non abbaglia al sole e la batteria dura settimane. Con alcuni prendi ebook in prestito in biblioteca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E-Book-Reader
+
+3935 Che cos'è l'apprendimento automatico?
+~ apprendimento automatico | machine learning | come impara un computer
+= Un computer impara da tanti esempi invece che da regole fisse. Dopo migliaia di foto di gatti riconosce gatti nuovi. Così lavorano filtri antispam e traduttori.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maschinelles_Lernen
+
+3936 Come funziona un touchscreen?
+~ touchscreen | touchscreen non risponde | touchscreen con i guanti
+= Il dito conduce corrente e cambia un sottile campo elettrico sul vetro, l'apparecchio misura il punto. Per questo con guanti normali non va. Se non reagisce, pulisci e riavvia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+3937 Come funziona una batteria ricaricabile?
+~ batteria ricaricabile | batteria al litio | caricare tra 20 e 80 per cento
+= In carica il litio va da un lato, in uso torna indietro. Col tempo funziona peggio. La cura migliore: tra 20 e 80 per cento e senza calore.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator
+
+3938 Come funziona un piano a induzione?
+~ piano a induzione | pentole per induzione | induzione o vetroceramica
+= Un campo magnetico scalda direttamente il fondo della pentola. È veloce e risparmia corrente. La pentola deve essere magnetica: se una calamita si attacca, va bene.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Induktionskochfeld
+
+3939 Come funziona un thermos?
+~ tenere caldo il tè | borraccia termica
+= Tra due pareti non c'è quasi aria, così si perde poco calore. Sciacqualo prima con acqua calda e il tè resta caldo più a lungo.
+> Riempire il thermos | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Isolierkanne
+
+3940 Come funziona una macchina fotografica?
+~ macchina fotografica | diaframma tempo ISO | imparare a fotografare
+= La luce passa dalla lente a un sensore che la trasforma in immagine. Diaframma, tempo e ISO decidono la luminosità. Comincia in automatico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Digitalkamera
+
+3941 Come funziona una stampante 3D?
+~ stampante 3D | stampa 3D | dove stampare in 3D
+= Costruisce un pezzo a strati sottili, di solito di plastica fusa. I modelli si scaricano gratis. Senza una tua, spesso stampa la biblioteca o un fablab.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/3D-Druck
+
+3942 Come funziona un ascensore?
+~ bloccato in ascensore | ascensore fermo
+= Un motore tira la cabina con una fune e un contrappeso aiuta. Se resti bloccato, premi a lungo il tasto di emergenza e aspetta calmo. Non uscire mai da solo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aufzugsanlage
+
+3943 Chi ha inventato il velcro?
+~ velcro | chiusura a strappo | il velcro non tiene più
+= Lo svizzero George de Mestral. I semi di bardana nel pelo del suo cane gli diedero l'idea: piccoli ganci in asole. Se tiene male, togli i pelucchi con un pettine.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klettverschluss
+
+3944 Come funziona un motore a benzina?
+~ motore a benzina | differenza tra benzina e diesel | come funziona il motore dell'auto
+= Una miscela di benzina e aria si accende nel cilindro e spinge un pistone. Così girano le ruote. Il diesel si accende senza candela, solo con pressione e calore.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ottomotor

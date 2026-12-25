@@ -1095,3 +1095,141 @@
 = A proteção dos seus dados pessoais. Na UE pode perguntar a qualquer empresa o que guarda sobre si e pedir que apague. Tem de responder num mês.
 > Ver a resposta da empresa | m1
 # Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung
+
+3920 O que é uma firewall?
+~ firewall | preciso de uma firewall | desligar a firewall
+= Uma proteção que bloqueia ligações indesejadas da internet. Windows, Mac e router já a têm, deixe-a ligada.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Firewall
+
+3922 O que é o wifi?
+~ 5 GHz ou 2,4 GHz | rede sem fios
+= A rede de rádio do seu router que liga aparelhos sem cabo. 5 GHz é mais rápido, 2,4 GHz chega mais longe. Use sempre uma palavra-passe longa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wireless_Local_Area_Network
+
+3923 O que é um servidor?
+~ servidor em baixo | o servidor não responde
+= Um computador que tem dados prontos para outros dia e noite, como sites ou e-mails. «Servidor em baixo» é que falhou: só resta esperar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Server
+
+3924 O que é open source?
+~ open source | código aberto | software livre
+= Programas cujo código todos podem ver, usar e melhorar. Exemplos: Firefox, LibreOffice e Linux, quase sempre grátis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Open_Source
+
+3925 O que é o Linux?
+~ Linux Mint ou Ubuntu | Linux num portátil antigo
+= Um sistema operativo livre como o Windows, mas grátis e leve. Com Linux Mint ou Ubuntu um portátil antigo costuma andar bem. Experimente antes numa pen USB.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Linux
+
+3926 O que faz um processador?
+~ processador | o que é a CPU | que processador preciso
+= É o coração que calcula no computador e no telemóvel e executa as ordens. Para escritório e internet chega um médio, para jogos conta também a placa gráfica.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozessor
+
+3927 Quanta RAM preciso?
+~ quanta RAM | 8 ou 16 GB de RAM | mais memória para o portátil
+= Para internet e escritório chegam 8 gigabytes, melhor 16. A RAM é a memória curta: lá está o que tem aberto. Fotos e ficheiros estão no disco.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+3928 O que é HDMI?
+~ ligar portátil à televisão com cabo | sem imagem por HDMI
+= Um cabo que leva imagem e som juntos, por exemplo do portátil para a televisão. Se não houver imagem, escolha na televisão a entrada certa em «Source».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/High_Definition_Multimedia_Interface
+
+3930 Vale a pena uma televisão 4K?
+~ televisão 4K | 4K ou Full HD | nota-se o 4K
+= A partir de umas 50 polegadas ou se estiver perto, sim, vê mais pormenor. 4K tem quatro vezes mais pontos que Full HD. Para televisões pequenas chega Full HD.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/4K_(Bildauflösung)
+
+3931 O que é a realidade virtual?
+~ realidade virtual | óculos VR | diferença entre VR e AR
+= Com uns óculos está dentro de um mundo de computador. Com AR vê o mundo real com imagens juntas. Se ficar enjoado, faça logo uma pausa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Virtuelle_Realität
+
+3932 O que é uma blockchain?
+~ blockchain | o que é um NFT | cadeia de blocos
+= Uma lista digital que está em muitos computadores ao mesmo tempo e por isso é difícil de falsificar. A Bitcoin usa-a. Os NFT são títulos de propriedade nela, muitos já quase não valem nada.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blockchain
+
+3933 O que é o Matter?
+~ Matter casa inteligente | norma smart home | que lâmpadas inteligentes funcionam juntas
+= Uma norma comum para a casa inteligente. Lâmpadas e tomadas com o símbolo Matter funcionam com Apple, Google, Amazon e Samsung.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matter_(Standard)
+
+3934 O que é um leitor de e-books?
+~ leitor de e-books | Kindle ou tablet | aparelho para livros digitais
+= Um aparelho leve para livros digitais. O ecrã parece papel, não encandeia ao sol e a bateria dura semanas. Em alguns pode ler livros emprestados pela biblioteca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E-Book-Reader
+
+3935 O que é a aprendizagem automática?
+~ aprendizagem automática | machine learning | como aprende um computador
+= Um computador aprende com muitos exemplos em vez de regras fixas. Depois de milhares de fotos de gatos reconhece gatos novos. Assim trabalham filtros de spam e tradutores.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maschinelles_Lernen
+
+3936 Como funciona um ecrã tátil?
+~ ecrã tátil | ecrã tátil não responde | ecrã tátil com luvas
+= O dedo conduz eletricidade e muda um campo elétrico fino no vidro, o aparelho mede o ponto. Por isso não dá com luvas normais. Se não reagir, limpe e reinicie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+3937 Como funciona uma bateria recarregável?
+~ bateria recarregável | bateria de lítio | carregar entre 20 e 80 por cento
+= Ao carregar, partículas de lítio vão para um lado, ao usar voltam. Com o tempo corre pior. O mais suave: entre 20 e 80 por cento e sem calor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator
+
+3938 Como funciona uma placa de indução?
+~ placa de indução | panela para indução | indução ou vitrocerâmica
+= Um campo magnético aquece diretamente o fundo da panela. É rápido e poupa luz. A panela tem de ser magnética: se um íman pegar no fundo, serve.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Induktionskochfeld
+
+3939 Como funciona um termo?
+~ como funciona uma garrafa térmica | manter o chá quente | garrafa termos
+= Entre duas paredes quase não há ar e perde-se pouco calor. Passe-o antes por água quente e o chá fica quente mais tempo.
+> Encher o termo | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Isolierkanne
+
+3940 Como funciona uma máquina fotográfica?
+~ máquina fotográfica | abertura velocidade ISO | aprender a fotografar
+= A luz passa pela lente para um sensor que a transforma em imagem. Abertura, tempo e ISO decidem a luminosidade. Comece no automático.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Digitalkamera
+
+3941 Como funciona uma impressora 3D?
+~ impressora 3D | impressão 3D | onde imprimir em 3D
+= Constrói uma peça em camadas finas, quase sempre de plástico derretido. Há modelos grátis na internet. Sem aparelho próprio, muitas vezes imprime um fablab.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/3D-Druck
+
+3942 Como funciona um elevador?
+~ preso no elevador | elevador parado
+= Um motor puxa a cabina por um cabo e um contrapeso ajuda. Se ficar preso, prima muito tempo o botão de emergência e espere com calma. Nunca saia sozinho.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aufzugsanlage
+
+3943 Quem inventou o velcro?
+~ velcro | fecho de velcro | o velcro já não cola
+= O suíço George de Mestral. Carrapichos no pelo do cão deram-lhe a ideia: ganchinhos que agarram laços. Se colar mal, tire o cotão com um pente.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klettverschluss
+
+3944 Como funciona um motor a gasolina?
+~ motor a gasolina | diferença entre gasolina e gasóleo | como funciona o motor do carro
+= Uma mistura de gasolina e ar arde no cilindro e empurra um pistão. Isso faz rodar as rodas. O diesel acende sem vela, só com pressão e calor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ottomotor

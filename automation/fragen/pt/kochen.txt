@@ -2715,3 +2715,309 @@
 = Muitos legumes, fruta, integral e leguminosas, com frutos secos e bom azeite. Pouco açúcar, sal, enchidos e pratos prontos. Beba água e coma devagar. Não tem de ser perfeito todos os dias.
 > Comprar fruta e legumes | d7
 # Tipp
+
+2178 Como faço ratatouille?
+~ receita de ratatouille | preparar ratatouille | ratatouille passo a passo
+= Corte em cubos beringela, curgete, pimento e cebola e salteie um a seguir ao outro em azeite. Junte tomate, alho e tomilho e estufe devagar 25 minutos.
+> Comprar legumes | i2
+# Tipp
+
+2179 Como faço Maultaschen?
+~ receita de Maultaschen | preparar Maultaschen | Maultaschen passo a passo
+= Estenda massa de esparguete fresca, barre com carne picada, espinafres, pão demolhado e ovo, dobre e marque pedaços. Deixe dez minutos em caldo quente. As sobras, às fatias na frigideira.
+> Cozinhar Maultaschen | i7
+# Tipp
+
+2181 Como faço bolinhas de pão cozidas?
+~ receita de bolinhas de pão cozidas | preparar bolinhas de pão cozidas | bolinhas de pão cozidas passo a passo
+= Demolhe seis pães duros às fatias em 250 ml de leite morno, junte dois ovos, cebola, salsa e sal. Forme bolas e deixe-as 20 minutos em água que não ferva.
+> Cozinhar as bolinhas de pão | i7
+# Tipp
+
+2182 Como faço porco assado com courato estaladiço?
+~ receita de porco assado | preparar porco assado com courato estaladiço | porco assado passo a passo
+= Golpeie o courato em cruz e salgue bem. A 160 graus, hora e meia por quilo; no fim, grelhador ou 230 graus até o courato estalar.
+> Comprar o assado | i3
+# Tipp
+
+2183 Como faço entrecosto no forno?
+~ receita de entrecosto no forno | preparar entrecosto no forno | entrecosto no forno passo a passo
+= Tire a pele fina de trás, tempere, embrulhe em alumínio e asse a 150 graus duas horas e meia. Abra, pincele com molho e aloure 20 minutos a 200 graus.
+> Marinar o entrecosto | i1
+# Tipp
+
+2184 Como faço tirinhas de carne com natas?
+~ receita de tirinhas de carne com natas | preparar tirinhas de carne com natas | tirinhas de carne com natas passo a passo
+= Salteie as tiras de carne aos poucos e retire-as. Salteie cebola e cogumelos, ferva com caldo e natas e junte a carne no fim.
+> -
+# Tipp
+
+2185 Como faço rolinhos de couve?
+~ receita de rolinhos de couve | preparar rolinhos de couve | rolinhos de couve passo a passo
+= Coza um pouco a couve e solte as folhas. Recheie com carne picada, ovo, cebola e pão demolhado, enrole, aloure e estufe em caldo 45 minutos.
+> Cozinhar rolinhos de couve | i7
+# Tipp
+
+2186 Como faço pimentos recheados?
+~ receita de pimentos recheados | preparar pimentos recheados | pimentos recheados passo a passo
+= Esvazie os pimentos e recheie com carne picada, arroz meio cozido, cebola e especiarias. Em molho de tomate, cerca de 50 minutos no forno a 180 graus.
+> Comprar pimentos | i2
+# Tipp
+
+2187 Como faço massa gratinada?
+~ receita de massa no forno | preparar massa gratinada | massa no forno passo a passo
+= Coza a massa um pouco rija, ponha na travessa com legumes ou fiambre e uma mistura de natas e dois ovos. Queijo por cima e 25 minutos a 200 graus.
+> -
+# Tipp
+
+2190 Como faço sopa de ervilhas?
+~ receita de sopa de ervilhas | preparar sopa de ervilhas | sopa de ervilhas passo a passo
+= Com ervilhas secas partidas: uma hora com legumes e toucinho. Rápido com congeladas: dez minutos em caldo, triture e junte um pouco de natas.
+> -
+# Tipp
+
+2191 Como faço sopa de tomate?
+~ receita de sopa de tomate | preparar sopa de tomate | sopa de tomate passo a passo
+= Refogue cebola e alho, junte um quilo de tomate e algum caldo e coza 20 minutos. Triture e tempere com uma pitada de açúcar, sal e natas.
+> -
+# Tipp
+
+2192 Como faço gaspacho?
+~ receita de gaspacho | preparar gaspacho | gaspacho passo a passo
+= Triture tomate maduro, pepino, pimento, alho e algum pão branco com azeite e vinagre. Tempere de sal e leve ao frio pelo menos duas horas.
+> -
+# Tipp
+
+2193 Como faço minestrone?
+~ receita de sopa minestrone | preparar minestrone | sopa minestrone passo a passo
+= Salteie cebola, cenoura e aipo, junte curgete, feijão, tomate e caldo. Após 20 minutos, massinhas. Sirva com parmesão.
+> -
+# Tipp
+
+2194 Como faço sopa de peixe?
+~ receita de sopa de peixe | preparar sopa de peixe | sopa de peixe passo a passo
+= Refogue cebola, funcho e alho, coza 15 minutos com tomate, vinho branco e caldo de peixe. O peixe só cinco minutos no fim, sem ferver.
+> -
+# Tipp
+
+2195 Como faço douradinhos de peixe?
+~ receita de douradinhos | preparar douradinhos de peixe | douradinhos passo a passo
+= Corte filete firme em tiras, passe por farinha, ovo e pão ralado e frite dois a três minutos de cada lado. No forno: 15 minutos a 200 graus.
+> -
+# Tipp
+
+2196 Como faço camarões na frigideira?
+~ camarões na frigideira | fritar gambas | quando estão prontos os camarões
+= Descongele, seque bem e frite em lume forte um a dois minutos de cada lado. Cor-de-rosa e já não transparentes, estão prontos. O alho só no fim.
+> -
+# Tipp
+
+2197 Como faço batatas assadas com queijo fresco?
+~ receita de batatas assadas com pele | preparar batatas assadas com queijo fresco | batatas assadas com pele passo a passo
+= Lave batatas grandes, pique-as e asse cerca de uma hora a 200 graus. Misture queijo fresco cremoso com cebolinho, sal e pimenta.
+> -
+# Tipp
+
+2198 Como faço rösti?
+~ receita de rösti suíço | preparar rösti | rösti suíço passo a passo
+= Rale grosso batatas cozidas na véspera, salgue e espalme em manteiga. Dez minutos de cada lado em lume médio, vire com um prato.
+> -
+# Tipp
+
+2199 Como faço nhoques?
+~ receita de gnocchi | preparar nhoques | gnocchi passo a passo
+= Coza um quilo de batatas farinhentas, esmague-as quentes e amasse pouco com 250 g de farinha, um ovo e sal. Faça rolos, corte e coza até virem ao de cima.
+> -
+# Tipp
+
+2200 Como faço massa fresca?
+~ receita de massa fresca | preparar massa fresca | massa fresca passo a passo
+= Por pessoa, 100 g de farinha e um ovo: amasse dez minutos e deixe repousar 30. Estenda fino, corte em tiras e coza dois a três minutos.
+> -
+# Tipp
+
+2201 Como faço esparguete aglio e olio?
+~ receita de aglio e olio | preparar esparguete aglio e olio | aglio e olio passo a passo
+= Deixe alho e malagueta largar sabor devagar em bastante azeite, sem escurecer. Junte o esparguete com um pouco da água, envolva e ponha salsa.
+> -
+# Tipp
+
+2202 Como faço massa com salmão?
+~ receita de massa com salmão | preparar massa com salmão | massa com salmão passo a passo
+= Refogue cebola, ferva 200 ml de natas com um pouco de limão e deixe lá cubos de salmão três a quatro minutos. Junte massa e aneto.
+> -
+# Tipp
+
+2203 Como faço molho de queijo?
+~ receita de molho de queijo | preparar molho de queijo | molho de queijo passo a passo
+= Toste pouco manteiga e farinha, junte leite e coza cinco minutos. Fora do lume, junte queijo ralado aos poucos e não faz grumos.
+> -
+# Tipp
+
+2204 Como faço molho de cogumelos?
+~ receita de molho de cogumelos | preparar molho de cogumelos | molho de cogumelos passo a passo
+= Salteie os cogumelos em lume muito forte até a água desaparecer, depois a cebola. Junte caldo e natas, reduza e termine com salsa e sal.
+> -
+# Tipp
+
+2205 Como faço molho de pimenta?
+~ receita de molho de pimenta | preparar molho de pimenta | molho de pimenta passo a passo
+= Na gordura da carne refogue uma chalota, junte pimenta esmagada, um pouco de caldo e reduza com natas.
+> -
+# Tipp
+
+2206 Como faço molho holandês?
+~ receita de molho holandês | preparar molho holandês | molho holandês passo a passo
+= Bata três gemas com algum vinho branco em banho-maria, junte devagar 200 g de manteiga derretida e limão. Se talhar, ajuda uma colher de água fria.
+> -
+# Tipp
+
+2207 Como faço molho de caril e ketchup?
+~ receita de molho de caril e ketchup | preparar molho de caril e ketchup | molho de caril e ketchup passo a passo
+= Refogue cebola, toste pouco o caril, junte ketchup, algum caldo, vinagre e açúcar e coza cinco minutos.
+> -
+# Tipp
+
+2208 Como faço uma marinada para grelhados?
+~ receita de marinada para grelhados | preparar uma marinada para grelhados | marinada para grelhados passo a passo
+= Quatro partes de óleo, uma de ácido como limão, mais alho, ervas e especiarias. A carne toda a noite no frigorífico, o peixe só 30 minutos. Salgue mesmo antes de grelhar.
+> Marinar a carne | i1
+# Tipp
+
+2209 Como faço óleo picante?
+~ receita de óleo de malagueta | preparar óleo picante | óleo de malagueta passo a passo
+= Aqueça devagar malaguetas ou ervas secas em óleo e deite numa garrafa limpa. Nada fresco lá dentro, nem alho: podem formar-se germes perigosos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Botulismus
+
+2210 Como faço pão naan?
+~ receita de pão na frigideira | preparar pão naan | pão na frigideira passo a passo
+= Amasse 250 g de farinha, 150 g de iogurte, uma colher de chá de fermento e sal, repouse 15 minutos. Estenda fino e faça em frigideira quente sem gordura dois minutos de cada lado.
+> -
+# Tipp
+
+2211 Como faço focaccia?
+~ receita de focaccia | preparar focaccia | focaccia passo a passo
+= Misture 500 g de farinha, 400 ml de água, fermento de padeiro e sal, levede duas horas. Em tabuleiro com azeite faça buracos com os dedos, azeite, sal, alecrim e 20 minutos a 220 graus.
+> -
+# Tipp
+
+2212 Como faço trança doce?
+~ receita de pão doce entrançado | preparar trança doce | pão doce entrançado passo a passo
+= Amasse 500 g de farinha, 250 ml de leite morno, fermento de padeiro, 80 g de açúcar, 80 g de manteiga e um ovo, uma hora a levedar. Entrance, pincele com ovo e 30 minutos a 180 graus.
+> Fazer a trança doce | i7
+# Tipp
+
+2213 Como faço bolas de Berlim?
+~ receita de bolas de Berlim | preparar bolas de Berlim | bolas de Berlim passo a passo
+= Forme bolas de massa doce levedada, deixe crescer e frite a 170 graus cerca de três minutos de cada lado. Recheie e polvilhe. Nunca deixe o óleo quente sozinho nem o apague com água.
+> -
+# Tipp
+
+2214 Como faço cheesecake sem forno?
+~ receita de cheesecake sem forno | preparar cheesecake sem forno | cheesecake sem forno passo a passo
+= Calque 200 g de bolachas com 100 g de manteiga. Misture queijo-creme, iogurte, açúcar e gelatina dissolvida, espalhe por cima e leve ao frio pelo menos quatro horas.
+> -
+# Tipp
+
+2215 Como faço torta de pão de ló enrolada?
+~ receita de torta enrolada | preparar torta de pão de ló enrolada | torta enrolada passo a passo
+= Bata bem quatro ovos com 120 g de açúcar e envolva com cuidado 120 g de farinha. Dez minutos a 200 graus, vire sobre um pano com açúcar e enrole quente.
+> -
+# Tipp
+
+2216 Como faço bolo de chocolate?
+~ receita de bolo de chocolate | preparar bolo de chocolate | bolo de chocolate passo a passo
+= Derreta 200 g de chocolate com 200 g de manteiga, junte quatro ovos, 200 g de açúcar e 100 g de farinha. Cerca de 25 minutos a 180 graus, pode ficar húmido dentro.
+> -
+# Tipp
+
+2217 Como faço bolo de limão?
+~ receita de bolo de limão | preparar bolo de limão | bolo de limão passo a passo
+= Massa com 250 g de manteiga, de açúcar e de farinha, quatro ovos, fermento e raspa de dois limões. 25 minutos a 180 graus no tabuleiro, depois sumo e glacé.
+> -
+# Tipp
+
+2218 Como faço bolo de cenoura?
+~ receita de bolo de cenoura | preparar bolo de cenoura | bolo de cenoura passo a passo
+= Misture 300 g de cenoura ralada, quatro ovos, 200 g de açúcar, 200 ml de óleo, 200 g de farinha, 200 g de nozes e fermento. Cerca de 50 minutos a 180 graus.
+> -
+# Tipp
+
+2219 Como faço pão de banana?
+~ receita de pão de banana | preparar pão de banana | pão de banana passo a passo
+= Esmague três bananas muito maduras, misture com 100 g de manteiga mole, 100 g de açúcar, dois ovos, 250 g de farinha e fermento. Cerca de 55 minutos a 175 graus.
+> -
+# Tipp
+
+2220 Como faço bolo com crocante de migalhas?
+~ receita de bolo streusel | preparar bolo com crocante de migalhas | bolo streusel passo a passo
+= Migalhas: esfarele com os dedos 300 g de farinha, 200 g de manteiga fria e 150 g de açúcar e leve ao frio. Sobre massa com fruta, 30 minutos a 180 graus.
+> -
+# Tipp
+
+2221 Como faço profiteroles?
+~ receita de profiteroles | preparar profiteroles | profiteroles passo a passo
+= Ferva 250 ml de água com 100 g de manteiga, junte 150 g de farinha até formar bola, depois quatro ovos um a um. 25 minutos a 200 graus sem abrir o forno.
+> -
+# Tipp
+
+2222 Como faço stollen de Natal?
+~ receita de stollen | preparar stollen de Natal | stollen passo a passo
+= Massa levedada rica em manteiga, passas, amêndoas e cidrão. Ao sair do forno pincele com manteiga, polvilhe muito açúcar e guarde embrulhado em sítio fresco pelo menos duas semanas.
+> Fazer o stollen | y11-20
+# Tipp
+
+2223 Como faço doce de frutos vermelhos?
+~ receita de doce de frutos vermelhos | preparar doce de frutos vermelhos | doce de frutos vermelhos passo a passo
+= Ferva 500 g de frutos vermelhos com sumo e açúcar, junte duas colheres de amido desfeitas em água fria e coza um pouco. Sirva frio com creme de baunilha.
+> -
+# Tipp
+
+2224 Como faço creme de baunilha?
+~ receita de molho de baunilha | preparar creme de baunilha | molho de baunilha passo a passo
+= Aqueça 500 ml de leite com açúcar e baunilha, desfaça três gemas e uma colher de amido em leite frio e junte. Levante fervura sempre a mexer. Com mais amido fica pudim.
+> -
+# Tipp
+
+2225 Como faço panna cotta?
+~ receita de panna cotta | preparar panna cotta | panna cotta passo a passo
+= Coza devagar 500 ml de natas com 50 g de açúcar e baunilha dez minutos, dissolva três folhas de gelatina demolhadas. Em copos, quatro horas no frio.
+> -
+# Tipp
+
+2226 Como faço crème brûlée?
+~ receita de crème brûlée | preparar crème brûlée | crème brûlée passo a passo
+= Misture cinco gemas, 80 g de açúcar e 500 ml de natas, coza em banho-maria uma hora a 120 graus. Frio, polvilhe açúcar e queime com maçarico ou grelhador forte.
+> -
+# Tipp
+
+2227 Como faço caramelo?
+~ receita de molho de caramelo | preparar caramelo | molho de caramelo passo a passo
+= Derreta açúcar em lume médio sem mexer até dourar e junte logo natas quentes, cuidado que salpica. Manteiga e uma pitada de sal. A panela limpa-se fervendo água lá dentro.
+> -
+# Tipp
+
+2228 Como faço gelado caseiro?
+~ receita de gelado | preparar gelado caseiro | gelado passo a passo
+= O mais fácil: triture bananas congeladas com frutos vermelhos. Ou misture 400 ml de natas batidas com uma lata de leite condensado e congele durante a noite.
+> -
+# Tipp
+
+2229 Como faço granola?
+~ receita de granola | preparar granola | granola passo a passo
+= Misture 300 g de flocos de aveia, 100 g de nozes, três colheres de óleo e três de mel e toste 25 minutos a 150 graus, mexendo uma vez. A fruta seca só depois.
+> Fazer granola | d14
+# Tipp
+
+2230 Como faço pudim de chia?
+~ receita de pudim de chia | preparar pudim de chia | pudim de chia passo a passo
+= Três colheres de sopa de chia em 250 ml de leite, mexa outra vez após dez minutos e deixe a noite no frio. Coma com fruta.
+> -
+# Tipp
+
+2231 Como faço salada de fruta?
+~ receita de salada de fruta | preparar salada de fruta | salada de fruta passo a passo
+= Corte fruta variada e misture logo com sumo de limão ou laranja, assim não escurece. A banana só no fim. Coma fresca.
+> -
+# Tipp
