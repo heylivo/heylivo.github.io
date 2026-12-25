@@ -525,3 +525,201 @@
 = Almanya'da birçok kişi sosisli patates salatası yer, kiliseye gider ya da şarkı söyler, sonra hediyeleri açar. Tek başına geçireceksen birini ara ya da şehrinde açık bir kutlama bul.
 > -
 # Tipp
+
+2746 Kardeşler kavga edince ne yaparım?
+~ kardeş kavgası | çocuklarım hep kavga ediyor | çocuklar dövüşüyor
+= Önce bekle, çoğunu kendileri çözer. Ses yükselir veya sertleşirse ayır, ikisi de kısaca anlatsın ve suçlu aramadan birlikte çözüm bulun.
+> -
+# Tipp
+
+2747 Anneme ne hediye alayım?
+~ anneye hediye | annem için hediye | anne hediye fikri
+= Zaman içeren bir şey: birlikte yemek, gezi, fotoğraf kitabı veya tiyatro akşamı. En sevdiği çiçekler ve elle yazılmış mektup da güzeldir.
+> Anneme hediye al | i7
+# Tipp
+
+2748 Babama ne hediye alayım?
+~ babaya hediye | babam için hediye | baba hediye fikri
+= İkiniz için bir etkinlik, hobisine uygun bir şey, iyi bir alet veya ikinizin çerçeveli fotoğrafı.
+> Babama hediye al | i7
+# Tipp
+
+2749 Büyükanne ve büyükbabama ne hediye alayım?
+~ babaanneye hediye | dedeye hediye | anneanneye hediye
+= Zaman ve anı: fotoğraflı takvim, dijital çerçeve, gezi veya torunların yaptığı bir resim.
+> Büyüklere hediye al | i7
+# Tipp
+
+2750 Sevgilime ne hediye alayım?
+~ sevgiliye hediye | kocama hediye | karıma hediye
+= Dinlediğini gösteren bir şey: laf arasında söylediği bir istek, birlikte bir hafta sonu veya mektup. İsteklerini yıl boyunca telefona yaz.
+> Hediye al | i7
+# Tipp
+
+2751 Bir çocuğa ne hediye alayım?
+~ çocuğa hediye | 5 yaş kız hediye | hediyelik oyuncak
+= Üç yaşa kadar: küp, resimli kitap, top. Üç ile altı: el işi, evcilik, yapboz. Altıdan sonra: kutu oyunu, deney seti, kitap. Önce anne babasına sor.
+> Çocuğa hediye al | i5
+# Tipp
+
+2752 Bir ergene ne hediye alayım?
+~ ergene hediye | 15 yaş erkek hediye | yeğenime hediye
+= Hediye çeki veya güzel paketlenmiş para, konser ya da sinema bileti, kulaklık veya hobisine uygun bir şey. En garantisi kısaca sormaktır.
+> Hediye al | i5
+# Tipp
+
+2753 Para hediyesini nasıl paketlerim?
+~ para hediye etmek | banknot katlama | yaratıcı para hediyesi
+= Banknotları kalp, gömlek veya kelebek yap, küçük balonlara bağla ya da seyahat içinse kum ve deniz kabuklu kavanoza koy.
+> -
+# Tipp
+
+2754 Az parayla ne hediye edebilirim?
+~ ucuz hediye | parasız hediye | el yapımı hediye
+= Ev reçeli, baharatlı yağ, kurabiye, çalma listesi veya “bir akşam çocuk bakımı” gibi kuponlar. İçten sözlü bir kart çok şey ifade eder.
+> -
+# Tipp
+
+2755 Yılbaşı çekilişi nasıl yapılır?
+~ yılbaşı çekilişi | çekiliş hediyesi | iş yerinde hediye çekilişi
+= Herkes gizlice bir isim çeker ve kararlaştırılan fiyata kadar küçük bir hediye alır. Komik çorap, çay, bitki veya oyun iyidir.
+> Çekiliş hediyesi al | i7
+# Tipp
+
+2756 Düğünde hangi oyunlar oynanır?
+~ düğün oyunları | ayakkabı oyunu düğün | düğün eğlencesi
+= Ayakkabı oyunu sevilir: çift sırt sırta oturur ve soruya uyan kişinin ayakkabısını kaldırır. Fotoğraf köşesi veya parmak izli anı defteri de güzeldir.
+> -
+# Tipp
+
+2757 Düğün konuşması nasıl yaparım?
+~ düğün konuşması | sağdıç konuşması | gelin damat için konuşma
+= Üç ile beş dakika: kimsin, güzel küçük bir hikaye, ikisi hakkında bir şey, kutlama ve kadeh. Eski sevgili ve utandıran şeyler yok. Önceden yüksek sesle çalış.
+> Konuşmaya çalış | i3
+# Tipp
+
+2758 Nikah şahidi ne yapar?
+~ nikah şahidi | sağdıç ne yapar | nedime görevleri
+= Planlamaya yardım eder, sık sık bekarlığa veda gecesini düzenler, yüzükleri tutar ve o gün sakinleştirir. Türkiye'de nikahta iki şahit gerekir.
+> Bekarlığa vedayı planla | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Trauzeuge
+
+2759 Evlilik teklifi nasıl yaparım?
+~ evlilik teklifi | evlenme teklifi fikri | benimle evlenir misin demek
+= İkiniz için anlamı olan bir yer seç ve iki üç cümleyle nedenini söyle. Kısa ve içten olan, ikiniz gösteri sevmiyorsanız büyük gösteriden iyidir.
+> Evlilik teklifini planla | i14
+# Tipp
+
+2760 İyi bir vaftiz annesi veya babası nasıl olurum?
+~ vaftiz babası | vaftiz annesi görevleri | manevi çocuk
+= Zaman ayır: doğum günlerini hatırla, küçük geziler yap ve dinle. Kilise vaftizi için genelde senin de kiliseye üye olman gerekir.
+> Vaftiz çocuğumu ara | m1
+# Tipp
+
+2761 Çocuklarla ölüm hakkında nasıl konuşurum?
+~ çocuğa ölümü anlatmak | büyükanne öldü nasıl söylerim | çocuk ve yas
+= Basit ve dürüst: “Büyükanne öldü, bedeni artık çalışmıyor.” “Uyudu” deme, bazıları uyumaktan korkar. Soruları her seferinde yeniden cevapla.
+> -
+# Tipp
+
+2762 Çocuğum okula gitmek istemiyor, ne yapmalıyım?
+~ çocuk okula gitmiyor | okul korkusu | oğlum okuldan nefret ediyor
+= Neyin zor olduğunu sakince sor: dersler, arkadaşlar veya öğretmen. Sonra yakında okulla konuş. Yetmezse okul rehberlik servisi destek olur.
+> Öğretmenle konuş | i2
+# Tipp
+
+2763 Çocuğum yalan söylüyor, ne yapmalıyım?
+~ çocuk yalan söylüyor | kızım yalan söylüyor | yalancı çocuk
+= Sakin kal ve ona yalancı deme. Doğruyu söylemenin iyi olduğunu göster ve neden korktuğunu sor. Küçüklerde çoğu zaman sadece hayal gücüdür.
+> -
+# Tipp
+
+2764 Çocuğum karanlıktan korkuyor, ne iyi gelir?
+~ karanlık korkusu | yatağın altında canavar | çocuk gece korkuyor
+= Korkuyu ciddiye al, yatağın altına birlikte bakın ve küçük bir gece lambası bırak. Akşamları aynı düzen ve koruyucu bir peluş yardımcı olur.
+> -
+# Tipp
+
+2765 Çocukların telefon süresini nasıl sınırlarım?
+~ telefon süresi sınırlama | çocuğum hep telefonda | çocuk için telefon kuralları
+= Sabit saatler belirleyin, yemekte ve uykudan önceki son saatte cihaz olmasın. Bitişi beş dakika önce haber ver ve kurala sen de uy.
+> Telefon kurallarını konuş | i7
+# Tipp
+
+2766 Çocuğuma okumayı öğrenirken nasıl yardım ederim?
+~ okumayı öğrenmek | okuma çalışması | çocuğum kötü okuyor
+= Her gün on dakika: bir cümleyi sen, sonrakini çocuk okur. Kitabı kendisi seçsin, çizgi roman da sayılır.
+> Birlikte oku | d1
+# Tipp
+
+2767 Çocuğum çarpım tablosunu nasıl öğrenir?
+~ çarpım tablosu | çarpma öğrenmek | çarpım tablosu çalışmak
+= Önce kolaylar, 1, 2, 5 ve 10, sonra diğerleri. Günde beş dakika yeter. Püf noktası: 6 × 7 ile 7 × 6 aynıdır, yani yarısını öğrenmek yeter.
+> Çarpım tablosu çalış | d1
+# Tipp
+
+2768 Çocuğum saati nasıl öğrenir?
+~ saat öğrenmek | çocuklar için saat | saati okumayı öğretmek
+= Önce tam saat, sonra buçuk, sonra çeyrek. Kartondan saat yapın ve günlük hayatta sor: “Yemek yerken akrep nerede?”
+> Saat okuma çalış | d1
+# Tipp
+
+2769 Çocuğum ayakkabı bağlamayı nasıl öğrenir?
+~ ayakkabı bağlamak | bağcık bağlama | fiyonk yapmak
+= Genelde beş altı yaşında olur. Tavşan kulağı göster: iki halka yap, çaprazla ve birini içinden geçir. Ayakta değil, önündeki ayakkabıda çalışın.
+> Ayakkabı bağlama çalış | d1
+# Tipp
+
+2770 Çocuklarla uzun beklemeyi nasıl geçiririm?
+~ çocuklarla beklemek | bekleme odası oyunları | yolculukta çocuk oyalama
+= Ne görüyorum tahmin et, kelime zinciri, hayvan bulmaca veya parmak oyunları. Yanına hep kalem, kağıt ve atıştırmalık al.
+> -
+# Tipp
+
+2771 Bebekle günlük hayatı nasıl düzenlerim?
+~ bebekle günlük hayat | yenidoğanla yoruldum | yenidoğan bebek ipuçları
+= Sadece gerekeni yap: bebek uyuyunca uyu ve yemek getirmelerine izin ver. Ebe veya aile hekimi doğumdan sonra da destek olur. Yardım istemek zayıflık değildir.
+> Ebeyi ara | i1
+# Tipp
+
+2772 Yenidoğan için ne gerekir?
+~ bebek ihtiyaç listesi | bebek çeyizi | bebeğe ne almalı
+= Altı sekiz zıbın ve tulum, uyku tulumu, bez, alt açma minderi, yatak, oto koltuğu ve araba veya kanguru. Çoğu ikinci el olur ama oto koltuğunu sadece geçmişini biliyorsan al.
+> Bebek eşyalarını al | i14
+# Tipp
+
+2773 Bebeğime hangi bez bedeni gerekir?
+~ bez bedeni | bez sızdırıyor | kiloya göre bez
+= Kiloya göre: 1 numara yaklaşık 5 kiloya, 2 numara 8'e, 3 numara 10'a, 4 numara 14'e kadar. Sık sızdırır veya karnı sıkarsa bir büyüğünü al. Günde altı ile sekiz gerekir.
+> Bebek bezi al | d14
+# Tipp
+
+2774 Bebek bezi nasıl değiştirilir?
+~ bez değiştirme | bebeğin altını değiştirmek | bez bağlamak
+= Her şeyi hazırla ve bir elin hep çocukta olsun. Suyla önden arkaya temizle, tampon yaparak kurula, temiz bez bağla. Karında hâlâ iki parmak sığmalı.
+> -
+# Tipp
+
+2775 Çocuğumun kıyafet bedeni kaç?
+~ çocuk kıyafet bedeni | bebek kıyafet bedeni | 98 beden ne demek
+= Avrupa bedeni santimetre olarak boydur: 62 yaklaşık üç ayda, 80 bir yaşta, 98 üç, 116 altı yaşta uyar.
+> -
+# Tipp
+
+2776 Arkadaşlarla nasıl iletişimde kalırım?
+~ arkadaşlarla bağı korumak | uzaktan arkadaşlık | arkadaşlarımla koptuk
+= Planla: kısa bir arama, sesli mesaj veya ayda bir buluşma. Neyle uğraştıklarını aklında tut ve sonra sor.
+> Bir arkadaşı ara | m1
+# Tipp
+
+2778 Nasıl hayır derim?
+~ hayır demek | hayır diyemiyorum | kibarca reddetmek
+= Kısa ve nazik: “Teşekkürler, şu an yetişemem.” Açıklama yapmak zorunda değilsin. Zamana ihtiyacın varsa “Yarın haber veririm” de.
+> -
+# Tipp
+
+2779 Birine nasıl iltifat ederim?
+~ iltifat etmek | güzel iltifat | hoş bir şey söylemek
+= Somut ve içten bir şey söyle: “Gerçekten dinliyorsun”, “Harikasın”dan daha etkilidir. Sadece görünüşü değil, yaptığı şeyi öv.
+> -
+# Tipp

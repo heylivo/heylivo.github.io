@@ -717,3 +717,267 @@
 = Córtalas por la mañana, haz ramitos y cuélgalos boca abajo en un sitio aireado y oscuro. En una o dos semanas crujen; entonces guárdalas en un frasco.
 > Guardar las hierbas secas | i14
 # Tipp
+
+2432 ¿Cómo seco flores?
+~ secar un ramo | conservar flores | prensar flores en un libro
+= Cuelga el ramo boca abajo en un sitio oscuro y seco unas dos semanas. Las flores sueltas, entre papel dentro de un libro gordo.
+> Quitar las flores secas | i14
+# Tipp
+
+2433 ¿Cómo corto bien las hierbas?
+~ cortar albahaca | cosechar menta | cortar cebollino
+= En albahaca y menta corta puntas enteras sobre un par de hojas, así la planta se hace tupida. Cebollino y perejil se cortan abajo.
+> Cortar las hierbas | d14
+# Tipp
+
+2434 ¿Cómo hago un prado de flores?
+~ prado de flores silvestres | sembrar flores de prado | franja de flores en el jardín
+= Quita el césped, afloja la tierra y en abril o mayo esparce poco las semillas mezcladas con arena. Aprieta, mantén húmedo unas semanas y siega solo una o dos veces al año.
+> Sembrar el prado de flores | y04-20
+# Tipp
+
+2435 ¿Cómo construyo un hotel de insectos?
+~ hotel de insectos | hotel para abejas | casa para abejas silvestres
+= Haz agujeros limpios de tres a nueve milímetros en madera dura y seca, a través de la veta. Fíjalo bien en un sitio soleado y sin lluvia.
+> Colgar el hotel de insectos | y03-01
+# Tipp
+
+2436 ¿Dónde cuelgo una caja nido?
+~ dónde poner una caja nido | limpiar la caja nido | altura de la caja nido
+= A dos o tres metros de altura, con el agujero hacia el este o sureste y difícil para los gatos. En otoño saca el nido viejo.
+> Limpiar la caja nido | y10-01
+# Tipp
+
+2437 ¿Cómo echo a las palomas del balcón?
+~ palomas en el balcón | ahuyentar palomas | nido de paloma en la terraza
+= No dejes comida, bloquea los sitios donde se posan y pon una red. Si ya hay huevos o crías, no quites el nido sin más: pregunta antes a una protectora.
+> Poner red contra palomas | i7
+# Tipp
+
+2438 ¿Qué ayuda contra los topillos?
+~ topillos en el jardín | algo come las raíces de mis plantas | túneles en el jardín
+= Planta en cestas de alambre. Se dice que el ajo y la corona imperial les molestan. Mira antes que no sea un topo, en muchos países está protegido.
+> Comprar cestas de alambre | i7
+# Tipp
+
+2439 ¿Qué ayuda contra la polilla del boj?
+~ polilla del boj | orugas en el boj | se comen el seto de boj
+= Recoge las orugas o sácalas con un chorro fuerte de agua sobre un plástico. Desde marzo mira cada dos semanas, también por dentro.
+> Mirar si el boj tiene orugas | d14
+# Tipp
+
+2440 ¿Qué ayuda contra los trips?
+~ trips | manchas plateadas en las hojas | bichitos negros finos en la planta
+= Aparta la planta, dúchala y limpia las hojas. Las trampas azules pegajosas atrapan a los que vuelan. Repite a la semana.
+> Duchar la planta contra los trips | d7
+# Tipp
+
+2441 ¿Qué ayuda contra la cochinilla algodonosa?
+~ cochinilla algodonosa | bolitas blancas en la planta | algodón blanco en las hojas
+= Aparta la planta y toca los copos blancos con un bastoncillo y un poco de alcohol. Mira cada semana, también donde nacen las hojas.
+> Revisar la cochinilla | d7
+# Tipp
+
+2442 ¿Qué ayuda contra las hormigas en el jardín?
+~ hormigas en el jardín | hormiguero en el césped | trasladar un hormiguero
+= Pon sobre el nido una maceta boca abajo con virutas de madera o tierra. En una semana se habrán mudado; llévalas al menos a 30 metros.
+> Trasladar las hormigas | i7
+# Tipp
+
+2443 ¿Qué verduras son fáciles para principiantes?
+~ verduras fáciles para principiantes | mi primer huerto | verduras que siempre salen
+= Rábanos, calabacín, lechuga de hoja, judías de mata baja y acelga. Empieza con un bancal pequeño y pocas variedades.
+> Sembrar verduras | y04-10
+# Tipp
+
+2444 ¿Cuándo cosecho calabacines, pepinos y calabazas?
+~ cosechar calabacines | está madura la calabaza | recoger pepinos
+= Calabacines y pepinos, jóvenes; el calabacín con 15 a 20 centímetros, así salen más. La calabaza está lista si el tallo es leñoso y suena hueca al golpearla.
+> Cosechar calabacines | i2
+# Tipp
+
+2445 ¿Cuándo cosecho judías, zanahorias y cebollas?
+~ cosechar cebollas | están listas las zanahorias | recoger judías verdes
+= Cebollas, cuando las hojas se doblan y amarillean. Judías verdes, cuando se parten limpio. Zanahorias, unos tres meses después de sembrar; saca una de prueba.
+> Cosechar cebollas | y08-10
+# Tipp
+
+2446 ¿Cuándo es la temporada de frutos rojos?
+~ temporada de arándanos | cuándo maduran las frambuesas | temporada de grosellas
+= De junio a septiembre: grosellas desde finales de junio, frambuesas desde junio y las de otoño hasta octubre, arándanos de julio a septiembre.
+> Recoger frutos rojos | y07-01
+# Tipp
+
+2447 ¿Cómo cuido un poto?
+~ cuidados del poto | potus | regar el poto
+= Con luz pero sin sol fuerte; riega cuando la tierra esté seca arriba. Corta los tallos largos y ponlos en agua, echan raíces enseguida.
+> Regar el poto | d7
+# Tipp
+
+2448 ¿Cómo cuido una zamioculca?
+~ zamioculca | planta ZZ | regar la zamioculca
+= No necesita casi nada: riega cada dos o tres semanas, y también aguanta sitios más oscuros. Lo que más la daña es demasiada agua.
+> Regar la zamioculca | d21
+# Tipp
+
+2449 ¿Cómo cuido un ficus?
+~ cuidados del ficus | al ficus se le caen las hojas | ficus benjamina
+= Sitio con luz, sin corrientes y sin moverlo mucho, si no pierde hojas. Riega cuando arriba esté seco y limpia las hojas de vez en cuando.
+> Regar el ficus | d7
+# Tipp
+
+2450 ¿Cómo cuido una sansevieria?
+~ sansevieria | lengua de suegra | regar la sansevieria
+= Riega poco cada dos o tres semanas, en invierno solo una vez al mes. Aguanta sol y sombra, pero no las raíces encharcadas.
+> Regar la sansevieria | d21
+# Tipp
+
+2451 ¿Cómo cuido un amarilis?
+~ amarilis | amarilis después de la flor | que el amarilis vuelva a florecer
+= Riega poco y no sobre el bulbo. Tras la flor corta solo el tallo, cuídalo hasta agosto y luego déjalo descansar seco y a oscuras hasta noviembre.
+> Volver a regar el amarilis | y11-10
+# Tipp
+
+2452 ¿Qué hago con jacintos y narcisos en maceta tras la floración?
+~ jacintos después de florecer | narcisos en maceta marchitos | guardar bulbos de jacinto
+= Corta las flores secas, pero deja las hojas hasta que amarilleen. Luego guarda los bulbos en seco y plántalos en el jardín en otoño.
+> Plantar los bulbos | y10-01
+# Tipp
+
+2453 ¿Cómo cuido una adelfa?
+~ cuidados de la adelfa | la adelfa es venenosa | adelfa en invierno
+= Pleno sol y mucha agua en verano. En zonas frías, en invierno con luz y fresca, de cinco a diez grados. Cuidado: toda la planta es venenosa, usa guantes y aléjala de niños y animales.
+> Meter la adelfa | y11-01
+# Wikipedia | https://de.wikipedia.org/wiki/Oleander
+
+2454 ¿Cómo guardo las dalias en invierno?
+~ dalias en invierno | desenterrar dalias | guardar tubérculos de dalia
+= Tras la primera helada recorta los tallos y saca los tubérculos. Sacude la tierra, déjalos secar y guárdalos a oscuras a unos cinco grados. Desde mayo, otra vez a la tierra.
+> Desenterrar las dalias | y11-01
+# Tipp
+
+2455 ¿Cómo planto un seto?
+~ plantar un seto | distancia del seto al vecino | cuántas plantas de seto por metro
+= Mejor en octubre: cava una zanja, pon dos o tres plantas por metro, aprieta y riega bien. Pregunta antes en el ayuntamiento la distancia al vecino.
+> Plantar el seto | y10-10
+# Tipp
+
+2456 ¿Cómo arreglo las calvas del césped?
+~ calvas en el césped | resembrar el césped | huecos en la hierba
+= Araña la tierra, echa semilla, aprieta y mantén húmedo de dos a tres semanas. Buenos meses: abril, mayo o septiembre.
+> Resembrar el césped | y09-05
+# Tipp
+
+2457 ¿Cómo cuido las herramientas de jardín?
+~ cuidar herramientas de jardín | tijeras de podar oxidadas | limpiar la pala
+= Cepilla la tierra, sécalas y unta el metal con un poco de aceite. Afila las tijeras antes del invierno y cuélgalas en seco.
+> Cuidar las herramientas de jardín | y11-05
+# Tipp
+
+2458 ¿Cuánta tierra necesito para un bancal elevado?
+~ tierra para un bancal elevado | cuántos sacos de tierra | litros de tierra para el huerto
+= Largo por ancho por alto en metros por 1.000 da litros. Un bancal con 1,5 × 0,8 × 0,3 metros de tierra necesita 360 litros, es decir, nueve sacos de 40 litros.
+> -
+# Tipp
+
+3772 ¿Cuándo siembro césped?
+~ sembrar césped | césped nuevo
+= Lo mejor es de abril a mayo o de finales de agosto a septiembre, con la tierra tibia y húmeda. Rastrilla un poco la semilla, aprieta y mantén húmedo tres semanas.
+> Regar el césped nuevo | d1
+# Tipp
+
+3773 ¿Las plantas de interior limpian el aire?
+~ las plantas limpian el aire | plantas para mejorar el aire | plantas purificadoras
+= Apenas. En el laboratorio plantas como el espatifilo y la cinta filtran sustancias, pero en una habitación normal no basta. Ventilar ayuda mucho más.
+> Ventilar | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Sick-Building-Syndrom
+
+3774 ¿Cómo protejo un olivo en invierno?
+~ olivo en invierno | proteger el olivo de la helada | olivo en maceta con frío
+= En zonas frías, con luz y fresco, de cinco a diez grados, y poca agua. Aguanta un rato heladas suaves, pero en maceta mételo a tiempo.
+> Meter el olivo | y11-05
+# Tipp
+
+3775 ¿Cómo protejo una palmera en invierno?
+~ palmera en invierno | proteger la palmera de la helada | palmera en maceta con frío
+= Las de maceta van dentro, con luz y fresco. A una palmera de fuera en zona fría átale las hojas arriba, cubre el suelo con hojas secas y mantenla seca.
+> Proteger la palmera | y11-05
+# Tipp
+
+3777 ¿Cómo cultivo pepinos?
+~ cultivar pepinos | pepinos amargos | qué necesitan los pepinos
+= En un sitio cálido y sin viento cuando ya no hiele, y que trepen. Riega cada día con agua templada, si no amargan. Cosecha a menudo y saldrán más.
+> Regar los pepinos | d1
+# Tipp
+
+3778 ¿Cómo cultivo calabacines?
+~ cultivar calabacines | calabacín amargo | plantas de calabacín por familia
+= Siembra desde mediados de abril y planta fuera sin heladas en tierra rica, un metro cuadrado por planta. Dos plantas bastan para una familia. Si uno amarga, tíralo.
+> Sembrar calabacines | y04-20
+# Wikipedia | https://de.wikipedia.org/wiki/Zucchini
+
+3779 ¿Cómo cultivo lechuga?
+~ cultivar lechuga | lechuga en el balcón | lechuga de hoja
+= De marzo a agosto siembra unas pocas semillas cada dos o tres semanas y cúbrelas muy poco. La lechuga de hoja se corta por fuera y vuelve a crecer.
+> Sembrar más lechuga | d14
+# Tipp
+
+3780 ¿Cómo cultivo zanahorias?
+~ cultivar zanahorias | zanahorias torcidas | aclarar zanahorias
+= Siémbralas directamente en tierra suelta y sin piedras, si no salen torcidas. Aclara a tres o cinco centímetros. Las cebollas al lado alejan la mosca de la zanahoria.
+> Aclarar las zanahorias | y03-20
+# Tipp
+
+3781 ¿Cómo cultivo cebollas?
+~ cultivar cebollas | cebollitas para plantar | a qué profundidad van las cebollas
+= Planta los bulbitos de marzo a abril con la punta fuera y diez centímetros entre ellos. Cosecha cuando se doblen las hojas y déjalas secar en un sitio aireado.
+> Plantar cebollas | y03-25
+# Wikipedia | https://de.wikipedia.org/wiki/Küchenzwiebel
+
+3782 ¿Cómo cultivo judías?
+~ cultivar judías verdes | judías de enrame | las judías crudas son tóxicas
+= Desde mediados de mayo, a dos o tres centímetros en tierra templada. Las de enrame necesitan una caña de dos metros. Nunca crudas: solo al cocerlas desaparece el veneno.
+> Sembrar judías | y05-15
+# Wikipedia | https://de.wikipedia.org/wiki/Gartenbohne
+
+3783 ¿Cuándo podo la vid?
+~ podar la vid | podar la parra | poda de viñas
+= A finales del invierno, hacia febrero, en un día sin helada. Deja los sarmientos del año pasado en dos o tres yemas. En verano quita los que sean demasiado largos.
+> Podar la vid | y02-20
+# Wikipedia | https://de.wikipedia.org/wiki/Rebschnitt
+
+3784 ¿Cómo hago un estanque en el jardín?
+~ hacer un estanque | estanque de jardín | lona para estanque
+= En semisombra, con una zona de al menos 80 centímetros de hondo; pon fieltro y lona, después grava, plantas y agua. Protégelo de los niños pequeños con valla o rejilla.
+> Planificar el estanque | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Gartenteich
+
+3785 ¿Qué ayuda contra las algas del estanque?
+~ algas en el estanque | agua verde en el estanque | limpiar el estanque
+= Saca las algas, da menos comida a los peces, pon más plantas de agua y da sombra a una parte. En otoño quita las hojas: al pudrirse alimentan las algas.
+> Limpiar el estanque | d7
+# Tipp
+
+3786 ¿Cómo construyo una caja nido?
+~ construir una caja nido | hacer una casa para pájaros | tamaño del agujero de la caja nido
+= De madera sin tratar, con un agujero de 32 milímetros para carboneros. Cuélgala antes de febrero a dos o tres metros, mirando al sureste. En otoño, cepíllala por dentro.
+> Cepillar la caja nido | y10-01
+# Wikipedia | https://de.wikipedia.org/wiki/Nistkasten
+
+3787 ¿Cómo cosecho y seco lavanda?
+~ secar lavanda | cosechar lavanda | saquitos de lavanda
+= Córtala una mañana seca, con las primeras flores abiertas. Cuelga ramitos boca abajo dos semanas en un sitio oscuro y aireado y luego llena saquitos.
+> Cosechar la lavanda | y07-05
+# Tipp
+
+3788 ¿Merece la pena un invernadero?
+~ comprar un invernadero | invernadero pequeño para el jardín
+= Sí, si cultivas mucha verdura: empiezas semanas antes y cosechas más tiempo. Ponlo al sol y ventílalo en días cálidos. Para empezar basta una cajonera.
+> Ventilar el invernadero | d1
+# Tipp
+
+3789 ¿Cómo doy aceite a los muebles de jardín?
+~ aceite para muebles de jardín | aceite de teca | cuidar mesa de madera del jardín
+= Cepilla la madera, líjala un poco y deja secar. Da aceite fino y a los 20 minutos retira el resto. Seca los trapos con aceite extendidos fuera: pueden arder solos.
+> Dar aceite a los muebles de jardín | y04-20
+# Wikipedia | https://de.wikipedia.org/wiki/Selbstentzündung

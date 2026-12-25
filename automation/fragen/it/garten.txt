@@ -717,3 +717,261 @@
 = Taglia al mattino, fai mazzetti e appendili a testa in giù in un posto arieggiato e buio. Dopo una o due settimane scricchiolano, poi mettile in un barattolo.
 > Mettere le erbe secche nel barattolo | i14
 # Tipp
+
+2432 Come si essiccano i fiori?
+~ essiccare un mazzo | conservare i fiori | pressare fiori in un libro
+= Appendi il mazzo a testa in giù in un posto buio e asciutto per circa due settimane. I fiori singoli vanno tra due fogli in un libro spesso.
+> Togliere i fiori secchi | i14
+# Tipp
+
+2433 Come taglio bene le erbe?
+~ tagliare il basilico | raccogliere la menta | tagliare l'erba cipollina
+= Per basilico e menta taglia punte intere sopra una coppia di foglie, così la pianta si infoltisce. Erba cipollina e prezzemolo si tagliano in basso.
+> Tagliare le erbe | d14
+# Tipp
+
+2434 Come faccio un prato fiorito?
+~ seminare fiori di campo | striscia di fiori in giardino
+= Togli l'erba, smuovi la terra e ad aprile o maggio spargi pochi semi mescolati con sabbia. Premi, tieni umido per qualche settimana e taglia solo una o due volte l'anno.
+> Seminare il prato fiorito | y04-20
+# Tipp
+
+2435 Come costruisco un hotel per insetti?
+~ hotel per insetti | casetta per api | rifugio per api selvatiche
+= Fai fori puliti da tre a nove millimetri in legno duro e secco, di traverso alla venatura. Fissalo bene al sole e al riparo dalla pioggia.
+> Appendere l'hotel per insetti | y03-01
+# Tipp
+
+2436 Dove appendo una casetta nido?
+~ dove mettere un nido artificiale | pulire la casetta nido | altezza della casetta nido
+= A due o tre metri d'altezza, con il foro verso est o sud-est e difficile per i gatti. In autunno togli il nido vecchio.
+> Pulire la casetta nido | y10-01
+# Tipp
+
+2437 Come allontano i piccioni dal balcone?
+~ piccioni sul balcone | scacciare i piccioni | nido di piccione sul balcone
+= Non lasciare cibo, blocca i posatoi e metti una rete. Se ci sono uova o piccoli, non togliere il nido così: chiedi prima a un'associazione per animali.
+> Mettere la rete antipiccioni | i7
+# Tipp
+
+2438 Cosa aiuta contro le arvicole?
+~ arvicole in giardino | qualcosa mangia le radici | gallerie nel giardino
+= Metti le piante nuove in un cestello di rete. Si dice che aglio e corona imperiale le disturbino. Controlla prima che non sia una talpa, in molti Paesi è protetta.
+> Comprare cestelli di rete | i7
+# Tipp
+
+2439 Cosa aiuta contro la piralide del bosso?
+~ piralide del bosso | bruchi sul bosso | bosso mangiato
+= Togli i bruchi a mano o falli cadere su un telo con un getto d'acqua forte. Da marzo guarda ogni due settimane, anche all'interno.
+> Controllare il bosso | d14
+# Tipp
+
+2440 Cosa aiuta contro i tripidi?
+~ tripidi | macchie argentate sulle foglie | insettini neri sulla pianta
+= Isola la pianta, falle la doccia e pulisci le foglie. Le trappole adesive blu prendono quelli che volano. Ripeti dopo una settimana.
+> Doccia alla pianta contro i tripidi | d7
+# Tipp
+
+2442 Cosa aiuta contro le formiche in giardino?
+~ formiche in giardino | formicaio nel prato | spostare un formicaio
+= Capovolgi sul nido un vaso pieno di trucioli o terra. Dopo circa una settimana si sono trasferite: portale ad almeno 30 metri.
+> Spostare le formiche | i7
+# Tipp
+
+2443 Quali ortaggi sono facili per chi inizia?
+~ ortaggi facili per principianti | il primo orto | ortaggi che crescono sempre
+= Ravanelli, zucchine, lattuga da taglio, fagiolini nani e bietole. Comincia con un'aiuola piccola e pochi tipi.
+> Seminare gli ortaggi | y04-10
+# Tipp
+
+2444 Quando raccolgo zucchine, cetrioli e zucche?
+~ raccogliere le zucchine | la zucca è matura | raccogliere i cetrioli
+= Zucchine e cetrioli giovani, la zucchina a 15-20 centimetri, così ne crescono altre. La zucca è matura se il picciolo è legnoso e suona vuota quando bussi.
+> Raccogliere le zucchine | i2
+# Tipp
+
+2445 Quando raccolgo fagiolini, carote e cipolle?
+~ raccogliere le cipolle | le carote sono pronte | raccogliere i fagiolini
+= Le cipolle quando le foglie si piegano e ingialliscono. I fagiolini quando si spezzano netti. Le carote circa tre mesi dopo la semina, tirane fuori una di prova.
+> Raccogliere le cipolle | y08-10
+# Tipp
+
+2446 Quando è la stagione dei frutti di bosco?
+~ stagione dei mirtilli | quando maturano i lamponi | stagione del ribes
+= Da giugno a settembre: ribes da fine giugno, lamponi da giugno e quelli autunnali fino a ottobre, mirtilli da luglio a settembre.
+> Raccogliere i frutti di bosco | y07-01
+# Tipp
+
+2447 Come curo un pothos?
+~ cura del pothos | potos | innaffiare il pothos
+= Luce ma niente sole forte, innaffia quando sopra la terra è asciutta. Taglia i rami lunghi e mettili in acqua, fanno presto le radici.
+> Innaffiare il pothos | d7
+# Tipp
+
+2448 Come curo una zamioculcas?
+~ zamioculcas | pianta ZZ | innaffiare la zamioculcas
+= Non ha bisogno di quasi nulla: acqua ogni due o tre settimane, e vanno bene anche posti meno luminosi. Le fa male soprattutto la troppa acqua.
+> Innaffiare la zamioculcas | d21
+# Tipp
+
+2449 Come curo un ficus?
+~ cura del ficus | il ficus perde le foglie | ficus benjamina
+= Posto luminoso senza correnti e meglio non spostarlo, sennò perde foglie. Innaffia quando sopra è asciutto e pulisci le foglie ogni tanto.
+> Innaffiare il ficus | d7
+# Tipp
+
+2450 Come curo una sansevieria?
+~ sansevieria | lingua di suocera | innaffiare la sansevieria
+= Poca acqua ogni due o tre settimane, in inverno solo una volta al mese. Sopporta sole e ombra, ma non i ristagni.
+> Innaffiare la sansevieria | d21
+# Tipp
+
+2451 Come curo un amaryllis?
+~ amaryllis | amaryllis dopo la fioritura | far rifiorire l'amaryllis
+= Poca acqua e non sul bulbo. Dopo la fioritura taglia solo lo stelo, curalo fino ad agosto, poi riposo asciutto e al buio fino a novembre.
+> Innaffiare di nuovo l'amaryllis | y11-10
+# Tipp
+
+2452 Che faccio con giacinti e narcisi in vaso dopo la fioritura?
+~ giacinti dopo la fioritura | narcisi in vaso sfioriti | conservare i bulbi di giacinto
+= Taglia i fiori secchi ma lascia le foglie finché ingialliscono. Poi tieni i bulbi all'asciutto e in autunno piantali in giardino.
+> Piantare i bulbi | y10-01
+# Tipp
+
+2453 Come curo un oleandro?
+~ cura dell'oleandro | l'oleandro è velenoso | oleandro in inverno
+= Pieno sole e molta acqua in estate. Dove fa freddo, d'inverno luce e fresco a cinque-dieci gradi. Attenzione: tutta la pianta è velenosa, usa i guanti e tieni lontani bambini e animali.
+> Portare dentro l'oleandro | y11-01
+# Wikipedia | https://de.wikipedia.org/wiki/Oleander
+
+2454 Come conservo le dalie in inverno?
+~ dalie in inverno | dissotterrare le dalie | conservare i tuberi di dalia
+= Dopo la prima gelata accorcia gli steli e togli i tuberi. Scuoti la terra, fai asciugare e conserva al buio a circa cinque gradi. Da maggio di nuovo in terra.
+> Dissotterrare le dalie | y11-01
+# Tipp
+
+2455 Come pianto una siepe?
+~ piantare una siepe | distanza della siepe dal vicino | quante piante di siepe al metro
+= Meglio a ottobre: scava un solco, due o tre piante al metro, premi e innaffia bene. Chiedi prima in Comune la distanza dal vicino.
+> Piantare la siepe | y10-10
+# Tipp
+
+2456 Come sistemo le chiazze vuote nel prato?
+~ chiazze nel prato | riseminare il prato | buchi nell'erba
+= Gratta il terreno, spargi i semi, premi e tieni umido per due o tre settimane. Vanno bene aprile, maggio o settembre.
+> Riseminare il prato | y09-05
+# Tipp
+
+2457 Come curo gli attrezzi da giardino?
+~ cura degli attrezzi da giardino | cesoie arrugginite | pulire la vanga
+= Spazzola via la terra, asciuga e ungi leggermente il metallo. Affila le cesoie prima dell'inverno e appendile all'asciutto.
+> Curare gli attrezzi da giardino | y11-05
+# Tipp
+
+2458 Quanta terra serve per un orto rialzato?
+~ terra per orto rialzato | quanti sacchi di terra | litri di terra per un'aiuola
+= Lunghezza per larghezza per altezza in metri per 1.000 dà i litri. Un cassone con 1,5 × 0,8 × 0,3 metri di terra vuole 360 litri, cioè nove sacchi da 40.
+> -
+# Tipp
+
+3772 Quando semino il prato?
+~ seminare il prato | semi di erba | prato nuovo
+= Meglio da aprile a maggio o da fine agosto a settembre, con terra tiepida e umida. Rastrella leggermente i semi, premi e tieni umido per tre settimane.
+> Innaffiare il prato nuovo | d1
+# Tipp
+
+3773 Le piante d'appartamento puliscono l'aria?
+~ le piante puliscono l'aria | piante per l'aria migliore | piante purificanti
+= Quasi per niente. In laboratorio spatifillo e falangio filtrano sostanze nocive, ma in una stanza normale non basta. Arieggiare aiuta molto di più.
+> Arieggiare | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Sick-Building-Syndrom
+
+3774 Come proteggo un olivo in inverno?
+~ olivo in inverno | proteggere l'olivo dal gelo | ulivo in vaso con il freddo
+= Dove gela: luce e fresco, meglio cinque-dieci gradi, e poca acqua. Regge un po' di gelo leggero per breve tempo, ma in vaso portalo dentro per tempo.
+> Portare dentro l'olivo | y11-05
+# Tipp
+
+3775 Come proteggo una palma in inverno?
+~ palma in inverno | proteggere la palma dal gelo | palma in vaso con il freddo
+= Le palme in vaso vanno dentro, luce e fresco. A una palma piantata fuori lega le foglie in alto, copri il terreno con foglie secche e tienila asciutta.
+> Proteggere la palma | y11-05
+# Tipp
+
+3777 Come coltivo i cetrioli?
+~ coltivare cetrioli | cetrioli amari | cosa vogliono i cetrioli
+= Posto caldo e riparato dopo l'ultima gelata, e falli arrampicare. Innaffia ogni giorno con acqua tiepida, sennò diventano amari. Raccogli spesso e ne crescono altri.
+> Innaffiare i cetrioli | d1
+# Tipp
+
+3778 Come coltivo le zucchine?
+~ coltivare zucchine | zucchina amara | quante piante di zucchine
+= Semina da metà aprile e pianta fuori senza più gelo in terra ricca, un metro quadrato a pianta. Due piante bastano per una famiglia. Se una è amara, buttala.
+> Seminare le zucchine | y04-20
+# Wikipedia | https://de.wikipedia.org/wiki/Zucchini
+
+3779 Come coltivo l'insalata?
+~ coltivare insalata | lattuga sul balcone | insalata da taglio
+= Da marzo ad agosto semina pochi semi ogni due o tre settimane, coperti appena. L'insalata da taglio si raccoglie dalle foglie esterne e ricresce.
+> Seminare altra insalata | d14
+# Tipp
+
+3780 Come coltivo le carote?
+~ coltivare carote | carote storte | diradare le carote
+= Semina direttamente in terra soffice senza sassi, sennò crescono storte. Dirada a tre-cinque centimetri. Le cipolle accanto tengono lontana la mosca della carota.
+> Diradare le carote | y03-20
+# Tipp
+
+3781 Come coltivo le cipolle?
+~ coltivare cipolle | a che profondità vanno le cipolle
+= Pianta i bulbilli da marzo ad aprile con la punta fuori, a dieci centimetri di distanza. Raccogli quando le foglie si piegano e fai asciugare in un posto arieggiato.
+> Piantare le cipolle | y03-25
+# Wikipedia | https://de.wikipedia.org/wiki/Küchenzwiebel
+
+3782 Come coltivo i fagioli?
+~ coltivare fagioli | fagioli rampicanti | fagioli crudi velenosi
+= Da metà maggio a due-tre centimetri in terra calda. I rampicanti vogliono un palo di due metri. Mai crudi: solo la cottura elimina il veleno.
+> Seminare i fagioli | y05-15
+# Wikipedia | https://de.wikipedia.org/wiki/Gartenbohne
+
+3783 Quando poto la vite?
+~ potare la vite | potatura della vite | tagliare i tralci
+= A fine inverno, verso febbraio, in un giorno senza gelo. Accorcia i tralci dell'anno prima a due o tre gemme. In estate togli quelli troppo lunghi.
+> Potare la vite | y02-20
+# Wikipedia | https://de.wikipedia.org/wiki/Rebschnitt
+
+3784 Come faccio un laghetto in giardino?
+~ fare un laghetto | laghetto da giardino | telo per laghetto
+= A mezz'ombra, una parte profonda almeno 80 centimetri; feltro e telo, poi ghiaia, piante e acqua. Proteggi i bambini piccoli con recinto o griglia.
+> Progettare il laghetto | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Gartenteich
+
+3785 Cosa aiuta contro le alghe nel laghetto?
+~ alghe nel laghetto | acqua verde nel laghetto | pulire il laghetto
+= Togli le alghe, dai meno cibo ai pesci, metti più piante acquatiche e ombreggia una parte. In autunno togli le foglie, marcendo nutrono le alghe.
+> Pulire il laghetto | d7
+# Tipp
+
+3786 Come costruisco una casetta nido?
+~ costruire una casetta nido | fare una casa per uccelli | misura del foro del nido
+= Di legno non trattato, con un foro di 32 millimetri per le cinciallegre. Appendila entro febbraio a due-tre metri, verso sud-est. In autunno spazzolala.
+> Spazzolare la casetta nido | y10-01
+# Wikipedia | https://de.wikipedia.org/wiki/Nistkasten
+
+3787 Come raccolgo ed essicco la lavanda?
+~ essiccare la lavanda | raccogliere la lavanda | sacchetti di lavanda
+= Tagliala in una mattina asciutta, quando si aprono i primi fiori. Appendi i mazzetti a testa in giù due settimane al buio e all'aria, poi riempi i sacchetti.
+> Raccogliere la lavanda | y07-05
+# Tipp
+
+3788 Conviene una serra?
+~ comprare una serra | cassone o serra
+= Sì, se coltivi tanti ortaggi: parti settimane prima e raccogli più a lungo. Mettila al sole e arieggia nei giorni caldi. Per iniziare basta un cassone freddo.
+> Arieggiare la serra | d1
+# Tipp
+
+3789 Come do l'olio ai mobili da giardino?
+~ olio per mobili da giardino | olio di teak | cura del tavolo di legno in giardino
+= Spazzola il legno, carteggia piano e fai asciugare. Stendi poco olio e dopo 20 minuti togli il resto. Asciuga gli stracci unti stesi fuori: possono prendere fuoco da soli.
+> Olio ai mobili da giardino | y04-20
+# Wikipedia | https://de.wikipedia.org/wiki/Selbstentzündung

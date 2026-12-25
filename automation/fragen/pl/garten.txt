@@ -717,3 +717,261 @@
 = Zetnij rano, zwiąż małe pęczki i powieś do góry nogami w przewiewnym, ciemnym miejscu. Po jednym do dwóch tygodni szeleszczą, wtedy przesyp do słoika.
 > Przesypać zioła do słoika | i14
 # Tipp
+
+2432 Jak suszyć kwiaty?
+~ suszenie bukietu | zachować kwiaty | suszyć kwiaty w książce
+= Powieś bukiet do góry nogami w ciemnym, suchym miejscu na około dwa tygodnie. Pojedyncze kwiaty włóż między papier do grubej książki.
+> Zdjąć suszone kwiaty | i14
+# Tipp
+
+2433 Jak dobrze ścinać zioła?
+~ ścinać bazylię | zbierać miętę | ścinać szczypiorek
+= Bazylii i mięcie obcinaj całe czubki nad parą liści, wtedy roślina się krzewi. Szczypiorek i pietruszkę ścinaj nisko.
+> Ściąć zioła | d14
+# Tipp
+
+2434 Jak założyć łąkę kwietną?
+~ siać polne kwiaty | pas kwiatów w ogrodzie
+= Usuń trawę, spulchnij ziemię i w kwietniu lub maju rzadko rozsyp nasiona zmieszane z piaskiem. Dociśnij, kilka tygodni trzymaj wilgotno i koś tylko raz lub dwa razy w roku.
+> Posiać łąkę kwietną | y04-20
+# Tipp
+
+2435 Jak zbudować hotel dla owadów?
+~ hotel dla owadów | domek dla pszczół | dom dla dzikich pszczół
+= Wywierć gładkie otwory od trzech do dziewięciu milimetrów w suchym, twardym drewnie, w poprzek słojów. Powieś mocno w słońcu, osłonięty od deszczu.
+> Powiesić hotel dla owadów | y03-01
+# Tipp
+
+2436 Gdzie powiesić budkę lęgową?
+~ gdzie budka dla ptaków | czyścić budkę lęgową | wysokość budki lęgowej
+= Na wysokości dwóch do trzech metrów, otworem na wschód lub południowy wschód, z dala od kotów. Jesienią wyjmij stare gniazdo.
+> Wyczyścić budkę lęgową | y10-01
+# Tipp
+
+2437 Jak odstraszyć gołębie z balkonu?
+~ gołębie na balkonie | przegonić gołębie | gniazdo gołębia na balkonie
+= Nie zostawiaj jedzenia, zagrodź miejsca do siadania i rozwieś siatkę. Jeśli są już jaja lub pisklęta, nie usuwaj gniazda, zapytaj najpierw organizację chroniącą zwierzęta.
+> Założyć siatkę na gołębie | i7
+# Tipp
+
+2438 Co pomaga na nornice?
+~ nornice w ogrodzie | coś zjada korzenie roślin | tunele w ogrodzie
+= Sadź nowe rośliny w koszykach z drutu. Czosnek i cesarska korona podobno im przeszkadzają. Sprawdź najpierw, czy to nie kret, w wielu krajach jest chroniony.
+> Kupić koszyki z drutu | i7
+# Tipp
+
+2439 Co pomaga na ćmę bukszpanową?
+~ ćma bukszpanowa | gąsienice na bukszpanie | zjedzony bukszpan
+= Zbierz gąsienice albo wypłucz je mocnym strumieniem wody na folię. Od marca zaglądaj co dwa tygodnie, także do środka.
+> Sprawdzić bukszpan | d14
+# Tipp
+
+2440 Co pomaga na wciornastki?
+~ wciornastki | srebrne plamy na liściach | małe czarne owady na roślinie
+= Odstaw roślinę osobno, spłucz pod prysznicem i wytrzyj liście. Niebieskie lepy łapią latające. Powtórz po tygodniu.
+> Spłukać roślinę na wciornastki | d7
+# Tipp
+
+2441 Co pomaga na wełnowce?
+~ wełnowce | białe kłębki na roślinie | biała wata na liściach
+= Odstaw roślinę i dotknij białych kłębków patyczkiem z odrobiną spirytusu. Zaglądaj co tydzień, także do kątów liści.
+> Sprawdzić wełnowce | d7
+# Tipp
+
+2442 Co pomaga na mrówki w ogrodzie?
+~ mrówki w ogrodzie | mrowisko w trawniku | przenieść mrówki
+= Postaw na gnieździe odwróconą doniczkę z wiórami lub ziemią. Po około tygodniu się wprowadzą, wtedy zanieś je co najmniej 30 metrów dalej.
+> Przenieść mrówki | i7
+# Tipp
+
+2443 Jakie warzywa są łatwe dla początkujących?
+~ łatwe warzywa dla początkujących | pierwszy warzywnik | warzywa, które zawsze wyrosną
+= Rzodkiewka, cukinia, sałata listkowa, fasolka karłowa i boćwina. Zacznij od małej grządki i kilku gatunków.
+> Posiać warzywa | y04-10
+# Tipp
+
+2444 Kiedy zbierać cukinie, ogórki i dynie?
+~ zbiór cukinii | zrywać ogórki
+= Cukinie i ogórki zbieraj młode, cukinie po 15 do 20 centymetrów, wtedy rosną nowe. Dynia jest dojrzała, gdy ogonek jest zdrewniały, a ona po stuknięciu brzmi głucho.
+> Zebrać cukinie | i2
+# Tipp
+
+2445 Kiedy zbierać fasolkę, marchew i cebulę?
+~ zbiór cebuli | czy marchew jest gotowa | zrywać fasolkę
+= Cebulę, gdy szczypior się kładzie i żółknie. Fasolkę, gdy gładko pęka. Marchew około trzech miesięcy po siewie, wyciągnij jedną na próbę.
+> Zebrać cebulę | y08-10
+# Tipp
+
+2446 Kiedy jest sezon na owoce jagodowe?
+~ sezon na borówki | kiedy dojrzewają maliny | sezon na porzeczki
+= Od czerwca do września: porzeczki od końca czerwca, maliny od czerwca, a jesienne do października, borówki od lipca do września.
+> Zbierać owoce jagodowe | y07-01
+# Tipp
+
+2447 Jak pielęgnować epipremnum?
+~ epipremnum | scindapsus | podlewać epipremnum
+= Jasno, ale bez ostrego słońca, podlewaj, gdy ziemia z góry wyschnie. Długie pędy obetnij i wstaw do wody, szybko puszczą korzenie.
+> Podlać epipremnum | d7
+# Tipp
+
+2448 Jak pielęgnować zamiokulkasa?
+~ zamiokulkas | roślina ZZ | podlewać zamiokulkasa
+= Nie potrzebuje prawie nic: woda co dwa-trzy tygodnie, a ciemniejsze miejsce też jest dobre. Najbardziej szkodzi mu nadmiar wody.
+> Podlać zamiokulkasa | d21
+# Tipp
+
+2449 Jak pielęgnować fikusa?
+~ pielęgnacja fikusa | fikus gubi liście | fikus benjamina
+= Jasne miejsce bez przeciągów i najlepiej nie przestawiać, inaczej zrzuca liście. Podlewaj, gdy z góry jest sucho, i czasem przetrzyj liście.
+> Podlać fikusa | d7
+# Tipp
+
+2450 Jak pielęgnować sansewierię?
+~ sansewieria | język teściowej | podlewać sansewierię
+= Trochę wody co dwa-trzy tygodnie, zimą tylko raz w miesiącu. Znosi słońce i cień, ale nie mokre korzenie.
+> Podlać sansewierię | d21
+# Tipp
+
+2451 Jak pielęgnować amarylisa?
+~ amarylis | amarylis po kwitnieniu | żeby amarylis znów zakwitł
+= Podlewaj mało i nie po cebuli. Po kwitnieniu zetnij tylko łodygę, pielęgnuj do sierpnia, potem niech odpoczywa sucho i ciemno do listopada.
+> Znów podlać amarylisa | y11-10
+# Tipp
+
+2452 Co zrobić z hiacyntami i narcyzami w doniczce po kwitnieniu?
+~ hiacynty po kwitnieniu | przekwitłe narcyzy w doniczce | przechować cebulki hiacyntów
+= Obetnij zwiędłe kwiaty, ale liście zostaw, aż zżółkną. Potem przechowaj cebulki na sucho i jesienią posadź w ogrodzie.
+> Posadzić cebulki | y10-01
+# Tipp
+
+2453 Jak pielęgnować oleandra?
+~ pielęgnacja oleandra | czy oleander jest trujący
+= Pełne słońce i latem dużo wody. Zimą jasno i chłodno, pięć do dziesięciu stopni. Uwaga: cała roślina jest trująca, załóż rękawiczki i trzymaj z dala od dzieci i zwierząt.
+> Wnieść oleandra | y11-01
+# Wikipedia | https://de.wikipedia.org/wiki/Oleander
+
+2454 Jak przechować dalie zimą?
+~ dalie zimą | wykopać dalie | przechować bulwy dalii
+= Po pierwszym mrozie skróć łodygi i wykop bulwy. Otrzep ziemię, wysusz i trzymaj w ciemności w około pięciu stopniach. Od maja znów posadź.
+> Wykopać dalie | y11-01
+# Tipp
+
+2455 Jak posadzić żywopłot?
+~ sadzenie żywopłotu | odległość żywopłotu od sąsiada | ile sadzonek żywopłotu na metr
+= Najlepiej w październiku: wykop rowek, daj dwie-trzy rośliny na metr, dociśnij i mocno podlej. Wcześniej zapytaj w gminie o odległość od sąsiada.
+> Posadzić żywopłot | y10-10
+# Tipp
+
+2456 Jak naprawić łyse miejsca w trawniku?
+~ dosiewka trawy | dziury w trawie
+= Wzrusz ziemię, rozsyp nasiona, dociśnij i trzymaj wilgotno dwa-trzy tygodnie. Dobre są kwiecień, maj lub wrzesień.
+> Dosiać trawę | y09-05
+# Tipp
+
+2457 Jak dbać o narzędzia ogrodowe?
+~ pielęgnacja narzędzi ogrodowych | zardzewiały sekator | czyścić szpadel
+= Zetrzyj szczotką ziemię, osusz i lekko naoliw metal. Nożyce naostrz przed zimą i powieś w suchym miejscu.
+> Zadbać o narzędzia ogrodowe | y11-05
+# Tipp
+
+2458 Ile ziemi potrzeba do podwyższonej grządki?
+~ ziemia do skrzyni warzywnej | ile worków ziemi | litry ziemi na grządkę
+= Długość razy szerokość razy wysokość w metrach razy 1000 daje litry. Skrzynia z 1,5 × 0,8 × 0,3 metra ziemi potrzebuje 360 litrów, czyli dziewięć worków po 40 litrów.
+> -
+# Tipp
+
+3773 Czy rośliny doniczkowe oczyszczają powietrze?
+~ rośliny oczyszczające powietrze | czy kwiaty czyszczą powietrze | rośliny na lepsze powietrze
+= Prawie nie. W laboratorium skrzydłokwiat i zielistka filtrują szkodliwe substancje, ale w zwykłym pokoju to nie wystarcza. Wietrzenie pomaga dużo bardziej.
+> Wywietrzyć | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Sick-Building-Syndrom
+
+3774 Jak przezimować drzewko oliwne?
+~ oliwka zimą | ochrona oliwki przed mrozem | oliwka w doniczce i mróz
+= Jasno i chłodno, najlepiej pięć do dziesięciu stopni, i mało wody. Lekki mróz znosi krótko, ale w doniczce wnieś ją na czas.
+> Wnieść oliwkę | y11-05
+# Tipp
+
+3775 Jak przezimować palmę?
+~ palma zimą | ochrona palmy przed mrozem | palma w doniczce i mróz
+= Palmy w doniczkach idą do jasnego, chłodnego pomieszczenia. Posadzonej w ogrodzie zwiąż liście u góry, przykryj ziemię liśćmi i chroń przed wilgocią.
+> Zabezpieczyć palmę | y11-05
+# Tipp
+
+3777 Jak uprawiać ogórki?
+~ uprawa ogórków | gorzkie ogórki | czego potrzebują ogórki
+= Ciepłe, osłonięte miejsce po ostatnich przymrozkach, i niech się wspinają. Podlewaj codziennie letnią wodą, bo zgorzknieją. Zbieraj często, będzie ich więcej.
+> Podlać ogórki | d1
+# Tipp
+
+3778 Jak uprawiać cukinię?
+~ uprawa cukinii | gorzka cukinia | ile krzaków cukinii
+= Siej od połowy kwietnia, po przymrozkach wysadź w żyzną ziemię, metr kwadratowy na roślinę. Dwie wystarczą rodzinie. Gorzką wyrzuć.
+> Posiać cukinię | y04-20
+# Wikipedia | https://de.wikipedia.org/wiki/Zucchini
+
+3779 Jak uprawiać sałatę?
+~ uprawa sałaty | sałata na balkonie | sałata listkowa
+= Od marca do sierpnia co dwa-trzy tygodnie siej po kilka nasion i przykryj je tylko cienko. Sałatę listkową zrywaj od zewnątrz, wtedy odrasta.
+> Dosiać sałatę | d14
+# Tipp
+
+3780 Jak uprawiać marchew?
+~ uprawa marchwi | krzywa marchew | przerywka marchwi
+= Siej od razu w luźną ziemię bez kamieni, inaczej będzie krzywa. Przerwij na trzy do pięciu centymetrów. Cebula obok odstrasza połyśnicę marchwiankę.
+> Przerwać marchew | y03-20
+# Tipp
+
+3781 Jak uprawiać cebulę?
+~ uprawa cebuli | dymka cebuli | jak głęboko cebula
+= Dymkę wciskaj od marca do kwietnia tak, by czubek było widać, co dziesięć centymetrów. Zbieraj, gdy szczypior się położy, i susz w przewiewie.
+> Posadzić cebulę | y03-25
+# Wikipedia | https://de.wikipedia.org/wiki/Küchenzwiebel
+
+3782 Jak uprawiać fasolę?
+~ uprawa fasoli | fasola tyczna | surowa fasola trująca
+= Od połowy maja na dwa-trzy centymetry w ciepłą ziemię. Fasola tyczna potrzebuje tyczki dwumetrowej. Nigdy nie jedz surowej, dopiero gotowanie niszczy truciznę.
+> Posiać fasolę | y05-15
+# Wikipedia | https://de.wikipedia.org/wiki/Gartenbohne
+
+3783 Kiedy przycinać winorośl?
+~ cięcie winorośli | przycinać winogrona | ciąć pędy winorośli
+= Późną zimą, około lutego, w dzień bez mrozu. Zeszłoroczne pędy skróć do dwóch-trzech pąków. Latem usuwaj zbyt długie pędy.
+> Przyciąć winorośl | y02-20
+# Wikipedia | https://de.wikipedia.org/wiki/Rebschnitt
+
+3784 Jak zrobić oczko wodne?
+~ zrobić oczko wodne | staw w ogrodzie | folia na oczko wodne
+= W półcieniu, w jednym miejscu co najmniej 80 centymetrów głębokości, włóknina i folia, potem żwir, rośliny i woda. Zabezpiecz małe dzieci płotkiem lub kratą.
+> Zaplanować oczko wodne | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Gartenteich
+
+3785 Co pomaga na glony w oczku wodnym?
+~ glony w oczku | zielona woda w stawie | czyścić oczko wodne
+= Wyłów glony, mniej karm ryby, dodaj roślin wodnych i zacień część wody. Jesienią wyjmuj liście, bo gnijąc karmią glony.
+> Oczyścić oczko wodne | d7
+# Tipp
+
+3786 Jak zrobić budkę lęgową?
+~ zbudować budkę lęgową | zrobić domek dla ptaków | wielkość otworu w budce
+= Z nieimpregnowanego drewna, z otworem 32 milimetry dla bogatek. Powieś do lutego na dwóch-trzech metrach, otworem na południowy wschód. Jesienią wyczyść szczotką.
+> Wyszczotkować budkę | y10-01
+# Wikipedia | https://de.wikipedia.org/wiki/Nistkasten
+
+3787 Jak zbierać i suszyć lawendę?
+~ suszenie lawendy | zbiór lawendy | woreczki z lawendą
+= Zetnij ją w suchy poranek, gdy otworzą się pierwsze kwiaty. Pęczki wieszaj na dwa tygodnie do góry nogami, ciemno i przewiewnie, potem napełnij woreczki.
+> Zebrać lawendę | y07-05
+# Tipp
+
+3788 Czy szklarnia się opłaca?
+~ kupić szklarnię | inspekt czy szklarnia
+= Tak, jeśli uprawiasz dużo warzyw: zaczynasz tygodnie wcześniej i zbierasz dłużej. Postaw ją w słońcu i wietrz w ciepłe dni. Na początek wystarczy inspekt.
+> Wywietrzyć szklarnię | d1
+# Tipp
+
+3789 Jak olejować meble ogrodowe?
+~ olejowanie mebli ogrodowych | olej do teku | dbać o drewniany stół w ogrodzie
+= Wyczyść drewno szczotką, lekko zeszlifuj i wysusz. Nałóż cienko olej i po 20 minutach zetrzyj resztę. Szmatki z olejem susz rozłożone na dworze, mogą się same zapalić.
+> Naolejować meble ogrodowe | y04-20
+# Wikipedia | https://de.wikipedia.org/wiki/Selbstentzündung

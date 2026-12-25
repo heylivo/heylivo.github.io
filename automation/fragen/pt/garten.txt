@@ -717,3 +717,267 @@
 = Corte de manhã, faça raminhos e pendure-os de cabeça para baixo num sítio arejado e escuro. Em uma a duas semanas estalam, então guarde num frasco.
 > Guardar as ervas secas | i14
 # Tipp
+
+2432 Como seco flores?
+~ secar um ramo | conservar flores | prensar flores num livro
+= Pendure o ramo de cabeça para baixo num sítio escuro e seco, cerca de duas semanas. Flores soltas ficam entre papel num livro grosso.
+> Tirar as flores secas | i14
+# Tipp
+
+2433 Como corto bem as ervas?
+~ cortar manjericão | colher hortelã | cortar cebolinho
+= No manjericão e na hortelã corte pontas inteiras acima de um par de folhas, assim a planta fica cheia. Cebolinho e salsa cortam-se em baixo.
+> Cortar as ervas | d14
+# Tipp
+
+2434 Como faço um prado florido?
+~ prado florido | semear flores do campo | faixa de flores no jardim
+= Tire a relva, solte a terra e em abril ou maio espalhe poucas sementes misturadas com areia. Calque, mantenha húmido umas semanas e corte só uma ou duas vezes por ano.
+> Semear o prado florido | y04-20
+# Tipp
+
+2435 Como construo um hotel para insetos?
+~ hotel para insetos | hotel para abelhas | casa para abelhas selvagens
+= Faça furos limpos de três a nove milímetros em madeira dura e seca, atravessados ao veio. Prenda-o bem num sítio com sol e sem chuva.
+> Pendurar o hotel de insetos | y03-01
+# Tipp
+
+2436 Onde penduro uma caixa-ninho?
+~ onde pôr uma caixa-ninho | limpar a caixa-ninho | altura da caixa-ninho
+= A dois ou três metros de altura, com o buraco para leste ou sudeste e longe dos gatos. No outono tire o ninho velho.
+> Limpar a caixa-ninho | y10-01
+# Tipp
+
+2437 Como afasto pombos da varanda?
+~ pombos na varanda | espantar pombos | ninho de pombo na varanda
+= Não deixe comida, bloqueie os poleiros e ponha uma rede. Se já houver ovos ou crias, não tire o ninho: pergunte primeiro a uma associação de animais.
+> Pôr rede contra pombos | i7
+# Tipp
+
+2438 O que ajuda contra ratos-do-campo no jardim?
+~ ratos-do-campo no jardim | algo come as raízes das plantas | túneis no jardim
+= Ponha as plantas novas num cesto de rede. Diz-se que o alho e a coroa-imperial os incomodam. Veja primeiro se não é uma toupeira, protegida em muitos países.
+> Comprar cestos de rede | i7
+# Tipp
+
+2439 O que ajuda contra a traça do buxo?
+~ traça do buxo | lagartas no buxo | buxo comido
+= Apanhe as lagartas ou tire-as com um jato forte de água para cima de um plástico. A partir de março veja de duas em duas semanas, também por dentro.
+> Ver se o buxo tem lagartas | d14
+# Tipp
+
+2440 O que ajuda contra tripes?
+~ tripes | manchas prateadas nas folhas | bichinhos pretos na planta
+= Isole a planta, dê-lhe um duche e limpe as folhas. Armadilhas azuis colantes apanham os que voam. Repita ao fim de uma semana.
+> Duche à planta contra tripes | d7
+# Tipp
+
+2441 O que ajuda contra a cochonilha?
+~ cochonilha algodão | bolinhas brancas na planta | algodão branco nas folhas
+= Isole a planta e toque nos flocos brancos com um cotonete e um pouco de álcool. Veja todas as semanas, também na base das folhas.
+> Ver a cochonilha | d7
+# Tipp
+
+2442 O que ajuda contra formigas no jardim?
+~ formigas no jardim | formigueiro no relvado | mudar um formigueiro
+= Vire um vaso com aparas de madeira ou terra sobre o ninho. Ao fim de cerca de uma semana mudaram-se: leve-as para pelo menos 30 metros dali.
+> Mudar as formigas | i7
+# Tipp
+
+2443 Que legumes são fáceis para principiantes?
+~ legumes fáceis para principiantes | primeira horta | legumes que dão sempre
+= Rabanetes, curgetes, alface de corte, feijão-verde anão e acelgas. Comece com um canteiro pequeno e poucas espécies.
+> Semear legumes | y04-10
+# Tipp
+
+2444 Quando colho curgetes, pepinos e abóboras?
+~ colher curgetes | a abóbora está madura | apanhar pepinos
+= Curgetes e pepinos novos, a curgete com 15 a 20 centímetros, assim nascem mais. A abóbora está madura quando o pé parece madeira e soa a oco.
+> Colher as curgetes | i2
+# Tipp
+
+2445 Quando colho feijão-verde, cenouras e cebolas?
+~ colher cebolas | as cenouras estão prontas | apanhar feijão-verde
+= Cebolas, quando a rama tomba e amarelece. Feijão-verde, quando parte bem. Cenouras, uns três meses depois da sementeira; tire uma para ver.
+> Colher as cebolas | y08-10
+# Tipp
+
+2446 Quando é a época dos frutos vermelhos?
+~ época dos mirtilos | quando amadurecem as framboesas | época das groselhas
+= De junho a setembro: groselhas desde o fim de junho, framboesas desde junho e as de outono até outubro, mirtilos de julho a setembro.
+> Apanhar frutos vermelhos | y07-01
+# Tipp
+
+2447 Como cuido de uma jiboia?
+~ cuidar da jiboia | planta jiboia | regar a jiboia
+= Luz mas sem sol forte, regue quando a terra em cima estiver seca. Corte os ramos compridos e ponha-os em água, ganham raízes depressa.
+> Regar a jiboia | d7
+# Tipp
+
+2448 Como cuido de uma zamioculca?
+~ zamioculca | planta ZZ | regar a zamioculca
+= Não precisa de quase nada: água de duas em duas ou três em três semanas, e aguenta sítios mais escuros. O que mais a prejudica é água a mais.
+> Regar a zamioculca | d21
+# Tipp
+
+2449 Como cuido de um fícus?
+~ cuidar do fícus | o fícus perde as folhas | ficus benjamina
+= Sítio claro sem correntes de ar e de preferência sem o mudar, senão perde folhas. Regue quando em cima estiver seco e limpe as folhas às vezes.
+> Regar o fícus | d7
+# Tipp
+
+2450 Como cuido de uma sansevéria?
+~ sansevéria | espada-de-são-jorge | língua-de-sogra
+= Pouca água de duas em duas ou três em três semanas, no inverno só uma vez por mês. Aguenta sol e sombra, mas não pés molhados.
+> Regar a sansevéria | d21
+# Tipp
+
+2451 Como cuido de um amarílis?
+~ amarílis | amarílis depois da flor | fazer o amarílis florir de novo
+= Pouca água e não sobre o bolbo. Depois da flor corte só o caule, cuide dele até agosto e deixe-o descansar seco e às escuras até novembro.
+> Voltar a regar o amarílis | y11-10
+# Tipp
+
+2452 O que faço aos jacintos e narcisos em vaso depois da flor?
+~ jacintos depois da flor | narcisos em vaso murchos | guardar bolbos de jacinto
+= Corte as flores murchas mas deixe as folhas até amarelecerem. Depois guarde os bolbos em seco e plante-os no jardim no outono.
+> Plantar os bolbos | y10-01
+# Tipp
+
+2453 Como cuido de um loendro?
+~ cuidar do loendro | o loendro é venenoso | loendro no inverno
+= Pleno sol e muita água no verão. Onde faz frio, no inverno com luz e fresco, cinco a dez graus. Atenção: toda a planta é venenosa, use luvas e afaste crianças e animais.
+> Recolher o loendro | y11-01
+# Wikipedia | https://de.wikipedia.org/wiki/Oleander
+
+2454 Como guardo as dálias no inverno?
+~ dálias no inverno | desenterrar dálias | guardar tubérculos de dália
+= Depois da primeira geada encurte os caules e tire os tubérculos. Sacuda a terra, deixe secar e guarde às escuras a cerca de cinco graus. A partir de maio, volte a plantar.
+> Desenterrar as dálias | y11-01
+# Tipp
+
+2455 Como planto uma sebe?
+~ plantar uma sebe | distância da sebe ao vizinho | quantas plantas de sebe por metro
+= De preferência em outubro: abra uma vala, duas a três plantas por metro, calque e regue bem. Pergunte antes na câmara a distância ao vizinho.
+> Plantar a sebe | y10-10
+# Tipp
+
+2456 Como arranjo as falhas no relvado?
+~ falhas no relvado | ressemear a relva | buracos na relva
+= Raspe a terra, espalhe sementes, calque e mantenha húmido duas a três semanas. São bons abril, maio ou setembro.
+> Ressemear o relvado | y09-05
+# Tipp
+
+2457 Como cuido das ferramentas de jardim?
+~ cuidar das ferramentas de jardim | tesoura de poda enferrujada | limpar a pá
+= Escove a terra, seque e unte o metal com um pouco de óleo. Afie as tesouras antes do inverno e pendure-as em seco.
+> Cuidar das ferramentas de jardim | y11-05
+# Tipp
+
+2458 Quanta terra preciso para um canteiro elevado?
+~ terra para canteiro elevado | quantos sacos de terra | litros de terra para a horta
+= Comprimento vezes largura vezes altura em metros vezes 1000 dá litros. Um canteiro com 1,5 × 0,8 × 0,3 metros de terra leva 360 litros, ou seja, nove sacos de 40.
+> -
+# Tipp
+
+3772 Quando semeio relva?
+~ relvado novo
+= De preferência de abril a maio ou do fim de agosto a setembro, com a terra morna e húmida. Cubra de leve com o ancinho, calque e mantenha húmido três semanas.
+> Regar o relvado novo | d1
+# Tipp
+
+3773 As plantas de interior limpam o ar?
+~ as plantas limpam o ar | plantas para melhor ar | plantas purificadoras
+= Quase nada. No laboratório, o lírio-da-paz e o clorofito filtram poluentes, mas numa sala normal não chega. Arejar ajuda muito mais.
+> Arejar | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Sick-Building-Syndrom
+
+3774 Como protejo uma oliveira no inverno?
+~ oliveira no inverno | proteger a oliveira da geada | oliveira em vaso com frio
+= Onde gela: com luz e fresco, de preferência cinco a dez graus, e pouca água. Aguenta uma geada leve por pouco tempo, mas em vaso recolha-a a tempo.
+> Recolher a oliveira | y11-05
+# Tipp
+
+3775 Como protejo uma palmeira no inverno?
+~ palmeira no inverno | proteger a palmeira da geada | palmeira em vaso com frio
+= As de vaso vão para dentro, com luz e fresco. A uma palmeira lá fora, onde gela, ate as folhas em cima, cubra a terra com folhas secas e mantenha-a seca.
+> Proteger a palmeira | y11-05
+# Tipp
+
+3777 Como cultivo pepinos?
+~ cultivar pepinos | pepinos amargos | o que precisam os pepinos
+= Sítio quente e abrigado depois da última geada, e deixe-os trepar. Regue todos os dias com água morna, senão ficam amargos. Colha muitas vezes e nascem mais.
+> Regar os pepinos | d1
+# Tipp
+
+3778 Como cultivo curgetes?
+~ cultivar curgetes | curgete amarga | quantas plantas de curgete
+= Semeie a partir de meados de abril e plante sem geada em terra rica, um metro quadrado por planta. Duas chegam para uma família. Se uma for amarga, deite-a fora.
+> Semear curgetes | y04-20
+# Wikipedia | https://de.wikipedia.org/wiki/Zucchini
+
+3779 Como cultivo alface?
+~ cultivar alface | alface na varanda | alface de corte
+= De março a agosto semeie umas poucas sementes de duas em duas ou três em três semanas, só com pouca terra. A alface de corte colhe-se por fora e volta a crescer.
+> Semear mais alface | d14
+# Tipp
+
+3780 Como cultivo cenouras?
+~ cultivar cenouras | cenouras tortas | desbastar cenouras
+= Semeie logo em terra solta sem pedras, senão ficam tortas. Desbaste para três a cinco centímetros. Cebolas ao lado afastam a mosca da cenoura.
+> Desbastar as cenouras | y03-20
+# Tipp
+
+3781 Como cultivo cebolas?
+~ cultivar cebolas | cebolinho para plantar | a que profundidade vão as cebolas
+= Plante os bolbinhos de março a abril com a ponta à vista, a dez centímetros uns dos outros. Colha quando a rama tombar e seque em sítio arejado.
+> Plantar cebolas | y03-25
+# Wikipedia | https://de.wikipedia.org/wiki/Küchenzwiebel
+
+3782 Como cultivo feijão?
+~ cultivar feijão | feijão de trepar | feijão cru é venenoso
+= A partir de meados de maio, a dois ou três centímetros em terra quente. O de trepar precisa de uma estaca de dois metros. Nunca cru: só a cozedura elimina o veneno.
+> Semear feijão | y05-15
+# Wikipedia | https://de.wikipedia.org/wiki/Gartenbohne
+
+3783 Quando podo a videira?
+~ podar a videira | poda da vinha | cortar as varas da videira
+= No fim do inverno, por volta de fevereiro, num dia sem geada. Encurte as varas do ano passado para dois ou três gomos. No verão tire as compridas demais.
+> Podar a videira | y02-20
+# Wikipedia | https://de.wikipedia.org/wiki/Rebschnitt
+
+3784 Como faço um lago no jardim?
+~ fazer um lago | lago de jardim | tela para lago
+= À meia-sombra, uma parte com pelo menos 80 centímetros de fundo, manta e tela, depois cascalho, plantas e água. Proteja as crianças pequenas com vedação ou grade.
+> Planear o lago | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Gartenteich
+
+3785 O que ajuda contra algas no lago?
+~ algas no lago | água verde no lago | limpar o lago
+= Tire as algas, dê menos comida aos peixes, ponha mais plantas de água e faça sombra a uma parte. No outono tire as folhas: ao apodrecer alimentam as algas.
+> Limpar o lago | d7
+# Tipp
+
+3786 Como construo uma caixa-ninho?
+~ construir uma caixa-ninho | fazer uma casa para pássaros | tamanho do buraco do ninho
+= De madeira não tratada, com um buraco de 32 milímetros para chapins-reais. Pendure-a até fevereiro a dois ou três metros, virada a sudeste. No outono escove-a.
+> Escovar a caixa-ninho | y10-01
+# Wikipedia | https://de.wikipedia.org/wiki/Nistkasten
+
+3787 Como colho e seco alfazema?
+~ secar alfazema | colher lavanda | saquinhos de alfazema
+= Corte-a numa manhã seca, quando abrirem as primeiras flores. Pendure raminhos de cabeça para baixo duas semanas, às escuras e com ar, e encha saquinhos.
+> Colher a alfazema | y07-05
+# Tipp
+
+3788 Vale a pena uma estufa?
+~ comprar uma estufa | estufa pequena para o jardim
+= Sim, se cultiva muitos legumes: começa semanas antes e colhe durante mais tempo. Ponha-a ao sol e areje em dias quentes. Para começar chega uma estufa fria baixa.
+> Arejar a estufa | d1
+# Tipp
+
+3789 Como ponho óleo nos móveis de jardim?
+~ óleo nos móveis de jardim | óleo de teca | cuidar da mesa de madeira do jardim
+= Escove a madeira, lixe de leve e deixe secar. Aplique pouco óleo e limpe o resto ao fim de 20 minutos. Seque os panos com óleo estendidos lá fora: podem arder sozinhos.
+> Óleo nos móveis de jardim | y04-20
+# Wikipedia | https://de.wikipedia.org/wiki/Selbstentzündung
