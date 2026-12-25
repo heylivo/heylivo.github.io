@@ -195,7 +195,7 @@
     // "Was weißt du über Garten?" (themen.js): Ja + zwei echte Beispielfragen
     var topic = window.livoThema ? livoThema(q) : null;
     if (topic) return { k: "can", t: topic };
-    if (m.can.test(q) && n < 9) return { k: "can", t: h.T.can + " " + tryThis(h) };
+    if (m.can.test(q) && n < 9) return { k: "can", t: h.T.can + " " + K.fill(h.T.tryq, { a: h.ex[0], b: h.ex[1] }) }; // immer dieselben Beispiele: die Ansage liegt nach dem ersten Mal im Gerät
     var how = m.how.test(q), cmd = !how && m.cmd.test(q) || m.you.test(q), short = n < 5 && !/[?¿]/.test(text), asks = how || cmd || short;
     function out(key, hits) {
       var parts = [cmd && key !== "lang" && key !== "rem" ? h.T.self : "", say(h, key, hits)];

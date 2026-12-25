@@ -245,12 +245,12 @@
   // Supabase-Funktion "speak", supabase/functions/speak). Die Ansage kommt als MP3, die letzten TTS_KEEP Ansagen
   // bleiben auf dem Gerät (Cache "livo-tts"), dieselbe Ansage wird also nicht neu geholt. Geholt wird schon beim
   // Öffnen (showGreeting), damit sie beim Tippen sofort spielt - Safari erlaubt Ton nur direkt beim Tippen.
-  // Klappt es nicht (offline, Funktion oder Schlüssel fehlt, Grenze erreicht, länger als CLOUD_WAIT), spricht wie
+  // Klappt es nicht (offline, Funktion oder Schlüssel fehlt, Grenze erreicht, länger als CLOUD_WAIT - seit 25.12.2026 9 statt 4 s, lange Antworten wechselten sonst beim ersten Mal die Stimme), spricht wie
   // bisher die Stimme des Browsers. Ein einzelner Fehler (z. B. die Funktion startet gerade) schaltet Seraphina
   // nicht ab - Livo versucht es noch einmal; erst nach 3 Fehlern in dieser Sitzung bleibt es bei der Browser-Stimme.
   // Seit 17.12.2026 alle App-Sprachen mit Seraphina (supabase/functions/speak).
   // TTS_CACHE hochzählen, wenn sich eine Stimme in speak ändert (alte Ansagen sonst im Gerät).
-  var CLOUD = { de: 1, en: 1, el: 1, es: 1, fr: 1, it: 1, nl: 1, pl: 1, pt: 1, tr: 1 }, CLOUD_WAIT = 4000, CLOUD_MAX = 10000, TTS_CACHE = "livo-tts-7", TTS_KEEP = 20;
+  var CLOUD = { de: 1, en: 1, el: 1, es: 1, fr: 1, it: 1, nl: 1, pl: 1, pt: 1, tr: 1 }, CLOUD_WAIT = 9000, CLOUD_MAX = 10000, TTS_CACHE = "livo-tts-7", TTS_KEEP = 20;
   // Englisch war Sonia, dann Emma, dann Seraphina britisch (bis 18.12.2026); Griechisch am 21.12.2026 neu im Tempo -
   // alte Ansagen aus dem Gerät löschen
   try { ["livo-tts-1", "livo-tts-2", "livo-tts-3", "livo-tts-4", "livo-tts-5", "livo-tts-6"].forEach(function (n) { caches.delete(n); }); } catch (e) {}
