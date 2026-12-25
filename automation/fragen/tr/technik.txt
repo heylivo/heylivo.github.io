@@ -669,3 +669,429 @@
 = Silikon uçları çıkar ve sabunlu suyla yıka. Izgarayı yumuşak fırçayla kuru temizle, su girmesin. Ses azsa ızgara çoğu zaman tıkalıdır.
 > Kulaklığı temizle | m1
 # Tipp
+
+2102 Laptop ekranı nasıl temizlenir?
+~ laptop ekranı temizlemek | monitörde parmak izi | bilgisayar ekranını silmek
+= Kapat ve hafif nemli mikrofiber bezle bastırmadan sil. Üstüne doğrudan bir şey püskürtme ve cam temizleyici kullanma.
+> Ekranı temizle | m1
+# Tipp
+
+2103 Çalan şarkıyı nasıl bulurum?
+~ çalan şarkıyı bulmak | şarkı tanıma | bu müzik ne
+= Shazam uygulamasıyla veya doğrudan: iPhone'da Denetim Merkezi'ndeki Shazam simgesi, Android'de Google'a “Bu şarkı ne?” diye sor.
+> -
+# Tipp
+
+2104 Telefonla metin nasıl çevrilir?
+~ telefonla metin çevirmek | menüyü kamerayla çevirmek | çeviri uygulaması
+= Google Çeviri veya DeepL'i aç, kameraya dokun ve metnin üstüne tut. Dili geziden önce indir, o zaman internetsiz de çalışır.
+> -
+# Tipp
+
+2105 Haritayı internetsiz nasıl kullanırım?
+~ internetsiz harita | Google Haritalar çevrimdışı | harita indirmek
+= Google Haritalar'da yeri ara, profil resmine dokun, “Çevrimdışı haritalar”ı seç ve bölgeyi indir. Navigasyon veri harcamaz.
+> Çevrimdışı harita indir | l2
+# Tipp
+
+2106 Konumumu nasıl paylaşırım?
+~ konum paylaşmak | canlı konum | nerede olduğumu göndermek
+= WhatsApp sohbetinde artıya veya ataşa ve “Konum”a dokun. Canlı konum sadece senin seçtiğin süre çalışır.
+> -
+# Tipp
+
+2107 Tarayıcıda gizli pencere nasıl açılır?
+~ gizli pencere | gizli sekme | geçmiş kalmadan gezinmek
+= Tarayıcı menüsünde “Yeni gizli pencere”yi seç. Cihazda geçmiş kalmaz ama internette anonim olmazsın.
+> -
+# Tipp
+
+2108 Telefonda bildirimleri nasıl kapatırım?
+~ bildirimleri kapatmak | uygulamayı sessize almak | çok fazla bildirim
+= Bildirime basılı tut ve o uygulamayı sustur. Gerisi ayarlarda “Bildirimler”de. Grupları sohbette sessize al.
+> -
+# Tipp
+
+2954 Excel'de nasıl toplama yapılır?
+~ Excelde toplama | Excel topla formülü | tabloda toplam almak
+= Boş hücreye =TOPLA(A1:A10) yaz ve Enter'a bas. Giriş sekmesindeki Σ “Otomatik Toplam” daha hızlıdır.
+> -
+# Tipp
+
+2955 Excel'de ortalama nasıl hesaplanır?
+~ Excelde ortalama | Excel yüzde hesabı | Excel eğer formülü
+= =ORTALAMA(A1:A10) ile. Yüzde için örneğin =A1*20/100 yaz. Koşullu formül şöyledir: =EĞER(A1>10;"evet";"hayır").
+> -
+# Tipp
+
+2956 Excel'de satır nasıl sabitlenir?
+~ Excelde satır sabitlemek | bölmeleri dondur | Excelde başlık hep görünsün
+= Görünüm'e, “Bölmeleri Dondur”a ve “Üst Satırı Dondur”a tıkla. Kaydırınca yerinde kalır.
+> -
+# Tipp
+
+2957 Excel'de tablo nasıl sıralanır?
+~ Excelde sıralama | Excel filtre | Excelde alfabetik sıra
+= Tabloda bir hücreye tıkla, Veri'de “A'dan Z'ye” veya “Filtre”yi seç. Önce dosyanın kopyasını al.
+> -
+# Tipp
+
+2958 Word'de sayfa numarası nasıl eklenir?
+~ Wordde sayfa numarası | sayfaları numaralamak | kapakta numara olmasın
+= Ekle'ye, sonra Sayfa Numarası'na tıkla. Kapak numarasız olsun diye altbilgide “İlk Sayfada Farklı”yı işaretle.
+> -
+# Tipp
+
+2959 Word'de içindekiler nasıl yapılır?
+~ Wordde içindekiler | otomatik içindekiler tablosu | Word başlık stilleri
+= Başlıklara Giriş'te “Başlık 1” ve “2” stillerini ver. Sonra Başvurular'a ve “İçindekiler Tablosu”na tıkla.
+> -
+# Tipp
+
+2960 Belgeyi kaydetmedim, kayboldu mu?
+~ kaydedilmeyen belge | Word dosyasını kurtarmak | Word kapandı dosya gitti
+= Programı yeniden aç, çoğu zaman dosyayı sunar. Word ve Excel'de Dosya, Bilgi, “Belgeyi Yönet” kaydedilmeyenleri gösterir.
+> -
+# Tipp
+
+2961 Bilgisayarda bir şeyi nasıl geri alırım?
+~ bilgisayarda geri almak | son işlemi geri al | yinelemek kısayolu
+= Ctrl ve Z'ye bas, Mac'te Cmd ve Z. İleri almak için Ctrl ve Y. iPhone'da telefonu hafifçe salla.
+> -
+# Tipp
+
+2962 Web sayfasında kelime nasıl aranır?
+~ sayfada kelime aramak | sitede metin bulmak | sayfada bul
+= Ctrl ve F'ye bas, Mac'te Cmd ve F, ve kelimeyi yaz. Telefonda tarayıcı menüsünde “Sayfada bul” var.
+> -
+# Tipp
+
+2963 Görev Yöneticisi nasıl açılır?
+~ görev yöneticisi | takılan programı kapatmak | Macte zorla çıkmak
+= Ctrl, Shift ve Esc'ye bas. Takılan programı seç ve “Görevi sonlandır”a tıkla. Mac'te Cmd, Option ve Esc.
+> -
+# Tipp
+
+2964 Duvar kağıdı nasıl değiştirilir?
+~ telefon duvar kağıdı | masaüstü arka planı | arka plan resmini değiştirmek
+= Telefonda fotoğrafı aç, paylaş veya menü, “Duvar kağıdı yap”. Bilgisayarda masaüstüne sağ tıkla ve “Kişiselleştir”.
+> -
+# Tipp
+
+2965 Karanlık mod nasıl açılır?
+~ karanlık mod | koyu ekran | ekran gece modu
+= Ayarlarda Ekran bölümünde “Koyu”yu seç. Genelde akşam kendiliğinden açılmasını da ayarlarsın.
+> -
+# Tipp
+
+2966 Telefonun dili nasıl değiştirilir?
+~ telefonun dilini değiştirmek | telefon yabancı dilde | telefonu Türkçe yapmak
+= Ayarları aç, “Genel” veya “Sistem”, sonra “Dil”. Bulamazsan dişli çarkı ve dünya simgesini ara.
+> -
+# Tipp
+
+2967 Ekran dönmesi nasıl kapatılır?
+~ ekran dönmesini kapatmak | ekran kendiliğinden dönüyor | ekranı dik kilitlemek
+= Yukarıdan hızlı menüyü çek ve “Otomatik döndür”e veya oklu kilide dokun.
+> -
+# Tipp
+
+2968 Telefon ekranı nasıl kaydedilir?
+~ telefon ekranını kaydetmek | ekran kaydı | ekranı videoya almak
+= Hızlı menüyü aç ve “Ekran kaydı”na dokun. Düğme yoksa Düzenle ile ekle.
+> -
+# Tipp
+
+2969 Telefon fabrika ayarlarına nasıl döner?
+~ telefonu tamamen silmek
+= Önce yedekle ve hesabından çık, sonra ayarlar, “Sistem” veya “Genel” ve “Sıfırla”. Ardından cihazdaki her şey silinir.
+> Telefonu yedekle | i0
+# Tipp
+
+2970 Silinen fotoğrafları nasıl geri alırım?
+~ silinen fotoğraflar | yanlışlıkla silinen resimler | fotoğraf kurtarmak
+= Fotoğraf uygulamasında “Son silinenler” veya “Çöp kutusu”na bak. Genelde 30 gün kalır. Bulutuna da bak.
+> -
+# Tipp
+
+2971 Yolda pili nasıl idare ederim?
+~ yolda pil tasarrufu | pil bitmek üzere | hangi powerbank
+= Güç tasarrufunu aç, ekranı karart, konum ve Bluetooth'u kapat. Acil durumda uçak modu. 10.000 mAh powerbank yaklaşık iki şarj verir.
+> Powerbank'i şarj et | d7
+# Tipp
+
+2972 mAh ne demek?
+~ mAh | miliamper saat | pil kapasitesi
+= Pilin ne kadar depoladığını söyler. Ne kadar çoksa o kadar uzun gider. Telefonlarda genelde 4.000 ile 6.000 mAh vardır.
+> -
+# Tipp
+
+2973 RAM ile sabit disk arasındaki fark nedir?
+~ RAM mi disk mi | RAM nedir | SSD nedir
+= RAM çalışan her şeyin belleğidir, kapanınca boşalır. Disk veya SSD kalıcı saklar. Normal iş için genelde 16 GB RAM yeter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+2974 Tarayıcı nedir?
+~ internet tarayıcısı | Chrome mu Firefox mu | tarayıcı ile Google farkı
+= Web sayfalarına baktığın programdır, örneğin Chrome, Firefox, Safari veya Edge. Google ise arama motorudur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Webbrowser
+
+2975 İşletim sistemi nedir?
+~ işletim sistemi | Windows nedir | iOS nedir
+= Cihazın onsuz çalışmadığı temel yazılımdır: bilgisayarda Windows, macOS ve Linux, telefonda Android ve iOS.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betriebssystem
+
+2976 Uygulama nedir?
+~ telefon uygulaması nedir | uygulama nereden indirilir | uygulamalar güvenli mi
+= Telefon için küçük programdır. Sadece App Store veya Play Store'dan indir, önce yorumlara ve izinlere bak.
+> -
+# Tipp
+
+2977 Algoritma nedir?
+~ algoritma | algoritma basit anlatım | sosyal medya algoritması
+= Bir sorunu çözen sabit adımlar dizisidir, yemek tarifi gibi. Sosyal medyada ne göreceğine o karar verir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Algorithmus
+
+2978 IP adresi nedir?
+~ IP adresi | IP adresim ne gösterir | IP ile beni bulmak
+= Bağlantının internetteki numarasıdır. Siteler yaklaşık bölgeni görür ama tam adresini görmez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/IP-Adresse
+
+2979 Bluetooth nedir?
+~ Bluetooth ne demek | Bluetooth menzili | Bluetooth mu wifi mı
+= Yaklaşık on metreye kadar kısa mesafe telsizidir: kulaklık, saat veya araba. İnternet wifi'den gelir. Adı Danimarka kralı Harald Mavidiş'ten gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bluetooth
+
+2980 NFC ne demek?
+~ NFC | telefonla ödemek | temassız ödeme ayarı
+= Birkaç santimlik telsizdir. Temassız ödersin: kartını Apple Pay, Google Cüzdan veya bankanın uygulamasına ekle, telefonu aç ve okuyucuya tut.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Near_Field_Communication
+
+2981 Passkey nedir?
+~ passkey | geçiş anahtarı | şifresiz giriş
+= Şifre yerine cihazındaki anahtardır. Parmak izi, yüz veya PIN ile girersin. Kimse kandırıp alamadığı için daha güvenlidir.
+> Passkey kur | i7
+# Tipp
+
+2982 Şifre yöneticisi nedir?
+~ şifreleri güvenli saklamak | şifrelerimi nerede tutayım
+= Bütün şifreleri kilitli saklayan programdır. Sen sadece bir güçlü şifre hatırlarsın. iPhone, Android ve birçok tarayıcıda hazır vardır.
+> Şifre yöneticisi kur | i7
+# Tipp
+
+2983 Spam nedir, ne yapmalıyım?
+~ spam | istenmeyen e-posta | gereksiz postalar
+= İstenmeyen toplu postadır. Cevap verme, tıklama, spam olarak işaretle ve sil. Ara sıra klasörde gerçek bir şey var mı bak.
+> Spam klasörüne bak | d14
+# Tipp
+
+2984 Truva atı veya bilgisayar virüsü nedir?
+~ truva atı | kötü amaçlı yazılım | bilgisayar virüsü
+= Veri çalan veya cihazı kilitleyen zararlı programlardır. Her şeyi güncel tut, yabancı ekleri açma ve yedek al. Windows'ta iyi koruma hazırdır.
+> Yedek al | m1
+# Tipp
+
+2985 Bilgisayarım kilitlendi ve para istiyor, ne yapmalıyım?
+~ bilgisayar kilitlendi para istiyor | fidye yazılımı | sahte Microsoft uyarısı
+= Ödeme ve numarayı arama, Microsoft kendiliğinden asla aramaz. İnterneti kes, yeniden başlat ve dosyalar gerçekten şifrelendiyse şikâyetçi ol.
+> Şikâyette bulun | i0
+# Tipp
+
+2986 Deepfake veya yapay zeka resmi nasıl anlaşılır?
+~ deepfake | yapay zeka resmini tanımak | bu fotoğraf gerçek mi
+= Ellere, kulaklara, yazıya ve gölgelere bak, resmi Google'da ara. Tanıdık biri telefonda aniden para isterse kapat ve eski numarasını ara.
+> -
+# Tipp
+
+2987 Akıllı televizyonu nasıl hızlandırırım?
+~ akıllı televizyon yavaş | televizyon uygulaması takılıyor | televizyonu güncellemek
+= Fişini bir dakika çek, güncelleme ara ve az kullandığın uygulamaları sil. Olmazsa uygulamadan çık ve yeniden gir.
+> -
+# Tipp
+
+2988 Kaybolan televizyon kanallarını nasıl bulurum?
+~ kaybolan kanallar | kanal arama televizyon | televizyonda kanal eksik
+= Menüde Kanallar bölümünde otomatik aramayı başlat, kablo, uydu veya anten seç. Sonra kanalları sıralayabilirsin.
+> -
+# Tipp
+
+2989 Kumanda çalışmıyor, ne yapmalıyım?
+~ televizyon kumandası bozuk | kumandayı kaybettim
+= Pilleri değiştir, uçları sil ve alıcının önünde bir şey var mı bak. Telefon kamerasında basınca çoğu zaman ışık görünür. Birçok televizyonun kumanda uygulaması vardır.
+> Pil al | i1
+# Tipp
+
+2990 Televizyon için hangi kablo gerekir?
+~ televizyon kablosu | HDMI kablo | soundbar bağlamak
+= Görüntü ve ses için HDMI. Soundbar “HDMI ARC” veya “eARC” girişine takılır. Kısa mesafede pahalı kablo daha iyi değildir.
+> -
+# Tipp
+
+2991 OLED, QLED ve LCD arasındaki fark nedir?
+~ OLED mi QLED mi | OLED mi LCD mi | hangi televizyon ekranı iyi
+= OLED'de her nokta kendi ışır, siyah gerçekten siyahtır. QLED ve LCD'nin arkasında ışık vardır, çoğu zaman daha parlaktır, güneşli odaya uygundur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Organische_Leuchtdiode
+
+2992 Modem nasıl kurulur?
+~ modem kurmak | yeni modem bağlamak | modem arayüzü
+= Elektriğe ve internet prizine bağla, telefonda etiketteki wifi'yi seç ve orada yazan adresi tarayıcıda aç. Bilgilerini gir ve şifreyi değiştir.
+> Modem güncellemesine bak | m6
+# Tipp
+
+2993 Misafir wifi'si nasıl kurulur?
+~ misafir ağı | konuklara ayrı internet
+= Modem ayarlarında kablosuz bölümünde “Misafir ağı”nı aç ve ayrı şifre ver. Misafirler cihazlarını görmez.
+> -
+# Tipp
+
+2994 Yazıcı nasıl temizlenir?
+~ yazıcı temizlemek | kafa temizliği
+= Yazıcı menüsünde “Kafa temizliği”ni en fazla iki üç kez başlat. Haftada bir renkli bir şey bas, mürekkep kurumaz.
+> Test sayfası bas | d7
+# Tipp
+
+2995 Yazıcıda kağıt sıkıştı, ne yapmalıyım?
+~ yazıcıda kağıt sıkıştı | kağıt sıkışması | yazıcı kağıdı eğri çekiyor
+= Kapat, fişi çek ve kağıdı gidiş yönünde yavaşça çıkar, arkaya da bak. Sonra kağıtları havalandır ve düz koy.
+> -
+# Tipp
+
+2996 Eski fotoğraf ve videoları nasıl dijitale çeviririm?
+~ eski fotoğrafları dijitale çevirmek | VHS kaset aktarmak | dia taramak
+= Fotoğraflar gün ışığında flaşsız tarama uygulamasıyla iyi olur. Çok dia, negatif veya VHS için servis değer. Her şeyi iki yere kaydet.
+> Eski fotoğrafları yedekle | i30
+# Tipp
+
+2997 Anket nasıl yapılır veya ortak tarih nasıl bulunur?
+~ anket yapmak | herkese uyan tarih | WhatsApp anketi
+= WhatsApp sohbetinde artıdan “Anket” ile. Çok kişilik tarih için Doodle gibi bir site yardım eder.
+> Tarihi belirle | i3
+# Tipp
+
+2998 Yurt dışını bedava nasıl ararım?
+~ yurt dışını bedava aramak | ülke kodu | uluslararası arama
+= Wifi üzerinden WhatsApp, FaceTime veya Signal ile. Normal aramada önce ülke kodu: Türkiye +90, Almanya +49, Hollanda +31, Avusturya +43.
+> -
+# Tipp
+
+2999 Roaming ne demek?
+~ roaming | gemide veya yurt dışında telefon
+= Telefonun yurt dışında yabancı ağ kullanır. Türk hattıyla bu pahalı olabilir: önce paket al veya veri dolaşımını kapat. AB hattı AB içinde genelde ek ücret ödemez.
+> Veri dolaşımını kapat | i0
+# Bundesnetzagentur | https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Roaming/start.html
+
+3000 Tarayıcı geçmişini nasıl silerim?
+~ arama geçmişini temizlemek | önbelleği temizlemek
+= Bilgisayarda Ctrl, Shift ve Delete'e bas ve süreyi seç. Telefonda tarayıcı menüsünde “Geçmiş” veya “Gizlilik”.
+> -
+# Tipp
+
+3001 Hangi uygulamalar konumumu kullanıyor?
+~ konumumu kullanan uygulamalar | uygulama izinleri | uygulama mikrofonumu kullanıyor
+= Ayarlarda “Gizlilik” bölümünde hangi uygulama konum, mikrofon veya kamera kullanıyor görürsün. Gereksiz izinleri kaldır.
+> Uygulama izinlerine bak | m6
+# Tipp
+
+3002 Fotokitap nasıl yapılır?
+~ fotokitap yapmak | hediye fotoğraf albümü | fotokitap önerileri
+= En iyi 60 ile 100 resmi bir klasöre koy, program dağıtsın, sen sadece düzelt. Hediyeyi iki hafta önce sipariş et.
+> Fotokitap sipariş et | i14
+# Tipp
+
+3004 Bilgisayar veya televizyon ne kadar elektrik harcar?
+~ televizyonun elektrik tüketimi | bilgisayar elektrik gideri | elektrik tüketimi hesaplamak
+= Watt çarpı saat bölü 1.000 kilovatsaat eder. 100 watt televizyon günde dört saatte yılda yaklaşık 146 kilovatsaat harcar. Bunu kendi fiyatınla çarp.
+> -
+# Tipp
+
+3005 Eski laptopu ne yapmalıyım?
+~ laptopu atmak | eski laptopu hızlandırmak
+= SSD ve daha çok RAM ile çoğu zaman yine hızlanır. Yoksa verileri sil, sıfırla ve sat veya bağışla. Bozuk cihazı elektronik atık noktasına ver.
+> Eski laptopu temizle | i14
+# Tipp
+
+3542 Şifremi nasıl değiştiririm?
+~ şifremi değiştirmek | hesap için yeni şifre
+= Uygulamada veya sitede ayarlar, “Hesap” veya “Güvenlik”te. Unuttuysan girişte “Şifremi unuttum”a dokun, e-postayla bağlantı gelir.
+> Şifreyi değiştir | i0
+# Tipp
+
+3544 PDF nasıl imzalanır?
+~ PDF imzalamak | telefonda imza atmak | belgeyi bilgisayarda imzalamak
+= iPhone ve Mac'te “İşaretle” ve “İmza” ile, yoksa Adobe Reader'da “Doldur ve İmzala” ile bedava. Bazı sözleşmeler yine ıslak imza ister.
+> -
+# Tipp
+
+3547 Bilgisayarım başlamıyor, ne yapmalıyım?
+~ bilgisayar başlamıyor | PC açılmıyor | bilgisayar çalışıyor ekran siyah
+= Kabloyu ve prizi kontrol et, her şeyi çıkar, tuşu 15 saniye basılı tut, sonra aç. Işık yanıyor ama ekran siyahsa başka monitör dene.
+> -
+# Tipp
+
+3551 Router nedir?
+~ modemi nereye koymalı | evde modem
+= Evini internete bağlayan ve wifi dağıtan cihazdır, çoğu zaman modem denir. Açıkta, yüksekte ve evin ortasında dursun, dolapta değil.
+> -
+# Tipp
+
+3552 Fiber internet nedir?
+~ fiber internet | fiber mi ADSL mi | fibere değer mi
+= Verileri ışıkla taşıyan ince cam kablodur, ADSL'den çok daha hızlı ve sağlamdır. Kapıda hiçbir şey imzalama, önce fiyatı karşılaştır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glasfasernetz
+
+3553 USB-C nedir?
+~ USB-C girişi | yeni telefonlarda hangi giriş
+= İki yönde de giren düz oval fiştir. AB'de yeni telefon, tablet ve kulaklıklarda 2024 sonundan, laptoplarda nisan 2026'dan beri zorunludur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/USB-C
+
+3554 Akıllı saat nedir?
+~ akıllı saat | akıllı saat işe yarar mı | telefonuma hangi saat uyar
+= Mesajları gösteren, adım, nabız ve uykuyu ölçen saattir. Telefonuna uysun: Apple Watch sadece iPhone ile çalışır.
+> Saati şarj et | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Smartwatch
+
+3555 Streaming nedir?
+~ internetten dizi izlemek | bedava dizi izleme
+= Hiçbir şey kaydetmeden doğrudan internetten izler veya dinlersin. TRT'nin tabii uygulamasında bedava içerik vardır. Bir aydır kullanmadığın abonelikleri iptal et.
+> Yayın aboneliklerine bak | m3
+# Wikipedia | https://de.wikipedia.org/wiki/Streaming_Media
+
+3556 Hashtag nedir?
+~ hashtag | kelimenin önündeki kare işareti | etiket ne işe yarar
+= Önünde kare işareti olan anahtar kelimedir, örneğin #tatil. Dokununca aynı konuda başka gönderiler görürsün.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hashtag
+
+3557 Mim nedir?
+~ mim | meme ne demek | internetteki komik resim
+= İnternette sürekli yeni yazılarla paylaşılan komik resim veya videodur. İngilizcesi “meme”dir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internetphänomen
+
+3558 TikTok nedir?
+~ TikTok yaş sınırı | çocuklar için TikTok
+= Çin'den kısa video uygulamasıdır, 13 yaşından itibaren izinlidir. Durmadan yeni video önerir. Çocuklar için süre sınırı ve aile eşleştirmesi kur.
+> Süre sınırı koy | i1
+# Wikipedia | https://de.wikipedia.org/wiki/TikTok
+
+3559 Dark web nedir?
+~ dark web | dark web yasak mı | Tor tarayıcı
+= İnternetin sadece Tor gibi programlarla girilen gizli bölümüdür. Girmek çoğu ülkede yasaldır, oradaki ticaretin çoğu değildir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Darknet
+
+3560 Veri koruma nedir?
+~ veri koruma | KVKK | firma benim hakkımda ne saklıyor
+= Kişisel bilgilerinin korunmasıdır. Her firmaya senin hakkında ne sakladığını sorabilir ve silinmesini isteyebilirsin. Türkiye'de en geç 30 günde cevap vermelidir.
+> Firmanın cevabına bak | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung

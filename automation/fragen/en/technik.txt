@@ -669,3 +669,429 @@
 = Take off the silicone tips and wash them in soapy water. Clean the mesh dry with a soft brush, let no water in. If they're quiet, the mesh is often blocked.
 > Clean the headphones | m1
 # Tipp
+
+2102 How do I clean a laptop screen?
+~ clean a laptop screen | fingerprints on the monitor | wipe the computer screen
+= Switch it off and wipe without pressure using a slightly damp microfibre cloth. Don't spray anything directly on it and don't use glass cleaner.
+> Clean the screen | m1
+# Tipp
+
+2103 How do I find out which song is playing?
+~ which song is playing | recognise a song | what is this music
+= With the Shazam app or directly: on iPhone tap the Shazam symbol in the Control Centre, on Android ask Google “What song is this?”.
+> -
+# Tipp
+
+2104 How do I translate a text with my phone?
+~ translate a text with my phone | translate a menu with the camera | translation app
+= Open Google Translate or DeepL, tap the camera and hold it over the text. Download the language before your trip, then it also works without internet.
+> -
+# Tipp
+
+2105 How do I use maps offline?
+~ use maps offline | Google Maps without internet | download an offline map
+= In Google Maps search for the place, tap your profile picture, “Offline maps” and download the area. Navigation then works without mobile data.
+> Download offline map | l2
+# Tipp
+
+2106 How do I share my location?
+~ share my location | send live location | send where I am
+= In a WhatsApp chat tap the plus or paper clip and “Location”. Live location runs only as long as you set it.
+> -
+# Tipp
+
+2107 How do I open a private browser window?
+~ private browser window | incognito mode | browse without history
+= Choose “New incognito window” or “Private window” in the browser menu. No history stays on the device. It doesn't make you anonymous on the internet.
+> -
+# Tipp
+
+2108 How do I stop notifications on my phone?
+~ stop notifications | turn off app notifications | too many messages from apps
+= Press and hold a notification to silence that app right away. The rest is in settings under “Notifications”. Mute groups in the chat.
+> -
+# Tipp
+
+2954 How do I add up numbers in Excel?
+~ add up in Excel | Excel sum formula | total in a spreadsheet
+= Type =SUM(A1:A10) in the empty cell and press Enter. The Σ “AutoSum” button on the Home tab is faster.
+> -
+# Tipp
+
+2955 How do I calculate the average in Excel?
+~ average in Excel | Excel percent formula | Excel if formula
+= With =AVERAGE(A1:A10). For per cent write for example =A1*19%. An if formula looks like this: =IF(A1>10,"yes","no").
+> -
+# Tipp
+
+2956 How do I freeze a row in Excel?
+~ freeze a row in Excel | freeze panes | keep the header visible in Excel
+= Click View, then “Freeze Panes” and “Freeze Top Row”. It then stays put when you scroll.
+> -
+# Tipp
+
+2957 How do I sort a table in Excel?
+~ sort in Excel | Excel filter | sort a list alphabetically in Excel
+= Click a cell in the table, then under Data on “A to Z” or “Filter”. Make a copy of the file first.
+> -
+# Tipp
+
+2958 How do I add page numbers in Word?
+~ page numbers in Word | Word number the pages | no page number on the cover
+= Click Insert, then Page Number. For a cover without a number tick “Different First Page” in the footer.
+> -
+# Tipp
+
+2959 How do I make a table of contents in Word?
+~ table of contents in Word | automatic contents page | Word headings contents
+= Give the headings the styles “Heading 1” and “2” on the Home tab. Then click References and “Table of Contents”.
+> -
+# Tipp
+
+2960 I didn't save my document, is it gone?
+~ document not saved | recover unsaved Word file | Word crashed file gone
+= Open the program again, often it offers you the file. In Word and Excel, File, Info, “Manage Document” lists unsaved files.
+> -
+# Tipp
+
+2961 How do I undo something?
+~ undo something | undo on the computer | redo shortcut
+= Press Ctrl and Z, on a Mac Cmd and Z. Ctrl and Y goes forward again. On an iPhone gently shake the phone.
+> -
+# Tipp
+
+2962 How do I search for a word on a web page?
+~ search for a word on a web page | find text on a website | find in page
+= Press Ctrl and F, on a Mac Cmd and F, and type the word. On the phone it's in the browser menu as “Find in page”.
+> -
+# Tipp
+
+2963 How do I open Task Manager?
+~ open Task Manager | close a program that hangs | force quit on Mac
+= Press Ctrl, Shift and Esc. Select the program that hangs and click “End task”. On a Mac use Cmd, Option and Esc.
+> -
+# Tipp
+
+2964 How do I change the wallpaper?
+~ change the wallpaper on the phone | desktop background | new background picture
+= Phone: open the photo, share or menu, “Use as wallpaper”. PC: right-click the desktop and choose “Personalise”.
+> -
+# Tipp
+
+2965 How do I turn on dark mode?
+~ turn on dark mode | dark screen setting | night mode display
+= Set “Dark” in settings under Display. You can usually also have it switch on by itself in the evening.
+> -
+# Tipp
+
+2966 How do I change the language on my phone?
+~ change the language on my phone | phone is in the wrong language | set phone to English
+= Open settings, then “General” or “System” and “Language”. If you're lost, look for the gear and then for the globe symbol.
+> -
+# Tipp
+
+2967 How do I turn off screen rotation?
+~ turn off screen rotation | screen keeps rotating | lock the screen upright
+= Swipe down from the top into quick settings and tap “Auto-rotate” or the lock with the arrow.
+> -
+# Tipp
+
+2968 How do I record my phone screen?
+~ record my phone screen | screen recording | film the display
+= Open quick settings and tap “Screen recording”. If the button is missing, add it there through Edit.
+> -
+# Tipp
+
+2969 How do I factory reset my phone?
+~ factory reset | reset the phone completely | erase everything on the phone
+= First back up and sign out of your account, then settings, “System” or “General” and “Reset”. After that everything on the device is erased.
+> Back up the phone | i0
+# Tipp
+
+2970 How do I get deleted photos back?
+~ get deleted photos back | recover photos | pictures deleted by mistake
+= Look in the photo app under “Recently deleted” or “Bin”. Pictures usually stay there for 30 days. Check your cloud too.
+> -
+# Tipp
+
+2971 How do I save battery on the go?
+~ save battery on the go | battery almost empty | how big a power bank
+= Turn on power saving, dim the screen, switch off location and Bluetooth. In an emergency flight mode helps. A small 10,000 mAh power bank gives about two charges.
+> Charge the power bank | d7
+# Tipp
+
+2972 What does mAh mean?
+~ mAh | milliamp hours | battery capacity meaning
+= It says how much a battery stores. The more, the longer it lasts. Phones usually have 4,000 to 6,000 mAh.
+> -
+# Tipp
+
+2973 What is the difference between RAM and a hard drive?
+~ RAM or hard drive | what is RAM | what is an SSD
+= RAM is the working memory for everything that is running, it's empty after switching off. A hard drive or SSD stores permanently. For normal work 16 GB of RAM is usually enough.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+2974 What is a browser?
+~ Chrome or Firefox | difference between browser and Google
+= The program you use to view web pages, for example Chrome, Firefox, Safari or Edge. Google is a search engine.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Webbrowser
+
+2975 What is an operating system?
+~ operating system | what is Windows | what is iOS
+= The basic software a device can't run without: Windows, macOS and Linux on computers, Android and iOS on phones.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betriebssystem
+
+2976 What is an app?
+~ where to download apps | are apps safe
+= A small program for the phone. Get apps only from the App Store or Play Store and check ratings and permissions first.
+> -
+# Tipp
+
+2977 What is an algorithm?
+~ algorithm | algorithm explained simply | social media algorithm
+= A fixed series of steps to solve a problem, like a recipe. On social networks it decides what you get to see.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Algorithmus
+
+2978 What is an IP address?
+~ IP address | what does my IP show | can someone find me by IP
+= The number your connection is reached by on the internet. Websites can roughly see which area you're in, but not your exact address.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/IP-Adresse
+
+2979 What is Bluetooth?
+~ Bluetooth range | Bluetooth or wifi
+= Radio for short distances, usually up to about ten metres: headphones, watch or car. The internet comes through wifi. It's named after the Danish king Harald Bluetooth.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bluetooth
+
+2980 What does NFC mean?
+~ NFC | pay with the phone | set up contactless payment
+= Radio over a few centimetres. You use it for contactless payment: add a card to Apple Pay or Google Wallet, unlock the phone and hold it to the reader.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Near_Field_Communication
+
+2981 What is a passkey?
+~ passkey | sign in without a password | passkey or password
+= A key on your device instead of a password. You sign in with fingerprint, face or PIN. It's safer because nobody can phish it.
+> Set up a passkey | i7
+# Tipp
+
+2982 What is a password manager?
+~ store passwords safely | where to keep passwords
+= A program that stores all passwords encrypted. You only remember one strong one. iPhone, Android and many browsers already have one built in.
+> Set up a password manager | i7
+# Tipp
+
+2983 What is spam and what do I do with it?
+~ spam | junk mail in the inbox | unwanted emails
+= Unwanted mass mail. Don't reply, don't click, mark as spam and delete. Now and then check the spam folder for something real.
+> Check the spam folder | d14
+# Tipp
+
+2984 What is a trojan or computer virus?
+~ trojan | computer virus meaning
+= Harmful programs that steal data or lock devices. Keep everything up to date, open no strange attachments and make backups. Windows already includes good virus protection.
+> Make a backup | m1
+# Tipp
+
+2985 My computer is locked and wants money, what do I do?
+~ computer locked and wants money | ransomware | fake Microsoft warning
+= Don't pay and don't call the number, Microsoft never rings on its own. Disconnect the internet, restart the browser or PC and, if files really are encrypted, report it to the police.
+> Report it to the police | i0
+# Tipp
+
+2986 How do I spot a deepfake or AI picture?
+~ deepfake | spot an AI picture | is this picture real
+= Look at hands, ears, writing and shadows and check the picture with Google image search. If a familiar caller suddenly wants money, hang up and call their old number.
+> -
+# Tipp
+
+2987 How do I make my smart TV faster?
+~ smart TV slow | TV app hangs | smart TV update
+= Unplug it for a minute, then look for an update and delete apps you rarely use. If that doesn't help, sign out of the app and in again.
+> -
+# Tipp
+
+2988 How do I find lost TV channels again?
+~ lost TV channels | TV channel scan | channels are missing on the TV
+= Start the automatic scan in the menu under Channels or Reception and choose cable, satellite or aerial. Then you can sort the channels.
+> -
+# Tipp
+
+2989 My remote control doesn't work, what do I do?
+~ remote control doesn't work | TV remote broken | lost the remote
+= Change the batteries, wipe the contacts and check nothing blocks the receiver. Through the phone camera you often see a light when pressing. Many TVs have an app as a replacement.
+> Buy batteries | i1
+# Tipp
+
+2990 Which cable do I need for the TV?
+~ cable for the TV | HDMI cable | connect a soundbar
+= HDMI for picture and sound. A soundbar goes into the port marked “HDMI ARC” or “eARC”. Expensive cables are no better over short distances.
+> -
+# Tipp
+
+2991 What is the difference between OLED, QLED and LCD?
+~ OLED or QLED | OLED or LCD | which TV technology is best
+= With OLED each dot lights itself, black is really black. QLED and LCD have a light behind and are often brighter, good for sunny rooms.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Organische_Leuchtdiode
+
+2992 How do I set up a router?
+~ set up a router | connect a new router | router login page
+= Connect the router to power and the socket, then on your phone choose the wifi from the sticker and open the address printed there in the browser. Enter your access data and change the password.
+> Check router update | m6
+# Tipp
+
+2993 How do I set up guest wifi?
+~ set up guest wifi | guest network | separate wifi for visitors
+= Switch on “Guest access” in the router settings under wifi and give it its own password. Guests then can't see your devices.
+> -
+# Tipp
+
+2994 How do I clean the printer?
+~ clean the printer | printer prints stripes | clean the print head
+= Start “Print head cleaning” in the printer menu, two or three times at most. Print something in colour once a week so the ink doesn't dry out.
+> Print a test page | d7
+# Tipp
+
+2995 Paper jam in the printer, what do I do?
+~ paper jam | paper stuck in the printer | printer pulls in paper crooked
+= Switch off, unplug and pull the paper out slowly in the direction it travels, check the back too. Then fan the paper and put it in straight.
+> -
+# Tipp
+
+2996 How do I digitise old photos and videos?
+~ digitise old photos | digitise VHS tapes | scan slides
+= Photos work well with a scan app in daylight without flash. For many slides, negatives or VHS tapes a service is worth it. Save everything twice.
+> Back up old photos | i30
+# Tipp
+
+2997 How do I create a poll or find a date that suits everyone?
+~ create a poll | find a date for everyone | WhatsApp poll
+= In a WhatsApp chat use the plus and “Poll”. For dates with many people a site like Doodle helps.
+> Set the date | i3
+# Tipp
+
+2998 How do I call abroad for free?
+~ call abroad for free | dial code for another country | international calls
+= Over wifi with WhatsApp, FaceTime or Signal. For a normal call dial the country code first: UK +44, USA +1, Germany +49, Greece +30.
+> -
+# Tipp
+
+2999 What does roaming mean?
+~ roaming | data roaming on or off | phone on a ship or outside Europe
+= Your phone uses a foreign network abroad. With an EU contract it usually costs nothing extra in the EU. Elsewhere or on ships it can get expensive: switch off data roaming.
+> Switch off data roaming | i0
+# Bundesnetzagentur | https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Roaming/start.html
+
+3000 How do I delete my browser history?
+~ delete browser history | clear search history | clear the cache
+= On a PC press Ctrl, Shift and Del and choose the period. On the phone it's in the browser menu under “History” or “Privacy”.
+> -
+# Tipp
+
+3001 How do I see which apps use my location?
+~ which apps use my location | app permissions | app uses my microphone
+= In settings under “Privacy” you see which app uses location, microphone or camera. Take away all rights they don't need.
+> Check app permissions | m6
+# Tipp
+
+3002 How do I make a photo book?
+~ make a photo book | photo album as a present | photo book tips
+= First put your 60 to 100 best pictures in a folder, let the provider's software arrange them and only adjust. Order presents two weeks ahead.
+> Order the photo book | i14
+# Tipp
+
+3004 How much electricity does a computer or TV use?
+~ electricity use of a TV | what does the computer cost in electricity | work out power use
+= Watts times hours divided by 1,000 gives kilowatt hours. A 100 watt TV at four hours a day uses about 146 kilowatt hours a year. Multiply that by your price.
+> -
+# Tipp
+
+3005 What do I do with an old laptop?
+~ old laptop | dispose of a laptop | make an old laptop faster
+= With an SSD and more RAM it's often quick again. Otherwise erase the data, reset it and sell or donate it. Take broken devices to the recycling centre.
+> Erase the old laptop | i14
+# Tipp
+
+3542 How do I change my password?
+~ change my password | new password for my account | reset a password
+= In the app or on the website under settings, “Account” or “Security”. If you forgot it, tap “Forgot password” when signing in and you'll get a link by email.
+> Change the password | i0
+# Tipp
+
+3544 How do I sign a PDF?
+~ sign a PDF | digital signature | sign a document on the phone
+= On iPhone and Mac with “Markup” and “Signature”, otherwise free in Adobe Reader under “Fill & Sign”. Some contracts still need ink on paper.
+> -
+# Tipp
+
+3547 My computer won't start, what do I do?
+~ computer won't start | PC won't boot | PC on but screen black
+= Check the power lead and socket, unplug all devices and hold the power button for 15 seconds, then start again. If it lights up but the screen stays black, try another monitor.
+> -
+# Tipp
+
+3551 What is a router?
+~ where to put the router | router in the flat
+= The device that connects your home to the internet and spreads the wifi. Put it in the open, high up and in the middle of the home, not in a cupboard.
+> -
+# Tipp
+
+3552 What is fibre internet?
+~ fibre internet | fibre or DSL | is fibre worth it
+= A cable of fine glass that carries data as light, much faster and steadier than DSL over copper. Don't sign anything at the door, compare the price first.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glasfasernetz
+
+3553 What is USB-C?
+~ USB-C plug | which plug do new phones have
+= The flat oval plug that fits either way up. In the EU new phones, tablets and headphones have needed it since the end of 2024, new laptops since April 2026. Fast charging needs a suitable charger.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/USB-C
+
+3554 What is a smartwatch?
+~ smartwatch | is a smartwatch useful | which watch fits my phone
+= A watch that shows messages and measures steps, pulse and sleep. Make sure it fits your phone, an Apple Watch only works with an iPhone.
+> Charge the watch | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Smartwatch
+
+3555 What is streaming?
+~ watch series online | free streaming
+= You watch or listen straight from the internet without saving anything. Public broadcasters often have free offers, such as BBC iPlayer. Cancel subscriptions you haven't used for a month.
+> Check streaming subscriptions | m3
+# Wikipedia | https://de.wikipedia.org/wiki/Streaming_Media
+
+3556 What is a hashtag?
+~ hashtag | hash sign before a word | what are hashtags for
+= A keyword with a # in front, for example #holiday. Tap it to see other posts on the same topic.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hashtag
+
+3557 What is a meme?
+~ meme | what does meme mean | how do you pronounce meme
+= A funny picture or video that keeps getting new captions and is shared online. It's pronounced “meem”.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internetphänomen
+
+3558 What is TikTok?
+~ TikTok age limit | TikTok for children
+= An app for short videos, from China, allowed from age 13. It keeps suggesting new clips without end. For children set a time limit and Family Pairing.
+> Set a time limit | i1
+# Wikipedia | https://de.wikipedia.org/wiki/TikTok
+
+3559 What is the dark web?
+~ dark web | is the dark web illegal | Tor browser
+= A hidden part of the internet you only reach with programs like Tor. Going there is legal in most countries, much of the trade there isn't.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Darknet
+
+3560 What is data protection?
+~ data protection | GDPR | what does a company store about me
+= The protection of your personal details. In the EU and UK you may ask any company what it stores about you and demand deletion. It must answer within a month.
+> Check the company's answer | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung

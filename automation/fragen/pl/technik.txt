@@ -669,3 +669,429 @@
 = Zdejmij silikonowe nakładki i umyj wodą z mydłem. Siateczkę czyść na sucho miękką szczoteczką, bez wody. Gdy grają cicho, siatka jest często zatkana.
 > Wyczyścić słuchawki | m1
 # Tipp
+
+2102 Jak wyczyścić ekran laptopa?
+~ wyczyścić ekran laptopa | odciski na monitorze | czyszczenie monitora
+= Wyłącz i przetrzyj bez nacisku lekko wilgotną ściereczką z mikrofibry. Nic nie pryskaj na ekran i nie używaj płynu do szyb.
+> Wyczyścić ekran | m1
+# Tipp
+
+2103 Jak sprawdzić, jaka piosenka leci?
+~ jaka piosenka leci | rozpoznać piosenkę | co to za muzyka
+= Aplikacją Shazam albo od razu: na iPhonie znak Shazam w centrum sterowania, na Androidzie zapytaj Google „Co to za piosenka?”.
+> -
+# Tipp
+
+2104 Jak przetłumaczyć tekst telefonem?
+~ przetłumaczyć tekst telefonem | tłumaczenie menu aparatem | aplikacja do tłumaczenia
+= Otwórz Tłumacz Google lub DeepL, dotknij aparatu i skieruj na tekst. Pobierz język przed podróżą, wtedy działa też bez internetu.
+> -
+# Tipp
+
+2105 Jak używać map bez internetu?
+~ mapy bez internetu | Google Maps offline | pobrać mapę
+= Znajdź miejsce w Mapach Google, dotknij zdjęcia profilowego, „Mapy offline” i pobierz obszar. Nawigacja nie zużywa wtedy danych.
+> Pobrać mapę offline | l2
+# Tipp
+
+2106 Jak udostępnić swoją lokalizację?
+~ udostępnić lokalizację | lokalizacja na żywo | wysłać gdzie jestem
+= Na czacie WhatsApp dotknij plusa lub spinacza i „Lokalizacja”. Lokalizacja na żywo działa tylko tak długo, jak ustawisz.
+> -
+# Tipp
+
+2107 Jak otworzyć prywatne okno w przeglądarce?
+~ prywatne okno przeglądarki | tryb incognito | przeglądanie bez historii
+= W menu przeglądarki wybierz „Nowe okno incognito” lub „prywatne”. Na urządzeniu nie zostaje historia, ale nie jesteś anonimowy.
+> -
+# Tipp
+
+2108 Jak wyłączyć powiadomienia w telefonie?
+~ wyłączyć powiadomienia | wyciszyć aplikacje | za dużo powiadomień
+= Przytrzymaj powiadomienie i wycisz tę aplikację. Reszta jest w ustawieniach „Powiadomienia”. Grupy wyciszysz na czacie.
+> -
+# Tipp
+
+2954 Jak zsumować w Excelu?
+~ zsumować w Excelu | formuła suma Excel | razem w tabeli
+= Wpisz =SUMA(A1:A10) w pustą komórkę i naciśnij Enter. Szybciej znakiem Σ „Autosumowanie” na karcie Narzędzia główne.
+> -
+# Tipp
+
+2955 Jak obliczyć średnią w Excelu?
+~ średnia w Excelu | procent w Excelu | formuła jeżeli Excel
+= Wpisz =ŚREDNIA(A1:A10). Procent to na przykład =A1*23%. Formuła z warunkiem: =JEŻELI(A1>10;"tak";"nie").
+> -
+# Tipp
+
+2956 Jak zablokować wiersz w Excelu?
+~ zablokować wiersz w Excelu | zablokuj okienka | nagłówek zawsze widoczny Excel
+= Kliknij Widok, „Zablokuj okienka” i „Zablokuj górny wiersz”. Przy przewijaniu zostanie na miejscu.
+> -
+# Tipp
+
+2957 Jak posortować tabelę w Excelu?
+~ sortowanie w Excelu | filtr Excel | alfabetycznie w Excelu
+= Kliknij komórkę w tabeli, potem w Danych „Od A do Z” lub „Filtruj”. Najpierw zrób kopię pliku.
+> -
+# Tipp
+
+2958 Jak dodać numery stron w Wordzie?
+~ numery stron w Wordzie | numerowanie stron | okładka bez numeru
+= Kliknij Wstawianie i Numer strony. Dla okładki bez numeru zaznacz w stopce „Inna pierwsza strona”.
+> -
+# Tipp
+
+2959 Jak zrobić spis treści w Wordzie?
+~ spis treści w Wordzie | automatyczny spis treści | nagłówki w Wordzie
+= Nadaj tytułom style „Nagłówek 1” i „2”. Potem kliknij Odwołania i „Spis treści”.
+> -
+# Tipp
+
+2960 Nie zapisałem dokumentu, czy przepadł?
+~ dokument niezapisany | odzyskać plik Word | Word się zamknął plik zniknął
+= Otwórz program ponownie, często sam proponuje plik. W Wordzie i Excelu: Plik, Informacje, „Zarządzaj dokumentem” pokazuje niezapisane.
+> -
+# Tipp
+
+2961 Jak cofnąć coś na komputerze?
+~ cofnąć coś na komputerze | cofnij zmianę | ponów zmianę
+= Naciśnij Ctrl i Z, na Macu Cmd i Z. Ponownie do przodu: Ctrl i Y. Na iPhonie lekko potrząśnij telefonem.
+> -
+# Tipp
+
+2962 Jak znaleźć słowo na stronie internetowej?
+~ znaleźć słowo na stronie | szukać tekstu na stronie | znajdź na stronie
+= Naciśnij Ctrl i F, na Macu Cmd i F, i wpisz słowo. W telefonie jest w menu przeglądarki „Znajdź na stronie”.
+> -
+# Tipp
+
+2963 Jak otworzyć Menedżera zadań?
+~ menedżer zadań | zamknąć zawieszony program | wymuś zakończenie Mac
+= Naciśnij Ctrl, Shift i Esc. Zaznacz zawieszony program i kliknij „Zakończ zadanie”. Na Macu: Cmd, Option i Esc.
+> -
+# Tipp
+
+2964 Jak zmienić tapetę?
+~ zmienić tapetę w telefonie | tło pulpitu | nowe zdjęcie w tle
+= Telefon: otwórz zdjęcie, udostępnij lub menu, „Ustaw jako tapetę”. PC: prawy klik na pulpicie i „Personalizuj”.
+> -
+# Tipp
+
+2965 Jak włączyć tryb ciemny?
+~ tryb ciemny | ciemny ekran | tryb nocny ekranu
+= W ustawieniach ekranu wybierz „Ciemny”. Zwykle może włączać się sam wieczorem.
+> -
+# Tipp
+
+2966 Jak zmienić język w telefonie?
+~ zmienić język w telefonie | telefon w obcym języku | ustawić telefon na polski
+= Otwórz ustawienia, „Ogólne” lub „System” i „Język”. Gdy się gubisz, szukaj koła zębatego, a potem znaku kuli ziemskiej.
+> -
+# Tipp
+
+2967 Jak wyłączyć obracanie ekranu?
+~ wyłączyć obracanie ekranu | ekran sam się obraca | zablokować ekran pionowo
+= Przesuń z góry do szybkiego menu i dotknij „Autoobracanie” lub kłódki ze strzałką.
+> -
+# Tipp
+
+2968 Jak nagrać ekran telefonu?
+~ nagrać ekran telefonu | nagrywanie ekranu | film z ekranu
+= Otwórz szybkie menu i dotknij „Nagrywanie ekranu”. Gdy brakuje przycisku, dodaj go tam przez Edycję.
+> -
+# Tipp
+
+2969 Jak przywrócić telefon do ustawień fabrycznych?
+~ ustawienia fabryczne | wymazać cały telefon | zresetować telefon
+= Najpierw kopia i wylogowanie z konta, potem ustawienia, „System” lub „Ogólne” i „Resetuj”. Potem wszystko jest skasowane.
+> Zrobić kopię telefonu | i0
+# Tipp
+
+2970 Jak odzyskać usunięte zdjęcia?
+~ zdjęcia skasowane przez pomyłkę | przywrócić zdjęcia
+= Zajrzyj w aplikacji zdjęć do „Ostatnio usunięte” lub „Kosz”. Zwykle zostają tam 30 dni. Sprawdź też chmurę.
+> -
+# Tipp
+
+2971 Jak oszczędzać baterię w drodze?
+~ oszczędzać baterię w drodze | bateria prawie pusta | jaki powerbank
+= Tryb oszczędzania, ciemniejszy ekran, lokalizacja i Bluetooth wyłączone. W nagłej potrzebie tryb samolotowy. Powerbank 10 000 mAh daje około dwóch ładowań.
+> Naładować powerbank | d7
+# Tipp
+
+2972 Co znaczy mAh?
+~ mAh | miliamperogodziny | pojemność baterii
+= Mówi, ile mieści bateria. Im więcej, tym dłużej działa. Telefony mają zwykle od 4000 do 6000 mAh.
+> -
+# Tipp
+
+2973 Jaka jest różnica między RAM a dyskiem?
+~ RAM czy dysk | co to jest RAM | co to jest SSD
+= RAM to pamięć robocza dla tego, co działa, po wyłączeniu jest pusta. Dysk lub SSD zapisuje na stałe. Do zwykłej pracy zwykle wystarczy 16 GB RAM.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+2974 Co to jest przeglądarka?
+~ przeglądarka internetowa | Chrome czy Firefox | różnica między przeglądarką a Google
+= Program do oglądania stron, na przykład Chrome, Firefox, Safari lub Edge. Google to wyszukiwarka.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Webbrowser
+
+2975 Co to jest system operacyjny?
+~ system operacyjny | co to jest Windows | co to jest iOS
+= Podstawowy program, bez którego urządzenie nie działa: Windows, macOS i Linux na komputerze, Android i iOS w telefonie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betriebssystem
+
+2976 Co to jest aplikacja?
+~ skąd pobierać aplikacje | czy aplikacje są bezpieczne
+= Mały program na telefon. Pobieraj tylko z App Store lub Play Store i najpierw sprawdź opinie i uprawnienia.
+> -
+# Tipp
+
+2977 Co to jest algorytm?
+~ algorytm | algorytm prosto wyjaśniony | algorytm w mediach społecznościowych
+= Stała kolejność kroków do rozwiązania problemu, jak przepis. W mediach społecznościowych decyduje, co widzisz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Algorithmus
+
+2978 Co to jest adres IP?
+~ adres IP | co widać po IP | znaleźć mnie po IP
+= Numer, pod którym twoje łącze jest widoczne w internecie. Strony widzą mniej więcej okolicę, ale nie dokładny adres.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/IP-Adresse
+
+2979 Co to jest Bluetooth?
+~ zasięg Bluetooth | Bluetooth czy wifi
+= Radio na krótki zasięg, do około dziesięciu metrów: słuchawki, zegarek lub auto. Internet idzie przez wifi. Nazwa pochodzi od duńskiego króla Haralda Sinozębego.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bluetooth
+
+2980 Co znaczy NFC?
+~ NFC | płacić telefonem | ustawić płatność zbliżeniową
+= Radio na kilka centymetrów. Płacisz nim zbliżeniowo: dodaj kartę w Apple Pay lub Google Wallet, odblokuj telefon i przyłóż do czytnika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Near_Field_Communication
+
+2981 Co to jest passkey?
+~ passkey | klucz dostępu | logowanie bez hasła
+= Klucz na twoim urządzeniu zamiast hasła. Logujesz się palcem, twarzą lub PIN-em. To bezpieczniejsze, bo nikt go nie wyłudzi.
+> Ustawić passkey | i7
+# Tipp
+
+2982 Co to jest menedżer haseł?
+~ bezpieczne przechowywanie haseł | gdzie trzymać hasła
+= Program, który trzyma wszystkie hasła zaszyfrowane. Pamiętasz tylko jedno mocne. iPhone, Android i wiele przeglądarek już go ma.
+> Ustawić menedżera haseł | i7
+# Tipp
+
+2983 Co to jest spam i co z nim zrobić?
+~ spam | niechciana poczta | śmieciowe maile
+= Niechciana masowa poczta. Nie odpisuj, nie klikaj, oznacz jako spam i usuń. Czasem sprawdź, czy w folderze nie ma czegoś prawdziwego.
+> Sprawdzić folder spam | d14
+# Tipp
+
+2984 Co to jest trojan lub wirus komputerowy?
+~ trojan | złośliwe oprogramowanie | wirus komputerowy
+= Szkodliwe programy, które kradną dane lub blokują urządzenie. Aktualizuj wszystko, nie otwieraj obcych załączników i rób kopie. Windows ma już dobrą ochronę.
+> Zrobić kopię | m1
+# Tipp
+
+2985 Komputer jest zablokowany i żąda pieniędzy, co robić?
+~ komputer zablokowany żąda pieniędzy | ransomware | fałszywy alarm Microsoft
+= Nie płać i nie dzwoń pod ten numer, Microsoft nigdy sam nie dzwoni. Odłącz internet, uruchom ponownie, a przy prawdziwym szyfrowaniu zgłoś to policji.
+> Zgłosić na policję | i0
+# Tipp
+
+2986 Jak rozpoznać deepfake lub obraz AI?
+~ deepfake | rozpoznać obraz AI | czy to zdjęcie jest prawdziwe
+= Patrz na dłonie, uszy, napisy i cienie i sprawdź obraz w Google. Gdy znajomy nagle żąda pieniędzy przez telefon, rozłącz się i zadzwoń na stary numer.
+> -
+# Tipp
+
+2987 Jak przyspieszyć smart TV?
+~ wolny smart TV | aplikacja w telewizorze się wiesza | aktualizacja smart TV
+= Wyjmij wtyczkę na minutę, poszukaj aktualizacji i usuń rzadko używane aplikacje. Jeśli nie pomoże, wyloguj się z aplikacji i zaloguj.
+> -
+# Tipp
+
+2988 Jak odzyskać kanały w telewizorze?
+~ zniknęły kanały w telewizorze | wyszukiwanie kanałów | brakuje kanałów TV
+= W menu Kanały lub Odbiór włącz automatyczne wyszukiwanie i wybierz kabel, satelitę lub antenę. Potem możesz je ułożyć.
+> -
+# Tipp
+
+2989 Pilot nie działa, co robić?
+~ zepsuty pilot do telewizora | zgubiony pilot
+= Wymień baterie, przetrzyj styki i sprawdź, czy nic nie zasłania odbiornika. W aparacie telefonu często widać światełko. Wiele telewizorów ma aplikację zamiast pilota.
+> Kupić baterie | i1
+# Tipp
+
+2990 Jaki kabel do telewizora?
+~ kabel do telewizora | kabel HDMI | podłączyć soundbar
+= HDMI do obrazu i dźwięku. Soundbar podłącz do gniazda „HDMI ARC” lub „eARC”. Drogie kable na krótkim odcinku nie są lepsze.
+> -
+# Tipp
+
+2991 Jaka jest różnica między OLED, QLED i LCD?
+~ OLED czy QLED | OLED czy LCD | jaki telewizor lepszy
+= W OLED każdy punkt świeci sam, czerń jest naprawdę czarna. QLED i LCD mają światło z tyłu i często są jaśniejsze, dobre do słonecznych pokoi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Organische_Leuchtdiode
+
+2992 Jak skonfigurować router?
+~ skonfigurować router | podłączyć nowy router | logowanie do routera
+= Podłącz prąd i internet, wybierz w telefonie wifi z naklejki i otwórz w przeglądarce podany tam adres. Wpisz dane i zmień hasło.
+> Sprawdzić aktualizację routera | m6
+# Tipp
+
+2993 Jak ustawić wifi dla gości?
+~ osobne wifi dla odwiedzających
+= W ustawieniach routera przy wifi włącz „Sieć dla gości” z osobnym hasłem. Goście nie widzą wtedy twoich urządzeń.
+> -
+# Tipp
+
+2994 Jak wyczyścić drukarkę?
+~ wyczyścić drukarkę | czyszczenie głowicy
+= Uruchom w menu „Czyszczenie głowicy”, najwyżej dwa, trzy razy. Raz w tygodniu wydrukuj coś kolorowego, wtedy tusz nie wyschnie.
+> Wydrukować stronę testową | d7
+# Tipp
+
+2995 Papier zaciął się w drukarce, co robić?
+~ zacięty papier | papier utknął w drukarce | drukarka krzywo wciąga papier
+= Wyłącz, wyjmij wtyczkę i powoli wyciągnij papier w kierunku ruchu, zajrzyj też z tyłu. Potem rozdziel kartki i włóż prosto.
+> -
+# Tipp
+
+2996 Jak zdigitalizować stare zdjęcia i filmy?
+~ zdigitalizować stare zdjęcia | przegrać kasety VHS | skanować slajdy
+= Zdjęcia dobrze wychodzą aplikacją do skanowania w świetle dnia, bez lampy. Przy wielu slajdach, negatywach lub VHS opłaca się usługa. Zapisz wszystko podwójnie.
+> Zabezpieczyć stare zdjęcia | i30
+# Tipp
+
+2997 Jak zrobić ankietę lub znaleźć wspólny termin?
+~ zrobić ankietę | znaleźć wspólny termin | ankieta WhatsApp
+= Na czacie WhatsApp przez plus i „Ankieta”. Przy terminach dla wielu osób pomaga strona taka jak Doodle.
+> Ustalić termin | i3
+# Tipp
+
+2998 Jak dzwonić za darmo za granicę?
+~ dzwonić za darmo za granicę | numer kierunkowy kraju | rozmowy międzynarodowe
+= Przez wifi z WhatsAppem, FaceTime lub Signalem. Przy zwykłej rozmowie najpierw kierunkowy: Polska +48, Niemcy +49, Wielka Brytania +44, Holandia +31.
+> -
+# Tipp
+
+2999 Co znaczy roaming?
+~ roaming danych | telefon na statku lub poza Europą
+= Telefon używa za granicą obcej sieci. W UE zwykle nic więcej nie kosztuje. W Szwajcarii, Turcji lub na statku bywa drogo: wyłącz roaming danych.
+> Wyłączyć roaming danych | i0
+# Bundesnetzagentur | https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Roaming/start.html
+
+3000 Jak usunąć historię przeglądarki?
+~ usunąć historię przeglądarki | wyczyścić wyszukiwania | wyczyścić pamięć podręczną
+= Na PC naciśnij Ctrl, Shift i Delete i wybierz okres. W telefonie w menu przeglądarki „Historia” lub „Prywatność”.
+> -
+# Tipp
+
+3001 Jak sprawdzić, które aplikacje używają mojej lokalizacji?
+~ które aplikacje używają lokalizacji | uprawnienia aplikacji | aplikacja używa mikrofonu
+= W ustawieniach „Prywatność” widać, która aplikacja używa lokalizacji, mikrofonu lub kamery. Zabierz niepotrzebne uprawnienia.
+> Sprawdzić uprawnienia aplikacji | m6
+# Tipp
+
+3002 Jak zrobić fotoksiążkę?
+~ zrobić fotoksiążkę | album ze zdjęciami na prezent | porady fotoksiążka
+= Zbierz 60 do 100 najlepszych zdjęć w folderze, daj programowi je rozłożyć i tylko popraw. Prezent zamów dwa tygodnie wcześniej.
+> Zamówić fotoksiążkę | i14
+# Tipp
+
+3004 Ile prądu zużywa komputer lub telewizor?
+~ zużycie prądu telewizora | prąd komputera | obliczyć zużycie prądu
+= Waty razy godziny przez 1000 to kilowatogodziny. Telewizor 100 watów przy czterech godzinach dziennie zużywa około 146 kilowatogodzin rocznie. Pomnóż przez swoją cenę.
+> -
+# Tipp
+
+3005 Co zrobić ze starym laptopem?
+~ wyrzucić laptopa | przyspieszyć stary laptop
+= Z SSD i większą pamięcią RAM często znów jest szybki. Inaczej skasuj dane, zresetuj i sprzedaj lub oddaj. Zepsuty przyjmie za darmo PSZOK.
+> Wyczyścić stary laptop | i14
+# Tipp
+
+3542 Jak zmienić hasło?
+~ zmienić hasło | nowe hasło do konta
+= W aplikacji lub na stronie w ustawieniach „Konto” lub „Bezpieczeństwo”. Gdy je zapomnisz, dotknij „Nie pamiętam hasła”, a dostaniesz link mailem.
+> Zmienić hasło | i0
+# Tipp
+
+3544 Jak podpisać PDF?
+~ podpisać PDF | podpis w telefonie | podpisać dokument na komputerze
+= Na iPhonie i Macu przez „Oznaczenia” i „Podpis”, poza tym za darmo w Adobe Reader „Wypełnij i podpisz”. Niektóre umowy wymagają podpisu na papierze.
+> -
+# Tipp
+
+3547 Komputer się nie uruchamia, co robić?
+~ komputer się nie uruchamia | PC nie startuje | komputer działa a ekran czarny
+= Sprawdź kabel i gniazdko, odłącz wszystko i trzymaj przycisk 15 sekund, potem włącz. Gdy świeci, a ekran jest czarny, spróbuj innego monitora.
+> -
+# Tipp
+
+3551 Co to jest router?
+~ gdzie postawić router | router w domu
+= Urządzenie, które łączy dom z internetem i rozsyła wifi. Postaw je swobodnie, wysoko i na środku mieszkania, nie w szafie.
+> -
+# Tipp
+
+3552 Co to jest światłowód?
+~ światłowód | światłowód czy DSL | czy warto światłowód
+= Kabel z cienkiego szkła, który przesyła dane światłem, dużo szybciej i stabilniej niż DSL. Nic nie podpisuj w drzwiach, najpierw porównaj cenę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glasfasernetz
+
+3553 Co to jest USB-C?
+~ wtyczka USB-C | jaką wtyczkę mają nowe telefony
+= Płaska owalna wtyczka, która pasuje obiema stronami. W UE obowiązkowa w nowych telefonach, tabletach i słuchawkach od końca 2024, w laptopach od kwietnia 2026.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/USB-C
+
+3554 Co to jest smartwatch?
+~ smartwatch | inteligentny zegarek | jaki zegarek do mojego telefonu
+= Zegarek, który pokazuje wiadomości i mierzy kroki, puls i sen. Sprawdź, czy pasuje do telefonu: Apple Watch działa tylko z iPhone'em.
+> Naładować zegarek | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Smartwatch
+
+3555 Co to jest streaming?
+~ oglądać seriale przez internet | darmowy streaming
+= Oglądasz lub słuchasz prosto z internetu bez zapisywania. TVP VOD ma dużo za darmo. Zrezygnuj z abonamentów nieużywanych od miesiąca.
+> Sprawdzić abonamenty streamingowe | m3
+# Wikipedia | https://de.wikipedia.org/wiki/Streaming_Media
+
+3556 Co to jest hashtag?
+~ hashtag | krzyżyk przed słowem | po co są hashtagi
+= Hasło z krzyżykiem na początku, na przykład #wakacje. Po dotknięciu widzisz inne posty na ten temat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hashtag
+
+3557 Co to jest mem?
+~ mem | co znaczy mem | śmieszny obrazek w internecie
+= Śmieszny obrazek lub film, któremu ludzie w sieci dodają wciąż nowe podpisy i podają dalej.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internetphänomen
+
+3558 Co to jest TikTok?
+~ od ilu lat TikTok | TikTok dla dzieci
+= Chińska aplikacja z krótkimi filmami, dozwolona od 13 lat. Bez końca podsuwa nowe klipy. Dzieciom ustaw limit czasu i parowanie rodzinne.
+> Ustawić limit czasu | i1
+# Wikipedia | https://de.wikipedia.org/wiki/TikTok
+
+3559 Co to jest darknet?
+~ darknet | czy darknet jest nielegalny | przeglądarka Tor
+= Ukryta część internetu, do której wejdziesz tylko programami jak Tor. Samo wejście jest w większości krajów legalne, duża część handlu nie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Darknet
+
+3560 Co to jest ochrona danych?
+~ ochrona danych | RODO | co firma o mnie przechowuje
+= Ochrona twoich danych osobowych. W UE możesz zapytać każdą firmę, co o tobie trzyma, i żądać usunięcia. Musi odpowiedzieć w miesiąc.
+> Sprawdzić odpowiedź firmy | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung

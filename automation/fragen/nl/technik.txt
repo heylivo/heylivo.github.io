@@ -669,3 +669,429 @@
 = Haal de siliconen dopjes eraf en was ze met zeepwater. Maak het roostertje droog schoon met een zacht borsteltje, geen water erin. Klinken ze zacht, dan zit het vaak verstopt.
 > Oordopjes schoonmaken | m1
 # Tipp
+
+2102 Hoe maak ik een laptopscherm schoon?
+~ laptopscherm schoonmaken | vingers op het beeldscherm | monitor schoonmaken
+= Zet het uit en veeg zonder druk met een licht vochtige microvezeldoek. Spuit er niets direct op en gebruik geen glasreiniger.
+> Scherm schoonmaken | m1
+# Tipp
+
+2103 Hoe weet ik welk liedje er speelt?
+~ welk liedje speelt er | liedje herkennen | welke muziek is dit
+= Met de app Shazam of direct: op de iPhone het Shazam-teken in het bedieningspaneel, op Android vraag je Google ‘Welk nummer is dit?’.
+> -
+# Tipp
+
+2104 Hoe vertaal ik een tekst met mijn telefoon?
+~ tekst vertalen met de telefoon | menukaart vertalen met de camera | vertaalapp
+= Open Google Translate of DeepL, tik op de camera en houd die boven de tekst. Download de taal voor je reis, dan werkt het ook zonder internet.
+> -
+# Tipp
+
+2105 Hoe gebruik ik kaarten zonder internet?
+~ kaart zonder internet | Google Maps offline | kaart downloaden
+= Zoek de plaats in Google Maps, tik op je profielfoto, ‘Offline kaarten’ en download het gebied. Navigeren kost dan geen data.
+> Offline kaart downloaden | l2
+# Tipp
+
+2106 Hoe deel ik mijn locatie?
+~ locatie delen | live locatie sturen | sturen waar ik ben
+= Tik in een WhatsApp-chat op de plus of paperclip en op ‘Locatie’. De live locatie loopt zolang als jij instelt.
+> -
+# Tipp
+
+2107 Hoe open ik een privévenster in de browser?
+~ privévenster browser | incognitomodus | internetten zonder geschiedenis
+= Kies in het browsermenu ‘Nieuw incognitovenster’ of ‘Privévenster’. Er blijft geen geschiedenis op het apparaat, maar anoniem ben je niet.
+> -
+# Tipp
+
+2108 Hoe stop ik meldingen op mijn telefoon?
+~ meldingen stoppen | meldingen van apps uitzetten | te veel meldingen
+= Houd een melding ingedrukt en zet die app stil. De rest staat in de instellingen bij ‘Meldingen’. Groepen demp je in de chat.
+> -
+# Tipp
+
+2954 Hoe tel ik op in Excel?
+~ optellen in Excel | somformule Excel | totaal in een tabel
+= Typ =SOM(A1:A10) in de lege cel en druk op Enter. Sneller gaat het met het teken Σ ‘AutoSom’ bij Start.
+> -
+# Tipp
+
+2955 Hoe bereken ik het gemiddelde in Excel?
+~ gemiddelde in Excel | procent in Excel | als-formule Excel
+= Met =GEMIDDELDE(A1:A10). Voor procenten typ je bijvoorbeeld =A1*21%. Een als-formule ziet er zo uit: =ALS(A1>10;"ja";"nee").
+> -
+# Tipp
+
+2956 Hoe zet ik een rij vast in Excel?
+~ rij vastzetten in Excel | titels blokkeren | kopregel zichtbaar houden Excel
+= Klik op Beeld, ‘Titels blokkeren’ en ‘Bovenste rij blokkeren’. Dan blijft die staan als je scrolt.
+> -
+# Tipp
+
+2957 Hoe sorteer ik een tabel in Excel?
+~ sorteren in Excel | filter Excel | alfabetisch sorteren Excel
+= Klik een cel in de tabel aan en kies bij Gegevens ‘A naar Z’ of ‘Filter’. Maak eerst een kopie van het bestand.
+> -
+# Tipp
+
+2958 Hoe maak ik paginanummers in Word?
+~ paginanummers in Word | pagina's nummeren | voorblad zonder nummer
+= Klik op Invoegen en dan Paginanummer. Voor een voorblad zonder nummer vink je in de voettekst ‘Eerste pagina afwijkend’ aan.
+> -
+# Tipp
+
+2959 Hoe maak ik een inhoudsopgave in Word?
+~ inhoudsopgave in Word | automatische inhoudsopgave | koppen in Word
+= Geef de koppen bij Start de stijlen ‘Kop 1’ en ‘2’. Klik dan op Verwijzingen en ‘Inhoudsopgave’.
+> -
+# Tipp
+
+2960 Ik heb mijn document niet opgeslagen, is het weg?
+~ document niet opgeslagen | Word-bestand herstellen | Word vastgelopen bestand weg
+= Open het programma opnieuw, vaak biedt het je het bestand aan. In Word en Excel staan ze bij Bestand, Info, ‘Document beheren’.
+> -
+# Tipp
+
+2961 Hoe maak ik iets ongedaan?
+~ iets ongedaan maken | stap terug op de computer | opnieuw doen met toetsen
+= Druk op Ctrl en Z, op de Mac Cmd en Z. Weer vooruit gaat met Ctrl en Y. Op de iPhone schud je zacht met de telefoon.
+> -
+# Tipp
+
+2962 Hoe zoek ik een woord op een webpagina?
+~ woord zoeken op een webpagina | tekst zoeken op een site | zoeken op pagina
+= Druk op Ctrl en F, op de Mac Cmd en F, en typ het woord. Op de telefoon heet het in het browsermenu ‘Zoeken op pagina’.
+> -
+# Tipp
+
+2963 Hoe open ik Taakbeheer?
+~ taakbeheer openen | vastgelopen programma sluiten | geforceerd stoppen Mac
+= Druk op Ctrl, Shift en Esc. Kies het programma dat hangt en klik op ‘Taak beëindigen’. Op de Mac is het Cmd, Option en Esc.
+> -
+# Tipp
+
+2964 Hoe verander ik de achtergrond?
+~ achtergrond veranderen | bureaubladachtergrond | nieuwe achtergrondfoto
+= Telefoon: open de foto, delen of menu, ‘Als achtergrond’. Pc: rechtermuisknop op het bureaublad en ‘Persoonlijke instellingen’.
+> -
+# Tipp
+
+2965 Hoe zet ik de donkere modus aan?
+~ donkere modus | donker scherm | nachtmodus scherm
+= Kies in de instellingen bij Beeldscherm ‘Donker’. Meestal kan hij 's avonds vanzelf aangaan.
+> -
+# Tipp
+
+2966 Hoe verander ik de taal van mijn telefoon?
+~ taal van de telefoon veranderen | telefoon staat in verkeerde taal | telefoon op Nederlands zetten
+= Open instellingen, dan ‘Algemeen’ of ‘Systeem’ en ‘Taal’. Kom je er niet uit, zoek dan het tandwiel en daarna het wereldbolletje.
+> -
+# Tipp
+
+2967 Hoe zet ik het draaien van het scherm uit?
+~ draaien van het scherm uitzetten | scherm draait vanzelf | scherm vergrendelen rechtop
+= Veeg van boven naar het snelmenu en tik op ‘Automatisch draaien’ of het slotje met de pijl.
+> -
+# Tipp
+
+2968 Hoe neem ik mijn telefoonscherm op?
+~ telefoonscherm opnemen | schermopname | filmpje van het scherm
+= Open het snelmenu en tik op ‘Schermopname’. Ontbreekt de knop, voeg hem daar toe via Bewerken.
+> -
+# Tipp
+
+2969 Hoe zet ik mijn telefoon terug naar fabrieksinstellingen?
+~ fabrieksinstellingen | telefoon helemaal wissen | telefoon resetten
+= Eerst een back-up en je account afmelden, dan instellingen, ‘Systeem’ of ‘Algemeen’ en ‘Resetten’. Daarna is alles gewist.
+> Back-up van de telefoon | i0
+# Tipp
+
+2970 Hoe krijg ik verwijderde foto's terug?
+~ verwijderde foto's terughalen | foto's per ongeluk gewist | foto's herstellen
+= Kijk in de foto-app bij ‘Recent verwijderd’ of ‘Prullenbak’. Daar blijven ze meestal 30 dagen. Kijk ook in je cloud.
+> -
+# Tipp
+
+2971 Hoe spaar ik onderweg de accu?
+~ accu sparen onderweg | accu bijna leeg | welke powerbank
+= Energiebesparing aan, scherm donkerder, locatie en Bluetooth uit. In nood helpt de vliegtuigstand. Een powerbank van 10.000 mAh geeft ongeveer twee ladingen.
+> Powerbank opladen | d7
+# Tipp
+
+2972 Wat betekent mAh?
+~ mAh | milliampère-uur | accucapaciteit
+= Het zegt hoeveel een accu opslaat. Hoe meer, hoe langer hij meegaat. Telefoons hebben meestal 4.000 tot 6.000 mAh.
+> -
+# Tipp
+
+2973 Wat is het verschil tussen RAM en harde schijf?
+~ RAM of harde schijf | wat is RAM | wat is een SSD
+= RAM is het werkgeheugen voor alles wat nu draait en is leeg na uitzetten. Harde schijf of SSD bewaart blijvend. Voor gewoon werk is 16 GB RAM meestal genoeg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+2974 Wat is een browser?
+~ Chrome of Firefox | verschil tussen browser en Google
+= Het programma waarmee je webpagina's bekijkt, zoals Chrome, Firefox, Safari of Edge. Google is een zoekmachine.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Webbrowser
+
+2975 Wat is een besturingssysteem?
+~ besturingssysteem | wat is Windows | wat is iOS
+= De basissoftware zonder welke een apparaat niet werkt: Windows, macOS en Linux op de computer, Android en iOS op de telefoon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betriebssystem
+
+2976 Wat is een app?
+~ waar download ik apps | zijn apps veilig
+= Een klein programma voor je telefoon. Haal apps alleen uit de App Store of Play Store en kijk eerst naar beoordelingen en rechten.
+> -
+# Tipp
+
+2977 Wat is een algoritme?
+~ algoritme | algoritme simpel uitgelegd | algoritme social media
+= Een vaste reeks stappen om een probleem op te lossen, zoals een recept. Op sociale media bepaalt het wat jij te zien krijgt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Algorithmus
+
+2978 Wat is een IP-adres?
+~ IP-adres | wat ziet men aan mijn IP | vinden via IP-adres
+= Het nummer waarmee je verbinding op internet te bereiken is. Sites zien ongeveer je streek, maar niet je precieze adres.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/IP-Adresse
+
+2979 Wat is bluetooth?
+~ bereik van bluetooth | bluetooth of wifi
+= Radio voor korte afstand, tot zo'n tien meter: koptelefoon, horloge of auto. Internet komt via wifi. De naam komt van de Deense koning Harald Blauwtand.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bluetooth
+
+2980 Wat betekent NFC?
+~ NFC | betalen met de telefoon | contactloos betalen instellen
+= Radio over een paar centimeter. Je betaalt er contactloos mee: zet je pas in Apple Pay of Google Wallet, ontgrendel de telefoon en houd hem bij de lezer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Near_Field_Communication
+
+2981 Wat is een passkey?
+~ passkey | inloggen zonder wachtwoord | passkey of wachtwoord
+= Een sleutel op je apparaat in plaats van een wachtwoord. Je logt in met vinger, gezicht of pincode. Dat is veiliger, want niemand kan hem aftroggelen.
+> Passkey instellen | i7
+# Tipp
+
+2982 Wat is een wachtwoordmanager?
+~ wachtwoorden veilig bewaren | waar bewaar ik wachtwoorden
+= Een programma dat al je wachtwoorden versleuteld bewaart. Je onthoudt er maar één sterke. iPhone, Android en veel browsers hebben er al een.
+> Wachtwoordmanager instellen | i7
+# Tipp
+
+2983 Wat is spam en wat doe ik ermee?
+~ spam | ongewenste mail | reclamemail in de inbox
+= Ongewenste massamail. Niet antwoorden, niets aanklikken, als spam markeren en wissen. Kijk af en toe of er iets echts in de spammap zit.
+> Spammap nakijken | d14
+# Tipp
+
+2984 Wat is een trojan of computervirus?
+~ trojan | computervirus uitleg
+= Schadelijke programma's die gegevens stelen of apparaten blokkeren. Houd alles bijgewerkt, open geen vreemde bijlagen en maak back-ups. Windows heeft al goede bescherming.
+> Back-up maken | m1
+# Tipp
+
+2985 Mijn computer is vergrendeld en vraagt geld, wat nu?
+~ computer vergrendeld vraagt geld | ransomware | valse Microsoft-melding
+= Niet betalen en het nummer niet bellen, Microsoft belt nooit uit zichzelf. Verbreek internet, start browser of pc opnieuw en doe aangifte als alles echt versleuteld is.
+> Aangifte doen | i0
+# Tipp
+
+2986 Hoe herken ik een deepfake of AI-foto?
+~ deepfake | AI-foto herkennen | is deze foto echt
+= Kijk naar handen, oren, letters en schaduwen en zoek de foto op met Google. Vraagt een bekende beller ineens geld, hang op en bel het oude nummer.
+> -
+# Tipp
+
+2987 Hoe maak ik mijn smart-tv sneller?
+~ smart-tv traag | tv-app hangt | smart-tv bijwerken
+= Haal de stekker er een minuut uit, zoek dan een update en verwijder apps die je weinig gebruikt. Helpt dat niet, log uit de app en weer in.
+> -
+# Tipp
+
+2988 Hoe vind ik verdwenen tv-zenders terug?
+~ verdwenen tv-zenders | zenders zoeken tv | er ontbreken zenders
+= Start in het menu bij Zenders of Ontvangst het automatisch zoeken en kies kabel, satelliet of antenne. Daarna kun je ze ordenen.
+> -
+# Tipp
+
+2989 Mijn afstandsbediening doet het niet, wat nu?
+~ afstandsbediening doet het niet | afstandsbediening kapot | afstandsbediening kwijt
+= Vervang de batterijen, veeg de contacten schoon en kijk of niets de ontvanger blokkeert. Met de telefooncamera zie je vaak een lichtje. Veel tv's hebben een app als vervanging.
+> Batterijen kopen | i1
+# Tipp
+
+2990 Welke kabel heb ik nodig voor de tv?
+~ kabel voor de tv | HDMI-kabel | soundbar aansluiten
+= HDMI voor beeld en geluid. Een soundbar gaat in de aansluiting ‘HDMI ARC’ of ‘eARC’. Dure kabels zijn op korte afstand niet beter.
+> -
+# Tipp
+
+2991 Wat is het verschil tussen OLED, QLED en LCD?
+~ OLED of QLED | OLED of LCD | welke tv-techniek is beter
+= Bij OLED geeft elk puntje zelf licht, zwart is echt zwart. QLED en LCD hebben licht erachter en zijn vaak feller, goed voor zonnige kamers.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Organische_Leuchtdiode
+
+2992 Hoe stel ik een router in?
+~ router instellen | nieuwe router aansluiten | inloggen op de router
+= Sluit stroom en internetkabel aan, kies op je telefoon de wifi van de sticker en open het adres dat erop staat in de browser. Vul je gegevens in en verander het wachtwoord.
+> Router-update nakijken | m6
+# Tipp
+
+2993 Hoe maak ik wifi voor gasten?
+~ gasten-wifi instellen | aparte wifi voor bezoek
+= Zet in de instellingen van de router bij wifi ‘Gastnetwerk’ aan met een eigen wachtwoord. Gasten zien dan jouw apparaten niet.
+> -
+# Tipp
+
+2994 Hoe maak ik de printer schoon?
+~ printer schoonmaken | printer print strepen | printkop reinigen
+= Start in het printermenu ‘Printkop reinigen’, hoogstens twee of drie keer. Print elke week iets in kleur, dan droogt de inkt niet uit.
+> Testpagina printen | d7
+# Tipp
+
+2995 Papier vast in de printer, wat nu?
+~ papier vast in de printer | papierstoring | printer trekt papier scheef
+= Uitzetten, stekker eruit en het papier langzaam in de looprichting eruit trekken, kijk ook achter. Waaier het papier uit en leg het recht terug.
+> -
+# Tipp
+
+2996 Hoe digitaliseer ik oude foto's en video's?
+~ oude foto's digitaliseren | VHS-banden digitaliseren | dia's scannen
+= Foto's gaan goed met een scan-app bij daglicht zonder flits. Voor veel dia's, negatieven of VHS loont een dienst. Bewaar alles dubbel.
+> Oude foto's bewaren | i30
+# Tipp
+
+2997 Hoe maak ik een poll of vind ik een datum voor iedereen?
+~ poll maken | datum voor iedereen | datumprikker
+= In een WhatsApp-chat via de plus en ‘Poll’. Voor afspraken met veel mensen helpt een site als Datumprikker.
+> Datum vastleggen | i3
+# Tipp
+
+2998 Hoe bel ik gratis naar het buitenland?
+~ gratis naar het buitenland bellen | landnummer | internationaal bellen
+= Via wifi met WhatsApp, FaceTime of Signal. Bij gewoon bellen eerst het landnummer: Nederland +31, België +32, Duitsland +49, Spanje +34.
+> -
+# Tipp
+
+2999 Wat betekent roaming?
+~ dataroaming aan of uit | telefoon op een schip of buiten Europa
+= Je telefoon gebruikt een buitenlands netwerk. In de EU kost dat meestal niets extra. In Zwitserland, Turkije of op een schip kan het duur zijn: zet dataroaming uit.
+> Dataroaming uitzetten | i0
+# Bundesnetzagentur | https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Roaming/start.html
+
+3000 Hoe wis ik mijn browsergeschiedenis?
+~ zoekgeschiedenis verwijderen | cache legen
+= Druk op de pc op Ctrl, Shift en Delete en kies de periode. Op de telefoon in het browsermenu bij ‘Geschiedenis’ of ‘Privacy’.
+> -
+# Tipp
+
+3001 Hoe zie ik welke apps mijn locatie gebruiken?
+~ welke apps gebruiken mijn locatie | app-rechten | app gebruikt mijn microfoon
+= In de instellingen bij ‘Privacy’ zie je welke app locatie, microfoon of camera gebruikt. Haal rechten weg die niet nodig zijn.
+> App-rechten nakijken | m6
+# Tipp
+
+3002 Hoe maak ik een fotoboek?
+~ fotoboek maken | fotoalbum als cadeau | tips fotoboek
+= Zet je 60 tot 100 beste foto's in een map, laat de software ze verdelen en verbeter alleen. Bestel cadeaus twee weken vooraf.
+> Fotoboek bestellen | i14
+# Tipp
+
+3004 Hoeveel stroom gebruikt een computer of tv?
+~ stroomverbruik tv | stroom van de computer | stroomverbruik berekenen
+= Watt maal uren gedeeld door 1.000 geeft kilowattuur. Een tv van 100 watt gebruikt bij vier uur per dag ongeveer 146 kilowattuur per jaar. Dat maal jouw prijs.
+> -
+# Tipp
+
+3005 Wat doe ik met een oude laptop?
+~ oude laptop | laptop weggooien | oude laptop sneller maken
+= Met een SSD en meer RAM wordt hij vaak weer vlot. Anders gegevens wissen, resetten en verkopen of weggeven. Kapotte apparaten kunnen gratis naar de milieustraat.
+> Oude laptop wissen | i14
+# Tipp
+
+3542 Hoe verander ik mijn wachtwoord?
+~ wachtwoord veranderen | nieuw wachtwoord voor mijn account | wachtwoord resetten
+= In de app of op de site bij instellingen, ‘Account’ of ‘Beveiliging’. Vergeten? Tik bij inloggen op ‘Wachtwoord vergeten’, dan krijg je een link per mail.
+> Wachtwoord veranderen | i0
+# Tipp
+
+3544 Hoe onderteken ik een pdf?
+~ pdf ondertekenen | digitale handtekening | document tekenen op de telefoon
+= Op iPhone en Mac via ‘Markeer’ en ‘Handtekening’, anders gratis in Adobe Reader bij ‘Invullen en ondertekenen’. Sommige contracten vragen nog om inkt op papier.
+> -
+# Tipp
+
+3547 Mijn computer start niet op, wat nu?
+~ computer start niet op | pc gaat niet aan | pc aan maar scherm zwart
+= Controleer kabel en stopcontact, haal alles los en houd de aan-knop 15 seconden ingedrukt, start dan opnieuw. Brandt hij maar blijft het beeld zwart, probeer een andere monitor.
+> -
+# Tipp
+
+3551 Wat is een router?
+~ waar zet ik de router | router in huis
+= Het apparaat dat je huis met internet verbindt en de wifi verspreidt. Zet hem vrij, hoog en midden in huis, niet in een kast.
+> -
+# Tipp
+
+3552 Wat is glasvezel?
+~ glasvezel | glasvezel of DSL | loont glasvezel
+= Een kabel van dun glas die gegevens als licht vervoert, veel sneller en stabieler dan DSL. Teken niets aan de deur, vergelijk eerst de prijs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glasfasernetz
+
+3553 Wat is USB-C?
+~ USB-C-stekker | welke stekker hebben nieuwe telefoons
+= De platte ovale stekker die op twee manieren past. In de EU verplicht voor nieuwe telefoons, tablets en koptelefoons sinds eind 2024, voor laptops sinds april 2026.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/USB-C
+
+3554 Wat is een smartwatch?
+~ smartwatch | slim horloge | welk horloge past bij mijn telefoon
+= Een horloge dat berichten toont en stappen, hartslag en slaap meet. Let op dat het bij je telefoon past: een Apple Watch werkt alleen met een iPhone.
+> Horloge opladen | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Smartwatch
+
+3555 Wat is streamen?
+~ series kijken via internet | gratis streamen
+= Je kijkt of luistert direct via internet zonder iets op te slaan. NPO Start is gratis. Zeg abonnementen op die je een maand niet gebruikt.
+> Streamingabonnementen nakijken | m3
+# Wikipedia | https://de.wikipedia.org/wiki/Streaming_Media
+
+3556 Wat is een hashtag?
+~ hashtag | hekje voor een woord | waarvoor zijn hashtags
+= Een trefwoord met een hekje ervoor, zoals #vakantie. Tik erop en je ziet andere berichten over hetzelfde onderwerp.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hashtag
+
+3557 Wat is een meme?
+~ meme | wat betekent meme | hoe spreek je meme uit
+= Een grappige foto of video die online steeds nieuwe teksten krijgt en gedeeld wordt. Je zegt ‘miem’.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internetphänomen
+
+3558 Wat is TikTok?
+~ minimumleeftijd TikTok | TikTok voor kinderen
+= Een app uit China voor korte video's, toegestaan vanaf 13 jaar. Hij stelt eindeloos nieuwe filmpjes voor. Stel voor kinderen een tijdslimiet en gezinskoppeling in.
+> Tijdslimiet instellen | i1
+# Wikipedia | https://de.wikipedia.org/wiki/TikTok
+
+3559 Wat is het dark web?
+~ dark web | is het dark web verboden | Tor-browser
+= Een verborgen deel van internet dat je alleen met programma's als Tor bereikt. Erop kijken mag in de meeste landen, veel van de handel daar niet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Darknet
+
+3560 Wat is gegevensbescherming?
+~ gegevensbescherming | AVG | wat bewaart een bedrijf over mij
+= De bescherming van je persoonlijke gegevens. In de EU mag je elk bedrijf vragen wat het over je bewaart en het laten wissen. Het moet binnen een maand antwoorden.
+> Antwoord van het bedrijf nakijken | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung

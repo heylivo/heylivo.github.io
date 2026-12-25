@@ -669,3 +669,429 @@
 = Quita las almohadillas de silicona y lávalas con agua y jabón. La rejilla, en seco con un cepillo suave y sin agua. Si suenan bajo, suele estar tapada.
 > Limpiar los auriculares | m1
 # Tipp
+
+2102 ¿Cómo limpio la pantalla del portátil?
+~ limpiar la pantalla del portátil | huellas en el monitor | limpiar pantalla del ordenador
+= Apágala y pasa sin apretar un paño de microfibra apenas húmedo. No rocíes nada encima ni uses limpiacristales.
+> Limpiar la pantalla | m1
+# Tipp
+
+2103 ¿Cómo sé qué canción está sonando?
+~ qué canción está sonando | reconocer una canción | qué música es esta
+= Con la app Shazam o directo: en iPhone, el símbolo de Shazam en el centro de control; en Android pregunta a Google «¿Qué canción es esta?».
+> -
+# Tipp
+
+2104 ¿Cómo traduzco un texto con el móvil?
+~ traducir un texto con el móvil | traducir un menú con la cámara | app para traducir
+= Abre Google Traductor o DeepL, toca la cámara y ponla sobre el texto. Descarga el idioma antes del viaje y funciona sin internet.
+> -
+# Tipp
+
+2105 ¿Cómo uso mapas sin internet?
+~ mapas sin internet | Google Maps sin conexión | descargar un mapa
+= Busca el lugar en Google Maps, toca tu foto de perfil, «Mapas sin conexión» y descarga la zona. Así la navegación no gasta datos.
+> Descargar mapa sin conexión | l2
+# Tipp
+
+2106 ¿Cómo comparto mi ubicación?
+~ compartir mi ubicación | ubicación en tiempo real | enviar dónde estoy
+= En el chat de WhatsApp toca el más o el clip y «Ubicación». La ubicación en tiempo real dura solo lo que tú elijas.
+> -
+# Tipp
+
+2107 ¿Cómo abro una ventana privada?
+~ ventana privada del navegador | modo incógnito | navegar sin historial
+= En el menú del navegador elige «Nueva ventana de incógnito» o «privada». No queda historial en el aparato, pero no eres anónimo en internet.
+> -
+# Tipp
+
+2108 ¿Cómo quito las notificaciones del móvil?
+~ quitar notificaciones | silenciar avisos de apps | demasiados avisos en el móvil
+= Mantén pulsado un aviso y silencia esa app. Lo demás está en ajustes, «Notificaciones». Los grupos se silencian en el chat.
+> -
+# Tipp
+
+2954 ¿Cómo sumo en Excel?
+~ sumar en Excel | fórmula de suma Excel | total en una tabla
+= Escribe =SUMA(A1:A10) en la celda vacía y pulsa Enter. Más rápido con el signo Σ «Autosuma» en Inicio.
+> -
+# Tipp
+
+2955 ¿Cómo calculo el promedio en Excel?
+~ promedio en Excel | porcentaje en Excel | fórmula si en Excel
+= Con =PROMEDIO(A1:A10). Para porcentaje, por ejemplo =A1*21%. Una fórmula con condición: =SI(A1>10;"sí";"no").
+> -
+# Tipp
+
+2956 ¿Cómo fijo una fila en Excel?
+~ fijar una fila en Excel | inmovilizar fila | encabezado siempre visible en Excel
+= Haz clic en Vista, «Inmovilizar» e «Inmovilizar fila superior». Así no se mueve al bajar.
+> -
+# Tipp
+
+2957 ¿Cómo ordeno una tabla en Excel?
+~ ordenar en Excel | filtro de Excel | orden alfabético en Excel
+= Haz clic en una celda de la tabla y en Datos elige «A a Z» o «Filtro». Antes haz una copia del archivo.
+> -
+# Tipp
+
+2958 ¿Cómo pongo números de página en Word?
+~ números de página en Word | numerar páginas | portada sin número
+= Haz clic en Insertar y en Número de página. Para una portada sin número marca «Primera página diferente» en el pie.
+> -
+# Tipp
+
+2959 ¿Cómo hago un índice en Word?
+~ índice en Word | tabla de contenido automática | títulos en Word
+= Da a los títulos los estilos «Título 1» y «2» en Inicio. Luego haz clic en Referencias y «Tabla de contenido».
+> -
+# Tipp
+
+2960 No he guardado un documento, ¿se ha perdido?
+~ documento sin guardar | recuperar archivo de Word | Word se cerró y perdí el archivo
+= Abre otra vez el programa, a menudo te ofrece el archivo. En Word y Excel, en Archivo, Información, «Administrar documento», están los no guardados.
+> -
+# Tipp
+
+2961 ¿Cómo deshago algo en el ordenador?
+~ deshacer algo | volver atrás en el ordenador | rehacer un cambio
+= Pulsa Ctrl y Z, en Mac Cmd y Z. Para rehacer, Ctrl y Y. En el iPhone agita un poco el móvil.
+> -
+# Tipp
+
+2962 ¿Cómo busco una palabra en una página web?
+~ buscar una palabra en una web | buscar texto en una página | buscar en la página
+= Pulsa Ctrl y F, en Mac Cmd y F, y escribe la palabra. En el móvil está en el menú del navegador, «Buscar en la página».
+> -
+# Tipp
+
+2963 ¿Cómo abro el Administrador de tareas?
+~ administrador de tareas | cerrar un programa colgado | forzar salida en Mac
+= Pulsa Ctrl, Mayús y Esc. Marca el programa colgado y haz clic en «Finalizar tarea». En Mac es Cmd, Opción y Esc.
+> -
+# Tipp
+
+2964 ¿Cómo cambio el fondo de pantalla?
+~ cambiar fondo de pantalla | fondo del escritorio | nueva imagen de fondo
+= Móvil: abre la foto, compartir o menú, «Usar como fondo». PC: clic derecho en el escritorio y «Personalizar».
+> -
+# Tipp
+
+2965 ¿Cómo pongo el modo oscuro?
+~ modo oscuro | pantalla oscura | modo noche en la pantalla
+= En ajustes, en Pantalla, elige «Oscuro». Casi siempre puedes hacer que se encienda solo por la noche.
+> -
+# Tipp
+
+2966 ¿Cómo cambio el idioma del móvil?
+~ cambiar el idioma del móvil | móvil en otro idioma | poner el móvil en español
+= Abre ajustes, «General» o «Sistema» e «Idioma». Si te pierdes, busca la rueda dentada y luego el símbolo del globo.
+> -
+# Tipp
+
+2967 ¿Cómo quito el giro automático de la pantalla?
+~ quitar el giro de pantalla | la pantalla se gira sola | bloquear pantalla en vertical
+= Desliza desde arriba al menú rápido y toca «Giro automático» o el candado con la flecha.
+> -
+# Tipp
+
+2968 ¿Cómo grabo la pantalla del móvil?
+~ grabar la pantalla del móvil | grabación de pantalla | filmar la pantalla
+= Abre el menú rápido y toca «Grabar pantalla». Si falta el botón, añádelo ahí con Editar.
+> -
+# Tipp
+
+2969 ¿Cómo restablezco el móvil de fábrica?
+~ borrar todo el móvil | formatear el móvil
+= Primero copia de seguridad y cierra tu cuenta; luego ajustes, «Sistema» o «General» y «Restablecer». Después se borra todo.
+> Copia del móvil | i0
+# Tipp
+
+2970 ¿Cómo recupero fotos borradas?
+~ borré fotos sin querer | fotos eliminadas
+= Mira en la app de fotos en «Eliminado» o «Papelera». Suelen quedar 30 días. Mira también en tu nube.
+> -
+# Tipp
+
+2971 ¿Cómo ahorro batería fuera de casa?
+~ ahorrar batería fuera de casa | batería casi vacía | qué power bank comprar
+= Activa el ahorro de energía, baja el brillo y apaga ubicación y Bluetooth. En apuros, modo avión. Una batería externa de 10.000 mAh da unas dos cargas.
+> Cargar la batería externa | d7
+# Tipp
+
+2972 ¿Qué significa mAh?
+~ mAh | miliamperios hora | capacidad de la batería
+= Dice cuánto guarda una batería. Cuanto más, más dura. Los móviles suelen tener de 4.000 a 6.000 mAh.
+> -
+# Tipp
+
+2973 ¿Qué diferencia hay entre RAM y disco duro?
+~ RAM o disco duro | qué es la RAM | qué es un SSD
+= La RAM es la memoria de lo que está en marcha y se vacía al apagar. El disco duro o SSD guarda siempre. Para uso normal suelen bastar 16 GB de RAM.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
+
+2974 ¿Qué es un navegador?
+~ navegador de internet | Chrome o Firefox | diferencia entre navegador y Google
+= El programa con el que ves páginas web, como Chrome, Firefox, Safari o Edge. Google, en cambio, es un buscador.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Webbrowser
+
+2975 ¿Qué es un sistema operativo?
+~ sistema operativo | qué es Windows | qué es iOS
+= El programa básico sin el que un aparato no funciona: Windows, macOS y Linux en el ordenador, Android e iOS en el móvil.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betriebssystem
+
+2976 ¿Qué es una app?
+~ dónde descargar apps | son seguras las apps
+= Un programa pequeño para el móvil. Descárgalas solo de App Store o Play Store y mira antes opiniones y permisos.
+> -
+# Tipp
+
+2977 ¿Qué es un algoritmo?
+~ algoritmo | algoritmo explicado fácil | algoritmo de las redes sociales
+= Una serie fija de pasos para resolver un problema, como una receta. En las redes sociales decide qué ves.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Algorithmus
+
+2978 ¿Qué es una dirección IP?
+~ dirección IP | qué se ve con mi IP | me pueden encontrar por la IP
+= El número con el que tu conexión se encuentra en internet. Las webs ven más o menos tu zona, pero no tu dirección exacta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/IP-Adresse
+
+2979 ¿Qué es Bluetooth?
+~ alcance del Bluetooth | Bluetooth o wifi
+= Radio de corto alcance, unos diez metros: auriculares, reloj o coche. Internet llega por wifi. El nombre viene del rey danés Harald Blåtand.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bluetooth
+
+2980 ¿Qué significa NFC?
+~ NFC | pagar con el móvil | configurar pago sin contacto
+= Radio a pocos centímetros. Sirve para pagar sin contacto: añade la tarjeta en Apple Pay o Google Wallet, desbloquea el móvil y acércalo al lector.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Near_Field_Communication
+
+2981 ¿Qué es una passkey?
+~ passkey | entrar sin contraseña | clave de acceso
+= Una llave en tu aparato en vez de una contraseña. Entras con huella, cara o PIN. Es más segura porque nadie puede robarla con engaños.
+> Configurar una passkey | i7
+# Tipp
+
+2982 ¿Qué es un gestor de contraseñas?
+~ guardar contraseñas seguras | dónde guardo mis contraseñas
+= Un programa que guarda cifradas todas tus contraseñas. Solo recuerdas una fuerte. iPhone, Android y muchos navegadores ya traen uno.
+> Configurar el gestor de contraseñas | i7
+# Tipp
+
+2983 ¿Qué es el spam y qué hago con él?
+~ correo basura | correos no deseados
+= Correo masivo no deseado. No respondas ni hagas clic, márcalo como spam y bórralo. Mira de vez en cuando si hay algo real en esa carpeta.
+> Revisar la carpeta de spam | d14
+# Tipp
+
+2984 ¿Qué es un troyano o virus informático?
+~ troyano | virus informático
+= Programas dañinos que roban datos o bloquean aparatos. Actualiza todo, no abras adjuntos extraños y haz copias. Windows ya trae buena protección.
+> Hacer una copia | m1
+# Tipp
+
+2985 Mi ordenador está bloqueado y pide dinero, ¿qué hago?
+~ ordenador bloqueado pide dinero | ransomware | aviso falso de Microsoft
+= No pagues ni llames al número: Microsoft nunca llama por su cuenta. Corta internet, reinicia navegador o PC y, si de verdad está cifrado, denuncia.
+> Poner la denuncia | i0
+# Tipp
+
+2986 ¿Cómo reconozco un deepfake o una imagen de IA?
+~ deepfake | reconocer una imagen de IA | es real esta foto
+= Mira manos, orejas, letras y sombras y busca la imagen en Google. Si alguien conocido llama de pronto pidiendo dinero, cuelga y llámale a su número de siempre.
+> -
+# Tipp
+
+2987 ¿Cómo hago más rápida mi smart TV?
+~ smart TV lenta | app de la tele colgada | actualizar la smart TV
+= Desenchúfala un minuto, busca una actualización y borra apps que no usas. Si no ayuda, cierra sesión en la app y entra de nuevo.
+> -
+# Tipp
+
+2988 ¿Cómo recupero canales de la tele?
+~ recuperar canales de la tele | buscar canales TV | faltan canales en la televisión
+= En el menú, en Canales o Recepción, inicia la búsqueda automática y elige cable, satélite o antena. Luego puedes ordenar los canales.
+> -
+# Tipp
+
+2989 El mando no funciona, ¿qué hago?
+~ mando de la tele roto | he perdido el mando
+= Cambia las pilas, limpia los contactos y mira que nada tape el receptor. Con la cámara del móvil se ve a menudo una luz al pulsar. Muchas teles tienen una app como mando.
+> Comprar pilas | i1
+# Tipp
+
+2990 ¿Qué cable necesito para la tele?
+~ cable para la tele | cable HDMI | conectar una barra de sonido
+= HDMI para imagen y sonido. La barra de sonido va en «HDMI ARC» o «eARC». Los cables caros no son mejores en tramos cortos.
+> -
+# Tipp
+
+2991 ¿Qué diferencia hay entre OLED, QLED y LCD?
+~ OLED o QLED | OLED o LCD | qué tele es mejor
+= En OLED cada punto brilla solo y el negro es negro de verdad. QLED y LCD llevan luz detrás y suelen ser más brillantes, bien para salas con sol.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Organische_Leuchtdiode
+
+2992 ¿Cómo configuro un router?
+~ configurar un router | conectar un router nuevo | entrar en el router
+= Conéctalo a la corriente y a la toma, elige en el móvil el wifi de la pegatina y abre en el navegador la dirección que pone allí. Escribe tus datos y cambia la contraseña.
+> Revisar actualización del router | m6
+# Tipp
+
+2993 ¿Cómo creo un wifi de invitados?
+~ wifi de invitados | red para invitados | wifi separado para visitas
+= En los ajustes del router, en wifi, activa «Red de invitados» y ponle su propia contraseña. Así no ven tus aparatos.
+> -
+# Tipp
+
+2994 ¿Cómo limpio la impresora?
+~ limpiar la impresora | la impresora hace rayas | limpiar cabezales
+= En el menú inicia «Limpieza de cabezales», dos o tres veces como mucho. Imprime algo en color cada semana para que la tinta no se seque.
+> Imprimir página de prueba | d7
+# Tipp
+
+2995 Papel atascado en la impresora, ¿qué hago?
+~ papel atascado | atasco en la impresora | la impresora coge mal el papel
+= Apaga, desenchufa y saca el papel despacio en su dirección, mira también detrás. Luego airea el papel y colócalo recto.
+> -
+# Tipp
+
+2996 ¿Cómo digitalizo fotos y vídeos antiguos?
+~ digitalizar fotos antiguas | digitalizar cintas VHS | escanear diapositivas
+= Las fotos salen bien con una app de escaneo a la luz del día, sin flash. Para muchas diapositivas, negativos o VHS compensa un servicio. Guarda todo dos veces.
+> Guardar fotos antiguas | i30
+# Tipp
+
+2997 ¿Cómo hago una encuesta o busco una fecha para todos?
+~ hacer una encuesta | fecha para todos | encuesta de WhatsApp
+= En el chat de WhatsApp, con el más y «Encuesta». Para fechas con mucha gente ayuda una web como Doodle.
+> Fijar la fecha | i3
+# Tipp
+
+2998 ¿Cómo llamo gratis al extranjero?
+~ llamar gratis al extranjero | prefijo de otro país | llamadas internacionales
+= Por wifi con WhatsApp, FaceTime o Signal. En una llamada normal marca antes el prefijo: España +34, Alemania +49, Francia +33, México +52.
+> -
+# Tipp
+
+2999 ¿Qué significa roaming?
+~ itinerancia de datos | móvil en un barco o fuera de Europa
+= Tu móvil usa una red extranjera. En la UE no suele costar más. En Suiza, Turquía o en barcos puede salir caro: apaga los datos en itinerancia.
+> Apagar la itinerancia de datos | i0
+# Bundesnetzagentur | https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Roaming/start.html
+
+3000 ¿Cómo borro el historial del navegador?
+~ borrar el historial | borrar búsquedas | vaciar la caché
+= En el PC pulsa Ctrl, Mayús y Supr y elige el periodo. En el móvil, en el menú del navegador, «Historial» o «Privacidad».
+> -
+# Tipp
+
+3001 ¿Cómo veo qué apps usan mi ubicación?
+~ qué apps usan mi ubicación | permisos de las apps | una app usa mi micrófono
+= En ajustes, en «Privacidad», ves qué app usa ubicación, micrófono o cámara. Quita los permisos que no necesiten.
+> Revisar permisos de apps | m6
+# Tipp
+
+3002 ¿Cómo hago un álbum de fotos digital?
+~ hacer un fotolibro | álbum de fotos de regalo | ideas para fotolibro
+= Junta en una carpeta tus 60 a 100 mejores fotos, deja que el programa las reparta y solo retoca. Para regalos, pide dos semanas antes.
+> Pedir el fotolibro | i14
+# Tipp
+
+3004 ¿Cuánta luz gasta un ordenador o una tele?
+~ cuánta luz gasta la tele | consumo del ordenador | calcular consumo eléctrico
+= Vatios por horas entre 1.000 da kilovatios hora. Una tele de 100 vatios, cuatro horas al día, gasta unos 146 kilovatios hora al año. Multiplícalo por tu precio.
+> -
+# Tipp
+
+3005 ¿Qué hago con un portátil viejo?
+~ tirar un portátil | acelerar un portátil antiguo
+= Con un SSD y más RAM suele volver a ir rápido. Si no, borra los datos, restablécelo y véndelo o dónalo. Los rotos van gratis al punto limpio.
+> Borrar el portátil viejo | i14
+# Tipp
+
+3542 ¿Cómo cambio mi contraseña?
+~ cambiar mi contraseña | contraseña nueva para la cuenta
+= En la app o la web, en ajustes, «Cuenta» o «Seguridad». Si la olvidaste, toca «He olvidado la contraseña» y recibes un enlace por correo.
+> Cambiar la contraseña | i0
+# Tipp
+
+3544 ¿Cómo firmo un PDF?
+~ firmar un PDF | firma digital en el móvil | firmar un documento en el ordenador
+= En iPhone y Mac con «Marcación» y «Firma»; si no, gratis en Adobe Reader en «Rellenar y firmar». Algunos contratos aún piden tinta en papel.
+> -
+# Tipp
+
+3547 Mi ordenador no arranca, ¿qué hago?
+~ el ordenador no arranca | el PC no enciende | PC encendido y pantalla negra
+= Revisa cable y enchufe, desconecta todo y mantén el botón 15 segundos; luego arranca. Si se enciende pero la pantalla sigue negra, prueba otro monitor.
+> -
+# Tipp
+
+3551 ¿Qué es un router?
+~ dónde pongo el router | router en casa
+= El aparato que une tu casa con internet y reparte el wifi. Ponlo libre, en alto y en el centro de la vivienda, no en un armario.
+> -
+# Tipp
+
+3552 ¿Qué es la fibra óptica?
+~ fibra óptica | fibra o ADSL | vale la pena la fibra
+= Un cable de vidrio fino que lleva datos como luz, mucho más rápido y estable que el ADSL. No firmes nada en la puerta, compara antes el precio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glasfasernetz
+
+3553 ¿Qué es USB-C?
+~ conector USB-C | qué conector tienen los móviles nuevos
+= El conector plano y ovalado que entra por los dos lados. En la UE es obligatorio en móviles, tabletas y auriculares nuevos desde finales de 2024 y en portátiles desde abril de 2026.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/USB-C
+
+3554 ¿Qué es un smartwatch?
+~ smartwatch | reloj inteligente | qué reloj va con mi móvil
+= Un reloj que muestra mensajes y mide pasos, pulso y sueño. Mira que vaya con tu móvil: un Apple Watch solo funciona con iPhone.
+> Cargar el reloj | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Smartwatch
+
+3555 ¿Qué es el streaming?
+~ ver series por internet | streaming gratis
+= Ves o escuchas directo de internet sin guardar nada. RTVE Play es gratis. Cancela las suscripciones que no uses en un mes.
+> Revisar suscripciones de streaming | m3
+# Wikipedia | https://de.wikipedia.org/wiki/Streaming_Media
+
+3556 ¿Qué es un hashtag?
+~ hashtag | almohadilla delante de una palabra | para qué sirven los hashtags
+= Una palabra clave con almohadilla delante, como #vacaciones. Al tocarla ves otras publicaciones del mismo tema.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hashtag
+
+3557 ¿Qué es un meme?
+~ meme | qué significa meme | imagen graciosa de internet
+= Una imagen o vídeo gracioso al que la gente pone textos nuevos y que se comparte sin parar en la red.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internetphänomen
+
+3558 ¿Qué es TikTok?
+~ edad mínima TikTok | TikTok para niños
+= Una app china de vídeos cortos, permitida desde los 13 años o más según el país. Propone vídeos sin fin. Para niños pon límite de tiempo y la sincronización familiar.
+> Poner límite de tiempo | i1
+# Wikipedia | https://de.wikipedia.org/wiki/TikTok
+
+3559 ¿Qué es la dark web?
+~ dark web | es ilegal la dark web | navegador Tor
+= Una parte oculta de internet a la que solo se llega con programas como Tor. Entrar es legal en la mayoría de países; mucho de lo que se vende, no.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Darknet
+
+3560 ¿Qué es la protección de datos?
+~ protección de datos | RGPD | qué guarda una empresa sobre mí
+= La protección de tus datos personales. En la UE puedes preguntar a cualquier empresa qué guarda de ti y pedir que lo borre. Debe responder en un mes.
+> Revisar la respuesta de la empresa | m1
+# Wikipedia | https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung
