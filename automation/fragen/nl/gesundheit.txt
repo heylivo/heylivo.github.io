@@ -1449,3 +1449,483 @@
 = Het wervelkanaal is te smal en drukt op zenuwen. Dat geeft pijn in rug en benen. Bewegen, fysiotherapie en medicijnen helpen vaak. Bij verlamming of als blaas of darm uitvalt: 112.
 > Rug laten onderzoeken | i7
 # gesund.bund.de | https://gesund.bund.de/spinalkanalstenose
+
+2839 Wat is scoliose?
+~ scoliose | mijn kind heeft een scheve rug | kromme ruggengraat bij tieners
+= De ruggengraat is krom en gedraaid, meestal valt het op in de puberteit. Bij lichte gevallen is regelmatige controle genoeg, anders helpen oefeningen of een korset.
+> Rug van mijn kind laten bekijken | i14
+# gesund.bund.de | https://gesund.bund.de/skoliose-im-jugendalter
+
+2840 Wat is multiple sclerose?
+~ multiple sclerose | eerste signalen van MS | ziekte die de zenuwen aanvalt
+= Het afweersysteem valt de zenuwen in hersenen en ruggenmerg aan. Signalen zijn slecht zien, tintelingen of zwakte. Behandeling remt de ziekte. Laat zulke signalen snel nakijken.
+> Afspraak neuroloog maken | i2
+# gesund.bund.de | https://gesund.bund.de/multiple-sklerose
+
+2841 Wat is polyneuropathie?
+~ polyneuropathie | mijn voeten branden en tintelen | doof gevoel in mijn voeten
+= Zenuwen in voeten of handen zijn beschadigd, dat tintelt, brandt of voelt doof. Vaak komt het door diabetes of alcohol. Laat het nakijken door je huisarts.
+> Afspraak huisarts maken | i5
+# gesund.bund.de | https://gesund.bund.de/polyneuropathie
+
+2842 Wat is aangezichtspijn?
+~ aangezichtspijn | trigeminusneuralgie | pijnscheuten in mijn gezicht bij het kauwen
+= Heftige pijnscheuten in één helft van het gezicht, vaak bij kauwen, niezen of tocht. Medicijnen helpen veel mensen. Ga snel naar de huisarts.
+> Afspraak huisarts maken | i2
+# gesund.bund.de | https://gesund.bund.de/trigeminusneuralgie
+
+2843 Wat is clusterhoofdpijn?
+~ clusterhoofdpijn | vreselijke hoofdpijn rond één oog | hoofdpijnaanvallen aan één kant
+= Zeer heftige aanvallen aan één kant, meestal bij oog of slaap. Pure zuurstof of bepaalde migrainemiddelen kunnen helpen. Ga naar de huisarts en bel 112 bij plotselinge, allerergste hoofdpijn.
+> Afspraak huisarts maken | i1
+# gesund.bund.de | https://gesund.bund.de/cluster-kopfschmerzen
+
+2844 Mijn gezicht hangt aan één kant, wat is dat?
+~ scheef gezicht | mijn mondhoek hangt | gezichtsverlamming
+= Het kan een beroerte zijn, bel meteen 112. Is die uitgesloten, dan is vaak de gezichtszenuw geprikkeld. Dat geneest meestal vanzelf.
+> -
+# gesund.bund.de | https://gesund.bund.de/gesichtslaehmung-fazialisparese
+
+2845 Hoe herken ik hersenvliesontsteking?
+~ hersenvliesontsteking | stijve nek en hoge koorts | meningitis bij baby's
+= Hoge koorts, zware hoofdpijn, stijve nek, last van licht en verwardheid. Bij baby's soms alleen sufheid of schril huilen. Dit is een noodgeval: bel meteen 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/meningitis
+
+2846 Heb ik een vaccinatie tegen tekenencefalitis nodig?
+~ tekenvaccinatie | tekenencefalitis | bestaat er een prik tegen teken
+= Die wordt aangeraden als je in een risicogebied veel buiten bent, zoals in Oostenrijk, Tsjechië of Zuid-Duitsland. Je hebt drie prikken nodig en later een herhaling. Tegen de ziekte van Lyme helpt hij niet.
+> Prik tegen teken regelen | y02-01
+# gesund.bund.de | https://gesund.bund.de/fruehsommer-meningoenzephalitis-fsme
+
+2847 Wat helpt tegen draaiduizeligheid door je houding?
+~ positieduizeligheid | alles draait als ik me omdraai in bed | duizelig als ik ga liggen
+= Piepkleine steentjes in het binnenoor veroorzaken het. Het is onschuldig en stopt meestal na enkele weken. Bepaalde draaioefeningen helpen sneller, laat ze je voordoen bij de huisarts.
+> Afspraak kno-arts maken | i3
+# gesund.bund.de | https://gesund.bund.de/gutartiger-lagerungsschwindel
+
+2848 Wat is autisme?
+~ autisme | heeft mijn kind autisme | kenmerken van autisme
+= Een aangeboren ontwikkelingsstoornis: velen vinden omgaan met anderen en gezichten lezen moeilijk, sommigen hebben bijzondere talenten. Met vroege hulp wordt het leven makkelijker. Vraag het eerst aan de huisarts.
+> Huisarts vragen over mijn kind | i7
+# gesund.bund.de | https://gesund.bund.de/autismus
+
+2849 Ik maak me steeds zorgen, is dat een angststoornis?
+~ angststoornis | ik ben altijd bang | tekenen van gegeneraliseerde angst
+= Heb je bijna elke dag sterke angst die je niet kunt sturen en die je leven beperkt, dan kan dat. Het is goed te behandelen, praat met je huisarts.
+> Afspraak huisarts maken | i3
+# gesund.bund.de | https://gesund.bund.de/generalisierte-angststoerung
+
+2850 Wat is een dwangstoornis?
+~ dwangstoornis | ik moet steeds het fornuis controleren | ik was de hele tijd mijn handen
+= Je moet bepaalde dingen steeds weer doen of denken, bijvoorbeeld handen wassen of het fornuis controleren. Therapie helpt goed. De eerste stap is je huisarts.
+> Afspraak huisarts maken | i7
+# gesund.bund.de | https://gesund.bund.de/zwangsstoerung
+
+2851 Wat is een bipolaire stoornis?
+~ bipolaire stoornis | manisch-depressief | wat betekent manisch
+= Periodes met veel te veel energie wisselen af met diepe somberheid. Medicijnen en gesprekstherapie helpen velen. Denk je eraan jezelf iets aan te doen, bel 112 of een hulplijn.
+> Afspraak huisarts maken | i2
+# gesund.bund.de | https://gesund.bund.de/bipolare-stoerung
+
+2852 Wat is schizofrenie?
+~ schizofrenie | iemand hoort stemmen | wat is een psychose
+= Periodes waarin iemand de wereld anders beleeft, bijvoorbeeld stemmen hoort of zich achtervolgd voelt. Het is geen gespleten persoonlijkheid. Behandeling helpt velen. Bij direct gevaar 112.
+> Afspraak huisarts maken | i1
+# gesund.bund.de | https://gesund.bund.de/schizophrenie
+
+2853 Wat is een posttraumatische stressstoornis?
+~ PTSS | ik kom niet over een trauma heen | steeds beelden van het ongeluk
+= Na iets vreselijks komen de beelden steeds terug, met slecht slapen en spanning. Duurt het langer dan vier weken, zoek dan hulp. Traumatherapie werkt goed.
+> Hulp zoeken | i2
+# gesund.bund.de | https://gesund.bund.de/posttraumatische-belastungsstoerung
+
+2855 Ben ik verslaafd aan mijn telefoon?
+~ telefoonverslaving | ik kan mijn mobiel niet wegleggen | te veel tijd op mijn smartphone
+= Een signaal is dat je de tijd niet meer in de hand hebt en slaap, school, werk of vrienden eronder lijden. Begin met tijden zonder telefoon. Lukt het niet, dan helpt verslavingszorg.
+> Tijd zonder telefoon | d1
+# gesund.bund.de | https://gesund.bund.de/online-sucht
+
+2856 Kun je verslaafd raken aan medicijnen?
+~ medicijnverslaving | zijn slaappillen verslavend | verslaafd aan pijnstillers
+= Ja, vooral aan slaap- en kalmeringsmiddelen en sterke pijnstillers. Stop niet zomaar, maar praat met je huisarts over langzaam afbouwen.
+> Met de huisarts over medicijnen praten | i2
+# gesund.bund.de | https://gesund.bund.de/medikamentenmissbrauch-und-medikamentenabhaengigkeit
+
+2857 Wat is long covid?
+~ long covid | nog steeds moe na corona | klachten weken na corona
+= Klachten die langer dan vier weken na corona blijven, vaak moeheid, kortademigheid en slecht concentreren. Verdeel je energie, overbelast jezelf niet en ga naar de huisarts.
+> Afspraak huisarts maken | i7
+# gesund.bund.de | https://gesund.bund.de/long-covid-post-covid
+
+2858 Hoe herken ik staar?
+~ grijze staar | ik zie alsof er mist is | mijn zicht wordt steeds waziger
+= Je ziet langzaam steeds waziger, als door mist, en licht verblindt sterk. Op den duur helpt alleen een operatie waarbij de lens wordt vervangen. Laat je ogen controleren.
+> Afspraak oogarts maken | i14
+# gesund.bund.de | https://gesund.bund.de/grauer-star-katarakt
+
+2859 Wat is glaucoom?
+~ glaucoom | groene staar | oogdruk te hoog
+= De oogzenuw raakt beschadigd en je blikveld wordt kleiner. Je merkt het lang niet, daarom is controle belangrijk. Bij een plots hard, rood en heel pijnlijk oog meteen naar de spoedeisende hulp.
+> Afspraak oogarts maken | m12
+# gesund.bund.de | https://gesund.bund.de/glaukom
+
+2860 Wat is maculadegeneratie?
+~ maculadegeneratie | vlek in het midden van mijn zicht | netvliesslijtage
+= Op latere leeftijd wordt het zicht in het midden wazig en vervormd, lezen wordt lastig. Zie je rechte lijnen ineens krom, ga dan direct naar de oogarts.
+> Oogarts bellen | i1
+# gesund.bund.de | https://gesund.bund.de/makuladegeneration
+
+2861 Ik zie flitsen of zwarte vlekken, wat is dat?
+~ lichtflitsen in mijn oog | mouches volantes | zwarte puntjes voor mijn ogen
+= Nieuwe lichtflitsen, veel donkere vlekken of een schaduw kunnen een netvliesloslating zijn: meteen naar huisarts of oogarts. Enkele kleine puntjes die je al lang hebt, zijn meestal onschuldig.
+> -
+# gesund.bund.de | https://gesund.bund.de/netzhautabloesung
+
+2862 Wat helpt tegen bijziendheid bij kinderen?
+~ mijn kind is bijziend | bijziendheid bij kinderen | bijziendheid afremmen
+= Veel buiten zijn bij daglicht en minder lang dichtbij kijken kan het afremmen. Een bril of contactlenzen corrigeren het.
+> Ogen van mijn kind laten testen | m12
+# gesund.bund.de | https://gesund.bund.de/kurzsichtigkeit
+
+2863 Hoe merk ik dat ik slecht hoor?
+~ ik hoor niet goed meer | gehoorverlies | heb ik een hoorapparaat nodig
+= Je vraagt vaak om herhaling, zet de tv harder en volgt gesprekken in een groep slecht. Doe een hoortest. Heb je een hoorapparaat nodig, vraag je zorgverzekeraar wat die betaalt.
+> Hoortest doen | i14
+# gesund.bund.de | https://gesund.bund.de/schwerhoerigkeit-gehoerlosigkeit-erwachsene
+
+2864 Hoe herken ik slaapapneu?
+~ slaapapneu | mijn partner stopt met ademen in de slaap | snurken met ademstops
+= Hard snurken met ademstops en overdag moe terwijl je genoeg slaapt. Laat het nakijken. Vaak helpt een masker in de nacht, en ook afvallen en 's avonds weinig alcohol.
+> Afspraak huisarts maken | i7
+# gesund.bund.de | https://gesund.bund.de/obstruktive-schlafapnoe-osa
+
+2865 Wat is COPD?
+~ COPD | rokerslongen | chronische longziekte door roken
+= De longen zijn blijvend beschadigd en de luchtwegen nauw, meestal door roken. Signalen zijn hoesten, slijm en benauwdheid. Stoppen met roken is het belangrijkst. Bij ernstige benauwdheid 112.
+> Longen laten nakijken | i7
+# gesund.bund.de | https://gesund.bund.de/chronisch-obstruktive-lungenerkrankung-copd
+
+2866 Bestaat tuberculose nog?
+~ tuberculose | signalen van tbc | weken hoesten en nachtzweten
+= Ja, maar in Nederland is het zeldzaam. Signalen zijn wekenlang hoesten, nachtzweten en gewichtsverlies. Je krijgt maandenlang antibiotica. Ga met zulke signalen naar de huisarts.
+> Afspraak huisarts maken | i1
+# gesund.bund.de | https://gesund.bund.de/tuberkulose
+
+2867 Hoe bescherm ik me tegen malaria?
+~ malaria | malariatabletten voor de reis | malaria voorkomen op vakantie
+= Lange kleding, muggenspray en een klamboe, en per land soms ook tabletten van de arts. Krijg je na een tropenreis koorts, ook maanden later, ga dan meteen naar de dokter.
+> Reisadvies over vaccinaties regelen | l42
+# gesund.bund.de | https://gesund.bund.de/malaria
+
+2868 Hoe bescherm ik me tegen dengue?
+~ dengue | knokkelkoorts | koorts na een reis naar de tropen
+= Bescherm je ook overdag tegen muggen: lichte, lange kleding en muggenspray. Ga bij koorts na de reis naar de dokter en neem geen aspirine of ibuprofen, die kunnen bloedingen bevorderen.
+> Muggenspray kopen | l14
+# gesund.bund.de | https://gesund.bund.de/denguefieber
+
+2869 Wat doe ik als een dier dat me beet hondsdolheid kan hebben?
+~ hondsdolheid | in het buitenland gebeten door een hond | rabiës door een vleermuis
+= Was de wond lang met water en zeep en ga meteen naar een arts. Hondsdolheid is dodelijk als het uitbreekt, maar een snelle vaccinatie beschermt. Ook vleermuizen kunnen het hebben.
+> -
+# gesund.bund.de | https://gesund.bund.de/tollwut
+
+2870 Hoe krijg je hiv?
+~ hiv | krijg je aids van zoenen | hiv besmetting
+= Meestal door seks zonder condoom, niet door zoenen, knuffelen of glazen. Een test kan bij de huisarts of de GGD. Met medicijnen leef je tegenwoordig lang en geef je het virus niet door.
+> Hiv-test doen | i7
+# gesund.bund.de | https://gesund.bund.de/hiv-aids
+
+2871 Wat is chlamydia?
+~ chlamydia | chlamydiatest | soa zonder klachten
+= Een veelvoorkomende soa, vaak zonder klachten. Onbehandeld kan hij onvruchtbaar maken. Antibiotica helpen goed, ook je partner moet behandeld worden. Vraag de GGD naar een gratis test.
+> Chlamydiatest doen | m12
+# gesund.bund.de | https://gesund.bund.de/chlamydien
+
+2872 Hoe herken ik gonorroe?
+~ gonorroe | druiper | pus uit de penis
+= Afscheiding met pus en een brandend gevoel bij het plassen, maar vaak merk je niets. Ga direct naar de dokter, medicijnen helpen. Vertel het je partners en gebruik tot dan condooms.
+> Huisarts bellen | i1
+# gesund.bund.de | https://gesund.bund.de/gonorrhoe-tripper
+
+2873 Hoe herken ik syfilis?
+~ syfilis | pijnloze zweer op geslachtsdeel | test op syfilis
+= Eerst een pijnloos zweertje, later vaak uitslag, dan lang niets. Een bloedtest laat het zien, antibiotica genezen het. Ga snel naar de huisarts of de GGD.
+> Syfilistest doen | i2
+# gesund.bund.de | https://gesund.bund.de/syphilis
+
+2874 Wat doe ik bij genitale herpes?
+~ genitale herpes | blaasjes op mijn geslachtsdelen | herpes van onderen
+= Ga snel naar de huisarts, tabletten verzachten en verkorten het. Geen seks zolang er blaasjes zijn. Meld het meteen als je zwanger bent, zodat de baby beschermd is.
+> Huisarts bellen | i1
+# gesund.bund.de | https://gesund.bund.de/genitalherpes-herpes-genitalis
+
+2875 Wat is hidradenitis suppurativa?
+~ hidradenitis | steeds pijnlijke bulten in mijn oksel | terugkerende ontstekingen in de lies
+= Een langdurige huidontsteking met pijnlijke bulten, vaak in oksels en liezen. Het is niet besmettelijk. Knijp er niet in en ga naar de huidarts.
+> Afspraak huidarts maken | i3
+# gesund.bund.de | https://gesund.bund.de/akne-inversa
+
+2876 Wat doe ik bij afscheiding die naar vis ruikt?
+~ afscheiding ruikt naar vis | bacteriële vaginose | vieze geur van onderen
+= Dat past bij een bacteriële infectie van de vagina. Een antibioticum van de huisarts helpt goed. Meld het meteen als je zwanger bent. Doe geen vaginale spoelingen.
+> Huisarts bellen over afscheiding | i1
+# gesund.bund.de | https://gesund.bund.de/bakterielle-scheideninfektion-vaginose
+
+2877 Wanneer is pijn chronisch?
+~ chronische pijn | ik heb al maanden pijn | altijd pijn wat helpt
+= Als het langer dan drie maanden duurt. Dan helpt vaak een mix van bewegen, ontspannen, praten en medicijnen. Vraag naar een pijnpolikliniek.
+> Afspraak huisarts maken | i7
+# gesund.bund.de | https://gesund.bund.de/chronische-schmerzen
+
+2878 Wat zijn waterwratjes?
+~ waterwratjes | bultjes met een deukje in het midden | mollusca bij kinderen
+= Kleine, meestal onschuldige bultjes met een deukje in het midden. Ze zijn besmettelijk, maar gaan meestal na een aantal maanden vanzelf weg. Niet krabben en een eigen handdoek gebruiken.
+> Waterwratjes laten bekijken | i14
+# gesund.bund.de | https://gesund.bund.de/dellwarzen
+
+2879 Hoe voorkom ik doorligwonden?
+~ doorligwonden | wonden door lang in bed liggen | decubitus
+= Verander regelmatig van houding, bekijk de huid elke dag en gebruik drukverlagende kussens of matrassen. Blijft een plek rood als je er even op drukt, bel dan direct de zorg of de huisarts.
+> Van houding veranderen | i0
+# gesund.bund.de | https://gesund.bund.de/druckgeschwuer-dekubitus
+
+2880 Ik heb jeukende blaasjes op mijn handen, wat is dat?
+~ jeukende blaasjes op mijn vingers | handeczeem | blaasjeseczeem
+= Vaak is het eczeem, dat is niet besmettelijk. Gebruik vette crème, bescherm je handen tegen water en schoonmaakmiddel en prik niets door. Blijft het, ga dan naar de huidarts.
+> Afspraak huidarts maken | i7
+# gesund.bund.de | https://gesund.bund.de/dyshidrotisches-ekzem
+
+2881 Zijn e-sigaretten gezonder dan sigaretten?
+~ e-sigaret | is vapen schadelijk | vapen of roken
+= Er zitten meestal minder schadelijke stoffen in, maar ze zijn niet onschuldig en nicotine is verslavend. Rook je niet, begin er dan niet aan.
+> -
+# gesund.bund.de | https://gesund.bund.de/e-zigaretten
+
+2882 Wat is een EHEC-infectie?
+~ EHEC | bloederige diarree door rauw vlees | E. coli bacterie
+= Deze bacteriën, vaak uit rauw vlees, rauwe melk of van dieren, geven zware diarree. Bij bloed in de diarree meteen naar de dokter, zeker bij kinderen. Bak gehakt altijd helemaal gaar.
+> -
+# gesund.bund.de | https://gesund.bund.de/ehec-erkrankung
+
+2883 Wat helpt bij een ontstoken eikel?
+~ balanitis | rode jeukende eikel | ontstoken voorhuid
+= Was één keer per dag met lauw water zonder zeep en droog goed af. Vaak zit er een schimmel achter, dan helpt een crème. Laat het nakijken als het niet snel beter wordt.
+> Huisarts bellen | i3
+# gesund.bund.de | https://gesund.bund.de/eichelentzuendung-balanitis
+
+2884 Zijn cystes op de eierstok gevaarlijk?
+~ cyste op de eierstok | eierstokcyste | gaat een cyste vanzelf weg
+= Meestal niet, ze zijn doorgaans goedaardig en verdwijnen vanzelf. Bij plotselinge hevige buikpijn meteen naar de spoedeisende hulp.
+> Controle bij de gynaecoloog | m3
+# gesund.bund.de | https://gesund.bund.de/eierstockzysten-ovarialzysten
+
+2885 Hoe kan ik goed ontspannen?
+~ ontspanningsoefening | progressieve spierontspanning | hoe word ik 's avonds rustig
+= Span na elkaar handen, schouders, gezicht en benen vijf seconden aan en laat dan los. Dat heet progressieve spierontspanning. Ook goed: vier seconden in- en zes seconden uitademen.
+> Ontspanningsoefening doen | d1
+# gesund.bund.de | https://gesund.bund.de/entspannungsmethoden
+
+2886 Wat is een ontsteking van het strotklepje?
+~ epiglottitis | kind kwijlt en krijgt geen lucht | gezwollen strotklepje
+= Het strotklepje zwelt op en kan de adem blokkeren: koorts, zware keelpijn, kwijlen, benauwdheid. Meteen 112, houd het kind rechtop en kijk niet in de keel.
+> -
+# gesund.bund.de | https://gesund.bund.de/epiglottitis
+
+2887 Wat helpt tegen schaamluis?
+~ schaamluis | platjes | luizen in schaamhaar
+= Een luizenmiddel van de apotheek. Behandel ook je partner en was beddengoed, handdoeken en ondergoed heet.
+> Behandeling schaamluis herhalen | i8
+# gesund.bund.de | https://gesund.bund.de/filzlaeuse
+
+2888 Heb ik een vaccinatie tegen gele koorts nodig?
+~ gele koorts | welke landen eisen de prik | vaccinaties voor Afrika
+= Voor sommige landen in Afrika en Zuid-Amerika is die belangrijk, sommige eisen hem bij de grens. Laat je enkele weken vooraf prikken bij een erkend centrum. Eén prik is meestal genoeg voor het leven.
+> Prik gele koorts regelen | l42
+# gesund.bund.de | https://gesund.bund.de/gelbfieber
+
+2889 Wat is astigmatisme?
+~ astigmatisme | ik zie dichtbij en ver wazig | cilinder in mijn oog
+= Het licht wordt in het oog niet goed gebundeld, je ziet dichtbij en ver wazig. Een bril of contactlenzen lossen dat op.
+> Oogtest doen | i14
+# gesund.bund.de | https://gesund.bund.de/hornhautverkruemmung-astigmatismus
+
+2890 Hoe herken ik een wespenallergie?
+~ wespenallergie | allergisch voor bijensteken | benauwd na een steek
+= Aan uitslag over het hele lichaam, een dik gezicht, duizeligheid of benauwdheid na de steek. Dan meteen 112. Weet je het al, dan heb je een noodset nodig en kun je kiezen voor immunotherapie.
+> Afspraak allergoloog maken | i3
+# gesund.bund.de | https://gesund.bund.de/insektengiftallergie
+
+2891 Wat helpt bij kapotte huid in huidplooien?
+~ smetplekken | rode huid onder de borsten | smetten in de liesplooi
+= Was voorzichtig, dep goed droog en leg een zacht katoenen doekje tussen de plooien. Is het nat of ruikt het, dan zit er vaak een schimmel: vraag huisarts of apotheek.
+> Huidplooien bekijken | d1
+# gesund.bund.de | https://gesund.bund.de/intertrigo
+
+2892 Is de vaccinatie tegen polio nog nodig?
+~ poliovaccinatie | bestaat kinderverlamming nog | polio
+= Ja, want zonder vaccinatie kan het virus terugkomen, en het kan blijvende verlamming geven. Baby's krijgen de prik en later volgen herhalingen.
+> Vaccinatieboekje controleren | i14
+# gesund.bund.de | https://gesund.bund.de/kinderlaehmung-poliomyelitis
+
+2893 Ik heb lichte vlekken op mijn huid, wat is dat?
+~ lichte vlekken op mijn huid | witte plekken na het zonnen | pityriasis versicolor
+= Vaak is het een onschuldige gist, niet besmettelijk en te behandelen met crème of shampoo. Blijven er grote, helemaal witte plekken, dan kan het vitiligo zijn. Laat het zien aan de huidarts.
+> Afspraak huidarts maken | i14
+# gesund.bund.de | https://gesund.bund.de/kleienpilzflechte
+
+2894 Wat is vitiligo?
+~ vitiligo | mijn huid verliest zijn kleur | ziekte met witte vlekken
+= De huid verliest op sommige plekken zijn kleur. Het is niet besmettelijk. Bescherm lichte plekken goed tegen de zon, de huidarts kent behandelingen.
+> Afspraak huidarts maken | i14
+# gesund.bund.de | https://gesund.bund.de/weissfleckenkrankheit-vitiligo
+
+2895 Wat is een krop?
+~ struma | dikke hals door de schildklier | vergrote schildklier
+= Een vergrote schildklier, vaak door te weinig jodium. Brood met jodiumzout, melk en zeevis helpen dit voorkomen. Neem jodiumtabletten alleen in overleg met je huisarts.
+> Schildklier laten nakijken | i14
+# gesund.bund.de | https://gesund.bund.de/kropf-struma
+
+2896 Word je ziek van lawaai?
+~ is lawaai slecht voor je gezondheid | verkeerslawaai | harde muziek beschadigt je oren
+= Ja, voortdurend lawaai geeft stress, verstoort de slaap en belast het hart. Heel harde geluiden beschadigen je gehoor. Neem oordoppen mee naar concerten en zet je koptelefoon zachter.
+> Oordoppen kopen | i7
+# gesund.bund.de | https://gesund.bund.de/laermbelastung
+
+2897 Hoe bescherm ik me tegen legionella?
+~ legionella | legionella in de douche | kranen doorspoelen na de vakantie
+= Zet warm water op minstens 60 graden en laat na de vakantie alle kranen een paar minuten heet lopen zonder de damp in te ademen. Drinken kan geen kwaad, fijne waternevel is gevaarlijk.
+> Water doorspoelen na de vakantie | i0
+# gesund.bund.de | https://gesund.bund.de/legionaerskrankheit
+
+2898 Hoe voorkom ik listeria?
+~ listeria | welke kaas niet als je zwanger bent | listeriose
+= Zwangere vrouwen, ouderen en zieken laten rauwmelkse kaas, rauw vlees en gerookte vis staan. Maak vlees goed gaar, houd de koelkast schoon en eet restjes snel op.
+> -
+# gesund.bund.de | https://gesund.bund.de/listeriose
+
+2899 Wat helpt bij lymfoedeem?
+~ lymfoedeem | lymfedrainage | dikke arm na borstkanker
+= Lymfedrainage, compressie, bewegen en goede huidverzorging. Leg arm of been vaak hoog en voorkom wondjes. Je huisarts kan je doorsturen.
+> Afspraak lymfedrainage maken | d7
+# gesund.bund.de | https://gesund.bund.de/lymphoedem
+
+2900 Hoe herken ik een allergie voor medicijnen?
+~ medicijnallergie | uitslag door antibiotica | allergisch voor penicilline
+= Meestal aan uitslag en jeuk, vaak een paar dagen na de start. Bel direct de praktijk. Bij benauwdheid, een dik gezicht of flauwvallen meteen 112. Laat het in je dossier zetten.
+> Huisarts bellen over uitslag | i0
+# gesund.bund.de | https://gesund.bund.de/medikamentenallergie
+
+2901 Wat zijn apenpokken?
+~ apenpokken | mpox | hoe krijg je mpox
+= Mpox is een virusziekte met koorts en uitslag die meestal mild verloopt. Je krijgt het door nauw lichamelijk contact. Voor mensen met een hoog risico is er een vaccin.
+> -
+# gesund.bund.de | https://gesund.bund.de/mpox
+
+2902 Is het een allergie of een intolerantie?
+~ verschil allergie en intolerantie | voedselintolerantie
+= Een allergie komt van het afweersysteem, ook kleine beetjes kunnen gevaarlijk zijn. Een intolerantie geeft meestal alleen buikpijn. Laat je testen, en bel 112 bij benauwdheid na het eten.
+> Allergietest regelen | i14
+# gesund.bund.de | https://gesund.bund.de/nahrungsmittelallergie
+
+2903 Wat helpt tegen spruw?
+~ spruw | witte aanslag in de mond van de baby | schimmel in mijn mond
+= Laat de witte aanslag bekijken, een middel tegen schimmels helpt goed. Kook spenen uit en maak een kunstgebit grondig schoon. Spoel je mond na een astmapufje.
+> Mond laten bekijken | i2
+# gesund.bund.de | https://gesund.bund.de/pilzinfektion-der-mundhoehle
+
+2904 Wat doet een podotherapeut?
+~ podotherapeut | medisch pedicure | voetzorg bij diabetes
+= Die behandelt zieke huid en nagels en andere klachten aan de voeten. Bij diabetes is dat extra belangrijk. Vraag je zorgverzekeraar wat vergoed wordt, gewone voetverzorging betaal je zelf.
+> Afspraak voetzorg maken | m2
+# gesund.bund.de | https://gesund.bund.de/podologie
+
+2905 Wat is PCOS?
+~ PCOS | polycysteuze eierstokken | hormoonstoornis met weinig menstruatie
+= Een hormoonstoornis bij vrouwen: zelden ongesteld, meer lichaamshaar, puistjes en vaak moeilijk zwanger worden. Bewegen, afvallen en medicijnen helpen. Praat met je huisarts of gynaecoloog.
+> Afspraak gynaecoloog maken | i7
+# gesund.bund.de | https://gesund.bund.de/polyzystisches-ovarialsyndrom
+
+2906 Wat helpt bij gescheiden buikspieren na de bevalling?
+~ diastase | buikspieren wijken na de zwangerschap | gat tussen mijn buikspieren na de baby
+= Oefeningen na de zwangerschap, het liefst met een bekkenfysiotherapeut. Til eerst niets zwaars en doe geen gewone sit-ups. Meestal sluit de ruimte zich in de maanden na de bevalling.
+> Oefeningen na de bevalling regelen | i14
+# gesund.bund.de | https://gesund.bund.de/rektusdiastase
+
+2907 Ik heb vette schilfers op mijn gezicht, wat helpt?
+~ seborroïsch eczeem | schilferende huid naast mijn neus | roos in mijn wenkbrauwen
+= Vaak is het seborroïsch eczeem, niet besmettelijk. Mild reinigen en een shampoo of crème tegen schimmels helpen. Vraag het bij de apotheek of huidarts.
+> Afspraak huidarts maken | i14
+# gesund.bund.de | https://gesund.bund.de/seborrhoisches-ekzem
+
+2908 Waarom krijg ik zo snel blauwe plekken?
+~ snel blauwe plekken | blauwe plekken zonder reden | veel bloeduitstortingen
+= Met de jaren wordt de huid dunner, dan is een klein stootje genoeg. Ook bloedverdunners en cortison doen dat. Komen er ineens veel zonder reden of bloed je snel, ga dan direct naar de huisarts.
+> Afspraak huisarts maken | i3
+# gesund.bund.de | https://gesund.bund.de/senile-purpura
+
+2909 Mijn wang zwelt op als ik eet, wat is dat?
+~ speekselsteen | zwelling onder mijn kaak bij het eten | gezwollen speekselklier
+= Dat kan een speekselsteen zijn. Veel drinken en op zure snoepjes zuigen wekt speeksel op. Ga naar de huisarts, met koorts dezelfde dag.
+> Afspraak kno-arts maken | i2
+# gesund.bund.de | https://gesund.bund.de/speichelsteine
+
+2910 Wanneer is een menstruatie te hevig?
+~ hevige menstruatie | elk uur nieuw maandverband | grote stolsels tijdens mijn menstruatie
+= Als je vaker dan elke een tot twee uur moet verschonen, er grote stolsels komen of het langer dan een week duurt. Laat het nakijken, ook vanwege ijzertekort.
+> Afspraak huisarts over menstruatie maken | i7
+# gesund.bund.de | https://gesund.bund.de/starke-regelblutung
+
+2911 Wat kan ik doen tegen een dierenallergie?
+~ allergisch voor katten | hondenallergie | allergisch voor mijn huisdier
+= Afstand tot het dier helpt het best, vooral in de slaapkamer. Niet de haren maar eiwitten uit speeksel en huid zijn de oorzaak. Allergiemiddelen verlichten, vraag ook naar immunotherapie.
+> Allergietest regelen | i14
+# gesund.bund.de | https://gesund.bund.de/tierallergie
+
+2912 Wat is toxoplasmose?
+~ toxoplasmose | kat en zwanger | kattenbak tijdens de zwangerschap
+= Een infectie door een parasiet, voor gezonde mensen meestal onschuldig. In de zwangerschap kan hij de baby schaden: geen rauw vlees, groente goed wassen en de kattenbak aan een ander overlaten.
+> -
+# gesund.bund.de | https://gesund.bund.de/toxoplasmose
+
+2913 Tot wanneer is een nauwe voorhuid normaal?
+~ nauwe voorhuid | voorhuid van mijn zoon gaat niet terug | fimose
+= Bij kleine jongens is het normaal en gaat het meestal in de eerste jaren vanzelf over. Trek nooit met kracht. Bij pijn of problemen met plassen naar de huisarts.
+> Huisarts vragen over de voorhuid | i7
+# gesund.bund.de | https://gesund.bund.de/vorhautverengung-phimose
+
+2914 Wat helpt tegen vroegtijdig klaarkomen?
+~ te snel klaarkomen | voortijdige zaadlozing | langer volhouden in bed
+= Oefenen helpt velen: stop vlak voor het hoogtepunt en wacht tot de opwinding zakt. Een condoom dempt iets. Heb je er last van, praat met de huisarts, er zijn ook medicijnen.
+> Afspraak huisarts maken | i14
+# gesund.bund.de | https://gesund.bund.de/vorzeitiger-samenerguss
+
+2915 Hoe herken ik een tekort aan zink?
+~ zinktekort | eten met zink | zinktabletten slikken
+= Mogelijke signalen zijn huidproblemen, haaruitval en vaak ziek zijn. Bij normaal eten is het zeldzaam. Zink zit in vlees, kaas, havermout en noten. Tabletten alleen op advies van de arts.
+> Bloed laten prikken | i14
+# gesund.bund.de | https://gesund.bund.de/zinkmangel
+
+2916 Rode, warme huid op mijn been, wat is dat?
+~ wondroos | rood en warm been | huidinfectie met koorts
+= Dat kan wondroos zijn, een ontsteking door bacteriën, vaak met koorts. Ga dezelfde dag naar de dokter, je hebt antibiotica nodig.
+> Huisarts bellen | i0
+# gesund.bund.de | https://gesund.bund.de/wundrose-erysipel-phlegmone
+
+2917 Wij worden niet zwanger, wat nu?
+~ zwanger worden lukt niet | kinderwens zonder succes | wanneer ben ik vruchtbaar
+= Lukt het na een jaar zonder anticonceptie niet, laat je dan allebei onderzoeken, vanaf 35 al na ongeveer zes maanden. De vruchtbare dagen liggen rond de eisprong, zo'n 14 dagen voor de volgende menstruatie.
+> Afspraak over kinderwens maken | i14
+# gesund.bund.de | https://gesund.bund.de/fruchtbarkeitsstoerung
+
+2918 Wat doe je bij gedragstherapie?
+~ gedragstherapie | cognitieve gedragstherapie | hoe werkt CGT
+= Je leert lastige gedachten en gewoontes herkennen en stap voor stap veranderen, ook met oefeningen thuis. Het helpt goed bij angst, depressie en dwang.
+> -
+# gesund.bund.de | https://gesund.bund.de/verhaltenstherapie
+
+2921 Wat doet een ergotherapeut?
+~ ergotherapie | ergotherapeut voor mijn kind | ergotherapie na een beroerte
+= Die oefent met je wat in het dagelijks leven moeilijk is: aankleden, schrijven, koken of concentreren. Dat helpt kinderen en ook mensen na een beroerte. Vraag het je huisarts.
+> Afspraak ergotherapie maken | i7
+# gesund.bund.de | https://gesund.bund.de/ergotherapie

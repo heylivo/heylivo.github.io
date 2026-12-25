@@ -1449,3 +1449,483 @@
 = Kanał kręgowy jest zwężony i uciska nerwy. Bolą przez to plecy i nogi. Często pomagają ruch, fizjoterapia i leki. Przy paraliżu lub utracie kontroli nad pęcherzem lub jelitami: 112.
 > Zbadać plecy | i7
 # gesund.bund.de | https://gesund.bund.de/spinalkanalstenose
+
+2839 Co to jest skolioza?
+~ skolioza | dziecko ma krzywe plecy | skrzywienie kręgosłupa u nastolatka
+= Kręgosłup jest skrzywiony i skręcony, zwykle widać to w wieku nastoletnim. W lekkich przypadkach wystarczą regularne kontrole, w innych pomagają ćwiczenia lub gorset.
+> Pokazać plecy dziecka lekarzowi | i14
+# gesund.bund.de | https://gesund.bund.de/skoliose-im-jugendalter
+
+2840 Co to jest stwardnienie rozsiane?
+~ stwardnienie rozsiane | pierwsze objawy SM | choroba atakująca nerwy
+= Układ odpornościowy atakuje nerwy w mózgu i rdzeniu. Objawy to na przykład kłopoty ze wzrokiem, mrowienie lub osłabienie. Leczenie spowalnia chorobę. Z takimi objawami idź szybko do lekarza.
+> Umówić neurologa | i2
+# gesund.bund.de | https://gesund.bund.de/multiple-sklerose
+
+2841 Co to jest polineuropatia?
+~ polineuropatia | pieką i mrowią mnie stopy | drętwieją mi stopy
+= Nerwy w stopach lub dłoniach są uszkodzone: mrowią, pieką albo drętwieją. Często winna jest cukrzyca lub alkohol. Sprawdź to u lekarza.
+> Umówić lekarza | i5
+# gesund.bund.de | https://gesund.bund.de/polyneuropathie
+
+2842 Co to jest neuralgia nerwu trójdzielnego?
+~ neuralgia nerwu trójdzielnego | ból twarzy jak prąd | kłucie w policzku przy żuciu
+= Gwałtowny ból jak rażenie prądem w jednej połowie twarzy, często przy żuciu, kichaniu lub w przeciągu. Leki pomagają wielu osobom. Idź niedługo do lekarza.
+> Umówić lekarza | i2
+# gesund.bund.de | https://gesund.bund.de/trigeminusneuralgie
+
+2843 Co to są klasterowe bóle głowy?
+~ klasterowy ból głowy | straszny ból głowy wokół oka | napady bólu po jednej stronie głowy
+= Bardzo silne napady po jednej stronie, zwykle przy oku lub skroni. Może pomóc czysty tlen albo niektóre leki na migrenę. Idź do lekarza, a przy nagłym, najsilniejszym bólu dzwoń pod 112.
+> Umówić lekarza | i1
+# gesund.bund.de | https://gesund.bund.de/cluster-kopfschmerzen
+
+2844 Opada mi jedna strona twarzy, co to jest?
+~ porażenie twarzy | opada mi kącik ust | pół twarzy się nie rusza
+= To może być udar, dzwoń od razu pod 112. Jeśli udar wykluczono, często podrażniony jest nerw twarzowy. Zwykle mija to samo.
+> -
+# gesund.bund.de | https://gesund.bund.de/gesichtslaehmung-fazialisparese
+
+2845 Jak rozpoznać zapalenie opon mózgowych?
+~ objawy zapalenia opon mózgowych | sztywny kark i wysoka gorączka | zapalenie opon u niemowlaka
+= Wysoka gorączka, silny ból głowy, sztywny kark, światłowstręt i splątanie. U niemowląt czasem tylko senność albo przeraźliwy płacz. To nagły przypadek: od razu 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/meningitis
+
+2846 Czy potrzebuję szczepienia na kleszczowe zapalenie mózgu?
+~ szczepienie na kleszcze | kleszczowe zapalenie mózgu | KZM szczepionka
+= Zaleca się je, gdy mieszkasz w rejonie ryzyka albo dużo tam chodzisz po lesie, na przykład na północnym wschodzie Polski. Potrzebne są trzy dawki, potem przypominające. Przed boreliozą nie chroni.
+> Umówić szczepienie na KZM | y02-01
+# gesund.bund.de | https://gesund.bund.de/fruehsommer-meningoenzephalitis-fsme
+
+2847 Co pomaga na położeniowe zawroty głowy?
+~ położeniowe zawroty głowy | wszystko się kręci, gdy obracam się w łóżku | kręci mi się w głowie, gdy się kładę
+= Wywołują je maleńkie kryształki w uchu wewnętrznym. Są niegroźne i zwykle mijają po kilku tygodniach. Szybciej pomagają specjalne ćwiczenia, niech pokaże ci je lekarz.
+> Umówić laryngologa | i3
+# gesund.bund.de | https://gesund.bund.de/gutartiger-lagerungsschwindel
+
+2848 Co to jest autyzm?
+~ autyzm | czy moje dziecko ma autyzm | objawy autyzmu
+= Wrodzone zaburzenie rozwoju: wielu osobom trudno jest w kontaktach i w odczytywaniu mimiki, niektóre mają szczególne talenty. Wczesne wsparcie ułatwia życie. Najpierw zapytaj pediatrę.
+> Zapytać pediatrę | i7
+# gesund.bund.de | https://gesund.bund.de/autismus
+
+2849 Ciągle się martwię, czy to zaburzenie lękowe?
+~ zaburzenie lękowe | ciągle się boję | objawy lęku uogólnionego
+= Jeśli prawie codziennie czujesz silny lęk, nad którym nie panujesz i który ogranicza ci życie, może tak być. Dobrze się to leczy, porozmawiaj z lekarzem.
+> Umówić lekarza | i3
+# gesund.bund.de | https://gesund.bund.de/generalisierte-angststoerung
+
+2850 Co to jest nerwica natręctw?
+~ nerwica natręctw | muszę ciągle sprawdzać kuchenkę | ciągle myję ręce
+= Trzeba w kółko robić lub myśleć pewne rzeczy, na przykład myć ręce albo sprawdzać kuchenkę. Terapia dobrze pomaga. Pierwszy krok to lekarz rodzinny.
+> Umówić lekarza | i7
+# gesund.bund.de | https://gesund.bund.de/zwangsstoerung
+
+2851 Co to jest choroba dwubiegunowa?
+~ choroba dwubiegunowa | co znaczy mania | skrajne zmiany nastroju
+= Okresy nadmiaru energii zmieniają się z głębokim przygnębieniem. Leki i psychoterapia pomagają wielu osobom. Przy myślach, by zrobić sobie krzywdę, dzwoń pod 112 lub na telefon zaufania.
+> Umówić lekarza | i2
+# gesund.bund.de | https://gesund.bund.de/bipolare-stoerung
+
+2852 Co to jest schizofrenia?
+~ schizofrenia | ktoś słyszy głosy | co to jest psychoza
+= Okresy, w których ktoś inaczej odbiera świat, na przykład słyszy głosy lub czuje się śledzony. To nie jest rozdwojenie jaźni. Leczenie pomaga wielu. Przy nagłym zagrożeniu 112.
+> Umówić lekarza | i1
+# gesund.bund.de | https://gesund.bund.de/schizophrenie
+
+2853 Co to jest zespół stresu pourazowego?
+~ zespół stresu pourazowego | nie mogę się otrząsnąć po traumie | ciągle widzę ten wypadek
+= Po strasznym przeżyciu obrazy ciągle wracają, do tego zły sen i napięcie. Jeśli trwa to dłużej niż cztery tygodnie, poszukaj pomocy. Terapia traumy dobrze działa.
+> Poszukać pomocy | i2
+# gesund.bund.de | https://gesund.bund.de/posttraumatische-belastungsstoerung
+
+2855 Czy jestem uzależniony od telefonu?
+~ uzależnienie od telefonu | nie mogę odłożyć komórki | za dużo czasu w smartfonie
+= Sygnał ostrzegawczy: nie panujesz nad czasem, a cierpi sen, szkoła, praca lub przyjaciele. Zacznij od godzin bez telefonu. Jeśli się nie udaje, pomoże poradnia uzależnień.
+> Czas bez telefonu | d1
+# gesund.bund.de | https://gesund.bund.de/online-sucht
+
+2856 Czy można uzależnić się od leków?
+~ uzależnienie od leków | czy tabletki nasenne uzależniają | uzależnienie od leków przeciwbólowych
+= Tak, przede wszystkim od leków nasennych, uspokajających i silnych przeciwbólowych. Nie odstawiaj ich nagle, tylko omów z lekarzem powolne zmniejszanie dawki.
+> Porozmawiać z lekarzem o lekach | i2
+# gesund.bund.de | https://gesund.bund.de/medikamentenmissbrauch-und-medikamentenabhaengigkeit
+
+2857 Co to jest long covid?
+~ long covid | ciągle zmęczony po covidzie | objawy kilka tygodni po covidzie
+= Dolegliwości, które trwają dłużej niż cztery tygodnie po covidzie, często zmęczenie, duszność i kłopoty ze skupieniem. Oszczędzaj siły, nie przeciążaj się i idź do lekarza.
+> Umówić lekarza | i7
+# gesund.bund.de | https://gesund.bund.de/long-covid-post-covid
+
+2858 Jak rozpoznać zaćmę?
+~ zaćma | widzę jak przez mgłę | coraz bardziej zamglony wzrok
+= Widzisz powoli coraz bardziej niewyraźnie, jak przez mgłę, a światło mocno razi. Na dłuższą metę pomaga tylko operacja z wymianą soczewki. Zbadaj oczy.
+> Umówić okulistę | i14
+# gesund.bund.de | https://gesund.bund.de/grauer-star-katarakt
+
+2859 Co to jest jaskra?
+~ jaskra | za wysokie ciśnienie w oku | ciśnienie oka
+= Uszkadza się nerw wzrokowy i zwęża pole widzenia. Długo się tego nie czuje, dlatego ważne są kontrole. Gdy oko nagle jest twarde, czerwone i bardzo boli, jedź od razu na SOR.
+> Umówić okulistę | m12
+# gesund.bund.de | https://gesund.bund.de/glaukom
+
+2860 Co to jest zwyrodnienie plamki żółtej?
+~ zwyrodnienie plamki żółtej | plama na środku widzenia | AMD oczy
+= Z wiekiem obraz w środku staje się nieostry i zniekształcony, trudno czytać. Jeśli proste linie nagle wydają się krzywe, idź od razu do okulisty.
+> Zadzwonić do okulisty | i1
+# gesund.bund.de | https://gesund.bund.de/makuladegeneration
+
+2861 Widzę błyski albo czarne kropki, co to jest?
+~ błyski w oku | męty przed oczami | czarne plamki w oczach
+= Nowe błyski, dużo ciemnych plamek albo cień mogą oznaczać odwarstwienie siatkówki: od razu do okulisty lub na SOR. Kilka małych kropek, które masz od dawna, zwykle jest niegroźnych.
+> -
+# gesund.bund.de | https://gesund.bund.de/netzhautabloesung
+
+2862 Co pomaga na krótkowzroczność u dzieci?
+~ dziecko jest krótkowidzem | krótkowzroczność u dziecka | spowolnić wadę wzroku
+= Dużo czasu na dworze w dziennym świetle i mniej patrzenia z bliska może ją spowolnić. Korygują ją okulary lub soczewki.
+> Zbadać wzrok dziecka | m12
+# gesund.bund.de | https://gesund.bund.de/kurzsichtigkeit
+
+2863 Po czym poznać, że słabo słyszę?
+~ słabo słyszę | utrata słuchu | czy potrzebuję aparatu słuchowego
+= Często prosisz o powtórzenie, podgłaśniasz telewizor i trudno ci śledzić rozmowy w grupie. Zrób badanie słuchu. Jeśli potrzebny jest aparat, zapytaj, ile dopłaca NFZ.
+> Zrobić badanie słuchu | i14
+# gesund.bund.de | https://gesund.bund.de/schwerhoerigkeit-gehoerlosigkeit-erwachsene
+
+2864 Jak rozpoznać bezdech senny?
+~ bezdech senny | partner przestaje oddychać w nocy | chrapanie z przerwami w oddychaniu
+= Głośne chrapanie z przerwami w oddechu i zmęczenie w dzień mimo dość snu. Sprawdź to u lekarza. Często pomaga maska na noc, a także schudnięcie i mało alkoholu wieczorem.
+> Umówić lekarza | i7
+# gesund.bund.de | https://gesund.bund.de/obstruktive-schlafapnoe-osa
+
+2865 Co to jest POChP?
+~ POChP | płuca palacza | przewlekła choroba płuc od palenia
+= Płuca są trwale uszkodzone, a oskrzela zwężone, zwykle od palenia. Objawy to kaszel, plwocina i duszność. Najważniejsze to rzucić palenie. Przy ciężkiej duszności 112.
+> Zbadać płuca | i7
+# gesund.bund.de | https://gesund.bund.de/chronisch-obstruktive-lungenerkrankung-copd
+
+2866 Czy gruźlica jeszcze istnieje?
+~ gruźlica | objawy gruźlicy | kaszel od tygodni i nocne poty
+= Tak, choć dziś jest dość rzadka. Objawy to kaszel przez wiele tygodni, nocne poty i chudnięcie. Leczy się ją kilka miesięcy antybiotykami. Z takimi objawami idź do lekarza.
+> Umówić lekarza | i1
+# gesund.bund.de | https://gesund.bund.de/tuberkulose
+
+2867 Jak chronić się przed malarią?
+~ malaria | tabletki na malarię | uniknąć malarii w podróży
+= Długie ubranie, środek na komary i moskitiera, a zależnie od kraju także tabletki od lekarza. Gorączka po podróży w tropiki, nawet po miesiącach: od razu do lekarza.
+> Umówić poradę przed podróżą | l42
+# gesund.bund.de | https://gesund.bund.de/malaria
+
+2868 Jak chronić się przed dengą?
+~ denga | uniknąć dengi na wakacjach | gorączka po podróży do Azji
+= Chroń się przed komarami także w dzień: jasne, długie ubranie i środek na komary. Przy gorączce po podróży idź do lekarza i nie bierz aspiryny ani ibuprofenu, mogą nasilać krwawienie.
+> Kupić środek na komary | l14
+# gesund.bund.de | https://gesund.bund.de/denguefieber
+
+2869 Co robić, gdy ugryzło mnie zwierzę, które może mieć wściekliznę?
+~ wścieklizna | ugryzł mnie obcy pies na wyjeździe | ugryzienie nietoperza
+= Długo myj ranę wodą z mydłem i idź od razu do lekarza. Wścieklizna po wystąpieniu objawów jest śmiertelna, ale szybkie szczepienie chroni. Mogą ją mieć też lisy i nietoperze.
+> -
+# gesund.bund.de | https://gesund.bund.de/tollwut
+
+2870 Jak można zarazić się HIV?
+~ HIV | czy AIDS przenosi się przez pocałunek | zakażenie HIV
+= Najczęściej przez seks bez prezerwatywy, nie przez pocałunek, uścisk czy szklankę. Test często zrobisz bezpłatnie i anonimowo. Z lekami żyje się dziś długo i nie przekazuje wirusa.
+> Zrobić test na HIV | i7
+# gesund.bund.de | https://gesund.bund.de/hiv-aids
+
+2871 Co to jest chlamydia?
+~ chlamydia | test na chlamydię | choroba weneryczna bez objawów
+= Częste zakażenie przenoszone przez seks, zwykle bez objawów. Nieleczone może prowadzić do niepłodności. Antybiotyki dobrze pomagają, leczyć musi się też partner. Zapytaj lekarza o test.
+> Zrobić test na chlamydię | m12
+# gesund.bund.de | https://gesund.bund.de/chlamydien
+
+2872 Jak rozpoznać rzeżączkę?
+~ rzeżączka | ropa z penisa | tryper
+= Ropna wydzielina i pieczenie przy sikaniu, ale często nic się nie czuje. Idź od razu do lekarza, leki pomagają. Powiedz partnerom i do tego czasu używaj prezerwatyw.
+> Zadzwonić do lekarza | i1
+# gesund.bund.de | https://gesund.bund.de/gonorrhoe-tripper
+
+2873 Jak rozpoznać kiłę?
+~ kiła | bezbolesna ranka na narządach płciowych | test na kiłę
+= Najpierw bezbolesna ranka, potem często wysypka, a później długo nic. Wykrywa ją badanie krwi, leczą antybiotyki. Idź niedługo do lekarza.
+> Zrobić test na kiłę | i2
+# gesund.bund.de | https://gesund.bund.de/syphilis
+
+2874 Co robić przy opryszczce narządów płciowych?
+~ opryszczka narządów płciowych | pęcherzyki w miejscu intymnym | opryszczka intymna
+= Idź niedługo do lekarza, tabletki łagodzą i skracają nawrót. Żadnego seksu, dopóki są pęcherzyki. W ciąży zgłoś to od razu, by chronić dziecko.
+> Zadzwonić do lekarza | i1
+# gesund.bund.de | https://gesund.bund.de/genitalherpes-herpes-genitalis
+
+2875 Co to jest trądzik odwrócony?
+~ trądzik odwrócony | bolesne guzki pod pachą, które wracają | nawracające ropnie w pachwinie
+= Przewlekłe zapalenie skóry z bolesnymi guzkami, często pod pachami i w pachwinach. Nie jest zaraźliwe. Nie wyciskaj, idź do dermatologa.
+> Umówić dermatologa | i3
+# gesund.bund.de | https://gesund.bund.de/akne-inversa
+
+2876 Co robić, gdy upławy pachną rybą?
+~ upławy o rybim zapachu | bakteryjne zapalenie pochwy | brzydki zapach intymny
+= To wskazuje na bakteryjne zakażenie pochwy. Dobrze pomaga antybiotyk od ginekologa. W ciąży zgłoś to od razu. Nie rób płukanek pochwy.
+> Zadzwonić do ginekologa | i1
+# gesund.bund.de | https://gesund.bund.de/bakterielle-scheideninfektion-vaginose
+
+2877 Od kiedy ból jest przewlekły?
+~ przewlekły ból | boli mnie od miesięcy | ciągły ból co pomaga
+= Gdy trwa dłużej niż trzy miesiące. Wtedy często pomaga połączenie ruchu, relaksu, rozmów i leków. Zapytaj o poradnię leczenia bólu.
+> Umówić lekarza | i7
+# gesund.bund.de | https://gesund.bund.de/chronische-schmerzen
+
+2878 Co to jest mięczak zakaźny?
+~ mięczak zakaźny | krostki z wgłębieniem w środku | mięczaki u dziecka
+= Małe, zwykle niegroźne guzki z wgłębieniem w środku. Są zaraźliwe, ale przeważnie znikają same po kilku miesiącach. Nie drap i używaj własnego ręcznika.
+> Pokazać guzki lekarzowi | i14
+# gesund.bund.de | https://gesund.bund.de/dellwarzen
+
+2879 Jak zapobiegać odleżynom?
+~ odleżyny | rany od leżenia w łóżku | zapobieganie odleżynom
+= Regularnie zmieniaj pozycję, codziennie oglądaj skórę i używaj poduszek lub materaca przeciwodleżynowego. Jeśli miejsce zostaje czerwone po krótkim ucisku, wezwij pielęgniarkę lub lekarza.
+> Zmienić pozycję | i0
+# gesund.bund.de | https://gesund.bund.de/druckgeschwuer-dekubitus
+
+2880 Mam swędzące pęcherzyki na dłoniach, co to jest?
+~ swędzące bąbelki na palcach | wyprysk na dłoniach | potnica
+= Często to wyprysk, który nie jest zaraźliwy. Stosuj tłusty krem, chroń dłonie przed wodą i detergentami i nie przekłuwaj. Jeśli nie mija, idź do dermatologa.
+> Umówić dermatologa | i7
+# gesund.bund.de | https://gesund.bund.de/dyshidrotisches-ekzem
+
+2881 Czy e-papierosy są zdrowsze od papierosów?
+~ e-papieros | czy wapowanie szkodzi | wapować czy palić
+= Zwykle mają mniej szkodliwych substancji, ale nie są nieszkodliwe, a nikotyna uzależnia. Jeśli nie palisz, nie zaczynaj.
+> -
+# gesund.bund.de | https://gesund.bund.de/e-zigaretten
+
+2882 Co to jest zakażenie E. coli?
+~ E. coli | krwawa biegunka po surowym mięsie | bakteria EHEC
+= Niektóre z tych bakterii, z surowego mięsa, surowego mleka lub od zwierząt, dają ciężką biegunkę. Przy krwi w biegunce od razu do lekarza, zwłaszcza z dzieckiem. Mielone zawsze dobrze wysmaż.
+> -
+# gesund.bund.de | https://gesund.bund.de/ehec-erkrankung
+
+2883 Co pomaga na zapalenie żołędzi?
+~ zapalenie żołędzi | czerwona swędząca żołądź | zapalenie napletka
+= Raz dziennie umyj letnią wodą bez mydła i dobrze osusz. Często winny jest grzyb, wtedy pomaga krem. Pokaż to lekarzowi, jeśli szybko nie mija.
+> Zadzwonić do lekarza | i3
+# gesund.bund.de | https://gesund.bund.de/eichelentzuendung-balanitis
+
+2884 Czy torbiele jajnika są groźne?
+~ torbiel jajnika | cysta na jajniku | czy torbiel znika sama
+= Zwykle nie, są na ogół łagodne i znikają same. Przy nagłym silnym bólu brzucha jedź od razu na SOR.
+> Kontrola u ginekologa | m3
+# gesund.bund.de | https://gesund.bund.de/eierstockzysten-ovarialzysten
+
+2885 Jak dobrze się zrelaksować?
+~ ćwiczenie relaksacyjne | progresywna relaksacja mięśni | jak się uspokoić wieczorem
+= Napinaj kolejno dłonie, barki, twarz i nogi przez pięć sekund, potem puszczaj. To progresywna relaksacja mięśni. Dobre jest też: wdech przez cztery sekundy, wydech przez sześć.
+> Zrobić ćwiczenie relaksacyjne | d1
+# gesund.bund.de | https://gesund.bund.de/entspannungsmethoden
+
+2886 Co to jest zapalenie nagłośni?
+~ zapalenie nagłośni | dziecko się ślini i nie może oddychać | spuchnięta nagłośnia
+= Nagłośnia puchnie i może zablokować oddech: gorączka, silny ból gardła, ślinienie, duszność. Od razu 112, trzymaj dziecko prosto i nie zaglądaj mu do gardła.
+> -
+# gesund.bund.de | https://gesund.bund.de/epiglottitis
+
+2887 Co pomaga na wszy łonowe?
+~ wszy łonowe | mendy | wszy we włosach łonowych
+= Środek na wszy z apteki. Niech leczy się też partner, a pościel, ręczniki i bieliznę wypierz w wysokiej temperaturze.
+> Powtórzyć kurację na wszy łonowe | i8
+# gesund.bund.de | https://gesund.bund.de/filzlaeuse
+
+2888 Czy potrzebuję szczepienia na żółtą febrę?
+~ żółta febra | które kraje wymagają szczepienia
+= Jest ważne w niektórych krajach Afryki i Ameryki Południowej, a część wymaga go przy wjeździe. Zaszczep się kilka tygodni wcześniej w uprawnionym punkcie. Zwykle jedna dawka starcza na całe życie.
+> Umówić szczepienie na żółtą febrę | l42
+# gesund.bund.de | https://gesund.bund.de/gelbfieber
+
+2889 Co to jest astygmatyzm?
+~ astygmatyzm | widzę nieostro z bliska i z daleka | krzywa rogówka
+= Światło nie skupia się w oku prawidłowo, więc widzisz nieostro z bliska i z daleka. Pomagają okulary lub soczewki.
+> Zbadać wzrok | i14
+# gesund.bund.de | https://gesund.bund.de/hornhautverkruemmung-astigmatismus
+
+2890 Jak rozpoznać alergię na osy?
+~ uczulenie na osy | alergia na użądlenie pszczoły | duszność po użądleniu
+= Po wysypce na całym ciele, spuchniętej twarzy, zawrotach głowy lub duszności po użądleniu. Wtedy od razu 112. Kto o tym wie, potrzebuje zestawu ratunkowego i może się odczulać.
+> Umówić alergologa | i3
+# gesund.bund.de | https://gesund.bund.de/insektengiftallergie
+
+2891 Co pomaga na odparzenia w fałdach skóry?
+~ odparzenia pod piersiami | odparzona skóra w fałdach | zaczerwienienie między fałdkami
+= Myj ostrożnie, dobrze osuszaj i rozdziel fałdy miękką bawełnianą ściereczką. Jeśli sączy się lub pachnie, często winny jest grzyb: zapytaj lekarza lub w aptece.
+> Obejrzeć fałdy skóry | d1
+# gesund.bund.de | https://gesund.bund.de/intertrigo
+
+2892 Czy szczepienie na polio jest jeszcze potrzebne?
+~ szczepienie na polio | czy polio jeszcze istnieje | choroba Heinego-Medina
+= Tak, bo bez szczepień wirus może wrócić, a powoduje trwałe porażenia. Szczepi się niemowlęta, potem są dawki przypominające.
+> Sprawdzić książeczkę szczepień | i14
+# gesund.bund.de | https://gesund.bund.de/kinderlaehmung-poliomyelitis
+
+2893 Mam jasne plamy na skórze, co to jest?
+~ jasne plamy na skórze | białe plamy po opalaniu | łupież pstry
+= Często to niegroźny łupież pstry, niezaraźliwy, leczony kremem lub szamponem. Jeśli zostają duże, całkiem białe miejsca, może to być bielactwo. Pokaż to dermatologowi.
+> Umówić dermatologa | i14
+# gesund.bund.de | https://gesund.bund.de/kleienpilzflechte
+
+2894 Co to jest bielactwo?
+~ bielactwo | skóra traci kolor | choroba białych plam
+= Skóra w niektórych miejscach traci kolor. Nie jest to zaraźliwe. Dobrze chroń jasne miejsca przed słońcem, dermatolog zna metody leczenia.
+> Umówić dermatologa | i14
+# gesund.bund.de | https://gesund.bund.de/weissfleckenkrankheit-vitiligo
+
+2895 Co to jest wole?
+~ wole tarczycy | gruba szyja od tarczycy | powiększona tarczyca
+= Powiększona tarczyca, często z braku jodu. Zapobiegają temu sól jodowana, mleko i ryby morskie. Tabletki z jodem bierz tylko po rozmowie z lekarzem.
+> Zbadać tarczycę | i14
+# gesund.bund.de | https://gesund.bund.de/kropf-struma
+
+2896 Czy od hałasu można zachorować?
+~ czy hałas szkodzi zdrowiu | hałas uliczny | głośna muzyka niszczy słuch
+= Tak, ciągły hałas stresuje, psuje sen i obciąża serce. Bardzo głośne dźwięki szkodzą słuchowi. Na koncerty bierz zatyczki i ściszaj słuchawki.
+> Kupić zatyczki do uszu | i7
+# gesund.bund.de | https://gesund.bund.de/laermbelastung
+
+2897 Jak chronić się przed legionellą?
+~ legionella | legionella pod prysznicem | spuścić wodę po urlopie
+= Ustaw ciepłą wodę na co najmniej 60 stopni, a po urlopie puść gorącą wodę z każdego kranu na kilka minut i nie wdychaj pary. Picie nie szkodzi, groźna jest drobna mgiełka wodna.
+> Spuścić wodę po urlopie | i0
+# gesund.bund.de | https://gesund.bund.de/legionaerskrankheit
+
+2898 Jak uniknąć listerii?
+~ listeria | jakiego sera nie jeść w ciąży | listerioza
+= Kobiety w ciąży, starsi i chorzy unikają serów z surowego mleka, surowego mięsa i wędzonych ryb. Mięso dobrze dopiecz, dbaj o czystą lodówkę i szybko zjadaj resztki.
+> -
+# gesund.bund.de | https://gesund.bund.de/listeriose
+
+2899 Co pomaga na obrzęk limfatyczny?
+~ obrzęk limfatyczny | drenaż limfatyczny | spuchnięta ręka po raku piersi
+= Drenaż limfatyczny, ucisk, ruch i dobra pielęgnacja skóry. Często układaj rękę lub nogę wyżej i chroń ją przed skaleczeniem. Skierowanie da lekarz.
+> Umówić drenaż limfatyczny | d7
+# gesund.bund.de | https://gesund.bund.de/lymphoedem
+
+2900 Jak rozpoznać uczulenie na lek?
+~ uczulenie na leki | wysypka po antybiotyku | alergia na penicylinę
+= Zwykle po wysypce i swędzeniu, często kilka dni po rozpoczęciu. Zadzwoń od razu do przychodni. Przy duszności, spuchniętej twarzy lub omdleniu 112. Niech lekarz wpisze to do dokumentacji.
+> Zadzwonić do lekarza w sprawie wysypki | i0
+# gesund.bund.de | https://gesund.bund.de/medikamentenallergie
+
+2901 Co to jest małpia ospa?
+~ małpia ospa | mpox | jak można zarazić się mpox
+= Mpox to choroba wirusowa z gorączką i wysypką, zwykle łagodna. Zarazić się można przy bliskim kontakcie ciała. Dla osób z dużym ryzykiem jest szczepionka.
+> -
+# gesund.bund.de | https://gesund.bund.de/mpox
+
+2902 To alergia czy nietolerancja?
+~ różnica między alergią a nietolerancją | nietolerancja pokarmowa
+= Alergia pochodzi z układu odpornościowego i nawet mała ilość może być groźna. Nietolerancja daje zwykle tylko ból brzucha. Zrób testy, a przy duszności po jedzeniu dzwoń pod 112.
+> Umówić testy alergiczne | i14
+# gesund.bund.de | https://gesund.bund.de/nahrungsmittelallergie
+
+2903 Co pomaga na pleśniawki?
+~ pleśniawki | biały nalot w buzi niemowlaka | grzybica jamy ustnej
+= Pokaż biały nalot lekarzowi, środek na grzyby dobrze pomaga. Wygotuj smoczki, dokładnie czyść protezy. Po inhalatorze na astmę płucz usta.
+> Pokazać usta lekarzowi | i2
+# gesund.bund.de | https://gesund.bund.de/pilzinfektion-der-mundhoehle
+
+2904 Co robi podolog?
+~ podolog | pielęgnacja stóp przy cukrzycy | specjalista od stóp
+= Leczy chorą skórę i paznokcie stóp. Przy cukrzycy to szczególnie ważne. Zapytaj lekarza, czy coś jest refundowane, zwykłą pielęgnację stóp płacisz sam.
+> Umówić podologa | m2
+# gesund.bund.de | https://gesund.bund.de/podologie
+
+2905 Co to jest PCOS?
+~ PCOS | zespół policystycznych jajników | zaburzenie hormonalne i rzadki okres
+= Zaburzenie hormonalne u kobiet: rzadki okres, więcej owłosienia, pryszcze i często trudność z zajściem w ciążę. Pomagają ruch, schudnięcie i leki. Porozmawiaj z ginekologiem.
+> Umówić ginekologa | i7
+# gesund.bund.de | https://gesund.bund.de/polyzystisches-ovarialsyndrom
+
+2906 Co pomaga na rozejście mięśni brzucha po porodzie?
+~ rozejście mięśni brzucha | rozstęp mięśni prostych po ciąży | dziura między mięśniami brzucha po porodzie
+= Ćwiczenia po porodzie, najlepiej z położną lub fizjoterapeutą. Na początku unikaj dźwigania i zwykłych brzuszków. Szpara przeważnie zmniejsza się w kolejnych miesiącach.
+> Umówić ćwiczenia po porodzie | i14
+# gesund.bund.de | https://gesund.bund.de/rektusdiastase
+
+2907 Mam tłuste łuski na twarzy, co pomaga?
+~ łojotokowe zapalenie skóry | łuszcząca się skóra przy nosie | łupież w brwiach
+= To często łojotokowe zapalenie skóry, niezaraźliwe. Pomaga łagodne mycie oraz szampon lub krem na grzyby. Zapytaj w aptece lub u dermatologa.
+> Umówić dermatologa | i14
+# gesund.bund.de | https://gesund.bund.de/seborrhoisches-ekzem
+
+2908 Dlaczego tak łatwo robią mi się siniaki?
+~ łatwo robią mi się siniaki | siniaki bez powodu | dużo siniaków bez uderzenia
+= Z wiekiem skóra robi się cieńsza i wystarczy lekkie uderzenie. Powodują to też leki rozrzedzające krew i kortyzon. Gdy nagle jest ich dużo bez powodu albo łatwo krwawisz, idź od razu do lekarza.
+> Umówić lekarza | i3
+# gesund.bund.de | https://gesund.bund.de/senile-purpura
+
+2909 Policzek puchnie mi przy jedzeniu, co to jest?
+~ kamień w śliniance | obrzęk pod żuchwą przy jedzeniu | spuchnięta ślinianka
+= To może być kamień w śliniance. Dużo pij i ssij kwaśne cukierki, to pobudza ślinę. Idź do lekarza, a z gorączką tego samego dnia.
+> Umówić laryngologa | i2
+# gesund.bund.de | https://gesund.bund.de/speichelsteine
+
+2910 Kiedy miesiączka jest za obfita?
+~ bardzo obfity okres | co godzinę zmieniam podpaskę | duże skrzepy przy okresie
+= Gdy musisz zmieniać podpaskę lub tampon częściej niż co jedną do dwóch godzin, są duże skrzepy albo trwa to ponad tydzień. Sprawdź to u lekarza, także z powodu niedoboru żelaza.
+> Umówić ginekologa | i7
+# gesund.bund.de | https://gesund.bund.de/starke-regelblutung
+
+2911 Co zrobić z alergią na zwierzęta?
+~ alergia na kota | uczulenie na psa | alergia na sierść
+= Najlepiej pomaga dystans, zwłaszcza w sypialni. Winna nie jest sierść, lecz białka ze śliny i skóry. Leki na alergię łagodzą, zapytaj lekarza także o odczulanie.
+> Umówić testy alergiczne | i14
+# gesund.bund.de | https://gesund.bund.de/tierallergie
+
+2912 Co to jest toksoplazmoza?
+~ toksoplazmoza | kot a ciąża | kuweta w ciąży
+= Zakażenie pasożytem, dla zdrowych zwykle niegroźne. W ciąży może zaszkodzić dziecku: żadnego surowego mięsa, dobrze myj warzywa, a kuwetę niech czyści ktoś inny.
+> -
+# gesund.bund.de | https://gesund.bund.de/toxoplasmose
+
+2913 Do kiedy stulejka jest normalna?
+~ stulejka | napletek syna się nie odsuwa | wąski napletek u chłopca
+= U małych chłopców to normalne i zwykle ustępuje samo w pierwszych latach życia. Nigdy nie odciągaj na siłę. Przy bólu lub kłopotach z sikaniem idź do pediatry.
+> Zapytać pediatrę | i7
+# gesund.bund.de | https://gesund.bund.de/vorhautverengung-phimose
+
+2914 Co pomaga na przedwczesny wytrysk?
+~ przedwczesny wytrysk | za szybko dochodzę | dłużej wytrzymać w łóżku
+= Wielu pomagają ćwiczenia: przerwać tuż przed szczytem i poczekać, aż podniecenie opadnie. Prezerwatywa trochę tłumi. Jeśli cię to męczy, porozmawiaj z lekarzem, są też leki.
+> Umówić lekarza | i14
+# gesund.bund.de | https://gesund.bund.de/vorzeitiger-samenerguss
+
+2915 Jak rozpoznać niedobór cynku?
+~ niedobór cynku | w czym jest cynk | czy brać cynk w tabletkach
+= Możliwe objawy to problemy ze skórą, wypadanie włosów i częste infekcje. Przy zwykłej diecie jest rzadki. Cynk jest w mięsie, serze, płatkach owsianych i orzechach. Tabletki tylko po radzie lekarza.
+> Zrobić badanie krwi | i14
+# gesund.bund.de | https://gesund.bund.de/zinkmangel
+
+2916 Mam czerwoną, gorącą skórę na nodze, co to jest?
+~ róża na nodze | czerwona gorąca noga | zakażenie skóry z gorączką
+= To może być róża, zapalenie wywołane przez bakterie, często z gorączką. Idź do lekarza tego samego dnia, potrzebny jest antybiotyk.
+> Zadzwonić do lekarza | i0
+# gesund.bund.de | https://gesund.bund.de/wundrose-erysipel-phlegmone
+
+2917 Nie możemy zajść w ciążę, co robić?
+~ nie mogę zajść w ciążę | staramy się o dziecko bez skutku | kiedy mam dni płodne
+= Jeśli po roku bez antykoncepcji się nie udaje, zbadajcie się oboje, od 35 lat już po około sześciu miesiącach. Dni płodne są wokół owulacji, mniej więcej 14 dni przed następnym okresem.
+> Umówić wizytę w sprawie ciąży | i14
+# gesund.bund.de | https://gesund.bund.de/fruchtbarkeitsstoerung
+
+2918 Co się robi w terapii behawioralnej?
+~ terapia behawioralna | terapia poznawczo-behawioralna | na czym polega CBT
+= Uczysz się rozpoznawać trudne myśli i nawyki i krok po kroku je zmieniać, także ćwicząc w domu. Dobrze pomaga na lęki, depresję i natręctwa.
+> -
+# gesund.bund.de | https://gesund.bund.de/verhaltenstherapie
+
+2921 Co robi terapeuta zajęciowy?
+~ terapia zajęciowa | terapeuta zajęciowy dla dziecka | terapia zajęciowa po udarze
+= Ćwiczy z tobą to, co trudne na co dzień: ubieranie, pisanie, gotowanie lub skupienie. Pomaga dzieciom i osobom po udarze. Zapytaj swojego lekarza.
+> Umówić terapię zajęciową | i7
+# gesund.bund.de | https://gesund.bund.de/ergotherapie

@@ -1449,3 +1449,483 @@
 = Omurga kanalı daralır ve sinirlere bastırır. Bel ve bacakta ağrı yapar. Hareket, fizik tedavi ve ilaç sık sık yardımcı olur. Felç ya da idrar ve dışkı kontrolünün kaybında 112.
 > Belini kontrol ettir | i7
 # gesund.bund.de | https://gesund.bund.de/spinalkanalstenose
+
+2839 Skolyoz nedir?
+~ skolyoz | çocuğumun sırtı eğri | ergenlerde omurga eğriliği
+= Omurga eğrilmiş ve dönmüştür, çoğu zaman ergenlikte fark edilir. Hafif durumda düzenli kontrol yeter, yoksa egzersiz ya da korse yardımcı olur.
+> Çocuğumun sırtını gösterme | i14
+# gesund.bund.de | https://gesund.bund.de/skoliose-im-jugendalter
+
+2840 MS hastalığı nedir?
+~ multipl skleroz | MS ilk belirtileri | sinirlere saldıran hastalık
+= Bağışıklık sistemi beyin ve omurilikteki sinirlere saldırır. Belirtileri görme bozukluğu, karıncalanma veya güçsüzlük olabilir. Tedavi hastalığı yavaşlatır. Böyle belirtilerde hemen doktora git.
+> Nöroloji randevusu al | i2
+# gesund.bund.de | https://gesund.bund.de/multiple-sklerose
+
+2841 Polinöropati nedir?
+~ polinöropati | ayaklarım yanıyor ve karıncalanıyor | ayaklarımı hissetmiyorum
+= Ayak veya ellerdeki sinirler zarar görmüştür; karıncalanır, yanar ya da uyuşur. Nedeni çoğu zaman şeker hastalığı veya alkoldür. Doktora göster.
+> Doktor randevusu al | i5
+# gesund.bund.de | https://gesund.bund.de/polyneuropathie
+
+2842 Trigeminal nevralji nedir?
+~ trigeminal nevralji | yüzümde elektrik çarpması gibi ağrı | çiğnerken yanağıma saplanan ağrı
+= Yüzün bir yarısında şimşek gibi çok şiddetli ağrıdır, çoğu zaman çiğnerken, hapşırırken veya hava akımında gelir. İlaçlar birçok kişiye iyi gelir. Yakında doktora git.
+> Doktor randevusu al | i2
+# gesund.bund.de | https://gesund.bund.de/trigeminusneuralgie
+
+2843 Küme baş ağrısı nedir?
+~ küme baş ağrısı | tek göz çevresinde korkunç baş ağrısı | başın bir yanında ağrı nöbetleri
+= Tek tarafta, çoğu zaman göz veya şakakta çok şiddetli nöbetlerdir. Saf oksijen veya bazı migren ilaçları yardımcı olabilir. Doktora git; ani ve dayanılmaz ağrıda 112'yi ara.
+> Doktor randevusu al | i1
+# gesund.bund.de | https://gesund.bund.de/cluster-kopfschmerzen
+
+2844 Yüzümün bir tarafı düşüyor, bu nedir?
+~ yüz felci | ağzım yamuldu | yüzümün yarısı oynamıyor
+= İnme olabilir, hemen 112'yi ara. İnme değilse çoğu zaman yüz siniri tahriş olmuştur ve genelde kendiliğinden iyileşir.
+> -
+# gesund.bund.de | https://gesund.bund.de/gesichtslaehmung-fazialisparese
+
+2845 Menenjiti nasıl anlarım?
+~ menenjit belirtileri | ense sertliği ve yüksek ateş | bebeklerde menenjit
+= Yüksek ateş, şiddetli baş ağrısı, ense sertliği, ışıktan rahatsızlık ve bilinç bulanıklığı. Bebeklerde bazen sadece uyku hali veya tiz ağlama olur. Bu acil durumdur: hemen 112.
+> -
+# gesund.bund.de | https://gesund.bund.de/meningitis
+
+2846 Kene ensefaliti aşısı gerekli mi?
+~ kene aşısı | kene ensefaliti | keneye karşı aşı var mı
+= Riskli bölgelerde açık havada vakit geçireceksen önerilir, örneğin Avusturya, Çekya veya Güney Almanya. Üç doz, sonra hatırlatma gerekir. Lyme hastalığından korumaz.
+> Kene aşısı randevusu al | y02-01
+# gesund.bund.de | https://gesund.bund.de/fruehsommer-meningoenzephalitis-fsme
+
+2847 Pozisyona bağlı baş dönmesine ne iyi gelir?
+~ yatakta dönünce başım dönüyor | kulak kristali kayması | yatınca baş dönmesi
+= İç kulaktaki minik kristaller buna yol açar. Zararsızdır ve genelde birkaç haftada geçer. Bazı döndürme egzersizleri daha hızlı yardımcı olur, doktorun sana göstersin.
+> Kulak burun boğaz randevusu al | i3
+# gesund.bund.de | https://gesund.bund.de/gutartiger-lagerungsschwindel
+
+2848 Otizm nedir?
+~ otizm | çocuğum otistik mi | otizm belirtileri
+= Doğuştan gelen bir gelişim farklılığıdır: birçok kişi insanlarla ilişkide ve yüz ifadelerini anlamada zorlanır, bazılarının özel yetenekleri vardır. Erken destek hayatı kolaylaştırır. Önce çocuk doktoruna sor.
+> Çocuk doktoruna sor | i7
+# gesund.bund.de | https://gesund.bund.de/autismus
+
+2849 Sürekli endişeleniyorum, bu kaygı bozukluğu mu?
+~ kaygı bozukluğu | hep korku içindeyim | anksiyete belirtileri
+= Neredeyse her gün kontrol edemediğin ve hayatını kısıtlayan güçlü bir korkun varsa olabilir. İyi tedavi edilir, doktorunla konuş.
+> Doktor randevusu al | i3
+# gesund.bund.de | https://gesund.bund.de/generalisierte-angststoerung
+
+2850 Takıntı hastalığı nedir?
+~ takıntı hastalığı | ocağı defalarca kontrol ediyorum | sürekli ellerimi yıkıyorum
+= Bazı şeyleri tekrar tekrar yapmak veya düşünmek zorunda kalırsın, örneğin el yıkamak ya da ocağı kontrol etmek. Terapi çok yardımcı olur. İlk adım aile hekimidir.
+> Doktor randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/zwangsstoerung
+
+2851 Bipolar bozukluk nedir?
+~ bipolar bozukluk | mani ne demek | aşırı ruh hali değişimleri
+= Aşırı enerjik dönemler derin çöküntüyle yer değiştirir. İlaç ve psikoterapi birçok kişiye yardımcı olur. Kendine zarar vermeyi düşünüyorsan 112'yi ara.
+> Doktor randevusu al | i2
+# gesund.bund.de | https://gesund.bund.de/bipolare-stoerung
+
+2852 Şizofreni nedir?
+~ şizofreni | birisi sesler duyuyor | psikoz ne demek
+= Kişinin dünyayı farklı yaşadığı dönemlerdir, örneğin sesler duyar veya izlendiğini sanır. Kişilik bölünmesi değildir. Tedavi birçok kişiye yardımcı olur. Acil tehlikede 112.
+> Doktor randevusu al | i1
+# gesund.bund.de | https://gesund.bund.de/schizophrenie
+
+2853 Travma sonrası stres bozukluğu nedir?
+~ travma sonrası stres | travmayı atlatamıyorum | kazayı sürekli yeniden yaşıyorum
+= Korkunç bir olaydan sonra görüntüler hep geri gelir, uyku bozulur ve gerginlik olur. Dört haftadan uzun sürerse yardım al. Travma terapisi iyi sonuç verir.
+> Yardım ara | i2
+# gesund.bund.de | https://gesund.bund.de/posttraumatische-belastungsstoerung
+
+2855 Telefon bağımlısı mıyım?
+~ telefon bağımlılığı | cep telefonunu elimden bırakamıyorum | akıllı telefonda çok zaman geçiriyorum
+= Süreyi kontrol edemiyorsan ve uyku, okul, iş veya arkadaşlar zarar görüyorsa bu bir uyarıdır. Telefonsuz saatlerle başla. Olmazsa bağımlılık danışma merkezi yardımcı olur.
+> Telefonsuz zaman | d1
+# gesund.bund.de | https://gesund.bund.de/online-sucht
+
+2856 İlaçlara bağımlı olunur mu?
+~ ilaç bağımlılığı | uyku hapı bağımlılık yapar mı | ağrı kesici bağımlısı
+= Evet, özellikle uyku hapı, sakinleştirici ve güçlü ağrı kesicilere. Birden bırakma, yavaş yavaş azaltmayı doktorunla konuş.
+> İlaçları doktorla konuş | i2
+# gesund.bund.de | https://gesund.bund.de/medikamentenmissbrauch-und-medikamentenabhaengigkeit
+
+2857 Uzun Covid nedir?
+~ uzun Covid | koronadan sonra hâlâ yorgunum | Covid sonrası şikayetler
+= Koronadan sonra dört haftadan uzun süren şikayetlerdir, çoğu zaman yorgunluk, nefes darlığı ve dikkat sorunu. Gücünü iyi böl, kendini zorlama ve doktora git.
+> Doktor randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/long-covid-post-covid
+
+2858 Kataraktı nasıl anlarım?
+~ katarakt | sis içinde gibi görüyorum | gözüm giderek bulanıklaşıyor
+= Yavaş yavaş daha bulanık görürsün, sisin içinden gibi, ışık da çok kamaştırır. Uzun vadede sadece merceğin değiştirildiği ameliyat yardımcı olur. Gözünü kontrol ettir.
+> Göz doktoru randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/grauer-star-katarakt
+
+2859 Glokom nedir?
+~ glokom | göz tansiyonu yüksek | göz tansiyonum var
+= Görme siniri zarar görür ve görme alanı daralır. Uzun süre fark edilmez, bu yüzden kontrol önemlidir. Göz birden sertleşir, kızarır ve çok ağrırsa hemen acile git.
+> Göz doktoru randevusu al | m12
+# gesund.bund.de | https://gesund.bund.de/glaukom
+
+2860 Sarı nokta hastalığı nedir?
+~ sarı nokta hastalığı | görmemin ortasında leke | makula dejenerasyonu
+= Yaşla birlikte ortadaki görüntü bulanık ve bozuk olur, okumak zorlaşır. Düz çizgileri birden eğri görürsen hemen göz doktoruna git.
+> Göz doktorunu ara | i1
+# gesund.bund.de | https://gesund.bund.de/makuladegeneration
+
+2861 Işık çakması veya siyah noktalar görüyorum, bu nedir?
+~ gözümde ışık çakıyor | gözümde uçuşan sinekler | gözümün önünde siyah lekeler
+= Yeni ışık çakmaları, çok sayıda koyu leke veya gölge retina yırtılması olabilir: hemen göz doktoruna ya da acile git. Uzun süredir olan birkaç küçük nokta genelde zararsızdır.
+> -
+# gesund.bund.de | https://gesund.bund.de/netzhautabloesung
+
+2862 Çocuklarda miyopiye ne iyi gelir?
+~ çocuğum miyop | çocuklarda miyopluk | miyopi ilerlemesin
+= Gün ışığında bol bol dışarıda olmak ve yakına daha az bakmak ilerlemeyi yavaşlatabilir. Gözlük veya lens düzeltir.
+> Çocuğumun gözünü kontrol ettir | m12
+# gesund.bund.de | https://gesund.bund.de/kurzsichtigkeit
+
+2863 Az duyduğumu nasıl anlarım?
+~ iyi duymuyorum | işitme kaybı | işitme cihazı gerekir mi
+= Sık sık tekrar ettirirsin, televizyonun sesini açarsın, kalabalıkta konuşmayı zor takip edersin. İşitme testi yaptır. Cihaz gerekiyorsa kurumun ne kadarını ödediğini sor.
+> İşitme testi yaptır | i14
+# gesund.bund.de | https://gesund.bund.de/schwerhoerigkeit-gehoerlosigkeit-erwachsene
+
+2864 Uyku apnesini nasıl anlarım?
+~ uyku apnesi | eşim uykuda nefes almıyor | nefes durmalı horlama
+= Nefes duraklamalı yüksek sesli horlama ve yeterli uykuya rağmen gündüz yorgunluk. Doktora göster. Çoğu zaman gece takılan maske, ayrıca kilo vermek ve akşam az alkol yardımcı olur.
+> Doktor randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/obstruktive-schlafapnoe-osa
+
+2865 KOAH nedir?
+~ KOAH | sigara ciğeri | sigaradan kronik akciğer hastalığı
+= Akciğer kalıcı hasar görmüş, hava yolları daralmıştır, nedeni çoğu zaman sigaradır. Belirtileri öksürük, balgam ve nefes darlığıdır. En önemlisi sigarayı bırakmaktır. Ağır nefes darlığında 112.
+> Akciğer kontrolü yaptır | i7
+# gesund.bund.de | https://gesund.bund.de/chronisch-obstruktive-lungenerkrankung-copd
+
+2866 Verem hâlâ var mı?
+~ verem hastalığı | tüberküloz belirtileri | haftalardır öksürük ve gece terlemesi
+= Evet, ama eskisi kadar sık değil. Belirtileri haftalarca süren öksürük, gece terlemesi ve kilo kaybıdır. Aylarca antibiyotikle tedavi edilir. Böyle belirtilerde doktora git.
+> Doktor randevusu al | i1
+# gesund.bund.de | https://gesund.bund.de/tuberkulose
+
+2867 Sıtmadan nasıl korunurum?
+~ sıtma | sıtma hapı | seyahatte sıtmadan korunma
+= Uzun giysi, sivrisinek spreyi ve cibinlik, ülkeye göre doktorun yazdığı haplar da. Tropik geziden sonra, aylar sonra bile ateşin çıkarsa hemen doktora git.
+> Seyahat sağlığı danışması al | l42
+# gesund.bund.de | https://gesund.bund.de/malaria
+
+2868 Dang hummasından nasıl korunurum?
+~ dang humması | tatilde dang humması | tropik geziden sonra ateş
+= Gündüz de sivrisinekten korun: açık renk uzun giysi ve sprey. Geziden sonra ateşin çıkarsa doktora git; aspirin veya ibuprofen alma, kanamayı artırabilir.
+> Sivrisinek spreyi al | l14
+# gesund.bund.de | https://gesund.bund.de/denguefieber
+
+2869 Beni ısıran hayvan kuduzsa ne yaparım?
+~ kuduz | sokak köpeği ısırdı kuduz mu | yarasa ısırdı
+= Yarayı uzun süre su ve sabunla yıka ve hemen sağlık kuruluşuna git. Kuduz belirti verince ölümcüldür ama hızlı aşı korur. Köpek, kedi, tilki ve yarasada olabilir.
+> -
+# gesund.bund.de | https://gesund.bund.de/tollwut
+
+2870 HIV nasıl bulaşır?
+~ HIV | AIDS öpüşmeyle bulaşır mı | HIV bulaşması
+= Çoğu zaman kondomsuz cinsel ilişkiyle; öpüşme, sarılma veya bardakla bulaşmaz. Test birçok yerde ücretsiz ve isimsizdir. İlaçla bugün uzun yaşanır ve virüs başkasına geçmez.
+> HIV testi yaptır | i7
+# gesund.bund.de | https://gesund.bund.de/hiv-aids
+
+2871 Klamidya nedir?
+~ klamidya | klamidya testi | belirtisiz cinsel hastalık
+= Cinsel yolla geçen sık bir enfeksiyondur, çoğu zaman belirti vermez. Tedavi edilmezse kısırlık yapabilir. Antibiyotik iyi gelir, partnerin de tedavi olmalı. Testi doktoruna sor.
+> Klamidya testi yaptır | m12
+# gesund.bund.de | https://gesund.bund.de/chlamydien
+
+2872 Bel soğukluğunu nasıl anlarım?
+~ bel soğukluğu | penisten irin geliyor | gonore
+= İrinli akıntı ve idrar yaparken yanma olur, ama çoğu zaman fark edilmez. Hemen doktora git, ilaç yardımcı olur. Partnerlerine söyle ve o zamana kadar kondom kullan.
+> Doktoru ara | i1
+# gesund.bund.de | https://gesund.bund.de/gonorrhoe-tripper
+
+2873 Frengiyi nasıl anlarım?
+~ frengi | cinsel organda ağrısız yara | sifiliz testi
+= Önce ağrısız bir yara, sonra sıkça döküntü, ardından uzun süre hiçbir şey olmaz. Kan testiyle görülür, antibiyotikle iyileşir. Yakında doktora git.
+> Frengi testi yaptır | i2
+# gesund.bund.de | https://gesund.bund.de/syphilis
+
+2874 Genital uçukta ne yaparım?
+~ genital uçuk | cinsel bölgemde kabarcıklar | genital herpes
+= Yakında doktora git, haplar şikayeti hafifletir ve kısaltır. Kabarcıklar varken cinsel ilişki olmasın. Hamileysen hemen söyle ki bebek korunsun.
+> Doktoru ara | i1
+# gesund.bund.de | https://gesund.bund.de/genitalherpes-herpes-genitalis
+
+2875 Hidradenit nedir?
+~ hidradenitis suppurativa | koltuk altımda tekrar eden ağrılı şişlikler | kasıkta sürekli çıban
+= Ağrılı şişliklerle giden uzun süreli bir cilt iltihabıdır, çoğu zaman koltuk altı ve kasıkta olur. Bulaşıcı değildir. Sıkma, cilt doktoruna git.
+> Cilt doktoru randevusu al | i3
+# gesund.bund.de | https://gesund.bund.de/akne-inversa
+
+2876 Akıntım balık gibi kokuyor, ne yapmalıyım?
+~ balık kokulu akıntı | bakteriyel vajinoz | genital bölgede kötü koku
+= Bu, vajinada bakteri enfeksiyonunu düşündürür. Doktorun yazdığı antibiyotik iyi gelir. Hamileysen hemen haber ver. Vajina içini yıkama.
+> Kadın doktorunu ara | i1
+# gesund.bund.de | https://gesund.bund.de/bakterielle-scheideninfektion-vaginose
+
+2877 Ağrı ne zaman kronik sayılır?
+~ kronik ağrı | aylardır ağrım var | sürekli ağrıya ne iyi gelir
+= Üç aydan uzun sürerse. O zaman hareket, gevşeme, konuşma ve ilacın birlikte kullanılması çoğu kez yardımcı olur. Ağrı polikliniğini sor.
+> Doktor randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/chronische-schmerzen
+
+2878 Molluskum nedir?
+~ molluskum | ortası çukur küçük sivilceler | çocukta su siğili
+= Ortası çukur, çoğu zaman zararsız küçük kabarcıklardır. Bulaşıcıdır ama genelde birkaç ayda kendiliğinden geçer. Kaşıma ve kendi havlunu kullan.
+> Kabarcıkları doktora göster | i14
+# gesund.bund.de | https://gesund.bund.de/dellwarzen
+
+2879 Yatak yarasını nasıl önlerim?
+~ yatak yarası | uzun süre yatmaktan yara | bası yarası
+= Düzenli pozisyon değiştir, cilde her gün bak ve basıncı azaltan yastık veya yatak kullan. Bir yer kısa süre bastırınca hâlâ kırmızı kalıyorsa hemen hemşireyi veya doktoru çağır.
+> Pozisyon değiştir | i0
+# gesund.bund.de | https://gesund.bund.de/druckgeschwuer-dekubitus
+
+2880 Ellerimde kaşınan kabarcıklar var, bu nedir?
+~ parmaklarımda kaşıntılı su kabarcıkları | el egzaması | dishidroz
+= Çoğu zaman egzamadır, o zaman bulaşmaz. Yağlı krem kullan, ellerini su ve temizlik maddelerinden koru, patlatma. Geçmezse cilt doktoruna git.
+> Cilt doktoru randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/dyshidrotisches-ekzem
+
+2881 Elektronik sigara daha mı sağlıklı?
+~ elektronik sigara | elektronik sigara zararlı mı | vape mi sigara mı
+= Genelde daha az zararlı madde içerir ama zararsız değildir ve nikotin bağımlılık yapar. Sigara içmiyorsan hiç başlama.
+> -
+# gesund.bund.de | https://gesund.bund.de/e-zigaretten
+
+2882 Koli basili enfeksiyonu nedir?
+~ koli basili | çiğ etten kanlı ishal | EHEC bakterisi
+= Bu bakterilerin bazıları çiğ et, çiğ süt veya hayvanlardan geçer ve ağır ishal yapar. Kanlı ishalde hemen doktora git, çocuklarda özellikle. Kıymayı hep iyice pişir.
+> -
+# gesund.bund.de | https://gesund.bund.de/ehec-erkrankung
+
+2883 Penis başı iltihabına ne iyi gelir?
+~ penis başı iltihabı | penis ucu kızarık ve kaşınıyor | sünnet derisi iltihabı
+= Günde bir kez sabunsuz ılık suyla yıka ve iyice kurula. Nedeni çoğu zaman mantardır, o zaman krem yardımcı olur. Çabuk düzelmezse doktora göster.
+> Doktoru ara | i3
+# gesund.bund.de | https://gesund.bund.de/eichelentzuendung-balanitis
+
+2884 Yumurtalık kisti tehlikeli mi?
+~ yumurtalık kisti | yumurtalığımda kist var | kist kendiliğinden geçer mi
+= Çoğu zaman hayır, genelde iyi huyludur ve kendiliğinden kaybolur. Ani ve şiddetli karın ağrısında hemen acile git.
+> Kadın doktorunda kontrol | m3
+# gesund.bund.de | https://gesund.bund.de/eierstockzysten-ovarialzysten
+
+2885 Nasıl iyice gevşerim?
+~ gevşeme egzersizi | kas gevşetme | akşam nasıl sakinleşirim
+= Sırayla ellerini, omuzlarını, yüzünü ve bacaklarını beş saniye kas, sonra bırak. Buna aşamalı kas gevşetme denir. Dört saniye nefes alıp altı saniye vermek de iyi gelir.
+> Gevşeme egzersizi yap | d1
+# gesund.bund.de | https://gesund.bund.de/entspannungsmethoden
+
+2886 Gırtlak kapağı iltihabı nedir?
+~ epiglotit | çocuk salya akıtıyor ve nefes alamıyor | gırtlak kapağı şişmesi
+= Gırtlak kapağı şişer ve nefesi kapatabilir: ateş, şiddetli boğaz ağrısı, salya, nefes darlığı. Hemen 112, çocuğu dik tut ve boğazına bakma.
+> -
+# gesund.bund.de | https://gesund.bund.de/epiglottitis
+
+2887 Kasık bitine ne iyi gelir?
+~ kasık biti | genital bölgede bit | kasık kıllarında böcek
+= Eczaneden bit ilacı. Partnerin de tedavi olsun; çarşaf, havlu ve iç çamaşırlarını yüksek ısıda yıka.
+> Kasık biti tedavisini tekrarla | i8
+# gesund.bund.de | https://gesund.bund.de/filzlaeuse
+
+2888 Sarı humma aşısı gerekli mi?
+~ sarı humma | hangi ülkeler aşı istiyor | Afrika için aşılar
+= Afrika ve Güney Amerika'nın bazı ülkeleri için önemlidir, bazıları girişte ister. Birkaç hafta önce seyahat sağlığı merkezinde yaptır. Çoğu zaman tek doz ömür boyu yeter.
+> Sarı humma aşısı randevusu al | l42
+# gesund.bund.de | https://gesund.bund.de/gelbfieber
+
+2889 Astigmat nedir?
+~ astigmat | yakını ve uzağı bulanık görüyorum | gözümde astigmat var
+= Işık gözde doğru odaklanmaz, yakını da uzağı da bulanık görürsün. Gözlük veya lens bunu düzeltir.
+> Göz muayenesi ol | i14
+# gesund.bund.de | https://gesund.bund.de/hornhautverkruemmung-astigmatismus
+
+2890 Arı alerjisini nasıl anlarım?
+~ arı sokması alerjisi | yaban arısı alerjisi | arı sokunca nefesim daralıyor
+= Sokmadan sonra tüm vücutta döküntü, yüzde şişme, baş dönmesi veya nefes darlığı olur. O zaman hemen 112. Alerjin biliniyorsa acil durum seti taşı, alerji aşısı da korur.
+> Alerji doktoru randevusu al | i3
+# gesund.bund.de | https://gesund.bund.de/insektengiftallergie
+
+2891 Cilt kıvrımlarındaki pişiğe ne iyi gelir?
+~ meme altı pişiği | kıvrımlarda kızarıklık | göbek kıvrımında pişik
+= Dikkatle yıka, tampon yaparak iyice kurula ve kıvrımların arasına yumuşak pamuklu bez koy. Sulanır veya kokarsa çoğu zaman mantardır: doktora veya eczaneye sor.
+> Cilt kıvrımlarına bak | d1
+# gesund.bund.de | https://gesund.bund.de/intertrigo
+
+2892 Çocuk felci aşısı hâlâ gerekli mi?
+~ çocuk felci aşısı | çocuk felci hâlâ var mı | polio aşısı
+= Evet, çünkü aşı olmazsa virüs geri gelebilir ve kalıcı felç yapabilir. Bebeklere yapılır, sonra hatırlatma dozları gelir.
+> Aşı kartını kontrol et | i14
+# gesund.bund.de | https://gesund.bund.de/kinderlaehmung-poliomyelitis
+
+2893 Cildimde açık renkli lekeler var, bu nedir?
+~ cildimde açık lekeler | güneşten sonra beyaz lekeler | samyeli hastalığı
+= Çoğu zaman zararsız bir mantardır; bulaşmaz, krem veya şampuanla geçer. Büyük ve bembeyaz alanlar kalırsa vitiligo olabilir. Cilt doktoruna göster.
+> Cilt doktoru randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/kleienpilzflechte
+
+2894 Vitiligo nedir?
+~ vitiligo | cildim rengini kaybediyor | beyaz leke hastalığı
+= Cilt bazı yerlerde rengini kaybeder. Bulaşıcı değildir. Açık yerleri güneşten iyi koru, cilt doktoru tedavileri bilir.
+> Cilt doktoru randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/weissfleckenkrankheit-vitiligo
+
+2895 Guatr nedir?
+~ guatr | tiroitten boyun şişmesi | büyümüş tiroit
+= Büyümüş tiroit bezidir, çoğu zaman iyot eksikliğinden olur. İyotlu tuz, süt ve deniz balığı önlemeye yardımcı olur. İyot hapını sadece doktora danışarak al.
+> Tiroit kontrolü yaptır | i14
+# gesund.bund.de | https://gesund.bund.de/kropf-struma
+
+2896 Gürültü hasta eder mi?
+~ gürültü sağlığa zararlı mı | trafik gürültüsü | yüksek sesli müzik kulağa zarar verir mi
+= Evet, sürekli gürültü strese sokar, uykuyu bozar ve kalbi yorar. Çok yüksek sesler işitmeye zarar verir. Konserde kulak tıkacı tak, kulaklığın sesini kıs.
+> Kulak tıkacı al | i7
+# gesund.bund.de | https://gesund.bund.de/laermbelastung
+
+2897 Lejyoner hastalığından nasıl korunurum?
+~ lejyonella | duşta lejyonella | tatilden sonra muslukları akıtmak
+= Sıcak suyu en az 60 derecede tut, tatilden sonra bütün muslukları birkaç dakika sıcak akıt ve buharı soluma. İçmek sorun değildir, tehlikeli olan ince su buğusudur.
+> Tatilden sonra suyu akıt | i0
+# gesund.bund.de | https://gesund.bund.de/legionaerskrankheit
+
+2898 Listeriadan nasıl korunurum?
+~ listeria | hamilelikte hangi peynir yenmez | listeriyoz
+= Hamileler, yaşlılar ve hastalar çiğ süt peyniri, çiğ et ve tütsülenmiş balık yemesin. Eti iyi pişir, buzdolabını temiz tut ve kalan yemeği çabuk bitir.
+> -
+# gesund.bund.de | https://gesund.bund.de/listeriose
+
+2899 Lenfödeme ne iyi gelir?
+~ lenfödem | lenf drenajı | meme kanserinden sonra kol şişmesi
+= Lenf drenajı, bası çorabı, hareket ve iyi cilt bakımı. Kolunu veya bacağını sık sık yükselt ve yaralanmadan koru. Tedaviyi doktorun yazabilir.
+> Lenf drenajı randevusu al | d7
+# gesund.bund.de | https://gesund.bund.de/lymphoedem
+
+2900 İlaç alerjisini nasıl anlarım?
+~ ilaç alerjisi | antibiyotikten döküntü | penisiline alerjim var
+= Çoğu zaman döküntü ve kaşıntıyla, sıkça ilaca başladıktan birkaç gün sonra. Hemen doktorunu ara. Nefes darlığı, yüz şişmesi veya bayılmada hemen 112. Alerjiyi kaydettir.
+> Döküntü için doktoru ara | i0
+# gesund.bund.de | https://gesund.bund.de/medikamentenallergie
+
+2901 Maymun çiçeği nedir?
+~ maymun çiçeği | mpox | mpox nasıl bulaşır
+= Mpox, ateş ve döküntü yapan, çoğu zaman hafif geçen bir virüs hastalığıdır. Yakın beden temasıyla bulaşır. Yüksek riskli kişiler için aşı vardır.
+> -
+# gesund.bund.de | https://gesund.bund.de/mpox
+
+2902 Alerji mi yoksa besin intoleransı mı?
+~ alerji ile intolerans farkı | gıda intoleransı | yemeğe alerjim var mı
+= Alerji bağışıklık sisteminden gelir, az miktar bile tehlikeli olabilir. İntolerans çoğu zaman sadece karın ağrısı yapar. Test yaptır; yemekten sonra nefesin daralırsa 112.
+> Alerji testi randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/nahrungsmittelallergie
+
+2903 Ağızda pamukçuğa ne iyi gelir?
+~ pamukçuk | bebeğin ağzında beyaz tabaka | ağız mantarı
+= Beyaz tabakayı doktora göster, mantar ilacı iyi gelir. Emzikleri kaynat, takma dişi iyice temizle. Astım spreyinden sonra ağzını çalkala.
+> Ağzımı doktora göster | i2
+# gesund.bund.de | https://gesund.bund.de/pilzinfektion-der-mundhoehle
+
+2904 Podolog ne yapar?
+~ podolog | şeker hastasında ayak bakımı | ayak sağlığı uzmanı
+= Ayaktaki hastalıklı cilt ve tırnakları tedavi eder. Şeker hastalığında bu çok önemlidir. Masrafın karşılanıp karşılanmadığını doktoruna sor, normal bakımı kendin ödersin.
+> Ayak bakımı randevusu al | m2
+# gesund.bund.de | https://gesund.bund.de/podologie
+
+2905 Polikistik over nedir?
+~ polikistik over | PCOS | seyrek adet ve hormon bozukluğu
+= Kadınlarda bir hormon bozukluğudur: seyrek adet, artan tüylenme, sivilce ve sıkça gebe kalma zorluğu. Hareket, kilo vermek ve ilaç yardımcı olur. Kadın doktorunla konuş.
+> Kadın doktoru randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/polyzystisches-ovarialsyndrom
+
+2906 Doğumdan sonra karın kası ayrılmasına ne iyi gelir?
+~ karın kası ayrılması | diastazis rekti | doğumdan sonra göbekte boşluk
+= Doğum sonrası egzersizler, en iyisi ebe veya fizyoterapistle. Başta ağır kaldırma ve normal mekik çekme. Aralık çoğu zaman doğumdan sonraki aylarda kapanır.
+> Doğum sonrası egzersiz randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/rektusdiastase
+
+2907 Yüzümde yağlı pullanma var, ne iyi gelir?
+~ seboreik dermatit | burun kenarında pullanma | kaşlarda kepek
+= Bu çoğu zaman seboreik egzamadır, bulaşmaz. Yumuşak temizlik ve mantar karşıtı şampuan ya da krem yardımcı olur. Eczaneye veya cilt doktoruna sor.
+> Cilt doktoru randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/seborrhoisches-ekzem
+
+2908 Neden hemen morarıyorum?
+~ vücudum hemen morarıyor | sebepsiz morluklar | çarpmadan çürük oluyor
+= Yaşla cilt incelir, küçük bir çarpma yeter. Kan sulandırıcı ve kortizon da yapar. Birden sebepsiz çok morluk çıkarsa veya kolay kanarsan hemen doktora git.
+> Doktor randevusu al | i3
+# gesund.bund.de | https://gesund.bund.de/senile-purpura
+
+2909 Yemek yerken yanağım şişiyor, bu nedir?
+~ tükürük bezi taşı | yerken çene altında şişlik | tükürük bezi şişmesi
+= Tükürük bezinde taş olabilir. Çok su içmek ve ekşi şeker emmek tükürüğü artırır. Doktora git, ateşin varsa aynı gün.
+> Kulak burun boğaz randevusu al | i2
+# gesund.bund.de | https://gesund.bund.de/speichelsteine
+
+2910 Adet kanaması ne zaman fazla sayılır?
+~ çok yoğun adet kanaması | her saat ped değiştiriyorum | adette büyük pıhtılar
+= Ped veya tamponu bir iki saatten sık değiştiriyorsan, büyük pıhtı geliyorsa ya da bir haftadan uzun sürüyorsa. Doktora göster, demir eksikliği de olabilir.
+> Kadın doktoru randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/starke-regelblutung
+
+2911 Hayvan alerjisine karşı ne yapabilirim?
+~ kedi alerjisi | köpek tüyüne alerji | evcil hayvanıma alerjim var
+= En iyisi hayvandan uzak durmak, özellikle yatak odasında. Neden tüy değil, tükürük ve derideki proteinlerdir. Alerji ilacı rahatlatır, doktoruna alerji aşısını da sor.
+> Alerji testi randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/tierallergie
+
+2912 Toksoplazma nedir?
+~ toksoplazma | hamilelikte kedi | hamileyken kedi kumu
+= Bir parazit enfeksiyonudur, sağlıklı kişide çoğu zaman zararsızdır. Hamilelikte bebeğe zarar verebilir: çiğ et yeme, sebzeyi iyi yıka, kedi kumunu başkası temizlesin.
+> -
+# gesund.bund.de | https://gesund.bund.de/toxoplasmose
+
+2913 Sünnet derisi darlığı kaç yaşına kadar normal?
+~ sünnet derisi darlığı | oğlumun sünnet derisi geri gitmiyor | fimozis
+= Küçük erkek çocuklarda normaldir ve genelde ilk yıllarda kendiliğinden açılır. Asla zorla çekme. Ağrı veya idrar sorunu varsa çocuk doktoruna git.
+> Çocuk doktoruna sor | i7
+# gesund.bund.de | https://gesund.bund.de/vorhautverengung-phimose
+
+2914 Erken boşalmaya ne iyi gelir?
+~ erken boşalma | çok çabuk boşalıyorum | yatakta daha uzun sürmek
+= Alıştırma birçok kişiye yardımcı olur: doruktan hemen önce dur ve heyecanın azalmasını bekle. Kondom hissi biraz azaltır. Seni üzüyorsa doktorla konuş, ilaçları da var.
+> Doktor randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/vorzeitiger-samenerguss
+
+2915 Çinko eksikliğini nasıl anlarım?
+~ çinko eksikliği | çinko hangi besinlerde var | çinko hapı almalı mıyım
+= Cilt sorunları, saç dökülmesi ve sık enfeksiyon olabilir. Normal beslenmede nadirdir. Et, peynir, yulaf ve kuruyemişte çinko vardır. Hapı sadece doktor önerirse al.
+> Kan tahlili yaptır | i14
+# gesund.bund.de | https://gesund.bund.de/zinkmangel
+
+2916 Bacağımda kırmızı ve sıcak cilt var, bu nedir?
+~ yılancık hastalığı | bacağım kırmızı ve sıcak | ateşli cilt enfeksiyonu
+= Yılancık olabilir, bu bakterilerin yaptığı bir iltihaptır, çoğu zaman ateşle gelir. Aynı gün doktora git, antibiyotik gerekir.
+> Doktoru ara | i0
+# gesund.bund.de | https://gesund.bund.de/wundrose-erysipel-phlegmone
+
+2917 Hamile kalamıyoruz, ne yapmalıyız?
+~ hamile kalamıyorum | bebek istiyoruz ama olmuyor | doğurgan günler ne zaman
+= Korunmadan geçen bir yıldan sonra olmazsa ikiniz de muayene olun, 35 yaşından sonra yaklaşık altı ay yeter. Doğurgan günler yumurtlama civarıdır, sonraki adetten yaklaşık 14 gün önce.
+> Kısırlık muayenesi randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/fruchtbarkeitsstoerung
+
+2918 Davranış terapisinde ne yapılır?
+~ davranış terapisi | bilişsel davranışçı terapi | BDT nasıl olur
+= Seni zorlayan düşünce ve alışkanlıkları tanımayı ve adım adım değiştirmeyi öğrenirsin, evde alıştırmalarla da. Kaygı, depresyon ve takıntıda iyi yardımcı olur.
+> -
+# gesund.bund.de | https://gesund.bund.de/verhaltenstherapie
+
+2921 Ergoterapist ne yapar?
+~ ergoterapi | çocuk için ergoterapi | inmeden sonra ergoterapi
+= Günlük hayatta zor geleni seninle çalışır: giyinmek, yazmak, yemek yapmak veya dikkatini toplamak. Çocuklara da inme geçirenlere de yardımcı olur. Doktoruna sor.
+> Ergoterapi randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/ergotherapie

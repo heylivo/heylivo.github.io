@@ -1449,3 +1449,483 @@
 = El canal de la columna está estrecho y aprieta los nervios. Eso da dolor en espalda y piernas. A menudo ayudan ejercicio, fisioterapia y medicinas. Con parálisis o si fallan vejiga o intestino, 112.
 > Revisar la espalda | i7
 # gesund.bund.de | https://gesund.bund.de/spinalkanalstenose
+
+2839 ¿Qué es la escoliosis?
+~ escoliosis | mi hijo tiene la columna torcida | espalda desviada en adolescentes
+= La columna está curvada y girada, y suele notarse en la adolescencia. En casos leves basta con controles regulares; si no, ayudan los ejercicios o un corsé.
+> Revisar la espalda de mi hijo | i14
+# gesund.bund.de | https://gesund.bund.de/skoliose-im-jugendalter
+
+2840 ¿Qué es la esclerosis múltiple?
+~ esclerosis múltiple | primeros síntomas de la EM | enfermedad que ataca los nervios
+= El propio sistema inmunitario ataca los nervios del cerebro y la médula. Puede haber problemas de visión, hormigueo o debilidad. Los tratamientos la frenan. Ante estas señales, ve pronto al médico.
+> Pedir cita con el neurólogo | i2
+# gesund.bund.de | https://gesund.bund.de/multiple-sklerose
+
+2841 ¿Qué es una polineuropatía?
+~ polineuropatía | me arden y hormiguean los pies | no siento bien los pies
+= Los nervios de los pies o las manos están dañados: hormiguean, arden o se duermen. A menudo la causa es la diabetes o el alcohol. Consúltalo con tu médico.
+> Pedir cita médica | i5
+# gesund.bund.de | https://gesund.bund.de/polyneuropathie
+
+2842 ¿Qué es la neuralgia del trigémino?
+~ neuralgia del trigémino | dolor como un rayo en la cara | pinchazos en la mejilla al masticar
+= Dolores muy fuertes, como descargas, en un lado de la cara, a menudo al masticar, estornudar o con una corriente de aire. Los medicamentos ayudan a muchos. Ve pronto al médico.
+> Pedir cita médica | i2
+# gesund.bund.de | https://gesund.bund.de/trigeminusneuralgie
+
+2843 ¿Qué es la cefalea en racimos?
+~ cefalea en racimos | dolor de cabeza terrible alrededor de un ojo | ataques de dolor en un lado de la cabeza
+= Ataques muy fuertes en un solo lado, casi siempre en el ojo o la sien. El oxígeno puro o ciertos fármacos para la migraña pueden ayudar. Ve al médico; si el dolor es repentino y brutal, llama al 112.
+> Pedir cita médica | i1
+# gesund.bund.de | https://gesund.bund.de/cluster-kopfschmerzen
+
+2844 Se me cae un lado de la cara, ¿qué es?
+~ parálisis facial | tengo la boca torcida | media cara no se mueve
+= Puede ser un ictus: llama enseguida al 112. Si se descarta, muchas veces es el nervio facial irritado, que suele curarse solo.
+> -
+# gesund.bund.de | https://gesund.bund.de/gesichtslaehmung-fazialisparese
+
+2845 ¿Cómo reconozco una meningitis?
+~ síntomas de meningitis | cuello rígido y fiebre alta | meningitis en bebés
+= Fiebre alta, dolor de cabeza fuerte, cuello rígido, molestia con la luz y confusión. En bebés a veces solo mucho sueño o un llanto agudo. Es una urgencia: llama al 112 enseguida.
+> -
+# gesund.bund.de | https://gesund.bund.de/meningitis
+
+2846 ¿Necesito la vacuna contra la encefalitis por garrapatas?
+~ vacuna contra las garrapatas | encefalitis por garrapatas | hay vacuna para la garrapata
+= Se recomienda si vives en una zona de riesgo o vas a estar al aire libre en una, por ejemplo en Austria, Chequia o los países bálticos. Son tres dosis y luego refuerzos. No protege contra la enfermedad de Lyme.
+> Pedir la vacuna de garrapatas | y02-01
+# gesund.bund.de | https://gesund.bund.de/fruehsommer-meningoenzephalitis-fsme
+
+2847 ¿Qué ayuda contra el vértigo posicional?
+~ vértigo posicional | todo da vueltas al girarme en la cama | mareo al acostarme
+= Lo provocan unos cristales diminutos en el oído interno. Es inofensivo y suele parar tras unas semanas. Ciertos ejercicios de giro ayudan antes: pide a tu médico que te los enseñe.
+> Pedir cita con el otorrino | i3
+# gesund.bund.de | https://gesund.bund.de/gutartiger-lagerungsschwindel
+
+2848 ¿Qué es el autismo?
+~ autismo | mi hijo es autista | señales de autismo
+= Un trastorno del desarrollo de nacimiento: a muchos les cuesta tratar con los demás y entender los gestos, y algunos tienen talentos especiales. Con apoyo temprano el día a día es más fácil. Pregunta primero al pediatra.
+> Preguntar al pediatra | i7
+# gesund.bund.de | https://gesund.bund.de/autismus
+
+2849 Me preocupo todo el tiempo, ¿es un trastorno de ansiedad?
+~ trastorno de ansiedad | vivo con miedo constante | síntomas de ansiedad generalizada
+= Si casi cada día sientes un miedo fuerte que no controlas y que limita tu vida, puede serlo. Se trata bien: habla con tu médico.
+> Pedir cita médica | i3
+# gesund.bund.de | https://gesund.bund.de/generalisierte-angststoerung
+
+2850 ¿Qué es el trastorno obsesivo-compulsivo?
+~ TOC | tengo que comprobar la cocina una y otra vez | me lavo las manos sin parar
+= Hay que hacer o pensar ciertas cosas una y otra vez, por ejemplo lavarse las manos o comprobar la cocina. La terapia ayuda mucho. El primer paso es tu médico de cabecera.
+> Pedir cita médica | i7
+# gesund.bund.de | https://gesund.bund.de/zwangsstoerung
+
+2851 ¿Qué es el trastorno bipolar?
+~ trastorno bipolar | qué significa maníaco | cambios extremos de ánimo
+= Se alternan fases de energía excesiva con otras de gran tristeza. Los medicamentos y la psicoterapia ayudan a muchos. Si piensas en hacerte daño, llama al 112 o a un teléfono de ayuda.
+> Pedir cita médica | i2
+# gesund.bund.de | https://gesund.bund.de/bipolare-stoerung
+
+2852 ¿Qué es la esquizofrenia?
+~ esquizofrenia | alguien oye voces | qué es una psicosis
+= Fases en las que alguien vive el mundo de otra manera, por ejemplo oye voces o se siente perseguido. No es doble personalidad. El tratamiento ayuda a muchos. En peligro inmediato, 112.
+> Pedir cita médica | i1
+# gesund.bund.de | https://gesund.bund.de/schizophrenie
+
+2853 ¿Qué es el estrés postraumático?
+~ estrés postraumático | no supero un trauma | revivo el accidente una y otra vez
+= Tras una vivencia terrible las imágenes vuelven sin parar, con mal sueño y tensión. Si dura más de cuatro semanas, busca ayuda. La terapia de trauma funciona bien.
+> Buscar ayuda | i2
+# gesund.bund.de | https://gesund.bund.de/posttraumatische-belastungsstoerung
+
+2855 ¿Soy adicto al móvil?
+~ adicción al móvil | no puedo dejar el teléfono | paso demasiadas horas con el móvil
+= Mala señal es no poder controlar el tiempo y que sufran el sueño, los estudios, el trabajo o los amigos. Empieza con ratos sin móvil. Si no lo logras, un servicio de adicciones puede ayudarte.
+> Rato sin móvil | d1
+# gesund.bund.de | https://gesund.bund.de/online-sucht
+
+2856 ¿Se puede uno enganchar a los medicamentos?
+~ adicción a medicamentos | las pastillas para dormir crean dependencia | enganchado a los calmantes
+= Sí, sobre todo a los somníferos, tranquilizantes y calmantes fuertes. No los dejes de golpe: habla con tu médico para reducirlos poco a poco.
+> Hablar con el médico de mis medicinas | i2
+# gesund.bund.de | https://gesund.bund.de/medikamentenmissbrauch-und-medikamentenabhaengigkeit
+
+2857 ¿Qué es el covid persistente?
+~ covid persistente | sigo cansado después del covid | long covid
+= Molestias que siguen más de cuatro semanas después del covid, a menudo cansancio, falta de aire y problemas de concentración. Reparte bien tus fuerzas, no te sobrecargues y ve al médico.
+> Pedir cita médica | i7
+# gesund.bund.de | https://gesund.bund.de/long-covid-post-covid
+
+2858 ¿Cómo reconozco las cataratas?
+~ cataratas | veo como con niebla | cada vez veo más borroso
+= Ves cada vez más borroso, como entre niebla, y la luz deslumbra mucho. A la larga solo ayuda una operación en la que se cambia el cristalino. Revísate la vista.
+> Pedir cita con el oculista | i14
+# gesund.bund.de | https://gesund.bund.de/grauer-star-katarakt
+
+2859 ¿Qué es el glaucoma?
+~ glaucoma | tengo la tensión del ojo alta | presión ocular
+= Se daña el nervio óptico y el campo de visión se reduce. No se nota durante mucho tiempo, por eso importan los controles. Con un ojo de repente duro, rojo y muy doloroso, ve enseguida a urgencias.
+> Pedir cita con el oculista | m12
+# gesund.bund.de | https://gesund.bund.de/glaukom
+
+2860 ¿Qué es la degeneración macular?
+~ degeneración macular | veo una mancha en el centro | DMAE
+= Con la edad la visión central se vuelve borrosa y deformada, y cuesta leer. Si de pronto ves torcidas las líneas rectas, ve enseguida al oculista.
+> Llamar al oculista | i1
+# gesund.bund.de | https://gesund.bund.de/makuladegeneration
+
+2861 Veo destellos o puntos negros, ¿qué es?
+~ moscas volantes en el ojo | destellos de luz en la vista | manchas negras delante de los ojos
+= Destellos nuevos, muchas manchas oscuras o una sombra pueden ser un desprendimiento de retina: ve enseguida al oculista o a urgencias. Unos pocos puntitos de hace tiempo suelen ser inofensivos.
+> -
+# gesund.bund.de | https://gesund.bund.de/netzhautabloesung
+
+2862 ¿Qué ayuda contra la miopía en los niños?
+~ mi hijo es miope | miopía infantil | frenar la miopía
+= Mucho tiempo al aire libre con luz natural y menos rato mirando de cerca pueden frenarla. Se corrige con gafas o lentillas.
+> Revisar la vista de mi hijo | m12
+# gesund.bund.de | https://gesund.bund.de/kurzsichtigkeit
+
+2863 ¿Cómo noto que oigo mal?
+~ ya no oigo bien | pérdida de audición | necesito un audífono
+= Pides a menudo que te repitan, subes la tele y te cuesta seguir charlas en grupo. Hazte una prueba de audición. Si necesitas audífono, pregunta qué parte te cubren.
+> Hacer una prueba de audición | i14
+# gesund.bund.de | https://gesund.bund.de/schwerhoerigkeit-gehoerlosigkeit-erwachsene
+
+2864 ¿Cómo reconozco la apnea del sueño?
+~ apnea del sueño | mi pareja deja de respirar al dormir | ronquidos con pausas
+= Ronquidos fuertes con pausas al respirar y cansancio de día aunque duermas bastante. Que lo mire un médico. Suele ayudar una mascarilla por la noche, y también adelgazar y beber poco alcohol.
+> Pedir cita médica | i7
+# gesund.bund.de | https://gesund.bund.de/obstruktive-schlafapnoe-osa
+
+2865 ¿Qué es la EPOC?
+~ EPOC | pulmón de fumador | enfermedad crónica del pulmón por fumar
+= El pulmón está dañado para siempre y las vías se estrechan, casi siempre por fumar. Hay tos, flemas y falta de aire. Lo más importante es dejar el tabaco. Con mucha falta de aire, 112.
+> Revisar los pulmones | i7
+# gesund.bund.de | https://gesund.bund.de/chronisch-obstruktive-lungenerkrankung-copd
+
+2866 ¿Todavía existe la tuberculosis?
+~ tuberculosis | síntomas de la tuberculosis | tos de semanas y sudor nocturno
+= Sí, aunque en España es poco frecuente. Hay tos de semanas, sudor por la noche y pérdida de peso. Se trata varios meses con antibióticos. Con estas señales, ve al médico.
+> Pedir cita médica | i1
+# gesund.bund.de | https://gesund.bund.de/tuberkulose
+
+2867 ¿Cómo me protejo de la malaria?
+~ malaria | pastillas contra el paludismo | evitar la malaria en un viaje
+= Ropa larga, repelente y mosquitera, y según el país también pastillas del médico. Si tienes fiebre tras un viaje al trópico, incluso meses después, ve al médico enseguida.
+> Pedir consejo médico para el viaje | l42
+# gesund.bund.de | https://gesund.bund.de/malaria
+
+2868 ¿Cómo me protejo del dengue?
+~ dengue | evitar el dengue de vacaciones | fiebre después de un viaje al trópico
+= Protégete de los mosquitos también de día: ropa clara y larga y repelente. Con fiebre tras el viaje, ve al médico y no tomes aspirina ni ibuprofeno, pueden favorecer hemorragias.
+> Comprar repelente | l14
+# gesund.bund.de | https://gesund.bund.de/denguefieber
+
+2869 ¿Qué hago si me muerde un animal que puede tener rabia?
+~ rabia | me mordió un perro en el extranjero | mordedura de murciélago
+= Lava la herida mucho rato con agua y jabón y ve enseguida al médico. La rabia es mortal cuando aparece, pero una vacuna rápida protege. Los murciélagos también pueden tenerla.
+> -
+# gesund.bund.de | https://gesund.bund.de/tollwut
+
+2870 ¿Cómo se contagia el VIH?
+~ VIH | el sida se pega con un beso | contagio del VIH
+= Casi siempre por sexo sin condón, no por besos, abrazos ni vasos. La prueba suele ser gratuita y anónima. Con medicación hoy se vive mucho tiempo y no se transmite el virus.
+> Hacerme la prueba del VIH | i7
+# gesund.bund.de | https://gesund.bund.de/hiv-aids
+
+2871 ¿Qué es la clamidia?
+~ clamidia | prueba de clamidia | infección por sexo sin síntomas
+= Una infección frecuente por contacto sexual, a menudo sin molestias. Sin tratar puede causar infertilidad. Los antibióticos funcionan bien y tu pareja también debe tratarse. Pregunta dónde hacen la prueba gratis.
+> Hacerme la prueba de clamidia | m12
+# gesund.bund.de | https://gesund.bund.de/chlamydien
+
+2872 ¿Cómo reconozco la gonorrea?
+~ gonorrea | me sale pus del pene | gonococo
+= Flujo con pus y ardor al orinar, aunque muchas veces no se nota nada. Ve enseguida al médico, los medicamentos ayudan. Avisa a tus parejas y usa condón hasta entonces.
+> Llamar al médico | i1
+# gesund.bund.de | https://gesund.bund.de/gonorrhoe-tripper
+
+2873 ¿Cómo reconozco la sífilis?
+~ sífilis | llaga que no duele en los genitales | prueba de sífilis
+= Primero una llaga que no duele, después a menudo un sarpullido y luego nada durante mucho tiempo. Se ve en un análisis de sangre y se cura con antibióticos. Ve pronto al médico.
+> Hacerme la prueba de sífilis | i2
+# gesund.bund.de | https://gesund.bund.de/syphilis
+
+2874 ¿Qué hago con el herpes genital?
+~ herpes genital | ampollas en las partes íntimas | herpes ahí abajo
+= Ve pronto al médico: las pastillas alivian y acortan el brote. Nada de sexo mientras haya ampollas. Si hay embarazo, avisa enseguida para proteger al bebé.
+> Llamar al médico | i1
+# gesund.bund.de | https://gesund.bund.de/genitalherpes-herpes-genitalis
+
+2875 ¿Qué es la hidradenitis supurativa?
+~ hidradenitis | bultos dolorosos en la axila que vuelven | golondrinos en la ingle
+= Una inflamación duradera de la piel con bultos dolorosos, a menudo en axilas e ingles. No es contagiosa. No los aprietes y ve al dermatólogo.
+> Pedir cita con el dermatólogo | i3
+# gesund.bund.de | https://gesund.bund.de/akne-inversa
+
+2876 ¿Qué hago si el flujo huele a pescado?
+~ flujo con mal olor | vaginosis bacteriana | mi vagina huele mal
+= Suele ser una infección bacteriana de la vagina. Un antibiótico recetado funciona bien. Si hay embarazo, avisa enseguida. No te hagas duchas vaginales.
+> Llamar al ginecólogo | i1
+# gesund.bund.de | https://gesund.bund.de/bakterielle-scheideninfektion-vaginose
+
+2877 ¿Cuándo es crónico un dolor?
+~ dolor crónico | llevo meses con dolor | dolor permanente qué ayuda
+= Cuando dura más de tres meses. Entonces suele ayudar una mezcla de movimiento, relajación, conversación y medicación. Pregunta por una unidad del dolor.
+> Pedir cita médica | i7
+# gesund.bund.de | https://gesund.bund.de/chronische-schmerzen
+
+2878 ¿Qué es el molusco contagioso?
+~ molusco contagioso | granitos con un hoyito en el centro | moluscos en niños
+= Bultitos casi siempre inofensivos con un hoyuelo en el centro. Se contagian, pero suelen irse solos en unos meses. No te rasques y usa tu propia toalla.
+> Revisar los moluscos | i14
+# gesund.bund.de | https://gesund.bund.de/dellwarzen
+
+2879 ¿Cómo evito las úlceras por presión?
+~ úlceras por presión | llagas por estar en cama | escaras
+= Cambia de postura con regularidad, mira la piel cada día y usa cojines o colchones que alivien la presión. Si una zona sigue roja tras apretarla un momento, llama enseguida a enfermería o al médico.
+> Cambiar de postura | i0
+# gesund.bund.de | https://gesund.bund.de/druckgeschwuer-dekubitus
+
+2880 Tengo ampollas que pican en las manos, ¿qué es?
+~ ampollitas que pican en los dedos | eccema en las manos | dishidrosis
+= A menudo es un eccema, que no se contagia. Usa crema grasa, protege las manos del agua y los limpiadores y no las pinches. Si no se va, ve al dermatólogo.
+> Pedir cita con el dermatólogo | i7
+# gesund.bund.de | https://gesund.bund.de/dyshidrotisches-ekzem
+
+2881 ¿Son más sanos los cigarrillos electrónicos?
+~ cigarrillo electrónico | vapear es malo | vapear o fumar
+= Suelen tener menos sustancias nocivas, pero no son inofensivos y la nicotina engancha. Si no fumas, no empieces.
+> -
+# gesund.bund.de | https://gesund.bund.de/e-zigaretten
+
+2882 ¿Qué es la infección por E. coli?
+~ E. coli | diarrea con sangre por carne cruda | bacteria de la hamburguesa cruda
+= Algunas de estas bacterias, de carne cruda, leche cruda o animales, causan una diarrea grave. Si hay sangre, ve enseguida al médico, más aún con niños. Cocina siempre bien la carne picada.
+> -
+# gesund.bund.de | https://gesund.bund.de/ehec-erkrankung
+
+2883 ¿Qué ayuda con el glande inflamado?
+~ balanitis | glande rojo y con picor | prepucio inflamado
+= Lávalo una vez al día con agua tibia sin jabón y sécalo bien. A menudo es un hongo y ayuda una crema. Que lo vea un médico si no mejora pronto.
+> Llamar al médico | i3
+# gesund.bund.de | https://gesund.bund.de/eichelentzuendung-balanitis
+
+2884 ¿Son peligrosos los quistes de ovario?
+~ quiste en el ovario | quistes ováricos | desaparece solo un quiste de ovario
+= Casi nunca: suelen ser benignos y desaparecen solos. Con un dolor de barriga fuerte y repentino, ve enseguida a urgencias.
+> Control con el ginecólogo | m3
+# gesund.bund.de | https://gesund.bund.de/eierstockzysten-ovarialzysten
+
+2885 ¿Cómo puedo relajarme bien?
+~ ejercicio de relajación | relajación muscular progresiva | cómo me calmo por la noche
+= Tensa una tras otra manos, hombros, cara y piernas cinco segundos y suelta. Se llama relajación muscular progresiva. También va bien inspirar cuatro segundos y soltar el aire en seis.
+> Hacer un ejercicio de relajación | d1
+# gesund.bund.de | https://gesund.bund.de/entspannungsmethoden
+
+2886 ¿Qué es la epiglotitis?
+~ epiglotitis | niño babea y no puede respirar | garganta hinchada que tapa el aire
+= La epiglotis se hincha y puede bloquear la respiración: fiebre, mucho dolor de garganta, babeo, falta de aire. Llama al 112 enseguida, mantén al niño erguido y no le mires la garganta.
+> -
+# gesund.bund.de | https://gesund.bund.de/epiglottitis
+
+2887 ¿Qué ayuda contra las ladillas?
+~ ladillas | piojos en el pubis | bichos en el vello púbico
+= Un producto contra piojos de la farmacia. Trata también a tu pareja y lava en caliente la ropa de cama, las toallas y la ropa interior.
+> Repetir el tratamiento de ladillas | i8
+# gesund.bund.de | https://gesund.bund.de/filzlaeuse
+
+2888 ¿Necesito la vacuna de la fiebre amarilla?
+~ fiebre amarilla | qué países piden la vacuna
+= Es importante para algunos países de África y Sudamérica, y varios la exigen al entrar. Póntela unas semanas antes en un centro de vacunación internacional. Suele bastar una dosis para toda la vida.
+> Pedir la vacuna de fiebre amarilla | l42
+# gesund.bund.de | https://gesund.bund.de/gelbfieber
+
+2889 ¿Qué es el astigmatismo?
+~ astigmatismo | veo borroso de cerca y de lejos | córnea curvada
+= La luz no se enfoca bien en el ojo y ves borroso de cerca y de lejos. Se corrige con gafas o lentillas.
+> Revisarme la vista | i14
+# gesund.bund.de | https://gesund.bund.de/hornhautverkruemmung-astigmatismus
+
+2890 ¿Cómo reconozco la alergia a las avispas?
+~ alergia a las avispas | alergia a la picadura de abeja | me ahogo después de una picadura
+= Por sarpullido en todo el cuerpo, cara hinchada, mareo o falta de aire tras la picadura. Entonces, 112 enseguida. Quien ya lo sabe necesita un kit de emergencia y puede vacunarse contra la alergia.
+> Pedir cita con el alergólogo | i3
+# gesund.bund.de | https://gesund.bund.de/insektengiftallergie
+
+2891 ¿Qué ayuda con la piel irritada en los pliegues?
+~ piel irritada debajo del pecho | escocido en los pliegues | rozadura entre los michelines
+= Lava con cuidado, seca bien a toques y separa los pliegues con un paño suave de algodón. Si supura o huele, suele haber un hongo: pregunta al médico o en la farmacia.
+> Mirar los pliegues de la piel | d1
+# gesund.bund.de | https://gesund.bund.de/intertrigo
+
+2892 ¿Sigue haciendo falta la vacuna de la polio?
+~ vacuna de la polio | todavía existe la polio | poliomielitis
+= Sí, porque sin vacunas el virus puede volver y dejar parálisis para siempre. Se vacuna a los bebés y después hay refuerzos.
+> Revisar la cartilla de vacunas | i14
+# gesund.bund.de | https://gesund.bund.de/kinderlaehmung-poliomyelitis
+
+2893 Tengo manchas claras en la piel, ¿qué es?
+~ manchas claras en la piel | manchas blancas después del sol | pitiriasis versicolor
+= A menudo es un hongo inofensivo, no contagioso y tratable con crema o champú. Si quedan zonas grandes totalmente blancas, puede ser vitíligo. Enséñaselo al dermatólogo.
+> Pedir cita con el dermatólogo | i14
+# gesund.bund.de | https://gesund.bund.de/kleienpilzflechte
+
+2894 ¿Qué es el vitíligo?
+~ vitíligo | mi piel pierde el color | enfermedad de las manchas blancas
+= La piel pierde su color en algunas zonas. No es contagioso. Protege bien del sol las partes claras; el dermatólogo conoce tratamientos.
+> Pedir cita con el dermatólogo | i14
+# gesund.bund.de | https://gesund.bund.de/weissfleckenkrankheit-vitiligo
+
+2895 ¿Qué es el bocio?
+~ bocio | cuello gordo por la tiroides | tiroides agrandada
+= Una tiroides agrandada, a menudo por falta de yodo. La sal yodada, la leche y el pescado de mar ayudan a prevenirlo. Toma pastillas de yodo solo tras consultar al médico.
+> Revisar la tiroides | i14
+# gesund.bund.de | https://gesund.bund.de/kropf-struma
+
+2896 ¿El ruido enferma?
+~ el ruido es malo para la salud | ruido del tráfico | la música alta daña el oído
+= Sí, el ruido constante estresa, altera el sueño y carga el corazón. Los sonidos muy fuertes dañan el oído. Lleva tapones a los conciertos y baja el volumen de los auriculares.
+> Comprar tapones | i7
+# gesund.bund.de | https://gesund.bund.de/laermbelastung
+
+2897 ¿Cómo me protejo de la legionela?
+~ legionela | legionela en la ducha | abrir los grifos al volver de vacaciones
+= Pon el agua caliente a 60 grados o más y, al volver de vacaciones, deja correr caliente todos los grifos unos minutos sin respirar el vapor. Beberla no es problema, lo peligroso es la niebla fina de agua.
+> Dejar correr el agua tras las vacaciones | i0
+# gesund.bund.de | https://gesund.bund.de/legionaerskrankheit
+
+2898 ¿Cómo evito la listeria?
+~ listeria | qué queso no comer en el embarazo | listeriosis
+= Embarazadas, mayores y enfermos evitan el queso de leche cruda, la carne cruda y el pescado ahumado. Cocina bien la carne, ten limpia la nevera y come pronto las sobras.
+> -
+# gesund.bund.de | https://gesund.bund.de/listeriose
+
+2899 ¿Qué ayuda con un linfedema?
+~ linfedema | drenaje linfático | brazo hinchado tras el cáncer de mama
+= Drenaje linfático, compresión, movimiento y buen cuidado de la piel. Pon a menudo en alto el brazo o la pierna y protégelos de heridas. Tu médico puede recetarlo.
+> Pedir cita de drenaje linfático | d7
+# gesund.bund.de | https://gesund.bund.de/lymphoedem
+
+2900 ¿Cómo reconozco una alergia a un medicamento?
+~ alergia a medicamentos | sarpullido por antibióticos | alérgico a la penicilina
+= Casi siempre por sarpullido y picor, a menudo días después de empezar. Llama enseguida a la consulta. Con falta de aire, cara hinchada o desmayo, 112. Pide que lo apunten en tu historia clínica.
+> Llamar al médico por el sarpullido | i0
+# gesund.bund.de | https://gesund.bund.de/medikamentenallergie
+
+2901 ¿Qué es la viruela del mono?
+~ viruela del mono | mpox | cómo se contagia la mpox
+= La mpox es una enfermedad vírica con fiebre y sarpullido, casi siempre leve. Se contagia por contacto físico estrecho. Hay vacuna para personas con riesgo alto.
+> -
+# gesund.bund.de | https://gesund.bund.de/mpox
+
+2902 ¿Es una alergia o una intolerancia?
+~ diferencia entre alergia e intolerancia | intolerancia alimentaria | alergia a un alimento
+= La alergia viene del sistema inmunitario y hasta poca cantidad puede ser peligrosa. La intolerancia suele dar solo dolor de barriga. Hazte pruebas; si te falta el aire tras comer, 112.
+> Pedir pruebas de alergia | i14
+# gesund.bund.de | https://gesund.bund.de/nahrungsmittelallergie
+
+2903 ¿Qué ayuda contra la candidiasis en la boca?
+~ candidiasis oral | capa blanca en la boca del bebé | hongos en la boca
+= Que un médico mire la capa blanca: un antifúngico funciona bien. Hierve chupetes y tetinas y limpia a fondo la dentadura postiza. Enjuágate tras el inhalador del asma.
+> Que me miren la boca | i2
+# gesund.bund.de | https://gesund.bund.de/pilzinfektion-der-mundhoehle
+
+2904 ¿Qué hace un podólogo?
+~ podólogo | cuidado de los pies con diabetes | especialista de los pies
+= Trata la piel y las uñas enfermas de los pies. Con diabetes es muy importante. Pregunta a tu médico si te lo cubren; el cuidado normal lo pagas tú.
+> Pedir cita con el podólogo | m2
+# gesund.bund.de | https://gesund.bund.de/podologie
+
+2905 ¿Qué es el SOP?
+~ SOP | ovarios poliquísticos | trastorno hormonal con pocas reglas
+= Un trastorno hormonal en mujeres: pocas reglas, más vello, granos y a menudo dificultad para quedarse embarazada. Ayudan el ejercicio, adelgazar y los medicamentos. Habla con tu ginecólogo.
+> Pedir cita con el ginecólogo | i7
+# gesund.bund.de | https://gesund.bund.de/polyzystisches-ovarialsyndrom
+
+2906 ¿Qué ayuda con la diástasis abdominal tras el parto?
+~ diástasis abdominal | abdominales separados después del embarazo | hueco en la barriga tras dar a luz
+= Gimnasia posparto, mejor con matrona o fisioterapeuta. Evita al principio el peso y los abdominales clásicos. El hueco suele cerrarse en los meses siguientes.
+> Pedir un curso de posparto | i14
+# gesund.bund.de | https://gesund.bund.de/rektusdiastase
+
+2907 Tengo escamas grasas en la cara, ¿qué ayuda?
+~ dermatitis seborreica | piel escamosa al lado de la nariz | caspa en las cejas
+= A menudo es dermatitis seborreica, no contagiosa. Ayudan una limpieza suave y un champú o crema contra hongos. Pregunta en la farmacia o al dermatólogo.
+> Pedir cita con el dermatólogo | i14
+# gesund.bund.de | https://gesund.bund.de/seborrhoisches-ekzem
+
+2908 ¿Por qué me salen moratones tan fácilmente?
+~ me salen moratones sin motivo | muchos cardenales | moretones sin golpes
+= Con la edad la piel es más fina y basta un golpecito. También lo causan los anticoagulantes y la cortisona. Si salen muchos de repente o sangras con facilidad, ve enseguida al médico.
+> Pedir cita médica | i3
+# gesund.bund.de | https://gesund.bund.de/senile-purpura
+
+2909 Se me hincha la mejilla al comer, ¿qué es?
+~ piedra en la glándula salival | bulto debajo de la mandíbula al comer | glándula salival hinchada
+= Puede ser una piedra en la glándula salival. Beber mucho y chupar caramelos ácidos activa la saliva. Ve al médico; con fiebre, el mismo día.
+> Pedir cita con el otorrino | i2
+# gesund.bund.de | https://gesund.bund.de/speichelsteine
+
+2910 ¿Cuándo es demasiado abundante la regla?
+~ regla muy abundante | cambio la compresa cada hora | coágulos grandes en la regla
+= Si tienes que cambiar compresa o tampón más a menudo que cada una o dos horas, salen coágulos grandes o dura más de una semana. Consúltalo, también por la falta de hierro.
+> Pedir cita con el ginecólogo | i7
+# gesund.bund.de | https://gesund.bund.de/starke-regelblutung
+
+2911 ¿Qué hago con la alergia a los animales?
+~ alergia a los gatos | alergia al pelo de perro | soy alérgico a mi mascota
+= Lo que más ayuda es la distancia, sobre todo en el dormitorio. No la causa el pelo, sino proteínas de la saliva y la piel. Los antialérgicos alivian; pregunta también por una vacuna contra la alergia.
+> Pedir pruebas de alergia | i14
+# gesund.bund.de | https://gesund.bund.de/tierallergie
+
+2912 ¿Qué es la toxoplasmosis?
+~ toxoplasmosis | gatos y embarazo | arena del gato embarazada
+= Una infección por parásitos, casi siempre inofensiva para gente sana. En el embarazo puede dañar al bebé: nada de carne cruda, lava bien la verdura y deja que otro limpie el arenero.
+> -
+# gesund.bund.de | https://gesund.bund.de/toxoplasmose
+
+2913 ¿Hasta cuándo es normal la fimosis?
+~ fimosis | a mi hijo no le baja la piel del pene | prepucio estrecho
+= En niños pequeños es normal y suele soltarse sola en los primeros años. Nunca tires a la fuerza. Con dolor o problemas al orinar, ve al pediatra.
+> Preguntar al pediatra | i7
+# gesund.bund.de | https://gesund.bund.de/vorhautverengung-phimose
+
+2914 ¿Qué ayuda contra la eyaculación precoz?
+~ eyaculación precoz | termino demasiado pronto | durar más en la cama
+= Practicar ayuda a muchos: parar justo antes del clímax y esperar a que baje la excitación. El condón quita algo de sensibilidad. Si te preocupa, habla con el médico: también hay medicamentos.
+> Pedir cita médica | i14
+# gesund.bund.de | https://gesund.bund.de/vorzeitiger-samenerguss
+
+2915 ¿Cómo reconozco la falta de zinc?
+~ falta de zinc | alimentos con zinc | tomar pastillas de zinc
+= Puede dar problemas de piel, caída del pelo e infecciones frecuentes. Con una dieta normal es rara. Hay zinc en carne, queso, avena y frutos secos. Pastillas, solo si lo aconseja el médico.
+> Hacerme un análisis de sangre | i14
+# gesund.bund.de | https://gesund.bund.de/zinkmangel
+
+2916 Tengo la piel de la pierna roja y caliente, ¿qué es?
+~ erisipela | pierna roja y caliente | infección de la piel con fiebre
+= Puede ser erisipela, una infección por bacterias, a menudo con fiebre. Ve al médico el mismo día: necesita antibióticos.
+> Llamar al médico | i0
+# gesund.bund.de | https://gesund.bund.de/wundrose-erysipel-phlegmone
+
+2917 No conseguimos un embarazo, ¿qué hacemos?
+~ no me quedo embarazada | buscamos un bebé sin éxito | cuáles son mis días fértiles
+= Si no llega tras un año sin anticonceptivos, haceos pruebas los dos; desde los 35, ya a los seis meses. Los días fértiles rodean la ovulación, unos 14 días antes de la próxima regla.
+> Pedir cita de fertilidad | i14
+# gesund.bund.de | https://gesund.bund.de/fruchtbarkeitsstoerung
+
+2918 ¿Qué se hace en una terapia conductual?
+~ terapia conductual | terapia cognitiva | cómo funciona la terapia de conducta
+= Aprendes a reconocer pensamientos y hábitos que te pesan y a cambiarlos paso a paso, también con ejercicios en casa. Ayuda mucho con miedos, depresión y obsesiones.
+> -
+# gesund.bund.de | https://gesund.bund.de/verhaltenstherapie
+
+2921 ¿Qué hace un terapeuta ocupacional?
+~ terapia ocupacional | terapeuta ocupacional para niños | terapia ocupacional tras un ictus
+= Practica contigo lo que te cuesta en el día a día: vestirte, escribir, cocinar o concentrarte. Ayuda a niños y también después de un ictus. Pregunta a tu médico.
+> Pedir cita de terapia ocupacional | i7
+# gesund.bund.de | https://gesund.bund.de/ergotherapie
