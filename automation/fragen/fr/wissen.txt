@@ -2289,3 +2289,237 @@
 = Le nombre qui, multiplié par lui-même, donne le nombre de départ. La racine de 9 est 3, celle de 144 est 12. Les carrés sont 1, 4, 9, 16, 25, 36, 49, 64, 81, 100.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Quadratwurzel
+
+2269 Qu'est-ce qu'un atome ?
+~ un atome | de quoi sont faits les atomes | protons neutrons électrons
+= La minuscule brique dont toute la matière est faite. Au centre, le noyau de protons et de neutrons, autour, les électrons.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atom
+
+2270 Qu'est-ce qu'une molécule ?
+~ une molécule | molécule d'eau | atomes liés
+= Au moins deux atomes solidement liés. Une molécule d'eau, par exemple, a deux atomes d'hydrogène et un d'oxygène.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Molekül
+
+2271 Qu'est-ce que la radioactivité ?
+~ radioactivité | demi-vie | rayonnement radioactif
+= Certains noyaux d'atomes sont instables et se désintègrent en émettant un rayonnement. La demi-vie dit quand il en reste la moitié. Trop de rayonnement nuit au corps.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Radioaktivität
+
+2272 Que sont les volts, ampères et watts ?
+~ volts ampères watts | combien de volts dans une prise | calculer des watts
+= Les volts sont la tension, les ampères l'intensité, les watts la puissance : volts fois ampères donne watts. En Europe, une prise fournit 230 volts.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Netzspannung
+
+2273 Comment fonctionne un aimant ?
+~ un aimant | qu'attire un aimant | pôles d'un aimant
+= Il a deux pôles : les mêmes se repoussent, les contraires s'attirent. Il attire surtout le fer, le nickel et le cobalt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
+
+2274 Comment fonctionne une boussole ?
+~ une boussole | trouver le nord | s'orienter sans boussole
+= L'aiguille aimantée suit le champ magnétique de la Terre et montre le nord. Sans boussole, le soleil aide : à midi, il est au sud dans l'hémisphère nord.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kompass
+
+2275 Comment fonctionne le GPS ?
+~ le GPS | navigation par satellite | comment mon téléphone sait où je suis
+= Votre appareil reçoit les signaux d'au moins quatre satellites et calcule votre position d'après leur temps de trajet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Global_Positioning_System
+
+2276 Pourquoi un avion vole-t-il ?
+~ comment volent les avions | portance d'une aile | pourquoi un avion ne tombe pas
+= Les ailes poussent l'air vers le bas, ce qui crée une portance vers le haut. Les réacteurs donnent la vitesse nécessaire.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flugzeug
+
+2277 Pourquoi un bateau flotte-t-il ?
+~ comment flottent les bateaux | pourquoi un bateau en acier ne coule pas | poussée d'Archimède
+= Il déplace autant d'eau que son propre poids. Plein d'air, il est au total plus léger que l'eau du même volume.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Archimedisches_Prinzip
+
+2278 Comment fonctionne un micro-ondes ?
+~ micro-ondes explication | rayonnement du micro-ondes | pourquoi le micro-ondes chauffe
+= Les micro-ondes agitent surtout les molécules d'eau des aliments, cela les chauffe. Les aliments ne deviennent pas radioactifs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikrowellenherd
+
+2279 Comment fonctionne un réfrigérateur ?
+~ réfrigérateur explication | pourquoi le frigo est chaud derrière | fluide frigorigène
+= Un fluide s'évapore à l'intérieur et prend la chaleur. Dehors, il est comprimé et la rend, c'est pourquoi l'arrière est chaud.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kühlschrank
+
+2280 Comment le soleil produit-il de l'électricité ?
+~ cellules solaires | comment marche l'énergie solaire | onduleur solaire
+= La lumière frappe des cellules en silicium et met des électrons en mouvement, un courant passe. Un onduleur en fait du courant pour la prise.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Photovoltaik
+
+2281 Comment fonctionne une éolienne ?
+~ une éolienne | électricité du vent | énergie éolienne
+= Le vent tourne les pales, qui entraînent un générateur produisant du courant. En tempête, elle s'arrête pour se protéger.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Windkraftanlage
+
+2282 Comment fonctionne une centrale nucléaire ?
+~ centrale nucléaire | énergie nucléaire | électricité par fission
+= La fission de noyaux d'atomes crée de la chaleur, qui fait de la vapeur, qui entraîne une turbine. L'Allemagne a arrêté ses trois dernières le 15 avril 2023.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kernenergie_nach_Ländern
+
+2283 Que sont les énergies renouvelables ?
+~ énergies renouvelables | exemples d'énergie verte | fossile ou renouvelable
+= Des énergies qui ne s'épuisent pas : soleil, vent, eau, biomasse et chaleur de la terre. Charbon, pétrole et gaz seront un jour épuisés.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erneuerbare_Energien
+
+2284 Quelle différence entre météo et climat ?
+~ météo et climat | c'est quoi le climat | climat explication
+= La météo, c'est ce qui se passe dehors maintenant. Le climat est la moyenne sur longtemps, en général au moins 30 ans.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klima
+
+2285 Pourquoi Vénus est-elle si chaude ?
+~ température de Vénus | étoile du matin | étoile du berger
+= Son épaisse enveloppe de gaz carbonique retient la chaleur, il y fait environ 460 degrés. Dans le ciel, c'est l'étoile du berger, matin ou soir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Venus_(Planet)
+
+2286 De quoi sont faits les anneaux de Saturne ?
+~ anneaux de Saturne | planète à anneaux | Saturne anneaux
+= Surtout de glace d'eau et de roche, de la poussière jusqu'à des blocs gros comme des maisons.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ringe_des_Saturn
+
+2287 Qu'est-ce qu'une comète ?
+~ une comète | différence entre comète et astéroïde | retour de la comète de Halley
+= Un bloc de glace et de poussière. Près du soleil, il s'évapore et forme une queue lumineuse. Les astéroïdes sont de roche ou de métal. La comète de Halley revient en 2061.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Halleyscher_Komet
+
+2288 Combien de lunes ont les planètes ?
+~ combien de lunes a Mars | planète avec le plus de lunes | lunes de Saturne
+= La Terre une, Mars deux, Mercure et Vénus aucune. Saturne en a le plus, bien plus de 200 sont connues.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Monde_von_Planeten_und_Zwergplaneten
+
+2289 Pourquoi y a-t-il des saisons ?
+~ les saisons expliquées | pourquoi fait-il froid en hiver | inclinaison de la Terre
+= Parce que l'axe de la Terre est incliné d'environ 23,4 degrés. En été, notre moitié penche vers le soleil, en hiver à l'opposé. Rien à voir avec la distance au soleil.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahreszeit
+
+2290 Quand est le jour le plus long et le plus court ?
+~ jour le plus long de l'année | jour le plus court de l'année | solstice
+= Dans l'hémisphère nord, le plus long est vers le 21 juin, le plus court vers le 21 ou 22 décembre. Ensuite, les jours rallongent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonnenwende
+
+2291 Qu'est-ce que le soleil de minuit ?
+~ soleil de minuit | nuit polaire | où le soleil ne se couche pas
+= Au nord du cercle polaire, le soleil ne se couche pas pendant un temps en été. En hiver, c'est la nuit polaire, il ne se lève pas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mitternachtssonne
+
+2292 Qu'est-ce que l'équateur ?
+~ équateur | longueur de l'équateur | tour de la Terre en kilomètres
+= La ligne imaginaire qui partage la Terre en moitié nord et moitié sud. Elle fait environ 40 075 kilomètres.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Äquator
+
+2293 Qu'est-ce que la ligne de changement de date ?
+~ ligne de changement de date | qui fête le Nouvel An en premier | où commence le jour
+= Une ligne dans le Pacifique : en la passant vers l'ouest, on arrive au lendemain. Le Nouvel An se fête donc d'abord aux Kiribati.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Datumsgrenze
+
+2294 Qu'est-ce que le triangle des Bermudes ?
+~ triangle des Bermudes | bateaux disparus Bermudes | où est le triangle des Bermudes
+= Une zone de l'Atlantique entre la Floride, les Bermudes et Porto Rico. On dit que beaucoup de bateaux y disparaissent. Ce n'est pas prouvé.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bermudadreieck
+
+2295 Où sont les chutes du Niagara ?
+~ chutes du Niagara | plus haute chute d'eau du monde | Salto Ángel
+= À la frontière entre les États-Unis et le Canada. La plus haute chute du monde est le Salto Ángel, au Venezuela.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Niagarafälle
+
+2296 Où est le Grand Canyon ?
+~ Grand Canyon | profondeur du Grand Canyon | canyon du Colorado
+= En Arizona, aux États-Unis. Creusé par le Colorado, il fait environ 450 kilomètres de long et jusqu'à 1 800 mètres de profondeur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grand_Canyon
+
+2297 À quoi sert le canal de Suez ?
+~ canal de Suez | canal de Panama | canal entre Méditerranée et mer Rouge
+= Il relie la Méditerranée à la mer Rouge et évite aux navires le tour de l'Afrique. Le canal de Panama relie l'Atlantique au Pacifique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sueskanal
+
+2298 Quels pays sont dans les Alpes ?
+~ pays alpins | pays des Alpes | combien de pays dans les Alpes
+= Huit : France, Monaco, Italie, Suisse, Liechtenstein, Allemagne, Autriche et Slovénie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alpen
+
+2299 Quelle est la plus longue chaîne de montagnes du monde ?
+~ plus longue chaîne de montagnes | longueur des Andes | Andes ou Himalaya
+= Les Andes, en Amérique du Sud, 7 000 à 9 000 kilomètres selon la mesure. L'Himalaya est plus court mais a les plus hauts sommets.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anden
+
+2300 Où est la forêt amazonienne ?
+~ forêt amazonienne | plus grande forêt tropicale | Amazonie au Brésil
+= En Amérique du Sud, surtout au Brésil. C'est la plus grande forêt tropicale de la Terre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Amazonas-Regenwald
+
+2301 Quel est le plus grand récif corallien ?
+~ Grande Barrière de corail | plus grand récif du monde | les coraux sont-ils des animaux
+= La Grande Barrière de corail, au large de l'Australie, plus de 2 300 kilomètres. Les coraux sont des animaux, pas des plantes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Great_Barrier_Reef
+
+2302 Quelle différence entre pôle Nord et pôle Sud ?
+~ pôle Nord et pôle Sud | Arctique ou Antarctique | premier au pôle Sud
+= Au pôle Nord, la glace flotte sur la mer : l'Arctique. Le pôle Sud est sur la terre, le continent Antarctique. Roald Amundsen y arriva le premier le 14 décembre 1911.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Südpol
+
+2303 Qu'est-ce que l'évolution ?
+~ théorie de l'évolution | l'homme descend-il du singe | sélection naturelle
+= Les êtres vivants changent au fil des générations. Les mieux adaptés ont plus de descendants. L'homme et le chimpanzé ont des ancêtres communs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Evolution
+
+2304 Qui était Charles Darwin ?
+~ Charles Darwin | père de l'évolution | L'Origine des espèces
+= Un naturaliste britannique, 1809 à 1882. Avec « L'Origine des espèces » de 1859, il a fondé la théorie de l'évolution.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charles_Darwin
+
+2305 Quand les mammouths ont-ils disparu ?
+~ disparition des mammouths | derniers mammouths | époque des mammouths
+= Sur le continent, il y a environ 10 000 ans. Un petit groupe a vécu sur l'île Wrangel jusqu'à il y a environ 4 000 ans.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wollhaarmammut
+
+2306 Quand était la dernière période glaciaire ?
+~ dernière période glaciaire | fin de l'ère glaciaire | âge de glace
+= La dernière période froide a pris fin il y a environ 11 700 ans. À son maximum, la glace couvrait une grande partie du nord de l'Europe et de l'Amérique du Nord.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Letzte_Kaltzeit
+
+2307 Qui était Galilée ?
+~ Galilée | qui a découvert les lunes de Jupiter | lunette de Galilée
+= Un savant italien, 1564 à 1642. Avec sa lunette, il a trouvé les grandes lunes de Jupiter et soutenu que la Terre tourne autour du soleil.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Galileo_Galilei

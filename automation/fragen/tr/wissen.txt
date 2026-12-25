@@ -2289,3 +2289,237 @@
 = Kendisiyle çarpılınca baştaki sayıyı veren sayı. 9'un karekökü 3, 144'ünki 12'dir. Kare sayılar 1, 4, 9, 16, 25, 36, 49, 64, 81, 100'dür.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Quadratwurzel
+
+2269 Atom nedir?
+~ atom anlamı | atom neyden oluşur | proton nötron elektron
+= Bütün maddelerin yapıldığı minik yapı taşı. İçinde proton ve nötronlardan çekirdek, dışında elektronlar vardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atom
+
+2270 Molekül nedir?
+~ molekül anlamı | birbirine bağlı atomlar
+= Birbirine sıkıca bağlı en az iki atomdur. Örneğin su molekülü iki hidrojen ve bir oksijen atomundan oluşur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Molekül
+
+2271 Radyoaktivite nedir?
+~ radyoaktivite | yarı ömür nedir | radyoaktif ışınım
+= Bazı atom çekirdekleri kararsızdır, parçalanır ve ışın yayar. Yarı ömür, yarısının ne zaman kaldığını söyler. Fazla ışın vücuda zarar verir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Radioaktivität
+
+2272 Volt, amper ve watt nedir?
+~ volt amper watt | prizde kaç volt var | watt hesaplamak
+= Volt gerilim, amper akım, watt güçtür: volt çarpı amper watt eder. Avrupa'da ve Türkiye'de prizden 230 volt gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Netzspannung
+
+2273 Mıknatıs nasıl çalışır?
+~ mıknatıs | mıknatıs neyi çeker | mıknatısın kutupları
+= İki kutbu vardır: aynı kutuplar iter, farklılar çeker. En çok demir, nikel ve kobaltı çeker.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
+
+2274 Pusula nasıl çalışır?
+~ pusula | kuzeyi bulmak | pusulasız yön bulma
+= Mıknatıslı iğne Dünya'nın manyetik alanına uyar ve kuzeyi gösterir. Pusula yoksa güneş yardım eder: öğlen bizde güneydedir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kompass
+
+2275 GPS nasıl çalışır?
+~ GPS | uydu navigasyonu | telefon yerimi nasıl biliyor
+= Cihazın en az dört uydudan sinyal alır ve sinyallerin geliş süresinden nerede olduğunu hesaplar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Global_Positioning_System
+
+2276 Uçak neden uçar?
+~ uçaklar nasıl uçar | kanadın kaldırma kuvveti | uçak neden düşmez
+= Kanatlar havayı aşağı iter, böylece yukarı kaldırma kuvveti oluşur. Motorlar gereken hızı sağlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flugzeug
+
+2277 Gemi neden batmaz?
+~ gemiler nasıl yüzer | çelik gemi neden yüzer | suyun kaldırma kuvveti
+= Kendi ağırlığı kadar suyu iter. İçinde çok hava olduğu için toplamda aynı büyüklükteki sudan hafiftir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Archimedisches_Prinzip
+
+2278 Mikrodalga fırın nasıl çalışır?
+~ mikrodalga çalışma şekli | mikrodalga ışını | mikrodalga neden ısıtır
+= Mikrodalgalar en çok yemekteki su moleküllerini hareket ettirir ve yemek ısınır. Yemek radyoaktif olmaz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikrowellenherd
+
+2279 Buzdolabı nasıl çalışır?
+~ buzdolabı çalışma şekli | buzdolabının arkası neden sıcak | soğutucu gaz
+= İçeride soğutucu gaz buharlaşır ve ısıyı alır. Dışarıda sıkışır ve ısıyı verir, bu yüzden arkası sıcaktır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kühlschrank
+
+2280 Güneşten elektrik nasıl elde edilir?
+~ güneş hücreleri | güneş enerjisi nasıl çalışır | güneş inverteri
+= Işık silisyum hücrelere çarpar ve elektronları harekete geçirir, akım oluşur. İnverter bunu priz elektriğine çevirir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Photovoltaik
+
+2281 Rüzgar türbini nasıl çalışır?
+~ rüzgar türbini | rüzgardan elektrik | rüzgar enerjisi
+= Rüzgar kanatları döndürür, onlar da elektrik üreten jeneratörü çalıştırır. Fırtınada korunmak için kendini kapatır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Windkraftanlage
+
+2282 Nükleer santral nasıl çalışır?
+~ nükleer santral | nükleer enerji | fisyon ile elektrik
+= Atom çekirdekleri bölününce ısı oluşur, ısı buhar yapar, buhar türbini döndürür. Almanya son üçünü 15 Nisan 2023'te kapattı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kernenergie_nach_Ländern
+
+2283 Yenilenebilir enerji nedir?
+~ yenilenebilir enerji | yeşil enerji örnekleri | fosil mi yenilenebilir mi
+= Bitmeyen enerjidir: güneş, rüzgar, su, biyokütle ve yer ısısı. Kömür, petrol ve gaz ise bir gün biter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erneuerbare_Energien
+
+2284 Hava durumu ile iklim farkı nedir?
+~ hava ve iklim | iklim nedir | iklim anlamı
+= Hava durumu şu an dışarıda olandır. İklim uzun sürenin ortalamasıdır, genelde en az 30 yılın.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klima
+
+2285 Venüs neden bu kadar sıcak?
+~ Venüs sıcaklığı | sabah yıldızı | çoban yıldızı
+= Yoğun karbondioksit örtüsü ısıyı tutar, yaklaşık 460 derecedir. Gökyüzünde sabah veya akşam yıldızı, yani çoban yıldızı olarak görünür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Venus_(Planet)
+
+2286 Satürn'ün halkaları neden oluşur?
+~ Satürn halkaları | halkalı gezegen | Satürn'ün halkası
+= Çoğu su buzu ve kayadır, tozdan ev büyüklüğünde parçalara kadar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ringe_des_Saturn
+
+2287 Kuyruklu yıldız nedir?
+~ kuyruklu yıldız | kuyruklu yıldız ile asteroit farkı | Halley ne zaman gelecek
+= Buz ve toz kütlesi. Güneşe yaklaşınca buharlaşır ve parlak kuyruk oluşur. Asteroitler kaya veya metaldir. Halley 2061'de yine gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Halleyscher_Komet
+
+2288 Gezegenlerin kaç uydusu var?
+~ Mars'ın kaç uydusu var | en çok uydusu olan gezegen | Satürn'ün uyduları
+= Dünya'nın bir, Mars'ın iki, Merkür ve Venüs'ün hiç uydusu yoktur. En çok Satürn'ün vardır, 200'den çok fazlası biliniyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Monde_von_Planeten_und_Zwergplaneten
+
+2289 Neden mevsimler var?
+~ mevsimler nasıl oluşur | kışın neden soğuk | Dünya'nın eksen eğikliği
+= Çünkü Dünya'nın ekseni yaklaşık 23,4 derece eğiktir. Yazın bizim yarımız güneşe dönük, kışın uzaktır. Güneşe uzaklıkla ilgisi yoktur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahreszeit
+
+2290 En uzun ve en kısa gün ne zaman?
+~ yılın en uzun günü | yılın en kısa günü | gün dönümü
+= En uzunu 21 Haziran civarı, en kısası 21 veya 22 Aralık civarıdır. Sonra günler yine uzar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonnenwende
+
+2291 Gece yarısı güneşi nedir?
+~ gece yarısı güneşi | kutup gecesi | güneş nerede batmaz
+= Kutup dairesinin kuzeyinde yazın güneş bir süre hiç batmaz. Kışın ise kutup gecesi olur, güneş doğmaz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mitternachtssonne
+
+2292 Ekvator nedir?
+~ ekvator | ekvatorun uzunluğu | Dünya'nın çevresi
+= Dünya'yı kuzey ve güney yarım küreye bölen hayali çizgidir. Yaklaşık 40.075 kilometre uzunluğundadır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Äquator
+
+2293 Tarih değiştirme çizgisi nedir?
+~ tarih değiştirme çizgisi | yeni yıla ilk kim girer | yeni gün nerede başlar
+= Pasifik'te bir çizgidir: batıya doğru geçen ertesi güne girer. Bu yüzden yeni yıla ilk Kiribati girer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Datumsgrenze
+
+2294 Bermuda Şeytan Üçgeni nedir?
+~ Bermuda Şeytan Üçgeni | Bermuda'da kaybolan gemiler | Bermuda üçgeni nerede
+= Atlantik'te Florida, Bermuda ve Porto Riko arasında bir bölge. Orada çok gemi kaybolduğu söylenir. Kanıtlanmış değildir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bermudadreieck
+
+2295 Niagara Şelalesi nerede?
+~ Niagara Şelalesi | dünyanın en yüksek şelalesi | Angel Şelalesi
+= ABD ile Kanada sınırında. Dünyanın en yüksek şelalesi Venezuela'daki Angel Şelalesi'dir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Niagarafälle
+
+2296 Büyük Kanyon nerede?
+~ Büyük Kanyon | Büyük Kanyon ne kadar derin | Colorado kanyonu
+= ABD'nin Arizona eyaletinde. Colorado nehri oymuştur, yaklaşık 450 kilometre uzun ve 1.800 metreye kadar derindir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grand_Canyon
+
+2297 Süveyş Kanalı ne işe yarar?
+~ Süveyş Kanalı | Panama Kanalı | Akdeniz ile Kızıldeniz arası kanal
+= Akdeniz ile Kızıldeniz'i bağlar ve gemileri Afrika'yı dolaşmaktan kurtarır. Panama Kanalı Atlantik ile Pasifik'i bağlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sueskanal
+
+2298 Alpler hangi ülkelerde?
+~ Alp ülkeleri | Alplerdeki ülkeler | Alpler kaç ülkede
+= Sekiz ülkede: Fransa, Monako, İtalya, İsviçre, Lihtenştayn, Almanya, Avusturya ve Slovenya.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alpen
+
+2299 Dünyanın en uzun sıradağları hangisi?
+~ en uzun sıradağ | And Dağları uzunluğu | Andlar mı Himalayalar mı
+= Güney Amerika'daki And Dağları, ölçüme göre 7.000 ile 9.000 kilometre. Himalayalar daha kısadır ama en yüksek zirveler oradadır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anden
+
+2300 Amazon ormanı nerede?
+~ Amazon ormanı | en büyük yağmur ormanı | Brezilya yağmur ormanı
+= Güney Amerika'da, büyük kısmı Brezilya'da. Dünya'nın en büyük tropik yağmur ormanıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Amazonas-Regenwald
+
+2301 En büyük mercan resifi hangisi?
+~ Büyük Set Resifi | dünyanın en büyük resifi | mercan hayvan mı
+= Avustralya açığındaki Büyük Set Resifi, 2.300 kilometreden uzun. Mercanlar hayvandır, bitki değil.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Great_Barrier_Reef
+
+2302 Kuzey Kutbu ile Güney Kutbu farkı nedir?
+~ Kuzey Kutbu ve Güney Kutbu | Arktik mi Antarktika mı | Güney Kutbu'na ilk kim gitti
+= Kuzey Kutbu'nda buz denizde yüzer, orası Arktik. Güney Kutbu karada, Antarktika kıtasındadır. İlk Roald Amundsen 14 Aralık 1911'de ulaştı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Südpol
+
+2303 Evrim nedir?
+~ evrim teorisi | insan maymundan mı geldi | doğal seçilim
+= Canlılar birçok nesil boyunca değişir. Çevresine daha iyi uyanın daha çok yavrusu olur. İnsan ve şempanzenin ortak ataları vardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Evolution
+
+2304 Charles Darwin kimdi?
+~ Charles Darwin | evrim teorisinin kurucusu | Türlerin Kökeni
+= İngiliz doğa bilimci, 1809 ile 1882. 1859 tarihli “Türlerin Kökeni” ile evrim teorisini kurdu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charles_Darwin
+
+2305 Mamutların soyu ne zaman tükendi?
+~ mamutların yok oluşu | son mamutlar | mamutlar ne zaman yaşadı
+= Karada yaklaşık 10.000 yıl önce. Küçük bir grup Wrangel Adası'nda yaklaşık 4.000 yıl öncesine kadar yaşadı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wollhaarmammut
+
+2306 Son buzul çağı ne zamandı?
+~ son buzul çağı | buzul çağının sonu | buz devri
+= Son soğuk dönem yaklaşık 11.700 yıl önce bitti. En geniş halinde buz Kuzey Avrupa ve Kuzey Amerika'nın büyük kısmını kaplıyordu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Letzte_Kaltzeit
+
+2307 Galileo Galilei kimdi?
+~ Galileo Galilei | Jüpiter'in uydularını kim buldu | Galileo teleskobu
+= İtalyan bilim insanı, 1564 ile 1642. Teleskopla Jüpiter'in büyük uydularını buldu ve Dünya'nın güneş çevresinde döndüğünü savundu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Galileo_Galilei

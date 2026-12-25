@@ -2289,3 +2289,237 @@
 = Il numero che moltiplicato per sé stesso dà quello di partenza. La radice di 9 è 3, quella di 144 è 12. I quadrati perfetti sono 1, 4, 9, 16, 25, 36, 49, 64, 81, 100.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Quadratwurzel
+
+2269 Che cos'è un atomo?
+~ un atomo | di cosa sono fatti gli atomi | protoni neutroni elettroni
+= Il minuscolo mattone di cui è fatta tutta la materia. Dentro c'è il nucleo di protoni e neutroni, fuori gli elettroni.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atom
+
+2270 Che cos'è una molecola?
+~ una molecola | molecola d'acqua | atomi legati
+= Almeno due atomi legati saldamente. Una molecola d'acqua, per esempio, ha due atomi di idrogeno e uno di ossigeno.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Molekül
+
+2271 Che cos'è la radioattività?
+~ radioattività | tempo di dimezzamento | radiazioni radioattive
+= Alcuni nuclei di atomi sono instabili e decadono emettendo radiazioni. Il tempo di dimezzamento dice quando ne resta la metà. Troppe radiazioni danneggiano il corpo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Radioaktivität
+
+2272 Che cosa sono volt, ampere e watt?
+~ volt ampere watt | quanti volt ha una presa | calcolare i watt
+= I volt sono la tensione, gli ampere la corrente e i watt la potenza: volt per ampere dà watt. In Europa le prese danno 230 volt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Netzspannung
+
+2273 Come funziona una calamita?
+~ una calamita | cosa attira una calamita | poli del magnete
+= Ha due poli: quelli uguali si respingono, quelli diversi si attraggono. Attira soprattutto ferro, nichel e cobalto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
+
+2274 Come funziona una bussola?
+~ una bussola | trovare il nord | orientarsi senza bussola
+= L'ago magnetico segue il campo magnetico della Terra e indica il nord. Senza bussola aiuta il sole: a mezzogiorno nell'emisfero nord è a sud.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kompass
+
+2275 Come funziona il GPS?
+~ il GPS | navigazione satellitare | come fa il telefono a sapere dove sono
+= Il tuo dispositivo riceve segnali da almeno quattro satelliti e dal tempo che impiegano calcola dove sei.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Global_Positioning_System
+
+2276 Perché un aereo vola?
+~ come volano gli aerei | portanza dell'ala | perché un aereo non cade
+= Le ali spingono l'aria verso il basso e così nasce una spinta verso l'alto. I motori danno la velocità necessaria.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flugzeug
+
+2277 Perché una nave galleggia?
+~ come galleggiano le navi | perché una nave d'acciaio non affonda | spinta di Archimede
+= Sposta tanta acqua quanto pesa. Dentro c'è molta aria, quindi nel complesso è più leggera dell'acqua dello stesso volume.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Archimedisches_Prinzip
+
+2278 Come funziona il microonde?
+~ microonde spiegazione | radiazioni del microonde | perché il microonde scalda
+= Le microonde muovono soprattutto le molecole d'acqua del cibo e così lo scaldano. Il cibo non diventa radioattivo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikrowellenherd
+
+2279 Come funziona un frigorifero?
+~ frigorifero spiegazione | perché il frigo è caldo dietro | gas refrigerante
+= Un refrigerante evapora dentro e assorbe calore. Fuori viene compresso e lo cede, per questo dietro è caldo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kühlschrank
+
+2280 Come si ottiene corrente dal sole?
+~ celle solari | come funziona l'energia solare | inverter solare
+= La luce colpisce celle di silicio e muove gli elettroni, così passa corrente. Un inverter la rende adatta alla presa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Photovoltaik
+
+2281 Come funziona una pala eolica?
+~ pala eolica | elettricità dal vento | energia eolica
+= Il vento gira le pale, che muovono un generatore di corrente. Con la tempesta si ferma per protezione.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Windkraftanlage
+
+2282 Come funziona una centrale nucleare?
+~ centrale nucleare | energia nucleare | elettricità da fissione
+= Dividendo i nuclei degli atomi nasce calore, che fa vapore, e il vapore muove una turbina. La Germania ha spento le ultime tre il 15 aprile 2023.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kernenergie_nach_Ländern
+
+2283 Che cosa sono le energie rinnovabili?
+~ energie rinnovabili | esempi di energia verde | fossile o rinnovabile
+= Energia che non finisce: sole, vento, acqua, biomassa e calore della terra. Carbone, petrolio e gas invece un giorno finiranno.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erneuerbare_Energien
+
+2284 Che differenza c'è tra tempo e clima?
+~ tempo e clima | che cos'è il clima | clima spiegazione
+= Il tempo è quello che succede fuori adesso. Il clima è la media su un lungo periodo, di solito almeno 30 anni.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klima
+
+2285 Perché Venere è così calda?
+~ temperatura di Venere | stella del mattino | stella della sera
+= Il suo denso strato di anidride carbonica trattiene il calore, ci sono circa 460 gradi. In cielo la vedi come stella del mattino o della sera.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Venus_(Planet)
+
+2286 Di cosa sono fatti gli anelli di Saturno?
+~ anelli di Saturno | pianeta con anelli | Saturno anelli
+= Soprattutto di ghiaccio d'acqua e roccia, dalla polvere a blocchi grandi come case.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ringe_des_Saturn
+
+2287 Che cos'è una cometa?
+~ una cometa | differenza tra cometa e asteroide | quando torna la cometa di Halley
+= Un blocco di ghiaccio e polvere. Vicino al sole evapora e forma una coda luminosa. Gli asteroidi sono di roccia o metallo. La cometa di Halley torna nel 2061.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Halleyscher_Komet
+
+2288 Quante lune hanno i pianeti?
+~ quante lune ha Marte | pianeta con più lune | lune di Saturno
+= La Terra una, Marte due, Mercurio e Venere nessuna. Saturno ne ha più di tutti, se ne conoscono ben oltre 200.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Monde_von_Planeten_und_Zwergplaneten
+
+2289 Perché ci sono le stagioni?
+~ le stagioni spiegate | perché d'inverno fa freddo | inclinazione della Terra
+= Perché l'asse terrestre è inclinato di circa 23,4 gradi. D'estate la nostra metà è rivolta al sole, d'inverno se ne allontana. Non c'entra la distanza dal sole.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahreszeit
+
+2290 Qual è il giorno più lungo e il più corto?
+~ giorno più lungo dell'anno | giorno più corto dell'anno | solstizio
+= Nell'emisfero nord il più lungo è intorno al 21 giugno, il più corto intorno al 21 o 22 dicembre. Poi le giornate si allungano di nuovo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonnenwende
+
+2291 Che cos'è il sole di mezzanotte?
+~ sole di mezzanotte | notte polare | dove il sole non tramonta
+= A nord del circolo polare d'estate il sole per un po' non tramonta. D'inverno c'è la notte polare e non sorge.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mitternachtssonne
+
+2292 Che cos'è l'equatore?
+~ equatore | lunghezza dell'equatore
+= La linea immaginaria che divide la Terra in metà nord e metà sud. È lunga circa 40.075 chilometri.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Äquator
+
+2293 Che cos'è la linea del cambio di data?
+~ linea del cambio di data | chi festeggia per primo il Capodanno | dove inizia il giorno
+= Una linea nel Pacifico: chi la passa verso ovest arriva al giorno dopo. Per questo il Capodanno si festeggia prima a Kiribati.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Datumsgrenze
+
+2294 Che cos'è il triangolo delle Bermude?
+~ triangolo delle Bermude | navi scomparse Bermude | dov'è il triangolo delle Bermude
+= Zona dell'Atlantico tra Florida, Bermuda e Porto Rico. Si dice che lì spariscano molte navi. Non è provato.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bermudadreieck
+
+2295 Dove sono le cascate del Niagara?
+~ cascate del Niagara | cascata più alta del mondo | Salto Angel
+= Al confine tra USA e Canada. La cascata più alta del mondo è il Salto Ángel in Venezuela.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Niagarafälle
+
+2296 Dov'è il Grand Canyon?
+~ Grand Canyon | profondità del Grand Canyon | canyon del Colorado
+= In Arizona, negli USA. L'ha scavato il fiume Colorado, è lungo circa 450 chilometri e profondo fino a 1.800 metri.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grand_Canyon
+
+2297 A cosa serve il canale di Suez?
+~ canale di Suez | canale di Panama | canale tra Mediterraneo e Mar Rosso
+= Collega Mediterraneo e Mar Rosso e risparmia alle navi il giro dell'Africa. Il canale di Panama collega Atlantico e Pacifico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sueskanal
+
+2298 Quali Paesi sono nelle Alpi?
+~ Paesi alpini | Stati delle Alpi | quanti Paesi hanno le Alpi
+= Otto: Francia, Monaco, Italia, Svizzera, Liechtenstein, Germania, Austria e Slovenia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alpen
+
+2299 Qual è la catena montuosa più lunga del mondo?
+~ catena montuosa più lunga | lunghezza delle Ande | Ande o Himalaya
+= Le Ande in Sud America, da 7.000 a 9.000 chilometri secondo la misura. L'Himalaya è più corto ma ha le cime più alte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anden
+
+2300 Dov'è la foresta amazzonica?
+~ foresta amazzonica | foresta pluviale più grande | Amazzonia in Brasile
+= In Sud America, per la maggior parte in Brasile. È la più grande foresta pluviale tropicale della Terra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Amazonas-Regenwald
+
+2301 Qual è la barriera corallina più grande?
+~ Grande barriera corallina | barriera più grande del mondo | i coralli sono animali
+= La Grande barriera corallina davanti all'Australia, oltre 2.300 chilometri. I coralli sono animali, non piante.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Great_Barrier_Reef
+
+2302 Che differenza c'è tra polo nord e polo sud?
+~ polo nord e polo sud | Artide o Antartide | chi arrivò primo al polo sud
+= Al polo nord il ghiaccio galleggia sul mare, è l'Artide. Il polo sud è sulla terra, il continente Antartide. Roald Amundsen arrivò primo il 14 dicembre 1911.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Südpol
+
+2303 Che cos'è l'evoluzione?
+~ teoria dell'evoluzione | l'uomo discende dalla scimmia | selezione naturale
+= Gli esseri viventi cambiano in molte generazioni. Chi è più adatto all'ambiente ha più discendenti. Uomo e scimpanzé hanno antenati comuni.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Evolution
+
+2304 Chi era Charles Darwin?
+~ Charles Darwin | padre dell'evoluzione | L'origine delle specie
+= Naturalista britannico, dal 1809 al 1882. Con «L'origine delle specie» del 1859 fondò la teoria dell'evoluzione.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charles_Darwin
+
+2305 Quando si sono estinti i mammut?
+~ estinzione dei mammut | ultimi mammut | quando vivevano i mammut
+= Sulla terraferma circa 10.000 anni fa. Un piccolo gruppo visse sull'isola di Wrangel fino a circa 4.000 anni fa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wollhaarmammut
+
+2306 Quando fu l'ultima era glaciale?
+~ ultima era glaciale | fine della glaciazione | era glaciale
+= L'ultimo periodo freddo finì circa 11.700 anni fa. Al massimo, il ghiaccio copriva gran parte del Nord Europa e del Nord America.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Letzte_Kaltzeit
+
+2307 Chi era Galileo Galilei?
+~ Galileo Galilei | chi scoprì le lune di Giove | cannocchiale di Galileo
+= Scienziato italiano, dal 1564 al 1642. Con il cannocchiale trovò le grandi lune di Giove e sostenne che la Terra gira intorno al sole.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Galileo_Galilei
