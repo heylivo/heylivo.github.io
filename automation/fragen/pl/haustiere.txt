@@ -519,3 +519,321 @@
 = Powoli: najpierw osobne pokoje, zamiana kocyków, potem karmienie przez kratkę. Spotkania krótkie, syczenie trzeba przetrwać. Trwa to od dni do tygodni. Każdy potrzebuje własnej kuwety i miski.
 > -
 # Tipp
+
+3043 Kiedy pies ma gorączkę?
+~ gorączka u psa | normalna temperatura psa | mój pies jest gorący
+= Norma to 37,5 do 39 stopni, powyżej 40 mówi się o gorączce. Przy 41 stopniach lub więcej od razu do weterynarza.
+> Zadzwonić do weterynarza | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/fieber-beim-hund-pyrexie
+
+3044 Jak rozpoznać udar cieplny u psa?
+~ udar cieplny psa | pies mocno dyszy w upale | przegrzany pies
+= Mocne dyszenie, chwianie się, wymioty: od razu do cienia, połóż na wilgotnym ręczniku, zwilż łapy i do weterynarza. Nie polewaj go wodą. Od 41 stopni to zagrożenie życia.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hitzschlag-beim-hund
+
+3045 Jak rozpoznać skręt żołądka u psa?
+~ skręt żołądka psa | pies ma twardy brzuch | wzdęty pies
+= Brzuch robi się duży i twardy, pies jest niespokojny i ma odruch wymiotny bez skutku. To nagły wypadek: od razu do kliniki, liczy się każda minuta.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/magendrehung
+
+3046 Co pomaga na pchły u psa?
+~ pchły u psa | środek na pchły dla psa | pchły w domu od psa
+= Weź środek od weterynarza i zabezpiecz wszystkie zwierzęta w domu. Do tego wypierz koce w gorącej wodzie i dokładnie odkurz, bo jaja są w mieszkaniu.
+> Powtórzyć środek na pchły | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/floehe
+
+3047 Mój pies wymiotuje, co robić?
+~ pies wymiotuje | pies zwymiotował | wymioty u psa
+= Raz to często nic groźnego: podaj wodę i obserwuj. Od razu do weterynarza, gdy kilka razy bez skutku ma odruch wymiotny, jest krew albo coś połknął.
+> Zadzwonić do weterynarza | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-erbricht
+
+3048 Dlaczego mój pies ciągle się drapie?
+~ pies się drapie | swędzenie u psa | psa swędzi skóra
+= Często to pchły, roztocza albo alergia na karmę lub pyłki. Obejrzyj sierść, szukając pcheł, i idź do weterynarza, jeśli nie przestaje.
+> Umówić weterynarza | i2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/juckreiz
+
+3049 Jak często suka ma cieczkę?
+~ cieczka u suki | ile trwa cieczka | pierwsza cieczka
+= Zwykle co sześć do dwunastu miesięcy, przez dwa-trzy tygodnie. Małe suki zaczynają często od sześciu miesięcy, duże od około dziesięciu. Wtedy trzymaj ją na smyczy.
+> Zapisać następną cieczkę | m6
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/laeufigkeit-bei-der-huendin
+
+3050 Co robić, gdy pszczoła użądli psa?
+~ pszczoła użądliła psa | osa użądliła psa | spuchnięty pysk psa
+= Wyjmij żądło pęsetą i chłodź. Od razu do weterynarza przy użądleniu w pysk, dużej opuchliźnie, duszności lub osłabieniu.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/bienenstich-beim-hund-was-ist-zu-tun
+
+3051 Dlaczego mój pies je kupy?
+~ pies je kupy | pies zjada odchody | oduczyć psa jedzenia kup
+= To może być nawyk, nuda, stres lub brak składników. Ćwicz „puść” za smakołyk, sprzątaj odchody i niech weterynarz znajdzie przyczynę.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-kot
+
+3052 Dlaczego mój pies je trawę?
+~ pies je trawę | czy trawa szkodzi psu | pies skubie trawę
+= Zwykle to nieszkodliwe. Gdy dochodzi biegunka lub częste wymioty, idź do weterynarza. Nie pozwalaj jeść na opryskanych łąkach ani przy drogach.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-gras
+
+3053 Jak czyścić psu uszy?
+~ czyszczenie uszu psa | płyn do uszu dla psa | brudne uszy psa
+= Przepłucz płynem do uszu od weterynarza i zetrzyj brud miękką ściereczką. Nigdy patyczkami. Jeśli ucho pachnie lub boli, idź do weterynarza.
+> Sprawdzić uszy psa | d14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundeohren-reinigen
+
+3054 Mojemu psu śmierdzi z pyska, co pomaga?
+~ nieświeży oddech psa | mycie zębów psu | kamień nazębny psa
+= Często winny jest osad. Myj zęby szczotką i pastą dla psów. Przy zapaleniu dziąseł lub kamieniu musi pomóc weterynarz.
+> Umyć psu zęby | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/mundgeruch-bei-hunden
+
+3055 Jak podać psu tabletkę?
+~ podać psu tabletkę | pies wypluwa tabletkę | ukryć tabletkę dla psa
+= Ukryj ją w czymś miękkim, na przykład w kawałku pasztetowej lub mokrej karmie. Krusz tylko po uzgodnieniu z weterynarzem, niektóre wtedy słabiej działają.
+> Tabletka dla psa | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-tablette-geben
+
+3056 Mój pies kaszle, co robić?
+~ pies kaszle | kaszel kenelowy | pies kaszle i się krztusi
+= Jeśli trwa dłużej niż dzień, idź do weterynarza i unikaj innych psów, kaszel kenelowy jest zaraźliwy. Przy duszności lub sinym języku od razu do kliniki.
+> Zadzwonić do weterynarza | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/husten-beim-hund
+
+3057 Mój pies kuleje, co robić?
+~ pies kuleje | pies podnosi łapę | pies źle chodzi
+= Najpierw obejrzyj między palcami: szkło, kolce, pęknięcia. Oszczędzaj go i idź do weterynarza, jeśli szybko się nie poprawi. Nigdy nie dawaj leków przeciwbólowych dla ludzi.
+> Zadzwonić do weterynarza | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/lahmheit-beim-hund
+
+3058 Co to jest ciąża urojona u psa?
+~ ciąża urojona suki | urojona ciąża | suka zachowuje się jak matka
+= Suka zachowuje się, jakby miała szczeniaki, trzy do dwunastu tygodni po cieczce. Zajmij ją czymś i schowaj zabawki. Przy twardych sutkach lub dużym cierpieniu do weterynarza.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/scheintraechtigkeit
+
+3059 Jak chronić psie łapy zimą?
+~ psie łapy zimą | sól na łapach psa | kule śniegu na łapach
+= Po każdym spacerze zmyj sól letnią wodą. Przytnij długą sierść przy łapach, wtedy nie zrobią się kule śniegu, i szukaj pęknięć.
+> Zadbać o łapy | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundepflege-im-winter
+
+3060 Czy wykastrować psa?
+~ kastracja psa | sterylizacja suki | czy warto kastrować psa
+= Zależy od rasy, wieku, płci i zachowania, omów to z weterynarzem. Wadą może być nietrzymanie moczu. U samca implant hormonalny pokazuje wcześniej, co by się zmieniło.
+> Umówić weterynarza | i14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-kastrieren-lassen
+
+3061 Czy mój pies potrzebuje ubranka?
+~ ubranko dla psa | mojemu psu jest zimno | pies drży zimą
+= Małe, stare, chore i krótkowłose psy szybciej marzną, im ubranko pomaga. Gdy drży lub podkula ogon, wracajcie szybko do domu.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/ab-wann-frieren-hunde
+
+3062 Jak zmienić karmę psu?
+~ zmiana karmy | nowa karma dla psa | przejście na inną karmę
+= Powoli, co najmniej przez tydzień, lepiej dwa: codziennie domieszaj trochę więcej nowej karmy do starej.
+> Zmienić karmę | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/futterumstellung
+
+3063 Czy pies może jeść ogórka?
+~ ogórek dla psa | pies zjadł ogórka | czy ogórek jest zdrowy dla psa
+= Tak, w kawałkach jako mała przekąska. Jeśli ogórek jest gorzki, nie dawaj, może mu zaszkodzić.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-gurken-essen
+
+3064 Czy pies może jeść ziemniaki?
+~ surowy ziemniak pies | pies zjadł obierki
+= Tak, gotowane, obrane i bez soli. Surowe ziemniaki i obierki mają trującą solaninę i są zakazane.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kartoffeln-essen
+
+3065 Czy pies może jeść truskawki?
+~ truskawki dla psa | pies zjadł truskawki | czy truskawki są zdrowe dla psa
+= Tak, w małych ilościach. Zacznij od jednej i zobacz, czy mu służy, bo za dużo cukru z owoców daje biegunkę.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-erdbeeren-essen
+
+3066 Czy pies może jeść wiśnie i czereśnie?
+~ czereśnie dla psa | pies zjadł pestki | pestka wiśni pies
+= Tylko miąższ bez pestki i ogonka. Pestki zawierają cyjanowodór i mogą zatkać jelita. Jeśli zjadł dużo pestek, zadzwoń do weterynarza.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kirschen-essen
+
+3067 Czy pies może jeść dynię?
+~ dynia dla psa | pies zjadł dynię ozdobną | czy dynia jest zdrowa dla psa
+= Jadalną tak, surową lub gotowaną. Dynie ozdobne są całkowicie zakazane, mają trujące gorzkie substancje.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kuerbis-essen
+
+3068 Czy mój pies może jeść karmę dla kota?
+~ kocia karma dla psa | pies kradnie kocią karmę | pies zjadł jedzenie kota
+= Raz spróbować zwykle nie szkodzi, ale na co dzień nie pasuje do jego potrzeb. Postaw miskę kota wysoko.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/kann-ich-meinem-hund-katzenfutter-geben
+
+3069 Mój kot wymiotuje, co robić?
+~ kot wymiotuje | kot zwymiotował | kot zwraca sierść
+= Czasem zwrócić sierść to normalne. Gdy wymiotuje kilka razy pod rząd, jest krew albo nie je, idź do weterynarza.
+> Zadzwonić do weterynarza | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-erbricht
+
+3070 Mój kot ma biegunkę, co robić?
+~ kot ma biegunkę | luźna kupa kota | kociak z biegunką
+= Postaw dużo świeżej wody i nie dawaj nic nowego. Jeśli trwa ponad 24 godziny lub coś dochodzi, idź do weterynarza, z kociakiem od razu.
+> Zadzwonić do weterynarza | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/durchfall-bei-katzen
+
+3071 Dlaczego mój kot kicha?
+~ kot kicha | koci katar | kotu łzawią oczy
+= Czasem to tylko kurz lub mocny zapach. Gdy kicha często, łzawią mu oczy lub źle je, idź do weterynarza, to może być koci katar.
+> Zadzwonić do weterynarza | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-niest
+
+3072 Jak długo kotka ma ruję?
+~ ruja u kotki | kotka w rui | kotka głośno miauczy
+= Około trzech do dziesięciu dni. Bez krycia często wraca już po dziewięciu dniach. Na stałe pomaga tylko kastracja.
+> Omówić kastrację | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-rollig
+
+3073 Jak często szczepić kota?
+~ szczepienie kota | szczepienia kociaka | kiedy szczepić kota
+= Kociaki szczepi się od ósmego tygodnia, potem w 12. i 16. tygodniu i w 15. miesiącu. Dalej, zależnie od szczepionki, co rok do trzech lat, powie weterynarz.
+> Zaszczepić kota | m12
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzen-impfen-lassen
+
+3074 Co pomaga na kule włosowe u kota?
+~ kule włosowe kota | kot dławi się sierścią
+= Czesz regularnie, daj kocią trawę i niech dużo pije. Gdy je i pije mniej lub boli go brzuch, od razu do weterynarza.
+> Wyczesać kota | d3
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/haarballen
+
+3075 Czy mój kot jest za gruby?
+~ kot z nadwagą | kot na diecie | gruby kot
+= Jeśli nie czujesz żeber i nie widzisz talii, jest za gruby. Odchudzaj powoli z planem od weterynarza, nigdy głodem: to szkodzi wątrobie.
+> Zważyć kota | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-uebergewichtig
+
+3076 Jak długo trwa ciąża kotki?
+~ kotka w ciąży | czy moja kotka jest kotna | ile trwa kocia ciąża
+= Około dziewięciu tygodni. Po 15 do 18 dniach sutki różowieją, po pięciu tygodniach rośnie brzuch. Niech zbada ją weterynarz.
+> Umówić weterynarza | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/die-traechtige-katze
+
+3077 Ile ludzkich lat ma mój kot?
+~ wiek kota w ludzkich latach | kocie lata | przeliczyć wiek kota
+= W wieku dwóch lat ma około 24 ludzkich lat, potem każdy rok liczy się za cztery. Od jedenastu lat kot jest seniorem.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzenalter
+
+3078 Ile ludzkich lat ma mój pies?
+~ wiek psa w ludzkich latach | psie lata | przeliczyć wiek psa
+= Razy siedem to nie całkiem prawda: w wieku roku ma około 14 do 20 ludzkich lat, dziesięciu 60 do 94, zależnie od wielkości. Duże psy starzeją się szybciej.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hundejahre-in-menschenjahren/
+
+3079 Co robić, gdy potrącono kota?
+~ potrącony kot | potrąciłem kota | ranny kot na drodze
+= Zabezpiecz drogę, włóż kota ostrożnie w koc i pudło i jedź do weterynarza. Albo zadzwoń na policję, pomoże. Nigdy po prostu nie odjeżdżaj.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-angefahren
+
+3080 Mój kot nie może się wysikać, co robić?
+~ kot nie sika | kot nie może oddać moczu | kocur bez moczu
+= To nagły wypadek, zwłaszcza u kocurów: gdy nie ma moczu lub prawie nic, od razu do weterynarza, także w nocy. Nie czekaj do jutra.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/flutd-bei-katzen
+
+3081 Dlaczego mój kot ugniata łapkami?
+~ kot ugniata łapkami | ugniatanie u kota | czemu koty ugniatają
+= Jako maluch tak pobudzał mleko. Dziś znaczy to, że czuje się bezpiecznie i dobrze.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milchtritt
+
+3082 Dlaczego kot przynosi mi myszy?
+~ kot przynosi myszy | martwa mysz od kota | kot przynosi ptaki
+= Niesie zdobycz w bezpieczne miejsce, a to twój dom. Nie krzycz, sprzątnij ją w rękawiczkach i baw się z nim codziennie, wtedy często mniej poluje.
+> -
+# Tipp
+
+3083 Jak przewieźć kota do weterynarza?
+~ transporter dla kota | kot nie chce do transportera | przewozić kota
+= Kilka dni wcześniej postaw otwarty transporter z kocem i smakołykami. Najlepszy otwiera się od góry. W aucie przypnij go i przykryj ściereczką.
+> Wystawić transporter | i3
+# Tipp
+
+3084 Jak dobrze czesać psa?
+~ czesanie psa | pielęgnacja sierści psa | kołtuny u psa
+= Z włosem, od końcówek do skóry, i dużo chwal. Długą sierść najlepiej codziennie, krótką raz w tygodniu. Kołtuny rozplątuj palcami, nie szarp.
+> Wyczesać psa | d7
+# Tipp
+
+3085 Czym zająć psa w domu?
+~ zająć psa | pies się nudzi | zabawy z psem w domu
+= Schowaj karmę w domu lub w zwiniętym ręczniku, ćwicz sztuczki albo niech szuka zabawek. Dziesięć minut węszenia naprawdę męczy.
+> Pobawić się z psem | d1
+# Tipp
+
+3086 Czym zająć kota domowego?
+~ zająć kota | kot się nudzi | zabawa z kotem w mieszkaniu
+= Dwa razy dziennie dziesięć minut z wędką, na koniec jedzenie. Pomiędzy pomagają drapak przy oknie, kartony i ukryte smakołyki.
+> Pobawić się z kotem | d1
+# Tipp
+
+3087 Mój pies skacze na ludzi, co robić?
+~ pies skacze na ludzi | oduczyć psa skakania | pies skacze na gości
+= Odwróć się i zwróć na niego uwagę dopiero, gdy wszystkie cztery łapy są na ziemi, wtedy od razu pochwal. Poproś gości o to samo.
+> -
+# Tipp
+
+3088 Jak nauczyć psa przychodzić na wołanie?
+~ nauka przywołania | pies nie przychodzi na zawołanie | nauczyć psa wracać
+= Używaj jednego słowa tylko do tego, ćwicz najpierw w domu i nagradzaj każde przyjście czymś pysznym. Na dworze na długiej lince. Nigdy nie krzycz, gdy przyjdzie.
+> Ćwiczyć przywołanie | d1
+# Tipp
+
+3089 Mój szczeniak mnie gryzie, jak to przerwać?
+~ szczeniak gryzie | szczeniak gryzie ręce | oduczyć szczeniaka gryzienia
+= Od razu przerwij zabawę, uspokój się i daj mu gryzak. Szczeniaki potrzebują dużo snu, przemęczone gryzą więcej.
+> -
+# Tipp
+
+3090 Mój pies boi się burzy, co pomaga?
+~ pies boi się burzy | pies trzęsie się przy grzmotach | uspokoić przestraszonego psa
+= Opuść rolety, włącz muzykę i bądź spokojnie przy nim. Może się schować i szukać twojej bliskości. Przy dużym lęku poproś o pomoc weterynarza.
+> -
+# Tipp
+
+3091 Ile karmy potrzebuje mój pies?
+~ ile karmy dla psa | ilość jedzenia dla psa | porcja dla psa
+= Na opakowaniu jest wartość orientacyjna według wagi i ruchu. Żebra powinno się lekko czuć, ale nie widzieć. Smakołyki też licz.
+> Zważyć psa | m1
+# Tipp
+
+3093 Jak poznać, że kota coś boli?
+~ kota coś boli | oznaki bólu u kota | kot ciągle się chowa
+= Koty prawie tego nie pokazują: chowają się, mniej się myją, nie skaczą lub źle jedzą. Idź wtedy do weterynarza i nigdy nie dawaj leków przeciwbólowych dla ludzi.
+> Zadzwonić do weterynarza | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/schmerzen-bei-katzen
+
+3094 Jaki pies do mnie pasuje?
+~ jaką rasę psa wybrać | pies dla rodziny
+= Liczą się twój czas, ruch i mieszkanie, nie wygląd. Labrador i golden retriever są przyjazne, ale potrzebują dużo ruchu. Zajrzyj też do schroniska.
+> Odwiedzić schronisko | i7
+# Tipp
+
+3095 Jakie psy są dobre dla alergików?
+~ psy dla alergików | pies hipoalergiczny | alergia na sierść jaki pies
+= Pies zupełnie bez alergenów nie istnieje, nawet pudle czasem uczulają. Spędź najpierw kilka razy czas z tym właśnie zwierzęciem i zapytaj lekarza.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hunde-fuer-allergiker/
+
+3096 Jaka jest największa rasa psa?
+~ największy pies | największa rasa psów
+= Do największych należą wilczarz irlandzki i dog niemiecki, około 80 centymetrów w kłębie. Chihuahua to najmniejsza rasa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chihuahua_(Hunderasse)

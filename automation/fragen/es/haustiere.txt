@@ -519,3 +519,321 @@
 = Despacio: primero habitaciones separadas, cambia las mantas, luego dales de comer a través de una rejilla. Encuentros cortos y aguanta los bufidos. Tarda días o semanas. Cada uno necesita su arenero y su plato.
 > -
 # Tipp
+
+3043 ¿Cuándo tiene fiebre un perro?
+~ fiebre en perros | temperatura normal de un perro | mi perro está caliente
+= Lo normal es de 37,5 a 39 grados; por encima de 40 se habla de fiebre. Con 41 grados o más, enseguida al veterinario.
+> Llamar al veterinario | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/fieber-beim-hund-pyrexie
+
+3044 ¿Cómo reconozco un golpe de calor en el perro?
+~ golpe de calor en perros | perro jadea mucho con calor | perro acalorado
+= Jadeo fuerte, tambaleo, vómitos: enseguida a la sombra, sobre un paño húmedo, moja las patas y al veterinario. No le eches agua encima. Desde 41 grados corre peligro de muerte.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hitzschlag-beim-hund
+
+3045 ¿Cómo reconozco una torsión de estómago en el perro?
+~ torsión de estómago perro | perro con la barriga dura | perro hinchado
+= La barriga se pone grande y dura, el perro está inquieto y tiene arcadas sin sacar nada. Es una urgencia: enseguida a la clínica, cada minuto cuenta.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/magendrehung
+
+3046 ¿Qué ayuda contra las pulgas del perro?
+~ pulgas en el perro | antipulgas para perro | pulgas en casa por el perro
+= Pide un antipulgas al veterinario y trata a todos los animales de casa. Además lava las mantas en caliente y aspira a fondo, porque los huevos están en la vivienda.
+> Repetir el antipulgas | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/floehe
+
+3047 Mi perro vomita, ¿qué hago?
+~ perro vomita | mi perro devuelve | vómito del perro
+= Una vez suele ser inofensivo: ofrece agua y observa. Enseguida al veterinario si tiene arcadas varias veces sin sacar nada, hay sangre o se ha tragado algo.
+> Llamar al veterinario | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-erbricht
+
+3048 ¿Por qué se rasca tanto mi perro?
+~ perro se rasca mucho | picor en el perro | mi perro tiene picores
+= Suelen ser pulgas, ácaros o alergia a comida o polen. Busca pulgas en el pelo y ve al veterinario si no para.
+> Pedir cita con el veterinario | i2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/juckreiz
+
+3049 ¿Cada cuánto entra en celo una perra?
+~ celo de la perra | cuánto dura el celo de una perra | primer celo perra
+= Casi siempre cada seis a doce meses, durante dos a tres semanas. Las pequeñas suelen empezar a los seis meses, las grandes hacia los diez. En esos días, con correa.
+> Apuntar el próximo celo | m6
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/laeufigkeit-bei-der-huendin
+
+3050 ¿Qué hago si una abeja picó a mi perro?
+~ abeja picó a mi perro | avispa picó al perro | hocico hinchado del perro
+= Saca el aguijón con pinzas y enfría. Enseguida al veterinario si es en la boca, se hincha mucho, respira mal o está débil.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/bienenstich-beim-hund-was-ist-zu-tun
+
+3051 ¿Por qué mi perro come caca?
+~ perro come caca | perro come heces | evitar que el perro coma caca
+= Puede ser costumbre, aburrimiento, estrés o falta de nutrientes. Practica «suelta» a cambio de un premio, retira las heces y que el veterinario busque la causa.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-kot
+
+3052 ¿Por qué mi perro come hierba?
+~ perro come hierba | es malo que el perro coma hierba | perro come césped
+= Casi siempre es inofensivo. Si además hay diarrea o vómitos frecuentes, ve al veterinario. No le dejes comer en prados fumigados ni al borde de carreteras.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-gras
+
+3053 ¿Cómo limpio las orejas a mi perro?
+~ limpiar orejas al perro | limpiador de oídos para perro | oídos sucios del perro
+= Con limpiador de oídos del veterinario y un paño suave para la suciedad. Nunca bastoncillos. Si la oreja huele o duele, ve al veterinario.
+> Revisar las orejas del perro | d14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundeohren-reinigen
+
+3054 A mi perro le huele la boca, ¿qué ayuda?
+~ mal aliento del perro | cepillar dientes al perro | sarro del perro
+= Suele ser placa. Cepilla los dientes con cepillo y pasta para perros. Si hay encías inflamadas o sarro, tiene que verlo el veterinario.
+> Cepillar los dientes al perro | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/mundgeruch-bei-hunden
+
+3055 ¿Cómo doy una pastilla a mi perro?
+~ dar pastilla al perro | perro escupe la pastilla | esconder la pastilla del perro
+= Escóndela en algo blando, por ejemplo un trozo de paté o comida húmeda. Machácala solo si el veterinario lo permite: algunas pierden efecto.
+> Pastilla para el perro | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-tablette-geben
+
+3056 Mi perro tose, ¿qué hago?
+~ perro tose | tos de las perreras | perro con tos
+= Si dura más de un día, ve al veterinario y evita otros perros: la tos de las perreras se contagia. Si respira mal o tiene la lengua azul, enseguida a la clínica.
+> Llamar al veterinario | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/husten-beim-hund
+
+3057 Mi perro cojea, ¿qué hago?
+~ perro cojea | perro levanta la pata | perro anda mal
+= Mira primero entre los dedos si hay cristales, espinas o grietas. Que descanse y ve al veterinario si no mejora pronto. Nunca le des calmantes para personas.
+> Llamar al veterinario | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/lahmheit-beim-hund
+
+3058 ¿Qué es el embarazo psicológico en la perra?
+~ embarazo psicológico perra | pseudogestación | perra actúa como si tuviera cachorros
+= La perra actúa como si tuviera cachorros, de tres a doce semanas tras el celo. Distráela y guarda los juguetes. Con mamas duras o si sufre mucho, al veterinario.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/scheintraechtigkeit
+
+3059 ¿Cómo protejo las patas del perro en invierno?
+~ patas del perro en invierno | sal en las patas del perro | nieve en las patas del perro
+= Lava la sal con agua tibia después de cada paseo. Recorta el pelo largo de las patas para que no se formen bolas de nieve y mira si hay grietas.
+> Cuidar las patas | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundepflege-im-winter
+
+3060 ¿Debo castrar a mi perro?
+~ castrar al perro | esterilizar a la perra | ventajas de castrar un perro
+= Depende de raza, edad, sexo y conducta; háblalo con el veterinario. Una desventaja puede ser la incontinencia. En machos, un chip hormonal muestra antes qué cambiaría.
+> Pedir cita con el veterinario | i14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-kastrieren-lassen
+
+3061 ¿Necesita mi perro un abrigo?
+~ abrigo para perro | mi perro pasa frío | perro tiembla en invierno
+= Los pequeños, viejos, enfermos y de pelo corto se enfrían antes, a ellos les ayuda. Si tiembla o mete el rabo, volved rápido a casa.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/ab-wann-frieren-hunde
+
+3062 ¿Cómo cambio el pienso de mi perro?
+~ cambiar el pienso | nueva comida para el perro | cambio de alimentación perro
+= Despacio, al menos en una semana, mejor en dos: mezcla cada día un poco más del nuevo con el viejo.
+> Cambiar el pienso | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/futterumstellung
+
+3063 ¿Pueden los perros comer pepino?
+~ pepino para perros | perro comió pepino | es bueno el pepino para el perro
+= Sí, a trozos y como pequeño premio. Si el pepino amarga, no se lo des, le puede sentar mal.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-gurken-essen
+
+3064 ¿Pueden los perros comer patatas?
+~ patatas para perros | patata cruda perro | perro comió piel de patata
+= Sí, cocidas, peladas y sin sal. Las crudas y las pieles tienen solanina, que es tóxica: prohibidas.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kartoffeln-essen
+
+3065 ¿Pueden los perros comer fresas?
+~ fresas para perros | perro comió fresas | son buenas las fresas para el perro
+= Sí, en poca cantidad. Empieza con una y mira si le sienta bien, porque demasiado azúcar de fruta da diarrea.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-erdbeeren-essen
+
+3066 ¿Pueden los perros comer cerezas?
+~ cerezas para perros | perro comió huesos de cereza | hueso de cereza perro
+= Solo la pulpa, sin hueso ni rabillo. Los huesos contienen cianuro y pueden atascar el intestino. Si ha comido muchos, llama al veterinario.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kirschen-essen
+
+3067 ¿Pueden los perros comer calabaza?
+~ calabaza para perros | perro comió calabaza de adorno | es buena la calabaza para el perro
+= La comestible sí, cruda o cocida. Las de adorno están prohibidas, tienen sustancias amargas tóxicas.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kuerbis-essen
+
+3068 ¿Puede mi perro comer comida de gato?
+~ comida de gato para perros | perro roba comida del gato | perro comió pienso de gato
+= Probarla una vez no suele hacer daño, pero a diario no cubre lo que necesita. Pon el plato del gato en alto.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/kann-ich-meinem-hund-katzenfutter-geben
+
+3069 Mi gato vomita, ¿qué hago?
+~ gato vomita | gato devuelve | gato echa pelo
+= Echar pelo de vez en cuando es normal. Si vomita varias veces seguidas, hay sangre o no come, ve al veterinario.
+> Llamar al veterinario | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-erbricht
+
+3070 Mi gato tiene diarrea, ¿qué hago?
+~ gato con diarrea | heces blandas del gato | gatito con diarrea
+= Mucha agua fresca y nada nuevo de comer. Si dura más de 24 horas o aparece algo más, ve al veterinario; con gatitos, enseguida.
+> Llamar al veterinario | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/durchfall-bei-katzen
+
+3071 ¿Por qué estornuda mi gato?
+~ gato estornuda | gripe felina | gato con ojos llorosos
+= De vez en cuando es solo polvo o un olor fuerte. Si estornuda mucho, le lloran los ojos o come mal, ve al veterinario: puede ser gripe felina.
+> Llamar al veterinario | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-niest
+
+3072 ¿Cuánto dura el celo de una gata?
+~ celo de la gata | gata maúlla por el celo
+= De tres a diez días. Si no se aparea, suele volver a los nueve días. De forma duradera solo ayuda la castración.
+> Hablar de la castración | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-rollig
+
+3073 ¿Cada cuánto se vacuna a un gato?
+~ vacunar al gato | vacunas del gato | cuándo vacunar a un gatito
+= Los gatitos se vacunan desde la octava semana, otra vez con 12 y 16 semanas y a los 15 meses. Después, según la vacuna, cada año o hasta cada tres; lo dice el veterinario.
+> Vacunar al gato | m12
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzen-impfen-lassen
+
+3074 ¿Qué ayuda contra las bolas de pelo del gato?
+~ bolas de pelo gato | gato atragantado con pelo | hierba para gatos
+= Cepíllalo con regularidad, ofrécele hierba para gatos y que beba mucho. Si come y bebe menos o le duele la barriga, enseguida al veterinario.
+> Cepillar al gato | d3
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/haarballen
+
+3075 ¿Está gordo mi gato?
+~ gato con sobrepeso | poner a dieta al gato | gato obeso
+= Si no notas las costillas ni ves cintura, está gordo. Que adelgace despacio y con un plan del veterinario, nunca pasando hambre: daña el hígado.
+> Pesar al gato | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-uebergewichtig
+
+3076 ¿Cuánto dura el embarazo de una gata?
+~ gata embarazada | está preñada mi gata | gestación de la gata
+= Unas nueve semanas. A los 15 a 18 días las mamas se ponen rosas y a las cinco semanas crece la barriga. Que la revise el veterinario.
+> Pedir cita con el veterinario | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/die-traechtige-katze
+
+3077 ¿Qué edad tiene mi gato en años humanos?
+~ edad del gato en años humanos | años de gato | calcular edad del gato
+= Con dos años tiene unos 24 años humanos, después cada año cuenta como cuatro. Desde los once se considera mayor.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzenalter
+
+3078 ¿Qué edad tiene mi perro en años humanos?
+~ edad del perro en años humanos | años de perro | calcular edad del perro
+= Por siete no es exacto: con un año tiene unos 14 a 20 años humanos, con diez, de 60 a 94 según el tamaño. Los grandes envejecen antes.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hundejahre-in-menschenjahren/
+
+3079 ¿Qué hago si han atropellado a un gato?
+~ gato atropellado | he atropellado a un gato | gato herido en la carretera
+= Asegura la vía, pon al gato con cuidado en una manta y una caja y llévalo al veterinario. O llama a la policía, te ayudará. Nunca te vayas sin más.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-angefahren
+
+3080 Mi gato no puede orinar, ¿qué hago?
+~ gato no hace pis | gato macho sin orina
+= Es una urgencia, sobre todo en machos: si sale poca o ninguna orina, enseguida al veterinario, también de noche. No esperes a mañana.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/flutd-bei-katzen
+
+3081 ¿Por qué mi gato amasa con las patas?
+~ gato amasa | gato aprieta con las patas | por qué amasan los gatos
+= De bebé hacía salir así la leche. Hoy significa que se siente seguro y a gusto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milchtritt
+
+3082 ¿Por qué mi gato me trae ratones?
+~ gato trae ratones | ratón muerto del gato | gato trae pájaros a casa
+= Lleva su presa a un lugar seguro, y ese es tu casa. No lo regañes, retírala con guantes y juega cada día con él: así suele cazar menos.
+> -
+# Tipp
+
+3083 ¿Cómo llevo un gato al veterinario?
+~ transportín para gato | gato no entra en el transportín | transportar un gato
+= Deja el transportín abierto días antes con manta y premios. Lo mejor es que se abra por arriba. En el coche, sujétalo y tápalo con un paño.
+> Sacar el transportín | i3
+# Tipp
+
+3084 ¿Cómo cepillo bien a mi perro?
+~ cuidado del pelo del perro | nudos en el pelo del perro
+= En el sentido del pelo, de las puntas a la raíz, y con muchos elogios. Pelo largo, a diario; corto, una vez por semana. Los nudos, con los dedos, sin tirones.
+> Cepillar al perro | d7
+# Tipp
+
+3085 ¿Cómo entretengo a mi perro en casa?
+~ entretener al perro | perro aburrido | juegos para perro en casa
+= Esconde comida por casa o en una toalla enrollada, practicad trucos o que busque juguetes. Diez minutos de olfato cansan de verdad.
+> Jugar con el perro | d1
+# Tipp
+
+3086 ¿Cómo entretengo a un gato de piso?
+~ entretener al gato | gato aburrido | jugar con gato de interior
+= Dos veces al día diez minutos con una caña y al final comida. Entre medias ayudan un rascador en la ventana, cajas y premios escondidos.
+> Jugar con el gato | d1
+# Tipp
+
+3087 Mi perro salta a la gente, ¿qué hago?
+~ perro salta a la gente | que el perro no salte encima | perro salta a las visitas
+= Date la vuelta y hazle caso solo cuando tenga las cuatro patas en el suelo; entonces elógialo. Pide a las visitas que hagan lo mismo.
+> -
+# Tipp
+
+3088 ¿Cómo aprende mi perro a venir cuando lo llamo?
+~ enseñar la llamada | perro no viene cuando lo llamo | que mi perro acuda
+= Usa una palabra solo para eso, practica primero en casa y premia cada vez con algo muy bueno. Fuera, con correa larga. Nunca lo regañes al venir.
+> Practicar la llamada | d1
+# Tipp
+
+3089 Mi cachorro me muerde, ¿cómo lo paro?
+~ cachorro muerde | cachorro muerde las manos | que el cachorro no muerda
+= Deja de jugar enseguida, quédate tranquilo y dale un mordedor. Los cachorros necesitan dormir mucho; cansados muerden más.
+> -
+# Tipp
+
+3090 Mi perro tiene miedo a las tormentas, ¿qué ayuda?
+~ perro miedo a los truenos | perro tiembla con la tormenta | calmar a un perro asustado
+= Baja las persianas, pon música y quédate tranquilo a su lado. Puede esconderse y buscarte. Si el miedo es fuerte, pide ayuda al veterinario.
+> -
+# Tipp
+
+3091 ¿Cuánta comida necesita mi perro?
+~ cantidad de pienso | cuánto dar de comer al perro | ración del perro
+= En el paquete hay un valor orientativo según peso y ejercicio. Las costillas se deben notar un poco, pero no ver. Los premios también cuentan.
+> Pesar al perro | m1
+# Tipp
+
+3093 ¿Cómo sé si mi gato tiene dolor?
+~ gato con dolor | señales de dolor en gatos | gato se esconde todo el día
+= Los gatos casi no lo muestran: se esconden, se limpian menos, no saltan o comen mal. Entonces ve al veterinario y nunca le des calmantes para personas.
+> Llamar al veterinario | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/schmerzen-bei-katzen
+
+3094 ¿Qué perro me conviene?
+~ qué raza de perro elegir | perro para familia
+= Cuentan tu tiempo, el ejercicio y la vivienda, no el aspecto. Labrador y golden retriever son amables pero necesitan mucho movimiento. Mira también en la protectora.
+> Visitar la protectora | i7
+# Tipp
+
+3095 ¿Qué perros van bien para alérgicos?
+~ perros para alérgicos | perro hipoalergénico | alergia al pelo de perro qué raza
+= No existe un perro sin alérgenos, incluso los caniches dan a veces problemas. Pasa antes varios ratos con ese mismo animal y pregunta a tu médico.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hunde-fuer-allergiker/
+
+3096 ¿Cuál es la raza de perro más grande?
+~ perro más grande | raza de perro más grande
+= Entre los más grandes están el lobero irlandés y el gran danés, con unos 80 centímetros de alzada. El chihuahua es la raza más pequeña.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chihuahua_(Hunderasse)

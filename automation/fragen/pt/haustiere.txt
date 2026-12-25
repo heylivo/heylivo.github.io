@@ -519,3 +519,321 @@
 = Devagar: primeiro divisões separadas, troque as mantas, depois dê-lhes de comer através de uma grade. Encontros curtos e aguente os bufos. Demora dias ou semanas. Cada um precisa da sua caixa e do seu prato.
 > -
 # Tipp
+
+3043 Quando tem febre um cão?
+~ febre no cão | temperatura normal do cão | o meu cão está quente
+= O normal são 37,5 a 39 graus, acima de 40 fala-se de febre. Com 41 graus ou mais, logo ao veterinário.
+> Ligar ao veterinário | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/fieber-beim-hund-pyrexie
+
+3044 Como reconheço um golpe de calor no cão?
+~ golpe de calor cão | cão ofega muito com calor | cão sobreaquecido
+= Ofegar forte, cambalear, vomitar: logo para a sombra, em cima de um pano húmido, molhe as patas e vá ao veterinário. Não lhe deite água por cima. A partir de 41 graus corre risco de vida.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hitzschlag-beim-hund
+
+3045 Como reconheço uma torção de estômago no cão?
+~ torção de estômago cão | barriga do cão dura | cão inchado
+= A barriga fica grande e dura, o cão está inquieto e tenta vomitar sem sair nada. É uma emergência: logo para a clínica, cada minuto conta.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/magendrehung
+
+3046 O que ajuda contra pulgas no cão?
+~ pulgas no cão | antipulgas cão | pulgas em casa por causa do cão
+= Peça um antipulgas ao veterinário e trate todos os animais da casa. Lave também as mantas a quente e aspire a fundo, porque os ovos estão em casa.
+> Repetir o antipulgas | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/floehe
+
+3047 O meu cão vomita, o que faço?
+~ cão vomita | o meu cão vomitou | vómito do cão
+= Uma vez costuma ser inofensivo: dê água e observe. Logo ao veterinário se tentar vomitar várias vezes sem sair nada, houver sangue ou tiver engolido algo.
+> Ligar ao veterinário | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-erbricht
+
+3048 Porque se coça tanto o meu cão?
+~ cão coça-se muito | comichão no cão | o meu cão tem comichão
+= Muitas vezes são pulgas, ácaros ou alergia a comida ou pólen. Procure pulgas no pelo e vá ao veterinário se não parar.
+> Marcar o veterinário | i2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/juckreiz
+
+3049 De quanto em quanto tempo tem cio uma cadela?
+~ cio da cadela | quanto dura o cio da cadela | primeiro cio
+= Quase sempre de seis em seis a doze em doze meses, durante duas a três semanas. As pequenas começam muitas vezes aos seis meses, as grandes por volta dos dez. Nessa altura, use trela.
+> Anotar o próximo cio | m6
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/laeufigkeit-bei-der-huendin
+
+3050 O que faço se uma abelha picou o meu cão?
+~ abelha picou o cão | vespa picou o cão | focinho do cão inchado
+= Tire o ferrão com uma pinça e arrefeça. Logo ao veterinário se a picada for na boca, inchar muito, respirar mal ou estiver fraco.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/bienenstich-beim-hund-was-ist-zu-tun
+
+3051 Porque come o meu cão fezes?
+~ cão come fezes | cão come cocó | coprofagia
+= Pode ser hábito, tédio, stress ou falta de nutrientes. Treine «larga» em troca de um biscoito, apanhe as fezes e peça ao veterinário para ver a causa.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-kot
+
+3052 Porque come o meu cão erva?
+~ cão come erva | a erva faz mal ao cão | cão come relva
+= Quase sempre é inofensivo. Se houver diarreia ou vómitos frequentes, vá ao veterinário. Não o deixe comer em prados pulverizados nem à beira da estrada.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-gras
+
+3053 Como limpo as orelhas ao meu cão?
+~ limpar orelhas ao cão | líquido para ouvidos de cão | orelhas sujas do cão
+= Com líquido próprio do veterinário, depois limpe a sujidade com um pano macio. Nunca cotonetes. Se a orelha cheirar mal ou doer, vá ao veterinário.
+> Ver as orelhas do cão | d14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundeohren-reinigen
+
+3054 O meu cão tem mau hálito, o que ajuda?
+~ mau hálito do cão | lavar os dentes ao cão | tártaro do cão
+= Muitas vezes é placa. Escove os dentes com escova e pasta para cães. Com gengivas inflamadas ou tártaro, tem de ser o veterinário.
+> Lavar os dentes ao cão | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/mundgeruch-bei-hunden
+
+3055 Como dou um comprimido ao meu cão?
+~ dar comprimido ao cão | cão cospe o comprimido | esconder o comprimido do cão
+= Esconda-o em algo mole, por exemplo um pedaço de paté ou comida húmida. Só o esmague se o veterinário deixar, alguns perdem o efeito.
+> Comprimido para o cão | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-tablette-geben
+
+3056 O meu cão tosse, o que faço?
+~ cão com tosse | tosse do canil | cão tosse e engasga-se
+= Se durar mais de um dia, vá ao veterinário e afaste-o de outros cães, a tosse do canil pega-se. Se respirar mal ou tiver a língua azul, logo para a clínica.
+> Ligar ao veterinário | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/husten-beim-hund
+
+3057 O meu cão coxeia, o que faço?
+~ cão coxeia | cão levanta a pata | cão anda mal
+= Veja primeiro entre os dedos se há vidros, espinhos ou fendas. Deixe-o descansar e vá ao veterinário se não melhorar depressa. Nunca dê analgésicos de pessoas.
+> Ligar ao veterinário | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/lahmheit-beim-hund
+
+3058 O que é a gravidez psicológica na cadela?
+~ gravidez psicológica cadela | falsa gestação | cadela age como se tivesse crias
+= A cadela age como se tivesse crias, três a doze semanas depois do cio. Distraia-a e guarde os brinquedos. Com mamas duras ou muito sofrimento, ao veterinário.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/scheintraechtigkeit
+
+3059 Como protejo as patas do cão no inverno?
+~ patas do cão no inverno | sal nas patas do cão | bolas de neve nas patas
+= Lave o sal com água morna depois de cada passeio. Corte o pelo comprido das patas, assim não se formam bolas de neve, e veja se há fendas.
+> Cuidar das patas | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundepflege-im-winter
+
+3060 Devo castrar o meu cão?
+~ castrar o cão | esterilizar a cadela | vale a pena castrar o cão
+= Depende da raça, idade, sexo e comportamento, fale com o veterinário. Uma desvantagem pode ser a incontinência. No macho, um implante hormonal mostra antes o que mudaria.
+> Marcar o veterinário | i14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-kastrieren-lassen
+
+3061 O meu cão precisa de casaco?
+~ casaco para cão | o meu cão tem frio | cão treme no inverno
+= Cães pequenos, velhos, doentes e de pelo curto têm frio mais depressa, a eles ajuda. Se tremer ou meter o rabo entre as pernas, voltem depressa para casa.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/ab-wann-frieren-hunde
+
+3062 Como mudo a ração do meu cão?
+~ mudar a ração | nova comida para o cão | troca de ração
+= Devagar, em pelo menos uma semana, melhor duas: misture todos os dias um pouco mais da nova na antiga.
+> Mudar a ração | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/futterumstellung
+
+3063 Os cães podem comer pepino?
+~ pepino para cães | cão comeu pepino | o pepino faz bem ao cão
+= Sim, aos pedaços como pequeno petisco. Se o pepino for amargo, não dê, pode fazer-lhe mal.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-gurken-essen
+
+3064 Os cães podem comer batata?
+~ batata para cães | batata crua cão | cão comeu cascas de batata
+= Sim, cozida, descascada e sem sal. A batata crua e as cascas têm solanina, que é venenosa: proibidas.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kartoffeln-essen
+
+3065 Os cães podem comer morangos?
+~ morangos para cães | cão comeu morangos | os morangos fazem bem ao cão
+= Sim, em pequenas quantidades. Comece com um e veja se lhe cai bem, porque demasiado açúcar da fruta dá diarreia.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-erdbeeren-essen
+
+3066 Os cães podem comer cerejas?
+~ cerejas para cães | cão comeu caroços | caroço de cereja cão
+= Só a polpa, sem caroço nem pé. Os caroços têm cianeto e podem entupir o intestino. Se comeu muitos, ligue ao veterinário.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kirschen-essen
+
+3067 Os cães podem comer abóbora?
+~ abóbora para cães | cão comeu abóbora decorativa | a abóbora faz bem ao cão
+= A de comer sim, crua ou cozida. As decorativas são proibidas, têm substâncias amargas venenosas.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kuerbis-essen
+
+3068 O meu cão pode comer comida de gato?
+~ comida de gato para cães | cão rouba comida do gato | cão comeu ração do gato
+= Provar uma vez não costuma fazer mal, mas todos os dias não serve para ele. Ponha a taça do gato em cima.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/kann-ich-meinem-hund-katzenfutter-geben
+
+3069 O meu gato vomita, o que faço?
+~ gato vomita | o meu gato vomitou | gato deita pelo
+= Deitar pelo de vez em quando é normal. Se vomitar várias vezes seguidas, houver sangue ou não comer, vá ao veterinário.
+> Ligar ao veterinário | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-erbricht
+
+3070 O meu gato tem diarreia, o que faço?
+~ gato com diarreia | fezes moles do gato | gatinho com diarreia
+= Muita água fresca e nada de novo para comer. Se durar mais de 24 horas ou aparecer mais alguma coisa, vá ao veterinário; com gatinhos, logo.
+> Ligar ao veterinário | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/durchfall-bei-katzen
+
+3071 Porque espirra o meu gato?
+~ gato espirra | coriza do gato | gato com olhos a chorar
+= De vez em quando é só pó ou um cheiro forte. Se espirrar muito, chorarem os olhos ou comer mal, vá ao veterinário, pode ser coriza.
+> Ligar ao veterinário | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-niest
+
+3072 Quanto dura o cio de uma gata?
+~ cio da gata | gata mia com cio
+= Cerca de três a dez dias. Sem acasalar, volta muitas vezes ao fim de nove dias. Só a esterilização ajuda de vez.
+> Falar da esterilização | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-rollig
+
+3073 De quanto em quanto tempo se vacina um gato?
+~ vacinar o gato | vacinas do gato | quando vacinar um gatinho
+= Os gatinhos são vacinados a partir da oitava semana, depois às 12 e 16 semanas e aos 15 meses. A seguir, conforme a vacina, todos os anos até de três em três; diz o veterinário.
+> Vacinar o gato | m12
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzen-impfen-lassen
+
+3074 O que ajuda contra bolas de pelo no gato?
+~ bolas de pelo gato | gato engasgado com pelo | erva para gatos
+= Escove-o com regularidade, dê erva para gatos e faça-o beber muito. Se comer e beber menos ou lhe doer a barriga, logo ao veterinário.
+> Escovar o gato | d3
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/haarballen
+
+3075 O meu gato está gordo demais?
+~ gato com excesso de peso | pôr o gato de dieta | gato obeso
+= Se não sente as costelas nem vê cintura, está. Faça-o emagrecer devagar com um plano do veterinário, nunca com fome: estraga o fígado.
+> Pesar o gato | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-uebergewichtig
+
+3076 Quanto dura a gravidez de uma gata?
+~ gata grávida | a minha gata está prenha | gestação da gata
+= Cerca de nove semanas. Ao fim de 15 a 18 dias as mamas ficam rosadas, ao fim de cinco semanas cresce a barriga. Leve-a ao veterinário.
+> Marcar o veterinário | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/die-traechtige-katze
+
+3077 Que idade tem o meu gato em anos humanos?
+~ idade do gato em anos humanos | anos de gato | calcular a idade do gato
+= Com dois anos tem cerca de 24 anos humanos, depois cada ano conta como quatro. A partir dos onze, um gato é sénior.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzenalter
+
+3078 Que idade tem o meu cão em anos humanos?
+~ idade do cão em anos humanos | anos de cão | calcular a idade do cão
+= Vezes sete não é exato: com um ano tem cerca de 14 a 20 anos humanos, com dez, 60 a 94 conforme o tamanho. Os grandes envelhecem mais depressa.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hundejahre-in-menschenjahren/
+
+3079 O que faço se um gato foi atropelado?
+~ gato atropelado | atropelei um gato | gato ferido na estrada
+= Proteja a estrada, ponha o gato com cuidado numa manta e numa caixa e leve-o ao veterinário. Ou ligue à polícia, que ajuda. Nunca se vá simplesmente embora.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-angefahren
+
+3080 O meu gato não consegue urinar, o que faço?
+~ gato não faz chichi | gato macho sem urina
+= É uma emergência, sobretudo nos machos: se sair pouca ou nenhuma urina, logo ao veterinário, mesmo de noite. Não espere por amanhã.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/flutd-bei-katzen
+
+3081 Porque amassa o meu gato com as patas?
+~ gato amassa pãozinho | gato aperta com as patas | porque amassam os gatos
+= Em bebé fazia assim sair o leite. Hoje quer dizer que se sente seguro e bem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milchtritt
+
+3082 Porque me traz o meu gato ratos?
+~ gato traz ratos | rato morto do gato | gato traz pássaros para casa
+= Traz a presa para um lugar seguro, e esse é a sua casa. Não ralhe, tire-a com luvas e brinque com ele todos os dias, assim costuma caçar menos.
+> -
+# Tipp
+
+3083 Como levo um gato ao veterinário?
+~ transportadora para gato | gato não entra na transportadora | transportar um gato
+= Deixe a transportadora aberta dias antes, com manta e biscoitos. A melhor abre por cima. No carro prenda-a e cubra-a com um pano.
+> Pôr a transportadora à vista | i3
+# Tipp
+
+3084 Como escovo bem o meu cão?
+~ cuidar do pelo do cão | nós no pelo do cão
+= No sentido do pelo, das pontas para a raiz, e com muitos elogios. Pelo comprido todos os dias, curto uma vez por semana. Desfaça os nós com os dedos, sem puxar.
+> Escovar o cão | d7
+# Tipp
+
+3085 Como entretenho o meu cão em casa?
+~ entreter o cão | cão aborrecido | jogos para cães em casa
+= Esconda comida pela casa ou numa toalha enrolada, treine truques ou faça-o procurar brinquedos. Dez minutos de faro cansam a sério.
+> Brincar com o cão | d1
+# Tipp
+
+3086 Como entretenho um gato de apartamento?
+~ entreter o gato | gato aborrecido | brincar com gato de casa
+= Duas vezes por dia dez minutos com uma cana, no fim comida. Pelo meio ajudam um arranhador à janela, caixas e biscoitos escondidos.
+> Brincar com o gato | d1
+# Tipp
+
+3087 O meu cão salta para as pessoas, o que faço?
+~ cão salta para as pessoas | impedir o cão de saltar | cão salta às visitas
+= Vire-se e só lhe ligue quando tiver as quatro patas no chão, então elogie logo. Peça às visitas que façam o mesmo.
+> -
+# Tipp
+
+3088 Como ensino o meu cão a vir quando chamo?
+~ ensinar o cão a vir | cão não vem quando chamo | treino de chamada
+= Use uma palavra só para isto, treine primeiro em casa e premeie cada vez com algo muito bom. Lá fora com trela comprida. Nunca ralhe quando ele vem.
+> Treinar a chamada | d1
+# Tipp
+
+3089 O meu cachorro morde-me, como paro isso?
+~ cachorro morde | cachorro morde as mãos | ensinar o cachorro a não morder
+= Pare logo de brincar, fique calmo e dê-lhe um brinquedo de roer. Os cachorros precisam de dormir muito, cansados mordem mais.
+> -
+# Tipp
+
+3090 O meu cão tem medo de trovoada, o que ajuda?
+~ cão com medo de trovoada | cão treme com trovões | acalmar um cão assustado
+= Baixe os estores, ponha música e fique calmo ao pé dele. Pode esconder-se e procurar a sua companhia. Com muito medo, peça ajuda ao veterinário.
+> -
+# Tipp
+
+3091 De quanta comida precisa o meu cão?
+~ quanta ração dar | quantidade de comida para cão | dose do cão
+= Na embalagem há um valor de referência por peso e exercício. As costelas devem sentir-se um pouco, mas não ver-se. Os biscoitos também contam.
+> Pesar o cão | m1
+# Tipp
+
+3093 Como sei se o meu gato tem dores?
+~ gato com dores | sinais de dor no gato | gato esconde-se sempre
+= Os gatos quase não mostram: escondem-se, lavam-se menos, não saltam ou comem mal. Vá então ao veterinário e nunca dê analgésicos de pessoas.
+> Ligar ao veterinário | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/schmerzen-bei-katzen
+
+3094 Que cão combina comigo?
+~ que raça de cão escolher | cão para a família
+= Contam o seu tempo, o exercício e a casa, não o aspeto. Labrador e golden retriever são simpáticos, mas precisam de muito exercício. Veja também no canil.
+> Visitar o canil | i7
+# Tipp
+
+3095 Que cães são bons para quem tem alergia?
+~ cães para alérgicos | cão hipoalergénico | alergia ao pelo que cão
+= Um cão sem alergénios não existe, até os caniches às vezes dão queixas. Passe primeiro algum tempo com esse animal, várias vezes, e pergunte ao médico.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hunde-fuer-allergiker/
+
+3096 Qual é a maior raça de cão?
+~ maior cão | maior raça de cães
+= Entre os maiores estão o lébrel irlandês e o dogue alemão, com cerca de 80 centímetros de altura ao ombro. O chihuahua é a raça mais pequena.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chihuahua_(Hunderasse)

@@ -519,3 +519,321 @@
 = Lentement : d’abord des pièces séparées, échangez les couvertures, puis nourrissez-les à travers une grille. Des rencontres courtes, et supportez qu’ils crachent. Cela prend des jours ou des semaines. Chacun sa litière et sa gamelle.
 > -
 # Tipp
+
+3043 Quand un chien a-t-il de la fièvre ?
+~ fièvre du chien | température normale d'un chien | mon chien est chaud
+= La normale va de 37,5 à 39 degrés, au-delà de 40 on parle de fièvre. À 41 degrés ou plus, tout de suite chez le vétérinaire.
+> Appeler le vétérinaire | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/fieber-beim-hund-pyrexie
+
+3044 Comment reconnaître un coup de chaleur chez le chien ?
+~ coup de chaleur chien | chien halète beaucoup | chien qui a trop chaud
+= Fort halètement, il titube, vomit : tout de suite à l'ombre, sur un linge humide, mouillez les pattes et allez chez le vétérinaire. Ne versez pas d'eau sur lui. Dès 41 degrés, sa vie est en danger.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hitzschlag-beim-hund
+
+3045 Comment reconnaître une torsion de l'estomac chez le chien ?
+~ torsion de l'estomac chien | ventre du chien dur | chien gonflé
+= Le ventre devient gros et dur, le chien est agité et a des haut-le-cœur sans rien sortir. C'est une urgence : tout de suite à la clinique, chaque minute compte.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/magendrehung
+
+3046 Que faire contre les puces du chien ?
+~ puces du chien | antipuces chien | puces dans la maison
+= Prenez un antipuces chez le vétérinaire et traitez tous les animaux du foyer. Lavez aussi les couvertures à chaud et aspirez à fond, car les œufs sont dans le logement.
+> Renouveler l'antipuces | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/floehe
+
+3047 Mon chien vomit, que faire ?
+~ chien vomit | mon chien a vomi | vomissement du chien
+= Une fois, c'est souvent sans gravité : proposez de l'eau et observez. Tout de suite chez le vétérinaire s'il a plusieurs haut-le-cœur sans rien, s'il y a du sang ou s'il a avalé un objet.
+> Appeler le vétérinaire | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-erbricht
+
+3048 Pourquoi mon chien se gratte-t-il tout le temps ?
+~ chien se gratte | démangeaisons du chien | mon chien a des démangeaisons
+= Souvent des puces, des acariens ou une allergie à la nourriture ou au pollen. Cherchez des puces dans le poil et consultez le vétérinaire si cela continue.
+> Prendre rendez-vous chez le vétérinaire | i2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/juckreiz
+
+3049 Tous les combien une chienne a-t-elle ses chaleurs ?
+~ chaleurs de la chienne | durée des chaleurs chienne | premières chaleurs
+= En général tous les six à douze mois, pendant deux à trois semaines. Les petites commencent souvent à six mois, les grandes vers dix. Gardez-la alors en laisse.
+> Noter les prochaines chaleurs | m6
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/laeufigkeit-bei-der-huendin
+
+3050 Que faire si une abeille a piqué mon chien ?
+~ abeille a piqué mon chien | guêpe a piqué le chien | museau du chien gonflé
+= Retirez le dard à la pince et refroidissez. Tout de suite chez le vétérinaire si la piqûre est dans la gueule, si cela gonfle beaucoup, s'il respire mal ou est faible.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/bienenstich-beim-hund-was-ist-zu-tun
+
+3051 Pourquoi mon chien mange-t-il ses crottes ?
+~ chien mange ses crottes | chien mange des excréments | coprophagie
+= Habitude, ennui, stress ou carence. Exercez « lâche » contre une friandise, ramassez les crottes et faites chercher la cause par le vétérinaire.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-kot
+
+3052 Pourquoi mon chien mange-t-il de l'herbe ?
+~ chien mange de l'herbe | herbe mauvaise pour le chien | chien broute
+= C'est le plus souvent sans danger. En cas de diarrhée ou de vomissements fréquents, consultez. Ne le laissez pas brouter des prés traités ni au bord des routes.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-gras
+
+3053 Comment nettoyer les oreilles de mon chien ?
+~ nettoyer les oreilles du chien | nettoyant auriculaire chien | oreilles sales du chien
+= Avec un nettoyant du vétérinaire, puis essuyez la saleté avec un linge doux. Jamais de coton-tige. Si l'oreille sent ou fait mal, consultez.
+> Vérifier les oreilles du chien | d14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundeohren-reinigen
+
+3054 Mon chien a mauvaise haleine, que faire ?
+~ mauvaise haleine du chien | brosser les dents du chien | tartre du chien
+= C'est souvent la plaque. Brossez avec une brosse et un dentifrice pour chien. Gencives enflammées ou tartre : c'est au vétérinaire d'agir.
+> Brosser les dents du chien | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/mundgeruch-bei-hunden
+
+3055 Comment donner un comprimé à mon chien ?
+~ donner un comprimé au chien | chien recrache le comprimé | cacher le cachet du chien
+= Cachez-le dans du mou, par exemple un morceau de pâté ou de la pâtée. N'écrasez qu'avec l'accord du vétérinaire, certains comprimés n'agissent alors plus bien.
+> Comprimé du chien | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-tablette-geben
+
+3056 Mon chien tousse, que faire ?
+~ chien tousse | toux du chenil | chien qui tousse et s'étrangle
+= Si cela dure plus d'un jour, allez chez le vétérinaire et évitez les autres chiens, la toux du chenil est contagieuse. S'il respire mal ou a la langue bleue, tout de suite à la clinique.
+> Appeler le vétérinaire | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/husten-beim-hund
+
+3057 Mon chien boite, que faire ?
+~ chien boite | chien lève la patte | chien marche mal
+= Regardez d'abord entre les doigts : verre, épines ou fissures. Ménagez-le et consultez si cela ne va pas vite mieux. Jamais d'antidouleur pour humains.
+> Appeler le vétérinaire | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/lahmheit-beim-hund
+
+3058 Qu'est-ce qu'une grossesse nerveuse chez la chienne ?
+~ grossesse nerveuse chienne | fausse gestation | chienne se croit mère
+= Elle agit comme si elle avait des petits, trois à douze semaines après les chaleurs. Occupez-la et rangez les jouets. Mamelles dures ou grande souffrance : vétérinaire.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/scheintraechtigkeit
+
+3059 Comment protéger les pattes du chien en hiver ?
+~ pattes du chien en hiver | sel sur les pattes du chien | boules de neige aux pattes
+= Rincez le sel à l'eau tiède après chaque promenade. Coupez les longs poils des pattes pour éviter les boules de neige et cherchez les crevasses.
+> Soigner les pattes | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundepflege-im-winter
+
+3060 Faut-il faire castrer mon chien ?
+~ castrer le chien | stériliser la chienne | faut-il stériliser
+= Cela dépend de la race, de l'âge, du sexe et du comportement, parlez-en au vétérinaire. L'incontinence peut être un inconvénient. Chez le mâle, un implant hormonal montre avant ce qui changerait.
+> Prendre rendez-vous chez le vétérinaire | i14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-kastrieren-lassen
+
+3061 Mon chien a-t-il besoin d'un manteau ?
+~ manteau pour chien | mon chien a froid | chien tremble en hiver
+= Petits, âgés, malades ou à poil court : ils ont plus vite froid, un manteau les aide. S'il tremble ou rentre la queue, rentrez vite.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/ab-wann-frieren-hunde
+
+3062 Comment changer la nourriture de mon chien ?
+~ changer les croquettes | nouvelle nourriture chien | transition alimentaire chien
+= Lentement, sur au moins une semaine, mieux deux : mélangez chaque jour un peu plus de la nouvelle à l'ancienne.
+> Changer la nourriture | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/futterumstellung
+
+3063 Un chien peut-il manger du concombre ?
+~ concombre pour chien | chien a mangé du concombre | concombre bon pour le chien
+= Oui, en morceaux comme petite friandise. Si le concombre est amer, n'en donnez pas, il peut le rendre malade.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-gurken-essen
+
+3064 Un chien peut-il manger des pommes de terre ?
+~ pommes de terre pour chien | pomme de terre crue chien | chien a mangé des épluchures
+= Oui, cuites, épluchées et sans sel. Crues ou en épluchures, elles contiennent de la solanine toxique : interdit.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kartoffeln-essen
+
+3065 Un chien peut-il manger des fraises ?
+~ fraises pour chien | chien a mangé des fraises | fraises bonnes pour le chien
+= Oui, en petite quantité. Commencez par une et voyez s'il la supporte, car trop de sucre de fruit donne la diarrhée.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-erdbeeren-essen
+
+3066 Un chien peut-il manger des cerises ?
+~ cerises pour chien | chien a mangé des noyaux | noyau de cerise chien
+= Seulement la chair, sans noyau ni queue. Les noyaux contiennent du cyanure et peuvent boucher l'intestin. S'il en a mangé beaucoup, appelez le vétérinaire.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kirschen-essen
+
+3067 Un chien peut-il manger du potiron ?
+~ potiron pour chien | chien a mangé une coloquinte | courge bonne pour le chien
+= Les courges comestibles oui, crues ou cuites. Les courges décoratives sont interdites, elles contiennent des substances amères toxiques.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kuerbis-essen
+
+3068 Mon chien peut-il manger des croquettes pour chat ?
+~ nourriture pour chat chien | chien vole la gamelle du chat | chien a mangé la pâtée du chat
+= En goûter une fois ne nuit guère, mais au quotidien cela ne couvre pas ses besoins. Mettez la gamelle du chat en hauteur.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/kann-ich-meinem-hund-katzenfutter-geben
+
+3069 Mon chat vomit, que faire ?
+~ chat vomit | mon chat a vomi | chat crache des poils
+= Rejeter des poils de temps en temps est normal. S'il vomit plusieurs fois de suite, avec du sang ou sans manger, consultez.
+> Appeler le vétérinaire | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-erbricht
+
+3070 Mon chat a la diarrhée, que faire ?
+~ chat a la diarrhée | selles molles du chat | chaton avec diarrhée
+= Beaucoup d'eau fraîche et rien de nouveau à manger. Si cela dure plus de 24 heures ou s'aggrave, consultez ; pour un chaton, tout de suite.
+> Appeler le vétérinaire | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/durchfall-bei-katzen
+
+3071 Pourquoi mon chat éternue-t-il ?
+~ chat éternue | coryza du chat | chat aux yeux qui coulent
+= De temps en temps, c'est juste de la poussière ou une odeur forte. S'il éternue souvent, a les yeux qui coulent ou mange mal, consultez, cela peut être un coryza.
+> Appeler le vétérinaire | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-niest
+
+3072 Combien de temps une chatte est-elle en chaleur ?
+~ chatte en chaleur | chaleurs de la chatte | chatte miaule fort
+= Environ trois à dix jours. Sans accouplement, cela recommence souvent après neuf jours. Seule la stérilisation aide durablement.
+> Parler de la stérilisation | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-rollig
+
+3073 Tous les combien vacciner un chat ?
+~ vacciner le chat | vaccins du chat | quand vacciner un chaton
+= Les chatons sont vaccinés dès la huitième semaine, puis à 12 et 16 semaines et à 15 mois. Ensuite tous les ans à tous les trois ans selon le vaccin, le vétérinaire vous le dit.
+> Vacciner le chat | m12
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzen-impfen-lassen
+
+3074 Que faire contre les boules de poils du chat ?
+~ boules de poils chat | chat s'étouffe avec des poils
+= Brossez-le souvent, offrez de l'herbe à chat et faites-le boire. S'il mange et boit moins ou a mal au ventre, tout de suite le vétérinaire.
+> Brosser le chat | d3
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/haarballen
+
+3075 Mon chat est-il trop gros ?
+~ chat en surpoids | mettre le chat au régime | chat obèse
+= Si vous ne sentez plus les côtes et ne voyez pas de taille, oui. Faites-le maigrir lentement avec un plan du vétérinaire, jamais affamé : cela abîme le foie.
+> Peser le chat | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-uebergewichtig
+
+3076 Combien de temps dure la gestation d'une chatte ?
+~ chatte enceinte | ma chatte attend des petits | gestation du chat
+= Environ neuf semaines. Après 15 à 18 jours, les mamelles rosissent, après cinq semaines le ventre grossit. Faites-la examiner par le vétérinaire.
+> Prendre rendez-vous chez le vétérinaire | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/die-traechtige-katze
+
+3077 Quel âge a mon chat en années humaines ?
+~ âge du chat en années humaines | années de chat | calculer l'âge du chat
+= À deux ans, il a environ 24 ans humains, ensuite chaque année compte pour quatre. Dès onze ans, un chat est senior.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzenalter
+
+3078 Quel âge a mon chien en années humaines ?
+~ âge du chien en années humaines | années de chien | calculer l'âge du chien
+= Fois sept n'est pas exact : à un an, il a environ 14 à 20 ans humains, à dix ans 60 à 94 selon la taille. Les grands vieillissent plus vite.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hundejahre-in-menschenjahren/
+
+3079 Que faire si un chat a été renversé ?
+~ chat renversé | j'ai renversé un chat | chat blessé sur la route
+= Sécurisez la route, mettez le chat doucement dans une couverture et une caisse et allez chez le vétérinaire. Ou appelez la police, elle aide. Ne partez jamais simplement.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-angefahren
+
+3080 Mon chat n'arrive pas à uriner, que faire ?
+~ chat n'urine pas | chat ne fait plus pipi | chat mâle bloqué
+= C'est une urgence, surtout chez le mâle : si peu ou pas d'urine vient, tout de suite chez le vétérinaire, même la nuit. N'attendez pas demain.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/flutd-bei-katzen
+
+3081 Pourquoi mon chat patoune-t-il ?
+~ chat patoune | chat pétrit avec les pattes | pourquoi les chats pétrissent
+= Bébé, il faisait ainsi couler le lait. Aujourd'hui, cela veut dire qu'il se sent en sécurité et bien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milchtritt
+
+3082 Pourquoi mon chat m'apporte-t-il des souris ?
+~ chat apporte des souris | souris morte du chat | chat rapporte des oiseaux
+= Il met sa proie en lieu sûr, et c'est chez vous. Ne le grondez pas, enlevez-la avec des gants et jouez chaque jour avec lui, il chasse alors souvent moins.
+> -
+# Tipp
+
+3083 Comment emmener un chat chez le vétérinaire ?
+~ caisse de transport chat | chat refuse la caisse | transporter un chat
+= Laissez la caisse ouverte des jours avant, avec couverture et friandises. Le mieux : une caisse qui s'ouvre par le haut. En voiture, attachez-la et couvrez-la d'un linge.
+> Sortir la caisse de transport | i3
+# Tipp
+
+3084 Comment bien brosser mon chien ?
+~ toilettage du chien | nœuds dans le poil du chien
+= Dans le sens du poil, des pointes à la racine, avec beaucoup de félicitations. Poil long chaque jour, court une fois par semaine. Défaites les nœuds aux doigts, sans tirer.
+> Brosser le chien | d7
+# Tipp
+
+3085 Comment occuper mon chien à la maison ?
+~ occuper le chien | chien qui s'ennuie | jeux pour chien à l'intérieur
+= Cachez de la nourriture dans la maison ou dans une serviette roulée, apprenez des tours ou faites-lui chercher des jouets. Dix minutes de flair fatiguent vraiment.
+> Jouer avec le chien | d1
+# Tipp
+
+3086 Comment occuper un chat d'appartement ?
+~ occuper le chat | chat qui s'ennuie | jouer avec un chat d'intérieur
+= Deux fois par jour dix minutes avec une canne à pêche, puis à manger. Entre-temps : arbre à chat à la fenêtre, cartons et friandises cachées.
+> Jouer avec le chat | d1
+# Tipp
+
+3087 Mon chien saute sur les gens, que faire ?
+~ chien saute sur les gens | empêcher le chien de sauter | chien saute sur les visiteurs
+= Tournez-vous et ne le regardez que lorsque ses quatre pattes sont au sol, puis félicitez-le aussitôt. Demandez aux visiteurs de faire pareil.
+> -
+# Tipp
+
+3088 Comment apprendre le rappel à mon chien ?
+~ rappel du chien | chien ne revient pas | apprendre à mon chien à venir
+= Un seul mot pour cela, d'abord à la maison, et récompensez chaque retour avec quelque chose de très bon. Dehors avec une longue laisse. Ne le grondez jamais quand il vient.
+> Exercer le rappel | d1
+# Tipp
+
+3089 Mon chiot me mord, comment l'arrêter ?
+~ chiot mord | chiot mordille les mains | empêcher le chiot de mordre
+= Arrêtez aussitôt de jouer, restez calme et donnez-lui un jouet à mâcher. Un chiot a besoin de beaucoup de sommeil, fatigué il mord plus.
+> -
+# Tipp
+
+3090 Mon chien a peur de l'orage, que faire ?
+~ chien peur de l'orage | chien tremble au tonnerre | calmer un chien qui a peur
+= Baissez les volets, mettez de la musique et restez calmement près de lui. Il peut se cacher et chercher votre présence. En cas de forte peur, demandez au vétérinaire.
+> -
+# Tipp
+
+3091 Quelle quantité de nourriture pour mon chien ?
+~ combien de croquettes | quantité de nourriture chien | ration du chien
+= Le paquet donne une valeur guide selon poids et activité. On doit sentir un peu les côtes, sans les voir. Comptez aussi les friandises.
+> Peser le chien | m1
+# Tipp
+
+3093 Comment savoir si mon chat a mal ?
+~ chat a mal | signes de douleur chat | chat se cache tout le temps
+= Les chats le montrent peu : ils se cachent, se lavent moins, ne sautent plus ou mangent mal. Consultez alors et ne donnez jamais d'antidouleur pour humains.
+> Appeler le vétérinaire | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/schmerzen-bei-katzen
+
+3094 Quel chien me convient ?
+~ quelle race de chien choisir | chien de famille
+= Votre temps, l'activité et le logement comptent, pas l'apparence. Labrador et golden retriever sont doux mais veulent beaucoup bouger. Voyez aussi au refuge.
+> Visiter le refuge | i7
+# Tipp
+
+3095 Quels chiens pour les personnes allergiques ?
+~ chien pour allergique | chien hypoallergénique | allergie aux poils quel chien
+= Un chien sans allergène n'existe pas, même les caniches gênent parfois. Passez d'abord plusieurs moments avec cet animal précis et demandez à votre médecin.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hunde-fuer-allergiker/
+
+3096 Quelle est la plus grande race de chien ?
+~ plus grand chien | plus grande race de chien
+= Parmi les plus grands : le lévrier irlandais et le dogue allemand, environ 80 centimètres au garrot. Le chihuahua est la plus petite race.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chihuahua_(Hunderasse)

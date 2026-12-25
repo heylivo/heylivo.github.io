@@ -519,3 +519,309 @@
 = Slowly: first separate rooms, swap blankets, then feed them through a grid. Keep meetings short and put up with hissing. It takes days to weeks. Each needs its own tray and bowl.
 > -
 # Tipp
+
+3043 When does a dog have a fever?
+~ dog fever | normal temperature of a dog | my dog feels hot
+= Normal is 37.5 to 39 degrees, above 40 degrees is called fever. At 41 degrees or more go to the vet at once.
+> Call the vet | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/fieber-beim-hund-pyrexie
+
+3044 How do I recognise heatstroke in a dog?
+~ dog heatstroke | dog panting heavily in the heat | dog overheated
+= Heavy panting, staggering, vomiting: into the shade at once, lay them on a damp cloth, wet the paws and go to the vet. Don't pour water over them. From 41 degrees it is life-threatening.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hitzschlag-beim-hund
+
+3045 How do I recognise bloat in a dog?
+~ dog bloat | twisted stomach dog | dog's belly is hard
+= The belly gets big and hard, the dog is restless and retches without anything coming up. This is an emergency: to the animal hospital at once, every minute counts.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/magendrehung
+
+3046 What helps against fleas on a dog?
+~ dog has fleas | flea treatment dog | fleas in the house from the dog
+= Get a flea treatment from the vet and treat all pets in the home. Also wash blankets hot and vacuum thoroughly, because the eggs are in the home.
+> Repeat the flea treatment | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/floehe
+
+3047 My dog is vomiting, what do I do?
+~ dog vomits | dog throws up | my dog was sick
+= Once is often harmless, offer water and watch. Go to the vet at once if they retch several times with nothing coming, there is blood or they swallowed something.
+> Call the vet | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-erbricht
+
+3048 Why does my dog scratch all the time?
+~ dog scratches a lot | itchy dog | dog itching
+= Often it is fleas, mites or an allergy to food or pollen. Search the coat for fleas and see the vet if it doesn't stop.
+> Book a vet appointment | i2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/juckreiz
+
+3049 How often is a dog in heat?
+~ dog in heat | how long is a bitch in season | female dog first heat
+= Usually every six to twelve months, for about two to three weeks. Small females often start at six months, large ones at about ten. Keep her on the lead then.
+> Note the next heat | m6
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/laeufigkeit-bei-der-huendin
+
+3050 What do I do if a bee stung my dog?
+~ bee stung my dog | dog stung by a wasp | dog's snout is swollen
+= Pull the sting out with tweezers and cool it. Go to the vet at once if the sting is in the mouth, or with strong swelling, trouble breathing or weakness.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/bienenstich-beim-hund-was-ist-zu-tun
+
+3051 Why does my dog eat poo?
+~ dog eats poo | dog eats faeces | stop my dog eating poop
+= It can be habit, boredom, stress or missing nutrients. Practise “drop it” for a treat, clear poo away and have the vet find the cause.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-kot
+
+3052 Why does my dog eat grass?
+~ dog eats grass | is grass bad for dogs | dog grazes on the meadow
+= It is usually harmless. If diarrhoea or frequent vomiting comes with it, see the vet. Don't let them eat on sprayed meadows or roadsides.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-gras
+
+3053 How do I clean my dog's ears?
+~ clean dog ears | dog ear cleaner | dog ears are dirty
+= Rinse with ear cleaner from the vet and wipe the dirt off with a soft cloth. Never use cotton buds. If the ear smells or hurts, see the vet.
+> Check the dog's ears | d14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundeohren-reinigen
+
+3054 My dog has bad breath, what helps?
+~ dog bad breath | brush dog's teeth | dog tartar
+= Plaque is often behind it. Brush the teeth with a dog toothbrush and dog toothpaste. With inflamed gums or tartar the vet has to help.
+> Brush the dog's teeth | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/mundgeruch-bei-hunden
+
+3055 How do I give my dog a tablet?
+~ give a dog a pill | dog spits out tablet | hide a tablet for the dog
+= Hide it in something soft, for example a piece of liver sausage or soft food. Crush it only after asking the vet, some tablets then don't work properly.
+> Tablet for the dog | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-tablette-geben
+
+3056 My dog is coughing, what do I do?
+~ dog coughs | kennel cough | dog coughs and gags
+= If it lasts more than a day, see the vet and keep away from other dogs, kennel cough is catching. With trouble breathing or a blue tongue go to the clinic at once.
+> Call the vet | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/husten-beim-hund
+
+3057 My dog is limping, what do I do?
+~ dog limps | dog holds up its paw | dog walks badly
+= First look between the toes for glass, thorns or cracks. Rest them and see the vet if it doesn't get better quickly. Never give human painkillers.
+> Call the vet | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/lahmheit-beim-hund
+
+3058 What is a false pregnancy in a dog?
+~ false pregnancy dog | phantom pregnancy | bitch acts as if she had puppies
+= She behaves as if she had puppies, three to twelve weeks after her heat. Distract her and put the toys away. With hard teats or real suffering see the vet.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/scheintraechtigkeit
+
+3059 How do I protect dog paws in winter?
+~ dog paws in winter | road salt on dog paws | snowballs on dog paws
+= Wash off road salt with lukewarm water after every walk. Trim long hair on the paws so no snowballs form, and look for cracks.
+> Care for the paws | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundepflege-im-winter
+
+3060 Should I have my dog neutered?
+~ neuter my dog | have a dog castrated | spay a dog
+= It depends on breed, age, sex and behaviour, discuss it with the vet. One drawback can be incontinence. In males a hormone chip shows beforehand what would change.
+> Book a vet appointment | i14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-kastrieren-lassen
+
+3061 Does my dog need a coat?
+~ dog coat | is my dog cold | dog shivers in winter
+= Small, old, sick and short-haired dogs get cold faster, a coat helps them. If they shiver or tuck in the tail, head home quickly.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/ab-wann-frieren-hunde
+
+3062 How do I change my dog's food?
+~ change dog food | new dog food | switch dog food
+= Slowly, over at least one week, better two: mix a little more of the new food into the old each day.
+> Change the food | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/futterumstellung
+
+3063 Can dogs eat cucumber?
+~ cucumber for dogs | dog ate cucumber | is cucumber good for dogs
+= Yes, as a small snack in pieces. If the cucumber tastes bitter, don't give it, it can make them sick.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-gurken-essen
+
+3066 Can dogs eat cherries?
+~ cherries for dogs | dog ate cherry stones | cherry pit dog
+= Only the flesh without stone and stalk. The stones contain cyanide and can block the gut. If they ate many stones, call the vet.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kirschen-essen
+
+3067 Can dogs eat pumpkin?
+~ pumpkin for dogs | dog ate ornamental gourd | is pumpkin good for dogs
+= Edible pumpkin yes, raw or cooked. Ornamental gourds are strictly off limits, they contain poisonous bitter substances.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kuerbis-essen
+
+3068 Can my dog eat cat food?
+~ cat food for dogs | dog steals cat food | dog ate the cat's food
+= A single taste usually does no harm, but as daily food it doesn't fit their needs. Put the cat's bowl somewhere high.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/kann-ich-meinem-hund-katzenfutter-geben
+
+3069 My cat is vomiting, what do I do?
+~ cat vomits | cat throws up | cat brings up hair
+= Bringing up hair now and then is normal. If she vomits several times in a row, there is blood or she doesn't eat, see the vet.
+> Call the vet | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-erbricht
+
+3070 My cat has diarrhoea, what do I do?
+~ cat diarrhoea | cat has runny poo | kitten with diarrhoea
+= Put out plenty of fresh water and feed nothing new. If it lasts more than 24 hours or something else is added, see the vet, with kittens at once.
+> Call the vet | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/durchfall-bei-katzen
+
+3071 Why does my cat sneeze?
+~ cat sneezes | cat flu | cat with runny eyes
+= Now and then it is just dust or a strong scent. If she sneezes often, her eyes water or she eats badly, see the vet, it can be cat flu.
+> Call the vet | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-niest
+
+3072 How long is a cat in heat?
+~ cat in heat | cat cries for a mate | how often is a cat in season
+= About three to ten days. Without mating it often starts again after nine days. Only neutering helps for good.
+> Discuss neutering | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-rollig
+
+3073 How often does a cat need vaccinating?
+~ cat vaccination | when to vaccinate a kitten | cat jabs
+= Kittens are vaccinated from week eight, then again at 12 and 16 weeks and at 15 months. After that every year to every three years depending on the vaccine, the vet will tell you.
+> Vaccinate the cat | m12
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzen-impfen-lassen
+
+3074 What helps against hairballs in cats?
+~ hairballs cat | cat chokes on hair | cat grass for hairballs
+= Brush regularly, offer cat grass and get her to drink a lot. If she eats and drinks less or her belly hurts, see the vet at once.
+> Brush the cat | d3
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/haarballen
+
+3075 Is my cat too fat?
+~ cat overweight | put my cat on a diet | fat cat
+= If you can't feel the ribs and see no waist, she is too fat. Let her lose weight slowly with a plan from the vet, never starve her: that harms the liver.
+> Weigh the cat | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-uebergewichtig
+
+3076 How long is a cat pregnant?
+~ cat pregnant | is my cat pregnant | cat pregnancy length
+= About nine weeks. After around 15 to 18 days the teats turn pink, after five weeks the belly gets bigger. Have her checked by the vet.
+> Book a vet appointment | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/die-traechtige-katze
+
+3077 How old is my cat in human years?
+~ cat age in human years | cat years | convert cat age
+= At two years she is about 24 in human years, after that each year counts about four. From eleven a cat is a senior.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzenalter
+
+3078 How old is my dog in human years?
+~ dog age in human years | dog years | convert dog age
+= Times seven isn't quite right: at one year they are about 14 to 20 in human years, at ten 60 to 94 depending on size. Large dogs age faster.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hundejahre-in-menschenjahren/
+
+3079 What do I do if a cat was hit by a car?
+~ cat hit by a car | ran over a cat | injured cat on the road
+= Secure the road, put the cat carefully in a blanket and a box and drive to the vet. Or call the police, they will help. Never just drive on.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-angefahren
+
+3080 My cat can't pee, what do I do?
+~ tomcat strains to urinate | cat no urine
+= This is an emergency, above all in males: if no or hardly any urine comes, go to the vet at once, even at night. Don't wait until morning.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/flutd-bei-katzen
+
+3081 Why does my cat knead with her paws?
+~ cat kneads | cat treads with paws | why do cats make biscuits
+= As a kitten she made the milk flow that way. Today it means that she feels safe and happy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milchtritt
+
+3082 Why does my cat bring me mice?
+~ cat brings mice | dead mouse from the cat | cat brings birds home
+= She brings her prey to a safe place, and that is your home. Don't scold, remove it with gloves and play with her daily, then she often hunts less.
+> -
+# Tipp
+
+3083 How do I take a cat to the vet?
+~ cat carrier | cat won't go into the carrier | transport a cat
+= Leave the carrier open with a blanket and treats days before. One that opens at the top is best. Secure it in the car and cover it with a cloth.
+> Put out the cat carrier | i3
+# Tipp
+
+3084 How do I brush my dog properly?
+~ brush the dog | dog grooming | knots in dog fur
+= In the direction of growth, from the tips to the roots, and praise a lot. Long coats daily, short ones once a week. Loosen knots with your fingers, don't pull.
+> Brush the dog | d7
+# Tipp
+
+3085 How do I keep my dog busy at home?
+~ keep a dog busy | bored dog | games for dogs indoors
+= Hide food in the home or in a rolled-up towel, practise small tricks or let them search for toys. Ten minutes of nose work make them really tired.
+> Play with the dog | d1
+# Tipp
+
+3086 How do I keep an indoor cat busy?
+~ keep a cat busy | bored cat | play with an indoor cat
+= Play with a wand toy for ten minutes twice a day and feed her at the end. A cat tree at the window, boxes and hidden treats help in between.
+> Play with the cat | d1
+# Tipp
+
+3087 My dog jumps up at people, what do I do?
+~ dog jumps up at people | stop dog jumping up | dog jumps on visitors
+= Turn away and only notice them when all four paws are on the floor, then praise at once. Ask visitors to do the same.
+> -
+# Tipp
+
+3088 How does my dog learn to come when called?
+~ recall training | dog doesn't come when called | teach my dog to come
+= Use one word only for this, practise at home first and reward every return with something really good. Outside use a long lead. Never scold when they come.
+> Practise recall | d1
+# Tipp
+
+3089 My puppy bites me, how do I stop it?
+~ puppy bites | puppy nips my hands | stop puppy biting
+= Stop playing at once, go calm and give them a chew toy instead. Puppies need a lot of sleep, when overtired they bite more.
+> -
+# Tipp
+
+3090 My dog is afraid of thunderstorms, what helps?
+~ dog afraid of thunder | dog trembles in a storm | calm a scared dog
+= Blinds down, music on and stay calmly with them. They may hide and seek your closeness. With strong fear ask the vet for help.
+> -
+# Tipp
+
+3091 How much food does my dog need?
+~ how much to feed a dog | amount of dog food | dog too thin or too fat
+= The pack gives a guide value by weight and exercise. You should feel the ribs lightly but not see them. Treats count too.
+> Weigh the dog | m1
+# Tipp
+
+3093 How do I know my cat is in pain?
+~ cat in pain | signs of pain in cats | cat hides all the time
+= Cats hardly show it: they hide, groom less, stop jumping or eat badly. Then see the vet and never give human painkillers.
+> Call the vet | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/schmerzen-bei-katzen
+
+3094 Which dog suits me?
+~ which dog breed should I get | family dog breed
+= What counts is your time, exercise and home, not looks. Labradors and golden retrievers are seen as friendly but need a lot of exercise. Look at the shelter too.
+> Visit the animal shelter | i7
+# Tipp
+
+3095 Which dogs are good for people with allergies?
+~ dogs for allergy sufferers | hypoallergenic dog | dog hair allergy which dog
+= A dog without any allergens doesn't exist, even poodles sometimes cause trouble. Spend time with that very animal several times first and ask your doctor.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hunde-fuer-allergiker/
+
+3096 Which is the biggest dog breed?
+~ biggest dog | largest dog breed
+= Among the biggest are the Irish wolfhound and the Great Dane at around 80 centimetres at the shoulder. The chihuahua is the smallest breed.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chihuahua_(Hunderasse)

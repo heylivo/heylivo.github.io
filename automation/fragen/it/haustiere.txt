@@ -519,3 +519,321 @@
 = Piano: prima stanze separate, scambia le coperte, poi falli mangiare divisi da una rete. Incontri brevi, soffiare è normale. Ci vogliono giorni o settimane. Ognuno vuole la sua lettiera e la sua ciotola.
 > -
 # Tipp
+
+3043 Quando ha la febbre un cane?
+~ febbre del cane | temperatura normale del cane | il mio cane è caldo
+= Normali sono da 37,5 a 39 gradi, sopra i 40 si parla di febbre. A 41 gradi o più subito dal veterinario.
+> Chiamare il veterinario | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/fieber-beim-hund-pyrexie
+
+3044 Come riconosco un colpo di calore nel cane?
+~ colpo di calore cane | cane ansima molto col caldo | cane surriscaldato
+= Ansima forte, barcolla, vomita: subito all'ombra, su un panno umido, bagna le zampe e vai dal veterinario. Non versargli acqua addosso. Da 41 gradi rischia la vita.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hitzschlag-beim-hund
+
+3045 Come riconosco una torsione dello stomaco nel cane?
+~ torsione gastrica cane | pancia del cane dura | cane gonfio
+= La pancia diventa grossa e dura, il cane è agitato e ha conati a vuoto. È un'emergenza: subito in clinica, ogni minuto conta.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/magendrehung
+
+3046 Cosa aiuta contro le pulci del cane?
+~ pulci del cane | antipulci cane | pulci in casa dal cane
+= Prendi un antipulci dal veterinario e tratta tutti gli animali di casa. Lava anche le coperte a caldo e aspira bene, perché le uova sono in casa.
+> Ripetere l'antipulci | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/floehe
+
+3047 Il mio cane vomita, che faccio?
+~ cane vomita | il mio cane rimette | vomito del cane
+= Una volta spesso è innocuo: offri acqua e osserva. Subito dal veterinario se ha più conati a vuoto, c'è sangue o ha ingoiato qualcosa.
+> Chiamare il veterinario | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-erbricht
+
+3048 Perché il mio cane si gratta sempre?
+~ cane si gratta molto | prurito del cane | il cane ha prurito
+= Spesso sono pulci, acari o un'allergia a cibo o polline. Cerca le pulci nel pelo e vai dal veterinario se non smette.
+> Prendere appuntamento dal veterinario | i2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/juckreiz
+
+3049 Ogni quanto va in calore una cagna?
+~ calore del cane femmina | quanto dura il calore | primo calore cagna
+= Di solito ogni sei-dodici mesi, per circa due o tre settimane. Le piccole iniziano spesso a sei mesi, le grandi verso i dieci. In quel periodo tienila al guinzaglio.
+> Segnare il prossimo calore | m6
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/laeufigkeit-bei-der-huendin
+
+3050 Che faccio se un'ape ha punto il mio cane?
+~ ape ha punto il cane | vespa ha punto il cane | muso del cane gonfio
+= Togli il pungiglione con la pinzetta e raffredda. Subito dal veterinario se la puntura è in bocca, se gonfia molto, respira male o è debole.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/bienenstich-beim-hund-was-ist-zu-tun
+
+3051 Perché il mio cane mangia le feci?
+~ cane mangia feci | cane mangia la cacca | coprofagia cane
+= Può essere abitudine, noia, stress o mancanza di nutrienti. Esercita «lascia» con un premietto, togli le feci e fai cercare la causa al veterinario.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-kot
+
+3052 Perché il mio cane mangia erba?
+~ cane mangia erba | l'erba fa male al cane | cane bruca
+= Di solito è innocuo. Se ci sono anche diarrea o vomito frequente, vai dal veterinario. Non farlo mangiare su prati trattati o ai bordi della strada.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-gras
+
+3053 Come pulisco le orecchie al mio cane?
+~ pulire le orecchie al cane | detergente orecchie cane | orecchie sporche del cane
+= Con un detergente del veterinario, poi togli lo sporco con un panno morbido. Mai cotton fioc. Se l'orecchio puzza o fa male, vai dal veterinario.
+> Controllare le orecchie del cane | d14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundeohren-reinigen
+
+3054 Il mio cane ha l'alito cattivo, cosa aiuta?
+~ alito cattivo del cane | lavare i denti al cane | tartaro del cane
+= Spesso c'è la placca. Lavagli i denti con spazzolino e dentifricio per cani. Con gengive infiammate o tartaro serve il veterinario.
+> Lavare i denti al cane | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/mundgeruch-bei-hunden
+
+3055 Come do una pastiglia al mio cane?
+~ dare una pastiglia al cane | cane sputa la pastiglia | nascondere la pillola del cane
+= Nascondila in qualcosa di morbido, per esempio un pezzo di würstel o cibo umido. Tritala solo se il veterinario è d'accordo, alcune poi non funzionano bene.
+> Pastiglia per il cane | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-tablette-geben
+
+3056 Il mio cane tossisce, che faccio?
+~ cane tossisce | tosse dei canili | cane con la tosse
+= Se dura più di un giorno, vai dal veterinario e tienilo lontano da altri cani: la tosse dei canili è contagiosa. Se respira male o ha la lingua blu, subito in clinica.
+> Chiamare il veterinario | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/husten-beim-hund
+
+3057 Il mio cane zoppica, che faccio?
+~ cane zoppica | cane alza la zampa | cane cammina male
+= Guarda prima tra le dita: vetri, spine o tagli. Tienilo a riposo e vai dal veterinario se non migliora presto. Mai antidolorifici per persone.
+> Chiamare il veterinario | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/lahmheit-beim-hund
+
+3058 Che cos'è la gravidanza isterica nel cane?
+~ gravidanza isterica cane | falsa gravidanza cagna | cagna crede di avere cuccioli
+= Si comporta come se avesse cuccioli, da tre a dodici settimane dopo il calore. Distraila e togli i giochi. Con mammelle dure o molta sofferenza, dal veterinario.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/scheintraechtigkeit
+
+3059 Come proteggo le zampe del cane in inverno?
+~ zampe del cane in inverno | sale sulle zampe del cane | palline di neve sulle zampe
+= Lava via il sale con acqua tiepida dopo ogni passeggiata. Accorcia i peli lunghi delle zampe, così non si formano palline di neve, e cerca eventuali tagli.
+> Curare le zampe | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundepflege-im-winter
+
+3060 Devo far castrare il mio cane?
+~ castrare il cane | sterilizzare la cagna | conviene castrare il cane
+= Dipende da razza, età, sesso e comportamento, parlane con il veterinario. Uno svantaggio può essere l'incontinenza. Nel maschio un impianto ormonale mostra prima che cosa cambierebbe.
+> Prendere appuntamento dal veterinario | i14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-kastrieren-lassen
+
+3061 Al mio cane serve un cappotto?
+~ cappotto per cane | il mio cane ha freddo | cane trema in inverno
+= Cani piccoli, vecchi, malati e a pelo corto hanno freddo prima, a loro serve. Se trema o mette la coda tra le gambe, tornate presto a casa.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/ab-wann-frieren-hunde
+
+3062 Come cambio il cibo al mio cane?
+~ cambiare le crocchette | nuovo cibo per il cane | cambio di alimentazione cane
+= Piano, in almeno una settimana, meglio due: ogni giorno mescola un po' più del nuovo nel vecchio.
+> Cambiare il cibo | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/futterumstellung
+
+3063 I cani possono mangiare il cetriolo?
+~ cetriolo per cani | cane ha mangiato cetriolo | il cetriolo fa bene al cane
+= Sì, a pezzi come piccolo spuntino. Se il cetriolo è amaro non darglielo, può star male.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-gurken-essen
+
+3064 I cani possono mangiare le patate?
+~ patate per cani | patata cruda cane | cane ha mangiato bucce di patata
+= Sì, bollite, sbucciate e senza sale. Le patate crude e le bucce contengono solanina, che è velenosa: vietate.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kartoffeln-essen
+
+3065 I cani possono mangiare le fragole?
+~ fragole per cani | cane ha mangiato fragole | le fragole fanno bene al cane
+= Sì, in piccole quantità. Comincia con una e guarda se la tollera, perché troppo zucchero della frutta dà diarrea.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-erdbeeren-essen
+
+3066 I cani possono mangiare le ciliegie?
+~ ciliegie per cani | cane ha mangiato noccioli | nocciolo di ciliegia cane
+= Solo la polpa, senza nocciolo e gambo. I noccioli contengono cianuro e possono bloccare l'intestino. Se ne ha mangiati molti, chiama il veterinario.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kirschen-essen
+
+3067 I cani possono mangiare la zucca?
+~ zucca per cani | cane ha mangiato zucca ornamentale | la zucca fa bene al cane
+= Quella da cucina sì, cruda o cotta. Le zucche ornamentali sono vietate, contengono sostanze amare velenose.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kuerbis-essen
+
+3068 Il mio cane può mangiare il cibo per gatti?
+~ cibo per gatti al cane | cane ruba il cibo del gatto | cane ha mangiato crocchette del gatto
+= Un assaggio di solito non fa danni, ma ogni giorno non è adatto. Metti la ciotola del gatto in alto.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/kann-ich-meinem-hund-katzenfutter-geben
+
+3069 Il mio gatto vomita, che faccio?
+~ gatto vomita | gatto rimette | gatto sputa peli
+= Buttare fuori peli ogni tanto è normale. Se vomita più volte di fila, c'è sangue o non mangia, vai dal veterinario.
+> Chiamare il veterinario | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-erbricht
+
+3070 Il mio gatto ha la diarrea, che faccio?
+~ gatto con diarrea | feci molli del gatto | gattino con diarrea
+= Tanta acqua fresca e niente cibo nuovo. Se dura più di 24 ore o si aggiunge altro, vai dal veterinario; con i gattini subito.
+> Chiamare il veterinario | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/durchfall-bei-katzen
+
+3071 Perché il mio gatto starnutisce?
+~ gatto starnutisce | raffreddore del gatto | gatto con occhi che lacrimano
+= Ogni tanto è solo polvere o un odore forte. Se starnutisce spesso, gli lacrimano gli occhi o mangia poco, vai dal veterinario: può essere rinotracheite.
+> Chiamare il veterinario | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-niest
+
+3072 Quanto dura il calore di una gatta?
+~ gatta in calore | calore della gatta | gatta miagola in calore
+= Circa tre-dieci giorni. Senza accoppiamento spesso ricomincia già dopo nove giorni. Solo la sterilizzazione aiuta per sempre.
+> Parlare della sterilizzazione | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-rollig
+
+3073 Ogni quanto si vaccina un gatto?
+~ vaccinare il gatto | vaccini del gatto | quando vaccinare un gattino
+= I gattini si vaccinano dall'ottava settimana, poi a 12 e 16 settimane e a 15 mesi. Dopo, secondo il vaccino, ogni anno o fino a ogni tre: lo dice il veterinario.
+> Vaccinare il gatto | m12
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzen-impfen-lassen
+
+3074 Cosa aiuta contro i boli di pelo del gatto?
+~ boli di pelo gatto | gatto soffoca con i peli | erba gatta per i peli
+= Spazzolalo spesso, offri erba per gatti e fallo bere molto. Se mangia e beve meno o ha mal di pancia, subito dal veterinario.
+> Spazzolare il gatto | d3
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/haarballen
+
+3075 Il mio gatto è troppo grasso?
+~ gatto in sovrappeso | mettere a dieta il gatto | gatto obeso
+= Se non senti le costole e non vedi il punto vita, sì. Fallo dimagrire piano con un piano del veterinario, mai a digiuno: rovina il fegato.
+> Pesare il gatto | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-uebergewichtig
+
+3076 Quanto dura la gravidanza di una gatta?
+~ gatta incinta | la mia gatta aspetta i piccoli | gestazione della gatta
+= Circa nove settimane. Dopo 15-18 giorni i capezzoli diventano rosa, dopo cinque settimane cresce la pancia. Falla visitare dal veterinario.
+> Prendere appuntamento dal veterinario | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/die-traechtige-katze
+
+3077 Quanti anni umani ha il mio gatto?
+~ età del gatto in anni umani | anni dei gatti | calcolare l'età del gatto
+= A due anni ne ha circa 24 umani, poi ogni anno vale circa quattro. Dagli undici anni un gatto è anziano.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzenalter
+
+3078 Quanti anni umani ha il mio cane?
+~ età del cane in anni umani | anni dei cani | calcolare l'età del cane
+= Per sette non è esatto: a un anno ha circa 14-20 anni umani, a dieci da 60 a 94 secondo la taglia. I cani grandi invecchiano prima.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hundejahre-in-menschenjahren/
+
+3079 Che faccio se un gatto è stato investito?
+~ gatto investito | ho investito un gatto | gatto ferito sulla strada
+= Metti in sicurezza la strada, adagia il gatto in una coperta e una scatola e vai dal veterinario. Oppure chiama la polizia, ti aiuta. Mai andarsene e basta.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-angefahren
+
+3080 Il mio gatto non riesce a fare pipì, che faccio?
+~ gatto non fa pipì | gatto non riesce a urinare | gatto maschio bloccato
+= È un'emergenza, soprattutto nei maschi: se esce poca o niente urina, subito dal veterinario, anche di notte. Non aspettare domani.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/flutd-bei-katzen
+
+3081 Perché il mio gatto fa la pasta?
+~ gatto fa la pasta | gatto impasta con le zampe | perché i gatti impastano
+= Da piccolo faceva così uscire il latte. Oggi vuol dire che si sente al sicuro e sta bene.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milchtritt
+
+3082 Perché il mio gatto mi porta topi?
+~ gatto porta topi | topo morto dal gatto | gatto porta uccelli in casa
+= Porta la preda in un posto sicuro, cioè casa tua. Non sgridarlo, toglila con i guanti e gioca ogni giorno con lui, così spesso caccia meno.
+> -
+# Tipp
+
+3083 Come porto un gatto dal veterinario?
+~ trasportino per gatto | gatto non entra nel trasportino | trasportare un gatto
+= Lascia il trasportino aperto giorni prima con coperta e premietti. Meglio se si apre dall'alto. In auto fissalo e coprilo con un panno.
+> Tirare fuori il trasportino | i3
+# Tipp
+
+3084 Come spazzolo bene il mio cane?
+~ cura del pelo del cane | nodi nel pelo del cane
+= Nel verso del pelo, dalle punte alla radice, con tante lodi. Pelo lungo ogni giorno, corto una volta a settimana. I nodi si sciolgono con le dita, senza tirare.
+> Spazzolare il cane | d7
+# Tipp
+
+3085 Come tengo occupato il cane in casa?
+~ intrattenere il cane | cane annoiato | giochi per cani in casa
+= Nascondi il cibo in casa o in un asciugamano arrotolato, insegna trucchi o fagli cercare i giochi. Dieci minuti di fiuto lo stancano davvero.
+> Giocare con il cane | d1
+# Tipp
+
+3086 Come tengo occupato un gatto d'appartamento?
+~ intrattenere il gatto | gatto annoiato | giocare con gatto di casa
+= Due volte al giorno dieci minuti con la canna da gioco, alla fine il cibo. In mezzo aiutano tiragraffi alla finestra, scatole e premietti nascosti.
+> Giocare con il gatto | d1
+# Tipp
+
+3087 Il mio cane salta addosso alla gente, che faccio?
+~ cane salta addosso | cane salta sugli ospiti | cane che non salti sulla gente
+= Girati e guardalo solo quando ha tutte e quattro le zampe a terra, poi lodalo subito. Chiedi anche agli ospiti di farlo.
+> -
+# Tipp
+
+3088 Come insegno al cane a venire quando lo chiamo?
+~ richiamo del cane | cane non viene quando lo chiamo | insegnare a tornare
+= Usa una parola solo per questo, prova prima in casa e premia ogni ritorno con qualcosa di molto buono. Fuori con il guinzaglio lungo. Mai sgridarlo quando arriva.
+> Esercitare il richiamo | d1
+# Tipp
+
+3089 Il mio cucciolo mi morde, come lo fermo?
+~ cucciolo morde | cucciolo mordicchia le mani | cucciolo di cane che non morda
+= Smetti subito di giocare, resta calmo e dagli un gioco da masticare. I cuccioli hanno bisogno di molto sonno, stanchi mordono di più.
+> -
+# Tipp
+
+3090 Il mio cane ha paura dei temporali, cosa aiuta?
+~ cane paura del temporale | cane trema con i tuoni | calmare un cane spaventato
+= Abbassa le tapparelle, metti musica e resta calmo vicino a lui. Può nascondersi e cercarti. Con paura forte chiedi aiuto al veterinario.
+> -
+# Tipp
+
+3091 Quanto cibo serve al mio cane?
+~ quante crocchette | quantità di cibo cane | razione del cane
+= Sulla confezione c'è un valore guida per peso e movimento. Le costole devono sentirsi un po', ma non vedersi. Contano anche i premietti.
+> Pesare il cane | m1
+# Tipp
+
+3093 Come capisco che il mio gatto ha dolore?
+~ gatto con dolore | segni di dolore nel gatto | gatto si nasconde sempre
+= I gatti lo mostrano poco: si nascondono, si puliscono meno, non saltano o mangiano poco. Allora vai dal veterinario e mai antidolorifici per persone.
+> Chiamare il veterinario | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/schmerzen-bei-katzen
+
+3094 Quale cane fa per me?
+~ che razza di cane scegliere | cane per famiglia
+= Contano il tuo tempo, il movimento e la casa, non l'aspetto. Labrador e golden retriever sono amichevoli ma vogliono molto moto. Guarda anche in canile.
+> Visitare il canile | i7
+# Tipp
+
+3095 Quali cani vanno bene per chi è allergico?
+~ cani per allergici | cane ipoallergenico | allergia al pelo quale cane
+= Un cane senza allergeni non esiste, anche i barboncini a volte danno fastidio. Passa prima più volte del tempo con quell'animale e chiedi al medico.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hunde-fuer-allergiker/
+
+3096 Qual è la razza di cane più grande?
+~ cane più grande | razza di cane più grande | cane più piccolo
+= Tra i più grandi ci sono il levriero irlandese e l'alano, circa 80 centimetri al garrese. Il chihuahua è la razza più piccola.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chihuahua_(Hunderasse)

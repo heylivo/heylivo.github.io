@@ -519,3 +519,321 @@
 = Yavaş: önce ayrı odalar, battaniyeleri değiştir, sonra bir ızgaranın iki yanında besle. Kısa buluşmalar yap ve tıslamaya sabret. Günler ya da haftalar sürer. Her birine kendi kabı ve tuvaleti gerekir.
 > -
 # Tipp
+
+3043 Köpeğin ateşi ne zaman var demektir?
+~ köpekte ateş | köpeğin normal ateşi | köpeğim sıcak
+= Normali 37,5 ile 39 derecedir, 40'ın üstüne ateş denir. 41 derece ve üstünde hemen veterinere git.
+> Veterineri ara | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/fieber-beim-hund-pyrexie
+
+3044 Köpekte sıcak çarpmasını nasıl anlarım?
+~ köpekte sıcak çarpması | köpek sıcakta çok soluyor | köpek aşırı ısındı
+= Hızlı soluma, sendeleme, kusma: hemen gölgeye al, nemli beze yatır, patilerini ıslat ve veterinere git. Üstüne su dökme. 41 dereceden sonra hayati tehlike vardır.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hitzschlag-beim-hund
+
+3045 Köpekte mide dönmesini nasıl anlarım?
+~ köpekte mide dönmesi | köpeğin karnı sert | köpek şişti
+= Karnı büyür ve sertleşir, köpek huzursuzdur ve bir şey çıkmadan öğürür. Bu acil durumdur: hemen hayvan hastanesine, her dakika önemlidir.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/magendrehung
+
+3046 Köpekteki pireye ne iyi gelir?
+~ köpekte pire | köpek pire ilacı | köpekten eve pire
+= Veterinerden pire ilacı al ve evdeki bütün hayvanlara uygula. Örtüleri sıcak yıka ve iyice süpür, çünkü yumurtalar evdedir.
+> Pire ilacını tekrarla | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/floehe
+
+3047 Köpeğim kusuyor, ne yapmalıyım?
+~ köpek kusuyor | köpeğim kustu | köpekte kusma
+= Bir kez çoğu zaman zararsızdır: su ver ve izle. Boşuna birkaç kez öğürürse, kan varsa veya bir şey yuttuysa hemen veterinere git.
+> Veterineri ara | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-erbricht
+
+3048 Köpeğim neden sürekli kaşınıyor?
+~ köpek kaşınıyor | köpekte kaşıntı | köpeğim çok kaşınıyor
+= Çoğu zaman pire, uyuz böceği veya mama ya da polen alerjisidir. Tüylerinde pire ara ve geçmezse veterinere git.
+> Veterinerden randevu al | i2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/juckreiz
+
+3049 Dişi köpek ne sıklıkla kızgınlığa girer?
+~ köpek kızgınlığı | köpekte kızgınlık ne kadar sürer | ilk kızgınlık
+= Genelde altı ile on iki ayda bir, iki üç hafta sürer. Küçükler çoğu zaman altı aylıkken, büyükler onuncu ay civarı başlar. O dönemde tasmada tut.
+> Sonraki kızgınlığı not et | m6
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/laeufigkeit-bei-der-huendin
+
+3050 Köpeğimi arı soktu, ne yapmalıyım?
+~ köpeği arı soktu | yaban arısı köpeği soktu | köpeğin burnu şişti
+= İğneyi cımbızla çıkar ve soğut. Ağız içinde sokma, çok şişme, nefes darlığı veya halsizlik varsa hemen veterinere git.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/bienenstich-beim-hund-was-ist-zu-tun
+
+3051 Köpeğim neden dışkı yiyor?
+~ köpek dışkı yiyor | köpek kaka yiyor | köpeğin kaka yemesi
+= Alışkanlık, can sıkıntısı, stres veya besin eksikliği olabilir. Ödülle “bırak” komutunu çalış, dışkıyı kaldır ve nedeni veterinere sor.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-kot
+
+3052 Köpeğim neden ot yiyor?
+~ köpek ot yiyor | ot köpeğe zararlı mı | köpek çim yiyor
+= Genelde zararsızdır. İshal veya sık kusma da varsa veterinere git. İlaçlı çayırda ve yol kenarında yemesine izin verme.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-frisst-gras
+
+3053 Köpeğimin kulağını nasıl temizlerim?
+~ köpek kulağı temizleme | köpek kulak temizleyici | köpeğin kulağı kirli
+= Veterinerden alınan kulak temizleyiciyle yıka ve kiri yumuşak bezle sil. Asla kulak çubuğu kullanma. Kulak kokuyor veya ağrıyorsa veterinere git.
+> Köpeğin kulağını kontrol et | d14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundeohren-reinigen
+
+3054 Köpeğimin ağzı kokuyor, ne iyi gelir?
+~ köpekte ağız kokusu | köpeğin dişini fırçalamak | köpekte diş taşı
+= Çoğu zaman diş plağıdır. Köpek fırçası ve köpek macunuyla fırçala. Diş eti iltihabı veya diş taşı varsa veteriner bakmalı.
+> Köpeğin dişini fırçala | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/mundgeruch-bei-hunden
+
+3055 Köpeğime nasıl hap veririm?
+~ köpeğe hap vermek | köpek hapı tükürüyor | hapı köpeğe saklamak
+= Yumuşak bir şeyin içine sakla, örneğin bir parça ciğer ezmesi veya yaş mama. Sadece veterinere sorup ez, bazıları o zaman tam etki etmez.
+> Köpeğin hapını ver | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-tablette-geben
+
+3056 Köpeğim öksürüyor, ne yapmalıyım?
+~ köpek öksürüyor | kulübe öksürüğü | köpek öksürüp öğürüyor
+= Bir günden uzun sürerse veterinere git ve başka köpeklerden uzak tut, kulübe öksürüğü bulaşır. Nefes darlığı veya mavi dilde hemen kliniğe git.
+> Veterineri ara | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/husten-beim-hund
+
+3057 Köpeğim topallıyor, ne yapmalıyım?
+~ köpek topallıyor | köpek patisini kaldırıyor | köpek kötü yürüyor
+= Önce parmak aralarına bak: cam, diken veya çatlak. Dinlendir ve çabuk düzelmezse veterinere git. Asla insan ağrı kesicisi verme.
+> Veterineri ara | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/lahmheit-beim-hund
+
+3058 Köpekte yalancı gebelik nedir?
+~ köpekte yalancı gebelik | yalancı hamilelik köpek | dişi köpek yavrusu var gibi
+= Kızgınlıktan üç ile on iki hafta sonra yavrusu varmış gibi davranır. Oyala ve oyuncakları kaldır. Memeler sertse veya çok acı çekiyorsa veterinere git.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/scheintraechtigkeit
+
+3059 Kışın köpek patisini nasıl korurum?
+~ kışın köpek patisi | patide yol tuzu | patide kar topu
+= Her gezintiden sonra tuzu ılık suyla yıka. Patideki uzun tüyleri kısalt, kar topu oluşmaz, çatlak var mı bak.
+> Patilere bakım yap | d2
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hundepflege-im-winter
+
+3060 Köpeğimi kısırlaştırmalı mıyım?
+~ köpek kısırlaştırma | dişi köpeği kısırlaştırmak | köpek kısırlaştırmak iyi mi
+= Irk, yaş, cinsiyet ve davranışa bağlıdır, veterinerle konuş. İdrar kaçırma bir dezavantaj olabilir. Erkekte hormon çipi neyin değişeceğini önceden gösterir.
+> Veterinerden randevu al | i14
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/hund-kastrieren-lassen
+
+3061 Köpeğime palto gerekir mi?
+~ köpek paltosu | köpeğim üşüyor mu | köpek kışın titriyor
+= Küçük, yaşlı, hasta ve kısa tüylü köpekler daha çabuk üşür, onlara iyi gelir. Titriyor veya kuyruğunu kısıyorsa çabuk eve dönün.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundegesundheit-pflege/ab-wann-frieren-hunde
+
+3062 Köpeğimin mamasını nasıl değiştiririm?
+~ köpek maması değiştirme | yeni köpek maması | mama geçişi
+= Yavaş, en az bir haftada, daha iyisi iki haftada: her gün eski mamaya biraz daha çok yeni mama karıştır.
+> Mamayı değiştir | d1
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/futterumstellung
+
+3063 Köpekler salatalık yiyebilir mi?
+~ köpeğe salatalık | köpek salatalık yedi | salatalık köpeğe iyi mi
+= Evet, parça halinde küçük atıştırmalık olarak. Salatalık acıysa verme, midesi bozulabilir.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-gurken-essen
+
+3064 Köpekler patates yiyebilir mi?
+~ çiğ patates köpek | köpek patates kabuğu yedi
+= Evet, haşlanmış, soyulmuş ve tuzsuz. Çiğ patates ve kabukta zehirli solanin vardır, yasaktır.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kartoffeln-essen
+
+3065 Köpekler çilek yiyebilir mi?
+~ köpeğe çilek | köpek çilek yedi | çilek köpeğe iyi mi
+= Evet, az miktarda. Bir taneyle başla ve dokunup dokunmadığına bak, çünkü fazla meyve şekeri ishal yapar.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-erdbeeren-essen
+
+3066 Köpekler kiraz yiyebilir mi?
+~ köpeğe kiraz | köpek kiraz çekirdeği yedi | kiraz çekirdeği köpek
+= Sadece çekirdeksiz ve sapsız eti. Çekirdekte siyanür vardır ve bağırsağı tıkayabilir. Çok çekirdek yediyse veterineri ara.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kirschen-essen
+
+3067 Köpekler balkabağı yiyebilir mi?
+~ köpeğe balkabağı | köpek süs kabağı yedi | balkabağı köpeğe iyi mi
+= Yemeklik olanı evet, çiğ veya pişmiş. Süs kabakları kesinlikle yasaktır, zehirli acı maddeler içerir.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/duerfen-hunde-kuerbis-essen
+
+3068 Köpeğim kedi maması yiyebilir mi?
+~ köpeğe kedi maması | köpek kedinin mamasını çalıyor | köpek kedi maması yedi
+= Bir kez tatmak genelde zarar vermez, ama her gün ihtiyacına uymaz. Kedinin kabını yükseğe koy.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/hund/hundeernaehrung/kann-ich-meinem-hund-katzenfutter-geben
+
+3069 Kedim kusuyor, ne yapmalıyım?
+~ kedi kusuyor | kedim kustu | kedi tüy çıkarıyor
+= Ara sıra tüy çıkarması normaldir. Arka arkaya kusar, kan olur veya yemezse veterinere git.
+> Veterineri ara | i0
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-erbricht
+
+3070 Kedim ishal oldu, ne yapmalıyım?
+~ kedide ishal | kedinin kakası yumuşak | yavru kedi ishal
+= Bol taze su koy ve yeni bir şey verme. 24 saatten uzun sürer veya başka belirti eklenirse veterinere git, yavruda hemen.
+> Veterineri ara | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/durchfall-bei-katzen
+
+3071 Kedim neden hapşırıyor?
+~ kedi hapşırıyor | kedi nezlesi | kedinin gözü akıyor
+= Ara sıra sadece toz veya güçlü kokudur. Sık hapşırır, gözü akar veya az yerse veterinere git, kedi nezlesi olabilir.
+> Veterineri ara | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-niest
+
+3072 Kedinin kızgınlığı ne kadar sürer?
+~ kedi kızgınlığı | kedi kızgınlıkta | kedi çok miyavlıyor kızgınlık
+= Yaklaşık üç ile on gün. Çiftleşme olmazsa çoğu zaman dokuz gün sonra yeniden başlar. Kalıcı olarak sadece kısırlaştırma yardımcı olur.
+> Kısırlaştırmayı konuş | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-rollig
+
+3073 Kedi ne sıklıkla aşılanır?
+~ kedi aşısı | yavru kedi aşısı ne zaman | kediyi aşılatmak
+= Yavrular sekizinci haftadan itibaren, sonra 12 ve 16 haftalıkken ve 15 aylıkken aşılanır. Sonrası aşıya göre her yıl ile üç yılda bir, veteriner söyler.
+> Kediyi aşılat | m12
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzen-impfen-lassen
+
+3074 Kedideki tüy yumağına ne iyi gelir?
+~ kedide tüy yumağı | kedi tüyden öğürüyor
+= Düzenli fırçala, kedi çimi ver ve çok su içmesini sağla. Az yer içer veya karnı ağrırsa hemen veterinere git.
+> Kediyi fırçala | d3
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/haarballen
+
+3075 Kedim fazla kilolu mu?
+~ kilolu kedi | kediyi diyete sokmak | şişman kedi
+= Kaburgalarını hissetmiyor ve belini görmüyorsan fazla kiloludur. Veterinerin planıyla yavaş zayıflat, asla aç bırakma: karaciğere zarar verir.
+> Kediyi tart | m1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-uebergewichtig
+
+3076 Kedinin hamileliği ne kadar sürer?
+~ hamile kedi | kedim gebe mi | kedi gebeliği süresi
+= Yaklaşık dokuz hafta. 15 ile 18 gün sonra memeler pembeleşir, beş hafta sonra karnı büyür. Veterinere muayene ettir.
+> Veterinerden randevu al | i7
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/die-traechtige-katze
+
+3077 Kedim insan yaşıyla kaç yaşında?
+~ kedi yaşı insan yaşı | kedi yılı | kedi yaşını hesaplama
+= İki yaşındayken yaklaşık 24 insan yaşındadır, sonra her yıl dört sayılır. On bir yaşından sonra kedi yaşlı sayılır.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katzenalter
+
+3078 Köpeğim insan yaşıyla kaç yaşında?
+~ köpek yaşı insan yaşı | köpek yılı | köpek yaşını hesaplama
+= Çarpı yedi tam doğru değil: bir yaşında yaklaşık 14 ile 20, on yaşında boyuna göre 60 ile 94 insan yaşındadır. Büyük köpekler daha hızlı yaşlanır.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hundejahre-in-menschenjahren/
+
+3079 Bir kediye araba çarptıysa ne yaparım?
+~ kediye araba çarptı | kediye çarptım | yolda yaralı kedi
+= Yolu güvene al, kediyi dikkatlice battaniye ve kutuya koy, veterinere götür. Veya polisi ara, yardım eder. Asla öylece gitme.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/katze-angefahren
+
+3080 Kedim çiş yapamıyor, ne yapmalıyım?
+~ kedi çiş yapamıyor | kedi idrar yapamıyor | erkek kedi idrar yok
+= Bu acil durumdur, özellikle erkeklerde: idrar gelmiyor veya çok azsa hemen veterinere git, gece bile. Yarını bekleme.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/flutd-bei-katzen
+
+3081 Kedim neden patileriyle yoğuruyor?
+~ kedi yoğuruyor | kedi patileriyle basıyor | kediler neden yoğurur
+= Yavruyken böyle süt akıtırdı. Bugün kendini güvende ve iyi hissettiğini gösterir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milchtritt
+
+3082 Kedim neden bana fare getiriyor?
+~ kedi fare getiriyor | kediden ölü fare | kedi kuş getiriyor
+= Avını güvenli yere getirir, orası da senin evin. Kızma, eldivenle kaldır ve her gün onunla oyna, o zaman çoğu zaman daha az avlanır.
+> -
+# Tipp
+
+3083 Kediyi veterinere nasıl götürürüm?
+~ kedi taşıma çantası | kedi çantaya girmiyor | kedi taşımak
+= Çantayı günler önce açık, içinde battaniye ve ödülle bırak. En iyisi üstten açılandır. Arabada sabitle ve bir bezle ört.
+> Taşıma çantasını çıkar | i3
+# Tipp
+
+3084 Köpeğimi nasıl doğru tararım?
+~ köpek tarama | köpek tüy bakımı | köpek tüyünde düğüm
+= Tüyün yönünde, uçtan köke doğru ve bol övgüyle. Uzun tüyü her gün, kısayı haftada bir. Düğümleri parmakla aç, çekme.
+> Köpeği tara | d7
+# Tipp
+
+3085 Köpeğimi evde nasıl oyalarım?
+~ köpeği oyalamak | köpeğin canı sıkılıyor | evde köpek oyunları
+= Mamayı eve veya rulo havluya sakla, küçük numaralar öğret veya oyuncak arat. On dakika koku oyunu gerçekten yorar.
+> Köpekle oyna | d1
+# Tipp
+
+3086 Ev kedisini nasıl oyalarım?
+~ kediyi oyalamak | kedinin canı sıkılıyor | evde kediyle oyun
+= Günde iki kez on dakika olta oyuncağıyla oyna, sonunda mama ver. Arada pencere önünde tırmalama ağacı, kutular ve saklı ödüller yardımcı olur.
+> Kediyle oyna | d1
+# Tipp
+
+3087 Köpeğim insanların üstüne atlıyor, ne yapmalıyım?
+~ köpek insanlara atlıyor | köpeğin üstüne atlaması | köpek misafire atlıyor
+= Arkanı dön ve dört patisi yere basınca ilgilen, sonra hemen öv. Misafirlerden de aynısını iste.
+> -
+# Tipp
+
+3088 Köpeğim çağırınca gelmeyi nasıl öğrenir?
+~ köpeğe gel komutu | köpek çağırınca gelmiyor | köpeğe gelmeyi öğretmek
+= Sadece bunun için bir kelime kullan, önce evde çalış ve her gelişini çok güzel bir şeyle ödüllendir. Dışarıda uzun tasmayla. Gelince asla kızma.
+> Çağırma çalış | d1
+# Tipp
+
+3089 Yavru köpeğim beni ısırıyor, nasıl durdururum?
+~ yavru köpek ısırıyor | yavru köpek elimi ısırıyor | yavru köpeğe ısırmamayı öğretmek
+= Oyunu hemen kes, sakin ol ve çiğneme oyuncağı ver. Yavrular çok uyumalıdır, yorgunken daha çok ısırır.
+> -
+# Tipp
+
+3090 Köpeğim gök gürültüsünden korkuyor, ne iyi gelir?
+~ köpek fırtınadan korkuyor | köpek gök gürültüsünde titriyor | korkan köpeği sakinleştirmek
+= Panjurları indir, müzik aç ve sakince yanında kal. Saklanabilir ve yakınına gelebilir. Korkusu çoksa veterinerden yardım iste.
+> -
+# Tipp
+
+3091 Köpeğime ne kadar mama gerekir?
+~ köpeğe ne kadar mama | köpek mama miktarı | köpek porsiyonu
+= Pakette kilo ve harekete göre bir değer yazar. Kaburgalarını hafifçe hissetmeli ama görmemelisin. Ödülleri de say.
+> Köpeği tart | m1
+# Tipp
+
+3093 Kedimin ağrısı olduğunu nasıl anlarım?
+~ kedinin ağrısı var | kedide ağrı belirtileri | kedi hep saklanıyor
+= Kediler pek göstermez: saklanır, az yalanır, zıplamaz veya az yer. O zaman veterinere git ve asla insan ağrı kesicisi verme.
+> Veterineri ara | i1
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/schmerzen-bei-katzen
+
+3094 Bana hangi köpek uygun?
+~ hangi köpek cinsini almalı | aile köpeği
+= Görünüş değil zamanın, hareketin ve evin önemlidir. Labrador ve golden retriever dost canlısıdır ama çok hareket ister. Barınağa da bak.
+> Barınağı ziyaret et | i7
+# Tipp
+
+3095 Alerjisi olanlara hangi köpek uygun?
+~ alerjisi olana köpek | alerji yapmayan köpek | köpek tüyü alerjisi
+= Hiç alerjen taşımayan köpek yoktur, kaniş bile bazen sorun yapar. Önce o hayvanla birkaç kez zaman geçir ve doktoruna sor.
+> -
+# Fressnapf Magazin | https://www.fressnapf.de/magazin/hund/gesundheit/hunde-fuer-allergiker/
+
+3096 En büyük köpek cinsi hangisi?
+~ en büyük köpek | en büyük köpek ırkı
+= En büyükler arasında yaklaşık 80 santimetre omuz yüksekliğiyle İrlanda kurt köpeği ve Danua vardır. En küçük cins chihuahuadır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chihuahua_(Hunderasse)
