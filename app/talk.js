@@ -37,7 +37,7 @@
         like: "ich liebe dich|ich mag dich|ich hab dich lieb|ich habe dich lieb|magst du mich|liebst du mich|willst du mich heiraten|hast du (?:einen freund|eine freundin|gefuhle)",
         thanks2: "danke fur (?:deine|die|alles) ?(?:hilfe)?|vielen dank fur (?:deine|die) hilfe|danke fur alles|ich danke dir fur (?:deine|die) hilfe",
         praise: "du bist (?:toll|super|klasse|spitze|cool|klug|schlau|lieb|nett|suss|der beste|die beste|das beste|genial|grossartig|wunderbar|hilfreich|ein schatz|witzig|lustig)|gut gemacht|super gemacht|toll gemacht|das hast du gut gemacht|braver livo|gute arbeit|das war gut|das ist toll|das ist super|respekt",
-        wrong: "falsch|das ist falsch|stimmt nicht|das stimmt nicht|quatsch|das ist quatsch|unsinn|blodsinn|du verstehst mich nicht|du verstehst nichts|du hast mich nicht verstanden|das meinte ich nicht|das wollte ich nicht wissen|das habe ich nicht gefragt",
+        wrong: "das war (?:gar )?nicht meine frage|das ist (?:gar )?nicht meine frage|das war (?:falsch|nicht richtig|die falsche antwort|keine antwort)(?: auf meine frage)?|(?:das ist |das war )?(?:die )?falsche antwort|das ist (?:nicht die|keine|nicht meine) antwort(?: auf meine frage)?|das (?:habe|hab|hatte) ich (?:dich )?(?:gar )?nicht gefragt|(?:das )?(?:meine|meinte) ich nicht|ich (?:habe|hab|hatte) (?:dich )?(?:etwas|was) anderes gefragt|ich (?:meine|meinte) (?:etwas|was) anderes|das passt nicht(?: zu meiner frage)?|darum ging es (?:mir )?nicht|(?:nein )?das (?:meine|meinte) ich nicht|das ist nicht richtig|das war nicht gefragt|falsch|das ist falsch|stimmt nicht|das stimmt nicht|quatsch|das ist quatsch|unsinn|blodsinn|du verstehst mich nicht|du verstehst nichts|du hast mich nicht verstanden|das meinte ich nicht|das wollte ich nicht wissen|das habe ich nicht gefragt",
         rude: "du bist (?:doof|dumm|blod|nutzlos|schlecht|langweilig|nervig|bescheuert|ein idiot|unnutz|der schlechteste|die schlechteste)|du nervst|du kannst nichts|idiot|dummkopf",
         quiet: "halt (?:die klappe|den mund)|sei still|ruhe|stopp|stop|hor auf|horauf|schweig",
         bye: "tschuss|tschau|ciao|bye|bye bye|bis dann|bis spater|bis bald|bis morgen|auf wiedersehen|wiedersehen|man sieht sich|mach'?s gut|machs gut|ich gehe jetzt|ich muss los|das war'?s|das wars|das ist alles|nichts mehr|schonen tag (?:noch)?",
@@ -47,12 +47,13 @@
         wish: "frohe weihnachten|frohes fest|schone weihnachten|frohliche weihnachten|schone feiertage|frohe feiertage|frohes neues(?: jahr)?|gutes neues(?: jahr)?|guten rutsch|einen guten rutsch|prosit neujahr|prost neujahr|frohe ostern|schone ostern|alles gute fur(?:s| das) neue jahr",
         bday: "ich habe geburtstag|ich hab geburtstag|ist mein geburtstag|heute ist mein geburtstag|ich werde [0-9]+|ich bin [0-9]+ geworden",
         nameday: "ich habe namenstag|ich hab namenstag|ist mein namenstag",
+        mean: "(?:ja )?(?:genau )?(?:das|dies|so) (?:meine|meinte|wollte|mochte) ich(?: (?:so|wissen|doch|damit|genau))*|(?:ja )?(?:ich )?mein(?:e|te)? (?:das|genau das|ich)|(?:ja )?genau das(?: (?:meine|meinte) ich)?|(?:ja )?(?:das )?(?:stimmt|ist richtig|ist es|passt)|(?:ja )?richtig|ja (?:das|genau|richtig|stimmt|doch|die frage|diese frage)",
         yes: "ja|jo|jap|jep|jawohl|klar|na klar|gerne|gern|ja gerne|ja gern|ja bitte|bitte|ok|okay|okay gerne|mach das|mach mal|gerne doch|sicher|auf jeden fall|unbedingt|warum nicht|zeig her|zeig|zeig mal|ja zeig|ja klar|logo|genau",
         no: "nein|ne|nee|no|nein danke|danke nein|lieber nicht|nicht notig|nicht jetzt|jetzt nicht|spater|vielleicht spater|brauch ich nicht|brauche ich nicht|muss nicht sein|lass mal|nein lass mal|lass gut sein",
         ack: "ok|okay|alles klar|alles gut|gut|super|prima|toll|klasse|cool|perfekt|schon|fein|verstanden|aha|ach so|achso|interessant|wow|krass|na gut|na dann|in ordnung|passt|top|nice|genial|spitze",
         why: "warum|wieso|weshalb|warum das|wieso das|woher weisst du das|wie kommst du darauf|woher hast du das|woher kommt das|warum nicht|wieso nicht|wie das",
         sure: "echt|wirklich|ehrlich|bist du sicher|stimmt das|ist das so|ist das wahr|im ernst",
-        again: "nochmal|noch mal|noch einmal|wie bitte|was hast du gesagt|was sagst du|was|ha|bitte was|wiederhol (?:das|es)|wiederhole(?: das| es)?|kannst du das wiederholen|sag (?:das|es) nochmal|sag nochmal|wie war das|ich habe dich nicht verstanden|lauter|sprich lauter"
+        again: "(?:kannst|konntest|wurdest) du (?:bitte )?(?:(?:das|es|die|diese|deine|letzte|vorige|antwort) ?)+(?:bitte )?(?:noch ?mal |noch einmal |nochmals )?(?:wiederholen|sagen|vorlesen|geben)|(?:bitte )?wiederhol(?:e|en)?(?: bitte)?(?: (?:das|es|die|diese|deine|letzte|antwort))*(?: bitte)?|(?:die|diese|deine|letzte) (?:letzte )?antwort (?:bitte )?(?:noch ?mal|noch einmal|wiederholen)(?: bitte)?|antwort wiederholen|sag(?:e)? (?:mir )?(?:das|es|die antwort) (?:bitte )?(?:noch ?mal|noch einmal)(?: bitte)?|lies (?:das|es|die antwort) (?:noch ?mal|noch einmal)(?: vor)?|nochmal|noch mal|noch einmal|wie bitte|was hast du gesagt|was sagst du|was|ha|bitte was|wiederhol (?:das|es)|wiederhole(?: das| es)?|kannst du das wiederholen|sag (?:das|es) nochmal|sag nochmal|wie war das|ich habe dich nicht verstanden|lauter|sprich lauter"
       },
       m: {
         good: "gut|sehr gut|super|prima|bestens|toll|klasse|spitze|wunderbar|hervorragend|ausgezeichnet|fantastisch|glucklich|froh|gut gelaunt|zufrieden|nicht schlecht|passt",
@@ -119,7 +120,7 @@
         like: "i love you|i like you|love you|do you love me|do you like me|will you marry me|marry me|do you have feelings|do you have a (?:boyfriend|girlfriend)|are you single",
         thanks2: "thanks for (?:your|the) help|thank you for (?:your|the) help|thanks for everything|thank you for everything|much appreciated|i appreciate it|appreciate it",
         praise: "you'?re (?:great|awesome|amazing|the best|smart|clever|brilliant|cool|nice|sweet|helpful|wonderful|fantastic|a star|a genius|so helpful|funny)|you are (?:great|awesome|amazing|the best|smart|clever|brilliant|cool|nice|sweet|helpful|wonderful|fantastic|a star|a genius|so helpful|funny)|good job|great job|well done|nice job|nice one|good work|great work|that was great|that'?s great|that'?s awesome|you rock|bravo|impressive",
-        wrong: "wrong|that'?s wrong|that is wrong|that'?s not right|that is not right|not right|that'?s not true|not true|that'?s incorrect|incorrect|nonsense|that'?s nonsense|you don'?t understand(?: me)?|you didn'?t understand(?: me)?|that'?s not what i (?:meant|asked|said)|not what i asked",
+        wrong: "(?:no )?that (?:was|is|wasn'?t|isn'?t) ?(?:not )?(?:my question|what i asked(?: for| you)?|what i meant|an answer(?: to my question)?|the right answer|the answer)|(?:no )?that'?s not (?:my question|an answer|the answer|the right answer|what i (?:want|wanted))|wrong answer|(?:that(?:'s| is| was) the )wrong answer|i (?:asked|meant) something else|i didn'?t ask (?:that|for that|you that)|(?:no )?i didn'?t mean that|wrong|that'?s wrong|that is wrong|that'?s not right|that is not right|not right|that'?s not true|not true|that'?s incorrect|incorrect|nonsense|that'?s nonsense|you don'?t understand(?: me)?|you didn'?t understand(?: me)?|that'?s not what i (?:meant|asked|said)|not what i asked",
         rude: "you'?re (?:stupid|dumb|useless|an idiot|terrible|annoying|boring|bad|rubbish|the worst)|you are (?:stupid|dumb|useless|an idiot|terrible|annoying|boring|bad|rubbish|the worst)|you suck|stupid|idiot|dumb|useless|this is useless|you'?re no help",
         quiet: "shut up|be quiet|quiet|stop|stop talking|silence|enough|hush|stop it",
         bye: "bye|goodbye|good bye|bye bye|see you|see ya|see you later|see you soon|later|talk later|talk to you later|catch you later|take care|i'?m off|i have to go|i gotta go|gotta go|that'?s all|that'?s it|nothing else|that'?s all for now|cheerio|farewell|ciao|have a nice day|have a good day",
@@ -128,12 +129,13 @@
         laugh: "haha|hahaha|hehe|lol|lmao|rofl|xd|funny|that'?s funny|very funny|hilarious",
         wish: "merry christmas|happy christmas|happy holidays|season'?s greetings|happy new year|happy easter|merry xmas|happy hanukkah|happy thanksgiving|have a (?:good|great|nice) christmas",
         bday: "it'?s my birthday|it is my birthday|today is my birthday|i'?m turning [0-9]+|i turned [0-9]+(?: today)?",
+        mean: "(?:yes )?(?:that'?s|that is|this is) (?:it|right|correct|the one|what i (?:mean|meant|want|wanted)(?: to know)?|exactly what i (?:mean|meant))|(?:yes )?(?:exactly|correct|right|that one|i mean that|i do|i did|that)(?: (?:that|one|please))?|yes (?:that|exactly|this|that question)",
         yes: "yes|yeah|yep|yup|yea|sure|of course|ok|okay|please|yes please|sure thing|go ahead|go on|absolutely|definitely|why not|show me|okay show me|yes show me|alright|all right|do it|please do|certainly|ya",
         no: "no|nope|nah|no thanks|no thank you|not now|maybe later|later|not really|no need|i'?m good|never mind|nevermind|forget it",
         ack: "ok|okay|alright|all right|cool|great|nice|good|fine|perfect|awesome|got it|understood|i see|ah|oh|ah ok|oh ok|interesting|wow|noted|sounds good|fair enough|right|sweet|lovely|brilliant",
         why: "why|why so|why'?s that|why is that|how come|how do you know|how do you know that|where did you get that|where does that come from|why not|says who|what'?s your source",
         sure: "really|seriously|are you sure|is that right|is that true|for real",
-        again: "again|say again|say that again|repeat|repeat that|repeat please|can you repeat that|could you repeat that|what did you say|what|pardon|pardon me|come again|sorry what|huh|eh|louder|one more time|once more"
+        again: "(?:can|could|would|will) you (?:please )?(?:repeat|say|read)(?: (?:that|this|it|the|your|last|answer))*(?: again| once more| one more time)?(?: please)?|(?:please )?repeat(?: (?:that|this|it|the|your|last|answer))+(?: again)?(?: please)?|say (?:it|the answer) again(?: please)?|read (?:it|that|the answer) again(?: please)?|again|say again|say that again|repeat|repeat that|repeat please|can you repeat that|could you repeat that|what did you say|what|pardon|pardon me|come again|sorry what|huh|eh|louder|one more time|once more"
       },
       m: {
         good: "good|great|fine|well|ok|okay|alright|all right|excellent|fantastic|wonderful|amazing|awesome|brilliant|super|not bad|happy|cheerful|perfect|all good|doing well|good thanks",
@@ -199,7 +201,7 @@
         like: "σ αγαπω|σε αγαπω|σε αγαπαω|μου αρεσεισ|με αγαπασ|σου αρεσω|θα με παντρευτεισ|εχεισ συναισθηματα",
         thanks2: "ευχαριστω για τη βοηθεια|ευχαριστω πολυ για τη βοηθεια|ευχαριστω για ολα|σε ευχαριστω για τη βοηθεια|σ ευχαριστω για τη βοηθεια",
         praise: "εισαι (?:τελειοσ|τελεια|τελειο|φοβεροσ|φοβερη|φοβερο|υπεροχοσ|υπεροχη|υπεροχο|εξυπνοσ|εξυπνη|εξυπνο|καλοσ|καλη|καλο|ο καλυτεροσ|η καλυτερη|το καλυτερο|γλυκια|γλυκοσ|γλυκο|φανταστικοσ|φανταστικη|φανταστικο|απιθανοσ|απιθανη|απιθανο|αστειοσ|αστεια|αστειο)|μπραβο|μπραβο σου|ευγε|τελεια δουλεια|καλη δουλεια|πολυ καλη δουλεια",
-        wrong: "λαθοσ|ειναι λαθοσ|λαθοσ ειναι|δεν ειναι σωστο|δεν ισχυει|αυτο δεν ισχυει|δεν με καταλαβεσ|δεν καταλαβεσ|δεν καταλαβαινεισ|δεν εννοουσα αυτο|δεν ρωτησα αυτο|ανοησιεσ|βλακειεσ",
+        wrong: "(?:οχι )?(?:δεν ηταν|δεν ειναι) αυτ[οη] (?:η ερωτηση μου|η απαντηση|που ρωτησα)|αυτ[οη] (?:δεν ηταν|δεν ειναι) (?:η ερωτηση μου|απαντηση|η απαντηση|αυτο που ρωτησα)|(?:δεν ηταν|δεν ειναι) (?:αυτη )?η ερωτηση μου|λαθοσ απαντηση|αλλο (?:σε )?ρωτησα|(?:σε )?ρωτησα κατι αλλο|εννοουσα κατι αλλο|(?:οχι )?δεν σε ρωτησα αυτο|(?:οχι )?δεν εννοω αυτο|λαθοσ|ειναι λαθοσ|λαθοσ ειναι|δεν ειναι σωστο|δεν ισχυει|αυτο δεν ισχυει|δεν με καταλαβεσ|δεν καταλαβεσ|δεν καταλαβαινεισ|δεν εννοουσα αυτο|δεν ρωτησα αυτο|ανοησιεσ|βλακειεσ",
         rude: "εισαι (?:χαζοσ|χαζη|χαζο|βλακασ|ηλιθιοσ|ηλιθια|ηλιθιο|αχρηστοσ|αχρηστη|αχρηστο|κακοσ|κακη|κακο|βαρετοσ|βαρετη|βαρετο)|βλακα|χαζε|ηλιθιε|δεν κανεισ για τιποτα",
         quiet: "σκασε|σωπα|σταματα|σταματα να μιλασ|ησυχια|φτανει|αρκετα|σιωπη",
         bye: "αντιο|τα λεμε|τα λεμε αργοτερα|τα λεμε συντομα|τα λεμε αυριο|καλη συνεχεια|να εισαι καλα|φευγω|πρεπει να φυγω|αυτα|αυτα για τωρα|τιποτα αλλο|αυτο ηταν|μπαι|bye|καλο βραδυ|καλη σου μερα",
@@ -208,12 +210,13 @@
         laugh: "χαχα|χαχαχα|χαχαχαχα|χιχι|lol|haha|αστειο|πολυ αστειο",
         wish: "καλα χριστουγεννα|χρονια πολλα|καλη χρονια|ευτυχισμενο το νεο ετοσ|ευτυχισμενο νεο ετοσ|καλο πασχα|καλεσ γιορτεσ|καλη ανασταση|χριστοσ ανεστη",
         bday: "εχω γενεθλια|ειναι τα γενεθλια μου|γιορταζω|εχω τη γιορτη μου|ειναι η γιορτη μου|κλεινω τα [0-9]+",
+        mean: "(?:ναι )?(?:αυτο|αυτο ακριβωσ|ακριβωσ αυτο) (?:εννοω|εννοουσα|θελω|ηθελα|ειναι)(?: να μαθω)?|(?:ναι )?(?:εννοω|εννοουσα) αυτο|(?:ναι )?(?:ακριβωσ|σωστα|σωστο|αυτο)(?: αυτο)?",
         yes: "ναι|ναι παρακαλω|ναι ευχαριστω|φυσικα|βεβαια|βεβαιωσ|σιγουρα|οκ|ok|οκει|okay|ενταξει|δειξε μου|ναι δειξε μου|αμε|μαλιστα|παρακαλω|ναι βεβαια|γιατι οχι|εννοειται|ναι ναι|πεσ μου",
         no: "οχι|οχι ευχαριστω|οχι τωρα|αργοτερα|ισωσ αργοτερα|δεν χρειαζεται|δε χρειαζεται|ασ ειναι|αστο|αστο καλυτερα|οχι οχι|μπα|καλυτερα οχι",
         ack: "οκ|ok|οκει|okay|ενταξει|καλα|ωραια|τελεια|σουπερ|κατανοητο|καταλαβα|αχα|α μαλιστα|μαλιστα|ενδιαφερον|ουαου|wow|σωστα|τελοσ παντων",
         why: "γιατι|γιατι αυτο|για ποιο λογο|πωσ το ξερεισ|απο που το ξερεισ|απο που το ξερεισ αυτο|ποια ειναι η πηγη|γιατι οχι|πωσ κι ετσι",
         sure: "αληθεια|σοβαρα|στα σοβαρα|εισαι σιγουροσ|εισαι σιγουρη|ισχυει|σοβαρα μιλασ",
-        again: "ξανα|παλι|ξαναπεσ το|πεσ το ξανα|πεσ το παλι|επαναλαβε|επαναλαβε το|μπορεισ να το επαναλαβεισ|τι ειπεσ|τι|οριστε|πωσ|πιο δυνατα|δεν ακουσα|δεν σε ακουσα"
+        again: "(?:μπορεισ|θα μπορουσεσ) να (?:μου )?(?:το |την )?(?:επαναλαβεισ|ξαναπεισ|πεισ)(?: (?:αυτη|αυτο|την|τη|το|τελευταια|απαντηση|ξανα|παλι))*|(?:επαναλαβε|επανελαβε|ξαναπεσ)(?: (?:μου|αυτη|αυτο|την|τη|το|τελευταια|απαντηση|παρακαλω))+|πεσ (?:μου )?(?:την απαντηση|το) (?:ξανα|παλι)|ξανα|παλι|ξαναπεσ το|πεσ το ξανα|πεσ το παλι|επαναλαβε|επαναλαβε το|μπορεισ να το επαναλαβεισ|τι ειπεσ|τι|οριστε|πωσ|πιο δυνατα|δεν ακουσα|δεν σε ακουσα"
       },
       m: {
         good: "καλα|πολυ καλα|μια χαρα|τελεια|υπεροχα|εξαιρετικα|ωραια|ολα καλα|ολα τελεια|χαρουμενοσ|χαρουμενη|ουτε καλυτερα|αριστα|σουπερ|τζαμι|μια χαρα ειμαι",
@@ -279,7 +282,7 @@
         like: "te quiero|te amo|me gustas|me quieres|te gusto|me amas|te casas conmigo|quieres casarte conmigo|tienes sentimientos|tienes novio|tienes novia",
         thanks2: "gracias por tu ayuda|gracias por la ayuda|muchas gracias por tu ayuda|gracias por todo|te lo agradezco|mil gracias por tu ayuda",
         praise: "eres (?:genial|increible|el mejor|la mejor|lo maximo|muy lista|muy listo|listo|lista|inteligente|un amor|maravilloso|maravillosa|fantastico|fantastica|un crack|una crack|buenisimo|buenisima|guay|un sol|gracioso|graciosa)|buen trabajo|bien hecho|muy bien hecho|excelente trabajo|bravo|me encanta",
-        wrong: "incorrecto|eso es incorrecto|eso no es correcto|eso esta mal|esta mal|no es verdad|eso no es verdad|falso|eso es falso|no me entiendes|no me has entendido|no me entendiste|no es lo que pregunte|no era eso|tonterias",
+        wrong: "(?:no )?(?:esa|eso|esta) no (?:era|es|fue) (?:mi pregunta|la respuesta|lo que (?:pregunte|he preguntado|queria))|respuesta (?:incorrecta|equivocada)|(?:te )?(?:pregunte|he preguntado) otra cosa|me referia a otra cosa|no (?:te )?(?:pregunte|he preguntado) eso|no me refiero a eso|no me referia a eso|incorrecto|eso es incorrecto|eso no es correcto|eso esta mal|esta mal|no es verdad|eso no es verdad|falso|eso es falso|no me entiendes|no me has entendido|no me entendiste|no es lo que pregunte|no era eso|tonterias",
         rude: "eres (?:tonto|tonta|estupido|estupida|idiota|inutil|malo|mala|aburrido|aburrida|pesado|pesada|lo peor)|tonto|tonta|idiota|estupido|inutil|no sirves para nada",
         quiet: "callate|calla|silencio|para|basta|para de hablar|deja de hablar|ya basta",
         bye: "adios|chao|chau|hasta luego|hasta pronto|hasta manana|nos vemos|hasta la proxima|me voy|tengo que irme|eso es todo|nada mas|eso era todo|cuidate|bye|hasta otra|que tengas un buen dia",
@@ -289,12 +292,13 @@
         wish: "feliz navidad|felices fiestas|feliz ano nuevo|feliz ano|prospero ano nuevo|felices pascuas|feliz pascua|felices reyes",
         bday: "es mi cumpleanos|hoy es mi cumpleanos|cumplo anos|hoy cumplo anos|cumplo [0-9]+(?: anos)?",
         nameday: "es mi santo|hoy es mi santo",
+        mean: "(?:si )?(?:eso|esto|exactamente eso) (?:es|quiero decir|queria decir|queria|quiero|mismo)(?: saber)?|(?:si )?(?:(?:me refiero|me referia) a (?:eso|esa)|a (?:eso|esa) (?:me refiero|me referia))|(?:si )?(?:correcto|exactamente|justo eso|esa|eso|asi es)",
         yes: "si|si por favor|si gracias|claro|claro que si|por supuesto|vale|ok|okay|venga|dale|de acuerdo|muestramelo|ensename|si claro|sip|bueno|por favor|adelante|seguro|exacto|como no|por que no",
         no: "no|no gracias|ahora no|mas tarde|quizas mas tarde|tal vez luego|no hace falta|no es necesario|nah|nop|para nada|mejor no|dejalo|olvidalo|no no",
         ack: "vale|ok|okay|bien|genial|perfecto|guay|estupendo|entendido|ya veo|ah|ah vale|ah ok|interesante|vaya|wow|claro|bueno|de acuerdo|anda|que bien|super|chevere",
         why: "por que|porque|por que eso|como lo sabes|como sabes eso|de donde sacas eso|de donde lo sacas|cual es tu fuente|y eso",
         sure: "en serio|de verdad|estas seguro|estas segura|es verdad|es cierto|de veras",
-        again: "otra vez|repite|repitelo|repite eso|puedes repetir|puedes repetirlo|que dijiste|que has dicho|que|como|mande|eh|no te oi|no te escuche|mas alto|de nuevo"
+        again: "(?:puedes|podrias|me puedes) (?:repetir|repetirme|decir|decirme)(?: (?:esta|esa|la|tu|ultima|eso|lo|respuesta|otra vez|de nuevo))*(?: por favor)?|repite(?: (?:esta|esa|la|tu|ultima|respuesta|por favor))+|dilo (?:otra vez|de nuevo)|otra vez|repite|repitelo|repite eso|puedes repetir|puedes repetirlo|que dijiste|que has dicho|que|como|mande|eh|no te oi|no te escuche|mas alto|de nuevo"
       },
       m: {
         good: "bien|muy bien|genial|fenomenal|estupendo|estupenda|perfecto|perfecta|de maravilla|excelente|fantastico|fantastica|super bien|todo bien|feliz|contento|contenta|de lujo|bastante bien|no me quejo",
@@ -361,7 +365,7 @@
         like: "je vous aime|je t'aime|je vous adore|je t'adore|vous m'aimez|tu m'aimes|voulez-vous m'epouser|veux-tu m'epouser|avez-vous des sentiments|as-tu des sentiments",
         thanks2: "merci pour votre aide|merci pour ton aide|merci de votre aide|merci de ton aide|merci pour tout|merci beaucoup pour votre aide|je vous remercie pour votre aide",
         praise: "(?:vous etes|tu es|t'es) (?:genial|geniale|super|formidable|le meilleur|la meilleure|intelligent|intelligente|gentil|gentille|top|parfait|parfaite|incroyable|adorable|un amour|un genie|drole)|bravo|bien joue|beau travail|bon travail|excellent travail|chapeau|trop fort|c'est genial|j'adore",
-        wrong: "faux|c'est faux|c'est pas vrai|ce n'est pas vrai|pas vrai|incorrect|c'est incorrect|n'importe quoi|c'est n'importe quoi|vous ne me comprenez pas|tu ne me comprends pas|vous n'avez pas compris|tu n'as pas compris|ce n'est pas ce que j'ai demande|c'est pas ca|ce n'est pas ca",
+        wrong: "(?:non )?ce n'(?:etait|est) pas (?:ma question|la reponse|la bonne reponse|ce que je (?:voulais|veux)|une reponse)|c'(?:etait|est) pas ma question|mauvaise reponse|j'ai demande autre chose|je voulais (?:dire )?autre chose|je n'ai pas demande (?:ca|cela)|(?:non )?je ne parlais pas de (?:ca|cela)|faux|c'est faux|c'est pas vrai|ce n'est pas vrai|pas vrai|incorrect|c'est incorrect|n'importe quoi|c'est n'importe quoi|vous ne me comprenez pas|tu ne me comprends pas|vous n'avez pas compris|tu n'as pas compris|ce n'est pas ce que j'ai demande|c'est pas ca|ce n'est pas ca",
         rude: "(?:vous etes|tu es|t'es) (?:nul|nulle|bete|stupide|idiot|idiote|inutile|debile|ennuyeux|ennuyeuse|le pire|la pire)|nul|idiot|stupide|imbecile",
         quiet: "tais-toi|tais toi|taisez-vous|taisez vous|silence|chut|stop|arrete|arretez|ca suffit|arrete de parler",
         bye: "au revoir|ciao|tchao|bye|a plus|a plus tard|a bientot|a tout a l'heure|a demain|a la prochaine|je m'en vais|je dois y aller|c'est tout|ce sera tout|rien d'autre|bonne journee|bonne soiree|adieu",
@@ -371,12 +375,13 @@
         wish: "joyeux noel|bonnes fetes|bonne annee|bonne et heureuse annee|meilleurs voeux|joyeuses paques|bon reveillon|joyeuses fetes",
         bday: "c'est mon anniversaire|j'ai mon anniversaire|j'ai [0-9]+ ans",
         nameday: "c'est ma fete",
+        mean: "(?:oui )?(?:c'est|voila|c'etait) (?:ca|cela|exactement ca|bien ca|ce que je (?:veux|voulais) (?:dire|savoir)|exact|correct)|(?:oui )?(?:exact|exactement|correct|voila|celle-la|ca)|oui (?:c'est ca|ca|cette question)",
         yes: "oui|oui merci|oui s'il vous plait|oui s'il te plait|ouais|ok|okay|d'accord|bien sur|volontiers|avec plaisir|allez|vas-y|allez-y|carrement|absolument|evidemment|pourquoi pas|montrez-moi|montre-moi|oui montrez-moi|exactement|tout a fait|yes|s'il vous plait|s'il te plait",
         no: "non|non merci|pas maintenant|plus tard|peut-etre plus tard|pas besoin|ce n'est pas la peine|c'est pas la peine|laisse tomber|laissez tomber|non non|nan|pas vraiment|ca ira",
         ack: "ok|okay|d'accord|bien|super|genial|parfait|top|cool|entendu|compris|je vois|ah|ah d'accord|interessant|waouh|wow|bon|tres bien|nickel|ca marche",
         why: "pourquoi|pourquoi ca|pourquoi donc|comment le savez-vous|comment vous savez ca|comment tu sais ca|d'ou ca vient|quelle est votre source|pourquoi pas",
         sure: "vraiment|serieusement|c'est vrai|vous etes sur|vous etes sure|t'es sur|tu es sur|ah bon|c'est sur",
-        again: "encore|repetez|repete|vous pouvez repeter|tu peux repeter|qu'avez-vous dit|qu'est-ce que vous avez dit|t'as dit quoi|quoi|comment|hein|plus fort|je n'ai pas entendu|encore une fois|une nouvelle fois"
+        again: "(?:tu peux|vous pouvez|peux[- ]tu|pouvez[- ]vous|pourriez[- ]vous|pourrais[- ]tu) (?:me )?(?:repeter|redire|le repeter|la repeter|relire)(?: (?:cette|ta|votre|la|derniere|ca|cela|reponse))*(?: (?:s'il vous plait|s'il te plait))?|repete[zr]?(?: (?:cette|ta|votre|la|derniere|ca|cela|reponse|s'il vous plait|s'il te plait))+|redi(?:s|tes)(?:-(?:le|la|moi))?(?: (?:ca|la reponse))?|encore|repetez|repete|vous pouvez repeter|tu peux repeter|qu'avez-vous dit|qu'est-ce que vous avez dit|t'as dit quoi|quoi|comment|hein|plus fort|je n'ai pas entendu|encore une fois|une nouvelle fois"
       },
       m: {
         good: "bien|tres bien|ca va bien|super|genial|parfait|parfaitement|excellent|impeccable|nickel|top|au top|en forme|en pleine forme|heureux|heureuse|content|contente|pas mal|a merveille|formidable|ca va",
@@ -443,7 +448,7 @@
         like: "ti amo|ti voglio bene|mi piaci|mi ami|mi vuoi bene|ti piaccio|mi sposi|vuoi sposarmi|hai dei sentimenti|hai il fidanzato|hai la fidanzata",
         thanks2: "grazie per l'aiuto|grazie dell'aiuto|grazie per il tuo aiuto|grazie di tutto|grazie mille per l'aiuto|ti ringrazio per l'aiuto",
         praise: "sei (?:fantastico|fantastica|grande|il migliore|la migliore|bravissimo|bravissima|bravo|brava|intelligente|gentile|un tesoro|mitico|mitica|un genio|perfetto|perfetta|forte|top|unico|unica|divertente|simpatico|simpatica)|bravo|brava|ottimo lavoro|bel lavoro|ben fatto|complimenti|mitico|evviva",
-        wrong: "sbagliato|e sbagliato|non e giusto|non e vero|falso|e falso|non e corretto|non mi capisci|non mi hai capito|non hai capito|non e quello che ho chiesto|non intendevo questo|sciocchezze|stupidaggini",
+        wrong: "(?:no )?(?:questa |quella )?non (?:era|e) (?:la mia domanda|la risposta(?: giusta)?|quello che (?:volevo|intendevo|ti ho chiesto))|(?:questa|quella) non (?:era|e) la mia domanda|risposta sbagliata|(?:ti )?ho chiesto (?:un'altra cosa|altro)|intendevo (?:un'altra cosa|altro)|non (?:ti )?ho chiesto questo|no non intendevo questo|sbagliato|e sbagliato|non e giusto|non e vero|falso|e falso|non e corretto|non mi capisci|non mi hai capito|non hai capito|non e quello che ho chiesto|non intendevo questo|sciocchezze|stupidaggini",
         rude: "sei (?:stupido|stupida|scemo|scema|idiota|inutile|cattivo|cattiva|noioso|noiosa|il peggiore|la peggiore)|stupido|scemo|idiota|inutile|non servi a niente|non capisci niente",
         quiet: "zitto|zitta|stai zitto|stai zitta|silenzio|basta|smettila|fermati|stop|smetti di parlare|taci",
         bye: "arrivederci|ciao ciao|a presto|a dopo|ci vediamo|alla prossima|a domani|devo andare|vado|me ne vado|e tutto|niente altro|nient'altro|basta cosi|buona giornata|buona serata|addio|bye",
@@ -453,12 +458,13 @@
         wish: "buon natale|buone feste|buon anno|felice anno nuovo|buona pasqua|auguri|tanti auguri|buon capodanno",
         bday: "e il mio compleanno|compio gli anni|compio [0-9]+ anni",
         nameday: "e il mio onomastico",
+        mean: "(?:si )?(?:e )?(?:questo|quello|proprio questo|proprio quello)(?: (?:intendo|intendevo|voglio|volevo|che intendo|che intendevo))?(?: (?:dire|sapere))?|(?:si )?(?:intendo|intendevo|voglio dire|volevo dire) (?:questo|quello|quella)|(?:si )?(?:corretto|giusto|esattamente|esatto)",
         yes: "si|si grazie|si per favore|certo|certamente|ok|okay|va bene|d'accordo|volentieri|con piacere|dai|vai|perche no|fammi vedere|mostrami|si fammi vedere|esatto|ovvio|ovviamente|sicuro|per favore|assolutamente|si si",
         no: "no|no grazie|non ora|adesso no|piu tardi|magari dopo|non serve|non c'e bisogno|lascia stare|lascia perdere|no no|nah|meglio di no|per niente",
         ack: "ok|okay|va bene|bene|ottimo|perfetto|fantastico|capito|ho capito|ah|ah ok|ah capito|interessante|wow|accidenti|d'accordo|certo|giusto|benissimo|figo|top",
         why: "perche|come mai|perche mai|come lo sai|come fai a saperlo|da dove lo sai|qual e la tua fonte|e perche",
         sure: "davvero|sul serio|veramente|sei sicuro|sei sicura|e vero|ma davvero",
-        again: "di nuovo|ripeti|ripetilo|puoi ripetere|puoi ripeterlo|cosa hai detto|che hai detto|cosa|come|eh|non ho sentito|piu forte|un'altra volta|ripeti per favore"
+        again: "(?:puoi|potresti|mi puoi) (?:ripetere|ripetermi|ripeterla|ridire|dire|dirlo)(?: (?:questa|la|tua|quella|ultima|questo|risposta|di nuovo|ancora))*(?: per favore)?|ripeti(?: (?:questa|la|tua|quella|ultima|questo|risposta|per favore))+|dillo (?:di nuovo|ancora)|di nuovo|ripeti|ripetilo|puoi ripetere|puoi ripeterlo|cosa hai detto|che hai detto|cosa|come|eh|non ho sentito|piu forte|un'altra volta|ripeti per favore"
       },
       m: {
         good: "bene|molto bene|benissimo|alla grande|ottimo|ottima|perfetto|perfetta|benone|tutto bene|felice|contento|contenta|fantastico|fantastica|non c'e male|non male|super|a meraviglia|tutto ok|tutto a posto",
@@ -525,7 +531,7 @@
         like: "ik hou van je|ik hou van jou|ik vind je leuk|ik vind jou leuk|hou je van mij|vind je mij leuk|wil je met me trouwen|heb je gevoelens|heb je een vriend|heb je een vriendin",
         thanks2: "bedankt voor je hulp|dank je voor je hulp|dank je wel voor je hulp|bedankt voor alles|dank voor je hulp|bedankt voor de hulp",
         praise: "(?:je|jij) bent (?:geweldig|super|top|de beste|slim|lief|leuk|fantastisch|briljant|een schat|een topper|cool|handig|perfect|grappig)|goed gedaan|knap gedaan|goed werk|prima werk|top gedaan|bravo|chapeau",
-        wrong: "fout|dat is fout|klopt niet|dat klopt niet|niet waar|dat is niet waar|onjuist|onzin|dat is onzin|je begrijpt me niet|je snapt me niet|je hebt me niet begrepen|dat bedoelde ik niet|dat vroeg ik niet",
+        wrong: "(?:nee )?dat (?:was|is) (?:mijn vraag niet|niet mijn vraag|geen antwoord(?: op mijn vraag)?|niet wat ik (?:vroeg|bedoelde|wilde weten))|verkeerd antwoord|(?:dat is )?het verkeerde antwoord|ik vroeg (?:je )?iets anders|ik bedoelde iets anders|(?:nee )?dat (?:heb ik niet gevraagd|bedoel ik niet)|fout|dat is fout|klopt niet|dat klopt niet|niet waar|dat is niet waar|onjuist|onzin|dat is onzin|je begrijpt me niet|je snapt me niet|je hebt me niet begrepen|dat bedoelde ik niet|dat vroeg ik niet",
         rude: "(?:je|jij) bent (?:dom|stom|nutteloos|irritant|saai|slecht|een idioot|waardeloos|de slechtste)|dom|stom|idioot|nutteloos|je kan niks|je kunt niks",
         quiet: "stil|wees stil|hou je mond|houd je mond|stop|stoppen|hou op|genoeg|ophouden|stil maar",
         bye: "doei|daag|tot ziens|tot straks|tot later|tot zo|tot morgen|tot de volgende keer|ik ga|ik moet gaan|ik ga ervandoor|dat was het|dat is alles|verder niks|niets meer|fijne dag|doeg|houdoe|bye|ciao|later",
@@ -534,12 +540,13 @@
         laugh: "haha|hahaha|hihi|hehe|lol|xd|grappig|wat grappig|heel grappig",
         wish: "fijne kerst|vrolijk kerstfeest|prettige kerstdagen|fijne feestdagen|gelukkig nieuwjaar|gelukkig nieuw jaar|prettige feestdagen|fijne jaarwisseling|vrolijk pasen|fijne paasdagen|de beste wensen",
         bday: "ik ben jarig|het is mijn verjaardag|is mijn verjaardag|ik word [0-9]+|ik ben [0-9]+ geworden",
+        mean: "(?:ja )?(?:dat|dit|precies dat) (?:bedoel|bedoelde|wil|wilde) ik(?: weten)?|(?:ja )?(?:ik bedoel dat|dat klopt|klopt|dat is het|precies(?: dat)?|juist|dat)",
         yes: "ja|ja graag|graag|ja hoor|jazeker|zeker|tuurlijk|natuurlijk|ok|oke|okay|prima|is goed|goed|doe maar|laat maar zien|ja laat zien|ja doe maar|zeker weten|absoluut|waarom niet|precies|yes|jep|jawel|alsjeblieft|alstublieft",
         no: "nee|nee dank je|nee bedankt|nee hoor|nu niet|later|misschien later|hoeft niet|niet nodig|laat maar|laat maar zitten|nee nee|nah|liever niet|niet echt",
         ack: "ok|oke|okay|prima|goed|top|super|mooi|fijn|leuk|cool|perfect|duidelijk|begrepen|ik snap het|ah|aha|oh|interessant|wauw|wow|nice|helder|is goed|in orde",
         why: "waarom|hoezo|waarom dat|hoe weet je dat|hoe weet jij dat|waar haal je dat vandaan|wat is je bron|waarom niet|hoe dan",
         sure: "echt|echt waar|serieus|meen je dat|weet je het zeker|klopt dat|is dat zo|is dat waar",
-        again: "nog een keer|nog eens|herhaal|herhaal dat|herhaal eens|kun je dat herhalen|wat zei je|wat zeg je|wat|he|huh|sorry wat|harder|ik hoorde je niet|ik heb je niet gehoord|opnieuw"
+        again: "(?:kun|kan|zou|wil) (?:je|jij) (?:(?:dit|dat|het|dit|deze|je|jouw|laatste|antwoord|alsjeblieft|nog|een|eens|keer) ?)+(?:herhalen|zeggen|voorlezen)(?: alsjeblieft)?|herhaal(?: (?:dit|dat|het|je|laatste|antwoord|alsjeblieft|nog eens))+|zeg (?:dat|het) nog (?:eens|een keer)|nog een keer|nog eens|herhaal|herhaal dat|herhaal eens|kun je dat herhalen|wat zei je|wat zeg je|wat|he|huh|sorry wat|harder|ik hoorde je niet|ik heb je niet gehoord|opnieuw"
       },
       m: {
         good: "goed|heel goed|prima|uitstekend|super|geweldig|top|perfect|fantastisch|goed hoor|prima hoor|blij|vrolijk|gelukkig|niet slecht|best goed|lekker|alles goed|alles top",
@@ -605,7 +612,7 @@
         like: "kocham cie|lubie cie|kochasz mnie|lubisz mnie|wyjdziesz za mnie|ozenisz sie ze mna|masz uczucia|masz chlopaka|masz dziewczyne",
         thanks2: "dziekuje za pomoc|dzieki za pomoc|dziekuje za wszystko|dzieki za wszystko|bardzo dziekuje za pomoc|wielkie dzieki za pomoc",
         praise: "jestes (?:super|swietny|swietna|wspanialy|wspaniala|najlepszy|najlepsza|madry|madra|kochany|kochana|genialny|genialna|fajny|fajna|niesamowity|niesamowita|ekstra|zabawny|zabawna)|dobra robota|swietna robota|brawo|gratulacje|super robota|tak trzymaj|rewelacja",
-        wrong: "to zle|nieprawda|to nieprawda|to nie prawda|bledne|to bledne|to nie tak|nie tak|bzdura|bzdury|nie rozumiesz mnie|nie zrozumiales mnie|nie zrozumialas mnie|nie o to pytalem|nie o to pytalam|nie o to mi chodzilo",
+        wrong: "(?:nie )?to nie (?:bylo|jest) (?:moje pytanie|odpowiedz(?: na moje pytanie)?|to o co pytalem|to o co pytalam)|(?:zla|bledna) odpowiedz|pytal(?:em|am) o cos innego|chodzilo mi o cos innego|(?:nie )?nie (?:o to mi chodzi|to mialem na mysli|to mialam na mysli)|to zle|nieprawda|to nieprawda|to nie prawda|bledne|to bledne|to nie tak|nie tak|bzdura|bzdury|nie rozumiesz mnie|nie zrozumiales mnie|nie zrozumialas mnie|nie o to pytalem|nie o to pytalam|nie o to mi chodzilo",
         rude: "jestes (?:glupi|glupia|beznadziejny|beznadziejna|bezuzyteczny|bezuzyteczna|nudny|nudna|okropny|okropna|najgorszy|najgorsza|idiota)|glupi|idiota|nic nie umiesz",
         quiet: "cicho|badz cicho|zamknij sie|przestan|stop|dosc|wystarczy|przestan mowic|cisza|milcz",
         bye: "do widzenia|do zobaczenia|na razie|pa|pa pa|papa|narka|nara|do jutra|do nastepnego razu|musze isc|ide|to wszystko|nic wiecej|to tyle|milego dnia|trzymaj sie|zegnaj|bye",
@@ -615,12 +622,13 @@
         wish: "wesolych swiat|wesolych swiat bozego narodzenia|szczesliwego nowego roku|wszystkiego dobrego w nowym roku|wesolego alleluja|wesolych swiat wielkanocnych|zdrowych swiat|spokojnych swiat|do siego roku",
         bday: "mam urodziny|to moje urodziny|koncze [0-9]+ lat|skonczylem [0-9]+ lat|skonczylam [0-9]+ lat",
         nameday: "mam imieniny|to moje imieniny|obchodze imieniny",
+        mean: "(?:tak )?(?:wlasnie |dokladnie )?(?:o to|to|o to wlasnie)(?: mi)? (?:chodzi|chodzilo|mam na mysli|mialem na mysli|mialam na mysli)|(?:tak )?(?:zgadza sie|wlasnie to|dokladnie to|wlasnie|to|racja|o to)",
         yes: "tak|tak prosze|tak dziekuje|jasne|oczywiscie|pewnie|ok|okej|okay|dobrze|dobra|zgoda|prosze|chetnie|z checia|pokaz|pokaz mi|tak pokaz|no pewnie|jak najbardziej|czemu nie|dokladnie|tak tak|no",
         no: "nie|nie dziekuje|nie teraz|pozniej|moze pozniej|nie trzeba|nie potrzeba|niewazne|daj spokoj|nie nie|raczej nie|wcale|zostaw",
         ack: "ok|okej|okay|dobrze|dobra|super|swietnie|fajnie|spoko|git|rozumiem|jasne|aha|ach|aha rozumiem|ciekawe|wow|no dobra|w porzadku|ekstra",
         why: "dlaczego|czemu|po co|dlaczego tak|czemu tak|skad wiesz|skad to wiesz|skad to masz|jakie jest twoje zrodlo|dlaczego nie",
         sure: "naprawde|serio|na pewno|jestes pewien|jestes pewna|to prawda|czy to prawda|powaznie",
-        again: "jeszcze raz|powtorz|powtorz to|mozesz powtorzyc|co powiedziales|co powiedzialas|co mowisz|co|slucham|ze co|glosniej|nie uslyszalem|nie uslyszalam|nie slyszalem|nie slyszalam"
+        again: "(?:czy )?(?:mozesz|moglbys|moglabys) (?:prosze )?(?:to )?(?:powtorzyc|powiedziec|przeczytac)(?: (?:te|ta|to|swoja|ostatnia|odpowiedz|jeszcze raz|prosze))*|powtorz(?: (?:te|ta|to|swoja|ostatnia|odpowiedz|prosze|mi))+|powiedz to jeszcze raz|jeszcze raz|powtorz|powtorz to|mozesz powtorzyc|co powiedziales|co powiedzialas|co mowisz|co|slucham|ze co|glosniej|nie uslyszalem|nie uslyszalam|nie slyszalem|nie slyszalam"
       },
       m: {
         good: "dobrze|bardzo dobrze|swietnie|super|ekstra|wspaniale|doskonale|znakomicie|w porzadku|szczesliwy|szczesliwa|zadowolony|zadowolona|niezle|calkiem dobrze|fantastycznie|rewelacyjnie|git|spoko|wszystko dobrze",
@@ -687,7 +695,7 @@
         like: "amo-te|amo te|adoro-te|gosto de ti|gosto de voce|gosta de mim|gostas de mim|ama-me|amas-me|casa comigo|quer casar comigo|tem sentimentos|tens sentimentos|tem namorado|tem namorada",
         thanks2: "obrigado pela ajuda|obrigada pela ajuda|obrigado por tudo|obrigada por tudo|muito obrigado pela ajuda|muito obrigada pela ajuda|agradeco a ajuda",
         praise: "(?:voce e|e|es) (?:fantastico|fantastica|o melhor|a melhor|incrivel|espetacular|inteligente|esperto|esperta|querido|querida|genial|top|um amor|maravilhoso|maravilhosa|engracado|engracada)|bom trabalho|muito bem feito|bem feito|excelente trabalho|parabens|bravo",
-        wrong: "errado|esta errado|isso esta errado|nao esta certo|nao e verdade|isso nao e verdade|falso|incorreto|isso e mentira|nao me percebe|nao me percebeu|nao percebeu|nao me entendeu|nao foi isso que perguntei|nao era isso|disparate|que disparate",
+        wrong: "(?:nao )?(?:essa|esta|isso) nao (?:era|e|foi) (?:a minha pergunta|a resposta|o que (?:eu )?(?:perguntei|queria))|nao (?:era|e|foi) a minha pergunta|resposta (?:errada|incorreta)|perguntei outra coisa|queria dizer outra coisa|nao perguntei isso|nao me refiro a isso|nao era isso que (?:eu )?queria|errado|esta errado|isso esta errado|nao esta certo|nao e verdade|isso nao e verdade|falso|incorreto|isso e mentira|nao me percebe|nao me percebeu|nao percebeu|nao me entendeu|nao foi isso que perguntei|nao era isso|disparate|que disparate",
         rude: "(?:voce e|e|es) (?:estupido|estupida|burro|burra|idiota|inutil|chato|chata|parvo|parva|o pior|a pior)|estupido|burro|idiota|inutil|parvo|nao serves para nada|nao serve para nada",
         quiet: "cala-te|cala te|cale-se|silencio|para|pare|chega|basta|para de falar|pare de falar",
         bye: "adeus|tchau|xau|ate logo|ate ja|ate breve|ate amanha|ate a proxima|vou-me embora|tenho de ir|tenho que ir|e tudo|mais nada|e so|so isso|tenha um bom dia|bye|fique bem|fica bem",
@@ -696,12 +704,13 @@
         laugh: "haha|hahaha|kkk|kkkk|rsrs|lol|xd|que piada|tem piada|que engracado|engracado|muito engracado",
         wish: "feliz natal|boas festas|feliz ano novo|feliz ano|bom ano|prospero ano novo|feliz pascoa|boa pascoa|santo natal",
         bday: "faco anos|e o meu aniversario|faco [0-9]+ anos|fiz [0-9]+ anos",
+        mean: "(?:sim )?(?:e|era) (?:isso (?:que|o que) (?:eu )?(?:quero|queria)(?: dizer| saber)?|isso|isso mesmo|essa|o que (?:quero|queria) (?:dizer|saber))|(?:sim )?(?:isso mesmo|quero dizer isso|queria dizer isso|correto|certo|essa|exatamente isso|refiro-me a isso)",
         yes: "sim|sim por favor|sim obrigado|sim obrigada|claro|claro que sim|com certeza|ok|okay|esta bem|ta bem|pode ser|de acordo|combinado|mostre|mostre-me|mostra|mostra-me|sim mostre|isso|exato|exatamente|por favor|porque nao|pois claro|sim sim",
         no: "nao|nao obrigado|nao obrigada|agora nao|mais tarde|talvez mais tarde|nao e preciso|nao precisa|deixe|deixa|deixe estar|deixa estar|esquece|esqueca|nao nao|nem pensar|melhor nao",
         ack: "ok|okay|esta bem|ta bem|bem|otimo|perfeito|fixe|boa|percebido|entendido|percebi|entendi|ah|ah ok|ah sim|interessante|uau|wow|certo|pronto|muito bem",
         why: "porque|porque e que|porque isso|por que|como sabe|como sabes|como sabe isso|de onde vem isso|onde foi buscar isso|qual e a sua fonte|como assim",
         sure: "a serio|serio|de verdade|tem a certeza|tens a certeza|e verdade|e mesmo|mesmo|verdade",
-        again: "outra vez|repita|repete|repita por favor|pode repetir|podes repetir|o que disse|o que disseste|o que|como|hum|mais alto|nao ouvi|nao percebi|nao entendi|de novo|mais uma vez"
+        again: "(?:pode|podes|podia|podias|consegue) (?:repetir|dizer|dizer-me|repetir-me)(?: (?:esta|essa|a|sua|tua|ultima|isso|resposta|outra vez|de novo))*(?: por favor)?|(?:repita|repete)(?: (?:esta|essa|a|sua|tua|ultima|isso|resposta|por favor))+|diga (?:isso )?(?:outra vez|de novo)|outra vez|repita|repete|repita por favor|pode repetir|podes repetir|o que disse|o que disseste|o que|como|hum|mais alto|nao ouvi|nao percebi|nao entendi|de novo|mais uma vez"
       },
       m: {
         good: "bem|muito bem|otimo|otima|optimo|excelente|perfeito|perfeita|fantastico|fantastica|tudo bem|tudo otimo|feliz|contente|nada mal|maravilhoso|maravilhosa|lindamente|as mil maravilhas|tudo bom",
@@ -767,7 +776,7 @@
         like: "seni seviyorum|senden hoslaniyorum|beni seviyor musun|benden hoslaniyor musun|benimle evlenir misin|duygularin var mi|sevgilin var mi",
         thanks2: "yardimin icin tesekkurler|yardimin icin tesekkur ederim|her sey icin tesekkurler|her sey icin tesekkur ederim|yardimin icin sagol",
         praise: "(?:sen )?(?:harikasin|mukemmelsin|supersin|en iyisisin|akillisin|tatlisin|bir tanesin|efsanesin|dahisin|muthissin|komiksin)|aferin|aferin sana|bravo|eline saglik|harika is|iyi is|helal|helal olsun|tebrikler",
-        wrong: "yanlis|bu yanlis|dogru degil|bu dogru degil|yanlis bilgi|hatali|sacma|sacmalik|beni anlamadin|anlamadin|beni anlamiyorsun|bunu sormadim|onu kastetmedim|alakasiz",
+        wrong: "(?:hayir )?(?:bu )?(?:benim )?sorum bu degildi|(?:hayir )?(?:bu|o) (?:benim )?(?:sorum|sordugum sey|cevap) degil(?:di)?|yanlis cevap|baska bir sey sordum|baska bir sey kastettim|(?:hayir )?(?:bunu|onu) (?:sormadim|kastetmedim|demek istemedim)|yanlis|bu yanlis|dogru degil|bu dogru degil|yanlis bilgi|hatali|sacma|sacmalik|beni anlamadin|anlamadin|beni anlamiyorsun|bunu sormadim|onu kastetmedim|alakasiz",
         rude: "(?:sen )?(?:aptalsin|salaksin|gerizekalisin|ise yaramazsin|kotusun|sikicisin|berbatsin|en kotususun)|aptal|salak|gerizekali|ise yaramaz|hicbir ise yaramiyorsun",
         quiet: "sus|sessiz ol|kes sesini|dur|yeter|konusma|sus artik|tamam yeter",
         bye: "hosca kal|gule gule|gorusuruz|gorusmek uzere|sonra gorusuruz|yarin gorusuruz|bay bay|bye|kendine iyi bak|gitmem lazim|gidiyorum|bu kadar|baska bir sey yok|hepsi bu|hadi bay|eyvallah",
@@ -776,12 +785,13 @@
         laugh: "haha|hahaha|hehe|hihi|ahahah|lol|xd|komik|cok komik",
         wish: "mutlu noeller|iyi noeller|mutlu yillar|yeni yilin kutlu olsun|iyi yillar|bayramin kutlu olsun|iyi bayramlar|bayramin mubarek olsun|mutlu bayramlar|kandilin kutlu olsun|hayirli kandiller|nice yillara",
         bday: "dogum gunum|dogum gunum var|benim dogum gunum|[0-9]+ yasina girdim|[0-9]+ yasina giriyorum",
+        mean: "(?:evet )?(?:bunu|onu|tam bunu|tam olarak bunu) (?:kastettim|kastediyorum|demek istedim|soruyorum|sordum|istiyorum)|(?:evet )?(?:dogru|aynen(?: oyle)?|tam olarak|oyle|bu|o|iste bu|evet bu)",
         yes: "evet|evet lutfen|evet tesekkurler|tabii|tabii ki|tabi|tabi ki|elbette|olur|tamam|ok|okey|peki|goster|goster bana|evet goster|kesinlikle|neden olmasin|aynen|lutfen|hay hay|evet evet",
         no: "hayir|hayir tesekkurler|hayir sagol|simdi degil|sonra|belki sonra|gerek yok|gerekmez|bosver|bos ver|istemiyorum|yok|yok sagol|yok tesekkurler|hayir hayir|kalsin",
         ack: "tamam|ok|okey|peki|iyi|guzel|harika|super|anladim|anlasildi|ha|ha tamam|hmm|ilginc|vay|vay be|wow|oldu|tamamdir|cok guzel",
         why: "neden|niye|nicin|neden oyle|niye oyle|nereden biliyorsun|bunu nereden biliyorsun|kaynagin ne",
         sure: "gercekten mi|cidden mi|cidden|emin misin|dogru mu|gercek mi|sahi mi|sahiden mi",
-        again: "tekrar|tekrar et|tekrarla|tekrar soyle|bir daha soyle|bir daha|ne dedin|ne|efendim|anlamadim|duyamadim|duymadim|yuksek sesle|daha yuksek sesle"
+        again: "(?:(?:bu|bunu|son|cevabi|yaniti|cevabini|yanitini|bana|lutfen) )*(?:tekrar(?:lar misin| eder misin| edebilir misin| soyler misin|layabilir misin| oku| et)|bir daha (?:soyler misin|soyle|oku))(?: lutfen)?|(?:(?:bu|son) )?(?:cevabi|yaniti) (?:tekrarla|tekrar et|tekrar soyle)|tekrar|tekrar et|tekrarla|tekrar soyle|bir daha soyle|bir daha|ne dedin|ne|efendim|anlamadim|duyamadim|duymadim|yuksek sesle|daha yuksek sesle"
       },
       m: {
         good: "iyiyim|iyi|cok iyi|cok iyiyim|harika|harikayim|super|superim|mukemmel|mukemmelim|fena degil|fena degilim|gayet iyi|gayet iyiyim|mutluyum|keyfim yerinde|bomba gibiyim|turp gibiyim|sukur iyiyim|cok sukur",
@@ -910,10 +920,11 @@
     lastGuess = window.livoGuessed || null;
     if (!raw) return null;
     if (!q) q = raw; // nur Füllwörter ("echt?", "wirklich?")
+    if (/,/.test(raw)) raw = raw.replace(/,/g, " ").replace(/\s+/g, " ").trim();
     var p = pending(), hit = function (k) { return m[k].test(raw) || m[k].test(q); };
     // 1. Antwort auf Livos Angebot: "Ja" / "Nein"
     if (p && p.k !== "mood") {
-      if (hit("yes")) {
+      if (hit("yes") || hit("mean")) { // auch "Ja, das meine ich"
         pend = null;
         if (p.k === "guess") return { ask: lastGuess.q };
         if (p.k === "offer") return { t: l.R.go, go: "open" };
@@ -957,7 +968,7 @@
     // 7. Kurze Antworten ohne Angebot davor
     if (hit("yes") && !m.ack.test(q)) return { t: say(l, "yes0") };
     if (hit("no")) return { t: say(l, "no0") };
-    if (hit("ack") || hit("yes")) return { t: say(l, "ack") };
+    if (hit("ack") || hit("yes") || hit("mean")) return { t: say(l, "ack") };
     return null;
   };
   // Ist der Satz Small Talk? (name.js: "Guten Morgen" oder "Gut" ist kein Vorname, "benim adım ne" keine Vorstellung) - ohne Nebenwirkung

@@ -1058,7 +1058,7 @@
     var l = window.livoLast;
     if (l && l.n === my) { l.t = text; l.kind = k; }
   }
-  function answerAll(text, force, spoken) {
+  function answerAll(text, force, spoken, noWay) {
     var typed = text;
     if (typeof LANG !== "undefined" && LANG === "de") text = deUml(text, true); // "naechste Woche" wie "nächste Woche"
     window.livoSource = null; // Quelle einer Antwort aus der Wissensdatenbank (app.js zeigt den Link)
@@ -1094,6 +1094,22 @@
     // Nachfrage zu einer Antwort aus dem Fragenkatalog: "Und bei Katzen?", "Und wie oft?"
     var country = force ? land(text) : null; // Länderwissen (laender.js): "Hauptstadt von Spanien", "Vorwahl Griechenland"
     if (country) return country;
+    // Entfernung zwischen zwei Orten (weit.js). Keine zwei Orte gefunden: Die Frage läuft noch einmal ohne diesen Schritt
+    var way = null;
+    try { way = force && askMode && !noWay && typeof livoWeit === "function" ? livoWeit(text, simple(text)) : null; } catch (e) { way = null; }
+    if (way) {
+      var mine = ++askNo;
+      kind = "calc";
+      way.later.then(function (r) {
+        var heard = document.getElementById("heard"), again;
+        if (mine !== askNo || !askMode || !heard || listening) return;
+        if (r) { heard.textContent = r.text; lastAnswer(mine, r.text, "calc"); speak(null, r.text); return; }
+        again = answerAll(typed, force, spoken, true) || "";
+        heard.textContent = again;
+        if (window.livoLast && livoLast.n === mine) { livoLast.n = askNo; livoLast.t = again; livoLast.kind = kind; }
+      });
+      return way.now;
+    }
     var more = force ? katalog("next", text) : null;
     if (more) { ++askNo; speak(null, more); return more; }
     if (force) {
@@ -1266,11 +1282,38 @@
 
   // Welche Frage, welcher Zeitraum? Reihenfolge zählt: Besonderes vor Allgemeinem
   // ("übernächste Woche" vor "nächste Woche", "am 17. Januar" ist ein Tag, "im Januar" ein Monat).
+  function bareWords(s) { // Zahl der Wörter ohne Zahlen, Monate und Wochentage
+    var L = (typeof LEX !== "undefined" && LEX[LANG]) || {}, d = {};
+    [L.weekdays, L.months].forEach(function (o) { Object.keys(o || {}).forEach(function (w) { d[plain(w)] = 1; }); });
+    return s.split(/[^\p{L}\d']+/u).filter(function (w) { return w && !/^\d/.test(w) && !d[w]; }).length;
+  }
+  // Wörter, die nach dem eigenen Kalender fragen (0: immer, 1: nur in kurzen Fragen) - dann keine Gegenprobe
+  var AGENDA = {
+    de: [/(termin|frist|(^| )(uber)?fallig|anstehen|ansteht|eingetragen|geplant|geburtstag|erinner|kalender|ablauf|lauft (.* )?ab( |$))/, /(^| )(passiert|machen|mache|tun|los|steht|stehen|an|vor|programm|wichtig\S*)( |$)/],
+    en: [/(appointment|deadline|(^| )(over)?due( |$)|schedul|planned|birthday|remind|calendar|expir|coming up)/, /(^| )(happens|do|on|happening|up|plans?|events?|important)( |$)/],
+    el: [/(ραντεβου|προθεσμι|ληγ|ληξ|γενεθλι|υπενθυμ|ημερολογι|εκκρεμ|προγραμματισ)/, /(^| )(γινεται|κανω|πρεπει|εχω|εχουμε|υπαρχει|υπαρχουν|παιζει|προγραμμα)( |$)/],
+    es: [/((^| )citas?( |$)|plazo|venc|pendiente|agenda|cumple|recordator|calendario|caduc|previst)/, /(^| )(hacer|debo|hay|tengo|tenemos|toca|programa|planes|pasa)( |$)/],
+    fr: [/(rendez|(^| )rdv|echeance|prevu|agenda|anniversaire|rappel|expir|calendrier|en retard)/, /(^| )(dois-je|faire|passe-t-il|y a|y a-t-il|qu'y a-t-il|programme|passe|important\S*)( |$)/],
+    it: [/(appuntament|scad|agenda|complean|promemoria|previst|calendario|in ritardo)/, /(^| )(devo|fare|c'e|ci sono|programma|succede|importante)( |$)/],
+    nl: [/(afspra|deadline|verloop|verval|verjaar|agenda|gepland|herinner|kalender|te laat)/, /(^| )(moet|doen|staat|staan|programma|gebeurt|is er)( |$)/],
+    pl: [/(termin|wizyt|uplywa|mija|zaplanow|urodzin|przypom|kalendarz|zaleg)/, /(^| )(musze|robic|mam|mamy|jest|sa|dzieje|plan\S*)( |$)/],
+    pt: [/(consulta|compromiss|prazo|venc|agenda|aniversari|lembret|previst|calendario|atrasad|expir)/, /(^| )(fazer|devo|ha|tenho|temos|programa|acontece)( |$)/],
+    tr: [/(randevu|tarih|dogum gun|hatirlat|takvim|doluyor|bitiyor|gecik|planl)/, /(^| )(yapmam|yapmaliyim|var|yok|oluyor|program\S*)( |$)/]
+  };
   function resolve(text, s, A, Q) {
     var X = lbl(), R = RANGE[LANG] || RANGE.en, t0 = today(), y0 = t0.getFullYear(), count = Q.count.test(s), m;
     var W = WHEN[LANG] || WHEN.en;
     var daily = whenKatalog(text, s);
     if (daily) return daily;
+    // Gegenprobe (25.12.2026): Geht es überhaupt um eigene Fristen? "Wie viele Einwohner hat Rhodos?", "Fährt am Sonntag eine
+    // Fähre nach Symi?" fragen nach etwas anderem: Wissen, "Meinst du …?" oder ehrlich "weiß ich nicht"
+    var other = null;
+    try { other = askMode && window.livoKatalog && !livoKatalog.personal(text) && !(LANG === "tr" && /m (var|yok)( |$)/.test(s)) && !SHOW.test(s) && typeof livoUnsure === "function" && whenFit(s) < 0.3 ? livoUnsure(text, s, W.stop + " " + (TOPIC_STOP[LANG] || "")) : null; } catch (e) { other = null; }
+    var near = other && !count ? whenAnswer(s) : null; // "Wann muss ich die Stromrechnung bezahlen?" -> "Rechnung, Stadtwerke"
+    var core = bareWords(s); // nur ganze Fragen: "am 12. Januar", "die nächsten 14 Tage" meinen den Kalender
+    if (other && (core < 4 || !(/[?¿]/.test(text) || (LANG === "el" && /;\s*$/.test(text)) || (typeof livoAsks === "function" && livoAsks(s))))) other = null;
+    if (other && ((AGENDA[LANG] || AGENDA.en)[0].test(s) || ((other.n < 4 || core < 6) && (AGENDA[LANG] || AGENDA.en)[1].test(s)))) other = null;
+    if (other && !(near && near !== W.none) && (other.n > 1 || (count && other.k !== "none"))) { var said = wissenReply(text); if (said) return said; kind = "help:miss"; return noted() || other.t; }
     // "Wann ist mein nächster Arzttermin?": mit Thema die nächste Frist dazu (nichts gefunden: das sagen, wenn mit "Wann"
     // gefragt), ohne Thema ("Was ist die nächste Frist?") die nächste überhaupt
     if (Q.next1.test(s) && !count) {

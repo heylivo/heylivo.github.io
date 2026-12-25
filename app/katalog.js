@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 95; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 96; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -609,7 +609,7 @@
   // Bedeutungssuche (ml.js): hits = [[Nr, Ähnlichkeit]] vom Modell. Ähnlich heißt nicht gleich ("Was kostet ein Kilo Kartoffeln?" /
   // "Wie viel wiegt eine Kartoffel?"), darum: sure = Modell und Wörter sind sich einig -> Antwort; sonst nur "Meinst du: …?"
   // { e: Eintrag, sure: true/false } oder null. Persönliche Fragen ("Wann ist mein Zahnarzttermin?") nie.
-  var ML_SURE = 0.72, ML_EARLY = 0.76, ML_WORDS = 0.5, ML_GAP = 0.05, ML_MAYBE = 0.64, ML_LOW = 0.55;
+  var ML_SURE = 0.72, ML_EARLY = 0.76, ML_WORDS = 0.5, ML_GAP = 0.05, ML_MAYBE = 0.64, ML_LOW = 0.55, ML_NEAR = 0.66;
   function meant(text, hits) {
     var l = lang(), d = data[l], s = simple(text), T = d && typesOf(text, l), my;
     if (!d || !hits || !hits.length || s.split(" ").length < 2 || L[l].own.test(s) || L[l].never.test(s)) return null;
@@ -627,7 +627,25 @@
     return { e: e.r, s: a[1], w: w, sure: !my && fits && !(T && T.cost && !e.types.cost) && a[1] >= (T && T.cost ? 0.8 : ML_SURE) && w >= ML_WORDS && w >= top && a[1] - (b ? b[1] : 0) >= ML_GAP };
   }
 
-  function byMl(text) { var m = root.livoMl && livoMl.get(text); return m ? meant(text, m.hits) : null; }
+  // Gegenprobe (25.12.2026): Passt die Antwort zur Art der Frage? "Wie hoch / schwer / schnell / alt …?" braucht eine Zahl mit der
+  // richtigen Einheit in der Antwort - "Wie hoch ist der Turm von Pisa?" ist nicht "Warum ist der Turm von Pisa schief?"
+  var UNIT = {
+    kg: [/(^| )(schwer|heavy|weigh\S*|βαρ\S*|ζυγιζ\S*|pesa\S*|pesan\S*|lourd\S*|pese|zwaar|weegt|ciezk\S*|wazy|agir\S*)( |$)/, /\d[^.]*?( |^)?(kg|kilo\S*|κιλ\S*|gram\S*|γραμμ\S*|ton\S*|τον\S*|pound\S*|libras?)/i],
+    m: [/(^| )(hoch|tief|tall|high|deep|ψηλ\S*|βαθ\S*|alto|alta|haut\S*|hondo|honda|profond\S*|profund\S*|hoog|diep|wysok\S*|glebok\S*|yuksek\S*|derin\S*)( |$)/, /\d[^.]*?(meter|metre|metr|metro|mètre|metra|μέτρ|χιλιόμ|kilom|quil|cm|zentim|centim|mil|feet|foot| km| m[ .,])/i],
+    v: [/(^| )(schnell|fast|γρηγορ\S*|rapid\S*|vite|veloc\S*|snel|szybk\S*|hizli\S*)( |$)/, /\d[^.]*?(km|kilom|χιλιόμ|χλμ|quil|mil|mph)/i]
+  };
+  function unitOk(text, r) {
+    var s = simple(text), T = typesOf(text, lang()), k;
+    if (!T || !T.size) return true;
+    for (k in UNIT) if (UNIT[k][0].test(s)) {
+      if (r.f.some(function (f) { return UNIT[k][0].test(simple(f)); })) return true; // genau danach gefragt
+      return UNIT[k][1].test(r.a);
+    }
+    return true;
+  }
+  // "Meinst du: …?" nur, wenn es wirklich nahe liegt: sehr ähnlich, oder ähnlich und die Wörter passen auch
+  function byMl(text) { var r = byMl0(text); return r && unitOk(text, r.e) && (r.sure || r.s >= ML_NEAR || r.w >= ML_WORDS) ? r : null; }
+  function byMl0(text) { var m = root.livoMl && livoMl.get(text); return m ? meant(text, m.hits) : null; }
   function dbMl(text) { return root.livoMl && root.livoWissen && livoWissen.meant ? livoWissen.meant(text, ML_MAYBE) : null; }
 
   function country() {
@@ -696,7 +714,7 @@
       var how = L[l] && L[l].howto.test(simple(text));
       if (L[l] && L[l].mine.test(simple(text)) && !how && !(T && (T.often || T.much || T.may))) return null;
       var r = find(text, { min: how && !(T && (T.often || T.much || T.may)) && L[l].mine.test(simple(text)) ? 0.85 : SURE });
-      return r ? give(r) : null;
+      return r && unitOk(text, r) ? give(r) : null;
     },
     // "Wann …?" (greeting.js): fit = wie gut die eigenen Fristen passen (0 … 1). Wörtlich im Katalog: Antwort, wenn keine
     // eigene Frist mindestens zur Hälfte passt; nur ähnlich: wenn gar keine passt und der Treffer sicher ist
@@ -708,9 +726,11 @@
       var r = rank(text, l, d), a = r[0], b = r[1];
       return a && a.n > 1 && a.s >= SURE && !(b && a.s - b.s < GAP) ? give(a.e) : null;
     },
+    // Fragt der Satz nach eigenen Dingen ("mein", "habe ich", "Wann ist …")?
+    personal: function (text) { var l = lang(), s = simple(text); return !L[l] || L[l].mine.test(s) || L[l].own.test(s); },
     has: function (text) { var d = data[lang()], s = simple(text), x = d && d.exact[s]; return !!x && x.g !== "heylivo" && s.split(" ").length > 2; },
     // Ganz am Ende, wenn sonst niemand antwortet: etwas großzügiger
-    late: function (text) { var r = find(text, { min: LATE }); return r ? give(r) : null; },
+    late: function (text) { var r = find(text, { min: LATE }); return r && unitOk(text, r) ? give(r) : null; },
     // Antworten die Regeln schon sicher? Dann wartet app.js nicht auf die Bedeutungssuche
     fast: function (text) {
       var a = told, b = root.livoSource, c = root.livoOffer, K = root.livoKatalog, r = false;
