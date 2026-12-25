@@ -43,12 +43,19 @@ jobs:
     outputs:
       ready: ${{ steps.secrets.outputs.ready }}
     steps:
+      - uses: actions/checkout@v4
+
       - id: secrets
         env:
+          EVENT: ${{ github.event_name }}
           USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
         run: |
-          if [ -n "$USER_ID" ] && [ -n "$TOKEN" ]; then
+          # On its dates the "Frag Livo" image (frag-post.yml) replaces the daily post
+          if [ "$EVENT" = "schedule" ] && grep "^\"$(TZ=Europe/Berlin date +%F)\"" automation/frag/frag.csv > /dev/null; then
+            echo "Today frag-post.yml posts instead."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          elif [ -n "$USER_ID" ] && [ -n "$TOKEN" ]; then
             echo "ready=true" >> "$GITHUB_OUTPUT"
           else
             echo "Instagram secrets not set yet - nothing to post."

@@ -1,0 +1,49 @@
+name: Frag Livo images
+
+# Posts the images from automation/frag/frag.csv (what Frag Livo can do) to the heylivo
+# Instagram account on their dates (python automation/post_frag.py). On these dates the daily
+# post (daily-post.yml) stays silent. A push never posts anything; to stop the series, delete
+# the open rows in frag.csv.
+
+on:
+  schedule:
+    # 15:30 UTC = 16:30 in Germany, 17:30 in Greece in winter (GitHub may start it later)
+    - cron: "30 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests==2.32.3
+
+      - name: Post the image that is due
+        working-directory: automation
+        env:
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: python post_frag.py
+
+      - name: Remember what was posted
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add automation/frag/frag.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: Frag Livo image posted"
+          git pull --rebase
+          git push
