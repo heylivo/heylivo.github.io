@@ -543,3 +543,177 @@
 = Feed birds, shake heavy snow off branches and water overwintering pots now and then. Order seeds, check stored vegetables and plan the beds.
 > Order seeds | y01-15
 # Tipp
+
+2403 My lawn is yellow, what can I do?
+~ yellow lawn | brown grass | lawn dried out
+= It mostly lacks water or nutrients. Water long and deep once a week instead of a little daily, and leave at least 5 centimetres when mowing. Feed it in spring and autumn.
+> Feed the lawn | m6
+# Tipp
+
+2404 What helps against dandelions in the lawn?
+~ dandelions in the lawn | weeds in the grass | remove dandelions
+= Lift out the whole root with a weeding tool, best after rain. If the lawn grows thickly, weeds have little room.
+> Dig out dandelions | i7
+# Tipp
+
+2405 What helps against mildew?
+~ powdery mildew | white coating on leaves | mildew on cucumbers
+= Cut off affected leaves and put them in the rubbish. Spray the others with one part milk and nine parts water, several times a week. Don't plant too close together.
+> Spray plants against mildew | i3
+# Tipp
+
+2406 What do I do about blight on tomatoes?
+~ tomato blight | brown spots on tomatoes | tomatoes rot on the plant
+= Remove brown leaves and fruit at once and put them in the rubbish. Protect tomatoes from rain, water only at the bottom and take off the lowest leaves.
+> Check tomatoes for brown spots | i7
+# Tipp
+
+2407 What does pinching out tomatoes mean?
+~ pinch out tomatoes | side shoots on tomatoes | tomato suckers
+= You break out the small shoots between stem and leaf while they are young. Then the plant puts its strength into the fruit. Bush and wild tomatoes don't need it.
+> Pinch out tomatoes | d7
+# Tipp
+
+2408 What are good neighbours in the vegetable bed?
+~ companion planting | which vegetables go together | what not to plant next to tomatoes
+= Good together: carrots and onions, tomatoes and basil, strawberries and garlic. Bad: tomatoes and potatoes, beans and onions.
+> Plan the bed | y03-01
+# Tipp
+
+2409 What is crop rotation in the garden?
+~ crop rotation | same vegetable in the same place | what to plant after tomatoes
+= Don't plant the same vegetable in the same place every year. First hungry ones such as cabbage and tomatoes, next year carrots or lettuce, then beans or peas.
+> Make this year's bed plan | y02-15
+# Tipp
+
+2410 What can I do in the garden in February?
+~ garden in February | sow in February | February garden jobs
+= Start peppers and chillies on the windowsill, prune fruit trees on frost-free days, hang up nest boxes and buy seeds.
+> Start peppers indoors | y02-15
+# Tipp
+
+2411 What can I do in the garden in April?
+~ garden in April | sow in April | April garden jobs
+= Sow radishes, carrots, spinach and lettuce, plant potatoes and feed the lawn. Keep tomatoes and cucumbers indoors while there is still frost.
+> Sow vegetables | y04-05
+# Tipp
+
+2412 What can I do in the garden in May?
+~ garden in May | when can tomatoes go outside | May garden jobs
+= When frost is over, tomatoes, cucumbers, courgettes and balcony flowers may go out, in cool regions from mid-May. You can now sow beans and pumpkin directly.
+> Plant out tomatoes | y05-16
+# Tipp
+
+2413 What can I still sow in June and July?
+~ sow in June | sow in July | vegetables to sow in summer
+= Bush beans, carrots, beetroot, radishes, lettuce and chard still work well. In July kale and Chinese cabbage join them.
+> Sow more vegetables | y07-01
+# Tipp
+
+2414 What can I do in the garden in August?
+~ garden in August | sow in August | plant strawberries when
+= Plant strawberries, sow lamb's lettuce, spinach and radishes and water regularly. Cut off raspberry canes that have fruited.
+> Sow lamb's lettuce | y08-15
+# Tipp
+
+2415 What can I do in the garden in September and October?
+~ garden in autumn | garden in October | when to plant tulip bulbs
+= Plant flower bulbs and shrubs, rake leaves off the lawn and bring in tender pots. Leave a pile of leaves for hedgehogs.
+> Plant flower bulbs | y10-01
+# Tipp
+
+2416 What can I do in the garden in November and December?
+~ garden in November | garden in December | prepare the garden for winter
+= Turn off the outside water, heap soil around roses and wrap up pots. If you cut cherry twigs on 4 December, they often bloom at Christmas.
+> Cut cherry twigs | y12-04
+# Tipp
+
+2417 What do I do with autumn leaves?
+~ autumn leaves | rake leaves | where to put fallen leaves
+= Rake them off the lawn, but leave them under hedges and on beds, they protect the soil. Small amounts go on the compost, the rest in the garden waste.
+> Rake leaves | i7
+# Tipp
+
+2418 What must not go on the compost?
+~ what not to compost | can meat go on the compost
+= No meat, no fish, nothing cooked, no diseased plants and no cat litter. Good are vegetable scraps, coffee grounds, eggshells, leaves and thin layers of grass cuttings.
+> -
+# Tipp
+
+2419 What is mulching?
+~ mulching | cover soil with grass cuttings | mulch against weeds
+= You cover the soil with grass cuttings, leaves or straw. It stays moist and weeds grow less. Five centimetres are enough, with fresh grass only two.
+> Mulch the beds | m3
+# Tipp
+
+2420 How do I sow seeds properly?
+~ how deep to sow seeds | sow seeds | seeds that need light
+= Rule of thumb: twice as deep as the seed is thick. Only press down seeds that need light, such as lettuce and basil. Keep the soil moist, not wet.
+> Water the seedlings | d1
+# Tipp
+
+2421 Why don't my seeds sprout?
+~ seeds don't germinate | are my old seeds still good | germination test
+= Often it is too cold, too wet, too dry or the seed is old. Test: put ten seeds on damp kitchen paper. If fewer than five sprout after ten days, buy new ones.
+> Look at the seed test | i10
+# Tipp
+
+2422 How do I repot a plant?
+~ repot a plant
+= The new pot should be about two centimetres bigger and have a hole. Shake off old soil, set the plant in, press the soil down and water.
+> Repot plants | y03-15
+# Tipp
+
+2423 What do I do if I have watered too much?
+~ overwatered plant | plant standing in water | root rot
+= Empty the water from the outer pot and take the plant out of the wet soil. Cut off mushy roots, put it in fresh soil and water again only when the top is dry.
+> Water the plant again | i7
+# Tipp
+
+2424 What helps against mould on potting soil?
+~ mould on potting soil | white fuzz on plant soil | white crust on the flower pot
+= Take off the top layer, add new soil and water less often. Hard white crusts are mostly just limescale from tap water.
+> Check the potting soil | i14
+# Tipp
+
+2425 Which plants suit the bathroom?
+~ plants for the bathroom | plants for a room without window | plants that like humid air
+= Ferns, peace lily, pothos and spider plant like humid air. With no window at all no plant lasts, then only a plant lamp helps.
+> -
+# Tipp
+
+2426 Which plants suit a sunny south-facing balcony?
+~ plants for full sun | sunny balcony | flowers for a hot balcony
+= Geraniums, petunias, lavender, rosemary, nasturtiums and tomatoes. On hot days water morning and evening.
+> Plant up the balcony | y05-16
+# Tipp
+
+2427 Which plants suit a shady balcony?
+~ plants for shade | shady balcony | flowers for a north-facing balcony
+= Fuchsias, begonias, busy Lizzies, ivy, ferns and hostas. Chives, parsley and mint also manage with little sun.
+> Plant up the balcony | y05-16
+# Tipp
+
+2428 How do I grow an avocado from the stone?
+~ grow an avocado | avocado stone in water | avocado plant
+= Hang the stone half in a glass of water with toothpicks, thick side down. Roots come after four to eight weeks, then put it in soil. It rarely bears fruit in cool regions.
+> Change the avocado water | d7
+# Tipp
+
+2429 How do I grow cress or sprouts?
+~ grow cress | cress on cotton wool | grow sprouts at home
+= Sprinkle cress thickly on damp cotton wool or kitchen paper and moisten it every day. After about a week you can cut it.
+> Harvest the cress | i7
+# Tipp
+
+2430 How do spring onions grow back?
+~ regrow spring onions | spring onions in water | vegetables that grow back
+= Stand the white ends with roots in a glass with a little water and change the water every two days. After one to two weeks you can harvest again.
+> Change the water in the glass | i2
+# Tipp
+
+2431 How do I dry herbs?
+~ dry herbs | hang up herbs | dry mint and sage
+= Cut in the morning, tie small bunches and hang them upside down in an airy, dark place. After one to two weeks they rustle, then fill them into a jar.
+> Jar the dried herbs | i14
+# Tipp

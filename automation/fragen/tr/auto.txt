@@ -195,3 +195,267 @@
 = Dörtlüleri yak, yeleği giy, uyarı koy ve polisi ara, Almanya'da 110. Hayvana dokunma, götürme. Sigorta için bir belge iste.
 > Kazayı sigortaya bildir | i1
 # Tipp
+
+2459 Arabam ne zaman bakıma girmeli?
+~ araba bakımı | periyodik bakım | araba kaç kilometrede bakıma girer
+= Genelde yılda bir veya her 15.000 ile 30.000 kilometrede. Tam olarak bakım kitapçığında veya araç ekranında yazar.
+> Araba bakımı | m12
+# Tipp
+
+2460 Motor yağı ne zaman değişir?
+~ yağ değişimi | motor yağı kaç kilometrede değişir | arabanın yağı eski
+= Arabaya göre her 15.000 ile 30.000 kilometrede veya yılda bir, uzun ömürlü yağda iki yılda bir. Bakım kitapçığında yazan geçerlidir.
+> Yağ değişimi | m12
+# Tipp
+
+2461 Arabama hangi yağ gerekir?
+~ hangi motor yağı | 5W-30 ne demek | arabaya uygun yağ
+= Kullanım kitabına bak, üreticinin tam normu orada yazar. Bu norm şişede olmalıdır, sadece 5W-30 yetmez.
+> Motor yağı al | i7
+# Tipp
+
+2462 Antifrizi nasıl eklerim?
+~ soğutma suyu ekleme | radyatör suyu az | antifriz eksik
+= Sadece motor soğukken, yoksa yanarsın. Kitapçıkta yazan sıvıyla min ve max arasına doldur. Sık eksiliyorsa servise git.
+> Soğutma suyunu kontrol et | m3
+# Tipp
+
+2463 Frenlerim neden ötüyor?
+~ fren ötmesi | frende ses | fren sürtüyor
+= Yağmurdan sonra çoğu zaman sadece hafif pastır, birkaç frende geçer. Ötmeye veya sürtmeye devam ederse balatalar bitmiş olabilir: yakında servise git.
+> Frenleri kontrol ettir | i7
+# Tipp
+
+2464 Araba neden bir yana çekiyor?
+~ araba sağa çekiyor | direksiyon titriyor | rot ayarı
+= Önce lastik basıncına bak. Doğruysa çoğu zaman rot ayarı bozulmuştur, örneğin kaldırıma çarpınca. Direksiyon titriyorsa balans gerekir.
+> Rot ayarını yaptır | i7
+# Tipp
+
+2465 Sarı motor lambası ne demek?
+~ motor arıza lambası | motor ışığı yandı | turuncu motor işareti
+= Motorda veya egzozda bir sorun vardır. Sürekli yanıyorsa dikkatli sür ve yakında servise git. Yanıp sönüyorsa gazı kes, en iyisi dur ve yardım çağır.
+> Servisi ara | i1
+# Tipp
+
+2466 Arabam çekildiyse ne yaparım?
+~ arabam çekildi | otopark çekici | arabam park ettiğim yerde yok
+= Acil numarayı değil, yerel polisi veya zabıtayı ara. Arabanın nerede olduğunu ya da çalınmış olabileceğini söylerler. Bütün makbuzları sakla.
+> Arabayı teslim al | i1
+# Tipp
+
+2467 Arabam çalındıysa ne yaparım?
+~ araba çalındı | araba hırsızlığı bildirmek | arabam kayboldu
+= Hemen polisi ara ve şikayetçi ol. Sonra sigortana haber ver ve tutanağı sakla.
+> Araba hırsızlığı için sigortayı ara | i0
+# Tipp
+
+2468 Araba anahtarımı kaybettim, ne yapmalıyım?
+~ kayıp araba anahtarı | yedek araba anahtarı | kumanda arabayı açmıyor
+= Yedek anahtarı kullan ve sigortaya bildir. Yenisini ruhsat ve kimlikle yetkili servis yapar. Çoğu zaman sadece kumandanın pili bitmiştir.
+> Yedek anahtar ısmarla | i1
+# Tipp
+
+2469 Arabadaki çiziği nasıl çıkarırım?
+~ araba çiziği | boya çiziği | rötuş kalemi
+= Hafif çizikler pasta cila ile gider. Kenarını tırnağınla hissediyorsan derindir, rötuş kalemi veya boyacı gerekir. Çıplak sacı uzun bırakma, paslanır.
+> Rötuş kalemi al | i7
+# Tipp
+
+2470 Arabanın içini nasıl temizlerim?
+~ araba içi temizlik | koltuk lekesi arabada | arabayı süpürmek
+= Çöpleri at, paspasları silkele, yukarıdan aşağı çalış: önce sil, sonra süpür. Koltuk lekelerini döşeme temizleyiciyle tampon yap ve kapılar açık kurut.
+> Arabanın içini temizle | m1
+# Tipp
+
+2471 Kuş pisliğini ve böcekleri arabadan nasıl çıkarırım?
+~ arabada kuş pisliği | camda böcek | boyada güvercin pisliği
+= Çabuk temizle, kuş pisliği boyayı bozar. Islak bezi birkaç dakika üstünde tut, sonra ovmadan dikkatlice al.
+> Arabayı yıka | i1
+# Tipp
+
+2472 Lastikteki sayılar ne demek?
+~ lastik ölçüsü | lastiğin yaşı
+= 205/55 R16 demek: 205 milimetre genişlik, yükseklik genişliğin yüzde 55'i, 16 inç jant. DOT'taki dört rakam yaşı gösterir: 2324, 2024'ün 23. haftasıdır.
+> Lastikleri kontrol et | m6
+# Wikipedia | https://de.wikipedia.org/wiki/DOT-Nummer
+
+2473 Lastikleri nasıl saklarım?
+~ lastik saklama | kışlık lastikleri depolama | lastik üst üste mi dik mi
+= Serin, kuru ve karanlık yerde. Jantlı olanı üst üste koy veya as, jantsız olanı dik tut ve ara sıra çevir. Önce her birinin yerini işaretle.
+> Lastikleri kaldır | y04-15
+# Tipp
+
+2474 Tekerleği kendim nasıl değiştiririm?
+~ tekerlek değiştirme | stepne takmak | patlak lastik değiştirme
+= Sert ve düz zemin, el freni çekili, bijonları biraz gevşet, sonra kaldır. Tork anahtarıyla çapraz sık ve yaklaşık 50 kilometre sonra tekrar sık.
+> Bijonları tekrar sık | i3
+# Tipp
+
+2476 Araba vergisi ne kadar?
+~ motorlu taşıtlar vergisi | MTV ne kadar | arabanın yıllık vergisi
+= Türkiye'de MTV araç yaşı, motor hacmi ve değerine göre değişir, ocak ve temmuzda iki taksitte ödenir. Tutarı Gelir İdaresi'nin internet sitesinde hesaplarsın.
+> Araba vergisini kontrol et | m12
+# Tipp
+
+2478 Beygir gücünü kilovata nasıl çeviririm?
+~ beygir kaç kW | kW kaç beygir | 100 kW kaç beygir eder
+= Kilovat çarpı 1,36 beygir eder, beygir çarpı 0,735 kilovat eder. Yani 100 kW 136 beygirdir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pferdestärke
+
+2479 Yakıt tüketimini nasıl hesaplarım?
+~ yakıt tüketimi | 100 kilometrede kaç litre | arabam ne kadar yakıyor
+= Depoyu doldur, kilometreyi yaz, tekrar doldur. Litreyi kilometreye böl, 100 ile çarp. Örnek: 600 kilometrede 42 litre, 100 kilometrede 7 litre eder.
+> -
+# Tipp
+
+2480 Yakıt ne zaman en ucuz?
+~ ucuz benzin | en iyi yakıt alma zamanı | yakıttan tasarruf
+= Fiyatları bir uygulamayla karşılaştır ve otoyol istasyonlarından kaçın. Bazı ülkelerde fiyat gün içinde değişir ve akşam daha düşüktür.
+> Fiyatları karşılaştır ve yakıt al | i1
+# Tipp
+
+2481 Ön cama taş çarptı, ne yapmalıyım?
+~ camda taş izi | ön cam çatladı | cam tamiri araba
+= Şeffaf bantla kapat ve yakında servise git. Küçük hasar tamir edilir, kaskoda cam teminatı varsa çoğu zaman öder. Sürücünün görüş alanındaysa cam genelde değişmelidir.
+> Cam hasarını tamir ettir | i2
+# Tipp
+
+2482 Arabadaki fare ve sansara karşı ne yaparım?
+~ motorda fare | sansar kabloları kemirdi | hayvan arabanın kablosunu yedi
+= Motor bölümünü iyice yıkat, çünkü koku başkalarını çeker. Motor altına tel ızgara veya ultrason cihazı yardımcı olabilir. Hasarı sigortaya bildir.
+> Motorda kemirme izi ara | m1
+# Tipp
+
+2483 Trafik sigortası ile kasko arasındaki fark nedir?
+~ trafik sigortası mı kasko mu | kasko neyi öder | kasko gerekli mi
+= Trafik sigortası zorunludur ve başkalarının zararını öder. Kasko kendi arabanı korur, örneğin hırsızlık, cam, fırtına ve kendi hatanda. En çok yeni arabalarda işe yarar.
+> Araba sigortasını kontrol et | y10-15
+# Tipp
+
+2486 Ehliyet yazılı sınavını nasıl geçerim?
+~ ehliyet yazılı sınavı | ehliyet sınavına çalışmak | ehliyet teori ipuçları
+= Uygulamayla her gün 30 dakika çalış, yanlış soruları tekrarla ve birkaç deneme testini hatasız yapınca sınava gir.
+> Ehliyet sınavına çalış | d1
+# Tipp
+
+2487 Direksiyon sınavını nasıl geçerim?
+~ direksiyon sınavı | direksiyon sınavı heyecanı | direksiyon sınavı ipuçları
+= Sakin sür, omuz üstünden belirgin bak ve anlamadıysan sor. Küçük bir hata kalmak demek değildir.
+> Direksiyon sınavına hazırlan | i7
+# Tipp
+
+2488 Yokuşta nasıl kalkarım?
+~ yokuş kalkışı | araba yokuşta geri kaçıyor | yokuş yukarı kalkmak
+= El frenini çek, birinci vites, biraz gaz ver ve debriyajı kavrama noktasına kadar bırak. Araba çekince el frenini indir.
+> -
+# Tipp
+
+2491 Araba suda kızaklarsa ne yaparım?
+~ suda kızaklama | aquaplaning | yağmurda araba kayıyor
+= Ayağını gazdan çek, debriyaja bas veya otomatikte N'ye al, direksiyonu düz tut ve lastikler tutunana kadar sert fren yapma. Şiddetli yağmurda yavaş git.
+> -
+# Tipp
+
+2492 Araba kullanırken uykum geldi, ne yapmalıyım?
+~ direksiyonda uyku | araba sürerken uyuklamak | yolda uyanık kalmak
+= İlk park yerinde dur ve 15 ile 20 dakika uyu. Açık cam ve yüksek müzik gerçekten yardımcı olmaz. İki saatte bir mola planla.
+> Mola ver | i0
+# Tipp
+
+2493 Elektrikli araba ne kadar sürede şarj olur?
+~ şarj süresi araba | hızlı şarj istasyonu
+= Hızlı istasyonda yüzde 80'e genelde 20 ile 40 dakika, evdeki şarj ünitesinde birkaç saat, normal prizde çoğu zaman bir geceden uzun sürer.
+> -
+# Tipp
+
+2494 Otoparktan nasıl tasarruf ederim?
+~ ucuz park yeri | park et devam et | merkezde otopark pahalı
+= Harita uygulamasında şehrin kenarında park et devam et alanı ara ve toplu taşımayla devam et. Otoparklar merkeze yaklaştıkça genelde pahalıdır.
+> -
+# Tipp
+
+2495 Nereye park ettiğimi nasıl hatırlarım?
+~ nereye park ettim | arabamı bulamıyorum | park yerini kaydetmek
+= Katın veya sokak tabelasının fotoğrafını çek. Google Haritalar'da konumuna dokunup park yerini kaydedebilirsin.
+> Park fişinin süresi bitiyor | i0
+# Tipp
+
+3376 Motor hararet yaparsa ne yaparım?
+~ motor hararet yaptı | hararet göstergesi kırmızıda | kaputtan buhar çıkıyor
+= Kaloriferi sonuna kadar aç, güvenle dur ve motoru kapat. Sıcakken su kapağını asla açma, fışkırır. Soğuyunca ekle veya yol yardımı çağır.
+> Servisi ara | i0
+# Tipp
+
+3380 Avusturya için vinyet gerekli mi?
+~ Avusturya vinyeti | Avusturya otoyol ücreti | Avusturya otoban pulu
+= Evet, otoyol ve ekspres yollar için: bir gün, on gün, iki ay veya bir yıllık. Artık sadece dijitali var. Bazı tüneller ve Brenner gibi geçitler ayrıca ücretlidir.
+> Vinyet al | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/
+
+3381 İsviçre için vinyet gerekli mi?
+~ İsviçre vinyeti | İsviçre otoyol ücreti | İsviçre otoban pulu
+= Evet, otoyol için. Sadece 40 franklık yıllık olanı var, çıkartma veya dijital. Önceki yılın 1 Aralık'ından sonraki yılın 31 Ocak'ına kadar geçerlidir.
+> Vinyet al | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/schweiz/
+
+3757 Kırmızı yağ lambası ne demek?
+~ kırmızı yağ lambası | yağdanlık işareti yandı | yağ basıncı düşük
+= Hemen güvenle dur ve motoru kapat, yağ basıncı düşüktür. Beş dakika sonra seviyeye bak. Yağ ekleyince lamba sönmezse yol yardımı çağır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öldruckkontrollleuchte
+
+3758 Araba nasıl çekilir?
+~ araba çekmek | çekme halatı | bozuk arabayı iple çekmek
+= Kontak açık olsun ki direksiyon dönsün, iki arabada da dörtlüler yansın, yavaş kalk ve halatı gergin tut. Otoyolda çekme, çekici çağır.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__15a.html
+
+3760 Ters yönde araç varsa ne yaparım?
+~ ters yönde araç | otoyolda ters giden araba | biri ters yönden geliyor
+= Yavaşla, en sağdan git, sollama ve mesafe bırak. Tehlike geçene kadar ilk park alanına gir. Kendin görürsen 112'yi ara.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Falschfahrer
+
+3761 Arabadaki reçineyi nasıl çıkarırım?
+~ arabada reçine | boyada ağaç reçinesi | ağaçtan yapışkan leke
+= Ilık ıslak bezle yumuşat ve nazikçe sil, asla kazıma. Kalırsa reçine sökücü yardımcı olur. Sonra boyayı yıka ve cilala.
+> Arabayı yıka | i1
+# Tipp
+
+3762 Arabadaki sigara kokusunu nasıl çıkarırım?
+~ araba sigara kokuyor | arabada kötü koku | arabada duman kokusu
+= Küllüğü boşalt, her yeri süpür, camları ve tavanı nemli bezle sil ve polen filtresini değiştir. Gece içeri bir kase öğütülmüş kahve veya karbonat koy.
+> Arabayı havalandır | d1
+# Tipp
+
+3763 Egzozdan duman çıkması ne demek?
+~ egzozdan beyaz duman | arabadan mavi duman | egzozdan siyah duman
+= Soğukta biraz beyaz buhar normaldir. Mavi genelde yağ yaktığını, siyah fazla yakıtı gösterir. Sıcak motorda yoğun beyaz duman conta arızası olabilir: servise git.
+> Servisi ara | i1
+# Tipp
+
+3765 Hibrit araba nedir?
+~ hibrit araba | şarjlı hibrit | hibrit almaya değer mi
+= Hem benzinli hem elektrikli motoru olan arabadır. Şarjlı hibrit prizde de dolar ve kısa yolu elektrikle gider. Sadece gerçekten sık şarj edersen kazandırır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hybridelektrokraftfahrzeug
+
+3766 Wallbox nedir?
+~ wallbox | evde araba şarj ünitesi | garajda elektrikli araba şarjı
+= Elektrikli araba için kendi duvarındaki şarj istasyonudur, normal prizden çok daha hızlı ve güvenlidir. Sadece elektrikçi takmalıdır.
+> Elektrikçiyi ara | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Wallbox
+
+3770 Bisikletimi kışa nasıl hazırlarım?
+~ bisikleti kışın saklamak | soğukta bisiklet bakımı
+= Temizle, zinciri yağla, ışık ve frenleri kontrol et, lastiği biraz az havayla kullan. Kullanmayacaksan kuru yerde tut, şişir ve aküyü eve al.
+> Bisikleti kışa hazırla | y11-01
+# Tipp
+
+3771 Bisiklet frenini nasıl ayarlarım?
+~ bisiklet freni ayarı | bisiklet az fren yapıyor | fren kolu çok boş
+= Fren kolundaki küçük vidayı dışa çevir, fren daha erken tutar. Pabuçlar neredeyse düzse değiştir. Emin değilsen tamirciye yaptır.
+> Bisiklet frenini kontrol et | m3
+# Tipp

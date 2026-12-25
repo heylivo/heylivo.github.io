@@ -195,3 +195,267 @@
 = Włącz światła awaryjne, załóż kamizelkę, ustaw trójkąt i wezwij policję, w Niemczech pod 110. Nie dotykaj zwierzęcia i nie zabieraj go. Poproś o zaświadczenie dla ubezpieczyciela.
 > Zgłosić ubezpieczycielowi zderzenie ze zwierzęciem | i1
 # Tipp
+
+2459 Kiedy auto musi iść na przegląd serwisowy?
+~ przegląd serwisowy auta | serwis samochodu | jak często serwisować auto
+= Zwykle raz w roku albo co 15 000 do 30 000 kilometrów. Dokładnie podaje to książka serwisowa lub wyświetlacz w aucie.
+> Serwis auta | m12
+# Tipp
+
+2460 Kiedy wymienić olej?
+~ wymiana oleju | jak często wymieniać olej w silniku | olej w aucie do wymiany
+= Zależnie od auta co 15 000 do 30 000 kilometrów lub raz w roku, przy oleju long life co dwa lata. Liczy się to, co jest w książce serwisowej.
+> Wymiana oleju | m12
+# Tipp
+
+2461 Jaki olej do mojego auta?
+~ jaki olej silnikowy | co znaczy 5W-30 | właściwy olej do samochodu
+= Zajrzyj do instrukcji, jest tam dokładna norma producenta. Ta norma musi być na butelce, samo 5W-30 nie wystarczy.
+> Kupić olej silnikowy | i7
+# Tipp
+
+2462 Jak dolać płynu chłodniczego?
+~ płyn chłodniczy | za mało płynu w chłodnicy | dolać płynu do chłodnicy
+= Tylko przy zimnym silniku, inaczej się poparzysz. Dolej między min a max płynu z instrukcji. Jeśli często go brakuje, jedź do warsztatu.
+> Sprawdzić płyn chłodniczy | m3
+# Tipp
+
+2463 Dlaczego piszczą hamulce?
+~ piszczące hamulce | hałas przy hamowaniu | hamulce trą
+= Po deszczu to często tylko nalot rdzy, znika po kilku hamowaniach. Jeśli dalej piszczy lub trze, klocki mogą być zużyte: szybko do warsztatu.
+> Sprawdzić hamulce | i7
+# Tipp
+
+2464 Dlaczego auto ściąga na bok?
+~ auto ściąga w prawo | kierownica drży | geometria kół
+= Najpierw sprawdź ciśnienie w oponach. Jeśli jest dobre, często rozstrojona jest zbieżność, na przykład po krawężniku. Gdy drży kierownica, trzeba wyważyć koła.
+> Sprawdzić zbieżność | i7
+# Tipp
+
+2465 Co znaczy żółta kontrolka silnika?
+~ kontrolka silnika się świeci | check engine | pomarańczowy symbol silnika
+= Coś jest nie tak z silnikiem lub spalinami. Gdy świeci stale, jedź ostrożnie i szybko do warsztatu. Gdy miga, zdejmij nogę z gazu, najlepiej stań i wezwij pomoc.
+> Zadzwonić do warsztatu | i1
+# Tipp
+
+2466 Co robić, gdy odholowano moje auto?
+~ odholowali mi auto | auto zniknęło z parkingu | gdzie jest odholowany samochód
+= Zadzwoń do straży miejskiej lub na lokalną policję, nie pod numer alarmowy. Powiedzą, gdzie stoi auto albo czy mogło zostać skradzione. Zachowaj rachunki.
+> Odebrać auto | i1
+# Tipp
+
+2467 Co robić, gdy ukradli mi auto?
+~ skradzione auto | zgłosić kradzież samochodu | mój samochód zniknął
+= Od razu zadzwoń na policję i zgłoś kradzież. Potem powiadom ubezpieczyciela i zapytaj w wydziale komunikacji o wyrejestrowanie.
+> Zadzwonić do ubezpieczyciela o kradzieży auta | i0
+# Tipp
+
+2468 Co robić, gdy zgubię kluczyk do auta?
+~ zgubiony kluczyk do auta | dorobić kluczyk | pilot do auta nie działa
+= Użyj zapasowego i zgłoś to ubezpieczycielowi. Nowy zrobi salon z dowodem rejestracyjnym i dokumentem. Często po prostu padła bateria w pilocie.
+> Zamówić zapasowy kluczyk | i1
+# Tipp
+
+2469 Jak usunąć rysę z lakieru?
+~ rysa na aucie | zarysowany lakier | zaprawka do lakieru
+= Lekkie rysy znikają po paście polerskiej. Jeśli czujesz brzeg paznokciem, jest głębsza: pomoże zaprawka albo lakiernik. Gołej blachy nie zostawiaj, bo zardzewieje.
+> Kupić zaprawkę | i7
+# Tipp
+
+2470 Jak posprzątać wnętrze auta?
+~ sprzątanie wnętrza auta | plamy na fotelach | odkurzyć samochód
+= Wyrzuć śmieci, wytrzep dywaniki i idź od góry do dołu: najpierw ścierka, potem odkurzacz. Plamy osuszaj środkiem do tapicerki i susz przy otwartych drzwiach.
+> Posprzątać wnętrze auta | m1
+# Tipp
+
+2471 Jak usunąć ptasie odchody i owady z auta?
+~ ptasia kupa na aucie | owady na szybie | odchody gołębi na lakierze
+= Szybko, bo odchody niszczą lakier. Połóż mokrą ściereczkę na kilka minut, potem ostrożnie zbierz, nie trzyj.
+> Umyć auto | i1
+# Tipp
+
+2472 Co znaczą cyfry na oponie?
+~ rozmiar opony | ile lat mają opony | numer DOT
+= 205/55 R16 znaczy: 205 milimetrów szerokości, wysokość 55 procent szerokości, felga 16 cali. Cztery cyfry DOT pokazują wiek: 2324 to 23. tydzień 2024 roku.
+> Sprawdzić opony | m6
+# Wikipedia | https://de.wikipedia.org/wiki/DOT-Nummer
+
+2473 Jak dobrze przechowywać opony?
+~ przechowywanie opon | opony zimowe w garażu | opony w stosie czy na stojąco
+= Chłodno, sucho i ciemno. Z felgą w stosie lub na haku, bez felgi na stojąco i czasem obróć. Wcześniej zaznacz, gdzie była każda opona.
+> Schować opony | y04-15
+# Tipp
+
+2474 Jak samemu zmienić koło?
+~ założyć koło zapasowe
+= Twarde, równe podłoże, ręczny, lekko poluzuj śruby i dopiero wtedy podnieś. Dokręcaj na krzyż kluczem dynamometrycznym i popraw po około 50 kilometrach.
+> Dokręcić śruby kół | i3
+# Tipp
+
+2476 Czy w Polsce jest podatek od samochodu?
+~ podatek od auta | ile podatku za samochód | PCC przy kupnie auta
+= Rocznego podatku od zwykłych aut osobowych nie ma. Przy kupnie od prywatnej osoby płacisz PCC, dwa procent wartości, w ciągu 14 dni.
+> Sprawdzić podatek od auta | m12
+# Tipp
+
+2478 Jak przeliczyć konie mechaniczne na kilowaty?
+~ konie na kW | kW na KM | ile koni to 100 kW
+= Kilowaty razy 1,36 daje konie, konie razy 0,735 daje kilowaty. Czyli 100 kW to 136 KM.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pferdestärke
+
+2479 Jak obliczyć spalanie auta?
+~ spalanie samochodu | litry na 100 kilometrów | ile pali moje auto
+= Zatankuj do pełna, zapisz kilometry, znów zatankuj do pełna. Litry podziel przez kilometry i pomnóż przez 100. Przykład: 42 litry na 600 kilometrów to 7 litrów na 100.
+> -
+# Tipp
+
+2480 Kiedy tankowanie jest najtańsze?
+~ tanie paliwo | kiedy najlepiej tankować | oszczędzać na paliwie
+= Porównaj ceny w aplikacji i omijaj stacje przy autostradzie. W niektórych krajach ceny zmieniają się w ciągu dnia i wieczorem są niższe.
+> Porównać ceny i zatankować | i1
+# Tipp
+
+2481 Co robić z odpryskiem na szybie?
+~ odprysk na szybie | pęknięta szyba w aucie | kamień w przednią szybę
+= Zaklej go przezroczystą taśmą i jedź szybko do warsztatu. Małe uszkodzenia można naprawić, często płaci AC lub ubezpieczenie szyb. Na wprost kierowcy zwykle trzeba wymienić szybę.
+> Naprawić odprysk | i2
+# Tipp
+
+2482 Co robić z kuną w aucie?
+~ kuna w samochodzie | przegryzione kable w aucie | mysz pod maską
+= Daj dobrze umyć komorę silnika, bo zapach przyciąga inne. Może pomóc siatka pod silnikiem lub urządzenie na ultradźwięki. Szkodę zgłoś ubezpieczycielowi.
+> Sprawdzić komorę silnika | m1
+# Tipp
+
+2483 Jaka jest różnica między OC a AC?
+~ OC czy AC | autocasco | czy warto mieć AC
+= OC jest obowiązkowe i płaci za szkody innych. AC chroni twoje auto, na przykład przy kradzieży, wichurze i szkodach z twojej winy. Opłaca się głównie przy nowych autach.
+> Sprawdzić ubezpieczenie auta | y10-15
+# Tipp
+
+2486 Jak zdać egzamin teoretyczny na prawo jazdy?
+~ egzamin teoretyczny na prawo jazdy | nauka testów na prawo jazdy | rady na teorię
+= Ćwicz codziennie 30 minut z aplikacją, powtarzaj błędne pytania i zapisz się dopiero, gdy kilka próbnych testów wyjdzie bez błędów.
+> Uczyć się do teorii | d1
+# Tipp
+
+2487 Jak zdać egzamin praktyczny na prawo jazdy?
+~ egzamin praktyczny na prawo jazdy | stres przed egzaminem na prawo jazdy | rady na jazdę
+= Jedź spokojnie, wyraźnie patrz przez ramię i pytaj, gdy czegoś nie rozumiesz. Mały błąd to jeszcze nie oblany egzamin.
+> Przygotować się do egzaminu z jazdy | i7
+# Tipp
+
+2488 Jak ruszyć pod górę?
+~ ruszanie pod górę | auto stacza się do tyłu | ruszanie na wzniesieniu
+= Zaciągnij ręczny, wrzuć jedynkę, dodaj trochę gazu i puść sprzęgło do punktu brania. Gdy auto ciągnie, zwolnij ręczny.
+> -
+# Tipp
+
+2491 Co robić przy aquaplaningu?
+~ aquaplaning | auto ślizga się na wodzie | auto płynie po deszczu
+= Noga z gazu, wciśnij sprzęgło lub daj N w automacie, trzymaj kierownicę prosto i nie hamuj mocno, aż opony złapią. W ulewie jedź wolniej.
+> -
+# Tipp
+
+2492 Jestem senny za kierownicą, co robić?
+~ senność za kierownicą | mikrosen podczas jazdy | nie zasnąć w aucie
+= Stań na najbliższym parkingu i prześpij się 15 do 20 minut. Otwarte okno i głośna muzyka naprawdę nie pomagają. Zaplanuj przerwę co dwie godziny.
+> Zrobić przerwę | i0
+# Tipp
+
+2493 Ile trwa ładowanie auta elektrycznego?
+~ czas ładowania auta | szybka ładowarka
+= Na szybkiej ładowarce zwykle 20 do 40 minut do 80 procent, na wallboxie kilka godzin, ze zwykłego gniazdka często dłużej niż noc.
+> -
+# Tipp
+
+2494 Jak oszczędzić na parkowaniu?
+~ tanie parkowanie | parkuj i jedź | parking w centrum jest drogi
+= Znajdź w mapach parking „parkuj i jedź” na obrzeżach i jedź dalej komunikacją. Parkingi są zwykle tym droższe, im bliżej centrum.
+> -
+# Tipp
+
+2495 Jak zapamiętać, gdzie zaparkowałem?
+~ gdzie zaparkowałem | nie mogę znaleźć auta | zapisać miejsce parkowania
+= Zrób zdjęcie piętra lub tabliczki z ulicą. W Mapach Google dotknij swojej lokalizacji i zapisz miejsce parkowania.
+> Kończy się bilet parkingowy | i0
+# Tipp
+
+3376 Co robić, gdy silnik się przegrzewa?
+~ przegrzany silnik | temperatura silnika na czerwonym | para spod maski
+= Włącz ogrzewanie na maksa, bezpiecznie stań i zgaś silnik. Nigdy nie odkręcaj gorącego korka, płyn tryśnie. Dolej po ostygnięciu albo wezwij pomoc drogową.
+> Zadzwonić do warsztatu | i0
+# Tipp
+
+3380 Czy do Austrii potrzebna jest winieta?
+~ winieta Austria | opłata za autostradę w Austrii | autostrady austriackie
+= Tak, na autostrady i drogi ekspresowe: na dzień, dziesięć dni, dwa miesiące lub rok. Jest już tylko cyfrowa. Niektóre tunele i przełęcze, jak Brenner, są płatne osobno.
+> Kupić winietę | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/
+
+3381 Czy do Szwajcarii potrzebna jest winieta?
+~ winieta Szwajcaria | opłata za autostradę w Szwajcarii | autostrady szwajcarskie
+= Tak, na autostradę. Jest tylko roczna za 40 franków, naklejka lub cyfrowa. Ważna od 1 grudnia poprzedniego roku do 31 stycznia następnego.
+> Kupić winietę | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/schweiz/
+
+3757 Co znaczy czerwona kontrolka oleju?
+~ czerwona kontrolka oleju | symbol olejarki | za niskie ciśnienie oleju
+= Od razu bezpiecznie stań i zgaś silnik, ciśnienie oleju jest za niskie. Po pięciu minutach sprawdź poziom. Jeśli po dolaniu kontrolka nie gaśnie, wezwij pomoc drogową.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öldruckkontrollleuchte
+
+3758 Jak holować auto?
+~ holowanie auta | linka holownicza | ciągnąć zepsuty samochód
+= Włącz zapłon, by kierownica była wolna, oznacz auto trójkątem, ruszaj powoli i trzymaj linkę napiętą. W Polsce na autostradzie może holować tylko pomoc drogowa.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__15a.html
+
+3760 Co robić, gdy ktoś jedzie pod prąd?
+~ auto pod prąd | jazda pod prąd na autostradzie | ktoś jedzie w złą stronę
+= Zwolnij, trzymaj się prawej strony, nie wyprzedzaj i zachowaj odstęp. Zjedź na najbliższy parking, aż będzie bezpiecznie. Jeśli sam takiego widzisz, dzwoń pod 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Falschfahrer
+
+3761 Jak usunąć żywicę z auta?
+~ żywica na aucie | żywica drzewa na lakierze | lepkie plamy od drzew
+= Zmiękcz ją ciepłą, mokrą ściereczką i delikatnie zetrzyj, nigdy nie drap. Jeśli coś zostanie, pomoże środek do żywicy. Potem umyj i nawoskuj lakier.
+> Umyć auto | i1
+# Tipp
+
+3762 Jak usunąć zapach papierosów z auta?
+~ auto śmierdzi papierosami | brzydki zapach w samochodzie | zapach dymu w aucie
+= Opróżnij popielniczkę, wszystko odkurz, przetrzyj na mokro szyby i podsufitkę i wymień filtr kabinowy. Na noc wstaw miskę z mieloną kawą lub sodą.
+> Wywietrzyć auto | d1
+# Tipp
+
+3763 Co znaczy dym z rury wydechowej?
+~ biały dym z wydechu | niebieski dym z auta | czarny dym z rury
+= Trochę białej pary na mrozie to norma. Niebieski zwykle znaczy, że spala się olej, czarny, że za dużo paliwa. Gęsty biały dym na ciepło może oznaczać uszczelkę: do warsztatu.
+> Zadzwonić do warsztatu | i1
+# Tipp
+
+3765 Co to jest auto hybrydowe?
+~ auto hybrydowe | hybryda plug-in | czy hybryda się opłaca
+= Auto z silnikiem spalinowym i elektrycznym. Plug-in ładuje się też z gniazdka i krótkie trasy jedzie na prądzie. Opłaca się tylko, jeśli naprawdę często ładujesz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hybridelektrokraftfahrzeug
+
+3766 Co to jest wallbox?
+~ wallbox | ładowarka do auta w domu | ładować elektryka w garażu
+= Stacja ładowania auta elektrycznego na twojej ścianie, dużo szybsza i bezpieczniejsza niż zwykłe gniazdko. Montować ją może tylko elektryk.
+> Zadzwonić do elektryka | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Wallbox
+
+3770 Jak przygotować rower na zimę?
+~ rower zimą | przechować rower na zimę | dbać o rower w zimnie
+= Wyczyść, naoliw łańcuch, sprawdź światła i hamulce, jeźdź z trochę niższym ciśnieniem. Jeśli stoi, trzymaj go w suchym miejscu, napompuj i weź baterię do domu.
+> Przygotować rower na zimę | y11-01
+# Tipp
+
+3771 Jak wyregulować hamulce w rowerze?
+~ regulacja hamulców w rowerze | rower słabo hamuje | klamka hamulca za luźna
+= Wykręć małą śrubkę przy klamce, wtedy hamulec łapie wcześniej. Jeśli klocki są prawie gładkie, wymień je. W razie wątpliwości oddaj do serwisu.
+> Sprawdzić hamulce w rowerze | m3
+# Tipp

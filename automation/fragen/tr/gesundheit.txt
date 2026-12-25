@@ -1929,3 +1929,471 @@
 = Günlük hayatta zor geleni seninle çalışır: giyinmek, yazmak, yemek yapmak veya dikkatini toplamak. Çocuklara da inme geçirenlere de yardımcı olur. Doktoruna sor.
 > Ergoterapi randevusu al | i7
 # gesund.bund.de | https://gesund.bund.de/ergotherapie
+
+2922 Çocuğumun ne zaman konuşma terapisine ihtiyacı var?
+~ konuşma terapisi | dil ve konuşma terapisti | çocuğum kekeliyor
+= İki yaşında neredeyse hiç konuşmuyorsa, kekeliyorsa veya birçok sesi yanlış söylüyorsa. Önce çocuk doktoruyla konuş, seni yönlendirir.
+> Çocuk doktoruna konuşmayı sor | i7
+# gesund.bund.de | https://gesund.bund.de/logopaedie
+
+2925 İlacın yan etkisinde ne yaparım?
+~ yan etki | ilacım bana dokunuyor | haptan kendimi kötü hissediyorum
+= Doktorunu veya eczaneyi ara, önemli ilaçları kendi başına bırakma. Nefes darlığı, yüz şişmesi veya ağır döküntüde hemen 112.
+> Yan etki için doktoru ara | i0
+# gesund.bund.de | https://gesund.bund.de/arzneimittel-nebenwirkungen
+
+2932 Ne zaman ebe aramalıyım?
+~ ebe aramak | ebe bulmak | doğuma hazırlık kursu ne zaman
+= Mümkün olduğunca erken, en iyisi testin pozitif çıkınca hemen. Doğuma hazırlık kursu genelde 25. ile 30. hafta arasında başlar. Masrafı kimin ödediğini sor.
+> Ebe bul | i2
+# gesund.bund.de | https://gesund.bund.de/geburtsvorbereitung
+
+2933 Yaşlılıkta uykuya ne iyi gelir?
+~ yaşlılıkta kötü uyku | ninem uyuyamıyor | yaşlılarda uykusuzluk
+= Yaşlılıkta daha az ve hafif uyku normaldir. Sabit saatler, gün ışığı, hareket ve sadece kısa şekerleme yardımcı olur. Uyku hapı yalnız kısa süre ve doktorla konuşarak, düşme riskini artırır.
+> Aynı saatte yat | d1
+# gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
+
+2934 Yaşlılıkta nasıl formda kalırım?
+~ yaşlılıkta formda kalmak | yaşlılar için egzersiz | 65 yaşından sonra kas çalışması
+= Her gün hareket et, haftada iki kez güç ve denge çalış, yeterince su iç ve protein ye, örneğin yoğurt, balık, yumurta veya mercimek.
+> Güç egzersizi yap | d3
+# gesund.bund.de | https://gesund.bund.de/ernaehrung-und-bewegung-im-alter
+
+2945 Çocuğuma ne zaman diş teli gerekir?
+~ diş teli | çocuğumun dişleri çarpık | çocuk için ortodontist
+= Çoğu zaman on ile 14 yaş arasında başlar, ilk kontrol dokuz yaş civarında iyi olur. Masrafın ne kadarının karşılandığını sor.
+> Ortodontist randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/zahn-und-kieferfehlstellungen
+
+2946 Hamilelikte hangi kontroller var?
+~ hamilelik kontrolleri | gebelik muayenesi | hamileyken ne sıklıkla doktora
+= Düzenli muayeneler, sona doğru daha sık; tansiyon, kan testi ve birkaç ultrason yapılır. Kesin plan ülkene göre değişir. Gebelik dosyanı hep yanında taşı.
+> Gebelik kontrolü | d28
+# gesund.bund.de | https://gesund.bund.de/schwangerschaftsvorsorge
+
+2949 Evi çocuk için nasıl güvenli yaparım?
+~ çocuk için güvenli ev | prizleri bebekten korumak | bebek güvenliği evde
+= Temizlik maddeleri ve ilaçlar yüksekte ve kilitli, prizler ve merdiven korumalı, dolaplar duvara sabit, sıcak bardaklar kenardan uzak olsun. Bebeği alt değiştirme masasında, çocuğu su kenarında asla yalnız bırakma.
+> Evi çocuk için güvenli yap | i3
+# gesund.bund.de | https://gesund.bund.de/vermeidung-von-kinderunfaellen
+
+2950 Bağışıklığımı nasıl güçlendiririm?
+~ bağışıklık güçlendirme | vücut direncini artırmak | sürekli hasta oluyorum
+= Yeterli uyku, hareket, renkli beslenme, az alkol, sigarasız yaşam ve önerilen aşılar. Çoğu hap ve tozun işe yaradığına dair kanıt yok.
+> Aşı kartını kontrol et | i14
+# gesund.bund.de | https://gesund.bund.de/abwehrkraefte-staerken
+
+2952 Doktorum benim hakkımda başkasına bilgi verebilir mi?
+~ doktor sırrı | hasta gizliliği | ailem doktoruma beni sorabilir mi
+= Hayır, ailene ve işverenine karşı da susmak zorundadır. Yakınların bilgi alsın istiyorsan yazılı izin ver.
+> Yakınlar için izin imzala | i7
+# gesund.bund.de | https://gesund.bund.de/schweigepflicht
+
+3562 Yanan yağı nasıl söndürürüm?
+~ yanan yağ | mutfakta yağ yangını
+= Asla suyla değil, patlar. Ocağı kapat ve her şey soğuyana kadar uygun bir kapak koy. Olmazsa dışarı çık, kapıyı kapat ve 112'yi ara.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
+
+3563 Dışarıda fırtına ve yıldırımda ne yaparım?
+~ dışarıda gök gürültüsü | yıldırımdan nasıl korunurum | açık arazide şimşek
+= En iyisi eve veya kapalı arabaya gir. Yoksa tek ağaçlardan, tepelerden ve sudan uzak dur, bir çukurda ayaklar bitişik çömel ve yere yatma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blitz
+
+3564 Şeker düşmesine ne iyi gelir?
+~ şeker düşmesi | hipoglisemi | şeker hastası titriyor ve terliyor
+= Kişi uyanıksa hemen şeker, meyve suyu veya kola ver, sonra ekmek. Bilinci kapalıysa ağzına hiçbir şey verme, yan yatır ve 112'yi ara.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hypoglykämie
+
+3566 Şiddetli rüzgarda ne yaparım?
+~ fırtına uyarısı | kuvvetli rüzgar geliyor | fırtınaya hazırlanmak
+= Balkon eşyalarını içeri al, pencereleri kapat, arabayı ağaç altına park etme ve evde kal. Sonraki günlerde de ormandan uzak dur, dallar hâlâ düşebilir.
+> Balkonu güvene al | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Orkan
+
+3567 Nöbetçi dişçiyi nasıl bulurum?
+~ nöbetçi dişçi | hafta sonu diş ağrısı | bayramda dişçi
+= İnternette "nöbetçi diş hekimi" ve şehrini ara ya da kliniğinin telefon mesajını dinle. Ateşle birlikte şişen yanak hemen tedavi edilmeli, nefes darlığında 112'yi ara.
+> Dişçiyi ara | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Zahnärztlicher_Notdienst
+
+3568 Astım nedir?
+~ astım ne demek | hırıltılı nefes | nefes darlığı nöbetli bronş hastalığı
+= Hava yollarının kalıcı iltihabıdır; öksürük, hırıltı ve nefes darlığı nöbetleri yapar. Solunan ilaçlarla genelde iyi kontrol edilir. Sprey yardımcı olmazsa 112'yi ara.
+> Astım spreyini kontrol et | m3
+# gesund.bund.de | https://gesund.bund.de/asthma
+
+3569 Yüksek tansiyon ne demek?
+~ hipertansiyon nedir | tansiyon 14'e 9 | yüksek tansiyon neden tehlikeli
+= Tansiyon sürekli 140'a 90 veya üstündedir. Çoğu zaman hissedilmez ama kalbe ve damarlara zarar verir. Hareket, kilo vermek ve az tuz yardımcı olur. Doktorunla konuş.
+> Tansiyon ölç | d7
+# gesund.bund.de | https://gesund.bund.de/bluthochdruck
+
+3570 Migren nedir?
+~ migren ile baş ağrısı farkı | migren nasıl bir ağrı | migren ne kadar sürer
+= Çoğu zaman tek taraflı, bulantılı güçlü baş ağrısıdır; ışık ve ses rahatsız eder. Tedavisiz nöbet dört saatten üç güne kadar sürer. Ağrı kesiciyi ayda en fazla on gün al.
+> Migrenleri not et | d1
+# gesund.bund.de | https://gesund.bund.de/migraene
+
+3571 Atopik egzama nedir?
+~ nörodermatit nedir | atopik cilt | alevlenen cilt iltihabı
+= Döküntü ve güçlü kaşıntıyla giden, alevlenerek gelen kronik bir cilt iltihabıdır. En önemlisi her gün nemlendirmektir. Cilt doktoru iltihaba karşı kremlerle yardımcı olur.
+> Cildi kremle | d1
+# gesund.bund.de | https://gesund.bund.de/neurodermitis
+
+3572 Bunama nedir?
+~ Alzheimer nedir | demans ile Alzheimer farkı | demansta ne olur
+= Beyin geriler: önce hafıza, sonra yön bulma ve konuşma bozulur. En sık şekli Alzheimer'dir. Birinde fark edersen birlikte doktora gidin.
+> Doktor randevusu al | i3
+# gesund.bund.de | https://gesund.bund.de/alzheimer-demenz
+
+3573 Parkinson nedir?
+~ Parkinson ne demek | el titremesi hastalığı | Parkinson'da ne olur
+= Sinir sistemi hastalığıdır. Hareketler yavaşlar, kaslar sertleşir, eller çoğu zaman dinlenirken titrer. İlaç ve hareket iyi rahatlatır, tanıyı nörolog koyar.
+> Doktor randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/parkinson-erkrankung
+
+3574 Kireçlenme nedir?
+~ kireçlenme ne demek | kıkırdak aşınması
+= Eklemdeki kıkırdak aşınır, genelde 40 yaşından sonra. Eklem ağrır ve sertleşir. Yine de hareket et, bu eklemleri esnek tutar.
+> Eklemleri hareket ettir | d1
+# gesund.bund.de | https://gesund.bund.de/arthrose
+
+3575 Osteoporoz nedir?
+~ kemik erimesi | kemikler kolay kırılıyor | kemik yoğunluğu kaybı
+= Kemikler yoğunluğunu kaybeder ve kolay kırılır, en çok yaşlılıkta ve menopozdan sonra kadınlarda. Hareket, yeterli kalsiyum ve D vitamini ile sigara içmemek önler.
+> Kemik yoğunluğunu sor | i14
+# gesund.bund.de | https://gesund.bund.de/osteoporose
+
+3576 Gut hastalığı nedir?
+~ gut neden olur | ayak başparmağı birden kızardı
+= Fazla ürik asit eklemde kristal oluşturur. Çoğu zaman ayak başparmağı birden kızarır, şişer ve çok ağrır. Soğut, yükselt ve doktora git. Sonrasında az alkol ve az et yardımcı olur.
+> Doktoru ara | i0
+# gesund.bund.de | https://gesund.bund.de/gicht
+
+3577 DEHB nedir?
+~ dikkat eksikliği | hiperaktivite ne demek | DEHB açıklaması
+= Dikkat ve dürtü bozukluğudur: çabuk dağılır, huzursuzdur, düşünmeden davranır. Çocukların yaklaşık yüzde beşinde tanı vardır, birçoğunda belirtiler yetişkinlikte de sürer. Tanıyı yalnız uzmanlar koyar.
+> Randevu al | i7
+# gesund.bund.de | https://gesund.bund.de/adhs
+
+3578 Kızıl hastalığı nedir?
+~ kızıl belirtileri | çilek dili | çocukta boğaz ağrısı ve kırmızı döküntü
+= Bakteri enfeksiyonudur: yüksek ateş, boğaz ağrısı, kırmızı döküntü ve çilek gibi kırmızı dil. Bulaşıcıdır, en çok beş ile 15 yaş arasında görülür. Çocuk okula dönmeden doktora göster.
+> Çocuk doktorunu ara | i0
+# gesund.bund.de | https://gesund.bund.de/scharlach
+
+3579 Su çiçeği nedir?
+~ su çiçeği belirtileri | bütün vücutta kaşıntılı kabarcıklar | su çiçeği döküntüsü
+= Kaşıntılı kabarcıklar ve üç ile beş gün hafif ateş yapan çok bulaşıcı bir virüs hastalığıdır. Kaşıma, tırnakları kısa kes. Doktora gitmeden önce telefon et. Aşısı vardır.
+> Çocuk doktorunu ara | i0
+# gesund.bund.de | https://gesund.bund.de/windpocken
+
+3581 Beşinci hastalık nedir?
+~ beşinci hastalık | tokat yanağı | çocuğun yanakları çok kırmızı
+= Bir virüs yanakları kızartır, kollarda ve vücutta döküntü yapar, genelde dört ile on yaş arası çocuklarda. Neredeyse hep zararsızdır. Teması olan hamileler hemen doktorunu aramalı.
+> Doktorun muayenehanesini ara | i0
+# gesund.bund.de | https://gesund.bund.de/ringelroeteln
+
+3582 Boğmaca nedir?
+~ boğmaca ne demek | haftalarca öksürük nöbeti | büyükanne için boğmaca aşısı
+= Haftalarca süren şiddetli öksürük nöbetleri yapan bakteri enfeksiyonudur. Bebekler için ölümcül olabilir, nefes durursa 112. Aşı korur, anne baba ve büyükanne büyükbaba da olmalı.
+> Aşı kartını kontrol et | i7
+# gesund.bund.de | https://gesund.bund.de/keuchhusten
+
+3583 Uyuz nedir?
+~ uyuz nasıl bulaşır | deri altında akar | gece yatakta kaşıntı
+= Derideki minik akarlar güçlü kaşıntı yapar, en çok gece. Uzun süren ten temasıyla bulaşır. Doktor krem yazar, bütün yakın temaslılar tedavi edilir. Çamaşırı en az 50 derecede yıka.
+> Cilt doktorunu ara | i0
+# gesund.bund.de | https://gesund.bund.de/kraetze
+
+3584 Lyme hastalığı nedir?
+~ borelyoz ne demek | kene hastalığı | Lyme için aşı var mı
+= Kenelerden geçen bir enfeksiyondur. Isırıktan günler veya haftalar sonra büyüyen kırmızı halka tipiktir. Doktora göster, antibiyotikle iyi iyileşir.
+> Isırık yerini kontrol et | d7
+# gesund.bund.de | https://gesund.bund.de/borreliose
+
+3586 Norovirüs nedir?
+~ ani kusma ve ishal | norovirüs ne yapar
+= Ani kusma ve ishal yapan çok bulaşıcı bir virüstür. Küçük yudumlarla bol iç, ellerini sabunla yıka ve tuvaleti dezenfekte et. Bebek, yaşlı veya bayılma varsa doktoru ara.
+> Bol su iç | i0
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+3587 Böbrek taşı nedir?
+~ böbrek taşı nasıl oluşur | yan tarafımda dalga dalga ağrı | böbrek sancısı
+= İdrardaki tuzlardan oluşan küçük taşlardır. Biri idrar yoluna kayarsa dalga dalga çok şiddetli ağrı olur. Bol su içmek önler. Sancıda hızla doktora, ateş varsa hastaneye git.
+> Bol su iç | d1
+# gesund.bund.de | https://gesund.bund.de/nierensteine
+
+3588 Safra taşı nedir?
+~ safra taşı ne demek | safra kesesinde taş | yemekten sonra sağ kaburga altında ağrı
+= Safra kesesinde sertleşmiş topaklardır, çoğu zaman şikayet yapmaz. Karnın sağ üstündeki ağrı buna işarettir. Ateş olur veya cilt ya da gözler sararırsa hemen hastaneye git.
+> Doktor randevusu al | i2
+# gesund.bund.de | https://gesund.bund.de/gallensteine
+
+3589 Basur nedir?
+~ hemoroit neden olur | tuvalet kağıdında açık kırmızı kan | makatta şişmiş damarlar
+= Makatta büyümüş damarlardır; kaşıntı, yanma veya açık kırmızı kan yapar. Yumuşak dışkı iyi gelir: bol iç, meyve ve tam tahıl ye, ıkınma. Dışkıda kanı hep doktora göster.
+> Doktor randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/haemorrhoiden
+
+3590 Kulak çınlaması nedir?
+~ tinnitus ne demek | kulağımda sürekli ıslık sesi | çınlama ne zaman kronik olur
+= Sadece senin duyduğun ıslık veya uğultudur. Çoğu zaman kendiliğinden geçer. Birden kötü duyarsan veya geçmezse kulak burun boğaz doktoruna git. Üç aydan sonra kronik sayılır.
+> Kulak burun boğaz doktorunu ara | i1
+# gesund.bund.de | https://gesund.bund.de/tinnitus
+
+3592 Yüksek kolesterol ne demek?
+~ kolesterol nedir | kanda kötü yağ | kolesterol tehlikeli mi
+= Kanda fazla yağ vardır. Bir şey hissetmezsin ama kalp krizi ve inme riski artar. Az hayvansal yağ, hareket ve sigara içmemek yardımcı olur, bazen hap gerekir.
+> Kan tahlili yaptır | m12
+# gesund.bund.de | https://gesund.bund.de/hypercholesterinaemie
+
+3593 Tiroit yetmezliği nedir?
+~ tiroit az hormon üretiyor | tiroitten sürekli üşüme ve yorgunluk | hipotiroidi ne demek
+= Tiroit bezi az hormon üretir. İnsan yorgun olur, üşür, kilo alır veya mutsuz hisseder. Kan testi gösterir, günde bir hormon hapıyla tedavi edilir.
+> Tiroit hapı | d1
+# gesund.bund.de | https://gesund.bund.de/schilddruesenunterfunktion
+
+3594 Kansızlık nedir?
+~ anemi ne demek | alyuvar az | solgun ve çabuk nefessiz
+= Kanda alyuvar veya onun boyası azdır, nedeni genelde demir eksikliğidir. İnsan solgun, yorgun ve çabuk nefessiz kalır. Demir almadan önce doktor nedenini bulsun.
+> Kan tahlili yaptır | i7
+# gesund.bund.de | https://gesund.bund.de/blutarmut-anaemie
+
+3595 Sedef hastalığı nedir?
+~ sedef ne demek | dirseklerde kırmızı pullu lekeler | sedef tedavisi
+= Kırmızı, pullu lekeler yapan kronik bir cilt hastalığıdır; çoğu zaman dirsek, diz ve başta olur. Bulaşıcı değildir. Krem, ışık tedavisi ve ilaç yardımcı olur, cilt doktoruna sor.
+> Cilt doktoru randevusu al | i7
+# gesund.bund.de | https://gesund.bund.de/schuppenflechte-psoriasis
+
+3597 Epilepsi nedir?
+~ sara hastalığı | insan neden nöbet geçirir | epilepsi ne demek
+= Beyindeki sinir hücreleri zaman zaman fazla çalışır ve nöbet yapar. Nöbette tehlikeli eşyaları uzaklaştır, kişiyi tutma, ağzına bir şey koyma. Beş dakikayı geçerse 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Epileptischer_Anfall
+
+3600 Hepatit B nedir?
+~ hepatit B | virüsten karaciğer iltihabı
+= Kan ve cinsel yolla geçen bir virüsün yaptığı karaciğer iltihabıdır. Çoğu zaman az fark edilir, bazen cilt ve gözler sararır. Aşısı korur.
+> Aşı kartını kontrol et | i7
+# gesund.bund.de | https://gesund.bund.de/hepatitis-b
+
+3602 Tetanos nedir?
+~ tetanos ne yapar | yaraya toprak bulaştı
+= Topraktaki bakteriler yaraya girer ve tehlikeli kasılmalar yapar. Aşı korur ve yenilenmelidir. Yaralandıysan ve aşın eskiyse hemen doktora git.
+> Tetanos aşısını yenile | m120
+# gesund.bund.de | https://gesund.bund.de/tetanus
+
+3604 Menopoz nedir?
+~ menopoz ne demek | 40 yaşından sonra hormon düşüşü | menopozda ne olur
+= Hormonların azaldığı dönemdir, genelde 45 yaş civarında başlar. Son adet ortalama 51 yaşında olur. Sıcak basması ve kötü uyku sık görülür. Seni zorluyorsa kadın doktorunla konuş.
+> Kadın doktoru randevusu al | i14
+# gesund.bund.de | https://gesund.bund.de/wechseljahre
+
+3606 Diyabet nedir?
+~ şeker hastalığı nedir | tip 1 ile tip 2 farkı | diyabet ne demek
+= İnsülin eksik olduğu veya iyi çalışmadığı için kan şekeri sürekli yüksektir. Tip 2'de hareket, kilo vermek ve hap yardımcı olur, tip 1'de insülin gerekir. Çok susamak ve sık idrar uyarı işaretidir.
+> Kan şekerini ölçtür | i14
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-2
+
+3609 Ortopedist ne yapar?
+~ ortopedist | eklem için hangi doktor | sırt ağrısı doktoru
+= Kemik, eklem, kas ve sırtı tedavi eder. Yeni başlayan ağrıda çoğu zaman önce aile hekimi yeter.
+> Ortopedisti ara | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Orthopädie
+
+3610 Nörolog ne yapar?
+~ nörolog | sinir doktoru | uyuşma için hangi doktor
+= Beyin, omurilik ve sinirlerle ilgilenir; örneğin migren, uyuşma, titreme veya inme sonrası.
+> Nöroloğu ara | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Neurologie
+
+3611 Ürolog ne yapar?
+~ ürolog | mesane doktoru | prostat için hangi doktor
+= Herkeste böbrek, mesane ve idrar yollarıyla, erkeklerde prostat ve testislerle ilgilenir.
+> Üroloğu ara | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Urologie
+
+3612 Kulak burun boğaz doktoru ne yapar?
+~ kulak burun boğaz doktoru | kulak doktoru | ses kısıklığı için hangi doktor
+= Kulak, burun ve boğazla ilgilenir: kulak ağrısı, işitme sorunu, sinüzit, bademcik ve üç haftadan uzun ses kısıklığı.
+> Kulak burun boğaz doktorunu ara | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Hals-Nasen-Ohren-Heilkunde
+
+3613 Fizyoterapist ne yapar?
+~ fizyoterapi | fizik tedavi egzersizleri | fizik tedavide ne yapılır
+= Egzersiz ve el teknikleriyle yeniden iyi ve ağrısız hareket etmene yardım eder. Egzersizleri evde de yap.
+> Egzersizlerimi yap | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Physiotherapie
+
+3614 MR nedir?
+~ MR çekimi | MR tüpünde ne olur | MR'dan korkuyorum
+= Güçlü manyetik alanla vücudun içini röntgen ışını olmadan gösteren incelemedir. Gürültülü tüpte genelde on ile 30 dakika hareketsiz yatarsın. Vücudunda metal veya kapalı yer korkun varsa önceden söyle.
+> Metal eşyaları çıkar | l1
+# Wikipedia | https://de.wikipedia.org/wiki/Magnetresonanztomographie
+
+3615 Tomografi nedir?
+~ tomografi | BT çekimi | tomografi ile MR farkı
+= Bilgisayarın birleştirdiği çok katmanlı röntgen görüntüleridir. Birkaç dakika sürer, bu yüzden acilde sık kullanılır. Normal röntgenden fazla ışın içerir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Computertomographie
+
+3616 EKG nedir?
+~ EKG | kalp ritmi ölçümü | göğse elektrot
+= Göğüs, kol ve bacaklara takılan yapışkanlarla kalp atışını kaydeder. Acıtmaz ve birkaç dakika sürer. Ritim bozukluğu veya kalp krizi böyle görülür.
+> EKG randevusu | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Elektrokardiogramm
+
+3617 Ultrason nedir?
+~ ultrason | ultrasonda ışın var mı | ultrasona aç mı gidilir
+= Duyulmayan ses dalgaları organların veya karındaki bebeğin görüntüsünü yapar, hiç ışın yoktur. Aç gelip gelmeyeceğini önceden sor.
+> Ultrason randevusu | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Sonografie
+
+3618 Antibiyotik nedir?
+~ antibiyotik nasıl etki eder | bakterilere karşı ilaç | evde kalan antibiyotiği içmek
+= Bakterilere karşı ilaçtır. Nezle ve grip gibi virüslere etki etmez. Tam yazıldığı gibi al, dolapta kalanı asla kullanma.
+> Antibiyotiği al | d1
+# gesund.bund.de | https://gesund.bund.de/antibiotikaresistenzen
+
+3619 Plasebo nedir?
+~ plasebo etkisi | etken maddesiz hap | şekerden hap
+= İçinde etken madde olmayan ama beklenti yüzünden yine de yardımcı olabilen bir üründür. Araştırmalarda yeni ilaçlar onunla karşılaştırılır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Placebo
+
+3620 Çölyak hastalığı nedir?
+~ çölyak | gluten bana dokunuyor | gluten alerjisi
+= Buğday, çavdar ve arpadaki glutenin ince bağırsağı iltihaplandırdığı hastalıktır. Sadece ömür boyu glutensiz beslenmek yardımcı olur. Gluteni bırakmadan önce test yaptır, yoksa sonuç yanlış çıkar.
+> Doktor randevusu al | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Zöliakie
+
+3621 Aralıklı oruç nedir?
+~ aralıklı oruç | 16 8 diyeti | yemek saat aralığı
+= Sadece belli saatlerde yersin, örneğin sekiz saat, kalan zamanda su veya çay içersin. Diğer diyetler kadar etkilidir. Hamileler yapmasın; şeker hastalığı veya yeme bozukluğunda önce doktora sor.
+> Yemek saati başlıyor | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Intervallfasten
+
+3622 Hamile olduğumu nasıl anlarım?
+~ hamile miyim | hamilelik belirtileri | adetim gecikti
+= Çoğu zaman adet gelmez, göğüsler gerilir ve sabah bulantı olur. Adetin geleceği günden itibaren test kesin sonuç verir. Pozitifse kadın doktorunu ara.
+> Hamilelik testi yap | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Schwangerschaft
+
+3899 İnsülin ne yapar?
+~ insülin | insülin nerede üretilir | kan şekeri hormonu
+= Pankreastan gelen bir hormondur, şekeri kandan hücrelere taşır. Eksik olursa veya iyi çalışmazsa kan şekeri yükselir, bu diyabettir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Insulin
+
+3900 Adrenalin nedir?
+~ adrenalin | adrenalin patlaması | korkudan kalbim çarpıyor
+= Böbrek üstü bezlerinden gelen stres hormonudur. Tehlikede hemen uyandırır: kalp hızlanır, tansiyon yükselir. Korkudan sonra yavaş nefes vermek ve hareket iyi gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Adrenalin
+
+3901 Kortizol nedir?
+~ kortizol | kortizolü düşürmek | stres hormonu yüksek
+= Sabah yüksek olan ve seni uyandıran stres hormonudur. Sürekli streste yüksek kalır. Uyku, hareket ve mola yardımcı olur, moda kürlere gerek yok.
+> Mola ver | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Cortisol
+
+3902 Serotonin nedir?
+~ serotonin | mutluluk hormonu | serotonini artırmak
+= Ruh hali, uyku ve iştahı etkileyen bir haberci maddedir, sıkça mutluluk hormonu denir. Çoğu bağırsaktadır. Gün ışığı ve hareket ruh haline iyi gelir.
+> Dışarı çık | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Serotonin
+
+3903 Dopamin nedir?
+~ dopamin | ödül hormonu | dopamin beyinde ne yapar
+= Beyinde istek ve ödül için çalışan haberci maddedir. Çok eksilirse Parkinson gibi hastalıklar oluşur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dopamin
+
+3904 Melatonin nedir?
+~ melatonin | uyku hormonu | melatonin hapı almak
+= Uyku hormonudur. Vücut karanlık olunca üretir, akşam parlak ışık onu azaltır. Doktora danışmadan uzun süre melatonin alma.
+> Telefonu bırak | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Melatonin
+
+3905 Testosteron nedir?
+~ testosteron | düşük testosteron | erkeklik hormonu
+= En önemli erkek cinsiyet hormonudur; kas, sakal ve cinsel istek için önemlidir. Kadınlarda da biraz vardır. Eksikliği sadece doktor kan testiyle bulur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Testosteron
+
+3906 Kolajen nedir?
+~ kolajen | kolajen tozu işe yarar mı | cilt için kolajen
+= Cildi, kemikleri ve tendonları sıkı tutan proteindir. Yaşla azalır. Tozların çok işe yaradığı kesin değil, güneşten korunmak ve sigara içmemek cilde kesinlikle iyi gelir.
+> Güneş kremi sür | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Kollagen
+
+3907 Dalak ne işe yarar?
+~ dalak | dalaksız yaşanır mı | dalak nerede
+= Karnın sol üstündedir, eski kan hücrelerini süzer ve bağışıklığa yardım eder. Onsuz yaşanır ama özel aşılar gerekir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milz
+
+3908 Pankreas ne işe yarar?
+~ pankreas | pankreas nerede | pankreasın görevi
+= Midenin arkasındadır, sindirim sıvısı ve kan şekeri hormonlarını üretir, en çok insülini. Üst karında sırta vuran şiddetli ağrıyı hemen doktor görmelidir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bauchspeicheldrüse
+
+3909 Akciğer ne işe yarar?
+~ akciğer | solunum nasıl olur | akciğerin görevi
+= Havadaki oksijeni kana taşır ve CO₂ verir. Bu, milyonlarca minik hava keseciğinde olur. Sigara içmemek ve dayanıklılık sporu onu formda tutar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lunge
+
+3910 Kalp ne iş yapar?
+~ kalp nasıl çalışır | kalp kaç kez atar | kalbin büyüklüğü
+= Kanı vücuda pompalar, dakikada yaklaşık 60 ile 80 kez, günde aşağı yukarı 100.000 kez. Yaklaşık yumruğun kadardır. Hareket onu sağlıklı tutar.
+> Yürüyüşe çık | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Herz
+
+3911 Beyin ne iş yapar?
+~ beyin nasıl çalışır | beyin kaç kilo | beynin sadece yüzde onunu mu kullanıyoruz
+= Milyarlarca sinir hücresiyle düşünceyi, duyguları, hareketi ve nefesi yönetir, yaklaşık 1,3 ile 1,4 kilo gelir. Sadece yüzde onunu kullandığımız doğru değildir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gehirn
+
+3912 Mide ne iş yapar?
+~ mide nasıl çalışır | mide asidi ne işe yarar | midede yemeğe ne olur
+= Yemeği toplar, asitle karıştırır ve yavaş yavaş bağırsağa geçirir. Asit birçok mikrobu da öldürür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magen
+
+3913 Deri nelerden oluşur?
+~ derinin katmanları | deri nasıl yapılıdır | derinin büyüklüğü
+= Üç katmandan: üst deri, alt deri ve deri altı dokusu. İki metrekareye kadar alanıyla en büyük organlardan biridir. Korur, serinletir ve hisseder.
+> Cildi kremle | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Haut
+
+3914 Tendon ve bağ nedir?
+~ tendon ile bağ farkı | tendon ne demek | bağ dokusu ne işe yarar
+= Tendon kası kemiğe bağlar, bağlar eklemde kemikleri bir arada tutar. İkisi de yavaş iyileşir: yaralanmadan sonra dinlendir, sonra yavaşça artır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sehne_(Anatomie)
+
+3915 Lenf bezi nedir?
+~ şişmiş lenf bezi | boynumda şişlik | beze şişmesi
+= Bağışıklığın küçük süzgeçleridir; örneğin boyun, koltuk altı ve kasıkta bulunur. Nezlede sıkça şişer. Biri üç dört haftadan uzun şiş kalır veya sert olursa doktora git.
+> Lenf bezini kontrol et | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Lymphknoten
+
+3916 Akyuvar nedir?
+~ beyaz kan hücreleri | lökosit yüksekliği | akyuvar ile alyuvar farkı
+= Kandaki savunma hücreleridir, bakteri ve virüslerle savaşır. Alyuvarlar ise oksijen taşır. Enfeksiyonda akyuvar sıkça artar, değerleri doktorun açıklar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leukozyt
+
+3917 Rh pozitif ne demek?
+~ Rh faktörü | Rh negatif hamilelik | kan grubundaki artı ne demek
+= Kanın belli bir işaret taşır, Avrupa'da insanların yaklaşık yüzde 85'inde vardır. Kan naklinde ve Rh negatif bir kadın hamileyse önemlidir, doktor test eder.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor

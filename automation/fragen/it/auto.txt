@@ -195,3 +195,273 @@
 = Quattro frecce, giubbotto, triangolo e chiama la polizia, in Germania al 110. Non toccare l’animale e non portarlo via. Fatti dare un certificato per l’assicurazione.
 > Segnalare l’incidente all’assicurazione | i1
 # Tipp
+
+2459 Quando devo fare il tagliando all'auto?
+~ tagliando auto | manutenzione della macchina | ogni quanto il tagliando
+= Di solito una volta all'anno o ogni 15.000-30.000 chilometri. Lo dicono di preciso il libretto di manutenzione o il display dell'auto.
+> Tagliando dell'auto | m12
+# Tipp
+
+2460 Quando va cambiato l'olio?
+~ cambio olio | ogni quanto cambiare l'olio motore | olio della macchina da cambiare
+= Secondo l'auto ogni 15.000-30.000 chilometri o una volta all'anno, con olio long life ogni due anni. Vale quello che dice il libretto di manutenzione.
+> Cambio olio | m12
+# Tipp
+
+2461 Che olio serve alla mia auto?
+~ quale olio motore | cosa significa 5W-30 | olio giusto per la macchina
+= Guarda il manuale: c'è la norma esatta del costruttore. Questa norma deve essere sulla bottiglia, solo 5W-30 non basta.
+> Comprare l'olio motore | i7
+# Tipp
+
+2462 Come rabbocco il liquido di raffreddamento?
+~ liquido di raffreddamento | acqua del radiatore bassa | rabboccare il radiatore
+= Solo a motore freddo, altrimenti ti scotti. Riempi tra min e max con il liquido indicato nel manuale. Se manca spesso, vai in officina.
+> Controllare il liquido di raffreddamento | m3
+# Tipp
+
+2463 Perché fischiano i freni?
+~ freni che fischiano | rumore in frenata | freni che grattano
+= Dopo la pioggia spesso è solo ruggine leggera che va via con qualche frenata. Se continua a fischiare o a grattare, forse le pastiglie sono consumate: presto in officina.
+> Far controllare i freni | i7
+# Tipp
+
+2464 Perché l'auto tira da un lato?
+~ la macchina tira a destra | il volante vibra | convergenza
+= Controlla prima la pressione delle gomme. Se è giusta, spesso è la convergenza, per esempio dopo un marciapiede. Se il volante vibra, vanno equilibrate le ruote.
+> Far controllare la convergenza | i7
+# Tipp
+
+2465 Cosa significa la spia gialla del motore?
+~ simbolo arancione del motore | spia motore lampeggia
+= Qualcosa non va nel motore o nello scarico. Se resta accesa, guida con prudenza e vai presto in officina. Se lampeggia, togli gas, meglio fermarsi e chiedere aiuto.
+> Chiamare l'officina | i1
+# Tipp
+
+2466 Che faccio se mi hanno rimosso l'auto?
+~ auto rimossa | carro attrezzi ha portato via la macchina | la macchina non è dove l'ho parcheggiata
+= Chiama la polizia locale, non il numero d'emergenza. Ti dice dov'è o se può essere stata rubata. Conserva tutte le ricevute.
+> Ritirare l'auto | i1
+# Tipp
+
+2467 Che faccio se mi hanno rubato l'auto?
+~ auto rubata | denunciare il furto dell'auto | la mia macchina è sparita
+= Chiama subito la polizia e fai denuncia. Poi avvisa l'assicurazione e chiedi al PRA la perdita di possesso.
+> Chiamare l'assicurazione per il furto dell'auto | i0
+# Tipp
+
+2468 Che faccio se ho perso la chiave dell'auto?
+~ chiave dell'auto persa | duplicato chiave auto | il telecomando dell'auto non funziona
+= Usa quella di riserva e avvisa l'assicurazione. Una nuova la fa il concessionario con libretto e documento. Spesso è solo scarica la pila del telecomando.
+> Ordinare il duplicato della chiave | i1
+# Tipp
+
+2469 Come tolgo un graffio dall'auto?
+~ graffio sulla macchina | graffio sulla vernice | stick per ritocco
+= I graffi leggeri vanno via con il polish. Se senti il bordo con l'unghia è più profondo: stick per ritocco o carrozziere. Non lasciare la lamiera scoperta, arrugginisce.
+> Comprare lo stick per ritocco | i7
+# Tipp
+
+2470 Come pulisco l'interno dell'auto?
+~ pulire l'interno dell'auto | macchie sui sedili | aspirare la macchina
+= Via i rifiuti, sbatti i tappetini e vai dall'alto in basso: prima il panno, poi l'aspirapolvere. Le macchie si tamponano con un detergente per tessuti, poi asciugare a porte aperte.
+> Pulire l'interno dell'auto | m1
+# Tipp
+
+2471 Come tolgo escrementi di uccelli e insetti dall'auto?
+~ cacca di uccello sulla macchina | insetti sul parabrezza | escrementi di piccione sulla vernice
+= In fretta, perché rovinano la vernice. Metti un panno bagnato per qualche minuto, poi togli con delicatezza senza strofinare.
+> Lavare l'auto | i1
+# Tipp
+
+2472 Cosa significano i numeri sulla gomma?
+~ misura degli pneumatici | numero DOT
+= 205/55 R16 vuol dire: larga 205 millimetri, fianco 55 per cento della larghezza, cerchio da 16 pollici. Le quattro cifre DOT danno l'età: 2324 è la settimana 23 del 2024.
+> Controllare le gomme | m6
+# Wikipedia | https://de.wikipedia.org/wiki/DOT-Nummer
+
+2473 Come conservo bene le gomme?
+~ conservare le gomme | gomme invernali in garage | gomme impilate o in piedi
+= Al fresco, all'asciutto e al buio. Con il cerchio impilate o appese, senza cerchio in piedi e girate ogni tanto. Segna prima dov'era ogni gomma.
+> Riporre le gomme | y04-15
+# Tipp
+
+2474 Come cambio una ruota da solo?
+~ cambiare una ruota | mettere la ruota di scorta
+= Terreno solido e piano, freno a mano, allenta un po' i bulloni e solo allora solleva. Stringi a croce con la chiave dinamometrica e ricontrolla dopo circa 50 chilometri.
+> Stringere i bulloni della ruota | i3
+# Tipp
+
+2476 Quanto costa il bollo auto?
+~ bollo auto | tassa della macchina | calcolo del bollo
+= Dipende da potenza in kW, classe Euro e regione. Il calcolo gratuito è sul sito dell'Agenzia delle Entrate o dell'ACI, i dati sono sul libretto.
+> Controllare il bollo auto | m12
+# Tipp
+
+2478 Come converto i cavalli in kilowatt?
+~ cavalli in kW | kW in CV | quanti cavalli sono 100 kW
+= Kilowatt per 1,36 dà i cavalli, cavalli per 0,735 dà i kilowatt. Quindi 100 kW sono 136 CV.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pferdestärke
+
+2479 Come calcolo il consumo dell'auto?
+~ consumo di carburante | litri per 100 chilometri | quanto consuma la mia auto
+= Fai il pieno, segna i chilometri, rifai il pieno. Litri diviso chilometri per 100. Esempio: 42 litri in 600 chilometri sono 7 litri ogni 100.
+> -
+# Tipp
+
+2480 Quando costa meno fare benzina?
+~ benzina economica | momento migliore per il pieno | risparmiare sul carburante
+= Confronta i prezzi con un'app e evita i distributori in autostrada. In alcuni Paesi i prezzi cambiano durante il giorno e la sera sono più bassi.
+> Confrontare i prezzi e fare il pieno | i1
+# Tipp
+
+2481 Che faccio con una scheggia sul parabrezza?
+~ scheggia sul parabrezza | crepa nel vetro dell'auto | sasso sul parabrezza
+= Coprila con nastro trasparente e vai presto in officina. I danni piccoli si riparano, spesso paga la polizza cristalli. Davanti a chi guida di solito il vetro va cambiato.
+> Far riparare la scheggia | i2
+# Tipp
+
+2482 Che faccio contro faine e topi nell'auto?
+~ faina nel motore | topo nel cofano | animale ha rosicchiato i cavi dell'auto
+= Fai lavare bene il vano motore, perché l'odore ne attira altri. Può aiutare una rete sotto il motore o un apparecchio a ultrasuoni. Segnala i danni all'assicurazione.
+> Controllare i cavi nel vano motore | m1
+# Tipp
+
+2483 Che differenza c'è tra RC auto e kasko?
+~ RC auto o kasko | mini kasko | conviene la kasko
+= La RC è obbligatoria e paga i danni agli altri. Furto e incendio, cristalli ed eventi naturali si aggiungono, la kasko copre anche i danni causati da te. Conviene soprattutto per auto nuove.
+> Controllare l'assicurazione auto | y10-15
+# Tipp
+
+2486 Come supero l'esame di teoria della patente?
+~ esame di teoria della patente | studiare i quiz patente | consigli per la teoria
+= Fai 30 minuti di quiz al giorno con l'app, ripeti quelli sbagliati e prenota solo quando fai più simulazioni senza errori.
+> Studiare per la teoria | d1
+# Tipp
+
+2487 Come supero l'esame pratico di guida?
+~ esame pratico di guida | ansia prima dell'esame di guida | consigli per la prova pratica
+= Guida con calma, guarda bene sopra la spalla e chiedi se non hai capito. Un piccolo errore non vuol dire bocciatura.
+> Preparare l'esame di guida | i7
+# Tipp
+
+2488 Come faccio la partenza in salita?
+~ partenza in salita | l'auto va indietro in salita | partire in salita
+= Freno a mano, prima, un po' di gas e lascia la frizione fino al punto di stacco. Quando l'auto tira, togli il freno a mano.
+> -
+# Tipp
+
+2491 Che faccio con l'aquaplaning?
+~ aquaplaning | l'auto slitta sull'acqua | auto che galleggia con la pioggia
+= Togli il gas, premi la frizione o metti N con l'automatico, tieni il volante dritto e non frenare forte finché le gomme non fanno presa. Con pioggia forte vai piano.
+> -
+# Tipp
+
+2492 Ho sonno mentre guido, che faccio?
+~ sonno al volante | colpo di sonno in auto | restare sveglio alla guida
+= Fermati alla prossima area e dormi da 15 a 20 minuti. Finestrino aperto e musica alta non aiutano davvero. Prevedi una pausa ogni due ore.
+> Fare una pausa | i0
+# Tipp
+
+2493 Quanto ci mette a caricarsi un'auto elettrica?
+~ caricare un'auto elettrica | tempo di ricarica | colonnina rapida
+= Alla colonnina rapida di solito da 20 a 40 minuti fino all'80 per cento, con la wallbox alcune ore, dalla presa di casa spesso più di una notte.
+> -
+# Tipp
+
+2494 Come risparmio sul parcheggio?
+~ parcheggiare spendendo poco | parcheggio di scambio | il parcheggio in centro costa troppo
+= Cerca in un'app di mappe un parcheggio di scambio in periferia e prosegui con i mezzi. I parcheggi costano di più vicino al centro.
+> -
+# Tipp
+
+2495 Come ricordo dove ho parcheggiato?
+~ dove ho parcheggiato | non trovo la mia auto | salvare il parcheggio
+= Fai una foto al piano o al cartello della via. In Google Maps puoi toccare la tua posizione e salvare il parcheggio.
+> Scade il ticket del parcheggio | i0
+# Tipp
+
+3376 Che faccio se il motore si surriscalda?
+~ motore surriscaldato | temperatura del motore in rosso | vapore dal cofano
+= Metti il riscaldamento al massimo, fermati in sicurezza e spegni il motore. Non aprire mai il tappo da caldo, schizza fuori. Rabbocca quando è freddo o chiama il soccorso stradale.
+> Chiamare l'officina | i0
+# Tipp
+
+3380 Mi serve la vignetta per l'Austria?
+~ vignetta Austria | pedaggio in Austria | bollino autostrada Austria
+= Sì, per autostrade e superstrade: un giorno, dieci giorni, due mesi o un anno. Ormai c'è solo quella digitale. Alcuni tunnel e passi come il Brennero si pagano a parte.
+> Comprare la vignetta | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/
+
+3381 Mi serve la vignetta per la Svizzera?
+~ vignetta Svizzera | pedaggio in Svizzera | contrassegno autostradale svizzero
+= Sì, per l'autostrada. C'è solo quella annuale da 40 franchi, adesiva o digitale. Vale dal 1° dicembre dell'anno prima al 31 gennaio dell'anno dopo.
+> Comprare la vignetta | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/schweiz/
+
+3757 Cosa significa la spia rossa dell'olio?
+~ spia rossa dell'olio | simbolo dell'oliatore acceso | pressione dell'olio bassa
+= Fermati subito in sicurezza e spegni il motore, la pressione dell'olio è troppo bassa. Controlla il livello dopo cinque minuti. Se dopo il rabbocco resta accesa, chiama il soccorso.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öldruckkontrollleuchte
+
+3758 Come traino un'auto?
+~ trainare un'auto | fune da traino | auto in panne tirata con la fune
+= Quadro acceso così lo sterzo è libero, quattro frecce su entrambe, parti piano e tieni la fune tesa. In autostrada non si può: lì chiama il soccorso stradale.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__15a.html
+
+3760 Che faccio se segnalano un'auto contromano?
+~ auto contromano | contromano in autostrada | qualcuno guida nel senso sbagliato
+= Rallenta, stai tutto a destra, non sorpassare e tieni la distanza. Esci alla prossima area finché passa l'allarme. Se ne vedi una, chiama il 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Falschfahrer
+
+3761 Come tolgo la resina dall'auto?
+~ resina sulla macchina | resina di pino sulla vernice | macchie appiccicose degli alberi
+= Ammorbidiscila con un panno caldo e umido e strofina piano, mai grattare. Se resta, aiuta un prodotto antiresina. Poi lava e passa la cera.
+> Lavare l'auto | i1
+# Tipp
+
+3762 Come tolgo l'odore di fumo dall'auto?
+~ la macchina puzza di sigaretta | cattivo odore in auto | odore di fumo in macchina
+= Svuota il posacenere, aspira tutto, passa un panno umido su vetri e soffitto e cambia il filtro abitacolo. Lascia di notte una ciotola di caffè macinato o bicarbonato.
+> Arieggiare l'auto | d1
+# Tipp
+
+3763 Cosa significa il fumo dalla marmitta?
+~ fumo bianco dallo scarico | fumo blu dall'auto | fumo nero dalla marmitta
+= Un po' di vapore bianco con il freddo è normale. Blu di solito vuol dire olio che brucia, nero troppo carburante. Molto fumo bianco a caldo può essere la guarnizione rotta: in officina.
+> Chiamare l'officina | i1
+# Tipp
+
+3764 Quando va cambiata la cinghia di distribuzione?
+~ cinghia di distribuzione | cambio cinghia | ogni quanto la distribuzione
+= Dipende dall'auto, dai chilometri o dagli anni. Il valore esatto è nel libretto di manutenzione. Se si rompe, spesso è da buttare tutto il motore.
+> Controllare la cinghia di distribuzione | m12
+# Wikipedia | https://de.wikipedia.org/wiki/Zahnriemen
+
+3765 Che cos'è un'auto ibrida?
+~ auto ibrida | ibrida plug-in | conviene l'ibrida
+= Un'auto con motore a scoppio ed elettrico. La plug-in si carica anche alla presa e fa i tragitti brevi in elettrico. Conviene solo se la carichi davvero spesso.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hybridelektrokraftfahrzeug
+
+3766 Che cos'è una wallbox?
+~ wallbox | colonnina di ricarica in casa | caricare l'auto elettrica in garage
+= Una stazione di ricarica per l'auto elettrica sul tuo muro, molto più veloce e sicura di una presa normale. La può montare solo un elettricista.
+> Chiamare l'elettricista | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Wallbox
+
+3770 Come preparo la bici per l'inverno?
+~ mettere via la bici per l'inverno | cura della bicicletta con il freddo
+= Puliscila, olia la catena, controlla luci e freni, gira con un po' meno aria. Se la metti via: all'asciutto, gonfia e con la batteria in casa.
+> Preparare la bici per l'inverno | y11-01
+# Tipp
+
+3771 Come regolo i freni della bici?
+~ regolare i freni della bici | la bici frena poco | leva del freno molle
+= Svita la piccola vite sulla leva, così il freno prende prima. Se i pattini sono quasi lisci, cambiali. Se non sei sicuro, fallo fare in officina.
+> Controllare i freni della bici | m3
+# Tipp

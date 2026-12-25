@@ -543,3 +543,177 @@
 = Da de comer a los pájaros, sacude la nieve pesada de las ramas y riega de vez en cuando las macetas guardadas. Pide semillas, revisa la verdura almacenada y planea el huerto.
 > Pedir semillas | y01-15
 # Tipp
+
+2403 Mi césped está amarillo, ¿qué hago?
+~ césped amarillo | hierba seca en el jardín | césped quemado
+= Casi siempre le falta agua o abono. Riega una vez por semana mucho y profundo en vez de poco a diario y deja al menos 5 centímetros al cortar. Abona en primavera y otoño.
+> Abonar el césped | m6
+# Tipp
+
+2404 ¿Qué ayuda contra el diente de león en el césped?
+~ diente de león en el césped | malas hierbas en el césped | quitar diente de león
+= Saca la raíz entera con un extractor de hierbas, mejor después de llover. Si el césped está denso, las malas hierbas tienen poco sitio.
+> Quitar el diente de león | i7
+# Tipp
+
+2405 ¿Qué ayuda contra el oídio?
+~ oídio | polvo blanco en las hojas | hongo blanco en los pepinos
+= Corta las hojas afectadas y tíralas a la basura. Rocía las demás con una parte de leche y nueve de agua varias veces por semana. No plantes demasiado junto.
+> Rociar las plantas contra el oídio | i3
+# Tipp
+
+2406 ¿Qué hago contra el mildiu del tomate?
+~ mildiu del tomate | manchas marrones en los tomates | se pudren los tomates en la planta
+= Quita enseguida hojas y frutos marrones y tíralos a la basura. Protege los tomates de la lluvia, riega solo abajo y quita las hojas de abajo.
+> Mirar si los tomates tienen manchas | i7
+# Tipp
+
+2407 ¿Qué es quitar los chupones del tomate?
+~ quitar chupones al tomate | destallar tomates | brotes laterales de la tomatera
+= Se quitan los brotecitos entre tallo y hoja mientras son jóvenes. Así la planta pone la fuerza en los frutos. En tomates de mata baja y silvestres no hace falta.
+> Quitar chupones a los tomates | d7
+# Tipp
+
+2408 ¿Qué verduras se llevan bien en el huerto?
+~ asociación de cultivos | qué plantar junto a los tomates | verduras que van bien juntas
+= Bien juntos: zanahorias y cebollas, tomates y albahaca, fresas y ajo. Mal: tomates y patatas, judías y cebollas.
+> Planificar el huerto | y03-01
+# Tipp
+
+2409 ¿Qué es la rotación de cultivos?
+~ rotación de cultivos | misma verdura en el mismo sitio | qué plantar después de tomates
+= No plantes cada año la misma verdura en el mismo sitio. Primero las exigentes como col y tomate, al año siguiente zanahoria o lechuga, y después judías o guisantes.
+> Hacer el plan del huerto | y02-15
+# Tipp
+
+2410 ¿Qué hago en el jardín en febrero?
+~ jardín en febrero | sembrar en febrero | huerto en febrero
+= Siembra pimientos y chiles en semillero dentro de casa, poda frutales en días sin helada, cuelga cajas nido y compra semillas.
+> Sembrar pimientos en semillero | y02-15
+# Tipp
+
+2411 ¿Qué hago en el jardín en abril?
+~ jardín en abril | sembrar en abril | huerto en abril
+= Siembra rábanos, zanahorias, espinacas y lechuga, planta patatas y abona el césped. Tomates y pepinos, solo fuera donde ya no hiela.
+> Sembrar verduras | y04-05
+# Tipp
+
+2412 ¿Qué hago en el jardín en mayo?
+~ jardín en mayo | cuándo plantar tomates fuera | huerto en mayo
+= Cuando ya no hay heladas, salen fuera tomates, pepinos, calabacines y flores de balcón; en zonas frías, desde mediados de mayo. Judías y calabaza se siembran directamente.
+> Plantar los tomates fuera | y05-16
+# Tipp
+
+2413 ¿Qué puedo sembrar aún en junio y julio?
+~ sembrar en junio | sembrar en julio | verduras para sembrar en verano
+= Judías verdes, zanahorias, remolacha, rábanos, lechuga y acelga todavía van bien. En julio se añaden la col rizada y la col china.
+> Sembrar más verduras | y07-01
+# Tipp
+
+2414 ¿Qué hago en el jardín en agosto?
+~ jardín en agosto | sembrar en agosto | cuándo plantar fresas
+= Planta fresas, siembra canónigos, espinacas y rábanos y riega con regularidad. Corta las cañas de frambuesa que ya dieron fruto.
+> Sembrar canónigos | y08-15
+# Tipp
+
+2415 ¿Qué hago en el jardín en septiembre y octubre?
+~ jardín en otoño | jardín en octubre | cuándo plantar bulbos de tulipán
+= Planta bulbos y arbustos, rastrilla las hojas del césped y mete dentro las macetas delicadas. Deja un montón de hojas para los erizos.
+> Plantar bulbos | y10-01
+# Tipp
+
+2416 ¿Qué hago en el jardín en noviembre y diciembre?
+~ jardín en noviembre | jardín en diciembre | preparar el jardín para el invierno
+= Cierra el agua exterior, cubre el pie de los rosales con tierra y abriga las macetas. Si cortas ramas de cerezo el 4 de diciembre, suelen florecer en Navidad.
+> Cortar ramas de cerezo | y12-04
+# Tipp
+
+2417 ¿Qué hago con las hojas en otoño?
+~ hojas secas del jardín | rastrillar hojas | dónde tirar las hojas caídas
+= Quítalas del césped, pero bajo setos y en los arriates pueden quedarse: protegen la tierra. Pocas van al compost, el resto a los restos vegetales.
+> Rastrillar las hojas | i7
+# Tipp
+
+2418 ¿Qué no se echa al compost?
+~ qué no va al compost | se puede echar carne al compost
+= Ni carne, ni pescado, ni cocinado, ni plantas enfermas, ni arena de gato. Van bien restos de verdura, posos de café, cáscaras de huevo, hojas y césped en capas finas.
+> -
+# Tipp
+
+2419 ¿Qué es el acolchado en el jardín?
+~ acolchado del huerto | cubrir la tierra con paja | mulching
+= Cubres la tierra con césped cortado, hojas o paja. Se mantiene húmeda y crecen menos malas hierbas. Bastan cinco centímetros, con césped fresco solo dos.
+> Acolchar los arriates | m3
+# Tipp
+
+2420 ¿Cómo siembro bien?
+~ a qué profundidad sembrar | sembrar semillas | semillas que necesitan luz
+= Regla: el doble de hondo de lo que mide la semilla. Las que germinan con luz, como lechuga y albahaca, solo se aprietan. Tierra húmeda, no encharcada.
+> Regar la siembra | d1
+# Tipp
+
+2421 ¿Por qué no germinan mis semillas?
+~ semillas que no germinan | sirven las semillas viejas | prueba de germinación
+= Suele hacer mucho frío, haber mucha o poca agua, o la semilla es vieja. Prueba: diez semillas en papel de cocina húmedo. Si en diez días germinan menos de cinco, compra nuevas.
+> Mirar la prueba de semillas | i10
+# Tipp
+
+2422 ¿Cómo trasplanto una planta de maceta?
+~ trasplantar una planta | maceta más grande | cuándo cambiar de maceta
+= La maceta nueva debe ser unos dos centímetros mayor y tener agujero. Sacude la tierra vieja, mete la planta, aprieta la tierra y riega.
+> Trasplantar las plantas | y03-15
+# Tipp
+
+2423 ¿Qué hago si he regado demasiado?
+~ planta con demasiada agua | planta encharcada | raíces podridas
+= Vacía el agua del cubremaceta y saca la planta de la tierra mojada. Corta raíces blandas, ponla en tierra nueva y riega solo cuando la superficie esté seca.
+> Volver a regar la planta | i7
+# Tipp
+
+2424 ¿Qué ayuda contra el moho en la tierra de las macetas?
+~ moho en la tierra de las plantas | pelusa blanca en la maceta | costra blanca en la tierra
+= Quita la capa de arriba, pon tierra nueva y riega menos. Las costras blancas duras suelen ser solo cal del agua del grifo.
+> Revisar la tierra de las macetas | i14
+# Tipp
+
+2425 ¿Qué plantas van bien en el baño?
+~ plantas para el baño | plantas para cuarto sin ventana | plantas que quieren humedad
+= Helechos, espatifilo, poto y cinta quieren aire húmedo. Sin ninguna ventana no aguanta ninguna, entonces solo ayuda una lámpara para plantas.
+> -
+# Tipp
+
+2426 ¿Qué plantas van bien en un balcón con mucho sol?
+~ plantas para pleno sol | balcón soleado | flores para balcón caluroso
+= Geranios, petunias, lavanda, romero, capuchinas y tomates. En días de calor riega por la mañana y por la tarde.
+> Plantar el balcón | y05-16
+# Tipp
+
+2427 ¿Qué plantas van bien en un balcón con sombra?
+~ plantas de sombra | balcón sombrío | flores para balcón al norte
+= Fucsias, begonias, alegrías, hiedra, helechos y hostas. También cebollino, perejil y menta se apañan con poco sol.
+> Plantar el balcón | y05-16
+# Tipp
+
+2428 ¿Cómo saco una planta de un hueso de aguacate?
+~ plantar un aguacate | hueso de aguacate en agua | germinar aguacate
+= Cuelga el hueso con palillos medio metido en un vaso de agua, la parte gruesa abajo. En cuatro a ocho semanas salen raíces, luego a la tierra. En maceta casi nunca da fruto.
+> Cambiar el agua del aguacate | d7
+# Tipp
+
+2429 ¿Cómo cultivo berros o brotes?
+~ cultivar berros | brotes en casa | semillas en algodón
+= Reparte las semillas de berro muy juntas en algodón o papel de cocina húmedo y mójalas cada día. En una semana más o menos puedes cortarlos.
+> Cosechar los berros | i7
+# Tipp
+
+2430 ¿Cómo vuelven a crecer las cebolletas?
+~ cebolletas en agua | rebrotar cebolletas | verduras que vuelven a crecer
+= Pon los extremos blancos con raíces en un vaso con un poco de agua y cámbiala cada dos días. En una o dos semanas puedes cosechar otra vez.
+> Cambiar el agua del vaso | i2
+# Tipp
+
+2431 ¿Cómo seco hierbas aromáticas?
+~ secar hierbas | colgar hierbas | secar menta y orégano
+= Córtalas por la mañana, haz ramitos y cuélgalos boca abajo en un sitio aireado y oscuro. En una o dos semanas crujen; entonces guárdalas en un frasco.
+> Guardar las hierbas secas | i14
+# Tipp

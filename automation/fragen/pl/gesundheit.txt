@@ -1929,3 +1929,471 @@
 = Ćwiczy z tobą to, co trudne na co dzień: ubieranie, pisanie, gotowanie lub skupienie. Pomaga dzieciom i osobom po udarze. Zapytaj swojego lekarza.
 > Umówić terapię zajęciową | i7
 # gesund.bund.de | https://gesund.bund.de/ergotherapie
+
+2922 Kiedy dziecko potrzebuje logopedy?
+~ logopeda | logopeda dla dziecka | moje dziecko się jąka
+= Gdy w wieku dwóch lat prawie nie mówi, jąka się albo źle wymawia wiele głosek. Najpierw porozmawiaj z pediatrą, on cię pokieruje.
+> Zapytać pediatrę o mowę | i7
+# gesund.bund.de | https://gesund.bund.de/logopaedie
+
+2925 Co robić przy skutkach ubocznych leku?
+~ skutki uboczne | nie toleruję leku | źle się czuję po tabletkach
+= Zadzwoń do lekarza lub apteki i nie odstawiaj sam ważnych leków. Przy duszności, spuchniętej twarzy lub silnej wysypce od razu 112.
+> Zadzwonić do lekarza o skutkach ubocznych | i0
+# gesund.bund.de | https://gesund.bund.de/arzneimittel-nebenwirkungen
+
+2932 Kiedy szukać położnej?
+~ szukać położnej | wybór położnej | szkoła rodzenia kiedy
+= Jak najwcześniej, najlepiej zaraz po pozytywnym teście. Szkoła rodzenia zaczyna się zwykle około 25. do 30. tygodnia. Zapytaj, co jest bezpłatne.
+> Znaleźć położną | i2
+# gesund.bund.de | https://gesund.bund.de/geburtsvorbereitung
+
+2933 Co pomaga spać w starszym wieku?
+~ zły sen na starość | babcia nie może spać | bezsenność u seniora
+= Krótszy i lżejszy sen jest z wiekiem normalny. Pomagają stały rytm, światło dzienne, ruch i tylko krótka drzemka. Leki nasenne tylko krótko i po rozmowie z lekarzem, zwiększają ryzyko upadku.
+> Położyć się o stałej porze | d1
+# gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
+
+2934 Jak zachować formę na starość?
+~ forma na starość | ćwiczenia dla seniorów | trening siły po 65 roku życia
+= Ruszaj się codziennie, dwa razy w tygodniu ćwicz siłę i równowagę, pij dość i jedz białko, na przykład twaróg, ryby, jajka lub soczewicę.
+> Zrobić ćwiczenia siłowe | d3
+# gesund.bund.de | https://gesund.bund.de/ernaehrung-und-bewegung-im-alter
+
+2945 Kiedy dziecko potrzebuje aparatu na zęby?
+~ aparat na zęby | dziecko ma krzywe zęby | ortodonta dla dziecka
+= Często zaczyna się między dziesiątym a 14. rokiem życia, a pierwsza kontrola opłaca się około dziewięciu lat. Zapytaj, co refunduje NFZ.
+> Umówić ortodontę | i14
+# gesund.bund.de | https://gesund.bund.de/zahn-und-kieferfehlstellungen
+
+2946 Jakie badania są w ciąży?
+~ badania w ciąży | wizyty kontrolne w ciąży | jak często do lekarza w ciąży
+= Regularne wizyty, pod koniec częściej, z ciśnieniem, badaniami krwi i kilkoma USG. Dokładny plan poda lekarz lub położna. Zawsze miej przy sobie kartę ciąży.
+> Wizyta kontrolna w ciąży | d28
+# gesund.bund.de | https://gesund.bund.de/schwangerschaftsvorsorge
+
+2949 Jak zabezpieczyć mieszkanie dla dziecka?
+~ dom bezpieczny dla dziecka | zabezpieczyć gniazdka przed dzieckiem | bezpieczeństwo malucha w domu
+= Środki czystości i leki wysoko i pod kluczem, zabezpiecz gniazdka i schody, przymocuj meble do ściany, gorące kubki z dala od brzegu. Nigdy nie zostawiaj niemowlaka samego na przewijaku ani dziecka przy wodzie.
+> Zabezpieczyć mieszkanie | i3
+# gesund.bund.de | https://gesund.bund.de/vermeidung-von-kinderunfaellen
+
+2950 Jak wzmocnić odporność?
+~ wzmocnić odporność | lepsza odporność | ciągle jestem przeziębiony
+= Dość snu, ruch, urozmaicone jedzenie, mało alkoholu, niepalenie i zalecane szczepienia. Dla większości pigułek i proszków brak dowodu, że pomagają.
+> Sprawdzić książeczkę szczepień | i14
+# gesund.bund.de | https://gesund.bund.de/abwehrkraefte-staerken
+
+2952 Czy lekarz może mówić o mnie innym?
+~ tajemnica lekarska | poufność u lekarza | czy rodzina może pytać mojego lekarza
+= Nie, musi milczeć, także wobec rodziny i pracodawcy. Jeśli bliscy mają dostać informacje, daj pisemną zgodę.
+> Podpisać zgodę dla bliskich | i7
+# gesund.bund.de | https://gesund.bund.de/schweigepflicht
+
+3562 Jak ugasić płonący tłuszcz?
+~ płonący tłuszcz | pali się patelnia | pożar oleju w kuchni
+= Nigdy wodą, to wybucha. Wyłącz kuchenkę i połóż pasującą pokrywkę, aż wszystko ostygnie. Jeśli się nie uda, wyjdź, zamknij drzwi i dzwoń pod 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
+
+3563 Co robić podczas burzy na dworze?
+~ burza na dworze | gdzie się schować przed piorunem | pioruny w górach
+= Najlepiej wejdź do domu lub zamkniętego auta. Inaczej: z dala od pojedynczych drzew, wzgórz i wody, kucnij w zagłębieniu ze złączonymi stopami i nie kładź się.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blitz
+
+3564 Co pomaga przy niedocukrzeniu?
+~ niedocukrzenie | hipoglikemia | cukrzyk się trzęsie i poci
+= Jeśli osoba jest przytomna: od razu podaj glukozę, sok lub colę, potem chleb. Jeśli jest nieprzytomna, nic do ust, ułóż ją w pozycji bocznej i dzwoń pod 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hypoglykämie
+
+3566 Co robić przy wichurze?
+~ ostrzeżenie przed wichurą | idzie silny wiatr | przygotować się na wichurę
+= Schowaj meble z balkonu, zamknij okna, nie parkuj pod drzewami i zostań w domu. Lasu unikaj też w kolejnych dniach, bo gałęzie jeszcze spadają.
+> Zabezpieczyć balkon | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Orkan
+
+3567 Gdzie znajdę dyżur dentystyczny?
+~ dyżur dentystyczny | ból zęba w weekend | dentysta w święto
+= Wpisz w internecie „dyżur stomatologiczny” i swoje miasto albo odsłuchaj nagranie w swoim gabinecie. Spuchnięty policzek z gorączką wymaga leczenia od razu, a przy duszności dzwoń pod 112.
+> Zadzwonić do dentysty | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Zahnärztlicher_Notdienst
+
+3568 Co to jest astma?
+~ co znaczy astma | świszczący oddech | choroba oskrzeli z atakami duszności
+= Trwałe zapalenie dróg oddechowych z kaszlem, świstami i napadami duszności. Leki wziewne zwykle dobrze ją kontrolują. Jeśli inhalator nie pomaga, dzwoń pod 112.
+> Sprawdzić inhalator | m3
+# gesund.bund.de | https://gesund.bund.de/asthma
+
+3569 Co znaczy nadciśnienie?
+~ co to jest nadciśnienie | dlaczego wysokie ciśnienie jest groźne
+= Ciśnienie stale wynosi 140 na 90 lub więcej. Często nic się nie czuje, ale szkodzi sercu i naczyniom. Pomagają ruch, schudnięcie i mniej soli. Omów to z lekarzem.
+> Zmierzyć ciśnienie | d7
+# gesund.bund.de | https://gesund.bund.de/bluthochdruck
+
+3570 Co to jest migrena?
+~ różnica między migreną a bólem głowy | jak wygląda migrena | ile trwa migrena
+= Silny, często jednostronny ból głowy z nudnościami, przeszkadzają światło i hałas. Nieleczony atak trwa od czterech godzin do trzech dni. Leki przeciwbólowe najwyżej dziesięć dni w miesiącu.
+> Zapisać migreny | d1
+# gesund.bund.de | https://gesund.bund.de/migraene
+
+3571 Co to jest atopowe zapalenie skóry?
+~ skóra atopowa | zapalenie skóry, które wraca
+= Przewlekłe zapalenie skóry z wysypką i silnym swędzeniem, które wraca rzutami. Najważniejsze jest codzienne natłuszczanie. Dermatolog pomaga kremami przeciwzapalnymi.
+> Nakremować skórę | d1
+# gesund.bund.de | https://gesund.bund.de/neurodermitis
+
+3572 Co to jest demencja?
+~ co to jest alzheimer | różnica między demencją a alzheimerem | co się dzieje przy demencji
+= Mózg słabnie: najpierw cierpi pamięć, potem orientacja i mowa. Alzheimer to najczęstsza postać. Jeśli zauważysz to u kogoś, idźcie razem do lekarza.
+> Umówić lekarza | i3
+# gesund.bund.de | https://gesund.bund.de/alzheimer-demenz
+
+3573 Co to jest choroba Parkinsona?
+~ co znaczy parkinson | choroba drżących rąk | co się dzieje przy parkinsonie
+= Choroba układu nerwowego. Ruchy stają się powolne, mięśnie sztywne, a ręce często drżą w spoczynku. Leki i ruch dobrze łagodzą objawy, rozpoznaje ją neurolog.
+> Umówić lekarza | i7
+# gesund.bund.de | https://gesund.bund.de/parkinson-erkrankung
+
+3574 Co to jest choroba zwyrodnieniowa stawów?
+~ zwyrodnienie stawów | zużycie stawów | starta chrząstka
+= Chrząstka w stawie się ściera, zwykle po 40. roku życia. Staw boli i jest sztywny. Mimo to ruszaj się, to utrzymuje stawy w sprawności.
+> Poruszać stawami | d1
+# gesund.bund.de | https://gesund.bund.de/arthrose
+
+3575 Co to jest osteoporoza?
+~ kruche kości | kości łatwo się łamią | utrata gęstości kości
+= Kości tracą gęstość i łatwiej się łamią, głównie z wiekiem i u kobiet po menopauzie. Zapobiegają temu ruch, dość wapnia i witaminy D oraz niepalenie.
+> Zapytać o gęstość kości | i14
+# gesund.bund.de | https://gesund.bund.de/osteoporose
+
+3576 Co to jest dna moczanowa?
+~ skąd się bierze dna moczanowa | za dużo kwasu moczowego | duży palec u nogi nagle czerwony
+= Nadmiar kwasu moczowego tworzy kryształki w stawie. Często duży palec stopy nagle robi się czerwony, gruby i bardzo boli. Chłodź, ułóż wyżej i idź do lekarza. Potem pomaga mniej alkoholu i mięsa.
+> Zadzwonić do lekarza | i0
+# gesund.bund.de | https://gesund.bund.de/gicht
+
+3577 Co to jest ADHD?
+~ zaburzenie uwagi | co znaczy ADHD | ADHD wyjaśnione
+= Zaburzenie uwagi i impulsów: łatwo się rozprasza, jest niespokojny, działa spontanicznie. Diagnozę ma około pięciu procent dzieci, u wielu objawy zostają w dorosłości. Rozpoznają je tylko specjaliści.
+> Umówić wizytę | i7
+# gesund.bund.de | https://gesund.bund.de/adhs
+
+3578 Co to jest szkarlatyna?
+~ objawy szkarlatyny | malinowy język | dziecko z bólem gardła i czerwoną wysypką
+= Zakażenie bakteriami: wysoka gorączka, ból gardła, czerwona wysypka i malinowy język. Jest zaraźliwa, zwłaszcza między piątym a 15. rokiem życia. Idź do lekarza, zanim dziecko wróci do szkoły.
+> Zadzwonić do pediatry | i0
+# gesund.bund.de | https://gesund.bund.de/scharlach
+
+3579 Co to jest ospa wietrzna?
+~ objawy ospy wietrznej | swędzące pęcherzyki na całym ciele
+= Bardzo zaraźliwa choroba wirusowa ze swędzącymi pęcherzykami i zwykle lekką gorączką przez trzy do pięciu dni. Nie drapać, krótkie paznokcie. Zadzwoń przed wizytą u lekarza. Jest szczepionka.
+> Zadzwonić do pediatry | i0
+# gesund.bund.de | https://gesund.bund.de/windpocken
+
+3581 Co to jest rumień zakaźny?
+~ piąta choroba | dziecko ma bardzo czerwone policzki
+= Wirus daje czerwone policzki i wysypkę na rękach i ciele, zwykle u dzieci od czterech do dziesięciu lat. Prawie zawsze jest niegroźny. Kobiety w ciąży po kontakcie niech od razu zadzwonią do lekarza.
+> Zadzwonić do przychodni | i0
+# gesund.bund.de | https://gesund.bund.de/ringelroeteln
+
+3582 Co to jest krztusiec?
+~ napady kaszlu przez tygodnie | szczepienie na krztusiec dla dziadków
+= Zakażenie bakteriami z silnymi napadami kaszlu przez wiele tygodni. Dla niemowląt może być śmiertelny, przy bezdechu 112. Szczepienie chroni, warto też zaszczepić rodziców i dziadków.
+> Sprawdzić książeczkę szczepień | i7
+# gesund.bund.de | https://gesund.bund.de/keuchhusten
+
+3583 Co to jest świerzb?
+~ jak można złapać świerzb | roztocza pod skórą | swędzenie w nocy w łóżku
+= Maleńkie roztocza w skórze wywołują silne swędzenie, głównie w nocy. Zaraża dłuższy kontakt skóry. Lekarz przepisuje krem i leczy wszystkie bliskie osoby. Pierz rzeczy w co najmniej 50 stopniach.
+> Zadzwonić do dermatologa | i0
+# gesund.bund.de | https://gesund.bund.de/kraetze
+
+3584 Co to jest borelioza?
+~ co znaczy borelioza | choroba od kleszczy | czy jest szczepionka na boreliozę
+= Zakażenie od kleszczy. Typowy jest czerwony pierścień, który rośnie dni lub tygodnie po ukąszeniu. Pokaż go lekarzowi, antybiotyki dobrze leczą.
+> Sprawdzić miejsce ukąszenia | d7
+# gesund.bund.de | https://gesund.bund.de/borreliose
+
+3586 Co to jest norowirus?
+~ jelitówka norowirus | nagłe wymioty i biegunka | co robi norowirus
+= Bardzo zaraźliwy wirus z nagłymi wymiotami i biegunką. Pij dużo małymi łykami, myj ręce mydłem i odkażaj toaletę. U niemowląt, starszych lub przy zasłabnięciu zadzwoń do lekarza.
+> Dużo pić | i0
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+3587 Co to są kamienie nerkowe?
+~ jak powstają kamienie nerkowe | ból w boku falami
+= Małe kamyki z soli w moczu. Gdy jeden trafi do moczowodu, pojawia się silny ból falami. Zapobiega im dużo picia. Przy kolce szybko do lekarza, z gorączką do szpitala.
+> Dużo pić | d1
+# gesund.bund.de | https://gesund.bund.de/nierensteine
+
+3588 Co to są kamienie żółciowe?
+~ co znaczy kamica żółciowa | kamienie w woreczku | ból pod prawymi żebrami po jedzeniu
+= Stwardniałe grudki w pęcherzyku żółciowym, często bez dolegliwości. Wskazuje na nie ból w prawym górnym brzuchu. Przy gorączce albo żółtej skórze lub oczach jedź od razu do szpitala.
+> Umówić lekarza | i2
+# gesund.bund.de | https://gesund.bund.de/gallensteine
+
+3589 Co to są hemoroidy?
+~ skąd się biorą hemoroidy | jasnoczerwona krew na papierze toaletowym | powiększone żylaki odbytu
+= Powiększone naczynia przy odbycie ze świądem, pieczeniem lub jasną krwią. Pomaga miękki stolec: dużo pij, jedz owoce i pełne ziarno, nie przyj. Krew w stolcu zawsze pokaż lekarzowi.
+> Umówić lekarza | i7
+# gesund.bund.de | https://gesund.bund.de/haemorrhoiden
+
+3590 Co to są szumy uszne?
+~ co znaczy tinnitus | ciągły pisk w uchu | kiedy szumy uszne są przewlekłe
+= Pisk lub szum, który słyszysz tylko ty. Często mija sam. Jeśli nagle gorzej słyszysz albo nie mija, idź do laryngologa. Od trzech miesięcy uznaje się go za przewlekły.
+> Zadzwonić do laryngologa | i1
+# gesund.bund.de | https://gesund.bund.de/tinnitus
+
+3592 Co znaczy wysoki cholesterol?
+~ co to jest cholesterol | złe tłuszcze we krwi | czy cholesterol jest groźny
+= We krwi jest za dużo tłuszczu. Nic nie czujesz, ale rośnie ryzyko zawału i udaru. Pomagają mniej tłuszczu zwierzęcego, ruch i niepalenie, czasem potrzebne są tabletki.
+> Zrobić badanie krwi | m12
+# gesund.bund.de | https://gesund.bund.de/hypercholesterinaemie
+
+3593 Co to jest niedoczynność tarczycy?
+~ tarczyca produkuje za mało hormonów | ciągle zimno i zmęczenie od tarczycy | co znaczy leniwa tarczyca
+= Tarczyca wytwarza za mało hormonów. Jest się zmęczonym, marznie, tyje lub ma zły nastrój. Pokazuje to badanie krwi, a leczy jedna tabletka hormonu dziennie.
+> Tabletka na tarczycę | d1
+# gesund.bund.de | https://gesund.bund.de/schilddruesenunterfunktion
+
+3594 Co to jest anemia?
+~ co znaczy niedokrwistość | za mało czerwonych krwinek | blady i szybko bez tchu
+= We krwi brakuje czerwonych krwinek lub ich barwnika, zwykle z braku żelaza. Jest się bladym, zmęczonym i szybko bez tchu. Niech lekarz znajdzie przyczynę, zanim weźmiesz żelazo.
+> Zrobić badanie krwi | i7
+# gesund.bund.de | https://gesund.bund.de/blutarmut-anaemie
+
+3595 Co to jest łuszczyca?
+~ co znaczy łuszczyca | czerwone łuszczące się plamy na łokciach | leczenie łuszczycy
+= Przewlekła choroba skóry z czerwonymi, łuszczącymi się plamami, często na łokciach, kolanach i głowie. Nie jest zaraźliwa. Pomagają kremy, światło i leki, zapytaj dermatologa.
+> Umówić dermatologa | i7
+# gesund.bund.de | https://gesund.bund.de/schuppenflechte-psoriasis
+
+3597 Co to jest padaczka?
+~ co znaczy epilepsja | skąd biorą się drgawki | choroba z napadami
+= Komórki nerwowe mózgu działają chwilami za mocno i wywołują napady. W czasie napadu odsuń groźne rzeczy, nie przytrzymuj osoby i nic nie wkładaj do ust. Ponad pięć minut: 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Epileptischer_Anfall
+
+3600 Co to jest żółtaczka typu B?
+~ wirusowe zapalenie wątroby typu B | szczepienie na żółtaczkę | WZW B
+= Zapalenie wątroby wywołane przez wirus, przenoszony przez krew i seks. Często mało widać, czasem żółkną skóra i oczy. Chroni przed nim szczepionka.
+> Sprawdzić książeczkę szczepień | i7
+# gesund.bund.de | https://gesund.bund.de/hepatitis-b
+
+3602 Co to jest tężec?
+~ co robi tężec | ziemia w ranie jest groźna | ukłucie zardzewiałym gwoździem
+= Bakterie z ziemi i brudu w ranie wywołują groźne skurcze. Chroni szczepienie, które trzeba odnawiać. Jeśli po zranieniu jest za stare, idź od razu do lekarza.
+> Odnowić szczepienie na tężec | m120
+# gesund.bund.de | https://gesund.bund.de/tetanus
+
+3604 Co to jest menopauza?
+~ menopauza wyjaśniona | hormony spadają po 40 | co się dzieje w klimakterium
+= Czas, w którym spadają hormony, zwykle od około 45 lat. Ostatnia miesiączka przychodzi średnio w wieku 51 lat. Częste są uderzenia gorąca i zły sen. Jeśli ci to dokucza, porozmawiaj z ginekologiem.
+> Umówić ginekologa | i14
+# gesund.bund.de | https://gesund.bund.de/wechseljahre
+
+3606 Co to jest cukrzyca?
+~ co znaczy cukrzyca | różnica między typem 1 a typem 2 | choroba cukrowa
+= Cukier we krwi jest stale za wysoki, bo brakuje insuliny albo źle działa. Przy typie 2 pomagają ruch, schudnięcie i tabletki, przy typie 1 potrzebna jest insulina. Duże pragnienie i częste sikanie to sygnały.
+> Zbadać poziom cukru | i14
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-2
+
+3609 Co robi ortopeda?
+~ ortopeda | jaki lekarz od stawów | lekarz od bólu pleców
+= Leczy kości, stawy, mięśnie i plecy. Przy świeżym bólu na początek często wystarczy lekarz rodzinny.
+> Zadzwonić do ortopedy | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Orthopädie
+
+3610 Co robi neurolog?
+~ neurolog | lekarz od nerwów | jaki lekarz przy drętwieniu
+= Zajmuje się mózgiem, rdzeniem i nerwami, na przykład przy migrenie, drętwieniu, drżeniu lub po udarze.
+> Zadzwonić do neurologa | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Neurologie
+
+3611 Co robi urolog?
+~ urolog | lekarz od pęcherza | jaki lekarz od prostaty
+= Zajmuje się nerkami, pęcherzem i drogami moczowymi u wszystkich, a u mężczyzn także prostatą i jądrami.
+> Zadzwonić do urologa | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Urologie
+
+3612 Co robi laryngolog?
+~ laryngolog | lekarz od uszu | jaki lekarz przy chrypce
+= Zajmuje się uchem, nosem i gardłem: ból ucha, słuch, zatoki, migdałki i chrypka dłuższa niż trzy tygodnie.
+> Zadzwonić do laryngologa | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Hals-Nasen-Ohren-Heilkunde
+
+3613 Co robi fizjoterapeuta?
+~ fizjoterapia | ćwiczenia od fizjoterapeuty | co się robi na rehabilitacji
+= Ćwiczeniami i technikami manualnymi pomaga ci znów ruszać się dobrze i bez bólu. Ćwicz też w domu.
+> Zrobić ćwiczenia od fizjoterapeuty | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Physiotherapie
+
+3614 Co to jest rezonans magnetyczny?
+~ rezonans magnetyczny | co się dzieje w tubie rezonansu | boję się rezonansu
+= Badanie z silnym polem magnetycznym, które pokazuje wnętrze ciała bez promieni rentgena. Leżysz nieruchomo w głośnej tubie, zwykle od dziesięciu do 30 minut. Uprzedź o metalu w ciele lub klaustrofobii.
+> Zdjąć wszystko z metalu | l1
+# Wikipedia | https://de.wikipedia.org/wiki/Magnetresonanztomographie
+
+3615 Co to jest tomografia komputerowa?
+~ tomografia komputerowa | tomograf | różnica między tomografem a rezonansem
+= Zdjęcia rentgenowskie w wielu warstwach, które łączy komputer. Trwa tylko kilka minut, dlatego robi się ją często w nagłych przypadkach. Daje więcej promieniowania niż zwykły rentgen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Computertomographie
+
+3616 Co to jest EKG?
+~ EKG | badanie rytmu serca | elektrody na klatce piersiowej
+= Zapisuje bicie serca za pomocą naklejek na klatce, rękach i nogach. Nie boli i trwa kilka minut. Widać tak zaburzenia rytmu lub zawał.
+> Termin EKG | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Elektrokardiogramm
+
+3617 Co to jest USG?
+~ USG | czy USG ma promieniowanie | czy na USG trzeba być na czczo
+= Fale dźwiękowe, których nie słychać, tworzą obrazy narządów lub dziecka w brzuchu, bez żadnego promieniowania. Zapytaj wcześniej, czy masz przyjść na czczo.
+> Termin USG | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Sonografie
+
+3618 Co to są antybiotyki?
+~ jak działają antybiotyki | lek na bakterie | brać resztki antybiotyku
+= Leki na bakterie. Na wirusy, takie jak przeziębienie i grypa, nie działają. Bierz je dokładnie według zaleceń i nigdy nie używaj resztek z szafki.
+> Wziąć antybiotyk | d1
+# gesund.bund.de | https://gesund.bund.de/antibiotikaresistenzen
+
+3619 Co to jest placebo?
+~ efekt placebo | tabletka bez substancji czynnej | pigułka z cukru
+= Środek bez substancji czynnej, który mimo to może pomóc, bo się tego oczekuje. W badaniach porównuje się z nim nowe leki.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Placebo
+
+3620 Co to jest celiakia?
+~ celiakia | nie toleruję glutenu | uczulenie na gluten
+= Choroba, w której gluten z pszenicy, żyta i jęczmienia zapala jelito. Pomaga tylko dieta bezglutenowa na całe życie. Zrób badanie, zanim odstawisz gluten, inaczej wynik będzie fałszywy.
+> Umówić lekarza | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Zöliakie
+
+3621 Co to jest post przerywany?
+~ post przerywany | post 16 na 8 | okno żywieniowe
+= Jesz tylko w jednym oknie, na przykład przez osiem godzin, a poza tym pijesz wodę lub herbatę. Działa mniej więcej tak jak inne diety. Nie w ciąży, a przy cukrzycy lub zaburzeniach odżywiania najpierw zapytaj lekarza.
+> Zaczyna się okno żywieniowe | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Intervallfasten
+
+3622 Po czym poznać, że jestem w ciąży?
+~ czy jestem w ciąży | oznaki ciąży | spóźnia mi się okres
+= Często nie ma miesiączki, piersi są napięte, a rano masz mdłości. Pewność daje test od dnia, w którym miał przyjść okres. Jeśli jest pozytywny, zadzwoń do ginekologa.
+> Zrobić test ciążowy | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Schwangerschaft
+
+3899 Co robi insulina?
+~ insulina | gdzie powstaje insulina | hormon od cukru
+= To hormon z trzustki, który przenosi cukier z krwi do komórek. Gdy go brakuje lub źle działa, rośnie poziom cukru, i to jest cukrzyca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Insulin
+
+3900 Co to jest adrenalina?
+~ adrenalina | zastrzyk adrenaliny | serce wali mi ze strachu
+= Hormon stresu z nadnerczy. W niebezpieczeństwie od razu pobudza: serce bije szybciej, ciśnienie rośnie. Po strachu pomagają powolny wydech i ruch.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Adrenalin
+
+3901 Co to jest kortyzol?
+~ kortyzol | obniżyć kortyzol | za wysoki hormon stresu
+= Hormon stresu, rano wysoki, który cię budzi. Przy stałym stresie zostaje wysoki. Pomagają sen, ruch i przerwy, modne kuracje są zbędne.
+> Zrobić przerwę | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Cortisol
+
+3902 Co to jest serotonina?
+~ serotonina | hormon szczęścia | podnieść serotoninę
+= Przekaźnik, który wpływa na nastrój, sen i apetyt, często zwany hormonem szczęścia. Najwięcej jest go w jelicie. Światło dzienne i ruch poprawiają nastrój.
+> Wyjść na dwór | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Serotonin
+
+3903 Co to jest dopamina?
+~ dopamina | hormon nagrody | co robi dopamina w mózgu
+= Przekaźnik w mózgu od napędu i nagrody. Gdy bardzo go brakuje, powstają choroby takie jak parkinson.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dopamin
+
+3904 Co to jest melatonina?
+~ melatonina | hormon snu | brać melatoninę
+= Hormon snu. Ciało wytwarza go, gdy robi się ciemno, a jasne światło wieczorem go hamuje. Nie bierz melatoniny długo bez rady lekarza.
+> Odłożyć telefon | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Melatonin
+
+3905 Co to jest testosteron?
+~ testosteron | niski testosteron | męski hormon
+= Najważniejszy męski hormon płciowy, istotny dla mięśni, zarostu i ochoty na seks. Kobiety też mają go trochę. Niedobór stwierdza tylko lekarz badaniem krwi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Testosteron
+
+3906 Co to jest kolagen?
+~ kolagen | czy kolagen w proszku działa | kolagen na skórę
+= Białko, które daje jędrność skórze, kościom i ścięgnom. Z wiekiem jest go mniej. Nie jest pewne, czy proszki dużo dają, a ochrona przed słońcem i niepalenie na pewno pomagają skórze.
+> Posmarować się kremem z filtrem | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Kollagen
+
+3907 Co robi śledziona?
+~ śledziona | czy można żyć bez śledziony | gdzie jest śledziona
+= Leży u góry po lewej w brzuchu, odfiltrowuje stare krwinki i pomaga w odporności. Można bez niej żyć, ale potrzebne są wtedy dodatkowe szczepienia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milz
+
+3908 Co robi trzustka?
+~ trzustka | gdzie jest trzustka | do czego służy trzustka
+= Leży za żołądkiem i wytwarza soki trawienne oraz hormony regulujące cukier, głównie insulinę. Silny ból w górnym brzuchu aż do pleców musi od razu obejrzeć lekarz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bauchspeicheldrüse
+
+3909 Co robią płuca?
+~ płuca | jak działa oddychanie | do czego służą płuca
+= Przenoszą tlen z powietrza do krwi i oddają CO₂. Dzieje się to w wielu milionach maleńkich pęcherzyków. Niepalenie i sport wytrzymałościowy utrzymują je w formie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lunge
+
+3910 Co robi serce?
+~ jak działa serce | ile razy bije serce | jak duże jest serce
+= Pompuje krew przez ciało, około 60 do 80 razy na minutę, mniej więcej 100 000 razy dziennie. Jest wielkości twojej pięści. Ruch utrzymuje je w zdrowiu.
+> Iść na spacer | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Herz
+
+3911 Co robi mózg?
+~ jak działa mózg | ile waży mózg | czy używamy tylko dziesięć procent mózgu
+= Steruje myśleniem, uczuciami, ruchem i oddechem za pomocą miliardów komórek nerwowych i waży około 1,3 do 1,4 kilo. To nieprawda, że używamy tylko dziesięciu procent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gehirn
+
+3912 Co robi żołądek?
+~ jak działa żołądek | do czego służy kwas żołądkowy | co się dzieje z jedzeniem w żołądku
+= Zbiera jedzenie, miesza je z kwasem i po trochu przekazuje papkę do jelita. Kwas zabija też wiele zarazków.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magen
+
+3913 Z czego składa się skóra?
+~ warstwy skóry | jak zbudowana jest skóra | jaka duża jest skóra
+= Z trzech warstw: naskórka, skóry właściwej i tkanki podskórnej. Ma do dwóch metrów kwadratowych i jest jednym z największych narządów. Chroni, chłodzi i czuje.
+> Nakremować skórę | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Haut
+
+3914 Co to są ścięgna i więzadła?
+~ różnica między ścięgnem a więzadłem | co to jest ścięgno | do czego służą więzadła
+= Ścięgna łączą mięsień z kością, więzadła trzymają kości przy stawie. Jedne i drugie goją się wolno: po urazie oszczędzaj je, potem powoli zwiększaj ruch.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sehne_(Anatomie)
+
+3915 Co to są węzły chłonne?
+~ powiększone węzły chłonne | gulka na szyi | spuchnięty węzeł
+= Małe filtry odporności, na przykład na szyi, pod pachą i w pachwinie. Przy przeziębieniu często puchną. Jeśli któryś jest gruby dłużej niż trzy-cztery tygodnie albo twardy, idź do lekarza.
+> Sprawdzić węzeł chłonny | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Lymphknoten
+
+3916 Co to są białe krwinki?
+~ białe krwinki | podwyższone leukocyty | różnica między białymi a czerwonymi krwinkami
+= Komórki obronne we krwi, zwalczają bakterie i wirusy. Czerwone krwinki niosą za to tlen. Przy infekcji białe często rosną, wyniki wyjaśni lekarz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leukozyt
+
+3917 Co znaczy Rh plus?
+~ czynnik Rh | Rh minus w ciąży | co znaczy plus przy grupie krwi
+= Twoja krew ma pewną cechę, którą w Europie ma około 85 procent ludzi. Ważne jest to przy transfuzji i gdy kobieta z Rh minus jest w ciąży, wtedy lekarz to bada.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor

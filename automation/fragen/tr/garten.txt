@@ -543,3 +543,177 @@
 = Kuşlara yem ver, dallardaki ağır karı silkele ve içerideki saksıları arada sula. Tohum sipariş et, depodaki sebzeye bak ve bahçeyi planla.
 > Tohum sipariş et | y01-15
 # Tipp
+
+2403 Çimlerim sarardı, ne yapmalıyım?
+~ sararan çim | kuru çim | yanmış çimenlik
+= Genelde su veya besin eksiktir. Her gün az yerine haftada bir uzun ve derin sula, biçerken en az 5 santimetre bırak. İlkbahar ve sonbaharda gübrele.
+> Çimi gübrele | m6
+# Tipp
+
+2404 Çimdeki karahindibaya ne iyi gelir?
+~ çimde karahindiba | çimenlikte yabani ot | karahindiba sökmek
+= Ot sökücüyle bütün kökü çıkar, en iyisi yağmurdan sonra. Çim sık büyürse yabani ota az yer kalır.
+> Karahindibaları sök | i7
+# Tipp
+
+2405 Külleme hastalığına ne iyi gelir?
+~ külleme | yaprakta beyaz toz | salatalıkta beyaz küf
+= Hasta yaprakları kes ve çöpe at. Diğerlerine bir ölçü süt ve dokuz ölçü su karışımını haftada birkaç kez püskürt. Çok sık dikme.
+> Bitkilere küllemeye karşı püskürt | i3
+# Tipp
+
+2406 Domates mildiyösüne karşı ne yaparım?
+~ domates mildiyösü | domateste kahverengi leke | domates dalında çürüyor
+= Kahverengi yaprak ve meyveleri hemen al ve çöpe at. Domatesi yağmurdan koru, sadece dipten sula ve alt yaprakları kopar.
+> Domateslerde leke ara | i7
+# Tipp
+
+2407 Domateste koltuk alma ne demek?
+~ domates koltuk alma | domates yan sürgünleri | domates budama
+= Gövde ile yaprak arasındaki küçük sürgünleri gençken koparırsın. Böylece bitki gücünü meyveye verir. Bodur ve yabani domateste gerekmez.
+> Domateslerin koltuğunu al | d7
+# Tipp
+
+2408 Bostanda hangi sebzeler yan yana iyi olur?
+~ yan yana ekilen sebzeler | domatesin yanına ne ekilir | kardeş bitkiler
+= İyi komşular: havuç ile soğan, domates ile fesleğen, çilek ile sarımsak. Kötü: domates ile patates, fasulye ile soğan.
+> Bostanı planla | y03-01
+# Tipp
+
+2409 Ekim nöbeti nedir?
+~ ekim nöbeti | aynı sebze aynı yere | domatesten sonra ne ekilir
+= Aynı sebzeyi her yıl aynı yere dikme. Önce lahana ve domates gibi çok besin isteyenler, ertesi yıl havuç veya marul, sonra fasulye ya da bezelye.
+> Bostan planı yap | y02-15
+# Tipp
+
+2410 Şubatta bahçede ne yaparım?
+~ şubatta bahçe | şubatta ne ekilir | şubat ayı bahçe işleri
+= Biber fidesini pencere önünde yetiştir, dondan uzak günlerde meyve ağacını buda, kuş yuvası as ve tohum al.
+> Biber fidesi ek | y02-15
+# Tipp
+
+2411 Nisanda bahçede ne yaparım?
+~ nisanda bahçe | nisanda ne ekilir | nisan ayı bahçe işleri
+= Turp, havuç, ıspanak ve marul ek, patates dik ve çimi gübrele. Don olan yerde domates ve salatalık içeride kalsın.
+> Sebze ek | y04-05
+# Tipp
+
+2412 Mayısta bahçede ne yaparım?
+~ mayısta bahçe | domates ne zaman dışarı dikilir | mayıs ayı bahçe işleri
+= Don bitince domates, salatalık, kabak ve balkon çiçekleri dışarı çıkar, soğuk bölgede mayıs ortasında. Fasulye ve balkabağını şimdi doğrudan ek.
+> Domatesleri dışarı dik | y05-16
+# Tipp
+
+2413 Haziran ve temmuzda ne ekebilirim?
+~ haziranda ne ekilir | temmuzda ne ekilir | yazın ekilen sebzeler
+= Taze fasulye, havuç, pancar, turp, marul ve pazı hâlâ olur. Temmuzda karalahana ve Çin lahanası da eklenir.
+> Yeniden sebze ek | y07-01
+# Tipp
+
+2414 Ağustosta bahçede ne yaparım?
+~ ağustosta bahçe | ağustosta ne ekilir
+= Çilek dik, kuzu marulu, ıspanak ve turp ek, düzenli sula. Meyvesi biten ahududu dallarını kes.
+> Ispanak ek | y08-15
+# Tipp
+
+2415 Eylül ve ekimde bahçede ne yaparım?
+~ sonbaharda bahçe | ekimde bahçe | lale soğanı ne zaman dikilir
+= Çiçek soğanı ve çalı dik, çimdeki yaprakları tırmıkla ve hassas saksıları içeri al. Kirpiler için bir yaprak yığını bırak.
+> Çiçek soğanı dik | y10-01
+# Tipp
+
+2416 Kasım ve aralıkta bahçede ne yaparım?
+~ kasımda bahçe | aralıkta bahçe | bahçeyi kışa hazırlamak
+= Dış suyu kapat, güllerin dibine toprak yığ ve saksıları sar. 4 Aralık'ta kesilen kiraz dalları vazoda çoğu zaman yılbaşına kadar açar.
+> Kiraz dalı kes | y12-04
+# Tipp
+
+2417 Sonbaharda yaprakları ne yapmalıyım?
+~ dökülen yapraklar | yaprak tırmıklamak | kuru yaprağı nereye atmalı
+= Çimden topla, çit altında ve tarhlarda kalabilir, toprağı korur. Azı komposta, gerisi bahçe atığına gider.
+> Yaprakları tırmıkla | i7
+# Tipp
+
+2418 Komposta ne atılmaz?
+~ komposta girmeyenler | kompost yığını | komposta et atılır mı
+= Et, balık, pişmiş yemek, hasta bitki ve kedi kumu atılmaz. Sebze artığı, kahve telvesi, yumurta kabuğu, yaprak ve ince katman çim iyidir.
+> -
+# Tipp
+
+2419 Malçlama nedir?
+~ malçlama | toprağı samanla örtmek | yabani ota karşı malç
+= Toprağı biçilmiş çim, yaprak veya samanla örtersin. Nemli kalır ve az yabani ot çıkar. Beş santimetre yeter, taze çimde sadece iki.
+> Tarhları malçla | m3
+# Tipp
+
+2420 Tohumu nasıl doğru ekerim?
+~ tohum ne kadar derine ekilir | tohum ekmek | ışık isteyen tohumlar
+= Kural: tohum kalınlığının iki katı derine. Marul ve fesleğen gibi ışıkta çimlenenleri sadece bastır. Toprak nemli olsun, ıslak olmasın.
+> Ekilen tohumları sula | d1
+# Tipp
+
+2421 Tohumlarım neden çimlenmiyor?
+~ tohum çimlenmiyor | eski tohum iyi mi | çimlenme testi
+= Çoğu zaman çok soğuk, çok ıslak, çok kuru veya tohum eskidir. Test: on tohumu nemli kağıt havluya koy. On günde beşten az çimlenirse yenisini al.
+> Tohum testine bak | i10
+# Tipp
+
+2422 Bitkinin saksısını nasıl değiştiririm?
+~ saksı değiştirme | daha büyük saksı | ne zaman saksı değişir
+= Yeni saksı yaklaşık iki santimetre büyük ve delikli olsun. Eski toprağı silkele, bitkiyi yerleştir, toprağı bastır ve sula.
+> Bitkilerin saksısını değiştir | y03-15
+# Tipp
+
+2423 Bitkiyi fazla suladım, ne yapmalıyım?
+~ fazla sulanan bitki | bitki suda duruyor | kök çürümesi
+= Dış saksıdaki suyu dök ve bitkiyi ıslak topraktan çıkar. Yumuşak kökleri kes, taze toprağa koy ve üstü kuruyunca sula.
+> Bitkiyi yeniden sula | i7
+# Tipp
+
+2424 Saksı toprağındaki küfe ne iyi gelir?
+~ saksı toprağında küf | toprakta beyaz tüy | saksıda beyaz kabuk
+= Üst tabakayı al, yeni toprak koy ve daha seyrek sula. Sert beyaz kabuk çoğu zaman sadece musluk suyunun kirecidir.
+> Saksı toprağını kontrol et | i14
+# Tipp
+
+2425 Banyoya hangi bitkiler uygun?
+~ banyo için bitki | penceresiz oda bitkisi | nemi seven bitkiler
+= Eğrelti otu, barış çiçeği, pothos ve kurdele çiçeği nemli havayı sever. Hiç pencere yoksa bitki dayanmaz, o zaman sadece bitki lambası olur.
+> -
+# Tipp
+
+2426 Güneşli balkona hangi bitkiler uygun?
+~ tam güneş bitkileri | güney cepheli balkon | sıcak balkon çiçekleri
+= Sardunya, petunya, lavanta, biberiye, latin çiçeği ve domates. Sıcak günlerde sabah ve akşam sula.
+> Balkona bitki dik | y05-16
+# Tipp
+
+2427 Gölge balkona hangi bitkiler uygun?
+~ gölge bitkileri | gölgeli balkon | kuzey balkonu çiçekleri
+= Küpe çiçeği, begonya, cam güzeli, sarmaşık, eğrelti ve hosta. Frenk soğanı, maydanoz ve nane de az güneşle yetinir.
+> Balkona bitki dik | y05-16
+# Tipp
+
+2428 Çekirdekten avokado nasıl yetişir?
+~ avokado yetiştirme | avokado çekirdeği suda | avokado bitkisi
+= Çekirdeği kürdanla yarısına kadar bir bardak suya as, kalın tarafı altta. Dört ile sekiz haftada kök çıkar, sonra toprağa dik. Saksıda nadiren meyve verir.
+> Avokado suyunu değiştir | d7
+# Tipp
+
+2429 Tere veya filiz nasıl yetiştiririm?
+~ evde tere yetiştirme | evde filiz | pamukta tohum
+= Tere tohumunu nemli pamuk veya kağıt havluya sık serp ve her gün nemlendir. Yaklaşık bir hafta sonra kesebilirsin.
+> Tereyi hasat et | i7
+# Tipp
+
+2430 Yeşil soğan nasıl yeniden uzar?
+~ yeşil soğan suda | soğanı yeniden büyütmek | tekrar çıkan sebzeler
+= Köklü beyaz uçları az su olan bardağa koy ve suyu iki günde bir değiştir. Bir iki hafta sonra yeniden toplarsın.
+> Bardaktaki suyu değiştir | i2
+# Tipp
+
+2431 Otları nasıl kuruturum?
+~ baharat otu kurutmak | ot asmak | nane ve kekik kurutma
+= Sabah kes, küçük demetler bağla ve havadar, karanlık yere baş aşağı as. Bir iki haftada hışırdar, sonra kavanoza koy.
+> Kuru otları kavanoza koy | i14
+# Tipp

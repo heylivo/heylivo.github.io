@@ -195,3 +195,267 @@
 = Hazard lights and vest on, warning triangle up if it's safe, and call the police. Don't touch the animal or take it with you. Ask for a certificate for your insurance.
 > Report the accident to the insurance | i1
 # Tipp
+
+2459 When does my car need a service?
+~ car service interval | when is my car service due | how often to service a car
+= Usually once a year or every 15,000 to 30,000 kilometres. The service book or the display in the car tells you exactly.
+> Car service | m12
+# Tipp
+
+2460 When is an oil change due?
+~ oil change interval | how often to change engine oil | when to change the oil
+= Depending on the car about every 15,000 to 30,000 kilometres or once a year, with long-life oil every two years. What the service book says counts.
+> Oil change | m12
+# Tipp
+
+2461 Which oil does my car need?
+~ which engine oil | what does 5W-30 mean | right motor oil for my car
+= Look in the owner's manual, it names the exact standard of the maker. That standard must be on the bottle, 5W-30 alone isn't enough.
+> Buy engine oil | i7
+# Tipp
+
+2462 How do I top up coolant?
+~ refill coolant | coolant too low | cooling water in the car
+= Only with a cold engine, or you will scald yourself. Fill between min and max with the coolant named in the manual. If it often runs low, go to the garage.
+> Check the coolant | m3
+# Tipp
+
+2463 Why do my brakes squeak?
+~ squeaking brakes | brakes grind | noise when braking
+= After rain it is often just surface rust, which goes after a few stops. If it keeps squeaking or grinding, the pads may be worn: go to the garage soon.
+> Have the brakes checked | i7
+# Tipp
+
+2464 Why does my car pull to one side?
+~ car pulls to the right | steering wheel shakes | wheel alignment
+= Check the tyre pressure first. If it is right, the alignment is often off, for example after hitting a kerb. If the steering wheel shakes, the wheels need balancing.
+> Have the alignment checked | i7
+# Tipp
+
+2465 What does the yellow engine light mean?
+~ engine warning light | check engine light is on | orange engine symbol
+= Something is wrong with the engine or exhaust. If it stays on, drive carefully and go to the garage soon. If it flashes, ease off, ideally stop and call for help.
+> Call the garage | i1
+# Tipp
+
+2466 What do I do if my car has been towed?
+~ my car was towed away | car gone from parking space | where is my towed car
+= Call the local police, not the emergency number. They tell you where the car is or whether it may have been stolen. Keep all receipts.
+> Collect the car | i1
+# Tipp
+
+2467 What do I do if my car has been stolen?
+~ car stolen | my car is gone | report a stolen car
+= Call the police at once and report it. Then tell your insurance and ask the vehicle office about deregistering the car.
+> Call insurance about the stolen car | i0
+# Tipp
+
+2468 What do I do if I lost my car key?
+~ lost car key | car key replacement | key fob doesn't work
+= Use the spare key and report the loss to your insurance. A dealer makes a new one with your car papers and ID. Often only the battery in the key is empty.
+> Order a spare car key | i1
+# Tipp
+
+2469 How do I get a scratch out of car paint?
+~ scratch in my car | car scratch remover | touch-up pen
+= Light scratches go with car polish. If you feel the edge with your fingernail it is deeper, then a touch-up pen or the garage helps. Don't leave bare metal open, it will rust.
+> Buy a touch-up pen | i7
+# Tipp
+
+2470 How do I clean the inside of my car?
+~ clean car interior | stains on car seats | vacuum the car
+= Rubbish out, beat the mats, work from top to bottom: wipe first, then vacuum. Dab seat stains with upholstery cleaner and let them dry with the car open.
+> Clean the car inside | m1
+# Tipp
+
+2471 How do I get bird droppings and insects off the car?
+~ bird droppings on the car | insects on the windscreen | bird poo on paint
+= Remove them fast, droppings attack the paint. Lay a wet cloth on them for a few minutes, then lift off carefully, don't rub.
+> Wash the car | i1
+# Tipp
+
+2472 What do the numbers on a tyre mean?
+~ tyre size explained | how old are my tyres | DOT number on the tyre
+= 205/55 R16 means: 205 millimetres wide, side height 55 percent of the width, 16-inch rim. The four digits after DOT show the age: 2324 is week 23 of 2024.
+> Check the tyres | m6
+# Wikipedia | https://de.wikipedia.org/wiki/DOT-Nummer
+
+2473 How do I store tyres properly?
+~ store winter tyres | tyre storage | stack or stand tyres
+= Cool, dry and dark. Stack or hang them with rims, stand them up without rims and turn them now and then. Mark first where each tyre was.
+> Put tyres into storage | y04-15
+# Tipp
+
+2474 How do I change a wheel myself?
+~ change a wheel | put on the spare wheel | flat tyre change wheel
+= Firm, level ground, handbrake on, loosen the bolts slightly, only then lift. Tighten the bolts crosswise with a torque wrench and again after about 50 kilometres.
+> Retighten wheel bolts | i3
+# Tipp
+
+2476 How much is car tax?
+~ car tax | vehicle tax cost | road tax for my car
+= It depends on the country, often on engine, fuel and CO2 emissions. The tax or transport office usually has a free calculator online, and the data is in your car papers.
+> Check the car tax | m12
+# Tipp
+
+2478 How do I convert horsepower into kilowatts?
+~ hp to kW | kW to hp | how much hp is 100 kW
+= Kilowatts times 1.36 gives metric horsepower, horsepower times 0.735 gives kilowatts. So 100 kW are 136 hp.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pferdestärke
+
+2479 How do I work out fuel consumption?
+~ fuel consumption | litres per 100 kilometres | how much does my car use
+= Fill up, note the kilometres, fill up again. Litres divided by kilometres times 100. Example: 42 litres for 600 kilometres is 7 litres per 100 kilometres.
+> -
+# Tipp
+
+2480 When is fuel cheapest?
+~ cheap petrol | best time to fill up | save on fuel prices
+= Compare prices with a fuel app and avoid motorway stations. In some countries prices change during the day and are lower in the evening.
+> Compare prices and fill up | i1
+# Tipp
+
+2481 What do I do about a stone chip in the windscreen?
+~ stone chip | crack in the windscreen | windscreen repair
+= Cover it with clear tape and go to a garage soon. Small chips can be repaired, and insurance often pays. In the driver's field of view the screen must usually be replaced.
+> Have the stone chip repaired | i2
+# Tipp
+
+2482 What do I do about martens or mice in the car?
+~ marten bit the car cables | mouse in the engine | animal chewed wires in my car
+= Have the engine bay washed well, because the smell attracts others. A wire mesh under the engine or an ultrasound device can help. Report damage to your insurance.
+> Check the engine bay for bites | m1
+# Tipp
+
+2483 What is the difference between third-party and comprehensive insurance?
+~ third party or comprehensive | fully comp | do I need comprehensive cover
+= Third-party is compulsory and pays for damage to others. Comprehensive also covers your own car, for example theft, glass or accidents you cause. It pays off above all for new cars.
+> Check car insurance | y10-15
+# Tipp
+
+2486 How do I pass the driving theory test?
+~ driving theory test | learn for the theory test | theory test tips
+= Practise 30 minutes a day with the app, repeat the wrong questions and only book when you pass several mock tests without mistakes.
+> Study for the theory test | d1
+# Tipp
+
+2487 How do I pass the practical driving test?
+~ driving test tips | nervous before the driving test | practical driving test
+= Drive calmly, look over your shoulder clearly and ask if you didn't understand something. One small mistake is not yet a fail.
+> Prepare for the driving test | i7
+# Tipp
+
+2488 How do I do a hill start?
+~ hill start | car rolls back on a hill | pull away uphill
+= Handbrake on, first gear, a little gas and bring the clutch up to the biting point. When the car pulls, release the handbrake.
+> -
+# Tipp
+
+2491 What do I do when aquaplaning?
+~ aquaplaning | hydroplaning | car floats on water
+= Foot off the gas, press the clutch or put an automatic in N, hold the wheel straight and don't brake hard until the tyres grip. Drive slower in heavy rain.
+> -
+# Tipp
+
+2492 I am tired while driving, what do I do?
+~ tired at the wheel | microsleep while driving | stay awake when driving
+= Stop at the next car park and sleep 15 to 20 minutes. Open windows and loud music don't really help. Plan a break every two hours.
+> Take a break | i0
+# Tipp
+
+2493 How long does it take to charge an electric car?
+~ EV charging time | charging at a fast charger
+= At a fast charger usually 20 to 40 minutes to 80 percent, at a home charger a few hours, at a normal socket often longer than a night.
+> -
+# Tipp
+
+2494 How do I save on parking?
+~ cheap parking | park and ride | parking in the city costs too much
+= Look in a map app for park and ride at the edge of the city and go on by train. Car parks mostly cost more the closer they are to the centre.
+> -
+# Tipp
+
+2495 How do I remember where I parked?
+~ where did I park | can't find my car | save my parking spot
+= Take a photo of the parking level or street sign. In Google Maps you can tap your location and save the parking spot.
+> Parking ticket runs out | i0
+# Tipp
+
+3376 What do I do if the engine overheats?
+~ engine overheating | temperature gauge in the red | steam from the bonnet
+= Turn the heating to full, stop safely and switch off the engine. Never open the coolant cap while it is hot, it sprays out. Top up after cooling or call roadside assistance.
+> Call the garage | i0
+# Tipp
+
+3380 Do I need a vignette for Austria?
+~ vignette Austria | motorway toll Austria | toll sticker for Austria
+= Yes, for motorways and expressways: for one day, ten days, two months or a year. There is only the digital one now. Some tunnels and passes such as the Brenner cost extra.
+> Buy the vignette | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/
+
+3381 Do I need a vignette for Switzerland?
+~ vignette Switzerland | motorway sticker Switzerland | toll in Switzerland
+= Yes, for the motorway. There is only the annual one for 40 francs, as a sticker or digital. It is valid from 1 December of the year before to 31 January of the year after.
+> Buy the vignette | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/schweiz/
+
+3757 What does the red oil light mean?
+~ red oil light | oil can symbol lit up | oil pressure warning
+= Stop safely at once and switch off the engine, the oil pressure is too low. Check the oil after five minutes. If the light stays on after topping up, call roadside assistance.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öldruckkontrollleuchte
+
+3758 How do I tow a car?
+~ tow a car | tow rope | towing on the motorway
+= Ignition on so the steering is free, hazard lights on both cars, pull away slowly and keep the rope tight. On the motorway leave at the next exit.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__15a.html
+
+3760 What do I do if a wrong-way driver is reported?
+~ wrong-way driver | ghost driver on the motorway | car coming towards me on the motorway
+= Slow down, keep to the outer lane, don't overtake and keep your distance. Leave at the next car park until the all-clear. If you see one yourself, call the police.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Falschfahrer
+
+3761 How do I remove tree sap from the car?
+~ tree sap on the car | resin on car paint | sticky spots from trees on the car
+= Soften it with a warm, wet cloth and rub off gently, never scratch. If some stays, resin remover helps. Then wash and wax the paint.
+> Wash the car | i1
+# Tipp
+
+3762 How do I get smoke smell out of the car?
+~ car smells of cigarettes | bad smell in my car
+= Empty the ashtray, vacuum everything, wipe windows and roof lining damp and change the cabin filter. Leave a bowl of ground coffee or baking soda in overnight.
+> Air the car | d1
+# Tipp
+
+3763 What does smoke from the exhaust mean?
+~ white smoke from the exhaust | blue smoke from the car | black exhaust smoke
+= A little white vapour in the cold is normal. Blue mostly means oil is burning, black too much fuel. Thick white smoke from a warm engine may be a broken gasket: go to the garage.
+> Call the garage | i1
+# Tipp
+
+3765 What is a hybrid car?
+~ hybrid car | plug-in hybrid | is a hybrid worth it
+= A car with a combustion engine and an electric motor. A plug-in hybrid also charges at a socket and drives short trips on electricity. It only pays if you really charge often.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hybridelektrokraftfahrzeug
+
+3766 What is a wallbox?
+~ wallbox | charger for an electric car at home | home charging station
+= A charging station for an electric car on your own wall, much faster and safer than a normal socket. Only an electrician may install it.
+> Call the electrician | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Wallbox
+
+3770 How do I get my bike ready for winter?
+~ bike in winter | winter-proof my bike | store a bike over winter
+= Clean it, oil the chain, check lights and brakes, ride with slightly less air in the tyres. If you store it, keep it dry, pump it up and take the battery indoors.
+> Get the bike ready for winter | y11-01
+# Tipp
+
+3771 How do I adjust my bike brakes?
+~ adjust bike brakes | bike brakes too weak | brake lever pulls too far
+= Turn out the small screw on the brake lever, then the brake grips earlier. If the pads are almost smooth, replace them. If you're unsure, let a shop do it.
+> Check the bike brakes | m3
+# Tipp

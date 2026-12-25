@@ -543,3 +543,177 @@
 = Dê de comer aos pássaros, sacuda a neve pesada dos ramos e regue de vez em quando os vasos guardados. Encomende sementes, veja os legumes armazenados e planeie a horta.
 > Encomendar sementes | y01-15
 # Tipp
+
+2403 O meu relvado está amarelo, o que faço?
+~ relvado amarelo | relva seca | relva queimada
+= Quase sempre falta água ou adubo. Regue uma vez por semana muito e fundo em vez de pouco todos os dias e deixe pelo menos 5 centímetros ao cortar. Adube na primavera e no outono.
+> Adubar o relvado | m6
+# Tipp
+
+2404 O que ajuda contra dentes-de-leão no relvado?
+~ dente-de-leão no relvado | ervas daninhas na relva | arrancar dente-de-leão
+= Tire a raiz inteira com um arranca-ervas, de preferência depois da chuva. Num relvado denso, as ervas daninhas têm pouco espaço.
+> Arrancar os dentes-de-leão | i7
+# Tipp
+
+2405 O que ajuda contra o oídio?
+~ oídio | pó branco nas folhas | míldio branco nos pepinos
+= Corte as folhas afetadas e deite-as no lixo comum. Pulverize as outras com uma parte de leite e nove de água, várias vezes por semana. Não plante demasiado junto.
+> Pulverizar as plantas contra o oídio | i3
+# Tipp
+
+2406 O que faço contra o míldio do tomate?
+~ míldio do tomate | manchas castanhas nos tomates | os tomates apodrecem na planta
+= Tire logo folhas e frutos castanhos e deite-os no lixo comum. Proteja os tomates da chuva, regue só em baixo e tire as folhas de baixo.
+> Ver se os tomates têm manchas | i7
+# Tipp
+
+2407 O que quer dizer desladroar tomates?
+~ desladroar tomateiros | ladrões do tomateiro | rebentos laterais do tomate
+= Tiram-se os pequenos rebentos entre o caule e a folha enquanto são novos. Assim a planta põe a força nos frutos. Em tomates de arbusto e selvagens não é preciso.
+> Desladroar os tomateiros | d7
+# Tipp
+
+2408 Que legumes ficam bem lado a lado na horta?
+~ consociação na horta | o que plantar ao lado do tomate | legumes que se dão bem
+= Bem juntos: cenouras e cebolas, tomate e manjericão, morangos e alho. Mal: tomate e batata, feijão e cebola.
+> Planear a horta | y03-01
+# Tipp
+
+2409 O que é a rotação de culturas?
+~ rotação de culturas | o mesmo legume no mesmo sítio | o que plantar depois do tomate
+= Não plante todos os anos o mesmo legume no mesmo sítio. Primeiro os exigentes como couve e tomate, no ano seguinte cenoura ou alface, depois feijão ou ervilha.
+> Fazer o plano da horta | y02-15
+# Tipp
+
+2410 O que faço no jardim em fevereiro?
+~ jardim em fevereiro | semear em fevereiro | horta em fevereiro
+= Semeie pimentos e malaguetas dentro de casa, pode as fruteiras em dias sem geada, pendure caixas-ninho e compre sementes.
+> Semear pimentos em casa | y02-15
+# Tipp
+
+2411 O que faço no jardim em abril?
+~ jardim em abril | semear em abril | horta em abril
+= Semeie rabanetes, cenouras, espinafres e alface, plante batatas e adube o relvado. Tomates e pepinos só lá fora onde já não há geada.
+> Semear legumes | y04-05
+# Tipp
+
+2412 O que faço no jardim em maio?
+~ jardim em maio | quando plantar tomates lá fora | horta em maio
+= Quando já não há geada, vão lá para fora tomates, pepinos, curgetes e flores de varanda; em zonas frias, só a meio de maio. Feijão e abóbora semeiam-se já na terra.
+> Plantar os tomates lá fora | y05-16
+# Tipp
+
+2413 O que posso ainda semear em junho e julho?
+~ semear em junho | semear em julho | legumes para semear no verão
+= Feijão-verde, cenouras, beterraba, rabanetes, alface e acelgas ainda vão bem. Em julho juntam-se a couve kale e a couve chinesa.
+> Semear mais legumes | y07-01
+# Tipp
+
+2414 O que faço no jardim em agosto?
+~ jardim em agosto | semear em agosto | quando plantar morangos
+= Plante morangueiros, semeie canónigos, espinafres e rabanetes e regue com regularidade. Corte as canas das framboesas que já deram.
+> Semear canónigos | y08-15
+# Tipp
+
+2415 O que faço no jardim em setembro e outubro?
+~ jardim no outono | jardim em outubro | quando plantar bolbos de tulipa
+= Plante bolbos e arbustos, junte as folhas do relvado e recolha os vasos sensíveis. Deixe um monte de folhas para os ouriços.
+> Plantar bolbos | y10-01
+# Tipp
+
+2416 O que faço no jardim em novembro e dezembro?
+~ jardim em novembro | jardim em dezembro | preparar o jardim para o inverno
+= Feche a água lá fora, amontoe terra nas roseiras e embrulhe os vasos. Ramos de cerejeira cortados a 4 de dezembro florescem muitas vezes no Natal.
+> Cortar ramos de cerejeira | y12-04
+# Tipp
+
+2417 O que faço às folhas no outono?
+~ folhas secas no jardim | varrer as folhas | onde pôr as folhas caídas
+= Tire-as do relvado, mas debaixo das sebes e nos canteiros podem ficar, protegem a terra. Poucas vão para o composto, o resto para os verdes.
+> Juntar as folhas | i7
+# Tipp
+
+2418 O que não pode ir para o composto?
+~ o que não pôr no composto | carne no composto
+= Nem carne, nem peixe, nem comida cozinhada, nem plantas doentes, nem areia de gato. Bons são restos de legumes, borras de café, cascas de ovo, folhas e relva em camadas finas.
+> -
+# Tipp
+
+2419 O que é a cobertura do solo na horta?
+~ cobertura morta | cobrir a terra com palha | mulching
+= Cobre-se a terra com relva cortada, folhas ou palha. Fica húmida e crescem menos ervas daninhas. Chegam cinco centímetros, com relva fresca só dois.
+> Cobrir os canteiros com palha | m3
+# Tipp
+
+2420 Como semeio bem?
+~ a que profundidade semear | semear sementes | sementes que precisam de luz
+= Regra: duas vezes mais fundo do que a grossura da semente. As que germinam à luz, como alface e manjericão, só se calcam. Terra húmida, não encharcada.
+> Regar a sementeira | d1
+# Tipp
+
+2421 Porque não germinam as minhas sementes?
+~ sementes que não germinam | sementes velhas ainda servem | teste de germinação
+= Muitas vezes está frio demais, molhado, seco ou a semente é velha. Teste: dez sementes em papel de cozinha húmido. Se em dez dias germinarem menos de cinco, compre novas.
+> Ver o teste das sementes | i10
+# Tipp
+
+2422 Como mudo uma planta de vaso?
+~ mudar planta de vaso | vaso maior | quando reenvasar
+= O vaso novo deve ser uns dois centímetros maior e ter furo. Sacuda a terra velha, ponha a planta, calque a terra e regue.
+> Mudar as plantas de vaso | y03-15
+# Tipp
+
+2423 O que faço se reguei demais?
+~ planta com água a mais | água no vaso decorativo | raízes podres
+= Deite fora a água do vaso exterior e tire a planta da terra molhada. Corte as raízes moles, ponha terra nova e só regue quando em cima estiver seco.
+> Voltar a regar a planta | i7
+# Tipp
+
+2424 O que ajuda contra bolor na terra dos vasos?
+~ bolor na terra dos vasos | penugem branca na terra | crosta branca no vaso
+= Tire a camada de cima, ponha terra nova e regue menos vezes. Crostas brancas duras são quase sempre só calcário da água da torneira.
+> Ver a terra dos vasos | i14
+# Tipp
+
+2425 Que plantas ficam bem na casa de banho?
+~ plantas para a casa de banho | plantas para divisão sem janela | plantas que gostam de humidade
+= Fetos, lírio-da-paz, jiboia e clorofito gostam de ar húmido. Sem janela nenhuma planta aguenta, então só ajuda uma lâmpada para plantas.
+> -
+# Tipp
+
+2426 Que plantas ficam bem numa varanda ao sol?
+~ plantas de pleno sol | varanda virada a sul | flores para varanda quente
+= Sardinheiras, petúnias, alfazema, alecrim, chagas e tomateiros. Em dias quentes regue de manhã e à noite.
+> Plantar a varanda | y05-16
+# Tipp
+
+2427 Que plantas ficam bem numa varanda à sombra?
+~ plantas de sombra | varanda sombria | flores para varanda a norte
+= Brincos-de-princesa, begónias, não-me-toques, hera, fetos e hostas. Também cebolinho, salsa e hortelã passam com pouco sol.
+> Plantar a varanda | y05-16
+# Tipp
+
+2428 Como faço crescer um abacateiro do caroço?
+~ plantar um abacate | caroço de abacate em água | germinar abacate
+= Pendure o caroço com palitos meio dentro de um copo de água, a parte grossa em baixo. Em quatro a oito semanas há raízes, depois na terra. Em vaso raramente dá fruto.
+> Mudar a água do abacate | d7
+# Tipp
+
+2429 Como cultivo agrião ou rebentos?
+~ cultivar agrião em casa | rebentos em casa | sementes no algodão
+= Espalhe as sementes de mastruço bem juntas em algodão ou papel de cozinha húmido e molhe todos os dias. Ao fim de cerca de uma semana pode cortar.
+> Colher os rebentos | i7
+# Tipp
+
+2430 Como voltam a crescer as cebolinhas?
+~ cebolinhas em água | fazer crescer cebolinho de novo | legumes que voltam a crescer
+= Ponha as pontas brancas com raízes num copo com pouca água e mude-a de dois em dois dias. Em uma a duas semanas pode colher outra vez.
+> Mudar a água do copo | i2
+# Tipp
+
+2431 Como seco ervas aromáticas?
+~ secar ervas aromáticas | pendurar ervas | secar hortelã e orégãos
+= Corte de manhã, faça raminhos e pendure-os de cabeça para baixo num sítio arejado e escuro. Em uma a duas semanas estalam, então guarde num frasco.
+> Guardar as ervas secas | i14
+# Tipp

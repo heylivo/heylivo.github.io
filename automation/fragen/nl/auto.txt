@@ -195,3 +195,273 @@
 = Alarmlichten en vest aan, driehoek neerzetten en de politie bellen, in Duitsland via 110. Raak het dier niet aan en neem het niet mee. Vraag een bewijs voor de verzekering.
 > Aanrijding bij de verzekering melden | i1
 # Tipp
+
+2459 Wanneer moet mijn auto een onderhoudsbeurt?
+~ onderhoudsbeurt auto | grote beurt | hoe vaak onderhoud aan de auto
+= Meestal één keer per jaar of elke 15.000 tot 30.000 kilometer. Het staat precies in het onderhoudsboekje of op het scherm in de auto.
+> Onderhoudsbeurt auto | m12
+# Tipp
+
+2460 Wanneer moet de olie ververst worden?
+~ olie verversen | hoe vaak motorolie vervangen | oliebeurt
+= Afhankelijk van de auto elke 15.000 tot 30.000 kilometer of één keer per jaar, met longlife-olie elke twee jaar. Wat in het onderhoudsboekje staat, telt.
+> Olie verversen | m12
+# Tipp
+
+2461 Welke olie heeft mijn auto nodig?
+~ welke motorolie | wat betekent 5W-30 | juiste olie voor mijn auto
+= Kijk in het instructieboekje, daar staat de precieze norm van de fabrikant. Die norm moet op de fles staan, alleen 5W-30 is niet genoeg.
+> Motorolie kopen | i7
+# Tipp
+
+2462 Hoe vul ik koelvloeistof bij?
+~ koelvloeistof bijvullen | koelwater te laag | koelvloeistof auto
+= Alleen bij een koude motor, anders verbrand je je. Vul tot tussen min en max met de vloeistof uit het boekje. Is het vaker te laag, ga dan naar de garage.
+> Koelvloeistof controleren | m3
+# Tipp
+
+2463 Waarom piepen mijn remmen?
+~ piepende remmen | geluid bij het remmen | remmen schuren
+= Na regen is het vaak alleen vliegroest, dat gaat weg na een paar keer remmen. Blijft het piepen of schuren, dan zijn de blokken misschien versleten: snel naar de garage.
+> Remmen laten controleren | i7
+# Tipp
+
+2464 Waarom trekt mijn auto naar één kant?
+~ auto trekt naar rechts | stuur trilt | auto uitlijnen
+= Controleer eerst de bandenspanning. Klopt die, dan is vaak de uitlijning ontregeld, bijvoorbeeld door een stoeprand. Trilt het stuur, dan moeten de wielen gebalanceerd worden.
+> Auto laten uitlijnen | i7
+# Tipp
+
+2465 Wat betekent het gele motorlampje?
+~ motorlampje brandt | oranje motorsymbool | motorstoringslampje
+= Er is iets met de motor of uitlaat. Brandt het continu, rijd dan rustig en ga snel naar de garage. Knippert het, gas los, liefst stoppen en hulp bellen.
+> Garage bellen | i1
+# Tipp
+
+2466 Wat doe ik als mijn auto is weggesleept?
+~ auto weggesleept | auto weg van de parkeerplaats | waar is mijn weggesleepte auto
+= Bel de gemeente of de politie, niet 112. Zij zeggen waar je auto staat of dat hij gestolen kan zijn. Bewaar alle bonnen.
+> Auto ophalen | i1
+# Tipp
+
+2467 Wat doe ik als mijn auto is gestolen?
+~ auto gestolen | aangifte autodiefstal | mijn auto is weg
+= Bel meteen de politie en doe aangifte. Meld het daarna bij je verzekering.
+> Verzekering bellen over autodiefstal | i0
+# Tipp
+
+2468 Wat doe ik als ik mijn autosleutel kwijt ben?
+~ autosleutel kwijt | reservesleutel auto | autosleutel doet het niet
+= Gebruik de reservesleutel en meld het verlies bij je verzekering. De dealer maakt een nieuwe met je kentekenbewijs en ID. Vaak is alleen de batterij in de sleutel leeg.
+> Reservesleutel bestellen | i1
+# Tipp
+
+2469 Hoe krijg ik een kras uit de autolak?
+~ kras op mijn auto | kras wegpoetsen | lakstift
+= Lichte krassen gaan weg met autopoets. Voel je de rand met je nagel, dan is hij dieper en helpt een lakstift of de garage. Laat kaal metaal niet lang open, anders roest het.
+> Lakstift kopen | i7
+# Tipp
+
+2470 Hoe maak ik de auto vanbinnen schoon?
+~ auto vanbinnen schoonmaken | vlekken op autostoelen | auto stofzuigen
+= Afval eruit, matten uitkloppen en van boven naar beneden werken: eerst afnemen, dan zuigen. Dep vlekken met bekledingsreiniger en laat de auto open drogen.
+> Auto vanbinnen schoonmaken | m1
+# Tipp
+
+2471 Hoe haal ik vogelpoep en insecten van de auto?
+~ vogelpoep op de auto | insecten op de voorruit | duivenpoep op de lak
+= Snel weghalen, vogelpoep tast de lak aan. Leg er een paar minuten een natte doek op en neem het voorzichtig weg, niet wrijven.
+> Auto wassen | i1
+# Tipp
+
+2472 Wat betekenen de cijfers op een band?
+~ bandenmaat uitgelegd | hoe oud zijn mijn banden | DOT-nummer
+= 205/55 R16 betekent: 205 millimeter breed, hoogte 55 procent van de breedte, 16-inch velg. De vier cijfers bij DOT tonen de leeftijd: 2324 is week 23 van 2024.
+> Banden controleren | m6
+# Wikipedia | https://de.wikipedia.org/wiki/DOT-Nummer
+
+2473 Hoe bewaar ik banden goed?
+~ banden opslaan | winterbanden bewaren | banden stapelen of rechtop
+= Koel, droog en donker. Met velg stapelen of ophangen, zonder velg rechtop zetten en soms draaien. Schrijf er eerst op waar elke band zat.
+> Banden opbergen | y04-15
+# Tipp
+
+2474 Hoe verwissel ik zelf een wiel?
+~ wiel verwisselen | reservewiel monteren | lekke band wiel wisselen
+= Stevige, vlakke grond, handrem erop, bouten iets losdraaien en dan pas opkrikken. Draai kruislings vast met een momentsleutel en nog eens na ongeveer 50 kilometer.
+> Wielbouten natrekken | i3
+# Tipp
+
+2476 Hoe hoog is de wegenbelasting?
+~ wegenbelasting | motorrijtuigenbelasting | wat kost de belasting van mijn auto
+= Die hangt af van gewicht, brandstof en provincie. De Belastingdienst heeft een gratis rekenhulp op internet, je kenteken is genoeg.
+> Wegenbelasting controleren | m12
+# Tipp
+
+2478 Hoe reken ik pk om naar kilowatt?
+~ kW naar pk | hoeveel pk is 100 kW
+= Kilowatt keer 1,36 is pk, pk keer 0,735 is kilowatt. 100 kW is dus 136 pk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pferdestärke
+
+2479 Hoe bereken ik het verbruik van mijn auto?
+~ benzineverbruik | liters per 100 kilometer | hoeveel verbruikt mijn auto
+= Tank vol, noteer de kilometers en tank weer vol. Liters gedeeld door kilometers keer 100. Voorbeeld: 42 liter op 600 kilometer is 7 liter per 100 kilometer.
+> -
+# Tipp
+
+2480 Wanneer is tanken het goedkoopst?
+~ goedkoop tanken | beste moment om te tanken | besparen op benzine
+= Vergelijk de prijzen met een tankapp en mijd stations langs de snelweg. Onbemande stations zijn meestal goedkoper.
+> Prijzen vergelijken en tanken | i1
+# Tipp
+
+2481 Wat doe ik bij een sterretje in de voorruit?
+~ sterretje in de voorruit | barst in de autoruit | steentje tegen de ruit
+= Plak het af met doorzichtige tape en ga snel naar een ruitenbedrijf. Kleine schade kan gerepareerd worden, vaak betaalt de verzekering. In het zicht van de bestuurder moet de ruit meestal vervangen worden.
+> Sterretje laten repareren | i2
+# Tipp
+
+2482 Wat doe ik tegen marters in de auto?
+~ marter in de auto | kabels doorgebeten | muis onder de motorkap
+= Laat de motorruimte goed wassen, want de geur trekt andere aan. Gaas onder de motor of een ultrasoon apparaat kan helpen. Meld schade bij je verzekering.
+> Motorruimte controleren op marters | m1
+# Tipp
+
+2483 Wat is het verschil tussen WA en allrisk?
+~ WA of allrisk | WA-plus | is allrisk verzekeren zinvol
+= WA is verplicht en betaalt schade aan anderen. WA-plus dekt ook diefstal, ruit, storm en brand, allrisk ook schade door je eigen fout. Allrisk loont vooral bij nieuwe auto's.
+> Autoverzekering controleren | y10-15
+# Tipp
+
+2486 Hoe haal ik mijn theorie-examen?
+~ theorie-examen auto | leren voor de theorie | tips voor het theorie-examen
+= Oefen 30 minuten per dag met de app, herhaal foute vragen en meld je pas aan als je meerdere proefexamens haalt.
+> Leren voor het theorie-examen | d1
+# Tipp
+
+2487 Hoe haal ik mijn praktijkexamen?
+~ praktijkexamen auto | zenuwen voor het rijexamen | tips voor het rijexamen
+= Rijd rustig, kijk duidelijk over je schouder en vraag het als je iets niet begreep. Een kleine fout is nog geen zakken.
+> Rijexamen voorbereiden | i7
+# Tipp
+
+2488 Hoe doe ik een hellingproef?
+~ hellingproef | auto rolt achteruit op een helling | wegrijden op een berg
+= Handrem aan, eerste versnelling, wat gas en de koppeling laten opkomen tot het aangrijpingspunt. Trekt de auto, handrem los.
+> -
+# Tipp
+
+2491 Wat doe ik bij aquaplaning?
+~ aquaplaning | auto glijdt op water | banden drijven op de regen
+= Voet van het gas, koppeling in of automaat in N, stuur recht en niet hard remmen tot de banden weer grip hebben. Rijd bij zware regen langzamer.
+> -
+# Tipp
+
+2492 Ik ben moe tijdens het rijden, wat nu?
+~ moe achter het stuur | in slaap vallen tijdens het rijden | wakker blijven in de auto
+= Stop bij de volgende parkeerplaats en slaap 15 tot 20 minuten. Raam open en harde muziek helpen niet echt. Plan elke twee uur een pauze.
+> Pauze nemen | i0
+# Tipp
+
+2493 Hoelang duurt het opladen van een elektrische auto?
+~ elektrische auto opladen | laadtijd | snellader
+= Bij een snellader meestal 20 tot 40 minuten tot 80 procent, thuis met een laadpaal een paar uur, aan een gewoon stopcontact vaak langer dan een nacht.
+> -
+# Tipp
+
+2494 Hoe bespaar ik op parkeren?
+~ goedkoop parkeren | P+R | parkeren in de stad is duur
+= Zoek in een kaartapp naar P+R aan de rand van de stad en ga verder met het ov. Parkeergarages zijn meestal duurder dichter bij het centrum.
+> -
+# Tipp
+
+2495 Hoe onthoud ik waar ik geparkeerd heb?
+~ waar staat mijn auto | ik kan mijn auto niet vinden | parkeerplek opslaan
+= Maak een foto van de verdieping of het straatnaambord. In Google Maps kun je op je locatie tikken en de parkeerplek opslaan.
+> Parkeerticket loopt af | i0
+# Tipp
+
+3376 Wat doe ik als de motor te heet wordt?
+~ motor oververhit | motortemperatuur in het rood | stoom uit de motorkap
+= Zet de verwarming op vol, stop veilig en zet de motor uit. Open de koeldop nooit als hij heet is, het spuit eruit. Vul bij na het afkoelen of bel de pechhulp.
+> Garage bellen | i0
+# Tipp
+
+3380 Heb ik voor Oostenrijk een vignet nodig?
+~ vignet Oostenrijk | tol in Oostenrijk | snelweg Oostenrijk betalen
+= Ja, voor snelwegen en autowegen: voor één dag, tien dagen, twee maanden of een jaar. Er is alleen nog het digitale. Sommige tunnels en passen zoals de Brenner kosten extra.
+> Vignet kopen | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/
+
+3381 Heb ik voor Zwitserland een vignet nodig?
+~ vignet Zwitserland | tol in Zwitserland | snelweg Zwitserland betalen
+= Ja, voor de snelweg. Er is alleen het jaarvignet van 40 frank, als sticker of digitaal. Het geldt van 1 december van het jaar ervoor tot 31 januari van het jaar erna.
+> Vignet kopen | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/schweiz/
+
+3757 Wat betekent het rode olielampje?
+~ rood olielampje | oliekannetje brandt | oliedruk te laag
+= Stop meteen veilig en zet de motor uit, de oliedruk is te laag. Controleer het peil na vijf minuten. Gaat het lampje na bijvullen niet uit, bel dan de pechhulp.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öldruckkontrollleuchte
+
+3758 Hoe sleep ik een auto?
+~ auto slepen | sleepkabel | auto met pech trekken
+= Contact aan zodat het stuur vrij is, alarmlichten op beide auto's, rijd langzaam weg en houd de kabel strak. Op de snelweg mag het niet lang: verlaat hem bij de eerste afrit.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__15a.html
+
+3760 Wat doe ik bij een spookrijder?
+~ spookrijder | auto rijdt tegen het verkeer in | spookrijder gemeld op de radio
+= Rijd langzamer, houd helemaal rechts, haal niet in en houd afstand. Ga er bij de volgende parkeerplaats af tot het veilig is. Zie je er zelf een, bel 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Falschfahrer
+
+3761 Hoe haal ik hars van de auto?
+~ hars op de auto | boomhars op de lak | plakkerige vlekken van bomen
+= Week het met een warme, natte doek en wrijf zacht, nooit krabben. Blijft er iets, dan helpt harsverwijderaar. Was en wax daarna de lak.
+> Auto wassen | i1
+# Tipp
+
+3762 Hoe krijg ik rooklucht uit de auto?
+~ auto ruikt naar sigaretten | vieze lucht in de auto
+= Leeg de asbak, zuig alles, neem ramen en hemel vochtig af en vervang het interieurfilter. Zet er een nacht een schaaltje gemalen koffie of baking soda in.
+> Auto luchten | d1
+# Tipp
+
+3763 Wat betekent rook uit de uitlaat?
+~ witte rook uit de uitlaat | blauwe rook uit de auto | zwarte rook uit de uitlaat
+= Wat witte damp bij kou is normaal. Blauw betekent meestal dat er olie verbrandt, zwart te veel brandstof. Dikke witte rook bij een warme motor kan een kapotte pakking zijn: naar de garage.
+> Garage bellen | i1
+# Tipp
+
+3764 Wanneer moet de distributieriem vervangen worden?
+~ distributieriem | riem vervangen auto | interval distributieriem
+= Dat verschilt per auto, op kilometers of op jaren. De precieze waarde staat in het onderhoudsboekje. Breekt hij, dan is vaak de hele motor stuk.
+> Distributieriem controleren | m12
+# Wikipedia | https://de.wikipedia.org/wiki/Zahnriemen
+
+3765 Wat is een hybride auto?
+~ hybride auto | plug-in hybride | is een hybride de moeite waard
+= Een auto met verbrandingsmotor en elektromotor. Een plug-in laadt ook aan het stopcontact en rijdt korte ritten elektrisch. Hij loont alleen als je echt vaak laadt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hybridelektrokraftfahrzeug
+
+3766 Wat is een wallbox?
+~ wallbox | laadstation thuis | elektrische auto in de garage laden
+= Een laadstation voor de elektrische auto aan je eigen muur, veel sneller en veiliger dan een gewoon stopcontact. Laat hem door een elektricien plaatsen.
+> Elektricien bellen | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Wallbox
+
+3770 Hoe maak ik mijn fiets winterklaar?
+~ fiets winterklaar maken | fiets stallen in de winter
+= Poetsen, ketting oliën, licht en remmen controleren, met iets minder lucht rijden. Blijft hij staan, zet hem dan droog, pomp hem op en neem de accu mee naar binnen.
+> Fiets winterklaar maken | y11-01
+# Tipp
+
+3771 Hoe stel ik mijn fietsremmen bij?
+~ fietsremmen afstellen | fiets remt slecht | remhendel gaat te ver
+= Draai het schroefje bij de remhendel eruit, dan pakt de rem eerder. Zijn de blokjes bijna glad, vervang ze. Twijfel je, laat het de fietsenmaker doen.
+> Fietsremmen controleren | m3
+# Tipp

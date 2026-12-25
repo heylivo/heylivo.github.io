@@ -1929,3 +1929,471 @@
 = Il travaille avec vous ce qui est difficile au quotidien : s'habiller, écrire, cuisiner ou se concentrer. Cela aide les enfants comme après un AVC. Parlez-en à votre médecin.
 > Prendre rendez-vous en ergothérapie | i7
 # gesund.bund.de | https://gesund.bund.de/ergotherapie
+
+2922 Quand mon enfant a-t-il besoin d'un orthophoniste ?
+~ orthophoniste | mon enfant bégaie | séances d'orthophonie
+= S'il parle à peine à deux ans, bégaie ou prononce mal beaucoup de sons. Parlez-en d'abord au pédiatre, il vous orientera.
+> Demander au pédiatre pour le langage | i7
+# gesund.bund.de | https://gesund.bund.de/logopaedie
+
+2925 Que faire en cas d'effets secondaires ?
+~ effets secondaires | je ne supporte pas mon médicament | les comprimés me rendent malade
+= Appelez votre médecin ou la pharmacie et n'arrêtez pas seul un médicament important. En cas de manque d'air, de visage gonflé ou de forte éruption, 112 tout de suite.
+> Appeler le médecin pour les effets secondaires | i0
+# gesund.bund.de | https://gesund.bund.de/arzneimittel-nebenwirkungen
+
+2932 Quand chercher une sage-femme ?
+~ chercher une sage-femme | trouver une sage-femme | cours de préparation à la naissance
+= Le plus tôt possible, idéalement juste après le test positif. Les cours de préparation commencent souvent entre la 25e et la 30e semaine. Demandez ce qui est remboursé.
+> Chercher une sage-femme | i2
+# gesund.bund.de | https://gesund.bund.de/geburtsvorbereitung
+
+2933 Comment mieux dormir quand on est âgé ?
+~ mal dormir en vieillissant | ma grand-mère ne dort plus | insomnie des seniors
+= Dormir moins et plus légèrement est normal avec l'âge. Un rythme fixe, la lumière du jour, du mouvement et une courte sieste aident. Somnifères : brièvement et sur avis médical, ils augmentent le risque de chute.
+> Se coucher à la même heure | d1
+# gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
+
+2934 Comment rester en forme en vieillissant ?
+~ rester en forme en vieillissant | exercices pour seniors | musculation après 65 ans
+= Bougez chaque jour, travaillez force et équilibre deux fois par semaine, buvez assez et mangez des protéines : fromage blanc, poisson, œufs ou lentilles.
+> Faire des exercices de force | d3
+# gesund.bund.de | https://gesund.bund.de/ernaehrung-und-bewegung-im-alter
+
+2945 Quand mon enfant a-t-il besoin d'un appareil dentaire ?
+~ appareil dentaire | mon enfant a les dents de travers | orthodontie
+= Souvent, cela commence entre dix et 14 ans, un premier contrôle vaut la peine vers neuf ans. Demandez ce qui est remboursé.
+> Prendre rendez-vous chez l'orthodontiste | i14
+# gesund.bund.de | https://gesund.bund.de/zahn-und-kieferfehlstellungen
+
+2946 Quels examens y a-t-il pendant la grossesse ?
+~ suivi de grossesse | visites enceinte | combien de rendez-vous pendant la grossesse
+= Des visites régulières, plus rapprochées vers la fin, avec tension, prises de sang et plusieurs échographies. Le plan exact dépend de votre pays. Gardez toujours votre dossier de grossesse sur vous.
+> Visite de grossesse | d28
+# gesund.bund.de | https://gesund.bund.de/schwangerschaftsvorsorge
+
+2949 Comment sécuriser la maison pour un enfant ?
+~ maison sûre pour bébé | sécurité des enfants à la maison | cache-prises et barrières
+= Produits ménagers et médicaments en hauteur et fermés, prises et escaliers protégés, meubles fixés au mur, tasses chaudes loin du bord. Ne laissez jamais un bébé seul sur la table à langer ni un enfant près de l'eau.
+> Sécuriser la maison | i3
+# gesund.bund.de | https://gesund.bund.de/vermeidung-von-kinderunfaellen
+
+2950 Comment renforcer mes défenses ?
+~ renforcer le système immunitaire | booster l'immunité | toujours enrhumé
+= Assez de sommeil, du mouvement, une assiette variée, peu d'alcool, pas de tabac et les vaccins recommandés. Pour la plupart des pilules et poudres, rien ne prouve qu'elles aident.
+> Vérifier mon carnet de vaccination | i14
+# gesund.bund.de | https://gesund.bund.de/abwehrkraefte-staerken
+
+2952 Mon médecin peut-il parler de moi à d'autres ?
+~ secret médical | confidentialité du médecin | ma famille peut-elle interroger mon médecin
+= Non, il doit se taire, aussi envers la famille et l'employeur. Si vos proches doivent être informés, donnez votre accord par écrit.
+> Signer un accord pour mes proches | i7
+# gesund.bund.de | https://gesund.bund.de/schweigepflicht
+
+3562 Comment éteindre de l'huile en feu ?
+~ la poêle brûle | feu de friture
+= Jamais avec de l'eau, cela explose. Éteignez le feu et posez un couvercle adapté jusqu'à ce que tout ait refroidi. Si cela ne marche pas, sortez, fermez la porte et appelez le 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
+
+3563 Que faire dehors pendant un orage ?
+~ surpris par l'orage dehors | où s'abriter de la foudre | éclairs en montagne
+= Le mieux est d'entrer dans une maison ou une voiture fermée. Sinon : loin des arbres isolés, des collines et de l'eau, accroupissez-vous dans un creux, pieds joints, sans vous coucher.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blitz
+
+3564 Que faire en cas d'hypoglycémie ?
+~ hypoglycémie | sucre trop bas | diabétique qui tremble et transpire
+= Si la personne est éveillée : donnez tout de suite du sucre, du jus ou du cola, puis du pain. Si elle est inconsciente, rien dans la bouche, position latérale de sécurité et 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hypoglykämie
+
+3566 Que faire en cas de tempête ?
+~ alerte tempête | vents violents annoncés | se préparer à la tempête
+= Rentrez les meubles du balcon, fermez les fenêtres, ne vous garez pas sous des arbres et restez à l'intérieur. Évitez la forêt aussi les jours suivants, des branches tombent encore.
+> Sécuriser le balcon | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Orkan
+
+3567 Où trouver un dentiste de garde ?
+~ dentiste de garde | rage de dents le week-end | dentiste un jour férié
+= Cherchez en ligne « dentiste de garde » et votre ville ou écoutez le répondeur de votre cabinet. Une joue gonflée avec fièvre doit être soignée tout de suite ; si vous respirez mal, 112.
+> Appeler le dentiste | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Zahnärztlicher_Notdienst
+
+3568 Qu'est-ce que l'asthme ?
+~ que veut dire asthmatique | respiration qui siffle | maladie des bronches avec crises
+= Une inflammation durable des bronches avec toux, sifflements et crises d'essoufflement. Les médicaments à inhaler la contrôlent bien en général. Si le spray n'aide pas, appelez le 112.
+> Vérifier le spray pour l'asthme | m3
+# gesund.bund.de | https://gesund.bund.de/asthma
+
+3569 Que veut dire hypertension ?
+~ qu'est-ce que l'hypertension | tension à 14/9 | pourquoi l'hypertension est dangereuse
+= La tension est en permanence à 140/90 ou plus. On ne sent souvent rien, mais cela abîme le cœur et les vaisseaux. Bouger, maigrir et moins de sel aident. Parlez-en à votre médecin.
+> Mesurer la tension | d7
+# gesund.bund.de | https://gesund.bund.de/bluthochdruck
+
+3570 Qu'est-ce que la migraine ?
+~ différence entre migraine et mal de tête | à quoi ressemble une migraine | combien de temps dure une migraine
+= Un fort mal de tête, souvent d'un côté, avec nausées ; lumière et bruit gênent. Sans traitement, la crise dure de quatre heures à trois jours. Pas plus de dix jours d'antidouleurs par mois.
+> Noter les migraines | d1
+# gesund.bund.de | https://gesund.bund.de/migraene
+
+3571 Qu'est-ce que l'eczéma atopique ?
+~ peau atopique | inflammation de la peau par poussées
+= Une inflammation chronique de la peau avec éruption et fortes démangeaisons, par poussées. Le plus important est d'hydrater chaque jour. Le dermatologue aide avec des crèmes contre l'inflammation.
+> Mettre de la crème | d1
+# gesund.bund.de | https://gesund.bund.de/neurodermitis
+
+3572 Qu'est-ce que la démence ?
+~ qu'est-ce que la maladie d'Alzheimer | différence entre démence et Alzheimer | que se passe-t-il avec la démence
+= Le cerveau décline : d'abord la mémoire, puis l'orientation et la parole. Alzheimer est la forme la plus fréquente. Si vous le remarquez chez un proche, allez ensemble chez le médecin.
+> Prendre rendez-vous chez le médecin | i3
+# gesund.bund.de | https://gesund.bund.de/alzheimer-demenz
+
+3573 Qu'est-ce que la maladie de Parkinson ?
+~ que veut dire Parkinson | maladie des mains qui tremblent | que se passe-t-il avec Parkinson
+= Une maladie du système nerveux. Les gestes ralentissent, les muscles se raidissent et les mains tremblent souvent au repos. Médicaments et mouvement soulagent bien, le neurologue la diagnostique.
+> Prendre rendez-vous chez le médecin | i7
+# gesund.bund.de | https://gesund.bund.de/parkinson-erkrankung
+
+3574 Qu'est-ce que l'arthrose exactement ?
+~ que veut dire arthrose | usure des articulations | cartilage usé
+= Le cartilage d'une articulation s'use, le plus souvent après 40 ans. Elle fait mal et devient raide. Bougez quand même, cela garde les articulations souples.
+> Bouger mes articulations | d1
+# gesund.bund.de | https://gesund.bund.de/arthrose
+
+3575 Qu'est-ce que l'ostéoporose ?
+~ os fragiles | les os se cassent facilement | perte de densité osseuse
+= Les os perdent leur densité et cassent plus facilement, surtout avec l'âge et chez la femme après la ménopause. Mouvement, assez de calcium et de vitamine D et pas de tabac la préviennent.
+> Parler de la densité osseuse | i14
+# gesund.bund.de | https://gesund.bund.de/osteoporose
+
+3576 Qu'est-ce que la goutte ?
+~ cause de la goutte | trop d'acide urique | gros orteil soudain rouge et gonflé
+= Trop d'acide urique forme des cristaux dans l'articulation. Souvent le gros orteil devient d'un coup rouge, gonflé et très douloureux. Refroidissez, surélevez et consultez. Ensuite, moins d'alcool et de viande aident.
+> Appeler le médecin | i0
+# gesund.bund.de | https://gesund.bund.de/gicht
+
+3577 Qu'est-ce que le TDAH ?
+~ trouble de l'attention | que veut dire TDAH | TDAH expliqué
+= Un trouble de l'attention et des impulsions : vite distrait, agité, agit souvent sans réfléchir. Environ cinq pour cent des enfants sont concernés, beaucoup gardent des signes adultes. Seuls des spécialistes le diagnostiquent.
+> Prendre rendez-vous | i7
+# gesund.bund.de | https://gesund.bund.de/adhs
+
+3578 Qu'est-ce que la scarlatine ?
+~ symptômes de la scarlatine | langue framboise | enfant avec mal de gorge et plaques rouges
+= Une infection par des bactéries : forte fièvre, mal de gorge, plaques rouges et langue framboise. Elle est contagieuse, surtout entre cinq et 15 ans. Consultez avant le retour à l'école.
+> Appeler le pédiatre | i0
+# gesund.bund.de | https://gesund.bund.de/scharlach
+
+3579 Qu'est-ce que la varicelle ?
+~ symptômes de la varicelle | boutons qui grattent sur tout le corps | cloques de varicelle
+= Une maladie virale très contagieuse avec des cloques qui grattent et souvent un peu de fièvre pendant trois à cinq jours. Ne pas gratter, ongles courts. Téléphonez avant d'aller chez le médecin. Un vaccin existe.
+> Appeler le pédiatre | i0
+# gesund.bund.de | https://gesund.bund.de/windpocken
+
+3581 Qu'est-ce que la cinquième maladie ?
+~ enfant aux joues très rouges
+= Un virus donne des joues rouges et une éruption sur les bras et le corps, surtout chez les enfants de quatre à dix ans. C'est presque toujours bénin. Une femme enceinte exposée doit appeler son médecin tout de suite.
+> Appeler le cabinet | i0
+# gesund.bund.de | https://gesund.bund.de/ringelroeteln
+
+3582 Qu'est-ce que la coqueluche ?
+~ que veut dire coqueluche | quintes de toux pendant des semaines | vaccin coqueluche pour grands-parents
+= Une infection par des bactéries avec de violentes quintes de toux pendant des semaines. Elle peut tuer un bébé : s'il cesse de respirer, 112. Le vaccin protège, aussi parents et grands-parents.
+> Vérifier mon carnet de vaccination | i7
+# gesund.bund.de | https://gesund.bund.de/keuchhusten
+
+3583 Qu'est-ce que la gale ?
+~ comment attrape-t-on la gale | acariens sous la peau | démangeaisons la nuit au lit
+= De minuscules acariens dans la peau démangent fort, surtout la nuit. Elle se transmet par contact prolongé de peau. Le médecin prescrit une crème et traite tous les proches. Lavez le linge à 50 degrés ou plus.
+> Appeler le dermatologue | i0
+# gesund.bund.de | https://gesund.bund.de/kraetze
+
+3584 Qu'est-ce que la maladie de Lyme ?
+~ que veut dire borréliose | maladie des tiques | existe-t-il un vaccin contre Lyme
+= Une infection due aux tiques. Typique : un anneau rouge qui grandit des jours à des semaines après la piqûre. Montrez-le au médecin, les antibiotiques la guérissent bien.
+> Vérifier la piqûre | d7
+# gesund.bund.de | https://gesund.bund.de/borreliose
+
+3586 Qu'est-ce que le norovirus ?
+~ vomissements et diarrhée soudains | que fait le norovirus
+= Un virus très contagieux avec vomissements et diarrhée soudains. Buvez beaucoup par petites gorgées, lavez-vous les mains au savon et désinfectez les toilettes. Bébé, personne âgée ou malaise : appelez le médecin.
+> Boire beaucoup | i0
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+3587 Que sont les calculs rénaux ?
+~ comment se forment les calculs rénaux | douleur au côté par vagues
+= De petites pierres faites de sels dans l'urine. Si l'une passe dans l'uretère, la douleur vient par vagues violentes. Boire beaucoup prévient. En cas de colique, consultez vite, avec fièvre allez à l'hôpital.
+> Boire beaucoup | d1
+# gesund.bund.de | https://gesund.bund.de/nierensteine
+
+3588 Que sont les calculs biliaires ?
+~ que veut dire calcul biliaire | pierres dans la vésicule | douleur sous les côtes à droite après le repas
+= Des amas durcis dans la vésicule, souvent sans gêne. Une douleur en haut à droite du ventre les trahit. Avec de la fièvre ou la peau ou les yeux jaunes, allez tout de suite à l'hôpital.
+> Prendre rendez-vous chez le médecin | i2
+# gesund.bund.de | https://gesund.bund.de/gallensteine
+
+3589 Que sont les hémorroïdes ?
+~ comment viennent les hémorroïdes | sang rouge clair sur le papier toilette | veines gonflées à l'anus
+= Des vaisseaux gonflés à l'anus avec démangeaisons, brûlures ou sang rouge clair. Des selles molles aident : buvez beaucoup, mangez fruits et complet, ne poussez pas. Du sang dans les selles : toujours consulter.
+> Prendre rendez-vous chez le médecin | i7
+# gesund.bund.de | https://gesund.bund.de/haemorrhoiden
+
+3590 Qu'est-ce qu'un acouphène ?
+~ que veut dire acouphène | sifflement permanent dans l'oreille | quand un acouphène est-il chronique
+= Un sifflement ou un bourdonnement que vous seul entendez. Souvent il part tout seul. Si vous entendez soudain moins bien ou s'il reste, voyez l'ORL. Dès trois mois, il est dit chronique.
+> Appeler l'ORL | i1
+# gesund.bund.de | https://gesund.bund.de/tinnitus
+
+3592 Que veut dire trop de cholestérol ?
+~ qu'est-ce que le cholestérol | mauvaises graisses dans le sang | le cholestérol est-il dangereux
+= Il y a trop de graisses dans le sang. Vous ne sentez rien, mais le risque d'infarctus et d'AVC monte. Moins de graisses animales, du mouvement et pas de tabac aident, parfois il faut des comprimés.
+> Faire une prise de sang | m12
+# gesund.bund.de | https://gesund.bund.de/hypercholesterinaemie
+
+3593 Qu'est-ce que l'hypothyroïdie ?
+~ la thyroïde produit trop peu d'hormones | toujours froid et fatigué à cause de la thyroïde | que veut dire thyroïde lente
+= La thyroïde produit trop peu d'hormones. On est fatigué, on a froid, on grossit ou on est abattu. Une prise de sang la montre, un comprimé d'hormone par jour la soigne.
+> Comprimé pour la thyroïde | d1
+# gesund.bund.de | https://gesund.bund.de/schilddruesenunterfunktion
+
+3594 Qu'est-ce que l'anémie ?
+~ que veut dire anémie | trop peu de globules rouges | pâle et vite essoufflé
+= Il manque des globules rouges ou leur pigment, souvent par manque de fer. On est pâle, fatigué et vite essoufflé. Faites chercher la cause avant de prendre du fer.
+> Faire une prise de sang | i7
+# gesund.bund.de | https://gesund.bund.de/blutarmut-anaemie
+
+3595 Qu'est-ce que le psoriasis ?
+~ que veut dire psoriasis | plaques rouges avec squames aux coudes | traitement du psoriasis
+= Une maladie chronique de la peau avec des plaques rouges qui pèlent, souvent aux coudes, aux genoux et à la tête. Elle n'est pas contagieuse. Crèmes, lumière et médicaments aident, voyez un dermatologue.
+> Prendre rendez-vous chez le dermato | i7
+# gesund.bund.de | https://gesund.bund.de/schuppenflechte-psoriasis
+
+3597 Qu'est-ce que l'épilepsie ?
+~ que veut dire épilepsie | pourquoi a-t-on des convulsions | maladie des crises
+= Des cellules du cerveau s'activent parfois trop fort, d'où des crises. Pendant une crise, écartez les dangers, ne tenez pas la personne et ne mettez rien dans sa bouche. Au-delà de cinq minutes, 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Epileptischer_Anfall
+
+3600 Qu'est-ce que l'hépatite B ?
+~ hépatite B | inflammation du foie par un virus
+= Une inflammation du foie due à un virus, transmis par le sang et les rapports sexuels. Souvent on remarque peu, parfois la peau et les yeux jaunissent. Un vaccin protège.
+> Vérifier mon carnet de vaccination | i7
+# gesund.bund.de | https://gesund.bund.de/hepatitis-b
+
+3602 Qu'est-ce que le tétanos ?
+~ que fait le tétanos | terre dans une plaie dangereuse | blessé avec un clou rouillé
+= Des bactéries de la terre entrent dans une plaie et provoquent des crampes dangereuses. Le vaccin protège et demande des rappels. S'il est trop ancien après une blessure, consultez vite.
+> Rappel tétanos | m120
+# gesund.bund.de | https://gesund.bund.de/tetanus
+
+3604 Qu'est-ce que la ménopause ?
+~ ménopause expliquée | les hormones baissent vers 45 ans | que se passe-t-il à la ménopause
+= La période où les hormones baissent, souvent dès 45 ans. Les dernières règles viennent en moyenne à 51 ans. Bouffées de chaleur et mauvais sommeil sont fréquents. Si cela vous pèse, parlez-en au gynécologue.
+> Prendre rendez-vous chez le gynéco | i14
+# gesund.bund.de | https://gesund.bund.de/wechseljahre
+
+3606 Qu'est-ce que le diabète ?
+~ que veut dire diabète | différence entre type 1 et type 2 | maladie du sucre
+= Le sucre dans le sang est toujours trop haut car l'insuline manque ou agit mal. Type 2 : bouger, maigrir et des comprimés aident ; type 1 : il faut de l'insuline. Grande soif et urines fréquentes sont des signes d'alerte.
+> Faire contrôler ma glycémie | i14
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-2
+
+3609 Que fait un orthopédiste ?
+~ orthopédiste | quel médecin pour les articulations | médecin pour le mal de dos
+= Il soigne les os, les articulations, les muscles et le dos. Pour une douleur récente, le médecin traitant suffit souvent d'abord.
+> Appeler l'orthopédiste | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Orthopädie
+
+3610 Que fait un neurologue ?
+~ neurologue | médecin des nerfs | quel médecin pour des fourmillements
+= Il s'occupe du cerveau, de la moelle et des nerfs, par exemple en cas de migraine, d'engourdissement, de tremblements ou après un AVC.
+> Appeler le neurologue | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Neurologie
+
+3611 Que fait un urologue ?
+~ urologue | médecin de la vessie | quel médecin pour la prostate
+= Il s'occupe des reins, de la vessie et des voies urinaires chez tous, et de la prostate et des testicules chez l'homme.
+> Appeler l'urologue | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Urologie
+
+3612 Que fait un ORL ?
+~ ORL | médecin des oreilles | quel médecin pour un enrouement
+= Il s'occupe des oreilles, du nez et de la gorge : mal d'oreille, audition, sinus, amygdales et enrouement de plus de trois semaines.
+> Appeler l'ORL | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Hals-Nasen-Ohren-Heilkunde
+
+3613 Que fait un kiné ?
+~ kinésithérapie | exercices de kiné | que se passe-t-il chez le kiné
+= Avec des exercices et des gestes manuels, il vous aide à bouger de nouveau bien et sans douleur. Faites aussi les exercices à la maison.
+> Faire mes exercices | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Physiotherapie
+
+3614 Qu'est-ce qu'une IRM ?
+~ IRM | que se passe-t-il dans le tunnel de l'IRM | peur de l'IRM
+= Un examen avec un fort champ magnétique qui montre l'intérieur du corps sans rayons X. Vous restez immobile dans un tube bruyant, dix à 30 minutes environ. Signalez tout métal dans le corps ou la claustrophobie.
+> Enlever tout objet en métal | l1
+# Wikipedia | https://de.wikipedia.org/wiki/Magnetresonanztomographie
+
+3615 Qu'est-ce qu'un scanner médical ?
+~ scanner médical | tomodensitométrie | différence entre scanner et IRM
+= Des images aux rayons X en de nombreuses couches, assemblées par ordinateur. Cela dure quelques minutes, on l'utilise donc souvent aux urgences. Il irradie plus qu'une radio normale.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Computertomographie
+
+3616 Qu'est-ce qu'un électrocardiogramme ?
+~ électrocardiogramme | mesurer le rythme du cœur | ECG
+= Il enregistre les battements du cœur avec des pastilles sur la poitrine, les bras et les jambes. C'est indolore et dure quelques minutes. On voit ainsi un trouble du rythme ou un infarctus.
+> Rendez-vous ECG | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Elektrokardiogramm
+
+3617 Qu'est-ce qu'une échographie ?
+~ échographie | l'échographie émet-elle des rayons | faut-il être à jeun pour une échographie
+= Des ondes sonores inaudibles font des images des organes ou du bébé, sans aucun rayon. Demandez avant s'il faut venir à jeun.
+> Rendez-vous échographie | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Sonografie
+
+3618 Que sont les antibiotiques ?
+~ comment agissent les antibiotiques | médicament contre les bactéries | prendre un reste d'antibiotiques
+= Des médicaments contre les bactéries. Ils n'agissent pas contre les virus comme le rhume et la grippe. Prenez-les exactement comme prescrit, jamais les restes de l'armoire.
+> Prendre l'antibiotique | d1
+# gesund.bund.de | https://gesund.bund.de/antibiotikaresistenzen
+
+3619 Qu'est-ce qu'un placebo ?
+~ effet placebo | comprimé sans principe actif | pilule de sucre
+= Un remède sans principe actif qui peut quand même aider parce qu'on s'y attend. Dans les études, on compare les nouveaux médicaments avec lui.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Placebo
+
+3620 Qu'est-ce que la maladie cœliaque ?
+~ maladie cœliaque | je ne supporte pas le gluten | allergie au gluten
+= Une maladie où le gluten du blé, du seigle et de l'orge enflamme l'intestin. Seul un régime sans gluten à vie aide. Faites le test avant d'arrêter le gluten, sinon il sera faussé.
+> Prendre rendez-vous chez le médecin | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Zöliakie
+
+3621 Qu'est-ce que le jeûne intermittent ?
+~ jeûne intermittent | jeûne 16/8 | fenêtre pour manger
+= Vous mangez dans une seule plage, par exemple huit heures, et buvez sinon de l'eau ou du thé. C'est à peu près aussi efficace que d'autres régimes. Pas pour les femmes enceintes ; avec un diabète ou un trouble alimentaire, demandez avant au médecin.
+> Début de la plage pour manger | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Intervallfasten
+
+3622 Comment savoir si je suis enceinte ?
+~ suis-je enceinte | signes de grossesse | j'ai un retard de règles
+= Souvent les règles manquent, les seins tirent et on a la nausée le matin. Un test le confirme dès le jour où les règles devaient venir. S'il est positif, appelez votre médecin ou une sage-femme.
+> Faire un test de grossesse | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Schwangerschaft
+
+3899 Que fait l'insuline ?
+~ insuline | où est produite l'insuline | hormone du sucre
+= C'est une hormone du pancréas qui fait passer le sucre du sang dans les cellules. Si elle manque ou agit mal, le sucre dans le sang monte : c'est le diabète.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Insulin
+
+3900 Qu'est-ce que l'adrénaline ?
+~ adrénaline | montée d'adrénaline | mon cœur s'emballe après une frayeur
+= Une hormone du stress des glandes surrénales. En danger, elle réveille aussitôt : le cœur bat plus vite, la tension monte. Après une frayeur, expirer lentement et bouger aide.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Adrenalin
+
+3901 Qu'est-ce que le cortisol ?
+~ cortisol | faire baisser le cortisol | hormone du stress trop élevée
+= Une hormone du stress, élevée le matin, qui vous réveille. En cas de stress permanent, elle reste haute. Sommeil, mouvement et pauses aident, pas besoin de cures à la mode.
+> Faire une pause | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Cortisol
+
+3902 Qu'est-ce que la sérotonine ?
+~ sérotonine | hormone du bonheur | augmenter la sérotonine
+= Un messager qui agit sur l'humeur, le sommeil et l'appétit, souvent appelé hormone du bonheur. La plus grande partie est dans l'intestin. La lumière du jour et le mouvement font du bien au moral.
+> Sortir | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Serotonin
+
+3903 Qu'est-ce que la dopamine ?
+~ dopamine | hormone de la récompense | que fait la dopamine dans le cerveau
+= Un messager du cerveau pour l'élan et la récompense. S'il en manque beaucoup, des maladies comme Parkinson apparaissent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dopamin
+
+3904 Qu'est-ce que la mélatonine ?
+~ mélatonine | hormone du sommeil | prendre de la mélatonine
+= L'hormone du sommeil. Le corps la produit quand il fait sombre, une lumière vive le soir la freine. N'en prenez pas longtemps sans avis médical.
+> Poser le téléphone | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Melatonin
+
+3905 Qu'est-ce que la testostérone ?
+~ testostérone | manque de testostérone | hormone masculine
+= La principale hormone sexuelle masculine, importante pour les muscles, la barbe et le désir. Les femmes en ont aussi un peu. Seul le médecin constate un manque, par prise de sang.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Testosteron
+
+3906 Qu'est-ce que le collagène ?
+~ collagène | le collagène en poudre est-il utile | collagène pour la peau
+= La protéine qui rend la peau, les os et les tendons fermes. Avec l'âge, il y en a moins. L'effet des poudres n'est pas sûr ; se protéger du soleil et ne pas fumer aident vraiment la peau.
+> Mettre de la crème solaire | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Kollagen
+
+3907 À quoi sert la rate ?
+~ la rate | peut-on vivre sans rate | où se trouve la rate
+= Elle est en haut à gauche du ventre, filtre les vieux globules et aide les défenses. On peut vivre sans, mais il faut alors des vaccins particuliers.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milz
+
+3908 À quoi sert le pancréas ?
+~ pancréas | où se trouve le pancréas | rôle du pancréas
+= Il est derrière l'estomac et produit des sucs digestifs et les hormones du sucre, surtout l'insuline. Une forte douleur en haut du ventre qui va dans le dos doit être vue tout de suite par un médecin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bauchspeicheldrüse
+
+3909 À quoi servent les poumons ?
+~ poumons | comment marche la respiration | rôle des poumons
+= Ils font passer l'oxygène de l'air dans le sang et rejettent le CO₂. Cela se passe dans des millions de minuscules alvéoles. Ne pas fumer et le sport d'endurance les gardent en forme.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lunge
+
+3910 Que fait le cœur dans le corps ?
+~ comment fonctionne le cœur | combien de fois bat le cœur | taille du cœur
+= Il pompe le sang dans le corps, environ 60 à 80 fois par minute, près de 100 000 fois par jour. Il est à peu près gros comme votre poing. Bouger le garde en bonne santé.
+> Aller se promener | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Herz
+
+3911 Que fait le cerveau ?
+~ comment fonctionne le cerveau | combien pèse le cerveau | utilise-t-on seulement dix pour cent du cerveau
+= Il dirige la pensée, les émotions, les gestes et la respiration avec des milliards de neurones et pèse environ 1,3 à 1,4 kilo. Il est faux que nous n'en utilisions que dix pour cent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gehirn
+
+3912 Que fait l'estomac ?
+~ comment fonctionne l'estomac | à quoi sert l'acide de l'estomac | que devient la nourriture dans l'estomac
+= Il recueille la nourriture, la mélange à de l'acide et envoie peu à peu la bouillie dans l'intestin. L'acide tue aussi beaucoup de microbes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magen
+
+3913 De quoi est faite la peau ?
+~ couches de la peau | comment est faite la peau
+= De trois couches : épiderme, derme et hypoderme. Avec jusqu'à deux mètres carrés, c'est l'un des plus grands organes. Elle protège, rafraîchit et sent.
+> Mettre de la crème | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Haut
+
+3914 Que sont les tendons et les ligaments ?
+~ différence entre tendon et ligament | qu'est-ce qu'un tendon | à quoi sert un ligament
+= Les tendons relient muscle et os, les ligaments maintiennent les os à une articulation. Les deux guérissent lentement : reposez-les après une blessure, puis reprenez peu à peu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sehne_(Anatomie)
+
+3915 Que sont les ganglions ?
+~ ganglions gonflés | boule dans le cou | ganglion lymphatique
+= De petits filtres de nos défenses, par exemple au cou, à l'aisselle et à l'aine. Ils gonflent souvent lors d'un rhume. Si l'un reste gros plus de trois à quatre semaines ou est dur, consultez.
+> Contrôler le ganglion | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Lymphknoten
+
+3916 Que sont les globules blancs ?
+~ globules blancs | leucocytes élevés | différence entre globules blancs et rouges
+= Les cellules de défense du sang, elles combattent bactéries et virus. Les globules rouges, eux, portent l'oxygène. Lors d'une infection, les blancs montent souvent, le médecin explique les valeurs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leukozyt
+
+3917 Que veut dire rhésus positif ?
+~ facteur rhésus | rhésus négatif enceinte | que veut dire le plus du groupe sanguin
+= Votre sang porte une marque que possèdent environ 85 pour cent des gens en Europe. C'est important pour les transfusions et quand une femme rhésus négatif est enceinte, le médecin le teste.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor

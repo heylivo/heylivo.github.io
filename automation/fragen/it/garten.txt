@@ -543,3 +543,177 @@
 = Dai da mangiare agli uccelli, scuoti la neve pesante dai rami e ogni tanto annaffia i vasi al riparo. Ordina i semi, controlla le verdure conservate e progetta le aiuole.
 > Ordinare i semi | y01-15
 # Tipp
+
+2403 Il mio prato è giallo, che faccio?
+~ prato giallo | erba secca | prato bruciato
+= Di solito mancano acqua o concime. Innaffia a lungo una volta a settimana invece di poco ogni giorno e lascia almeno 5 centimetri quando tagli. Concima in primavera e autunno.
+> Concimare il prato | m6
+# Tipp
+
+2404 Cosa aiuta contro il tarassaco nel prato?
+~ tarassaco nel prato | erbacce nel prato | togliere i soffioni
+= Togli tutta la radice con un estirpatore, meglio dopo la pioggia. Se il prato è fitto, le erbacce hanno poco spazio.
+> Togliere il tarassaco | i7
+# Tipp
+
+2405 Cosa aiuta contro l'oidio?
+~ oidio | polvere bianca sulle foglie | mal bianco sui cetrioli
+= Taglia le foglie malate e buttale nell'indifferenziato. Spruzza le altre con una parte di latte e nove di acqua più volte a settimana. Non piantare troppo fitto.
+> Spruzzare le piante contro l'oidio | i3
+# Tipp
+
+2406 Che faccio contro la peronospora dei pomodori?
+~ peronospora dei pomodori | macchie marroni sui pomodori | i pomodori marciscono sulla pianta
+= Togli subito foglie e frutti marroni e buttali nell'indifferenziato. Proteggi i pomodori dalla pioggia, innaffia solo alla base e togli le foglie basse.
+> Controllare i pomodori | i7
+# Tipp
+
+2407 Cosa vuol dire sfemminellare i pomodori?
+~ sfemminellare i pomodori | femminelle dei pomodori | scacchiatura
+= Si staccano i piccoli getti tra fusto e foglia finché sono giovani. Così la pianta mette la forza nei frutti. Per i pomodori a cespuglio e selvatici non serve.
+> Sfemminellare i pomodori | d7
+# Tipp
+
+2408 Quali ortaggi stanno bene vicini nell'orto?
+~ consociazione nell'orto | cosa piantare vicino ai pomodori | ortaggi che vanno d'accordo
+= Bene insieme: carote e cipolle, pomodori e basilico, fragole e aglio. Male: pomodori e patate, fagioli e cipolle.
+> Progettare l'orto | y03-01
+# Tipp
+
+2409 Che cos'è la rotazione nell'orto?
+~ rotazione delle colture | stesso ortaggio nello stesso posto | cosa piantare dopo i pomodori
+= Non piantare ogni anno lo stesso ortaggio nello stesso punto. Prima quelli esigenti come cavolo e pomodoro, l'anno dopo carote o insalata, poi fagioli o piselli.
+> Fare il piano dell'orto | y02-15
+# Tipp
+
+2410 Cosa faccio in giardino a febbraio?
+~ giardino a febbraio | seminare a febbraio | orto a febbraio
+= Semina peperoni e peperoncini in casa, pota gli alberi da frutto nei giorni senza gelo, appendi nidi artificiali e compra i semi.
+> Seminare i peperoni in casa | y02-15
+# Tipp
+
+2411 Cosa faccio in giardino ad aprile?
+~ giardino ad aprile | seminare ad aprile | orto ad aprile
+= Semina ravanelli, carote, spinaci e insalata, pianta le patate e concima il prato. Pomodori e cetrioli fuori solo dove non gela più.
+> Seminare gli ortaggi | y04-05
+# Tipp
+
+2412 Cosa faccio in giardino a maggio?
+~ giardino a maggio | lavori in giardino di maggio | orto a maggio
+= Quando non gela più escono pomodori, cetrioli, zucchine e fiori da balcone, nelle zone fredde da metà maggio. Fagioli e zucca si seminano direttamente.
+> Piantare fuori i pomodori | y05-16
+# Tipp
+
+2413 Cosa posso ancora seminare a giugno e luglio?
+~ seminare a giugno | seminare a luglio | ortaggi da seminare in estate
+= Fagiolini, carote, barbabietole, ravanelli, insalata e bietole vanno ancora bene. A luglio si aggiungono cavolo nero e cavolo cinese.
+> Seminare altri ortaggi | y07-01
+# Tipp
+
+2414 Cosa faccio in giardino ad agosto?
+~ giardino ad agosto | seminare ad agosto | quando piantare le fragole
+= Pianta le fragole, semina valerianella, spinaci e ravanelli e innaffia con regolarità. Taglia i tralci di lampone che hanno già fruttato.
+> Seminare la valerianella | y08-15
+# Tipp
+
+2415 Cosa faccio in giardino a settembre e ottobre?
+~ giardino in autunno | giardino a ottobre | quando piantare i tulipani
+= Pianta bulbi e arbusti, rastrella le foglie dal prato e porta dentro i vasi delicati. Lascia un mucchio di foglie per i ricci.
+> Piantare i bulbi | y10-01
+# Tipp
+
+2416 Cosa faccio in giardino a novembre e dicembre?
+~ giardino a novembre | giardino a dicembre | preparare il giardino all'inverno
+= Chiudi l'acqua fuori, rincalza le rose e avvolgi i vasi. I rami di ciliegio tagliati il 4 dicembre spesso fioriscono a Natale.
+> Tagliare i rami di ciliegio | y12-04
+# Tipp
+
+2417 Che faccio con le foglie in autunno?
+~ foglie secche in giardino | rastrellare le foglie | dove buttare le foglie
+= Toglile dal prato, ma sotto le siepi e sulle aiuole possono restare, proteggono il terreno. Poche vanno nel compost, il resto nel verde.
+> Rastrellare le foglie | i7
+# Tipp
+
+2418 Che cosa non va nel compost?
+~ cosa non mettere nel compost | carne nel compost
+= Niente carne, pesce, cibi cotti, piante malate e lettiera del gatto. Vanno bene scarti di verdura, fondi di caffè, gusci d'uovo, foglie ed erba in strati sottili.
+> -
+# Tipp
+
+2419 Che cos'è la pacciamatura?
+~ pacciamatura | coprire la terra con la paglia | pacciamare contro le erbacce
+= Si copre la terra con erba tagliata, foglie o paglia. Resta umida e crescono meno erbacce. Bastano cinque centimetri, con erba fresca solo due.
+> Pacciamare le aiuole | m3
+# Tipp
+
+2420 Come semino bene?
+~ a che profondità seminare | seminare i semi | semi che vogliono luce
+= Regola: profondo il doppio dello spessore del seme. Quelli che germinano alla luce, come insalata e basilico, vanno solo premuti. Terra umida, non bagnata.
+> Innaffiare la semina | d1
+# Tipp
+
+2421 Perché i miei semi non germogliano?
+~ semi che non germogliano | semi vecchi ancora buoni | prova di germinazione
+= Spesso è troppo freddo, bagnato o secco, oppure i semi sono vecchi. Prova: dieci semi su carta da cucina umida. Se dopo dieci giorni ne germogliano meno di cinque, comprane di nuovi.
+> Guardare la prova dei semi | i10
+# Tipp
+
+2422 Come rinvaso una pianta?
+~ rinvasare una pianta | vaso più grande | quando rinvasare
+= Il vaso nuovo deve essere circa due centimetri più grande e avere un foro. Scuoti la terra vecchia, metti la pianta, premi la terra e innaffia.
+> Rinvasare le piante | y03-15
+# Tipp
+
+2423 Che faccio se ho innaffiato troppo?
+~ pianta con troppa acqua | acqua nel coprivaso | radici marce
+= Svuota l'acqua dal coprivaso e togli la pianta dalla terra bagnata. Taglia le radici molli, metti terra fresca e innaffia solo quando sopra è asciutto.
+> Innaffiare di nuovo la pianta | i7
+# Tipp
+
+2424 Cosa aiuta contro la muffa sul terriccio?
+~ muffa sul terriccio | peluria bianca sulla terra dei vasi | crosta bianca sul vaso
+= Togli lo strato sopra, metti terriccio nuovo e innaffia meno. Le croste bianche dure di solito sono solo calcare dell'acqua di rubinetto.
+> Controllare il terriccio | i14
+# Tipp
+
+2425 Quali piante vanno bene in bagno?
+~ piante per stanza senza finestra | piante che amano l'umidità
+= Felci, spatifillo, pothos e falangio amano l'aria umida. Senza finestra nessuna pianta dura, allora serve una lampada per piante.
+> -
+# Tipp
+
+2426 Quali piante vanno bene su un balcone al sole?
+~ piante da pieno sole | balcone soleggiato | fiori per balcone caldo
+= Gerani, petunie, lavanda, rosmarino, nasturzi e pomodori. Nei giorni caldi innaffia mattina e sera.
+> Piantare sul balcone | y05-16
+# Tipp
+
+2427 Quali piante vanno bene su un balcone all'ombra?
+~ piante da ombra | balcone ombroso | fiori per balcone a nord
+= Fucsie, begonie, impatiens, edera, felci e hosta. Anche erba cipollina, prezzemolo e menta se la cavano con poco sole.
+> Piantare sul balcone | y05-16
+# Tipp
+
+2428 Come faccio crescere un avocado dal nocciolo?
+~ piantare un avocado | nocciolo di avocado in acqua | far germogliare l'avocado
+= Appendi il nocciolo con gli stuzzicadenti per metà in un bicchiere d'acqua, la parte grossa sotto. In quattro-otto settimane escono le radici, poi in terra. In vaso quasi mai fa frutti.
+> Cambiare l'acqua dell'avocado | d7
+# Tipp
+
+2429 Come coltivo crescione o germogli?
+~ coltivare il crescione | germogli in casa | semi sull'ovatta
+= Spargi il crescione fitto su ovatta o carta da cucina umida e bagna ogni giorno. Dopo circa una settimana lo puoi tagliare.
+> Raccogliere il crescione | i7
+# Tipp
+
+2430 Come ricrescono i cipollotti?
+~ cipollotti in acqua | far ricrescere i cipollotti | verdure che ricrescono
+= Metti le estremità bianche con radici in un bicchiere con poca acqua e cambiala ogni due giorni. Dopo una o due settimane raccogli di nuovo.
+> Cambiare l'acqua nel bicchiere | i2
+# Tipp
+
+2431 Come essicco le erbe aromatiche?
+~ essiccare le erbe | appendere le erbe | seccare origano e menta
+= Taglia al mattino, fai mazzetti e appendili a testa in giù in un posto arieggiato e buio. Dopo una o due settimane scricchiolano, poi mettile in un barattolo.
+> Mettere le erbe secche nel barattolo | i14
+# Tipp

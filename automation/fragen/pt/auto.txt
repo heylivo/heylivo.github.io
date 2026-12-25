@@ -195,3 +195,273 @@
 = Quatro piscas, colete, sinalize e chame a polícia, na Alemanha pelo 110. Não toque no animal nem o leve. Peça um comprovativo para o seguro.
 > Participar o acidente ao seguro | i1
 # Tipp
+
+2459 Quando tem o meu carro de ir à revisão?
+~ revisão do carro | manutenção do carro | de quanto em quanto tempo a revisão
+= Quase sempre uma vez por ano ou a cada 15 000 a 30 000 quilómetros. O livro de manutenção ou o visor do carro diz ao certo.
+> Revisão do carro | m12
+# Tipp
+
+2460 Quando se muda o óleo?
+~ mudança de óleo | de quanto em quanto tempo mudar o óleo do motor | óleo do carro velho
+= Conforme o carro, a cada 15 000 a 30 000 quilómetros ou uma vez por ano; com óleo de longa duração, de dois em dois anos. Vale o que diz o livro de manutenção.
+> Mudança de óleo | m12
+# Tipp
+
+2461 Que óleo precisa o meu carro?
+~ que óleo de motor | o que significa 5W-30 | óleo certo para o carro
+= Veja no manual: está lá a norma exata do fabricante. Essa norma tem de estar na embalagem; só 5W-30 não chega.
+> Comprar óleo de motor | i7
+# Tipp
+
+2462 Como acrescento líquido de refrigeração?
+~ líquido de refrigeração | água do radiador baixa | encher o radiador
+= Só com o motor frio, senão queima-se. Encha entre o mínimo e o máximo com o líquido indicado no manual. Se faltar muitas vezes, vá à oficina.
+> Ver o líquido de refrigeração | m3
+# Tipp
+
+2463 Porque chiam os meus travões?
+~ travões a chiar | barulho ao travar | travões a raspar
+= Depois da chuva é muitas vezes só ferrugem leve, que sai com umas travagens. Se continuar a chiar ou a raspar, as pastilhas podem estar gastas: vá em breve à oficina.
+> Ver os travões | i7
+# Tipp
+
+2464 Porque puxa o carro para um lado?
+~ o carro puxa para a direita | o volante treme | alinhamento da direção
+= Veja primeiro a pressão dos pneus. Se estiver certa, muitas vezes é o alinhamento, por exemplo depois de um passeio. Se o volante treme, é preciso equilibrar as rodas.
+> Ver o alinhamento | i7
+# Tipp
+
+2465 O que significa a luz amarela do motor?
+~ luz do motor acesa | símbolo laranja do motor | luz do motor a piscar
+= Algo não está bem no motor ou no escape. Se ficar acesa, conduza com cuidado e vá em breve à oficina. Se piscar, levante o pé, de preferência pare e peça ajuda.
+> Ligar para a oficina | i1
+# Tipp
+
+2466 O que faço se rebocaram o meu carro?
+~ o meu carro foi rebocado | carro no parque da polícia | o carro não está onde estacionei
+= Ligue para a polícia local, não para o número de emergência. Dizem-lhe onde está o carro ou se pode ter sido roubado. Guarde todos os recibos.
+> Buscar o carro | i1
+# Tipp
+
+2467 O que faço se me roubaram o carro?
+~ carro roubado | participar o roubo do carro | o meu carro desapareceu
+= Ligue logo para a polícia e apresente queixa. Depois avise o seguro e peça o cancelamento da matrícula, se for preciso.
+> Ligar ao seguro por causa do roubo | i0
+# Tipp
+
+2468 O que faço se perdi a chave do carro?
+~ chave do carro perdida | segunda via da chave do carro | o comando do carro não funciona
+= Use a de reserva e avise o seguro. O concessionário faz uma nova com os documentos do carro e o seu cartão de cidadão. Muitas vezes é só a pilha do comando.
+> Encomendar chave do carro | i1
+# Tipp
+
+2469 Como tiro um risco da pintura do carro?
+~ risco no carro | riscos na pintura | caneta de retoque
+= Riscos leves saem com polish. Se sentir a borda com a unha, é mais fundo: caneta de retoque ou oficina. Não deixe a chapa à vista, enferruja.
+> Comprar caneta de retoque | i7
+# Tipp
+
+2470 Como limpo o carro por dentro?
+~ limpar o carro por dentro | nódoas nos bancos do carro | aspirar o carro
+= Tire o lixo, sacuda os tapetes e vá de cima para baixo: primeiro o pano, depois o aspirador. Nódoas com limpa-estofos, a toques, e deixe secar com o carro aberto.
+> Limpar o carro por dentro | m1
+# Tipp
+
+2471 Como tiro cocó de pássaro e insetos do carro?
+~ cocó de pássaro no carro | insetos no para-brisas | dejetos de pombo na pintura
+= Depressa, porque ataca a pintura. Ponha um pano molhado uns minutos e depois retire com cuidado, sem esfregar.
+> Lavar o carro | i1
+# Tipp
+
+2472 O que significam os números do pneu?
+~ medida dos pneus | idade dos pneus
+= 205/55 R16 quer dizer: 205 milímetros de largura, altura de 55 por cento da largura, jante de 16 polegadas. Os quatro algarismos DOT mostram a idade: 2324 é a semana 23 de 2024.
+> Ver os pneus | m6
+# Wikipedia | https://de.wikipedia.org/wiki/DOT-Nummer
+
+2473 Como guardo bem os pneus?
+~ guardar pneus | pneus de inverno na garagem | pneus empilhados ou em pé
+= Em sítio fresco, seco e escuro. Com jante, empilhados ou pendurados; sem jante, em pé e rodados de vez em quando. Marque antes onde estava cada um.
+> Guardar os pneus | y04-15
+# Tipp
+
+2474 Como mudo uma roda sozinho?
+~ mudar uma roda | pôr o pneu sobresselente
+= Chão firme e plano, travão de mão, alivie um pouco os parafusos e só depois levante. Aperte em cruz com chave dinamométrica e volte a apertar ao fim de uns 50 quilómetros.
+> Reapertar os parafusos da roda | i3
+# Tipp
+
+2476 Quanto é o imposto do carro?
+~ IUC | imposto único de circulação | selo do carro
+= Em Portugal chama-se IUC e depende da cilindrada, do CO2 e do ano da matrícula. O valor certo vê-se no Portal das Finanças.
+> Ver o IUC | m12
+# Tipp
+
+2478 Como converto cavalos em quilowatts?
+~ cavalos em kW | kW em cavalos | quantos cavalos são 100 kW
+= Quilowatts vezes 1,36 dá cavalos, cavalos vezes 0,735 dá quilowatts. Assim, 100 kW são 136 cavalos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pferdestärke
+
+2479 Como calculo o consumo do carro?
+~ consumo de combustível | litros aos 100 quilómetros | quanto gasta o meu carro
+= Ateste, aponte os quilómetros e ateste outra vez. Litros a dividir por quilómetros vezes 100. Exemplo: 42 litros em 600 quilómetros são 7 litros aos 100.
+> -
+# Tipp
+
+2480 Quando é mais barato abastecer?
+~ gasolina barata | melhor altura para abastecer | poupar no combustível
+= Compare os preços numa aplicação e evite as bombas da autoestrada. Em Portugal os preços mudam quase sempre à segunda-feira: se vão subir, abasteça antes.
+> Comparar preços e abastecer | i1
+# Tipp
+
+2481 O que faço com uma pedrada no para-brisas?
+~ pedrada no para-brisas | vidro do carro rachado | estalo no para-brisas
+= Tape com fita transparente e vá em breve à oficina. Danos pequenos reparam-se, e o seguro com vidros costuma pagar. À frente do condutor, o vidro tem quase sempre de ser trocado.
+> Reparar o para-brisas | i2
+# Tipp
+
+2482 O que faço contra ratos e fuinhas no carro?
+~ rato no motor do carro | fuinha roeu os cabos | animal roeu os fios do carro
+= Mande lavar bem o motor, porque o cheiro atrai outros. Uma rede debaixo do motor ou um aparelho de ultrassons pode ajudar. Comunique os danos ao seguro.
+> Ver se há fios roídos no motor | m1
+# Tipp
+
+2483 Qual a diferença entre seguro contra terceiros e danos próprios?
+~ seguro contra terceiros | danos próprios | vale a pena todos os riscos
+= Contra terceiros é obrigatório e paga os danos aos outros. Danos próprios cobre também o seu carro, por exemplo roubo, vidros ou acidentes por sua culpa. Compensa sobretudo em carros novos.
+> Ver o seguro do carro | y10-15
+# Tipp
+
+2486 Como passo no exame de código?
+~ exame de código | estudar o código da estrada | dicas para o código
+= Treine 30 minutos por dia com a aplicação, repita as perguntas erradas e só marque quando fizer vários testes sem erros.
+> Estudar para o código | d1
+# Tipp
+
+2487 Como passo no exame de condução?
+~ exame de condução | nervos antes do exame de condução | dicas para o exame prático
+= Conduza com calma, olhe bem por cima do ombro e pergunte se não percebeu. Um pequeno erro ainda não é chumbar.
+> Preparar o exame de condução | i7
+# Tipp
+
+2488 Como faço o ponto de embraiagem numa subida?
+~ arrancar numa subida | o carro descai para trás | ponto de embraiagem
+= Travão de mão, primeira, um pouco de gás e solte a embraiagem até ao ponto. Quando o carro puxar, solte o travão de mão.
+> -
+# Tipp
+
+2491 O que faço em aquaplanagem?
+~ aquaplanagem | o carro desliza na água | carro a flutuar na chuva
+= Pé fora do acelerador, carregue na embraiagem ou ponha N na automática, volante direito e não trave a fundo até os pneus agarrarem. Com chuva forte, vá mais devagar.
+> -
+# Tipp
+
+2492 Estou com sono a conduzir, o que faço?
+~ sono ao volante | adormecer a conduzir | ficar acordado no carro
+= Pare no próximo parque e durma 15 a 20 minutos. Janela aberta e música alta não ajudam a sério. Preveja uma pausa de duas em duas horas.
+> Fazer uma pausa | i0
+# Tipp
+
+2493 Quanto demora a carregar um carro elétrico?
+~ carregar um carro elétrico | tempo de carregamento | posto rápido
+= Num posto rápido, quase sempre 20 a 40 minutos até 80 por cento, em casa com wallbox algumas horas, numa tomada normal muitas vezes mais de uma noite.
+> -
+# Tipp
+
+2494 Como poupo no estacionamento?
+~ estacionar barato | parque dissuasor | estacionar no centro é caro
+= Procure numa aplicação de mapas um parque dissuasor fora do centro e siga de transportes. Os parques costumam ser mais caros perto do centro.
+> -
+# Tipp
+
+2495 Como me lembro de onde estacionei?
+~ onde estacionei | não encontro o meu carro | guardar o lugar de estacionamento
+= Tire uma foto ao piso ou à placa da rua. No Google Maps pode tocar na sua localização e guardar o estacionamento.
+> Acaba o talão do estacionamento | i0
+# Tipp
+
+3376 O que faço se o motor aquecer demais?
+~ motor sobreaquecido | temperatura do motor no vermelho | vapor a sair do capô
+= Ponha o aquecimento no máximo, pare em segurança e desligue o motor. Nunca abra a tampa quente, sai em jato. Encha depois de arrefecer ou chame a assistência em viagem.
+> Ligar para a oficina | i0
+# Tipp
+
+3380 Preciso de vinheta para a Áustria?
+~ vinheta Áustria | portagem na Áustria | autoestrada austríaca
+= Sim, para autoestradas e vias rápidas: um dia, dez dias, dois meses ou um ano. Já só existe a digital. Alguns túneis e passos como o Brenner pagam-se à parte.
+> Comprar a vinheta | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/
+
+3381 Preciso de vinheta para a Suíça?
+~ vinheta Suíça | portagem na Suíça | autoestrada suíça
+= Sim, para a autoestrada. Só há a anual por 40 francos, em autocolante ou digital. Vale de 1 de dezembro do ano anterior a 31 de janeiro do ano seguinte.
+> Comprar a vinheta | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/schweiz/
+
+3757 O que significa a luz vermelha do óleo?
+~ luz vermelha do óleo | símbolo da almotolia aceso | pressão do óleo baixa
+= Pare logo em segurança e desligue o motor, a pressão do óleo está baixa. Veja o nível ao fim de cinco minutos. Se depois de encher a luz não apagar, chame a assistência.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öldruckkontrollleuchte
+
+3758 Como reboco um carro?
+~ rebocar um carro | corda de reboque | puxar um carro avariado
+= Ignição ligada para o volante rodar, quatro piscas nos dois, arranque devagar e mantenha a corda esticada. Na autoestrada não é permitido: chame o reboque.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__15a.html
+
+3760 O que faço se avisarem de um carro em contramão?
+~ carro em contramão | contramão na autoestrada | alguém conduz no sentido errado
+= Abrande, vá bem pela direita, não ultrapasse e guarde distância. Saia na próxima área até passar o aviso. Se vir um, ligue 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Falschfahrer
+
+3761 Como tiro resina do carro?
+~ resina no carro | resina de pinheiro na pintura | manchas pegajosas das árvores
+= Amoleça-a com um pano morno e húmido e esfregue de leve, nunca raspe. Se ficar algo, ajuda um tira-resinas. Depois lave e encere a pintura.
+> Lavar o carro | i1
+# Tipp
+
+3762 Como tiro o cheiro a tabaco do carro?
+~ o carro cheira a tabaco | mau cheiro no carro | cheiro a fumo no carro
+= Esvazie o cinzeiro, aspire tudo, passe um pano húmido nos vidros e no teto e mude o filtro do habitáculo. Deixe de noite uma taça com café moído ou bicarbonato.
+> Arejar o carro | d1
+# Tipp
+
+3763 O que significa fumo do escape?
+~ fumo branco do escape | fumo azul do carro | fumo preto do escape
+= Um pouco de vapor branco com frio é normal. Azul quer dizer quase sempre óleo a queimar, preto combustível a mais. Muito fumo branco a quente pode ser a junta: oficina.
+> Ligar para a oficina | i1
+# Tipp
+
+3764 Quando se muda a correia de distribuição?
+~ correia de distribuição | mudar a correia | intervalo da distribuição
+= Depende do carro, por quilómetros ou por anos. O valor certo está no livro de manutenção. Se partir, muitas vezes estraga o motor todo.
+> Ver a correia de distribuição | m12
+# Wikipedia | https://de.wikipedia.org/wiki/Zahnriemen
+
+3765 O que é um carro híbrido?
+~ carro híbrido | híbrido plug-in | vale a pena um híbrido
+= Um carro com motor de combustão e motor elétrico. O plug-in também carrega na tomada e faz trajetos curtos em elétrico. Só compensa se carregar mesmo muitas vezes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hybridelektrokraftfahrzeug
+
+3766 O que é uma wallbox?
+~ wallbox | carregador do carro em casa | carregar o elétrico na garagem
+= Um posto de carregamento para o carro elétrico na sua parede, muito mais rápido e seguro do que uma tomada normal. Só um eletricista o deve instalar.
+> Ligar ao eletricista | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Wallbox
+
+3770 Como preparo a bicicleta para o inverno?
+~ guardar a bicicleta no inverno | cuidar da bicicleta com frio
+= Limpe-a, ponha óleo na corrente, veja luzes e travões e ande com um pouco menos de ar. Se ficar guardada: em seco, com ar e a bateria dentro de casa.
+> Preparar a bicicleta para o inverno | y11-01
+# Tipp
+
+3771 Como afino os travões da bicicleta?
+~ afinar travões da bicicleta | a bicicleta trava mal | manete do travão folgada
+= Desaperte o parafusinho da manete e o travão agarra mais cedo. Se os calços estiverem quase lisos, troque-os. Na dúvida, leve à oficina.
+> Ver os travões da bicicleta | m3
+# Tipp

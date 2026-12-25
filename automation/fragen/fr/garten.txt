@@ -543,3 +543,177 @@
 = Nourrir les oiseaux, secouer la neige lourde des branches et arroser parfois les pots à l’abri. Commandez des graines, contrôlez les légumes stockés et prévoyez les plates-bandes.
 > Commander des graines | y01-15
 # Tipp
+
+2403 Ma pelouse est jaune, que faire ?
+~ pelouse jaune | gazon sec | herbe brûlée
+= Il manque souvent de l'eau ou de l'engrais. Arrosez longtemps une fois par semaine plutôt qu'un peu chaque jour et laissez au moins 5 centimètres à la tonte. Engrais au printemps et à l'automne.
+> Mettre de l'engrais sur la pelouse | m6
+# Tipp
+
+2404 Que faire contre les pissenlits dans la pelouse ?
+~ pissenlits dans la pelouse | mauvaises herbes dans le gazon | arracher les pissenlits
+= Sortez toute la racine avec un arrache-pissenlit, de préférence après la pluie. Dans une pelouse dense, les mauvaises herbes ont peu de place.
+> Arracher les pissenlits | i7
+# Tipp
+
+2405 Que faire contre l'oïdium ?
+~ oïdium | poudre blanche sur les feuilles | blanc du concombre
+= Coupez les feuilles touchées et mettez-les à la poubelle. Pulvérisez les autres avec une part de lait et neuf d'eau, plusieurs fois par semaine. Ne plantez pas trop serré.
+> Traiter les plantes contre l'oïdium | i3
+# Tipp
+
+2406 Que faire contre le mildiou des tomates ?
+~ mildiou des tomates | taches brunes sur les tomates | tomates qui pourrissent sur pied
+= Enlevez tout de suite feuilles et fruits bruns et jetez-les à la poubelle. Protégez les tomates de la pluie, arrosez au pied et ôtez les feuilles du bas.
+> Vérifier les tomates | i7
+# Tipp
+
+2407 Que veut dire tailler les gourmands des tomates ?
+~ gourmands des tomates | pincer les tomates | tailler les tomates
+= On casse les petites pousses entre tige et feuille tant qu'elles sont jeunes. La plante met alors sa force dans les fruits. Inutile pour les tomates buissonnantes et sauvages.
+> Enlever les gourmands | d7
+# Tipp
+
+2408 Quels légumes vont bien ensemble au potager ?
+~ bons voisins au potager | que planter à côté des tomates | association de légumes
+= Bien ensemble : carottes et oignons, tomates et basilic, fraises et ail. Mal : tomates et pommes de terre, haricots et oignons.
+> Prévoir le potager | y03-01
+# Tipp
+
+2409 Qu'est-ce que la rotation des cultures ?
+~ rotation des cultures | même légume au même endroit | que planter après les tomates
+= Ne plantez pas le même légume au même endroit chaque année. D'abord les gourmands comme chou et tomate, l'année suivante carotte ou salade, puis haricots ou pois.
+> Faire le plan du potager | y02-15
+# Tipp
+
+2410 Que faire au jardin en février ?
+~ jardin en février | semer en février | potager en février
+= Semez poivrons et piments à l'intérieur, taillez les fruitiers les jours sans gel, accrochez des nichoirs et achetez des graines.
+> Semer les poivrons à l'intérieur | y02-15
+# Tipp
+
+2411 Que faire au jardin en avril ?
+~ jardin en avril | semer en avril | potager en avril
+= Semez radis, carottes, épinards et salades, plantez les pommes de terre et nourrissez la pelouse. Tomates et concombres restent à l'abri tant qu'il peut geler.
+> Semer des légumes | y04-05
+# Tipp
+
+2412 Que faire au jardin en mai ?
+~ jardin en mai
+= Après les saints de glace, mi-mai, tomates, concombres, courgettes et fleurs de balcon peuvent sortir. Haricots et courges se sèment maintenant en pleine terre.
+> Planter les tomates dehors | y05-16
+# Tipp
+
+2413 Que semer encore en juin et juillet ?
+~ semer en juin | semer en juillet | légumes à semer en été
+= Haricots nains, carottes, betteraves, radis, salades et blettes vont encore bien. En juillet s'ajoutent le chou kale et le chou chinois.
+> Semer encore des légumes | y07-01
+# Tipp
+
+2414 Que faire au jardin en août ?
+~ jardin en août | semer en août | quand planter les fraisiers
+= Plantez des fraisiers, semez mâche, épinards et radis et arrosez régulièrement. Coupez les cannes de framboisier qui ont donné.
+> Semer la mâche | y08-15
+# Tipp
+
+2415 Que faire au jardin en septembre et octobre ?
+~ jardin en automne | jardin en octobre | quand planter les tulipes
+= Plantez bulbes et arbustes, ratissez les feuilles de la pelouse et rentrez les pots fragiles. Laissez un tas de feuilles pour les hérissons.
+> Planter les bulbes | y10-01
+# Tipp
+
+2416 Que faire au jardin en novembre et décembre ?
+~ jardin en novembre | jardin en décembre | préparer le jardin pour l'hiver
+= Coupez l'eau dehors, buttez les rosiers et emballez les pots. Des rameaux de cerisier coupés le 4 décembre fleurissent souvent à Noël.
+> Couper des rameaux de cerisier | y12-04
+# Tipp
+
+2417 Que faire des feuilles mortes ?
+~ feuilles mortes | ratisser les feuilles | où mettre les feuilles d'automne
+= Ratissez-les de la pelouse, mais laissez-les sous les haies et sur les massifs, elles protègent le sol. Une petite partie va au compost, le reste aux déchets verts.
+> Ratisser les feuilles | i7
+# Tipp
+
+2418 Que ne faut-il pas mettre au compost ?
+~ interdit au compost | viande au compost
+= Ni viande, ni poisson, ni plats cuits, ni plantes malades, ni litière de chat. Bons : restes de légumes, marc de café, coquilles d'œuf, feuilles et tontes en couches fines.
+> -
+# Tipp
+
+2419 Qu'est-ce que le paillage ?
+~ paillage | couvrir la terre de tontes | pailler contre les mauvaises herbes
+= On couvre la terre de tontes, de feuilles ou de paille. Elle reste humide et les mauvaises herbes poussent moins. Cinq centimètres suffisent, deux pour l'herbe fraîche.
+> Pailler les massifs | m3
+# Tipp
+
+2420 Comment bien semer des graines ?
+~ à quelle profondeur semer | semer des graines | graines qui ont besoin de lumière
+= Règle simple : deux fois plus profond que l'épaisseur de la graine. Laitue et basilic, qui germent à la lumière, juste tassés. Terre humide, pas trempée.
+> Arroser les semis | d1
+# Tipp
+
+2421 Pourquoi mes graines ne germent-elles pas ?
+~ graines qui ne germent pas | vieilles graines encore bonnes | test de germination
+= Souvent il fait trop froid, trop humide, trop sec ou la graine est vieille. Test : dix graines sur du papier absorbant humide. Si moins de cinq germent en dix jours, rachetez-en.
+> Regarder le test de germination | i10
+# Tipp
+
+2422 Comment rempoter une plante ?
+~ pot plus grand | quand rempoter
+= Le nouveau pot doit être environ deux centimètres plus grand et percé. Secouez la vieille terre, installez la plante, tassez et arrosez.
+> Rempoter les plantes | y03-15
+# Tipp
+
+2423 Que faire si j'ai trop arrosé ?
+~ plante trop arrosée | plante qui baigne dans l'eau | racines pourries
+= Videz l'eau du cache-pot et sortez la plante de la terre mouillée. Coupez les racines molles, mettez de la terre fraîche et n'arrosez que lorsque le dessus est sec.
+> Arroser de nouveau la plante | i7
+# Tipp
+
+2424 Que faire contre la moisissure sur le terreau ?
+~ moisissure sur le terreau | duvet blanc sur la terre du pot | croûte blanche sur le pot
+= Enlevez la couche du dessus, ajoutez du terreau neuf et arrosez moins souvent. Les croûtes blanches dures sont en général du calcaire de l'eau du robinet.
+> Vérifier le terreau | i14
+# Tipp
+
+2425 Quelles plantes pour la salle de bains ?
+~ plantes pour salle de bains | plantes pour pièce sans fenêtre | plantes qui aiment l'humidité
+= Fougères, spathiphyllum, pothos et chlorophytum aiment l'air humide. Sans aucune fenêtre, aucune plante ne tient, sauf avec une lampe pour plantes.
+> -
+# Tipp
+
+2426 Quelles plantes pour un balcon plein sud ?
+~ plantes plein soleil | balcon ensoleillé | fleurs pour balcon chaud
+= Géraniums, pétunias, lavande, romarin, capucines et tomates. Les jours chauds, arrosez matin et soir.
+> Fleurir le balcon | y05-16
+# Tipp
+
+2427 Quelles plantes pour un balcon à l'ombre ?
+~ plantes d'ombre | balcon ombragé | fleurs pour balcon au nord
+= Fuchsias, bégonias, impatiens, lierre, fougères et hostas. Ciboulette, persil et menthe se contentent aussi de peu de soleil.
+> Fleurir le balcon | y05-16
+# Tipp
+
+2428 Comment faire pousser un avocat avec le noyau ?
+~ planter un avocat | noyau d'avocat dans l'eau | faire germer un avocat
+= Suspendez le noyau à moitié dans un verre d'eau avec des cure-dents, côté épais en bas. Les racines viennent en quatre à huit semaines, puis mettez en terre. Il donne rarement des fruits chez nous.
+> Changer l'eau de l'avocat | d7
+# Tipp
+
+2429 Comment faire pousser du cresson ou des germes ?
+~ faire pousser du cresson | graines germées maison | cresson sur coton
+= Semez le cresson serré sur du coton ou du papier absorbant humide et mouillez chaque jour. Après une semaine environ, vous pouvez le couper.
+> Récolter le cresson | i7
+# Tipp
+
+2430 Comment faire repousser des oignons verts ?
+~ oignons verts dans l'eau | faire repousser les cébettes | légumes qui repoussent
+= Mettez les bouts blancs avec racines dans un verre avec un peu d'eau et changez-la tous les deux jours. En une à deux semaines, vous récoltez à nouveau.
+> Changer l'eau du verre | i2
+# Tipp
+
+2431 Comment sécher des herbes ?
+~ sécher des herbes aromatiques | suspendre des herbes | sécher la menthe et le thym
+= Coupez-les le matin, faites de petits bouquets et suspendez-les tête en bas dans un lieu aéré et sombre. En une à deux semaines, elles craquent : mettez-les en bocal.
+> Mettre les herbes sèches en bocal | i14
+# Tipp

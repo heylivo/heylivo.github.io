@@ -195,3 +195,267 @@
 = Feux de détresse, gilet et triangle, puis appelez la police, le 110 en Allemagne. Ne touchez pas l’animal et ne l’emportez pas. Demandez une attestation pour l’assurance.
 > Déclarer l’accident avec un animal à l’assurance | i1
 # Tipp
+
+2459 Quand faut-il faire réviser ma voiture ?
+~ révision de la voiture | entretien de la voiture | tous les combien la révision
+= Le plus souvent une fois par an ou tous les 15 000 à 30 000 kilomètres. Le carnet d'entretien ou l'affichage de la voiture le dit exactement.
+> Révision de la voiture | m12
+# Tipp
+
+2460 Quand faire la vidange ?
+~ vidange | tous les combien changer l'huile | huile moteur à changer
+= Selon la voiture tous les 15 000 à 30 000 kilomètres ou une fois par an, avec une huile longue durée tous les deux ans. C'est le carnet d'entretien qui compte.
+> Vidange | m12
+# Tipp
+
+2461 Quelle huile faut-il pour ma voiture ?
+~ quelle huile moteur | que veut dire 5W-30 | bonne huile pour ma voiture
+= Regardez la notice, la norme exacte du constructeur y figure. Cette norme doit être sur le bidon, 5W-30 seul ne suffit pas.
+> Acheter de l'huile moteur | i7
+# Tipp
+
+2462 Comment remettre du liquide de refroidissement ?
+~ liquide de refroidissement | niveau du radiateur trop bas | remplir le radiateur
+= Seulement moteur froid, sinon vous vous brûlez. Remplissez entre min et max avec le liquide indiqué dans la notice. S'il en manque souvent, allez au garage.
+> Vérifier le liquide de refroidissement | m3
+# Tipp
+
+2463 Pourquoi mes freins grincent-ils ?
+~ freins qui grincent | bruit au freinage | freins qui frottent
+= Après la pluie, ce n'est souvent qu'un peu de rouille qui part en freinant. Si cela continue de grincer ou de frotter, les plaquettes sont peut-être usées : allez vite au garage.
+> Faire contrôler les freins | i7
+# Tipp
+
+2464 Pourquoi ma voiture tire-t-elle d'un côté ?
+~ la voiture tire à droite | le volant tremble | parallélisme
+= Vérifiez d'abord la pression des pneus. Si elle est bonne, le parallélisme est souvent déréglé, par exemple après un trottoir. Si le volant tremble, il faut équilibrer les roues.
+> Faire contrôler le parallélisme | i7
+# Tipp
+
+2465 Que veut dire le voyant moteur jaune ?
+~ voyant moteur allumé | symbole moteur orange | voyant moteur qui clignote
+= Quelque chose ne va pas au moteur ou à l'échappement. S'il reste allumé, roulez doucement et allez vite au garage. S'il clignote, levez le pied, arrêtez-vous de préférence et appelez de l'aide.
+> Appeler le garage | i1
+# Tipp
+
+2466 Que faire si ma voiture est à la fourrière ?
+~ voiture à la fourrière | voiture enlevée | ma voiture n'est plus à sa place
+= Appelez la police locale, pas le numéro d'urgence. Elle vous dit où est la voiture ou si elle a pu être volée. Gardez tous les reçus.
+> Récupérer la voiture | i1
+# Tipp
+
+2467 Que faire si on m'a volé ma voiture ?
+~ voiture volée | déclarer un vol de voiture | ma voiture a disparu
+= Appelez tout de suite la police et portez plainte. Prévenez ensuite l'assurance, en France dans les deux jours ouvrés.
+> Appeler l'assurance pour le vol de la voiture | i0
+# Tipp
+
+2468 Que faire si j'ai perdu ma clé de voiture ?
+~ clé de voiture perdue | refaire une clé de voiture | la clé de voiture ne marche plus
+= Prenez le double et prévenez l'assurance. Le concessionnaire en refait une avec la carte grise et votre pièce d'identité. Souvent, c'est juste la pile de la clé qui est vide.
+> Commander un double de clé | i1
+# Tipp
+
+2469 Comment enlever une rayure sur la voiture ?
+~ rayure sur la carrosserie | effacer une rayure de voiture | stylo de retouche
+= Les rayures légères partent avec un polish. Si vous sentez le bord avec l'ongle, elle est plus profonde : stylo de retouche ou garage. Ne laissez pas la tôle à nu, elle rouille.
+> Acheter un stylo de retouche | i7
+# Tipp
+
+2470 Comment nettoyer l'intérieur de la voiture ?
+~ nettoyer l'intérieur de la voiture | taches sur les sièges | aspirer la voiture
+= Sortez les déchets, battez les tapis et allez de haut en bas : d'abord essuyer, puis aspirer. Tamponnez les taches avec un nettoyant textile et laissez sécher portes ouvertes.
+> Nettoyer l'intérieur de la voiture | m1
+# Tipp
+
+2471 Comment enlever fientes et insectes de la voiture ?
+~ fiente d'oiseau sur la voiture | insectes sur le pare-brise | crotte de pigeon sur la peinture
+= Vite, car les fientes attaquent la peinture. Posez un chiffon mouillé quelques minutes, puis retirez doucement sans frotter.
+> Laver la voiture | i1
+# Tipp
+
+2472 Que veulent dire les chiffres sur un pneu ?
+~ taille des pneus
+= 205/55 R16 signifie : 205 millimètres de large, hauteur 55 pour cent de la largeur, jante de 16 pouces. Les quatre chiffres DOT donnent l'âge : 2324 est la semaine 23 de 2024.
+> Vérifier les pneus | m6
+# Wikipedia | https://de.wikipedia.org/wiki/DOT-Nummer
+
+2473 Comment bien ranger des pneus ?
+~ ranger des pneus | stocker les pneus d'hiver | pneus empilés ou debout
+= Au frais, au sec et dans le noir. Avec jante, empilés ou suspendus ; sans jante, debout et tournés de temps en temps. Marquez avant la place de chaque pneu.
+> Ranger les pneus | y04-15
+# Tipp
+
+2474 Comment changer une roue soi-même ?
+~ mettre la roue de secours | pneu crevé
+= Sol dur et plat, frein à main, desserrez un peu les écrous, puis seulement levez. Serrez en croix avec une clé dynamométrique et resserrez après environ 50 kilomètres.
+> Resserrer les écrous de roue | i3
+# Tipp
+
+2476 Y a-t-il une taxe sur les voitures ?
+~ taxe sur la voiture | malus écologique | vignette auto en France
+= En France, pas de taxe annuelle pour les particuliers, mais un malus à la première immatriculation selon le CO2 et le poids. D'autres pays ont une taxe annuelle. Le simulateur officiel est sur service-public.
+> Vérifier la taxe de la voiture | m12
+# Tipp
+
+2478 Comment convertir des chevaux en kilowatts ?
+~ chevaux en kW | kW en chevaux | combien de chevaux font 100 kW
+= Kilowatts fois 1,36 donne les chevaux, chevaux fois 0,735 donne les kilowatts. Donc 100 kW font 136 chevaux.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pferdestärke
+
+2479 Comment calculer la consommation de la voiture ?
+~ consommation d'essence | litres aux 100 kilomètres | combien consomme ma voiture
+= Faites le plein, notez les kilomètres, refaites le plein. Litres divisés par kilomètres fois 100. Exemple : 42 litres pour 600 kilomètres font 7 litres aux 100.
+> -
+# Tipp
+
+2480 Quand l'essence est-elle la moins chère ?
+~ essence pas chère | meilleur moment pour faire le plein | économiser sur le carburant
+= Comparez les prix avec une appli de carburant et évitez les stations d'autoroute. Dans certains pays, les prix changent dans la journée et baissent le soir.
+> Comparer les prix et faire le plein | i1
+# Tipp
+
+2481 Que faire avec un impact sur le pare-brise ?
+~ impact sur le pare-brise | fissure du pare-brise | caillou dans le pare-brise
+= Couvrez-le de ruban adhésif transparent et allez vite au garage. Un petit impact se répare et l'assurance bris de glace paie souvent. Devant le conducteur, il faut en général changer le pare-brise.
+> Faire réparer l'impact | i2
+# Tipp
+
+2482 Que faire contre les fouines dans la voiture ?
+~ fouine dans le moteur | câbles de voiture rongés | souris dans la voiture
+= Faites bien laver le compartiment moteur, car l'odeur en attire d'autres. Un grillage sous le moteur ou un appareil à ultrasons peut aider. Signalez les dégâts à l'assurance.
+> Vérifier le compartiment moteur | m1
+# Tipp
+
+2483 Quelle différence entre au tiers et tous risques ?
+~ assurance au tiers ou tous risques | tous risques vaut-il le coup | tiers étendu
+= Le tiers est obligatoire et paie les dégâts causés aux autres. Le tiers étendu ajoute vol, bris de glace et incendie, tous risques couvre aussi vos propres fautes. Surtout utile pour une voiture neuve.
+> Vérifier l'assurance auto | y10-15
+# Tipp
+
+2486 Comment réussir le code de la route ?
+~ examen du code | réviser le code | astuces pour le code de la route
+= Entraînez-vous 30 minutes par jour avec l'appli, refaites les questions fausses et inscrivez-vous quand plusieurs examens blancs sont sans faute.
+> Réviser le code | d1
+# Tipp
+
+2487 Comment réussir l'examen de conduite ?
+~ examen de conduite | stress avant le permis | astuces pour l'épreuve pratique
+= Roulez calmement, tournez bien la tête pour l'angle mort et faites répéter si vous n'avez pas compris. Une petite erreur ne veut pas dire échouer.
+> Préparer l'examen de conduite | i7
+# Tipp
+
+2488 Comment démarrer en côte ?
+~ démarrage en côte | la voiture recule en côte | partir en montée
+= Frein à main, première, un peu de gaz et remontez l'embrayage jusqu'au point de patinage. Quand la voiture tire, desserrez le frein à main.
+> -
+# Tipp
+
+2491 Que faire en cas d'aquaplaning ?
+~ aquaplaning | voiture qui glisse sur l'eau | aquaplanage
+= Levez le pied, débrayez ou mettez N avec une automatique, gardez le volant droit et ne freinez pas fort avant que les pneus accrochent. Par forte pluie, roulez moins vite.
+> -
+# Tipp
+
+2492 Je suis fatigué au volant, que faire ?
+~ fatigue au volant | micro-sommeil en conduisant | rester éveillé en voiture
+= Arrêtez-vous au prochain parking et dormez 15 à 20 minutes. Fenêtre ouverte et musique forte n'aident pas vraiment. Prévoyez une pause toutes les deux heures.
+> Faire une pause | i0
+# Tipp
+
+2493 Combien de temps pour charger une voiture électrique ?
+~ charger une voiture électrique | temps de charge | borne rapide
+= Sur une borne rapide souvent 20 à 40 minutes jusqu'à 80 pour cent, sur une borne à la maison quelques heures, sur une prise normale souvent plus d'une nuit.
+> -
+# Tipp
+
+2494 Comment économiser sur le parking ?
+~ se garer pas cher | parking relais | le parking en ville est cher
+= Cherchez dans une appli de cartes un parking relais en bordure de ville et continuez en transport. Les parkings sont souvent plus chers près du centre.
+> -
+# Tipp
+
+2495 Comment me rappeler où je suis garé ?
+~ où ai-je garé la voiture | je ne retrouve plus ma voiture | enregistrer ma place de parking
+= Prenez en photo l'étage ou la plaque de rue. Dans Google Maps, touchez votre position et enregistrez la place de parking.
+> Fin du ticket de parking | i0
+# Tipp
+
+3376 Que faire si le moteur chauffe trop ?
+~ moteur qui chauffe | température du moteur dans le rouge | vapeur sous le capot
+= Mettez le chauffage à fond, arrêtez-vous en sécurité et coupez le moteur. N'ouvrez jamais le bouchon à chaud, ça gicle. Remplissez une fois froid ou appelez le dépannage.
+> Appeler le garage | i0
+# Tipp
+
+3380 Faut-il une vignette pour l'Autriche ?
+~ vignette Autriche | péage en Autriche | autoroute autrichienne
+= Oui, pour les autoroutes et voies rapides : un jour, dix jours, deux mois ou un an. Il n'y a plus que la version numérique. Certains tunnels et cols comme le Brenner se paient en plus.
+> Acheter la vignette | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/
+
+3381 Faut-il une vignette pour la Suisse ?
+~ vignette Suisse | péage en Suisse | autoroute suisse
+= Oui, pour l'autoroute. Il n'existe que la vignette annuelle à 40 francs, autocollante ou numérique. Elle vaut du 1er décembre de l'année d'avant au 31 janvier de l'année d'après.
+> Acheter la vignette | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/schweiz/
+
+3757 Que veut dire le voyant d'huile rouge ?
+~ voyant d'huile rouge | symbole de burette allumé | pression d'huile trop basse
+= Arrêtez-vous tout de suite en sécurité et coupez le moteur, la pression d'huile est trop basse. Vérifiez le niveau après cinq minutes. Si le voyant reste après l'appoint, appelez le dépannage.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öldruckkontrollleuchte
+
+3758 Comment remorquer une voiture ?
+~ remorquer une voiture | corde de remorquage | tirer une voiture en panne
+= Contact mis pour libérer le volant, feux de détresse sur les deux voitures, démarrez doucement et gardez la corde tendue. Sur autoroute, c'est interdit en France : appelez un dépanneur.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__15a.html
+
+3760 Que faire si un conducteur à contresens est signalé ?
+~ voiture à contresens | conducteur fantôme | quelqu'un roule à l'envers sur l'autoroute
+= Ralentissez, restez tout à droite, ne doublez pas et gardez vos distances. Sortez à la prochaine aire jusqu'à la fin de l'alerte. Si vous en voyez un, appelez le 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Falschfahrer
+
+3761 Comment enlever de la résine sur la voiture ?
+~ résine sur la voiture | sève d'arbre sur la carrosserie | taches collantes des arbres
+= Ramollissez-la avec un chiffon chaud et humide et frottez doucement, sans gratter. S'il en reste, un produit anti-résine aide. Lavez et cirez ensuite la peinture.
+> Laver la voiture | i1
+# Tipp
+
+3762 Comment enlever l'odeur de tabac dans la voiture ?
+~ la voiture sent la cigarette | mauvaise odeur dans la voiture | odeur de fumée en voiture
+= Videz le cendrier, aspirez tout, essuyez vitres et plafond avec un chiffon humide et changez le filtre d'habitacle. Laissez la nuit un bol de café moulu ou de bicarbonate.
+> Aérer la voiture | d1
+# Tipp
+
+3763 Que veut dire de la fumée à l'échappement ?
+~ fumée blanche à l'échappement | fumée bleue de la voiture | fumée noire du pot
+= Un peu de vapeur blanche par temps froid est normal. Bleue : de l'huile brûle souvent, noire : trop de carburant. Une épaisse fumée blanche moteur chaud peut venir d'un joint cassé : au garage.
+> Appeler le garage | i1
+# Tipp
+
+3765 Qu'est-ce qu'une voiture hybride ?
+~ voiture hybride | hybride rechargeable | l'hybride vaut-il le coup
+= Une voiture avec moteur thermique et moteur électrique. L'hybride rechargeable se branche aussi et fait les petits trajets à l'électricité. Elle n'est rentable que si vous rechargez souvent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hybridelektrokraftfahrzeug
+
+3766 Qu'est-ce qu'une wallbox ?
+~ wallbox | borne de recharge à la maison | charger l'auto électrique au garage
+= Une borne pour voiture électrique sur votre mur, bien plus rapide et sûre qu'une prise normale. Seul un électricien peut la poser.
+> Appeler l'électricien | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Wallbox
+
+3770 Comment préparer mon vélo pour l'hiver ?
+~ ranger le vélo pour l'hiver | entretenir le vélo par temps froid
+= Nettoyez-le, huilez la chaîne, contrôlez lumières et freins, roulez avec un peu moins d'air. S'il reste rangé : au sec, bien gonflé et la batterie à la maison.
+> Préparer le vélo pour l'hiver | y11-01
+# Tipp
+
+3771 Comment régler les freins de mon vélo ?
+~ régler les freins du vélo | le vélo freine mal | levier de frein trop mou
+= Dévissez la petite vis du levier, le frein prend plus tôt. Si les patins sont presque lisses, changez-les. Dans le doute, confiez-le à un atelier.
+> Vérifier les freins du vélo | m3
+# Tipp

@@ -195,3 +195,267 @@
 = Luces de emergencia, chaleco, señaliza y llama a la policía, en Alemania al 110. No toques al animal ni te lo lleves. Pide un justificante para el seguro.
 > Dar parte del accidente al seguro | i1
 # Tipp
+
+2459 ¿Cuándo toca la revisión del coche?
+~ revisión del coche | mantenimiento del coche | cada cuánto se revisa el coche
+= Casi siempre una vez al año o cada 15.000 a 30.000 kilómetros. Lo dice con exactitud el libro de mantenimiento o la pantalla del coche.
+> Revisión del coche | m12
+# Tipp
+
+2460 ¿Cuándo toca cambiar el aceite?
+~ cambio de aceite | cada cuánto cambiar el aceite del motor | aceite del coche viejo
+= Según el coche, cada 15.000 a 30.000 kilómetros o una vez al año; con aceite de larga duración, cada dos años. Manda lo que diga el libro de mantenimiento.
+> Cambio de aceite | m12
+# Tipp
+
+2461 ¿Qué aceite necesita mi coche?
+~ qué aceite de motor | qué significa 5W-30 | aceite adecuado para el coche
+= Mira el manual: ahí está la norma exacta del fabricante. Esa norma debe figurar en la botella; solo 5W-30 no basta.
+> Comprar aceite de motor | i7
+# Tipp
+
+2462 ¿Cómo relleno el refrigerante?
+~ rellenar refrigerante | agua del radiador baja | líquido refrigerante
+= Solo con el motor frío, si no te quemas. Rellena entre mínimo y máximo con el líquido que indica el manual. Si falta a menudo, al taller.
+> Revisar el refrigerante | m3
+# Tipp
+
+2463 ¿Por qué chirrían los frenos?
+~ ruido al frenar | frenos que rozan
+= Tras la lluvia suele ser solo óxido superficial que se va con unas frenadas. Si sigue chirriando o rozando, quizá las pastillas están gastadas: pronto al taller.
+> Revisar los frenos | i7
+# Tipp
+
+2464 ¿Por qué se va el coche hacia un lado?
+~ el coche se va a la derecha | el volante vibra | alinear la dirección
+= Mira primero la presión de las ruedas. Si está bien, suele estar mal la alineación, por ejemplo tras un bordillo. Si vibra el volante, hay que equilibrar las ruedas.
+> Revisar la alineación | i7
+# Tipp
+
+2465 ¿Qué significa la luz amarilla del motor?
+~ testigo del motor | luz del motor encendida | símbolo naranja del motor
+= Algo falla en el motor o el escape. Si está fija, conduce con cuidado y ve pronto al taller. Si parpadea, suelta el acelerador y mejor para y pide ayuda.
+> Llamar al taller | i1
+# Tipp
+
+2466 ¿Qué hago si la grúa se llevó mi coche?
+~ la grúa se llevó mi coche | depósito municipal | mi coche no está donde aparqué
+= Llama a la policía local, no al número de emergencias. Te dirán dónde está o si pueden haberlo robado. Guarda todos los recibos.
+> Recoger el coche | i1
+# Tipp
+
+2467 ¿Qué hago si me han robado el coche?
+~ coche robado | denunciar robo de coche | ha desaparecido mi coche
+= Llama enseguida a la policía y pon la denuncia. Después avisa al seguro y pregunta en tráfico por la baja temporal.
+> Llamar al seguro por el robo del coche | i0
+# Tipp
+
+2468 ¿Qué hago si pierdo la llave del coche?
+~ perdí la llave del coche | copia de la llave del coche | el mando del coche no funciona
+= Usa la de repuesto y avisa al seguro. Una nueva la hace el concesionario con los papeles del coche y tu DNI. Muchas veces solo está gastada la pila del mando.
+> Pedir otra llave del coche | i1
+# Tipp
+
+2469 ¿Cómo quito un arañazo del coche?
+~ arañazo en el coche | rayón en la pintura | lápiz de retoque
+= Los arañazos leves salen con pulimento. Si notas el borde con la uña es más hondo: usa un lápiz de retoque o ve al taller. No dejes la chapa al aire, se oxida.
+> Comprar lápiz de retoque | i7
+# Tipp
+
+2470 ¿Cómo limpio el interior del coche?
+~ limpiar el coche por dentro | manchas en los asientos del coche | aspirar el coche
+= Saca la basura, sacude las alfombrillas y trabaja de arriba abajo: primero el trapo, después aspirar. Las manchas, a toquecitos con limpiador de tapicería y secar con el coche abierto.
+> Limpiar el coche por dentro | m1
+# Tipp
+
+2471 ¿Cómo quito excrementos de pájaro e insectos del coche?
+~ excremento de pájaro en el coche | insectos en el parabrisas | caca de paloma en la pintura
+= Rápido, porque ataca la pintura. Pon un paño mojado unos minutos y luego retíralo con cuidado, sin frotar.
+> Lavar el coche | i1
+# Tipp
+
+2472 ¿Qué significan los números del neumático?
+~ medida de los neumáticos | edad de los neumáticos
+= 205/55 R16 significa: 205 milímetros de ancho, altura del 55 por ciento del ancho y llanta de 16 pulgadas. Las cuatro cifras de DOT dan la edad: 2324 es la semana 23 de 2024.
+> Revisar los neumáticos | m6
+# Wikipedia | https://de.wikipedia.org/wiki/DOT-Nummer
+
+2473 ¿Cómo guardo bien los neumáticos?
+~ guardar neumáticos | almacenar ruedas de invierno | ruedas apiladas o de pie
+= En un sitio fresco, seco y oscuro. Con llanta, apilados o colgados; sin llanta, de pie y girándolos de vez en cuando. Marca antes dónde iba cada uno.
+> Guardar los neumáticos | y04-15
+# Tipp
+
+2474 ¿Cómo cambio una rueda yo mismo?
+~ cambiar una rueda | poner la rueda de repuesto
+= Suelo firme y llano, freno de mano, afloja un poco los tornillos y solo entonces levanta. Aprieta en cruz con llave dinamométrica y repasa a los 50 kilómetros.
+> Reapretar los tornillos de la rueda | i3
+# Tipp
+
+2476 ¿Cuánto es el impuesto del coche?
+~ impuesto de circulación | numerito del coche | cuánto pago de impuesto de vehículos
+= En España lo cobra tu ayuntamiento y depende de los caballos fiscales y del municipio. Los coches ecológicos suelen tener descuento. Mira la web de tu ayuntamiento.
+> Revisar el impuesto del coche | m12
+# Tipp
+
+2478 ¿Cómo paso caballos a kilovatios?
+~ caballos a kW | kW a CV | cuántos caballos son 100 kW
+= Kilovatios por 1,36 da caballos, y caballos por 0,735 da kilovatios. Así, 100 kW son 136 CV.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pferdestärke
+
+2479 ¿Cómo calculo el consumo del coche?
+~ consumo de gasolina | litros cada 100 kilómetros | cuánto gasta mi coche
+= Llena el depósito, apunta los kilómetros y vuelve a llenar. Litros entre kilómetros por 100. Ejemplo: 42 litros en 600 kilómetros son 7 litros cada 100.
+> -
+# Tipp
+
+2480 ¿Cuándo es más barato repostar?
+~ gasolina barata | mejor momento para repostar | ahorrar en gasolina
+= Compara precios con una app de gasolineras y evita las de autopista. En algunos países los precios cambian durante el día y por la tarde son más bajos.
+> Comparar precios y repostar | i1
+# Tipp
+
+2481 ¿Qué hago con un impacto en el parabrisas?
+~ impacto de piedra en el cristal | grieta en el parabrisas | chinazo en la luna
+= Tápalo con cinta transparente y ve pronto al taller. Los daños pequeños se reparan y el seguro suele pagarlo si cubre lunas. Si está delante del conductor, suele haber que cambiar el cristal.
+> Reparar el impacto del parabrisas | i2
+# Tipp
+
+2482 ¿Qué hago contra roedores en el coche?
+~ ratones en el motor | una marta mordió los cables | animal mordió los cables del coche
+= Haz lavar bien el motor, porque el olor atrae a otros. Puede ayudar una rejilla bajo el motor o un aparato de ultrasonidos. Avisa al seguro de los daños.
+> Mirar si hay mordiscos en el motor | m1
+# Tipp
+
+2483 ¿Qué diferencia hay entre terceros y todo riesgo?
+~ seguro a terceros o a todo riesgo | todo riesgo merece la pena | terceros ampliado
+= El de terceros es obligatorio y paga los daños a otros. El ampliado suma robo, lunas o incendio, y el todo riesgo cubre también daños causados por ti. Conviene sobre todo en coches nuevos.
+> Revisar el seguro del coche | y10-15
+# Tipp
+
+2486 ¿Cómo apruebo el examen teórico de conducir?
+~ examen teórico de conducir | estudiar el teórico | consejos para el teórico
+= Practica 30 minutos cada día con la app, repite las preguntas falladas y preséntate solo cuando hagas varios tests sin fallos.
+> Estudiar para el teórico | d1
+# Tipp
+
+2487 ¿Cómo apruebo el examen práctico de conducir?
+~ examen práctico de conducir | nervios antes del examen de conducir | consejos para el práctico
+= Conduce tranquilo, mira claramente por encima del hombro y pregunta si no has entendido algo. Un fallo pequeño no es suspender.
+> Preparar el examen práctico | i7
+# Tipp
+
+2488 ¿Cómo arranco en cuesta?
+~ arrancar en cuesta | el coche se va hacia atrás | salir en una subida
+= Freno de mano, primera, un poco de gas y suelta el embrague hasta el punto de fricción. Cuando el coche tire, quita el freno de mano.
+> -
+# Tipp
+
+2491 ¿Qué hago con aquaplaning?
+~ aquaplaning | el coche patina sobre el agua | coche flota con lluvia
+= Suelta el acelerador, pisa el embrague o pon la N en un automático, volante recto y no frenes fuerte hasta que agarren las ruedas. Con mucha lluvia, más despacio.
+> -
+# Tipp
+
+2492 Tengo sueño al conducir, ¿qué hago?
+~ sueño al volante | microsueño conduciendo | no dormirme conduciendo
+= Para en el próximo aparcamiento y duerme de 15 a 20 minutos. Ventanilla abierta y música alta no ayudan de verdad. Planea una pausa cada dos horas.
+> Hacer una pausa | i0
+# Tipp
+
+2493 ¿Cuánto tarda en cargar un coche eléctrico?
+~ cargar un coche eléctrico | tiempo de carga del eléctrico | cargador rápido
+= En un cargador rápido suelen ser de 20 a 40 minutos hasta el 80 por ciento, en casa con cargador unas horas y en un enchufe normal a menudo más de una noche.
+> -
+# Tipp
+
+2494 ¿Cómo ahorro al aparcar?
+~ aparcar barato | aparcamiento disuasorio | aparcar en el centro es caro
+= Busca en una app de mapas un aparcamiento disuasorio a las afueras y sigue en tren o metro. Los parkings suelen ser más caros cuanto más cerca del centro.
+> -
+# Tipp
+
+2495 ¿Cómo recuerdo dónde aparqué?
+~ dónde aparqué | no encuentro mi coche | guardar el sitio del aparcamiento
+= Haz una foto de la planta o del nombre de la calle. En Google Maps puedes tocar tu ubicación y guardar el aparcamiento.
+> Se acaba el tique de aparcamiento | i0
+# Tipp
+
+3376 ¿Qué hago si se calienta el motor?
+~ motor sobrecalentado | temperatura del motor en rojo | sale vapor del capó
+= Pon la calefacción al máximo, para en lugar seguro y apaga el motor. Nunca abras el tapón del refrigerante en caliente, sale a chorro. Rellena cuando enfríe o llama a la asistencia.
+> Llamar al taller | i0
+# Tipp
+
+3380 ¿Necesito viñeta para Austria?
+~ viñeta Austria | peaje en Austria | pegatina de autopista Austria
+= Sí, para autopistas y autovías: de un día, diez días, dos meses o un año. Ya solo existe la digital. Algunos túneles y puertos como el Brennero cuestan aparte.
+> Comprar la viñeta | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/
+
+3381 ¿Necesito viñeta para Suiza?
+~ viñeta Suiza | peaje en Suiza | pegatina de autopista Suiza
+= Sí, para la autopista. Solo existe la anual por 40 francos, en pegatina o digital. Vale del 1 de diciembre del año anterior al 31 de enero del siguiente.
+> Comprar la viñeta | i1
+# ADAC | https://www.adac.de/reise-freizeit/maut-vignette/schweiz/
+
+3757 ¿Qué significa la luz roja del aceite?
+~ luz roja del aceite | símbolo de la aceitera | presión de aceite baja
+= Para enseguida en lugar seguro y apaga el motor: la presión de aceite es baja. Mira el nivel a los cinco minutos. Si tras rellenar no se apaga, llama a la asistencia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öldruckkontrollleuchte
+
+3758 ¿Cómo remolco un coche?
+~ remolcar un coche | cuerda de remolque | coche averiado tirar con cuerda
+= Con el contacto puesto para que gire el volante, luces de emergencia en ambos, arranca despacio y mantén la cuerda tensa. En algunos países solo puede hacerlo la grúa, así que llama mejor a la asistencia.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__15a.html
+
+3760 ¿Qué hago si avisan de un kamikaze en la autopista?
+~ conductor en sentido contrario | coche en dirección contraria | kamikaze en la autovía
+= Ve más despacio, por la derecha del todo, no adelantes y guarda distancia. Sal en la próxima área hasta que pase. Si ves uno, llama al 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Falschfahrer
+
+3761 ¿Cómo quito la resina del coche?
+~ resina en el coche | resina de árbol en la pintura | manchas pegajosas de árboles
+= Ablándala con un paño tibio y húmedo y frota suave, nunca rasques. Si queda algo, ayuda un quitarresinas. Luego lava y encera la pintura.
+> Lavar el coche | i1
+# Tipp
+
+3762 ¿Cómo quito el olor a tabaco del coche?
+~ el coche huele a tabaco | mal olor en el coche | olor a humo en el coche
+= Vacía el cenicero, aspira todo, pasa un paño húmedo por cristales y techo y cambia el filtro del habitáculo. Deja por la noche un cuenco con café molido o bicarbonato.
+> Ventilar el coche | d1
+# Tipp
+
+3763 ¿Qué significa que salga humo del escape?
+~ humo blanco del escape | humo azul del coche | humo negro del escape
+= Un poco de vapor blanco con frío es normal. Azul suele ser aceite que se quema, negro demasiado combustible. Mucho humo blanco en caliente puede ser la junta rota: al taller.
+> Llamar al taller | i1
+# Tipp
+
+3765 ¿Qué es un coche híbrido?
+~ coche híbrido | híbrido enchufable | merece la pena un híbrido
+= Un coche con motor de combustión y motor eléctrico. El enchufable se carga también en la toma y hace trayectos cortos en eléctrico. Solo compensa si de verdad cargas a menudo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hybridelektrokraftfahrzeug
+
+3766 ¿Qué es un wallbox?
+~ wallbox | punto de carga en casa | cargador para coche eléctrico en el garaje
+= Un cargador para el coche eléctrico en tu pared, mucho más rápido y seguro que un enchufe normal. Solo debe instalarlo un electricista.
+> Llamar al electricista | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Wallbox
+
+3770 ¿Cómo preparo la bici para el invierno?
+~ guardar la bici en invierno | cuidar la bicicleta con frío
+= Límpiala, engrasa la cadena, revisa luces y frenos y lleva las ruedas con algo menos de aire. Si la guardas, en seco, inflada y con la batería dentro de casa.
+> Preparar la bici para el invierno | y11-01
+# Tipp
+
+3771 ¿Cómo ajusto los frenos de la bici?
+~ ajustar frenos de bicicleta | la bici frena poco | maneta de freno muy floja
+= Desenrosca el tornillito de la maneta y el freno agarra antes. Si las zapatas están casi lisas, cámbialas. Si dudas, que lo haga el taller.
+> Revisar los frenos de la bici | m3
+# Tipp

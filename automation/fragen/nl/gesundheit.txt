@@ -1929,3 +1929,471 @@
 = Die oefent met je wat in het dagelijks leven moeilijk is: aankleden, schrijven, koken of concentreren. Dat helpt kinderen en ook mensen na een beroerte. Vraag het je huisarts.
 > Afspraak ergotherapie maken | i7
 # gesund.bund.de | https://gesund.bund.de/ergotherapie
+
+2922 Wanneer heeft mijn kind logopedie nodig?
+~ logopedie | logopedist voor mijn kind | mijn kind stottert
+= Als het met twee jaar nauwelijks praat, stottert of veel klanken verkeerd zegt. Praat eerst met het consultatiebureau of de huisarts.
+> Vragen naar de spraak van mijn kind | i7
+# gesund.bund.de | https://gesund.bund.de/logopaedie
+
+2925 Wat doe ik bij bijwerkingen?
+~ bijwerkingen | ik verdraag mijn medicijn niet | ziek van mijn pillen
+= Bel de huisarts of apotheek en stop niet zomaar met belangrijke medicijnen. Bij benauwdheid, een dik gezicht of hevige uitslag meteen 112.
+> Huisarts bellen over bijwerkingen | i0
+# gesund.bund.de | https://gesund.bund.de/arzneimittel-nebenwirkungen
+
+2932 Wanneer zoek ik een verloskundige?
+~ verloskundige zoeken | verloskundige kiezen | zwangerschapscursus wanneer
+= Zo vroeg mogelijk, het liefst meteen na de positieve test. Regel ook op tijd kraamzorg. Een zwangerschapscursus begint meestal rond week 25 tot 30.
+> Verloskundige zoeken | i2
+# gesund.bund.de | https://gesund.bund.de/geburtsvorbereitung
+
+2933 Wat helpt ouderen beter slapen?
+~ slecht slapen op hoge leeftijd | mijn oma slaapt slecht | slaapproblemen bij ouderen
+= Minder en lichter slapen is normaal als je ouder wordt. Een vast ritme, daglicht, bewegen en een kort dutje helpen. Slaappillen alleen kort en in overleg, ze vergroten de kans op vallen.
+> Op dezelfde tijd naar bed | d1
+# gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
+
+2934 Hoe blijf ik fit als ik ouder word?
+~ fit blijven als oudere | oefeningen voor senioren | krachttraining na je 65e
+= Beweeg elke dag, train twee keer per week kracht en evenwicht, drink genoeg en eet eiwitten, zoals kwark, vis, eieren of linzen.
+> Krachtoefeningen doen | d3
+# gesund.bund.de | https://gesund.bund.de/ernaehrung-und-bewegung-im-alter
+
+2945 Wanneer heeft mijn kind een beugel nodig?
+~ beugel | mijn kind heeft scheve tanden | orthodontist voor mijn kind
+= Vaak begint het tussen tien en 14 jaar, een eerste blik loont rond negen jaar. Kijk of je verzekering een beugel vergoedt.
+> Afspraak orthodontist maken | i14
+# gesund.bund.de | https://gesund.bund.de/zahn-und-kieferfehlstellungen
+
+2946 Welke controles zijn er in de zwangerschap?
+~ controles bij zwangerschap | hoe vaak naar de verloskundige | afspraken als ik zwanger ben
+= Regelmatige controles, tegen het einde vaker, met bloeddruk, bloedonderzoek en echo's. Het precieze schema hoor je van je verloskundige. Heb je zwangerschapsgegevens altijd bij je.
+> Zwangerschapscontrole | d28
+# gesund.bund.de | https://gesund.bund.de/schwangerschaftsvorsorge
+
+2949 Hoe maak ik mijn huis kindveilig?
+~ huis kindveilig maken | stopcontacten beveiligen baby | veilig wonen met een peuter
+= Schoonmaakmiddelen en medicijnen hoog en op slot, stopcontacten en trap beveiligen, kasten aan de muur vast, hete kopjes weg van de rand. Laat een baby nooit alleen op de commode en een kind nooit alleen bij water.
+> Huis kindveilig maken | i3
+# gesund.bund.de | https://gesund.bund.de/vermeidung-von-kinderunfaellen
+
+2950 Hoe versterk ik mijn weerstand?
+~ weerstand verhogen | immuunsysteem versterken | ik ben steeds verkouden
+= Genoeg slaap, bewegen, gevarieerd eten, weinig alcohol, niet roken en de aangeraden vaccinaties. Voor de meeste pillen en poeders is niet bewezen dat ze helpen.
+> Vaccinatieboekje controleren | i14
+# gesund.bund.de | https://gesund.bund.de/abwehrkraefte-staerken
+
+2952 Mag mijn arts anderen iets over mij vertellen?
+~ medisch beroepsgeheim | geheimhouding dokter | mag mijn familie de dokter bellen over mij
+= Nee, die moet zwijgen, ook tegen familie en werkgever. Mogen naasten iets weten, geef dan schriftelijk toestemming.
+> Toestemming voor familie tekenen | i7
+# gesund.bund.de | https://gesund.bund.de/schweigepflicht
+
+3562 Hoe blus ik brandend vet?
+~ brandend vet | de pan staat in brand
+= Nooit met water, dat ontploft. Schuif een passende deksel op de pan, zet het vuur uit en laat alles afkoelen. Lukt het niet, ga naar buiten, deur dicht en bel 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
+
+3563 Wat doe ik bij onweer buiten?
+~ onweer buiten | schuilen voor bliksem | bliksem in het open veld
+= Het beste is een huis of een dichte auto in. Anders: weg van losse bomen, heuvels en water, hurk in een kuil met je voeten bij elkaar en ga niet liggen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blitz
+
+3564 Wat helpt bij een hypo?
+~ hypo | te lage bloedsuiker | diabeet trilt en zweet
+= Is de persoon wakker: geef meteen druivensuiker, sap of cola, daarna brood. Is iemand bewusteloos, geef dan niets in de mond, leg de persoon op de zij en bel 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hypoglykämie
+
+3566 Wat doe ik bij storm?
+~ stormwaarschuwing | er komt harde wind | voorbereiden op storm
+= Haal balkonmeubels binnen, sluit ramen, parkeer niet onder bomen en blijf binnen. Vermijd het bos ook de dagen erna, want dan vallen er nog takken.
+> Balkon stormvast maken | i0
+# Wikipedia | https://de.wikipedia.org/wiki/Orkan
+
+3567 Waar vind ik een spoedtandarts?
+~ spoedtandarts | kiespijn in het weekend | tandarts op een feestdag
+= Zoek online op "spoedtandarts" en je plaats of luister het bandje van je praktijk af. Een dikke wang met koorts moet meteen behandeld worden, bij benauwdheid bel je 112.
+> Tandarts bellen | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Zahnärztlicher_Notdienst
+
+3568 Wat is astma?
+~ wat betekent astma | piepende ademhaling | luchtwegziekte met aanvallen
+= Een blijvende ontsteking van de luchtwegen met hoesten, piepen en aanvallen van benauwdheid. Met inhalatiemedicijnen gaat het meestal goed. Helpt je pufje niet, bel 112.
+> Astmapufje controleren | m3
+# gesund.bund.de | https://gesund.bund.de/asthma
+
+3569 Wat betekent hoge bloeddruk?
+~ wat is hypertensie | bloeddruk 140 over 90 | waarom is hoge bloeddruk gevaarlijk
+= Je bloeddruk is voortdurend 140 over 90 of hoger. Je merkt vaak niets, maar het schaadt hart en vaten. Bewegen, afvallen en minder zout helpen. Bespreek het met je huisarts.
+> Bloeddruk meten | d7
+# gesund.bund.de | https://gesund.bund.de/bluthochdruck
+
+3570 Wat is migraine?
+~ verschil tussen migraine en hoofdpijn | hoe voelt migraine | hoelang duurt een migraineaanval
+= Zware hoofdpijn, vaak aan één kant, met misselijkheid; licht en lawaai storen. Zonder behandeling duurt een aanval vier uur tot drie dagen. Neem op hoogstens tien dagen per maand pijnstillers.
+> Migraine noteren | d1
+# gesund.bund.de | https://gesund.bund.de/migraene
+
+3571 Wat is constitutioneel eczeem?
+~ wat is atopisch eczeem | chronisch jeukende huid | huidontsteking die steeds terugkomt
+= Een chronische huidontsteking met uitslag en hevige jeuk, die in periodes opvlamt. Het belangrijkst is elke dag insmeren. De huidarts helpt met crèmes tegen de ontsteking.
+> Huid insmeren | d1
+# gesund.bund.de | https://gesund.bund.de/neurodermitis
+
+3572 Wat is dementie?
+~ wat is alzheimer | verschil tussen dementie en alzheimer | wat gebeurt er bij dementie
+= De hersenen gaan achteruit: eerst lijdt het geheugen, later oriëntatie en taal. Alzheimer is de meest voorkomende vorm. Merk je het bij iemand, ga dan samen naar de huisarts.
+> Afspraak huisarts maken | i3
+# gesund.bund.de | https://gesund.bund.de/alzheimer-demenz
+
+3573 Wat is de ziekte van Parkinson?
+~ wat betekent parkinson | ziekte met trillende handen | wat gebeurt er bij parkinson
+= Een ziekte van het zenuwstelsel. Bewegingen worden traag, spieren stijf en vaak trillen de handen in rust. Medicijnen en bewegen verlichten goed, de neuroloog stelt het vast.
+> Afspraak huisarts maken | i7
+# gesund.bund.de | https://gesund.bund.de/parkinson-erkrankung
+
+3574 Wat is artrose precies?
+~ wat betekent artrose | slijtage van gewrichten | kraakbeen versleten
+= Het kraakbeen in een gewricht slijt, meestal pas na je 40e. Het gewricht doet pijn en is stijf. Blijf toch bewegen, dat houdt je gewrichten soepel.
+> Gewrichten bewegen | d1
+# gesund.bund.de | https://gesund.bund.de/arthrose
+
+3575 Wat is osteoporose?
+~ botontkalking | botten breken snel | verlies van botdichtheid
+= Botten worden minder dicht en breken sneller, vooral op leeftijd en bij vrouwen na de overgang. Bewegen, genoeg calcium en vitamine D en niet roken helpen het voorkomen.
+> Vragen naar botdichtheid | i14
+# gesund.bund.de | https://gesund.bund.de/osteoporose
+
+3576 Wat is jicht?
+~ hoe ontstaat jicht | te veel urinezuur | grote teen ineens rood en dik
+= Te veel urinezuur vormt kristallen in het gewricht. Vaak wordt de grote teen ineens rood, dik en heel pijnlijk. Koel, leg hoog en ga naar de huisarts. Daarna helpen minder alcohol en minder vlees.
+> Huisarts bellen | i0
+# gesund.bund.de | https://gesund.bund.de/gicht
+
+3577 Wat is ADHD?
+~ aandachtsstoornis | wat betekent ADHD | ADHD uitgelegd
+= Een stoornis van aandacht en impulsen: snel afgeleid, onrustig, handelt vaak spontaan. Ongeveer vijf procent van de kinderen heeft de diagnose, velen houden kenmerken als volwassene. Alleen specialisten stellen het vast.
+> Afspraak maken | i7
+# gesund.bund.de | https://gesund.bund.de/adhs
+
+3578 Wat is roodvonk?
+~ verschijnselen van roodvonk | frambozentong | kind met keelpijn en rode uitslag
+= Een infectie met bacteriën: hoge koorts, keelpijn, rode uitslag en een frambozenrode tong. Het is besmettelijk, vooral bij kinderen tussen vijf en 15. Vraag de huisarts om raad.
+> Huisarts bellen over mijn kind | i0
+# gesund.bund.de | https://gesund.bund.de/scharlach
+
+3579 Wat zijn waterpokken?
+~ verschijnselen van waterpokken | jeukende blaasjes over het hele lichaam | waterpokken herkennen
+= Een heel besmettelijke virusziekte met jeukende blaasjes en meestal lichte koorts van drie tot vijf dagen. Niet krabben, nagels kort. Bel voordat je naar de dokter gaat. Er bestaat een vaccin.
+> Huisarts bellen over mijn kind | i0
+# gesund.bund.de | https://gesund.bund.de/windpocken
+
+3581 Wat is de vijfde ziekte?
+~ kind met vuurrode wangen | erythema infectiosum
+= Een virus geeft rode wangen en uitslag op armen en lichaam, meestal bij kinderen van vier tot tien. Het is bijna altijd onschuldig. Zwangere vrouwen die contact hadden, bellen meteen hun verloskundige of huisarts.
+> Praktijk bellen | i0
+# gesund.bund.de | https://gesund.bund.de/ringelroeteln
+
+3582 Wat is kinkhoest?
+~ wat betekent kinkhoest | wekenlang hoestbuien | kinkhoestprik voor opa en oma
+= Een infectie met bacteriën met wekenlang heftige hoestbuien. Voor baby's kan het levensgevaarlijk zijn, bij ademstops 112. Vaccinatie beschermt, ook ouders en grootouders.
+> Vaccinatieboekje controleren | i7
+# gesund.bund.de | https://gesund.bund.de/keuchhusten
+
+3583 Wat is schurft?
+~ hoe krijg je schurft | mijten onder de huid | jeuk 's nachts in bed
+= Piepkleine mijten in de huid geven hevige jeuk, vooral 's nachts. Je krijgt het door langer huidcontact. De arts schrijft een crème voor en behandelt alle naaste contacten. Was alles op 50 graden of heter.
+> Huisarts bellen over schurft | i0
+# gesund.bund.de | https://gesund.bund.de/kraetze
+
+3584 Wat is de ziekte van Lyme?
+~ wat betekent borreliose | ziekte door teken | bestaat er een prik tegen lyme
+= Een infectie door teken. Typisch is een rode ring die dagen tot weken na de beet groter wordt. Laat hem aan de huisarts zien, met antibiotica geneest het goed.
+> Tekenbeet controleren | d7
+# gesund.bund.de | https://gesund.bund.de/borreliose
+
+3586 Wat is het norovirus?
+~ braakvirus | plotseling braken en diarree | wat doet norovirus
+= Een zeer besmettelijk virus met plotseling braken en diarree. Drink veel in kleine slokjes, was je handen met zeep en maak het toilet goed schoon. Bel de huisarts bij baby's, ouderen of flauwte.
+> Veel drinken | i0
+# gesund.bund.de | https://gesund.bund.de/norovirus
+
+3587 Wat zijn nierstenen?
+~ hoe ontstaan nierstenen | pijn in mijn zij in golven | niersteenkoliek
+= Kleine steentjes van zouten in de urine. Komt er een in de urineleider, dan krijg je hevige pijn in golven. Veel drinken voorkomt ze. Ga bij een koliek snel naar de dokter, met koorts naar het ziekenhuis.
+> Veel drinken | d1
+# gesund.bund.de | https://gesund.bund.de/nierensteine
+
+3588 Wat zijn galstenen?
+~ wat betekent galstenen | stenen in de galblaas | pijn onder de rechterribben na het eten
+= Harde klontjes in de galblaas, vaak zonder klachten. Pijn rechtsboven in de buik wijst erop. Krijg je koorts of worden huid of ogen geel, ga dan meteen naar het ziekenhuis.
+> Afspraak huisarts maken | i2
+# gesund.bund.de | https://gesund.bund.de/gallensteine
+
+3589 Wat zijn aambeien?
+~ hoe ontstaan aambeien | helderrood bloed op het wc-papier | gezwollen aderen bij de anus
+= Vergrote bloedvaten bij de anus met jeuk, een branderig gevoel of helderrood bloed. Zachte ontlasting helpt: drink veel, eet fruit en volkoren, pers niet. Laat bloed in de ontlasting altijd nakijken.
+> Afspraak huisarts maken | i7
+# gesund.bund.de | https://gesund.bund.de/haemorrhoiden
+
+3590 Wat is tinnitus?
+~ wat betekent oorsuizen | voortdurend gefluit in mijn oor | wanneer is tinnitus chronisch
+= Een piep of ruis die alleen jij hoort. Vaak gaat het vanzelf over. Hoor je ineens slechter of blijft het, ga dan naar de huisarts of kno-arts. Vanaf drie maanden heet het chronisch.
+> Kno-arts bellen | i1
+# gesund.bund.de | https://gesund.bund.de/tinnitus
+
+3592 Wat betekent een hoog cholesterol?
+~ wat is cholesterol | slechte vetten in het bloed | is cholesterol gevaarlijk
+= Er zit te veel vet in het bloed. Je voelt niets, maar de kans op een hartinfarct en beroerte stijgt. Minder dierlijk vet, bewegen en niet roken helpen, soms zijn tabletten nodig.
+> Bloed laten prikken | m12
+# gesund.bund.de | https://gesund.bund.de/hypercholesterinaemie
+
+3593 Wat is een trage schildklier?
+~ schildklier maakt te weinig hormoon | altijd koud en moe door de schildklier | wat betekent hypothyreoïdie
+= De schildklier maakt te weinig hormonen. Je bent moe, hebt het koud, komt aan of voelt je somber. Bloedonderzoek laat het zien, de behandeling is één hormoontablet per dag.
+> Schildkliertablet | d1
+# gesund.bund.de | https://gesund.bund.de/schilddruesenunterfunktion
+
+3594 Wat is bloedarmoede?
+~ wat betekent anemie | te weinig rode bloedcellen | bleek en snel buiten adem
+= Er zijn te weinig rode bloedcellen of te weinig van hun kleurstof, meestal door ijzertekort. Je bent bleek, moe en snel buiten adem. Laat de oorzaak zoeken voordat je ijzer slikt.
+> Bloed laten prikken | i7
+# gesund.bund.de | https://gesund.bund.de/blutarmut-anaemie
+
+3595 Wat is psoriasis?
+~ wat betekent psoriasis | rode schilferplekken op mijn ellebogen | behandeling van psoriasis
+= Een chronische huidziekte met rode, schilferende plekken, vaak op ellebogen, knieën en hoofd. Het is niet besmettelijk. Crèmes, lichttherapie en medicijnen helpen, vraag de huidarts.
+> Afspraak huidarts maken | i7
+# gesund.bund.de | https://gesund.bund.de/schuppenflechte-psoriasis
+
+3597 Wat is epilepsie?
+~ wat betekent epilepsie | waarom krijgt iemand stuipen | ziekte met aanvallen
+= Zenuwcellen in de hersenen vuren soms te sterk, dat geeft aanvallen. Haal gevaarlijke dingen weg, houd de persoon niet vast en stop niets in de mond. Duurt het langer dan vijf minuten, bel 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Epileptischer_Anfall
+
+3600 Wat is hepatitis B?
+~ hepatitis B | hepatitis B vaccinatie | leverontsteking door een virus
+= Een leverontsteking door een virus dat via bloed en seks wordt overgedragen. Vaak merk je weinig, soms worden huid en ogen geel. Een vaccin beschermt.
+> Vaccinatieboekje controleren | i7
+# gesund.bund.de | https://gesund.bund.de/hepatitis-b
+
+3602 Wat is tetanus?
+~ wat doet tetanus | aarde in een wond gevaarlijk | in een roestige spijker getrapt
+= Bacteriën uit aarde en vuil komen in een wond en geven gevaarlijke krampen. Vaccinatie beschermt en moet soms herhaald worden. Is die te oud na een wond, ga dan meteen naar de huisarts.
+> Tetanus herhalen | m120
+# gesund.bund.de | https://gesund.bund.de/tetanus
+
+3604 Wat is de overgang?
+~ overgang uitgelegd | hormonen dalen rond je 45e | wat gebeurt er in de menopauze
+= De tijd waarin de hormonen dalen, meestal vanaf halverwege de 40. De laatste menstruatie komt gemiddeld met 51. Opvliegers en slecht slapen komen vaak voor. Heb je er last van, praat met je huisarts.
+> Afspraak huisarts over de overgang | i14
+# gesund.bund.de | https://gesund.bund.de/wechseljahre
+
+3606 Wat is diabetes?
+~ wat betekent suikerziekte | verschil tussen type 1 en type 2 | diabetes uitgelegd
+= De bloedsuiker is steeds te hoog, omdat insuline ontbreekt of slecht werkt. Bij type 2 helpen bewegen, afvallen en tabletten, bij type 1 is insuline nodig. Veel dorst en vaak plassen zijn signalen.
+> Bloedsuiker laten meten | i14
+# gesund.bund.de | https://gesund.bund.de/diabetes-typ-2
+
+3609 Wat doet een orthopeed?
+~ orthopeed | welke dokter voor gewrichten | dokter voor rugpijn
+= Die behandelt botten, gewrichten, spieren en rug. Bij nieuwe pijn is de huisarts vaak eerst genoeg.
+> Orthopeed bellen | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Orthopädie
+
+3610 Wat doet een neuroloog?
+~ neuroloog | dokter voor de zenuwen | welke dokter voor een doof gevoel
+= Die gaat over hersenen, ruggenmerg en zenuwen, bijvoorbeeld bij migraine, een doof gevoel, trillen of na een beroerte.
+> Neuroloog bellen | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Neurologie
+
+3611 Wat doet een uroloog?
+~ uroloog | dokter voor de blaas | welke dokter voor de prostaat
+= Die gaat over nieren, blaas en urinewegen bij iedereen en over prostaat en ballen bij mannen.
+> Uroloog bellen | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Urologie
+
+3612 Wat doet een kno-arts?
+~ kno-arts | dokter voor de oren | welke dokter bij heesheid
+= Die gaat over keel, neus en oren: oorpijn, slecht horen, bijholtes, amandelen en heesheid die langer dan drie weken duurt.
+> Kno-arts bellen | i3
+# Wikipedia | https://de.wikipedia.org/wiki/Hals-Nasen-Ohren-Heilkunde
+
+3613 Wat doet een fysiotherapeut?
+~ fysiotherapie | oefeningen van de fysio | wat gebeurt er bij de fysio
+= Die helpt je met oefeningen en handgrepen om weer goed en zonder pijn te bewegen. Doe de oefeningen ook thuis.
+> Oefeningen van de fysio doen | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Physiotherapie
+
+3614 Wat is een MRI-scan?
+~ MRI | wat gebeurt er in de MRI-buis | bang voor de MRI
+= Een onderzoek met een sterk magneetveld dat beelden van binnenin maakt, zonder röntgenstraling. Je ligt stil in een lawaaiige buis, meestal tien tot 30 minuten. Zeg het vooraf bij metaal in je lichaam of claustrofobie.
+> Alles van metaal afdoen | l1
+# Wikipedia | https://de.wikipedia.org/wiki/Magnetresonanztomographie
+
+3615 Wat is een CT-scan?
+~ CT-scan | computertomografie | verschil tussen CT en MRI
+= Röntgenbeelden in veel lagen die een computer samenvoegt. Het duurt maar minuten, daarom gebruikt men het vaak bij spoed. Er is meer straling dan bij een gewone röntgenfoto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Computertomographie
+
+3616 Wat is een hartfilmpje?
+~ hartfilmpje | hartritme meten | ECG
+= Het legt je hartslag vast met plakkers op borst, armen en benen. Het doet geen pijn en duurt een paar minuten. Zo zie je ritmestoornissen of een infarct.
+> Afspraak hartfilmpje | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Elektrokardiogramm
+
+3617 Wat is een echo?
+~ echo-onderzoek | geeft een echo straling | moet ik nuchter zijn voor een echo
+= Geluidsgolven die je niet hoort maken beelden van organen of de baby in de buik, helemaal zonder straling. Vraag vooraf of je nuchter moet komen.
+> Afspraak echo | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Sonografie
+
+3618 Wat zijn antibiotica?
+~ hoe werken antibiotica | medicijn tegen bacteriën | overgebleven antibiotica slikken
+= Medicijnen tegen bacteriën. Tegen virussen zoals verkoudheid en griep werken ze niet. Neem ze precies zoals voorgeschreven en nooit restjes uit de kast.
+> Antibiotica nemen | d1
+# gesund.bund.de | https://gesund.bund.de/antibiotikaresistenzen
+
+3619 Wat is een placebo?
+~ placebo-effect | pil zonder werkzame stof | suikerpil
+= Een middel zonder werkzame stof dat toch kan helpen, omdat je dat verwacht. In onderzoek vergelijkt men nieuwe medicijnen ermee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Placebo
+
+3620 Wat is coeliakie?
+~ coeliakie | ik verdraag geen gluten | glutenallergie
+= Een ziekte waarbij gluten uit tarwe, rogge en gerst de dunne darm ontsteekt. Alleen levenslang glutenvrij eten helpt. Laat je testen voordat je gluten weglaat, anders klopt de test niet.
+> Afspraak huisarts maken | i7
+# Wikipedia | https://de.wikipedia.org/wiki/Zöliakie
+
+3621 Wat is intermittent fasting?
+~ intermittent fasting | vasten 16 8 | eetvenster
+= Je eet alleen in een bepaald tijdvak, bijvoorbeeld acht uur, en drinkt verder water of thee. Het werkt ongeveer even goed als andere diëten. Niet als je zwanger bent; bij diabetes of een eetstoornis eerst de arts vragen.
+> Eetvenster begint | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Intervallfasten
+
+3622 Hoe merk ik dat ik zwanger ben?
+~ ben ik zwanger | tekenen van zwangerschap | ik ben over tijd
+= Vaak blijft de menstruatie weg, zijn je borsten gespannen en ben je 's ochtends misselijk. Een test geeft zekerheid vanaf de dag dat je ongesteld moest worden. Is die positief, bel een verloskundige.
+> Zwangerschapstest doen | i1
+# Wikipedia | https://de.wikipedia.org/wiki/Schwangerschaft
+
+3899 Wat doet insuline?
+~ insuline | waar wordt insuline gemaakt | hormoon voor bloedsuiker
+= Het is een hormoon uit de alvleesklier dat suiker uit het bloed naar de cellen brengt. Ontbreekt het of werkt het slecht, dan stijgt de bloedsuiker. Dat is diabetes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Insulin
+
+3900 Wat is adrenaline?
+~ adrenaline | adrenalinekick | mijn hart bonkt van de schrik
+= Een stresshormoon uit de bijnieren. Bij gevaar maakt het je meteen alert: het hart klopt sneller en de bloeddruk stijgt. Na de schrik helpen langzaam uitademen en bewegen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Adrenalin
+
+3901 Wat is cortisol?
+~ cortisol | cortisol verlagen | stresshormoon te hoog
+= Een stresshormoon dat 's ochtends hoog is en je wakker maakt. Bij voortdurende stress blijft het hoog. Slaap, bewegen en pauzes helpen, trendy kuren heb je niet nodig.
+> Pauze nemen | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Cortisol
+
+3902 Wat is serotonine?
+~ serotonine | gelukshormoon | serotonine verhogen
+= Een boodschapperstof die stemming, slaap en eetlust beïnvloedt, vaak gelukshormoon genoemd. Het meeste zit in de darm. Daglicht en bewegen doen je stemming goed.
+> Naar buiten gaan | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Serotonin
+
+3903 Wat is dopamine?
+~ dopamine | beloningshormoon | wat doet dopamine in de hersenen
+= Een boodschapperstof in de hersenen voor motivatie en beloning. Is er veel te weinig, dan ontstaan ziektes zoals parkinson.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dopamin
+
+3904 Wat is melatonine?
+~ melatonine | slaaphormoon | melatonine slikken
+= Het slaaphormoon. Je lichaam maakt het als het donker wordt, fel licht in de avond remt het. Slik melatonine niet lang zonder advies van de arts.
+> Telefoon wegleggen | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Melatonin
+
+3905 Wat is testosteron?
+~ testosteron | te weinig testosteron | mannelijk hormoon
+= Het belangrijkste mannelijke geslachtshormoon, van belang voor spieren, baardgroei en zin in seks. Vrouwen hebben er ook wat van. Een tekort stelt alleen de arts vast met bloedonderzoek.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Testosteron
+
+3906 Wat is collageen?
+~ collageen | helpt collageenpoeder | collageen voor de huid
+= Het eiwit dat huid, botten en pezen stevig maakt. Met de jaren wordt het minder. Of poeder veel doet is niet zeker, zonbescherming en niet roken helpen je huid zeker.
+> Zonnebrand opdoen | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Kollagen
+
+3907 Wat doet de milt?
+~ milt | kun je zonder milt leven | waar zit de milt
+= Die zit linksboven in de buik, filtert oude bloedcellen eruit en helpt bij de afweer. Je kunt zonder leven, maar dan heb je extra vaccinaties nodig.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milz
+
+3908 Wat doet de alvleesklier?
+~ alvleesklier | waar zit de alvleesklier | waarvoor dient de pancreas
+= Die ligt achter de maag en maakt verteringssappen en de hormonen voor bloedsuiker, vooral insuline. Hevige pijn boven in de buik tot in de rug moet een arts meteen bekijken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bauchspeicheldrüse
+
+3909 Wat doen de longen?
+~ longen | hoe werkt ademhalen | waarvoor dienen de longen
+= Ze halen zuurstof uit de lucht naar het bloed en geven CO₂ af. Dat gebeurt in vele miljoenen piepkleine longblaasjes. Niet roken en duursport houden ze fit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lunge
+
+3910 Wat doet het hart?
+~ hoe werkt het hart | hoe vaak klopt het hart | hoe groot is het hart
+= Het pompt bloed door het lichaam, ongeveer 60 tot 80 keer per minuut, zo'n 100.000 keer per dag. Het is ongeveer zo groot als je vuist. Bewegen houdt het gezond.
+> Wandelen | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Herz
+
+3911 Wat doen de hersenen?
+~ hoe werken de hersenen | hoe zwaar zijn de hersenen | gebruiken we maar tien procent van onze hersenen
+= Ze sturen denken, gevoelens, beweging en ademhaling met vele miljarden zenuwcellen en wegen ongeveer 1,3 tot 1,4 kilo. Dat we maar tien procent gebruiken klopt niet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gehirn
+
+3912 Wat doet de maag?
+~ hoe werkt de maag | waarvoor dient maagzuur | wat gebeurt er met eten in de maag
+= Die verzamelt het eten, mengt het met zuur en geeft de brij beetje bij beetje door aan de darm. Het zuur doodt ook veel bacteriën.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magen
+
+3913 Hoe is de huid opgebouwd?
+~ lagen van de huid | waaruit bestaat de huid | hoe groot is de huid
+= Uit drie lagen: opperhuid, lederhuid en onderhuid. Met tot twee vierkante meter is het een van de grootste organen. Hij beschermt, koelt en voelt.
+> Huid insmeren | d1
+# Wikipedia | https://de.wikipedia.org/wiki/Haut
+
+3914 Wat zijn pezen en banden?
+~ verschil tussen pees en band | wat is een pees | waarvoor dienen kniebanden
+= Pezen verbinden spier en bot, banden houden botten bij een gewricht samen. Allebei genezen langzaam: geef ze rust na een blessure en bouw daarna rustig op.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sehne_(Anatomie)
+
+3915 Wat zijn lymfeklieren?
+~ opgezette klieren | bult in mijn hals | gezwollen lymfeklier
+= Kleine filters van je afweer, bijvoorbeeld in hals, oksel en lies. Bij een verkoudheid zwellen ze vaak op. Blijft er een langer dan drie tot vier weken dik of is die hard, ga dan naar de huisarts.
+> Lymfeklier controleren | i14
+# Wikipedia | https://de.wikipedia.org/wiki/Lymphknoten
+
+3916 Wat zijn witte bloedcellen?
+~ witte bloedcellen | leukocyten te hoog | verschil tussen witte en rode bloedcellen
+= De afweercellen in het bloed, ze bestrijden bacteriën en virussen. Rode bloedcellen brengen juist zuurstof. Bij infecties zijn de witte vaak verhoogd, de arts legt de waarden uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leukozyt
+
+3917 Wat betekent resuspositief?
+~ resusnegatief zwanger | wat betekent de plus bij mijn bloedgroep
+= Je bloed heeft een bepaald kenmerk, dat heeft in Europa ongeveer 85 procent. Het is belangrijk bij bloedtransfusies en als een resusnegatieve vrouw zwanger is, dat wordt getest.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor

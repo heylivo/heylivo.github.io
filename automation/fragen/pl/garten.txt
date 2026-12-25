@@ -543,3 +543,177 @@
 = Dokarmiaj ptaki, strząsaj ciężki śnieg z gałęzi i co jakiś czas podlej donice w zimowym schronieniu. Zamów nasiona, sprawdź przechowywane warzywa i zaplanuj grządki.
 > Zamówić nasiona | y01-15
 # Tipp
+
+2403 Mój trawnik jest żółty, co robić?
+~ żółty trawnik | sucha trawa | wypalony trawnik
+= Zwykle brakuje wody lub nawozu. Podlewaj raz w tygodniu długo i głęboko zamiast codziennie po trochu i zostawiaj przy koszeniu co najmniej 5 centymetrów. Nawoź wiosną i jesienią.
+> Nawozić trawnik | m6
+# Tipp
+
+2404 Co pomaga na mlecze w trawniku?
+~ mlecze w trawniku | chwasty w trawie | usunąć mniszek
+= Wyrwaj cały korzeń wyrywaczem do chwastów, najlepiej po deszczu. W gęstym trawniku chwasty mają mało miejsca.
+> Usunąć mlecze | i7
+# Tipp
+
+2405 Co pomaga na mączniaka?
+~ mączniak | biały nalot na liściach | mączniak na ogórkach
+= Obetnij chore liście i wyrzuć do odpadów zmieszanych. Resztę spryskuj mieszanką jednej części mleka i dziewięciu wody, kilka razy w tygodniu. Nie sadź za gęsto.
+> Spryskać rośliny na mączniaka | i3
+# Tipp
+
+2406 Co robić z zarazą na pomidorach?
+~ zaraza ziemniaczana na pomidorach | brązowe plamy na pomidorach | pomidory gniją na krzaku
+= Od razu usuń brązowe liście i owoce i wyrzuć do odpadów zmieszanych. Chroń pomidory przed deszczem, podlewaj tylko dołem i usuń najniższe liście.
+> Sprawdzić pomidory | i7
+# Tipp
+
+2407 Co znaczy usuwanie wilków z pomidorów?
+~ wilki na pomidorach | obrywanie pomidorów | pędy boczne pomidora
+= Wyłamujesz małe pędy między łodygą a liściem, póki są młode. Wtedy roślina wkłada siły w owoce. Przy pomidorach krzaczastych i dzikich to zbędne.
+> Usunąć wilki z pomidorów | d7
+# Tipp
+
+2408 Jakie warzywa dobrze rosną obok siebie?
+~ dobre sąsiedztwo warzyw | co sadzić obok pomidorów | warzywa, które się lubią
+= Dobrze razem: marchew i cebula, pomidory i bazylia, truskawki i czosnek. Źle: pomidory i ziemniaki, fasola i cebula.
+> Zaplanować grządkę | y03-01
+# Tipp
+
+2409 Co to jest płodozmian w ogrodzie?
+~ płodozmian | to samo warzywo w tym samym miejscu | co sadzić po pomidorach
+= Nie sadź co roku tego samego warzywa w tym samym miejscu. Najpierw żarłoczne jak kapusta i pomidory, za rok marchew lub sałata, potem fasola lub groch.
+> Zrobić plan grządek | y02-15
+# Tipp
+
+2410 Co robić w ogrodzie w lutym?
+~ ogród w lutym | co siać w lutym | prace w lutym
+= Wysiej paprykę i chili na parapecie, przytnij drzewa owocowe w dni bez mrozu, powieś budki lęgowe i kup nasiona.
+> Wysiać paprykę na rozsadę | y02-15
+# Tipp
+
+2411 Co robić w ogrodzie w kwietniu?
+~ ogród w kwietniu | co siać w kwietniu | prace w kwietniu
+= Siej rzodkiewkę, marchew, szpinak i sałatę, sadź ziemniaki i nawieź trawnik. Pomidory i ogórki przez przymrozki zostają jeszcze w domu.
+> Siać warzywa | y04-05
+# Tipp
+
+2412 Co robić w ogrodzie w maju?
+~ ogród w maju | ogrodnicze prace majowe
+= Po zimnych ogrodnikach, w połowie maja, na dwór mogą iść pomidory, ogórki, cukinie i kwiaty balkonowe. Fasolę i dynię siej teraz wprost do ziemi.
+> Wysadzić pomidory | y05-16
+# Tipp
+
+2413 Co jeszcze siać w czerwcu i lipcu?
+~ siać w czerwcu | siać w lipcu | warzywa na letni siew
+= Fasolka szparagowa, marchew, buraki, rzodkiewka, sałata i boćwina jeszcze zdążą. W lipcu dochodzą jarmuż i kapusta pekińska.
+> Dosiać warzywa | y07-01
+# Tipp
+
+2414 Co robić w ogrodzie w sierpniu?
+~ ogród w sierpniu | co siać w sierpniu
+= Sadź truskawki, siej roszponkę, szpinak i rzodkiewkę i regularnie podlewaj. Wytnij pędy malin, które już owocowały.
+> Siać roszponkę | y08-15
+# Tipp
+
+2415 Co robić w ogrodzie we wrześniu i październiku?
+~ ogród jesienią | ogród w październiku
+= Sadź cebulki i krzewy, zgrab liście z trawnika i wnieś wrażliwe donice. Zostaw kupkę liści dla jeży.
+> Sadzić cebulki kwiatów | y10-01
+# Tipp
+
+2416 Co robić w ogrodzie w listopadzie i grudniu?
+~ ogród w listopadzie | ogród w grudniu | przygotować ogród na zimę
+= Zakręć wodę na zewnątrz, obsyp róże ziemią i owiń donice. Gałązki wiśni ścięte 4 grudnia często kwitną na Boże Narodzenie.
+> Ściąć gałązki wiśni | y12-04
+# Tipp
+
+2417 Co zrobić z liśćmi jesienią?
+~ jesienne liście | grabić liście | gdzie wyrzucić liście
+= Zgrab je z trawnika, ale pod żywopłotem i na rabatach mogą leżeć, chronią ziemię. Trochę idzie na kompost, reszta do odpadów bio.
+> Zgrabić liście | i7
+# Tipp
+
+2418 Czego nie wrzucać na kompost?
+~ co nie na kompost | mięso na kompost
+= Mięsa, ryb, gotowanego jedzenia, chorych roślin i żwirku dla kota. Dobre są resztki warzyw, fusy z kawy, skorupki jaj, liście i trawa w cienkich warstwach.
+> -
+# Tipp
+
+2419 Co to jest ściółkowanie?
+~ ściółkowanie | przykryć ziemię trawą | ściółka na chwasty
+= Przykrywasz ziemię skoszoną trawą, liśćmi lub słomą. Zostaje wilgotna i rośnie mniej chwastów. Wystarczy pięć centymetrów, świeżej trawy tylko dwa.
+> Wyściółkować grządki | m3
+# Tipp
+
+2420 Jak dobrze siać nasiona?
+~ jak głęboko siać | sianie nasion | nasiona potrzebujące światła
+= Zasada: dwa razy głębiej, niż nasiono jest grube. Kiełkujące na świetle, jak sałata i bazylia, tylko dociśnij. Ziemia wilgotna, nie mokra.
+> Podlać siewki | d1
+# Tipp
+
+2421 Dlaczego nasiona nie kiełkują?
+~ nasiona nie wschodzą | czy stare nasiona są dobre | próba kiełkowania
+= Często jest za zimno, za mokro, za sucho albo nasiona są stare. Test: dziesięć nasion na wilgotnym ręczniku papierowym. Jeśli po dziesięciu dniach wzejdzie mniej niż pięć, kup nowe.
+> Sprawdzić próbę nasion | i10
+# Tipp
+
+2422 Jak przesadzić roślinę?
+~ przesadzić kwiatek | kiedy przesadzać
+= Nowa doniczka powinna być około dwóch centymetrów większa i mieć otwór. Strząśnij starą ziemię, wstaw roślinę, dociśnij ziemię i podlej.
+> Przesadzić rośliny | y03-15
+# Tipp
+
+2423 Co robić, gdy przelałem roślinę?
+~ przelana roślina | kwiat stoi w wodzie | gnijące korzenie
+= Wylej wodę z osłonki i wyjmij roślinę z mokrej ziemi. Odetnij miękkie korzenie, daj świeżą ziemię i podlej dopiero, gdy góra będzie sucha.
+> Znów podlać roślinę | i7
+# Tipp
+
+2424 Co pomaga na pleśń na ziemi w doniczce?
+~ pleśń na ziemi w doniczce | biały meszek na ziemi | biały osad na doniczce
+= Zdejmij wierzchnią warstwę, dosyp nowej ziemi i podlewaj rzadziej. Twarde białe skorupy to zwykle tylko kamień z kranówki.
+> Sprawdzić ziemię w doniczkach | i14
+# Tipp
+
+2425 Jakie rośliny do łazienki?
+~ rośliny do łazienki | rośliny do pokoju bez okna | rośliny lubiące wilgoć
+= Paprocie, skrzydłokwiat, epipremnum i zielistka lubią wilgotne powietrze. Zupełnie bez okna żadna roślina nie wytrzyma, wtedy pomoże tylko lampa do roślin.
+> -
+# Tipp
+
+2426 Jakie rośliny na słoneczny balkon?
+~ rośliny na pełne słońce | balkon południowy | kwiaty na gorący balkon
+= Pelargonie, petunie, lawenda, rozmaryn, nasturcje i pomidory. W upały podlewaj rano i wieczorem.
+> Obsadzić balkon | y05-16
+# Tipp
+
+2427 Jakie rośliny na zacieniony balkon?
+~ rośliny do cienia | balkon w cieniu | kwiaty na balkon północny
+= Fuksje, begonie, niecierpki, bluszcz, paprocie i funkie. Szczypiorek, pietruszka i mięta też radzą sobie z małą ilością słońca.
+> Obsadzić balkon | y05-16
+# Tipp
+
+2428 Jak wyhodować awokado z pestki?
+~ wyhodować awokado | pestka awokado w wodzie | roślina z awokado
+= Zawieś pestkę na wykałaczkach do połowy w szklance wody, grubszą stroną w dół. Po czterech do ośmiu tygodniach są korzenie, wtedy do ziemi. Owoców u nas raczej nie da.
+> Zmienić wodę awokado | d7
+# Tipp
+
+2429 Jak wyhodować rzeżuchę lub kiełki?
+~ siać rzeżuchę | kiełki w domu | rzeżucha na wacie
+= Posiej rzeżuchę gęsto na wilgotnej wacie lub ręczniku papierowym i zwilżaj codziennie. Po około tygodniu możesz ścinać.
+> Ściąć rzeżuchę | i7
+# Tipp
+
+2430 Jak odrasta szczypior z dymki?
+~ dymka w wodzie | odrastający szczypior | warzywa, które odrastają
+= Wstaw białe końce z korzeniami do szklanki z odrobiną wody i zmieniaj ją co dwa dni. Po jednym do dwóch tygodni znów możesz ścinać.
+> Zmienić wodę w szklance | i2
+# Tipp
+
+2431 Jak suszyć zioła?
+~ suszenie ziół | powiesić zioła | suszyć miętę i szałwię
+= Zetnij rano, zwiąż małe pęczki i powieś do góry nogami w przewiewnym, ciemnym miejscu. Po jednym do dwóch tygodni szeleszczą, wtedy przesyp do słoika.
+> Przesypać zioła do słoika | i14
+# Tipp
