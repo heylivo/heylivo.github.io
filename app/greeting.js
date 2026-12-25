@@ -1032,11 +1032,13 @@
     if (l && l.n === my) { l.t = text; l.kind = k; }
   }
   function answerAll(text, force, spoken) {
+    var typed = text;
     if (typeof LANG !== "undefined" && LANG === "de") text = deUml(text, true); // "naechste Woche" wie "nächste Woche"
     window.livoSource = null; // Quelle einer Antwort aus der Wissensdatenbank (app.js zeigt den Link)
     window.livoOffer = null; // "Erinnerung eintragen" nur unter der Antwort, die es anbietet (notice.js)
     window.livoGo = null;
     window.livoGuess = null; askedText = text;
+    if (window.livoMl) livoMl.as(typed, text); // Bedeutungssuche (ml.js) gilt nur für genau diese Frage
     // Vorname (name.js): Antwort auf "Wie darf ich dich nennen?", "Ich heiße …", "Vergiss meinen Namen"
     var named = null;
     try { named = force && window.livoName ? livoName.handle(text, simple(text)) : null; } catch (e) { named = null; }
@@ -1101,10 +1103,12 @@
     // "Wie lange ist ein Reisepass gültig?" (sonst nennt die Fristensuche den eigenen Reisepass)
     // Davor der Fragenkatalog (katalog.js): geprüfte Alltagsantworten mit "Erinnerung eintragen"
     var daily = force ? katalog("sure", text) : null;
+    // Bedeutungssuche (ml.js): dieselbe Frage mit anderen Wörtern, Modell und Wörter sind sich einig - auch vor den eigenen Fristen
+    if (!daily && force) daily = katalog("early", text);
     if (daily) { speak(null, daily); return daily; }
     sum = force ? rechnen(text, true) : null; // "Wie viele Zentimeter hat ein Yard?"
     if (sum) { speak(null, sum); return sum; }
-    var sure = force ? wissenSure(text) : null;
+    var sure = force ? wissenSure(text) || wissenEarly(text) : null;
     if (sure) { kind = window.livoKind === "talk" ? "talk" : "wissen"; speak(null, sure); return sure; } // Unterhaltung aus der Datenbank: "talk"
     // "Wann wurde das Telefon erfunden?" fragt nach der Geschichte, nicht nach dem eigenen Handyvertrag
     if (force && PAST[LANG] && PAST[LANG].test(simple(text))) {
@@ -1220,9 +1224,12 @@
     window.livoNoted = false;
     var r = katalog("late", text);
     if (r) return r;
-    try { r = askMode && window.livoWissen ? livoWissen.reply(text) : null; } catch (e) { r = null; }
-    if (r) kind = window.livoKind === "talk" ? "talk" : "wissen";
+    try { r = askMode && window.livoWissen ? livoWissen.reply(text, function () { return katalog("ml", text); }) : null; } catch (e) { r = null; }
+    if (r) kind = window.livoKind === "talk" ? "talk" : window.livoKind === "katalog" ? "katalog" : "wissen";
     return r;
+  }
+  function wissenEarly(text) {
+    try { return askMode && window.livoWissen && livoWissen.early ? livoWissen.early(text) : null; } catch (e) { return null; }
   }
   function wissenSure(text) {
     try { return askMode && window.livoWissen && livoWissen.sure ? livoWissen.sure(text) : null; } catch (e) { return null; }
@@ -1314,7 +1321,7 @@
     if (!hit && lost && (lost.k === "miss" || lost.k === "no")) { var kb = wissenReply(text); if (kb) return kb; if (noted()) { kind = "help:miss"; return noted(); } }
     // "Meine Waschmaschine stinkt": keine eigene Frist gefunden, aber vielleicht eine Alltagsantwort (katalog.js)
     if (!hit && lost && lost.k === "none") { var kat = katalog("late", text); if (kat) return kat;
-      if (askMode && window.livoWissen && livoWissen.pet(text)) { kat = wissenReply(text) || noted(); if (kat) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; return kat; } } }
+      if (askMode && window.livoWissen && (livoWissen.pet(text) || (window.livoKatalog && livoKatalog.near1(text)))) { kat = wissenReply(text) || noted(); if (kat) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; return kat; } } }
     if (!hit && lost) kind = "help:" + lost.k;
     return hit || (lost ? lost.t : answerText(""));
   }

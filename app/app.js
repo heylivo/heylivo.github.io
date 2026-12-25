@@ -786,6 +786,7 @@ function showVoice(ask) {
   // Server-Stimme schon aufwecken, während man spricht - sonst kommt die erste Antwort mit der Browser-Stimme
   if (ask && typeof livoWarm === "function") livoWarm();
   if (ask && window.livoLand) livoLand.load(); // Länderwissen (laender.js)
+  if (ask && window.livoMl) livoMl.load(); // Bedeutungssuche (ml.js)
   if (ask && window.livoKatalog) livoKatalog.load(); // Fragenkatalog (katalog.js), erst hier und jede Gruppe für sich
   if (ask && window.livoWissen) livoWissen.load(); // Wissensdatenbank laden (wissen.js), höchstens alle 12 Stunden neu
   pendingSaid = "";
@@ -970,6 +971,12 @@ function understand(text, spoken, waited) {
       };
       chatMe(full, true); chatStatus("…");
       livoKatalog.load().then(go, go); setTimeout(go, 6000);
+      return;
+    }
+    // Bedeutungssuche (ml.js): die Frage vorab auf dem Gerät rechnen (meist unter 0,2 Sekunden, höchstens 1,5)
+    if (chat && waited !== "ml" && window.livoMl && livoMl.ready() && !(window.livoKatalog && livoKatalog.fast(full))) {
+      chatMe(full, true); chatStatus("…");
+      livoMl.ask(full).then(function () { if (askMode && !sheet.hidden && document.getElementById("chat") === chat) understand(text, spoken, "ml"); });
       return;
     }
     if (chat) { chatStatus(""); chatMe(full); }

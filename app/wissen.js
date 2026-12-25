@@ -149,12 +149,40 @@
     return e.antwort;
   }
 
+  // Bedeutungssuche (ml.js): Antworten der Wissensdatenbank mit bis zu 3 Formulierungen, damit auch die neuen Antworten jeder
+  // Woche gefunden werden. near = Antwort zu Platz und Ähnlichkeit, nur bei sehr ähnlicher Frage
+  var shown = [];
+  function forms() { shown = entries().slice(-300); return shown.map(function (e) { return [e.frage].concat(e.varianten || []).slice(0, 3); }); }
+  function near(text, l) {
+    var m = livoMl.get(text), h = m && m.db && m.db[0], e = h && shown[h[0]];
+    if (!e || !e.antwort || h[1] < 0.72) return null;
+    return h[1] >= 0.88 || bestOf(text, [e], l).s >= 0.4 ? give(e, l) : null;
+  }
+
   root.livoWissen = {
+    forms: forms,
+    // Bedeutungssuche vor den eigenen Fristen (greeting.js): gelernte Antworten, nur wenn auch Wörter passen
+    early: function (text) {
+      var l = lang(), m = root.livoMl && livoMl.get(text), h = m && m.db && m.db[0], e = h && shown[h[0]];
+      if (!e || !e.antwort || e.quelle === "gespraech" || h[1] < 0.73 || simple(text).split(" ").length < 4 || (MINE[l] || MINE.en).test(simple(text))) return null;
+      return h[1] >= 0.88 || bestOf(text, [e], l).s >= 0.25 ? give(e, l) : null;
+    },
+    // Ähnliche Frage für "Meinst du: …?" (katalog.js) - nie bei persönlichen Fragen, nie Unterhaltung
+    meant: function (text, min) {
+      var l = lang(), m = livoMl.get(text), h = m && m.db && m.db[0], e = h && shown[h[0]];
+      return e && e.antwort && e.quelle !== "gespraech" && h[1] >= min && !(MINE[l] || MINE.en).test(simple(text)) ? { q: e.frage, s: h[1] } : null;
+    },
     pet: pet, load: load, tokens: tokens, score: score, best: best, simple: simple, clean: clean,
     // Antwort aus der Datenbank (Quelle in livoSource für app.js) - sonst null, und die Frage wird gemeldet
-    reply: function (text) {
-      var l = lang(), e = best(text, entries(), l);
+    // other = letzte Suche vor dem Melden (Bedeutungssuche im Fragenkatalog, greeting.js)
+    reply: function (text, other) {
+      var l = lang(), e = best(text, entries(), l), r = null;
       if (e && e.antwort) return give(e, l);
+      root.livoNoted = false;
+      if (!(MINE[l] || MINE.en).test(simple(text)) && root.livoMl) r = near(text, l);
+      if (r) return r;
+      r = other ? other() : null;
+      if (r) { root.livoKind = "katalog"; return r; }
       root.livoNoted = log(text); // true = gemeldet: dann sagt Livo "Ich merke mir deine Frage" (greeting.js)
       return null;
     },

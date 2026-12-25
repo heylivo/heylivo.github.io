@@ -1,4 +1,4 @@
-// heylivo: Fragenkatalog in "Frag Livo" (seit 24.12.2026) - ohne KI, ohne Datenbank, die Suche läuft auf dem Gerät.
+// heylivo: Fragenkatalog in "Frag Livo" (seit 24.12.2026) - ohne Datenbank, die Suche läuft auf dem Gerät: erst Regeln (hier), dann Bedeutungssuche (ml.js).
 //   "Wie oft sollte man die Waschmaschine reinigen?" -> Antwort + Knopf "Erinnerung eintragen" (jeden Monat)
 //   "Ist heylivo kostenlos?"                        -> Fragen zu heylivo selbst (Gruppe "heylivo"), vor Bedienung und Kündigung
 // Einträge: app/fragen/<Sprache>/<Gruppe>.json, gebaut und geprüft mit automation/fragen/bauen.mjs - dort ändern, nie hier.
@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 91; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 92; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -606,6 +606,30 @@
     return r.length ? r[0].e.f[0] : "";
   }
 
+  // Bedeutungssuche (ml.js): hits = [[Nr, Ähnlichkeit]] vom Modell. Ähnlich heißt nicht gleich ("Was kostet ein Kilo Kartoffeln?" /
+  // "Wie viel wiegt eine Kartoffel?"), darum: sure = Modell und Wörter sind sich einig -> Antwort; sonst nur "Meinst du: …?"
+  // { e: Eintrag, sure: true/false } oder null. Persönliche Fragen ("Wann ist mein Zahnarzttermin?") nie.
+  var ML_SURE = 0.72, ML_EARLY = 0.76, ML_WORDS = 0.5, ML_GAP = 0.05, ML_MAYBE = 0.64, ML_LOW = 0.55;
+  function meant(text, hits) {
+    var l = lang(), d = data[l], s = simple(text), T = d && typesOf(text, l), my;
+    if (!d || !hits || !hits.length || s.split(" ").length < 2 || L[l].own.test(s) || L[l].never.test(s)) return null;
+    my = L[l].mine.test(s);
+    if (my && T && (T.when || T.long)) return null;
+    if (!d.nr) { d.nr = {}; d.list.forEach(function (y) { d.nr[y.r.i] = y; }); }
+    var h = hits.filter(function (x) { return d.nr[x[0]]; }), a = h[0], b = h[1]; // Antworten für andere Länder fehlen in d.list
+    if (!a || a[1] < ML_LOW) return null;
+    var e = d.nr[a[0]], w = 0, top = 0, fits = !T || !Object.keys(e.types).length || Object.keys(T).some(function (k) { return e.types[k]; });
+    rank(text, l, d).concat(rank(text, l, d, "heylivo")).forEach(function (x) { if (x.e === e.r) w = x.s; else if (x.s > top) top = x.s; });
+    // Nur nachfragen, wenn auch Wörter passen ("Wie lange fliegt man nach Berlin?" ist nicht "Wie weit ist der Mars?")
+    if (a[1] < ML_MAYBE && (w < 0.2 || (b && a[1] - b[1] < 0.04))) return null; // schwach, aber mit klarem Abstand zur zweiten Frage
+    if (a[1] >= ML_MAYBE && a[1] < 0.77 && w < (a[1] < 0.7 ? 0.32 : 0.2)) return null;
+    if (my && !T && a[1] >= 0.78 && w >= 0.45 && s.split(" ").length > 3) my = false; // "Mein Handy ist ins Wasser gefallen" ist keine Frage nach einer Frist
+    return { e: e.r, s: a[1], w: w, sure: !my && fits && !(T && T.cost && !e.types.cost) && a[1] >= (T && T.cost ? 0.8 : ML_SURE) && w >= ML_WORDS && w >= top && a[1] - (b ? b[1] : 0) >= ML_GAP };
+  }
+
+  function byMl(text) { var m = root.livoMl && livoMl.get(text); return m ? meant(text, m.hits) : null; }
+  function dbMl(text) { return root.livoMl && root.livoWissen && livoWissen.meant ? livoWissen.meant(text, ML_MAYBE) : null; }
+
   function country() {
     try { var c = typeof holidayCountry === "function" ? holidayCountry() : ""; if (c) return c; } catch (e) {}
     return typeof HOLIDAY_DEFAULT !== "undefined" ? HOLIDAY_DEFAULT[lang()] || "" : "";
@@ -676,16 +700,33 @@
     },
     // Ganz am Ende, wenn sonst niemand antwortet: etwas großzügiger
     late: function (text) { var r = find(text, { min: LATE }); return r ? give(r) : null; },
+    // Antworten die Regeln schon sicher? Dann wartet app.js nicht auf die Bedeutungssuche
+    fast: function (text) {
+      var a = told, b = root.livoSource, c = root.livoOffer, K = root.livoKatalog, r = false;
+      try { r = !!(K.exact(text) || K.app(text) || K.sure(text)); } catch (e) {}
+      told = a; root.livoSource = b; root.livoOffer = c;
+      return r;
+    },
+    // Zwei zufällige Fragen einer Gruppe (themen.js)
+    some: function (g) {
+      var d = data[lang()], a = d ? d.list.filter(function (y) { return y.r.g === g && y.r.f[0].length < 60; }) : [], n = Math.floor(Math.random() * a.length), m = a.length;
+      return m > 1 ? [a[n].r.f[0], a[(n + 1 + Math.floor(Math.random() * (m - 1))) % m].r.f[0]] : [];
+    },
+    // Die Bedeutungssuche (ml.js, app.js hat die Frage vorab gerechnet)
+    ml: function (text) { var r = byMl(text); return r && r.sure ? give(r.e) : null; },
+    early: function (text) { var r = byMl(text); return r && r.sure && r.s >= ML_EARLY && simple(text).split(" ").length > 3 ? give(r.e) : null; }, // vor den eigenen Fristen: strenger
+    near1: function (text) { return !!(byMl(text) || dbMl(text)); }, // gibt es etwas Ähnliches? (greeting.js: statt "keine Frist gefunden")
     // "Und bei Katzen?" nach einer Antwort aus dem Katalog
     next: function (text) { var r = next(text); return r ? give(r) : null; },
     // Nichts gefunden, aber etwas Ähnliches: { t: "… Meinst du: …?", q: Frage für "Ja" }
     guess: function (text, noted) {
-      var g = guess(text), M = MEAN[lang()];
+      var m = byMl(text), w = dbMl(text), M = MEAN[lang()];
+      var g = w && (!m || w.s > m.s) ? w.q : m ? m.e.f[0] : guess(text);
       return g && M ? { t: M[0].replace("{q}", g) + (noted ? " " + M[1] : ""), q: g } : null;
     },
     // "Warum?" / "Woher weißt du das?" (talk.js): die Quelle der letzten Antwort
     why: function () { return told ? (told.g === "heylivo" ? WHY[lang()][0] : WHY[lang()][told.q ? 1 : 2].replace("{q}", told.q)) : ""; },
     // für automation/fragen/bauen.mjs
-    _: { put: function (l, rows) { data[l] = build(l, rows); }, rank: function (t, l, g) { return rank(t, l, data[l], g); }, find: function (t, o) { return find(t, o); }, guess: guess, next: next, tell: function (r) { told = r; }, groups: GROUPS, SURE: SURE, LATE: LATE }
+    _: { put: function (l, rows) { data[l] = build(l, rows); }, rank: function (t, l, g) { return rank(t, l, data[l], g); }, find: function (t, o) { return find(t, o); }, guess: guess, meant: meant, next: next, tell: function (r) { told = r; }, groups: GROUPS, SURE: SURE, LATE: LATE }
   };
 })(typeof window !== "undefined" ? window : globalThis);
