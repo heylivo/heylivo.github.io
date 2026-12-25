@@ -11,13 +11,13 @@
 # Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
 
 52 Kırmızı şarap lekesi nasıl çıkar?
-~ üstüme şarap döküldü | halıya şarap döküldü | şarap lekesi
+~ üstüme şarap döküldü | halıya şarap döküldü | şarap lekesi | Gömleğime kırmızı şarap döküldü
 = Lekeye hemen bastırarak emdir, ovma. Sonra soğuk suyla durula ve yakında yıka.
 > Lekeye bak | i2
 # Tipp
 
 53 Su ısıtıcısının kireci nasıl çıkar?
-~ kettle kireçlendi | su ısıtıcısı kireç | çaydanlık kireci
+~ kettle kireçlendi | su ısıtıcısı kireç | çaydanlık kireci | Su ısıtıcım kireç dolu
 = Su ve biraz sitrik asitle doldur, soğuk beklet. Sonra iyi durula ve bir kez temiz su kaynat.
 > Su ısıtıcısının kirecini çöz | m2
 # EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
@@ -53,7 +53,7 @@
 # Tipp
 
 83 Çamaşır makinesi ne sıklıkla temizlenir?
-~ çamaşır makinem kokuyor | makine lastiği küflendi | çamaşır makinesi bakımı
+~ çamaşır makinem kokuyor | makine lastiği küflendi | çamaşır makinesi bakımı | Çamaşır makinem kötü kokuyor
 = Yaklaşık ayda bir. Beyazları toz deterjanla 60 derecede yıka. Lastiği kurula, kapağı açık bırak ve filtreyi temizle.
 > Çamaşır makinesini temizle | m1
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
@@ -137,7 +137,7 @@
 # weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
 
 160 Banyodaki küf nasıl temizlenir?
-~ duvarda küf var | banyoda siyah küf | küften kurtulmak
+~ duvarda küf var | banyoda siyah küf | küften kurtulmak | Banyo duvarında küf var
 = Küçük yerler yüzde 70-80'lik alkolle, havalandırarak, ateşsiz ve sigarasız. Yarım metrekareden büyükse ya da alerjin varsa uzman çağır.
 > Banyoda küf var mı bak | m1
 # Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
@@ -149,7 +149,7 @@
 # Tipp
 
 162 Tıkalı gider nasıl açılır?
-~ lavabo tıkandı | su gitmiyor | gider açmak | banyo gideri tıkalı | duşun gideri tıkandı | lavabonun suyu gitmiyor | gider tıkalı | su akıp gitmiyor
+~ lavabo tıkandı | su gitmiyor | gider açmak | banyo gideri tıkalı | duşun gideri tıkandı | lavabonun suyu gitmiyor | gider tıkalı | su akıp gitmiyor | Mutfak lavabosu tıkandı
 = Önce pompayla dene ve sifonu temizle. Olmazsa tesisatçı çağır.
 > Gideri temizle | m3
 # Tipp
@@ -233,7 +233,7 @@
 # Tipp
 
 387 Kokan ayakkabılara ne iyi gelir?
-~ ayakkabım kokuyor | ayak kokusu ayakkabı | ayakkabıdan koku çıkarmak
+~ ayakkabım kokuyor | ayak kokusu ayakkabı | ayakkabıdan koku çıkarmak | Ayakkabılarım kötü kokuyor
 = İçine biraz karbonat serp, gece beklet ve silkele. Her gün aynı çifti giyme.
 > Ayakkabıları havalandır | d7
 # Tipp
@@ -251,7 +251,7 @@
 # Tipp
 
 390 Fırın nasıl temizlenir?
-~ fırın yağlandı | fırın içi temizliği | yanmış fırın
+~ fırın yağlandı | fırın içi temizliği | yanmış fırın | Fırınım çok kirli
 = Karbonat ve sudan macun sür, gece beklet ve nemli bezle sil. Fırın soğuk olmalı.
 > Fırını temizle | m3
 # Tipp
@@ -269,7 +269,7 @@
 # Tipp
 
 393 Dondurucu ne sıklıkla eritilir?
-~ buzluk buz tuttu | derin dondurucu eritmek | buzluğu çözmek
+~ buzluk buz tuttu | derin dondurucu eritmek | buzluğu çözmek | Buzdolabım buz tuttu
 = Yılda yaklaşık bir iki kez ya da epey buz görününce. Az buzla elektrik de daha az gider.
 > Dondurucuyu erit | m6
 # Tipp
@@ -281,7 +281,7 @@
 # Tipp
 
 395 Meyve sineklerine ne iyi gelir?
-~ mutfakta küçük sinekler | sirke sineği | meyve sineğinden kurtulmak | mutfak küçük sineklerle dolu | meyve sinekleri nasıl gider
+~ mutfakta küçük sinekler | sirke sineği | meyve sineğinden kurtulmak | mutfak küçük sineklerle dolu | meyve sinekleri nasıl gider | Mutfağımda her yerde meyve sineği var
 = Bir bardağa sirke, biraz meyve suyu ve bir damla bulaşık deterjanı koy. Olgun meyveyi kaldır ve organik çöpü çıkar.
 > Organik çöpü çıkar | d2
 # Tipp
@@ -347,7 +347,7 @@
 # Tipp
 
 406 Camlar iz bırakmadan nasıl silinir?
-~ camda iz kalıyor | cam nasıl parlatılır | pencere silme yöntemi
+~ camda iz kalıyor | cam nasıl parlatılır | pencere silme yöntemi | Camları silince iz kalıyor
 = Bir damla bulaşık deterjanlı ılık su kullan, camı çekçekle çek ve kenarları bezle kurula.
 > Camları sil | m3
 # Tipp
@@ -377,7 +377,7 @@
 # Tipp
 
 411 Gümüş nasıl temizlenir?
-~ gümüşüm karardı | gümüş kolye parlatmak | gümüş çatal
+~ gümüşüm karardı | gümüş kolye parlatmak | gümüş çatal | Gümüş çatallarım karardı
 = Alüminyum folyolu sıcak suya bir kaşık tuzla koy, birkaç dakikada yine parlar. Taşlı ya da incili takıda yapma.
 > Gümüşü temizle | m6
 # Tipp
@@ -1169,7 +1169,7 @@
 # Tipp
 
 2003 Kazağım çekti, ne yapmalıyım?
-~ çeken kazak | yün yıkamada küçüldü | küçülen giysiyi kurtarma
+~ çeken kazak | yün yıkamada küçüldü | küçülen giysiyi kurtarma | Kazağım yıkanınca çekti
 = Yaklaşık 30 dakika biraz saç kremi eklenmiş ılık suda beklet. Suyunu sık, yavaşça çekerek şekil ver ve yatay kurut. Çok keçeleşmiş yün ne yazık ki kurtulmaz.
 > Kazağa şekil ver | i1
 # Tipp
@@ -1965,3 +1965,9 @@
 = Sıcak su bir santralden ya da çöp yakma tesisinden borularla eve gelir. Kendi kazanın gerekmez, ama genelde şirket değiştiremezsin.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fernwärme
+
+4010 Saçtan sakız nasıl çıkarılır?
+~ saçta sakız | saça yapışan sakız | Saçıma sakız yapıştı
+= Sakız yumuşayana kadar biraz sıvı yağ veya tereyağı sür ve yavaşça tara. Sonra saçı iyice yıka.
+> -
+# Tipp

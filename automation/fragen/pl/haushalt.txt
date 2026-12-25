@@ -269,7 +269,7 @@
 # Tipp
 
 393 Jak często rozmrażać zamrażarkę?
-~ lód w zamrażarce | oblodzony zamrażalnik | rozmrożenie zamrażarki
+~ lód w zamrażarce | oblodzony zamrażalnik | rozmrożenie zamrażarki | Moja lodówka jest cała w lodzie
 = Mniej więcej raz lub dwa razy w roku albo gdy widać wyraźny lód. Z małą ilością lodu zużywa też mniej prądu.
 > Rozmrozić zamrażarkę | m6
 # Tipp
@@ -281,7 +281,7 @@
 # Tipp
 
 395 Co pomaga na muszki owocówki?
-~ muszki w kuchni | owocówki | małe muszki przy owocach | jak pozbyć się muszek owocówek | pełno małych muszek w kuchni
+~ muszki w kuchni | owocówki | małe muszki przy owocach | jak pozbyć się muszek owocówek | pełno małych muszek w kuchni | W kuchni mam wszędzie muszki owocówki
 = Postaw szklankę z octem, odrobiną soku i kroplą płynu do naczyń. Schowaj dojrzałe owoce i wynieś bioodpady.
 > Wynieść bioodpady | d2
 # Tipp
@@ -347,7 +347,7 @@
 # Tipp
 
 406 Jak umyć okna bez smug?
-~ smugi na szybach | mycie okien bez zacieków | płyn do mycia okien domowy
+~ smugi na szybach | mycie okien bez zacieków | płyn do mycia okien domowy | Po myciu okien zostają smugi
 = Weź ciepłą wodę z kroplą płynu do naczyń, ściągnij wodę ściągaczką i wytrzyj brzegi ściereczką.
 > Umyć okna | m3
 # Tipp
@@ -1169,7 +1169,7 @@
 # Tipp
 
 2003 Sweter mi się skurczył, co robić?
-~ wełna skurczyła się w praniu | uratować skurczone ubranie
+~ wełna skurczyła się w praniu | uratować skurczone ubranie | Mój sweter skurczył się w praniu
 = Włóż go na około 30 minut do letniej wody z odrobiną odżywki do włosów. Wyciśnij, delikatnie rozciągnij i susz na płasko. Mocno sfilcowanej wełny niestety nie da się uratować.
 > Rozciągnąć sweter | i1
 # Tipp
@@ -1965,3 +1965,9 @@
 = Gorąca woda płynie rurami z elektrociepłowni lub spalarni do domu. Nie potrzebujesz własnego pieca, ale zwykle nie możesz zmienić dostawcy.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fernwärme
+
+4010 Jak usunąć gumę do żucia z włosów?
+~ guma do żucia we włosach | guma przykleiła się do włosów | Mam gumę do żucia we włosach
+= Wetrzyj trochę oleju kuchennego lub masła, aż guma zmięknie, i delikatnie ją wyczesz. Potem dobrze umyj włosy.
+> -
+# Tipp

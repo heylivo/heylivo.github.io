@@ -173,7 +173,7 @@
 # gesund.bund.de | https://gesund.bund.de/nackenschmerzen
 
 715 Üzerimdeki keneyi nasıl çıkarırım?
-~ kene ısırdı | kene yapıştı | kene çıkarma | bacağımda kene var
+~ kene ısırdı | kene yapıştı | kene çıkarma | bacağımda kene var | Üzerimde kene buldum
 = Kartla ya da cımbızla, ezmeden yavaşça çek; yağ ve yapıştırıcı kullanma. Yeri birkaç hafta gözle. Kızarıklık büyür ya da ateşin çıkarsa doktora git.
 > Kene yerine bak | i14
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
@@ -185,7 +185,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Uykuya dalmaya ne yardım eder?
-~ uyuyamıyorum | uykusuzluk | gece uyku tutmuyor | uykum kaçtı
+~ uyuyamıyorum | uykusuzluk | gece uyku tutmuyor | uykum kaçtı | Geceleri uyuyamıyorum
 = Hep aynı saatte yat, akşam hafif ye ve geç saatte kahve, alkol ve ekrandan kaçın. Haftalarca sürerse doktorunla konuş.
 > Uyku saati | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -251,7 +251,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
 
 730 Kas ağrısına ne iyi gelir?
-~ spordan sonra kaslarım ağrıyor | hamlık | her yerim tutuldu spordan
+~ spordan sonra kaslarım ağrıyor | hamlık | her yerim tutuldu spordan | Kaslarım ağrıyor
 = Genelde yaklaşık dört günde kendiliğinden geçer. Kasları yorma, az hareket et, sıcak birçoğuna iyi gelir. Esnemek neredeyse hiç önlemez.
 > Yeniden spor yap | i4
 # Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
@@ -263,7 +263,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Arı sokarsa ne yapmalıyım?
-~ beni arı soktu | eşek arısı soktu | yaban arısı | arı sokması şişti
+~ beni arı soktu | eşek arısı soktu | yaban arısı | arı sokması şişti | Beni eşek arısı soktu
 = Genelde soğutmak yeter ve şişlik iner. Nefes darlığı, baş dönmesi, yüz şişmesi ya da ağız içinde sokma varsa hemen 112'yi ara.
 > Sokulan yere bak | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -377,7 +377,7 @@
 # infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
 
 1274 Cilt kuruluğuna ne iyi gelir?
-~ cildim kuru | ellerim çatladı | kuru eller | cildim pul pul
+~ cildim kuru | ellerim çatladı | kuru eller | cildim pul pul | Kışın ellerim çok kuru oluyor
 = Kısa ve çok sıcak olmayan suyla yıkan, iyi kurulan ve parfümsüz nemlendirici sür. Yumuşak sabun cildi korur.
 > Krem sür | d1
 # gesund.bund.de | https://gesund.bund.de/trockene-haut
@@ -1157,7 +1157,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 Yanıkta ne yapılır?
-~ elimi yaktım | cilde kaynar su döküldü | yanık ilk yardım
+~ elimi yaktım | cilde kaynar su döküldü | yanık ilk yardım | Tavada elimi yaktım
 = Hemen en az 20 dakika serin suyla soğut, asla buzla değil. Tereyağı ve un sürme, kabarcıkları patlatma. Geniş alanda, yüzde ya da küçük çocukta 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -1991,7 +1991,7 @@
 # gesund.bund.de | https://gesund.bund.de/schweigepflicht
 
 3562 Yanan yağı nasıl söndürürüm?
-~ yanan yağ | mutfakta yağ yangını
+~ yanan yağ | mutfakta yağ yangını | Tavadaki yağ alev aldı
 = Asla suyla değil, patlar. Ocağı kapat ve her şey soğuyana kadar uygun bir kapak koy. Olmazsa dışarı çık, kapıyı kapat ve 112'yi ara.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand

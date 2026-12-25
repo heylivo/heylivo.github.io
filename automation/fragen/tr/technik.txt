@@ -65,7 +65,7 @@
 # t3n | https://t3n.de/news/smartphone-wasserschaden-was-tun-578601/
 
 284 Wifi'm neden bu kadar yavaş?
-~ internet yavaş | kablosuz ağ çekmiyor | wifi zayıf | internet donuyor
+~ internet yavaş | kablosuz ağ çekmiyor | wifi zayıf | internet donuyor | Evde wifi çok yavaş
 = Modemi açıkta ve ortada tut, mobilyanın arkasına koyma. Yeniden başlat ve hızı hemen yanında ölç.
 > İnternet hızını ölç | m6
 # Tipp
@@ -95,7 +95,7 @@
 # Tipp
 
 302 Telefon pili kaç yıl dayanır?
-~ telefon bataryası ömrü | telefon pili çabuk bitiyor | telefon bataryası değiştirmek
+~ telefon bataryası ömrü | telefon pili çabuk bitiyor | telefon bataryası değiştirmek | Telefonumun şarjı hep bitiyor
 = Genelde yaklaşık iki üç yıl. Çok çabuk bitiyorsa yeni telefon yerine yeni pil çoğu zaman değer.
 > Pili kontrol et | m12
 # Tipp
@@ -143,7 +143,7 @@
 # Tipp
 
 310 Bilgisayar yavaşlarsa ne yapmalıyım?
-~ bilgisayarım yavaş | pc kasıyor | laptop çok yavaş | bilgisayar donuyor
+~ bilgisayarım yavaş | pc kasıyor | laptop çok yavaş | bilgisayar donuyor | Bilgisayarım çok yavaş
 = Yeniden başlat ve gereksiz programları kapat. Sonra boş alana bak ve bekleyen güncellemeleri yükle.
 > Bilgisayarı toparla | m3
 # Tipp

@@ -63,3 +63,9 @@
 = Está en el calendario de residuos de tu ayuntamiento, a menudo también en una app. Apunta los días una vez y te lo recuerdo la noche antes.
 > Sacar el cubo de basura | d14
 # Tipp
+
+4012 ¿Qué hago si pierdo la cartera?
+~ cartera perdida | me he quedado sin cartera | he perdido el monedero | He perdido la cartera
+= Bloquea enseguida todas las tarjetas y vuelve a buscar con calma. Pregunta en objetos perdidos, más de una vez. Si falta también el DNI o fue un robo, avisa a la policía.
+> -
+# Sparkasse | https://www.sparkasse.de/pk/ratgeber/finanzplanung/finanzen-und-haushalt/portemonnaie-verloren.html

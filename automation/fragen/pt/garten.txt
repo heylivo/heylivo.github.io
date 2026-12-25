@@ -113,7 +113,7 @@
 # Gartenjournal | https://www.gartenjournal.net/kuebelpflanzen-ueberwintern
 
 277 Como tiro os pulgões?
-~ pulgões nas rosas | bichinhos verdes na planta | eliminar piolho das plantas
+~ pulgões nas rosas | bichinhos verdes na planta | eliminar piolho das plantas | Há pulgões nas minhas plantas
 = Tire-os com um jato de água ou use uma solução suave de água e sabão potássico. Repita ao fim de alguns dias.
 > Tratar outra vez os pulgões | i4
 # Tipp
@@ -281,7 +281,7 @@
 # Tipp
 
 575 Como cuido de uma orquídea depois da flor?
-~ a orquídea já não tem flores | cortar a haste da orquídea | que a orquídea volte a florir
+~ a orquídea já não tem flores | cortar a haste da orquídea | que a orquídea volte a florir | A minha orquídea já não floresce
 = Corte a haste acima do segundo ou terceiro nó enquanto estiver verde. As hastes secas tiram-se inteiras. Ponha-a com luz e sem calor a mais.
 > Regar a orquídea | d7
 # Tipp
@@ -563,7 +563,7 @@
 # Tipp
 
 2406 O que faço contra o míldio do tomate?
-~ míldio do tomate | manchas castanhas nos tomates | os tomates apodrecem na planta
+~ míldio do tomate | manchas castanhas nos tomates | os tomates apodrecem na planta | Os meus tomates têm manchas castanhas
 = Tire logo folhas e frutos castanhos e deite-os no lixo comum. Proteja os tomates da chuva, regue só em baixo e tire as folhas de baixo.
 > Ver se os tomates têm manchas | i7
 # Tipp

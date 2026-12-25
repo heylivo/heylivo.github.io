@@ -11,7 +11,7 @@
 # HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
 
 110 O meu cão pode comer chocolate?
-~ o meu cão comeu chocolate | chocolate e cães | o cão comeu um bombom | cão cacau
+~ chocolate e cães | o cão comeu um bombom | cão cacau
 = Não, o chocolate é tóxico para os cães. Se comeu, ligue logo para um veterinário.
 > Perguntar ao veterinário | i0
 # Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf
@@ -179,7 +179,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
 
 958 O que faço se o meu animal comeu algo tóxico?
-~ o meu cão envenenou-se | o meu gato comeu veneno | intoxicação animal | o cão comeu um comprimido
+~ o meu cão envenenou-se | o meu gato comeu veneno | intoxicação animal | o cão comeu um comprimido | O meu cão comeu chocolate
 = Vá logo ao veterinário ou à clínica e ligue antes. Leve a embalagem ou um resto. Não espere, alguns venenos atuam horas depois.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
@@ -903,3 +903,9 @@
 = A passo cerca de cinco a sete, a trote uns 15 e a galope quase sempre 25 a 50 km/h. Os cavalos de corrida chegam por instantes aos 70 km/h.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hauspferd
+
+4013 O que faço se o gato bebe pouca água?
+~ gato não bebe | o gato não bebe água | O meu gato quase não bebe água
+= Ponha várias taças com água fresca, dê mais comida húmida ou experimente uma fonte. Se não beber nada durante um dia ou parecer fraco, vá ao veterinário.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/dehydratation-bei-katzen

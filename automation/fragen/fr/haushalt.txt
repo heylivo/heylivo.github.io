@@ -11,7 +11,7 @@
 # Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
 
 52 Comment enlever une tache de vin rouge ?
-~ tache de vin rouge | vin sur la nappe | vin renversé sur ma chemise | du vin rouge sur mon canapé | vin rouge sur le tapis
+~ tache de vin rouge | vin sur la nappe | vin renversé sur ma chemise | du vin rouge sur mon canapé | vin rouge sur le tapis | J'ai renversé du vin rouge sur ma chemise
 = Tamponnez tout de suite sans frotter. Rincez ensuite à l’eau froide et lavez vite.
 > Pressing : faire voir la tache | i2
 # Tipp
@@ -269,7 +269,7 @@
 # Tipp
 
 393 Tous les combien dégivrer le congélateur ?
-~ dégivrer le congélateur | glace dans le congélateur | congélateur plein de givre
+~ dégivrer le congélateur | glace dans le congélateur | congélateur plein de givre | Mon frigo est plein de givre
 = Environ une à deux fois par an ou quand il y a nettement de la glace. Avec peu de glace, il consomme aussi moins.
 > Dégivrer le congélateur | m6
 # Tipp
@@ -281,7 +281,7 @@
 # Tipp
 
 395 Que faire contre les mouches des fruits ?
-~ mouches des fruits | moucherons dans la cuisine | drosophiles
+~ mouches des fruits | moucherons dans la cuisine | drosophiles | Il y a des moucherons partout dans ma cuisine
 = Posez un verre avec du vinaigre, un peu de jus et une goutte de liquide vaisselle. Rangez les fruits mûrs et sortez les biodéchets.
 > Sortir les biodéchets | d2
 # Tipp
@@ -1169,7 +1169,7 @@
 # Tipp
 
 2003 Mon pull a rétréci, que faire ?
-~ laine rétrécie au lavage | récupérer un vêtement rétréci
+~ laine rétrécie au lavage | récupérer un vêtement rétréci | Mon pull a rétréci au lavage
 = Laissez-le environ 30 minutes dans de l'eau tiède avec un peu d'après-shampoing. Pressez-le, étirez-le doucement et faites-le sécher à plat. Une laine très feutrée ne se récupère pas.
 > Remettre le pull en forme | i1
 # Tipp
@@ -1959,3 +1959,9 @@
 = L'eau chaude arrive par des tuyaux depuis une centrale ou un incinérateur. Pas besoin de chaudière, mais en général on ne peut pas changer de fournisseur.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fernwärme
+
+4010 Comment enlever un chewing-gum des cheveux ?
+~ chewing-gum dans les cheveux | chewing-gum collé aux cheveux | J'ai un chewing-gum dans les cheveux
+= Massez avec un peu d'huile de cuisine ou de beurre jusqu'à ce que le chewing-gum ramollisse, puis peignez doucement. Lavez bien les cheveux ensuite.
+> -
+# Tipp

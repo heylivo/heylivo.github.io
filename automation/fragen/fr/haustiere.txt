@@ -11,7 +11,7 @@
 # HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
 
 110 Mon chien peut-il manger du chocolat ?
-~ mon chien a mangé du chocolat | chocolat toxique pour chien | chien et chocolat
+~ chocolat toxique pour chien | chien et chocolat
 = Non, le chocolat est toxique pour les chiens. S’il en a mangé, appelez tout de suite un vétérinaire.
 > Demander au vétérinaire | i0
 # Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf
@@ -179,7 +179,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
 
 958 Que faire si mon animal a mangé quelque chose de toxique ?
-~ mon chien est empoisonné | mon chat s’est empoisonné | chien a mangé de la mort-aux-rats
+~ mon chien est empoisonné | mon chat s’est empoisonné | chien a mangé de la mort-aux-rats | Mon chien a mangé du chocolat
 = Allez tout de suite chez le vétérinaire ou à la clinique et appelez avant. Emportez l’emballage ou un reste. N’attendez pas, certains poisons n’agissent que des heures plus tard.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
@@ -903,3 +903,9 @@
 = Au pas cinq à sept km/h, au trot environ 15 et au galop le plus souvent 25 à 50 km/h. Les chevaux de course atteignent brièvement 70 km/h.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hauspferd
+
+4013 Que faire si mon chat ne boit pas assez ?
+~ chat ne boit pas | mon chat boit trop peu | Mon chat ne boit presque pas d'eau
+= Placez plusieurs bols d'eau fraîche, donnez plus de pâtée ou essayez une fontaine. S'il ne boit rien pendant une journée ou semble faible, allez chez le vétérinaire.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/dehydratation-bei-katzen

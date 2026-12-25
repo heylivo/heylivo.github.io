@@ -63,3 +63,9 @@
 = Está no calendário de resíduos do seu município, muitas vezes também numa app. Registe os dias uma vez e eu lembro-o na véspera à noite.
 > Pôr o contentor do lixo na rua | d14
 # Tipp
+
+4012 O que faço se perder a carteira?
+~ carteira perdida | não encontro a carteira | Perdi a carteira
+= Cancele logo todos os cartões e procure outra vez com calma. Pergunte nos perdidos e achados, mais do que uma vez. Se faltar também a identificação ou for roubo, avise a polícia.
+> -
+# Sparkasse | https://www.sparkasse.de/pk/ratgeber/finanzplanung/finanzen-und-haushalt/portemonnaie-verloren.html

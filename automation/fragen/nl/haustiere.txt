@@ -179,7 +179,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
 
 958 Wat doe ik als mijn dier iets giftigs heeft gegeten?
-~ huisdier vergiftigd | hond vergiftigd | kat heeft gif binnen
+~ huisdier vergiftigd | hond vergiftigd | kat heeft gif binnen | Mijn hond heeft chocolade gegeten
 = Ga meteen naar de dierenarts of dierenkliniek en bel van tevoren. Neem de verpakking of een restje mee. Wacht niet af, sommige gifstoffen werken pas uren later.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
@@ -903,3 +903,9 @@
 = In stap ongeveer vijf tot zeven, in draf rond de 15 en in galop meestal 25 tot 50 km/u. Renpaarden halen even tot 70 km/u.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hauspferd
+
+4013 Wat doe ik als mijn kat te weinig drinkt?
+~ kat drinkt niet | kat drinkt geen water | Mijn kat drinkt bijna geen water
+= Zet meerdere bakjes vers water neer, geef meer natvoer of probeer een drinkfontein. Drinkt je kat een dag helemaal niets of is ze slap, ga dan naar de dierenarts.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/dehydratation-bei-katzen

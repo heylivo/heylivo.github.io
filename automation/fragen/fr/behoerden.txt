@@ -63,3 +63,9 @@
 = C’est dans le calendrier des déchets de votre commune, souvent aussi en appli. Notez les jours une fois, et je vous préviens la veille au soir.
 > Sortir la poubelle | d14
 # Tipp
+
+4012 Que faire si je perds mon portefeuille ?
+~ portefeuille perdu | j'ai perdu mon porte-monnaie | J'ai perdu mon portefeuille
+= Faites bloquer tout de suite toutes les cartes et cherchez encore calmement. Demandez aux objets trouvés, plusieurs fois. S'il manque aussi la carte d'identité ou en cas de vol, prévenez la police.
+> -
+# Sparkasse | https://www.sparkasse.de/pk/ratgeber/finanzplanung/finanzen-und-haushalt/portemonnaie-verloren.html

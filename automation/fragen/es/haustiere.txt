@@ -11,7 +11,7 @@
 # HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
 
 110 ¿Puede comer chocolate mi perro?
-~ mi perro ha comido chocolate | chocolate y perros | el perro se comió un bombón | perro cacao
+~ chocolate y perros | el perro se comió un bombón | perro cacao
 = No, el chocolate es tóxico para los perros. Si ha comido, llama enseguida a un veterinario.
 > Preguntar al veterinario | i0
 # Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf
@@ -179,7 +179,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
 
 958 ¿Qué hago si mi mascota ha comido algo tóxico?
-~ mi perro se ha envenenado | mi gato ha comido veneno | intoxicación mascota | perro ha comido una pastilla
+~ mi perro se ha envenenado | mi gato ha comido veneno | intoxicación mascota | perro ha comido una pastilla | Mi perro ha comido chocolate
 = Ve enseguida al veterinario o a la clínica y llama antes. Lleva el envase o un resto. No esperes, algunos venenos actúan horas después.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
@@ -903,3 +903,9 @@
 = Al paso, de cinco a siete km/h; al trote, unos 15, y al galope, casi siempre de 25 a 50 km/h. Los de carreras llegan un momento a 70 km/h.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hauspferd
+
+4013 ¿Qué hago si mi gato bebe poca agua?
+~ gato no bebe agua | mi gato no bebe | Mi gato casi no bebe agua
+= Pon varios cuencos con agua fresca, dale más comida húmeda o prueba una fuente. Si no bebe nada en un día o está decaído, ve al veterinario.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/dehydratation-bei-katzen

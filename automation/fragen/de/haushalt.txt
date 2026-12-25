@@ -239,7 +239,7 @@
 # Tipp
 
 387 Was hilft gegen stinkende Schuhe?
-~ schuhe stinken | schuhe riechen | schuhgeruch | geruch in den schuhen | stinkende turnschuhe | schuhe geruch entfernen | natron in schuhe
+~ schuhe stinken | schuhe riechen | schuhgeruch | geruch in den schuhen | stinkende turnschuhe | schuhe geruch entfernen | natron in schuhe | Meine Schuhe riechen unangenehm
 = Streu etwas Natron hinein, lass es über Nacht wirken und klopf es aus. Trag nicht jeden Tag dasselbe Paar.
 > Schuhe lüften | d7
 # Tipp
@@ -257,7 +257,7 @@
 # Tipp
 
 390 Wie reinige ich den Backofen?
-~ backofen reinigen | backofen sauber machen | ofen putzen | backofen eingebrannt | backofen mit natron reinigen | backofen wie oft reinigen | fett im backofen
+~ backofen reinigen | backofen sauber machen | ofen putzen | backofen eingebrannt | backofen mit natron reinigen | backofen wie oft reinigen | fett im backofen | Der Backofen ist total verkrustet
 = Streich einen Brei aus Natron und Wasser hinein, lass ihn über Nacht wirken und wisch ihn feucht aus. Der Ofen muss dabei kalt sein.
 > Backofen reinigen | m3
 # Tipp
@@ -275,7 +275,7 @@
 # Tipp
 
 393 Wie oft taut man den Gefrierschrank ab?
-~ gefrierschrank abtauen | gefrierfach abtauen | gefrierschrank vereist | eis im gefrierfach | gefriertruhe abtauen wie oft | wann gefrierschrank abtauen | gefrierschrank enteisen
+~ gefrierschrank abtauen | gefrierfach abtauen | gefrierschrank vereist | eis im gefrierfach | gefriertruhe abtauen wie oft | wann gefrierschrank abtauen | gefrierschrank enteisen | Mein Kühlschrank ist vereist
 = Etwa ein- bis zweimal im Jahr oder wenn sich deutlich Eis gebildet hat. Mit wenig Eis verbraucht er auch weniger Strom.
 > Gefrierschrank abtauen | m6
 # Tipp
@@ -287,7 +287,7 @@
 # Tipp
 
 395 Was hilft gegen Fruchtfliegen?
-~ fruchtfliegen | fruchtfliegen loswerden | obstfliegen | kleine fliegen in der küche | fruchtfliegenfalle | obstfliegen bekämpfen | fliegen am obst
+~ fruchtfliegen | fruchtfliegen loswerden | obstfliegen | kleine fliegen in der küche | fruchtfliegenfalle | obstfliegen bekämpfen | fliegen am obst | In meiner Küche sind überall Fruchtfliegen
 = Stell ein Glas mit Essig, etwas Saft und einem Tropfen Spülmittel auf. Räum reifes Obst weg und bring den Biomüll raus.
 > Biomüll rausbringen | d2
 # Tipp
@@ -1181,7 +1181,7 @@
 # Tipp
 
 2003 Mein Pullover ist eingelaufen, was tun?
-~ pullover zu heiß gewaschen | wollpulli geschrumpft | pulli ist plötzlich zu klein | eingelaufene wolle retten | kleidung wieder größer machen
+~ pullover zu heiß gewaschen | wollpulli geschrumpft | pulli ist plötzlich zu klein | eingelaufene wolle retten | kleidung wieder größer machen | Mein Pullover ist beim Waschen eingelaufen
 = Leg ihn etwa 30 Minuten in lauwarmes Wasser mit etwas Haarspülung. Drück ihn aus, zieh ihn vorsichtig in Form und trockne ihn liegend. Stark verfilzte Wolle ist leider nicht zu retten.
 > Pullover in Form ziehen | i1
 # Tipp
@@ -2193,3 +2193,9 @@
 = Heißes Wasser kommt durch Rohre von einem Kraftwerk oder einer Müllverbrennung ins Haus. Du brauchst keinen eigenen Kessel, kannst den Anbieter aber meist nicht wechseln.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fernwärme
+
+4010 Wie bekomme ich Kaugummi aus den Haaren?
+~ kaugummi in den haaren | kaugummi klebt im haar | kind hat kaugummi im haar | Ich habe Kaugummi in den Haaren
+= Massier etwas Speiseöl oder Butter ein, bis der Kaugummi weich wird, und kämm ihn vorsichtig heraus. Danach die Haare gut waschen.
+> -
+# Tipp

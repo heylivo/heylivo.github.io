@@ -11,7 +11,7 @@
 # HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
 
 110 Köpeğim çikolata yiyebilir mi?
-~ köpeğim çikolata yedi | köpek çikolata yerse | köpeklere çikolata zararlı mı
+~ köpek çikolata yerse | köpeklere çikolata zararlı mı
 = Hayır, çikolata köpekler için zehirlidir. Yediyse hemen bir veteriner ara.
 > Veterinere sor | i0
 # Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf
@@ -179,7 +179,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
 
 958 Hayvanım zehirli bir şey yerse ne yapmalıyım?
-~ köpeğim zehir yedi | kedim zehirlendi | hayvan zehirlenmesi | fare zehri yedi
+~ köpeğim zehir yedi | kedim zehirlendi | hayvan zehirlenmesi | fare zehri yedi | Köpeğim çikolata yedi
 = Hemen veterinere ya da hayvan hastanesine git, önceden ara. Paketi ya da bir parçasını götür. Bekleme, bazı zehirler saatler sonra etki eder.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
@@ -903,3 +903,9 @@
 = Adımda beş ile yedi, tırısta yaklaşık 15, dörtnalda çoğu zaman 25 ile 50 km/s. Yarış atları kısa süre 70 km/s'ye ulaşır.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hauspferd
+
+4013 Kedim az su içiyorsa ne yapmalıyım?
+~ kedi su içmiyor | kedi az su içiyor | Kedim neredeyse hiç su içmiyor
+= Birkaç kap taze su koy, daha çok yaş mama ver veya su pınarı dene. Bir gün hiç içmezse ya da halsizse veterinere git.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/dehydratation-bei-katzen

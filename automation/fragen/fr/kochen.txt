@@ -305,7 +305,7 @@
 # Tipp
 
 360 Comment conserver les bananes ?
-~ bananes au frigo | bananes qui noircissent | où ranger les bananes
+~ bananes au frigo | bananes qui noircissent | où ranger les bananes | Mes bananes brunissent trop vite
 = À température ambiante et pas à côté des pommes, sinon elles mûrissent plus vite. Les brunes vont bien pour un cake à la banane.
 > Acheter des bananes | d7
 # Tipp
@@ -3603,3 +3603,9 @@
 = Beaucoup de glace dans un verre à vin, trois parts de prosecco, deux d'Aperol, une d'eau gazeuse et une tranche d'orange. Ensuite, ne prenez plus le volant.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Aperol
+
+4011 Pourquoi mon gâteau retombe-t-il ?
+~ gâteau qui retombe | gâteau affaissé au milieu | Mon gâteau est retombé au milieu
+= Souvent, il n'était pas cuit au centre ou le four a été ouvert trop tôt. Gardez-le fermé la première demi-heure, testez avec un cure-dent et ne mettez pas trop de levure.
+> -
+# Tipp

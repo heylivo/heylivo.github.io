@@ -173,7 +173,7 @@
 # gesund.bund.de | https://gesund.bund.de/nackenschmerzen
 
 715 How do I remove a tick?
-~ remove a tick | tick bite | i have a tick | tick on my skin
+~ remove a tick | tick bite | i have a tick | tick on my skin | I found a tick
 = Pull it out slowly with a tick card or tweezers without squeezing it, and use no oil or glue. Watch the spot for a few weeks. If the redness spreads or you get a fever, see a doctor.
 > Check the tick bite | i14
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
@@ -377,7 +377,7 @@
 # infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
 
 1274 What helps with dry skin?
-~ dry skin | dry hands | cracked hands | flaky skin | itchy dry skin
+~ dry skin | dry hands | cracked hands | flaky skin | itchy dry skin | My hands are so dry in winter
 = Shower briefly and not too hot, dry yourself well and use a moisturising cream without perfume. Mild soap is kinder to the skin.
 > Moisturise the skin | d1
 # gesund.bund.de | https://gesund.bund.de/trockene-haut
@@ -1157,7 +1157,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 What to do for a burn or scald?
-~ burned my hand | hot water on skin | burn first aid
+~ burned my hand | hot water on skin | burn first aid | I burned myself on the pan
 = Cool it at once with cool water for at least 20 minutes, never with ice. No butter or flour, and don't open blisters. For large areas, the face or small children call 112, 999 or 911.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/

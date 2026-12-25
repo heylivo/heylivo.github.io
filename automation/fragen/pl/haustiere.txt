@@ -11,7 +11,7 @@
 # HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
 
 110 Czy mój pies może jeść czekoladę?
-~ pies zjadł czekoladę | czekolada dla psa | czekolada trująca dla psa | mój pies zjadł czekoladę | pies zjadł tabliczkę czekolady
+~ pies zjadł czekoladę | czekolada dla psa | czekolada trująca dla psa | pies zjadł tabliczkę czekolady
 = Nie, czekolada jest dla psów trująca. Jeśli ją zjadł, od razu zadzwoń do weterynarza.
 > Zapytać weterynarza | i0
 # Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf
@@ -179,7 +179,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
 
 958 Co robić, gdy zwierzę zjadło coś trującego?
-~ zwierzę się zatruło | pies zjadł truciznę | kot otruty
+~ zwierzę się zatruło | pies zjadł truciznę | kot otruty | Mój pies zjadł czekoladę
 = Jedź od razu do weterynarza lub kliniki i zadzwoń po drodze. Weź opakowanie lub resztkę. Nie czekaj, niektóre trucizny działają dopiero po godzinach.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
@@ -903,3 +903,9 @@
 = Stępem około pięciu do siedmiu, kłusem około 15, a galopem zwykle 25 do 50 km/h. Konie wyścigowe osiągają na krótko do 70 km/h.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hauspferd
+
+4013 Co robić, gdy kot za mało pije?
+~ kot nie pije | kot nie pije wody | Mój kot prawie nie pije wody
+= Postaw kilka misek ze świeżą wodą, dawaj więcej mokrej karmy albo spróbuj poidełka. Jeśli przez dzień nic nie pije albo jest osowiały, idź do weterynarza.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/dehydratation-bei-katzen

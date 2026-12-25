@@ -137,7 +137,7 @@
 # weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
 
 160 Come tolgo la muffa dal bagno?
-~ muffa nella doccia | macchie nere in bagno | muffa sul muro | muffa sul silicone
+~ muffa nella doccia | macchie nere in bagno | muffa sul muro | muffa sul silicone | C'è muffa sulla parete del bagno
 = Pulisci le piccole macchie con alcol al 70–80 per cento, arieggia, niente fiamme e non fumare. Se è più di mezzo metro quadrato o hai allergie, chiama degli esperti.
 > Controllare la muffa in bagno | m1
 # Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
@@ -269,7 +269,7 @@
 # Tipp
 
 393 Ogni quanto si sbrina il congelatore?
-~ sbrinare il freezer | ghiaccio nel congelatore | freezer pieno di ghiaccio
+~ sbrinare il freezer | ghiaccio nel congelatore | freezer pieno di ghiaccio | Il mio frigorifero è pieno di ghiaccio
 = Circa una o due volte all’anno o quando si è formato molto ghiaccio. Con poco ghiaccio consuma anche meno corrente.
 > Sbrinare il congelatore | m6
 # Tipp
@@ -377,7 +377,7 @@
 # Tipp
 
 411 Come pulisco le posate d’argento?
-~ argento annerito | lucidare l’argento | argento nero
+~ argento annerito | lucidare l’argento | argento nero | Le mie posate d'argento sono diventate nere
 = Mettile con un foglio di alluminio e un cucchiaio di sale in acqua calda, dopo pochi minuti brillano di nuovo. Non con gioielli con pietre o perle.
 > Lucidare l’argento | m6
 # Tipp
@@ -1169,7 +1169,7 @@
 # Tipp
 
 2003 Il mio maglione si è ristretto, che faccio?
-~ lana infeltrita in lavatrice | recuperare un capo ristretto
+~ lana infeltrita in lavatrice | recuperare un capo ristretto | Il mio maglione si è ristretto in lavatrice
 = Mettilo per circa 30 minuti in acqua tiepida con un po' di balsamo. Strizzalo, tiralo con delicatezza in forma e fallo asciugare in piano. La lana molto infeltrita purtroppo non si recupera.
 > Rimettere in forma il maglione | i1
 # Tipp
@@ -1965,3 +1965,9 @@
 = L'acqua calda arriva in tubi da una centrale o da un termovalorizzatore. Non serve la caldaia, ma di solito non puoi cambiare fornitore.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fernwärme
+
+4010 Come tolgo una gomma da masticare dai capelli?
+~ gomma da masticare nei capelli | chewing gum nei capelli | Ho una gomma da masticare nei capelli
+= Massaggia un po' d'olio da cucina o di burro finché la gomma si ammorbidisce, poi pettina con delicatezza. Alla fine lava bene i capelli.
+> -
+# Tipp

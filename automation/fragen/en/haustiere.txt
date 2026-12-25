@@ -179,7 +179,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
 
 958 What do I do if my pet ate something poisonous?
-~ dog ate something poisonous | pet poisoned | dog poisoned | cat poisoned | poisoning pet
+~ dog ate something poisonous | pet poisoned | dog poisoned | cat poisoned | poisoning pet | My dog ate chocolate
 = Go straight to the vet or animal hospital and call ahead. Take the pack or a leftover with you. Don't wait, some poisons only work hours later.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
@@ -891,3 +891,9 @@
 = Walking about five to seven km/h, trotting around 15 and galloping usually 25 to 50 km/h. Racehorses briefly reach up to 70 km/h.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hauspferd
+
+4013 What do I do if my cat doesn't drink enough?
+~ cat not drinking | cat won't drink water | cat drinks too little | My cat hardly drinks any water
+= Put out several bowls of fresh water, give more wet food or try a drinking fountain. If it drinks nothing at all for a day or seems weak, see the vet.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/dehydratation-bei-katzen

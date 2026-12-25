@@ -173,7 +173,7 @@
 # gesund.bund.de | https://gesund.bund.de/nackenschmerzen
 
 715 Come tolgo una zecca?
-~ zecca sulla pelle | mi ha morso una zecca | puntura di zecca | staccare la zecca
+~ zecca sulla pelle | mi ha morso una zecca | puntura di zecca | staccare la zecca | Ho trovato una zecca
 = Tirala via piano con la pinzetta o la tessera per zecche, senza schiacciarla, e non usare olio o colla. Osserva il punto per alcune settimane. Se il rossore si allarga o hai la febbre, vai dal medico.
 > Controllare la puntura di zecca | i14
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
@@ -377,7 +377,7 @@
 # infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
 
 1274 Cosa aiuta contro la pelle secca?
-~ pelle che si squama | mani screpolate | pelle che tira | crema idratante
+~ pelle che si squama | mani screpolate | pelle che tira | crema idratante | D'inverno ho le mani molto secche
 = Fai docce brevi e non troppo calde, asciugati bene e metti una crema idratante senza profumo. Un sapone delicato rispetta la pelle.
 > Mettere la crema | d1
 # gesund.bund.de | https://gesund.bund.de/trockene-haut
@@ -1157,7 +1157,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 Cosa fare con una scottatura?
-~ mi sono bruciato la mano | acqua bollente sulla pelle | ustione primo soccorso
+~ mi sono bruciato la mano | acqua bollente sulla pelle | ustione primo soccorso | Mi sono bruciato con la padella
 = Raffredda subito con acqua fresca per almeno 20 minuti, mai col ghiaccio. Niente burro né farina, non aprire le vesciche. Se è grande, sul viso o in bambini piccoli, 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -1991,7 +1991,7 @@
 # gesund.bund.de | https://gesund.bund.de/schweigepflicht
 
 3562 Come spengo l'olio in fiamme?
-~ la padella brucia | incendio in cucina con l'olio
+~ la padella brucia | incendio in cucina con l'olio | L'olio nella padella ha preso fuoco
 = Mai con l'acqua, esplode. Spegni il fornello e metti un coperchio adatto finché tutto si raffredda. Se non funziona, esci, chiudi la porta e chiama il 112.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand

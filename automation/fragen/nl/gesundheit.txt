@@ -173,7 +173,7 @@
 # gesund.bund.de | https://gesund.bund.de/nackenschmerzen
 
 715 Hoe haal ik een teek weg?
-~ teek verwijderen | tekenbeet | ik heb een teek | ik heb een teek op mijn been | er zit een teek in mijn huid
+~ teek verwijderen | tekenbeet | ik heb een teek | ik heb een teek op mijn been | er zit een teek in mijn huid | Ik heb een teek gevonden
 = Trek hem met een tekenkaart of pincet langzaam eruit zonder hem plat te knijpen en gebruik geen olie of lijm. Houd de plek een paar weken in de gaten. Wordt de rode plek groter of krijg je koorts, ga dan naar de arts.
 > Tekenbeet controleren | i14
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
@@ -251,7 +251,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
 
 730 Wat helpt tegen spierpijn?
-~ spierpijn na sporten | zere spieren | stijve benen na training
+~ spierpijn na sporten | zere spieren | stijve benen na training | Ik heb spierpijn
 = Het gaat meestal in ongeveer vier dagen vanzelf weg. Ontzie de spieren en beweeg alleen licht, warmte doet velen goed. Rekken voorkomt het nauwelijks.
 > Weer trainen | i4
 # Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
@@ -377,7 +377,7 @@
 # infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
 
 1274 Wat helpt tegen een droge huid?
-~ droge huid | schilferige huid | huid trekt | droge handen
+~ droge huid | schilferige huid | huid trekt | droge handen | Mijn handen zijn zo droog in de winter
 = Douche kort en niet te heet, droog je goed af en smeer een vochtinbrengende crème zonder parfum. Milde zeep spaart de huid.
 > Huid insmeren | d1
 # gesund.bund.de | https://gesund.bund.de/trockene-haut
@@ -1157,7 +1157,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 Wat doe ik bij een brandwond?
-~ hand verbrand | heet water op de huid | eerste hulp verbranding
+~ hand verbrand | heet water op de huid | eerste hulp verbranding | Ik heb me verbrand aan de pan
 = Meteen minstens 20 minuten koelen met koel water, nooit met ijs. Geen boter of meel en blaren niet openmaken. Bij grote plekken, het gezicht of kleine kinderen 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/

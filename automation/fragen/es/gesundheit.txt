@@ -185,7 +185,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 ¿Qué ayuda para dormirse?
-~ no puedo dormir | insomnio | doy vueltas en la cama | me cuesta conciliar el sueño
+~ no puedo dormir | insomnio | doy vueltas en la cama | me cuesta conciliar el sueño | No puedo dormir por la noche
 = Acuéstate siempre a la misma hora, cena ligero y evita café, alcohol y pantallas tarde. Si dura semanas, habla con tu médico.
 > Hora de dormir | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -377,7 +377,7 @@
 # infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
 
 1274 ¿Qué ayuda contra la piel seca?
-~ manos secas | piel áspera | piel agrietada | se me pela la piel
+~ manos secas | piel áspera | piel agrietada | se me pela la piel | Tengo las manos muy secas en invierno
 = Dúchate poco rato y no muy caliente, sécate bien y ponte crema hidratante sin perfume. Un jabón suave cuida la piel.
 > Ponerse crema | d1
 # gesund.bund.de | https://gesund.bund.de/trockene-haut
@@ -1157,7 +1157,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 ¿Qué hacer con una quemadura?
-~ me he quemado la mano | agua hirviendo en la piel | primeros auxilios quemadura
+~ me he quemado la mano | agua hirviendo en la piel | primeros auxilios quemadura | Me he quemado con la sartén
 = Enfría enseguida con agua fresca al menos 20 minutos, nunca con hielo. Ni mantequilla ni harina, y no abras ampollas. Si es grande, en la cara o en niños pequeños, 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -1991,7 +1991,7 @@
 # gesund.bund.de | https://gesund.bund.de/schweigepflicht
 
 3562 ¿Cómo apago aceite ardiendo?
-~ aceite ardiendo | se quema la sartén | fuego en la cocina con aceite
+~ aceite ardiendo | se quema la sartén | fuego en la cocina con aceite | El aceite de la sartén está ardiendo
 = Nunca con agua, explota. Apaga el fuego y pon una tapa que encaje hasta que todo se enfríe. Si no funciona, sal, cierra la puerta y llama al 112.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand

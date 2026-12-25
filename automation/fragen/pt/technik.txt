@@ -59,13 +59,13 @@
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/handy-diebstahl
 
 283 O que faço se o telemóvel caiu à água?
-~ telemóvel molhado | telefone na sanita | água no telemóvel | arroz para o telemóvel
+~ telemóvel molhado | telefone na sanita | água no telemóvel | arroz para o telemóvel | O meu telemóvel caiu à água
 = Desligue-o logo, seque-o e não o carregue. Deixe-o secar ao ar, sem secador e sem arroz.
 > Experimentar o telemóvel já seco | i2
 # t3n | https://t3n.de/news/smartphone-wasserschaden-was-tun-578601/
 
 284 Porque está o meu wifi tão lento?
-~ internet lenta | wifi fraco | mau sinal de wifi | o filme está sempre a parar
+~ internet lenta | wifi fraco | mau sinal de wifi | o filme está sempre a parar | O wifi em casa está muito lento
 = Ponha o router livre e no centro, não atrás de móveis. Reinicie-o e meça a velocidade mesmo ao lado.
 > Medir a velocidade da internet | m6
 # Tipp
@@ -95,7 +95,7 @@
 # Tipp
 
 302 Quanto dura a bateria de um telemóvel?
-~ trocar a bateria do telemóvel | vida da bateria do telefone | bateria do telemóvel velha
+~ trocar a bateria do telemóvel | vida da bateria do telefone | bateria do telemóvel velha | A bateria do meu telemóvel está sempre vazia
 = Quase sempre uns dois ou três anos. Se se esvazia muito depressa, muitas vezes compensa uma bateria nova em vez de outro telemóvel.
 > Verificar a bateria | m12
 # Tipp
@@ -143,7 +143,7 @@
 # Tipp
 
 310 O que faço se o computador está lento?
-~ o pc demora muito | portátil lento | acelerar o computador
+~ o pc demora muito | portátil lento | acelerar o computador | O meu computador está muito lento
 = Reinicie-o e feche os programas de que não precisa. Veja depois o espaço livre e instale as atualizações pendentes.
 > Arrumar o computador | m3
 # Tipp

@@ -113,7 +113,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/spannungskopfschmerzen.html
 
 705 O que faço se deitar sangue do nariz?
-~ hemorragia nasal | sangue pelo nariz | o nariz não para de sangrar
+~ hemorragia nasal | sangue pelo nariz | o nariz não para de sangrar | Estou a sangrar do nariz
 = Sente-se direito, incline a cabeça um pouco para a frente e aperte com força as asas do nariz alguns minutos. Se continuar a sangrar, precisa de um médico, na Alemanha por exemplo pelo 116117.
 > Ligar ao médico | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
@@ -173,7 +173,7 @@
 # gesund.bund.de | https://gesund.bund.de/nackenschmerzen
 
 715 Como tiro uma carraça de mim?
-~ uma carraça mordeu-me | tenho uma carraça na perna | carraça na pele
+~ uma carraça mordeu-me | tenho uma carraça na perna | carraça na pele | Encontrei uma carraça
 = Tire-a devagar com cartão ou pinça, sem a esmagar, e sem óleo nem cola. Vigie o sítio algumas semanas. Se a vermelhidão crescer ou tiver febre, vá ao médico.
 > Ver a mordedura da carraça | i14
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
@@ -185,7 +185,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 O que ajuda a adormecer?
-~ não consigo dormir | insónia | dou voltas na cama | custa-me pegar no sono | como durmo melhor | dormir melhor | durmo mal
+~ não consigo dormir | insónia | dou voltas na cama | custa-me pegar no sono | como durmo melhor | dormir melhor | durmo mal | Não consigo dormir à noite
 = Deite-se sempre à mesma hora, jante leve e evite café, álcool e ecrãs tarde. Se durar semanas, fale com o seu médico.
 > Hora de dormir | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -245,13 +245,13 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
 
 729 O que ajuda contra os soluços?
-~ tenho soluços | tirar os soluços
+~ tenho soluços | tirar os soluços | Estou com soluços
 = Muitas vezes ajuda suster a respiração uns 30 segundos ou beber devagar aos golinhos. Se não parar durante muito tempo, pergunte ao médico.
 > Vigiar os soluços | i1
 # Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
 
 730 O que ajuda contra as dores musculares do treino?
-~ doem-me os músculos depois do desporto | dor muscular | corpo dorido do ginásio
+~ doem-me os músculos depois do desporto | dor muscular | corpo dorido do ginásio | Tenho dores musculares
 = Passam sozinhas quase sempre em uns quatro dias. Poupe os músculos e mexa-se só um pouco, o calor faz bem a muitos. Alongar quase não as evita.
 > Voltar a treinar | i4
 # Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
@@ -263,7 +263,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 O que faço com uma picada de vespa?
-~ picou-me uma abelha | picada inchada | vespa na boca
+~ picou-me uma abelha | picada inchada | vespa na boca | Fui picado por uma vespa
 = Quase sempre basta arrefecer e o inchaço baixa. Com falta de ar, tonturas, cara inchada ou uma picada na boca, ligue logo para o 112.
 > Ver a picada | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -377,7 +377,7 @@
 # infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
 
 1274 O que ajuda contra a pele seca?
-~ mãos secas | pele áspera | pele gretada | a pele descama
+~ mãos secas | pele áspera | pele gretada | a pele descama | As minhas mãos ficam muito secas no inverno
 = Tome duches curtos e não muito quentes, seque-se bem e ponha creme hidratante sem perfume. Um sabonete suave cuida da pele.
 > Pôr creme | d1
 # gesund.bund.de | https://gesund.bund.de/trockene-haut
@@ -1157,7 +1157,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 O que fazer numa queimadura?
-~ queimei a mão | água a ferver na pele | queimadura primeiros socorros
+~ queimei a mão | água a ferver na pele | queimadura primeiros socorros | Queimei-me na frigideira
 = Arrefeça logo com água fresca pelo menos 20 minutos, nunca com gelo. Nem manteiga nem farinha, e não abra as bolhas. Se for grande, na cara ou em crianças pequenas, 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -1991,7 +1991,7 @@
 # gesund.bund.de | https://gesund.bund.de/schweigepflicht
 
 3562 Como apago óleo a arder?
-~ óleo a arder | a frigideira está a arder | incêndio na cozinha com óleo
+~ óleo a arder | a frigideira está a arder | incêndio na cozinha com óleo | O óleo na frigideira está a arder
 = Nunca com água, explode. Desligue o fogão e ponha uma tampa que sirva até tudo arrefecer. Se não resultar, saia, feche a porta e ligue 112.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand

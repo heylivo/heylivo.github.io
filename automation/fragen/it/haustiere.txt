@@ -179,7 +179,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/was-ist-giftig-fuer-katzen/
 
 958 Cosa fare se il mio animale ha mangiato qualcosa di velenoso?
-~ avvelenamento del cane | il gatto è avvelenato | il cane ha mangiato un’esca | bocconi avvelenati
+~ avvelenamento del cane | il gatto è avvelenato | il cane ha mangiato un’esca | bocconi avvelenati | Il mio cane ha mangiato cioccolato
 = Vai subito dal veterinario o in clinica e chiama prima. Porta la confezione o un resto. Non aspettare, alcuni veleni agiscono solo dopo ore.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/vergiftungen-bei-haustieren/
@@ -903,3 +903,9 @@
 = Al passo da cinque a sette km/h, al trotto circa 15 e al galoppo di solito da 25 a 50 km/h. I cavalli da corsa toccano per poco i 70 km/h.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hauspferd
+
+4013 Cosa faccio se il gatto beve poco?
+~ gatto non beve | il gatto beve poca acqua | Il mio gatto non beve quasi acqua
+= Metti più ciotole di acqua fresca, dai più cibo umido o prova una fontanella. Se non beve nulla per un giorno o sembra debole, vai dal veterinario.
+> -
+# zooplus Magazin | https://www.zooplus.de/magazin/katze/katzengesundheit-pflege/dehydratation-bei-katzen

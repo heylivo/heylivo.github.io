@@ -149,7 +149,7 @@
 # Tipp
 
 162 ¿Cómo desatasco un desagüe?
-~ fregadero atascado | el agua no baja | ducha atascada | tubería tapada | la ducha no traga | el lavabo no traga
+~ fregadero atascado | el agua no baja | ducha atascada | tubería tapada | la ducha no traga | el lavabo no traga | El desagüe de la cocina está atascado
 = Prueba primero con un desatascador y limpia el sifón. Si no ayuda, llama a un fontanero.
 > Limpiar el desagüe | m3
 # Tipp
@@ -233,7 +233,7 @@
 # Tipp
 
 387 ¿Qué ayuda contra los zapatos que huelen?
-~ me huelen los zapatos | zapatillas apestosas | olor a pies en los zapatos
+~ me huelen los zapatos | zapatillas apestosas | olor a pies en los zapatos | Mis zapatos huelen mal
 = Echa un poco de bicarbonato dentro, deja que actúe toda la noche y sacúdelos. No te pongas cada día el mismo par.
 > Airear los zapatos | d7
 # Tipp
@@ -269,7 +269,7 @@
 # Tipp
 
 393 ¿Cada cuánto se descongela el congelador?
-~ quitar el hielo del congelador | congelador con mucho hielo
+~ quitar el hielo del congelador | congelador con mucho hielo | Mi nevera está llena de hielo
 = Una o dos veces al año más o menos, o cuando se vea bastante hielo. Con poco hielo gasta también menos luz.
 > Descongelar el congelador | m6
 # Tipp
@@ -347,7 +347,7 @@
 # Tipp
 
 406 ¿Cómo limpio las ventanas sin marcas?
-~ cristales con marcas | limpiar cristales sin rayas
+~ cristales con marcas | limpiar cristales sin rayas | Las ventanas me quedan con marcas después de limpiarlas
 = Usa agua templada con una gota de lavavajillas, pasa una rasqueta por el cristal y seca los bordes con un paño.
 > Limpiar las ventanas | m3
 # Tipp
@@ -377,7 +377,7 @@
 # Tipp
 
 411 ¿Cómo limpio la plata?
-~ cubiertos de plata negros | plata oscura | abrillantar plata
+~ cubiertos de plata negros | plata oscura | abrillantar plata | Mis cubiertos de plata se han puesto negros
 = Ponla en agua caliente con papel de aluminio y una cucharada de sal, en pocos minutos brilla otra vez. No con joyas con piedras o perlas.
 > Limpiar la plata | m6
 # Tipp
@@ -1169,7 +1169,7 @@
 # Tipp
 
 2003 Se me ha encogido un jersey, ¿qué hago?
-~ jersey encogido | la lana encogió al lavar | recuperar ropa encogida
+~ jersey encogido | la lana encogió al lavar | recuperar ropa encogida | Mi jersey ha encogido al lavarlo
 = Ponlo unos 30 minutos en agua tibia con un poco de acondicionador. Escúrrelo, estíralo con cuidado y sécalo en horizontal. La lana muy apelmazada ya no tiene arreglo.
 > Dar forma al jersey | i1
 # Tipp
@@ -1965,3 +1965,9 @@
 = El agua caliente llega por tuberías desde una central o una incineradora. No necesitas caldera, pero normalmente no puedes cambiar de compañía.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fernwärme
+
+4010 ¿Cómo quito un chicle del pelo?
+~ chicle en el pelo | chicle pegado en el pelo | Tengo chicle en el pelo
+= Frota un poco de aceite de cocina o mantequilla hasta que el chicle se ablande y péinalo con cuidado. Después lava bien el pelo.
+> -
+# Tipp

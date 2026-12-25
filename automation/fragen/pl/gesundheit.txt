@@ -251,7 +251,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
 
 730 Co pomaga na zakwasy?
-~ zakwasy po treningu | bolą mnie mięśnie po ćwiczeniach | ból mięśni po sporcie
+~ zakwasy po treningu | bolą mnie mięśnie po ćwiczeniach | ból mięśni po sporcie | Mam zakwasy
 = Zwykle mijają same po około czterech dniach. Oszczędzaj mięśnie i ruszaj się tylko lekko, wielu osobom pomaga ciepło. Rozciąganie prawie im nie zapobiega.
 > Znowu trenować | i4
 # Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
@@ -377,7 +377,7 @@
 # infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
 
 1274 Co pomaga na suchą skórę?
-~ sucha skóra | łuszczy mi się skóra | popękane dłonie | swędzi mnie sucha skóra | mam bardzo suchą skórę
+~ sucha skóra | łuszczy mi się skóra | popękane dłonie | swędzi mnie sucha skóra | mam bardzo suchą skórę | Zimą mam bardzo suche ręce
 = Bierz krótkie, niezbyt gorące prysznice, dobrze się osusz i nałóż nawilżający krem bez perfum. Łagodne mydło oszczędza skórę.
 > Nakremować skórę | d1
 # gesund.bund.de | https://gesund.bund.de/trockene-haut
@@ -1157,7 +1157,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 Co robić przy oparzeniu?
-~ oparzyłem rękę | wrzątek na skórze | oparzenie pierwsza pomoc
+~ oparzyłem rękę | wrzątek na skórze | oparzenie pierwsza pomoc | Oparzyłem się o patelnię
 = Od razu chłodź chłodną wodą co najmniej 20 minut, nigdy lodem. Bez masła i mąki, nie przebijaj pęcherzy. Przy dużej powierzchni, na twarzy lub u małych dzieci 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -1991,7 +1991,7 @@
 # gesund.bund.de | https://gesund.bund.de/schweigepflicht
 
 3562 Jak ugasić płonący tłuszcz?
-~ płonący tłuszcz | pali się patelnia | pożar oleju w kuchni
+~ płonący tłuszcz | pali się patelnia | pożar oleju w kuchni | Olej na patelni się pali
 = Nigdy wodą, to wybucha. Wyłącz kuchenkę i połóż pasującą pokrywkę, aż wszystko ostygnie. Jeśli się nie uda, wyjdź, zamknij drzwi i dzwoń pod 112.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand

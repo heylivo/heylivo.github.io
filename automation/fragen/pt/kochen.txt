@@ -269,7 +269,7 @@
 # Tipp
 
 354 Como salvo uma sopa salgada?
-~ sopa salgada demais | pus sal a mais | comida salgada arranjar | a sopa ficou salgada | salguei demais a comida
+~ sopa salgada demais | pus sal a mais | comida salgada arranjar | a sopa ficou salgada | salguei demais a comida | A minha sopa está demasiado salgada
 = Junte mais líquido, por exemplo água, caldo sem sal ou natas. Em guisados ajudam também mais batatas.
 > Aumentar a sopa | i0
 # Tipp
@@ -305,7 +305,7 @@
 # Tipp
 
 360 Como guardo as bananas?
-~ conservar bananas | bananas ficam logo pretas | bananas no frigorífico
+~ conservar bananas | bananas ficam logo pretas | bananas no frigorífico | As minhas bananas ficam castanhas muito depressa
 = À temperatura ambiente e não junto a maçãs, senão amadurecem mais cedo. As castanhas servem bem para pão de banana.
 > Comprar bananas | d7
 # Tipp
@@ -539,7 +539,7 @@
 # Tipp
 
 463 Como fica solto o arroz?
-~ arroz pegajoso | arroz empapado | arroz branco solto
+~ arroz pegajoso | arroz empapado | arroz branco solto | O meu arroz fica sempre pegajoso
 = Lave-o antes num passador até a água sair clara. Coza-o tapado em lume brando, não mexa e deixe-o repousar 5 minutos no fim.
 > Comprar arroz | i7
 # Tipp
@@ -3603,3 +3603,9 @@
 = Muito gelo num copo de vinho, três partes de prosecco, duas de Aperol, uma de água com gás e uma rodela de laranja. Depois já não conduza.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Aperol
+
+4011 Porque é que o meu bolo abate?
+~ bolo abatido | o bolo afunda no meio | O meu bolo abateu no meio
+= Quase sempre não estava cozido por dentro ou o forno foi aberto cedo demais. Não o abra na primeira meia hora, faça o teste do palito e não ponha fermento a mais.
+> -
+# Tipp

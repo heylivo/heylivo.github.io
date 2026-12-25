@@ -113,7 +113,7 @@
 # Gartenjournal | https://www.gartenjournal.net/kuebelpflanzen-ueberwintern
 
 277 Yaprak bitlerinden nasıl kurtulurum?
-~ çiçekte bit var | yaprak biti ilacı | gülde yeşil böcekler
+~ çiçekte bit var | yaprak biti ilacı | gülde yeşil böcekler | Bitkilerimde yaprak biti var
 = Suyla püskürterek at ya da su ve arap sabunuyla hafif bir karışım kullan. Birkaç gün sonra tekrarla.
 > Yaprak bitini yeniden ilaçla | i4
 # Tipp
@@ -281,7 +281,7 @@
 # Tipp
 
 575 Orkide çiçeği dökülünce ne yapılır?
-~ orkidemin çiçekleri döküldü | orkide sapını kesmek | orkide yeniden açar mı
+~ orkidemin çiçekleri döküldü | orkide sapını kesmek | orkide yeniden açar mı | Orkidem artık çiçek açmıyor
 = Sap yeşilse ikinci ya da üçüncü boğumun üstünden kes. Kuru saplar tamamen kesilir. Aydınlık ve çok sıcak olmayan yere koy.
 > Orkideyi sula | d7
 # Tipp
@@ -563,7 +563,7 @@
 # Tipp
 
 2406 Domates mildiyösüne karşı ne yaparım?
-~ domates mildiyösü | domateste kahverengi leke | domates dalında çürüyor
+~ domates mildiyösü | domateste kahverengi leke | domates dalında çürüyor | Domateslerimde kahverengi lekeler var
 = Kahverengi yaprak ve meyveleri hemen al ve çöpe at. Domatesi yağmurdan koru, sadece dipten sula ve alt yaprakları kopar.
 > Domateslerde leke ara | i7
 # Tipp

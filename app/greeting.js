@@ -583,6 +583,33 @@
     });
     return hits;
   }
+  // Wie gut passen die gefundenen eigenen Fristen wirklich? Anteil der Suchwörter, die in der Sprache der App am Wortanfang
+  // stehen ("Reisepass", "Zahnarzttermin" -> "Zahnarzt", aber nicht "Reis" -> "Reisepass"). Ein halber Wortteil zählt nicht: "Ölwechsel" ist nicht "Vertrag wechseln".
+  function whenFit(s) {
+    if (birthdayAsked(s)) return 1;
+    var hits = whenHits(s), W = WHEN[LANG] || WHEN.en, stop = {}, best = 0;
+    if (!hits) return 1;
+    W.stop.split(" ").forEach(function (w) { stop[plain(w)] = 1; });
+    var toks = s.split(/[^\p{L}\d]+/u).filter(function (w) { return w.length >= 3 && !stop[w]; });
+    hits.forEach(function (it) {
+      var words = plain(localTitle(it) + " " + it.title).split(/[^\p{L}\d]+/u), n = 0;
+      toks.forEach(function (t) { if (words.some(function (w) { return w.length >= 3 && ((w.indexOf(t) === 0 && (t.length > 4 || w.length - t.length < 3)) || t.indexOf(w) === 0 || (t.length >= 6 && w.indexOf(t.slice(0, -2)) === 0)); })) n++; });
+      if (toks.some(function (t) { return t.length >= 13 && words.indexOf(t) >= 0; })) n = toks.length; // ein langes Wort ganz gleich ("onderhoudsbeurt") genügt
+      best = Math.max(best, n / toks.length);
+      if (toks.some(function (t) { return (t.length >= 5 && words.indexOf(t) >= 0) || (t.length >= 6 && words.some(function (w) { return w.indexOf(t) === 0; })); })) best = Math.max(best, 0.34); // "Was ist mit meinem Vertrag?": passt, aber nicht sicher
+    });
+    return best;
+  }
+  // Ein ganzer Satz, zu dem keine eigene Frist wirklich passt ("Mein Reis klebt immer") - "Zeig mir …" fragt immer nach Terminen
+  var SHOW = /(^| )(zeig|zeige|sag|show|tell|muestra\S*|dime|montre\S*|dis|mostra\S*|dimmi|diz\S*|laat|toon|vertel|pokaz|powiedz|goster|soyle|δειξε|πεσ|πες)( |$)/;
+  function notOwn(s, words) { return askMode && s.split(" ").length > 3 && !SHOW.test(s) && whenFit(words) < 0.3; }
+  // "Wann ist ein Ölwechsel fällig?": lieber die Alltagsantwort als eine eigene Frist, die nicht dazu passt
+  function whenKatalog(text, s) {
+    var r = null;
+    try { r = askMode && window.livoKatalog && livoKatalog.wann ? livoKatalog.wann(text, whenFit(s)) : null; } catch (e) { r = null; }
+    if (r) kind = "katalog";
+    return r;
+  }
   function whenAnswer(s) {
     var W = WHEN[LANG] || WHEN.en, M = MONTH[LANG] || MONTH.en, loc = LOCALE || LANG, hits = whenHits(s);
     if (!hits) return null;
@@ -1118,7 +1145,8 @@
     // "Wie baut man ein Regal?" ist nie eine eigene Frist: Wissen, "Meinst du …?" oder ehrlich "weiß ich nicht"
     if (wide) { var know = wissenReply(text) || noted() || wide; if (know === wide || window.livoNoted || window.livoGuess) kind = "help:miss"; speak(null, know); return know; }
     // Reihenfolge: Reise (travel.js), Tag und Termine mit Wetter (day.js), Wetter (weather.js). Ein Fehler dort darf "Frag Livo" nie lahmlegen.
-    if (force) ["livoTravel", "livoDay", "livoWeather"].some(function (f) {
+    // Steht die Frage wörtlich im Katalog ("Wann ist Holz trocken?"), ist sie keine Frage nach dem Wetter
+    if (force && !(window.livoKatalog && livoKatalog.has && livoKatalog.has(text))) ["livoTravel", "livoDay", "livoWeather"].some(function (f) {
       try { w = typeof window[f] === "function" ? window[f](text, simple(text)) : null; } catch (e) { w = null; }
       if (w) kind = f === "livoTravel" ? "travel" : f === "livoDay" ? "day" : "weather";
       return !!w;
@@ -1165,6 +1193,7 @@
     // "Frag Livo" mit nur einem Stichwort ("Zahnarzt"): die passende Frist suchen, sonst wie "Was steht an?"
     var W = WHEN[LANG] || WHEN.en, general = force && typeof livoGeneral === "function" && livoGeneral(s, W.stop + " " + (TOPIC_STOP[LANG] || "")), answer = force && !asked && !general && !birthdayAsked(s) ? whenAnswer(s) : null;
     if (answer === W.none) answer = null;
+    if (answer && notOwn(s, s)) answer = null; // "Mein Hund kratzt sich ständig" ist keine Frage nach einer eigenen Frist
     answer = answer || resolve(text, s, A, Q);
     speak(null, answer);
     return answer;
@@ -1240,6 +1269,8 @@
   function resolve(text, s, A, Q) {
     var X = lbl(), R = RANGE[LANG] || RANGE.en, t0 = today(), y0 = t0.getFullYear(), count = Q.count.test(s), m;
     var W = WHEN[LANG] || WHEN.en;
+    var daily = whenKatalog(text, s);
+    if (daily) return daily;
     // "Wann ist mein nächster Arzttermin?": mit Thema die nächste Frist dazu (nichts gefunden: das sagen, wenn mit "Wann"
     // gefragt), ohne Thema ("Was ist die nächste Frist?") die nächste überhaupt
     if (Q.next1.test(s) && !count) {
@@ -1449,6 +1480,8 @@
     if (bday && !hits.length) return birthdayNone();
     // "Wie lange lebt ein Hase?" ist keine Suche in den eigenen Fristen, nur weil "lange" irgendwo passt
     if (askMode && hits && hits.cover < 0.5 && typeof livoAsks === "function" && livoAsks(s)) return null;
+    // "Mein Reis klebt immer zusammen", "Meine Hände sind so trocken": ein ganzer Satz, zu dem keine eigene Frist wirklich passt
+    if (hits && hits.length && !bday && notOwn(s, rest)) return null;
     return hits && hits.length ? cap(itemList(hits)) : null;
   }
   // Ein einzelner Tag: "Heute: …", "Morgen, 18. Dezember: …", "Übermorgen, 19. Dezember: …", "Sonntag, 20. Dezember: …"

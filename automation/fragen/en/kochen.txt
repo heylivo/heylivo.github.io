@@ -539,7 +539,7 @@
 # Tipp
 
 463 How do I get fluffy rice?
-~ fluffy rice | rice sticky | rice not sticky | mushy rice
+~ fluffy rice | rice sticky | rice not sticky | mushy rice | My rice always sticks together
 = Wash it in a sieve until the water stays clear. Cook it covered on low heat, don't stir, and let it rest for 5 minutes at the end.
 > Buy rice | i7
 # Tipp
@@ -3603,3 +3603,9 @@
 = Lots of ice in a wine glass, three parts prosecco, two parts Aperol, one part soda water and a slice of orange. No driving afterwards.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Aperol
+
+4011 Why does my cake sink?
+~ cake sinks in the middle | cake collapsed | sunken cake | My cake sank in the middle
+= Usually it wasn't done inside or the oven door was opened too early. Keep it shut for the first half hour, test with a skewer and don't use too much baking powder.
+> -
+# Tipp

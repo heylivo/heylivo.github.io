@@ -539,7 +539,7 @@
 # Tipp
 
 463 Come viene il riso sgranato?
-~ riso colloso | riso appiccicoso | chicchi di riso separati
+~ riso colloso | riso appiccicoso | chicchi di riso separati | Il mio riso si attacca sempre
 = Prima lavalo in un colino finché l’acqua è chiara. Cuocilo con il coperchio a fuoco basso, non mescolare e alla fine lascialo riposare 5 minuti.
 > Comprare il riso | i7
 # Tipp
@@ -3603,3 +3603,9 @@
 = Tanto ghiaccio nel calice, tre parti di prosecco, due di Aperol, una di acqua frizzante e una fetta d'arancia. Dopo non guidare più.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Aperol
+
+4011 Perché la mia torta si sgonfia?
+~ torta sgonfiata | la torta si abbassa al centro | La torta si è sgonfiata al centro
+= Di solito non era cotta dentro o il forno è stato aperto troppo presto. Tienilo chiuso la prima mezz'ora, fai la prova dello stecchino e non mettere troppo lievito.
+> -
+# Tipp

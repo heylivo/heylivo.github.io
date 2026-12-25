@@ -305,7 +305,7 @@
 # Tipp
 
 360 ¿Cómo guardo los plátanos?
-~ conservar plátanos | plátanos negros enseguida | bananas en la nevera
+~ conservar plátanos | plátanos negros enseguida | bananas en la nevera | Mis plátanos se ponen negros muy rápido
 = A temperatura ambiente y no junto a manzanas, si no, maduran antes. Los marrones van bien para pan de plátano.
 > Comprar plátanos | d7
 # Tipp
@@ -539,7 +539,7 @@
 # Tipp
 
 463 ¿Cómo queda suelto el arroz?
-~ arroz pegajoso | arroz pasado | arroz blanco suelto
+~ arroz pegajoso | arroz pasado | arroz blanco suelto | El arroz siempre se me pega
 = Lávalo antes en un colador hasta que el agua salga clara. Cuécelo tapado a fuego bajo, no remuevas y deja que repose 5 minutos al final.
 > Comprar arroz | i7
 # Tipp
@@ -3603,3 +3603,9 @@
 = Mucho hielo en copa de vino, tres partes de prosecco, dos de Aperol, una de agua con gas y una rodaja de naranja. Después no conduzcas.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Aperol
+
+4011 ¿Por qué se hunde mi bizcocho?
+~ bizcocho hundido | el bizcocho se baja en el centro | El bizcocho se me ha hundido en el centro
+= Casi siempre estaba crudo por dentro o se abrió el horno demasiado pronto. No lo abras la primera media hora, pincha con un palillo y no pongas demasiada levadura.
+> -
+# Tipp

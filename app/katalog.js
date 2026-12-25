@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 94; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 95; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -698,6 +698,17 @@
       var r = find(text, { min: how && !(T && (T.often || T.much || T.may)) && L[l].mine.test(simple(text)) ? 0.85 : SURE });
       return r ? give(r) : null;
     },
+    // "Wann …?" (greeting.js): fit = wie gut die eigenen Fristen passen (0 … 1). Wörtlich im Katalog: Antwort, wenn keine
+    // eigene Frist mindestens zur Hälfte passt; nur ähnlich: wenn gar keine passt und der Treffer sicher ist
+    wann: function (text, fit) {
+      var l = lang(), d = data[l], s = simple(text), x = d && d.exact[s];
+      if (!d || fit >= 0.5 || L[l].never.test(s)) return null;
+      if (x) return s.split(" ").length > 2 ? give(x) : null;
+      if (fit || L[l].mine.test(s) || !typesOf(text, l)) return null;
+      var r = rank(text, l, d), a = r[0], b = r[1];
+      return a && a.n > 1 && a.s >= SURE && !(b && a.s - b.s < GAP) ? give(a.e) : null;
+    },
+    has: function (text) { var d = data[lang()], s = simple(text), x = d && d.exact[s]; return !!x && x.g !== "heylivo" && s.split(" ").length > 2; },
     // Ganz am Ende, wenn sonst niemand antwortet: etwas großzügiger
     late: function (text) { var r = find(text, { min: LATE }); return r ? give(r) : null; },
     // Antworten die Regeln schon sicher? Dann wartet app.js nicht auf die Bedeutungssuche

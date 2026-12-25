@@ -17,7 +17,7 @@
 # Tipp
 
 53 How do I descale the kettle?
-~ descale kettle | limescale in the kettle | clean the kettle | remove limescale from the kettle
+~ descale kettle | limescale in the kettle | clean the kettle | remove limescale from the kettle | My kettle is full of limescale
 = Fill it with water and a little citric acid and let it work cold. Then rinse well and boil fresh water once.
 > Descale the kettle | m2
 # EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
@@ -251,7 +251,7 @@
 # Tipp
 
 390 How do I clean the oven?
-~ clean oven | burnt oven cleaning | oven cleaning with baking soda | dirty oven
+~ clean oven | burnt oven cleaning | oven cleaning with baking soda | dirty oven | My oven is really dirty and crusted
 = Spread a paste of baking soda and water inside, leave it overnight and wipe it out with a damp cloth. The oven must be cold.
 > Clean the oven | m3
 # Tipp
@@ -269,7 +269,7 @@
 # Tipp
 
 393 How often should I defrost the freezer?
-~ defrost freezer | ice in the freezer | how do i defrost the freezer | freezer iced up
+~ defrost freezer | ice in the freezer | how do i defrost the freezer | freezer iced up | My fridge is full of ice
 = About once or twice a year, or when a clear layer of ice has built up. With little ice it also uses less power.
 > Defrost the freezer | m6
 # Tipp
@@ -1169,7 +1169,7 @@
 # Tipp
 
 2003 My jumper has shrunk, what can I do?
-~ shrunk sweater | wool shrank in the wash | unshrink clothes
+~ shrunk sweater | wool shrank in the wash | unshrink clothes | My jumper shrank in the wash
 = Put it in lukewarm water with some hair conditioner for about 30 minutes. Press it out, gently pull it into shape and dry it flat. Badly felted wool sadly cannot be saved.
 > Reshape the jumper | i1
 # Tipp
@@ -1941,3 +1941,9 @@
 = Hot water comes through pipes from a power plant or waste incinerator into the house. You don't need a boiler, but you usually can't switch supplier.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fernwärme
+
+4010 How do I get chewing gum out of hair?
+~ gum in hair | gum stuck in my hair | child has gum in hair | I have chewing gum in my hair
+= Rub in a little cooking oil or butter until the gum goes soft, then comb it out gently. Wash the hair well afterwards.
+> -
+# Tipp

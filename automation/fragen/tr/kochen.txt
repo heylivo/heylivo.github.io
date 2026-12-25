@@ -269,7 +269,7 @@
 # Tipp
 
 354 Tuzlu olan çorba nasıl kurtarılır?
-~ yemeğe çok tuz attım | yemek tuzlu oldu | çorba çok tuzlu | çorba tuzlu oldu | yemeğe fazla tuz attım | yemek çok tuzlu
+~ yemeğe çok tuz attım | yemek tuzlu oldu | çorba çok tuzlu | çorba tuzlu oldu | yemeğe fazla tuz attım | yemek çok tuzlu | Çorbam çok tuzlu oldu
 = Sıvı ekle, örneğin su, tuzsuz et suyu ya da krema. Yahnide daha çok patates de yardım eder.
 > Çorbayı çoğalt | i0
 # Tipp
@@ -305,7 +305,7 @@
 # Tipp
 
 360 Muz nasıl saklanır?
-~ muz kararmasın | muz buzdolabına konur mu | muzlar çabuk kararıyor
+~ muz kararmasın | muz buzdolabına konur mu | muzlar çabuk kararıyor | Muzlarım çok çabuk kararıyor
 = Oda sıcaklığında ve elmanın yanında değil, yoksa çabuk olgunlaşır. Kararanlar muzlu ekmeğe iyi gider.
 > Muz al | d7
 # Tipp
@@ -539,7 +539,7 @@
 # Tipp
 
 463 Pilav nasıl tane tane olur?
-~ pilavım lapa oluyor | tane tane pilav | pilav yapmanın püf noktası
+~ pilavım lapa oluyor | tane tane pilav | pilav yapmanın püf noktası | Pilavım hep yapışıyor
 = Pirinci su berrak akana kadar süzgeçte yıka. Kapağı kapalı kısık ateşte pişir, karıştırma ve sonunda 5 dakika dinlendir.
 > Pirinç al | i7
 # Tipp
@@ -3597,3 +3597,9 @@
 = Şarap kadehine bol buz, üç ölçü prosecco, iki ölçü Aperol, bir ölçü soda ve bir dilim portakal. Sonra araba kullanma.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Aperol
+
+4011 Kekim neden çöküyor?
+~ kek çöktü | kekin ortası çöküyor | Kekim ortadan çöktü
+= Çoğu zaman içi pişmemiştir ya da fırın erken açılmıştır. İlk yarım saat fırını açma, kürdanla kontrol et ve fazla kabartma tozu koyma.
+> -
+# Tipp

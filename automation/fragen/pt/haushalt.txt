@@ -11,13 +11,13 @@
 # Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
 
 52 Como tiro nódoas de vinho tinto?
-~ entornei vinho | nódoa de vinho na toalha | vinho na camisa | mancha de vinho
+~ entornei vinho | nódoa de vinho na toalha | vinho na camisa | mancha de vinho | Entornei vinho tinto na camisa
 = Seque logo a nódoa com toques, sem esfregar. Depois passe por água fria e lave depressa.
 > Ver a nódoa | i2
 # Tipp
 
 53 Como tiro o calcário do jarro elétrico?
-~ descalcificar o jarro elétrico | calcário na chaleira | manchas brancas na chaleira
+~ descalcificar o jarro elétrico | calcário na chaleira | manchas brancas na chaleira | A minha chaleira está cheia de calcário
 = Encha-o com água e um pouco de ácido cítrico e deixe atuar a frio. Depois passe bem por água e ferva uma vez água limpa.
 > Tirar o calcário do jarro | m2
 # EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
@@ -53,7 +53,7 @@
 # Tipp
 
 83 De quanto em quanto tempo se limpa a máquina de lavar roupa?
-~ limpar a máquina de lavar | a máquina de lavar cheira mal | bolor na borracha da máquina
+~ limpar a máquina de lavar | a máquina de lavar cheira mal | bolor na borracha da máquina | A minha máquina de lavar cheira mal
 = Mais ou menos uma vez por mês. Lave roupa branca a 60 graus com detergente em pó. Seque a borracha, deixe a porta aberta e limpe o filtro.
 > Limpar a máquina de lavar | m1
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
@@ -137,7 +137,7 @@
 # weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
 
 160 Como tiro o bolor da casa de banho?
-~ bolor na parede | manchas pretas no duche | fungos no teto da casa de banho
+~ bolor na parede | manchas pretas no duche | fungos no teto da casa de banho | Há bolor na parede da casa de banho
 = As zonas pequenas, com álcool de 70 a 80 por cento, a arejar, sem chamas e sem fumar. Se for mais de meio metro quadrado ou tiver alergias, chame profissionais.
 > Ver se há bolor na casa de banho | m1
 # Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
@@ -149,7 +149,7 @@
 # Tipp
 
 162 Como desentupo um cano?
-~ lava-loiça entupido | a água não desce | duche entupido | cano entupido | o duche não escoa | o ralo do duche está entupido | a água do lavatório não desce | o cano está entupido
+~ lava-loiça entupido | a água não desce | duche entupido | cano entupido | o duche não escoa | o ralo do duche está entupido | a água do lavatório não desce | o cano está entupido | O ralo da cozinha está entupido
 = Experimente primeiro com um desentupidor e limpe o sifão. Se não ajudar, chame um canalizador.
 > Limpar o ralo | m3
 # Tipp
@@ -233,7 +233,7 @@
 # Tipp
 
 387 O que ajuda contra sapatos que cheiram mal?
-~ cheiram-me mal os sapatos | ténis malcheirosos | cheiro a pés nos sapatos
+~ cheiram-me mal os sapatos | ténis malcheirosos | cheiro a pés nos sapatos | Os meus sapatos cheiram mal
 = Deite um pouco de bicarbonato lá dentro, deixe atuar toda a noite e sacuda-os. Não calce todos os dias o mesmo par.
 > Arejar os sapatos | d7
 # Tipp
@@ -251,7 +251,7 @@
 # Tipp
 
 390 Como limpo o forno?
-~ forno sujo | gordura queimada no forno
+~ forno sujo | gordura queimada no forno | O meu forno está muito sujo
 = Barre com uma pasta de bicarbonato e água, deixe atuar toda a noite e passe um pano húmido. O forno tem de estar frio.
 > Limpar o forno | m3
 # Tipp
@@ -269,7 +269,7 @@
 # Tipp
 
 393 De quanto em quanto tempo se descongela o congelador?
-~ tirar o gelo do congelador | congelador com muito gelo
+~ tirar o gelo do congelador | congelador com muito gelo | O meu frigorífico está cheio de gelo
 = Mais ou menos uma ou duas vezes por ano, ou quando se vir bastante gelo. Com pouco gelo gasta também menos luz.
 > Descongelar o congelador | m6
 # Tipp
@@ -281,7 +281,7 @@
 # Tipp
 
 395 O que ajuda contra as moscas da fruta?
-~ mosquinhas na cozinha | moscas pequenas na fruta | a cozinha está cheia de mosquinhas | cozinha cheia de mosquinhas
+~ mosquinhas na cozinha | moscas pequenas na fruta | a cozinha está cheia de mosquinhas | cozinha cheia de mosquinhas | Tenho moscas da fruta por toda a cozinha
 = Ponha um copo com vinagre, algum sumo e uma gota de detergente da loiça. Guarde a fruta madura e leve o lixo orgânico.
 > Levar o lixo orgânico | d2
 # Tipp
@@ -347,7 +347,7 @@
 # Tipp
 
 406 Como limpo as janelas sem marcas?
-~ vidros com marcas | limpar vidros sem riscos
+~ vidros com marcas | limpar vidros sem riscos | Os vidros ficam com riscos depois de limpar
 = Use água morna com uma gota de detergente da loiça, passe um rodo pelo vidro e seque os bordos com um pano.
 > Limpar as janelas | m3
 # Tipp
@@ -377,7 +377,7 @@
 # Tipp
 
 411 Como limpo a prata?
-~ talheres de prata pretos | prata escura | polir prata
+~ talheres de prata pretos | prata escura | polir prata | Os meus talheres de prata ficaram pretos
 = Ponha-a em água quente com papel de alumínio e uma colher de sopa de sal, em poucos minutos volta a brilhar. Não com joias com pedras ou pérolas.
 > Limpar a prata | m6
 # Tipp
@@ -1169,7 +1169,7 @@
 # Tipp
 
 2003 A minha camisola encolheu, o que faço?
-~ camisola encolhida | lã encolheu na lavagem | recuperar roupa encolhida
+~ camisola encolhida | lã encolheu na lavagem | recuperar roupa encolhida | A minha camisola encolheu na lavagem
 = Ponha-a uns 30 minutos em água morna com um pouco de amaciador de cabelo. Esprema, estique com cuidado e seque na horizontal. Lã muito feltrada infelizmente já não se recupera.
 > Dar forma à camisola | i1
 # Tipp
@@ -1965,3 +1965,9 @@
 = A água quente chega por canos de uma central ou incineradora. Não precisa de caldeira, mas normalmente não pode mudar de fornecedor.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fernwärme
+
+4010 Como tiro pastilha elástica do cabelo?
+~ pastilha elástica no cabelo | pastilha colada ao cabelo | Tenho pastilha elástica no cabelo
+= Massaje com um pouco de óleo de cozinha ou manteiga até a pastilha amolecer e penteie com cuidado. Depois lave bem o cabelo.
+> -
+# Tipp

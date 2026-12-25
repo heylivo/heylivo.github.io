@@ -173,7 +173,7 @@
 # gesund.bund.de | https://gesund.bund.de/nackenschmerzen
 
 715 Comment enlever une tique ?
-~ piqûre de tique | j’ai une tique | tique sur la peau
+~ piqûre de tique | j’ai une tique | tique sur la peau | J'ai trouvé une tique
 = Retirez-la lentement avec une carte à tiques ou une pince, sans l’écraser, sans huile ni colle. Surveillez l’endroit quelques semaines. Si la rougeur grandit ou si vous avez de la fièvre, allez chez le médecin.
 > Contrôler la piqûre de tique | i14
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
@@ -185,7 +185,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Que faire pour m’endormir plus vite ?
-~ je n’arrive pas à dormir | insomnie | je dors mal
+~ je n’arrive pas à dormir | insomnie | je dors mal | Je n'arrive pas à dormir la nuit
 = Couchez-vous toujours à la même heure, mangez léger le soir et évitez café, alcool et écrans tard. Si cela dure des semaines, parlez-en à votre médecin.
 > Heure du coucher | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -251,7 +251,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Schluckauf
 
 730 Que faire contre les courbatures ?
-~ courbatures | muscles douloureux après le sport | j’ai mal partout après le sport
+~ courbatures | muscles douloureux après le sport | j’ai mal partout après le sport | J'ai des courbatures
 = Elles passent en général seules en quatre jours environ. Ménagez les muscles et bougez doucement, la chaleur fait du bien à beaucoup. S’étirer ne les évite guère.
 > Reprendre l’entraînement | i4
 # Wikipedia | https://de.wikipedia.org/wiki/Muskelkater
@@ -377,7 +377,7 @@
 # infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
 
 1274 Que faire contre la peau sèche ?
-~ peau sèche | mains sèches | peau qui tire
+~ peau sèche | mains sèches | peau qui tire | Mes mains sont très sèches en hiver
 = Douchez-vous peu de temps et pas trop chaud, séchez bien et mettez une crème hydratante sans parfum. Un savon doux ménage la peau.
 > Mettre de la crème | d1
 # gesund.bund.de | https://gesund.bund.de/trockene-haut
@@ -1157,7 +1157,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 Que faire en cas de brûlure ?
-~ je me suis brûlé la main | eau bouillante sur la peau | premiers secours brûlure
+~ je me suis brûlé la main | eau bouillante sur la peau | premiers secours brûlure | Je me suis brûlé avec la poêle
 = Refroidissez aussitôt au moins 20 minutes à l'eau fraîche, jamais avec de la glace. Ni beurre ni farine, et ne percez pas les cloques. Grande surface, visage ou petit enfant : 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -1991,7 +1991,7 @@
 # gesund.bund.de | https://gesund.bund.de/schweigepflicht
 
 3562 Comment éteindre de l'huile en feu ?
-~ la poêle brûle | feu de friture
+~ la poêle brûle | feu de friture | L'huile dans la poêle a pris feu
 = Jamais avec de l'eau, cela explose. Éteignez le feu et posez un couvercle adapté jusqu'à ce que tout ait refroidi. Si cela ne marche pas, sortez, fermez la porte et appelez le 112.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand

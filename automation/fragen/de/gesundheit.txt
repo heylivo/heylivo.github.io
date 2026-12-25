@@ -209,7 +209,7 @@
 # gesund.bund.de | https://gesund.bund.de/nackenschmerzen
 
 715 Wie entferne ich eine Zecke?
-~ zecke entfernen | ich habe eine zecke | zeckenbiss | zecke rausziehen | zecke beim menschen | zeckenstich | zecke beim kind | zecke was tun
+~ zecke entfernen | ich habe eine zecke | zeckenbiss | zecke rausziehen | zecke beim menschen | zeckenstich | zecke beim kind | zecke was tun | Ich habe eine Zecke gefunden
 = Zieh sie mit Zeckenkarte oder Pinzette langsam heraus, ohne sie zu quetschen, und nimm kein Öl und keinen Klebstoff. Beobachte die Stelle einige Wochen. Wird die Rötung größer oder bekommst du Fieber, geh zum Arzt.
 > Zeckenstich kontrollieren | i14
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-sind-zecken-und-wie-entfernt-man-sie.html
@@ -467,7 +467,7 @@
 # infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/hand-fuss-mund-krankheit/
 
 1274 Was hilft gegen trockene Haut?
-~ trockene haut | haut trocken | trockene hände | trockene haut im winter | haut spannt nach dem duschen | welche seife bei trockener haut | hände sind rissig
+~ trockene haut | haut trocken | trockene hände | trockene haut im winter | haut spannt nach dem duschen | welche seife bei trockener haut | hände sind rissig | Meine Hände sind im Winter so trocken
 = Dusch kurz und nicht zu heiß, trockne dich gut ab und creme dich mit einer feuchtigkeitsspendenden Creme ohne Parfüm ein. Milde Seife schont die Haut.
 > Haut eincremen | d1
 # gesund.bund.de | https://gesund.bund.de/trockene-haut
@@ -1331,7 +1331,7 @@
 # gesund.bund.de | https://gesund.bund.de/haushaltshilfe | DE
 
 2172 Was tun bei einer Verbrennung oder Verbrühung?
-~ hand verbrannt | heißes wasser über die hand | am ofen verbrannt | brandblase | finger an der herdplatte
+~ hand verbrannt | heißes wasser über die hand | am ofen verbrannt | brandblase | finger an der herdplatte | Ich habe mich an der Pfanne verbrannt
 = Sofort mindestens 20 Minuten mit kühlem Wasser kühlen, nie mit Eis. Keine Butter und kein Mehl drauf, Blasen nicht öffnen. Bei großen Flächen, im Gesicht oder bei kleinen Kindern 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -2315,7 +2315,7 @@
 # gesund.bund.de | https://gesund.bund.de/selbsthilfe | DE
 
 3562 Wie lösche ich brennendes Fett?
-~ fettbrand | öl brennt | topf brennt | brennendes öl löschen
+~ fettbrand | öl brennt | topf brennt | brennendes öl löschen | Das Fett in der Pfanne brennt
 = Nie mit Wasser, das explodiert. Herd aus und einen passenden Deckel darauflegen, bis alles abgekühlt ist. Klappt das nicht, raus, Tür zu und 112 rufen.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand

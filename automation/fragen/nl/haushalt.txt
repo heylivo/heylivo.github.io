@@ -11,13 +11,13 @@
 # Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
 
 52 Hoe krijg ik rodewijnvlekken eruit?
-~ rode wijn gemorst | wijnvlek | rode wijn op mijn shirt | hoe krijg ik een wijnvlek uit mijn witte blouse | wijnvlek verwijderen | wijn gemorst
+~ rode wijn gemorst | wijnvlek | rode wijn op mijn shirt | hoe krijg ik een wijnvlek uit mijn witte blouse | wijnvlek verwijderen | wijn gemorst | Ik heb rode wijn op mijn overhemd gemorst
 = Dep de vlek meteen en wrijf niet. Spoel dan uit met koud water en was het snel.
 > Stomerij: vlek laten bekijken | i2
 # Tipp
 
 53 Hoe ontkalk ik de waterkoker?
-~ kalk in de waterkoker | waterkoker schoonmaken | witte aanslag waterkoker
+~ kalk in de waterkoker | waterkoker schoonmaken | witte aanslag waterkoker | Mijn waterkoker zit vol kalk
 = Doe er water met wat citroenzuur in en laat het koud inwerken. Spoel daarna goed en kook één keer vers water.
 > Waterkoker ontkalken | m2
 # EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
@@ -233,7 +233,7 @@
 # Tipp
 
 387 Wat helpt tegen stinkende schoenen?
-~ schoenen stinken | zweetvoeten in schoenen | stank uit schoenen
+~ schoenen stinken | zweetvoeten in schoenen | stank uit schoenen | Mijn schoenen stinken
 = Strooi er wat zuiveringszout in, laat het een nacht werken en klop het eruit. Draag niet elke dag hetzelfde paar.
 > Schoenen luchten | d7
 # Tipp
@@ -251,7 +251,7 @@
 # Tipp
 
 390 Hoe maak ik de oven schoon?
-~ oven schoonmaken | ingebrand vet in de oven | ovenreiniger
+~ oven schoonmaken | ingebrand vet in de oven | ovenreiniger | Mijn oven is heel vies
 = Smeer er een papje van zuiveringszout en water in, laat het een nacht werken en veeg het vochtig uit. De oven moet daarbij koud zijn.
 > Oven schoonmaken | m3
 # Tipp
@@ -269,7 +269,7 @@
 # Tipp
 
 393 Hoe vaak ontdooi je de vriezer?
-~ vriezer ontdooien | ijs in de vriezer | vriesvak vol ijs
+~ vriezer ontdooien | ijs in de vriezer | vriesvak vol ijs | Mijn koelkast zit vol ijs
 = Ongeveer één tot twee keer per jaar of als er duidelijk ijs zit. Met weinig ijs gebruikt hij ook minder stroom.
 > Vriezer ontdooien | m6
 # Tipp
@@ -281,7 +281,7 @@
 # Tipp
 
 395 Wat helpt tegen fruitvliegjes?
-~ fruitvliegjes | kleine vliegjes in de keuken | vliegjes bij het fruit
+~ fruitvliegjes | kleine vliegjes in de keuken | vliegjes bij het fruit | Er zitten overal fruitvliegjes in mijn keuken
 = Zet een glas met azijn, wat sap en een druppel afwasmiddel neer. Ruim rijp fruit op en breng het gft-afval weg.
 > Gft-afval wegbrengen | d2
 # Tipp
@@ -1169,7 +1169,7 @@
 # Tipp
 
 2003 Mijn trui is gekrompen, wat nu?
-~ gekrompen trui | wol gekrompen in de was | gekrompen kleding redden
+~ gekrompen trui | wol gekrompen in de was | gekrompen kleding redden | Mijn trui is gekrompen in de was
 = Leg hem ongeveer 30 minuten in lauw water met wat conditioner. Druk hem uit, trek hem voorzichtig in vorm en droog hem liggend. Sterk vervilte wol is helaas niet te redden.
 > Trui in vorm trekken | i1
 # Tipp
@@ -1959,3 +1959,9 @@
 = Heet water komt door buizen van een centrale of afvalverbranding naar je huis. Je hebt geen eigen ketel nodig, maar kunt meestal niet van leverancier wisselen.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fernwärme
+
+4010 Hoe krijg ik kauwgom uit mijn haar?
+~ kauwgom in haar | kauwgom plakt in het haar | Ik heb kauwgom in mijn haar
+= Wrijf er wat slaolie of boter in tot de kauwgom zacht wordt en kam hem er voorzichtig uit. Was je haar daarna goed.
+> -
+# Tipp

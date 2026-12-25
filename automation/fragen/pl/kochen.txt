@@ -539,7 +539,7 @@
 # Tipp
 
 463 Jak ugotować sypki ryż?
-~ ryż się klei | kleisty ryż | ryż rozgotowany
+~ ryż się klei | kleisty ryż | ryż rozgotowany | Mój ryż zawsze się skleja
 = Najpierw płucz go na sitku, aż woda będzie czysta. Gotuj pod przykryciem na małym ogniu, nie mieszaj i na końcu zostaw na 5 minut.
 > Kupić ryż | i7
 # Tipp
@@ -3609,3 +3609,9 @@
 = Dużo lodu do kieliszka na wino, trzy części prosecco, dwie Aperolu, jedna wody gazowanej i plaster pomarańczy. Potem już nie prowadź.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Aperol
+
+4011 Dlaczego ciasto opada?
+~ ciasto opadło | ciasto opada w środku | zapadnięte ciasto | Ciasto opadło mi w środku
+= Zwykle nie było dopieczone w środku albo piekarnik otwarto za wcześnie. Nie otwieraj go przez pierwsze pół godziny, sprawdź patyczkiem i nie dawaj za dużo proszku do pieczenia.
+> -
+# Tipp
