@@ -39,8 +39,8 @@
       stop: "ma jeden jedna jak daleko jaka jest sa od do z ze na w i a odleglosc miedzy pomiedzy ile km kilometrow kilometry lezy leza powiedz mi mozesz powiedziec okolo mniej wiecej prosze stad miasto miasta wyspa wyspy tu dzieli",
       eq: ["rownik\\S*", "równik"], np: ["biegun\\S* polnocn\\S*", "biegun północny"], sp: ["biegun\\S* poludniow\\S*", "biegun południowy"],
       wait: "Już liczę …", a: "{a} – {b}: około {n} kilometrów w linii prostej. Rzeczywista trasa jest dłuższa.", two: "Podaj dwa miasta lub wyspy, na przykład: „Jak daleko jest z Warszawy na Rodos?”" },
-    pt: { q: /(^| )(a que distancia|que distancia|qual a distancia|qual e a distancia|distancia|quantos (km|quilometros))( |$)/, to: "a ate",
-      stop: "um uma tem a que qual e distancia fica ficam esta estao quantos km quilometros sao ha de do da dos das o os as ao entre ate desde em por favor diga diz me pode podes dizer cerca mais ou menos longe separa separam cidade ilha aqui",
+    pt: { q: /(^| )(a que distancia|que distancia|qual a distancia|qual e a distancia|distancia|quantos (km|quilometros))( |$)/, to: "a ate para",
+      stop: "para um uma tem a que qual e distancia fica ficam esta estao quantos km quilometros sao ha de do da dos das o os as ao entre ate desde em por favor diga diz me pode podes dizer cerca mais ou menos longe separa separam cidade ilha aqui",
       eq: ["(?:linha do )?equador", "o equador"], np: ["polo norte", "o Polo Norte"], sp: ["polo sul", "o Polo Sul"],
       wait: "Estou a calcular …", a: "Entre {a} e {b} são cerca de {n} quilómetros em linha reta. O percurso real é mais longo.", two: "Diga-me duas cidades ou ilhas, por exemplo: “A que distância fica Lisboa de Rodes?”" },
     tr: { q: /(^| )(kac (km|kilometre)|ne kadar uzak\S*|mesafe\S*|uzaklik\S*|uzakligi)( |$)/, to: "",
@@ -84,7 +84,7 @@
       fly: "{a} – {b}: lot bezpośredni trwa około {t}. Czy teraz taki jest, sprawdzisz u linii lotniczych.", car: "{a} – {b}: około {n} kilometrów w linii prostej, droga jest dłuższa. Dokładny czas pokaże ci aplikacja z mapami.",
       one: "Tak. Lotnisko {h}, około {n} kilometrów od centrum ({a}).", more: "Tak, w pobliżu jest kilka lotnisk ({a}): {h}.", far: "{a}: nie znam tam lotniska. Najbliższe z regularnymi lotami: {h}, około {n} kilometrów w linii prostej." },
     pt: { f: /(tempo de voo|duracao do voo|(quanto tempo|quantas horas|quanto) .*(voo|voar|aviao)( |$))/, d: /(quanto tempo|quantas horas|quanto) .*(carro|comboio|trem|autocarro|onibus|conduzir)( |$)/, h: /(^| )(tem|ha|qual|quais) .*aeroporto\S*( |$)|aeroporto (mais proximo|perto)/,
-      st: "tempo voo voos voar aviao duracao dura demora leva horas quantas quanto direto carro comboio trem autocarro onibus conduzir tem ha um uma aeroporto aeroportos proximo proprio perto onde se na no para preciso",
+      st: "demora tempo voo voos voar aviao duracao dura demora leva horas quantas quanto direto carro comboio trem autocarro onibus conduzir tem ha um uma aeroporto aeroportos proximo proprio perto onde se na no para preciso",
       fly: "Um voo direto entre {a} e {b} dura cerca de {t}. As companhias aéreas indicam se existe um neste momento.", car: "Entre {a} e {b} são cerca de {n} quilómetros em linha reta; a estrada é mais longa. Uma app de mapas mostra o tempo exato.",
       one: "Sim. O aeroporto {h} fica a cerca de {n} quilómetros ({a}).", more: "Sim, há vários aeroportos por perto ({a}): {h}.", far: "{a}: não conheço lá nenhum aeroporto. O mais próximo com voos regulares é {h}, a cerca de {n} quilómetros em linha reta." },
     tr: { f: /(ucus suresi|(ucus|ucak\S*) .*(ne kadar|kac saat)|(ne kadar|kac saat) .*(ucus|ucak\S*)( |$))/, d: /((araba\S*|otobus\S*|tren\S*|arac\S*) .*(ne kadar|kac saat)|(ne kadar|kac saat) .*(araba\S*|otobus\S*|tren\S*))/, h: /(havaalani|havalimani) .*(var|hangi\S*|nerede|neresi)|en yakin (havaalani|havalimani)/,
@@ -149,6 +149,7 @@
     var q = bare(s).replace(/[-–]/g, " ").replace(/\s+/g, " ").trim();
     var E = F[LANG], mode = L.q.test(q) ? "km" : E.h.test(q) ? "port" : E.f.test(q) ? "fly" : E.d.test(q) ? "car" : "";
     if (!mode || SKY.test(q)) return null;
+    if (mode === "fly" && /(^| )(kost\S*|teuer|cost\S*|much|expensive|κοστιζ\S*|κανουν|cuesta\S*|coute\S*|coutent|prix|precio\S*|prezz\S*|cust\S*|caro|preco\S*|cena|fiyat\S*|para tutar)( |$)/.test(q)) return null; // "Was kostet ein Flug nach Bali?"
     var stop = {}, to = {}, fix = null, raw = String(text).replace(/[’`´]/g, "'");
     (L.stop + (mode === "km" ? "" : " " + E.st)).split(" ").forEach(function (w) { stop[w] = 1; }); L.to.split(" ").forEach(function (w) { to[w] = 1; });
     var tok = raw.split(/[\s–,]+/).map(function (w) {
@@ -204,7 +205,7 @@
       if (!z) tries.push([part(x.a, x.b), part(y.a, y.b)]);
       else tries.push([part(x.a, y.b), part(z.a, end.b)], [part(x.a, x.b), part(y.a, end.b)]); // "Rio de Janeiro"
     }
-    var home = W.home(), one = !fix && seg.length === 1 && x.to ? part(x.a, x.b) : "";
+    var home = W.home(), one = !fix && seg.length === 1 && (x.to || (LANG === "tr" && mode === "fly")) ? part(x.a, x.b) : "";
     if (!tries.length && !one) return null;
     var later = both(tries).then(function (r) {
       if (r || !one) return r;
@@ -213,10 +214,13 @@
       if (!r) return none ? { text: L.two } : null;
       var a = r[0], b = fix ? { n: fix.n, lat: fix.lat, lon: a.lon } : r[1], n = km(a, b);
       if (n < 1) return null;
+      if (!fix) window.livoWay = { a: a.n, b: b.n, at: Date.now() }; // "Und wie lange fliegt man dorthin?" (vor.js)
       var out = window.livoKit.fill(mode === "fly" && !fix && n > 150 ? E.fly : mode === "car" && !fix ? E.car : L.a, { a: a.n, b: b.n, n: num(n), m: num(n / 1.609344), t: flightTime(n) });
       return { text: LANG === "es" ? out.replace(/ y (?=I|Hi)/, " e ") : out };
     }).catch(function () { return null; });
     return { now: L.wait, later: later };
   };
+  // Fragt der Satz nach km, Flugzeit (fly), Fahrzeit (car) oder Flughafen (port)? (vor.js)
+  window.livoWeitMode = function (s) { var L = T[LANG], E = F[LANG]; return !L ? "" : L.q.test(s) ? "km" : E.h.test(s) ? "port" : E.f.test(s) ? "fly" : E.d.test(s) ? "car" : ""; };
   window.livoWeitTexts = function () { return T; }; // für Tests
 })();

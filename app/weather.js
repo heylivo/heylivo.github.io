@@ -412,6 +412,8 @@
     var q = s.replace(/ı/g, "i").replace(/ς/g, "σ"), is = isWeather(q);
     if (is && K.when().q.test(s)) { var own = K.whenHits(s); if (own && own.length) is = false; } // "Wann hole ich den Schirm ab?"
     var set = X.set.exec(q), wait = pending && Date.now() - pending.at < 18e4 ? pending : null, later = null;
+    // Themenwechsel (26.12.2026): "Für welchen Ort?" - "Wann ist der nächste Feiertag?" ist eine neue Frage, kein Ort
+    if (wait && !set && !is && s.split(" ").length > 2 && window.livoKatalog && livoKatalog.asks && (livoKatalog.asks(text) || livoKatalog.has(text)) && !(phrasesIn(text) || []).some(function (x) { return x.prep; })) wait = null;
     pending = null;
     if (is) {
       var list = phrasesIn(text);
@@ -431,6 +433,7 @@
       if (!set && words.length > 5) return null; // eine andere, längere Frage
       var inner = phrasesIn(raw).filter(function (x) { return x.prep; });
       later = firstOf([{ t: raw }].concat(inner)).then(function (f) {
+        if (!f && wait && words.length > 2) return { none: 1 }; // "Erinnere mich an den Müll": kein Ort, also eine andere Frage
         if (!f) { if (wait) pending = { text: wait.text, s: wait.s, q: wait.q, fn: wait.fn, at: Date.now() }; return { text: X.unknown, listen: wait ? 1 : 0 }; }
         remember(f.p);
         var country = ""; try { country = new Intl.DisplayNames([LOCALE || LANG], { type: "region" }).of(f.p.cc); } catch (e) {}
@@ -443,7 +446,7 @@
     }
     if (!later) return null;
     var src = X.src + ": MET Norway";
-    return { now: X.wait, later: later.catch(fail).then(function (r) { if (r.src) r.src = src; r.text = r.text.replace(/\.\.(\s|$)/g, ".$1"); return r; }) }; // "… from 2 p.m." ohne zweiten Punkt
+    return { now: X.wait, later: later.catch(fail).then(function (r) { if (r.none) return null; if (r.src) r.src = src; r.text = r.text.replace(/\.\.(\s|$)/g, ".$1"); return r; }) }; // "… from 2 p.m." ohne zweiten Punkt
   };
   function fail() { return { text: X.off }; }
   window.livoWeatherTools = { ortKey: ortKey, shardOf: shardOf, dayOf: dayOf, phrasesIn: function (t) { X = T[LANG]; K = window.livoKit; return phrasesIn(t); } }; // für Tests

@@ -276,14 +276,14 @@
     return cloudJobs[id];
   }
   async function cloudLoad(id, text, read) {
-    var cache = null;
+    var cache = null, lang = LANG, said = sayable(text); // gleich merken: LANG wechselt für Fragen in einer anderen Sprache nur kurz
     try { cache = await caches.open(TTS_CACHE); var hit = await cache.match(id); if (hit) return await hit.blob(); } catch (e) { cache = null; }
     var s = await sb.auth.getSession(), token = s.data.session && s.data.session.access_token;
     if (!token) return null;
     var res = await fetch(SUPABASE_URL + "/functions/v1/speak", {
       method: "POST",
       headers: { "Content-Type": "application/json", apikey: SUPABASE_KEY, Authorization: "Bearer " + token },
-      body: JSON.stringify({ text: sayable(text), lang: LANG, read: !!read })
+      body: JSON.stringify({ text: said, lang: lang, read: !!read })
     });
     if (!res.ok) throw new Error("speak " + res.status);
     var blob = await res.blob();
@@ -363,10 +363,12 @@
   // given: Antwort auf eine Frage ("Was steht an?"); ohne given spricht Livo die Begrüßung ("Vorlesen", READ_RATE).
   var pendingText = null; // was beim nächsten Tipp gesprochen wird, falls der Browser blockiert hat
   // onDone: siehe playCloud
+  var hush = null, saidIn = {}; // saidIn: Sprache der Antwort (Frage in einer anderen Sprache der App)
   function speak(onBlocked, given, onDone) {
+    if (hush) { hush.t = given; return; } // answerBest probiert noch, gesprochen wird erst die Antwort
     stopAll();
     var text = given || greetingText(), read = !given, my = gen, done = false, asked = false;
-    pendingText = given || null;
+    pendingText = given || null; saidIn = { t: given || null, l: LANG };
     // Browser-Stimme als Ersatz. Sie wartet erst auf eine Frauenstimme (whenVoices) - kommt Seraphina in der
     // Zwischenzeit doch noch an, spricht Seraphina (done).
     function browser() {
@@ -399,6 +401,7 @@
 
   // Stimme des Browsers (alle anderen Sprachen, und Ersatz für die Server-Stimme)
   function speakBrowser(onBlocked, given, onDone, read) {
+    if (given && saidIn.t === given && saidIn.l !== LANG) return inLang(saidIn.l, function () { speakBrowser(onBlocked, given, onDone, read); });
     var synth = window.speechSynthesis, started = false, text = given || greetingText();
     if (!canSpeak) { if (onDone) onDone(); return; }
     synth.cancel();
@@ -1047,7 +1050,7 @@
   var kind = "own";
   window.livoAnswer = function (text, force, spoken) {
     kind = "own";
-    var r = answerAll(text, force, spoken);
+    var r = answerBest(text, force, spoken);
     if (force && kind !== "keep") window.livoGuessed = window.livoGuess; // gilt für die nächste Antwort ("Ja")
     // Quelle nicht unter der Antwort zeigen (24.12.2026 auf Wunsch, wie beim Wetter) - nur wer "Warum?" fragt, bekommt sie mit Link
     var src = window.livoSource;
@@ -1058,6 +1061,85 @@
   function lastAnswer(my, text, k) { // späte Antwort (Wetter, Reise, Tag) als letzte Antwort merken
     var l = window.livoLast;
     if (l && l.n === my) { l.t = text; l.kind = k; }
+  }
+  // Weiß Livo auf die Frage so, wie sie gestellt ist, nichts, kommen die Fassungen aus vor.js an die Reihe: ohne Füllwörter,
+  // mit dem Ort von eben, als zwei Fragen, in einer anderen Sprache der App. Beim Probieren spricht und meldet Livo nichts.
+  // now = answerNow: späte Antwort (Wetter fand keinen Ort), dann nur die Fristen und das Wissen
+  function missed(r) { return !r || /^help:(miss|none|no)$/.test(kind) || !!window.livoGuess || String(r).indexOf((WHEN[LANG] || WHEN.en).none) === 0; }
+  function answerBest(text, force, spoken, noWay, now) {
+    var run = function (q) { return now && q === text ? now(q, force) : answerAll(q, force, spoken, noWay && q === text); };
+    if (!force || !askMode || !window.livoVor || hush) return run(text);
+    text = livoVor.city(text);
+    var ask0 = lastAsk, r, k, i, list, two = null, found = null, said, V = window.livoVor;
+    function probe(q) { hush = { t: null }; window.livoHold = 1; kind = "own"; try { return run(q); } finally { said = hush.t; hush = null; window.livoHold = 0; } }
+    function done(a, q) { if (said) speak(null, a); return a; }
+    try {
+      var strong = V.strong(text); // "Wie wird das Wetter dort?"
+      if (strong) { r = probe(strong); if (!missed(r)) return done(r); lastAsk = ask0; }
+      two = !(window.livoKatalog && livoKatalog.said(text)) && V.parts(text);
+      if (two) {
+        var sync = /^(katalog|wissen|calc|land|fact|about|own|plan)$/, a = probe(two[0]), ok = !missed(a) && sync.test(kind) && !/…$/.test(a), b = "";
+        if (ok) {
+          window.livoLast = { q: two[0], t: a, kind: kind, at: Date.now(), n: askNo };
+          ok = V.second(two[0], two[1]).some(function (q) { b = probe(q); if (missed(b) && window.livoKatalog && livoKatalog.close) { var c = livoKatalog.close(q); if (c) { b = c; kind = "katalog"; window.livoGuess = null; } } return !missed(b) && sync.test(kind) && !/…$/.test(b) && b !== a; });
+        }
+        if (ok) { kind = "katalog"; window.livoOffer = window.livoSource = null; a += (/[.!?]$/.test(a) ? " " : ". ") + b; speak(null, a); return a; }
+        lastAsk = ask0; ++askNo; // eine Antwort, die noch unterwegs ist, gilt nicht mehr
+        if (window.livoPlaces && livoPlaces.clear) livoPlaces.clear();
+      }
+      r = probe(text); k = kind;
+      if (!missed(r)) {
+        // "Um so tell me how do I …": Mit den Füllwörtern sieht es nach den eigenen Fristen aus, ohne sie nach einer Alltagsfrage
+        var bare = k === "own" && !(window.livoKatalog && livoKatalog.personal && livoKatalog.personal(text)) ? V.tidy(text) : "", r0 = r, said0 = said, off = window.livoOffer, src = window.livoSource;
+        if (bare) {
+          lastAsk = ask0; r = probe(bare);
+          if (!missed(r) && /^(katalog|wissen|calc|land)$/.test(kind)) return done(r);
+          var sb0 = simple(bare), AG = AGENDA[LANG] || AGENDA.en, when = false; // "Sag mal, was kommt im Januar?" fragt nach dem Kalender
+          try { when = AG[0].test(sb0) || (sb0.split(" ").length < 6 && AG[1].test(sb0)) || !!(draftFrom(bare) || {}).due || Object.keys(LEX[LANG].months || {}).some(function (m) { return (" " + sb0 + " ").indexOf(" " + simple(m) + " ") >= 0; }); } catch (e) {}
+          if (!when && window.livoKatalog && livoKatalog.asks && livoKatalog.asks(bare) && !livoKatalog.personal(bare)) {
+            var c = livoKatalog.close(bare), g = c ? null : livoKatalog.guess(bare);
+            if (c) { kind = "katalog"; window.livoGuess = null; speak(null, c); return c; }
+            if (g) { kind = "help:miss"; window.livoGuess = g; speak(null, g.t); return g.t; }
+          }
+          r = r0; said = said0; kind = k; window.livoOffer = off; window.livoSource = src; window.livoGuess = null;
+        }
+        if (said) speak(null, said);
+        return r;
+      }
+      list = V.tries(text);
+      for (i = 0; i < list.length; i++) {
+        lastAsk = ask0;
+        r = probe(list[i]);
+        if (!missed(r) && kind !== "talk" && kind !== "act") return done(r);
+      }
+      if (window.livoKatalog && livoKatalog.close) for (i = -1; i < list.length; i++) {
+        r = livoKatalog.close(i < 0 ? text : list[i]);
+        if (r) { kind = "katalog"; window.livoGuess = null; speak(null, r); return r; }
+      }
+      found = V.tongue(text);
+      if (found && typeof LOCALES !== "undefined") { var o = other(found, text, spoken); if (o) return o; }
+    } catch (e) { hush = null; window.livoHold = 0; }
+    lastAsk = ask0; kind = "own";
+    return run(text);
+  }
+  function inLang(l, fn) { var a = LANG, b = LOCALE; LANG = l; LOCALE = LOCALES[l]; try { return fn(); } finally { LANG = a; LOCALE = b; } }
+  // Frage in einer anderen Sprache der App: deren Fragenkatalog laden und in dieser Sprache antworten
+  function other(l, text, spoken) {
+    var mine = ++askNo, job = inLang(l, function () { return window.livoKatalog ? livoKatalog.load() : null; });
+    if (!job) return "";
+    job.then(function () {
+      var heard = document.getElementById("heard"), a = "";
+      if (mine !== askNo || !askMode || !heard || listening) return;
+      // nur fertige Antworten in der anderen Sprache; Wetter und Reise kommen in der Sprache der App
+      hush = { t: null }; window.livoHold = 1; // "hush" ist gesetzt: answerBest probiert keine weiteren Fassungen
+      try { inLang(l, function () { a = answerAll(text, true, spoken, true) || ""; if (missed(a) || !/^(katalog|wissen|calc|land|talk|help:.*)$/.test(kind) || /…$/.test(a)) a = ""; }); } catch (e) { a = ""; }
+      hush = null; window.livoHold = 0;
+      if (a) inLang(l, function () { speak(null, a); }); else { ++askNo; kind = "own"; a = answerAll(text, true, spoken) || ""; }
+      heard.textContent = a;
+      if (window.livoLast) { livoLast.t = a; livoLast.kind = kind; livoLast.n = askNo; }
+    });
+    kind = "katalog";
+    return "…";
   }
   function answerAll(text, force, spoken, noWay) {
     var typed = text;
@@ -1108,7 +1190,7 @@
         var heard = document.getElementById("heard"), again;
         if (mine !== askNo || !askMode || !heard || listening) return;
         if (r) { heard.textContent = r.text; lastAnswer(mine, r.text, "calc"); speak(null, r.text); return; }
-        again = answerAll(typed, force, spoken, true) || "";
+        again = answerBest(typed, force, spoken, true) || "";
         heard.textContent = again;
         if (window.livoLast && livoLast.n === mine) { livoLast.n = askNo; livoLast.t = again; livoLast.kind = kind; }
       });
@@ -1177,7 +1259,7 @@
     w.later.then(function (r) {
       var heard = document.getElementById("heard");
       if (my !== askNo || !askMode || !heard || listening) return; // oder es läuft schon die nächste Aufnahme
-      if (!r) { kind = "own"; heard.textContent = answerNow(text, force); lastAnswer(my, heard.textContent, kind); return; } // doch keine Frage nach einem Ort
+      if (!r) { kind = "own"; heard.textContent = answerBest(text, force, spoken, true, answerNow); lastAnswer(my, heard.textContent, kind); return; } // doch keine Frage nach einem Ort
       r.text = r.text.replace(/\.\.(\s|$)/g, ".$1"); // "… until 10 p.m." ohne zweiten Punkt
       heard.textContent = r.text;
       lastAnswer(my, r.text, wk);

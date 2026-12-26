@@ -7,7 +7,7 @@
 // Geht etwas nicht (alter Browser, kein Netz), antwortet Livo wie ohne dieses Programm. In index.html NACH katalog.js laden.
 
 (function () {
-  var STORE = "livo-ml", stand = null, work = null, ready = false, lang = "", job = null, n = 0, wait = {}, last = null, dbSent = "";
+  var STORE = "livo-ml", stand = null, work = null, ready = false, lang = "", job = null, n = 0, wait = {}, last = {}, dbSent = "";
   function able() { return typeof caches !== "undefined" && typeof Worker === "function" && typeof DecompressionStream === "function" && typeof WebAssembly === "object" && typeof BigInt64Array === "function"; }
   function l() { return typeof LANG !== "undefined" ? LANG : "de"; }
   function names(s, g) { return { kern: s.kern, wasm: s.wasm, woerter: s[g].woerter, liste: s[g].liste, katalog: s[g].katalog }; }
@@ -81,20 +81,24 @@
     ready: function () { return ready && lang === l(); },
     // Frage vorab rechnen; löst immer auf (spätestens nach 1,5 Sekunden)
     ask: function (text) {
-      last = null;
+      last = {};
       if (!API.ready()) return Promise.resolve(null);
       var rows = window.livoWissen && livoWissen.forms ? livoWissen.forms() : [], sig = JSON.stringify(rows);
       if (sig !== dbSent) { dbSent = sig; work.postMessage({ k: "db", rows: rows }); }
-      return new Promise(function (ok) {
-        var id = ++n, t = setTimeout(function () { delete wait[id]; ok(null); }, 1500);
-        wait[id] = function (m) { clearTimeout(t); if (m) last = { q: text, hits: m.hits, db: m.db }; ok(last); };
-        work.postMessage({ k: "ask", n: id, q: text });
-      });
+      function one(q) {
+        return new Promise(function (ok) {
+          var id = ++n, t = setTimeout(function () { delete wait[id]; ok(null); }, 1500);
+          wait[id] = function (m) { clearTimeout(t); if (m) last[q] = { q: q, hits: m.hits, db: m.db }; ok(last[q] || null); };
+          work.postMessage({ k: "ask", n: id, q: q });
+        });
+      }
+      var more = []; try { more = window.livoVor ? livoVor.all(text) : []; } catch (e) {} // andere Fassungen der Frage (vor.js)
+      return Promise.all([one(text)].concat(more.filter(function (q) { return q !== text; }).map(one))).then(function (r) { return r[0]; });
     },
     // greeting.js: getippter Text und Text mit Umlauten ("naechste" -> "nächste") sind dieselbe Frage
-    as: function (typed, text) { if (last && last.q === typed) last.q = text; else last = null; },
+    as: function (typed, text) { if (typed !== text && last[typed] && !last[text]) last[text] = last[typed]; },
     // Ergebnis zu genau dieser Frage (synchron, für katalog.js und wissen.js)
-    get: function (text) { return last && last.q === text ? last : null; }
+    get: function (text) { return last[text] || null; }
   };
   // Für alle gleich (25.12.2026): kurz nach dem App-Start still im Hintergrund laden, damit es beim ersten "Frag Livo" schon da ist.
   // Bei eingeschaltetem Datensparmodus erst beim Öffnen von "Frag Livo", in der Vorschau (?demo=1) auch.

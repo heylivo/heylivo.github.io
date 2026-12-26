@@ -183,7 +183,7 @@
       if (r) return r;
       r = other ? other() : null;
       if (r) { root.livoKind = "katalog"; return r; }
-      root.livoNoted = log(text); // true = gemeldet: dann sagt Livo "Ich merke mir deine Frage" (greeting.js)
+      root.livoNoted = root.livoHold ? false : log(text); // true = gemeldet: dann sagt Livo "Ich merke mir deine Frage" (greeting.js)
       return null;
     },
     // Vor der Fristensuche (greeting.js): nur eine allgemeine Frage, die fast genau zu einem Eintrag passt (ab 0,85).
