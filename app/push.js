@@ -131,6 +131,7 @@ function pushHTML() {
   if (pushState === "ios-install") return '<div class="pushinfo">' + t("push.ios") + '</div>';
   if (pushState === "blocked") return '<div class="pushinfo">' + t("push.blocked") + '</div>';
   if (pushState === "unsupported") return '<div class="pushinfo">' + t("push.unsupported") + '</div>';
-  if (pushState === "on") return '<p class="quota">' + t("push.on") + ' · <button type="button" class="linkbtn" data-act="pushoff">' + t("push.turnOff") + '</button></p>';
+  if (pushState === "on") return '<p class="quota">' + t("push.on") + ' · <button type="button" class="linkbtn" data-act="pushoff">' + t("push.turnOff") + '</button></p>' +
+    '<details class="pushhelp"><summary>' + t("push.helpQ") + '</summary><div class="pushinfo">' + t("push.help") + '</div></details>';
   return "";
 }

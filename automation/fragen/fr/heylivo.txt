@@ -162,17 +162,85 @@
 ~ puis-je vous faire confiance | puis-je faire confiance à l'application | qui voit mes rendez-vous | quelqu'un peut-il lire mes rendez-vous | l'application est-elle sûre
 = Oui. Vous seul voyez vos rendez-vous. Ils sont envoyés chiffrés et gardés sur des serveurs dans l'UE. Les autres ne voient que ce que vous partagez. Nous ne vendons pas de données et il n'y a pas de publicité.
 
+4024 Que deviennent mes rendez-vous si je supprime l'application ?
+~ est-ce que je perds mes rendez-vous en changeant de téléphone | tout est perdu si je désinstalle l'application
+= Avec un compte sécurisé, tout reste enregistré : reconnectez-vous simplement. Sans cela, vos rendez-vous peuvent être perdus. Touchez donc une fois « Sécuriser le compte », cela prend une minute.
+
+4025 Combien de temps mes rendez-vous sont-ils gardés ?
+~ mes rendez-vous s'effacent-ils tout seuls | combien de temps gardez-vous mes rappels
+= Jusqu'à ce que vous les supprimiez ou les marquiez comme faits. Rien ne disparaît tout seul, même après l'essai.
+
 4026 Où est-ce que je vois mes rendez-vous ?
 ~ où sont mes rendez-vous | où trouver mes rappels | comment voir tous mes rendez-vous
 = Sur l'écran d'accueil de l'application, le prochain est tout en haut. Vous pouvez aussi me demander : « Qu'est-ce que j'ai cette semaine ? »
+
+4027 Puis-je chercher ou trier mes rendez-vous ?
+~ trier les rendez-vous par date | puis-je chercher un rendez-vous
+= La liste est toujours triée par date. Le plus rapide est de me demander, par exemple : « Quand est mon rendez-vous chez le dentiste ? » Au-dessus de la liste, vous filtrez sur 7 ou 30 jours.
+
+4028 Les rendez-vous ont-ils des couleurs différentes ?
+~ puis-je changer les couleurs | afficher les rendez-vous en couleurs
+= Oui, les icônes ont une couleur par catégorie, et les vacances sont en violet dans « L'année ». Vous ne pouvez pas choisir les couleurs.
+
+4029 Je me suis trompé en écrivant, comment corriger ?
+~ j'ai mis la mauvaise date | comment corriger un rendez-vous | j'ai mis la mauvaise heure
+= Pas de souci : touchez le rendez-vous dans la liste, puis « Modifier ». Vous y changez le nom, la date et l'heure.
 
 4030 Puis-je récupérer un rendez-vous supprimé ?
 ~ j'ai supprimé un rendez-vous par erreur | récupérer un rappel supprimé | annuler la suppression
 = Non, ce qui est supprimé est perdu. Ajoutez-le à nouveau, avec « Hey Livo » cela prend quelques secondes.
 
+4031 Que se passe-t-il si je touche « Fait » ?
+~ que veut dire fait | à quoi sert le bouton fait
+= Un rendez-vous unique disparaît de la liste. S'il se répète, il passe à la date suivante. Pour une carte d'identité ou le contrôle technique, vous entrez la nouvelle date.
+
+4032 À quelle heure Livo me prévient-il ?
+~ quand arrive le rappel | à quelle heure arrivent les rappels
+= Le matin, en général entre 7 et 8 heures. Si le rendez-vous a une heure, vous pouvez aussi être prévenu peu avant.
+
+4033 Combien de fois Livo me prévient-il ?
+~ pouvez-vous me rappeler plusieurs fois | combien de rappels vais-je recevoir
+= Deux fois pour les échéances importantes : autant de jours avant que vous voulez, puis encore peu avant la fin. Pour un rendez-vous avec une heure, aussi juste avant si vous voulez.
+
 4034 Livo me prévient-il si le téléphone est éteint ?
 ~ les rappels arrivent-ils téléphone éteint | l'application doit-elle être ouverte | les rappels arrivent-ils application fermée
 = L'application n'a pas besoin d'être ouverte. Si le téléphone est éteint, le rappel arrive dès qu'il est rallumé et connecté, jusqu'à sept jours plus tard.
+
+4035 heylivo envoie-t-il des e-mails ou m'appelle-t-il ?
+~ allez-vous m'envoyer un e-mail | pouvez-vous m'appeler | envoyez-vous des sms
+= Livo vous prévient par un message sur le téléphone. S'il n'arrive sur aucun appareil, vous recevez un e-mail si votre compte est sécurisé. Il n'y a ni appels ni SMS.
+
+4036 Puis-je changer le son du rappel ?
+~ mettre le rappel plus fort | changer le son de la notification
+= Pas dans heylivo, c'est votre téléphone qui choisit le son. Vous le trouvez dans les réglages du téléphone, sous « Notifications ».
+
+4037 Puis-je utiliser heylivo avec ma famille ?
+~ partager l'application avec ma femme | deux personnes peuvent-elles voir les mêmes rendez-vous
+= À deux, utilisez le même compte : connectez-vous avec la même adresse e-mail et vous voyez tout. Sinon, envoyez un rendez-vous avec « Partager », par exemple par WhatsApp.
+
+4038 Puis-je imprimer ou exporter mes rendez-vous ?
+~ imprimer mes rendez-vous | exporter mes rappels
+= On ne peut pas imprimer dans heylivo. Avec Livo Plus, vos échéances vont dans votre calendrier Google, iPhone ou Outlook, et vous les imprimez là.
+
+4039 Comment mettre heylivo sur l'écran d'accueil ?
+~ comment avoir l'icône sur l'écran d'accueil | ajouter l'application à l'écran d'accueil
+= iPhone : dans Safari, touchez « Partager » puis « Sur l'écran d'accueil ». Android : dans Chrome, touchez les trois points puis « Installer l'application ».
+
+4040 Qui est derrière heylivo ?
+~ qui a créé heylivo | qui vous a créé | d'où venez-vous
+= Le responsable de heylivo est indiqué dans les mentions légales sur heylivo.com. Vous pouvez nous écrire à hallo@heylivo.com.
+
+4041 L'application ne marche pas, que faire ?
+~ l'application ne charge pas | l'application est en panne | il y a un problème avec l'application
+= Vérifiez votre connexion, fermez complètement l'application et rouvrez-la. Si cela n'aide pas, écrivez à hallo@heylivo.com ce que vous avez touché. Vos rendez-vous restent enregistrés.
+
+4042 Puis-je écrire au lieu de parler ?
+~ dois-je parler | puis-je taper ma question
+= Oui, les deux marchent partout. Sous chaque micro, il y a un champ pour écrire. Ou touchez « Ajouter un rappel » et choisissez un modèle.
+
+4043 Comment couper la voix de Livo ?
+~ pouvez-vous arrêter de parler | baissez la voix | couper la voix
+= Baissez le volume du téléphone, la réponse est toujours écrite aussi. Si vous fermez la fenêtre pendant que je parle, je m'arrête aussitôt.
 
 4044 Que ne peut pas faire Livo ?
 ~ que ne pouvez-vous pas faire | pouvez-vous appeler le médecin pour moi | pouvez-vous me prendre un rendez-vous | pouvez-vous commander quelque chose
@@ -186,9 +254,61 @@
 ~ pouvez-vous me réveiller | puis-je mettre un réveil ici | puis-je mettre un minuteur ici | avez-vous un réveil
 = Non, l'horloge de votre téléphone est faite pour cela. Moi, je vous rappelle vos rendez-vous, si vous voulez aussi juste avant l'heure.
 
+4047 Comment ajouter des vacances ou plusieurs jours ?
+~ ajouter mes congés | puis-je entrer plusieurs jours
+= Touchez « Ajouter un rappel » et choisissez le modèle pour les vacances. Entrez « Du » et « Au ». Dans « L'année », les jours sont en violet.
+
+4048 Quels rendez-vous ajouter en premier ?
+~ que dois-je ajouter en premier | que mettre ici
+= Commencez par ce qui coûte cher ou ennuie : carte d'identité, contrôle technique, contrats et assurances. Ensuite médecins et anniversaires.
+
+4049 Que sont les modèles ?
+~ avez-vous des modèles | où sont les modèles
+= Des rappels tout prêts, comme passeport, forfait mobile ou anniversaire. Vous ajoutez seulement la date, le reste est déjà réglé. Ils sont sous « Ajouter un rappel ».
+
+4050 Quelle est la différence entre l'essai et Livo Plus ?
+~ différence entre gratuit et plus | qu'est-ce que j'ai avec plus
+= Pendant les 30 jours d'essai, vous avez tout. Ensuite vous voyez encore vos rendez-vous, mais pour en ajouter et être prévenu il faut Livo Plus : 11,99 € pour un an, sans abonnement.
+
+4051 Y a-t-il un mode sombre ou une écriture plus grande ?
+~ mode nuit | agrandir le texte
+= Il n'y a pas encore de mode sombre. Vous agrandissez le texte dans le navigateur ou dans les réglages d'affichage du téléphone.
+
+4052 Où sont les réglages ?
+~ où changer les réglages | ouvrir les réglages
+= heylivo n'a pas de longue page de réglages. Sous « Hey Livo », vous trouvez « Rappels », « Calendrier », « Compte » et « Plus ». La langue se change tout en haut.
+
+4053 Que sait Livo sur moi ?
+~ qu'avez-vous enregistré sur moi | quelles données avez-vous sur moi
+= Vos rendez-vous, votre langue et, si le compte est sécurisé, votre e-mail. Le prénom et le lieu pour la météo restent sur l'appareil. Les questions sans réponse sont gardées sans votre nom, pour que j'apprenne.
+
+4054 Pourquoi Livo s'appelle-t-il ainsi ?
+~ que veut dire livo | pourquoi vous appelez-vous livo
+= Livo est court et facile à dire dans beaucoup de langues. Avec « Hey » devant, vous m'appelez comme un ami.
+
+4055 Je n'y arrive pas, pouvez-vous m'aider ?
+~ je ne comprends pas l'application | où est le mode d'emploi | j'ai besoin d'aide avec l'application
+= Avec plaisir ! Fermez cette fenêtre, touchez « Hey Livo » et dites : « Dentiste le 12 mars à 9 heures ». Vérifier, enregistrer, c'est fait. En cas de souci, dites-moi ce que vous voulez faire.
+
+4056 Comment changer mon nom ?
+~ appelez-moi autrement | vous avez le mauvais nom
+= Dites-moi simplement : « Je m'appelle … » et votre nom. Je le retiens sur cet appareil.
+
+4057 Puis-je enregistrer une photo ou un document ?
+~ puis-je ajouter une photo | enregistrer une photo de ma carte d'identité
+= Non, heylivo n'enregistre ni images ni fichiers. Notez l'essentiel dans « Notes », par exemple où se trouve le document.
+
 4061 heylivo est-il facile pour les personnes âgées ?
 ~ ma grand-mère peut-elle utiliser l'application | l'application est-elle facile à utiliser | heylivo est-il compliqué | heylivo pour les seniors
 = Oui. Il suffit de toucher « Hey Livo » et de dire le rendez-vous. Au début, c'est bien si un proche active les rappels et met l'icône sur l'écran d'accueil.
+
+4062 Quels sont les inconvénients de heylivo ?
+~ l'application a-t-elle des inconvénients | où est le piège
+= Il faut internet, et après 30 jours, ajouter des rappels coûte 11,99 € par an. Il n'y a ni images, ni liste de courses, ni mode sombre. Et parfois je comprends mal une question.
+
+4063 Comment ajouter un anniversaire ?
+~ puis-je enregistrer des anniversaires | pouvez-vous retenir des anniversaires
+= Touchez « Hey Livo » et dites par exemple : « Anniversaire d'Anna le 12 mai ». Il revient chaque année et je vous préviens à temps.
 
 4064 Puis-je ajouter des rendez-vous pour d'autres personnes ?
 ~ puis-je ajouter des rendez-vous pour ma mère | puis-je enregistrer les rendez-vous de mon enfant | rappels pour toute la famille
@@ -197,3 +317,15 @@
 4065 Combien de temps à l'avance puis-je ajouter un rendez-vous ?
 ~ puis-je ajouter un rendez-vous pour l'année prochaine | puis-je enregistrer quelque chose pour 2030 | une échéance dans dix ans est-elle possible
 = Même des années à l'avance, par exemple pour le passeport. Dites simplement aussi l'année.
+
+4066 Puis-je acheter ou réserver quelque chose avec heylivo ?
+~ pouvez-vous réserver un vol | pouvez-vous acheter un billet | pouvez-vous réserver une table
+= Non, je ne peux ni réserver ni commander. Mais je vous le rappelle pour que vous n'oubliiez pas.
+
+4146 Et si je manque un rendez-vous ?
+~ j'ai manqué un rendez-vous | que deviennent les anciens rendez-vous | que veut dire en retard
+= Il reste dans la liste, en retard, jusqu'à ce que vous le marquiez comme fait ou le supprimiez. Si c'était chez le médecin, appelez vite pour en avoir un autre.
+
+4161 Le rappel arrive sur l'ordinateur mais pas sur le téléphone
+~ les notifications arrivent seulement sur l'ordinateur | chrome prend heylivo pour du spam | pas de message de test sur le téléphone | le rappel n'arrive pas sur mon téléphone | je ne reçois pas de rappel sur mon téléphone
+= Activez les rappels aussi sur le téléphone, avec le même compte. Sur Android, autorisez les notifications de Chrome. S'il affiche une alerte de spam, touchez « Toujours autoriser ». Sur iPhone, ouvrez heylivo avec son icône.

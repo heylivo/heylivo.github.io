@@ -429,6 +429,9 @@ a.brand { color: inherit; text-decoration: none; }
 .pushcard small { color: var(--muted); font-size: 13px; }
 .pushcard:disabled { opacity: .6; }
 .pushinfo { margin: 12px 0 0; padding: 12px 14px; border-radius: 14px; background: var(--brand-soft); color: #1e3a8a; font-size: 14px; }
+.pushhelp { margin: 6px 4px 0; font-size: 13px; }
+.pushhelp summary { color: var(--brand); font-weight: 700; cursor: pointer; }
+.pushhelp .pushinfo { margin: 8px -4px 0; line-height: 1.5; }
 
 .toast { position: fixed; left: 50%; bottom: 96px; z-index: 30; max-width: 90vw; transform: translateX(-50%); padding: 10px 16px; border-radius: 12px; background: var(--grad); box-shadow: 0 8px 24px rgba(48, 98, 249, .3); color: #fff; font-size: 14px; } /* Verlauf wie "Hey Livo" (gewählt: Variante A, __preview-toast.html) */
 

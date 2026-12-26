@@ -162,17 +162,85 @@
 ~ posso confiar em si | posso confiar na aplicação | quem vê os meus compromissos | alguém pode ler os meus compromissos | a aplicação é segura
 = Sim. Só você vê os seus compromissos. São enviados cifrados e ficam em servidores na UE. Os outros só veem o que partilhar. Não vendemos dados e não há publicidade.
 
+4024 O que acontece aos meus compromissos se apagar a aplicação?
+~ perco os compromissos se mudar de telemóvel | perde-se tudo se desinstalar a aplicação
+= Com a conta protegida fica tudo guardado: basta iniciar sessão de novo. Sem ela, os compromissos podem perder-se. Por isso toque uma vez em «Proteger a conta», demora um minuto.
+
+4025 Durante quanto tempo ficam guardados os meus compromissos?
+~ os compromissos apagam-se sozinhos | quanto tempo guarda os meus lembretes
+= Até os eliminar ou marcar como feitos. Nada desaparece sozinho, nem depois do período de teste.
+
 4026 Onde vejo os meus compromissos?
 ~ onde estão os meus compromissos | onde encontro os meus lembretes | como vejo todos os meus compromissos
 = No ecrã principal da aplicação, o próximo está em cima. Também me pode perguntar: «O que tenho esta semana?»
+
+4027 Posso procurar ou ordenar os meus compromissos?
+~ ordenar compromissos por data | posso procurar um compromisso
+= A lista está sempre por ordem de data. O mais rápido é perguntar-me, por exemplo: «Quando tenho dentista?» Por cima da lista pode filtrar por 7 ou 30 dias.
+
+4028 Os compromissos têm cores diferentes?
+~ posso mudar as cores | ver compromissos a cores
+= Sim, os ícones têm uma cor por categoria, e as férias aparecem a roxo em «O ano». As cores não se podem escolher.
+
+4029 Enganei-me a escrever, como corrijo?
+~ pus a data errada | como corrijo um compromisso | pus a hora errada
+= Não faz mal: toque no compromisso na lista e depois em «Editar». Aí muda o nome, a data e a hora.
 
 4030 Posso recuperar um compromisso apagado?
 ~ apaguei um compromisso sem querer | recuperar um lembrete apagado | anular apagar
 = Não, o que se apaga perde-se. Adicione-o de novo, com «Hey Livo» são só alguns segundos.
 
+4031 O que acontece quando toco em «Feito»?
+~ o que significa feito | para que serve o botão feito
+= Um compromisso único desaparece da lista. Se se repete, passa para a data seguinte. No cartão de cidadão ou na inspeção, põe a nova data.
+
+4032 A que horas o Livo me avisa?
+~ quando chega o lembrete | a que horas chegam os lembretes
+= De manhã, normalmente entre as 7 e as 8. Se o compromisso tiver hora, também posso avisar pouco antes.
+
+4033 Quantas vezes o Livo me avisa?
+~ pode avisar-me várias vezes | quantos lembretes recebo
+= Nos prazos importantes duas vezes: tantos dias antes quantos escolher e mais uma pouco antes do fim. Em compromissos com hora, se quiser, também pouco antes.
+
 4034 O Livo avisa se o telemóvel estiver desligado?
 ~ os lembretes chegam com o telemóvel desligado | a aplicação tem de estar aberta | os lembretes chegam com a aplicação fechada
 = A aplicação não precisa de estar aberta. Se o telemóvel estiver desligado, o lembrete chega quando estiver de novo ligado e com internet, até sete dias depois.
+
+4035 O heylivo envia e-mails ou liga-me?
+~ vai enviar-me um e-mail | pode ligar-me | envia sms
+= O Livo avisa com uma mensagem no telemóvel. Se não chegar a nenhum aparelho, recebe um e-mail, se a conta estiver protegida. Não há chamadas nem SMS.
+
+4036 Posso mudar o som do lembrete?
+~ lembrete mais alto | mudar o som da notificação
+= No heylivo não, é o telemóvel que decide o som. Encontra-o nas definições do telemóvel, em «Notificações».
+
+4037 Posso usar o heylivo com a minha família?
+~ partilhar a aplicação com a minha mulher | duas pessoas podem ver os mesmos compromissos
+= A dois podem usar a mesma conta: ambos entram com o mesmo e-mail e veem tudo. Ou envie um compromisso com «Partilhar», por exemplo pelo WhatsApp.
+
+4038 Posso imprimir ou exportar os meus compromissos?
+~ imprimir compromissos | exportar lembretes
+= No heylivo não se pode imprimir. Com o Livo Plus os prazos vão para o seu calendário Google, iPhone ou Outlook, e aí pode imprimi-los.
+
+4039 Como ponho o heylivo no ecrã principal?
+~ como ponho o ícone no ecrã principal | adicionar a aplicação ao ecrã principal
+= iPhone: no Safari toque em «Partilhar» e «Adicionar ao ecrã principal». Android: no Chrome toque nos três pontos e «Instalar aplicação». Depois abre-a como qualquer outra.
+
+4040 Quem está por trás do heylivo?
+~ quem fez o heylivo | quem o criou | de onde são
+= O responsável pelo heylivo está indicado no aviso legal em heylivo.com. Pode escrever-nos para hallo@heylivo.com.
+
+4041 A aplicação não funciona, o que faço?
+~ a aplicação não carrega | a aplicação está avariada | há um problema com a aplicação
+= Verifique a internet, feche a aplicação por completo e abra-a de novo. Se não ajudar, escreva para hallo@heylivo.com em que tocou. Os seus compromissos continuam guardados.
+
+4042 Posso escrever em vez de falar?
+~ tenho de falar | posso escrever a pergunta
+= Sim, dá das duas formas em todo o lado. Por baixo de cada microfone há um campo para escrever. Ou toque em «Adicionar lembrete» e escolha um modelo.
+
+4043 Como desligo a voz do Livo?
+~ pode parar de falar | fale mais baixo | desligar a voz
+= Baixe o volume do telemóvel, a resposta também aparece sempre escrita. Se fechar a janela enquanto falo, paro logo.
 
 4044 O que é que o Livo não faz?
 ~ o que não consegue fazer | pode ligar ao médico por mim | pode marcar-me uma consulta | pode encomendar algo por mim
@@ -186,9 +254,61 @@
 ~ pode acordar-me | posso pôr um despertador aqui | posso pôr um temporizador aqui | tem despertador
 = Não, para isso há o relógio do telemóvel. Eu lembro os seus compromissos, se quiser também pouco antes da hora.
 
+4047 Como adiciono férias ou vários dias?
+~ adicionar as minhas férias | posso pôr vários dias
+= Toque em «Adicionar lembrete» e escolha o modelo de férias. Aí põe «De» e «Até». Em «O ano» os dias aparecem a roxo.
+
+4048 Que compromissos adiciono primeiro?
+~ o que adiciono primeiro | o que devo pôr aqui
+= Comece pelo que sai caro ou dá trabalho: cartão de cidadão, inspeção, contratos e seguros. Depois consultas e aniversários.
+
+4049 O que são os modelos?
+~ tem modelos | onde estão os modelos
+= Lembretes já prontos, como passaporte, contrato do telemóvel ou aniversário. Só põe a data, o resto já está definido. Estão em «Adicionar lembrete».
+
+4050 Qual é a diferença entre o teste e o Livo Plus?
+~ diferença entre grátis e plus | o que tenho com o plus
+= Nos 30 dias de teste pode usar tudo. Depois continua a ver os compromissos, mas para adicionar e receber lembretes precisa do Livo Plus: 11,99 € por um ano, sem assinatura.
+
+4051 Há modo escuro ou letra maior?
+~ modo noturno | aumentar a letra
+= Ainda não há modo escuro. A letra aumenta-se no navegador ou nas definições de ecrã do telemóvel.
+
+4052 Onde estão as definições?
+~ onde mudo as definições | abrir definições
+= O heylivo não tem uma página longa de definições. Por baixo de «Hey Livo» encontra «Lembretes», «Calendário», «Conta» e «Plus». A língua muda-se no topo.
+
+4053 O que é que o Livo sabe sobre mim?
+~ o que guardou sobre mim | que dados tem sobre mim
+= Os compromissos, a língua e, se proteger a conta, o e-mail. O nome e o local do tempo ficam no aparelho. As perguntas a que não sei responder são guardadas sem o seu nome, para eu aprender.
+
+4054 Porque se chama Livo?
+~ o que significa livo | porque tem o nome livo
+= Livo é curto e fácil de dizer em muitas línguas. Com «Hey» antes, chama-me como a um amigo.
+
+4055 Não consigo, pode ajudar-me?
+~ não percebo a aplicação | onde estão as instruções | preciso de ajuda com a aplicação
+= Claro! Feche esta janela, toque em «Hey Livo» e diga: «Dentista a 12 de março às 9». Verificar, guardar, pronto. Se ficar preso, diga-me o que quer fazer.
+
+4056 Como mudo o meu nome?
+~ chame-me de outra forma | tem o nome errado
+= Diga simplesmente: «Chamo-me …» e o seu nome. Guardo-o neste aparelho.
+
+4057 Posso guardar uma foto ou um documento?
+~ posso juntar uma foto | guardar uma foto do cartão de cidadão
+= Não, o heylivo não guarda imagens nem ficheiros. Escreva o mais importante em «Notas», por exemplo onde está o documento.
+
 4061 O heylivo é fácil para pessoas mais velhas?
 ~ a minha avó consegue usar a aplicação | a aplicação é fácil de usar | o heylivo é complicado | o heylivo serve para idosos
 = Sim. Basta tocar em «Hey Livo» e dizer o compromisso. No início ajuda se alguém da família ativar os lembretes e puser o ícone no ecrã principal.
+
+4062 Que desvantagens tem o heylivo?
+~ a aplicação tem desvantagens | qual é o truque
+= Precisa de internet, e depois de 30 dias adicionar compromissos custa 11,99 € por ano. Não há imagens, listas de compras nem modo escuro. E às vezes percebo mal uma pergunta.
+
+4063 Como adiciono um aniversário?
+~ posso guardar aniversários | consegue lembrar aniversários
+= Toque em «Hey Livo» e diga por exemplo: «Aniversário da Ana a 12 de maio». Volta todos os anos, e eu aviso a tempo.
 
 4064 Posso adicionar compromissos para outras pessoas?
 ~ posso adicionar compromissos para a minha mãe | posso guardar consultas do meu filho | lembretes para toda a família
@@ -197,3 +317,15 @@
 4065 Com quanta antecedência posso adicionar compromissos?
 ~ posso adicionar compromissos para o próximo ano | posso guardar algo para 2030 | um prazo pode ser daqui a dez anos
 = Mesmo com anos de antecedência, por exemplo para o passaporte. Diga simplesmente também o ano.
+
+4066 Posso comprar ou reservar algo com o heylivo?
+~ pode reservar um voo | pode comprar um bilhete | pode reservar uma mesa
+= Não, não consigo reservar nem encomendar. Mas lembro-o, para não se esquecer.
+
+4146 E se eu faltar a um compromisso?
+~ faltei a um compromisso | o que acontece aos compromissos antigos | o que significa em atraso
+= Fica na lista em atraso até o marcar como feito ou eliminar. Se era no médico, ligue logo e marque outro.
+
+4161 O lembrete chega ao computador mas não ao telemóvel
+~ as notificações só chegam ao computador | o chrome acha que o heylivo é spam | não chega a mensagem de teste ao telemóvel | o lembrete não chega ao telemóvel | não recebo avisos no telemóvel
+= Ative os lembretes também no telemóvel, com a mesma conta. No Android permita as notificações do Chrome. Se o Chrome avisar de spam, toque em «Permitir sempre». No iPhone abra o heylivo pelo ícone do ecrã principal.

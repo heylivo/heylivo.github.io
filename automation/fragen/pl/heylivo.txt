@@ -162,17 +162,85 @@
 ~ czy mogę ci zaufać | czy mogę zaufać aplikacji | czy ktoś może czytać moje terminy | czy aplikacja jest bezpieczna
 = Tak. Tylko ty widzisz swoje terminy. Są przesyłane w formie zaszyfrowanej i trzymane na serwerach w UE. Inni widzą tylko to, co udostępnisz. Nie sprzedajemy danych i nie ma reklam.
 
+4024 Co się stanie z terminami, gdy usunę aplikację?
+~ czy stracę terminy po zmianie telefonu | czy wszystko zniknie po odinstalowaniu aplikacji
+= Z zabezpieczonym kontem wszystko zostaje: po prostu zaloguj się ponownie. Bez niego terminy mogą przepaść. Dlatego dotknij raz „Zabezpiecz konto”, to trwa minutę.
+
+4025 Jak długo są przechowywane moje terminy?
+~ czy terminy same się usuwają | jak długo trzymasz moje przypomnienia
+= Dopóki ich nie usuniesz albo nie oznaczysz jako zrobione. Nic nie znika samo, także po okresie próbnym.
+
 4026 Gdzie widzę swoje terminy?
 ~ gdzie są moje terminy | gdzie znajdę swoje przypomnienia | jak zobaczyć wszystkie terminy
 = Na ekranie głównym aplikacji, najbliższy jest na górze. Możesz też mnie zapytać: „Co mam w tym tygodniu?”
+
+4027 Czy mogę szukać lub sortować terminy?
+~ sortowanie terminów według daty | czy mogę wyszukać termin
+= Lista jest zawsze ułożona według daty. Najszybciej zapytasz mnie, na przykład: „Kiedy mam dentystę?” Nad listą możesz wybrać 7 lub 30 dni.
+
+4028 Czy terminy mają różne kolory?
+~ czy mogę zmienić kolory | terminy w kolorach
+= Tak, ikony mają inny kolor dla każdej kategorii, a urlop w widoku „Rok” jest fioletowy. Kolorów nie można wybrać samodzielnie.
+
+4029 Pomyłka przy wpisywaniu, jak to poprawić?
+~ wpisałem złą datę | wpisałam złą datę | jak poprawić termin
+= Nic się nie stało: dotknij terminu na liście, a potem „Edytuj”. Tam zmienisz nazwę, datę i godzinę.
 
 4030 Czy mogę odzyskać usunięty termin?
 ~ przez pomyłkę usunąłem termin | przez pomyłkę usunęłam termin | przywróć usunięte przypomnienie
 = Nie, usunięte znika na dobre. Dodaj termin jeszcze raz, z „Hey Livo” zajmie to kilka sekund.
 
+4031 Co się stanie, gdy dotknę „Zrobione”?
+~ co oznacza zrobione | do czego służy przycisk zrobione
+= Jednorazowy termin znika z listy. Jeśli się powtarza, przechodzi na następną datę. Przy dowodzie lub przeglądzie wpisujesz nową datę.
+
+4032 O której godzinie przypomina Livo?
+~ kiedy przychodzi przypomnienie | o której przychodzą przypomnienia
+= Rano, zwykle między 7 a 8. Jeśli termin ma godzinę, mogę przypomnieć także tuż przed nią.
+
+4033 Ile razy przypomina Livo?
+~ czy możesz przypomnieć kilka razy | ile przypomnień dostanę
+= Przy ważnych terminach dwa razy: tyle dni wcześniej, ile wybierzesz, i jeszcze raz tuż przed końcem. Przy terminach z godziną, jeśli chcesz, także krótko przed.
+
 4034 Czy Livo przypomni, gdy telefon jest wyłączony?
 ~ czy przypomnienia przychodzą przy wyłączonym telefonie | czy aplikacja musi być otwarta | czy przypomnienia działają przy zamkniętej aplikacji
 = Aplikacja nie musi być otwarta. Jeśli telefon jest wyłączony, przypomnienie przyjdzie, gdy znów będzie włączony i online, nawet do siedmiu dni później.
+
+4035 Czy heylivo wysyła e-maile albo dzwoni?
+~ czy wyślesz mi e-mail | czy możesz do mnie zadzwonić | czy wysyłasz sms
+= Livo przypomina wiadomością na telefonie. Jeśli nie dotrze na żadne urządzenie, przyjdzie e-mail, o ile konto jest zabezpieczone. Telefonów i SMS-ów nie ma.
+
+4036 Czy mogę zmienić dźwięk przypomnienia?
+~ głośniejsze przypomnienie | zmiana dźwięku powiadomienia
+= W heylivo nie, o dźwięku decyduje telefon. Znajdziesz go w ustawieniach telefonu w sekcji „Powiadomienia”.
+
+4037 Czy mogę używać heylivo z rodziną?
+~ udostępnić aplikację żonie | czy dwie osoby mogą widzieć te same terminy
+= We dwoje można używać jednego konta: logujecie się tym samym adresem e-mail i widzicie wszystko. Pojedynczy termin wyślesz przez „Udostępnij”, na przykład przez WhatsApp.
+
+4038 Czy mogę wydrukować lub wyeksportować terminy?
+~ wydrukować terminy | eksport przypomnień
+= W heylivo nie można drukować. Z Livo Plus terminy trafiają do kalendarza Google, iPhone lub Outlook, i tam je wydrukujesz.
+
+4039 Jak dodać heylivo do ekranu głównego?
+~ jak dodać ikonę na ekran główny | dodać aplikację do ekranu początkowego
+= iPhone: w Safari dotknij „Udostępnij” i „Do ekranu początkowego”. Android: w Chrome dotknij trzech kropek i „Zainstaluj aplikację”. Potem otwierasz heylivo jak każdą inną.
+
+4040 Kto stoi za heylivo?
+~ kto stworzył heylivo | kto cię stworzył | skąd jesteście
+= Informację, kto odpowiada za heylivo, znajdziesz w nocie prawnej na heylivo.com. Możesz do nas napisać: hallo@heylivo.com.
+
+4041 Aplikacja nie działa, co mogę zrobić?
+~ aplikacja się nie ładuje | aplikacja się zepsuła | coś jest nie tak z aplikacją
+= Sprawdź internet, zamknij całkiem aplikację i otwórz ją ponownie. Jeśli to nie pomoże, napisz na hallo@heylivo.com, co zostało dotknięte. Terminy pozostają zapisane.
+
+4042 Czy mogę pisać zamiast mówić?
+~ czy muszę mówić | czy mogę wpisać pytanie
+= Tak, jedno i drugie działa wszędzie. Pod każdym mikrofonem jest pole do pisania. Możesz też dotknąć „Dodaj przypomnienie” i wybrać szablon.
+
+4043 Jak wyłączyć głos Livo?
+~ czy możesz przestać mówić | mów ciszej | wyłącz głos
+= Ścisz telefon, odpowiedź zawsze jest też napisana. Jeśli zamkniesz okno, gdy mówię, od razu przestanę.
 
 4044 Czego Livo nie potrafi?
 ~ czego nie umiesz | czy możesz zadzwonić za mnie do lekarza | czy możesz umówić mi wizytę | czy możesz coś dla mnie zamówić
@@ -186,9 +254,61 @@
 ~ czy możesz mnie obudzić | czy mogę tu ustawić budzik | czy mogę tu ustawić minutnik | czy masz budzik
 = Nie, do tego służy zegar w telefonie. Ja przypominam o terminach, jeśli chcesz, także tuż przed godziną.
 
+4047 Jak dodać urlop albo kilka dni?
+~ dodać mój urlop | czy mogę wpisać kilka dni
+= Dotknij „Dodaj przypomnienie” i wybierz szablon urlopu. Wpisz tam „Od” i „Do”. W widoku „Rok” dni są fioletowe.
+
+4048 Które terminy dodać najpierw?
+~ co dodać najpierw | co mam tu wpisać
+= Zacznij od tego, co kosztuje albo sprawia kłopot: dowód, przegląd, umowy i ubezpieczenia. Potem wizyty u lekarza i urodziny.
+
+4049 Czym są szablony?
+~ czy masz szablony | gdzie są szablony
+= To gotowe przypomnienia, na przykład paszport, umowa na telefon albo urodziny. Dodajesz tylko datę, reszta jest już ustawiona. Znajdziesz je w „Dodaj przypomnienie”.
+
+4050 Czym różni się okres próbny od Livo Plus?
+~ różnica między darmową wersją a plus
+= Przez 30 dni próbnych masz wszystko. Potem nadal widzisz terminy, ale do dodawania i przypomnień potrzebujesz Livo Plus: 11,99 € za rok, bez abonamentu.
+
+4051 Czy jest tryb ciemny albo większa czcionka?
+~ tryb nocny | powiększyć tekst
+= Trybu ciemnego jeszcze nie ma. Tekst powiększysz w przeglądarce albo w ustawieniach ekranu telefonu.
+
+4052 Gdzie są ustawienia?
+~ gdzie zmienić ustawienia | otwórz ustawienia
+= heylivo nie ma długiej strony ustawień. Pod „Hey Livo” znajdziesz „Przypomnienia”, „Kalendarz”, „Konto” i „Plus”. Język zmienisz na samej górze.
+
+4053 Co Livo o mnie wie?
+~ co o mnie zapisujesz | jakie dane masz o mnie
+= Terminy, język i, jeśli zabezpieczysz konto, adres e-mail. Imię i miejsce pogody zostają na urządzeniu. Pytania, na które nie znam odpowiedzi, są zbierane bez imienia, żebym się uczyło.
+
+4054 Skąd nazwa Livo?
+~ co znaczy livo | dlaczego nazywasz się livo
+= Livo jest krótkie i łatwe do powiedzenia w wielu językach. Z „Hey” na początku wołasz mnie jak przyjaciela.
+
+4055 Nie radzę sobie, możesz mi pomóc?
+~ nie rozumiem aplikacji | gdzie jest instrukcja | potrzebuję pomocy z aplikacją
+= Chętnie! Zamknij to okno, dotknij „Hey Livo” i powiedz: „Dentysta 12 marca o 9”. Sprawdź, zapisz, gotowe. Jeśli utkniesz, powiedz mi, co chcesz zrobić.
+
+4056 Jak zmienić moje imię?
+~ mów mi inaczej | masz złe imię
+= Powiedz po prostu: „Mam na imię …” i swoje imię. Zapamiętam je na tym urządzeniu.
+
+4057 Czy mogę zapisać zdjęcie lub dokument?
+~ czy mogę dodać zdjęcie | zapisać zdjęcie dowodu
+= Nie, heylivo nie zapisuje zdjęć ani plików. Najważniejsze wpisz w „Notatki”, na przykład gdzie leży dokument.
+
 4061 Czy heylivo jest łatwe dla starszych osób?
 ~ czy moja babcia poradzi sobie z aplikacją | czy aplikacja jest łatwa w obsłudze | czy heylivo jest skomplikowane | czy heylivo jest dla seniorów
 = Tak. Wystarczy dotknąć „Hey Livo” i powiedzieć termin. Na początku dobrze, gdy ktoś z rodziny włączy przypomnienia i doda ikonę do ekranu głównego.
+
+4062 Jakie wady ma heylivo?
+~ czy aplikacja ma wady | gdzie jest haczyk
+= Potrzebny jest internet, a po 30 dniach dodawanie terminów kosztuje 11,99 € rocznie. Nie ma zdjęć, listy zakupów ani trybu ciemnego. Czasem też źle rozumiem pytanie.
+
+4063 Jak dodać urodziny?
+~ czy mogę zapisać urodziny | czy możesz pamiętać o urodzinach
+= Dotknij „Hey Livo” i powiedz na przykład: „Urodziny Anny 12 maja”. Wracają co roku, a ja przypomnę na czas.
 
 4064 Czy mogę dodać terminy dla innych osób?
 ~ czy mogę dodać terminy dla mamy | czy mogę zapisać terminy dziecka | przypomnienia dla całej rodziny
@@ -197,3 +317,15 @@
 4065 Z jakim wyprzedzeniem mogę dodać termin?
 ~ czy mogę dodać termin na przyszły rok | czy mogę zapisać coś na 2030 rok | czy termin może być za dziesięć lat
 = Nawet z kilkuletnim, na przykład dla paszportu. Powiedz po prostu także rok.
+
+4066 Czy mogę coś kupić lub zarezerwować w heylivo?
+~ czy możesz zarezerwować lot | czy możesz kupić bilet | czy możesz zarezerwować stolik
+= Nie, nie mogę rezerwować ani zamawiać. Ale przypomnę ci o tym, żeby nic nie umknęło.
+
+4146 Co, jeśli przegapię termin?
+~ przegapiłem termin | przegapiłam termin | co się dzieje ze starymi terminami
+= Zostaje na liście jako zaległy, dopóki go nie zakończysz albo nie usuniesz. Jeśli to była wizyta u lekarza, od razu zadzwoń po nową.
+
+4161 Przypomnienie przychodzi na komputer, ale nie na telefon
+~ powiadomienia przychodzą tylko na komputer | chrome uważa heylivo za spam | brak wiadomości testowej na telefonie | przypomnienie nie przychodzi na telefon | nie dostaję powiadomień na telefonie
+= Włącz przypomnienia także na telefonie, na tym samym koncie. Na Androidzie zezwól na powiadomienia Chrome. Jeśli Chrome ostrzega przed spamem, dotknij „Zawsze zezwalaj”. Na iPhonie otwórz heylivo ikoną z ekranu początkowego.

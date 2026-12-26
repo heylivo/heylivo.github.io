@@ -224,14 +224,110 @@
     ["^(?:woran|wie|wodurch) (?:merke|sehe|erkenne|merkt|sieht|erkennt|weiß) (?:ich|man),? (.+)$", ["woran erkenne ich $1", "wie erkenne ich $1"]],
     ["^(?:kannst du mir (?:sagen|erklären|verraten)|weißt du|sag mir|erklär mir|erkläre mir|ich (?:möchte|will|wollte) (?:gerne |gern |mal )?wissen|ich frage mich),? (.+)$", ["$1"]],
     ["^(?:erklär|erkläre|erklär mir|erkläre mir|definition|bedeutung von|was heißt|was versteht man unter|was meint man mit) (.+)$", ["was ist $1", "was bedeutet $1"]]
-  ].map(function (x) { return [new RegExp(x[0], "i"), x[1]]; }) };
+  ],
+  en: [
+    ["^how (?:do|can|could) (?:i|you|we) (?:get rid of|stop|fight|treat|cure|prevent|deal with|keep away) (?:my |the |these |those |all )?(.+?)(?: in (?:the|my) .+)?$", ["what helps against $1", "what helps with $1"]],
+    ["^what (?:can|should|do|could) (?:i|you|we) (?:do|take|use|try) (?:about|against|for|with) (?:my |the |a )?(.+)$", ["what helps against $1", "what helps with $1"]],
+    ["^(?:what is good|what's good|what works|what helps|remed(?:y|ies)|home remed(?:y|ies)|tips?) (?:against|for|with) (?:my |a |the )?(.+)$", ["what helps against $1", "what helps with $1"]],
+    ["^(?:i have|i've got|i got|we have) (?:a |an |some |bad |terrible )*(.+?)(?: what (?:can|should) i do| what helps| what now)?$", ["what helps against $1", "what helps with $1"]],
+    ["^(?:what is|what's|which is) (?:better|healthier|cheaper|faster|bigger) (?:a |an |the )?(.+?) or (?:a |an |the )?(.+)$", ["what is better $1 or $2", "what is the difference between $1 and $2"]],
+    ["^(?:difference|what's the difference|how do|what separates) (?:between |of )?(?:a |an |the )?(.+?) (?:and|vs|versus|from) (?:a |an |the )?(.+?)(?: differ)?$", ["what is the difference between $1 and $2"]],
+    ["^(?:is it worth (?:getting|buying|having|it to get) |should i (?:get|buy) |do i need )(.+)$", ["is $1 worth it", "do i need $1"]],
+    ["^(?:is|are) (.+?) (?:worth it|useful|necessary|a good idea|worth the money)$", ["is $1 worth it", "do i need $1"]],
+    ["^how (?:do|can|will) i (?:know|tell|see|notice) (?:if|that|whether|when) (.+)$", ["how can i tell if $1", "how do i know if $1", "how do i recognise $1"]],
+    ["^where (?:do|can) i (?:find|get|see) (.+)$", ["where can i find $1", "where do i find $1", "where do i get $1", "how do i find $1"]],
+    ["^(?:can you tell me|do you know|tell me|i want to know|i would like to know|i wonder|please explain|explain(?: to me)?),? (.+)$", ["$1", "what is $1"]],
+    ["^what does (.+?) mean$", ["what is $1", "what is a $1"]]
+  ],
+  es: [
+    ["^c[oó]mo (?:me libro de|elimino|quito|combato|evito|acabo con|me deshago de|ahuyento|alivio|trato) (.+)$", ["qué ayuda contra $1"]],
+    ["^(?:qu[eé] (?:hago|puedo hacer|hay que hacer|debo hacer|tomo|va bien|es bueno|funciona)|remedios?(?: caseros?)?) (?:contra|para|con|por) (.+)$", ["qué ayuda contra $1"]],
+    ["^(?:tengo|me duele|hay) (?:mucho |mucha |muchos |muchas |un |una )?(.+?)(?: qu[eé] (?:hago|puedo hacer))?$", ["qué ayuda contra el $1", "qué ayuda contra la $1", "qué ayuda contra los $1", "qué ayuda contra las $1"]],
+    ["^(?:qu[eé] es (?:mejor|m[aá]s \\S+)) (.+?) o (.+)$", ["qué es mejor $1 o $2", "qué diferencia hay entre $1 y $2", "cuál es la diferencia entre $1 y $2"]],
+    ["^(?:diferencia|en qu[eé] se diferencian?) (?:entre )?(.+?) (?:y|e|de) (.+)$", ["qué diferencia hay entre $1 y $2", "cuál es la diferencia entre $1 y $2"]],
+    ["^(?:vale|merece) la pena (.+)$", ["compensa $1", "necesito $1"]],
+    ["^c[oó]mo (?:s[eé]|noto|veo|reconozco) (?:si |que |cu[aá]ndo )?(.+)$", ["cómo reconozco $1", "cómo sé si $1", "cómo sé que $1"]],
+    ["^(?:me puedes decir|puedes decirme|sabes|dime|quiero saber|expl[ií]came),? (.+)$", ["$1", "qué es $1"]]
+  ],
+  fr: [
+    ["^comment (?:me d[eé]barrasser|se d[eé]barrasser|puis-je me d[eé]barrasser) (?:de |des |du |d')(.+)$", ["que faire contre les $1", "que faire contre $1", "que faire contre le $1", "que faire contre la $1"]],
+    ["^comment (?:combattre|[eé]liminer|chasser|[eé]viter|arr[eê]ter|soulager|soigner|traiter) (.+)$", ["que faire contre $1"]],
+    ["^(?:que prendre|que puis-je faire|qu'est-ce qui aide|qu'est-ce que je fais|quoi faire|rem[eè]des?(?: de grand-m[eè]re)?) (?:contre|pour|en cas de|avec) (.+)$", ["que faire contre $1", "que faire en cas de $1"]],
+    ["^j'ai (?:des |du |de la |un |une |mal [aà] la |mal au )?(.+?)(?: que faire)?$", ["que faire contre les $1", "que faire contre le $1", "que faire contre la $1"]],
+    ["^(?:qu'est-ce qui est (?:mieux|plus \\S+)) (.+?) ou (.+)$", ["quelle est la différence entre $1 et $2", "$1 ou $2"]],
+    ["^(?:diff[eé]rence|c'est quoi la diff[eé]rence) entre (.+?) et (.+)$", ["quelle est la différence entre $1 et $2"]],
+    ["^(?:est-ce que )?(.+?) (?:vaut le coup|en vaut la peine|est-(?:il|elle) utile)$", ["$1 vaut-il la peine", "$1 vaut-elle la peine"]],
+    ["^comment (?:savoir|voir|reconna[iî]tre) (?:si |que )?(.+)$", ["comment reconnaître $1", "comment savoir si $1"]],
+    ["^(?:pouvez-vous me dire|peux-tu me dire|savez-vous|tu sais|dites-moi|dis-moi|je voudrais savoir|expliquez-moi|explique-moi),? (.+)$", ["$1", "qu'est-ce que $1"]]
+  ],
+  it: [
+    ["^come (?:elimino|mi libero (?:di|da)|mando via|combatto|evito|scaccio|tolgo di mezzo|curo|fermo|allevio) (.+)$", ["cosa aiuta contro $1"]],
+    ["^come (?:mi libero|liberarsi) (?:dei|degli) (.+)$", ["cosa aiuta contro i $1", "cosa aiuta contro gli $1"]],
+    ["^come (?:mi libero|liberarsi) delle (.+)$", ["cosa aiuta contro le $1"]],
+    ["^(?:cosa (?:faccio|posso fare|prendo|va bene|funziona)|che cosa faccio|rimedi(?:o)?) (?:contro|per|con|in caso di) (.+)$", ["cosa aiuta contro $1", "cosa aiuta con $1"]],
+    ["^(?:ho|abbiamo) (?:il |la |i |le |un |una |molto )?(.+?)(?: cosa faccio| cosa posso fare)?$", ["cosa aiuta contro il $1", "cosa aiuta contro la $1", "cosa aiuta contro i $1", "cosa aiuta contro le $1"]],
+    ["^(?:cosa|che cosa|che) (?:è|e) (?:meglio|pi[uù] \\S+) (.+?) o (.+)$", ["cosa è meglio $1 o $2", "qual è la differenza tra $1 e $2", "che differenza c'è tra $1 e $2"]],
+    ["^(?:differenza|in cosa differiscono) (?:tra |fra )?(.+?) e (.+)$", ["qual è la differenza tra $1 e $2", "che differenza c'è tra $1 e $2"]],
+    ["^(?:vale la pena|ha senso)(?: avere| comprare| prendere)? (.+)$", ["conviene $1", "mi serve $1"]],
+    ["^come (?:capisco|vedo|riconosco|so) (?:se |che |quando )?(.+)$", ["come riconosco $1", "come capisco se $1"]],
+    ["^(?:mi puoi dire|puoi dirmi|sai|dimmi|vorrei sapere|spiegami),? (.+)$", ["$1", "cos'è $1", "cosa è $1"]]
+  ],
+  nl: [
+    ["^hoe (?:kom|raak) ik (?:van )?(?:de |het |mijn |die )?(.+?) (?:af|kwijt)$", ["wat helpt tegen $1"]],
+    ["^hoe (?:bestrijd|verjaag|stop|voorkom|behandel|verhelp) ik (?:de |het |mijn )?(.+)$", ["wat helpt tegen $1"]],
+    ["^(?:wat (?:doe ik|kan ik doen|moet ik doen|te doen|is goed|werkt)|(?:huis)?middel(?:tjes?)?) (?:tegen|bij|voor|aan) (?:de |het |mijn |een )?(.+?)(?: doen)?$", ["wat helpt tegen $1", "wat helpt bij $1"]],
+    ["^wat kan ik (?:tegen|bij) (.+?) doen$", ["wat helpt tegen $1", "wat helpt bij $1"]],
+    ["^(?:ik heb|we hebben) (?:een |veel |last van )?(.+?)(?: wat (?:nu|kan ik doen|helpt))?$", ["wat helpt tegen $1", "wat helpt bij $1"]],
+    ["^wat is (?:beter|gezonder|goedkoper|sneller|groter) (.+?) of (.+)$", ["wat is beter $1 of $2", "wat is het verschil tussen $1 en $2"]],
+    ["^(?:verschil|waarin verschillen) (?:tussen )?(.+?) (?:en|van) (.+)$", ["wat is het verschil tussen $1 en $2"]],
+    ["^(?:is|zijn) (.+?) (?:de moeite waard|het waard|nuttig|nodig)$", ["loont $1", "heb ik $1 nodig"]],
+    ["^hoe (?:weet|zie|merk) ik (?:of |dat |wanneer )?(.+)$", ["hoe herken ik $1", "hoe weet ik of $1"]],
+    ["^(?:kun je me (?:zeggen|vertellen)|weet je|vertel me|ik wil weten|leg (?:me )?uit),? (.+)$", ["$1", "wat is $1"]]
+  ],
+  pl: [
+    ["^jak (?:pozby[cć] si[eę]|si[eę] pozby[cć]) (.+)$", ["jak pozbyć się $1"]],
+    ["^(?:co (?:robi[cć]|zrobi[cć]|bra[cć]|mog[eę] zrobi[cć]|jest dobre|dzia[lł]a)|domowe sposoby|sposoby?|[sś]rodek) na (.+)$", ["co pomaga na $1"]],
+    ["^(?:mam|boli mnie) (.+?)(?: co robi[cć]| co pomaga)?$", ["co pomaga na $1", "mam $1"]],
+    ["^co jest (?:lepsze|zdrowsze|ta[nń]sze|szybsze|wi[eę]ksze) (.+?) czy (.+)$", ["co jest lepsze $1 czy $2", "$1 czy $2"]],
+    ["^(?:r[oó][zż]nica|jaka r[oó][zż]nica|czym si[eę] r[oó][zż]ni[aą]?) (?:mi[eę]dzy )?(.+?) (?:a|i|od) (.+)$", ["jaka jest różnica między $1 a $2", "czym różni się $1 od $2"]],
+    ["^czy warto (?:mie[cć] |kupi[cć] )?(.+)$", ["czy opłaca się $1", "czy potrzebuję $1"]],
+    ["^(?:sk[aą]d wiem|jak pozna[cć]|po czym pozna[cć]|jak sprawdzi[cć]) (?:[zż]e |czy |kiedy )?(.+)$", ["po czym poznać $1", "jak rozpoznać $1", "po czym poznać że $1"]],
+    ["^(?:mo[zż]esz mi powiedzie[cć]|czy wiesz|wiesz|powiedz mi|chc[eę] wiedzie[cć]|wyja[sś]nij(?: mi)?),? (.+)$", ["$1", "co to jest $1"]]
+  ],
+  pt: [
+    ["^como (?:me livro d[eoa]s?|elimino|acabo com|combato|evito|afasto|trato|paro|alivio) (.+)$", ["o que ajuda contra $1", "o que ajuda contra as $1", "o que ajuda contra os $1", "o que ajuda contra o $1", "o que ajuda contra a $1"]],
+    ["^(?:o que (?:fa[cç]o|posso fazer|devo fazer|tomo|[eé] bom|funciona)|rem[eé]dios?(?: caseiros?)?) (?:contra|para|com|em caso de) (.+)$", ["o que ajuda contra $1", "o que ajuda com $1"]],
+    ["^(?:tenho|temos|estou com) (?:muita |muito |uma |um )?(.+?)(?: o que (?:fa[cç]o|posso fazer))?$", ["o que ajuda contra a $1", "o que ajuda contra o $1", "o que ajuda contra as $1", "o que ajuda contra os $1"]],
+    ["^o que [eé] (?:melhor|mais \\S+) (.+?) ou (.+)$", ["o que é melhor $1 ou $2", "qual é a diferença entre $1 e $2"]],
+    ["^(?:diferen[cç]a|em que se distinguem) (?:entre )?(.+?) e (.+)$", ["qual é a diferença entre $1 e $2"]],
+    ["^vale a pena (?:ter |comprar )?(.+)$", ["compensa $1", "preciso de $1"]],
+    ["^como (?:sei|vejo|noto|reconhe[cç]o) (?:se |que |quando )?(.+)$", ["como reconheço $1", "como sei se $1"]],
+    ["^(?:pode dizer-me|podes dizer-me|sabe|sabes|diga-me|diz-me|quero saber|explique-me|explica-me),? (.+)$", ["$1", "o que é $1"]]
+  ],
+  el: [
+    ["^π[ωώ]ς (?:να |θα )?(?:δι[ωώ]ξω|ξεφορτωθ[ωώ]|απαλλαγ[ωώ] απ[οό]|καταπολεμ[ωώ]|σταματ[ωώή]\\S*|αποφεύγω) (.+)$", ["πώς να διώξω $1", "τι κάνω για $1", "τι βοηθάει για $1", "πώς να σταματήσω $1"]],
+    ["^(?:τι (?:κ[αά]νω|να κ[αά]νω|μπορ[ωώ] να κ[αά]νω|κ[αά]νει καλ[οό]|πα[ιί]ρνω|βοηθ[αά]ει|βοηθ[αά])) (?:για|με|κατ[αά]|στ[οηα]ν?|σε) (.+)$", ["τι κάνω για $1", "τι βοηθάει για $1", "τι βοηθάει στο $1", "τι βοηθάει στην $1", "τι κάνω με $1"]],
+    ["^(?:[εέ]χω|με πονάει) (?:πολ[υύ] |[εέ]να |μια )?(.+?)(?: τι (?:να )?κ[αά]νω)?$", ["τι βοηθάει στον $1", "τι βοηθάει στην $1", "τι βοηθάει στο $1", "έχω $1"]],
+    ["^τι ε[ιί]ναι (?:καλ[υύ]τερο|πιο \\S+) (.+?) [ηή] (.+)$", ["τι είναι καλύτερο $1 ή $2", "ποια είναι η διαφορά $1 και $2", "$1 ή $2"]],
+    ["^(?:διαφορ[αά]|τι διαφορ[αά] [εέ]χ\\S+|σε τι διαφ[εέ]ρ\\S+) (?:αν[αά]μεσα σε |μεταξ[υύ] )?(.+?) (?:και|με|απ[οό]) (.+)$", ["ποια είναι η διαφορά ανάμεσα σε $1 και $2", "διαφορά $1 και $2", "διαφορά $1 $2"]],
+    ["^(?:συμφ[εέ]ρει|αξ[ιί]ζει)(?: να π[αά]ρω| να αγορ[αά]σω)? (.+)$", ["αξίζει $1", "χρειάζομαι $1"]],
+    ["^(?:π[ωώ]ς (?:ξ[εέ]ρω|καταλαβα[ιί]νω|βλ[εέ]πω)|απ[οό] πο[υύ] καταλαβα[ιί]νω) (?:αν |[οό]τι |π[οό]τε )?(.+)$", ["πώς καταλαβαίνω αν $1", "πώς καταλαβαίνω $1", "πώς αναγνωρίζω $1"]],
+    ["^(?:μπορε[ιί]ς να μου πεις|ξ[εέ]ρεις|πες μου|θ[εέ]λω να μ[αά]θω|εξ[ηή]γησ[εέ] μου),? (.+)$", ["$1", "τι είναι $1"]]
+  ],
+  tr: [
+    ["^(?:bana s[oö]yler misin|biliyor musun|s[oö]yle bana|bilmek istiyorum|a[cç][ıi]klar m[ıi]s[ıi]n) (.+)$", ["$1"]],
+    ["^(.+?) (?:mi|m[ıuü]) (?:daha iyi )?(.+?) (?:mi|m[ıuü])(?: daha iyi)?$", ["$1 ile $2 arasındaki fark nedir", "$1 mı $2 mı"]],
+    ["^(.+?) (?:i[cç]in )?(?:ne yapabilirim|ne yapmal[ıi]y[ıi]m|ne yapay[ıi]m|ne iyi gelir)$", ["$1 ne iyi gelir"]],
+    ["^(.+?)(?:dan|den|tan|ten) nas[ıi]l kurtulurum$", ["$1dan kurtulmak", "$1den kurtulmak", "$1ya ne iyi gelir", "$1ye ne iyi gelir"]]
+  ] };
+  Object.keys(WAYS).forEach(function (l) { WAYS[l] = WAYS[l].map(function (x) { return [new RegExp(x[0], "i"), x[1]]; }); });
   function ways(text) {
     var out = [], t = String(text).replace(/[?!.,;:„“"]+/g, " ").replace(/\s+/g, " ").trim(), same = norm(t);
     (WAYS[LANG] || []).forEach(function (w) {
       var m = w[0].exec(t); if (!m) return;
       w[1].forEach(function (p) { var x = p.replace(/\$(\d)/g, function (a, i) { return m[+i] || ""; }).trim(); if (norm(x) !== same && out.indexOf(x) < 0) out.push(x); });
     });
-    return out.slice(0, 4);
+    return out.slice(0, 6);
   }
 
   window.livoVor = {
@@ -250,7 +346,7 @@
       // "Mein Wasserkocher ist verkalkt. Was kann ich tun?": der Satz, der etwas sagt
       String(text).split(/(?<=\p{L}{2})[.!?;]\s+/u).map(end).forEach(function (x, i, all) { if (all.length > 1 && split(x).length > 2 && out.indexOf(x) < 0) out.push(x); });
       var w = ways(text);
-      return w.length ? w.concat(out.filter(function (x) { return w.indexOf(x) < 0; })).slice(0, 7) : out.slice(0, 5);
+      return w.length ? w.concat(out.filter(function (x) { return w.indexOf(x) < 0; })).slice(0, 8) : out.slice(0, 5);
     },
     // für die Bedeutungssuche (ml.js): alles, was vielleicht gefragt wird
     all: function (text) { var p = parts(text) || [], o = p.slice(0, 2); this.tries(text).forEach(function (x) { if (o.indexOf(x) < 0) o.push(x); }); return (p.length ? o.slice(0, 2).concat(this.second(p[0], p[1]).filter(function (x) { return x !== p[1]; }).slice(0, 3)) : o).slice(0, 5); },

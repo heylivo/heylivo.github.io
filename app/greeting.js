@@ -1113,7 +1113,7 @@
       }
       // Dieselbe Frage, anders gebaut ("Wie werde ich Motten los?"): nur, wenn die umgebaute wörtlich im Katalog steht
       if (V.ways && window.livoKatalog && !livoKatalog.said(text)) {
-        list = V.ways(text); list = list.filter(function (q) { return livoKatalog.said(q); }).concat(list.slice(0, 1).map(function (q) { return livoKatalog.said(q) ? "" : livoKatalog.begins(q); }).filter(Boolean));
+        list = V.ways(text); list = list.filter(function (q) { return livoKatalog.said(q); }).concat(list.map(function (q) { return livoKatalog.said(q) ? "" : livoKatalog.begins(q); }).filter(Boolean));
         for (i = 0; i < list.length; i++) { r = probe(list[i]); if (!missed(r) && (kind === "katalog" || kind === "about")) return done(r); lastAsk = ask0; }
       }
       r = probe(text); k = kind;
