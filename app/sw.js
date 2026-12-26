@@ -10,8 +10,12 @@ self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim(
 self.addEventListener('push', (event) => {
   let data = {};
   try { data = event.data ? event.data.json() : {}; } catch { data = { body: event.data ? event.data.text() : '' }; }
+  // War das Handy länger aus, kommt die Nachricht an einem späteren Tag an: dann ohne "morgen fällig", nur mit Datum
+  const now = new Date();
+  const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+  const late = data.day && data.late && today > data.day;
   event.waitUntil(self.registration.showNotification(data.title || 'heylivo', {
-    body: data.body || '',
+    body: (late ? data.late : data.body) || '',
     icon: '../app-icon-192.png',
     badge: '../icon.png',
     tag: data.tag || undefined,

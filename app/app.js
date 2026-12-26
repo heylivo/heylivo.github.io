@@ -421,6 +421,8 @@ function render() {
   var list = document.getElementById("list"), controls = document.getElementById("controls"), stat = document.getElementById("status");
   renderNote();
   document.getElementById("inapp").innerHTML = inappHTML();
+  // Ohne Fristen stehen Vorlagen und Eingabe schon groß auf der Seite: der runde Knopf würde "Alle Vorlagen ansehen" verdecken
+  document.body.classList.toggle("noitems", !items.length);
   if (!items.length) { controls.innerHTML = stat.innerHTML = ""; list.innerHTML = emptyHTML(); return; }
   var all = sortedItems();
   var now = all.filter(function (it) { return status(it).key !== "later"; });
@@ -659,6 +661,7 @@ function closeSheet() {
   if (window.livoName) livoName.close(); // die Frage nach dem Namen gilt nur, solange das Fenster offen ist
   askMode = false;
   dayPick = null;
+  pushNext = null;
   sheet.hidden = true;
   sheetBg.hidden = true;
   document.body.classList.remove("lock");
@@ -1280,9 +1283,16 @@ async function saving(form, promise, okText, share, what) {
     var next = [];
     try { if (share && saved) next = followFor(saved, what); } catch (e) { next = []; }
     render();
-    if (next.length) return showFollow(saved, next, okText);
-    closeSheet();
-    toast(okText, share && saved ? saved.id : "");
+    if (!share || !saved) { closeSheet(); return toast(okText); }
+    // ok: "Erinnerung ab …" nur versprechen, wenn Livo sich auch melden kann
+    var go = function () {
+      var text = remindersOff() ? t("saved.plain") + " " + t("toast.pushOffDone") : okText;
+      if (next.length) return showFollow(saved, next, text);
+      closeSheet();
+      toast(text, saved.id);
+    };
+    if (askPush(saved, go)) return;
+    go();
   } catch (err) {
     document.getElementById("err").textContent = errText(err);
     btn.disabled = false;
@@ -1625,6 +1635,26 @@ function showIncoming(it) {
       : '<button type="button" class="btn" data-act="inAdd">' + t("in.btn") + '</button>' +
         '<button type="button" class="btn light" data-act="close">' + t("in.no") + '</button>'));
 }
+/* ---------- "Soll Livo dich erinnern?" ---------- */
+// Nach dem Speichern, solange die Erinnerungen auf diesem Gerät aus sind: einmal groß fragen, danach nur noch die Glocke
+var pushNext = null; // was nach der Antwort kommt (Vorschläge oder Meldung)
+function remindersOff() { return ["off", "blocked", "ios-install", "unsupported"].indexOf(pushState) >= 0 && !userEmail; }
+function askPush(it, next) {
+  if (["off", "ios-install"].indexOf(pushState) < 0) return false;
+  try {
+    if (localStorage.getItem("heylivoPushAsked")) return false;
+    localStorage.setItem("heylivoPushAsked", "1");
+  } catch (e) { return false; } // ohne Speicher käme die Frage jedes Mal
+  document.getElementById("toast").hidden = true;
+  openSheet('<h3>' + ico("bell") + ' ' + esc(t("push.ask")) + '</h3>' +
+    '<p class="fsaved">' + t("saved.plain") + ' ' + esc(localTitle(it)) + '</p>' +
+    (pushState === "ios-install" ? '<div class="pushinfo">' + t("push.ios") + '</div>'
+      : '<p class="hint">' + esc(t("in.push")) + '</p><button type="button" class="btn" data-act="push">' + t("push.card") + '</button>') +
+    '<button type="button" class="btn light" data-act="pushLater">' + t(pushState === "ios-install" ? "follow.done" : "gift.later") + '</button>');
+  pushNext = next;
+  return true;
+}
+
 async function addIncoming(btn) {
   var it = incoming;
   if (!it) return;
@@ -1830,12 +1860,15 @@ document.addEventListener("click", function (e) {
   if (act === "push" || (act === "info" && id === "push" && pushState === "off")) {
     if (act === "info") infoTab = "push";
     el.disabled = true;
-    if (sheet.contains(el)) closeSheet(); // Knopf im Fenster nach einer geteilten Frist
+    var after = pushNext;
+    if (sheet.contains(el)) closeSheet(); // Knopf im Fenster nach dem Speichern
     enablePush().then(function (ok) {
       render();
+      if (after) after(); // Vorschläge zur neuen Frist - die Meldung darunter kommt trotzdem
       toast(ok ? t("toast.pushOn") : pushState === "blocked" ? t("toast.pushBlocked") : t("toast.pushOff"));
     }, function () {
       render();
+      if (after) after();
       toast(t("toast.retry"));
     });
     return;
@@ -1856,6 +1889,7 @@ document.addEventListener("click", function (e) {
   else if (act === "voice") showVoice();
   else if (act === "ask") showVoice(true);
   else if (act === "close") closeSheet();
+  else if (act === "pushLater") { var later = pushNext; closeSheet(); if (later) later(); }
   else if (act === "done") markDone(id);
   else if (act === "edit") showEdit(id, false);
   else if (act === "del") removeItem(id);

@@ -241,6 +241,7 @@ main { padding-bottom: 24px; }
 .preview { margin: 4px 0 14px; padding: 10px 12px; border-radius: 12px; background: var(--later-bg); font-size: 14px; }
 /* "Livo denkt mit": Vorschläge nach dem Speichern */
 .fsaved { margin: -6px 0 0; color: var(--muted); font-size: 14px; }
+.fsaved + .hint { margin-top: 12px; }
 .follow-head { margin: 18px 0 8px; font-size: 13px; font-weight: 700; color: var(--muted); }
 .fcard { margin: 0 0 10px; padding: 12px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
 .fcard p { margin: 0 0 10px; font-size: 14.5px; line-height: 1.45; }
@@ -303,6 +304,7 @@ dd { margin: 0; font-weight: 600; }
 .hero-go .i-send, .hero-form.typed .hero-go .i-mic { display: none; }
 .hero-form.typed .hero-go .i-send { display: block; }
 .fab-plus { font-size: 28px; font-weight: 600; }
+.noitems .fab { display: none; }
 /* "Deine Fristen auf einen Blick": drei Karten über der Liste */
 /* Name "todaybox", nicht "today": .yd.today ist der heutige Tag im Jahreskalender */
 .todaybox { margin: 14px 0 4px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }

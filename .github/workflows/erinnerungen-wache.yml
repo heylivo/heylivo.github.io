@@ -1,0 +1,43 @@
+name: Erinnerungen-Wache
+
+# Jeden Tag nach den beiden Läufen von send-reminders (6:00 und 10:00 UTC): hat der Versand heute geklappt?
+# Fragt nur die Aktion "status" ab (ein Datum und ja/nein, keine Nutzerdaten). Wenn nicht, schlägt dieser Lauf fehl
+# und es entsteht ein Issue (Label "erinnerungen") - GitHub schickt dazu eine E-Mail.
+
+on:
+  schedule:
+    - cron: "40 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+concurrency:
+  group: erinnerungen-wache
+
+jobs:
+  wache:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Letzten Lauf prüfen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          URL: https://fkhngrvqxlpqxpllrnoj.supabase.co/functions/v1/send-reminders
+          KEY: sb_publishable_Ya83flK2efxCxi1WecSCwA_wbC_njXD
+        run: |
+          today=$(TZ=Europe/Berlin date +%F)
+          for i in 1 2 3; do
+            answer=$(curl -sS -m 30 -X POST "$URL" -H "apikey: $KEY" -H "Content-Type: application/json" -d '{"action":"status"}' || true)
+            echo "Antwort: $answer"
+            if echo "$answer" | grep -q 'Unknown action'; then echo "Die neue Version der Function ist noch nicht hochgeladen."; exit 0; fi
+            if echo "$answer" | jq -e --arg t "$today" '.ok == true and .ran_on == $t' >/dev/null 2>&1; then echo "Alles gut."; exit 0; fi
+            sleep 60
+          done
+          gh label create erinnerungen --color d73a4a --description "Versand der Erinnerungen" 2>/dev/null || true
+          if [ "$(gh issue list --label erinnerungen --state open --json number --jq length)" = "0" ]; then
+            gh issue create --label erinnerungen --title "Erinnerungen wurden heute nicht richtig verschickt ($today)" \
+              --body "Der tägliche Versand der Erinnerungen hat heute nicht geklappt oder ist gar nicht gelaufen. Bitte in Supabase unter Edge Functions die Protokolle von send-reminders ansehen. Dieses Issue schließen, wenn alles wieder läuft."
+          fi
+          exit 1

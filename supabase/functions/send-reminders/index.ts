@@ -5,6 +5,9 @@
 //   (notified_for). Mehrere Fristen am selben Tag kommen als eine Nachricht.
 //   Dazu eine letzte Erinnerung kurz vor Ablauf (lastDays: ab 30 Tagen Vorlauf 7 Tage vorher, ab 3 Tagen
 //   1 Tag vorher), ebenfalls einmal pro Fälligkeit (last_notified_for, 0021_last_reminder.sql).
+//   Wiederholungen laufen von selbst weiter (rollOver), auch wenn niemand auf "Erledigt" tippt.
+//   Erreicht die Nachricht kein Gerät, bekommen gesicherte Konten sie als E-Mail (reminderMail).
+//   Das Ergebnis steht in job_state; bei einem Fehler geht eine E-Mail an OWNER_EMAIL (0024_reminders_safe.sql).
 //   Danach die Hinweise zum Ende der Testphase (7 Tage vorher, am letzten Tag, am Tag danach)
 //   per Push und an gesicherte Konten per E-Mail (Resend) - einmal pro Stufe (usage.trial_notice) -
 //   und die Hinweise vor dem Ablauf von Livo Plus (30 und 7 Tage vorher, am Tag danach),
@@ -14,6 +17,8 @@
 //   (time_notified_for). Die Uhrzeit gilt in der Zeitzone, in der die Frist gespeichert wurde.
 // - POST {"action":"daily"} mit Header x-cron-secret: jede volle Stunde per pg_cron (0019_daily_question.sql).
 //   Die "Frage des Tages" als freiwillige Nachricht an Geräte, auf denen sie eingeschaltet ist (runDaily).
+// - POST {"action":"status"} ohne Geheimnis: nur, ob der letzte tägliche Lauf geklappt hat und an welchem Tag er war -
+//   das fragt jeden Tag .github/workflows/erinnerungen-wache.yml ab und schlägt Alarm, wenn gar kein Lauf kam.
 // - POST {"action":"test"} mit dem Login des Nutzers (Authorization: Bearer <access token>):
 //   sofort eine Probe-Nachricht an seine Geräte, nach "Erinnerungen einschalten".
 //
@@ -36,6 +41,9 @@ const TRIAL_DAYS = 30;
 const PUSH_HOSTS = ['fcm.googleapis.com', 'android.googleapis.com', 'push.services.mozilla.com', 'push.apple.com', 'notify.windows.com'];
 // Eine Erinnerung, die erst am nächsten Tag ankommt, hilft trotzdem noch.
 const TTL_SECONDS = 24 * 3600;
+// Erinnerungen an Fristen warten bis zu 7 Tage auf ein ausgeschaltetes Handy. Kommt so eine Nachricht erst an einem
+// späteren Tag an, zeigt sw.js den Text "late" (nur Daten, kein "morgen fällig").
+const REMINDER_TTL_SECONDS = 7 * 24 * 3600;
 
 const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
@@ -141,11 +149,11 @@ function tx(lang: string | undefined, key: string, vars: Record<string, string |
   const s = table[k] ?? TEXT.en[key] ?? key;
   return s.replace(/\{(\w+)\}/g, (m, name) => (vars[name] != null ? String(vars[name]) : m));
 }
-type Deadline = { id: string; user_id: string; title: string; due: string; due_time: string | null; lead_days: number; notified_for: string | null; last_notified_for: string | null; last?: boolean };
+type Deadline = { id: string; user_id: string; tpl: string; every_months: number | null; every_days: number | null; due_end: string | null; title: string; due: string; due_time: string | null; lead_days: number; notified_for: string | null; last_notified_for: string | null; last?: boolean };
 // Letzte Erinnerung: so viele Tage vor der Fälligkeit (0 = keine) - gleiche Regel wie lastDays in app/app.js
 function lastDays(lead: number): number { return lead >= 30 ? 7 : lead >= 3 ? 1 : 0; }
 type SoonRow = { id: string; user_id: string; title: string; due: string; due_time: string; remind_min: number; tz: string | null; time_notified_for: string | null };
-type Payload = { title: string; body: string; tag: string; url: string; urgency?: string; ttl?: number };
+type Payload = { title: string; body: string; tag: string; url: string; urgency?: string; ttl?: number; day?: string; late?: string };
 
 function json(data: unknown, status = 200) {
   return new Response(JSON.stringify(data), { status, headers: { ...CORS_HEADERS, 'Content-Type': 'application/json' } });
@@ -264,7 +272,8 @@ async function sendPush(target: Sub, payload: Payload): Promise<number> {
         TTL: String(payload.ttl ?? (payload.urgency === 'high' ? 3600 : TTL_SECONDS)),
         Urgency: payload.urgency === 'high' ? 'high' : 'normal'
       },
-      body
+      body,
+      signal: AbortSignal.timeout(10000) // ein hängender Push-Dienst hält die anderen nicht auf
     });
     await response.body?.cancel();
     return response.status;
@@ -285,7 +294,7 @@ function validEndpoint(endpoint: string): boolean {
 
 // An alle Geräte eines Nutzers; abgemeldete oder ungültige Geräte werden vergessen.
 // Ergebnis: wie viele Geräte die Nachricht angenommen haben.
-async function deliver(targets: Sub[], payload: Payload): Promise<number> {
+async function deliver(targets: Sub[], payload: Payload, stats?: { errors: number }): Promise<number> {
   let ok = 0;
   for (const target of targets) {
     if (!validEndpoint(target.endpoint)) {
@@ -295,6 +304,7 @@ async function deliver(targets: Sub[], payload: Payload): Promise<number> {
     const status = await sendPush(target, payload);
     if (status >= 200 && status < 300) ok++;
     else if (status === 404 || status === 410) await supabase.from('push_subscriptions').delete().eq('endpoint', target.endpoint);
+    else if (stats) stats.errors++;
   }
   return ok;
 }
@@ -321,12 +331,20 @@ function messageFor(list: Deadline[], today: string, lang?: string): Payload {
       title: d.title,
       body: `${last}${when.charAt(0).toUpperCase()}${when.slice(1)} · ${tx(lang, 'dueOn', { date: fmt(d.due, lang) })}${clock}`,
       tag: `livo-${d.id}`,
-      url: APP_URL
+      url: APP_URL,
+      ttl: REMINDER_TTL_SECONDS,
+      day: today,
+      late: `${last}${tx(lang, 'dueOn', { date: fmt(d.due, lang) })}${clock}`
     };
   }
   const lines = list.slice(0, 4).map((d) => `${d.title} – ${whenText(daysBetween(today, d.due), lang)}`);
-  if (list.length > 4) lines.push(tx(lang, 'more', { n: list.length - 4 }));
-  return { title: tx(lang, 'many', { n: list.length }), body: lines.join('\n'), tag: 'livo-daily', url: APP_URL };
+  const late = list.slice(0, 4).map((d) => `${d.title} – ${fmt(d.due, lang)}`);
+  if (list.length > 4) for (const l of [lines, late]) l.push(tx(lang, 'more', { n: list.length - 4 }));
+  // Der Tag gehört zum Namen: die Nachricht von heute ersetzt keine ungelesene von gestern
+  return {
+    title: tx(lang, 'many', { n: list.length }), body: lines.join('\n'), tag: `livo-daily-${today}`, url: APP_URL,
+    ttl: REMINDER_TTL_SECONDS, day: today, late: late.join('\n')
+  };
 }
 
 // Nur wer in der Testphase ist oder Livo Plus hat (gleiche Regel wie 0002_trial.sql)
@@ -400,17 +418,57 @@ async function runSoon() {
   return { soon: sent };
 }
 
+// --- Wiederholungen laufen von selbst weiter ------------------------------------------
+// Ohne Tipp auf "Erledigt" bliebe eine Wiederholung für immer beim alten Datum stehen und käme nie wieder.
+// - Tage, die einfach vorbeigehen (Geburtstag, Hochzeitstag, Geschenk, alles mit Uhrzeit): am Tag danach.
+// - Alles andere (TÜV, Rechnung …) ist vielleicht noch offen und bleibt deshalb überfällig stehen, bis die Erinnerung
+//   für das nächste Mal dran ist.
+const DAY_TEMPLATES = ['geburtstag', 'hochzeitstag', 'geschenk'];
+const DAY_TITLE = /geburtstag|namenstag|hochzeitstag|birthday|anniversary|compleanno|anniversario|γενέθλια|γενεθλια|επέτειος|cumpleaños|aniversari|anniversaire|verjaardag|trouwdag|doğum ?günü|yıl ?dönümü|urodziny|imieniny|rocznica/i;
+
+// Gleiche Regel wie addMonths in app/app.js: 31.01. + 1 Monat = 28./29.02.
+function addMonths(iso: string, n: number): string {
+  const [y, m, d] = iso.split('-').map(Number);
+  const last = new Date(Date.UTC(y, m - 1 + n + 1, 0)).getUTCDate();
+  return new Date(Date.UTC(y, m - 1 + n, Math.min(d, last))).toISOString().slice(0, 10);
+}
+// Das neue Datum - oder '' wenn die Frist (noch) stehen bleibt
+function nextDue(row: Pick<Deadline, 'tpl' | 'title' | 'due' | 'due_time' | 'due_end' | 'every_months' | 'every_days' | 'lead_days'>, today: string): string {
+  const days = row.every_days ?? 0, months = row.every_months ?? 0;
+  if ((days <= 0 && months <= 0) || row.due_end || row.due >= today) return '';
+  const step = (n: number) => days > 0 ? addDays(row.due, days * n) : addMonths(row.due, months * n);
+  const passes = !!row.due_time || DAY_TEMPLATES.includes(row.tpl) || DAY_TITLE.test(row.title);
+  if (!passes && addDays(step(1), -row.lead_days) > today) return '';
+  let n = 1;
+  while (step(n) < today) n++;
+  return step(n);
+}
+async function rollOver(rows: Deadline[], today: string): Promise<number> {
+  let moved = 0;
+  for (const row of rows) {
+    const next = nextDue(row, today);
+    if (!next) continue;
+    // Nur, wenn das Datum noch das alte ist - in der Zwischenzeit kann jemand "Erledigt" getippt haben
+    const { error } = await supabase.from('deadlines').update({ due: next }).eq('id', row.id).eq('due', row.due);
+    if (error) throw error;
+    row.due = next;
+    moved++;
+  }
+  return moved;
+}
+
 async function runReminders() {
   const today = berlinToday();
   const eligible = await eligibleUsers(today);
-  if (!eligible.size) return { today, users: 0, devices: 0, deadlines: 0 };
+  if (!eligible.size) return { today, users: 0, devices: 0, deadlines: 0, moved: 0, mails: 0, errors: 0 };
 
   const rows = await fetchAll<Deadline>((a, b) => supabase.from('deadlines')
-    .select('id, user_id, title, due, due_time, lead_days, notified_for, last_notified_for')
+    .select('id, user_id, tpl, title, due, due_time, due_end, every_months, every_days, lead_days, notified_for, last_notified_for')
     .lte('due', addDays(today, 366)).order('id').range(a, b));
+  const own = rows.filter((row) => eligible.has(row.user_id));
+  const moved = await rollOver(own, today);
   const byUser = new Map<string, Deadline[]>();
-  for (const row of rows) {
-    if (!eligible.has(row.user_id)) continue;
+  for (const row of own) {
     // Erste Erinnerung: ab Fälligkeit minus lead_days. Letzte: kurz vor Ablauf, nur nach der ersten und nicht mehr danach.
     const ld = lastDays(row.lead_days);
     const first = row.notified_for !== row.due && addDays(row.due, -row.lead_days) <= today;
@@ -422,13 +480,19 @@ async function runReminders() {
 
   const subs = await subscriptionsOf([...byUser.keys()]);
 
-  let users = 0, devices = 0, deadlines = 0;
-  for (const [userId, list] of byUser) {
+  const stats = { errors: 0 };
+  let users = 0, devices = 0, deadlines = 0, mails = 0;
+  for (const [userId, all] of byUser) {
     const targets = subs.filter((sub) => sub.user_id === userId);
-    // Ohne Gerät noch nichts abhaken - die Erinnerung kommt, sobald Push an ist.
-    if (!targets.length) continue;
-    const ok = await deliver(targets, messageFor(list, today, targets[0].lang));
-    if (!ok) continue;
+    let list = all;
+    const ok = targets.length ? await deliver(targets, messageFor(list, today, targets[0].lang), stats) : 0;
+    if (!ok) {
+      // Kein Gerät erreicht: gesicherte Konten bekommen eine E-Mail - aber nicht für alles, was seit Wochen vorbei ist.
+      // Sonst noch nichts abhaken: die Erinnerung kommt, sobald Push an ist.
+      list = all.filter((d) => d.due >= addDays(today, -MAIL_DAYS_LATE));
+      if (!list.length || !(await mailReminder(userId, list, today, targets[0]?.lang))) continue;
+      mails++;
+    }
     users++;
     devices += ok;
     deadlines += list.length;
@@ -439,7 +503,7 @@ async function runReminders() {
         : { notified_for: d.due }
     ).eq('id', d.id)));
   }
-  return { today, users, devices, deadlines };
+  return { today, users, devices, deadlines, moved, mails, errors: stats.errors };
 }
 
 // --- Hinweise zum Ende der Testphase ------------------------------------------------
@@ -717,6 +781,114 @@ async function sendMail(to: string, mail: Mail): Promise<boolean> {
     console.error('Notice mail failed', error);
     return false;
   }
+}
+
+// --- Erinnerung per E-Mail, wenn kein Gerät erreichbar ist -------------------------------
+// Nur an gesicherte Konten. Abbestellen per Antwort-Mail: von Hand usage.no_mail = true setzen (0024_reminders_safe.sql).
+const MAIL_DAYS_LATE = 3;
+// <remind-text>
+const REMIND_TEXT: Record<string, Record<string, string>> = {
+  de: {
+    intro1: 'Livo erinnert dich an diese Frist:', intro: 'Livo erinnert dich an diese Fristen:', button: 'heylivo öffnen',
+    footer: 'Du bekommst diese E-Mail, weil wir keines deiner Geräte erreichen konnten. Schalte in heylivo die Erinnerungen ein, dann meldet sich Livo direkt auf deinem Handy. Keine Erinnerungen per E-Mail mehr? Antworte einfach auf diese E-Mail.'
+  },
+  en: {
+    intro1: 'Livo is reminding you of this deadline:', intro: 'Livo is reminding you of these deadlines:', button: 'Open heylivo',
+    footer: "You're getting this email because we couldn't reach any of your devices. Turn on reminders in heylivo and Livo will get in touch directly on your phone. No more reminders by email? Just reply to this email."
+  },
+  it: {
+    intro1: 'Livo ti ricorda questa scadenza:', intro: 'Livo ti ricorda queste scadenze:', button: 'Apri heylivo',
+    footer: 'Ricevi questa email perché non siamo riusciti a raggiungere nessuno dei tuoi dispositivi. Attiva i promemoria in heylivo e Livo ti avviserà direttamente sul telefono. Non vuoi più promemoria via email? Rispondi semplicemente a questa email.'
+  },
+  el: {
+    intro1: 'Το Livo σού θυμίζει αυτή την προθεσμία:', intro: 'Το Livo σού θυμίζει αυτές τις προθεσμίες:', button: 'Άνοιξε το heylivo',
+    footer: 'Λαμβάνεις αυτό το email επειδή δεν μπορέσαμε να βρούμε καμία από τις συσκευές σου. Ενεργοποίησε τις υπενθυμίσεις στο heylivo και το Livo θα σε ειδοποιεί κατευθείαν στο κινητό σου. Δεν θέλεις άλλες υπενθυμίσεις με email; Απλώς απάντησε σε αυτό το email.'
+  },
+  es: {
+    intro1: 'Livo te recuerda este plazo:', intro: 'Livo te recuerda estos plazos:', button: 'Abrir heylivo',
+    footer: 'Recibes este correo porque no pudimos llegar a ninguno de tus dispositivos. Activa los avisos en heylivo y Livo te avisará directamente en el móvil. ¿No quieres más avisos por correo? Simplemente responde a este correo.'
+  },
+  fr: {
+    intro1: 'Livo vous rappelle cette échéance :', intro: 'Livo vous rappelle ces échéances :', button: 'Ouvrir heylivo',
+    footer: "Vous recevez cet e-mail parce que nous n'avons pu joindre aucun de vos appareils. Activez les rappels dans heylivo et Livo vous préviendra directement sur votre téléphone. Vous ne souhaitez plus de rappels par e-mail ? Répondez simplement à cet e-mail."
+  },
+  nl: {
+    intro1: 'Livo herinnert je aan deze deadline:', intro: 'Livo herinnert je aan deze deadlines:', button: 'heylivo openen',
+    footer: 'Je krijgt deze e-mail omdat we geen van je apparaten konden bereiken. Zet in heylivo de herinneringen aan, dan laat Livo rechtstreeks op je telefoon van zich horen. Geen herinneringen per e-mail meer? Beantwoord deze e-mail gewoon.'
+  },
+  pt: {
+    intro1: 'O Livo lembra-lhe este prazo:', intro: 'O Livo lembra-lhe estes prazos:', button: 'Abrir o heylivo',
+    footer: 'Recebe este e-mail porque não conseguimos contactar nenhum dos seus dispositivos. Ative os lembretes no heylivo e o Livo avisa diretamente no seu telemóvel. Não quer mais lembretes por e-mail? Basta responder a este e-mail.'
+  },
+  tr: {
+    intro1: 'Livo sana bu tarihi hatırlatıyor:', intro: 'Livo sana bu tarihleri hatırlatıyor:', button: "heylivo'yu aç",
+    footer: "Bu e-postayı, cihazlarından hiçbirine ulaşamadığımız için alıyorsun. heylivo'da hatırlatmaları aç, Livo doğrudan telefonuna haber versin. Artık e-postayla hatırlatma istemiyor musun? Bu e-postayı yanıtlaman yeterli."
+  },
+  pl: {
+    intro1: 'Livo przypomina ci o tym terminie:', intro: 'Livo przypomina ci o tych terminach:', button: 'Otwórz heylivo',
+    footer: 'Dostajesz tę wiadomość, bo nie udało nam się dotrzeć do żadnego z twoich urządzeń. Włącz przypomnienia w heylivo, a Livo odezwie się bezpośrednio na twoim telefonie. Nie chcesz więcej przypomnień e-mailem? Po prostu odpowiedz na tę wiadomość.'
+  }
+};
+// </remind-text>
+
+// Gleiches Aussehen wie die Mails zur Testphase; im blauen Kasten stehen die Fristen
+function reminderMail(list: Deadline[], today: string, lang?: string): Mail {
+  const known = lang && REMIND_TEXT[lang] ? lang : 'en';
+  const words = REMIND_TEXT[known];
+  const url = `${APP_URL}?lang=${known}`;
+  const sorted = [...list].sort((a, b) => a.due.localeCompare(b.due));
+  const when = (d: Deadline) => whenText(daysBetween(today, d.due), known);
+  const lines = sorted.map((d) => ({
+    title: d.title,
+    info: `${when(d)} · ${tx(known, 'dueOn', { date: fmt(d.due, known) })}${d.due_time ? `, ${d.due_time.slice(0, 5)}${tx(known, 'clock')}` : ''}`
+  }));
+  const nb = (value: string) => known === 'fr' ? value.replace(/ ([:?!;])/g, `${NBSP}$1`) : value;
+  const title = sorted.length === 1 ? `${sorted[0].title} – ${when(sorted[0])}` : tx(known, 'many', { n: sorted.length });
+  const parts: Record<string, string> = {
+    lang: known, url,
+    title: escapeHtml(title),
+    hi: escapeHtml(trialTx(known, 'hi')),
+    text: escapeHtml(nb(sorted.length === 1 ? words.intro1 : words.intro)),
+    plus: lines.map((line) => `<b>${escapeHtml(line.title)}</b><br>${escapeHtml(line.info)}`).join('<br><br>'),
+    button: escapeHtml(words.button),
+    footer: escapeHtml(nb(words.footer))
+  };
+  const html = TRIAL_MAIL_HTML.replace(/\{(\w+)\}/g, (m, name) => parts[name] ?? m);
+  const text = `${trialTx(known, 'hi')}\n\n${nb(sorted.length === 1 ? words.intro1 : words.intro)}\n\n${lines.map((line) => `${line.title}\n${line.info}`).join('\n\n')}\n\n${words.button}: ${url}\n\n-- \n${nb(words.footer)}\nheylivo.com`;
+  return { subject: title.replace(/\s+/g, ' '), html, text };
+}
+
+async function mailReminder(userId: string, list: Deadline[], today: string, lang?: string): Promise<boolean> {
+  const { data } = await supabase.auth.admin.getUserById(userId);
+  const user = data?.user;
+  if (!user || user.is_anonymous || !user.email) return false;
+  // Lässt sich nicht lesen, ob jemand abbestellt hat, lieber keine E-Mail - der nächste Lauf versucht es wieder
+  const { data: usage, error } = await supabase.from('usage').select('no_mail').eq('user_id', userId).maybeSingle();
+  if (error || usage?.no_mail) return false;
+  return await sendMail(user.email, reminderMail(list, today, (user.user_metadata?.lang as string | undefined) ?? lang));
+}
+
+// --- Klappt der tägliche Lauf? ------------------------------------------------------------
+// Merkt sich das Ergebnis und schreibt dem Inhaber bei einem Fehler, höchstens einmal am Tag. Kommt gar kein Lauf
+// zustande, merkt es erinnerungen-wache.yml über die Aktion "status".
+const OWNER_EMAIL = Deno.env.get('OWNER_EMAIL') ?? '';
+async function rememberRun(ok: boolean, info: unknown) {
+  const today = berlinToday();
+  const { data: before } = await supabase.from('job_state').select('alerted_on').eq('name', 'reminders').maybeSingle();
+  let alerted = before?.alerted_on ?? null;
+  if (!ok && alerted !== today && OWNER_EMAIL) {
+    const lines = ['Der tägliche Versand der Erinnerungen hat heute nicht richtig geklappt.',
+      'Um 10:00 UTC (11:00/12:00 Uhr deutscher Zeit) versucht es heylivo noch einmal von selbst. Nichts geht verloren: was nicht verschickt wurde, wird nachgeholt.',
+      `Technische Angaben: ${JSON.stringify(info)}`];
+    const html = lines.map((line) => `<p>${escapeHtml(line)}</p>`).join('');
+    if (await sendMail(OWNER_EMAIL, { subject: 'heylivo: Erinnerungen prüfen', html, text: lines.join('\n\n') })) alerted = today;
+  }
+  const { error } = await supabase.from('job_state').upsert({ name: 'reminders', ran_on: today, ok, info, alerted_on: alerted, updated_at: new Date().toISOString() });
+  if (error) console.error('job_state', error.message);
+}
+// Viele Geräte nicht erreicht und kein einziges erreicht: dann stimmt etwas mit dem Versand nicht (z. B. der Schlüssel)
+function pushBroken(result: { devices: number; errors: number }): boolean {
+  return result.devices === 0 && result.errors >= 3;
 }
 
 type TrialRow = { user_id: string; trial_started: string; trial_notice: number | null };
@@ -1082,6 +1254,12 @@ Deno.serve(async (request) => {
     return json({ error: 'Invalid request.' }, 400);
   }
 
+  if (body.action === 'status') {
+    const { data, error } = await supabase.from('job_state').select('ran_on, ok').eq('name', 'reminders').maybeSingle();
+    if (error) return json({ error: 'Not available.' }, 500);
+    return json({ ran_on: data?.ran_on ?? null, ok: data?.ok ?? false });
+  }
+
   if (body.action === 'run' || body.action === 'soon' || body.action === 'daily') {
     if (!CRON_SECRET || request.headers.get('x-cron-secret') !== CRON_SECRET) return json({ error: 'Not allowed.' }, 401);
     if (body.action === 'soon' || body.action === 'daily') {
@@ -1094,7 +1272,9 @@ Deno.serve(async (request) => {
     // Erinnerungen, Hinweise zur Testphase und zu Livo Plus getrennt - ein Fehler im einen Teil hält die anderen nicht auf
     let reminders: unknown, trial: unknown, plus: unknown, failed = false;
     try {
-      reminders = await runReminders();
+      const result = await runReminders();
+      reminders = result;
+      if (pushBroken(result)) failed = true;
     } catch (error) {
       failed = true;
       reminders = { error: errorText(error) };
@@ -1111,6 +1291,7 @@ Deno.serve(async (request) => {
       failed = true;
       plus = { error: errorText(error) };
     }
+    await rememberRun(!failed, { reminders, trial, plus });
     return json({ reminders, trial, plus }, failed ? 500 : 200);
   }
 
