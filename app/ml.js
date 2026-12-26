@@ -74,7 +74,7 @@
     }).catch(function () { job = null; return false; })); // beim nächsten Öffnen noch einmal
   }
   var API = window.livoMl = {
-    VERSION: 1,
+    VERSION: 2,
     load: load,
     // still im Hintergrund holen (app.js, kurz nach dem Start), ohne das Modell in den Speicher zu laden
     fetch: function () { if (able()) return files().then(function () { return true; }, function () { return false; }); return Promise.resolve(false); },
@@ -88,7 +88,7 @@
       function one(q) {
         return new Promise(function (ok) {
           var id = ++n, t = setTimeout(function () { delete wait[id]; ok(null); }, 1500);
-          wait[id] = function (m) { clearTimeout(t); if (m) last[q] = { q: q, hits: m.hits, db: m.db }; ok(last[q] || null); };
+          wait[id] = function (m) { clearTimeout(t); if (m) last[q] = { q: q, hits: m.hits, db: m.db, near: m.near }; ok(last[q] || null); };
           work.postMessage({ k: "ask", n: id, q: q });
         });
       }

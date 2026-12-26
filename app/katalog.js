@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 118; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 119; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -796,6 +796,49 @@
     return r.a;
   }
 
+  // P(Antwort | Frage) (wahl.js, 26.12.2026): Merkmale je Kandidat [{ e, x: [Zahlen] }] - Reihenfolge nie ändern, die Gewichte hängen daran
+  function traits(text, hits) {
+    var l = lang(), d = data[l], s = simple(text), T = d && typesOf(text, l), out = {}, list = [];
+    if (!d) return list;
+    if (!d.nr) { d.nr = {}; d.list.forEach(function (y) { d.nr[y.r.i] = y; }); }
+    var r = rank(text, l, d), q = queryWords(text, l, d), sum = 0, low = hits && hits.length ? hits[hits.length - 1][1] : 0;
+    q.forEach(function (x) { sum += weight(d, x); });
+    function add(i) { if (d.nr[i] && d.nr[i].r.g !== "heylivo" && !out[i]) { out[i] = { y: d.nr[i], w: 0, m: low }; list.push(out[i]); } return out[i]; }
+    r.slice(0, 4).forEach(function (x) { add(x.e.i); });
+    (hits || []).forEach(function (h) { var o = add(h[0]); if (o) o.m = h[1]; });
+    r.forEach(function (x) { if (out[x.e.i]) out[x.e.i].w = Math.max(0, x.s); });
+    return list.map(function (o) {
+      var e = o.y, w2 = 0, m2 = 0, cov = 0, K = Object.keys(e.types), fit = !T || !K.length ? 0 : K.some(function (k) { return T[k]; }) ? 1 : -1;
+      list.forEach(function (z) { if (z !== o) { w2 = Math.max(w2, z.w); m2 = Math.max(m2, z.m); } });
+      q.forEach(function (x) { if (e.all[x] === 1) cov += weight(d, x); });
+      cov = sum ? cov / sum : 0;
+      return { e: e.r, x: [1, o.w, o.m, Math.max(0, o.w - w2), Math.max(0, o.m - m2), o.w * o.m, cov, cov > 0.99 ? 1 : 0, fit > 0 ? 1 : 0, fit < 0 ? 1 : 0, covers(text, e.r) ? 1 : 0, q.length > 1 ? 1 : 0, Math.max(0, o.m - 0.7), Math.max(0, o.w - 0.7), unitOk(text, e.r) && pairOk(text, e.r) ? 0 : 1] };
+    });
+  }
+  // Die wahrscheinlichste Antwort { e, p } oder null. Persönliche Fragen ("Wann läuft mein Ausweis ab?") nie.
+  // Zusätzlich müssen Wörter (P_WORD) und Bedeutung (P_MEAN) passen, sonst kommen alberne Vorschläge ("Splitter entfernen" - "Stricken").
+  // Gemessen an 750 Fragen gegen den Katalog davor (grenz.mjs): 17 neue Treffer, 1 daneben. Bei Gesundheit gilt 0,85.
+  var P_SAY = 0.7, P_HEALTH = 0.85, P_ASK = 0.3, P_WORD = 0.3, P_MEAN = 0.6;
+  function likely(text) {
+    var l = lang(), s = simple(text), m = root.livoMl && livoMl.get(text), T, c, near = {}, low, p, b = 0;
+    if (!root.livoWahl || !data[l] || !m || !m.near || !m.near.length || s.split(" ").length < 3 || L[l].own.test(s) || L[l].never.test(s)) return null;
+    T = typesOf(text, l);
+    if (L[l].mine.test(s) && T && (T.when || T.long)) return null;
+    m.near.forEach(function (n) { near[n[0]] = n; });
+    low = m.near[m.near.length - 1];
+    c = traits(text, m.hits).map(function (o) { var n = near[o.e.i] || [0, low[1], low[2], 0]; return { e: o.e, bad: o.x[14], x: o.x.concat(Math.max(0, n[1]), n[2], n[3]) }; });
+    if (!c.length) return null;
+    function best(j, not) { return c.reduce(function (a, o) { return o === not ? a : Math.max(a, o.x[j]); }, 0); }
+    var word = best(1), mean = best(15);
+    c.forEach(function (o) { o.y = o.x.concat(o.x[15] - best(15, o), o.x[17] - best(17, o), o.x[1] >= word ? 1 : 0, o.x[15] >= mean ? 1 : 0, o.x[1] >= word && o.x[15] >= mean ? 1 : 0); });
+    p = livoWahl(c.map(function (o) { return o.y; }));
+    p.forEach(function (x, i) { if (x > p[b]) b = i; });
+    // Preise und Fragen mit einem wichtigen Wort, das im Eintrag fehlt ("Taschengeld … Student"): höchstens nachfragen
+    var known = 0, all = 0; queryWords(text, l, data[l]).forEach(function (x) { var g = data[l].index[x] ? weight(data[l], x) : weight(data[l], ""); all += g; if (data[l].nr[c[b].e.i].all[x] === 1) known += g; });
+    known = all ? known / all : 0;
+    if (c[b].bad || c[b].x[1] < P_WORD || c[b].x[15] < P_MEAN) return null;
+    return free(c[b].e) ? { e: c[b].e, p: p[b], say: !(T && T.cost) && covers(text, c[b].e) && known >= 0.6 && p[b] >= (c[b].e.g === "gesundheit" ? P_HEALTH : P_SAY), ask: p[b] >= P_ASK } : null;
+  }
   root.livoKatalog = {
     near: near,
     known: function (w) { var l = lang(), d = data[l]; return !!(d && vocabOf(l, d)[w]); }, // richtig geschrieben: "Passwort" ist kein Tippfehler von "Passport"
@@ -904,16 +947,18 @@
     own: function (text) { var l = lang(), n = simple(text), r = null; if (data[l]) data[l].list.some(function (y) { return y.r.g === "heylivo" && free(y.r) && y.r.f.some(function (f) { return simple(f) === n; }) && (r = y.r); }); return r ? give(r) : null; },
     home: function (text) { var r = home(text); return r ? give(r) : null; },
     // Die Bedeutungssuche (ml.js, app.js hat die Frage vorab gerechnet)
-    ml: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && pairOk(text, r.e) && covers(text, r.e) ? give(r.e) : null; },
+    ml: function (text) { var r = byMl(text), w; if (r && free(r.e) && r.sure && pairOk(text, r.e) && covers(text, r.e)) return give(r.e); w = likely(text); return w && w.say ? give(w.e) : null; }, // zuerst die Regeln, dann P(Antwort | Frage)
+    likely: likely,
     early: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && pairOk(text, r.e) && covers(text, r.e) && r.s >= ML_EARLY && simple(text).split(" ").length > 3 ? give(r.e) : null; }, // vor den eigenen Fristen: strenger
-    near1: function (text) { return !!(byMl(text) || dbMl(text)); }, // gibt es etwas Ähnliches? (greeting.js: statt "keine Frist gefunden")
+    near1: function (text) { var w = likely(text); return !!(byMl(text) || dbMl(text) || (w && w.ask)); }, // gibt es etwas Ähnliches? (greeting.js: statt "keine Frist gefunden")
     // "Und bei Katzen?" nach einer Antwort aus dem Katalog
     next: function (text) { var r = next(text); return free(r) ? give(r) : null; },
     // Nichts gefunden, aber etwas Ähnliches: { t: "… Meinst du: …?", q: Frage für "Ja" }
     guess: function (text, noted) {
       var m = byMl(text), w = dbMl(text), M = MEAN[lang()];
       if (m && !free(m.e)) m = null;
-      var g = w && (!m || w.s > m.s) ? w.q : m ? m.e.f[0] : guess(text), no = g && data[lang()] && data[lang()].exact[simple(g)];
+      var by = guess(text), best = m || by ? null : likely(text); // erst die Regeln, dann die wahrscheinlichste Frage
+      var g = w && (!m || w.s > m.s) ? w.q : m ? m.e.f[0] : by || (best && best.ask ? best.e.f[0] : ""), no = g && data[lang()] && data[lang()].exact[simple(g)];
       if (no && !free(no)) g = "";
       return g && M ? { t: M[0].replace("{q}", g) + (noted ? " " + M[1] : ""), q: g } : null;
     },

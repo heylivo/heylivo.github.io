@@ -100,13 +100,18 @@ function count(rows) {
 }
 function ask(q) {
   return embed(q).then(function (v) {
-    var best = new Map(), k = P.k, i, d, s, e = new Map();
+    var best = new Map(), k = P.k, i, d, s, e = new Map(), two = new Map(), all = [];
     for (i = 0; i < nr.length; i++) {
       for (s = 0, d = 0; d < k; d++) s += W[i * k + d] * v[d];
-      s /= size[i]; if (!(best.get(nr[i]) >= s)) best.set(nr[i], s);
+      s /= size[i]; d = best.get(nr[i]); if (!(d >= s)) { if (d !== undefined) two.set(nr[i], d); best.set(nr[i], s); } else if (!(two.get(nr[i]) >= s)) two.set(nr[i], s);
+      if (s > 0.35) all.push([s, nr[i]]);
     }
     db.forEach(function (vs, j) { vs.forEach(function (x) { for (var t = 0, d = 0; d < k; d++) t += x[d] * v[d]; if (!(e.get(j) >= t)) e.set(j, t); }); });
-    return { hits: top(best, 5), db: top(e, 2) };
+    // near (wahl.js): die 200 ähnlichsten Einträge als [Nr, beste, zweitbeste Formulierung, Anteil an den zwölf nächsten]
+    all.sort(function (x, y) { return y[0] - x[0]; });
+    var share = {}, sum = 0;
+    all.slice(0, 12).forEach(function (x) { var g = Math.exp((x[0] - all[0][0]) * 12); share[x[1]] = (share[x[1]] || 0) + g; sum += g; });
+    return { hits: top(best, 5), db: top(e, 2), near: top(best, 200).map(function (x) { return [x[0], x[1], Math.max(0, two.get(x[0]) || 0), (share[x[0]] || 0) / (sum || 1)]; }) };
   });
 }
 self.onmessage = function (ev) {
@@ -116,7 +121,7 @@ self.onmessage = function (ev) {
   else if (m.k === "db") line = line.then(function () { return sess && setDb(m.rows); }).catch(function () {});
   else if (m.k === "ask") {
     // Fragen gehen vor: nicht auf die Wochenantworten warten
-    var run = function () { return sess ? ask(m.q) : { hits: [], db: [] }; };
+    var run = function () { return sess ? ask(m.q) : { hits: [], db: [], near: [] }; };
     Promise.resolve().then(run).then(function (r) { r.k = "hits"; r.n = m.n; postMessage(r); }, function () { postMessage({ k: "hits", n: m.n, hits: [], db: [] }); });
   }
 };

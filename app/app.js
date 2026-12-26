@@ -889,6 +889,12 @@ var pendingSaid = "";
 
 function joinText(a, b) { return a && b ? a + " " + b : a || b; }
 
+// Die Spracherkennung schreibt "Was kann die ab" statt "Was kann die App" (Nutzer, 26.12.2026). Nur nach passenden Wörtern und nur, wenn der Satz
+// dort endet oder so weitergeht: "Wann läuft die ab?" und "Kann die ab Montag kommen?" bleiben, wie sie sind.
+function heardApp(text) {
+  if (LANG !== "de") return text;
+  return text.replace(/(^|\s)((?:kann|macht|tut|bringt|kostet|funktioniert|heißt|ist|mit|in|von|für|über|zu|bei)\s+(?:die|der|diese[rn]?|deine[rn]?|eure[rn]?))\s+abb?(?=\s*[?!.,]?\s*$|\s+(?:alles|denn|eigentlich|so|noch|überhaupt|machen|tun|kosten|kostenlos|nutzen|benutzen|löschen|installieren|heylivo|livo|hey)(?=\s|[?!.,]|$))/gi, "$1$2 App");
+}
 // Ergebnisse einer Runde zu einem Text. Chrome auf Android wiederholt in jedem
 // Ergebnis den bisherigen Text, Chrome am PC nicht - beides ergibt denselben Satz.
 function collect(results) {
@@ -900,7 +906,7 @@ function collect(results) {
     if (lx && ls.indexOf(lx) === 0) text = s;
     else if (lx.indexOf(ls) === -1) text = joinText(text, s);
   }
-  return text;
+  return heardApp(text);
 }
 
 // "Frag Livo" (chat): Zwischentext in die vorläufige Nutzer-Blase, Status in die Statuszeile - nie in #heard (das ist dort
