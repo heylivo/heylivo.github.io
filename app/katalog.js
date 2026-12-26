@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 111; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 112; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -673,6 +673,18 @@
     m: [/(^| )(hoch|tief|tall|high|deep|ψηλ\S*|βαθ\S*|alto|alta|haut\S*|hondo|honda|profond\S*|profund\S*|hoog|diep|wysok\S*|glebok\S*|yuksek\S*|derin\S*)( |$)/, /\d[^.]*?(meter|metre|metr|metro|mètre|metra|μέτρ|χιλιόμ|kilom|quil|cm|zentim|centim|mil|feet|foot| km| m[ .,])/i],
     v: [/(^| )(schnell|fast|γρηγορ\S*|rapid\S*|vite|veloc\S*|snel|szybk\S*|hizli\S*)( |$)/, /\d[^.]*?(km|kilom|χιλιόμ|χλμ|quil|mil|mph)/i]
   };
+  // "Unterschied zwischen Frosch und Kröte", "Was ist größer, Mars oder Erde?": beide Dinge müssen im Eintrag vorkommen
+  function pairOk(text, r) {
+    var s = simple(text), m = /(?:^| )(?:zwischen|between|μεταξυ|αναμεσα σε|entre|tra|fra|tussen|miedzy) (.+?) (?:und|and|και|y|e|et|en|a|i) (.+)$/.exec(s) || /^(?:was|wer|welche\S*|what|who|which) (?:ist|is) \S+er (.+?) (?:oder|or) (.+)$/.exec(s), all;
+    if (!m) return true;
+    // eine Formulierung des Eintrags muss beide nennen (und bei "größer als" auch danach fragen)
+    var cmp = /^\S+ (?:ist|is) (\S+er) /.exec(s);
+    return r.f.concat(r.a).some(function (f, i) {
+      all = simple(f);
+      if (i === r.f.length && !cmp) return false; // nur die Antwort nennt beide: "Unterschied" braucht eine passende Frage
+      return (!cmp || all.indexOf(cmp[1].slice(0, 4)) >= 0) && [m[1], m[2]].every(function (x) { return x.split(" ").some(function (w) { return w.length > 2 && !/^(der|die|das|dem|den|ein\S*|the|una?|une|les|las|los|het|een)$/.test(w) && all.indexOf(w.slice(0, Math.max(3, Math.min(6, w.length - 1)))) >= 0; }); });
+    });
+  }
   function unitOk(text, r) {
     var s = simple(text), T = typesOf(text, lang()), k;
     if (!T || !T.size) return true;
@@ -777,7 +789,7 @@
       var how = L[l] && L[l].howto.test(simple(text));
       if (L[l] && L[l].mine.test(simple(text)) && !how && !(T && (T.often || T.much || T.may))) return null;
       var r = find(text, { min: how && !(T && (T.often || T.much || T.may)) && L[l].mine.test(simple(text)) ? 0.85 : SURE });
-      return free(r) && unitOk(text, r) ? give(r) : null;
+      return free(r) && unitOk(text, r) && pairOk(text, r) ? give(r) : null;
     },
     // "Wann …?" (greeting.js): fit = wie gut die eigenen Fristen passen (0 … 1). Wörtlich im Katalog: Antwort, wenn keine
     // eigene Frist mindestens zur Hälfte passt; nur ähnlich: wenn gar keine passt und der Treffer sicher ist
@@ -829,12 +841,12 @@
     },
     count: function (t) { return words(t, lang()).length; }, // Inhaltswörter
     isStop: function (w) { return !!(L[lang()] && stopOf(lang())[w]); },
-    close: function (text) { var r = close(text); return free(r) ? give(r) : null; }, // gleiche Inhaltswörter in anderer Form oder Reihenfolge
+    close: function (text) { var r = close(text); return free(r) && pairOk(text, r) ? give(r) : null; }, // gleiche Inhaltswörter in anderer Form oder Reihenfolge
     // Fragt der Satz nach eigenen Dingen ("mein", "habe ich", "Wann ist …")?
     personal: function (text) { var l = lang(), s = simple(text); return !L[l] || L[l].mine.test(s) || L[l].own.test(s); },
     has: function (text) { var d = data[lang()], s = simple(text), x = d && d.exact[s]; return !!x && x.g !== "heylivo" && s.split(" ").length > 2; },
     // Ganz am Ende, wenn sonst niemand antwortet: etwas großzügiger
-    late: function (text) { var r = find(text, { min: LATE }); return free(r) && unitOk(text, r) ? give(r) : null; },
+    late: function (text) { var r = find(text, { min: LATE }); return free(r) && unitOk(text, r) && pairOk(text, r) ? give(r) : null; },
     // Antworten die Regeln schon sicher? Dann wartet app.js nicht auf die Bedeutungssuche
     fast: function (text) {
       if (root.livoVor && livoVor.parts(text)) return false; // zwei Fragen: beide vorab rechnen
@@ -849,8 +861,8 @@
       return m > 1 ? [a[n].r.f[0], a[(n + 1 + Math.floor(Math.random() * (m - 1))) % m].r.f[0]] : [];
     },
     // Die Bedeutungssuche (ml.js, app.js hat die Frage vorab gerechnet)
-    ml: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && covers(text, r.e) ? give(r.e) : null; },
-    early: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && covers(text, r.e) && r.s >= ML_EARLY && simple(text).split(" ").length > 3 ? give(r.e) : null; }, // vor den eigenen Fristen: strenger
+    ml: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && pairOk(text, r.e) && covers(text, r.e) ? give(r.e) : null; },
+    early: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && pairOk(text, r.e) && covers(text, r.e) && r.s >= ML_EARLY && simple(text).split(" ").length > 3 ? give(r.e) : null; }, // vor den eigenen Fristen: strenger
     near1: function (text) { return !!(byMl(text) || dbMl(text)); }, // gibt es etwas Ähnliches? (greeting.js: statt "keine Frist gefunden")
     // "Und bei Katzen?" nach einer Antwort aus dem Katalog
     next: function (text) { var r = next(text); return free(r) ? give(r) : null; },

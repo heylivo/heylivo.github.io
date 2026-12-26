@@ -1399,7 +1399,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Klavier
 
 1536 Schreibt man das oder dass?
-~ das oder dass | dass oder das | wann schreibt man dass | wann schreibt man dass mit zwei s | das dass regel | dass mit doppel s
+~ das oder dass | dass oder das | wann schreibt man dass | wann schreibt man dass mit zwei s | das dass regel | dass mit doppel s | wann benutzt man das und wann dass | unterschied das und dass
 = Kannst du „dieses“, „jenes“ oder „welches“ dafür einsetzen, schreibst du „das“. Sonst schreibst du „dass“: „Ich weiß, dass du kommst.“
 > -
 # Wiktionary | https://de.wiktionary.org/wiki/dass
@@ -3289,7 +3289,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Wolf | DE
 
 2537 Wie werden Frösche geboren?
-~ kaulquappe | froschlaich | frosch entwicklung | frosch lebenszyklus | frosch oder kröte
+~ kaulquappe | froschlaich | frosch entwicklung | frosch lebenszyklus
 = Aus dem Laich schlüpfen Kaulquappen mit Schwanz und Kiemen. Nach einigen Wochen wachsen Beine, der Schwanz verschwindet und der Frosch geht an Land.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kaulquappe
@@ -6101,3 +6101,21 @@
 = In Deutschland gilt das seit 1976 so, dazu gibt es eine internationale Norm. In den USA fängt der Kalender mit dem Sonntag an, schau bei Reisen und Buchungen genau hin.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Woche
+
+4016 Wie kommt der Strom in die Steckdose?
+~ woher kommt der strom | wie kommt strom ins haus | weg des stroms | wo kommt der strom her
+= Kraftwerke, Windräder und Solaranlagen erzeugen ihn. Über Hochspannungsleitungen reist er weit, Umspannwerke und Trafos senken die Spannung, und über das Ortsnetz kommt er mit 230 Volt ins Haus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stromnetz
+
+4017 Was ist schwerer, Gold oder Eisen?
+~ ist gold schwerer als eisen | gold oder eisen schwerer | wie schwer ist gold | dichte von gold
+= Gold: Ein Würfel aus Gold ist bei gleicher Größe rund zweieinhalbmal so schwer wie einer aus Eisen. Ein Liter Gold wiegt gut 19 Kilo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gold
+
+4019 Erzähl mir etwas Interessantes
+~ erzähl mir was interessantes | erzähl mir etwas spannendes | sag mir etwas interessantes | erzähl mir was spannendes | überrasch mich
+= Ein Oktopus hat drei Herzen und blaues Blut. Zwei Herzen versorgen die Kiemen, das dritte den Rest des Körpers.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kraken

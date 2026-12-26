@@ -267,7 +267,7 @@
     if (!m) return null;
     var q = norm(s), rest = left(q, h, stops);
     if (!rest.length) return null;
-    if (m.know.test(q) && !m.have.test(q)) return { k: "no", n: rest.length, t: h.T.no + " " + tryThis(h) };
+    if (m.know.test(q) && !m.have.test(q)) return { k: "no", n: rest.length, t: window.livoKnow && livoKnow(q, true) || h.T.no + " " + tryThis(h) };
     if (m.have.test(q) || (q.replace(/ (de|di|du|of) /, " ").split(" ").length < 3 && !/[?¿]/.test(text))) return { k: "none", n: rest.length, t: K.when().none + " " + tryThis(h) }; // "Welche Arzttermine habe ich?", "Zahnarzt"
     return { k: "miss", n: rest.length, t: h.T.miss + " " + tryThis(h) };
   };

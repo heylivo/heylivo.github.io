@@ -549,5 +549,5 @@
     return (f.region ? SAY[l].region(f.region, o) : "") + r;
   }
 
-  root.livoLand = { cities: cities, inLand: forced, load: load, put: put, answer: answer, forget: function () { mem = null; } };
+  root.livoLand = { cities: cities, inLand: forced, load: load, put: put, all: function () { var D = DB[lang()]; return D ? D.all : null; }, answer: answer, forget: function () { mem = null; } };
 })(typeof window !== "undefined" ? window : globalThis);

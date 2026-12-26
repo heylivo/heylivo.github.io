@@ -551,6 +551,323 @@ r_veg = vejetaryen vegan etsiz = Mercimek çorbası, sebzeli köri, falafel, fı
 r_any = - = Omlet, krep, mercimek çorbası, domates soslu makarna, köfte`
     }
   };
+  // Zweite Lieferung (26.12.2026, spät): je Sprache eine Zeile je Thema, steht vor den allgemeinen Themen. "a & b" = beides muss vorkommen.
+  // dr_… = Getränke eines Landes; f/rw = weitere Füll- und Kochwörter; ct = Länder/Hauptstädte je Erdteil (Daten aus laender.js)
+  var ANY = {
+    dr_gr: "+Ouzo, Tsipouro, Retsina, Frappé, Freddo Espresso", dr_it: "+Espresso, Cappuccino, Aperol Spritz, Limoncello, Chianti", dr_tr: "+Çay, Ayran, Raki, Salep, Türk kahvesi", dr_es: "+Sangría, Horchata, Cava, Rioja, Café con leche", dr_fr: "+Champagne, Pastis, Cidre, Café au Lait, Bordeaux",
+    dances: "+Tango, Salsa, Samba, Rumba, Cha-Cha-Cha, Foxtrott, Jive, Quickstep, Hip-Hop, Flamenco", senses: "1509", games: "1230"
+  };
+  var NEU = {
+    de: { f: "liegen liegt wald waldern bluhen bluht typische typisches isst trinkt trinken schone schoner schonen beliebte wichtigsten wichtige bekannte spricht gesprochen man", rw: "isst gegessen spezialitat*",
+      ct: { land: "lander staaten land", cap: "hauptstadt*", eu: "europa* europaisch*", as: "asien* asiatisch*", af: "afrika* afrikanisch*", sa: "sudamerika*", na: "nordamerika*", oc: "ozeanien*" },
+      l: `birds = vogel vogelart* vogeln singvogel* = +Amsel, Meise, Spatz, Rotkehlchen, Specht, Storch, Taube, Schwalbe, Eule, Adler
+bugs = insekt* insektenart* = +Biene, Ameise, Schmetterling, Marienkäfer, Libelle, Fliege, Mücke, Wespe, Grashüpfer
+beetle = kafer kaferart* = +Marienkäfer, Maikäfer, Hirschkäfer, Mistkäfer, Borkenkäfer, Kartoffelkäfer
+fish = fisch fische fischart* speisefisch* = +Lachs, Forelle, Karpfen, Hering, Kabeljau, Thunfisch, Zander, Hecht, Makrele
+spring = blume* fruhblum* & fruhling* fruhjahr* = +Schneeglöckchen, Krokus, Narzisse, Tulpe, Hyazinthe, Veilchen, Primel, Maiglöckchen
+summerf = blume* sommerblume* & sommer* = +Sonnenblume, Rose, Lavendel, Mohn, Kornblume, Margerite, Lilie, Dahlie
+autumnf = blume* herbstblume* & herbst* = +Aster, Chrysantheme, Dahlie, Herbstzeitlose, Heidekraut, Fetthenne
+winterf = blume* winterblume* & winter* = +Christrose, Winterling, Schneeglöckchen, Winterjasmin, Zaubernuss, Alpenveilchen
+boys = jungenname* bubenname* namen_fur_jungen mannliche_vornamen = +Noah, Matteo, Leon, Elias, Paul, Emil, Ben, Felix, Jonas, Finn
+girls = madchenname* namen_fur_madchen weibliche_vornamen = +Emilia, Emma, Sophia, Mia, Lina, Hannah, Clara, Ella, Marie, Lea
+games = spielidee* partyspiel* & kindergeburtstag*
+dogs = hunderasse* = +Labrador, Schäferhund, Dackel, Pudel, Golden Retriever, Beagle, Mops, Boxer, Border Collie, Chihuahua
+clothes = kleidungsstuck* kleidung = +Hose, Hemd, T-Shirt, Pullover, Jacke, Kleid, Rock, Socken, Schuhe, Mütze
+furn = mobel mobelstuck* = +Tisch, Stuhl, Bett, Schrank, Sofa, Regal, Sessel, Kommode, Schreibtisch
+tools = werkzeug* = +Hammer, Schraubendreher, Zange, Säge, Bohrmaschine, Schraubenschlüssel, Wasserwaage, Feile
+oceans = ozean* weltmeer* = Pazifik, Atlantik, Indischer Ozean, Südlicher Ozean und Arktischer Ozean
+senses = funf_sinne sinne sinnesorgan*
+zodiac = sternzeichen tierkreiszeichen = 1504
+eulang = sprache* & europa* europaisch* = +Deutsch, Englisch, Französisch, Italienisch, Spanisch, Polnisch, Portugiesisch, Niederländisch, Griechisch, Schwedisch, Ukrainisch, Russisch
+langs = fremdsprache* weltsprache* = +Englisch, Spanisch, Chinesisch, Hindi, Arabisch, Französisch, Portugiesisch, Russisch, Deutsch
+berries = beere beeren beerenart* = +Erdbeeren, Himbeeren, Blaubeeren, Brombeeren, Johannisbeeren, Stachelbeeren, Preiselbeeren
+nuts = nuss nusse nussart* = +Walnuss, Haselnuss, Mandel, Cashew, Pistazie, Macadamia, Pekannuss, Paranuss
+dessert = nachtisch* nachspeise* dessert* = +Pudding, Tiramisu, Mousse au Chocolat, Eis, Obstsalat, Apfelstrudel, Panna Cotta, Crème brûlée
+emo = gefuhl* emotion* = +Freude, Liebe, Angst, Wut, Trauer, Stolz, Überraschung, Ekel, Neid, Dankbarkeit
+dances = tanz tanze tanzart*
+vehicles = fahrzeug* verkehrsmittel* = +Auto, Bus, Bahn, Fahrrad, Motorrad, Lkw, Flugzeug, Schiff, Straßenbahn
+chess = schachfigur* = König, Dame, Turm, Läufer, Springer und Bauer
+holidays0 = hobby hobbys = +Lesen, Kochen, Gärtnern, Wandern, Malen, Musik machen, Fotografieren, Tanzen, Basteln
+dr_gr = trink* getrank* & griech*
+dr_it = trink* getrank* & italien*
+dr_tr = trink* getrank* & turk*
+dr_es = trink* getrank* & spani*
+dr_fr = trink* getrank* & fran*` },
+    en: { f: "lie located people they in bloom blooms flower blooming popular famous typically typical drink drinks drunk eat eaten spoken speak common", rw: "",
+      ct: { land: "countries country states", cap: "capital capitals capital_cities", eu: "europe european", as: "asia asian", af: "africa african", sa: "south_america south_american", na: "north_america north_american", oc: "oceania" },
+      l: `birds = bird birds = +blackbird, tit, sparrow, robin, woodpecker, stork, pigeon, swallow, owl, eagle
+bugs = insect insects = +bee, ant, butterfly, ladybird, dragonfly, fly, mosquito, wasp, grasshopper
+beetle = beetle beetles = +ladybird, cockchafer, stag beetle, dung beetle, bark beetle, Colorado beetle
+fish = fish fishes = +salmon, trout, carp, herring, cod, tuna, pike, mackerel, sardine
+spring = flower* & spring* = +snowdrop, crocus, daffodil, tulip, hyacinth, violet, primrose, lily of the valley
+summerf = flower* & summer* = +sunflower, rose, lavender, poppy, cornflower, daisy, lily, dahlia
+autumnf = flower* & autumn* fall = +aster, chrysanthemum, dahlia, autumn crocus, heather, sedum
+winterf = flower* & winter* = +Christmas rose, winter aconite, snowdrop, winter jasmine, witch hazel, cyclamen
+boys = boys_names boy_names boy's_names boys'_names names_for_boys = +Noah, Oliver, George, Leo, Arthur, Jack, Liam, James, Henry, Theo
+girls = girls_names girl_names girl's_names girls'_names names_for_girls = +Olivia, Amelia, Emma, Lily, Ava, Isla, Mia, Sophia, Grace, Ella
+dogs = dog_breeds breeds_of_dog* = +Labrador, German Shepherd, dachshund, poodle, Golden Retriever, beagle, pug, boxer, Border Collie, Chihuahua
+clothes = clothes clothing items_of_clothing = +trousers, shirt, T-shirt, jumper, jacket, dress, skirt, socks, shoes, hat
+furn = furniture pieces_of_furniture = +table, chair, bed, wardrobe, sofa, shelf, armchair, chest of drawers, desk
+tools = tool tools = +hammer, screwdriver, pliers, saw, drill, spanner, spirit level, file
+oceans = ocean oceans = Pacific, Atlantic, Indian, Southern and Arctic Ocean
+senses = five_senses senses
+zodiac = star_signs star_sign zodiac_signs signs_of_the_zodiac = 1504
+eulang = language* & europe* = +English, German, French, Italian, Spanish, Polish, Portuguese, Dutch, Greek, Swedish, Ukrainian, Russian
+berries = berry berries = +strawberries, raspberries, blueberries, blackberries, redcurrants, gooseberries, cranberries
+nuts = nut nuts = +walnut, hazelnut, almond, cashew, pistachio, macadamia, pecan, Brazil nut
+dessert = dessert desserts pudding puddings = +tiramisu, chocolate mousse, ice cream, fruit salad, apple crumble, panna cotta, crème brûlée, cheesecake
+emo = emotion emotions feelings = +joy, love, fear, anger, sadness, pride, surprise, disgust, envy, gratitude
+dances = dance dances
+vehicles = vehicle vehicles means_of_transport = +car, bus, train, bicycle, motorbike, lorry, plane, ship, tram
+chess = chess_pieces chess_piece = King, queen, rook, bishop, knight and pawn
+holidays0 = hobby hobbies = +reading, cooking, gardening, hiking, painting, making music, photography, dancing, crafts
+dr_gr = drink* & greek greece
+dr_it = drink* & italian italy
+dr_tr = drink* & turkish turkey
+dr_es = drink* & spanish spain
+dr_fr = drink* & french france` },
+    el: { f: "την βρισκονται τον τουσ ανθιζουν ανθιζει ανθη τυπικα τυπικο παραδοσιακα δημοφιλη ωραια τρωνε τρωμε τρωει πινουν πινουμε πινει μιλουν μιλανε μιλιουνται γνωστα", rw: "τρωνε τρωμε τρωει",
+      ct: { land: "χωρεσ χωρα κρατη", cap: "πρωτευουσ*", eu: "ευρωπη* ευρωπαικ*", as: "ασια* ασιατικ*", af: "αφρικη* αφρικανικ*", sa: "νοτια_αμερικη νοτιασ_αμερικησ νοτιο_αμερικη", na: "βορεια_αμερικη βορειασ_αμερικησ", oc: "ωκεανια*" },
+      l: `birds = πουλι πουλια = +κότσυφας, σπουργίτι, κοκκινολαίμης, δρυοκολάπτης, πελαργός, περιστέρι, χελιδόνι, κουκουβάγια, αετός
+bugs = εντομο εντομα = +μέλισσα, μυρμήγκι, πεταλούδα, πασχαλίτσα, λιβελούλα, μύγα, κουνούπι, σφήκα, ακρίδα
+fish = ψαρι ψαρια = +τσιπούρα, λαβράκι, σαρδέλα, γαύρος, μπακαλιάρος, σολομός, τόνος, μπαρμπούνι, σκουμπρί
+spring = λουλουδι* & ανοιξη* = +παπαρούνα, τουλίπα, νάρκισσος, υάκινθος, βιολέτα, ανεμώνη, μαργαρίτα, κρόκος
+summerf = λουλουδι* & καλοκαιρι* = +ηλιοτρόπιο, τριαντάφυλλο, λεβάντα, ιβίσκος, βουκαμβίλια, γιασεμί, κρίνος
+winterf = λουλουδι* & χειμωνα* = +κυκλάμινο, ελλέβορος, γαλανθός, χειμωνιάτικο γιασεμί, πανσές, πρίμουλα
+boys = αγορια αντρικα ονοματα_αγοριων ονοματα_για_αγορια αγορι & ονομα* ονοματα* = +Γιώργος, Γιάννης, Κώστας, Δημήτρης, Νίκος, Παναγιώτης, Αλέξανδρος, Άγγελος, Μάριος
+girls = κοριτσια γυναικεια ονοματα_κοριτσιων ονοματα_για_κοριτσια κοριτσι & ονομα* ονοματα* = +Μαρία, Ελένη, Κατερίνα, Σοφία, Ειρήνη, Άννα, Δήμητρα, Ζωή, Δανάη
+clothes = ρουχο ρουχα = +παντελόνι, πουκάμισο, μπλουζάκι, πουλόβερ, μπουφάν, φόρεμα, φούστα, κάλτσες, σκουφί
+furn = επιπλο επιπλα = +τραπέζι, καρέκλα, κρεβάτι, ντουλάπα, καναπές, ράφι, πολυθρόνα, συρταριέρα, γραφείο
+tools = εργαλειο εργαλεια = +σφυρί, κατσαβίδι, πένσα, πριόνι, τρυπάνι, γαλλικό κλειδί, αλφάδι, λίμα
+oceans = ωκεανοσ ωκεανοι ωκεανουσ = Ειρηνικός, Ατλαντικός, Ινδικός, Νότιος και Αρκτικός Ωκεανός
+senses = αισθησεισ πεντε_αισθησεισ
+zodiac = ζωδιο ζωδια = 1504
+eulang = γλωσσ* & ευρωπη* ευρωπαικ* = +ελληνικά, αγγλικά, γερμανικά, γαλλικά, ιταλικά, ισπανικά, πολωνικά, πορτογαλικά, ολλανδικά, σουηδικά, ουκρανικά, ρωσικά
+nuts = ξηροσ_καρποσ ξηροι_καρποι ξηρουσ_καρπουσ = +καρύδι, φουντούκι, αμύγδαλο, κάσιους, φιστίκι Αιγίνης, μακαντέμια, κουκουνάρι
+dessert = επιδορπι* γλυκο γλυκα = +μπακλαβάς, γαλακτομπούρεκο, λουκουμάδες, ρυζόγαλο, παγωτό, τιραμισού, κανταΐφι, κρέμα
+emo = συναισθημα* = +χαρά, αγάπη, φόβος, θυμός, λύπη, περηφάνια, έκπληξη, αηδία, ζήλια, ευγνωμοσύνη
+dances = χοροσ χοροι χορουσ = +συρτάκι, ζεϊμπέκικο, καλαματιανός, χασάπικο, τάνγκο, σάλσα, βαλς, ρούμπα
+vehicles = οχημα οχηματα μεσα_μεταφορασ = +αυτοκίνητο, λεωφορείο, τρένο, ποδήλατο, μηχανή, φορτηγό, αεροπλάνο, πλοίο, τραμ
+holidays0 = χομπι = +διάβασμα, μαγειρική, κηπουρική, πεζοπορία, ζωγραφική, μουσική, φωτογραφία, χορός
+dr_gr = πιν* ποτο ποτα & ελλην* ελλαδα*
+dr_it = πιν* ποτο ποτα & ιταλ*
+dr_tr = πιν* ποτο ποτα & τουρκ*
+dr_es = πιν* ποτο ποτα & ισπαν*
+dr_fr = πιν* ποτο ποτα & γαλλ*` },
+    es: { f: "estan florecen florece tipico tipica tipicos tipicas populares famosos se come comen bebe beben toma hablan habla bonitos", rw: "come comen comida*",
+      ct: { land: "paises pais estados", cap: "capital capitales", eu: "europa europe*", as: "asia asiatic*", af: "africa african*", sa: "sudamerica america_del_sur suramerica", na: "norteamerica america_del_norte", oc: "oceania" },
+      l: `birds = pajaro pajaros ave aves = +mirlo, gorrión, petirrojo, pájaro carpintero, cigüeña, paloma, golondrina, búho, águila
+bugs = insecto insectos = +abeja, hormiga, mariposa, mariquita, libélula, mosca, mosquito, avispa, saltamontes
+fish = pez peces pescado pescados = +salmón, trucha, sardina, merluza, bacalao, atún, dorada, lubina, caballa
+spring = flor flores & primavera = +tulipán, narciso, jacinto, violeta, amapola, margarita, iris, azahar
+summerf = flor flores & verano = +girasol, rosa, lavanda, hibisco, geranio, dalia, buganvilla, jazmín
+winterf = flor flores & invierno = +ciclamen, eléboro, pensamiento, camelia, jazmín de invierno, mimosa, campanilla de invierno
+boys = nombres_de_nino nombres_de_ninos nombres_para_nino* nombres_masculinos = +Hugo, Mateo, Martín, Lucas, Leo, Daniel, Alejandro, Manuel, Pablo
+girls = nombres_de_nina nombres_de_ninas nombres_para_nina* nombres_femeninos = +Lucía, Sofía, Martina, Valeria, Julia, Paula, Emma, Daniela, Carla
+clothes = prendas_de_ropa prendas ropa = +pantalón, camisa, camiseta, jersey, chaqueta, vestido, falda, calcetines, zapatos, gorro
+furn = mueble muebles = +mesa, silla, cama, armario, sofá, estantería, sillón, cómoda, escritorio
+tools = herramienta herramientas = +martillo, destornillador, alicates, sierra, taladro, llave inglesa, nivel, lima
+oceans = oceano oceanos = Pacífico, Atlántico, Índico, Antártico y Ártico
+senses = cinco_sentidos sentidos
+zodiac = signos_del_zodiaco signos_zodiacales signo_del_zodiaco = 1504
+eulang = idioma* lengua* & europa europe* = +español, inglés, alemán, francés, italiano, polaco, portugués, neerlandés, griego, sueco, ucraniano, ruso
+nuts = frutos_secos fruto_seco = +nuez, avellana, almendra, anacardo, pistacho, macadamia, piñón
+dessert = postre postres = +flan, tarta de queso, arroz con leche, helado, macedonia, natillas, tiramisú, churros con chocolate
+emo = emocion emociones sentimientos = +alegría, amor, miedo, ira, tristeza, orgullo, sorpresa, asco, envidia, gratitud
+dances = baile bailes danza* = +flamenco, salsa, tango, bachata, merengue, samba, rumba, vals, chachachá
+vehicles = vehiculo vehiculos medios_de_transporte = +coche, autobús, tren, bicicleta, moto, camión, avión, barco, tranvía
+holidays0 = hobby hobbies aficion aficiones = +leer, cocinar, cuidar el jardín, senderismo, pintar, tocar música, fotografía, bailar
+dr_gr = beb* & grieg* grecia
+dr_it = beb* & italia*
+dr_tr = beb* & turc* turquia
+dr_es = beb* & espan*
+dr_fr = beb* & franc*` },
+    fr: { f: "trouvent situes t-on y-a-t-il a-t-il mange-t-on boit-on fleurissent fleurit typique typiques populaires celebres on mange boit boivent parle parlent parlees beaux jolis", rw: "mange-t-on mange manger specialite*",
+      ct: { land: "pays etats", cap: "capitale capitales", eu: "europe europeen*", as: "asie asiatique*", af: "afrique africain*", sa: "amerique_du_sud", na: "amerique_du_nord", oc: "oceanie" },
+      l: `birds = oiseau oiseaux = +merle, mésange, moineau, rouge-gorge, pic, cigogne, pigeon, hirondelle, hibou, aigle
+bugs = insecte insectes = +abeille, fourmi, papillon, coccinelle, libellule, mouche, moustique, guêpe, sauterelle
+fish = poisson poissons = +saumon, truite, sardine, cabillaud, thon, maquereau, bar, sole, brochet
+spring = fleur fleurs & printemps = +perce-neige, crocus, jonquille, tulipe, jacinthe, violette, primevère, muguet
+summerf = fleur fleurs & ete = +tournesol, rose, lavande, coquelicot, bleuet, marguerite, lys, dahlia
+winterf = fleur fleurs & hiver = +rose de Noël, perce-neige, jasmin d'hiver, camélia, cyclamen, mimosa, pensée
+boys = prenoms_de_garcon* prenoms_garcon* prenoms_masculins = +Gabriel, Raphaël, Louis, Léo, Jules, Arthur, Adam, Hugo, Noah
+girls = prenoms_de_fille* prenoms_fille* prenoms_feminins = +Louise, Jade, Emma, Alice, Ambre, Rose, Alma, Anna, Chloé
+clothes = vetement vetements = +pantalon, chemise, t-shirt, pull, veste, robe, jupe, chaussettes, chaussures, bonnet
+furn = meuble meubles = +table, chaise, lit, armoire, canapé, étagère, fauteuil, commode, bureau
+tools = outil outils = +marteau, tournevis, pince, scie, perceuse, clé, niveau à bulle, lime
+oceans = ocean oceans = Pacifique, Atlantique, Indien, Austral et Arctique
+senses = cinq_sens sens
+zodiac = signes_du_zodiaque signes_astrologiques signe_du_zodiaque = 1504
+eulang = langue langues & europe europeen* = +français, anglais, allemand, italien, espagnol, polonais, portugais, néerlandais, grec, suédois, ukrainien, russe
+nuts = noix fruits_a_coque = +noix, noisette, amande, noix de cajou, pistache, macadamia, noix de pécan
+dessert = dessert desserts = +mousse au chocolat, crème brûlée, tarte Tatin, île flottante, glace, salade de fruits, tiramisu, panna cotta
+emo = emotion emotions sentiments = +joie, amour, peur, colère, tristesse, fierté, surprise, dégoût, jalousie, gratitude
+dances = danse danses = +valse, tango, salsa, samba, rumba, cha-cha-cha, rock, flamenco, hip-hop
+vehicles = vehicule vehicules moyens_de_transport = +voiture, bus, train, vélo, moto, camion, avion, bateau, tramway
+holidays0 = loisir loisirs hobby hobbies passe-temps = +lire, cuisiner, jardiner, randonner, peindre, faire de la musique, photographier, danser
+dr_gr = boi* boisson* & grec* grece
+dr_it = boi* boisson* & italie*
+dr_tr = boi* boisson* & turc* turquie
+dr_es = boi* boisson* & espagn*
+dr_fr = boi* boisson* & franc*` },
+    it: { f: "trovano si fioriscono fiorisce sbocciano tipico tipica tipici tipiche famosi popolari mangia mangiano beve bevono parla parlano parlate belli bei", rw: "mangia mangiano mangiare specialit*",
+      ct: { land: "paesi stati paese", cap: "capitale capitali", eu: "europa europe*", as: "asia asiatic*", af: "africa african*", sa: "sudamerica america_del_sud", na: "nordamerica america_del_nord nord_america", oc: "oceania" },
+      l: `birds = uccello uccelli = +merlo, cinciallegra, passero, pettirosso, picchio, cicogna, piccione, rondine, gufo, aquila
+bugs = insetto insetti = +ape, formica, farfalla, coccinella, libellula, mosca, zanzara, vespa, cavalletta
+fish = pesce pesci = +salmone, trota, sardina, merluzzo, tonno, orata, branzino, sgombro, sogliola
+spring = fiore fiori & primavera = +bucaneve, croco, narciso, tulipano, giacinto, viola, primula, mughetto
+summerf = fiore fiori & estate = +girasole, rosa, lavanda, papavero, fiordaliso, margherita, giglio, dalia
+winterf = fiore fiori & inverno = +elleboro, bucaneve, calicanto, camelia, ciclamino, gelsomino d'inverno, viola del pensiero
+boys = nomi_da_maschio nomi_maschili nomi_per_maschi* nomi_di_maschi* = +Leonardo, Edoardo, Tommaso, Francesco, Alessandro, Mattia, Lorenzo, Gabriele, Riccardo
+girls = nomi_da_femmina nomi_femminili nomi_per_femmin* nomi_da_bambina = +Sofia, Aurora, Ginevra, Vittoria, Giulia, Beatrice, Alice, Emma, Camilla
+clothes = capi_di_abbigliamento vestiti abbigliamento = +pantaloni, camicia, maglietta, maglione, giacca, vestito, gonna, calzini, scarpe, berretto
+furn = mobile mobili = +tavolo, sedia, letto, armadio, divano, scaffale, poltrona, cassettiera, scrivania
+tools = attrezzo attrezzi utensili = +martello, cacciavite, pinza, sega, trapano, chiave inglese, livella, lima
+oceans = oceano oceani = Pacifico, Atlantico, Indiano, Antartico e Artico
+senses = cinque_sensi sensi
+zodiac = segni_zodiacali segni_dello_zodiaco segno_zodiacale = 1504
+eulang = lingua lingue & europa europe* = +italiano, inglese, tedesco, francese, spagnolo, polacco, portoghese, olandese, greco, svedese, ucraino, russo
+nuts = frutta_secca = +noce, nocciola, mandorla, anacardo, pistacchio, macadamia, pinolo
+dessert = dolce dolci dessert = +tiramisù, panna cotta, cannoli, gelato, macedonia, cheesecake, crostata, zuppa inglese
+emo = emozione emozioni sentimenti = +gioia, amore, paura, rabbia, tristezza, orgoglio, sorpresa, disgusto, invidia, gratitudine
+dances = ballo balli danza danze = +tango, salsa, valzer, samba, rumba, cha cha cha, tarantella, flamenco, hip hop
+vehicles = veicolo veicoli mezzi_di_trasporto = +auto, autobus, treno, bicicletta, moto, camion, aereo, nave, tram
+holidays0 = hobby = +leggere, cucinare, giardinaggio, escursioni, dipingere, suonare, fotografia, ballare
+dr_gr = bev* & grec* grecia
+dr_it = bev* & italia*
+dr_tr = bev* & turc* turchia
+dr_es = bev* & spagn*
+dr_fr = bev* & franc*` },
+    nl: { f: "liggen bloeien bloeit typisch typische populaire bekende eet eten drinkt drinken spreekt gesproken men je mooie", rw: "eet gegeten",
+      ct: { land: "landen land", cap: "hoofdstad hoofdsteden", eu: "europa europese", as: "azie aziatische", af: "afrika afrikaanse", sa: "zuid-amerika zuid_amerika", na: "noord-amerika noord_amerika", oc: "oceanie" },
+      l: `birds = vogel vogels vogelsoort* = +merel, koolmees, mus, roodborstje, specht, ooievaar, duif, zwaluw, uil, arend
+bugs = insect insecten = +bij, mier, vlinder, lieveheersbeestje, libel, vlieg, mug, wesp, sprinkhaan
+fish = vis vissen vissoort* = +zalm, forel, karper, haring, kabeljauw, tonijn, snoek, makreel, tong
+spring = bloem* & lente voorjaar = +sneeuwklokje, krokus, narcis, tulp, hyacint, viooltje, sleutelbloem, lelietje-van-dalen
+summerf = bloem* & zomer = +zonnebloem, roos, lavendel, klaproos, korenbloem, margriet, lelie, dahlia
+winterf = bloem* & winter = +kerstroos, winterakoniet, sneeuwklokje, winterjasmijn, toverhazelaar, cyclaam
+boys = jongensnamen jongensnaam namen_voor_jongens = +Noah, Luca, Levi, Daan, Lucas, Finn, Sem, James, Milan
+girls = meisjesnamen meisjesnaam namen_voor_meisjes = +Emma, Julia, Mila, Olivia, Sophie, Nora, Tess, Yara, Saar
+clothes = kledingstuk* kleding kleren = +broek, overhemd, T-shirt, trui, jas, jurk, rok, sokken, schoenen, muts
+furn = meubel meubels meubelstuk* = +tafel, stoel, bed, kast, bank, boekenkast, fauteuil, ladekast, bureau
+tools = gereedschap* = +hamer, schroevendraaier, tang, zaag, boormachine, moersleutel, waterpas, vijl
+oceans = oceaan oceanen = Grote Oceaan, Atlantische Oceaan, Indische Oceaan, Zuidelijke Oceaan en Noordelijke IJszee
+senses = vijf_zintuigen zintuigen zintuig
+zodiac = sterrenbeeld* = 1504
+eulang = taal talen & europa europese = +Nederlands, Engels, Duits, Frans, Italiaans, Spaans, Pools, Portugees, Grieks, Zweeds, Oekraïens, Russisch
+nuts = noot noten notensoort* = +walnoot, hazelnoot, amandel, cashewnoot, pistache, macadamia, pecannoot, paranoot
+dessert = toetje toetjes nagerecht* dessert* = +vla, tiramisu, chocolademousse, ijs, fruitsalade, panna cotta, crème brûlée, appeltaart
+emo = emotie emoties gevoelens = +vreugde, liefde, angst, boosheid, verdriet, trots, verrassing, walging, jaloezie, dankbaarheid
+dances = dans dansen dansstijl* = +tango, salsa, wals, samba, rumba, chachacha, foxtrot, flamenco, hiphop
+vehicles = voertuig* vervoermiddel* = +auto, bus, trein, fiets, motor, vrachtwagen, vliegtuig, schip, tram
+holidays0 = hobby hobby's hobbys = +lezen, koken, tuinieren, wandelen, schilderen, muziek maken, fotograferen, dansen
+dr_gr = drink* drank* & griek*
+dr_it = drink* drank* & ital*
+dr_tr = drink* drank* & turk*
+dr_es = drink* drank* & spa*
+dr_fr = drink* drank* & fran*` },
+    pl: { f: "leza kwitna kwitnie typowe popularne znane sie je jedza pije pija mowi ladne w", rw: "je je_sie jedza",
+      ct: { land: "kraje kraj panstwa", cap: "stolica stolice", eu: "europ*", as: "azj*", af: "afry*", sa: "ameryce_poludniowej ameryka_poludniowa ameryki_poludniowej", na: "ameryce_polnocnej ameryka_polnocna ameryki_polnocnej", oc: "oceani*" },
+      l: `birds = ptak ptaki = +kos, sikorka, wróbel, rudzik, dzięcioł, bocian, gołąb, jaskółka, sowa, orzeł
+bugs = owad owady = +pszczoła, mrówka, motyl, biedronka, ważka, mucha, komar, osa, konik polny
+fish = ryba ryby = +łosoś, pstrąg, karp, śledź, dorsz, tuńczyk, szczupak, makrela, sandacz
+spring = kwiat* & wiosn* = +przebiśnieg, krokus, żonkil, tulipan, hiacynt, fiołek, pierwiosnek, konwalia
+summerf = kwiat* & lato latem lecie = +słonecznik, róża, lawenda, mak, chaber, rumianek, lilia, dalia
+winterf = kwiat* & zim* = +ciemiernik, ranniki, przebiśnieg, jaśmin nagokwiatowy, oczar, cyklamen
+boys = imiona_dla_chlopc* imiona_meskie meskie_imiona imiona_chlopiece = +Nikodem, Antoni, Jan, Aleksander, Franciszek, Leon, Jakub, Mikołaj, Ignacy
+girls = imiona_dla_dziewczyn* imiona_zenskie zenskie_imiona imiona_dziewczece = +Zofia, Zuzanna, Laura, Maja, Hanna, Julia, Pola, Oliwia, Alicja
+clothes = ubranie ubrania = +spodnie, koszula, T-shirt, sweter, kurtka, sukienka, spódnica, skarpetki, buty, czapka
+furn = mebel meble = +stół, krzesło, łóżko, szafa, sofa, regał, fotel, komoda, biurko
+tools = narzedzie narzedzia = +młotek, śrubokręt, kombinerki, piła, wiertarka, klucz, poziomica, pilnik
+oceans = ocean oceany = Spokojny, Atlantycki, Indyjski, Południowy i Arktyczny
+senses = zmysl zmysly piec_zmyslow
+zodiac = znaki_zodiaku znak_zodiaku = 1504
+eulang = jezyk jezyki jezykami & europ* = +polski, angielski, niemiecki, francuski, włoski, hiszpański, portugalski, niderlandzki, grecki, szwedzki, ukraiński, rosyjski
+nuts = orzech orzechy = +orzech włoski, orzech laskowy, migdał, nerkowiec, pistacja, makadamia, pekan
+dessert = deser desery = +sernik, szarlotka, lody, tiramisu, mus czekoladowy, sałatka owocowa, panna cotta, budyń
+emo = emocja emocje uczucia = +radość, miłość, strach, złość, smutek, duma, zaskoczenie, wstręt, zazdrość, wdzięczność
+dances = taniec tance = +tango, salsa, walc, samba, rumba, cza-cza, polonez, krakowiak, mazur
+vehicles = pojazd pojazdy srodki_transportu = +samochód, autobus, pociąg, rower, motocykl, ciężarówka, samolot, statek, tramwaj
+holidays0 = hobby = +czytanie, gotowanie, ogrodnictwo, wędrówki, malowanie, muzyka, fotografia, taniec
+dr_gr = pij* pije & grec*
+dr_it = pij* pije & wlos* wloch*
+dr_tr = pij* pije & turc* tureck*
+dr_es = pij* pije & hiszp*
+dr_fr = pij* pije & franc*` },
+    pt: { f: "ficam florescem floresce tipico tipica tipicos tipicas populares famosos se come comem bebe bebem fala falam faladas bonitos", rw: "come comem comida*",
+      ct: { land: "paises pais estados", cap: "capital capitais", eu: "europa europe*", as: "asia asiatic*", af: "africa african*", sa: "america_do_sul", na: "america_do_norte", oc: "oceania" },
+      l: `birds = passaro passaros ave aves = +melro, chapim, pardal, pisco, pica-pau, cegonha, pombo, andorinha, coruja, águia
+bugs = inseto insetos = +abelha, formiga, borboleta, joaninha, libélula, mosca, mosquito, vespa, gafanhoto
+fish = peixe peixes = +salmão, truta, sardinha, bacalhau, atum, dourada, robalo, cavala, carapau
+spring = flor flores & primavera = +tulipa, narciso, jacinto, violeta, papoila, margarida, prímula, íris
+summerf = flor flores & verao = +girassol, rosa, lavanda, hibisco, gerânio, dália, buganvília, jasmim
+winterf = flor flores & inverno = +camélia, ciclâmen, heléboro, amor-perfeito, jasmim-de-inverno, mimosa
+boys = nomes_de_menino* nomes_de_rapaz* nomes_masculinos nomes_para_menino* = +Francisco, Lourenço, Vicente, Tomás, Duarte, João, Afonso, Miguel, Santiago
+girls = nomes_de_menina* nomes_de_rapariga* nomes_femininos nomes_para_menina* = +Maria, Leonor, Matilde, Alice, Benedita, Carolina, Beatriz, Margarida, Francisca
+clothes = pecas_de_roupa roupa roupas = +calças, camisa, T-shirt, camisola, casaco, vestido, saia, meias, sapatos, gorro
+furn = movel moveis = +mesa, cadeira, cama, armário, sofá, estante, poltrona, cómoda, secretária
+tools = ferramenta ferramentas = +martelo, chave de fendas, alicate, serra, berbequim, chave inglesa, nível, lima
+oceans = oceano oceanos = Pacífico, Atlântico, Índico, Antártico e Ártico
+senses = cinco_sentidos sentidos
+zodiac = signos_do_zodiaco signos signo_do_zodiaco = 1504
+eulang = lingua linguas idiomas & europa europe* = +português, inglês, alemão, francês, italiano, espanhol, polaco, neerlandês, grego, sueco, ucraniano, russo
+nuts = frutos_secos fruto_seco = +noz, avelã, amêndoa, caju, pistácio, macadâmia, pinhão
+dessert = sobremesa* = +pastel de nata, arroz-doce, mousse de chocolate, leite-creme, gelado, salada de fruta, pudim, tiramisu
+emo = emocao emocoes sentimentos = +alegria, amor, medo, raiva, tristeza, orgulho, surpresa, nojo, inveja, gratidão
+dances = danca dancas = +fandango, samba, salsa, tango, valsa, rumba, kizomba, chá-chá-chá, flamenco
+vehicles = veiculo veiculos meios_de_transporte = +carro, autocarro, comboio, bicicleta, mota, camião, avião, navio, elétrico
+holidays0 = hobby hobbies passatempo* = +ler, cozinhar, jardinagem, caminhadas, pintar, tocar música, fotografia, dançar
+dr_gr = beb* & greg* grecia
+dr_it = beb* & italia*
+dr_tr = beb* & turc* turquia
+dr_es = beb* & espanh*
+dr_fr = beb* & franc*` },
+    tr: { f: "bulunur bulunuyor acar acan acilir unlu meshur populer yenir icilir icerler yerler konusulur konusulan konusuluyor guzel tipik", rw: "yerler yenilir",
+      ct: { land: "ulke ulkeler ulkeleri", cap: "baskent baskentler baskentleri", eu: "avrupa*", as: "asya*", af: "afrika*", sa: "guney_amerika*", na: "kuzey_amerika*", oc: "okyanusya*" },
+      l: `birds = kus kuslar kuslari = +serçe, karatavuk, baştankara, kızılgerdan, ağaçkakan, leylek, güvercin, kırlangıç, baykuş, kartal
+bugs = bocek bocekler bocekleri = +arı, karınca, kelebek, uğur böceği, yusufçuk, sinek, sivrisinek, yaban arısı, çekirge
+fish = balik baliklar baliklari = +hamsi, levrek, çipura, somon, lüfer, palamut, ton balığı, alabalık, uskumru
+spring = cicek* & ilkbahar* bahar* = +kardelen, çiğdem, nergis, lale, sümbül, menekşe, çuha çiçeği, papatya
+summerf = cicek* & yaz* = +ayçiçeği, gül, lavanta, gelincik, papatya, zambak, begonvil, yıldız çiçeği
+winterf = cicek* & kis kisin = +kardelen, siklamen, kış yasemini, kamelya, hercai menekşe, noel gülü
+boys = erkek_isim* erkek_ismi erkek_adlari erkek_cocuk_isimleri = +Alparslan, Göktuğ, Yusuf, Miraç, Ömer, Mustafa, Eymen, Kerem, Ali
+girls = kiz_isim* kiz_ismi kiz_adlari kiz_cocuk_isimleri = +Zeynep, Asel, Defne, Elif, Asya, Azra, Nehir, Eylül, Ela
+clothes = giysi* kiyafet* = +pantolon, gömlek, tişört, kazak, ceket, elbise, etek, çorap, ayakkabı, bere
+furn = mobilya* = +masa, sandalye, yatak, dolap, kanepe, raf, koltuk, şifonyer, çalışma masası
+tools = alet aletler aletleri = +çekiç, tornavida, pense, testere, matkap, İngiliz anahtarı, su terazisi, eğe
+oceans = okyanus okyanuslar okyanuslari = Büyük Okyanus, Atlas Okyanusu, Hint Okyanusu, Güney Okyanusu ve Arktik Okyanusu
+senses = duyu duyular duyularimiz bes_duyu
+zodiac = burc burclar burclari = 1504
+eulang = dil diller dilleri & avrupa* = +İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca, Lehçe, Portekizce, Hollandaca, Yunanca, İsveççe, Ukraynaca, Rusça
+nuts = kuruyemis* = +ceviz, fındık, badem, kaju, antep fıstığı, leblebi, ay çekirdeği
+dessert = tatli tatlilar tatlilari = +baklava, künefe, sütlaç, kazandibi, revani, dondurma, tiramisu, lokma
+emo = duygu duygular duygulari = +sevinç, sevgi, korku, öfke, üzüntü, gurur, şaşkınlık, tiksinti, kıskançlık, minnet
+dances = dans danslar danslari = +halay, horon, zeybek, tango, salsa, vals, samba, rumba, hip hop
+vehicles = tasit* ulasim_araclari = +araba, otobüs, tren, bisiklet, motosiklet, kamyon, uçak, gemi, tramvay
+holidays0 = hobi hobiler hobileri = +okumak, yemek yapmak, bahçe işleri, yürüyüş, resim, müzik, fotoğraf, dans
+dr_gr = icil* icer* icecek* & yunan*
+dr_it = icil* icer* icecek* & italya*
+dr_tr = icil* icer* icecek* & turk*
+dr_es = icil* icer* icecek* & ispanya*
+dr_fr = icil* icer* icecek* & fransa*` }
+  };
+  Object.keys(ANY).forEach(function (k) { ALL[k] = ANY[k]; });
+  Object.keys(NEU).forEach(function (l) { D[l].f += " " + NEU[l].f; D[l].rw += " " + NEU[l].rw; D[l].l = NEU[l].l + "\n" + D[l].l; D[l].ct = NEU[l].ct; });
+  // "Welche Länder gibt es in Europa?", "Hauptstädte in Afrika": die 20 mit den meisten Einwohnern
+  var NUM = { de: "zwei drei vier funf sechs sieben acht neun zehn", en: "two three four five six seven eight nine ten", el: "δυο τρια τεσσερα πεντε εξι επτα οκτω εννεα δεκα", es: "dos tres cuatro cinco seis siete ocho nueve diez", fr: "deux trois quatre cinq six sept huit neuf dix", it: "due tre quattro cinque sei sette otto nove dieci", nl: "twee drie vier vijf zes zeven acht negen tien", pl: "dwa trzy cztery piec szesc siedem osiem dziewiec dziesiec", pt: "dois tres quatro cinco seis sete oito nove dez", tr: "iki uc dort bes alti yedi sekiz dokuz on" };
+  var SEAS = { de: "winter fruhling sommer herbst", en: "winter spring summer autumn", el: "χειμωνα ανοιξη καλοκαιρι φθινοπωρο", es: "invierno primavera verano otono", fr: "hiver printemps ete automne", it: "inverno primavera estate autunno", nl: "winter lente zomer herfst", pl: "zima wiosna lato jesien", pt: "inverno primavera verao outono", tr: "kis bahar yaz sonbahar" };
+  function lands(q, m, d) {
+    var L = window.livoLand && livoLand.all && livoLand.all(), c = "", w;
+    if (!L) return null;
+    ["sa", "na", "eu", "as", "af", "oc"].some(function (k) { var r = rx(d.ct[k]); if (has(r, q)) { c = k; w = q.replace(rx(d.ct[k]), " "); } return c; });
+    if (!c) return null;
+    var cap = has(rx(d.ct.cap), w), r = rx(cap ? d.ct.cap : d.ct.land);
+    if (!has(r, w) || rest(w.replace(rx(d.ct.cap), " ").replace(rx(d.ct.land), " "), m.fill)) return null;
+    if (/(^|\s)(wie viele|how many|ποσεσ|cuantos|combien|quanti|hoeveel|ile|quantos|kac)(\s|$)/.test(q)) return null;
+    var de = { eu: "Europa", as: "Asien", af: "Afrika", sa: "Südamerika", na: "Nordamerika", oc: "Ozeanien" }[c];
+    var a = L.filter(function (o) { return o.cont[0] === c || o.cont[0] === de || c === "eu" && o.iso === "RU"; }).sort(function (x, y) { return y.pop - x.pop; }).slice(0, cap ? 12 : 20);
+    return a.length ? { k: "land", t: window.livoKit.fill(d.eg, { x: a.map(function (o) { return cap ? o.cap + " (" + o.n + ")" : o.n; }).join(", ") }) } : null;
+  }
   var LOC = { de: "de-DE", en: "en-GB", el: "el-GR", es: "es-ES", fr: "fr-FR", it: "it-IT", nl: "nl-NL", pl: "pl-PL", pt: "pt-PT", tr: "tr-TR" };
   var made = {};
   function cap(s) { return s.charAt(0).toLocaleUpperCase(LOC[LANG]) + s.slice(1); }
@@ -570,7 +887,7 @@ r_any = - = Omlet, krep, mercimek çorbası, domates soslu makarna, köfte`
     if (!made[LANG]) {
       var d = D[LANG], m = made[LANG] = { d: d, fill: {}, t: [] };
       d.f.split(/\s+/).forEach(function (w) { m.fill[w] = 1; });
-      d.l.split("\n").forEach(function (z) { var p = z.split(" = "); if (p.length > 1 || / =$/.test(z)) m.t.push({ k: p[0].trim(), rx: p[1].trim() === "-" ? null : rx(p[1]), a: p.slice(2).join(" = ").trim() || ALL[p[0].trim()] || "" }); });
+      d.l.split(/\r?\n/).forEach(function (z) { var p = z.split(" = "), y; if (p.length > 1 || / =$/.test(z)) y = p[1].split(" & "), m.t.push({ k: p[0].trim(), rx: p[1].trim() === "-" ? null : rx(y[0]), rx2: y[1] ? rx(y[1]) : null, a: p.slice(2).join(" = ").trim() || ALL[p[0].trim()] || "" }); });
       m.rw = rx(d.rw); m.after = rx(d.after); m.before = rx(d.before); m.mw = rx(d.mw); m.df = {};
       (d.df + " " + d.f).split(/\s+/).forEach(function (w) { m.df[w] = 1; });
       m.ord = d.ord.split(/\s+/).map(function (w) { return rx(w); });
@@ -606,13 +923,21 @@ r_any = - = Omlet, krep, mercimek çorbası, domates soslu makarna, köfte`
       if (num) { nr = +num[1]; w = w.replace(num[0], " "); } else for (i = 11; i >= 0 && !nr; i--) if (has(m.ord[i], w)) { nr = i + 1; w = w.replace(m.ord[i], " "); }
       if (nr > 0 && nr < 13 && !rest(w, m.df)) return { t: window.livoKit.fill(d.nth, { n: nr, b: names("mon")[nr - 1] }) };
     }
+    x = lands(q, m, d); if (x) return x;
+    // "Nenn mir fünf Gemüsesorten": nur so viele Beispiele; "Welche Blumen blühen im Mai?": wie Frühling
+    var many = 0;
+    if (!/^(wie viele|how many)/.test(q)) q = q.split(" ").map(function (z) { var k = NUM[LANG].split(" ").indexOf(z) + 2; if (k < 2) k = /^\d$|^10$/.test(z) ? +z : 0; if (k < 2 || many || n < 3) return z; many = k; return ""; }).filter(Boolean).join(" ");
+    if (many && m.t.some(function (z) { return z.k === "count" && has(z.rx, kit.norm(s)); })) { many = 0; q = kit.norm(s).replace(/ß/g, "ss").replace(/[^\p{L}\d'\s-]+/gu, " ").replace(/\s+/g, " ").trim(); }
+    x = m.t.filter(function (z) { return z.k === "flowers"; })[0];
+    if (x && has(x.rx, q)) m.near[0].some(function (z) { if (!has(z.rx, q)) return false; q = q.replace(z.rx, " " + SEAS[LANG].split(" ")[Math.floor((z.i + 1) % 12 / 3)]).trim(); return true; });
     var cook = has(m.rw, q);
     for (i = 0; i < m.t.length; i++) {
       x = m.t[i];
       var food = x.k.indexOf("r_") === 0;
       if (food ? !cook : cook) continue;
-      if (x.rx && !has(x.rx, q)) continue;
+      if (x.rx && !has(x.rx, q) || x.rx2 && !has(x.rx2, q)) continue;
       w = x.rx ? q.replace(x.rx, " ").replace(x.rx, " ") : q;
+      if (x.rx2) w = w.replace(x.rx2, " ");
       if (x.k === "week" && /(^|\s)(jahr\S*|years?|χρον\S*|ετουσ|anos?|ans?|annees?|anno|jaar|rok\S*|yil\S*)(\s|$)/.test(q)) continue; // "Tage im Jahr"
       if (food && /^(wie|how|come|πωσ|jak|como|comment|hoe)(\s|$)|(^|\s)nasil(\s|$)/.test(q)) continue; // "Wie koche ich Reis?" fragt nach der Anleitung
       if (rest(food ? w.replace(m.rw, " ") : w, m.fill)) continue;
@@ -625,7 +950,7 @@ r_any = - = Omlet, krep, mercimek çorbası, domates soslu makarna, köfte`
         var e = null, low = x.a !== ALL[x.k] && LANG !== "de" ? x.a.charAt(0).toLocaleLowerCase(LOC[LANG]) + x.a.slice(1) : x.a;
         (RID[x.k] || []).some(function (id) { return (e = entry(id)); }); return { k: x.k, t: window.livoKit.fill(d.eg, { x: low }) + (e ? " " + window.livoKit.fill(d.ask, { q: e.f[0] }) : "") };
       }
-      return { k: x.k, t: x.a.charAt(0) === "+" ? window.livoKit.fill(d.eg, { x: x.a.slice(1) }) : x.a + "." };
+      return { k: x.k, t: x.a.charAt(0) === "+" ? window.livoKit.fill(d.eg, { x: many ? x.a.slice(1).split(", ").slice(0, many).join(", ") : x.a.slice(1) }) : x.a + "." };
     }
     return null;
   };
