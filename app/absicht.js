@@ -11,7 +11,7 @@
   // Hn Gerät, Hl neu/verloren, Hm mehrere, Li anmelden, Ls mithören, La immer, Se sehen, Wo wer, Sv Server, O Termin (dazu aus help.js), f Füllwörter
   var I = {
     de: {
-      O: "eintrag eintrage eintrages eintragen verabredung*", E: "umtrag* umbuch* aktualisier* abander* umstell* umleg* anzupassen", D: "rausnehm* raus rauswerf* rausschmei* rausloschen herausnehm* wegmach* wegbekomm* weg weghaben loswerden los wegwerf* beseitig* entfern* verschwinden",
+      O: "eintrag eintrage eintrages verabredung*", E: "umtrag* umbuch* aktualisier* abander* umstell* umleg* anzupassen", D: "rausnehm* raus rauswerf* rausschmei* rausloschen herausnehm* wegmach* wegbekomm* weg weghaben loswerden los wegwerf* beseitig* entfern* verschwinden",
       K: "abhak* hake abgehakt erledigt* fertig abschlie* abgeschlossen geschafft markier*", S: "teile teilen teilt geteilt schick* verschick* zuschick* weiterleit* weitergeb* sende senden sendet versend* zusend* ubermitteln", Sw: "frau mann partner* freund* kolleg* familie mama mutter papa vater kind* sohn tochter bruder schwester eltern jemand* andere* anderen leute* whatsapp viber telegram sms mail e-mail email per uber",
       N: "einschalt* ausschalt* anschalt* abschalt* schalte schalten aktivier* deaktivier* abstell* anstell* anmach* ausmach* stumm* abbestell* pausier* stelle_*_*_ab stelle_*_*_aus mache_*_*_an mache_*_*_aus mache_*_*_*_an mache_*_*_*_aus", B: "erinnerung erinnerungen benachrichtigung* mitteilung* push* glocke meldung meldungen",
       L: "vorher davor voraus fruh fruher fruhzeitig spater zeitpunkt vorlauf* wann", G: "erinner* benachrichtig* melde* bescheid warnt warnst", W: "wiederhol* wiederkehr* regelmassig* taglich* wochentlich* monatlich* jahrlich* jede_woche jeden_tag jeden_monat jedes_jahr jeden_montag jeden_dienstag jeden_mittwoch jeden_donnerstag jeden_freitag jeden_samstag jeden_sonntag alle_*_tage alle_*_wochen alle_*_monate alle_*_jahre immer_wieder", R: "wiederholung wiederholungen serientermin*",
@@ -184,7 +184,7 @@
     for (var i = 0; i < RULES.length; i++) {
       var u = RULES[i], keys = u.need.concat(u.opt ? u.opt.split(" ") : []).join("|").split("|");
       if (own && !u.any || cmd && !u.you) continue;
-      if (!u.need.every(function (n) { return n.split("|").some(function (k) { return has(r[k], full); }); })) continue;
+      if (!u.need.every(function (n) { return n.split("|").some(function (k) { return has(r[k], k === "G" ? cut(full, r.B) : full); }); })) continue;
       var rest = keys.reduce(function (a, k) { return cut(a, r[k]); }, w);
       if (rest.split(/\s+/).some(function (x) { return x && !r.fill[x] && !/^\d+$/.test(x); })) continue;
       if (typeof u.k === "number") return { nr: u.k, k: "app" };
