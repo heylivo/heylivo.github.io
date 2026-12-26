@@ -149,3 +149,51 @@
 140 Quante scadenze posso salvare in heylivo?
 ~ numero massimo di scadenze | c’è un limite di promemoria | quanti promemoria posso creare
 = Quante ne vuoi. Vale nel periodo di prova e con Livo Plus.
+
+4021 heylivo vale la pena per me?
+~ vale la pena usare l'app | l'app è buona | ho davvero bisogno di questa app | perché dovrei usare heylivo | quali vantaggi ha l'app
+= Sì, se a volte dimentichi qualcosa: carta d'identità, revisione, contratti, medico o compleanni. Lo dici una volta e Livo te lo ricorda in tempo. Provalo gratis per 30 giorni, senza registrarti.
+
+4022 Cosa è meglio, heylivo o il calendario del telefono?
+~ heylivo o google calendar | perché non uso il mio calendario | perché salvare qui i miei appuntamenti | salvo gli appuntamenti qui o altrove
+= Per le scadenze è meglio heylivo: ti avvisa presto, per esempio settimane prima che scada la carta d'identità, e basta dirlo. Per le giornate piene di lavoro va bene il tuo calendario. Con Livo Plus funzionano insieme.
+
+4023 I miei appuntamenti sono al sicuro qui?
+~ posso fidarmi di te | posso fidarmi dell'app | chi vede i miei appuntamenti | qualcuno può leggere i miei appuntamenti | l'app è sicura
+= Sì. Solo tu vedi i tuoi appuntamenti. Vengono inviati cifrati e salvati su server nell'UE. Gli altri vedono solo ciò che condividi tu. Non vendiamo dati e non c'è pubblicità.
+
+4026 Dove vedo i miei appuntamenti?
+~ dove sono i miei appuntamenti | dove trovo i miei promemoria | come vedo tutti i miei appuntamenti
+= Nella schermata principale dell'app, il prossimo è in alto. Puoi anche chiedermi: «Cosa ho questa settimana?»
+
+4030 Posso recuperare un appuntamento eliminato?
+~ ho eliminato un appuntamento per sbaglio | recuperare un promemoria eliminato | annullare l'eliminazione
+= No, ciò che elimini è perso. Aggiungilo di nuovo, con «Hey Livo» bastano pochi secondi.
+
+4034 Livo mi avvisa se il telefono è spento?
+~ arrivano i promemoria a telefono spento | l'app deve essere aperta | arrivano i promemoria con l'app chiusa
+= L'app non deve essere aperta. Se il telefono è spento, il promemoria arriva quando è di nuovo acceso e online, fino a sette giorni dopo.
+
+4044 Cosa non può fare Livo?
+~ cosa non sai fare | puoi chiamare il medico per me | puoi prendermi un appuntamento | puoi ordinare qualcosa per me
+= Non posso telefonare, prenotare o ordinare. Non conosco nemmeno le notizie o i risultati in diretta. L'appuntamento lo prendi tu, io lo tengo a mente e te lo ricordo.
+
+4045 Posso fare una lista della spesa in heylivo?
+~ puoi fare una lista della spesa | posso fare una lista di cose da fare | hai una lista della spesa
+= Non c'è una lista a parte. Aggiungi un promemoria, per esempio «Spesa sabato», e scrivi latte, pane e uova nelle note.
+
+4046 heylivo può svegliarmi o impostare un timer?
+~ puoi svegliarmi | posso mettere una sveglia qui | posso mettere un timer qui | hai una sveglia
+= No, per quello c'è l'orologio del tuo telefono. Io ti ricordo gli appuntamenti, se vuoi anche poco prima dell'ora.
+
+4061 heylivo è facile per le persone anziane?
+~ mia nonna può usare l'app | l'app è facile da usare | heylivo è complicato | heylivo va bene per gli anziani
+= Sì. Basta toccare «Hey Livo» e dire l'appuntamento. All'inizio aiuta se qualcuno in famiglia attiva i promemoria e mette l'icona nella schermata Home.
+
+4064 Posso aggiungere appuntamenti per altre persone?
+~ posso aggiungere appuntamenti per mia madre | posso salvare appuntamenti per mio figlio | promemoria per tutta la famiglia
+= Sì. Di' anche il nome, per esempio «Mamma dentista il 12 marzo». Il promemoria arriva sul tuo telefono.
+
+4065 Con quanto anticipo posso aggiungere appuntamenti?
+~ posso aggiungere appuntamenti per l'anno prossimo | posso salvare qualcosa per il 2030 | una scadenza può essere tra dieci anni
+= Anche con anni di anticipo, per esempio per il passaporto. Di' semplicemente anche l'anno.

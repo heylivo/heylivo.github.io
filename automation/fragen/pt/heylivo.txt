@@ -149,3 +149,51 @@
 140 Quantos prazos posso guardar no heylivo?
 ~ limite de lembretes | máximo de prazos no heylivo | há um número máximo de compromissos
 = Tantos quantos quiser. Vale para o período experimental e com o Livo Plus.
+
+4021 O heylivo vale a pena para mim?
+~ a aplicação vale a pena | a aplicação é boa | preciso mesmo desta aplicação | porque devo usar o heylivo | que vantagens tem a aplicação
+= Sim, se às vezes se esquece de coisas: cartão de cidadão, inspeção, contratos, médico ou aniversários. Diz uma vez e o Livo lembra a tempo. Experimente grátis durante 30 dias, sem registo.
+
+4022 O que é melhor, o heylivo ou o calendário do telemóvel?
+~ heylivo ou google calendar | porque não uso o meu calendário | porque devo guardar aqui os meus compromissos | guardo os compromissos aqui ou noutro sítio
+= Para prazos é melhor o heylivo: avisa cedo, por exemplo semanas antes de o cartão de cidadão caducar, e basta dizê-lo. Para dias cheios de trabalho o seu calendário serve bem. Com o Livo Plus funcionam juntos.
+
+4023 Os meus compromissos estão seguros aqui?
+~ posso confiar em si | posso confiar na aplicação | quem vê os meus compromissos | alguém pode ler os meus compromissos | a aplicação é segura
+= Sim. Só você vê os seus compromissos. São enviados cifrados e ficam em servidores na UE. Os outros só veem o que partilhar. Não vendemos dados e não há publicidade.
+
+4026 Onde vejo os meus compromissos?
+~ onde estão os meus compromissos | onde encontro os meus lembretes | como vejo todos os meus compromissos
+= No ecrã principal da aplicação, o próximo está em cima. Também me pode perguntar: «O que tenho esta semana?»
+
+4030 Posso recuperar um compromisso apagado?
+~ apaguei um compromisso sem querer | recuperar um lembrete apagado | anular apagar
+= Não, o que se apaga perde-se. Adicione-o de novo, com «Hey Livo» são só alguns segundos.
+
+4034 O Livo avisa se o telemóvel estiver desligado?
+~ os lembretes chegam com o telemóvel desligado | a aplicação tem de estar aberta | os lembretes chegam com a aplicação fechada
+= A aplicação não precisa de estar aberta. Se o telemóvel estiver desligado, o lembrete chega quando estiver de novo ligado e com internet, até sete dias depois.
+
+4044 O que é que o Livo não faz?
+~ o que não consegue fazer | pode ligar ao médico por mim | pode marcar-me uma consulta | pode encomendar algo por mim
+= Não consigo telefonar, reservar nem encomendar. Também não sei notícias nem resultados em direto. A consulta marca você, e eu guardo-a e lembro-o.
+
+4045 Posso fazer uma lista de compras no heylivo?
+~ pode fazer uma lista de compras | posso fazer uma lista de tarefas | tem lista de compras
+= Não há uma lista à parte. Adicione um lembrete, por exemplo «Compras no sábado», e escreva leite, pão e ovos nas notas.
+
+4046 O heylivo pode acordar-me ou pôr um temporizador?
+~ pode acordar-me | posso pôr um despertador aqui | posso pôr um temporizador aqui | tem despertador
+= Não, para isso há o relógio do telemóvel. Eu lembro os seus compromissos, se quiser também pouco antes da hora.
+
+4061 O heylivo é fácil para pessoas mais velhas?
+~ a minha avó consegue usar a aplicação | a aplicação é fácil de usar | o heylivo é complicado | o heylivo serve para idosos
+= Sim. Basta tocar em «Hey Livo» e dizer o compromisso. No início ajuda se alguém da família ativar os lembretes e puser o ícone no ecrã principal.
+
+4064 Posso adicionar compromissos para outras pessoas?
+~ posso adicionar compromissos para a minha mãe | posso guardar consultas do meu filho | lembretes para toda a família
+= Sim. Diga também o nome, por exemplo «Mãe dentista a 12 de março». O lembrete chega ao seu telemóvel.
+
+4065 Com quanta antecedência posso adicionar compromissos?
+~ posso adicionar compromissos para o próximo ano | posso guardar algo para 2030 | um prazo pode ser daqui a dez anos
+= Mesmo com anos de antecedência, por exemplo para o passaporte. Diga simplesmente também o ano.

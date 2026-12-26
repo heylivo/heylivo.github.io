@@ -149,3 +149,51 @@
 140 ¿Cuántos plazos puedo guardar en heylivo?
 ~ límite de recordatorios | máximo de citas en heylivo | hay un número máximo de plazos
 = Todos los que quieras. Vale para el periodo de prueba y con Livo Plus.
+
+4021 ¿Me vale la pena heylivo?
+~ vale la pena la app | es buena la app | necesito de verdad esta app | por qué debería usar heylivo | qué ventajas tiene la app
+= Sí, si a veces se te olvidan cosas: DNI, ITV, contratos, médico o cumpleaños. Lo dices una vez y Livo te avisa a tiempo. Pruébalo gratis 30 días, sin registrarte.
+
+4022 ¿Qué es mejor, heylivo o el calendario del móvil?
+~ heylivo o google calendar | por qué no uso mi calendario | por qué guardar mis citas aquí | guardo las citas aquí o en otro sitio
+= Para los plazos es mejor heylivo: te avisa con tiempo, por ejemplo semanas antes de que caduque el DNI, y solo tienes que decirlo. Para días llenos de trabajo va bien tu calendario. Con Livo Plus funcionan juntos.
+
+4023 ¿Están seguras mis citas aquí?
+~ puedo confiar en ti | puedo confiar en la app | quién ve mis citas | puede alguien leer mis citas | es segura la app
+= Sí. Solo tú ves tus citas. Se envían cifradas y se guardan en servidores de la UE. Los demás solo ven lo que tú compartes. No vendemos datos y no hay publicidad.
+
+4026 ¿Dónde veo mis citas?
+~ dónde están mis citas | dónde encuentro mis recordatorios | cómo veo todas mis citas
+= En la pantalla principal de la app, con la próxima arriba. También puedes preguntarme: «¿Qué tengo esta semana?»
+
+4030 ¿Puedo recuperar una cita borrada?
+~ he borrado una cita sin querer | recuperar un recordatorio borrado | deshacer borrar
+= No, lo borrado se pierde. Vuelve a añadirla, con «Hey Livo» tardas unos segundos.
+
+4034 ¿Livo me avisa si el móvil está apagado?
+~ llegan los avisos con el móvil apagado | tiene que estar abierta la app | llegan los avisos con la app cerrada
+= La app no tiene que estar abierta. Si el móvil está apagado, el aviso llega cuando vuelve a estar encendido y con internet, hasta siete días después.
+
+4044 ¿Qué no puede hacer Livo?
+~ qué no puedes hacer | puedes llamar al médico por mí | puedes pedirme una cita | puedes pedir algo por mí
+= No puedo llamar, reservar ni comprar nada. Tampoco sé noticias ni resultados en directo. La cita la pides tú, y yo la guardo y te la recuerdo.
+
+4045 ¿Puedo hacer una lista de la compra en heylivo?
+~ puedes hacer una lista de la compra | puedo hacer una lista de tareas | tienes lista de la compra
+= No hay una lista aparte. Añade un recordatorio, por ejemplo «Compra el sábado», y escribe leche, pan y huevos en las notas.
+
+4046 ¿Puede heylivo despertarme o poner un temporizador?
+~ puedes despertarme | puedo poner una alarma aquí | puedo poner un temporizador aquí | tienes despertador
+= No, para eso está el reloj de tu móvil. Yo te recuerdo tus citas, si quieres también poco antes de la hora.
+
+4061 ¿Es fácil heylivo para personas mayores?
+~ puede mi abuela usar la app | es fácil de usar la app | es complicado heylivo | sirve heylivo para mayores
+= Sí. Basta con tocar «Hey Livo» y decir la cita. Al principio ayuda que alguien de la familia active los avisos y ponga el icono en la pantalla de inicio.
+
+4064 ¿Puedo añadir citas para otras personas?
+~ puedo añadir citas para mi madre | puedo guardar citas de mi hijo | recordatorios para toda la familia
+= Sí. Di también el nombre, por ejemplo «Mamá dentista el 12 de marzo». El aviso llega a tu móvil.
+
+4065 ¿Con cuánta antelación puedo añadir citas?
+~ puedo añadir citas para el año que viene | puedo guardar algo para 2030 | puede ser un plazo dentro de diez años
+= Incluso con años de antelación, por ejemplo para el pasaporte. Di también el año.

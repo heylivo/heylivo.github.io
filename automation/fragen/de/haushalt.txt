@@ -809,7 +809,7 @@
 # Tipp
 
 562 Wie bekomme ich ein festsitzendes Schraubglas auf?
-~ glas geht nicht auf | schraubglas öffnen | marmeladenglas geht nicht auf | gurkenglas öffnen | deckel geht nicht ab | glas aufmachen trick
+~ glas geht nicht auf | schraubglas öffnen | marmeladenglas geht nicht auf | gurkenglas öffnen | deckel geht nicht ab | glas aufmachen trick | wie öffne ich ein glas das klemmt | deckel klemmt | gurkenglas aufmachen
 = Klopf mit der flachen Hand auf den Boden des Glases oder halt den Deckel kurz unter heißes Wasser. Ein Gummihandschuh gibt mehr Griff.
 > Glasöffner kaufen | i7
 # Tipp
@@ -2233,5 +2233,11 @@
 4126 Wie entlüftet man einen Heizkörper Schritt für Schritt?
 ~ heizung entlüften wie geht das | wie entlüftet man einen heizkörper | anleitung heizung entlüften | entlüftungsschlüssel | heizkörper selbst entlüften | heizung richtig entlüften | wie entlüfte ich die heizung | wie entlüftet man die heizung
 = Dreh die Heizung auf und warte kurz. Halte einen Becher unter das kleine Ventil und öffne es mit dem Vierkantschlüssel. Erst zischt Luft, kommt nur noch Wasser, drehst du wieder zu. Prüf danach den Druck.
+> -
+# Tipp
+
+4154 Lohnt sich ein Thermomix?
+~ thermomix | brauche ich einen thermomix | thermomix sinnvoll | küchenmaschine mit kochfunktion
+= Ja, wenn du oft frisch kochst und dich gern Schritt für Schritt anleiten lässt. Er ist teuer, günstigere Geräte können vieles davon auch. Kochst du selten, reicht ein guter Topf und ein Pürierstab.
 > -
 # Tipp

@@ -149,3 +149,51 @@
 140 Combien d’échéances puis-je enregistrer dans heylivo ?
 ~ limite de rappels | nombre maximum de rendez-vous heylivo | y a-t-il un maximum d’échéances
 = Autant que vous voulez. C’est valable pendant l’essai et avec Livo Plus.
+
+4021 Est-ce que heylivo vaut le coup pour moi ?
+~ est-ce que l'application vaut le coup | l'application est-elle bien | ai-je vraiment besoin de cette application | pourquoi utiliser heylivo | quels sont les avantages de l'application
+= Oui, s'il vous arrive d'oublier des choses : carte d'identité, contrôle technique, contrats, médecin ou anniversaires. Vous le dites une fois et Livo vous le rappelle à temps. Essayez 30 jours gratuitement, sans inscription.
+
+4022 Qu'est-ce qui est mieux, heylivo ou le calendrier du téléphone ?
+~ heylivo ou google agenda | pourquoi ne pas utiliser mon calendrier | pourquoi enregistrer mes rendez-vous ici | enregistrer mes rendez-vous ici ou ailleurs
+= Pour les échéances, heylivo est mieux : il vous prévient tôt, par exemple des semaines avant la fin de validité d'une carte, et il suffit de le dire. Pour les journées de travail chargées, votre calendrier convient bien. Avec Livo Plus, les deux vont ensemble.
+
+4023 Mes rendez-vous sont-ils en sécurité ici ?
+~ puis-je vous faire confiance | puis-je faire confiance à l'application | qui voit mes rendez-vous | quelqu'un peut-il lire mes rendez-vous | l'application est-elle sûre
+= Oui. Vous seul voyez vos rendez-vous. Ils sont envoyés chiffrés et gardés sur des serveurs dans l'UE. Les autres ne voient que ce que vous partagez. Nous ne vendons pas de données et il n'y a pas de publicité.
+
+4026 Où est-ce que je vois mes rendez-vous ?
+~ où sont mes rendez-vous | où trouver mes rappels | comment voir tous mes rendez-vous
+= Sur l'écran d'accueil de l'application, le prochain est tout en haut. Vous pouvez aussi me demander : « Qu'est-ce que j'ai cette semaine ? »
+
+4030 Puis-je récupérer un rendez-vous supprimé ?
+~ j'ai supprimé un rendez-vous par erreur | récupérer un rappel supprimé | annuler la suppression
+= Non, ce qui est supprimé est perdu. Ajoutez-le à nouveau, avec « Hey Livo » cela prend quelques secondes.
+
+4034 Livo me prévient-il si le téléphone est éteint ?
+~ les rappels arrivent-ils téléphone éteint | l'application doit-elle être ouverte | les rappels arrivent-ils application fermée
+= L'application n'a pas besoin d'être ouverte. Si le téléphone est éteint, le rappel arrive dès qu'il est rallumé et connecté, jusqu'à sept jours plus tard.
+
+4044 Que ne peut pas faire Livo ?
+~ que ne pouvez-vous pas faire | pouvez-vous appeler le médecin pour moi | pouvez-vous me prendre un rendez-vous | pouvez-vous commander quelque chose
+= Je ne peux ni appeler, ni réserver, ni commander. Je ne connais pas non plus les actualités ni les scores en direct. Vous prenez le rendez-vous, je le retiens et je vous le rappelle.
+
+4045 Puis-je faire une liste de courses dans heylivo ?
+~ pouvez-vous faire une liste de courses | puis-je faire une liste de tâches | avez-vous une liste de courses
+= Il n'y a pas de liste à part. Ajoutez un rappel, par exemple « Courses samedi », et écrivez lait, pain et œufs dans les notes.
+
+4046 heylivo peut-il me réveiller ou lancer un minuteur ?
+~ pouvez-vous me réveiller | puis-je mettre un réveil ici | puis-je mettre un minuteur ici | avez-vous un réveil
+= Non, l'horloge de votre téléphone est faite pour cela. Moi, je vous rappelle vos rendez-vous, si vous voulez aussi juste avant l'heure.
+
+4061 heylivo est-il facile pour les personnes âgées ?
+~ ma grand-mère peut-elle utiliser l'application | l'application est-elle facile à utiliser | heylivo est-il compliqué | heylivo pour les seniors
+= Oui. Il suffit de toucher « Hey Livo » et de dire le rendez-vous. Au début, c'est bien si un proche active les rappels et met l'icône sur l'écran d'accueil.
+
+4064 Puis-je ajouter des rendez-vous pour d'autres personnes ?
+~ puis-je ajouter des rendez-vous pour ma mère | puis-je enregistrer les rendez-vous de mon enfant | rappels pour toute la famille
+= Oui. Dites aussi le nom, par exemple « Maman dentiste le 12 mars ». Le rappel arrive sur votre téléphone.
+
+4065 Combien de temps à l'avance puis-je ajouter un rendez-vous ?
+~ puis-je ajouter un rendez-vous pour l'année prochaine | puis-je enregistrer quelque chose pour 2030 | une échéance dans dix ans est-elle possible
+= Même des années à l'avance, par exemple pour le passeport. Dites simplement aussi l'année.

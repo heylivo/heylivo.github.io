@@ -149,3 +149,51 @@
 140 Hoeveel deadlines kan ik in heylivo opslaan?
 ~ maximum aantal deadlines | limiet voor afspraken in de app | onbeperkt deadlines
 = Zoveel je wilt. Dat geldt in de proefperiode en met Livo Plus.
+
+4021 Is heylivo iets voor mij?
+~ is de app de moeite waard | is de app goed | heb ik deze app echt nodig | waarom zou ik heylivo gebruiken | wat zijn de voordelen van de app
+= Ja, als je wel eens iets vergeet: identiteitskaart, apk, contracten, dokter of verjaardagen. Je zegt het één keer en Livo herinnert je op tijd. Probeer het 30 dagen gratis, zonder aanmelden.
+
+4022 Wat is beter, heylivo of mijn telefoonagenda?
+~ heylivo of google agenda | waarom niet gewoon mijn agenda | waarom zou ik mijn afspraken hier opslaan | sla ik afspraken hier op of ergens anders
+= Voor deadlines is heylivo beter: het herinnert je vroeg, bijvoorbeeld weken voordat je identiteitskaart verloopt, en je zegt het gewoon. Voor drukke werkdagen is je agenda handig. Met Livo Plus werken ze samen.
+
+4023 Zijn mijn afspraken hier veilig?
+~ kan ik je vertrouwen | kan ik de app vertrouwen | wie ziet mijn afspraken | kan iemand mijn afspraken lezen | is de app veilig
+= Ja. Alleen jij ziet je afspraken. Ze worden versleuteld verstuurd en staan op servers in de EU. Anderen zien alleen wat jij deelt. We verkopen geen gegevens en er is geen reclame.
+
+4026 Waar zie ik mijn afspraken?
+~ waar zijn mijn afspraken | waar vind ik mijn herinneringen | hoe zie ik al mijn afspraken
+= Op het startscherm van de app, de volgende staat bovenaan. Je kunt het mij ook vragen: “Wat heb ik deze week?”
+
+4030 Kan ik een verwijderde afspraak terughalen?
+~ ik heb per ongeluk een afspraak verwijderd | verwijderde herinnering terughalen | verwijderen ongedaan maken
+= Nee, weg is weg. Voeg hem gewoon opnieuw toe, met “Hey Livo” kost dat een paar seconden.
+
+4034 Herinnert Livo me als mijn telefoon uit staat?
+~ komen herinneringen als de telefoon uit is | moet de app open zijn | komen herinneringen als de app dicht is
+= De app hoeft niet open te zijn. Staat je telefoon uit, dan komt de herinnering zodra hij weer aan en online is, tot zeven dagen later.
+
+4044 Wat kan Livo niet?
+~ wat kun je niet | kun je de dokter voor me bellen | kun je een afspraak voor me maken bij de dokter | kun je iets voor me bestellen
+= Ik kan niet bellen, boeken of bestellen. Nieuws en live uitslagen ken ik ook niet. De afspraak maak jij, ik onthoud hem en herinner je eraan.
+
+4045 Kan ik in heylivo een boodschappenlijst maken?
+~ kun je een boodschappenlijst maken | kan ik een takenlijst maken | heb je een boodschappenlijst
+= Een aparte lijst is er niet. Voeg een herinnering toe, bijvoorbeeld “Zaterdag boodschappen”, en schrijf melk, brood en eieren bij de notities.
+
+4046 Kan heylivo me wekken of een timer zetten?
+~ kun je me wekken | kan ik hier een wekker zetten | kan ik hier een timer zetten | heb je een wekker
+= Nee, daarvoor is de klok op je telefoon. Ik herinner je aan afspraken, als je wilt ook kort voor het tijdstip.
+
+4061 Is heylivo makkelijk voor oudere mensen?
+~ kan mijn oma de app gebruiken | is de app makkelijk te gebruiken | is heylivo ingewikkeld | is heylivo geschikt voor senioren
+= Ja. Op “Hey Livo” tikken en de afspraak zeggen is genoeg. In het begin helpt het als iemand uit de familie de herinneringen aanzet en het icoon op het beginscherm zet.
+
+4064 Kan ik afspraken voor anderen toevoegen?
+~ kan ik afspraken voor mijn moeder toevoegen | kan ik afspraken voor mijn kind opslaan | herinneringen voor het hele gezin
+= Ja. Zeg gewoon de naam erbij, bijvoorbeeld “Mama tandarts op 12 maart”. De herinnering komt op jouw telefoon.
+
+4065 Hoe ver vooruit kan ik afspraken toevoegen?
+~ kan ik afspraken voor volgend jaar toevoegen | kan ik iets voor 2030 opslaan | kan een deadline over tien jaar zijn
+= Zelfs jaren vooruit, bijvoorbeeld voor je paspoort. Zeg gewoon het jaar erbij.

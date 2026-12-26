@@ -149,3 +149,51 @@
 140 heylivo'ya kaç tarih kaydedebilirim?
 ~ hatırlatma sınırı | heylivo en fazla kaç randevu | tarih sayısında üst sınır var mı
 = İstediğin kadar. Bu hem deneme süresinde hem Livo Plus'ta geçerli.
+
+4021 heylivo benim için değer mi?
+~ uygulama değer mi | uygulama iyi mi | bu uygulamaya gerçekten ihtiyacım var mı | neden heylivo kullanmalıyım | uygulamanın avantajları neler
+= Evet, bazen bir şeyleri unutuyorsan: kimlik, araç muayenesi, sözleşme, doktor ya da doğum günü. Bir kez söylersin, Livo zamanında hatırlatır. 30 gün ücretsiz dene, üyelik gerekmez.
+
+4022 Hangisi daha iyi, heylivo mu telefon takvimi mi?
+~ heylivo mu google takvim mi | neden kendi takvimimi kullanmayayım | randevularımı neden buraya kaydedeyim | randevuları buraya mı başka yere mi kaydedeyim
+= Son tarihler için heylivo daha iyi: erken hatırlatır, örneğin kimliğin bitmeden haftalar önce, ve sadece söylemen yeter. Yoğun iş günleri için takvimin uygundur. Livo Plus ile ikisi birlikte çalışır.
+
+4023 Randevularım burada güvende mi?
+~ sana güvenebilir miyim | uygulamaya güvenebilir miyim | randevularımı kim görüyor | biri randevularımı okuyabilir mi | uygulama güvenli mi
+= Evet. Randevularını yalnızca sen görürsün. Şifreli gönderilir ve AB'deki sunucularda durur. Başkaları sadece senin paylaştığını görür. Veri satmıyoruz ve reklam yok.
+
+4026 Randevularımı nerede görürüm?
+~ randevularım nerede | hatırlatmalarımı nerede bulurum | tüm randevularımı nasıl görürüm
+= Uygulamanın ana ekranında, sıradaki en üstte durur. Bana da sorabilirsin: “Bu hafta neyim var?”
+
+4030 Silinen bir randevuyu geri alabilir miyim?
+~ yanlışlıkla bir randevuyu sildim | silinen hatırlatmayı geri getir | silmeyi geri al
+= Hayır, silinen geri gelmez. Yeniden ekle, “Hey Livo” ile birkaç saniye sürer.
+
+4034 Telefon kapalıyken Livo hatırlatır mı?
+~ telefon kapalıyken hatırlatma gelir mi | uygulama açık olmak zorunda mı | uygulama kapalıyken hatırlatma gelir mi
+= Uygulamanın açık olması gerekmez. Telefon kapalıysa hatırlatma, telefon yeniden açılıp internete bağlanınca gelir, en geç yedi gün sonra.
+
+4044 Livo neleri yapamaz?
+~ neleri yapamazsın | benim yerime doktoru arayabilir misin | bana randevu alabilir misin | benim için sipariş verebilir misin
+= Arama, rezervasyon ve sipariş yapamam. Haberleri ve canlı sonuçları da bilmem. Randevuyu sen alırsın, ben aklımda tutar ve sana hatırlatırım.
+
+4045 heylivo'da alışveriş listesi yapabilir miyim?
+~ alışveriş listesi yapabilir misin | yapılacaklar listesi yapabilir miyim | alışveriş listen var mı
+= Ayrı bir liste yok. Hatırlatma ekle, örneğin “Cumartesi alışveriş”, ve notlara süt, ekmek ve yumurta yaz.
+
+4046 heylivo beni uyandırabilir mi ya da zamanlayıcı kurabilir mi?
+~ beni uyandırabilir misin | burada alarm kurabilir miyim | burada zamanlayıcı kurabilir miyim | alarmın var mı
+= Hayır, bunun için telefonundaki saat var. Ben randevularını hatırlatırım, istersen saatinden kısa süre önce de.
+
+4061 heylivo yaşlılar için kolay mı?
+~ büyükannem uygulamayı kullanabilir mi | uygulamayı kullanmak kolay mı | heylivo zor mu | heylivo yaşlılara uygun mu
+= Evet. “Hey Livo”ya dokunup randevuyu söylemek yeter. Başta aileden biri hatırlatmaları açar ve simgeyi ana ekrana koyarsa kolay olur.
+
+4064 Başkaları için randevu ekleyebilir miyim?
+~ annem için randevu ekleyebilir miyim | çocuğum için randevu kaydedebilir miyim | bütün aile için hatırlatma
+= Evet. Adını da söyle, örneğin “Annem dişçi 12 Mart”. Hatırlatma senin telefonuna gelir.
+
+4065 Ne kadar ileriye randevu ekleyebilirim?
+~ gelecek yıl için randevu ekleyebilir miyim | 2030 için bir şey kaydedebilir miyim | son tarih on yıl sonra olabilir mi
+= Yıllar sonrası için bile, örneğin pasaport için. Sadece yılı da söyle.

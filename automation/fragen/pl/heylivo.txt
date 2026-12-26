@@ -149,3 +149,51 @@
 140 Ile terminów mogę zapisać w heylivo?
 ~ limit terminów | maksymalna liczba przypomnień | ile wpisów w aplikacji
 = Ile chcesz. Dotyczy to okresu próbnego i Livo Plus.
+
+4021 Czy warto korzystać z heylivo?
+~ czy ta aplikacja się opłaca | czy aplikacja jest dobra | czy naprawdę potrzebuję tej aplikacji | po co mi heylivo | jakie zalety ma aplikacja
+= Tak, jeśli czasem o czymś zapominasz: dowód, przegląd auta, umowy, lekarz albo urodziny. Mówisz raz, a Livo przypomina na czas. Wypróbuj za darmo przez 30 dni, bez rejestracji.
+
+4022 Co jest lepsze, heylivo czy kalendarz w telefonie?
+~ heylivo czy kalendarz google | dlaczego nie używać zwykłego kalendarza | dlaczego mam zapisywać terminy tutaj | zapisywać terminy tutaj czy gdzie indziej
+= Do ważnych terminów lepsze jest heylivo: przypomina wcześnie, na przykład kilka tygodni przed końcem ważności dowodu, i wystarczy to powiedzieć. Na pełne dni pracy dobry jest kalendarz. Z Livo Plus działają razem.
+
+4023 Czy moje terminy są tu bezpieczne?
+~ czy mogę ci zaufać | czy mogę zaufać aplikacji | czy ktoś może czytać moje terminy | czy aplikacja jest bezpieczna
+= Tak. Tylko ty widzisz swoje terminy. Są przesyłane w formie zaszyfrowanej i trzymane na serwerach w UE. Inni widzą tylko to, co udostępnisz. Nie sprzedajemy danych i nie ma reklam.
+
+4026 Gdzie widzę swoje terminy?
+~ gdzie są moje terminy | gdzie znajdę swoje przypomnienia | jak zobaczyć wszystkie terminy
+= Na ekranie głównym aplikacji, najbliższy jest na górze. Możesz też mnie zapytać: „Co mam w tym tygodniu?”
+
+4030 Czy mogę odzyskać usunięty termin?
+~ przez pomyłkę usunąłem termin | przez pomyłkę usunęłam termin | przywróć usunięte przypomnienie
+= Nie, usunięte znika na dobre. Dodaj termin jeszcze raz, z „Hey Livo” zajmie to kilka sekund.
+
+4034 Czy Livo przypomni, gdy telefon jest wyłączony?
+~ czy przypomnienia przychodzą przy wyłączonym telefonie | czy aplikacja musi być otwarta | czy przypomnienia działają przy zamkniętej aplikacji
+= Aplikacja nie musi być otwarta. Jeśli telefon jest wyłączony, przypomnienie przyjdzie, gdy znów będzie włączony i online, nawet do siedmiu dni później.
+
+4044 Czego Livo nie potrafi?
+~ czego nie umiesz | czy możesz zadzwonić za mnie do lekarza | czy możesz umówić mi wizytę | czy możesz coś dla mnie zamówić
+= Nie mogę dzwonić, rezerwować ani zamawiać. Nie znam też wiadomości ani wyników na żywo. Wizytę umawiasz ty, a ja ją zapamiętam i przypomnę.
+
+4045 Czy mogę zrobić w heylivo listę zakupów?
+~ czy możesz zrobić listę zakupów | czy mogę zrobić listę zadań | czy masz listę zakupów
+= Osobnej listy nie ma. Dodaj przypomnienie, na przykład „Zakupy w sobotę”, i wpisz w notatkach mleko, chleb i jajka.
+
+4046 Czy heylivo może mnie obudzić albo ustawić minutnik?
+~ czy możesz mnie obudzić | czy mogę tu ustawić budzik | czy mogę tu ustawić minutnik | czy masz budzik
+= Nie, do tego służy zegar w telefonie. Ja przypominam o terminach, jeśli chcesz, także tuż przed godziną.
+
+4061 Czy heylivo jest łatwe dla starszych osób?
+~ czy moja babcia poradzi sobie z aplikacją | czy aplikacja jest łatwa w obsłudze | czy heylivo jest skomplikowane | czy heylivo jest dla seniorów
+= Tak. Wystarczy dotknąć „Hey Livo” i powiedzieć termin. Na początku dobrze, gdy ktoś z rodziny włączy przypomnienia i doda ikonę do ekranu głównego.
+
+4064 Czy mogę dodać terminy dla innych osób?
+~ czy mogę dodać terminy dla mamy | czy mogę zapisać terminy dziecka | przypomnienia dla całej rodziny
+= Tak. Podaj też imię, na przykład „Mama dentysta 12 marca”. Przypomnienie przyjdzie na twój telefon.
+
+4065 Z jakim wyprzedzeniem mogę dodać termin?
+~ czy mogę dodać termin na przyszły rok | czy mogę zapisać coś na 2030 rok | czy termin może być za dziesięć lat
+= Nawet z kilkuletnim, na przykład dla paszportu. Powiedz po prostu także rok.

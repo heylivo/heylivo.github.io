@@ -149,3 +149,51 @@
 140 How many deadlines can I save in heylivo?
 ~ is there a limit on deadlines | how many appointments can i add | unlimited deadlines | maximum number of deadlines
 = As many as you like, both in the trial and with Livo Plus.
+
+4021 Is heylivo worth it for me?
+~ is the app worth it | is heylivo any good | is the app good | do i really need this app | why should i use heylivo | what are the benefits of the app
+= Yes, if you sometimes forget things: ID, car inspection, contracts, doctor's appointments or birthdays. You say it once and Livo reminds you in time. Try it free for 30 days, no sign-up.
+
+4022 What is better, heylivo or my phone calendar?
+~ heylivo or google calendar | why not just use my calendar | why should i save my appointments here | should i save appointments here or somewhere else | difference between heylivo and a calendar
+= For deadlines, heylivo is better: it reminds you early, for example weeks before an ID expires, and you just say them out loud. For busy workdays your calendar fits well. With Livo Plus both work together.
+
+4023 Are my appointments safe here?
+~ can i trust you | can i trust the app | who can see my appointments | can anyone read my appointments | is the app safe
+= Yes. Only you see your appointments, they are sent encrypted and stored on servers in the EU. Others only see what you share yourself. We don't sell data and there are no ads.
+
+4026 Where do I see my appointments?
+~ where are my appointments | where can i find my reminders | how do i see all my appointments | show all my reminders where
+= On the app's home screen, with the next one at the top. You can also just ask me: “What's on this week?”
+
+4030 Can I get a deleted appointment back?
+~ i deleted an appointment by mistake | restore a deleted reminder | undo delete
+= No, deleted is deleted. Just add it again, with “Hey Livo” it only takes a few seconds.
+
+4034 Will Livo remind me if my phone is off?
+~ do reminders work when the phone is off | does the app have to be open | do reminders work when the app is closed
+= The app doesn't have to be open. If your phone is off, the reminder arrives once it is back on and online, up to seven days later.
+
+4044 What can Livo not do?
+~ what can't you do | can you call the doctor for me | can you book an appointment for me | can you order something for me
+= I can't make calls, book or order anything. I also don't know news or live scores. You make the appointment, I remember it and remind you.
+
+4045 Can I make a shopping list or to-do list in heylivo?
+~ can you make a shopping list | can i make a to do list | do you have a shopping list
+= There is no separate list. Add a reminder, for example “Shopping on Saturday”, and write milk, bread and eggs in the notes.
+
+4046 Can heylivo wake me up or set a timer?
+~ can you wake me up | can i set a timer here | can i set an alarm here | do you have an alarm
+= No, use your phone's clock app for that. I remind you of appointments, if you like also shortly before they start.
+
+4061 Is heylivo easy for older people?
+~ can my grandma use the app | is the app easy to use | is heylivo complicated | is heylivo good for seniors
+= Yes. Tapping “Hey Livo” and saying the appointment is enough. At the start it helps if someone in the family turns on reminders and puts the icon on the home screen.
+
+4064 Can I add appointments for other people?
+~ can i add appointments for my mother | can i save appointments for my child | reminders for the whole family
+= Yes. Just add the name, for example “Mum dentist on 12 March”. The reminder comes to your phone.
+
+4065 How far ahead can I add appointments?
+~ can i add appointments for next year | can i save something for 2030 | can a deadline be in ten years
+= Even years ahead, for example for your passport. Just say the year too.

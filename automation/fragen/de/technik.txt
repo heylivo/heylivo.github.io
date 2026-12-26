@@ -203,7 +203,7 @@
 # Tipp
 
 609 Wie finde ich mein verlorenes Handy?
-~ handy verloren | handy finden | mein handy ist weg | iphone suchen | handy verlegt | handy klingeln lassen | verlorenes handy orten
+~ handy verloren | handy finden | mein handy ist weg | iphone suchen | handy verlegt | handy klingeln lassen | verlorenes handy orten | wo finde ich mein altes handy | ich finde mein handy nicht
 = Öffne an einem anderen Gerät „Wo ist?“ von Apple oder „Mein Gerät finden“ von Google. Dort kannst du es klingeln lassen, orten und sperren.
 > Handy-Ortung einschalten | i1
 # Tipp
@@ -1067,7 +1067,7 @@
 # Tipp
 
 3545 Mein Handy ist weg, was tun?
-~ wo ist mein handy
+~ wo ist mein handy | handy weg | handy geklaut
 = Ruf es an und orte es mit „Wo ist?“ von Apple oder „Mein Gerät finden“ von Google. Dann sperren, SIM über 116 116 oder den Anbieter sperren, Passwörter ändern und bei Diebstahl Anzeige erstatten.
 > SIM-Karte sperren | i0
 # Wikipedia | https://de.wikipedia.org/wiki/Sperr-Notruf
@@ -1375,5 +1375,11 @@
 4144 Was ist der Unterschied zwischen eBay und Kleinanzeigen?
 ~ ebay oder kleinanzeigen | wo verkaufe ich besser ebay oder kleinanzeigen | wo kann ich sachen verkaufen | wo verkaufe ich gebrauchte sachen
 = Bei Kleinanzeigen verkaufst du meist an Leute in der Nähe, zum festen Preis oder verhandelbar. Bei eBay erreichst du Käufer überall, auch mit Auktion und Versand.
+> -
+# Tipp
+
+4155 Was ist besser, iPhone oder Android?
+~ iphone oder android | iphone oder samsung | soll ich ein iphone kaufen | unterschied iphone android | welches handy ist besser
+= Beide sind gut. Das iPhone ist einfach, bekommt lange Updates, kostet aber mehr. Android gibt es in jeder Preisklasse und mit mehr Auswahl. Am leichtesten bleibst du bei dem, was du kennst.
 > -
 # Tipp
