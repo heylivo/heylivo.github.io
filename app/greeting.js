@@ -1229,6 +1229,7 @@
     window.livoOffer = null; // "Erinnerung eintragen" nur unter der Antwort, die es anbietet (notice.js)
     window.livoGo = null;
     window.livoGuess = null; askedText = text;
+    if (force && LANG === "de") text = text.replace(/(^|\s)(w)ieviel(e[nr]?)?(?=\s|$)/gi, function (m, a, w, e) { return a + w + "ie viel" + (e || ""); });
     if (window.livoMl) livoMl.as(typed, text); // Bedeutungssuche (ml.js) gilt nur für genau diese Frage
     // Vorname (name.js): Antwort auf "Wie darf ich dich nennen?", "Ich heiße …", "Vergiss meinen Namen"
     var named = null;
@@ -1380,7 +1381,7 @@
     var dated = false;
     try { dated = typeof draftFrom === "function" && !!(draftFrom(text) || {}).due; } catch (e) {}
     var Q = QX[LANG] || QX.en;
-    var asked = hasQ || (force && typeof livoAsks === "function" && livoAsks(s)) || A.strong.test(s) || Q.count.test(s) || Q.next1.test(s) || (A.weak.test(s) && !dated);
+    var asked = hasQ || (force && typeof livoAsks === "function" && livoAsks(s)) || A.strong.test(s) || counts(Q, s) || Q.next1.test(s) || (A.weak.test(s) && !dated);
     if (!force && !asked) return null;
     // Planen (plan.js): Brückentage, Arbeitstage, freie Tage und Wochenenden
     var plan = null;
@@ -1543,8 +1544,17 @@
       return w.length >= 5 && toks.some(function (t) { return (t.length > w.length && t.slice(-w.length) === w) || (t.length >= 4 && w.length > t.length && w.slice(-t.length) === t); }); // "Ausweis" - "Personalausweis"
       }); });
   }
+  // "Wieviele Planeten hat die Erde?" zählte die eigenen Fristen (Nutzer, 26.12.2026): "Wie viele …?" meint sie nur mit einem Wort für
+  // Termine, mit "habe ich" gleich dahinter, allein mit einem Zeitraum oder wenn eine eigene Frist dazu passt. pl, pt, tr prüfen das schon in QX.
+  var OWNC = /(^|\s)(\S*termine?n?|\S*frist(en)?|eintrag\S*|\S*rechnung(en)?|\S*vertrag\S*|geburtstage?|erinnerung(en)?|aufgaben?|sachen|dinge|verabredung(en)?|appointments?|deadlines?|entry|entries|bills?|contracts?|birthdays?|reminders?|tasks?|things|events?|ραντεβου|προθεσμι\S*|λογαριασμ\S*|συμβολαι\S*|γενεθλι\S*|υπενθυμισ\S*|δουλειεσ|πραγματα|καταχωρισ\S*|citas?|plazos?|vencimientos?|facturas?|contratos?|cumpleanos|recordatorios?|tareas?|cosas|eventos?|rendez-vous|rdv|echeances?|factures?|contrats?|anniversaires?|rappels?|taches?|choses|evenements?|appuntament[oi]|scadenz[ae]|fattur[ae]|bollett[ae]|contratt[oi]|complean\S*|promemoria|impegn[oi]|cose|afspra\S*|rekening(en)?|contracten|verjaardag(en)?|herinnering(en)?|taken|dingen|facturen)(\s|$)/;
+  var OWNH = /^(wie ?viele|how many|ποσ[εα]σ?|cuant[oa]s|combien|quant[ie]|hoeveel) (habe ich|sind|stehen|gibt es|do i have|are there|εχω|tengo|hay|en ai-je|ai-je|j'ai|y en a-t-il|ne ho|ho|ce ne sono|ci sono|heb ik|zijn er)( |$)/;
+  function counts(Q, s) {
+    if (!Q.count.test(s)) return false;
+    if (!askMode || /^(pl|pt|tr)$/.test(LANG)) return true;
+    return OWNC.test(s) || OWNH.test(s) || s.split(" ").length < 3 || (whenHits(s) || []).length > 0;
+  }
   function resolve(text, s, A, Q) {
-    var X = lbl(), R = RANGE[LANG] || RANGE.en, t0 = today(), y0 = t0.getFullYear(), count = Q.count.test(s), m;
+    var X = lbl(), R = RANGE[LANG] || RANGE.en, t0 = today(), y0 = t0.getFullYear(), count = counts(Q, s), m;
     var W = WHEN[LANG] || WHEN.en;
     var daily = whenKatalog(text, s);
     if (daily) return daily;
