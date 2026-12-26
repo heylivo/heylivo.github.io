@@ -343,15 +343,19 @@ async function main() {
 
 // ---------- Rückmeldungen aus der App (app/lernen.js, seit 26.12.2026) ----------
 // "[-k39] frage": Antwort 39 passte nicht (Daumen runter, "Das war falsch"). "[+k39] frage": "Meinst du: …?" - "Ja".
-// k = Nummer im Fragenkatalog (app/fragen), w = Nummer in livo_wissen. Nichts geht von selbst in die App:
-// Bestätigte Formulierungen werden Vorschläge (status pruefen, Freigabe mit "/ok 12"), abgelehnte Antworten stehen in der
-// Übersicht zum Nachbessern. Öffentlich ist nur die vom Modell allgemein formulierte Frage, nie der Text der Nutzer.
+// k = Nummer im Fragenkatalog (app/fragen), w = Nummer in livo_wissen. Alles geht von selbst, ohne Freigabe (Wunsch des
+// Nutzers, 26.12.2026) - dafür streng geprüft. Ja: Das Modell findet zweimal unabhängig, dass Frage und Antwort passen (judge,
+// twin), kein anderer Eintrag im Katalog passt besser (closer), bei Gesundheit und Haustieren mindestens zwei Bestätigungen ->
+// status live. Nein: mindestens zwei Ablehnungen und das Modell sieht es auch so -> app/fragen/sperre.json (katalog.js: diese
+// Antwort kommt auf diese Frage nicht mehr; der Ablauf stellt die Datei online); w: mindestens drei Ablehnungen -> aus der App
+// ("/ok 12" stellt sie wieder ein). Zu wenige Stimmen: Die Zeile bleibt bis zu 90 Tage liegen und zählt nächste Woche mit.
+// Öffentlich ist nur die vom Modell allgemein formulierte Frage, nie der Text der Nutzer.
 const MARK = /^\[([+-])([kw])(\d+)\] (.+)$/, RUECK_MAX = 40;
 const catalogs = {};
 function catalog(lang) {
   if (!catalogs[lang]) {
     const dir = path.join(ROOT, "app/fragen", lang), m = catalogs[lang] = new Map();
-    for (const f of fs.readdirSync(dir).filter(f => f.endsWith(".json"))) for (const r of JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))) m.set(r.i, r);
+    for (const f of fs.readdirSync(dir).filter(f => f.endsWith(".json"))) for (const r of JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))) m.set(r.i, { ...r, thema: f.slice(0, -5) });
   }
   return catalogs[lang];
 }
@@ -363,8 +367,25 @@ async function judge(lang, question, english, known, answer) {
 Return only JSON: {"personal": false, "passt": true, "frage": "..."}`,
     `MESSAGE: ${question}${english && english !== question ? `\nIN ENGLISH: ${english}` : ""}\n\nKNOWN QUESTION: ${known}\nANSWER: ${answer}`);
 }
+// Zweite, unabhängige Prüfung: Fragen beide dasselbe? (andere Fragestellung als judge, damit nicht derselbe Fehler zweimal durchgeht)
+async function twin(lang, a, b) {
+  const [x, y] = [await toEnglish(lang, a), await toEnglish(lang, b)];
+  const out = await chat(`Two people ask a question. Decide whether both want to know exactly the same thing, so that one answer is right for both.
+"gleich" is false if the thing, animal, person, place or the aspect differs (how long / how much / why / where / whether it is dangerous), or if one of them is unclear.
+Examples: "How long do I boil rice?" / "When is rice done?" -> true. "How long do I boil rice?" / "How much water for rice?" -> false. "Can dogs eat grapes?" / "Can cats eat grapes?" -> false.
+Return only JSON: {"gleich": true}`, `A (${LANGNAME[lang]}): ${a}${x && x !== a ? `\nA IN ENGLISH: ${x}` : ""}\nB (${LANGNAME[lang]}): ${b}${y && y !== b ? `\nB IN ENGLISH: ${y}` : ""}`);
+  return !!out && out.gleich === true;
+}
+// Passt ein anderer Eintrag des Katalogs genauso gut oder besser zur neuen Formulierung? Dann würde sie dessen Fragen wegnehmen.
+function closer(lang, frage, own) {
+  const t = W.tokens(frage, lang), top = r => Math.max(...r.f.map(f => W.score(t, W.tokens(f, lang)))), mine = top(own);
+  for (const r of catalog(lang).values()) if (r.i !== own.i && r.a !== own.a) { const s = top(r); if (s >= 0.6 && s >= mine) return true; }
+  return false;
+}
+const SPERRE = path.join(ROOT, "app/fragen/sperre.json"), STRENG = new Set(["gesundheit", "haustiere"]);
 async function rueck(rows, existing) {
-  const groups = [], done = [], neu = [], good = [], badList = [], stats = { personal: 0, unklar: 0 };
+  const groups = [], done = [], neu = [], good = [], held = [], blocked = [], off = [], stats = { personal: 0, unklar: 0, wartet: 0 };
+  const sperre = JSON.parse(fs.readFileSync(SPERRE, "utf8"));
   for (const r of rows) {
     const m = MARK.exec(r.text), lang = LANGS.includes(r.lang) ? r.lang : "de", t = W.tokens(m[4], lang), key = m[1] + m[2] + m[3];
     let g = groups.find(x => x.key === key && x.lang === lang && (W.simple(x.text) === W.simple(m[4]) || (t.length && W.score(t, x.tokens) >= 0.8)));
@@ -372,41 +393,62 @@ async function rueck(rows, existing) {
     g.n++; if (r.id != null) g.ids.push(r.id);
   }
   groups.sort((a, b) => b.n - a.n);
-  for (const g of groups.slice(0, RUECK_MAX)) {
+  let left = RUECK_MAX;
+  for (const g of groups) {
     const c = g.kind === "k" ? catalog(g.lang).get(g.nr) : null, e = g.kind === "w" ? existing.find(x => x.id === g.nr) : null;
-    const known = c ? c.f[0] : e ? e.frage : "", answer = c ? c.a : "";
+    const known = c ? c.f[0] : e ? e.frage : "";
     if (!known) { done.push(...g.ids); continue; } // Eintrag gibt es nicht mehr
-    const out = await judge(g.lang, g.text, await toEnglish(g.lang, g.text), known, answer || "(not shown)");
+    // Antwort aus Livo-Wissen: Beim Nein zählt nur die Zahl der Stimmen, beim Ja gibt es nichts zu lernen (keine Antwort zur Hand)
+    if (e) {
+      if (g.sign === "+") done.push(...g.ids);
+      else if (g.n < 3) stats.wartet++;
+      else { done.push(...g.ids); if (e.status === "live") off.push({ ...g, known }); }
+      continue;
+    }
+    // Zu wenige Stimmen: liegen lassen, zählt nächste Woche mit
+    if (g.n < (g.sign === "-" || STRENG.has(c.thema) ? 2 : 1)) { stats.wartet++; continue; }
+    if (left-- <= 0) continue; // nächste Woche
+    const out = await judge(g.lang, g.text, await toEnglish(g.lang, g.text), known, c.a);
     if (!out) continue; // Modell antwortet nicht: nächste Woche noch einmal
     done.push(...g.ids);
     if (out.personal) { stats.personal++; continue; }
-    const frage = W.clean(out.frage), passt = out.passt === true;
+    const frage = W.clean(out.frage), passt = out.passt === true, row = { ...g, frage, known, answer: c.a };
     if (frage.split(" ").length < 2 || !sameLang(frage, g.lang)) { stats.unklar++; continue; }
-    const row = { ...g, frage, known, passt, answer };
-    if (g.sign === "-") { badList.push(row); continue; }
-    if (!c || !passt) { stats.unklar++; continue; } // bestätigt, aber die Antwort passt laut Prüfung nicht
-    if (c.f.some(f => W.simple(f) === W.simple(frage)) || W.best(frage, existing.filter(x => x.lang === g.lang), g.lang)) continue; // kennt Livo schon
-    const entry = { lang: g.lang, land: c.l || null, frage, varianten: [], antwort: c.a, quelle: c.q || null, status: "pruefen" };
-    neu.push(entry); existing.push(entry); good.push(row);
+    const same = c.f.some(f => W.simple(f) === W.simple(frage));
+    if (g.sign === "-") {
+      // Die eigenen Formulierungen des Eintrags werden nie gesperrt
+      if (passt || same) { stats.unklar++; continue; }
+      const list = sperre[g.lang] = sperre[g.lang] || [];
+      if (!list.some(x => x[1] === c.i && W.simple(x[0]) === W.simple(frage))) { list.push([frage, c.i]); blocked.push(row); }
+      continue;
+    }
+    if (!passt) { stats.unklar++; continue; } // bestätigt, aber die Antwort passt laut Prüfung nicht
+    if (same || W.best(frage, existing.filter(x => x.lang === g.lang), g.lang)) continue; // kennt Livo schon
+    row.grund = closer(g.lang, frage, c) ? "eine andere Antwort liegt näher" : (await twin(g.lang, frage, known)) ? "" : "nicht sicher dieselbe Frage";
+    const entry = { lang: g.lang, land: c.l || null, frage, varianten: [], antwort: c.a, quelle: c.q || null, status: row.grund ? "pruefen" : "live" };
+    neu.push(entry); existing.push(entry); (row.grund ? held : good).push(row);
   }
-  log(`Rückmeldungen: ${rows.length}, neue Formulierungen: ${good.length}, unpassende Antworten: ${badList.length}, persönlich: ${stats.personal}, unklar: ${stats.unklar}`);
+  log(`Rückmeldungen: ${rows.length}, gelernt: ${good.length}, zurückgehalten: ${held.length}, gesperrt: ${blocked.length}, aus der App: ${off.length}, warten auf mehr Stimmen: ${stats.wartet}, persönlich: ${stats.personal}, unklar: ${stats.unklar}`);
   if (DRY) {
     for (const x of good) log(`  + ${x.frage}  →  ${x.known}`);
-    for (const x of badList) log(`  - ${x.n}× ${x.frage}  →  ${x.known}  (Prüfung: ${x.passt ? "Antwort passt eigentlich" : "Antwort passt nicht"})`);
+    for (const x of held) log(`  ? ${x.frage}  →  ${x.known}  (${x.grund})`);
+    for (const x of blocked) log(`  - ${x.n}× ${x.frage}  →  ${x.known}`);
     return;
   }
-  const saved = neu.length || done.length ? await fn("POST", { neu, erledigt: done }) : {};
+  const saved = neu.length || done.length || off.length ? await fn("POST", { neu, erledigt: done, loeschen: off.map(x => x.nr) }) : {};
   if (!saved) { log("Rückmeldungen: Eintragen fehlgeschlagen."); return; }
-  if (!good.length && !badList.length) return;
+  if (blocked.length) fs.writeFileSync(SPERRE, "{\n" + LANGS.filter(l => sperre[l]).map(l => `  "${l}": [\n${sperre[l].map(x => "    " + JSON.stringify(x)).join(",\n")}\n  ]`).join(",\n") + "\n}\n");
+  if (!good.length && !blocked.length && !off.length) return;
   const one = s => String(s).replace(/\s+/g, " ").trim(), idOf = x => ((saved.neu || []).find(r => r.frage === x.frage) || {}).id || "?";
-  const ids = good.map(idOf).filter(x => x !== "?");
-  const body = `So kam Livo diese Woche an. In der App ändert sich erst etwas, wenn du es freigibst.\n` +
-    (good.length ? `\n## ${good.length} neue ${good.length === 1 ? "Formulierung" : "Formulierungen"}\n\nNutzer haben „Meinst du …?“ mit „Ja“ bestätigt. Einverstanden? Dann kommentiere \`/ok ${ids.join(" ")}\` (oder nur einzelne Nummern).\n\n` +
-      good.map(x => `- **Nr. ${idOf(x)}** (${x.lang}): „${one(x.frage)}“ bekommt die Antwort auf „${one(x.known)}“: ${one(x.answer)}`).join("\n") + "\n" : "") +
-    (badList.length ? `\n## ${badList.length} ${badList.length === 1 ? "Antwort hat" : "Antworten haben"} nicht gepasst\n\nHier musst du nichts tun. Sag Claude Code „Bearbeite die Livo-Rückmeldungen“, dann werden sie nachgebessert.\n\n` +
-      badList.map(x => `- **${x.n}×** (${x.lang}): „${one(x.frage)}“ bekam die Antwort auf „${one(x.known)}“ (${x.kind === "k" ? "Fragenkatalog" : "Livo-Wissen"} Nr. ${x.nr})` +
-        (x.kind === "w" ? `. Entfernen mit \`/loeschen ${x.nr}\`` : x.passt ? ". Laut Prüfung passt sie eigentlich, vielleicht ist sie unklar." : "")).join("\n") + "\n" : "");
-  await issue("livo-wissen", `Livo-Rückmeldungen: ${good.length} neue Formulierungen, ${badList.length} unpassende Antworten (${new Date().toISOString().slice(0, 10)})`, body);
+  const teil = (list, titel, text, zeile) => list.length ? `\n## ${titel}\n\n${text}\n\n${list.map(zeile).join("\n")}\n` : "";
+  const body = `Das hat Livo diese Woche von selbst gelernt. Du musst nichts tun.\n` +
+    teil(good, "Neu verstanden", "Nutzer haben „Meinst du …?“ mit „Ja“ bestätigt, und alle Prüfungen waren gut. Das ist schon in der App. Passt etwas nicht? Dann kommentiere zum Beispiel `/loeschen 12`.",
+      x => `- **Nr. ${idOf(x)}** (${x.lang}): „${one(x.frage)}“ bekommt die Antwort auf „${one(x.known)}“: ${one(x.answer)}`) +
+    teil(blocked, "Gesperrt", "Diese Antwort hat mehreren Nutzern nicht gepasst. Livo gibt sie auf diese Frage nicht mehr.",
+      x => `- **${x.n}×** (${x.lang}): „${one(x.frage)}“ bekam die Antwort auf „${one(x.known)}“ (Fragenkatalog Nr. ${x.nr})`) +
+    teil(off, "Aus der App genommen", "Diese Antworten aus dem Livo-Wissen wurden mehrmals abgelehnt. Mit `/ok 12` kommt eine zurück.",
+      x => `- **${x.n}×** (${x.lang}): „${one(x.known)}“ (Nr. ${x.nr})`);
+  await issue("livo-wissen", `Livo hat gelernt: ${good.length} neu verstanden, ${blocked.length + off.length} gesperrt (${new Date().toISOString().slice(0, 10)})`, body);
 }
 
 // Übersicht als GitHub-Issue: was neu in der App ist (mit Beleg aus der Quelle; "/loeschen 12" nimmt eine heraus) und was

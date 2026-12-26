@@ -1,0 +1,35 @@
+name: Livo-Prüfung (Frag Livo)
+
+# Jeden Sonntag: "Frag Livo" in allen 10 Sprachen mit rund 200 Fragen je Sprache prüfen (automation/pruefung/frag_livo.mjs).
+# Läuft in einem Browser ohne Fenster mit der Demo der App - ohne Konto, ohne Datenbank, kostenlos. Ist eine Sprache
+# schlechter als sonst, entsteht ein Issue (Label "livo-pruefung"). Ist alles gut, passiert nichts.
+
+on:
+  schedule:
+    # Sonntag 05:00 UTC
+    - cron: "0 5 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: livo-pruefung
+  cancel-in-progress: true
+
+jobs:
+  pruefung:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Frag Livo prüfen
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node automation/pruefung/frag_livo.mjs

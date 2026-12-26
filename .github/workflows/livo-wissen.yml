@@ -28,7 +28,7 @@ on:
         default: "no"
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 concurrency:
@@ -92,3 +92,16 @@ jobs:
           [ "$DRY" = "yes" ] && ARGS="$ARGS --dry"
           [ "$RUECK" = "yes" ] && ARGS="$ARGS --rueck"
           node automation/wissen/livo_wissen.mjs $ARGS
+
+      # Von vielen abgelehnte Antworten (Rückmeldungen aus der App) sperren: nur diese eine Datei
+      - name: Gesperrte Antworten online stellen
+        if: steps.ready.outputs.ok == 'true' && inputs.dry != 'yes'
+        run: |
+          git diff --quiet -- app/fragen/sperre.json && { echo "Nichts gesperrt."; exit 0; }
+          node -e 'JSON.parse(require("fs").readFileSync("app/fragen/sperre.json", "utf8"))'
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add app/fragen/sperre.json
+          git commit -m "chore: Frag Livo blocks rejected answers"
+          git pull --rebase
+          git push
