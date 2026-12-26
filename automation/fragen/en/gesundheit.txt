@@ -4,6 +4,12 @@
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
+62 What do I do if I lost my bank card?
+~ i lost my bank card | bank card stolen | block my card | lost credit card | cancel my card
+= Block it at once in the banking app or by calling your bank. In Germany you can also call 116 116 day and night. If it was stolen, report it to the police too.
+> -
+# Sparkasse | https://www.sparkasse.de/service/karte-sperren.html | DE
+
 63 How much should I drink per day?
 ~ how much water per day | water intake | how many glasses of water a day | drink enough water
 = Healthy adults about 1.5 litres a day. In heat and with sport you need more.
@@ -77,7 +83,7 @@
 # AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
 
 212 How long does a cold last?
-~ cold how long | common cold duration | i have a cold | cold won't go away
+~ cold how long | common cold duration | i have a cold | cold won't go away | what helps with a runny nose | runny nose | what helps with a cold
 = Usually one to two weeks. If you have high fever, trouble breathing or it gets worse, see a doctor.
 > Call the doctor if it isn't better | i7
 # gesund.bund.de | https://gesund.bund.de/erkaeltung
@@ -185,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 What helps me fall asleep?
-~ can't sleep | fall asleep faster | insomnia | sleep better | i can't fall asleep
+~ can't sleep | fall asleep faster | insomnia | sleep better | i can't fall asleep | how can i fall asleep more easily | how do i fall asleep faster
 = Always go to bed at the same time, eat lightly in the evening and avoid coffee, alcohol and late screen light. If it goes on for weeks, talk to your doctor.
 > Bedtime | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -263,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 What do I do about a wasp sting?
-~ wasp sting | bee sting | stung by a wasp | insect sting | hornet sting
+~ wasp sting | bee sting | stung by a wasp | insect sting | hornet sting | what helps against mosquito bites | mosquito bite itches | insect bite
 = Cooling is usually enough and the swelling goes down. With trouble breathing, dizziness, a swollen face or a sting in the mouth call 112, 999 or 911 at once.
 > Check the sting | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -1157,7 +1163,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 What to do for a burn or scald?
-~ burned my hand | hot water on skin | burn first aid | I burned myself on the pan
+~ burned my hand | hot water on skin | burn first aid | I burned myself on the pan | i burned my finger what should i do | i burned my finger | burnt finger | i burnt myself
 = Cool it at once with cool water for at least 20 minutes, never with ice. No butter or flour, and don't open blisters. For large areas, the face or small children call 112, 999 or 911.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -2397,3 +2403,15 @@
 = Your blood carries a certain marker, as in about 85 percent of people in Europe. It matters for blood transfusions and when a rhesus-negative woman is pregnant, the doctor tests it.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor
+
+4206 How do I get a splinter out?
+~ splinter in my finger | remove a splinter | i have a splinter | pull out a splinter
+= Wash the spot and disinfect tweezers. Then pull the splinter out in the direction it went in. If it sits deep, is made of glass or the spot turns red and pus appears, see a doctor.
+> -
+# AOK | https://www.aok.de/pk/magazin/koerper-psyche/haut-und-allergie/splitter-entfernen-mit-diesen-tricks-gelingt-es/
+
+4207 Why do people snore?
+~ why do i snore | what causes snoring | why does my husband snore
+= During sleep the muscles in the throat go slack. When you breathe, the soft palate flutters and that's the noise. It's often louder when lying on your back.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen

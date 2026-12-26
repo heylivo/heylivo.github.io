@@ -83,7 +83,7 @@
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
 
 189 Where do I find the right tyre pressure?
-~ correct tyre pressure | what tyre pressure do i need | tire pressure for my car
+~ correct tyre pressure | what tyre pressure do i need | tire pressure for my car | what tyre pressure is right | how much air do my tyres need
 = On the sticker in the driver's door or fuel flap and in the handbook. With a full load you need more pressure.
 > Adjust the tyre pressure | i1
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
@@ -203,7 +203,7 @@
 # Tipp
 
 2460 When is an oil change due?
-~ oil change interval | how often to change engine oil | when to change the oil
+~ oil change interval | how often to change engine oil | when to change the oil | how often should i change the oil in my car | how often do i need an oil change
 = Depending on the car about every 15,000 to 30,000 kilometres or once a year, with long-life oil every two years. What the service book says counts.
 > Oil change | m12
 # Tipp

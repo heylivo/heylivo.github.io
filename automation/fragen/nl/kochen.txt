@@ -1,5 +1,5 @@
 39 Hoe lang moet een ei koken?
-~ ei koken | zacht eitje | hardgekookt ei | eitje hoeveel minuten | hoe kook ik een ei | eitje koken
+~ ei koken | zacht eitje | hardgekookt ei | eitje hoeveel minuten | hoe kook ik een ei | eitje koken | hoe kook ik een zachtgekookt ei | zachtgekookt ei | een zacht ei koken
 = Zacht ongeveer 5 minuten, halfzacht ongeveer 7 en hard ongeveer 10. Dat geldt voor middelgrote eieren in kokend water.
 > Eieren koken | m1
 # Tipp
@@ -125,7 +125,7 @@
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
 
 170 Hoe bewaar je brood?
-~ brood bewaren | brood vers houden | brood wordt snel oud | brood in de koelkast
+~ brood bewaren | brood vers houden | brood wordt snel oud | brood in de koelkast | hoe lang blijft brood vers | hoe lang is brood houdbaar
 = Op kamertemperatuur in een broodtrommel of papieren zak. In de koelkast wordt het sneller oud.
 > Brood kopen | d7
 # Tipp
@@ -263,7 +263,7 @@
 # Tipp
 
 353 Wat kan ik in plaats van boter gebruiken bij het bakken?
-~ boter vervangen | bakken zonder boter | olie in plaats van boter
+~ boter vervangen | bakken zonder boter | olie in plaats van boter | waarmee kan ik boter vervangen bij het bakken | waarmee boter vervangen
 = Margarine in dezelfde hoeveelheid of olie, neem dan maar ongeveer 80 gram olie in plaats van 100 gram boter. Voor cake werkt dat goed.
 > Boter kopen | i1
 # Tipp
@@ -545,7 +545,7 @@
 # Tipp
 
 464 Wat kan ik vandaag koken?
-~ wat eten we vandaag | wat zal ik koken | idee voor avondeten | geen inspiratie om te koken | wat moet ik koken vanavond | ik weet niet wat ik moet koken | wat eten we vanavond
+~ wat eten we vandaag | wat zal ik koken | idee voor avondeten | geen inspiratie om te koken | wat moet ik koken vanavond | ik weet niet wat ik moet koken | wat eten we vanavond | wat kook ik vandaag
 = Snel klaar zijn pasta met tomatensaus, omelet met groente, ovenaardappelen met kwark of linzensoep. Kijk eerst wat er in de koelkast snel op moet.
 > Eten voor de week plannen | d7
 # Tipp

@@ -35,7 +35,7 @@
 # ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/reisen-mit-dem-tier/vergiftung-hund/
 
 219 Os gatos podem comer chocolate?
-~ o meu gato comeu chocolate | chocolate e gatos | gato cacau
+~ o meu gato comeu chocolate | chocolate e gatos | gato cacau | o meu gato pode comer chocolate
 = Não, o chocolate também é tóxico para os gatos. Ligue logo para um veterinário se o seu gato comeu.
 > Perguntar ao veterinário | i0
 # Royal Canin | https://www.royalcanin.com/de/cats/health-and-wellbeing/what-foods-are-toxic-for-my-cat

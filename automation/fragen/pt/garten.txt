@@ -269,7 +269,7 @@
 # Tipp
 
 573 De quanto em quanto tempo se regam os catos?
-~ regar um cato | água para o cato | o meu cato está mole | regar cactos | quantas vezes se rega um cato
+~ regar um cato | água para o cato | o meu cato está mole | regar cactos | quantas vezes se rega um cato | como rego um cato | como se rega um cato
 = No verão a cada duas ou três semanas, quando a terra estiver toda seca. No inverno, quase nada. Água a mais apodrece-os.
 > Regar os catos | d21
 # Tipp
@@ -503,7 +503,7 @@
 # Tipp
 
 1980 Como cuido de uma roseira em vaso?
-~ roseira na varanda | rosas em vaso | a minha roseira não dá flores
+~ roseira na varanda | rosas em vaso | a minha roseira não dá flores | como adubo as roseiras | adubo para roseiras
 = Vaso fundo de pelo menos 40 centímetros, sol e rega regular, nunca sobre as folhas. Adube de abril a julho. Corte as flores passadas e nascerão novas.
 > Adubar a roseira | m1
 # Tipp

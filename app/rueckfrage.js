@@ -53,6 +53,9 @@
     pt: "isso isto ele ela lhe dele dela nele funciona da serve tambem",
     tr: "bu bunu onu ona onun bunun o buna olur mu mi icin da de calisir"
   }; // sagt nichts über das Neue in der Rückfrage
+  var SIZE = { de: [/gross|klein|dick|dunn/, /gross|dicke/], en: [/ (big|large|small|thick|thin)/, /size|thick|large/], el: [/μεγαλ|μικρ|χοντρ/, /μεγεθ|παχ|μεγαλ/], es: [/grande|pequen|grues/, /taman|grosor|grande/], fr: [/ gros|grand|petit|epais/, /taille|epaisseur|gross/], it: [/grand|piccol|gross|spess/, /grandezza|dimension|misura|grand/], nl: [/groot|klein|grote|dik/, /groott|maat|dikte|grote/], pl: [/duz|mal[aey]|grub/, /wielkosc|rozmiar|grubosc/], pt: [/grand|pequen|gross/, /tamanho|espessura|grand/], tr: [/buyuk|kucuk|kalin/, /boy|buyuklug|kalinlig/] };
+  var IF = { de: /^(und|aber) (wenn|falls) /, en: /^(and|but) (what )?if /, el: /^(και|αλλα) (αν|εαν|οταν) /, es: /^(y|pero) si /, fr: /^(et|mais) (si |s il)/, it: /^(e|ma) se /, nl: /^(en|maar) (als|wanneer) /, pl: /^(a|i|ale) (jesli|jezeli|gdy|jak) /, pt: /^(e|mas) se /, tr: /^(peki|ya) .*(sa|se|yorsa|irsa|ursa|arsa)$/ };
+  var OWN = { de: /(^| )mein(e[mnrs]?)?(?= )/, en: /(^| )(my|our)(?= )/, el: /(^| )(ο|η|το|μου|μασ)(?= |$)/g, es: /(^| )(mis?|nuestr[oa]s?)(?= )/, fr: /(^| )(mon|ma|mes|notre|nos)(?= )/, it: /(^| )(il|la|i|le|mio|mia|miei|mie)(?= )/g, nl: /(^| )(mijn|onze|ons)(?= )/, pl: /(^| )(moj|moja|moje|nasz|nasza)(?= )/, pt: /(^| )((o|a|os|as) )?(meus?|minhas?)(?= )/, tr: /$^/ };
   function content(t) { var d = DROP[LANG].split(" "); return K().content(t).filter(function (w) { return d.indexOf(w) < 0; }); }
   function self(t) { var p = SELF[LANG].split(" "), c = content(t), w = K().plain(t).split(" "); return w.some(function (x, i) { return p.indexOf(x) >= 0 && (w[i + 1] !== c[0] || T[LANG].bad.test(c[0] || "")); }); }
   var chain = null; // { root, said, now }: "Noch mehr?" geht vom ersten Thema weiter
@@ -80,6 +83,19 @@
       // Steht die Gefahr schon in der letzten Antwort, kommt sie noch einmal - ohne "Nein," davor, das wäre hier die falsche Antwort
       if (X.bad.test(s) && c.length === 1 && X.warn.test(l.t)) return K().repeat(l.entry.i).replace(/^(?:nein|no|όχι|non|nee|nie|não|hayır)[,.]? +(\p{L})/iu, function (m, x) { return x.toLocaleUpperCase(LOCALE); });
       return K().follow(l.entry.i, X.and + " " + c.join(" "), true);
+    },
+    // "Und wenn sie groß sind?": Steht es schon in der letzten Antwort ("je nach Größe"), kommt sie noch einmal; sonst eine Antwort zum
+    // selben Thema oder ehrlich "mehr weiß ich nicht". "Und meine Katze?" nach "Darf mein Hund …?" = "Und Katzen?"
+    cond: function (text) {
+      var X = T[LANG], l = last(), s = K() ? K().plain(text) : "";
+      if (!X || !l || !K().isNext(text) || s.split(" ").length > 9 || K().said(text)) return "";
+      var bare = s.replace(OWN[LANG], " ").replace(/ +/g, " ").trim();
+      if (bare !== s) return K().follow(l.entry.i, bare) || "";
+      if (!IF[LANG].test(s)) return "";
+      var c = content(text), a = " " + K().plain(l.t) + " ";
+      if (c.length && c.some(function (w) { return w.length > 3 && a.indexOf(" " + w.slice(0, Math.max(4, w.length - 2))) >= 0; })) return K().repeat(l.entry.i);
+      if (SIZE[LANG][0].test(s) && SIZE[LANG][1].test(a)) return K().repeat(l.entry.i); // "groß" - "je nach Größe"
+      return K().follow(l.entry.i, text, true) || X.none;
     },
     // Antwort zu etwas anderem, obwohl "das" das Thema von eben meint ("Geht das auch mit Essig?" - Haltbarkeit von Essig)?
     off: function (text, entry) {

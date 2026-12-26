@@ -83,7 +83,7 @@
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
 
 189 Doğru lastik basıncını nerede bulurum?
-~ lastiğe kaç bar basılır | basınç etiketi | lastik basınç tablosu
+~ lastiğe kaç bar basılır | basınç etiketi | lastik basınç tablosu | lastik basıncı kaç olmalı | doğru lastik basıncı
 = Sürücü kapısındaki ya da depo kapağındaki etikette ve kılavuzda. Araba yüklüyken daha fazla hava gerekir.
 > Lastik havasını ayarla | i1
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
@@ -203,7 +203,7 @@
 # Tipp
 
 2460 Motor yağı ne zaman değişir?
-~ yağ değişimi | motor yağı kaç kilometrede değişir | arabanın yağı eski
+~ yağ değişimi | motor yağı kaç kilometrede değişir | arabanın yağı eski | arabanın yağı ne sıklıkla değişir | araba yağı ne zaman değişir
 = Arabaya göre her 15.000 ile 30.000 kilometrede veya yılda bir, uzun ömürlü yağda iki yılda bir. Bakım kitapçığında yazan geçerlidir.
 > Yağ değişimi | m12
 # Tipp

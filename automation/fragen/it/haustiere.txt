@@ -35,7 +35,7 @@
 # ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/reisen-mit-dem-tier/vergiftung-hund/
 
 219 I gatti possono mangiare la cioccolata?
-~ il gatto ha mangiato cioccolato | cioccolato velenoso per gatti | gatto e cacao
+~ il gatto ha mangiato cioccolato | cioccolato velenoso per gatti | gatto e cacao | il mio gatto può mangiare cioccolato | può mangiare cioccolato il gatto
 = No, la cioccolata è velenosa anche per i gatti. Se il tuo gatto ne ha mangiata, chiama subito un veterinario.
 > Chiedere al veterinario | i0
 # Royal Canin | https://www.royalcanin.com/de/cats/health-and-wellbeing/what-foods-are-toxic-for-my-cat

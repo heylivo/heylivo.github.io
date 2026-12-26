@@ -125,7 +125,7 @@
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
 
 170 Jak przechowywać chleb?
-~ chleb wysycha | gdzie trzymać chleb | chlebak
+~ chleb wysycha | gdzie trzymać chleb | chlebak | jak długo chleb jest świeży
 = W temperaturze pokojowej w chlebaku lub papierowej torbie. W lodówce szybciej czerstwieje.
 > Kupić chleb | d7
 # Tipp
@@ -545,7 +545,7 @@
 # Tipp
 
 464 Co mogę dziś ugotować?
-~ co na obiad | co dziś na kolację | nie wiem co ugotować | pomysł na obiad | nie wiem, co mam gotować | co dziś na obiad | co zrobić na obiad | co mam dziś ugotować | co na kolację dzisiaj
+~ co na obiad | co dziś na kolację | nie wiem co ugotować | pomysł na obiad | nie wiem, co mam gotować | co dziś na obiad | co zrobić na obiad | co mam dziś ugotować | co na kolację dzisiaj | co dziś ugotować | co ugotować dzisiaj
 = Szybko zrobisz makaron z sosem pomidorowym, omlet z warzywami, pieczone ziemniaki z twarogiem lub zupę z soczewicy. Najpierw sprawdź, co w lodówce trzeba szybko zużyć.
 > Zaplanować posiłki na tydzień | d7
 # Tipp

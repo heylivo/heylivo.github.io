@@ -95,7 +95,7 @@
 # Tipp
 
 165 Quanto devono cuocere le patate?
-~ bollire le patate | patate lesse tempo | patate con la buccia minuti
+~ bollire le patate | patate lesse tempo | patate con la buccia minuti | quanto cuociono le patate | quanto tempo cuociono le patate
 = Sbucciate a pezzi circa 20 minuti, con la buccia secondo la grandezza circa 20–30. Sono cotte quando un coltello entra facilmente.
 > Comprare le patate | i7
 # Tipp
@@ -125,7 +125,7 @@
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
 
 170 Come si conserva il pane?
-~ tenere fresco il pane | pane duro il giorno dopo | dove tenere il pane
+~ tenere fresco il pane | pane duro il giorno dopo | dove tenere il pane | quanto resta fresco il pane | quanto dura il pane
 = A temperatura ambiente in una scatola per il pane o in un sacchetto di carta. In frigo diventa vecchio prima.
 > Comprare il pane | d7
 # Tipp

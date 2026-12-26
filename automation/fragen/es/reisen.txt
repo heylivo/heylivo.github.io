@@ -41,7 +41,7 @@
 # Tipp
 
 235 ¿Qué meto en la maleta?
-~ hacer la maleta | lista para la maleta | qué me llevo de viaje
+~ hacer la maleta | lista para la maleta | qué me llevo de viaje | qué meto en la maleta para una semana
 = Documentación, tarjetas, medicinas, cargador, ropa para cada día y neceser. Lo importante va en el equipaje de mano.
 > Hacer la maleta | l2
 # Tipp
@@ -419,7 +419,7 @@
 # Tipp
 
 2517 ¿Cuánta propina se da en el extranjero?
-~ propina en el extranjero | propina en Estados Unidos | propina de viaje
+~ propina en el extranjero | propina en Estados Unidos | propina de viaje | cuánta propina se deja | cuánta propina dejo
 = En EE. UU. es habitual del 18 al 20 por ciento. En el sur de Europa se redondea o se da del 5 al 10 por ciento. En Japón no se da.
 > -
 # Tipp

@@ -83,7 +83,7 @@
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
 
 189 Où trouver la bonne pression des pneus ?
-~ combien de bars dans mes pneus | pression recommandée pneus | étiquette pression des pneus
+~ combien de bars dans mes pneus | pression recommandée pneus | étiquette pression des pneus | quelle pression pour les pneus | bonne pression des pneus
 = Sur l’étiquette dans la portière ou dans la trappe à essence, et dans le manuel. À pleine charge, il faut plus de pression.
 > Adapter la pression des pneus | i1
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
@@ -203,7 +203,7 @@
 # Tipp
 
 2460 Quand faire la vidange ?
-~ vidange | tous les combien changer l'huile | huile moteur à changer
+~ vidange | tous les combien changer l'huile | huile moteur à changer | quand faut-il faire la vidange de la voiture | tous les combien faire la vidange
 = Selon la voiture tous les 15 000 à 30 000 kilomètres ou une fois par an, avec une huile longue durée tous les deux ans. C'est le carnet d'entretien qui compte.
 > Vidange | m12
 # Tipp

@@ -1,5 +1,5 @@
 69 El bagajına ne kadar sıvı alabilirim?
-~ uçakta sıvı | uçağa şampuan almak | 100 ml kuralı | kabine su almak | kabine şampuan alabilir miyim | el bagajında şampuan
+~ uçakta sıvı | uçağa şampuan almak | 100 ml kuralı | kabine su almak | kabine şampuan alabilir miyim | el bagajında şampuan | el bagajında sıvı taşıyabilir miyim
 = Genelde 1 litrelik şeffaf poşette en fazla 100 mililitrelik kaplar. Bazı havaalanlarında yeni kurallar var, orada sor.
 > El bagajını hazırla | l1
 # web.de | https://web.de/magazine/reise/flughaefen-gelten-fluessgkeitsregeln-41968584
@@ -41,7 +41,7 @@
 # Tipp
 
 235 Bavula ne koymalıyım?
-~ bavul hazırlamak | valiz listesi | tatile ne götürmeliyim | valizime ne alayım
+~ bavul hazırlamak | valiz listesi | tatile ne götürmeliyim | valizime ne alayım | bir haftalık tatil için valize ne koymalıyım | bir haftalık valiz
 = Kimlik, kartlar, ilaçlar, şarj aleti, her güne kıyafet ve bakım çantası. Önemli şeyler el bagajına girer.
 > Bavulu hazırla | l2
 # Tipp

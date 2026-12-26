@@ -4,6 +4,12 @@
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
+62 Cosa faccio se ho perso la carta della banca?
+~ ho perso la carta della banca | mi hanno rubato la carta | bloccare la carta | ho perso la carta di credito | ho perso il bancomat
+= Bloccala subito nell'app della banca o telefonando alla tua banca. In Germania c'è anche il 116 116, giorno e notte. Se te l'hanno rubata, avvisa anche la polizia.
+> -
+# Sparkasse | https://www.sparkasse.de/service/karte-sperren.html | DE
+
 63 Quanto bisogna bere al giorno?
 ~ quanta acqua al giorno | bevo troppo poco | litri d’acqua al giorno
 = Gli adulti sani circa 1,5 litri al giorno. Con il caldo e lo sport serve di più.
@@ -11,7 +17,7 @@
 # AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
 
 64 Quante ore di sonno servono a un adulto?
-~ quanto devo dormire | ore di sonno per notte | dormire sei ore basta
+~ quanto devo dormire | ore di sonno per notte | dormire sei ore basta | quante ore di sonno servono | quante ore bisogna dormire
 = Alla maggior parte servono 7–9 ore.
 > Andare a letto prima | d1
 # AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
@@ -77,7 +83,7 @@
 # AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
 
 212 Quanto dura un raffreddore?
-~ sono raffreddato | raffreddore che non passa | quanto dura il raffreddamento
+~ sono raffreddato | raffreddore che non passa | quanto dura il raffreddamento | cosa aiuta contro il raffreddore | raffreddore
 = Di solito una o due settimane. Con febbre alta, affanno o se peggiora, vai dal medico.
 > Chiamare il medico se non migliora | i7
 # gesund.bund.de | https://gesund.bund.de/erkaeltung
@@ -185,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Cosa aiuta ad addormentarsi?
-~ non riesco a dormire | insonnia | mi sveglio di notte | prendere sonno | come faccio a dormire meglio | ho dormito male
+~ non riesco a dormire | insonnia | mi sveglio di notte | prendere sonno | come faccio a dormire meglio | ho dormito male | come posso addormentarmi più facilmente | come mi addormento prima
 = Vai a letto sempre alla stessa ora, la sera mangia leggero ed evita caffè, alcol e schermi fino a tardi. Se dura per settimane, parlane con il medico.
 > Ora di andare a letto | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -215,7 +221,7 @@
 # gesund.bund.de | https://gesund.bund.de/schlaganfall
 
 722 Cosa fare se qualcuno è svenuto?
-~ persona priva di sensi | massaggio cardiaco | posizione laterale di sicurezza | non risponde più
+~ persona priva di sensi | massaggio cardiaco | posizione laterale di sicurezza | non risponde più | cosa fare se qualcuno sviene | qualcuno è svenuto
 = Chiama il 112 e controlla il respiro. Se respira, mettila in posizione laterale di sicurezza. Se non respira, mettila sulla schiena e comincia subito il massaggio cardiaco.
 > Prenotare un corso di primo soccorso | i7
 # gesund.bund.de | https://gesund.bund.de/erste-hilfe
@@ -263,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Cosa fare per una puntura di vespa?
-~ mi ha punto una vespa | puntura d’ape | puntura gonfia | allergia alle vespe
+~ mi ha punto una vespa | puntura d’ape | puntura gonfia | allergia alle vespe | cosa aiuta contro le punture di zanzara | puntura di zanzara
 = Di solito basta raffreddare e il gonfiore passa. Con affanno, vertigini, gonfiore al viso o una puntura in bocca chiama subito il 112.
 > Controllare la puntura | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -1157,7 +1163,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 Cosa fare con una scottatura?
-~ mi sono bruciato la mano | acqua bollente sulla pelle | ustione primo soccorso | Mi sono bruciato con la padella
+~ mi sono bruciato la mano | acqua bollente sulla pelle | ustione primo soccorso | Mi sono bruciato con la padella | mi sono bruciato un dito cosa faccio | mi sono bruciato un dito | mi sono bruciato
 = Raffredda subito con acqua fresca per almeno 20 minuti, mai col ghiaccio. Niente burro né farina, non aprire le vesciche. Se è grande, sul viso o in bambini piccoli, 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -2397,3 +2403,15 @@
 = Il tuo sangue ha un marcatore che in Europa possiede circa l'85 per cento. Conta per le trasfusioni e quando una donna Rh negativa è incinta, lo controlla il medico.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor
+
+4206 Come tolgo una scheggia?
+~ scheggia nel dito | ho una scheggia | togliere una spina dal dito
+= Lava la zona e disinfetta una pinzetta. Poi tira la scheggia nella direzione in cui è entrata. Se è profonda, di vetro o la zona diventa rossa con pus, vai dal medico.
+> -
+# AOK | https://www.aok.de/pk/magazin/koerper-psyche/haut-und-allergie/splitter-entfernen-mit-diesen-tricks-gelingt-es/
+
+4207 Perché si russa?
+~ perché russo | da cosa dipende il russare | perché mio marito russa
+= Nel sonno i muscoli della gola si rilassano. Respirando, il palato molle vibra, ed è quello che si sente. A pancia in su è spesso più forte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen

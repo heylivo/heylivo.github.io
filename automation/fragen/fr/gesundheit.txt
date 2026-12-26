@@ -4,6 +4,12 @@
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
+62 Que faire si j'ai perdu ma carte bancaire ?
+~ j'ai perdu ma carte bancaire | on m'a volé ma carte | faire opposition | j'ai perdu ma carte de crédit | bloquer ma carte
+= Bloquez-la tout de suite dans l'application de la banque ou en appelant votre banque. En Allemagne, il y a aussi le 116 116 jour et nuit. En cas de vol, prévenez aussi la police.
+> -
+# Sparkasse | https://www.sparkasse.de/service/karte-sperren.html | DE
+
 63 Combien faut-il boire par jour ?
 ~ combien d’eau par jour | litres d’eau par jour | boire assez
 = Un adulte en bonne santé environ 1,5 litre par jour. Plus par forte chaleur et pour le sport.
@@ -11,7 +17,7 @@
 # AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
 
 64 Combien d’heures de sommeil pour un adulte ?
-~ combien dormir par nuit | sommeil adulte | est-ce que je dors assez
+~ combien dormir par nuit | sommeil adulte | est-ce que je dors assez | combien d'heures de sommeil faut-il | combien d'heures faut-il dormir | combien de sommeil faut-il
 = La plupart ont besoin de 7 à 9 heures.
 > Se coucher plus tôt | d1
 # AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
@@ -77,7 +83,7 @@
 # AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
 
 212 Combien de temps dure un rhume ?
-~ rhume durée | j’ai un rhume | nez bouché depuis des jours
+~ rhume durée | j’ai un rhume | nez bouché depuis des jours | que faire contre le rhume | rhume
 = En général une à deux semaines. Avec une forte fièvre, du mal à respirer ou si cela empire, allez chez le médecin.
 > Appeler le médecin si pas mieux | i7
 # gesund.bund.de | https://gesund.bund.de/erkaeltung
@@ -185,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Que faire pour m’endormir plus vite ?
-~ je n’arrive pas à dormir | insomnie | je dors mal | Je n'arrive pas à dormir la nuit
+~ je n’arrive pas à dormir | insomnie | je dors mal | Je n'arrive pas à dormir la nuit | comment m'endormir plus facilement | comment s'endormir plus vite
 = Couchez-vous toujours à la même heure, mangez léger le soir et évitez café, alcool et écrans tard. Si cela dure des semaines, parlez-en à votre médecin.
 > Heure du coucher | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -263,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Que faire pour une piqûre de guêpe ?
-~ piqûre de guêpe | piqué par une abeille | piqûre de frelon
+~ piqûre de guêpe | piqué par une abeille | piqûre de frelon | que faire contre les piqûres de moustique | piqûre de moustique
 = En général, refroidir suffit et le gonflement diminue. En cas de mal à respirer, vertiges, visage gonflé ou piqûre dans la bouche, appelez tout de suite le 112.
 > Contrôler la piqûre | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -275,7 +281,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/vitamin-d-mangel.html
 
 734 Combien de café par jour est sain ?
-~ trop de café | combien de tasses de café | caféine par jour
+~ trop de café | combien de tasses de café | caféine par jour | combien de cafés par jour c'est bon | combien de cafés peut-on boire par jour
 = Jusqu’à 400 milligrammes de caféine par jour sont sans danger pour un adulte en bonne santé, soit environ quatre tasses. Enceinte ou en allaitant, restez sous 200 milligrammes.
 > Moins de café | d1
 # Wikipedia | https://de.wikipedia.org/wiki/Coffein
@@ -1157,7 +1163,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 Que faire en cas de brûlure ?
-~ je me suis brûlé la main | eau bouillante sur la peau | premiers secours brûlure | Je me suis brûlé avec la poêle
+~ je me suis brûlé la main | eau bouillante sur la peau | premiers secours brûlure | Je me suis brûlé avec la poêle | je me suis brûlé le doigt que faire | je me suis brûlé le doigt | je me suis brûlé
 = Refroidissez aussitôt au moins 20 minutes à l'eau fraîche, jamais avec de la glace. Ni beurre ni farine, et ne percez pas les cloques. Grande surface, visage ou petit enfant : 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -2397,3 +2403,15 @@
 = Votre sang porte une marque que possèdent environ 85 pour cent des gens en Europe. C'est important pour les transfusions et quand une femme rhésus négatif est enceinte, le médecin le teste.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor
+
+4206 Comment enlever une écharde ?
+~ écharde dans le doigt | j'ai une écharde | retirer une écharde
+= Lavez l'endroit et désinfectez une pince à épiler. Tirez ensuite l'écharde dans le sens où elle est entrée. Si elle est profonde, en verre, ou si l'endroit devient rouge avec du pus, consultez un médecin.
+> -
+# AOK | https://www.aok.de/pk/magazin/koerper-psyche/haut-und-allergie/splitter-entfernen-mit-diesen-tricks-gelingt-es/
+
+4207 Pourquoi ronfle-t-on ?
+~ pourquoi je ronfle | d'où vient le ronflement | pourquoi mon mari ronfle
+= Pendant le sommeil, les muscles de la gorge se relâchent. En respirant, le voile du palais vibre, et c'est ce qu'on entend. Sur le dos, c'est souvent plus fort.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen

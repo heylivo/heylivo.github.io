@@ -125,7 +125,7 @@
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
 
 170 Ekmek nasıl saklanır?
-~ ekmek bayatlamasın | ekmek buzdolabına konur mu | ekmeği nerede saklamalı
+~ ekmek bayatlamasın | ekmek buzdolabına konur mu | ekmeği nerede saklamalı | ekmek ne kadar taze kalır | ekmek kaç gün dayanır
 = Oda sıcaklığında ekmek kutusunda ya da kâğıt torbada. Buzdolabında daha çabuk bayatlar.
 > Ekmek al | d7
 # Tipp
@@ -263,7 +263,7 @@
 # Tipp
 
 353 Hamur işinde tereyağı yerine ne kullanılır?
-~ tereyağı yok kek | tereyağı yerine sıvı yağ | tereyağı yerine margarin
+~ tereyağı yok kek | tereyağı yerine sıvı yağ | tereyağı yerine margarin | kekte tereyağı yerine ne kullanabilirim | tereyağı yerine ne kullanılır
 = Aynı miktarda margarin ya da sıvı yağ; 100 gram tereyağı yerine yalnızca yaklaşık 80 gram sıvı yağ. Kek için iyi olur.
 > Tereyağı al | i1
 # Tipp
@@ -515,7 +515,7 @@
 # Tipp
 
 459 Ağlamadan soğan nasıl doğranır?
-~ soğan gözümü yakıyor | soğan doğramak | soğan keserken gözyaşı
+~ soğan gözümü yakıyor | soğan doğramak | soğan keserken gözyaşı | soğan doğrarken neden ağlıyorum | soğan neden ağlatır
 = Çok keskin bıçak kullan ve soğanı önce biraz buzdolabına koy. Kökünü sona bırak ve ağzından nefes al.
 > Bıçakları bile | m2
 # Tipp

@@ -4,6 +4,12 @@
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
+62 Banka kartımı kaybettim, ne yapmalıyım?
+~ banka kartımı kaybettim | kartım çalındı | kartımı bloke etmek | kredi kartımı kaybettim | kart iptali
+= Hemen banka uygulamasından bloke et ya da bankanı ara. Almanya'da gece gündüz 116 116 da var. Çalındıysa polise de bildir.
+> -
+# Sparkasse | https://www.sparkasse.de/service/karte-sperren.html | DE
+
 63 Günde ne kadar su içilmeli?
 ~ kaç litre su içmeli | su içmek | günlük su ihtiyacı | kaç bardak su
 = Sağlıklı bir yetişkin günde yaklaşık 1,5 litre. Sıcakta ve sporda daha çok gerekir.
@@ -11,7 +17,7 @@
 # AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
 
 64 Yetişkin kaç saat uyumalı?
-~ kaç saat uyku yeter | az uyuyorum | günde kaç saat uyku
+~ kaç saat uyku yeter | az uyuyorum | günde kaç saat uyku | insan kaç saat uyumalı | kaç saat uyumalıyım | günde kaç saat uyku gerekir
 = Çoğunun 7-9 saate ihtiyacı var.
 > Daha erken yat | d1
 # AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
@@ -77,7 +83,7 @@
 # AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
 
 212 Soğuk algınlığı ne kadar sürer?
-~ nezle oldum | burnum akıyor | nezle kaç günde geçer | üşüttüm
+~ nezle oldum | burnum akıyor | nezle kaç günde geçer | üşüttüm | nezleye ne iyi gelir | nezle
 = Genelde bir iki hafta. Yüksek ateş, nefes darlığı ya da kötüleşme olursa doktora git.
 > Geçmezse doktoru ara | i7
 # gesund.bund.de | https://gesund.bund.de/erkaeltung
@@ -185,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Uykuya dalmaya ne yardım eder?
-~ uyuyamıyorum | uykusuzluk | gece uyku tutmuyor | uykum kaçtı | Geceleri uyuyamıyorum
+~ uyuyamıyorum | uykusuzluk | gece uyku tutmuyor | uykum kaçtı | Geceleri uyuyamıyorum | nasıl daha kolay uykuya dalarım | nasıl daha çabuk uyurum
 = Hep aynı saatte yat, akşam hafif ye ve geç saatte kahve, alkol ve ekrandan kaçın. Haftalarca sürerse doktorunla konuş.
 > Uyku saati | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -263,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Arı sokarsa ne yapmalıyım?
-~ beni arı soktu | eşek arısı soktu | yaban arısı | arı sokması şişti | Beni eşek arısı soktu
+~ beni arı soktu | eşek arısı soktu | yaban arısı | arı sokması şişti | Beni eşek arısı soktu | sivrisinek ısırığına ne iyi gelir | sivrisinek ısırığı
 = Genelde soğutmak yeter ve şişlik iner. Nefes darlığı, baş dönmesi, yüz şişmesi ya da ağız içinde sokma varsa hemen 112'yi ara.
 > Sokulan yere bak | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -1157,7 +1163,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 Yanıkta ne yapılır?
-~ elimi yaktım | cilde kaynar su döküldü | yanık ilk yardım | Tavada elimi yaktım
+~ elimi yaktım | cilde kaynar su döküldü | yanık ilk yardım | Tavada elimi yaktım | parmağımı yaktım ne yapmalıyım | parmağımı yaktım
 = Hemen en az 20 dakika serin suyla soğut, asla buzla değil. Tereyağı ve un sürme, kabarcıkları patlatma. Geniş alanda, yüzde ya da küçük çocukta 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -2397,3 +2403,15 @@
 = Kanın belli bir işaret taşır, Avrupa'da insanların yaklaşık yüzde 85'inde vardır. Kan naklinde ve Rh negatif bir kadın hamileyse önemlidir, doktor test eder.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor
+
+4206 Kıymık nasıl çıkarılır?
+~ parmağıma kıymık battı | kıymık battı | kıymık çıkarmak
+= Yeri yıka ve bir cımbızı dezenfekte et. Sonra kıymığı girdiği yönde çek. Derindeyse, camdansa ya da yer kızarıp irin toplarsa doktora git.
+> -
+# AOK | https://www.aok.de/pk/magazin/koerper-psyche/haut-und-allergie/splitter-entfernen-mit-diesen-tricks-gelingt-es/
+
+4207 İnsanlar neden horlar?
+~ neden horluyorum | horlama neden olur | kocam neden horluyor
+= Uykuda boğazdaki kaslar gevşer. Nefes alırken yumuşak damak titrer, duyulan ses budur. Sırtüstü yatınca çoğu zaman daha yüksek olur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen

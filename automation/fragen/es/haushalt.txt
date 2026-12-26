@@ -209,7 +209,7 @@
 # Tipp
 
 383 ¿Cómo se lava la lana?
-~ lavar un jersey de lana | jersey en la lavadora
+~ lavar un jersey de lana | jersey en la lavadora | cómo lavo la lana
 = En frío o hasta 30 grados en el programa de lana con detergente para lana. Después no la cuelgues, sécala tumbada.
 > Lavar el jersey | i7
 # Tipp
@@ -239,7 +239,7 @@
 # Tipp
 
 388 ¿Cómo quito la cal de la mampara?
-~ mampara de ducha con manchas | cristal de la ducha blanco
+~ mampara de ducha con manchas | cristal de la ducha blanco | qué ayuda contra la cal en la ducha | cal en la ducha | cómo quito la cal del baño
 = Rocíala con ácido cítrico diluido, espera un poco y aclara. Pasa una rasqueta después de ducharte y durará más tiempo clara.
 > Limpiar la mampara | d14
 # Tipp
@@ -281,7 +281,7 @@
 # Tipp
 
 395 ¿Qué ayuda contra las moscas de la fruta?
-~ mosquitas en la cocina | moscas pequeñas en la fruta | cocina llena de mosquitas
+~ mosquitas en la cocina | moscas pequeñas en la fruta | cocina llena de mosquitas | cómo me deshago de las moscas de la fruta | moscas de la fruta | mosquitas de la fruta
 = Pon un vaso con vinagre, algo de zumo y una gota de lavavajillas. Guarda la fruta madura y saca la basura orgánica.
 > Sacar la basura orgánica | d2
 # Tipp

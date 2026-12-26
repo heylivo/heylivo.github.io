@@ -267,7 +267,14 @@
   // "heylivo" gesprochen wie "Hey Livo" (26.12.2026), auch vor ".com" - nur nicht in der Mailadresse.
   // Deutsch: Steht der Name in Anführungszeichen, spricht die Stimme davor einen Laut zu viel ("ai-hey", gemessen 26.12.2026) - ohne sie nicht.
   // "Hey" klingt in dieser Stimme wie "Hii" (gemessen 26.12.2026) - "Häj" geschrieben klingt es wie "Hey".
-  function sayable(text) { text = String(text).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“"»](Hey Livo)[“”"«]/g, "$1").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
+  // "etwa 20 bis 30. Sie sind gar" las die Stimme als "dreißigsten" (Nutzer, 26.12.2026): Der Punkt nach einer Zahl am Satzende wird gesprochen
+  // zum Strichpunkt, ganz am Ende fällt er weg. "31. Juli", "18. Geburtstag", "24. Woche" bleiben Ordnungszahlen. Auch Polnisch und Türkisch.
+  var ORD = /^(jan|feb|märz|apr|mai|jun|jul|aug|sep|okt|nov|dez|jahr|jh|woche(?!n)|geburtstag|lebens|sinfonie|tag|monat|stunde|minute|klasse|stock|etage|platz|weltkrieg|ssw|schwangerschafts|hochzeits|mal(?!\p{L})|kapitel|bundes)/iu;
+  function numberDot(t) {
+    if (!/^(de|pl|tr)$/.test(LANG)) return t;
+    return t.replace(/(\d)\. (?=(\p{Lu}[\p{L}]*))/gu, function (m, n, w) { return LANG === "de" && ORD.test(w) ? m : n + "; "; }).replace(/(\d)\.\s*$/, "$1");
+  }
+  function sayable(text) { text = numberDot(String(text)).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“"»](Hey Livo)[“”"«]/g, "$1").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
   // read: "Vorlesen" - eigenes Tempo (READ_RATE), also eigene Ansage, auch im Gerät
   function cloudId(text, read) { return location.origin + "/livo-tts/" + LANG + (read ? "-read" : "") + "/" + encodeURIComponent(sayable(text)); }
   // Ansage holen - Promise auf das MP3 (Blob) oder null
@@ -552,7 +559,7 @@
     var W = WHEN[LANG] || WHEN.en, stop = {};
     W.stop.split(" ").forEach(function (w) { stop[plain(w)] = 1; });
     // Apostroph trennt: "d'identité" -> "identite", "Ocak'ta" -> "ocak"
-    var toks = s.split(/[^\p{L}\d]+/u).filter(function (w) { return w.length >= 3 && !stop[w]; });
+    var toks = s.split(/[^\p{L}\d]+/u).map(function (w) { return w === "id" ? "personalausweis" : w; }).filter(function (w) { return w.length >= 3 && !stop[w]; }); // "my ID"
     if (!toks.length) return null; // "Wann ist was?" - dann wie "Was steht an?"
     // "Wann läuft mein Dokument ab?": Sammelwort für mehrere Vorlagen (satz.js); "Auto" und "Arzt" nur, wenn sonst nichts passt
     var group = null;
@@ -616,7 +623,7 @@
   // "Wann ist ein Ölwechsel fällig?": lieber die Alltagsantwort als eine eigene Frist, die nicht dazu passt
   function whenKatalog(text, s) {
     var r = null;
-    try { r = askMode && window.livoKatalog && livoKatalog.wann ? livoKatalog.wann(text, whenFit(s)) : null; } catch (e) { r = null; }
+    try { r = askMode && !mineTurkish(text) && window.livoKatalog && livoKatalog.wann ? livoKatalog.wann(text, whenFit(s)) : null; } catch (e) { r = null; }
     if (r) kind = "katalog";
     return r;
   }
@@ -633,7 +640,10 @@
       return spokenTitleClean(it) + (LANG === "fr" ? " : " : ": ") + when + rel;
     });
     var body = parts.join(". ");
-    return body + (/[.!?]$/.test(body) ? "" : ".");
+    body += /[.!?]$/.test(body) ? "" : ".";
+    // Eine einzelne Frist: dazu ein kurzer Tipp, wenn es bald so weit ist (termin.js)
+    if (hits.length === 1) { window.livoHit = { it: hits[0], t: body }; if (askMode && window.livoTermin) { var tip = livoTermin.tip(hits[0]); if (tip) body += " " + tip; } }
+    return body;
   }
 
   var EL_MONTHS = ["Ιανουάριος", "Φεβρουάριος", "Μάρτιος", "Απρίλιος", "Μάιος", "Ιούνιος", "Ιούλιος", "Αύγουστος", "Σεπτέμβριος", "Οκτώβριος", "Νοέμβριος", "Δεκέμβριος"];
@@ -1058,10 +1068,12 @@
     if (back) back();
     kind = "own";
     var g = force ? window.livoGuessed : null, before = window.livoLast;
-    window.livoEntry = null; window.livoWrong = 0;
+    window.livoEntry = null; window.livoWrong = 0; window.livoHit = null;
     if (window.livoLern) livoLern.ask(text);
     if (window.livoKatalog && livoKatalog.now) livoKatalog.now(text);
     var r = answerBest(text, force, spoken);
+    // Für "Um wie viel Uhr?", "Was brauche ich dafür?" (termin.js): die Frist aus dieser Antwort merken, bei einem anderen Thema vergessen
+    if (force && r && kind !== "keep") { if (window.livoHit && r.indexOf(livoHit.t) === 0) window.livoItem = { it: livoHit.it, at: Date.now() }; else if (kind !== "item" && !/^help:/.test(kind)) window.livoItem = null; }
     if (window.livoWrong && kind === "talk" && window.livoLern) livoLern.wrong(); // "Das war falsch": livoLast ist noch die Antwort davor
     // "Meinst du: …?" - "Ja" (oder gleich so gefragt): die erste Frage gehört zu dieser Antwort (lernen.js)
     if (g && g.q && before && before.q && window.livoLern && window.livoEntry && livoEntry.q === g.q) livoLern.yes(before.q, livoEntry);
@@ -1082,15 +1094,21 @@
   // mit dem Ort von eben, als zwei Fragen, in einer anderen Sprache der App. Beim Probieren spricht und meldet Livo nichts.
   // now = answerNow: späte Antwort (Wetter fand keinen Ort), dann nur die Fristen und das Wissen
   function missed(r) { return !r || /^help:(miss|none|no)$/.test(kind) || !!window.livoGuess || String(r).indexOf((WHEN[LANG] || WHEN.en).none) === 0; }
+  // Türkisch zeigt "mein" nur an der Endung: "Kimliğim ne zaman bitiyor?" fragt nach der eigenen Frist
+  function mineTurkish(text) { return LANG === "tr" && /^\S+(im|um|iniz|unuz) (\S+ )?ne zaman (\S+ )?(bitiyor|doluyor|bitecek|dolacak|sona eriyor)( |$)/.test(simple(text)) && (whenHits(simple(text)) || []).length > 0; }
   function answerBest(text, force, spoken, noWay, now) {
     var run = function (q) { return now && q === text ? now(q, force) : answerAll(q, force, spoken, noWay && q === text); };
-    if (!force || !askMode || !window.livoVor || hush) return run(text);
+    if (!force || !askMode || !window.livoVor || hush || mineTurkish(text)) return run(text);
     text = livoVor.city(text);
     var ask0 = lastAsk, r, k, i, list, two = null, found = null, said, V = window.livoVor;
     function probe(q) { hush = { t: null }; window.livoHold = 1; kind = "own"; try { return run(q); } finally { said = hush.t; hush = null; window.livoHold = 0; } }
     function done(a, q) { if (said) speak(null, a); return a; }
     var R = window.livoRueck;
     try {
+      var mine = window.livoTermin && !noWay ? livoTermin.ask(text) : ""; // "Um wie viel Uhr?" nach "Wann muss ich zum Zahnarzt?"
+      if (mine) { ++askNo; kind = "item"; window.livoGuess = window.livoOffer = null; speak(null, mine); return mine; }
+      var cond = R && R.cond && !noWay ? R.cond(text) : ""; // "Und wenn sie groß sind?", "Und meine Katze?"
+      if (cond) { ++askNo; kind = "katalog"; window.livoGuess = null; speak(null, cond); return cond; }
       var again = R && !noWay ? R.more(text) : null; // "Erklär mir das genauer" (rueckfrage.js)
       if (again) { ++askNo; window.livoGuess = null; if (again.none) { kind = "keep"; window.livoOffer = null; } else kind = "katalog"; speak(null, again.t); return again.t; }
       // Klingt genau wie eine Frage im Katalog, ist nur anders geschrieben ("Commant …", klang.js)
@@ -1250,11 +1268,12 @@
     var make = null;
     try { make = force && window.livoAnlegen && !(window.livoKatalog && livoKatalog.said(text)) ? livoAnlegen(simple(text)) : null; } catch (e) { make = null; }
     if (make) { ++askNo; kind = "help:add"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, make); return make; }
-    var same = force ? katalog("exact", text) : null; // wörtlich eine Frage aus dem Katalog - vor Länderwissen ("Was bedeutet PS beim Auto?" ist nicht Pirmasens), Bedienung und Fristen
+    var mineTr = force && mineTurkish(text);
+    var same = force && !mineTr ? katalog("exact", text) : null; // wörtlich eine Frage aus dem Katalog - vor Länderwissen ("Was bedeutet PS beim Auto?" ist nicht Pirmasens), Bedienung und Fristen
     if (same) { ++askNo; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, same); return same; }
     // "Kann ich einen Termin rausnehmen?", "Push ausmachen", "Termin an meine Frau weiterleiten" (absicht.js)
     var want = null;
-    try { want = force && askMode && window.livoAbsicht && !(window.livoKatalog && livoKatalog.said(text)) ? livoAbsicht(simple(text)) : null; if (want && want.nr) want.t = katalog("nr", want.nr); } catch (e) { want = null; }
+    try { want = force && askMode && !mineTr && window.livoAbsicht && !(window.livoKatalog && livoKatalog.said(text)) ? livoAbsicht(simple(text)) : null; if (want && want.nr) want.t = katalog("nr", want.nr); } catch (e) { want = null; }
     if (want && want.t) { ++askNo; kind = want.nr ? "about" : "help:" + want.k; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, want.t); return want.t; }
     // Nachfrage zu einer Antwort aus dem Fragenkatalog: "Und bei Katzen?", "Und wie oft?"
     var country = force ? land(text) : null; // Länderwissen (laender.js): "Hauptstadt von Spanien", "Vorwahl Griechenland"
@@ -1315,9 +1334,9 @@
     // Wissensdatenbank (wissen.js) vor der Fristensuche - nur fast genaue Treffer zu allgemeinen Fragen:
     // "Wie lange ist ein Reisepass gültig?" (sonst nennt die Fristensuche den eigenen Reisepass)
     // Davor der Fragenkatalog (katalog.js): geprüfte Alltagsantworten mit "Erinnerung eintragen"
-    var daily = force ? katalog("sure", text) : null;
+    var daily = force && !mineTr ? katalog("sure", text) : null;
     // Bedeutungssuche (ml.js): dieselbe Frage mit anderen Wörtern, Modell und Wörter sind sich einig - auch vor den eigenen Fristen
-    if (!daily && force) daily = katalog("early", text);
+    if (!daily && force && !mineTr) daily = katalog("early", text);
     if (daily) { speak(null, daily); return daily; }
     sum = force ? rechnen(text, true) : null; // "Wie viele Zentimeter hat ein Yard?"
     if (sum) { speak(null, sum); return sum; }
@@ -1398,13 +1417,13 @@
   var GENERAL = { de: [/^(wie|wo|woher|womit|warum|wieso|weshalb|was|welche[rnms]?) (?!viele? |spat |warm |kalt |heiss ).*(^| )man( |$)|^(warum|wieso|weshalb) (ist|sind|hat|haben|gibt|wird|werden) /, /(^| )(mein\S*|termine?|fristen?|heute|morgen|woche|wochenende|livo|heylivo|app|ich|feiertage?)( |$)/, "Das weiß ich leider noch nicht."], en: [/^(how|where|with what|why|what|which) (?!many |much |late |old |is |are |s ).*(^| )(one|people|you)( |$)|^why (is|are|do|does|did|has|have|was|were) /, /(^| )(my|mine|appointments?|deadlines?|reminders?|today|tomorrow|week|weekend|livo|heylivo|app|i|we|holidays?|are you|do you|can you|did you|will you|have you|would you)( |$)/, "Unfortunately I don't know that yet."], el: [/^(γιατι|πωσ|που) (ειναι|εχει|εχουν|γινεται|γινονται|κανει|κανουν|λεμε|λενε|τρωμε) |^ποσ(α|οι|εσ|ουσ) (μετρα|κιλα|χιλιομετρα|εκατοστα|λιτρα|γραμμαρια|τονουσ|θερμιδεσ|λεπτα|δευτερολεπτα|χρονια|ποδια|δοντια|ανθρωποι|κατοικουσ|κατοικοι|χωρεσ|παικτεσ|γλωσσεσ) (?!.*(^| )εχω( |$))|^τι αξιζει /, /(^| )(μου|μασ|ραντεβου|προθεσμι\S*|υπενθυμισ\S*|σημερα|αυριο|εβδομαδα|σαββατοκυριακο|livo|heylivo|λιβο|εφαρμογη|εχω|αργι\S*|εισαι|κανεισ)( |$)/, "Δυστυχώς δεν το ξέρω ακόμα."], es: [/^(por que|como|donde) (es|son|esta|estan|hay|tiene|tienen|se) |^(se me ha|quiero (hacer|cocinar|preparar)|se ha (roto|estropeado|averiado)|me (he (quemado|cortado|caido|hecho|dado|torcido|roto)|duele|duelen|pica|pican|encuentro)|no me (va|funciona|carga|arranca)|no (funciona|arranca|enciende)) |^cuant(os|as) (metros|kilos|kilometros|centimetros|litros|gramos|toneladas|calorias|minutos|segundos|anos|patas|dientes|personas|habitantes|paises|jugadores|idiomas) (?!.*(^| )tengo( |$))/, /(^| )(mi|mis|nuestr\S*|citas?|plazos?|recordatorios?|hoy|manana|semana|livo|heylivo|app|tengo|festivos?|eres|puedes|estas)( |$)/, "Lo siento, eso todavía no lo sé."], fr: [/^(pourquoi|comment|ou) (est|sont|a|ont|y a-t-il|se|s'|le|la|les|on) ?|^((je me suis|je m'(etais|appelle)?) ?(brule|coupe|cogne|fait|tordu|casse)|j'ai (mal|vomi|la|de la fievre)|(je veux|je voudrais) (faire|cuisiner|preparer)|comment (se |me |m'|s')?[a-z]+(er|ir|re) |combien de temps (?!.*(^| |')(mon|ma|mes|avant|jusqu)[ ']?)|combien de temps avant \S+(er|ir|re) |combien d'? ?alcool |.*mot de passe|(que|quoi) (dire|offrir|repondre|cuisiner|mettre|porter) |idees? |(mon|ma|mes|notre) (bebe|chat|chatte|chien|chienne|fils|fille|enfants?|lapin|voisins?|plantes?) (pleure|fait|font|mange|boit|dort|a|ont|perd|perdent|refuse|crie|tousse|vomit|aboie|griffe|tire|se) (?!.*(rendez-vous|rdv|vaccin|ecole|anniversaire))|(mon|ma|mes) .*(est|sont) (casse|cassee|en panne|bouche|bouchee|tombe|tombee)|.*(ne marche|ne fonctionne|ne veut|ne demarre|ne s'allume|ne charge|ne mange|ne dort|ne boit|ne va|n'a|n'arrive)( plus| pas)|j'ai (oublie|perdu|casse) (mon|ma|mes|le|la|les) |(mon|ma|mes|on m').*(a|ont) (ete )?(vole|voles|volee|pirate|perdu|disparu)|.*me (gratte|demange|fait mal)|combien (de|d') ?(metres|kilos|kilometres|centimetres|litres|grammes|tonnes|calories|minutes|secondes|ans|pattes|dents|personnes|habitants|pays|joueurs|langues) (?!.*(^| )j'ai( |$)))/, /(^| )(rendez-vous|rdv|echeances?|rappels?|aujourd'hui|demain|semaine|livo|heylivo|app|appli|feries?|es-tu|peux-tu|etes-vous|pouvez-vous)( |$)/, "Désolé, je ne le sais pas encore."], it: [/^(perche|come|dove|dov) (e|sono|ha|hanno|si|il|lo|la|i|gli|le|c) ?|^(mi sono (bruciat|tagliat|fatt|stort|rott|scottat)\S*|ho (mal|male|la febbre|vomitato|perso|dimenticato|rotto|un dolore|una bolla)|(voglio|vorrei) (fare|cucinare|preparare)|(il mio|la mia|i miei|le mie|mio|mia) .*(e|sono) (rott[oaie]|guast[oaie]|bloccat[oaie]|cadut[oaie]|intasat[oaie]|otturat[oaie]|stat[oaie] rubat[oaie]|ammuffit[oaie])|.*non (funziona|funzionano|va|parte|si accende|carica|scarica|mangia|dorme|beve|si apre|si chiude|scalda|raffredda)( piu)?|(mio|mia|il mio|la mia|il nostro) (figlio|figlia|bambino|bambina|neonato|bebe|gatto|gatta|cane|coniglio|vicino|marito|moglie) (piange|fa|mangia|beve|dorme|ha|perde|rifiuta|grida|tossisce|vomita|abbaia|graffia|tira|si|russa) (?!.*(appuntamento|vaccin|scuola|compleanno))|.*mi (prude|brucia|fa male|fanno male)|.*password|che cosa (dire|regalare)|cosa (dico|regalo|cucino|metto|scrivo|indosso) |idee? |come (si |mi )?[a-z]+(o|are|ere|ire|arsi|are) |quanto tempo prima (?!.*(mio|mia))|quant[oaie] ?(metri|chili|chilometri|centimetri|litri|grammi|tonnellate|calorie|minuti|secondi|anni|zampe|denti|persone|abitanti|paesi|giocatori|lingue|cucchiai|cucchiaini|tazze) (?!.*(^| )(ho|mancano|restano)( |$)))/, /(^| )(appuntament[oi]|scadenz[ae]|promemoria|oggi|domani|settimana|livo|heylivo|app|festiv[oi]|puoi|sei)( |$)/, "Mi dispiace, questo non lo so ancora."], nl: [/^(waarom|hoe|waar) (is|zijn|heeft|hebben|wordt|worden|komt) |^(ik (heb (me |een |erge |veel |geen |zo n |mijn \S+ )?(verbrand|teek|ruimte|jeuk|diep|gesneden|gestoten|gebroken|verstuikt|koorts|jeuk|pijn|overgegeven|last|hoofdpijn|buikpijn|keelpijn|dorst|honger)|wil (?!.*(afspraak|herinner)).*(maken|koken|bakken)|ben (mijn|de|het) .*(kwijt|vergeten))|(mijn|de|het|onze) .*(is|zijn) (kapot|stuk|verstopt|(in|op) .*gevallen|gevallen|nat|vol|hard|traag|gehackt|gestolen|beschimmeld|kwijt)|.*doet het niet|er zit(ten)? |.*(slaan|slaat|valt) steeds |de baby |.*(werkt|werken|gaat|laadt|start|eet|slaapt|drinkt|opent|sluit) (niet|niet meer)|(mijn|onze) (baby|kat|poes|hond|konijn|zoon|dochter|kind|kinderen|buurman|buurvrouw|buren|man|vrouw|plant|planten) (huilt|doet|eet|drinkt|slaapt|heeft|hebben|verliest|weigert|schreeuwt|hoest|braakt|spuugt|blaft|krabt|trekt|snurkt|maakt|krijgt) (?!.*(afspraak|vaccin|prik|school|verjaardag|jarig))|.*(jeukt|brandt|doet (me )?(pijn|zeer))|.*wachtwoord|wat (zeg|geef|kook|trek|schrijf|doe|zal ik koken) |idee(en)? |hoe (?!laat|lang|oud|vaak|veel)\S+ (ik|je|men) |hoe lang van tevoren (?!.*mijn)|hoeveel (meter|kilo|kilometer|centimeter|liter|gram|ton|calorieen|minuten|seconden|jaar|poten|tanden|mensen|inwoners|landen|spelers|talen|eetlepels|theelepels|kopjes) (?!.*(^| )(heb ik|nog|tot)( |$)))/, /(^| )(afspra(ak|ken)|deadlines?|termijn(en)?|herinner\S*|vandaag|morgen|week|livo|heylivo|app|feestdag(en)?|kun je|kan je|ben je|bent u)( |$)/, "Sorry, dat weet ik nog niet."], pl: [/^(dlaczego|czemu|jak|skad) (jest|sa|ma|maja|powstaje|powstaja|sie) |^((oparzylem|oparzylam|skaleczylem|skaleczylam|uderzylem|uderzylam|skrecilem|skrecilam|zlamalem|zlamalam|zatrulem|zatrulam|zapomnialem|zapomnialam|zgubilem|zgubilam|nie moge|zlapalem|zlapalam|wylalem|wylalam|rozlalem|rozlalam|poplamilem|poplamilam|zaciolem|zacielam) |mam (?!.*(spotkanie|termin|wizyt|umow|przypomn)).*(goraczke|bol|biegunke|katar|kaszel|zgage|kleszcza|swedzenie|zakwasy|czkawke|dosc|malo miejsca|gosci|siniak|pryszcz|alergie|kaca|wszy|myszy|mrowki|plesn)|chce (?!.*(termin|przypomn|spotkanie)).*(zrobic|ugotowac|upiec|schudnac|oszczedzac)|(moj|moja|moje|nasz|nasza|nasze) (dziecko|pies|kot|syn|corka|sasiad|sasiadka|sasiedzi|maz|zona|krolik|kwiat|roslina|rosliny|niemowle) (?!.*(wizyt|szczepi|termin|urodzin|przypomn))|.*(nie (dziala|dzialaja|odpala|wlacza sie|laduje|laduje sie|je|spi|pije|otwiera sie|zamyka sie|grzeje|chlodzi)|zepsul\S*|zatkal\S*|zapchal\S*|zepsut\S*|zatkan\S*|zapchan\S*|splesnial\S*|smierdzi|wpadl\S*|przecieka|cieknie|swedzi|piecze|boli|bola|puchnie|spuchl\S*)( |$)|.*haslo|co (powiedziec|podarowac|ugotowac|ubrac|napisac|zrobic|robic|zalozyc|na obiad|na kolacje) ?|pomysl|jak (?!dlugo|czesto|pozno)(sie )?\S+c( |$)|ile (metrow|kilo|kilogramow|kilometrow|centymetrow|litrow|gramow|ton|kalorii|minut|sekund|nog|zebow|ludzi|osob|mieszkancow|krajow|graczy|jezykow|lyzek|lyzeczek|szklanek) (?!.*(^| )(mam|zostalo|do)( |$)))/, /(^| )(termin\S*|wizyt\S*|spotkani\S*|przypomni\S*|dzis|dzisiaj|jutro|tydzien|tygodni\S*|livo|heylivo|aplikacj\S*|czy mozesz|jestes|potrafisz)( |$)/, "Niestety tego jeszcze nie wiem."], pt: [/^(porque|por que|como|onde) (e|sao|esta|estao|fica|ficam|ha|tem|se) |^quant(os|as) (metros|quilos|quilometros|centimetros|litros|gramas|toneladas|calorias|minutos|segundos|anos|patas|dentes|pessoas|habitantes|paises|jogadores|linguas) (?!.*(^| )tenho( |$))/, /(^| )(meu|minha|meus|minhas|noss\S*|consultas?|prazos?|lembretes?|hoje|amanha|semana|livo|heylivo|app|tenho|feriados?|pode|voce)( |$)/, "Lamento, isso ainda não sei."], tr: [/^(neden|nicin|niye) |(^| )(nedir|ne demek|nasil (yapilir|olusur|calisir|hesaplanir|soylenir)|nerede (bulunur|yapilir))( |$)|(^| )kac (metre|kilo|kilometre|santimetre|litre|gram|ton|kalori|dakika|saniye|yil|ayak|bacak|bacagi|disi|dis|kisi|insan|ulke|oyuncu|dil)( |$)/, /(^| )(benim|bizim|randevu\S*|termin\S*|hatirlatma\S*|bugun|yarin|hafta\S*|livo|heylivo|uygulama|tatil\S*|\S{3,}(im|um|imiz|umuz))( |$)/, "Üzgünüm, bunu henüz bilmiyorum."] };
   // Fragen, die nie die eigenen Fristen meinen: "Lohnt sich …", "Was ist besser …", "Was passiert, wenn …", "Brauche ich für …"
   var WORLD = {
-    de: /^((lohnt|rechnet|rentiert) (es )?sich |was ist (besser|gesunder|grosser|kleiner|schneller|teurer|billiger|gunstiger|schwerer|leichter|alter|hoher|langer) |was passiert (mir )?(wenn|falls|mit) |(brauche?|benotige) ich (fur|in|im|auf|bei) )/,
-    en: /^(is it worth |is an? .* worth it$|what is (better|healthier|bigger|smaller|faster|cheaper|heavier|older|taller|longer) |what happens (if|when) |do i need .* (for|in|to) )/,
-    el: /^(αξιζει (να|ενα|μια|το|η) |τι ειναι (καλυτερο|πιο) |τι γινεται αν |τι συμβαινει αν )/,
-    es: /^((vale|merece) la pena |que es (mejor|mas) |que pasa si )/, fr: /^((est ce que )?ca vaut (la peine|le coup) |qu est ce qui est (mieux|plus) |que se passe t il si )/,
-    it: /^(vale la pena |conviene |cosa e (meglio|piu) |cosa succede se )/, nl: /^(is het de moeite waard |loont |wat is (beter|gezonder|groter|kleiner|sneller|goedkoper) |wat gebeurt er als )/,
-    pl: /^(czy (warto|oplaca sie) |co jest (lepsze|zdrowsze|wieksze|szybsze|tansze) |co sie stanie (jesli|gdy|jak) )/, pt: /^((vale|compensa) a pena |o que e (melhor|mais) |o que acontece se )/,
-    tr: /^(hangisi (daha )?|.* (deger mi|daha iyi mi)$)/
+    de: /^(?!.*(^| )(termin|appointment|deadline|ραντεβου|cita|rendez-vous|rendez vous|appuntamento|afspraak|wizyta|consulta|randevu)\S*( |$))\S+ \S+ .*(^| )(was (tun|jetzt|nun)|was (kann|soll|muss) ich (jetzt )?(tun|machen)|was mache ich)$|^((lohnt|rechnet|rentiert) (es )?sich |was ist (besser|gesunder|grosser|kleiner|schneller|teurer|billiger|gunstiger|schwerer|leichter|alter|hoher|langer) |was passiert (mir )?(wenn|falls|mit) |(brauche?|benotige) ich (fur|in|im|auf|bei) )/,
+    en: /^(?!.*(^| )(termin|appointment|deadline|ραντεβου|cita|rendez-vous|rendez vous|appuntamento|afspraak|wizyta|consulta|randevu)\S*( |$))\S+ \S+ .*(^| )(what (now|next)|what (should|can|do|must) i do)$|^(is it worth |is an? .* worth it$|what is (better|healthier|bigger|smaller|faster|cheaper|heavier|older|taller|longer) |what happens (if|when) |do i need .* (for|in|to) )/,
+    el: /^(?!.*(^| )(termin|appointment|deadline|ραντεβου|cita|rendez-vous|rendez vous|appuntamento|afspraak|wizyta|consulta|randevu)\S*( |$))\S+ \S+ .*(^| )(τι (να )?κανω|τι πρεπει να κανω)$|^(αξιζει (να|ενα|μια|το|η) |τι ειναι (καλυτερο|πιο) |τι γινεται αν |τι συμβαινει αν )/,
+    es: /^(?!.*(^| )(termin|appointment|deadline|ραντεβου|cita|rendez-vous|rendez vous|appuntamento|afspraak|wizyta|consulta|randevu)\S*( |$))\S+ \S+ .*(^| )que (hago|puedo hacer|hay que hacer)$|^((vale|merece) la pena |que es (mejor|mas) |que pasa si )/, fr: /^(?!.*(^| )(termin|appointment|deadline|ραντεβου|cita|rendez-vous|rendez vous|appuntamento|afspraak|wizyta|consulta|randevu)\S*( |$))\S+ \S+ .*(^| )que (faire|dois je faire|puis je faire)$|^((est ce que )?ca vaut (la peine|le coup) |qu est ce qui est (mieux|plus) |que se passe t il si )/,
+    it: /^(?!.*(^| )(termin|appointment|deadline|ραντεβου|cita|rendez-vous|rendez vous|appuntamento|afspraak|wizyta|consulta|randevu)\S*( |$))\S+ \S+ .*(^| )(che )?cosa (faccio|posso fare|devo fare|fare)$|^(vale la pena |conviene |cosa e (meglio|piu) |cosa succede se )/, nl: /^(?!.*(^| )(termin|appointment|deadline|ραντεβου|cita|rendez-vous|rendez vous|appuntamento|afspraak|wizyta|consulta|randevu)\S*( |$))\S+ \S+ .*(^| )wat (nu|moet ik doen|kan ik doen|te doen)$|^(is het de moeite waard |loont |wat is (beter|gezonder|groter|kleiner|sneller|goedkoper) |wat gebeurt er als )/,
+    pl: /^(?!.*(^| )(termin|appointment|deadline|ραντεβου|cita|rendez-vous|rendez vous|appuntamento|afspraak|wizyta|consulta|randevu)\S*( |$))\S+ \S+ .*(^| )co (robic|zrobic|mam zrobic|teraz)$|^(czy (warto|oplaca sie) |co jest (lepsze|zdrowsze|wieksze|szybsze|tansze) |co sie stanie (jesli|gdy|jak) )/, pt: /^(?!.*(^| )(termin|appointment|deadline|ραντεβου|cita|rendez-vous|rendez vous|appuntamento|afspraak|wizyta|consulta|randevu)\S*( |$))\S+ \S+ .*(^| )o que (faco|posso fazer|devo fazer|fazer)$|^((vale|compensa) a pena |o que e (melhor|mais) |o que acontece se )/,
+    tr: /^(?!.*(^| )(termin|appointment|deadline|ραντεβου|cita|rendez-vous|rendez vous|appuntamento|afspraak|wizyta|consulta|randevu)\S*( |$))\S+ \S+ .*(^| )ne (yapmaliyim|yapabilirim|yapayim|yapacagim)$|^(hangisi (daha )?|.* (deger mi|daha iyi mi)$)/
   };
   // Wissensfrage, zu der niemand etwas weiß ("Was ist schwerer …?"): "Das weiß ich leider noch nicht." statt "Das geht leider nicht."
   var KNOW = { de: /^(was ist|was sind|wie kommt|wie kommen|wie funktionier\S*|wie entsteh\S*|was bedeutet|wer|warum|wieso|weshalb|wie nennt|wie heisst|wie heissen|woraus|wofur|woher|unterschied) /, en: /^(what is|what are|what's|how does|how do|who|why|which|where does) /, el: /^(τι ειναι|τι σημαινει|ποιοσ|ποια|ποιο|γιατι|πωσ λειτουργει|απο που) /, es: /^(que es|que son|quien|por que|como funciona|cual es|cuales son|de donde) /, fr: /^(qu'est|qui|pourquoi|comment fonctionne|quel|quelle|quels|quelles|d'ou) ?/, it: /^(che cos|cos'e|cosa sono|chi|perche|come funziona|qual|quali|da dove) ?/, nl: /^(wat is|wat zijn|wie|waarom|hoe werkt|welke|welk|waar komt) /, pl: /^(co to|czym jest|kto|dlaczego|jak dziala|jaki|jaka|jakie|skad) /, pt: /^(o que e|o que sao|quem|porque|por que|como funciona|qual|quais|de onde) /, tr: /(^| )(nedir|kim|kimdir|neden|nicin|nasil calisir|hangi|hangisi)( |$)/ };
@@ -1835,7 +1854,7 @@
   // Werkzeuge für die Kalenderfragen (datefacts.js) - dieselben Sätze und Schreibweisen wie bei den Fristen
   window.livoKit = {
     plain: plain, simple: simple, fill: fill, say: say, cap: cap, colon: colon, listText: listText, dayText: dayText, spanText: spanText,
-    monthName: monthName, atText: atText, clock: clockText, askedMonth: askedMonth, whenHits: whenHits, whenAnswer: whenAnswer, birthdayAsked: birthdayAsked, birthdayNone: birthdayNone, title: spokenTitleClean, followUp: followUp,
+    monthName: monthName, atText: atText, clock: clockText, askedMonth: askedMonth, whenHits: whenHits, whenAnswer: whenAnswer, birthdayAsked: birthdayAsked, birthdayNone: birthdayNone, title: spokenTitleClean, spoken: whenSpoken, followUp: followUp,
     shownOf: shownOf, MAX: MAX, dayReply: dayReply, spanOf: spanOf, monday: monday, numberOf: numberOf,
     labels: function () { return lbl(); }, ranges: function () { return RANGE[LANG] || RANGE.en; },
     on: function () { return (MONTH[LANG] || MONTH.en).on; },

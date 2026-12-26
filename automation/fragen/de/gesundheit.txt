@@ -23,7 +23,7 @@
 # AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
 
 64 Wie viele Stunden Schlaf braucht ein Erwachsener?
-~ wie viel schlaf braucht man | wie viele stunden soll ich schlafen | schlafdauer erwachsene | wie lange schlafen ist gesund | wie viel schlaf ist gesund | reichen 6 stunden schlaf | wie viele stunden schlaf | schlafbedarf erwachsene
+~ wie viel schlaf braucht man | wie viele stunden soll ich schlafen | schlafdauer erwachsene | wie lange schlafen ist gesund | wie viel schlaf ist gesund | reichen 6 stunden schlaf | wie viele stunden schlaf | schlafbedarf erwachsene | wie viele stunden schlaf braucht man
 = Die meisten brauchen 7 bis 9 Stunden.
 > Früher ins Bett | d1
 # AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
@@ -107,7 +107,7 @@
 # AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
 
 212 Wie lange dauert eine Erkältung?
-~ erkältung dauer | wie lange erkältet | schnupfen wie lange | wann geht die erkältung weg | wie viele tage dauert ein schnupfen | erkältung wie viele tage | erkältung wird nicht besser | erkältung geht nicht weg | husten wie lange normal
+~ erkältung dauer | wie lange erkältet | schnupfen wie lange | wann geht die erkältung weg | wie viele tage dauert ein schnupfen | erkältung wie viele tage | erkältung wird nicht besser | erkältung geht nicht weg | husten wie lange normal | was hilft bei schnupfen | was hilft bei einer erkältung
 = Meist eine bis zwei Wochen. Hast du hohes Fieber, Atemnot oder wird es schlimmer, geh zum Arzt.
 > Arzt anrufen, wenn es nicht besser ist | i7
 # gesund.bund.de | https://gesund.bund.de/erkaeltung
@@ -311,7 +311,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Was tun bei einem Wespenstich?
-~ wespenstich | bienenstich insekt | von einer wespe gestochen | wespe hat mich gestochen | biene hat gestochen | insektenstich | mückenstich juckt | insektenstich geschwollen | was hilft bei einem wespenstich | wespenstich was tun | was hilft gegen wespenstich | bienenstich haut | biene hat mich gestochen | stich ist geschwollen | insektenstich kühlen
+~ wespenstich | bienenstich insekt | von einer wespe gestochen | wespe hat mich gestochen | biene hat gestochen | insektenstich | mückenstich juckt | insektenstich geschwollen | was hilft bei einem wespenstich | wespenstich was tun | was hilft gegen wespenstich | bienenstich haut | biene hat mich gestochen | stich ist geschwollen | insektenstich kühlen | was hilft gegen mückenstiche | mückenstiche
 = Meist reicht Kühlen, und die Schwellung geht zurück. Bei Atemnot, Schwindel, Schwellung im Gesicht oder einem Stich im Mund ruf sofort 112.
 > Stich kontrollieren | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -1331,7 +1331,7 @@
 # gesund.bund.de | https://gesund.bund.de/haushaltshilfe | DE
 
 2172 Was tun bei einer Verbrennung oder Verbrühung?
-~ hand verbrannt | heißes wasser über die hand | am ofen verbrannt | brandblase | finger an der herdplatte | Ich habe mich an der Pfanne verbrannt
+~ hand verbrannt | heißes wasser über die hand | am ofen verbrannt | brandblase | finger an der herdplatte | Ich habe mich an der Pfanne verbrannt | ich habe mir den finger verbrannt | finger verbrannt
 = Sofort mindestens 20 Minuten mit kühlem Wasser kühlen, nie mit Eis. Keine Butter und kein Mehl drauf, Blasen nicht öffnen. Bei großen Flächen, im Gesicht oder bei kleinen Kindern 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -2901,3 +2901,15 @@
 = Erst, wenn die Betäubung ganz weg ist, das kann ein paar Stunden dauern. Sonst beißt du dir leicht auf die Lippe oder verbrennst dich.
 > -
 # proDente | https://www.prodente.de/zaehne/behandlung/betaeuben.html
+
+4206 Wie entferne ich einen Splitter?
+~ wie bekomme ich einen splitter raus | splitter im finger | splitter entfernen | holzsplitter ziehen | ich habe einen splitter | spreißel im finger
+= Wasch die Stelle und desinfiziere eine Pinzette. Zieh den Splitter dann in der Richtung heraus, in der er steckt. Sitzt er tief, ist er aus Glas oder wird die Stelle rot und eitrig, geh zum Arzt.
+> -
+# AOK | https://www.aok.de/pk/magazin/koerper-psyche/haut-und-allergie/splitter-entfernen-mit-diesen-tricks-gelingt-es/
+
+4207 Warum schnarcht man?
+~ wie entsteht schnarchen | warum schnarche ich | warum schnarchen menschen | woher kommt schnarchen | warum schnarcht mein mann
+= Im Schlaf werden die Muskeln im Rachen schlaff. Beim Atmen flattern dann Gaumen und Zäpfchen, und das hört man. In Rückenlage ist es oft lauter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen

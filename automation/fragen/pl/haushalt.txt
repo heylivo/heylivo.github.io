@@ -23,7 +23,7 @@
 # EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
 
 54 Jak prawidłowo wietrzyć?
-~ wietrzenie mieszkania | ile minut wietrzyć zimą | uchylone okno czy otwarte
+~ wietrzenie mieszkania | ile minut wietrzyć zimą | uchylone okno czy otwarte | jak często wietrzyć mieszkanie | jak często wietrzyć
 = Kilka razy dziennie otwieraj okna na oścież, zamiast je uchylać. Zimą wystarczy około 5 minut.
 > Wietrzyć | d1
 # Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
@@ -239,7 +239,7 @@
 # Tipp
 
 388 Jak usunąć kamień z kabiny prysznicowej?
-~ osad na szybie prysznica | zacieki na kabinie | brudna kabina prysznicowa
+~ osad na szybie prysznica | zacieki na kabinie | brudna kabina prysznicowa | co pomaga na kamień pod prysznicem | kamień pod prysznicem | jak usunąć kamień w łazience
 = Spryskaj ją rozcieńczonym kwaskiem cytrynowym, chwilę odczekaj i spłucz. Po prysznicu ściągaj wodę, wtedy dłużej zostanie czysta.
 > Umyć kabinę prysznicową | d14
 # Tipp

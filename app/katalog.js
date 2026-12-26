@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 117; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 118; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -589,12 +589,14 @@
 
   // Nachfrage zur letzten Antwort: "Darf mein Hund Zwiebeln essen?" - "Und Trauben?" / "Und bei Katzen?" / "Und wie oft?"
   // Das neue Wort ersetzt der Reihe nach jedes Wort der letzten Frage; genommen wird nur ein sicherer Treffer mit dem neuen Wort.
+  // Ein Tier ersetzt nur ein Tier: "Und meine Katze?" nach Hund + Schokolade fragt nie nach Hundefutter (Gift - muss stimmen)
+  function isPet(w) { return /^(hund|katze|kater|kaninchen|hamster|welpe|dogs?$|cats?$|pupp|kitten|rabbit|σκυλ|γατ|κουνελ|perr|gat[oa]|gatt|conej|chien|chat(s|te|ton)?$|lapin|can[ei]$|conigli|hond|kat(ten)?$|poes|konijn|pies$|ps[aiyo]|kot(y|a|em|ow|ki)?$|krolik|cao$|caes$|cadel|coelh|kope[kg]|kedi|tavsan)/.test(w); }
   function next(text) {
     var l = lang(), d = data[l], last = root.livoLast, s = simple(text), m = d && L[l].next.exec(s), tp = root.livoTopic, back;
     // Dazwischen etwas nicht verstanden: Das Thema davor gilt weiter (rueckfrage.js)
     if (m && last && /^help:(miss|no)$/.test(last.kind) && tp && tp.entry && tp.entry.k === "k" && tp.entry.l === l && (back = byNr(tp.entry.i))) { last = tp; told = back.r; }
     if (!m || !told || !last || !/^(katalog|about)$/.test(last.kind) || Date.now() - last.at > 600000) return null;
-    var rest = s.slice(m[0].length).trim(), fresh = words(rest, l), T = typesOf(rest, l), best = null;
+    var rest = s.slice(m[0].length).trim(), fresh = words(rest, l), T = typesOf(rest, l), best = null, most = 0;
     if (!rest || rest.split(" ").length > 6 || (!m[0] && (!T || fresh.length))) return null;
     if (!fresh.length && !T) return null;
     var stems = queryWords(rest, l, d), group = told.g === "heylivo" ? "heylivo" : "", keep = words(told.f[0], l).map(function (x) { return stem(x, l); });
@@ -609,14 +611,17 @@
       if (T) { // neue Frageart: "Und wie lange im Gefrierfach?"
         tries.push(rest + " " + old.join(" "));
         if (fresh.length) old.forEach(function (w) { tries.push(rest + " " + old.filter(function (x) { return x !== w; }).join(" ")); });
-      } else old.forEach(function (w) { tries.push(full.replace(" " + w + " ", " " + rest + " ").trim()); });
+      } else (fresh.some(isPet) && old.some(isPet) ? old.filter(isPet) : old).forEach(function (w) { tries.push(full.replace(" " + w + " ", " " + rest + " ").trim()); });
       if (!T) tries.push(full.trim() + " " + rest);
       tries.forEach(function (q) {
         var h = hit(q, { min: SURE, group: group });
-        if (!h || (T && h.e === told) || (best && best.s >= h.s)) return;
+        if (!h || (T && h.e === told)) return;
         var e = d.list.filter(function (y) { return y.r === h.e; })[0];
         if (stems.every(function (x) { return e.all[x] === 1; }) && (group || share(e) > 0.34) && // das Thema bleibt: "Zahnarzt" -> "Und mit Kindern?"
-          (!T || Object.keys(T).some(function (k) { return e.types[k]; }))) best = h;
+          (!T || Object.keys(T).some(function (k) { return e.types[k]; }))) {
+          var head = words(h.e.f[0], l).map(function (x) { return stem(x, l); }), sum = share(e) + Math.min(h.s, 1) + (stems.every(function (x) { return head.some(function (y) { return y.indexOf(x) === 0 || x.indexOf(y) === 0; }); }) ? 0.5 : 0); // "Und meine Katze?" nach Hund + Schokolade: Schokolade muss bleiben, nicht "Katze + Hundefutter"
+          if (!best || sum > most) { best = h; most = sum; }
+        }
       });
     });
     return best && best.e;

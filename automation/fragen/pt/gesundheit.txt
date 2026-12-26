@@ -4,6 +4,12 @@
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
+62 O que faço se perdi o cartão do banco?
+~ perdi o cartão do banco | roubaram-me o cartão | bloquear o cartão | perdi o cartão de crédito | cancelar cartão
+= Bloqueie-o logo na app do banco ou ligando para o seu banco. Na Alemanha há também o 116 116, dia e noite. Se foi roubado, avise também a polícia.
+> -
+# Sparkasse | https://www.sparkasse.de/service/karte-sperren.html | DE
+
 63 Quanta água se bebe por dia?
 ~ quantos litros de água | beber água suficiente | bebo muito pouca água
 = Um adulto saudável, cerca de 1,5 litros por dia. Com calor e desporto precisa de mais.
@@ -11,7 +17,7 @@
 # AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
 
 64 Quantas horas dorme um adulto?
-~ horas de sono | quanto se deve dormir | dormir seis horas é pouco
+~ horas de sono | quanto se deve dormir | dormir seis horas é pouco | quantas horas de sono são precisas | quantas horas devo dormir
 = A maioria precisa de 7 a 9 horas.
 > Deitar-se mais cedo | d1
 # AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
@@ -77,7 +83,7 @@
 # AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
 
 212 Quanto dura uma constipação?
-~ resfriado | estou constipada | constipado quantos dias | ranho e tosse
+~ resfriado | estou constipada | constipado quantos dias | ranho e tosse | o que ajuda contra a constipação | constipação
 = Quase sempre uma a duas semanas. Com febre alta, falta de ar ou se piorar, vá ao médico.
 > Ligar ao médico se não melhorar | i7
 # gesund.bund.de | https://gesund.bund.de/erkaeltung
@@ -185,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 O que ajuda a adormecer?
-~ não consigo dormir | insónia | dou voltas na cama | custa-me pegar no sono | como durmo melhor | dormir melhor | durmo mal | Não consigo dormir à noite
+~ não consigo dormir | insónia | dou voltas na cama | custa-me pegar no sono | como durmo melhor | dormir melhor | durmo mal | Não consigo dormir à noite | como posso adormecer mais facilmente | como adormeço mais depressa
 = Deite-se sempre à mesma hora, jante leve e evite café, álcool e ecrãs tarde. Se durar semanas, fale com o seu médico.
 > Hora de dormir | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -215,7 +221,7 @@
 # gesund.bund.de | https://gesund.bund.de/schlaganfall
 
 722 O que faço se alguém está inconsciente?
-~ desmaiou | não respira | pessoa no chão não reage | reanimação | uma pessoa não reage
+~ desmaiou | não respira | pessoa no chão não reage | reanimação | uma pessoa não reage | o que faço se alguém desmaiar | alguém desmaiou
 = Ligue para o 112 e veja se respira. Se respira, ponha-o de lado em posição de segurança. Se não respira, de costas, e comece logo com a massagem cardíaca.
 > Curso de primeiros socorros | i7
 # gesund.bund.de | https://gesund.bund.de/erste-hilfe
@@ -263,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 O que faço com uma picada de vespa?
-~ picou-me uma abelha | picada inchada | vespa na boca | Fui picado por uma vespa
+~ picou-me uma abelha | picada inchada | vespa na boca | Fui picado por uma vespa | o que ajuda contra picadas de mosquito | picada de mosquito
 = Quase sempre basta arrefecer e o inchaço baixa. Com falta de ar, tonturas, cara inchada ou uma picada na boca, ligue logo para o 112.
 > Ver a picada | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -1157,7 +1163,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 O que fazer numa queimadura?
-~ queimei a mão | água a ferver na pele | queimadura primeiros socorros | Queimei-me na frigideira
+~ queimei a mão | água a ferver na pele | queimadura primeiros socorros | Queimei-me na frigideira | queimei o dedo o que faço | queimei o dedo | queimei-me
 = Arrefeça logo com água fresca pelo menos 20 minutos, nunca com gelo. Nem manteiga nem farinha, e não abra as bolhas. Se for grande, na cara ou em crianças pequenas, 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -2397,3 +2403,15 @@
 = O seu sangue tem uma marca que na Europa têm cerca de 85 por cento das pessoas. É importante nas transfusões e quando uma mulher Rh negativa está grávida; o médico testa.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor
+
+4206 Como tiro uma farpa?
+~ farpa no dedo | tenho uma farpa | tirar uma lasca do dedo
+= Lave o local e desinfete uma pinça. Depois puxe a farpa na direção em que entrou. Se estiver funda, for de vidro ou o local ficar vermelho e com pus, vá ao médico.
+> -
+# AOK | https://www.aok.de/pk/magazin/koerper-psyche/haut-und-allergie/splitter-entfernen-mit-diesen-tricks-gelingt-es/
+
+4207 Porque é que as pessoas ressonam?
+~ porque é que eu ressono | de onde vem o ressonar | porque é que o meu marido ressona
+= Durante o sono os músculos da garganta relaxam. Ao respirar, o palato mole vibra, e é isso que se ouve. De costas costuma ser mais alto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen

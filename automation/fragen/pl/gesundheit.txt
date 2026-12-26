@@ -4,6 +4,12 @@
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
+62 Co robić, gdy zgubię kartę bankową?
+~ zgubiłem kartę bankową | zgubiłam kartę | ukradli mi kartę | zablokować kartę | zastrzec kartę
+= Zablokuj ją od razu w aplikacji banku albo zadzwoń do banku. W Niemczech działa też całą dobę numer 116 116. Jeśli ktoś ją ukradł, zgłoś to także policji.
+> -
+# Sparkasse | https://www.sparkasse.de/service/karte-sperren.html | DE
+
 63 Ile pić dziennie?
 ~ ile wody dziennie | za mało piję | ile litrów wody pić
 = Zdrowy dorosły około 1,5 litra dziennie. W upał i przy sporcie więcej.
@@ -11,7 +17,7 @@
 # AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
 
 64 Ile godzin snu potrzebuje dorosły?
-~ ile powinno się spać | za mało śpię | zdrowa długość snu
+~ ile powinno się spać | za mało śpię | zdrowa długość snu | ile godzin snu potrzebuje człowiek
 = Większość potrzebuje 7 do 9 godzin.
 > Wcześniej do łóżka | d1
 # AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
@@ -77,7 +83,7 @@
 # AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
 
 212 Ile trwa przeziębienie?
-~ jestem przeziębiony | jestem przeziębiona | katar jak długo | mam katar | mam katar i kaszel | boli mnie gardło i mam katar | złapało mnie przeziębienie | kiedy minie katar | co na przeziębienie | jak wyleczyć przeziębienie
+~ jestem przeziębiony | jestem przeziębiona | katar jak długo | mam katar | mam katar i kaszel | boli mnie gardło i mam katar | złapało mnie przeziębienie | kiedy minie katar | co na przeziębienie | jak wyleczyć przeziębienie | co pomaga na katar
 = Zwykle od tygodnia do dwóch. Przy wysokiej gorączce, duszności lub pogorszeniu idź do lekarza.
 > Zadzwonić do lekarza, jeśli nie jest lepiej | i7
 # gesund.bund.de | https://gesund.bund.de/erkaeltung
@@ -185,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Co pomaga zasnąć?
-~ nie mogę spać | nie mogę zasnąć | bezsenność | budzę się w nocy | źle śpię | nie mogę spać w nocy | źle śpię od kilku dni | leżę i nie mogę zasnąć
+~ nie mogę spać | nie mogę zasnąć | bezsenność | budzę się w nocy | źle śpię | nie mogę spać w nocy | źle śpię od kilku dni | leżę i nie mogę zasnąć | jak łatwiej zasnąć | jak szybciej zasnąć
 = Kładź się zawsze o tej samej porze, wieczorem jedz lekko i unikaj kawy, alkoholu i późnego światła ekranu. Jeśli trwa to tygodniami, porozmawiaj z lekarzem.
 > Pora spać | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -215,7 +221,7 @@
 # gesund.bund.de | https://gesund.bund.de/schlaganfall
 
 722 Co robić, gdy ktoś jest nieprzytomny?
-~ ktoś zemdlał | osoba nieprzytomna | reanimacja | pozycja bezpieczna
+~ ktoś zemdlał | osoba nieprzytomna | reanimacja | pozycja bezpieczna | co robić gdy ktoś zemdleje | omdlenie co robić
 = Zadzwoń pod 112 i sprawdź oddech. Jeśli oddycha, ułóż w pozycji bocznej ustalonej. Jeśli nie oddycha, połóż na plecach i od razu zacznij uciskać klatkę piersiową.
 > Zapisać się na kurs pierwszej pomocy | i7
 # gesund.bund.de | https://gesund.bund.de/erste-hilfe
@@ -263,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Co robić przy użądleniu osy?
-~ użądliła mnie osa | pszczoła mnie użądliła | osa ugryzła dziecko | spuchło po osie | pszczoła mnie ugryzła | ugryzła mnie osa | osa mnie użądliła
+~ użądliła mnie osa | pszczoła mnie użądliła | osa ugryzła dziecko | spuchło po osie | pszczoła mnie ugryzła | ugryzła mnie osa | osa mnie użądliła | co pomaga na ukąszenia komarów | ukąszenie komara
 = Zwykle wystarczy chłodzić i opuchlizna schodzi. Przy duszności, zawrotach głowy, opuchniętej twarzy lub użądleniu w usta od razu dzwoń pod 112.
 > Sprawdzić miejsce użądlenia | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -1157,7 +1163,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 Co robić przy oparzeniu?
-~ oparzyłem rękę | wrzątek na skórze | oparzenie pierwsza pomoc | Oparzyłem się o patelnię
+~ oparzyłem rękę | wrzątek na skórze | oparzenie pierwsza pomoc | Oparzyłem się o patelnię | oparzyłem sobie palec co robić | oparzyłem sobie palec | oparzyłem się | oparzyłam się
 = Od razu chłodź chłodną wodą co najmniej 20 minut, nigdy lodem. Bez masła i mąki, nie przebijaj pęcherzy. Przy dużej powierzchni, na twarzy lub u małych dzieci 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -2397,3 +2403,15 @@
 = Twoja krew ma pewną cechę, którą w Europie ma około 85 procent ludzi. Ważne jest to przy transfuzji i gdy kobieta z Rh minus jest w ciąży, wtedy lekarz to bada.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor
+
+4206 Jak wyjąć drzazgę?
+~ drzazga w palcu | mam drzazgę | usunąć drzazgę
+= Umyj miejsce i zdezynfekuj pęsetę. Potem wyciągnij drzazgę w tym kierunku, w którym weszła. Jeśli tkwi głęboko, jest ze szkła albo miejsce czerwienieje i ropieje, idź do lekarza.
+> -
+# AOK | https://www.aok.de/pk/magazin/koerper-psyche/haut-und-allergie/splitter-entfernen-mit-diesen-tricks-gelingt-es/
+
+4207 Dlaczego ludzie chrapią?
+~ dlaczego chrapię | skąd się bierze chrapanie | dlaczego mój mąż chrapie
+= We śnie wiotczeją mięśnie gardła. Przy oddychaniu drga podniebienie miękkie i to właśnie słychać. Na plecach bywa głośniej.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen

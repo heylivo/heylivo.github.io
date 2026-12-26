@@ -223,6 +223,8 @@
 
   // "Kannst du Termine speichern?" - heylivo kann es, also Ja und der Weg, nicht "Das kann ich hier leider nicht für dich machen"
   var YES = { de: "Ja!", en: "Yes!", el: "Ναι!", es: "¡Sí!", fr: "Oui !", it: "Sì!", nl: "Ja!", pl: "Tak!", pt: "Sim!", tr: "Evet!" };
+  // "Wie lerne ich eine Sprache schneller?" meint nicht die Sprache der App
+  var LEARN = /(^|\s)(lern|learn|μαθ|aprend|appren|impar|leer|leren|nauczy|uczy|ogren)/;
   window.livoHelp = function (text, s) {
     var m = use(), h = H[LANG];
     if (!m) return null;
@@ -239,7 +241,7 @@
       if (/^(change|add|done|rem)$/.test(key) && typeof canEdit === "function" && !canEdit()) parts.push(h.T.plus);
       return { k: key, t: parts.filter(Boolean).join(" "), cmd: !!cmd, hits: hits || [] };
     }
-    if (m.lang.test(q) && (asks || n < 5 || m.change.test(q)) && !mine(q).length) return out("lang");
+    if (m.lang.test(q) && !LEARN.test(q) && (asks || n < 5 || m.change.test(q)) && !mine(q).length) return out("lang");
     if (m.remwhen.test(q) && !m.del.test(q) && !m.change.test(q)) return out("rem");
     if (m.rem.test(q) && m.remv.test(q) && (asks || m.why.test(q)) && !m.del.test(q) && !/^(erinner\S* mich|remind me|(?:υπεν)?θυμισε μου|recuerdame|rappel\S*-moi|ricordami|herinner me|przypomnij mi|lembr\S*-me|bana )/.test(q)) return out("rem");
     if (K.when().q.test(s)) return null; // "Wann muss ich das Öl wechseln?" - die eigene Frist

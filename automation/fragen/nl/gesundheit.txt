@@ -4,6 +4,12 @@
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
+62 Wat doe ik als ik mijn bankpas kwijt ben?
+~ ik ben mijn bankpas kwijt | mijn bankpas is gestolen | bankpas blokkeren | creditcard kwijt | pas blokkeren
+= Blokkeer hem meteen in de bankapp of bel je bank. In Duitsland kun je ook dag en nacht 116 116 bellen. Is hij gestolen, meld het dan ook bij de politie.
+> -
+# Sparkasse | https://www.sparkasse.de/service/karte-sperren.html | DE
+
 63 Hoeveel moet je per dag drinken?
 ~ genoeg water drinken | liter water per dag | ik drink te weinig
 = Gezonde volwassenen ongeveer 1,5 liter per dag. Bij hitte en sport heb je meer nodig.
@@ -11,7 +17,7 @@
 # AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
 
 64 Hoeveel uur slaap heeft een volwassene nodig?
-~ genoeg slaap | hoe lang moet ik slapen | zijn zes uur slaap genoeg
+~ genoeg slaap | hoe lang moet ik slapen | zijn zes uur slaap genoeg | hoeveel uur slaap heb je nodig | hoeveel moet ik slapen
 = De meesten hebben 7 tot 9 uur nodig.
 > Eerder naar bed | d1
 # AOK | https://www.aok.de/pk/magazin/wohlbefinden/schlaf/wie-viel-schlaf-braucht-man-schlafbedarf-einfach-erklaert/
@@ -77,7 +83,7 @@
 # AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
 
 212 Hoe lang duurt een verkoudheid?
-~ verkouden hoe lang | snotneus | ik ben verkouden
+~ verkouden hoe lang | snotneus | ik ben verkouden | wat helpt bij een verkoudheid
 = Meestal één tot twee weken. Heb je hoge koorts, ademnood of wordt het erger, ga dan naar de arts.
 > Arts bellen als het niet beter is | i7
 # gesund.bund.de | https://gesund.bund.de/erkaeltung
@@ -185,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Wat helpt bij het inslapen?
-~ ik kan niet slapen | slapeloosheid | slecht slapen | ik lig wakker | ik kan 's nachts niet slapen | ik slaap al dagen slecht | ik kom niet in slaap
+~ ik kan niet slapen | slapeloosheid | slecht slapen | ik lig wakker | ik kan 's nachts niet slapen | ik slaap al dagen slecht | ik kom niet in slaap | hoe kan ik makkelijker in slaap vallen | hoe val ik sneller in slaap
 = Ga altijd op dezelfde tijd naar bed, eet ’s avonds licht en vermijd koffie, alcohol en laat schermlicht. Duurt het weken, praat dan met je arts.
 > Bedtijd | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -215,7 +221,7 @@
 # gesund.bund.de | https://gesund.bund.de/schlaganfall
 
 722 Wat doe ik als iemand bewusteloos is?
-~ iemand is bewusteloos | flauwgevallen en reageert niet | reanimeren | stabiele zijligging
+~ iemand is bewusteloos | flauwgevallen en reageert niet | reanimeren | stabiele zijligging | wat moet ik doen als iemand flauwvalt | iemand is flauwgevallen
 = Bel 112 en controleer de ademhaling. Ademt de persoon, leg die dan in de stabiele zijligging. Ademt die niet, leg de persoon dan op de rug en begin meteen met hartmassage.
 > EHBO-cursus boeken | i7
 # gesund.bund.de | https://gesund.bund.de/erste-hilfe
@@ -263,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Wat doe ik bij een wespensteek?
-~ gestoken door een wesp | bijensteek | steek is dik
+~ gestoken door een wesp | bijensteek | steek is dik | wat helpt tegen muggenbulten | muggenbult | muggenbeet jeukt
 = Meestal is koelen genoeg en neemt de zwelling af. Bel meteen 112 bij ademnood, duizeligheid, een dik gezicht of een steek in de mond.
 > Steek controleren | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -1157,7 +1163,7 @@
 # gesund.bund.de | https://gesund.bund.de/gesunder-schlaf-im-alter
 
 2172 Wat doe ik bij een brandwond?
-~ hand verbrand | heet water op de huid | eerste hulp verbranding | Ik heb me verbrand aan de pan
+~ hand verbrand | heet water op de huid | eerste hulp verbranding | Ik heb me verbrand aan de pan | ik heb mijn vinger verbrand wat nu | ik heb mijn vinger verbrand | ik heb me verbrand
 = Meteen minstens 20 minuten koelen met koel water, nooit met ijs. Geen boter of meel en blaren niet openmaken. Bij grote plekken, het gezicht of kleine kinderen 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -2397,3 +2403,15 @@
 = Je bloed heeft een bepaald kenmerk, dat heeft in Europa ongeveer 85 procent. Het is belangrijk bij bloedtransfusies en als een resusnegatieve vrouw zwanger is, dat wordt getest.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor
+
+4206 Hoe haal ik een splinter eruit?
+~ splinter in mijn vinger | ik heb een splinter | splinter verwijderen
+= Was de plek en ontsmet een pincet. Trek de splinter er dan uit in de richting waarin hij erin ging. Zit hij diep, is hij van glas of wordt de plek rood met pus, ga dan naar de dokter.
+> -
+# AOK | https://www.aok.de/pk/magazin/koerper-psyche/haut-und-allergie/splitter-entfernen-mit-diesen-tricks-gelingt-es/
+
+4207 Waarom snurken mensen?
+~ waarom snurk ik | hoe ontstaat snurken | waarom snurkt mijn man
+= In je slaap verslappen de spieren in je keel. Bij het ademen trilt het zachte gehemelte, en dat hoor je. Op je rug is het vaak harder.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnarchen
