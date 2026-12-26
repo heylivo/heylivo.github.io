@@ -13,6 +13,9 @@
 //   (auch anonym) - wie send-reminders und translate.
 // - Grenzen, damit niemand das kostenlose Azure-Kontingent leert: 600 Zeichen je Ansage, je Nutzer 30 Ansagen
 //   und 6000 Zeichen pro Stunde (je Server-Instanz).
+// - Demo (heylivo.com/app/?demo=1, seit 26.12.2026): ohne Konto, dafür mit demo: true. Eigene, engere Grenzen: je Besucher
+//   (IP-Adresse, nur im Arbeitsspeicher) 15 Ansagen und 2500 Zeichen pro Stunde, alle Demos zusammen 12000 Zeichen pro Stunde
+//   (je Server-Instanz) - so bleibt das Kontingent für die Nutzer.
 // - Fehlt der Schlüssel oder antwortet Azure nicht, meldet die Funktion einen Fehler und die App spricht mit der
 //   Browser-Stimme - Livo verstummt nie.
 // @ts-nocheck
@@ -33,6 +36,7 @@ const RATE: Record<string, string> = { de: '+10%', el: '+10%' }, READ_RATE: Reco
 const VOICES = Object.fromEntries(Object.entries(LOCALE).map(([k, lang]) =>
   [k, { lang, voice: SERAPHINA, rate: RATE[k] ?? '0%', read: READ_RATE[k] ?? RATE[k] ?? '0%', multi: true }]));
 const MAX_LEN = 600, MAX_PER_HOUR = 30, MAX_CHARS_PER_HOUR = 6000;
+const DEMO_PER_HOUR = 15, DEMO_CHARS_PER_HOUR = 2500, DEMO_ALL_CHARS = 12000;
 const used = new Map(); // Nutzer -> { hour, n, chars }
 
 const CORS = {
@@ -46,11 +50,12 @@ Deno.serve(async (req) => {
   if (req.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
   if (!KEY) return json({ error: 'Speech is not configured.' }, 503);
 
-  const user = await userId(req);
-  if (!user) return json({ error: 'Not signed in.' }, 401);
-
   let body;
-  try { body = await req.json(); } catch { return json({ error: 'Bad request.' }, 400); }
+  try { body = await req.json(); } catch { body = null; }
+  const demo = body?.demo === true;
+  const user = demo ? 'demo:' + ((req.headers.get('x-forwarded-for') ?? '').split(',')[0].trim() || '?') : await userId(req);
+  if (!user) return json({ error: 'Not signed in.' }, 401);
+  if (!body) return json({ error: 'Bad request.' }, 400);
   const v = VOICES[String(body?.lang || '').toLowerCase()];
   if (!v) return json({ error: 'Unsupported language.' }, 400);
   const text = String(body?.text ?? '').replace(/\s+/g, ' ').trim();
@@ -60,7 +65,12 @@ Deno.serve(async (req) => {
   const hour = Math.floor(Date.now() / 3600000);
   const u = used.get(user);
   const cur = u && u.hour === hour ? u : { hour, n: 0, chars: 0 };
-  if (cur.n + 1 > MAX_PER_HOUR || cur.chars + text.length > MAX_CHARS_PER_HOUR) return json({ error: 'Too many requests, try again later.' }, 429);
+  if (cur.n + 1 > (demo ? DEMO_PER_HOUR : MAX_PER_HOUR) || cur.chars + text.length > (demo ? DEMO_CHARS_PER_HOUR : MAX_CHARS_PER_HOUR)) return json({ error: 'Too many requests, try again later.' }, 429);
+  if (demo) {
+    const a = used.get('demo'), all = a && a.hour === hour ? a.chars : 0;
+    if (all + text.length > DEMO_ALL_CHARS) return json({ error: 'Too many requests, try again later.' }, 429);
+    used.set('demo', { hour, n: 0, chars: all + text.length });
+  }
   used.set(user, { hour, n: cur.n + 1, chars: cur.chars + text.length });
   if (used.size > 5000) used.clear();
 

@@ -255,8 +255,11 @@
   // alte Ansagen aus dem Gerät löschen
   try { ["livo-tts-1", "livo-tts-2", "livo-tts-3", "livo-tts-4", "livo-tts-5", "livo-tts-6"].forEach(function (n) { caches.delete(n); }); } catch (e) {}
   var cloudJobs = {}, cloudReady = {}, cloudOff = false, cloudFails = 0, cloudAudio = null, gen = 0;
+  // Demo (kein Konto): seit 26.12.2026 auch Seraphina, aber nur auf heylivo.com (nicht bei Tests) und nichts im Voraus geholt - die Funktion
+  // "speak" begrenzt Demo-Ansagen je Besucher und Stunde. Lehnt sie ab, spricht die Stimme des Browsers.
+  function demoVoice() { return typeof DEMO !== "undefined" && DEMO; }
   function cloudOn() {
-    return !!CLOUD[LANG] && !cloudOff && typeof sb !== "undefined" && !!sb && !(typeof DEMO !== "undefined" && DEMO) && typeof Audio === "function";
+    return !!CLOUD[LANG] && !cloudOff && typeof Audio === "function" && (demoVoice() ? /(^|\.)heylivo\.com$/.test(location.hostname) && !navigator.webdriver : typeof sb !== "undefined" && !!sb);
   }
   // Aussprache: im griechischen Satz liest die Stimme "Livo" wie "Leivo" - griechisch geschrieben ("Λίβο") klingt es
   // richtig. Nur gesprochen, am Bildschirm bleibt "Livo".
@@ -279,13 +282,14 @@
   async function cloudLoad(id, text, read) {
     var cache = null, lang = LANG, said = sayable(text); // gleich merken: LANG wechselt für Fragen in einer anderen Sprache nur kurz
     try { cache = await caches.open(TTS_CACHE); var hit = await cache.match(id); if (hit) return await hit.blob(); } catch (e) { cache = null; }
-    var s = await sb.auth.getSession(), token = s.data.session && s.data.session.access_token;
+    var demo = demoVoice(), s = demo ? null : await sb.auth.getSession(), token = demo ? SUPABASE_KEY : s.data.session && s.data.session.access_token;
     if (!token) return null;
     var res = await fetch(SUPABASE_URL + "/functions/v1/speak", {
       method: "POST",
       headers: { "Content-Type": "application/json", apikey: SUPABASE_KEY, Authorization: "Bearer " + token },
-      body: JSON.stringify({ text: said, lang: lang, read: !!read })
+      body: JSON.stringify(demo ? { text: said, lang: lang, read: !!read, demo: true } : { text: said, lang: lang, read: !!read })
     });
+    if (demo && !res.ok) { cloudOff = true; return null; } // Grenze erreicht: gleich die Stimme des Browsers
     if (!res.ok) throw new Error("speak " + res.status);
     var blob = await res.blob();
     if (!blob.size) throw new Error("speak: leer");
@@ -327,7 +331,7 @@
   window.livoStop = function () { stopAll(); paint(); };
   // Hinweistexte von "Frag Livo" und "Hey Livo" schon beim Öffnen der App holen, damit sie beim Antippen sofort kommen
   function preloadIntro() {
-    if (typeof t !== "function") return;
+    if (typeof t !== "function" || demoVoice()) return;
     if (document.querySelector('[data-act="ask"]')) cloudFetch(window.livoName ? livoName.intro() : t("ask.intro")); // mit "Hallo George, …"
     if (document.querySelector('[data-act="heroGo"], [data-act="voice"]')) cloudFetch(window.livoName ? livoName.greet(t("voice.intro")) : t("voice.intro"));
   }
@@ -335,7 +339,7 @@
   // leerer Text - die Funktion prüft die Anmeldung und lehnt ab, bevor Azure gefragt wird (kostet nichts).
   var warmAt = 0;
   window.livoWarm = function () {
-    if (!cloudOn() || Date.now() - warmAt < 60000) return;
+    if (!cloudOn() || demoVoice() || Date.now() - warmAt < 60000) return;
     warmAt = Date.now();
     sb.auth.getSession().then(function (s) {
       var token = s.data.session && s.data.session.access_token;
@@ -1777,7 +1781,7 @@
     // Ansage beim ersten Öffnen in einem neuen Browser noch "Schwimmkurs" statt "Μαθήματα κολύμβησης".
     var ready = typeof trIdle === "function" ? trIdle(2000) : Promise.resolve();
     ready.then(function () {
-      if (dueItems().length) cloudFetch(greetingText(), true); // Server-Stimme vorladen (Vorlesen)
+      if (dueItems().length && !demoVoice()) cloudFetch(greetingText(), true); // Server-Stimme vorladen (Vorlesen)
       preloadIntro();
       autoSpeak();
     });
