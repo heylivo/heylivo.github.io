@@ -156,7 +156,12 @@
   }
 
   // "What can you do in Hamburg?" fragt nach der Stadt, nicht nach Livo
-  function city(text) { return LANG === "en" ? String(text).replace(/^(.*\b)?what can (?:you|i|we|one) do in (?=\p{Lu})(?!Livo|Hey|Ask)/iu, "What is there to see in ") : text; }
+  // Bei zwei Fragen bleibt die erste stehen ("How do I sew on a button? What can I do in Crete?")
+  function city(text) {
+    if (LANG !== "en") return text;
+    var two = parts(text);
+    return String(text).replace(/^(.*\b)?what can (?:you|i|we|one) do in (?=\p{Lu})(?!Livo|Hey|Ask)/iu, function (m, a) { return (two && a ? a : "") + "What is there to see in "; });
+  }
 
   // In welcher Sprache der App ist die Frage? Nur, wenn es klar eine andere ist: Anteil der Allerweltswörter
   function tongue(text) {
@@ -173,8 +178,9 @@
     // Fassungen für den Fall, dass Livo auf die Frage selbst nichts weiß - die beste zuerst
     tries: function (text) {
       if (!T[LANG]) return [];
-      var out = [], a = placed(text, true), b = tidy(text), c = b && placed(b, true);
-      [a, b, c].forEach(function (x) { if (x && x !== text && out.indexOf(x) < 0) out.push(x); });
+      var S = window.livoKlang, z = S && S.words(text); // nach Klang berichtigt (klang.js)
+      var out = z ? [z] : [], a = placed(text, true), b = tidy(text), c = b && placed(b, true);
+      [a, b, c, z && tidy(z)].forEach(function (x) { if (x && x !== text && out.indexOf(x) < 0) out.push(x); });
       if (b && window.livoKatalog && livoKatalog.fixed) { var f = livoKatalog.fixed(b); if (f && out.indexOf(f) < 0) out.push(f); }
       // "Mein Wasserkocher ist verkalkt. Was kann ich tun?": der Satz, der etwas sagt
       String(text).split(/(?<=\p{L}{2})[.!?;]\s+/u).map(end).forEach(function (x, i, all) { if (all.length > 1 && split(x).length > 2 && out.indexOf(x) < 0) out.push(x); });

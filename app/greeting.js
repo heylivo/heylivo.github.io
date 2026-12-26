@@ -1087,6 +1087,11 @@
     try {
       var again = R && !noWay ? R.more(text) : null; // "Erklär mir das genauer" (rueckfrage.js)
       if (again) { ++askNo; window.livoGuess = null; if (again.none) { kind = "keep"; window.livoOffer = null; } else kind = "katalog"; speak(null, again.t); return again.t; }
+      // Klingt genau wie eine Frage im Katalog, ist nur anders geschrieben ("Commant …", klang.js)
+      if (window.livoKlang && window.livoKatalog && !livoKatalog.said(text)) for (i = 0; i < 2; i++) {
+        var sound = i ? V.tidy(text) : text; sound = sound && livoKlang.phrase(sound);
+        if (sound) { r = probe(sound); if (!missed(r) && kind === "katalog") return done(r); lastAsk = ask0; }
+      }
       var strong = V.strong(text); // "Wie wird das Wetter dort?"
       if (strong) { r = probe(strong); if (!missed(r)) return done(r); lastAsk = ask0; }
       two = !(window.livoKatalog && livoKatalog.said(text)) && V.parts(text);
