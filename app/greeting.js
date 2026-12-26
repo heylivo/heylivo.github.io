@@ -262,7 +262,7 @@
   // richtig. Nur gesprochen, am Bildschirm bleibt "Livo".
   // Ebenso "ρώτα με" am Satzende: als ein Wort gelesen zieht die Stimme das "με" nicht in die Länge.
   // "heylivo" gesprochen wie "Hey Livo" (26.12.2026), auch vor ".com" - nur nicht in der Mailadresse.
-  function sayable(text) { text = String(text).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); return LANG === "el" ? text.replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
+  function sayable(text) { text = String(text).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
   // read: "Vorlesen" - eigenes Tempo (READ_RATE), also eigene Ansage, auch im Gerät
   function cloudId(text, read) { return location.origin + "/livo-tts/" + LANG + (read ? "-read" : "") + "/" + encodeURIComponent(sayable(text)); }
   // Ansage holen - Promise auf das MP3 (Blob) oder null
