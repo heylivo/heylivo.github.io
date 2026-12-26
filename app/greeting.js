@@ -1096,10 +1096,14 @@
   function missed(r) { return !r || /^help:(miss|none|no)$/.test(kind) || !!window.livoGuess || String(r).indexOf((WHEN[LANG] || WHEN.en).none) === 0; }
   // Türkisch zeigt "mein" nur an der Endung: "Kimliğim ne zaman bitiyor?" fragt nach der eigenen Frist
   function mineTurkish(text) { return LANG === "tr" && /^\S+(im|um|iniz|unuz) (\S+ )?ne zaman (\S+ )?(bitiyor|doluyor|bitecek|dolacak|sona eriyor)( |$)/.test(simple(text)) && (whenHits(simple(text)) || []).length > 0; }
+  // "wieviele" zusammengeschrieben wie "wie viele" lesen - auch wenn die App in einer anderen Sprache steht
+  function howMany(t) { return t.replace(/(^|\s)(w)ieviel(e[nr]?)?(?=\s|$)/gi, function (m, a, w, e) { return a + w + "ie viel" + (e || ""); }); }
   function answerBest(text, force, spoken, noWay, now) {
     var run = function (q) { return now && q === text ? now(q, force) : answerAll(q, force, spoken, noWay && q === text); };
     if (!force || !askMode || !window.livoVor || hush || mineTurkish(text)) return run(text);
-    text = livoVor.city(text);
+    var typed0 = text;
+    text = howMany(livoVor.city(text));
+    if (window.livoMl) livoMl.as(typed0, text);
     var ask0 = lastAsk, r, k, i, list, two = null, found = null, said, V = window.livoVor;
     function probe(q) { hush = { t: null }; window.livoHold = 1; kind = "own"; try { return run(q); } finally { said = hush.t; hush = null; window.livoHold = 0; } }
     function done(a, q) { if (said) speak(null, a); return a; }
@@ -1212,7 +1216,10 @@
         if (missed(a) && window.livoKatalog && (c = livoKatalog.close(text))) { a = c; kind = "katalog"; window.livoGuess = null; }
         late = /…$/.test(a); if (missed(a) || !/^(katalog|about|wissen|calc|land|talk|own|plan|fact|weather|day|travel|help:.*)$/.test(kind)) { a = ""; late = false; } }); } catch (e) { a = ""; }
       hush = null; window.livoHold = 0;
-      if (late) hold(l, a); else if (a) inLang(l, function () { speak(null, a); }); else { ++askNo; kind = "own"; a = answerAll(text, true, spoken) || ""; }
+      if (late) hold(l, a); else if (a) inLang(l, function () { speak(null, a); }); else { // nichts gefunden: in der Sprache der Frage sagen, nicht in der Sprache der App (Nutzer, 27.12.2026)
+        ++askNo; kind = "own"; a = inLang(l, function () { var x = answerAll(text, true, spoken) || "", y = kind === "help:none" || String(x).indexOf((WHEN[l] || WHEN.en).none) === 0 || /^help:miss$/.test(kind) && !/…$/.test(x) && !window.livoGuess ? livoKnow(simple(text), true) : ""; if (y) { kind = "help:miss"; speak(null, y); } return y || x; }) || "";
+        if (/…$/.test(a)) { late = true; hold(l, a); }
+      }
       heard.textContent = a;
       if (window.livoLast) { livoLast.t = a; livoLast.kind = kind; livoLast.n = askNo; livoLast.entry = late ? null : window.livoEntry; if (window.livoThumb) livoThumb(heard); }
     });
@@ -1229,7 +1236,7 @@
     window.livoOffer = null; // "Erinnerung eintragen" nur unter der Antwort, die es anbietet (notice.js)
     window.livoGo = null;
     window.livoGuess = null; askedText = text;
-    if (force && LANG === "de") text = text.replace(/(^|\s)(w)ieviel(e[nr]?)?(?=\s|$)/gi, function (m, a, w, e) { return a + w + "ie viel" + (e || ""); });
+    if (force) text = howMany(text);
     if (window.livoMl) livoMl.as(typed, text); // Bedeutungssuche (ml.js) gilt nur für genau diese Frage
     // Vorname (name.js): Antwort auf "Wie darf ich dich nennen?", "Ich heiße …", "Vergiss meinen Namen"
     var named = null;

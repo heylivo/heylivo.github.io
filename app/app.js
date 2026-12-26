@@ -892,8 +892,7 @@ function joinText(a, b) { return a && b ? a + " " + b : a || b; }
 // Die Spracherkennung schreibt "Was kann die ab" statt "Was kann die App" (Nutzer, 26.12.2026). Nur nach passenden Wörtern und nur, wenn der Satz
 // dort endet oder so weitergeht: "Wann läuft die ab?" und "Kann die ab Montag kommen?" bleiben, wie sie sind.
 function heardApp(text) {
-  if (LANG !== "de") return text;
-  return text.replace(/(^|\s)((?:kann|macht|tut|bringt|kostet|funktioniert|heißt|ist|mit|in|von|für|über|zu|bei)\s+(?:die|der|diese[rn]?|deine[rn]?|eure[rn]?))\s+abb?(?=\s*[?!.,]?\s*$|\s+(?:alles|denn|eigentlich|so|noch|überhaupt|machen|tun|kosten|kostenlos|nutzen|benutzen|löschen|installieren|heylivo|livo|hey)(?=\s|[?!.,]|$))/gi, "$1$2 App");
+  return text.replace(/(^|\s)((?:kann|macht|tut|bringt|kostet|funktioniert|heißt|ist|mit|in|von|für|über|zu|bei)\s+(?:die|der|diese[rn]?|deine[rn]?|meine[rn]?|eure[rn]?))\s+abb?(?=\s*[?!.,]?\s*$|\s+(?:alles|denn|eigentlich|so|noch|überhaupt|machen|tun|kosten|kostenlos|nutzen|benutzen|löschen|installieren|heylivo|livo|hey)(?=\s|[?!.,]|$))/gi, "$1$2 App");
 }
 // Ergebnisse einer Runde zu einem Text. Chrome auf Android wiederholt in jedem
 // Ergebnis den bisherigen Text, Chrome am PC nicht - beides ergibt denselben Satz.
@@ -978,6 +977,7 @@ function listen(prompt) {
 }
 
 function understand(text, spoken, waited) {
+  if (askMode) text = heardApp(text); // auch getippt oder über das Mikrofon der Tastatur, und wenn die App in einer anderen Sprache steht
   var full = pendingSaid ? pendingSaid + " " + text : text;
   // Fenster "Frag Livo": immer als Frage beantworten (als Text und gesprochen). "Hey Livo" trägt nur Termine ein.
   if (askMode) {
