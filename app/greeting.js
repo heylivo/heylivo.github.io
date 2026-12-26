@@ -261,7 +261,8 @@
   // Aussprache: im griechischen Satz liest die Stimme "Livo" wie "Leivo" - griechisch geschrieben ("Λίβο") klingt es
   // richtig. Nur gesprochen, am Bildschirm bleibt "Livo".
   // Ebenso "ρώτα με" am Satzende: als ein Wort gelesen zieht die Stimme das "με" nicht in die Länge.
-  function sayable(text) { return LANG === "el" ? String(text).replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
+  // "heylivo" gesprochen wie "Hey Livo" (26.12.2026), auch vor ".com" - nur nicht in der Mailadresse.
+  function sayable(text) { text = String(text).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); return LANG === "el" ? text.replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
   // read: "Vorlesen" - eigenes Tempo (READ_RATE), also eigene Ansage, auch im Gerät
   function cloudId(text, read) { return location.origin + "/livo-tts/" + LANG + (read ? "-read" : "") + "/" + encodeURIComponent(sayable(text)); }
   // Ansage holen - Promise auf das MP3 (Blob) oder null
@@ -1061,6 +1062,9 @@
   function answerAll(text, force, spoken, noWay) {
     var typed = text;
     if (typeof LANG !== "undefined" && LANG === "de") text = deUml(text, true); // "naechste Woche" wie "nächste Woche"
+    // "Was kann Hey Livo?" wie "Was kann heylivo?" (26.12.2026). Am Anfang ist es die Anrede ("Hey Livo, was steht an?"); Fragen zum
+    // Knopf ("Was ist Hey Livo?") stehen so im Katalog
+    if (force && /\S\s+(?:hey|hei|hay)[\s-]+li[vw]o(?![\p{L}])/iu.test(text) && !(window.livoKatalog && livoKatalog.said && livoKatalog.said(text))) text = text.replace(/(\s)(?:hey|hei|hay)[\s-]+li[vw]o(?![\p{L}])/giu, "$1heylivo");
     window.livoSource = null; // Quelle einer Antwort aus der Wissensdatenbank (app.js zeigt den Link)
     window.livoOffer = null; // "Erinnerung eintragen" nur unter der Antwort, die es anbietet (notice.js)
     window.livoGo = null;
