@@ -1382,6 +1382,7 @@
   var PAST = { de: /^wann (wurde|wurden|starb|entstand|lebte)(?!.* mein)/, en: /^when (was|were|did) (?!.*my ).*(invented|built|founded|born|discovered|die)$/, el: /^ποτε (εφευρεθηκε|χτιστηκε|ιδρυθηκε|γεννηθηκε|πεθανε|ανακαλυφθηκε|εγινε)(?!.* μου( |$))/, es: /^cuando (se (invento|construyo|fundo|descubrio)|nacio|murio|fue)(?!.* (mi|mis)( |$))/, fr: /^quand (a (ete )?(invente|construit|fonde|decouvert)|est (ne|nee|mort|morte)|etait|fut)(?!.* (mon|ma|mes)( |$))/, it: /^quando (fu|e stat[oa]|furono|sono stat[ie]|e nat[oa]|e mort[oa]|nacque|mori|venne|cadde)(?!.* (mio|mia|miei|mie)( |$))/, nl: /^(wanneer|in welk jaar) (was|waren|werd|werden|is .*(geboren|gestorven|uitgevonden|gebouwd|ontdekt|gevallen)|stierf|viel|begon)(?!.* (mijn|onze)( |$))/, pl: /^(kiedy|w ktorym roku) (byl|byla|bylo|byly|powstal\S*|umarl\S*|zmarl\S*|urodzil\S*|wynaleziono|zbudowano|odkryto|upadl\S*|zaczel\S*|skonczyl\S*|zatonal)(?!.* (moj|moja|moje|nasz|nasza|nasze)( |$))/, pt: /^quando (foi (inventad|construid|fundad|descobert)\S*|se inventou|nasceu|morreu|foi)(?!.* (meu|minha|meus|minhas)( |$))/, tr: /ne zaman (icat|kuruldu|kesfedildi|dogdu|yapildi|insa|bitti|basladi|yikildi|batti|oldu|oldu mu|cikti)( |$)|hangi yil(da)? (icat|kuruldu|kesfedildi|dogdu|yapildi|insa|bitti|basladi|yikildi|batti)( |$)/ };
   // Vorher fragen, ob etwas Ähnliches gemeint war: "Meinst du: „…?“" - "Ja" (talk.js) stellt diese Frage
   var askedText = "";
+  var WHYQ = /^(warum|wieso|weshalb|why|how come|γιατι|por que|pourquoi|perche|waarom|dlaczego|czemu|porque|neden|nicin|niye) /;
   function noted() {
     var g = null;
     try { g = askMode && window.livoKatalog ? livoKatalog.guess(askedText, window.livoNoted) : null; } catch (e) { g = null; }
@@ -1428,6 +1429,13 @@
     var W = WHEN[LANG] || WHEN.en;
     var daily = whenKatalog(text, s);
     if (daily) return daily;
+    // "Warum wird mein Handy heiß?" fragt nie nach einer Frist, auch wenn ein Handyvertrag eingetragen ist
+    if (askMode && WHYQ.test(s) && s.split(" ").length > 3) {
+      var reason = wissenReply(text) || noted(), lostWhy = null;
+      if (reason) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; return reason; }
+      try { lostWhy = typeof livoUnsure === "function" ? livoUnsure(text, s, W.stop + " " + (TOPIC_STOP[LANG] || "")) : null; } catch (e) { lostWhy = null; }
+      if (lostWhy) { kind = "help:" + lostWhy.k; return lostWhy.t; }
+    }
     // Gegenprobe (25.12.2026): Geht es überhaupt um eigene Fristen? "Wie viele Einwohner hat Rhodos?", "Fährt am Sonntag eine
     // Fähre nach Symi?" fragen nach etwas anderem: Wissen, "Meinst du …?" oder ehrlich "weiß ich nicht"
     var other = null;

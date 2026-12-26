@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 103; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 104; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -453,7 +453,7 @@
         if (c && d.index[b]) { add(c); add(b); return; }
       }
       if (x.length >= 6) {
-        var hit = Object.keys(d.index).filter(function (y) { return y.length >= 6 && near(x, y); });
+        var hit = Object.keys(d.index).filter(function (y) { return y.length >= 6 && y[0] === x[0] && near(x, y); }); // "Bolognese" ist nicht "Cologne"
         if (hit.length === 1) return add(hit[0]);
       }
       add(x);
@@ -496,7 +496,29 @@
   function find(text, o) {
     var h = hit(text, o), fixed = h ? "" : spell(text);
     if (fixed) h = hit(fixed, o);
-    return h && h.e;
+    return h && (o.group || covers(fixed || text, h.e)) ? h.e : null;
+  }
+  // Gegenprobe (26.12.2026): Kommt jedes wichtige Wort der Frage im Eintrag vor? "Was hilft bei niedrigem Blutzucker?" ist nicht
+  // "Was hilft bei niedrigem Blutdruck?" - dann antwortet Livo nicht, sondern fragt höchstens nach ("Meinst du: …?").
+  // Es zählen nur Wörter, die im Katalog vorkommen; steht das Wort in der Antwort, ist es auch gut.
+  function covers(text, r) {
+    var l = lang(), d = data[l], e, a;
+    if (!d || r.g === "heylivo" || d.exact[simple(text)] === r) return true;
+    if (!d.nr) { d.nr = {}; d.list.forEach(function (y) { d.nr[y.r.i] = y; }); }
+    e = d.nr[r.i];
+    if (!e) return true;
+    // Nur ein Tausch zählt: In der ähnlichsten Formulierung steht genau ein anderes wichtiges Wort an dieser Stelle. Zusätze
+    // ("ein Stück Lachs braten", "Eine Person reagiert auf der Straße nicht") bekommen ihre Antwort weiter.
+    function big(x) { return d.index[x] && weight(d, x) >= 0.5 * weight(d, ""); }
+    var q = queryWords(text, l, d), extra = q.filter(function (x) { return big(x) && e.all[x] !== 1; }), top = 0, swap = false;
+    if (extra.length !== 1) return true;
+    e.forms.forEach(function (f) {
+      var both = f.filter(function (x) { return q.indexOf(x) >= 0; }).length, rest = f.filter(function (x) { return q.indexOf(x) < 0; }), v = 2 * both / (f.length + q.length);
+      if (both && v >= top) { swap = (v > top || swap) && rest.length === 1 && !!big(rest[0]) && f.length === q.length; top = v; }
+    });
+    if (!swap) return true;
+    a = {}; words(r.a, l).forEach(function (w) { a[stem(w, l)] = 1; });
+    return a[extra[0]] === 1;
   }
   // Tippfehler: "Wie lange helt Reis im Külschrank" -> "wie lange halt reis im kuhlschrank". Nur Wörter, die nirgends im
   // Katalog stehen. Kurze Wörter (4-5 Buchstaben) nur zu Füllwörtern und nur, wenn alle Konsonanten gleich bleiben
@@ -763,7 +785,7 @@
       if (x) return s.split(" ").length > 2 && free(x) ? give(x) : null;
       if (fit || L[l].mine.test(s) || !typesOf(text, l)) return null;
       var r = rank(text, l, d), a = r[0], b = r[1];
-      return a && free(a.e) && a.n > 1 && a.s >= SURE && !(b && a.s - b.s < GAP) ? give(a.e) : null;
+      return a && free(a.e) && covers(text, a.e) && a.n > 1 && a.s >= SURE && !(b && a.s - b.s < GAP) ? give(a.e) : null;
     },
     said: function (text) { var d = data[lang()]; return !!(d && d.exact[simple(text)]); }, // steht genau so im Katalog
     // für vor.js: beginnt der Text wie eine Frage, Anteil der Allerweltswörter einer Sprache, Tippfehler berichtigt
@@ -825,8 +847,8 @@
       return m > 1 ? [a[n].r.f[0], a[(n + 1 + Math.floor(Math.random() * (m - 1))) % m].r.f[0]] : [];
     },
     // Die Bedeutungssuche (ml.js, app.js hat die Frage vorab gerechnet)
-    ml: function (text) { var r = byMl(text); return r && free(r.e) && r.sure ? give(r.e) : null; },
-    early: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && r.s >= ML_EARLY && simple(text).split(" ").length > 3 ? give(r.e) : null; }, // vor den eigenen Fristen: strenger
+    ml: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && covers(text, r.e) ? give(r.e) : null; },
+    early: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && covers(text, r.e) && r.s >= ML_EARLY && simple(text).split(" ").length > 3 ? give(r.e) : null; }, // vor den eigenen Fristen: strenger
     near1: function (text) { return !!(byMl(text) || dbMl(text)); }, // gibt es etwas Ähnliches? (greeting.js: statt "keine Frist gefunden")
     // "Und bei Katzen?" nach einer Antwort aus dem Katalog
     next: function (text) { var r = next(text); return free(r) ? give(r) : null; },
