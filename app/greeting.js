@@ -1219,6 +1219,10 @@
     if (make) { ++askNo; kind = "help:add"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, make); return make; }
     var same = force ? katalog("exact", text) : null; // wörtlich eine Frage aus dem Katalog - vor Länderwissen ("Was bedeutet PS beim Auto?" ist nicht Pirmasens), Bedienung und Fristen
     if (same) { ++askNo; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, same); return same; }
+    // "Kann ich einen Termin rausnehmen?", "Push ausmachen", "Termin an meine Frau weiterleiten" (absicht.js)
+    var want = null;
+    try { want = force && askMode && window.livoAbsicht && !(window.livoKatalog && livoKatalog.said(text)) ? livoAbsicht(simple(text)) : null; if (want && want.nr) want.t = katalog("nr", want.nr); } catch (e) { want = null; }
+    if (want && want.t) { ++askNo; kind = want.nr ? "about" : "help:" + want.k; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, want.t); return want.t; }
     // Nachfrage zu einer Antwort aus dem Fragenkatalog: "Und bei Katzen?", "Und wie oft?"
     var country = force ? land(text) : null; // Länderwissen (laender.js): "Hauptstadt von Spanien", "Vorwahl Griechenland"
     if (country) return country;

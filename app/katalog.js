@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 107; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 108; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -770,6 +770,7 @@
       if (s.split(" ").length < (L[l].back.test(s) ? 3 : 4)) return null; // Stichwörter suchen zuerst in den eigenen Fristen
       return T && (T.when || T.long) && !(L[l].plain && L[l].plain.test(s)) && L[l].mine.test(s.replace("habe ich", "")) ? null : give(x);
     },
+    nr: function (i) { var d = data[lang()], x = d && d.list.filter(function (z) { return z.r.i === i; })[0]; return x ? give(x.r) : null; }, // Eintrag nach Nummer (absicht.js)
     sure: function (text) {
       var l = lang(), T = L[l] && typesOf(text, l);
       var how = L[l] && L[l].howto.test(simple(text));

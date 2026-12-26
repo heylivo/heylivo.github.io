@@ -276,4 +276,5 @@
   // Beginnt der Satz wie eine Frage? Gesprochen fehlt das Fragezeichen ("wie geht es dir")
   window.livoAsks = function (s) { var m = use(), q = norm(s); return !!m && (m.know.test(q) || m.how.test(q) || m.why.test(q)); };
   window.livoHelpTexts = function () { return H; }; // für Tests
+  window.livoHelpKit = { H: H, SET: SET, use: use, norm: norm, say: say }; // für absicht.js
 })();
