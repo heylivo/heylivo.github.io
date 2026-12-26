@@ -583,7 +583,7 @@
       var typo = toks.filter(function (tok) {
         return tok.length >= 6 && !livoKatalog.known(tok) && words.some(function (w) { return w.length >= 6 && (livoKatalog.near(tok, w) || (tok.length > w.length + 2 && livoKatalog.near(tok.slice(0, w.length), w))); });
       });
-      if (typo.length) { hits.push(it); hits.cover = typo.length / toks.length; }
+      if (typo.length) { hits.push(it); hits.cover = typo.length / toks.length; hits.typo = 1; }
     });
     return hits;
   }
@@ -1328,9 +1328,9 @@
     else if (fact) { kind = "fact"; speak(null, fact); return fact; }
     // "Habe ich am Samstag um 18 Uhr eine Stunde frei?" - freie Zeit statt Fristen
     var F = FREE[LANG] || FREE.en;
-    if (F.q.test(s) && !F.not.test(s)) { var free = freeAnswer(text, s); speak(null, free); return free; }
+    if (F.q.test(s) && !F.not.test(s) && !everyday(s)) { var free = freeAnswer(text, s); speak(null, free); return free; }
     // "Frag Livo" mit nur einem Stichwort ("Zahnarzt"): die passende Frist suchen, sonst wie "Was steht an?"
-    var W = WHEN[LANG] || WHEN.en, general = force && typeof livoGeneral === "function" && livoGeneral(s, W.stop + " " + (TOPIC_STOP[LANG] || "")), answer = force && !asked && !general && !birthdayAsked(s) ? whenAnswer(s) : null;
+    var W = WHEN[LANG] || WHEN.en, onlyList = force && typeof livoGeneral === "function" && livoGeneral(s, W.stop + " " + (TOPIC_STOP[LANG] || "")), answer = force && !asked && !onlyList && !birthdayAsked(s) ? whenAnswer(s) : null;
     if (answer === W.none) answer = null;
     if (answer && notOwn(s, s)) answer = null; // "Mein Hund kratzt sich ständig" ist keine Frage nach einer eigenen Frist
     answer = answer || resolve(text, s, A, Q);
@@ -1424,6 +1424,37 @@
     pt: [/(consulta|compromiss|prazo|venc|agenda|aniversari|lembret|previst|calendario|atrasad|expir)/, /(^| )(fazer|devo|ha|tenho|temos|programa|acontece)( |$)/],
     tr: [/(randevu|tarih|dogum gun|hatirlat|takvim|doluyor|bitiyor|gecik|planl)/, /(^| )(yapmam|yapmaliyim|var|yok|oluyor|program\S*)( |$)/]
   };
+  // Fragen, die nie den eigenen Kalender meinen (26.12.2026): "Wie verkaufe ich mein Auto?", "Was hilft gegen Halsweh?",
+  // "Was ist ein Hybridauto?" - auch wenn eine eigene Frist ein Wort davon im Titel hat
+  var EVERYDAY = {
+    de: /^(und |also )?(wie (?!viel|lang|spat|oft|sieht|voll|ist |sind |lauft|steht|weit|war)|was (hilft|bedeutet|heisst|kostet|braucht|brauche|bringt|ist eine? |sind )|was (mache|tue|kann|soll) (ich|man) (gegen|mit|wenn|bei)|was schenk|wann (wurden?|war|waren|fiel|begann|endete) (?!(.* )?(ich|mein\S*|wir|unser\S*)( |$))|wie oft (sollte?|muss|darf|kann) |welche\S* \S+ (hilft|helfen|braucht|brauche|ist|sind|passt|passen) |(kann|darf|muss|soll|sollte) man )|(^| )was (tun|jetzt)$/,
+    en: /^(and |so )?(how (?!many|long|late|often|busy|full|is |are |does my|do my|far|soon|about)|what (helps|does|causes|costs|is an? |(do|should|can) i (cook|bake|pack|wear|buy|give|write)|do i do (if|when|with|about|against)|should i do (if|when|with|about)|happens (if|when))|(can|may|should) (you|one) |do i (have|need) to (?!do |pay )|how often (should|do i|does|can) |when (did|was|were) (?!(.* )?(i|my|we|our)( |$))|how much (does|is) )/,
+    el: /^(και )?(πω[σς] (?!ειναι|παει|φαινεται)|τι (βοηθαει|βοηθα|σημαινει|κοστιζει|χρειαζεται|χρειαζομαι|προσεχω|ειναι (ενα[σς]?|μια) |κανω (με|αν|οταν|για)( |$))|επιτρεπεται |κανει να |καθε ποτε )/,
+    es: /^(y )?(como (?!esta |estan |es |va |tengo )|que (ayuda|significa|cuesta|necesita|necesito|es una? |hago (si|con|contra|cuando)|se (hace|escribe|puede))|se puede |a que se |en que me |cuanto (cuesta|es |tarda|dura (?!mi ))|cada cuanto |cuando (fue|cayo|empezo|termino|se fundo) (?!(.* )?mi )|que \S+ necesita )/,
+    fr: /^(et )?(comment (?!est |sont |va |se presente)|(que|quoi) (faire|signifie|coute)|qu'est-ce qu'une? |qu'est-ce qui (aide|provoque)|combien (coute|ca coute)|(peut|doit|faut)-(on|il) |est-ce qu'on (peut|doit)|on peut |il faut |a quelle frequence |tous les combien |quand (a ete|a eu lieu|a commence|est tombe) (?!(.* )?(mon|ma|mes) )|combien de fois )/,
+    it: /^(e )?(come (?!e |sono |va |sta |si presenta)|(che )?cosa (aiuta|significa|serve|faccio (se|con|contro|quando))|che cos'e una? |cos'e una? |quanto costa|si puo |si deve |bisogna |ogni quanto )/,
+    nl: /^(en )?(hoe (?!veel|lang|laat|ziet|vol|is |zijn |staat)|wat (helpt|betekent|kost|is een |zijn |doe ik (als|met|tegen|bij))|(kan|mag|moet) je |welke? \S+ (helpt|heb ik nodig|is|zijn) )/,
+    pl: /^(a |i )?(jak (?!dlugo|wyglada|jest |sa |pozno|daleko)|co (pomaga|oznacza|znaczy|to jest|to sa|zrobic|robic (z|gdy|kiedy|jesli|przy))|ile kosztuje|czy (mozna|trzeba|wolno) )/,
+    pt: /^(e )?(como (?!esta |estao |e |vai |fica )|(o )?que (ajuda|significa|custa|e uma? |faco (se|com|contra|quando)|fazer (se|com|contra|quando))|quanto custa|(pode|deve)-se |e preciso |com que frequencia |de quanto em quanto )/,
+    tr: /((^| )(ne iyi gelir|ne demek|ne ise yarar|ne kadar tutar|nedir|ne siklikla)( |$))|(^| )nasil (?!gorun|gec)\S+/
+  };
+  // "Was kann ich im April im Garten machen?" - ein Monat, aber keine Frage nach dem Kalender
+  var GARDEN = /(^| )(im garten|in the garden|στον κηπο|en el (jardin|huerto)|(au|dans le) jardin|(in|nel) giardino|in de tuin|w ogrodzie|(no|na) (jardim|horta)|bahcede)(?=[ ?;,.]|$)/;
+  function everyday(s) { return askMode && s.split(" ").length > 3 && !SHOW.test(s) && !(AGENDA[LANG] || AGENDA.en)[0].test(s.replace((BDAY[LANG] || BDAY.en).q, "")) && ((EVERYDAY[LANG] || EVERYDAY.en).test(s.replace(/[?¿!;,.]/g, "").trim()) || GARDEN.test(s)); }
+  // Passt eine gefundene Frist wirklich? Entweder genug gleiche Wörter oder ein Titelwort steckt in der Frage ("Stromrechnung" - "Rechnung")
+  // oder die Frage ist in der Ich-Form ("Muss ich diese Woche etwas bezahlen?")
+  var I_FORM = {
+    de: /(^| )(ich|wir)( |$)/, en: /(^| )(i|we)( |$)/, el: /(^| )(πρεπει να \S+ω|εχω|πληρωνω)( |$)/, es: /(^| )(tengo|debo|tenemos|pago)( |$)/,
+    fr: /(^| )(je|j'ai|dois-je|ai-je|on doit)( |$)/, it: /(^| )(devo|ho|dobbiamo|pago)( |$)/, nl: /(^| )(ik|we|wij)( |$)/,
+    pl: /(^| )(musze|mam|musimy|place)( |$)/, pt: /(^| )(tenho|devo|temos|pago)( |$)/, tr: /(gerekiyor|lazim|m[ae]liyim|[iu]m)( |$)/
+  };
+  function fits(s) {
+    if (whenFit(s) >= 0.2 || (whenHits(s) || []).typo || (I_FORM[LANG] || I_FORM.en).test(s.replace(/[?¿!;]/g, " "))) return true;
+    var toks = s.split(/[^\p{L}\d]+/u);
+    return (whenHits(s) || []).some(function (it) { return toks.some(function (t) { return t.length >= 7 && itemSearchText(it).indexOf(" " + t) >= 0; }) || plain(localTitle(it) + " " + it.title).split(/[^\p{L}\d]+/u).some(function (w) {
+      return w.length >= 5 && toks.some(function (t) { return (t.length > w.length && t.slice(-w.length) === w) || (t.length >= 4 && w.length > t.length && w.slice(-t.length) === t); }); // "Ausweis" - "Personalausweis"
+      }); });
+  }
   function resolve(text, s, A, Q) {
     var X = lbl(), R = RANGE[LANG] || RANGE.en, t0 = today(), y0 = t0.getFullYear(), count = Q.count.test(s), m;
     var W = WHEN[LANG] || WHEN.en;
@@ -1440,7 +1471,11 @@
     // Fähre nach Symi?" fragen nach etwas anderem: Wissen, "Meinst du …?" oder ehrlich "weiß ich nicht"
     var other = null;
     try { other = askMode && window.livoKatalog && !livoKatalog.personal(text) && !(LANG === "tr" && /m (var|yok)( |$)/.test(s)) && !SHOW.test(s) && typeof livoUnsure === "function" && whenFit(s) < 0.3 ? livoUnsure(text, s, W.stop + " " + (TOPIC_STOP[LANG] || "")) : null; } catch (e) { other = null; }
-    var near = other && !count ? whenAnswer(s) : null; // "Wann muss ich die Stromrechnung bezahlen?" -> "Rechnung, Stadtwerke"
+    if (everyday(s)) {
+      try { other = typeof livoUnsure === "function" ? livoUnsure(text, s, W.stop + " " + (TOPIC_STOP[LANG] || "")) : null; } catch (e) { other = null; }
+      if (other) { var fact = wissenReply(text) || noted(); if (fact) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; return fact; } kind = "help:miss"; return other.t; }
+    }
+    var near = other && !count && fits(s) ? whenAnswer(s) : null; // "Wann muss ich die Stromrechnung bezahlen?" -> "Rechnung, Stadtwerke"
     var core = bareWords(s); // nur ganze Fragen: "am 12. Januar", "die nächsten 14 Tage" meinen den Kalender
     if (other && (core < 4 || !(/[?¿]/.test(text) || (LANG === "el" && /;\s*$/.test(text)) || (typeof livoAsks === "function" && livoAsks(s))))) other = null;
     if (other && ((AGENDA[LANG] || AGENDA.en)[0].test(s) || ((other.n < 4 || core < 6) && (AGENDA[LANG] || AGENDA.en)[1].test(s)))) other = null;
@@ -1508,6 +1543,7 @@
     }
     // "Wann ist …?" - nach einer bestimmten Frist
     var wa = W.q.test(s) && whenAnswer(s);
+    if (wa && wa !== W.none && askMode && s.split(" ").length > 2 && (whenHits(s) || []).cover <= 1 && !fits(s)) wa = W.none; // "Wann lächelt ein Baby?" ist kein Handyvertrag
     if (wa && !(wa === W.none && exDate)) { // "Wann ist morgen was?" -> den Tag beantworten
       // "Wann wurde das Telefon erfunden?" ist keine eigene Frist: erst die Wissensdatenbank (wissen.js)
       if (wa === W.none) { var known = wissenReply(text) || noted(); if (known) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; return known; } }
