@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 100; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 101; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -699,8 +699,11 @@
   }
   var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."], nl: ["Dat staat op heylivo.com.", "Dat staat hier: {q}.", "Dat is een algemene tip."], pl: ["To jest na heylivo.com.", "To jest tutaj: {q}.", "To ogólna wskazówka."], pt: ["É o que diz heylivo.com.", "Está escrito aqui: {q}.", "É um conselho geral."], tr: ["heylivo.com'da böyle yazıyor.", "Burada yazıyor: {q}.", "Bu genel bir tavsiye."] };
   var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."], nl: ["Ik weet het niet zeker. Bedoel je: ‘{q}’", "Anders onthoud ik je vraag en leer ik verder."], pl: ["Nie jestem pewien. Czy chodzi ci o: „{q}”", "W przeciwnym razie zapamiętam twoje pytanie i będę się uczyć."], pt: ["Não tenho a certeza. Quis dizer: «{q}»", "Se não, guardo a sua pergunta e continuo a aprender."], tr: ["Emin değilim. Şunu mu demek istedin: «{q}»", "Değilse sorunu not ediyorum ve öğrenmeye devam ediyorum."] };
+  // Hat der Nutzer diese Antwort zu dieser Frage abgelehnt (lernen.js)?
+  function free(r) { return r && root.livoLern && livoLern.blocked("k", r.i) ? null : r; }
   function give(r) {
     told = r;
+    root.livoEntry = r.i ? { k: "k", i: r.i, l: lang(), q: r.f[0] } : null;
     root.livoSource = r.q ? { label: "Quelle: " + r.q, short: r.q, href: r.u || "" } : null;
     var p = r.e ? plan(r.e[1]) : null;
     if (p) { p.title = r.e[0]; p.label = typeof livoAddLabel === "function" ? livoAddLabel() : "+"; root.livoOffer = p; }
@@ -713,13 +716,14 @@
     load: load,
     pending: function () { var l = lang(); return !!job[l] && !data[l]; }, // lädt gerade noch (app.js wartet dann kurz)
     // Fragen zu heylivo selbst - vor Bedienung, Kündigung und Fristen
-    app: function (text) { var r = find(text, { min: SURE, group: "heylivo" }); return r ? give(r) : null; },
+    app: function (text) { var r = find(text, { min: SURE, group: "heylivo" }); return free(r) ? give(r) : null; },
     // Alltagsfragen vor der Fristensuche. Persönliche Fragen ("Wann ist mein Zahnarzttermin?") nur, wenn nach "wie oft",
     // "wie viel" oder "darf" gefragt ist ("Wie oft muss ich meine Heizung entlüften?")
     // Wörtlich eine Frage aus dem Katalog (ab 4 Wörtern): vor Bedienung, Kündigung und eigenen Fristen. Nur "Wann kann ich
     // meinen Handyvertrag kündigen?" fragt nach dem eigenen Vertrag.
     exact: function (text) {
-      var l = lang(), d = data[l], s = simple(text), x = d && d.exact[s], T = x && typesOf(text, l);
+      var l = lang(), d = data[l], s = simple(text), x = d && free(d.exact[s]), T = x && typesOf(text, l), y = d && root.livoLern ? livoLern.learned(text) : 0;
+      if (y) { y = d.list.filter(function (z) { return z.r.i === y; })[0]; if (y) return give(y.r); } // "Meinst du …?" hat der Nutzer schon bestätigt
       if (!x || x.g === "heylivo" || L[l].never.test(s) || (L[l].own.test(s) && !L[l].fact.test(s))) return null;
       if (s.split(" ").length < (L[l].back.test(s) ? 3 : 4)) return null; // Stichwörter suchen zuerst in den eigenen Fristen
       return T && (T.when || T.long) && !(L[l].plain && L[l].plain.test(s)) && L[l].mine.test(s.replace("habe ich", "")) ? null : give(x);
@@ -729,17 +733,17 @@
       var how = L[l] && L[l].howto.test(simple(text));
       if (L[l] && L[l].mine.test(simple(text)) && !how && !(T && (T.often || T.much || T.may))) return null;
       var r = find(text, { min: how && !(T && (T.often || T.much || T.may)) && L[l].mine.test(simple(text)) ? 0.85 : SURE });
-      return r && unitOk(text, r) ? give(r) : null;
+      return free(r) && unitOk(text, r) ? give(r) : null;
     },
     // "Wann …?" (greeting.js): fit = wie gut die eigenen Fristen passen (0 … 1). Wörtlich im Katalog: Antwort, wenn keine
     // eigene Frist mindestens zur Hälfte passt; nur ähnlich: wenn gar keine passt und der Treffer sicher ist
     wann: function (text, fit) {
       var l = lang(), d = data[l], s = simple(text), x = d && d.exact[s];
       if (!d || fit >= 0.5 || L[l].never.test(s)) return null;
-      if (x) return s.split(" ").length > 2 ? give(x) : null;
+      if (x) return s.split(" ").length > 2 && free(x) ? give(x) : null;
       if (fit || L[l].mine.test(s) || !typesOf(text, l)) return null;
       var r = rank(text, l, d), a = r[0], b = r[1];
-      return a && a.n > 1 && a.s >= SURE && !(b && a.s - b.s < GAP) ? give(a.e) : null;
+      return a && free(a.e) && a.n > 1 && a.s >= SURE && !(b && a.s - b.s < GAP) ? give(a.e) : null;
     },
     said: function (text) { var d = data[lang()]; return !!(d && d.exact[simple(text)]); }, // steht genau so im Katalog
     // für vor.js: beginnt der Text wie eine Frage, Anteil der Allerweltswörter einer Sprache, Tippfehler berichtigt
@@ -748,12 +752,12 @@
     fixed: function (text) { return spell(text); },
     count: function (t) { return words(t, lang()).length; }, // Inhaltswörter
     isStop: function (w) { return !!(L[lang()] && stopOf(lang())[w]); },
-    close: function (text) { var r = close(text); return r ? give(r) : null; }, // gleiche Inhaltswörter in anderer Form oder Reihenfolge
+    close: function (text) { var r = close(text); return free(r) ? give(r) : null; }, // gleiche Inhaltswörter in anderer Form oder Reihenfolge
     // Fragt der Satz nach eigenen Dingen ("mein", "habe ich", "Wann ist …")?
     personal: function (text) { var l = lang(), s = simple(text); return !L[l] || L[l].mine.test(s) || L[l].own.test(s); },
     has: function (text) { var d = data[lang()], s = simple(text), x = d && d.exact[s]; return !!x && x.g !== "heylivo" && s.split(" ").length > 2; },
     // Ganz am Ende, wenn sonst niemand antwortet: etwas großzügiger
-    late: function (text) { var r = find(text, { min: LATE }); return r && unitOk(text, r) ? give(r) : null; },
+    late: function (text) { var r = find(text, { min: LATE }); return free(r) && unitOk(text, r) ? give(r) : null; },
     // Antworten die Regeln schon sicher? Dann wartet app.js nicht auf die Bedeutungssuche
     fast: function (text) {
       if (root.livoVor && livoVor.parts(text)) return false; // zwei Fragen: beide vorab rechnen
@@ -768,15 +772,17 @@
       return m > 1 ? [a[n].r.f[0], a[(n + 1 + Math.floor(Math.random() * (m - 1))) % m].r.f[0]] : [];
     },
     // Die Bedeutungssuche (ml.js, app.js hat die Frage vorab gerechnet)
-    ml: function (text) { var r = byMl(text); return r && r.sure ? give(r.e) : null; },
-    early: function (text) { var r = byMl(text); return r && r.sure && r.s >= ML_EARLY && simple(text).split(" ").length > 3 ? give(r.e) : null; }, // vor den eigenen Fristen: strenger
+    ml: function (text) { var r = byMl(text); return r && free(r.e) && r.sure ? give(r.e) : null; },
+    early: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && r.s >= ML_EARLY && simple(text).split(" ").length > 3 ? give(r.e) : null; }, // vor den eigenen Fristen: strenger
     near1: function (text) { return !!(byMl(text) || dbMl(text)); }, // gibt es etwas Ähnliches? (greeting.js: statt "keine Frist gefunden")
     // "Und bei Katzen?" nach einer Antwort aus dem Katalog
-    next: function (text) { var r = next(text); return r ? give(r) : null; },
+    next: function (text) { var r = next(text); return free(r) ? give(r) : null; },
     // Nichts gefunden, aber etwas Ähnliches: { t: "… Meinst du: …?", q: Frage für "Ja" }
     guess: function (text, noted) {
       var m = byMl(text), w = dbMl(text), M = MEAN[lang()];
-      var g = w && (!m || w.s > m.s) ? w.q : m ? m.e.f[0] : guess(text);
+      if (m && !free(m.e)) m = null;
+      var g = w && (!m || w.s > m.s) ? w.q : m ? m.e.f[0] : guess(text), no = g && data[lang()] && data[lang()].exact[simple(g)];
+      if (no && !free(no)) g = "";
       return g && M ? { t: M[0].replace("{q}", g) + (noted ? " " + M[1] : ""), q: g } : null;
     },
     // "Warum?" / "Woher weißt du das?" (talk.js): die Quelle der letzten Antwort

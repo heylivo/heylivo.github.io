@@ -400,6 +400,11 @@ button.tcard { cursor: pointer; }
 .chat .row.draft .b { opacity: .55; }
 /* in der hellblauen Blase: Quelle klein rechts, "Erinnerung eintragen" als Knopf in der Blase */
 .chat .b .ask-src { margin-top: 6px; opacity: .75; }
+.chat .b .ask-no { display: flex; align-items: center; justify-content: flex-end; gap: 6px; margin: 2px -6px -5px 0; font-size: 12.5px; line-height: 1.3; color: var(--muted); }
+.chat .b .ask-no button { flex: none; width: 34px; height: 30px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--muted); opacity: .6; cursor: pointer; }
+.chat .b .ask-no button:hover, .chat .b .ask-no button:focus-visible { opacity: 1; }
+.chat .b .ask-no button[aria-pressed="true"] { color: var(--brand, #4f46e5); opacity: 1; }
+.chat .b .ask-no svg { width: 16px; height: 16px; }
 .chat .b .ask-add { margin: 10px 0 2px; padding: 9px 14px; font-size: 14.5px; white-space: normal; }
 .chat-status { min-height: 18px; margin: 0 0 6px; color: var(--muted); font-size: 13px; line-height: 1.35; text-align: center; }
 .chatform { align-items: center; margin-top: 2px; }

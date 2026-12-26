@@ -1022,6 +1022,7 @@ function understand(text, spoken, waited) {
       b.addEventListener("click", openOffer);
       heard.appendChild(b);
     }
+    if (answer && heard && chat && window.livoThumb) { livoThumb(heard); chatScroll(); } // Daumen runter (lernen.js)
     return;
   }
   var d = draftFrom(full);

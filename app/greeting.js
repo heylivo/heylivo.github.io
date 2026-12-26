@@ -1051,12 +1051,18 @@
   window.livoAnswer = function (text, force, spoken) {
     if (back) back();
     kind = "own";
+    var g = force ? window.livoGuessed : null, before = window.livoLast;
+    window.livoEntry = null; window.livoWrong = 0;
+    if (window.livoLern) livoLern.ask(text);
     var r = answerBest(text, force, spoken);
+    if (window.livoWrong && kind === "talk" && window.livoLern) livoLern.wrong(); // "Das war falsch": livoLast ist noch die Antwort davor
+    // "Meinst du: …?" - "Ja" (oder gleich so gefragt): die erste Frage gehört zu dieser Antwort (lernen.js)
+    if (g && g.q && before && before.q && window.livoLern && window.livoEntry && livoEntry.q === g.q) livoLern.yes(before.q, livoEntry);
     if (force && kind !== "keep") window.livoGuessed = window.livoGuess; // gilt für die nächste Antwort ("Ja")
     // Quelle nicht unter der Antwort zeigen (24.12.2026 auf Wunsch, wie beim Wetter) - nur wer "Warum?" fragt, bekommt sie mit Link
     var src = window.livoSource;
     if (kind !== "keep") window.livoSource = null;
-    if (force && r && kind !== "keep") window.livoLast = { q: text, t: r, kind: kind, at: Date.now(), n: askNo, offer: window.livoOffer, src: src };
+    if (force && r && kind !== "keep") window.livoLast = { q: text, t: r, kind: kind, at: Date.now(), n: askNo, offer: window.livoOffer, src: src, entry: /^(katalog|wissen|about)$/.test(kind) ? window.livoEntry : null };
     return r;
   };
   function lastAnswer(my, text, k) { // späte Antwort (Wetter, Reise, Tag) als letzte Antwort merken
@@ -1084,7 +1090,7 @@
           window.livoLast = { q: two[0], t: a, kind: kind, at: Date.now(), n: askNo };
           ok = V.second(two[0], two[1]).some(function (q) { b = probe(q); if (missed(b) && window.livoKatalog && livoKatalog.close) { var c = livoKatalog.close(q); if (c) { b = c; kind = "katalog"; window.livoGuess = null; } } return !missed(b) && sync.test(kind) && !/…$/.test(b) && b !== a; });
         }
-        if (ok) { kind = "katalog"; window.livoOffer = window.livoSource = null; a += (/[.!?]$/.test(a) ? " " : ". ") + b; speak(null, a); return a; }
+        if (ok) { kind = "katalog"; window.livoOffer = window.livoSource = window.livoEntry = null; a += (/[.!?]$/.test(a) ? " " : ". ") + b; speak(null, a); return a; }
         lastAsk = ask0; ++askNo; // eine Antwort, die noch unterwegs ist, gilt nicht mehr
         if (window.livoPlaces && livoPlaces.clear) livoPlaces.clear();
       }
@@ -1150,7 +1156,7 @@
       hush = null; window.livoHold = 0;
       if (late) hold(l, a); else if (a) inLang(l, function () { speak(null, a); }); else { ++askNo; kind = "own"; a = answerAll(text, true, spoken) || ""; }
       heard.textContent = a;
-      if (window.livoLast) { livoLast.t = a; livoLast.kind = kind; livoLast.n = askNo; }
+      if (window.livoLast) { livoLast.t = a; livoLast.kind = kind; livoLast.n = askNo; livoLast.entry = late ? null : window.livoEntry; if (window.livoThumb) livoThumb(heard); }
     });
     kind = "katalog";
     return "…";
@@ -1206,7 +1212,7 @@
         if (r) { heard.textContent = r.text; lastAnswer(mine, r.text, "calc"); speak(null, r.text); return; }
         again = answerBest(typed, force, spoken, true) || "";
         heard.textContent = again;
-        if (window.livoLast && livoLast.n === mine) { livoLast.n = askNo; livoLast.t = again; livoLast.kind = kind; }
+        if (window.livoLast && livoLast.n === mine) { livoLast.n = askNo; livoLast.t = again; livoLast.kind = kind; livoLast.entry = window.livoEntry; if (window.livoThumb) livoThumb(heard); }
       });
       return way.now;
     }
@@ -1273,7 +1279,7 @@
     w.later.then(function (r) {
       var heard = document.getElementById("heard");
       if (my !== askNo || !askMode || !heard || listening) return; // oder es läuft schon die nächste Aufnahme
-      if (!r) { kind = "own"; heard.textContent = answerBest(text, force, spoken, true, answerNow); lastAnswer(my, heard.textContent, kind); return; } // doch keine Frage nach einem Ort
+      if (!r) { kind = "own"; heard.textContent = answerBest(text, force, spoken, true, answerNow); lastAnswer(my, heard.textContent, kind); if (window.livoLast) { livoLast.entry = window.livoEntry; if (window.livoThumb) livoThumb(heard); } return; } // doch keine Frage nach einem Ort
       r.text = r.text.replace(/\.\.(\s|$)/g, ".$1"); // "… until 10 p.m." ohne zweiten Punkt
       heard.textContent = r.text;
       lastAnswer(my, r.text, wk);

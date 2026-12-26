@@ -958,6 +958,7 @@
     for (var i = 0; i < KEYS.length; i++) {
       var k = KEYS[i];
       if (!m[k] || !hit(k)) continue;
+      if (k === "wrong") window.livoWrong = 1; // greeting.js meldet die letzte Antwort (lernen.js)
       if (k === "sorry" && asked) return { t: (window.livoLast && livoLast.t) || l.R.again0, keep: 1 }; // "Sorry?" = Wie bitte?
       if (k === "myname") return { t: say(l, window.livoName && livoName.get && livoName.get() ? "myname" : "myname0") };
       if (k === "quiet") { if (typeof livoStop === "function") livoStop(); return { t: say(l, k), mute: 1 }; } // nur anzeigen, nicht sprechen

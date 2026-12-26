@@ -121,6 +121,15 @@
     var q = simple(text), p = PET[lang()], r = p && !WHEN.test(q) ? q.replace(p, "$1$2") : q;
     return r !== q ? r : null;
   }
+  // Rückmeldung (lernen.js): "[-k39] frage" - dieselbe Kürzung und dieselben Ausnahmen wie bei log
+  function report(mark, text, l) {
+    text = pet(text) || text;
+    var db = client(), c = clean(text);
+    if (!db || (MINE[l] || MINE.en).test(simple(text)) || c.split(" ").length < 2 || sent[mark + c]) return false;
+    sent[mark + c] = 1;
+    db.from("livo_fragen").insert({ text: (mark + c).slice(0, 200), lang: l, land: country() || null }).then(function () {}, function () {});
+    return true;
+  }
   function log(text) {
     text = pet(text) || text;
     var db = client(), l = lang(), q = simple(text);
@@ -137,13 +146,14 @@
   function entries() {
     load();
     var l = lang(), c = country();
-    return rows && rows.l === l ? rows.list.filter(function (e) { return !e.land || e.land === c; }) : [];
+    return rows && rows.l === l ? rows.list.filter(function (e) { return (!e.land || e.land === c) && !(root.livoLern && livoLern.blocked("w", e.id)); }) : [];
   }
   function give(e, l) {
     // Unterhaltung (quelle "gespraech", seit 23.12.2026 vom monatlichen Lauf geschrieben): keine Quelle zeigen,
     // livoKind "talk" - dann antwortet "Warum?" (talk.js) "Einfach so …" statt "So steht es bei Wikipedia."
     var talk = e.quelle === "gespraech";
     root.livoKind = talk ? "talk" : "wissen";
+    root.livoEntry = talk || !e.id ? null : { k: "w", i: e.id, l: l, q: e.frage };
     // short: was unter der Antwort steht (klein, seit 21.12.2026), label: voller Name für Bildschirmleser
     root.livoSource = e.quelle && !talk ? { label: (SRC[l] || SRC.en) + ": " + e.quelle, short: /^Wikipedia/.test(e.quelle) ? "Wikipedia" : e.quelle, href: e.quelle_url || "" } : null;
     return e.antwort;
@@ -172,7 +182,7 @@
       var l = lang(), m = livoMl.get(text), h = m && m.db && m.db[0], e = h && shown[h[0]];
       return e && e.antwort && e.quelle !== "gespraech" && h[1] >= min && !(MINE[l] || MINE.en).test(simple(text)) ? { q: e.frage, s: h[1] } : null;
     },
-    pet: pet, load: load, tokens: tokens, score: score, best: best, simple: simple, clean: clean,
+    report: report, pet: pet, load: load, tokens: tokens, score: score, best: best, simple: simple, clean: clean,
     // Antwort aus der Datenbank (Quelle in livoSource für app.js) - sonst null, und die Frage wird gemeldet
     // other = letzte Suche vor dem Melden (Bedeutungssuche im Fragenkatalog, greeting.js)
     reply: function (text, other) {
