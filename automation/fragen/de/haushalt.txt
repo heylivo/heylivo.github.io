@@ -35,7 +35,7 @@
 # Öko-Test, nach Umweltbundesamt | https://www.oekotest.de/bauen-wohnen/optimal-lueften-im-winter-so-hoch-sollte-die-luftfeuchtigkeit-in-raeumen-sein_11709_1.html
 
 56 Wie warm sollte es in der Wohnung sein?
-~ raumtemperatur | ideale raumtemperatur | wie viel grad im schlafzimmer | wie viel grad im wohnzimmer | wie warm im schlafzimmer | heizung auf wie viel grad stellen | optimale temperatur wohnzimmer | wie warm im kinderzimmer | temperatur im bad | wie weit heizung im winter aufdrehen
+~ raumtemperatur | ideale raumtemperatur | wie viel grad im schlafzimmer | wie viel grad im wohnzimmer | wie warm im schlafzimmer | heizung auf wie viel grad stellen | optimale temperatur wohnzimmer | wie warm im kinderzimmer | temperatur im bad | wie weit heizung im winter aufdrehen | welche temperatur in der wohnung | wie warm soll die wohnung sein
 = Im Wohnzimmer etwa 20 Grad, im Schlafzimmer mindestens 16 Grad.
 > Heizung einstellen | y10-01
 # Stuttgarter Zeitung, nach Umweltbundesamt | https://www.stuttgarter-zeitung.de/panorama/so-bleibt-die-waerme-in-der-wohnung-richtiges-lueften-um-heizkosten-zu-sparen-79684470.html
@@ -599,7 +599,7 @@
 # Tipp
 
 527 Wie spare ich Heizkosten?
-~ heizkosten sparen | heizkosten senken | weniger heizen | heizung sparen | richtig heizen | heizkosten zu hoch | energie sparen beim heizen | beim heizen geld sparen | beim heizen sparen | weniger geld fürs heizen ausgeben
+~ heizkosten sparen | heizkosten senken | weniger heizen | heizung sparen | richtig heizen | heizkosten zu hoch | energie sparen beim heizen | beim heizen geld sparen | beim heizen sparen | weniger geld fürs heizen ausgeben | wie heize ich richtig | wie heizt man richtig
 = Ein Grad weniger spart rund 6 Prozent Heizenergie. Lüfte kurz statt mit gekipptem Fenster, stell nichts vor die Heizkörper und schließ nachts die Rollläden.
 > Heizung prüfen | y10-01
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
@@ -671,7 +671,7 @@
 # Tipp
 
 539 Woran denke ich beim Umzug?
-~ umzug checkliste | umzug was beachten | umzug planen | was muss ich beim umzug erledigen | umzug organisieren | checkliste umzug | ich ziehe um was muss ich tun
+~ umzug checkliste | umzug was beachten | umzug planen | was muss ich beim umzug erledigen | umzug organisieren | checkliste umzug | ich ziehe um was muss ich tun | wie ziehe ich ohne stress um | wie ziehe ich um ohne stress | umzug ohne stress | wie plane ich meinen umzug | tipps für den umzug
 = Kündige die alte Wohnung rechtzeitig, bestell Helfer und einen Transporter, gib Strom, Internet und Bank Bescheid und melde dich um. Richte bei der Post einen Nachsendeauftrag ein.
 > Umzug planen | l28
 # Tipp
@@ -1133,13 +1133,13 @@
 # Tipp
 
 1942 Welche Versicherungen brauche ich wirklich?
-~ wichtige versicherungen | brauche ich eine hausratversicherung | haftpflichtversicherung | private haftpflicht | berufsunfähigkeitsversicherung | welche versicherung ist sinnvoll
+~ wichtige versicherungen | haftpflichtversicherung | private haftpflicht | berufsunfähigkeitsversicherung | welche versicherung ist sinnvoll
 = Eine private Haftpflicht ist für alle wichtig, sie kostet oft unter 100 Euro im Jahr. Wer arbeitet, sollte über Berufsunfähigkeit nachdenken. Hausrat lohnt sich, wenn der Neukauf dich hart träfe.
 > Versicherungen prüfen | m12
 # Tipp
 
 1943 Was tun bei einem Wasserschaden?
-~ wasserschaden | wasser läuft aus der decke | rohrbruch | keller unter wasser
+~ wasserschaden | wasser läuft aus der decke | rohrbruch | keller unter wasser | wo melde ich einen wasserschaden | wasserschaden melden
 = Haupthahn zu, Strom im nassen Bereich aus und Wasser aufwischen. Mach Fotos, ruf Vermieter oder Hausverwaltung an und melde es sofort der Versicherung. Wirf nichts weg, bevor sie es gesehen hat.
 > Schaden der Versicherung melden | i1
 # Tipp
@@ -2241,3 +2241,15 @@
 = Ja, wenn du oft frisch kochst und dich gern Schritt für Schritt anleiten lässt. Er ist teuer, günstigere Geräte können vieles davon auch. Kochst du selten, reicht ein guter Topf und ein Pürierstab.
 > -
 # Tipp
+
+4190 Wie viel Strom verbraucht ein Kühlschrank?
+~ kühlschrank stromverbrauch | was kostet ein kühlschrank an strom | stromverbrauch kühlschrank im jahr | wie viel kwh braucht ein kühlschrank
+= Ein sparsamer etwa 90 Kilowattstunden im Jahr, das sind bei 40 Cent rund 36 Euro. Alte Geräte brauchen bis zu 330 Kilowattstunden, also mehr als das Dreifache.
+> -
+# co2online | https://www.co2online.de/energie-sparen/strom-sparen/strom-sparen-stromspartipps/stromverbrauch-kuehlschrank/
+
+4191 Wer zahlt, wenn die Waschmaschine ausläuft?
+~ waschmaschine ausgelaufen wer zahlt | waschmaschine ausgelaufen versicherung | wasserschaden durch waschmaschine | welche versicherung zahlt bei wasserschaden
+= Für deine eigenen Sachen meist die Hausratversicherung, für Schäden beim Nachbarn deine Haftpflicht und für Wände und Böden die Gebäudeversicherung. Mach Fotos und melde es sofort.
+> -
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/hausratversicherung

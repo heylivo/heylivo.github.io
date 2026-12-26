@@ -5,7 +5,7 @@
 # Tipp
 
 40 Wie viel Wasser brauche ich für Reis?
-~ reis wasser verhältnis | wie viel wasser auf eine tasse reis | reis kochen wie viel wasser | verhältnis reis zu wasser | reis kochen wasser | wie koche ich reis | eine tasse reis wie viel wasser | basmatireis wie viel wasser
+~ reis wasser verhältnis | wie viel wasser auf eine tasse reis | reis kochen wie viel wasser | verhältnis reis zu wasser | reis kochen wasser | wie koche ich reis | eine tasse reis wie viel wasser | basmatireis wie viel wasser | wie kocht man reis | reis kochen
 = Etwa doppelt so viel Wasser wie Reis. Auf eine Tasse Reis kommen also zwei Tassen Wasser.
 > Reis einkaufen | i7
 # Tipp
@@ -305,7 +305,7 @@
 # Tipp
 
 360 Wie lagere ich Bananen?
-~ bananen lagern | bananen werden schnell braun | bananen aufbewahren | bananen im kühlschrank | bananen länger frisch
+~ bananen lagern | bananen werden schnell braun | bananen aufbewahren | bananen im kühlschrank | bananen länger frisch | darf man bananen in den kühlschrank legen
 = Bei Zimmertemperatur und nicht neben Äpfeln, sonst reifen sie schneller. Braune Bananen eignen sich gut für Bananenbrot.
 > Bananen einkaufen | d7
 # Tipp
@@ -3647,7 +3647,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Sauerteig
 
 3814 Was ist Natron?
-~ natron | unterschied natron backpulver | natron zum putzen | kaiser natron | wofür ist natron gut
+~ natron | natron zum putzen | kaiser natron | wofür ist natron gut
 = Ein weißes Pulver, das mit Säure schäumt. Es lockert Teig mit Buttermilch, nimmt Gerüche auf und löst Angebranntes. Backpulver ist Natron mit eingebauter Säure.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Natriumhydrogencarbonat
@@ -3821,7 +3821,7 @@
 # DGE | https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/ | DE
 
 4127 Kann man Leitungswasser trinken?
-~ ist leitungswasser gesund | leitungswasser trinken | kann ich wasser aus dem hahn trinken | ist leitungswasser sauber | leitungswasser oder mineralwasser | darf man wasser aus der leitung trinken
+~ ist leitungswasser gesund | leitungswasser trinken | kann ich wasser aus dem hahn trinken | ist leitungswasser sauber | leitungswasser oder mineralwasser | darf man wasser aus der leitung trinken | ist leitungswasser trinkbar | darf man leitungswasser trinken
 = In Deutschland ja, es wird streng kontrolliert. Lass es kurz laufen, bis es kalt ist, wenn es länger in der Leitung stand. Im Urlaub fragst du am besten vor Ort nach.
 > -
 # Umweltbundesamt | https://www.umweltbundesamt.de/themen/wasser/trinkwasser | DE
@@ -3849,3 +3849,51 @@
 = Es riecht sauer oder faulig, fühlt sich schmierig an oder ist grünlich. Dann weg damit, auch Braten rettet es nicht. Hackfleisch isst du am besten am Kauftag.
 > -
 # Tipp
+
+4192 Wie lange muss ein Steak ruhen?
+~ steak ruhen lassen | muss ein steak ruhen | fleisch ruhen lassen | warum fleisch ruhen lassen
+= Etwa fünf Minuten, locker mit Alufolie bedeckt. So verteilt sich der Saft und läuft beim Anschneiden nicht aus.
+> -
+# Tipp
+
+4193 Kann ich Zucchini roh essen?
+~ zucchini roh | ist rohe zucchini giftig | darf man zucchini roh essen | sind bittere zucchini giftig | zucchini schmeckt bitter
+= Ja, zum Beispiel dünn gehobelt im Salat. Probier vorher ein kleines Stück: Schmeckt sie bitter, wirf sie ganz weg, denn dann kann sie giftig sein. Kochen hilft nicht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucchini
+
+4194 Kann man gekochte Eier einfrieren?
+~ gekochte eier einfrieren | hartgekochte eier einfrieren
+= Besser nicht, das Eiweiß wird zäh wie Gummi. Rohe Eier kannst du aber aufgeschlagen und verquirlt einfrieren.
+> -
+# Tipp
+
+4195 Was ist der Unterschied zwischen Backpulver und Natron?
+~ backpulver oder natron | ist natron backpulver | ist natron dasselbe wie backpulver | unterschied natron backpulver
+= Backpulver ist Natron, dem schon eine Säure beigemischt ist. Reines Natron braucht im Teig etwas Saures, zum Beispiel Joghurt, Buttermilch oder Zitrone.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backpulver
+
+4196 Wie viele Kalorien hat eine Banane?
+~ kalorien banane | banane kalorien | wie viel kcal hat eine banane | macht banane dick
+= Rund 95 Kilokalorien je 100 Gramm, eine geschälte Banane kommt also auf etwa 110.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dessertbanane
+
+4197 Wie viele Kalorien hat ein Ei?
+~ kalorien ei | wie viel kcal hat ein ei | wie viel eiweiß hat ein ei | kalorien gekochtes ei
+= Ein Ei in Größe M hat rund 80 Kilokalorien und gut 6 Gramm Eiweiß.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/H%C3%BChnerei
+
+4199 Wie viel Zucker kommt in den Kuchen?
+~ zucker im kuchen | wie viel zucker für einen kuchen | wie viel zucker in den rührkuchen | kuchen weniger zucker
+= Für einen Rührkuchen mit 250 Gramm Mehl etwa 150 bis 200 Gramm. Ein Viertel weniger merkt man kaum, viel weniger macht ihn trocken.
+> -
+# Tipp
+
+4205 Ist Honig gesünder als Zucker?
+~ ist honig gesund | honig oder zucker | wie gesund ist honig
+= Kaum. Honig besteht auch vor allem aus Zucker. Nimm ihn für den Geschmack und in kleinen Mengen, Babys unter einem Jahr dürfen keinen bekommen.
+> -
+# BZfE | https://www.bzfe.de/presse/pressemeldungen-archiv/sind-honig-ahornsirup-co-gesuender-als-zucker

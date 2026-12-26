@@ -125,7 +125,7 @@
 # Barmer | https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/fruehjahrsputz-in-der-hausapotheke-1153704
 
 215 Wo entsorge ich alte Medikamente?
-~ medikamente entsorgen | abgelaufene tabletten wegwerfen | alte tabletten entsorgen | medikamente wegwerfen | alte medikamente | abgelaufene medikamente entsorgen | dürfen tabletten in den müll | medikamente in die toilette
+~ medikamente entsorgen | abgelaufene tabletten wegwerfen | alte tabletten entsorgen | medikamente wegwerfen | alte medikamente | abgelaufene medikamente entsorgen | dürfen tabletten in den müll | medikamente in die toilette | wo gebe ich alte medikamente ab
 = Nie in die Toilette. In Deutschland je nach Ort gut verpackt in den Restmüll, sonst zum Schadstoffmobil oder Recyclinghof. Manche Apotheken nehmen sie an.
 > Alte Medikamente entsorgen | m12
 # aponet.de | https://www.aponet.de/artikel/hausapotheke-checken-so-lagern-und-entsorgen-sie-medikamente-richtig-31509 | DE
@@ -221,7 +221,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Was hilft beim Einschlafen?
-~ ich kann nicht schlafen | einschlafen | schlecht schlafen | ich schlafe schlecht | schlafprobleme | besser schlafen | schneller einschlafen | schlafstörungen | nachts wach liegen | ich liege nachts wach | wie kann ich besser einschlafen | wie schlafe ich schneller ein | wie schlafe ich besser ein
+~ ich kann nicht schlafen | einschlafen | schlecht schlafen | ich schlafe schlecht | schlafprobleme | besser schlafen | schneller einschlafen | schlafstörungen | nachts wach liegen | ich liege nachts wach | wie kann ich besser einschlafen | wie schlafe ich schneller ein | wie schlafe ich besser ein | wie werde ich müde | was macht müde | ich will müde werden
 = Geh immer zur gleichen Zeit ins Bett, nimm abends nur eine leichte Mahlzeit und meide Kaffee, Alkohol und spätes Bildschirmlicht. Hält es wochenlang an, sprich mit deiner Ärztin oder deinem Arzt.
 > Schlafenszeit | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -2663,7 +2663,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Placebo
 
 3620 Was ist Zöliakie?
-~ zöliakie | glutenunverträglichkeit | gluten | glutenfrei essen | weizen vertrage ich nicht
+~ zöliakie | glutenunverträglichkeit | gluten | glutenfrei essen | weizen vertrage ich nicht | wer darf kein gluten essen | wer muss glutenfrei essen
 = Eine Krankheit, bei der Gluten aus Weizen, Roggen und Gerste den Dünndarm entzündet. Dann hilft nur lebenslang glutenfrei essen. Lass dich testen, bevor du Gluten weglässt, sonst wird der Test falsch.
 > Arzttermin ausmachen | i7
 # Wikipedia | https://de.wikipedia.org/wiki/Zöliakie
@@ -2825,7 +2825,7 @@
 # DGE | https://www.dge.de/gesunde-ernaehrung/faq/vitamin-d/ | DE
 
 4072 Wie messe ich den Blutdruck richtig?
-~ blutdruck richtig messen | blutdruck messen wie geht das | wie misst man blutdruck | blutdruck selbst messen | blutdruck zu hause messen
+~ blutdruck richtig messen | blutdruck messen wie geht das | wie misst man blutdruck | blutdruck selbst messen | blutdruck zu hause messen | wie messe ich meinen blutdruck
 = Setz dich fünf Minuten ruhig hin und halte die Manschette auf Herzhöhe. Verlass dich nicht auf einen einzelnen Wert, miss mehrmals.
 > -
 # gesund.bund.de | https://gesund.bund.de/bluthochdruck | DE
@@ -2848,3 +2848,56 @@
 > -
 # gesund.bund.de | https://gesund.bund.de/fieber-bei-kindern | DE
 
+4178 Was hilft gegen Übelkeit?
+~ mir ist schlecht | mir ist übel | was hilft bei übelkeit | ich muss mich übergeben | was tun bei erbrechen | mir ist kotzübel | ich habe mich übergeben
+= Trink in kleinen Schlucken Tee oder Brühe. Essen erst wieder, wenn das Erbrechen vorbei ist. Zum Arzt, wenn nichts drin bleibt, Blut dabei ist oder es länger als drei Tage dauert. Bei Verwirrtheit ruf 112.
+> -
+# infektionsschutz.de | https://www.infektionsschutz.de/infektionen/krankheitsbilder/magen-darm-infektionen/
+
+4179 Warum knurrt der Magen?
+~ mein magen knurrt | magenknurren | wieso knurrt mein bauch | warum macht mein bauch geräusche
+= Der leere Magen zieht sich kräftig zusammen und drückt dabei die Luft darin. Das hörst du als Knurren. Es ist ganz normal.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Migrierender_motorischer_Komplex
+
+4180 Wie oft soll ich zum Hautarzt?
+~ wie oft muss man zum hautarzt | hautkrebsvorsorge wie oft | hautscreening ab wann | wie oft hautkrebs vorsorge | wann zum hautarzt
+= Gesetzlich Versicherte ab 35 können in Deutschland alle zwei Jahre zum Hautkrebs-Check. Verändert sich ein Leberfleck, geh sofort hin.
+> -
+# AOK | https://www.aok.de/pk/leistungen/krebsvorsorge-frueherkennung/hautkrebs/
+
+4181 Wie lange dauert eine Geburt?
+~ dauer geburt | wie lange dauern die wehen | wie viele stunden dauert eine geburt | wie lange dauert die erste geburt
+= Meist etwa 4 bis 18 Stunden. Beim ersten Kind dauert es in der Regel länger als bei den nächsten.
+> -
+# gesund.bund.de | https://gesund.bund.de/geburt
+
+4182 Wie schnell baut der Körper Alkohol ab?
+~ wie lange bleibt alkohol im blut | wann bin ich wieder nüchtern | wie lange dauert es bis alkohol abgebaut ist | wie lange braucht ein bier zum abbauen | kann ich morgens wieder fahren nach alkohol | wie schnell baut man alkohol ab | alkohol abbau pro stunde
+= Etwa 0,1 bis 0,2 Promille pro Stunde. Kaffee, Essen oder Schlaf machen es nicht schneller. Am Morgen kann also noch viel Alkohol im Blut sein, lass das Auto dann stehen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutalkoholkonzentration
+
+4183 Wie viel Zucker am Tag ist in Ordnung?
+~ wie viel zucker am tag | wie viel zucker darf man am tag essen | zucker pro tag | wie viel gramm zucker am tag
+= Höchstens etwa 50 Gramm zugesetzter Zucker am Tag, das sind rund 16 Stück Würfelzucker. Auch Honig, Sirup und Fruchtsaft zählen dazu.
+> -
+# DGE | https://www.dge.de/presse/pm/empfehlung-zur-maximalen-zuckerzufuhr-in-deutschland/
+
+4184 Was ist Gluten?
+~ was bedeutet gluten | wo ist gluten drin | gluten erklärung | was heißt glutenfrei | klebereiweiß
+= Ein Eiweiß aus Weizen, Roggen, Gerste und Dinkel. Es hält den Teig zusammen. Die meisten vertragen es gut, bei Zöliakie muss man es ganz meiden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gluten
+
+4185 Wann muss ich mit Fieber zum Arzt?
+~ ab wann mit fieber zum arzt | fieber wann zum arzt | wie lange fieber bis zum arzt | wie lange darf man fieber haben | fieber geht nicht weg | hohes fieber erwachsene
+= Wenn es länger als zwei Tage dauert oder über 39 Grad steigt. Bei Verwirrtheit, Atemnot oder steifem Nacken sofort. Ein Baby unter drei Monaten muss mit Fieber immer gleich zum Arzt.
+> -
+# Barmer | https://www.barmer.de/gesundheit-verstehen/wissen/krankheiten-a-z/fieber-1320032
+
+4200 Wann darf ich nach dem Zahnarzt wieder essen?
+~ wie lange muss ich nach dem zahnarzt warten bis ich essen darf | nach dem zahnarzt essen | essen nach betäubung zahnarzt | wie lange nach der füllung nicht essen | wann essen nach zahnarzt | wie lange hält die betäubung beim zahnarzt
+= Erst, wenn die Betäubung ganz weg ist, das kann ein paar Stunden dauern. Sonst beißt du dir leicht auf die Lippe oder verbrennst dich.
+> -
+# proDente | https://www.prodente.de/zaehne/behandlung/betaeuben.html

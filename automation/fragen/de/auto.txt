@@ -107,7 +107,7 @@
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
 
 189 Wo sehe ich den richtigen Reifendruck?
-~ richtiger reifendruck | welcher reifendruck | wie viel bar reifen | reifendruck tabelle | wie viel luft in die reifen
+~ richtiger reifendruck | welcher reifendruck | wie viel bar reifen | reifendruck tabelle | wie viel luft in die reifen | wie viel luftdruck brauchen meine reifen | wie viel bar in die reifen | welcher reifendruck ist richtig
 = Auf dem Aufkleber in der Fahrertür oder im Tankdeckel und im Handbuch. Mit voller Beladung brauchst du mehr Druck.
 > Reifendruck anpassen | i1
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/
@@ -125,7 +125,7 @@
 # ADAC | https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/tipps-zum-tanken/sprit-sparen-tipps/
 
 645 Mein Auto springt nicht an, was tun?
-~ batterie leer auto | autobatterie leer | auto startet nicht | auto klackt beim starten | motor springt nicht an | auto springt nicht an
+~ batterie leer auto | autobatterie leer | auto startet nicht | auto klackt beim starten | motor springt nicht an | auto springt nicht an | was tun wenn das auto nicht anspringt
 = Meist ist die Batterie leer. Schalte alles aus und lass dir Starthilfe geben: rotes Kabel von Plus zu Plus, schwarzes vom Spenderminus an blankes Metall am Motor. Sonst ruf den Pannendienst.
 > Autobatterie prüfen lassen | i1
 # Wikipedia | https://de.wikipedia.org/wiki/Starthilfekabel
@@ -311,7 +311,7 @@
 # Bußgeldkatalog | https://www.gesetze-im-internet.de/bkatv_2013/anlage.html | DE
 
 1624 Was kostet eine rote Ampel?
-~ rote ampel überfahren | rote ampel strafe | bei rot über die ampel | rotlichtverstoß | rote ampel bußgeld | geblitzt an der ampel | was passiert wenn ich bei rot fahre | bei rot über die ampel gefahren | was passiert wenn ich über rot fahre
+~ rote ampel überfahren | rote ampel strafe | bei rot über die ampel | rotlichtverstoß | rote ampel bußgeld | geblitzt an der ampel | was passiert wenn ich bei rot fahre | bei rot über die ampel gefahren | was passiert wenn ich über rot fahre | wie viele punkte gibt es für eine rote ampel | wie viel punkte bei rot | über rot gefahren | bin über rot gefahren was passiert | was kostet rote ampel
 = 90 Euro und einen Punkt. War die Ampel länger als eine Sekunde rot, sind es 200 Euro, zwei Punkte und ein Monat Fahrverbot.
 > -
 # Bußgeldkatalog | https://www.gesetze-im-internet.de/bkatv_2013/anlage.html | DE
@@ -359,7 +359,7 @@
 # Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__8.html | DE
 
 1949 Wie viel Alkohol darf man trinken und noch fahren?
-~ wie lange nach alkohol nicht fahren | wie schnell baut man alkohol ab | alkohol abbau pro stunde
+~ wie lange nach alkohol nicht fahren
 = Am besten gar keinen. Der Körper baut pro Stunde nur etwa 0,1 Promille ab, nach einem langen Abend bist du morgens oft noch nicht nüchtern. In der Probezeit und unter 21 gilt 0,0.
 > -
 # Straßenverkehrsgesetz | https://www.gesetze-im-internet.de/stvg/__24c.html | DE
@@ -783,3 +783,27 @@
 = Ganzjahresreifen passen, wenn du wenig, eher in der Stadt und ohne viel Schnee fährst. Fährst du viel oder in die Berge, sind Sommer- und Winterreifen sicherer. Für den Winter zählt das Schneeflocken-Zeichen.
 > -
 # Tipp
+
+4163 Wann darf ein Kind vorne sitzen?
+~ darf mein kind vorne sitzen | ab wann darf ein kind vorne sitzen | kind auf dem beifahrersitz | darf ein kind auf den beifahrersitz | ab welchem alter vorne sitzen
+= In Deutschland ist es mit passendem Kindersitz erlaubt. Den Sitz braucht ein Kind bis es zwölf ist oder 150 Zentimeter groß. Bei einer rückwärts gerichteten Babyschale muss der Airbag vorn aus sein.
+> -
+# Straßenverkehrs-Ordnung | https://www.gesetze-im-internet.de/stvo_2013/__21.html
+
+4165 Was mache ich mit einem Strafzettel?
+~ ich habe einen strafzettel bekommen | strafzettel bekommen | knöllchen bekommen | wie lange habe ich zeit einen strafzettel zu zahlen | muss ich den strafzettel bezahlen | strafzettel bezahlen
+= Bist du einverstanden, zahl ihn schnell, meist innerhalb einer Woche. Sonst kommt oft ein teurerer Bußgeldbescheid. Gegen den kannst du zwei Wochen lang Einspruch einlegen.
+> -
+# Gesetz über Ordnungswidrigkeiten | https://www.gesetze-im-internet.de/owig_1968/__67.html
+
+4166 Was kostet eine Tankfüllung?
+~ wie viel kostet volltanken | was kostet volltanken | tankfüllung kosten | wie viel kostet einmal volltanken
+= Rechne Liter mal Preis: 50 Liter zu 1,70 Euro sind 85 Euro. Den Preis von heute zeigt dir eine Tank-App. Abends ist es oft billiger als morgens.
+> -
+# Tipp
+
+4204 Was bringt eine Dashcam?
+~ dashcam | ist eine dashcam erlaubt | dashcam sinnvoll | lohnt sich eine dashcam | dashcam deutschland erlaubt | was ist eine dashcam
+= Sie filmt nach vorn aus dem Auto und kann nach einem Unfall als Beweis dienen. Dauernd alles zu filmen ist in Deutschland aber nicht erlaubt. Nimm eine, die nur kurz speichert und alte Bilder überschreibt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dashcam
