@@ -22,6 +22,10 @@ on:
         description: "Nur testen, nichts eintragen? yes/no"
         required: false
         default: "no"
+      rueck:
+        description: "Nur Rückmeldungen auswerten (mit dry = yes: Beispiele)? yes/no"
+        required: false
+        default: "no"
 
 permissions:
   contents: read
@@ -40,11 +44,12 @@ jobs:
       LIVO_MODEL: qwen2.5:7b
       SEED: ${{ inputs.seed }}
       DRY: ${{ inputs.dry }}
+      RUECK: ${{ inputs.rueck }}
     steps:
       - name: Bereit?
         id: ready
         run: |
-          if [ -n "$WISSEN_TOKEN" ] || { [ "$SEED" = "yes" ] && [ "$DRY" = "yes" ]; }; then
+          if [ -n "$WISSEN_TOKEN" ] || { [ "$SEED$RUECK" != "nono" ] && [ "$DRY" = "yes" ]; }; then
             echo "ok=true" >> "$GITHUB_OUTPUT"
           else
             echo "Das Secret WISSEN_TOKEN fehlt noch - nichts zu tun."
@@ -85,4 +90,5 @@ jobs:
           ARGS=""
           [ "$SEED" = "yes" ] && ARGS="$ARGS --seed"
           [ "$DRY" = "yes" ] && ARGS="$ARGS --dry"
+          [ "$RUECK" = "yes" ] && ARGS="$ARGS --rueck"
           node automation/wissen/livo_wissen.mjs $ARGS
