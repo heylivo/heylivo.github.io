@@ -1213,14 +1213,23 @@
     // Rechnen (rechnen.js): "5 Meilen in Kilometer", "20 Prozent von 80", "Wie viel Reis für 6 Personen?"
     var sum = force ? rechnen(text) : null;
     if (sum) { ++askNo; speak(null, sum); return sum; }
+    // "Kann ich hier einen Termin festlegen?": das macht "Hey Livo" (help.js)
+    var make = null;
+    try { make = force && window.livoAnlegen ? livoAnlegen(simple(text)) : null; } catch (e) { make = null; }
+    if (make) { ++askNo; kind = "help:add"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, make); return make; }
     var same = force ? katalog("exact", text) : null; // wörtlich eine Frage aus dem Katalog - vor Länderwissen ("Was bedeutet PS beim Auto?" ist nicht Pirmasens), Bedienung und Fristen
     if (same) { ++askNo; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, same); return same; }
     // Nachfrage zu einer Antwort aus dem Fragenkatalog: "Und bei Katzen?", "Und wie oft?"
     var country = force ? land(text) : null; // Länderwissen (laender.js): "Hauptstadt von Spanien", "Vorwahl Griechenland"
     if (country) return country;
+    var town = null; // Hafen, See, Fluss oder Meer in einer Stadt (stadt.js): "Hat Hamburg einen Hafen?"
+    try { town = force && window.livoStadt ? livoStadt(text) : null; } catch (e) { town = null; }
+    if (town) { ++askNo; kind = "calc"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, town); return town; }
     // Entfernung zwischen zwei Orten (weit.js). Keine zwei Orte gefunden: Die Frage läuft noch einmal ohne diesen Schritt
     var way = null;
     try { way = force && askMode && !noWay && typeof livoWeit === "function" ? livoWeit(text, simple(text)) : null; } catch (e) { way = null; }
+    // "Welche Währung hat Johannesburg?": erst den Ort suchen, dann das Land beantworten (stadt.js)
+    if (!way) try { way = force && askMode && !noWay && window.livoOrtLand ? livoOrtLand(text) : null; } catch (e) { way = null; }
     if (way) {
       var mine = ++askNo;
       kind = "calc";

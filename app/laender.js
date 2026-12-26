@@ -303,7 +303,31 @@
     return (job[l] = fetch("laender/" + l + ".json?v=" + VERSION).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
       .then(function (d) { put(l, d); }).catch(function () { job[l] = null; }));
   }
+  // Stadt statt Land (seit 26.12.2026): "Welche Währung hat Johannesburg?" - stadt.js sucht den Ort, FORCE = sein Land und der
+  // Satz ohne die Stadt. Nur für Fragen, bei denen Stadt und Land dieselbe Antwort haben (nicht Einwohner, Fläche, Hauptstadt).
+  var FORCE = null, CITY_OK = /^(?:cur|tel|lang|em|side|plug|eu|cont)$/;
+  function forced(rest, iso) {
+    var l = lang(), D = DB[l], o = D && D.all.filter(function (c) { return c.iso === iso; })[0], old = mem, r = null;
+    if (!o) return null;
+    FORCE = { o: o, rest: norm(rest) };
+    try { r = answer(rest); if (r && !(mem && mem.o === o && CITY_OK.test(mem.id))) r = null; } catch (e) { r = null; }
+    FORCE = null;
+    if (!r) mem = old;
+    return r;
+  }
+  // Welche Wörter könnten eine Stadt sein? Alles, ohne das der Satz eine ganze Länderfrage ist
+  function cities(text) {
+    var tok = String(text).split(/\s+/).filter(Boolean), out = [], n, i, old = mem;
+    if (tok.length < 2 || tok.length > 12) return out;
+    for (n = 1; n < 5 && !out.length; n++) for (i = 0; i + n <= tok.length; i++) {
+      var rest = tok.slice(0, i).concat(tok.slice(i + n)).join(" ");
+      if (rest && forced(rest, "IT")) out.push({ t: tok.slice(i, i + n).join(" ").replace(/^[^\p{L}]+|[^\p{L}]+$/gu, ""), rest: rest });
+    }
+    mem = old;
+    return out.filter(function (x) { return x.t.length > 2; });
+  }
   function find(s, D) {
+    if (FORCE) return FORCE;
     for (var i = 0; i < D.names.length; i++) {
       var x = D.names[i], m = new RegExp("(^| )" + esc(x[0]) + "(?= |$)").exec(s);
       if (m) return { o: x[1], region: x[2], rest: (s.slice(0, m.index) + " " + s.slice(m.index + m[0].length)).replace(/\s+/g, " ").trim() };
@@ -466,7 +490,7 @@
       }
     }
     var want = function (t) { for (var j = 0; j < X.qx.length; j++) { var y = X.qx[j][1].exec(t); if (y) return { id: X.qx[j][0], rest: cut(t, y) }; } return null; };
-    f = seek(s, D.rx);
+    f = FORCE || seek(s, D.rx);
     i = want(f ? f.rest : s);
     if (!f && i && /^(cap|cont)$/.test(i.id) && (f = seek(s, D.caps2))) {                                      // "Wien ist die Hauptstadt von …?", "Wo liegt Madrid?"
       if (!bare(f.rest.replace(rx(X.q[i.id]), " "), X, X.extra[i.id] + "|" + X.q.cap)) return null;
@@ -525,5 +549,5 @@
     return (f.region ? SAY[l].region(f.region, o) : "") + r;
   }
 
-  root.livoLand = { load: load, put: put, answer: answer, forget: function () { mem = null; } };
+  root.livoLand = { cities: cities, inLand: forced, load: load, put: put, answer: answer, forget: function () { mem = null; } };
 })(typeof window !== "undefined" ? window : globalThis);

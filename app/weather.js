@@ -185,7 +185,7 @@
   function choose(list, d, shown) {
     var h = home(), best = list.slice().sort(function (a, b) { return score(b) - score(a); })[0];
     function score(o) { return (o[4] + 1) * (o[3] === h ? 3 : 1) / (1 + list.indexOf(o) * 0.5); }
-    return { n: shown || best[5], lat: best[0] / 100, lon: best[1] / 100, tz: d.z[best[2]], cc: best[3] };
+    return { n: shown || best[5], lat: best[0] / 100, lon: best[1] / 100, tz: d.z[best[2]], cc: best[3], pop: best[4] };
   }
   // Inseln (inseln.js): Es gilt das Wetter im Hauptort. "Insel Kreta", "l'île d'Elbe", "Capri Adası'nda" ebenso wie "Kreta"
   var ISLES = null, ISLE_TOWN = { ithaca: "US", madera: "US", guadalupe: "MX" }; // wer dort wohnt, meint die gleichnamige Stadt
@@ -380,8 +380,10 @@
     });
   }
 
+  // "Soll man einen Schirm dabeihaben, wenn es regnet?" fragt allgemein, nicht nach der Vorhersage (26.12.2026)
+  var IF_RAIN = /(^|\s)(?:(?:wenn?|falls|sobald) (?:es )?(?:mal |stark |viel |draussen )?(?:regnet|schneit|gewittert|sturmt|regen)|(?:when|if|whenever) (?:it )?(?:is |s |it's )?(?:rains|raining|snows|snowing|pouring)|(?:αν|οταν|εαν) (?:βρεχει|χιονιζει)|(?:si|cuando) (?:llueve|nieva)|(?:s'il|quand il|lorsqu'il|si il) (?:pleut|neige)|(?:se|quando) (?:piove|nevica|chove|chover|neva|nevar|esta a chover)|(?:als|wanneer) het (?:regent|sneeuwt)|(?:jesli|jezeli|gdy|kiedy|jak) (?:pada|leje|sniezy)|(?:yagmur|kar) (?:yagarsa|yaginca|yagdiginda|yagarken))(?=\s|$)/;
   function isWeather(q) {
-    return X.q.test(q) && !(X.not && X.not.test(q)) && !/(^|\s)(dr|doktor|doctor|dottor\S*|docteur|herr|frau|mr|mrs|ms|signor|signora)\s/.test(q); // "… bei Dr. Regen"
+    return X.q.test(q) && !IF_RAIN.test(q) && !(X.not && X.not.test(q)) && !/(^|\s)(dr|doktor|doctor|dottor\S*|docteur|herr|frau|mr|mrs|ms|signor|signora)\s/.test(q); // "… bei Dr. Regen"
   }
 
   // Ort und Vorhersage für die Fragen in day.js (Tagesüberblick, Termin, Frost, trockene Tage) und travel.js (Sonne)
