@@ -38,6 +38,7 @@
 // Aufruf: node automation/wissen/livo_wissen.mjs [--dry] [--seed] | --gespraech | --probe
 //   --dry        nichts eintragen oder löschen, Ergebnis nur im Protokoll
 //   --seed       Startfragen aus automation/wissen/seed.json mit verarbeiten
+//   --themen     Test ohne Netz: Wie gut werden Fragen den Themen zugeordnet (Abschnitt "Was fehlt Livo?")?
 //   --rueck      nur die Rückmeldungen auswerten; mit --dry die Beispiele aus automation/wissen/seed-rueck.json
 //   --gespraech  monatlich: vorgemerkte Unterhaltungsfragen beantworten
 //   --probe      Probelauf Unterhaltung mit automation/wissen/seed-gespraech.json, ohne Datenbank; Ergebnis als Issue
@@ -281,19 +282,19 @@ async function main() {
     // ohne Land, nach 90 Tagen gelöscht); sonst Wissensfrage
     if (isJoke(q)) { // Witze: nicht beantworten, nur vormerken, damit die Frage 90 Tage nicht neu bearbeitet wird
       neu.push({ lang: g.lang, land: null, frage: W.clean(q), varianten: [], antwort: "", status: "keine", quelle: "gespraech:witz" });
-      existing.push({ lang: g.lang, land: null, frage: q, varianten: [], status: "keine" });
+      existing.push({ lang: g.lang, land: null, frage: q, varianten: [], status: "keine", quelle: "gespraech:witz" });
       stats.witz++; done.push(...g.ids); continue;
     }
     if (aboutHeylivo(q)) { // über heylivo: nicht raten, nur vormerken (siehe oben)
       neu.push({ lang: g.lang, land: null, frage: W.clean(q), varianten: [], antwort: "", status: "keine", quelle: "heylivo" });
-      existing.push({ lang: g.lang, land: null, frage: q, varianten: [], status: "keine" });
+      existing.push({ lang: g.lang, land: null, frage: q, varianten: [], status: "keine", quelle: "heylivo" });
       stats.heylivo++; done.push(...g.ids); continue;
     }
     const kind = await suggest(g.lang, q, g.land, await toEnglish(g.lang, q));
     if (kind.art === "persoenlich") { stats.persoenlich++; done.push(...g.ids); continue; }
     if (kind.art === "gespraech") {
       neu.push({ lang: g.lang, land: null, frage: W.clean(q), varianten: [], antwort: "", status: "keine", quelle: "gespraech" });
-      existing.push({ lang: g.lang, land: null, frage: q, varianten: [], status: "keine" });
+      existing.push({ lang: g.lang, land: null, frage: q, varianten: [], status: "keine", quelle: "gespraech" });
       stats.gespraech++; done.push(...g.ids); continue;
     }
     // Quellen: heylivo-Texte (Vorlagen, Hilfe) und Wikipedia
@@ -338,7 +339,7 @@ async function main() {
   }
   const saved = neu.length || done.length ? await fn("POST", { neu: neu.map(({ beleg, grund, ...e }) => e), erledigt: done }) : {};
   if (!saved) { log("Eintragen fehlgeschlagen."); process.exit(1); }
-  await overview(live, held, saved.neu || [], stats.heylivo);
+  await overview(live, held, saved.neu || [], stats.heylivo, luecken(existing));
 }
 
 // ---------- Rückmeldungen aus der App (app/lernen.js, seit 26.12.2026) ----------
@@ -384,6 +385,35 @@ async function judgeOnce(lang, question, eng, known, answer, extra) {
 Return only JSON: {"personal": false, "passt": true, "frage": "..."}${extra}`,
     `MESSAGE: ${question}${eng}\n\nKNOWN QUESTION: ${known}\nANSWER: ${answer}`);
 }
+// ---------- Was fehlt Livo? (seit 26.12.2026) ----------
+// Fragen ohne sichere Antwort (status keine, höchstens 90 Tage alt) nach den Themen des Fragenkatalogs zählen. In der Übersicht
+// stehen nur Zahlen, nie die Fragen: Sie haben keine Antwort und sind deshalb nicht öffentlich (Datenschutzerklärung).
+const THEMA = { auto: "Auto", behoerden: "Behörden und Recht", familie: "Familie und Kinder", garten: "Garten und Pflanzen", geld: "Geld und Verträge", gesundheit: "Gesundheit", haushalt: "Haushalt",
+  haustiere: "Haustiere", heylivo: "heylivo", kochen: "Kochen und Lebensmittel", masse: "Maße und Zahlen", reisen: "Reisen", technik: "Technik", termine: "Feste und Termine", wissen: "Allgemeinwissen" };
+const themen = {};
+function thema(lang, frage, ohne) { // Wörter der Frage: in welchen Themen kommen sie vor? ohne = Nummer, die nicht mitzählt (Test)
+  if (!themen[lang]) {
+    const m = themen[lang] = { w: new Map(), n: {} };
+    for (const r of catalog(lang).values()) { m.n[r.thema] = (m.n[r.thema] || 0) + 1; for (const t of W.tokens(r.f.join(" ") + " " + r.a, lang)) { if (!m.w.has(t)) m.w.set(t, new Map()); const x = m.w.get(t); if (!x.has(r.thema)) x.set(r.thema, new Set()); x.get(r.thema).add(r.i); } }
+  }
+  const M = themen[lang], sum = {};
+  for (const t of W.tokens(frage, lang)) {
+    const x = M.w.get(t); if (!x) continue;
+    const p = [...x].map(([k, s]) => [k, (s.size - (s.has(ohne) ? 1 : 0)) / Math.sqrt(M.n[k])]), all = p.reduce((a, b) => a + b[1], 0), docs = [...x.values()].reduce((a, s) => a + s.size, 0);
+    if (all > 0) for (const [k, v] of p) sum[k] = (sum[k] || 0) + v / all / Math.log(2 + docs);
+  }
+  const top = Object.entries(sum).sort((a, b) => b[1] - a[1]);
+  return top[0] && top[0][1] > 0 && (!top[1] || top[0][1] > 1.15 * top[1][1]) ? top[0][0] : "";
+}
+function luecken(eintraege) {
+  const c = {};
+  for (const e of eintraege) if (e.status === "keine" && !/^gespraech(:witz|:nein)?$|^heylivo$/.test(e.quelle || "")) {
+    const lang = LANGS.includes(e.lang) ? e.lang : "de", k = thema(lang, e.frage) || "andere", x = c[k] = c[k] || { n: 0, l: {} };
+    x.n++; x.l[lang] = (x.l[lang] || 0) + 1;
+  }
+  return Object.entries(c).sort((a, b) => b[1].n - a[1].n).map(([k, x]) => ({ thema: THEMA[k] || "Andere Themen", n: x.n, sprachen: Object.entries(x.l).sort((a, b) => b[1] - a[1]).map(([l, n]) => `${l} ${n}`).join(", ") }));
+}
+
 // Zweite, unabhängige Prüfung: Fragen beide dasselbe? (andere Fragestellung als judge, damit nicht derselbe Fehler zweimal durchgeht)
 async function twin(lang, a, b) {
   const [x, y] = [await toEnglish(lang, a), await toEnglish(lang, b)];
@@ -471,7 +501,7 @@ async function rueck(rows, existing) {
 // Übersicht als GitHub-Issue: was neu in der App ist (mit Beleg aus der Quelle; "/loeschen 12" nimmt eine heraus) und was
 // die zweite Prüfung zurückgehalten hat (mit Grund; "/ok 12" gibt sie trotzdem frei) - livo-wissen-befehle.yml.
 // Nur allgemein formulierte Fragen - nie Text der Nutzer.
-async function overview(live, held, ids, about = 0) {
+async function overview(live, held, ids, about = 0, fehlt = []) {
   const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;
   if ((!live.length && !held.length && !about) || !repo || !token) return;
   const gh = (p, body) => fetch(`https://api.github.com/repos/${repo}${p}`, { method: "POST", headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "User-Agent": UA }, body: JSON.stringify(body) });
@@ -488,6 +518,8 @@ async function overview(live, held, ids, about = 0) {
     `Der graue Kasten zeigt jeweils den Satz aus der Quelle, auf den sich die Antwort stützt.` +
     (about ? `\n\n**${about} neue ${about === 1 ? "Frage" : "Fragen"} über heylivo** konnte Livo nicht beantworten. Den Text zeigt diese öffentliche Seite nicht: ` +
       `Supabase → Table Editor → \`livo_wissen\` → Filter \`quelle\` = \`heylivo\`.` : "") +
+    (fehlt.length ? `\n\n## Was Livo noch fehlt\n\nFragen der letzten 90 Tage ohne sichere Antwort, ungefähr nach Thema sortiert. Du musst nichts tun. Sag Claude Code „Schließe die Lücken von Livo“, dann kommen passende Antworten in den Fragenkatalog.\n\n` +
+      `| Thema | Fragen | Sprachen |\n|---|---|---|\n${fehlt.map(x => `| ${x.thema} | ${x.n} | ${x.sprachen} |`).join("\n")}` : "") +
     (live.length ? `\n\n## In der App\n\n${live.map(item).join("\n\n---\n\n")}` : "") +
     (held.length ? `\n\n## Nicht in der App (von der zweiten Prüfung zurückgehalten)\n\nFreiwillig: Ist eine davon doch richtig, kommentiere \`/ok 12\` – ` +
       `dann kommt sie in die App. Sonst verfällt sie nach 90 Tagen.\n\n${held.map(item).join("\n\n---\n\n")}` : "");
@@ -663,4 +695,8 @@ async function issue(label, title, body) {
   await gh("/issues", { title, body, labels: [label] });
 }
 
+if (ARGS.has("--themen")) { // Test: Hauptfragen des Katalogs einordnen, ohne dass der Eintrag selbst mitzählt
+  for (const l of LANGS) { let n = 0, ok = 0, leer = 0; for (const r of catalog(l).values()) if (r.i % 4 === 0) { const t = thema(l, r.f[0], r.i); n++; if (!t) leer++; else if (t === r.thema) ok++; } log(`${l}: ${ok}/${n - leer} richtig (${Math.round(100 * ok / (n - leer))} %), offen gelassen ${Math.round(100 * leer / n)} %`); }
+  process.exit(0);
+}
 (PROBE ? probe() : TALK ? gespraech() : main()).catch(e => { console.log("Fehler:", e && e.message); process.exit(1); });
