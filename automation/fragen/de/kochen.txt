@@ -2237,7 +2237,7 @@
 # Tipp
 
 1177 Wie backe ich einen einfachen Kuchen?
-~ einfacher kuchen | rührkuchen rezept | schneller kuchen | kuchen backen einfach | kuchen für anfänger | kuchen mit wenig zutaten | marmorkuchen | kastenkuchen rezept | rezept für einen schnellen kuchen | kuchenrezept | welchen kuchen kann ich backen
+~ einfacher kuchen | rührkuchen rezept | schneller kuchen | kuchen backen einfach | kuchen für anfänger | kuchen mit wenig zutaten | marmorkuchen | kastenkuchen rezept | rezept für einen schnellen kuchen | kuchenrezept | welchen kuchen kann ich backen | was brauche ich für einen kuchen | zutaten für einen kuchen | rührkuchen grundrezept
 = Rühr 250 Gramm weiche Butter mit 200 Gramm Zucker und vier Eiern schaumig. Dann 300 Gramm Mehl, ein Päckchen Backpulver und etwas Milch dazu. Bei 175 Grad etwa 50 Minuten backen.
 > Zutaten für Kuchen einkaufen | i1
 # Tipp
@@ -3773,7 +3773,73 @@
 # Tipp
 
 4015 Was ist der Unterschied zwischen Butter und Margarine?
-~ unterschied butter margarine | butter oder margarine | was ist margarine | woraus besteht margarine
+~ unterschied butter margarine | butter oder margarine | was ist margarine | woraus besteht margarine | was ist besser butter oder margarine | butter oder margarine was ist besser
 = Butter wird aus Milch gemacht, genauer aus Rahm. Margarine besteht vor allem aus Pflanzenölen und Wasser. Beide haben ähnlich viel Fett.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Margarine
+
+4084 Was ist der Unterschied zwischen Weichkäse und Hartkäse?
+~ weichkäse hartkäse | was ist weichkäse | was ist hartkäse | unterschied hartkäse weichkäse | welcher käse ist weichkäse | welcher käse ist hartkäse
+= Weichkäse reift nur einige Wochen und ist innen weich, zum Beispiel Brie. Hartkäse reift Monate und hält länger, zum Beispiel Emmentaler oder Parmesan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%A4se
+
+4085 Was ist der Unterschied zwischen Mehl Type 405 und 550?
+~ mehl 405 oder 550 | mehl type 405 | mehl type 550 | was bedeutet die zahl beim mehl | was heißt type beim mehl | welches mehl für kuchen | welches mehl für brot | welches mehl für pizza
+= Die Zahl zeigt, wie viele Mineralstoffe drin sind. 405 ist fein und gut für Kuchen und Plätzchen. 550 ist etwas kräftiger und gut für Brötchen, Pizza und helles Brot.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mehl
+
+4086 Was ist der Unterschied zwischen Marmelade und Konfitüre?
+~ marmelade oder konfitüre | was ist konfitüre | was ist marmelade | unterschied konfitüre marmelade | konfitüre marmelade gelee
+= Im Alltag meint beides dasselbe. Im Laden darf nur Aufstrich aus Zitrusfrüchten Marmelade heißen, alles andere heißt Konfitüre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Konfit%C3%BCre
+
+4087 Was ist der Unterschied zwischen Mandarine und Clementine?
+~ mandarine oder clementine | was ist eine clementine | unterschied clementine mandarine | clementine mandarine
+= Die Clementine ist eine Kreuzung aus Mandarine und Orange. Sie hat fast keine Kerne und schmeckt süßer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Clementine_(Frucht)
+
+4088 Was ist der Unterschied zwischen Aprikose und Pfirsich?
+~ aprikose oder pfirsich | unterschied pfirsich aprikose | was ist eine aprikose | was ist eine marille
+= Die Aprikose ist kleiner, orange und eher fest. Der Pfirsich ist größer, saftiger und hat eine pelzige Haut. In Österreich heißt die Aprikose Marille.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aprikose
+
+4089 Wie grille ich ein Steak?
+~ steak grillen | wie lange steak grillen | steak auf dem grill | wie wird ein steak zart | steak grillen wie lange pro seite
+= Hol es 30 Minuten vorher aus dem Kühlschrank. Grill es heiß, etwa 2 bis 3 Minuten pro Seite. Danach 5 Minuten am Rand ruhen lassen und erst dann schneiden.
+> -
+# Tipp
+
+4124 Was ist gesünder, Reis oder Nudeln?
+~ reis oder nudeln | nudeln oder reis | was macht weniger dick reis oder nudeln | sind nudeln ungesund | ist reis gesünder als nudeln
+= Beides liefert ähnlich viel Energie. Gesünder ist jeweils die Vollkornsorte, sie hat mehr Ballaststoffe und macht länger satt.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/ | DE
+
+4127 Kann man Leitungswasser trinken?
+~ ist leitungswasser gesund | leitungswasser trinken | kann ich wasser aus dem hahn trinken | ist leitungswasser sauber | leitungswasser oder mineralwasser | darf man wasser aus der leitung trinken
+= In Deutschland ja, es wird streng kontrolliert. Lass es kurz laufen, bis es kalt ist, wenn es länger in der Leitung stand. Im Urlaub fragst du am besten vor Ort nach.
+> -
+# Umweltbundesamt | https://www.umweltbundesamt.de/themen/wasser/trinkwasser | DE
+
+4128 Was ist besser, frisches oder gefrorenes Gemüse?
+~ was ist besser gefrorenes oder frisches gemüse | ist tiefkühlgemüse gesund | tk gemüse oder frisch | gefrorenes gemüse gesund | hat gefrorenes gemüse vitamine
+= Beides ist gut. Tiefkühlgemüse wird gleich nach der Ernte eingefroren und behält viele Vitamine. Frisches ist am besten, wenn du es schnell isst.
+> -
+# Tipp
+
+4129 Was ist der Unterschied zwischen Käse und Quark?
+~ käse oder quark | was ist quark | ist quark käse | unterschied quark käse | quark oder frischkäse
+= Quark ist auch ein Käse, nämlich ein frischer, der nicht reift. Darum ist er weich und mild. Anderer Käse liegt Wochen bis Monate und wird kräftiger.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quark_(Lebensmittel)
+
+4130 Wie wird Schokolade gemacht?
+~ wie wird schokolade hergestellt | woraus wird schokolade gemacht | woraus besteht schokolade | herstellung von schokolade | wie macht man schokolade aus kakao
+= Kakaobohnen werden vergoren, getrocknet, geröstet und fein gemahlen. Dazu kommen Zucker, Kakaobutter und oft Milchpulver. Die Masse wird lange gerührt und in Formen gegossen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade

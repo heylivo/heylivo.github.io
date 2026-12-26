@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 113; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 114; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -887,6 +887,13 @@
     some: function (g) {
       var d = data[lang()], a = d ? d.list.filter(function (y) { return y.r.g === g && y.r.f[0].length < 60; }) : [], n = Math.floor(Math.random() * a.length), m = a.length;
       return m > 1 ? [a[n].r.f[0], a[(n + 1 + Math.floor(Math.random() * (m - 1))) % m].r.f[0]] : [];
+    },
+    // Anfang einer Frage ("was hilft gegen Schimmel" -> "… in der Wohnung"): die kürzeste passende Frage, für die Fragemuster in vor.js
+    begins: function (text) {
+      var d = data[lang()], n = simple(text) + " ", best = "";
+      if (!d || n.split(" ").length < 5) return "";
+      Object.keys(d.exact).forEach(function (k) { if (k.indexOf(n) === 0 && (!best || k.length < best.length) && free(d.exact[k])) best = k; });
+      return best;
     },
     // wörtlich eine Frage über heylivo selbst: gleich antworten, vor Ortssuche, "Hey Livo" und den eigenen Fristen
     own: function (text) { var l = lang(), n = simple(text), r = null; if (data[l]) data[l].list.some(function (y) { return y.r.g === "heylivo" && free(y.r) && y.r.f.some(function (f) { return simple(f) === n; }) && (r = y.r); }); return r ? give(r) : null; },

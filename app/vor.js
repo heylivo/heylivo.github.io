@@ -203,7 +203,39 @@
     return top >= MIN[0] && top - here >= MIN[1] && top - second >= MIN[2] ? best : "";
   }
 
+  // Fragemuster (26.12.2026): dieselbe Frage, anders gebaut - "Wie werde ich Ameisen los?" ist "Was hilft gegen Ameisen?". Die umgebaute
+  // Frage muss selbst zu einer Antwort passen, sonst gilt sie nicht
+  var ART = "(?:(?:die|den|das|der|dem|einen|eine|ein|einem|einer|meine[nmrs]?|mein|unsere[nmr]?|unser|diese[nmrs]?|lästige[nr]?|nervige[nr]?) )?";
+  var WAYS = { de: [
+    ["^(?:wie|womit) (?:werde|werd|kriege|krieg|bekomme|bekomm|wird|bekommt|kriegt) (?:ich|man|wir) " + ART + "(.+?)(?: (?:in|im|am|auf|aus) .+)? (?:wieder |schnell |endlich |am besten )*(?:los|weg)$", ["was hilft gegen $1"]],
+    ["^(?:wie|womit) (?:bekomme|kriege|krieg|bekomm) (?:ich|man) " + ART + "(\\S+) (?:aus|von|vom) .+(?: raus| weg| heraus)?$", ["was hilft gegen $1"]],
+    ["^(?:wie|womit) (?:vertreibe|bekämpfe|stoppe|verhindere|verscheuche|beseitige|behandle|lindere) ich " + ART + "(.+)$", ["was hilft gegen $1"]],
+    ["^was (?:kann|soll|muss|darf) (?:ich|man) (?:gegen|bei) " + ART + "(.+?) (?:tun|machen|nehmen|unternehmen)$", ["was hilft gegen $1", "was hilft bei $1"]],
+    ["^(?:was (?:mache|tue|tu|mach) ich|was tun|was ist gut|was wirkt|welches (?:mittel|hausmittel) (?:hilft|wirkt)|(?:ein )?(?:hausmittel|mittel|tipps?)) (?:gegen|bei) " + ART + "(.+)$", ["was hilft gegen $1", "was hilft bei $1"]],
+    ["^(?:ich habe|ich hab|wir haben|hab|habe) (?:so |ganz |sehr |immer |oft |ständig )?(?:starke |schlimme |viele )?(\\S+)(?: was (?:tun|kann ich tun|soll ich tun|hilft|mache ich))?$", ["was hilft gegen $1", "was hilft bei $1"]],
+    ["^(?:was ist (?:besser|gesünder|billiger|günstiger|schneller|größer|teurer|stärker)|soll ich (?:lieber )?|lieber|was nehme ich (?:lieber|besser)) " + ART + "(\\S+) oder " + ART + "(\\S+)$", ["was ist besser $1 oder $2", "was ist der unterschied zwischen $1 und $2", "$1 oder $2"]],
+    ["^(?:was (?:unterscheidet)|worin unterscheiden sich|unterschied|wo ist der unterschied(?: zwischen)?|wo liegt der unterschied(?: zwischen)?) " + ART + "(.+?) (?:und|von|vom|oder) " + ART + "(\\S+)$", ["was ist der unterschied zwischen $1 und $2"]],
+    ["^(?:lohnt|rechnet|rentiert) sich (.+?)(?: (?:noch|wirklich|eigentlich|für mich|überhaupt))*$", ["lohnt sich $1", "brauche ich $1"]],
+    ["^(?:ist|sind) (.+?) (?:sinnvoll|nötig|notwendig|empfehlenswert|zu empfehlen|gut|eine gute idee)$", ["brauche ich $1", "lohnt sich $1"]],
+    ["^(?:brauche|brauch|benötige) ich (?:wirklich |unbedingt |eigentlich )?(.+)$", ["lohnt sich $1", "was ist $1"]],
+    ["^(?:wo) (?:finde|sehe|steht|seh|find) (?:ich )?(.+)$", ["wo finde ich $1", "wo steht $1", "wie finde ich $1"]],
+    ["^(?:wo|bei wem|wie) (?:beantrage|bekomme|kriege|bestelle) ich (.+)$", ["wo beantrage ich $1", "wie beantrage ich $1", "wo bekomme ich $1", "wie bekomme ich $1"]],
+    ["^was (?:passiert|ist|droht|geschieht|mache ich)(?: mir)?,? (?:wenn|falls) (?:ich|man) (.+)$", ["was passiert wenn ich $1", "was passiert wenn man $1"]],
+    ["^(?:woran|wie|wodurch) (?:merke|sehe|erkenne|merkt|sieht|erkennt|weiß) (?:ich|man),? (.+)$", ["woran erkenne ich $1", "wie erkenne ich $1"]],
+    ["^(?:kannst du mir (?:sagen|erklären|verraten)|weißt du|sag mir|erklär mir|erkläre mir|ich (?:möchte|will|wollte) (?:gerne |gern |mal )?wissen|ich frage mich),? (.+)$", ["$1"]],
+    ["^(?:erklär|erkläre|erklär mir|erkläre mir|definition|bedeutung von|was heißt|was versteht man unter|was meint man mit) (.+)$", ["was ist $1", "was bedeutet $1"]]
+  ].map(function (x) { return [new RegExp(x[0], "i"), x[1]]; }) };
+  function ways(text) {
+    var out = [], t = String(text).replace(/[?!.,;:„“"]+/g, " ").replace(/\s+/g, " ").trim(), same = norm(t);
+    (WAYS[LANG] || []).forEach(function (w) {
+      var m = w[0].exec(t); if (!m) return;
+      w[1].forEach(function (p) { var x = p.replace(/\$(\d)/g, function (a, i) { return m[+i] || ""; }).trim(); if (norm(x) !== same && out.indexOf(x) < 0) out.push(x); });
+    });
+    return out.slice(0, 4);
+  }
+
   window.livoVor = {
+    ways: ways,
     city: city, strong: function (t) { return placed(t, false); },
     tidy: function (t) { return T[LANG] ? tidy(t) : ""; }, parts: parts, placed: placed, tongue: tongue,
     // Fassungen für den Fall, dass Livo auf die Frage selbst nichts weiß - die beste zuerst
@@ -217,7 +249,8 @@
       if (b && window.livoKatalog && livoKatalog.fixed) { var f = livoKatalog.fixed(b); if (f && out.indexOf(f) < 0) out.push(f); }
       // "Mein Wasserkocher ist verkalkt. Was kann ich tun?": der Satz, der etwas sagt
       String(text).split(/(?<=\p{L}{2})[.!?;]\s+/u).map(end).forEach(function (x, i, all) { if (all.length > 1 && split(x).length > 2 && out.indexOf(x) < 0) out.push(x); });
-      return out.slice(0, 5);
+      var w = ways(text);
+      return w.length ? w.concat(out.filter(function (x) { return w.indexOf(x) < 0; })).slice(0, 7) : out.slice(0, 5);
     },
     // für die Bedeutungssuche (ml.js): alles, was vielleicht gefragt wird
     all: function (text) { var p = parts(text) || [], o = p.slice(0, 2); this.tries(text).forEach(function (x) { if (o.indexOf(x) < 0) o.push(x); }); return (p.length ? o.slice(0, 2).concat(this.second(p[0], p[1]).filter(function (x) { return x !== p[1]; }).slice(0, 3)) : o).slice(0, 5); },

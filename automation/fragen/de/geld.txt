@@ -131,7 +131,7 @@
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/von-widerruf-bis-umtausch-wenn-sie-mit-der-ware-nicht-zufrieden-sind-5117 | DE
 
 1020 Wie hoch ist der Rundfunkbeitrag?
-~ was kostet die gez | rundfunkbeitrag | gez gebühren | wie viel kostet der rundfunkbeitrag im monat | muss ich gez zahlen | muss jeder in der wg gez zahlen | gez für zweitwohnung | rundfunkbeitrag wg
+~ was kostet die gez | rundfunkbeitrag | gez gebühren | wie viel kostet der rundfunkbeitrag im monat | muss ich gez zahlen | muss jeder in der wg gez zahlen | gez für zweitwohnung | rundfunkbeitrag wg | muss ich rundfunkbeitrag zahlen | wer muss rundfunkbeitrag zahlen
 = 18,36 Euro im Monat für jede Wohnung, egal wie viele Leute dort wohnen. In einer WG zahlt also nur einer. Für die Zweitwohnung kannst du dich befreien lassen.
 > Rundfunkbeitrag zahlen | m3
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/digitale-welt/fernsehen/rundfunkbeitrag-anmelden-die-wichtigsten-fragen-und-antworten-5793 | DE
@@ -185,7 +185,7 @@
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/so-klappt-der-wechsel-zu-einem-neuen-energieanbieter-85945 | DE
 
 1086 Was mache ich beim Umzug mit dem Stromvertrag?
-~ strom ummelden | stromvertrag umzug | strom beim umzug | strom abmelden bei umzug | stromvertrag kündigen umzug | wie melde ich strom um | gas ummelden umzug | stromanbieter umzug mitteilen | wann strom ummelden
+~ strom ummelden | stromvertrag umzug | strom beim umzug | strom abmelden bei umzug | stromvertrag kündigen umzug | wie melde ich strom um | gas ummelden umzug | stromanbieter umzug mitteilen | wann strom ummelden | muss ich beim umzug den stromanbieter wechseln | strom beim umzug kündigen | stromanbieter beim umzug wechseln
 = Sag deinem Anbieter so früh wie möglich Bescheid, am besten sechs Wochen vorher. Bietet er dir am neuen Wohnort nicht dieselben Bedingungen an, kommst du aus dem Vertrag heraus. Notiere am Umzugstag beide Zählerstände.
 > Strom ummelden | l42
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/was-passiert-beim-umzug-mit-stromvertrag-oder-gasvertrag-10915 | DE
@@ -431,7 +431,7 @@
 # Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__309.html | DE
 
 2683 Was kostet Schwarzfahren?
-~ ohne fahrschein erwischt | ticket vergessen kontrolle | fahrkarte vergessen | erhöhtes beförderungsentgelt | 60 euro bahn
+~ ohne fahrschein erwischt | ticket vergessen kontrolle | fahrkarte vergessen | erhöhtes beförderungsentgelt | 60 euro bahn | was passiert wenn ich schwarzfahre | was passiert wenn ich ohne fahrkarte fahre
 = Bis zu 60 Euro. Hattest du ein gültiges persönliches Ticket nur nicht dabei, zeig es innerhalb einer Woche vor, dann wird es deutlich günstiger.
 > Ticket nachträglich vorzeigen | i2
 # Verordnung über Beförderungsbedingungen | https://www.gesetze-im-internet.de/befbedv/__9.html | DE
@@ -515,7 +515,7 @@
 # Zivilprozessordnung | https://www.gesetze-im-internet.de/zpo/__850k.html | DE
 
 3331 Wie eröffne ich ein Konto?
-~ konto eröffnen | girokonto eröffnen
+~ konto eröffnen | girokonto eröffnen | was brauche ich um ein konto zu eröffnen | unterlagen konto eröffnen
 = Mit Ausweis in der Filiale oder online per Video. Vergleich vorher die Gebühren. Lehnt die Bank ab, beantrag ein Basiskonto, darauf hat jeder Verbraucher mit rechtmäßigem Aufenthalt in der EU Anspruch.
 > Konto eröffnen | i3
 # Zahlungskontengesetz | https://www.gesetze-im-internet.de/zkg/__31.html | DE
@@ -735,3 +735,99 @@
 = Ein Vertrag zwischen Gewerkschaft und Arbeitgebern über Lohn, Urlaub und Arbeitszeit. Er gilt für Mitglieder und oft für den ganzen Betrieb. Frag den Betriebsrat, ob einer gilt.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tarifvertrag | DE
+
+4073 Was ist Skonto?
+~ skonto | skonto bedeutung | was heißt skonto | zwei prozent skonto | was bedeutet 2 prozent skonto
+= Ein Rabatt, wenn du eine Rechnung schnell bezahlst. „2 Prozent Skonto in 14 Tagen“ heißt: Zahlst du in dieser Zeit, darfst du 2 Prozent abziehen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Skonto
+
+4074 Was ist die Schufa?
+~ schufa | wer ist die schufa | was macht die schufa | wozu gibt es die schufa | was bedeutet schufa
+= Eine private Firma, die Daten darüber sammelt, wie zuverlässig jemand zahlt. Banken, Händler und Vermieter fragen dort nach, bevor sie einen Vertrag machen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schufa | DE
+
+4075 Was ist der Unterschied zwischen Kaltmiete und Warmmiete?
+~ kaltmiete warmmiete | was ist kaltmiete | was ist warmmiete | unterschied kalt und warmmiete | was heißt warmmiete | was gehört zur warmmiete
+= Die Kaltmiete ist nur für die Wohnung. Bei der Warmmiete sind Heizung und Nebenkosten schon dabei. Strom und Internet zahlst du meist extra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bruttowarmmiete | DE
+
+4076 Was ist der Unterschied zwischen Girokonto und Tagesgeldkonto?
+~ girokonto oder tagesgeld | was ist ein girokonto | was ist ein tagesgeldkonto | was ist tagesgeld | unterschied girokonto tagesgeld | wozu ein tagesgeldkonto
+= Mit dem Girokonto zahlst du im Alltag: Gehalt, Miete, Karte. Das Tagesgeldkonto ist zum Sparen, es bringt Zinsen und du kommst jederzeit an dein Geld.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tagesgeldkonto
+
+4077 Was ist der Unterschied zwischen EC-Karte und Kreditkarte?
+~ ec karte oder kreditkarte | unterschied girocard kreditkarte | was ist eine girocard | was ist eine kreditkarte | debitkarte oder kreditkarte | unterschied debitkarte kreditkarte
+= Bei der EC-Karte, heute Girocard, geht das Geld gleich vom Konto ab. Bei der Kreditkarte wird oft erst später gesammelt abgebucht. Im Ausland und für Mietwagen brauchst du häufig eine Kreditkarte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreditkarte
+
+4078 Wie mache ich eine Überweisung?
+~ überweisung machen | wie überweise ich geld | geld überweisen | wie geht eine überweisung | was brauche ich für eine überweisung | online überweisen
+= Öffne die App deiner Bank und tippe auf „Überweisung“. Trag Name, IBAN, Betrag und Verwendungszweck ein, prüf alles und gib den Auftrag frei. Ohne App hilft dir die Filiale.
+> -
+# Tipp
+
+4079 Wie kündige ich das Fitnessstudio?
+~ mitgliedschaft im fitnessstudio kündigen | wie komme ich aus dem fitnessvertrag raus | fitnessvertrag kündigen | kündigungsfrist fitnessstudio | gym kündigen | wann kann ich mein fitnessstudio kündigen | fitnessstudio kündigen
+= Schriftlich, eine E-Mail reicht meist. Bei Verträgen ab März 2022 gilt höchstens ein Monat Frist zum Ende der Laufzeit. Danach kannst du jederzeit mit einem Monat Frist kündigen.
+> -
+# BGB § 309 Nr. 9 | https://www.gesetze-im-internet.de/bgb/__309.html | DE
+
+4080 Wie kündige ich Netflix?
+~ netflix kündigen | netflix abo beenden | netflix abo kündigen | wie beende ich netflix | wie komme ich aus netflix raus
+= Melde dich im Browser bei Netflix an, öffne dein Konto und geh auf „Mitgliedschaft verwalten“. Dort tippst du auf „Kündigen“. Die App zu löschen reicht nicht.
+> -
+# Netflix | https://help.netflix.com/de/node/407
+
+4102 Lohnt sich eine Steuererklärung?
+~ lohnt sich die steuererklärung | bringt eine steuererklärung geld | wie viel geld bekommt man von der steuer zurück | soll ich eine steuererklärung machen | steuererklärung freiwillig lohnt sich das
+= Meistens ja. Im Durchschnitt gibt es in Deutschland gut 1.200 Euro zurück. Freiwillig hast du dafür vier Jahre Zeit.
+> -
+# Statistisches Bundesamt | https://www.destatis.de/DE/Themen/Staat/Steuern/Lohnsteuer-Einkommensteuer/im-fokus-steuererklaerung.html | DE
+
+4103 Was passiert, wenn ich die Steuererklärung zu spät abgebe?
+~ steuererklärung zu spät | steuererklärung vergessen | verspätungszuschlag steuer | strafe steuererklärung zu spät | was kostet eine verspätete steuererklärung
+= Dann kann das Finanzamt einen Zuschlag verlangen: mindestens 25 Euro für jeden angefangenen Monat. Schaffst du es nicht, bitte vorher um mehr Zeit.
+> -
+# Abgabenordnung § 152 | https://www.gesetze-im-internet.de/ao_1977/__152.html | DE
+
+4104 Ist Gold oder Silber teurer?
+~ was ist teurer gold oder silber | ist gold teurer als silber | gold oder silber | was ist mehr wert gold oder silber | warum ist gold teurer als silber
+= Gold ist viel teurer als Silber, weil es seltener ist. Der Preis ändert sich jeden Tag.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Goldpreis
+
+4125 Brauche ich eine Unfallversicherung?
+~ lohnt sich eine unfallversicherung | was ist eine unfallversicherung | unfallversicherung sinnvoll | private unfallversicherung | was zahlt die unfallversicherung
+= Sie zahlt Geld, wenn nach einem Unfall ein Schaden am Körper bleibt. Wichtiger ist meist eine Absicherung gegen Berufsunfähigkeit, denn die häufigste Ursache sind Krankheiten.
+> -
+# Tipp
+
+4136 Was ist besser, mieten oder kaufen?
+~ was ist besser miete oder kauf | wohnung mieten oder kaufen | haus kaufen oder mieten | lohnt sich ein eigenheim | lohnt sich eine eigentumswohnung | soll ich eine wohnung kaufen
+= Kaufen passt, wenn du lange bleiben willst, sicher verdienst und mindestens 20 Prozent und die Nebenkosten selbst hast. Mieten hält dich beweglich, und Reparaturen zahlt der Vermieter.
+> -
+# Tipp
+
+4137 Was passiert, wenn ich die Miete nicht zahle?
+~ miete nicht bezahlt | ich kann meine miete nicht zahlen | kündigung wegen mietrückstand | mietschulden was tun | zwei mieten im rückstand
+= Bei zwei Monatsmieten Rückstand kann der Vermieter fristlos kündigen. Red sofort mit ihm und frag beim Jobcenter, beim Sozialamt oder bei der Schuldnerberatung nach Hilfe.
+> -
+# BGB § 543 | https://www.gesetze-im-internet.de/bgb/__543.html | DE
+
+4138 Wie viel verdient man in einem Beruf?
+~ wie viel verdient ein busfahrer | busfahrer gehalt | was verdient ein lehrer | was verdient eine krankenschwester | wie viel verdient ein polizist | was verdient ein koch | was verdient ein arzt | wie viel verdient ein lkw fahrer | gehalt berufe vergleichen
+= Das hängt von Ort, Erfahrung und Tarif ab. Im Entgeltatlas der Agentur für Arbeit findest du für fast jeden Beruf den üblichen Lohn, auch nach Bundesland.
+> -
+# Agentur für Arbeit | https://web.arbeitsagentur.de/entgeltatlas/ | DE
+
+4145 Was passiert, wenn ich einen Vertrag nicht rechtzeitig kündige?
+~ was passiert wenn ich nicht rechtzeitig kündige | kündigungsfrist verpasst | kündigung vergessen | ich habe die kündigungsfrist verpasst | vertrag hat sich verlängert | zu spät gekündigt
+= Dann läuft er weiter. Bei den meisten Verträgen ab März 2022 kommst du danach jederzeit mit einem Monat Frist heraus. Ältere Verträge und Versicherungen können sich um ein ganzes Jahr verlängern.
+> -
+# BGB § 309 Nr. 9 | https://www.gesetze-im-internet.de/bgb/__309.html | DE

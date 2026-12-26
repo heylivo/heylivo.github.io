@@ -95,7 +95,7 @@
 # Tipp
 
 684 Wie sage ich einen Termin höflich ab?
-~ termin absagen text | absage schreiben | höflich absagen | einladung absagen | wie sage ich ab | absage formulieren | treffen absagen
+~ termin absagen text | absage schreiben | höflich absagen | einladung absagen | wie sage ich ab | absage formulieren | treffen absagen | wie sage ich jemandem ab | wie sage ich höflich ab | verabredung absagen
 = So früh und kurz wie möglich: „Leider schaffe ich es am Dienstag nicht. Können wir einen neuen Termin finden?“ Eine lange Erklärung brauchst du nicht.
 > Termin absagen | i0
 # Tipp
@@ -359,7 +359,7 @@
 # Tipp
 
 1929 Wie finde ich ein gutes Fitnessstudio?
-~ fitnessstudio | fitnessstudio vertrag | fitnessstudio kosten | fitnessstudio kündigen | probetraining
+~ fitnessstudio | fitnessstudio vertrag | fitnessstudio kosten | probetraining
 = Mach ein Probetraining zu der Zeit, zu der du sonst gehst. Achte auf Preis, Laufzeit, Weg und Betreuung. Trag dir gleich das Datum ein, bis wann du kündigen musst.
 > Fitnessstudio kündigen | l30
 # Tipp

@@ -1,5 +1,5 @@
 128 Wie oft sollte ich ein Backup machen?
-~ backup machen | datensicherung wie oft | wie oft daten sichern | handy backup wie oft | wie oft computer sichern | backup | computer sichern | externe festplatte sichern
+~ backup machen | datensicherung wie oft | wie oft daten sichern | handy backup wie oft | wie oft computer sichern | backup | computer sichern | externe festplatte sichern | wie oft handy sichern | wie oft muss ich mein handy sichern
 = Am besten automatisch jeden Tag, sonst mindestens einmal im Monat. Heb wichtige Daten an zwei Orten auf.
 > Backup machen | m1
 # BSI | https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html
@@ -1329,3 +1329,51 @@
 = Ein Gemisch aus Benzin und Luft wird im Zylinder gezündet und drückt einen Kolben nach unten. Das dreht die Räder. Ein Diesel zündet ohne Kerze, nur durch Druck und Hitze.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ottomotor
+
+4092 Was ist der Flugmodus?
+~ flugmodus | wozu ist der flugmodus | was macht der flugmodus | flugzeugmodus | handy im flugzeug ausschalten | muss ich im flugzeug den flugmodus einschalten
+= Er schaltet Telefon, Internet und meist auch Bluetooth im Handy auf einmal aus. WLAN und Bluetooth kannst du danach wieder einschalten. Im Flugzeug solltest du ihn einschalten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flugmodus
+
+4093 Was ist der Unterschied zwischen WLAN und Internet?
+~ wlan oder internet | unterschied internet wlan | wlan aber kein internet | was bedeutet wlan
+= WLAN ist nur die Funkverbindung vom Handy zum Router. Das Internet kommt über die Leitung in den Router. Darum kann das WLAN da sein, obwohl das Internet nicht geht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wireless_Local_Area_Network
+
+4094 Wie sperre ich eine Nummer?
+~ nummer sperren | anrufer blockieren | wie blockiere ich jemanden | unerwünschte anrufe sperren | telefonnummer sperren iphone | telefonnummer sperren android
+= Öffne die Anrufliste und tippe auf die Nummer. iPhone: das „i“ und dann „Kontakt blockieren“. Android: Nummer antippen oder halten und dann „Blockieren“.
+> -
+# Tipp
+
+4095 Wie mache ich ein Backup vom Handy?
+~ handy backup | handy sichern wie geht das | backup iphone | backup android | wie sichere ich mein handy | daten vom handy sichern
+= iPhone: Einstellungen, deinen Namen antippen, dann „iCloud“ und „iCloud-Backup“. Android: Einstellungen, „Google“ und dann „Sicherung“. Am besten im WLAN und mit Ladekabel.
+> -
+# Tipp
+
+4113 Was ist besser, Laptop oder Tablet?
+~ laptop oder tablet | tablet oder laptop | unterschied laptop tablet | brauche ich ein tablet oder einen laptop | tablet statt laptop
+= Zum Schreiben und Arbeiten ein Laptop, denn er hat Tastatur und volle Programme. Zum Surfen, Lesen und Filme schauen reicht ein Tablet, es ist leichter und hält oft länger durch.
+> -
+# Tipp
+
+4114 Muss ich mein Handy manchmal ausschalten?
+~ was passiert wenn ich mein handy nie ausschalte | handy nie ausschalten | soll man das handy ausschalten | wie oft handy neu starten | ist es schlimm wenn das handy immer an ist | handy nachts ausschalten
+= Schaden nimmt es nicht. Starte es aber etwa einmal pro Woche neu, dann läuft es meist flüssiger und Updates werden fertig.
+> -
+# Tipp
+
+4115 Wo sehe ich mein Datenvolumen?
+~ wie viel datenvolumen habe ich noch | datenvolumen anzeigen | datenverbrauch sehen | wie viel internet habe ich noch am handy | datenvolumen prüfen
+= Am genauesten in der App deines Anbieters. Den Verbrauch zeigt auch dein Handy: iPhone unter „Mobilfunk“, Android unter „Netzwerk und Internet“ oder „Verbindungen“.
+> -
+# Tipp
+
+4144 Was ist der Unterschied zwischen eBay und Kleinanzeigen?
+~ ebay oder kleinanzeigen | wo verkaufe ich besser ebay oder kleinanzeigen | wo kann ich sachen verkaufen | wo verkaufe ich gebrauchte sachen
+= Bei Kleinanzeigen verkaufst du meist an Leute in der Nähe, zum festen Preis oder verhandelbar. Bei eBay erreichst du Käufer überall, auch mit Auktion und Versand.
+> -
+# Tipp

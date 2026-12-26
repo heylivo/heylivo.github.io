@@ -317,7 +317,7 @@
 # Bußgeldkatalog | https://www.gesetze-im-internet.de/bkatv_2013/anlage.html | DE
 
 1625 Was kostet Falschparken?
-~ falschparken | strafzettel falschparken | knöllchen | parkverbot strafe | falsch geparkt | bußgeld parken | parken auf dem gehweg strafe
+~ falschparken | strafzettel falschparken | knöllchen | parkverbot strafe | falsch geparkt | bußgeld parken | parken auf dem gehweg strafe | was passiert wenn ich falsch parke | strafe falsch parken
 = Je nach Stelle meist 10 bis 55 Euro. Auf Geh- und Radwegen sind es 55 Euro, bei Behinderung oder Gefahr mehr.
 > -
 # Bußgeldkatalog | https://www.gesetze-im-internet.de/bkatv_2013/anlage.html | DE
@@ -365,7 +365,7 @@
 # Straßenverkehrsgesetz | https://www.gesetze-im-internet.de/stvg/__24c.html | DE
 
 1950 Was kostet zu schnelles Fahren?
-~ zu schnell gefahren | geblitzt | geblitzt was nun | bußgeld geschwindigkeit | blitzer strafe | wie lange dauert ein blitzerbescheid
+~ zu schnell gefahren | geblitzt | geblitzt was nun | bußgeld geschwindigkeit | blitzer strafe | wie lange dauert ein blitzerbescheid | was passiert wenn ich zu schnell fahre | strafe zu schnell gefahren
 = In der Stadt bei 11 bis 15 km/h zu viel 50 Euro, ab 21 zu viel 115 Euro und ein Punkt, ab 31 dazu ein Monat Fahrverbot. Der Brief kommt meist in zwei bis drei Wochen, spätestens nach drei Monaten.
 > -
 # Bußgeldkatalog | https://www.gesetze-im-internet.de/bkatv_2013/anlage.html | DE
@@ -377,7 +377,7 @@
 # Straßenverkehrsgesetz | https://www.gesetze-im-internet.de/stvg/__29.html | DE
 
 1952 Wie melde ich ein Auto an?
-~ auto anmelden | auto ummelden | kfz zulassung | was brauche ich um ein auto anzumelden | wunschkennzeichen | evb nummer
+~ auto anmelden | auto ummelden | kfz zulassung | was brauche ich um ein auto anzumelden | wunschkennzeichen | evb nummer | wo melde ich mein auto an | was brauche ich für die zulassung | zulassungsstelle was mitnehmen
 = Bei der Zulassungsstelle oder online. Du brauchst Ausweis, Fahrzeugschein und Fahrzeugbrief, die eVB-Nummer der Versicherung, Kontodaten für die Steuer und einen gültigen TÜV. Buch vorher einen Termin.
 > Termin bei der Zulassungsstelle | i2
 # Tipp
@@ -758,4 +758,28 @@
 ~ fahrradbremse einstellen | fahrrad bremst schlecht | bremsbeläge fahrrad wechseln | bremszug nachstellen
 = Dreh an der kleinen Schraube am Bremshebel heraus, dann greift die Bremse früher. Sind die Beläge fast glatt, tausch sie. Bist du unsicher, lass es in der Werkstatt machen.
 > Bremsen prüfen | m3
+# Tipp
+
+4116 Lohnt sich ein Elektroauto?
+~ lohnt sich ein e auto | elektroauto oder benziner | e auto oder verbrenner | soll ich ein elektroauto kaufen | elektroauto ja oder nein | sind elektroautos besser
+= Vor allem, wenn du zu Hause oder bei der Arbeit günstig laden kannst. Strom und Wartung kosten dann meist weniger. Fährst du oft sehr weit oder kannst nur unterwegs laden, rechne genau nach.
+> -
+# Tipp
+
+4117 Wo finde ich die Fahrgestellnummer?
+~ wo steht die fahrgestellnummer | fahrzeug identifikationsnummer finden | wo steht die fin | was ist die fin beim auto | fahrgestellnummer im fahrzeugschein | fin nummer auto
+= Im Fahrzeugschein beim Buchstaben E. Sie hat 17 Zeichen und steht auch am Auto selbst, oft unten an der Windschutzscheibe oder im Motorraum.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrzeug-Identifizierungsnummer | DE
+
+4119 Woran erkenne ich, dass die Autobatterie leer ist?
+~ woran merke ich dass die batterie leer ist | auto springt schlecht an | anzeichen batterie defekt auto | muss die autobatterie getauscht werden
+= Der Motor dreht beim Starten langsam oder klickt nur, und das Licht wird schwach. Lass sie in der Werkstatt prüfen, nach etwa fünf Jahren ist ein Tausch oft fällig.
+> -
+# Tipp
+
+4135 Was ist besser, Sommerreifen oder Ganzjahresreifen?
+~ sommerreifen oder ganzjahresreifen | winterreifen oder ganzjahresreifen | lohnen sich ganzjahresreifen | sind ganzjahresreifen gut | allwetterreifen | ganzjahresreifen
+= Ganzjahresreifen passen, wenn du wenig, eher in der Stadt und ohne viel Schnee fährst. Fährst du viel oder in die Berge, sind Sommer- und Winterreifen sicherer. Für den Winter zählt das Schneeflocken-Zeichen.
+> -
 # Tipp

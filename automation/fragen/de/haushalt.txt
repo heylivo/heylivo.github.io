@@ -77,7 +77,7 @@
 # Tipp
 
 86 Wann entlüftet man die Heizung?
-~ heizung entlüften | wie oft heizung entlüften | heizung gluckert | heizkörper wird nicht warm entlüften | heizkörper entlüften | heizkörper gluckert | heizkörper oben kalt | heizung macht geräusche | wie entlüfte ich die heizung
+~ heizung entlüften | wie oft heizung entlüften | heizung gluckert | heizkörper wird nicht warm entlüften | heizkörper entlüften | heizkörper gluckert | heizkörper oben kalt | heizung macht geräusche | wann heizung entlüften
 = Wenn sie gluckert oder oben kalt bleibt. Prüf das am besten im Oktober und schau danach auf den Druck der Anlage.
 > Heizung entlüften | y10-01
 # ADAC | https://www.adac.de/rund-ums-haus/energie/spartipps/heizung-entlueften/
@@ -275,7 +275,7 @@
 # Tipp
 
 393 Wie oft taut man den Gefrierschrank ab?
-~ gefrierschrank abtauen | gefrierfach abtauen | gefrierschrank vereist | eis im gefrierfach | gefriertruhe abtauen wie oft | wann gefrierschrank abtauen | gefrierschrank enteisen | Mein Kühlschrank ist vereist
+~ gefrierschrank abtauen | gefrierfach abtauen | gefrierschrank vereist | eis im gefrierfach | gefriertruhe abtauen wie oft | wann gefrierschrank abtauen | gefrierschrank enteisen | Mein Kühlschrank ist vereist | wie oft gefrierschrank abtauen
 = Etwa ein- bis zweimal im Jahr oder wenn sich deutlich Eis gebildet hat. Mit wenig Eis verbraucht er auch weniger Strom.
 > Gefrierschrank abtauen | m6
 # Tipp
@@ -293,7 +293,7 @@
 # Tipp
 
 396 Was hilft gegen Motten im Kleiderschrank?
-~ kleidermotten | motten im schrank | motten in der kleidung | löcher im pullover | motten bekämpfen | mottenschutz | motten loswerden
+~ kleidermotten | motten im schrank | motten in der kleidung | löcher im pullover | motten bekämpfen | mottenschutz | motten loswerden | was hilft gegen kleidermotten
 = Räum den Schrank aus, sauge ihn und wasch alles, was geht. Wolle legst du für eine Woche in einer Tüte ins Gefrierfach.
 > Schrank auf Motten prüfen | m1
 # Tipp
@@ -305,7 +305,7 @@
 # Tipp
 
 398 Was hilft gegen Ameisen in der Wohnung?
-~ ameisen in der wohnung | ameisen in der küche | ameisen bekämpfen | ameisenstraße | ameisen loswerden | ameisen im haus
+~ ameisen in der wohnung | ameisen in der küche | ameisen bekämpfen | ameisenstraße | ameisen loswerden | ameisen im haus | was hilft gegen ameisen
 = Räum offene Lebensmittel weg, wisch die Laufwege mit Essigwasser ab und dichte die Ritze ab, durch die sie kommen.
 > Ameisen kontrollieren | i7
 # Tipp
@@ -1901,7 +1901,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Wärmepumpe
 
 3533 Was ist eine Photovoltaikanlage?
-~ photovoltaik | solaranlage dach | lohnt sich photovoltaik | stromspeicher | strom selbst machen
+~ photovoltaik | solaranlage dach | stromspeicher | strom selbst machen
 = Solarzellen auf dem Dach machen aus Licht Strom. Es lohnt sich am meisten, wenn du viel davon selbst nutzt. Hol dir drei Angebote und lass das Dach prüfen.
 > Angebote für Solar holen | i7
 # Wikipedia | https://de.wikipedia.org/wiki/Photovoltaikanlage
@@ -2197,5 +2197,41 @@
 4010 Wie bekomme ich Kaugummi aus den Haaren?
 ~ kaugummi in den haaren | kaugummi klebt im haar | kind hat kaugummi im haar | Ich habe Kaugummi in den Haaren
 = Massier etwas Speiseöl oder Butter ein, bis der Kaugummi weich wird, und kämm ihn vorsichtig heraus. Danach die Haare gut waschen.
+> -
+# Tipp
+
+4090 Wie taue ich den Gefrierschrank ab?
+~ gefrierschrank abtauen wie geht das | wie taut man das gefrierfach ab | gefrierfach schnell abtauen | eis im gefrierschrank entfernen | gefriertruhe abtauen
+= Räum ihn aus und zieh den Stecker. Leg Handtücher davor und stell eine Schüssel mit heißem Wasser hinein. Lös das Eis nie mit einem Messer. Danach auswischen, trocknen und wieder einschalten.
+> -
+# Tipp
+
+4091 Wie falte ich ein Hemd?
+~ hemd falten | hemd zusammenlegen | wie legt man ein hemd zusammen | hemden ohne falten in den koffer | hemd knitterfrei falten
+= Knöpf es zu und leg es mit den Knöpfen nach unten hin. Klapp beide Seiten mit den Ärmeln nach hinten und falte es von unten zweimal nach oben.
+> -
+# Tipp
+
+4107 Lohnt sich eine Solaranlage?
+~ lohnt sich eine pv anlage | lohnt sich solar auf dem dach | rechnet sich eine solaranlage | soll ich mir eine solaranlage kaufen | wann lohnt sich eine solaranlage | lohnt sich photovoltaik
+= Meist ja, vor allem wenn du viel vom Strom selbst verbrauchst. Entscheidend sind ein sonniges Dach und ein guter Preis, vergleich darum mehrere Angebote.
+> -
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574 | DE
+
+4108 Was hilft gegen Schimmel in der Wohnung?
+~ schimmel an der wand | schimmel in der wohnung | schimmel im schlafzimmer | schimmel entfernen wand | schimmel hinter dem schrank | schimmel in der ecke | wie bekämpfe ich schimmel | was hilft gegen schimmel
+= Kleine Stellen wischst du mit 70-prozentigem Alkohol ab, mit Handschuhen und offenem Fenster. Wichtig ist die Ursache, sonst kommt er wieder: gut lüften und heizen. Bei großen Flächen hol Hilfe und sag dem Vermieter Bescheid.
+> -
+# Umweltbundesamt | https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/haeufige-fragen-bei-schimmelbefall | DE
+
+4109 Was ist besser, Gas, Ceran oder Induktion?
+~ gas oder induktion | ceran oder induktion | induktion oder ceranfeld | welcher herd ist besser | lohnt sich induktion | induktionsherd vorteile | gasherd oder elektroherd
+= Induktion ist am schnellsten und spart Strom, braucht aber Töpfe mit magnetischem Boden. Ceran ist günstiger und nimmt jeden Topf. Gas lässt sich fein regeln, braucht aber einen Anschluss und gute Lüftung.
+> -
+# Tipp
+
+4126 Wie entlüftet man einen Heizkörper Schritt für Schritt?
+~ heizung entlüften wie geht das | wie entlüftet man einen heizkörper | anleitung heizung entlüften | entlüftungsschlüssel | heizkörper selbst entlüften | heizung richtig entlüften | wie entlüfte ich die heizung | wie entlüftet man die heizung
+= Dreh die Heizung auf und warte kurz. Halte einen Becher unter das kleine Ventil und öffne es mit dem Vierkantschlüssel. Erst zischt Luft, kommt nur noch Wasser, drehst du wieder zu. Prüf danach den Druck.
 > -
 # Tipp

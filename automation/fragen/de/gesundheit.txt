@@ -221,7 +221,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Was hilft beim Einschlafen?
-~ ich kann nicht schlafen | einschlafen | schlecht schlafen | ich schlafe schlecht | schlafprobleme | besser schlafen | schneller einschlafen | schlafstörungen | nachts wach liegen | ich liege nachts wach
+~ ich kann nicht schlafen | einschlafen | schlecht schlafen | ich schlafe schlecht | schlafprobleme | besser schlafen | schneller einschlafen | schlafstörungen | nachts wach liegen | ich liege nachts wach | wie kann ich besser einschlafen | wie schlafe ich schneller ein | wie schlafe ich besser ein
 = Geh immer zur gleichen Zeit ins Bett, nimm abends nur eine leichte Mahlzeit und meide Kaffee, Alkohol und spätes Bildschirmlicht. Hält es wochenlang an, sprich mit deiner Ärztin oder deinem Arzt.
 > Schlafenszeit | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -773,7 +773,7 @@
 # gesund.bund.de | https://gesund.bund.de/orthostatische-hypotonie
 
 1661 Woran erkenne ich Eisenmangel?
-~ eisenmangel | eisenmangel symptome | blutarmut | immer müde und blass | welche lebensmittel haben viel eisen | eisenwert zu niedrig
+~ eisenmangel | eisenmangel symptome | blutarmut | immer müde und blass | eisenwert zu niedrig
 = Typisch sind Müdigkeit, Blässe, Schwäche und wenig Konzentration. Sicher weiß man es erst nach einem Bluttest. Nimm Eisentabletten nur nach Rat vom Arzt.
 > -
 # gesund.bund.de | https://gesund.bund.de/blutarmut-anaemie
@@ -1757,7 +1757,7 @@
 # gesund.bund.de | https://gesund.bund.de/makuladegeneration
 
 2861 Ich sehe Blitze oder schwarze Punkte, was ist das?
-~ lichtblitze im auge | netzhautablösung | schwarzer schatten im auge | mückensehen | punkte vor den augen
+~ lichtblitze im auge | netzhautablösung | schwarzer schatten im auge | mückensehen | punkte vor den augen | ich sehe blitze | was passiert wenn man blitze sieht | plötzlich blitze und schwarze punkte
 = Neue Lichtblitze, viele dunkle Flecken oder ein Schatten können eine Netzhautablösung sein: sofort zum Augenarzt oder in die Augenklinik. Einzelne kleine Punkte, die du seit Langem hast, sind meist harmlos.
 > -
 # gesund.bund.de | https://gesund.bund.de/netzhautabloesung
@@ -2147,7 +2147,7 @@
 # gesund.bund.de | https://gesund.bund.de/arzneimittel-nebenwirkungen
 
 2926 Wie finde ich einen Hausarzt?
-~ arzt finden | hausarzt gesucht | schneller termin beim facharzt | 116117 termin
+~ arzt finden | hausarzt gesucht | schneller termin beim facharzt | 116117 termin | wo finde ich einen hausarzt | hausarzt finden
 = Schau in die Arztsuche der 116117 oder ruf dort an. Mit einer dringenden Überweisung vermittelt sie auch einen Facharzttermin, der Versuch lohnt sich.
 > Arzt suchen | i2
 # gesund.bund.de | https://gesund.bund.de/arztwahl-und-terminsuche | DE
@@ -2793,3 +2793,57 @@
 = Dein Blut trägt ein bestimmtes Merkmal, das haben in Europa etwa 85 Prozent. Wichtig ist es bei Bluttransfusionen und wenn eine rhesus-negative Frau schwanger ist, die Praxis testet das.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Rhesusfaktor
+
+4067 Worin ist viel Vitamin C?
+~ worin ist vitamin c | wo ist vitamin c drin | lebensmittel mit vitamin c | vitamin c reiche lebensmittel | welches obst hat viel vitamin c | wo steckt vitamin c drin | vitamin c quellen
+= In Paprika, Petersilie, Zitrusfrüchten, Kartoffeln, Spinat und Tomaten. Eine halbe rote Paprika und ein kleines Glas Orangensaft reichen für den Tag.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/vitamin-c/ | DE
+
+4068 Worin ist viel Kalzium?
+~ worin ist kalzium | wo ist kalzium drin | lebensmittel mit kalzium | kalziumreiche lebensmittel | wo steckt calcium drin | was enthält viel calcium | kalzium ohne milch
+= In Milch, Joghurt und Käse, außerdem in Grünkohl, Brokkoli und Rucola. Ein Glas Milch und zwei Scheiben Emmentaler reichen etwa für den Tag.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/calcium/ | DE
+
+4069 Worin ist Vitamin B12?
+~ wo ist vitamin b12 drin | lebensmittel mit vitamin b12 | worin steckt b12 | vitamin b12 quellen | wo ist b12 enthalten | b12 lebensmittel
+= In Fleisch, Fisch, Eiern und Milchprodukten. Rein pflanzlich lässt sich der Bedarf nicht sicher decken, dann hilft ein Präparat. Sprich darüber mit deiner Arztpraxis.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/vitamin-b12/ | DE
+
+4070 Worin ist viel Eisen?
+~ wo ist eisen drin | lebensmittel mit eisen | eisenreiche lebensmittel | was enthält viel eisen | in welchem essen ist viel eisen | eisen ohne fleisch | worin steckt eisen | welche lebensmittel haben viel eisen
+= In rotem Fleisch, Linsen, Kidneybohnen, Erbsen, Spinat und Feldsalat.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/eisen/ | DE
+
+4071 Woher bekomme ich Vitamin D?
+~ wo ist vitamin d drin | worin ist vitamin d | lebensmittel mit vitamin d | wie bekomme ich vitamin d | vitamin d durch sonne | vitamin d quellen
+= Vor allem von der Sonne: Deine Haut bildet es selbst. Zwei- bis dreimal pro Woche kurz Gesicht, Hände und Arme in die Sonne reicht. Über das Essen kommen nur 10 bis 20 Prozent.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/vitamin-d/ | DE
+
+4072 Wie messe ich den Blutdruck richtig?
+~ blutdruck richtig messen | blutdruck messen wie geht das | wie misst man blutdruck | blutdruck selbst messen | blutdruck zu hause messen
+= Setz dich fünf Minuten ruhig hin und halte die Manschette auf Herzhöhe. Verlass dich nicht auf einen einzelnen Wert, miss mehrmals.
+> -
+# gesund.bund.de | https://gesund.bund.de/bluthochdruck | DE
+
+4110 Was passiert, wenn man zu viel Salz isst?
+~ zu viel salz | ist zu viel salz schädlich | zu salzig gegessen | warum ist zu viel salz schlecht | salz und blutdruck
+= Der Blutdruck steigt, und damit das Risiko für Herz und Gefäße. Viel Salz steckt in Brot, Wurst, Käse und Fertiggerichten.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/ | DE
+
+4140 Mein Kind hat eine Münze verschluckt, was tun?
+~ münze verschluckt | was passiert wenn man eine münze verschluckt | kind hat etwas verschluckt | gegenstand verschluckt | knopfzelle verschluckt | batterie verschluckt | kind hat eine batterie verschluckt
+= Bei Atemnot sofort die 112 rufen. Bei Knopfzelle oder Verdacht darauf sofort in die Kinderklinik, auch ohne Beschwerden. Bei einer Münze ruf gleich beim Kinderarzt oder unter 116 117 an. Bring dein Kind nicht zum Erbrechen.
+> -
+# BfR | https://www.bfr.bund.de/fragen-und-antworten/thema/gefaehrliche-veraetzungen-im-hals-fragen-und-antworten-zu-knopfzellen/ | DE
+
+4141 Woran merke ich, dass mein Kind krank ist?
+~ ist mein kind krank | kind ist krank woran erkennen | wann mit dem kind zum arzt | mein kind ist schlapp | baby krank anzeichen
+= Es ist schlapp, trinkt oder isst schlecht, spielt nicht oder hat Fieber. Mit einem Baby unter drei Monaten ab 38 Grad gleich zum Arzt, ebenso bei Atemnot, Ausschlag oder wenn es kaum reagiert.
+> -
+# gesund.bund.de | https://gesund.bund.de/fieber-bei-kindern | DE
