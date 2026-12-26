@@ -182,7 +182,8 @@
     if (!X || !/^(del|change)$/.test(help.k)) return null;
     try { x = extract(String(text)); } catch (e) { x = null; }
     if (it.length !== 1) { // Titel steht nicht wörtlich im Satz: ohne Befehl, Tag und Füllwörter suchen ("Lösche alle Termine" passt auf nichts)
-      var m = use(), ws = flat(K().simple(x && x.rest || text)).split(" "), verb = flat(K().simple(text)).split(" ")[LANG === "tr" ? "pop" : "shift"]();
+      var kit = window.livoHelpKit, yu = kit && kit.use() && kit.use().you, bare = function (v) { v = flat(K().simple(v)); return (yu ? v.replace(yu, " ") : v).trim(); }; // "Can you delete appointments?": ohne "can you"
+      var m = use(), ws = bare(x && x.rest || text).split(" "), verb = bare(text).split(" ")[LANG === "tr" ? "pop" : "shift"]();
       ws = ws.filter(function (w) { return w !== verb && w.length > 2 && !m.g[w] && !m.noun.test(w); });
       if (LANG === "tr") ws = ws.map(function (w) { return w.length > 5 ? w.replace(/y?[iu]$/, "") : w; }); // "dişçiyi"
       it = ws.length ? K().whenHits(ws.join(" ")) || [] : [];

@@ -1,5 +1,7 @@
 // heylivo: Push-Erinnerungen.
-// - POST {"action":"run"} mit Header x-cron-secret: täglich per pg_cron (0003_reminders_cron.sql).
+// - POST {"action":"run"} mit Header x-cron-secret: zur vollen Stunde per pg_cron (0025_reminders_hours.sql).
+//   Jeder Nutzer ist nur zweimal am Tag dran (slotOf): ab 7 Uhr morgens seiner Zeit, frühestens 6:00 UTC, und
+//   vier Stunden später noch einmal, falls beim ersten Mal etwas nicht geklappt hat.
 //   Erinnert jeden Nutzer in der Testphase oder mit Livo Plus an alle Fristen, deren
 //   Erinnerungszeit erreicht ist (Fälligkeit minus lead_days) - einmal pro Fälligkeit
 //   (notified_for). Mehrere Fristen am selben Tag kommen als eine Nachricht.
@@ -457,9 +459,45 @@ async function rollOver(rows: Deadline[], today: string): Promise<number> {
   return moved;
 }
 
-async function runReminders() {
+// --- Wer ist in dieser Stunde dran? ---------------------------------------------------
+// Niemand soll nachts eine Erinnerung bekommen. Um 6:00 UTC ist es in Deutschland 7 oder 8 Uhr; wo es dann noch Nacht ist
+// (Großbritannien, Portugal, Amerika), kommt die Erinnerung, sobald es dort 7 Uhr ist.
+const FIRST_HOUR = 6, MORNING = 7, NIGHT = 20, RETRY_AFTER = 4;
+function slotOf(tz: string | null, now: Date): number {
+  const at = new Date(now);
+  at.setUTCHours(FIRST_HOUR, 0, 0, 0);
+  const { hour } = zonedNow(at, tz);
+  if (hour >= MORNING && hour < NIGHT) return FIRST_HOUR;
+  return FIRST_HOUR + ((MORNING - hour + 24) % 24);
+}
+// Zeitzone eines Nutzers = die seiner meisten Fristen (eine Frist aus dem Urlaub ändert nichts); ohne Fristen deutsche Zeit
+function homeZones(rows: { user_id: string; tz: string | null }[]): Map<string, string> {
+  const counts = new Map<string, Map<string, number>>();
+  for (const { user_id, tz } of rows) {
+    if (!tz) continue;
+    const own = counts.get(user_id) ?? new Map<string, number>();
+    own.set(tz, (own.get(tz) ?? 0) + 1);
+    counts.set(user_id, own);
+  }
+  return new Map([...counts].map(([user, own]) => [user, [...own].sort((a, b) => b[1] - a[1])[0][0]]));
+}
+type Turn = (userId: string) => boolean;
+async function turnNow(now: Date): Promise<Turn> {
+  const zones = homeZones(await fetchAll<{ user_id: string; tz: string | null }>((a, b) =>
+    supabase.from('deadlines').select('user_id, tz').order('id').range(a, b)));
+  const hour = now.getUTCHours();
+  const slots = new Map<string, number>();
+  return (userId) => {
+    const zone = zones.get(userId) ?? 'Europe/Berlin';
+    if (!slots.has(zone)) slots.set(zone, slotOf(zone, now));
+    const slot = slots.get(zone)!;
+    return hour === slot || hour === slot + RETRY_AFTER;
+  };
+}
+
+async function runReminders(turn: Turn) {
   const today = berlinToday();
-  const eligible = await eligibleUsers(today);
+  const eligible = new Set([...await eligibleUsers(today)].filter(turn));
   if (!eligible.size) return { today, users: 0, devices: 0, deadlines: 0, moved: 0, mails: 0, errors: 0 };
 
   const rows = await fetchAll<Deadline>((a, b) => supabase.from('deadlines')
@@ -872,13 +910,16 @@ async function mailReminder(userId: string, list: Deadline[], today: string, lan
 // Merkt sich das Ergebnis und schreibt dem Inhaber bei einem Fehler, höchstens einmal am Tag. Kommt gar kein Lauf
 // zustande, merkt es erinnerungen-wache.yml über die Aktion "status".
 const OWNER_EMAIL = Deno.env.get('OWNER_EMAIL') ?? '';
-async function rememberRun(ok: boolean, info: unknown) {
+// Die beiden Hauptläufe (6 und 10 Uhr UTC, fast alle Nutzer) zählen immer; die Stunden dazwischen und danach nur, wenn
+// etwas schiefgeht - sonst würde ein leerer Lauf um 7 Uhr einen Fehler von 6 Uhr verdecken.
+async function rememberRun(ok: boolean, info: unknown, hour: number) {
+  if (ok && hour !== FIRST_HOUR && hour !== FIRST_HOUR + RETRY_AFTER) return;
   const today = berlinToday();
   const { data: before } = await supabase.from('job_state').select('alerted_on').eq('name', 'reminders').maybeSingle();
   let alerted = before?.alerted_on ?? null;
   if (!ok && alerted !== today && OWNER_EMAIL) {
     const lines = ['Der tägliche Versand der Erinnerungen hat heute nicht richtig geklappt.',
-      'Um 10:00 UTC (11:00/12:00 Uhr deutscher Zeit) versucht es heylivo noch einmal von selbst. Nichts geht verloren: was nicht verschickt wurde, wird nachgeholt.',
+      'heylivo versucht es von selbst noch einmal, vier Stunden später und sonst am nächsten Tag. Nichts geht verloren: was nicht verschickt wurde, wird nachgeholt.',
       `Technische Angaben: ${JSON.stringify(info)}`];
     const html = lines.map((line) => `<p>${escapeHtml(line)}</p>`).join('');
     if (await sendMail(OWNER_EMAIL, { subject: 'heylivo: Erinnerungen prüfen', html, text: lines.join('\n\n') })) alerted = today;
@@ -893,7 +934,7 @@ function pushBroken(result: { devices: number; errors: number }): boolean {
 
 type TrialRow = { user_id: string; trial_started: string; trial_notice: number | null };
 
-async function runTrialNotices(today: string) {
+async function runTrialNotices(today: string, turn: Turn) {
   const rows = await fetchAll<TrialRow>((a, b) => supabase.from('usage')
     .select('user_id, trial_started, trial_notice')
     .gte('trial_started', addDays(today, -TRIAL_DAYS - NOTICE_DAYS_AFTER))
@@ -903,7 +944,7 @@ async function runTrialNotices(today: string) {
     const lastDay = addDays(row.trial_started, TRIAL_DAYS);
     const left = daysBetween(today, lastDay);
     return { ...row, lastDay, left, stage: trialStage(left) };
-  }).filter((row) => row.stage > (row.trial_notice ?? 0));
+  }).filter((row) => row.stage > (row.trial_notice ?? 0) && turn(row.user_id));
   if (!due.length) return { notices: 0, pushes: 0, mails: 0 };
 
   // Wer Livo Plus hat, braucht keinen Hinweis
@@ -1142,7 +1183,7 @@ function plusMail(stage: number, left: number, until: string, lang?: string): Ma
 
 type PlusRow = { user_id: string; plus_until: string; email: string | null; plus_notice: number | null; plus_notice_until: string | null };
 
-async function runPlusNotices(today: string) {
+async function runPlusNotices(today: string, turn: Turn) {
   const rows = await fetchAll<PlusRow>((a, b) => supabase.from('plans')
     .select('user_id, plus_until, email, plus_notice, plus_notice_until')
     .gte('plus_until', addDays(today, -NOTICE_DAYS_AFTER))
@@ -1153,7 +1194,7 @@ async function runPlusNotices(today: string) {
     // Eine Stufe gilt nur für das Enddatum, für das sie verschickt wurde
     const sent = row.plus_notice_until === row.plus_until ? (row.plus_notice ?? 0) : 0;
     return { ...row, left, stage: plusStage(left), sent };
-  }).filter((row) => row.stage > row.sent);
+  }).filter((row) => row.stage > row.sent && turn(row.user_id));
   if (!due.length) return { notices: 0, pushes: 0, mails: 0 };
   const subs = await subscriptionsOf(due.map((row) => row.user_id));
 
@@ -1271,8 +1312,16 @@ Deno.serve(async (request) => {
     }
     // Erinnerungen, Hinweise zur Testphase und zu Livo Plus getrennt - ein Fehler im einen Teil hält die anderen nicht auf
     let reminders: unknown, trial: unknown, plus: unknown, failed = false;
+    const now = new Date();
+    let turn: Turn;
     try {
-      const result = await runReminders();
+      turn = await turnNow(now);
+    } catch (error) {
+      await rememberRun(false, { error: errorText(error) }, now.getUTCHours());
+      return json({ error: errorText(error) }, 500);
+    }
+    try {
+      const result = await runReminders(turn);
       reminders = result;
       if (pushBroken(result)) failed = true;
     } catch (error) {
@@ -1280,18 +1329,18 @@ Deno.serve(async (request) => {
       reminders = { error: errorText(error) };
     }
     try {
-      trial = await runTrialNotices(berlinToday());
+      trial = await runTrialNotices(berlinToday(), turn);
     } catch (error) {
       failed = true;
       trial = { error: errorText(error) };
     }
     try {
-      plus = await runPlusNotices(berlinToday());
+      plus = await runPlusNotices(berlinToday(), turn);
     } catch (error) {
       failed = true;
       plus = { error: errorText(error) };
     }
-    await rememberRun(!failed, { reminders, trial, plus });
+    await rememberRun(!failed, { reminders, trial, plus }, now.getUTCHours());
     return json({ reminders, trial, plus }, failed ? 500 : 200);
   }
 

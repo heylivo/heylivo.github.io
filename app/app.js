@@ -39,6 +39,18 @@ var PLAY = (function () {
 function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
 
 var TIME_ZONE = (function () { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || "Europe/Berlin"; } catch (e) { return "Europe/Berlin"; } })();
+// Wer im Urlaub eine Frist ändert, meint weiter die Uhrzeit von zu Hause: die Frist behält ihre Zeitzone. Erst wenn das
+// Gerät 21 Tage am Stück in einer anderen Zeitzone war (Umzug), gilt beim Ändern die neue. Merkt sich nur Zeitzone und Tag.
+var ZONE_DAYS = 21;
+var zoneSettled = (function () {
+  try {
+    var z = JSON.parse(localStorage.getItem("livo.zone") || "null"), now = Date.now();
+    if (!z || z.z !== TIME_ZONE || !(z.t <= now)) { z = { z: TIME_ZONE, t: now }; localStorage.setItem("livo.zone", JSON.stringify(z)); }
+    return now - z.t >= ZONE_DAYS * 864e5;
+  } catch (e) { return false; }
+})();
+// Neue Frist oder erstmals mit Uhrzeit: Zeitzone des Geräts
+function zoneOf(it) { return it.tz && !zoneSettled && (it.hadTime || !it.time) ? it.tz : TIME_ZONE; }
 
 var NOTE_MAX = 500;
 function toRow(it) {
@@ -47,7 +59,7 @@ function toRow(it) {
     // Endzeit (Spalte aus 0012_time_end.sql) nur zusammen mit einer Uhrzeit
     due_time_end: it.time && it.timeEnd ? it.timeEnd : null,
     every_months: it.every || 0, every_days: it.everyDays || 0, from_done: it.from === "done", lead_days: it.lead, renew: !!it.renew,
-    remind_min: it.time && it.remindMin ? it.remindMin : null, tz: TIME_ZONE,
+    remind_min: it.time && it.remindMin ? it.remindMin : null, tz: zoneOf(it),
     // Notiz (Spalte aus 0020_note.sql)
     note: it.note ? it.note.slice(0, NOTE_MAX) : null
   };
@@ -61,7 +73,8 @@ function fromRow(r) {
     id: r.id, tpl: r.tpl, title: r.title, due: r.due, time: r.due_time ? r.due_time.slice(0, 5) : "",
     timeEnd: r.due_time && r.due_time_end ? r.due_time_end.slice(0, 5) : "",
     every: r.every_months, everyDays: r.every_days || 0, from: r.from_done ? "done" : "due", lead: r.lead_days, renew: r.renew,
-    remindMin: r.remind_min || 0, end: r.due_end || "", note: r.note || ""
+    remindMin: r.remind_min || 0, end: r.due_end || "", note: r.note || "",
+    tz: r.tz || "", hadTime: !!r.due_time
   };
 }
 async function signIn() {
@@ -99,8 +112,9 @@ async function addItem(it) {
 }
 async function updateItem(it) {
   if (DEMO) return;
-  var r = await sb.from("deadlines").update(toRow(it)).eq("id", it.id);
+  var row = toRow(it), r = await sb.from("deadlines").update(row).eq("id", it.id);
   if (r.error) throw r.error;
+  it.tz = row.tz; it.hadTime = !!row.due_time;
 }
 async function deleteItem(id) {
   if (!DEMO) {

@@ -135,6 +135,7 @@
       // Small Talk (talk.js) ist keine Vorstellung: "Guten Morgen" oder "Gut" als Antwort, türkisch "benim adım ne" (= "Wie heiße ich?")
       var talk = typeof livoTalkIs === "function" && livoTalkIs(q);
       var m = !talk && x.set.exec(q);
+      if (m && LANG === "de" && /^nenne? mich (bitte )?anders$/.test(q)) m = null; // kein Name
       if (m && LANG === "tr" && /^bana\s/.test(q) && !/\sde$/.test(q)) m = null; // "bana George de" - nicht "bana yardım et"
       if (m) {
         var raw = String(text).trim().split(/\s+/).slice(m[0].trim().split(/\s+/).length).join(" ");

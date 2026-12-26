@@ -221,6 +221,8 @@
     return H[LANG].T.add + (typeof canEdit === "function" && !canEdit() ? " " + H[LANG].T.plus : "");
   };
 
+  // "Kannst du Termine speichern?" - heylivo kann es, also Ja und der Weg, nicht "Das kann ich hier leider nicht für dich machen"
+  var YES = { de: "Ja!", en: "Yes!", el: "Ναι!", es: "¡Sí!", fr: "Oui !", it: "Sì!", nl: "Ja!", pl: "Tak!", pt: "Sim!", tr: "Evet!" };
   window.livoHelp = function (text, s) {
     var m = use(), h = H[LANG];
     if (!m) return null;
@@ -233,7 +235,7 @@
     if (m.can.test(q) && n < 9) return { k: "can", t: h.T.can + " " + K.fill(h.T.tryq, { a: h.ex[0], b: h.ex[1] }) }; // immer dieselben Beispiele: die Ansage liegt nach dem ersten Mal im Gerät
     var how = m.how.test(q), cmd = !how && m.cmd.test(q) || m.you.test(q), short = n < 5 && !/[?¿]/.test(text), asks = how || cmd || short;
     function out(key, hits) {
-      var parts = [cmd && key !== "lang" && key !== "rem" ? h.T.self : "", say(h, key, hits)];
+      var parts = [cmd && key !== "lang" && key !== "rem" ? (m.you.test(q) && !(hits || []).length ? YES[LANG] : h.T.self) : "", say(h, key, hits)];
       if (/^(change|add|done|rem)$/.test(key) && typeof canEdit === "function" && !canEdit()) parts.push(h.T.plus);
       return { k: key, t: parts.filter(Boolean).join(" "), cmd: !!cmd, hits: hits || [] };
     }

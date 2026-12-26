@@ -164,12 +164,43 @@
   }
 
   // In welcher Sprache der App ist die Frage? Nur, wenn es klar eine andere ist: Anteil der Allerweltswörter
+  var MIN = [0.42, 0.2, 0.05]; // gefragt wird nur, wenn Livo in der eigenen Sprache nichts weiß; passt es nicht, bleibt die alte Antwort
+  // Buchstaben, die es nur in wenigen Sprachen gibt
+  var SIGNS = { de: /[ßäöü]/i, el: /[α-ω]/i, es: /[ñ¿¡]/i, fr: /[êèàçœîû]|(^| )[cdjlmnst]['’]|qu['’]/i, it: /[èàùò]|(^| )(l|un|dell|nell|all|c)['’]/i, pl: /[łąęśćźż]/i, pt: /[ãõç]/i, tr: /[ğışç]/i, nl: /ij|aa|oe|ee[nrl]/i, en: /(^| )(the|i'm|don't|what's)( |$)|ing( |$)/i };
+  // Tippfehler in Fragen zur App ("Termin verschiben", "speichen"): Wörter der Bedienung gehen vor ähnlichen Wörtern aus dem Katalog.
+  // Nur, wenn ein anderes Wort schon nach der App klingt (Termin, Frist, App, hier …) oder selbst so berichtigt wurde
+  var APP = {
+    de: "speichern eintragen löschen verschieben ändern verlängern anhängen anlegen hinzufügen eintippen teilen erinnerung erinnerungen termin termine frist fristen notiz kalender hier app",
+    en: "save delete change move add edit share attach enter reminder reminders appointment appointments deadline deadlines note calendar here app",
+    el: "αποθηκεύσω διαγράψω αλλάξω μετακινήσω προσθέσω μοιραστώ υπενθύμιση υπενθυμίσεις ραντεβού προθεσμία προθεσμίες σημείωση ημερολόγιο εδώ εφαρμογή",
+    es: "guardar borrar eliminar cambiar mover añadir compartir adjuntar recordatorio recordatorios cita citas plazo plazos nota calendario aquí app",
+    fr: "enregistrer supprimer modifier changer déplacer ajouter partager joindre rappel rappels rendez-vous échéance échéances note calendrier ici application",
+    it: "salvare eliminare cancellare modificare spostare aggiungere condividere allegare promemoria appuntamento appuntamenti scadenza scadenze nota calendario qui app",
+    nl: "opslaan verwijderen wijzigen verplaatsen toevoegen delen bijvoegen herinnering herinneringen afspraak afspraken deadline notitie agenda hier app",
+    pl: "zapisać usunąć zmienić przesunąć dodać udostępnić załączyć przypomnienie przypomnienia termin terminy notatka kalendarz tutaj aplikacja",
+    pt: "guardar apagar eliminar alterar mudar adicionar partilhar anexar lembrete lembretes compromisso compromissos prazo prazos nota calendário aqui app",
+    tr: "kaydetmek silmek değiştirmek ertelemek eklemek paylaşmak hatırlatma hatırlatmalar randevu randevular tarih not takvim burada uygulama"
+  };
+  function appWords(text) {
+    var list = (APP[LANG] || "").split(" "), far = K().far, known = 0, fixed = 0;
+    if (!far || !APP[LANG]) return "";
+    var out = split(text).map(function (w) {
+      var n = norm(w), best = "", top = 9;
+      if (n.length < 4) { if (list.some(function (x) { return norm(x) === n; })) known++; return w; }
+      list.forEach(function (x) { var k = far(n, norm(x)); if (k < top) { top = k; best = x; } });
+      if (!top) { known++; return w; }
+      if (n[0] !== norm(best)[0] || top > (n.length > 7 ? 2 : 1) || n.length < 5) return w;
+      fixed++; return best;
+    });
+    return fixed && known + fixed > 1 ? out.join(" ") : "";
+  }
   function tongue(text) {
     if (!K().stopShare) return "";
     var w = split(text), here = K().stopShare(LANG, text), best = "", top = 0, second = 0;
     if (w.length < 3) return "";
-    Object.keys(T).forEach(function (l) { if (l === LANG) return; var x = K().stopShare(l, text) + (K().asks(text, l) ? 0.15 : 0) + (window.livoPlaces && livoPlaces.asksIn && livoPlaces.asksIn(l, w.map(norm).join(" ")) ? 0.3 : 0); if (x > top) { second = top; top = x; best = l; } else if (x > second) second = x; });
-    return top >= 0.55 && top - here >= 0.3 && top - second >= 0.08 ? best : "";
+    Object.keys(T).forEach(function (l) { if (l === LANG) return; var x = K().stopShare(l, text) + (K().asks(text, l) ? 0.15 : 0) + (window.livoPlaces && livoPlaces.asksIn && livoPlaces.asksIn(l, w.map(norm).join(" ")) ? 0.3 : 0) + (SIGNS[l].test(text) ? 0.12 : 0); if (x > top) { second = top; top = x; best = l; } else if (x > second) second = x; });
+    here += SIGNS[LANG] && SIGNS[LANG].test(text) ? 0.12 : 0;
+    return top >= MIN[0] && top - here >= MIN[1] && top - second >= MIN[2] ? best : "";
   }
 
   window.livoVor = {
@@ -180,7 +211,9 @@
       if (!T[LANG]) return [];
       var S = window.livoKlang, z = S && S.words(text); // nach Klang berichtigt (klang.js)
       var out = z ? [z] : [], a = placed(text, true), b = tidy(text), c = b && placed(b, true);
-      [a, b, c, z && tidy(z)].forEach(function (x) { if (x && x !== text && out.indexOf(x) < 0) out.push(x); });
+      var v = appWords(text);
+      var y = v ? "" : K().fixed ? K().fixed(text) : ""; // Tippfehler nach Buchstaben berichtigt ("Termin spreichern"), für Fragen zur App
+      [v, a, b, c, z && tidy(z), y].forEach(function (x) { if (x && x !== text && out.indexOf(x) < 0) out.push(x); });
       if (b && window.livoKatalog && livoKatalog.fixed) { var f = livoKatalog.fixed(b); if (f && out.indexOf(f) < 0) out.push(f); }
       // "Mein Wasserkocher ist verkalkt. Was kann ich tun?": der Satz, der etwas sagt
       String(text).split(/(?<=\p{L}{2})[.!?;]\s+/u).map(end).forEach(function (x, i, all) { if (all.length > 1 && split(x).length > 2 && out.indexOf(x) < 0) out.push(x); });

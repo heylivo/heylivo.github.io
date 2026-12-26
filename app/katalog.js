@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 112; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 113; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -694,6 +694,32 @@
     }
     return true;
   }
+  // Geht es klar um heylivo selbst ("die App", "Livo", "hier … Termine")? Dann nie "Das weiß ich nicht" (26.12.2026): die ähnlichste
+  // Antwort über heylivo, sonst "So funktioniert es". 0 = eindeutig, 1 = Termin, Frist … - nur in Fragen, die nicht nach eigenen Einträgen fragen
+  var HOME = {
+    de: [/(^| )(heylivo|livo|(die|der|diese|dieser|deine|deiner|eure|eurer) app)( |$)/, /(^| )(termin|termine|terminen|frist|fristen|erinnerung|erinnerungen|eintrag|eintrage)( |$)/],
+    en: [/(^| )(heylivo|livo|(the|this|your) app)( |$)/, /(^| )(appointments?|deadlines?|reminders?|entry|entries)( |$)/],
+    el: [/(^| )(heylivo|livo|λιβο|(η|την|τησ|αυτη την|στην) εφαρμογη)( |$)/, /(^| )(ραντεβου|προθεσμια|προθεσμιεσ|υπενθυμιση|υπενθυμισεισ|καταχωριση)( |$)/],
+    es: [/(^| )(heylivo|livo|(la|esta|tu) (app|aplicacion))( |$)/, /(^| )(citas?|plazos?|recordatorios?|avisos?)( |$)/],
+    fr: [/(^| )(heylivo|livo|(l|cette|votre|ton) (app|appli|application))( |$)/, /(^| )(rendez vous|rdv|echeances?|rappels?)( |$)/],
+    it: [/(^| )(heylivo|livo|(l|la|questa|tua) (app|applicazione))( |$)/, /(^| )(appuntament[oi]|scadenz[ae]|promemoria)( |$)/],
+    nl: [/(^| )(heylivo|livo|(de|deze|jullie) app)( |$)/, /(^| )(afspraak|afspraken|deadlines?|herinnering|herinneringen)( |$)/],
+    pl: [/(^| )(heylivo|livo|(ta|tej|te|ta) aplikacj\S*|^aplikacj\S*)( |$)/, /(^| )(termin|terminy|terminow|przypomnieni\S*|wpis|wpisy)( |$)/],
+    pt: [/(^| )(heylivo|livo|(a|esta|sua|na|da) (app|aplicacao))( |$)/, /(^| )(compromissos?|prazos?|lembretes?|marcacao|marcacoes)( |$)/],
+    tr: [/(^| )(heylivo\S*|livo\S*|(bu )?uygulama(yi|da|dan|nin)?)( |$)/, /(^| )(randevu\S*|hatirlatma\S*|hatirlatici\S*)( |$)/]
+  };
+  function home(text) {
+    var l = lang(), d = data[l], s = simple(text), R = HOME[l], best = null;
+    if (!d || !R || s.split(" ").length < 3) return null;
+    var clear = R[0].test(s);
+    if (!clear && !(R[1].test(s) && L[l].asks.test(s + " ") && !L[l].mine.test(s) && !L[l].own.test(s))) return null;
+    function ok(e) { return e && e.g === "heylivo" && free(e) ? e : null; }
+    var m = root.livoMl && livoMl.get(text);
+    if (m) m.hits.some(function (h) { return h[1] >= 0.45 && (best = ok((byNr(h[0]) || {}).r)); });
+    if (!best) { var r = rank(text, l, d, "heylivo")[0]; if (r && r.s >= 0.35) best = ok(r.e); }
+    if (!best && clear) best = ok((byNr(2) || {}).r);
+    return best;
+  }
   // "Meinst du: …?" nur, wenn es wirklich nahe liegt: sehr ähnlich, oder ähnlich und die Wörter passen auch
   function byMl(text) { var r = byMl0(text); return r && unitOk(text, r.e) && (r.sure || r.s >= ML_NEAR || r.w >= ML_WORDS) ? r : null; }
   function byMl0(text) { var m = root.livoMl && livoMl.get(text); return m ? meant(text, m.hits) : null; }
@@ -704,7 +730,9 @@
     return typeof HOLIDAY_DEFAULT !== "undefined" ? HOLIDAY_DEFAULT[lang()] || "" : "";
   }
   function put(l, rows, done) {
-    var c = country();
+    // Frage in einer anderen Sprache als die App: das Land dieser Sprache, sonst fehlen die Einträge für Deutschland, wenn jemand in
+    // der griechischen App auf Deutsch fragt
+    var c = l !== lang() && typeof HOLIDAY_DEFAULT !== "undefined" ? HOLIDAY_DEFAULT[l] || "" : country();
     build(l, rows.filter(function (r) { return !r.l || !c || r.l === c; }), function (d) { data[l] = d; done(); });
   }
   function load() {
@@ -860,6 +888,9 @@
       var d = data[lang()], a = d ? d.list.filter(function (y) { return y.r.g === g && y.r.f[0].length < 60; }) : [], n = Math.floor(Math.random() * a.length), m = a.length;
       return m > 1 ? [a[n].r.f[0], a[(n + 1 + Math.floor(Math.random() * (m - 1))) % m].r.f[0]] : [];
     },
+    // wörtlich eine Frage über heylivo selbst: gleich antworten, vor Ortssuche, "Hey Livo" und den eigenen Fristen
+    own: function (text) { var l = lang(), n = simple(text), r = null; if (data[l]) data[l].list.some(function (y) { return y.r.g === "heylivo" && free(y.r) && y.r.f.some(function (f) { return simple(f) === n; }) && (r = y.r); }); return r ? give(r) : null; },
+    home: function (text) { var r = home(text); return r ? give(r) : null; },
     // Die Bedeutungssuche (ml.js, app.js hat die Frage vorab gerechnet)
     ml: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && pairOk(text, r.e) && covers(text, r.e) ? give(r.e) : null; },
     early: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && pairOk(text, r.e) && covers(text, r.e) && r.s >= ML_EARLY && simple(text).split(" ").length > 3 ? give(r.e) : null; }, // vor den eigenen Fristen: strenger

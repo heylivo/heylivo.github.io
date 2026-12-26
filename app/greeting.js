@@ -265,8 +265,9 @@
   // richtig. Nur gesprochen, am Bildschirm bleibt "Livo".
   // Ebenso "ρώτα με" am Satzende: als ein Wort gelesen zieht die Stimme das "με" nicht in die Länge.
   // "heylivo" gesprochen wie "Hey Livo" (26.12.2026), auch vor ".com" - nur nicht in der Mailadresse.
-  // Deutsch: "Hey" klingt in dieser Stimme wie "Hii" (gemessen 26.12.2026) - "Häj" geschrieben klingt es wie "Hey".
-  function sayable(text) { text = String(text).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
+  // Deutsch: Steht der Name in Anführungszeichen, spricht die Stimme davor einen Laut zu viel ("ai-hey", gemessen 26.12.2026) - ohne sie nicht.
+  // "Hey" klingt in dieser Stimme wie "Hii" (gemessen 26.12.2026) - "Häj" geschrieben klingt es wie "Hey".
+  function sayable(text) { text = String(text).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“"»](Hey Livo)[“”"«]/g, "$1").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
   // read: "Vorlesen" - eigenes Tempo (READ_RATE), also eigene Ansage, auch im Gerät
   function cloudId(text, read) { return location.origin + "/livo-tts/" + LANG + (read ? "-read" : "") + "/" + encodeURIComponent(sayable(text)); }
   // Ansage holen - Promise auf das MP3 (Blob) oder null
@@ -1147,6 +1148,8 @@
       }
       found = V.tongue(text);
       if (found && typeof LOCALES !== "undefined") { var o = other(found, text, spoken); if (o) return o; }
+      // Frage zu heylivo selbst: lieber die ähnlichste Antwort über die App als "Das weiß ich nicht"
+      if (!found && window.livoKatalog && livoKatalog.home) { r = livoKatalog.home(text); if (r) { ++askNo; kind = "about"; window.livoGuess = null; speak(null, r); return r; } }
     } catch (e) { hush = null; window.livoHold = 0; }
     lastAsk = ask0; kind = "own";
     return run(text);
@@ -1174,7 +1177,12 @@
       // die Sprache umgestellt (hold), damit Antwort und Stimme zur Frage passen
       var late = false;
       hush = { t: null }; window.livoHold = 1; // "hush" ist gesetzt: answerBest probiert keine weiteren Fassungen
-      try { inLang(l, function () { a = answerAll(text, true, spoken) || ""; late = /…$/.test(a); if (missed(a) || !/^(katalog|wissen|calc|land|talk|own|plan|fact|weather|day|travel|help:.*)$/.test(kind)) { a = ""; late = false; } }); } catch (e) { a = ""; }
+      try { inLang(l, function () {
+        // wie answerBest: erst die Frage selbst, dann andere Fassungen, zuletzt dieselben Wörter in anderer Form
+        var ways = [text].concat(window.livoVor ? livoVor.tries(text) : []), n = 0, c;
+        do { a = answerAll(ways[n], true, spoken) || ""; } while (missed(a) && ++n < ways.length);
+        if (missed(a) && window.livoKatalog && (c = livoKatalog.close(text))) { a = c; kind = "katalog"; window.livoGuess = null; }
+        late = /…$/.test(a); if (missed(a) || !/^(katalog|about|wissen|calc|land|talk|own|plan|fact|weather|day|travel|help:.*)$/.test(kind)) { a = ""; late = false; } }); } catch (e) { a = ""; }
       hush = null; window.livoHold = 0;
       if (late) hold(l, a); else if (a) inLang(l, function () { speak(null, a); }); else { ++askNo; kind = "own"; a = answerAll(text, true, spoken) || ""; }
       heard.textContent = a;
@@ -1226,9 +1234,11 @@
     var word = null;
     try { word = force && askMode && window.livoWorte ? livoWorte(text, simple(text), plain) : null; if (word && window.livoKatalog && livoKatalog.said(text)) { var kn = word.k === "tr" ? katalog("exact", text) : "1"; if (kn && (word.k !== "tr" || [word.b, (/\(([^()]+)\)/.exec(word.t) || [])[1]].some(function (x) { return x && plain(kn).indexOf(plain(x)) >= 0; }))) word = null; } } catch (e) { word = null; }
     if (word) { ++askNo; kind = word.k === "none" ? "help:miss" : "calc"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, word.t); return word.t; }
+    var about = force ? katalog("own", text) : null; // wörtlich eine Frage über heylivo ("Wo sind die Einstellungen?")
+    if (about) { ++askNo; kind = "about"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, about); return about; }
     // "Kann ich hier einen Termin festlegen?": das macht "Hey Livo" (help.js)
     var make = null;
-    try { make = force && window.livoAnlegen ? livoAnlegen(simple(text)) : null; } catch (e) { make = null; }
+    try { make = force && window.livoAnlegen && !(window.livoKatalog && livoKatalog.said(text)) ? livoAnlegen(simple(text)) : null; } catch (e) { make = null; }
     if (make) { ++askNo; kind = "help:add"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, make); return make; }
     var same = force ? katalog("exact", text) : null; // wörtlich eine Frage aus dem Katalog - vor Länderwissen ("Was bedeutet PS beim Auto?" ist nicht Pirmasens), Bedienung und Fristen
     if (same) { ++askNo; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, same); return same; }
