@@ -9,10 +9,23 @@ import { spawn } from "node:child_process"; import { fileURLToPath } from "node:
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../.."), ALLE = ["de", "en", "el", "es", "fr", "it", "nl", "pl", "pt", "tr"];
 const LANGS = process.argv.slice(2).filter((l) => ALLE.includes(l)).length ? process.argv.slice(2) : ALLE;
 const SAAT = Number(process.env.SAAT) || Math.floor(Date.now() / 604800000), N = Number(process.env.ANZAHL) || 35, ZIEL = Number(process.env.ZIEL) || 93, MIN = Number(process.env.MINUTEN) || 5;
-const CHROME = process.env.CHROME || ["/usr/bin/google-chrome", "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe", "C:/Program Files/Google/Chrome/Application/chrome.exe"].find((f) => fs.existsSync(f));
+const CHROME = process.env.CHROME || ["/usr/bin/google-chrome", path.join(os.homedir(), "AppData/Local/ms-playwright/chromium-1243/chrome-win64/chrome.exe"), "C:/Program Files/Google/Chrome/Application/chrome.exe"].find((f) => fs.existsSync(f));
 const LEAD={de:["Sag mal, ","Ähm, ","Weißt du, ","Kannst du mir sagen, ","Ich wollte mal fragen: ","Hey Livo, "],en:["Um, ","Tell me, ","Do you know ","Can you tell me ","Quick question: ","Hey Livo, "],el:["Πες μου, ","Εεε, ","Ξέρεις ","Μπορείς να μου πεις ","Μια ερώτηση: ","Hey Livo, "],es:["Dime, ","Oye, ","¿Sabes ","¿Me puedes decir ","Una pregunta: ","Hey Livo, "],fr:["Dis-moi, ","Euh, ","Tu sais ","Tu peux me dire ","Une question : ","Hey Livo, "],it:["Dimmi, ","Ehm, ","Sai ","Mi puoi dire ","Una domanda: ","Hey Livo, "],nl:["Zeg, ","Eh, ","Weet je ","Kun je me vertellen ","Vraagje: ","Hey Livo, "],pl:["Powiedz mi, ","Yyy, ","Wiesz może ","Możesz mi powiedzieć, ","Mam pytanie: ","Hey Livo, "],pt:["Diz-me, ","Olha, ","Sabes ","Podes dizer-me ","Uma pergunta: ","Hey Livo, "],tr:["Söyle bana, ","Şey, ","Biliyor musun ","Bana söyler misin ","Bir sorum var: ","Hey Livo, "]};
 const FILL={de:["denn","eigentlich","mal"],en:["actually","like","please"],el:["λοιπόν","βασικά","άραγε"],es:["pues","realmente","porfa"],fr:["donc","alors","vraiment"],it:["davvero","allora","magari"],nl:["eigenlijk","nou","eens"],pl:["właściwie","tak","może"],pt:["realmente","então","tipo"],tr:["acaba","aslında","yani"]};
 const AND={de:"und",en:"and",el:"και",es:"y",fr:"et",it:"e",nl:"en",pl:"i",pt:"e",tr:"ve"};
+// Schreiben oder Hören nach Klang: je Sprache Ersetzungen, die (fast) gleich klingen
+const KLANG = {
+  de: [["ie","i"],["ei","ai"],["äu","eu"],["ä","e"],["v","f"],["ck","k"],["tz","z"],["ß","s"],["ss","s"],["mm","m"],["nn","n"],["ll","l"],["tt","t"],["ff","f"],["pp","p"],["ah","a"],["eh","e"],["oh","o"],["üh","ü"],["ph","f"],["dt","t"],["chs","x"]],
+  en: [["ph","f"],["ee","ea"],["ea","ee"],["ll","l"],["tt","t"],["ss","s"],["mm","m"],["pp","p"],["ck","k"],["kn","n"],["wr","r"],["ie","ei"],["ight","ite"],["ou","ow"],["ble","bel"],["tion","shun"],["er","ar"]],
+  el: [["η","ι"],["υ","ι"],["ει","ι"],["οι","ι"],["ω","ο"],["αι","ε"],["λλ","λ"],["σσ","σ"],["ττ","τ"],["μμ","μ"],["νν","ν"],["ή","ί"],["ύ","ί"],["εί","ί"],["ώ","ό"],["ο","ω"],["ι","η"]],
+  es: [["b","v"],["v","b"],["z","s"],["ce","se"],["ci","si"],["h",""],["ll","y"],["ge","je"],["gi","ji"],["qu","k"]],
+  fr: [["eau","o"],["au","o"],["ph","f"],["ai","é"],["é","er"],["ss","s"],["ll","l"],["tt","t"],["nn","n"],["qu","k"],["c","k"],["h",""],["en","an"],["an","en"]],
+  it: [["ch","k"],["ll","l"],["tt","t"],["ss","s"],["cc","c"],["nn","n"],["zz","z"],["gg","g"],["qu","cu"],["gli","li"]],
+  nl: [["ij","ei"],["ei","ij"],["ou","au"],["d","t"],["aa","a"],["ee","e"],["oo","o"],["kk","k"],["tt","t"],["v","f"],["z","s"],["ch","g"]],
+  pl: [["ó","u"],["rz","ż"],["ż","rz"],["ch","h"],["ą","on"],["ę","en"],["ł","l"],["ś","s"],["w","f"],["u","ó"]],
+  pt: [["ss","s"],["ç","ss"],["x","ch"],["ch","x"],["z","s"],["s","z"],["qu","k"],["o","u"],["ão","am"],["h",""]],
+  tr: [["ğ",""],["ı","i"],["ş","s"],["ç","c"],["ö","o"],["ü","u"],["d","t"],["b","p"],["iy","i"]],
+};
 // Rückfragen: Frage, Gefahr (muss dieselbe Warnung sein), mehr dazu (irgendeine echte Antwort), anderes Thema (muss die Antwort zu Trauben sein)
 const RUECK = {
   de: ["Darf mein Hund Schokolade essen?", "Ist das gefährlich für ihn?", "Erklär mir das genauer", "Und Trauben?"],
@@ -53,10 +66,17 @@ function fragen(L) {
     const [x, i] = pick(c), k = 2 + Math.floor(rnd() * (x.length - 5));
     w[i] = rnd() < 0.5 ? x.slice(0, k) + x.slice(k + 1) : x.slice(0, k) + x[k + 1] + x[k] + x.slice(k + 2); return w.join(" ");
   };
+  // ein Wort (ab 5 Buchstaben) nach Klang geschrieben, längere Wörter bekommen bis zu zwei Fehler
+  const klang = (q) => {
+    const w = q.split(" "), c = w.map((x, i) => [x, i, KLANG[L].filter(([k]) => x.toLocaleLowerCase(L).indexOf(k, 1) > 0)]).filter(([x, , k]) => x.replace(/\P{L}/gu, "").length > 4 && k.length); if (!c.length) return "";
+    const [x, i, k] = pick(c); let y = x;
+    for (let n = 0; n < (x.length > 7 ? 2 : 1); n++) { const [p, r] = pick(k), at = y.toLocaleLowerCase(L).indexOf(p, 1); if (at > 0) y = y.slice(0, at) + r + y.slice(at + p.length); }
+    w[i] = y; return y === x ? "" : w.join(" ");
+  };
   const add = (art, q, a, b) => { if (q) T.push({ art, q, a, b }); };
   for (let i = 0; i < N; i++) {
     const r = pick(E), q = r.f[0], o = pick(E), w = q.split(" "); w.splice(2, 0, pick(FILL[L]));
-    add("genau", q, r.a); add("anfang", pick(LEAD[L]) + low(q), r.a); add("fuellwort", w.join(" "), r.a); add("tippfehler", typo(q), r.a);
+    add("genau", q, r.a); add("anfang", pick(LEAD[L]) + low(q), r.a); add("fuellwort", w.join(" "), r.a); add("tippfehler", typo(q), r.a); add("klang", klang(q), r.a);
     if (o !== r) { add("zwei-?", q + " " + o.f[0], r.a, o.a); add("zwei-und", bare(q) + " " + AND[L] + " " + low(o.f[0]), r.a, o.a); }
   }
   return T;
@@ -75,6 +95,7 @@ async function lauf(L) {
     const cmd = (method, params = {}) => new Promise((r) => { offen[++n] = r; s.send(JSON.stringify({ id: n, method, params })); });
     const ev = async (x) => { const r = await cmd("Runtime.evaluate", { expression: x, awaitPromise: true, returnByValue: true }); return r.result?.value ?? "FEHLER " + JSON.stringify(r).slice(0, 300); };
     await cmd("Runtime.enable");
+    if (await ev("location.href") === "about:blank") await cmd("Page.navigate", { url: `${URL0}?demo=1&lang=${L}` }); // manche Browser verpassen die Adresse beim Start
     for (let i = 0; i < 80 && await ev("typeof livoAnswer+typeof livoMl+typeof livoKatalog+typeof livoRueck") !== "functionobjectobjectobject"; i++) await warte(500);
     const js = await ev(`(async()=>{try{askMode=true;var o=[],g=[],z=ms=>new Promise(r=>setTimeout(r,ms));await livoKatalog.load();await livoLand.load();await livoMl.load();
 var H=document.getElementById("heard");if(!H){H=document.createElement("div");H.id="heard";document.body.append(H)}var bis=Date.now()+${Math.round(MIN * 60000)};
@@ -89,7 +110,7 @@ for(var q of ${JSON.stringify(T.map((x) => x.q))}){if(Date.now()>bis)break;windo
     rueck.forEach(([w, gut], i) => { if (!gut) falsch.push(`Rückfrage ${w}: ${RUECK[L][i + 1]} → ${g[i + 1].slice(0, 120)}`); });
     return { L, n: o.length, von: T.length, pct: o.length ? 100 * ok / o.length : 0, arten, falsch, rueck: rueck.filter((x) => x[1]).length };
   } catch (e) { return { L, n: 0, von: T.length, pct: 0, arten: {}, falsch: ["Prüfung gescheitert: " + String(e.message || e).slice(0, 300)], rueck: 0 }; }
-  finally { try { s?.send(JSON.stringify({ id: 9999, method: "Browser.close" })); } catch { /* schon zu */ } await warte(700); p.kill(); await warte(300); try { fs.rmSync(profil, { recursive: true, force: true }); } catch { /* egal, Ordner im Temp */ } }
+  finally { try { s?.send(JSON.stringify({ id: 9999, method: "Browser.close" })); } catch { /* schon zu */ } await warte(700); p.kill(); await warte(300); try { fs.rmSync(profil, { recursive: true, force: true, maxRetries: 8, retryDelay: 300 }); } catch { /* egal, Ordner im Temp */ } }
 }
 // "Mehr weiß ich dazu nicht" - der Satz steht in app/rueckfrage.js
 const RT = fs.readFileSync(path.join(ROOT, "app/rueckfrage.js"), "utf8"), KEINE = [...RT.matchAll(/none: "([^"]+)"/g)].map((m) => m[1]);

@@ -359,13 +359,30 @@ function catalog(lang) {
   }
   return catalogs[lang];
 }
-async function judge(lang, question, english, known, answer) {
+// Hat das Modell die Frage sauber umformuliert ("Welches Chocolate schmeckt …" nicht)? Jedes Wort steht im Katalog oder in der Frage;
+// voll (für Sperren): kein wichtiges Wort der Frage fehlt, sonst würde die Sperre in der App nicht greifen
+const wortschatz = {};
+function sauber(lang, frage, text, voll) {
+  if (!wortschatz[lang]) { wortschatz[lang] = new Set(); for (const r of catalog(lang).values()) for (const t of W.tokens(r.f.join(" ") + " " + r.a, lang)) wortschatz[lang].add(t); }
+  const a = W.tokens(frage, lang), b = W.tokens(text, lang);
+  return a.every(t => b.includes(t) || wortschatz[lang].has(t)) && (!voll || b.every(t => a.includes(t)));
+}
+async function judge(lang, question, english, known, answer, voll) {
+  const eng = english && english !== question ? `\nIN ENGLISH: ${english}` : "";
+  let out = null;
+  for (let i = 0; i < 2; i++) {
+    out = await judgeOnce(lang, question, i ? "" : eng, known, answer, i ? `\nWrite "frage" only in ${LANGNAME[lang]}, never with English words, and use these words of MESSAGE: ${bare(question)}` : "");
+    if (!out || out.personal || sauber(lang, W.clean(out.frage), question, voll)) return out;
+  }
+  return { ...out, frage: "" }; // zweimal nicht sauber: gilt als unklar
+}
+async function judgeOnce(lang, question, eng, known, answer, extra) {
   return chat(`You review feedback for the FAQ of an app. Someone typed MESSAGE and the app has the FAQ entry KNOWN QUESTION with ANSWER.
 "personal": true if MESSAGE is about the person's own appointments, contacts, family members or contains a name of a private person. General everyday questions are not personal, even with "my" ("my kettle", "my dog").
 "passt": true only if ANSWER really answers what MESSAGE asks. Same topic is not enough: "What does rice cost?" is not answered by a cooking time.
 "frage": MESSAGE as a short, correct, general question in ${LANGNAME[lang]}, without "my" and without names. Keep the meaning and the important words of MESSAGE.
-Return only JSON: {"personal": false, "passt": true, "frage": "..."}`,
-    `MESSAGE: ${question}${english && english !== question ? `\nIN ENGLISH: ${english}` : ""}\n\nKNOWN QUESTION: ${known}\nANSWER: ${answer}`);
+Return only JSON: {"personal": false, "passt": true, "frage": "..."}${extra}`,
+    `MESSAGE: ${question}${eng}\n\nKNOWN QUESTION: ${known}\nANSWER: ${answer}`);
 }
 // Zweite, unabhängige Prüfung: Fragen beide dasselbe? (andere Fragestellung als judge, damit nicht derselbe Fehler zweimal durchgeht)
 async function twin(lang, a, b) {
@@ -408,7 +425,7 @@ async function rueck(rows, existing) {
     // Zu wenige Stimmen: liegen lassen, zählt nächste Woche mit
     if (g.n < (g.sign === "-" || STRENG.has(c.thema) ? 2 : 1)) { stats.wartet++; continue; }
     if (left-- <= 0) continue; // nächste Woche
-    const out = await judge(g.lang, g.text, await toEnglish(g.lang, g.text), known, c.a);
+    const out = await judge(g.lang, g.text, await toEnglish(g.lang, g.text), known, c.a, g.sign === "-");
     if (!out) continue; // Modell antwortet nicht: nächste Woche noch einmal
     done.push(...g.ids);
     if (out.personal) { stats.personal++; continue; }
