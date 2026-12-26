@@ -1049,6 +1049,7 @@
   // window.livoGo = "open": "Ja" auf "Erinnerung eintragen" (notice.js) - app.js öffnet dann das Formular wie beim Tippen auf den Knopf.
   var kind = "own";
   window.livoAnswer = function (text, force, spoken) {
+    if (back) back();
     kind = "own";
     var r = answerBest(text, force, spoken);
     if (force && kind !== "keep") window.livoGuessed = window.livoGuess; // gilt für die nächste Antwort ("Ja")
@@ -1123,6 +1124,17 @@
     return run(text);
   }
   function inLang(l, fn) { var a = LANG, b = LOCALE; LANG = l; LOCALE = LOCALES[l]; try { return fn(); } finally { LANG = a; LOCALE = b; } }
+  // Sprache bis zur späten Antwort umstellen, höchstens 15 Sekunden; die nächste Frage stellt sofort zurück
+  var back = null;
+  function hold(l, now) {
+    var a = LANG, b = LOCALE, end = Date.now() + 15000, timer;
+    back = function () { clearInterval(timer); back = null; LANG = a; LOCALE = b; };
+    LANG = l; LOCALE = LOCALES[l];
+    timer = setInterval(function () {
+      var h = document.getElementById("heard");
+      if (!h || !askMode || Date.now() > end || (h.textContent !== now && !/…$/.test(h.textContent))) back();
+    }, 100);
+  }
   // Frage in einer anderen Sprache der App: deren Fragenkatalog laden und in dieser Sprache antworten
   function other(l, text, spoken) {
     var mine = ++askNo, job = inLang(l, function () { return window.livoKatalog ? livoKatalog.load() : null; });
@@ -1130,11 +1142,13 @@
     job.then(function () {
       var heard = document.getElementById("heard"), a = "";
       if (mine !== askNo || !askMode || !heard || listening) return;
-      // nur fertige Antworten in der anderen Sprache; Wetter und Reise kommen in der Sprache der App
+      // Alltagsfragen, Feiertage und eigene Fristen kommen sofort; Wetter, Reise und Entfernung brauchen einen Moment - so lange bleibt
+      // die Sprache umgestellt (hold), damit Antwort und Stimme zur Frage passen
+      var late = false;
       hush = { t: null }; window.livoHold = 1; // "hush" ist gesetzt: answerBest probiert keine weiteren Fassungen
-      try { inLang(l, function () { a = answerAll(text, true, spoken, true) || ""; if (missed(a) || !/^(katalog|wissen|calc|land|talk|help:.*)$/.test(kind) || /…$/.test(a)) a = ""; }); } catch (e) { a = ""; }
+      try { inLang(l, function () { a = answerAll(text, true, spoken) || ""; late = /…$/.test(a); if (missed(a) || !/^(katalog|wissen|calc|land|talk|own|plan|fact|weather|day|travel|help:.*)$/.test(kind)) { a = ""; late = false; } }); } catch (e) { a = ""; }
       hush = null; window.livoHold = 0;
-      if (a) inLang(l, function () { speak(null, a); }); else { ++askNo; kind = "own"; a = answerAll(text, true, spoken) || ""; }
+      if (late) hold(l, a); else if (a) inLang(l, function () { speak(null, a); }); else { ++askNo; kind = "own"; a = answerAll(text, true, spoken) || ""; }
       heard.textContent = a;
       if (window.livoLast) { livoLast.t = a; livoLast.kind = kind; livoLast.n = askNo; }
     });

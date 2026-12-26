@@ -163,7 +163,7 @@
     if (!K().stopShare) return "";
     var w = split(text), here = K().stopShare(LANG, text), best = "", top = 0, second = 0;
     if (w.length < 3) return "";
-    Object.keys(T).forEach(function (l) { if (l === LANG) return; var x = K().stopShare(l, text) + (K().asks(text, l) ? 0.15 : 0); if (x > top) { second = top; top = x; best = l; } else if (x > second) second = x; });
+    Object.keys(T).forEach(function (l) { if (l === LANG) return; var x = K().stopShare(l, text) + (K().asks(text, l) ? 0.15 : 0) + (window.livoPlaces && livoPlaces.asksIn && livoPlaces.asksIn(l, w.map(norm).join(" ")) ? 0.3 : 0); if (x > top) { second = top; top = x; best = l; } else if (x > second) second = x; });
     return top >= 0.55 && top - here >= 0.3 && top - second >= 0.08 ? best : "";
   }
 

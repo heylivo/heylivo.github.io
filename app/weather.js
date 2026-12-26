@@ -386,6 +386,7 @@
 
   // Ort und Vorhersage für die Fragen in day.js (Tagesüberblick, Termin, Frost, trockene Tage) und travel.js (Sonne)
   window.livoPlaces = {
+    asksIn: function (l, s) { return !!T[l] && T[l].q.test(s.replace(/ı/g, "i").replace(/ς/g, "σ")); }, // Wetterfrage in Sprache l? (vor.js)
     use: function () { X = T[LANG]; K = window.livoKit; return X && K ? X : null; }, // zuerst aufrufen
     isWeather: isWeather, isIsle: function (t) { return !!isle(ortKey(t)); }, isleName: function (t) { var i = isle(ortKey(t)); return i ? isleAt(i, "").n : ""; }, home: place, firstOf: firstOf, phrasesIn: phrasesIn, load: load, dayOf: dayOf, localOf: localOf, fail: fail,
     temps: temps, wetText: wetText, windText: windText, kindOf: kindOf, skyOf: skyOf, most: most, label: label, daysAsked: daysAsked, daySentence: daySentence,
