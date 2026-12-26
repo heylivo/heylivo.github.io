@@ -1054,6 +1054,7 @@
     var g = force ? window.livoGuessed : null, before = window.livoLast;
     window.livoEntry = null; window.livoWrong = 0;
     if (window.livoLern) livoLern.ask(text);
+    if (window.livoKatalog && livoKatalog.now) livoKatalog.now(text);
     var r = answerBest(text, force, spoken);
     if (window.livoWrong && kind === "talk" && window.livoLern) livoLern.wrong(); // "Das war falsch": livoLast ist noch die Antwort davor
     // "Meinst du: …?" - "Ja" (oder gleich so gefragt): die erste Frage gehört zu dieser Antwort (lernen.js)
@@ -1063,6 +1064,8 @@
     var src = window.livoSource;
     if (kind !== "keep") window.livoSource = null;
     if (force && r && kind !== "keep") window.livoLast = { q: text, t: r, kind: kind, at: Date.now(), n: askNo, offer: window.livoOffer, src: src, entry: /^(katalog|wissen|about)$/.test(kind) ? window.livoEntry : null };
+    if (force && r && kind !== "keep" && !/^help:(miss|no|none)$/.test(kind)) window.livoTopic = window.livoLast;
+    else if (force && r && kind !== "keep" && window.livoTopic && window.livoRueck && !livoRueck.keep(text)) window.livoTopic = null; // Thema für Rückfragen (rueckfrage.js)
     return r;
   };
   function lastAnswer(my, text, k) { // späte Antwort (Wetter, Reise, Tag) als letzte Antwort merken
@@ -1080,7 +1083,10 @@
     var ask0 = lastAsk, r, k, i, list, two = null, found = null, said, V = window.livoVor;
     function probe(q) { hush = { t: null }; window.livoHold = 1; kind = "own"; try { return run(q); } finally { said = hush.t; hush = null; window.livoHold = 0; } }
     function done(a, q) { if (said) speak(null, a); return a; }
+    var R = window.livoRueck;
     try {
+      var again = R && !noWay ? R.more(text) : null; // "Erklär mir das genauer" (rueckfrage.js)
+      if (again) { ++askNo; window.livoGuess = null; if (again.none) { kind = "keep"; window.livoOffer = null; } else kind = "katalog"; speak(null, again.t); return again.t; }
       var strong = V.strong(text); // "Wie wird das Wetter dort?"
       if (strong) { r = probe(strong); if (!missed(r)) return done(r); lastAsk = ask0; }
       two = !(window.livoKatalog && livoKatalog.said(text)) && V.parts(text);
@@ -1095,6 +1101,10 @@
         if (window.livoPlaces && livoPlaces.clear) livoPlaces.clear();
       }
       r = probe(text); k = kind;
+      if (kind === "katalog" && R) { // "Geht das auch mit Essig?"
+        var stray = window.livoEntry, else1 = R.off(text, stray);
+        if (else1) { var better = R.ref(text); window.livoGuess = null; if (!better) { kind = "help:miss"; window.livoOffer = null; } speak(null, better || else1); return better || else1; }
+      }
       if (!missed(r)) {
         // "Um so tell me how do I …": Mit den Füllwörtern sieht es nach den eigenen Fristen aus, ohne sie nach einer Alltagsfrage
         var bare = k === "own" && !(window.livoKatalog && livoKatalog.personal && livoKatalog.personal(text)) ? V.tidy(text) : "", r0 = r, said0 = said, off = window.livoOffer, src = window.livoSource;
@@ -1113,6 +1123,8 @@
         if (said) speak(null, said);
         return r;
       }
+      var ref = R ? R.ref(text) : ""; // "Ist das gefährlich für ihn?"
+      if (ref) { kind = "katalog"; window.livoGuess = null; speak(null, ref); return ref; }
       list = V.tries(text);
       for (i = 0; i < list.length; i++) {
         lastAsk = ask0;

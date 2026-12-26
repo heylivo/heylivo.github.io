@@ -7,7 +7,7 @@
 import fs from "node:fs"; import path from "node:path"; import zlib from "node:zlib"; import crypto from "node:crypto";
 import { createRequire } from "node:module"; import { pathToFileURL, fileURLToPath } from "node:url";
 const APP = path.join(path.dirname(fileURLToPath(import.meta.url)), "../../app"), OUT = APP + "/ml", WZ = process.env.LIVO_ML || "C:/Projekte/frag-livo-werkzeug/suchtest";
-const [mode = "katalog", ...rest] = process.argv.slice(2), LANGS = fs.readdirSync(APP + "/fragen"), D = 384;
+const [mode = "katalog", ...rest] = process.argv.slice(2), LANGS = fs.readdirSync(APP + "/fragen").filter((f) => !f.includes(".")), D = 384;
 // Modell (Gewichte auf wenige Stufen gerundet: packt viel kleiner, Treffer gleich gut), Achsen und Stufen der Vektoren
 const MODELL = "h48", K = 256, ST = 20;
 const stand = fs.existsSync(OUT + "/stand.json") ? JSON.parse(fs.readFileSync(OUT + "/stand.json", "utf8")) : {};

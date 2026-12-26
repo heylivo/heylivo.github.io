@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 101; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 102; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -568,7 +568,9 @@
   // Nachfrage zur letzten Antwort: "Darf mein Hund Zwiebeln essen?" - "Und Trauben?" / "Und bei Katzen?" / "Und wie oft?"
   // Das neue Wort ersetzt der Reihe nach jedes Wort der letzten Frage; genommen wird nur ein sicherer Treffer mit dem neuen Wort.
   function next(text) {
-    var l = lang(), d = data[l], last = root.livoLast, s = simple(text), m = d && L[l].next.exec(s);
+    var l = lang(), d = data[l], last = root.livoLast, s = simple(text), m = d && L[l].next.exec(s), tp = root.livoTopic, back;
+    // Dazwischen etwas nicht verstanden: Das Thema davor gilt weiter (rueckfrage.js)
+    if (m && last && /^help:(miss|no)$/.test(last.kind) && tp && tp.entry && tp.entry.k === "k" && tp.entry.l === l && (back = byNr(tp.entry.i))) { last = tp; told = back.r; }
     if (!m || !told || !last || !/^(katalog|about)$/.test(last.kind) || Date.now() - last.at > 600000) return null;
     var rest = s.slice(m[0].length).trim(), fresh = words(rest, l), T = typesOf(rest, l), best = null;
     if (!rest || rest.split(" ").length > 6 || (!m[0] && (!T || fresh.length))) return null;
@@ -675,6 +677,7 @@
     var l = lang();
     if (!L[l] || job[l] || typeof fetch !== "function") return job[l] || null;
     var miss = 0;
+    if (!ban) { ban = {}; fetch("fragen/sperre.json?d=" + new Date().toISOString().slice(0, 10)).then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { ban = j || {}; }).catch(function () {}); }
     return (job[l] = Promise.all(GROUPS.map(function (g) {
       return fetch("fragen/" + l + "/" + g + ".json?v=" + VERSION).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
         .then(function (a) { a.forEach(function (x) { x.g = g; }); return a; }).catch(function () { miss++; return []; });
@@ -700,7 +703,23 @@
   var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."], nl: ["Dat staat op heylivo.com.", "Dat staat hier: {q}.", "Dat is een algemene tip."], pl: ["To jest na heylivo.com.", "To jest tutaj: {q}.", "To ogólna wskazówka."], pt: ["É o que diz heylivo.com.", "Está escrito aqui: {q}.", "É um conselho geral."], tr: ["heylivo.com'da böyle yazıyor.", "Burada yazıyor: {q}.", "Bu genel bir tavsiye."] };
   var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."], nl: ["Ik weet het niet zeker. Bedoel je: ‘{q}’", "Anders onthoud ik je vraag en leer ik verder."], pl: ["Nie jestem pewien. Czy chodzi ci o: „{q}”", "W przeciwnym razie zapamiętam twoje pytanie i będę się uczyć."], pt: ["Não tenho a certeza. Quis dizer: «{q}»", "Se não, guardo a sua pergunta e continuo a aprender."], tr: ["Emin değilim. Şunu mu demek istedin: «{q}»", "Değilse sorunu not ediyorum ve öğrenmeye devam ediyorum."] };
   // Hat der Nutzer diese Antwort zu dieser Frage abgelehnt (lernen.js)?
-  function free(r) { return r && root.livoLern && livoLern.blocked("k", r.i) ? null : r; }
+  // Worum geht es im Eintrag? Das Wort, das in den meisten seiner Formulierungen steht ("Reis", nicht "kochen")
+  function topic(e) {
+    var l = lang(), d = data[l], n = Object.create(null), f = e.r.f.map(function (x) { return words(x, l).map(function (w) { return stem(w, l); }); }), best = "";
+    f.forEach(function (x) { x.forEach(function (w) { n[w] = (n[w] || 0) + 1; }); });
+    f[0].forEach(function (w) { if (d.index[w] && (!best || n[w] > n[best] || (n[w] === n[best] && weight(d, w) > weight(d, best)))) best = w; });
+    return best;
+  }
+  function byNr(i) { var d = data[lang()]; return d && d.list.filter(function (y) { return y.r.i === i; })[0]; }
+  function free(r) { return r && ((root.livoLern && livoLern.blocked("k", r.i)) || barred(r)) ? null : r; }
+  // Von vielen abgelehnt (automation/wissen/livo_wissen.mjs schreibt fragen/sperre.json): { de: [["frage", 39]] }
+  var ban = null, askedNow = "";
+  function barred(r) {
+    var l = lang(), a = ban && ban[l], q = askedNow && words(askedNow, l).map(function (w) { return stem(w, l); });
+    function same(t) { var w = words(t, l).map(function (x) { return stem(x, l); }); return w.length === q.length && w.every(function (x) { return q.indexOf(x) >= 0; }); }
+    // Die eigenen Fragen des Eintrags bleiben immer frei: "Welche Schokolade darf ein Hund essen?" darf "Darf mein Hund Schokolade essen?" nicht mitsperren
+    return !!a && !!q && a.some(function (b) { return b[1] === r.i && same(b[0]); }) && !r.f.some(same);
+  }
   function give(r) {
     told = r;
     root.livoEntry = r.i ? { k: "k", i: r.i, l: lang(), q: r.f[0] } : null;
@@ -714,6 +733,7 @@
     near: near,
     known: function (w) { var l = lang(), d = data[l]; return !!(d && vocabOf(l, d)[w]); }, // richtig geschrieben: "Passwort" ist kein Tippfehler von "Passport"
     load: load,
+    now: function (q) { askedNow = q; }, // die Frage, um die es gerade geht (greeting.js)
     pending: function () { var l = lang(); return !!job[l] && !data[l]; }, // lädt gerade noch (app.js wartet dann kurz)
     // Fragen zu heylivo selbst - vor Bedienung, Kündigung und Fristen
     app: function (text) { var r = find(text, { min: SURE, group: "heylivo" }); return free(r) ? give(r) : null; },
@@ -750,6 +770,37 @@
     asks: function (text, l) { l = l || lang(); return !!L[l] && L[l].asks.test(simple(text) + " "); },
     stopShare: function (l, text) { var w = simple(text).split(" "), st = L[l] ? stopOf(l) : {}, n = 0; w.forEach(function (x) { if (st[x]) n++; }); return w.length ? n / w.length : 0; },
     fixed: function (text) { return spell(text); },
+    // für rueckfrage.js
+    isNext: function (t) { return !!L[lang()] && L[lang()].next.test(simple(t)); },
+    plain: function (t) { return simple(t); },
+    content: function (t) { return words(t, lang()); },
+    repeat: function (i) { var e = byNr(i); return e ? give(e.r) : ""; },
+    follow: function (i, t, stay) { // stay: Das Thema muss bleiben ("Ist das gefährlich?" nach Schokolade nie mit Trauben beantworten)
+      var e = byNr(i), a = told, last = root.livoLast, r;
+      if (!e) return "";
+      told = e.r; root.livoLast = { kind: "katalog", at: Date.now() };
+      try { r = free(next(t)); } finally { told = a; root.livoLast = last; }
+      return r && r !== e.r && (!stay || byNr(r.i).all[topic(e)] === 1) ? give(r) : "";
+    },
+    // Gemeinsames Thema? Ein Inhaltswort der ersten Frage kommt im anderen Eintrag vor
+    akin: function (i, j) { var l = lang(), a = byNr(i), b = byNr(j); return !!a && !!b && words(a.r.f[0], l).some(function (w) { return b.all[stem(w, l)] === 1; }); },
+    // Nächste Antwort zum selben Thema: ihre Hauptfrage enthält das wichtigste Wort der letzten Frage
+    related: function (i, said) {
+      var l = lang(), d = data[l], e = byNr(i);
+      if (!e) return null;
+      var st = words(e.r.f[0], l).map(function (w) { return stem(w, l); }).filter(function (x) { return d.index[x]; }), x = topic(e), best = null, top = 0;
+      if (x) {
+        d.list.forEach(function (y) {
+          if (y.r === e.r || y.r.g !== e.r.g || y.r.g === "heylivo" || said.indexOf(y.r.i) >= 0 || !free(y.r)) return;
+          var w = words(y.r.f[0], l).map(function (z) { return stem(z, l); });
+          if (w.indexOf(x) < 0) return;
+          var s = 1 + st.filter(function (z) { return w.indexOf(z) >= 0; }).length - 0.1 * w.length;
+          if (s > top) { top = s; best = y.r; }
+        });
+      }
+      if (!best) return null;
+      return { i: best.i, q: best.f[0], a: give(best) };
+    },
     count: function (t) { return words(t, lang()).length; }, // Inhaltswörter
     isStop: function (w) { return !!(L[lang()] && stopOf(lang())[w]); },
     close: function (text) { var r = close(text); return free(r) ? give(r) : null; }, // gleiche Inhaltswörter in anderer Form oder Reihenfolge
