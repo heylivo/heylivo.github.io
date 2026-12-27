@@ -1094,6 +1094,7 @@
     if (force && r && kind === "katalog" && window.livoKontext && window.livoKatalog && window.livoEntry && livoEntry.k === "k") { var kx = livoKatalog.entry(livoEntry.i); if (kx) livoKontext.note(kx.i, kx.g, LANG); } // Thema merken (kontext.js)
     if (force && r && kind !== "keep" && !/^help:(miss|no|none)$/.test(kind)) window.livoTopic = window.livoLast;
     else if (force && r && kind !== "keep" && window.livoTopic && window.livoRueck && !livoRueck.keep(text)) window.livoTopic = null; // Thema für Rückfragen (rueckfrage.js)
+    if (force && askMode && r && window.livoZaehler) try { livoZaehler.frage(kind, (WHEN[LANG] || WHEN.en).none); } catch (e) {} // anonymer Tageszähler
     return r;
   };
   function lastAnswer(my, text, k) { // späte Antwort (Wetter, Reise, Tag) als letzte Antwort merken

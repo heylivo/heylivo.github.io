@@ -48,6 +48,7 @@ async function fetchAll<T>(page: (from: number, to: number) => PromiseLike<{ dat
 }
 
 type Person = { email: string; date: string; gift?: boolean }; // gift: Livo Plus kam per Gratis-Code
+type Asked = { lang: string; ja: number; unsicher: number; nein: number; runter: number; bestaetigt: number };
 type Report = {
   today: string;
   weekFrom: string;
@@ -69,6 +70,7 @@ type Report = {
   newDevices: [string, number][]; // Geräte der übrigen Neuen der letzten Woche, häufigstes zuerst
   newSources: [string, number][]; // Herkunft der übrigen Neuen (user_metadata.src, ref.js), häufigste zuerst
   trialSources: [string, number][]; // Herkunft derer, die letzte Woche die erste Frist gespeichert haben
+  asked: Asked[] | null; // Frag Livo letzte Woche je Sprache (livo_zaehler, 0026) - null = nicht lesbar, Abschnitt fehlt dann
 };
 // paid_cents: Betrag der letzten Stripe-Buchung (0 = Aktionscode), leer = von vor 0016 oder kein Stripe
 type PlanRow = { user_id: string; plus_until: string | null; email: string | null; updated_at: string; paid_cents?: number | null };
@@ -171,8 +173,20 @@ async function collect(today: string): Promise<Report> {
   const report: Report = {
     today, weekFrom, weekTo, trialAnon: 0, trialMail: [], plus: [], overAnon: 0, overMail: [],
     openedOnly: 0, total: users.length, endingSoon: 0, newUsers: 0, newTrials: 0, newPlus: 0, newGifts: 0,
-    bots: null, newBots: null, newDevices: [], newSources: [], trialSources: []
+    bots: null, newBots: null, newDevices: [], newSources: [], trialSources: [], asked: null
   };
+  try {
+    const sums = new Map<string, Asked>();
+    for (const row of await fetchAll<Asked>((a, b) => supabase.from('livo_zaehler').select('lang, ja, unsicher, nein, runter, bestaetigt')
+      .gte('tag', weekFrom).lte('tag', weekTo).order('tag').order('lang').range(a, b))) {
+      const s = sums.get(row.lang) ?? { lang: row.lang, ja: 0, unsicher: 0, nein: 0, runter: 0, bestaetigt: 0 };
+      s.ja += row.ja; s.unsicher += row.unsicher; s.nein += row.nein; s.runter += row.runter; s.bestaetigt += row.bestaetigt;
+      sums.set(row.lang, s);
+    }
+    report.asked = [...sums.values()].sort((a, b) => b.ja + b.unsicher + b.nein - a.ja - a.unsicher - a.nein);
+  } catch (error) {
+    console.error('livo_zaehler failed - report without Frag Livo', error);
+  }
   const openedOnly: (Visit & { isNew: boolean; src: string })[] = [];
   const newHumanAgents: (string | null)[] = []; // Neue mit Frist oder Plus - sicher keine Bots
   const newHumanSources: string[] = [];
@@ -277,6 +291,21 @@ function renderReport(r: Report): { subject: string; html: string; text: string 
     ...(others && r.newSources.length
       ? [[(r.newBots === null ? 'Herkunft: ' : `Herkunft der übrigen ${others}: `) + counted(r.newSources), '', true] as Row] : [])
   ];
+  // Frag Livo: Anteil der beantworteten Fragen, je Sprache eingerückt
+  const share = (n: number, all: number) => all ? `${n} (${Math.round(n / all * 100)} %)` : String(n);
+  const askedRows = (list: Asked[]): Row[] => {
+    const sum = (k: Exclude<keyof Asked, 'lang'>) => list.reduce((n, x) => n + x[k], 0);
+    const all = sum('ja') + sum('unsicher') + sum('nein');
+    if (!all) return [['Noch keine Fragen gezählt', '0']];
+    return [
+      ['Fragen', String(all)],
+      ['Beantwortet', share(sum('ja'), all)],
+      ...(list.length > 1 ? list.map((x) => [x.lang.toUpperCase(), `${x.ja} von ${x.ja + x.unsicher + x.nein}`, true] as Row) : []),
+      ['Unsicher („Meinst du …?“)', share(sum('unsicher'), all)],
+      ['Nicht gewusst', share(sum('nein'), all)],
+      ['Daumen runter', String(sum('runter'))]
+    ];
+  };
   const sections: [string, Row[]][] = [
     [`Letzte Woche (${week})`, [
       ['App zum ersten Mal geöffnet', String(r.newUsers)],
@@ -286,6 +315,7 @@ function renderReport(r: Report): { subject: string; html: string; text: string 
       ['Livo Plus gekauft', String(r.newPlus)],
       ['Livo Plus geschenkt (Gratis-Code)', String(r.newGifts)]
     ]],
+    ...(r.asked ? [['Frag Livo letzte Woche', askedRows(r.asked)] as [string, Row[]]] : []),
     ['Insgesamt', [
       ['Testphase endet in den nächsten 7 Tagen', String(r.endingSoon)],
       ['Testphase vorbei, ohne Plus', r.overMail.length ? `${over} (davon ${r.overMail.length} mit E-Mail)` : String(over)],

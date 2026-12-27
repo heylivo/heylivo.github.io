@@ -332,7 +332,7 @@
 
 4228 Pouvez-vous apprendre ?
 ~ peux tu apprendre | est ce que tu apprends | apprenez vous de mes questions
-= Oui. Les questions auxquelles je ne sais pas encore répondre sont gardées en version courte, sans votre nom. De nouvelles réponses en naissent. Le pouce levé ou baissé me montre ce qui convient.
+= Oui. Les questions auxquelles je ne sais pas encore répondre sont gardées en version courte, sans votre nom. De nouvelles réponses en naissent. Le pouce vers le bas me montre ce qui ne convient pas.
 
 4229 Quelle est votre couleur préférée ?
 ~ quelle est ta couleur préférée | ta couleur préférée

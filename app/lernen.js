@@ -33,7 +33,7 @@
   function send(sign, q, e) {
     var k = key(q) + id(e);
     clearTimeout(timer[k]);
-    timer[k] = setTimeout(function () { try { livoWissen.report("[" + sign + e.k + e.i + "] ", q, e.l); } catch (x) {} }, 5000);
+    timer[k] = setTimeout(function () { try { livoWissen.report("[" + sign + e.k + e.i + "] ", q, e.l); if (root.livoZaehler) livoZaehler.send(sign === "-" ? "runter" : "bestaetigt", e.l); } catch (x) {} }, 5000);
   }
   root.livoLern = {
     ask: function (q) { now = key(q); }, // die Frage, um die es gerade geht (greeting.js)

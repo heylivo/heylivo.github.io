@@ -332,7 +332,7 @@
 
 4228 Consegue aprender coisas novas?
 ~ aprendes | aprende com as minhas perguntas
-= Sim. As perguntas a que ainda não sei responder são guardadas em versão curta e sem o seu nome. Daí nascem novas respostas. Com o polegar para cima ou para baixo mostra-me o que está certo.
+= Sim. As perguntas a que ainda não sei responder são guardadas em versão curta e sem o seu nome. Daí nascem novas respostas. Com o polegar para baixo mostra-me o que não serve.
 
 4229 Qual é a sua cor preferida?
 ~ qual é a tua cor favorita | que cor gostas

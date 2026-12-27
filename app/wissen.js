@@ -182,7 +182,7 @@
       var l = lang(), m = livoMl.get(text), h = m && m.db && m.db[0], e = h && shown[h[0]];
       return e && e.antwort && e.quelle !== "gespraech" && h[1] >= min && !(MINE[l] || MINE.en).test(simple(text)) ? { q: e.frage, s: h[1] } : null;
     },
-    report: report, pet: pet, load: load, tokens: tokens, score: score, best: best, simple: simple, clean: clean,
+    db: client, report: report, pet: pet, load: load, tokens: tokens, score: score, best: best, simple: simple, clean: clean,
     // Antwort aus der Datenbank (Quelle in livoSource für app.js) - sonst null, und die Frage wird gemeldet
     // other = letzte Suche vor dem Melden (Bedeutungssuche im Fragenkatalog, greeting.js)
     reply: function (text, other) {

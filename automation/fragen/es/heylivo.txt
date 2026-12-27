@@ -332,7 +332,7 @@
 
 4228 ¿Puedes aprender cosas nuevas?
 ~ aprendes | aprendes de mis preguntas
-= Sí. Las preguntas que aún no sé contestar se guardan abreviadas y sin tu nombre. De ahí salen respuestas nuevas. Con el pulgar arriba o abajo me muestras qué encaja.
+= Sí. Las preguntas que aún no sé contestar se guardan abreviadas y sin tu nombre. De ahí salen respuestas nuevas. Con el pulgar abajo me muestras qué no encaja.
 
 4229 ¿Cuál es tu color favorito?
 ~ qué color te gusta | tu color favorito
