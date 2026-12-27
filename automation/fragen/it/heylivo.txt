@@ -329,3 +329,19 @@
 4161 Il promemoria arriva sul computer ma non sul telefono
 ~ le notifiche arrivano solo sul computer | chrome pensa che heylivo sia spam | nessun messaggio di prova sul telefono | il promemoria non arriva sul telefono | non ricevo avvisi sul telefono
 = Attiva i promemoria anche sul telefono, con lo stesso account. Su Android consenti le notifiche di Chrome. Se Chrome segnala spam, tocca «Consenti sempre». Su iPhone apri heylivo dall'icona nella schermata Home.
+
+4228 Puoi imparare cose nuove?
+~ impari | impari dalle mie domande
+= Sì. Le domande a cui non so ancora rispondere vengono raccolte abbreviate e senza il tuo nome. Da lì nascono nuove risposte. Con il pollice su o giù mi mostri cosa va bene.
+
+4229 Qual è il tuo colore preferito?
+~ che colore ti piace | il tuo colore preferito
+= Il blu, come il mio logo. E il tuo?
+
+4230 Cosa intendi con questo?
+~ cosa intendi | cosa vuoi dire | non lo capisco | puoi spiegarlo
+= Mi riferisco alla mia ultima risposta. Chiedi «Perché?» e ti dico la fonte. Oppure fai la domanda con altre parole.
+
+4231 Puoi darmi un suggerimento?
+~ cosa mi suggerisci | cosa proponi | hai un'idea
+= Volentieri. Dimmi per cosa. Per esempio: «Cosa cucino oggi?» o «Cosa regalo per un compleanno?»

@@ -95,7 +95,7 @@
 # Tipp
 
 165 Wie lange müssen Kartoffeln kochen?
-~ kartoffeln kochen | kartoffeln kochzeit | salzkartoffeln wie lange | pellkartoffeln wie lange | pellkartoffeln wie lange kochen | salzkartoffeln kochzeit | kartoffeln garzeit | wann sind kartoffeln gar | wie lange brauchen kartoffeln | wie lange muss ich eine kartoffel kochen
+~ kartoffeln kochen | kartoffeln kochzeit | salzkartoffeln wie lange | pellkartoffeln wie lange | pellkartoffeln wie lange kochen | salzkartoffeln kochzeit | kartoffeln garzeit | wann sind kartoffeln gar | wie lange brauchen kartoffeln | wie lange muss ich eine kartoffel kochen | wann ist eine kartoffel gekocht | wann ist eine kartoffel gar
 = Salzkartoffeln etwa 20 Minuten, Pellkartoffeln je nach Größe etwa 20 bis 30. Sie sind gar, wenn ein Messer leicht hineingeht.
 > Kartoffeln einkaufen | i7
 # Tipp
@@ -437,7 +437,7 @@
 # Tipp
 
 446 Wie mache ich Spiegeleier?
-~ wie macht man ein spiegelei | spiegelei braten | wie lange brät ein spiegelei | spiegelei ohne anbrennen | spiegeleier machen | perfektes spiegelei
+~ wie macht man ein spiegelei | spiegelei braten | wie lange brät ein spiegelei | spiegelei ohne anbrennen | spiegeleier machen | perfektes spiegelei | sind spiegeleier eier
 = Erhitze etwas Öl oder Butter bei mittlerer Hitze und schlag die Eier hinein. Nach etwa 3 bis 4 Minuten ist das Eiweiß fest.
 > Eier kaufen | i3
 # Tipp
@@ -533,7 +533,7 @@
 # Tipp
 
 462 Wie brate ich ein Steak?
-~ steak braten | wie lange brät man ein steak | steak medium braten | steak zubereiten | perfektes steak | steak wie lange pro seite | steak in der pfanne
+~ steak braten | wie lange brät man ein steak | steak medium braten | steak zubereiten | perfektes steak | steak wie lange pro seite | steak in der pfanne | wie bereite ich ein steak vor | steak vorbereiten | wie bereitet man ein steak zu
 = Nimm es rechtzeitig aus dem Kühlschrank und brate es in sehr heißem Öl. Bei 2 bis 3 Zentimetern Dicke sind es etwa 2 bis 3 Minuten pro Seite für medium, danach kurz ruhen lassen.
 > Steak kaufen | i3
 # Tipp
@@ -3897,3 +3897,21 @@
 = Kaum. Honig besteht auch vor allem aus Zucker. Nimm ihn für den Geschmack und in kleinen Mengen, Babys unter einem Jahr dürfen keinen bekommen.
 > -
 # BZfE | https://www.bzfe.de/presse/pressemeldungen-archiv/sind-honig-ahornsirup-co-gesuender-als-zucker
+
+4220 Woraus besteht Moussaka?
+~ woraus besteht mussaka | was ist in moussaka drin | zutaten moussaka | was ist moussaka
+= Aus Auberginen, Hackfleisch in Tomatensoße und einer Béchamelsoße obendrauf, im Ofen überbacken. Oft kommen Kartoffeln und etwas Zimt dazu. Frag mich: „Wie mache ich Moussaka?“
+> -
+# Tipp
+
+4221 Was passt zu Steak?
+~ beilage zu steak | was isst man zu steak | was kann man zu steak essen | was passt als beilage zum steak
+= Ofenkartoffeln, Pommes oder Bratkartoffeln, dazu grüner Salat, Bohnen oder gebratene Pilze. Kräuterbutter oder Pfeffersoße rundet es ab.
+> -
+# Tipp
+
+4232 Kannst du mir ein Rezept vorschlagen?
+~ kannst du mir ein rezept nennen | hast du ein rezept für mich | gib mir ein rezept | kennst du ein rezept
+= Gern, zum Beispiel Moussaka, Bratkartoffeln, Pfannkuchen oder Linsensuppe. Frag mich dann: „Wie mache ich Moussaka?“
+> -
+# Tipp

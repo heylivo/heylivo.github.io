@@ -329,3 +329,19 @@
 4161 The reminder comes on my computer but not on my phone
 ~ notifications only arrive on my computer | chrome thinks heylivo is spam | no test message on my phone | notification marked as spam | notifications only show up on my pc | no notifications on my phone | the test message does not arrive on my phone
 = Turn reminders on on your phone too, with the same account. On Android, allow notifications for Chrome. If Chrome shows a spam warning, tap “Always allow”. On iPhone, open heylivo with the home screen icon.
+
+4228 Can you learn new things?
+~ do you learn | are you learning | do you learn new questions | do you learn from my questions
+= Yes. Questions I can't answer yet are collected in shortened form and without your name. New answers come from them. With thumbs up or down you show me what fits.
+
+4229 What is your favorite color?
+~ what is your favourite colour | what color do you like
+= Blue, like my logo. And yours?
+
+4230 What do you mean by that?
+~ what do you mean | i don't understand that | can you explain that
+= I mean my last answer. Ask “Why?” and I'll name the source. Or ask the question again in other words.
+
+4231 Can you make a suggestion?
+~ what do you suggest | do you have a suggestion | do you have an idea
+= Happy to. Tell me what for. For example: “What should I cook today?”, “What can I give for a birthday?” or “What can you do in London?”

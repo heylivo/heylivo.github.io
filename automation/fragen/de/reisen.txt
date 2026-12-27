@@ -125,7 +125,7 @@
 # Tipp
 
 631 Was hilft gegen Reisekrankheit?
-~ reiseübelkeit | übelkeit im auto | seekrank | seekrankheit | mir wird im auto schlecht | kind wird im auto schlecht | übelkeit im bus
+~ reiseübelkeit | übelkeit im auto | seekrank | seekrankheit | mir wird im auto schlecht | kind wird im auto schlecht | übelkeit im bus | mir wird im bus immer übel | mir wird im bus übel | mir wird beim busfahren schlecht | mir wird beim autofahren übel
 = Schau nach vorn auf den Horizont, setz dich vorn hin, lies nicht und sorg für frische Luft. Vorher solltest du nur eine Kleinigkeit essen. Für Medikamente frag in der Apotheke.
 > Reisetabletten besorgen | i3
 # Tipp
@@ -931,5 +931,17 @@
 4187 Wie viel Gepäck darf ich im Flugzeug mitnehmen?
 ~ wie viel gepäck darf ich mitnehmen | wie viel kilo koffer flugzeug | wie schwer darf mein koffer sein | gepäck flugzeug gewicht | wie viel gepäck ist erlaubt
 = Das steht in deinem Ticket, jede Fluglinie macht es anders. Oft sind es 20 bis 23 Kilo für den Koffer und 7 bis 10 Kilo fürs Handgepäck. Wieg zu Hause nach, am Flughafen wird es teuer.
+> -
+# Tipp
+
+4222 Wo kann man im Winter Ski fahren?
+~ wo kann ich im winter überall skifahren | wo kann man skifahren | skigebiete europa | wo ist es gut zum skifahren
+= Vor allem in den Alpen: Österreich, Schweiz, Südtirol, Frankreich und Bayern. Günstiger sind oft Bulgarien, Polen oder die Slowakei. Auch in Griechenland geht es, zum Beispiel am Parnass. Meist von Dezember bis April.
+> -
+# Tipp
+
+4227 Ist Griechenland schön?
+~ ist griechenland ein tolles land | ist griechenland ein schönes land | lohnt sich griechenland | wie ist griechenland
+= Viele lieben es: klares Meer, viel Sonne, gutes Essen und tausende Inseln. Dazu Orte mit langer Geschichte wie Athen, Delphi und Olympia. Am angenehmsten ist es im Mai, Juni und September.
 > -
 # Tipp

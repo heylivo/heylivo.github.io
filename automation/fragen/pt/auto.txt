@@ -465,3 +465,21 @@
 = Desaperte o parafusinho da manete e o travão agarra mais cedo. Se os calços estiverem quase lisos, troque-os. Na dúvida, leve à oficina.
 > Ver os travões da bicicleta | m3
 # Tipp
+
+4217 Quantas pessoas cabem num carro?
+~ quantas pessoas podem ir num carro | quantos passageiros pode levar um carro
+= Normalmente cinco. Só podem ir tantas pessoas quantos os lugares com cinto. Com a carta europeia B o máximo são nove lugares: oito passageiros e o condutor.
+> -
+# EU-Führerscheinrichtlinie | https://eur-lex.europa.eu/eli/dir/2006/126/2020-11-01/eng
+
+4224 Quanto custa um litro de gasolina?
+~ preço da gasolina | preço dos combustíveis hoje | quanto custa o gasóleo
+= Não sei os preços do dia, mudam constantemente. Em Portugal, o site precoscombustiveis.dgeg.gov.pt mostra os preços dos postos perto de si.
+> -
+# Tipp
+
+4226 Quanto tempo é válida a carta de condução grega?
+~ validade da carta grega | renovar a carta na grécia
+= A data exata está na frente do cartão, no campo 4b. A partir dos 65 anos renova-se de três em três anos, a partir dos 80 de dois em dois.
+> -
+# Proto Thema | https://en.protothema.gr/?p=797514

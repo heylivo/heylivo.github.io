@@ -329,3 +329,19 @@
 4161 O lembrete chega ao computador mas não ao telemóvel
 ~ as notificações só chegam ao computador | o chrome acha que o heylivo é spam | não chega a mensagem de teste ao telemóvel | o lembrete não chega ao telemóvel | não recebo avisos no telemóvel
 = Ative os lembretes também no telemóvel, com a mesma conta. No Android permita as notificações do Chrome. Se o Chrome avisar de spam, toque em «Permitir sempre». No iPhone abra o heylivo pelo ícone do ecrã principal.
+
+4228 Consegue aprender coisas novas?
+~ aprendes | aprende com as minhas perguntas
+= Sim. As perguntas a que ainda não sei responder são guardadas em versão curta e sem o seu nome. Daí nascem novas respostas. Com o polegar para cima ou para baixo mostra-me o que está certo.
+
+4229 Qual é a sua cor preferida?
+~ qual é a tua cor favorita | que cor gostas
+= O azul, como o meu logótipo. E a sua?
+
+4230 O que quer dizer com isso?
+~ o que queres dizer | não percebo isso | pode explicar isso
+= Refiro-me à minha última resposta. Pergunte «Porquê?» e digo-lhe a fonte. Ou faça a pergunta por outras palavras.
+
+4231 Pode dar-me uma sugestão?
+~ o que sugeres | o que sugere | tem alguma ideia
+= Com gosto. Diga-me para quê. Por exemplo: «O que cozinho hoje?» ou «O que ofereço num aniversário?»

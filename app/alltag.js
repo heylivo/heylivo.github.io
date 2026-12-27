@@ -1,0 +1,141 @@
+// heylivo: Regeln aus der Auswertung der ersten Testwoche für "Frag Livo" (27.12.2026) - auf dem Gerät:
+//   klar   hört sich verhört an: "Was was kann dieser ab" -> "Was kann diese App", "frag lieber" -> "Frag Livo"
+//   ort    "Wie viele Einwohner hat Rhodos?", "Ist Dortmund eine Stadt?" (Orte: app/orte aus GeoNames, Inseln: Wikidata)
+//   kilo   "Was ist das ideale Gewicht bei 1,80 m?" (BMI 18,5 bis 25, Erwachsene)
+//   land   "Was kannst du mir über Spanien sagen?" (laender.js: Hauptstadt, Einwohner, Währung)
+//   odd    "Ist der Mond größer als die Sonne?": Ein Eintrag, in dem der Vergleich nicht vorkommt, ist keine Antwort darauf
+// Es muss immer der GANZE Satz passen, sonst null und es geht weiter wie bisher. In index.html NACH laender.js und weather.js.
+(function (root) {
+  // Einwohner der Inseln aus inseln.js (Schlüssel = erster Name dort), Wikidata (CC0); Länder und alte Zahlen fehlen mit Absicht
+  var ISLE = "kreta=624.4k|santorin=17.4k|korfu=100.9k|rhodos=125.1k|kos=33.4k|zakynthos=41.2k|naxos=17.9k|paros=13.7k|samos=32.6k|lesbos=83.8k|chios=51.9k|kefalonia=36.1k|lefkada=22.7k|thasos=13.1k|alonnisos=3138|patmos=3047|symi=2590|tilos=780|nisyros=1008|kastelorizo=582|ikaria=8843|syros=21.1k|tinos=8934|kea=2394|anafi=270|limnos=16.7k|samothraki=2600|angistri=1142|lipsi=790|gavdos=208|meganisi=927|agina=13.1k|hydra=1966|salamis=39.2k|euboa=191.2k|kythira=3605|ithaka=3231|paxos=2300|mallorca=949k|menorca=100.3k|ibiza=161.5k|formentera=11.9k|balearische inseln=1221.4k|teneriffa=955.1k|gran canaria=863.9k|lanzarote=163.5k|fuerteventura=127k|la palma=86.2k|la gomera=22.4k|el hierro=11.8k|kanarische inseln=2228.9k|sizilien=4983.5k|sardinien=1628.4k|elba=32k|capri=12.9k|ischia=62k|lampedusa=6299|stromboli=450|korsika=361.7k|madeira=250.8k|porto santo=6916|azoren=236.4k|sao miguel=138.6k|terceira=54.6k|faial=14.3k|malta=553.2k|gozo=31.4k|zypern=1345k|rugen=67.5k|usedom=76.5k|sylt=13.6k|fohr=8488|amrum=2331|spiekeroog=648|baltrum=485|helgoland=1297|hiddensee=912|bornholm=39.6k|gotland=60.1k|oland=25.2k|texel=13.7k|terschelling=4870|ameland=3746|vlieland=1194|wollin=30k|jersey=103.3k|guernsey=64k|isle of wight=140.8k|isle of man=84.5k|skye=10k|orkney=22.3k|shetlandinseln=22.9k|oleron=21.8k|belle ile=5426|island=376.2k|faroer=54.1k|brac=14.4k|losinj=9587|cres=3079|mljet=1088|bozcaada=3023|gokceada=9783|buyukada=7335|bali=4433.3k|phuket=418.8k|ko samui=62.5k|ko pha ngan=13.7k|seychellen=119.8k|hawaii=1455.3k|barbados=303.4k|aruba=106.7k|curacao=152.8k|kuba=10986k|sri lanka=22037k|fidschi=926.3k|bahamas=399.4k|bermuda=63.2k|puerto rico=3285.9k|bora bora=10.6k|reunion=901.7k|martinique=359.4k|guadeloupe=386.8k|kapverden=556k|langkawi=64.8k";
+  var T = {
+    de: { pop: [/^wie viele? (?:einwohner|menschen|leute|bewohner) (?:hat|leben in|wohnen in|leben auf|wohnen auf|gibt es in|gibt es auf|sind in) (?:die stadt |die insel |der stadt |der insel )?(.+)$/, /^(?:wie hoch ist die |was ist die |wie gross ist die )?(?:einwohnerzahl|bevolkerung) (?:von|in|auf) (?:der stadt |der insel )?(.+)$/, /^(.+) (?:einwohner|einwohnerzahl)$/],
+      is: /^ist (.+?) (?:eigentlich |wirklich |auch )?eine (?:echte |richtige )?(stadt|grossstadt|insel)$/, isle: /insel/, big: /gross/,
+      p: "{c} hat rund {n} Einwohner.", yes: "Ja. ", i: "{c} ist eine Insel.", nb: "Nein. {c} hat rund {n} Einwohner. Großstädte haben mindestens 100.000.", m: " Millionen", bad: /^(?:die|der|das|dem|den|mein\S*|dein\S*|unser\S*|ein|eine|einem|einer|es|hier|dort|du|wie|was)( |$)/,
+      w: /(?:ideal|normal|wunsch)\S*\s?gewicht|gewicht.*ideal|(?:wie viel|was) (?:soll|sollte|darf|muss) .*wiegen/, kg: "Mit {h} m gelten für Erwachsene etwa {a} bis {b} Kilo als normal. Das entspricht einem BMI von 18,5 bis 25. Viele Muskeln verschieben das.",
+      tell: /^(?:was (?:kannst du mir|weisst du|kannst du) (?:alles )?(?:uber|von|zu)|erzahle? (?:mir )?(?:bitte )?(?:mal )?(?:was |etwas |mehr )?(?:uber|von)) (.+?)(?: sagen| erzahlen)?$/, ask: ["hauptstadt von ", "einwohner von ", "wahrung von "],
+      cmp: /(?:^| )(\S{3,}er) als /, usa: /^(?:amerika|usa|den usa|die usa)$/, us: "USA" },
+    en: { pop: [/^how many (?:people|inhabitants|residents) (?:live in|live on|are there in|are there on|are in) (?:the city of |the island of )?(.+)$/, /^how many (?:people|inhabitants|residents) does (.+) have$/, /^(?:what is the |what s the |whats the )?population (?:of|in) (.+)$/, /^(.+) population$/],
+      is: /^is (.+?) (?:really |actually )?an? (city|town|island)$/, isle: /island/, p: "{c} has about {n} inhabitants.", yes: "Yes. ", i: "{c} is an island.", m: " million", bad: /^(?:the|my|your|our|a|an|this|that|it|there|here|you)( |$)/,
+      w: /(?:ideal|healthy|normal|right) weight|how much should .*weigh/, kg: "At {h} m, about {a} to {b} kilos is considered normal for adults. That is a BMI of 18.5 to 25. A lot of muscle shifts this.",
+      tell: /^(?:what (?:can you tell me|do you know)|tell me (?:something |more )?) ?about (.+)$/, ask: ["capital of ", "population of ", "currency of "],
+      cmp: /(?:^| )(\S{3,}er) than | more (\S+) than /, usa: /^(?:america|usa|the usa|the united states)$/, us: "the USA" },
+    el: { pop: [/^ποσουσ κατοικουσ εχει (?:η |ο |το |τα |οι )?(?:πολη |νησι )?(.+)$/, /^ποσοι (?:ανθρωποι |κατοικοι )?(?:μενουν|ζουν|κατοικουν) (?:στην|στη|στο|στον|στα|στισ|στουσ) (.+)$/, /^(?:ποιοσ ειναι ο |τι )?πληθυσμο[σ]? (?:εχει )?(?:τησ |του |των |η |ο |το )?(.+)$/],
+      is: /^ειναι (?:η |ο |το |τα |οι )?(.+?) (πολη|νησι)$/, isle: /νησι/, p: "{c}: περίπου {n} κάτοικοι.", yes: "Ναι. ", i: "{c}: είναι νησί.", m: " εκατομμύρια", bad: /^(?:η|ο|το|τα|οι|μια|ενα|αυτο|αυτη|εδω)( |$)/,
+      w: /(?:ιδανικο|κανονικο|φυσιολογικο) (?:μου )?βαροσ|ποσο πρεπει να ζυγιζ/, kg: "Με ύψος {h} μ., για ενήλικες θεωρούνται φυσιολογικά περίπου {a} έως {b} κιλά. Αυτό είναι ΔΜΣ 18,5 έως 25. Οι πολλοί μύες το αλλάζουν.",
+      tell: /^(?:τι (?:ξερεισ|μπορεισ να μου πεισ)|πεσ μου (?:κατι |περισσοτερα )?) ?για (?:την |τη |τον |το |τα |τισ |τουσ )?(.+)$/, ask: ["πρωτευουσα ", "πληθυσμοσ ", "νομισμα "],
+      cmp: /(?:^| )πιο (\S+) απο |(?:^| )(\S+τερ(?:οσ|η|ο|οι|εσ|α)) απο /, usa: /^(?:αμερικη|ηπα)$/, us: "ΗΠΑ" },
+    es: { pop: [/^cuantos habitantes (?:tiene|hay en) (?:la ciudad de |la isla de )?(.+)$/, /^cuant(?:a|as|os) (?:gente|personas|habitantes) (?:vive|viven|hay) en (.+)$/, /^(?:cual es la )?poblacion (?:de|en) (.+)$/],
+      is: /^(?:es )?(.+?) (?:es )?una (ciudad|isla)$/, isle: /isla/, p: "{c} tiene unos {n} habitantes.", yes: "Sí. ", i: "{c} es una isla.", m: " millones de", bad: /^(?:el|mi|tu|su|un|una|este|esta|eso|esto|aqui)( |$)/,
+      w: /peso (?:ideal|normal|saludable)|cuanto (?:debo|deberia|debe) pesar/, kg: "Con {h} m, en adultos se consideran normales entre {a} y {b} kilos. Equivale a un IMC de 18,5 a 25. Con mucho músculo cambia.",
+      tell: /^(?:que (?:me puedes contar|puedes contarme|me puedes decir|puedes decirme|sabes)|cuentame (?:algo |mas )?|hablame) ?(?:de|sobre) (.+)$/, ask: ["capital de ", "poblacion de ", "moneda de "],
+      cmp: /(?:^| )mas (\S+) que |(?:^| )(mayor|menor|mejor|peor) que /, usa: /^(?:america|estados unidos|los estados unidos|eeuu)$/, us: "Estados Unidos" },
+    fr: { pop: [/^combien (?:d habitants|de personnes|de gens) (?:a|compte|habitent a|vivent a|habitent en|vivent en|habitent sur|vivent sur|y a t il a|y a t il en|il y a a) (?:la ville de |l ile de )?(.+)$/, /^(.+?) (?:a|compte) combien d habitants$/, /^(?:quelle est la |c est quoi la )?population (?:de la ville de|de|d|a) (.+)$/],
+      is: /^(?:est ce que )?(.+?) est (?:elle |il )?(?:vraiment )?une (ville|ile)$/, isle: /ile/, p: "{c} : environ {n} habitants.", yes: "Oui. ", i: "{c} est une île.", m: " millions d’", bad: /^(?:le|la|les|l|mon|ma|ton|ta|un|une|ce|cette|ca|c|ici)( |$)/,
+      w: /poids (?:ideal|normal|sante)|combien (?:dois|devrais|doit|devrait) .*peser/, kg: "Pour {h} m, on considère comme normal environ {a} à {b} kilos chez l’adulte. Cela correspond à un IMC de 18,5 à 25. Beaucoup de muscle change ce chiffre.",
+      tell: /^(?:que (?:peux tu me dire|pouvez vous me dire|sais tu|savez vous)|(?:parle|parlez|raconte|racontez) moi) ?(?:sur|de|a propos de|au sujet de) (.+)$/, ask: ["capitale ", "population ", "monnaie "],
+      cmp: /(?:^| )plus (\S+) que |(?:^| )(meilleur|meilleure|pire) que /, usa: /^(?:l amerique|amerique|etats unis|les etats unis|usa)$/, us: "États-Unis" },
+    it: { pop: [/^quanti abitanti (?:ha|ci sono a|ci sono in|conta|fa) (?:la citta di |l isola di )?(.+)$/, /^quant[ae] (?:gente|persone) (?:vive|vivono|abita|abitano) (?:a|ad|in|su) (.+)$/, /^(?:qual e la |quale la )?popolazione (?:di|a|in) (.+)$/],
+      is: /^(?:e )?(.+?) (?:e )?una (citta|isola)$/, isle: /isola/, p: "{c}: circa {n} abitanti.", yes: "Sì. ", i: "{c} è un’isola.", m: " milioni di", bad: /^(?:il|lo|i|gli|le|mio|mia|la mia|un|una|questo|questa|qui)( |$)/,
+      w: /peso (?:ideale|normale|forma)|quanto (?:devo|dovrei|deve|dovrebbe) pesare/, kg: "Con {h} m, per gli adulti sono considerati normali circa {a}-{b} chili. Corrisponde a un IMC da 18,5 a 25. Molta massa muscolare cambia il dato.",
+      tell: /^(?:(?:che )?cosa (?:sai|puoi dirmi|mi puoi dire)|che (?:sai|puoi dirmi)|dimmi (?:qualcosa )?|parlami|raccontami (?:qualcosa )?) ?(?:di|del|della|dell|degli|su|sul|sulla|sull|sugli|sui) (.+)$/, ask: ["capitale ", "popolazione ", "moneta "],
+      cmp: /(?:^| )piu (\S+) (?:di|del|della|dell|dei|delle|degli|che) |(?:^| )(migliore|peggiore|maggiore|minore) (?:di|del|della) /, usa: /^(?:america|stati uniti|usa)$/, us: "Stati Uniti" },
+    nl: { pop: [/^hoeveel (?:inwoners|mensen|bewoners) (?:heeft|telt|wonen er in|wonen in|wonen er op|wonen op|leven er in|leven in|zijn er in) (?:de stad |het eiland )?(.+)$/, /^(?:wat is (?:de|het) |hoe groot is de )?(?:bevolking|inwoneraantal|inwonertal|aantal inwoners) (?:van|in) (.+)$/, /^(.+) inwoners$/],
+      is: /^is (.+?) (?:eigenlijk |echt )?een (stad|eiland)$/, isle: /eiland/, p: "{c} heeft ongeveer {n} inwoners.", yes: "Ja. ", i: "{c} is een eiland.", m: " miljoen", bad: /^(?:de|het|een|mijn|jouw|dit|dat|deze|hier|daar)( |$)/,
+      w: /(?:ideaal|ideale|normaal|gezond|streef)\s?gewicht|hoeveel (?:moet|mag|zou) .*wegen/, kg: "Bij {h} m geldt voor volwassenen ongeveer {a} tot {b} kilo als normaal. Dat is een BMI van 18,5 tot 25. Met veel spieren ligt het anders.",
+      tell: /^(?:wat (?:kun je me|kan je me|weet je|kun je mij)(?: allemaal)?(?: vertellen)?|vertel (?:me |mij )?(?:iets |wat |meer )?) ?over (.+?)(?: vertellen)?$/, ask: ["hoofdstad van ", "inwoners van ", "munt van "],
+      cmp: /(?:^| )(\S{3,}er) dan /, usa: /^(?:amerika|usa|de vs|vs|de verenigde staten)$/, us: "de Verenigde Staten" },
+    pl: { pop: [/^ilu (?:mieszkancow|ludzi) (?:ma|liczy|mieszka w|mieszka we|mieszka na|zyje w|zyje na|jest w) (?:miasto |wyspa )?(.+)$/, /^(?:jaka jest |jaka ma )?(?:ludnosc|populacja|liczba mieszkancow) (.+)$/],
+      is: /^czy (.+?) (?:to|jest) (miasto|miastem|wyspa)$/, isle: /wysp/, p: "{c} – liczba mieszkańców: około {n}.", yes: "Tak. ", i: "{c} to wyspa.", m: " mln", bad: /^(?:ma|moj|moja|moje|to|ten|ta|tu|tam|jest)( |$)/,
+      w: /(?:idealna|prawidlowa|odpowiednia) (?:waga|masa)|ile powin\S* wazyc/, kg: "Przy wzroście {h} m u dorosłych za prawidłowe uważa się około {a}–{b} kg. To BMI od 18,5 do 25. Duża ilość mięśni to zmienia.",
+      tell: /^(?:co (?:wiesz|mozesz mi powiedziec|mozesz powiedziec)|(?:opowiedz|powiedz) mi (?:cos |wiecej )?) ?o (.+)$/, ask: ["stolica ", "ludnosc ", "waluta "],
+      cmp: /(?:^| )(\S+sz[yae]|\S+iej) (?:niz|od) /, usa: /^(?:ameryce|ameryka|usa|stanach zjednoczonych)$/, us: "USA" },
+    pt: { pop: [/^quantos habitantes (?:tem|ha em|vivem em) (?:a cidade de |a ilha de |a ilha da )?(.+)$/, /^quant(?:a|as|os) (?:gente|pessoas|habitantes) (?:vive|vivem|mora|moram|ha) (?:em|no|na) (.+)$/, /^(?:qual e a )?populacao (?:de|do|da|em) (.+)$/],
+      is: /^(.+?) e (?:mesmo )?uma (cidade|ilha)$/, isle: /ilha/, p: "{c}: cerca de {n} habitantes.", yes: "Sim. ", i: "{c} é uma ilha.", m: " milhões de", bad: /^(?:os|as|meu|minha|a minha|o meu|um|uma|isto|isso|aqui)( |$)/,
+      w: /peso (?:ideal|normal|saudavel)|quanto (?:devo|deveria|deve) pesar/, kg: "Com {h} m, nos adultos consideram-se normais cerca de {a} a {b} quilos. Corresponde a um IMC de 18,5 a 25. Com muito músculo o valor muda.",
+      tell: /^(?:o que (?:sabe|me pode dizer|pode dizer me|sabes)|(?:fale|diga|conte) me (?:algo |mais )?) ?(?:sobre|de|do|da|acerca de) (?:a |o |os |as )?(.+)$/, ask: ["capital ", "populacao ", "moeda "],
+      cmp: /(?:^| )mais (\S+) (?:do )?que |(?:^| )(maior|menor|melhor|pior) (?:do )?que /, usa: /^(?:america|estados unidos|eua)$/, us: "Estados Unidos" },
+    tr: { pop: [/^(.+?)(?: n?[iu]n)? nufusu(?: ne kadar| kac| kactir| nedir| kac kisi)?$/, /^(.+?)(?: [dt][ae])? kac (?:kisi|insan) (?:yasiyor|yasar|var|oturuyor)$/],
+      is: /^(.+?) (?:bir )?(sehir|ada) (?:mi|midir)$/, isle: /ada/, p: "{c}: nüfusu yaklaşık {n}.", yes: "Evet. ", i: "{c} bir adadır.", m: " milyon", bad: /^(?:bu|su|o|benim|senin|bir|burasi|dunya)( |$)/,
+      w: /ideal (?:kilo|agirlik)|kac kilo olmali/, kg: "{h} m boyunda bir yetişkin için yaklaşık {a} ile {b} kilo arası normal sayılır. Bu, 18,5 ile 25 arası bir VKİ demektir. Kas oranı bunu değiştirir.",
+      tell: /^(.+?) hakkinda (?:bana )?(?:ne biliyorsun|ne soyleyebilirsin|bir sey (?:anlat|soyle)|bilgi ver|neler biliyorsun|ne anlatabilirsin)$/, ask: ["", "", ""], end: [" baskenti", " nufusu", " para birimi"],
+      cmp: /(?:^| )\S+(?:dan|den|tan|ten) daha (\S+)/, usa: /^(?:amerika|abd)$/, us: "ABD" }
+  };
+  function clean(s) { return String(s).replace(/[’'`´]/g, " ").replace(/[^\p{L}\d.,\s-]+/gu, " ").replace(/[.,]+(?=\s|$)/g, " ").replace(/-/g, " ").replace(/\s+/g, " ").trim(); }
+  function norm(s) { return s.toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/ł/g, "l").replace(/ς/g, "σ"); }
+  function lang() { return typeof LANG === "string" ? LANG : "de"; }
+  function parts(text) { var c = clean(text); return { c: c, s: norm(c).replace(/^wieviele? /, "wie viele ") }; }
+  // dieselben Wörter, wie sie geschrieben wurden ("rhodos" -> "Rhodos")
+  function asSaid(c, city) {
+    var w = c.split(" "), n = city.split(" ").length;
+    for (var i = 0; i + n <= w.length; i++) if (norm(w.slice(i, i + n).join(" ")) === city) return w.slice(i, i + n).join(" ");
+    return city;
+  }
+  function num(n, X) {
+    var loc = { de: "de-DE", en: "en-GB", el: "el-GR", es: "es-ES", fr: "fr-FR", it: "it-IT", nl: "nl-NL", pl: "pl-PL", pt: "pt-PT", tr: "tr-TR" }[lang()];
+    if (n >= 1e6) return (Math.round(n / 1e5) / 10).toLocaleString(loc) + X.m;
+    var p = n < 1000 ? 10 : n < 10000 ? 100 : 1000;
+    return (Math.round(n / p) * p).toLocaleString(loc, { useGrouping: "always" });
+  }
+  function isleOf(name) { // Einwohner einer Insel, 0 = unbekannt
+    if (!root.LIVO_ISLANDS && typeof LIVO_ISLANDS === "undefined") return 0;
+    var row = LIVO_ISLANDS.filter(function (r) { return Object.keys(r[4]).some(function (k) { return r[4][k] === name; }); })[0], key = row && row[5].split("|")[0], m;
+    if (!key) return 0;
+    m = new RegExp("(?:^|\\|)" + key + "=([\\d.]+)(k?)(?:\\||$)").exec(ISLE);
+    return m ? m[1] * (m[2] ? 1000 : 1) : 0;
+  }
+  var LOOK = { de: "Ich schaue nach …", en: "Let me check …", el: "Κοιτάζω …", es: "Lo miro …", fr: "Je regarde …", it: "Controllo …", nl: "Ik kijk het na …", pl: "Sprawdzam …", pt: "Estou a ver …", tr: "Bakıyorum …" };
+  function ort(text) {
+    var W = root.livoPlaces, X = T[lang()], t = parts(text), m = null, q = null, i;
+    if (!X || !W || !W.use() || t.s.length > 80) return null;
+    for (i = 0; i < X.pop.length && !m; i++) m = X.pop[i].exec(t.s);
+    if (!m && (q = X.is.exec(t.s))) m = q;
+    if (!m || m[1].split(" ").length > 4 || X.bad.test(m[1]) || /\d/.test(m[1])) return null;
+    var said = asSaid(t.c, m[1]), kind = q && q[2];
+    var isle = W.isIsle(said), name = isle ? W.isleName(said) || said : "";
+    return { now: LOOK[lang()], later: W.firstOf([{ t: said }]).then(function (f) {
+      var p = f && f.p, n = isle ? isleOf(name) : p && p.pop ? p.pop * 1000 : 0, c = isle ? name : p && p.n;
+      if (!p) return null;
+      function say(s) { return s.replace("{c}", c).replace("{n}", num(n, X)).replace(/’ /, "’"); }
+      if (isle) return kind ? { text: (X.isle.test(kind) ? X.yes : "") + say(X.i) + (n ? " " + say(X.p) : "") } : n ? { text: say(X.p) } : null;
+      if (n < 5000 || (kind && X.isle.test(kind))) return null;
+      if (kind && X.big && X.big.test(kind) && n < 100000) return { text: say(X.nb) };
+      return { text: (kind ? X.yes : "") + say(X.p) };
+    }).catch(function () { return null; }) };
+  }
+  function kilo(text) {
+    var X = T[lang()], s = parts(text).s, m, h = 0;
+    if (!X || !X.w.test(s)) return null;
+    if ((m = /(?:^|\s)([12])[.,](\d{2})(?!\d)/.exec(s)) || (m = /(?:^|\s)([12]) (?:m|meter|metros?|metres?|metri|metr|μετρο|μ) (\d{2})(?!\d)/.exec(s))) h = +m[1] + m[2] / 100;
+    else if ((m = /(?:^|\s)(1\d{2}|20\d|21\d)(?!\d)/.exec(s))) h = m[1] / 100;
+    if (h < 1.4 || h > 2.2) return null;
+    return X.kg.replace("{h}", h.toFixed(2).replace(".", lang() === "en" ? "." : ",")).replace("{a}", Math.round(18.5 * h * h)).replace("{b}", Math.round(25 * h * h));
+  }
+  function land(text) {
+    var X = T[lang()], N = root.livoLand, t = parts(text), m = X && X.tell.exec(t.s);
+    if (!m || !N || !N.answer) return null;
+    var c = X.usa.test(m[1]) ? X.us : asSaid(t.c, m[1]), out = X.ask.map(function (a, i) { return N.answer(a + c + (X.end ? X.end[i] : "")); }).filter(Boolean);
+    return out.length > 1 ? out.join(" ").replace(/\.\./g, ".") : null;
+  }
+  // Vergleich ("größer als"): passt der Eintrag? fs = Frage und andere Fassungen, a = Antwort
+  function odd(text, fs, a) {
+    var X = T[lang()], s = parts(text).s, m = X && X.cmp.exec(s + " "), w = m && (m[1] || m[2]);
+    if (!w || w.length < 4) return false;
+    var stem = w.slice(0, Math.max(4, w.length - 2));
+    return norm([].concat(fs || [], a || "").join(" ")).indexOf(stem) < 0;
+  }
+  // Verhörtes und doppelt Gesagtes. Deutsch gilt immer (auch in der griechischen App deutsch gefragt)
+  function klar(text) {
+    var t = String(text);
+    t = t.replace(/(^|\s)((?:[^\s\d]+\s+){1,4}[^\s\d]+)\s+\2(?=\s|$)/i, "$1$2").replace(/^(was|wie|wo|wer|wann|what|how|where|who|when|qué|que|come|dove|hoe|waar|jak|gdzie|como|onde|nasıl|τι|πώς|πού|πότε)\s+\1(?=\s)/i, "$1");
+    t = t.replace(/(^|\s)(?:diese[rs]?|die|deine|meine)\s+applikation(?=\s|[?!.,]|$)/gi, "$1diese App").replace(/(^|\s)applikation(?=\s|[?!.,]|$)/gi, "$1App");
+    t = t.replace(/(^was (?:kann|macht)\s+(?:alles\s+)?)(?:diese[rsn]?|die|der|deine[rn]?|meine[rn]?)\s+abb?(\s+alles)?(\s*[?!.]*)$/i, "$1die App$2$3").replace(/^(was kann) diese[rs]?(\s*[?!.]*)$/i, "$1 die App$2").replace(/(^|\s)dieser App(?=\s*[?!.]*$)/i, "$1die App");
+    t = t.replace(/(^|\s)frag lieber(?=\s*[?!.]*$)/i, "$1Frag Livo").replace(/^((?:wie|was) kann (?:ich|man)(?: mit)?) lieber (nutzen|benutzen|verwenden|bedienen|machen)/i, "$1 heylivo $2");
+    t = t.replace(/^(?:kannst|könntest) du (?:mir )?(?:bitte )?(?:diese|die|deine)(?: letzte)? antwort (?:bitte )?(?:noch ?mal |noch einmal )?(?:wiederholen|sagen|vorlesen)(\s*\?)?$/i, "Nochmal");
+    t = t.replace(/^wie ?viele? flugstunden (?:ist|sind|liegt|braucht man|sind es) (?:es )?(?:von )?(.+?) (?:von|nach|bis) (.+?)(?: entfernt| weg)?(\s*\?)?$/i, "Wie lange fliegt man von $1 nach $2?");
+    var m = /^(?:weißt du|weisst du|kannst du (?:mir )?sagen|sag mir),? (?:wie ?viel|was) (.+?) (?:sind|ist|ergibt|macht|gibt)(\s*\?)?$/i.exec(t) || /^(?:do you know|can you tell me) (?:how much|what) (.+?) (?:is|are|equals)(\s*\?)?$/i.exec(t);
+    if (m && /(\d|\s)(mal|plus|minus|geteilt|durch|times|divided|[+*x×:/-])\s/i.test(" " + m[1] + " ")) t = (/^(?:do|can) /i.test(t) ? "What is " : "Wie viel ist ") + m[1] + "?";
+    return t;
+  }
+  root.livoAlltag = { klar: klar, ort: ort, kilo: kilo, land: land, odd: odd };
+})(typeof window !== "undefined" ? window : globalThis);

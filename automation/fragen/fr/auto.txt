@@ -459,3 +459,21 @@
 = Dévissez la petite vis du levier, le frein prend plus tôt. Si les patins sont presque lisses, changez-les. Dans le doute, confiez-le à un atelier.
 > Vérifier les freins du vélo | m3
 # Tipp
+
+4217 Combien de personnes peuvent monter dans une voiture ?
+~ combien de places dans une voiture | combien de passagers dans une voiture
+= En général cinq. Il ne peut y avoir plus de personnes que de sièges avec ceinture. Avec le permis européen B, le maximum est de neuf places : huit passagers et vous.
+> -
+# EU-Führerscheinrichtlinie | https://eur-lex.europa.eu/eli/dir/2006/126/2020-11-01/eng
+
+4224 Combien coûte un litre d'essence ?
+~ prix de l'essence | prix du carburant aujourd'hui | combien coûte le diesel
+= Je ne connais pas les prix du jour, ils changent sans cesse. En France, le site prix-carburants.gouv.fr montre les prix des stations près de chez vous.
+> -
+# Tipp
+
+4226 Combien de temps est valable le permis de conduire grec ?
+~ validité du permis grec | renouveler le permis en grèce
+= La date exacte figure au recto de la carte, rubrique 4b. À partir de 65 ans, il se renouvelle tous les trois ans, à partir de 80 ans tous les deux ans.
+> -
+# Proto Thema | https://en.protothema.gr/?p=797514

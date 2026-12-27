@@ -354,7 +354,7 @@
   function km2(n, X) { var p = Math.pow(10, Math.max(0, String(Math.round(n)).length - 3)); return (n < 10 ? n : Math.round(n / p) * p).toLocaleString(X.loc); }
   function up(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   function inn(o) { return o.auf ? "auf " + o.dat : /^dem /.test(o.dat) ? "im " + o.dat.slice(4) : "in " + o.dat; }
-  function gen(o) { return /^der /.test(o.dat) ? o.dat : von(o); } // "der Türkei", "von Spanien", "vom Iran"
+  function gen(o) { return /^der /.test(o.dat) ? o.dat : /^den /.test(o.dat) ? "der " + o.dat.slice(4) : von(o); } // "der Türkei", "von Spanien", "vom Iran"
   function von(o) { return /^dem /.test(o.dat) ? "vom " + o.dat.slice(4) : "von " + o.dat; }
   function plural(o) { return /^den /.test(o.dat); }
   function nom(o) { return !o.art ? o.n : o.neutral ? "das " + o.n : /^dem /.test(o.dat) ? "der " + o.n : "die " + o.n; }

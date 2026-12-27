@@ -329,3 +329,19 @@
 4161 De herinnering komt op de computer maar niet op mijn telefoon
 ~ meldingen komen alleen op de computer | chrome denkt dat heylivo spam is | geen testbericht op mijn telefoon | de herinnering komt niet op mijn telefoon | ik krijg geen meldingen op mijn telefoon
 = Zet de herinneringen ook op je telefoon aan, met hetzelfde account. Sta op Android meldingen van Chrome toe. Waarschuwt Chrome voor spam, tik dan op “Altijd toestaan”. Open heylivo op de iPhone met het icoon op je beginscherm.
+
+4228 Kun je bijleren?
+~ leer je bij | leer je van mijn vragen | kun je nieuwe dingen leren
+= Ja. Vragen die ik nog niet kan beantwoorden, worden ingekort en zonder je naam verzameld. Daaruit komen nieuwe antwoorden. Met duim omhoog of omlaag laat je zien wat klopt.
+
+4229 Wat is je lievelingskleur?
+~ wat is jouw favoriete kleur | welke kleur vind je mooi
+= Blauw, net als mijn logo. En die van jou?
+
+4230 Wat bedoel je daarmee?
+~ wat bedoel je | dat begrijp ik niet | kun je dat uitleggen
+= Ik bedoel mijn laatste antwoord. Vraag “Waarom?” en ik noem de bron. Of stel de vraag nog eens met andere woorden.
+
+4231 Kun je een voorstel doen?
+~ wat stel je voor | heb je een idee | heb je een suggestie
+= Graag. Zeg me waarvoor. Bijvoorbeeld: “Wat zal ik vandaag koken?” of “Wat geef ik voor een verjaardag?”

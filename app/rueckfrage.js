@@ -90,7 +90,7 @@
       var X = T[LANG], l = last(), s = K() ? K().plain(text) : "";
       if (!X || !l || !K().isNext(text) || s.split(" ").length > 9 || K().said(text)) return "";
       var bare = s.replace(OWN[LANG], " ").replace(/ +/g, " ").trim();
-      if (bare !== s) return K().follow(l.entry.i, bare) || "";
+      if (bare !== s) return K().follow(l.entry.i, bare) || K().older(bare) || "";
       if (!IF[LANG].test(s)) return "";
       var c = content(text), a = " " + K().plain(l.t) + " ";
       if (c.length && c.some(function (w) { return w.length > 3 && a.indexOf(" " + w.slice(0, Math.max(4, w.length - 2))) >= 0; })) return K().repeat(l.entry.i);

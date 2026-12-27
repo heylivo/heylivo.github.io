@@ -1091,6 +1091,7 @@
     var src = window.livoSource;
     if (kind !== "keep") window.livoSource = null;
     if (force && r && kind !== "keep") window.livoLast = { q: text, t: r, kind: kind, at: Date.now(), n: askNo, offer: window.livoOffer, src: src, entry: /^(katalog|wissen|about)$/.test(kind) ? window.livoEntry : null };
+    if (force && r && kind === "katalog" && window.livoKontext && window.livoKatalog && window.livoEntry && livoEntry.k === "k") { var kx = livoKatalog.entry(livoEntry.i); if (kx) livoKontext.note(kx.i, kx.g, LANG); } // Thema merken (kontext.js)
     if (force && r && kind !== "keep" && !/^help:(miss|no|none)$/.test(kind)) window.livoTopic = window.livoLast;
     else if (force && r && kind !== "keep" && window.livoTopic && window.livoRueck && !livoRueck.keep(text)) window.livoTopic = null; // Thema für Rückfragen (rueckfrage.js)
     return r;
@@ -1111,6 +1112,7 @@
     var run = function (q) { return now && q === text ? now(q, force) : answerAll(q, force, spoken, noWay && q === text); };
     if (!force || !askMode || !window.livoVor || hush || mineTurkish(text)) return run(text);
     var typed0 = text;
+    if (window.livoAlltag) text = livoAlltag.klar(text); // "Was was kann dieser ab" (alltag.js)
     text = howMany(livoVor.city(text));
     if (window.livoMl) livoMl.as(typed0, text);
     var ask0 = lastAsk, r, k, i, list, two = null, found = null, said, V = window.livoVor;
@@ -1294,6 +1296,10 @@
     if (want && want.t) { ++askNo; kind = want.nr ? "about" : "help:" + want.k; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, want.t); return want.t; }
     // Nachfrage zu einer Antwort aus dem Fragenkatalog: "Und bei Katzen?", "Und wie oft?"
     var country = force ? land(text) : null; // Länderwissen (laender.js): "Hauptstadt von Spanien", "Vorwahl Griechenland"
+    if (!country && force && askMode && window.livoAlltag) { // "Was weißt du über Spanien?", "Ideales Gewicht bei 1,80 m?" (alltag.js)
+      try { country = livoAlltag.land(text) || livoAlltag.kilo(text); } catch (e) { country = null; }
+      if (country) { ++askNo; kind = "calc"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, country); return country; }
+    }
     if (country) return country;
     var town = null; // Hafen, See, Fluss oder Meer in einer Stadt (stadt.js): "Hat Hamburg einen Hafen?"
     try { town = force && window.livoStadt ? livoStadt(text) : null; } catch (e) { town = null; }
@@ -1301,6 +1307,8 @@
     // Entfernung zwischen zwei Orten (weit.js). Keine zwei Orte gefunden: Die Frage läuft noch einmal ohne diesen Schritt
     var way = null;
     try { way = force && askMode && !noWay && typeof livoWeit === "function" ? livoWeit(text, simple(text)) : null; } catch (e) { way = null; }
+    // "Wie viele Einwohner hat Rhodos?", "Ist Dortmund eine Stadt?" (alltag.js)
+    if (!way) try { way = force && askMode && !noWay && window.livoAlltag ? livoAlltag.ort(text) : null; } catch (e) { way = null; }
     // "Welche Währung hat Johannesburg?": erst den Ort suchen, dann das Land beantworten (stadt.js)
     if (!way) try { way = force && askMode && !noWay && window.livoOrtLand ? livoOrtLand(text) : null; } catch (e) { way = null; }
     if (way) {

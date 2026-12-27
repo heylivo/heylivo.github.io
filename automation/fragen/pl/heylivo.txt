@@ -329,3 +329,19 @@
 4161 Przypomnienie przychodzi na komputer, ale nie na telefon
 ~ powiadomienia przychodzą tylko na komputer | chrome uważa heylivo za spam | brak wiadomości testowej na telefonie | przypomnienie nie przychodzi na telefon | nie dostaję powiadomień na telefonie
 = Włącz przypomnienia także na telefonie, na tym samym koncie. Na Androidzie zezwól na powiadomienia Chrome. Jeśli Chrome ostrzega przed spamem, dotknij „Zawsze zezwalaj”. Na iPhonie otwórz heylivo ikoną z ekranu początkowego.
+
+4228 Czy potrafisz się uczyć?
+~ uczysz się | czy uczysz się z moich pytań
+= Tak. Pytania, na które jeszcze nie znam odpowiedzi, są zbierane w skróconej formie i bez twojego imienia. Z nich powstają nowe odpowiedzi. Kciuk w górę lub w dół pokazuje mi, co pasuje.
+
+4229 Jaki jest twój ulubiony kolor?
+~ jaki kolor lubisz | twój ulubiony kolor
+= Niebieski, tak jak moje logo. A twój?
+
+4230 Co masz przez to na myśli?
+~ co masz na myśli | nie rozumiem tego | możesz to wyjaśnić
+= Chodzi mi o ostatnią odpowiedź. Zapytaj „Dlaczego?”, a podam źródło. Albo zadaj pytanie innymi słowami.
+
+4231 Możesz mi coś zaproponować?
+~ co proponujesz | masz jakiś pomysł | masz jakąś propozycję
+= Chętnie. Powiedz, na co. Na przykład: „Co dziś ugotować?” albo „Co kupić na urodziny?”

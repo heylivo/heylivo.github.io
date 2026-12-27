@@ -465,3 +465,21 @@
 = Svita la piccola vite sulla leva, così il freno prende prima. Se i pattini sono quasi lisci, cambiali. Se non sei sicuro, fallo fare in officina.
 > Controllare i freni della bici | m3
 # Tipp
+
+4217 Quante persone possono stare in un'auto?
+~ quante persone ci stanno in una macchina | quanti passeggeri può portare un'auto
+= Di solito cinque. Possono salire solo tante persone quanti sono i posti con cintura. Con la patente europea B il massimo è nove posti: otto passeggeri e tu.
+> -
+# EU-Führerscheinrichtlinie | https://eur-lex.europa.eu/eli/dir/2006/126/2020-11-01/eng
+
+4224 Quanto costa un litro di benzina?
+~ prezzo della benzina | prezzi carburanti oggi | quanto costa il diesel
+= I prezzi del giorno non li so, cambiano di continuo. In Italia li trovi sull'Osservaprezzi carburanti del ministero, con i distributori vicino a te.
+> -
+# Tipp
+
+4226 Quanto vale la patente greca?
+~ validità della patente greca | rinnovare la patente in grecia
+= La data esatta è sul fronte della tessera, al punto 4b. Dai 65 anni si rinnova ogni tre anni, dagli 80 ogni due.
+> -
+# Proto Thema | https://en.protothema.gr/?p=797514

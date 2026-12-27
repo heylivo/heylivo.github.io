@@ -6079,7 +6079,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Enzymatische_Bräunung
 
 4006 Warum gerinnt Milch?
-~ milch flockt | milch gerinnt im kaffee | hafermilch flockt | milch sauer geworden | geronnene soße
+~ milch flockt | milch gerinnt im kaffee | hafermilch flockt | milch sauer geworden | geronnene soße | mir ist die milch im kaffee geronnen | milch im kaffee geronnen | warum flockt milch im kaffee | milch flockt im kaffee
 = Säure oder starke Hitze lassen das Eiweiß verklumpen. Im Kaffee hilft frischere oder angewärmte Milch. Riecht sie sauer oder klumpig aus der Packung, wirf sie weg.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kasein
@@ -6227,3 +6227,51 @@
 = Nein. Die meisten sind reif rot, es gibt aber auch weiße Sorten, zum Beispiel die Ananaserdbeere. Rote Sorten mit weißen Stellen sind noch nicht ganz reif.
 > -
 # Utopia | https://utopia.de/ratgeber/weisse-erdbeeren-wie-die-ananas-erdbeere-schmeckt-und-wie-du-sie-selbst-anbaust_679069/
+
+4211 Ist der Mond größer als die Sonne?
+~ was ist größer mond oder sonne | ist die sonne größer als der mond | wie viel größer ist die sonne als der mond | sind sonne und mond gleich groß
+= Nein. Die Sonne ist im Durchmesser rund 400-mal so groß wie der Mond. Sie ist aber auch rund 400-mal so weit weg, deshalb wirken beide am Himmel fast gleich groß.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mond
+
+4214 Wie lange leben Frösche?
+~ wie alt werden frösche | lebenserwartung frosch | wie alt wird ein frosch
+= Das hängt von der Art ab. Unser Grasfrosch wird in der Natur meist etwa sieben bis acht Jahre alt, einzelne Tiere schaffen mehr als zehn.
+> -
+# NABU | https://www.nabu.de/tiere-und-pflanzen/amphibien-und-reptilien/amphibien/artenportraets/10689.html
+
+4215 Wie schwer ist ein Wal?
+~ wie viel wiegt ein wal | wie schwer ein wal ist | gewicht wal | wie schwer wird ein wal
+= Das hängt von der Art ab. Ein Blauwal wiegt bis zu 200 Tonnen und ist damit das schwerste Tier der Erde. Ein Buckelwal wiegt etwa 25 bis 30 Tonnen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blauwal
+
+4216 Welche Farben hat ein Zebra?
+~ welche farbe hat ein zebra | ist ein zebra weiß mit schwarzen streifen
+= Schwarz und Weiß. Unter dem Fell ist die Haut dunkel. Bei manchen Zebras sieht man dazwischen noch hellbraune Schattenstreifen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zebra
+
+4218 Woraus besteht die Freiheitsstatue?
+~ woraus ist die statue in new york | woraus ist die freiheitsstatue gemacht | woraus ist die statue in new york gemacht | woraus ist die statur in new york gemacht | material freiheitsstatue | warum ist die freiheitsstatue grün
+= Außen aus dünnem Kupfer, nur etwa 2,4 Millimeter dick. Innen trägt ein Gerüst aus Eisen und Stahl. Grün ist sie, weil das Kupfer an der Luft eine Schutzschicht gebildet hat.
+> -
+# National Park Service | https://www.nps.gov/stli/faqs.htm
+
+4219 Schlafen Blumen?
+~ schlafen blumen überhaupt | schlafen pflanzen | schlafen pflanzen nachts | warum schließen blumen nachts ihre blüten
+= Nicht so wie wir, denn sie haben kein Gehirn. Viele folgen aber einer inneren Uhr: Tulpen und Gänseblümchen schließen abends ihre Blüten und öffnen sie am Morgen wieder.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nyctinasty
+
+4225 Wer ist deutscher Meister?
+~ wer ist deutscher meister im fußball | wer ist tabellenführer | ist bayern münchen tabellenführer | ist bayern münchen tabellenführer im fußball | wer hat gestern gewonnen | wie steht es in der bundesliga | bundesliga tabelle | wer führt die tabelle an | wie hat bayern gespielt
+= Aktuelle Ergebnisse und Tabellen kenne ich nicht, die ändern sich jede Woche. Schau am besten auf bundesliga.de oder kicker.de nach.
+> -
+# Tipp
+
+4233 Ist die Sonne größer als die Erde?
+~ was ist größer sonne oder erde | wie viel größer ist die sonne als die erde | wie groß ist die sonne
+= Ja, viel größer. Der Durchmesser der Sonne ist rund 109-mal so groß wie der der Erde. Es sind etwa 1,4 Millionen Kilometer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonne

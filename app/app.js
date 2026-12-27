@@ -977,7 +977,7 @@ function listen(prompt) {
 }
 
 function understand(text, spoken, waited) {
-  if (askMode) text = heardApp(text); // auch getippt oder über das Mikrofon der Tastatur, und wenn die App in einer anderen Sprache steht
+  if (askMode) { text = heardApp(text); if (window.livoAlltag) text = livoAlltag.klar(text); } // auch getippt oder über das Mikrofon der Tastatur, und wenn die App in einer anderen Sprache steht
   var full = pendingSaid ? pendingSaid + " " + text : text;
   // Fenster "Frag Livo": immer als Frage beantworten (als Text und gesprochen). "Hey Livo" trägt nur Termine ein.
   if (askMode) {

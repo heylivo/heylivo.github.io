@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 122; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 123; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -778,7 +778,7 @@
     return best;
   }
   function byNr(i) { var d = data[lang()]; return d && d.list.filter(function (y) { return y.r.i === i; })[0]; }
-  function free(r) { return r && ((root.livoLern && livoLern.blocked("k", r.i)) || barred(r)) ? null : r; }
+  function free(r) { return r && ((root.livoLern && livoLern.blocked("k", r.i)) || barred(r) || (askedNow && root.livoAlltag && livoAlltag.odd(askedNow, r.f, r.a))) ? null : r; } // odd: "größer als" kommt im Eintrag nicht vor
   // Von vielen abgelehnt (automation/wissen/livo_wissen.mjs schreibt fragen/sperre.json): { de: [["frage", 39]] }
   var ban = null, askedNow = "";
   function barred(r) {
@@ -832,12 +832,19 @@
     var word = best(1), mean = best(15);
     c.forEach(function (o) { o.y = o.x.concat(o.x[15] - best(15, o), o.x[17] - best(17, o), o.x[1] >= word ? 1 : 0, o.x[15] >= mean ? 1 : 0, o.x[1] >= word && o.x[15] >= mean ? 1 : 0); });
     p = livoWahl(c.map(function (o) { return o.y; }));
+    var raw = p.slice();
+    if (root.livoKontext) { // Bayes: mal Vorwissen (Thema des Gesprächs, oft gefragte Themen), dann wieder auf 1 bringen - "keine passt" bleibt gleich stark
+      var none = 1 - p.reduce(function (a, x) { return a + x; }, 0), sum = 0;
+      p = p.map(function (x, i) { return x * livoKontext.prior(c[i].e.g); });
+      sum = p.reduce(function (a, x) { return a + x; }, none);
+      p = p.map(function (x) { return x / sum; });
+    }
     p.forEach(function (x, i) { if (x > p[b]) b = i; });
     // Preise und Fragen mit einem wichtigen Wort, das im Eintrag fehlt ("Taschengeld … Student"): höchstens nachfragen
     var known = 0, all = 0; queryWords(text, l, data[l]).forEach(function (x) { var g = data[l].index[x] ? weight(data[l], x) : weight(data[l], ""); all += g; if (data[l].nr[c[b].e.i].all[x] === 1) known += g; });
     known = all ? known / all : 0;
     if (c[b].bad || c[b].x[1] < P_WORD || c[b].x[15] < P_MEAN) return null;
-    return free(c[b].e) ? { e: c[b].e, p: p[b], say: !(T && T.cost) && covers(text, c[b].e) && known >= 0.6 && p[b] >= (c[b].e.g === "gesundheit" ? P_HEALTH : P_SAY), ask: p[b] >= P_ASK } : null;
+    return free(c[b].e) ? { e: c[b].e, p: p[b], say: !(T && T.cost) && covers(text, c[b].e) && known >= (raw[b] < P_SAY ? 0.9 : 0.6) && /* nur dank Vorwissen sicher genug: dann müssen alle wichtigen Wörter passen */ p[b] >= (c[b].e.g === "gesundheit" ? P_HEALTH : P_SAY), ask: raw[b] >= P_ASK } : null;
   }
   root.livoKatalog = {
     near: near,
@@ -952,7 +959,14 @@
     early: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && pairOk(text, r.e) && covers(text, r.e) && r.s >= ML_EARLY && simple(text).split(" ").length > 3 ? give(r.e) : null; }, // vor den eigenen Fristen: strenger
     near1: function (text) { var w = likely(text); return !!(byMl(text) || dbMl(text) || (w && w.ask)); }, // gibt es etwas Ähnliches? (greeting.js: statt "keine Frist gefunden")
     // "Und bei Katzen?" nach einer Antwort aus dem Katalog
-    next: function (text) { var r = next(text); return free(r) ? give(r) : null; },
+    next: function (text) { var r = next(text); return free(r) ? give(r) : root.livoKatalog.older(text) || null; },
+    // ... oder zu einem Thema davor (kontext.js): "Und meine Katze?" nach Kartoffeln, davor Hund und Schokolade. Nur mit einem neuen Hauptwort
+    older: function (text) {
+      var l = lang(), s = simple(text), m = L[l] && L[l].next.exec(s), r = "";
+      if (!root.livoKontext || !data[l] || !m || !m[0] || !words(s.slice(m[0].length), l).length) return "";
+      livoKontext.older(l).some(function (i) { return (r = root.livoKatalog.follow(i, text)); });
+      return r;
+    },
     // Nichts gefunden, aber etwas Ähnliches: { t: "… Meinst du: …?", q: Frage für "Ja" }
     guess: function (text, noted) {
       var m = byMl(text), w = dbMl(text), M = MEAN[lang()];

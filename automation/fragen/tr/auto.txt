@@ -459,3 +459,21 @@
 = Fren kolundaki küçük vidayı dışa çevir, fren daha erken tutar. Pabuçlar neredeyse düzse değiştir. Emin değilsen tamirciye yaptır.
 > Bisiklet frenini kontrol et | m3
 # Tipp
+
+4217 Bir arabaya kaç kişi sığar?
+~ arabada kaç kişi olabilir | bir araba kaç yolcu alır
+= Genelde beş. Yalnızca kemerli koltuk sayısı kadar kişi binebilir. Avrupa B sınıfı ehliyetle sınır dokuz koltuktur: sekiz yolcu ve sen.
+> -
+# EU-Führerscheinrichtlinie | https://eur-lex.europa.eu/eli/dir/2006/126/2020-11-01/eng
+
+4224 Bir litre benzin ne kadar?
+~ benzin fiyatı | akaryakıt fiyatları bugün | motorin ne kadar
+= Günlük fiyatları bilmiyorum, sürekli değişiyor. Akaryakıt firmalarının siteleri ve uygulamaları yakınındaki güncel fiyatları gösterir.
+> -
+# Tipp
+
+4226 Yunan ehliyeti ne kadar geçerli?
+~ yunanistan'da ehliyet geçerlilik süresi | yunan ehliyetini yenileme
+= Kesin tarih kartın ön yüzünde 4b alanında yazar. 65 yaşından itibaren üç yılda bir, 80'den sonra iki yılda bir yenilenir.
+> -
+# Proto Thema | https://en.protothema.gr/?p=797514

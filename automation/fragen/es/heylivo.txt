@@ -329,3 +329,19 @@
 4161 El aviso llega al ordenador pero no al móvil
 ~ los avisos solo llegan al ordenador | chrome cree que heylivo es spam | no llega el mensaje de prueba al móvil | los avisos no llegan al móvil | no recibo avisos en el móvil | solo recibo avisos en el ordenador
 = Activa los avisos también en el móvil, con la misma cuenta. En Android permite las notificaciones de Chrome. Si Chrome avisa de spam, toca «Permitir siempre». En el iPhone abre heylivo desde el icono de la pantalla de inicio.
+
+4228 ¿Puedes aprender cosas nuevas?
+~ aprendes | aprendes de mis preguntas
+= Sí. Las preguntas que aún no sé contestar se guardan abreviadas y sin tu nombre. De ahí salen respuestas nuevas. Con el pulgar arriba o abajo me muestras qué encaja.
+
+4229 ¿Cuál es tu color favorito?
+~ qué color te gusta | tu color favorito
+= El azul, como mi logo. ¿Y el tuyo?
+
+4230 ¿Qué quieres decir con eso?
+~ qué quieres decir | no lo entiendo | puedes explicarlo
+= Me refiero a mi última respuesta. Pregunta «¿Por qué?» y te digo la fuente. O haz la pregunta con otras palabras.
+
+4231 ¿Puedes hacerme una sugerencia?
+~ qué me sugieres | qué propones | tienes alguna idea
+= Claro. Dime para qué. Por ejemplo: «¿Qué cocino hoy?» o «¿Qué regalo para un cumpleaños?»

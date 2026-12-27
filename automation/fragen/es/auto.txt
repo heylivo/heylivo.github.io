@@ -459,3 +459,21 @@
 = Desenrosca el tornillito de la maneta y el freno agarra antes. Si las zapatas están casi lisas, cámbialas. Si dudas, que lo haga el taller.
 > Revisar los frenos de la bici | m3
 # Tipp
+
+4217 ¿Cuántas personas caben en un coche?
+~ cuántas personas pueden ir en un coche | cuántos pasajeros puede llevar un coche
+= Normalmente cinco. Solo pueden ir tantas personas como asientos con cinturón haya. Con el carné europeo B el máximo son nueve plazas: ocho pasajeros y tú.
+> -
+# EU-Führerscheinrichtlinie | https://eur-lex.europa.eu/eli/dir/2006/126/2020-11-01/eng
+
+4224 ¿Cuánto cuesta un litro de gasolina?
+~ precio de la gasolina | gasolina hoy | cuánto cuesta el diésel
+= Los precios del día no los sé, cambian continuamente. En España los ves en geoportalgasolineras.es, con las gasolineras de tu zona.
+> -
+# Tipp
+
+4226 ¿Cuánto vale el carné de conducir griego?
+~ validez del carné de conducir en grecia | renovar el carné en grecia
+= La fecha exacta está en la parte delantera, en el campo 4b. A partir de los 65 años se renueva cada tres años, y desde los 80, cada dos.
+> -
+# Proto Thema | https://en.protothema.gr/?p=797514

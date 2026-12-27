@@ -459,3 +459,21 @@
 = Wykręć małą śrubkę przy klamce, wtedy hamulec łapie wcześniej. Jeśli klocki są prawie gładkie, wymień je. W razie wątpliwości oddaj do serwisu.
 > Sprawdzić hamulce w rowerze | m3
 # Tipp
+
+4217 Ile osób mieści się w samochodzie?
+~ ile osób może jechać w samochodzie | ilu pasażerów może wieźć auto
+= Zwykle pięć. Może jechać tylko tyle osób, ile jest miejsc z pasami. Z europejskim prawem jazdy kategorii B limit to dziewięć miejsc: ośmiu pasażerów i ty.
+> -
+# EU-Führerscheinrichtlinie | https://eur-lex.europa.eu/eli/dir/2006/126/2020-11-01/eng
+
+4224 Ile kosztuje litr benzyny?
+~ cena benzyny | ceny paliw dzisiaj | ile kosztuje diesel
+= Aktualnych cen nie znam, ciągle się zmieniają. Ceny na stacjach w twojej okolicy pokazują aplikacje z cenami paliw, na przykład e-petrol.pl.
+> -
+# Tipp
+
+4226 Jak długo ważne jest greckie prawo jazdy?
+~ ważność greckiego prawa jazdy | przedłużenie prawa jazdy w grecji
+= Dokładna data jest z przodu karty w polu 4b. Od 65 lat odnawia się je co trzy lata, od 80 co dwa.
+> -
+# Proto Thema | https://en.protothema.gr/?p=797514
