@@ -274,7 +274,16 @@
     if (!/^(de|pl|tr)$/.test(LANG)) return t;
     return t.replace(/(\d)\. (?=(\p{Lu}[\p{L}]*))/gu, function (m, n, w) { return LANG === "de" && ORD.test(w) ? m : n + "; "; }).replace(/(\d)\.\s*$/, "$1");
   }
-  function sayable(text) { text = numberDot(String(text)).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“"»](Hey Livo)[“”"«]/g, "$1").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
+  // "Das ergibt 1.500" klang wie "ausendfünfhundert" (Nutzer, 27.12.2026): Das t von "ergibt" verschluckt das t von "tausend". Gesprochen
+  // darum "eintausendfünfhundert". Nur mit Tausenderpunkt - Jahreszahlen (1945) haben keinen -, nicht vor Komma oder weiteren Stellen.
+  var N1 = "null ein zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn".split(" "), N10 = "zwanzig dreißig vierzig fünfzig sechzig siebzig achtzig neunzig".split(" ");
+  function thousand(t) {
+    return LANG !== "de" ? t : t.replace(/(^|[^\d.,])1\.(\d)(\d\d)(?![\d]|[.,]\d)/g, function (m, b, h, r) {
+      var n = +r, w = !n ? "" : n === 1 ? "eins" : n < 20 ? N1[n] : (n % 10 ? N1[n % 10] + "und" : "") + N10[Math.floor(n / 10) - 2];
+      return b + "eintausend" + (+h ? N1[+h] + "hundert" : "") + w;
+    });
+  }
+  function sayable(text) { text = thousand(numberDot(String(text))).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“"»](Hey Livo)[“”"«]/g, "$1").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
   // read: "Vorlesen" - eigenes Tempo (READ_RATE), also eigene Ansage, auch im Gerät
   function cloudId(text, read) { return location.origin + "/livo-tts/" + LANG + (read ? "-read" : "") + "/" + encodeURIComponent(sayable(text)); }
   // Ansage holen - Promise auf das MP3 (Blob) oder null
