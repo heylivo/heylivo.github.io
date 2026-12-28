@@ -375,8 +375,6 @@ button.tcard { cursor: pointer; }
 /* Symbolleiste: alle Kästchen gleich groß und quadratisch, Symbol genau in der Mitte (auch Plus-Schild und Q&A) */
 .infobar .info-ico { width: 44px; min-width: 0; height: 44px; padding: 0; }
 .infobar .plus-pill { padding: 3px 4px; font-size: 9px; letter-spacing: .03em; }
-.qa-badge { display: inline-grid; place-items: center; width: 30px; height: 30px; margin-right: 2px; border-radius: 9px; background: var(--grad); color: #fff; vertical-align: -6px; }
-.qa-badge svg { width: 20px; height: 20px; }
 .ask-intro { margin: 16px 0 8px; text-align: center; text-wrap: balance; }
 @keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(138,60,245,.5); } 50% { box-shadow: 0 0 0 18px rgba(138,60,245,0); } }
 @media (prefers-reduced-motion: reduce) { .mic.on { animation: none; } }
@@ -394,8 +392,11 @@ button.tcard { cursor: pointer; }
 .chat::-webkit-scrollbar { display: none; }
 .chat .row { display: flex; align-items: flex-end; gap: 8px; }
 .chat .row.me { justify-content: flex-end; }
-.chat .av { flex: none; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: var(--grad); color: #fff; }
-.chat .av svg { width: 17px; height: 17px; }
+/* Livo = Logo in weißer Sprechblase (app.js livoLogo) */
+.livo-logo { display: block; width: 34px; height: auto; overflow: visible; filter: drop-shadow(0 1px 2.5px rgba(60, 70, 200, .45)); }
+.livo-logo.big { flex: none; width: 46px; }
+.ask-h { display: flex; align-items: center; gap: 4px; }
+.chat .av { flex: none; width: 34px; }
 .chat .b { max-width: 78%; min-width: 0; padding: 10px 13px; font-size: 15.5px; line-height: 1.4; border-radius: 18px; white-space: pre-line; overflow-wrap: anywhere; }
 .chat .livo .b { background: var(--brand-soft); color: var(--ink); border-bottom-left-radius: 6px; }
 .chat .me .b { background: linear-gradient(135deg, var(--blue) 0%, var(--violet) 100%); color: #fff; border-bottom-right-radius: 6px; }
@@ -411,7 +412,7 @@ button.tcard { cursor: pointer; }
 .chat-status { min-height: 18px; margin: 0 0 6px; color: var(--muted); font-size: 13px; line-height: 1.35; text-align: center; }
 .chatform { align-items: center; margin-top: 2px; }
 .chatform .mic-s { flex: none; width: 46px; height: 46px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: var(--grad); color: #fff; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(48,98,249,.65); }
-.chatform .mic-s svg { width: 26px; height: 26px; }
+.chatform .mic-s svg, .sheet .chatform .mic-s .lu { width: 25px; height: 25px; margin: 0; color: #fff; stroke: #fff; }
 .chatform .mic-s.on { animation: pulse-s 1.2s ease-in-out infinite; }
 @keyframes pulse-s { 0%, 100% { box-shadow: 0 0 0 0 rgba(138,60,245,.5); } 50% { box-shadow: 0 0 0 10px rgba(138,60,245,0); } }
 @media (prefers-reduced-motion: reduce) { .chatform .mic-s.on { animation: none; } }

@@ -762,6 +762,18 @@ function paintMics() {
 var QA_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
   '<path d="M12 3c5 0 9 3.6 9 8.2s-4 8.2-9 8.2c-1.3 0-2.6-.25-3.7-.7L3 20.5l1.5-4.3C3.6 14.8 3 13.1 3 11.2 3 6.6 7 3 12 3z"/>' +
   '<path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8v.3"/><path d="M12 16.4h.01" stroke-width="2.6"/></svg>';
+// Livo selbst (28.12.2026, Entwurf B): das heylivo-H in einer weißen Sprechblase - in der Überschrift (mit Strichen) und neben Livos Antworten.
+// Der Sprechknopf zeigt ein Mikrofon (= du sprichst), QA_ICON bleibt auf dem Knopf "Frag Livo" der Startseite.
+function livoLogo(rays) {
+  return '<svg class="livo-logo' + (rays ? " big" : "") + '" viewBox="' + (rays ? "0 0 66 50" : "1 3 54 47") + '" aria-hidden="true"><defs>' +
+    '<linearGradient id="lgA" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#04c8fb"/><stop offset="1" stop-color="#3550fb"/></linearGradient>' +
+    '<linearGradient id="lgB" x1="0" y1=".3" x2="1" y2=".7"><stop stop-color="#2540ee"/><stop offset="1" stop-color="#46a3f7"/></linearGradient>' +
+    '<linearGradient id="lgC" x1=".5" y1="0" x2=".5" y2="1"><stop stop-color="#8f3cf5"/><stop offset="1" stop-color="#5a14f0"/></linearGradient></defs>' +
+    '<path d="M28 5C42 5 53 13.5 53 25S42 45 28 45c-3.6 0-7-.5-10-1.6C14.5 46 9.5 48 5 48c2.6-2.5 4-5.5 4.2-8.6C5.3 35.8 3 30.7 3 25 3 13.5 14 5 28 5z" fill="#fff"/>' +
+    '<g transform="translate(28 25) scale(.049) translate(-628 -487)"><rect x="397" y="222" width="145" height="529" rx="72.5" fill="url(#lgA)"/><rect x="720" y="322" width="138" height="429" rx="69" fill="url(#lgC)"/>' +
+    '<path d="M542 368c4 20 20 30 38 38l205 92c46 22 50 82 14 112l-76 58c2-30-8-46-34-58l-114-54c-18-8-30-16-33-28z" fill="url(#lgB)"/></g>' +
+    (rays ? '<g fill="none" stroke-width="3" stroke-linecap="round"><path d="M50 9l3-6" stroke="#3062f9"/><path d="M55 14l6-3" stroke="#6a3cf5"/><path d="M57 20h6" stroke="#8a3cf5"/></g>' : "") + '</svg>';
+}
 var askMode = false;   // true, solange das Fenster "Frag Livo" offen ist
 var askedAloud = false; // letzte Frage gesprochen (nicht getippt): dann hört Livo nach seiner Antwort von selbst wieder zu (livoAgain)
 var askedHere = false; // true, sobald in diesem Fenster eine Frage gestellt wurde (dann nach dem Hinweistext nicht mehr von selbst zuhören)
@@ -778,11 +790,11 @@ function showVoice(ask) {
     // "Frag Livo" als Gespräch mit Sprechblasen (22.12.2026, Entwurf _docs/sprechblasen-entwurf.png): Überschrift,
     // Verlauf (#chat), kleine Statuszeile, unten kleiner Sprechknopf (behält id="micBtn"), Eingabe, OK, Abbrechen.
     // Ohne Spracherkennung im Browser: kein Sprechknopf, der Hinweis steht in der Statuszeile.
-    openSheet('<h3><span class="qa-badge">' + QA_ICON + '</span> ' + esc(t("info.ask")) + '</h3>' +
+    openSheet('<h3 class="ask-h">' + livoLogo(true) + ' ' + esc(t("info.ask")) + '</h3>' +
       '<div class="chat" id="chat" role="log" aria-live="polite"></div>' +
       '<p class="chat-status" id="chatStatus" aria-live="polite">' + (Recognition ? "" : esc(t("voice.unsupported"))) + '</p>' +
       '<form class="sayform chatform" id="sayForm">' +
-      (Recognition ? '<button type="button" class="mic-s" id="micBtn" aria-label="' + esc(t("info.ask")) + '">' + QA_ICON + '</button>' : "") +
+      (Recognition ? '<button type="button" class="mic-s" id="micBtn" aria-label="' + esc(t("voice.speak")) + '">' + ico("mic") + '</button>' : "") +
       input + '<button class="btn" type="submit">OK</button></form>' +
       '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
   } else {
@@ -852,7 +864,7 @@ function chatRow(who, text) {
   row.className = "row " + who;
   if (who === "livo") {
     var av = document.createElement("span");
-    av.className = "av"; av.setAttribute("aria-hidden", "true"); av.innerHTML = QA_ICON;
+    av.className = "av"; av.setAttribute("aria-hidden", "true"); av.innerHTML = livoLogo();
     row.appendChild(av);
   }
   b.className = "b";
