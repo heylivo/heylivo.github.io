@@ -324,7 +324,12 @@
     function end() { if (done) return; done = true; if (cloudAudio === a) cloudAudio = null; URL.revokeObjectURL(url); paint(); }
     function over() { end(); if (onDone) { var f = onDone; onDone = null; f(); } }
     a.onplaying = function () { waiting = false; paint(); };
-    a.onpause = over;
+    // Gleich am Anfang angehalten, aber nicht von Livo: Das Mikrofon gibt den Ton am Handy erst kurz später frei - einmal weiterspielen
+    var held = 0;
+    a.onpause = function () {
+      if (!held && !done && !a.ended && cloudAudio === a && a.currentTime < 1) { held = 1; setTimeout(function () { if (cloudAudio !== a) return over(); var q = a.play(); if (q && q.catch) q.catch(over); }, 400); return; }
+      over();
+    };
     a.onended = over;
     a.onerror = function () { var was = !done; end(); if (was) speakBrowser(onBlocked, text, onDone, read); }; // Datei kaputt: Browser-Stimme
     var p = a.play();
@@ -385,9 +390,11 @@
   // given: Antwort auf eine Frage ("Was steht an?"); ohne given spricht Livo die Begrüßung ("Vorlesen", READ_RATE).
   var pendingText = null; // was beim nächsten Tipp gesprochen wird, falls der Browser blockiert hat
   // onDone: siehe playCloud
+  var voiced = 0; // hat diese Antwort das Sprechen gestartet? Wenn nicht, holt livoAnswer es nach
   var hush = null, saidIn = {}; // saidIn: Sprache der Antwort (Frage in einer anderen Sprache der App)
   function speak(onBlocked, given, onDone) {
     if (hush) { hush.t = given; return; } // answerBest probiert noch, gesprochen wird erst die Antwort
+    voiced = 1;
     stopAll();
     var text = given || greetingText(), read = !given, my = gen, done = false, asked = false;
     pendingText = given || null; saidIn = { t: given || null, l: LANG };
@@ -1080,7 +1087,10 @@
     window.livoEntry = null; window.livoWrong = 0; window.livoHit = null;
     if (window.livoLern) livoLern.ask(text);
     if (window.livoKatalog && livoKatalog.now) livoKatalog.now(text);
+    voiced = 0;
     var r = answerBest(text, force, spoken);
+    // Keine Antwort bleibt stumm (28.12.2026): "Hauptstadt von Spanien" stand nur da. "Ich schaue nach …" spricht später selbst
+    if (force && askMode && r && !voiced && !/…$/.test(r)) speak(null, r);
     // Für "Um wie viel Uhr?", "Was brauche ich dafür?" (termin.js): die Frist aus dieser Antwort merken, bei einem anderen Thema vergessen
     if (force && r && kind !== "keep") { if (window.livoHit && r.indexOf(livoHit.t) === 0) window.livoItem = { it: livoHit.it, at: Date.now() }; else if (kind !== "item" && !/^help:/.test(kind)) window.livoItem = null; }
     if (window.livoWrong && kind === "talk" && window.livoLern) livoLern.wrong(); // "Das war falsch": livoLast ist noch die Antwort davor
@@ -1267,7 +1277,7 @@
       if (talk.go && window.livoLast && livoLast.offer) { window.livoOffer = livoLast.offer; window.livoGo = "open"; }
       kind = talk.keep ? "keep" : "talk";
       if (talk.why && window.livoLast) window.livoSource = livoLast.src || null;
-      if (!talk.mute) speak(null, talk.t);
+      if (talk.mute) voiced = 1; else speak(null, talk.t);
       return talk.t;
     }
     // Rechnen (rechnen.js): "5 Meilen in Kilometer", "20 Prozent von 80", "Wie viel Reis für 6 Personen?"
@@ -1301,7 +1311,7 @@
       try { country = livoAlltag.land(text) || livoAlltag.kilo(text); } catch (e) { country = null; }
       if (country) { ++askNo; kind = "calc"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, country); return country; }
     }
-    if (country) return country;
+    if (country) { speak(null, country); return country; }
     var town = null; // Hafen, See, Fluss oder Meer in einer Stadt (stadt.js): "Hat Hamburg einen Hafen?"
     try { town = force && window.livoStadt ? livoStadt(text) : null; } catch (e) { town = null; }
     if (town) { ++askNo; kind = "calc"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, town); return town; }
@@ -1313,13 +1323,16 @@
     // "Welche Währung hat Johannesburg?": erst den Ort suchen, dann das Land beantworten (stadt.js)
     if (!way) try { way = force && askMode && !noWay && window.livoOrtLand ? livoOrtLand(text) : null; } catch (e) { way = null; }
     if (way) {
-      var mine = ++askNo;
+      var mine = ++askNo, lastL = window.livoLast, lastT = window.livoTopic;
       kind = "calc";
       way.later.then(function (r) {
         var heard = document.getElementById("heard"), again;
         if (mine !== askNo || !askMode || !heard || listening) return;
         if (r) { heard.textContent = r.text; lastAnswer(mine, r.text, "calc"); speak(null, r.text); return; }
-        again = answerBest(typed, force, spoken, true) || "";
+        // Kein Ort: Die Frage gehört zum Gespräch von eben ("E l'uva?" nach Hund und Schokolade) - "Ich schaue nach …" war keine Antwort
+        var now = window.livoLast; window.livoLast = lastL; window.livoTopic = lastT;
+        try { again = answerBest(typed, force, spoken, true) || ""; } finally { window.livoLast = now; }
+        if (/^(katalog|wissen|about)$/.test(kind)) window.livoTopic = { q: typed, t: again, kind: kind, at: Date.now(), entry: window.livoEntry };
         heard.textContent = again;
         if (window.livoLast && livoLast.n === mine) { livoLast.n = askNo; livoLast.t = again; livoLast.kind = kind; livoLast.entry = window.livoEntry; if (window.livoThumb) livoThumb(heard); }
       });

@@ -36,7 +36,7 @@ const RUECK = {
   it: ["Il mio cane può mangiare cioccolato?", "È pericoloso per lui?", "Spiegami meglio", "E l'uva?"],
   nl: ["Mag mijn hond chocolade eten?", "Is dat gevaarlijk voor hem?", "Vertel me meer", "En druiven?"],
   pl: ["Czy mój pies może jeść czekoladę?", "Czy to jest dla niego niebezpieczne?", "Powiedz mi więcej", "A winogrona?"],
-  pt: ["O meu cão pode comer chocolate?", "Isso é perigoso para ele?", "Explique-me melhor", "E uvas?"],
+  pt: ["O meu cão pode comer chocolate?", "É perigoso para ele?", "Explique-me melhor", "E uvas?"],
   tr: ["Köpeğim çikolata yiyebilir mi?", "Bu onun için tehlikeli mi?", "Daha fazla bilgi ver", "Peki üzüm?"]
 };
 const TRAUBEN = { de: "traube", en: "grape", el: "σταφύλ", es: "uva", fr: "raisin", it: "uva", nl: "druiven", pl: "winogron", pt: "uvas", tr: "üzüm" };

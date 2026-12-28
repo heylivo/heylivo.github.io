@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 124; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 125; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -626,6 +626,8 @@
     });
     return best && best.e;
   }
+  // "È pericoloso?", "É perigoso?": "ist", nicht "und" - auch ohne Akzent getippt
+  function isBe(t) { return /^(it|pt)$/.test(lang()) && /^\s*(?:[èé](?![\p{L}])|e'|e (?:pericolos|velenos|tossic|dannos|nociv|grave|perigos|venenos|toxic|prejudicia))/iu.test(String(t).normalize("NFC")); }
   // Fast getroffen: die Frage, die gemeint sein könnte ("Meinst du: …?") - oder ""
   function guess(text) {
     var l = lang(), d = data[l], s = simple(text);
@@ -892,7 +894,7 @@
     // für klang.js
     rows: function () { var d = data[lang()]; return d ? d.list.map(function (y) { return y.r; }) : null; }, far: far,
     // für rueckfrage.js
-    isNext: function (t) { return !!L[lang()] && L[lang()].next.test(simple(t)); },
+    isNext: function (t) { return !!L[lang()] && !isBe(t) && L[lang()].next.test(simple(t)); },
     plain: function (t) { return simple(t); },
     content: function (t) { return words(t, lang()); },
     repeat: function (i) { var e = byNr(i); return e ? give(e.r) : ""; },
@@ -959,7 +961,7 @@
     early: function (text) { var r = byMl(text); return r && free(r.e) && r.sure && pairOk(text, r.e) && covers(text, r.e) && r.s >= ML_EARLY && simple(text).split(" ").length > 3 ? give(r.e) : null; }, // vor den eigenen Fristen: strenger
     near1: function (text) { var w = likely(text); return !!(byMl(text) || dbMl(text) || (w && w.ask)); }, // gibt es etwas Ähnliches? (greeting.js: statt "keine Frist gefunden")
     // "Und bei Katzen?" nach einer Antwort aus dem Katalog
-    next: function (text) { var r = next(text); return free(r) ? give(r) : root.livoKatalog.older(text) || null; },
+    next: function (text) { if (isBe(text)) return null; var r = next(text); return free(r) ? give(r) : root.livoKatalog.older(text) || null; },
     // ... oder zu einem Thema davor (kontext.js): "Und meine Katze?" nach Kartoffeln, davor Hund und Schokolade. Nur mit einem neuen Hauptwort
     older: function (text) {
       var l = lang(), s = simple(text), m = L[l] && L[l].next.exec(s), r = "";
