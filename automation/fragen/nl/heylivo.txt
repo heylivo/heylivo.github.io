@@ -140,7 +140,7 @@
 
 37 Luistert Livo altijd mee?
 ~ luistert de app mij af | microfoon altijd aan | neemt Livo gesprekken op
-= Nee. Livo luistert alleen als je op de microfoon tikt. Je browser zet de spraak om in tekst.
+= Nee. Livo luistert alleen zolang het venster open is en de ronde knop knippert. Je browser zet de spraak om in tekst.
 
 38 Waar worden mijn gegevens opgeslagen?
 ~ locatie van de servers | waar staan mijn deadlines | opslag van gegevens

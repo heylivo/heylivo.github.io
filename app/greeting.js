@@ -397,6 +397,8 @@
     voiced = 1;
     stopAll();
     var text = given || greetingText(), read = !given, my = gen, done = false, asked = false;
+    // Antwort in "Frag Livo" zu Ende gesprochen (nicht angehalten): wieder zuhören (app.js livoAgain)
+    if (given && !onDone && askMode && typeof livoAgain === "function") onDone = function () { if (my === gen) livoAgain(); };
     pendingText = given || null; saidIn = { t: given || null, l: LANG };
     // Browser-Stimme als Ersatz. Sie wartet erst auf eine Frauenstimme (whenVoices) - kommt Seraphina in der
     // Zwischenzeit doch noch an, spricht Seraphina (done).

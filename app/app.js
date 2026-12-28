@@ -763,6 +763,7 @@ var QA_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
   '<path d="M12 3c5 0 9 3.6 9 8.2s-4 8.2-9 8.2c-1.3 0-2.6-.25-3.7-.7L3 20.5l1.5-4.3C3.6 14.8 3 13.1 3 11.2 3 6.6 7 3 12 3z"/>' +
   '<path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8v.3"/><path d="M12 16.4h.01" stroke-width="2.6"/></svg>';
 var askMode = false;   // true, solange das Fenster "Frag Livo" offen ist
+var askedAloud = false; // letzte Frage gesprochen (nicht getippt): dann hört Livo nach seiner Antwort von selbst wieder zu (livoAgain)
 var askedHere = false; // true, sobald in diesem Fenster eine Frage gestellt wurde (dann nach dem Hinweistext nicht mehr von selbst zuhören)
 function showVoice(ask) {
   var btn = Recognition
@@ -794,7 +795,7 @@ function showVoice(ask) {
   }
 
   askMode = !!ask;
-  askedHere = false;
+  askedHere = askedAloud = false;
   if (ask) {
     chatLivo(intro); // erste Livo-Blase: der Hinweistext (bzw. die Frage nach dem Namen), wird gleich vorgelesen
     // immer zur neuesten Nachricht - auch wenn greeting.js eine Antwort später in #heard schreibt (Wetter, Reise, Tag)
@@ -816,12 +817,16 @@ function showVoice(ask) {
     if (askMode) e.target.elements.say.value = ""; // "Frag Livo": die Frage steht jetzt als Blase im Verlauf
     understand(txt, false);
   });
+  // Wer ins Feld tippt, will schreiben: nicht weiter zuhören, sonst wird ein Geräusch zur Frage
+  if (ask) ["focus", "input"].forEach(function (n) {
+    document.querySelector("#sayForm input[name=say]").addEventListener(n, function () { if (listening) { stopListening(); chatDropDraft(); chatStatus(""); paintMics(); } });
+  });
   var mic = document.getElementById("micBtn");
   if (mic) {
     // Tippen während der Aufnahme = "ich bin fertig", sonst neu zuhören (spricht Livo gerade, verstummt sie)
     mic.addEventListener("click", function () {
       if (typeof livoStop === "function") livoStop();
-      if (listening) listening.finish(); else listen();
+      if (listening) { listening.quiet = true; listening.finish(); } else listen(); // ohne etwas gesagt zu haben: einfach still beenden
     });
     // Erst den Hinweistext vorlesen (greeting.js), dann zuhören - sonst hört das Mikrofon Livo selbst.
     // Gilt für "Frag Livo" und "Hey Livo"; das Fenster muss dann noch offen sein.
@@ -911,10 +916,18 @@ function collect(results) {
 // "Frag Livo" (chat): Zwischentext in die vorläufige Nutzer-Blase, Status in die Statuszeile - nie in #heard (das ist dort
 // Livos Antwort). Fragt Livo nach ("Welcher Ort?"), steht die Frage schon in der Blase, prompt wird nicht wiederholt.
 // "Hey Livo": wie bisher alles in #heard.
-function listen(prompt) {
+// Gespräch (28.12.2026): Nach einer gesprochenen Frage hört Livo wieder zu, sobald er zu Ende gesprochen hat (greeting.js speak). Sagt niemand
+// etwas, hört er nach FIRST_WORD_MS still auf. Tippen auf den Knopf beendet es. Nach getippten Fragen und nach "Tschüss" nicht.
+function livoAgain() {
+  var mic = document.getElementById("micBtn");
+  function free() { return askMode && askedAloud && mic && document.getElementById("micBtn") === mic && !sheet.hidden && !listening && !document.hidden; }
+  if (!free() || window.livoBye) return;
+  setTimeout(function () { if (free()) listen("", true); }, 300); // der letzte Ton klingt noch nach
+}
+function listen(prompt, again) {
   var mic = document.getElementById("micBtn"), heard = document.getElementById("heard"), chat = askMode && document.getElementById("chat");
   var quiet = askMode ? ASK_SILENCE_MS : SILENCE_MS;
-  var session = {}, base = "", current = "", lastHeard = 0, started = Date.now(), finishing = false, denied = false, timer = null;
+  var session = { quiet: !!again }, base = "", current = "", lastHeard = 0, started = Date.now(), finishing = false, denied = false, timer = null;
   listening = session;
   function arm(ms) {
     clearTimeout(timer);
@@ -962,7 +975,7 @@ function listen(prompt) {
       paintMics();
       if (base) understand(base, true);
       else if (!denied) {
-        if (chat) { chatDropDraft(); chatStatus(t("voice.nothing")); }
+        if (chat) { chatDropDraft(); chatStatus(session.quiet ? "" : t("voice.nothing")); }
         else heard.textContent = t("voice.nothing");
       }
     };
@@ -982,6 +995,7 @@ function understand(text, spoken, waited) {
   // Fenster "Frag Livo": immer als Frage beantworten (als Text und gesprochen). "Hey Livo" trägt nur Termine ein.
   if (askMode) {
     askedHere = true;
+    askedAloud = !!spoken; window.livoBye = 0;
     // Gespräch: die Frage als Nutzer-Blase (die vorläufige vom Zuhören wird fest), darunter eine neue Livo-Blase, die
     // schon vor livoAnswer #heard ist - späte Antworten (w.later in greeting.js) landen so genau dort
     var chat = document.getElementById("chat"), prev = document.getElementById("heard");

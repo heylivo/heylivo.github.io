@@ -140,7 +140,7 @@
 
 37 Czy Livo ciągle słucha?
 ~ czy Livo mnie podsłuchuje | czy mikrofon jest zawsze włączony | podsłuch w aplikacji
-= Nie. Livo słucha tylko wtedy, gdy stukniesz mikrofon. Mowę na tekst zamienia twoja przeglądarka.
+= Nie. Livo słucha tylko wtedy, gdy okno jest otwarte, a okrągły przycisk miga. Mowę na tekst zamienia twoja przeglądarka.
 
 38 Gdzie są zapisane moje dane?
 ~ gdzie są serwery | miejsce przechowywania danych | gdzie leżą moje terminy

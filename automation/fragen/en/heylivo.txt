@@ -140,7 +140,7 @@
 
 37 Is Livo always listening?
 ~ does livo listen to me | is the microphone always on | is livo spying on me | does the app listen secretly
-= No. Livo only listens when you tap the microphone. Your browser turns your speech into text.
+= No. Livo only listens while the window is open and the round button is pulsing. Your browser turns your speech into text.
 
 38 Where is my data stored?
 ~ where are the heylivo servers | is my data stored in the eu | in which country is my data | server location heylivo

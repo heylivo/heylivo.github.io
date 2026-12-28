@@ -140,7 +140,7 @@
 
 37 Livo sürekli dinliyor mu?
 ~ livo beni dinliyor mu | livo sesimi kaydediyor mu | mikrofon hep açık mı | livo beni gözetliyor mu
-= Hayır. Livo yalnızca mikrofona dokunduğunda dinler. Sesi yazıya tarayıcın çevirir.
+= Hayır. Livo yalnızca pencere açıkken ve yuvarlak düğme yanıp sönerken dinler. Sesi yazıya tarayıcın çevirir.
 
 38 Verilerim nerede saklanıyor?
 ~ heylivo sunucusu | verilerimin yeri | verilerim hangi ülkede

@@ -140,7 +140,7 @@
 
 37 Livo ascolta sempre?
 ~ livo mi spia | livo mi ascolta di nascosto | il microfono è sempre acceso | livo registra le mie conversazioni
-= No. Livo ascolta solo quando tocchi il microfono. È il tuo browser a trasformare la voce in testo.
+= No. Livo ascolta solo finché la finestra è aperta e il pulsante rotondo lampeggia. È il tuo browser a trasformare la voce in testo.
 
 38 Dove vengono salvati i miei dati?
 ~ dove sono i server di heylivo | in che paese stanno i miei dati | luogo di archiviazione dei dati heylivo

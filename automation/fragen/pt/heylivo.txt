@@ -140,7 +140,7 @@
 
 37 O Livo está sempre a ouvir?
 ~ o livo escuta-me | o livo grava a minha voz | o microfone está sempre ligado | o livo espia-me
-= Não. O Livo só ouve quando toca no microfone. O seu navegador transforma a voz em texto.
+= Não. O Livo só ouve enquanto a janela está aberta e o botão redondo pisca. O seu navegador transforma a voz em texto.
 
 38 Onde são guardados os meus dados?
 ~ servidor do heylivo | localização dos meus dados | em que país estão os meus dados

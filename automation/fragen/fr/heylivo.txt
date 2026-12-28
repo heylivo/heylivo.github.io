@@ -140,7 +140,7 @@
 
 37 Livo écoute-t-il en permanence ?
 ~ livo m’écoute-t-il | livo enregistre-t-il ma voix | le micro est-il toujours allumé | livo m’espionne
-= Non. Livo n’écoute que si vous touchez le micro. Votre navigateur transforme la voix en texte.
+= Non. Livo n’écoute que lorsque la fenêtre est ouverte et que le bouton rond clignote. Votre navigateur transforme la voix en texte.
 
 38 Où sont enregistrées mes données ?
 ~ serveur de heylivo | lieu de stockage de mes données | dans quel pays sont mes données

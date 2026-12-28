@@ -962,6 +962,7 @@
       if (k === "sorry" && asked) return { t: (window.livoLast && livoLast.t) || l.R.again0, keep: 1 }; // "Sorry?" = Wie bitte?
       if (k === "myname") return { t: say(l, window.livoName && livoName.get && livoName.get() ? "myname" : "myname0") };
       if (k === "quiet") { if (typeof livoStop === "function") livoStop(); return { t: say(l, k), mute: 1 }; } // nur anzeigen, nicht sprechen
+      if (k === "bye" || k === "night") window.livoBye = 1; // danach nicht von selbst weiter zuhören (app.js livoAgain)
       return { t: say(l, k) };
     }
     // 6. Stimmung ohne Frage davor: "Ich bin müde", "Mir geht's schlecht" (ein bloßes "Gut" ist nur ein "Okay")
