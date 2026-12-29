@@ -174,8 +174,8 @@ async function cfChat(...a) {
 async function cfTry(system, user, model, temperature) {
   for (let i = 0; i < 3 && !cfOut; i++) {
     try {
-      const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${process.env.CF_ACCOUNT_ID}/ai/run/${model}`, { method: "POST", signal: AbortSignal.timeout(90000),
-        headers: { Authorization: `Bearer ${process.env.CF_AI_TOKEN}`, "Content-Type": "application/json" },
+      const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${(process.env.CF_ACCOUNT_ID || "").trim()}/ai/run/${model}`, { method: "POST", signal: AbortSignal.timeout(90000),
+        headers: { Authorization: `Bearer ${(process.env.CF_AI_TOKEN || "").trim()}`, "Content-Type": "application/json" },
         body: JSON.stringify({ messages: [{ role: "system", content: system }, { role: "user", content: user }], temperature, max_tokens: 3000 }) });
       neurons += Number(r.headers.get("cf-ai-neurons")) || 0;
       const j = await r.json(), o = j.result;
