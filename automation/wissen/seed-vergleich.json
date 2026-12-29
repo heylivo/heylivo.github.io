@@ -1,0 +1,9 @@
+[
+  { "lang": "de", "land": "DE", "fragen": [
+    "Wie hoch ist der Olymp?", "Wer malte das Bild „Der Schrei“?", "Wie viele Knochen hat eine Katze?", "Woraus besteht Tahini?", "Wie heißt die längste Brücke der Welt?",
+    "Wann wurde das Brandenburger Tor gebaut?", "Wie alt werden Schildkröten?", "Was bedeutet der Name Sophia?", "Wer hat den Reißverschluss erfunden?", "Wie schwer ist ein Blauwal?",
+    "Warum knacken Fingergelenke?", "Wie viele Zähne hat ein Krokodil?", "Wie lange brütet ein Schwan?", "Wie unterscheiden sich Alligator und Krokodil?", "Wie lange braucht Beton zum Aushärten?",
+    "Wer gewinnt die nächste Weltmeisterschaft?", "Wie viel kostet ein Haus?", "Nach wie vielen Jahren verjährt eine Rechnung?" ] },
+  { "lang": "el", "land": "GR", "fragen": ["Ποιο είναι το ψηλότερο βουνό της Ελλάδας;", "Από τι φτιάχνεται το τζατζίκι;"] },
+  { "lang": "en", "land": null, "fragen": ["How long is the Great Wall of China?", "Who invented the paper clip?"] }
+]

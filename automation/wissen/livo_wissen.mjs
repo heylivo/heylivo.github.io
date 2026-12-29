@@ -53,7 +53,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const ARGS = new Set(process.argv.slice(2));
-const DRY = ARGS.has("--dry"), SEED = ARGS.has("--seed"), TALK = ARGS.has("--gespraech"), PROBE = ARGS.has("--probe"), RUECK = ARGS.has("--rueck");
+const DRY = ARGS.has("--dry"), SEED = ARGS.has("--seed"), TALK = ARGS.has("--gespraech"), PROBE = ARGS.has("--probe"), RUECK = ARGS.has("--rueck"), TEST = DRY && ARGS.has("--vergleich"); // --vergleich: feste Testfragen (livo-vergleich.yml)
 const TALK_MODEL = process.env.LIVO_TALK_MODEL || "qwen2.5:14b";
 const TALK_MAX = Number(process.env.GESPRAECH_MAX || 60); // Unterhaltungsfragen je Monatslauf (je etwa 1 Minute)
 const FN = process.env.WISSEN_URL || "https://fkhngrvqxlpqxpllrnoj.supabase.co/functions/v1/wissen";
@@ -154,7 +154,29 @@ async function wikipedia(lang, q, sugg) {
 const ISS = /(^|[^a-zäöüß])iss([^a-zäöüß]|$)/i, issFalsch = (lang, a) => lang === "de" && ISS.test(a);
 
 // ---------- Sprachmodell (Ollama im Ablauf) ----------
+// "@cf/…" = Cloudflare Workers AI (kostenlos bis 10.000 Neurons am Tag, danach Fehler statt Kosten) - bisher nur im Test (--vergleich)
+let neurons = 0, cfOut = false;
+async function cfChat(system, user, model, temperature) {
+  for (let i = 0; i < 3 && !cfOut; i++) {
+    try {
+      const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${process.env.CF_ACCOUNT_ID}/ai/run/${model}`, { method: "POST", signal: AbortSignal.timeout(90000),
+        headers: { Authorization: `Bearer ${process.env.CF_AI_TOKEN}`, "Content-Type": "application/json" },
+        body: JSON.stringify({ messages: [{ role: "system", content: system }, { role: "user", content: user }], temperature, max_tokens: 3000 }) });
+      neurons += Number(r.headers.get("cf-ai-neurons")) || 0;
+      const j = await r.json(), o = j.result;
+      if (r.ok) {
+        const x = o?.response ?? o?.choices?.[0]?.message?.content ?? (o?.output || []).flatMap(y => y.content || []).map(y => y.text).filter(Boolean).pop() ?? "";
+        if (x && typeof x === "object") return x;
+        return JSON.parse(String(x).slice(String(x).indexOf("{"), String(x).lastIndexOf("}") + 1));
+      }
+      if (/daily free allocation|neurons/i.test(JSON.stringify(j.errors || ""))) { cfOut = true; log("Cloudflare: Tagesmenge verbraucht."); return null; }
+    } catch (e) { /* noch einmal */ }
+    await sleep(3000);
+  }
+  return null;
+}
 async function chat(system, user, model = MODEL, temperature = 0) {
+  if (model.startsWith("@cf/")) return cfChat(system, user, model, temperature);
   const body = { model, stream: false, format: "json", options: { temperature, num_ctx: 4096 },
     messages: [{ role: "system", content: system }, { role: "user", content: user }] };
   for (let i = 0; i < 2; i++) {
@@ -236,7 +258,7 @@ function checked(out, ctxItems, question, lang) {
 // ---------- Ablauf ----------
 async function main() {
   if (!DRY && !TOKEN) { log("WISSEN_TOKEN fehlt."); process.exit(1); }
-  const tags = await getJSON(OLLAMA + "/api/tags");
+  const tags = MODEL.startsWith("@cf/") || await getJSON(OLLAMA + "/api/tags");
   if (!tags) { log("Ollama ist nicht erreichbar:", OLLAMA); process.exit(1); }
 
   // Fragen: gesammelte (Server-Funktion) und, mit --seed, die Startfragen
@@ -250,6 +272,7 @@ async function main() {
     const seed = JSON.parse(fs.readFileSync(path.join(ROOT, "automation/wissen/seed.json"), "utf8"));
     for (const g of seed) for (const q of g.fragen) fragen.push({ id: null, text: q, lang: g.lang, land: g.land || null });
   }
+  if (TEST) for (const g of JSON.parse(fs.readFileSync(path.join(ROOT, "automation/wissen/seed-vergleich.json"), "utf8"))) for (const q of g.fragen) fragen.push({ id: null, text: q, lang: g.lang, land: g.land });
   if (RUECK && DRY) fragen = JSON.parse(fs.readFileSync(path.join(ROOT, "automation/wissen/seed-rueck.json"), "utf8")).map(f => ({ id: null, land: null, ...f }));
   const existing = TOKEN ? ((await fn("GET", null, "?eintraege=1")) || {}).eintraege || [] : [];
   // Rückmeldungen ("[-k39] …") zuerst und getrennt - sie sind keine offenen Fragen
@@ -306,6 +329,7 @@ async function main() {
     // persönlich ("Wann kommt meine Schwester?"): nichts speichern, nur die Frage löschen
     if (out && out.personal === true) { stats.persoenlich++; done.push(...g.ids); continue; }
     const res = checked(out, items, q, g.lang);
+    if (TEST) log(`· ${q} | ${kind.suche.join(" / ")} | Quellen: ${items.map(x => x.title || "heylivo").join(", ")} | ${out ? JSON.stringify(out.antwort) : "keine Antwort"} | ${res ? "geprüft" : "abgelehnt"}`);
     // zweite Prüfung durch das Sprachmodell (verify) - erst dann geht die Antwort von selbst in die App
     const ok = res ? await verify(g.lang, g.land, q, res.antwort, res.src.text) : null;
     if (ok && ok.ok && issFalsch(g.lang, res.antwort)) { ok.ok = false; ok.grund = ISS_GRUND; }
@@ -330,6 +354,7 @@ async function main() {
   }
   log(`Ergebnis: ${stats.live} neue Antworten (in der App), ${stats.abgelehnt} von der zweiten Prüfung zurückgehalten (in der Übersicht, mit /ok freizugeben), ${stats.keine} ohne sichere Antwort, ${stats.gespraech} Unterhaltung (für den Monatslauf vorgemerkt), ${stats.witz} Witze (nicht beantwortet), ${stats.heylivo} über heylivo (vorgemerkt), ${stats.persoenlich} persönlich (nicht gespeichert), ${stats.vorhanden} schon vorhanden.`);
 
+  if (neurons) log(`Neurons: ${Math.round(neurons)}`);
   const live = neu.filter(e => e.status === "live"), held = neu.filter(e => e.status === "pruefen");
   if (DRY) {
     for (const e of live) log(`\n[${e.lang}${e.land ? "/" + e.land : ""}] ${e.frage}\n  → ${e.antwort}\n  Beleg: „${e.beleg}“\n  ${e.quelle || "heylivo"}`);
