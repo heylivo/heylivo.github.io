@@ -3,7 +3,7 @@
 // Sprache der App, Land leer oder das Land aus "Jahr im Blick"). Gefunden: Antwort plus Quelle (Wikipedia-Link).
 // Nicht gefunden: Die Frage geht gekürzt und ohne Konto-Bezug in livo_fragen (ohne Zahlen, E-Mail, Links, Namen aus
 // den eigenen Fristen und dem gemerkten Vornamen). Persönliche Fragen ("Wann ist MEIN Zahnarzt?") nie.
-// Jeden Montag beantwortet der Ablauf .github/workflows/livo-wissen.yml die gesammelten Fragen (automation/wissen/).
+// Jede Nacht beantwortet der Ablauf .github/workflows/livo-wissen.yml die gesammelten Fragen (automation/wissen/).
 // Der Ablauf lädt diese Datei, um Fragen genauso zu vergleichen wie die App (tokens, score) - nichts davon ändern,
 // ohne dort zu testen. greeting.js fragt livoWissen.reply(text) an den Stellen "nicht verstanden" / "keine Frist".
 

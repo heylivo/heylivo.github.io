@@ -1,4 +1,4 @@
-// heylivo: "Livo-Wissen" - jeden Montag (GitHub Actions, .github/workflows/livo-wissen.yml), kostenlos, ohne KI-Anbieter.
+// heylivo: "Livo-Wissen" - jede Nacht, bis 29.12.2026 nur montags (GitHub Actions, .github/workflows/livo-wissen.yml), kostenlos, ohne KI-Anbieter.
 //
 // 1. Fragen holen, die Livo nicht beantworten konnte (Server-Funktion "wissen", Schlüssel WISSEN_TOKEN).
 // 2. Gleiche Fragen zusammenfassen - verglichen wie in der App (app/wissen.js). Schon beantwortete überspringen.
@@ -319,7 +319,7 @@ async function main() {
       if (ok.ok) stats.live++; else stats.abgelehnt++;
     } else {
       // keine sichere Antwort: merken (nicht öffentlich, nach 90 Tagen gelöscht und neu versucht), damit dieselbe
-      // Frage nicht jede Woche wieder läuft - möglichst allgemein formuliert (vom Sprachmodell), sonst gekürzt
+      // Frage nicht jede Nacht wieder läuft - möglichst allgemein formuliert (vom Sprachmodell), sonst gekürzt
       const frage = (out && W.clean(out.frage).split(" ").length >= 2 ? W.clean(out.frage) : W.clean(q)) || W.clean(q);
       // Sicherheitsnetz: vielleicht doch Unterhaltung (falsch sortiert) - der Monatslauf versucht es, ohne Fakten
       neu.push({ lang: g.lang, land: g.land, frage, varianten: [], antwort: "", status: "keine", quelle: "gespraech:vielleicht" });
@@ -349,7 +349,7 @@ async function main() {
 // twin), kein anderer Eintrag im Katalog passt besser (closer), bei Gesundheit und Haustieren mindestens zwei Bestätigungen ->
 // status live. Nein: mindestens zwei Ablehnungen und das Modell sieht es auch so -> app/fragen/sperre.json (katalog.js: diese
 // Antwort kommt auf diese Frage nicht mehr; der Ablauf stellt die Datei online); w: mindestens drei Ablehnungen -> aus der App
-// ("/ok 12" stellt sie wieder ein). Zu wenige Stimmen: Die Zeile bleibt bis zu 90 Tage liegen und zählt nächste Woche mit.
+// ("/ok 12" stellt sie wieder ein). Zu wenige Stimmen: Die Zeile bleibt bis zu 90 Tage liegen und zählt beim nächsten Lauf mit.
 // Öffentlich ist nur die vom Modell allgemein formulierte Frage, nie der Text der Nutzer.
 const MARK = /^\[([+-])([kw])(\d+)\] (.+)$/, RUECK_MAX = 40;
 const catalogs = {};
@@ -452,11 +452,11 @@ async function rueck(rows, existing) {
       else { done.push(...g.ids); if (e.status === "live") off.push({ ...g, known }); }
       continue;
     }
-    // Zu wenige Stimmen: liegen lassen, zählt nächste Woche mit
+    // Zu wenige Stimmen: liegen lassen, zählt beim nächsten Lauf mit
     if (g.n < (g.sign === "-" || STRENG.has(c.thema) ? 2 : 1)) { stats.wartet++; continue; }
-    if (left-- <= 0) continue; // nächste Woche
+    if (left-- <= 0) continue; // nächster Lauf
     const out = await judge(g.lang, g.text, await toEnglish(g.lang, g.text), known, c.a, g.sign === "-");
-    if (!out) continue; // Modell antwortet nicht: nächste Woche noch einmal
+    if (!out) continue; // Modell antwortet nicht: beim nächsten Lauf noch einmal
     done.push(...g.ids);
     if (out.personal) { stats.personal++; continue; }
     const frage = W.clean(out.frage), passt = out.passt === true, row = { ...g, frage, known, answer: c.a };
@@ -495,7 +495,7 @@ async function rueck(rows, existing) {
       x => `- **${x.n}×** (${x.lang}): „${one(x.frage)}“ bekam die Antwort auf „${one(x.known)}“ (Fragenkatalog Nr. ${x.nr})`) +
     teil(off, "Aus der App genommen", "Diese Antworten aus dem Livo-Wissen wurden mehrmals abgelehnt. Mit `/ok 12` kommt eine zurück.",
       x => `- **${x.n}×** (${x.lang}): „${one(x.known)}“ (Nr. ${x.nr})`);
-  await issue("livo-wissen", `Livo hat gelernt: ${good.length} neu verstanden, ${blocked.length + off.length} gesperrt (${new Date().toISOString().slice(0, 10)})`, body);
+  await weekly("Livo hat gelernt", good.length + blocked.length + off.length, `Livo hat gelernt: ${good.length} neu verstanden, ${blocked.length + off.length} gesperrt (${new Date().toISOString().slice(0, 10)})`, body);
 }
 
 // Übersicht als GitHub-Issue: was neu in der App ist (mit Beleg aus der Quelle; "/loeschen 12" nimmt eine heraus) und was
@@ -523,7 +523,7 @@ async function overview(live, held, ids, about = 0, fehlt = []) {
     (live.length ? `\n\n## In der App\n\n${live.map(item).join("\n\n---\n\n")}` : "") +
     (held.length ? `\n\n## Nicht in der App (von der zweiten Prüfung zurückgehalten)\n\nFreiwillig: Ist eine davon doch richtig, kommentiere \`/ok 12\` – ` +
       `dann kommt sie in die App. Sonst verfällt sie nach 90 Tagen.\n\n${held.map(item).join("\n\n---\n\n")}` : "");
-  await gh("/issues", { title: `Livo-Wissen: ${live.length} neue Antworten in Frag Livo${held.length ? `, ${held.length} zurückgehalten` : ""}${about ? `, ${about} über heylivo` : ""} (${day})`, body, labels: ["livo-wissen"] });
+  await weekly("Livo-Wissen", live.length, `Livo-Wissen: ${live.length} neue Antworten in Frag Livo${held.length ? `, ${held.length} zurückgehalten` : ""}${about ? `, ${about} über heylivo` : ""} (${day})`, body);
 }
 
 // ---------- Unterhaltung (monatlich, --gespraech) ----------
@@ -686,6 +686,28 @@ async function probe() {
     `| Sprache | Frage | Sortiert als | ${models.join(" | ")} |\n|---|---|---|${models.map(() => "---").join("|")}|\n${rows.join("\n")}`;
   log(body);
   await issue("livo-probe", `Livo-Gespräch: Probelauf (${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC)`, body);
+}
+// Täglicher Lauf, aber höchstens eine neue Übersicht je Woche (sonst schickt GitHub jeden Tag eine Mail): Gibt es eine offene mit demselben
+// Anfang, die jünger als 7 Tage ist, kommt der neue Tag unten dazu und die Zahl im Titel wird erhöht.
+async function weekly(start, n, title, body) {
+  const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;
+  if (!repo || !token) return;
+  const api = (p, method, b) => fetch(`https://api.github.com/repos/${repo}${p}`, { method, headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "User-Agent": UA }, body: b && JSON.stringify(b) });
+  try {
+    const r = await api("/issues?state=open&labels=livo-wissen&per_page=20", "GET"), list = r.ok ? await r.json() : [];
+    const old = list.find(x => x.title.startsWith(start + ":") && Date.now() - new Date(x.created_at) < 6.5 * 86400000);
+    if (old) {
+      const add = body.slice(body.search(/^## (?!Was Livo noch fehlt)/m) < 0 ? body.length : body.search(/^## (?!Was Livo noch fehlt)/m)), tag = new Date().toISOString().slice(0, 10);
+      if (!add) return;
+      const text = `${old.body}\n\n---\n\n# ${tag}\n\n${add}`;
+      if (text.length < 60000) {
+        const sum = Number((/^[^:]+: (\d+)/.exec(old.title) || [])[1] || 0) + n, ab = old.created_at.slice(0, 10);
+        const u = await api(`/issues/${old.number}`, "PATCH", { title: start === "Livo-Wissen" ? `Livo-Wissen: ${sum} neue Antworten in Frag Livo (Woche ab ${ab})` : `Livo hat gelernt: ${sum} Änderungen (Woche ab ${ab})`, body: text });
+        if (u.ok) return;
+      }
+    }
+  } catch { /* dann eben eine neue */ }
+  await issue("livo-wissen", title, body);
 }
 async function issue(label, title, body) {
   const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;

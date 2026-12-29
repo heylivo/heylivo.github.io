@@ -1,7 +1,7 @@
 name: Livo-Gespräch (Frag Livo)
 
 # Einmal im Monat: Fragen zur Unterhaltung, die "Frag Livo" nicht beantworten konnte ("Erzähl mir einen Witz"), bekommen
-# eine kurze Antwort im Livo-Stil (automation/wissen/livo_wissen.mjs --gespraech). Der Montags-Ablauf livo-wissen.yml
+# eine kurze Antwort im Livo-Stil (automation/wissen/livo_wissen.mjs --gespraech). Der nächtlichen Ablauf livo-wissen.yml
 # merkt sie dafür vor. Kostenlos: ein größeres freies Sprachmodell (Qwen2.5 14B, Lizenz Apache 2.0) läuft hier im Ablauf
 # selbst (Ollama) - kein KI-Anbieter. Es schreibt nur Englisch fehlerfrei; Fragen in den anderen Sprachen und die
 # Antworten übersetzt DeepL über die Server-Funktion "wissen" (kostenloses Konto, Schlüssel nur in Supabase). Witze
@@ -19,7 +19,7 @@ permissions:
   contents: read
   issues: write
 
-# nie gleichzeitig mit dem Montags-Ablauf (fällt der 1. auf einen Montag, wartet einer auf den anderen)
+# nie gleichzeitig mit dem nächtlichen Ablauf (fällt der 1. auf einen Montag, wartet einer auf den anderen)
 concurrency:
   group: livo-wissen
   cancel-in-progress: false

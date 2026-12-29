@@ -1504,18 +1504,18 @@
     return r;
   }
   // Nicht gewusst, aber zum Lernen gemeldet (wissen.js): ehrlich sagen, ohne die Antwort zu versprechen - der Ablauf
-  // livo-wissen.yml läuft jeden Montag und findet nicht zu jeder Frage etwas (seit 24.12.2026)
+  // livo-wissen.yml läuft jede Nacht (bis 29.12.2026 nur montags) und findet nicht zu jeder Frage etwas (seit 24.12.2026)
   var LEARN = {
-    de: "Das weiß ich heute noch nicht. Ich merke mir deine Frage und lerne dazu. Vielleicht kann ich sie dir nächste Woche beantworten.",
-    en: "I don't know that yet. I'll remember your question and keep learning. Maybe I can answer it next week.",
-    el: "Αυτό δεν το ξέρω ακόμα. Κρατάω την ερώτησή σου και μαθαίνω. Ίσως μπορέσω να σου απαντήσω την επόμενη εβδομάδα.",
-    es: "Eso todavía no lo sé. Me guardo tu pregunta y sigo aprendiendo. Quizá pueda responderte la próxima semana.",
-    fr: "Je ne le sais pas encore. Je retiens votre question et je continue d'apprendre. Je pourrai peut-être y répondre la semaine prochaine.",
-    it: "Questo non lo so ancora. Mi segno la tua domanda e continuo a imparare. Forse potrò risponderti la prossima settimana.",
-    nl: "Dat weet ik nog niet. Ik onthoud je vraag en leer bij. Misschien kan ik hem volgende week beantwoorden.",
-    pl: "Tego jeszcze nie wiem. Zapamiętam twoje pytanie i będę się uczyć. Może odpowiem na nie w przyszłym tygodniu.",
-    pt: "Isso ainda não sei. Vou guardar a sua pergunta e continuar a aprender. Talvez consiga responder na próxima semana.",
-    tr: "Bunu henüz bilmiyorum. Sorunu aklımda tutuyorum ve öğrenmeye devam ediyorum. Belki gelecek hafta cevaplayabilirim."
+    de: "Das weiß ich noch nicht. Ich merke mir deine Frage und lerne jeden Tag dazu. Vielleicht kann ich sie dir schon bald beantworten.",
+    en: "I don't know that yet. I'll remember your question, and I learn something new every day. Maybe I can answer it soon.",
+    el: "Αυτό δεν το ξέρω ακόμα. Κρατάω την ερώτησή σου και μαθαίνω κάθε μέρα. Ίσως μπορέσω να σου απαντήσω σύντομα.",
+    es: "Eso todavía no lo sé. Me guardo tu pregunta y aprendo algo nuevo cada día. Quizá pueda responderte pronto.",
+    fr: "Je ne le sais pas encore. Je retiens votre question et j'apprends chaque jour. Je pourrai peut-être y répondre bientôt.",
+    it: "Questo non lo so ancora. Mi segno la tua domanda e imparo ogni giorno. Forse potrò risponderti presto.",
+    nl: "Dat weet ik nog niet. Ik onthoud je vraag en leer elke dag bij. Misschien kan ik hem binnenkort beantwoorden.",
+    pl: "Tego jeszcze nie wiem. Zapamiętam twoje pytanie i uczę się codziennie. Może wkrótce na nie odpowiem.",
+    pt: "Isso ainda não sei. Vou guardar a sua pergunta e aprendo todos os dias. Talvez consiga responder em breve.",
+    tr: "Bunu henüz bilmiyorum. Sorunu aklımda tutuyorum ve her gün yeni şeyler öğreniyorum. Belki yakında cevaplayabilirim."
   };
   var PAST = { de: /^wann (wurde|wurden|starb|entstand|lebte)(?!.* mein)/, en: /^when (was|were|did) (?!.*my ).*(invented|built|founded|born|discovered|die)$/, el: /^ποτε (εφευρεθηκε|χτιστηκε|ιδρυθηκε|γεννηθηκε|πεθανε|ανακαλυφθηκε|εγινε)(?!.* μου( |$))/, es: /^cuando (se (invento|construyo|fundo|descubrio)|nacio|murio|fue)(?!.* (mi|mis)( |$))/, fr: /^quand (a (ete )?(invente|construit|fonde|decouvert)|est (ne|nee|mort|morte)|etait|fut)(?!.* (mon|ma|mes)( |$))/, it: /^quando (fu|e stat[oa]|furono|sono stat[ie]|e nat[oa]|e mort[oa]|nacque|mori|venne|cadde)(?!.* (mio|mia|miei|mie)( |$))/, nl: /^(wanneer|in welk jaar) (was|waren|werd|werden|is .*(geboren|gestorven|uitgevonden|gebouwd|ontdekt|gevallen)|stierf|viel|begon)(?!.* (mijn|onze)( |$))/, pl: /^(kiedy|w ktorym roku) (byl|byla|bylo|byly|powstal\S*|umarl\S*|zmarl\S*|urodzil\S*|wynaleziono|zbudowano|odkryto|upadl\S*|zaczel\S*|skonczyl\S*|zatonal)(?!.* (moj|moja|moje|nasz|nasza|nasze)( |$))/, pt: /^quando (foi (inventad|construid|fundad|descobert)\S*|se inventou|nasceu|morreu|foi)(?!.* (meu|minha|meus|minhas)( |$))/, tr: /ne zaman (icat|kuruldu|kesfedildi|dogdu|yapildi|insa|bitti|basladi|yikildi|batti|oldu|oldu mu|cikti)( |$)|hangi yil(da)? (icat|kuruldu|kesfedildi|dogdu|yapildi|insa|bitti|basladi|yikildi|batti)( |$)/ };
   // Vorher fragen, ob etwas Ähnliches gemeint war: "Meinst du: „…?“" - "Ja" (talk.js) stellt diese Frage

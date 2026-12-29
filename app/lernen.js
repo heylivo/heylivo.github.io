@@ -3,7 +3,7 @@
 //   "Meinst du: …?" - "Ja": Beim nächsten Mal antwortet Livo gleich.
 // Dazu geht die Rückmeldung ohne Konto-Bezug an livo_fragen, gekürzt wie jede gemeldete Frage (wissen.js): "[-k39] frage" oder
 // "[+k39] frage" (k = Nummer im Fragenkatalog, w = Nummer in livo_wissen). Persönliche Fragen bleiben auf dem Gerät.
-// Der Montags-Ablauf (automation/wissen/livo_wissen.mjs) wertet sie aus und löscht sie. In index.html NACH wissen.js laden.
+// Der nächtliche Ablauf (automation/wissen/livo_wissen.mjs) wertet sie aus und löscht sie. In index.html NACH wissen.js laden.
 (function (root) {
   var KEY = "livo.lern", MAX = 200, now = "", timer = {}, d = null;
   var TXT = { // [Knopf, Dank]

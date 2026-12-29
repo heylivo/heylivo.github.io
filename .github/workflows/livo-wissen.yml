@@ -1,6 +1,6 @@
 name: Livo-Wissen (Frag Livo)
 
-# Jeden Montag: Fragen, die "Frag Livo" nicht beantworten konnte, aus Wikipedia und den heylivo-Texten beantworten
+# Jede Nacht (bis 29.12.2026 nur montags): Fragen, die "Frag Livo" nicht beantworten konnte, aus Wikipedia und den heylivo-Texten beantworten
 # (automation/wissen/livo_wissen.mjs). Kostenlos: Das Sprachmodell (Qwen2.5 7B, Lizenz Apache 2.0) läuft hier im
 # Ablauf selbst (Ollama) - kein KI-Anbieter, nichts verlässt GitHub außer den Suchwörtern an Wikipedia.
 # Was zwei Prüfungen besteht, geht von selbst in die App und steht in einem Issue (Label "livo-wissen"); "/loeschen 12"
@@ -10,8 +10,8 @@ name: Livo-Wissen (Frag Livo)
 
 on:
   schedule:
-    # Montag 04:00 UTC
-    - cron: "0 4 * * 1"
+    # jede Nacht; nicht zur vollen Stunde, da startet GitHub oft Stunden zu spät
+    - cron: "23 0 * * *"
   workflow_dispatch:
     inputs:
       seed:
