@@ -40,7 +40,7 @@
         wrong: "das war (?:gar )?nicht meine frage|das ist (?:gar )?nicht meine frage|das war (?:falsch|nicht richtig|die falsche antwort|keine antwort)(?: auf meine frage)?|(?:das ist |das war )?(?:die )?falsche antwort|das ist (?:nicht die|keine|nicht meine) antwort(?: auf meine frage)?|das (?:habe|hab|hatte) ich (?:dich )?(?:gar )?nicht gefragt|(?:das )?(?:meine|meinte) ich nicht|ich (?:habe|hab|hatte) (?:dich )?(?:etwas|was) anderes gefragt|ich (?:meine|meinte) (?:etwas|was) anderes|das passt nicht(?: zu meiner frage)?|darum ging es (?:mir )?nicht|(?:nein )?das (?:meine|meinte) ich nicht|das ist nicht richtig|das war nicht gefragt|falsch|das ist falsch|stimmt nicht|das stimmt nicht|quatsch|das ist quatsch|unsinn|blodsinn|du verstehst mich nicht|du verstehst nichts|du hast mich nicht verstanden|das meinte ich nicht|das wollte ich nicht wissen|das habe ich nicht gefragt",
         rude: "du bist (?:doof|dumm|blod|nutzlos|schlecht|langweilig|nervig|bescheuert|ein idiot|unnutz|der schlechteste|die schlechteste)|du nervst|du kannst nichts|idiot|dummkopf",
         quiet: "halt (?:die klappe|den mund)|sei still|ruhe|stopp|stop|hor auf|horauf|schweig",
-        bye: "tschuss|tschau|ciao|bye|bye bye|bis dann|bis spater|bis bald|bis morgen|auf wiedersehen|wiedersehen|man sieht sich|mach'?s gut|machs gut|ich gehe jetzt|ich muss los|das war'?s|das wars|das ist alles|nichts mehr|schonen tag (?:noch)?",
+        bye: "tschuss|tschau|ciao|bye|bye bye|bis dann|bis spater|bis bald|bis morgen|auf wiedersehen|wiedersehen|man sieht sich|mach'?s gut|machs gut|ich gehe jetzt|ich muss los|das war'?s|das wars|das ist alles|nichts mehr|schonen tag (?:noch)?|das war'?s (?:schon|dann|erstmal|erst mal|erst einmal|von mir|fur heute|fur jetzt)|das war (?:schon )?alles|das ware? alles|das war es(?: dann| schon| fur heute)?|das reicht(?: mir)?|mehr (?:brauche|brauch|wollte|mochte) ich nicht|(?:ich habe |ich hab )?keine (?:weiteren )?fragen(?: mehr)?|ich brauche nichts mehr|bis zum nachsten mal|(?:einen )?schonen (?:abend|feierabend|tag)(?: dir)?|wir horen uns|bis nachher|wir sind fertig|tschussi|tschusschen",
         night: "gute nacht|nacht|schlaf gut|ich gehe schlafen|ich geh schlafen|ich bin im bett|traum was schones|traum suss",
         sorry: "entschuldigung|sorry|tut mir leid|verzeihung|entschuldige|mein fehler|ups|hoppla|oops",
         laugh: "haha|hahaha|hahahaha|hihi|hehe|lol|xd|witzig|lustig|sehr witzig",
@@ -123,7 +123,7 @@
         wrong: "(?:no )?that (?:was|is|wasn'?t|isn'?t) ?(?:not )?(?:my question|what i asked(?: for| you)?|what i meant|an answer(?: to my question)?|the right answer|the answer)|(?:no )?that'?s not (?:my question|an answer|the answer|the right answer|what i (?:want|wanted))|wrong answer|(?:that(?:'s| is| was) the )wrong answer|i (?:asked|meant) something else|i didn'?t ask (?:that|for that|you that)|(?:no )?i didn'?t mean that|wrong|that'?s wrong|that is wrong|that'?s not right|that is not right|not right|that'?s not true|not true|that'?s incorrect|incorrect|nonsense|that'?s nonsense|you don'?t understand(?: me)?|you didn'?t understand(?: me)?|that'?s not what i (?:meant|asked|said)|not what i asked",
         rude: "you'?re (?:stupid|dumb|useless|an idiot|terrible|annoying|boring|bad|rubbish|the worst)|you are (?:stupid|dumb|useless|an idiot|terrible|annoying|boring|bad|rubbish|the worst)|you suck|stupid|idiot|dumb|useless|this is useless|you'?re no help",
         quiet: "shut up|be quiet|quiet|stop|stop talking|silence|enough|hush|stop it",
-        bye: "bye|goodbye|good bye|bye bye|see you|see ya|see you later|see you soon|later|talk later|talk to you later|catch you later|take care|i'?m off|i have to go|i gotta go|gotta go|that'?s all|that'?s it|nothing else|that'?s all for now|cheerio|farewell|ciao|have a nice day|have a good day",
+        bye: "bye|goodbye|good bye|bye bye|see you|see ya|see you later|see you soon|later|talk later|talk to you later|catch you later|take care|i'?m off|i have to go|i gotta go|gotta go|that'?s all|that'?s it|nothing else|that'?s all for now|cheerio|farewell|ciao|have a nice day|have a good day|that'?s all i (?:need|needed|wanted)|that'?s it for (?:now|today)|that'?s all for today|that was (?:all|it)|that will be all|that'?ll be all|no more questions|i have no more questions|i'?m done|we'?re done|nothing more|until next time|see you next time",
         night: "good night|goodnight|night|nighty night|night night|sleep well|i'?m going to bed|going to bed|i'?m off to bed|sweet dreams",
         sorry: "sorry|i'?m sorry|i am sorry|my bad|oops|whoops|my mistake|apologies",
         laugh: "haha|hahaha|hehe|lol|lmao|rofl|xd|funny|that'?s funny|very funny|hilarious",
@@ -204,7 +204,7 @@
         wrong: "(?:οχι )?(?:δεν ηταν|δεν ειναι) αυτ[οη] (?:η ερωτηση μου|η απαντηση|που ρωτησα)|αυτ[οη] (?:δεν ηταν|δεν ειναι) (?:η ερωτηση μου|απαντηση|η απαντηση|αυτο που ρωτησα)|(?:δεν ηταν|δεν ειναι) (?:αυτη )?η ερωτηση μου|λαθοσ απαντηση|αλλο (?:σε )?ρωτησα|(?:σε )?ρωτησα κατι αλλο|εννοουσα κατι αλλο|(?:οχι )?δεν σε ρωτησα αυτο|(?:οχι )?δεν εννοω αυτο|λαθοσ|ειναι λαθοσ|λαθοσ ειναι|δεν ειναι σωστο|δεν ισχυει|αυτο δεν ισχυει|δεν με καταλαβεσ|δεν καταλαβεσ|δεν καταλαβαινεισ|δεν εννοουσα αυτο|δεν ρωτησα αυτο|ανοησιεσ|βλακειεσ",
         rude: "εισαι (?:χαζοσ|χαζη|χαζο|βλακασ|ηλιθιοσ|ηλιθια|ηλιθιο|αχρηστοσ|αχρηστη|αχρηστο|κακοσ|κακη|κακο|βαρετοσ|βαρετη|βαρετο)|βλακα|χαζε|ηλιθιε|δεν κανεισ για τιποτα",
         quiet: "σκασε|σωπα|σταματα|σταματα να μιλασ|ησυχια|φτανει|αρκετα|σιωπη",
-        bye: "αντιο|τα λεμε|τα λεμε αργοτερα|τα λεμε συντομα|τα λεμε αυριο|καλη συνεχεια|να εισαι καλα|φευγω|πρεπει να φυγω|αυτα|αυτα για τωρα|τιποτα αλλο|αυτο ηταν|μπαι|bye|καλο βραδυ|καλη σου μερα",
+        bye: "αντιο|τα λεμε|τα λεμε αργοτερα|τα λεμε συντομα|τα λεμε αυριο|καλη συνεχεια|να εισαι καλα|φευγω|πρεπει να φυγω|αυτα|αυτα για τωρα|τιποτα αλλο|αυτο ηταν|μπαι|bye|καλο βραδυ|καλη σου μερα|αυτο ηταν ολο|αυτα ηταν|αυτα ηταν ολα|αυτα ειναι ολα|αυτα για σημερα|αυτο ειναι ολο|τιποτε αλλο|δεν θελω κατι αλλο|δε θελω κατι αλλο|δεν χρειαζομαι κατι αλλο|δεν εχω αλλεσ ερωτησεισ|τελειωσαμε|τελοσ|καλη σου συνεχεια|καλο απογευμα|τα ξαναλεμε|εισ το επανιδειν",
         night: "καληνυχτα|καλη νυχτα|ονειρα γλυκα|παω για υπνο|παω να κοιμηθω|κοιμαμαι|καλο υπνο",
         sorry: "συγγνωμη|συγνωμη|σορρυ|sorry|λαθοσ μου|ωπα|ουπσ|με συγχωρεισ",
         laugh: "χαχα|χαχαχα|χαχαχαχα|χιχι|lol|haha|αστειο|πολυ αστειο",
@@ -285,7 +285,7 @@
         wrong: "(?:no )?(?:esa|eso|esta) no (?:era|es|fue) (?:mi pregunta|la respuesta|lo que (?:pregunte|he preguntado|queria))|respuesta (?:incorrecta|equivocada)|(?:te )?(?:pregunte|he preguntado) otra cosa|me referia a otra cosa|no (?:te )?(?:pregunte|he preguntado) eso|no me refiero a eso|no me referia a eso|incorrecto|eso es incorrecto|eso no es correcto|eso esta mal|esta mal|no es verdad|eso no es verdad|falso|eso es falso|no me entiendes|no me has entendido|no me entendiste|no es lo que pregunte|no era eso|tonterias",
         rude: "eres (?:tonto|tonta|estupido|estupida|idiota|inutil|malo|mala|aburrido|aburrida|pesado|pesada|lo peor)|tonto|tonta|idiota|estupido|inutil|no sirves para nada",
         quiet: "callate|calla|silencio|para|basta|para de hablar|deja de hablar|ya basta",
-        bye: "adios|chao|chau|hasta luego|hasta pronto|hasta manana|nos vemos|hasta la proxima|me voy|tengo que irme|eso es todo|nada mas|eso era todo|cuidate|bye|hasta otra|que tengas un buen dia",
+        bye: "adios|chao|chau|hasta luego|hasta pronto|hasta manana|nos vemos|hasta la proxima|me voy|tengo que irme|eso es todo|nada mas|eso era todo|cuidate|bye|hasta otra|que tengas un buen dia|eso es todo por (?:hoy|ahora)|eso ha sido todo|es todo|ya esta|ya esta todo|no necesito nada mas|no tengo mas preguntas|hemos terminado|hasta la vista|que tengas (?:una )?buena (?:tarde|noche)",
         night: "buenas noches|que descanses|me voy a dormir|me voy a la cama|dulces suenos|a dormir",
         sorry: "perdon|perdona|lo siento|disculpa|disculpe|perdoname|culpa mia|ups|uy",
         laugh: "jaja|jajaja|jajajaja|jeje|jiji|lol|xd|haha|que gracioso|que gracia|muy gracioso",
@@ -368,7 +368,7 @@
         wrong: "(?:non )?ce n'(?:etait|est) pas (?:ma question|la reponse|la bonne reponse|ce que je (?:voulais|veux)|une reponse)|c'(?:etait|est) pas ma question|mauvaise reponse|j'ai demande autre chose|je voulais (?:dire )?autre chose|je n'ai pas demande (?:ca|cela)|(?:non )?je ne parlais pas de (?:ca|cela)|faux|c'est faux|c'est pas vrai|ce n'est pas vrai|pas vrai|incorrect|c'est incorrect|n'importe quoi|c'est n'importe quoi|vous ne me comprenez pas|tu ne me comprends pas|vous n'avez pas compris|tu n'as pas compris|ce n'est pas ce que j'ai demande|c'est pas ca|ce n'est pas ca",
         rude: "(?:vous etes|tu es|t'es) (?:nul|nulle|bete|stupide|idiot|idiote|inutile|debile|ennuyeux|ennuyeuse|le pire|la pire)|nul|idiot|stupide|imbecile",
         quiet: "tais-toi|tais toi|taisez-vous|taisez vous|silence|chut|stop|arrete|arretez|ca suffit|arrete de parler",
-        bye: "au revoir|ciao|tchao|bye|a plus|a plus tard|a bientot|a tout a l'heure|a demain|a la prochaine|je m'en vais|je dois y aller|c'est tout|ce sera tout|rien d'autre|bonne journee|bonne soiree|adieu",
+        bye: "au revoir|ciao|tchao|bye|a plus|a plus tard|a bientot|a tout a l'heure|a demain|a la prochaine|je m'en vais|je dois y aller|c'est tout|ce sera tout|rien d'autre|bonne journee|bonne soiree|adieu|c'est tout pour (?:aujourd'hui|le moment|l'instant)|c'etait tout|je n'ai plus (?:de|d'autres?) questions?|plus de questions?|je n'ai besoin de rien d'autre|c'est fini|a la prochaine fois|bonne fin de journee",
         night: "bonne nuit|dors bien|dormez bien|je vais dormir|je vais me coucher|je vais au lit|fais de beaux reves|faites de beaux reves",
         sorry: "pardon|desole|desolee|excusez-moi|excuse-moi|excusez moi|je suis desole|je suis desolee|oups|oops|mea culpa|c'est ma faute",
         laugh: "haha|hahaha|hihi|hehe|mdr|ptdr|lol|xd|drole|c'est drole|tres drole|marrant",
@@ -451,7 +451,7 @@
         wrong: "(?:no )?(?:questa |quella )?non (?:era|e) (?:la mia domanda|la risposta(?: giusta)?|quello che (?:volevo|intendevo|ti ho chiesto))|(?:questa|quella) non (?:era|e) la mia domanda|risposta sbagliata|(?:ti )?ho chiesto (?:un'altra cosa|altro)|intendevo (?:un'altra cosa|altro)|non (?:ti )?ho chiesto questo|no non intendevo questo|sbagliato|e sbagliato|non e giusto|non e vero|falso|e falso|non e corretto|non mi capisci|non mi hai capito|non hai capito|non e quello che ho chiesto|non intendevo questo|sciocchezze|stupidaggini",
         rude: "sei (?:stupido|stupida|scemo|scema|idiota|inutile|cattivo|cattiva|noioso|noiosa|il peggiore|la peggiore)|stupido|scemo|idiota|inutile|non servi a niente|non capisci niente",
         quiet: "zitto|zitta|stai zitto|stai zitta|silenzio|basta|smettila|fermati|stop|smetti di parlare|taci",
-        bye: "arrivederci|ciao ciao|a presto|a dopo|ci vediamo|alla prossima|a domani|devo andare|vado|me ne vado|e tutto|niente altro|nient'altro|basta cosi|buona giornata|buona serata|addio|bye",
+        bye: "arrivederci|ciao ciao|a presto|a dopo|ci vediamo|alla prossima|a domani|devo andare|vado|me ne vado|e tutto|niente altro|nient'altro|basta cosi|buona giornata|buona serata|addio|bye|e tutto per (?:oggi|ora|adesso)|era tutto|questo e tutto|e' tutto|non ho altre domande|nessun'altra domanda|non mi serve altro|ho finito|abbiamo finito|basta|alla prossima volta",
         night: "buonanotte|buona notte|notte|dormi bene|vado a dormire|vado a letto|sogni d'oro",
         sorry: "scusa|scusami|mi dispiace|perdonami|scusate|chiedo scusa|colpa mia|ops|oops",
         laugh: "ahah|ahahah|ahahahah|haha|hahaha|ihih|lol|xd|divertente|che ridere|molto divertente",
@@ -534,7 +534,7 @@
         wrong: "(?:nee )?dat (?:was|is) (?:mijn vraag niet|niet mijn vraag|geen antwoord(?: op mijn vraag)?|niet wat ik (?:vroeg|bedoelde|wilde weten))|verkeerd antwoord|(?:dat is )?het verkeerde antwoord|ik vroeg (?:je )?iets anders|ik bedoelde iets anders|(?:nee )?dat (?:heb ik niet gevraagd|bedoel ik niet)|fout|dat is fout|klopt niet|dat klopt niet|niet waar|dat is niet waar|onjuist|onzin|dat is onzin|je begrijpt me niet|je snapt me niet|je hebt me niet begrepen|dat bedoelde ik niet|dat vroeg ik niet",
         rude: "(?:je|jij) bent (?:dom|stom|nutteloos|irritant|saai|slecht|een idioot|waardeloos|de slechtste)|dom|stom|idioot|nutteloos|je kan niks|je kunt niks",
         quiet: "stil|wees stil|hou je mond|houd je mond|stop|stoppen|hou op|genoeg|ophouden|stil maar",
-        bye: "doei|daag|tot ziens|tot straks|tot later|tot zo|tot morgen|tot de volgende keer|ik ga|ik moet gaan|ik ga ervandoor|dat was het|dat is alles|verder niks|niets meer|fijne dag|doeg|houdoe|bye|ciao|later",
+        bye: "doei|daag|tot ziens|tot straks|tot later|tot zo|tot morgen|tot de volgende keer|ik ga|ik moet gaan|ik ga ervandoor|dat was het|dat is alles|verder niks|niets meer|fijne dag|doeg|houdoe|bye|ciao|later|dat was het (?:dan|weer|voor vandaag|voor nu)|dat was alles|dat is het|meer niet|ik heb geen vragen meer|geen vragen meer|verder niets|ik ben klaar|we zijn klaar|fijne avond|prettige dag|tot ziens dan",
         night: "goedenacht|goede nacht|welterusten|slaap lekker|truste|ik ga slapen|ik ga naar bed|nacht",
         sorry: "sorry|excuus|excuses|het spijt me|pardon|mijn fout|oeps|oops|neem me niet kwalijk",
         laugh: "haha|hahaha|hihi|hehe|lol|xd|grappig|wat grappig|heel grappig",
@@ -615,7 +615,7 @@
         wrong: "(?:nie )?to nie (?:bylo|jest) (?:moje pytanie|odpowiedz(?: na moje pytanie)?|to o co pytalem|to o co pytalam)|(?:zla|bledna) odpowiedz|pytal(?:em|am) o cos innego|chodzilo mi o cos innego|(?:nie )?nie (?:o to mi chodzi|to mialem na mysli|to mialam na mysli)|to zle|nieprawda|to nieprawda|to nie prawda|bledne|to bledne|to nie tak|nie tak|bzdura|bzdury|nie rozumiesz mnie|nie zrozumiales mnie|nie zrozumialas mnie|nie o to pytalem|nie o to pytalam|nie o to mi chodzilo",
         rude: "jestes (?:glupi|glupia|beznadziejny|beznadziejna|bezuzyteczny|bezuzyteczna|nudny|nudna|okropny|okropna|najgorszy|najgorsza|idiota)|glupi|idiota|nic nie umiesz",
         quiet: "cicho|badz cicho|zamknij sie|przestan|stop|dosc|wystarczy|przestan mowic|cisza|milcz",
-        bye: "do widzenia|do zobaczenia|na razie|pa|pa pa|papa|narka|nara|do jutra|do nastepnego razu|musze isc|ide|to wszystko|nic wiecej|to tyle|milego dnia|trzymaj sie|zegnaj|bye",
+        bye: "do widzenia|do zobaczenia|na razie|pa|pa pa|papa|narka|nara|do jutra|do nastepnego razu|musze isc|ide|to wszystko|nic wiecej|to tyle|milego dnia|trzymaj sie|zegnaj|bye|to by(?:l|)o wszystko|to juz wszystko|to wszystko na dzis|to na tyle|nie mam wiecej pytan|koniec pytan|nic wiecej nie potrzebuje|skonczylem|skonczylam|do nastepnego|milego wieczoru",
         night: "dobranoc|dobrej nocy|spij dobrze|ide spac|ide do lozka|kolorowych snow|slodkich snow",
         sorry: "przepraszam|sorry|sorki|wybacz|wybacz mi|moja wina|ups|przepraszam bardzo",
         laugh: "haha|hahaha|hehe|hihi|lol|xd|smieszne|ale smieszne|bardzo smieszne|zabawne",
@@ -698,7 +698,7 @@
         wrong: "(?:nao )?(?:essa|esta|isso) nao (?:era|e|foi) (?:a minha pergunta|a resposta|o que (?:eu )?(?:perguntei|queria))|nao (?:era|e|foi) a minha pergunta|resposta (?:errada|incorreta)|perguntei outra coisa|queria dizer outra coisa|nao perguntei isso|nao me refiro a isso|nao era isso que (?:eu )?queria|errado|esta errado|isso esta errado|nao esta certo|nao e verdade|isso nao e verdade|falso|incorreto|isso e mentira|nao me percebe|nao me percebeu|nao percebeu|nao me entendeu|nao foi isso que perguntei|nao era isso|disparate|que disparate",
         rude: "(?:voce e|e|es) (?:estupido|estupida|burro|burra|idiota|inutil|chato|chata|parvo|parva|o pior|a pior)|estupido|burro|idiota|inutil|parvo|nao serves para nada|nao serve para nada",
         quiet: "cala-te|cala te|cale-se|silencio|para|pare|chega|basta|para de falar|pare de falar",
-        bye: "adeus|tchau|xau|ate logo|ate ja|ate breve|ate amanha|ate a proxima|vou-me embora|tenho de ir|tenho que ir|e tudo|mais nada|e so|so isso|tenha um bom dia|bye|fique bem|fica bem",
+        bye: "adeus|tchau|xau|ate logo|ate ja|ate breve|ate amanha|ate a proxima|vou-me embora|tenho de ir|tenho que ir|e tudo|mais nada|e so|so isso|tenha um bom dia|bye|fique bem|fica bem|e tudo por (?:hoje|agora)|era tudo|era so isso|isso e tudo|nao tenho mais perguntas|nao preciso de mais nada|ja esta|terminei|ate a vista|tenha uma boa (?:tarde|noite)",
         night: "boa noite|durma bem|dorme bem|vou dormir|vou para a cama|bons sonhos",
         sorry: "desculpe|desculpa|peco desculpa|lamento|perdao|perdoe|foi sem querer|ups|culpa minha|com licenca",
         laugh: "haha|hahaha|kkk|kkkk|rsrs|lol|xd|que piada|tem piada|que engracado|engracado|muito engracado",
@@ -779,7 +779,7 @@
         wrong: "(?:hayir )?(?:bu )?(?:benim )?sorum bu degildi|(?:hayir )?(?:bu|o) (?:benim )?(?:sorum|sordugum sey|cevap) degil(?:di)?|yanlis cevap|baska bir sey sordum|baska bir sey kastettim|(?:hayir )?(?:bunu|onu) (?:sormadim|kastetmedim|demek istemedim)|yanlis|bu yanlis|dogru degil|bu dogru degil|yanlis bilgi|hatali|sacma|sacmalik|beni anlamadin|anlamadin|beni anlamiyorsun|bunu sormadim|onu kastetmedim|alakasiz",
         rude: "(?:sen )?(?:aptalsin|salaksin|gerizekalisin|ise yaramazsin|kotusun|sikicisin|berbatsin|en kotususun)|aptal|salak|gerizekali|ise yaramaz|hicbir ise yaramiyorsun",
         quiet: "sus|sessiz ol|kes sesini|dur|yeter|konusma|sus artik|tamam yeter",
-        bye: "hosca kal|gule gule|gorusuruz|gorusmek uzere|sonra gorusuruz|yarin gorusuruz|bay bay|bye|kendine iyi bak|gitmem lazim|gidiyorum|bu kadar|baska bir sey yok|hepsi bu|hadi bay|eyvallah",
+        bye: "hosca kal|gule gule|gorusuruz|gorusmek uzere|sonra gorusuruz|yarin gorusuruz|bay bay|bye|kendine iyi bak|gitmem lazim|gidiyorum|bu kadar|baska bir sey yok|hepsi bu|hadi bay|eyvallah|bu kadardi|hepsi bu kadar|simdilik bu kadar|bugunluk bu kadar|baska sorum yok|baska bir sorum yok|baska bir sey istemiyorum|bitti|bir dahaki sefere|hosca kalin",
         night: "iyi geceler|tatli ruyalar|uyuyorum|yatmaya gidiyorum|uyumaya gidiyorum|hayirli geceler",
         sorry: "ozur dilerim|pardon|kusura bakma|affedersin|uzgunum|benim hatam|hay aksi|ups",
         laugh: "haha|hahaha|hehe|hihi|ahahah|lol|xd|komik|cok komik",
@@ -913,6 +913,29 @@
     return "";
   }
 
+  // Besteht der ganze Satz nur aus Dank, Zustimmung, "Nein" und Abschied? Dann { thx, bye }, bei nur einem Teil null (macht livoTalk selbst)
+  var AND = /^(?:und|dann|also|and|then|so|και|λοιπον|y|entonces|et|alors|e|allora|en|dan|i|wiec|entao|ve|o zaman)(?= |$)/;
+  function closing(l, m, q) {
+    var parts = l.end || (l.end = [["bye", l.p.bye + "|" + l.p.night], ["thx", l.p.thanks2 + "|" + l.thx], ["", l.p.ack + "|" + l.p.no + "|" + l.p.yes]].map(function (x) { return [x[0], new RegExp("^(?:" + x[1] + ")(?= |$)")]; }));
+    // längster Teil zuerst, mit Rückweg: "nein danke" ist ein Teil, "nein" auch
+    function go(rest, seen, n) {
+      rest = rest.trim();
+      if (!rest) return n > 1 ? seen : null;
+      if (n > 7) return null;
+      var c = rest.match(AND), r = null;
+      for (var i = 0; i < parts.length && !r; i++) {
+        var w = rest.split(" ");
+        for (var k = Math.min(w.length, 8); k > 0 && !r; k--) {
+          var head = w.slice(0, k).join(" "), hit = head.match(parts[i][1]);
+          if (hit && full(l, i, parts[i][1]).test(head)) r = go(w.slice(k).join(" "), { bye: seen.bye || parts[i][0] === "bye", thx: seen.thx || parts[i][0] === "thx" }, n + 1);
+        }
+      }
+      return r || (c && n ? go(rest.slice(c[0].length), seen, n) : null);
+    }
+    return go(q.replace(/,/g, " ").replace(/\s+/g, " "), { bye: false, thx: false }, 0);
+  }
+  function full(l, i, re) { l.endFull = l.endFull || {}; return l.endFull[i] || (l.endFull[i] = new RegExp(re.source.replace("(?= |$)", "$"))); }
+
   window.livoTalk = function (text, s) {
     var m = use(), l = L[LANG];
     if (!m) return null;
@@ -954,6 +977,9 @@
     }
     if (m.back.test(q)) return { t: say(l, "back") };
     if (mood && back) return moodReply(l, mood, true);
+    // Schluss aus mehreren Teilen: "Danke, das war's", "Okay super, danke, tschüss" (Nutzer, 29.12.2026) - auch als Antwort auf ein Angebot
+    var end = closing(l, m, q) || closing(l, m, raw);
+    if (end && end.bye) { pend = null; window.livoBye = 1; return { t: (end.thx ? say(l, "thanks2") + " " : "") + say(l, "bye") }; }
     // 5. Feste Themen: "Wer bist du?", "Gute Nacht", "Frohe Weihnachten" …
     for (var i = 0; i < KEYS.length; i++) {
       var k = KEYS[i];
@@ -971,6 +997,7 @@
     if (hit("yes") && !m.ack.test(q)) return { t: say(l, "yes0") };
     if (hit("no")) return { t: say(l, "no0") };
     if (hit("ack") || hit("yes") || hit("mean")) return { t: say(l, "ack") };
+    if (end && end.thx) return { t: say(l, "thanks2") }; // "Okay super, vielen Dank"
     return null;
   };
   // Ist der Satz Small Talk? (name.js: "Guten Morgen" oder "Gut" ist kein Vorname, "benim adım ne" keine Vorstellung) - ohne Nebenwirkung
