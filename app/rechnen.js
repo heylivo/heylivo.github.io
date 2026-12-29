@@ -587,12 +587,131 @@
     var src = used[w] || w, x = said.split(/[\s,;.?!]+/).filter(function (t) { return norm(t) === src; })[0];
     return x || src;
   }
+  // Textaufgaben (seit 29.12.2026): "Wenn ich 10 Äpfel habe und davon 2 esse, wie viel habe ich übrig?" -> "Es sind 8 Äpfel, denn 10 minus 2 ist 8."
+  // Der Satz wird an Komma, "und", "dann" und der Frage geteilt; das Verb neben einer Zahl sagt, was mit ihr passiert. q = Fragewort,
+  // sub / add = weniger / mehr, each = "jeder bekommt 4", div = verteilen, cost = Preis, left = "übrig" (ohne Verb: abziehen),
+  // sum = "zusammen" (ohne Verb: dazuzählen), ok = Wörter, die nach "wie viele" stehen dürfen. Fragt der Satz nach etwas anderem
+  // ("wie viele Kalorien"), rechnet Livo nicht. noun = so sieht die Mehrzahl hinter der Zahl aus (sonst nur die Zahl nennen).
+  var STORY = {
+    de: { cut: "und|dann|danach", q: "wie ?viele?|was kosten?|was bezahle|was zahle", sub: "ess\\S*|isst|aufess\\S*|gegessen|ausgeb\\S*|ausgegeben|geb\\S* .*(?:aus|ab|weg|her)|(?:geb|schenk)\\S*|(?<!es )gibt(?! mir| es)|gibst(?! mir)|verschenk\\S*|verlier\\S*|verloren|verkauf\\S*|abgeb\\S*|abgegeben|weg\\S*|trink\\S*|getrunken|verbrauch\\S*|klau\\S*|geklaut|stiehlt|gestohlen|friss\\S*|fress\\S*|kaputt\\S*|zerbrech\\S*|zerbrich\\S*|bezahl\\S*|ausgestiegen|aussteig\\S*|steig\\S* .*aus|abgezogen|abzieh\\S*|verfaul\\S*|naschen?|nasche\\S*|platz\\S*",
+      add: "bekomm\\S*|krieg\\S*|dazu\\S*|hinzu\\S*|kauf\\S*|gekauft|find\\S*|gefunden|(?:gibt|gibst|schenkt|schenkst) mir|geschenkt|einsteig\\S*|steig\\S* .*ein|pfluck\\S*|sammel\\S*|sammle|gewinn\\S*|verdien\\S*|noch mal|weitere", each: "jede[rsnm]?|je|pro", div: "verteil\\S*|aufteil\\S*|teil\\S*|geteilt", cost: "kostet|kosten", left: "ubrig\\S*|ueber|uber|bleib\\S*|rest", sum: "zusammen|insgesamt|gesamt",
+      ok: "habe?|hat|haben|hast|ich|er|sie|wir|du|es|sind|ist|bleiben|bleibt|noch|dann|jetzt|jeder|jedes|jede|bekommt|bekommen|brauche|brauchen|ubrig|uber|ueber|davon|insgesamt|zusammen|gibt|kriegt|muss|geld|stuck|kosten|kostet|mir|nun|am|ende|im|da|denn|fur|uns|rest|zahle|zahlen|bezahlen|alle|von|den|der|die|kaufen", noun: 1, is: "Es sind {b}, denn {a} {o} {c} ist {n}.", ops: "minus plus mal geteilt~durch", rest: "Jeder bekommt {n}, und {r} bleiben übrig.", miss: "Das reicht nicht: Es fehlen {n}.", just: "Es sind {b}." },
+    en: { cut: "and|then", q: "how (?:many|much)|what do(?:es)?", sub: "eat|eats|ate|eaten|spend|spends|spent|give|gives|gave|given|lose|loses|lost|sell|sells|sold|drink|drinks|drank|use|uses|used|take away|throw away|break|breaks|get off|leave|leaves|left the", add: "(?:gives?|gave) me|get|gets|got|more|buy|buys|bought|find|finds|found|receive\\S*|earns?|wins?|add|adds|get on|picks?", each: "each|every|per", div: "share\\S*|split|divide\\S*|among|between", cost: "costs?", left: "left|remain\\S*|left over", sum: "altogether|in total|together|in all|total",
+      ok: "do|does|i|you|he|she|we|they|have|has|are|is|there|left|over|now|then|each|get|gets|need|one|altogether|in|total|all|together|will|be|money|remain|remaining|still|cost|of|them|for|person|child|does|it|pay", noun: 2, is: "It's {b}, because {a} {o} {c} is {n}.", ops: "minus plus times divided~by", rest: "Everyone gets {n}, with {r} left over.", miss: "That's not enough: {n} short.", just: "It's {b}." },
+    el: { cut: "και|μετα", q: "ποσ\\S+", sub: "φα\\S+|τρω\\S+|εφαγ\\S+|ξοδε\\S+|δωσ\\S+|δινω|εδωσα|χασ\\S+|χανω|εχασ\\S+|πουλ\\S+|πι\\S+|ηπια", add: "παρ\\S+|πηρ\\S+|αγορα\\S+|βρω|βρηκα|βρισκω|(?:μου )(?:δωσ\\S+|δινει|δινουν)|κερδι\\S+|ακομα|αλλα", each: "καθε|καθενα\\S*", div: "μοιρ\\S+|χωρι\\S+", cost: "κοστιζ\\S+|κανει|κανουν|εχει τιμη", left: "μεν\\S+|περισσ\\S+|υπολοιπ\\S+", sum: "συνολ\\S+|μαζι",
+      ok: "μου|μενουν|μενει|εχω|εχει|εχουμε|τωρα|ακομα|συνολικα|μαζι|παιρνει|καθενασ|ο|η|το|τα|καθε|παιδι|χρειαζομαι|θα|εχουν|κοστιζουν|κανουν|ειναι|λεφτα|χρηματα|εμειναν|περισσευουν|πληρωνω|για|θελω", noun: 0, is: "Είναι {b}, γιατί {a} {o} {c} κάνει {n}.", ops: "μείον συν επί διά", rest: "Ο καθένας παίρνει {n} και περισσεύουν {r}.", miss: "Δεν φτάνουν: λείπουν {n}.", just: "Είναι {b}." },
+    es: { cut: "y|luego|despues", q: "cuant[oa]s?", sub: "com\\S+|gast\\S+|(?<!me )(?:doy|da|regal\\S+)|pierd\\S+|perdi|vend\\S+|beb\\S+|quito|quitan|uso", add: "me (?:da|dan|regala|regalan)|compr\\S+|encuentr\\S+|recib\\S+|gan\\S+|mas", each: "cada\\S*|por persona", div: "repart\\S+|divid\\S+", cost: "cuestan?|vale|valen", left: "quedan?|sobran?", sum: "en total|junt[oa]s|total",
+      ok: "me|te|le|nos|quedan|queda|tengo|tiene|tenemos|hay|en|total|ahora|recibe|cada|uno|una|necesito|sobran|cuestan|cuesta|dinero|son|juntos|juntas|tocan|a|valen", noun: 2, is: "Son {b}, porque {a} {o} {c} son {n}.", ops: "menos más por entre", rest: "Cada uno recibe {n} y sobran {r}.", miss: "No alcanza: faltan {n}.", just: "Son {b}." },
+    fr: { cut: "et|puis|ensuite", q: "combien", sub: "mang\\S+|depens\\S+|(?<!me |m )(?:donne\\S*)|perd\\S*|vend\\S*|boi\\S*|bu|enleve\\S*|utilise\\S*", add: "(?:me|m en|m) donne\\S*|achet\\S+|trouv\\S+|recoi\\S+|gagn\\S+|de plus", each: "chacune?|chaque|par personne", div: "partag\\S+|repart\\S+|divis\\S+", cost: "coute|coutent", left: "reste\\S*", sum: "en tout|au total|ensemble",
+      ok: "il|m|en|me|reste|restent|t|ai|je|j|a|elle|avons|nous|chacun|chacune|recoit|faut|tout|au|total|maintenant|coutent|coute|ont|de|d|est|ce|que|qu|dois|payer|argent|y", noun: 2, is: "Cela fait {b}, car {a} {o} {c} font {n}.", ops: "moins plus fois divisé~par", rest: "Chacun reçoit {n} et il en reste {r}.", miss: "Cela ne suffit pas : il manque {n}.", just: "Cela fait {b}." },
+    it: { cut: "e|poi|dopo", q: "quant[aoei]", sub: "mangi\\S*|spend\\S*|speso|(?<!mi )(?:do|da|regal\\S+)|perd\\S+|vend\\S+|bevo|beve|tolgo|uso", add: "mi (?:da|danno|regala|regalano)|compr\\S+|trov\\S+|ricev\\S+|guadagn\\S+|altr[ie]", each: "ognun[oa]|ciascun[oa]|ogni|a testa", div: "divid\\S+|distribui\\S+", cost: "costano?|costa", left: "rest\\S+|riman\\S+|avanz\\S+", sum: "in tutto|in totale|insieme",
+      ok: "me|ne|mi|restano|resta|rimangono|rimane|ho|ha|abbiamo|ci|sono|in|tutto|totale|insieme|ora|adesso|riceve|ognuno|ognuna|ciascuno|servono|costano|costa|soldi|avanzano|a|testa|pago", noun: 0, is: "Fa {b}, perché {a} {o} {c} fa {n}.", ops: "meno più per diviso", rest: "Ognuno ne riceve {n} e ne restano {r}.", miss: "Non basta: mancano {n}.", just: "Fa {b}." },
+    nl: { cut: "en|dan|daarna", q: "hoeveel|wat kosten?", sub: "eet\\S*|opeet|gegeten|geef(?! .*mij)|geeft(?! (?:me|mij))|weggeef|uitgeef|verlies\\S*|verloren|verkoop\\S*|drink\\S*|gebruik\\S*", add: "krijg\\S*|(?:geeft|geef) (?:me|mij)|koop|koopt|gekocht|vind|vindt|erbij|win|verdien\\S*", each: "elk|elke|ieder|iedere|per", div: "verdeel\\S*|verdelen|deel", cost: "kost|kosten", left: "over|overblijv\\S*|blijv\\S*", sum: "samen|in totaal|totaal",
+      ok: "heb|heeft|hebben|ik|hij|zij|ze|we|er|zijn|nog|over|dan|nu|krijgt|iedereen|ieder|elk|nodig|samen|in|totaal|blijven|kosten|kost|geld|houd|is|kind|moet|betalen", noun: 3, is: "Het zijn er {n}, want {a} {o} {c} is {n}.", ops: "min plus keer gedeeld~door", rest: "Iedereen krijgt er {n} en er blijven er {r} over.", miss: "Dat is niet genoeg: er ontbreken er {n}.", just: "Het is {b}." },
+    pl: { cut: "i|a|potem", q: "ile", sub: "zje\\S+|jem|wyda\\S+|odda\\S+|dam|daje|zgubi\\S+|trace|strac\\S+|sprzeda\\S+|wypij\\S+|zuzy\\S+", add: "dosta\\S+|kupi\\S+|kupuj\\S+|znajd\\S+|znalaz\\S+|zarobi\\S+|jeszcze|dodatkow\\S+", each: "kazd\\S+|po", div: "podziel\\S+|dziel\\S+|rozdziel\\S+", cost: "kosztuj\\S+", left: "zosta\\S+", sum: "razem|lacznie|w sumie",
+      ok: "mi|zostanie|zostaje|zostalo|mam|ma|mamy|jest|razem|lacznie|w|sumie|teraz|dostanie|kazdy|kazde|kazda|potrzebuje|kosztuja|kosztuje|pieniedzy|ich|to|zaplace|za", noun: 0, is: "To {n}, bo {a} {o} {c} to {n}.", ops: "minus plus razy podzielone~przez", rest: "Każdy dostanie {n}, a zostanie {r}.", miss: "To za mało: brakuje {n}.", just: "To {b}." },
+    pt: { cut: "e|depois", q: "quant[oa]s?", sub: "com\\S+|gast\\S+|(?<!me )(?:dou|da|der|ofereco)|perc\\S+|perd\\S+|vend\\S+|beb\\S+|uso", add: "me (?:da|dao|derem|der)|compr\\S+|encontr\\S+|receb\\S+|ganh\\S+|mais", each: "cada|por pessoa", div: "divid\\S+|repart\\S+|distribu\\S+", cost: "custam?", left: "sobr\\S+|rest\\S+|fic\\S+", sum: "no total|ao todo|junt[oa]s",
+      ok: "me|sobram|sobra|restam|resta|tenho|tem|temos|ha|no|total|ao|todo|agora|recebe|cada|um|uma|preciso|custam|custa|dinheiro|sao|fico|com|juntos|juntas|pago", noun: 2, is: "São {b}, porque {a} {o} {c} são {n}.", ops: "menos mais vezes a~dividir~por", rest: "Cada um recebe {n} e sobram {r}.", miss: "Não chega: faltam {n}.", just: "São {b}." },
+    tr: { cut: "ve|sonra", q: "kac|ne kadar", sub: "ye\\S+|yiyo\\S+|harca\\S+|ver(?:irsem|dim|iyorum|ip|ir|di)|kaybe\\S+|sat\\S+|ic\\S+", add: "al\\S+|bul\\S+|kazan\\S+|daha|ver(?:irse|irlerse)", each: "her\\S*|biri", div: "bol\\S+|paylas\\S+|dagit\\S+", cost: "tutar|lira|euro|fiyat\\S*", left: "kal\\S+", sum: "toplam\\S*|birlikte",
+      ok: "tane|kalir|kaldi|var|olur|toplam|duser|alir|her|birine|gerekir|gerek|tutar|eder|lira|euro|elma|elmam|param|para|kisi|cocuga|adet", noun: 0, is: "Sonuç {n}: {a} {o} {c}, {n} eder.", ops: "eksi artı çarpı bölü", rest: "Herkese {n} düşer, {r} kalır.", miss: "Yetmiyor: {n} eksik.", just: "Sonuç {b}." }
+  };
+  // Zahlen, die keine Stückzahl sind ("um 8 Uhr", "am 5. Mai"), und Rechenarten, die Livo hier nicht kann
+  var NO_STORY = /\d+[.:]\d\d ?uhr|\d ?(?:%|prozent|percent|uhr|o clock|grad)|\d\.? (?:januar|februar|marz|april|mai|juni|juli|august|september|oktober|november|dezember)/;
+  function story(text, X, l) {
+    var W = STORY[l], w = function (k) { return new RegExp("(^| )(?:" + W[k] + ")(?= |$)"); };
+    if (!W || text.length > 200 || !/[?]|\p{L}/u.test(text)) return null;
+    // ganze Sätze normieren, Komma nur in Zahlen behalten
+    var raw = String(text).replace(/\bEinen?\b/g, "ein"), t = digits(norm(raw.replace(/([,.;:!?])(?=\s|$)/g, " | ").replace(/€/g, " euro ").replace(/(\p{L})['’`´-](?=\p{L})/gu, "$1 ")).replace(/ ?\| ?/g, " | "), X), qm = new RegExp("(^| )(?:" + W.q + ")(?= |$)").exec(t);
+    t = t.replace(/(\d)(?=[a-zα-ω])/g, "$1 ");
+    qm = new RegExp("(^| )(?:" + W.q + ")(?= |$)").exec(t);
+    if (!qm || NO_STORY.test(t)) return null;
+    var nums = t.match(new RegExp("(^| )" + NUM + "(?= |$)", "g")) || [];
+    if (nums.length < 2 || nums.length > 4) return null;
+    var before = t.slice(0, qm.index), ask = t.slice(qm.index).trim(), after = "";
+    if (l === "tr") { before = t; ask = t.slice(qm.index).trim(); }
+    var IF = { de: "wenn|falls", en: "if|when", el: "αν|οταν", es: "si", fr: "si|quand", it: "se", nl: "als", pl: "jesli|jezeli|gdy", pt: "se" }[l];
+    if (IF && !before.replace(/[ |]/g, "") && ask.indexOf(" | ") < 0) ask = ask.replace(new RegExp(" (?=(?:" + IF + ") )"), " | ");
+    var at = ask.indexOf(" | "); if (at > 0) { after = ask.slice(at + 3); ask = ask.slice(0, at); } // "Wie viel bleibt, wenn ich 10 habe und 2 esse?"
+    ask = ask.replace(/ ?\|/g, "").trim();
+    var val = function (s) { return (s.match(new RegExp("(^| )" + NUM + "(?= |$)", "g")) || []).map(function (x) { return toNum(x.trim(), X); }); };
+    var parts = (before + " | " + after).split(new RegExp(" ?\\| ?| (?:" + W.cut + ") ")).map(function (x) { return x.trim(); }).filter(Boolean);
+    // Ein Preis: "Ein Kaffee kostet 3 Euro, was kosten 4 Kaffee?", "3 Brötchen kosten 2 Euro, was kosten 6?"
+    var all = val(t), tail = val(ask), nounOf = function (n) { // Wort hinter der Zahl, wie es geschrieben wurde
+      var re = /(\d+(?:[.,]\d+)*)\s*(€|\p{L}+)(?:\s+(\p{Lu}\p{L}+))?/gu, m = null, y, word;
+      while (!m && (y = re.exec(String(text)))) if (toNum(y[1], X) === n) m = y.slice(1);
+      if (!m) { var words = String(text).split(/\s+/), tk = words.map(function (x) { return digits(norm(x), X); }), i = tk.indexOf(String(n)); m = i >= 0 && !/[,.;?!]$/.test(words[i]) ? [0, words[i + 1], words[i + 2]] : null; }
+      if (!m || !m[1]) return "";
+      if (/^(€|euro|euros|ευρώ|ευρω)$/i.test(m[1])) return l === "el" ? "ευρώ" : l === "es" || l === "fr" || l === "pt" || l === "en" ? "euros" : l === "tr" ? "euro" : l === "de" ? "Euro" : "euro";
+      word = m[1];
+      if (l === "de") { word = /^\p{Lu}/u.test(m[1]) ? m[1] : m[2] && /^\p{Lu}/u.test(m[2]) ? m[2] : ""; return word; }
+      return W.noun === 2 && /s$/i.test(word) || W.noun === 3 && /(s|en)$/i.test(word) ? word : "";
+    };
+    var ops = W.ops.split(" ").map(function (x) { return x.replace(/~/g, " "); });
+    var say = function (a, op, c, n, noun) {
+      if (n < 0) return W.miss.replace("{n}", show(-n, X));
+      var cash = /^(euros?|ευρώ)$/i.test(noun) && n % 1 && X.loc, num = cash ? n.toLocaleString(cash, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : show(n, X);
+      var b = num + (noun && (n !== 1 || /^euro$/i.test(noun)) ? " " + noun : ""), o = (op === null ? W.just : W.is).replace("{b}", b).replace("{a}", show(a, X)).replace("{o}", ops[op]).replace("{c}", cash && c % 1 ? c.toLocaleString(cash, { minimumFractionDigits: 2 }) : show(c, X)).split("{n}").join(num);
+      if (n === 1 && l === "de") o = o.replace(/^Es sind 1(?=[ ,.])/, "Es ist 1");
+      return l === "fr" ? o.replace(/ ([:?!;])/g, "\u00a0$1") : o;
+    };
+    var same3 = function (a, b) { return norm(a).slice(0, 3) === norm(b).slice(0, 3); };
+    var words = ask.replace(new RegExp("^(?:" + W.q + ")(?= |$)"), " ").split(" ").filter(function (x) { return x && !/^\d/.test(x); }), ok = new RegExp("^(?:" + W.ok + ")$");
+    if (w("cost").test(before) && tail.length === 1 && l !== "tr") {
+      var p = parts.filter(function (x) { return w("cost").test(x); }), v = p.length === 1 ? val(p[0]) : [], c = w("cost").exec(p[0] || ""), a1 = v.length === 2 ? v[0] : 1, price = v[v.length - 1];
+      if (!v.length || v.length > 2 || all.length !== v.length + 1 || !c || !a1 || !val(p[0].slice(c.index)).length) return null;
+      var thing = p[0].slice(0, c.index).replace(new RegExp("(^| )(?:" + NUM + ")(?= |$)"), " ").split(" ").filter(function (x) { return x.length > 2; });
+      var other = words.filter(function (x) { return !ok.test(x) && !w("cost").test(x); });
+      if (other.length && !other.some(function (x) { return thing.some(function (y) { return same3(x, y); }); })) return null; // "Ein Kilo … 500 Gramm"
+      return a1 === 1 ? say(tail[0], 2, price, tail[0] * price, nounOf(price)) : say(0, null, 0, Math.round(tail[0] * price / a1 * 100) / 100, nounOf(price));
+    }
+    if (tail.length && l !== "tr") { if (tail.length === all.length) { parts = [ask]; } else return null; }
+    // "Wie viele …" fragt nach denselben Dingen
+    var noun = "", first = parts.filter(function (x) { return val(x).length; })[0];
+    if (!first || !tail.length === false && l !== "tr") return null;
+    var strange = l === "tr" ? [] : words.filter(function (x) { return !ok.test(x) && !w("left").test(x) && !w("sum").test(x) && !w("sub").test(x) && !w("add").test(x) && !before.split(" ").concat(after.split(" ")).some(function (y) { return y.length > 2 && x.length > 2 && same3(x, y); }); });
+    // "Wie viele Äpfel bleiben, wenn ich 10 habe und 2 esse?": das Ding steht nur in der Frage
+    var named = "";
+    if (strange.length === 1 && !before.replace(/[ |]/g, "") && all.every(function (n) { return !nounOf(n); }) && ask.split(" ").indexOf(strange[0]) < 3) {
+      named = String(text).split(/[\s,.;?!¿¡]+/).filter(function (x) { return norm(x) === strange[0]; })[0] || "";
+      if (l === "de" ? !/^\p{Lu}/u.test(named) : !W.noun || !/s$/i.test(named)) named = "";
+      strange = [];
+    }
+    if (strange.length) return null;
+    var withNum = parts.filter(function (x) { return val(x).length; }), whole = parts.join(" ");
+    // verteilen: "12 Kekse auf 4 Kinder verteile"
+    if (w("div").test(whole) && all.length === 2) {
+      var a = all[0], d = all[1], mid = w("div").exec(t.slice(t.search(/\d/)).replace(/^\d\S*/, "").replace(new RegExp(NUM + ".*$"), "")); // "5 Freunde teilen sich 20 Euro"
+      if (mid && !/ (?:auf|durch|unter|an|zwischen|among|between|by|entre|por|en|par|tra|fra|per|in|σε|στα|στουσ|μεταξυ|με|over|onder|door|tussen|miedzy|na|przez|pomiedzy) \d/.test(t)) { a = all[1]; d = all[0]; }
+      if (!d || a <= 0) return null;
+      noun = nounOf(a);
+      if (a % d && !/euro|€|liter/i.test(noun)) return a > d && a % 1 === 0 && d % 1 === 0 ? W.rest.replace("{n}", show(Math.floor(a / d), X)).replace("{r}", show(a % d, X)).replace(/bekommt (\d+), und 1 bleiben/, "bekommt $1, und 1 bleibt") : null;
+      return say(a, 3, d, a / d, noun);
+    }
+    if (w("each").test(whole) && all.length === 2 && !w("left").test(ask) && !w("sub").test(whole)) return say(all[0], 2, all[1], all[0] * all[1], nounOf(w("each").test(withNum[0]) && withNum.length > 1 ? all[0] : all[1]));
+    // Schritt für Schritt: 10 haben, 2 essen, 3 kaufen
+    if (withNum.some(function (x) { return val(x).length !== 1; }) || withNum.length !== all.length - (l === "tr" ? 0 : 0)) return null;
+    if (w("sub").test(withNum[0]) && !w("left").test(ask)) return null;
+    var sum = val(withNum[0])[0], start = sum, op = null, lastN = 0, steps = 0, i;
+    noun = nounOf(sum) || named;
+    for (i = 1; i < withNum.length; i++) {
+      lastN = val(withNum[i])[0];
+      // "gibt mir" vor "gibt": erst mehr, dann weniger - außer "davon"
+      op = w("add").test(withNum[i]) && !(w("sub").test(withNum[i]) && !/ (?:mir|me|mij|μου|mi) /.test(" " + withNum[i] + " ")) ? 1 : w("sub").test(withNum[i]) ? 0 : w("left").test(ask) ? 0 : w("sum").test(ask) ? 1 : null;
+      if (op === null) return null;
+      var own = nounOf(lastN);
+      if (own && noun && lastN !== sum && !same3(own, noun)) { if (!w("sum").test(ask)) return null; noun = ""; } // Äpfel und Birnen
+      sum += op ? lastN : -lastN; steps++;
+      if (sum < 0) return W.miss.replace("{n}", show(-sum, X));
+    }
+    return steps === 1 ? say(start, op, lastN, sum, noun) : say(0, null, 0, sum, noun);
+  }
   var said = "";
   root.livoRechnen = function (text, loose) {
     var l = lang(), X = L[l];
     if (!X) return null;
     var s = norm(text);
-    if (!s || s.length > 120) return null;
+    if (s.length > 120) return story(text, X, l);
+    if (!s) return null;
     said = String(text);
     s = german(s, X);
     s = digits(s.replace(X.halfOne, "$1$2"), X);
@@ -601,6 +720,6 @@
     mem = null;
     var r = percent(s, X) || units(s, X, l, loose) || arith(s, X) || kitchen(s, X) || chance(s, X);
     if (r) lastS = s; else mem = old;
-    return r;
+    return r || story(text, X, l);
   };
 })(typeof window !== "undefined" ? window : globalThis);

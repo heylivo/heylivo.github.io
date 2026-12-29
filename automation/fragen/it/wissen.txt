@@ -3251,7 +3251,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Flugunfähiger_Vogel
 
 2554 Come dorme un uccello sul ramo?
-~ uccelli che dormono | perché gli uccelli non cadono dal ramo | dove dormono gli uccelli
+~ uccelli che dormono | perché gli uccelli non cadono dal ramo
 = I tendini delle zampe chiudono da soli le dita quando si posa. Così si tiene senza fatica.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vogelfuß
@@ -5685,3 +5685,51 @@
 = Sì, molto più grande. Il suo diametro è circa 109 volte quello della Terra: circa 1,4 milioni di chilometri.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sonne
+
+4234 Dove vivono i pesci?
+~ dove vive il pesce | dove vive un pesce | habitat dei pesci
+= Nell'acqua: in mare, nei fiumi, nei laghi e negli stagni. Circa metà delle specie di pesci vive in acqua dolce. Respirano con le branchie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4235 Cosa mangiano i pesci?
+~ cosa mangia un pesce | che cosa mangiano i pesci | di cosa si nutrono i pesci
+= Dipende dalla specie: alghe e piante acquatiche, plancton, insetti, piccoli crostacei, lumache o altri pesci.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4236 Dove vivono gli elefanti?
+~ dove vive l'elefante | dove vive un elefante | habitat dell'elefante
+= In Africa a sud del Sahara e in Asia meridionale e sudorientale. Vivono in savane e foreste, sempre vicino all'acqua.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4237 Dove vivono le balene?
+~ dove vive la balena | dove vive una balena | habitat della balena
+= In tutti gli oceani. Molte balene mangiano nei mari freddi e vanno nei mari caldi per avere i piccoli.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wale
+
+4238 Dove vivono i cammelli?
+~ dove vive il cammello | dove vive un cammello | dove vivono i dromedari | habitat del cammello
+= I dromedari, con una gobba, vivono soprattutto in Nord Africa e in Medio Oriente. I cammelli con due gobbe vivono in Asia centrale. Sopportano bene il caldo e la poca acqua.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kamele
+
+4239 Dove vivono le rane?
+~ dove vive la rana | dove vive una rana | habitat della rana
+= Di solito vicino all'acqua: stagni, ruscelli e paludi, ma anche prati e boschi. Ci sono in tutti i continenti tranne l'Antartide.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frösche
+
+4240 Dove vivono le api?
+~ dove vive l'ape | dove vive un'ape | habitat delle api
+= Le api da miele vivono in colonia in un alveare o in alberi cavi. La maggior parte delle api selvatiche vive da sola e fa il nido nel terreno, nel legno o negli steli delle piante.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienen
+
+4241 Dove dormono gli uccelli?
+~ dove dorme un uccello | dove dormono gli uccelli di notte
+= Di solito ben nascosti su rami, in cespugli, siepi o buchi degli alberi. Le anatre dormono spesso sull'acqua. La maggior parte usa il nido solo per allevare i piccoli.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vögel

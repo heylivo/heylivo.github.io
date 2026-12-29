@@ -3245,7 +3245,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Flugunfähiger_Vogel
 
 2554 How does a bird sleep on a branch?
-~ birds sleeping | why don't birds fall off the branch | where do birds sleep
+~ birds sleeping | why don't birds fall off the branch
 = Tendons in the legs pull the toes together by themselves when the bird sits down. So it holds on without effort.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vogelfuß
@@ -5649,3 +5649,51 @@
 = Yes, much bigger. The sun's diameter is about 109 times that of the Earth: around 1.4 million kilometres.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sonne
+
+4234 Where do fish live?
+~ where does a fish live | habitat of fish | where are fish found
+= In water: in the sea, rivers, lakes and ponds. About half of all fish species live in fresh water. Fish breathe through gills.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4235 What do fish eat?
+~ what does a fish eat | food of fish | what do fish feed on
+= It depends on the species: algae and water plants, plankton, insects, small crustaceans, snails or other fish.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4236 Where do elephants live?
+~ where does an elephant live | elephant habitat | where are elephants found
+= In Africa south of the Sahara and in South and Southeast Asia. They live in savannas and forests, always near water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4237 Where do whales live?
+~ where does a whale live | whale habitat | where are whales found
+= In all the world's oceans. Many whales feed in cold seas and travel to warm seas to have their young.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wale
+
+4238 Where do camels live?
+~ where does a camel live | camel habitat | where are camels found | where do dromedaries live
+= Dromedaries with one hump live mainly in North Africa and the Middle East. Camels with two humps live in Central Asia. They cope well with heat and little water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kamele
+
+4239 Where do frogs live?
+~ where does a frog live | frog habitat | where are frogs found
+= Mostly near water: by ponds, streams and marshes, but also in meadows and forests. They live on every continent except Antarctica.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frösche
+
+4240 Where do bees live?
+~ where does a bee live | bee habitat | where do wild bees live
+= Honeybees live as a colony in a hive or in hollow trees. Most wild bees live alone and nest in the ground, in wood or in plant stems.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienen
+
+4241 Where do birds sleep?
+~ where does a bird sleep | where do birds sleep at night | where do birds go at night
+= Mostly well hidden on branches, in bushes, in hedges or in tree holes. Ducks often sleep on the water. Most birds use their nest only for breeding.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vögel

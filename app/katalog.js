@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 136; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 137; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -681,7 +681,11 @@
     v: [/(^| )(schnell|fast|γρηγορ\S*|rapid\S*|vite|veloc\S*|snel|szybk\S*|hizli\S*)( |$)/, /\d[^.]*?(km|kilom|χιλιόμ|χλμ|quil|mil|mph)/i]
   };
   // "Unterschied zwischen Frosch und Kröte", "Was ist größer, Mars oder Erde?": beide Dinge müssen im Eintrag vorkommen
+  // "Wo leben Fische?" ist nicht "Wo lagere ich Fisch?" (29.12.2026): Wer nach dem Lebensraum fragt, bekommt nur einen Eintrag, der davon handelt
+  var LIVE = /(?:^| )(?:wo (?:leb|wohn|haus)\S*|where (?:do|does|are|is) .*(?:live|living|found)|που (?:ζ|μεν)\S*|donde (?:viv|habit)\S*|ou (?:viv\S*|vit|habit\S*)|dove (?:viv|abit)\S*|waar (?:le[ev]|won|woon)\S*|gdzie (?:zyj|mieszk)\S*|onde (?:viv|mor|habit)\S*|nerede yas\S*)/;
+  var LIFE = /(?:^| )(?:leb\S*|wohn\S*|\S*lebensraum|heimat|heimisch\S*|gibt es|live\S*|living|habitat\S*|found|ζ(?:ει|ουν|ω)\S*|μεν\S*|κατοικ\S*|viv\S*|vit|habit\S*|abit\S*|leven|leeft|leefgebied|won\S*|woont|zyj\S*|mieszk\S*|mor\S*|yas\S*)(?= |$)/;
   function pairOk(text, r) {
+    if (LIVE.test(simple(text)) && !r.f.some(function (f) { return LIFE.test(simple(f)); })) return false;
     var s = simple(text), m = /(?:^| )(?:zwischen|between|μεταξυ|αναμεσα σε|entre|tra|fra|tussen|miedzy) (.+?) (?:und|and|και|y|e|et|en|a|i) (.+)$/.exec(s) || /^(?:was|wer|welche\S*|what|who|which) (?:ist|is) \S+er (.+?) (?:oder|or) (.+)$/.exec(s), all;
     if (!m) return true;
     // eine Formulierung des Eintrags muss beide nennen (und bei "größer als" auch danach fragen)

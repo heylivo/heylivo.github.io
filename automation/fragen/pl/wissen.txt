@@ -3251,7 +3251,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Flugunfähiger_Vogel
 
 2554 Jak ptak śpi na gałęzi?
-~ śpiące ptaki | dlaczego ptaki nie spadają z gałęzi | gdzie śpią ptaki
+~ śpiące ptaki | dlaczego ptaki nie spadają z gałęzi
 = Ścięgna w nogach same zaciskają palce, gdy ptak siada. Trzyma się więc bez wysiłku.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vogelfuß
@@ -5679,3 +5679,51 @@
 = Tak, dużo większe. Średnica Słońca jest około 109 razy większa niż Ziemi i wynosi około 1,4 miliona kilometrów.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sonne
+
+4234 Gdzie żyją ryby?
+~ gdzie żyje ryba | gdzie mieszkają ryby | gdzie mieszka ryba
+= W wodzie: w morzu, rzekach, jeziorach i stawach. Około połowa gatunków ryb żyje w wodzie słodkiej. Ryby oddychają skrzelami.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4235 Co jedzą ryby?
+~ co je ryba | czym żywią się ryby | pokarm ryb
+= To zależy od gatunku: glony i rośliny wodne, plankton, owady, małe skorupiaki, ślimaki albo inne ryby.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4236 Gdzie żyją słonie?
+~ gdzie żyje słoń | gdzie mieszkają słonie | gdzie mieszka słoń
+= W Afryce na południe od Sahary oraz w Azji Południowej i Południowo-Wschodniej. Żyją na sawannach i w lasach, zawsze blisko wody.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4237 Gdzie żyją wieloryby?
+~ gdzie żyje wieloryb | gdzie mieszkają wieloryby | gdzie mieszka wieloryb
+= We wszystkich oceanach. Wiele wielorybów żeruje w zimnych morzach i płynie do ciepłych, żeby urodzić młode.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wale
+
+4238 Gdzie żyją wielbłądy?
+~ gdzie żyje wielbłąd | gdzie mieszkają wielbłądy | gdzie żyją dromadery
+= Dromadery z jednym garbem żyją głównie w Afryce Północnej i na Bliskim Wschodzie. Wielbłądy z dwoma garbami żyją w Azji Środkowej. Dobrze znoszą upał i brak wody.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kamele
+
+4239 Gdzie żyją żaby?
+~ gdzie żyje żaba | gdzie mieszkają żaby | gdzie mieszka żaba
+= Najczęściej blisko wody: przy stawach, strumieniach i na bagnach, ale też na łąkach i w lasach. Są na wszystkich kontynentach oprócz Antarktydy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frösche
+
+4240 Gdzie żyją pszczoły?
+~ gdzie żyje pszczoła | gdzie mieszkają pszczoły | gdzie mieszka pszczoła
+= Pszczoły miodne żyją rodziną w ulu albo w dziuplach drzew. Większość dzikich pszczół żyje samotnie i gnieździ się w ziemi, drewnie lub łodygach roślin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienen
+
+4241 Gdzie śpią ptaki?
+~ gdzie śpi ptak | gdzie ptaki śpią w nocy
+= Najczęściej dobrze ukryte na gałęziach, w krzakach, żywopłotach lub dziuplach. Kaczki często śpią na wodzie. Większość ptaków używa gniazda tylko do wychowania młodych.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vögel

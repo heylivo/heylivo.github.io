@@ -3251,7 +3251,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Flugunfähiger_Vogel
 
 2554 Comment un oiseau dort-il sur une branche ?
-~ sommeil des oiseaux | pourquoi l'oiseau ne tombe pas de la branche | où dorment les oiseaux
+~ sommeil des oiseaux | pourquoi l'oiseau ne tombe pas de la branche
 = Des tendons ferment les doigts tout seuls quand l'oiseau se pose. Il tient ainsi sans effort.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vogelfuß
@@ -5672,3 +5672,51 @@
 = Oui, beaucoup plus grand. Son diamètre est environ 109 fois celui de la Terre, soit près de 1,4 million de kilomètres.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sonne
+
+4234 Où vivent les poissons ?
+~ où vit le poisson | où vit un poisson | habitat des poissons
+= Dans l'eau : en mer, dans les rivières, les lacs et les étangs. Environ la moitié des espèces de poissons vit en eau douce. Ils respirent avec des branchies.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4235 Que mangent les poissons ?
+~ que mange un poisson | qu'est-ce que mangent les poissons | nourriture des poissons
+= Cela dépend de l'espèce : algues et plantes aquatiques, plancton, insectes, petits crustacés, escargots ou autres poissons.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4236 Où vivent les éléphants ?
+~ où vit l'éléphant | où vit un éléphant | habitat de l'éléphant
+= En Afrique au sud du Sahara et en Asie du Sud et du Sud-Est. Ils vivent dans les savanes et les forêts, toujours près de l'eau.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4237 Où vivent les baleines ?
+~ où vit la baleine | où vit une baleine | habitat de la baleine
+= Dans tous les océans. Beaucoup de baleines se nourrissent dans les mers froides et vont dans les mers chaudes pour avoir leurs petits.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wale
+
+4238 Où vivent les chameaux ?
+~ où vit le chameau | où vit un chameau | où vivent les dromadaires | habitat du chameau
+= Les dromadaires, avec une bosse, vivent surtout en Afrique du Nord et au Moyen-Orient. Les chameaux à deux bosses vivent en Asie centrale. Ils supportent bien la chaleur et le manque d'eau.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kamele
+
+4239 Où vivent les grenouilles ?
+~ où vit la grenouille | où vit une grenouille | habitat de la grenouille
+= Le plus souvent près de l'eau : étangs, ruisseaux et marais, mais aussi prairies et forêts. On en trouve sur tous les continents sauf l'Antarctique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frösche
+
+4240 Où vivent les abeilles ?
+~ où vit l'abeille | où vit une abeille | habitat des abeilles
+= Les abeilles à miel vivent en colonie dans une ruche ou un arbre creux. La plupart des abeilles sauvages vivent seules et nichent dans le sol, le bois ou les tiges de plantes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienen
+
+4241 Où dorment les oiseaux ?
+~ où dort un oiseau | où dorment les oiseaux la nuit
+= Le plus souvent bien cachés sur des branches, dans des buissons, des haies ou des trous d'arbres. Les canards dorment souvent sur l'eau. La plupart n'utilisent le nid que pour élever leurs petits.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vögel

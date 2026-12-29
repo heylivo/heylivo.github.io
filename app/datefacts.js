@@ -1039,6 +1039,15 @@
       var place = placeFind(q), m = place && place.re.exec(q);
       return place ? { zone: place.zone, word: m[0].trim(), now: nowAt(text, place) } : null;
     },
+    // Für wo.js: "Wie spät ist es in Bremen?" - der Satz, wenn dieser Ort hier fehlt; dann die Uhrzeit mit gefundener Zeitzone
+    lost: function (text) {
+      if (!ready()) return null;
+      var q = K.simple(text).replace(/ı/g, "i").replace(/ς/g, "σ");
+      return X.time.test(q) && timeAnswer(text, q) === X.unknown ? X.unknown : null;
+    },
+    nowIn: function (text, zone, said) {
+      return ready() ? String(nowAt(text, { zone: zone, re: new RegExp("(^|\\s)" + foldText(said).replace(/ς/g, "σ").replace(/[.*+?^${}()|[\]\\]/g, "\\$&")) }) || "").replace(/\.\.(\s|$)/g, ".$1") : null;
+    },
     clock: function (h, m) { return ready() ? X.clock(h, m) : ""; },
     zoneClock: function (zone) { return ready() ? clockParts(zone) : null; }
   };

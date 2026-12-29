@@ -3251,7 +3251,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Flugunfähiger_Vogel
 
 2554 Como dorme um pássaro no ramo?
-~ pássaros a dormir | porque não caem os pássaros do ramo | onde dormem os pássaros
+~ pássaros a dormir | porque não caem os pássaros do ramo
 = Os tendões das patas fecham os dedos sozinhos quando pousa. Assim segura-se sem esforço.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vogelfuß
@@ -5648,3 +5648,51 @@
 = Sim, muito maior. O seu diâmetro é cerca de 109 vezes o da Terra: cerca de 1,4 milhões de quilómetros.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sonne
+
+4234 Onde vivem os peixes?
+~ onde vive o peixe | onde vive um peixe | habitat dos peixes
+= Na água: no mar, em rios, lagos e lagoas. Cerca de metade das espécies de peixes vive em água doce. Respiram por guelras.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4235 O que comem os peixes?
+~ o que come um peixe | de que se alimentam os peixes | alimentação dos peixes
+= Depende da espécie: algas e plantas aquáticas, plâncton, insetos, pequenos crustáceos, caracóis ou outros peixes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4236 Onde vivem os elefantes?
+~ onde vive o elefante | onde vive um elefante | habitat do elefante
+= Em África a sul do Sara e no sul e sudeste da Ásia. Vivem em savanas e florestas, sempre perto de água.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4237 Onde vivem as baleias?
+~ onde vive a baleia | onde vive uma baleia | habitat da baleia
+= Em todos os oceanos. Muitas baleias alimentam-se em mares frios e viajam para mares quentes para ter as crias.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wale
+
+4238 Onde vivem os camelos?
+~ onde vive o camelo | onde vive um camelo | onde vivem os dromedários | habitat do camelo
+= Os dromedários, com uma bossa, vivem sobretudo no Norte de África e no Médio Oriente. Os camelos com duas bossas vivem na Ásia Central. Aguentam bem o calor e a falta de água.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kamele
+
+4239 Onde vivem as rãs?
+~ onde vive a rã | onde vive uma rã | onde vivem os sapos | habitat da rã
+= Quase sempre perto de água: em lagoas, ribeiros e pântanos, mas também em prados e florestas. Há rãs em todos os continentes, menos na Antártida.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frösche
+
+4240 Onde vivem as abelhas?
+~ onde vive a abelha | onde vive uma abelha | habitat das abelhas
+= As abelhas do mel vivem em colónia numa colmeia ou em árvores ocas. A maioria das abelhas selvagens vive sozinha e faz o ninho no solo, na madeira ou em caules de plantas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienen
+
+4241 Onde dormem os pássaros?
+~ onde dorme um pássaro | onde dormem os pássaros à noite | onde dormem as aves
+= Quase sempre bem escondidos em ramos, arbustos, sebes ou buracos de árvores. Os patos dormem muitas vezes na água. A maioria só usa o ninho para criar os filhotes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vögel

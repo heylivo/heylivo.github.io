@@ -3251,7 +3251,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Flugunfähiger_Vogel
 
 2554 ¿Cómo duerme un pájaro en la rama?
-~ pájaros durmiendo | por qué no se caen los pájaros de la rama | dónde duermen los pájaros
+~ pájaros durmiendo | por qué no se caen los pájaros de la rama
 = Los tendones de las patas cierran los dedos solos cuando se posa. Así se agarra sin esfuerzo.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vogelfuß
@@ -5660,3 +5660,51 @@
 = Sí, mucho más grande. Su diámetro es unas 109 veces el de la Tierra: unos 1,4 millones de kilómetros.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sonne
+
+4234 ¿Dónde viven los peces?
+~ dónde vive el pez | dónde vive un pez | hábitat de los peces
+= En el agua: en el mar, en ríos, lagos y estanques. Cerca de la mitad de las especies de peces vive en agua dulce. Respiran por branquias.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4235 ¿Qué comen los peces?
+~ qué come un pez | alimentación de los peces | de qué se alimentan los peces
+= Depende de la especie: algas y plantas acuáticas, plancton, insectos, pequeños crustáceos, caracoles u otros peces.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4236 ¿Dónde viven los elefantes?
+~ dónde vive el elefante | dónde vive un elefante | hábitat del elefante
+= En África al sur del Sáhara y en el sur y sudeste de Asia. Viven en sabanas y bosques, siempre cerca del agua.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4237 ¿Dónde viven las ballenas?
+~ dónde vive la ballena | dónde vive una ballena | hábitat de la ballena
+= En todos los océanos. Muchas ballenas se alimentan en mares fríos y viajan a mares cálidos para tener a sus crías.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wale
+
+4238 ¿Dónde viven los camellos?
+~ dónde vive el camello | dónde vive un camello | dónde viven los dromedarios | hábitat del camello
+= Los dromedarios, con una joroba, viven sobre todo en el norte de África y en Oriente Medio. Los camellos de dos jorobas viven en Asia Central. Soportan bien el calor y la falta de agua.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kamele
+
+4239 ¿Dónde viven las ranas?
+~ dónde vive la rana | dónde vive una rana | hábitat de la rana
+= Casi siempre cerca del agua: en estanques, arroyos y pantanos, pero también en prados y bosques. Las hay en todos los continentes menos en la Antártida.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frösche
+
+4240 ¿Dónde viven las abejas?
+~ dónde vive la abeja | dónde vive una abeja | hábitat de las abejas
+= Las abejas de la miel viven en colonia en una colmena o en árboles huecos. La mayoría de las abejas silvestres vive sola y anida en el suelo, en la madera o en tallos de plantas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienen
+
+4241 ¿Dónde duermen los pájaros?
+~ dónde duerme un pájaro | dónde duermen los pájaros por la noche | dónde duermen las aves
+= Casi siempre escondidos en ramas, arbustos, setos o huecos de árboles. Los patos duermen a menudo sobre el agua. La mayoría solo usa el nido para criar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vögel

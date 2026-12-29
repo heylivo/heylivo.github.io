@@ -3245,7 +3245,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Flugunfähiger_Vogel
 
 2554 Kuş dalda nasıl uyur?
-~ uyuyan kuşlar | kuşlar daldan neden düşmez | kuşlar nerede uyur
+~ uyuyan kuşlar | kuşlar daldan neden düşmez
 = Kuş tüneyince bacağındaki kirişler parmakları kendiliğinden kapatır. Böylece güç harcamadan tutunur.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vogelfuß
@@ -5625,3 +5625,51 @@
 = Evet, çok daha büyük. Güneş'in çapı Dünya'nınkinin yaklaşık 109 katı: yaklaşık 1,4 milyon kilometre.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sonne
+
+4234 Balıklar nerede yaşar?
+~ balık nerede yaşar | balıklar nerede yaşıyor | balıkların yaşam alanı
+= Suda: denizde, nehirlerde, göllerde ve göletlerde. Balık türlerinin yaklaşık yarısı tatlı suda yaşar. Solungaçlarıyla nefes alırlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4235 Balıklar ne yer?
+~ balık ne yer | balıklar neyle beslenir | balıkların besini
+= Türüne bağlı: yosun ve su bitkileri, plankton, böcekler, küçük kabuklular, salyangozlar veya başka balıklar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4236 Filler nerede yaşar?
+~ fil nerede yaşar | filler nerede yaşıyor | fillerin yaşam alanı
+= Sahra'nın güneyindeki Afrika'da ve Güney ile Güneydoğu Asya'da. Savanlarda ve ormanlarda, hep suya yakın yaşarlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4237 Balinalar nerede yaşar?
+~ balina nerede yaşar | balinalar nerede yaşıyor | balinaların yaşam alanı
+= Tüm okyanuslarda. Birçok balina soğuk denizlerde beslenir ve yavrulamak için sıcak denizlere gider.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wale
+
+4238 Develer nerede yaşar?
+~ deve nerede yaşar | develer nerede yaşıyor | develerin yaşam alanı
+= Tek hörgüçlü develer en çok Kuzey Afrika ve Orta Doğu'da yaşar. Çift hörgüçlü develer Orta Asya'da yaşar. Sıcağa ve az suya iyi dayanırlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kamele
+
+4239 Kurbağalar nerede yaşar?
+~ kurbağa nerede yaşar | kurbağalar nerede yaşıyor | kurbağaların yaşam alanı
+= Çoğunlukla suya yakın: göletlerde, derelerde ve bataklıklarda, ama çayır ve ormanlarda da. Antarktika dışında her kıtada bulunurlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frösche
+
+4240 Arılar nerede yaşar?
+~ arı nerede yaşar | arılar nerede yaşıyor | arıların yaşam alanı
+= Bal arıları koloni halinde kovanda veya ağaç kovuklarında yaşar. Yabani arıların çoğu yalnız yaşar ve toprakta, odunda veya bitki saplarında yuva yapar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienen
+
+4241 Kuşlar nerede uyur?
+~ kuş nerede uyur | kuşlar gece nerede uyur | kuşlar nerede uyuyor
+= Çoğunlukla dallarda, çalılarda veya ağaç kovuklarında iyi saklanmış olarak. Ördekler sık sık su üstünde uyur. Kuşların çoğu yuvayı yalnızca yavrulamak için kullanır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vögel

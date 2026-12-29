@@ -390,7 +390,9 @@
   window.livoPlaces = {
     asksIn: function (l, s) { return !!T[l] && T[l].q.test(s.replace(/ı/g, "i").replace(/ς/g, "σ")); }, // Wetterfrage in Sprache l? (vor.js)
     use: function () { X = T[LANG]; K = window.livoKit; return X && K ? X : null; }, // zuerst aufrufen
-    isWeather: isWeather, isIsle: function (t) { return !!isle(ortKey(t)); }, isleName: function (t) { var i = isle(ortKey(t)); return i ? isleAt(i, "").n : ""; }, home: place, firstOf: firstOf, phrasesIn: phrasesIn, load: load, dayOf: dayOf, localOf: localOf, fail: fail,
+    isWeather: isWeather, isIsle: function (t) { return !!isle(ortKey(t)); }, isleName: function (t) { var i = isle(ortKey(t)); return i ? isleAt(i, "").n : ""; }, home: place, firstOf: firstOf,
+    every: function (t) { var key = ortKey(t); return shard(shardOf(key)).then(function (d) { return (named(d, key) || []).map(function (o) { return { cc: o[3], pop: o[4] }; }); }); }, // alle Orte dieses Namens (wo.js)
+     phrasesIn: phrasesIn, load: load, dayOf: dayOf, localOf: localOf, fail: fail,
     temps: temps, wetText: wetText, windText: windText, kindOf: kindOf, skyOf: skyOf, most: most, label: label, daysAsked: daysAsked, daySentence: daySentence,
     clear: function () { pending = null; },
     // Ort der Frage (sonst der gemerkte, sonst fragt Livo danach) und damit weiter: fn(Ort) -> Promise auf { text, src }

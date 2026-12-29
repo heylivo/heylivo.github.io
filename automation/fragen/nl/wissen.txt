@@ -3251,7 +3251,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Flugunfähiger_Vogel
 
 2554 Hoe slaapt een vogel op een tak?
-~ slapende vogels | waarom vallen vogels niet van de tak | waar slapen vogels
+~ slapende vogels | waarom vallen vogels niet van de tak
 = Pezen in de poten trekken de tenen vanzelf samen als hij gaat zitten. Zo houdt hij zich zonder moeite vast.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vogelfuß
@@ -5679,3 +5679,51 @@
 = Ja, veel groter. De doorsnede van de zon is ongeveer 109 keer die van de aarde: rond 1,4 miljoen kilometer.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sonne
+
+4234 Waar leven vissen?
+~ waar leeft een vis | waar wonen vissen | leefgebied vissen
+= In het water: in zee, rivieren, meren en vijvers. Ongeveer de helft van alle vissoorten leeft in zoet water. Vissen ademen met kieuwen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4235 Wat eten vissen?
+~ wat eet een vis | voedsel van vissen
+= Dat hangt af van de soort: algen en waterplanten, plankton, insecten, kleine kreeftachtigen, slakken of andere vissen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4236 Waar leven olifanten?
+~ waar leeft een olifant | waar wonen olifanten | leefgebied olifant
+= In Afrika onder de Sahara en in Zuid- en Zuidoost-Azië. Ze leven op savannes en in bossen, altijd dicht bij water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4237 Waar leven walvissen?
+~ waar leeft een walvis | waar wonen walvissen | leefgebied walvis
+= In alle oceanen. Veel walvissen eten in koude zeeën en trekken naar warme zeeën om hun jongen te krijgen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wale
+
+4238 Waar leven kamelen?
+~ waar leeft een kameel | waar wonen kamelen | waar leven dromedarissen | leefgebied kameel
+= Dromedarissen met één bult leven vooral in Noord-Afrika en het Midden-Oosten. Kamelen met twee bulten leven in Centraal-Azië. Ze kunnen goed tegen hitte en weinig water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kamele
+
+4239 Waar leven kikkers?
+~ waar leeft een kikker | waar wonen kikkers | leefgebied kikker
+= Meestal dicht bij water: bij vijvers, beken en moerassen, maar ook in weiden en bossen. Ze leven op alle continenten behalve Antarctica.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frösche
+
+4240 Waar leven bijen?
+~ waar leeft een bij | waar wonen bijen | leefgebied bijen
+= Honingbijen leven als volk in een bijenkast of in holle bomen. De meeste wilde bijen leven alleen en nestelen in de grond, in hout of in plantenstengels.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienen
+
+4241 Waar slapen vogels?
+~ waar slaapt een vogel | waar slapen vogels 's nachts
+= Meestal goed verstopt op takken, in struiken, heggen of boomholtes. Eenden slapen vaak op het water. De meeste vogels gebruiken hun nest alleen om te broeden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vögel

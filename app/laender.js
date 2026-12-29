@@ -549,5 +549,29 @@
     return (f.region ? SAY[l].region(f.region, o) : "") + r;
   }
 
-  root.livoLand = { cities: cities, inLand: forced, load: load, put: put, all: function () { var D = DB[lang()]; return D ? D.all : null; }, answer: answer, forget: function () { mem = null; } };
+  // Für wo.js: Ist dieser Text genau ein Land (oder Bundesland)? "Deutschland", "der Schweiz", "Niemczech" -> Eintrag, sonst null
+  var ARTICLE = /^(?:der|die|das|dem|den|the|la|las|los|el|le|les|l|il|lo|gli|i|de|het|a|o|as|os|η|ο|το|τα|οι|τη|την|τον|στη|στην) /;
+  function named(t) {
+    var l = lang(), D = DB[l], s = norm(t).replace(ARTICLE, ""), f, X = MORE[l];
+    if (!D || !s) return null;
+    f = D.names.filter(function (x) { return x[0] === s || x[0] === norm(t); })[0];
+    if (f) return f[1];
+    if (!X) return null;
+    if (!D.ready) prep(l, D, X);
+    f = seek(s, D.rx);
+    return f && !f.rest ? f.o : null;
+  }
+  // "Mallorca", "Schottland": steht in der Tabelle, ist aber kein eigenes Land
+  function region(t) { var D = DB[lang()], s = norm(t).replace(ARTICLE, ""); return !!D && D.names.some(function (x) { return x[0] === s && x[2]; }); }
+  function states() { // Bundesländer (nur Deutsch) und die Städte aus den Kennzeichen
+    var D = DB[lang()], names = {}, town = {};
+    if (!D || !D.b.length) return null;
+    if (D.states) return D.states;
+    D.b.forEach(function (b) { names[norm(b[0])] = b[0]; if (b[1] && !town[norm(b[1])]) town[norm(b[1])] = b[0]; });
+    Object.keys(D.k).forEach(function (k) { var p = D.k[k], n = norm(p[0]); if (!names[n] && !town[n]) town[n] = D.b[p[2]][0]; });
+    town.bremerhaven = "Bremen"; town.munchen = "Bayern";
+    return (D.states = { names: names, town: town });
+  }
+
+  root.livoLand = { named: named, region: region, states: states, inside: inn, cities: cities, inLand: forced, load: load, put: put, all: function () { var D = DB[lang()]; return D ? D.all : null; }, answer: answer, forget: function () { mem = null; } };
 })(typeof window !== "undefined" ? window : globalThis);
