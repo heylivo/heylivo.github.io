@@ -1055,6 +1055,8 @@
   // ---------- Einstieg ----------
   // Antwort ohne doppelten Punkt ("… 9:44 a.m.")
   window.livoFacts = function (text, s) {
+    if (LANG === "de" && /^was ist (?:heute|denn heute|heute denn) fur ein (?:wochen)?tag$/.test(s)) { text = "Welcher Tag ist heute?"; s = "welcher tag ist heute"; }
+    if (/(^| )(?:(?:nach|uber|vor) dem (?:datum|ablaufdatum)|nach ablauf des datums)( |$)/.test(s) && !/\d/.test(s)) return null; // "Sind Eier nach dem Datum noch gut?" fragt nicht nach heute
     var ahead = LANG === "de" && /^heute in (\S+) (tagen|wochen|monaten)(?: ist| haben wir)?(?: dann)? welche[rn]? (?:wochen)?tag$/.exec(s); // "Heute in 100 Tagen ist welcher Tag?"
     if (ahead) { text = "Welcher Tag ist in " + ahead[1] + " " + ahead[2] + "?"; s = "welcher tag ist in " + ahead[1] + " " + ahead[2]; }
     var r = answer(text, s);

@@ -662,9 +662,9 @@
   // Fragt nie nach einer Frist, auch wenn ein Wort passt (30.12.2026): "In welcher Stadt steht der Eiffelturm?" ist nicht die Stadtwerke-Rechnung,
   // "Mein Handy lädt nicht" nicht der Handyvertrag, "Wie viele Finger habe ich?" keine Zählung
   var FREMD = {
-    de: /^in welche[rmn] (?:stadt|land|gebirge|meer|ozean|strasse) (?:steht|liegt|ist|befindet|fliesst|wohnt|lebt) (?!mein)|^mein\S* \S+ (?:\S+ ){0,3}(?:nicht|kaputt|defekt|langsam|leer|verstopft|undicht|spinnt|piept|brummt|qualmt)(?: mehr)?$|^wie viele (?:finger|zehen|zahne|knochen|augen|ohren|arme|beine|haare) /,
+    de: /^was (?:bluht|wachst|bluhen|pflanzt|sat|saet|erntet|pflanze|sae|ernte) (?:man |ich |alles |jetzt )*im |^in welche[rmn] (?:stadt|land|gebirge|meer|ozean|strasse) (?:steht|liegt|ist|befindet|fliesst|wohnt|lebt) (?!mein)|^mein\S* \S+ (?:\S+ ){0,3}(?:nicht|kaputt|defekt|langsam|leer|verstopft|undicht|spinnt|piept|brummt|qualmt)(?: mehr)?$|^wie viele (?:finger|zehen|zahne|knochen|augen|ohren|arme|beine|haare) /,
     en: /^(?:in )?(?:which|what) (?:city|country|town|street|ocean) (?:is|has|does)(?! my) |^my \S+ (?:\S+ ){0,2}(?:won t|won't|doesn t|doesn't|isn't|not|is) (?:\S+ ){0,2}(?:charge|charging|work|working|start|turn on|broken|slow|empty|leaking|blocked)$|^how many (?:fingers|toes|teeth|bones|eyes|ears|arms|legs) /,
-    el: /^σε ποια (?:πολη|χωρα) (?!.*μου)|^(?:το|η|ο) \S+ μου (?:\S+ ){0,2}(?:δεν \S+(?: \S+)?|χαλασε|κολλαει|αργει)$|^δεν \S+(?: \S+)? (?:το|η|ο) \S+ μου$|^τι να γραψω (?:σε|στην?) |^ποσα (?:δαχτυλα|δοντια|κοκαλα|ματια|αυτια|ποδια|χερια) /
+    el: /^σε ποια (?:πολη|χωρα) (?!.*μου)|^(?:το|η|ο) \S+ μου (?:\S+ ){0,2}(?:δεν \S+(?: \S+)?|χαλασε|κολλαει|αργει)$|^δεν \S+(?: \S+)? (?:το|η|ο) \S+ μου$|^(?:ο σκυλοσ|η γατα) μου |^τι να γραψω (?:σε|στην?) |^τι (?:χαρτια|δικαιολογητικα) |^ποσα (?:δαχτυλα|δοντια|κοκαλα|ματια|αυτια|ποδια|χερια) /
   };
   function fremd(s) { return !!askMode && !!FREMD[LANG] && FREMD[LANG].test(s); }
   function notOwn(s, words) { if (fremd(s)) return true; return askMode && s.split(" ").length > 3 && !SHOW.test(s) && whenFit(words) < 0.3; }

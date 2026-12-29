@@ -2443,7 +2443,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Global_Positioning_System
 
 2276 Warum fliegt ein Flugzeug?
-~ wie kann ein flugzeug fliegen | auftrieb flügel | warum stürzt ein flugzeug nicht ab | tragfläche | physik vom fliegen
+~ wie kann ein flugzeug fliegen | auftrieb flügel | warum stürzt ein flugzeug nicht ab | tragfläche | physik vom fliegen | wie funktioniert ein flugzeug | warum können flugzeuge fliegen | wie fliegen flugzeuge
 = Die Flügel lenken die Luft nach unten, dadurch entsteht Auftrieb nach oben. Die Triebwerke sorgen für das nötige Tempo.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Flugzeug
@@ -6917,3 +6917,105 @@
 = Weich etwa 5 Minuten, wachsweich etwa 7 und hart etwa 10, in kochendem Wasser.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hühnerei
+
+4349 Was tun bei Fieber?
+~ was mache ich bei fieber | ich habe fieber | was hilft gegen fieber
+= Ruh dich aus und trink viel. Kühle Wadenwickel helfen, wenn die Beine warm sind. Bleibt es länger als drei Tage oder steigt es über 39,5 Grad, frag ärztlich nach. Bei einem Baby unter drei Monaten sofort.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fieber
+
+4350 Ist Schokolade gesund?
+~ ist schokolade ungesund | wie viel schokolade am tag | macht schokolade dick
+= In kleinen Mengen ist sie in Ordnung. Dunkle Schokolade hat mehr Kakao und meist weniger Zucker. Eine Tafel hat aber rund 550 Kalorien, ein bis zwei Stück am Tag reichen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4351 Was trinken Babys?
+~ was trinkt ein baby | was darf ein baby trinken
+= In den ersten Monaten nur Muttermilch oder Säuglingsmilch, kein zusätzliches Wasser. Mit dem dritten Brei am Tag kommt Wasser dazu. Säfte und gesüßte Tees brauchen sie nicht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säuglingsernährung
+
+4352 Was kann ich aus Zucchini machen?
+~ zucchini zu viel ernte
+= Puffer, gefüllte Zucchini aus dem Ofen, Suppe, Nudelsoße oder gegrillte Scheiben mit Knoblauch. Geraspelt machen sie auch Kuchen schön saftig.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucchini
+
+4353 Wer ist der reichste Mensch der Welt?
+~ reichster mensch der welt | reichster mann der welt
+= Das wechselt mit den Aktienkursen. In den letzten Jahren stand meist Elon Musk oben. Die Liste von Forbes wird täglich neu berechnet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vermögen
+
+4354 Warum ist Wasser nass?
+~ ist wasser nass | was bedeutet nass
+= Nass nennen wir etwas, an dem eine Flüssigkeit haftet. Wasser haftet gut an Haut und Stoff und verdunstet dort, darum fühlt es sich kühl und nass an.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasser
+
+4355 Mein Hund frisst nicht
+~ hund frisst nicht | mein hund will nicht fressen | warum frisst mein hund nicht
+= Frisst er einen Tag nicht und ist sonst munter, ist das oft harmlos. Nimm frisches Futter und räum Leckerlis weg. Ist er schlapp, bricht er oder frisst er zwei Tage nichts, geh in die Tierarztpraxis, mit einem Welpen schon am selben Tag.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+4356 Meine Katze frisst nicht
+~ meine katze will nicht fressen | warum frisst meine katze nicht
+= Wärm das Futter leicht an und stell es an einen ruhigen Platz. Frisst sie länger als einen Tag gar nichts, geh in die Tierarztpraxis. Langes Hungern schadet bei Katzen der Leber.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+4357 Wie lange dauert ein Paket?
+~ wie lange braucht ein paket | wann kommt mein paket
+= Innerhalb eines Landes meist ein bis drei Werktage, in andere EU-Länder oft drei bis sieben. Mit der Sendungsnummer siehst du beim Paketdienst, wo es gerade ist.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Paket
+
+4359 Wer hat die Zauberflöte komponiert?
+~ wer schrieb die zauberflöte | zauberflöte komponist | von wem ist die zauberflöte
+= Wolfgang Amadeus Mozart, 1791, nur wenige Wochen vor seinem Tod. Am bekanntesten ist das Lied der Königin der Nacht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Zauberflöte
+
+4360 Was ist ein Gedicht?
+~ was macht ein gedicht aus | was ist ein reim
+= Ein kurzer Text in Zeilen und Strophen, der mit wenigen Worten Bilder und Gefühle weckt. Viele Gedichte reimen sich, müssen es aber nicht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gedicht
+
+4361 Was blüht im Januar?
+~ was blüht im winter | welche blumen blühen im winter | winterblüher
+= Christrose, Schneeglöckchen, Winterjasmin und die Zaubernuss. In milden Wintern kommen auch die ersten Krokusse.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Winterblüher
+
+4362 Was blüht im Frühling?
+~ welche blumen blühen im frühling | was blüht im april | was blüht im märz
+= Krokusse, Narzissen, Tulpen, Hyazinthen, Primeln und Forsythien. Danach kommen Kirsch- und Apfelbäume.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blütezeit
+
+4363 Sind Eier nach dem Datum noch gut?
+~ kann man abgelaufene eier essen | eier nach ablaufdatum
+= Oft ja, wenn du sie gut durchgarst. Mach den Wassertest: Bleibt das Ei am Boden, ist es frisch. Schwimmt es oben oder riecht es faulig, wirf es weg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mindesthaltbarkeitsdatum
+
+4364 Wie baue ich Tomaten an?
+~ tomaten anbauen anleitung | tomaten auf dem balkon anbauen
+= Zieh sie ab März auf der Fensterbank vor und setz sie nach dem letzten Frost tief in nährstoffreiche Erde, an einen sonnigen Platz mit Regenschutz. Gieß unten, nicht auf die Blätter, und binde sie an.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tomate
+
+4365 Meine Katze ist krank
+~ katze ist krank | mein hund ist krank
+= Frisst sie nicht, versteckt sie sich, bricht sie oft oder atmet sie schwer, ruf in der Tierarztpraxis an. Gib nie Tabletten für Menschen, viele sind für Tiere giftig. Gute Besserung für deinen Liebling!
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+4366 Welche Unterlagen brauche ich für einen Reisepass?
+~ was brauche ich für einen reisepass | reisepass beantragen unterlagen | was muss ich für den reisepass mitbringen
+= In Deutschland den alten Pass oder Personalausweis, ein digitales biometrisches Foto und die Gebühr, beim ersten Mal auch die Geburtsurkunde. Beantragen musst du ihn persönlich im Bürgeramt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisepass
