@@ -1,0 +1,66 @@
+name: Livo-Vergleich (Test)
+
+# Nur von Hand: vergleicht Sprachmodelle für das nächtliche Lernen (livo-wissen.yml). Nutzt feste, allgemeine Testfragen
+# (automation/wissen/seed-vergleich.json), nie Fragen der Nutzer, und ändert nichts in der App. Das Protokoll ist öffentlich.
+on:
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "modelle = Liste und kurzer Test, vergleich = Testfragen mit allen Modellen"
+        required: false
+        default: "vergleich"
+      modelle:
+        description: "Modelle als JSON-Liste (@cf/… = Cloudflare, sonst Ollama)"
+        required: false
+        default: '["qwen2.5:7b","@cf/meta/llama-3.3-70b-instruct-fp8-fast"]'
+
+permissions:
+  contents: read
+
+jobs:
+  modelle:
+    if: inputs.modus == 'modelle'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node automation/wissen/cf_modelle.mjs
+        env:
+          CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+
+  vergleich:
+    if: inputs.modus == 'vergleich'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        modell: ${{ fromJSON(inputs.modelle) }}
+    env:
+      LIVO_MODEL: ${{ matrix.modell }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/cache@v4
+        if: ${{ !startsWith(matrix.modell, '@cf/') }}
+        with:
+          path: ~/.ollama
+          key: ollama-0.5.7-qwen2.5-7b
+      - name: Ollama starten
+        if: ${{ !startsWith(matrix.modell, '@cf/') }}
+        run: |
+          mkdir -p ~/.ollama
+          docker run -d --name ollama -p 127.0.0.1:11434:11434 -v ~/.ollama:/root/.ollama ollama/ollama:0.5.7
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:11434/api/tags > /dev/null && break; sleep 2; done
+          docker exec ollama ollama pull "$LIVO_MODEL"
+      - run: node automation/wissen/livo_wissen.mjs --dry --vergleich
+        env:
+          WISSEN_MAX: "60"
+          CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
