@@ -387,6 +387,7 @@
   }
   function busy() { return (canSpeak && window.speechSynthesis.speaking) || !!cloudAudio; }
 
+  window.livoSpricht = function () { return !busy() ? "" : waiting ? "denkt" : "spricht"; }; // figur.js: Gesicht der Figur
   function paint() {
     if (!curBtn) return;
     var on = busy();

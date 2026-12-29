@@ -663,6 +663,7 @@ function openSheet(html) {
   stopListening();
   askMode = false;
   sheet.innerHTML = '<div class="grab"></div>' + html;
+  sheet.classList.remove("gefragt");
   sheet.hidden = false;
   sheetBg.hidden = false;
   document.body.classList.add("lock");
@@ -790,7 +791,8 @@ function showVoice(ask) {
     // "Frag Livo" als Gespräch mit Sprechblasen (22.12.2026, Entwurf _docs/sprechblasen-entwurf.png): Überschrift,
     // Verlauf (#chat), kleine Statuszeile, unten kleiner Sprechknopf (behält id="micBtn"), Eingabe, OK, Abbrechen.
     // Ohne Spracherkennung im Browser: kein Sprechknopf, der Hinweis steht in der Statuszeile.
-    openSheet('<h3 class="ask-h">' + livoLogo(true) + ' ' + esc(t("info.ask")) + '</h3>' +
+    // Oben winkt die Figur (figur.js); nach der ersten Frage (Klasse "gefragt") bleibt nur ihr Kopf in der Überschrift
+    openSheet('<div class="ask-fig">' + livoFigur(true, true) + '</div><h3 class="ask-h">' + livoFigur(false, true) + ' ' + esc(t("info.ask")) + '</h3>' +
       '<div class="chat" id="chat" role="log" aria-live="polite"></div>' +
       '<p class="chat-status" id="chatStatus" aria-live="polite">' + (Recognition ? "" : esc(t("voice.unsupported"))) + '</p>' +
       '<form class="sayform chatform" id="sayForm">' +
@@ -809,6 +811,7 @@ function showVoice(ask) {
   askMode = !!ask;
   askedHere = askedAloud = false;
   if (ask) {
+    livoMiene(sheet);
     chatLivo(intro); // erste Livo-Blase: der Hinweistext (bzw. die Frage nach dem Namen), wird gleich vorgelesen
     // immer zur neuesten Nachricht - auch wenn greeting.js eine Antwort später in #heard schreibt (Wetter, Reise, Tag)
     if (window.MutationObserver) new MutationObserver(chatScroll).observe(document.getElementById("chat"), { childList: true, subtree: true, characterData: true });
@@ -864,7 +867,7 @@ function chatRow(who, text) {
   row.className = "row " + who;
   if (who === "livo") {
     var av = document.createElement("span");
-    av.className = "av"; av.setAttribute("aria-hidden", "true"); av.innerHTML = livoLogo();
+    av.className = "av"; av.setAttribute("aria-hidden", "true"); av.innerHTML = livoFigur(false, true);
     row.appendChild(av);
   }
   b.className = "b";
@@ -878,6 +881,8 @@ function chatRow(who, text) {
 function chatLivo(text) {
   var old = document.getElementById("heard");
   if (old) old.removeAttribute("id");
+  // nur die neueste Livo-Blase bewegt sich (figur.js)
+  [].forEach.call(document.querySelectorAll("#chat .livo-fig.jetzt"), function (f) { f.classList.remove("jetzt"); });
   var b = chatRow("livo", text);
   if (b) b.id = "heard";
   return b;
@@ -892,6 +897,7 @@ function chatMe(text, draft) {
   }
   b.textContent = text;
   if (!draft) b.parentNode.className = "row me";
+  sheet.classList.add("gefragt");
   chatScroll();
   return b;
 }
