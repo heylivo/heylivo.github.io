@@ -1263,6 +1263,12 @@
         r = livoKatalog.close(i < 0 ? text : list[i]);
         if (r) { kind = "katalog"; window.livoGuess = null; speak(null, r); return r; }
       }
+      // Andere Wörter für dieselbe Sache ("Wie viele Zähne besitzt …"): Wortschatz, nur Deutsch, nur mit einer Wissensantwort
+      if (LANG === "de" && window.livoWortschatz && !world && !(window.livoKatalog && livoKatalog.personal && livoKatalog.personal(text))) {
+        var words = livoWortschatz.tries(text);
+        for (i = 0; i < words.length; i++) { lastAsk = ask0; r = probe(words[i]); if (!missed(r) && /^(katalog|wissen|calc|land)$/.test(kind)) return done(r); }
+        for (i = 0; i < words.length && window.livoKatalog && livoKatalog.close; i++) { r = livoKatalog.close(words[i]); if (r) { kind = "katalog"; window.livoGuess = null; speak(null, r); return r; } }
+      }
       found = V.tongue(text);
       if (found && typeof LOCALES !== "undefined") { var o = other(found, text, spoken); if (o) return o; }
       // Frage zu heylivo selbst: lieber die ähnlichste Antwort über die App als "Das weiß ich nicht"
