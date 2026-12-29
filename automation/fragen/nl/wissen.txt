@@ -107,7 +107,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rhein
 
 1320 Hoe hoog is de Eiffeltoren?
-~ Eiffeltoren hoogte | meters Eiffeltoren | waar staat de Eiffeltoren
+~ Eiffeltoren hoogte | meters Eiffeltoren
 = 330 meter met antenne. Hij staat in Parijs.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
@@ -1931,7 +1931,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rippe
 
 1858 Hoe vaak klopt het hart per dag?
-~ hartslagen per dag | waar zit het hart | gewicht van het hart
+~ hartslagen per dag | gewicht van het hart
 = Ongeveer 100.000 keer, bij zo’n 70 slagen per minuut. Het zit bijna in het midden van de borst, iets naar links, en weegt ongeveer 300 gram.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Herz
@@ -5727,3 +5727,891 @@
 = Meestal goed verstopt op takken, in struiken, heggen of boomholtes. Eenden slapen vaak op het water. De meeste vogels gebruiken hun nest alleen om te broeden.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vögel
+
+4262 Waar groeien bananen?
+~ waar komen bananen vandaan | groeien bananen aan bomen
+= In warme, vochtige landen zoals India en Ecuador, en ook op de Canarische Eilanden. Ze groeien aan hoge planten, niet aan bomen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bananen
+
+4263 Waar groeit koffie?
+~ waar wordt koffie verbouwd
+= In warme landen rond de evenaar, vooral in Brazilië en Vietnam. De bonen zijn de zaden van rode vruchten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffee
+
+4264 Waar groeit thee?
+~ waar wordt thee verbouwd
+= Vooral in China, India, Kenia en Sri Lanka. Groene en zwarte thee komen van dezelfde plant.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tee
+
+4265 Waar groeien olijven?
+~ waar komen olijven vandaan
+= Vooral rond de Middellandse Zee: in Spanje, Italië, Griekenland, Turkije en Tunesië. Een olijfboom kan vele honderden jaren oud worden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olivenbaum
+
+4266 Waar groeien sinaasappels?
+~ waar komen sinaasappels vandaan
+= Aan bomen in warme landen zoals Spanje, Italië, Griekenland en Brazilië. In Europa worden ze vooral in de winter rijp.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orange_(Frucht)
+
+4267 Groeien aardappels onder de grond?
+~ waar groeien aardappels | hoe groeien aardappels
+= Ja. Aardappels zijn knollen die onder de grond groeien. Eén plant geeft er meestal ongeveer tien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
+
+4268 Groeit rijst in water?
+~ waar groeit rijst | waarom groeit rijst in water
+= Meestal wel, op velden die onder water staan. Het water houdt onkruid weg. De meeste rijst komt uit India en China.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reis
+
+4269 Groeien aardbeien aan bomen?
+~ waar groeien aardbeien
+= Nee. Aardbeien groeien aan lage planten dicht bij de grond.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdbeeren
+
+4271 Zijn pinda's noten?
+~ is een pinda een noot | wat is een pinda
+= Volgens de plantkunde niet. Pinda's zijn peulvruchten, net als bonen en erwten. Ze rijpen onder de grond.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdnuss
+
+4272 Waar is brood van gemaakt?
+~ ingrediënten van brood | wat heb je nodig voor brood
+= Van meel, water en zout. Gist of zuurdesem laat het deeg rijzen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brot
+
+4273 Waar is kaas van gemaakt?
+~ hoe wordt kaas gemaakt | hoe maken ze kaas
+= Van melk, meestal van koeien, schapen of geiten. Stremsel maakt de melk dik, het vocht loopt weg en de kaas rijpt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4274 Hoe wordt boter gemaakt?
+~ waar is boter van gemaakt
+= Van room. Die wordt geklopt tot het vet in klontjes aan elkaar plakt. Wat overblijft is karnemelk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Butter
+
+4275 Waar komt melk vandaan?
+~ wie geeft melk
+= Meestal van koeien, maar ook van geiten en schapen. Een koe geeft pas melk als ze een kalf heeft gekregen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milch
+
+4277 Waar komt regen vandaan?
+~ waarom regent het | hoe ontstaat regen
+= De zon laat water verdampen, vooral uit de zee. Hoog in de lucht, waar het koud is, worden het druppeltjes en wolken. Zijn de druppels zwaar genoeg, dan regent het.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4278 Kun je sneeuw eten?
+~ is sneeuw eten gevaarlijk
+= Een beetje verse, witte sneeuw kan meestal geen kwaad. Neem geen sneeuw van de straat en geen gele of grijze. Het is geen vervanging voor drinkwater.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnee
+
+4279 Is ijs koud?
+~ hoe koud is ijs
+= Ja. Water bevriest bij 0 graden. In de vriezer is ijs meestal ongeveer min 18 graden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eis
+
+4280 Drijft hout op water?
+~ waarom drijft hout
+= Ja, bijna al het hout is lichter dan water. Alleen heel zwaar hout zoals ebbenhout zinkt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4281 Smelt chocolade in de zon?
+~ bij welke temperatuur smelt chocolade
+= Ja. Chocolade wordt zacht bij ongeveer 30 tot 35 graden. Daarom smelt ze ook in je hand.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4282 Wat is zwaarder, een kilo veren of een kilo ijzer?
+~ een kilo veren of een kilo lood | een kilo veren of een kilo stenen
+= Ze zijn even zwaar: een kilo is een kilo. Veren nemen alleen veel meer plaats in.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kilogramm
+
+4283 Wat is heter, vuur of water?
+~ hoe heet is vuur
+= Vuur. Een kaarsvlam is op sommige plekken heter dan 1.000 graden, terwijl water bij 100 graden kookt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuer
+
+4284 Wat komt eerst, bliksem of donder?
+~ waarom komt donder na bliksem
+= De bliksem. Licht is veel sneller dan geluid. Tel de seconden tot de donder en deel door drie, dan weet je ongeveer hoeveel kilometer het onweer weg is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gewitter
+
+4285 Is de maan groter dan de aarde?
+~ hoe groot is de maan
+= Nee, ze is veel kleiner. De maan is ongeveer 3.500 kilometer breed, iets meer dan een kwart van de aarde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mond
+
+4286 Is de aarde rond?
+~ is de aarde plat | welke vorm heeft de aarde
+= Ja, bijna als een bal. Bij de polen is ze een heel klein beetje platter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdfigur
+
+4287 Is er leven op Mars?
+~ leven op mars
+= Tot nu toe is er niets gevonden. Vroeger was er vloeibaar water, daarom zoeken robots naar sporen van heel oud leven.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mars_(Planet)
+
+4288 Wat is een ster?
+~ wat zijn sterren | waarom stralen sterren
+= Een enorme, hete bol van gas die zelf licht geeft. Onze zon is ook een ster, alleen veel dichterbij.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stern
+
+4289 Waarom is het 's nachts donker?
+~ waarom wordt het donker | hoe ontstaan dag en nacht
+= Omdat de aarde draait. 's Nachts is onze kant van de zon af gedraaid, en het is dag waar de zon schijnt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tag
+
+4290 Hoe zwaar is de aarde?
+~ hoeveel weegt de aarde
+= Bijna 6 triljard ton: dat is een 6 met 21 nullen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erde
+
+4292 Wat is de op een na grootste stad van Duitsland?
+~ tweede stad van duitsland | een na grootste stad van duitsland
+= Hamburg, met ongeveer 1,9 miljoen inwoners. Alleen Berlijn is groter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Großstädte_in_Deutschland
+
+4293 Waar staat de Eiffeltoren?
+~ in welke stad staat de eiffeltoren | in welk land staat de eiffeltoren
+= In Parijs, de hoofdstad van Frankrijk, vlak bij de Seine.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
+
+4294 Waar staat de Akropolis?
+~ in welke stad staat de akropolis | waar ligt de akropolis
+= In Athene, op een rots boven de stad. De bekendste tempel is het Parthenon, bijna 2.500 jaar oud.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akropolis_(Athen)
+
+4295 Waar ligt de Noordzee?
+~ welke landen liggen aan de noordzee
+= In het noordwesten van Europa, tussen Groot-Brittannië, Noorwegen, Denemarken, Duitsland, Nederland, België en Frankrijk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nordsee
+
+4296 Waar ligt Toscane?
+~ ligt toscane in italië
+= In het midden van Italië. De hoofdstad is Florence, en ook Pisa en Siena zijn beroemd.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toskana
+
+4297 Wie woont er in het Witte Huis?
+~ wat is het witte huis | waar staat het witte huis
+= De president van de Verenigde Staten met zijn gezin. Het staat in Washington en is ook zijn kantoor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißes_Haus
+
+4298 Wie is Mickey Mouse?
+~ wat is mickey mouse | vrienden van mickey mouse
+= Een tekenfilmmuis van Walt Disney met grote ronde oren. Het eerste grote succes kwam in 1928. Zijn vrienden zijn Minnie, Goofy, Donald en Pluto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Micky_Maus
+
+4299 Waar woont de Kerstman?
+~ waar leeft de kerstman
+= Veel kinderen zeggen: op de Noordpool. In Finland zeggen ze dat hij in Lapland woont. Daar kun je hem het hele jaar bezoeken bij Rovaniemi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsmann
+
+4300 Waar zit het hart?
+~ aan welke kant zit het hart
+= In het midden van de borst, een beetje naar links. Het is ongeveer zo groot als je vuist.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herz
+
+4301 Wat doet een dokter?
+~ wat doet een arts | wat doen dokters
+= Een dokter onderzoekt zieke mensen, zoekt uit wat er is en behandelt ze. Daarvoor studeert hij of zij vele jaren.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arzt
+
+4302 Wat doet een bakker?
+~ wat doen bakkers
+= Een bakker maakt brood, broodjes en gebak. Velen beginnen midden in de nacht, zodat 's ochtends alles vers is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bäcker
+
+4303 Wat doet een timmerman?
+~ wat doet een meubelmaker
+= Een timmerman maakt en repareert dingen van hout, zoals meubels, deuren, ramen en trappen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tischler
+
+4304 Wat doet de brandweer?
+~ wat doet een brandweerman
+= De brandweer blust branden, redt mensen en dieren en helpt bij ongelukken, storm en overstromingen. Bel bij nood 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuerwehr
+
+4305 Wie repareert auto's?
+~ wat doet een automonteur | wat doet een monteur
+= Een automonteur in de garage. Die zoekt de fout, vervangt onderdelen en controleert of de auto veilig is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Automechaniker
+
+4306 Wie knipt het haar?
+~ wat doet een kapper | wat doet een kapster
+= De kapper of de barbier. Die wast, knipt, verft en stylet het haar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friseur
+
+4307 Wat moet ik inpakken voor vakantie?
+~ wat heb ik nodig voor vakantie
+= Identiteitsbewijs, geld, passen, telefoon en oplader, medicijnen, tandenborstel, kleren voor elk weer en zonnebrand. Kijk op tijd of je paspoort of ID-kaart nog geldig is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisegepäck
+
+4309 Wat heb je nodig om te bakken?
+~ wat heb ik nodig voor een taart | ingrediënten voor cake
+= Meestal bloem, suiker, eieren, boter en bakpoeder, plus een kom, een weegschaal, een mixer en een bakvorm.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backen
+
+4310 Hoeveel suiker zit er in cola?
+~ suiker in cola | hoeveel suikerklontjes zitten er in cola
+= Ongeveer 10,6 gram per 100 milliliter. Een glas van 250 milliliter bevat ongeveer 27 gram, dat zijn zo'n zes tot negen klontjes, al naar de grootte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cola
+
+4312 Zijn asperges gezond?
+~ vitamines in asperges
+= Ja. Asperges bestaan voor meer dan 90 procent uit water, hebben weinig calorieën en veel foliumzuur, een belangrijke vitamine.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gemüsespargel
+
+4313 Wat drink je bij vis?
+~ welke wijn past bij vis
+= Vaak een droge witte wijn, zoals riesling of pinot blanc. Zonder alcohol past water met citroen goed.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißwein
+
+4314 Wat kan ik met kinderen spelen?
+~ spelletjes voor kinderen | spelletjes binnen voor kinderen
+= Verstoppertje, memory, Uno, "ik zie, ik zie, wat jij niet ziet" of een hut bouwen van dekens. Bij regen zijn klei en verf ook leuk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spiel
+
+4315 Wat is liefde?
+~ wat betekent liefde
+= Een sterk gevoel van nabijheid en genegenheid. Je merkt het vaak aan kleine dingen: luisteren, er zijn en blij zijn als de ander blij is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liebe
+
+4316 Wat is geluk?
+~ hoe word ik gelukkig | wat maakt mensen gelukkig
+= Dat is voor iedereen anders. Onderzoek vindt steeds hetzelfde: goede relaties, gezondheid, beweging en iets zinvols doen maken ons het vaakst gelukkig.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glück
+
+4317 Het licht doet het niet
+~ mijn lamp doet het niet | het licht werkt niet
+= Kijk eerst naar de lamp en dan in de meterkast. Slaat de zekering weer uit, laat haar dan uit en bel een elektricien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sicherung_(Elektrotechnik)
+
+4318 Waar komt honing vandaan?
+~ wie maakt honing
+= Van bijen. Ze halen nectar uit bloemen, geven die door in de kast en laten hem in de raten drogen tot hij dik en zoet is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Honig
+
+4319 Hoe zwaar is een olifant?
+~ hoeveel weegt een olifant
+= Een Afrikaanse olifant weegt meestal 3 tot 6 ton, mannetjes meer dan vrouwtjes. Bij de geboorte weegt hij al ongeveer 100 kilo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4320 Kunnen olifanten springen?
+~ kan een olifant springen
+= Nee, volwassen olifanten zijn daar te zwaar voor. Ze lopen wel snel, ongeveer 25 kilometer per uur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4321 Hebben vissen oren?
+~ kunnen vissen horen
+= Van buiten zie je ze niet, maar ze hebben oren binnen in de kop en kunnen horen. Ook voelen ze bewegingen van het water langs hun zijkant.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4322 Brandt hout?
+~ bij welke temperatuur brandt hout
+= Ja, droog hout brandt goed. Het vat vlam bij ongeveer 300 graden. Nat hout rookt en brandt slecht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4323 Hoeveel snaren heeft een gitaar?
+~ gitaarsnaren | hoe heten de snaren van een gitaar
+= Meestal zes. Van laag naar hoog: E, A, D, G, B en E. Een basgitaar heeft er meestal vier.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gitarre
+
+4324 Welke kleuren heeft een stoplicht?
+~ wat betekenen de kleuren van het stoplicht
+= Rood, geel en groen. Rood is stoppen, geel is klaarmaken om te stoppen en groen is doorrijden als de weg vrij is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ampel
+
+4325 Hoe bel ik de politie?
+~ nummer van de politie
+= Bij nood bel je 112, in de hele Europese Unie en gratis. Heeft het geen haast, dan bel je in Nederland 0900 8844.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Notruf
+
+4326 Is water drinken gezond?
+~ waarom moet je water drinken
+= Ja. Meer dan de helft van je lichaam is water, en je verliest steeds een beetje. Water lest je dorst zonder suiker of calorieën.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinkwasser
+
+4327 Wat kun je doen als het regent?
+~ wat te doen op een regenachtige dag
+= Naar een museum, de bioscoop of het zwembad, iets bakken, lezen, een spel spelen of rustig opruimen. Met een goede jas is wandelen ook fijn.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4328 Ik heb honger
+~ ik heb zo'n honger
+= Neem dan iets lekkers! Een boterham, roerei, yoghurt met fruit of pasta met tomatensaus is snel klaar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hunger
+
+4329 Ik heb dorst
+~ ik heb zo'n dorst
+= Drink een groot glas water. Met citroen, munt of komkommer smaakt het frisser.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Durst
+
+4330 Ik heb het koud
+~ ik heb het zo koud
+= Doe dikke sokken en meer laagjes aan, drink iets warms en beweeg een beetje. Een kruik helpt ook.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frieren
+
+4331 Ik heb het warm
+~ ik heb het zo warm
+= Drink veel water, ga in de schaduw en houd je polsen onder koel water. Doe overdag de gordijnen dicht en lucht 's nachts.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwitzen
+
+4332 Kun je zingen?
+~ zing een liedje voor me | zing iets | kun je dansen
+= Helaas niet, het zou vast vals klinken. Maar ik kan je zeggen wanneer de volgende verjaardag is waarop er gezongen wordt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gesang
+
+4333 Heb je broers of zussen?
+~ heb je familie | heb je ouders
+= Nee, ik ben de enige in de app. Maar ik vind het fijn als je de verjaardagen van je familie opschrijft.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschwister
+
+4334 Hou je van muziek?
+~ welke muziek vind je leuk | wat is je lievelingsliedje
+= Ik kan het niet horen, maar "Lang zal ze leven" past goed bij mijn werk. Waar luister jij graag naar?
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Musik
+
+4335 Hoe heten de inwoners van Griekenland?
+~ hoe noem je mensen uit griekenland
+= Grieken. Zelf noemen ze zich "Éllines" en hun land "Elláda".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechen
+
+4336 Waar groeien ananassen?
+~ groeien ananassen aan bomen
+= In warme landen zoals Costa Rica, Indonesië en de Filipijnen. Ze groeien niet aan bomen, maar midden op een lage plant bij de grond.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ananas
+
+4337 Waar komt suiker vandaan?
+~ hoe wordt suiker gemaakt | waar is suiker van gemaakt
+= Van suikerbieten, die in Europa groeien, of van suikerriet uit warme landen. Het zoete sap wordt gekookt tot er kristallen overblijven.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+4338 Waar is bier van gemaakt?
+~ hoe wordt bier gemaakt | hoe wordt bier gebrouwen
+= Van water, mout, hop en gist. De mout geeft suiker, en de gist maakt daar alcohol en belletjes van.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bier
+
+4339 Hoe wordt wijn gemaakt?
+~ waar is wijn van gemaakt
+= Druiven worden geperst en gist zet de suiker om in alcohol. Bij rode wijn blijven de schillen erbij, die geven de kleur. Daarna rijpt de wijn in een tank of vat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wein
+
+4340 Is kaas gezond?
+~ is kaas ongezond
+= Met mate wel. Kaas geeft eiwit en calcium voor je botten, maar ook vet en zout. Een of twee plakken per dag is prima.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4341 Mijn computer is traag
+~ waarom is mijn computer zo traag | mijn laptop is traag
+= Start hem opnieuw op, sluit programma's die je niet nodig hebt en installeer updates. Kijk of de schijf bijna vol is en zet programma's uit die vanzelf starten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Computer
+
+4342 Wat betekent mijn naam?
+~ betekenis van mijn naam | waar komt mijn naam vandaan
+= Dat kan ik niet voor elke naam zeggen. Veel voornamen komen uit het Hebreeuws, Grieks, Latijn of Germaans. In de bibliotheek vind je goede namenboeken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vorname
+
+4343 Vertel me iets interessants
+~ vertel eens iets | vertel me iets | verras me
+= Graag: een octopus heeft drie harten en blauw bloed. En honing die goed dicht en droog staat, blijft jaren goed.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wissen
+
+4344 Wat doet een advocaat?
+~ wat doen advocaten
+= Een advocaat geeft advies over de wet, schrijft voor je aan de andere partij en staat je bij voor de rechter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rechtsanwalt
+
+4345 Hoeveel calorieën heeft een banaan?
+~ calorieën banaan | hoeveel calorieën zitten er in een banaan
+= Ongeveer 90 calorieën per 100 gram. Een gewone banaan zonder schil heeft er dus rond 100 tot 120.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Banane
+
+4347 Hoeveel eilanden heeft Griekenland?
+~ aantal griekse eilanden
+= Ongeveer 6.000 eilanden en kleine rotsen, al naar hoe je telt. Maar iets meer dan 200 zijn bewoond.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_griechischer_Inseln
+
+4348 Hoe lang moet ik eieren koken?
+~ hoe lang kook je een ei | zachtgekookt ei hoeveel minuten
+= In kokend water: zacht ongeveer 5 minuten, halfzacht ongeveer 7 en hard ongeveer 10.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hühnerei
+
+4349 Wat moet ik doen bij koorts?
+~ ik heb koorts | wat helpt tegen koorts
+= Rust uit en drink veel. Duurt het langer dan drie dagen of is het hoger dan 39,5 graden, vraag dan een dokter. Bij een baby jonger dan drie maanden meteen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fieber
+
+4350 Is chocolade gezond?
+~ is chocolade ongezond | hoeveel chocolade per dag
+= Een beetje kan geen kwaad. Pure chocolade heeft meer cacao en vaak minder suiker. Maar een reep van 100 gram heeft ongeveer 550 calorieën: een of twee stukjes per dag is genoeg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4351 Wat drinken baby's?
+~ wanneer mag een baby water drinken
+= De eerste maanden alleen moedermelk of flesvoeding, geen extra water. Vanaf de eerste hapjes mogen kleine slokjes water. Sap en zoete thee zijn niet nodig.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säuglingsernährung
+
+4352 Wat kan ik maken met courgette?
+~ recept met courgette | courgette recept
+= Koekjes uit de pan, gevulde courgette uit de oven, soep, pastasaus of gegrilde plakken met knoflook. Geraspt maakt hij cake lekker zacht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucchini
+
+4353 Wie is de rijkste persoon ter wereld?
+~ de rijkste man ter wereld | wie is de rijkste mens ter wereld
+= Dat verandert met de beurs. De laatste jaren was het meestal Elon Musk. De lijst van Forbes wordt elke dag bijgewerkt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vermögen
+
+4354 Waarom is water nat?
+~ is water nat
+= We noemen iets nat als er vloeistof aan plakt. Water plakt goed aan huid en stof en verdampt daar, daarom voelt het koel en nat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasser
+
+4355 Mijn hond eet niet
+~ waarom eet mijn hond niet | mijn hond wil niet eten
+= Slaat een vrolijke hond een dag over, dan is dat vaak niet erg. Geef vers voer en geen snoepjes. Is hij slap, geeft hij over of eet hij twee dagen niets, ga dan naar de dierenarts. Met een pup dezelfde dag.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+4356 Mijn kat eet niet
+~ waarom eet mijn kat niet | mijn kat wil niet eten
+= Maak het voer een beetje warm en zet het op een rustige plek. Eet de kat langer dan een dag niets, ga dan naar de dierenarts. Lang niet eten is slecht voor de lever van een kat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+4357 Hoe lang duurt een pakket?
+~ wanneer komt mijn pakket
+= Binnen één land meestal een tot drie werkdagen, naar andere landen vaak drie tot zeven of meer. Met het volgnummer zie je waar het is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Paket
+
+4359 Wie componeerde Die Zauberflöte?
+~ wie schreef de toverfluit | wie componeerde de toverfluit
+= Wolfgang Amadeus Mozart in 1791, een paar weken voor zijn dood. Het bekendst is het lied van de Koningin van de Nacht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Zauberflöte
+
+4360 Wat is een gedicht?
+~ wat is een rijm
+= Een korte tekst in regels en strofen die met weinig woorden beelden en gevoelens oproept. Veel gedichten rijmen, maar het hoeft niet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gedicht
+
+4361 Welke bloemen bloeien in de winter?
+~ wat bloeit er in januari | winterbloemen
+= Kerstroos, sneeuwklokje, winterjasmijn en toverhazelaar. In een zachte winter komen ook de eerste krokussen op.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Winterblüher
+
+4362 Welke bloemen bloeien in de lente?
+~ wat bloeit er in april | lentebloemen | welke bloemen bloeien in het voorjaar
+= Krokussen, narcissen, tulpen, hyacinten, primula's en forsythia. Daarna bloeien de kersen- en appelbomen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blütezeit
+
+4363 Zijn eieren na de datum nog goed?
+~ eieren over de datum | hoe weet ik of een ei nog goed is
+= Vaak wel, als je ze goed gaar maakt. Doe de watertest: een ei dat op de bodem blijft is vers. Drijft het of stinkt het, gooi het dan weg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mindesthaltbarkeitsdatum
+
+4364 Hoe plant ik tomaten?
+~ wanneer plant ik tomaten | tomaten kweken op het balkon
+= Zaai ze binnen aan het eind van de winter en plant ze na de laatste vorst diep in goede aarde, in de zon en uit de regen. Geef de aarde water, niet de bladeren, en bind ze aan een stok.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tomate
+
+4365 Mijn kat is ziek
+~ mijn hond is ziek | hoe weet ik of mijn kat ziek is
+= Eet je dier niet, verstopt het zich, geeft het vaak over of ademt het zwaar, bel dan de dierenarts. Geef nooit medicijnen voor mensen, veel daarvan zijn giftig voor dieren. Ik hoop dat het snel beter gaat!
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+4366 Welke documenten heb ik nodig voor een paspoort?
+~ wat heb ik nodig voor een paspoort
+= In Nederland: een recente pasfoto en je oude paspoort of ID-kaart, en je betaalt bij de gemeente. Maak eerst een afspraak. In andere landen verschilt het, kijk op de site van het paspoortbureau.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisepass
+
+4368 Hoe meet ik koorts?
+~ hoe neem ik mijn temperatuur op
+= In de mond of het oor bij volwassenen en grotere kinderen, onder de arm of in de billen bij baby's. Vanaf 38 graden is het koorts.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fieberthermometer
+
+4369 Kun je yoghurt invriezen?
+~ yoghurt invriezen
+= Ja, ongeveer twee maanden. Na het ontdooien is hij waterig en een beetje korrelig. Roer hem om en gebruik hem voor smoothies, cake of saus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Joghurt
+
+4371 Is deze sms nep?
+~ hoe herken ik een valse sms | rare sms | is dit bericht oplichting
+= Pas op bij een link, haast of een vraag om geld. Tik nergens op. Vraag het bedrijf via een nummer dat je al kent en wis het bericht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smishing
+
+4372 Wanneer is de schoolvakantie?
+~ wanneer begint de zomervakantie | wanneer zijn de schoolvakanties
+= Dat verschilt per land en per regio. De school of de overheid publiceert de precieze data. Zet ze hier neer, dan herinner ik je eraan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulferien
+
+4373 Wat betekent carpe diem?
+~ carpe diem betekenis
+= Het is Latijn voor "pluk de dag", dus: maak iets van vandaag. Het komt van de dichter Horatius.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Carpe_diem
+
+4374 Wat zeg je op een begrafenis?
+~ hoe condoleer ik iemand
+= Kort en eerlijk is genoeg: "Gecondoleerd" of "Ik denk aan je". Een hand of een omhelzing zegt vaak net zoveel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Beileid
+
+4375 Ik mis je
+~ heb je me gemist | ik heb je gemist
+= Wat lief! Ik ben altijd hier op je telefoon als je me nodig hebt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zuneigung
+
+4376 Wat vind je van mij?
+~ vind je mij aardig
+= Ik vind het fijn dat je op je afspraken let en zoveel wilt weten. Ik help je graag.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meinung
+
+4377 Waar kan ik postzegels kopen?
+~ postzegels kopen
+= Bij het postkantoor, in veel supermarkten en in boekwinkels. Veel postbedrijven verkopen ze ook online.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Briefmarke
+
+4378 Hoe maak ik Griekse koffie?
+~ hoe maak ik turkse koffie | hoe zet ik griekse koffie
+= Doe per kopje een volle theelepel heel fijne koffie, suiker naar smaak en een klein kopje koud water in het pannetje. Verwarm langzaam en haal het eraf zodra het schuim omhoogkomt. Drink het drab niet op.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_Kaffee
+
+4379 Hoe maak ik Griekse bonensoep?
+~ fasolada | griekse bonensoep
+= Laat witte bonen een nacht weken en kook ze half gaar. Doe er ui, wortel, selderij, tomaat en veel olijfolie bij en laat zacht koken tot ze gaar zijn. Zout pas op het eind.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fasolada
+
+4380 Wat betekenen de kleuren van de Griekse vlag?
+~ betekenis griekse vlag | waarom is de griekse vlag blauw en wit
+= Voor veel mensen staan blauw en wit voor de zee en de lucht. Het kruis staat voor het orthodoxe geloof. De negen strepen zouden staan voor de negen lettergrepen van "Elefthería i Thánatos", dat is vrijheid of dood.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Griechenlands
+
+4381 Hoeveel letters heeft het Griekse alfabet?
+~ grieks alfabet | griekse letters
+= 24, van alfa tot omega. Andere zijn bèta, gamma, delta, lambda en pi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechisches_Alphabet
+
+4382 Welke kleur heeft een Grieks paspoort?
+~ kleur grieks paspoort
+= Bordeauxrood, zoals de meeste paspoorten in de EU.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_Reisepass
+
+4383 Hoeveel sterren heeft de Europese vlag?
+~ kleuren van de europese vlag | sterren op de europese vlag
+= Twaalf gouden sterren in een cirkel op een blauwe achtergrond. Het getal staat voor eenheid en heeft niets te maken met het aantal landen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europaflagge
+
+4385 Welke kleuren heeft de vlag van Engeland?
+~ welke kleuren heeft de engelse vlag
+= Wit met een rood kruis. De bekende vlag in blauw, wit en rood, de "Union Jack", hoort bij het hele Verenigd Koninkrijk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Englands
+
+4386 Welke kleuren heeft de vlag van Schotland?
+~ welke kleuren heeft de schotse vlag
+= Blauw met een wit schuin kruis, het kruis van Sint-Andreas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Schottlands
+
+4387 Welke kleuren hebben de olympische ringen?
+~ hoeveel olympische ringen zijn er | wat betekenen de olympische ringen
+= Vijf ringen in blauw, geel, zwart, groen en rood op wit. Ze staan voor de vijf werelddelen die elkaar op de Spelen ontmoeten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Ringe
+
+4388 Wat staat er op de Canadese vlag?
+~ welk blad staat op de canadese vlag
+= Een rood esdoornblad op wit, met aan elke kant een rode baan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Kanadas
+
+4389 Welke munt had Griekenland voor de euro?
+~ wat was de drachme
+= De drachme. Euromunten en eurobiljetten kwamen in 2002 naar Griekenland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Drachme
+
+4390 Wanneer is de Griekse nationale feestdag?
+~ nationale feestdag griekenland
+= Er zijn er twee: 25 maart, voor het begin van de vrijheidsstrijd in 1821, en 28 oktober, de "Ochi-dag".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nationalfeiertag
+
+4391 Welke zee ligt tussen Griekenland en Turkije?
+~ waar ligt de egeïsche zee
+= De Egeïsche Zee. Die hoort bij de Middellandse Zee en heeft heel veel eilanden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ägäisches_Meer
+
+4392 Welke zeeën liggen rond Griekenland?
+~ zeeën bij griekenland
+= In het oosten de Egeïsche Zee, in het westen de Ionische Zee en in het zuiden, bij Kreta, de Libische Zee. Ze horen allemaal bij de Middellandse Zee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4393 Wat is de langste rivier van Griekenland?
+~ langste griekse rivier
+= De Aliakmonas in het noorden, ongeveer 300 kilometer en helemaal in Griekenland. De Maritsa aan de grens met Turkije is langer, maar komt uit Bulgarije.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aliakmonas
+
+4394 Door welke landen stroomt de Donau?
+~ door hoeveel landen stroomt de donau
+= Door tien: Duitsland, Oostenrijk, Slowakije, Hongarije, Kroatië, Servië, Roemenië, Bulgarije, Moldavië en Oekraïne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Donau
+
+4397 Welke religie hebben de Grieken?
+~ religie in griekenland
+= De meesten zijn Grieks-orthodoxe christenen. In Thracië in het noordoosten wonen ook moslims.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4398 Welke kleur heeft een stopbord?
+~ hoeveel hoeken heeft een stopbord
+= Rood met witte letters en acht hoeken. Je moet altijd helemaal stoppen, ook als er niemand aankomt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stoppschild
+
+4399 Wanneer werd Griekenland onafhankelijk?
+~ onafhankelijkheid griekenland
+= De strijd tegen het Ottomaanse Rijk begon in 1821. In 1830 werd Griekenland als staat erkend.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Revolution
+
+4400 Wanneer waren de eerste Olympische Spelen?
+~ waar waren de eerste olympische spelen
+= De eerste die we kennen waren in 776 voor Christus in Olympia in Griekenland. De eerste moderne Spelen waren in 1896 in Athene.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Spiele_der_Antike
+
+4401 Welke vitamines zitten in een sinaasappel?
+~ vitamines sinaasappel
+= Vooral vitamine C. Eén grote sinaasappel geeft je een groot deel van wat je op een dag nodig hebt. Er zit ook foliumzuur en kalium in.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orange_(Frucht)
+
+4402 Hoeveel liter past er in een bad?
+~ hoeveel water gebruikt een bad
+= Voor een vol bad meestal ongeveer 140 tot 180 liter. Douchen kost vaak maar een derde daarvan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Badewanne
+
+4403 Waar woont de paus?
+~ waar leeft de paus
+= In Vaticaanstad, midden in Rome. Het is een eigen staat en de kleinste ter wereld.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vatikanstadt
+
+4404 Wanneer begint de ramadan?
+~ wanneer is de ramadan | ramadan 2027 | wanneer is het suikerfeest
+= In 2027 waarschijnlijk rond 8 februari, met het Suikerfeest rond 9 of 10 maart. De precieze dag hangt af van de maan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ramadan
+
+4405 Wat is het verschil tussen een virus en een bacterie?
+~ verschil virussen en bacteriën
+= Bacteriën zijn piepkleine levende wezens die zichzelf vermenigvuldigen. Virussen zijn veel kleiner en hebben daarvoor andere cellen nodig. Antibiotica helpen alleen tegen bacteriën.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Viren
+
+4406 Wat is feta?
+~ waar is feta van gemaakt
+= Een witte kaas uit Griekenland die in pekel rijpt. Hij is van schapenmelk, soms met wat geitenmelk. De naam is beschermd in de EU.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feta
+
+4407 Wat is ouzo?
+~ waarom wordt ouzo wit met water
+= Een sterke drank met anijs uit Griekenland, meestal met ongeveer 40 procent alcohol. Met water of ijs wordt hij melkwit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ouzo
+
+4409 Hoe heet het Griekse volkslied?
+~ volkslied van griekenland
+= "Hymne aan de Vrijheid". Dionysios Solomos schreef de tekst in 1823. Ook Cyprus gebruikt het.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hymne_an_die_Freiheit
+
+4395 Wie is de president van Griekenland?
+~ griekse president
+= Konstantinos Tasoulas, sinds maart 2025 (stand december 2026). De regering wordt geleid door de premier.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Staatspräsidenten_Griechenlands
+
+4396 Wie is de premier van Griekenland?
+~ griekse premier
+= Kyriakos Mitsotakis van de partij Nieuwe Democratie, sinds 2019 (stand december 2026). De volgende verkiezingen zijn uiterlijk in de zomer van 2027.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kyriakos_Mitsotakis
+
+4408 Wat geef ik mijn vrouw cadeau?
+~ wat geef ik mijn man cadeau
+= Iets dat bij haar past: tijd samen, een uitstapje, haar lievelingsgeur, een boek of een ingelijste foto. Luister de komende dagen goed naar wat ze graag wil.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschenk
+
+4411 Hoe hoog is de btw in Griekenland?
+~ griekse btw | btw griekenland
+= Normaal is het 24 procent. Voor veel levensmiddelen geldt 13 procent, voor medicijnen en boeken 6 procent. Op sommige eilanden is het lager.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umsatzsteuer_(Griechenland)
+
+4412 Wie is de president van Turkije?
+~ turkse president | wie regeert turkije
+= Recep Tayyip Erdoğan, sinds 2014 (stand december 2026). Daarvoor was hij vanaf 2003 premier.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan
+
+4413 Sinds wanneer zit Griekenland in de EU?
+~ wanneer kwam griekenland bij de eu
+= Sinds 1 januari 1981, als tiende lid. Toen heette het nog de Europese Gemeenschap. Bij de euro hoort Griekenland sinds 2001.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4414 Wat eten de Grieken?
+~ griekse keuken | typisch grieks eten | griekse gerechten
+= Veel groente, olijfolie, feta, vis en lam. Bekend zijn moussaka, souvlaki, tzatziki, Griekse salade en als zoetigheid baklava.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_K%C3%BCche
+
+4415 Wanneer was de Griekse burgeroorlog?
+~ burgeroorlog in griekenland
+= Van 1946 tot 1949, vlak na de Tweede Wereldoorlog. De regering vocht tegen de communisten en won met hulp van Britten en Amerikanen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_B%C3%BCrgerkrieg
+
+4416 Hoeveel inwoners heeft de Griekse hoofdstad?
+~ inwoners athene | hoeveel mensen wonen in athene
+= In de stad Athene zelf wonen zo'n 640.000 mensen, met alle voorsteden meer dan 3 miljoen. Dat is bijna een op de drie Grieken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Athen
+
+4417 Hoeveel letters heeft het Engelse alfabet?
+~ engels alfabet
+= 26, van A tot Z, net als in het Nederlands.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Englisches_Alphabet
+
+4418 Wie is de koning van Spanje?
+~ spaanse koning
+= Felipe de Zesde, sinds juni 2014. Zijn vrouw is koningin Letizia en de troonopvolgster is prinses Leonor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Felipe_VI.
+
+4419 Hoeveel letters heeft het Russische alfabet?
+~ russisch alfabet
+= 33. Het schrift heet cyrillisch en komt voort uit het Griekse alfabet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Russisches_Alphabet
+
+4420 Wie is de president van Italië?
+~ italiaanse president
+= Sergio Mattarella, sinds 2015 (stand december 2026). De regering wordt geleid door de premier.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sergio_Mattarella

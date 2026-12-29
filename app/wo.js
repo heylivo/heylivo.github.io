@@ -115,24 +115,83 @@
     return isos.map(function (i) { var o = livoLand.byIso(i); return o ? (L() === "de" ? livoLand.nom(o) : o.dat) : D ? D.of(i) : ""; }).filter(Boolean);
   }
   function count(n, l) { var m = n >= 1e6, v = m ? Math.round(n / 1e5) / 10 : Math.round(n / 1000) * 1000; if (m && v >= 10) v = Math.round(v); return v.toLocaleString({ de: "de-DE", en: "en-GB", el: "el-GR", es: "es-ES", fr: "fr-FR", it: "it-IT", nl: "nl-NL", pl: "pl-PL", pt: "pt-PT", tr: "tr-TR" }[l]) + (m ? " " + { de: "Millionen", en: "million", el: "εκατομμύρια", es: "millones", fr: "millions", it: "milioni", nl: "miljoen", pl: "mln", pt: "milhões", tr: "milyon" }[l] : ""); }
+  // "die griechische Flagge" = "die Flagge von Griechenland": Eigenschaftswörter in der Reihenfolge von ADJ_ISO (seit 30.12.2026; mit Leerzeichen statt -)
+  var ADJ_ISO = "DE AT CH IT FR ES PT GR NL BE LU GB IE DK SE NO FI IS PL CZ SK HU SI HR BA RS ME MK AL BG RO MD UA RU EE LV LT TR CY MT US CA MX BR AR CL CO PE UY CU JM JP CN KR IN ID TH VN AU NZ EG MA TN DZ ZA KE NG GH SN SA IL IQ IR PK".split(" ");
+  var ADJ = {
+    de: ["deutsch osterreichisch schweizer|schweizerisch italienisch franzosisch spanisch portugiesisch griechisch|greichisch|grichisch niederlandisch|hollandisch belgisch luxemburgisch britisch irisch danisch schwedisch norwegisch finnisch islandisch polnisch tschechisch slowakisch ungarisch slowenisch kroatisch bosnisch serbisch montenegrinisch nordmazedonisch|mazedonisch albanisch bulgarisch rumanisch moldauisch|moldawisch ukrainisch russisch estnisch lettisch litauisch turkisch zypriotisch|zyprisch maltesisch amerikanisch|us kanadisch mexikanisch brasilianisch argentinisch chilenisch kolumbianisch peruanisch uruguayisch kubanisch jamaikanisch japanisch chinesisch sudkoreanisch|koreanisch indisch indonesisch thailandisch vietnamesisch australisch neuseelandisch agyptisch marokkanisch tunesisch algerisch sudafrikanisch kenianisch nigerianisch ghanaisch senegalesisch saudisch israelisch irakisch iranisch pakistanisch", "(?:e|er|en|es|em)?"],
+    en: ["german austrian swiss italian french spanish portuguese greek dutch belgian luxembourgish british|uk irish danish swedish norwegian finnish icelandic polish czech slovak hungarian slovenian croatian bosnian serbian montenegrin macedonian albanian bulgarian romanian moldovan ukrainian russian estonian latvian lithuanian turkish cypriot maltese american|us|usa canadian mexican brazilian argentinian|argentine chilean colombian peruvian uruguayan cuban jamaican japanese chinese korean indian indonesian thai vietnamese australian - egyptian moroccan tunisian algerian - kenyan nigerian ghanaian senegalese saudi israeli iraqi iranian pakistani", ""],
+    el: ["γερμανικ αυστριακ ελβετικ ιταλικ γαλλικ ισπανικ πορτογαλικ ελληνικ ολλανδικ βελγικ λουξεμβουργιαν βρετανικ ιρλανδικ|ιρλανδεζικ δανικ|δανεζικ σουηδικ νορβηγικ φινλανδικ ισλανδικ πολωνικ|πολωνεζικ τσεχικ|τσεχικη σλοβακικ ουγγρικ|ουγγαρεζικ σλοβενικ κροατικ βοσνιακ σερβικ μαυροβουνιακ - αλβανικ βουλγαρικ ρουμανικ μολδαβικ ουκρανικ ρωσικ εσθονικ λετονικ λιθουανικ τουρκικ κυπριακ μαλτεζικ αμερικανικ καναδικ|καναδεζικ μεξικανικ|μεξικανικη βραζιλιανικ αργεντινικ|αργεντινικη χιλιαν κολομβιαν περουβιαν ουρουγουαν κουβανικ|κουβανεζικ τζαμαικαν ιαπωνικ|γιαπωνεζικ κινεζικ|κινεζικη κορεατικ ινδικ ινδονησιακ ταιλανδεζικ|ταυλανδεζικ βιετναμεζικ|βιετναμικ αυστραλιαν νεοζηλανδικ|νεοζηλανδεζικ αιγυπτιακ μαροκιν|μαροκινικ τυνησιακ αλγεριν|αλγερινικ νοτιοαφρικανικ κενυατικ νιγηριαν γκανεζικ σενεγαλεζικ σαουδαραβικ ισραηλιν ιρακιν ιρανικ πακιστανικ", "(?:οσ|η|ησ|ο|ου|εσ|α|ων|οι|ουσ|ην|ον)?"],
+    es: ["aleman austriac suiz italian frances|francesa espanol portugues|portuguesa grieg holandes|neerlandes|holandesa|neerlandesa belg luxemburgues britanic irlandes|irlandesa danes|danesa suec norueg finlandes|finlandesa islandes|islandesa polac chec eslovac hungar eslovena|eslovenia|esloven croat bosni serbi montenegrin macedoni albanes|albanesa bulgar ruman moldav ucranian rus estoni leton lituan turc chipriota maltes|maltesa estadounidense|american canadiense mexican brasilen|brasiler argentin chilen colombian peruan uruguay cuban jamaican japones|japonesa chin corean|surcorean indi indonesi tailandes|tailandesa vietnamita australian neozelandes|neozelandesa egipci marroqui tunecin argelin sudafrican keniana|kenian nigerian ghanes|ghanesa senegales|senegalesa saudi israeli iraqui irani paquistani", "(?:o|a|os|as)?"],
+    fr: ["allemand autrichien suisse italien francais espagnol portugais grec|grecque neerlandais|hollandais belge luxembourgeois britannique irlandais danois suedois norvegien finlandais islandais polonais tcheque slovaque hongrois slovene croate bosnien|bosniaque serbe montenegrin macedonien albanais bulgare roumain moldave ukrainien russe estonien letton lituanien turc|turque chypriote maltais americain canadien mexicain bresilien argentin chilien colombien peruvien uruguayen cubain jamaicain|jamaiquain japonais chinois coreen indien indonesien thailandais vietnamien australien neo-zelandais|neozelandais egyptien marocain tunisien algerien sud-africain kenyan nigerian ghaneen senegalais saoudien israelien irakien iranien pakistanais", "(?:e|s|es|ne|nes|que)?"],
+    it: ["tedesc austriac svizzer italian frances spagnol portoghes grec olandes belg lussemburghes britannic irlandes danes svedes norveges finlandes islandes polacc cec slovacc ungheres sloven croat bosniac serb montenegrin macedon albanes bulgar rumen moldav ucrain russ eston letton|lettone lituan turc cipriot maltes american|statunitens canades messican brasilian argentin cilen colombian peruvian uruguaian|uruguagi cuban giamaican giappones cines corean|sudcorean indian indonesian thailandes vietnamit australian neozelandes egizian marocchin tunisin algerin sudafrican kenian|keniot nigerian ghanes senegales saudit israelian irachen iranian pakistan|pachistan", "(?:o|a|i|e|he|hi)?"],
+    nl: ["duits oostenrijks zwitsers italiaans frans spaans portugees|portugese grieks nederlands|hollands belgisch luxemburgs brits iers deens zweeds noors fins ijslands pools tsjechisch slowaaks|slovaaks hongaars sloveens kroatisch bosnisch servisch montenegrijns macedonisch albanees|albanese bulgaars roemeens moldavisch oekraiens russisch estisch|estlands lets litouws turks cypriotisch maltees|maltese amerikaans canadees|canadese mexicaans braziliaans argentijns chileens colombiaans peruaans|peruviaans uruguayaans cubaans jamaicaans japans chinees|chinese koreaans|zuid-koreaans indiaas|indiase indonesisch thais|thaise vietnamees|vietnamese australisch nieuw-zeelands egyptisch marokkaans tunesisch algerijns zuid-afrikaans keniaans nigeriaans ghanees|ghanese senegalees|senegalese saoedisch israelisch iraaks iraans pakistaans", "e?"],
+    pl: ["niemieck austriack szwajcarsk wlosk francusk hiszpansk portugalsk greck holendersk|niderlandzk belgijsk luksembursk brytyjsk irlandzk dunsk szwedzk norwesk finsk islandzk polsk czesk slowack wegiersk slowensk chorwack bosniack serbsk czarnogorsk macedonsk albansk bulgarsk rumunsk moldawsk ukrainsk rosyjsk estonsk lotewsk litewsk tureck cypryjsk maltansk amerykansk kanadyjsk meksykansk brazylijsk argentynsk chilijsk kolumbijsk peruwiansk urugwajsk kubansk jamajsk japonsk chinsk koreansk indyjsk indonezyjsk tajsk|tajlandzk wietnamsk australijsk nowozelandzk egipsk marokansk tunezyjsk algiersk poludniowoafrykansk kenijsk nigeryjsk ghansk senegalsk saudyjsk izraelsk irack iransk pakistansk", "(?:i|a|ie|iej|iego|im|ich|imi|e)?"],
+    pt: ["alem|alemao|alema|alemaes austriac suic italian frances|francesa espanhol portugues|portuguesa greg holandes|neerlandes|holandesa|neerlandesa belg luxemburgues|luxemburguesa britanic irlandes|irlandesa dinamarques|dinamarquesa suec norueg|norueguesa|noruegues finlandes|finlandesa islandes|islandesa polac|polonesa chec eslovac hungar esloven croat bosni servi montenegrin macedoni albanes|albanesa bulgar romen moldav ucranian russ estoni|estonian leta|letao|leton lituan turc cipriot maltes|maltesa american|norte-american canadian mexican brasileir argentin chilen colombian peruan uruguai cuban jamaican japones|japonesa chines|chinesa corean|sul-corean indian indonesi tailandes|tailandesa vietnamita australian neozelandes|neozelandesa egipci marroquin tunisin argelin sul-african kenian|queniana|quenian nigerian ganes|ganesa senegales|senegalesa saudita israelit|israelense|israelita iraquian iranian paquistan|paquistanes|paquistanesa", "(?:o|a|os|as)?"],
+    tr: ["alman avusturya isvicre italyan fransiz ispanyol portekiz yunan hollanda belcika luksemburg ingiliz|britanya irlanda danimarka isvec norvec fin|finlandiya izlanda polonya|leh cek slovak macar sloven hirvat bosna|bosnak sirp karadag makedon|makedonya arnavut bulgar rumen|romen moldova ukrayna rus eston leton|letonya litvanya|litvan turk kibris malta amerikan|abd|amerika kanada meksika brezilya arjantin sili kolombiya peru uruguay kuba jamaika japon cin kore|guney-kore hint|hindistan endonezya tayland vietnam avustralya - misir fas tunus cezayir - kenya nijerya gana senegal suudi israil irak iran pakistan", ""]
+  };
+  // "Was bedeuten die Farben …?" ist eine andere Frage
+  var MEAN = { de: /bedeut|warum|wieso|wofur/, en: /mean|why|stand for|symboli/, el: /σημαιν|γιατι|συμβολ/, es: /signific|por que|simboli/, fr: /signifi|pourquoi|veulent dire|symboli/, it: /signific|perche|simbol/, nl: /beteken|waarom|staan voor|staat voor/, pl: /oznacz|dlaczego|symboli/, pt: /signific|por que|porque|simboli/, tr: /anlam|neden|niye|simge/ };
+  var BRIT = /(^| )(?:engl|ingl|αγγλ|angl|angiel|scot|schott|σκωτ|escoc|ecoss|scoz|schot|szkoc|iskoc|wales|wals|welsh|ουαλ|gales|galles|walij|galler)/;
+  var COLOR = /farbe|farbig|colou?r|χρωμ|couleur|kleur|kolor|(^| )cor(es)?( |$)|renk|sieht|aussieh|look|μοιαζ|φαινετ|como es |ressembl|a quoi|com e|come e|eruit|wyglad|nasil/;
+  // Text mit dem Land statt des Eigenschaftsworts, sonst ""
+  function adjective(text) {
+    var l = L(), X = ADJ[l], s = " " + norm(text) + " ", hit = "", i, m, o;
+    if (!X) return "";
+    X[2] = X[2] || X[0].split(" ").map(function (x) { return x === "-" ? null : new RegExp(" (?:" + x.replace(/-/g, "[ -]?") + ")" + X[1] + "(?= )"); });
+    for (i = 0; i < X[2].length; i++) if (X[2][i] && (m = X[2][i].exec(s))) { if (hit) return ""; o = root.livoLand.byIso(ADJ_ISO[i]); if (!o) return ""; hit = s.replace(m[0], " " + (o.n || o.dat)).trim(); }
+    return hit;
+  }
+  // Passt eine fertige Antwort zum Land der Frage? "Wie viele Buchstaben hat das griechische Alphabet?" darf nicht das deutsche nennen (30.12.2026)
+  var HOME = { de: "DE", en: "GB US", el: "GR", es: "ES", fr: "FR", it: "IT", nl: "NL", pl: "PL", pt: "PT", tr: "TR" };
+  var HOW = /^(?:wie (?:mach|koch|back|bereit|geht)|how (?:do|to|can)|πωσ|como (?:se )?(?:hac|faz|prepar)|comment (?:fai|prepar)|come (?:si )?(?:fa|prepar)|hoe (?:maak|kook|bak)|jak (?:zrob|robi|upiec|ugotow))|nasil/;
+  function other(text, forms, answer) { // true = die Antwort gehört zu einem anderen Land
+    var l = L(), s = " " + norm(text) + " ", all, i, o, n;
+    if (!ADJ[l] || !root.livoLand || !livoLand.byIso || HOW.test(s.trim())) return false;
+    adjective(text);
+    for (i = 0; i < ADJ_ISO.length; i++) if (ADJ[l][2][i] && HOME[l].indexOf(ADJ_ISO[i]) < 0 && ADJ[l][2][i].test(s)) {
+      all = " " + norm(forms.join(" ") + " " + answer) + " "; o = livoLand.byIso(ADJ_ISO[i]); n = o ? norm(o.n || o.dat).slice(0, 5) : "";
+      if (!ADJ[l][2][i].test(all) && !(n && all.indexOf(" " + n) >= 0)) return true;
+    }
+    return false;
+  }
+  // "Welche Flagge ist rot und weiß?": Wortanfänge der Farben in der Reihenfolge krwbeyogh
+  var HUE = { de: "schwarz rot weiss blau grun gelb orange gold hellblau", en: "black red white blue green yellow orange gold -", el: "μαυρ κοκκιν λευκ|ασπρ μπλε|γαλαν πρασιν κιτριν πορτοκαλι χρυσ γαλαζ", es: "negr roj blanc azul verde amarill naranj dorad celest", fr: "noir roug blanc bleu vert jaun orang or$ -", it: "ner ross bianc blu verde giall arancion oro$ azzurr", nl: "zwart rood|rode wit blauw groen gel|geel oranj goud|goud lichtblauw", pl: "czarn czerwon bial niebiesk zielon zolt pomaranczow zlot blekitn", pt: "pret vermelh branc azul verde amarel laranj dourad -", tr: "siyah kirmizi beyaz mavi yesil sari turuncu altin -" };
+  var HUES = { de: "Zum Beispiel {x}.", en: "For example {x}.", el: "Για παράδειγμα {x}.", es: "Por ejemplo: {x}.", fr: "Par exemple : {x}.", it: "Per esempio: {x}.", nl: "Bijvoorbeeld {x}.", pl: "Na przykład: {x}.", pt: "Por exemplo: {x}.", tr: "Örneğin: {x}." };
+  function colours(s) {
+    var l = L(), F, want = "", hit;
+    if (l === "el") s = s.replace(/γαλανολευκ\S*/, "γαλανη λευκη");
+    if (!HUE[l] || MEAN[l].test(s) || s.split(" ").length > 11) return null;
+    HUE[l].split(" ").forEach(function (x, i) { if (x !== "-" && new RegExp("(^| )(?:" + x.split("|").map(function (y) { return y.slice(-1) === "$" ? y.slice(0, -1) + "(?= |$)" : y; }).join("|") + ")").test(s)) want += "krwbeyogh"[i]; });
+    if (want.length < 2) return null;
+    F = table(FLAG); want = want.replace("g", "y").split("").sort().join("");
+    hit = Object.keys(F).filter(function (i) { return F[i].join("").replace("g", "y").split("").sort().join("") === want; });
+    hit = lands(hit.slice(0, 6)); if (l === "de") hit = hit.map(function (x) { return x; });
+    return hit.length ? HUES[l].replace("{x}", join(hit, C[l].and)) : null;
+  }
   function world(text, s) {
     var l = L(), X = C[l], N = root.livoLand, f, a, b, w = function (k) { return new RegExp("(^| )(?:" + X[k] + ")(?= |$)").test(s); };
     if (!X || !N.inText || s.split(" ").length > 14) return null;
-    var near = w("near"), flag = w("flag"), pop = w("pop"), big = w("big"), cap = w("cap") && X.capQ.test(s);
+    var P, near = w("near"), flag = w("flag"), pop = w("pop"), big = w("big"), cap = w("cap") && X.capQ.test(s);
     if (!near && !flag && !pop && !big && !cap) return null;
-    f = N.inText(text); if (!f || !f.list.length) return null;
+    if (flag && !(N.inText(text) || { list: [] }).list.length && !adjective(text) && (a = colours(s))) return a;
+    if (flag && (MEAN[l].test(s) || !(COLOR.test(s) || s.split(" ").length < 5))) return null; // "Wie viele Sterne hat die Flagge der USA?" fragt nicht nach Farben
+    f = N.inText(text); var adj = false; if ((!f || !f.list.length) && (b = adjective(text))) { f = N.inText(b); adj = true; }
+    if (cap && f && !f.list.length && (b = new RegExp("^(.* )(" + X.cap + ")( .*)$").exec(s)) && (P = N.inText(b[3])) && P.list.length) f = { list: P.list, rest: b[1] + b[2] + " " + P.rest }; // "Ist Istanbul die Hauptstadt der Türkei?" (auch eine Region)
+    if (!f || !f.list.length) return null;
+    if (flag && BRIT.test(s)) return null; // eigene Flaggen: stehen im Katalog
     a = f.list[0]; b = f.list[1];
     var over = f.rest.split(" ").filter(function (x) { return x.length > 3; }).length;
     if (near && !b && over < 5) {
-      var P = table(NEAR)[a.iso]; if (!P) return null;
+      P = table(NEAR)[a.iso]; if (!P) return null;
       return P.length ? up(l === "de" ? "An " + (a.art ? a.dat.replace(/^der /, "die ").replace(/^dem /, a.neutral ? "das " : "den ").replace(/^den /, "die ") : a.n) + (P.length > 1 ? " grenzen " : " grenzt ") + join(lands(P), X.and) + "." : a.dat + ": " + join(lands(P), X.and) + ".") : up(X.none.replace("{x}", l === "de" ? N.nom(a) : a.dat));
     }
     if (near && b && over < 4) { P = table(NEAR); if (!P[a.iso] && !P[b.iso]) return null; var ok = (P[a.iso] || []).indexOf(b.iso) >= 0 || (P[b.iso] || []).indexOf(a.iso) >= 0;
       return (ok ? X.yes : X.no) + (P[a.iso] && P[a.iso].length ? ". " + world2(a, P[a.iso], X) : "."); }
-    if (flag && !b && over < 4) { var F = table(FLAG)[a.iso]; if (!F) return null; var col = X.col.split(" ").map(function (x) { return x.replace("~", " "); }), names = join(F.map(function (k) { return col["krgwbeyoh".indexOf(k)]; }), X.and); return l === "de" ? "Die Flagge " + N.of(a) + " ist " + names + "." : up(a.dat) + ": " + names + "."; }
+    if (flag && !b && over < 6) { var F = table(FLAG)[a.iso]; if (!F) return null; var col = X.col.split(" ").map(function (x) { return x.replace("~", " "); }), names = join(F.map(function (k) { return col["krgwbeyoh".indexOf(k)]; }), X.and); return l === "de" ? "Die Flagge " + N.of(a) + " ist " + names + "." : up(a.dat) + ": " + names + "."; }
     if (cap && !b && over < 4) {
       var c = norm(a.cap), other = f.rest.replace(new RegExp("(^| )(?:" + X.cap + ")(?= |$)"), " ");
       if ((" " + norm(text) + " ").indexOf(" " + c.slice(0, Math.max(4, c.length - 2))) >= 0) return X.yes + ", " + (l === "de" ? "d" + N.capital(a).slice(1) : N.capital(a).charAt(0) === "T" && l === "en" ? "t" + N.capital(a).slice(1) : N.capital(a));
+      if (adj) return null;
       if (!other.split(" ").some(function (x) { return x.length > 2 && new RegExp("(^|[\\s])" + x.slice(0, 2), "i").test(norm(text)) && !/^(?:ist|die|von|der|the|est|que|czy|και|την|τησ|είναι|ειναι|van|una|del|dell|della|des|det|het)$/.test(x); })) return null;
       return X.no + ", " + (l === "de" ? "d" + N.capital(a).slice(1) : l === "en" ? "t" + N.capital(a).slice(1) : N.capital(a));
     }
@@ -176,7 +235,8 @@
       return { text: t.replace("{y}", ok === null ? "" : (ok ? C[l].yes : C[l].no) + (l === "el" ? ". " : ", ")).replace("{a}", up(p.n)).replace("{b}", up(q.n)) };
     }).catch(function () { return null; }) };
   }
-  root.livoWoTest = { near: table(NEAR), flag: table(FLAG) };
+  root.livoWoAdj = adjective; root.livoWoOther = other;
+  root.livoWoTest = { near: table(NEAR), flag: table(FLAG), adj: ADJ, iso: ADJ_ISO };
   root.livoWo = function (text, after) {
     var l = L(), X = T[l], N = root.livoLand, s = clean(norm(text)), i, m, r;
     if (!X || !N || !N.named || !N.all() || !s || s.length > 90) return null;

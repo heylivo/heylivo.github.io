@@ -107,7 +107,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rhein
 
 1320 ¿Cuánto mide la torre Eiffel?
-~ altura de la torre Eiffel | dónde está la torre Eiffel | metros de la torre Eiffel
+~ altura de la torre Eiffel | metros de la torre Eiffel
 = 330 metros con la antena. Está en París.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
@@ -1319,7 +1319,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Orchester
 
 1535 ¿Cuántas teclas tiene un piano?
-~ teclas del piano | cuántas cuerdas tiene una guitarra | cuerdas de un violín
+~ teclas del piano | cuerdas de un violín
 = 88: 52 blancas y 36 negras. Una guitarra suele tener seis cuerdas y un violín, cuatro.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Klavier
@@ -1931,7 +1931,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rippe
 
 1858 ¿Cuántas veces late el corazón al día?
-~ latidos al día | dónde está el corazón | cuánto pesa el corazón
+~ latidos al día | cuánto pesa el corazón
 = Unas 100.000 veces, con unos 70 latidos por minuto. Está casi en el centro del pecho, un poco a la izquierda, y pesa unos 300 gramos.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Herz
@@ -1985,7 +1985,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Zebra
 
 1867 ¿Cuánto come un elefante?
-~ comida de un elefante | cuánto pesa un elefante | orejas del elefante
+~ comida de un elefante | orejas del elefante
 = Unos 150 kilos de plantas al día, y a menudo bebe más de 100 litros de agua. Un macho grande pesa hasta seis toneladas. Los africanos tienen las orejas más grandes que los asiáticos.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
@@ -5708,3 +5708,891 @@
 = Casi siempre escondidos en ramas, arbustos, setos o huecos de árboles. Los patos duermen a menudo sobre el agua. La mayoría solo usa el nido para criar.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vögel
+
+4262 ¿Dónde crecen los plátanos?
+~ de dónde vienen los plátanos | los plátanos crecen en árboles
+= En países cálidos y húmedos como la India y Ecuador, y también en las Islas Canarias. Crecen en plantas altas, no en árboles.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bananen
+
+4263 ¿Dónde crece el café?
+~ dónde se cultiva el café
+= En países cálidos cerca del ecuador, sobre todo en Brasil y Vietnam. Los granos son las semillas de unos frutos rojos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffee
+
+4264 ¿Dónde crece el té?
+~ dónde se cultiva el té
+= Sobre todo en China, la India, Kenia y Sri Lanka. El té verde y el té negro vienen de la misma planta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tee
+
+4265 ¿Dónde crecen los olivos?
+~ de dónde vienen las aceitunas | dónde crecen las aceitunas
+= Sobre todo alrededor del Mediterráneo: en España, Italia, Grecia, Turquía y Túnez. Un olivo puede vivir muchos cientos de años.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olivenbaum
+
+4266 ¿Dónde crecen las naranjas?
+~ de dónde vienen las naranjas
+= En árboles de países cálidos como España, Italia, Grecia y Brasil. En Europa maduran sobre todo en invierno.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orange_(Frucht)
+
+4267 ¿Las patatas crecen bajo tierra?
+~ dónde crecen las patatas | cómo crecen las patatas
+= Sí. Las patatas son tubérculos que crecen bajo tierra. Una planta suele dar unas diez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
+
+4268 ¿El arroz crece en el agua?
+~ dónde crece el arroz | por qué crece el arroz en el agua
+= Casi siempre sí, en campos inundados. El agua frena las malas hierbas. La mayor parte del arroz viene de la India y China.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reis
+
+4269 ¿Las fresas crecen en árboles?
+~ dónde crecen las fresas
+= No. Las fresas crecen en plantas bajas, cerca del suelo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdbeeren
+
+4271 ¿Los cacahuetes son frutos secos?
+~ el cacahuete es una nuez | qué es un cacahuete
+= En botánica, no. Los cacahuetes son legumbres, como las judías y los guisantes. Maduran bajo tierra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdnuss
+
+4272 ¿De qué está hecho el pan?
+~ qué lleva el pan | ingredientes del pan
+= De harina, agua y sal. La levadura o la masa madre hace que la masa suba.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brot
+
+4273 ¿De qué está hecho el queso?
+~ cómo se hace el queso | de dónde viene el queso
+= De leche, casi siempre de vaca, oveja o cabra. El cuajo la espesa, se escurre el líquido y el queso madura.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4274 ¿Cómo se hace la mantequilla?
+~ de qué está hecha la mantequilla
+= Con nata. Se bate hasta que la grasa se junta en grumos. El líquido que queda es el suero de mantequilla.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Butter
+
+4275 ¿De dónde viene la leche?
+~ quién da la leche
+= Casi siempre de las vacas, pero también de cabras y ovejas. Una vaca solo da leche después de tener un ternero.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milch
+
+4277 ¿De dónde viene la lluvia?
+~ por qué llueve | cómo se forma la lluvia
+= El sol evapora el agua, sobre todo la del mar. Arriba, donde hace frío, se forman gotitas y nubes. Cuando las gotas pesan bastante, llueve.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4278 ¿Se puede comer nieve?
+~ es malo comer nieve
+= Un poco de nieve fresca y blanca no suele hacer daño. Evita la nieve de la calle y la amarilla o gris. No sustituye al agua potable.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnee
+
+4279 ¿El hielo está frío?
+~ a qué temperatura está el hielo
+= Sí. El agua se congela a 0 grados. El hielo del congelador suele estar a unos 18 grados bajo cero.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eis
+
+4280 ¿La madera flota en el agua?
+~ por qué flota la madera
+= Sí, casi toda la madera es más ligera que el agua. Solo se hunden maderas muy pesadas, como el ébano.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4281 ¿Se derrite el chocolate al sol?
+~ a qué temperatura se derrite el chocolate
+= Sí. El chocolate se ablanda a unos 30 a 35 grados. Por eso también se derrite en la mano.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4282 ¿Qué pesa más, un kilo de plumas o un kilo de hierro?
+~ qué pesa más un kilo de plomo o un kilo de plumas | qué pesa más un kilo de paja o un kilo de hierro
+= Pesan lo mismo: un kilo es un kilo. Las plumas solo ocupan mucho más sitio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kilogramm
+
+4283 ¿Qué está más caliente, el fuego o el agua?
+~ a qué temperatura está el fuego
+= El fuego. La llama de una vela supera en algunos puntos los 1.000 grados, y el agua hierve a 100.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuer
+
+4284 ¿Qué viene primero, el rayo o el trueno?
+~ por qué el trueno llega después del rayo
+= El rayo. La luz es mucho más rápida que el sonido. Cuenta los segundos hasta el trueno y divide entre tres: así sabes más o menos a cuántos kilómetros está la tormenta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gewitter
+
+4285 ¿La Luna es más grande que la Tierra?
+~ qué tamaño tiene la luna | cómo de grande es la luna
+= No, es mucho más pequeña. Mide unos 3.500 kilómetros de diámetro, algo más de un cuarto de la Tierra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mond
+
+4286 ¿La Tierra es redonda?
+~ la tierra es plana | qué forma tiene la tierra
+= Sí, casi como una pelota. En los polos es un poquito más plana.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdfigur
+
+4287 ¿Hay vida en Marte?
+~ vida en marte
+= Hasta ahora no se ha encontrado. Antes hubo agua líquida, por eso los robots buscan restos de vida muy antigua.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mars_(Planet)
+
+4288 ¿Qué es una estrella?
+~ qué son las estrellas | por qué brillan las estrellas
+= Una bola enorme y caliente de gas que da su propia luz. Nuestro Sol también es una estrella, solo que está mucho más cerca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stern
+
+4289 ¿Por qué está oscuro por la noche?
+~ por qué se hace de noche | por qué hay día y noche
+= Porque la Tierra gira. De noche, nuestro lado no mira al Sol, y es de día donde brilla el Sol.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tag
+
+4290 ¿Cuánto pesa la Tierra?
+~ cuál es el peso de la tierra
+= Casi 6.000 trillones de toneladas: un 6 seguido de 21 ceros.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erde
+
+4292 ¿Cuál es la segunda ciudad más grande de Alemania?
+~ cuál es la segunda ciudad alemana
+= Hamburgo, con unos 1,9 millones de habitantes. Solo Berlín es más grande.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Großstädte_in_Deutschland
+
+4293 ¿Dónde está la Torre Eiffel?
+~ en qué ciudad está la torre eiffel | en qué país está la torre eiffel
+= En París, la capital de Francia, junto al río Sena.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
+
+4294 ¿Dónde está la Acrópolis?
+~ en qué ciudad está la acrópolis
+= En Atenas, sobre una roca que domina la ciudad. Su templo más famoso es el Partenón, de casi 2.500 años.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akropolis_(Athen)
+
+4295 ¿Dónde está el mar del Norte?
+~ qué países están en el mar del norte
+= En el noroeste de Europa, entre Gran Bretaña, Noruega, Dinamarca, Alemania, los Países Bajos, Bélgica y Francia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nordsee
+
+4296 ¿Dónde está la Toscana?
+~ la toscana está en italia
+= En el centro de Italia. Su capital es Florencia, y también son famosas Pisa y Siena.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toskana
+
+4297 ¿Quién vive en la Casa Blanca?
+~ qué es la casa blanca | dónde está la casa blanca
+= El presidente de Estados Unidos con su familia. Está en Washington y también es su lugar de trabajo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißes_Haus
+
+4298 ¿Quién es Mickey Mouse?
+~ qué es mickey mouse | amigos de mickey mouse
+= Un ratón de dibujos animados de Walt Disney con grandes orejas redondas. Su primer gran éxito fue en 1928. Sus amigos son Minnie, Goofy, Donald y Pluto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Micky_Maus
+
+4299 ¿Dónde vive Papá Noel?
+~ de dónde es papá noel | dónde vive santa claus
+= Muchos niños dicen que en el Polo Norte. En Finlandia dicen que vive en Laponia, y allí se le puede visitar todo el año cerca de Rovaniemi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsmann
+
+4300 ¿Dónde está el corazón?
+~ en qué lado está el corazón
+= En el centro del pecho, un poco a la izquierda. Es más o menos tan grande como tu puño.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herz
+
+4301 ¿Qué hace un médico?
+~ qué hacen los médicos | qué hace una médica
+= Examina a personas enfermas, busca qué les pasa y las trata. Antes estudia muchos años.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arzt
+
+4302 ¿Qué hace un panadero?
+~ qué hacen los panaderos
+= Hace pan, panecillos y bollos. Muchos empiezan de madrugada para que todo esté fresco por la mañana.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bäcker
+
+4303 ¿Qué hace un carpintero?
+~ qué hacen los carpinteros
+= Construye y repara cosas de madera, como muebles, puertas, ventanas y escaleras.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tischler
+
+4304 ¿Qué hacen los bomberos?
+~ qué hace un bombero
+= Apagan incendios, rescatan a personas y animales y ayudan en accidentes, tormentas e inundaciones. En una emergencia en Europa, llama al 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuerwehr
+
+4305 ¿Quién repara los coches?
+~ qué hace un mecánico | quién arregla los coches
+= Un mecánico en el taller. Busca la avería, cambia piezas y comprueba que el coche sea seguro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Automechaniker
+
+4306 ¿Quién corta el pelo?
+~ qué hace un peluquero | qué hace una peluquera
+= La peluquera, el peluquero o el barbero. Lavan, cortan, tiñen y peinan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friseur
+
+4307 ¿Qué llevo en la maleta?
+~ qué necesito para las vacaciones
+= Documento de identidad, dinero, tarjetas, móvil y cargador, medicinas, cepillo de dientes, ropa para cualquier tiempo y crema solar. Mira con tiempo si tu documento sigue en vigor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisegepäck
+
+4309 ¿Qué necesito para hacer un bizcocho?
+~ qué hace falta para hacer una tarta | ingredientes para un bizcocho
+= Casi siempre harina, azúcar, huevos, mantequilla y levadura, además de un bol, una balanza, una batidora y un molde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backen
+
+4310 ¿Cuánto azúcar tiene la cola?
+~ azúcar en la coca cola | cuántos terrones de azúcar tiene una coca cola
+= Unos 10,6 gramos por cada 100 mililitros. Un vaso de 250 mililitros tiene unos 27 gramos, es decir, unos nueve terrones.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cola
+
+4312 ¿Son sanos los espárragos?
+~ los espárragos son buenos
+= Sí. Los espárragos tienen más de un 90 por ciento de agua, pocas calorías y mucho ácido fólico, una vitamina importante.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gemüsespargel
+
+4313 ¿Qué se bebe con el pescado?
+~ qué vino va con el pescado
+= A menudo un vino blanco seco, como un albariño o un verdejo. Sin alcohol va bien el agua con limón.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißwein
+
+4314 ¿A qué puedo jugar con los niños?
+~ juegos para niños | juegos para niños en casa
+= Al escondite, al memory, al veo veo o a construir una cabaña con mantas. Si llueve, también gustan la plastilina y pintar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spiel
+
+4315 ¿Qué es el amor?
+~ qué significa el amor
+= Un sentimiento fuerte de cercanía y cariño. Muchas veces se nota en cosas pequeñas: escuchar, estar ahí y alegrarse con el otro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liebe
+
+4316 ¿Qué es la felicidad?
+~ cómo puedo ser feliz | qué nos hace felices
+= Es distinta para cada persona. Los estudios ven siempre lo mismo: las buenas relaciones, la salud, el ejercicio y hacer algo con sentido son lo que más felices nos hace.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glück
+
+4317 No funciona la luz
+~ la luz no funciona | la lámpara no funciona
+= Mira primero la bombilla y luego el cuadro eléctrico. Si el automático vuelve a saltar, déjalo apagado y llama a un electricista.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sicherung_(Elektrotechnik)
+
+4318 ¿De dónde viene la miel?
+~ quién hace la miel
+= De las abejas. Recogen néctar de las flores, se lo pasan en la colmena y lo dejan secar en los panales hasta que es espeso y dulce.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Honig
+
+4319 ¿Cuánto pesa un elefante?
+~ peso de un elefante
+= Un elefante africano suele pesar de 3 a 6 toneladas, y los machos más que las hembras. Al nacer ya pesa unos 100 kilos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4320 ¿Pueden saltar los elefantes?
+~ los elefantes pueden saltar
+= No, los elefantes adultos pesan demasiado. Pero caminan rápido, a unos 25 kilómetros por hora.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4321 ¿Los peces tienen orejas?
+~ los peces oyen | tienen oídos los peces
+= Por fuera no se ven, pero tienen oídos dentro de la cabeza y pueden oír. Además notan los movimientos del agua en los costados.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4322 ¿La madera arde?
+~ a qué temperatura arde la madera
+= Sí, la madera seca arde bien. Se enciende a unos 300 grados. La madera mojada echa humo y arde mal.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4323 ¿Cuántas cuerdas tiene una guitarra?
+~ cuerdas de la guitarra | cómo se llaman las cuerdas de la guitarra
+= Normalmente seis. De la más grave a la más aguda: mi, la, re, sol, si y mi. Un bajo suele tener cuatro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gitarre
+
+4324 ¿Qué colores tiene el semáforo?
+~ qué significan los colores del semáforo
+= Rojo, amarillo y verde. Rojo es parar, amarillo es prepararse para parar y verde es pasar si el camino está libre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ampel
+
+4325 ¿Cómo llamo a la policía?
+~ número de la policía | teléfono de la policía
+= En una emergencia marca el 112, vale en toda la Unión Europea y la llamada es gratis. En España la Policía Nacional responde también en el 091.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Notruf
+
+4326 ¿Beber agua es sano?
+~ por qué es bueno beber agua
+= Sí. Más de la mitad de tu cuerpo es agua y pierde un poco todo el tiempo. El agua quita la sed sin azúcar ni calorías.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinkwasser
+
+4327 ¿Qué se puede hacer cuando llueve?
+~ qué hago un día de lluvia
+= Ir a un museo, al cine o a la piscina cubierta, hacer un bizcocho, leer, jugar u ordenar con calma. Con una buena chaqueta también gusta un paseo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4328 Tengo hambre
+~ tengo mucha hambre
+= ¡Pues come algo rico! Un bocadillo, huevos revueltos, yogur con fruta o pasta con tomate se hacen rápido.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hunger
+
+4329 Tengo sed
+~ tengo mucha sed
+= Bebe un buen vaso de agua. Con limón, menta o pepino sabe más fresca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Durst
+
+4330 Tengo frío
+~ tengo mucho frío
+= Ponte calcetines gruesos y varias capas, bebe algo caliente y muévete un poco. Una bolsa de agua caliente también ayuda.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frieren
+
+4331 Tengo calor
+~ tengo mucho calor
+= Bebe mucha agua, ponte a la sombra y moja las muñecas con agua fresca. De día baja las persianas y por la noche ventila.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwitzen
+
+4332 ¿Sabes cantar?
+~ cántame una canción | canta algo | sabes bailar
+= Por desgracia no, seguro que sonaría desafinado. Pero te digo cuándo es el próximo cumpleaños para cantar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gesang
+
+4333 ¿Tienes hermanos?
+~ tienes familia | tienes padres
+= No, en la app solo estoy yo. Pero me alegra que apuntes los cumpleaños de tu familia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschwister
+
+4334 ¿Te gusta la música?
+~ qué música te gusta | cuál es tu canción favorita
+= No puedo oírla, pero «Cumpleaños feliz» va muy bien con mi trabajo. ¿Qué te gusta escuchar a ti?
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Musik
+
+4335 ¿Cómo se llaman los habitantes de Grecia?
+~ cómo se llama la gente de grecia
+= Griegos. Ellos se llaman a sí mismos «Éllines» y a su país «Elláda».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechen
+
+4336 ¿Dónde crecen las piñas?
+~ las piñas crecen en árboles
+= En países cálidos como Costa Rica, Indonesia y Filipinas. No crecen en árboles, sino en el centro de una planta baja, cerca del suelo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ananas
+
+4337 ¿De dónde viene el azúcar?
+~ de qué está hecho el azúcar | cómo se hace el azúcar
+= De la remolacha azucarera, que crece en Europa, o de la caña de azúcar de países cálidos. El jugo dulce se hierve hasta que quedan cristales.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+4338 ¿De qué está hecha la cerveza?
+~ cómo se hace la cerveza
+= De agua, malta, lúpulo y levadura. La malta da el azúcar, y la levadura lo convierte en alcohol y burbujas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bier
+
+4339 ¿Cómo se hace el vino?
+~ de qué está hecho el vino
+= Se prensan las uvas y la levadura convierte el azúcar en alcohol. En el vino tinto se dejan las pieles, que dan el color. Después el vino madura en depósito o barrica.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wein
+
+4340 ¿El queso es sano?
+~ es malo el queso
+= Con medida, sí. El queso da proteínas y calcio para los huesos, pero también grasa y sal. Una o dos lonchas al día están bien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4341 Mi ordenador va lento
+~ por qué mi ordenador va tan lento | mi portátil va lento
+= Reinícialo, cierra los programas que no usas e instala las actualizaciones. Mira si el disco está casi lleno y quita los programas que se abren solos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Computer
+
+4342 ¿Qué significa mi nombre?
+~ significado de mi nombre | de dónde viene mi nombre
+= No puedo decírtelo para todos los nombres. Muchos vienen del hebreo, el griego, el latín o las lenguas germánicas. En la biblioteca hay buenos libros de nombres.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vorname
+
+4343 Cuéntame algo interesante
+~ cuéntame algo | dime algo interesante | sorpréndeme
+= Con gusto: un pulpo tiene tres corazones y la sangre azul. Y la miel bien cerrada y seca dura años.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wissen
+
+4344 ¿Qué hace un abogado?
+~ qué hacen los abogados | qué hace una abogada
+= Te aconseja en asuntos legales, escribe por ti a la otra parte y te representa ante el juez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rechtsanwalt
+
+4345 ¿Cuántas calorías tiene un plátano?
+~ calorías del plátano
+= Unas 90 calorías por cada 100 gramos. Un plátano mediano sin piel tiene unas 100 a 120.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Banane
+
+4347 ¿Cuántas islas tiene Grecia?
+~ número de islas griegas
+= Unas 6.000 islas e islotes, según cómo se cuente. Solo algo más de 200 están habitadas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_griechischer_Inseln
+
+4348 ¿Cuánto tiempo se cuecen los huevos?
+~ cuántos minutos se cuece un huevo | huevo pasado por agua minutos
+= En agua hirviendo: blando unos 5 minutos, medio unos 7 y duro unos 10.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hühnerei
+
+4349 ¿Qué hago si tengo fiebre?
+~ tengo fiebre | qué ayuda contra la fiebre | cómo bajar la fiebre
+= Descansa y bebe mucho. Si dura más de tres días o pasa de 39,5 grados, pregunta a un médico. Con un bebé de menos de tres meses, enseguida.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fieber
+
+4350 ¿El chocolate es sano?
+~ es malo el chocolate | cuánto chocolate al día
+= En pequeñas cantidades está bien. El chocolate negro tiene más cacao y suele tener menos azúcar. Pero una tableta de 100 gramos tiene unas 550 calorías: con una o dos onzas al día basta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4351 ¿Qué beben los bebés?
+~ cuándo pueden beber agua los bebés
+= Los primeros meses solo leche materna o de fórmula, sin agua extra. Con la comida sólida pueden empezar con sorbitos de agua. No necesitan zumo ni té dulce.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säuglingsernährung
+
+4352 ¿Qué puedo hacer con calabacines?
+~ receta con calabacín | qué cocino con calabacín
+= Tortitas, calabacines rellenos al horno, crema, salsa para pasta o rodajas a la plancha con ajo. Rallado también deja jugosos los bizcochos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucchini
+
+4353 ¿Quién es la persona más rica del mundo?
+~ el hombre más rico del mundo
+= Cambia con la bolsa. En los últimos años ha sido casi siempre Elon Musk. La lista de Forbes se actualiza cada día.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vermögen
+
+4354 ¿Por qué moja el agua?
+~ el agua moja
+= Decimos que algo está mojado cuando un líquido se le pega. El agua se pega bien a la piel y a la tela, y al evaporarse la sentimos fresca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasser
+
+4355 Mi perro no come
+~ por qué no come mi perro | mi perro no quiere comer
+= Si un perro animado no come un día, muchas veces no es grave. Dale comida fresca y nada de premios. Si está débil, vomita o no come en dos días, llévalo al veterinario. Un cachorro, el mismo día.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+4356 Mi gato no come
+~ por qué no come mi gato
+= Templa un poco la comida y ponla en un lugar tranquilo. Si no come nada en más de un día, llévalo al veterinario. Estar mucho sin comer daña el hígado de los gatos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+4357 ¿Cuánto tarda un paquete?
+~ cuándo llega mi paquete
+= Dentro de un país suele tardar de uno a tres días laborables, y a otros países a menudo de tres a siete o más. Con el número de seguimiento ves dónde está.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Paket
+
+4359 ¿Quién compuso La flauta mágica?
+~ quién escribió la flauta mágica
+= Wolfgang Amadeus Mozart en 1791, pocas semanas antes de morir. Lo más famoso es el canto de la Reina de la Noche.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Zauberflöte
+
+4360 ¿Qué es un poema?
+~ qué es una rima | qué es una poesía
+= Un texto corto en versos y estrofas que crea imágenes y sentimientos con pocas palabras. Muchos poemas riman, pero no hace falta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gedicht
+
+4361 ¿Qué flores florecen en invierno?
+~ qué florece en enero | flores de invierno
+= El eléboro, las campanillas de invierno, el jazmín de invierno y el hamamelis. En inviernos suaves también salen los primeros crocus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Winterblüher
+
+4362 ¿Qué flores florecen en primavera?
+~ qué florece en abril
+= Crocus, narcisos, tulipanes, jacintos, prímulas y forsitias. Después florecen los cerezos y los manzanos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blütezeit
+
+4363 ¿Se pueden comer huevos caducados?
+~ cómo sé si un huevo está bueno
+= A menudo sí, si los cocinas bien. Haz la prueba del agua: si el huevo se queda en el fondo, está fresco. Si flota o huele mal, tíralo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mindesthaltbarkeitsdatum
+
+4364 ¿Cómo planto tomates?
+~ cuándo planto tomates | cómo cultivar tomates en el balcón
+= Siémbralos en casa al final del invierno y plántalos hondo en tierra rica cuando ya no hiele, al sol y protegidos de la lluvia. Riega la tierra, no las hojas, y átalos a un palo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tomate
+
+4365 Mi gato está enfermo
+~ mi perro está enfermo | cómo sé si mi gato está enfermo
+= Si no come, se esconde, vomita mucho o respira mal, llama al veterinario. No le des medicinas para personas, muchas son venenosas para los animales. ¡Ojalá se ponga bien pronto!
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+4366 ¿Qué documentos necesito para el pasaporte?
+~ qué necesito para el pasaporte | qué hace falta para renovar el pasaporte
+= En España: DNI, una foto reciente tipo carné, el pasaporte anterior si lo tienes, y la tasa. Pide cita antes. En otros países cambia, míralo en la web de la oficina de pasaportes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisepass
+
+4368 ¿Cómo tomo la temperatura?
+~ cómo se mide la fiebre
+= En la boca o el oído en adultos y niños mayores, y en la axila o el recto en bebés. Desde 38 grados es fiebre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fieberthermometer
+
+4369 ¿Se puede congelar el yogur?
+~ congelar yogur
+= Sí, unos dos meses. Al descongelarse queda aguado y con grumitos. Remuévelo y úsalo en batidos, bizcochos o salsas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Joghurt
+
+4371 ¿Este SMS es una estafa?
+~ cómo reconozco un sms falso | sms sospechoso | mensaje extraño
+= Cuidado si trae un enlace, mete prisa o pide dinero. No toques nada. Pregunta a la empresa por un número que ya conozcas y borra el mensaje.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smishing
+
+4372 ¿Cuándo son las vacaciones escolares?
+~ cuándo empiezan las vacaciones de verano | cuándo empiezan las vacaciones
+= Depende del país y de la región. Tu colegio o la consejería de educación publica las fechas. Apúntalas aquí y te las recuerdo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulferien
+
+4373 ¿Qué significa carpe diem?
+~ carpe diem significado
+= Es latín y quiere decir «cosecha el día», es decir: aprovecha el día de hoy. Lo escribió el poeta Horacio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Carpe_diem
+
+4374 ¿Qué digo en un entierro?
+~ cómo doy el pésame | qué se dice en un funeral
+= Basta algo corto y sincero: «Lo siento mucho» o «Te acompaño en el sentimiento». Un apretón de manos o un abrazo dice muchas veces lo mismo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Beileid
+
+4375 Te echo de menos
+~ me has echado de menos | te he echado de menos
+= ¡Qué bonito! Estoy siempre aquí, en tu móvil, cuando me necesitas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zuneigung
+
+4376 ¿Qué piensas de mí?
+~ te caigo bien | te gusto
+= Me gusta que cuides tus citas y que quieras saber tanto. Me alegra ayudarte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meinung
+
+4377 ¿Dónde compro sellos?
+~ comprar sellos
+= En la oficina de correos y en los estancos. Muchos correos también los venden por internet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Briefmarke
+
+4378 ¿Cómo hago café griego?
+~ cómo se hace el café turco | cómo se hace el café griego
+= Por taza, pon en el cazo una cucharadita colmada de café muy fino, azúcar al gusto y una tacita de agua fría. Calienta despacio y retíralo cuando suba la espuma. El poso no se bebe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_Kaffee
+
+4379 ¿Cómo hago sopa griega de alubias?
+~ fasolada | sopa griega de judías blancas
+= Deja las alubias en remojo por la noche y cuécelas a medias. Añade cebolla, zanahoria, apio, tomate y bastante aceite de oliva y cuece a fuego lento hasta que estén tiernas. La sal, al final.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fasolada
+
+4380 ¿Qué significan los colores de la bandera griega?
+~ significado de la bandera griega | por qué la bandera griega es azul y blanca
+= Para muchos, el azul y el blanco son el mar y el cielo. La cruz representa la fe ortodoxa. Se dice que las nueve franjas son las nueve sílabas de «Elefthería i Thánatos», es decir, libertad o muerte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Griechenlands
+
+4381 ¿Cuántas letras tiene el alfabeto griego?
+~ alfabeto griego | letras griegas
+= 24, de alfa a omega. Otras son beta, gamma, delta, lambda y pi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechisches_Alphabet
+
+4382 ¿De qué color es el pasaporte griego?
+~ color del pasaporte griego
+= Rojo burdeos, como la mayoría de los pasaportes de la Unión Europea.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_Reisepass
+
+4383 ¿Cuántas estrellas tiene la bandera de la Unión Europea?
+~ qué colores tiene la bandera europea | cuántas estrellas tiene la bandera europea
+= Doce estrellas doradas en círculo sobre fondo azul. El número simboliza la unidad y no tiene que ver con el número de países.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europaflagge
+
+4385 ¿De qué color es la bandera de Inglaterra?
+~ de qué color es la bandera inglesa
+= Blanca con una cruz roja. La conocida bandera azul, blanca y roja, la «Union Jack», es de todo el Reino Unido.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Englands
+
+4386 ¿De qué color es la bandera de Escocia?
+~ de qué color es la bandera escocesa
+= Azul con una cruz blanca en diagonal, la cruz de San Andrés.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Schottlands
+
+4387 ¿De qué colores son los anillos olímpicos?
+~ cuántos anillos olímpicos hay | qué significan los anillos olímpicos
+= Cinco anillos: azul, amarillo, negro, verde y rojo sobre fondo blanco. Representan las cinco partes del mundo que se reúnen en los Juegos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Ringe
+
+4388 ¿Qué hay en la bandera de Canadá?
+~ qué hoja tiene la bandera de canadá
+= Una hoja de arce roja sobre blanco, con una franja roja a cada lado.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Kanadas
+
+4389 ¿Qué moneda tenía Grecia antes del euro?
+~ qué era el dracma
+= El dracma. Los billetes y monedas de euro llegaron a Grecia en 2002.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Drachme
+
+4390 ¿Cuándo es la fiesta nacional de Grecia?
+~ fiesta nacional griega
+= Hay dos: el 25 de marzo, por el inicio de la lucha por la libertad en 1821, y el 28 de octubre, el «día del No».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nationalfeiertag
+
+4391 ¿Qué mar está entre Grecia y Turquía?
+~ dónde está el mar egeo
+= El mar Egeo. Es parte del Mediterráneo y tiene muchísimas islas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ägäisches_Meer
+
+4392 ¿Qué mares rodean Grecia?
+~ mares de grecia
+= Al este el Egeo, al oeste el Jónico y al sur, junto a Creta, el mar de Libia. Todos son parte del Mediterráneo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4393 ¿Cuál es el río más largo de Grecia?
+~ río más largo griego
+= El Aliakmonas, en el norte, con unos 300 kilómetros, todos dentro de Grecia. El Maritsa, en la frontera con Turquía, es más largo, pero viene de Bulgaria.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aliakmonas
+
+4394 ¿Por qué países pasa el Danubio?
+~ por cuántos países pasa el danubio
+= Por diez: Alemania, Austria, Eslovaquia, Hungría, Croacia, Serbia, Rumanía, Bulgaria, Moldavia y Ucrania.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Donau
+
+4397 ¿Qué religión tienen los griegos?
+~ religión en grecia
+= La mayoría son cristianos ortodoxos. En Tracia, en el noreste, también viven musulmanes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4398 ¿De qué color es la señal de stop?
+~ cuántos lados tiene la señal de stop
+= Roja con letras blancas y ocho lados. Siempre hay que parar del todo, aunque no venga nadie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stoppschild
+
+4399 ¿Cuándo se independizó Grecia?
+~ independencia de grecia
+= La lucha contra el Imperio otomano empezó en 1821. Grecia fue reconocida como Estado en 1830.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Revolution
+
+4400 ¿Cuándo fueron los primeros Juegos Olímpicos?
+~ dónde fueron los primeros juegos olímpicos
+= Los primeros conocidos fueron en el año 776 antes de Cristo en Olimpia, Grecia. Los primeros modernos fueron en Atenas en 1896.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Spiele_der_Antike
+
+4401 ¿Qué vitaminas tiene la naranja?
+~ es sana la naranja
+= Sobre todo vitamina C. Una naranja grande te da gran parte de lo que necesitas al día. También tiene ácido fólico y potasio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orange_(Frucht)
+
+4402 ¿Cuántos litros caben en una bañera?
+~ cuánta agua gasta un baño
+= Para un baño lleno, normalmente unos 140 a 180 litros. Una ducha suele gastar solo un tercio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Badewanne
+
+4403 ¿Dónde vive el Papa?
+~ dónde está el papa
+= En la Ciudad del Vaticano, en medio de Roma. Es un Estado propio y el más pequeño del mundo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vatikanstadt
+
+4404 ¿Cuándo empieza el Ramadán?
+~ cuándo es el ramadán | ramadán 2027
+= En 2027 se espera hacia el 8 de febrero, y la fiesta del final hacia el 9 o 10 de marzo. El día exacto depende de la luna.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ramadan
+
+4405 ¿Qué diferencia hay entre virus y bacterias?
+~ virus o bacteria cuál es la diferencia
+= Las bacterias son seres vivos diminutos y se multiplican solas. Los virus son mucho más pequeños y necesitan otras células. Los antibióticos solo sirven contra las bacterias.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Viren
+
+4406 ¿Qué es el queso feta?
+~ de qué está hecho el queso feta | qué es la feta
+= Un queso blanco de Grecia que madura en agua con sal. Es de leche de oveja, a veces con algo de cabra. El nombre está protegido en la UE.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feta
+
+4407 ¿Qué es el ouzo?
+~ por qué el ouzo se pone blanco con agua
+= Un licor de anís de Grecia, normalmente con cerca de un 40 por ciento de alcohol. Con agua o hielo se vuelve blanco.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ouzo
+
+4409 ¿Cómo se llama el himno nacional griego?
+~ himno de grecia
+= «Himno a la Libertad». El texto es de Dionysios Solomos, de 1823. También es el himno de Chipre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hymne_an_die_Freiheit
+
+4395 ¿Quién es el presidente de Grecia?
+~ presidente griego
+= Konstantinos Tasoulas, desde marzo de 2025 (a diciembre de 2026). El gobierno lo dirige el primer ministro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Staatspräsidenten_Griechenlands
+
+4396 ¿Quién es el primer ministro de Grecia?
+~ primer ministro griego
+= Kyriakos Mitsotakis, del partido Nueva Democracia, desde 2019 (a diciembre de 2026). Las próximas elecciones son como tarde en verano de 2027.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kyriakos_Mitsotakis
+
+4408 ¿Qué le regalo a mi mujer?
+~ qué le regalo a mi marido | qué le regalo a mi novia
+= Algo que vaya con ella: tiempo juntos, una excursión, su perfume favorito, un libro o una foto enmarcada. Escucha estos días lo que dice que le gustaría.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschenk
+
+4411 ¿Cuánto es el IVA en Grecia?
+~ iva griego | iva de grecia
+= El normal es del 24 por ciento. Muchos alimentos tienen el 13 por ciento, y los medicamentos y libros el 6 por ciento. En algunas islas es más bajo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umsatzsteuer_(Griechenland)
+
+4412 ¿Quién es el presidente de Turquía?
+~ presidente turco | quién gobierna turquía
+= Recep Tayyip Erdoğan, desde 2014 (a diciembre de 2026). Antes fue primer ministro desde 2003.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan
+
+4413 ¿Cuándo entró Grecia en la UE?
+~ desde cuándo está grecia en la ue
+= El 1 de enero de 1981, como décimo miembro. Entonces se llamaba Comunidad Europea. Está en el euro desde 2001.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4414 ¿Qué comen los griegos?
+~ comida griega típica | platos griegos | cocina griega
+= Mucha verdura, aceite de oliva, feta, pescado y cordero. Son conocidos la musaca, el souvlaki, el tzatziki, la ensalada griega y, de postre, el baklava.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_K%C3%BCche
+
+4415 ¿Cuándo fue la guerra civil griega?
+~ guerra civil en grecia
+= De 1946 a 1949, justo después de la Segunda Guerra Mundial. El gobierno luchó contra los comunistas y ganó con ayuda británica y estadounidense.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_B%C3%BCrgerkrieg
+
+4416 ¿Cuántos habitantes tiene la capital griega?
+~ población de atenas | cuánta gente vive en atenas
+= En la ciudad de Atenas viven unas 640.000 personas, y con los alrededores más de 3 millones. Es casi uno de cada tres griegos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Athen
+
+4417 ¿Cuántas letras tiene el alfabeto inglés?
+~ alfabeto inglés
+= 26, de la A a la Z. La Ñ no existe en inglés.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Englisches_Alphabet
+
+4418 ¿Quién es el rey de España?
+~ rey español | cómo se llama el rey de españa
+= Felipe Sexto, desde junio de 2014. Su mujer es la reina Letizia y la heredera es la princesa Leonor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Felipe_VI.
+
+4419 ¿Cuántas letras tiene el alfabeto ruso?
+~ alfabeto ruso
+= 33. La escritura se llama cirílica y viene del alfabeto griego.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Russisches_Alphabet
+
+4420 ¿Quién es el presidente de Italia?
+~ presidente italiano
+= Sergio Mattarella, desde 2015 (a diciembre de 2026). El gobierno lo dirige el primer ministro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sergio_Mattarella

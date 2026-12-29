@@ -1319,7 +1319,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Orchester
 
 1535 Ile klawiszy ma fortepian?
-~ pianino klawisze | ile strun ma gitara | ile strun mają skrzypce
+~ pianino klawisze | ile strun mają skrzypce
 = 88: 52 białe i 36 czarnych. Gitara ma zwykle sześć strun, skrzypce cztery.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Klavier
@@ -1985,7 +1985,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Zebra
 
 1867 Ile je słoń?
-~ ile waży słoń | co je słoń | słoń ile pije
+~ co je słoń | słoń ile pije
 = Około 150 kilo roślin dziennie, do tego często pije ponad 100 litrów wody. Duży samiec waży do sześciu ton. Słonie afrykańskie mają większe uszy niż azjatyckie.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
@@ -5727,3 +5727,891 @@
 = Najczęściej dobrze ukryte na gałęziach, w krzakach, żywopłotach lub dziuplach. Kaczki często śpią na wodzie. Większość ptaków używa gniazda tylko do wychowania młodych.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vögel
+
+4262 Gdzie rosną banany?
+~ skąd pochodzą banany | czy banany rosną na drzewach
+= W ciepłych, wilgotnych krajach, takich jak Indie i Ekwador, a także na Wyspach Kanaryjskich. Rosną na wysokich roślinach, nie na drzewach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bananen
+
+4263 Gdzie rośnie kawa?
+~ gdzie uprawia się kawę
+= W ciepłych krajach w pobliżu równika, najwięcej w Brazylii i Wietnamie. Ziarna to nasiona czerwonych owoców.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffee
+
+4264 Gdzie rośnie herbata?
+~ gdzie uprawia się herbatę
+= Głównie w Chinach, Indiach, Kenii i na Sri Lance. Zielona i czarna herbata pochodzą z tej samej rośliny.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tee
+
+4265 Gdzie rosną oliwki?
+~ skąd pochodzą oliwki
+= Głównie nad Morzem Śródziemnym: w Hiszpanii, Włoszech, Grecji, Turcji i Tunezji. Drzewo oliwne może żyć wiele setek lat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olivenbaum
+
+4266 Gdzie rosną pomarańcze?
+~ skąd pochodzą pomarańcze
+= Na drzewach w ciepłych krajach, takich jak Hiszpania, Włochy, Grecja i Brazylia. W Europie dojrzewają głównie zimą.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orange_(Frucht)
+
+4267 Czy ziemniaki rosną pod ziemią?
+~ gdzie rosną ziemniaki | jak rosną ziemniaki
+= Tak. Ziemniaki to bulwy, które rosną pod ziemią. Jedna roślina daje ich zwykle około dziesięciu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
+
+4268 Czy ryż rośnie w wodzie?
+~ gdzie rośnie ryż | dlaczego ryż rośnie w wodzie
+= Zwykle tak, na zalanych polach. Woda powstrzymuje chwasty. Najwięcej ryżu pochodzi z Indii i Chin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reis
+
+4269 Czy truskawki rosną na drzewach?
+~ gdzie rosną truskawki
+= Nie. Truskawki rosną na niskich roślinach tuż przy ziemi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdbeeren
+
+4271 Czy orzeszki ziemne to orzechy?
+~ czy orzech ziemny to orzech
+= Według botaniki nie. To rośliny strączkowe, tak jak fasola i groch. Dojrzewają pod ziemią.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdnuss
+
+4272 Z czego jest chleb?
+~ z czego robi się chleb | składniki chleba
+= Z mąki, wody i soli. Drożdże lub zakwas sprawiają, że ciasto rośnie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brot
+
+4273 Z czego jest ser?
+~ jak robi się ser | z czego robi się ser
+= Z mleka, najczęściej krowiego, owczego lub koziego. Podpuszczka je zagęszcza, płyn odcieka, a ser dojrzewa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4274 Jak robi się masło?
+~ z czego jest masło | z czego robi się masło
+= Ze śmietany. Ubija się ją, aż tłuszcz zlepi się w grudki. Płyn, który zostaje, to maślanka.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Butter
+
+4275 Skąd się bierze mleko?
+~ kto daje mleko
+= Najczęściej od krów, ale też od kóz i owiec. Krowa daje mleko dopiero wtedy, gdy urodzi cielę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milch
+
+4277 Skąd się bierze deszcz?
+~ dlaczego pada deszcz | jak powstaje deszcz
+= Słońce sprawia, że woda paruje, głównie z morza. Wysoko, gdzie jest chłodno, powstają kropelki i chmury. Gdy krople są dość ciężkie, pada deszcz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4278 Czy można jeść śnieg?
+~ czy jedzenie śniegu jest szkodliwe
+= Trochę świeżego, białego śniegu zwykle nie szkodzi. Nie jedz śniegu z ulicy ani żółtego czy szarego. Nie zastąpi on wody do picia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnee
+
+4279 Czy lód jest zimny?
+~ jak zimny jest lód
+= Tak. Woda zamarza przy 0 stopni. Lód w zamrażarce ma zwykle około minus 18 stopni.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eis
+
+4280 Czy drewno pływa po wodzie?
+~ dlaczego drewno pływa | czy drewno tonie
+= Tak, prawie każde drewno jest lżejsze od wody. Toną tylko bardzo ciężkie gatunki, na przykład heban.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4281 Czy czekolada topi się na słońcu?
+~ w jakiej temperaturze topi się czekolada
+= Tak. Czekolada mięknie w temperaturze około 30 do 35 stopni. Dlatego topi się też w dłoni.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4282 Co jest cięższe, kilo piór czy kilo żelaza?
+~ co jest cięższe kilogram pierza czy kilogram żelaza
+= Ważą tyle samo: kilo to kilo. Pióra zajmują tylko dużo więcej miejsca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kilogramm
+
+4283 Co jest gorętsze, ogień czy woda?
+~ jaką temperaturę ma ogień
+= Ogień. Płomień świecy ma w niektórych miejscach ponad 1000 stopni, a woda wrze przy 100 stopniach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuer
+
+4284 Co jest pierwsze, błyskawica czy grzmot?
+~ dlaczego grzmot słychać po błyskawicy
+= Błyskawica. Światło jest dużo szybsze od dźwięku. Policz sekundy do grzmotu i podziel przez trzy, a wiesz mniej więcej, ile kilometrów stąd jest burza.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gewitter
+
+4285 Czy Księżyc jest większy od Ziemi?
+~ jak duży jest księżyc
+= Nie, jest dużo mniejszy. Ma około 3500 kilometrów średnicy, trochę więcej niż jedna czwarta Ziemi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mond
+
+4286 Czy Ziemia jest okrągła?
+~ czy ziemia jest płaska | jaki kształt ma ziemia
+= Tak, prawie jak piłka. Na biegunach jest tylko odrobinę spłaszczona.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdfigur
+
+4287 Czy na Marsie jest życie?
+~ życie na marsie
+= Do tej pory go nie znaleziono. Kiedyś była tam płynna woda, dlatego roboty szukają śladów bardzo dawnego życia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mars_(Planet)
+
+4288 Co to jest gwiazda?
+~ czym są gwiazdy | dlaczego gwiazdy świecą
+= Ogromna, gorąca kula gazu, która sama świeci. Nasze Słońce też jest gwiazdą, tylko znacznie bliższą.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stern
+
+4289 Dlaczego w nocy jest ciemno?
+~ skąd się bierze dzień i noc | dlaczego robi się ciemno
+= Bo Ziemia się obraca. W nocy nasza strona jest odwrócona od Słońca, a dzień jest tam, gdzie świeci Słońce.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tag
+
+4290 Ile waży Ziemia?
+~ masa ziemi
+= Prawie 6 tryliardów ton: to szóstka i 21 zer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erde
+
+4292 Jakie jest drugie co do wielkości miasto w Niemczech?
+~ drugie miasto w niemczech pod względem wielkości
+= Hamburg, około 1,9 miliona mieszkańców. Większy jest tylko Berlin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Großstädte_in_Deutschland
+
+4293 Gdzie stoi wieża Eiffla?
+~ w jakim mieście stoi wieża eiffla | gdzie jest wieża eiffla | w jakim kraju jest wieża eiffla
+= W Paryżu, stolicy Francji, tuż nad Sekwaną.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
+
+4294 Gdzie jest Akropol?
+~ w jakim mieście jest akropol | gdzie znajduje się akropol
+= W Atenach, na skale nad miastem. Najsłynniejsza świątynia to Partenon, ma prawie 2500 lat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akropolis_(Athen)
+
+4295 Gdzie leży Morze Północne?
+~ jakie kraje leżą nad morzem północnym | gdzie jest morze północne
+= W północno-zachodniej Europie, między Wielką Brytanią, Norwegią, Danią, Niemcami, Holandią, Belgią i Francją.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nordsee
+
+4296 Gdzie leży Toskania?
+~ czy toskania jest we włoszech | gdzie jest toskania
+= W środkowych Włoszech. Jej stolicą jest Florencja, znane są też Piza i Siena.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toskana
+
+4297 Kto mieszka w Białym Domu?
+~ co to jest biały dom | gdzie jest biały dom
+= Prezydent Stanów Zjednoczonych z rodziną. Biały Dom stoi w Waszyngtonie i jest też miejscem pracy prezydenta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißes_Haus
+
+4298 Kim jest Myszka Miki?
+~ kto to jest myszka miki | przyjaciele myszki miki
+= To mysz z filmów rysunkowych Walta Disneya, z dużymi okrągłymi uszami. Pierwszy wielki sukces był w 1928 roku. Przyjaciele to Minnie, Goofy, Donald i Pluto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Micky_Maus
+
+4299 Gdzie mieszka Święty Mikołaj?
+~ skąd jest święty mikołaj
+= Wiele dzieci mówi, że na biegunie północnym. W Finlandii mówią, że w Laponii, i tam można go odwiedzić przez cały rok koło Rovaniemi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsmann
+
+4300 Gdzie jest serce?
+~ gdzie znajduje się serce
+= Pośrodku klatki piersiowej, trochę po lewej. Jest mniej więcej tak duże jak Twoja pięść.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herz
+
+4301 Co robi lekarz?
+~ co robią lekarze | czym zajmuje się lekarz
+= Bada chorych, szuka przyczyny i leczy. Wcześniej uczy się przez wiele lat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arzt
+
+4302 Co robi piekarz?
+~ co robią piekarze | czym zajmuje się piekarz
+= Piecze chleb, bułki i ciasta. Wielu zaczyna w środku nocy, żeby rano wszystko było świeże.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bäcker
+
+4303 Co robi stolarz?
+~ co robią stolarze | czym zajmuje się stolarz
+= Robi i naprawia rzeczy z drewna, na przykład meble, drzwi, okna i schody.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tischler
+
+4304 Co robi strażak?
+~ co robią strażacy | co robi straż pożarna
+= Gasi pożary, ratuje ludzi i zwierzęta, pomaga po wypadkach, burzach i powodziach. W nagłym wypadku dzwoń pod 112 lub 998.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuerwehr
+
+4305 Kto naprawia samochody?
+~ co robi mechanik
+= Mechanik w warsztacie. Szuka usterki, wymienia części i sprawdza, czy samochód jest bezpieczny.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Automechaniker
+
+4306 Kto strzyże włosy?
+~ co robi fryzjer | co robi fryzjerka
+= Fryzjer, fryzjerka albo barber. Myją, strzygą, farbują i układają włosy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friseur
+
+4307 Co spakować na wakacje?
+~ co zabrać na urlop
+= Dowód lub paszport, pieniądze, karty, telefon i ładowarkę, leki, szczoteczkę do zębów, ubrania na każdą pogodę i krem z filtrem. Sprawdź wcześniej, czy dokument jest jeszcze ważny.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisegepäck
+
+4309 Co jest potrzebne do pieczenia ciasta?
+~ składniki na ciasto | czego potrzebuję do upieczenia ciasta
+= Zwykle mąka, cukier, jajka, masło i proszek do pieczenia, a do tego miska, waga, mikser i forma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backen
+
+4310 Ile cukru jest w coli?
+~ cukier w coli | ile kostek cukru jest w coli
+= Około 10,6 grama na 100 mililitrów. Szklanka 250 mililitrów ma około 27 gramów, czyli mniej więcej sześć do dziewięciu kostek.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cola
+
+4312 Czy szparagi są zdrowe?
+~ witaminy w szparagach
+= Tak. Szparagi to w ponad 90 procentach woda, mają mało kalorii i dużo kwasu foliowego, ważnej witaminy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gemüsespargel
+
+4313 Co pić do ryby?
+~ jakie wino do ryby
+= Często wytrawne białe wino, na przykład riesling. Bez alkoholu dobrze pasuje woda z cytryną.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißwein
+
+4314 W co bawić się z dziećmi?
+~ zabawy dla dzieci | zabawy w domu dla dzieci
+= W chowanego, memory, Uno, w zgadywanie, co widzisz, albo w budowanie bazy z koców. Gdy pada, dobre są też plastelina i farby.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spiel
+
+4315 Co to jest miłość?
+~ co oznacza miłość | czym jest miłość
+= Silne uczucie bliskości i serdeczności. Często widać je w małych rzeczach: słuchać, być obok i cieszyć się szczęściem drugiej osoby.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liebe
+
+4316 Co to jest szczęście?
+~ jak być szczęśliwym | co daje szczęście
+= Dla każdego coś innego. Badania pokazują wciąż to samo: dobre relacje, zdrowie, ruch i robienie czegoś, co ma sens, najczęściej dają szczęście.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glück
+
+4317 Światło nie działa
+~ lampa nie działa | nie ma światła
+= Sprawdź najpierw żarówkę, potem bezpieczniki. Jeśli bezpiecznik znowu wyskoczy, zostaw go wyłączony i zadzwoń po elektryka.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sicherung_(Elektrotechnik)
+
+4318 Skąd się bierze miód?
+~ kto robi miód
+= Od pszczół. Zbierają nektar z kwiatów, przekazują go sobie w ulu i suszą w plastrach, aż będzie gęsty i słodki.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Honig
+
+4319 Ile waży słoń?
+~ waga słonia
+= Słoń afrykański waży zwykle od 3 do 6 ton, samce więcej niż samice. Zaraz po urodzeniu waży już około 100 kilogramów.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4320 Czy słonie potrafią skakać?
+~ czy słoń umie skakać
+= Nie, dorosłe słonie są na to za ciężkie. Potrafią za to szybko chodzić, około 25 kilometrów na godzinę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4321 Czy ryby mają uszy?
+~ czy ryby słyszą
+= Z zewnątrz ich nie widać, ale mają uszy wewnątrz głowy i słyszą. Czują też ruch wody po bokach ciała.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4322 Czy drewno się pali?
+~ w jakiej temperaturze pali się drewno
+= Tak, suche drewno pali się dobrze. Zapala się przy około 300 stopniach. Mokre dymi i pali się źle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4323 Ile strun ma gitara?
+~ struny gitary | jak nazywają się struny gitary
+= Zwykle sześć. Od najniższej do najwyższej: E, A, D, G, H i E. Gitara basowa ma najczęściej cztery.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gitarre
+
+4324 Jakie kolory ma sygnalizacja świetlna?
+~ co oznaczają kolory świateł | jakie są kolory świateł
+= Czerwony, żółty i zielony. Czerwony to stój, żółty to przygotuj się do zatrzymania, a zielony to jedź lub idź, jeśli droga jest wolna.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ampel
+
+4325 Jak zadzwonić na policję?
+~ numer na policję
+= W nagłym wypadku zadzwoń pod 112, działa w całej Unii Europejskiej i jest bezpłatny. W Polsce jest też 997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Notruf
+
+4326 Czy picie wody jest zdrowe?
+~ dlaczego trzeba pić wodę
+= Tak. Ponad połowa Twojego ciała to woda i ciągle trochę jej ubywa. Woda gasi pragnienie bez cukru i kalorii.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinkwasser
+
+4327 Co robić, gdy pada deszcz?
+~ co można robić gdy pada
+= Iść do muzeum, kina lub na basen, upiec coś, poczytać, zagrać w grę albo spokojnie posprzątać. W dobrej kurtce przyjemny jest też spacer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4328 Jestem głodny
+~ jestem głodna | chce mi się jeść
+= To zjedz coś dobrego! Kanapka, jajecznica, jogurt z owocami albo makaron z sosem pomidorowym są szybko gotowe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hunger
+
+4329 Chce mi się pić
+~ mam pragnienie
+= Wypij dużą szklankę wody. Z cytryną, miętą albo ogórkiem smakuje świeżej.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Durst
+
+4330 Zimno mi
+~ jest mi zimno
+= Załóż grube skarpety i kilka warstw, wypij coś ciepłego i trochę się poruszaj. Pomaga też termofor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frieren
+
+4331 Gorąco mi
+~ jest mi gorąco
+= Pij dużo wody, idź do cienia i trzymaj nadgarstki pod chłodną wodą. W dzień zasłoń okna, a w nocy wietrz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwitzen
+
+4332 Umiesz śpiewać?
+~ zaśpiewaj mi piosenkę | zaśpiewaj coś | umiesz tańczyć
+= Niestety nie, na pewno byłoby fałszywie. Ale powiem Ci, kiedy są następne urodziny, na których się śpiewa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gesang
+
+4333 Masz rodzeństwo?
+~ masz rodzinę | masz rodziców
+= Nie, w aplikacji jestem tylko ja. Ale cieszę się, gdy wpisujesz urodziny swojej rodziny.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschwister
+
+4334 Lubisz muzykę?
+~ jaką muzykę lubisz | jaka jest twoja ulubiona piosenka
+= Nie mogę jej usłyszeć, ale „Sto lat” dobrze pasuje do mojej pracy. A czego Ty lubisz słuchać?
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Musik
+
+4335 Jak nazywają się mieszkańcy Grecji?
+~ jak nazywają się ludzie z grecji
+= Grecy. Sami mówią o sobie „Éllines”, a o swoim kraju „Elláda”.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechen
+
+4336 Gdzie rosną ananasy?
+~ czy ananasy rosną na drzewach
+= W ciepłych krajach, takich jak Kostaryka, Indonezja i Filipiny. Nie rosną na drzewach, tylko pośrodku niskiej rośliny przy ziemi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ananas
+
+4337 Skąd się bierze cukier?
+~ z czego jest cukier | jak robi się cukier
+= Z buraków cukrowych, które rosną w Europie, albo z trzciny cukrowej z ciepłych krajów. Słodki sok gotuje się, aż zostaną kryształki.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+4338 Z czego jest piwo?
+~ jak robi się piwo | z czego robi się piwo
+= Z wody, słodu, chmielu i drożdży. Słód daje cukier, a drożdże zmieniają go w alkohol i bąbelki.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bier
+
+4339 Jak robi się wino?
+~ z czego jest wino | z czego robi się wino
+= Winogrona się wyciska, a drożdże zmieniają cukier w alkohol. Przy czerwonym winie zostają skórki, które dają kolor. Potem wino dojrzewa w zbiorniku lub beczce.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wein
+
+4340 Czy ser jest zdrowy?
+~ czy ser jest niezdrowy
+= Z umiarem tak. Ser daje białko i wapń dla kości, ale też tłuszcz i sól. Jeden lub dwa plasterki dziennie wystarczą.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4341 Mój komputer działa wolno
+~ dlaczego mój komputer jest wolny | mój laptop działa wolno
+= Uruchom go ponownie, zamknij niepotrzebne programy i zainstaluj aktualizacje. Sprawdź, czy dysk nie jest prawie pełny, i wyłącz programy, które same się uruchamiają.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Computer
+
+4342 Co oznacza moje imię?
+~ znaczenie mojego imienia | skąd pochodzi moje imię
+= Nie potrafię tego powiedzieć o każdym imieniu. Wiele pochodzi z hebrajskiego, greki, łaciny lub języków germańskich i słowiańskich. W bibliotece są dobre książki o imionach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vorname
+
+4343 Powiedz mi coś ciekawego
+~ opowiedz mi coś | powiedz coś ciekawego | zaskocz mnie
+= Chętnie: ośmiornica ma trzy serca i niebieską krew. A miód, który stoi zamknięty w suchym miejscu, jest dobry przez lata.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wissen
+
+4344 Co robi adwokat?
+~ czym zajmuje się adwokat | co robi prawnik
+= Doradza Ci w sprawach prawnych, pisze za Ciebie do drugiej strony i reprezentuje Cię w sądzie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rechtsanwalt
+
+4345 Ile kalorii ma banan?
+~ kalorie banan
+= Około 90 kalorii na 100 gramów. Średni banan bez skórki ma więc około 100 do 120.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Banane
+
+4347 Ile wysp ma Grecja?
+~ liczba greckich wysp
+= Około 6000 wysp i wysepek, zależnie od sposobu liczenia. Zamieszkanych jest tylko trochę ponad 200.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_griechischer_Inseln
+
+4348 Jak długo gotować jajka?
+~ ile minut gotować jajko | jajko na miękko ile minut
+= We wrzątku: na miękko około 5 minut, na półmiękko około 7, a na twardo około 10.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hühnerei
+
+4349 Co robić przy gorączce?
+~ mam gorączkę | co pomaga na gorączkę | jak zbić gorączkę
+= Odpoczywaj i dużo pij. Jeśli trwa dłużej niż trzy dni lub przekracza 39,5 stopnia, zapytaj lekarza. Przy niemowlęciu poniżej trzech miesięcy od razu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fieber
+
+4350 Czy czekolada jest zdrowa?
+~ czy czekolada jest niezdrowa | ile czekolady dziennie
+= Mała ilość nie szkodzi. Gorzka ma więcej kakao i zwykle mniej cukru. Ale tabliczka 100 gramów ma około 550 kalorii: jedna lub dwie kostki dziennie wystarczą.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4351 Co piją niemowlęta?
+~ kiedy niemowlę może pić wodę
+= W pierwszych miesiącach tylko mleko mamy lub mleko modyfikowane, bez dodatkowej wody. Przy pierwszych posiłkach mogą pić małe łyki wody. Sok i słodka herbata nie są potrzebne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säuglingsernährung
+
+4352 Co zrobić z cukinii?
+~ przepis na cukinię
+= Placki, faszerowaną cukinię z piekarnika, zupę, sos do makaronu albo grillowane plastry z czosnkiem. Starta sprawia, że ciasto jest wilgotne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucchini
+
+4353 Kto jest najbogatszym człowiekiem na świecie?
+~ najbogatszy człowiek świata
+= To zmienia się razem z giełdą. W ostatnich latach był to najczęściej Elon Musk. Lista Forbesa jest aktualizowana codziennie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vermögen
+
+4354 Dlaczego woda jest mokra?
+~ czy woda jest mokra
+= Mówimy, że coś jest mokre, gdy przylega do tego płyn. Woda dobrze trzyma się skóry i tkanin, a gdy paruje, czujemy chłód.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasser
+
+4355 Mój pies nie je
+~ dlaczego mój pies nie je | pies nie chce jeść
+= Jeśli wesoły pies nie zje przez jeden dzień, często to nic groźnego. Daj świeżą karmę i żadnych smakołyków. Gdy jest słaby, wymiotuje albo nie je dwa dni, idź do weterynarza. Ze szczeniakiem tego samego dnia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+4356 Mój kot nie je
+~ dlaczego mój kot nie je
+= Lekko podgrzej karmę i podaj w spokojnym miejscu. Jeśli nie je nic dłużej niż dzień, idź do weterynarza. Długie niejedzenie szkodzi wątrobie kota.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+4357 Ile idzie paczka?
+~ kiedy przyjdzie moja paczka | jak długo idzie paczka
+= W jednym kraju zwykle od jednego do trzech dni roboczych, do innych krajów często od trzech do siedmiu lub dłużej. Z numerem przesyłki sprawdzisz, gdzie jest.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Paket
+
+4359 Kto skomponował Czarodziejski flet?
+~ kto napisał czarodziejski flet
+= Wolfgang Amadeusz Mozart w 1791 roku, kilka tygodni przed śmiercią. Najbardziej znana jest aria Królowej Nocy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Zauberflöte
+
+4360 Co to jest wiersz?
+~ co to jest rym
+= Krótki tekst w wersach i zwrotkach, który w niewielu słowach tworzy obrazy i uczucia. Wiele wierszy się rymuje, ale nie muszą.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gedicht
+
+4361 Jakie kwiaty kwitną zimą?
+~ co kwitnie w styczniu | zimowe kwiaty
+= Ciemierniki, przebiśniegi, jaśmin nagokwiatowy i oczar. W łagodne zimy wychodzą też pierwsze krokusy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Winterblüher
+
+4362 Jakie kwiaty kwitną wiosną?
+~ co kwitnie w kwietniu | wiosenne kwiaty
+= Krokusy, żonkile, tulipany, hiacynty, pierwiosnki i forsycje. Potem kwitną wiśnie i jabłonie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blütezeit
+
+4363 Czy można jeść jajka po terminie?
+~ przeterminowane jajka | jak sprawdzić czy jajko jest dobre
+= Często tak, jeśli są dobrze ugotowane. Zrób próbę wody: jajko, które leży na dnie, jest świeże. Jeśli wypływa albo brzydko pachnie, wyrzuć je.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mindesthaltbarkeitsdatum
+
+4364 Jak sadzić pomidory?
+~ jak uprawiać pomidory
+= Wysiej je w domu pod koniec zimy, a po ostatnich przymrozkach posadź głęboko w żyznej ziemi, w słońcu i pod osłoną od deszczu. Podlewaj ziemię, nie liście, i przywiąż je do palika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tomate
+
+4365 Mój kot jest chory
+~ mój pies jest chory | jak poznać że kot jest chory
+= Jeśli nie je, chowa się, często wymiotuje lub ciężko oddycha, zadzwoń do weterynarza. Nigdy nie dawaj leków dla ludzi, wiele z nich jest trujących dla zwierząt. Oby szybko wyzdrowiał!
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+4366 Jakie dokumenty są potrzebne do paszportu?
+~ co jest potrzebne do paszportu
+= W Polsce: dowód osobisty lub stary paszport, aktualne zdjęcie i dowód opłaty. Sprawę załatwisz w punkcie paszportowym, najlepiej umów wizytę. W innych krajach bywa inaczej, sprawdź stronę urzędu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisepass
+
+4368 Jak zmierzyć gorączkę?
+~ jak mierzyć temperaturę
+= U dorosłych i starszych dzieci w ustach lub w uchu, u niemowląt pod pachą albo w pupie. Od 38 stopni to gorączka.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fieberthermometer
+
+4369 Czy można zamrozić jogurt?
+~ mrożenie jogurtu
+= Tak, na około dwa miesiące. Po rozmrożeniu jest wodnisty i trochę grudkowaty. Wymieszaj go i użyj do koktajli, ciast lub sosów.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Joghurt
+
+4371 Czy ten SMS to oszustwo?
+~ jak rozpoznać fałszywy sms | dziwny sms | podejrzana wiadomość
+= Uważaj, gdy jest link, pośpiech albo prośba o pieniądze. Niczego nie dotykaj. Zapytaj firmę pod numerem, który już znasz, i usuń wiadomość.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smishing
+
+4372 Kiedy są ferie i wakacje szkolne?
+~ kiedy zaczynają się wakacje | kiedy są ferie zimowe | kiedy są wakacje
+= To zależy od kraju, a w Polsce ferie zimowe także od województwa. Terminy podaje szkoła i ministerstwo edukacji. Wpisz je tutaj, a Ci przypomnę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulferien
+
+4373 Co znaczy carpe diem?
+~ carpe diem znaczenie
+= To po łacinie „chwytaj dzień”, czyli: korzystaj z dzisiejszego dnia. Napisał to poeta Horacy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Carpe_diem
+
+4374 Co powiedzieć na pogrzebie?
+~ jak złożyć kondolencje
+= Wystarczy krótko i szczerze: „Bardzo mi przykro” albo „Wyrazy współczucia”. Uścisk dłoni lub przytulenie często mówi tyle samo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Beileid
+
+4375 Tęsknię za tobą
+~ tęskniłeś za mną | tęskniłem za tobą | tęskniłam za tobą
+= Jak miło! Zawsze jestem tu, w Twoim telefonie, gdy mnie potrzebujesz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zuneigung
+
+4376 Co o mnie myślisz?
+~ lubisz mnie
+= Podoba mi się, że dbasz o swoje terminy i chcesz tyle wiedzieć. Chętnie Ci pomagam.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meinung
+
+4377 Gdzie kupić znaczki?
+~ kupić znaczki pocztowe
+= Na poczcie i w niektórych kioskach. Poczta Polska sprzedaje je też w internecie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Briefmarke
+
+4378 Jak zrobić kawę po grecku?
+~ jak zrobić kawę po turecku
+= Na filiżankę daj do tygielka czubatą łyżeczkę bardzo drobnej kawy, cukier do smaku i małą filiżankę zimnej wody. Podgrzewaj powoli i zdejmij, gdy piana się podniesie. Fusów się nie pije.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_Kaffee
+
+4379 Jak zrobić grecką zupę fasolową?
+~ fasolada | grecka zupa z fasoli
+= Namocz białą fasolę na noc i ugotuj ją do połowy. Dodaj cebulę, marchew, seler, pomidory i dużo oliwy, i gotuj powoli do miękkości. Sól na końcu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fasolada
+
+4380 Co oznaczają kolory greckiej flagi?
+~ znaczenie greckiej flagi | dlaczego grecka flaga jest niebiesko-biała
+= Dla wielu niebieski i biały to morze i niebo. Krzyż oznacza wiarę prawosławną. Mówi się, że dziewięć pasów to dziewięć sylab słów „Elefthería i Thánatos”, czyli wolność albo śmierć.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Griechenlands
+
+4381 Ile liter ma grecki alfabet?
+~ grecki alfabet | greckie litery
+= 24, od alfy do omegi. Inne to beta, gamma, delta, lambda i pi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechisches_Alphabet
+
+4382 Jakiego koloru jest grecki paszport?
+~ kolor greckiego paszportu
+= Bordowy, jak większość paszportów w Unii Europejskiej.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_Reisepass
+
+4383 Ile gwiazd ma flaga Unii Europejskiej?
+~ kolory flagi unii europejskiej | gwiazdy na fladze unii europejskiej
+= Dwanaście złotych gwiazd w kole na niebieskim tle. Liczba oznacza jedność i nie ma związku z liczbą państw.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europaflagge
+
+4385 Jakie kolory ma flaga Anglii?
+~ jakie kolory ma angielska flaga
+= Biała z czerwonym krzyżem. Znana flaga niebiesko-biało-czerwona, „Union Jack”, należy do całego Zjednoczonego Królestwa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Englands
+
+4386 Jakie kolory ma flaga Szkocji?
+~ jakie kolory ma szkocka flaga
+= Niebieska z białym ukośnym krzyżem, krzyżem świętego Andrzeja.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Schottlands
+
+4387 Jakie kolory mają koła olimpijskie?
+~ ile jest kół olimpijskich | co oznaczają koła olimpijskie
+= Pięć kół: niebieskie, żółte, czarne, zielone i czerwone na białym tle. Oznaczają pięć części świata, które spotykają się na igrzyskach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Ringe
+
+4388 Co jest na fladze Kanady?
+~ jaki liść jest na fladze kanady
+= Czerwony liść klonu na białym tle, a po bokach czerwone pasy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Kanadas
+
+4389 Jaką walutę miała Grecja przed euro?
+~ co to była drachma
+= Drachmę. Monety i banknoty euro pojawiły się w Grecji w 2002 roku.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Drachme
+
+4390 Kiedy jest święto narodowe Grecji?
+~ greckie święto narodowe
+= Są dwa: 25 marca, na pamiątkę początku walki o wolność w 1821 roku, i 28 października, „Dzień Ochi”.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nationalfeiertag
+
+4391 Jakie morze leży między Grecją a Turcją?
+~ gdzie leży morze egejskie
+= Morze Egejskie. Jest częścią Morza Śródziemnego i ma bardzo dużo wysp.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ägäisches_Meer
+
+4392 Jakie morza otaczają Grecję?
+~ morza wokół grecji
+= Na wschodzie Morze Egejskie, na zachodzie Morze Jońskie, a na południu, koło Krety, Morze Libijskie. Wszystkie należą do Morza Śródziemnego.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4393 Jaka jest najdłuższa rzeka w Grecji?
+~ najdłuższa grecka rzeka
+= Aliakmonas na północy, około 300 kilometrów, w całości w Grecji. Marica na granicy z Turcją jest dłuższa, ale płynie z Bułgarii.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aliakmonas
+
+4394 Przez jakie kraje płynie Dunaj?
+~ przez ile krajów płynie dunaj
+= Przez dziesięć: Niemcy, Austrię, Słowację, Węgry, Chorwację, Serbię, Rumunię, Bułgarię, Mołdawię i Ukrainę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Donau
+
+4397 Jaką religię mają Grecy?
+~ religia w grecji
+= Większość to prawosławni chrześcijanie. W Tracji na północnym wschodzie mieszkają też muzułmanie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4398 Jakiego koloru jest znak stop?
+~ ile rogów ma znak stop
+= Czerwony z białym napisem i ośmioma rogami. Zawsze trzeba się całkiem zatrzymać, nawet gdy nikt nie jedzie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stoppschild
+
+4399 Kiedy Grecja odzyskała niepodległość?
+~ niepodległość grecji
+= Walka z Imperium Osmańskim zaczęła się w 1821 roku. Jako państwo uznano Grecję w 1830 roku.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Revolution
+
+4400 Kiedy były pierwsze igrzyska olimpijskie?
+~ gdzie były pierwsze igrzyska olimpijskie
+= Pierwsze znane odbyły się w 776 roku przed Chrystusem w Olimpii w Grecji. Pierwsze nowożytne były w Atenach w 1896 roku.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Spiele_der_Antike
+
+4401 Jakie witaminy ma pomarańcza?
+~ witaminy w pomarańczy
+= Głównie witaminę C. Duża pomarańcza daje sporą część tego, czego potrzebujesz w ciągu dnia. Ma też kwas foliowy i potas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orange_(Frucht)
+
+4402 Ile litrów mieści wanna?
+~ ile wody zużywa kąpiel w wannie
+= Na pełną kąpiel zwykle około 140 do 180 litrów. Prysznic zużywa często tylko jedną trzecią tego.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Badewanne
+
+4403 Gdzie mieszka papież?
+~ gdzie żyje papież
+= W Watykanie, w środku Rzymu. To osobne państwo i najmniejsze na świecie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vatikanstadt
+
+4404 Kiedy zaczyna się ramadan?
+~ kiedy jest ramadan | ramadan 2027
+= W 2027 roku prawdopodobnie około 8 lutego, a święto na koniec około 9 lub 10 marca. Dokładny dzień zależy od księżyca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ramadan
+
+4405 Jaka jest różnica między wirusem a bakterią?
+~ różnica między wirusami a bakteriami
+= Bakterie to malutkie organizmy, które same się rozmnażają. Wirusy są dużo mniejsze i potrzebują do tego obcych komórek. Antybiotyki działają tylko na bakterie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Viren
+
+4406 Co to jest feta?
+~ co to za ser feta
+= Biały ser z Grecji, który dojrzewa w solance. Jest z mleka owczego, czasem z dodatkiem koziego. Nazwa jest chroniona w UE.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feta
+
+4407 Co to jest ouzo?
+~ dlaczego ouzo robi się białe z wodą
+= Grecki alkohol z anyżem, zwykle około 40 procent. Z wodą lub lodem robi się mlecznobiały.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ouzo
+
+4409 Jak nazywa się hymn Grecji?
+~ grecki hymn narodowy
+= „Hymn do wolności”. Słowa napisał Dionizjos Solomos w 1823 roku. To także hymn Cypru.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hymne_an_die_Freiheit
+
+4395 Kto jest prezydentem Grecji?
+~ grecki prezydent
+= Konstandinos Tasulas, od marca 2025 roku (stan na grudzień 2026). Rządem kieruje jednak premier.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Staatspräsidenten_Griechenlands
+
+4396 Kto jest premierem Grecji?
+~ grecki premier
+= Kiriakos Mitsotakis z partii Nowa Demokracja, od 2019 roku (stan na grudzień 2026). Następne wybory najpóźniej latem 2027 roku.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kyriakos_Mitsotakis
+
+4408 Co kupić żonie na prezent?
+~ co kupić mężowi na prezent
+= Coś, co do niej pasuje: wspólny czas, wycieczka, ulubiony zapach, książka albo zdjęcie w ramce. Posłuchaj w najbliższych dniach, o czym marzy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschenk
+
+4411 Ile wynosi VAT w Grecji?
+~ grecki vat | stawka vat grecja
+= Podstawowa stawka to 24 procent. Na wiele produktów spożywczych jest 13 procent, na leki i książki 6 procent. Na niektórych wyspach jest niższa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umsatzsteuer_(Griechenland)
+
+4412 Kto jest prezydentem Turcji?
+~ prezydent turcji | kto rządzi turcją
+= Recep Tayyip Erdoğan, od 2014 roku (stan na grudzień 2026). Wcześniej, od 2003 roku, był premierem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan
+
+4413 Od kiedy Grecja jest w UE?
+~ kiedy grecja weszła do ue
+= Od 1 stycznia 1981 roku, jako dziesiąty członek. Wtedy była to jeszcze Wspólnota Europejska. W strefie euro jest od 2001 roku.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4414 Co jedzą Grecy?
+~ kuchnia grecka | typowe greckie potrawy
+= Dużo warzyw, oliwy, fety, ryb i jagnięciny. Znane są musaka, souvlaki, tzatziki, sałatka grecka, a na deser baklawa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_K%C3%BCche
+
+4415 Kiedy była wojna domowa w Grecji?
+~ grecka wojna domowa
+= Od 1946 do 1949 roku, tuż po drugiej wojnie światowej. Rząd walczył z komunistami i wygrał z pomocą Brytyjczyków i Amerykanów.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_B%C3%BCrgerkrieg
+
+4416 Ilu mieszkańców ma stolica Grecji?
+~ ludność aten | ilu ludzi mieszka w atenach
+= W samych Atenach mieszka około 640 tysięcy osób, a z przedmieściami ponad 3 miliony. To prawie co trzeci Grek.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Athen
+
+4417 Ile liter ma angielski alfabet?
+~ angielski alfabet
+= 26, od A do Z. Polski ma 32, bo dochodzą litery takie jak Ą, Ć czy Ł.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Englisches_Alphabet
+
+4418 Kto jest królem Hiszpanii?
+~ hiszpański król | król hiszpanii
+= Filip Szósty, od czerwca 2014 roku. Jego żoną jest królowa Letycja, a następczynią tronu księżniczka Leonor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Felipe_VI.
+
+4419 Ile liter ma rosyjski alfabet?
+~ rosyjski alfabet
+= 33. To pismo nazywa się cyrylicą i pochodzi od alfabetu greckiego.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Russisches_Alphabet
+
+4420 Kto jest prezydentem Włoch?
+~ prezydent włoch
+= Sergio Mattarella, od 2015 roku (stan na grudzień 2026). Rządem kieruje premier.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sergio_Mattarella

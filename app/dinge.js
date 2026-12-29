@@ -332,6 +332,9 @@ Chamäleon|in|wa,rw|af|3-8`;
     if ((m = X.long.exec(s))) { i = (m[1] === X.lw) === (m[2] !== X.nw) ? 1 : 3; d = next(i); return up(X.longT.replace("{d}", long(d)).replace("{n}", till(d))); }
     return null;
   }
+  // für dinge7.js (die anderen sieben Sprachen)
+  root.livoZoo = { list: ANIMALS.split("\n").map(function (r) { var c = r.split("|"); return { de: c[0].split("/")[0], legs: c[3], eggs: c[4], fly: c[5], swim: c[6], cls: c[7] }; }), facts: {} };
+  ZOO.split("\n").forEach(function (r) { var c = r.split("|"); root.livoZoo.facts[c[0]] = c.slice(1); });
   root.livoDinge = function (text, at) {
     var l = typeof LANG !== "undefined" ? LANG : "de", X = Q[l], s = norm(text), m, a, i, v, k;
     if (!X || !s || s.length > 90) return null;

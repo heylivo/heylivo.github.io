@@ -247,7 +247,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Marathonlauf
 
 1343 Wie oft sind Olympische Spiele?
-~ olympische spiele | olympia wie oft | wann sind olympische spiele | olympia alle wie viele jahre | olympiade | wann waren die ersten olympischen spiele
+~ olympische spiele | olympia wie oft | wann sind olympische spiele | olympia alle wie viele jahre | olympiade
 = Sommerspiele und Winterspiele finden jeweils alle vier Jahre statt. Die ersten Spiele der Neuzeit waren 1896.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Olympische_Spiele
@@ -1111,7 +1111,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Nettoentgelt
 
 1488 Wie hoch ist die Mehrwertsteuer?
-~ mehrwertsteuer | umsatzsteuer | mehrwertsteuer deutschland | wie viel prozent mehrwertsteuer | mehrwertsteuer lebensmittel | ermäßigte mehrwertsteuer | wann 7 prozent mehrwertsteuer
+~ mehrwertsteuer | umsatzsteuer | mehrwertsteuer deutschland | wie viel prozent mehrwertsteuer | mehrwertsteuer lebensmittel | ermäßigte mehrwertsteuer | wann 7 prozent mehrwertsteuer | wie hoch ist die deutsche mehrwertsteuer
 = In Deutschland 19 Prozent, für die meisten Lebensmittel, Bücher und Zeitungen 7 Prozent.
 > -
 # Umsatzsteuergesetz | https://www.gesetze-im-internet.de/ustg_1980/__12.html | DE
@@ -1609,7 +1609,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich
 
 1571 Wie viele Bundesstaaten haben die USA?
-~ bundesstaaten usa | wie viele bundesstaaten hat amerika | größter bundesstaat usa | warum hat die us flagge 50 sterne | sterne us flagge | streifen us flagge bedeutung | was ist der größte bundesstaat der usa
+~ bundesstaaten usa | wie viele bundesstaaten hat amerika | größter bundesstaat usa | warum hat die us flagge 50 sterne | wie viele sterne hat die amerikanische flagge | sterne us flagge | streifen us flagge bedeutung | was ist der größte bundesstaat der usa
 = 50, darum hat die Flagge 50 Sterne. Der größte ist Alaska. Die 13 Streifen stehen für die Gründerkolonien.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vereinigte_Staaten
@@ -4909,7 +4909,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Salto_Ángel
 
 3287 Was ist der höchste Berg in Griechenland?
-~ olymp | höchster berg griechenlands | berg der götter | olymp höhe | mytikas
+~ olymp | höchster berg griechenlands | berg der götter | olymp höhe | mytikas | wie heißt der höchste griechische berg | höchster griechischer berg
 = Der Olymp mit rund 2.918 Metern. In der Sage wohnten dort die Götter um Zeus.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Olymp
@@ -5389,7 +5389,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kanton_(Schweiz)
 
 3674 Welche Sprachen spricht man in der Schweiz?
-~ sprachen schweiz | landessprachen schweiz | rätoromanisch | schweizerdeutsch | spricht man in genf deutsch
+~ sprachen schweiz | landessprachen schweiz | rätoromanisch | schweizerdeutsch | spricht man in genf deutsch | welche sprache sprechen die schweizer | was spricht man in der schweiz
 = Vier: Deutsch, Französisch, Italienisch und Rätoromanisch. Am häufigsten ist Deutsch, in Genf und Lausanne spricht man Französisch.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schweiz
@@ -6781,7 +6781,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gitarre
 
 4324 Welche Farben hat eine Ampel?
-~ farben der ampel | was bedeuten die farben der ampel
+~ farben der ampel | was bedeuten die farben der ampel | welche farben hat die ampel | welche farbe hat die ampel
 = Rot, Gelb und Grün. Rot heißt anhalten, Gelb heißt warten, Grün heißt fahren, wenn der Weg frei ist.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ampel
@@ -7091,3 +7091,237 @@
 = Weiche weiße Bohnen über Nacht ein und koch sie halb gar. Dann Zwiebeln, Karotten, Sellerie, Tomaten und reichlich Olivenöl dazu und weich köcheln. Salz erst am Ende.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fasolada
+
+4380 Was bedeuten die Farben der griechischen Flagge?
+~ bedeutung griechische flagge | warum ist die griechische flagge blau weiß | wofür steht das kreuz auf der griechischen flagge | was bedeuten die streifen der griechischen flagge
+= Blau und Weiß stehen für viele für das Meer und den Himmel. Das Kreuz steht für den christlich-orthodoxen Glauben. Die neun Streifen sollen für die neun Silben von „Elefthería i Thánatos“ stehen, das heißt Freiheit oder Tod.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Griechenlands
+
+4381 Wie viele Buchstaben hat das griechische Alphabet?
+~ griechisches alphabet | griechische buchstaben | wie heißen die griechischen buchstaben
+= 24, von Alpha bis Omega. Dazu gehören zum Beispiel Beta, Gamma, Delta, Lambda und Pi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechisches_Alphabet
+
+4382 Welche Farbe hat ein griechischer Pass?
+~ farbe griechischer reisepass | wie sieht der griechische reisepass aus
+= Weinrot, wie die meisten Pässe in der EU.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_Reisepass
+
+4383 Wie viele Sterne hat die EU-Flagge?
+~ welche farben hat die flagge der eu | wie sieht die europaflagge aus | sterne europaflagge | was bedeuten die sterne auf der europaflagge
+= Zwölf goldene Sterne im Kreis auf blauem Grund. Die Zahl steht für Einheit und hat nichts mit der Zahl der Länder zu tun.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europaflagge
+
+4385 Welche Farben hat die Flagge von England?
+~ wie sieht die englische flagge aus | welche farben hat die englische flagge
+= Weiß mit einem roten Kreuz. Die bekannte Flagge in Blau, Weiß und Rot, der „Union Jack“, gehört zu ganz Großbritannien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Englands
+
+4386 Welche Farben hat die Flagge von Schottland?
+~ welche farben hat die schottische flagge | wie sieht die schottische flagge aus
+= Blau mit einem weißen schrägen Kreuz, dem Andreaskreuz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Schottlands
+
+4387 Welche Farben hat die olympische Flagge?
+~ farben der olympischen ringe | was bedeuten die olympischen ringe
+= Fünf Ringe in Blau, Gelb, Schwarz, Grün und Rot auf weißem Grund. Sie stehen für die fünf Erdteile, die bei den Spielen zusammenkommen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Ringe
+
+4388 Was ist auf der kanadischen Flagge?
+~ kanadische flagge blatt | welches blatt ist auf der flagge von kanada
+= Ein rotes Ahornblatt auf weißem Grund, links und rechts ein roter Streifen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Kanadas
+
+4389 Welche Währung hatte Griechenland vor dem Euro?
+~ was war die drachme | wann kam der euro nach griechenland | alte griechische währung
+= Die Drachme. Seit 2002 zahlt man in Griechenland mit Euro-Münzen und Euro-Scheinen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Drachme
+
+4390 Wann ist der griechische Nationalfeiertag?
+~ griechischer nationalfeiertag | wann ist nationalfeiertag in griechenland | was ist der ochi tag
+= Es gibt zwei: den 25. März, an dem man an den Beginn des Freiheitskampfes von 1821 denkt, und den 28. Oktober, den „Ochi-Tag“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nationalfeiertag
+
+4391 Welches Meer liegt zwischen Griechenland und der Türkei?
+~ wo liegt die ägäis | was ist die ägäis
+= Die Ägäis. Sie ist ein Teil des Mittelmeers mit sehr vielen Inseln.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ägäisches_Meer
+
+4392 Welche Meere umgeben Griechenland?
+~ an welchen meeren liegt griechenland
+= Im Osten die Ägäis, im Westen das Ionische Meer und im Süden, bei Kreta, das Libysche Meer. Alle gehören zum Mittelmeer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4393 Wie heißt der längste Fluss in Griechenland?
+~ längster fluss griechenlands
+= Der Aliakmonas im Norden, mit rund 300 Kilometern. Er fließt nur durch Griechenland. Die Maritsa an der Grenze zur Türkei ist länger, kommt aber aus Bulgarien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aliakmonas
+
+4394 Durch welche Länder fließt die Donau?
+~ durch wie viele länder fließt die donau | an welchen ländern liegt die donau
+= Durch zehn: Deutschland, Österreich, die Slowakei, Ungarn, Kroatien, Serbien, Rumänien, Bulgarien, Moldau und die Ukraine.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Donau
+
+4397 Welche Religion haben die Griechen?
+~ religion in griechenland | woran glauben die griechen
+= Die meisten sind griechisch-orthodoxe Christen. In Thrakien im Nordosten leben auch Muslime.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4398 Welche Farbe hat ein Stoppschild?
+~ wie viele ecken hat ein stoppschild | wie sieht ein stoppschild aus | was bedeutet ein stoppschild
+= Rot mit weißer Schrift und acht Ecken. Hier musst du immer ganz anhalten, auch wenn niemand kommt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stoppschild
+
+4399 Wann wurde Griechenland unabhängig?
+~ griechische unabhängigkeit | seit wann ist griechenland unabhängig
+= Der Freiheitskampf gegen das Osmanische Reich begann 1821. Als eigener Staat wurde Griechenland 1830 anerkannt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Revolution
+
+4400 Wann waren die ersten Olympischen Spiele?
+~ wo waren die ersten olympischen spiele | olympische spiele antike
+= Die ersten bekannten waren 776 vor Christus in Olympia in Griechenland. Die ersten Spiele der Neuzeit waren 1896 in Athen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Spiele_der_Antike
+
+4401 Welche Vitamine hat eine Orange?
+~ vitamine orange | sind orangen gesund
+= Vor allem Vitamin C. Eine große Orange deckt etwa den halben Tag oder mehr. Dazu kommen Folsäure und Kalium.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orange_(Frucht)
+
+4402 Wie viele Liter passen in eine Badewanne?
+~ liter badewanne | wie viel wasser braucht ein vollbad
+= Für ein Vollbad meist etwa 140 bis 180 Liter. Beim Duschen verbrauchst du oft nur ein Drittel davon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Badewanne
+
+4403 Wo wohnt der Papst?
+~ wo lebt der papst
+= In der Vatikanstadt, mitten in Rom. Sie ist ein eigener Staat und der kleinste der Welt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vatikanstadt
+
+4404 Wann beginnt der Ramadan?
+~ wann ist ramadan | ramadan 2027 | wann ist das zuckerfest | wann endet der ramadan
+= 2027 voraussichtlich um den 8. Februar. Das Zuckerfest ist dann um den 9. oder 10. März. Der genaue Tag hängt vom Mond ab und wird erst kurz vorher bestätigt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ramadan
+
+4405 Was ist der Unterschied zwischen Virus und Bakterie?
+~ unterschied viren und bakterien | was ist der unterschied zwischen viren und bakterien
+= Bakterien sind winzige Lebewesen und können sich selbst vermehren. Viren sind viel kleiner und brauchen dafür fremde Zellen. Antibiotika helfen nur gegen Bakterien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Viren
+
+4406 Was ist Feta?
+~ woraus ist feta | was ist fetakäse
+= Ein weißer Käse aus Griechenland, der in Salzlake reift. Er ist aus Schafsmilch, manchmal mit etwas Ziegenmilch. Der Name ist in der EU geschützt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feta
+
+4407 Was ist Ouzo?
+~ warum wird ouzo mit wasser milchig | wie viel alkohol hat ouzo
+= Ein Schnaps mit Anis aus Griechenland, meist mit rund 40 Prozent Alkohol. Mit Wasser oder Eis wird er milchig weiß.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ouzo
+
+4409 Wie heißt die griechische Nationalhymne?
+~ griechische nationalhymne | nationalhymne von griechenland
+= „Hymne an die Freiheit“, auf Griechisch „Ýmnos is tin Eleftherían“. Den Text schrieb Dionysios Solomos 1823. Auch Zypern singt sie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hymne_an_die_Freiheit
+
+4395 Wer ist der griechische Präsident?
+~ präsident von griechenland | wie heißt der griechische präsident
+= Konstantinos Tasoulas, seit März 2025 (Stand Dezember 2026). Die Regierung führt aber der Ministerpräsident.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Staatspräsidenten_Griechenlands
+
+4396 Wer ist der griechische Ministerpräsident?
+~ ministerpräsident von griechenland | wer regiert griechenland | premierminister griechenland
+= Kyriakos Mitsotakis von der Partei Nea Dimokratia, seit 2019 (Stand Dezember 2026). Die nächste Wahl ist regulär spätestens im Sommer 2027.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kyriakos_Mitsotakis
+
+4408 Was soll ich meiner Frau schenken?
+~ was schenke ich meinem mann | was schenke ich meiner freundin | geschenkidee partner
+= Etwas, das zu ihr passt: gemeinsame Zeit, ein Ausflug, ihr Lieblingsduft, ein Buch oder ein Foto im Rahmen. Hör in den nächsten Tagen genau hin, was sie sich wünscht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschenk
+
+4411 Wie hoch ist die griechische Mehrwertsteuer?
+~ mehrwertsteuer griechenland | wie hoch ist die mehrwertsteuer in griechenland
+= Normal sind es 24 Prozent. Für viele Lebensmittel gelten 13 Prozent, für Medikamente und Bücher 6 Prozent. Auf einigen Inseln ist sie niedriger.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umsatzsteuer_(Griechenland)
+
+4412 Wer ist der türkische Präsident?
+~ präsident der türkei | wer regiert die türkei
+= Recep Tayyip Erdoğan, seit 2014 (Stand Dezember 2026). Davor war er ab 2003 Ministerpräsident.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan
+
+4413 Seit wann ist Griechenland in der EU?
+~ wann ist griechenland der eu beigetreten | eu beitritt griechenland
+= Seit dem 1. Januar 1981, als zehntes Mitglied. Die Gemeinschaft hieß damals noch EG. Den Euro hat Griechenland seit 2001.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4414 Was essen die Griechen gerne?
+~ typisch griechisches essen | griechische küche | griechische spezialitäten
+= Viel Gemüse, Olivenöl, Feta, Fisch und Lamm. Bekannt sind Moussaka, Souvlaki, Tzatziki, Bauernsalat und als Süßes Baklava und Loukoumades.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_K%C3%BCche
+
+4415 Wann war der griechische Bürgerkrieg?
+~ bürgerkrieg in griechenland
+= Von 1946 bis 1949, gleich nach dem Zweiten Weltkrieg. Die Regierung kämpfte gegen die Kommunisten und gewann mit Hilfe von Briten und Amerikanern.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_B%C3%BCrgerkrieg
+
+4416 Wie viele Einwohner hat die griechische Hauptstadt?
+~ einwohner athen | wie viele menschen leben in athen
+= In der Stadt Athen selbst leben rund 640.000 Menschen, mit allen Vororten über 3 Millionen. Das ist fast jeder dritte Grieche.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Athen
+
+4417 Wie viele Buchstaben hat das englische Alphabet?
+~ englisches alphabet
+= 26, von A bis Z. Umlaute wie Ä, Ö und Ü und das ß gibt es im Englischen nicht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Englisches_Alphabet
+
+4418 Wer ist der spanische König?
+~ könig von spanien | wie heißt der spanische könig
+= Felipe der Sechste, seit Juni 2014. Seine Frau ist Königin Letizia, die Kronprinzessin heißt Leonor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Felipe_VI.
+
+4419 Wie viele Buchstaben hat das russische Alphabet?
+~ russisches alphabet
+= 33. Die Schrift heißt Kyrillisch und ist aus dem griechischen Alphabet entstanden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Russisches_Alphabet
+
+4420 Wie heißt der italienische Präsident?
+~ präsident von italien | italienischer präsident
+= Sergio Mattarella, seit 2015 (Stand Dezember 2026). Die Regierung führt aber der Ministerpräsident.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sergio_Mattarella

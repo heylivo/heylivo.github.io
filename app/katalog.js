@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 140; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 141; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -784,7 +784,7 @@
     return best;
   }
   function byNr(i) { var d = data[lang()]; return d && d.list.filter(function (y) { return y.r.i === i; })[0]; }
-  function free(r) { return r && ((root.livoLern && livoLern.blocked("k", r.i)) || barred(r) || (askedNow && root.livoAlltag && livoAlltag.odd(askedNow, r.f, r.a))) ? null : r; } // odd: "größer als" kommt im Eintrag nicht vor
+  function free(r) { return r && ((root.livoLern && livoLern.blocked("k", r.i)) || barred(r) || (askedNow && root.livoAlltag && livoAlltag.odd(askedNow, r.f, r.a)) || (askedNow && root.livoWoOther && livoWoOther(askedNow, r.f, r.a))) ? null : r; } // odd: "größer als" kommt im Eintrag nicht vor
   // Von vielen abgelehnt (automation/wissen/livo_wissen.mjs schreibt fragen/sperre.json): { de: [["frage", 39]] }
   var ban = null, askedNow = "";
   function barred(r) {

@@ -107,7 +107,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rhein
 
 1320 Eyfel Kulesi kaç metre?
-~ eyfel kulesinin yüksekliği | eyfel kulesi nerede | paris kulesi
+~ eyfel kulesinin yüksekliği | paris kulesi
 = Anteniyle 330 metre. Paris'tedir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
@@ -1931,7 +1931,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rippe
 
 1858 Kalp günde kaç kez atar?
-~ kalp kaç gram | kalp nerede | günde kaç kalp atışı
+~ kalp kaç gram | günde kaç kalp atışı
 = Dakikada yaklaşık 70 atışla yaklaşık 100.000 kez. Göğsün neredeyse ortasında, biraz solda durur ve yaklaşık 300 gramdır.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Herz
@@ -5673,3 +5673,891 @@
 = Çoğunlukla dallarda, çalılarda veya ağaç kovuklarında iyi saklanmış olarak. Ördekler sık sık su üstünde uyur. Kuşların çoğu yuvayı yalnızca yavrulamak için kullanır.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vögel
+
+4262 Muz nerede yetişir?
+~ muz nereden gelir | muz ağaçta mı yetişir
+= Hindistan ve Ekvador gibi sıcak ve nemli ülkelerde, Türkiye'de de Anamur ve Alanya çevresinde. Ağaçta değil, uzun bitkilerde yetişir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bananen
+
+4263 Kahve nerede yetişir?
+~ kahve hangi ülkelerde yetişir
+= Ekvatora yakın sıcak ülkelerde, en çok Brezilya ve Vietnam'da. Çekirdekler kırmızı meyvelerin tohumlarıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffee
+
+4264 Çay nerede yetişir?
+~ çay hangi ülkelerde yetişir
+= En çok Çin, Hindistan, Kenya ve Sri Lanka'da. Türkiye'de Rize çevresinde yetişir. Yeşil ve siyah çay aynı bitkiden gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tee
+
+4265 Zeytin nerede yetişir?
+~ zeytin nereden gelir
+= En çok Akdeniz çevresinde: İspanya, İtalya, Yunanistan, Türkiye ve Tunus'ta. Bir zeytin ağacı yüzlerce yıl yaşayabilir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olivenbaum
+
+4266 Portakal nerede yetişir?
+~ portakal nereden gelir
+= İspanya, İtalya, Yunanistan, Türkiye ve Brezilya gibi sıcak ülkelerde ağaçta yetişir. Akdeniz çevresinde en çok kışın olgunlaşır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orange_(Frucht)
+
+4267 Patates toprağın altında mı yetişir?
+~ patates nerede yetişir | patates nasıl yetişir
+= Evet. Patates toprağın altında büyüyen bir yumrudur. Bir bitki genelde on kadar patates verir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
+
+4268 Pirinç suda mı yetişir?
+~ pirinç nerede yetişir | pirinç neden suda yetişir
+= Çoğunlukla evet, su basmış tarlalarda. Su, yabani otları önler. Pirincin çoğu Hindistan ve Çin'den gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reis
+
+4269 Çilek ağaçta mı yetişir?
+~ çilek nerede yetişir
+= Hayır. Çilek yere yakın, alçak bitkilerde yetişir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdbeeren
+
+4271 Yer fıstığı kuruyemiş midir?
+~ yer fıstığı nedir | fıstık nerede yetişir
+= Botanikte hayır. Yer fıstığı, fasulye ve bezelye gibi bir baklagildir. Toprağın altında olgunlaşır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdnuss
+
+4272 Ekmek neyden yapılır?
+~ ekmeğin içinde ne var | ekmek için ne lazım
+= Un, su ve tuzdan. Maya hamuru kabartır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brot
+
+4273 Peynir neyden yapılır?
+~ peynir nasıl yapılır | peynir nasıl yapılıyor
+= Sütten, çoğunlukla inek, koyun veya keçi sütünden. Peynir mayası sütü koyulaştırır, suyu süzülür ve peynir olgunlaşır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4274 Tereyağı nasıl yapılır?
+~ tereyağı neyden yapılır
+= Kremadan veya yoğurttan. Yağ topaklanana kadar çırpılır. Kalan sıvı yayık ayranıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Butter
+
+4275 Süt nereden gelir?
+~ sütü kim verir
+= Çoğunlukla ineklerden, ama keçi ve koyunlardan da. Bir inek ancak buzağısı olduktan sonra süt verir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milch
+
+4277 Yağmur nereden gelir?
+~ yağmur neden yağar | yağmur nasıl oluşur
+= Güneş suyu, en çok da denizi buharlaştırır. Yukarıda hava soğuktur, buhar damlacık ve bulut olur. Damlalar yeterince ağırlaşınca yağmur yağar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4278 Kar yenir mi?
+~ kar yemek zararlı mı
+= Biraz taze, beyaz kar genelde zarar vermez. Yoldaki karı ve sarı ya da gri karı yeme. İçme suyunun yerini tutmaz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnee
+
+4279 Buz soğuk mu?
+~ buz kaç derece
+= Evet. Su 0 derecede donar. Buzluktaki buz genelde eksi 18 derece civarındadır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eis
+
+4280 Tahta suda yüzer mi?
+~ odun suda yüzer mi | tahta neden batmaz
+= Evet, neredeyse bütün ağaçlar sudan hafiftir. Sadece abanoz gibi çok ağır olanlar batar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4281 Çikolata güneşte erir mi?
+~ çikolata kaç derecede erir
+= Evet. Çikolata yaklaşık 30 ile 35 derecede yumuşar. Bu yüzden elde de erir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4282 Hangisi daha ağır, bir kilo tüy mü bir kilo demir mi?
+~ bir kilo pamuk mu bir kilo demir mi ağır
+= İkisi aynı: bir kilo bir kilodur. Tüy sadece çok daha fazla yer kaplar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kilogramm
+
+4283 Hangisi daha sıcak, ateş mi su mu?
+~ ateş kaç derece
+= Ateş. Mum alevi bazı yerlerinde 1000 dereceyi geçer, su ise 100 derecede kaynar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuer
+
+4284 Önce şimşek mi gelir gök gürültüsü mü?
+~ gök gürültüsü neden şimşekten sonra gelir
+= Şimşek. Işık sesten çok daha hızlıdır. Gök gürültüsüne kadar saniyeleri say ve üçe böl: fırtınanın aşağı yukarı kaç kilometre uzakta olduğunu bulursun.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gewitter
+
+4285 Ay Dünya'dan büyük mü?
+~ ay ne kadar büyük
+= Hayır, çok daha küçük. Çapı yaklaşık 3500 kilometre, Dünya'nın dörtte birinden biraz fazla.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mond
+
+4286 Dünya yuvarlak mı?
+~ dünya düz mü | dünyanın şekli nedir
+= Evet, neredeyse top gibi. Kutuplarda sadece birazcık basıktır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdfigur
+
+4287 Mars'ta hayat var mı?
+~ marsta yaşam var mı
+= Şimdiye kadar bulunamadı. Eskiden orada sıvı su vardı, bu yüzden robotlar çok eski yaşam izleri arıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mars_(Planet)
+
+4288 Yıldız nedir?
+~ yıldızlar nedir | yıldızlar neden parlar
+= Kendi ışığını veren dev, sıcak bir gaz topu. Güneşimiz de bir yıldızdır, sadece çok daha yakındır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stern
+
+4289 Gece neden karanlık olur?
+~ gece ve gündüz nasıl oluşur | neden hava kararır
+= Çünkü Dünya döner. Gece bizim tarafımız Güneş'e arkasını döner, Güneş'in parladığı yerde ise gündüzdür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tag
+
+4290 Dünya kaç ton?
+~ dünyanın ağırlığı ne kadar | dünya ne kadar ağır
+= 6 sekstilyon tondan biraz az: yani 6 ve ardından 21 sıfır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erde
+
+4292 Almanya'nın ikinci büyük şehri hangisi?
+~ almanyanın en büyük ikinci şehri
+= Hamburg, yaklaşık 1,9 milyon nüfusuyla. Sadece Berlin daha büyüktür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Großstädte_in_Deutschland
+
+4293 Eyfel Kulesi nerede?
+~ eyfel kulesi hangi şehirde | eyfel kulesi hangi ülkede
+= Fransa'nın başkenti Paris'te, Seine Nehri'nin hemen yanında.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
+
+4294 Akropolis nerede?
+~ akropolis hangi şehirde
+= Atina'da, şehrin üstündeki bir kayalıkta. En ünlü tapınağı neredeyse 2500 yıllık Parthenon'dur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akropolis_(Athen)
+
+4295 Kuzey Denizi nerede?
+~ kuzey denizine hangi ülkelerin kıyısı var
+= Avrupa'nın kuzeybatısında: Büyük Britanya, Norveç, Danimarka, Almanya, Hollanda, Belçika ve Fransa arasında.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nordsee
+
+4296 Toskana nerede?
+~ toskana italyada mı
+= İtalya'nın ortasında. Merkezi Floransa'dır, Pisa ve Siena da ünlüdür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toskana
+
+4297 Beyaz Saray'da kim yaşar?
+~ beyaz saray nedir | beyaz saray nerede
+= Amerika Birleşik Devletleri başkanı ve ailesi. Washington'dadır ve başkanın çalışma yeridir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißes_Haus
+
+4298 Mickey Mouse kimdir?
+~ miki fare kimdir | mickey mouseun arkadaşları
+= Walt Disney'in büyük yuvarlak kulaklı çizgi film faresi. İlk büyük başarısı 1928'de geldi. Arkadaşları Minnie, Goofy, Donald ve Pluto'dur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Micky_Maus
+
+4299 Noel Baba nerede yaşar?
+~ noel baba nereli
+= Birçok çocuk Kuzey Kutbu'nda der. Finlandiya'da Laponya'da yaşadığı söylenir, onu bütün yıl Rovaniemi yakınında ziyaret edebilirsin. Aziz Nikolaos ise bugünkü Demre'de yaşamıştır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsmann
+
+4300 Kalp nerede?
+~ kalp hangi tarafta
+= Göğsün ortasında, biraz solda. Aşağı yukarı yumruğun kadardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herz
+
+4301 Doktor ne yapar?
+~ doktorlar ne yapar
+= Hastaları muayene eder, ne olduğunu bulur ve tedavi eder. Bunun için önce uzun yıllar okur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arzt
+
+4302 Fırıncı ne yapar?
+~ fırıncılar ne yapar
+= Ekmek, simit ve börek yapar. Çoğu, sabah her şey taze olsun diye gece yarısı işe başlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bäcker
+
+4303 Marangoz ne yapar?
+~ marangozlar ne yapar
+= Mobilya, kapı, pencere ve merdiven gibi ahşap şeyler yapar ve tamir eder.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tischler
+
+4304 İtfaiyeci ne yapar?
+~ itfaiye ne yapar | itfaiyeciler ne yapar
+= Yangın söndürür, insanları ve hayvanları kurtarır, kaza, fırtına ve sellerde yardım eder. Acil durumda 112'yi ara.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuerwehr
+
+4305 Arabaları kim tamir eder?
+~ tamirci ne yapar | oto tamircisi ne yapar
+= Oto tamircisi, serviste. Arızayı bulur, parça değiştirir ve arabanın güvenli olup olmadığına bakar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Automechaniker
+
+4306 Saçı kim keser?
+~ kuaför ne yapar | berber ne yapar
+= Kuaför veya berber. Saçı yıkar, keser, boyar ve şekil verir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friseur
+
+4307 Tatil için bavula ne koymalıyım?
+~ tatile giderken ne almalıyım | bavul listesi
+= Kimlik, para, kartlar, telefon ve şarj aleti, ilaçlar, diş fırçası, her havaya uygun giysi ve güneş kremi. Kimliğin veya pasaportun hâlâ geçerli mi, erkenden bak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisegepäck
+
+4309 Kek yapmak için ne gerekir?
+~ kek malzemeleri | pasta yapmak için ne lazım
+= Genelde un, şeker, yumurta, yağ ve kabartma tozu. Bir de kase, tartı, mikser ve kalıp.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backen
+
+4310 Kolada ne kadar şeker var?
+~ kolada kaç şeker var | bir bardak kolada kaç küp şeker var
+= 100 mililitrede yaklaşık 10,6 gram. 250 mililitrelik bir bardakta 27 gram kadar, yani yaklaşık dokuz küp şeker.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cola
+
+4312 Kuşkonmaz sağlıklı mı?
+~ kuşkonmaz faydalı mı
+= Evet. Kuşkonmazın yüzde 90'ından fazlası sudur, kalorisi azdır ve önemli bir vitamin olan folik asit bakımından zengindir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gemüsespargel
+
+4313 Balıkla ne içilir?
+~ balığın yanında ne içilir
+= Alkolsüz olarak limonlu su veya şalgam iyi gider. Alkol içenler genelde sek beyaz şarap veya rakı seçer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißwein
+
+4314 Çocuklarla ne oynayabilirim?
+~ çocuk oyunları | evde çocuk oyunları
+= Saklambaç, hafıza kartları, Uno, isim şehir, ya da battaniyelerden çadır kurmak. Yağmurlu günde oyun hamuru ve boya da güzeldir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spiel
+
+4315 Aşk nedir?
+~ sevgi nedir | aşk ne demek
+= Güçlü bir yakınlık ve sevgi duygusu. Çoğu zaman küçük şeylerde belli olur: dinlemek, yanında olmak ve onun mutluluğuna sevinmek.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liebe
+
+4316 Mutluluk nedir?
+~ nasıl mutlu olurum | insanı ne mutlu eder
+= Herkes için farklıdır. Araştırmalar hep aynı şeyi bulur: iyi ilişkiler, sağlık, hareket ve anlamlı bir uğraş insanı en çok mutlu eder.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glück
+
+4317 Lambam yanmıyor
+~ lamba yanmıyor | lambam çalışmıyor | ışık çalışmıyor
+= Önce ampule, sonra sigortaya bak. Sigorta yine atarsa kapalı bırak ve bir elektrikçi çağır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sicherung_(Elektrotechnik)
+
+4318 Bal nereden gelir?
+~ balı kim yapar | bal nasıl yapılır
+= Arılardan. Çiçeklerden nektar toplar, kovanda birbirlerine aktarır ve koyu, tatlı olana kadar petekte kuruturlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Honig
+
+4319 Bir fil kaç kilo?
+~ filin ağırlığı ne kadar
+= Afrika fili genelde 3 ile 6 ton arasıdır, erkekler dişilerden ağırdır. Yeni doğan bir fil bile 100 kilo kadardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4320 Filler zıplayabilir mi?
+~ fil zıplar mı
+= Hayır, yetişkin filler bunun için çok ağır. Ama hızlı yürürler, saatte yaklaşık 25 kilometre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4321 Balıkların kulağı var mı?
+~ balıklar duyar mı
+= Dışarıdan görünmez, ama başlarının içinde kulakları vardır ve duyarlar. Suyun hareketini de vücutlarının yanlarıyla hissederler.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4322 Odun yanar mı?
+~ odun kaç derecede yanar
+= Evet, kuru odun iyi yanar. Yaklaşık 300 derecede tutuşur. Islak odun duman çıkarır ve kötü yanar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4323 Gitarın kaç teli var?
+~ gitar telleri | gitar tellerinin adları
+= Genelde altı. En kalından en inceye: mi, la, re, sol, si ve mi. Bas gitarda çoğunlukla dört tel vardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gitarre
+
+4324 Trafik ışığının renkleri neler?
+~ trafik ışıkları ne anlama gelir
+= Kırmızı, sarı ve yeşil. Kırmızı dur, sarı hazırlan, yeşil yol açıksa geç demektir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ampel
+
+4325 Polisi nasıl ararım?
+~ polisin numarası kaç
+= Acil durumda 112'yi ara. Türkiye'de ve bütün Avrupa Birliği'nde geçerlidir ve ücretsizdir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Notruf
+
+4326 Su içmek sağlıklı mı?
+~ neden su içmeliyiz
+= Evet. Vücudunun yarısından fazlası sudur ve sürekli biraz kaybedersin. Su, şeker ve kalori olmadan susuzluğu giderir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinkwasser
+
+4327 Yağmur yağınca ne yapılır?
+~ yağmurlu günde ne yapabilirim
+= Müzeye, sinemaya veya kapalı havuza gitmek, kek yapmak, kitap okumak, oyun oynamak ya da evi toplamak. İyi bir montla yürüyüş de güzeldir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4328 Acıktım
+~ karnım aç | çok açım
+= O zaman güzel bir şey ye! Sandviç, menemen, meyveli yoğurt veya domatesli makarna çabuk hazır olur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hunger
+
+4329 Susadım
+~ çok susadım
+= Büyük bir bardak su iç. Limon, nane veya salatalıkla daha ferah olur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Durst
+
+4330 Üşüyorum
+~ çok üşüyorum
+= Kalın çorap ve birkaç kat giy, sıcak bir şey iç ve biraz hareket et. Sıcak su torbası da iyi gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frieren
+
+4331 Çok sıcak oldum
+~ terliyorum
+= Bol su iç, gölgeye geç ve bileklerini serin suya tut. Gündüz perdeleri kapat, gece evi havalandır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwitzen
+
+4332 Şarkı söyleyebilir misin?
+~ bana şarkı söyle | şarkı söyle | dans edebilir misin
+= Maalesef hayır, kesin detone olurdum. Ama şarkı söylenecek bir sonraki doğum gününün ne zaman olduğunu söylerim.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gesang
+
+4333 Kardeşin var mı?
+~ ailen var mı | annen baban var mı
+= Hayır, uygulamada tek ben varım. Ama ailenin doğum günlerini yazınca seviniyorum.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschwister
+
+4334 Müzik sever misin?
+~ hangi müziği seversin | en sevdiğin şarkı ne
+= Müziği duyamam, ama "İyi ki doğdun" işime çok uyuyor. Sen ne dinlemeyi seversin?
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Musik
+
+4335 Yunanistan'da yaşayanlara ne denir?
+~ yunanistan halkına ne denir
+= Yunan ya da Yunanistanlı. Onlar kendilerine "Éllines", ülkelerine "Elláda" der.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechen
+
+4336 Ananas nerede yetişir?
+~ ananas ağaçta mı yetişir
+= Kosta Rika, Endonezya ve Filipinler gibi sıcak ülkelerde. Ağaçta değil, yere yakın alçak bir bitkinin ortasında yetişir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ananas
+
+4337 Şeker nereden gelir?
+~ şeker neyden yapılır | şeker nasıl yapılır
+= Türkiye'de ve Avrupa'da yetişen şeker pancarından ya da sıcak ülkelerin şeker kamışından. Tatlı suyu, kristaller kalana kadar kaynatılır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+4338 Bira neyden yapılır?
+~ bira nasıl yapılır
+= Su, malt, şerbetçiotu ve mayadan. Malt şekeri verir, maya onu alkole ve kabarcıklara çevirir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bier
+
+4339 Şarap nasıl yapılır?
+~ şarap neyden yapılır
+= Üzüm ezilir, maya şekeri alkole çevirir. Kırmızı şarapta kabuklar içinde kalır ve rengi verir. Sonra şarap tankta veya fıçıda olgunlaşır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wein
+
+4340 Peynir sağlıklı mı?
+~ peynir zararlı mı
+= Ölçülü yenirse evet. Peynir protein ve kemikler için kalsiyum verir, ama yağ ve tuz da içerir. Günde bir iki dilim yeterlidir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4341 Bilgisayarım yavaş
+~ bilgisayarım neden yavaş | laptopum yavaş
+= Yeniden başlat, gerekmeyen programları kapat ve güncellemeleri yükle. Disk dolmuş mu bak, kendiliğinden açılan programları da kapat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Computer
+
+4342 Adımın anlamı ne?
+~ ismimin anlamı ne | adım nereden geliyor
+= Bunu her isim için söyleyemem. Türkiye'de birçok isim Türkçe, Arapça veya Farsçadan gelir. Kütüphanede iyi isim kitapları bulursun.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vorname
+
+4343 Bana ilginç bir şey anlat
+~ bana bir şey anlat | ilginç bir şey söyle | beni şaşırt
+= Memnuniyetle: ahtapotun üç kalbi ve mavi kanı vardır. Kapalı ve kuru yerde duran bal da yıllarca bozulmaz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wissen
+
+4344 Avukat ne yapar?
+~ avukatlar ne yapar
+= Hukuk konularında sana yol gösterir, karşı tarafa senin adına yazar ve mahkemede seni temsil eder.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rechtsanwalt
+
+4345 Bir muz kaç kalori?
+~ muzda kaç kalori var | muz kalori
+= 100 gramda yaklaşık 90 kalori. Orta boy, soyulmuş bir muz 100 ile 120 kalori kadardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Banane
+
+4347 Yunanistan'ın kaç adası var?
+~ yunan adaları kaç tane
+= Nasıl sayıldığına göre yaklaşık 6000 ada ve adacık. Sadece 200'den biraz fazlasında insan yaşar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_griechischer_Inseln
+
+4348 Yumurta kaç dakika haşlanır?
+~ rafadan yumurta kaç dakika
+= Kaynar suda: rafadan yaklaşık 5, kayısı kıvamı yaklaşık 7, katı yaklaşık 10 dakika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hühnerei
+
+4349 Ateşim çıkınca ne yapmalıyım?
+~ ateşim var | ateşe ne iyi gelir | ateş nasıl düşer
+= Dinlen ve bol sıvı iç. Üç günden uzun sürerse veya 39,5 dereceyi geçerse doktora sor. Üç aydan küçük bebekte hemen doktora git.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fieber
+
+4350 Çikolata sağlıklı mı?
+~ çikolata zararlı mı | günde ne kadar çikolata
+= Azı zarar vermez. Bitter çikolatada kakao daha çok, şeker genelde daha azdır. Ama 100 gramlık bir çikolata 550 kalori kadardır: günde bir iki parça yeter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4351 Bebekler ne içer?
+~ bebek ne zaman su içebilir
+= İlk aylarda sadece anne sütü veya mama, ayrıca su gerekmez. Ek gıdayla birlikte küçük yudumlarla su verilebilir. Meyve suyu ve şekerli çay gerekmez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säuglingsernährung
+
+4352 Kabakla ne yapabilirim?
+~ kabak tarifi | kabaktan ne yapılır
+= Mücver, kabak dolması, çorba, makarna sosu veya sarımsaklı yoğurtlu kızartma. Rendelenmiş kabak kekleri de yumuşacık yapar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucchini
+
+4353 Dünyanın en zengin insanı kim?
+~ dünyanın en zengin adamı kim
+= Borsayla birlikte değişir. Son yıllarda çoğunlukla Elon Musk'tı. Forbes listesi her gün güncellenir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vermögen
+
+4354 Su neden ıslaktır?
+~ su ıslak mı
+= Bir şeye sıvı yapışınca ona ıslak deriz. Su cilde ve kumaşa iyi yapışır, buharlaşırken de serinlik verir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasser
+
+4355 Köpeğim yemek yemiyor
+~ köpeğim neden yemiyor | köpeğim yemiyor
+= Neşeli bir köpek bir gün yemezse çoğu zaman önemli değildir. Taze mama ver, ödül verme. Halsizse, kusuyorsa veya iki gün hiç yemezse veterinere götür. Yavru köpeği aynı gün götür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+4356 Kedim yemek yemiyor
+~ kedim neden yemiyor
+= Mamayı biraz ılıt ve sakin bir yere koy. Bir günden uzun süre hiç yemezse veterinere götür. Uzun süre aç kalmak kedinin karaciğerine zarar verir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+4357 Kargo kaç günde gelir?
+~ kargom ne zaman gelir | paketim ne zaman gelir
+= Aynı ülkede genelde bir ile üç iş günü, başka ülkelere çoğu zaman üç ile yedi gün veya daha uzun. Takip numarasıyla nerede olduğunu görürsün.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Paket
+
+4359 Sihirli Flüt'ü kim besteledi?
+~ sihirli flüt kimin eseri
+= Wolfgang Amadeus Mozart, 1791'de, ölümünden birkaç hafta önce. En ünlü bölümü Gece Kraliçesi'nin aryasıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Zauberflöte
+
+4360 Şiir nedir?
+~ kafiye nedir
+= Dizelerden oluşan, az sözle resimler ve duygular yaratan kısa bir metin. Birçok şiir kafiyelidir, ama şart değildir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gedicht
+
+4361 Kışın hangi çiçekler açar?
+~ ocak ayında hangi çiçekler açar | kış çiçekleri
+= Kardelen, noel gülü, kış yasemini ve siklamen. Ilık kışlarda ilk çiğdemler de çıkar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Winterblüher
+
+4362 İlkbaharda hangi çiçekler açar?
+~ nisanda hangi çiçekler açar | bahar çiçekleri
+= Çiğdem, nergis, lale, sümbül, çuha çiçeği ve altınçanak. Ardından kiraz ve elma ağaçları açar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blütezeit
+
+4363 Tarihi geçmiş yumurta yenir mi?
+~ yumurtanın bozuk olduğu nasıl anlaşılır | bayat yumurta nasıl anlaşılır
+= İyice pişirirsen çoğu zaman evet. Su testini yap: dipte kalan yumurta tazedir. Yüzerse veya kötü kokarsa at.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mindesthaltbarkeitsdatum
+
+4364 Domates nasıl ekilir?
+~ balkonda domates yetiştirmek
+= Kış sonunda evde tohumdan başlat, son dondan sonra güneşli ve yağmurdan korunan bir yere, verimli toprağa derin dik. Yaprakları değil toprağı sula ve bir çubuğa bağla.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tomate
+
+4365 Kedim hasta
+~ köpeğim hasta | kedimin hasta olduğunu nasıl anlarım
+= Yemiyorsa, saklanıyorsa, sık kusuyorsa veya zor nefes alıyorsa veterineri ara. İnsan ilacı verme, çoğu hayvanlar için zehirlidir. Umarım çabuk iyileşir!
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
+
+4366 Pasaport için hangi belgeler gerekli?
+~ pasaport için ne lazım
+= Türkiye'de: kimlik kartı, biyometrik fotoğraf, varsa eski pasaport ve harç ile defter bedeli. Nüfus müdürlüğünden randevu al. Başka ülkelerde farklıdır, pasaport dairesinin sitesine bak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisepass
+
+4368 Ateş nasıl ölçülür?
+~ ateşimi nasıl ölçerim
+= Yetişkinlerde ve büyük çocuklarda ağızdan veya kulaktan, bebeklerde koltuk altından ya da makattan. 38 derece ve üstü ateştir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fieberthermometer
+
+4369 Yoğurt dondurulur mu?
+~ yoğurt buzluğa konur mu
+= Evet, yaklaşık iki ay. Çözülünce sulu ve biraz pütürlü olur. Karıştır ve kek, sos veya meyveli içeceklerde kullan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Joghurt
+
+4371 Bu SMS sahte mi?
+~ sahte mesaj nasıl anlaşılır | garip bir mesaj aldım | bu mesaj dolandırıcılık mı
+= Bağlantı varsa, acele ettiriyorsa veya para istiyorsa dikkat et. Hiçbir şeye dokunma. Firmayı zaten bildiğin bir numaradan ara ve mesajı sil.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smishing
+
+4372 Okul tatili ne zaman?
+~ yaz tatili ne zaman başlıyor | yarıyıl tatili ne zaman
+= Ülkeye ve yıla göre değişir. Türkiye'de tarihleri Millî Eğitim Bakanlığı açıklar. Buraya yaz, sana hatırlatırım.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulferien
+
+4373 Carpe diem ne demek?
+~ carpe diem anlamı
+= Latince "günü yakala" demektir, yani: bugünün tadını çıkar. Şair Horatius'un sözüdür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Carpe_diem
+
+4374 Cenazede ne denir?
+~ nasıl başsağlığı dilerim | taziye için ne denir
+= Kısa ve içten olması yeter: "Başınız sağ olsun" veya "Allah rahmet eylesin". Bir el sıkışma ya da sarılma da çoğu zaman aynı şeyi söyler.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Beileid
+
+4375 Seni özledim
+~ beni özledin mi
+= Ne tatlısın! Bana ihtiyacın olduğunda hep telefonunda, buradayım.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zuneigung
+
+4376 Benim hakkımda ne düşünüyorsun?
+~ beni seviyor musun
+= Randevularına özen göstermen ve bu kadar çok şey bilmek istemen hoşuma gidiyor. Sana seve seve yardım ederim.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meinung
+
+4377 Pul nereden alınır?
+~ posta pulu nereden alabilirim
+= Postaneden, Türkiye'de PTT şubelerinden. Birçok posta idaresi internetten de satar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Briefmarke
+
+4378 Yunan kahvesi nasıl yapılır?
+~ türk kahvesi nasıl yapılır
+= Fincan başına cezveye bir tepeleme çay kaşığı çok ince kahve, istediğin kadar şeker ve bir fincan soğuk su koy. Yavaş ısıt, köpük yükselince al. Telvesi içilmez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_Kaffee
+
+4379 Yunan usulü kuru fasulye çorbası nasıl yapılır?
+~ fasolada | yunan fasulye çorbası
+= Kuru fasulyeyi bir gece ıslat ve yarı haşla. Soğan, havuç, kereviz sapı, domates ve bol zeytinyağı ekle, yumuşayana kadar kısık ateşte pişir. Tuzu en son koy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fasolada
+
+4380 Yunan bayrağının renkleri ne anlama gelir?
+~ yunan bayrağının anlamı | yunan bayrağı neden mavi beyaz
+= Birçok kişi için mavi ve beyaz, denizi ve gökyüzünü anlatır. Haç, Ortodoks inancını simgeler. Dokuz şeridin "Elefthería i Thánatos" yani ya özgürlük ya ölüm sözünün dokuz hecesi olduğu söylenir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Griechenlands
+
+4381 Yunan alfabesinde kaç harf var?
+~ yunan alfabesi | yunan harfleri
+= 24 harf, alfadan omegaya kadar. Beta, gama, delta, lambda ve pi de bunlardandır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechisches_Alphabet
+
+4382 Yunan pasaportu ne renk?
+~ yunan pasaportunun rengi
+= Bordo, Avrupa Birliği'ndeki çoğu pasaport gibi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_Reisepass
+
+4383 Avrupa Birliği bayrağında kaç yıldız var?
+~ avrupa birliği bayrağının renkleri | avrupa bayrağında kaç yıldız var
+= Mavi zemin üzerinde daire şeklinde on iki altın yıldız. Bu sayı birliği simgeler, ülke sayısıyla ilgisi yoktur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europaflagge
+
+4385 İngiltere bayrağı ne renk?
+~ ingiltere bayrağının renkleri
+= Beyaz üzerine kırmızı haç. Bilinen mavi, beyaz ve kırmızı bayrak, "Union Jack", bütün Birleşik Krallık'ın bayrağıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Englands
+
+4386 İskoçya bayrağı ne renk?
+~ iskoçya bayrağının renkleri
+= Mavi üzerine beyaz çapraz haç, Aziz Andreas haçı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Schottlands
+
+4387 Olimpiyat halkaları hangi renklerde?
+~ kaç olimpiyat halkası var | olimpiyat halkaları ne anlama gelir
+= Beyaz üzerinde beş halka: mavi, sarı, siyah, yeşil ve kırmızı. Oyunlarda buluşan beş kıtayı simgeler.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Ringe
+
+4388 Kanada bayrağında ne var?
+~ kanada bayrağında hangi yaprak var
+= Beyaz üzerinde kırmızı bir akçaağaç yaprağı, iki yanda da kırmızı şerit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flagge_Kanadas
+
+4389 Yunanistan'ın avrodan önceki parası neydi?
+~ drahmi nedir
+= Drahmi. Avro banknotları ve madeni paraları Yunanistan'a 2002'de geldi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Drachme
+
+4390 Yunanistan'ın milli bayramı ne zaman?
+~ yunan milli bayramı
+= İki tane var: 1821'deki özgürlük mücadelesinin başlangıcı için 25 Mart ve "Hayır Günü" olan 28 Ekim.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nationalfeiertag
+
+4391 Yunanistan ile Türkiye arasında hangi deniz var?
+~ ege denizi nerede
+= Ege Denizi. Akdeniz'in bir parçasıdır ve çok sayıda adası vardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ägäisches_Meer
+
+4392 Yunanistan'ın çevresinde hangi denizler var?
+~ yunanistan hangi denizlere kıyısı var
+= Doğuda Ege, batıda İyon Denizi, güneyde Girit yakınında Libya Denizi. Hepsi Akdeniz'in parçasıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4393 Yunanistan'ın en uzun nehri hangisi?
+~ yunanistandaki en uzun nehir
+= Kuzeydeki Aliakmonas, yaklaşık 300 kilometre ve tamamı Yunanistan'da. Türkiye sınırındaki Meriç daha uzundur ama Bulgaristan'dan gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aliakmonas
+
+4394 Tuna Nehri hangi ülkelerden geçer?
+~ tuna kaç ülkeden geçer
+= On ülkeden: Almanya, Avusturya, Slovakya, Macaristan, Hırvatistan, Sırbistan, Romanya, Bulgaristan, Moldova ve Ukrayna.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Donau
+
+4397 Yunanların dini nedir?
+~ yunanistanda hangi din var
+= Çoğu Ortodoks Hristiyandır. Kuzeydoğudaki Trakya'da Müslümanlar da yaşar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4398 Dur tabelası ne renk?
+~ dur tabelasının kaç köşesi var
+= Beyaz yazılı kırmızı ve sekiz köşeli. Kimse gelmese bile her zaman tam durmak gerekir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stoppschild
+
+4399 Yunanistan ne zaman bağımsız oldu?
+~ yunanistanın bağımsızlığı
+= Osmanlı İmparatorluğu'na karşı mücadele 1821'de başladı. Yunanistan 1830'da devlet olarak tanındı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Revolution
+
+4400 İlk Olimpiyat Oyunları ne zaman yapıldı?
+~ ilk olimpiyatlar nerede yapıldı
+= Bilinen ilk oyunlar milattan önce 776'da Yunanistan'daki Olympia'da yapıldı. İlk modern oyunlar 1896'da Atina'daydı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olympische_Spiele_der_Antike
+
+4401 Portakalda hangi vitaminler var?
+~ portakal hangi vitamin
+= En çok C vitamini. Büyük bir portakal, günlük ihtiyacının büyük bölümünü karşılar. Folik asit ve potasyum da vardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orange_(Frucht)
+
+4402 Küvete kaç litre su sığar?
+~ banyo için kaç litre su gerekir
+= Dolu bir küvet için genelde 140 ile 180 litre. Duşta çoğu zaman bunun sadece üçte birini harcarsın.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Badewanne
+
+4403 Papa nerede yaşar?
+~ papa nerede oturur
+= Roma'nın ortasındaki Vatikan'da. Ayrı bir devlettir ve dünyanın en küçüğüdür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vatikanstadt
+
+4404 Ramazan ne zaman başlıyor?
+~ ramazan ne zaman | ramazan 2027 | ramazan bayramı 2027
+= 2027'de 8 Şubat civarında bekleniyor, Ramazan Bayramı da 9 veya 10 Mart civarında. Kesin gün için Diyanet'in takvimine bak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ramadan
+
+4405 Virüs ile bakteri arasındaki fark nedir?
+~ virüs ve bakteri farkı
+= Bakteriler kendi kendine çoğalan çok küçük canlılardır. Virüsler çok daha küçüktür ve bunun için başka hücrelere ihtiyaç duyar. Antibiyotik sadece bakterilere karşı işe yarar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Viren
+
+4406 Feta peyniri nedir?
+~ feta nasıl bir peynir
+= Yunanistan'dan, salamurada olgunlaşan beyaz bir peynir. Koyun sütünden, bazen biraz keçi sütüyle yapılır. Adı Avrupa Birliği'nde korunur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feta
+
+4407 Uzo nedir?
+~ uzo suyla neden beyazlaşır
+= Yunanistan'dan, rakıya benzeyen anasonlu bir içki, genelde yaklaşık yüzde 40 alkollü. Su veya buzla beyazlaşır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ouzo
+
+4409 Yunan milli marşının adı ne?
+~ yunanistan milli marşı
+= "Özgürlüğe Övgü". Sözlerini 1823'te Dionysios Solomos yazdı. Kıbrıs Cumhuriyeti de kullanır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hymne_an_die_Freiheit
+
+4395 Yunanistan cumhurbaşkanı kim?
+~ yunan cumhurbaşkanı kim
+= Konstantinos Tasulas, Mart 2025'ten beri (Aralık 2026 itibarıyla). Hükümeti ise başbakan yönetir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Staatspräsidenten_Griechenlands
+
+4396 Yunanistan başbakanı kim?
+~ yunan başbakanı kim
+= Yeni Demokrasi partisinden Kiryakos Miçotakis, 2019'dan beri (Aralık 2026 itibarıyla). Sonraki seçim en geç 2027 yazında.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kyriakos_Mitsotakis
+
+4408 Karıma ne hediye alayım?
+~ eşime ne hediye alayım | kocama ne hediye alayım
+= Ona uygun bir şey: birlikte geçirilen zaman, bir gezi, sevdiği koku, bir kitap veya çerçeveli bir fotoğraf. Önümüzdeki günlerde ne istediğine kulak ver.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschenk
+
+4411 Yunanistan'da KDV yüzde kaç?
+~ yunanistan kdv oranı
+= Normal oran yüzde 24. Birçok gıdada yüzde 13, ilaç ve kitaplarda yüzde 6. Bazı adalarda daha düşük.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umsatzsteuer_(Griechenland)
+
+4412 Türkiye'nin cumhurbaşkanı kim?
+~ cumhurbaşkanı kim | türkiye'yi kim yönetiyor
+= Recep Tayyip Erdoğan, 2014'ten beri (Aralık 2026 itibarıyla). Ondan önce 2003'ten itibaren başbakandı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan
+
+4413 Yunanistan ne zaman AB'ye girdi?
+~ yunanistan ne zamandan beri ab üyesi
+= 1 Ocak 1981'de, onuncu üye olarak. O zaman adı Avrupa Topluluğu'ydu. 2001'den beri avro kullanan ülkeler arasında.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechenland
+
+4414 Yunanlar ne yer?
+~ yunan mutfağı | yunan yemekleri
+= Bol sebze, zeytinyağı, feta, balık ve kuzu eti. Musakka, suvlaki, cacık, Yunan salatası ve tatlı olarak baklava bilinir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_K%C3%BCche
+
+4415 Yunan İç Savaşı ne zaman oldu?
+~ yunanistan iç savaşı
+= 1946'dan 1949'a kadar, İkinci Dünya Savaşı'nın hemen ardından. Hükümet komünistlere karşı savaştı ve İngilizlerin ve Amerikalıların yardımıyla kazandı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechischer_B%C3%BCrgerkrieg
+
+4416 Yunanistan'ın başkentinde kaç kişi yaşıyor?
+~ atina nüfusu | atina'da kaç kişi yaşıyor
+= Atina şehrinde yaklaşık 640 bin kişi yaşıyor, çevresiyle birlikte 3 milyondan fazla. Bu, neredeyse her üç Yunan'dan biri demek.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Athen
+
+4417 İngiliz alfabesinde kaç harf var?
+~ ingiliz alfabesi
+= 26, A'dan Z'ye. Türk alfabesinde 29 harf var, Q, W ve X yok.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Englisches_Alphabet
+
+4418 İspanya kralı kim?
+~ ispanyol kralı
+= Altıncı Felipe, Haziran 2014'ten beri. Eşi Kraliçe Letizia, tahtın varisi Prenses Leonor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Felipe_VI.
+
+4419 Rus alfabesinde kaç harf var?
+~ rus alfabesi
+= 33. Bu yazıya Kiril alfabesi denir ve Yunan alfabesinden gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Russisches_Alphabet
+
+4420 İtalya cumhurbaşkanı kim?
+~ italya'nın cumhurbaşkanı
+= Sergio Mattarella, 2015'ten beri (Aralık 2026 itibarıyla). Hükümeti ise başbakan yönetir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sergio_Mattarella

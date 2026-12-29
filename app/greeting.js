@@ -664,9 +664,22 @@
   var FREMD = {
     de: /^wann (?:sind|ist|beginnen|fangen|enden) (?:die |in \S+ )*(?:sommer|herbst|oster|winter|weihnachts|pfingst|schul)?ferien( |$)|^was (?:bluht|wachst|bluhen|pflanzt|sat|saet|erntet|pflanze|sae|ernte) (?:man |ich |alles |jetzt )*im |^in welche[rmn] (?:stadt|land|gebirge|meer|ozean|strasse) (?:steht|liegt|ist|befindet|fliesst|wohnt|lebt) (?!mein)|^mein\S* \S+ (?:\S+ ){0,3}(?:nicht|kaputt|defekt|langsam|leer|verstopft|undicht|spinnt|piept|brummt|qualmt)(?: mehr)?$|^wie viele (?:finger|zehen|zahne|knochen|augen|ohren|arme|beine|haare) /,
     en: /^(?:in )?(?:which|what) (?:city|country|town|street|ocean) (?:is|has|does)(?! my) |^my \S+ (?:\S+ ){0,2}(?:won t|won't|doesn t|doesn't|isn't|not|is) (?:\S+ ){0,2}(?:charge|charging|work|working|start|turn on|broken|slow|empty|leaking|blocked)$|^how many (?:fingers|toes|teeth|bones|eyes|ears|arms|legs) /,
-    el: /^σε ποια (?:πολη|χωρα) (?!.*μου)|^(?:το|η|ο) \S+ μου (?:\S+ ){0,2}(?:δεν \S+(?: \S+)?|χαλασε|κολλαει|αργει)$|^δεν \S+(?: \S+)? (?:το|η|ο) \S+ μου$|^(?:ο σκυλοσ|η γατα) μου |^τι να γραψω (?:σε|στην?) |^τι (?:χαρτια|δικαιολογητικα) |^ποσα (?:δαχτυλα|δοντια|κοκαλα|ματια|αυτια|ποδια|χερια) /
+    el: /^σε ποια (?:πολη|χωρα) (?!.*μου)|^(?:το|η|ο) \S+ μου (?:\S+ ){0,2}(?:δεν \S+(?: \S+)?|χαλασε|κολλαει|αργει)$|^δεν \S+(?: \S+)? (?:το|η|ο) \S+ μου$|^(?:ο σκυλοσ|η γατα) μου |^τι να γραψω (?:σε|στην?) |^τι (?:χαρτια|δικαιολογητικα) |^ποσα (?:δαχτυλα|δοντια|κοκαλα|ματια|αυτια|ποδια|χερια) /,
+    es: /^(?:en|a) que (?:ciudad|pais|calle|mar|oceano|continente) (?!.*(?: mi | mis ))|^mi \S+ (?:\S+ ){0,2}(?:no (?:carga|funciona|enciende|arranca|come)|va lento|esta roto|esta rota|esta atascad[oa])$|^cuando (?:son|empiezan|comienzan|terminan) las vacaciones(?: |$)|^cuant[oa]s (?:dedos|dientes|huesos|ojos|orejas|brazos|piernas) |^que (?:documentos|papeles) |^que (?:flores|plantas) |^que (?:florece|se planta|se siembra) en /,
+    fr: /^dans quel(?:le)? (?:ville|pays|rue|mer|ocean|continent) (?!.*(?: mon | ma | mes ))|^(?:mon|ma) \S+ (?:\S+ ){0,2}(?:ne (?:charge|marche|fonctionne|demarre|mange|s allume) (?:pas|plus)|rame|est lente?|est casse\S*|est bouche\S*)$|^(?:quand (?:sont|commencent|finissent)|c est quand) les (?:grandes )?vacances(?: |$)|^combien (?:de |d )(?:doigts|dents|os|yeux|oreilles|bras|jambes) |^quels (?:documents|papiers) |^quelles (?:fleurs|plantes) /,
+    it: /^in (?:quale|che) (?:citta|paese|stato|via|mare|oceano|continente) (?!.*(?: mio | mia | miei ))|^(?:il mio|la mia) \S+ (?:\S+ ){0,2}(?:non (?:carica|funziona|parte|mangia|si accende)|e lent[oa]|e rott[oa]|e intasat[oa])$|^quando (?:sono|iniziano|cominciano|finiscono) le vacanze(?: |$)|^quant[ie] (?:dita|denti|ossa|occhi|orecchie|braccia|gambe) |^(?:che|quali) (?:documenti|fiori|piante) /,
+    nl: /^in welk[e]? (?:stad|land|straat|zee|oceaan|werelddeel) (?!.*(?: mijn ))|^mijn \S+ (?:\S+ ){0,2}(?:laadt niet|laadt niet op|werkt niet|doet het niet|start niet|eet niet|is traag|is kapot|is verstopt)(?: meer)?$|^wanneer (?:is|zijn|begint|beginnen|eindigt) (?:de |het )?(?:school|zomer|herfst|kerst|mei)?vakantie(?:s)?(?: |$)|^hoeveel (?:vingers|tanden|botten|ogen|oren|armen|benen) |^welke (?:documenten|papieren|bloemen|planten) /,
+    pl: /^(?:w|na) (?:jakim|jakiej|ktorym|ktorej) (?:miescie|kraju|panstwie|ulicy|morzu|kontynencie) (?!.*(?: moj| moja| moje))|^(?:moj|moja|moje) \S+ (?:\S+ ){0,2}(?:nie (?:laduje sie|laduje|dziala|wlacza sie|je)|sie nie laduje|dziala wolno|jest zepsut\S+|jest woln\S+)$|^kiedy (?:sa|zaczynaja sie|koncza sie) (?:wakacje|ferie)(?: |$)|^ile (?:palcow|zebow|kosci|oczu|uszu|rak|nog) |^jakie (?:dokumenty|kwiaty|rosliny) /,
+    pt: /^em que (?:cidade|pais|rua|mar|oceano|continente) (?!.*(?: meu | minha ))|^(?:o meu|a minha) \S+ (?:\S+ ){0,2}(?:nao (?:carrega|funciona|liga|arranca|come)|esta lent[oa]|esta avariad[oa]|esta entupid[oa])$|^quando (?:sao|comecam|acabam) as ferias(?: |$)|^quant[oa]s (?:dedos|dentes|ossos|olhos|orelhas|bracos|pernas) |^que (?:documentos|papeis|flores|plantas) /,
+    tr: /^(?!.*(?:evim|randevum)).* hangi (?:sehirde|ulkede|sokakta|denizde|kitada)(?:dir)?$|^(?:telefonum|bilgisayarim|arabam|kopegim|kedim|televizyonum)(?: \S+){0,2} (?:olmuyor|calismiyor|acilmiyor|yemiyor|yavas|bozuk|bozuldu|yavasladi)$|^(?:okul|yaz|yariyil|somestr) tatil\S* ne zaman|^kac (?:parmak|dis|kemik|goz|kulak|kol|bacak) |^hangi (?:belgeler|cicekler|bitkiler) /
   };
-  function fremd(s) { return !!askMode && !!FREMD[LANG] && FREMD[LANG].test(s); }
+  // "Welche Farbe hat ein deutscher Reisepass?" fragt nach der Farbe, nicht nach dem eigenen Pass-Termin
+  var FARBE = {
+    de: /^(?:welche farben?|was fur eine farbe) (?:hat|haben|ist) (?!mein)/, en: /^what colou?rs? (?:is|are|does|do|has) (?!my )/, el: /^(?:τι|ποιο) χρωμα(?:τα)? (?:εχει|εχουν|ειναι) (?!.* μου)/, es: /^(?:de )?que color(?:es)? (?:es|son|tiene|tienen) (?!mi)/,
+    fr: /^(?:de )?quelles? couleurs? (?:est|sont|a|ont) (?!mon |ma |mes )/, it: /^(?:di )?che color[ei] (?:e|sono|ha|hanno) (?!.*(?: mio | mia ))/, nl: /^welke kleur(?:en)? (?:heeft|hebben|is) (?!mijn)/,
+    pl: /^jaki(?:ego)?e? kolor(?:u|y)? (?:ma|maja|jest) (?!moj)/, pt: /^(?:de )?que cor(?:es)? (?:e|sao|tem) (?!.*(?: meu | minha ))/, tr: /^(?!.*(?:arabam|pasaportum)).* (?:ne|hangi) renk(?:tir|te|tedir)?$/
+  };
+  function fremd(s) { return !!askMode && (!!FREMD[LANG] && FREMD[LANG].test(s) || !!FARBE[LANG] && FARBE[LANG].test(s)); }
   function notOwn(s, words) { if (fremd(s)) return true; return askMode && s.split(" ").length > 3 && !SHOW.test(s) && whenFit(words) < 0.3; }
   // "Wann ist ein Ölwechsel fällig?": lieber die Alltagsantwort als eine eigene Frist, die nicht dazu passt
   function whenKatalog(text, s) {
@@ -1540,6 +1553,9 @@
   function land(text) {
     var r = null;
     try { r = askMode && window.livoLand ? livoLand.answer(text) : null; } catch (e) { r = null; }
+    // "Wie heißt die griechische Hauptstadt?": Eigenschaftswort statt Land (wo.js)
+    try { if (!r && askMode && window.livoLand && window.livoWoAdj && /(^| )(hauptstadt|wahrung|capital|currency|πρωτευουσα|νομισμα|moneda|capitale|monnaie|devise|moneta|valuta|hoofdstad|munt|stolica|stolice|waluta|moeda|baskenti?|para birimi)( |$)/.test(simple(text)) && (r = livoWoAdj(text))) r = livoLand.answer(r); } catch (e) { r = null; }
+    r = r || null;
     if (r) kind = "land";
     return r;
   }

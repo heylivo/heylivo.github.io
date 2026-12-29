@@ -1057,6 +1057,8 @@
   window.livoFacts = function (text, s) {
     if (LANG === "de" && /^was ist (?:heute|denn heute|heute denn) fur ein (?:wochen)?tag$/.test(s)) { text = "Welcher Tag ist heute?"; s = "welcher tag ist heute"; }
     if (/(^| )(?:(?:nach|uber|vor) dem (?:datum|ablaufdatum)|nach ablauf des datums)( |$)/.test(s) && !/\d/.test(s)) return null; // "Sind Eier nach dem Datum noch gut?" fragt nicht nach heute
+    // "Wann ist der deutsche Nationalfeiertag?" = 3. Oktober
+    if (LANG === "de" && /^wann (?:ist|war) (?:der )?(?:(?:nachste )?deutsche nationalfeiertag|nationalfeiertag (?:in|von) deutschland)$/.test(s)) { text = "Wann ist der Tag der Deutschen Einheit?"; s = "wann ist der tag der deutschen einheit"; }
     var ahead = LANG === "de" && /^heute in (\S+) (tagen|wochen|monaten)(?: ist| haben wir)?(?: dann)? welche[rn]? (?:wochen)?tag$/.exec(s); // "Heute in 100 Tagen ist welcher Tag?"
     if (ahead) { text = "Welcher Tag ist in " + ahead[1] + " " + ahead[2] + "?"; s = "welcher tag ist in " + ahead[1] + " " + ahead[2]; }
     var r = answer(text, s);
@@ -1079,6 +1081,12 @@
 
     var kn = knownFind(q), dq = X.dateq.test(q);
     if (kn && ownItem(q, kn.re)) return null; // eigene Frist mit dem Namen: wie bisher beantworten
+    // "Wann ist der griechische Nationalfeiertag?" meint einen Tag in einem anderen Land, nicht den nächsten Feiertag (30.12.2026)
+    if (/nationalfeiertag|national (holiday|day)|εθνικ\S* (εορτ|γιορτ|επετει)|fiesta nacional|fete nationale|festa nazionale|nationale feestdag|swiet\S* narodow|feriado nacional|milli bayram/.test(q) && !X.holNext.test(q)) {
+      var home = { de: "DE", en: "GB", el: "GR", es: "ES", fr: "FR", it: "IT", nl: "NL", pl: "PL", pt: "PT", tr: "TR" }[LANG], land = null;
+      try { land = livoLand.inText(livoWoAdj(text) || text); land = land && land.list[0]; } catch (e) { land = null; }
+      if (land && land.iso && land.iso !== home) return null;
+    }
     if (X.hol.test(q) && !(X.holNot && X.holNot.test(q))) {
       // "Wann ist der Feiertag Fronleichnam?" / "Kurban Bayramı ne zaman?" - nach dem Datum gefragt, nicht ob Feiertag
       if (!(kn && (W.q.test(s) || until))) { var ha = holAnswer(text, s, q, kn); if (ha) return ha; }
