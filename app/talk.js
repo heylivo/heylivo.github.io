@@ -21,7 +21,7 @@
       ns: " ", hiT: ["Guten Morgen", "Hallo", "Guten Abend", "Hallo"],
       soft: "livo|denn|mal|eigentlich|so|heute|gerade|grad|echt|wirklich|ganz|sehr|total|ziemlich|etwas|bisschen|ein|richtig|noch|auch|wieder|jetzt|aber|doch|halt|eben",
       fr: "mir geht'?s|mir gehts|mir geht es|es geht mir|ich fuhle mich|ich bin|bin|fuhle mich|geht'?s|gehts|alles",
-      thx: "danke|danke schon|vielen dank|danke der nachfrage|danke fur die nachfrage",
+      thx: "danke|danke schon|vielen dank|danke der nachfrage|danke fur die nachfrage", till: "fur heute|bis hierhin|erst ?mal",
       p: {
         hi: "hallo|hallochen|hi|hey|hey du|servus|moin|moin moin|gruss gott|gruss dich|guten morgen|guten tag|guten abend|nabend|na|na du|hallo zusammen|tach|huhu",
         how: "wie geht'?s|wie gehts|wie geht'?s dir|wie gehts dir|wie geht es|wie geht es dir|wie geht es ihnen|wie geht'?s ihnen|alles gut bei dir|alles klar bei dir|alles ok bei dir|wie lauft'?s|wie lauft es|wie lauft'?s bei dir|geht'?s dir gut|geht es dir gut|wie fuhlst du dich|was geht|was gibt'?s neues|wie war dein tag|wie ist dein tag",
@@ -35,7 +35,7 @@
         here: "bist du da|bist du noch da|horst du mich|kannst du mich horen|bist du wach|hallo bist du da|horst du zu",
         doing: "was machst du|was tust du|was treibst du|was machst du den ganzen tag",
         like: "ich liebe dich|ich mag dich|ich hab dich lieb|ich habe dich lieb|magst du mich|liebst du mich|willst du mich heiraten|hast du (?:einen freund|eine freundin|gefuhle)",
-        thanks2: "danke fur (?:deine|die|alles) ?(?:hilfe)?|vielen dank fur (?:deine|die) hilfe|danke fur alles|ich danke dir fur (?:deine|die) hilfe",
+        thanks2: "danke fur (?:deine|die|alles) ?(?:hilfe)?|vielen dank fur (?:deine|die) hilfe|danke fur alles|ich danke dir fur (?:deine|die) hilfe|danke dir|danke schon dir|dankeschon|dankesehr|danke sehr|danke vielmals|ich danke dir|ich danke|besten dank|herzlichen dank|tausend dank|lieben dank|vielen lieben dank|schonen dank|recht herzlichen dank|dank dir|merci|thx|(?:danke|vielen dank|herzlichen dank|besten dank) fur (?:deine|die|diese|den|dein) (?:schnelle |gute |tolle |super |nette )?(?:hilfe|antwort|antworten|info|infos|information|informationen|auskunft|zeit|tipps?|unterstutzung|muhe|gesprach)",
         praise: "ich (?:finde|find|mag|liebe) dich(?: (?:richtig|echt|sehr|so))?(?: (?:toll|super|klasse|cool|gut|lustig|nett|suss|lieb|spitze))?|du bist (?:toll|super|klasse|spitze|cool|klug|schlau|lieb|nett|suss|der beste|die beste|das beste|genial|grossartig|wunderbar|hilfreich|ein schatz|witzig|lustig)|gut gemacht|super gemacht|toll gemacht|das hast du gut gemacht|braver livo|gute arbeit|das war gut|das ist toll|das ist super|respekt",
         wrong: "das war (?:gar )?nicht meine frage|das ist (?:gar )?nicht meine frage|das war (?:falsch|nicht richtig|die falsche antwort|keine antwort)(?: auf meine frage)?|(?:das ist |das war )?(?:die )?falsche antwort|das ist (?:nicht die|keine|nicht meine) antwort(?: auf meine frage)?|das (?:habe|hab|hatte) ich (?:dich )?(?:gar )?nicht gefragt|(?:das )?(?:meine|meinte) ich nicht|ich (?:habe|hab|hatte) (?:dich )?(?:etwas|was) anderes gefragt|ich (?:meine|meinte) (?:etwas|was) anderes|das passt nicht(?: zu meiner frage)?|darum ging es (?:mir )?nicht|(?:nein )?das (?:meine|meinte) ich nicht|das ist nicht richtig|das war nicht gefragt|falsch|das ist falsch|stimmt nicht|das stimmt nicht|quatsch|das ist quatsch|unsinn|blodsinn|du verstehst mich nicht|du verstehst nichts|du hast mich nicht verstanden|das meinte ich nicht|das wollte ich nicht wissen|das habe ich nicht gefragt",
         rude: "du bist (?:doof|dumm|blod|nutzlos|schlecht|langweilig|nervig|bescheuert|ein idiot|unnutz|der schlechteste|die schlechteste)|du nervst|du kannst nichts|idiot|dummkopf",
@@ -104,7 +104,7 @@
       ns: " ", hiT: ["Good morning", "Hi", "Good evening", "Hi"],
       soft: "livo|so|today|really|very|quite|pretty|a bit|bit|a little|little|just|now|kind of|kinda|too|also|still|right now|actually|totally|honestly",
       fr: "i'?m|i am|im|i feel|i'?m feeling|i am feeling|feeling|i'?m doing|i am doing|doing|i'?ve been|i have been|been|all",
-      thx: "thanks|thank you|thanks for asking|thank you for asking",
+      thx: "thanks|thank you|thanks for asking|thank you for asking", till: "for today|for now",
       p: {
         hi: "hello|hi|hey|hi there|hello there|hey there|hiya|yo|howdy|good morning|morning|good afternoon|good evening|evening|greetings|hey you",
         how: "how are you|how are you doing|how are u|how r u|how're you|how'?s it going|how is it going|how are things|how do you do|how have you been|what'?s up|whats up|sup|are you ok|are you okay|you ok|you alright|are you alright|how you doing|how'?s your day|how is your day|how was your day",
@@ -118,7 +118,7 @@
         here: "are you there|you there|are you still there|can you hear me|do you hear me|are you awake|are you listening|hello are you there",
         doing: "what are you doing|what do you do all day|what are you up to|whatcha doing|what you doing",
         like: "i love you|i like you|love you|do you love me|do you like me|will you marry me|marry me|do you have feelings|do you have a (?:boyfriend|girlfriend)|are you single",
-        thanks2: "thanks for (?:your|the) help|thank you for (?:your|the) help|thanks for everything|thank you for everything|much appreciated|i appreciate it|appreciate it",
+        thanks2: "thanks for (?:your|the) help|thank you for (?:your|the) help|thanks for everything|thank you for everything|much appreciated|i appreciate it|appreciate it|thanks a lot|thanks so much|thank you so much|thank you very much|many thanks|thanks very much|cheers|thx|ty|(?:thanks|thank you) for (?:the|your|that) (?:quick |great )?(?:answers?|info|information|time|tips?|support|chat)",
         praise: "you'?re (?:great|awesome|amazing|the best|smart|clever|brilliant|cool|nice|sweet|helpful|wonderful|fantastic|a star|a genius|so helpful|funny)|you are (?:great|awesome|amazing|the best|smart|clever|brilliant|cool|nice|sweet|helpful|wonderful|fantastic|a star|a genius|so helpful|funny)|good job|great job|well done|nice job|nice one|good work|great work|that was great|that'?s great|that'?s awesome|you rock|bravo|impressive",
         wrong: "(?:no )?that (?:was|is|wasn'?t|isn'?t) ?(?:not )?(?:my question|what i asked(?: for| you)?|what i meant|an answer(?: to my question)?|the right answer|the answer)|(?:no )?that'?s not (?:my question|an answer|the answer|the right answer|what i (?:want|wanted))|wrong answer|(?:that(?:'s| is| was) the )wrong answer|i (?:asked|meant) something else|i didn'?t ask (?:that|for that|you that)|(?:no )?i didn'?t mean that|wrong|that'?s wrong|that is wrong|that'?s not right|that is not right|not right|that'?s not true|not true|that'?s incorrect|incorrect|nonsense|that'?s nonsense|you don'?t understand(?: me)?|you didn'?t understand(?: me)?|that'?s not what i (?:meant|asked|said)|not what i asked",
         rude: "you'?re (?:stupid|dumb|useless|an idiot|terrible|annoying|boring|bad|rubbish|the worst)|you are (?:stupid|dumb|useless|an idiot|terrible|annoying|boring|bad|rubbish|the worst)|you suck|stupid|idiot|dumb|useless|this is useless|you'?re no help",
@@ -185,7 +185,7 @@
       ns: "! ", hiT: ["Καλημέρα", "Γεια σου", "Καλησπέρα", "Γεια σου"],
       soft: "livo|λιβο|ρε|λοιπον|σημερα|πολυ|λιγο|λιγακι|τωρα|πραγματικα|ακομα|τοσο|καπωσ|κιολασ",
       fr: "ειμαι|νιωθω|αισθανομαι|τα παω|περναω|κι εγω|και εγω|εγω|ολα",
-      thx: "ευχαριστω|ευχαριστω πολυ|ευχαριστω που ρωτασ|σε ευχαριστω|ευχαριστω για την ερωτηση",
+      thx: "ευχαριστω|ευχαριστω πολυ|ευχαριστω που ρωτασ|σε ευχαριστω|ευχαριστω για την ερωτηση", till: "για σημερα|για τωρα|προσ το παρον",
       p: {
         hi: "γεια|γεια σου|γεια σασ|γεια χαρα|καλημερα|καλη μερα|καλησπερα|χαιρετε|χαιρετω|ελα|καλο μεσημερι|γεια χαρα σου|γειασ",
         how: "τι κανεισ|τι κανετε|πωσ εισαι|πωσ ειστε|πωσ πασ|πωσ τα πασ|ολα καλα|ολα καλα μαζι σου|πωσ παει|πωσ παει η μερα σου|τι γινεται|τι λεει|τι νεα|καλα εισαι|εισαι καλα|πωσ ηταν η μερα σου",
@@ -199,7 +199,7 @@
         here: "εισαι εκει|εισαι ακομα εκει|με ακουσ|μ ακουσ|εισαι ξυπνιοσ|εισαι ξυπνια|ακουσ|εισαι εδω",
         doing: "με τι ασχολεισαι|τι κανεισ ολη μερα|τι κανεισ ολη την ημερα",
         like: "σ αγαπω|σε αγαπω|σε αγαπαω|μου αρεσεισ|με αγαπασ|σου αρεσω|θα με παντρευτεισ|εχεισ συναισθηματα",
-        thanks2: "ευχαριστω για τη βοηθεια|ευχαριστω πολυ για τη βοηθεια|ευχαριστω για ολα|σε ευχαριστω για τη βοηθεια|σ ευχαριστω για τη βοηθεια",
+        thanks2: "ευχαριστω για τη βοηθεια|ευχαριστω πολυ για τη βοηθεια|ευχαριστω για ολα|σε ευχαριστω για τη βοηθεια|σ ευχαριστω για τη βοηθεια|ευχαριστω παρα πολυ|σε ευχαριστω πολυ|χιλια ευχαριστω|πολλα ευχαριστω|να σαι καλα|ευχαριστω για (?:την απαντηση|τισ απαντησεισ|τισ πληροφοριεσ|την πληροφορια|τον χρονο σου|τη βοηθεια σου)",
         praise: "εισαι (?:τελειοσ|τελεια|τελειο|φοβεροσ|φοβερη|φοβερο|υπεροχοσ|υπεροχη|υπεροχο|εξυπνοσ|εξυπνη|εξυπνο|καλοσ|καλη|καλο|ο καλυτεροσ|η καλυτερη|το καλυτερο|γλυκια|γλυκοσ|γλυκο|φανταστικοσ|φανταστικη|φανταστικο|απιθανοσ|απιθανη|απιθανο|αστειοσ|αστεια|αστειο)|μπραβο|μπραβο σου|ευγε|τελεια δουλεια|καλη δουλεια|πολυ καλη δουλεια",
         wrong: "(?:οχι )?(?:δεν ηταν|δεν ειναι) αυτ[οη] (?:η ερωτηση μου|η απαντηση|που ρωτησα)|αυτ[οη] (?:δεν ηταν|δεν ειναι) (?:η ερωτηση μου|απαντηση|η απαντηση|αυτο που ρωτησα)|(?:δεν ηταν|δεν ειναι) (?:αυτη )?η ερωτηση μου|λαθοσ απαντηση|αλλο (?:σε )?ρωτησα|(?:σε )?ρωτησα κατι αλλο|εννοουσα κατι αλλο|(?:οχι )?δεν σε ρωτησα αυτο|(?:οχι )?δεν εννοω αυτο|λαθοσ|ειναι λαθοσ|λαθοσ ειναι|δεν ειναι σωστο|δεν ισχυει|αυτο δεν ισχυει|δεν με καταλαβεσ|δεν καταλαβεσ|δεν καταλαβαινεισ|δεν εννοουσα αυτο|δεν ρωτησα αυτο|ανοησιεσ|βλακειεσ",
         rude: "εισαι (?:χαζοσ|χαζη|χαζο|βλακασ|ηλιθιοσ|ηλιθια|ηλιθιο|αχρηστοσ|αχρηστη|αχρηστο|κακοσ|κακη|κακο|βαρετοσ|βαρετη|βαρετο)|βλακα|χαζε|ηλιθιε|δεν κανεισ για τιποτα",
@@ -266,7 +266,7 @@
       ns: ", ", hiT: ["Buenos días", "Buenas tardes", "Buenas tardes", "Buenas noches"],
       soft: "livo|pues|hoy|muy|bastante|un poco|poco|algo|ahora|un poquito|tan|realmente|la verdad|de verdad|tambien|todavia",
       fr: "estoy|me siento|ando|me encuentro|voy|yo|yo estoy|todo",
-      thx: "gracias|muchas gracias|gracias por preguntar",
+      thx: "gracias|muchas gracias|gracias por preguntar", till: "por hoy|por ahora",
       p: {
         hi: "hola|holaa|buenas|buenos dias|buen dia|buenas tardes|hey|saludos|ey|holi|alo",
         how: "como estas|como esta|que tal|que tal estas|como te va|como andas|como vas|como va todo|todo bien|estas bien|que hay|que pasa|como te encuentras|como ha ido tu dia|como va tu dia|como estas tu",
@@ -280,7 +280,7 @@
         here: "estas ahi|sigues ahi|me oyes|me escuchas|estas despierto|estas despierta|hola estas ahi",
         doing: "que haces|que estas haciendo|a que te dedicas|que haces todo el dia",
         like: "te quiero|te amo|me gustas|me quieres|te gusto|me amas|te casas conmigo|quieres casarte conmigo|tienes sentimientos|tienes novio|tienes novia",
-        thanks2: "gracias por tu ayuda|gracias por la ayuda|muchas gracias por tu ayuda|gracias por todo|te lo agradezco|mil gracias por tu ayuda",
+        thanks2: "gracias por tu ayuda|gracias por la ayuda|muchas gracias por tu ayuda|gracias por todo|te lo agradezco|mil gracias por tu ayuda|mil gracias|muchisimas gracias|te doy las gracias|gracias a ti|gracias por (?:la|tu|las|tus) (?:respuestas?|informacion|tiempo|consejos?)",
         praise: "eres (?:genial|increible|el mejor|la mejor|lo maximo|muy lista|muy listo|listo|lista|inteligente|un amor|maravilloso|maravillosa|fantastico|fantastica|un crack|una crack|buenisimo|buenisima|guay|un sol|gracioso|graciosa)|buen trabajo|bien hecho|muy bien hecho|excelente trabajo|bravo|me encanta",
         wrong: "(?:no )?(?:esa|eso|esta) no (?:era|es|fue) (?:mi pregunta|la respuesta|lo que (?:pregunte|he preguntado|queria))|respuesta (?:incorrecta|equivocada)|(?:te )?(?:pregunte|he preguntado) otra cosa|me referia a otra cosa|no (?:te )?(?:pregunte|he preguntado) eso|no me refiero a eso|no me referia a eso|incorrecto|eso es incorrecto|eso no es correcto|eso esta mal|esta mal|no es verdad|eso no es verdad|falso|eso es falso|no me entiendes|no me has entendido|no me entendiste|no es lo que pregunte|no era eso|tonterias",
         rude: "eres (?:tonto|tonta|estupido|estupida|idiota|inutil|malo|mala|aburrido|aburrida|pesado|pesada|lo peor)|tonto|tonta|idiota|estupido|inutil|no sirves para nada",
@@ -349,7 +349,7 @@
       ns: " ", hiT: ["Bonjour", "Bonjour", "Bonsoir", "Bonsoir"],
       soft: "livo|alors|aujourd'hui|tres|vraiment|un peu|assez|plutot|maintenant|trop|en ce moment|du coup|aussi|encore",
       fr: "je vais|je suis|je me sens|ca va|moi|je|tout va",
-      thx: "merci|merci beaucoup|merci de demander|merci bien",
+      thx: "merci|merci beaucoup|merci de demander|merci bien", till: "pour aujourd'hui|pour l'instant|pour le moment",
       p: {
         hi: "bonjour|salut|coucou|bonsoir|hello|hey|bien le bonjour|rebonjour|allo",
         how: "comment allez-vous|comment allez vous|comment vas-tu|comment vas tu|comment ca va|ca va|vous allez bien|tu vas bien|comment tu vas|comment vous allez|la forme|quoi de neuf|ca roule|comment se passe votre journee|comment s'est passee votre journee|tout va bien",
@@ -363,7 +363,7 @@
         here: "vous etes la|tu es la|t'es la|etes-vous la|es-tu la|vous m'entendez|tu m'entends|vous m'ecoutez|allo vous etes la|y a quelqu'un",
         doing: "que faites-vous|que faites vous|qu'est-ce que vous faites|tu fais quoi|que fais-tu|vous faites quoi",
         like: "je vous aime|je t'aime|je vous adore|je t'adore|vous m'aimez|tu m'aimes|voulez-vous m'epouser|veux-tu m'epouser|avez-vous des sentiments|as-tu des sentiments",
-        thanks2: "merci pour votre aide|merci pour ton aide|merci de votre aide|merci de ton aide|merci pour tout|merci beaucoup pour votre aide|je vous remercie pour votre aide",
+        thanks2: "merci pour votre aide|merci pour ton aide|merci de votre aide|merci de ton aide|merci pour tout|merci beaucoup pour votre aide|je vous remercie pour votre aide|mille mercis|un grand merci|je vous remercie|je te remercie|merci a vous|merci infiniment|merci pour (?:la|votre|vos|les|ces) (?:reponses?|informations?|infos?|temps|conseils?)",
         praise: "(?:vous etes|tu es|t'es) (?:genial|geniale|super|formidable|le meilleur|la meilleure|intelligent|intelligente|gentil|gentille|top|parfait|parfaite|incroyable|adorable|un amour|un genie|drole)|bravo|bien joue|beau travail|bon travail|excellent travail|chapeau|trop fort|c'est genial|j'adore",
         wrong: "(?:non )?ce n'(?:etait|est) pas (?:ma question|la reponse|la bonne reponse|ce que je (?:voulais|veux)|une reponse)|c'(?:etait|est) pas ma question|mauvaise reponse|j'ai demande autre chose|je voulais (?:dire )?autre chose|je n'ai pas demande (?:ca|cela)|(?:non )?je ne parlais pas de (?:ca|cela)|faux|c'est faux|c'est pas vrai|ce n'est pas vrai|pas vrai|incorrect|c'est incorrect|n'importe quoi|c'est n'importe quoi|vous ne me comprenez pas|tu ne me comprends pas|vous n'avez pas compris|tu n'as pas compris|ce n'est pas ce que j'ai demande|c'est pas ca|ce n'est pas ca",
         rude: "(?:vous etes|tu es|t'es) (?:nul|nulle|bete|stupide|idiot|idiote|inutile|debile|ennuyeux|ennuyeuse|le pire|la pire)|nul|idiot|stupide|imbecile",
@@ -432,7 +432,7 @@
       ns: " ", hiT: ["Buongiorno", "Ciao", "Buonasera", "Ciao"],
       soft: "livo|allora|oggi|molto|un po'|un po|abbastanza|davvero|proprio|adesso|ora|piuttosto|troppo|anche|ancora",
       fr: "sto|mi sento|io sto|sono|io sono|mi sono|tutto|va|io|tutto va",
-      thx: "grazie|grazie mille|grazie per avermelo chiesto|grazie di averlo chiesto",
+      thx: "grazie|grazie mille|grazie per avermelo chiesto|grazie di averlo chiesto", till: "per oggi|per ora|per adesso",
       p: {
         hi: "ciao|salve|buongiorno|buonasera|buon pomeriggio|ehi|hey|ehila",
         how: "come stai|come va|come sta|tutto bene|tutto a posto|come te la passi|come ti senti|stai bene|che si dice|novita|come procede|come e andata la giornata|come va la giornata|tutto ok",
@@ -446,7 +446,7 @@
         here: "ci sei|sei li|sei ancora li|ci sei ancora|mi senti|mi ascolti|sei sveglio|sei sveglia|pronto ci sei",
         doing: "cosa fai|che fai|che stai facendo|cosa stai facendo|cosa fai tutto il giorno",
         like: "ti amo|ti voglio bene|mi piaci|mi ami|mi vuoi bene|ti piaccio|mi sposi|vuoi sposarmi|hai dei sentimenti|hai il fidanzato|hai la fidanzata",
-        thanks2: "grazie per l'aiuto|grazie dell'aiuto|grazie per il tuo aiuto|grazie di tutto|grazie mille per l'aiuto|ti ringrazio per l'aiuto",
+        thanks2: "grazie per l'aiuto|grazie dell'aiuto|grazie per il tuo aiuto|grazie di tutto|grazie mille per l'aiuto|ti ringrazio per l'aiuto|ti ringrazio|mille grazie|molte grazie|tante grazie|grazie tante|grazie a te|grazie infinite|grazie per (?:la|le|il tuo|la tua) (?:rispost[ae]|informazion[ei]|tempo)",
         praise: "sei (?:fantastico|fantastica|grande|il migliore|la migliore|bravissimo|bravissima|bravo|brava|intelligente|gentile|un tesoro|mitico|mitica|un genio|perfetto|perfetta|forte|top|unico|unica|divertente|simpatico|simpatica)|bravo|brava|ottimo lavoro|bel lavoro|ben fatto|complimenti|mitico|evviva",
         wrong: "(?:no )?(?:questa |quella )?non (?:era|e) (?:la mia domanda|la risposta(?: giusta)?|quello che (?:volevo|intendevo|ti ho chiesto))|(?:questa|quella) non (?:era|e) la mia domanda|risposta sbagliata|(?:ti )?ho chiesto (?:un'altra cosa|altro)|intendevo (?:un'altra cosa|altro)|non (?:ti )?ho chiesto questo|no non intendevo questo|sbagliato|e sbagliato|non e giusto|non e vero|falso|e falso|non e corretto|non mi capisci|non mi hai capito|non hai capito|non e quello che ho chiesto|non intendevo questo|sciocchezze|stupidaggini",
         rude: "sei (?:stupido|stupida|scemo|scema|idiota|inutile|cattivo|cattiva|noioso|noiosa|il peggiore|la peggiore)|stupido|scemo|idiota|inutile|non servi a niente|non capisci niente",
@@ -515,7 +515,7 @@
       ns: " ", hiT: ["Goedemorgen", "Goedemiddag", "Goedenavond", "Hallo"],
       soft: "livo|nou|vandaag|heel|erg|best|wel|een beetje|beetje|echt|nu|eigenlijk|gewoon|even|toch|ook|nog",
       fr: "het gaat|met mij|het gaat met mij|ik ben|ik voel me|gaat|ik|alles",
-      thx: "dank je|dank je wel|bedankt|dankjewel|dank u|bedankt voor het vragen",
+      thx: "dank je|dank je wel|bedankt|dankjewel|dank u|bedankt voor het vragen", till: "voor vandaag|voor nu",
       p: {
         hi: "hallo|hoi|hey|hai|hee|goedemorgen|goedemiddag|goedenavond|yo|hoihoi|hallootjes",
         how: "hoe gaat het|hoe gaat het met je|hoe gaat het met jou|hoe gaat ie|hoe is het|hoe is het met je|alles goed|alles goed met je|alles oke|gaat het goed|gaat alles goed|hoe voel je je|hoe was je dag|hoe gaat je dag|hoe staat het ervoor",
@@ -529,7 +529,7 @@
         here: "ben je daar|ben je er|ben je er nog|ben je er nog steeds|hoor je me|hoor je mij|luister je|ben je wakker|hallo ben je daar",
         doing: "wat doe je|wat doe jij|waar ben je mee bezig|wat ben je aan het doen|wat doe je de hele dag",
         like: "ik hou van je|ik hou van jou|ik vind je leuk|ik vind jou leuk|hou je van mij|vind je mij leuk|wil je met me trouwen|heb je gevoelens|heb je een vriend|heb je een vriendin",
-        thanks2: "bedankt voor je hulp|dank je voor je hulp|dank je wel voor je hulp|bedankt voor alles|dank voor je hulp|bedankt voor de hulp",
+        thanks2: "bedankt voor je hulp|dank je voor je hulp|dank je wel voor je hulp|bedankt voor alles|dank voor je hulp|bedankt voor de hulp|heel erg bedankt|hartelijk dank|hartelijk bedankt|heel veel dank|dank u wel|dank je zeer|bedankt voor (?:je|het|de) (?:antwoord|antwoorden|info|informatie|tijd)",
         praise: "(?:je|jij) bent (?:geweldig|super|top|de beste|slim|lief|leuk|fantastisch|briljant|een schat|een topper|cool|handig|perfect|grappig)|goed gedaan|knap gedaan|goed werk|prima werk|top gedaan|bravo|chapeau",
         wrong: "(?:nee )?dat (?:was|is) (?:mijn vraag niet|niet mijn vraag|geen antwoord(?: op mijn vraag)?|niet wat ik (?:vroeg|bedoelde|wilde weten))|verkeerd antwoord|(?:dat is )?het verkeerde antwoord|ik vroeg (?:je )?iets anders|ik bedoelde iets anders|(?:nee )?dat (?:heb ik niet gevraagd|bedoel ik niet)|fout|dat is fout|klopt niet|dat klopt niet|niet waar|dat is niet waar|onjuist|onzin|dat is onzin|je begrijpt me niet|je snapt me niet|je hebt me niet begrepen|dat bedoelde ik niet|dat vroeg ik niet",
         rude: "(?:je|jij) bent (?:dom|stom|nutteloos|irritant|saai|slecht|een idioot|waardeloos|de slechtste)|dom|stom|idioot|nutteloos|je kan niks|je kunt niks",
@@ -596,7 +596,7 @@
       ns: ", ", hiT: ["Dzień dobry", "Cześć", "Dobry wieczór", "Cześć"],
       soft: "livo|dzisiaj|dzis|bardzo|troche|naprawde|calkiem|teraz|juz|wlasnie|dosc|strasznie|ostatnio|tez|jeszcze",
       fr: "jestem|czuje sie|mam sie|u mnie|wszystko|ja|ja jestem",
-      thx: "dziekuje|dzieki|dziekuje bardzo|dzieki za pytanie|dziekuje za pytanie",
+      thx: "dziekuje|dzieki|dziekuje bardzo|dzieki za pytanie|dziekuje za pytanie", till: "na dzis|na dzisiaj|na teraz",
       p: {
         hi: "czesc|hej|siema|siemka|witaj|witam|dzien dobry|dobry wieczor|hejka|elo|hello|dobry",
         how: "jak sie masz|jak sie czujesz|co slychac|jak leci|co u ciebie|jak tam|jak tam u ciebie|wszystko w porzadku|wszystko ok|wszystko dobrze|jak minal dzien|jak ci minal dzien|jak ci idzie|jak zycie|co tam|jak samopoczucie",
@@ -610,7 +610,7 @@
         here: "jestes tam|jestes tu|slyszysz mnie|sluchasz mnie|nie spisz|halo jestes tam|jestes",
         doing: "co robisz|co porabiasz|czym sie zajmujesz|co robisz caly dzien",
         like: "kocham cie|lubie cie|kochasz mnie|lubisz mnie|wyjdziesz za mnie|ozenisz sie ze mna|masz uczucia|masz chlopaka|masz dziewczyne",
-        thanks2: "dziekuje za pomoc|dzieki za pomoc|dziekuje za wszystko|dzieki za wszystko|bardzo dziekuje za pomoc|wielkie dzieki za pomoc",
+        thanks2: "dziekuje za pomoc|dzieki za pomoc|dziekuje za wszystko|dzieki za wszystko|bardzo dziekuje za pomoc|wielkie dzieki za pomoc|serdecznie dziekuje|bardzo dziekuje|wielkie dzieki|dzieki wielkie|dziekuje ci|dzieki za (?:odpowiedz|informacje|czas)|dziekuje za (?:odpowiedz|informacje|czas)",
         praise: "jestes (?:super|swietny|swietna|wspanialy|wspaniala|najlepszy|najlepsza|madry|madra|kochany|kochana|genialny|genialna|fajny|fajna|niesamowity|niesamowita|ekstra|zabawny|zabawna)|dobra robota|swietna robota|brawo|gratulacje|super robota|tak trzymaj|rewelacja",
         wrong: "(?:nie )?to nie (?:bylo|jest) (?:moje pytanie|odpowiedz(?: na moje pytanie)?|to o co pytalem|to o co pytalam)|(?:zla|bledna) odpowiedz|pytal(?:em|am) o cos innego|chodzilo mi o cos innego|(?:nie )?nie (?:o to mi chodzi|to mialem na mysli|to mialam na mysli)|to zle|nieprawda|to nieprawda|to nie prawda|bledne|to bledne|to nie tak|nie tak|bzdura|bzdury|nie rozumiesz mnie|nie zrozumiales mnie|nie zrozumialas mnie|nie o to pytalem|nie o to pytalam|nie o to mi chodzilo",
         rude: "jestes (?:glupi|glupia|beznadziejny|beznadziejna|bezuzyteczny|bezuzyteczna|nudny|nudna|okropny|okropna|najgorszy|najgorsza|idiota)|glupi|idiota|nic nie umiesz",
@@ -679,7 +679,7 @@
       ns: ", ", hiT: ["Bom dia", "Boa tarde", "Boa noite", "Olá"],
       soft: "livo|entao|hoje|muito|um pouco|pouco|bastante|agora|mesmo|realmente|tao|tambem|ainda",
       fr: "estou|sinto-me|sinto me|ando|vou|eu|eu estou|tudo|esta tudo",
-      thx: "obrigado|obrigada|muito obrigado|muito obrigada|obrigado por perguntar|obrigada por perguntar",
+      thx: "obrigado|obrigada|muito obrigado|muito obrigada|obrigado por perguntar|obrigada por perguntar", till: "por hoje|por agora",
       p: {
         hi: "ola|oi|bom dia|boa tarde|ei|hey|viva|bons dias|saudacoes|alo",
         how: "como esta|como estas|como vai|como vais|tudo bem|esta tudo bem|tudo bom|como se sente|como te sentes|esta bem|estas bem|como corre|como correu o dia|como esta a correr o dia|que ha de novo|como e que esta|como e que vai",
@@ -693,7 +693,7 @@
         here: "esta ai|estas ai|ainda esta ai|ainda estas ai|ouve-me|ouves-me|esta a ouvir|estas a ouvir|esta acordado|esta la|estas la|ola esta ai",
         doing: "o que esta a fazer|o que estas a fazer|que faz|o que faz|o que fazes|o que faz o dia todo",
         like: "amo-te|amo te|adoro-te|gosto de ti|gosto de voce|gosta de mim|gostas de mim|ama-me|amas-me|casa comigo|quer casar comigo|tem sentimentos|tens sentimentos|tem namorado|tem namorada",
-        thanks2: "obrigado pela ajuda|obrigada pela ajuda|obrigado por tudo|obrigada por tudo|muito obrigado pela ajuda|muito obrigada pela ajuda|agradeco a ajuda",
+        thanks2: "obrigado pela ajuda|obrigada pela ajuda|obrigado por tudo|obrigada por tudo|muito obrigado pela ajuda|muito obrigada pela ajuda|agradeco a ajuda|muitissimo obrigad[oa]|agradeco|agradeco muito|obrigad[oa] pel[ao]s? (?:respostas?|informacao|informacoes|tempo)",
         praise: "(?:voce e|e|es) (?:fantastico|fantastica|o melhor|a melhor|incrivel|espetacular|inteligente|esperto|esperta|querido|querida|genial|top|um amor|maravilhoso|maravilhosa|engracado|engracada)|bom trabalho|muito bem feito|bem feito|excelente trabalho|parabens|bravo",
         wrong: "(?:nao )?(?:essa|esta|isso) nao (?:era|e|foi) (?:a minha pergunta|a resposta|o que (?:eu )?(?:perguntei|queria))|nao (?:era|e|foi) a minha pergunta|resposta (?:errada|incorreta)|perguntei outra coisa|queria dizer outra coisa|nao perguntei isso|nao me refiro a isso|nao era isso que (?:eu )?queria|errado|esta errado|isso esta errado|nao esta certo|nao e verdade|isso nao e verdade|falso|incorreto|isso e mentira|nao me percebe|nao me percebeu|nao percebeu|nao me entendeu|nao foi isso que perguntei|nao era isso|disparate|que disparate",
         rude: "(?:voce e|e|es) (?:estupido|estupida|burro|burra|idiota|inutil|chato|chata|parvo|parva|o pior|a pior)|estupido|burro|idiota|inutil|parvo|nao serves para nada|nao serve para nada",
@@ -760,7 +760,7 @@
       ns: " ", hiT: ["Günaydın", "Merhaba", "İyi akşamlar", "Merhaba"],
       soft: "livo|ya|bugun|cok|biraz|gercekten|simdi|epey|oldukca|baya|bayagi|de|da|artik",
       fr: "ben|kendimi|bende|ben de",
-      thx: "tesekkurler|tesekkur ederim|sagol|sagolun|sordugun icin tesekkurler|cok tesekkurler",
+      thx: "tesekkurler|tesekkur ederim|sagol|sagolun|sordugun icin tesekkurler|cok tesekkurler", till: "bugun icin|bugunluk|simdilik",
       p: {
         hi: "merhaba|selam|selamlar|merhabalar|gunaydin|iyi gunler|iyi aksamlar|hey|slm|mrb|selamun aleykum|selamunaleykum",
         how: "nasilsin|nasilsiniz|naber|ne haber|nasil gidiyor|iyi misin|iyi misiniz|her sey yolunda mi|keyifler nasil|keyfin nasil|ne var ne yok|gunun nasil gecti|gunun nasil|nasilsin bakalim",
@@ -774,7 +774,7 @@
         here: "orada misin|burada misin|hala orada misin|beni duyuyor musun|beni dinliyor musun|uyanik misin|alo orada misin",
         doing: "ne yapiyorsun|neler yapiyorsun|napiyorsun|ne isle mesgulsun|butun gun ne yapiyorsun",
         like: "seni seviyorum|senden hoslaniyorum|beni seviyor musun|benden hoslaniyor musun|benimle evlenir misin|duygularin var mi|sevgilin var mi",
-        thanks2: "yardimin icin tesekkurler|yardimin icin tesekkur ederim|her sey icin tesekkurler|her sey icin tesekkur ederim|yardimin icin sagol",
+        thanks2: "yardimin icin tesekkurler|yardimin icin tesekkur ederim|her sey icin tesekkurler|her sey icin tesekkur ederim|yardimin icin sagol|cok sagol|cok tesekkur ederim|cok sag ol|sag ol|minnettarim|(?:cevap|cevabin|bilgi|zamanin) icin (?:tesekkurler|tesekkur ederim|sagol)",
         praise: "(?:sen )?(?:harikasin|mukemmelsin|supersin|en iyisisin|akillisin|tatlisin|bir tanesin|efsanesin|dahisin|muthissin|komiksin)|aferin|aferin sana|bravo|eline saglik|harika is|iyi is|helal|helal olsun|tebrikler",
         wrong: "(?:hayir )?(?:bu )?(?:benim )?sorum bu degildi|(?:hayir )?(?:bu|o) (?:benim )?(?:sorum|sordugum sey|cevap) degil(?:di)?|yanlis cevap|baska bir sey sordum|baska bir sey kastettim|(?:hayir )?(?:bunu|onu) (?:sormadim|kastetmedim|demek istemedim)|yanlis|bu yanlis|dogru degil|bu dogru degil|yanlis bilgi|hatali|sacma|sacmalik|beni anlamadin|anlamadin|beni anlamiyorsun|bunu sormadim|onu kastetmedim|alakasiz",
         rude: "(?:sen )?(?:aptalsin|salaksin|gerizekalisin|ise yaramazsin|kotusun|sikicisin|berbatsin|en kotususun)|aptal|salak|gerizekali|ise yaramaz|hicbir ise yaramiyorsun",
@@ -916,7 +916,7 @@
   // Besteht der ganze Satz nur aus Dank, Zustimmung, "Nein" und Abschied? Dann { thx, bye }, bei nur einem Teil null (macht livoTalk selbst)
   var AND = /^(?:und|dann|also|and|then|so|και|λοιπον|y|entonces|et|alors|e|allora|en|dan|i|wiec|entao|ve|o zaman)(?= |$)/;
   function closing(l, m, q) {
-    var parts = l.end || (l.end = [["bye", l.p.bye + "|" + l.p.night], ["thx", l.p.thanks2 + "|" + l.thx], ["", l.p.ack + "|" + l.p.no + "|" + l.p.yes]].map(function (x) { return [x[0], new RegExp("^(?:" + x[1] + ")(?= |$)")]; }));
+    var parts = l.end || (l.end = [["bye", l.p.bye + "|" + l.p.night + "|" + l.till], ["thx", l.p.thanks2 + "|" + l.thx], ["", l.p.ack + "|" + l.p.no + "|" + l.p.yes]].map(function (x) { return [x[0], new RegExp("^(?:" + x[1] + ")(?= |$)")]; }));
     // längster Teil zuerst, mit Rückweg: "nein danke" ist ein Teil, "nein" auch
     function go(rest, seen, n) {
       rest = rest.trim();
