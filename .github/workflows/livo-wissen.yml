@@ -75,9 +75,9 @@ jobs:
           CODE=000
           if [ -n "$CF_AI_TOKEN" ] && [ -n "$CF_ACCOUNT_ID" ]; then
             for i in 1 2 3; do
-              CODE=$(curl -s -o /dev/null -m 60 -w '%{http_code}' "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/ai/run/$M" \
+              CODE=$(curl -s -o /tmp/cf.json -m 60 -w '%{http_code}' "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/ai/run/$M" \
                 -H "Authorization: Bearer $CF_AI_TOKEN" -H "Content-Type: application/json" \
-                -d '{"messages":[{"role":"user","content":"Say ok"}],"max_tokens":20}' || true)
+                -d '{"messages":[{"role":"user","content":"Say ok"}],"max_tokens":200}' || true)
               [ "$CODE" = "200" ] && break
               sleep 10
             done
@@ -85,7 +85,7 @@ jobs:
           if [ "$CODE" = "200" ]; then
             echo "ok=true" >> "$GITHUB_OUTPUT"; echo "LIVO_MODEL=$M" >> "$GITHUB_ENV"
           else
-            echo "Cloudflare geht gerade nicht ($CODE) - das kleine Modell übernimmt."
+            echo "Cloudflare geht gerade nicht ($CODE) - das kleine Modell übernimmt."; jq -c ".errors" /tmp/cf.json 2>/dev/null | cut -c1-400 || true
             echo "ok=false" >> "$GITHUB_OUTPUT"; echo "LIVO_MODEL=qwen2.5:7b" >> "$GITHUB_ENV"
           fi
 
