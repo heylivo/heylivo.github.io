@@ -821,6 +821,7 @@ function showVoice(ask) {
   if (ask && window.livoLand) livoLand.load(); // Länderwissen (laender.js)
   if (ask && window.livoWortschatz) livoWortschatz.load(LANG); // deutscher Wortschatz (wortschatz.js)
   if (ask && window.livoMl) livoMl.load(); // Bedeutungssuche (ml.js)
+  if (ask && window.livoWelt) livoWelt.load(LANG); // Personen, Flüsse, Filme ... (welt.js)
   if (ask && window.livoKatalog) livoKatalog.load(); // Fragenkatalog (katalog.js), erst hier und jede Gruppe für sich
   if (ask && window.livoWissen) livoWissen.load(); // Wissensdatenbank laden (wissen.js), höchstens alle 12 Stunden neu
   pendingSaid = "";
