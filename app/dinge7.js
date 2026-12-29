@@ -197,6 +197,7 @@
     if (C.sale && (m = hit([C.sale[0]], s)) && (b = num(m[1])) < 100) { a = num(m[0]); return C.sale[1].replace("{b}", show(a * (1 - b / 100), 1)).replace("{s}", show(a * b / 100, 1)); }
     return null;
   }
+  root.livoZoo.namen7 = NAMES;
   var dinge = root.livoDinge;
   root.livoDinge = function (text, at) {
     L = typeof LANG !== "undefined" ? LANG : "de";

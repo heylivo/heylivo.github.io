@@ -3,7 +3,7 @@
 // geladen wird sie erst, wenn "Frag Livo" auf Deutsch offen ist. Quellen: siehe Impressum.
 (function (root) {
   "use strict";
-  var data = null, job = null, VERSION = "1", MAX = 6;
+  var data = null, job = null, VERSION = "2", MAX = 6;
   function put(j) {
     var d = { own: {}, w: {}, syn: {} };
     [["own", j.eigene], ["w", j.woerter], ["syn", j.synonyme]].forEach(function (p) { (p[1] || "").split("|").forEach(function (x) { var i = x.indexOf(":"); if (i > 0) d[p[0]][x.slice(0, i)] = x.slice(i + 1).split(","); }); });

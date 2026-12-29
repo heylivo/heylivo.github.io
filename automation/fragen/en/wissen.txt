@@ -137,7 +137,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Afrikanischer_Elefant
 
 1325 What is the fastest animal in the world?
-~ fastest animal | fastest land animal | how fast is a cheetah | how fast is a peregrine falcon | which animal is the fastest on earth | which animal is the fastest
+~ fastest animal | how fast is a cheetah | how fast is a peregrine falcon | which animal is the fastest on earth | which animal is the fastest
 = The peregrine falcon, diving at more than 320 km/h (200 mph). On land it's the cheetah at a good 90 km/h (56 mph), but only for a few seconds.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wanderfalke
@@ -1895,7 +1895,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Erdbeben
 
 1852 What is a hurricane?
-~ hurricane | difference between hurricane and tornado | what is a typhoon | what is a tornado
+~ hurricane | difference between hurricane and tornado | what is a typhoon
 = A tropical storm in the Atlantic with more than 118 km/h (73 mph). In East Asia the same storm is called a typhoon. A tornado is much smaller, lasts only minutes and forms at thunderstorms.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hurrikan
@@ -2255,7 +2255,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 What is a compromise?
-~ compromise | what is democracy | what is a dictatorship | difference between democracy and dictatorship
+~ compromise | what is democracy | difference between democracy and dictatorship
 = Both sides give way a little so that a solution suits everyone. In a democracy, where the people elect their government, it's part of daily life. In a dictatorship one person decides alone.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -5873,7 +5873,6 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Brot
 
 4273 What is cheese made of?
-~ how is cheese made
 = Milk, mostly from cows, sheep or goats. Rennet or acid makes it firm, the liquid is drained off, and the cheese ripens.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Käse
@@ -9626,3 +9625,867 @@
 = Monkeys, jaguars, sloths, parrots, toucans, poison dart frogs, snakes and countless insects.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tropischer_Regenwald
+
+4925 What is a fable?
+= A short story in which animals talk and act like people. It ends with a moral. Aesop's fables are famous, such as "The Tortoise and the Hare".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fabel
+
+4926 What is a republic?
+= A state without a king or queen. The head of state is elected, usually a president. Germany, France and Greece are republics, Spain and Denmark are monarchies.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Republik
+
+4927 What is a dictatorship?
+~ what is a dictator
+= One person or a small group holds all the power. There are no free elections, no free press and no independent courts. The opposite is democracy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diktatur
+
+4928 What is a monarchy?
+= A state headed by a king, queen or other ruler, and the role is usually inherited. In Europe today, parliament and government decide almost everywhere, and the monarch has a ceremonial role.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monarchie
+
+4929 What is a tornado?
+~ what is a twister
+= A narrow, very fast column of spinning air that reaches from a thundercloud to the ground. It often lasts only minutes. A hurricane is much bigger and forms over warm sea.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tornado
+
+4930 Who was Poseidon?
+~ god of the sea
+= In Greek myth the god of the sea, of earthquakes and of horses, and a brother of Zeus. His symbol is the trident. The Romans called him Neptune.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Poseidon
+
+4931 Who was Achilles?
+~ what is an achilles heel
+= The greatest Greek warrior at Troy. According to legend he could only be wounded in the heel, and an arrow hit him there. That's why a weak spot is called an "Achilles heel".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Achilleus
+
+4932 Who was Medusa?
+= A figure of Greek myth with snakes for hair. Anyone who looked at her turned to stone. Perseus defeated her by only looking at her reflection in his shield.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Medusa
+
+4933 Who was Icarus?
+~ who was daedalus
+= The son of the inventor Daedalus. Both fled Crete with wings of feathers and wax. Icarus flew too close to the sun, the wax melted and he fell into the sea.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ikarus
+
+4934 What is the Minotaur?
+~ who was the minotaur
+= A creature of Greek myth, half man and half bull. It lived in the Labyrinth on Crete. Theseus defeated it and found his way out with Ariadne's thread.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Minotauros
+
+4935 What was the Trojan War?
+= In Greek legend the Greeks besieged the city of Troy for ten years. They won with a hollow wooden horse in which warriors were hiding. Homer tells the story.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trojanischer_Krieg
+
+4936 What is a fraction?
+~ what is a numerator and denominator
+= A part of a whole, for example 3/4. The bottom number, the denominator, says how many parts there are. The top number, the numerator, says how many you take.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bruchrechnung
+
+4937 What is a percent?
+~ what does percent mean
+= One hundredth. 20 percent of 50 euros is 10 euros: 50 divided by 100 times 20. Just ask me directly, for example: "What is 20 percent of 50?"
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozent
+
+4938 When was Rome founded?
+~ who founded rome
+= According to legend in 753 BC, by Romulus. He and his brother Remus are said to have been nursed by a she-wolf. But people lived there even earlier.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gründung_Roms
+
+4939 When was the EU founded?
+~ how long has the eu existed
+= As the European Union on 1 November 1993, with the Maastricht Treaty. Its forerunner, the EEC, was set up in Rome in 1957 by six countries. Today there are 27.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europäische_Union
+
+4940 What is tango?
+~ where does tango come from
+= A couple dance and a style of music from Buenos Aires and Montevideo, born in the late 19th century. Typical are the close hold, sudden pauses and the bandoneon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tango_(Argentinien)
+
+4941 What is flamenco?
+= Music and dance from Andalusia in southern Spain, shaped by the Gitanos. It includes singing, guitar, hand clapping and stamping steps. It has been UNESCO heritage since 2010.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flamenco
+
+4942 What is jazz?
+~ where does jazz come from
+= A kind of music born in New Orleans around 1900, mainly through Black musicians. Typical are swing and improvisation. Famous names are Louis Armstrong and Miles Davis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jazz
+
+4943 What is an opera?
+= A play that is sung, accompanied by an orchestra. A solo is called an aria, the text a libretto. Opera began in Italy around 1600. "The Magic Flute" is a good one to start with.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oper
+
+4944 What is a bouzouki?
+= A Greek plucked instrument with a long neck and a pear-shaped body, usually with eight strings in four pairs. It is the main instrument of rebetiko and has a bright sound.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bouzouki
+
+4945 Where is the Kremlin?
+~ what is the kremlin
+= In Moscow, right next to Red Square. It is an old fortress with walls, towers and churches, and the official seat of the Russian president.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreml
+
+4946 What is Petra?
+~ where is petra
+= A city in Jordan that the Nabataeans carved into red rock more than 2,000 years ago. You reach the famous Treasury through a narrow gorge, the Siq.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Petra_(Jordanien)
+
+4947 What is Knossos?
+~ where is the palace of knossos
+= The largest palace of the Minoan culture, near Heraklion on Crete, about 3,500 to 4,000 years old. Come early in the morning and bring water and sun protection, there's little shade.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Knossos
+
+4948 Where is the Suez Canal?
+~ what is the suez canal
+= In Egypt. Since 1869 it has linked the Mediterranean with the Red Sea, and it is a good 190 kilometres long. It saves ships the long way around Africa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Suezkanal
+
+4949 What goes in a wash bag?
+~ what do i pack in my toiletry bag
+= Toothbrush and toothpaste, deodorant, shower gel, cream, comb, razor and your medicines. In hand luggage, put liquids in small bottles of up to 100 millilitres in a clear bag.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kulturbeutel
+
+4950 Which animal jumps the highest?
+~ which animal can jump highest
+= The puma can leap over five metres from a standstill and is among the best jumpers. Relative to size, the flea wins: it jumps more than a hundred times its own length.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flöhe
+
+4951 Which animal runs the fastest?
+~ fastest land animal
+= The cheetah, at a good 90 km/h, but only for a few seconds. In the air the peregrine falcon is fastest: it dives at more than 320 km/h.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gepard
+
+4952 What did people eat in the Middle Ages?
+~ medieval food
+= Mostly porridge and bread, plus cabbage, turnips, peas and beans. The poor rarely had meat. Potatoes, tomatoes and maize only came from America after 1492.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Esskultur_im_Mittelalter
+
+4953 What is a short circuit?
+= The current takes the direct path without a device in between and becomes very strong. The fuse then trips. Unplug the last device and have damaged wiring checked by an electrician.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kurzschluss
+
+4954 Why does a balloon pop?
+= The air inside pushes outwards and the skin is stretched tight. A tiny hole tears wide open at once, the air escapes in one go, and you hear that as a bang.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luftballon
+
+4955 What helps with a fear of heights?
+~ how do i overcome a fear of heights
+= Go higher in small steps, stop, breathe out slowly and look at a fixed point in the distance. If the fear limits your life, behavioural therapy works very well.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Höhenangst
+
+4956 Why does a kettle whistle?
+= Steam rushes through two small holes in the lid. This makes the air swirl, and you hear that as a tone. The hotter the water, the higher the whistle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochendes_Wasser
+
+4957 Which countries speak Spanish?
+~ where is spanish spoken
+= Spain, almost all of Central and South America, for example Mexico, Colombia, Argentina, Chile and Cuba, and Equatorial Guinea in Africa. In Brazil people speak Portuguese.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanische_Sprache
+
+4958 Which countries speak Portuguese?
+~ where is portuguese spoken
+= Portugal and Brazil, in Africa Angola, Mozambique, Guinea-Bissau, Cape Verde and São Tomé and Príncipe, in Asia East Timor and Macau. Most speakers live in Brazil.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Portugiesische_Sprache
+
+4959 Which countries speak German?
+~ where is german spoken
+= Germany, Austria, Switzerland, Liechtenstein and Luxembourg, plus eastern Belgium and South Tyrol in Italy. Switzerland has three more national languages.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Sprache
+
+4960 How is cheese made?
+~ how do you make cheese
+= Warm the milk and add bacteria and rennet, then it sets. Cut the curd, drain the whey, shape it and salt it. Many kinds then mature for weeks or years.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4961 How is coffee roasted?
+= The green beans are kept moving at about 200 degrees for 10 to 20 minutes until they are brown and crack. Light roasts taste fruity, dark roasts strong and bitter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeeröstung
+
+4962 How do I tie a bow tie?
+= Leave one end a bit longer, cross them and pull it up through. Fold the short end into a bow, drop the long end over it, fold it too and push it through the loop behind. Then tidy it up.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fliege_(Kleidung)
+
+4963 How do you tie shoelaces?
+~ how do i tie my shoes
+= Cross the ends, pass one under and pull tight. Make a loop with one end, wrap the other around it and pull it through as a second loop. Children learn it at around five or six.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnürsenkel
+
+4964 What is blood pressure?
+~ what do the two blood pressure numbers mean
+= The pressure in your arteries. The first number is when the heart pumps, the second when it relaxes. Around 120 over 80 is normal; from 140 over 90 at the doctor's it is called high.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutdruck
+
+4965 What is vitamin D?
+~ what is vitamin d good for
+= It keeps bones and teeth strong. Your skin makes it in sunlight, and there's a little in oily fish and eggs. Only take high doses if a blood test shows you lack it.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vitamin_D
+
+4966 What is lactose?
+~ what does lactose free mean
+= Milk sugar, found in milk, yoghurt and cream. People who lack the enzyme lactase get bloating and stomach ache from it. Aged hard cheese like Parmesan has almost none.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lactose
+
+4967 What is the difference between yoghurt and quark?
+= Yoghurt is milk thickened and soured by bacteria. Quark is a fresh cheese: the whey is drained, so it is firmer and, with about 12 grams per 100 grams, has much more protein.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quark_(Lebensmittel)
+
+4968 What is the speed of light?
+= About 300,000 kilometres per second, exactly 299,792 km/s in a vacuum. Nothing is faster. Light takes a good eight minutes from the Sun to us.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lichtgeschwindigkeit
+
+4969 How does a battery work?
+= Inside, two different materials react with a conducting paste. Electrons travel from the negative to the positive terminal, and that is the current. In a rechargeable one, charging reverses this.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Batterie_(Elektrotechnik)
+
+4970 What is meditation?
+= An exercise in calm and attention. Sit comfortably, notice only your breath, and when your thoughts wander, gently come back. Five minutes a day is enough to start.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meditation
+
+4971 What is a haiku?
+= A very short poem from Japan with three lines, usually 5, 7 and 5 syllables. It captures a moment in nature. The most famous haiku poet is Matsuo Bashō.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haiku
+
+4972 What was the Industrial Revolution?
+= From about 1760 steam engines and factories replaced manual work in England, and the rest of Europe followed. Cities grew fast, but many workers were very poor at first.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Industrielle_Revolution
+
+4973 Who were the Aztecs?
+= A people in today's Mexico whose empire lasted from about 1428 to 1521. Their capital Tenochtitlan stood in a lake, where Mexico City is now. Hernán Cortés conquered it in 1521.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Azteken
+
+4974 Who were the pharaohs?
+~ what is a pharaoh
+= The kings of ancient Egypt, for about 3,000 years. They were seen as gods on earth and had pyramids and temples built. Well known are Khufu, Tutankhamun, Ramesses II and Cleopatra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pharao
+
+4975 What is Passover?
+~ what is pesach
+= The Jewish festival recalling the exodus from Egypt, in March or April. It lasts seven or eight days. Families share the Seder meal and eat unleavened bread called matzah.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pessach
+
+4976 What is yin and yang?
+= An idea from China: two opposites that belong together, such as dark and light, calm and active. In the symbol each half holds a dot of the other colour.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yin_und_Yang
+
+4977 What is a passive house?
+= A house that stays warm with almost no heating: thick insulation, airtight triple-glazed windows and ventilation that recovers heat. It needs at most 15 kilowatt hours per square metre a year for heating.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passivhaus
+
+4978 What is whisky?
+~ what is whiskey made from
+= A spirit made from grain that ages for years in wooden barrels, which gives the brown colour. Scotland and Ireland are famous for it. Bourbon comes from the US and is at least half corn.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Whisky
+
+4979 What is vodka made from?
+~ what is vodka
+= From grain such as rye or wheat, sometimes from potatoes. It is distilled and filtered, so it tastes almost neutral. In the EU it has at least 37.5 percent alcohol.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wodka
+
+4980 What is tequila?
+~ what is tequila made from
+= A spirit made from blue agave, named after the town of Tequila in Mexico. Only certain regions of Mexico may use the name. Clear tequila is young, brown has aged in wood.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tequila
+
+4981 What is kombucha?
+= A slightly sour drink made from sweet tea that yeast and bacteria ferment for one to two weeks. It has some acid, fizz and traces of alcohol. It tastes best well chilled.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kombucha
+
+4982 When are figs ripe?
+~ how do you eat fresh figs
+= When they are soft, the stem bends and the skin gets fine cracks, usually from August to October. You can eat them with the skin. Fresh ones keep only two or three days in the fridge.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Echte_Feige
+
+4983 Are dates healthy?
+~ how much sugar is in dates
+= They give you fibre and potassium, but dried ones are about two thirds sugar. Two or three are a good portion, for example instead of sweets or before sport.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dattel
+
+4984 How do you eat a passion fruit?
+~ when is a passion fruit ripe
+= Cut it in half and spoon out the juicy inside with the seeds; you don't eat the shell. It is ripe when the skin is wrinkled. It goes well in yoghurt or on cake.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passionsfrucht
+
+4985 How do you eat a papaya?
+~ when is a papaya ripe
+= Cut it lengthways, scoop out the black seeds and eat the flesh without the skin. It is ripe when it is yellow and gives slightly when pressed. A squeeze of lime goes well with it.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Papaya
+
+4986 How do you eat lychees?
+= Crack the rough shell with your fingers, eat the white flesh and discard the brown seed, which isn't edible. Fresh lychees are pink to red and in Europe mostly sold in winter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Litschibaum
+
+4987 How do you cook chard?
+~ how do i prepare swiss chard
+= Wash it and separate stems and leaves. Fry the chopped stems in oil with garlic for about five minutes, then add the leaves for two or three minutes. Season with salt and lemon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mangold
+
+4988 What is dry ice?
+~ is dry ice dangerous
+= Frozen carbon dioxide at about minus 78 degrees. It doesn't melt but turns straight into gas, which makes the fog. Only touch it with thick gloves and keep the room aired, the gas can suffocate you.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trockeneis
+
+4989 What is aspartame?
+~ is sweetener bad for you | what is stevia
+= A sweetener about 200 times as sweet as sugar with almost no calories. In normal amounts it is considered safe in the EU. Stevia is similarly sweet but comes from the leaves of a plant.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Süßstoff
+
+4990 What is a platypus?
+= An Australian mammal that lays eggs. It has a bill like a duck, a tail like a beaver and webbed feet. Males have a venomous spur on their hind legs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnabeltier
+
+4991 Are scorpions dangerous?
+~ what to do about a scorpion sting
+= Most aren't: of about 2,500 species only some 25 can kill people, and in Europe a sting usually just hurts. Cool the spot and call emergency services for breathing trouble or a stung child.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Skorpione
+
+4992 Why do cicadas chirp?
+~ why are cicadas so loud | what are cicadas
+= The males do it to attract females. They vibrate two membranes on their belly very fast, as loud as a vacuum cleaner. The warmer it is, the more they sing. They are harmless to people.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Singzikaden
+
+4993 When do swallows come back?
+~ where do swallows spend the winter
+= In Europe from late March to April; in September they leave for Africa. A barn swallow flies up to 10,000 kilometres. In many countries their nests are protected.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwalben
+
+4994 Is a lynx dangerous?
+~ what is a lynx
+= No, it avoids people and mostly hunts roe deer and hares. You can tell it by its tufted ears, side whiskers and short tail. In Europe it lives in large forests and mountains.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luchse
+
+4995 Why do beavers build dams?
+~ what do beavers eat
+= So the water stays deep enough and the entrance to their lodge is under water. That keeps them safe from enemies. They eat only plants: bark, twigs and herbs, no fish.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Biber
+
+4996 Why are earthworms useful?
+~ why do worms come out when it rains
+= They loosen the soil and turn leaves into good humus. When it rains they come out because they can move quickly while staying moist. But a worm cut in two does not become two worms.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regenwürmer
+
+4997 What is an axolotl?
+= A salamander from Mexico that stays in the water all its life and keeps looking like a larva. It can regrow legs and even parts of its heart. In the wild it is almost extinct.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Axolotl
+
+4998 What was the dodo?
+~ why did the dodo go extinct
+= A large flightless bird on Mauritius, related to pigeons. It was extinct by about 1690 because sailors hunted it and rats, pigs and monkeys ate its eggs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dodo
+
+4999 How big was Tyrannosaurus rex?
+~ what did t rex eat | when did tyrannosaurus rex live
+= About 12 to 13 metres long and eight to nine tonnes in weight. It ate meat and lived in North America about 68 to 66 million years ago. With the root, its teeth were up to 30 centimetres long.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tyrannosaurus
+
+5000 Are unicorns real?
+~ what is a unicorn
+= No, the horse with a horn on its forehead only lives in legends and fairy tales. People once sold the narwhal's long tooth as unicorn horn. The unicorn is Scotland's national animal.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Einhorn
+
+5001 Is the yeti real?
+~ what is the yeti
+= There is no proof. In Himalayan legends it is a big, hairy snowman. Hair and bones said to be from a yeti turned out in tests to come almost all from bears.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yeti
+
+5002 Is the Loch Ness monster real?
+~ who is nessie
+= There is no proof. The famous photo of 1934 was a hoax, and a DNA test of the lake in 2018 found no large reptile but plenty of eels. Loch Ness is in Scotland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Loch_Ness
+
+5003 Was Atlantis real?
+~ what is atlantis
+= Probably not. The Greek philosopher Plato told of a rich island that sank into the sea in a single day. Some think of the volcanic eruption on Santorini around 1600 BC.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atlantis
+
+5004 Where is Easter Island?
+~ who built the statues on easter island
+= In the Pacific; it belongs to Chile and lies about 3,500 kilometres off its coast. It is famous for almost 900 big stone figures, the moai, made by the Rapa Nui people between about 1250 and 1500.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Osterinsel
+
+5005 What is Uluru?
+~ what is ayers rock | where is ayers rock
+= A huge red sandstone rock in the middle of Australia, 348 metres high. It used to be called Ayers Rock. It is sacred to the Anangu, so climbing it has been banned since October 2019.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uluru
+
+5006 What is the monsoon?
+~ when is the rainy season in india
+= A wind in South Asia that changes direction with the seasons. From June to September it brings heavy rain to India from the sea; in winter it blows dry from the land.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monsun
+
+5007 What is a foehn wind?
+= A warm, dry wind that blows down from mountains. The air drops its rain on one side and warms strongly as it sinks on the other. It is well known north of the Alps.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Föhn
+
+5008 What is a mirage?
+~ why does the road look wet in summer
+= A trick of light in the air. Hot and cool layers bend the light, so you see, for example, the sky on the road like a puddle. In the desert it looks like water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fata_Morgana
+
+5009 Why do continents move?
+~ what is continental drift | what is plate tectonics
+= The Earth's crust is made of plates that drift on hot, thick rock, about as fast as fingernails grow. Alfred Wegener suggested this in 1912. At the edges there are earthquakes and volcanoes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Plattentektonik
+
+5010 What happens under general anaesthesia?
+~ is general anaesthesia dangerous
+= Drugs switch off consciousness and pain. An anaesthetist watches your breathing, heart and blood pressure the whole time. Serious problems are very rare today. Come with an empty stomach, as you were told.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anästhesie
+
+5011 How do I use a defibrillator?
+~ what does a defibrillator do
+= Switch it on and do what it says: it talks to you. Stick the two pads on the bare chest, don't touch the person during the shock, then go on with chest compressions. Call emergency services first.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Automatisierter_externer_Defibrillator
+
+5012 What does a pacemaker do?
+~ how long does a pacemaker last
+= It gives the heart small electrical impulses when it beats too slowly. It usually sits under the collarbone and is about the size of a matchbox. The battery lasts around ten years.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herzschrittmacher
+
+5013 Does homeopathy work?
+~ what is homeopathy
+= Studies show no effect beyond that of a dummy pill. The remedies are diluted so much that often nothing of the substance is left. See a doctor for anything serious.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Homöopathie
+
+5014 Does acupuncture really work?
+~ what is acupuncture
+= Fine needles are placed in the skin at certain points; you hardly feel it. It can ease back pain, knee pain and migraine a little, but for much else proof is missing.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akupunktur
+
+5015 What is cortisone?
+~ is cortisone bad for you
+= A drug that calms inflammation and allergic reactions. Short use is usually well tolerated, but high doses for months can harm bones, skin and blood sugar. Never stop it suddenly on your own.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cortison
+
+5016 Can you wake a sleepwalker?
+~ why do people sleepwalk
+= Yes, it isn't dangerous, but the person is often confused. It is better to guide them calmly back to bed. Lock windows and the front door. Children often sleepwalk and usually grow out of it.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlafwandeln
+
+5017 What is déjà vu?
+~ why do we get deja vu
+= The feeling of having lived through something exactly like this before, although it is new. The brain probably signals "familiar" by mistake for a moment. It is harmless and more common when you are tired or young.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Déjà-vu
+
+5018 What is a mutation?
+= A change in the genes, for example a copying error when a cell divides. Most go unnoticed, some cause illness and a few are an advantage. Without mutations there would be no evolution.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mutation
+
+5019 Why is my voice hoarse?
+~ what helps with a hoarse voice | what are vocal cords
+= The vocal cords in your throat are swollen and don't vibrate properly, usually from a cold or a lot of talking. Rest your voice, don't whisper and drink plenty. After three weeks, see a doctor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stimmlippe
+
+5020 What is carbon fibre?
+~ why is carbon fibre so expensive
+= Very thin fibres of carbon set in resin. The material is lighter than aluminium and, weight for weight, much stronger than steel. It is used for bikes, racing cars and planes. Making it is complex, hence the price.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstofffaser
+
+5021 What is polyester?
+~ do you sweat more in polyester
+= A synthetic fibre made from oil. It hardly creases, dries fast and lasts long. But it doesn't soak up sweat well and smells sooner. Washing releases tiny plastic fibres, so run full loads.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Polyester
+
+5022 How does a match work?
+~ why does a match light
+= Rubbing it on the box creates heat, and the red phosphorus in the striking strip lights the head. That's why safety matches only work on the box. Hold it tilted upwards.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Streichholz
+
+5023 What does a barometer show?
+~ how do you read a barometer
+= Air pressure in hectopascals; about 1,013 is normal at sea level. If it rises, the weather usually improves. If it falls fast, rain and wind often follow. So watch the change, not just the number.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Barometer
+
+5024 How are earthquakes measured?
+~ what is a seismograph | what is the richter scale
+= With a seismograph, which records the movements of the ground. From this the strength, the magnitude, is calculated. Each step up means about 32 times as much energy. From around 5, damage is common.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seismograph
+
+5025 Where can I fly a drone?
+~ do i need a licence for a drone | how high can a drone fly
+= In the EU no higher than 120 metres, always in sight and never over crowds or near airports. From 250 grams you need the online certificate, and with a camera you must register. Elsewhere, check local rules.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Unbemanntes_Luftfahrzeug
+
+5026 What does a turbo do in a car?
+~ what is a turbocharger
+= Exhaust gas drives a small wheel that pushes more air into the engine, so a small engine has more power. Let it warm up before you push it and cool briefly after a fast drive.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Turbolader
+
+5027 What does a catalytic converter do?
+~ why are catalytic converters stolen
+= It turns toxic exhaust gases into nitrogen, water and CO2. It contains the precious metals platinum, palladium and rhodium, which is why it sometimes gets stolen. Driving without one is illegal.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrzeugkatalysator
+
+5028 How does cruise control work?
+~ when should i use cruise control
+= You set a speed and the car keeps it without the accelerator. Touch the brake and it switches off. Good on an open motorway, not on ice, in heavy rain or in dense traffic.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tempomat
+
+5029 Do dragonflies sting?
+~ are dragonflies dangerous | what do dragonflies eat
+= No, they have no sting and are harmless to people. They eat mosquitoes and flies. Dragonflies fly at up to 50 km/h, can hover in the air and even fly backwards.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Libellen
+
+5030 What helps against termites?
+~ what are the signs of termites
+= Signs are wood that sounds hollow, small mud tubes on walls and shed wings. Call a specialist, home remedies aren't enough. They are common in warm regions such as southern Europe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Termiten
+
+5031 What is Area 51?
+~ are there aliens in area 51
+= A secret test site of the US Air Force in Nevada. Spy planes such as the U-2 were tested there, which explains many UFO reports. There is no proof of aliens.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Area_51
+
+5032 What are the Nazca Lines?
+~ where are the nazca lines
+= Huge drawings in the desert ground of Peru, for example a monkey, a hummingbird and a spider. The Nazca culture made them about 2,000 years ago. You can only see them whole from the air.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nazca-Linien
+
+5033 How long can you live without water?
+~ how long can you survive without water | how long can you live without food
+= About three days, much less in the heat. Without food a healthy person can last several weeks if they drink. If you are thirsty and dizzy with dark urine, drink something at once.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Durst
+
+5034 What is the biggest ship in the world?
+~ what is the biggest cruise ship
+= The largest cruise ships are three almost identical sisters: "Icon", "Star" and "Legend of the Seas", each about 365 metres long (as of 2026). The largest container ships are around 400 metres.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Icon_of_the_Seas
+
+5035 What is the most expensive painting in the world?
+= "Salvator Mundi", attributed to Leonardo da Vinci. It was sold at auction in New York in 2017 for about 450 million dollars (as of 2026). Whether it is entirely by Leonardo is disputed.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Salvator_mundi
+
+5036 What is the oldest city in the world?
+= Jericho in the West Bank is often named; people settled there about 11,000 years ago. Damascus, Aleppo and Byblos are ancient too. In Europe, Argos and Plovdiv are among the oldest.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jericho
+
+5037 What is a hologram?
+~ how does a hologram work
+= A picture that looks three-dimensional and changes when you move it. It is recorded with laser light. On banknotes and ID cards, holograms protect against forgery.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hologramm
+
+5038 How do you remove a leech?
+~ are leeches dangerous
+= Slide a fingernail flat under the sucker and push it off sideways. No salt or fire, or it may vomit into the wound. It bleeds for a while but is usually harmless. Disinfect it afterwards.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutegel
+
+5039 How does an avalanche form?
+~ what causes an avalanche
+= Snow lies in layers. When a weak layer gives way, everything above slides down, often because of fresh snow, wind or a skier. Read the avalanche report before every tour and stay on open pistes when there's danger.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lawine
+
+5040 What are enzymes?
+~ what do enzymes do
+= Proteins that greatly speed up processes in the body. In your mouth, stomach and gut, for example, they break down food. There are enzymes in laundry detergent too, where they dissolve stains.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Enzym
+
+5041 What are stem cells?
+~ what are stem cells used for
+= Cells that can develop into other kinds of cells. In the bone marrow, for example, they constantly make new blood. For people with leukaemia, a stem cell donation can save a life.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stammzelle
+
+5042 What is a savanna?
+~ which animals live in the savanna
+= Warm grassland with scattered trees, a rainy season and a dry season. The big savannas are in Africa, home to lions, giraffes, zebras and elephants.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Savanne
+
+5043 What is the tundra?
+~ where is the tundra
+= Cold land without trees in the far north, for example in Siberia, Canada and Alaska. Deeper down, the ground stays frozen all year. Mosses, lichens and small shrubs grow there, and reindeer feed on them.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tundra
+
+5044 What is the Fibonacci sequence?
+~ fibonacci numbers
+= A series in which every number is the sum of the two before it: 1, 1, 2, 3, 5, 8, 13, 21. You also find it in nature, for example in the spirals of a sunflower.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fibonacci-Folge
+
+5045 What is algebra?
+~ what is algebra for
+= The part of maths that uses letters for unknown numbers. In x + 3 = 10 you look for the number that x stands for, here 7.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Algebra
+
+5046 What is a symphony?
+~ how many symphonies did beethoven write
+= A large piece of music for orchestra, usually in four movements. Beethoven wrote nine symphonies, Mozart more than forty and Haydn over a hundred.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sinfonie
+
+5047 What is a musical?
+~ difference between a musical and an opera
+= A play with songs, dance and spoken text. Unlike in opera, the music is usually more modern and there is more talking. Famous ones are Cats, The Phantom of the Opera and The Lion King.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Musical
+
+5048 What is fado?
+~ where does fado come from
+= A Portuguese style of song full of longing, accompanied by guitars. It began in Lisbon in the 19th century. Its most famous singer was Amália Rodrigues.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fado
+
+5049 What does a drum kit consist of?
+~ learn to play drums
+= A bass drum, a snare drum, usually two or three toms, a hi-hat and cymbals. You play the bass drum with your foot. For flats there are quiet electronic drums with headphones.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlagzeug
+
+5050 How do bagpipes work?
+~ where do bagpipes come from
+= You blow air into a bag and press it through the pipes with your arm, so the sound never stops. Scotland is famous for them, but there are also bagpipes in Greece, Spain and the Balkans.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dudelsack
+
+5051 What is Cubism?
+~ who invented cubism
+= An art movement from around 1907. Pablo Picasso and Georges Braque broke things up into shapes such as cubes and planes and showed them from several sides at once.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kubismus
+
+5052 How do you recognise a Gothic church?
+~ when was the gothic period
+= By pointed arches, tall stained-glass windows and slender pillars. Gothic began around 1140 in France and lasted until about 1500. Famous examples are Notre-Dame in Paris and Cologne Cathedral.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gotik
+
+5053 What is a fresco?
+~ how do you paint a fresco
+= A wall painting done on plaster that is still damp. As it dries, the colour bonds with the wall and lasts for centuries. The most famous is Michelangelo's ceiling in the Sistine Chapel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fresko
+
+5054 What is origami?
+~ where does origami come from
+= The Japanese art of folding paper into figures, without scissors or glue. The best-known animal is the crane, which stands for luck and a long life.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Origami
+
+5055 What is baklava made of?
+~ what is baklava
+= Many thin sheets of pastry, chopped nuts and butter, soaked in syrup after baking. In Turkey pistachios are popular, in Greece often walnuts with cinnamon and honey.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Baklava
+
+5056 What are macarons?
+~ difference between macaron and macaroon
+= Small, colourful double biscuits made of egg white, sugar and ground almonds, filled with cream. They come from France. A macaroon is coarser, often made with coconut and has no filling.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Macaron
+
+5057 How do you eat oysters?
+~ can you eat oysters raw
+= Usually raw with a little lemon, straight from the shell. They must be fresh and tightly closed before opening, otherwise throw them away. Pregnant women, small children and ill people shouldn't eat them raw.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auster
+
+5058 What is a recession?
+~ when is it a recession
+= The economy shrinks instead of growing. People often call it that when output falls two quarters in a row. Companies sell less and hire hardly anyone, and jobs can be lost.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rezession
+
+5059 What is cardamom used for?
+~ what does cardamom taste like
+= For chai, curries, rice, Christmas biscuits and Arabic coffee. It tastes warm, sweetish and a bit like lemon. Use only a little, it's strong, and grind the seeds fresh if you can.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kardamom
+
+5060 What is the difference between cumin and caraway?
+~ what is cumin used for
+= They are two different spices. Cumin tastes warm and earthy and belongs in falafel, chilli and curry. Caraway tastes of rye bread, cabbage and roast pork. They don't replace each other well.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreuzkümmel
+
+5061 Is nutmeg poisonous?
+~ how much nutmeg is dangerous
+= As a seasoning it's fine, a pinch is enough. But just a few grams, about one whole nut, can cause nausea, a racing heart and hallucinations. Keep it out of children's reach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Muskatnuss
+
+5062 When did the sabre-toothed tiger live?
+~ how long were the teeth of a sabre-toothed cat
+= Until about 10,000 years ago, mainly in the Americas. Its canine teeth were up to 28 centimetres (11 in) long. It wasn't a tiger, just a distant relative of today's cats.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säbelzahnkatze
+
+5063 What is the difference between frost and rime?
+~ how does hoarfrost form
+= Frost forms on grass and cars on clear, cold nights. Rime grows in freezing fog, when tiny droplets freeze as white ice onto branches and fences.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Raureif
+
+5064 What does the diaphragm do?
+~ where is the diaphragm
+= It's the most important breathing muscle, a dome between chest and belly. When it tightens, air flows into the lungs. When it twitches suddenly, you get hiccups.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zwerchfell
+
+5065 What should I do about a burst eardrum?
+~ perforated eardrum symptoms
+= See a doctor the same or next day. Typical signs are a short stab of pain, fluid and poorer hearing. Keep water and drops out of the ear. Small tears often heal by themselves within weeks.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trommelfell
+
+5066 What is asphalt made of?
+~ difference between asphalt and concrete
+= Of crushed stone, sand and bitumen, a sticky substance from crude oil that glues everything together. Concrete is bound with cement instead. It's harder and usually lighter in colour.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Asphalt
+
+5067 What is Meteora?
+~ can you visit the monasteries of meteora
+= Monasteries on top of high rocks near Kalambaka in central Greece, a World Heritage Site since 1988. Six are still lived in and open to visitors. Cover your shoulders and knees, and note that each has its own closing days.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Metéora_(Klöster)
+
+5068 How long is the Corinth Canal?
+~ when was the corinth canal built
+= A good 6 kilometres (4 miles) long and about 25 metres wide at the waterline, with rock walls up to around 80 metres high. It opened in 1893 and separates the Peloponnese from the mainland. Big ships don't fit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kanal_von_Korinth
+
+5069 How much does a car weigh?
+~ how heavy is a car
+= A small car about 1,000 to 1,200 kilos, a mid-size car around 1,500, and big SUVs or electric cars more than 2,000 kilos. The exact figure is in the vehicle documents.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Personenkraftwagen
+
+5070 What is retsina?
+~ why does retsina taste of resin
+= A Greek white wine with a little pine resin added while it ferments. In ancient times wine jars were sealed with resin, hence the taste. Drink it well chilled with starters and fish.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Retsina
+
+5071 What is absinthe?
+~ is absinthe illegal
+= A strong spirit made from wormwood, anise and fennel, usually green, with 45 to more than 70 percent alcohol. It was banned for a long time; today it's legal in the EU with a limit on thujone. Drink it with plenty of water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Absinth
+
+5072 What is the difference between an alpaca and a llama?
+~ are alpacas smaller than llamas
+= Alpacas are smaller, about 50 to 80 kilos, and are kept for their soft wool. Llamas weigh around twice as much, carry loads and have long, curved ears.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alpaka
+
+5073 What are trade winds?
+~ which way do the trade winds blow
+= Steady winds in the tropics that blow towards the equator all year: from the north-east in the northern hemisphere, from the south-east in the southern. Sailing ships used them to reach the Americas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passat_(Windsystem)

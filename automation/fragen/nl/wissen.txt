@@ -3659,13 +3659,13 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Fünf_Säulen_des_Islam
 
 2648 Wat is het boeddhisme?
-~ boeddhisme | wat is nirwana | wie was Boeddha
+~ boeddhisme | wat is nirwana | wie was Boeddha | Wat is boeddhisme
 = Een leer uit India die teruggaat op Boeddha. Het doel is het lijden te overwinnen en het nirwana te bereiken, zonder scheppende god.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Buddhismus
 
 2649 Wat is het hindoeïsme?
-~ hindoeïsme | hindoegoden | waarom is de koe heilig in India
+~ hindoeïsme | hindoegoden | waarom is de koe heilig in India | Wat is hindoeïsme
 = De grootste godsdienst van India met goden als Brahma, Vishnu en Shiva. Velen geloven in wedergeboorte en karma, en de koe is heilig.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hinduismus
@@ -3815,7 +3815,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 2789 Hoe snel is een jachtluipaard?
-~ snelheid van een jachtluipaard | snelste landdier
+~ snelheid van een jachtluipaard
 = Kort ongeveer 93 kilometer per uur, vaak lees je hogere getallen. Na een paar honderd meter is hij uitgeput.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Gepard
@@ -3839,7 +3839,7 @@
 # Tipp
 
 2793 Wat is democratie?
-~ democratie | scheiding der machten | wat is een dictatuur
+~ democratie | scheiding der machten
 = Het volk beslist, meestal door te stemmen. Regering, parlement en rechters zijn gescheiden en controleren elkaar. In een dictatuur beslist één persoon of groep alleen.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Demokratie
@@ -5789,7 +5789,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Brot
 
 4273 Waar is kaas van gemaakt?
-~ hoe wordt kaas gemaakt | hoe maken ze kaas
+~ hoe maken ze kaas
 = Van melk, meestal van koeien, schapen of geiten. Stremsel maakt de melk dik, het vocht loopt weg en de kaas rijpt.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Käse
@@ -9513,3 +9513,858 @@
 = Apen, jaguars, luiaards, papegaaien, toekans, pijlgifkikkers, slangen en ontelbare insecten.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tropischer_Regenwald
+
+4925 Wat is een fabel?
+= Een kort verhaal waarin dieren praten en doen als mensen. Aan het eind zit een les. Bekend zijn de fabels van Aesopus, zoals ‘De haas en de schildpad’.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fabel
+
+4926 Wat is een republiek?
+= Een staat zonder koning of koningin. Het staatshoofd wordt gekozen, meestal een president. Duitsland, Frankrijk en Griekenland zijn republieken, Nederland en Spanje zijn monarchieën.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Republik
+
+4927 Wat is een dictatuur?
+= Eén persoon of een kleine groep heeft alle macht. Er zijn geen vrije verkiezingen, geen vrije pers en geen onafhankelijke rechters. Het tegenovergestelde is democratie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diktatur
+
+4928 Wat is een monarchie?
+= Een staat met een koning, koningin of andere vorst aan het hoofd, en dat wordt meestal geërfd. In Europa beslissen nu bijna overal parlement en regering, de koning heeft vooral een ceremoniële rol.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monarchie
+
+4929 Wat is een tornado?
+~ wat is een windhoos
+= Een smalle, razendsnel draaiende kolom lucht van een onweerswolk tot aan de grond. Hij duurt vaak maar minuten. Een orkaan is veel groter en ontstaat boven warme zee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tornado
+
+4930 Wie was Poseidon?
+~ god van de zee
+= In de Griekse mythologie de god van de zee, aardbevingen en paarden, en een broer van Zeus. Zijn teken is de drietand. De Romeinen noemden hem Neptunus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Poseidon
+
+4931 Wie was Achilles?
+~ wat is een achilleshiel
+= De grootste Griekse strijder bij Troje. Volgens de sage was hij alleen aan zijn hiel kwetsbaar, en daar raakte hem een pijl. Daarom heet een zwakke plek een ‘achilleshiel’.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Achilleus
+
+4932 Wie was Medusa?
+= Een figuur uit de Griekse mythologie met slangen als haar. Wie haar aankeek, veranderde in steen. Perseus versloeg haar door alleen naar haar spiegelbeeld in zijn schild te kijken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Medusa
+
+4933 Wie was Icarus?
+~ wie was daedalus
+= De zoon van de uitvinder Daedalus. Samen vluchtten ze van Kreta met vleugels van veren en was. Icarus vloog te dicht bij de zon, de was smolt en hij viel in zee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ikarus
+
+4934 Wat is de Minotaurus?
+~ wie was de minotaurus
+= Een wezen uit de Griekse mythologie, half mens, half stier. Het leefde in het labyrint op Kreta. Theseus versloeg het en vond de uitgang met de draad van Ariadne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Minotauros
+
+4935 Wat was de Trojaanse oorlog?
+= Volgens de Griekse sage belegerden de Grieken tien jaar lang de stad Troje. Ze wonnen met een hol houten paard waarin strijders zaten. Homerus vertelt erover.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trojanischer_Krieg
+
+4936 Wat is een breuk in wiskunde?
+~ wat is een teller en noemer
+= Een deel van een geheel, bijvoorbeeld 3/4. Onderaan staat de noemer: in hoeveel delen je deelt. Bovenaan staat de teller: hoeveel delen je neemt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bruchrechnung
+
+4937 Wat is een procent?
+= Een honderdste deel. 20 procent van 50 euro is 10 euro: 50 gedeeld door 100 keer 20. Vraag het me gerust: ‘Hoeveel is 20 procent van 50?’
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozent
+
+4938 Wanneer werd Rome gesticht?
+~ wie stichtte rome
+= Volgens de sage in 753 voor Christus, door Romulus. Hij en zijn broer Remus zouden door een wolvin zijn gezoogd. Er woonden daar al eerder mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gründung_Roms
+
+4939 Wanneer is de Europese Unie opgericht?
+~ sinds wanneer bestaat de eu
+= Als Europese Unie op 1 november 1993, met het Verdrag van Maastricht. De voorloper, de EEG, ontstond in 1957 in Rome met zes landen. Nu zijn het er 27.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europäische_Union
+
+4940 Wat is tango?
+~ waar komt de tango vandaan
+= Een paardans en muziek uit Buenos Aires en Montevideo, ontstaan aan het eind van de 19e eeuw. Typisch zijn de dichte houding, plotselinge pauzes en de bandoneon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tango_(Argentinien)
+
+4941 Wat is flamenco?
+= Muziek en dans uit Andalusië in Zuid-Spanje, gevormd door de gitanos. Erbij horen zang, gitaar, handgeklap en stampende passen. Sinds 2010 is het UNESCO-erfgoed.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flamenco
+
+4942 Wat is jazz?
+~ waar komt jazz vandaan
+= Muziek die rond 1900 in New Orleans ontstond, vooral door zwarte muzikanten. Typisch zijn swing en improvisatie. Beroemd zijn Louis Armstrong en Miles Davis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jazz
+
+4943 Wat is een opera?
+= Een toneelstuk dat gezongen wordt, met een orkest. Een solo heet aria, de tekst libretto. De opera ontstond rond 1600 in Italië. ‘Die Zauberflöte’ is een goed begin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oper
+
+4944 Wat is een bouzouki?
+= Een Grieks tokkelinstrument met een lange hals en een peervormige klankkast, meestal met acht snaren in vier paren. Het is het hoofdinstrument in de rebetika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bouzouki
+
+4945 Waar is het Kremlin?
+~ wat is het kremlin
+= In Moskou, direct aan het Rode Plein. Het is een oude vesting met muren, torens en kerken en de zetel van de Russische president.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreml
+
+4946 Wat is Petra?
+~ waar ligt petra
+= Een stad in Jordanië die de Nabateeërs meer dan 2.000 jaar geleden in rode rots uithakten. Door een smalle kloof, de Siq, kom je bij de beroemde Schatkamer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Petra_(Jordanien)
+
+4947 Wat is Knossos?
+~ waar ligt knossos
+= Het grootste paleis van de Minoïsche cultuur, vlak bij Heraklion op Kreta, zo'n 3.500 tot 4.000 jaar oud. Ga vroeg op de dag en neem water en zonnebrand mee, er is weinig schaduw.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Knossos
+
+4948 Waar is het Suezkanaal?
+~ wat is het suezkanaal
+= In Egypte. Het verbindt sinds 1869 de Middellandse Zee met de Rode Zee en is ruim 190 kilometer lang. Zo hoeven schepen niet om Afrika heen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Suezkanal
+
+4949 Wat neem ik mee in mijn toilettas?
+= Tandenborstel en tandpasta, deo, douchegel, crème, kam, scheermes en je medicijnen. In je handbagage: vloeistoffen in flesjes tot 100 milliliter in een doorzichtig zakje.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kulturbeutel
+
+4950 Welk dier springt het hoogst?
+= De poema springt uit stilstand meer dan vijf meter en hoort bij de beste springers. In verhouding wint de vlo: die springt meer dan honderd keer zijn eigen lengte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flöhe
+
+4951 Welk dier rent het snelst?
+~ snelste landdier
+= De cheeta met ruim 90 km/u, maar slechts een paar seconden. In de lucht is de slechtvalk het snelst: in duikvlucht haalt hij meer dan 320 km/u.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gepard
+
+4952 Wat aten mensen in de middeleeuwen?
+~ eten in de middeleeuwen
+= Vooral graanpap en brood, met kool, rapen, erwten en bonen. Arme mensen aten weinig vlees. Aardappelen, tomaten en mais kwamen pas na 1492 uit Amerika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Esskultur_im_Mittelalter
+
+4953 Wat is kortsluiting?
+= De stroom neemt de directe weg, zonder apparaat ertussen, en wordt heel sterk. Dan slaat de zekering uit. Haal het laatste apparaat uit het stopcontact en laat kapotte leidingen nakijken door een elektricien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kurzschluss
+
+4954 Waarom knapt een ballon?
+= De lucht duwt van binnen naar buiten en het rubber staat strak. Een klein gaatje scheurt meteen open, de lucht ontsnapt in één keer en dat hoor je als een knal.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luftballon
+
+4955 Wat helpt tegen hoogtevrees?
+= Ga in kleine stapjes hoger, blijf staan, adem langzaam uit en kijk naar een vast punt in de verte. Beperkt de angst je, dan helpt gedragstherapie heel goed.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Höhenangst
+
+4956 Waarom fluit de fluitketel?
+= De stoom schiet door twee kleine gaatjes in de dop. Zo gaat de lucht wervelen en dat hoor je als een toon. Hoe heter het water, hoe hoger de fluittoon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochendes_Wasser
+
+4957 In welke landen spreekt men Spaans?
+~ waar spreken ze spaans
+= In Spanje, bijna heel Midden- en Zuid-Amerika, zoals Mexico, Colombia, Argentinië, Chili en Cuba, en in Afrika in Equatoriaal-Guinea. In Brazilië spreekt men Portugees.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanische_Sprache
+
+4958 In welke landen spreekt men Portugees?
+~ waar spreken ze portugees
+= In Portugal en Brazilië, in Afrika in Angola, Mozambique, Guinee-Bissau, Kaapverdië en Sao Tomé en Principe, in Azië in Oost-Timor en Macau. De meeste sprekers wonen in Brazilië.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Portugiesische_Sprache
+
+4959 In welke landen spreekt men Duits?
+~ waar spreken ze duits
+= In Duitsland, Oostenrijk, Zwitserland, Liechtenstein en Luxemburg, en ook in Oost-België en Zuid-Tirol in Italië. Zwitserland heeft nog drie andere landstalen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Sprache
+
+4960 Hoe wordt kaas gemaakt?
+~ hoe maak je kaas
+= Verwarm melk, doe er zuursel en stremsel bij en ze wordt vast. Snijd de wrongel, laat de wei weglopen, vorm en zout de kaas. Veel soorten rijpen daarna weken of jaren.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4961 Hoe wordt koffie gebrand?
+= De groene bonen worden bij zo'n 200 graden 10 tot 20 minuten bewogen, tot ze bruin zijn en knappen. Licht gebrand smaakt fruitig, donker gebrand krachtig en bitter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeeröstung
+
+4962 Hoe strik ik een vlinderstrik?
+~ hoe knoop ik een vlinderdas
+= Laat het ene uiteinde iets langer, kruis ze en haal het van onderen door. Vouw het korte eind tot strik, leg het lange erover, vouw dat ook en duw het achter door de lus. Trek hem dan recht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fliege_(Kleidung)
+
+4963 Hoe strik je je veters?
+= Kruis de uiteinden, haal er één onderdoor en trek aan. Maak met het ene eind een lus, sla het andere eromheen en trek het als tweede lus erdoor. Kinderen leren het rond vijf of zes jaar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnürsenkel
+
+4964 Wat is bloeddruk?
+= De druk in je slagaders. Het eerste getal geldt als het hart pompt, het tweede als het ontspant. Normaal is ongeveer 120 over 80; vanaf 140 over 90 bij de dokter heet het hoge bloeddruk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutdruck
+
+4965 Wat is vitamine D?
+~ waar is vitamine d goed voor
+= Het houdt botten en tanden sterk. Je huid maakt het in de zon, een beetje zit in vette vis en eieren. Neem hoge doses alleen als een bloedtest een tekort laat zien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vitamin_D
+
+4966 Wat is lactose?
+= Melksuiker, het zit in melk, yoghurt en room. Wie het enzym lactase mist, krijgt er een opgeblazen buik en buikpijn van. Oude harde kaas bevat bijna geen lactose.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lactose
+
+4967 Wat is het verschil tussen yoghurt en kwark?
+= Yoghurt is melk die met bacteriën zuur en dik is gemaakt. Kwark is een verse kaas: de wei loopt weg, dus is hij steviger en heeft hij met zo'n 9 tot 12 gram per 100 gram veel meer eiwit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quark_(Lebensmittel)
+
+4968 Wat is de lichtsnelheid?
+= Zo'n 300.000 kilometer per seconde, precies 299.792 in vacuüm. Sneller kan niets. Van de zon tot bij ons doet het licht er ruim acht minuten over.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lichtgeschwindigkeit
+
+4969 Hoe werkt een batterij?
+= Binnenin reageren twee verschillende stoffen met een geleidende pasta. Elektronen gaan van de minpool naar de pluspool, dat is de stroom. Bij een oplaadbare draait het laden dat om.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Batterie_(Elektrotechnik)
+
+4970 Wat is meditatie?
+= Een oefening in rust en aandacht. Ga gemakkelijk zitten, let alleen op je adem en kom rustig terug als je gedachten afdwalen. Vijf minuten per dag is genoeg om te beginnen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meditation
+
+4971 Wat is een haiku?
+= Een heel kort gedicht uit Japan met drie regels, meestal van 5, 7 en 5 lettergrepen. Het vangt een moment in de natuur. De beroemdste haikudichter is Matsuo Bashō.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haiku
+
+4972 Wat was de industriële revolutie?
+= Vanaf ongeveer 1760 vervingen stoommachines en fabrieken in Engeland het handwerk, later volgde heel Europa. Steden groeiden snel, maar veel arbeiders leefden eerst heel arm.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Industrielle_Revolution
+
+4973 Wie waren de Azteken?
+= Een volk in het huidige Mexico met een rijk van ongeveer 1428 tot 1521. Hun hoofdstad Tenochtitlan lag in een meer, waar nu Mexico-Stad ligt. Hernán Cortés veroverde haar in 1521.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Azteken
+
+4974 Wie waren de farao's?
+~ wat is een farao
+= De koningen van het oude Egypte, zo'n 3.000 jaar lang. Ze golden als goden op aarde en lieten piramides en tempels bouwen. Bekend zijn Cheops, Toetanchamon, Ramses II en Cleopatra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pharao
+
+4975 Wat is Pesach?
+= Het joodse feest dat herinnert aan de uittocht uit Egypte, in maart of april. Het duurt zeven of acht dagen. Op sederavond eten families samen, met ongezuurd brood: matse.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pessach
+
+4976 Wat is yin en yang?
+= Een idee uit China: twee tegenpolen die bij elkaar horen, zoals donker en licht, rustig en actief. In het teken heeft elke helft een stip in de andere kleur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yin_und_Yang
+
+4977 Wat is een passiefhuis?
+= Een huis dat bijna zonder verwarming warm blijft: dikke isolatie, luchtdichte ramen met driedubbel glas en ventilatie die warmte terugwint. Het verbruikt hooguit 15 kWh per vierkante meter per jaar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passivhaus
+
+4978 Wat is whisky?
+~ waarvan wordt whisky gemaakt
+= Sterkedrank van graan die jaren in houten vaten rijpt, vandaar de bruine kleur. Schotland en Ierland zijn er beroemd om. Bourbon komt uit de VS en is minstens voor de helft van mais.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Whisky
+
+4979 Waarvan wordt wodka gemaakt?
+~ wat is wodka
+= Van graan zoals rogge of tarwe, soms van aardappelen. Hij wordt gestookt en gefilterd en smaakt daardoor bijna neutraal. In de EU bevat hij minstens 37,5 procent alcohol.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wodka
+
+4980 Wat is tequila?
+~ waarvan wordt tequila gemaakt
+= Sterkedrank van blauwe agave, genoemd naar de stad Tequila in Mexico. Alleen bepaalde streken in Mexico mogen de naam gebruiken. Heldere is jong, bruine heeft in hout gerijpt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tequila
+
+4981 Wat is kombucha?
+= Een licht zure drank van gezoete thee die gisten en bacteriën één tot twee weken laten gisten. Er zit wat koolzuur in en een spoortje alcohol. Goed gekoeld is hij het lekkerst.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kombucha
+
+4982 Wanneer zijn vijgen rijp?
+~ hoe eet je verse vijgen
+= Als ze zacht zijn, het steeltje buigt en de schil fijne barstjes krijgt, meestal van augustus tot oktober. Je kunt ze met schil eten. Vers blijven ze maar twee à drie dagen goed in de koelkast.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Echte_Feige
+
+4983 Zijn dadels gezond?
+~ hoeveel suiker zit er in dadels
+= Ze leveren vezels en kalium, maar gedroogd bestaan ze voor zo'n twee derde uit suiker. Twee of drie is een goede portie, bijvoorbeeld in plaats van snoep of voor het sporten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dattel
+
+4984 Hoe eet je een passievrucht?
+~ wanneer is een passievrucht rijp
+= Halveer hem en lepel de sappige binnenkant met de pitjes eruit; de schil eet je niet. Hij is rijp als de schil rimpelt. Lekker in yoghurt of op taart.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passionsfrucht
+
+4985 Hoe eet je een papaja?
+~ wanneer is een papaja rijp
+= Halveer hem in de lengte, schep de zwarte pitten eruit en eet het vruchtvlees zonder schil. Hij is rijp als hij geel is en iets meegeeft. Een beetje limoen past er goed bij.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Papaya
+
+4986 Hoe eet je lychees?
+= Breek de ruwe schil met je vingers open, eet het witte vruchtvlees en gooi de bruine pit weg, die is niet eetbaar. Verse zijn roze tot rood en in Europa vooral 's winters te koop.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Litschibaum
+
+4987 Hoe maak je snijbiet klaar?
+= Was hem en haal stelen en blad uit elkaar. Bak de gesneden stelen ongeveer vijf minuten in olie met knoflook, voeg dan het blad twee à drie minuten toe. Breng op smaak met zout en citroen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mangold
+
+4988 Wat is droogijs?
+~ is droogijs gevaarlijk
+= Bevroren koolstofdioxide van zo'n 78 graden onder nul. Het smelt niet maar wordt meteen gas, dat geeft de mist. Pak het alleen met dikke handschoenen vast en lucht de kamer, het gas kan verstikken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trockeneis
+
+4989 Wat is aspartaam?
+~ zijn zoetstoffen slecht | wat is stevia
+= Een zoetstof, zo'n 200 keer zo zoet als suiker en bijna zonder calorieën. In normale hoeveelheden geldt hij in de EU als veilig. Stevia is ongeveer even zoet, maar komt uit de bladeren van een plant.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Süßstoff
+
+4990 Wat is een vogelbekdier?
+= Een zoogdier uit Australië dat eieren legt. Het heeft een snavel als een eend, een staart als een bever en zwemvliezen. Mannetjes hebben een giftige spoor aan hun achterpoten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnabeltier
+
+4991 Zijn schorpioenen gevaarlijk?
+~ wat te doen bij een schorpioensteek
+= De meeste niet: van zo'n 2.500 soorten zijn er maar rond de 25 dodelijk, en in Europa doet een steek meestal alleen pijn. Koel de plek en bel 112 bij benauwdheid of als het een kind is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Skorpione
+
+4992 Waarom tsjirpen cicaden?
+~ waarom maken cicaden zoveel lawaai
+= Zo lokken de mannetjes vrouwtjes. Ze laten twee vliezen aan hun buik razendsnel trillen, zo hard als een stofzuiger. Hoe warmer, hoe meer ze zingen. Voor mensen zijn ze ongevaarlijk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Singzikaden
+
+4993 Wanneer komen de zwaluwen terug?
+~ waar overwinteren zwaluwen
+= Bij ons van eind maart tot in april, in september trekken ze naar Afrika. Een boerenzwaluw vliegt tot 10.000 kilometer. Hun nesten zijn beschermd.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwalben
+
+4994 Is een lynx gevaarlijk?
+~ wat is een lynx
+= Nee, hij mijdt mensen en jaagt vooral op reeën en hazen. Je herkent hem aan de pluimpjes op zijn oren, bakkebaarden en korte staart. In Europa leeft hij in grote bossen en bergen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luchse
+
+4995 Waarom bouwen bevers dammen?
+~ wat eet een bever
+= Zodat het water diep genoeg blijft en de ingang van hun burcht onder water ligt. Zo zijn ze veilig. Ze eten alleen planten: bast, takken en kruiden, geen vis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Biber
+
+4996 Waarom zijn regenwormen nuttig?
+~ waarom komen wormen boven als het regent
+= Ze maken de grond los en maken van blad goede humus. Bij regen komen ze boven omdat ze dan snel kunnen kruipen zonder uit te drogen. Uit een doorgesneden worm komen er geen twee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regenwürmer
+
+4997 Wat is een axolotl?
+= Een salamander uit Mexico die zijn hele leven in het water blijft en eruitziet als een larve. Hij kan poten en zelfs delen van zijn hart laten teruggroeien. In het wild is hij bijna uitgestorven.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Axolotl
+
+4998 Wat was de dodo?
+~ waarom is de dodo uitgestorven
+= Een grote vogel op Mauritius die niet kon vliegen, familie van de duif. Rond 1690 was hij uitgestorven: zeelieden jaagden erop en ratten, varkens en apen aten zijn eieren.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dodo
+
+4999 Hoe groot was de Tyrannosaurus rex?
+~ wat at de t rex
+= Zo'n 12 tot 13 meter lang en acht à negen ton zwaar. Hij at vlees en leefde 68 tot 66 miljoen jaar geleden in Noord-Amerika. Zijn tanden waren met wortel tot 30 centimeter lang.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tyrannosaurus
+
+5000 Bestaan eenhoorns echt?
+~ wat is een eenhoorn
+= Nee, het paard met een hoorn op zijn voorhoofd leeft alleen in sagen en sprookjes. Vroeger verkocht men de lange tand van de narwal als eenhoornhoorn. Het is het nationale dier van Schotland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Einhorn
+
+5001 Bestaat de yeti?
+~ wat is de yeti
+= Daar is geen bewijs voor. In sagen uit de Himalaya is hij een grote, harige sneeuwman. Haren en botten die van hem zouden zijn, bleken bij tests bijna allemaal van beren.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yeti
+
+5002 Bestaat het monster van Loch Ness?
+~ wie is nessie
+= Er is geen bewijs. De beroemde foto uit 1934 was nep, en een DNA-test van het meer vond in 2018 geen groot reptiel, wel veel palingen. Loch Ness ligt in Schotland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Loch_Ness
+
+5003 Heeft Atlantis echt bestaan?
+~ wat is atlantis
+= Waarschijnlijk niet. De Griekse filosoof Plato vertelde over een rijk eiland dat in één dag in zee zonk. Sommigen denken aan de vulkaanuitbarsting op Santorini rond 1600 voor Christus.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atlantis
+
+5004 Waar ligt Paaseiland?
+~ wie maakte de beelden op paaseiland
+= In de Stille Oceaan; het hoort bij Chili en ligt zo'n 3.500 kilometer uit de kust. Beroemd zijn de bijna 900 stenen beelden, de moai, gemaakt door de Rapa Nui tussen ongeveer 1250 en 1500.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Osterinsel
+
+5005 Wat is Uluru?
+~ wat is ayers rock
+= Een enorme rode rots van zandsteen midden in Australië, 348 meter hoog. Vroeger heette hij Ayers Rock. Voor de Anangu is hij heilig, daarom mag je er sinds oktober 2019 niet meer op.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uluru
+
+5006 Wat is de moesson?
+~ wanneer is het regentijd in india
+= Een wind in Zuid-Azië die met de seizoenen van richting verandert. Van juni tot september brengt hij veel regen van zee naar India, in de winter waait hij droog van het land.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monsun
+
+5007 Wat is de föhnwind?
+= Een warme, droge wind die van bergen naar beneden waait. De lucht regent aan de ene kant uit en warmt sterk op als ze aan de andere kant daalt. Bekend ten noorden van de Alpen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Föhn
+
+5008 Wat is een luchtspiegeling?
+~ wat is een fata morgana
+= Een speling van het licht. Warme en koele luchtlagen buigen het licht af, en je ziet bijvoorbeeld de lucht op de weg als een plas. In de woestijn lijkt het water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fata_Morgana
+
+5009 Waarom bewegen de continenten?
+~ wat is platentektoniek
+= De aardkorst bestaat uit platen die over heet, taai gesteente schuiven, ongeveer zo snel als nagels groeien. Alfred Wegener stelde dit voor in 1912. Aan de randen zijn aardbevingen en vulkanen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Plattentektonik
+
+5010 Wat gebeurt er bij een narcose?
+~ is een narcose gevaarlijk
+= Medicijnen schakelen bewustzijn en pijn uit. De anesthesist bewaakt de hele tijd je ademhaling, hart en bloeddruk. Ernstige problemen zijn nu heel zeldzaam. Kom nuchter, zoals je is verteld.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anästhesie
+
+5011 Hoe gebruik ik een AED?
+~ hoe werkt een defibrillator
+= Zet hem aan en doe wat hij zegt: hij praat tegen je. Plak de twee elektroden op de blote borst, raak de persoon tijdens de schok niet aan en ga daarna door met borstcompressies. Bel eerst 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Automatisierter_externer_Defibrillator
+
+5012 Wat doet een pacemaker?
+~ hoe lang gaat een pacemaker mee
+= Hij geeft het hart kleine elektrische prikkels als het te langzaam klopt. Hij zit meestal onder het sleutelbeen en is zo groot als een luciferdoosje. De batterij gaat zo'n tien jaar mee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herzschrittmacher
+
+5013 Werkt homeopathie?
+~ wat is homeopathie
+= Onderzoek laat geen werking zien die verder gaat dan die van een nepmiddel. De middelen zijn zo verdund dat er vaak niets van de stof over is. Ga met serieuze klachten naar de dokter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Homöopathie
+
+5014 Helpt acupunctuur echt?
+~ wat is acupunctuur
+= Dunne naaldjes gaan op bepaalde punten in de huid, je voelt het nauwelijks. Bij rugpijn, kniepijn en migraine kan het iets verlichten, voor veel andere dingen ontbreekt bewijs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akupunktur
+
+5015 Wat is cortison?
+~ is cortison schadelijk
+= Een middel dat ontstekingen en allergische reacties remt. Kort gebruik gaat meestal goed; hoge doses maandenlang kunnen botten, huid en bloedsuiker schaden. Stop er nooit ineens zelf mee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cortison
+
+5016 Mag je een slaapwandelaar wakker maken?
+~ waarom slaapwandelen mensen
+= Ja, dat is niet gevaarlijk, maar hij is vaak in de war. Breng hem liever rustig terug naar bed. Doe ramen en voordeur op slot. Bij kinderen komt het vaak voor en gaat het meestal vanzelf over.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlafwandeln
+
+5017 Wat is een déjà vu?
+~ waarom heb je een deja vu
+= Het gevoel dat je iets al precies zo hebt meegemaakt, terwijl het nieuw is. Waarschijnlijk meldt je brein heel even per ongeluk ‘bekend’. Het is onschuldig en komt vaker voor bij moeheid en jonge mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Déjà-vu
+
+5018 Wat is een mutatie?
+= Een verandering in het erfelijk materiaal, bijvoorbeeld een kopieerfout als een cel zich deelt. De meeste merk je niet, sommige maken ziek, een paar zijn een voordeel. Zonder mutaties was er geen evolutie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mutation
+
+5019 Waarom ben ik hees?
+~ wat zijn stembanden
+= Je stembanden zijn gezwollen en trillen niet goed, meestal door een verkoudheid of veel praten. Laat je stem rusten, fluister niet en drink veel. Ga na drie weken naar de dokter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stimmlippe
+
+5020 Wat is carbon?
+~ waarom is carbon zo duur
+= Heel dunne koolstofvezels in kunsthars. Het is lichter dan aluminium en bij hetzelfde gewicht veel sterker dan staal. Je vindt het in fietsen, racewagens en vliegtuigen. Het maken is ingewikkeld en dus duur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstofffaser
+
+5021 Wat is polyester?
+~ zweet je meer in polyester
+= Een kunstvezel uit aardolie. Hij kreukt nauwelijks, droogt snel en gaat lang mee. Maar hij neemt zweet slecht op en ruikt sneller. Bij het wassen komen plastic vezeltjes vrij, dus was met een volle trommel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Polyester
+
+5022 Hoe werkt een lucifer?
+~ waarom brandt een lucifer
+= Door het strijken langs het doosje wordt hij heet, en de rode fosfor in het strijkvlak ontsteekt de kop. Daarom branden veiligheidslucifers alleen aan het doosje. Houd hem schuin omhoog.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Streichholz
+
+5023 Wat geeft een barometer aan?
+~ hoe lees je een barometer
+= De luchtdruk in hectopascal; normaal is ongeveer 1.013 op zeeniveau. Stijgt hij, dan wordt het weer meestal mooier. Daalt hij snel, dan komen er vaak regen en wind. Let dus op de verandering.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Barometer
+
+5024 Hoe meet je aardbevingen?
+~ wat is een seismograaf | wat is de schaal van richter
+= Met een seismograaf, die de bewegingen van de grond vastlegt. Daaruit wordt de sterkte berekend, de magnitude. Elke stap hoger is ongeveer 32 keer zoveel energie. Vanaf zo'n 5 is er vaak schade.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seismograph
+
+5025 Waar mag ik met een drone vliegen?
+~ heb ik een dronebewijs nodig | hoe hoog mag een drone vliegen
+= In de EU hooguit 120 meter hoog, altijd in zicht en nooit boven mensenmassa's of bij vliegvelden. Vanaf 250 gram heb je het online bewijs nodig, en met camera moet je je registreren.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Unbemanntes_Luftfahrzeug
+
+5026 Wat doet een turbo in de auto?
+~ wat is een turbo
+= De uitlaatgassen drijven een wieltje aan dat meer lucht in de motor perst. Zo heeft een kleine motor meer kracht. Rijd hem eerst warm en laat hem na snel rijden even afkoelen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Turbolader
+
+5027 Wat doet de katalysator in de auto?
+~ waarom worden katalysatoren gestolen
+= Hij zet giftige uitlaatgassen om in stikstof, water en CO2. Er zitten edelmetalen in: platina, palladium en rodium, daarom wordt hij soms gestolen. Zonder rijden is verboden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrzeugkatalysator
+
+5028 Hoe werkt cruisecontrol?
+~ wanneer gebruik ik cruisecontrol
+= Je stelt een snelheid in en de auto houdt die vast zonder gaspedaal. Tik je op de rem, dan gaat hij uit. Goed op een rustige snelweg, niet bij gladheid, zware regen of druk verkeer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tempomat
+
+5029 Kunnen libellen steken?
+~ zijn libellen gevaarlijk
+= Nee, ze hebben geen angel en zijn ongevaarlijk. Ze eten muggen en vliegen. Libellen vliegen tot 50 km/u, kunnen stilhangen in de lucht en zelfs achteruit vliegen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Libellen
+
+5030 Wat helpt tegen termieten?
+~ hoe herken ik termieten
+= Tekenen zijn hout dat hol klinkt, kleine aarden gangen op muren en losse vleugels. Bel een gespecialiseerd bedrijf, huismiddeltjes helpen niet. Ze komen voor in Zuid-Europa, in Nederland zijn ze zeldzaam.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Termiten
+
+5031 Wat is Area 51?
+~ zijn er aliens in area 51
+= Een geheim testterrein van de Amerikaanse luchtmacht in Nevada. Daar werden spionagevliegtuigen als de U-2 getest, vandaar veel ufo-meldingen. Bewijs voor buitenaardse wezens is er niet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Area_51
+
+5032 Wat zijn de Nazcalijnen?
+~ waar zijn de nazcalijnen
+= Enorme tekeningen in de woestijn van Peru, zoals een aap, een kolibrie en een spin. De Nazcacultuur maakte ze zo'n 2.000 jaar geleden. Helemaal zie je ze alleen vanuit de lucht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nazca-Linien
+
+5033 Hoe lang kun je zonder water leven?
+~ hoe lang kun je zonder eten leven
+= Ongeveer drie dagen, bij hitte veel korter. Zonder eten houdt een gezond mens het weken vol, als hij drinkt. Bij dorst, donkere urine en duizeligheid meteen iets drinken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Durst
+
+5034 Wat is het grootste schip ter wereld?
+~ wat is het grootste cruiseschip
+= De grootste cruiseschepen zijn drie bijna gelijke zussen: ‘Icon’, ‘Star’ en ‘Legend of the Seas’, elk zo'n 365 meter lang (stand 2026). De grootste containerschepen zijn ongeveer 400 meter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Icon_of_the_Seas
+
+5035 Wat is het duurste schilderij ter wereld?
+= ‘Salvator Mundi’, toegeschreven aan Leonardo da Vinci. Het werd in 2017 in New York geveild voor zo'n 450 miljoen dollar (stand 2026). Of het helemaal van Leonardo is, is omstreden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Salvator_mundi
+
+5036 Wat is de oudste stad ter wereld?
+= Vaak wordt Jericho op de Westelijke Jordaanoever genoemd, waar al zo'n 11.000 jaar geleden mensen woonden. Ook Damascus, Aleppo en Byblos zijn oeroud. In Europa gelden Argos en Plovdiv als heel oud.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jericho
+
+5037 Wat is een hologram?
+~ hoe werkt een hologram
+= Een beeld dat ruimtelijk lijkt en verandert als je het beweegt. Het wordt met laserlicht vastgelegd. Op bankbiljetten en identiteitskaarten beschermen hologrammen tegen vervalsing.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hologramm
+
+5038 Hoe verwijder je een bloedzuiger?
+~ zijn bloedzuigers gevaarlijk
+= Schuif je nagel plat onder de zuignap en duw hem opzij los. Geen zout of vuur, anders kan hij in de wond braken. Het bloedt lang na, maar is meestal onschuldig. Ontsmet het daarna.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutegel
+
+5039 Hoe ontstaat een lawine?
+~ wat veroorzaakt een lawine
+= Sneeuw ligt in lagen. Houdt een zwakke laag het niet meer, dan glijdt alles erboven weg, vaak door verse sneeuw, wind of een skiër. Lees voor elke tocht het lawinebericht en blijf bij gevaar op de pistes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lawine
+
+5040 Wat zijn enzymen?
+~ wat doen enzymen
+= Eiwitten die processen in je lichaam sterk versnellen. In je mond, maag en darmen breken ze bijvoorbeeld het eten af. Ook in wasmiddel zitten enzymen, daar lossen ze vlekken op.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Enzym
+
+5041 Wat zijn stamcellen?
+~ waarvoor gebruik je stamcellen
+= Cellen waaruit andere cellen kunnen ontstaan. In het beenmerg maken ze bijvoorbeeld steeds nieuw bloed. Bij leukemie kan een stamceldonatie een leven redden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stammzelle
+
+5042 Wat is een savanne?
+~ welke dieren leven op de savanne
+= Warm grasland met losse bomen, een regentijd en een droge tijd. De grote savannes liggen in Afrika, daar leven leeuwen, giraffen, zebra's en olifanten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Savanne
+
+5043 Wat is de toendra?
+~ waar vind je toendra
+= Koud land zonder bomen in het hoge noorden, bijvoorbeeld in Siberië, Canada en Alaska. In de diepte blijft de grond het hele jaar bevroren. Er groeien mossen, korstmossen en kleine struiken, eten voor rendieren.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tundra
+
+5044 Wat is de rij van Fibonacci?
+~ fibonacci getallen
+= Een reeks waarin elk getal de som is van de twee ervoor: 1, 1, 2, 3, 5, 8, 13, 21. Je vindt haar ook in de natuur, bijvoorbeeld in de spiralen van een zonnebloem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fibonacci-Folge
+
+5045 Wat is algebra?
+~ waarvoor is algebra
+= Het deel van de wiskunde dat letters gebruikt voor onbekende getallen. Bij x + 3 = 10 zoek je het getal voor x, hier dus 7.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Algebra
+
+5046 Wat is een symfonie?
+~ hoeveel symfonieën schreef beethoven
+= Een groot muziekstuk voor orkest, meestal in vier delen. Beethoven schreef negen symfonieën, Mozart meer dan veertig en Haydn meer dan honderd.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sinfonie
+
+5047 Wat is een musical?
+~ verschil tussen musical en opera
+= Een toneelstuk met liedjes, dans en gesproken tekst. Anders dan bij opera is de muziek meestal moderner en wordt er meer gesproken. Bekend zijn Cats, The Phantom of the Opera en The Lion King.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Musical
+
+5048 Wat is fado?
+~ waar komt fado vandaan
+= Portugese zang vol heimwee, begeleid door gitaren. Fado ontstond in de 19e eeuw in Lissabon. De bekendste zangeres was Amália Rodrigues.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fado
+
+5049 Uit welke delen bestaat een drumstel?
+~ leren drummen
+= Uit een basdrum, een snaredrum, meestal twee of drie toms, een hi-hat en bekkens. De basdrum speel je met je voet. Voor een flat zijn er stille elektronische drums met koptelefoon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlagzeug
+
+5050 Hoe werkt een doedelzak?
+~ waar komt de doedelzak vandaan
+= Je blaast lucht in een zak en duwt die met je arm door de pijpen, zo stopt de klank nooit. Schotland is er beroemd om, maar er zijn ook doedelzakken in Spanje, Griekenland en op de Balkan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dudelsack
+
+5051 Wat is kubisme?
+~ wie bedacht het kubisme
+= Een kunststroming vanaf ongeveer 1907. Pablo Picasso en Georges Braque verdeelden dingen in vormen zoals kubussen en vlakken en lieten ze van meerdere kanten tegelijk zien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kubismus
+
+5052 Waaraan herken je een gotische kerk?
+~ wanneer was de gotiek
+= Aan spitsbogen, hoge glas-in-loodramen en slanke pilaren. De gotiek begon rond 1140 in Frankrijk en duurde tot ongeveer 1500. Bekend zijn de Notre-Dame in Parijs en de Dom van Keulen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gotik
+
+5053 Wat is een fresco?
+~ hoe schilder je een fresco
+= Een muurschildering op pleister dat nog vochtig is. Bij het drogen hecht de verf zich aan de muur en blijft eeuwen goed. Beroemd is het plafond van de Sixtijnse Kapel van Michelangelo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fresko
+
+5054 Wat is origami?
+~ waar komt origami vandaan
+= De Japanse kunst om van papier figuren te vouwen, zonder schaar en lijm. Het bekendste dier is de kraanvogel, die staat voor geluk en een lang leven.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Origami
+
+5055 Waar is baklava van gemaakt?
+~ wat is baklava
+= Van veel dunne laagjes deeg, gehakte noten en boter, na het bakken overgoten met siroop. In Turkije vaak met pistache, in Griekenland graag met walnoten, kaneel en honing.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Baklava
+
+5056 Wat zijn macarons?
+~ waar zijn macarons van gemaakt
+= Kleine, gekleurde dubbele koekjes van eiwit, suiker en gemalen amandelen, gevuld met crème. Ze komen uit Frankrijk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Macaron
+
+5057 Hoe eet je oesters?
+~ kun je oesters rauw eten
+= Meestal rauw met wat citroen, zo uit de schelp. Ze moeten vers zijn en voor het openen goed dicht, anders weggooien. Zwangeren, kleine kinderen en zieken eten ze beter niet rauw.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auster
+
+5058 Wat is een recessie?
+~ wanneer is er een recessie
+= De economie krimpt in plaats van te groeien. Vaak noemt men het zo na twee kwartalen krimp op rij. Bedrijven verkopen minder, nemen weinig mensen aan en er kunnen banen verdwijnen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rezession
+
+5059 Waarvoor gebruik je kardemom?
+~ hoe smaakt kardemom
+= Voor chai, curry, rijst, kruidkoek en Arabische koffie. De smaak is warm, zoetig en een beetje citroenachtig. Neem weinig, het is sterk, en maal de zaadjes vers.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kardamom
+
+5060 Wat is het verschil tussen komijn en karwij?
+~ waarvoor gebruik je komijn
+= Het zijn twee verschillende specerijen. Komijn smaakt warm en aards en hoort in falafel, chili en komijnekaas. Karwij smaakt naar roggebrood en kool. Ze vervangen elkaar niet goed.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreuzkümmel
+
+5061 Is nootmuskaat giftig?
+~ hoeveel nootmuskaat is gevaarlijk
+= Als kruid is het veilig, een snufje is genoeg. Maar een paar gram, ongeveer een hele noot, kan misselijkheid, hartkloppingen en hallucinaties geven. Bewaar het buiten bereik van kinderen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Muskatnuss
+
+5062 Wanneer leefde de sabeltandtijger?
+~ hoe lang waren de tanden van de sabeltandtijger
+= Tot ongeveer 10.000 jaar geleden, vooral in Amerika. Zijn hoektanden werden tot 28 centimeter lang. Het was geen tijger, alleen een verre verwant van de katten van nu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säbelzahnkatze
+
+5063 Wat is het verschil tussen rijp en ruige rijp?
+~ hoe ontstaat rijp
+= Rijp vormt zich in heldere, koude nachten op gras en auto's. Ruige rijp groeit bij mist en strenge vorst als witte ijsnaalden aan takken en hekken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Raureif
+
+5064 Wat doet het middenrif?
+~ waar zit het middenrif
+= Het is de belangrijkste ademspier, een koepel tussen borst en buik. Trekt hij samen, dan stroomt er lucht in je longen. Schokt hij plotseling, dan heb je de hik.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zwerchfell
+
+5065 Wat moet ik doen bij een gescheurd trommelvlies?
+~ gescheurd trommelvlies symptomen
+= Ga dezelfde of de volgende dag naar de huisarts. Typisch zijn een korte steek, vocht en slechter horen. Geen water of druppels in je oor. Kleine scheurtjes genezen vaak vanzelf in een paar weken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trommelfell
+
+5066 Waar is asfalt van gemaakt?
+~ verschil tussen asfalt en beton
+= Van steenslag, zand en bitumen, een plakkerige stof uit aardolie die alles bij elkaar houdt. Beton wordt gebonden met cement. Dat is harder en meestal lichter van kleur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Asphalt
+
+5067 Wat is Meteora?
+~ kun je de kloosters van meteora bezoeken
+= Kloosters boven op hoge rotsen bij Kalambaka in Midden-Griekenland, werelderfgoed sinds 1988. Zes zijn nog bewoond en open voor bezoekers. Bedek schouders en knieën; elk klooster heeft eigen sluitingsdagen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Metéora_(Klöster)
+
+5068 Hoe lang is het Kanaal van Korinthe?
+~ wanneer is het kanaal van korinthe gebouwd
+= Ruim 6 kilometer lang en aan het water zo'n 25 meter breed, met rotswanden tot ongeveer 80 meter hoog. Het ging in 1893 open en scheidt de Peloponnesos van het vasteland. Grote schepen passen er niet door.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kanal_von_Korinth
+
+5069 Hoeveel weegt een auto?
+~ hoe zwaar is een auto
+= Een kleine auto ongeveer 1.000 tot 1.200 kilo, een middenklasser rond 1.500 en grote SUV's of elektrische auto's meer dan 2.000 kilo. Het precieze gewicht vind je bij de kentekengegevens.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Personenkraftwagen
+
+5070 Wat is retsina?
+~ waarom smaakt retsina naar hars
+= Een Griekse witte wijn waar tijdens het gisten wat dennenhars bij gaat. Vroeger dichtte men wijnkruiken af met hars, vandaar de smaak. Drink hem goed gekoeld bij voorgerechten en vis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Retsina
+
+5071 Wat is absint?
+~ is absint verboden
+= Een sterke drank van alsem, anijs en venkel, meestal groen, met 45 tot ruim 70 procent alcohol. Lang was hij verboden, nu mag hij in de EU met een grens voor thujon. Drink hem met veel water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Absinth
+
+5072 Wat is het verschil tussen een alpaca en een lama?
+~ zijn alpaca's kleiner dan lama's
+= Alpaca's zijn kleiner, zo'n 50 tot 80 kilo, en worden gehouden om hun zachte wol. Lama's wegen ongeveer het dubbele, dragen lasten en hebben lange, kromme oren.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alpaka
+
+5073 Wat zijn passaatwinden?
+~ waar komt de passaat vandaan
+= Vaste winden in de tropen die het hele jaar naar de evenaar waaien: op het noordelijk halfrond uit het noordoosten, op het zuidelijk uit het zuidoosten. Zeilschepen gebruikten ze voor de reis naar Amerika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passat_(Windsystem)

@@ -1377,11 +1377,13 @@
     if (want && want.t) { ++askNo; kind = want.nr ? "about" : "help:" + want.k; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, want.t); return want.t; }
     // Nachfrage zu einer Antwort aus dem Fragenkatalog: "Und bei Katzen?", "Und wie oft?"
     // "Gehört Bremen zu Deutschland?", "Ist Lyon in Frankreich?" (wo.js) - vor dem Länderwissen ("Liegt Kreta in Griechenland?")
-    var wo = null;
+    var wo = null, fest = false; // "Wo ist der Kreml?" steht wörtlich im Katalog: nicht erst einen Ort mit ähnlichem Namen suchen
+    try { fest = force && askMode && !!window.livoKatalog && livoKatalog.said(text) && /^(?:wo|where|που|donde|ou|dove|waar|gdzie|onde) |nerede/.test(simple(text)); } catch (e) { fest = false; }
+    if (fest) noWay = true;
     try { wo = force && askMode && !noWay && window.livoWo ? livoWo(text) : null; } catch (e) { wo = null; }
     if (typeof wo === "string") { ++askNo; kind = "calc"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, wo); return wo; }
-    var country = force && !wo ? land(text) : null; // Länderwissen (laender.js): "Hauptstadt von Spanien", "Vorwahl Griechenland"
-    if (!country && !wo && force && askMode && window.livoAlltag) { // "Was weißt du über Spanien?", "Ideales Gewicht bei 1,80 m?" (alltag.js)
+    var country = force && !wo && !fest ? land(text) : null; // Länderwissen (laender.js): "Hauptstadt von Spanien", "Vorwahl Griechenland"
+    if (!country && !wo && !fest && force && askMode && window.livoAlltag) { // "Was weißt du über Spanien?", "Ideales Gewicht bei 1,80 m?" (alltag.js)
       try { country = livoAlltag.land(text) || livoAlltag.kilo(text); } catch (e) { country = null; }
       if (country) { ++askNo; kind = "calc"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, country); return country; }
     }
@@ -1389,7 +1391,7 @@
     if (!wo) try { wo = force && askMode && !noWay && window.livoWo ? livoWo(text, true) : null; } catch (e) { wo = null; } // "In welchem Land liegt Lyon?", "Wie spät ist es in Bremen?"
     if (typeof wo === "string") { ++askNo; kind = "calc"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, wo); return wo; }
     var town = null; // Hafen, See, Fluss oder Meer in einer Stadt (stadt.js): "Hat Hamburg einen Hafen?"
-    try { town = force && !wo && window.livoStadt ? livoStadt(text) : null; } catch (e) { town = null; }
+    try { town = force && !wo && !fest && window.livoStadt ? livoStadt(text) : null; } catch (e) { town = null; }
     if (town) { ++askNo; kind = "calc"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, town); return town; }
     // Entfernung zwischen zwei Orten (weit.js). Keine zwei Orte gefunden: Die Frage läuft noch einmal ohne diesen Schritt
     var way = wo;
@@ -1431,7 +1433,7 @@
     var about = force ? katalog("app", text) : null;
     if (about) { speak(null, about); return about; }
     // Fragen zur Bedienung und "Das geht leider nicht" (help.js) zuerst: "Kann ich einen Termin ändern?"
-    try { help = force && typeof livoHelp === "function" ? livoHelp(text, simple(text)) : null; } catch (e) { help = null; }
+    try { help = force && !fest && typeof livoHelp === "function" ? livoHelp(text, simple(text)) : null; } catch (e) { help = null; }
     // "Das geht leider nicht" (k "no", z. B. "Erzähl mir einen Witz"): erst in der Wissensdatenbank nach einer gelernten
     // Antwort suchen (Unterhaltung, seit 23.12.2026) - sonst meldet wissenReply die Frage für den Montags-Ablauf
     if (help && help.k === "no") { var learned = wissenReply(text); if (learned) { speak(null, learned); return learned; } }

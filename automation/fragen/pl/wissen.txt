@@ -3815,7 +3815,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 2789 Jak szybko biega gepard?
-~ prędkość geparda | najszybsze zwierzę lądowe | gepard km na godzinę
+~ prędkość geparda | gepard km na godzinę
 = Przez chwilę około 93 kilometry na godzinę, często podaje się więcej. Po kilkuset metrach jest wyczerpany.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Gepard
@@ -3839,7 +3839,7 @@
 # Tipp
 
 2793 Co to jest demokracja?
-~ podział władzy | co to jest dyktatura
+~ podział władzy
 = Decyduje naród, zwykle przez wybory. Rząd, parlament i sądy są oddzielne i się kontrolują. W dyktaturze decyduje jedna osoba lub grupa.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Demokratie
@@ -5789,7 +5789,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Brot
 
 4273 Z czego jest ser?
-~ jak robi się ser | z czego robi się ser
+~ z czego robi się ser
 = Z mleka, najczęściej krowiego, owczego lub koziego. Podpuszczka je zagęszcza, płyn odcieka, a ser dojrzewa.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Käse
@@ -9518,3 +9518,859 @@
 = Małpy, jaguary, leniwce, papugi, tukany, jadowite żaby, węże i niezliczone owady.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tropischer_Regenwald
+
+4925 Co to jest bajka zwierzęca?
+~ co to jest bajka z morałem
+= Krótka opowieść, w której zwierzęta mówią i zachowują się jak ludzie. Na końcu jest morał. Znane są bajki Ezopa, na przykład „Zając i żółw”.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fabel
+
+4926 Co to jest republika?
+= Państwo bez króla. Głowę państwa się wybiera, zwykle prezydenta. Polska, Niemcy i Francja to republiki, a Hiszpania i Dania to monarchie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Republik
+
+4927 Co to jest dyktatura?
+= Jedna osoba albo mała grupa ma całą władzę. Nie ma wolnych wyborów, wolnej prasy ani niezależnych sądów. Przeciwieństwem jest demokracja.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diktatur
+
+4928 Co to jest monarchia?
+= Państwo, na którego czele stoi król, królowa lub inny władca, a tron zwykle się dziedziczy. W Europie decydują dziś prawie wszędzie parlament i rząd, a król pełni rolę reprezentacyjną.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monarchie
+
+4929 Co to jest tornado?
+~ co to jest trąba powietrzna
+= Wąski, bardzo szybko wirujący słup powietrza, który sięga od chmury burzowej do ziemi. Trwa często tylko kilka minut. Huragan jest dużo większy i powstaje nad ciepłym morzem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tornado
+
+4930 Kim był Posejdon?
+~ bóg morza
+= W mitologii greckiej bóg mórz, trzęsień ziemi i koni, brat Zeusa. Jego znakiem jest trójząb. Rzymianie nazywali go Neptunem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Poseidon
+
+4931 Kim był Achilles?
+~ co to jest pięta achillesowa
+= Największy wojownik Greków pod Troją. Według mitu można go było zranić tylko w piętę i tam trafiła go strzała. Dlatego słaby punkt to „pięta achillesowa”.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Achilleus
+
+4932 Kim była Meduza?
+= Postać z mitologii greckiej z wężami zamiast włosów. Kto na nią spojrzał, zamieniał się w kamień. Perseusz ją pokonał, bo patrzył tylko na odbicie w swojej tarczy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Medusa
+
+4933 Kim był Ikar?
+~ kim był dedal
+= Syn wynalazcy Dedala. Obaj uciekli z Krety na skrzydłach z piór i wosku. Ikar wzleciał zbyt blisko słońca, wosk się stopił i wpadł do morza.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ikarus
+
+4934 Co to jest Minotaur?
+~ kim był minotaur
+= Stwór z mitologii greckiej, pół człowiek, pół byk. Żył w labiryncie na Krecie. Tezeusz go pokonał i wyszedł dzięki nici Ariadny.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Minotauros
+
+4935 Co to była wojna trojańska?
+= Według greckiego mitu Grecy oblegali Troję przez dziesięć lat. Wygrali dzięki pustemu drewnianemu koniowi, w którym ukryli się wojownicy. Opowiada o tym Homer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trojanischer_Krieg
+
+4936 Co to jest ułamek?
+= Część całości, na przykład 3/4. Na dole jest mianownik: na ile części dzielimy. Na górze jest licznik: ile części bierzemy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bruchrechnung
+
+4937 Co to jest procent?
+= Jedna setna część. 20 procent z 50 euro to 10 euro: 50 podzielić przez 100 razy 20. Zapytaj mnie wprost: „Ile to 20 procent z 50?”
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozent
+
+4938 Kiedy założono Rzym?
+~ kto założył rzym
+= Według legendy w 753 roku przed Chrystusem założył go Romulus. Jego i brata Remusa miała wykarmić wilczyca. Ludzie mieszkali tam jednak już wcześniej.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gründung_Roms
+
+4939 Kiedy powstała Unia Europejska?
+~ od kiedy istnieje ue
+= Jako Unia Europejska 1 listopada 1993 roku, z traktatem z Maastricht. Jej poprzedniczka, EWG, powstała w 1957 roku w Rzymie z sześciu krajów. Dziś jest ich 27.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europäische_Union
+
+4940 Co to jest tango?
+~ skąd pochodzi tango
+= Taniec w parach i muzyka z Buenos Aires i Montevideo, powstałe pod koniec XIX wieku. Typowe są bliskie trzymanie, nagłe pauzy i bandoneon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tango_(Argentinien)
+
+4941 Co to jest flamenco?
+= Muzyka i taniec z Andaluzji na południu Hiszpanii, ukształtowane przez Gitanos. Należą do niego śpiew, gitara, klaskanie i wystukiwanie rytmu stopami. Od 2010 roku jest na liście UNESCO.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flamenco
+
+4942 Co to jest jazz?
+~ skąd pochodzi jazz
+= Muzyka, która powstała około 1900 roku w Nowym Orleanie, głównie dzięki czarnym muzykom. Typowe są swing i improwizacja. Sławni są Louis Armstrong i Miles Davis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jazz
+
+4943 Co to jest opera?
+= Sztuka teatralna, w której się śpiewa z orkiestrą. Solo to aria, a tekst to libretto. Opera powstała około 1600 roku we Włoszech. Na początek dobry jest „Czarodziejski flet”.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oper
+
+4944 Co to jest buzuki?
+= Grecki instrument szarpany z długim gryfem i pudłem w kształcie gruszki, zwykle z ośmioma strunami w czterech parach. To główny instrument rebetiko.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bouzouki
+
+4945 Gdzie jest Kreml?
+~ co to jest kreml
+= W Moskwie, tuż przy placu Czerwonym. To dawna twierdza z murami, wieżami i cerkwiami oraz siedziba prezydenta Rosji.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreml
+
+4946 Co to jest Petra?
+~ gdzie leży petra
+= Miasto w Jordanii, które Nabatejczycy wykuli w czerwonej skale ponad 2000 lat temu. Do słynnego Skarbca idzie się wąskim wąwozem As-Sik.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Petra_(Jordanien)
+
+4947 Co to jest Knossos?
+~ gdzie leży knossos
+= Największy pałac kultury minojskiej, koło Heraklionu na Krecie, sprzed około 3500–4000 lat. Idź wcześnie rano i weź wodę oraz krem z filtrem, cienia jest mało.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Knossos
+
+4948 Gdzie jest Kanał Sueski?
+~ co to jest kanał sueski
+= W Egipcie. Od 1869 roku łączy Morze Śródziemne z Czerwonym i ma ponad 190 kilometrów. Statki nie muszą dzięki niemu opływać Afryki.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Suezkanal
+
+4949 Co spakować do kosmetyczki?
+= Szczoteczkę i pastę do zębów, dezodorant, żel pod prysznic, krem, grzebień, maszynkę do golenia i swoje leki. W bagażu podręcznym płyny w butelkach do 100 ml w przezroczystej torebce.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kulturbeutel
+
+4950 Które zwierzę skacze najwyżej?
+= Puma skacze z miejsca ponad pięć metrów i należy do najlepszych. W stosunku do rozmiaru wygrywa pchła: skacze na ponad sto swoich długości.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flöhe
+
+4951 Które zwierzę biega najszybciej?
+~ najszybsze zwierzę lądowe
+= Gepard, ponad 90 km/h, ale tylko przez kilka sekund. W powietrzu najszybszy jest sokół wędrowny: w locie nurkowym przekracza 320 km/h.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gepard
+
+4952 Co jedli ludzie w średniowieczu?
+~ jedzenie w średniowieczu
+= Głównie kasze i chleb, do tego kapustę, rzepę, groch i bób. Biedni rzadko mieli mięso. Ziemniaki, pomidory i kukurydza przybyły z Ameryki dopiero po 1492 roku.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Esskultur_im_Mittelalter
+
+4953 Co to jest zwarcie?
+~ co to jest zwarcie elektryczne
+= Prąd płynie najkrótszą drogą, bez urządzenia pośrodku, i staje się bardzo silny. Wtedy wyłącza się bezpiecznik. Odłącz ostatnie urządzenie, a uszkodzone przewody niech sprawdzi elektryk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kurzschluss
+
+4954 Dlaczego balon pęka?
+= Powietrze naciska od środka, a guma jest napięta. Mała dziurka od razu się rozrywa, powietrze ucieka naraz i słyszysz huk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luftballon
+
+4955 Co pomaga na lęk wysokości?
+= Wchodź wyżej małymi krokami, zatrzymaj się, powoli wypuść powietrze i patrz na stały punkt w oddali. Jeśli lęk cię ogranicza, bardzo pomaga terapia behawioralna.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Höhenangst
+
+4956 Dlaczego czajnik gwiżdże?
+= Para przeciska się przez dwie małe dziurki w gwizdku. Powstają wiry powietrza i słyszysz je jako dźwięk. Im gorętsza woda, tym wyższy ton.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochendes_Wasser
+
+4957 W jakich krajach mówi się po hiszpańsku?
+~ gdzie mówi się po hiszpańsku
+= W Hiszpanii, w prawie całej Ameryce Środkowej i Południowej, np. w Meksyku, Kolumbii, Argentynie, Chile i na Kubie, a w Afryce w Gwinei Równikowej. W Brazylii mówi się po portugalsku.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanische_Sprache
+
+4958 W jakich krajach mówi się po portugalsku?
+~ gdzie mówi się po portugalsku
+= W Portugalii i Brazylii, w Afryce w Angoli, Mozambiku, Gwinei Bissau, na Wyspach Zielonego Przylądka i Świętego Tomasza, w Azji w Timorze Wschodnim i Makau. Najwięcej osób mówi tak w Brazylii.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Portugiesische_Sprache
+
+4959 W jakich krajach mówi się po niemiecku?
+~ gdzie mówi się po niemiecku
+= W Niemczech, Austrii, Szwajcarii, Liechtensteinie i Luksemburgu, a także we wschodniej Belgii i Tyrolu Południowym we Włoszech. Szwajcaria ma jeszcze trzy inne języki narodowe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Sprache
+
+4960 Jak robi się ser?
+= Podgrzewa się mleko, dodaje bakterie i podpuszczkę, a ono się ścina. Potem kroi się skrzep, odsącza serwatkę, formuje i soli. Wiele serów dojrzewa później tygodnie lub lata.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4961 Jak pali się kawę?
+= Zielone ziarna miesza się w około 200 stopniach przez 10–20 minut, aż zbrązowieją i zaczną pękać. Jasno palona kawa jest owocowa, ciemno palona mocna i gorzka.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeeröstung
+
+4962 Jak zawiązać muchę?
+= Zostaw jeden koniec trochę dłuższy, skrzyżuj i przełóż od dołu. Złóż krótki koniec w kokardę, przełóż przez nią długi, też go złóż i wsuń w pętlę z tyłu. Potem wyrównaj.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fliege_(Kleidung)
+
+4963 Jak zawiązać sznurowadła?
+= Skrzyżuj końce, przełóż jeden pod spodem i zaciągnij. Z jednego zrób pętelkę, owiń ją drugim i przeciągnij jako drugą pętelkę. Dzieci uczą się tego w wieku około pięciu, sześciu lat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnürsenkel
+
+4964 Co to jest ciśnienie krwi?
+= Ciśnienie w tętnicach. Pierwsza wartość jest wtedy, gdy serce się kurczy, druga, gdy się rozluźnia. Prawidłowe to około 120 na 80, a od 140 na 90 u lekarza mówi się o nadciśnieniu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutdruck
+
+4965 Co to jest witamina D?
+~ na co jest witamina d
+= Dba o mocne kości i zęby. Skóra wytwarza ją na słońcu, trochę jest w tłustych rybach i jajkach. Duże dawki bierz tylko wtedy, gdy badanie krwi pokaże niedobór.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vitamin_D
+
+4966 Co to jest laktoza?
+= Cukier mleczny, jest w mleku, jogurcie i śmietanie. Komu brakuje enzymu laktazy, ten ma po niej wzdęcia i ból brzucha. Dojrzałe twarde sery prawie jej nie zawierają.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lactose
+
+4967 Czym różni się jogurt od twarogu?
+= Jogurt to mleko zagęszczone przez bakterie. Twaróg to świeży ser: odsącza się serwatkę, dlatego jest twardszy i ma dużo więcej białka, zwykle 12–18 gramów na 100 gramów.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quark_(Lebensmittel)
+
+4968 Jaka jest prędkość światła?
+= Około 300 000 kilometrów na sekundę, dokładnie 299 792 w próżni. Nic nie jest szybsze. Od Słońca do nas światło leci ponad osiem minut.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lichtgeschwindigkeit
+
+4969 Jak działa bateria?
+= W środku dwa różne materiały reagują z przewodzącą masą. Elektrony płyną od bieguna ujemnego do dodatniego i to jest prąd. W akumulatorze ładowanie odwraca ten proces.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Batterie_(Elektrotechnik)
+
+4970 Co to jest medytacja?
+= Ćwiczenie spokoju i uwagi. Usiądź wygodnie, skup się tylko na oddechu, a gdy myśli uciekają, łagodnie wróć. Na początek wystarczy pięć minut dziennie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meditation
+
+4971 Co to jest haiku?
+= Bardzo krótki wiersz z Japonii z trzech wersów, zwykle po 5, 7 i 5 sylab. Zatrzymuje chwilę w przyrodzie. Najsłynniejszym poetą haiku jest Matsuo Bashō.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haiku
+
+4972 Czym była rewolucja przemysłowa?
+= Od około 1760 roku maszyny parowe i fabryki zastępowały w Anglii pracę ręczną, a potem w całej Europie. Miasta szybko rosły, ale wielu robotników żyło początkowo w biedzie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Industrielle_Revolution
+
+4973 Kim byli Aztekowie?
+= Lud w dzisiejszym Meksyku, którego imperium trwało od około 1428 do 1521 roku. Ich stolica Tenochtitlan leżała na jeziorze, tam gdzie dziś jest miasto Meksyk. Zdobył ją Hernán Cortés w 1521 roku.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Azteken
+
+4974 Kim byli faraonowie?
+~ kto to jest faraon
+= Królowie starożytnego Egiptu, przez około 3000 lat. Uważano ich za bogów na ziemi, budowali piramidy i świątynie. Znani są Cheops, Tutanchamon, Ramzes II i Kleopatra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pharao
+
+4975 Co to jest Pesach?
+= Żydowskie święto na pamiątkę wyjścia z Egiptu, w marcu lub kwietniu. Trwa siedem lub osiem dni. Na uczcie sederowej je się przaśny chleb, macę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pessach
+
+4976 Co to jest yin i yang?
+= Idea z Chin: dwa przeciwieństwa, które się uzupełniają, jak ciemność i światło, spokój i ruch. W symbolu każda połowa ma kropkę drugiego koloru.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yin_und_Yang
+
+4977 Co to jest dom pasywny?
+= Dom, który prawie bez ogrzewania pozostaje ciepły: gruba izolacja, szczelne okna z potrójną szybą i wentylacja odzyskująca ciepło. Na ogrzewanie zużywa najwyżej 15 kWh na metr kwadratowy rocznie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passivhaus
+
+4978 Co to jest whisky?
+~ z czego robi się whisky
+= Alkohol ze zboża, który latami dojrzewa w drewnianych beczkach, stąd jego kolor. Słyną z niego Szkocja i Irlandia. Bourbon pochodzi z USA i co najmniej w połowie jest z kukurydzy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Whisky
+
+4979 Z czego robi się wódkę?
+~ co to jest wódka
+= Ze zboża, np. żyta lub pszenicy, czasem z ziemniaków. Jest destylowana i filtrowana, dlatego ma prawie neutralny smak. W UE ma co najmniej 37,5 procent alkoholu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wodka
+
+4980 Co to jest tequila?
+~ z czego robi się tequilę
+= Alkohol z niebieskiej agawy, nazwany od miasta Tequila w Meksyku. Tylko niektóre regiony Meksyku mogą używać tej nazwy. Jasna jest młoda, ciemna dojrzewała w beczce.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tequila
+
+4981 Co to jest kombucza?
+= Lekko kwaśny napój ze słodzonej herbaty, którą drożdże i bakterie fermentują przez jeden do dwóch tygodni. Ma trochę bąbelków i śladowe ilości alkoholu. Najlepsza jest dobrze schłodzona.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kombucha
+
+4982 Kiedy figi są dojrzałe?
+~ jak jeść świeże figi
+= Gdy są miękkie, ogonek się pochyla, a skórka lekko pęka, zwykle od sierpnia do października. Można je jeść ze skórką. Świeże wytrzymują w lodówce tylko dwa, trzy dni.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Echte_Feige
+
+4983 Czy daktyle są zdrowe?
+~ ile cukru mają daktyle
+= Dostarczają błonnika i potasu, ale suszone składają się w około dwóch trzecich z cukru. Dwie lub trzy sztuki to dobra porcja, na przykład zamiast słodyczy albo przed sportem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dattel
+
+4984 Jak się je marakuję?
+~ kiedy marakuja jest dojrzała
+= Przekrój na pół i wyjedz łyżeczką soczysty środek z pestkami, skórki się nie je. Dojrzała jest wtedy, gdy skórka się marszczy. Pasuje do jogurtu i ciasta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passionsfrucht
+
+4985 Jak się je papaję?
+~ kiedy papaja jest dojrzała
+= Przekrój wzdłuż, wyjmij czarne pestki i jedz miąższ bez skórki. Dojrzała jest żółta i lekko ugina się pod palcem. Dobrze pasuje kilka kropel limonki.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Papaya
+
+4986 Jak się je liczi?
+= Rozłam palcami szorstką skorupkę, zjedz biały miąższ, a brązową pestkę wyrzuć, jest niejadalna. Świeże są różowe do czerwonych, w Europie głównie zimą.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Litschibaum
+
+4987 Jak przyrządzić boćwinę?
+~ jak ugotować botwinę liściową
+= Umyj i oddziel łodygi od liści. Pokrojone łodygi duś około pięciu minut na oleju z czosnkiem, potem dodaj liście na dwie, trzy minuty. Dopraw solą i cytryną.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mangold
+
+4988 Co to jest suchy lód?
+~ czy suchy lód jest niebezpieczny
+= Zamrożony dwutlenek węgla o temperaturze około minus 78 stopni. Nie topi się, tylko od razu staje się gazem, stąd mgła. Dotykaj go tylko w grubych rękawicach i wietrz, gaz może udusić.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trockeneis
+
+4989 Co to jest aspartam?
+~ czy słodziki są szkodliwe | co to jest stewia
+= Słodzik około 200 razy słodszy od cukru i prawie bez kalorii. W zwykłych ilościach uchodzi w UE za bezpieczny. Stewia słodzi podobnie, ale pochodzi z liści rośliny.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Süßstoff
+
+4990 Co to jest dziobak?
+= Ssak z Australii, który składa jaja. Ma dziób jak kaczka, ogon jak bóbr i błony pławne. Samce mają na tylnych nogach jadowitą ostrogę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnabeltier
+
+4991 Czy skorpiony są niebezpieczne?
+~ co robić po ukąszeniu skorpiona
+= Większość nie: z około 2500 gatunków tylko mniej więcej 25 jest śmiertelnych, a w Europie ukłucie zwykle tylko boli. Schłodź miejsce i dzwoń po pomoc przy duszności lub gdy chodzi o dziecko.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Skorpione
+
+4992 Dlaczego cykady cykają?
+~ dlaczego cykady są takie głośne
+= Samce wabią tak samice. Bardzo szybko drgają dwiema błonami na odwłoku, głośno jak odkurzacz. Im cieplej, tym więcej śpiewają. Dla ludzi są niegroźne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Singzikaden
+
+4993 Kiedy wracają jaskółki?
+~ gdzie zimują jaskółki
+= W Polsce w kwietniu, a we wrześniu odlatują do Afryki. Jaskółka dymówka pokonuje nawet 10 000 kilometrów. Ich gniazda są chronione.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwalben
+
+4994 Czy ryś jest niebezpieczny?
+~ co to jest ryś
+= Nie, unika ludzi i poluje głównie na sarny i zające. Poznasz go po pędzelkach na uszach, bokobrodach i krótkim ogonie. W Polsce żyje m.in. w Karpatach i na północnym wschodzie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luchse
+
+4995 Dlaczego bobry budują tamy?
+~ co je bóbr
+= Żeby woda była dość głęboka, a wejście do żeremia znajdowało się pod wodą. Tak są bezpieczne. Jedzą tylko rośliny: korę, gałązki i zioła, żadnych ryb.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Biber
+
+4996 Dlaczego dżdżownice są pożyteczne?
+~ dlaczego dżdżownice wychodzą w deszcz
+= Spulchniają ziemię i robią z liści dobrą próchnicę. W deszcz wychodzą, bo mogą szybko się poruszać i nie wysychają. Z przeciętej dżdżownicy nie powstaną jednak dwie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regenwürmer
+
+4997 Co to jest aksolotl?
+= Płaz z Meksyku, który całe życie spędza w wodzie i wygląda jak larwa. Potrafi odtworzyć łapy, a nawet części serca. Na wolności prawie wyginął.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Axolotl
+
+4998 Co to był dodo?
+~ dlaczego wyginął ptak dodo
+= Duży nielot z Mauritiusa, krewny gołębi. Około 1690 roku już wyginął, bo polowali na niego żeglarze, a szczury, świnie i małpy zjadały jego jaja.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dodo
+
+4999 Jak duży był tyranozaur?
+~ co jadł tyranozaur
+= Miał około 12–13 metrów długości i ważył osiem do dziewięciu ton. Jadł mięso i żył w Ameryce Północnej 68–66 milionów lat temu. Zęby z korzeniem miały do 30 centymetrów.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tyrannosaurus
+
+5000 Czy jednorożce istnieją?
+~ co to jest jednorożec
+= Nie, koń z rogiem na czole żyje tylko w legendach i baśniach. Dawniej sprzedawano długi ząb narwala jako róg jednorożca. To narodowe zwierzę Szkocji.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Einhorn
+
+5001 Czy yeti istnieje?
+~ co to jest yeti
+= Nie ma na to dowodu. W legendach z Himalajów to duży, włochaty człowiek śniegu. Włosy i kości, które mu przypisywano, w badaniach okazały się prawie wszystkie niedźwiedzie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yeti
+
+5002 Czy potwór z Loch Ness istnieje?
+~ kto to jest nessie
+= Nie ma dowodu. Słynne zdjęcie z 1934 roku było sfałszowane, a badanie DNA jeziora w 2018 roku nie wykazało dużego gada, za to wiele węgorzy. Loch Ness leży w Szkocji.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Loch_Ness
+
+5003 Czy Atlantyda naprawdę istniała?
+~ co to jest atlantyda
+= Prawdopodobnie nie. Grecki filozof Platon opowiadał o bogatej wyspie, która w jeden dzień zatonęła w morzu. Niektórzy myślą o wybuchu wulkanu na Santorynie około 1600 roku przed Chrystusem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atlantis
+
+5004 Gdzie leży Wyspa Wielkanocna?
+~ kto zrobił posągi na wyspie wielkanocnej
+= Na Pacyfiku; należy do Chile i leży około 3500 kilometrów od wybrzeża. Słynie z prawie 900 kamiennych posągów moai, które stworzył lud Rapa Nui między około 1250 a 1500 rokiem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Osterinsel
+
+5005 Co to jest Uluru?
+~ co to jest ayers rock
+= Ogromna czerwona skała z piaskowca w środku Australii, wysoka na 348 metrów. Dawniej nazywała się Ayers Rock. Dla ludu Anangu jest święta, dlatego od października 2019 roku nie wolno na nią wchodzić.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uluru
+
+5006 Co to jest monsun?
+~ kiedy jest pora deszczowa w indiach
+= Wiatr w Azji Południowej, który zmienia kierunek wraz z porą roku. Od czerwca do września przynosi do Indii dużo deszczu znad morza, a zimą wieje suchy od lądu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monsun
+
+5007 Co to jest halny?
+~ co to jest wiatr fen
+= Ciepły, suchy i porywisty wiatr wiejący z gór w dół. Powietrze zostawia deszcz po jednej stronie, a opadając po drugiej, mocno się ogrzewa. W Polsce wieje w Tatrach i na Podhalu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Föhn
+
+5008 Co to jest fatamorgana?
+~ co to jest miraż
+= Złudzenie wywołane światłem. Gorące i chłodne warstwy powietrza załamują światło i widzisz na przykład niebo na drodze jak kałużę. Na pustyni wygląda to jak woda.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fata_Morgana
+
+5009 Dlaczego kontynenty się poruszają?
+~ co to jest tektonika płyt
+= Skorupa Ziemi składa się z płyt, które przesuwają się po gorącej skale, mniej więcej tak szybko, jak rosną paznokcie. Zaproponował to Alfred Wegener w 1912 roku. Na brzegach są trzęsienia ziemi i wulkany.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Plattentektonik
+
+5010 Co się dzieje pod narkozą?
+~ czy narkoza jest niebezpieczna
+= Leki wyłączają świadomość i ból. Anestezjolog cały czas pilnuje oddechu, serca i ciśnienia. Poważne problemy są dziś bardzo rzadkie. Przyjdź na czczo, tak jak ci powiedziano.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anästhesie
+
+5011 Jak używać defibrylatora?
+~ co robi defibrylator
+= Włącz go i rób, co mówi: prowadzi cię głosem. Przyklej dwie elektrody na gołą klatkę piersiową, nie dotykaj osoby podczas wstrząsu, a potem uciskaj dalej. Najpierw zadzwoń pod 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Automatisierter_externer_Defibrillator
+
+5012 Co robi rozrusznik serca?
+~ jak długo działa rozrusznik serca
+= Wysyła do serca małe impulsy elektryczne, gdy bije za wolno. Zwykle jest pod obojczykiem i ma wielkość pudełka zapałek. Bateria wystarcza na około dziesięć lat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herzschrittmacher
+
+5013 Czy homeopatia działa?
+~ co to jest homeopatia
+= Badania nie wykazują działania większego niż placebo. Środki są tak rozcieńczone, że często nic nie zostaje z substancji. Z poważnymi dolegliwościami idź do lekarza.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Homöopathie
+
+5014 Czy akupunktura naprawdę działa?
+~ co to jest akupunktura
+= Cienkie igły wbija się w określone punkty skóry, prawie tego nie czuć. Może trochę złagodzić ból pleców, kolana i migrenę, ale w wielu innych przypadkach brak dowodów.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akupunktur
+
+5015 Co to jest kortyzon?
+~ czy kortyzon jest szkodliwy
+= Lek, który hamuje stany zapalne i reakcje alergiczne. Krótko stosowany jest zwykle dobrze znoszony, a duże dawki przez miesiące mogą szkodzić kościom, skórze i cukrowi. Nigdy nie odstawiaj go nagle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cortison
+
+5016 Czy można obudzić lunatyka?
+~ dlaczego ludzie lunatykują
+= Tak, to nie jest groźne, ale taka osoba bywa zdezorientowana. Lepiej spokojnie odprowadź ją do łóżka. Zamknij okna i drzwi. U dzieci to częste i zwykle samo mija.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlafwandeln
+
+5017 Co to jest déjà vu?
+~ dlaczego mamy deja vu
+= Uczucie, że coś już się dokładnie tak przeżyło, choć jest nowe. Prawdopodobnie mózg przez chwilę omyłkowo zgłasza „znane”. Jest niegroźne i częstsze przy zmęczeniu oraz u młodych ludzi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Déjà-vu
+
+5018 Co to jest mutacja?
+= Zmiana w genach, na przykład błąd kopiowania przy podziale komórki. Większości się nie zauważa, niektóre powodują choroby, a nieliczne są korzystne. Bez mutacji nie byłoby ewolucji.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mutation
+
+5019 Dlaczego mam chrypę?
+~ co to są struny głosowe
+= Struny głosowe są opuchnięte i źle drgają, zwykle przez przeziębienie albo długie mówienie. Oszczędzaj głos, nie szepcz i dużo pij. Po trzech tygodniach idź do lekarza.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stimmlippe
+
+5020 Co to jest włókno węglowe?
+~ dlaczego karbon jest drogi
+= Bardzo cienkie włókna węgla zatopione w żywicy. Są lżejsze od aluminium i przy tej samej wadze dużo mocniejsze od stali. Robi się z nich rowery, bolidy i samoloty. Droga jest złożona produkcja.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstofffaser
+
+5021 Co to jest poliester?
+~ czy w poliestrze bardziej się pocimy
+= Sztuczne włókno z ropy naftowej. Prawie się nie gniecie, szybko schnie i jest trwałe. Słabo jednak wchłania pot i szybciej pachnie. Przy praniu uwalnia drobne plastikowe włókna, więc pierz przy pełnym bębnie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Polyester
+
+5022 Jak działa zapałka?
+~ dlaczego zapałka się zapala
+= Pocieranie o pudełko wytwarza ciepło, a czerwony fosfor na draskie zapala główkę. Dlatego zapałki bezpieczne zapalają się tylko o pudełko. Trzymaj ją skośnie do góry.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Streichholz
+
+5023 Co pokazuje barometr?
+~ jak czytać barometr
+= Ciśnienie powietrza w hektopaskalach, normalnie około 1013 na poziomie morza. Gdy rośnie, pogoda zwykle się poprawia. Gdy szybko spada, często przychodzą deszcz i wiatr. Patrz więc na zmianę, nie tylko na liczbę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Barometer
+
+5024 Jak mierzy się trzęsienia ziemi?
+~ co to jest sejsmograf | co to jest skala richtera
+= Sejsmografem, który zapisuje ruchy gruntu. Z tego oblicza się siłę, czyli magnitudę. Każdy stopień wyżej to około 32 razy więcej energii. Od mniej więcej 5 często są szkody.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seismograph
+
+5025 Gdzie mogę latać dronem?
+~ czy potrzebuję licencji na drona | jak wysoko może latać dron
+= W UE najwyżej 120 metrów, zawsze w zasięgu wzroku i nigdy nad tłumem ani przy lotniskach. Od 250 gramów potrzebujesz szkolenia online, a z kamerą musisz się zarejestrować.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Unbemanntes_Luftfahrzeug
+
+5026 Co robi turbo w samochodzie?
+~ co to jest turbosprężarka
+= Spaliny napędzają małe koło, które wtłacza więcej powietrza do silnika. Dzięki temu mały silnik ma więcej mocy. Najpierw go rozgrzej, a po szybkiej jeździe daj mu chwilę ostygnąć.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Turbolader
+
+5027 Co robi katalizator w samochodzie?
+~ dlaczego kradną katalizatory
+= Zamienia trujące spaliny w azot, wodę i CO2. Zawiera metale szlachetne: platynę, pallad i rod, dlatego czasem go kradną. Jazda bez niego jest zabroniona.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrzeugkatalysator
+
+5028 Jak działa tempomat?
+~ kiedy używać tempomatu
+= Ustawiasz prędkość, a auto trzyma ją bez gazu. Dotknięcie hamulca go wyłącza. Dobry na pustej autostradzie, nie przy gołoledzi, ulewie ani w gęstym ruchu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tempomat
+
+5029 Czy ważki żądlą?
+~ czy ważki są niebezpieczne
+= Nie, nie mają żądła i są niegroźne. Jedzą komary i muchy. Latają do 50 km/h, potrafią zawisnąć w powietrzu, a nawet lecieć do tyłu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Libellen
+
+5030 Co pomaga na termity?
+~ jak rozpoznać termity
+= Oznaki to drewno, które brzmi pusto, małe ziemne tunele na ścianach i zgubione skrzydła. Wezwij fachową firmę, domowe sposoby nie wystarczą. Są częste w południowej Europie, w Polsce bardzo rzadkie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Termiten
+
+5031 Co to jest Strefa 51?
+~ czy w strefie 51 są kosmici
+= Tajny poligon amerykańskich sił powietrznych w Nevadzie. Testowano tam samoloty szpiegowskie, takie jak U-2, stąd wiele doniesień o UFO. Dowodów na kosmitów nie ma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Area_51
+
+5032 Co to są linie z Nazca?
+~ gdzie są linie z nazca
+= Ogromne rysunki na pustyni w Peru, na przykład małpa, koliber i pająk. Stworzyła je kultura Nazca około 2000 lat temu. W całości widać je tylko z powietrza.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nazca-Linien
+
+5033 Jak długo można żyć bez wody?
+~ jak długo można żyć bez jedzenia
+= Około trzech dni, w upale dużo krócej. Bez jedzenia zdrowy człowiek wytrzyma kilka tygodni, jeśli pije. Przy pragnieniu, ciemnym moczu i zawrotach głowy od razu coś wypij.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Durst
+
+5034 Jaki jest największy statek na świecie?
+~ jaki jest największy wycieczkowiec
+= Największe wycieczkowce to trzy niemal równe siostry: „Icon”, „Star” i „Legend of the Seas”, każda ma około 365 metrów (stan na 2026). Największe kontenerowce mają około 400 metrów.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Icon_of_the_Seas
+
+5035 Jaki jest najdroższy obraz świata?
+= „Salvator Mundi”, przypisywany Leonardowi da Vinci. W 2017 roku sprzedano go na aukcji w Nowym Jorku za około 450 milionów dolarów (stan na 2026). Nie wiadomo na pewno, czy w całości namalował go Leonardo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Salvator_mundi
+
+5036 Jakie jest najstarsze miasto świata?
+= Często wymienia się Jerycho na Zachodnim Brzegu, gdzie ludzie mieszkali już około 11 000 lat temu. Bardzo stare są też Damaszek, Aleppo i Byblos. W Europie do najstarszych należą Argos i Płowdiw.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jericho
+
+5037 Co to jest hologram?
+~ jak działa hologram
+= Obraz, który wygląda na trójwymiarowy i zmienia się, gdy nim poruszasz. Zapisuje się go światłem lasera. Na banknotach i dowodach hologramy chronią przed fałszerstwem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hologramm
+
+5038 Jak usunąć pijawkę?
+~ czy pijawki są niebezpieczne
+= Wsuń paznokieć płasko pod przyssawkę i odsuń ją na bok. Bez soli i ognia, bo może zwymiotować do rany. Długo krwawi, ale zwykle jest niegroźne. Potem zdezynfekuj.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutegel
+
+5039 Jak powstaje lawina?
+~ co powoduje lawinę
+= Śnieg leży warstwami. Gdy słaba warstwa puści, zsuwa się wszystko, co jest nad nią, często przez świeży śnieg, wiatr albo narciarza. Przed wyjściem sprawdź komunikat lawinowy i przy zagrożeniu zostań na trasach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lawine
+
+5040 Co to są enzymy?
+~ po co są enzymy
+= Białka, które mocno przyspieszają procesy w ciele. W ustach, żołądku i jelitach rozkładają na przykład jedzenie. Enzymy są też w środkach do prania, gdzie rozpuszczają plamy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Enzym
+
+5041 Co to są komórki macierzyste?
+~ do czego służą komórki macierzyste
+= Komórki, z których mogą powstać inne komórki. W szpiku kostnym stale tworzą na przykład nową krew. Przy białaczce dawstwo komórek macierzystych może uratować życie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stammzelle
+
+5042 Co to jest sawanna?
+~ jakie zwierzęta żyją na sawannie
+= Ciepła, trawiasta równina z pojedynczymi drzewami, porą deszczową i suchą. Wielkie sawanny są w Afryce, żyją tam lwy, żyrafy, zebry i słonie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Savanne
+
+5043 Co to jest tundra?
+~ gdzie jest tundra
+= Zimna kraina bez drzew na dalekiej północy, na przykład na Syberii, w Kanadzie i na Alasce. Głębiej ziemia jest zamarznięta cały rok. Rosną tam mchy, porosty i małe krzewy, którymi żywią się renifery.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tundra
+
+5044 Co to jest ciąg Fibonacciego?
+~ liczby fibonacciego
+= Ciąg, w którym każda liczba jest sumą dwóch poprzednich: 1, 1, 2, 3, 5, 8, 13, 21. Występuje też w przyrodzie, na przykład w spiralach słonecznika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fibonacci-Folge
+
+5045 Co to jest algebra?
+~ do czego służy algebra
+= Dział matematyki, który używa liter w miejsce nieznanych liczb. W x + 3 = 10 szukasz liczby x, czyli tutaj 7.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Algebra
+
+5046 Co to jest symfonia?
+~ ile symfonii napisał beethoven
+= Duży utwór na orkiestrę, zwykle w czterech częściach. Beethoven napisał dziewięć symfonii, Mozart ponad czterdzieści, a Haydn ponad sto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sinfonie
+
+5047 Co to jest musical?
+~ różnica między musicalem a operą
+= Przedstawienie z piosenkami, tańcem i tekstem mówionym. Inaczej niż w operze muzyka jest zwykle nowocześniejsza i więcej się mówi. Znane są Koty, Upiór w operze i Król Lew.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Musical
+
+5048 Co to jest fado?
+~ skąd pochodzi fado
+= Portugalski śpiew pełen tęsknoty, z akompaniamentem gitar. Powstał w XIX wieku w Lizbonie. Najsłynniejszą śpiewaczką była Amália Rodrigues.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fado
+
+5049 Z czego składa się perkusja?
+~ nauka gry na perkusji
+= Z bębna basowego, werbla, zwykle dwóch lub trzech tomów, hi-hatu i talerzy. Na bębnie basowym gra się stopą. Do mieszkania są ciche perkusje elektroniczne ze słuchawkami.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlagzeug
+
+5050 Jak działają dudy?
+~ skąd pochodzą dudy
+= Wdmuchujesz powietrze do worka i ramieniem wypychasz je przez piszczałki, więc dźwięk nie ma przerw. Słynne są szkockie, ale w Polsce też gra się na dudach, a na Podhalu na kozie podhalańskiej.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dudelsack
+
+5051 Co to jest kubizm?
+~ kto stworzył kubizm
+= Kierunek w sztuce, od około 1907 roku. Pablo Picasso i Georges Braque rozkładali rzeczy na kształty, jak sześciany i płaszczyzny, i pokazywali je z kilku stron naraz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kubismus
+
+5052 Po czym poznać kościół gotycki?
+~ kiedy był gotyk
+= Po ostrych łukach, wysokich witrażach i smukłych filarach. Gotyk zaczął się około 1140 roku we Francji i trwał mniej więcej do 1500 roku. Znane są Notre-Dame w Paryżu i kościół Mariacki w Krakowie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gotik
+
+5053 Co to jest fresk?
+~ jak maluje się fresk
+= Malowidło ścienne na jeszcze wilgotnym tynku. Gdy tynk schnie, farba łączy się ze ścianą i trzyma przez wieki. Najsłynniejsze jest sklepienie Kaplicy Sykstyńskiej Michała Anioła.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fresko
+
+5054 Co to jest origami?
+~ skąd pochodzi origami
+= Japońska sztuka składania papieru w figurki, bez nożyczek i kleju. Najbardziej znany jest żuraw, symbol szczęścia i długiego życia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Origami
+
+5055 Z czego robi się baklawę?
+~ co to jest baklawa
+= Z wielu cienkich warstw ciasta, siekanych orzechów i masła, po upieczeniu polanych syropem. W Turcji często z pistacjami, w Grecji chętnie z orzechami włoskimi, cynamonem i miodem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Baklava
+
+5056 Co to są makaroniki?
+~ z czego są makaroniki
+= Małe, kolorowe, podwójne ciasteczka z białek, cukru i mielonych migdałów, przełożone kremem. Pochodzą z Francji.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Macaron
+
+5057 Jak się je ostrygi?
+~ czy można jeść ostrygi na surowo
+= Najczęściej na surowo z odrobiną cytryny, prosto z muszli. Muszą być świeże i przed otwarciem mocno zamknięte, inaczej je wyrzuć. Kobiety w ciąży, małe dzieci i chorzy nie powinni jeść ich na surowo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auster
+
+5058 Co to jest recesja?
+~ kiedy mówimy o recesji
+= Gospodarka kurczy się, zamiast rosnąć. Często mówi się tak, gdy spada dwa kwartały z rzędu. Firmy mniej sprzedają, mało zatrudniają i mogą znikać miejsca pracy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rezession
+
+5059 Do czego używa się kardamonu?
+~ jak smakuje kardamon
+= Do herbaty chai, curry, ryżu, pierników i arabskiej kawy. Smakuje ciepło, słodkawo i trochę cytrynowo. Bierz mało, bo jest mocny, i miel nasiona na świeżo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kardamom
+
+5060 Czym się różni kmin rzymski od kminku?
+~ do czego używa się kminu rzymskiego
+= To dwie różne przyprawy. Kmin rzymski, czyli kumin, jest ciepły i ziemisty, do falafeli, chili i curry. Kminek pasuje do chleba, kapusty i pieczeni. Słabo się zastępują.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreuzkümmel
+
+5061 Czy gałka muszkatołowa jest trująca?
+~ ile gałki muszkatołowej jest groźne
+= Jako przyprawa jest bezpieczna, wystarczy szczypta. Ale już kilka gramów, mniej więcej jedna cała gałka, może wywołać nudności, kołatanie serca i omamy. Trzymaj ją z dala od dzieci.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Muskatnuss
+
+5062 Kiedy żył tygrys szablozębny?
+~ jak długie były zęby tygrysa szablozębnego
+= Jeszcze około 10 000 lat temu, głównie w Amerykach. Jego kły miały do 28 centymetrów. Nie był tygrysem, tylko dalekim krewnym dzisiejszych kotów.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säbelzahnkatze
+
+5063 Czym się różni szron od szadzi?
+~ jak powstaje szron
+= Szron tworzy się w pogodne, zimne noce na trawie i autach. Szadź rośnie przy mgle i mrozie jako biały lód na gałęziach i płotach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Raureif
+
+5064 Co robi przepona?
+~ gdzie jest przepona
+= To najważniejszy mięsień oddechowy, kopuła między klatką piersiową a brzuchem. Gdy się kurczy, powietrze wpada do płuc. Gdy nagle drga, masz czkawkę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zwerchfell
+
+5065 Co robić przy pękniętej błonie bębenkowej?
+~ pęknięta błona bębenkowa objawy
+= Idź do laryngologa tego samego lub następnego dnia. Typowe są krótkie ukłucie, wyciek i gorszy słuch. Nie wlewaj do ucha wody ani kropli. Małe pęknięcia często goją się same w kilka tygodni.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trommelfell
+
+5066 Z czego jest asfalt?
+~ różnica między asfaltem a betonem
+= Z kruszywa, piasku i bitumu, lepkiej substancji z ropy, która wszystko skleja. Beton wiąże cement. Jest twardszy i zwykle jaśniejszy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Asphalt
+
+5067 Co to są Meteory w Grecji?
+~ czy można zwiedzać klasztory w meteorach
+= Klasztory na wysokich skałach koło Kalambaki w środkowej Grecji, od 1988 roku na liście światowego dziedzictwa. Sześć jest nadal zamieszkanych i otwartych dla gości. Zakryj ramiona i kolana.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Metéora_(Klöster)
+
+5068 Jak długi jest Kanał Koryncki?
+~ kiedy zbudowano kanał koryncki
+= Nieco ponad 6 kilometrów, przy wodzie około 25 metrów szerokości, a ściany mają do około 80 metrów. Otwarto go w 1893 roku. Oddziela Peloponez od lądu. Duże statki się nie mieszczą.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kanal_von_Korinth
+
+5069 Ile waży samochód?
+~ waga samochodu
+= Małe auto około 1000-1200 kilogramów, średnie około 1500, a duże SUV-y i elektryki ponad 2000. Dokładna masa własna jest w dowodzie rejestracyjnym.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Personenkraftwagen
+
+5070 Co to jest retsina?
+~ dlaczego retsina smakuje żywicą
+= Greckie białe wino, do którego podczas fermentacji dodaje się trochę żywicy sosnowej. Dawniej żywicą uszczelniano amfory, stąd smak. Pij dobrze schłodzone do przystawek i ryb.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Retsina
+
+5071 Co to jest absynt?
+~ czy absynt jest zakazany
+= Mocny alkohol z piołunu, anyżu i kopru włoskiego, zwykle zielony, od 45 do ponad 70 procent. Długo był zakazany, dziś w UE jest dozwolony z limitem tujonu. Pije się go z dużą ilością wody.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Absinth
+
+5072 Czym się różni alpaka od lamy?
+~ czy alpaka jest mniejsza od lamy
+= Alpaki są mniejsze, ważą około 50-80 kilogramów i hoduje się je dla miękkiej wełny. Lamy ważą mniej więcej dwa razy tyle, noszą ładunki i mają długie, zagięte uszy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alpaka
+
+5073 Co to są pasaty?
+~ skąd wieją pasaty
+= Stałe wiatry w tropikach, które cały rok wieją ku równikowi: na półkuli północnej z północnego wschodu, na południowej z południowego wschodu. Żaglowce płynęły z nimi do Ameryki.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passat_(Windsystem)

@@ -2255,7 +2255,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 Uzlaşma nedir?
-~ demokrasi nedir | diktatörlük nedir | kompromi ne demek
+~ demokrasi nedir | kompromi ne demek
 = Çözüm herkese uysun diye iki tarafın da biraz geri adım atmasıdır. Halkın yönetimini seçtiği demokraside olağandır. Diktatörlükte tek kişi karar verir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -3779,7 +3779,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 2789 Çita ne kadar hızlı koşar?
-~ çitanın hızı | en hızlı kara hayvanı | çita saatte kaç km
+~ çitanın hızı | çita saatte kaç km
 = Kısa süre saatte yaklaşık 93 kilometre, çoğu yerde daha yüksek sayılar yazar. Birkaç yüz metre sonra tükenir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Gepard
@@ -5735,7 +5735,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Brot
 
 4273 Peynir neyden yapılır?
-~ peynir nasıl yapılır | peynir nasıl yapılıyor
+~ peynir nasıl yapılıyor
 = Sütten, çoğunlukla inek, koyun veya keçi sütünden. Peynir mayası sütü koyulaştırır, suyu süzülür ve peynir olgunlaşır.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Käse
@@ -9445,3 +9445,860 @@
 = Maymun, jaguar, tembel hayvan, papağan, tukan, zehirli kurbağa, yılan ve sayısız böcek.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tropischer_Regenwald
+
+4925 Fabl nedir?
+= Hayvanların insan gibi konuştuğu ve davrandığı kısa öyküdür. Sonunda bir ders verir. Ezop'un masalları ünlüdür, örneğin “Tavşan ile Kaplumbağa”.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fabel
+
+4926 Cumhuriyet nedir?
+= Kralı veya kraliçesi olmayan devlettir. Devlet başkanı seçilir, genelde bir cumhurbaşkanıdır. Türkiye, Almanya ve Fransa cumhuriyettir, İspanya ve Danimarka ise monarşidir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Republik
+
+4927 Diktatörlük nedir?
+= Bir kişi veya küçük bir grup bütün gücü elinde tutar. Özgür seçim, özgür basın ve bağımsız mahkeme yoktur. Karşıtı demokrasidir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diktatur
+
+4928 Monarşi nedir?
+= Başında kral, kraliçe veya başka bir hükümdar olan devlettir, bu görev genelde miras kalır. Bugün Avrupa'da neredeyse her yerde meclis ve hükûmet karar verir, kralın rolü semboliktir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monarchie
+
+4929 Hortum nedir?
+~ tornado nedir
+= Fırtına bulutundan yere uzanan, çok hızlı dönen dar bir hava sütunudur. Çoğu zaman yalnızca dakikalar sürer. Kasırga çok daha büyüktür ve sıcak deniz üzerinde oluşur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tornado
+
+4930 Poseidon kimdir?
+~ deniz tanrısı kim
+= Yunan mitolojisinde denizin, depremlerin ve atların tanrısı, Zeus'un kardeşidir. Simgesi üç dişli yabadır. Romalılar ona Neptün derdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Poseidon
+
+4931 Aşil kimdir?
+~ aşil topuğu nedir
+= Truva'daki en büyük Yunan savaşçısıdır. Efsaneye göre yalnızca topuğundan yaralanabilirdi ve ok oraya isabet etti. Zayıf noktaya bu yüzden “Aşil topuğu” denir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Achilleus
+
+4932 Medusa kimdir?
+= Yunan mitolojisinde saçları yılan olan bir varlıktır. Ona bakan taşa dönerdi. Perseus onu yalnızca kalkanındaki yansımasına bakarak yendi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Medusa
+
+4933 İkarus kimdir?
+~ daidalos kimdir
+= Mucit Daidalos'un oğludur. İkisi Girit'ten tüy ve balmumundan kanatlarla kaçtı. İkarus güneşe çok yaklaştı, balmumu eridi ve denize düştü.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ikarus
+
+4934 Minotor nedir?
+~ minotauros kimdir
+= Yunan mitolojisinde yarı insan yarı boğa bir varlıktır. Girit'teki labirentte yaşardı. Theseus onu yendi ve Ariadne'nin ipiyle çıkışı buldu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Minotauros
+
+4935 Truva Savaşı nedir?
+= Efsaneye göre Yunanlar Truva'yı on yıl kuşattı. İçinde savaşçıların saklandığı içi boş tahta atla kazandılar. Bunu Homeros anlatır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trojanischer_Krieg
+
+4936 Kesir nedir?
+= Bütünün bir parçasıdır, örneğin 3/4. Alttaki sayı payda: kaç parçaya bölündüğü. Üstteki sayı pay: kaç parça alındığı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bruchrechnung
+
+4937 Yüzde nedir?
+= Yüzde bir, bütünün yüzde biridir. 50 euronun yüzde 20'si 10 eurodur: 50 bölü 100 çarpı 20. Bana doğrudan sor: “50'nin yüzde 20'si kaç?”
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozent
+
+4938 Roma ne zaman kuruldu?
+~ romayı kim kurdu
+= Efsaneye göre milattan önce 753'te Romulus kurdu. Onu ve kardeşi Remus'u bir dişi kurdun emzirdiği anlatılır. Ama orada daha önce de insanlar yaşıyordu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gründung_Roms
+
+4939 Avrupa Birliği ne zaman kuruldu?
+~ ab ne zaman kuruldu
+= Bu adla 1 Kasım 1993'te Maastricht Antlaşması ile kuruldu. Öncülü AET 1957'de Roma'da altı ülkeyle kurulmuştu. Bugün 27 ülke var.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europäische_Union
+
+4940 Tango nedir?
+~ tango nereden gelir
+= Buenos Aires ve Montevideo'da 19. yüzyılın sonunda doğan bir çift dansı ve müziktir. Yakın tutuş, ani duraklar ve bandoneon tipiktir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tango_(Argentinien)
+
+4941 Flamenko nedir?
+= Güney İspanya'daki Endülüs'ten, Çingenelerin şekillendirdiği müzik ve danstır. Şarkı, gitar, el çırpma ve yere vurulan adımlar içerir. 2010'dan beri UNESCO mirasıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flamenco
+
+4942 Caz nedir?
+~ caz müziği nereden gelir
+= 1900 dolaylarında New Orleans'ta, özellikle siyahi müzisyenlerle doğan bir müziktir. Swing ve doğaçlama tipiktir. Louis Armstrong ve Miles Davis ünlüdür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jazz
+
+4943 Opera nedir?
+= Orkestra eşliğinde şarkıyla oynanan tiyatro eseridir. Soloya arya, metne libretto denir. 1600 dolaylarında İtalya'da doğdu. Başlangıç için “Sihirli Flüt” uygundur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oper
+
+4944 Buzuki nedir?
+= Uzun saplı, armut gövdeli bir Yunan telli çalgısıdır, genelde dört çift hâlinde sekiz teli vardır. Rebetiko müziğinin ana çalgısıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bouzouki
+
+4945 Kremlin nerede?
+~ kremlin nedir
+= Moskova'da, Kızıl Meydan'ın yanındadır. Surları, kuleleri ve kiliseleri olan eski bir kaledir, Rusya devlet başkanının makamıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreml
+
+4946 Petra nedir?
+~ petra nerede
+= Ürdün'de, Nebatilerin 2.000 yıldan uzun süre önce kızıl kayaya oyduğu şehirdir. Ünlü Hazine'ye Siq adlı dar geçitten ulaşılır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Petra_(Jordanien)
+
+4947 Knossos nedir?
+~ knossos nerede
+= Girit'te Kandiye yakınında, Minos kültürünün en büyük sarayıdır, yaklaşık 3.500-4.000 yıllıktır. Sabah erken git, su ve güneş kremi al, gölge azdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Knossos
+
+4948 Süveyş Kanalı nerede?
+~ süveyş kanalı nedir
+= Mısır'dadır. 1869'dan beri Akdeniz'i Kızıldeniz'e bağlar ve uzunluğu 190 kilometreyi aşar. Gemiler böylece Afrika'yı dolaşmaz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Suezkanal
+
+4949 Makyaj ve bakım çantasına ne konur?
+~ seyahatte bakım çantasına ne konur
+= Diş fırçası ve macunu, deodorant, duş jeli, krem, tarak, tıraş bıçağı ve ilaçların. El bagajında sıvılar en çok 100 mililitrelik şişelerde ve şeffaf poşette olmalı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kulturbeutel
+
+4950 Hangi hayvan en yükseğe zıplar?
+= Puma durduğu yerden beş metreden fazla sıçrar ve en iyilerdendir. Boyuna göre ise pire kazanır: kendi uzunluğunun yüz katından fazla zıplar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flöhe
+
+4951 Hangi hayvan en hızlı koşar?
+~ en hızlı kara hayvanı
+= Çita, saatte 90 kilometrenin üzerinde, ama yalnızca birkaç saniye. Havada en hızlısı gökdoğandır: dalışta saatte 320 kilometreyi aşar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gepard
+
+4952 Orta Çağ'da insanlar ne yerdi?
+~ orta çağda yemek
+= Çoğunlukla tahıl lapası ve ekmek, yanında lahana, şalgam, bezelye ve bakla. Yoksullar eti az yerdi. Patates, domates ve mısır 1492'den sonra Amerika'dan geldi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Esskultur_im_Mittelalter
+
+4953 Kısa devre nedir?
+= Akım arada bir cihaz olmadan doğrudan geçer ve çok güçlenir. Sigorta bu yüzden atar. Son taktığın cihazı çıkar ve hasarlı kabloları elektrikçiye baktır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kurzschluss
+
+4954 Balon neden patlar?
+= İçerideki hava dışa doğru iter ve lastik gergindir. Küçük bir delik hemen yırtılır, hava bir anda çıkar ve patlama sesi duyarsın.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luftballon
+
+4955 Yükseklik korkusuna ne iyi gelir?
+= Küçük adımlarla yüksel, dur, yavaşça nefes ver ve uzakta sabit bir noktaya bak. Korku seni kısıtlıyorsa davranış terapisi çok işe yarar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Höhenangst
+
+4956 Çaydanlık neden öter?
+= Buhar kapaktaki iki küçük delikten hızla geçer. Hava girdap yapar ve bunu ses olarak duyarsın. Su ısındıkça ses incelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochendes_Wasser
+
+4957 İspanyolca hangi ülkelerde konuşulur?
+~ ispanyolca nerede konuşulur
+= İspanya'da, Orta ve Güney Amerika'nın neredeyse tamamında, örneğin Meksika, Kolombiya, Arjantin, Şili ve Küba'da, Afrika'da Ekvator Ginesi'nde. Brezilya'da Portekizce konuşulur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanische_Sprache
+
+4958 Portekizce hangi ülkelerde konuşulur?
+~ portekizce nerede konuşulur
+= Portekiz ve Brezilya'da, Afrika'da Angola, Mozambik, Gine-Bissau, Yeşil Burun ve São Tomé ve Príncipe'de, Asya'da Doğu Timor ve Makao'da. Konuşanların çoğu Brezilya'da yaşar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Portugiesische_Sprache
+
+4959 Almanca hangi ülkelerde konuşulur?
+~ almanca nerede konuşulur
+= Almanya, Avusturya, İsviçre, Lihtenştayn ve Lüksemburg'da, ayrıca Doğu Belçika'da ve İtalya'daki Güney Tirol'de. İsviçre'nin üç ulusal dili daha vardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Sprache
+
+4960 Peynir nasıl yapılır?
+= Süt ısıtılır, maya eklenir ve pıhtılaşır. Pıhtı kesilir, suyu süzülür, kalıba konur ve tuzlanır. Birçok çeşit sonra haftalarca ya da yıllarca olgunlaşır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4961 Kahve nasıl kavrulur?
+= Yeşil çekirdekler yaklaşık 200 derecede 10-20 dakika karıştırılır, kahverengi olup çıtlayana kadar. Açık kavrulan kahve meyvemsi, koyu kavrulan sert ve acıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeeröstung
+
+4962 Papyon nasıl bağlanır?
+= Bir ucu biraz uzun bırak, çaprazla ve alttan geçir. Kısa ucu fiyonk gibi katla, uzun ucu üstüne sar, onu da katla ve arkadaki halkadan it. Sonra düzelt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fliege_(Kleidung)
+
+4963 Ayakkabı bağcığı nasıl bağlanır?
+= Uçları çaprazla, birini alttan geçirip sık. Bir uçla halka yap, diğerini etrafına dola ve ikinci halka olarak çek. Çocuklar bunu beş altı yaşında öğrenir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnürsenkel
+
+4964 Tansiyon nedir?
+= Atardamarlardaki basınçtır. İlk değer kalp pompalarken, ikincisi gevşerken ölçülür. Yaklaşık 12'ye 8 normaldir, doktorda 14'e 9 ve üstü yüksek tansiyon sayılır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutdruck
+
+4965 D vitamini nedir?
+~ d vitamini ne işe yarar
+= Kemikleri ve dişleri güçlü tutar. Deri onu güneşte üretir, yağlı balık ve yumurtada biraz bulunur. Yüksek dozu yalnızca kan testi eksiklik gösterirse al.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vitamin_D
+
+4966 Laktoz nedir?
+= Süt şekeridir; süt, yoğurt ve kremada bulunur. Laktaz enzimi eksik olanlarda şişkinlik ve karın ağrısı yapar. Olgun sert peynirlerde neredeyse hiç yoktur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lactose
+
+4967 Yoğurt ile kuark arasındaki fark nedir?
+~ kuark nedir
+= Yoğurt, bakterilerle ekşiyip koyulaşan süttür. Kuark taze bir peynirdir: suyu süzülür, bu yüzden daha katıdır ve 100 gramda yaklaşık 12 gramla çok daha fazla protein içerir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quark_(Lebensmittel)
+
+4968 Işık hızı nedir?
+~ ışık hızı kaç
+= Saniyede yaklaşık 300.000 kilometre, boşlukta tam 299.792. Hiçbir şey daha hızlı değildir. Güneş'ten bize ışık sekiz dakikadan biraz fazla sürede gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lichtgeschwindigkeit
+
+4969 Pil nasıl çalışır?
+~ batarya nasıl çalışır
+= İçinde iki farklı madde iletken bir hamurla tepkimeye girer. Elektronlar eksi kutuptan artı kutba gider, akım budur. Şarjlı pillerde şarj bu olayı tersine çevirir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Batterie_(Elektrotechnik)
+
+4970 Meditasyon nedir?
+= Sakinlik ve dikkat egzersizidir. Rahat otur, yalnızca nefesine dikkat et, düşüncelerin dağılırsa yavaşça geri dön. Başlangıç için günde beş dakika yeter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meditation
+
+4971 Haiku nedir?
+= Japonya'dan gelen, genelde 5, 7 ve 5 heceli üç dizelik çok kısa bir şiirdir. Doğadan bir anı yakalar. En ünlü haiku şairi Matsuo Başo'dur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haiku
+
+4972 Sanayi Devrimi nedir?
+= Yaklaşık 1760'tan itibaren İngiltere'de buhar makineleri ve fabrikalar el emeğinin yerini aldı, sonra Avrupa izledi. Şehirler hızla büyüdü, ama birçok işçi başta çok yoksuldu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Industrielle_Revolution
+
+4973 Aztekler kimdi?
+= Bugünkü Meksika'da, yaklaşık 1428-1521 arasında imparatorluk kuran halktır. Başkentleri Tenochtitlan bir gölün içindeydi, bugün orada Meksiko var. Hernán Cortés 1521'de ele geçirdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Azteken
+
+4974 Firavunlar kimdi?
+~ firavun nedir
+= Yaklaşık 3.000 yıl boyunca eski Mısır'ın krallarıydı. Yeryüzündeki tanrılar sayılır, piramit ve tapınak yaptırırlardı. Keops, Tutankhamun, II. Ramses ve Kleopatra tanınır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pharao
+
+4975 Hamursuz Bayramı nedir?
+~ pesah nedir
+= Mısır'dan çıkışı anan Yahudi bayramıdır, mart veya nisanda kutlanır. Yedi ya da sekiz gün sürer. Seder akşamında birlikte yenir, mayasız ekmek (matsa) bulunur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pessach
+
+4976 Yin ve yang nedir?
+= Çin'den gelen bir düşüncedir: karanlık ve aydınlık, sakin ve hareketli gibi birbirini tamamlayan iki karşıtlık. Simgede her yarıda diğer renkten bir nokta vardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yin_und_Yang
+
+4977 Pasif ev nedir?
+= Neredeyse ısıtma olmadan sıcak kalan evdir: kalın yalıtım, üç camlı sızdırmaz pencereler ve ısıyı geri kazanan havalandırma. Isıtma için metrekareye yılda en çok 15 kWh harcar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passivhaus
+
+4978 Viski nedir?
+~ viski neyden yapılır
+= Tahıldan yapılan, yıllarca ahşap fıçıda dinlenen damıtık bir içkidir, rengi buradan gelir. İskoçya ve İrlanda ünlüdür. Burbon ABD'den gelir ve en az yarısı mısırdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Whisky
+
+4979 Votka neyden yapılır?
+~ votka nedir
+= Çavdar veya buğday gibi tahıllardan, bazen patatesten yapılır. Damıtılıp süzüldüğü için tadı neredeyse nötrdür. AB'de en az yüzde 37,5 alkol içerir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wodka
+
+4980 Tekila nedir?
+~ tekila neyden yapılır
+= Mavi agavdan yapılan, adını Meksika'daki Tequila şehrinden alan bir içkidir. Bu adı yalnızca Meksika'nın belli bölgeleri kullanabilir. Şeffafı genç, koyusu fıçıda dinlenmiştir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tequila
+
+4981 Kombu çayı nedir?
+~ kombucha nedir
+= Şekerli çayın maya ve bakterilerle bir iki hafta mayalanmasıyla yapılan hafif ekşi bir içecektir. Biraz gaz ve çok az alkol içerir. En iyi soğuk içilir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kombucha
+
+4982 İncir ne zaman olgunlaşır?
+~ taze incir nasıl yenir
+= Yumuşadığında, sapı eğildiğinde ve kabuğunda ince çatlaklar olduğunda, genelde ağustostan ekime kadar. Kabuğuyla yenebilir. Tazesi buzdolabında yalnızca iki üç gün dayanır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Echte_Feige
+
+4983 Hurma sağlıklı mı?
+~ hurmada ne kadar şeker var
+= Lif ve potasyum verir, ama kurusunun yaklaşık üçte ikisi şekerdir. İki üç tane iyi bir porsiyondur, örneğin tatlı yerine ya da spordan önce.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dattel
+
+4984 Çarkıfelek meyvesi nasıl yenir?
+~ pasiflora meyvesi nasıl yenir
+= Ortadan kes, sulu içini çekirdekleriyle kaşıkla ye, kabuğu yenmez. Kabuğu buruşunca olgundur. Yoğurda ya da pastaya yakışır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passionsfrucht
+
+4985 Papaya nasıl yenir?
+~ papaya ne zaman olgunlaşır
+= Uzunlamasına kes, siyah çekirdeklerini çıkar ve kabuksuz etli kısmını ye. Sarardığında ve bastırınca hafif esnediğinde olgundur. Biraz misket limonu yakışır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Papaya
+
+4986 Liçi nasıl yenir?
+= Pürüzlü kabuğunu parmaklarınla kır, beyaz etini ye ve kahverengi çekirdeğini at, o yenmez. Tazesi pembe ile kırmızı arasıdır, Avrupa'da çoğunlukla kışın bulunur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Litschibaum
+
+4987 Pazı nasıl pişirilir?
+= Yıka, sapları ve yaprakları ayır. Doğranmış sapları yağda sarımsakla yaklaşık beş dakika çevir, sonra yaprakları iki üç dakika ekle. Tuz ve limonla tatlandır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mangold
+
+4988 Kuru buz nedir?
+~ kuru buz tehlikeli mi
+= Yaklaşık eksi 78 derecede donmuş karbondioksittir. Erimez, doğrudan gaza dönüşür, sis bundan oluşur. Yalnızca kalın eldivenle tut ve odayı havalandır, gazı boğabilir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trockeneis
+
+4989 Aspartam nedir?
+~ tatlandırıcı zararlı mı | stevia nedir
+= Şekerden yaklaşık 200 kat tatlı, neredeyse kalorisiz bir tatlandırıcıdır. Normal miktarlarda AB'de güvenli sayılır. Stevia da benzer tatlılıktadır, ama bir bitkinin yapraklarından gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Süßstoff
+
+4990 Ornitorenk nedir?
+= Avustralya'da yaşayan, yumurtlayan bir memelidir. Ördek gibi gagası, kunduz gibi kuyruğu ve perdeli ayakları vardır. Erkeklerin arka ayağında zehirli mahmuz bulunur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnabeltier
+
+4991 Akrepler tehlikeli mi?
+~ akrep sokarsa ne yapmalı
+= Çoğu değil: yaklaşık 2.500 türden yalnızca 25 kadarı öldürücüdür. Türkiye'de zehirli türler de var, bu yüzden sokulan yeri soğut ve 112'yi ara ya da hastaneye git.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Skorpione
+
+4992 Ağustos böcekleri neden öter?
+~ ağustos böceği neden ses çıkarır
+= Erkekler böyle dişileri çağırır. Karınlarındaki iki zarı çok hızlı titretirler, ses elektrik süpürgesi kadar yüksektir. Hava ısındıkça daha çok öterler. İnsana zararsızdırlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Singzikaden
+
+4993 Kırlangıçlar ne zaman gelir?
+~ kırlangıçlar kışı nerede geçirir
+= Türkiye'ye martta, nisanda gelirler, eylülde Afrika'ya giderler. Bir kırlangıç 10.000 kilometreye kadar uçar. Yuvalarını bozma, korunurlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwalben
+
+4994 Vaşak tehlikeli mi?
+~ vaşak nedir
+= Hayır, insandan kaçar ve çoğunlukla karaca ile tavşan avlar. Kulaklarındaki tüy püsküllerinden, favorilerinden ve kısa kuyruğundan tanınır. Büyük ormanlarda ve dağlarda yaşar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luchse
+
+4995 Kunduzlar neden baraj yapar?
+~ kunduz ne yer
+= Su yeterince derin kalsın ve yuvalarının girişi su altında olsun diye. Böylece düşmandan korunurlar. Yalnızca bitki yerler: kabuk, dal ve ot, balık yemezler.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Biber
+
+4996 Solucanlar neden yararlıdır?
+~ solucanlar yağmurda neden çıkar
+= Toprağı gevşetir, yaprakları iyi humusa çevirirler. Yağmurda çıkarlar, çünkü kurumadan hızla ilerleyebilirler. Ama ikiye bölünen solucandan iki solucan olmaz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regenwürmer
+
+4997 Aksolotl nedir?
+= Meksika'dan, bütün ömrünü suda geçiren ve larva gibi görünen bir semenderdir. Bacaklarını, hatta kalbinin bir bölümünü yeniden oluşturabilir. Doğada soyu neredeyse tükendi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Axolotl
+
+4998 Dodo kuşu nedir?
+~ dodo kuşunun soyu neden tükendi
+= Mauritius'ta yaşamış, uçamayan, güvercinlerle akraba büyük bir kuştur. 1690 dolaylarında soyu tükendi: denizciler avladı, sıçanlar, domuzlar ve maymunlar yumurtalarını yedi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dodo
+
+4999 T-Rex ne kadar büyüktü?
+~ tiranozor ne yerdi
+= Yaklaşık 12-13 metre uzunluğunda ve sekiz dokuz tondu. Et yerdi ve 68-66 milyon yıl önce Kuzey Amerika'da yaşadı. Dişleri köküyle birlikte 30 santimetreyi bulurdu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tyrannosaurus
+
+5000 Tek boynuzlu at var mı?
+~ unicorn nedir
+= Hayır, alnında boynuzu olan at yalnızca efsane ve masallarda yaşar. Eskiden deniz gergedanının uzun dişi tek boynuz diye satılırdı. İskoçya'nın ulusal hayvanıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Einhorn
+
+5001 Yeti gerçek mi?
+~ yeti nedir
+= Kanıtı yok. Himalaya efsanelerinde büyük, kıllı bir kar adamdır. Ona ait denen kıl ve kemiklerin neredeyse hepsi testlerde ayıdan çıktı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yeti
+
+5002 Loch Ness canavarı gerçek mi?
+~ nessie kim
+= Kanıtı yok. 1934'teki ünlü fotoğraf sahteydi, 2018'de göldeki DNA testi büyük bir sürüngen bulamadı, ama bolca yılan balığı buldu. Loch Ness İskoçya'dadır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Loch_Ness
+
+5003 Atlantis gerçekten var mıydı?
+~ atlantis nedir
+= Büyük olasılıkla hayır. Yunan filozof Platon, bir günde denize batan zengin bir adadan söz etti. Bazıları milattan önce 1600 dolaylarındaki Santorini yanardağ patlamasını düşünür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atlantis
+
+5004 Paskalya Adası nerede?
+~ paskalya adasındaki heykelleri kim yaptı
+= Büyük Okyanus'ta, Şili'ye bağlıdır ve kıyısından yaklaşık 3.500 kilometre uzaktadır. Neredeyse 900 taş heykeliyle (moai) ünlüdür, bunları 1250-1500 arasında Rapa Nui halkı yaptı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Osterinsel
+
+5005 Uluru nedir?
+~ ayers rock nedir
+= Avustralya'nın ortasında, 348 metre yüksekliğinde dev bir kırmızı kumtaşı kayasıdır. Eski adı Ayers Rock'tır. Anangu halkı için kutsaldır, bu yüzden Ekim 2019'dan beri tırmanmak yasaktır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uluru
+
+5006 Muson nedir?
+~ hindistanda yağmur mevsimi ne zaman
+= Güney Asya'da mevsimlere göre yön değiştiren rüzgârdır. Hazirandan eylüle kadar Hindistan'a denizden bol yağmur getirir, kışın karadan kuru eser.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monsun
+
+5007 Fön rüzgârı nedir?
+= Dağlardan aşağı esen sıcak ve kuru rüzgârdır. Hava bir yamaçta yağmurunu bırakır, öbür yamaçtan inerken çok ısınır. Alplerin kuzeyinde bilinir, Türkiye'de Karadeniz kıyısında da görülür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Föhn
+
+5008 Serap nedir?
+~ yazın yol neden ıslak görünür
+= Havadaki bir ışık oyunudur. Sıcak ve serin hava katmanları ışığı büker, örneğin gökyüzünü yolda su birikintisi gibi görürsün. Çölde su sanılır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fata_Morgana
+
+5009 Kıtalar neden hareket eder?
+~ levha tektoniği nedir
+= Yer kabuğu, sıcak ve koyu kayaların üstünde kayan levhalardan oluşur, hızı tırnağın uzaması kadardır. Bunu 1912'de Alfred Wegener önerdi. Kenarlarda deprem ve yanardağ olur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Plattentektonik
+
+5010 Genel anestezide ne olur?
+~ narkoz tehlikeli mi
+= İlaçlar bilinci ve ağrıyı kapatır. Anestezi uzmanı sürekli solunumu, kalbi ve tansiyonu izler. Ciddi sorunlar bugün çok nadirdir. Söylendiği gibi aç karnına git.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anästhesie
+
+5011 Defibrilatör nasıl kullanılır?
+~ defibrilatör ne yapar
+= Aç ve söylediğini yap, seninle konuşur. İki pedi çıplak göğse yapıştır, şok sırasında kişiye dokunma, sonra kalp masajına devam et. Önce 112'yi ara.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Automatisierter_externer_Defibrillator
+
+5012 Kalp pili ne yapar?
+~ kalp pili kaç yıl gider
+= Kalp çok yavaş attığında ona küçük elektrik uyarıları verir. Genelde köprücük kemiğinin altındadır ve kibrit kutusu kadardır. Pili yaklaşık on yıl gider.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herzschrittmacher
+
+5013 Homeopati işe yarar mı?
+~ homeopati nedir
+= Araştırmalar plasebodan öte bir etki göstermiyor. İlaçlar o kadar seyreltilir ki çoğu zaman maddeden hiçbir şey kalmaz. Ciddi şikâyetlerde doktora git.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Homöopathie
+
+5014 Akupunktur gerçekten işe yarar mı?
+~ akupunktur nedir
+= İnce iğneler ciltte belirli noktalara batırılır, neredeyse hissedilmez. Bel ve diz ağrısını, migreni biraz hafifletebilir, ama birçok başka şey için kanıt yok.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akupunktur
+
+5015 Kortizon nedir?
+~ kortizon zararlı mı
+= İltihabı ve alerjik tepkileri azaltan bir ilaçtır. Kısa kullanımda genelde iyi gelir, aylarca yüksek doz kemiğe, cilde ve kan şekerine zarar verebilir. Kendi başına asla aniden bırakma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cortison
+
+5016 Uyurgezer uyandırılır mı?
+~ insanlar neden uyurgezer olur
+= Evet, tehlikeli değildir, ama kişi çoğu zaman şaşkın olur. Onu sakince yatağına götürmek daha iyidir. Pencereleri ve kapıyı kilitle. Çocuklarda sık görülür ve genelde kendiliğinden geçer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlafwandeln
+
+5017 Dejavu nedir?
+~ neden dejavu yaşarız
+= Yeni bir şeyi daha önce aynen yaşamış gibi hissetmektir. Büyük olasılıkla beyin bir an yanlışlıkla “tanıdık” sinyali verir. Zararsızdır, yorgunlukta ve gençlerde daha sık olur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Déjà-vu
+
+5018 Mutasyon nedir?
+= Genlerdeki bir değişikliktir, örneğin hücre bölünürken olan bir kopyalama hatası. Çoğu fark edilmez, bazıları hastalık yapar, birkaçı yarar sağlar. Mutasyon olmasa evrim olmazdı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mutation
+
+5019 Ses neden kısılır?
+~ ses telleri nedir
+= Ses telleri şişer ve iyi titreşmez, çoğunlukla soğuk algınlığı veya çok konuşma yüzünden. Sesini dinlendir, fısıldama ve bol su iç. Üç haftayı geçerse doktora git.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stimmlippe
+
+5020 Karbon fiber nedir?
+~ karbon fiber neden pahalı
+= Reçine içindeki çok ince karbon lifleridir. Alüminyumdan hafif, aynı ağırlıkta çelikten çok daha sağlamdır. Bisiklet, yarış arabası ve uçaklarda kullanılır. Üretimi zor olduğu için pahalıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstofffaser
+
+5021 Polyester nedir?
+~ polyesterde daha çok terlenir mi
+= Petrolden yapılan sentetik bir liftir. Az kırışır, çabuk kurur ve dayanıklıdır. Ama teri iyi emmez ve çabuk kokar. Yıkarken küçük plastik lifler bırakır, bu yüzden makineyi doldur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Polyester
+
+5022 Kibrit nasıl yanar?
+= Kutuya sürtünce ısınır, kutunun kenarındaki kırmızı fosfor kibritin başını tutuşturur. Güvenlik kibritleri bu yüzden yalnızca kutuda yanar. Onu yukarı doğru eğik tut.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Streichholz
+
+5023 Barometre neyi gösterir?
+~ barometre nasıl okunur
+= Hava basıncını hektopaskal olarak gösterir, deniz kıyısında normali yaklaşık 1.013'tür. Yükselirse hava genelde düzelir. Hızla düşerse çoğu zaman yağmur ve rüzgâr gelir. Sayıdan çok değişime bak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Barometer
+
+5024 Depremler nasıl ölçülür?
+~ sismograf nedir | richter ölçeği nedir
+= Yerin hareketlerini kaydeden sismografla. Bundan depremin büyüklüğü hesaplanır. Her bir basamak yaklaşık 32 kat daha fazla enerji demektir. Yaklaşık 5'ten sonra çoğu zaman hasar olur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seismograph
+
+5025 Drone nerede uçurulur?
+~ drone için ehliyet gerekir mi
+= AB'de en çok 120 metre yükseklikte, hep gözünün önünde, kalabalığın üstünde ve havaalanı yakınında asla. Türkiye'de 500 gramdan itibaren kayıt gerekir, uçmadan önce izinli bölgelere bak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Unbemanntes_Luftfahrzeug
+
+5026 Arabada turbo ne işe yarar?
+~ turboşarj nedir
+= Egzoz gazı küçük bir çarkı döndürür, bu çark motora daha çok hava basar. Küçük motor böylece daha güçlü olur. Zorlamadan önce ısınmasını bekle, hızlı sürüşten sonra biraz soğut.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Turbolader
+
+5027 Arabada katalizör ne işe yarar?
+~ katalizörler neden çalınır
+= Zehirli egzoz gazlarını azot, su ve CO2'ye çevirir. İçinde platin, paladyum ve rodyum gibi değerli metaller vardır, bu yüzden bazen çalınır. Katalizörsüz araç kullanmak yasaktır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrzeugkatalysator
+
+5028 Hız sabitleyici nasıl çalışır?
+~ cruise control ne zaman kullanılır
+= Bir hız ayarlarsın, araba gaza basmadan onu korur. Frene dokununca kapanır. Boş otoyolda iyidir; buzda, şiddetli yağmurda ya da yoğun trafikte kullanma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tempomat
+
+5029 Yusufçuk sokar mı?
+~ yusufçuk tehlikeli mi
+= Hayır, iğnesi yoktur ve zararsızdır. Sivrisinek ve sinek yer. Saatte 50 kilometreye kadar uçar, havada asılı kalabilir, hatta geri geri uçabilir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Libellen
+
+5030 Termitlere karşı ne yapılır?
+~ termit olduğunu nasıl anlarım
+= Boş ses veren ahşap, duvarlarda küçük toprak tüneller ve dökülmüş kanatlar işarettir. Uzman bir firma çağır, ev yöntemleri yetmez. Sıcak bölgelerde yaygındırlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Termiten
+
+5031 51. Bölge nedir?
+~ 51. bölgede uzaylı var mı
+= ABD Hava Kuvvetleri'nin Nevada'daki gizli deneme alanıdır. U-2 gibi casus uçaklar orada denendi, birçok UFO haberi buradan çıktı. Uzaylılara dair kanıt yoktur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Area_51
+
+5032 Nazca çizgileri nedir?
+~ nazca çizgileri nerede
+= Peru çölündeki dev çizimlerdir, örneğin maymun, sinek kuşu ve örümcek. Nazca kültürü onları yaklaşık 2.000 yıl önce yaptı. Tamamı yalnızca havadan görülür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nazca-Linien
+
+5033 İnsan susuz ne kadar yaşar?
+~ insan aç ne kadar yaşar
+= Yaklaşık üç gün, sıcakta çok daha az. Sağlıklı biri su içerse yemeksiz birkaç hafta dayanır. Susuzluk, koyu idrar ve baş dönmesinde hemen bir şey iç.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Durst
+
+5034 Dünyanın en büyük gemisi hangisi?
+~ en büyük yolcu gemisi hangisi
+= En büyük yolcu gemileri neredeyse aynı üç kardeştir: “Icon”, “Star” ve “Legend of the Seas”, her biri yaklaşık 365 metre (2026). En büyük konteyner gemileri yaklaşık 400 metredir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Icon_of_the_Seas
+
+5035 Dünyanın en pahalı tablosu hangisi?
+= Leonardo da Vinci'ye atfedilen “Salvator Mundi”. 2017'de New York'ta yaklaşık 450 milyon dolara satıldı (2026 itibarıyla). Tamamının Leonardo'ya ait olup olmadığı tartışmalıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Salvator_mundi
+
+5036 Dünyanın en eski şehri hangisi?
+= Çoğu zaman Batı Şeria'daki Eriha sayılır, orada yaklaşık 11.000 yıl önce insanlar yaşıyordu. Şam, Halep ve Byblos da çok eskidir. Avrupa'da Argos ve Filibe en eskilerdendir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jericho
+
+5037 Hologram nedir?
+~ hologram nasıl çalışır
+= Üç boyutlu görünen ve oynattığında değişen bir görüntüdür. Lazer ışığıyla kaydedilir. Banknot ve kimliklerde sahteciliğe karşı korur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hologramm
+
+5038 Sülük nasıl çıkarılır?
+~ sülük tehlikeli mi
+= Tırnağını vantuzun altına yassıca sok ve yana iterek ayır. Tuz ya da ateş kullanma, yoksa yaraya kusabilir. Uzun süre kanar ama genelde zararsızdır. Sonra dezenfekte et.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutegel
+
+5039 Çığ nasıl oluşur?
+~ çığa ne sebep olur
+= Kar katman katman birikir. Zayıf bir katman dayanamayınca üstündeki her şey kayar; sebep çoğu zaman taze kar, rüzgâr ya da bir kayakçıdır. Yola çıkmadan çığ raporunu oku, tehlike varsa pistlerde kal.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lawine
+
+5040 Enzim nedir?
+~ enzimler ne işe yarar
+= Vücuttaki olayları çok hızlandıran proteinlerdir. Örneğin ağızda, midede ve bağırsakta besinleri parçalarlar. Çamaşır deterjanlarında da enzim vardır, orada lekeleri çözerler.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Enzym
+
+5041 Kök hücre nedir?
+~ kök hücre ne işe yarar
+= Başka hücrelere dönüşebilen hücrelerdir. Örneğin kemik iliğinde sürekli yeni kan üretirler. Lösemide kök hücre bağışı hayat kurtarabilir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stammzelle
+
+5042 Savan nedir?
+~ savanda hangi hayvanlar yaşar
+= Tek tük ağaçları olan, yağmur ve kurak mevsimi bulunan sıcak bir otlaktır. Büyük savanlar Afrika'dadır; orada aslanlar, zürafalar, zebralar ve filler yaşar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Savanne
+
+5043 Tundra nedir?
+~ tundra nerede bulunur
+= Uzak kuzeyde, örneğin Sibirya, Kanada ve Alaska'da bulunan soğuk ve ağaçsız topraklardır. Derinde toprak bütün yıl donuktur. Yosunlar, likenler ve küçük çalılar yetişir, ren geyikleri bunlarla beslenir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tundra
+
+5044 Fibonacci dizisi nedir?
+~ fibonacci sayıları
+= Her sayının kendinden önceki iki sayının toplamı olduğu dizidir: 1, 1, 2, 3, 5, 8, 13, 21. Doğada da görülür, örneğin ayçiçeğinin sarmallarında.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fibonacci-Folge
+
+5045 Cebir nedir?
+~ cebir ne işe yarar
+= Matematiğin, bilinmeyen sayılar için harf kullanan dalıdır. x + 3 = 10 işleminde x'in değerini ararsın, burada 7'dir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Algebra
+
+5046 Senfoni nedir?
+~ beethoven kaç senfoni yazdı
+= Orkestra için yazılmış, genelde dört bölümlü büyük bir eserdir. Beethoven dokuz, Mozart kırktan fazla, Haydn yüzden fazla senfoni yazdı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sinfonie
+
+5047 Müzikal nedir?
+~ müzikal ile opera arasındaki fark
+= Şarkı, dans ve konuşma içeren bir tiyatro eseridir. Operadan farklı olarak müziği genelde daha moderndir ve daha çok konuşulur. Cats, Operadaki Hayalet ve Aslan Kral çok ünlüdür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Musical
+
+5048 Fado nedir?
+~ fado nereden gelir
+= Gitar eşliğinde söylenen, hasret dolu bir Portekiz müziğidir. 19. yüzyılda Lizbon'da doğdu. En ünlü şarkıcısı Amália Rodrigues'ti.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fado
+
+5049 Bateri (davul seti) hangi parçalardan oluşur?
+~ bateri çalmayı öğrenmek
+= Bas davul, trampet, genelde iki ya da üç tom, hi-hat ve zillerden oluşur. Bas davul ayakla çalınır. Apartman için kulaklıklı, sessiz elektronik bateriler vardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlagzeug
+
+5050 Gayda nasıl çalışır?
+~ tulum nedir
+= Bir torbaya hava üflersin ve kolunla borulardan geçirirsin, böylece ses hiç kesilmez. İskoç gaydası ünlüdür; Karadeniz'de buna benzeyen çalgının adı tulumdur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dudelsack
+
+5051 Kübizm nedir?
+~ kübizmi kim buldu
+= 1907 civarında başlayan bir sanat akımıdır. Pablo Picasso ve Georges Braque nesneleri küp ve düzlem gibi biçimlere böldü ve aynı anda birçok yönden gösterdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kubismus
+
+5052 Gotik kilise nasıl anlaşılır?
+~ gotik dönem ne zamandı
+= Sivri kemerlerinden, yüksek vitraylarından ve ince sütunlarından. Gotik üslup 1140 civarında Fransa'da başladı ve yaklaşık 1500'e kadar sürdü. Paris'teki Notre-Dame ve Köln Katedrali çok ünlüdür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gotik
+
+5053 Fresk nedir?
+~ fresk nasıl yapılır
+= Henüz nemli olan sıvanın üzerine yapılan duvar resmidir. Kururken boya duvara bağlanır ve yüzyıllarca kalır. En ünlüsü Michelangelo'nun Sistina Şapeli tavanıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fresko
+
+5054 Origami nedir?
+~ origami nereden gelir
+= Makas ve yapıştırıcı kullanmadan kâğıt katlayarak şekiller yapma sanatıdır, Japonya'da gelişmiştir. En bilinen hayvan turnadır; şansı ve uzun ömrü simgeler.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Origami
+
+5055 Baklava neyden yapılır?
+~ baklava nedir
+= Birçok ince yufka, dövülmüş ceviz ya da Antep fıstığı ve tereyağından; piştikten sonra üzerine şerbet dökülür. En ünlüsü Gaziantep'in fıstıklı baklavasıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Baklava
+
+5056 Makaron tatlısı nedir?
+~ fransız makaronu neyden yapılır
+= Yumurta akı, şeker ve öğütülmüş bademden yapılan, arası kremalı, renkli küçük kurabiyelerdir. Fransız tatlısıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Macaron
+
+5057 İstiridye nasıl yenir?
+~ istiridye çiğ yenir mi
+= Genelde biraz limonla, çiğ olarak kabuğundan yenir. Taze olmalı ve açılmadan önce sıkıca kapalı durmalıdır, yoksa at. Hamileler, küçük çocuklar ve hastalar çiğ yememelidir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auster
+
+5058 Resesyon nedir?
+~ ne zaman resesyon denir
+= Ekonominin büyümek yerine küçülmesidir. Çoğu zaman üst üste iki çeyrek küçülme olunca böyle denir. Şirketler daha az satar, az eleman alır ve işler kaybolabilir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rezession
+
+5059 Kakule nerede kullanılır?
+~ kakulenin tadı nasıldır
+= Baharatlı çayda, köride, pilavda, kurabiyelerde ve Arap kahvesinde. Tadı sıcak, tatlımsı ve biraz limonludur. Az koy, kuvvetlidir; tohumlarını taze öğüt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kardamom
+
+5060 Kimyon nerede kullanılır?
+~ kimyon ile karaman kimyonu farkı
+= Köftede, falafelde, mercimekte ve köride. Tadı sıcak ve topraksıdır. Karaman kimyonu başka bir baharattır, daha çok çavdar ekmeğine ve lahanaya konur; ikisi birbirinin yerini iyi tutmaz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreuzkümmel
+
+5061 Muskat zehirli midir?
+~ ne kadar muskat tehlikelidir
+= Baharat olarak zararsızdır, bir tutam yeter. Ama birkaç gramı, yani yaklaşık bir bütün ceviz, bulantı, çarpıntı ve sanrı yapabilir. Çocukların ulaşamayacağı yerde sakla.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Muskatnuss
+
+5062 Kılıç dişli kaplan ne zaman yaşadı?
+~ kılıç dişli kaplanın dişleri ne kadardı
+= Yaklaşık 10.000 yıl öncesine kadar, en çok Amerika'da. Köpek dişleri 28 santimetreye varırdı. Kaplan değildi, bugünkü kedigillerin yalnızca uzak bir akrabasıydı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säbelzahnkatze
+
+5063 Kırağı nasıl oluşur?
+~ kırağı ile çiy farkı
+= Açık ve soğuk gecelerde yüzeyler sıfırın altına iner ve havadaki nem doğrudan buza döner. Sıfırın üstünde kalırsa çiy oluşur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Raureif
+
+5064 Diyafram ne işe yarar?
+~ diyafram nerededir
+= Solunumun en önemli kasıdır; göğüs ile karın arasında bir kubbe gibi durur. Kasılınca akciğerlere hava dolar. Aniden seğirirse hıçkırık tutar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zwerchfell
+
+5065 Kulak zarı patlarsa ne yapmalı?
+~ kulak zarı yırtılması belirtileri
+= Aynı gün ya da ertesi gün kulak doktoruna git. Kısa bir sancı, akıntı ve az duyma tipiktir. Kulağa su ve damla kaçırma. Küçük yırtıklar çoğu zaman birkaç haftada kendiliğinden iyileşir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trommelfell
+
+5066 Asfalt neyden yapılır?
+~ asfalt ile beton farkı
+= Çakıl, kum ve her şeyi yapıştıran, petrolden gelen bitümden. Beton ise çimentoyla bağlanır; daha serttir ve genelde daha açık renklidir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Asphalt
+
+5067 Meteora nedir?
+~ meteora manastırları gezilir mi
+= Orta Yunanistan'da, Kalambaka yakınında yüksek kayaların tepesindeki manastırlardır; 1988'den beri dünya mirasıdır. Altısında hâlâ yaşayanlar var ve ziyarete açıktır. Omuzlarını ve dizlerini ört.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Metéora_(Klöster)
+
+5068 Korint Kanalı ne kadar uzun?
+~ korint kanalı ne zaman yapıldı
+= 6 kilometreden biraz uzundur, su hizasında yaklaşık 25 metre geniştir ve duvarları yaklaşık 80 metreye varır. 1893'te açıldı, Mora'yı anakaradan ayırır. Büyük gemiler sığmaz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kanal_von_Korinth
+
+5069 Bir araba kaç kilo?
+~ araba ağırlığı
+= Küçük bir araba yaklaşık 1.000-1.200 kilo, orta boy 1.500 civarı, büyük SUV'lar ve elektrikliler 2.000 kilodan fazladır. Kesin ağırlık ruhsatta yazar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Personenkraftwagen
+
+5070 Retsina nedir?
+~ retsina neden reçine tadındadır
+= Mayalanırken içine biraz çam reçinesi katılan bir Yunan beyaz şarabıdır. Eskiden küpler reçineyle kapatılırdı, tadı oradan gelir. İyice soğuk, mezelerle ve balıkla içilir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Retsina
+
+5071 Absent nedir?
+~ absent yasak mı
+= Pelin otu, anason ve rezeneden yapılan, genelde yeşil, alkolü yüzde 45 ile 70'in üstünde olan sert bir içkidir. Uzun süre yasaktı, bugün AB'de tuyon sınırıyla serbesttir. Bol suyla içilir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Absinth
+
+5072 Alpaka ile lama arasındaki fark nedir?
+~ alpaka lamadan küçük mü
+= Alpakalar daha küçüktür, yaklaşık 50-80 kilodur ve yumuşak yünü için beslenir. Lamalar aşağı yukarı iki katı ağırlıktadır, yük taşır ve uzun, kıvrık kulakları vardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alpaka
+
+5073 Alize rüzgârları nedir?
+~ alizeler nereden eser
+= Tropiklerde bütün yıl ekvatora doğru esen sürekli rüzgârlardır: kuzey yarımkürede kuzeydoğudan, güney yarımkürede güneydoğudan. Yelkenliler Amerika'ya bunlarla giderdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passat_(Windsystem)

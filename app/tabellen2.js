@@ -270,7 +270,7 @@
     try { if (root.livoKatalog && livoKatalog.said && livoKatalog.said(text)) return null; } catch (e) {} // steht wörtlich im Katalog: dessen Antwort ist ausführlicher
     return planet(s, C) || rulers(s, C) || wedding(s, C) || stone(s, C) || team(s, C) || phrase(s, C);
   };
-  root.livoTabellen2._ = { ELEM: ELEM, SYM: SYM, PLANET: PLANET, US: US, KANZLER: KANZLER, FRANCE: FRANCE, CHINA: CHINA, ZOD: ZOD, STONE: STONE, WED: WED, SAY: SAY, LN: LN, SHOW: SHOW, X: X, ORDER: ORDER };
+  root.livoTabellen2._ = { ELEM: ELEM, SYM: SYM, PLANET: PLANET, US: US, KANZLER: KANZLER, FRANCE: FRANCE, CHINA: CHINA, ZOD: ZOD, STONE: STONE, WED: WED, SAY: SAY, LN: LN, SHOW: SHOW, X: X, ORDER: ORDER, ALSO: ALSO, H: { norm: norm, rx: rx, has: has, fill: fill } };
   var dinge = root.livoDinge;
   if (dinge) root.livoDinge = function (text, at) { var r = null; try { r = root.livoTabellen2(text); } catch (e) { r = null; } return r || dinge(text, at); };
 })(typeof window !== "undefined" ? window : globalThis);

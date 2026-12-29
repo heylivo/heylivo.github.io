@@ -2255,7 +2255,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 O que é um compromisso entre duas partes?
-~ chegar a um acordo | o que é a democracia | o que é uma ditadura
+~ chegar a um acordo | o que é a democracia
 = As duas partes cedem um pouco para que a solução sirva a todos. Na democracia, onde o povo escolhe o seu governo, é o normal. Numa ditadura decide um só.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -3803,7 +3803,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 2789 A que velocidade corre uma chita?
-~ animal terrestre mais rápido | chita km por hora
+~ chita km por hora
 = Por pouco tempo, cerca de 93 quilómetros por hora, embora se leiam valores mais altos. Após umas centenas de metros está exausta.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Gepard
@@ -9483,3 +9483,860 @@
 = Macacos, jaguares, preguiças, papagaios, tucanos, rãs venenosas, cobras e inúmeros insetos.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tropischer_Regenwald
+
+4925 O que é uma fábula?
+= Uma história curta em que os animais falam e agem como pessoas. No fim há uma moral. São conhecidas as de Esopo, como «A Lebre e a Tartaruga».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fabel
+
+4926 O que é uma república?
+= Um Estado sem rei nem rainha. O chefe de Estado é eleito, em geral um presidente. Portugal, França e Grécia são repúblicas; Espanha e Dinamarca são monarquias.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Republik
+
+4927 O que é uma ditadura?
+= Uma pessoa ou um pequeno grupo tem todo o poder. Não há eleições livres, imprensa livre nem tribunais independentes. O contrário é a democracia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diktatur
+
+4928 O que é uma monarquia?
+= Um Estado com um rei, uma rainha ou outro soberano, e o cargo costuma ser herdado. Na Europa, hoje decidem quase sempre o parlamento e o governo; o rei tem um papel simbólico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monarchie
+
+4929 O que é um tornado?
+= Uma coluna estreita de ar que gira muito depressa, de uma nuvem de trovoada até ao chão. Dura muitas vezes só minutos. Um furacão é muito maior e forma-se sobre o mar quente.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tornado
+
+4930 Quem era Posídon?
+~ deus do mar
+= Na mitologia grega, o deus do mar, dos terramotos e dos cavalos, irmão de Zeus. O seu símbolo é o tridente. Os romanos chamavam-lhe Neptuno.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Poseidon
+
+4931 Quem era Aquiles?
+~ o que é o calcanhar de aquiles
+= O maior guerreiro grego em Troia. Segundo a lenda, só podia ser ferido no calcanhar, e foi aí que uma seta o atingiu. Por isso um ponto fraco é o «calcanhar de Aquiles».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Achilleus
+
+4932 Quem era Medusa?
+= Uma figura da mitologia grega com serpentes em vez de cabelo. Quem a olhasse ficava em pedra. Perseu venceu-a olhando só para o reflexo no seu escudo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Medusa
+
+4933 Quem era Ícaro?
+~ quem era dédalo
+= O filho do inventor Dédalo. Os dois fugiram de Creta com asas de penas e cera. Ícaro voou demasiado perto do sol, a cera derreteu e ele caiu ao mar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ikarus
+
+4934 O que é o Minotauro?
+~ quem era o minotauro
+= Uma criatura da mitologia grega, metade homem, metade touro. Vivia no labirinto de Creta. Teseu venceu-o e encontrou a saída com o fio de Ariadne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Minotauros
+
+4935 O que foi a guerra de Troia?
+= Segundo a lenda, os gregos cercaram a cidade de Troia durante dez anos. Venceram com um cavalo de madeira oco onde se escondiam guerreiros. É Homero que o conta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trojanischer_Krieg
+
+4936 O que é uma fração?
+= Uma parte de um todo, por exemplo 3/4. Em baixo está o denominador: em quantas partes se divide. Em cima está o numerador: quantas partes tira.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bruchrechnung
+
+4937 O que é uma percentagem?
+= Um por cento é uma centésima parte. 20 por cento de 50 euros são 10 euros: 50 a dividir por 100 vezes 20. Pergunte-me diretamente: «Quanto é 20 por cento de 50?»
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prozent
+
+4938 Quando foi fundada Roma?
+~ quem fundou roma
+= Segundo a lenda, em 753 antes de Cristo, por Rómulo. Diz-se que ele e o irmão Remo foram amamentados por uma loba. Mas já antes vivia ali gente.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gründung_Roms
+
+4939 Quando foi criada a União Europeia?
+~ desde quando existe a ue
+= Como União Europeia, a 1 de novembro de 1993, com o Tratado de Maastricht. A antecessora, a CEE, nasceu em Roma em 1957 com seis países. Hoje são 27.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Europäische_Union
+
+4940 O que é o tango?
+~ de onde vem o tango
+= Uma dança a par e uma música de Buenos Aires e Montevideu, nascidas no fim do século XIX. São típicos o abraço próximo, as pausas súbitas e o bandoneón.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tango_(Argentinien)
+
+4941 O que é o flamenco?
+= Música e dança da Andaluzia, no sul de Espanha, marcadas pelos ciganos. Tem canto, guitarra, palmas e sapateado. Desde 2010 é património da UNESCO.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flamenco
+
+4942 O que é o jazz?
+~ de onde vem o jazz
+= Uma música nascida por volta de 1900 em Nova Orleães, sobretudo com músicos negros. São típicos o swing e a improvisação. Famosos são Louis Armstrong e Miles Davis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jazz
+
+4943 O que é uma ópera?
+= Uma peça de teatro cantada, com orquestra. Um solo chama-se ária e o texto libreto. Nasceu por volta de 1600 em Itália. Para começar, serve bem «A Flauta Mágica».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oper
+
+4944 O que é um bouzouki?
+= Um instrumento grego de cordas dedilhadas, com braço longo e caixa em forma de pera, em geral com oito cordas em quatro pares. É o principal instrumento do rebético.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bouzouki
+
+4945 Onde fica o Kremlin?
+~ o que é o kremlin
+= Em Moscovo, junto à Praça Vermelha. É uma antiga fortaleza com muralhas, torres e igrejas, e a sede do presidente russo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreml
+
+4946 O que é Petra?
+~ onde fica petra
+= Uma cidade na Jordânia que os nabateus esculpiram na rocha vermelha há mais de 2000 anos. Chega-se ao famoso Tesouro por um desfiladeiro estreito, o Siq.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Petra_(Jordanien)
+
+4947 O que é Cnossos?
+~ onde fica cnossos
+= O maior palácio da cultura minoica, perto de Heraclião, em Creta, com cerca de 3500 a 4000 anos. Vá de manhã cedo e leve água e protetor solar, há pouca sombra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Knossos
+
+4948 Onde fica o canal do Suez?
+~ o que é o canal do suez
+= No Egito. Liga desde 1869 o Mediterrâneo ao mar Vermelho e tem pouco mais de 190 quilómetros. Assim os navios evitam a volta a África.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Suezkanal
+
+4949 O que levar na bolsa de higiene?
+~ o que levo no nécessaire
+= Escova e pasta de dentes, desodorizante, gel de banho, creme, pente, máquina de barbear e os seus medicamentos. Na bagagem de mão: líquidos em frascos até 100 mililitros num saco transparente.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kulturbeutel
+
+4950 Que animal salta mais alto?
+= O puma salta mais de cinco metros sem balanço e está entre os melhores. Em relação ao tamanho ganha a pulga: salta mais de cem vezes o seu comprimento.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Flöhe
+
+4951 Que animal corre mais depressa?
+~ animal terrestre mais rápido
+= A chita, a mais de 90 km/h, mas só durante uns segundos. No ar ganha o falcão-peregrino: a pique passa dos 320 km/h.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gepard
+
+4952 O que comiam as pessoas na Idade Média?
+~ comida na idade média
+= Sobretudo papas de cereais e pão, com couve, nabos, ervilhas e favas. Os pobres raramente comiam carne. Batatas, tomates e milho só vieram da América depois de 1492.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Esskultur_im_Mittelalter
+
+4953 O que é um curto-circuito?
+= A corrente segue o caminho direto, sem um aparelho pelo meio, e fica muito forte. O disjuntor dispara. Desligue o último aparelho e peça a um eletricista para ver os cabos danificados.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kurzschluss
+
+4954 Porque rebenta um balão?
+= O ar empurra de dentro para fora e a borracha está esticada. Um furinho rasga logo, o ar sai de uma vez e é esse o estouro que ouve.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luftballon
+
+4955 O que ajuda contra o medo das alturas?
+= Suba aos poucos, pare, deite o ar fora devagar e olhe para um ponto fixo ao longe. Se o medo o limita, a terapia comportamental ajuda muito.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Höhenangst
+
+4956 Porque assobia a chaleira?
+= O vapor passa com força por dois furinhos na tampa. O ar forma remoinhos e ouve-os como um som. Quanto mais quente a água, mais agudo o assobio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochendes_Wasser
+
+4957 Em que países se fala espanhol?
+~ onde se fala espanhol
+= Em Espanha, em quase toda a América Central e do Sul, por exemplo México, Colômbia, Argentina, Chile e Cuba, e em África na Guiné Equatorial. No Brasil fala-se português.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanische_Sprache
+
+4958 Em que países se fala português?
+~ onde se fala português
+= Em Portugal e no Brasil, em África em Angola, Moçambique, Guiné-Bissau, Cabo Verde e São Tomé e Príncipe, na Ásia em Timor-Leste e Macau. A maioria dos falantes vive no Brasil.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Portugiesische_Sprache
+
+4959 Em que países se fala alemão?
+~ onde se fala alemão
+= Na Alemanha, Áustria, Suíça, Listenstaine e Luxemburgo, e também no leste da Bélgica e no Tirol do Sul, em Itália. A Suíça tem mais três línguas nacionais.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Sprache
+
+4960 Como se faz queijo?
+= Aquece-se o leite, juntam-se fermentos e coalho, e ele coalha. Corta-se a coalhada, escorre-se o soro, molda-se e salga-se. Muitos queijos curam depois semanas ou anos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4961 Como se torra o café?
+= Os grãos verdes são mexidos a cerca de 200 graus durante 10 a 20 minutos, até ficarem castanhos e estalarem. A torra clara é frutada, a escura é forte e amarga.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeeröstung
+
+4962 Como se faz o nó do laço?
+~ como dar o nó no papillon
+= Deixe uma ponta mais comprida, cruze-as e passe-a por baixo. Dobre a ponta curta em laço, ponha a comprida por cima, dobre-a também e enfie-a na argola de trás. Depois ajuste.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fliege_(Kleidung)
+
+4963 Como se atam os atacadores?
+= Cruze as pontas, passe uma por baixo e aperte. Faça um laço com uma, dê a volta com a outra e puxe-a como segundo laço. As crianças aprendem por volta dos cinco ou seis anos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnürsenkel
+
+4964 O que é a tensão arterial?
+~ o que é a pressão arterial
+= A pressão nas artérias. O primeiro valor é quando o coração bombeia, o segundo quando relaxa. Normal é cerca de 12/8; a partir de 14/9 no médico fala-se de tensão alta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutdruck
+
+4965 O que é a vitamina D?
+~ para que serve a vitamina d
+= Mantém ossos e dentes fortes. A pele produz-na ao sol e há um pouco em peixe gordo e ovos. Tome doses altas só se uma análise mostrar que lhe falta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vitamin_D
+
+4966 O que é a lactose?
+= O açúcar do leite; está no leite, no iogurte e nas natas. A quem falta a enzima lactase causa gases e dor de barriga. Os queijos duros curados quase não têm.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lactose
+
+4967 Qual é a diferença entre iogurte e queijo quark?
+~ o que é o quark
+= O iogurte é leite engrossado com bactérias. O quark é um queijo fresco: escorre-se o soro, por isso é mais firme e tem muito mais proteína, cerca de 12 gramas por 100.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quark_(Lebensmittel)
+
+4968 Qual é a velocidade da luz?
+= Cerca de 300 000 quilómetros por segundo, exatamente 299 792 no vácuo. Nada é mais rápido. A luz do Sol demora pouco mais de oito minutos a chegar até nós.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lichtgeschwindigkeit
+
+4969 Como funciona uma pilha?
+~ como funciona uma bateria
+= Lá dentro, dois materiais diferentes reagem com uma pasta condutora. Os eletrões vão do polo negativo para o positivo, e isso é a corrente. Nas recarregáveis, a carga inverte o processo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Batterie_(Elektrotechnik)
+
+4970 O que é a meditação?
+= Um exercício de calma e atenção. Sente-se confortavelmente, observe só a respiração e, se a mente fugir, volte com calma. Cinco minutos por dia chegam para começar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Meditation
+
+4971 O que é um haiku?
+= Um poema japonês muito curto de três versos, em geral de 5, 7 e 5 sílabas. Capta um momento da natureza. O poeta mais famoso é Matsuo Bashō.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haiku
+
+4972 O que foi a Revolução Industrial?
+= Desde cerca de 1760, máquinas a vapor e fábricas substituíram em Inglaterra o trabalho manual, e depois seguiu-se a Europa. As cidades cresceram depressa, mas muitos operários viviam muito pobres.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Industrielle_Revolution
+
+4973 Quem eram os Astecas?
+= Um povo do atual México, com um império de cerca de 1428 a 1521. A capital, Tenochtitlan, ficava num lago, onde hoje está a Cidade do México. Hernán Cortés conquistou-a em 1521.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Azteken
+
+4974 Quem eram os faraós?
+~ o que é um faraó
+= Os reis do antigo Egito, durante cerca de 3000 anos. Eram vistos como deuses na terra e mandavam construir pirâmides e templos. Conhecidos são Quéops, Tutancámon, Ramsés II e Cleópatra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pharao
+
+4975 O que é a Páscoa judaica?
+~ o que é o pessach
+= A festa judaica que recorda a saída do Egito, em março ou abril. Dura sete ou oito dias. Na ceia do Séder come-se pão sem fermento, a matzá.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pessach
+
+4976 O que é o yin e yang?
+= Uma ideia da China: dois opostos que se completam, como escuro e claro, calmo e ativo. No símbolo, cada metade tem um ponto da outra cor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yin_und_Yang
+
+4977 O que é uma casa passiva?
+= Uma casa que fica quente quase sem aquecimento: isolamento espesso, janelas herméticas de vidro triplo e ventilação que recupera o calor. Gasta no máximo 15 kWh por metro quadrado ao ano.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passivhaus
+
+4978 O que é o uísque?
+~ de que é feito o uísque
+= Uma bebida destilada de cereais que envelhece anos em barris de madeira, daí a cor. São famosos os da Escócia e da Irlanda. O bourbon vem dos EUA e tem pelo menos metade de milho.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Whisky
+
+4979 De que é feita a vodka?
+~ o que é a vodka
+= De cereais como centeio ou trigo, por vezes de batata. É destilada e filtrada, por isso tem um sabor quase neutro. Na UE tem pelo menos 37,5 por cento de álcool.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wodka
+
+4980 O que é a tequila?
+~ de que é feita a tequila
+= Uma bebida destilada de agave-azul, com o nome da cidade de Tequila, no México. Só certas regiões do México podem usar o nome. A clara é jovem, a escura envelheceu em madeira.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tequila
+
+4981 O que é a kombucha?
+= Uma bebida um pouco ácida de chá açucarado que leveduras e bactérias fermentam durante uma a duas semanas. Tem algum gás e vestígios de álcool. Sabe melhor bem fresca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kombucha
+
+4982 Quando estão maduros os figos?
+~ como se comem figos frescos
+= Quando estão moles, o pé se inclina e a pele abre pequenas fendas, em geral de agosto a outubro. Podem comer-se com a pele. Frescos, duram só dois ou três dias no frigorífico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Echte_Feige
+
+4983 As tâmaras fazem bem?
+~ quanto açúcar têm as tâmaras
+= Têm fibra e potássio, mas secas são cerca de dois terços de açúcar. Duas ou três são uma boa porção, por exemplo em vez de doces ou antes do desporto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dattel
+
+4984 Como se come o maracujá?
+~ quando está maduro o maracujá
+= Corte-o ao meio e coma com uma colher o interior sumarento com as sementes; a casca não se come. Está maduro quando a pele enruga. Fica bem com iogurte ou em bolos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passionsfrucht
+
+4985 Como se come a papaia?
+~ quando está madura a papaia
+= Corte-a ao comprido, retire as sementes pretas e coma a polpa sem casca. Está madura quando fica amarela e cede um pouco ao toque. Fica bem com umas gotas de lima.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Papaya
+
+4986 Como se comem líchias?
+= Parta a casca rugosa com os dedos, coma a polpa branca e deite fora o caroço castanho, que não se come. Frescas são de rosa a vermelhas, na Europa sobretudo no inverno.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Litschibaum
+
+4987 Como se cozinham as acelgas?
+= Lave-as e separe talos e folhas. Salteie os talos em pedaços em azeite com alho cerca de cinco minutos e junte as folhas dois a três minutos. Tempere com sal e limão.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mangold
+
+4988 O que é o gelo seco?
+~ o gelo seco é perigoso
+= Dióxido de carbono congelado a cerca de 78 graus negativos. Não derrete, passa logo a gás e faz o nevoeiro. Toque-lhe só com luvas grossas e areje, o gás pode asfixiar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trockeneis
+
+4989 O que é o aspartame?
+~ os adoçantes fazem mal | o que é a estévia
+= Um adoçante cerca de 200 vezes mais doce do que o açúcar e quase sem calorias. Em quantidades normais é considerado seguro na UE. A estévia adoça de forma parecida, mas vem das folhas de uma planta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Süßstoff
+
+4990 O que é um ornitorrinco?
+= Um mamífero da Austrália que põe ovos. Tem bico como um pato, cauda como um castor e patas com membranas. Os machos têm um esporão venenoso nas patas traseiras.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnabeltier
+
+4991 Os escorpiões são perigosos?
+~ o que fazer com uma picada de escorpião
+= A maioria não: de cerca de 2500 espécies, só umas 25 são mortais, e na Europa a picada em geral só dói. Arrefeça o local e ligue 112 se houver falta de ar ou for uma criança.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Skorpione
+
+4992 Porque cantam as cigarras?
+~ porque fazem as cigarras tanto barulho
+= Os machos atraem assim as fêmeas. Fazem vibrar muito depressa duas membranas do abdómen, tão alto como um aspirador. Quanto mais calor, mais cantam. São inofensivas para as pessoas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Singzikaden
+
+4993 Quando voltam as andorinhas?
+~ onde passam o inverno as andorinhas
+= Em Portugal logo a partir de fevereiro ou março; no fim do verão partem para África. Uma andorinha voa até 10 000 quilómetros. Os ninhos são protegidos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwalben
+
+4994 O lince é perigoso?
+~ o que é um lince
+= Não, evita as pessoas. Reconhece-se pelos pincéis nas orelhas, pelas patilhas e pela cauda curta. O lince-ibérico vive em Portugal e Espanha, come sobretudo coelhos e já há mais de 2000.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Luchse
+
+4995 Porque constroem os castores barragens?
+~ o que come um castor
+= Para a água ficar funda e a entrada da toca ficar debaixo de água. Assim estão a salvo. Só comem plantas: casca, ramos e ervas, nada de peixe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Biber
+
+4996 Porque são úteis as minhocas?
+~ porque saem as minhocas quando chove
+= Soltam a terra e transformam folhas em bom húmus. Com chuva saem porque podem mover-se depressa sem secar. Mas uma minhoca cortada não dá duas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regenwürmer
+
+4997 O que é um axolote?
+= Uma salamandra do México que fica toda a vida na água e mantém o aspeto de larva. Consegue regenerar patas e até partes do coração. Na natureza está quase extinta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Axolotl
+
+4998 O que era o dodó?
+~ porque se extinguiu o dodó
+= Uma grande ave da Maurícia que não voava, parente dos pombos. Por volta de 1690 estava extinta: os marinheiros caçavam-na e ratos, porcos e macacos comiam-lhe os ovos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dodo
+
+4999 Que tamanho tinha o Tyrannosaurus rex?
+~ o que comia o t rex
+= Cerca de 12 a 13 metros de comprimento e oito a nove toneladas. Comia carne e viveu na América do Norte há 68 a 66 milhões de anos. Os dentes, com a raiz, chegavam aos 30 centímetros.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tyrannosaurus
+
+5000 Os unicórnios existem?
+~ o que é um unicórnio
+= Não, o cavalo com um chifre na testa só vive em lendas e contos. Antigamente vendia-se o longo dente do narval como chifre de unicórnio. É o animal nacional da Escócia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Einhorn
+
+5001 O iéti existe?
+~ o que é o iéti
+= Não há nenhuma prova. Nas lendas dos Himalaias é um grande homem das neves peludo. Pelos e ossos que lhe atribuíam eram, nos testes, quase todos de ursos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yeti
+
+5002 O monstro do lago Ness existe?
+~ quem é a nessie
+= Não há provas. A famosa foto de 1934 era falsa, e um teste de ADN ao lago em 2018 não encontrou nenhum grande réptil, mas muitas enguias. O lago Ness fica na Escócia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Loch_Ness
+
+5003 A Atlântida existiu mesmo?
+~ o que é a atlântida
+= Provavelmente não. O filósofo grego Platão falou de uma ilha rica que se afundou no mar num só dia. Alguns pensam na erupção do vulcão de Santorini por volta de 1600 antes de Cristo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atlantis
+
+5004 Onde fica a Ilha da Páscoa?
+~ quem fez as estátuas da ilha da páscoa
+= No Pacífico; pertence ao Chile e fica a cerca de 3500 quilómetros da costa. São famosas as quase 900 estátuas de pedra, os moais, feitas pelo povo rapanui entre cerca de 1250 e 1500.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Osterinsel
+
+5005 O que é o Uluru?
+~ o que é ayers rock
+= Uma enorme rocha vermelha de arenito no centro da Austrália, com 348 metros de altura. Antes chamava-se Ayers Rock. É sagrada para os anangu, por isso é proibido subi-la desde outubro de 2019.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uluru
+
+5006 O que é a monção?
+~ quando é a época das chuvas na índia
+= Um vento do sul da Ásia que muda de direção com as estações. De junho a setembro traz do mar muita chuva à Índia; no inverno sopra seco de terra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monsun
+
+5007 O que é o vento foehn?
+= Um vento quente e seco que desce das montanhas. O ar deixa a chuva de um lado e aquece muito ao descer do outro. É conhecido a norte dos Alpes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Föhn
+
+5008 O que é uma miragem?
+~ porque parece molhada a estrada no verão
+= Um efeito da luz no ar. As camadas quentes e frescas desviam a luz e vê, por exemplo, o céu na estrada como uma poça. No deserto parece água.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fata_Morgana
+
+5009 Porque se movem os continentes?
+~ o que é a deriva dos continentes
+= A crosta terrestre é feita de placas que deslizam sobre rocha quente, mais ou menos à velocidade a que crescem as unhas. Alfred Wegener propôs isso em 1912. Nos bordos há sismos e vulcões.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Plattentektonik
+
+5010 O que acontece com a anestesia geral?
+~ a anestesia geral é perigosa
+= Os medicamentos desligam a consciência e a dor. O anestesista vigia sempre a respiração, o coração e a tensão. Hoje os problemas graves são muito raros. Vá em jejum, como lhe disseram.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anästhesie
+
+5011 Como se usa um desfibrilhador?
+~ o que faz um desfibrilhador
+= Ligue-o e faça o que ele diz: ele fala. Cole os dois elétrodos no peito nu, não toque na pessoa durante o choque e continue depois as compressões. Antes, ligue 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Automatisierter_externer_Defibrillator
+
+5012 O que faz um pacemaker?
+~ quanto tempo dura um pacemaker
+= Dá ao coração pequenos impulsos elétricos quando bate demasiado devagar. Fica em geral sob a clavícula e é do tamanho de uma caixa de fósforos. A bateria dura cerca de dez anos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herzschrittmacher
+
+5013 A homeopatia funciona?
+~ o que é a homeopatia
+= Os estudos não mostram efeito superior ao de um placebo. Os remédios são tão diluídos que muitas vezes nada resta da substância. Com queixas sérias, vá ao médico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Homöopathie
+
+5014 A acupuntura funciona mesmo?
+~ o que é a acupuntura
+= Colocam-se agulhas finas em certos pontos da pele; quase não se sente. Pode aliviar um pouco dores de costas, joelho e enxaqueca, mas para muito mais faltam provas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akupunktur
+
+5015 O que é a cortisona?
+~ a cortisona faz mal
+= Um medicamento que trava inflamações e reações alérgicas. Por pouco tempo tolera-se bem; doses altas durante meses podem prejudicar ossos, pele e açúcar no sangue. Nunca a deixe de repente por si.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cortison
+
+5016 Pode-se acordar um sonâmbulo?
+~ porque há pessoas sonâmbulas
+= Sim, não é perigoso, mas a pessoa fica muitas vezes confusa. É melhor levá-la com calma de volta à cama. Feche janelas e a porta da rua. Nas crianças é frequente e costuma passar sozinho.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlafwandeln
+
+5017 O que é um déjà vu?
+~ porque temos déjà vu
+= A sensação de já ter vivido algo exatamente igual, embora seja novo. É provável que o cérebro sinalize «conhecido» por engano durante um instante. É inofensivo e mais comum em jovens e com cansaço.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Déjà-vu
+
+5018 O que é uma mutação?
+= Uma alteração nos genes, por exemplo um erro de cópia quando uma célula se divide. A maioria não se nota, algumas causam doenças e poucas são uma vantagem. Sem mutações não haveria evolução.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mutation
+
+5019 Porque se fica rouco?
+~ o que são as cordas vocais
+= As cordas vocais estão inchadas e não vibram bem, quase sempre por constipação ou por falar muito. Descanse a voz, não sussurre e beba bastante. Ao fim de três semanas, vá ao médico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stimmlippe
+
+5020 O que é a fibra de carbono?
+~ porque é tão cara a fibra de carbono
+= Fibras de carbono muito finas dentro de uma resina. É mais leve do que o alumínio e, com o mesmo peso, muito mais resistente do que o aço. Usa-se em bicicletas, carros de corrida e aviões. O fabrico é caro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstofffaser
+
+5021 O que é o poliéster?
+~ transpira-se mais com poliéster
+= Uma fibra sintética feita de petróleo. Quase não amarrota, seca depressa e dura muito. Mas absorve mal o suor e cheira mais cedo. Ao lavar solta fibras de plástico, por isso encha a máquina.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Polyester
+
+5022 Como funciona um fósforo?
+~ porque acende um fósforo
+= Ao raspar na caixa aquece, e o fósforo vermelho da lixa acende a cabeça. Por isso os fósforos de segurança só acendem na caixa. Segure-o inclinado para cima.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Streichholz
+
+5023 O que indica um barómetro?
+~ como se lê um barómetro
+= A pressão do ar em hectopascais; o normal ao nível do mar é cerca de 1013. Se sobe, o tempo costuma melhorar. Se desce depressa, vêm muitas vezes chuva e vento. Repare na mudança, não só no número.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Barometer
+
+5024 Como se medem os sismos?
+~ o que é um sismógrafo | o que é a escala de richter
+= Com um sismógrafo, que regista os movimentos do solo. Daí calcula-se a magnitude. Cada grau a mais significa cerca de 32 vezes mais energia. A partir de cerca de 5 há muitas vezes estragos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seismograph
+
+5025 Onde posso voar um drone?
+~ preciso de licença para um drone | a que altura pode voar um drone
+= Na UE, no máximo a 120 metros, sempre à vista e nunca sobre multidões ou perto de aeroportos. A partir de 250 gramas precisa do certificado online e, com câmara, tem de se registar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Unbemanntes_Luftfahrzeug
+
+5026 O que faz o turbo num carro?
+~ o que é um turbocompressor
+= Os gases de escape movem uma pequena roda que mete mais ar no motor, e assim um motor pequeno tem mais força. Deixe-o aquecer antes de puxar por ele e arrefecer um pouco depois de andar depressa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Turbolader
+
+5027 Para que serve o catalisador do carro?
+~ porque roubam os catalisadores
+= Transforma os gases tóxicos em azoto, água e CO2. Tem metais preciosos, platina, paládio e ródio, por isso às vezes é roubado. Circular sem ele é proibido.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrzeugkatalysator
+
+5028 Como funciona o cruise control?
+~ quando usar o controlo de velocidade
+= Define uma velocidade e o carro mantém-na sem acelerador. Se tocar no travão, desliga-se. Bom em autoestrada livre, não com gelo, chuva forte ou muito trânsito.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tempomat
+
+5029 As libélulas picam?
+~ as libélulas são perigosas
+= Não, não têm ferrão e são inofensivas. Comem mosquitos e moscas. Voam até 50 km/h, conseguem ficar paradas no ar e até voar para trás.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Libellen
+
+5030 O que ajuda contra as térmitas?
+~ como reconhecer térmitas
+= Os sinais são madeira que soa a oco, pequenos túneis de terra nas paredes e asas caídas. Chame uma empresa especializada, os remédios caseiros não chegam. Em Portugal existem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Termiten
+
+5031 O que é a Área 51?
+~ há extraterrestres na área 51
+= Um campo de testes secreto da Força Aérea dos EUA no Nevada. Ali se testaram aviões espiões como o U-2, daí muitos relatos de óvnis. Não há provas de extraterrestres.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Area_51
+
+5032 O que são as linhas de Nazca?
+~ onde ficam as linhas de nazca
+= Desenhos enormes no deserto do Peru, por exemplo um macaco, um colibri e uma aranha. A cultura nazca fê-los há cerca de 2000 anos. Inteiros só se veem do ar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nazca-Linien
+
+5033 Quanto tempo se vive sem água?
+~ quanto tempo se vive sem comer
+= Cerca de três dias, muito menos com calor. Sem comer, uma pessoa saudável aguenta várias semanas, se beber. Com sede, urina escura e tonturas, beba logo alguma coisa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Durst
+
+5034 Qual é o maior navio do mundo?
+~ qual é o maior navio de cruzeiro
+= Os maiores navios de cruzeiro são três gémeos quase iguais: «Icon», «Star» e «Legend of the Seas», com cerca de 365 metros cada (dados de 2026). Os maiores porta-contentores têm cerca de 400 metros.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Icon_of_the_Seas
+
+5035 Qual é o quadro mais caro do mundo?
+= O «Salvator Mundi», atribuído a Leonardo da Vinci. Foi leiloado em Nova Iorque em 2017 por cerca de 450 milhões de dólares (dados de 2026). Discute-se se é todo de Leonardo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Salvator_mundi
+
+5036 Qual é a cidade mais antiga do mundo?
+= Costuma citar-se Jericó, na Cisjordânia, onde já vivia gente há cerca de 11 000 anos. Damasco, Alepo e Biblos também são antiquíssimas. Na Europa destacam-se Argos e Plovdiv.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jericho
+
+5037 O que é um holograma?
+~ como funciona um holograma
+= Uma imagem que parece ter relevo e muda quando a move. Grava-se com luz laser. Em notas e documentos, os hologramas protegem contra falsificações.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hologramm
+
+5038 Como se tira uma sanguessuga?
+~ as sanguessugas são perigosas
+= Passe a unha por baixo da ventosa e solte-a de lado. Nada de sal nem fogo, senão pode vomitar na ferida. Sangra durante algum tempo, mas em geral é inofensivo. Depois desinfete.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutegel
+
+5039 Como se forma uma avalanche?
+~ o que provoca uma avalanche
+= A neve fica em camadas. Quando uma camada fraca cede, tudo o que está por cima desliza, muitas vezes por neve nova, vento ou um esquiador. Leia o boletim de avalanches antes de sair e fique nas pistas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lawine
+
+5040 O que são enzimas?
+~ para que servem as enzimas
+= Proteínas que aceleram muito os processos do corpo. Na boca, no estômago e no intestino, por exemplo, decompõem os alimentos. Também há enzimas nos detergentes, onde dissolvem nódoas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Enzym
+
+5041 O que são células estaminais?
+~ para que servem as células estaminais
+= Células que podem dar origem a outros tipos de células. Na medula óssea, por exemplo, produzem sempre sangue novo. Na leucemia, uma dádiva de células estaminais pode salvar uma vida.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stammzelle
+
+5042 O que é uma savana?
+~ que animais vivem na savana
+= Uma planície quente com erva e árvores isoladas, uma estação das chuvas e outra seca. As grandes savanas ficam em África, onde vivem leões, girafas, zebras e elefantes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Savanne
+
+5043 O que é a tundra?
+~ onde há tundra
+= Terra fria e sem árvores no extremo norte, por exemplo na Sibéria, no Canadá e no Alasca. Em profundidade, o solo fica gelado todo o ano. Crescem musgos, líquenes e pequenos arbustos, de que vivem as renas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tundra
+
+5044 O que é a sequência de Fibonacci?
+~ números de fibonacci
+= Uma série em que cada número é a soma dos dois anteriores: 1, 1, 2, 3, 5, 8, 13, 21. Também aparece na natureza, por exemplo nas espirais do girassol.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fibonacci-Folge
+
+5045 O que é a álgebra?
+~ para que serve a álgebra
+= A parte da matemática que usa letras para números desconhecidos. Em x + 3 = 10 procura-se o valor de x, aqui 7.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Algebra
+
+5046 O que é uma sinfonia?
+~ quantas sinfonias escreveu beethoven
+= Uma grande obra para orquestra, normalmente em quatro andamentos. Beethoven escreveu nove sinfonias, Mozart mais de quarenta e Haydn mais de cem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sinfonie
+
+5047 O que é um musical?
+~ diferença entre musical e ópera
+= Uma peça de teatro com canções, dança e texto falado. Ao contrário da ópera, a música costuma ser mais moderna e fala-se mais. São famosos Cats, O Fantasma da Ópera e O Rei Leão.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Musical
+
+5048 O que é o fado?
+~ de onde vem o fado
+= Um canto português cheio de saudade, acompanhado por guitarras. Nasceu em Lisboa no século XIX. A fadista mais famosa foi Amália Rodrigues.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fado
+
+5049 De que partes é feita uma bateria musical?
+~ aprender a tocar bateria
+= De bombo, tarola, normalmente dois ou três timbalões, prato de choque e pratos. O bombo toca-se com o pé. Para apartamentos há baterias eletrónicas silenciosas com auscultadores.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlagzeug
+
+5050 Como funciona uma gaita de foles?
+~ de onde vem a gaita de foles
+= Sopra-se ar para um saco e, com o braço, empurra-se pelos tubos, por isso o som nunca para. A da Escócia é famosa, mas também há gaitas em Trás-os-Montes, na Galiza e na Grécia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dudelsack
+
+5051 O que é o cubismo?
+~ quem criou o cubismo
+= Um movimento artístico a partir de cerca de 1907. Pablo Picasso e Georges Braque decompunham as coisas em formas, como cubos e planos, e mostravam-nas de vários lados ao mesmo tempo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kubismus
+
+5052 Como se reconhece uma igreja gótica?
+~ quando foi o gótico
+= Pelos arcos em ogiva, pelos vitrais altos e pelos pilares finos. O gótico começou por volta de 1140 em França e durou até cerca de 1500. São famosos a Notre-Dame de Paris e o Mosteiro da Batalha.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gotik
+
+5053 O que é um fresco na pintura?
+~ como se pinta um fresco
+= Uma pintura mural feita sobre reboco ainda húmido. Ao secar, a cor une-se à parede e dura séculos. O mais famoso é o teto da Capela Sistina, de Miguel Ângelo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fresko
+
+5054 O que é o origami?
+~ de onde vem o origami
+= A arte japonesa de dobrar papel para fazer figuras, sem tesoura nem cola. O animal mais conhecido é o grou, símbolo de sorte e de vida longa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Origami
+
+5055 De que é feito o baklava?
+~ o que é o baklava
+= De muitas folhas finas de massa, frutos secos picados e manteiga, regado com calda depois do forno. Na Turquia leva muitas vezes pistácios; na Grécia, nozes com canela e mel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Baklava
+
+5056 O que são macarons?
+~ de que são feitos os macarons
+= Bolinhos duplos e coloridos de clara de ovo, açúcar e amêndoa moída, recheados com creme. Vêm de França.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Macaron
+
+5057 Como se comem ostras?
+~ podem comer-se ostras cruas
+= Quase sempre cruas, com um pouco de limão, diretamente da concha. Têm de ser frescas e estar bem fechadas antes de abrir; se não, deite-as fora. Grávidas, crianças pequenas e doentes não devem comê-las cruas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auster
+
+5058 O que é uma recessão?
+~ quando há recessão
+= A economia encolhe em vez de crescer. Fala-se muitas vezes em recessão quando cai dois trimestres seguidos. As empresas vendem menos, contratam pouco e podem perder-se empregos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rezession
+
+5059 Para que se usa o cardamomo?
+~ a que sabe o cardamomo
+= Para chá chai, caril, arroz, bolachas e café árabe. Tem um sabor quente, adocicado e um pouco a limão. Use pouco, é forte, e moa as sementes na hora.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kardamom
+
+5060 Qual é a diferença entre cominhos e alcaravia?
+~ para que se usam os cominhos
+= São duas especiarias diferentes. Os cominhos são quentes e terrosos, para falafel, chili, caril e bifanas. A alcaravia sabe a pão de centeio e couve. Não se substituem bem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreuzkümmel
+
+5061 A noz-moscada é tóxica?
+~ quanta noz-moscada é perigosa
+= Como tempero é segura, basta uma pitada. Mas poucos gramas, cerca de uma noz inteira, podem causar náuseas, palpitações e alucinações. Guarde-a longe das crianças.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Muskatnuss
+
+5062 Quando viveu o tigre-dentes-de-sabre?
+~ que tamanho tinham os dentes do tigre-dentes-de-sabre
+= Até há cerca de 10 000 anos, sobretudo na América. Os caninos chegavam aos 28 centímetros. Não era um tigre, apenas um parente afastado dos felinos de hoje.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säbelzahnkatze
+
+5063 Como se forma a geada?
+~ diferença entre geada e orvalho
+= Em noites frias e limpas, o chão desce abaixo de zero e a humidade do ar passa logo a gelo. Se ficar acima de zero, forma-se orvalho.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Raureif
+
+5064 O que faz o diafragma?
+~ onde fica o diafragma
+= É o músculo mais importante da respiração, uma cúpula entre o peito e a barriga. Quando se contrai, o ar entra nos pulmões. Se dá esticões, surgem os soluços.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zwerchfell
+
+5065 O que fazer com um tímpano perfurado?
+~ tímpano furado sintomas
+= Vá ao médico no próprio dia ou no seguinte. É típico sentir uma pontada curta, sair líquido e ouvir pior. Não meta água nem gotas no ouvido. As roturas pequenas costumam sarar sozinhas em semanas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trommelfell
+
+5066 De que é feito o asfalto?
+~ diferença entre asfalto e betão
+= De brita, areia e betume, uma substância pegajosa do petróleo que une tudo. O betão é ligado com cimento. É mais duro e normalmente mais claro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Asphalt
+
+5067 O que é Meteora?
+~ podem visitar-se os mosteiros de meteora
+= Mosteiros no topo de rochedos altos perto de Kalambaka, no centro da Grécia, Património Mundial desde 1988. Seis ainda são habitados e podem ser visitados. Cubra ombros e joelhos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Metéora_(Klöster)
+
+5068 Qual é o comprimento do Canal de Corinto?
+~ quando foi construído o canal de corinto
+= Pouco mais de 6 quilómetros, com cerca de 25 metros de largura na água e paredes até cerca de 80 metros. Abriu em 1893 e separa o Peloponeso do continente. Os navios grandes não cabem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kanal_von_Korinth
+
+5069 Quanto pesa um carro?
+~ peso de um carro
+= Um carro pequeno cerca de 1000 a 1200 quilos, um médio à volta de 1500 e os SUV grandes ou elétricos mais de 2000. O valor exato está no documento único automóvel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Personenkraftwagen
+
+5070 O que é a retsina?
+~ porque é que a retsina sabe a resina
+= Um vinho branco grego a que se junta um pouco de resina de pinheiro durante a fermentação. Antigamente vedavam-se as ânforas com resina, daí o sabor. Beba bem fresca com entradas e peixe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Retsina
+
+5071 O que é o absinto?
+~ o absinto é proibido
+= Uma bebida forte de losna, anis e funcho, normalmente verde, com 45 a mais de 70 graus. Esteve muito tempo proibido; hoje é legal na UE com um limite de tujona. Beba-o com muita água.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Absinth
+
+5072 Qual é a diferença entre uma alpaca e um lama?
+~ as alpacas são mais pequenas do que os lamas
+= As alpacas são mais pequenas, cerca de 50 a 80 quilos, e criam-se pela lã macia. Os lamas pesam mais ou menos o dobro, levam carga e têm orelhas longas e curvas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alpaka
+
+5073 O que são os ventos alísios?
+~ de onde sopram os alísios
+= Ventos constantes dos trópicos que sopram todo o ano para o equador: de nordeste no hemisfério norte, de sudeste no sul. Os veleiros usavam-nos para chegar à América.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Passat_(Windsystem)

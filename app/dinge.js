@@ -333,7 +333,7 @@ Chamäleon|in|wa,rw|af|3-8`;
     return null;
   }
   // für dinge7.js (die anderen sieben Sprachen)
-  root.livoZoo = { list: ANIMALS.split("\n").map(function (r) { var c = r.split("|"); return { de: c[0].split("/")[0], legs: c[3], eggs: c[4], fly: c[5], swim: c[6], cls: c[7] }; }), facts: {} };
+  root.livoZoo = { namen: ANIMALS.split("\n"), list: ANIMALS.split("\n").map(function (r) { var c = r.split("|"); return { de: c[0].split("/")[0], legs: c[3], eggs: c[4], fly: c[5], swim: c[6], cls: c[7] }; }), facts: {} };
   ZOO.split("\n").forEach(function (r) { var c = r.split("|"); root.livoZoo.facts[c[0]] = c.slice(1); });
   root.livoDinge = function (text, at) {
     var l = typeof LANG !== "undefined" ? LANG : "de", X = Q[l], s = norm(text), m, a, i, v, k;
