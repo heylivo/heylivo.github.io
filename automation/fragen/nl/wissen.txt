@@ -491,7 +491,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Chinesische_Mauer
 
 1385 Waar staat het Colosseum?
-~ Colosseum | hoe oud is het Colosseum | wie bouwde het Colosseum
+~ Colosseum | hoe oud is het Colosseum | wie bouwde het Colosseum | wie heeft het Colosseum gebouwd
 = In Rome. De bouw begon bijna 2.000 jaar geleden onder keizer Vespasianus en in het jaar 80 ging het open.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kolosseum
@@ -2519,7 +2519,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Letzte_Kaltzeit
 
 2307 Wie was Galileo Galilei?
-~ Galileo Galilei | wie ontdekte de manen van Jupiter | telescoop van Galilei
+~ Galileo Galilei | wie ontdekte de manen van Jupiter | telescoop van Galilei | wie heeft de manen van Jupiter ontdekt
 = Een Italiaanse geleerde, 1564 tot 1642. Met zijn telescoop vond hij de grote manen van Jupiter, en hij stelde dat de aarde om de zon draait.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Galileo_Galilei
@@ -2531,7 +2531,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Nikolaus_Kopernikus
 
 2309 Wie was Isaac Newton?
-~ Isaac Newton | wie ontdekte de zwaartekracht | wetten van beweging
+~ Isaac Newton | wie ontdekte de zwaartekracht | wetten van beweging | wie heeft de zwaartekracht ontdekt
 = Een Engelse natuurkundige, 1643 tot 1727. Hij verklaarde de zwaartekracht en de bewegingswetten.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Isaac_Newton
@@ -2543,7 +2543,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Sigmund_Freud
 
 2311 Wie was Karl Marx?
-~ Karl Marx | wie schreef Het Kapitaal | Communistisch Manifest
+~ Karl Marx | wie schreef Het Kapitaal | Communistisch Manifest | wie heeft Het Kapitaal geschreven
 = Een Duitse denker uit Trier, 1818 tot 1883. Hij schreef ‘Het Kapitaal’ en met Friedrich Engels het ‘Communistisch Manifest’.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Karl_Marx
@@ -2579,7 +2579,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elisabeth_von_Österreich-Ungarn
 
 2317 Wie was Lodewijk XIV?
-~ Lodewijk XIV | de Zonnekoning | wie bouwde Versailles
+~ Lodewijk XIV | de Zonnekoning | wie bouwde Versailles | wie heeft Versailles gebouwd
 = De Franse ‘Zonnekoning’, 1638 tot 1715. Hij regeerde 72 jaar en liet het paleis van Versailles uitbreiden.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ludwig_XIV.
@@ -2645,7 +2645,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Trojanisches_Pferd
 
 2328 Wie was Homerus?
-~ Homerus | wie schreef de Odyssee | wie schreef de Ilias
+~ Homerus | wie schreef de Odyssee | wie schreef de Ilias | wie heeft de Odyssee geschreven | wie heeft de Ilias geschreven
 = De oudste bekende dichter van Europa. De ‘Ilias’ en de ‘Odyssee’ worden aan hem toegeschreven, maar of hij echt heeft bestaan, is onzeker.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Homer
@@ -2741,37 +2741,37 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Nobelpreis
 
 2344 Wie was Friedrich Schiller?
-~ Friedrich Schiller | wie schreef Wilhelm Tell | tekst van Ode an die Freude
+~ Friedrich Schiller | wie schreef Wilhelm Tell | tekst van Ode an die Freude | wie heeft Wilhelm Tell geschreven
 = Een Duitse dichter, 1759 tot 1805, vriend van Goethe. Van hem zijn ‘Die Räuber’, ‘Wilhelm Tell’ en de tekst van ‘Ode an die Freude’.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Friedrich_Schiller
 
 2345 Wie was Franz Kafka?
-~ Franz Kafka | wie schreef De gedaanteverwisseling | schrijver uit Praag
+~ Franz Kafka | wie schreef De gedaanteverwisseling | schrijver uit Praag | wie heeft De gedaanteverwisseling geschreven
 = Een Duitstalige schrijver uit Praag, 1883 tot 1924. Beroemd zijn ‘De gedaanteverwisseling’ en ‘Het proces’.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Franz_Kafka
 
 2346 Wie was Bertolt Brecht?
-~ Bertolt Brecht | wie schreef De Driestuiversopera | Moeder Courage
+~ Bertolt Brecht | wie schreef De Driestuiversopera | Moeder Courage | wie heeft De Driestuiversopera geschreven
 = Een Duitse dichter uit Augsburg, 1898 tot 1956. Hij schreef ‘De Driestuiversopera’ en ‘Moeder Courage en haar kinderen’.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Bertolt_Brecht
 
 2348 Wie schreef Momo en Het oneindige verhaal?
-~ Michael Ende | schrijver van Het oneindige verhaal | schrijver van Momo
+~ Michael Ende | schrijver van Het oneindige verhaal | schrijver van Momo | wie heeft Momo en Het oneindige verhaal geschreven
 = Michael Ende uit Duitsland. Ook ‘Jim Knoop en Lucas de machinist’ is van hem.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Michael_Ende
 
 2349 Wie schreef De kleine prins?
-~ De kleine prins | Saint-Exupéry | schrijver van De kleine prins
+~ De kleine prins | Saint-Exupéry | schrijver van De kleine prins | wie heeft De kleine prins geschreven
 = Antoine de Saint-Exupéry, een Franse piloot. Het boek verscheen in 1943.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Der_kleine_Prinz
 
 2350 Wie schreef In de Ban van de Ring?
-~ In de Ban van de Ring | Tolkien | schrijver van De Hobbit
+~ In de Ban van de Ring | Tolkien | schrijver van De Hobbit | wie heeft In de Ban van de Ring geschreven
 = J. R. R. Tolkien uit Engeland. Het boek verscheen in 1954 en 1955, ‘De Hobbit’ al in 1937.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/J._R._R._Tolkien
@@ -2789,19 +2789,19 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Agatha_Christie
 
 2353 Wie schreef Oorlog en vrede?
-~ Oorlog en vrede | Tolstoj | schrijver van Anna Karenina
+~ Oorlog en vrede | Tolstoj | schrijver van Anna Karenina | wie heeft Oorlog en vrede geschreven
 = De Rus Leo Tolstoj, ook van ‘Anna Karenina’. ‘Misdaad en straf’ is van Fjodor Dostojevski.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Lew_Nikolajewitsch_Tolstoi
 
 2354 Wie schreef De reis om de wereld in 80 dagen?
-~ De reis om de wereld in 80 dagen | Jules Verne | Twintigduizend mijlen onder zee
+~ De reis om de wereld in 80 dagen | Jules Verne | Twintigduizend mijlen onder zee | wie heeft De reis om de wereld in 80 dagen geschreven
 = De Fransman Jules Verne, 1828 tot 1905. Ook ‘Twintigduizend mijlen onder zee’ is van hem.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Jules_Verne
 
 2355 Wie schreef Oliver Twist?
-~ Oliver Twist | Charles Dickens | schrijver van A Christmas Carol
+~ Oliver Twist | Charles Dickens | schrijver van A Christmas Carol | wie heeft Oliver Twist geschreven
 = De Engelsman Charles Dickens, 1812 tot 1870. Ook ‘A Christmas Carol’ met de vrek Scrooge is van hem.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Charles_Dickens
@@ -2819,55 +2819,55 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Claude_Monet
 
 2358 Wie was Rembrandt?
-~ Rembrandt | wie schilderde De Nachtwacht | schilder uit Leiden
+~ Rembrandt | wie schilderde De Nachtwacht | schilder uit Leiden | wie heeft De Nachtwacht geschilderd
 = Een Nederlandse schilder uit Leiden, 1606 tot 1669. Zijn beroemdste werk, ‘De Nachtwacht’, hangt in het Rijksmuseum in Amsterdam.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Rembrandt_van_Rijn
 
 2359 Wie was Salvador Dalí?
-~ Salvador Dalí | wie schilderde de smeltende klokken | Spaanse schilder met snor
+~ Salvador Dalí | wie schilderde de smeltende klokken | Spaanse schilder met snor | wie heeft de smeltende klokken geschilderd
 = Een Spaanse schilder, 1904 tot 1989, bekend om smeltende klokken en zijn gekrulde snor.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Salvador_Dalí
 
 2360 Wie was Albrecht Dürer?
-~ Albrecht Dürer | wie schilderde de haas | Biddende handen
+~ Albrecht Dürer | wie schilderde de haas | Biddende handen | wie heeft de haas geschilderd
 = Een schilder uit Neurenberg, 1471 tot 1528. Beroemd zijn de ‘Jonge haas’ en de ‘Biddende handen’.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Albrecht_Dürer
 
 2361 Wie schilderde De wandelaar boven de nevelen?
-~ De wandelaar boven de nevelen | Caspar David Friedrich | schilder van de romantiek
+~ De wandelaar boven de nevelen | Caspar David Friedrich | schilder van de romantiek | wie heeft De wandelaar boven de nevelen geschilderd
 = Caspar David Friedrich, de bekendste Duitse schilder van de romantiek, 1774 tot 1840.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Caspar_David_Friedrich
 
 2362 Wie schilderde De Schreeuw?
-~ De Schreeuw | Edvard Munch | Noorse schilder
+~ De Schreeuw | Edvard Munch | Noorse schilder | wie heeft De Schreeuw geschilderd
 = De Noor Edvard Munch. De eerste versie is van 1893, de werken zijn te zien in Oslo.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Der_Schrei
 
 2363 Wie componeerde De vier jaargetijden?
-~ De vier jaargetijden | Vivaldi | componist uit Venetië
+~ De vier jaargetijden | Vivaldi | componist uit Venetië | wie heeft De vier jaargetijden gecomponeerd
 = Antonio Vivaldi uit Venetië, uitgegeven in 1725.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Die_vier_Jahreszeiten
 
 2364 Wie componeerde Het Zwanenmeer en De Notenkraker?
-~ Het Zwanenmeer | De Notenkraker | Tsjaikovski
+~ Het Zwanenmeer | De Notenkraker | Tsjaikovski | wie heeft Het Zwanenmeer en De Notenkraker gecomponeerd
 = Pjotr Iljitsj Tsjaikovski, een Russische componist, 1840 tot 1893.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Pjotr_Iljitsch_Tschaikowski
 
 2365 Wie componeerde de Messiah met het Halleluja?
-~ Messiah | Halleluja van Händel | Händel
+~ Messiah | Halleluja van Händel | Händel | wie heeft de Messiah met het Halleluja gecomponeerd
 = Georg Friedrich Händel, in 1685 in Halle geboren. Hij woonde lang in Londen en stierf daar in 1759.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Georg_Friedrich_Händel
 
 2366 Wie componeerde An der schönen blauen Donau?
-~ An der schönen blauen Donau | Johann Strauss | walskoning
+~ An der schönen blauen Donau | Johann Strauss | walskoning | wie heeft An der schönen blauen Donau gecomponeerd
 = Johann Strauss junior, de ‘walskoning’ uit Wenen, voor het eerst gespeeld in 1867. De Radetzkymars is van zijn vader.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/An_der_schönen_blauen_Donau
@@ -2903,13 +2903,13 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Michael_Jackson
 
 2372 Wie was Freddie Mercury?
-~ Freddie Mercury | zanger van Queen | wanneer stierf Freddie Mercury
+~ Freddie Mercury | zanger van Queen
 = De zanger van de Britse band Queen, geboren in 1946 op Zanzibar. Hij stierf op 24 november 1991.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Freddie_Mercury
 
 2373 Wie zitten er in ABBA?
-~ ABBA | liedje Waterloo | band uit Zweden
+~ ABBA | band uit Zweden
 = Agnetha, Björn, Benny en Anni-Frid uit Zweden. In 1974 wonnen ze met ‘Waterloo’ het Eurovisiesongfestival.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/ABBA
@@ -2963,49 +2963,49 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Helen_Keller
 
 2382 Wie vond braille uit?
-~ braille | Louis Braille | schrift voor blinden
+~ braille | Louis Braille | schrift voor blinden | wie heeft braille uitgevonden
 = Louis Braille, een blinde Fransman, in 1825. Elke letter bestaat uit hoogstens zes voelbare puntjes.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Brailleschrift
 
 2383 Wie ontdekte röntgenstralen?
-~ röntgenstralen | Wilhelm Röntgen | eerste Nobelprijs voor Natuurkunde
+~ röntgenstralen | Wilhelm Röntgen | eerste Nobelprijs voor Natuurkunde | wie heeft röntgenstralen ontdekt
 = Wilhelm Conrad Röntgen, op 8 november 1895 in Würzburg. In 1901 kreeg hij er de eerste Nobelprijs voor Natuurkunde voor.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wilhelm_Conrad_Röntgen
 
 2384 Wie vond dynamiet uit?
-~ dynamiet | Alfred Nobel | uitvinder van springstof
+~ dynamiet | Alfred Nobel | uitvinder van springstof | wie heeft dynamiet uitgevonden
 = De Zweed Alfred Nobel, in 1867 kreeg hij er patent op.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Alfred_Nobel
 
 2385 Wie vond de fotografie uit?
-~ eerste foto | Daguerre | Niépce
+~ eerste foto | Daguerre | Niépce | wie heeft de fotografie uitgevonden
 = Joseph Nicéphore Niépce maakte rond 1826 de eerste bewaarde foto. Louis Daguerre maakte zijn methode in 1839 bekend.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Geschichte_und_Entwicklung_der_Fotografie
 
 2386 Wie vond morsecode uit?
-~ morsecode | SOS in morse | Samuel Morse
+~ morsecode | SOS in morse | Samuel Morse | wie heeft morsecode uitgevonden
 = Samuel Morse en Alfred Vail in de VS. SOS is drie keer kort, drie keer lang, drie keer kort.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Morsecode
 
 2387 Wie vond de bioscoop uit?
-~ uitvinders van de film | gebroeders Lumière | eerste geluidsfilm
+~ uitvinders van de film | gebroeders Lumière | eerste geluidsfilm | wie heeft de bioscoop uitgevonden
 = De gebroeders Lumière gaven op 28 december 1895 in Parijs de eerste betaalde filmavond. De eerste grote geluidsfilm kwam in 1927.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Brüder_Lumière
 
 2388 Wie vond de tandenborstel uit?
-~ eerste tandenborstel | geschiedenis van de tandenborstel | tandenborstel met nylon haren
+~ eerste tandenborstel | geschiedenis van de tandenborstel | tandenborstel met nylon haren | wie heeft de tandenborstel uitgevonden
 = Borstels met dierenhaar waren er rond 1500 al in China. Die met nylon haren kwam in 1938.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Zahnbürste
 
 2389 Wie vond het theezakje uit?
-~ uitvinding van het theezakje | eerste theezakjes | waar komt thee vandaan
+~ uitvinding van het theezakje | eerste theezakjes | waar komt thee vandaan | wie heeft het theezakje uitgevonden
 = De Amerikaan Thomas Sullivan stuurde in 1908 thee rond in zijden zakjes. Thee zelf komt uit China.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Teebeutel
@@ -3857,85 +3857,85 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Yoga
 
 3161 Wie schreef Winnetou?
-~ Winnetou | Karl May | schrijver van Winnetou
+~ Winnetou | Karl May | schrijver van Winnetou | wie heeft Winnetou geschreven
 = De Duitser Karl May. Hij was pas na het schrijven in Amerika, de avonturen heeft hij verzonnen.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Karl_May
 
 3162 Wie schreef Alice in Wonderland?
-~ Alice in Wonderland | schrijver van Alice in Wonderland | Lewis Carroll
+~ Alice in Wonderland | schrijver van Alice in Wonderland | Lewis Carroll | wie heeft Alice in Wonderland geschreven
 = De Engelsman Lewis Carroll, in 1865. Eigenlijk was hij wiskundige en heette hij Charles Dodgson.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Lewis_Carroll
 
 3163 Wie schreef Pinokkio?
-~ Pinokkio | schrijver van Pinokkio | Carlo Collodi
+~ Pinokkio | schrijver van Pinokkio | Carlo Collodi | wie heeft Pinokkio geschreven
 = De Italiaan Carlo Collodi, vanaf 1881 als vervolgverhaal. De neus van de houten pop groeit als hij liegt.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Pinocchio
 
 3164 Wie schreef Robinson Crusoe?
-~ Robinson Crusoe | schrijver van Robinson Crusoe | Daniel Defoe
+~ Robinson Crusoe | schrijver van Robinson Crusoe | Daniel Defoe | wie heeft Robinson Crusoe geschreven
 = De Engelsman Daniel Defoe, in 1719. Na een schipbreuk leeft Robinson 28 jaar op een eiland en ontmoet daar Vrijdag.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Robinson_Crusoe
 
 3165 Wie schreef Moby Dick?
-~ Moby Dick | kapitein Achab | Herman Melville
+~ Moby Dick | kapitein Achab | Herman Melville | wie heeft Moby Dick geschreven
 = De Amerikaan Herman Melville, in 1851. Kapitein Achab jaagt op de witte walvis die hem een been kostte.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Moby-Dick
 
 3166 Wie schreef Frankenstein?
-~ Frankenstein | Mary Shelley | naam van het monster van Frankenstein
+~ Frankenstein | Mary Shelley | naam van het monster van Frankenstein | wie heeft Frankenstein geschreven
 = Mary Shelley, in 1818. Frankenstein is de geleerde, niet het monster, dat heeft geen naam.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Frankenstein_(Roman)
 
 3167 Wie schreef Dracula?
-~ Dracula | Bram Stoker | heeft Dracula echt bestaan
+~ Dracula | Bram Stoker | heeft Dracula echt bestaan | wie heeft Dracula geschreven
 = De Ier Bram Stoker, in 1897. De naam komt van vorst Vlad III uit Walachije, die zijn vijanden liet spietsen.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Dracula_(Roman)
 
 3168 Wie schreef Don Quichot?
-~ Don Quichot | Miguel de Cervantes | vechten tegen windmolens
+~ Don Quichot | Miguel de Cervantes | vechten tegen windmolens | wie heeft Don Quichot geschreven
 = De Spanjaard Miguel de Cervantes, in 1605 en 1615. De ridder vecht tegen windmolens omdat hij ze voor reuzen houdt.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Don_Quijote
 
 3171 Wie schreef Heidi?
-~ Heidi boek | Johanna Spyri | schrijfster van Heidi
+~ Heidi boek | Johanna Spyri | schrijfster van Heidi | wie heeft Heidi geschreven
 = De Zwitserse Johanna Spyri, in 1880. Heidi woont bij haar opa op de alm en heeft in Frankfurt heimwee.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Johanna_Spyri
 
 3172 Wie schreef Maja de Bij?
-~ Maja de Bij | Waldemar Bonsels | schrijver van Maja de Bij
+~ Maja de Bij | Waldemar Bonsels | schrijver van Maja de Bij | wie heeft Maja de Bij geschreven
 = De Duitser Waldemar Bonsels, in 1912. Ze werd beroemd door de tekenfilmserie uit de jaren zeventig.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Biene_Maja
 
 3173 Wie schreef Het parfum?
-~ Het parfum roman | Patrick Süskind | Het parfum verhaal van een moordenaar
+~ Het parfum roman | Patrick Süskind | Het parfum verhaal van een moordenaar | wie heeft Het parfum geschreven
 = Patrick Süskind, in 1985. Grenouille ruikt zelf nergens naar, maar heeft de beste neus ter wereld en moordt daarvoor.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Das_Parfum
 
 3174 Wie schreef 1984?
-~ George Orwell | roman 1984 | wie schreef Animal Farm
+~ George Orwell | roman 1984 | wie schreef Animal Farm | wie heeft 1984 geschreven | wie heeft Animal Farm geschreven
 = De Brit George Orwell, verschenen in 1949. ‘Big Brother is watching you’ komt eruit. Van hem is ook ‘Animal Farm’.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/1984_(Roman)
 
 3175 Wie schreef De blikken trommel?
-~ De blikken trommel | Günter Grass | schrijver van De blikken trommel
+~ De blikken trommel | Günter Grass | schrijver van De blikken trommel | wie heeft De blikken trommel geschreven
 = Günter Grass, in 1959. Oskar besluit met drie jaar niet meer te groeien. In 1999 kreeg Grass de Nobelprijs.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Günter_Grass
 
 3176 Wie schreef De Buddenbrooks?
-~ De Buddenbrooks | Thomas Mann | schrijver van De Buddenbrooks
+~ De Buddenbrooks | Thomas Mann | schrijver van De Buddenbrooks | wie heeft De Buddenbrooks geschreven
 = Thomas Mann, in 1901. De roman vertelt over de neergang van een koopmansfamilie uit Lübeck en bracht hem in 1929 de Nobelprijs.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Buddenbrooks
@@ -3983,19 +3983,19 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gustav_Klimt
 
 3184 Wie schilderde Meisje met de parel?
-~ Meisje met de parel | Johannes Vermeer | schilderij met pareloorbel
+~ Meisje met de parel | Johannes Vermeer | schilderij met pareloorbel | wie heeft Meisje met de parel geschilderd
 = Johannes Vermeer uit Delft, rond 1665. Het hangt in het Mauritshuis in Den Haag.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Das_Mädchen_mit_dem_Perlenohrgehänge
 
 3185 Wie schilderde De geboorte van Venus?
-~ De geboorte van Venus | Botticelli | Venus in een schelp
+~ De geboorte van Venus | Botticelli | Venus in een schelp | wie heeft De geboorte van Venus geschilderd
 = Sandro Botticelli, rond 1485. Venus staat in een schelp. Het hangt in de Uffizi in Florence.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Die_Geburt_der_Venus_(Botticelli)
 
 3186 Wie bouwde de Sagrada Familia?
-~ Sagrada Familia | Antoni Gaudí | kerk in Barcelona
+~ Sagrada Familia | Antoni Gaudí | kerk in Barcelona | wie heeft de Sagrada Familia gebouwd
 = Antoni Gaudí nam de bouw in 1883 over. Sinds 1882 wordt aan de kerk in Barcelona gebouwd. Ook het Park Güell is van hem.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sagrada_Família
@@ -4163,19 +4163,19 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Florence_Nightingale
 
 3217 Wie was Robert Koch?
-~ Robert Koch | wie ontdekte tuberculose | tuberculosebacterie
+~ Robert Koch | wie ontdekte tuberculose | tuberculosebacterie | wie heeft tuberculose ontdekt
 = Een Duitse arts (1843 tot 1910). Hij ontdekte in 1882 de verwekker van tuberculose en kreeg in 1905 de Nobelprijs.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Robert_Koch
 
 3218 Wie was Louis Pasteur?
-~ Louis Pasteur | wie vond pasteuriseren uit | vaccin tegen hondsdolheid uitvinder
+~ Louis Pasteur | wie vond pasteuriseren uit | vaccin tegen hondsdolheid uitvinder | wie heeft pasteuriseren uitgevonden
 = Een Franse onderzoeker (1822 tot 1895). Hij ontdekte dat verhitten kiemen doodt, vandaar ‘gepasteuriseerd’, en maakte het vaccin tegen hondsdolheid.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Louis_Pasteur
 
 3219 Wie was Nikola Tesla?
-~ Nikola Tesla | wie vond wisselstroom uit | naam van het automerk Tesla
+~ Nikola Tesla | wie vond wisselstroom uit | naam van het automerk Tesla | wie heeft wisselstroom uitgevonden
 = Een uitvinder uit het huidige Kroatië (1856 tot 1943). Hij maakte wisselstroom groot. Het automerk Tesla is naar hem genoemd.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Nikola_Tesla
@@ -4967,7 +4967,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Heiliges_Römisches_Reich
 
 3668 Wie was Dante?
-~ Dante | wie schreef de Goddelijke Komedie | Dante Alighieri
+~ Dante | wie schreef de Goddelijke Komedie | Dante Alighieri | wie heeft de Goddelijke Komedie geschreven
 = Een Italiaanse dichter uit Florence, geboren in 1265. Hij schreef de 'Goddelijke Komedie', een reis door hel, vagevuur en paradijs.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Dante_Alighieri
@@ -6269,7 +6269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Paket
 
 4359 Wie componeerde Die Zauberflöte?
-~ wie schreef de toverfluit | wie componeerde de toverfluit
+~ wie schreef de toverfluit | wie componeerde de toverfluit | wie heeft Die Zauberflöte gecomponeerd | wie heeft de toverfluit geschreven | wie heeft de toverfluit gecomponeerd
 = Wolfgang Amadeus Mozart in 1791, een paar weken voor zijn dood. Het bekendst is het lied van de Koningin van de Nacht.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Die_Zauberflöte
@@ -6615,3 +6615,2128 @@
 = Sergio Mattarella, sinds 2015 (stand december 2026). De regering wordt geleid door de premier.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sergio_Mattarella
+
+4421 Wie heeft de radio uitgevonden?
+= Meerdere onderzoekers samen. Guglielmo Marconi stuurde in 1901 de eerste signalen over de Atlantische Oceaan, met belangrijke ideeën van Nikola Tesla en Heinrich Hertz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Hörfunks
+
+4422 Wie heeft de koelkast uitgevonden?
+= Meerdere uitvinders. Carl von Linde bouwde in de jaren 1870 de eerste goede koelmachine. In de keuken kwam de elektrische koelkast pas na 1910.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kühlschrank
+
+4423 Wie heeft de wasmachine uitgevonden?
+= De Duitser Jacob Christian Schäffer toonde al in 1767 een houten machine. Elektrische wasmachines bestaan sinds ongeveer 1905.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Waschmaschine
+
+4424 Wie heeft buskruit uitgevonden?
+= De Chinezen, meer dan 1000 jaar geleden. Ze gebruikten het eerst voor vuurwerk en vuurpijlen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwarzpulver
+
+4425 Wie heeft de bril uitgevonden?
+= De naam weet niemand. De eerste brillen ontstonden rond 1290 in Noord-Italië, voor mensen die van dichtbij slecht zagen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brille
+
+4426 Wie heeft het kompas uitgevonden?
+= De Chinezen kenden zo'n 2000 jaar geleden een magnetische lepel die naar het zuiden wees. Op schepen gebruikt men het kompas al zo'n 900 jaar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kompass
+
+4427 Wie heeft de microscoop uitgevonden?
+= Waarschijnlijk Nederlandse brillenmakers rond 1600. Later bouwde Antoni van Leeuwenhoek heel goede microscopen en zag als eerste bacteriën.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikroskop
+
+4428 Wie heeft de telescoop uitgevonden?
+~ wie heeft de verrekijker uitgevonden
+= De brillenmaker Hans Lipperhey uit Middelburg toonde hem in 1608. Een jaar later keek Galileo Galilei ermee naar de hemel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fernrohr
+
+4429 Wie heeft de bliksemafleider uitgevonden?
+= Benjamin Franklin uit de VS, rond 1750. Hij liet zien dat bliksem elektriciteit is. Een metalen staaf leidt die veilig de grond in.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blitzableiter
+
+4430 Wie heeft de piano uitgevonden?
+= De Italiaan Bartolomeo Cristofori, rond 1700 in Florence. Nieuw waren de kleine hamers die de snaren aanslaan, zacht of hard.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klavier
+
+4431 Wie heeft de chocoladereep uitgevonden?
+~ wie heeft chocolade uitgevonden
+= Het Britse bedrijf Fry maakte in 1847 de eerste reep. Daarvoor dronk men chocolade alleen. Cacao komt van de volken van Midden-Amerika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokoladentafel
+
+4432 Wie heeft wc-papier uitgevonden?
+~ wie heeft toiletpapier uitgevonden
+= In China gebruikte men er al meer dan 1400 jaar geleden papier voor. Joseph Gayetty verkocht het in 1857 in New York als eerste in pakjes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toilettenpapier
+
+4433 Wie heeft de dieselmotor uitgevonden?
+~ wie was rudolf diesel
+= De Duitse ingenieur Rudolf Diesel. In 1893 kreeg hij het patent en in 1897 liep de eerste motor goed in Augsburg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rudolf_Diesel
+
+4434 Wie heeft de pleister uitgevonden?
+= De Amerikaan Earle Dickson, in 1920. Zijn vrouw verwondde tijdens het koken vaak haar vingers.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pflaster_(Verband)
+
+4435 Wie heeft de magnetron uitgevonden?
+= De Amerikaan Percy Spencer, in 1945. Terwijl hij aan een radar werkte, smolt de chocoladereep in zijn zak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikrowellenherd
+
+4436 Wie heeft de balpen uitgevonden?
+= De Hongaar László Bíró, in 1938. Hij was journalist en ergerde zich aan inkt die vlekte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kugelschreiber
+
+4437 Wie heeft het potlood uitgevonden?
+~ waar is een potlood van gemaakt
+= Rond 1560 vond men in Engeland puur grafiet om mee te schrijven. De stift van nu, van grafiet en klei, bedacht de Fransman Nicolas Conté in 1795.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bleistift
+
+4438 Wie heeft de klok uitgevonden?
+~ wie heeft het horloge uitgevonden
+= Niemand alleen. Zonnewijzers waren er al in het oude Egypte, torenklokken met raderen sinds ongeveer 1300. Christiaan Huygens bouwde in 1656 de slingerklok.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uhr
+
+4439 Wie heeft schaken uitgevonden?
+~ waar komt schaken vandaan
+= De bedenker is onbekend. Het spel ontstond zo'n 1500 jaar geleden in India en kwam via Perzië naar Europa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Schachspiels
+
+4440 Wie heeft basketbal uitgevonden?
+= De leraar James Naismith, in 1891 in de VS. Hij zocht een spel voor binnen en hing twee perzikmanden op.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Basketball
+
+4441 Wie heeft voetbal uitgevonden?
+= In China speelde men al meer dan 2000 jaar geleden met bal en voet. De regels van nu ontstonden in 1863 in Engeland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Fußballs
+
+4442 Wie heeft friet uitgevonden?
+~ wie heeft patat uitgevonden
+= Daarover twisten België en Frankrijk. Rond 1800 werden ze al verkocht op de bruggen van Parijs, en in België zijn ze een nationaal gerecht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pommes_frites
+
+4443 Wie heeft de croissant uitgevonden?
+~ waar komt de croissant vandaan
+= Hij komt van het Weense kipferl. De Oostenrijker August Zang maakte het rond 1838 bekend in Parijs, en daar werd het bladerdeeg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Croissant
+
+4444 Wie heeft de robot uitgevonden?
+~ waar komt het woord robot vandaan
+= Het woord komt uit een toneelstuk van de Tsjech Karel Čapek uit 1920. De eerste industriële robot werkte vanaf 1961 bij General Motors.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Roboter
+
+4445 Wie heeft het vaccin uitgevonden?
+~ wie heeft vaccinatie uitgevonden
+= De Engelse arts Edward Jenner, in 1796. Hij beschermde een jongen tegen de gevaarlijke pokken met onschuldige koepokken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Impfung
+
+4446 Wie heeft de smartphone uitgevonden?
+~ wat was de eerste smartphone
+= Het eerste toestel was de "Simon" van IBM in 1994. Echt populair werden smartphones vanaf 2007 met de iPhone van Apple.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smartphone
+
+4447 Wie heeft de parachute uitgevonden?
+= Leonardo da Vinci tekende er rond 1485 al een. De eerste sprong uit een ballon maakte de Fransman André-Jacques Garnerin in 1797 in Parijs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fallschirm
+
+4448 Wie heeft het koffiezetapparaat uitgevonden?
+~ wie heeft het koffiefilter uitgevonden
+= Het papieren filter bedacht Melitta Bentz in 1908 in Dresden, eerst met vloeipapier uit een schoolschrift. De espressomachine komt uit Italië.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeefilter
+
+4449 Wie heeft de raket uitgevonden?
+= In China waren er zo'n 800 jaar geleden al kruitraketten. De eerste met vloeibare brandstof lanceerde Robert Goddard in 1926 in de VS.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rakete
+
+4450 Wie heeft de Waterlelies geschilderd?
+= Claude Monet uit Frankrijk (1840 tot 1926). Hij schilderde ze zo'n 250 keer in zijn tuin in Giverny.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seerosen_(Monet)
+
+4451 Wie heeft Schateiland geschreven?
+= De Schot Robert Louis Stevenson, in 1883. Van hem is ook "Dr. Jekyll en Mr. Hyde".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Schatzinsel
+
+4452 Wie heeft Het jungleboek geschreven?
+= De Brit Rudyard Kipling, in 1894. Hij werd in India geboren en kreeg in 1907 de Nobelprijs voor Literatuur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Dschungelbuch
+
+4453 Wie heeft Peter Pan geschreven?
+= De Schot James Matthew Barrie. In 1904 was het een toneelstuk in Londen, in 1911 kwam het boek.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Peter_Pan
+
+4454 Wie heeft Zorba de Griek geschreven?
+~ wie was nikos kazantzakis
+= Nikos Kazantzakis uit Kreta, in 1946. In de film uit 1964 speelt Anthony Quinn Zorba, met muziek van Mikis Theodorakis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alexis_Sorbas
+
+4455 Wie heeft Für Elise gecomponeerd?
+~ wie heeft für elise geschreven
+= Ludwig van Beethoven, in 1810. Wie Elise was, weet niemand zeker.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Für_Elise
+
+4456 Wie heeft Carmen gecomponeerd?
+~ wie heeft carmen geschreven
+= De opera is van de Fransman Georges Bizet, uit 1875. Het verhaal komt van Prosper Mérimée en speelt in Sevilla.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Carmen
+
+4457 Wie heeft de Marseillaise geschreven?
+~ wat is het franse volkslied
+= De officier Claude Joseph Rouget de Lisle, in 1792 in Straatsburg. Het is het volkslied van Frankrijk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marseillaise
+
+4458 Wie was Verdi?
+~ wie heeft aida gecomponeerd
+= Een Italiaanse componist, 1813 tot 1901. Van hem zijn de opera's "Aida", "La traviata", "Rigoletto" en "Nabucco".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Giuseppe_Verdi
+
+4459 Wie was Maria Callas?
+= Een Griekse operazangeres (1923 tot 1977), geboren in New York. Men noemde haar "La Divina", de goddelijke.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maria_Callas
+
+4460 Wie was Mikis Theodorakis?
+~ wie heeft de sirtaki geschreven
+= Een Griekse componist (1925 tot 2021). Hij schreef de muziek voor "Zorba de Griek" en streed tegen de militaire dictatuur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikis_Theodorakis
+
+4461 Wie was Edith Piaf?
+= Een Franse zangeres (1915 tot 1963), "de mus van Parijs". Bekend zijn "La vie en rose" en "Non, je ne regrette rien".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Édith_Piaf
+
+4462 Wie was Pythagoras?
+= Een Griekse filosoof van het eiland Samos (rond 570 tot na 510 v.Chr.). De stelling over de rechthoekige driehoek is naar hem genoemd.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pythagoras
+
+4463 Wie was Euclides?
+= Een Griekse wiskundige die rond 300 v.Chr. in Alexandrië leefde. Zijn boek "Elementen" was meer dan 2000 jaar het leerboek voor meetkunde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Euklid
+
+4464 Wat is het chemische symbool voor goud?
+~ symbool goud | welk element is Au
+= Au. Het is element nummer 79 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gold
+
+4465 Wat is het chemische symbool voor zilver?
+~ symbool zilver | welk element is Ag
+= Ag. Het is element nummer 47 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Silber
+
+4466 Wat is het chemische symbool voor ijzer?
+~ symbool ijzer | welk element is Fe
+= Fe. Het is element nummer 26 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eisen
+
+4467 Wat is het chemische symbool voor koper?
+~ symbool koper | welk element is Cu
+= Cu. Het is element nummer 29 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kupfer
+
+4468 Wat is het chemische symbool voor zuurstof?
+~ symbool zuurstof | welk element is O
+= O. Het is element nummer 8 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sauerstoff
+
+4469 Wat is het chemische symbool voor waterstof?
+~ symbool waterstof | welk element is H
+= H. Het is element nummer 1 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
+
+4470 Wat is het chemische symbool voor stikstof?
+~ symbool stikstof | welk element is N
+= N. Het is element nummer 7 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stickstoff
+
+4471 Wat is het chemische symbool voor koolstof?
+~ symbool koolstof | welk element is C
+= C. Het is element nummer 6 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoff
+
+4472 Wat is het chemische symbool voor natrium?
+~ symbool natrium | welk element is Na
+= Na. Het is element nummer 11 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Natrium
+
+4473 Wat is het chemische symbool voor kalium?
+~ symbool kalium | welk element is K
+= K. Het is element nummer 19 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kalium
+
+4474 Wat is het chemische symbool voor calcium?
+~ symbool calcium | welk element is Ca
+= Ca. Het is element nummer 20 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Calcium
+
+4475 Wat is het chemische symbool voor magnesium?
+~ symbool magnesium | welk element is Mg
+= Mg. Het is element nummer 12 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magnesium
+
+4476 Wat is het chemische symbool voor lood?
+~ symbool lood | welk element is Pb
+= Pb. Het is element nummer 82 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blei
+
+4477 Wat is het chemische symbool voor tin?
+~ symbool tin | welk element is Sn
+= Sn. Het is element nummer 50 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zinn
+
+4478 Wat is het chemische symbool voor zink?
+~ symbool zink | welk element is Zn
+= Zn. Het is element nummer 30 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zink
+
+4479 Wat is het chemische symbool voor kwik?
+~ symbool kwik | welk element is Hg
+= Hg. Het is element nummer 80 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quecksilber
+
+4480 Wat is het chemische symbool voor aluminium?
+~ symbool aluminium | welk element is Al
+= Al. Het is element nummer 13 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aluminium
+
+4481 Wat is het chemische symbool voor platina?
+~ symbool platina | welk element is Pt
+= Pt. Het is element nummer 78 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Platin
+
+4482 Wat is het chemische symbool voor uranium?
+~ symbool uranium | welk element is U
+= U. Het is element nummer 92 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uran
+
+4483 Wat is het chemische symbool voor helium?
+~ symbool helium | welk element is He
+= He. Het is element nummer 2 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Helium
+
+4484 Wat is het chemische symbool voor zwavel?
+~ symbool zwavel | welk element is S
+= S. Het is element nummer 16 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwefel
+
+4485 Wat is het chemische symbool voor fosfor?
+~ symbool fosfor | welk element is P
+= P. Het is element nummer 15 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Phosphor
+
+4486 Wat is het chemische symbool voor chloor?
+~ symbool chloor | welk element is Cl
+= Cl. Het is element nummer 17 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chlor
+
+4487 Wat is het chemische symbool voor jodium?
+~ symbool jodium | welk element is I
+= I. Het is element nummer 53 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Iod
+
+4488 Wat is het chemische symbool voor neon?
+~ symbool neon | welk element is Ne
+= Ne. Het is element nummer 10 in het periodiek systeem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Neon
+
+4489 Hoe lang is de Theems?
+~ hoeveel kilometer is de Theems
+= Ongeveer 346 kilometer. Hij stroomt door Londen naar de Noordzee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Themse
+
+4490 Hoe lang is de Seine?
+~ hoeveel kilometer is de Seine
+= Ongeveer 777 kilometer. Hij stroomt door Parijs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seine
+
+4491 Hoe lang is de Wolga?
+~ hoeveel kilometer is de Wolga
+= Ongeveer 3.530 kilometer. Het is de langste rivier van Europa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolga
+
+4492 Hoe lang is de Mississippi?
+~ hoeveel kilometer is de Mississippi
+= Ongeveer 3.770 kilometer. Hij stroomt door de VS naar de Golf van Mexico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mississippi_River
+
+4493 Hoe lang is de Oder?
+~ hoeveel kilometer is de Oder
+= Ongeveer 850 kilometer. Hij vormt een deel van de grens tussen Duitsland en Polen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oder
+
+4494 Hoe lang is de Weichsel?
+~ hoeveel kilometer is de Weichsel
+= Ongeveer 1.047 kilometer. Het is de langste rivier van Polen, door Krakau en Warschau.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weichsel
+
+4495 Hoe lang is de Po?
+~ hoeveel kilometer is de Po
+= Ongeveer 652 kilometer. Het is de langste rivier van Italië.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Po_(Fluss)
+
+4496 Hoe lang is de Taag?
+~ hoeveel kilometer is de Taag
+= Ongeveer 1.007 kilometer. Hij mondt bij Lissabon uit in de Atlantische Oceaan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tajo
+
+4497 Hoe lang is de Loire?
+~ hoeveel kilometer is de Loire
+= Ongeveer 1.006 kilometer. Het is de langste rivier van Frankrijk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Loire
+
+4498 Hoe lang is de Ganges?
+~ hoeveel kilometer is de Ganges
+= Ongeveer 2.600 kilometer. Hij is heilig voor hindoes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ganges
+
+4499 Hoe lang is de Yangtze?
+~ hoeveel kilometer is de Yangtze
+= Ongeveer 6.300 kilometer. Het is de langste rivier van Azië.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jangtsekiang
+
+4500 Hoe lang is de Eufraat?
+~ hoeveel kilometer is de Eufraat
+= Ongeveer 2.800 kilometer. Hij stroomt door Turkije, Syrië en Irak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Euphrat
+
+4501 Hoe lang is de Aliakmonas?
+~ hoeveel kilometer is de Aliakmonas
+= Ongeveer 297 kilometer. Het is de langste rivier die helemaal in Griekenland ligt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aliakmonas
+
+4502 Hoe hoog is de Etna?
+~ hoeveel meter is de Etna
+= 3.400 meter. De hoogste actieve vulkaan van Europa, op Sicilië. Door uitbarstingen verandert de hoogte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ätna
+
+4503 Hoe hoog is de Vesuvius?
+~ hoeveel meter is de Vesuvius
+= 1.281 meter. Hij ligt bij Napels. In het jaar 79 begroef hij Pompeii.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vesuv
+
+4504 Hoe hoog is de Fuji?
+~ hoeveel meter is de Fuji
+= 3.776 meter. Het is de hoogste berg van Japan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fuji_(Vulkan)
+
+4505 Hoe hoog is de Ararat?
+~ hoeveel meter is de Ararat
+= 5.137 meter. Het is de hoogste berg van Turkije. Daar zou de ark van Noach zijn geland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ararat
+
+4506 Hoe hoog is de Teide?
+~ hoeveel meter is de Teide
+= 3.715 meter. De vulkaan op Tenerife is de hoogste berg van Spanje.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Teide
+
+4507 Hoe hoog is de Elbroes?
+~ hoeveel meter is de Elbroes
+= 5.642 meter. Hij ligt in de Kaukasus in Rusland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elbrus
+
+4508 Hoe hoog is de K2?
+~ hoeveel meter is de K2
+= 8.611 meter. Het is de op één na hoogste berg op aarde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K2
+
+4509 Hoe hoog is de Aconcagua?
+~ hoeveel meter is de Aconcagua
+= 6.961 meter. Hij ligt in Argentinië en is de hoogste berg van Amerika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aconcagua
+
+4510 Hoe hoog is de Psiloritis?
+~ hoeveel meter is de Psiloritis
+= 2.456 meter. Het is de hoogste berg van Kreta en heet ook Ida.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Psiloritis
+
+4511 Hoe hoog is de Parnassus?
+~ hoeveel meter is de Parnassus
+= 2.457 meter. Hij ligt bij Delphi en was de berg van de muzen. Nu kun je er skiën.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Parnass
+
+4512 Hoe hoog is de berg Athos?
+~ hoeveel meter is de berg Athos
+= 2.033 meter. Er zijn 20 kloosters. Vrouwen mogen er niet in.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Athos
+
+4513 Hoe hoog is het Empire State Building?
+~ hoeveel meter is het Empire State Building
+= 443 meter. Dat is met antenne. Het ging in 1931 open in New York.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Empire_State_Building
+
+4514 Hoe hoog is de Big Ben?
+~ hoeveel meter is de Big Ben
+= 96 meter. Eigenlijk heet alleen de klok zo, de toren heet Elizabeth Tower.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Big_Ben
+
+4515 Hoe hoog is de toren van Pisa?
+~ hoeveel meter is de toren van Pisa
+= 56 meter. Hij staat scheef omdat de grond aan één kant te zacht is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa
+
+4516 Hoe groot is Sicilië?
+~ hoeveel inwoners heeft Sicilië
+= Ongeveer 25.700 vierkante kilometer. Er wonen zo'n 4.800.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sizilien
+
+4517 Hoe groot is Sardinië?
+~ hoeveel inwoners heeft Sardinië
+= Ongeveer 24.000 vierkante kilometer. Er wonen zo'n 1.600.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sardinien
+
+4518 Hoe groot is Corsica?
+~ hoeveel inwoners heeft Corsica
+= Ongeveer 8.700 vierkante kilometer. Er wonen zo'n 350.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Korsika
+
+4519 Hoe groot is Kreta?
+~ hoeveel inwoners heeft Kreta
+= Ongeveer 8.300 vierkante kilometer. Er wonen zo'n 620.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreta
+
+4520 Hoe groot is Rhodos?
+~ hoeveel inwoners heeft Rhodos
+= Ongeveer 1.400 vierkante kilometer. Er wonen zo'n 125.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rhodos
+
+4521 Hoe groot is Corfu?
+~ hoeveel inwoners heeft Corfu
+= Ongeveer 590 vierkante kilometer. Er wonen zo'n 100.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Korfu
+
+4522 Hoe groot is Lesbos?
+~ hoeveel inwoners heeft Lesbos
+= Ongeveer 1.630 vierkante kilometer. Er wonen zo'n 83.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lesbos
+
+4523 Hoe groot is Euboea?
+~ hoeveel inwoners heeft Euboea
+= Ongeveer 3.700 vierkante kilometer. Er wonen zo'n 200.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Euböa
+
+4524 Hoe groot is Kos?
+~ hoeveel inwoners heeft Kos
+= Ongeveer 290 vierkante kilometer. Er wonen zo'n 37.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kos
+
+4525 Hoe groot is Santorini?
+~ hoeveel inwoners heeft Santorini
+= Ongeveer 76 vierkante kilometer. Er wonen zo'n 15.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Santorin
+
+4526 Hoe groot is Mykonos?
+~ hoeveel inwoners heeft Mykonos
+= Ongeveer 86 vierkante kilometer. Er wonen zo'n 10.700 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mykonos
+
+4527 Hoe groot is Zakynthos?
+~ hoeveel inwoners heeft Zakynthos
+= Ongeveer 405 vierkante kilometer. Er wonen zo'n 41.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zakynthos
+
+4528 Hoe groot is Kefalonia?
+~ hoeveel inwoners heeft Kefalonia
+= Ongeveer 780 vierkante kilometer. Er wonen zo'n 36.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kefalonia
+
+4529 Hoe groot is Naxos?
+~ hoeveel inwoners heeft Naxos
+= Ongeveer 430 vierkante kilometer. Er wonen zo'n 20.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Naxos
+
+4530 Hoe groot is Samos?
+~ hoeveel inwoners heeft Samos
+= Ongeveer 480 vierkante kilometer. Er wonen zo'n 33.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Samos
+
+4531 Hoe groot is Chios?
+~ hoeveel inwoners heeft Chios
+= Ongeveer 840 vierkante kilometer. Er wonen zo'n 50.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chios
+
+4532 Hoe groot is Thasos?
+~ hoeveel inwoners heeft Thasos
+= Ongeveer 380 vierkante kilometer. Er wonen zo'n 13.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Thasos
+
+4533 Hoe groot is Limnos?
+~ hoeveel inwoners heeft Limnos
+= Ongeveer 480 vierkante kilometer. Er wonen zo'n 16.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Limnos
+
+4534 Hoe groot is Mallorca?
+~ hoeveel inwoners heeft Mallorca
+= Ongeveer 3.640 vierkante kilometer. Er wonen zo'n 950.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mallorca
+
+4535 Hoe groot is Ibiza?
+~ hoeveel inwoners heeft Ibiza
+= Ongeveer 570 vierkante kilometer. Er wonen zo'n 160.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ibiza
+
+4536 Hoe groot is Tenerife?
+~ hoeveel inwoners heeft Tenerife
+= Ongeveer 2.030 vierkante kilometer. Er wonen zo'n 950.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Teneriffa
+
+4537 Hoe groot is Madeira?
+~ hoeveel inwoners heeft Madeira
+= Ongeveer 740 vierkante kilometer. Er wonen zo'n 250.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Madeira
+
+4538 Hoe groot is het eiland Rügen?
+~ hoeveel inwoners heeft het eiland Rügen
+= Ongeveer 930 vierkante kilometer. Er wonen zo'n 62.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rügen
+
+4539 Hoe groot is het eiland Sylt?
+~ hoeveel inwoners heeft het eiland Sylt
+= Ongeveer 99 vierkante kilometer. Er wonen zo'n 18.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sylt
+
+4540 Hoe groot is Bali?
+~ hoeveel inwoners heeft Bali
+= Ongeveer 5.600 vierkante kilometer. Er wonen zo'n 4.400.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bali
+
+4541 Hoe groot is Groenland?
+~ hoeveel inwoners heeft Groenland
+= Ongeveer 2.166.000 vierkante kilometer. Er wonen zo'n 57.000 mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grönland
+
+4542 Wie heeft De naam van de roos geschreven?
+~ De naam van de roos schrijver
+= Umberto Eco, 1980.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Name_der_Rose
+
+4543 Wie heeft Les Misérables geschreven?
+~ Les Misérables schrijver
+= Victor Hugo, 1862.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Elenden
+
+4544 Wie heeft De klokkenluider van de Notre-Dame geschreven?
+~ De klokkenluider van de Notre-Dame schrijver
+= Victor Hugo, 1831.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Glöckner_von_Notre-Dame
+
+4545 Wie heeft De drie musketiers geschreven?
+~ De drie musketiers schrijver
+= Alexandre Dumas, 1844.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_drei_Musketiere
+
+4546 Wie heeft De graaf van Monte-Cristo geschreven?
+~ De graaf van Monte-Cristo schrijver
+= Alexandre Dumas, 1846.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Graf_von_Monte_Christo
+
+4547 Wie heeft Misdaad en straf geschreven?
+~ Misdaad en straf schrijver
+= Fyodor Dostoevsky, 1866.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schuld_und_Sühne
+
+4548 Wie heeft Anna Karenina geschreven?
+~ Anna Karenina schrijver
+= Leo Tolstoj, 1877.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anna_Karenina
+
+4549 Wie heeft De oude man en de zee geschreven?
+~ De oude man en de zee schrijver
+= Ernest Hemingway, 1952.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_alte_Mann_und_das_Meer
+
+4550 Wie heeft De grote Gatsby geschreven?
+~ De grote Gatsby schrijver
+= F. Scott Fitzgerald, 1925.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_große_Gatsby
+
+4551 Wie heeft Trots en vooroordeel geschreven?
+~ Trots en vooroordeel schrijver
+= Jane Austen, 1813.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stolz_und_Vorurteil
+
+4552 Wie heeft Honderd jaar eenzaamheid geschreven?
+~ Honderd jaar eenzaamheid schrijver
+= Gabriel García Márquez, 1967.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hundert_Jahre_Einsamkeit
+
+4553 Wie heeft De alchemist geschreven?
+~ De alchemist schrijver
+= Paulo Coelho, 1988.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Alchimist_(Roman)
+
+4554 Wie heeft Macbeth geschreven?
+~ Macbeth schrijver
+= William Shakespeare, rond 1606.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Macbeth_(Shakespeare)
+
+4555 Wie heeft De vanger in het graan geschreven?
+~ De vanger in het graan schrijver
+= J. D. Salinger, 1951.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Fänger_im_Roggen
+
+4556 Wie heeft De avonturen van Tom Sawyer geschreven?
+~ De avonturen van Tom Sawyer schrijver
+= Mark Twain, 1876.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tom_Sawyer
+
+4557 Wie heeft Winnie-de-Poeh geschreven?
+~ Winnie-de-Poeh schrijver
+= A. A. Milne, 1926.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pu_der_Bär
+
+4558 Wie heeft Sjakie en de chocoladefabriek geschreven?
+~ Sjakie en de chocoladefabriek schrijver
+= Roald Dahl, 1964.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charlie_und_die_Schokoladenfabrik
+
+4559 Wie heeft Mary Poppins geschreven?
+~ Mary Poppins schrijver
+= Pamela L. Travers, 1934.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mary_Poppins
+
+4560 Wie heeft De kronieken van Narnia geschreven?
+~ De kronieken van Narnia schrijver
+= C. S. Lewis, 1950–1956.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Chroniken_von_Narnia
+
+4561 Wie heeft De Hongerspelen geschreven?
+~ De Hongerspelen schrijver
+= Suzanne Collins, 2008.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Tribute_von_Panem
+
+4562 Wie heeft Game of Thrones geschreven?
+~ Game of Thrones schrijver
+= George R. R. Martin, 1996.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Lied_von_Eis_und_Feuer
+
+4563 Wie heeft Het met de clown geschreven?
+~ Het met de clown schrijver
+= Stephen King, 1986.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Es_(Roman)
+
+4564 Wie heeft De Da Vinci Code geschreven?
+~ De Da Vinci Code schrijver
+= Dan Brown, 2003.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sakrileg_(Roman)
+
+4565 Wie heeft Moord in de Oriënt-Expres geschreven?
+~ Moord in de Oriënt-Expres schrijver
+= Agatha Christie, 1934.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mord_im_Orient-Express
+
+4566 Wie heeft Het portret van Dorian Gray geschreven?
+~ Het portret van Dorian Gray schrijver
+= Oscar Wilde, 1890.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Bildnis_des_Dorian_Gray
+
+4567 Wie heeft Heerlijke nieuwe wereld geschreven?
+~ Heerlijke nieuwe wereld schrijver
+= Aldous Huxley, 1932.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schöne_neue_Welt
+
+4568 Wie heeft Het proces van Kafka geschreven?
+~ Het proces van Kafka schrijver
+= Franz Kafka, 1925.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Prozess
+
+4569 Wie heeft Madame Bovary geschreven?
+~ Madame Bovary schrijver
+= Gustave Flaubert, 1857.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Madame_Bovary
+
+4570 Wie heeft Gejaagd door de wind geschreven?
+~ Gejaagd door de wind schrijver
+= Margaret Mitchell, 1936.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vom_Winde_verweht
+
+4571 Wie regisseerde Titanic?
+~ film Titanic | Titanic regisseur
+= James Cameron. De film kwam in 1997 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Titanic_(1997)
+
+4572 Wie regisseerde Avatar?
+~ film Avatar | Avatar regisseur
+= James Cameron. De film kwam in 2009 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Avatar_–_Aufbruch_nach_Pandora
+
+4573 Wie regisseerde Star Wars?
+~ film Star Wars | Star Wars regisseur
+= George Lucas. De film kwam in 1977 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Krieg_der_Sterne
+
+4574 Wie regisseerde The Godfather?
+~ film The Godfather | The Godfather regisseur
+= Francis Ford Coppola. De film kwam in 1972 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Pate_(Film)
+
+4575 Wie regisseerde Pulp Fiction?
+~ film Pulp Fiction | Pulp Fiction regisseur
+= Quentin Tarantino. De film kwam in 1994 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pulp_Fiction
+
+4576 Wie regisseerde Forrest Gump?
+~ film Forrest Gump | Forrest Gump regisseur
+= Robert Zemeckis. De film kwam in 1994 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Forrest_Gump
+
+4577 Wie regisseerde Back to the Future?
+~ film Back to the Future | Back to the Future regisseur
+= Robert Zemeckis. De film kwam in 1985 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zurück_in_die_Zukunft
+
+4578 Wie regisseerde E.T.?
+~ film E.T. | E.T. regisseur
+= Steven Spielberg. De film kwam in 1982 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E._T._–_Der_Außerirdische
+
+4579 Wie regisseerde Jaws?
+~ film Jaws | Jaws regisseur
+= Steven Spielberg. De film kwam in 1975 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_weiße_Hai
+
+4580 Wie regisseerde Jurassic Park?
+~ film Jurassic Park | Jurassic Park regisseur
+= Steven Spielberg. De film kwam in 1993 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jurassic_Park_(Film)
+
+4581 Wie regisseerde Schindler's List?
+~ film Schindler's List | Schindler's List regisseur
+= Steven Spielberg. De film kwam in 1993 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schindlers_Liste
+
+4582 Wie regisseerde The Matrix?
+~ film The Matrix | The Matrix regisseur
+= Lana en Lilly Wachowski. De film kwam in 1999 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matrix_(Film)
+
+4583 Wie regisseerde Inception?
+~ film Inception | Inception regisseur
+= Christopher Nolan. De film kwam in 2010 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Inception
+
+4584 Wie regisseerde Oppenheimer?
+~ film Oppenheimer | Oppenheimer regisseur
+= Christopher Nolan. De film kwam in 2023 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oppenheimer_(2023)
+
+4585 Wie regisseerde Gladiator?
+~ film Gladiator | Gladiator regisseur
+= Ridley Scott. De film kwam in 2000 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gladiator_(2000)
+
+4586 Wie regisseerde Alien?
+~ film Alien | Alien regisseur
+= Ridley Scott. De film kwam in 1979 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alien_–_Das_unheimliche_Wesen_aus_einer_fremden_Welt
+
+4587 Wie regisseerde Casablanca?
+~ film Casablanca | Casablanca regisseur
+= Michael Curtiz. De film kwam in 1942 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Casablanca_(Film)
+
+4588 Wie regisseerde Psycho?
+~ film Psycho | Psycho regisseur
+= Alfred Hitchcock. De film kwam in 1960 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Psycho_(1960)
+
+4589 Wie regisseerde Terminator?
+~ film Terminator | Terminator regisseur
+= James Cameron. De film kwam in 1984 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Terminator_(Film)
+
+4590 Wie regisseerde Rocky?
+~ film Rocky | Rocky regisseur
+= John G. Avildsen. De film kwam in 1976 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rocky_(Film)
+
+4591 Wie regisseerde La vita è bella?
+~ film La vita è bella | La vita è bella regisseur
+= Roberto Benigni. De film kwam in 1997 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Leben_ist_schön
+
+4592 Wie regisseerde Amélie?
+~ film Amélie | Amélie regisseur
+= Jean-Pierre Jeunet. De film kwam in 2001 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_fabelhafte_Welt_der_Amélie
+
+4593 Wie regisseerde Das Boot?
+~ film Das Boot | Das Boot regisseur
+= Wolfgang Petersen. De film kwam in 1981 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Boot_(Film)
+
+4594 Wie regisseerde Good Bye, Lenin!?
+~ film Good Bye, Lenin! | Good Bye, Lenin! regisseur
+= Wolfgang Becker. De film kwam in 2003 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Good_Bye,_Lenin!
+
+4595 Wie regisseerde Finding Nemo?
+~ film Finding Nemo | Finding Nemo regisseur
+= Andrew Stanton. De film kwam in 2003 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Findet_Nemo
+
+4596 Wie regisseerde Toy Story?
+~ film Toy Story | Toy Story regisseur
+= John Lasseter. De film kwam in 1995 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toy_Story
+
+4597 Wie regisseerde Shrek?
+~ film Shrek | Shrek regisseur
+= Andrew Adamson en Vicky Jenson. De film kwam in 2001 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Shrek_–_Der_tollkühne_Held
+
+4598 Wie regisseerde Dirty Dancing?
+~ film Dirty Dancing | Dirty Dancing regisseur
+= Emile Ardolino. De film kwam in 1987 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dirty_Dancing
+
+4599 Wie regisseerde Pretty Woman?
+~ film Pretty Woman | Pretty Woman regisseur
+= Garry Marshall. De film kwam in 1990 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pretty_Woman
+
+4600 Wie regisseerde Parasite?
+~ film Parasite | Parasite regisseur
+= Bong Joon-ho. De film kwam in 2019 uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Parasite_(2019)
+
+4601 Wie zong Imagine?
+~ liedje Imagine | van wie is Imagine
+= John Lennon, 1971.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Imagine_(Lied)
+
+4602 Wie zong Yesterday?
+~ liedje Yesterday | van wie is Yesterday
+= The Beatles, Paul McCartney, 1965.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yesterday
+
+4603 Wie zong Bohemian Rhapsody?
+~ liedje Bohemian Rhapsody | van wie is Bohemian Rhapsody
+= Queen, 1975.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bohemian_Rhapsody
+
+4604 Wie zong Hey Jude?
+~ liedje Hey Jude | van wie is Hey Jude
+= The Beatles, 1968.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hey_Jude
+
+4605 Wie zong Billie Jean?
+~ liedje Billie Jean | van wie is Billie Jean
+= Michael Jackson, 1982.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Billie_Jean
+
+4606 Wie zong Thriller?
+~ liedje Thriller | van wie is Thriller
+= Michael Jackson, 1982.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Thriller_(Lied)
+
+4607 Wie zong Dancing Queen?
+~ liedje Dancing Queen | van wie is Dancing Queen
+= ABBA, 1976.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dancing_Queen
+
+4608 Wie zong Mamma Mia?
+~ liedje Mamma Mia | van wie is Mamma Mia
+= ABBA, 1975.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mamma_Mia_(ABBA-Lied)
+
+4609 Wie zong Waterloo?
+~ liedje Waterloo | van wie is Waterloo
+= ABBA, 1974.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Waterloo_(Lied)
+
+4610 Wie zong Hotel California?
+~ liedje Hotel California | van wie is Hotel California
+= Eagles, 1976.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hotel_California
+
+4611 Wie zong Stairway to Heaven?
+~ liedje Stairway to Heaven | van wie is Stairway to Heaven
+= Led Zeppelin, 1971.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stairway_to_Heaven
+
+4612 Wie zong Smells Like Teen Spirit?
+~ liedje Smells Like Teen Spirit | van wie is Smells Like Teen Spirit
+= Nirvana, 1991.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smells_Like_Teen_Spirit
+
+4613 Wie zong Like a Virgin?
+~ liedje Like a Virgin | van wie is Like a Virgin
+= Madonna, 1984.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Like_a_Virgin
+
+4614 Wie zong I Will Always Love You?
+~ liedje I Will Always Love You | van wie is I Will Always Love You
+= Dolly Parton, Whitney Houston, 1974, 1992.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/I_Will_Always_Love_You
+
+4615 Wie zong My Heart Will Go On?
+~ liedje My Heart Will Go On | van wie is My Heart Will Go On
+= Céline Dion, 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/My_Heart_Will_Go_On
+
+4616 Wie zong No Woman, No Cry?
+~ liedje No Woman, No Cry | van wie is No Woman, No Cry
+= Bob Marley, 1974.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/No_Woman,_No_Cry
+
+4617 Wie zong Volare?
+~ liedje Volare | van wie is Volare
+= Domenico Modugno, 1958.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Volare_(Lied)
+
+4618 Wie zong 99 Luftballons?
+~ liedje 99 Luftballons | van wie is 99 Luftballons
+= Nena, 1983.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/99_Luftballons
+
+4619 Wie zong Atemlos durch die Nacht?
+~ liedje Atemlos durch die Nacht | van wie is Atemlos durch die Nacht
+= Helene Fischer, 2013.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atemlos_durch_die_Nacht
+
+4620 Wie zong All I Want for Christmas Is You?
+~ liedje All I Want for Christmas Is You | van wie is All I Want for Christmas Is You
+= Mariah Carey, 1994.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/All_I_Want_for_Christmas_Is_You
+
+4621 Wie zong Shape of You?
+~ liedje Shape of You | van wie is Shape of You
+= Ed Sheeran, 2017.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Shape_of_You
+
+4622 Wie zong Despacito?
+~ liedje Despacito | van wie is Despacito
+= Luis Fonsi, Daddy Yankee, 2017.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Despacito
+
+4623 Wie zong Rolling in the Deep?
+~ liedje Rolling in the Deep | van wie is Rolling in the Deep
+= Adele, 2010.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rolling_in_the_Deep
+
+4624 Wie zong Wonderwall?
+~ liedje Wonderwall | van wie is Wonderwall
+= Oasis, 1995.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wonderwall
+
+4625 Wie zong Satisfaction?
+~ liedje Satisfaction | van wie is Satisfaction
+= The Rolling Stones, 1965.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Satisfaction
+
+4626 Wie zong What a Wonderful World?
+~ liedje What a Wonderful World | van wie is What a Wonderful World
+= Louis Armstrong, 1967.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/What_a_Wonderful_World
+
+4627 Wie zong My Way?
+~ liedje My Way | van wie is My Way
+= Frank Sinatra, 1969.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/My_Way
+
+4628 Wie zong Knockin' on Heaven's Door?
+~ liedje Knockin' on Heaven's Door | van wie is Knockin' on Heaven's Door
+= Bob Dylan, 1973.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Knockin’_on_Heaven’s_Door
+
+4629 Wie zong Gangnam Style?
+~ liedje Gangnam Style | van wie is Gangnam Style
+= Psy, 2012.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gangnam_Style
+
+4630 Wanneer is Albert Einstein geboren?
+~ wanneer stierf Albert Einstein
+= Geboren op 14 maart 1879, gestorven op 18 april 1955.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
+
+4631 Wanneer is Mozart geboren?
+~ wanneer stierf Mozart
+= Geboren op 27 januari 1756, gestorven op 5 december 1791.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
+
+4632 Wanneer is Goethe geboren?
+~ wanneer stierf Goethe
+= Geboren op 28 augustus 1749, gestorven op 22 maart 1832.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe
+
+4633 Wanneer is Friedrich Schiller geboren?
+~ wanneer stierf Friedrich Schiller
+= Geboren op 10 november 1759, gestorven op 9 mei 1805.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friedrich_Schiller
+
+4634 Wanneer is Napoleon geboren?
+~ wanneer stierf Napoleon
+= Geboren op 15 augustus 1769, gestorven op 5 mei 1821.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Napoleon_Bonaparte
+
+4635 Wanneer is Leonardo da Vinci geboren?
+~ wanneer stierf Leonardo da Vinci
+= Geboren op 15 april 1452, gestorven op 2 mei 1519.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leonardo_da_Vinci
+
+4636 Wanneer is Michelangelo geboren?
+~ wanneer stierf Michelangelo
+= Geboren op 6 maart 1475, gestorven op 18 februari 1564.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Michelangelo
+
+4637 Wanneer is Pablo Picasso geboren?
+~ wanneer stierf Pablo Picasso
+= Geboren op 25 oktober 1881, gestorven op 8 april 1973.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pablo_Picasso
+
+4638 Wanneer is Vincent van Gogh geboren?
+~ wanneer stierf Vincent van Gogh
+= Geboren op 30 maart 1853, gestorven op 29 juli 1890.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vincent_van_Gogh
+
+4639 Wanneer is Isaac Newton geboren?
+~ wanneer stierf Isaac Newton
+= Geboren op 4 januari 1643, gestorven op 31 maart 1727.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Isaac_Newton
+
+4640 Wanneer is Galileo Galilei geboren?
+~ wanneer stierf Galileo Galilei
+= Geboren op 15 februari 1564, gestorven op 8 januari 1642.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Galileo_Galilei
+
+4641 Wanneer is Charles Darwin geboren?
+~ wanneer stierf Charles Darwin
+= Geboren op 12 februari 1809, gestorven op 19 april 1882.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charles_Darwin
+
+4642 Wanneer is Nikola Tesla geboren?
+~ wanneer stierf Nikola Tesla
+= Geboren op 10 juli 1856, gestorven op 7 januari 1943.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nikola_Tesla
+
+4643 Wanneer is Stephen Hawking geboren?
+~ wanneer stierf Stephen Hawking
+= Geboren op 8 januari 1942, gestorven op 14 maart 2018.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stephen_Hawking
+
+4644 Wanneer is Martin Luther geboren?
+~ wanneer stierf Martin Luther
+= Geboren op 10 november 1483, gestorven op 18 februari 1546.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin_Luther
+
+4645 Wanneer is Martin Luther King geboren?
+~ wanneer stierf Martin Luther King
+= Geboren op 15 januari 1929, gestorven op 4 april 1968.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin_Luther_King
+
+4646 Wanneer is Mahatma Gandhi geboren?
+~ wanneer stierf Mahatma Gandhi
+= Geboren op 2 oktober 1869, gestorven op 30 januari 1948.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi
+
+4647 Wanneer is Nelson Mandela geboren?
+~ wanneer stierf Nelson Mandela
+= Geboren op 18 juli 1918, gestorven op 5 december 2013.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nelson_Mandela
+
+4648 Wanneer is John F. Kennedy geboren?
+~ wanneer stierf John F. Kennedy
+= Geboren op 29 mei 1917, gestorven op 22 november 1963.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/John_F._Kennedy
+
+4649 Wanneer is Abraham Lincoln geboren?
+~ wanneer stierf Abraham Lincoln
+= Geboren op 12 februari 1809, gestorven op 15 april 1865.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Abraham_Lincoln
+
+4650 Wanneer is Winston Churchill geboren?
+~ wanneer stierf Winston Churchill
+= Geboren op 30 november 1874, gestorven op 24 januari 1965.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Winston_Churchill
+
+4651 Wanneer is Konrad Adenauer geboren?
+~ wanneer stierf Konrad Adenauer
+= Geboren op 5 januari 1876, gestorven op 19 april 1967.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Konrad_Adenauer
+
+4652 Wanneer is Sigmund Freud geboren?
+~ wanneer stierf Sigmund Freud
+= Geboren op 6 mei 1856, gestorven op 23 september 1939.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sigmund_Freud
+
+4653 Wanneer is Immanuel Kant geboren?
+~ wanneer stierf Immanuel Kant
+= Geboren op 22 april 1724, gestorven op 12 februari 1804.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Immanuel_Kant
+
+4654 Wanneer is Karl Marx geboren?
+~ wanneer stierf Karl Marx
+= Geboren op 5 mei 1818, gestorven op 14 maart 1883.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karl_Marx
+
+4655 Wanneer is Elvis Presley geboren?
+~ wanneer stierf Elvis Presley
+= Geboren op 8 januari 1935, gestorven op 16 augustus 1977.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elvis_Presley
+
+4656 Wanneer is Michael Jackson geboren?
+~ wanneer stierf Michael Jackson
+= Geboren op 29 augustus 1958, gestorven op 25 juni 2009.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Michael_Jackson
+
+4657 Wanneer is John Lennon geboren?
+~ wanneer stierf John Lennon
+= Geboren op 9 oktober 1940, gestorven op 8 december 1980.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/John_Lennon
+
+4658 Wanneer is Freddie Mercury geboren?
+~ wanneer stierf Freddie Mercury
+= Geboren op 5 september 1946, gestorven op 24 november 1991.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Freddie_Mercury
+
+4659 Wanneer is Bob Marley geboren?
+~ wanneer stierf Bob Marley
+= Geboren op 6 februari 1945, gestorven op 11 mei 1981.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bob_Marley
+
+4660 Wanneer is Charlie Chaplin geboren?
+~ wanneer stierf Charlie Chaplin
+= Geboren op 16 april 1889, gestorven op 25 december 1977.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charlie_Chaplin
+
+4661 Wanneer is Walt Disney geboren?
+~ wanneer stierf Walt Disney
+= Geboren op 5 december 1901, gestorven op 15 december 1966.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Walt_Disney
+
+4662 Wanneer is Pelé geboren?
+~ wanneer stierf Pelé
+= Geboren op 23 oktober 1940, gestorven op 29 december 2022.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pelé
+
+4663 Wanneer is Diego Maradona geboren?
+~ wanneer stierf Diego Maradona
+= Geboren op 30 oktober 1960, gestorven op 25 november 2020.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diego_Maradona
+
+4664 Wanneer is Franz Kafka geboren?
+~ wanneer stierf Franz Kafka
+= Geboren op 3 juli 1883, gestorven op 3 juni 1924.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Franz_Kafka
+
+4665 Wanneer is Steve Jobs geboren?
+~ wanneer stierf Steve Jobs
+= Geboren op 24 februari 1955, gestorven op 5 oktober 2011.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steve_Jobs
+
+4666 Wanneer is Marie Curie geboren?
+~ wanneer stierf Marie Curie
+= Geboren op 7 november 1867, gestorven op 4 juli 1934.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marie_Curie
+
+4667 Wanneer is Frida Kahlo geboren?
+~ wanneer stierf Frida Kahlo
+= Geboren op 6 juli 1907, gestorven op 13 juli 1954.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frida_Kahlo
+
+4668 Wanneer is Moeder Teresa geboren?
+~ wanneer stierf Moeder Teresa
+= Geboren op 26 augustus 1910, gestorven op 5 september 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mutter_Teresa
+
+4669 Wanneer is Marilyn Monroe geboren?
+~ wanneer stierf Marilyn Monroe
+= Geboren op 1 juni 1926, gestorven op 4 augustus 1962.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marilyn_Monroe
+
+4670 Wanneer is Lady Diana geboren?
+~ wanneer stierf Lady Diana
+= Geboren op 1 juli 1961, gestorven op 31 augustus 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diana,_Princess_of_Wales
+
+4671 Wanneer is koningin Elizabeth de Tweede geboren?
+~ wanneer stierf koningin Elizabeth de Tweede
+= Geboren op 21 april 1926, gestorven op 8 september 2022.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elisabeth_II.
+
+4672 Wanneer is Agatha Christie geboren?
+~ wanneer stierf Agatha Christie
+= Geboren op 15 september 1890, gestorven op 12 januari 1976.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Agatha_Christie
+
+4673 Wanneer is Audrey Hepburn geboren?
+~ wanneer stierf Audrey Hepburn
+= Geboren op 4 mei 1929, gestorven op 20 januari 1993.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Audrey_Hepburn
+
+4674 Wanneer is Tina Turner geboren?
+~ wanneer stierf Tina Turner
+= Geboren op 26 november 1939, gestorven op 24 mei 2023.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tina_Turner
+
+4675 Wanneer is Whitney Houston geboren?
+~ wanneer stierf Whitney Houston
+= Geboren op 9 augustus 1963, gestorven op 11 februari 2012.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Whitney_Houston
+
+4676 Wanneer is Amy Winehouse geboren?
+~ wanneer stierf Amy Winehouse
+= Geboren op 14 september 1983, gestorven op 23 juli 2011.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Amy_Winehouse
+
+4677 Hoe heet de angst voor spinnen?
+~ angst voor spinnen | wat is arachnofobie
+= Arachnofobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arachnophobie
+
+4678 Hoe heet de angst voor kleine ruimtes?
+~ angst voor kleine ruimtes | wat is claustrofobie
+= Claustrofobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klaustrophobie
+
+4679 Hoe heet de angst voor grote pleinen?
+~ angst voor grote pleinen | wat is agorafobie
+= Agorafobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Agoraphobie
+
+4680 Hoe heet de angst voor hoogtes?
+~ angst voor hoogtes | wat is acrofobie, in het gewone Nederlands hoogtevrees
+= Acrofobie, in het gewone Nederlands hoogtevrees.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akrophobie
+
+4681 Hoe heet de angst voor vliegen?
+~ angst voor vliegen | wat is aviofobie
+= Aviofobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aviophobie
+
+4682 Hoe heet de angst voor slangen?
+~ angst voor slangen | wat is ofidiofobie
+= Ofidiofobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ophidiophobie
+
+4683 Hoe heet de angst voor honden?
+~ angst voor honden | wat is cynofobie
+= Cynofobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kynophobie
+
+4684 Hoe heet de angst voor katten?
+~ angst voor katten | wat is ailurofobie
+= Ailurofobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ailurophobie
+
+4685 Hoe heet de angst voor clowns?
+~ angst voor clowns | wat is coulrofobie
+= Coulrofobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Coulrophobie
+
+4686 Hoe heet de angst voor gaatjes?
+~ angst voor gaatjes | wat is trypofobie
+= Trypofobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trypophobie
+
+4687 Hoe heet de angst voor overgeven?
+~ angst voor overgeven | wat is emetofobie
+= Emetofobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Emetophobie
+
+4688 Hoe heet de angst voor bacteriën en vuil?
+~ angst voor bacteriën en vuil | wat is mysofobie, vaak smetvrees genoemd
+= Mysofobie, vaak smetvrees genoemd.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mysophobie
+
+4689 Hoe heet de angst voor het getal 13?
+~ angst voor het getal 13 | wat is triskaidekafobie
+= Triskaidekafobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Triskaidekaphobie
+
+4690 Hoe heet de angst voor het donker?
+~ angst voor het donker | wat is nyctofobie
+= Nyctofobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nyktophobie
+
+4691 Hoe heet de angst voor zonder telefoon zitten?
+~ angst voor zonder telefoon zitten | wat is nomofobie
+= Nomofobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nomophobie
+
+4692 Wanneer was de Dertigjarige Oorlog?
+~ de Dertigjarige Oorlog jaar
+= 1618–1648.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dreißigjähriger_Krieg
+
+4693 Wanneer was de Honderdjarige Oorlog?
+~ de Honderdjarige Oorlog jaar
+= 1337–1453.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hundertjähriger_Krieg
+
+4695 Wanneer was de Koreaoorlog?
+~ de Koreaoorlog jaar
+= 1950–1953.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Koreakrieg
+
+4696 Wanneer was de Amerikaanse Burgeroorlog?
+~ de Amerikaanse Burgeroorlog jaar
+= 1861–1865.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sezessionskrieg
+
+4697 Wanneer was de Spaanse Burgeroorlog?
+~ de Spaanse Burgeroorlog jaar
+= 1936–1939.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanischer_Bürgerkrieg
+
+4698 Wanneer was de Peloponnesische Oorlog?
+~ de Peloponnesische Oorlog jaar
+= 431–404 v.Chr., Athene tegen Sparta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Peloponnesischer_Krieg
+
+4699 Wanneer was de Slag bij Marathon?
+~ de Slag bij Marathon jaar
+= 490 v.Chr. De Atheners versloegen de Perzen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlacht_bei_Marathon
+
+4700 Wanneer was de Slag bij Thermopylae?
+~ de Slag bij Thermopylae jaar
+= 480 v.Chr. Leonidas en 300 Spartanen hielden de Perzen tegen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlacht_bei_den_Thermopylen
+
+4701 Wanneer was de val van Constantinopel?
+~ de val van Constantinopel jaar
+= 1453.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eroberung_von_Konstantinopel_(1453)
+
+4702 Wanneer was de Oktoberrevolutie?
+~ de Oktoberrevolutie jaar
+= 1917.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oktoberrevolution
+
+4703 Wanneer was de industriële revolutie?
+~ de industriële revolutie jaar
+= 1760–1850. Ze begon in Engeland met stoommachines en weefmachines.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Industrielle_Revolution
+
+4704 Wanneer was de ramp in Tsjernobyl?
+~ de ramp in Tsjernobyl jaar
+= 26 april 1986.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Tschernobyl
+
+4705 Wanneer was de ramp in Fukushima?
+~ de ramp in Fukushima jaar
+= 11 maart 2011.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Fukushima
+
+4706 Wanneer was de atoombom op Hiroshima?
+~ de atoombom op Hiroshima jaar
+= 6 augustus 1945.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atombombenabwürfe_auf_Hiroshima_und_Nagasaki
+
+4707 Wanneer was de moord op Kennedy?
+~ de moord op Kennedy jaar
+= 22 november 1963.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Attentat_auf_John_F._Kennedy
+
+4708 Wanneer was de Zwarte Dood?
+~ de Zwarte Dood jaar
+= 1346–1353.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwarzer_Tod
+
+4709 Wanneer was het kolonelsregime in Griekenland?
+~ het kolonelsregime in Griekenland jaar
+= 1967–1974.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Militärdiktatur
+
+4710 Wanneer was de Cubacrisis?
+~ de Cubacrisis jaar
+= 1962.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kubakrise
+
+4711 Wanneer was het Woodstockfestival?
+~ het Woodstockfestival jaar
+= 1969.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Woodstock-Festival
+
+4712 Wanneer was de roaring twenties?
+~ de roaring twenties jaar
+= 1924–1929.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Goldene_Zwanziger
+
+4713 Wat betekent de naam Maria?
+~ waar komt de naam Maria vandaan
+= Uit het Hebreeuws: "waarschijnlijk geliefde of bittere".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maria_(Vorname)
+
+4714 Wat betekent de naam Alexander?
+~ waar komt de naam Alexander vandaan
+= Uit het Grieks: "beschermer van de mannen".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alexander
+
+4715 Wat betekent de naam Nicolaas?
+~ waar komt de naam Nicolaas vandaan
+= Uit het Grieks: "overwinning van het volk".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nikolaus_(Name)
+
+4716 Wat betekent de naam Joris?
+~ waar komt de naam Joris vandaan
+= Uit het Grieks: "boer".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Georg
+
+4717 Wat betekent de naam Jan?
+~ waar komt de naam Jan vandaan
+= Uit het Hebreeuws: "God is genadig".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Johannes
+
+4718 Wat betekent de naam Peter?
+~ waar komt de naam Peter vandaan
+= Uit het Grieks: "rots".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Peter
+
+4719 Wat betekent de naam Paul?
+~ waar komt de naam Paul vandaan
+= Uit het Latijn: "de kleine".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Paul
+
+4720 Wat betekent de naam Katharina?
+~ waar komt de naam Katharina vandaan
+= Uit het Grieks: "de reine".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Katharina
+
+4721 Wat betekent de naam Sofie?
+~ waar komt de naam Sofie vandaan
+= Uit het Grieks: "wijsheid".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sophia
+
+4722 Wat betekent de naam Helena?
+~ waar komt de naam Helena vandaan
+= Uit het Grieks: "de stralende".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Helena_(Name)
+
+4723 Wat betekent de naam Anna?
+~ waar komt de naam Anna vandaan
+= Uit het Hebreeuws: "de begenadigde".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anna
+
+4724 Wat betekent de naam Constantijn?
+~ waar komt de naam Constantijn vandaan
+= Uit het Latijn: "de standvastige".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Konstantin
+
+4725 Wat betekent de naam Michiel?
+~ waar komt de naam Michiel vandaan
+= Uit het Hebreeuws: "Wie is als God?".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Michael
+
+4726 Wat betekent de naam Daniel?
+~ waar komt de naam Daniel vandaan
+= Uit het Hebreeuws: "God is mijn rechter".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Daniel
+
+4727 Wat betekent de naam David?
+~ waar komt de naam David vandaan
+= Uit het Hebreeuws: "de geliefde".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/David
+
+4728 Wat betekent de naam Thomas?
+~ waar komt de naam Thomas vandaan
+= Uit het Aramees: "tweeling".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Thomas
+
+4729 Wat betekent de naam Andreas?
+~ waar komt de naam Andreas vandaan
+= Uit het Grieks: "de manhaftige, de dappere".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Andreas
+
+4730 Wat betekent de naam Christian?
+~ waar komt de naam Christian vandaan
+= Uit het Grieks: "volgeling van Christus".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Christian_(Vorname)
+
+4731 Wat betekent de naam Filip?
+~ waar komt de naam Filip vandaan
+= Uit het Grieks: "paardenvriend".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Philipp
+
+4732 Wat betekent de naam Stefan?
+~ waar komt de naam Stefan vandaan
+= Uit het Grieks: "krans, kroon".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stefan
+
+4733 Wat betekent de naam Theodoor?
+~ waar komt de naam Theodoor vandaan
+= Uit het Grieks: "geschenk van God".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Theodor
+
+4734 Wat betekent de naam Dimitrios?
+~ waar komt de naam Dimitrios vandaan
+= Uit het Grieks: "gewijd aan Demeter, godin van de oogst".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dimitrios
+
+4735 Wat betekent de naam Irene?
+~ waar komt de naam Irene vandaan
+= Uit het Grieks: "vrede".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Irene
+
+4736 Wat betekent de naam Eva?
+~ waar komt de naam Eva vandaan
+= Uit het Hebreeuws: "zij die leven geeft".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eva_(Name)
+
+4737 Wat betekent de naam Sarah?
+~ waar komt de naam Sarah vandaan
+= Uit het Hebreeuws: "vorstin".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sara_(Vorname)
+
+4738 Wat betekent de naam Laura?
+~ waar komt de naam Laura vandaan
+= Uit het Latijn: "laurier".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laura
+
+4739 Wat betekent de naam Julia?
+~ waar komt de naam Julia vandaan
+= Uit het Latijn: "uit de Romeinse familie Julius".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Julia
+
+4740 Wat betekent de naam Emma?
+~ waar komt de naam Emma vandaan
+= Uit het Germaans: "groot, allesomvattend".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Emma
+
+4741 Wat betekent de naam Leo?
+~ waar komt de naam Leo vandaan
+= Uit het Grieks: "leeuw".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leon
+
+4742 Wat betekent de naam Lucas?
+~ waar komt de naam Lucas vandaan
+= Uit het Latijn: "uit Lucanië, in Zuid-Italië".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lukas
+
+4743 Wat betekent de naam Felix?
+~ waar komt de naam Felix vandaan
+= Uit het Latijn: "de gelukkige".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Felix
+
+4744 Wat betekent de naam Maximiliaan?
+~ waar komt de naam Maximiliaan vandaan
+= Uit het Latijn: "de grootste".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maximilian
+
+4745 Wat betekent de naam Victoria?
+~ waar komt de naam Victoria vandaan
+= Uit het Latijn: "overwinning".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Viktoria
+
+4746 Wat betekent de naam Clara?
+~ waar komt de naam Clara vandaan
+= Uit het Latijn: "helder, licht".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klara
+
+4747 Wat betekent de naam Angela?
+~ waar komt de naam Angela vandaan
+= Uit het Grieks: "engel, bode".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Angela
+
+4748 Wat betekent de naam Margriet?
+~ waar komt de naam Margriet vandaan
+= Uit het Grieks: "parel".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Margareta
+
+4749 Wat betekent de naam Barbara?
+~ waar komt de naam Barbara vandaan
+= Uit het Grieks: "de vreemde".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Barbara
+
+4750 Wat betekent de naam Robert?
+~ waar komt de naam Robert vandaan
+= Uit het Germaans: "schitterend door roem".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Robert
+
+4751 Wat betekent de naam Frederik?
+~ waar komt de naam Frederik vandaan
+= Uit het Germaans: "vredige heerser".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friedrich
+
+4752 Wat betekent de naam Karel?
+~ waar komt de naam Karel vandaan
+= Uit het Germaans: "vrije man".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karl
+
+4753 Wat betekent de naam Willem?
+~ waar komt de naam Willem vandaan
+= Uit het Germaans: "wil en helm, een vastberaden beschermer".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wilhelm
+
+4754 Wat betekent de naam Jozef?
+~ waar komt de naam Jozef vandaan
+= Uit het Hebreeuws: "God moge toevoegen".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Josef
+
+4755 Wat betekent de naam Maarten?
+~ waar komt de naam Maarten vandaan
+= Uit het Latijn: "gewijd aan Mars, de oorlogsgod".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin
+
+4756 Wat betekent de naam Simon?
+~ waar komt de naam Simon vandaan
+= Uit het Hebreeuws: "God heeft gehoord".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Simon
+
+4757 Wat betekent de naam Mohammed?
+~ waar komt de naam Mohammed vandaan
+= Uit het Arabisch: "de geprezene".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mohammed_(Name)
+
+4758 Wat betekent de naam Ali?
+~ waar komt de naam Ali vandaan
+= Uit het Arabisch: "hoog, verheven".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ali
+
+4759 Waar is brons van gemaakt?
+= Van koper en tin. Meestal is het zo'n 90 procent koper.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bronze
+
+4760 Waar is messing van gemaakt?
+= Van koper en zink. Trompetten en veel kranen zijn van messing.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Messing
+
+4761 Waar is porselein van gemaakt?
+= Van kaolien, veldspaat en kwarts, gebakken op zo'n 1400 graden. Het is uitgevonden in China.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Porzellan
+
+4762 Waar is zeep van gemaakt?
+~ hoe wordt zeep gemaakt
+= Van vet of olie en loog. Rond de Middellandse Zee maakt men al eeuwen zeep van olijfolie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seife
+
+4763 Waar is rubber van gemaakt?
+= Natuurrubber komt uit het melksap van de rubberboom. Nu wordt veel rubber ook van aardolie gemaakt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gummi
+
+4764 Waar is leer van gemaakt?
+= Van dierenhuid, meestal van runderen. Door looien blijft de huid goed en soepel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leder
+
+4765 Waar is zijde van gemaakt?
+= Van de draden van de zijderups. Eén cocon levert tot 900 meter draad.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seide
+
+4766 Waar komt wol vandaan?
+~ waar is wol van gemaakt
+= Meestal van schapen. Mohair en kasjmier komen van geiten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolle
+
+4767 Waar is benzine van gemaakt?
+= Van aardolie. In de raffinaderij wordt die verhit en gescheiden in benzine, diesel, kerosine en stookolie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Motorenbenzin
+
+4768 Waar is was van kaarsen van gemaakt?
+~ waar zijn kaarsen van gemaakt
+= De meeste kaarsen zijn van paraffine uit aardolie. Bijenwas maken de bijen zelf.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienenwachs
+
+4769 Waar is krijt van gemaakt?
+= Van kalk van piepkleine zeediertjes die miljoenen jaren geleden leefden. Schoolbordkrijt is nu vaak van gips.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreide_(Gestein)
+
+4770 Hoe ontstaat barnsteen?
+= Uit boomhars die miljoenen jaren geleden hard werd. Soms zit er een insect in. Je vindt veel barnsteen aan de Oostzee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bernstein
+
+4771 Hoe ontstaat zand?
+~ waar komt zand vandaan
+= Wind, water en vorst slijten gesteente heel lang af. Op sommige stranden zijn het fijngemalen schelpen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sand
+
+4772 Hoe wordt zout gewonnen?
+~ waar komt zout vandaan
+= Zeezout blijft over als zeewater in ondiepe bekkens verdampt. Steenzout komt uit mijnen waar vroeger zee was.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Speisesalz
+
+4773 Hoe ontstaat schimmel?
+= Schimmelsporen zitten overal in de lucht. Ze groeien waar het vochtig is, op koude muren of oud brood. Droog houden en luchten helpt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schimmelpilz
+
+4774 Hoe ontstaat vuur?
+~ wat heeft vuur nodig
+= Drie dingen zijn nodig: brandstof, zuurstof en hitte. Haal je er één weg, dan gaat het vuur uit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuer
+
+4775 Hoe ontstaat een eiland?
+= Vaak door vulkanen die van de zeebodem omhoog groeien, zoals Hawaï. Andere waren heuvels op het land tot de zee steeg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vulkaninsel
+
+4776 Hoe ontstaat een grot?
+= Regenwater neemt koolzuur op en lost in duizenden jaren kalksteen op. Waar het druppelt, groeien druipstenen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tropfsteinhöhle
+
+4777 Hoe ontstaat een rivier?
+= Uit bronnen, regen en smeltwater. Veel beken komen bergafwaarts samen, tot de rivier een meer of de zee bereikt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fluss
+
+4778 Waarom knettert vuur?
+= In hout zitten water en hars. Door de hitte worden dat stoom en gas, en die springen eruit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaminfeuer
+
+4779 Waarom plakt lijm?
+= Lijm vloeit in piepkleine groeven van het oppervlak en wordt dan hard. Ook trekken de deeltjes elkaar aan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klebstoff
+
+4780 Waarom trekt een magneet ijzer aan?
+= In ijzer zitten veel kleine magneetjes door elkaar. Bij een magneet gaan ze één kant op staan en worden ze aangetrokken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
+
+4781 Waarom zitten er gaten in kaas?
+= Bij het rijpen maken bacteriën gas, en dat vormt bellen. Ook kleine hooideeltjes in de melk helpen mee.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4782 Waarom bruist bruiswater?
+~ waarom bruist spa rood
+= Er zit koolzuur onder druk in. Open je de fles, dan zakt de druk en stijgt het gas in belletjes op.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mineralwasser

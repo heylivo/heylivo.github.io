@@ -1175,7 +1175,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Feingehalt
 
 1511 Kehribar nedir?
-~ kehribar nasıl oluşur | gerçek kehribar nasıl anlaşılır | kehribar taşı
+~ gerçek kehribar nasıl anlaşılır | kehribar taşı
 = Milyonlarca yıllık, sertleşmiş ağaç reçinesi. Baltık Denizi'nde çok bulunur. Gerçeği hafiftir ve çok tuzlu suda yüzer.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Bernstein
@@ -2789,7 +2789,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Agatha_Christie
 
 2353 Savaş ve Barış'ı kim yazdı?
-~ Savaş ve Barış | Tolstoy | Anna Karenina yazarı
+~ Savaş ve Barış | Tolstoy
 = Rus Lev Tolstoy, “Anna Karenina” da onundur. “Suç ve Ceza” ise Fyodor Dostoyevski'nindir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Lew_Nikolajewitsch_Tolstoi
@@ -2903,13 +2903,13 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Michael_Jackson
 
 2372 Freddie Mercury kimdi?
-~ Freddie Mercury | Queen'in solisti | Freddie Mercury ne zaman öldü
+~ Freddie Mercury | Queen'in solisti
 = İngiliz grubu Queen'in solisti, 1946'da Zanzibar'da doğdu. 24 Kasım 1991'de öldü.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Freddie_Mercury
 
 2373 ABBA üyeleri kimler?
-~ ABBA | Waterloo şarkısı | İsveçli grup
+~ ABBA | İsveçli grup
 = İsveç'ten Agnetha, Björn, Benny ve Anni-Frid. 1974'te “Waterloo” ile Eurovision'u kazandılar.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/ABBA
@@ -2945,7 +2945,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Marilyn_Monroe
 
 2379 Lady Diana kimdi?
-~ Lady Diana | Prenses Diana | Prenses Diana ne zaman öldü
+~ Lady Diana | Prenses Diana
 = Şimdiki Kral Charles'ın ilk eşi, William ve Harry'nin annesi. 31 Ağustos 1997'de Paris'te araba kazasında öldü.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Diana,_Princess_of_Wales
@@ -6561,3 +6561,2114 @@
 = Sergio Mattarella, 2015'ten beri (Aralık 2026 itibarıyla). Hükümeti ise başbakan yönetir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sergio_Mattarella
+
+4421 Radyoyu kim icat etti?
+= Birkaç araştırmacı birlikte. Guglielmo Marconi 1901'de Atlantik üzerinden ilk sinyali gönderdi, önemli fikirler Nikola Tesla ve Heinrich Hertz'den geldi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Hörfunks
+
+4422 Buzdolabını kim icat etti?
+= Birkaç mucit. Carl von Linde 1870'lerde ilk iyi soğutma makinesini yaptı. Elektrikli buzdolabı mutfaklara 1910'dan sonra girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kühlschrank
+
+4423 Çamaşır makinesini kim icat etti?
+= Alman Jacob Christian Schäffer daha 1767'de tahtadan bir makine tanıttı. Elektrikli çamaşır makineleri yaklaşık 1905'ten beri var.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Waschmaschine
+
+4424 Barutu kim icat etti?
+= Çinliler, 1000 yıldan daha uzun süre önce. Önce havai fişek ve ateşli oklar için kullandılar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwarzpulver
+
+4425 Gözlüğü kim icat etti?
+= Adını kimse bilmiyor. İlk gözlükler 1290 civarında Kuzey İtalya'da, yakını iyi göremeyenler için yapıldı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brille
+
+4426 Pusulayı kim icat etti?
+= Çinliler yaklaşık 2000 yıl önce güneyi gösteren mıknatıslı bir kaşık biliyordu. Gemilerde pusula yaklaşık 900 yıldır kullanılıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kompass
+
+4427 Mikroskobu kim icat etti?
+= Büyük olasılıkla 1600 civarında Hollandalı gözlükçüler. Sonra Antoni van Leeuwenhoek çok iyi mikroskoplar yaptı ve bakterileri ilk gören kişi oldu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikroskop
+
+4428 Teleskobu kim icat etti?
+= Hollandalı gözlükçü Hans Lipperhey 1608'de tanıttı. Bir yıl sonra Galileo Galilei onunla gökyüzüne baktı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fernrohr
+
+4429 Paratoneri kim icat etti?
+= ABD'li Benjamin Franklin, 1750 civarında. Yıldırımın elektrik olduğunu gösterdi. Metal bir çubuk onu güvenle toprağa iletir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blitzableiter
+
+4430 Piyanoyu kim icat etti?
+= İtalyan Bartolomeo Cristofori, 1700 civarında Floransa'da. Yenilik, tellere yavaş ya da sert vuran küçük çekiçlerdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klavier
+
+4431 Çikolatayı kim icat etti?
+= İngiliz Fry şirketi 1847'de ilk tablet çikolatayı yaptı. Ondan önce çikolata yalnızca içilirdi. Kakaoyu Orta Amerika halkları çoktan biliyordu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokoladentafel
+
+4432 Tuvalet kağıdını kim icat etti?
+= Çin'de 1400 yıldan uzun süre önce bunun için kağıt kullanılıyordu. Paketle ilk satan kişi 1857'de New York'ta Joseph Gayetty oldu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toilettenpapier
+
+4433 Dizel motoru kim icat etti?
+~ rudolf diesel kimdi
+= Alman mühendis Rudolf Diesel. Patenti 1893'te aldı, 1897'de ilk motor Augsburg'da iyi çalıştı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rudolf_Diesel
+
+4434 Yara bandını kim icat etti?
+= Amerikalı Earle Dickson, 1920'de. Karısı yemek yaparken sık sık parmaklarını yaralıyordu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pflaster_(Verband)
+
+4435 Mikrodalga fırını kim icat etti?
+= Amerikalı Percy Spencer, 1945'te. Bir radar üzerinde çalışırken cebindeki çikolata eridi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikrowellenherd
+
+4436 Tükenmez kalemi kim icat etti?
+= Macar László Bíró, 1938'de. Gazeteciydi ve bulaşan mürekkepten rahatsızdı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kugelschreiber
+
+4437 Kurşun kalemi kim icat etti?
+~ kurşun kalem neyden yapılır
+= 1560 civarında İngiltere'de yazmak için saf grafit bulundu. Bugünkü grafit ve kil karışımı ucu 1795'te Fransız Nicolas Conté icat etti. İçinde hiç kurşun yoktu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bleistift
+
+4438 Saati kim icat etti?
+= Tek bir kişi değil. Güneş saatleri eski Mısır'da vardı, kulelerdeki çarklı saatler yaklaşık 1300'den beri var. Sarkaçlı saati 1656'da Christiaan Huygens yaptı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uhr
+
+4439 Satrancı kim icat etti?
+~ satranç nereden geliyor
+= Mucidi bilinmiyor. Oyun yaklaşık 1500 yıl önce Hindistan'da doğdu ve İran üzerinden Avrupa'ya geldi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Schachspiels
+
+4440 Basketbolu kim icat etti?
+= Öğretmen James Naismith, 1891'de ABD'de. Salonda oynanacak bir oyun arıyordu ve iki şeftali sepeti astı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Basketball
+
+4441 Futbolu kim icat etti?
+= Çin'de 2000 yıldan uzun süre önce ayakla top oynanıyordu. Bugünkü kurallar 1863'te İngiltere'de yazıldı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Fußballs
+
+4442 Patates kızartmasını kim icat etti?
+= Belçika ve Fransa bunu paylaşamıyor. 1800 civarında Paris köprülerinde satılıyordu, Belçika'da ise ulusal yemek sayılır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pommes_frites
+
+4443 Kruvasanı kim icat etti?
+~ kruvasan nereden geliyor
+= Viyana'nın "kipferl" çöreğinden gelir. Avusturyalı August Zang onu 1838 civarında Paris'te tanıttı, orada kat kat hamurlu oldu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Croissant
+
+4444 Robotu kim icat etti?
+~ robot kelimesi nereden geliyor
+= Kelime, Çek yazar Karel Čapek'in 1920 tarihli bir oyunundan gelir. İlk sanayi robotu 1961'de General Motors'ta çalıştı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Roboter
+
+4445 Aşıyı kim icat etti?
+= İngiliz doktor Edward Jenner, 1796'da. Bir çocuğu zararsız inek çiçeğiyle tehlikeli çiçek hastalığından korudu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Impfung
+
+4446 Akıllı telefonu kim icat etti?
+~ ilk akıllı telefon hangisiydi
+= Bu türün ilki 1994'te IBM'in "Simon" cihazıydı. Akıllı telefonlar 2007'de Apple'ın iPhone'uyla yaygınlaştı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smartphone
+
+4447 Paraşütü kim icat etti?
+= Leonardo da Vinci 1485 civarında bir tane çizdi. Balondan ilk atlayışı 1797'de Paris'te Fransız André-Jacques Garnerin yaptı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fallschirm
+
+4448 Kahve makinesini kim icat etti?
+~ kahve filtresini kim icat etti
+= Kağıt filtreyi 1908'de Dresden'de Melitta Bentz buldu, ilkin okul defterindeki kurutma kağıdıyla. Espresso makinesi İtalya'dan gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeefilter
+
+4449 Roketi kim icat etti?
+= Çin'de yaklaşık 800 yıl önce barutlu roketler vardı. Sıvı yakıtlı ilk roketi 1926'da ABD'de Robert Goddard fırlattı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rakete
+
+4450 Nilüferler tablosunu kim yaptı?
+= Fransız Claude Monet (1840-1926). Onları Giverny'deki bahçesinde yaklaşık 250 kez resmetti.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seerosen_(Monet)
+
+4451 Define Adası'nı kim yazdı?
+= İskoç Robert Louis Stevenson, 1883'te. "Dr. Jekyll ve Bay Hyde" da onun eseridir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Schatzinsel
+
+4452 Orman Çocuğu'nu kim yazdı?
+~ orman kitabını kim yazdı
+= İngiliz Rudyard Kipling, 1894'te. Hindistan'da doğdu ve 1907'de Nobel Edebiyat Ödülü'nü aldı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Dschungelbuch
+
+4453 Peter Pan'ı kim yazdı?
+= İskoç James Matthew Barrie. 1904'te Londra'da tiyatro oyunu, 1911'de kitap oldu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Peter_Pan
+
+4454 Zorba'yı kim yazdı?
+~ nikos kazancakis kimdi
+= Giritli Nikos Kazancakis, 1946'da. 1964 filminde Zorba'yı Anthony Quinn oynar, müziği Mikis Theodorakis'indir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alexis_Sorbas
+
+4455 Für Elise'yi kim besteledi?
+= Ludwig van Beethoven, 1810'da. Elise'nin kim olduğunu bugün bile kimse kesin bilmiyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Für_Elise
+
+4456 Carmen operasını kim besteledi?
+= Opera Fransız Georges Bizet'nindir, 1875. Hikâye Prosper Mérimée'nin bir novellasından gelir ve Sevilla'da geçer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Carmen
+
+4457 Marseillaise'i kim yazdı?
+~ fransa'nın milli marşı nedir
+= Subay Claude Joseph Rouget de Lisle, 1792'de Strazburg'da. Fransa'nın milli marşıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marseillaise
+
+4458 Verdi kimdi?
+~ aida'yı kim besteledi
+= İtalyan besteci, 1813-1901. "Aida", "La Traviata", "Rigoletto" ve "Nabucco" operaları onundur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Giuseppe_Verdi
+
+4459 Maria Callas kimdi?
+= Yunan opera sanatçısı (1923-1977), New York'ta doğdu. Ona "La Divina", yani ilahi kadın denirdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maria_Callas
+
+4460 Mikis Theodorakis kimdi?
+~ sirtakiyi kim besteledi
+= Yunan besteci (1925-2021). "Zorba" filminin müziğini yazdı ve askeri diktatörlüğe karşı mücadele etti.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikis_Theodorakis
+
+4461 Edith Piaf kimdi?
+= Fransız şarkıcı (1915-1963), lakabı "Kaldırım Serçesi". "La vie en rose" ve "Non, je ne regrette rien" ünlüdür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Édith_Piaf
+
+4462 Pisagor kimdi?
+= Sisam adasından bir Yunan filozof (MÖ yaklaşık 570 - 510 sonrası). Dik üçgen teoremi onun adını taşır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pythagoras
+
+4463 Öklid kimdi?
+= MÖ 300 civarında İskenderiye'de yaşayan Yunan matematikçi. "Elementler" kitabı 2000 yıldan uzun süre geometri ders kitabı oldu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Euklid
+
+4464 Altın elementinin simgesi nedir?
+~ Altın sembolü | Au hangi element
+= Au. Periyodik tabloda 79 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gold
+
+4465 Gümüş elementinin simgesi nedir?
+~ Gümüş sembolü | Ag hangi element
+= Ag. Periyodik tabloda 47 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Silber
+
+4466 Demir elementinin simgesi nedir?
+~ Demir sembolü | Fe hangi element
+= Fe. Periyodik tabloda 26 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eisen
+
+4467 Bakır elementinin simgesi nedir?
+~ Bakır sembolü | Cu hangi element
+= Cu. Periyodik tabloda 29 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kupfer
+
+4468 Oksijen elementinin simgesi nedir?
+~ Oksijen sembolü | O hangi element
+= O. Periyodik tabloda 8 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sauerstoff
+
+4469 Hidrojen elementinin simgesi nedir?
+~ Hidrojen sembolü | H hangi element
+= H. Periyodik tabloda 1 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
+
+4470 Azot elementinin simgesi nedir?
+~ Azot sembolü | N hangi element
+= N. Periyodik tabloda 7 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stickstoff
+
+4471 Karbon elementinin simgesi nedir?
+~ Karbon sembolü | C hangi element
+= C. Periyodik tabloda 6 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoff
+
+4472 Sodyum elementinin simgesi nedir?
+~ Sodyum sembolü | Na hangi element
+= Na. Periyodik tabloda 11 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Natrium
+
+4473 Potasyum elementinin simgesi nedir?
+~ Potasyum sembolü | K hangi element
+= K. Periyodik tabloda 19 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kalium
+
+4474 Kalsiyum elementinin simgesi nedir?
+~ Kalsiyum sembolü | Ca hangi element
+= Ca. Periyodik tabloda 20 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Calcium
+
+4475 Magnezyum elementinin simgesi nedir?
+~ Magnezyum sembolü | Mg hangi element
+= Mg. Periyodik tabloda 12 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magnesium
+
+4476 Kurşun elementinin simgesi nedir?
+~ Kurşun sembolü | Pb hangi element
+= Pb. Periyodik tabloda 82 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blei
+
+4477 Kalay elementinin simgesi nedir?
+~ Kalay sembolü | Sn hangi element
+= Sn. Periyodik tabloda 50 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zinn
+
+4478 Çinko elementinin simgesi nedir?
+~ Çinko sembolü | Zn hangi element
+= Zn. Periyodik tabloda 30 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zink
+
+4479 Cıva elementinin simgesi nedir?
+~ Cıva sembolü | Hg hangi element
+= Hg. Periyodik tabloda 80 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quecksilber
+
+4480 Alüminyum elementinin simgesi nedir?
+~ Alüminyum sembolü | Al hangi element
+= Al. Periyodik tabloda 13 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aluminium
+
+4481 Platin elementinin simgesi nedir?
+~ Platin sembolü | Pt hangi element
+= Pt. Periyodik tabloda 78 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Platin
+
+4482 Uranyum elementinin simgesi nedir?
+~ Uranyum sembolü | U hangi element
+= U. Periyodik tabloda 92 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uran
+
+4483 Helyum elementinin simgesi nedir?
+~ Helyum sembolü | He hangi element
+= He. Periyodik tabloda 2 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Helium
+
+4484 Kükürt elementinin simgesi nedir?
+~ Kükürt sembolü | S hangi element
+= S. Periyodik tabloda 16 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwefel
+
+4485 Fosfor elementinin simgesi nedir?
+~ Fosfor sembolü | P hangi element
+= P. Periyodik tabloda 15 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Phosphor
+
+4486 Klor elementinin simgesi nedir?
+~ Klor sembolü | Cl hangi element
+= Cl. Periyodik tabloda 17 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chlor
+
+4487 İyot elementinin simgesi nedir?
+~ İyot sembolü | I hangi element
+= I. Periyodik tabloda 53 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Iod
+
+4488 Neon elementinin simgesi nedir?
+~ Neon sembolü | Ne hangi element
+= Ne. Periyodik tabloda 10 numaralı element.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Neon
+
+4489 Thames Nehri kaç kilometre?
+~ Thames Nehri uzunluğu
+= Yaklaşık 346 kilometre. Londra'dan geçip Kuzey Denizi'ne dökülür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Themse
+
+4490 Seine Nehri kaç kilometre?
+~ Seine Nehri uzunluğu
+= Yaklaşık 777 kilometre. Paris'ten geçer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seine
+
+4491 Volga Nehri kaç kilometre?
+~ Volga Nehri uzunluğu
+= Yaklaşık 3.530 kilometre. Avrupa'nın en uzun nehridir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolga
+
+4492 Mississippi Nehri kaç kilometre?
+~ Mississippi Nehri uzunluğu
+= Yaklaşık 3.770 kilometre. ABD'den geçip Meksika Körfezi'ne dökülür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mississippi_River
+
+4493 Oder Nehri kaç kilometre?
+~ Oder Nehri uzunluğu
+= Yaklaşık 850 kilometre. Almanya ile Polonya sınırının bir bölümünü oluşturur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oder
+
+4494 Vistül Nehri kaç kilometre?
+~ Vistül Nehri uzunluğu
+= Yaklaşık 1.047 kilometre. Polonya'nın en uzun nehridir, Krakov ve Varşova'dan geçer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weichsel
+
+4495 Po Nehri kaç kilometre?
+~ Po Nehri uzunluğu
+= Yaklaşık 652 kilometre. İtalya'nın en uzun nehridir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Po_(Fluss)
+
+4496 Tejo Nehri kaç kilometre?
+~ Tejo Nehri uzunluğu
+= Yaklaşık 1.007 kilometre. Lizbon'da Atlas Okyanusu'na dökülür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tajo
+
+4497 Loire Nehri kaç kilometre?
+~ Loire Nehri uzunluğu
+= Yaklaşık 1.006 kilometre. Fransa'nın en uzun nehridir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Loire
+
+4498 Ganj Nehri kaç kilometre?
+~ Ganj Nehri uzunluğu
+= Yaklaşık 2.600 kilometre. Hindular için kutsaldır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ganges
+
+4499 Yangtze Nehri kaç kilometre?
+~ Yangtze Nehri uzunluğu
+= Yaklaşık 6.300 kilometre. Asya'nın en uzun nehridir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jangtsekiang
+
+4500 Fırat Nehri kaç kilometre?
+~ Fırat Nehri uzunluğu
+= Yaklaşık 2.800 kilometre. Türkiye, Suriye ve Irak'tan geçer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Euphrat
+
+4501 Aliakmonas Nehri kaç kilometre?
+~ Aliakmonas Nehri uzunluğu
+= Yaklaşık 297 kilometre. Tamamı Yunanistan'da olan en uzun nehirdir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aliakmonas
+
+4502 Etna Yanardağı kaç metre?
+~ Etna Yanardağı yüksekliği
+= 3.400 metre. Sicilya'daki yanardağ Avrupa'nın en yüksek aktif yanardağıdır. Patlamalar yüksekliğini değiştirir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ätna
+
+4503 Vezüv Yanardağı kaç metre?
+~ Vezüv Yanardağı yüksekliği
+= 1.281 metre. Napoli yakınındadır. 79 yılında Pompeii'yi gömdü.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vesuv
+
+4504 Fuji Dağı kaç metre?
+~ Fuji Dağı yüksekliği
+= 3.776 metre. Japonya'nın en yüksek dağıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fuji_(Vulkan)
+
+4505 Ağrı Dağı kaç metre?
+~ Ağrı Dağı yüksekliği
+= 5.137 metre. Türkiye'nin en yüksek dağıdır. Nuh'un gemisinin orada karaya oturduğu anlatılır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ararat
+
+4506 Teide Yanardağı kaç metre?
+~ Teide Yanardağı yüksekliği
+= 3.715 metre. Tenerife'deki yanardağ İspanya'nın en yüksek dağıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Teide
+
+4507 Elbruz Dağı kaç metre?
+~ Elbruz Dağı yüksekliği
+= 5.642 metre. Rusya'da, Kafkasya'dadır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elbrus
+
+4508 K2 Dağı kaç metre?
+~ K2 Dağı yüksekliği
+= 8.611 metre. Dünyanın en yüksek ikinci dağıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K2
+
+4509 Aconcagua Dağı kaç metre?
+~ Aconcagua Dağı yüksekliği
+= 6.961 metre. Arjantin'dedir ve Amerika'nın en yüksek dağıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aconcagua
+
+4510 Psiloritis Dağı kaç metre?
+~ Psiloritis Dağı yüksekliği
+= 2.456 metre. Girit'in en yüksek dağıdır, İda da denir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Psiloritis
+
+4511 Parnasos Dağı kaç metre?
+~ Parnasos Dağı yüksekliği
+= 2.457 metre. Delfi yakınındadır, ilham perilerinin dağıydı. Bugün orada kayak yapılır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Parnass
+
+4512 Aynaroz Dağı kaç metre?
+~ Aynaroz Dağı yüksekliği
+= 2.033 metre. Orada 20 manastır var. Kadınların girmesi yasaktır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Athos
+
+4513 Empire State Binası kaç metre?
+~ Empire State Binası yüksekliği
+= 443 metre. Bu antenle birlikte. New York'ta 1931'de açıldı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Empire_State_Building
+
+4514 Big Ben kaç metre?
+~ Big Ben yüksekliği
+= 96 metre. Aslında yalnızca çanın adıdır, kulenin adı Elizabeth Tower'dır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Big_Ben
+
+4516 Sicilya ne kadar büyük?
+~ Sicilya nüfusu
+= Yaklaşık 25.700 kilometrekare. Orada yaklaşık 4.800.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sizilien
+
+4517 Sardinya ne kadar büyük?
+~ Sardinya nüfusu
+= Yaklaşık 24.000 kilometrekare. Orada yaklaşık 1.600.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sardinien
+
+4518 Korsika ne kadar büyük?
+~ Korsika nüfusu
+= Yaklaşık 8.700 kilometrekare. Orada yaklaşık 350.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Korsika
+
+4520 Rodos ne kadar büyük?
+~ Rodos nüfusu
+= Yaklaşık 1.400 kilometrekare. Orada yaklaşık 125.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rhodos
+
+4521 Korfu ne kadar büyük?
+~ Korfu nüfusu
+= Yaklaşık 590 kilometrekare. Orada yaklaşık 100.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Korfu
+
+4522 Midilli ne kadar büyük?
+~ Midilli nüfusu
+= Yaklaşık 1.630 kilometrekare. Orada yaklaşık 83.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lesbos
+
+4523 Eğriboz ne kadar büyük?
+~ Eğriboz nüfusu
+= Yaklaşık 3.700 kilometrekare. Orada yaklaşık 200.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Euböa
+
+4524 İstanköy ne kadar büyük?
+~ İstanköy nüfusu
+= Yaklaşık 290 kilometrekare. Orada yaklaşık 37.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kos
+
+4525 Santorini ne kadar büyük?
+~ Santorini nüfusu
+= Yaklaşık 76 kilometrekare. Orada yaklaşık 15.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Santorin
+
+4526 Mikonos ne kadar büyük?
+~ Mikonos nüfusu
+= Yaklaşık 86 kilometrekare. Orada yaklaşık 10.700 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mykonos
+
+4527 Zakintos ne kadar büyük?
+~ Zakintos nüfusu
+= Yaklaşık 405 kilometrekare. Orada yaklaşık 41.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zakynthos
+
+4528 Kefalonya ne kadar büyük?
+~ Kefalonya nüfusu
+= Yaklaşık 780 kilometrekare. Orada yaklaşık 36.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kefalonia
+
+4529 Nakşa ne kadar büyük?
+~ Nakşa nüfusu
+= Yaklaşık 430 kilometrekare. Orada yaklaşık 20.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Naxos
+
+4530 Sisam ne kadar büyük?
+~ Sisam nüfusu
+= Yaklaşık 480 kilometrekare. Orada yaklaşık 33.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Samos
+
+4531 Sakız Adası ne kadar büyük?
+~ Sakız Adası nüfusu
+= Yaklaşık 840 kilometrekare. Orada yaklaşık 50.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chios
+
+4532 Taşoz ne kadar büyük?
+~ Taşoz nüfusu
+= Yaklaşık 380 kilometrekare. Orada yaklaşık 13.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Thasos
+
+4533 Limni ne kadar büyük?
+~ Limni nüfusu
+= Yaklaşık 480 kilometrekare. Orada yaklaşık 16.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Limnos
+
+4534 Mayorka ne kadar büyük?
+~ Mayorka nüfusu
+= Yaklaşık 3.640 kilometrekare. Orada yaklaşık 950.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mallorca
+
+4535 İbiza ne kadar büyük?
+~ İbiza nüfusu
+= Yaklaşık 570 kilometrekare. Orada yaklaşık 160.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ibiza
+
+4536 Tenerife ne kadar büyük?
+~ Tenerife nüfusu
+= Yaklaşık 2.030 kilometrekare. Orada yaklaşık 950.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Teneriffa
+
+4537 Madeira ne kadar büyük?
+~ Madeira nüfusu
+= Yaklaşık 740 kilometrekare. Orada yaklaşık 250.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Madeira
+
+4538 Rügen Adası ne kadar büyük?
+~ Rügen Adası nüfusu
+= Yaklaşık 930 kilometrekare. Orada yaklaşık 62.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rügen
+
+4539 Sylt Adası ne kadar büyük?
+~ Sylt Adası nüfusu
+= Yaklaşık 99 kilometrekare. Orada yaklaşık 18.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sylt
+
+4540 Bali ne kadar büyük?
+~ Bali nüfusu
+= Yaklaşık 5.600 kilometrekare. Orada yaklaşık 4.400.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bali
+
+4541 Grönland ne kadar büyük?
+~ Grönland nüfusu
+= Yaklaşık 2.166.000 kilometrekare. Orada yaklaşık 57.000 kişi yaşıyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grönland
+
+4542 Gülün Adı kitabını kim yazdı?
+~ Gülün Adı yazarı
+= Umberto Eco, 1980.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Name_der_Rose
+
+4543 Sefiller kitabını kim yazdı?
+~ Sefiller yazarı
+= Victor Hugo, 1862.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Elenden
+
+4544 Notre Dame'ın Kamburu kitabını kim yazdı?
+~ Notre Dame'ın Kamburu yazarı
+= Victor Hugo, 1831.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Glöckner_von_Notre-Dame
+
+4545 Üç Silahşörler kitabını kim yazdı?
+~ Üç Silahşörler yazarı
+= Alexandre Dumas, 1844.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_drei_Musketiere
+
+4546 Monte Kristo Kontu kitabını kim yazdı?
+~ Monte Kristo Kontu yazarı
+= Alexandre Dumas, 1846.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Graf_von_Monte_Christo
+
+4547 Suç ve Ceza kitabını kim yazdı?
+~ Suç ve Ceza yazarı
+= Fyodor Dostoyevski, 1866.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schuld_und_Sühne
+
+4548 Anna Karenina kitabını kim yazdı?
+~ Anna Karenina yazarı
+= Lev Tolstoy, 1877.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anna_Karenina
+
+4549 Yaşlı Adam ve Deniz kitabını kim yazdı?
+~ Yaşlı Adam ve Deniz yazarı
+= Ernest Hemingway, 1952.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_alte_Mann_und_das_Meer
+
+4550 Muhteşem Gatsby kitabını kim yazdı?
+~ Muhteşem Gatsby yazarı
+= F. Scott Fitzgerald, 1925.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_große_Gatsby
+
+4551 Gurur ve Önyargı kitabını kim yazdı?
+~ Gurur ve Önyargı yazarı
+= Jane Austen, 1813.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stolz_und_Vorurteil
+
+4552 Yüzyıllık Yalnızlık kitabını kim yazdı?
+~ Yüzyıllık Yalnızlık yazarı
+= Gabriel García Márquez, 1967.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hundert_Jahre_Einsamkeit
+
+4553 Simyacı kitabını kim yazdı?
+~ Simyacı yazarı
+= Paulo Coelho, 1988.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Alchimist_(Roman)
+
+4554 Macbeth kitabını kim yazdı?
+~ Macbeth yazarı
+= William Shakespeare, 1606 civarında.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Macbeth_(Shakespeare)
+
+4555 Çavdar Tarlasında Çocuklar kitabını kim yazdı?
+~ Çavdar Tarlasında Çocuklar yazarı
+= J. D. Salinger, 1951.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Fänger_im_Roggen
+
+4556 Tom Sawyer'ın Maceraları kitabını kim yazdı?
+~ Tom Sawyer'ın Maceraları yazarı
+= Mark Twain, 1876.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tom_Sawyer
+
+4557 Winnie the Pooh kitabını kim yazdı?
+~ Winnie the Pooh yazarı
+= A. A. Milne, 1926.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pu_der_Bär
+
+4558 Charlie'nin Çikolata Fabrikası kitabını kim yazdı?
+~ Charlie'nin Çikolata Fabrikası yazarı
+= Roald Dahl, 1964.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charlie_und_die_Schokoladenfabrik
+
+4559 Mary Poppins kitabını kim yazdı?
+~ Mary Poppins yazarı
+= Pamela L. Travers, 1934.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mary_Poppins
+
+4560 Narnia Günlükleri kitabını kim yazdı?
+~ Narnia Günlükleri yazarı
+= C. S. Lewis, 1950–1956.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Chroniken_von_Narnia
+
+4561 Açlık Oyunları kitabını kim yazdı?
+~ Açlık Oyunları yazarı
+= Suzanne Collins, 2008.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Tribute_von_Panem
+
+4562 Game of Thrones kitabını kim yazdı?
+~ Game of Thrones yazarı
+= George R. R. Martin, 1996.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Lied_von_Eis_und_Feuer
+
+4563 O adlı palyaço kitabını kim yazdı?
+~ O adlı palyaço yazarı
+= Stephen King, 1986.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Es_(Roman)
+
+4564 Da Vinci Şifresi kitabını kim yazdı?
+~ Da Vinci Şifresi yazarı
+= Dan Brown, 2003.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sakrileg_(Roman)
+
+4565 Doğu Ekspresinde Cinayet kitabını kim yazdı?
+~ Doğu Ekspresinde Cinayet yazarı
+= Agatha Christie, 1934.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mord_im_Orient-Express
+
+4566 Dorian Gray'in Portresi kitabını kim yazdı?
+~ Dorian Gray'in Portresi yazarı
+= Oscar Wilde, 1890.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Bildnis_des_Dorian_Gray
+
+4567 Cesur Yeni Dünya kitabını kim yazdı?
+~ Cesur Yeni Dünya yazarı
+= Aldous Huxley, 1932.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schöne_neue_Welt
+
+4568 Dava adlı Kafka kitabını kim yazdı?
+~ Dava adlı Kafka yazarı
+= Franz Kafka, 1925.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Prozess
+
+4569 Madame Bovary kitabını kim yazdı?
+~ Madame Bovary yazarı
+= Gustave Flaubert, 1857.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Madame_Bovary
+
+4570 Rüzgâr Gibi Geçti kitabını kim yazdı?
+~ Rüzgâr Gibi Geçti yazarı
+= Margaret Mitchell, 1936.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vom_Winde_verweht
+
+4571 Titanic filmini kim yönetti?
+~ Titanic yönetmeni | Titanic filmi
+= James Cameron. Film 1997 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Titanic_(1997)
+
+4572 Avatar filmini kim yönetti?
+~ Avatar yönetmeni | Avatar filmi
+= James Cameron. Film 2009 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Avatar_–_Aufbruch_nach_Pandora
+
+4573 Yıldız Savaşları filmini kim yönetti?
+~ Yıldız Savaşları yönetmeni | Yıldız Savaşları filmi
+= George Lucas. Film 1977 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Krieg_der_Sterne
+
+4574 Baba filmini kim yönetti?
+~ Baba yönetmeni | Baba filmi
+= Francis Ford Coppola. Film 1972 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Pate_(Film)
+
+4575 Pulp Fiction filmini kim yönetti?
+~ Pulp Fiction yönetmeni | Pulp Fiction filmi
+= Quentin Tarantino. Film 1994 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pulp_Fiction
+
+4576 Forrest Gump filmini kim yönetti?
+~ Forrest Gump yönetmeni | Forrest Gump filmi
+= Robert Zemeckis. Film 1994 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Forrest_Gump
+
+4577 Geleceğe Dönüş filmini kim yönetti?
+~ Geleceğe Dönüş yönetmeni | Geleceğe Dönüş filmi
+= Robert Zemeckis. Film 1985 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zurück_in_die_Zukunft
+
+4578 E.T. filmini kim yönetti?
+~ E.T. yönetmeni | E.T. filmi
+= Steven Spielberg. Film 1982 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E._T._–_Der_Außerirdische
+
+4579 Denizin Dişleri filmini kim yönetti?
+~ Denizin Dişleri yönetmeni | Denizin Dişleri filmi
+= Steven Spielberg. Film 1975 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_weiße_Hai
+
+4580 Jurassic Park filmini kim yönetti?
+~ Jurassic Park yönetmeni | Jurassic Park filmi
+= Steven Spielberg. Film 1993 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jurassic_Park_(Film)
+
+4581 Schindler'in Listesi filmini kim yönetti?
+~ Schindler'in Listesi yönetmeni | Schindler'in Listesi filmi
+= Steven Spielberg. Film 1993 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schindlers_Liste
+
+4582 Matrix filmini kim yönetti?
+~ Matrix yönetmeni | Matrix filmi
+= Lana ve Lilly Wachowski. Film 1999 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matrix_(Film)
+
+4583 Başlangıç filmini kim yönetti?
+~ Başlangıç yönetmeni | Başlangıç filmi
+= Christopher Nolan. Film 2010 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Inception
+
+4584 Oppenheimer filmini kim yönetti?
+~ Oppenheimer yönetmeni | Oppenheimer filmi
+= Christopher Nolan. Film 2023 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oppenheimer_(2023)
+
+4585 Gladyatör filmini kim yönetti?
+~ Gladyatör yönetmeni | Gladyatör filmi
+= Ridley Scott. Film 2000 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gladiator_(2000)
+
+4586 Yaratık filmini kim yönetti?
+~ Yaratık yönetmeni | Yaratık filmi
+= Ridley Scott. Film 1979 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alien_–_Das_unheimliche_Wesen_aus_einer_fremden_Welt
+
+4587 Kazablanka filmini kim yönetti?
+~ Kazablanka yönetmeni | Kazablanka filmi
+= Michael Curtiz. Film 1942 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Casablanca_(Film)
+
+4588 Sapık filmini kim yönetti?
+~ Sapık yönetmeni | Sapık filmi
+= Alfred Hitchcock. Film 1960 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Psycho_(1960)
+
+4589 Terminatör filmini kim yönetti?
+~ Terminatör yönetmeni | Terminatör filmi
+= James Cameron. Film 1984 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Terminator_(Film)
+
+4590 Rocky filmini kim yönetti?
+~ Rocky yönetmeni | Rocky filmi
+= John G. Avildsen. Film 1976 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rocky_(Film)
+
+4591 Hayat Güzeldir filmini kim yönetti?
+~ Hayat Güzeldir yönetmeni | Hayat Güzeldir filmi
+= Roberto Benigni. Film 1997 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Leben_ist_schön
+
+4592 Amélie filmini kim yönetti?
+~ Amélie yönetmeni | Amélie filmi
+= Jean-Pierre Jeunet. Film 2001 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_fabelhafte_Welt_der_Amélie
+
+4593 Das Boot filmini kim yönetti?
+~ Das Boot yönetmeni | Das Boot filmi
+= Wolfgang Petersen. Film 1981 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Boot_(Film)
+
+4594 Good Bye, Lenin! filmini kim yönetti?
+~ Good Bye, Lenin! yönetmeni | Good Bye, Lenin! filmi
+= Wolfgang Becker. Film 2003 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Good_Bye,_Lenin!
+
+4595 Kayıp Balık Nemo filmini kim yönetti?
+~ Kayıp Balık Nemo yönetmeni | Kayıp Balık Nemo filmi
+= Andrew Stanton. Film 2003 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Findet_Nemo
+
+4596 Oyuncak Hikâyesi filmini kim yönetti?
+~ Oyuncak Hikâyesi yönetmeni | Oyuncak Hikâyesi filmi
+= John Lasseter. Film 1995 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toy_Story
+
+4597 Shrek filmini kim yönetti?
+~ Shrek yönetmeni | Shrek filmi
+= Andrew Adamson ve Vicky Jenson. Film 2001 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Shrek_–_Der_tollkühne_Held
+
+4598 Dirty Dancing filmini kim yönetti?
+~ Dirty Dancing yönetmeni | Dirty Dancing filmi
+= Emile Ardolino. Film 1987 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dirty_Dancing
+
+4599 Pretty Woman filmini kim yönetti?
+~ Pretty Woman yönetmeni | Pretty Woman filmi
+= Garry Marshall. Film 1990 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pretty_Woman
+
+4600 Parazit filmini kim yönetti?
+~ Parazit yönetmeni | Parazit filmi
+= Bong Joon-ho. Film 2019 yılında gösterime girdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Parasite_(2019)
+
+4601 Imagine şarkısını kim söyledi?
+~ Imagine şarkısı
+= John Lennon, 1971.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Imagine_(Lied)
+
+4602 Yesterday şarkısını kim söyledi?
+~ Yesterday şarkısı
+= The Beatles, Paul McCartney, 1965.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yesterday
+
+4603 Bohemian Rhapsody şarkısını kim söyledi?
+~ Bohemian Rhapsody şarkısı
+= Queen, 1975.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bohemian_Rhapsody
+
+4604 Hey Jude şarkısını kim söyledi?
+~ Hey Jude şarkısı
+= The Beatles, 1968.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hey_Jude
+
+4605 Billie Jean şarkısını kim söyledi?
+~ Billie Jean şarkısı
+= Michael Jackson, 1982.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Billie_Jean
+
+4606 Thriller şarkısını kim söyledi?
+~ Thriller şarkısı
+= Michael Jackson, 1982.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Thriller_(Lied)
+
+4607 Dancing Queen şarkısını kim söyledi?
+~ Dancing Queen şarkısı
+= ABBA, 1976.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dancing_Queen
+
+4608 Mamma Mia şarkısını kim söyledi?
+~ Mamma Mia şarkısı
+= ABBA, 1975.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mamma_Mia_(ABBA-Lied)
+
+4609 Waterloo şarkısını kim söyledi?
+~ Waterloo şarkısı
+= ABBA, 1974.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Waterloo_(Lied)
+
+4610 Hotel California şarkısını kim söyledi?
+~ Hotel California şarkısı
+= Eagles, 1976.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hotel_California
+
+4611 Stairway to Heaven şarkısını kim söyledi?
+~ Stairway to Heaven şarkısı
+= Led Zeppelin, 1971.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stairway_to_Heaven
+
+4612 Smells Like Teen Spirit şarkısını kim söyledi?
+~ Smells Like Teen Spirit şarkısı
+= Nirvana, 1991.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smells_Like_Teen_Spirit
+
+4613 Like a Virgin şarkısını kim söyledi?
+~ Like a Virgin şarkısı
+= Madonna, 1984.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Like_a_Virgin
+
+4614 I Will Always Love You şarkısını kim söyledi?
+~ I Will Always Love You şarkısı
+= Dolly Parton, Whitney Houston, 1974, 1992.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/I_Will_Always_Love_You
+
+4615 My Heart Will Go On şarkısını kim söyledi?
+~ My Heart Will Go On şarkısı
+= Céline Dion, 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/My_Heart_Will_Go_On
+
+4616 No Woman, No Cry şarkısını kim söyledi?
+~ No Woman, No Cry şarkısı
+= Bob Marley, 1974.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/No_Woman,_No_Cry
+
+4617 Volare şarkısını kim söyledi?
+~ Volare şarkısı
+= Domenico Modugno, 1958.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Volare_(Lied)
+
+4618 99 Luftballons şarkısını kim söyledi?
+~ 99 Luftballons şarkısı
+= Nena, 1983.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/99_Luftballons
+
+4619 Atemlos durch die Nacht şarkısını kim söyledi?
+~ Atemlos durch die Nacht şarkısı
+= Helene Fischer, 2013.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atemlos_durch_die_Nacht
+
+4620 All I Want for Christmas Is You şarkısını kim söyledi?
+~ All I Want for Christmas Is You şarkısı
+= Mariah Carey, 1994.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/All_I_Want_for_Christmas_Is_You
+
+4621 Shape of You şarkısını kim söyledi?
+~ Shape of You şarkısı
+= Ed Sheeran, 2017.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Shape_of_You
+
+4622 Despacito şarkısını kim söyledi?
+~ Despacito şarkısı
+= Luis Fonsi, Daddy Yankee, 2017.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Despacito
+
+4623 Rolling in the Deep şarkısını kim söyledi?
+~ Rolling in the Deep şarkısı
+= Adele, 2010.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rolling_in_the_Deep
+
+4624 Wonderwall şarkısını kim söyledi?
+~ Wonderwall şarkısı
+= Oasis, 1995.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wonderwall
+
+4625 Satisfaction şarkısını kim söyledi?
+~ Satisfaction şarkısı
+= The Rolling Stones, 1965.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Satisfaction
+
+4626 What a Wonderful World şarkısını kim söyledi?
+~ What a Wonderful World şarkısı
+= Louis Armstrong, 1967.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/What_a_Wonderful_World
+
+4627 My Way şarkısını kim söyledi?
+~ My Way şarkısı
+= Frank Sinatra, 1969.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/My_Way
+
+4628 Knockin' on Heaven's Door şarkısını kim söyledi?
+~ Knockin' on Heaven's Door şarkısı
+= Bob Dylan, 1973.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Knockin’_on_Heaven’s_Door
+
+4629 Gangnam Style şarkısını kim söyledi?
+~ Gangnam Style şarkısı
+= Psy, 2012.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gangnam_Style
+
+4630 Albert Einstein ne zaman doğdu?
+~ Albert Einstein ne zaman öldü
+= Doğum: 14 Mart 1879. Ölüm: 18 Nisan 1955.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
+
+4631 Mozart ne zaman doğdu?
+~ Mozart ne zaman öldü
+= Doğum: 27 Ocak 1756. Ölüm: 5 Aralık 1791.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
+
+4632 Goethe ne zaman doğdu?
+~ Goethe ne zaman öldü
+= Doğum: 28 Ağustos 1749. Ölüm: 22 Mart 1832.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe
+
+4633 Friedrich Schiller ne zaman doğdu?
+~ Friedrich Schiller ne zaman öldü
+= Doğum: 10 Kasım 1759. Ölüm: 9 Mayıs 1805.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friedrich_Schiller
+
+4634 Napolyon ne zaman doğdu?
+~ Napolyon ne zaman öldü
+= Doğum: 15 Ağustos 1769. Ölüm: 5 Mayıs 1821.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Napoleon_Bonaparte
+
+4635 Leonardo da Vinci ne zaman doğdu?
+~ Leonardo da Vinci ne zaman öldü
+= Doğum: 15 Nisan 1452. Ölüm: 2 Mayıs 1519.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leonardo_da_Vinci
+
+4636 Michelangelo ne zaman doğdu?
+~ Michelangelo ne zaman öldü
+= Doğum: 6 Mart 1475. Ölüm: 18 Şubat 1564.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Michelangelo
+
+4637 Pablo Picasso ne zaman doğdu?
+~ Pablo Picasso ne zaman öldü
+= Doğum: 25 Ekim 1881. Ölüm: 8 Nisan 1973.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pablo_Picasso
+
+4638 Vincent van Gogh ne zaman doğdu?
+~ Vincent van Gogh ne zaman öldü
+= Doğum: 30 Mart 1853. Ölüm: 29 Temmuz 1890.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vincent_van_Gogh
+
+4639 Isaac Newton ne zaman doğdu?
+~ Isaac Newton ne zaman öldü
+= Doğum: 4 Ocak 1643. Ölüm: 31 Mart 1727.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Isaac_Newton
+
+4640 Galileo Galilei ne zaman doğdu?
+~ Galileo Galilei ne zaman öldü
+= Doğum: 15 Şubat 1564. Ölüm: 8 Ocak 1642.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Galileo_Galilei
+
+4641 Charles Darwin ne zaman doğdu?
+~ Charles Darwin ne zaman öldü
+= Doğum: 12 Şubat 1809. Ölüm: 19 Nisan 1882.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charles_Darwin
+
+4642 Nikola Tesla ne zaman doğdu?
+~ Nikola Tesla ne zaman öldü
+= Doğum: 10 Temmuz 1856. Ölüm: 7 Ocak 1943.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nikola_Tesla
+
+4643 Stephen Hawking ne zaman doğdu?
+~ Stephen Hawking ne zaman öldü
+= Doğum: 8 Ocak 1942. Ölüm: 14 Mart 2018.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stephen_Hawking
+
+4644 Martin Luther ne zaman doğdu?
+~ Martin Luther ne zaman öldü
+= Doğum: 10 Kasım 1483. Ölüm: 18 Şubat 1546.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin_Luther
+
+4645 Martin Luther King ne zaman doğdu?
+~ Martin Luther King ne zaman öldü
+= Doğum: 15 Ocak 1929. Ölüm: 4 Nisan 1968.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin_Luther_King
+
+4646 Mahatma Gandhi ne zaman doğdu?
+~ Mahatma Gandhi ne zaman öldü
+= Doğum: 2 Ekim 1869. Ölüm: 30 Ocak 1948.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi
+
+4647 Nelson Mandela ne zaman doğdu?
+~ Nelson Mandela ne zaman öldü
+= Doğum: 18 Temmuz 1918. Ölüm: 5 Aralık 2013.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nelson_Mandela
+
+4648 John F. Kennedy ne zaman doğdu?
+~ John F. Kennedy ne zaman öldü
+= Doğum: 29 Mayıs 1917. Ölüm: 22 Kasım 1963.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/John_F._Kennedy
+
+4649 Abraham Lincoln ne zaman doğdu?
+~ Abraham Lincoln ne zaman öldü
+= Doğum: 12 Şubat 1809. Ölüm: 15 Nisan 1865.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Abraham_Lincoln
+
+4650 Winston Churchill ne zaman doğdu?
+~ Winston Churchill ne zaman öldü
+= Doğum: 30 Kasım 1874. Ölüm: 24 Ocak 1965.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Winston_Churchill
+
+4651 Konrad Adenauer ne zaman doğdu?
+~ Konrad Adenauer ne zaman öldü
+= Doğum: 5 Ocak 1876. Ölüm: 19 Nisan 1967.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Konrad_Adenauer
+
+4652 Sigmund Freud ne zaman doğdu?
+~ Sigmund Freud ne zaman öldü
+= Doğum: 6 Mayıs 1856. Ölüm: 23 Eylül 1939.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sigmund_Freud
+
+4653 Immanuel Kant ne zaman doğdu?
+~ Immanuel Kant ne zaman öldü
+= Doğum: 22 Nisan 1724. Ölüm: 12 Şubat 1804.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Immanuel_Kant
+
+4654 Karl Marx ne zaman doğdu?
+~ Karl Marx ne zaman öldü
+= Doğum: 5 Mayıs 1818. Ölüm: 14 Mart 1883.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karl_Marx
+
+4655 Elvis Presley ne zaman doğdu?
+~ Elvis Presley ne zaman öldü
+= Doğum: 8 Ocak 1935. Ölüm: 16 Ağustos 1977.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elvis_Presley
+
+4656 Michael Jackson ne zaman doğdu?
+~ Michael Jackson ne zaman öldü
+= Doğum: 29 Ağustos 1958. Ölüm: 25 Haziran 2009.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Michael_Jackson
+
+4657 John Lennon ne zaman doğdu?
+~ John Lennon ne zaman öldü
+= Doğum: 9 Ekim 1940. Ölüm: 8 Aralık 1980.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/John_Lennon
+
+4658 Freddie Mercury ne zaman doğdu?
+~ Freddie Mercury ne zaman öldü
+= Doğum: 5 Eylül 1946. Ölüm: 24 Kasım 1991.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Freddie_Mercury
+
+4659 Bob Marley ne zaman doğdu?
+~ Bob Marley ne zaman öldü
+= Doğum: 6 Şubat 1945. Ölüm: 11 Mayıs 1981.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bob_Marley
+
+4660 Charlie Chaplin ne zaman doğdu?
+~ Charlie Chaplin ne zaman öldü
+= Doğum: 16 Nisan 1889. Ölüm: 25 Aralık 1977.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charlie_Chaplin
+
+4661 Walt Disney ne zaman doğdu?
+~ Walt Disney ne zaman öldü
+= Doğum: 5 Aralık 1901. Ölüm: 15 Aralık 1966.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Walt_Disney
+
+4662 Pelé ne zaman doğdu?
+~ Pelé ne zaman öldü
+= Doğum: 23 Ekim 1940. Ölüm: 29 Aralık 2022.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pelé
+
+4663 Diego Maradona ne zaman doğdu?
+~ Diego Maradona ne zaman öldü
+= Doğum: 30 Ekim 1960. Ölüm: 25 Kasım 2020.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diego_Maradona
+
+4664 Franz Kafka ne zaman doğdu?
+~ Franz Kafka ne zaman öldü
+= Doğum: 3 Temmuz 1883. Ölüm: 3 Haziran 1924.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Franz_Kafka
+
+4665 Steve Jobs ne zaman doğdu?
+~ Steve Jobs ne zaman öldü
+= Doğum: 24 Şubat 1955. Ölüm: 5 Ekim 2011.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steve_Jobs
+
+4666 Marie Curie ne zaman doğdu?
+~ Marie Curie ne zaman öldü
+= Doğum: 7 Kasım 1867. Ölüm: 4 Temmuz 1934.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marie_Curie
+
+4667 Frida Kahlo ne zaman doğdu?
+~ Frida Kahlo ne zaman öldü
+= Doğum: 6 Temmuz 1907. Ölüm: 13 Temmuz 1954.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frida_Kahlo
+
+4668 Rahibe Teresa ne zaman doğdu?
+~ Rahibe Teresa ne zaman öldü
+= Doğum: 26 Ağustos 1910. Ölüm: 5 Eylül 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mutter_Teresa
+
+4669 Marilyn Monroe ne zaman doğdu?
+~ Marilyn Monroe ne zaman öldü
+= Doğum: 1 Haziran 1926. Ölüm: 4 Ağustos 1962.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marilyn_Monroe
+
+4670 Prenses Diana ne zaman doğdu?
+~ Prenses Diana ne zaman öldü
+= Doğum: 1 Temmuz 1961. Ölüm: 31 Ağustos 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diana,_Princess_of_Wales
+
+4671 Kraliçe İkinci Elizabeth ne zaman doğdu?
+~ Kraliçe İkinci Elizabeth ne zaman öldü
+= Doğum: 21 Nisan 1926. Ölüm: 8 Eylül 2022.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elisabeth_II.
+
+4672 Agatha Christie ne zaman doğdu?
+~ Agatha Christie ne zaman öldü
+= Doğum: 15 Eylül 1890. Ölüm: 12 Ocak 1976.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Agatha_Christie
+
+4673 Audrey Hepburn ne zaman doğdu?
+~ Audrey Hepburn ne zaman öldü
+= Doğum: 4 Mayıs 1929. Ölüm: 20 Ocak 1993.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Audrey_Hepburn
+
+4674 Tina Turner ne zaman doğdu?
+~ Tina Turner ne zaman öldü
+= Doğum: 26 Kasım 1939. Ölüm: 24 Mayıs 2023.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tina_Turner
+
+4675 Whitney Houston ne zaman doğdu?
+~ Whitney Houston ne zaman öldü
+= Doğum: 9 Ağustos 1963. Ölüm: 11 Şubat 2012.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Whitney_Houston
+
+4676 Amy Winehouse ne zaman doğdu?
+~ Amy Winehouse ne zaman öldü
+= Doğum: 14 Eylül 1983. Ölüm: 23 Temmuz 2011.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Amy_Winehouse
+
+4677 Örümcek korkusuna ne denir?
+~ araknofobi nedir
+= Araknofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arachnophobie
+
+4678 Kapalı alan korkusuna ne denir?
+~ klostrofobi nedir
+= Klostrofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klaustrophobie
+
+4679 Açık alan korkusuna ne denir?
+~ agorafobi nedir
+= Agorafobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Agoraphobie
+
+4680 Yükseklik korkusuna ne denir?
+~ akrofobi nedir
+= Akrofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akrophobie
+
+4681 Uçma korkusuna ne denir?
+~ aviofobi nedir
+= Aviofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aviophobie
+
+4682 Yılan korkusuna ne denir?
+~ ofidyofobi nedir
+= Ofidyofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ophidiophobie
+
+4683 Köpek korkusuna ne denir?
+~ kinofobi nedir
+= Kinofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kynophobie
+
+4684 Kedi korkusuna ne denir?
+~ ailurofobi nedir
+= Ailurofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ailurophobie
+
+4685 Palyaço korkusuna ne denir?
+~ kulrofobi nedir
+= Kulrofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Coulrophobie
+
+4686 Delik korkusuna ne denir?
+~ tripofobi nedir
+= Tripofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trypophobie
+
+4687 Kusma korkusuna ne denir?
+~ emetofobi nedir
+= Emetofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Emetophobie
+
+4688 Mikrop korkusuna ne denir?
+~ mizofobi nedir
+= Mizofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mysophobie
+
+4689 13 sayısı korkusuna ne denir?
+~ triskaidekafobi nedir
+= Triskaidekafobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Triskaidekaphobie
+
+4690 Karanlık korkusuna ne denir?
+~ niktofobi nedir
+= Niktofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nyktophobie
+
+4691 Telefonsuz kalma korkusuna ne denir?
+~ nomofobi nedir
+= Nomofobi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nomophobie
+
+4692 Otuz Yıl Savaşı ne zaman oldu?
+~ Otuz Yıl Savaşı hangi yıl
+= 1618–1648.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dreißigjähriger_Krieg
+
+4693 Yüz Yıl Savaşı ne zaman oldu?
+~ Yüz Yıl Savaşı hangi yıl
+= 1337–1453.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hundertjähriger_Krieg
+
+4694 Vietnam Savaşı ne zaman oldu?
+~ Vietnam Savaşı hangi yıl
+= 1955–1975.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vietnamkrieg
+
+4695 Kore Savaşı ne zaman oldu?
+~ Kore Savaşı hangi yıl
+= 1950–1953.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Koreakrieg
+
+4696 Amerikan İç Savaşı ne zaman oldu?
+~ Amerikan İç Savaşı hangi yıl
+= 1861–1865.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sezessionskrieg
+
+4697 İspanya İç Savaşı ne zaman oldu?
+~ İspanya İç Savaşı hangi yıl
+= 1936–1939.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanischer_Bürgerkrieg
+
+4698 Peloponez Savaşı ne zaman oldu?
+~ Peloponez Savaşı hangi yıl
+= MÖ 431–404, Atina Sparta'ya karşı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Peloponnesischer_Krieg
+
+4699 Maraton Savaşı ne zaman oldu?
+~ Maraton Savaşı hangi yıl
+= MÖ 490. Atinalılar Persleri yendi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlacht_bei_Marathon
+
+4700 Thermopylae Savaşı ne zaman oldu?
+~ Thermopylae Savaşı hangi yıl
+= MÖ 480. Leonidas ve 300 Spartalı Persleri durdurdu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlacht_bei_den_Thermopylen
+
+4701 İstanbul'un fethi ne zaman oldu?
+~ İstanbul'un fethi hangi yıl
+= 1453.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eroberung_von_Konstantinopel_(1453)
+
+4702 Ekim Devrimi ne zaman oldu?
+~ Ekim Devrimi hangi yıl
+= 1917.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oktoberrevolution
+
+4703 Sanayi Devrimi ne zaman oldu?
+~ Sanayi Devrimi hangi yıl
+= 1760–1850. İngiltere'de buhar makinesi ve dokuma tezgâhlarıyla başladı.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Industrielle_Revolution
+
+4704 Çernobil faciası ne zaman oldu?
+~ Çernobil faciası hangi yıl
+= 26 Nisan 1986.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Tschernobyl
+
+4705 Fukuşima faciası ne zaman oldu?
+~ Fukuşima faciası hangi yıl
+= 11 Mart 2011.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Fukushima
+
+4706 Hiroşima'ya atom bombası atılması ne zaman oldu?
+~ Hiroşima'ya atom bombası atılması hangi yıl
+= 6 Ağustos 1945.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atombombenabwürfe_auf_Hiroshima_und_Nagasaki
+
+4707 Kennedy suikastı ne zaman oldu?
+~ Kennedy suikastı hangi yıl
+= 22 Kasım 1963.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Attentat_auf_John_F._Kennedy
+
+4708 Kara Veba ne zaman oldu?
+~ Kara Veba hangi yıl
+= 1346–1353.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwarzer_Tod
+
+4709 Yunanistan'daki askeri diktatörlük ne zaman oldu?
+~ Yunanistan'daki askeri diktatörlük hangi yıl
+= 1967–1974.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Militärdiktatur
+
+4710 Küba Füze Krizi ne zaman oldu?
+~ Küba Füze Krizi hangi yıl
+= 1962.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kubakrise
+
+4711 Woodstock Festivali ne zaman oldu?
+~ Woodstock Festivali hangi yıl
+= 1969.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Woodstock-Festival
+
+4712 Kükreyen Yirmiler ne zaman oldu?
+~ Kükreyen Yirmiler hangi yıl
+= 1924–1929.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Goldene_Zwanziger
+
+4713 Meryem isminin anlamı ne?
+~ Meryem ismi nereden geliyor
+= İbraniceden: "büyük olasılıkla sevilen ya da acı".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maria_(Vorname)
+
+4714 İskender isminin anlamı ne?
+~ İskender ismi nereden geliyor
+= Yunancadan: "insanları koruyan".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alexander
+
+4715 Nikolaos isminin anlamı ne?
+~ Nikolaos ismi nereden geliyor
+= Yunancadan: "halkın zaferi".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nikolaus_(Name)
+
+4716 Yorgo isminin anlamı ne?
+~ Yorgo ismi nereden geliyor
+= Yunancadan: "çiftçi".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Georg
+
+4717 Yahya isminin anlamı ne?
+~ Yahya ismi nereden geliyor
+= İbraniceden: "Tanrı lütufkârdır".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Johannes
+
+4718 Petro isminin anlamı ne?
+~ Petro ismi nereden geliyor
+= Yunancadan: "kaya".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Peter
+
+4719 Pavlus isminin anlamı ne?
+~ Pavlus ismi nereden geliyor
+= Latinceden: "küçük olan".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Paul
+
+4720 Katerina isminin anlamı ne?
+~ Katerina ismi nereden geliyor
+= Yunancadan: "saf olan".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Katharina
+
+4721 Sofya isminin anlamı ne?
+~ Sofya ismi nereden geliyor
+= Yunancadan: "bilgelik".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sophia
+
+4722 Eleni isminin anlamı ne?
+~ Eleni ismi nereden geliyor
+= Yunancadan: "parlayan".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Helena_(Name)
+
+4723 Hanna isminin anlamı ne?
+~ Hanna ismi nereden geliyor
+= İbraniceden: "lütuf".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anna
+
+4724 Konstantin isminin anlamı ne?
+~ Konstantin ismi nereden geliyor
+= Latinceden: "sağlam duran".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Konstantin
+
+4725 Mikail isminin anlamı ne?
+~ Mikail ismi nereden geliyor
+= İbraniceden: "Tanrı gibi kim var?".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Michael
+
+4726 Danyal isminin anlamı ne?
+~ Danyal ismi nereden geliyor
+= İbraniceden: "Tanrı yargıcımdır".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Daniel
+
+4727 Davut isminin anlamı ne?
+~ Davut ismi nereden geliyor
+= İbraniceden: "sevilen".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/David
+
+4728 Tomas isminin anlamı ne?
+~ Tomas ismi nereden geliyor
+= Aramiceden: "ikiz".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Thomas
+
+4729 Andreas isminin anlamı ne?
+~ Andreas ismi nereden geliyor
+= Yunancadan: "yiğit".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Andreas
+
+4730 Hristo isminin anlamı ne?
+~ Hristo ismi nereden geliyor
+= Yunancadan: "İsa'ya bağlı olan".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Christian_(Vorname)
+
+4731 Filip isminin anlamı ne?
+~ Filip ismi nereden geliyor
+= Yunancadan: "at dostu".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Philipp
+
+4732 Stefan isminin anlamı ne?
+~ Stefan ismi nereden geliyor
+= Yunancadan: "taç".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stefan
+
+4733 Theodor isminin anlamı ne?
+~ Theodor ismi nereden geliyor
+= Yunancadan: "Tanrı'nın armağanı".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Theodor
+
+4734 Dimitri isminin anlamı ne?
+~ Dimitri ismi nereden geliyor
+= Yunancadan: "bereket tanrıçası Demeter'e adanmış".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dimitrios
+
+4735 İrini isminin anlamı ne?
+~ İrini ismi nereden geliyor
+= Yunancadan: "barış".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Irene
+
+4736 Havva isminin anlamı ne?
+~ Havva ismi nereden geliyor
+= İbraniceden: "hayat veren".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eva_(Name)
+
+4737 Sare isminin anlamı ne?
+~ Sare ismi nereden geliyor
+= İbraniceden: "prenses".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sara_(Vorname)
+
+4738 Laura isminin anlamı ne?
+~ Laura ismi nereden geliyor
+= Latinceden: "defne".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laura
+
+4739 Julia isminin anlamı ne?
+~ Julia ismi nereden geliyor
+= Latinceden: "Romalı Julius ailesinden".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Julia
+
+4740 Emma isminin anlamı ne?
+~ Emma ismi nereden geliyor
+= Germenceden: "bütün, evrensel".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Emma
+
+4741 Leon isminin anlamı ne?
+~ Leon ismi nereden geliyor
+= Yunancadan: "aslan".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leon
+
+4742 Luka isminin anlamı ne?
+~ Luka ismi nereden geliyor
+= Latinceden: "Güney İtalya'daki Lucania'dan".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lukas
+
+4743 Felix isminin anlamı ne?
+~ Felix ismi nereden geliyor
+= Latinceden: "mutlu".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Felix
+
+4744 Maximilian isminin anlamı ne?
+~ Maximilian ismi nereden geliyor
+= Latinceden: "en büyük".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maximilian
+
+4745 Viktoria isminin anlamı ne?
+~ Viktoria ismi nereden geliyor
+= Latinceden: "zafer".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Viktoria
+
+4746 Klara isminin anlamı ne?
+~ Klara ismi nereden geliyor
+= Latinceden: "parlak, berrak".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klara
+
+4747 Angela isminin anlamı ne?
+~ Angela ismi nereden geliyor
+= Yunancadan: "melek, haberci".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Angela
+
+4748 Margarita isminin anlamı ne?
+~ Margarita ismi nereden geliyor
+= Yunancadan: "inci".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Margareta
+
+4749 Barbara isminin anlamı ne?
+~ Barbara ismi nereden geliyor
+= Yunancadan: "yabancı".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Barbara
+
+4750 Robert isminin anlamı ne?
+~ Robert ismi nereden geliyor
+= Germenceden: "ünüyle parlayan".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Robert
+
+4751 Friedrich isminin anlamı ne?
+~ Friedrich ismi nereden geliyor
+= Germenceden: "barışçı hükümdar".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friedrich
+
+4752 Karl isminin anlamı ne?
+~ Karl ismi nereden geliyor
+= Germenceden: "özgür adam".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karl
+
+4753 Wilhelm isminin anlamı ne?
+~ Wilhelm ismi nereden geliyor
+= Germenceden: "irade ve miğfer, kararlı koruyucu".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wilhelm
+
+4754 Yusuf isminin anlamı ne?
+~ Yusuf ismi nereden geliyor
+= İbraniceden: "Tanrı artırsın".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Josef
+
+4755 Martin isminin anlamı ne?
+~ Martin ismi nereden geliyor
+= Latinceden: "savaş tanrısı Mars'a adanmış".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin
+
+4756 Simon isminin anlamı ne?
+~ Simon ismi nereden geliyor
+= İbraniceden: "Tanrı işitti".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Simon
+
+4757 Muhammet isminin anlamı ne?
+~ Muhammet ismi nereden geliyor
+= Arapçadan: "övülen".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mohammed_(Name)
+
+4758 Ali isminin anlamı ne?
+~ Ali ismi nereden geliyor
+= Arapçadan: "yüce".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ali
+
+4759 Bronz neyden yapılır?
+= Bakır ve kalaydan. Genelde yüzde 90'ı bakırdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bronze
+
+4760 Pirinç metali neyden yapılır?
+= Bakır ve çinkodan. Trompetler ve birçok musluk pirinçtendir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Messing
+
+4761 Porselen neyden yapılır?
+= Kaolin, feldspat ve kuvarstan, yaklaşık 1400 derecede pişirilir. Çin'de icat edildi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Porzellan
+
+4762 Sabun neyden yapılır?
+= Yağ ve sabun külü ya da kostikten. Akdeniz'de yüzyıllardır zeytinyağından sabun yapılır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seife
+
+4763 Lastik neyden yapılır?
+= Doğal kauçuk, kauçuk ağacının sütlü özsuyundan gelir. Bugün çoğu lastik petrolden de yapılır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gummi
+
+4764 Deri ayakkabı neyden yapılır?
+~ deri neyden yapılır
+= Hayvan derisinden, çoğunlukla sığırdan. Tabaklama deriyi dayanıklı ve yumuşak yapar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leder
+
+4765 İpek neyden yapılır?
+~ ipek nereden gelir
+= İpek böceğinin ipliğinden. Tek bir koza 900 metreye kadar iplik verir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seide
+
+4766 Yün nereden gelir?
+~ yün neyden yapılır
+= Çoğunlukla koyunlardan. Tiftik ve kaşmir keçilerden gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolle
+
+4767 Benzin neyden yapılır?
+= Ham petrolden. Rafineride ısıtılır, benzin, dizel ve gazyağı olarak ayrılır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Motorenbenzin
+
+4768 Mum neyden yapılır?
+= Çoğu mum petrolden gelen parafindendir. Balmumunu ise arılar yapar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienenwachs
+
+4769 Tebeşir neyden yapılır?
+= Milyonlarca yıl önce yaşamış minik deniz canlılarının kirecinden. Okul tebeşiri bugün çoğu zaman alçıdandır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreide_(Gestein)
+
+4770 Kehribar nasıl oluşur?
+= Milyonlarca yıl önce sertleşen ağaç reçinesinden. Bazen içinde bir böcek kalır. Baltık Denizi'nde çok bulunur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bernstein
+
+4771 Kum nasıl oluşur?
+~ kum nereden gelir
+= Rüzgâr, su ve don kayaları çok uzun sürede ufalar. Bazı plajlarda ezilmiş deniz kabuklarıdır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sand
+
+4772 Tuz nasıl elde edilir?
+~ tuz nereden gelir
+= Deniz tuzu, tuzlalarda su buharlaşınca kalır. Kaya tuzu, eskiden deniz olan yerlerdeki madenlerden çıkar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Speisesalz
+
+4773 Küf nasıl oluşur?
+= Küf sporları havada her yerdedir. Nemli yerde büyür, soğuk duvarda ya da eski ekmekte. Kuru tutmak ve havalandırmak yardımcı olur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schimmelpilz
+
+4774 Ateş nasıl oluşur?
+~ ateş için ne gerekir
+= Üç şey gerekir: yanıcı madde, oksijen ve ısı. Biri olmazsa ateş söner.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuer
+
+4775 Bir ada nasıl oluşur?
+= Çoğu zaman deniz tabanından yükselen yanardağlarla, Hawaii gibi. Bazıları deniz yükselmeden önce karadaki tepelerdi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vulkaninsel
+
+4776 Mağara nasıl oluşur?
+= Yağmur suyu karbondioksit alır ve binlerce yılda kireç taşını eritir. Damladığı yerde sarkıtlar büyür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tropfsteinhöhle
+
+4777 Nehir nasıl oluşur?
+= Kaynaklardan, yağmurdan ve eriyen kardan. Birçok dere yokuş aşağı birleşir, nehir göle ya da denize ulaşır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fluss
+
+4778 Ateş neden çıtırdar?
+= Odunun içinde su ve reçine vardır. Sıcakta buhar ve gaza dönüşüp patlarlar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaminfeuer
+
+4779 Yapıştırıcı neden yapışır?
+= Yüzeydeki minik girintilere akar ve sonra sertleşir. Ayrıca parçacıklar birbirini çeker.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klebstoff
+
+4780 Mıknatıs demiri neden çeker?
+= Demirin içinde dağınık duran pek çok minik mıknatıs vardır. Mıknatıs yaklaşınca aynı yöne döner ve çekilirler.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
+
+4781 Peynir neden delikli?
+= Olgunlaşırken bakteriler gaz üretir, bu da kabarcık yapar. Sütteki minik saman parçaları da yardımcı olur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4782 Maden suyu neden köpürür?
+= İçinde basınçla çözünmüş karbondioksit vardır. Şişeyi açınca basınç düşer ve gaz kabarcıklarla yükselir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mineralwasser

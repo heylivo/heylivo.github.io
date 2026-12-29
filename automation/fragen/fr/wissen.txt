@@ -2813,7 +2813,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Frida_Kahlo
 
 2357 Qui était Claude Monet ?
-~ Claude Monet | qui a peint les Nymphéas | impressionnisme
+~ Claude Monet | impressionnisme
 = Un peintre français, 1840 à 1926. Ses Nymphéas sont célèbres, et son tableau « Impression, soleil levant » a donné son nom à l'impressionnisme.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Claude_Monet
@@ -2909,7 +2909,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Freddie_Mercury
 
 2373 Qui sont les membres d'ABBA ?
-~ ABBA | chanson Waterloo | groupe suédois
+~ ABBA | groupe suédois
 = Agnetha, Björn, Benny et Anni-Frid, de Suède. En 1974, ils ont gagné l'Eurovision avec « Waterloo ».
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/ABBA
@@ -3017,7 +3017,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kaffee
 
 2391 D'où vient le chocolat ?
-~ origine du chocolat | d'où vient le cacao | qui a inventé le chocolat
+~ origine du chocolat | d'où vient le cacao
 = D'Amérique centrale, où Mayas et Aztèques buvaient du cacao. Aujourd'hui, il vient surtout d'Afrique de l'Ouest, d'abord de Côte d'Ivoire.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kakao
@@ -6602,3 +6602,2131 @@
 = Sergio Mattarella, depuis 2015 (en décembre 2026). C'est le chef du gouvernement qui dirige le pays au quotidien.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sergio_Mattarella
+
+4421 Qui a inventé la radio ?
+= Plusieurs chercheurs. Guglielmo Marconi a envoyé les premiers signaux à travers l'Atlantique en 1901, avec des idées importantes de Nikola Tesla et Heinrich Hertz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Hörfunks
+
+4422 Qui a inventé le réfrigérateur ?
+~ qui a inventé le frigo
+= Plusieurs inventeurs. Carl von Linde a construit la première bonne machine à froid dans les années 1870. Le frigo électrique est arrivé dans les cuisines après 1910.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kühlschrank
+
+4423 Qui a inventé la machine à laver ?
+= L'Allemand Jacob Christian Schäffer en a présenté une en bois dès 1767. Les machines électriques existent depuis 1905 environ.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Waschmaschine
+
+4424 Qui a inventé la poudre à canon ?
+= Les Chinois, il y a plus de 1 000 ans. Ils l'utilisaient d'abord pour les feux d'artifice et les flèches de feu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwarzpulver
+
+4425 Qui a inventé les lunettes ?
+= Personne ne connaît son nom. Les premières lunettes ont été faites vers 1290 dans le nord de l'Italie, pour ceux qui voyaient mal de près.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brille
+
+4426 Qui a inventé la boussole ?
+= Les Chinois connaissaient il y a environ 2 000 ans une cuillère magnétique qui montrait le sud. Sur les bateaux, elle sert depuis environ 900 ans.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kompass
+
+4427 Qui a inventé le microscope ?
+= Sans doute des lunetiers néerlandais vers 1600. Plus tard, Antoni van Leeuwenhoek en a construit de très bons et a vu les premières bactéries.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikroskop
+
+4428 Qui a inventé le télescope ?
+~ qui a inventé la longue-vue
+= Le lunetier Hans Lipperhey, des Pays-Bas, l'a présenté en 1608. Un an plus tard, Galilée observait le ciel avec.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fernrohr
+
+4429 Qui a inventé le paratonnerre ?
+= Benjamin Franklin, des États-Unis, vers 1750. Il a montré que la foudre est de l'électricité. Une tige de métal la conduit sans danger dans le sol.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blitzableiter
+
+4430 Qui a inventé le piano ?
+= L'Italien Bartolomeo Cristofori, vers 1700 à Florence. La nouveauté : de petits marteaux frappent les cordes, doucement ou fort.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klavier
+
+4431 Qui a inventé la tablette de chocolat ?
+~ qui a inventé le chocolat
+= L'entreprise britannique Fry a fait la première tablette en 1847. Avant, on buvait seulement le chocolat. Le cacao vient des peuples d'Amérique centrale.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokoladentafel
+
+4432 Qui a inventé le papier toilette ?
+= En Chine, on utilisait déjà du papier pour cela il y a plus de 1 400 ans. Joseph Gayetty l'a vendu le premier en paquets, en 1857 à New York.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toilettenpapier
+
+4433 Qui a inventé le moteur diesel ?
+~ qui était rudolf diesel
+= L'ingénieur allemand Rudolf Diesel. Il a obtenu le brevet en 1893, et en 1897 le premier moteur marchait bien à Augsbourg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rudolf_Diesel
+
+4434 Qui a inventé le pansement adhésif ?
+~ qui a inventé le sparadrap
+= L'Américain Earle Dickson, en 1920. Sa femme se blessait souvent les doigts en cuisinant.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pflaster_(Verband)
+
+4435 Qui a inventé le four à micro-ondes ?
+~ qui a inventé le micro-ondes
+= L'Américain Percy Spencer, en 1945. Pendant qu'il travaillait sur un radar, la barre de chocolat dans sa poche a fondu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikrowellenherd
+
+4436 Qui a inventé le stylo à bille ?
+= Le Hongrois László Bíró, en 1938. Il était journaliste et l'encre qui bavait l'agaçait. Le Français Marcel Bich en a fait plus tard le Bic.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kugelschreiber
+
+4437 Qui a inventé le crayon ?
+~ de quoi est fait un crayon
+= Vers 1560, on a trouvé en Angleterre du graphite pur pour écrire. La mine actuelle en graphite et argile a été inventée par Nicolas Conté en 1795.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bleistift
+
+4438 Qui a inventé l'horloge ?
+~ qui a inventé la montre
+= Personne à lui seul. Les cadrans solaires existaient dans l'Égypte antique, les horloges mécaniques depuis 1300 environ. Christiaan Huygens a construit l'horloge à pendule en 1656.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uhr
+
+4439 Qui a inventé les échecs ?
+~ d'où viennent les échecs
+= On ne sait pas qui. Le jeu est né il y a environ 1 500 ans en Inde et il est arrivé en Europe par la Perse.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Schachspiels
+
+4440 Qui a inventé le basket ?
+~ qui a inventé le basketball
+= Le professeur James Naismith, en 1891 aux États-Unis. Il cherchait un jeu d'intérieur et a accroché deux paniers à pêches.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Basketball
+
+4441 Qui a inventé le football ?
+~ qui a inventé le foot
+= En Chine, on jouait au ballon avec le pied il y a plus de 2 000 ans. Les règles d'aujourd'hui sont nées en Angleterre en 1863.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschichte_des_Fußballs
+
+4442 Qui a inventé les frites ?
+= La Belgique et la France se le disputent. On en vendait vers 1800 sur les ponts de Paris, et en Belgique c'est un plat national.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pommes_frites
+
+4443 Qui a inventé le croissant ?
+~ d'où vient le croissant
+= Il vient du kipferl viennois. L'Autrichien August Zang l'a fait connaître à Paris vers 1838, où il est devenu feuilleté.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Croissant
+
+4444 Qui a inventé le robot ?
+~ d'où vient le mot robot
+= Le mot vient d'une pièce du Tchèque Karel Čapek, de 1920. Le premier robot industriel a travaillé dès 1961 chez General Motors.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Roboter
+
+4445 Qui a inventé le vaccin ?
+~ qui a inventé la vaccination
+= Le médecin anglais Edward Jenner, en 1796. Il a protégé un garçon de la variole grâce à la variole des vaches, sans danger.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Impfung
+
+4446 Qui a inventé le smartphone ?
+~ quel était le premier smartphone
+= Le premier appareil de ce genre était le « Simon » d'IBM, en 1994. Le succès est venu en 2007 avec l'iPhone d'Apple.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smartphone
+
+4447 Qui a inventé le parachute ?
+= Léonard de Vinci en a dessiné un vers 1485. Le premier saut depuis un ballon a été fait par André-Jacques Garnerin à Paris en 1797.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fallschirm
+
+4448 Qui a inventé la machine à café ?
+~ qui a inventé le filtre à café
+= Le filtre en papier a été inventé par Melitta Bentz à Dresde en 1908, avec du buvard d'écolier. La machine à espresso vient d'Italie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeefilter
+
+4449 Qui a inventé la fusée ?
+= En Chine, il y avait des fusées à poudre il y a environ 800 ans. Robert Goddard a lancé la première à carburant liquide en 1926 aux États-Unis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rakete
+
+4450 Qui a peint les Nymphéas ?
+= Claude Monet (1840 à 1926). Il les a peints environ 250 fois dans son jardin de Giverny.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seerosen_(Monet)
+
+4451 Qui a écrit L'Île au trésor ?
+= L'Écossais Robert Louis Stevenson, en 1883. Il a aussi écrit « Docteur Jekyll et Mister Hyde ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Schatzinsel
+
+4452 Qui a écrit Le Livre de la jungle ?
+= Le Britannique Rudyard Kipling, en 1894. Il est né en Inde et a reçu le prix Nobel de littérature en 1907.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Dschungelbuch
+
+4453 Qui a écrit Peter Pan ?
+= L'Écossais James Matthew Barrie. C'était une pièce de théâtre à Londres en 1904, puis un livre en 1911.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Peter_Pan
+
+4454 Qui a écrit Zorba le Grec ?
+~ qui était nikos kazantzakis
+= Nikos Kazantzakis, de Crète, en 1946. Dans le film de 1964, Anthony Quinn joue Zorba, sur une musique de Mikis Theodorakis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alexis_Sorbas
+
+4455 Qui a composé La Lettre à Élise ?
+~ qui a écrit la lettre à élise
+= Ludwig van Beethoven, en 1810. Personne ne sait avec certitude qui était Élise.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Für_Elise
+
+4456 Qui a composé Carmen ?
+~ qui a écrit carmen
+= L'opéra est de Georges Bizet, en 1875. L'histoire vient d'une nouvelle de Prosper Mérimée et se passe à Séville.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Carmen
+
+4457 Qui a écrit La Marseillaise ?
+~ quel est l'hymne national français
+= L'officier Claude Joseph Rouget de Lisle, à Strasbourg en 1792. C'est l'hymne national de la France.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marseillaise
+
+4458 Qui était Verdi ?
+~ qui a composé aïda
+= Un compositeur italien, de 1813 à 1901. On lui doit les opéras « Aïda », « La Traviata », « Rigoletto » et « Nabucco ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Giuseppe_Verdi
+
+4459 Qui était Maria Callas ?
+= Une chanteuse d'opéra grecque (1923 à 1977), née à New York. On l'appelait « La Divina ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maria_Callas
+
+4460 Qui était Mikis Theodorakis ?
+~ qui a composé le sirtaki
+= Un compositeur grec (1925 à 2021). Il a écrit la musique de « Zorba le Grec » et a lutté contre la dictature militaire.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mikis_Theodorakis
+
+4461 Qui était Édith Piaf ?
+= Une chanteuse française (1915 à 1963), surnommée « la Môme Piaf ». On connaît « La Vie en rose » et « Non, je ne regrette rien ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Édith_Piaf
+
+4462 Qui était Pythagore ?
+= Un philosophe grec de l'île de Samos (vers 570 à après 510 av. J.-C.). Le théorème du triangle rectangle porte son nom.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pythagoras
+
+4463 Qui était Euclide ?
+= Un mathématicien grec qui vivait à Alexandrie vers 300 av. J.-C. Ses « Éléments » ont servi de manuel de géométrie pendant plus de 2 000 ans.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Euklid
+
+4464 Quel est le symbole chimique de l'or ?
+~ symbole or | quel élément est Au
+= Au. C'est l'élément numéro 79 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gold
+
+4465 Quel est le symbole chimique de l'argent ?
+~ symbole argent | quel élément est Ag
+= Ag. C'est l'élément numéro 47 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Silber
+
+4466 Quel est le symbole chimique du fer ?
+~ symbole fer | quel élément est Fe
+= Fe. C'est l'élément numéro 26 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eisen
+
+4467 Quel est le symbole chimique du cuivre ?
+~ symbole cuivre | quel élément est Cu
+= Cu. C'est l'élément numéro 29 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kupfer
+
+4468 Quel est le symbole chimique de l'oxygène ?
+~ symbole oxygène | quel élément est O
+= O. C'est l'élément numéro 8 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sauerstoff
+
+4469 Quel est le symbole chimique de l'hydrogène ?
+~ symbole hydrogène | quel élément est H
+= H. C'est l'élément numéro 1 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
+
+4470 Quel est le symbole chimique de l'azote ?
+~ symbole azote | quel élément est N
+= N. C'est l'élément numéro 7 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stickstoff
+
+4471 Quel est le symbole chimique du carbone ?
+~ symbole carbone | quel élément est C
+= C. C'est l'élément numéro 6 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoff
+
+4472 Quel est le symbole chimique du sodium ?
+~ symbole sodium | quel élément est Na
+= Na. C'est l'élément numéro 11 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Natrium
+
+4473 Quel est le symbole chimique du potassium ?
+~ symbole potassium | quel élément est K
+= K. C'est l'élément numéro 19 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kalium
+
+4474 Quel est le symbole chimique du calcium ?
+~ symbole calcium | quel élément est Ca
+= Ca. C'est l'élément numéro 20 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Calcium
+
+4475 Quel est le symbole chimique du magnésium ?
+~ symbole magnésium | quel élément est Mg
+= Mg. C'est l'élément numéro 12 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magnesium
+
+4476 Quel est le symbole chimique du plomb ?
+~ symbole plomb | quel élément est Pb
+= Pb. C'est l'élément numéro 82 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blei
+
+4477 Quel est le symbole chimique de l'étain ?
+~ symbole étain | quel élément est Sn
+= Sn. C'est l'élément numéro 50 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zinn
+
+4478 Quel est le symbole chimique du zinc ?
+~ symbole zinc | quel élément est Zn
+= Zn. C'est l'élément numéro 30 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zink
+
+4479 Quel est le symbole chimique du mercure ?
+~ symbole mercure | quel élément est Hg
+= Hg. C'est l'élément numéro 80 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quecksilber
+
+4480 Quel est le symbole chimique de l'aluminium ?
+~ symbole aluminium | quel élément est Al
+= Al. C'est l'élément numéro 13 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aluminium
+
+4481 Quel est le symbole chimique du platine ?
+~ symbole platine | quel élément est Pt
+= Pt. C'est l'élément numéro 78 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Platin
+
+4482 Quel est le symbole chimique de l'uranium ?
+~ symbole uranium | quel élément est U
+= U. C'est l'élément numéro 92 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uran
+
+4483 Quel est le symbole chimique de l'hélium ?
+~ symbole hélium | quel élément est He
+= He. C'est l'élément numéro 2 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Helium
+
+4484 Quel est le symbole chimique du soufre ?
+~ symbole soufre | quel élément est S
+= S. C'est l'élément numéro 16 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwefel
+
+4485 Quel est le symbole chimique du phosphore ?
+~ symbole phosphore | quel élément est P
+= P. C'est l'élément numéro 15 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Phosphor
+
+4486 Quel est le symbole chimique du chlore ?
+~ symbole chlore | quel élément est Cl
+= Cl. C'est l'élément numéro 17 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chlor
+
+4487 Quel est le symbole chimique de l'iode ?
+~ symbole iode | quel élément est I
+= I. C'est l'élément numéro 53 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Iod
+
+4488 Quel est le symbole chimique du néon ?
+~ symbole néon | quel élément est Ne
+= Ne. C'est l'élément numéro 10 du tableau périodique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Neon
+
+4489 Combien de kilomètres mesure la Tamise ?
+~ quelle longueur fait la Tamise
+= Environ 346 kilomètres. Elle traverse Londres et se jette dans la mer du Nord.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Themse
+
+4490 Combien de kilomètres mesure la Seine ?
+~ quelle longueur fait la Seine
+= Environ 777 kilomètres. Elle traverse Paris.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seine
+
+4491 Combien de kilomètres mesure la Volga ?
+~ quelle longueur fait la Volga
+= Environ 3 530 kilomètres. C'est le plus long fleuve d'Europe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolga
+
+4492 Combien de kilomètres mesure le Mississippi ?
+~ quelle longueur fait le Mississippi
+= Environ 3 770 kilomètres. Il traverse les États-Unis jusqu'au golfe du Mexique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mississippi_River
+
+4493 Combien de kilomètres mesure l'Oder ?
+~ quelle longueur fait l'Oder
+= Environ 850 kilomètres. Il forme une partie de la frontière entre l'Allemagne et la Pologne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oder
+
+4494 Combien de kilomètres mesure la Vistule ?
+~ quelle longueur fait la Vistule
+= Environ 1 047 kilomètres. C'est le plus long fleuve de Pologne, il traverse Cracovie et Varsovie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weichsel
+
+4495 Combien de kilomètres mesure le Pô ?
+~ quelle longueur fait le Pô
+= Environ 652 kilomètres. C'est le plus long fleuve d'Italie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Po_(Fluss)
+
+4496 Combien de kilomètres mesure le Tage ?
+~ quelle longueur fait le Tage
+= Environ 1 007 kilomètres. Il se jette dans l'Atlantique à Lisbonne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tajo
+
+4497 Combien de kilomètres mesure la Loire ?
+~ quelle longueur fait la Loire
+= Environ 1 006 kilomètres. C'est le plus long fleuve de France.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Loire
+
+4498 Combien de kilomètres mesure le Gange ?
+~ quelle longueur fait le Gange
+= Environ 2 600 kilomètres. Il est sacré pour les hindous.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ganges
+
+4499 Combien de kilomètres mesure le Yangtsé ?
+~ quelle longueur fait le Yangtsé
+= Environ 6 300 kilomètres. C'est le plus long fleuve d'Asie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jangtsekiang
+
+4500 Combien de kilomètres mesure l'Euphrate ?
+~ quelle longueur fait l'Euphrate
+= Environ 2 800 kilomètres. Il traverse la Turquie, la Syrie et l'Irak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Euphrat
+
+4501 Combien de kilomètres mesure l'Aliakmon ?
+~ quelle longueur fait l'Aliakmon
+= Environ 297 kilomètres. C'est le plus long fleuve situé entièrement en Grèce.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aliakmonas
+
+4502 Quelle hauteur fait l'Etna ?
+~ combien de mètres mesure l'Etna
+= 3 400 mètres. C'est le plus haut volcan actif d'Europe, en Sicile. Les éruptions changent sa hauteur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ätna
+
+4503 Quelle hauteur fait le Vésuve ?
+~ combien de mètres mesure le Vésuve
+= 1 281 mètres. Il est près de Naples. En 79, il a enseveli Pompéi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vesuv
+
+4504 Quelle hauteur fait le mont Fuji ?
+~ combien de mètres mesure le mont Fuji
+= 3 776 mètres. C'est la plus haute montagne du Japon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fuji_(Vulkan)
+
+4505 Quelle hauteur fait le mont Ararat ?
+~ combien de mètres mesure le mont Ararat
+= 5 137 mètres. C'est la plus haute montagne de Turquie. L'arche de Noé s'y serait posée.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ararat
+
+4506 Quelle hauteur fait le Teide ?
+~ combien de mètres mesure le Teide
+= 3 715 mètres. Le volcan de Tenerife est la plus haute montagne d'Espagne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Teide
+
+4507 Quelle hauteur fait l'Elbrouz ?
+~ combien de mètres mesure l'Elbrouz
+= 5 642 mètres. Il est dans le Caucase, en Russie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elbrus
+
+4508 Quelle hauteur fait le K2 ?
+~ combien de mètres mesure le K2
+= 8 611 mètres. C'est la deuxième plus haute montagne du monde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K2
+
+4509 Quelle hauteur fait l'Aconcagua ?
+~ combien de mètres mesure l'Aconcagua
+= 6 961 mètres. Il est en Argentine, c'est la plus haute montagne d'Amérique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aconcagua
+
+4510 Quelle hauteur fait le Psiloritis ?
+~ combien de mètres mesure le Psiloritis
+= 2 456 mètres. C'est la plus haute montagne de Crète, aussi appelée Ida.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Psiloritis
+
+4511 Quelle hauteur fait le Parnasse ?
+~ combien de mètres mesure le Parnasse
+= 2 457 mètres. Il est près de Delphes, c'était le mont des Muses. On peut y skier aujourd'hui.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Parnass
+
+4512 Quelle hauteur fait le mont Athos ?
+~ combien de mètres mesure le mont Athos
+= 2 033 mètres. Il y a 20 monastères. Les femmes n'y sont pas admises.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Athos
+
+4513 Quelle hauteur fait l'Empire State Building ?
+~ combien de mètres mesure l'Empire State Building
+= 443 mètres. Avec l'antenne. Il a ouvert à New York en 1931.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Empire_State_Building
+
+4514 Quelle hauteur fait Big Ben ?
+~ combien de mètres mesure Big Ben
+= 96 mètres. En fait, seule la cloche s'appelle ainsi, la tour est l'Elizabeth Tower.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Big_Ben
+
+4515 Quelle hauteur fait la tour de Pise ?
+~ combien de mètres mesure la tour de Pise
+= 56 mètres. Elle penche parce que le sol est trop mou d'un côté.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa
+
+4516 Quelle est la taille de la Sicile ?
+~ la Sicile nombre d'habitants
+= Environ 25 700 kilomètres carrés. Environ 4 800 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sizilien
+
+4517 Quelle est la taille de la Sardaigne ?
+~ la Sardaigne nombre d'habitants
+= Environ 24 000 kilomètres carrés. Environ 1 600 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sardinien
+
+4518 Quelle est la taille de la Corse ?
+~ la Corse nombre d'habitants
+= Environ 8 700 kilomètres carrés. Environ 350 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Korsika
+
+4519 Quelle est la taille de la Crète ?
+~ la Crète nombre d'habitants
+= Environ 8 300 kilomètres carrés. Environ 620 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreta
+
+4520 Quelle est la taille de Rhodes ?
+~ Rhodes nombre d'habitants
+= Environ 1 400 kilomètres carrés. Environ 125 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rhodos
+
+4521 Quelle est la taille de Corfou ?
+~ Corfou nombre d'habitants
+= Environ 590 kilomètres carrés. Environ 100 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Korfu
+
+4522 Quelle est la taille de Lesbos ?
+~ Lesbos nombre d'habitants
+= Environ 1 630 kilomètres carrés. Environ 83 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lesbos
+
+4523 Quelle est la taille de Eubée ?
+~ Eubée nombre d'habitants
+= Environ 3 700 kilomètres carrés. Environ 200 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Euböa
+
+4524 Quelle est la taille de Kos ?
+~ Kos nombre d'habitants
+= Environ 290 kilomètres carrés. Environ 37 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kos
+
+4525 Quelle est la taille de Santorin ?
+~ Santorin nombre d'habitants
+= Environ 76 kilomètres carrés. Environ 15 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Santorin
+
+4526 Quelle est la taille de Mykonos ?
+~ Mykonos nombre d'habitants
+= Environ 86 kilomètres carrés. Environ 10 700 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mykonos
+
+4527 Quelle est la taille de Zakynthos ?
+~ Zakynthos nombre d'habitants
+= Environ 405 kilomètres carrés. Environ 41 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zakynthos
+
+4528 Quelle est la taille de Céphalonie ?
+~ Céphalonie nombre d'habitants
+= Environ 780 kilomètres carrés. Environ 36 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kefalonia
+
+4529 Quelle est la taille de Naxos ?
+~ Naxos nombre d'habitants
+= Environ 430 kilomètres carrés. Environ 20 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Naxos
+
+4530 Quelle est la taille de Samos ?
+~ Samos nombre d'habitants
+= Environ 480 kilomètres carrés. Environ 33 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Samos
+
+4531 Quelle est la taille de Chios ?
+~ Chios nombre d'habitants
+= Environ 840 kilomètres carrés. Environ 50 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chios
+
+4532 Quelle est la taille de Thasos ?
+~ Thasos nombre d'habitants
+= Environ 380 kilomètres carrés. Environ 13 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Thasos
+
+4533 Quelle est la taille de Lemnos ?
+~ Lemnos nombre d'habitants
+= Environ 480 kilomètres carrés. Environ 16 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Limnos
+
+4534 Quelle est la taille de Majorque ?
+~ Majorque nombre d'habitants
+= Environ 3 640 kilomètres carrés. Environ 950 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mallorca
+
+4535 Quelle est la taille de Ibiza ?
+~ Ibiza nombre d'habitants
+= Environ 570 kilomètres carrés. Environ 160 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ibiza
+
+4536 Quelle est la taille de Tenerife ?
+~ Tenerife nombre d'habitants
+= Environ 2 030 kilomètres carrés. Environ 950 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Teneriffa
+
+4537 Quelle est la taille de Madère ?
+~ Madère nombre d'habitants
+= Environ 740 kilomètres carrés. Environ 250 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Madeira
+
+4538 Quelle est la taille de l'île de Rügen ?
+~ l'île de Rügen nombre d'habitants
+= Environ 930 kilomètres carrés. Environ 62 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rügen
+
+4539 Quelle est la taille de l'île de Sylt ?
+~ l'île de Sylt nombre d'habitants
+= Environ 99 kilomètres carrés. Environ 18 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sylt
+
+4540 Quelle est la taille de Bali ?
+~ Bali nombre d'habitants
+= Environ 5 600 kilomètres carrés. Environ 4 400 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bali
+
+4541 Quelle est la taille de Groenland ?
+~ Groenland nombre d'habitants
+= Environ 2 166 000 kilomètres carrés. Environ 57 000 personnes y vivent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grönland
+
+4542 Qui a écrit Le Nom de la rose ?
+~ Le Nom de la rose auteur
+= Umberto Eco, 1980.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Name_der_Rose
+
+4543 Qui a écrit Les Misérables ?
+~ Les Misérables auteur
+= Victor Hugo, 1862.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Elenden
+
+4544 Qui a écrit Notre-Dame de Paris ?
+~ Notre-Dame de Paris auteur
+= Victor Hugo, 1831.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Glöckner_von_Notre-Dame
+
+4545 Qui a écrit Les Trois Mousquetaires ?
+~ Les Trois Mousquetaires auteur
+= Alexandre Dumas, 1844.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_drei_Musketiere
+
+4546 Qui a écrit Le Comte de Monte-Cristo ?
+~ Le Comte de Monte-Cristo auteur
+= Alexandre Dumas, 1846.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Graf_von_Monte_Christo
+
+4547 Qui a écrit Crime et Châtiment ?
+~ Crime et Châtiment auteur
+= Fiodor Dostoïevski, 1866.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schuld_und_Sühne
+
+4548 Qui a écrit Anna Karénine ?
+~ Anna Karénine auteur
+= Léon Tolstoï, 1877.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anna_Karenina
+
+4549 Qui a écrit Le Vieil Homme et la Mer ?
+~ Le Vieil Homme et la Mer auteur
+= Ernest Hemingway, 1952.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_alte_Mann_und_das_Meer
+
+4550 Qui a écrit Gatsby le Magnifique ?
+~ Gatsby le Magnifique auteur
+= F. Scott Fitzgerald, 1925.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_große_Gatsby
+
+4551 Qui a écrit Orgueil et Préjugés ?
+~ Orgueil et Préjugés auteur
+= Jane Austen, 1813.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stolz_und_Vorurteil
+
+4552 Qui a écrit Cent ans de solitude ?
+~ Cent ans de solitude auteur
+= Gabriel García Márquez, 1967.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hundert_Jahre_Einsamkeit
+
+4553 Qui a écrit L'Alchimiste ?
+~ L'Alchimiste auteur
+= Paulo Coelho, 1988.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Alchimist_(Roman)
+
+4554 Qui a écrit Macbeth ?
+~ Macbeth auteur
+= William Shakespeare, vers 1606.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Macbeth_(Shakespeare)
+
+4555 Qui a écrit L'Attrape-cœurs ?
+~ L'Attrape-cœurs auteur
+= J. D. Salinger, 1951.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Fänger_im_Roggen
+
+4556 Qui a écrit Les Aventures de Tom Sawyer ?
+~ Les Aventures de Tom Sawyer auteur
+= Mark Twain, 1876.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tom_Sawyer
+
+4557 Qui a écrit Winnie l'ourson ?
+~ Winnie l'ourson auteur
+= A. A. Milne, 1926.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pu_der_Bär
+
+4558 Qui a écrit Charlie et la Chocolaterie ?
+~ Charlie et la Chocolaterie auteur
+= Roald Dahl, 1964.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charlie_und_die_Schokoladenfabrik
+
+4559 Qui a écrit Mary Poppins ?
+~ Mary Poppins auteur
+= Pamela L. Travers, 1934.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mary_Poppins
+
+4560 Qui a écrit Le Monde de Narnia ?
+~ Le Monde de Narnia auteur
+= C. S. Lewis, 1950–1956.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Chroniken_von_Narnia
+
+4561 Qui a écrit Hunger Games ?
+~ Hunger Games auteur
+= Suzanne Collins, 2008.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_Tribute_von_Panem
+
+4562 Qui a écrit Game of Thrones ?
+~ Game of Thrones auteur
+= George R. R. Martin, 1996.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Lied_von_Eis_und_Feuer
+
+4563 Qui a écrit Ça avec le clown ?
+~ Ça avec le clown auteur
+= Stephen King, 1986.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Es_(Roman)
+
+4564 Qui a écrit Da Vinci Code ?
+~ Da Vinci Code auteur
+= Dan Brown, 2003.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sakrileg_(Roman)
+
+4565 Qui a écrit Le Crime de l'Orient-Express ?
+~ Le Crime de l'Orient-Express auteur
+= Agatha Christie, 1934.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mord_im_Orient-Express
+
+4566 Qui a écrit Le Portrait de Dorian Gray ?
+~ Le Portrait de Dorian Gray auteur
+= Oscar Wilde, 1890.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Bildnis_des_Dorian_Gray
+
+4567 Qui a écrit Le Meilleur des mondes ?
+~ Le Meilleur des mondes auteur
+= Aldous Huxley, 1932.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schöne_neue_Welt
+
+4568 Qui a écrit Le Procès de Kafka ?
+~ Le Procès de Kafka auteur
+= Franz Kafka, 1925.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Prozess
+
+4569 Qui a écrit Madame Bovary ?
+~ Madame Bovary auteur
+= Gustave Flaubert, 1857.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Madame_Bovary
+
+4570 Qui a écrit Autant en emporte le vent ?
+~ Autant en emporte le vent auteur
+= Margaret Mitchell, 1936.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vom_Winde_verweht
+
+4571 Qui a réalisé Titanic ?
+~ film Titanic | Titanic réalisateur
+= James Cameron. Le film est sorti en 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Titanic_(1997)
+
+4572 Qui a réalisé Avatar ?
+~ film Avatar | Avatar réalisateur
+= James Cameron. Le film est sorti en 2009.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Avatar_–_Aufbruch_nach_Pandora
+
+4573 Qui a réalisé Star Wars ?
+~ film Star Wars | Star Wars réalisateur
+= George Lucas. Le film est sorti en 1977.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Krieg_der_Sterne
+
+4574 Qui a réalisé Le Parrain ?
+~ film Le Parrain | Le Parrain réalisateur
+= Francis Ford Coppola. Le film est sorti en 1972.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_Pate_(Film)
+
+4575 Qui a réalisé Pulp Fiction ?
+~ film Pulp Fiction | Pulp Fiction réalisateur
+= Quentin Tarantino. Le film est sorti en 1994.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pulp_Fiction
+
+4576 Qui a réalisé Forrest Gump ?
+~ film Forrest Gump | Forrest Gump réalisateur
+= Robert Zemeckis. Le film est sorti en 1994.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Forrest_Gump
+
+4577 Qui a réalisé Retour vers le futur ?
+~ film Retour vers le futur | Retour vers le futur réalisateur
+= Robert Zemeckis. Le film est sorti en 1985.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zurück_in_die_Zukunft
+
+4578 Qui a réalisé E.T. ?
+~ film E.T. | E.T. réalisateur
+= Steven Spielberg. Le film est sorti en 1982.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E._T._–_Der_Außerirdische
+
+4579 Qui a réalisé Les Dents de la mer ?
+~ film Les Dents de la mer | Les Dents de la mer réalisateur
+= Steven Spielberg. Le film est sorti en 1975.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Der_weiße_Hai
+
+4580 Qui a réalisé Jurassic Park ?
+~ film Jurassic Park | Jurassic Park réalisateur
+= Steven Spielberg. Le film est sorti en 1993.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jurassic_Park_(Film)
+
+4581 Qui a réalisé La Liste de Schindler ?
+~ film La Liste de Schindler | La Liste de Schindler réalisateur
+= Steven Spielberg. Le film est sorti en 1993.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schindlers_Liste
+
+4582 Qui a réalisé Matrix ?
+~ film Matrix | Matrix réalisateur
+= Lana et Lilly Wachowski. Le film est sorti en 1999.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Matrix_(Film)
+
+4583 Qui a réalisé Inception ?
+~ film Inception | Inception réalisateur
+= Christopher Nolan. Le film est sorti en 2010.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Inception
+
+4584 Qui a réalisé Oppenheimer ?
+~ film Oppenheimer | Oppenheimer réalisateur
+= Christopher Nolan. Le film est sorti en 2023.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oppenheimer_(2023)
+
+4585 Qui a réalisé Gladiator ?
+~ film Gladiator | Gladiator réalisateur
+= Ridley Scott. Le film est sorti en 2000.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gladiator_(2000)
+
+4586 Qui a réalisé Alien ?
+~ film Alien | Alien réalisateur
+= Ridley Scott. Le film est sorti en 1979.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alien_–_Das_unheimliche_Wesen_aus_einer_fremden_Welt
+
+4587 Qui a réalisé Casablanca ?
+~ film Casablanca | Casablanca réalisateur
+= Michael Curtiz. Le film est sorti en 1942.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Casablanca_(Film)
+
+4588 Qui a réalisé Psychose ?
+~ film Psychose | Psychose réalisateur
+= Alfred Hitchcock. Le film est sorti en 1960.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Psycho_(1960)
+
+4589 Qui a réalisé Terminator ?
+~ film Terminator | Terminator réalisateur
+= James Cameron. Le film est sorti en 1984.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Terminator_(Film)
+
+4590 Qui a réalisé Rocky ?
+~ film Rocky | Rocky réalisateur
+= John G. Avildsen. Le film est sorti en 1976.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rocky_(Film)
+
+4591 Qui a réalisé La vie est belle ?
+~ film La vie est belle | La vie est belle réalisateur
+= Roberto Benigni. Le film est sorti en 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Leben_ist_schön
+
+4592 Qui a réalisé Le Fabuleux Destin d'Amélie Poulain ?
+~ film Le Fabuleux Destin d'Amélie Poulain | Le Fabuleux Destin d'Amélie Poulain réalisateur
+= Jean-Pierre Jeunet. Le film est sorti en 2001.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Die_fabelhafte_Welt_der_Amélie
+
+4593 Qui a réalisé Das Boot ?
+~ film Das Boot | Das Boot réalisateur
+= Wolfgang Petersen. Le film est sorti en 1981.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Das_Boot_(Film)
+
+4594 Qui a réalisé Good Bye, Lenin! ?
+~ film Good Bye, Lenin! | Good Bye, Lenin! réalisateur
+= Wolfgang Becker. Le film est sorti en 2003.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Good_Bye,_Lenin!
+
+4595 Qui a réalisé Le Monde de Nemo ?
+~ film Le Monde de Nemo | Le Monde de Nemo réalisateur
+= Andrew Stanton. Le film est sorti en 2003.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Findet_Nemo
+
+4596 Qui a réalisé Toy Story ?
+~ film Toy Story | Toy Story réalisateur
+= John Lasseter. Le film est sorti en 1995.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toy_Story
+
+4597 Qui a réalisé Shrek ?
+~ film Shrek | Shrek réalisateur
+= Andrew Adamson et Vicky Jenson. Le film est sorti en 2001.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Shrek_–_Der_tollkühne_Held
+
+4598 Qui a réalisé Dirty Dancing ?
+~ film Dirty Dancing | Dirty Dancing réalisateur
+= Emile Ardolino. Le film est sorti en 1987.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dirty_Dancing
+
+4599 Qui a réalisé Pretty Woman ?
+~ film Pretty Woman | Pretty Woman réalisateur
+= Garry Marshall. Le film est sorti en 1990.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pretty_Woman
+
+4600 Qui a réalisé Parasite ?
+~ film Parasite | Parasite réalisateur
+= Bong Joon-ho. Le film est sorti en 2019.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Parasite_(2019)
+
+4601 Qui a chanté Imagine ?
+~ chanson Imagine | de qui est Imagine
+= John Lennon, 1971.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Imagine_(Lied)
+
+4602 Qui a chanté Yesterday ?
+~ chanson Yesterday | de qui est Yesterday
+= The Beatles, Paul McCartney, 1965.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Yesterday
+
+4603 Qui a chanté Bohemian Rhapsody ?
+~ chanson Bohemian Rhapsody | de qui est Bohemian Rhapsody
+= Queen, 1975.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bohemian_Rhapsody
+
+4604 Qui a chanté Hey Jude ?
+~ chanson Hey Jude | de qui est Hey Jude
+= The Beatles, 1968.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hey_Jude
+
+4605 Qui a chanté Billie Jean ?
+~ chanson Billie Jean | de qui est Billie Jean
+= Michael Jackson, 1982.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Billie_Jean
+
+4606 Qui a chanté Thriller ?
+~ chanson Thriller | de qui est Thriller
+= Michael Jackson, 1982.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Thriller_(Lied)
+
+4607 Qui a chanté Dancing Queen ?
+~ chanson Dancing Queen | de qui est Dancing Queen
+= ABBA, 1976.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dancing_Queen
+
+4608 Qui a chanté Mamma Mia ?
+~ chanson Mamma Mia | de qui est Mamma Mia
+= ABBA, 1975.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mamma_Mia_(ABBA-Lied)
+
+4609 Qui a chanté Waterloo ?
+~ chanson Waterloo | de qui est Waterloo
+= ABBA, 1974.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Waterloo_(Lied)
+
+4610 Qui a chanté Hotel California ?
+~ chanson Hotel California | de qui est Hotel California
+= Eagles, 1976.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hotel_California
+
+4611 Qui a chanté Stairway to Heaven ?
+~ chanson Stairway to Heaven | de qui est Stairway to Heaven
+= Led Zeppelin, 1971.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stairway_to_Heaven
+
+4612 Qui a chanté Smells Like Teen Spirit ?
+~ chanson Smells Like Teen Spirit | de qui est Smells Like Teen Spirit
+= Nirvana, 1991.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Smells_Like_Teen_Spirit
+
+4613 Qui a chanté Like a Virgin ?
+~ chanson Like a Virgin | de qui est Like a Virgin
+= Madonna, 1984.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Like_a_Virgin
+
+4614 Qui a chanté I Will Always Love You ?
+~ chanson I Will Always Love You | de qui est I Will Always Love You
+= Dolly Parton, Whitney Houston, 1974, 1992.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/I_Will_Always_Love_You
+
+4615 Qui a chanté My Heart Will Go On ?
+~ chanson My Heart Will Go On | de qui est My Heart Will Go On
+= Céline Dion, 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/My_Heart_Will_Go_On
+
+4616 Qui a chanté No Woman, No Cry ?
+~ chanson No Woman, No Cry | de qui est No Woman, No Cry
+= Bob Marley, 1974.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/No_Woman,_No_Cry
+
+4617 Qui a chanté Volare ?
+~ chanson Volare | de qui est Volare
+= Domenico Modugno, 1958.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Volare_(Lied)
+
+4618 Qui a chanté 99 Luftballons ?
+~ chanson 99 Luftballons | de qui est 99 Luftballons
+= Nena, 1983.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/99_Luftballons
+
+4619 Qui a chanté Atemlos durch die Nacht ?
+~ chanson Atemlos durch die Nacht | de qui est Atemlos durch die Nacht
+= Helene Fischer, 2013.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atemlos_durch_die_Nacht
+
+4620 Qui a chanté All I Want for Christmas Is You ?
+~ chanson All I Want for Christmas Is You | de qui est All I Want for Christmas Is You
+= Mariah Carey, 1994.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/All_I_Want_for_Christmas_Is_You
+
+4621 Qui a chanté Shape of You ?
+~ chanson Shape of You | de qui est Shape of You
+= Ed Sheeran, 2017.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Shape_of_You
+
+4622 Qui a chanté Despacito ?
+~ chanson Despacito | de qui est Despacito
+= Luis Fonsi, Daddy Yankee, 2017.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Despacito
+
+4623 Qui a chanté Rolling in the Deep ?
+~ chanson Rolling in the Deep | de qui est Rolling in the Deep
+= Adele, 2010.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rolling_in_the_Deep
+
+4624 Qui a chanté Wonderwall ?
+~ chanson Wonderwall | de qui est Wonderwall
+= Oasis, 1995.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wonderwall
+
+4625 Qui a chanté Satisfaction ?
+~ chanson Satisfaction | de qui est Satisfaction
+= The Rolling Stones, 1965.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Satisfaction
+
+4626 Qui a chanté What a Wonderful World ?
+~ chanson What a Wonderful World | de qui est What a Wonderful World
+= Louis Armstrong, 1967.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/What_a_Wonderful_World
+
+4627 Qui a chanté My Way ?
+~ chanson My Way | de qui est My Way
+= Frank Sinatra, 1969.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/My_Way
+
+4628 Qui a chanté Knockin' on Heaven's Door ?
+~ chanson Knockin' on Heaven's Door | de qui est Knockin' on Heaven's Door
+= Bob Dylan, 1973.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Knockin’_on_Heaven’s_Door
+
+4629 Qui a chanté Gangnam Style ?
+~ chanson Gangnam Style | de qui est Gangnam Style
+= Psy, 2012.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gangnam_Style
+
+4630 Quand est né Albert Einstein ?
+~ quand est mort Albert Einstein | date de naissance Albert Einstein
+= Naissance : 14 mars 1879. Mort : 18 avril 1955.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
+
+4631 Quand est né Mozart ?
+~ quand est mort Mozart | date de naissance Mozart
+= Naissance : 27 janvier 1756. Mort : 5 décembre 1791.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
+
+4632 Quand est né Goethe ?
+~ quand est mort Goethe | date de naissance Goethe
+= Naissance : 28 août 1749. Mort : 22 mars 1832.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe
+
+4633 Quand est né Friedrich Schiller ?
+~ quand est mort Friedrich Schiller | date de naissance Friedrich Schiller
+= Naissance : 10 novembre 1759. Mort : 9 mai 1805.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friedrich_Schiller
+
+4634 Quand est né Napoléon ?
+~ quand est mort Napoléon | date de naissance Napoléon
+= Naissance : 15 août 1769. Mort : 5 mai 1821.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Napoleon_Bonaparte
+
+4635 Quand est né Léonard de Vinci ?
+~ quand est mort Léonard de Vinci | date de naissance Léonard de Vinci
+= Naissance : 15 avril 1452. Mort : 2 mai 1519.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leonardo_da_Vinci
+
+4636 Quand est né Michel-Ange ?
+~ quand est mort Michel-Ange | date de naissance Michel-Ange
+= Naissance : 6 mars 1475. Mort : 18 février 1564.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Michelangelo
+
+4637 Quand est né Pablo Picasso ?
+~ quand est mort Pablo Picasso | date de naissance Pablo Picasso
+= Naissance : 25 octobre 1881. Mort : 8 avril 1973.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pablo_Picasso
+
+4638 Quand est né Vincent van Gogh ?
+~ quand est mort Vincent van Gogh | date de naissance Vincent van Gogh
+= Naissance : 30 mars 1853. Mort : 29 juillet 1890.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vincent_van_Gogh
+
+4639 Quand est né Isaac Newton ?
+~ quand est mort Isaac Newton | date de naissance Isaac Newton
+= Naissance : 4 janvier 1643. Mort : 31 mars 1727.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Isaac_Newton
+
+4640 Quand est né Galilée ?
+~ quand est mort Galilée | date de naissance Galilée
+= Naissance : 15 février 1564. Mort : 8 janvier 1642.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Galileo_Galilei
+
+4641 Quand est né Charles Darwin ?
+~ quand est mort Charles Darwin | date de naissance Charles Darwin
+= Naissance : 12 février 1809. Mort : 19 avril 1882.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charles_Darwin
+
+4642 Quand est né Nikola Tesla ?
+~ quand est mort Nikola Tesla | date de naissance Nikola Tesla
+= Naissance : 10 juillet 1856. Mort : 7 janvier 1943.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nikola_Tesla
+
+4643 Quand est né Stephen Hawking ?
+~ quand est mort Stephen Hawking | date de naissance Stephen Hawking
+= Naissance : 8 janvier 1942. Mort : 14 mars 2018.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stephen_Hawking
+
+4644 Quand est né Martin Luther ?
+~ quand est mort Martin Luther | date de naissance Martin Luther
+= Naissance : 10 novembre 1483. Mort : 18 février 1546.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin_Luther
+
+4645 Quand est né Martin Luther King ?
+~ quand est mort Martin Luther King | date de naissance Martin Luther King
+= Naissance : 15 janvier 1929. Mort : 4 avril 1968.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin_Luther_King
+
+4646 Quand est né Mahatma Gandhi ?
+~ quand est mort Mahatma Gandhi | date de naissance Mahatma Gandhi
+= Naissance : 2 octobre 1869. Mort : 30 janvier 1948.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi
+
+4647 Quand est né Nelson Mandela ?
+~ quand est mort Nelson Mandela | date de naissance Nelson Mandela
+= Naissance : 18 juillet 1918. Mort : 5 décembre 2013.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nelson_Mandela
+
+4648 Quand est né John F. Kennedy ?
+~ quand est mort John F. Kennedy | date de naissance John F. Kennedy
+= Naissance : 29 mai 1917. Mort : 22 novembre 1963.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/John_F._Kennedy
+
+4649 Quand est né Abraham Lincoln ?
+~ quand est mort Abraham Lincoln | date de naissance Abraham Lincoln
+= Naissance : 12 février 1809. Mort : 15 avril 1865.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Abraham_Lincoln
+
+4650 Quand est né Winston Churchill ?
+~ quand est mort Winston Churchill | date de naissance Winston Churchill
+= Naissance : 30 novembre 1874. Mort : 24 janvier 1965.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Winston_Churchill
+
+4651 Quand est né Konrad Adenauer ?
+~ quand est mort Konrad Adenauer | date de naissance Konrad Adenauer
+= Naissance : 5 janvier 1876. Mort : 19 avril 1967.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Konrad_Adenauer
+
+4652 Quand est né Sigmund Freud ?
+~ quand est mort Sigmund Freud | date de naissance Sigmund Freud
+= Naissance : 6 mai 1856. Mort : 23 septembre 1939.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sigmund_Freud
+
+4653 Quand est né Immanuel Kant ?
+~ quand est mort Immanuel Kant | date de naissance Immanuel Kant
+= Naissance : 22 avril 1724. Mort : 12 février 1804.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Immanuel_Kant
+
+4654 Quand est né Karl Marx ?
+~ quand est mort Karl Marx | date de naissance Karl Marx
+= Naissance : 5 mai 1818. Mort : 14 mars 1883.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karl_Marx
+
+4655 Quand est né Elvis Presley ?
+~ quand est mort Elvis Presley | date de naissance Elvis Presley
+= Naissance : 8 janvier 1935. Mort : 16 août 1977.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elvis_Presley
+
+4656 Quand est né Michael Jackson ?
+~ quand est mort Michael Jackson | date de naissance Michael Jackson
+= Naissance : 29 août 1958. Mort : 25 juin 2009.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Michael_Jackson
+
+4657 Quand est né John Lennon ?
+~ quand est mort John Lennon | date de naissance John Lennon
+= Naissance : 9 octobre 1940. Mort : 8 décembre 1980.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/John_Lennon
+
+4658 Quand est né Freddie Mercury ?
+~ quand est mort Freddie Mercury | date de naissance Freddie Mercury
+= Naissance : 5 septembre 1946. Mort : 24 novembre 1991.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Freddie_Mercury
+
+4659 Quand est né Bob Marley ?
+~ quand est mort Bob Marley | date de naissance Bob Marley
+= Naissance : 6 février 1945. Mort : 11 mai 1981.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bob_Marley
+
+4660 Quand est né Charlie Chaplin ?
+~ quand est mort Charlie Chaplin | date de naissance Charlie Chaplin
+= Naissance : 16 avril 1889. Mort : 25 décembre 1977.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Charlie_Chaplin
+
+4661 Quand est né Walt Disney ?
+~ quand est mort Walt Disney | date de naissance Walt Disney
+= Naissance : 5 décembre 1901. Mort : 15 décembre 1966.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Walt_Disney
+
+4662 Quand est né Pelé ?
+~ quand est mort Pelé | date de naissance Pelé
+= Naissance : 23 octobre 1940. Mort : 29 décembre 2022.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pelé
+
+4663 Quand est né Diego Maradona ?
+~ quand est mort Diego Maradona | date de naissance Diego Maradona
+= Naissance : 30 octobre 1960. Mort : 25 novembre 2020.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diego_Maradona
+
+4664 Quand est né Franz Kafka ?
+~ quand est mort Franz Kafka | date de naissance Franz Kafka
+= Naissance : 3 juillet 1883. Mort : 3 juin 1924.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Franz_Kafka
+
+4665 Quand est né Steve Jobs ?
+~ quand est mort Steve Jobs | date de naissance Steve Jobs
+= Naissance : 24 février 1955. Mort : 5 octobre 2011.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steve_Jobs
+
+4666 Quand est née Marie Curie ?
+~ quand est morte Marie Curie | date de naissance Marie Curie
+= Naissance : 7 novembre 1867. Mort : 4 juillet 1934.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marie_Curie
+
+4667 Quand est née Frida Kahlo ?
+~ quand est morte Frida Kahlo | date de naissance Frida Kahlo
+= Naissance : 6 juillet 1907. Mort : 13 juillet 1954.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frida_Kahlo
+
+4668 Quand est née Mère Teresa ?
+~ quand est morte Mère Teresa | date de naissance Mère Teresa
+= Naissance : 26 août 1910. Mort : 5 septembre 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mutter_Teresa
+
+4669 Quand est née Marilyn Monroe ?
+~ quand est morte Marilyn Monroe | date de naissance Marilyn Monroe
+= Naissance : 1er juin 1926. Mort : 4 août 1962.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Marilyn_Monroe
+
+4670 Quand est née Lady Diana ?
+~ quand est morte Lady Diana | date de naissance Lady Diana
+= Naissance : 1er juillet 1961. Mort : 31 août 1997.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diana,_Princess_of_Wales
+
+4671 Quand est née la reine Élisabeth Deux ?
+~ quand est morte la reine Élisabeth Deux | date de naissance la reine Élisabeth Deux
+= Naissance : 21 avril 1926. Mort : 8 septembre 2022.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elisabeth_II.
+
+4672 Quand est née Agatha Christie ?
+~ quand est morte Agatha Christie | date de naissance Agatha Christie
+= Naissance : 15 septembre 1890. Mort : 12 janvier 1976.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Agatha_Christie
+
+4673 Quand est née Audrey Hepburn ?
+~ quand est morte Audrey Hepburn | date de naissance Audrey Hepburn
+= Naissance : 4 mai 1929. Mort : 20 janvier 1993.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Audrey_Hepburn
+
+4674 Quand est née Tina Turner ?
+~ quand est morte Tina Turner | date de naissance Tina Turner
+= Naissance : 26 novembre 1939. Mort : 24 mai 2023.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tina_Turner
+
+4675 Quand est née Whitney Houston ?
+~ quand est morte Whitney Houston | date de naissance Whitney Houston
+= Naissance : 9 août 1963. Mort : 11 février 2012.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Whitney_Houston
+
+4676 Quand est née Amy Winehouse ?
+~ quand est morte Amy Winehouse | date de naissance Amy Winehouse
+= Naissance : 14 septembre 1983. Mort : 23 juillet 2011.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Amy_Winehouse
+
+4677 Comment s'appelle la peur des araignées ?
+~ peur des araignées | c'est quoi la Arachnophobie
+= Arachnophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arachnophobie
+
+4678 Comment s'appelle la peur des espaces fermés ?
+~ peur des espaces fermés | c'est quoi la claustrophobie
+= Claustrophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klaustrophobie
+
+4679 Comment s'appelle la peur des grands espaces ?
+~ peur des grands espaces | c'est quoi la Agoraphobie
+= Agoraphobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Agoraphobie
+
+4680 Comment s'appelle la peur du vide et de la hauteur ?
+~ peur du vide et de la hauteur | c'est quoi la acrophobie
+= Acrophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akrophobie
+
+4681 Comment s'appelle la peur de l'avion ?
+~ peur de l'avion | c'est quoi la aviophobie, dite aussi aérodromophobie
+= Aviophobie, dite aussi aérodromophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aviophobie
+
+4682 Comment s'appelle la peur des serpents ?
+~ peur des serpents | c'est quoi la Ophidiophobie
+= Ophidiophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ophidiophobie
+
+4683 Comment s'appelle la peur des chiens ?
+~ peur des chiens | c'est quoi la cynophobie
+= Cynophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kynophobie
+
+4684 Comment s'appelle la peur des chats ?
+~ peur des chats | c'est quoi la Ailurophobie
+= Ailurophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ailurophobie
+
+4685 Comment s'appelle la peur des clowns ?
+~ peur des clowns | c'est quoi la Coulrophobie
+= Coulrophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Coulrophobie
+
+4686 Comment s'appelle la peur des petits trous ?
+~ peur des petits trous | c'est quoi la Trypophobie
+= Trypophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trypophobie
+
+4687 Comment s'appelle la peur de vomir ?
+~ peur de vomir | c'est quoi la Emetophobie
+= Emetophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Emetophobie
+
+4688 Comment s'appelle la peur des microbes ?
+~ peur des microbes | c'est quoi la Mysophobie
+= Mysophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mysophobie
+
+4689 Comment s'appelle la peur du nombre 13 ?
+~ peur du nombre 13 | c'est quoi la triskaïdékaphobie
+= Triskaïdékaphobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Triskaidekaphobie
+
+4690 Comment s'appelle la peur du noir ?
+~ peur du noir | c'est quoi la nyctophobie
+= Nyctophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nyktophobie
+
+4691 Comment s'appelle la peur d'être sans portable ?
+~ peur d'être sans portable | c'est quoi la Nomophobie
+= Nomophobie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nomophobie
+
+4692 Quand a eu lieu la guerre de Trente Ans ?
+~ la guerre de Trente Ans date
+= 1618–1648.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dreißigjähriger_Krieg
+
+4693 Quand a eu lieu la guerre de Cent Ans ?
+~ la guerre de Cent Ans date
+= 1337–1453.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hundertjähriger_Krieg
+
+4695 Quand a eu lieu la guerre de Corée ?
+~ la guerre de Corée date
+= 1950–1953.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Koreakrieg
+
+4696 Quand a eu lieu la guerre de Sécession ?
+~ la guerre de Sécession date
+= 1861–1865.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sezessionskrieg
+
+4697 Quand a eu lieu la guerre d'Espagne ?
+~ la guerre d'Espagne date
+= 1936–1939.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanischer_Bürgerkrieg
+
+4698 Quand a eu lieu la guerre du Péloponnèse ?
+~ la guerre du Péloponnèse date
+= 431–404 av. J.-C., Athènes contre Sparte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Peloponnesischer_Krieg
+
+4699 Quand a eu lieu la bataille de Marathon ?
+~ la bataille de Marathon date
+= 490 av. J.-C. Les Athéniens ont battu les Perses.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlacht_bei_Marathon
+
+4700 Quand a eu lieu la bataille des Thermopyles ?
+~ la bataille des Thermopyles date
+= 480 av. J.-C. Léonidas et 300 Spartiates ont retenu les Perses.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlacht_bei_den_Thermopylen
+
+4701 Quand a eu lieu la chute de Constantinople ?
+~ la chute de Constantinople date
+= 1453.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eroberung_von_Konstantinopel_(1453)
+
+4702 Quand a eu lieu la révolution d'Octobre ?
+~ la révolution d'Octobre date
+= 1917.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Oktoberrevolution
+
+4703 Quand a eu lieu la révolution industrielle ?
+~ la révolution industrielle date
+= 1760–1850. Elle a commencé en Angleterre avec la machine à vapeur et les métiers à tisser.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Industrielle_Revolution
+
+4704 Quand a eu lieu la catastrophe de Tchernobyl ?
+~ la catastrophe de Tchernobyl date
+= 26 avril 1986.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Tschernobyl
+
+4705 Quand a eu lieu la catastrophe de Fukushima ?
+~ la catastrophe de Fukushima date
+= 11 mars 2011.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Fukushima
+
+4706 Quand a eu lieu le bombardement d'Hiroshima ?
+~ le bombardement d'Hiroshima date
+= 6 août 1945.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Atombombenabwürfe_auf_Hiroshima_und_Nagasaki
+
+4707 Quand a eu lieu l'assassinat de Kennedy ?
+~ l'assassinat de Kennedy date
+= 22 novembre 1963.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Attentat_auf_John_F._Kennedy
+
+4708 Quand a eu lieu la peste noire ?
+~ la peste noire date
+= 1346–1353.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwarzer_Tod
+
+4709 Quand a eu lieu la dictature des colonels en Grèce ?
+~ la dictature des colonels en Grèce date
+= 1967–1974.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechische_Militärdiktatur
+
+4710 Quand a eu lieu la crise des missiles de Cuba ?
+~ la crise des missiles de Cuba date
+= 1962.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kubakrise
+
+4711 Quand a eu lieu le festival de Woodstock ?
+~ le festival de Woodstock date
+= 1969.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Woodstock-Festival
+
+4712 Quand a eu lieu les Années folles ?
+~ les Années folles date
+= 1924–1929.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Goldene_Zwanziger
+
+4713 Que signifie le prénom Marie ?
+~ d'où vient le prénom Marie
+= De l'hébreu: « sans doute aimée ou amère ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maria_(Vorname)
+
+4714 Que signifie le prénom Alexandre ?
+~ d'où vient le prénom Alexandre
+= Du grec: « protecteur des hommes ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Alexander
+
+4715 Que signifie le prénom Nicolas ?
+~ d'où vient le prénom Nicolas
+= Du grec: « victoire du peuple ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nikolaus_(Name)
+
+4716 Que signifie le prénom Georges ?
+~ d'où vient le prénom Georges
+= Du grec: « agriculteur ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Georg
+
+4717 Que signifie le prénom Jean ?
+~ d'où vient le prénom Jean
+= De l'hébreu: « Dieu fait grâce ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Johannes
+
+4718 Que signifie le prénom Pierre ?
+~ d'où vient le prénom Pierre
+= Du grec: « pierre ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Peter
+
+4719 Que signifie le prénom Paul ?
+~ d'où vient le prénom Paul
+= Du latin: « le petit ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Paul
+
+4720 Que signifie le prénom Catherine ?
+~ d'où vient le prénom Catherine
+= Du grec: « la pure ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Katharina
+
+4721 Que signifie le prénom Sophie ?
+~ d'où vient le prénom Sophie
+= Du grec: « sagesse ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sophia
+
+4722 Que signifie le prénom Hélène ?
+~ d'où vient le prénom Hélène
+= Du grec: « la lumineuse ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Helena_(Name)
+
+4723 Que signifie le prénom Anne ?
+~ d'où vient le prénom Anne
+= De l'hébreu: « la grâce ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anna
+
+4724 Que signifie le prénom Constantin ?
+~ d'où vient le prénom Constantin
+= Du latin: « celui qui est constant ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Konstantin
+
+4725 Que signifie le prénom Michel ?
+~ d'où vient le prénom Michel
+= De l'hébreu: « Qui est comme Dieu ? ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Michael
+
+4726 Que signifie le prénom Daniel ?
+~ d'où vient le prénom Daniel
+= De l'hébreu: « Dieu est mon juge ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Daniel
+
+4727 Que signifie le prénom David ?
+~ d'où vient le prénom David
+= De l'hébreu: « le bien-aimé ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/David
+
+4728 Que signifie le prénom Thomas ?
+~ d'où vient le prénom Thomas
+= De l'araméen: « jumeau ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Thomas
+
+4729 Que signifie le prénom André ?
+~ d'où vient le prénom André
+= Du grec: « le viril, le courageux ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Andreas
+
+4730 Que signifie le prénom Christian ?
+~ d'où vient le prénom Christian
+= Du grec: « disciple du Christ ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Christian_(Vorname)
+
+4731 Que signifie le prénom Philippe ?
+~ d'où vient le prénom Philippe
+= Du grec: « ami des chevaux ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Philipp
+
+4732 Que signifie le prénom Stéphane ?
+~ d'où vient le prénom Stéphane
+= Du grec: « couronne ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stefan
+
+4733 Que signifie le prénom Théodore ?
+~ d'où vient le prénom Théodore
+= Du grec: « don de Dieu ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Theodor
+
+4734 Que signifie le prénom Dimitrios ?
+~ d'où vient le prénom Dimitrios
+= Du grec: « consacré à Déméter, déesse des moissons ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dimitrios
+
+4735 Que signifie le prénom Irène ?
+~ d'où vient le prénom Irène
+= Du grec: « paix ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Irene
+
+4736 Que signifie le prénom Ève ?
+~ d'où vient le prénom Ève
+= De l'hébreu: « celle qui donne la vie ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eva_(Name)
+
+4737 Que signifie le prénom Sarah ?
+~ d'où vient le prénom Sarah
+= De l'hébreu: « princesse ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sara_(Vorname)
+
+4738 Que signifie le prénom Laura ?
+~ d'où vient le prénom Laura
+= Du latin: « laurier ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laura
+
+4739 Que signifie le prénom Julie ?
+~ d'où vient le prénom Julie
+= Du latin: « de la famille romaine Julius ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Julia
+
+4740 Que signifie le prénom Emma ?
+~ d'où vient le prénom Emma
+= Du germanique: « grande, universelle ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Emma
+
+4741 Que signifie le prénom Léon ?
+~ d'où vient le prénom Léon
+= Du grec: « lion ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leon
+
+4742 Que signifie le prénom Luc ?
+~ d'où vient le prénom Luc
+= Du latin: « de Lucanie, au sud de l'Italie ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lukas
+
+4743 Que signifie le prénom Félix ?
+~ d'où vient le prénom Félix
+= Du latin: « l'heureux ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Felix
+
+4744 Que signifie le prénom Maximilien ?
+~ d'où vient le prénom Maximilien
+= Du latin: « le plus grand ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Maximilian
+
+4745 Que signifie le prénom Victoire ?
+~ d'où vient le prénom Victoire
+= Du latin: « victoire ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Viktoria
+
+4746 Que signifie le prénom Claire ?
+~ d'où vient le prénom Claire
+= Du latin: « claire, lumineuse ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klara
+
+4747 Que signifie le prénom Angèle ?
+~ d'où vient le prénom Angèle
+= Du grec: « ange, messagère ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Angela
+
+4748 Que signifie le prénom Marguerite ?
+~ d'où vient le prénom Marguerite
+= Du grec: « perle ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Margareta
+
+4749 Que signifie le prénom Barbara ?
+~ d'où vient le prénom Barbara
+= Du grec: « l'étrangère ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Barbara
+
+4750 Que signifie le prénom Robert ?
+~ d'où vient le prénom Robert
+= Du germanique: « brillant de gloire ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Robert
+
+4751 Que signifie le prénom Frédéric ?
+~ d'où vient le prénom Frédéric
+= Du germanique: « souverain pacifique ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friedrich
+
+4752 Que signifie le prénom Charles ?
+~ d'où vient le prénom Charles
+= Du germanique: « homme libre ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karl
+
+4753 Que signifie le prénom Guillaume ?
+~ d'où vient le prénom Guillaume
+= Du germanique: « volonté et casque, protecteur résolu ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wilhelm
+
+4754 Que signifie le prénom Joseph ?
+~ d'où vient le prénom Joseph
+= De l'hébreu: « Dieu ajoutera ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Josef
+
+4755 Que signifie le prénom Martin ?
+~ d'où vient le prénom Martin
+= Du latin: « consacré à Mars, dieu de la guerre ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Martin
+
+4756 Que signifie le prénom Simon ?
+~ d'où vient le prénom Simon
+= De l'hébreu: « Dieu a entendu ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Simon
+
+4757 Que signifie le prénom Mohamed ?
+~ d'où vient le prénom Mohamed
+= De l'arabe: « le loué ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mohammed_(Name)
+
+4758 Que signifie le prénom Ali ?
+~ d'où vient le prénom Ali
+= De l'arabe: « élevé, noble ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ali
+
+4759 De quoi est fait le bronze ?
+= De cuivre et d'étain. Il contient en général environ 90 pour cent de cuivre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bronze
+
+4760 De quoi est fait le laiton ?
+= De cuivre et de zinc. Les trompettes et beaucoup de robinets sont en laiton.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Messing
+
+4761 De quoi est faite la porcelaine ?
+= De kaolin, de feldspath et de quartz, cuits à environ 1 400 degrés. Elle a été inventée en Chine.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Porzellan
+
+4762 De quoi est fait le savon ?
+~ comment fait-on le savon
+= De graisse ou d'huile et de soude. Autour de la Méditerranée, on en fait à l'huile d'olive depuis des siècles.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seife
+
+4763 De quoi est fait le caoutchouc ?
+= Le naturel vient du latex de l'hévéa. Aujourd'hui, on en fabrique aussi beaucoup à partir du pétrole.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gummi
+
+4764 De quoi est fait le cuir ?
+= De peau d'animal, le plus souvent de vache. Le tannage la rend solide et souple.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leder
+
+4765 De quoi est faite la soie ?
+= Des fils du ver à soie. Un seul cocon donne jusqu'à 900 mètres de fil.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seide
+
+4766 D'où vient la laine ?
+~ de quoi est faite la laine
+= Le plus souvent des moutons. Le mohair et le cachemire viennent des chèvres.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wolle
+
+4767 De quoi est faite l'essence ?
+= De pétrole. À la raffinerie, on le chauffe et on sépare essence, gazole, kérosène et fioul.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Motorenbenzin
+
+4768 De quoi est faite la cire ?
+~ de quoi sont faites les bougies
+= La plupart des bougies sont en paraffine, issue du pétrole. La cire d'abeille est faite par les abeilles.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienenwachs
+
+4769 De quoi est faite la craie ?
+= De calcaire laissé par de minuscules êtres marins il y a des millions d'années. La craie de tableau est souvent en plâtre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kreide_(Gestein)
+
+4770 Comment se forme l'ambre ?
+= C'est de la résine d'arbre durcie il y a des millions d'années. Parfois, un insecte est pris dedans. On en trouve beaucoup en mer Baltique.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bernstein
+
+4771 Comment se forme le sable ?
+~ d'où vient le sable
+= Le vent, l'eau et le gel usent la roche pendant très longtemps. Sur certaines plages, ce sont des coquillages broyés.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sand
+
+4772 Comment obtient-on le sel ?
+~ d'où vient le sel
+= Le sel marin reste quand l'eau s'évapore dans les marais salants. Le sel gemme vient de mines où il y avait autrefois une mer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Speisesalz
+
+4773 Comment se forme la moisissure ?
+= Ses spores sont partout dans l'air. Elles poussent là où c'est humide, sur un mur froid ou du vieux pain. Aérez et gardez au sec.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schimmelpilz
+
+4774 Comment naît le feu ?
+~ de quoi le feu a-t-il besoin
+= Il faut trois choses : un combustible, de l'oxygène et de la chaleur. Si l'une manque, le feu s'éteint.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuer
+
+4775 Comment se forme une île ?
+= Souvent par des volcans qui montent du fond de la mer, comme Hawaï. D'autres étaient des collines avant la montée de la mer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vulkaninsel
+
+4776 Comment se forme une grotte ?
+= L'eau de pluie prend du gaz carbonique et dissout le calcaire pendant des milliers d'années. Là où elle goutte poussent des stalactites.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tropfsteinhöhle
+
+4777 Comment se forme une rivière ?
+~ comment se forme un fleuve
+= À partir de sources, de pluie et de neige fondue. Beaucoup de ruisseaux se rejoignent en descendant, jusqu'à un lac ou la mer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fluss
+
+4778 Pourquoi le feu crépite-t-il ?
+= Le bois contient de l'eau et de la résine. La chaleur en fait de la vapeur et du gaz, qui éclatent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaminfeuer
+
+4779 Pourquoi la colle colle-t-elle ?
+= Elle coule dans de minuscules creux de la surface, puis elle durcit. En plus, les molécules s'attirent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klebstoff
+
+4780 Pourquoi un aimant attire-t-il le fer ?
+= Le fer contient plein de minuscules aimants en désordre. Près d'un aimant, ils s'alignent et sont attirés.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
+
+4781 Pourquoi le fromage a-t-il des trous ?
+= Pendant l'affinage, des bactéries produisent du gaz, qui forme des bulles. De minuscules brins de foin dans le lait aident aussi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4782 Pourquoi l'eau gazeuse pétille-t-elle ?
+= Du gaz carbonique y est dissous sous pression. À l'ouverture, la pression baisse et le gaz monte en bulles.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mineralwasser
