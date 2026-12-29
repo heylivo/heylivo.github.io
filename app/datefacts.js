@@ -1055,6 +1055,8 @@
   // ---------- Einstieg ----------
   // Antwort ohne doppelten Punkt ("… 9:44 a.m.")
   window.livoFacts = function (text, s) {
+    var ahead = LANG === "de" && /^heute in (\S+) (tagen|wochen|monaten)(?: ist| haben wir)?(?: dann)? welche[rn]? (?:wochen)?tag$/.exec(s); // "Heute in 100 Tagen ist welcher Tag?"
+    if (ahead) { text = "Welcher Tag ist in " + ahead[1] + " " + ahead[2] + "?"; s = "welcher tag ist in " + ahead[1] + " " + ahead[2]; }
     var r = answer(text, s);
     return typeof r === "string" ? r.replace(/\.\.(\s|$)/g, ".$1") : r;
   };

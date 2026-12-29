@@ -573,5 +573,27 @@
     return (D.states = { names: names, town: town });
   }
 
-  root.livoLand = { named: named, region: region, states: states, inside: inn, cities: cities, inLand: forced, load: load, put: put, all: function () { var D = DB[lang()]; return D ? D.all : null; }, answer: answer, forget: function () { mem = null; } };
+  // Alle Länder im Satz, der Reihe nach, und was übrig bleibt (wo.js: Vergleiche, Nachbarländer, Flaggen)
+  function inText(t) {
+    var l = lang(), D = DB[l], X = MORE[l], s = norm(t), out = [], f, at;
+    if (!D) return null;
+    if (X && !D.ready) prep(l, D, X);
+    for (var i = 0; i < 3; i++) {
+      f = X ? seek(s, D.rx) : find(s, D);
+      if (!f || !f.o.iso || f.region) break;
+      for (at = 0; at < s.length && s[at] === f.rest[at]; at++);
+      out.push({ o: f.o, at: at + i * 0.1 }); s = f.rest;
+    }
+    // Reihenfolge wie im Satz: Stellen neu bestimmen, denn gefunden wird das längste Wort zuerst
+    var all = norm(t);
+    out.forEach(function (x) { D.names.forEach(function (n) { if (n[1] === x.o) { var k = (" " + all + " ").indexOf(" " + n[0]); if (k >= 0) x.at = k; } }); });
+    out.sort(function (a, b) { return a.at - b.at; });
+    return { list: out.map(function (x) { return x.o; }), rest: s };
+  }
+  function byIso(iso) { var D = DB[lang()]; return D ? D.all.filter(function (o) { return o.iso === iso; })[0] || null : null; }
+  function capital(o) { // "Die Hauptstadt von Australien ist Canberra."
+    var l = lang(), X = MORE[l];
+    return X ? up(X.say.cap.replace(/\{c\}|\{C\}/g, function (m) { return m === "{C}" ? up(o.dat) : o.dat; }).replace("{x}", o.cap)) : "Die Hauptstadt " + gen(o) + " ist " + o.cap + ".";
+  }
+  root.livoLand = { inText: inText, byIso: byIso, capital: capital, of: gen, nom: nom, num: function (n, area) { var X = L[lang()] || MORE[lang()]; return area ? km2(n, X) : n; }, named: named, region: region, states: states, inside: inn, cities: cities, inLand: forced, load: load, put: put, all: function () { var D = DB[lang()]; return D ? D.all : null; }, answer: answer, forget: function () { mem = null; } };
 })(typeof window !== "undefined" ? window : globalThis);

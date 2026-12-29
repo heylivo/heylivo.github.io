@@ -107,7 +107,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rhein
 
 1320 How tall is the Eiffel Tower?
-~ eiffel tower height | how high is the eiffel tower | where is the eiffel tower
+~ eiffel tower height | how high is the eiffel tower
 = 330 metres (1,083 ft) with its antenna. It stands in Paris.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
@@ -713,7 +713,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Eumillipes_persephone
 
 1422 How many hearts does an octopus have?
-~ octopus hearts | how many arms does an octopus have | what colour is octopus blood
+~ octopus hearts | what colour is octopus blood
 = Three. It also has eight arms and blue blood.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kraken
@@ -1319,7 +1319,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Orchester
 
 1535 How many keys does a piano have?
-~ piano keys | how many strings does a guitar have | how many strings does a violin have
+~ piano keys | how many strings does a violin have
 = 88: 52 white and 36 black. A guitar usually has six strings, a violin four.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Klavier
@@ -1835,7 +1835,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Voltasche_S%C3%A4ule
 
 1842 Who invented paper?
-~ inventor of paper | what is paper made of | where was paper invented
+~ inventor of paper | where was paper invented
 = The Chinese, about 2,000 years ago. Today it's made mainly from wood fibres and waste paper.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Papier
@@ -1931,7 +1931,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rippe
 
 1858 How often does the heart beat per day?
-~ heartbeats per day | how heavy is the heart | where is the heart | how many times does a heart beat
+~ heartbeats per day | how heavy is the heart | how many times does a heart beat
 = About 100,000 times, at around 70 beats a minute. It sits almost in the middle of the chest, a little to the left, and weighs about 300 grams.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Herz
@@ -1985,7 +1985,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Zebra
 
 1867 How much does an elephant eat?
-~ elephant food per day | how heavy is an elephant | what do elephants eat
+~ elephant food per day | what do elephants eat
 = About 150 kilos (330 lb) of plants a day, and it often drinks over 100 litres (26 gal) of water. A big bull weighs up to six tonnes. African elephants have bigger ears than Asian ones.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
@@ -3299,7 +3299,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Reh
 
 2563 Are mushrooms plants?
-~ fungi plants or animals | largest living thing in the world | what are fungi
+~ fungi plants or animals | largest living thing in the world | what are fungi | is a mushroom a plant
 = No, fungi are a kingdom of their own. The largest known living thing is a honey fungus in Oregon that grows through about nine square kilometres of soil.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hallimasche
@@ -4655,7 +4655,7 @@
 # Tipp
 
 3307 What do squirrels eat?
-~ squirrel food | feed squirrels | can squirrels eat almonds
+~ squirrel food | feed squirrels | can squirrels eat almonds | what does a squirrel eat
 = Mostly nuts and seeds, plus fruit, buds and now and then insects. In the garden unsalted hazelnuts, walnuts and a bowl of water help. No almonds and nothing salted.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Eichhörnchen
@@ -5123,7 +5123,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Plankton
 
 3844 What is electric current?
-~ electric current explained | volts amps and watts | difference between volts and amps
+~ electric current explained | volts amps and watts | difference between volts and amps | what is electricity | how does electricity work
 = Tiny particles called electrons move through a conductor such as copper. Volts are the pressure, amps the amount, watts the power. Never work on live wires.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elektrischer_Strom
@@ -5279,7 +5279,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gummi
 
 3874 What is paper made from?
-~ how is paper made | recycled paper | paper from wood
+~ how is paper made | recycled paper | paper from wood | where does paper come from | what is paper made of
 = Wood fibres or waste paper, mixed with water into a pulp, then pressed and dried. Recycled paper saves a lot of wood, water and energy.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Papier
@@ -5697,3 +5697,603 @@
 = Mostly well hidden on branches, in bushes, in hedges or in tree holes. Ducks often sleep on the water. Most birds use their nest only for breeding.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vögel
+
+4242 What do ducks eat?
+~ what does a duck eat | food of ducks
+= Grass, water plants, seeds, snails, worms and small water animals. Bread is not good for them.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Enten
+
+4243 What do hares eat?
+~ what does a hare eat | what do wild rabbits eat
+= Grass, herbs and buds, and in winter also bark and twigs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hasen
+
+4244 What do birds eat?
+~ what does a bird eat | food of birds
+= Depending on the kind: seeds, insects, worms, berries or fish. Birds of prey hunt small animals.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vögel
+
+4245 What do tigers eat?
+~ what does a tiger eat | what do tigers hunt
+= Meat. Tigers mainly hunt deer and wild boar, mostly alone and at dusk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tiger
+
+4246 What do monkeys eat?
+~ what does a monkey eat | food of monkeys
+= Mostly fruit, leaves, nuts and seeds. Many also eat insects and eggs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Affen
+
+4247 What do bears eat?
+~ what does a bear eat | food of bears
+= Brown bears eat almost anything: berries, roots, grass, honey, insects, fish and meat. Polar bears mainly hunt seals.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bären
+
+4248 What do frogs eat?
+~ what does a frog eat
+= Flies, mosquitoes, beetles, worms and snails. Many catch their prey with a sticky tongue.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Froschlurche
+
+4250 Where do hamsters live?
+~ where does a hamster live | where do wild hamsters live
+= Wild hamsters live in Europe and Asia, mostly in fields and dry grassland. They dig burrows under the ground.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamster
+
+4251 Where do monkeys live?
+~ where does a monkey live
+= Mainly in the warm parts of Africa, Asia, Central and South America, mostly in forests. In Europe, wild monkeys live only on the Rock of Gibraltar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Affen
+
+4252 Where do bears live?
+~ where does a bear live | where do brown bears live
+= Brown bears live in forests and mountains in Europe, Asia and North America. Polar bears live in the Arctic.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bären
+
+4253 Where do turtles live?
+~ where does a turtle live | where do tortoises live
+= On land, in rivers and lakes and in the sea, mainly in warm regions. All of them lay their eggs on land.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schildkröten
+
+4254 Where do snakes live?
+~ where does a snake live
+= Almost everywhere that is warm enough: in forests, meadows, deserts and water. There are no wild snakes in Antarctica, Iceland or Ireland.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlangen
+
+4255 Where do owls live?
+~ where does an owl live
+= On every continent except Antarctica. Most live in forests, often in tree holes, and some in barns and church towers.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eulen
+
+4256 Where do crocodiles live?
+~ where does a crocodile live
+= In warm rivers, lakes and swamps in Africa, Asia, Australia and the Americas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Krokodile
+
+4257 Where do sharks live?
+~ where does a shark live | are there sharks in the mediterranean
+= In all seas, including the Mediterranean and the North Sea. Most kinds are harmless to people.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haie
+
+4258 Where do foxes live?
+~ where does a fox live
+= In forests, fields and more and more often in cities. They have their young in a den under the ground.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rotfuchs
+
+4259 Where do giraffes live?
+~ where does a giraffe live
+= In the savannas of Africa, south of the Sahara. They mainly eat the leaves of acacia trees.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Giraffen
+
+4260 How old does a cow get?
+~ how long do cows live | lifespan of a cow
+= Cows can live for about 20 years. On dairy farms they usually live only about five to six years.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hausrind
+
+4261 How old does a lion get?
+~ how long do lions live
+= In the wild usually 10 to 14 years, in zoos often 20 years or more.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Löwe
+
+4262 Where do bananas grow?
+~ where do bananas come from | do bananas grow on trees
+= In warm, humid countries such as India and Ecuador, and on the Canary Islands. They grow on tall plants, not on trees.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bananen
+
+4263 Where does coffee grow?
+~ where is coffee grown
+= In warm countries around the equator. Most of it comes from Brazil and Vietnam. The beans are the seeds of red fruit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffee
+
+4264 Where does tea grow?
+~ where is tea grown
+= Mainly in China, India, Kenya and Sri Lanka. Green and black tea come from the same plant.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tee
+
+4265 Where do olives grow?
+~ where do olives come from
+= Mainly around the Mediterranean: in Spain, Italy, Greece, Turkey and Tunisia. An olive tree can live for many hundreds of years.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olivenbaum
+
+4266 Where do oranges grow?
+~ where do oranges come from
+= On trees in warm countries such as Spain, Italy, Greece and Brazil. In Europe they ripen mainly in winter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orange_(Frucht)
+
+4267 Do potatoes grow underground?
+~ where do potatoes grow | how do potatoes grow
+= Yes. Potatoes are tubers on underground shoots. One plant usually has around ten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
+
+4268 Does rice grow in water?
+~ where does rice grow | why does rice grow in water
+= Mostly yes, in flooded fields. The water keeps weeds away. Most rice comes from India and China.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reis
+
+4269 Do strawberries grow on trees?
+~ where do strawberries grow
+= No. Strawberries grow on low plants close to the ground.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdbeeren
+
+4271 Are peanuts nuts?
+~ is a peanut a nut
+= Not botanically. Peanuts are legumes, like beans and peas. They ripen under the ground.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdnuss
+
+4272 What is bread made of?
+~ what do you need for bread | ingredients of bread
+= Flour, water and salt. Yeast or sourdough makes the dough rise.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brot
+
+4273 What is cheese made of?
+~ how is cheese made
+= Milk, mostly from cows, sheep or goats. Rennet or acid makes it firm, the liquid is drained off, and the cheese ripens.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4274 How is butter made?
+~ what is butter made of
+= From cream. It is churned until the fat sticks together in lumps. The liquid that is left is buttermilk.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Butter
+
+4275 Where does milk come from?
+~ how do we get milk
+= Mostly from cows, but also from goats and sheep. A cow only gives milk after she has had a calf.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milch
+
+4277 Where does rain come from?
+~ how does rain form | why does it rain
+= The sun makes water evaporate, mostly from the sea. High up, where it is cool, it turns into droplets and clouds. When the drops are heavy enough, it rains.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4278 Can you eat snow?
+~ is it safe to eat snow
+= A little fresh, white snow usually does no harm. Avoid snow from roads and yellow or grey snow. It is no substitute for drinking water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnee
+
+4279 Is ice cold?
+~ how cold is ice
+= Yes. Water turns to ice at 0 degrees Celsius. Ice in a freezer is usually about minus 18 degrees.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eis
+
+4280 Does wood float on water?
+~ why does wood float
+= Yes, almost all wood is lighter than water. Only very heavy woods such as ebony sink.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4281 Does chocolate melt in the sun?
+~ at what temperature does chocolate melt
+= Yes. Chocolate gets soft at about 30 to 35 degrees Celsius, which is why it also melts in your hand.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4282 What is heavier, a kilo of feathers or a kilo of iron?
+~ a kilo of feathers or a kilo of steel | a pound of feathers or a pound of bricks
+= They weigh the same: a kilo is a kilo. The feathers just take up much more space.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kilogramm
+
+4283 What is hotter, fire or water?
+~ how hot is fire | how hot is a flame
+= Fire. A candle flame reaches more than 1,000 degrees Celsius in places, while water boils at 100 degrees.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuer
+
+4284 What comes first, lightning or thunder?
+~ why does thunder come after lightning
+= Lightning. Light is much faster than sound. Count the seconds until the thunder and divide by three to get roughly how many kilometres away the storm is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gewitter
+
+4285 Is the moon bigger than the earth?
+~ how big is the moon
+= No, it is much smaller. It is about 3,500 kilometres across, a little more than a quarter of the earth.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mond
+
+4286 Is the earth round?
+~ is the earth flat | what shape is the earth
+= Yes, almost like a ball. It is very slightly flatter at the poles.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdfigur
+
+4287 Is there life on Mars?
+~ life on mars
+= None has been found so far. There used to be liquid water there, so robots are looking for traces of very old life.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mars_(Planet)
+
+4288 What is a star?
+~ what are stars | why do stars shine
+= A huge, hot ball of gas that gives off its own light. Our sun is a star too, just much closer than all the others.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stern
+
+4289 Why does it get dark at night?
+~ why is it dark at night | how do day and night happen
+= Because the earth turns. At night our side faces away from the sun, and it is day where the sun is shining.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tag
+
+4290 How heavy is the earth?
+~ how much does the earth weigh | mass of the earth
+= Just under 6 sextillion tonnes: that is a 6 followed by 21 zeros.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erde
+
+4292 What is the second largest city in Germany?
+~ second biggest city in germany
+= Hamburg, with about 1.9 million inhabitants. Only Berlin is bigger.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Großstädte_in_Deutschland
+
+4293 Where is the Eiffel Tower?
+~ which city is the eiffel tower in | what country is the eiffel tower in
+= In Paris, the capital of France, right by the river Seine.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
+
+4294 Where is the Acropolis?
+~ which city is the acropolis in
+= In Athens, on a rock above the city. Its best-known temple is the Parthenon, almost 2,500 years old.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akropolis_(Athen)
+
+4295 Where is the North Sea?
+~ which countries are on the north sea
+= In north-western Europe, between Great Britain, Norway, Denmark, Germany, the Netherlands, Belgium and France.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nordsee
+
+4296 Where is Tuscany?
+~ is tuscany in italy
+= In central Italy. Its capital is Florence, and Pisa and Siena are famous too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toskana
+
+4297 Who lives in the White House?
+~ what is the white house | where is the white house
+= The president of the USA and the president's family. It is in Washington and is also the president's office.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißes_Haus
+
+4298 Who is Mickey Mouse?
+~ what is mickey mouse | mickey mouse friends
+= A cartoon mouse by Walt Disney with big round ears. The first big success came in 1928. The friends are Minnie, Goofy, Donald and Pluto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Micky_Maus
+
+4299 Where does Santa Claus live?
+~ where does father christmas live | where is santa from
+= Many children say at the North Pole. In Finland they say he lives in Lapland, where you can visit him near Rovaniemi all year round.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsmann
+
+4300 Where is the heart?
+~ which side is the heart on | where in the body is the heart
+= In the middle of the chest, slightly to the left. It is about the size of your fist.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herz
+
+4301 What does a doctor do?
+~ what do doctors do
+= Doctors examine people who are ill, find out what is wrong and treat them. They study for many years first.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arzt
+
+4302 What does a baker do?
+~ what do bakers do
+= A baker makes bread, rolls and cakes. Many start in the middle of the night so everything is fresh in the morning.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bäcker
+
+4303 What does a carpenter do?
+~ what does a joiner do
+= A carpenter builds and repairs things made of wood, such as furniture, doors, windows and stairs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tischler
+
+4304 What do firefighters do?
+~ what does the fire brigade do | what does a firefighter do
+= They put out fires, rescue people and animals and help after accidents, storms and floods. In an emergency in Europe, call 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuerwehr
+
+4305 Who repairs cars?
+~ what does a mechanic do
+= A mechanic in a garage. They find the fault, change parts and check that the car is safe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Automechaniker
+
+4306 Who cuts hair?
+~ what does a hairdresser do
+= A hairdresser or a barber. They wash, cut, colour and style hair.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friseur
+
+4307 What should I pack for my holiday?
+~ what do i need for my holiday | packing list holiday
+= ID, money, cards, phone and charger, medicine, toothbrush, clothes for any weather and sun cream. Check in good time that your ID is still valid.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisegepäck
+
+4309 What do you need for baking?
+~ what do i need to bake a cake | baking ingredients
+= Usually flour, sugar, eggs, butter and baking powder, plus a bowl, scales, a mixer and a tin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backen
+
+4310 How much sugar is in cola?
+~ sugar in coke | how many sugar cubes in a coke
+= About 10.6 grams in 100 millilitres. A 250 millilitre glass has around 27 grams, which is about nine sugar cubes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cola
+
+4312 Is asparagus healthy?
+~ asparagus vitamins
+= Yes. Asparagus is more than 90 percent water, low in calories and rich in folate, an important vitamin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gemüsespargel
+
+4313 What do you drink with fish?
+~ which wine goes with fish
+= Often a dry white wine such as Riesling or Pinot Blanc. Without alcohol, water with lemon or a light spritzer goes well.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißwein
+
+4314 What can I play with children?
+~ games for children | indoor games for kids
+= Hide and seek, memory, Uno, "I spy with my little eye", or build a den out of blankets. On rainy days, modelling clay and painting work well too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spiel
+
+4315 What is love?
+~ what does love mean
+= A strong feeling of closeness and affection. You often notice it in small things: listening, being there and being happy when the other person is happy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liebe
+
+4316 What is happiness?
+~ what makes people happy | how do i become happy
+= It is different for everyone. Researchers keep finding the same thing: good relationships, health, exercise and something meaningful to do are the most likely to make us happy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glück
+
+4317 The light doesn't work
+~ the lights are not working | my lamp doesn't work
+= Check the bulb first, then the fuse box. If the fuse trips again, leave it off and call an electrician.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sicherung_(Elektrotechnik)
+
+4318 Where does honey come from?
+~ who makes honey
+= From bees. They collect nectar from flowers, pass it on in the hive and let it dry in the combs until it is thick and sweet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Honig
+
+4319 How heavy is an elephant?
+~ how much does an elephant weigh
+= An African elephant usually weighs about 3 to 6 tonnes, and males are heavier than females. A newborn already weighs around 100 kilos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4320 Can elephants jump?
+~ can an elephant jump
+= No, adult elephants are too heavy for that. They can walk fast though, at about 25 kilometres an hour.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4321 Do fish have ears?
+~ can fish hear
+= You can't see any from outside, but they have inner ears in the head and can hear. They also feel movements in the water along their sides.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4322 Does wood burn?
+~ at what temperature does wood burn
+= Yes, dry wood burns well. It catches fire at about 300 degrees Celsius. Wet wood smokes and burns badly.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4323 How many strings does a guitar have?
+~ guitar strings | what are the guitar strings called
+= Usually six. From lowest to highest they are E, A, D, G, B and E. A bass usually has four.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gitarre
+
+4324 What colours are traffic lights?
+~ what do the traffic light colours mean
+= Red, yellow and green. Red means stop, yellow means get ready to stop, green means go if the way is clear.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ampel
+
+4325 How do I call the police?
+~ how to call the police
+= In an emergency dial 999 in the UK, 911 in the USA and 112 anywhere in the EU. The call is free.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Notruf
+
+4326 Is drinking water healthy?
+~ why is drinking water good for you | why do we need to drink water
+= Yes. More than half of your body is water and it loses some all the time. Water quenches your thirst without sugar or calories.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinkwasser
+
+4327 What can you do when it rains?
+~ what to do on a rainy day
+= Go to a museum, the cinema or a pool, bake something, read, play a game or tidy up in peace. With a good jacket a walk is fun too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4328 I'm hungry
+~ i am hungry | i am so hungry
+= Then have something nice! A sandwich, scrambled eggs, yoghurt with fruit or pasta with tomato sauce are all quick.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hunger
+
+4329 I'm thirsty
+~ i am thirsty
+= Have a big glass of water. Lemon, mint or cucumber makes it taste fresher.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Durst
+
+4330 I'm cold
+~ i am cold | i am freezing
+= Put on thick socks and several layers, have a warm drink and move around a bit. A hot-water bottle helps too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frieren
+
+4331 I'm hot
+~ i am too hot | i am so hot
+= Drink plenty of water, get into the shade and hold your wrists under cool water. Keep the blinds down by day and air the rooms at night.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwitzen
+
+4332 Can you sing?
+~ sing me a song | sing something | can you dance
+= Sadly no, it would surely sound off-key. But I can tell you when the next birthday with singing is.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gesang
+
+4333 Do you have brothers or sisters?
+~ do you have siblings | do you have a family | do you have parents
+= No, I am the only one in the app. But I'm happy when you add your family's birthdays.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschwister
+
+4334 Do you like music?
+~ what music do you like | what is your favourite song
+= I can't hear it, but "Happy Birthday" goes well with my work. What do you like to listen to?
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Musik
+
+4335 What are people from Greece called?
+~ what do you call people from greece
+= Greeks. They call themselves "Éllines" and their country "Elláda".
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechen
+
+4336 Where do pineapples grow?
+~ do pineapples grow on trees
+= In warm countries such as Costa Rica, Indonesia and the Philippines. They don't grow on trees but in the middle of a low plant on the ground.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ananas
+
+4337 Where does sugar come from?
+~ what is sugar made from | how is sugar made
+= From sugar beet, which grows in Europe, or from sugar cane from warm countries. The sweet juice is boiled until crystals are left.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+4338 What is beer made of?
+~ how is beer made | how is beer brewed
+= Water, malt, hops and yeast. The malt provides sugar, and the yeast turns it into alcohol and bubbles.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bier
+
+4339 How is wine made?
+~ what is wine made of
+= Grapes are crushed, then yeast turns their sugar into alcohol. For red wine the skins stay in, which gives the colour. Then the wine matures in a tank or barrel.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wein
+
+4340 Is cheese healthy?
+~ is cheese bad for you
+= In moderation, yes. Cheese gives you protein and calcium for your bones, but also fat and salt. One or two slices a day is a good amount.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4341 My computer is slow
+~ my laptop is slow | why is my computer so slow | make my computer faster
+= Restart it, close programs you don't need and install updates. Check if the disk is nearly full, and switch off programs that start by themselves.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Computer
+
+4342 What does my name mean?
+~ meaning of my name | where does my name come from
+= I can't tell you that for every name. Many first names come from Hebrew, Greek, Latin or old Germanic. Your library has good books on names.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vorname
+
+4343 Tell me something interesting
+~ tell me something | tell me a fact | surprise me
+= Gladly: an octopus has three hearts and blue blood. And honey that is kept dry and well closed lasts for years.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wissen
+
+4344 What does a lawyer do?
+~ what do lawyers do | what does a solicitor do
+= A lawyer advises you on legal questions, writes to the other side for you and represents you in court.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rechtsanwalt
+
+4345 How many calories are in a banana?
+~ calories banana | how many calories does a banana have
+= About 90 calories per 100 grams, so a medium banana without its skin has around 100 to 120.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Banane
+
+4347 How many islands does Greece have?
+~ number of greek islands | how many islands belong to greece
+= Around 6,000 islands and small rocky islets, depending on how you count. Only a little over 200 are inhabited.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_griechischer_Inseln
+
+4348 How long do I boil eggs?
+~ how long to boil eggs | how long to boil an egg | soft boiled egg minutes
+= Soft about 5 minutes, medium about 7 and hard about 10, in boiling water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hühnerei

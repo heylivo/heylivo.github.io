@@ -109,7 +109,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rhein
 
 1320 Wie hoch ist der Eiffelturm?
-~ eiffelturm höhe | eiffelturm | wie viele meter hat der eiffelturm | wo steht der eiffelturm | größe eiffelturm
+~ eiffelturm höhe | eiffelturm | wie viele meter hat der eiffelturm | größe eiffelturm
 = 330 Meter mit Antenne. Er steht in Paris.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
@@ -133,7 +133,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Blauwal
 
 1324 Was ist das größte Landtier?
-~ größtes landtier | größtes tier an land | schwerstes landtier | wie schwer ist ein elefant | wie viel wiegt ein elefant | wie groß ist ein elefant
+~ größtes landtier | größtes tier an land | schwerstes landtier | wie viel wiegt ein elefant | wie groß ist ein elefant
 = Der Afrikanische Elefant. Große Bullen werden fast vier Meter hoch und mehrere Tonnen schwer.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Afrikanischer_Elefant
@@ -463,7 +463,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Vatikanstadt
 
 1380 Was ist die größte Stadt Deutschlands?
-~ größte stadt deutschlands | größte stadt in deutschland | welche stadt ist die größte in deutschland | zweitgrößte stadt deutschlands | größte städte deutschlands | wie viele einwohner hat berlin | einwohner berlin
+~ größte stadt deutschlands | größte stadt in deutschland | welche stadt ist die größte in deutschland | größte städte deutschlands | wie viele einwohner hat berlin | einwohner berlin
 = Berlin mit rund 3,7 Millionen Einwohnern. Danach kommen Hamburg, München und Köln.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Gro%C3%9Fst%C3%A4dte_in_Deutschland
@@ -715,7 +715,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Eumillipes_persephone
 
 1422 Wie viele Herzen hat ein Oktopus?
-~ oktopus herzen | hat ein krake drei herzen | krake herzen | wie viele arme hat ein oktopus | tintenfisch herzen | wie viele arme hat ein krake
+~ oktopus herzen | hat ein krake drei herzen | krake herzen | tintenfisch herzen
 = Drei. Dazu hat er acht Arme und blaues Blut.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kraken
@@ -1021,7 +1021,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Lol
 
 1473 Wie weit ist der Mars entfernt?
-~ mars entfernung | entfernung zum mars | wie lange dauert ein flug zum mars | warum ist der mars rot | gibt es leben auf dem mars | mars
+~ mars entfernung | entfernung zum mars | wie lange dauert ein flug zum mars | warum ist der mars rot | mars
 = Das ändert sich ständig, denn beide Planeten umkreisen die Sonne. Von der Sonne ist er im Schnitt 228 Millionen Kilometer weg. Rot ist er, weil sein Staub Eisenoxid enthält, also Rost.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mars_(Planet)
@@ -1393,7 +1393,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Orchester
 
 1535 Wie viele Tasten hat ein Klavier?
-~ klavier tasten | anzahl tasten klavier | wie viele schwarze tasten hat ein klavier | wie viele weiße tasten hat ein klavier | gitarre saiten | wie viele saiten hat eine gitarre | wie viele saiten hat eine geige
+~ klavier tasten | anzahl tasten klavier | wie viele schwarze tasten hat ein klavier | wie viele weiße tasten hat ein klavier | gitarre saiten | wie viele saiten hat eine geige
 = 88: 52 weiße und 36 schwarze. Eine Gitarre hat meist sechs Saiten, eine Geige vier.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Klavier
@@ -1573,7 +1573,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kanarische_Inseln
 
 1565 Welche griechischen Inseln gibt es?
-~ griechische inseln | größte griechische insel | wie viele inseln hat griechenland | kreta | rhodos | korfu | santorin | welche griechische insel ist die größte
+~ griechische inseln | größte griechische insel | kreta | rhodos | korfu | santorin | welche griechische insel ist die größte
 = Die größte ist Kreta, dann folgen Euböa, Lesbos und Rhodos. Beliebt sind auch Korfu, Kos, Santorin und Mykonos. Insgesamt sind es mehrere Tausend.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Liste_griechischer_Inseln
@@ -1909,7 +1909,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Mobiltelefon
 
 1841 Wer hat den Strom erfunden?
-~ strom erfinder | wer hat die elektrizität entdeckt | wer hat die batterie erfunden | was ist strom | alessandro volta
+~ strom erfinder | wer hat die elektrizität entdeckt | wer hat die batterie erfunden | alessandro volta
 = Niemand, Strom kommt in der Natur vor, etwa als Blitz. Alessandro Volta baute um 1800 die erste Batterie, danach machten viele Forscher ihn nutzbar.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Voltasche_S%C3%A4ule
@@ -2011,7 +2011,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rippe
 
 1858 Wie oft schlägt das Herz am Tag?
-~ herzschlag am tag | wie oft schlägt das herz | wie groß ist das herz | wie schwer ist das herz | auf welcher seite ist das herz
+~ herzschlag am tag | wie oft schlägt das herz | wie groß ist das herz | wie schwer ist das herz
 = Rund 100.000 Mal, bei etwa 70 Schlägen pro Minute. Es liegt fast in der Mitte der Brust, etwas nach links, und wiegt rund 300 Gramm.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Herz
@@ -3445,7 +3445,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Reh
 
 2563 Sind Pilze Pflanzen?
-~ pilz pflanze oder tier | pilzreich | größtes lebewesen der welt | hallimasch | myzel
+~ pilz pflanze oder tier | pilzreich | größtes lebewesen der welt | hallimasch | myzel | ist ein pilz eine pflanze | was sind pilze
 = Nein, sie bilden ein eigenes Reich. Das größte bekannte Lebewesen ist ein Hallimasch in Oregon, er wächst auf rund neun Quadratkilometern im Boden.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hallimasche
@@ -3487,7 +3487,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Niere
 
 2570 Wie funktioniert das Herz?
-~ herzkammern | wie viele kammern hat das herz | blutkreislauf | wo sitzt das herz | herz aufbau
+~ herzkammern | wie viele kammern hat das herz | blutkreislauf | herz aufbau
 = Ein Muskel mit vier Hohlräumen: Die rechte Seite pumpt Blut in die Lunge, die linke in den ganzen Körper.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Herz
@@ -4009,7 +4009,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Valentinstag
 
 2657 Wer ist das Christkind und wer der Weihnachtsmann?
-~ christkind oder weihnachtsmann | gibt es den weihnachtsmann | santa claus herkunft | wo wohnt der weihnachtsmann
+~ christkind oder weihnachtsmann | gibt es den weihnachtsmann | santa claus herkunft
 = In Süddeutschland und Österreich bringt oft das Christkind die Geschenke, im Norden der Weihnachtsmann. Er geht auf den heiligen Nikolaus zurück. Seine Post beantwortet Himmelpfort in Brandenburg.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsmann
@@ -5029,7 +5029,7 @@
 # Tipp
 
 3307 Was fressen Eichhörnchen?
-~ eichhörnchen futter | eichhörnchen füttern | eichhörnchen im garten | eichhörnchen nüsse | futterhaus eichhörnchen
+~ eichhörnchen futter | eichhörnchen füttern | eichhörnchen im garten | eichhörnchen nüsse | futterhaus eichhörnchen | was frisst ein eichhörnchen | nahrung eichhörnchen
 = Vor allem Nüsse und Samen, dazu Früchte, Knospen und ab und zu Insekten. Im Garten helfen ungesalzene Haselnüsse, Walnüsse und eine Schale Wasser. Mandeln und Gesalzenes nicht.
 > Eichhörnchen füttern | d2
 # Wikipedia | https://de.wikipedia.org/wiki/Eichhörnchen
@@ -5599,7 +5599,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Desoxyribonukleinsäure
 
 3844 Was ist elektrischer Strom?
-~ elektrizität | elektronen | volt ampere watt | unterschied volt und ampere
+~ elektrizität | elektronen | volt ampere watt | unterschied volt und ampere | was ist strom | was ist elektrizität | wie funktioniert strom
 = Winzige Teilchen, die Elektronen, bewegen sich durch einen Leiter wie Kupfer. Volt ist der Druck, Ampere die Menge, Watt die Leistung. Arbeite nie an Leitungen unter Strom.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elektrischer_Strom
@@ -5779,7 +5779,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kohle
 
 3874 Woraus wird Papier gemacht?
-~ papier | papier herstellung | wie wird papier gemacht | altpapier recycling | din a4 maße
+~ papier | papier herstellung | wie wird papier gemacht | altpapier recycling | din a4 maße | woher kommt papier | woraus besteht papier
 = Aus Holzfasern oder Altpapier, die mit Wasser zu Brei verrührt, gepresst und getrocknet werden. Recyclingpapier spart viel Holz, Wasser und Energie.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Papier
@@ -6323,3 +6323,597 @@
 = Meist gut versteckt auf Ästen, in Büschen, in Hecken oder in Baumhöhlen. Enten schlafen oft auf dem Wasser. Das Nest nutzen die meisten Vögel nur zum Brüten.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vögel
+
+4242 Was fressen Enten?
+~ was frisst eine ente | was essen enten | nahrung enten
+= Gras, Wasserpflanzen, Samen, Schnecken, Würmer und kleine Wassertiere. Brot ist nicht gut für sie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Enten
+
+4243 Was fressen Hasen?
+~ was frisst ein hase | nahrung hase | was essen hasen
+= Gras, Kräuter und Knospen, im Winter auch Rinde und Zweige.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hasen
+
+4244 Was fressen Vögel?
+~ was frisst ein vogel | nahrung vögel | was essen vögel
+= Je nach Art Samen und Körner, Insekten, Würmer, Beeren oder Fisch. Greifvögel jagen kleine Tiere.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vögel
+
+4245 Was fressen Tiger?
+~ was frisst ein tiger | nahrung tiger | was jagt ein tiger
+= Fleisch. Tiger jagen vor allem Hirsche und Wildschweine, meist allein und in der Dämmerung.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tiger
+
+4246 Was fressen Affen?
+~ was frisst ein affe | was essen affen gern | nahrung affen
+= Vor allem Früchte, Blätter, Nüsse und Samen. Viele fressen auch Insekten und Eier.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Affen
+
+4247 Was fressen Bären?
+~ was frisst ein bär | was frisst der braunbär | nahrung bär
+= Braunbären fressen fast alles: Beeren, Wurzeln, Gras, Honig, Insekten, Fisch und Fleisch. Eisbären jagen vor allem Robben.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bären
+
+4248 Was fressen Frösche?
+~ was frisst ein frosch | nahrung frosch
+= Fliegen, Mücken, Käfer, Würmer und Schnecken. Viele fangen ihre Beute mit der klebrigen Zunge.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Froschlurche
+
+4250 Wo leben Hamster?
+~ wo lebt der hamster | wo leben wilde hamster | wo wohnt ein hamster
+= Wilde Hamster leben in Europa und Asien, meist in Feldern und trockenem Grasland. Sie graben sich Baue unter der Erde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamster
+
+4251 Wo leben Affen?
+~ wo lebt der affe | wo leben wilde affen | wo wohnen affen
+= Vor allem in den warmen Gegenden von Afrika, Asien, Mittel- und Südamerika, meist in Wäldern. In Europa leben wilde Affen nur auf dem Felsen von Gibraltar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Affen
+
+4252 Wo leben Bären?
+~ wo lebt der bär | wo leben braunbären | wo gibt es bären
+= Braunbären leben in Wäldern und Bergen in Europa, Asien und Nordamerika. Eisbären leben in der Arktis.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bären
+
+4253 Wo leben Schildkröten?
+~ wo lebt eine schildkröte | wo wohnen schildkröten | wo leben wasserschildkröten
+= Es gibt sie an Land, in Flüssen und Seen und im Meer, vor allem in warmen Gegenden. Alle legen ihre Eier an Land.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schildkröten
+
+4254 Wo leben Schlangen?
+~ wo lebt eine schlange | wo gibt es schlangen | wo wohnen schlangen
+= Fast überall, wo es warm genug ist: in Wäldern, Wiesen, Wüsten und im Wasser. In der Antarktis, auf Island und in Irland gibt es keine wilden Schlangen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlangen
+
+4255 Wo leben Eulen?
+~ wo lebt die eule | wo wohnen eulen | wo schlafen eulen
+= Auf allen Kontinenten außer der Antarktis. Die meisten wohnen in Wäldern, oft in Baumhöhlen, einige auch in Scheunen und Kirchtürmen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eulen
+
+4256 Wo leben Krokodile?
+~ wo lebt das krokodil | wo gibt es krokodile
+= In warmen Flüssen, Seen und Sümpfen in Afrika, Asien, Australien und Amerika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Krokodile
+
+4257 Wo leben Haie?
+~ wo lebt der hai | wo gibt es haie | gibt es haie im mittelmeer
+= In allen Meeren, auch im Mittelmeer und in der Nordsee. Für Menschen sind die meisten Arten ungefährlich.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haie
+
+4258 Wo leben Füchse?
+~ wo wohnt ein fuchs | wo lebt der fuchs | wo schläft ein fuchs | fuchsbau
+= In Wäldern, auf Feldern und immer öfter in Städten. Ihre Jungen bekommen sie in einem Bau unter der Erde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rotfuchs
+
+4259 Wo leben Giraffen?
+~ wo lebt die giraffe | wo gibt es giraffen
+= In den Savannen von Afrika, südlich der Sahara. Sie fressen vor allem Blätter von Akazien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Giraffen
+
+4260 Wie alt wird eine Kuh?
+~ wie alt werden kühe | lebenserwartung kuh | wie lange lebt eine kuh
+= Kühe können etwa 20 Jahre alt werden. Auf Höfen für Milch leben sie meist nur etwa fünf bis sechs Jahre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hausrind
+
+4261 Wie alt wird ein Löwe?
+~ wie alt werden löwen | lebenserwartung löwe | wie lange lebt ein löwe
+= In der Natur meist 10 bis 14 Jahre, im Zoo oft 20 Jahre und mehr.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Löwe
+
+4262 Wo wachsen Bananen?
+~ wo wächst die banane | woher kommen bananen | wachsen bananen am baum
+= In warmen, feuchten Ländern, zum Beispiel in Indien, Ecuador und auf den Kanaren. Sie wachsen an hohen Stauden, nicht an Bäumen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bananen
+
+4263 Wo wächst Kaffee?
+~ wo wird kaffee angebaut | kaffee herkunft land
+= In warmen Ländern rund um den Äquator. Am meisten kommt aus Brasilien und Vietnam. Die Bohnen sind die Kerne roter Früchte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffee
+
+4264 Wo wächst Tee?
+~ wo wird tee angebaut
+= Vor allem in China, Indien, Kenia und Sri Lanka. Grüner und schwarzer Tee kommen von derselben Pflanze.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tee
+
+4265 Wo wachsen Oliven?
+~ woher kommen oliven | wo wächst der olivenbaum
+= Vor allem rund um das Mittelmeer: in Spanien, Italien, Griechenland, der Türkei und Tunesien. Ein Olivenbaum kann viele Hundert Jahre alt werden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olivenbaum
+
+4266 Wo wachsen Orangen?
+~ woher kommen orangen | wo wachsen apfelsinen
+= An Bäumen in warmen Ländern, zum Beispiel in Spanien, Italien, Griechenland und Brasilien. In Europa werden sie vor allem im Winter reif.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Orange_(Frucht)
+
+4267 Wachsen Kartoffeln unter der Erde?
+~ wo wachsen kartoffeln | wachsen kartoffeln in der erde | wie wachsen kartoffeln
+= Ja. Kartoffeln sind Knollen an unterirdischen Trieben. Eine Pflanze trägt meist rund zehn Stück.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
+
+4268 Wächst Reis im Wasser?
+~ wo wächst reis | warum steht reis im wasser | reisfeld
+= Meist ja, auf überfluteten Feldern. Das Wasser hält Unkraut fern. Am meisten Reis kommt aus Indien und China.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reis
+
+4269 Wachsen Erdbeeren am Baum?
+~ wo wachsen erdbeeren | wie wachsen erdbeeren
+= Nein. Erdbeeren wachsen an niedrigen Pflanzen nah am Boden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdbeeren
+
+4271 Sind Erdnüsse Nüsse?
+~ ist die erdnuss eine nuss | gehören erdnüsse zu den nüssen
+= Botanisch nicht. Erdnüsse gehören zu den Hülsenfrüchten, wie Bohnen und Erbsen. Sie reifen unter der Erde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdnuss
+
+4272 Woraus macht man Brot?
+~ woraus besteht brot | was ist in brot | woraus wird brot gemacht
+= Aus Mehl, Wasser und Salz. Hefe oder Sauerteig lässt den Teig aufgehen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brot
+
+4273 Woraus wird Käse gemacht?
+~ wie wird käse gemacht | woraus besteht käse
+= Aus Milch, meist von Kuh, Schaf oder Ziege. Mit Lab oder Säure wird sie fest, dann wird die Flüssigkeit entfernt, und der Käse reift.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4274 Wie wird Butter gemacht?
+~ woraus besteht butter | woraus wird butter gemacht | butter herstellung
+= Aus Sahne. Sie wird so lange geschlagen, bis sich das Fett zu Klumpen verbindet. Die Flüssigkeit, die übrig bleibt, ist Buttermilch.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Butter
+
+4275 Woher kommt Milch?
+~ woher kommt die milch | wer gibt milch | warum geben kühe milch
+= Meist von Kühen, auch von Ziegen und Schafen. Eine Kuh gibt erst Milch, wenn sie ein Kalb bekommen hat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Milch
+
+4277 Woher kommt der Regen?
+~ wie entsteht regen | warum regnet es
+= Die Sonne lässt Wasser verdunsten, vor allem über dem Meer. In der kühlen Höhe werden daraus Tröpfchen und Wolken. Sind die Tropfen schwer genug, regnet es.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4278 Kann man Schnee essen?
+~ darf man schnee essen | ist schnee essen gefährlich | schnee essen kinder
+= Ein bisschen frischer, weißer Schnee schadet meist nicht. Nimm keinen Schnee von Straßen und keinen gelben oder grauen. Als Ersatz für Trinkwasser taugt er nicht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schnee
+
+4279 Ist Eis kalt?
+~ wie kalt ist eis | warum ist eis kalt
+= Ja. Wasser wird bei 0 Grad zu Eis. Im Gefrierfach hat Eis meist etwa minus 18 Grad.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eis
+
+4280 Schwimmt Holz auf Wasser?
+~ warum schwimmt holz | kann holz schwimmen
+= Ja, fast jedes Holz ist leichter als Wasser. Nur sehr schwere Hölzer wie Ebenholz gehen unter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4281 Schmilzt Schokolade in der Sonne?
+~ bei wie viel grad schmilzt schokolade | wann schmilzt schokolade
+= Ja. Schokolade wird schon bei etwa 30 bis 35 Grad weich, darum schmilzt sie auch in der Hand.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4282 Was ist schwerer, ein Kilo Federn oder ein Kilo Eisen?
+~ kilo federn kilo eisen | was wiegt mehr ein kilo federn oder ein kilo steine | ein kilo federn oder ein kilo blei
+= Beide sind gleich schwer, ein Kilo ist ein Kilo. Die Federn brauchen nur viel mehr Platz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kilogramm
+
+4283 Was ist heißer, Feuer oder Wasser?
+~ wie heiß ist feuer | wie heiß ist eine flamme
+= Feuer. Eine Kerzenflamme hat stellenweise über 1.000 Grad, Wasser kocht schon bei 100 Grad.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuer
+
+4284 Was kommt zuerst, Blitz oder Donner?
+~ warum kommt der donner nach dem blitz | blitz vor donner
+= Der Blitz. Licht ist viel schneller als Schall. Zähle die Sekunden bis zum Donner und teile durch drei, dann weißt du ungefähr, wie viele Kilometer das Gewitter weg ist.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gewitter
+
+4285 Ist der Mond größer als die Erde?
+~ ist die erde größer als der mond | wie groß ist der mond | größe des mondes
+= Nein, er ist viel kleiner. Sein Durchmesser beträgt etwa 3.500 Kilometer, das ist gut ein Viertel der Erde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mond
+
+4286 Ist die Erde rund?
+~ ist die erde eine kugel | ist die erde flach | welche form hat die erde
+= Ja, fast wie eine Kugel. An den Polen ist sie ein klein wenig flacher.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdfigur
+
+4287 Gibt es Leben auf dem Mars?
+~ leben auf dem mars | gibt es marsmenschen | wohnt jemand auf dem mars
+= Bisher wurde keines gefunden. Früher gab es dort flüssiges Wasser, darum suchen Roboter nach Spuren von sehr altem Leben.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mars_(Planet)
+
+4288 Was ist ein Stern?
+~ was sind sterne | warum leuchten sterne | woraus bestehen sterne
+= Eine riesige, heiße Kugel aus Gas, die selbst leuchtet. Unsere Sonne ist auch ein Stern, nur viel näher als alle anderen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stern
+
+4289 Warum wird es nachts dunkel?
+~ warum ist es nachts dunkel | wie entstehen tag und nacht | warum gibt es tag und nacht
+= Weil sich die Erde dreht. Nachts liegt unsere Seite von der Sonne weg, dann ist es dort Tag, wo die Sonne hinscheint.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tag
+
+4290 Wie schwer ist die Erde?
+~ wie viel wiegt die erde | gewicht der erde | masse der erde
+= Knapp 6 Trilliarden Tonnen, das ist eine 6 mit 21 Nullen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erde
+
+4292 Was ist die zweitgrößte Stadt in Deutschland?
+~ zweitgrößte stadt deutschlands | welche ist die zweitgrößte stadt in deutschland
+= Hamburg, mit rund 1,9 Millionen Einwohnern. Größer ist nur Berlin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Großstädte_in_Deutschland
+
+4293 Wo steht der Eiffelturm?
+~ wo ist der eiffelturm | in welcher stadt steht der eiffelturm | in welchem land steht der eiffelturm
+= In Paris, der Hauptstadt von Frankreich, direkt an der Seine.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eiffelturm
+
+4294 Wo steht die Akropolis?
+~ wo ist die akropolis | in welcher stadt steht die akropolis
+= In Athen, auf einem Felsen über der Stadt. Der bekannteste Tempel dort ist der Parthenon, fast 2.500 Jahre alt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Akropolis_(Athen)
+
+4295 Wo liegt die Nordsee?
+~ wo ist die nordsee | welche länder liegen an der nordsee
+= Im Nordwesten von Europa, zwischen Großbritannien, Norwegen, Dänemark, Deutschland, den Niederlanden, Belgien und Frankreich.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nordsee
+
+4296 Wo ist die Toskana?
+~ wo liegt die toskana | gehört die toskana zu italien
+= In der Mitte von Italien. Die Hauptstadt der Toskana ist Florenz, bekannt sind auch Pisa und Siena.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Toskana
+
+4297 Wer wohnt im Weißen Haus?
+~ was ist das weiße haus | wo steht das weiße haus
+= Der Präsident der USA mit seiner Familie. Es steht in Washington und ist auch sein Büro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißes_Haus
+
+4298 Wer ist Micky Maus?
+~ wer ist mickey mouse | was ist micky maus | micky maus freunde
+= Eine Zeichentrick-Maus von Walt Disney mit großen runden Ohren. Zum ersten großen Erfolg wurde sie 1928. Ihre Freunde sind Minnie, Goofy, Donald und Pluto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Micky_Maus
+
+4299 Wo wohnt der Weihnachtsmann?
+~ wo lebt der weihnachtsmann | wo ist der weihnachtsmann zu hause
+= Viele Kinder sagen: am Nordpol. In Finnland heißt es, er wohnt in Lappland. Dort kann man ihn bei Rovaniemi das ganze Jahr besuchen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weihnachtsmann
+
+4300 Wo sitzt das Herz?
+~ wo ist das herz | wo liegt das herz im körper | auf welcher seite ist das herz
+= In der Mitte der Brust, etwas nach links. Es ist ungefähr so groß wie deine Faust.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Herz
+
+4301 Was macht ein Arzt?
+~ was macht eine ärztin | aufgaben arzt
+= Ärztinnen und Ärzte untersuchen Kranke, stellen fest, was ihnen fehlt, und behandeln sie. Vor dem Beruf steht ein langes Studium.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arzt
+
+4302 Was macht ein Bäcker?
+~ was macht eine bäckerin | was macht der bäcker nachts
+= Er backt Brot, Brötchen und Kuchen. Viele fangen mitten in der Nacht an, damit am Morgen alles frisch ist.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bäcker
+
+4303 Was macht ein Tischler?
+~ was macht ein schreiner | unterschied tischler schreiner
+= Er baut und repariert Möbel, Türen, Fenster und Treppen aus Holz. Schreiner ist ein anderes Wort für denselben Beruf.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tischler
+
+4304 Was macht die Feuerwehr?
+~ aufgaben der feuerwehr | was macht ein feuerwehrmann
+= Sie löscht Brände, rettet Menschen und Tiere und hilft bei Unfällen, Unwetter und Hochwasser. Im Notfall erreichst du sie in Europa unter 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feuerwehr
+
+4305 Wer repariert Autos?
+~ was macht ein automechaniker | was macht ein kfz mechatroniker
+= Eine Kfz-Werkstatt. Der Beruf heißt Kfz-Mechatroniker oder Kfz-Mechatronikerin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Automechaniker
+
+4306 Wer schneidet Haare?
+~ was macht ein friseur | was macht eine friseurin
+= Die Friseurin oder der Friseur. Sie waschen, schneiden, färben und frisieren die Haare.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Friseur
+
+4307 Was nehme ich mit in den Urlaub?
+~ was packe ich für den urlaub ein | was brauche ich im urlaub
+= Ausweis, Geld, Karten, Handy mit Ladekabel, Medikamente, Zahnbürste, Kleidung für jedes Wetter und Sonnenschutz. Prüf rechtzeitig, ob dein Ausweis noch gültig ist.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisegepäck
+
+4309 Was braucht man zum Backen?
+~ was brauche ich zum backen | was braucht man für einen kuchen | backzutaten
+= Meist Mehl, Zucker, Eier, Butter und Backpulver, dazu eine Schüssel, eine Waage, ein Rührgerät und eine Backform.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backen
+
+4310 Wie viel Zucker ist in Cola?
+~ zucker in cola | wie viele stück zucker sind in einer cola
+= Etwa 10,6 Gramm in 100 Millilitern. Ein Glas mit 250 Millilitern hat also rund 27 Gramm, das sind etwa neun Würfelzucker.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cola
+
+4312 Ist Spargel gesund?
+~ warum ist spargel gesund | spargel vitamine
+= Ja. Spargel besteht zu über 90 Prozent aus Wasser, hat wenig Kalorien und viel Folat, ein wichtiges Vitamin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gemüsespargel
+
+4313 Was trinkt man zu Fisch?
+~ welcher wein passt zu fisch | getränk zu fisch
+= Oft trockenen Weißwein, zum Beispiel Riesling oder Weißburgunder. Ohne Alkohol passt Wasser mit Zitrone oder eine leichte Schorle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weißwein
+
+4314 Was kann ich mit Kindern spielen?
+~ spiele für kinder | was kann man bei regen mit kindern machen
+= Verstecken, Memory, Uno, „Ich sehe was, was du nicht siehst“, Stadt-Land-Fluss oder eine Höhle aus Decken bauen. Bei Regen geht auch Kneten und Malen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spiel
+
+4315 Was ist Liebe?
+~ was bedeutet liebe | was ist wahre liebe
+= Ein starkes Gefühl von Nähe und Zuneigung. Man merkt sie oft an kleinen Dingen: zuhören, da sein und sich über das Glück des anderen freuen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liebe
+
+4316 Was ist Glück?
+~ was macht glücklich | wie werde ich glücklich | was bedeutet glück
+= Für jeden etwas anderes. Forscher finden immer wieder dasselbe: Gute Beziehungen, Gesundheit, Bewegung und eine Aufgabe, die Sinn hat, machen am ehesten glücklich.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Glück
+
+4317 Das Licht geht nicht mehr
+~ lampe geht nicht | im ganzen haus ist das licht aus | die lampe ist kaputt
+= Prüf zuerst die Birne und dann die Sicherung im Sicherungskasten. Fliegt sie wieder heraus, lass sie aus und ruf eine Elektrikerin oder einen Elektriker.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sicherung_(Elektrotechnik)
+
+4318 Woher kommt Honig?
+~ wie entsteht honig | wer macht honig
+= Von Bienen. Sie sammeln Nektar aus Blüten, geben ihn im Stock weiter und lassen ihn in den Waben trocknen, bis er dick und süß ist.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Honig
+
+4319 Wie schwer ist ein Elefant?
+~ gewicht elefant
+= Ein Afrikanischer Elefant wiegt meist etwa 3 bis 6 Tonnen, Bullen sind schwerer als Kühe. Ein Baby wiegt bei der Geburt schon rund 100 Kilo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4320 Kann ein Elefant springen?
+~ können elefanten springen
+= Nein, dafür sind ausgewachsene Elefanten zu schwer. Schnell gehen können sie aber, etwa 25 Kilometer pro Stunde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elefanten
+
+4321 Haben Fische Ohren?
+~ hat ein fisch ohren | können fische hören
+= Von außen sieht man keine, aber sie haben Innenohren im Kopf und können hören. Mit dem Seitenlinienorgan spüren sie auch Bewegungen im Wasser.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fische
+
+4322 Brennt Holz?
+~ kann holz brennen | bei wie viel grad brennt holz
+= Ja, trockenes Holz brennt gut. Es entzündet sich bei etwa 300 Grad. Nasses Holz qualmt und brennt schlecht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holz
+
+4323 Wie viele Saiten hat eine Gitarre?
+~ wie heißen die saiten der gitarre
+= Meist sechs. Von der tiefsten zur höchsten heißen sie E, A, D, G, H und E. Ein Bass hat meist vier.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gitarre
+
+4324 Welche Farben hat eine Ampel?
+~ farben der ampel | was bedeuten die farben der ampel
+= Rot, Gelb und Grün. Rot heißt anhalten, Gelb heißt warten, Grün heißt fahren, wenn der Weg frei ist.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ampel
+
+4325 Wie rufe ich die Polizei?
+~ wie ruft man die polizei | polizei rufen
+= In Deutschland wählst du die 110, in Österreich die 133 und in der Schweiz die 117. In der ganzen EU geht im Notfall auch die 112, der Anruf kostet nichts.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Notruf
+
+4326 Ist Wasser trinken gesund?
+~ warum ist wasser trinken gesund | warum muss man wasser trinken
+= Ja. Dein Körper besteht zu mehr als der Hälfte aus Wasser und verliert ständig etwas davon. Wasser löscht den Durst ohne Zucker und Kalorien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinkwasser
+
+4327 Was kann man bei Regen machen?
+~ was macht man bei regen | was mache ich wenn es regnet | ideen bei regen
+= Ins Museum, Kino oder Schwimmbad gehen, etwas backen, lesen, ein Spiel spielen oder in Ruhe aufräumen. Mit guter Jacke macht auch ein Spaziergang Spaß.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regen
+
+4328 Ich habe Hunger
+~ ich hab hunger | hunger | ich habe großen hunger
+= Zeit für etwas Gutes! Schnell gehen ein belegtes Brot, Rührei, Joghurt mit Obst oder Nudeln mit Tomatensoße.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hunger
+
+4329 Ich habe Durst
+~ ich hab durst | durst
+= Trink ein großes Glas Wasser. Mit Zitrone, Minze oder Gurke schmeckt es frischer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Durst
+
+4330 Mir ist kalt
+~ ich friere | mir ist so kalt | was hilft wenn mir kalt ist
+= Zieh dicke Socken und mehrere Schichten an, trink etwas Warmes und beweg dich ein bisschen. Eine Wärmflasche hilft auch.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Frieren
+
+4331 Mir ist heiß
+~ mir ist so heiß | mir ist warm | was hilft wenn mir heiß ist
+= Trink viel Wasser, geh in den Schatten und halte die Handgelenke unter kühles Wasser. Mach tagsüber die Rollläden zu und lüfte nachts.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwitzen
+
+4332 Kannst du singen?
+~ sing mir ein lied | sing etwas | kannst du tanzen
+= Leider nein, das würde sicher schief klingen. Ich kann dir aber sagen, wann der nächste Geburtstag ist, bei dem gesungen wird.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gesang
+
+4333 Hast du Geschwister?
+~ hast du eine familie | hast du eltern | hast du einen bruder | hast du eine schwester
+= Nein, ich bin ganz allein in der App. Aber ich freue mich, wenn du mir von deiner Familie die Geburtstage einträgst.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschwister
+
+4334 Magst du Musik?
+~ hörst du musik | was ist dein lieblingslied | welche musik magst du
+= Hören kann ich sie nicht, aber „Zum Geburtstag viel Glück“ passt gut zu meiner Arbeit. Was hörst du gern?
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Musik
+
+4335 Wie nennt man die Einwohner von Griechenland?
+~ wie heißen die einwohner von griechenland | wie heißen die leute in griechenland
+= Griechinnen und Griechen. Sich selbst nennen sie „Éllines“ und ihr Land „Elláda“.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Griechen
+
+4336 Wo wachsen Ananas?
+~ wo wächst die ananas | woher kommt ananas | wächst ananas am baum
+= In warmen Ländern wie Costa Rica, Indonesien und den Philippinen. Sie wachsen nicht am Baum, sondern mitten auf einer niedrigen Pflanze am Boden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ananas
+
+4337 Woher kommt Zucker?
+~ woraus wird zucker gemacht | wie wird zucker gemacht | woraus besteht zucker
+= Aus Zuckerrüben, die in Europa wachsen, oder aus Zuckerrohr aus warmen Ländern. Der süße Saft wird gekocht, bis Kristalle übrig bleiben.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+4338 Woraus wird Bier gemacht?
+~ woraus besteht bier | wie wird bier gemacht | wie wird bier gebraut
+= Aus Wasser, Malz, Hopfen und Hefe. Das Malz gibt den Zucker, die Hefe macht daraus Alkohol und Kohlensäure.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bier
+
+4339 Wie wird Wein gemacht?
+~ woraus wird wein gemacht | wie macht man wein
+= Trauben werden zerdrückt, dann macht Hefe aus ihrem Zucker Alkohol. Bei Rotwein bleiben die Schalen dabei, daher kommt die Farbe. Danach reift der Wein im Tank oder im Fass.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wein
+
+4340 Ist Käse gesund?
+~ ist käse ungesund | wie viel käse am tag
+= In Maßen ja. Käse liefert viel Eiweiß und Calcium für die Knochen, aber auch Fett und Salz. Ein bis zwei Scheiben am Tag sind ein gutes Maß.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Käse
+
+4341 Mein Computer ist langsam
+~ mein laptop ist langsam | warum ist mein computer so langsam
+= Starte ihn neu, schließe Programme, die du nicht brauchst, und installiere die Updates. Schau, ob die Festplatte fast voll ist, und schalte Programme ab, die von selbst starten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Computer
+
+4342 Was bedeutet mein Name?
+~ woher kommt mein name | bedeutung meines namens | was bedeutet mein vorname
+= Das kann ich dir leider nicht für jeden Namen sagen. Viele Vornamen kommen aus dem Hebräischen, Griechischen, Lateinischen oder Altdeutschen. In der Bücherei gibt es gute Namensbücher.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vorname
+
+4343 Erzähl mir etwas
+~ erzähl mir was | erzähl was | weißt du was
+= Gern: Ein Oktopus hat drei Herzen und blaues Blut. Und Honig, der trocken und gut verschlossen steht, hält jahrelang.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wissen
+
+4344 Was macht ein Rechtsanwalt?
+~ was macht eine anwältin | aufgaben rechtsanwalt
+= Er berät dich, wenn es Streit ums Recht gibt, schreibt für dich an die andere Seite und vertritt dich vor Gericht.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rechtsanwalt
+
+4347 Wie viele Inseln hat Griechenland?
+~ wie viele griechische inseln gibt es | wie viele inseln gehören zu griechenland
+= Je nach Zählung etwa 6.000 Inseln und kleine Felseninseln. Nur gut 200 davon sind bewohnt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liste_griechischer_Inseln
+
+4348 Wie lange koche ich Eier?
+~ eier kochen minuten | wie lange braucht ein weiches ei
+= Weich etwa 5 Minuten, wachsweich etwa 7 und hart etwa 10, in kochendem Wasser.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hühnerei

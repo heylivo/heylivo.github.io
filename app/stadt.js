@@ -184,7 +184,7 @@
       if (i >= list.length) return Promise.resolve(null);
       return W.firstOf([{ t: list[i].t }]).then(function (f) {
         var p = f && f.p, land = "", r;
-        if (!p || (p.pop !== undefined && p.pop < 50)) return next(i + 1);
+        if (!p || (p.pop !== undefined && p.pop < (typeof HOLIDAY_DEFAULT !== "undefined" && p.cc === HOLIDAY_DEFAULT[LANG] ? 10 : 50))) return next(i + 1);
         r = N.inLand(list[i].rest, p.cc);
         if (!r) return next(i + 1);
         try { land = new Intl.DisplayNames([LANG], { type: "region" }).of(p.cc); } catch (e) {}

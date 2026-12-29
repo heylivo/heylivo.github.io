@@ -181,10 +181,10 @@
   }
   function remember(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {} }
   function title(s) { return s.replace(/(^|[\s-])(\p{L})/gu, function (_, a, b) { return a + b.toLocaleUpperCase(LOCALE || LANG); }); }
-  // Bei mehreren Orten gleichen Namens: der größte, einer im eigenen Land zählt dreifach
+  // Bei mehreren Orten gleichen Namens: der größte, einer im eigenen Land zählt dreifach, mit genau diesem Namen achtfach ("Brest" in Frankreich)
   function choose(list, d, shown) {
     var h = home(), best = list.slice().sort(function (a, b) { return score(b) - score(a); })[0];
-    function score(o) { return (o[4] + 1) * (o[3] === h ? 3 : 1) / (1 + list.indexOf(o) * 0.5); }
+    function score(o) { return (o[4] + 1) * (o[3] === h ? (shown && ortKey(o[5]) === ortKey(shown) ? 8 : 3) : 1) / (1 + list.indexOf(o) * 0.5); }
     return { n: shown || best[5], lat: best[0] / 100, lon: best[1] / 100, tz: d.z[best[2]], cc: best[3], pop: best[4] };
   }
   // Inseln (inseln.js): Es gilt das Wetter im Hauptort. "Insel Kreta", "l'île d'Elbe", "Capri Adası'nda" ebenso wie "Kreta"
