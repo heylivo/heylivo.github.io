@@ -497,7 +497,7 @@
 # Tipp
 
 2072 @ işareti nasıl yapılır?
-~ et işareti yapmak | kuyruklu a nerede | klavyede euro işareti
+~ et işareti yapmak | kuyruklu a nerede
 = Türkçe Q klavyede AltGr + Q, Mac'te Alt + Q. Telefonda sayı klavyesindedir. Euro işareti AltGr + E.
 > -
 # Tipp
@@ -827,7 +827,7 @@
 # Tipp
 
 2973 RAM ile sabit disk arasındaki fark nedir?
-~ RAM mi disk mi | RAM nedir | SSD nedir
+~ RAM mi disk mi | SSD nedir
 = RAM çalışan her şeyin belleğidir, kapanınca boşalır. Disk veya SSD kalıcı saklar. Normal iş için genelde 16 GB RAM yeter.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher

@@ -827,7 +827,7 @@
 # Tipp
 
 2973 Che differenza c'è tra RAM e disco fisso?
-~ RAM o disco fisso | che cos'è la RAM | che cos'è un SSD
+~ RAM o disco fisso | che cos'è un SSD
 = La RAM serve per tutto ciò che è in uso e si svuota allo spegnimento. Disco fisso o SSD salvano per sempre. Per l'uso normale di solito bastano 16 GB di RAM.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher

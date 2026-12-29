@@ -233,7 +233,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Fu%C3%9Fball
 
 1341 Chi è campione del mondo di calcio?
-~ chi ha vinto i mondiali | campioni del mondo 2026 | chi ha vinto più mondiali
+~ chi ha vinto i mondiali | campioni del mondo 2026
 = La Spagna, con 1:0 nella finale 2026 contro l’Argentina. Più titoli di tutti ha il Brasile, cinque.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft
@@ -6017,7 +6017,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Weißwein
 
 4314 A cosa posso giocare con i bambini?
-~ giochi per bambini | giochi per bambini in casa
+~ giochi per bambini
 = A nascondino, a memory, a Uno, a indovinare cosa vedi, o a costruire una capanna con le coperte. Se piove vanno bene anche il pongo e i colori.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Spiel
@@ -8749,3 +8749,795 @@
 = Contiene anidride carbonica sciolta sotto pressione. Aprendo la bottiglia la pressione scende e il gas sale in bolle.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mineralwasser
+
+4783 Chi era Vasco da Gama?
+= Un navigatore portoghese. Nel 1498 trovò la via di mare per l'India girando intorno all'Africa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vasco_da_Gama
+
+4784 Chi era Spartaco?
+= Un gladiatore che dal 73 a.C. guidò una grande rivolta di schiavi contro Roma. Morì nel 71 a.C.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spartacus
+
+4785 Chi era re Artù?
+= Un re di antiche leggende britanniche, con la spada Excalibur e la Tavola rotonda. Non è provato che sia esistito.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Artus
+
+4786 Chi era Amelia Earhart?
+= Una pilota americana. Nel 1932 fu la prima donna a sorvolare da sola l'Atlantico. Scomparve nel 1937 sul Pacifico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Amelia_Earhart
+
+4787 Chi era Rosa Parks?
+= Un'attivista americana. Nel 1955 rifiutò di cedere il posto sull'autobus a un uomo bianco. Ne nacquero grandi proteste.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rosa_Parks
+
+4788 Chi era Simón Bolívar?
+= Dal 1810 liberò diversi paesi del Sudamerica dalla Spagna. La Bolivia prende il nome da lui.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Simón_Bolívar
+
+4789 Chi era Confucio?
+= Un filosofo cinese vissuto circa dal 551 al 479 a.C. Dava valore a rispetto, famiglia e studio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Konfuzius
+
+4790 Chi era Maometto?
+= Il profeta e fondatore dell'Islam. Nacque verso il 570 alla Mecca e morì nel 632 a Medina.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mohammed
+
+4791 Chi era Gesù?
+~ chi era gesù cristo
+= Un predicatore ebreo di Nazaret vissuto circa 2.000 anni fa. Per i cristiani è il Figlio di Dio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jesus_von_Nazaret
+
+4792 Chi era Mosè?
+= Un profeta della Bibbia. Guidò il popolo d'Israele fuori dall'Egitto e ricevette i Dieci Comandamenti.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mose
+
+4793 Chi era Noè?
+~ cos'è l'arca di noè
+= Nella Bibbia costruì una grande nave, l'arca. Così salvò dal diluvio la sua famiglia e coppie di tutti gli animali.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Noach
+
+4794 Chi era la regina Vittoria?
+= Regina del Regno Unito dal 1837 al 1901, quasi 64 anni. Da lei prende nome l'età vittoriana.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Victoria_(Vereinigtes_Königreich)
+
+4795 Chi era Atatürk?
+= Il fondatore della Repubblica di Turchia e suo primo presidente dal 1923. Nacque a Salonicco nel 1881 e morì nel 1938.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mustafa_Kemal_Atatürk
+
+4796 Chi era Ioannis Kapodistrias?
+= Il primo capo dello Stato greco moderno, dal 1828. Nacque a Corfù nel 1776 e fu ucciso a Nauplia nel 1831.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ioannis_Kapodistrias
+
+4797 Chi era Theodoros Kolokotronis?
+= Il generale più importante della guerra d'indipendenza greca dal 1821. Nel 1822 vinse la battaglia di Dervenakia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Theodoros_Kolokotronis
+
+4798 Chi era Bouboulina?
+= Un'eroina dell'indipendenza greca, dell'isola di Spetses. Nel 1821 guidò in battaglia le sue navi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laskarina_Bouboulina
+
+4799 Chi era Eleftherios Venizelos?
+= Un politico greco di Creta, più volte primo ministro dal 1910. L'aeroporto di Atene porta il suo nome.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eleftherios_Venizelos
+
+4800 Chi era Melina Mercouri?
+= Un'attrice greca, famosa per «Mai di domenica». Poi fu ministra della Cultura e si batté per il ritorno delle sculture del Partenone.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Melina_Mercouri
+
+4801 Chi era George Washington?
+= Il primo presidente degli Stati Uniti, dal 1789 al 1797. Prima guidò l'esercito nella guerra d'indipendenza.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/George_Washington
+
+4802 Che cos'è un elemento chimico?
+~ cos'è un elemento chimico
+= Una sostanza fatta di un solo tipo di atomi, come l'oro o l'ossigeno. Se ne conoscono 118.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chemisches_Element
+
+4803 Qual è l'elemento più comune nell'universo?
+~ qual è l'elemento più abbondante nell'universo
+= L'idrogeno. È circa tre quarti della materia normale, poi viene l'elio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
+
+4804 Che cos'è un gas nobile?
+~ cosa sono i gas nobili
+= Un gas che quasi non reagisce con altre sostanze: elio, neon, argon, kripton, xenon e radon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Edelgase
+
+4805 Che cos'è l'anidride carbonica?
+~ cos'è l'anidride carbonica
+= Un gas senza colore né odore, la CO2. La espiriamo e si forma bruciando. Se è troppa, scalda la Terra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffdioxid
+
+4806 Chi ha inventato l'ombrello?
+= Parasole esistevano già migliaia di anni fa in Egitto e in Cina. In Cina furono poi resi impermeabili con cera e lacca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regenschirm
+
+4807 Chi ha inventato la ruota?
+~ quando è stata inventata la ruota
+= Nessuno conosce l'inventore. I reperti più antichi hanno oltre 5.000 anni e vengono da Mesopotamia ed Europa orientale.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rad
+
+4808 A quanti gradi fonde l'oro?
+~ punto di fusione dell'oro
+= A 1.064 gradi. L'argento fonde a 962 gradi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schmelzpunkt
+
+4809 A quanti gradi fonde il ferro?
+~ punto di fusione del ferro
+= A 1.538 gradi. L'acciaio fonde un po' prima, a seconda del tipo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eisen
+
+4810 Come si monta la panna?
+~ come faccio la panna montata
+= Raffredda bene panna, ciotola e fruste. Parti piano, poi più veloce. Fermati appena è soda, altrimenti diventa burro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlagsahne
+
+4811 Come si fa il pastitsio?
+~ cos'è il pastitsio
+= Cuoci dei maccheroni, aggiungi ragù con un po' di cannella, poi besciamella densa e formaggio. In forno a 180 gradi per circa 45 minuti.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pastitsio
+
+4812 Come si cuociono le cozze?
+= Lavale bene e butta quelle aperte. Cuocile coperte con cipolla e vino bianco per 5-8 minuti. Non mangiare quelle rimaste chiuse.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Miesmuscheln
+
+4813 Come riconosco il pesce fresco?
+= Occhi limpidi, branchie rosse e carne soda. Sa di mare, senza odore forte di pesce.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Speisefisch
+
+4814 Si possono riscaldare gli spinaci?
+= Sì, una volta sola e ben caldi. Metti subito gli avanzi in frigo. Per i neonati meglio cucinarli sempre freschi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spinat
+
+4816 Che cos'è lo zafferano?
+~ perché lo zafferano costa tanto
+= La spezia più cara del mondo: i fili rossi del fiore di un croco. Per un grammo servono circa 150 fiori, raccolti a mano.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Safran
+
+4817 Che cosa sono i capperi?
+~ cosa sono i capperi
+= I boccioli chiusi di un arbusto, conservati sotto sale o aceto. Hanno un sapore deciso e un po' pungente.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kapern
+
+4818 Che cos'è la pasta sfoglia?
+~ cos'è la pasta sfoglia
+= Un impasto piegato e steso molte volte con il burro. In forno il vapore separa gli strati sottili.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blätterteig
+
+4819 Che cosa vuol dire sbollentare?
+~ cosa significa sbollentare
+= Mettere le verdure 1-3 minuti in acqua bollente salata e poi subito in acqua ghiacciata. Restano croccanti e colorate.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blanchieren
+
+4820 Come tolgo gli aloni d'acqua dal legno?
+~ macchie d'acqua sul legno
+= Strofina piano con un po' d'olio e sale seguendo la venatura, poi asciuga. Prova prima in un punto nascosto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holzpflege
+
+4821 Come pulisco il rame?
+= Strofina con limone e sale, aspetta un po', sciacqua bene e lucida con un panno asciutto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kupfer
+
+4822 Come pulisco il camoscio?
+~ come pulisco le scarpe scamosciate
+= Lascialo asciugare e spazzolalo piano con una spazzola per camoscio. Le macchie piccole vanno spesso via con una gomma. Non strofinare con acqua.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wildleder
+
+4823 Come allontano i piccioni?
+~ come allontanare i piccioni dal balcone
+= Non dare cibo, tieni puliti gli angoli e metti una rete al balcone. I nastri lucidi aiutano solo per poco. Non toccare nidi con uova.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vogelabwehr
+
+4824 Come cambio la guarnizione del rubinetto?
+= Chiudi l'acqua e apri il rubinetto finché è vuoto. Svita la manopola e la parte sopra, metti una guarnizione della stessa misura e riavvita.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasserhahn
+
+4825 Dove butto le medicine scadute?
+~ dove si buttano i farmaci scaduti
+= Mai nel water o nel lavandino. In Italia vanno nei contenitori appositi delle farmacie. Altrove chiedi in farmacia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altmedikament
+
+4826 Cosa aiuta contro il gonfiore di pancia?
+~ cosa fare contro l'aria nella pancia
+= Calore sulla pancia, una passeggiata e una tisana al finocchio o all'anice. Mangia piano. Se è forte o dura molto, vai dal medico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blähung
+
+4827 Cosa faccio se mi punge una medusa?
+~ puntura di medusa
+= Sciacqua con acqua di mare, non dolce, e non strofinare. Togli i resti con una tessera. Se respiri male chiama il 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quallen
+
+4828 Cosa faccio se calpesto un riccio di mare?
+~ come tolgo le spine di riccio
+= Metti il piede in acqua calda, togli le spine dritte con una pinzetta e disinfetta. Quelle profonde falle togliere al medico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seeigel
+
+4829 Cosa aiuta contro le occhiaie?
+~ come togliere le occhiaie
+= Dormire abbastanza, bere molta acqua e appoggiare un attimo un cucchiaino freddo. Alcuni le hanno per natura.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Augenringe
+
+4830 Cosa aiuta contro i piedi sudati?
+~ cosa fare contro la puzza di piedi
+= Lavali ogni giorno e asciugali bene, usa calze di cotone o lana e lascia arieggiare le scarpe un giorno.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schweißfüße
+
+4831 Cosa aiuta contro la paura di volare?
+= Espira piano, scegli un posto sopra le ali, ascolta musica e avvisa l'equipaggio. Volare è molto sicuro. Ci sono anche corsi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aviophobie
+
+4832 Cosa aiuta contro il caldo?
+= Bevi molta acqua, resta dentro a mezzogiorno, vesti leggero e arieggia di notte. Con vertigini, confusione o pelle bollente chiama il 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonnenstich
+
+4833 Qual è il valore normale della glicemia?
+~ glicemia normale
+= A digiuno sotto 100 mg/dl. Da 126 in su c'è il sospetto di diabete, vai dal medico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutzucker
+
+4834 Come curo una sbucciatura?
+~ ginocchio sbucciato cosa fare
+= Lava con acqua pulita, togli lo sporco, disinfetta e metti un cerotto. Se si arrossa, c'è pus o manca l'antitetanica, vai dal medico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schürfwunde
+
+4835 Cosa fare in caso di scossa elettrica?
+= Stacca prima la corrente e non toccare prima la persona. Poi chiama il 112. Anche se sta bene, un medico deve controllare il cuore.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stromunfall
+
+4836 Che cos'è il colesterolo?
+~ cos'è il colesterolo
+= Un grasso di cui il corpo ha bisogno e che produce quasi tutto da solo. Troppo LDL si deposita nelle arterie. Aiutano movimento e verdura.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cholesterin
+
+4837 Che cos'è un'allergia?
+~ cos'è un'allergia
+= Le difese del corpo combattono qualcosa di innocuo, come polline o noci. Provoca starnuti, prurito o sfoghi. Se respiri male chiama il 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Allergie
+
+4838 Perché vengono le rughe?
+= Con gli anni la pelle perde acqua ed elasticità. Sole e fumo accelerano tutto. La crema solare protegge meglio di tutto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Falte_(Haut)
+
+4839 Perché si addormentano le gambe?
+~ perché mi si addormenta la gamba
+= Stando seduti si schiaccia un nervo, che manda segnali sbagliati. Muovi la gamba e passa. Se succede spesso senza motivo, vai dal medico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Parästhesie
+
+4840 Come curo i gerani?
+= Molto sole, acqua regolare senza ristagni, concime ogni settimana e togli i fiori secchi. D'inverno in un posto luminoso e fresco.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pelargonien
+
+4841 Come curo la lavanda?
+= Molto sole, poca acqua, terra povera. Potala dopo la fioritura e in primavera, senza arrivare al legno vecchio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lavendel
+
+4842 Come curo una bouganville?
+= Pieno sole e caldo, in estate molta acqua e concime. Potala dopo la fioritura. Con il gelo portala dentro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Drillingsblumen
+
+4843 Quando si raccolgono le olive?
+= Nel Mediterraneo da ottobre a gennaio. Prima quelle verdi. Quelle nere sono mature e si raccolgono dopo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olivenernte
+
+4844 Quando è la vendemmia?
+~ quando si raccoglie l'uva
+= In Europa di solito da agosto a ottobre, secondo la varietà e il sole.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weinlese
+
+4845 Quanti anni vive un ulivo?
+~ quanto vive un olivo
+= Molte centinaia di anni, alcuni forse oltre 2.000. Uno famoso è a Vouves, a Creta, e dà ancora frutti.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olivenbaum
+
+4846 Come cancello i cookie?
+~ come elimino i cookie
+= Nel browser: Impostazioni, Privacy, Cancella dati di navigazione. Poi in alcuni siti dovrai accedere di nuovo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/HTTP-Cookie
+
+4847 Come velocizzo il wifi?
+~ il wifi è lento
+= Metti il router libero e al centro della casa, riavvialo e usa la rete a 5 GHz se sei vicino. In case grandi aiuta un sistema mesh.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/WLAN
+
+4848 Come faccio un hotspot con il telefono?
+~ come attivo l'hotspot
+= iPhone: Impostazioni, Hotspot personale. Android: Impostazioni, Rete, Hotspot. Attivalo e scrivi la password sull'altro dispositivo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hot_Spot_(WLAN)
+
+4849 Come avvio il computer in modalità provvisoria?
+~ modalità provvisoria windows
+= Windows: tieni premuto Maiusc e fai clic su Riavvia. Poi Risoluzione dei problemi, Opzioni avanzate, Impostazioni di avvio, Riavvia e tasto 4.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Abgesicherter_Modus
+
+4850 Come scrivo il simbolo dell'euro?
+~ simbolo euro tastiera
+= Windows: AltGr ed E. Mac: Opzione e I. Sul telefono tieni premuto il simbolo della valuta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eurozeichen
+
+4851 Come vado a capo in una cella di Excel?
+~ andare a capo excel
+= Premi Alt e Invio nella cella. Su Mac: Control, Opzione e Invio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeilenumbruch
+
+4852 Che cos'è un URL?
+~ cos'è un url
+= L'indirizzo di una pagina web, per esempio https://www.wikipedia.org. Lo vedi in alto nel browser.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uniform_Resource_Locator
+
+4853 Che cos'è l'HTML?
+~ cos'è html
+= Il linguaggio con cui si scrivono le pagine web. Dice al browser che cosa è titolo, testo o immagine.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hypertext_Markup_Language
+
+4854 Che cos'è il GPS?
+= Serve al telefono per sapere dove si trova. Misura quanto ci mettono i segnali di almeno quattro satelliti.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Global_Positioning_System
+
+4855 Che cos'è la RAM?
+~ cos'è la ram
+= La memoria di lavoro. Contiene ciò che serve ora al computer. Si svuota quando lo spegni.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Random-Access_Memory
+
+4856 Che cos'è un megapixel?
+~ cos'è un megapixel
+= Un milione di punti immagine. Per le foto con il telefono ne bastano circa 12. Contano di più luce e lente.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Megapixel
+
+4857 Che cos'è lo spam?
+~ cos'è lo spam
+= Pubblicità indesiderata o truffe via e-mail. Non rispondere, non aprire link, segnala come spam ed elimina.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spam
+
+4858 Che cosa significa USB?
+~ cos'è l'usb | cosa significa usb
+= Universal Serial Bus, un collegamento per dati e corrente. Il connettore più nuovo, USB-C, entra da entrambi i lati.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Universal_Serial_Bus
+
+4859 Che cosa significa LED?
+~ cosa significa led | cos'è un led
+= Light Emitting Diode, diodo che emette luce. Le lampadine LED consumano circa l'80-90 per cento in meno di quelle vecchie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leuchtdiode
+
+4860 Che cosa significa CC in una e-mail?
+~ cosa significa ccn | differenza tra cc e ccn
+= CC vuol dire copia: tutti vedono chi la riceve. Con CCN gli altri non vedono quei destinatari.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/CC_(E-Mail)
+
+4861 Quanti bit ci sono in un byte?
+~ cos'è un byte
+= Otto bit. Un byte basta per una lettera. 1.000 megabyte sono un gigabyte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Byte
+
+4862 Che cos'è un Grande Slam?
+~ cos'è il grande slam
+= I quattro maggiori tornei di tennis: Australian Open, Roland Garros, Wimbledon e US Open. Vincerli tutti in un anno è fare il Grande Slam.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grand_Slam_(Tennis)
+
+4863 Quante calorie si bruciano correndo?
+= Con 70 chili circa 600-700 calorie all'ora. Regola semplice: il tuo peso in chili per i chilometri.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jogging
+
+4864 Quante calorie si bruciano camminando?
+= Con 70 chili circa 200-300 calorie all'ora, secondo il passo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spaziergang
+
+4865 Come ottengo una pancia piatta?
+~ come perdo la pancia
+= Non si può dimagrire solo sulla pancia. Aiutano un po' meno calorie, verdura e proteine, poco zucchero e alcol, esercizi di forza e sonno.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Körperfettanteil
+
+4866 Come prendo peso in modo sano?
+~ come faccio a ingrassare
+= Mangia più spesso piccoli pasti con frutta secca, olio d'oliva, formaggio e cereali integrali, e fai esercizi di forza. Se sei dimagrito senza motivo, vai dal medico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Untergewicht
+
+4867 Quale paese ha vinto più Mondiali?
+~ chi ha vinto più mondiali
+= Il Brasile con cinque. Poi Germania e Italia con quattro e Argentina con tre. Dati 2026.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft
+
+4868 Chi ha più medaglie olimpiche?
+= Il nuotatore americano Michael Phelps: 28 medaglie, di cui 23 d'oro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Michael_Phelps
+
+4869 Quali sono i colori delle cinture di karate?
+= Di solito bianca, gialla, arancione, verde, blu, marrone e infine nera. Alcune scuole ne usano altre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karate
+
+4870 Come si gioca a Monopoly?
+~ regole del monopoly
+= Tutti partono con 1.500. Tira, avanza, compra strade e incassa affitti. Con un colore completo costruisci case. Vince l'ultimo che non fallisce.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monopoly
+
+4871 Come si gioca a domino?
+~ regole del domino
+= Ognuno prende sette tessere. A turno metti una tessera con lo stesso numero di un'estremità. Vince chi le finisce per primo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Domino
+
+4872 Come si gioca a pétanque?
+~ regole della petanque
+= Prima si lancia il boccino. Poi tutti cercano di avvicinare le bocce grandi. Vince chi arriva prima a 13 punti.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Boule-Spiel
+
+4873 Come si risolve il cubo di Rubik?
+= Strato per strato: prima la croce bianca, poi gli angoli bianchi, lo strato centrale e infine la faccia gialla. Bastano sempre al massimo 20 mosse.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zauberwürfel
+
+4874 Che cosa deve esserci in una fattura?
+~ come si scrive una fattura
+= Nome e indirizzo di entrambi, data, numero, che cosa si paga, importo, IVA e scadenza. Le aziende mettono anche la partita IVA.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rechnung
+
+4875 Come scrivo un sollecito di pagamento?
+= Breve e gentile: numero della fattura, data, importo, nuova scadenza di circa 7-14 giorni e il tuo conto. Meglio con una copia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mahnung
+
+4876 Che cosa sono gli interessi?
+~ cosa sono gli interessi
+= Il prezzo del denaro prestato. Con 1.000 euro al 5 per cento paghi 50 euro in più all'anno. Se risparmi, li ricevi tu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zins
+
+4877 Che cos'è un'obbligazione?
+~ cos'è un'obbligazione
+= Presti denaro a uno Stato o a un'azienda e ricevi interessi fissi. Alla fine riavrai i soldi, salvo fallimento.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anleihe
+
+4878 Che cos'è un'ipoteca?
+~ cos'è un'ipoteca
+= Una garanzia su una casa per un prestito. Se non paghi, la banca può farla vendere.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hypothek
+
+4879 Che cos'è la caparra dell'affitto?
+~ cos'è il deposito cauzionale
+= Soldi come garanzia per il proprietario, al massimo tre mensilità in Italia. Li riavrai quando vai via, se non ci sono debiti o danni.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietkaution
+
+4880 Che cos'è una fideiussione?
+~ cos'è un garante
+= Prometti di pagare il debito di un altro se non paga. Può costare caro. Firma solo per quanto potresti pagare tu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bürgschaft
+
+4881 Che cos'è un addebito diretto?
+~ cos'è la domiciliazione bancaria
+= L'azienda prende i soldi dal tuo conto perché l'hai permesso. Con SEPA puoi chiederli indietro entro otto settimane senza motivo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/SEPA-Lastschrift
+
+4882 Che cos'è il BIC?
+~ cos'è il codice swift | cos'è il bic
+= Il codice internazionale della tua banca, 8 o 11 caratteri, detto anche SWIFT. Lo trovi sull'estratto conto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/ISO_9362
+
+4883 Che cos'è la dichiarazione dei redditi?
+~ cos'è la dichiarazione dei redditi
+= Comunichi al fisco quanto hai guadagnato e speso. A volte ricevi un rimborso. Posso ricordarti la scadenza.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steuererklärung
+
+4884 Che cos'è il congedo parentale?
+~ cos'è il congedo parentale
+= Un periodo senza lavoro per occuparsi del proprio figlio. Il posto resta protetto. Nell'UE ogni genitore ha diritto ad almeno quattro mesi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elternzeit
+
+4885 Che cos'è lo smart working?
+~ cos'è il telelavoro | cos'è lo smart working
+= Lavorare da casa invece che in ufficio. Aiutano un posto fisso, orari fissi e una vera pausa pranzo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Telearbeit
+
+4886 Che cosa fa un architetto?
+~ cosa fa un architetto
+= Progetta case e altri edifici, disegna i piani e spesso segue il cantiere.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Architekt
+
+4887 Che cosa fa il medico di base?
+~ cosa fa il medico di famiglia
+= È il primo medico a cui rivolgersi. Fa controlli e, se serve, ti manda dallo specialista.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hausarzt
+
+4888 Che cosa fa un elettricista?
+~ cosa fa un elettricista
+= Posa i cavi, collega lampade, prese e forni e trova i guasti elettrici.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elektriker
+
+4889 Che cosa fa un custode?
+~ cosa fa un portinaio
+= Si occupa di un edificio: piccole riparazioni, pulizia, riscaldamento e giardino.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hausmeister
+
+4890 Che cosa fa un cuoco?
+~ cosa fa un cuoco
+= Pensa il menù, compra gli ingredienti, prepara i piatti e cura l'igiene. Nelle grandi cucine uno chef guida la squadra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Koch
+
+4891 Che cosa fa un cardiologo?
+~ cosa fa un cardiologo
+= È il medico del cuore. Fa elettrocardiogrammi ed ecografie e cura per esempio la tachicardia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kardiologie
+
+4892 Che cosa fa un dermatologo?
+~ cosa fa un dermatologo
+= È il medico di pelle, capelli e unghie. Cura sfoghi e acne e controlla i nei.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dermatologie
+
+4893 Che cosa fa un apicoltore?
+~ cosa fa un apicoltore
+= Alleva api, controlla gli alveari, le protegge dalle malattie e raccoglie il miele.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Imker
+
+4894 Che cosa scrivo nel libro degli amici?
+~ cosa scrivo nel diario di un amico
+= Qualcosa di vero e breve: «Con te rido più che con tutti» o un ricordo insieme. Aggiungi un piccolo disegno.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Freundschaftsbuch
+
+4895 Come si litiga in modo corretto?
+~ come litigare bene
+= Resta calmo o calma, parla di come ti senti senza accusare, lascia finire l'altro e resta sul tema. Se i toni salgono, fate una pausa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Streit
+
+4896 Come abituo mio figlio a dormire nel suo letto?
+= La stessa routine ogni sera, un peluche, una lucina e all'inizio tu seduto accanto. Ogni sera allontanati un po'. Spesso ci vogliono settimane.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kinderbett
+
+4897 Come convinco mio figlio a lavarsi i denti?
+= Lavateli insieme, metti una canzone di due minuti e fagli scegliere lo spazzolino. Fino a circa otto anni un adulto ripassa dopo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zahnpflege
+
+4898 Quanta paghetta dare a un bambino?
+= Come guida: a 6 anni 1-2 euro alla settimana, a 10 circa 15-20 al mese, a 14 circa 30-40.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Taschengeld
+
+4899 Quando comincia la pubertà?
+= Nelle ragazze di solito tra 8 e 13 anni, nei ragazzi tra 9 e 14. Dura diversi anni.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pubertät
+
+4900 Come faccio lo slime?
+~ come si fa lo slime
+= Mescola 100 ml di colla con mezzo cucchiaino di bicarbonato, poi aggiungi a gocce liquido per lenti con borato, impastando. Non in bocca, e poi lava le mani.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schleim
+
+4901 Come costruisco un aquilone?
+~ come si fa un aquilone
+= Lega due bastoncini leggeri a croce, tendi un filo attorno alle punte, incolla la carta e aggiungi una coda con fiocchi e un filo lungo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lenkdrachen
+
+4902 A cosa si gioca con i bambini in casa?
+~ giochi per bambini in casa
+= Nascondino, una tana di coperte, caccia al tesoro, tenere in aria un palloncino o i mimi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kinderspiel
+
+4903 Cosa bisogna fare dopo un decesso?
+= Prima chiama un medico, poi le pompe funebri e i familiari. Dopo servono certificato di morte, assicurazioni, banca e contratti. Fatti aiutare da qualcuno.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Todesfall
+
+4904 Quante ali ha un'ape?
+= Quattro: due grandi e due piccole. In volo sono agganciate tra loro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienen
+
+4905 Come dorme un delfino?
+~ come dormono i delfini
+= Dorme solo metà del cervello alla volta. L'altra resta sveglia per risalire a respirare.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Delfine
+
+4906 Come dormono le giraffe?
+= Quasi sempre in piedi e poco, in natura spesso meno di due ore al giorno. A volte si sdraiano con la testa all'indietro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Giraffen
+
+4907 Come sentono i serpenti?
+= Non hanno orecchie esterne. Sentono le vibrazioni del terreno e dell'aria con la mandibola e il cranio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlangen
+
+4908 Perché brillano gli occhi dei gatti?
+= Dietro la retina c'è uno strato come uno specchio. Riflette la luce, per questo i gatti vedono bene al buio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tapetum_lucidum
+
+4909 Perché gli uccelli non prendono la scossa sui cavi?
+= Toccano un solo cavo. La corrente passa solo se può proseguire, per esempio verso terra o un altro cavo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Freileitung
+
+4910 Perché il cane ha il naso bagnato?
+= Lo lecca spesso e il naso produce un muco sottile. Umido sente meglio gli odori. Il naso secco da solo non vuol dire malattia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hundenase
+
+4911 Qual è l'animale più rumoroso?
+= Il capodoglio: i suoi clic arrivano a circa 230 decibel sott'acqua. Sulla terra forse la scimmia urlatrice, che si sente a chilometri.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blauwal
+
+4912 Qual è l'animale più intelligente?
+= Spesso si dice lo scimpanzé: costruisce attrezzi e impara segni. Molto intelligenti sono anche delfini, elefanti, corvi e polpi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schimpansen
+
+4913 Quale animale dorme di più?
+= Il koala, fino a circa 20 ore al giorno. Anche pipistrelli e bradipi riposano molto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Koala
+
+4914 Qual è il ragno più grande?
+= La tarantola Golia del Sudamerica. Con le zampe misura fino a circa 28 centimetri e pesa fino a 170 grammi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Goliath-Vogelspinne
+
+4915 Quali animali sono notturni?
+~ animali notturni
+= Per esempio gufi, pipistrelli, ricci, tassi, criceti e molti topi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nachtaktivität
+
+4916 Quali animali depongono le uova?
+= Uccelli, quasi tutti i pesci, rane, insetti, tartarughe, coccodrilli e molti serpenti. Tra i mammiferi solo ornitorinco ed echidna.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eierlegen
+
+4917 Quali animali sono a rischio di estinzione?
+~ animali in via di estinzione
+= Per esempio i rinoceronti di Giava e Sumatra, gli oranghi, i gorilla di montagna, la vaquita e molte tartarughe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rote_Liste_gefährdeter_Arten
+
+4918 Quali animali sono mammiferi?
+~ cos'è un mammifero
+= Quelli che allattano i piccoli: cane, gatto, mucca, topo, elefante, ma anche balena, delfino e pipistrello. E l'uomo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säugetiere
+
+4919 Quali animali sono rettili?
+~ cos'è un rettile
+= Serpenti, lucertole, tartarughe e coccodrilli. Hanno squame e si scaldano al sole.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reptilien
+
+4920 Quali animali sono anfibi?
+~ cos'è un anfibio
+= Rane, rospi, tritoni e salamandre. Da larve vivono in acqua, poi anche a terra.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Amphibien
+
+4921 Quali animali vivono nel deserto?
+~ animali del deserto
+= Cammelli, volpi fennec, scorpioni, serpenti, varani, gerboa e molti scarabei. Quasi tutti escono di notte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wüste
+
+4922 Quali animali vivono al Polo Nord?
+~ animali dell'artico
+= Nell'Artico vivono orsi polari, foche, trichechi, volpi artiche, renne e narvali. Lì non ci sono pinguini.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arktis
+
+4923 Quali animali vivono al Polo Sud?
+~ animali dell'antartide
+= In Antartide vivono pinguini, foche, balene e uccelli marini, quasi tutti sulla costa. Non ci sono orsi polari.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Antarktis
+
+4924 Quali animali vivono nella foresta tropicale?
+~ animali della foresta pluviale
+= Scimmie, giaguari, bradipi, pappagalli, tucani, rane velenose, serpenti e tantissimi insetti.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tropischer_Regenwald

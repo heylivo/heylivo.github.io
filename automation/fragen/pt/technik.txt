@@ -827,7 +827,7 @@
 # Tipp
 
 2973 Qual é a diferença entre RAM e disco?
-~ RAM ou disco | o que é a RAM | o que é um SSD
+~ RAM ou disco | o que é um SSD
 = A RAM serve para tudo o que está a correr e fica vazia ao desligar. O disco ou SSD guarda para sempre. Para uso normal chegam em geral 16 GB de RAM.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher

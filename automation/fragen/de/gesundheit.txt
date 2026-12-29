@@ -197,13 +197,13 @@
 # gesund.bund.de | https://gesund.bund.de/norovirus
 
 713 Was hilft bei Rückenschmerzen?
-~ rückenschmerzen | mein rücken tut weh | kreuzschmerzen | ich habe rückenschmerzen | was tun bei rückenschmerzen | hexenschuss | rücken verspannt | rückenweh
+~ rückenschmerzen | mein rücken tut weh | kreuzschmerzen | ich habe rückenschmerzen | was tun bei rückenschmerzen | hexenschuss | rücken verspannt | rückenweh | was hilft gegen rückenschmerzen | mittel gegen rückenschmerzen
 = Bleib in Bewegung, das hilft am besten. Meist gehen sie nach Tagen oder Wochen von selbst weg. Bei Taubheit, Lähmung oder Problemen mit der Blase geh sofort zum Arzt.
 > Rückenübungen | d1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html
 
 714 Was hilft bei Nackenschmerzen?
-~ nackenschmerzen | steifer nacken | nacken verspannt | verspannter nacken | nacken tut weh | verspannungen im nacken | schulter verspannt
+~ nackenschmerzen | steifer nacken | nacken verspannt | verspannter nacken | nacken tut weh | verspannungen im nacken | schulter verspannt | was hilft gegen nackenschmerzen
 = Beweg dich weiter wie gewohnt, auch wenn es zieht. Meist klingen sie in ein bis zwei Wochen ab. Mit hohem Fieber und starken Kopfschmerzen musst du sofort zum Arzt.
 > Nackenübungen | d1
 # gesund.bund.de | https://gesund.bund.de/nackenschmerzen
@@ -551,7 +551,7 @@
 # gesund.bund.de | https://gesund.bund.de/hoersturz
 
 1588 Was hilft gegen Hühneraugen?
-~ hühnerauge | hühnerauge entfernen | hühneraugen am zeh | hühneraugenpflaster | hornhaut am fuß entfernen
+~ hühnerauge | hühnerauge entfernen | hühneraugen am zeh | hühneraugenpflaster | hornhaut am fuß entfernen | was hilft gegen hornhaut | hornhaut entfernen
 = Entlaste die Stelle, dann bildet es sich langsam zurück. Trag weite Schuhe, weich die Hornhaut im warmen Fußbad auf und trag sie sanft ab. Mit Diabetes lass das immer eine Podologie machen.
 > -
 # gesund.bund.de | https://gesund.bund.de/huehnerauge
@@ -929,7 +929,7 @@
 # gesund.bund.de | https://gesund.bund.de/organspende | DE
 
 1922 Wie nehme ich gesund ab?
-~ abnehmen | schnell abnehmen | gesund abnehmen | wie nehme ich ab | diät | wie verliere ich bauchfett | gewicht verlieren
+~ abnehmen | schnell abnehmen | gesund abnehmen | wie nehme ich ab | diät | gewicht verlieren
 = Langsam, etwa ein halbes Kilo pro Woche. Setz auf viel Gemüse und Eiweiß, trink Wasser statt Süßem und beweg dich jeden Tag. Meide Crash-Diäten. Bei starkem Übergewicht hilft dir der Arzt.
 > Wiegen | d7
 # gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
@@ -1331,7 +1331,7 @@
 # gesund.bund.de | https://gesund.bund.de/haushaltshilfe | DE
 
 2172 Was tun bei einer Verbrennung oder Verbrühung?
-~ hand verbrannt | heißes wasser über die hand | am ofen verbrannt | brandblase | finger an der herdplatte | Ich habe mich an der Pfanne verbrannt | ich habe mir den finger verbrannt | finger verbrannt
+~ hand verbrannt | heißes wasser über die hand | am ofen verbrannt | brandblase | finger an der herdplatte | Ich habe mich an der Pfanne verbrannt | ich habe mir den finger verbrannt | finger verbrannt | wie versorge ich eine verbrennung | verbrennung was tun
 = Sofort mindestens 20 Minuten mit kühlem Wasser kühlen, nie mit Eis. Keine Butter und kein Mehl drauf, Blasen nicht öffnen. Bei großen Flächen, im Gesicht oder bei kleinen Kindern 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/

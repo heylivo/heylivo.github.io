@@ -827,7 +827,7 @@
 # Tipp
 
 2973 Wat is het verschil tussen RAM en harde schijf?
-~ RAM of harde schijf | wat is RAM | wat is een SSD
+~ RAM of harde schijf | wat is een SSD
 = RAM is het werkgeheugen voor alles wat nu draait en is leeg na uitzetten. Harde schijf of SSD bewaart blijvend. Voor gewoon werk is 16 GB RAM meestal genoeg.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher

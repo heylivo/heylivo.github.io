@@ -239,7 +239,7 @@
 # Tipp
 
 615 Wie lösche ich den Cache?
-~ cache leeren | browser cache leeren | cookies löschen | browserverlauf löschen | verlauf löschen | zwischenspeicher leeren | cache handy leeren
+~ cache leeren | browser cache leeren | browserverlauf löschen | verlauf löschen | zwischenspeicher leeren | cache handy leeren
 = Öffne im Browser die Einstellungen, dann Datenschutz und „Browserdaten löschen“. Danach musst du dich auf manchen Seiten neu anmelden.
 > Browserdaten löschen | m3
 # Tipp

@@ -827,7 +827,7 @@
 # Tipp
 
 2973 What is the difference between RAM and a hard drive?
-~ RAM or hard drive | what is RAM | what is an SSD
+~ RAM or hard drive | what is an SSD
 = RAM is the working memory for everything that is running, it's empty after switching off. A hard drive or SSD stores permanently. For normal work 16 GB of RAM is usually enough.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher

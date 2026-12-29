@@ -827,7 +827,7 @@
 # gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
 
 1922 Jak zdrowo schudnąć?
-~ chcę schudnąć | zrzucić kilogramy | dieta | odchudzanie | jak schudnąć | chcę zrzucić parę kilo | jak zgubić brzuch
+~ chcę schudnąć | zrzucić kilogramy | dieta | odchudzanie | jak schudnąć | chcę zrzucić parę kilo
 = Powoli, około pół kilo tygodniowo. Jedz dużo warzyw i białka, pij wodę zamiast słodkich napojów i ruszaj się codziennie. Unikaj drastycznych diet. Przy dużej nadwadze pomoże lekarz.
 > Zważyć się | d7
 # gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
@@ -2153,7 +2153,7 @@
 # gesund.bund.de | https://gesund.bund.de/tinnitus
 
 3592 Co znaczy wysoki cholesterol?
-~ co to jest cholesterol | złe tłuszcze we krwi | czy cholesterol jest groźny
+~ złe tłuszcze we krwi | czy cholesterol jest groźny
 = We krwi jest za dużo tłuszczu. Nic nie czujesz, ale rośnie ryzyko zawału i udaru. Pomagają mniej tłuszczu zwierzęcego, ruch i niepalenie, czasem potrzebne są tabletki.
 > Zrobić badanie krwi | m12
 # gesund.bund.de | https://gesund.bund.de/hypercholesterinaemie

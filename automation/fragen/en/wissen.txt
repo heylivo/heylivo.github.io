@@ -233,7 +233,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Fu%C3%9Fball
 
 1341 Who is the football world champion?
-~ who won the world cup | world cup winner 2026 | soccer world champion | who has won the most world cups | which country won the world cup | which country won the last world cup
+~ who won the world cup | world cup winner 2026 | soccer world champion | which country won the world cup | which country won the last world cup
 = Spain, 1-0 against Argentina in the 2026 final. Brazil has the most titles with five.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft
@@ -6095,7 +6095,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Weißwein
 
 4314 What can I play with children?
-~ games for children | indoor games for kids
+~ games for children
 = Hide and seek, memory, Uno, "I spy with my little eye", or build a den out of blankets. On rainy days, modelling clay and painting work well too.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Spiel
@@ -8815,3 +8815,814 @@
 = Carbon dioxide is dissolved in it under pressure. When you open the bottle, the pressure drops and the gas rises in bubbles.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mineralwasser
+
+4783 Who was Vasco da Gama?
+= A Portuguese explorer. In 1498 he found the sea route around Africa to India.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vasco_da_Gama
+
+4784 Who was Spartacus?
+= A gladiator who led a great slave revolt against Rome from 73 BC. He died in battle in 71 BC.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spartacus
+
+4785 Who was King Arthur?
+~ was king arthur real
+= A king from old British legends, with the sword Excalibur and the Round Table. There is no proof that he really lived.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Artus
+
+4786 Who was Amelia Earhart?
+= An American pilot. In 1932 she was the first woman to fly alone across the Atlantic. In 1937 she vanished over the Pacific.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Amelia_Earhart
+
+4787 Who was Rosa Parks?
+= An American civil rights activist. In 1955 she refused to give up her bus seat to a white man. This led to large protests.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rosa_Parks
+
+4788 Who was Simón Bolívar?
+~ who was bolivar
+= From 1810 he helped free several South American countries from Spain. Bolivia is named after him.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Simón_Bolívar
+
+4789 Who was Confucius?
+= A Chinese philosopher who lived from about 551 to 479 BC. He valued respect, family and learning.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Konfuzius
+
+4790 Who was Muhammad?
+~ who was mohammed
+= The prophet and founder of Islam. He was born in Mecca around 570 and died in Medina in 632.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mohammed
+
+4791 Who was Jesus?
+~ who was jesus christ
+= A Jewish preacher from Nazareth who lived about 2,000 years ago. For Christians he is the Son of God.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jesus_von_Nazaret
+
+4792 Who was Moses?
+= A prophet in the Bible. He led the people of Israel out of Egypt and received the Ten Commandments.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mose
+
+4793 Who was Noah?
+~ what is noah's ark
+= In the Bible he built a great ship, the ark. With it he saved his family and pairs of all animals from the flood.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Noach
+
+4794 Who was Queen Victoria?
+= Queen of the United Kingdom from 1837 to 1901, almost 64 years. The Victorian era is named after her.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Victoria_(Vereinigtes_Königreich)
+
+4795 Who was Atatürk?
+~ who was mustafa kemal ataturk
+= The founder of the Republic of Turkey and its first president from 1923. He was born in Thessaloniki in 1881 and died in 1938.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mustafa_Kemal_Atatürk
+
+4796 Who was Ioannis Kapodistrias?
+~ who was kapodistrias
+= The first head of the modern Greek state, from 1828. He was born on Corfu in 1776 and murdered in Nafplio in 1831.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ioannis_Kapodistrias
+
+4797 Who was Theodoros Kolokotronis?
+~ who was kolokotronis
+= The leading general in the Greek War of Independence from 1821. He won the battle of Dervenakia in 1822.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Theodoros_Kolokotronis
+
+4798 Who was Bouboulina?
+~ who was laskarina bouboulina
+= A heroine of the Greek War of Independence from the island of Spetses. In 1821 she led her own ships into battle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laskarina_Bouboulina
+
+4799 Who was Eleftherios Venizelos?
+~ who was venizelos
+= A Greek politician from Crete, prime minister several times from 1910. Athens airport is named after him.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eleftherios_Venizelos
+
+4800 Who was Melina Mercouri?
+= A Greek actress, famous for "Never on Sunday". Later she was minister of culture and fought for the return of the Parthenon sculptures.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Melina_Mercouri
+
+4801 Who was George Washington?
+= The first president of the United States, from 1789 to 1797. Before that he led the army in the War of Independence.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/George_Washington
+
+4802 What is a chemical element?
+~ what is an element
+= A substance made of only one kind of atom, such as gold or oxygen. There are 118 known elements.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chemisches_Element
+
+4803 What is the most common element in the universe?
+= Hydrogen. It makes up about three quarters of ordinary matter, followed by helium.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
+
+4804 What is a noble gas?
+~ what are noble gases
+= A gas that hardly reacts with other substances. Helium, neon, argon, krypton, xenon and radon are noble gases.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Edelgase
+
+4805 What is carbon dioxide?
+= A gas without colour or smell, CO2 for short. We breathe it out and burning creates it. Too much of it warms the Earth.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kohlenstoffdioxid
+
+4806 Who invented the umbrella?
+= Sunshades existed thousands of years ago in Egypt and China. In China they were later made waterproof with wax and lacquer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Regenschirm
+
+4807 Who invented the wheel?
+~ when was the wheel invented
+= Nobody knows the inventor. The oldest finds are over 5,000 years old, from Mesopotamia and Eastern Europe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rad
+
+4808 At what temperature does gold melt?
+~ melting point of gold
+= At 1,064 degrees Celsius. Silver melts at 962 degrees.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schmelzpunkt
+
+4809 At what temperature does iron melt?
+~ melting point of iron
+= At 1,538 degrees Celsius. Steel melts a little earlier, depending on the type.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eisen
+
+4810 How do I make whipped cream?
+~ how do i whip cream
+= Chill the cream, bowl and whisk well. Start slowly, then whip faster. Stop as soon as it is stiff, or it turns into butter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlagsahne
+
+4811 How do I make pastitsio?
+~ what is pastitsio
+= Boil tube pasta, add minced meat sauce with tomato and a little cinnamon, then thick béchamel and cheese. Bake at 180 degrees for about 45 minutes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pastitsio
+
+4812 How do I cook mussels?
+= Wash them well and throw away any that stay open. Cook covered with onions and white wine for 5 to 8 minutes. Do not eat any that stay closed.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Miesmuscheln
+
+4813 How do I recognise fresh fish?
+~ how can i tell if fish is fresh
+= Clear eyes, red gills and firm flesh. It smells of the sea, not strongly of fish.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Speisefisch
+
+4814 Can you reheat spinach?
+= Yes, once and until it is hot all through. Put leftovers in the fridge quickly. For babies, always cook it fresh.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spinat
+
+4815 Can you eat potatoes that have sprouted?
+~ can you eat sprouted potatoes
+= With short sprouts, yes: cut out the sprouts and green parts generously. If the sprouts are long or the potato is soft and green, throw it away.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Keimen
+
+4816 What is saffron?
+= The most expensive spice in the world: the red threads from a crocus flower. One gram takes about 150 flowers, all picked by hand.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Safran
+
+4817 What are capers?
+= The closed flower buds of the caper bush, kept in salt or vinegar. They taste tangy and slightly sharp.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kapern
+
+4818 What is puff pastry?
+~ why is puff pastry flaky
+= Dough folded and rolled out many times with butter. In the oven, steam pushes the thin layers apart.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blätterteig
+
+4819 What does blanching mean?
+~ how do i blanch vegetables
+= Put vegetables in boiling salted water for 1 to 3 minutes, then straight into iced water. They stay crisp and keep their colour.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blanchieren
+
+4820 How do I remove water rings from wood?
+~ water stains on wood
+= Rub gently with a little cooking oil and salt along the grain, then wipe dry. Test a hidden spot first.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Holzpflege
+
+4821 How do I clean copper?
+= Rub it with lemon juice and salt, wait briefly, rinse well and polish dry.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kupfer
+
+4822 How do I clean suede?
+~ how do i clean suede shoes
+= Let it dry and brush gently with a suede brush. A rubber eraser often removes small marks. Do not rub with water.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wildleder
+
+4823 How do I get rid of pigeons?
+~ how do i keep pigeons off my balcony
+= Do not feed them, keep nesting spots clean and put up a net on the balcony. Shiny ribbons only help for a while. Leave nests with eggs alone.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vogelabwehr
+
+4824 How do I change a tap washer?
+= Turn off the water and open the tap until it is empty. Unscrew the handle and top part, swap the old washer for one of the same size and screw it back.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wasserhahn
+
+4825 What do I do with old medicines?
+~ how do i dispose of old medicine
+= Never down the toilet or sink. Many pharmacies take them back. Ask your pharmacy what applies where you live.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altmedikament
+
+4826 What helps against bloating?
+~ what helps with gas
+= Warmth on the belly, a walk, and fennel, aniseed or caraway tea. Eat slowly. See a doctor if it is strong or lasts long.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blähung
+
+4827 What helps against jellyfish stings?
+~ what do i do for a jellyfish sting
+= Rinse with sea water, not fresh water, and do not rub. Scrape off what is left with a card. If breathing is hard, call 112 at once.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Quallen
+
+4828 What do I do if I step on a sea urchin?
+~ how do i remove sea urchin spines
+= Soak the foot in warm water, pull the spines straight out with tweezers and disinfect. Leave deep spines to a doctor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Seeigel
+
+4829 What helps against dark circles under the eyes?
+~ how do i get rid of dark circles
+= Enough sleep, plenty of water and a cold spoon on the skin for a moment. Some people simply have them by nature.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Augenringe
+
+4830 What helps against sweaty feet?
+~ what helps with smelly feet
+= Wash your feet daily and dry them well, wear cotton or wool socks, and let shoes air for a day.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schweißfüße
+
+4831 What helps against fear of flying?
+= Breathe out slowly, choose a seat over the wings, listen to music and tell the crew. Flying is very safe. There are also courses for it.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aviophobie
+
+4832 What helps in hot weather?
+~ what helps against the heat
+= Drink plenty of water, stay inside at midday, wear light clothes and air at night. With dizziness, confusion or hot skin, get help: call 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Sonnenstich
+
+4833 What is a normal blood sugar level?
+~ normal blood sugar
+= Fasting, below 100 milligrams per decilitre (5.6 mmol/l). From 126 (7.0 mmol/l) diabetes is suspected, so see a doctor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutzucker
+
+4834 How do I treat a graze?
+~ how do i treat a scraped knee
+= Rinse with clean water, remove dirt, disinfect and cover it with a plaster. See a doctor if it turns red, has pus, or your tetanus jab is out of date.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schürfwunde
+
+4835 What do I do after an electric shock?
+~ what to do if someone gets an electric shock
+= Turn off the power first and do not touch the person before that. Then call 112. Even if they feel fine, have the heart checked by a doctor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stromunfall
+
+4836 What is cholesterol?
+~ is cholesterol bad
+= A fat the body needs and mostly makes itself. Too much LDL cholesterol builds up in the blood vessels. Exercise and vegetables help.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Cholesterin
+
+4837 What is an allergy?
+= The immune system fights something harmless, such as pollen or nuts. This causes sneezing, itching or a rash. If breathing is hard, call 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Allergie
+
+4838 Why do we get wrinkles?
+= Over the years skin loses water and elasticity. Sun and smoking speed it up. Sun cream is the best protection.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Falte_(Haut)
+
+4839 Why do my legs fall asleep?
+~ why does my foot go numb | why does my leg fall asleep
+= Sitting presses on a nerve, which then sends odd signals. Move your leg and the tingling goes away. If it often happens for no reason, see a doctor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Parästhesie
+
+4840 How do I care for geraniums?
+~ how often do i water geraniums
+= Lots of sun, regular water without soaking the roots, feed weekly and pick off dead flowers. In winter keep them bright and cool, at 5 to 10 degrees.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pelargonien
+
+4841 How do I care for lavender?
+~ when do i prune lavender
+= Lots of sun, little water and poor soil. Cut it back after flowering and in spring, but not into the old wood.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lavendel
+
+4842 How do I care for a bougainvillea?
+= Full sun and warmth, plenty of water and feed in summer. Prune after flowering. Bring it inside when there is frost.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Drillingsblumen
+
+4843 When are olives harvested?
+~ when is the olive harvest
+= Around the Mediterranean from October to January. Green olives come first, black ones are ripe and picked later.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olivenernte
+
+4844 When are grapes harvested?
+~ when is the grape harvest
+= In Europe mostly from August to October, depending on the variety and the sun.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Weinlese
+
+4845 How old do olive trees get?
+~ how long do olive trees live
+= Many hundreds of years, some probably over 2,000. A famous one stands in Vouves on Crete and still bears fruit.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Olivenbaum
+
+4846 How do I delete cookies?
+~ how do i clear cookies
+= In your browser under Settings, Privacy, Clear browsing data. You will need to sign in again on some sites.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/HTTP-Cookie
+
+4847 How do I make my wifi faster?
+~ my wifi is slow
+= Put the router in the open and in the middle of your home, restart it, and use the 5 GHz network when you are close. A mesh system helps in big homes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/WLAN
+
+4848 How do I make a hotspot with my phone?
+~ how do i turn on a hotspot
+= iPhone: Settings, Personal Hotspot. Android: Settings, Network, Hotspot. Turn it on and enter the password shown on the other device.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hot_Spot_(WLAN)
+
+4849 How do I start my computer in safe mode?
+~ windows safe mode
+= Windows: hold Shift and click Restart. Then Troubleshoot, Advanced options, Startup Settings, Restart, and press 4.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Abgesicherter_Modus
+
+4850 How do I type the euro sign?
+~ euro sign keyboard
+= Windows: AltGr and 4 on a UK keyboard. Mac: Option and 2. On a phone, press and hold the currency sign.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eurozeichen
+
+4851 How do I make a line break in Excel?
+~ new line in excel cell
+= Press Alt and Enter inside the cell. On a Mac: Control, Option and Return.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeilenumbruch
+
+4852 What is a URL?
+~ what is a web address
+= The address of a web page, for example https://www.wikipedia.org. You see it at the top of the browser.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Uniform_Resource_Locator
+
+4853 What is HTML?
+~ what does html stand for
+= The language web pages are written in. It tells the browser what is a heading, text or picture.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hypertext_Markup_Language
+
+4854 What is GPS?
+= It lets your phone find its position. It measures how long signals from at least four satellites take to arrive.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Global_Positioning_System
+
+4855 What is RAM?
+~ what is computer memory
+= Working memory. It holds what the computer needs right now. It is emptied when you switch off.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Random-Access_Memory
+
+4856 What is a megapixel?
+~ how many megapixels do i need
+= One million image dots. For phone photos about 12 megapixels are plenty. Light and lens matter more.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Megapixel
+
+4857 What is spam?
+= Unwanted advertising or scam messages by email. Do not reply or open links, mark it as spam and delete it.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spam
+
+4858 What does USB stand for?
+~ what is usb
+= Universal Serial Bus, a connection for data and power. The newer USB-C plug fits either way up.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Universal_Serial_Bus
+
+4859 What does LED stand for?
+~ what is an led
+= Light-emitting diode. LED bulbs use about 80 to 90 percent less electricity than old light bulbs.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leuchtdiode
+
+4860 What does CC mean in an email?
+~ what does bcc mean | difference between cc and bcc
+= CC means copy: everyone can see who receives it. With BCC the others cannot see those people.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/CC_(E-Mail)
+
+4861 How many bits are in a byte?
+~ what is a byte
+= Eight bits. One byte is enough for one letter. 1,000 megabytes make a gigabyte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Byte
+
+4862 What is a Grand Slam in tennis?
+~ what is a grand slam
+= The four biggest tennis tournaments: Australian Open, French Open, Wimbledon and US Open. Winning all four in one year is called the Grand Slam.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grand_Slam_(Tennis)
+
+4863 How many calories does running burn?
+~ how many calories do you burn jogging
+= At 70 kilos about 600 to 700 calories an hour. As a rough rule: your weight in kilos times the kilometres you run.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jogging
+
+4864 How many calories does walking burn?
+= At 70 kilos about 200 to 300 calories an hour, depending on your pace.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spaziergang
+
+4865 How do I get a flat stomach?
+~ how do i lose belly fat
+= You cannot lose fat only on your belly. Slightly fewer calories, plenty of vegetables and protein, little sugar and alcohol, strength training and good sleep help.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Körperfettanteil
+
+4866 How do I gain weight in a healthy way?
+~ how do i gain weight
+= Eat small meals more often with nuts, olive oil, cheese and wholegrains, and do strength training. If you lost weight for no reason, see a doctor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Untergewicht
+
+4867 Which country has won the most World Cups?
+~ who has won the most world cups
+= Brazil with five. Germany and Italy have four each and Argentina three. As of 2026.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft
+
+4868 Who has the most Olympic medals?
+~ who has the most gold medals
+= The American swimmer Michael Phelps: 28 medals, 23 of them gold.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Michael_Phelps
+
+4869 What are the karate belt colours?
+~ order of karate belts
+= Usually white, yellow, orange, green, blue, brown and finally black. Some schools use other colours in between.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karate
+
+4870 How do you play Monopoly?
+~ monopoly rules
+= Everyone starts with 1,500. Roll, move, buy streets and collect rent. With a full colour group you can build houses. The last player who is not bankrupt wins.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Monopoly
+
+4871 How do you play dominoes?
+~ domino rules
+= Each player takes seven tiles. In turn, add a tile whose number matches an open end. Whoever gets rid of all tiles first wins.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Domino
+
+4872 How do you play boules?
+~ how do you play petanque
+= First a small ball is thrown. Then everyone tries to get their large balls as close to it as possible. First to 13 points wins.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Boule-Spiel
+
+4873 How do you solve a Rubik's Cube?
+~ how to solve a rubiks cube
+= Layer by layer: first a white cross, then the white corners, the middle layer and finally the yellow side. Any cube can be solved in 20 moves or fewer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zauberwürfel
+
+4874 What must be on an invoice?
+~ how do i write an invoice
+= Names and addresses of both sides, date, invoice number, what was supplied, amount, tax and when to pay. Businesses also need their tax number on it.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rechnung
+
+4875 How do I write a payment reminder?
+~ how do i write a reminder for an unpaid invoice
+= Short and polite: invoice number, date, amount due, a new deadline of about 7 to 14 days and your bank details. Best with a copy of the invoice.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mahnung
+
+4876 What is interest on money?
+~ what is interest | what are interest rates
+= The price of borrowed money. Borrow 1,000 at 5 percent and you pay 50 extra per year. When you save, you receive interest.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zins
+
+4877 What is a bond?
+~ difference between a stock and a bond
+= You lend money to a state or company and receive fixed interest. At the end you get the money back, unless the borrower goes bankrupt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Anleihe
+
+4878 What is a mortgage?
+= A loan to buy a home, with the home as security. If you do not pay, the bank can have it sold.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hypothek
+
+4879 What is a rental deposit?
+~ what is a deposit for a flat | when do i get my deposit back
+= Money that secures the landlord, often one to three months' rent. You get it back after moving out if nothing is owed or broken.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietkaution
+
+4880 What is a guarantor?
+~ what does it mean to be a guarantor
+= Someone who promises to pay another person's debt if they do not. It can get expensive. Only sign for what you could pay yourself.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bürgschaft
+
+4881 What is a direct debit?
+~ can i get a direct debit back
+= A company takes money from your account because you allowed it. With SEPA you can claim it back for eight weeks without giving a reason.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/SEPA-Lastschrift
+
+4882 What is a BIC?
+~ what is a swift code
+= The international code of your bank with 8 or 11 characters, also called SWIFT. You find it on your bank statement.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/ISO_9362
+
+4883 What is a tax return?
+= You tell the tax office what you earned and spent. You often get money back. I can remember the deadline for you.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steuererklärung
+
+4884 What is parental leave?
+= Time off work to look after your own child. Your job stays protected. In the EU each parent has a right to at least four months.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elternzeit
+
+4885 What does working from home mean?
+~ what is home office
+= Doing your job at home instead of in the office. A fixed place, fixed hours and a real lunch break help.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Telearbeit
+
+4886 What does an architect do?
+= Designs houses and other buildings, draws the plans and often supervises the construction.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Architekt
+
+4887 What does a GP do?
+~ what does a family doctor do
+= The first doctor to see for any complaint. Does check-ups and vaccinations and sends you to a specialist if needed.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hausarzt
+
+4888 What does an electrician do?
+= Lays cables, connects lights, sockets and cookers, and finds electrical faults.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Elektriker
+
+4889 What does a caretaker do?
+~ what does a janitor do
+= Looks after a building: small repairs, cleaning, heating, garden and clearing snow.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hausmeister
+
+4890 What does a chef do?
+~ what does a cook do
+= Plans the menu, buys ingredients, prepares dishes and takes care of hygiene. In big kitchens a head chef leads the team.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Koch
+
+4891 What does a cardiologist do?
+~ which doctor is for the heart
+= The doctor for heart and circulation. Does ECGs and ultrasound and treats things like a racing or weak heart.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kardiologie
+
+4892 What does a dermatologist do?
+~ which doctor is for skin problems
+= The doctor for skin, hair and nails. Treats rashes and acne and checks moles.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dermatologie
+
+4893 What does a beekeeper do?
+= Keeps bees, checks the hives, protects them from disease and harvests the honey in summer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Imker
+
+4894 What do I write in a friendship book?
+= Something true and short: "I laugh most with you" or something you did together. Add a small drawing.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Freundschaftsbuch
+
+4895 How do you argue fairly?
+= Stay calm, talk about how you feel instead of blaming, let the other person finish and stick to the topic. If it gets loud, take a break.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Streit
+
+4896 How do I get my child to sleep in their own bed?
+= The same routine every night, a cuddly toy, a small light, and you sit beside them at first. Move a little further away each night. It often takes weeks.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kinderbett
+
+4897 How do I get my child to brush their teeth?
+~ my child will not brush teeth
+= Brush together, play a two-minute song and let the child choose the brush. Until about eight, an adult should brush again afterwards.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zahnpflege
+
+4898 How much pocket money should a child get?
+= As a guide: about 1 to 2 euros a week at age 6, around 15 to 20 a month at age 10 and 30 to 40 a month at 14.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Taschengeld
+
+4899 When does puberty start?
+= Usually between 8 and 13 for girls and 9 and 14 for boys. It lasts several years.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pubertät
+
+4900 How do I make slime?
+= Mix 100 ml of craft glue with half a teaspoon of baking soda, then knead in contact lens solution with borate drop by drop. Keep it out of mouths and wash hands after.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schleim
+
+4901 How do I make a kite?
+= Tie two light sticks into a cross, run string around the ends, glue paper over it, then add a tail with bows and a long line.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lenkdrachen
+
+4902 What can I play with children indoors?
+~ indoor games for kids
+= Hide and seek, a den made of blankets, a treasure hunt, keeping a balloon in the air or charades.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kinderspiel
+
+4903 What needs to be done after a death?
+~ what do i do when someone dies
+= First call a doctor, then a funeral director and close family. Then get the death certificate, inform insurers and the bank, and cancel contracts. Let someone help you.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Todesfall
+
+4904 How many wings does a bee have?
+= Four: two large and two small. They hook together in flight.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bienen
+
+4905 How does a dolphin sleep?
+~ how do dolphins sleep
+= Only one half of its brain sleeps at a time. The other stays awake so it can come up to breathe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Delfine
+
+4906 How do giraffes sleep?
+~ how long do giraffes sleep
+= Mostly standing and only briefly, in the wild often under two hours a day. Sometimes they lie down and rest the head on their back.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Giraffen
+
+4907 How do snakes hear?
+~ can snakes hear
+= They have no outer ears. They sense vibrations in the ground and air through the jaw and skull.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schlangen
+
+4908 Why do cats' eyes glow?
+~ why do cat eyes glow in the dark
+= Behind the retina is a layer like a mirror. It reflects light back, which also helps cats see well in the dark.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tapetum_lucidum
+
+4909 Why don't birds get a shock on power lines?
+~ why can birds sit on power lines
+= They touch only one wire. Current flows only if it has somewhere to go, such as the ground or a second wire.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Freileitung
+
+4910 Why do dogs have wet noses?
+~ why is my dog's nose wet
+= They lick them often and the nose makes thin mucus. A wet nose smells better. A dry nose alone does not mean the dog is ill.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hundenase
+
+4911 What is the loudest animal?
+= The sperm whale: its clicks reach about 230 decibels under water. On land it is probably the howler monkey, heard for kilometres.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blauwal
+
+4912 What is the smartest animal?
+~ what is the most intelligent animal
+= Chimpanzees are often named: they make tools and learn signs. Dolphins, elephants, ravens and octopuses are very clever too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schimpansen
+
+4913 Which animal sleeps the most?
+= The koala, up to about 20 hours a day. Bats and sloths also rest a lot.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Koala
+
+4914 What is the biggest spider?
+~ the largest spider in the world
+= The Goliath birdeater from South America. With legs it measures up to about 28 centimetres and weighs up to 170 grams.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Goliath-Vogelspinne
+
+4915 Which animals are nocturnal?
+~ nocturnal animals
+= For example owls, bats, hedgehogs, badgers, hamsters, martens and many mice.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nachtaktivität
+
+4916 Which animals lay eggs?
+~ animals that lay eggs
+= Birds, most fish, frogs, insects, turtles, crocodiles and many snakes. Among mammals, only the platypus and echidnas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Eierlegen
+
+4917 Which animals are endangered?
+~ endangered animals
+= For example the Javan and Sumatran rhinos, orangutans, mountain gorillas, Amur leopards, the vaquita and many turtles.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rote_Liste_gefährdeter_Arten
+
+4918 Which animals are mammals?
+~ what is a mammal
+= All that feed their young with milk: dog, cat, cow, mouse, elephant, and also whale, dolphin and bat. Humans too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säugetiere
+
+4919 Which animals are reptiles?
+~ what is a reptile
+= Snakes, lizards, turtles and crocodiles. They have scales and warm up in the sun.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reptilien
+
+4920 Which animals are amphibians?
+~ what is an amphibian
+= Frogs, toads, newts and salamanders. As larvae they live in water, later on land too.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Amphibien
+
+4921 Which animals live in the desert?
+~ desert animals
+= Camels, fennec foxes, scorpions, snakes, monitor lizards, jerboas and many beetles. Most are active at night.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wüste
+
+4922 Which animals live at the North Pole?
+~ arctic animals
+= The Arctic is home to polar bears, seals, walruses, Arctic foxes, reindeer and narwhals. There are no penguins there.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arktis
+
+4923 Which animals live at the South Pole?
+~ antarctic animals
+= Antarctica has penguins, seals, whales and seabirds, almost all on the coast. There are no polar bears there.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Antarktis
+
+4924 Which animals live in the rainforest?
+~ rainforest animals
+= Monkeys, jaguars, sloths, parrots, toucans, poison dart frogs, snakes and countless insects.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tropischer_Regenwald

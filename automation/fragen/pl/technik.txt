@@ -497,7 +497,7 @@
 # Tipp
 
 2072 Jak napisać małpę @?
-~ napisać małpę | gdzie jest znak małpa | znak euro na klawiaturze
+~ napisać małpę | gdzie jest znak małpa
 = Na polskiej klawiaturze: Shift + 2. W telefonie jest na klawiaturze z cyframi. Znak euro to AltGr + U.
 > -
 # Tipp
@@ -827,7 +827,7 @@
 # Tipp
 
 2973 Jaka jest różnica między RAM a dyskiem?
-~ RAM czy dysk | co to jest RAM | co to jest SSD
+~ RAM czy dysk | co to jest SSD
 = RAM to pamięć robocza dla tego, co działa, po wyłączeniu jest pusta. Dysk lub SSD zapisuje na stałe. Do zwykłej pracy zwykle wystarczy 16 GB RAM.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Arbeitsspeicher
