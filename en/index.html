@@ -350,7 +350,8 @@
     .feat p { font-size: 14.5px; }
     .hsteps { gap: 8px; margin-bottom: 24px; }
     .hsteps li { flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px; }
-    .hsteps strong { font-size: 14px; }
+    .hsteps li { flex: 1 1 auto; } /* Breite nach Text: jede Überschrift in einer Zeile */
+    .hsteps strong { font-size: 14px; white-space: nowrap; }
     .hsteps span { font-size: 12.5px; }
     .device { width: 272px; }
     .scr { height: 570px; padding: 10px 13px 0; }
@@ -371,6 +372,7 @@
     footer { font-size: 13.5px; }
     footer nav { gap: 6px 12px; }
   }
+  @media (max-width: 385px) { .hsteps { gap: 6px; } .hsteps li { padding: 9px 7px; } .hsteps strong { font-size: 13px; letter-spacing: -.01em; } .hsteps span { font-size: 12px; } }
 </style>
 <script src="/ref.js?v=4" defer></script>
 </head>
