@@ -128,11 +128,12 @@
     return hello + " " + say().intro + " " + list + (/[.!?]$/.test(list) ? "" : "."); // "… at 9 a.m." ohne zweiten Punkt
   }
 
-  // "Frag Livo" beginnt mit dem Überblick (name.js intro): "Hallo George! Das steht an: Zahnarzt morgen. Brauchst du noch etwas? …"
+  // "Frag Livo" beginnt mit dem Überblick (name.js intro): "Hallo George! Das steht an: Zahnarzt morgen. Kann ich dir bei etwas helfen? …"
   // Ohne eigene Einträge "" - dann stellt sich Livo vor (ask.intro)
-  var ELSE = { de: "Brauchst du noch etwas? Frag mich einfach!", en: "Need anything else? Just ask me!", el: "Χρειάζεσαι κάτι άλλο; Απλώς ρώτα με.", es: "¿Necesitas algo más? ¡Pregúntame!",
-    fr: "Avez-vous besoin d’autre chose ? Posez-moi vos questions !", it: "Ti serve altro? Chiedimi pure!", nl: "Heb je nog iets nodig? Vraag het me gewoon!", pl: "Potrzebujesz czegoś jeszcze? Po prostu zapytaj!",
-    pt: "Precisa de mais alguma coisa? Pergunte-me!", tr: "Başka bir şeye ihtiyacın var mı? Bana sorman yeterli!" };
+  // Schluss seit 29.12.2026 nach dem Wunsch des Nutzers: "Kann ich dir bei etwas helfen? Frag mich einfach!"
+  var ELSE = { de: "Kann ich dir bei etwas helfen? Frag mich einfach!", en: "Can I help you with anything? Just ask me!", el: "Μπορώ να σε βοηθήσω σε κάτι; Απλώς ρώτα με.", es: "¿Te puedo ayudar en algo? ¡Pregúntame!",
+    fr: "Puis-je vous aider ? Posez-moi vos questions !", it: "Posso aiutarti in qualcosa? Chiedimi pure!", nl: "Kan ik je ergens mee helpen? Vraag het me gewoon!", pl: "Czy mogę ci w czymś pomóc? Po prostu zapytaj!",
+    pt: "Posso ajudar em alguma coisa? Pergunte-me!", tr: "Sana bir konuda yardımcı olabilir miyim? Bana sorman yeterli!" };
   window.livoGlance = function () {
     if (!items.length || (typeof canEdit === "function" && !canEdit())) return "";
     return greetingText() + "\n\n" + (ELSE[LANG] || ELSE.en);
@@ -302,7 +303,8 @@
       return b + N1[+h] + "hundert" + (!n ? "" : n === 1 ? "eins" : n < 20 ? N1[n] : (n % 10 ? N1[n % 10] + "und" : "") + N10[Math.floor(n / 10) - 2]);
     });
   }
-  function sayable(text) { text = thousand(numberDot(year(String(text)))).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“"»](Hey Livo)[“”"«]/g, "$1").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
+  function sayable(text) { text = thousand(numberDot(year(String(text)))).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“”"»«]/g, "").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); // Anführungszeichen nie mitsprechen: „King of Pop“ klang wie "iKing" (Nutzer, 29.12.2026)
+    return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
   // read: "Vorlesen" - eigenes Tempo (READ_RATE), also eigene Ansage, auch im Gerät
   function cloudId(text, read) { return location.origin + "/livo-tts/" + LANG + (read ? "-read" : "") + "/" + encodeURIComponent(sayable(text)); }
   // Ansage holen - Promise auf das MP3 (Blob) oder null
@@ -1141,12 +1143,31 @@
   function mineTurkish(text) { return LANG === "tr" && /^\S+(im|um|iniz|unuz) (\S+ )?ne zaman (\S+ )?(bitiyor|doluyor|bitecek|dolacak|sona eriyor)( |$)/.test(simple(text)) && (whenHits(simple(text)) || []).length > 0; }
   // "wieviele" zusammengeschrieben wie "wie viele" lesen - auch wenn die App in einer anderen Sprache steht
   function howMany(t) { return t.replace(/(^|\s)(w)ieviel(e[nr]?)?(?=\s|$)/gi, function (m, a, w, e) { return a + w + "ie viel" + (e || ""); }); }
+  // "Wann starb er?" nach "Wer war Michael Jackson?": die Antwort zu dieser Person noch einmal, wenn darin Jahreszahlen stehen (seit 29.12.2026)
+  var LIFE = { de: /^(und )?(wann|in welchem jahr) (starb|ist|wurde) (er|sie)( gestorben| geboren)?$/, en: /^(and )?(when|what year) (did|was) (he|she) (die|born)$/, el: /^(και )?ποτε (πεθανε|γεννηθηκε)( αυτος| αυτη)?$/,
+    es: /^(y )?cuando (murio|nacio)( el| ella)?$/, fr: /^(et )?quand (est-?( )?(il|elle) (morte?|nee?)|(il|elle) est (morte?|nee?))$/, it: /^(e )?quando (e mort[oa]|mori|e nat[oa]|nacque)( lui| lei)?$/,
+    nl: /^(en )?wanneer (stierf (hij|ze|zij)|(is|werd|was) (hij|ze|zij) (gestorven|overleden|geboren))$/, pl: /^(a )?kiedy (on |ona )?(zmarl|zmarla|umarl|umarla|urodzil sie|urodzila sie|sie urodzil|sie urodzila)$/,
+    pt: /^(e )?quando (e que )?(ele |ela )?(morreu|nasceu)( ele| ela)?$/, tr: /^(peki )?(o )?ne zaman (oldu|dogdu)$/ };
+  var PERSON = { de: /^wer (war|ist) /, en: /^who (was|is) /, el: /^ποι(ος|οσ|α) (ηταν|ειναι) /, es: /^quien (fue|es|era) /, fr: /^qui (etait|est) /, it: /^chi (era|e|fu) /, nl: /^wie (was|is) /, pl: /^kim (byl|byla|jest) /, pt: /^quem (foi|e|era) /, tr: / kim(dir|di)?$/ };
+  function lifeOf(text) {
+    var p = window.livoTopic, e = p && p.entry, q = simple(text).replace(/[?;.!¿¡]/g, " ").replace(/\s+/g, " ").trim();
+    if (!LIFE[LANG] || !LIFE[LANG].test(q) || !e || e.k !== "k" || e.l !== LANG || Date.now() - p.at > 600000) return "";
+    var x = livoKatalog.entry(e.i);
+    return x && PERSON[LANG].test(simple(x.f[0]).replace(/[?;¿]/g, " ").trim() + (LANG === "tr" ? "" : " ")) && /(^|\D)1?\d{3}(\D|$)/.test(x.a) ? x.f[0] : "";
+  }
+  // "Wann ist Elvis gestorben?" wie "Wann starb Elvis?" - sonst sucht Livo in den eigenen Fristen
+  function pastForm(text) {
+    if (LANG !== "de") return text;
+    var m = /^\s*(?:und )?wann (ist|sind) (?!mein|dein|unser|er |sie |du )(.+?) (gestorben|verstorben|geboren)( worden)?\s*[?.!]*\s*$/i.exec(text);
+    return !m ? text : m[3].toLowerCase() === "geboren" ? "Wann wurde " + m[2] + " geboren?" : "Wann starb" + (m[1].toLowerCase() === "sind" ? "en " : " ") + m[2] + "?";
+  }
   function answerBest(text, force, spoken, noWay, now) {
     var run = function (q) { return now && q === text ? now(q, force) : answerAll(q, force, spoken, noWay && q === text); };
     if (!force || !askMode || !window.livoVor || hush || mineTurkish(text)) return run(text);
     var typed0 = text;
     if (window.livoAlltag) text = livoAlltag.klar(text); // "Was was kann dieser ab" (alltag.js)
     text = howMany(livoVor.city(text));
+    text = lifeOf(text) || pastForm(text);
     if (window.livoMl) livoMl.as(typed0, text);
     var ask0 = lastAsk, r, k, i, list, two = null, found = null, said, V = window.livoVor;
     function probe(q) { hush = { t: null }; window.livoHold = 1; kind = "own"; try { return run(q); } finally { said = hush.t; hush = null; window.livoHold = 0; } }
