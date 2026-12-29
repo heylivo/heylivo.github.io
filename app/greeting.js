@@ -283,7 +283,16 @@
       return b + "eintausend" + (+h ? N1[+h] + "hundert" : "") + w;
     });
   }
-  function sayable(text) { text = thousand(numberDot(String(text))).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“"»](Hey Livo)[“”"«]/g, "$1").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
+  // "um 1800" las die Stimme als "eins acht null null" (Nutzer, 29.12.2026): Jahreszahlen 1100 bis 1999 als Wort, "1844" = "achtzehnhundertvierundvierzig",
+  // "1950er" = "neunzehnhundertfünfziger". Nicht in Datum mit Punkten, Uhrzeit oder Telefonnummer. Am Bildschirm bleibt die Zahl.
+  function year(t) {
+    return LANG !== "de" ? t : t.replace(/(^|[^\d.,:\/+\p{L}])(1[1-9])(\d\d)(?!\d|[.,:\/]\d| \d)/gu, function (m, b, h, r, at) {
+      if (/\d $/.test(t.slice(0, at) + b)) return m;
+      var n = +r;
+      return b + N1[+h] + "hundert" + (!n ? "" : n === 1 ? "eins" : n < 20 ? N1[n] : (n % 10 ? N1[n % 10] + "und" : "") + N10[Math.floor(n / 10) - 2]);
+    });
+  }
+  function sayable(text) { text = thousand(numberDot(year(String(text)))).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“"»](Hey Livo)[“”"«]/g, "$1").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
   // read: "Vorlesen" - eigenes Tempo (READ_RATE), also eigene Ansage, auch im Gerät
   function cloudId(text, read) { return location.origin + "/livo-tts/" + LANG + (read ? "-read" : "") + "/" + encodeURIComponent(sayable(text)); }
   // Ansage holen - Promise auf das MP3 (Blob) oder null
