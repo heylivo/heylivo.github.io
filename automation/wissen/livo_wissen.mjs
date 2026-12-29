@@ -215,18 +215,20 @@ Return only JSON: {"art": "wissen", "suche": ["title", "title"]}`, `MESSAGE: ${q
   return { art, suche: Array.isArray(out && out.suche) ? out.suche.map(s => String(s).slice(0, 100)).filter(Boolean).slice(0, 3) : [] };
 }
 // Musterantworten (Test seit 29.12.2026, livo-vergleich.yml): verschieden gebaut, damit nicht jede Antwort gleich anfängt; eine bleibt leer,
-// weil die Quelle die Frage nicht beantwortet. Nur mit LIVO_MUSTER=1
-const MUSTER = process.env.LIVO_MUSTER === "1" ? `
+// weil die Quelle die Frage nicht beantwortet. LIVO_MUSTER=1: immer; sonst bekommt nur jede zweite EIGENE Frage die Muster (Vergleich im
+// Nachtlauf, siehe eigene()), Fragen der Nutzer laufen wie bisher
+const VERGLEICH = [{ n: 0, antwort: 0, live: 0 }, { n: 0, antwort: 0, live: 0 }]; // [ohne, mit Muster]
+const MUSTER = `
 EXAMPLES of the style (always answer in the language asked for above, never reuse their facts):
 1. QUESTION: Warum quietscht Kreide? CONTEXT says: rubbing chalk sticks and slips many times per second (stick-slip effect). GOOD: "Die Kreide bleibt beim Schreiben immer wieder kurz hängen und rutscht dann weiter. Dieses schnelle Ruckeln hören wir als Quietschen." BAD: "Ursache ist der Stick-Slip-Effekt." (technical term)
 2. QUESTION: Who invented the tea bag? CONTEXT says: Thomas Sullivan sent tea samples in small bags in 1908; Adolf Rambold developed the double-chamber bag in 1929. GOOD: "The tea bag goes back to Thomas Sullivan, who sent out tea samples in small bags in 1908." BAD: "In 1908." (makes no sense on its own)
 3. QUESTION: Wie lange brüten Störche? CONTEXT says: Weißstörche brüten 33 bis 34 Tage. GOOD: "Weißstörche brüten etwa 33 bis 34 Tage." BAD: "Störche brüten 33 bis 34 Tage." (the source only names one kind)
-4. QUESTION: Wie schwer ist ein Kontrabass? CONTEXT only describes its strings and history. GOOD: "" (the context does not answer it)` : "";
-async function ask(lang, question, ctxItems) {
+4. QUESTION: Wie schwer ist ein Kontrabass? CONTEXT only describes its strings and history. GOOD: "" (the context does not answer it)`;
+async function ask(lang, question, ctxItems, muster = process.env.LIVO_MUSTER === "1") {
   const context = ctxItems.map(c => `[${c.id}] ${c.title ? `Wikipedia "${c.title}"` : "heylivo"}: ${c.text}`).join("\n\n");
   const system = `You write short FAQ answers for the app heylivo (it reminds people of deadlines and appointments).
 Use ONLY facts from CONTEXT. If CONTEXT does not clearly answer the QUESTION, set "antwort" to "". Never invent numbers, dates or names.
-Write the answer in ${LANGNAME[lang]}: factual, at most two short sentences, no lists, no legal or medical advice, do not mention the context or sources.${CF ? ' Use simple everyday words that a 12-year-old understands; no technical terms, no Latin. The answer must directly answer the QUESTION and make sense when it is read aloud on its own.' : ""}${lang === "de" ? ' Never use the imperative "Iss" (the voice of the app misreads it); write "Am besten isst du ..." instead.' : ""}${MUSTER}
+Write the answer in ${LANGNAME[lang]}: factual, at most two short sentences, no lists, no legal or medical advice, do not mention the context or sources.${CF ? ' Use simple everyday words that a 12-year-old understands; no technical terms, no Latin. The answer must directly answer the QUESTION and make sense when it is read aloud on its own.' : ""}${lang === "de" ? ' Never use the imperative "Iss" (the voice of the app misreads it); write "Am besten isst du ..." instead.' : ""}${muster ? MUSTER : ""}
 Also write "frage": the question as a general FAQ question in ${LANGNAME[lang]}, without personal details (no names, no "my"), and "varianten": up to 3 short alternative phrasings in ${LANGNAME[lang]}.
 If the question is about the user's own data, appointments or contacts, or is not a real question, set "personal" to true.
 "quelle" is the id of the context item you used, e.g. "W1" or "H2".
@@ -452,6 +454,7 @@ async function main() {
   log(`Ergebnis: ${stats.live} neue Antworten (in der App), ${stats.abgelehnt} von der zweiten Prüfung zurückgehalten (in der Übersicht, mit /ok freizugeben), ${stats.keine} ohne sichere Antwort, ${stats.gespraech} Unterhaltung (für den Monatslauf vorgemerkt), ${stats.witz} Witze (nicht beantwortet), ${stats.heylivo} über heylivo (vorgemerkt), ${stats.persoenlich} persönlich (nicht gespeichert), ${stats.vorhanden} schon vorhanden.`);
 
   if (SAMMELN) log(`Eigene Fragen: ${eigen.live} neue Antworten (in der App), ${eigen.weg} verworfen, ${eigen.runde} Runden.`);
+  if (SAMMELN) VERGLEICH.forEach((v, i) => log(`Muster-Vergleich ${i ? "mit" : "ohne"} Muster: ${v.n} Fragen, ${v.antwort} nach der ersten Prüfung, ${v.live} live`));
   if (neurons) log(`Neurons: ${Math.round(neurons)}`);
   const live = neu.filter(e => e.status === "live"), held = neu.filter(e => e.status === "pruefen");
   if (DRY) {
@@ -468,10 +471,16 @@ async function main() {
 // Eine eigene Frage beantworten: nur Wikipedia, alle Prüfungen, sonst null
 async function eigene(g, existing) {
   const q = g.texts[0], items = (await wikipedia(g.lang, q, g.suche)).map((art, i) => ({ id: "W" + (i + 1), title: art.title, url: art.url, text: art.text }));
-  const res = items.length ? checked(await ask(g.lang, q, items), items, q, g.lang) : null;
+  if (!items.length) return null;
+  const mit = (VERGLEICH[0].n + VERGLEICH[1].n) % 2, V = VERGLEICH[mit], out = await ask(g.lang, q, items, !!mit);
+  if (cfOut) return null;
+  V.n++;
+  const res = checked(out, items, q, g.lang), zeig = (wie) => log(`· ${mit ? "MIT " : "OHNE"} [${g.lang}] ${wie}: ${q} | ${(out && out.antwort) || "keine Antwort"}`); // eigene Fragen sind allgemein, keine Fragen der Nutzer
+  if (res) V.antwort++; else zeig("abgelehnt (1)");
   if (!res || res.antwort.length > 260 || /[[\]ˈ]/.test(res.antwort) || !sameLang(res.antwort, g.lang) || issFalsch(g.lang, res.antwort)) return null;
   const ok = await verify(g.lang, null, q, res.antwort, res.src.text);
-  if (!ok.ok || !ok.gebiet || TABU.has(ok.gebiet)) return null;
+  if (!ok.ok || !ok.gebiet || TABU.has(ok.gebiet)) { zeig(`abgelehnt (2, ${ok.gebiet}, ${ok.grund})`); return null; }
+  V.live++; zeig("live");
   return { lang: g.lang, land: null, frage: W.clean(q), varianten: res.varianten, antwort: res.antwort, quelle: `Wikipedia – ${res.src.title}`, quelle_url: res.src.url, status: "live", beleg: res.beleg, grund: "", eigen: true };
 }
 
