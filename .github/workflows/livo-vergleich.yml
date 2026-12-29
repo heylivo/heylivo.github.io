@@ -13,6 +13,10 @@ on:
         description: "Modelle als JSON-Liste (@cf/… = Cloudflare, sonst Ollama)"
         required: false
         default: '["qwen2.5:7b","@cf/meta/llama-3.3-70b-instruct-fp8-fast"]'
+      muster:
+        description: "Musterantworten in der Anweisung: JSON-Liste, 0 = ohne, 1 = mit"
+        required: false
+        default: '["0"]'
 
 permissions:
   contents: read
@@ -40,8 +44,10 @@ jobs:
       fail-fast: false
       matrix:
         modell: ${{ fromJSON(inputs.modelle) }}
+        muster: ${{ fromJSON(inputs.muster) }}
     env:
       LIVO_MODEL: ${{ matrix.modell }}
+      LIVO_MUSTER: ${{ matrix.muster }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

@@ -214,11 +214,19 @@ Return only JSON: {"art": "wissen", "suche": ["title", "title"]}`, `MESSAGE: ${q
   const art = out && ["wissen", "gespraech", "persoenlich"].includes(out.art) ? out.art : "wissen";
   return { art, suche: Array.isArray(out && out.suche) ? out.suche.map(s => String(s).slice(0, 100)).filter(Boolean).slice(0, 3) : [] };
 }
+// Musterantworten (Test seit 29.12.2026, livo-vergleich.yml): verschieden gebaut, damit nicht jede Antwort gleich anfängt; eine bleibt leer,
+// weil die Quelle die Frage nicht beantwortet. Nur mit LIVO_MUSTER=1
+const MUSTER = process.env.LIVO_MUSTER === "1" ? `
+EXAMPLES of the style (always answer in the language asked for above, never reuse their facts):
+1. QUESTION: Warum quietscht Kreide? CONTEXT says: rubbing chalk sticks and slips many times per second (stick-slip effect). GOOD: "Die Kreide bleibt beim Schreiben immer wieder kurz hängen und rutscht dann weiter. Dieses schnelle Ruckeln hören wir als Quietschen." BAD: "Ursache ist der Stick-Slip-Effekt." (technical term)
+2. QUESTION: Who invented the tea bag? CONTEXT says: Thomas Sullivan sent tea samples in small bags in 1908; Adolf Rambold developed the double-chamber bag in 1929. GOOD: "The tea bag goes back to Thomas Sullivan, who sent out tea samples in small bags in 1908." BAD: "In 1908." (makes no sense on its own)
+3. QUESTION: Wie lange brüten Störche? CONTEXT says: Weißstörche brüten 33 bis 34 Tage. GOOD: "Weißstörche brüten etwa 33 bis 34 Tage." BAD: "Störche brüten 33 bis 34 Tage." (the source only names one kind)
+4. QUESTION: Wie schwer ist ein Kontrabass? CONTEXT only describes its strings and history. GOOD: "" (the context does not answer it)` : "";
 async function ask(lang, question, ctxItems) {
   const context = ctxItems.map(c => `[${c.id}] ${c.title ? `Wikipedia "${c.title}"` : "heylivo"}: ${c.text}`).join("\n\n");
   const system = `You write short FAQ answers for the app heylivo (it reminds people of deadlines and appointments).
 Use ONLY facts from CONTEXT. If CONTEXT does not clearly answer the QUESTION, set "antwort" to "". Never invent numbers, dates or names.
-Write the answer in ${LANGNAME[lang]}: factual, at most two short sentences, no lists, no legal or medical advice, do not mention the context or sources.${CF ? ' Use simple everyday words that a 12-year-old understands; no technical terms, no Latin. The answer must directly answer the QUESTION and make sense when it is read aloud on its own.' : ""}${lang === "de" ? ' Never use the imperative "Iss" (the voice of the app misreads it); write "Am besten isst du ..." instead.' : ""}
+Write the answer in ${LANGNAME[lang]}: factual, at most two short sentences, no lists, no legal or medical advice, do not mention the context or sources.${CF ? ' Use simple everyday words that a 12-year-old understands; no technical terms, no Latin. The answer must directly answer the QUESTION and make sense when it is read aloud on its own.' : ""}${lang === "de" ? ' Never use the imperative "Iss" (the voice of the app misreads it); write "Am besten isst du ..." instead.' : ""}${MUSTER}
 Also write "frage": the question as a general FAQ question in ${LANGNAME[lang]}, without personal details (no names, no "my"), and "varianten": up to 3 short alternative phrasings in ${LANGNAME[lang]}.
 If the question is about the user's own data, appointments or contacts, or is not a real question, set "personal" to true.
 "quelle" is the id of the context item you used, e.g. "W1" or "H2".
