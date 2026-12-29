@@ -128,6 +128,16 @@
     return hello + " " + say().intro + " " + list + (/[.!?]$/.test(list) ? "" : "."); // "… at 9 a.m." ohne zweiten Punkt
   }
 
+  // "Frag Livo" beginnt mit dem Überblick (name.js intro): "Hallo George! Das steht an: Zahnarzt morgen. Brauchst du noch etwas? …"
+  // Ohne eigene Einträge "" - dann stellt sich Livo vor (ask.intro)
+  var ELSE = { de: "Brauchst du noch etwas? Frag mich einfach!", en: "Need anything else? Just ask me!", el: "Χρειάζεσαι κάτι άλλο; Απλώς ρώτα με.", es: "¿Necesitas algo más? ¡Pregúntame!",
+    fr: "Avez-vous besoin d’autre chose ? Posez-moi vos questions !", it: "Ti serve altro? Chiedimi pure!", nl: "Heb je nog iets nodig? Vraag het me gewoon!", pl: "Potrzebujesz czegoś jeszcze? Po prostu zapytaj!",
+    pt: "Precisa de mais alguma coisa? Pergunte-me!", tr: "Başka bir şeye ihtiyacın var mı? Bana sorman yeterli!" };
+  window.livoGlance = function () {
+    if (!items.length || (typeof canEdit === "function" && !canEdit())) return "";
+    return greetingText() + "\n\n" + (ELSE[LANG] || ELSE.en);
+  };
+
   // Livo spricht mit einer Frauenstimme - in jeder Sprache. Das Geschlecht verrät der Browser nicht, nur der Name der Stimme.
   // Namen von Edge (Microsoft … Online (Natural)), Windows, Apple (iPhone/Mac), Chrome (Google …) und Samsung (SMTf = weiblich).
   // Ohne Akzente geschrieben (Álvaro = alvaro, Αθηνά = αθηνα): der Name der Stimme wird vor dem Vergleich genauso vereinfacht.
@@ -1868,40 +1878,16 @@
     return rangeReply(label + ", " + spanText(from, to), from, to, false, count);
   }
 
-  function autoSpeak() {
-    if (tried || !canSpeak || !dueItems().length) return; // ohne anstehende Fristen bleibt Livo still
-    tried = true;
-    speak(waitForTap);
-  }
-
-  var SVG_SPK = '<svg class="ico-spk" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
-  var SVG_STOP = '<svg class="ico-stop" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor"/></svg>';
-
-  // Lautsprecher oben rechts im Kasten "Deine Fristen auf einen Blick" (todayHTML in app.js)
+  // Der Knopf "Vorlesen" ist seit 29.12.2026 weg (Wunsch des Nutzers): "Frag Livo" nennt beim Öffnen selbst, was ansteht (livoGlance).
+  // Hier nur noch: diese Begrüßung schon holen, damit sie beim Tippen sofort spielt
   function showGreeting() {
     var head = document.querySelector("#list .todaybox-head");
     if (!head || !items.length || (typeof canEdit === "function" && !canEdit())) return;
-    var ctl = document.createElement("span");
-    ctl.className = "livo-greet-ctl";
-    ctl.innerHTML = '<span class="livo-greet-txt">' + esc(greetingText()) + "</span>" + // nur für Bildschirmleser, optisch versteckt
-      (canSpeak ? '<button type="button" class="livo-greet-btn" aria-pressed="false" aria-label="' + esc(t("voice.read")) + '">' + SVG_SPK + SVG_STOP + "</button>" +
-        '<span class="livo-lbl" aria-hidden="true">' + esc(t("voice.read")) + "</span>" : ""); // "Vorlesen" unter dem Lautsprecher, wie "Frag Livo"
-    head.appendChild(ctl);
-    var btn = ctl.querySelector(".livo-greet-btn");
-    curBtn = btn;
-    if (btn) btn.addEventListener("click", function () {
-      waiting = false;
-      if (busy()) { stopAll(); paint(); return; }
-      speak(null); // Server-Stimme ist meist schon geladen, Browser-Stimmen sowieso
-    });
-    paint();
-    // Erst sprechen, wenn laufende Übersetzungen (translate.js, DeepL) da sind - höchstens 2 s. Sonst sagt die
+    // Erst holen, wenn laufende Übersetzungen (translate.js, DeepL) da sind - höchstens 2 s. Sonst sagt die
     // Ansage beim ersten Öffnen in einem neuen Browser noch "Schwimmkurs" statt "Μαθήματα κολύμβησης".
     var ready = typeof trIdle === "function" ? trIdle(2000) : Promise.resolve();
     ready.then(function () {
-      if (dueItems().length && !demoVoice()) cloudFetch(greetingText(), true); // Server-Stimme vorladen (Vorlesen)
       preloadIntro();
-      autoSpeak();
     });
   }
 

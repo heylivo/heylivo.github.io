@@ -121,7 +121,9 @@
     // Hinweistext von "Frag Livo": beim ersten Mal die Frage nach dem Namen, sonst "Hallo George! Wie wird dein Tag? …"
     intro: function () {
       if (asking) return askLang ? WHO_LANG[LANG] || X().who : X().who;
-      return this.greet(typeof t === "function" ? t("ask.intro") : "");
+      var glance = ""; // seit 29.12.2026: gleich sagen, was ansteht (greeting.js livoGlance)
+      try { glance = window.livoGlance ? livoGlance() : ""; } catch (e) { glance = ""; }
+      return glance || this.greet(typeof t === "function" ? t("ask.intro") : "");
     },
     // Antwort auf die Frage nach dem Namen, "Ich heiße …", "Vergiss meinen Namen" - sonst null
     handle: function (text, s) {
