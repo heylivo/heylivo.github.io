@@ -1,8 +1,10 @@
 name: Livo-Wissen (Frag Livo)
 
 # Jede Nacht (bis 29.12.2026 nur montags): Fragen, die "Frag Livo" nicht beantworten konnte, aus Wikipedia und den heylivo-Texten beantworten
-# (automation/wissen/livo_wissen.mjs). Kostenlos: Das Sprachmodell (Qwen2.5 7B, Lizenz Apache 2.0) läuft hier im
-# Ablauf selbst (Ollama) - kein KI-Anbieter, nichts verlässt GitHub außer den Suchwörtern an Wikipedia.
+# (automation/wissen/livo_wissen.mjs), danach stellt sich Livo selbst Fragen (--sammeln), bis die freie Tagesmenge verbraucht ist.
+# Kostenlos: Sprachmodell gpt-oss-120b bei Cloudflare Workers AI (seit 29.12.2026; 10.000 Neurons am Tag frei, neu ab 00:00 UTC, danach
+# Fehler statt Kosten; Secrets CF_AI_TOKEN, CF_ACCOUNT_ID). Antwortet Cloudflare nicht, läuft Qwen2.5 7B hier im Ablauf (Ollama).
+# Die Datenschutzerklärung nennt beide Wege (Abschnitt 6 und 11) - bei Änderungen dort anpassen.
 # Was zwei Prüfungen besteht, geht von selbst in die App und steht in einem Issue (Label "livo-wissen"); "/loeschen 12"
 # dort nimmt eine Antwort wieder heraus (livo-wissen-befehle.yml). Tut nichts, solange das Secret WISSEN_TOKEN
 # fehlt - außer einem Testlauf mit Startfragen (seed = yes, dry = yes). Das Protokoll ist öffentlich: Es zeigt keine
@@ -41,7 +43,8 @@ jobs:
     timeout-minutes: 180
     env:
       WISSEN_TOKEN: ${{ secrets.WISSEN_TOKEN }}
-      LIVO_MODEL: qwen2.5:7b
+      CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
       SEED: ${{ inputs.seed }}
       DRY: ${{ inputs.dry }}
       RUECK: ${{ inputs.rueck }}
@@ -64,16 +67,38 @@ jobs:
         with:
           node-version: "22"
 
-      # Das Modell (4,7 GB) nur einmal laden, danach aus dem Cache
-      - name: Sprachmodell aus dem Cache
+      - name: Cloudflare bereit?
+        id: cf
         if: steps.ready.outputs.ok == 'true'
+        run: |
+          M="@cf/openai/gpt-oss-120b"
+          CODE=000
+          if [ -n "$CF_AI_TOKEN" ] && [ -n "$CF_ACCOUNT_ID" ]; then
+            for i in 1 2 3; do
+              CODE=$(curl -s -o /dev/null -m 60 -w '%{http_code}' "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/ai/run/$M" \
+                -H "Authorization: Bearer $CF_AI_TOKEN" -H "Content-Type: application/json" \
+                -d '{"messages":[{"role":"user","content":"Say ok"}],"max_tokens":20}' || true)
+              [ "$CODE" = "200" ] && break
+              sleep 10
+            done
+          fi
+          if [ "$CODE" = "200" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"; echo "LIVO_MODEL=$M" >> "$GITHUB_ENV"
+          else
+            echo "Cloudflare geht gerade nicht ($CODE) - das kleine Modell übernimmt."
+            echo "ok=false" >> "$GITHUB_OUTPUT"; echo "LIVO_MODEL=qwen2.5:7b" >> "$GITHUB_ENV"
+          fi
+
+      # Nur als Ersatz: das kleine Modell (4,7 GB) nur einmal laden, danach aus dem Cache
+      - name: Sprachmodell aus dem Cache
+        if: steps.ready.outputs.ok == 'true' && steps.cf.outputs.ok != 'true'
         uses: actions/cache@v4
         with:
           path: ~/.ollama
           key: ollama-0.5.7-qwen2.5-7b
 
       - name: Ollama starten
-        if: steps.ready.outputs.ok == 'true'
+        if: steps.ready.outputs.ok == 'true' && steps.cf.outputs.ok != 'true'
         run: |
           mkdir -p ~/.ollama
           docker run -d --name ollama -p 127.0.0.1:11434:11434 -v ~/.ollama:/root/.ollama ollama/ollama:0.5.7
@@ -87,7 +112,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          ARGS=""
+          ARGS="--sammeln"
           [ "$SEED" = "yes" ] && ARGS="$ARGS --seed"
           [ "$DRY" = "yes" ] && ARGS="$ARGS --dry"
           [ "$RUECK" = "yes" ] && ARGS="$ARGS --rueck"

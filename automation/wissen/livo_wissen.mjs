@@ -1,10 +1,11 @@
-// heylivo: "Livo-Wissen" - jede Nacht, bis 29.12.2026 nur montags (GitHub Actions, .github/workflows/livo-wissen.yml), kostenlos, ohne KI-Anbieter.
+// heylivo: "Livo-Wissen" - jede Nacht, bis 29.12.2026 nur montags (GitHub Actions, .github/workflows/livo-wissen.yml), kostenlos.
 //
 // 1. Fragen holen, die Livo nicht beantworten konnte (Server-Funktion "wissen", Schlüssel WISSEN_TOKEN).
 // 2. Gleiche Fragen zusammenfassen - verglichen wie in der App (app/wissen.js). Schon beantwortete überspringen.
 // 3. Quellen suchen: heylivo-Texte (Vorlagen app/templates.js, Hilfe app/help.js) und Wikipedia in der Sprache der Frage
 //    (Artikel, die das Sprachmodell vorschlägt, und die Wörter der Frage; nur Artikel, die zum Thema passen).
-// 4. Ein freies Sprachmodell (Qwen2.5 7B, Lizenz Apache 2.0) läuft im Ablauf selbst (Ollama) und schreibt NUR aus diesen
+// 4. Ein freies Sprachmodell (seit 29.12.2026 gpt-oss-120b bei Cloudflare Workers AI, freie Tagesmenge, danach Fehler statt Kosten; fällt
+//    Cloudflare aus: Qwen2.5 7B, Lizenz Apache 2.0, im Ablauf selbst mit Ollama) schreibt NUR aus diesen
 //    Quellen eine kurze Antwort - oder keine. Es formuliert dazu die Frage allgemein (ohne Persönliches); gespeichert wird
 //    nur diese allgemeine Frage, nie der Text der Nutzer. Persönliche Fragen: gar nicht. Prüfung: Wort der Frage in der
 //    Antwort, mindestens die Hälfte der Antwort aus der genannten Quelle, jede Zahl aus der Quelle, höchstens 3 Sätze.
@@ -14,6 +15,11 @@
 //    pruefen (nicht in der App, mit "/ok 12" freizugeben). Ohne Antwort: keine = 90 Tage nicht noch einmal.
 //    Verarbeitete Fragen löschen, Übersicht als GitHub-Issue (Label "livo-wissen") mit Beleg aus der Quelle;
 //    "/loeschen 12" im Issue nimmt Antwort 12 wieder aus der App, "/ok 12" stellt sie wieder ein.
+//
+// Eigene Fragen (--sammeln, seit 29.12.2026, nur mit Cloudflare): Ist die Liste der Nutzerfragen fertig, denkt sich das Modell aus dem
+// Rest der Tagesmenge Alltagsfragen aus (THEMEN, wechselnde Sprachen) und beantwortet sie auf demselben Weg, höchstens EIGEN_MAX neue
+// am Tag. Keine Gesundheit, kein Geld, kein Recht. Was nicht alles besteht, wird verworfen, nicht gespeichert. Bremse: Hat die
+// Sonntagsprüfung in den letzten 7 Tagen etwas gemeldet (Issue "livo-pruefung"), ruht das Sammeln.
 //
 // Unterhaltung (seit 23.12.2026): Das Modell sortiert jede Frage zuerst - wissen, gespraech oder persoenlich. Fragen zur
 // Unterhaltung ("Erzähl mir einen Witz") sucht es nicht bei Wikipedia, sondern merkt sie vor (status keine, quelle
@@ -38,6 +44,7 @@
 // Aufruf: node automation/wissen/livo_wissen.mjs [--dry] [--seed] | --gespraech | --probe
 //   --dry        nichts eintragen oder löschen, Ergebnis nur im Protokoll
 //   --seed       Startfragen aus automation/wissen/seed.json mit verarbeiten
+//   --sammeln    danach eigene Fragen stellen, bis die freie Tagesmenge verbraucht ist (nur mit Cloudflare)
 //   --themen     Test ohne Netz: Wie gut werden Fragen den Themen zugeordnet (Abschnitt "Was fehlt Livo?")?
 //   --rueck      nur die Rückmeldungen auswerten; mit --dry die Beispiele aus automation/wissen/seed-rueck.json
 //   --gespraech  monatlich: vorgemerkte Unterhaltungsfragen beantworten
@@ -60,7 +67,9 @@ const FN = process.env.WISSEN_URL || "https://fkhngrvqxlpqxpllrnoj.supabase.co/f
 const TOKEN = process.env.WISSEN_TOKEN || "";
 const OLLAMA = process.env.OLLAMA_URL || "http://127.0.0.1:11434";
 const MODEL = process.env.LIVO_MODEL || "qwen2.5:7b";
-const MAX = Number(process.env.WISSEN_MAX || 25); // Fragen je Lauf (bis zu drei Aufrufe des Modells je Frage, je etwa 1-2 Minuten)
+const CF = MODEL.startsWith("@cf/"), SAMMELN = CF && ARGS.has("--sammeln");
+const EIGEN_MAX = Number(process.env.EIGEN_MAX || 20), NEURON_MAX = 9000; // eigene Fragen: neue Antworten je Lauf; ab dieser Menge keine neue mehr anfangen (frei: 10.000)
+const MAX = Number(process.env.WISSEN_MAX || (CF ? 60 : 25)); // Fragen je Lauf (bis zu drei Aufrufe des Modells je Frage, je etwa 1-2 Minuten)
 const UA = "heylivo-wissen/1.0 (https://heylivo.com)";
 const LANGS = ["de", "en", "el", "es", "fr", "it", "nl", "pl", "pt", "tr"];
 const LANGNAME = { de: "German (Deutsch)", en: "English", el: "Greek (Ελληνικά)", es: "Spanish (Español)", fr: "French (Français, formal 'vous')",
@@ -140,12 +149,12 @@ async function wikipedia(lang, q, sugg) {
     if (!page || !page.extract || out.some(a => a.title === page.title)) continue; // fehlt oder schon da (Weiterleitung)
     const paras = page.extract.split(/\n+/).map(p => p.trim()).filter(p => p.length >= 60 && !/^=+/.test(p));
     const inTitle = W.tokens(page.title, lang).some(t => st.includes(t));
-    const top = rank(st, paras, lang, 2, inTitle ? 1 : 2);
+    const top = rank(st, paras, lang, CF ? 6 : 2, inTitle ? 1 : 2);
     if (!paras.length || (!inTitle && !top.length)) continue; // passt nicht zum Thema
     const parts = [...new Set((inTitle ? [paras[0]] : []).concat(top.map(x => x.p)))];
     const exact = wanted.has(bare(title).toLowerCase()) || wanted.has(bare(page.title).toLowerCase());
     out.push({ title: page.title, url: `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(page.title.replace(/ /g, "_"))}`,
-      text: parts.join(" ").slice(0, 1400), score: (exact ? 3 : 0) + (inTitle ? 2 : 0) + (top[0] ? top[0].hit : 0) });
+      text: parts.join(" ").slice(0, CF ? 3500 : 1400), score: (exact ? 3 : 0) + (inTitle ? 2 : 0) + (top[0] ? top[0].hit : 0) });
   }
   return out.sort((a, b) => b.score - a.score).slice(0, 2);
 }
@@ -154,9 +163,15 @@ async function wikipedia(lang, q, sugg) {
 const ISS = /(^|[^a-zäöüß])iss([^a-zäöüß]|$)/i, issFalsch = (lang, a) => lang === "de" && ISS.test(a);
 
 // ---------- Sprachmodell (Ollama im Ablauf) ----------
-// "@cf/…" = Cloudflare Workers AI (kostenlos bis 10.000 Neurons am Tag, danach Fehler statt Kosten) - bisher nur im Test (--vergleich)
-let neurons = 0, cfOut = false;
-async function cfChat(system, user, model, temperature) {
+// "@cf/…" = Cloudflare Workers AI (kostenlos bis 10.000 Neurons am Tag, danach Fehler statt Kosten)
+let neurons = 0, cfOut = false, cfFail = 0; // cfOut: heute geht nichts mehr
+async function cfChat(...a) {
+  const x = await cfTry(...a);
+  cfFail = x ? 0 : cfFail + 1;
+  if (cfFail >= 3 && !cfOut) { cfOut = true; log("Cloudflare antwortet nicht."); }
+  return x;
+}
+async function cfTry(system, user, model, temperature) {
   for (let i = 0; i < 3 && !cfOut; i++) {
     try {
       const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${process.env.CF_ACCOUNT_ID}/ai/run/${model}`, { method: "POST", signal: AbortSignal.timeout(90000),
@@ -203,7 +218,7 @@ async function ask(lang, question, ctxItems) {
   const context = ctxItems.map(c => `[${c.id}] ${c.title ? `Wikipedia "${c.title}"` : "heylivo"}: ${c.text}`).join("\n\n");
   const system = `You write short FAQ answers for the app heylivo (it reminds people of deadlines and appointments).
 Use ONLY facts from CONTEXT. If CONTEXT does not clearly answer the QUESTION, set "antwort" to "". Never invent numbers, dates or names.
-Write the answer in ${LANGNAME[lang]}: factual, at most two short sentences, no lists, no legal or medical advice, do not mention the context or sources.${lang === "de" ? ' Never use the imperative "Iss" (the voice of the app misreads it); write "Am besten isst du ..." instead.' : ""}
+Write the answer in ${LANGNAME[lang]}: factual, at most two short sentences, no lists, no legal or medical advice, do not mention the context or sources.${CF ? ' Use simple everyday words that a 12-year-old understands; no technical terms, no Latin. The answer must directly answer the QUESTION and make sense when it is read aloud on its own.' : ""}${lang === "de" ? ' Never use the imperative "Iss" (the voice of the app misreads it); write "Am besten isst du ..." instead.' : ""}
 Also write "frage": the question as a general FAQ question in ${LANGNAME[lang]}, without personal details (no names, no "my"), and "varianten": up to 3 short alternative phrasings in ${LANGNAME[lang]}.
 If the question is about the user's own data, appointments or contacts, or is not a real question, set "personal" to true.
 "quelle" is the id of the context item you used, e.g. "W1" or "H2".
@@ -216,6 +231,7 @@ Return only JSON: {"personal": false, "frage": "...", "varianten": ["..."], "ant
 // alles sicher passt") war zu streng: Sie lehnte auch richtige Antworten ab (Reisepass, Personalausweis).
 // Abgelehnte Antworten gehen nicht verloren: status pruefen, in der Übersicht mit "/ok 12" trotzdem freizugeben.
 async function verify(lang, land, question, answer, source) {
+  if (CF) return verifyCf(lang, land, question, answer, source);
   const out = await chat(`You check a short FAQ answer before it is published in an app. Look for these concrete problems:
 a) A fact in the ANSWER (a number, duration or rule) does not appear in the SOURCE.
 b) The QUESTION asks in general, but the ANSWER only covers a special type, subtype or exception.
@@ -228,6 +244,22 @@ Return only JSON: {"ok": true, "problem": "", "grund": "short reason in English"
     `QUESTION (${LANGNAME[lang]}): ${question}\n\nANSWER: ${answer}\n\nSOURCE: ${source}`);
   const grund = String((out && (out.grund || out.problem)) || "keine Rückmeldung").slice(0, 160);
   return { ok: !!out && out.ok === true, grund };
+}
+// Strengere Fassung für das große Modell. gebiet: eigene Fragen zu Gesundheit, Geld, Recht usw. werden damit verworfen
+const TABU = new Set(["health", "money", "law", "politics", "religion", "safety", "person"]);
+async function verifyCf(lang, land, question, answer, source) {
+  const out = await chat(`You are the strict final check for short answers that a family app reads aloud. Nobody checks after you. Reject when in doubt.
+Set "ok" to false if ANY of these is true:
+a) A fact in the ANSWER (number, duration, name, rule, cause) is not stated in the SOURCE.
+b) The ANSWER does not directly answer exactly this QUESTION, or answers it only for a special type, subtype, record or exception although the QUESTION is general.
+${land ? `c) The ANSWER is about another country than the one with the ISO code ${land}, or it only gives an EU or international rule although national rules differ.` : "c) The ANSWER only applies to one country although the QUESTION is general."}
+d) The ANSWER is vague ("it depends") or only repeats the question.
+e) The ANSWER contains a word that an ordinary person does not know (technical term, Latin), or it is not correct, natural ${LANGNAME[lang]}.
+f) The ANSWER contradicts what is generally known, or the fact changes often (prices, records, office holders, current numbers).
+"gebiet" is the subject of the QUESTION: "health" (body, illness, medicine, diet, first aid, also of pets), "money" (prices, taxes, contracts, insurance), "law" (rules, deadlines, documents, authorities), "politics", "religion", "safety" (poison, electricity, fire, chemicals, edible or poisonous plants and mushrooms, food safety), "person" (a living person) or "other".
+Return only JSON: {"ok": true, "gebiet": "other", "grund": "short reason in English"}`,
+    `QUESTION (${LANGNAME[lang]}): ${question}\n\nANSWER: ${answer}\n\nSOURCE: ${source}`);
+  return { ok: !!out && out.ok === true, gebiet: String((out && out.gebiet) || ""), grund: String((out && out.grund) || "keine Rückmeldung").slice(0, 160) };
 }
 // Hält die Antwort, was sie verspricht? Quelle vorhanden, beim Thema der Frage, Zahlen aus der Quelle, kurz.
 function checked(out, ctxItems, question, lang) {
@@ -255,10 +287,47 @@ function checked(out, ctxItems, question, lang) {
   return { frage, varianten, antwort: a, src, beleg };
 }
 
+// ---------- Eigene Fragen (--sammeln) ----------
+// Reihenfolge der Sprachen (de 40 %, el und en je 20 %, der Rest abwechselnd) und Themen; 23 Themen, damit jede Sprache mit der Zeit alle bekommt
+const REIHE = ["de", "el", "en", "de", "*", "de", "el", "en", "de", "*"], REST = ["es", "fr", "it", "nl", "pl", "pt", "tr"];
+const THEMEN = ["wild animals of Europe", "animals of the world (size, speed, age, habits)", "birds and insects", "the sea and its animals", "trees, flowers and garden plants", "fruit and vegetables: where they come from and how they grow",
+  "dishes and foods of the world: what they are made of", "spices, coffee, tea and chocolate: origin and making", "how everyday objects work", "who invented everyday things and when", "what everyday materials are made of (glass, paper, rubber, fabric)", "weather and seasons: why things happen",
+  "the sky, planets and the moon", "mountains, rivers, lakes and islands", "famous buildings and landmarks", "countries, capitals, flags and languages", "history that everybody has heard about", "festivals and customs: where they come from",
+  "music and instruments", "famous paintings, books and fairy tales with their (dead) authors", "sports and games: rules and origin", "words and expressions: meaning and origin", "cars, trains, ships and planes: how they work and history"];
+// Kennt der Fragenkatalog der App die Frage schon? Verglichen wie in der App
+const formen = {};
+function imKatalog(lang, q) {
+  const F = formen[lang] = formen[lang] || [...catalog(lang).values()].flatMap(r => r.f.map(f => W.tokens(f, lang))), t = W.tokens(q, lang);
+  return F.some(f => W.score(t, f) >= 0.6 && !W.clash(t, f));
+}
+const VERBOTEN = new Set(["gesundheit", "geld", "behoerden", "haustiere", "heylivo"]);
+async function denken(nr, existing) {
+  const tag = Math.floor(Date.now() / 86400000), k = tag * 7 + nr, r = REIHE[k % REIHE.length], lang = r === "*" ? REST[Math.floor(k / 5) % REST.length] : r, gebiet = THEMEN[k % THEMEN.length];
+  const out = await chat(`You collect questions that ordinary people ask a voice assistant at home. Write 15 different questions in natural, simple ${LANGNAME[lang]} about: ${gebiet}.
+Rules: short everyday questions (4 to 12 words) with one clear, lasting, factual answer that is written in the Wikipedia article you name. Mix well-known and less obvious ones. No question about health, body, medicine, diet, money, prices, law, rules of authorities, politics, religion, poison, dangerous things, living people, records, or anything that changes over time. No digits in the question. Each question must be understandable on its own.
+For each question name 1 or 2 titles of articles on ${lang}.wikipedia.org, written exactly as there, that contain the answer.
+Return only JSON: {"fragen": [{"frage": "...", "suche": ["title"]}]}`, `Seed: ${tag}-${nr}`, MODEL, 0.8);
+  const neu = [];
+  for (const x of Array.isArray(out && out.fragen) ? out.fragen : []) {
+    const q = String((x && x.frage) || "").replace(/\s+/g, " ").trim(), t = W.tokens(q, lang), n = q.split(" ").length;
+    if (n < 3 || n > 14 || q.length > 120 || /\d/.test(q) || !t.length || !sameLang(q, lang) || isJoke(q) || aboutHeylivo(q) || VERBOTEN.has(thema(lang, q)) || imKatalog(lang, q)) continue;
+    if (W.best(q, existing.filter(e => e.lang === lang), lang) || neu.some(g => W.score(t, g.tokens) >= 0.6 && !W.clash(t, g.tokens))) continue;
+    neu.push({ lang, land: null, tokens: t, texts: [q], ids: [], eigen: true, suche: (Array.isArray(x.suche) ? x.suche : []).map(s => String(s).slice(0, 100)).filter(Boolean).slice(0, 2) });
+  }
+  return neu;
+}
+// Bremse: hat die Sonntagsprüfung (automation/pruefung) in den letzten 7 Tagen eine schlechtere Sprache gemeldet?
+async function gebremst() {
+  const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;
+  if (!repo || !token) return !DRY;
+  const list = await getJSON(`https://api.github.com/repos/${repo}/issues?state=open&labels=livo-pruefung&per_page=20`, { headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" } });
+  return !Array.isArray(list) || list.some(x => Date.now() - new Date(x.created_at) < 7 * 86400000); // nicht zu lesen: lieber nicht sammeln
+}
+
 // ---------- Ablauf ----------
 async function main() {
   if (!DRY && !TOKEN) { log("WISSEN_TOKEN fehlt."); process.exit(1); }
-  const tags = MODEL.startsWith("@cf/") || await getJSON(OLLAMA + "/api/tags");
+  const tags = CF || await getJSON(OLLAMA + "/api/tags");
   if (!tags) { log("Ollama ist nicht erreichbar:", OLLAMA); process.exit(1); }
 
   // Fragen: gesammelte (Server-Funktion) und, mit --seed, die Startfragen
@@ -287,7 +356,7 @@ async function main() {
   for (const f of fragen) {
     const lang = LANGS.includes(f.lang) ? f.lang : "de", land = f.land || null, t = W.tokens(f.text, lang);
     if (!t.length) continue;
-    let g = groups.find(x => x.lang === lang && x.land === land && W.score(t, x.tokens) >= 0.6);
+    let g = groups.find(x => x.lang === lang && x.land === land && W.score(t, x.tokens) >= 0.6 && !W.clash(t, x.tokens));
     if (!g) groups.push(g = { lang, land, tokens: t, texts: [], ids: [] });
     g.texts.push(f.text);
     if (f.id != null) g.ids.push(f.id);
@@ -295,7 +364,22 @@ async function main() {
   groups.sort((a, b) => b.texts.length - a.texts.length);
   const done = [], neu = [], stats = { live: 0, keine: 0, abgelehnt: 0, persoenlich: 0, vorhanden: 0, gespraech: 0, witz: 0, heylivo: 0 };
 
-  for (const g of groups.slice(0, MAX)) {
+  const liste = groups.slice(0, MAX), eigen = { live: 0, weg: 0, runde: 0 };
+  let sammeln = SAMMELN;
+  if (sammeln && await gebremst()) { sammeln = false; log("Eigene Fragen: Pause, die Sonntagsprüfung hat etwas gemeldet."); }
+  for (let i = 0; ; i++) {
+    if (cfOut) break; // Tagesmenge verbraucht: der Rest kommt morgen
+    if (i >= liste.length || liste[i].eigen) {
+      if (!sammeln || eigen.live >= EIGEN_MAX || neurons >= NEURON_MAX) break;
+      while (i >= liste.length && eigen.runde < 12 && !cfOut) liste.push(...await denken(eigen.runde++, existing));
+      if (i >= liste.length) break;
+    }
+    const g = liste[i];
+    if (g.eigen) {
+      const r = await eigene(g, existing);
+      if (r) { neu.push(r); existing.push(r); eigen.live++; } else if (!cfOut) eigen.weg++;
+      continue;
+    }
     const q = g.texts.slice().sort((a, b) => g.texts.filter(x => x === b).length - g.texts.filter(x => x === a).length || a.length - b.length)[0];
     // schon bekannt (auch gelöschte und "keine"): nicht noch einmal
     const same = existing.filter(e => e.lang === g.lang && (!e.land || !g.land || e.land === g.land));
@@ -314,6 +398,8 @@ async function main() {
       stats.heylivo++; done.push(...g.ids); continue;
     }
     const kind = await suggest(g.lang, q, g.land, await toEnglish(g.lang, q));
+    if (cfOut) break; // mitten in der Frage: nichts merken, morgen noch einmal
+    if (cfFail) continue;
     if (kind.art === "persoenlich") { stats.persoenlich++; done.push(...g.ids); continue; }
     if (kind.art === "gespraech") {
       neu.push({ lang: g.lang, land: null, frage: W.clean(q), varianten: [], antwort: "", status: "keine", quelle: "gespraech" });
@@ -326,12 +412,15 @@ async function main() {
     (await wikipedia(g.lang, q, kind.suche)).forEach((art, i) =>
       items.push({ id: "W" + (i + 1), title: art.title, url: art.url, text: art.text }));
     const out = items.length ? await ask(g.lang, q, items) : null;
+    if (cfOut) break;
+    if (cfFail) continue;
     // persönlich ("Wann kommt meine Schwester?"): nichts speichern, nur die Frage löschen
     if (out && out.personal === true) { stats.persoenlich++; done.push(...g.ids); continue; }
     const res = checked(out, items, q, g.lang);
     if (TEST) log(`· ${q} | ${kind.suche.join(" / ")} | Quellen: ${items.map(x => x.title || "heylivo").join(", ")} | ${out ? JSON.stringify(out.antwort) : "keine Antwort"} | ${res ? "geprüft" : "abgelehnt"}`);
     // zweite Prüfung durch das Sprachmodell (verify) - erst dann geht die Antwort von selbst in die App
     const ok = res ? await verify(g.lang, g.land, q, res.antwort, res.src.text) : null;
+    if (cfFail) continue; // Prüfung ohne Rückmeldung: auch morgen noch einmal
     if (ok && ok.ok && issFalsch(g.lang, res.antwort)) { ok.ok = false; ok.grund = ISS_GRUND; }
     if (res) {
       // bestanden: live (in der App); von der zweiten Prüfung abgelehnt: pruefen - nicht in der App, aber in der
@@ -354,6 +443,7 @@ async function main() {
   }
   log(`Ergebnis: ${stats.live} neue Antworten (in der App), ${stats.abgelehnt} von der zweiten Prüfung zurückgehalten (in der Übersicht, mit /ok freizugeben), ${stats.keine} ohne sichere Antwort, ${stats.gespraech} Unterhaltung (für den Monatslauf vorgemerkt), ${stats.witz} Witze (nicht beantwortet), ${stats.heylivo} über heylivo (vorgemerkt), ${stats.persoenlich} persönlich (nicht gespeichert), ${stats.vorhanden} schon vorhanden.`);
 
+  if (SAMMELN) log(`Eigene Fragen: ${eigen.live} neue Antworten (in der App), ${eigen.weg} verworfen, ${eigen.runde} Runden.`);
   if (neurons) log(`Neurons: ${Math.round(neurons)}`);
   const live = neu.filter(e => e.status === "live"), held = neu.filter(e => e.status === "pruefen");
   if (DRY) {
@@ -362,9 +452,19 @@ async function main() {
     for (const e of held) log(`\n[${e.lang}${e.land ? "/" + e.land : ""}] ${e.frage}\n  ✗ ${e.antwort}\n  Grund: ${e.grund}`);
     return;
   }
-  const saved = neu.length || done.length ? await fn("POST", { neu: neu.map(({ beleg, grund, ...e }) => e), erledigt: done }) : {};
+  const saved = neu.length || done.length ? await fn("POST", { neu: neu.map(({ beleg, grund, eigen, ...e }) => e), erledigt: done }) : {};
   if (!saved) { log("Eintragen fehlgeschlagen."); process.exit(1); }
   await overview(live, held, saved.neu || [], stats.heylivo, luecken(existing));
+}
+
+// Eine eigene Frage beantworten: nur Wikipedia, alle Prüfungen, sonst null
+async function eigene(g, existing) {
+  const q = g.texts[0], items = (await wikipedia(g.lang, q, g.suche)).map((art, i) => ({ id: "W" + (i + 1), title: art.title, url: art.url, text: art.text }));
+  const res = items.length ? checked(await ask(g.lang, q, items), items, q, g.lang) : null;
+  if (!res || res.antwort.length > 260 || /[[\]ˈ]/.test(res.antwort) || !sameLang(res.antwort, g.lang) || issFalsch(g.lang, res.antwort)) return null;
+  const ok = await verify(g.lang, null, q, res.antwort, res.src.text);
+  if (!ok.ok || !ok.gebiet || TABU.has(ok.gebiet)) return null;
+  return { lang: g.lang, land: null, frage: W.clean(q), varianten: res.varianten, antwort: res.antwort, quelle: `Wikipedia – ${res.src.title}`, quelle_url: res.src.url, status: "live", beleg: res.beleg, grund: "", eigen: true };
 }
 
 // ---------- Rückmeldungen aus der App (app/lernen.js, seit 26.12.2026) ----------
@@ -545,7 +645,8 @@ async function overview(live, held, ids, about = 0, fehlt = []) {
       `Supabase → Table Editor → \`livo_wissen\` → Filter \`quelle\` = \`heylivo\`.` : "") +
     (fehlt.length ? `\n\n## Was Livo noch fehlt\n\nFragen der letzten 90 Tage ohne sichere Antwort, ungefähr nach Thema sortiert. Du musst nichts tun. Sag Claude Code „Schließe die Lücken von Livo“, dann kommen passende Antworten in den Fragenkatalog.\n\n` +
       `| Thema | Fragen | Sprachen |\n|---|---|---|\n${fehlt.map(x => `| ${x.thema} | ${x.n} | ${x.sprachen} |`).join("\n")}` : "") +
-    (live.length ? `\n\n## In der App\n\n${live.map(item).join("\n\n---\n\n")}` : "") +
+    (live.some(e => !e.eigen) ? `\n\n## In der App\n\n${live.filter(e => !e.eigen).map(item).join("\n\n---\n\n")}` : "") +
+    (live.some(e => e.eigen) ? `\n\n## Selbst dazugelernt\n\nDiese Fragen hat sich Livo selbst gestellt und mit Wikipedia beantwortet.\n\n${live.filter(e => e.eigen).map(e => `- **Nr. ${idOf(e)}** (${e.lang}) ${one(e.frage)} → ${one(e.antwort)} [${one(e.quelle)}](${e.quelle_url})`).join("\n")}` : "") +
     (held.length ? `\n\n## Nicht in der App (von der zweiten Prüfung zurückgehalten)\n\nFreiwillig: Ist eine davon doch richtig, kommentiere \`/ok 12\` – ` +
       `dann kommt sie in die App. Sonst verfällt sie nach 90 Tagen.\n\n${held.map(item).join("\n\n---\n\n")}` : "");
   await weekly("Livo-Wissen", live.length, `Livo-Wissen: ${live.length} neue Antworten in Frag Livo${held.length ? `, ${held.length} zurückgehalten` : ""}${about ? `, ${about} über heylivo` : ""} (${day})`, body);
@@ -629,7 +730,7 @@ async function deepl(texte, ziel) {
 }
 // Frage auf Englisch (Hilfe beim Sortieren); ohne Schlüssel oder wenn DeepL nicht antwortet: null
 async function toEnglish(lang, q) {
-  if (lang === "en" || !TOKEN) return null;
+  if (lang === "en" || !TOKEN || CF) return null; // das große Modell versteht alle Sprachen selbst
   const t = await deepl([q], "en");
   return t ? t[0] : null;
 }

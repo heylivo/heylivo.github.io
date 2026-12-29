@@ -54,8 +54,15 @@ Deno.serve(async (req) => {
   if (req.method === 'GET' && url.searchParams.get('eintraege')) {
     // "keine Antwort" und nicht freigegebene Vorschläge nach 90 Tagen vergessen - dann kann der Ablauf die Frage neu versuchen
     await db.from('livo_wissen').delete().in('status', ['keine', 'pruefen']).lt('erstellt', new Date(Date.now() - 90 * 86400000).toISOString());
-    const { data, error } = await db.from('livo_wissen').select('id,lang,land,frage,varianten,status,quelle,erstellt').limit(20000);
-    return error ? json({ error: error.message }, 500) : json({ eintraege: data });
+    // in Teilen zu 1000 (mehr gibt die Datenbank auf einmal nicht her)
+    const all: unknown[] = [];
+    for (;;) {
+      const { data, error } = await db.from('livo_wissen').select('id,lang,land,frage,varianten,status,quelle,erstellt').order('id').range(all.length, all.length + 999);
+      if (error) return json({ error: error.message }, 500);
+      all.push(...(data ?? []));
+      if (!data || data.length < 1000 || all.length >= 50000) break;
+    }
+    return json({ eintraege: all });
   }
   if (req.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
 

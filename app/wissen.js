@@ -57,17 +57,25 @@
     return n / Math.max(a.length, b.length);
   }
   // bester Eintrag und wie gut er passt (Frage oder eine ihrer Varianten)
-  function bestOf(q, list, l) {
+  // Andere Frage trotz gleicher Wörter? "Wie schnell läuft ein Gepard?" / "... ein Strauß?": jede hat ein eigenes Wort (seit 29.12.2026).
+  // hund/hunde, katze/katzen gelten als gleich
+  function clash(a, b) {
+    function alike(x, y) { return x === y || (Math.min(x.length, y.length) >= 4 && (x.indexOf(y) === 0 || y.indexOf(x) === 0)); }
+    function own(x, y) { return x.some(function (w) { return !y.some(function (v) { return alike(w, v); }); }); }
+    return own(a, b) && own(b, a);
+  }
+  // strict: nur Formulierungen ohne clash
+  function bestOf(q, list, l, strict) {
     var qt = tokens(q, l), top = null, s = 0;
     (list || []).forEach(function (e) {
       [e.frage].concat(e.varianten || []).forEach(function (f) {
-        var v = score(qt, tokens(f, l));
-        if (v > s) { s = v; top = e; }
+        var ft = tokens(f, l), v = score(qt, ft);
+        if (v > s && !(strict && clash(qt, ft))) { s = v; top = e; }
       });
     });
     return { e: top, s: s };
   }
-  function best(q, list, l) { var b = bestOf(q, list, l); return b.s >= 0.6 ? b.e : null; }
+  function best(q, list, l) { var b = bestOf(q, list, l, true); return b.s >= 0.6 ? b.e : null; }
   function country() {
     try { var c = typeof holidayCountry === "function" ? holidayCountry() : ""; if (c) return c; } catch (e) {}
     return typeof HOLIDAY_DEFAULT !== "undefined" ? HOLIDAY_DEFAULT[lang()] || "" : "";
@@ -80,13 +88,18 @@
     try { var c = JSON.parse(localStorage.getItem(key) || "null"); if (c && c.at > Date.now() - TTL && Array.isArray(c.rows)) { rows = { l: l, list: c.rows }; return; } } catch (e) {}
     if (!db || busy) return;
     busy = true;
-    db.from("livo_wissen").select("id,land,frage,varianten,antwort,quelle,quelle_url").eq("lang", l).eq("status", "live").limit(5000)
-      .then(function (r) {
-        busy = false;
-        if (r.error || !Array.isArray(r.data)) return;
-        rows = { l: l, list: r.data };
-        try { localStorage.setItem(key, JSON.stringify({ at: Date.now(), rows: r.data })); } catch (e) {}
-      }, function () { busy = false; });
+    // in Teilen zu 1000 (mehr gibt die Datenbank auf einmal nicht her), älteste zuerst
+    (function part(list) {
+      db.from("livo_wissen").select("id,land,frage,varianten,antwort,quelle,quelle_url").eq("lang", l).eq("status", "live").order("id").range(list.length, list.length + 999)
+        .then(function (r) {
+          if (r.error || !Array.isArray(r.data)) { busy = false; return; }
+          list = list.concat(r.data);
+          if (r.data.length === 1000 && list.length < 10000) return part(list);
+          busy = false;
+          rows = { l: l, list: list };
+          try { localStorage.setItem(key, JSON.stringify({ at: Date.now(), rows: list })); } catch (e) {}
+        }, function () { busy = false; });
+    })([]);
   }
 
   // Frage kürzen, bevor sie die App verlässt: ohne Zahlen, E-Mail, Links, gemerkten Vornamen, Namen aus den eigenen Fristen
@@ -162,11 +175,13 @@
   // Bedeutungssuche (ml.js): Antworten der Wissensdatenbank mit bis zu 3 Formulierungen, damit auch die neuen Antworten jeder
   // Woche gefunden werden. near = Antwort zu Platz und Ähnlichkeit, nur bei sehr ähnlicher Frage
   var shown = [];
-  function forms() { shown = entries().slice(-300); return shown.map(function (e) { return [e.frage].concat(e.varianten || []).slice(0, 3); }); }
+  function forms() { shown = entries().slice(-500); return shown.map(function (e) { return [e.frage].concat(e.varianten || []).slice(0, 3); }); }
+  // Wörter passen: genug gleiche, und bei einem fremden Wort auf beiden Seiten nur mit klarer Ähnlichkeit (Telefon/Radio erfunden: 0,74)
+  function fits(text, e, l, min, sim) { return sim >= 0.88 || (bestOf(text, [e], l).s >= min && (sim >= 0.78 || bestOf(text, [e], l, true).s >= min)); }
   function near(text, l) {
     var m = livoMl.get(text), h = m && m.db && m.db[0], e = h && shown[h[0]];
     if (!e || !e.antwort || h[1] < 0.72) return null;
-    return h[1] >= 0.88 || bestOf(text, [e], l).s >= 0.4 ? give(e, l) : null;
+    return fits(text, e, l, 0.4, h[1]) ? give(e, l) : null;
   }
 
   root.livoWissen = {
@@ -175,14 +190,14 @@
     early: function (text) {
       var l = lang(), m = root.livoMl && livoMl.get(text), h = m && m.db && m.db[0], e = h && shown[h[0]];
       if (!e || !e.antwort || e.quelle === "gespraech" || h[1] < 0.73 || simple(text).split(" ").length < 4 || (MINE[l] || MINE.en).test(simple(text))) return null;
-      return h[1] >= 0.88 || bestOf(text, [e], l).s >= 0.25 ? give(e, l) : null;
+      return fits(text, e, l, 0.25, h[1]) ? give(e, l) : null;
     },
     // Ähnliche Frage für "Meinst du: …?" (katalog.js) - nie bei persönlichen Fragen, nie Unterhaltung
     meant: function (text, min) {
       var l = lang(), m = livoMl.get(text), h = m && m.db && m.db[0], e = h && shown[h[0]];
       return e && e.antwort && e.quelle !== "gespraech" && h[1] >= min && !(MINE[l] || MINE.en).test(simple(text)) ? { q: e.frage, s: h[1] } : null;
     },
-    db: client, report: report, pet: pet, load: load, tokens: tokens, score: score, best: best, simple: simple, clean: clean,
+    db: client, report: report, pet: pet, load: load, tokens: tokens, score: score, clash: clash, best: best, simple: simple, clean: clean,
     // Antwort aus der Datenbank (Quelle in livoSource für app.js) - sonst null, und die Frage wird gemeldet
     // other = letzte Suche vor dem Melden (Bedeutungssuche im Fragenkatalog, greeting.js)
     reply: function (text, other) {
@@ -202,7 +217,7 @@
     sure: function (text) {
       var l = lang();
       if ((MINE[l] || MINE.en).test(simple(text))) return null;
-      var b = bestOf(text, entries(), l);
+      var b = bestOf(text, entries(), l, true);
       return b.e && b.e.antwort && b.s >= 0.85 ? give(b.e, l) : null;
     }
   };
