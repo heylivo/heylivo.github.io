@@ -203,7 +203,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Penicilline
 
 1336 Qui a peint la Joconde ?
-~ Mona Lisa | la Joconde | où se trouve la Joconde
+~ Mona Lisa | la Joconde | où se trouve la Joconde | quel âge a la joconde | où est la joconde
 = Léonard de Vinci, au début du XVIe siècle. Le tableau est au Louvre, à Paris.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mona_Lisa
@@ -563,7 +563,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
 
 1397 Qui était Mozart ?
-~ Mozart | œuvres de Mozart | La Flûte enchantée
+~ Mozart | œuvres de Mozart | La Flûte enchantée | où est né mozart
 = Un compositeur de Salzbourg, il a vécu de 1756 à 1791. On connaît par exemple « La Flûte enchantée » et la « Petite musique de nuit ».
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
@@ -5848,7 +5848,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 4285 La Lune est-elle plus grande que la Terre ?
-~ quelle est la taille de la lune
+~ la terre est-elle plus grande que la lune
 = Non, elle est bien plus petite. Elle mesure environ 3 500 kilomètres de diamètre, un peu plus d'un quart de la Terre.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
@@ -12843,5 +12843,35 @@
 5464 Quel est le mois le plus froid ?
 ~ mois le plus froid | mois le plus chaud
 = En général janvier. Les plus chauds sont juillet et août. Au sud de l'équateur, c'est l'inverse.
+> -
+# Tipp
+
+5472 Qui a construit la tour Eiffel ?
+~ quel âge a la tour eiffel | quand a été construite la tour eiffel
+= L'entreprise de Gustave Eiffel, de 1887 à 1889, pour l'Exposition universelle de Paris.
+> -
+# Tipp
+
+5473 Où vivent les hérissons ?
+~ où vit le hérisson
+= Dans presque toute l'Europe, dans les haies, en lisière de bois et dans les jardins avec des feuilles. Ils sortent la nuit et dorment le jour dans leur nid.
+> -
+# Tipp
+
+5475 De combien de vitamine C ai-je besoin par jour ?
+~ combien de vitamine c par jour | besoin en vitamine c
+= Selon l'UE, environ 95 milligrammes par jour pour les femmes et 110 pour les hommes. Un demi-poivron rouge ou deux kiwis suffisent en général.
+> -
+# Tipp
+
+5474 Quelle est la taille de la Lune ?
+~ diamètre de la lune | taille de la lune
+= Environ 3 500 kilomètres de diamètre, un peu plus du quart de la Terre.
+> -
+# Tipp
+
+5476 De combien de vitamine D ai-je besoin par jour ?
+~ combien de vitamine d par jour | besoin en vitamine d
+= Dans l'UE, on conseille 15 microgrammes par jour. La peau en produit beaucoup au soleil. De fortes doses, seulement sur avis médical.
 > -
 # Tipp

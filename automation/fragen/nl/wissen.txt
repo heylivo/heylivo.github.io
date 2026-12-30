@@ -203,7 +203,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Penicilline
 
 1336 Wie heeft de Mona Lisa geschilderd?
-~ schilder van de Mona Lisa | Mona Lisa | waar hangt de Mona Lisa | wie schilderde de Mona Lisa
+~ schilder van de Mona Lisa | Mona Lisa | waar hangt de Mona Lisa | wie schilderde de Mona Lisa | hoe oud is de mona lisa
 = Leonardo da Vinci, aan het begin van de 16e eeuw. Het schilderij hangt in het Louvre in Parijs.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mona_Lisa
@@ -563,7 +563,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
 
 1397 Wie was Mozart?
-~ Mozart | Wolfgang Amadeus Mozart | muziek van Mozart
+~ Mozart | Wolfgang Amadeus Mozart | muziek van Mozart | waar is mozart geboren
 = Een componist uit Salzburg, hij leefde van 1756 tot 1791. Bekend zijn bijvoorbeeld “Die Zauberflöte” en “Eine kleine Nachtmusik”.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
@@ -5855,7 +5855,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 4285 Is de maan groter dan de aarde?
-~ hoe groot is de maan
+~ is de aarde groter dan de maan
 = Nee, ze is veel kleiner. De maan is ongeveer 3.500 kilometer breed, iets meer dan een kwart van de aarde.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
@@ -7853,7 +7853,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
 
 4631 Wanneer is Mozart geboren?
-~ wanneer stierf Mozart
+~ wanneer stierf Mozart | wanneer is mozart gestorven
 = Geboren op 27 januari 1756, gestorven op 5 december 1791.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
@@ -12903,5 +12903,35 @@
 5464 Wat is de koudste maand?
 ~ koudste maand | warmste maand
 = Meestal januari. Het warmst is het meestal in juli. Ten zuiden van de evenaar is het andersom.
+> -
+# Tipp
+
+5472 Wie heeft de Eiffeltoren gebouwd?
+~ hoe oud is de eiffeltoren | wanneer is de eiffeltoren gebouwd | wie bouwde de eiffeltoren
+= Het bedrijf van Gustave Eiffel, van 1887 tot 1889 voor de wereldtentoonstelling in Parijs.
+> -
+# Tipp
+
+5473 Waar leven egels?
+~ waar woont een egel | waar leeft een egel
+= In bijna heel Europa, in heggen, aan bosranden en in tuinen met bladeren en struiken. 's Nachts gaan ze op pad, overdag slapen ze in hun nest.
+> -
+# Tipp
+
+5475 Hoeveel vitamine C heb ik per dag nodig?
+~ hoeveel vitamine c heb ik nodig | dagelijkse hoeveelheid vitamine c
+= Volgens de EU ongeveer 95 milligram per dag voor vrouwen en 110 voor mannen. Een halve rode paprika of twee kiwi's is meestal al genoeg.
+> -
+# Tipp
+
+5474 Hoe groot is de maan?
+~ diameter van de maan | grootte van de maan
+= Ongeveer 3.500 kilometer in doorsnee, iets meer dan een kwart van de aarde.
+> -
+# Tipp
+
+5476 Hoeveel vitamine D heb ik per dag nodig?
+~ hoeveel vitamine d heb ik nodig | dagelijkse hoeveelheid vitamine d
+= In de EU adviseert men 15 microgram per dag. Je huid maakt veel zelf in de zon. Hoge doses alleen op advies van je arts.
 > -
 # Tipp

@@ -203,7 +203,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Penicilline
 
 1336 Chi ha dipinto la Gioconda?
-~ Monna Lisa | pittore della Gioconda | dove si trova la Gioconda
+~ Monna Lisa | pittore della Gioconda | dove si trova la Gioconda | quanti anni ha la gioconda | dov'è la gioconda
 = Leonardo da Vinci, all’inizio del XVI secolo. Il quadro è al Louvre di Parigi.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mona_Lisa
@@ -563,7 +563,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
 
 1397 Chi era Mozart?
-~ Mozart opere | Wolfgang Amadeus Mozart | il flauto magico
+~ Mozart opere | Wolfgang Amadeus Mozart | il flauto magico | dove è nato mozart
 = Un compositore di Salisburgo, visse dal 1756 al 1791. Sono famosi per esempio «Il flauto magico» e «Piccola serenata notturna».
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
@@ -5860,7 +5860,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 4285 La Luna è più grande della Terra?
-~ quanto è grande la luna
+~ la terra è più grande della luna
 = No, è molto più piccola. Ha un diametro di circa 3.500 chilometri, poco più di un quarto della Terra.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
@@ -12937,5 +12937,35 @@
 5464 Qual è il mese più freddo?
 ~ mese più freddo | mese più caldo
 = Di solito gennaio. I più caldi sono luglio e agosto. A sud dell'equatore è il contrario.
+> -
+# Tipp
+
+5472 Chi ha costruito la Torre Eiffel?
+~ quanti anni ha la torre eiffel | quando è stata costruita la torre eiffel
+= L'impresa di Gustave Eiffel, dal 1887 al 1889, per l'Esposizione universale di Parigi.
+> -
+# Tipp
+
+5473 Dove vivono i ricci?
+~ dove vive il riccio
+= In quasi tutta l'Europa, tra le siepi, ai margini dei boschi e nei giardini con foglie e cespugli. Escono di notte e di giorno dormono nel nido.
+> -
+# Tipp
+
+5475 Quanta vitamina C serve al giorno?
+~ quanta vitamina c mi serve | fabbisogno di vitamina c
+= Secondo l'UE circa 95 milligrammi al giorno per le donne e 110 per gli uomini. Mezzo peperone rosso o due kiwi di solito bastano.
+> -
+# Tipp
+
+5474 Quanto è grande la Luna?
+~ diametro della luna | grandezza della luna
+= Ha un diametro di circa 3.500 chilometri, poco più di un quarto della Terra.
+> -
+# Tipp
+
+5476 Quanta vitamina D serve al giorno?
+~ quanta vitamina d mi serve | fabbisogno di vitamina d
+= Nell'UE si consigliano 15 microgrammi al giorno. La pelle ne produce molta al sole. Dosi alte solo su consiglio del medico.
 > -
 # Tipp

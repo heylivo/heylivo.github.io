@@ -203,7 +203,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Penicilline
 
 1336 ¿Quién pintó la Mona Lisa?
-~ la Gioconda | dónde está la Mona Lisa | autor de la Gioconda
+~ la Gioconda | dónde está la Mona Lisa | autor de la Gioconda | cuántos años tiene la mona lisa
 = Leonardo da Vinci, a principios del siglo XVI. El cuadro está en el Louvre, en París.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mona_Lisa
@@ -563,7 +563,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
 
 1397 ¿Quién fue Mozart?
-~ Mozart | obras de Mozart | compositor de La flauta mágica
+~ Mozart | obras de Mozart | compositor de La flauta mágica | dónde nació mozart
 = Un compositor de Salzburgo que vivió de 1756 a 1791. Son famosas, por ejemplo, «La flauta mágica» y la «Pequeña serenata nocturna».
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
@@ -5836,7 +5836,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 4285 ¿La Luna es más grande que la Tierra?
-~ qué tamaño tiene la luna | cómo de grande es la luna
+~ la tierra es más grande que la luna
 = No, es mucho más pequeña. Mide unos 3.500 kilómetros de diámetro, algo más de un cuarto de la Tierra.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
@@ -12850,5 +12850,35 @@
 5464 ¿Cuál es el mes más frío?
 ~ mes más frío | mes más caluroso
 = En España suele ser enero. Los más calurosos son julio y agosto. Al sur del ecuador es al revés.
+> -
+# Tipp
+
+5472 ¿Quién construyó la Torre Eiffel?
+~ cuántos años tiene la torre eiffel | cuándo se construyó la torre eiffel
+= La empresa de Gustave Eiffel, de 1887 a 1889, para la Exposición Universal de París.
+> -
+# Tipp
+
+5473 ¿Dónde viven los erizos?
+~ dónde vive el erizo
+= En casi toda Europa, entre setos, al borde del bosque y en jardines con hojas y arbustos. Salen de noche y de día duermen en su nido.
+> -
+# Tipp
+
+5475 ¿Cuánta vitamina C necesito al día?
+~ cuánta vitamina c necesito | dosis diaria de vitamina c
+= Las mujeres unos 95 miligramos al día y los hombres unos 110. Medio pimiento rojo o dos kiwis suelen bastar.
+> -
+# Tipp
+
+5474 ¿Qué tamaño tiene la Luna?
+~ cómo de grande es la luna | diámetro de la luna
+= Tiene unos 3.500 kilómetros de diámetro, algo más de la cuarta parte de la Tierra.
+> -
+# Tipp
+
+5476 ¿Cuánta vitamina D necesito al día?
+~ cuánta vitamina d necesito | dosis diaria de vitamina d
+= En la UE se aconsejan 15 microgramos al día. La piel fabrica mucha con el sol. Dosis altas, solo si lo dice el médico.
 > -
 # Tipp

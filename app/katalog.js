@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 166; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 167; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -806,12 +806,24 @@
   var ASKWHY = /^(?:(?:und|aber|and|but|και|y|et|e|en|a|ve) )?(?:warum|wieso|weshalb|why|how come|γιατι|por que|pourquoi|perche|waarom|dlaczego|czemu|porque|neden|nicin|niye)(?= )/,
     CAUSE = /(?:^|[^\p{L}])(?:weil|darum|deshalb|deswegen|daher|dadurch|damit|wegen|denn|liegt|lieg[et]n|kommt von|sorgt|sorgen|because|so that|that's why|that is why|due to|caused?|causes|so it|so they|so the|comes from|makes|γιατί|επειδή|γι' αυτό|γι’ αυτό|έτσι|ώστε|λόγω|φταίει|οφείλεται|porque|por eso|así|debido|para que|causa|se debe|parce|car|donc|c'est pourquoi|ainsi|pour que|à cause|vient de|dû|due|perché|quindi|così|per questo|perciò|dipende|colpa|omdat|daardoor|daarom|want|zodat|door|komt|bo|ponieważ|dlatego|więc|dzięki|przez|aby|żeby|bierze|assim|por isso|deve-se|para|çünkü|bu yüzden|böylece|için|nedeni|yüzünden|sayesinde|olduğundan|diye)(?!\p{L})/iu;
   var guessing = false;
+  // "Wie viel Vitamin D brauche ich?" nie mit Vitamin C beantworten (30.12.2026): der Buchstabe muss im Eintrag vorkommen
+  function vita(t) {
+    var o = [], R = /(?:vitamin\S*|witamin\S*|βιταμιν\S*) ([a-ekα-ε]\d{0,2})(?= |$)|(?:^| )([a-ek]\d{0,2}) vitamin/g, m;
+    while ((m = R.exec(simple(t)))) o.push(m[1] || m[2]);
+    return o;
+  }
+  function vitBad(q, r) {
+    var a = vita(q), b;
+    if (!a.length) return false;
+    b = vita(r.f.join(" . ") + " . " + r.a);
+    return b.length > 0 && !a.some(function (x) { return b.indexOf(x) >= 0; });
+  }
   function whyBad(q, r) {
     var s = simple(q), d = data[lang()];
     if (guessing || !ASKWHY.test(s) || (d && d.exact[s] === r)) return false;
     return !r.f.some(function (f) { return ASKWHY.test(simple(f)); }) && !CAUSE.test(r.a);
   }
-  function free(r) { return r && ((askedNow && whyBad(askedNow, r)) || (root.livoLern && livoLern.blocked("k", r.i)) || barred(r) || (askedNow && root.livoAlltag && livoAlltag.odd(askedNow, r.f, r.a)) || (askedNow && root.livoWoOther && livoWoOther(askedNow, r.f, r.a))) ? null : r; } // odd: "größer als" kommt im Eintrag nicht vor
+  function free(r) { return r && ((askedNow && (whyBad(askedNow, r) || vitBad(askedNow, r))) || (root.livoLern && livoLern.blocked("k", r.i)) || barred(r) || (askedNow && root.livoAlltag && livoAlltag.odd(askedNow, r.f, r.a)) || (askedNow && root.livoWoOther && livoWoOther(askedNow, r.f, r.a))) ? null : r; } // odd: "größer als" kommt im Eintrag nicht vor
   // Von vielen abgelehnt (automation/wissen/livo_wissen.mjs schreibt fragen/sperre.json): { de: [["frage", 39]] }
   var ban = null, askedNow = "";
   function barred(r) {

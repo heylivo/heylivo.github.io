@@ -1,0 +1,36 @@
+// Test für app/bezug.js: node automation/fragen/bezug.test.mjs - [Sprache, letzte Frage, neue Frage, erwartet] ("" = bleibt, wie sie ist)
+import fs from "node:fs"; import path from "node:path"; import { fileURLToPath } from "node:url";
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+(0, eval)(fs.readFileSync(path.join(HERE, "../../app/bezug.js"), "utf8"));
+const T = [
+  ["de", "wer war mozart", "wie hoch ist der eiffelturm", ""], ["de", "wer war mozart", "wie weit ist der mond weg", ""], ["de", "wer war mozart", "wo wohnt die königin", ""], ["en", "who was mozart", "how far is the moon", ""], ["es", "quién fue mozart", "dónde está la torre eiffel", ""], ["fr", "qui était mozart", "où est la tour eiffel", ""], ["it", "chi era mozart", "dov'è la torre eiffel", ""], ["pl", "kim był mozart", "gdzie jest wieża eiffla", ""], ["tr", "mozart kimdir", "eyfel kulesi nerede", ""], ["el", "ποιος ήταν ο μότσαρτ", "πού είναι ο πύργος του άιφελ", ""], ["pt", "quem foi mozart", "onde está a torre eiffel", ""], ["nl", "wie was mozart", "waar staat de eiffeltoren", ""],
+  ["de", "was ist die mona lisa", "wo hängt sie", "wo hängt die mona lisa"], ["de", "Was ist die Mona Lisa?", "Wer hat sie gemalt?", "wer hat die mona lisa gemalt"], ["de", "wer war mozart", "wann ist er geboren", "wann ist mozart geboren"],
+  ["de", "wie hoch ist der eiffelturm", "wer hat ihn gebaut", "wer hat den eiffelturm gebaut"], ["de", "wie hoch ist der eiffelturm", "wo steht er", "wo steht der eiffelturm"], ["de", "wie weit ist der mond weg", "wie groß ist er", "wie groß ist der mond"],
+  ["de", "wie weit ist der mond weg", "kann man darauf leben", "kann man auf dem mond leben"], ["de", "was fressen igel", "wie alt werden sie", "wie alt werden igel"], ["de", "was fressen igel", "wo leben sie", "wo leben igel"], ["de", "was ist ein pinguin", "kann er fliegen", "kann ein pinguin fliegen"],
+  ["de", "was ist vitamin c", "wo ist es drin", "wo ist vitamin c drin"], ["de", "was ist vitamin c", "wie viel brauche ich davon", "wie viel vitamin c brauche ich"], ["de", "wer hat die mona lisa gemalt", "wo hängt sie", "wo hängt die mona lisa"], ["de", "wie weit ist der mond weg", "wie alt ist sie", ""],
+  ["de", "was ist die mona lisa", "wie spät ist es", ""], ["de", "wie viele bundesländer hat deutschland", "regnet es", ""], ["de", "wann hat oma geburtstag", "wann ist weihnachten", ""], ["de", "wie alt bist du", "wo wohnst du", ""], ["de", "was kann ich heute kochen", "wie lange dauert es", ""],
+  ["en", "what is the mona lisa", "where is it", "where is the mona lisa"], ["en", "what is the mona lisa", "who painted it", "who painted the mona lisa"], ["en", "who was mozart", "when was he born", "when was mozart born"], ["en", "what do hedgehogs eat", "how long do they live", "how long do hedgehogs live"],
+  ["en", "how far is the moon", "how big is it", "how big is the moon"], ["en", "how tall is the eiffel tower", "is it cold", ""], ["en", "what is the mona lisa", "what time is it", ""], ["en", "what is a penguin", "can it fly", "can a penguin fly"],
+  ["nl", "wat is de mona lisa", "waar hangt ze", "waar hangt de mona lisa"], ["nl", "wat eten egels", "hoe oud worden ze", "hoe oud worden egels"], ["nl", "wie was mozart", "wanneer is hij geboren", "wanneer is mozart geboren"],
+  ["es", "qué es la mona lisa", "dónde está", "dónde está la mona lisa"], ["es", "¿Quién fue Mozart?", "¿Cuándo nació?", "cuándo nació mozart"], ["es", "qué comen los erizos", "cuánto viven", "cuánto viven los erizos"], ["es", "qué es la mona lisa", "quién la pintó", "quién pintó la mona lisa"],
+  ["pt", "o que é a mona lisa", "onde está", "onde está a mona lisa"], ["pt", "quem foi mozart", "quando nasceu", "quando nasceu mozart"], ["pt", "o que comem os ouriços", "quanto tempo vivem", "quanto tempo vivem os ouriços"],
+  ["it", "cos'è la gioconda", "dov'è", "dov'è la gioconda"], ["it", "chi era mozart", "quando è nato", "quando è nato mozart"], ["it", "cosa mangiano i ricci", "quanto vivono", "quanto vivono i ricci"], ["it", "cos'è la gioconda", "chi l'ha dipinta", "chi ha dipinto la gioconda"],
+  ["fr", "qu'est-ce que la joconde", "où est-elle", "où est la joconde"], ["fr", "qui était mozart", "quand est-il né", "quand est né mozart"], ["fr", "que mangent les hérissons", "combien de temps vivent-ils", "combien de temps vivent les hérissons"], ["fr", "qu'est-ce que la joconde", "qui l'a peinte", "qui a peint la joconde"],
+  ["pl", "co to jest mona lisa", "gdzie wisi", "gdzie wisi mona lisa"], ["pl", "kim był mozart", "kiedy się urodził", "kiedy się urodził mozart"], ["pl", "co jedzą jeże", "jak długo żyją", "jak długo żyją jeże"],
+  ["el", "τι είναι η μόνα λίζα", "πού βρίσκεται", "πού βρίσκεται η μόνα λίζα"], ["el", "ποιος ήταν ο μότσαρτ", "πότε γεννήθηκε", "πότε γεννήθηκε ο μότσαρτ"], ["el", "τι τρώνε οι σκαντζόχοιροι", "πόσο ζουν", "πόσο ζουν οι σκαντζόχοιροι"],
+  ["tr", "mona lisa nedir", "nerede", "mona lisa nerede"], ["tr", "mozart kimdir", "ne zaman doğdu", "mozart ne zaman doğdu"], ["tr", "kirpiler ne yer", "nerede yaşar", "kirpiler nerede yaşar"]
+];
+let bad = 0;
+{ // dritte Frage zum selben Thema, auch wenn Livo die zweite nicht wusste
+  livoBezug("wo hängt sie", { q: "was ist die mona lisa", kind: "katalog", at: Date.now() }, "de");
+  const r = livoBezug("wer hat sie gemalt", { q: "wo hängt sie", kind: "help:miss", at: Date.now() }, "de");
+  if (r !== "wer hat die mona lisa gemalt?") { bad++; console.log("FALSCH: dritte Frage ->", r); }
+}
+for (const [l, a, b, w] of T) {
+  const r = livoBezug(b, { q: a, kind: "katalog", at: Date.now() }, l), ok = w ? r === w + "?" : r === b;
+  if (!ok) { bad++; console.log(`FALSCH ${l} "${a}" > "${b}" -> "${r}" | erwartet: "${w}"`); }
+}
+if (livoBezug("wie alt wird sie", { q: "was ist die mona lisa", kind: "own", at: Date.now() }, "de") !== "wie alt wird sie") { bad++; console.log("FALSCH: eigene Termine"); }
+if (livoBezug("wo hängt sie", { q: "was ist die mona lisa", kind: "katalog", at: Date.now() - 200000 }, "de") !== "wo hängt sie") { bad++; console.log("FALSCH: zu lange her"); }
+console.log(`Anschlussfragen: ${T.length + 2 - bad} von ${T.length + 2} richtig`);
+process.exitCode = bad ? 1 : 0;

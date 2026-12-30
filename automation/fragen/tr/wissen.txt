@@ -203,7 +203,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Penicilline
 
 1336 Mona Lisa'yı kim çizdi?
-~ mona lisa kimin tablosu | mona lisa nerede | mona lisa ressamı
+~ mona lisa kimin tablosu | mona lisa nerede | mona lisa ressamı | mona lisa kaç yaşında | mona lisa kim çizdi
 = Leonardo da Vinci, 16. yüzyılın başında. Tablo Paris'te Louvre'dadır.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mona_Lisa
@@ -563,7 +563,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
 
 1397 Mozart kimdi?
-~ mozart ne zaman yaşadı | mozart nereli | mozart'ın eserleri | mozart kim
+~ mozart ne zaman yaşadı | mozart nereli | mozart'ın eserleri | mozart kim | mozart nerede doğdu
 = 1756'dan 1791'e kadar yaşamış Salzburglu bir besteci. Örneğin «Sihirli Flüt» ve «Küçük Bir Gece Müziği» ünlüdür.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
@@ -5801,7 +5801,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 4285 Ay Dünya'dan büyük mü?
-~ ay ne kadar büyük
+~ dünya aydan büyük mü
 = Hayır, çok daha küçük. Çapı yaklaşık 3500 kilometre, Dünya'nın dörtte birinden biraz fazla.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
@@ -12807,5 +12807,35 @@
 5464 En soğuk ay hangisi?
 ~ en soğuk ay | en sıcak ay
 = Genellikle ocak. En sıcak aylar temmuz ve ağustostur. Ekvatorun güneyinde tam tersidir.
+> -
+# Tipp
+
+5472 Eyfel Kulesi'ni kim yaptı?
+~ eyfel kulesi kaç yaşında | eyfel kulesi ne zaman yapıldı | eyfel kulesi kim yaptı
+= Gustave Eiffel'in şirketi, 1887 ile 1889 arasında Paris'teki Dünya Fuarı için yaptı.
+> -
+# Tipp
+
+5473 Kirpiler nerede yaşar?
+~ kirpi nerede yaşar
+= Avrupa'nın çoğunda ve Türkiye'de; çalılıklarda, orman kenarlarında ve yapraklı bahçelerde. Gece dolaşır, gündüz yuvalarında uyurlar.
+> -
+# Tipp
+
+5475 Günde ne kadar C vitamini gerekir?
+~ ne kadar c vitamini almalıyım | günlük c vitamini ihtiyacı
+= Kadınlara günde yaklaşık 95, erkeklere yaklaşık 110 miligram yeter. Yarım kırmızı biber ya da iki kivi genelde yeterlidir.
+> -
+# Tipp
+
+5474 Ay ne kadar büyük?
+~ ayın çapı | ayın büyüklüğü
+= Çapı yaklaşık 3.500 kilometredir, Dünya'nın dörtte birinden biraz fazla.
+> -
+# Tipp
+
+5476 Günde ne kadar D vitamini gerekir?
+~ ne kadar d vitamini almalıyım | günlük d vitamini ihtiyacı
+= AB'de günde 15 mikrogram önerilir. Deri güneşte bolca üretir. Yüksek dozu yalnızca doktor önerirse al.
 > -
 # Tipp

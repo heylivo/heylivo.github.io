@@ -205,7 +205,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Penicilline
 
 1336 Wer hat die Mona Lisa gemalt?
-~ mona lisa | wer malte die mona lisa | wo hängt die mona lisa | maler mona lisa | von wem ist die mona lisa | leonardo da vinci
+~ mona lisa | wer malte die mona lisa | wo hängt die mona lisa | maler mona lisa | von wem ist die mona lisa | leonardo da vinci | wie alt ist die mona lisa
 = Leonardo da Vinci, Anfang des 16. Jahrhunderts. Das Bild hängt im Louvre in Paris.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mona_Lisa
@@ -565,7 +565,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
 
 1397 Wer war Mozart?
-~ mozart | wolfgang amadeus mozart | wann lebte mozart | wo wurde mozart geboren | was hat mozart komponiert | woher kam mozart
+~ mozart | wolfgang amadeus mozart | wann lebte mozart | wo wurde mozart geboren | was hat mozart komponiert | woher kam mozart | wo ist mozart geboren
 = Ein Komponist aus Salzburg, er lebte von 1756 bis 1791. Bekannt sind zum Beispiel „Die Zauberflöte“ und „Eine kleine Nachtmusik“.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
@@ -6565,7 +6565,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 4285 Ist der Mond größer als die Erde?
-~ ist die erde größer als der mond | wie groß ist der mond | größe des mondes
+~ ist die erde größer als der mond
 = Nein, er ist viel kleiner. Sein Durchmesser beträgt etwa 3.500 Kilometer, das ist gut ein Viertel der Erde.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
@@ -8544,7 +8544,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
 
 4631 Wann wurde Mozart geboren?
-~ geburtstag Mozart | wann starb Mozart
+~ geburtstag Mozart | wann starb Mozart | wann ist mozart gestorben | wann ist mozart geboren
 = Geboren am 27. Januar 1756, gestorben am 5. Dezember 1791.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
@@ -12776,3 +12776,33 @@
 = Fünf Ozeane: Pazifik, Atlantik, Indischer Ozean, Südlicher Ozean und Arktischer Ozean. Dazu kommen viele kleinere Meere wie Mittelmeer, Nordsee und Ostsee.
 > -
 # Tipp
+
+5472 Wer hat den Eiffelturm gebaut?
+~ wie alt ist der eiffelturm | wann wurde der eiffelturm gebaut | seit wann steht der eiffelturm
+= Die Firma von Gustave Eiffel, von 1887 bis 1889 für die Weltausstellung in Paris.
+> -
+# Tipp
+
+5473 Wo leben Igel?
+~ wo lebt ein igel | wo wohnen igel
+= In fast ganz Europa, gern an Hecken, Waldrändern und in Gärten mit Laub und Büschen. Nachts sind sie unterwegs, tagsüber schlafen sie im Nest.
+> -
+# Tipp
+
+5475 Wie viel Vitamin C brauche ich am Tag?
+~ wie viel vitamin c brauche ich | vitamin c tagesbedarf | vitamin c bedarf
+= Frauen etwa 95 Milligramm am Tag, Männer etwa 110. Raucher, Schwangere und Stillende brauchen mehr. Eine halbe rote Paprika oder zwei Kiwis reichen meist schon.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/vitamin-c/
+
+5474 Wie groß ist der Mond?
+~ mond durchmesser | größe des mondes | durchmesser vom mond
+= Sein Durchmesser beträgt etwa 3.500 Kilometer, das ist gut ein Viertel der Erde.
+> -
+# Tipp
+
+5476 Wie viel Vitamin D brauche ich am Tag?
+~ wie viel vitamin d brauche ich | vitamin d tagesbedarf | vitamin d bedarf
+= 20 Mikrogramm am Tag, wenn die Haut keins selbst bildet. Von Frühling bis Herbst reicht oft kurz Sonne. Hoch dosierte Tabletten nur nach ärztlichem Rat, zu viel schadet.
+> -
+# DGE | https://www.dge.de/wissenschaft/referenzwerte/vitamin-d/

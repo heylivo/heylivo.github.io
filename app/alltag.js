@@ -163,6 +163,7 @@
     t = t.replace(/^wie ?viele? flugstunden (?:ist|sind|liegt|braucht man|sind es) (?:es )?(?:von )?(.+?) (?:von|nach|bis) (.+?)(?: entfernt| weg)?(\s*\?)?$/i, "Wie lange fliegt man von $1 nach $2?");
     var m = /^(?:weißt du|weisst du|kannst du (?:mir )?sagen|sag mir),? (?:wie ?viel|was) (.+?) (?:sind|ist|ergibt|macht|gibt)(\s*\?)?$/i.exec(t) || /^(?:do you know|can you tell me) (?:how much|what) (.+?) (?:is|are|equals)(\s*\?)?$/i.exec(t);
     if (m && /(\d|\s)(mal|plus|minus|geteilt|durch|times|divided|[+*x×:/-])\s/i.test(" " + m[1] + " ")) t = (/^(?:do|can) /i.test(t) ? "What is " : "Wie viel ist ") + m[1] + "?";
+    try { if (root.livoBezug) t = root.livoBezug(t); } catch (e) { } // "Wo hängt sie?" nach "Was ist die Mona Lisa?" (bezug.js)
     return t;
   }
   root.livoAlltag = { klar: klar, ort: ort, kilo: kilo, land: land, odd: odd };

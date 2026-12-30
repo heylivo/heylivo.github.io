@@ -226,6 +226,7 @@
   };
   // Thema | größtes | kleinstes, Reihenfolge de en el es fr it nl pl pt tr
   var TOP = [
+    [/bundesland|bundeslander/, "Bayern|Bavaria|Η Βαυαρία|Baviera|La Bavière|La Baviera|Beieren|Bawaria|A Baviera|Bavyera", "Bremen|Bremen|Η Βρέμη|Bremen|Brême|Brema|Bremen|Brema|Bremen|Bremen"],
     [/planet|pianet|πλανητ|gezegen/, "Jupiter|Jupiter|Ο Δίας|Júpiter|Jupiter|Giove|Jupiter|Jowisz|Júpiter|Jüpiter", "Merkur|Mercury|Ο Ερμής|Mercurio|Mercure|Mercurio|Mercurius|Merkury|Mercúrio|Merkür"],
     [/kontinent|continent|ηπειρο|erdteil|kita(?:lar)?(?: |$)/, "Asien|Asia|Η Ασία|Asia|L'Asie|L'Asia|Azië|Azja|A Ásia|Asya", "Australien|Australia|Η Αυστραλία|Oceanía|L'Océanie|L'Australia|Australië|Australia|A Oceânia|Avustralya"],
     [/ozean|ocean|oceaan|ωκεαν|okyanus/, "Der Pazifik|The Pacific|Ο Ειρηνικός|El Pacífico|Le Pacifique|Il Pacifico|De Stille Oceaan|Ocean Spokojny|O Pacífico|Büyük Okyanus", "Der Arktische Ozean|The Arctic Ocean|Ο Αρκτικός|El Ártico|L'océan Arctique|Il Mar Glaciale Artico|De Noordelijke IJszee|Ocean Arktyczny|O Ártico|Arktik Okyanusu"],
@@ -235,7 +236,7 @@
     var l = typeof LANG === "string" ? LANG : "de", s = norm(text), b = BIG[l], m = b && b[0].exec(s), i;
     if (!m) {
       if (!s) return null;
-      for (topic = null, i = 0; i < TOP.length; i++) if (TOP[i][0].test(s)) { topic = TOP[i]; tAt = Date.now(); break; }
+      for (topic = /(?:^| )(?:sie|ihnen|them|davon|aufzahlen|list)(?: |$)/.test(s) ? topic : null, i = 0; i < TOP.length; i++) if (TOP[i][0].test(s)) { topic = TOP[i]; tAt = Date.now(); break; }
       return null;
     }
     if (!topic || Date.now() - tAt > 180000) return b[2];

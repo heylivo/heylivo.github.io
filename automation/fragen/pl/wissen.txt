@@ -203,7 +203,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Penicilline
 
 1336 Kto namalował Mona Lisę?
-~ Mona Lisa | autor Mona Lisy | gdzie wisi Mona Lisa
+~ Mona Lisa | autor Mona Lisy | gdzie wisi Mona Lisa | ile lat ma mona lisa | kto namalował mona lisa
 = Leonardo da Vinci, na początku XVI wieku. Obraz wisi w Luwrze w Paryżu.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mona_Lisa
@@ -563,7 +563,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
 
 1397 Kim był Mozart?
-~ Mozart | Czarodziejski flet | kiedy żył Mozart
+~ Mozart | Czarodziejski flet | kiedy żył Mozart | gdzie urodził się mozart
 = Kompozytor z Salzburga, żył od 1756 do 1791 roku. Znane są na przykład „Czarodziejski flet” i „Eine kleine Nachtmusik”.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
@@ -5855,7 +5855,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 4285 Czy Księżyc jest większy od Ziemi?
-~ jak duży jest księżyc
+~ czy ziemia jest większa od księżyca
 = Nie, jest dużo mniejszy. Ma około 3500 kilometrów średnicy, trochę więcej niż jedna czwarta Ziemi.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
@@ -12889,5 +12889,35 @@
 5464 Który miesiąc jest najzimniejszy?
 ~ najzimniejszy miesiąc | najcieplejszy miesiąc
 = Zwykle styczeń. Najcieplejszy jest zwykle lipiec. Na południe od równika jest odwrotnie.
+> -
+# Tipp
+
+5472 Kto zbudował wieżę Eiffla?
+~ ile lat ma wieża eiffla | kiedy zbudowano wieżę eiffla | kto zbudował wieża eiffla
+= Firma Gustave'a Eiffla, w latach 1887–1889, na wystawę światową w Paryżu.
+> -
+# Tipp
+
+5473 Gdzie żyją jeże?
+~ gdzie żyje jeż | gdzie mieszka jeż
+= Prawie w całej Europie: w żywopłotach, na skraju lasu i w ogrodach z liśćmi i krzewami. Wychodzą nocą, a w dzień śpią w gnieździe.
+> -
+# Tipp
+
+5475 Ile witaminy C potrzebuję dziennie?
+~ ile witaminy c potrzebuję | dzienna dawka witaminy c
+= Według UE kobiety około 95 miligramów dziennie, mężczyźni około 110. Zwykle wystarczy pół czerwonej papryki albo dwa kiwi.
+> -
+# Tipp
+
+5474 Jak duży jest Księżyc?
+~ średnica księżyca | wielkość księżyca
+= Ma około 3500 kilometrów średnicy, trochę więcej niż jedna czwarta Ziemi.
+> -
+# Tipp
+
+5476 Ile witaminy D potrzebuję dziennie?
+~ ile witaminy d potrzebuję | dzienna dawka witaminy d
+= W UE zaleca się 15 mikrogramów dziennie. Skóra wytwarza jej dużo na słońcu. Duże dawki tylko po rozmowie z lekarzem.
 > -
 # Tipp

@@ -203,7 +203,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Penicilline
 
 1336 Quem pintou a Mona Lisa?
-~ a Gioconda | onde está a Mona Lisa | autor da Gioconda
+~ a Gioconda | onde está a Mona Lisa | autor da Gioconda | quantos anos tem a mona lisa
 = Leonardo da Vinci, no início do século XVI. O quadro está no Louvre, em Paris.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mona_Lisa
@@ -563,7 +563,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
 
 1397 Quem foi Mozart?
-~ Mozart | obras de Mozart | compositor de A Flauta Mágica
+~ Mozart | obras de Mozart | compositor de A Flauta Mágica | onde nasceu mozart
 = Um compositor de Salzburgo que viveu de 1756 a 1791. São famosas, por exemplo, «A Flauta Mágica» e a «Pequena Serenata Noturna».
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
@@ -5824,7 +5824,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 4285 A Lua é maior do que a Terra?
-~ qual é o tamanho da lua
+~ a terra é maior do que a lua
 = Não, é muito mais pequena. Tem cerca de 3500 quilómetros de diâmetro, pouco mais de um quarto da Terra.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
@@ -12844,5 +12844,35 @@
 5464 Qual é o mês mais frio?
 ~ mês mais frio | mês mais quente
 = Normalmente janeiro. Os mais quentes são julho e agosto. A sul do equador é ao contrário.
+> -
+# Tipp
+
+5472 Quem construiu a Torre Eiffel?
+~ quantos anos tem a torre eiffel | quando foi construída a torre eiffel
+= A empresa de Gustave Eiffel, de 1887 a 1889, para a Exposição Universal de Paris.
+> -
+# Tipp
+
+5473 Onde vivem os ouriços?
+~ onde vive o ouriço
+= Em quase toda a Europa, em sebes, na orla dos bosques e em jardins com folhas e arbustos. Saem de noite e dormem de dia no ninho.
+> -
+# Tipp
+
+5474 Que tamanho tem a Lua?
+~ diâmetro da lua | tamanho da lua
+= Tem uns 3.500 quilómetros de diâmetro, pouco mais de um quarto da Terra.
+> -
+# Tipp
+
+5475 Quanta vitamina C preciso por dia?
+~ quanta vitamina c preciso | dose diária de vitamina c
+= As mulheres cerca de 95 miligramas por dia e os homens cerca de 110. Meio pimento vermelho ou dois kiwis costumam chegar.
+> -
+# Tipp
+
+5476 Quanta vitamina D preciso por dia?
+~ quanta vitamina d preciso | dose diária de vitamina d
+= Na UE recomendam-se 15 microgramas por dia. A pele produz muita ao sol. Doses altas só com conselho médico.
 > -
 # Tipp

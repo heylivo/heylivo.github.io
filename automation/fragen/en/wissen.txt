@@ -203,7 +203,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Penicilline
 
 1336 Who painted the Mona Lisa?
-~ mona lisa painter | where is the mona lisa | who made the mona lisa
+~ mona lisa painter | where is the mona lisa | who made the mona lisa | how old is the mona lisa
 = Leonardo da Vinci, at the beginning of the 16th century. The painting hangs in the Louvre in Paris.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mona_Lisa
@@ -563,7 +563,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
 
 1397 Who was Mozart?
-~ wolfgang amadeus mozart | when did mozart live | what did mozart compose
+~ wolfgang amadeus mozart | when did mozart live | what did mozart compose | where was mozart born
 = A composer from Salzburg who lived from 1756 to 1791. Well-known works are "The Magic Flute" and "Eine kleine Nachtmusik".
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart
@@ -5938,7 +5938,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 4285 Is the moon bigger than the earth?
-~ how big is the moon
+~ is the earth bigger than the moon
 = No, it is much smaller. It is about 3,500 kilometres across, a little more than a quarter of the earth.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
@@ -13015,3 +13015,33 @@
 = At a pharmacy. Simple painkillers are also sold in many supermarkets in the UK and the USA. For stronger medicine you need a prescription.
 > -
 # Tipp
+
+5472 Who built the Eiffel Tower?
+~ how old is the eiffel tower | when was the eiffel tower built
+= Gustave Eiffel's company, from 1887 to 1889 for the World's Fair in Paris.
+> -
+# Tipp
+
+5473 Where do hedgehogs live?
+~ where does a hedgehog live
+= Across most of Europe, in hedges, at the edge of woods and in gardens with leaves and bushes. They're out at night and sleep in a nest by day.
+> -
+# Tipp
+
+5475 How much vitamin C do I need a day?
+~ how much vitamin c do i need | vitamin c daily amount
+= In the UK 40 milligrams a day is enough for adults; US advice is 75 for women and 90 for men. An orange or half a red pepper covers it.
+> -
+# NHS | https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-c/
+
+5474 How big is the moon?
+~ size of the moon | moon diameter
+= About 3,500 kilometres (2,160 miles) across, a little more than a quarter of the earth.
+> -
+# Tipp
+
+5476 How much vitamin D do I need a day?
+~ how much vitamin d do i need | vitamin d daily amount
+= In the UK 10 micrograms a day, in the USA 15, and 20 from age 71. In autumn and winter a small supplement can make sense. Don't take high doses without medical advice.
+> -
+# NHS | https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
