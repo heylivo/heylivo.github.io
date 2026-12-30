@@ -1,9 +1,19 @@
-# baut app/welt/<sprache>.json aus den Wikidata-Rohdaten (CC0) - Aufruf: python -X utf8 -I bauen.py ROHORDNER ZIELORDNER LAENDER.json
+# baut app/welt/<sprache>.json aus den Wikidata-Rohdaten (CC0) - Aufruf: python -X utf8 -I bauen.py ROHORDNER[,ROHORDNER2] ZIELORDNER LAENDER.json
 import json,re,sys,os,collections,unicodedata
 R,Z,LAND=sys.argv[1:4];LS='de en el es fr it nl pl pt tr'.split()
-J=lambda n:json.load(open(os.path.join(R,n),encoding='utf8'))
+import glob
+def J(n): # alle Rohordner zusammen
+    o=None
+    for r in R.split(','):
+        for f in sorted(glob.glob(os.path.join(r,n))):
+            d=json.load(open(f,encoding='utf8'))
+            if o is None: o=d
+            elif isinstance(o,list): o+=d
+            else:
+                for k,v in d.items(): o[k]={**o.get(k,{}),**v} if isinstance(v,dict) and 'l' not in v else v
+    return o
 E,N,B=J('ent2.json'),J('namen.json'),J('besch.json')
-KIND=[('person','p'),('fluss','f'),('berg','b'),('see','s'),('insel','i'),('buch','u'),('bild','g'),('film','m'),('musik','k'),('firma','c')]
+KIND=[('person','p'),('fluss','f'),('berg','b'),('see','s'),('insel','i'),('buch','u'),('bild','g'),('film','m'),('musik','k'),('firma','c'),('stadt','o'),('werk*','w'),('lebend','l'),('tier','t'),('spiel','v'),('serie','y'),('band','x'),('klub','q'),('uni','n'),('flug','a'),('mond','z'),('stoff','e'),('schlacht','d'),('album','j')]
 LD=os.path.dirname(LAND);LN={l:{x[0]:x[1] for x in json.load(open(os.path.join(LD,l+'.json'),encoding='utf8'))['l']} for l in LS};laender=set(LN['de'].values())
 iso={'Q30':'US','Q148':'CN','Q145':'GB','Q237':'VA','Q29999':'NL','Q865':'TW'} # heißen in laender/ anders als bei Wikidata
 AUSW=re.compile(r'Evangelium|Testament|Bibel|Brief de|Brief an|Buch (der|des|Genesis|Mose|Hiob)|Psalm|Mose\b|Samuel|Könige|Richter|Prophet|Koran|Sutra|sūtra|Talmud|Tanach|Offenbarung|Apostel|Hoheslied|Kohelet|Sprichwörter|Johannesbrief|Bhagavad|Mahabharata',re.I)
@@ -15,7 +25,7 @@ NURJAHR={'El Greco','Christopher Marlowe','Abdullah ibn Abd al-Aziz','Jan Vermee
 OHNEJAHR={'Anabasis','König Salomos Schatzkammer','Der Meister und Margarita','De bello Gallico','Gesta Danorum','La Celestina'}
 ERSATZ={'Q3044768':'Q19675','Q25845794':'Q190804'} # Abteilung -> Museum
 AUS=set('Q302 Q9458 Q9077 Q9181 Q345 Q33923 Q9200'.split()) # Religionsgründer: Lebensdaten umstritten, eigene Einträge im Katalog
-def sauber(x): return re.sub(r'\s+',' ',x.replace('|',' ').replace(';',',')).strip()
+def sauber(x): return re.sub(r'\s+',' ',x.replace('|',' ').replace(';',',')).replace(' ,',',').strip()
 FREMD=re.compile('[\u0400-\u06ff\u3000-\u9fff\uac00-\ud7af]') # andere Schrift: dann der englische Name
 TITEL={'SKD':'Κρατικές Συλλογές Τέχνης της Δρέσδης','Κατάλογος έργων της Österreichische Galerie Belvedere':'Μπελβεντέρε (Βιέννη)'}
 def name(d,l):
@@ -53,16 +63,40 @@ def leute(c,p,n=3):
     if 'Q2793' in v: v=['Q2793'] # Brüder Grimm nicht doppelt
     if any(re.search('überliefert|gemeinfrei|anonym|verschiedene|unbekannt|Volkslied|Natan|^Gad$|Vyasa',N.get(x,{}).get('de','')) for x in v): return []
     return v if 0<len(v)<=n else []
-rows={l:[] for l in LS};seen=set();zahl=collections.Counter();weg=collections.Counter();info=[]
+MIN=dict(flug=38,spiel=36,mond=60,klub=68,band=60,werk=45,tier=80,schlacht=48,album=42,stoff=55,uni=48,firma=50,stadt=100,film=54,person=84,lebend=90,insel=46,berg=30,see=36) # so viele Wikipedia-Sprachen mindestens (Runde 2)
+RUNDE1={x[0] for f in glob.glob(os.path.join(R.split(',')[0],'l_*.json')) for x in json.load(open(f))}
+NICHT|={'Autonome Region Kurdistan','Groß-London','US-amerikanischer Angriff auf Kuba 2026','Trojanischer Krieg','Bartholomäusnacht','Grabenschlacht','Schlacht von Karbala','Schlacht um Iwojima','Siebter Kreuzzug','Februarrevolution 1848','Tian’anmen-Massaker','Schlacht auf dem Amselfeld','Operation Neptune','Schlacht an der Marne','Schlacht an der Somme','Kaukasuskrieg','Muslimische Eroberung der Iberischen Halbinsel','Monopoly','Tetris','0 A.D.','Universität Complutense Madrid','Georg-August-Universität Göttingen','Humboldt-Universität zu Berlin','Universität von Edinburgh','Universität Barcelona','Universität Mailand','Trinity College','Tempel-Institut','KZ Auschwitz'}
+SN={};[SN.setdefault(E[q]['l'].get('de'),q) for q,_ in sorted(J('l_stadt.json'),key=lambda x:-x[1]) if q in E]
+ORT={'Kolosseum':'Rom','Palatin':'Rom','Galleria Borghese':'Rom','Sydney Opera House':'Sydney','Cheops-Pyramide':'Gizeh','Platonische Akademie':'Athen','Erechtheion':'Athen','Panathinaiko-Stadion':'Athen','Hawa Mahal':'Jaipur','Venus von Milo':'Paris','Nike von Samothrake':'Paris','Goodison Park':'Liverpool','Celtic Park':'Glasgow','Hampden Park':'Glasgow','Edinburgh Castle':'Edinburgh','Kapstadt-Stadion':'Kapstadt','Taksim-Platz':'Istanbul','Parken':'Kopenhagen','India Gate':'Delhi','Estadio Centenario':'Montevideo','Melbourne Cricket Ground':'Melbourne','Ellis-Park-Stadion':'Johannesburg','Ashmolean Museum':'Oxford'}
+NICHT|={'Camelot','Krim-Brücke','Freie Hansestadt Bremen','Westfluss','FC Turin','LEGO','Molde','britische Monarchie','Pariser Kommune','ByteDance','Hulu','Vivendi','Groupe PSA','Berkshire Hathaway','Yamaha Corporation','Bundesregierung von Indien','Orange','Nikola-Tesla-Flughafen Belgrad','Zentralstadion','CSA Czech Airlines','Evangelische-lutherische Kirche','Rote Khmer','FIFA','Leiterspiel','Kraftwerk','Slipknot','Coldplay','The Smiths','Bee Gees','Foo Fighters','FC Brentford','Morgan Stanley','Ahmadiyya'}
+OHNEAUF={'Notre-Dame de Paris','Kolosseum','Verbotene Stadt','Palazzo Pitti','Engelsburg','Hofburg','Karlsbrücke','Hampton Court Palace','Red Bull Arena','Estádio Nacional de Brasília Mané Garrincha','Veitsdom','Nationalstadion','Großer Palast','Kathedrale von Reims','Kathedrale von Rouen','Kathedrale von Chartres','St. James’s Park','Nowodewitschi-Friedhof','Mauna-Kea-Observatorium','Pergamonmuseum','Melilla la Vieja','Panthéon','Kolomenskoje','Parlamentspalast','Merkur Spiel-Arena','Hallgrímskirkja','Friedensdenkmal in Hiroshima','Konstantinsbogen','Globe Theatre','St. James’s Palace','Große Moschee von Djenné','Schloss Caserta','Santa Croce','Frauenkirche, München','Mosteiro da Batalha','Katakomben von Paris'}
+OHNEEW={'Kuala Lumpur','Mumbai','Đà Nẵng','Delhi','Hyderabad'}
+C2=J('ct2.json') or {}
+def einj(c,p): # nur ein eindeutiges Jahr
+    y={zeit(x) and re.match(r'-?\d+',zeit(x))[0] for x in c.get(p,[])};return y.pop() if len(y)==1 and None not in y else ''
+RL={'Q211005':1,'Q719675':2,'Q278113':3,'Q96377276':4,'Q11394':4,'Q219127':5,'Q239509':6,'Q237350':7}
+STRAF=re.compile(r'krimin|terror|mörder|verbrech|attent|vergewalt|sexual|straftät|drogen|kartell|criminal|murder|offender|convict|drug lord|assassin|kidnap|porn|rapist|hacker|shooter',re.I)
+def einw(c):
+    v=[x for x in c.get('EW',[]) if x[1][:4].isdigit() and int(x[1][:4])>=2012 and x[0]>=1]
+    if not v: return ['','']
+    j=max(x[1] for x in v);w=[x[0] for x in v if x[1]==j]
+    if max(w)>1.3*min(w): return ['','']
+    w=w[0];g=10000 if w>=1e6 else 1000 if w>=20000 else 100 if w>=2000 else 10;return ['%d'%(round(w/g)*g),j[:4]]
+def stadt(c,q=''): # größte bekannte Stadt darüber
+    v=sorted(c.get('CT',[]),reverse=True);return v[0][1] if v else C2.get(q,'')
+FL=set();rows={l:[] for l in LS};seen=set();zahl=collections.Counter();weg=collections.Counter();info=[]
 for datei,k in KIND:
     L=sorted(J('l_%s.json'%datei),key=lambda x:-x[1])
     for q,s in L:
         e=E.get(q)
         if not e or q in seen or q in AUS: continue
         seen.add(q);c=e['c'];lab={l:kurz(sauber(name(e['l'],l) or '')) for l in LS}
+        if q not in RUNDE1 and s<MIN.get(re.sub(r'^l_|\d*$','',datei).strip('*'),0): weg['selten']+=1;continue
+        lab={l:re.sub(r'^\(\d+\) ?','',v) or v for l,v in lab.items()} # "(4) Vesta"
         if lab['de'] in NICHT or k in 'uk' and AUSW.search(' '.join([lab['de']]+e['a'].get('de',[]))): weg['aussortiert']+=1;continue
-        if k in 'fbsc' and (lab['en'] or lab['de']): lab={l:lab[l] or lab['en'] or lab['de'] for l in LS} # kein eigener Name: der englische
-        if not all(lab.values()): weg[k+' Name']+=1;continue
+        if k in 'fbscnqvxyjwa' and (lab['en'] or lab['de']): lab={l:lab[l] or lab['en'] or lab['de'] for l in LS} # kein eigener Name: der englische
+        if k in 'to' and not lab['de']: weg[k+' Name']+=1;continue
+        if not all(lab.values()) and k!='t': weg[k+' Name']+=1;continue
         ld=[x for x in c.get('P17',[]) if N.get(x,{}).get('de') in laender or x in iso];ld=list(dict.fromkeys(ld));ld=ld if len(ld)<=10 else []
         if k=='p':
             g,t=tag(c,'P569'),tag(c,'P570')
@@ -85,6 +119,37 @@ for datei,k in KIND:
         elif k=='h': f=[wert(c,'P2048'),'',ld];n=bool(f[0])
         elif k=='c':
             y={zeit(x) and re.match(r'-?\d+',zeit(x))[0] for x in c.get('P571',[])};f=[y.pop() if len(y)==1 and None not in y else '','',leute(c,'P112',4)];n=bool(f[0])+bool(f[2])
+            if q not in RUNDE1 and ('Q20' in c.get('P17',[]) and not f[2] or re.match('Provinz |Gemeinde ',lab['de'])): n=0 # Orte in Norwegen, keine Firmen
+        elif k=='o':
+            f=[ld[:3] if len(ld)==1 else [],*(['',''] if lab['de'] in OHNEEW else einw(c)),leute(c,'P206',4)];n=bool(f[0])+bool(f[1])+bool(f[3])
+            if lab['de'] in laender or not f[0]: n=0
+        elif k=='w':
+            o=SN.get(ORT.get(lab['de'],'-')) or stadt(c,q)
+            f=[([o] if o and o!=q else [])+(ld if len(ld)==1 and o!='Q1218' else []),'' if lab['de'] in OHNEAUF else einj(c,'P1619'),leute(c,'P84')];n=bool(f[0])+bool(f[1])+bool(f[2])
+        elif k=='l':
+            g=tag(c,'P569');b=' '.join(B.get(q,{}).get(x,'') for x in ('de','en'))
+            if STRAF.search(b) or not re.search(r'-\d\d-\d\d$',g) or not 1915<int(g[:4])<2008: weg['l']+=1;continue
+            o1=[x for x in c.get('P19',[]) if not GEB.search(N.get(x,{}).get('de','')+' '+N.get(x,{}).get('en',''))]
+            f=[g,o1 if len(o1)==1 else '','','','' if 'Q82955' in c.get('P106',[]) or re.search('Politik|politic|President|Präsident|König|Queen|King|Prin[cz]|Papst|Pope|Kardinal',b) else 'D'];n=2+(f[4]=='D')
+        elif k=='t': r=[RL[x] for x in c.get('P141',[]) if x in RL];f=[(c.get('P225') or [''])[0],str(r[0]) if len(r)==1 else ''];n=bool(f[0])+bool(f[1])
+        elif k=='v': f=[leute(c,'P178'),erst(c,'P577')];n=bool(f[0])+bool(f[1])
+        elif k=='y': f=[erst(c,'P580') or erst(c,'P577'),ld];n=bool(f[0])
+        elif k=='x': o=leute(c,'P740',1);x=[y for y in c.get('P495',[]) if N.get(y,{}).get('de') in laender or y in iso];f=[einj(c,'P571'),o+(x if len(x)==1 and nm(x[0],'de')!=(nm(o[0],'de') if o else '') else [])];n=bool(f[0])+bool(f[1])
+        elif k=='q': o=leute(c,'P159',1);f=[einj(c,'P571'),leute(c,'P115',1),o or ([stadt(c,q)] if stadt(c,q) else [])];n=sum(map(bool,f))
+        elif k=='n': o=stadt(c,q);f=[einj(c,'P571'),([o] if o else [])+(ld if len(ld)==1 else [])];n=bool(f[0])+bool(f[1])
+        elif k=='a':
+            o=leute(c,'P931',1) or ([stadt(c,q)] if stadt(c,q) else []);i=c.get('P238',[]);f=[o+(ld if len(ld)==1 else []),i[0] if len(i)==1 else ''];n=bool(f[0])+bool(f[1])
+            if f[1]: e['a']={l:[f[1]]+e['a'].get(l,[]) for l in LS}
+        elif k=='z': f=[leute(c,'P61'),einj(c,'P575')];n=bool(f[0])+bool(f[1])
+        elif k=='e': x=c.get('P274',[]);f=[x[0] if len(x)==1 else ''];n=bool(f[0])
+        elif k=='d':
+            g,a,b=tag(c,'P585'),tag(c,'P580'),tag(c,'P582');f=[a or g,b if a else '',leute(c,'P276',1)];n=bool(f[0]) and 1+bool(f[2])
+            if f[0] and int(re.match(r'-?\d+',f[0])[0])>2012: n=0 # Neues ist nicht gesichert
+            if a and not b: n=0 # dauert noch an oder Ende unklar
+        elif k=='j': f=[leute(c,'P175'),erst(c,'P577')];n=bool(f[0])+bool(f[1])
+        if k in 'vyjm' and n:
+            i=0 if k=='y' else 1
+            if f[i] and int(f[i])>=2026: f[i]='';n-=1 # angekündigt
         if not n: weg[k+' Wert']+=1;continue
         if k in 'si' and lab['de'] in laender: weg['Land']+=1;continue
         out={};ok=True
@@ -95,38 +160,54 @@ for datei,k in KIND:
                 elif x=='D':
                     x=sauber(B.get(q,{}).get(l,''));x=re.sub(r'\s*[\(\[][^()\[\]]*\d[^()\[\]]*[\)\]]','',x).strip(' ,.');x=re.sub(r' +,',',',x);x=x if 5<len(x)<=120 and not re.search(r'\d{3,4}\s*[-–]\s*\d{3,4}|https?:|wiki',x,re.I) else ''
                 z.append(x)
-            if k in 'ugmk' and not z[0]: ok=False
+            if k in 'ugmkoe' and not z[0]: ok=False
             out[l]=z
         if not ok: weg[k+' von']+=1;continue
+        if k=='w' and len(lab['de'])>62: continue
+        if k=='f': # "Rio Colorado" neben "Colorado": der bekanntere bleibt
+            z={(l,re.sub(r'^(rio|fiume|riviere|river|rzeka) ','',norm(v))) for l,v in lab.items()}
+            if z&FL: weg['f doppelt']+=1;continue
+            FL|=z
         zahl[k]+=n;info.append((k,q,s,lab,out,e['a']))
 # Zweitnamen: Wikidata (höchstens 4), bei Personen der Nachname, wenn er eindeutig ist
 for l in LS:
     haupt=collections.defaultdict(set);vor=collections.Counter();nach=collections.defaultdict(list)
     for k,q,s,lab,out,a in info:
         haupt[k].add(norm(lab[l]))
-        if k=='p':
+        if k in 'pl':
             w=lab[l].split()
             if len(w)>1:
                 vor[norm(w[0])]+=1
                 if not re.match(r'^[IVX]+\.?$',w[-1]) and len(w[-1])>3 and not (w[-1][0].islower()) and not re.search(r'\d',w[-1]): nach[norm(w[-1])].append((s,q))
     gut={}
+    leb={q for k,q,*_ in info if k=='l'}
     for w,v in nach.items():
         v.sort(reverse=True)
-        if vor[w]<2 and (len(v)==1 or v[0][0]>=1.4*v[1][0]) and w not in haupt['p']: gut[v[0][1]]=w
-    benutzt=collections.defaultdict(set)
+        if vor[w]<2 and (len(v)==1 or v[0][0]>=1.4*v[1][0]) and w not in haupt['p'] and not (v[0][1] in leb and (vor[w] or v[0][0]<110)): gut[v[0][1]]=w
+    benutzt=collections.defaultdict(set);stadtda=set()
     for k,q,s,lab,out,a in info:
         al=[];h=norm(lab[l])
         for x in [lab[l].split()[-1]] if gut.get(q) else []: al.append(sauber(x))
+        m=re.match(r'(?:Museo del|Museu do|Musée du|Μουσείο του) ([^\W\d]{5,})$',lab[l]) or l=='tr' and re.match(r'([^\W\d]{5,}) Müzesi$',lab[l])
+        if k=='w' and m: al.append(m[1]) # "Museo del Louvre"
         n=0
-        for x in a.get(l,[]):
+        for x in sorted(a.get(l,[]),key=len) if k=='q' else a.get(l,[]): # Vereine: kurze Namen zuerst ("Benfica")
             x=sauber(x);y=norm(x)
-            if n>=(4 if k=='p' else 3) or len(y)<4 or len(x)>45 or y==h or y in haupt[k] or y in benutzt[k] or (k=='p' and (vor[y]>0 or y in nach)) or re.fullmatch(r'[\d ]+',y): continue
+            if k=='l' and (not set(y.split())&set(h.split()) or re.search(r'[",(]|Präsident|President',x)): continue # keine Spitznamen
+            if n>=(5 if k=='q' else 4 if k in 'pla' else 3) or len(y)<(3 if k=='a' else 4) or len(x)>45 or y==h or y in haupt[k] or y in benutzt[k] or (k in 'pl' and (vor[y]>0 or y in nach or k=='l' and ' ' not in y)) or re.fullmatch(r'[\d ]+',y): continue
             al.append(x);n+=1;benutzt[k].add(y)
+        if k=='o':
+            y=(norm(lab[l]),out[l][0])
+            if y in stadtda: continue # Stadt und Landkreis mit gleichem Namen
+            stadtda.add(y)
+        if k=='l' and ' ' not in lab[l] and vor[norm(lab[l])]: continue # Prinz "William"
+        if k=='t' and (not lab[l] or norm(lab[l])==norm(out[l][0])): continue # kein deutscher ... Tiername
         rows[l].append('|'.join([k,lab[l],';'.join(dict.fromkeys(al))]+out[l]))
 # von Hand: fehlt in der Wikidata-Liste
 KILI=dict(de='Kilimandscharo',en='Mount Kilimanjaro',el='Κιλιμάντζαρο',es='Kilimanjaro',fr='Kilimandjaro',it='Kilimangiaro',nl='Kilimanjaro',pl='Kilimandżaro',pt='Kilimanjaro',tr='Kilimanjaro')
 for l in LS: rows[l].append('|'.join(['b',KILI[l],'Kilimandscharo;Kilimanjaro;Kilimandjaro;Klimanjaro','5895',nm('Q924',l) or LN[l]['TZ']]))
-zahl['b']+=1
+for l in LS: rows[l].append('c|Lego|The Lego Group;Lego Group|1932||Ole Kirk Christiansen')
+zahl['b']+=1;zahl['c']+=2
 os.makedirs(Z,exist_ok=True)
 for l in LS:
     b=json.dumps({'z':rows[l]},ensure_ascii=False,separators=(',',':'));open(os.path.join(Z,l+'.json'),'w',encoding='utf8',newline='\n').write(b);print(l,len(rows[l]),len(b.encode())//1024,'KB')
