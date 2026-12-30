@@ -143,13 +143,15 @@
   }
   function num(n) { return new Intl.NumberFormat(LOCALE || LANG, { useGrouping: "always" }).format(n >= 100 ? Math.round(n / 10) * 10 : Math.max(1, Math.round(n))); }
 
+  // "Wie viel Abstand muss ich beim Autofahren halten?" ist keine Frage nach zwei Orten
+  var KEEP = /(^| )(sicherheitsabstand|abstand (halten|einhalten)|abstand\b.*\b(halten|einhalten|vordermann|autofahren|autobahn)|(keep|safe|following|stopping|braking) .*distance|distance .*(keep|behind|in front|safe)|(αποσταση ασφαλειασ|αποσταση .*(κρατ\S*|προπορευ\S*))|distancia (de seguridad|de frenado|debo|hay que|tengo que).*|distance de (securite|freinage).*|distance .*(garder|respecter|laisser).*|distanza di (sicurezza|frenata).*|distanza .*(tenere|mantenere|rispettare).*|(veilige|volg|rem)\s?afstand|afstand .*(houden|bewaren).*|odleglosc .*(zachowac|trzymac|utrzymac|bezpieczn\S*|poprzedz\S*).*|bezpieczn\S* odleglosc|distancia de (seguranca|travagem).*|distancia .*(manter|guardar|mantener|guardar).*|takip mesafe\S*|mesafe\S* .*(birak\S*|koru\S*|olmali).*)( |$)/;
   window.livoWeit = function (text, s) {
     var L = T[LANG], W = window.livoPlaces, G = window.livoWeatherTools;
     if (!L || !W || !G || !W.use()) return null;
     var bare = function (w) { return window.livoKit.plain(w).replace(/ı/g, "i").replace(/ς/g, "σ").replace(/ß/g, "ss"); };
     var q = bare(s).replace(/[-–]/g, " ").replace(/\s+/g, " ").trim();
     var E = F[LANG], mode = L.q.test(q) ? "km" : E.h.test(q) ? "port" : E.f.test(q) ? "fly" : E.d.test(q) ? "car" : "";
-    if (!mode || SKY.test(q)) return null;
+    if (!mode || SKY.test(q) || (mode === "km" && KEEP.test(q))) return null;
     if (mode === "fly" && /(^| )(kost\S*|teuer|cost\S*|much|expensive|κοστιζ\S*|κανουν|cuesta\S*|coute\S*|coutent|prix|precio\S*|prezz\S*|cust\S*|caro|preco\S*|cena|fiyat\S*|para tutar)( |$)/.test(q)) return null; // "Was kostet ein Flug nach Bali?"
     var stop = {}, to = {}, fix = null, raw = String(text).replace(/[’`´]/g, "'");
     (L.stop + (mode === "km" ? "" : " " + E.st)).split(" ").forEach(function (w) { stop[w] = 1; }); L.to.split(" ").forEach(function (w) { to[w] = 1; });
@@ -223,6 +225,6 @@
     return { now: L.wait, later: later };
   };
   // Fragt der Satz nach km, Flugzeit (fly), Fahrzeit (car) oder Flughafen (port)? (vor.js)
-  window.livoWeitMode = function (s) { var L = T[LANG], E = F[LANG]; return !L ? "" : L.q.test(s) ? "km" : E.h.test(s) ? "port" : E.f.test(s) ? "fly" : E.d.test(s) ? "car" : ""; };
+  window.livoWeitMode = function (s) { var L = T[LANG], E = F[LANG]; return !L || KEEP.test(s) ? "" : L.q.test(s) ? "km" : E.h.test(s) ? "port" : E.f.test(s) ? "fly" : E.d.test(s) ? "car" : ""; };
   window.livoWeitTexts = function () { return T; }; // für Tests
 })();

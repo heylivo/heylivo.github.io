@@ -1182,8 +1182,10 @@
     var m = /^\s*(?:und )?wann (ist|sind) (?!mein|dein|unser|er |sie |du )(.+?) (gestorben|verstorben|geboren)( worden)?\s*[?.!]*\s*$/i.exec(text);
     return !m ? text : m[3].toLowerCase() === "geboren" ? "Wann wurde " + m[2] + " geboren?" : "Wann starb" + (m[1].toLowerCase() === "sind" ? "en " : " ") + m[2] + "?";
   }
+  var wayN = 0; // wie oft ein Ort zu dieser Frage schon vergeblich gesucht wurde
   function answerBest(text, force, spoken, noWay, now) {
-    var run = function (q) { return now && q === text ? now(q, force) : answerAll(q, force, spoken, noWay && q === text); };
+    if (!noWay) wayN = 0;
+    var run = function (q) { return now && q === text ? now(q, force) : answerAll(q, force, spoken, noWay && (q === text || wayN > 2)); }; // wayN: nie im Kreis fragen
     if (!force || !askMode || !window.livoVor || hush || mineTurkish(text)) return run(text);
     var typed0 = text;
     if (window.livoAlltag) text = livoAlltag.klar(text); // "Was was kann dieser ab" (alltag.js)
@@ -1493,6 +1495,7 @@
         if (r) { heard.textContent = r.text; lastAnswer(mine, r.text, "calc"); speak(null, r.text); return; }
         // Kein Ort: Die Frage gehört zum Gespräch von eben ("E l'uva?" nach Hund und Schokolade) - "Ich schaue nach …" war keine Antwort
         var now = window.livoLast; window.livoLast = lastL; window.livoTopic = lastT;
+        wayN++;
         try { again = answerBest(typed, force, spoken, true) || ""; } finally { window.livoLast = now; }
         if (/^(katalog|wissen|about)$/.test(kind)) window.livoTopic = { q: typed, t: again, kind: kind, at: Date.now(), entry: window.livoEntry };
         heard.textContent = again;

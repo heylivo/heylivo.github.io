@@ -128,6 +128,7 @@
     return null;
   }
   // "Wie wird das Wetter dort?" -> "… in Hamburg", "Wie weit ist das von Rhodos?" -> "Wie weit ist Hamburg von Rhodos?"
+  var ART = /^(the|a|an|my|der|die|das|den|dem|ein|eine|einen|einem|einer|το|τα|τη|την|τον|η|ο|οι|el|la|los|las|un|una|le|les|une|il|lo|i|gli|de|het|een|o|os|as|um|uma|bir)$/;
   function placed(text, weak) {
     var t = T[LANG], w = split(text), n = w.map(norm), p = null, done = false, far = window.livoWeitMode ? livoWeitMode(n.join(" ")) : "";
     // Italienisch: "la" ist fast immer der Artikel ("la luce"), nur "là" oder "la" am Satzende heißt "dort" (30.12.2026)
@@ -136,7 +137,7 @@
     function has(list) { return list.some(function (x) { return n.indexOf(x) >= 0; }); }
     if (!has(t.in[0]) && !has(t.to[0]) && !(weak && far)) return "";
     p = lastPlace();
-    if (!p) return "";
+    if (!p || !p.p || ART.test(norm(p.p))) return ""; // "in the front" ist kein Ort
     // Entfernung, Flugzeit: eine glatte Frage daraus machen. Zweiter Ort = großgeschrieben am Satzende ("Wie weit ist das von Rhodos?")
     var c = CLEAR[LANG], m = /(?:^|[\s'’])((?:\p{Lu}[\p{L}-]+)(?: (?:de |do |am )?\p{Lu}[\p{L}-]+)*)$/u.exec(end(text)), named = m && m.index > 0 ? m[1] : "";
     function ask(q, a, b) { var way = a ? t.fly.replace("{a}", a).replace("{b}", b) : ((LANG === "el" ? "μεχρι" : t.to[1]) + " " + b).trim(); return LANG === "tr" ? way + " " + q + "?" : q + " " + way + "?"; }
