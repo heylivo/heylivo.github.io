@@ -11421,7 +11421,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rührteig
 
 5214 How do I plan my day?
-~ plan my day better | daily planning | structure my day | make a daily plan
+~ plan my day better | daily planning | structure my day
 = In the evening write down the three most important things for tomorrow and do the hardest first. Plan only about half your time, because something always comes up. I'm happy to note appointments with a time for you.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tagesablauf
@@ -12265,3 +12265,75 @@
 = Turn the heating on and wait a moment. Hold a cup under the small valve and open it with the radiator key. Air hisses out first; when only water comes, close it again. Then check the pressure.
 > -
 # Tipp
+
+5356 How do I save burnt food?
+~ my food is burnt what can i do | burnt soup | burnt sauce | how do i fix burnt food
+= Take the pan off the heat at once and tip the top part into a clean pan without scraping the bottom. If it still tastes a bit burnt, a raw potato, a dash of milk or a little sugar helps. Cut away anything black.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochen
+
+5357 How do I send money abroad?
+~ transfer money abroad | international bank transfer | send money overseas | how do i send money to another country
+= For a euro transfer within Europe the IBAN is enough. Elsewhere you often also need the BIC (SWIFT code). Compare both the fee and the exchange rate: online services are often cheaper than banks. Only send money to people you really know.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auslandsüberweisung
+
+5358 How do I buy shares?
+~ how do i buy stocks | how do i start investing in shares | shares for beginners | open a brokerage account
+= You need an account with a bank or an online broker. There you look up the share, enter how many you want and buy. Prices can fall a lot: only use money you won't need for years, and spread it over many companies.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aktie
+
+5359 How do I look after a hamster?
+~ keeping a hamster | what does a hamster need | hamster cage size | hamster care
+= Always alone, in an enclosure of at least 100 by 50 cm (40 by 20 inches) with deep bedding to dig in, a house, a sand bath and a big wheel. Add seed mix, some greens and water. It's awake at night, so let it sleep by day.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamster
+
+5360 How do I set up an aquarium?
+~ set up a fish tank | fish tank for beginners | when can i put fish in the tank | cycle an aquarium
+= Choose at least 60 litres (16 US gallons) and keep it out of the sun. Add gravel, plants, filter, heater and water. Let it run for three to four weeks without fish, or nitrite becomes toxic. Test the water and start with a few fish.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aquarium
+
+5361 How do I tame a budgie?
+~ how to tame a parakeet | taming a budgie | my budgie is scared of me
+= Give it a week of peace and talk to it softly. Then offer millet spray through the bars, later on your open hand inside the cage. Never grab or chase it. Ten minutes a day, and after some weeks it often steps onto your finger.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wellensittich
+
+5362 How do I eat less sugar?
+~ cut down on sugar | how do i stop eating sugar | how much sugar a day is healthy
+= Start with drinks: water or tea instead of fizzy drinks and juice. Mix fruit yoghurt with plain and eat fruit instead of sweets. The WHO advises at most 50 grams of added sugar a day. After two to three weeks, many things taste sweet enough.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+5364 How do I get a song out of my head?
+~ how do i get rid of an earworm | song stuck in my head | what helps against an earworm
+= Listen to the song once right to the end, because your brain is often stuck on a fragment. Or chew gum, read something or solve a puzzle. Don't fight it, or it stays longer. It's usually gone after a few hours.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohrwurm
+
+5365 When do I use a semicolon?
+~ how do i use a semicolon | semicolon rules | semicolon example
+= Between two full sentences that belong closely together: stronger than a comma, weaker than a full stop. The next word stays lower case. Example: “It's raining; we're staying in.” It also separates groups in long lists.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Semikolon
+
+5366 How do I read a timetable?
+~ read a bus timetable | how do i read a bus schedule | how do i read a train timetable
+= First find your line and direction, meaning the last stop. Then the day: weekdays, Saturday or Sunday. The hour is usually on the left and the minutes next to it. Watch for small symbols, some buses run only on school days.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrplan
+
+5367 How do I keep my car clean?
+~ clean the inside of my car | how do i clean my car | how often should i wash my car
+= Wash it about every two to four weeks, more often in winter, because salt causes rust. Remove bird droppings at once, they harm the paint. Inside: rubbish out, vacuum, wipe surfaces with a damp cloth, use glass cleaner on the windows.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autowäsche
+
+1010 How do I write a will?
+~ write a will | make a will | do i need a lawyer for a will | is a handwritten will valid
+= In the UK and most US states: write or type it, say who gets what and name an executor. Sign it in front of two witnesses who inherit nothing, and they sign too. For a house, children or a lot of money, ask a lawyer.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__2247.html

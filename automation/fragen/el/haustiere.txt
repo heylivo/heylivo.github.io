@@ -335,7 +335,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/igel/
 
 984 Τι κάνω αν ένα πουλάκι έπεσε από τη φωλιά;
-~ βρήκα πουλάκι | έπεσε πουλάκι από τη φωλιά | νεοσσός έπεσε από φωλιά
+~ βρήκα πουλάκι | έπεσε πουλάκι από τη φωλιά | νεοσσός έπεσε από φωλιά | τι κάνω αν βρω ένα πουλάκι | βρήκα ένα πουλάκι | βρήκα πληγωμένο πουλί
 = Παρακολούθησέ το πρώτα από μακριά, γιατί συχνά το ταΐζουν ακόμα οι γονείς. Αν είναι τραυματισμένο, πάρε σταθμό περίθαλψης ή κτηνίατρο. Αν κινδυνεύει, βάλ' το σε έναν κοντινό θάμνο.
 > Ματιά στο πουλάκι | i0
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/jungvoegel/
@@ -851,7 +851,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
 
 3099 Πόσο μεγάλο πρέπει να είναι το κλουβί του χάμστερ;
-~ κλουβί για χάμστερ | μέγεθος κλουβιού χάμστερ | ρόδα για χάμστερ
+~ μέγεθος κλουβιού χάμστερ | ρόδα για χάμστερ
 = Τουλάχιστον ένα τετραγωνικό μέτρο βάση και 70 εκατοστά ύψος, με βαθύ υπόστρωμα για σκάψιμο. Τα συνηθισμένα είναι πολύ μικρά. Στη ρόδα η πλάτη πρέπει να μένει ίσια.
 > Καθάρισμα κλουβιού χάμστερ | d7
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/

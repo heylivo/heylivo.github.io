@@ -11794,7 +11794,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rührteig
 
 5214 Wie plane ich meinen Tag?
-~ tag planen | tag besser planen | tagesplanung | tagesplan erstellen | wie strukturiere ich meinen tag
+~ tag planen | tagesplanung | wie strukturiere ich meinen tag
 = Schreib abends die drei wichtigsten Dinge für morgen auf und mach das schwerste zuerst. Plane nur etwa die Hälfte der Zeit fest ein, denn es kommt immer etwas dazwischen. Termine mit Uhrzeit trage ich gern für dich ein.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tagesablauf
@@ -12404,3 +12404,75 @@
 = Ein festes Alter schreibt die Bahn nicht vor, du als Elternteil entscheidest. Viele fahren ab etwa zehn Jahren kurze, bekannte Strecken ohne Umstieg allein. Üb die Fahrt vorher, gib eine Telefonnummer mit und frag nach einer Begleitung.
 > -
 # Tipp
+
+5356 Wie rette ich angebranntes Essen?
+~ wie rette ich verbranntes essen | essen angebrannt was tun | suppe angebrannt | soße angebrannt
+= Nimm den Topf sofort vom Herd und gieß alles Obere in einen neuen Topf, ohne am Boden zu kratzen. Schmeckt es noch leicht verbrannt, hilft eine rohe Kartoffel, ein Schuss Milch oder etwas Zucker. Schwarze Stellen schneidest du weg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochen
+
+5357 Wie überweise ich Geld ins Ausland?
+~ geld ins ausland überweisen | auslandsüberweisung | geld ins ausland schicken
+= In Euro und in Europa reicht die IBAN, das kostet meist nichts extra und dauert höchstens einen Werktag. In andere Länder brauchst du oft auch den BIC. Vergleich dort Gebühr und Wechselkurs, Onlinedienste sind oft günstiger als die Bank.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auslandsüberweisung
+
+5358 Wie kaufe ich Aktien?
+~ aktien kaufen | wie fange ich mit aktien an | aktien für anfänger | wie eröffne ich ein depot
+= Du brauchst ein Wertpapierdepot bei einer Bank oder einem Online-Broker. Dort suchst du die Aktie, gibst die Stückzahl ein und kaufst. Der Kurs kann stark fallen: Nimm nur Geld, das du jahrelang nicht brauchst, und verteil es.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aktie
+
+5359 Wie halte ich einen Hamster?
+~ hamster halten | was braucht ein hamster | hamsterkäfig größe | hamster haltung
+= Immer allein, in einem Gehege von mindestens 100 mal 50 Zentimetern mit tiefer Einstreu zum Graben, Haus, Sandbad und einem großen Laufrad. Dazu Körnerfutter, etwas Grünes und Wasser. Er ist nachts wach, also tagsüber schlafen lassen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamster
+
+5360 Wie richte ich ein Aquarium ein?
+~ aquarium einrichten | aquarium für anfänger | wann dürfen fische ins aquarium | aquarium einfahren
+= Nimm mindestens 60 Liter und stell es nicht in die Sonne. Dann kommen Kies, Pflanzen, Filter, Heizer und Wasser hinein. Lass es drei bis vier Wochen ohne Fische laufen, sonst wird Nitrit giftig. Miss die Werte und starte mit wenigen Fischen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aquarium
+
+5361 Wie zähme ich einen Wellensittich?
+~ wellensittich zahm machen | wellensittich handzahm bekommen | mein wellensittich hat angst vor mir
+= Lass ihm eine Woche Ruhe und rede leise mit ihm. Halt dann Kolbenhirse durch das Gitter, später auf der offenen Hand im Käfig. Nie greifen oder jagen. Jeden Tag zehn Minuten, nach einigen Wochen steigt er oft auf den Finger.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wellensittich
+
+5362 Wie esse ich weniger Zucker?
+~ weniger zucker essen | wie komme ich vom zucker weg | zuckerfrei leben | wie viel zucker am tag ist gesund
+= Fang bei Getränken an: Wasser oder Tee statt Limo und Saft. Misch Fruchtjoghurt mit Naturjoghurt und nimm Obst statt Süßem. Empfohlen sind höchstens 50 Gramm zugesetzter Zucker am Tag. Nach zwei bis drei Wochen schmeckt vieles süß genug.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+5364 Wie werde ich einen Ohrwurm los?
+~ wie bekomme ich einen ohrwurm los | was hilft gegen einen ohrwurm | lied im kopf | ohrwurm loswerden
+= Hör das Lied einmal ganz bis zum Ende, denn das Gehirn hängt oft an einem Bruchstück. Oder kau Kaugummi, lies etwas oder lös ein Rätsel. Nicht dagegen ankämpfen, sonst bleibt er länger. Meist ist er nach ein paar Stunden weg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohrwurm
+
+5365 Wann benutzt man ein Semikolon?
+~ wie benutzt man ein semikolon | strichpunkt regeln | semikolon beispiel | wann setzt man einen strichpunkt
+= Zwischen zwei Hauptsätzen, die eng zusammengehören: stärker als ein Komma, schwächer als ein Punkt. Danach geht es klein weiter. Beispiel: „Es regnet; wir bleiben zu Hause.“ Es trennt auch Gruppen in langen Aufzählungen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Semikolon
+
+5366 Wie lese ich einen Fahrplan?
+~ fahrplan lesen | busfahrplan lesen | fahrplan verstehen | wie finde ich den richtigen bus
+= Such zuerst deine Linie und die Richtung, also die Endstation. Dann den Tag: werktags, Samstag oder Sonntag. Links steht die Stunde, daneben die Minuten. Achte auf kleine Zeichen, sie gelten etwa nur an Schultagen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrplan
+
+5367 Wie halte ich mein Auto sauber?
+~ auto putzen | auto innen reinigen | wie oft auto waschen
+= Etwa alle zwei bis vier Wochen waschen, im Winter öfter, denn Salz fördert Rost. Vogelkot gleich entfernen, er greift den Lack an. Innen: Müll raus, saugen, Flächen feucht wischen, Scheiben mit Glasreiniger. Ein Müllbeutel hilft.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autowäsche
+
+5368 Wie spricht man Croissant aus?
+~ wie spreche ich croissant aus | croissant aussprache | wie spricht man croissant richtig aus
+= Etwa „kroassoh“: vorn „kroa“, dann ein scharfes „ss“ und am Ende ein durch die Nase gesprochenes „o“. Das „t“ hörst du nicht. Auf Deutsch ist das Wort sächlich: das Croissant.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Croissant

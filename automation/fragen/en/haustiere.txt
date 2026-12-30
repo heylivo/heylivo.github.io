@@ -335,7 +335,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/igel/
 
 984 What do I do if a baby bird fell out of its nest?
-~ found a baby bird | baby bird on the ground | injured bird | bird fell out of nest
+~ found a baby bird | baby bird on the ground | injured bird | bird fell out of nest | what do i do if i find a bird | i found an injured bird | i found a baby bird
 = Watch it from a distance first, because the parents often keep feeding it. If it's hurt, call a bird rescue or a vet. If it's in danger, put it in a nearby bush.
 > Check on the bird | i0
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/wildtiere/jungvoegel/
@@ -839,7 +839,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
 
 3099 How big does a hamster cage need to be?
-~ hamster cage size | cage for a hamster | hamster wheel size
+~ cage for a hamster | hamster wheel size
 = At least one square metre of floor and 70 centimetres high, with deep bedding for digging. Usual cages are far too small. In the wheel the back must stay straight.
 > Clean the hamster cage | d7
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/

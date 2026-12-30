@@ -11290,7 +11290,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rührteig
 
 5214 ¿Cómo planifico mi día?
-~ planificar el día | organizar mi día | plan diario
+~ organizar mi día | plan diario
 = Apunta por la noche las tres cosas más importantes de mañana y haz primero la más difícil. Planifica solo la mitad del tiempo, porque siempre surge algo. Las citas con hora te las apunto yo.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tagesablauf
@@ -12114,3 +12114,75 @@
 = Enciende la calefacción y espera un poco. Pon un vaso bajo la válvula pequeña y ábrela con la llave. Primero sale aire; cuando salga solo agua, ciérrala. Después comprueba la presión.
 > -
 # Tipp
+
+5356 ¿Cómo salvo una comida quemada?
+~ se me ha quemado la comida | sopa quemada | se me ha pegado el guiso
+= Aparta la olla del fuego enseguida y pasa lo de arriba a otra limpia, sin raspar el fondo. Si aún sabe un poco a quemado, ayuda una patata cruda, un chorrito de leche o algo de azúcar. Corta lo que esté negro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochen
+
+5357 ¿Cómo envío dinero al extranjero?
+~ transferencia al extranjero | mandar dinero a otro país | transferencia internacional
+= En euros y dentro de Europa basta el IBAN y suele llegar en un día laborable. Para otros países a menudo hace falta también el BIC. Compara la comisión y el tipo de cambio: los servicios por internet suelen ser más baratos que el banco.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auslandsüberweisung
+
+5358 ¿Cómo compro acciones?
+~ comprar acciones | acciones para principiantes | cómo empiezo a invertir en bolsa
+= Necesitas una cuenta de valores en un banco o un bróker por internet. Allí buscas la acción, pones cuántas quieres y compras. El precio puede caer mucho: usa solo dinero que no necesites en años y repártelo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aktie
+
+5359 ¿Cómo cuido un hámster?
+~ qué necesita un hámster | tamaño de la jaula del hámster | cuidados del hámster
+= Siempre solo, en un recinto de al menos 100 por 50 centímetros con mucho lecho para cavar, casita, baño de arena y una rueda grande. Dale semillas, algo verde y agua. Está despierto de noche: déjalo dormir de día.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamster
+
+5360 ¿Cómo monto un acuario?
+~ acuario para principiantes | cuándo puedo meter peces en el acuario | montar una pecera
+= Elige al menos 60 litros y no lo pongas al sol. Pon grava, plantas, filtro, calentador y agua. Déjalo funcionar de tres a cuatro semanas sin peces, si no los nitritos son tóxicos. Mide el agua y empieza con pocos peces.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aquarium
+
+5361 ¿Cómo domestico un periquito?
+~ amansar un periquito | mi periquito me tiene miedo | cómo hago que mi periquito se suba a la mano
+= Déjalo tranquilo una semana y háblale bajito. Luego ofrécele mijo entre los barrotes y más tarde en la mano abierta dentro de la jaula. No lo agarres nunca. Con diez minutos al día, en unas semanas suele subirse al dedo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wellensittich
+
+5362 ¿Cómo como menos azúcar?
+~ dejar el azúcar | reducir el azúcar | cuánto azúcar al día es sano
+= Empieza por las bebidas: agua o té en vez de refrescos y zumos. Mezcla yogur de frutas con natural y come fruta en vez de dulces. Se aconsejan como mucho 50 gramos de azúcar añadido al día. En dos o tres semanas te acostumbras.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+5364 ¿Cómo me quito una canción de la cabeza?
+~ se me ha pegado una canción | canción pegada en la cabeza | qué hago contra una canción pegadiza
+= Escúchala una vez entera, porque el cerebro suele quedarse con un trozo. O mastica chicle, lee algo o haz un pasatiempo. No luches contra ella o durará más. Casi siempre se va en unas horas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohrwurm
+
+5365 ¿Cuándo se usa el punto y coma?
+~ cómo se usa el punto y coma | punto y coma ejemplo | reglas del punto y coma
+= Entre dos frases completas muy relacionadas: separa más que la coma y menos que el punto. Después se sigue con minúscula. Ejemplo: «Está lloviendo; nos quedamos en casa.» También separa grupos en listas largas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Semikolon
+
+5366 ¿Cómo leo un horario de autobús?
+~ leer un horario de tren | cómo se lee un horario | entender los horarios del autobús
+= Busca primero tu línea y la dirección, es decir, la última parada. Luego el día: laborables, sábado o domingo. A la izquierda suele estar la hora y al lado los minutos. Fíjate en los signos pequeños: marcan excepciones.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrplan
+
+5367 ¿Cómo mantengo limpio el coche?
+~ limpiar el coche por dentro | cómo limpio el coche
+= Lávalo cada dos a cuatro semanas, más a menudo en invierno o junto al mar, porque la sal oxida. Quita enseguida los excrementos de pájaro, dañan la pintura. Dentro: fuera basura, aspira y pasa un paño húmedo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autowäsche
+
+1010 ¿Cómo hago un testamento?
+~ hacer testamento | testamento ológrafo | cuánto cuesta un testamento | vale un testamento escrito a mano
+= En España lo más seguro es ir al notario: es rápido y suele costar unos 50 euros. A mano también vale si lo escribes entero tú, con fecha completa y firma. A ordenador no es válido sin notario.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__2247.html

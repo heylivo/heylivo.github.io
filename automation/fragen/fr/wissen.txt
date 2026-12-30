@@ -11275,7 +11275,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rührteig
 
 5214 Comment planifier ma journée ?
-~ planifier sa journée | organiser ma journée | planning du jour
+~ organiser ma journée | planning du jour
 = Notez le soir les trois choses les plus importantes du lendemain et commencez par la plus dure. Ne remplissez que la moitié du temps, il y a toujours un imprévu. Je peux noter vos rendez-vous avec l'heure.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tagesablauf
@@ -12100,3 +12100,75 @@
 = Allumez le chauffage et attendez un peu. Tenez un gobelet sous la petite vis de purge et ouvrez-la avec la clé. L'air siffle d'abord ; quand il ne coule que de l'eau, refermez. Vérifiez ensuite la pression.
 > -
 # Tipp
+
+5356 Comment rattraper un plat brûlé ?
+~ mon plat a brûlé | soupe brûlée | le plat a attaché au fond
+= Retirez tout de suite la casserole du feu et versez le dessus dans une casserole propre, sans gratter le fond. S'il reste un goût de brûlé, une pomme de terre crue, un peu de lait ou de sucre aide. Coupez ce qui est noir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochen
+
+5357 Comment envoyer de l'argent à l'étranger ?
+~ virement à l'étranger | virement international | transférer de l'argent à l'étranger
+= En euros et en Europe, l'IBAN suffit et l'argent arrive en général en un jour ouvré. Ailleurs, il faut souvent aussi le BIC. Comparez les frais et le taux de change : les services en ligne sont souvent moins chers que la banque.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auslandsüberweisung
+
+5358 Comment acheter des actions ?
+~ acheter des actions en bourse | actions pour débutants | comment débuter en bourse
+= Il vous faut un compte-titres dans une banque ou chez un courtier en ligne. Vous y cherchez l'action, indiquez la quantité et achetez. Le cours peut chuter : n'utilisez que de l'argent dont vous n'aurez pas besoin avant des années.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aktie
+
+5359 Comment s'occuper d'un hamster ?
+~ que faut-il pour un hamster | taille de la cage du hamster | soins du hamster
+= Toujours seul, dans un espace d'au moins 100 sur 50 centimètres avec une litière épaisse pour creuser, une maison, un bain de sable et une grande roue. Donnez des graines, un peu de vert et de l'eau. Il vit la nuit, laissez-le dormir le jour.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamster
+
+5360 Comment installer un aquarium ?
+~ aquarium pour débutants | quand mettre les poissons dans l'aquarium | installer un aquarium
+= Prenez au moins 60 litres et évitez le soleil. Ajoutez gravier, plantes, filtre, chauffage et eau. Laissez tourner trois à quatre semaines sans poissons, sinon les nitrites sont toxiques. Testez l'eau et commencez avec peu de poissons.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aquarium
+
+5361 Comment apprivoiser une perruche ?
+~ apprivoiser une perruche ondulée | ma perruche a peur de moi | faire monter la perruche sur le doigt
+= Laissez-la tranquille une semaine et parlez-lui doucement. Offrez ensuite du millet à travers les barreaux, puis sur la main ouverte dans la cage. Ne l'attrapez jamais. Dix minutes par jour, et après quelques semaines elle monte souvent sur le doigt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wellensittich
+
+5362 Comment manger moins de sucre ?
+~ réduire le sucre | arrêter le sucre | combien de sucre par jour
+= Commencez par les boissons : eau ou thé au lieu de sodas et de jus. Mélangez yaourt aux fruits et nature, et mangez un fruit au lieu d'un gâteau. L'OMS conseille 50 grammes de sucres ajoutés par jour au plus. On s'habitue en deux à trois semaines.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+5364 Comment se débarrasser d'une chanson dans la tête ?
+~ j'ai une chanson dans la tête | ver d'oreille | que faire contre une chanson qui reste en tête
+= Écoutez-la une fois jusqu'au bout, car le cerveau reste souvent bloqué sur un fragment. Ou mâchez un chewing-gum, lisez, faites des mots croisés. Ne luttez pas, sinon elle reste plus longtemps. Elle part en général en quelques heures.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohrwurm
+
+5365 Quand utiliser le point-virgule ?
+~ comment utiliser le point-virgule | point-virgule exemple | règles du point-virgule
+= Entre deux phrases complètes étroitement liées : plus fort qu'une virgule, plus faible qu'un point. On continue avec une minuscule. Exemple : « Il pleut ; nous restons à la maison. » Il sépare aussi les éléments d'une longue liste.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Semikolon
+
+5366 Comment lire un horaire de bus ?
+~ lire un horaire de train | comment lire les horaires | comprendre une fiche horaire
+= Trouvez d'abord votre ligne et la direction, c'est-à-dire le terminus. Puis le jour : semaine, samedi ou dimanche. L'heure est souvent à gauche, les minutes à côté. Attention aux petits signes, ils indiquent des exceptions.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrplan
+
+5367 Comment garder ma voiture propre ?
+~ nettoyer l'intérieur de la voiture | comment nettoyer ma voiture | à quelle fréquence laver sa voiture
+= Lavez-la toutes les deux à quatre semaines, plus souvent en hiver, car le sel fait rouiller. Enlevez vite les fientes d'oiseaux, elles abîment la peinture. Dedans : jetez les déchets, aspirez et passez un chiffon humide.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autowäsche
+
+1010 Comment écrire un testament ?
+~ faire un testament | testament olographe | un testament écrit à la main est-il valable
+= En France, le testament olographe doit être écrit entièrement à la main, daté et signé de votre main. Tapé à l'ordinateur, il n'est pas valable. Un notaire peut le garder et l'enregistrer pour qu'on le retrouve.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__2247.html

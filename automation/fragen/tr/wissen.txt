@@ -12071,3 +12071,75 @@
 = Kaloriferi aç ve biraz bekle. Küçük vananın altına bardak tut ve anahtarla aç. Önce hava çıkar, yalnız su gelince kapat. Sonra kombinin basıncını kontrol et.
 > -
 # Tipp
+
+5356 Yanan yemek nasıl kurtarılır?
+~ yemeğim yandı ne yapmalıyım | çorba dibi tuttu | yemeğin dibi tuttu
+= Tencereyi hemen ocaktan al, dibini kazımadan üst kısmı temiz bir tencereye boşalt. Hâlâ hafif yanık tadı varsa çiğ patates, biraz süt ya da şeker yardım eder. Kararan yerleri kes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochen
+
+5357 Yurt dışına nasıl para gönderilir?
+~ yurt dışına para gönderme | yurt dışına havale | uluslararası para transferi
+= Avrupa'ya euro gönderirken alıcının IBAN'ı, çoğu ülke için ayrıca BIC (SWIFT) kodu gerekir. Hem ücreti hem de kuru karşılaştır: internet hizmetleri çoğu zaman bankadan ucuzdur. Yalnızca gerçekten tanıdığın kişilere gönder.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auslandsüberweisung
+
+5358 Hisse senedi nasıl alınır?
+~ hisse senedi alma | yeni başlayanlar için borsa | borsaya nasıl girilir
+= Bir bankada ya da aracı kurumda yatırım hesabı açman gerekir. Orada hisseyi bulur, adedi yazar ve alırsın. Fiyat çok düşebilir: yalnızca yıllarca ihtiyaç duymayacağın parayı kullan ve bölüştür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aktie
+
+5359 Hamster nasıl bakılır?
+~ hamster bakımı | hamstere ne lazım
+= Her zaman tek başına, en az 100'e 50 santimlik bir alanda; kazması için derin talaş, yuva, kum banyosu ve büyük bir çark koy. Tohum, biraz yeşillik ve su ver. Gece uyanıktır, gündüz bırak uyusun.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamster
+
+5360 Akvaryum nasıl kurulur?
+~ yeni başlayanlar için akvaryum | akvaryuma balık ne zaman konur | akvaryum kurulumu
+= En az 60 litrelik seç ve güneşe koyma. Çakıl, bitki, filtre, ısıtıcı ve su ekle. Üç dört hafta balıksız çalıştır, yoksa nitrit balıkları zehirler. Suyu ölç ve az balıkla başla.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aquarium
+
+5361 Muhabbet kuşu nasıl alıştırılır?
+~ muhabbet kuşu ele alıştırma | muhabbet kuşum benden korkuyor | muhabbet kuşu parmağa nasıl konar
+= Bir hafta rahat bırak ve alçak sesle konuş. Sonra parmaklıktan, daha sonra kafesin içinde açık avucunda dal darı ver. Asla yakalamaya çalışma. Günde on dakikayla birkaç hafta sonra çoğu zaman parmağına çıkar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wellensittich
+
+5362 Nasıl daha az şeker yerim?
+~ şekeri azaltmak | şekeri nasıl bırakırım | günde ne kadar şeker
+= İçeceklerden başla: gazoz ve meyve suyu yerine su ya da çay. Meyveli yoğurdu sade yoğurtla karıştır, tatlı yerine meyve ye. Günde en çok 50 gram eklenmiş şeker önerilir. İki üç haftada damak tadın alışır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+5364 Dilime takılan şarkıdan nasıl kurtulurum?
+~ dilime bir şarkı takıldı | aklımdan çıkmayan şarkı | kafama şarkı takıldı
+= Şarkıyı bir kez sonuna kadar dinle, çünkü beyin çoğu zaman bir parçaya takılır. Ya da sakız çiğne, bir şey oku, bulmaca çöz. Karşı koyma, daha uzun kalır. Genelde birkaç saatte geçer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohrwurm
+
+5365 Noktalı virgül ne zaman kullanılır?
+~ noktalı virgül nasıl kullanılır | noktalı virgül örnek | noktalı virgül kuralları
+= Birbirine sıkı bağlı iki cümle arasında kullanılır: virgülden güçlü, noktadan zayıftır. Sonrası küçük harfle devam eder. Örnek: “Yağmur yağıyor; evde kalıyoruz.” Uzun sıralamalarda grupları da ayırır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Semikolon
+
+5366 Otobüs tarifesi nasıl okunur?
+~ tren tarifesi nasıl okunur | sefer saatleri nasıl okunur | doğru otobüsü nasıl bulurum
+= Önce hattını ve yönünü, yani son durağı bul. Sonra günü: hafta içi, cumartesi ya da pazar. Solda genelde saat, yanında dakikalar yazar. Küçük işaretlere dikkat et, istisnaları gösterir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrplan
+
+5367 Arabamı nasıl temiz tutarım?
+~ arabanın içi nasıl temizlenir | araba nasıl temizlenir
+= İki dört haftada bir yıka, kışın ve deniz kenarında daha sık, çünkü tuz paslandırır. Kuş pisliğini hemen sil, boyaya zarar verir. İçeride: çöpü at, süpür, nemli bezle sil, camlar için cam temizleyici kullan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autowäsche
+
+1010 Vasiyetname nasıl yazılır?
+~ vasiyet yazmak | el yazısı vasiyet geçerli mi | noterde vasiyetname
+= Türkiye'de el yazılı vasiyetnamenin tamamını kendi elinle yazar, tarih atar ve imzalarsın. Bilgisayar çıktısı geçersizdir. Noterde iki tanıkla resmî vasiyetname yapmak daha güvenlidir.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__2247.html

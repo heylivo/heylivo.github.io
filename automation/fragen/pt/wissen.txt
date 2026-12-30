@@ -11290,7 +11290,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rührteig
 
 5214 Como planeio o meu dia?
-~ planear o dia | organizar o meu dia | plano diário
+~ organizar o meu dia | plano diário
 = À noite escreva as três coisas mais importantes de amanhã e faça primeiro a mais difícil. Preencha só metade do tempo, porque surge sempre algo. Os compromissos com hora posso anotá-los por si.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tagesablauf
@@ -12120,3 +12120,75 @@
 = Ligue o aquecimento e espere um pouco. Ponha um copo debaixo da válvula pequena e abra-a com a chave. Primeiro sai ar; quando sair só água, feche. Depois verifique a pressão.
 > -
 # Tipp
+
+5356 Como salvo comida queimada?
+~ a comida queimou | sopa queimada | o guisado pegou ao fundo
+= Tire logo a panela do lume e passe a parte de cima para outra limpa, sem raspar o fundo. Se ainda souber um pouco a queimado, ajuda uma batata crua, um pouco de leite ou de açúcar. Corte o que estiver preto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochen
+
+5357 Como envio dinheiro para o estrangeiro?
+~ transferência para o estrangeiro | transferência internacional | mandar dinheiro para outro país
+= Em euros e dentro da Europa basta o IBAN e costuma chegar num dia útil. Para outros países é muitas vezes preciso também o BIC. Compare a comissão e o câmbio: os serviços online são muitas vezes mais baratos do que o banco.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auslandsüberweisung
+
+5358 Como compro ações?
+~ comprar ações | ações para principiantes | como começo a investir na bolsa
+= Precisa de uma conta de títulos num banco ou numa corretora online. Aí procura a ação, indica quantas quer e compra. O preço pode cair muito: use só dinheiro de que não precise durante anos e reparta-o.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aktie
+
+5359 Como cuido de um hamster?
+~ o que precisa um hamster | tamanho da gaiola do hamster | cuidados com o hamster
+= Sempre sozinho, num espaço de pelo menos 100 por 50 centímetros com muita cama para escavar, casinha, banho de areia e uma roda grande. Dê sementes, um pouco de verde e água. Está acordado à noite: deixe-o dormir de dia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamster
+
+5360 Como monto um aquário?
+~ aquário para principiantes | quando posso pôr peixes no aquário | montar um aquário
+= Escolha pelo menos 60 litros e não o ponha ao sol. Junte areão, plantas, filtro, aquecedor e água. Deixe-o a funcionar três a quatro semanas sem peixes, senão os nitritos são tóxicos. Meça a água e comece com poucos peixes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aquarium
+
+5361 Como domestico um periquito?
+~ amansar um periquito | o meu periquito tem medo de mim | pôr o periquito no dedo
+= Deixe-o sossegado uma semana e fale baixinho. Depois ofereça painço pelas grades e mais tarde na mão aberta dentro da gaiola. Nunca o agarre. Com dez minutos por dia, ao fim de umas semanas costuma subir para o dedo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wellensittich
+
+5362 Como como menos açúcar?
+~ reduzir o açúcar | deixar o açúcar | quanto açúcar por dia
+= Comece pelas bebidas: água ou chá em vez de refrigerantes e sumos. Misture iogurte de fruta com natural e coma fruta em vez de doces. Aconselham-se no máximo 50 gramas de açúcar adicionado por dia. Em duas ou três semanas habitua-se.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+5364 Como tiro uma música da cabeça?
+~ tenho uma música na cabeça | música que não sai da cabeça | música colada na cabeça
+= Ouça-a uma vez até ao fim, porque o cérebro fica muitas vezes preso num bocado. Ou mastigue uma pastilha, leia ou faça palavras cruzadas. Não lute contra ela, senão dura mais. Quase sempre passa em algumas horas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohrwurm
+
+5365 Quando se usa o ponto e vírgula?
+~ como se usa o ponto e vírgula | ponto e vírgula exemplo | regras do ponto e vírgula
+= Entre duas frases completas muito ligadas: separa mais do que a vírgula e menos do que o ponto. Depois continua-se com minúscula. Exemplo: «Está a chover; ficamos em casa.» Também separa grupos em listas longas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Semikolon
+
+5366 Como leio um horário de autocarros?
+~ ler um horário de comboios | como se lê um horário | perceber o horário do autocarro
+= Procure primeiro a linha e o sentido, ou seja, a última paragem. Depois o dia: útil, sábado ou domingo. À esquerda está em geral a hora e ao lado os minutos. Repare nos sinais pequenos, que indicam exceções.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrplan
+
+5367 Como mantenho o carro limpo?
+~ limpar o carro por dentro | como limpo o carro
+= Lave-o a cada duas a quatro semanas, mais vezes junto ao mar, porque o sal provoca ferrugem. Tire logo os dejetos de pássaros, estragam a pintura. Por dentro: lixo fora, aspire e passe um pano húmido.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autowäsche
+
+1010 Como faço um testamento?
+~ fazer testamento | testamento no notário | um testamento escrito à mão é válido
+= Em Portugal faz-se no notário, com duas testemunhas; leve a identificação. Um texto que escreve em casa só vale se o notário o aprovar. Cônjuge e filhos têm sempre direito a uma parte da herança.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__2247.html

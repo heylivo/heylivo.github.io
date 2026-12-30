@@ -863,7 +863,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
 
 3099 Wie groß muss ein Hamsterkäfig sein?
-~ hamsterkäfig größe | hamster gehege | hamsterrad größe | einstreu hamster | hamster buddeln
+~ hamster gehege | hamsterrad größe | einstreu hamster | hamster buddeln
 = Mindestens ein Quadratmeter Grundfläche und 70 Zentimeter hoch, mit tiefer Einstreu zum Graben. Übliche Käfige sind viel zu klein. Im Laufrad muss der Rücken gerade bleiben.
 > Hamsterkäfig reinigen | d7
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/goldhamster/
@@ -875,7 +875,7 @@
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/andere-haustiere/wellensittiche/
 
 3101 Welche Fische sind gut für Anfänger?
-~ aquarium anfänger | erste fische | guppys | aquarium einrichten | aquarium wie groß
+~ aquarium anfänger | erste fische | guppys | aquarium wie groß
 = Guppys, Platys oder Panzerwelse in einem Becken ab etwa 60 Litern. Lass das Wasser drei bis vier Wochen einlaufen, bevor Fische einziehen.
 > Fische einsetzen | i28
 # Tipp

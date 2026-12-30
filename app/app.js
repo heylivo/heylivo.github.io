@@ -818,12 +818,16 @@ function showVoice(ask) {
   }
   // Server-Stimme schon aufwecken, während man spricht - sonst kommt die erste Antwort mit der Browser-Stimme
   if (ask && typeof livoWarm === "function") livoWarm();
-  if (ask && window.livoLand) livoLand.load(); // Länderwissen (laender.js)
-  if (ask && window.livoRegion) livoRegion.load(LANG); // Bundesstaaten, Provinzen, Herkunft von Speisen (region.js)
-  if (ask && window.livoWortschatz) livoWortschatz.load(LANG); // deutscher Wortschatz (wortschatz.js)
-  if (ask && window.livoMl) livoMl.load(); // Bedeutungssuche (ml.js)
-  if (ask && window.livoWelt) livoWelt.load(LANG); // Personen, Flüsse, Filme ... (welt.js)
-  if (ask && window.livoKatalog) livoKatalog.load(); // Fragenkatalog (katalog.js), erst hier und jede Gruppe für sich
+  // Reihenfolge fürs langsame Handy: erst Fragenkatalog und Länderwissen (die meisten Antworten), dann alles andere nacheinander
+  if (ask) {
+    var laden = [
+      function () { return window.livoRegion && livoRegion.load(LANG); }, // Bundesstaaten, Provinzen, Herkunft von Speisen (region.js)
+      function () { return window.livoWelt && livoWelt.load(LANG); }, // Personen, Flüsse, Filme ... (welt.js)
+      function () { return window.livoWortschatz && livoWortschatz.load(LANG); }, // deutscher Wortschatz (wortschatz.js)
+      function () { return window.livoMl && livoMl.load(); } // Bedeutungssuche (ml.js)
+    ], weiter = function () { var f = laden.shift(); if (f) Promise.resolve(f()).then(weiter, weiter); };
+    Promise.all([window.livoKatalog && livoKatalog.load(), window.livoLand && livoLand.load()]).then(weiter, weiter);
+  }
   if (ask && window.livoWissen) livoWissen.load(); // Wissensdatenbank laden (wissen.js), höchstens alle 12 Stunden neu
   pendingSaid = "";
   document.getElementById("sayForm").addEventListener("submit", function (e) {
@@ -1020,7 +1024,7 @@ function understand(text, spoken, waited) {
     // Gespräch: die Frage als Nutzer-Blase (die vorläufige vom Zuhören wird fest), darunter eine neue Livo-Blase, die
     // schon vor livoAnswer #heard ist - späte Antworten (w.later in greeting.js) landen so genau dort
     var chat = document.getElementById("chat"), prev = document.getElementById("heard");
-    // Sehr schnell gefragt, der Fragenkatalog lädt noch: kurz warten (höchstens 6 Sekunden) statt "weiß ich nicht"
+    // Sehr schnell gefragt, der Fragenkatalog lädt noch: kurz warten (höchstens 9 Sekunden) statt "weiß ich nicht"
     if (!waited && chat && window.livoKatalog && livoKatalog.pending()) {
       var sure = false, go = function () {
         if (sure) return;
@@ -1028,7 +1032,7 @@ function understand(text, spoken, waited) {
         if (askMode && !sheet.hidden && document.getElementById("chat") === chat) understand(text, spoken, true);
       };
       chatMe(full, true); chatStatus("…");
-      livoKatalog.load().then(go, go); setTimeout(go, 6000);
+      livoKatalog.load().then(go, go); setTimeout(go, 9000);
       return;
     }
     // Bedeutungssuche (ml.js): die Frage vorab auf dem Gerät rechnen (meist unter 0,2 Sekunden, höchstens 1,5)

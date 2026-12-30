@@ -1085,7 +1085,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Bruttoinlandsprodukt
 
 1485 Co to jest akcja?
-~ akcje | dywidenda | kupowanie akcji
+~ akcje | dywidenda
 = Mały udział w firmie. Gdy idzie jej dobrze, wartość może rosnąć, a niektóre wypłacają ci część zysku, dywidendę. Wartość może jednak też mocno spaść.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Aktie
@@ -11312,7 +11312,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Rührteig
 
 5214 Jak zaplanować dzień?
-~ planowanie dnia | plan dnia | jak zorganizować dzień
+~ planowanie dnia
 = Wieczorem zapisz trzy najważniejsze rzeczy na jutro i zacznij od najtrudniejszej. Zaplanuj tylko połowę czasu, bo zawsze coś wypadnie. Terminy z godziną chętnie ci zapiszę.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tagesablauf
@@ -12153,3 +12153,75 @@
 = Włącz ogrzewanie i chwilę odczekaj. Trzymaj kubek pod małym zaworkiem i otwórz go kluczykiem. Najpierw syczy powietrze, a gdy leci sama woda, zakręć. Potem sprawdź ciśnienie.
 > -
 # Tipp
+
+5356 Jak uratować przypalone jedzenie?
+~ przypaliło mi się jedzenie | przypalona zupa | przypalony sos
+= Od razu zdejmij garnek z ognia i przelej wierzch do czystego, nie skrobiąc dna. Gdy nadal czuć lekko spaleniznę, pomaga surowy ziemniak, odrobina mleka albo cukru. Czarne części odkrój.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kochen
+
+5357 Jak wysłać pieniądze za granicę?
+~ przelew zagraniczny | przelew za granicę | wysłać pieniądze do innego kraju
+= W euro w Europie wystarczy IBAN, a pieniądze są zwykle w jeden dzień roboczy. Do innych krajów często potrzebny jest też kod BIC. Porównaj opłatę i kurs wymiany: serwisy internetowe bywają tańsze niż bank.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Auslandsüberweisung
+
+5358 Jak kupić akcje?
+~ kupowanie akcji | akcje dla początkujących | jak zacząć inwestować na giełdzie
+= Potrzebujesz rachunku maklerskiego w banku lub u brokera internetowego. Wyszukujesz akcję, wpisujesz liczbę i kupujesz. Kurs może mocno spaść: używaj tylko pieniędzy, których nie potrzebujesz przez lata, i rozłóż je.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aktie
+
+5359 Jak dbać o chomika?
+~ czego potrzebuje chomik | klatka dla chomika wielkość | opieka nad chomikiem
+= Zawsze sam, w wybiegu co najmniej 100 na 50 centymetrów, z grubą ściółką do kopania, domkiem, kąpielą piaskową i dużym kołowrotkiem. Dawaj ziarna, trochę zieleniny i wodę. Jest aktywny nocą, w dzień daj mu spać.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hamster
+
+5360 Jak założyć akwarium?
+~ akwarium dla początkujących | kiedy wpuścić ryby do akwarium | zakładanie akwarium
+= Wybierz co najmniej 60 litrów i nie stawiaj go na słońcu. Daj żwir, rośliny, filtr, grzałkę i wodę. Niech działa trzy, cztery tygodnie bez ryb, inaczej azotyny je zatrują. Zbadaj wodę i zacznij od kilku ryb.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aquarium
+
+5361 Jak oswoić papużkę?
+~ oswajanie papużki falistej | moja papużka się mnie boi | jak nauczyć papużkę siadać na palcu
+= Daj jej tydzień spokoju i mów do niej cicho. Potem podawaj proso przez pręty, później na otwartej dłoni w klatce. Nigdy nie łap jej ręką. Dziesięć minut dziennie i po kilku tygodniach często wchodzi na palec.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wellensittich
+
+5362 Jak jeść mniej cukru?
+~ ograniczyć cukier | jak rzucić cukier | ile cukru dziennie
+= Zacznij od napojów: woda lub herbata zamiast słodkich napojów i soków. Mieszaj jogurt owocowy z naturalnym i jedz owoce zamiast słodyczy. Zaleca się najwyżej 50 gramów dodanego cukru dziennie. Po dwóch, trzech tygodniach przywykniesz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucker
+
+5364 Jak pozbyć się piosenki z głowy?
+~ piosenka chodzi mi po głowie | utknęła mi piosenka w głowie | co na natrętną melodię
+= Posłuchaj jej raz do samego końca, bo mózg często zatrzymuje się na fragmencie. Albo żuj gumę, poczytaj, rozwiąż krzyżówkę. Nie walcz z nią, bo zostanie dłużej. Zwykle mija po kilku godzinach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohrwurm
+
+5365 Kiedy używa się średnika?
+~ jak używać średnika | średnik przykład | zasady użycia średnika
+= Między dwoma zdaniami, które ściśle się łączą: mocniejszy niż przecinek, słabszy niż kropka. Dalej piszesz małą literą. Przykład: „Pada deszcz; zostajemy w domu”. Rozdziela też grupy w długich wyliczeniach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Semikolon
+
+5366 Jak czytać rozkład jazdy?
+~ rozkład jazdy autobusów jak czytać | jak odczytać rozkład jazdy | jak znaleźć właściwy autobus
+= Najpierw znajdź linię i kierunek, czyli przystanek końcowy. Potem dzień: roboczy, sobota albo niedziela. Po lewej jest zwykle godzina, obok minuty. Zwróć uwagę na małe znaki, oznaczają wyjątki, np. tylko dni szkolne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fahrplan
+
+5367 Jak utrzymać auto w czystości?
+~ sprzątanie samochodu w środku | jak wyczyścić samochód
+= Myj je co dwa do czterech tygodni, zimą częściej, bo sól powoduje rdzę. Ptasie odchody usuwaj od razu, niszczą lakier. W środku: wyrzuć śmieci, odkurz, przetrzyj wilgotną szmatką, a szyby płynem do szkła.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autowäsche
+
+1010 Jak napisać testament?
+~ testament własnoręczny | czy testament pisany ręcznie jest ważny | sporządzić testament
+= W Polsce testament własnoręczny musi być napisany w całości ręcznie, podpisany i najlepiej z datą. Wydruk z komputera jest nieważny. Bezpieczniej u notariusza, bo wtedy trudniej go podważyć i łatwiej odnaleźć.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__2247.html
