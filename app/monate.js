@@ -244,5 +244,5 @@
   };
 
   var logik = root.livoLogik;
-  root.livoLogik = function (text) { var r = null; try { var g = size(text); if (g) return g; r = hear(text) || span(text) || letter(text) || place(text); if (r && root.livoKatalog && root.livoKatalog.has && root.livoKatalog.has(text)) r = null; } catch (e) { r = null; } return r || /* steht die Frage genau so im Katalog, gilt dessen Antwort */ (logik ? logik(text) : null); };
+  root.livoLogik = function (text) { var r = null; try { var g = size(text); if (g) return g; if (root.livoKatalog && root.livoKatalog.immer && (g = root.livoKatalog.immer(text))) return g; r = hear(text) || span(text) || letter(text) || place(text); if (r && root.livoKatalog && root.livoKatalog.has && root.livoKatalog.has(text)) r = null; } catch (e) { r = null; } return r || /* steht die Frage genau so im Katalog, gilt dessen Antwort */ (logik ? logik(text) : null); };
 })(typeof window !== "undefined" ? window : globalThis);

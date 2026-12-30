@@ -1991,7 +1991,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 1868 Dove vivono i pinguini?
-~ pinguini | pinguini e orsi polari | i pinguini volano
+~ pinguini | pinguini e orsi polari
 = Nell’emisfero sud, molti in Antartide. Gli orsi polari vivono al nord, perciò non si incontrano mai. I pinguini non volano, ma si immergono molto bene.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Pinguine
@@ -2243,7 +2243,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gravitation
 
 1915 A quanti gradi bolle l’acqua?
-~ punto di ebollizione dell’acqua | a quanti gradi gela l’acqua | acqua che bolle gradi
+~ punto di ebollizione dell’acqua | acqua che bolle gradi
 = A 100 gradi, in alta montagna un po’ prima. Gela a 0 gradi.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Siedepunkt
@@ -6076,7 +6076,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gitarre
 
 4324 Che colori ha il semaforo?
-~ cosa significano i colori del semaforo
+~ cosa significano i colori del semaforo | cosa significa il semaforo rosso | cosa significa il semaforo giallo
 = Rosso, giallo e verde. Rosso vuol dire fermarsi, giallo prepararsi a fermarsi, verde passare se la strada è libera.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ampel
@@ -12895,5 +12895,47 @@
 5453 Mi dici l'alfabeto?
 ~ dimmi l'alfabeto | recita l'alfabeto | com'è l'alfabeto
 = A, B, C, D, E, F, G, H, I, L, M, N, O, P, Q, R, S, T, U, V, Z. Nelle parole straniere ci sono anche J, K, W, X e Y.
+> -
+# Tipp
+
+5454 Dove sorge il sole?
+~ dove tramonta il sole | da che parte sorge il sole | dove nasce il sole
+= Sorge a est e tramonta a ovest. A mezzogiorno, in Italia, si trova a sud.
+> -
+# Tipp
+
+5458 I pinguini volano?
+~ i pinguini possono volare | i pinguini sanno volare
+= No, ma nuotano e si immergono benissimo: le ali funzionano come pinne.
+> -
+# Tipp
+
+5459 A quanti gradi gela l'acqua?
+~ a che temperatura gela l'acqua | punto di congelamento dell'acqua
+= A 0 gradi. L'acqua salata ha bisogno di più freddo, quella di mare gela a circa meno 2 gradi.
+> -
+# Tipp
+
+5460 Si può bere l'acqua di mare?
+~ bere acqua di mare | bere acqua salata
+= No. Contiene così tanto sale che il corpo perde più acqua di quanta ne bevi. Fa venire sempre più sete.
+> -
+# Tipp
+
+5461 I serpenti hanno le zampe?
+~ hanno zampe i serpenti
+= No, i serpenti non hanno zampe. Si muovono con i muscoli e le squame del ventre.
+> -
+# Tipp
+
+5463 Qual è la differenza tra frutta e verdura?
+~ differenza tra frutta e verdura
+= Il frutto nasce dal fiore e contiene i semi, come la mela. La verdura è un'altra parte della pianta, come radici e foglie: carote, insalata.
+> -
+# Tipp
+
+5464 Qual è il mese più freddo?
+~ mese più freddo | mese più caldo
+= Di solito gennaio. I più caldi sono luglio e agosto. A sud dell'equatore è il contrario.
 > -
 # Tipp

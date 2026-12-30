@@ -1991,7 +1991,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 1868 ¿Dónde viven los pingüinos?
-~ pingüinos | vuelan los pingüinos | dónde viven los osos polares
+~ pingüinos
 = En el hemisferio sur, muchos en la Antártida. Los osos polares viven en el norte, por eso nunca se encuentran. Los pingüinos no vuelan, pero bucean muy bien.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Pinguine
@@ -2243,7 +2243,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gravitation
 
 1915 ¿A cuántos grados hierve el agua?
-~ punto de ebullición del agua | a cuántos grados se congela el agua | agua hirviendo temperatura
+~ punto de ebullición del agua | agua hirviendo temperatura
 = A 100 grados; en las montañas altas, algo antes. Se congela a 0 grados.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Siedepunkt
@@ -6052,7 +6052,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gitarre
 
 4324 ¿Qué colores tiene el semáforo?
-~ qué significan los colores del semáforo
+~ qué significan los colores del semáforo | qué significa el semáforo en rojo | qué significa el semáforo en ámbar
 = Rojo, amarillo y verde. Rojo es parar, amarillo es prepararse para parar y verde es pasar si el camino está libre.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ampel
@@ -12808,5 +12808,47 @@
 5453 ¿Puedes decir el alfabeto?
 ~ dime el alfabeto | dime el abecedario | cómo es el abecedario
 = A, B, C, D, E, F, G, H, I, J, K, L, M, N, Ñ, O, P, Q, R, S, T, U, V, W, X, Y, Z.
+> -
+# Tipp
+
+5454 ¿Por dónde sale el sol?
+~ dónde sale el sol | por dónde se pone el sol | dónde se pone el sol
+= Sale por el este y se pone por el oeste. Al mediodía, en España, está en el sur.
+> -
+# Tipp
+
+2790 ¿Dónde viven los osos polares?
+~ osos polares | oso polar
+= Alrededor del Polo Norte, en el Ártico. Nunca se encuentran con los pingüinos, que viven en el hemisferio sur.
+> -
+# Tipp
+
+5459 ¿A cuántos grados se congela el agua?
+~ a qué temperatura se congela el agua | punto de congelación del agua
+= A 0 grados. El agua salada necesita más frío; la del mar se congela a unos 2 grados bajo cero.
+> -
+# Tipp
+
+5460 ¿Se puede beber agua de mar?
+~ puedo beber agua de mar | beber agua salada
+= No. Tiene tanta sal que el cuerpo pierde más agua de la que bebes. Da cada vez más sed.
+> -
+# Tipp
+
+5461 ¿Las serpientes tienen patas?
+~ tienen patas las serpientes
+= No, las serpientes no tienen patas. Se mueven con los músculos y las escamas del vientre.
+> -
+# Tipp
+
+5463 ¿Cuál es la diferencia entre fruta y verdura?
+~ diferencia entre frutas y verduras
+= La fruta sale de la flor y lleva las semillas, como la manzana. La verdura son otras partes de la planta, como raíces y hojas: zanahoria, lechuga.
+> -
+# Tipp
+
+5464 ¿Cuál es el mes más frío?
+~ mes más frío | mes más caluroso
+= En España suele ser enero. Los más calurosos son julio y agosto. Al sur del ecuador es al revés.
 > -
 # Tipp

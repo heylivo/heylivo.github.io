@@ -1991,7 +1991,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 1868 Onde vivem os pinguins?
-~ pinguins | os pinguins voam | onde vivem os ursos-polares
+~ pinguins
 = No hemisfério sul, muitos na Antártida. Os ursos-polares vivem no norte, por isso nunca se encontram. Os pinguins não voam, mas mergulham muito bem.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Pinguine
@@ -2243,7 +2243,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gravitation
 
 1915 A quantos graus ferve a água?
-~ ponto de ebulição da água | a quantos graus congela a água | água a ferver temperatura
+~ ponto de ebulição da água | água a ferver temperatura
 = A 100 graus; nas montanhas altas, um pouco antes. Congela a 0 graus.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Siedepunkt
@@ -2339,7 +2339,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Flugzeug
 
 2277 Porque flutua um navio?
-~ como flutuam os navios | porque não afunda um navio de aço | impulsão
+~ como flutuam os navios | porque não afunda um navio de aço | impulsão | porque flutua um barco | porque é que os barcos flutuam
 = Desloca tanta água como o que pesa. Como tem muito ar dentro, no total é mais leve do que a água do mesmo volume.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Archimedisches_Prinzip
@@ -6040,7 +6040,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gitarre
 
 4324 Que cores tem o semáforo?
-~ o que significam as cores do semáforo
+~ o que significam as cores do semáforo | o que significa o sinal vermelho | o que significa o sinal amarelo
 = Vermelho, amarelo e verde. Vermelho é parar, amarelo é preparar para parar e verde é avançar se o caminho estiver livre.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ampel
@@ -12802,5 +12802,47 @@
 5453 Pode dizer o alfabeto?
 ~ diga o alfabeto | diz-me o alfabeto | como é o alfabeto
 = A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z.
+> -
+# Tipp
+
+5454 Onde nasce o sol?
+~ onde se põe o sol | de que lado nasce o sol
+= Nasce a leste e põe-se a oeste. Ao meio-dia, em Portugal, está a sul.
+> -
+# Tipp
+
+2790 Onde vivem os ursos polares?
+~ ursos polares | urso polar
+= À volta do Polo Norte, no Ártico. Nunca encontram pinguins, que vivem no hemisfério sul.
+> -
+# Tipp
+
+5459 A quantos graus congela a água?
+~ a que temperatura congela a água | ponto de congelação da água
+= A 0 graus. A água salgada precisa de mais frio; a do mar congela a cerca de 2 graus negativos.
+> -
+# Tipp
+
+5460 Pode-se beber água do mar?
+~ beber água do mar | beber água salgada
+= Não. Tem tanto sal que o corpo perde mais água do que a que se bebe. Só dá mais sede.
+> -
+# Tipp
+
+5461 As cobras têm patas?
+~ uma cobra tem patas | as cobras têm pernas
+= Não, as cobras não têm patas. Movem-se com os músculos e as escamas da barriga.
+> -
+# Tipp
+
+5463 Qual é a diferença entre fruta e legumes?
+~ diferença entre frutas e legumes
+= A fruta nasce da flor e tem as sementes, como a maçã. Os legumes são outras partes da planta, como raízes e folhas: cenoura, alface.
+> -
+# Tipp
+
+5464 Qual é o mês mais frio?
+~ mês mais frio | mês mais quente
+= Normalmente janeiro. Os mais quentes são julho e agosto. A sul do equador é ao contrário.
 > -
 # Tipp

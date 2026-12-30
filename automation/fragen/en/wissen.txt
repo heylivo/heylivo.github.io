@@ -1991,7 +1991,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 1868 Where do penguins live?
-~ penguins | can penguins fly | do polar bears eat penguins | do penguins live at the north pole
+~ penguins | do polar bears eat penguins | do penguins live at the north pole
 = In the southern half of the world, many in Antarctica. Polar bears live in the north, so they never meet. Penguins can't fly but dive very well.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Pinguine
@@ -2243,7 +2243,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gravitation
 
 1915 At what temperature does water boil?
-~ boiling point of water | when does water freeze | freezing point of water | what temperature does water freeze
+~ boiling point of water
 = At 100 °C (212 °F), a little earlier on high mountains. It freezes at 0 °C (32 °F).
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Siedepunkt
@@ -6154,7 +6154,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gitarre
 
 4324 What colours are traffic lights?
-~ what do the traffic light colours mean
+~ what do the traffic light colours mean | what does a red light mean | what does a yellow light mean | what does a green light mean
 = Red, yellow and green. Red means stop, yellow means get ready to stop, green means go if the way is clear.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ampel
@@ -12965,5 +12965,53 @@
 5453 Can you say the alphabet?
 ~ tell me the alphabet | say the alphabet | say the abc | how does the alphabet go
 = A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z.
+> -
+# Tipp
+
+5454 Where does the sun rise?
+~ where does the sun set | in which direction does the sun rise | does the sun rise in the east
+= It rises in the east and sets in the west. At midday it's in the south if you live in Europe or North America.
+> -
+# Tipp
+
+5459 At what temperature does water freeze?
+~ freezing point of water | when does water freeze
+= At 0 °C, that's 32 °F. Salt water needs it colder, sea water freezes at about −2 °C.
+> -
+# Tipp
+
+5460 Can you drink sea water?
+~ can you drink salt water | drinking sea water | is sea water drinkable
+= No. It holds so much salt that your body loses more water than you drink. It only makes you thirstier.
+> -
+# Tipp
+
+5461 Do snakes have legs?
+~ snake legs
+= No, snakes have no legs. They move with their muscles and belly scales.
+> -
+# Tipp
+
+5463 What is the difference between fruit and vegetables?
+~ fruit or vegetable difference | difference between fruit and vegetables
+= Fruit grows from the flower and holds the seeds, like apples. Vegetables are other parts of a plant, such as roots, leaves or stems, like carrots and lettuce.
+> -
+# Tipp
+
+5464 Which month is the coldest?
+~ coldest month | which month is the warmest | hottest month
+= In Europe and North America usually January. July is usually the warmest. South of the equator it's the other way round.
+> -
+# Tipp
+
+5468 How does a car work?
+~ how does a car engine work | how does a car drive
+= The engine turns the wheels through the gearbox and shafts. In a petrol car small explosions push the pistons, in an electric car power from the battery turns the motor.
+> -
+# Tipp
+
+5469 Where can I buy medicine?
+~ where do you buy medicine | buy medicine
+= At a pharmacy. Simple painkillers are also sold in many supermarkets in the UK and the USA. For stronger medicine you need a prescription.
 > -
 # Tipp

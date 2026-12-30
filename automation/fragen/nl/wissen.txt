@@ -1991,7 +1991,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 1868 Waar leven pinguïns?
-~ pinguïns | ijsbeer en pinguïn | kunnen pinguïns vliegen
+~ pinguïns | ijsbeer en pinguïn
 = Op het zuidelijk halfrond, veel op Antarctica. IJsberen leven in het noorden, daarom komen ze elkaar nooit tegen. Vliegen kunnen pinguïns niet, maar wel heel goed duiken.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Pinguine
@@ -2243,7 +2243,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gravitation
 
 1915 Bij hoeveel graden kookt water?
-~ kookpunt van water | vriespunt van water | wanneer bevriest water
+~ kookpunt van water
 = Bij 100 graden, op hoge bergen iets eerder. Bevriezen doet het bij 0 graden.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Siedepunkt
@@ -6071,7 +6071,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gitarre
 
 4324 Welke kleuren heeft een stoplicht?
-~ wat betekenen de kleuren van het stoplicht
+~ wat betekenen de kleuren van het stoplicht | wat betekent een rood stoplicht | wat betekent oranje bij het stoplicht
 = Rood, geel en groen. Rood is stoppen, geel is klaarmaken om te stoppen en groen is doorrijden als de weg vrij is.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ampel
@@ -12861,5 +12861,47 @@
 5453 Kun je het alfabet opzeggen?
 ~ zeg het alfabet | hoe gaat het alfabet | noem het alfabet
 = A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z.
+> -
+# Tipp
+
+5454 Waar komt de zon op?
+~ waar gaat de zon onder | in welke richting komt de zon op
+= In het oosten komt hij op en in het westen gaat hij onder. Rond de middag staat hij bij ons in het zuiden.
+> -
+# Tipp
+
+5458 Kunnen pinguïns vliegen?
+~ vliegen pinguïns
+= Nee, maar ze zwemmen en duiken heel goed. Hun vleugels werken als vinnen.
+> -
+# Tipp
+
+5459 Bij hoeveel graden bevriest water?
+~ wanneer bevriest water | vriespunt van water
+= Bij 0 graden. Zout water bevriest pas als het kouder is, zeewater bij ongeveer min 2 graden.
+> -
+# Tipp
+
+5460 Kun je zeewater drinken?
+~ mag je zeewater drinken | zout water drinken
+= Nee. Er zit zoveel zout in dat je lichaam meer water verliest dan je drinkt. Je krijgt er alleen meer dorst van.
+> -
+# Tipp
+
+5461 Hebben slangen poten?
+~ heeft een slang poten
+= Nee, slangen hebben geen poten. Ze bewegen met hun spieren en de schubben op hun buik.
+> -
+# Tipp
+
+5463 Wat is het verschil tussen fruit en groente?
+~ verschil fruit en groente
+= Fruit groeit uit de bloem en bevat de zaden, zoals een appel. Groente is een ander deel van de plant, zoals wortel of blad: wortels, sla.
+> -
+# Tipp
+
+5464 Wat is de koudste maand?
+~ koudste maand | warmste maand
+= Meestal januari. Het warmst is het meestal in juli. Ten zuiden van de evenaar is het andersom.
 > -
 # Tipp

@@ -2243,7 +2243,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gravitation
 
 1915 Su kaç derecede kaynar?
-~ su kaç derecede donar | kaynama noktası | suyun donma noktası
+~ kaynama noktası
 = 100 derecede, yüksek dağlarda biraz daha önce. 0 derecede donar.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Siedepunkt
@@ -5753,7 +5753,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 Yağmur nereden gelir?
-~ yağmur neden yağar | yağmur nasıl oluşur
+~ yağmur neden yağar | yağmur nasıl oluşur | neden yağmur yağar | yağmur niye yağar
 = Güneş suyu, en çok da denizi buharlaştırır. Yukarıda hava soğuktur, buhar damlacık ve bulut olur. Damlalar yeterince ağırlaşınca yağmur yağar.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -12765,5 +12765,47 @@
 5453 Alfabeyi söyler misin?
 ~ alfabeyi say | alfabeyi söyle | bana alfabeyi söyle
 = A, B, C, Ç, D, E, F, G, Ğ, H, I, İ, J, K, L, M, N, O, Ö, P, R, S, Ş, T, U, Ü, V, Y, Z.
+> -
+# Tipp
+
+5454 Güneş nereden doğar?
+~ güneş nereden batar | güneş nerede batar | güneş hangi yönden doğar
+= Doğudan doğar, batıdan batar. Öğlen Türkiye'de güneydedir.
+> -
+# Tipp
+
+5455 Trafik ışıklarının renkleri ne anlama gelir?
+~ kırmızı ışık ne demek | sarı ışık ne demek | yeşil ışık ne demek | trafik ışıkları
+= Kırmızı: dur. Sarı: birazdan kırmızı yanacak, güvenle durabiliyorsan dur. Yeşil: yol boşsa geç.
+> -
+# Tipp
+
+5459 Su kaç derecede donar?
+~ suyun donma noktası | su ne zaman donar
+= 0 derecede. Tuzlu su daha soğukta donar, deniz suyu yaklaşık eksi 2 derecede.
+> -
+# Tipp
+
+5460 Deniz suyu içilir mi?
+~ deniz suyu içmek | tuzlu su içilir mi
+= Hayır. İçinde o kadar çok tuz var ki vücut içtiğinden fazla su kaybeder. Daha çok susarsın.
+> -
+# Tipp
+
+5461 Yılanların bacağı var mı?
+~ yılanın ayağı var mı | yılanların ayakları var mı
+= Hayır, yılanların bacağı yoktur. Kasları ve karınlarındaki pullarla ilerlerler.
+> -
+# Tipp
+
+5463 Meyve ile sebze arasındaki fark nedir?
+~ meyve sebze farkı
+= Meyve çiçekten oluşur ve içinde çekirdek ya da tohum vardır, elma gibi. Sebze bitkinin kök, yaprak gibi başka kısımlarıdır: havuç, marul.
+> -
+# Tipp
+
+5464 En soğuk ay hangisi?
+~ en soğuk ay | en sıcak ay
+= Genellikle ocak. En sıcak aylar temmuz ve ağustostur. Ekvatorun güneyinde tam tersidir.
 > -
 # Tipp

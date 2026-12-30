@@ -1123,7 +1123,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Quantit%C3%A4t
 
 1490 Was ist ein Adjektiv?
-~ adjektiv | wiewort | was sind adjektive | adjektiv beispiele | was ist ein wiewort | was ist ein verb | was ist ein nomen | wortarten
+~ adjektiv | wiewort | was sind adjektive | adjektiv beispiele | was ist ein wiewort | was ist ein nomen | wortarten
 = Ein Wiewort: Es sagt, wie etwas ist, zum Beispiel „schnell“ oder „blau“. Ein Nomen benennt etwas („Hund“), ein Verb sagt, was passiert („laufen“).
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Adjektiv
@@ -2353,7 +2353,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gravitation
 
 1915 Bei wie viel Grad kocht Wasser?
-~ siedepunkt wasser | wann kocht wasser | gefrierpunkt wasser | bei wie viel grad gefriert wasser | kochendes wasser temperatur
+~ siedepunkt wasser | wann kocht wasser | kochendes wasser temperatur
 = Bei 100 Grad, auf hohen Bergen etwas früher. Gefrieren tut es bei 0 Grad.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Siedepunkt
@@ -6517,7 +6517,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 Woher kommt der Regen?
-~ wie entsteht regen | warum regnet es
+~ wie entsteht regen | warum regnet es | warum gibt es regen
 = Die Sonne lässt Wasser verdunsten, vor allem über dem Meer. In der kühlen Höhe werden daraus Tröpfchen und Wolken. Sind die Tropfen schwer genug, regnet es.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -6781,7 +6781,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gitarre
 
 4324 Welche Farben hat eine Ampel?
-~ farben der ampel | was bedeuten die farben der ampel | welche farben hat die ampel | welche farbe hat die ampel
+~ farben der ampel | was bedeuten die farben der ampel | welche farben hat die ampel | welche farbe hat die ampel | was bedeutet rot an der ampel | was bedeutet gelb an der ampel | was bedeutet grün an der ampel
 = Rot, Gelb und Grün. Rot heißt anhalten, Gelb heißt warten, Grün heißt fahren, wenn der Weg frei ist.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ampel
@@ -10490,7 +10490,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Fliege_(Kleidung)
 
 4963 Wie bindet man die Schuhe?
-~ wie binde ich eine schleife | schuhe binden lernen
+~ wie binde ich eine schleife | schuhe binden lernen | wie bindet man schuhe | schleife binden | wie bindet man eine schleife
 = Enden überkreuzen, eins untendurch, festziehen. Mit einem Ende eine Schlaufe machen, das andere darum herumlegen und als zweite Schlaufe durchziehen. Kinder lernen es mit etwa fünf bis sechs Jahren.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schnürsenkel
@@ -12687,3 +12687,92 @@
 > -
 # Tipp
 
+5454 Wo geht die Sonne auf?
+~ wo geht die sonne unter | in welcher himmelsrichtung geht die sonne auf | wo steht die sonne mittags | geht die sonne im osten auf | und wo geht sie unter
+= Im Osten geht sie auf, mittags steht sie bei uns im Süden, und im Westen geht sie unter.
+> -
+# Tipp
+
+5456 Wie heißen die deutschen Bundesländer?
+~ nenne die bundesländer | zähle die bundesländer auf | alle bundesländer | bundesländer aufzählen | kannst du mir die bundesländer nennen
+= Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen.
+> -
+# Tipp
+
+5457 Welches ist das größte Bundesland?
+~ größtes bundesland | kleinstes bundesland | welches ist das kleinste bundesland | welches bundesland hat die meisten einwohner
+= Nach Fläche ist Bayern am größten und Bremen am kleinsten. Die meisten Menschen leben in Nordrhein-Westfalen.
+> -
+# Tipp
+
+5459 Bei wie viel Grad gefriert Wasser?
+~ wann gefriert wasser | gefrierpunkt von wasser | gefrierpunkt wasser | ab wann friert wasser
+= Bei 0 Grad. Salzwasser friert erst bei tieferen Temperaturen, Meerwasser bei etwa minus 2 Grad.
+> -
+# Tipp
+
+5460 Kann man Meerwasser trinken?
+~ kann man salzwasser trinken | darf man meerwasser trinken | meerwasser trinken
+= Nein. Es enthält so viel Salz, dass der Körper noch mehr Wasser verliert, als du trinkst. Man wird davon immer durstiger.
+> -
+# Tipp
+
+5462 Was ist ein Verb?
+~ verb erklärung | was sind verben | tuwort
+= Ein Tunwort: Es sagt, was jemand tut oder was passiert, zum Beispiel „laufen“, „essen“ oder „regnen“.
+> -
+# Tipp
+
+5463 Was ist der Unterschied zwischen Obst und Gemüse?
+~ obst oder gemüse unterschied | unterschied obst gemüse
+= Obst sind meist süße Früchte von Pflanzen, die viele Jahre leben, etwa Äpfel. Gemüse kommt von Pflanzen, die man jedes Jahr neu sät, etwa Karotten und Salat.
+> -
+# Tipp
+
+5464 Welcher Monat ist der kälteste?
+~ kältester monat | wann ist es am kältesten | welcher monat ist der wärmste | wärmster monat
+= In Mitteleuropa meist der Januar. Am wärmsten ist es meist im Juli. Südlich des Äquators ist es umgekehrt.
+> -
+# Tipp
+
+5465 Welches Obst ist gelb?
+~ gelbes obst | welche früchte sind gelb
+= Bananen, Zitronen, Mirabellen, manche Äpfel und Birnen, dazu Ananas und Honigmelone.
+> -
+# Tipp
+
+5466 Nenne mir Tiere mit A
+~ tiere mit a | tier mit a | nenne mir drei tiere mit a | welche tiere fangen mit a an
+= Affe, Adler, Ameise, Amsel, Aal, Alpaka und Antilope.
+> -
+# Tipp
+
+5467 Was ist schneller, Auto oder Flugzeug?
+~ auto oder flugzeug schneller | ist ein flugzeug schneller als ein auto
+= Das Flugzeug. Es fliegt etwa 800 bis 900 Kilometer in der Stunde, auf der Autobahn sind 130 empfohlen.
+> -
+# Tipp
+
+5468 Wie funktioniert ein Auto?
+~ wie fährt ein auto | wie funktioniert ein automotor
+= Der Motor treibt über Getriebe und Wellen die Räder an. Beim Benziner drücken kleine Explosionen die Kolben nach unten, beim Elektroauto dreht Strom aus dem Akku den Motor.
+> -
+# Tipp
+
+5469 Wo kauft man Medikamente?
+~ medikamente kaufen | wo bekomme ich medikamente | wo kaufe ich tabletten
+= In der Apotheke, vor Ort oder online bei einer zugelassenen Versandapotheke. Manches wie Vitamine oder Hustenbonbons gibt es auch in der Drogerie.
+> -
+# Tipp
+
+5470 Wie viele Wörter hat die deutsche Sprache?
+~ wie viele deutsche wörter gibt es | anzahl deutsche wörter
+= Das kann niemand genau sagen, weil ständig neue entstehen. Zum Alltagswortschatz zählt man oft rund 75.000, insgesamt sind es ein Vielfaches davon.
+> -
+# Tipp
+
+5471 Wie viele Meere gibt es?
+~ wie viele weltmeere gibt es
+= Fünf Ozeane: Pazifik, Atlantik, Indischer Ozean, Südlicher Ozean und Arktischer Ozean. Dazu kommen viele kleinere Meere wie Mittelmeer, Nordsee und Ostsee.
+> -
+# Tipp

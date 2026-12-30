@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 165; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 166; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -746,7 +746,9 @@
   }
   // "Meinst du: …?" nur, wenn es wirklich nahe liegt: sehr ähnlich, oder ähnlich und die Wörter passen auch
   function byMl(text) { var r = byMl0(text); return r && unitOk(text, r.e) && (r.sure || r.s >= ML_NEAR || r.w >= ML_WORDS) ? r : null; }
-  function byMl0(text) { var m = root.livoMl && livoMl.get(text); return m ? meant(text, m.hits) : null; }
+  // "Wann geht die Sonne auf?" fragt nach der Uhrzeit (travel.js), nicht nach der Sonne selbst (30.12.2026)
+  var SUNTIME = /(?:^| )(?:wann|wie spat|um wie viel uhr|when|what time|ποτε|τι ωρα|cuando|a que hora|quand|a quelle heure|quando|a che ora|wanneer|hoe laat|kiedy|o ktorej|a que horas|ne zaman|saat kacta)(?= |$).*(?:sonne |sun |ηλιο|sol |sole |soleil|zon |slonce|gunes)|gunes .*(?:ne zaman|kacta)/;
+  function byMl0(text) { if (SUNTIME.test(simple(text) + " ")) return null; var m = root.livoMl && livoMl.get(text); return m ? meant(text, m.hits) : null; }
   function dbMl(text) { return root.livoMl && root.livoWissen && livoWissen.meant ? livoWissen.meant(text, ML_MAYBE) : null; }
 
   function country() {
@@ -932,7 +934,7 @@
     },
     entry: function (i) { var d = data[lang()], x = d && d.list.filter(function (z) { return z.r.i === i; })[0]; return x ? x.r : null; },
     nr: function (i) { var d = data[lang()], x = d && d.list.filter(function (z) { return z.r.i === i; })[0]; return x ? give(x.r) : null; }, // Eintrag nach Nummer (absicht.js)
-    sure: function (text) {
+    sure: function (text) { if (SUNTIME.test(simple(text) + " ") && !this.said(text)) return null;
       var l = lang(), T = L[l] && typesOf(text, l);
       var how = L[l] && L[l].howto.test(simple(text));
       if (L[l] && L[l].mine.test(simple(text)) && !how && !(T && (T.often || T.much || T.may))) return null;
@@ -951,6 +953,8 @@
     },
     // Stichwort -> Hauptfrage des Eintrags, wenn sie auf das Muster passt (greeting.js: "Rezept Apfelstrudel" -> "Wie mache ich Apfelstrudel?")
     haupt: function (w, re) { var d = data[lang()], x = d && free(d.exact[simple(w)]); return x && re.test(simple(x.f[0])) ? x.f[0] : ""; },
+    // Allgemeine Fragen, die sonst beim Wetter oder bei den Sonnenzeiten landen: "Warum regnet es?" (4277), "Wo geht die Sonne auf?" (5454)
+    immer: function (text) { var d = data[lang()], x = d && free(d.exact[simple(text)]); return x && (+x.i === 4277 || +x.i === 5454) ? give(x) : null; },
     said: function (text) { var d = data[lang()]; return !!(d && d.exact[simple(text)]); }, // steht genau so im Katalog
     // für vor.js: beginnt der Text wie eine Frage, Anteil der Allerweltswörter einer Sprache, Tippfehler berichtigt
     asks: function (text, l) { l = l || lang(); return !!L[l] && L[l].asks.test(simple(text) + " "); },

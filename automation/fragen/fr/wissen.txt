@@ -1991,7 +1991,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 1868 Où vivent les manchots ?
-~ manchots | pingouins | où vivent les ours polaires
+~ manchots | pingouins
 = Dans l’hémisphère Sud, beaucoup en Antarctique. Les ours polaires vivent au nord, ils ne se rencontrent donc jamais. Les manchots ne volent pas, mais plongent très bien.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Pinguine
@@ -2243,7 +2243,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gravitation
 
 1915 À combien de degrés l’eau bout-elle ?
-~ température d’ébullition de l’eau | eau bouillante | à combien de degrés l’eau gèle
+~ température d’ébullition de l’eau | eau bouillante
 = À 100 degrés, un peu plus tôt en haute montagne. Elle gèle à 0 degré.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Siedepunkt
@@ -5800,7 +5800,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 D'où vient la pluie ?
-~ pourquoi pleut-il | comment se forme la pluie
+~ pourquoi pleut-il | comment se forme la pluie | pourquoi il pleut | pourquoi est-ce qu il pleut
 = Le soleil fait évaporer l'eau, surtout celle de la mer. En haut, où il fait frais, elle devient gouttelettes et nuages. Quand les gouttes sont assez lourdes, il pleut.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -6064,7 +6064,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gitarre
 
 4324 Quelles sont les couleurs du feu tricolore ?
-~ couleurs des feux de circulation | que signifient les couleurs du feu
+~ couleurs des feux de circulation | que signifient les couleurs du feu | que veut dire le feu rouge | que signifie le feu orange
 = Rouge, orange et vert. Rouge : on s'arrête. Orange : on se prépare à s'arrêter. Vert : on passe si la voie est libre.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ampel
@@ -12795,5 +12795,53 @@
 5453 Peux-tu réciter l'alphabet ?
 ~ dis-moi l'alphabet | récite l'alphabet | pouvez-vous réciter l'alphabet
 = A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z.
+> -
+# Tipp
+
+5454 Où se lève le soleil ?
+~ où se couche le soleil | le soleil se lève où | de quel côté se lève le soleil
+= Il se lève à l'est et se couche à l'ouest. À midi, en France, il est au sud.
+> -
+# Tipp
+
+2790 Où vivent les ours polaires ?
+~ ours polaires | ours blanc | où vivent les ours blancs
+= Autour du pôle Nord, dans l'Arctique. Ils ne croisent jamais de manchots, qui vivent dans l'hémisphère Sud.
+> -
+# Tipp
+
+5458 Les manchots peuvent-ils voler ?
+~ les pingouins volent-ils | est-ce que les pingouins volent | les manchots volent-ils
+= Non, mais ils nagent et plongent très bien : leurs ailes leur servent de nageoires. Le petit pingouin de l'Atlantique Nord, lui, vole.
+> -
+# Tipp
+
+5459 À combien de degrés gèle l'eau ?
+~ à quelle température l'eau gèle | point de congélation de l'eau
+= À 0 degré. L'eau salée gèle plus bas, l'eau de mer vers moins 2 degrés.
+> -
+# Tipp
+
+5460 Peut-on boire de l'eau de mer ?
+~ boire de l'eau de mer | boire de l'eau salée
+= Non. Elle contient tant de sel que le corps perd plus d'eau qu'on n'en boit. On a de plus en plus soif.
+> -
+# Tipp
+
+5461 Les serpents ont-ils des pattes ?
+~ est-ce que les serpents ont des pattes | un serpent a des pattes
+= Non, les serpents n'ont pas de pattes. Ils avancent avec leurs muscles et les écailles de leur ventre.
+> -
+# Tipp
+
+5463 Quelle est la différence entre un fruit et un légume ?
+~ différence entre fruits et légumes | différence fruit légume
+= Le fruit vient de la fleur et contient les graines, comme la pomme. Le légume est une autre partie de la plante, racine ou feuille : carotte, salade.
+> -
+# Tipp
+
+5464 Quel est le mois le plus froid ?
+~ mois le plus froid | mois le plus chaud
+= En général janvier. Les plus chauds sont juillet et août. Au sud de l'équateur, c'est l'inverse.
 > -
 # Tipp

@@ -1991,7 +1991,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
 
 1868 Gdzie żyją pingwiny?
-~ pingwiny | czy pingwiny latają | pingwin i niedźwiedź polarny
+~ pingwiny | pingwin i niedźwiedź polarny
 = Na półkuli południowej, wiele na Antarktydzie. Niedźwiedzie polarne żyją na północy, dlatego nigdy się nie spotykają. Pingwiny nie latają, ale świetnie nurkują.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Pinguine
@@ -2243,7 +2243,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gravitation
 
 1915 W ilu stopniach wrze woda?
-~ temperatura wrzenia wody | kiedy gotuje się woda | w ilu stopniach zamarza woda
+~ temperatura wrzenia wody | kiedy gotuje się woda
 = W 100 stopniach, na wysokich górach trochę wcześniej. Zamarza w 0 stopni.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Siedepunkt
@@ -6071,7 +6071,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gitarre
 
 4324 Jakie kolory ma sygnalizacja świetlna?
-~ co oznaczają kolory świateł | jakie są kolory świateł
+~ co oznaczają kolory świateł | jakie są kolory świateł | co oznacza czerwone światło | co oznacza żółte światło
 = Czerwony, żółty i zielony. Czerwony to stój, żółty to przygotuj się do zatrzymania, a zielony to jedź lub idź, jeśli droga jest wolna.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ampel
@@ -12847,5 +12847,47 @@
 5453 Powiedz alfabet
 ~ wymień litery alfabetu | jak idzie alfabet | podaj alfabet
 = A, Ą, B, C, Ć, D, E, Ę, F, G, H, I, J, K, L, Ł, M, N, Ń, O, Ó, P, R, S, Ś, T, U, W, Y, Z, Ź, Ż.
+> -
+# Tipp
+
+5454 Gdzie wschodzi słońce?
+~ gdzie zachodzi słońce | po której stronie wschodzi słońce
+= Wschodzi na wschodzie, a zachodzi na zachodzie. W południe jest u nas na południu.
+> -
+# Tipp
+
+5458 Czy pingwiny latają?
+~ czy pingwiny umieją latać | czy pingwin umie latać
+= Nie, ale świetnie pływają i nurkują. Skrzydła służą im jak płetwy.
+> -
+# Tipp
+
+5459 W ilu stopniach zamarza woda?
+~ kiedy zamarza woda | temperatura zamarzania wody
+= W 0 stopni. Słona woda potrzebuje większego mrozu, morska zamarza przy około minus 2 stopniach.
+> -
+# Tipp
+
+5460 Czy można pić wodę morską?
+~ picie wody morskiej | czy można pić słoną wodę
+= Nie. Ma tyle soli, że organizm traci więcej wody, niż wypijasz. Pragnienie tylko rośnie.
+> -
+# Tipp
+
+5461 Czy węże mają nogi?
+~ czy wąż ma nogi
+= Nie, węże nie mają nóg. Poruszają się dzięki mięśniom i łuskom na brzuchu.
+> -
+# Tipp
+
+5463 Czym różnią się owoce od warzyw?
+~ różnica między owocami a warzywami
+= Owoc powstaje z kwiatu i ma w sobie nasiona, jak jabłko. Warzywa to inne części rośliny, na przykład korzenie i liście: marchew, sałata.
+> -
+# Tipp
+
+5464 Który miesiąc jest najzimniejszy?
+~ najzimniejszy miesiąc | najcieplejszy miesiąc
+= Zwykle styczeń. Najcieplejszy jest zwykle lipiec. Na południe od równika jest odwrotnie.
 > -
 # Tipp
