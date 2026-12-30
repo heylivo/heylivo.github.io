@@ -11,7 +11,7 @@
 # Sparkasse | https://www.sparkasse.de/service/karte-sperren.html
 
 63 Hoeveel moet je per dag drinken?
-~ genoeg water drinken | liter water per dag | ik drink te weinig
+~ genoeg water drinken | liter water per dag
 = Gezonde volwassenen ongeveer 1,5 liter per dag. Bij hitte en sport heb je meer nodig.
 > Water drinken | d1
 # AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
@@ -83,7 +83,7 @@
 # AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
 
 212 Hoe lang duurt een verkoudheid?
-~ verkouden hoe lang | snotneus | ik ben verkouden | wat helpt bij een verkoudheid
+~ verkouden hoe lang | snotneus | wat helpt bij een verkoudheid
 = Meestal één tot twee weken. Heb je hoge koorts, ademnood of wordt het erger, ga dan naar de arts.
 > Arts bellen als het niet beter is | i7
 # gesund.bund.de | https://gesund.bund.de/erkaeltung

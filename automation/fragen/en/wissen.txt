@@ -6340,7 +6340,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Haushund
 
 4356 My cat won't eat
-~ my cat is not eating | why is my cat not eating
+~ my cat is not eating | why is my cat not eating | my cat isn't eating
 = Warm the food slightly and serve it in a quiet place. If the cat eats nothing for more than a day, see a vet. Going without food for long harms a cat's liver.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
@@ -11155,3 +11155,357 @@
 = I can't see where you are. Open the maps app on your phone and type what you're looking for, such as “pharmacy” or “restaurant”. It shows you the way, opening hours and reviews.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Navigationssystem
+
+727 How often can I donate blood?
+~ donate blood | blood donation | giving blood how often
+= In most countries women about every three to four months and men about every two to three months. You must be an adult, healthy and weigh at least 50 kilos. Eat and drink well beforehand.
+> -
+# gesund.bund.de | https://gesund.bund.de/blutspende
+
+1013 What do I do if I find something?
+~ i found a wallet | found something | lost property | found a phone
+= If there is a name or number, contact the owner. Otherwise hand it in to the police or the lost property office, on a train or in a shop to the staff. Don't touch money or cards in a wallet.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__965.html
+
+1692 What is a living will?
+~ advance directive | health care directive
+= In it you write down which treatment you want if you can no longer speak for yourself. Put it in writing and sign it. The rules differ from country to country, so ask your doctor. You can change it at any time.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__1827.html
+
+586 What helps against moles in the garden?
+~ moles in the garden | get rid of moles | molehills in the lawn
+= Drive them away gently, for example with noise or smells such as garlic near the tunnels. In many countries moles are protected, so don't trap or kill them. The soil from molehills is great for pots.
+> -
+# Bundesartenschutzverordnung | https://www.gesetze-im-internet.de/bartschv_2005/anlage_1.html
+
+3331 How do I open a bank account?
+~ open a bank account | new bank account | open an account online
+= With your ID at a branch or online by video. Compare the fees first. In the EU everyone who lives there legally has a right to a basic account, even if a bank refuses a normal one.
+> -
+# Zahlungskontengesetz | https://www.gesetze-im-internet.de/zkg/__31.html
+
+3335 What is an IBAN?
+~ iban | where do i find my iban | how long is an iban
+= Your international bank account number. It starts with the country code, such as DE, FR or GB, and has up to 34 characters. You find it in online banking, on statements and often on your card.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internationale_Bankkontonummer
+
+3334 How long does a bank transfer take?
+~ how long does a transfer take | bank transfer time | when does the money arrive
+= Within Europe in euros, one business day at the latest. An instant transfer arrives in seconds, even at the weekend. To other countries it often takes two to five days.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__675s.html
+
+3337 How do I get a loan?
+~ take out a loan | apply for a loan | personal loan
+= Work out what you can safely spare each month and compare the annual percentage rate at several banks. You need proof of income and ID. In the EU you can withdraw for 14 days. Never pay money in advance.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__355.html
+
+4136 Is it better to rent or to buy a home?
+~ rent or buy | is it worth buying a house | buy a flat or rent
+= Buying suits you if you want to stay for a long time, earn steadily and can pay at least 20 percent plus the extra costs yourself. Renting keeps you flexible, and the landlord pays for repairs.
+> -
+# Tipp
+
+4181 How long does giving birth take?
+~ how long does labour last | how long does a birth take | first birth duration
+= Usually about 4 to 18 hours. The first child generally takes longer than the ones that follow.
+> -
+# gesund.bund.de | https://gesund.bund.de/geburt
+
+4182 How fast does the body break down alcohol?
+~ how long does alcohol stay in your blood | when am i sober again | can i drive the morning after
+= About 0.1 to 0.2 per mille an hour. Coffee, food or sleep don't speed it up. In the morning there can still be a lot in your blood, so leave the car at home.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutalkoholkonzentration
+
+4183 How much sugar a day is okay?
+~ sugar per day | how much sugar is healthy | sugar limit per day
+= At most about 50 grams of added sugar a day, that is around 16 sugar cubes. Honey, syrup and fruit juice count too.
+> -
+# DGE | https://www.dge.de/presse/pm/empfehlung-zur-maximalen-zuckerzufuhr-in-deutschland/
+
+4200 When can I eat after the dentist?
+~ eat after the dentist | eating after a filling | numb mouth when can i eat
+= Only once the numbness has completely gone, which can take a few hours. Otherwise you easily bite your lip or burn yourself.
+> -
+# proDente | https://www.prodente.de/zaehne/behandlung/betaeuben.html
+
+4141 How do I notice that my child is ill?
+~ is my child ill | signs my child is sick | my baby is sick
+= Your child is listless, eats or drinks little, doesn't play or has a fever. With a baby under three months, see a doctor from 38 °C (100.4 °F), and with any child at once for trouble breathing, a rash or poor response.
+> -
+# gesund.bund.de | https://gesund.bund.de/fieber-bei-kindern
+
+4127 Can you drink tap water?
+~ is tap water safe | drink tap water | tap water or bottled water
+= In most of Europe and North America yes, it is checked regularly. If it has stood in the pipe for hours, let it run until it is cold. On holiday, ask locally or buy bottled water.
+> -
+# Umweltbundesamt | https://www.umweltbundesamt.de/themen/wasser/trinkwasser
+
+4128 Which is better, fresh or frozen vegetables?
+~ fresh or frozen vegetables | are frozen vegetables healthy
+= Both are good. Frozen vegetables are frozen right after harvest and keep many vitamins. Fresh ones are best if you eat them quickly.
+> -
+# Tipp
+
+4195 What is the difference between baking powder and baking soda?
+~ baking powder or baking soda | baking soda vs baking powder
+= Baking powder is baking soda with an acid already mixed in. Pure baking soda needs something sour in the dough, such as yoghurt, buttermilk or lemon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backpulver
+
+4197 How many calories are in an egg?
+~ calories in an egg | protein in an egg | egg calories
+= A medium egg has around 80 kilocalories and a good 6 grams of protein.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/H%C3%BChnerei
+
+635 How do I protect myself from theft on holiday?
+~ theft on holiday | pickpockets | keep my money safe while travelling
+= Wear valuables close to your body and split up money and cards. Leave your passport and jewellery in the safe and take photos of your documents. If a card is gone, block it at once.
+> -
+# Sperr-Notruf | https://www.sperr-notruf.de/
+
+617 What do I do if I clicked on a scam link?
+~ clicked on a scam link | clicked a phishing link | opened a fake link
+= Don't enter anything else and change the password concerned right away. If you typed in bank details, call your bank at once and have the card blocked. Then update your phone or computer.
+> -
+# Sperr-Notruf | https://www.sperr-notruf.de/
+
+5190 Why am I always tired?
+~ always tired | i'm tired all the time | constantly exhausted | tired even though i sleep enough | how do i get more energy
+= It's often too little or poor sleep, little movement, stress or not drinking enough. Get out into daylight every day and go to bed at the same time. If it lasts longer than four weeks, have a blood test at the doctor's.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Müdigkeit
+
+5191 How do I get water out of my ear?
+~ water in my ear | blocked ear after swimming | my ear is blocked | ear feels clogged | pressure in my ear
+= Tilt your head to the side, gently pull your earlobe and hop a little. Chewing gum or yawning helps too. Never use cotton buds. If it stays blocked for more than two days or hurts, see a doctor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohr
+
+5192 What do I do if my bed squeaks?
+~ my bed squeaks | squeaky bed | bed creaks | bed makes noise
+= Take off the mattress and move the frame to find the spot. Tighten all the screws. Where wood rubs on wood, use candle wax or a piece of felt, on metal a little silicone spray.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bettgestell
+
+5193 What do I do if the floor creaks?
+~ the floor creaks | creaky floorboards | laminate creaks | stairs creak
+= Sprinkle talcum powder into the gaps and tread it in, that takes away the friction. Screw loose boards to the joist. If laminate creaks, it often sits too close to the wall. In a rented flat, tell the landlord.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diele
+
+5194 What do I do if a socket isn't working?
+~ socket not working | outlet not working | no power in the socket | dead outlet
+= Plug in another device and check in the fuse box whether a switch has dropped. Flip it back up once. If it trips again, or the socket is hot, brown or smells, call an electrician.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steckdose
+
+5195 Why is the light flickering?
+~ light flickers | flickering lamp | led flickering | bulb flickers
+= Usually the bulb is loose or failing: switch off, let it cool, screw it in tightly or replace it. LEDs often flicker when the dimmer doesn't suit them. If it flickers in several rooms, call an electrician.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leuchtmittel
+
+5196 How do I put on snow chains?
+~ put on snow chains | fit snow chains | tyre chains | how do i put chains on my tyres | put chains on tires
+= Stop on level, safe ground and put on gloves and a high-vis vest. Lay the chain over the drive wheel, fasten it inside and outside and tighten it after 50 metres. Drive no faster than 50 km/h (30 mph). Practise once at home.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schneekette
+
+5197 My phone screen is broken, what do I do?
+~ broken phone screen | cracked screen | dropped my phone | the screen is broken
+= Put clear tape over it so you don't cut yourself and back up your data right away. Then ask about warranty or insurance and compare prices from the maker and repair shops. For an old phone it's often not worth it.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+5198 How do I turn off autocorrect?
+~ turn off autocorrect | autocorrect is annoying | phone changes my words
+= iPhone: Settings, “General”, “Keyboard”, then switch off “Auto-Correction”. Android: Settings, “System” or “General management”, open the keyboard and switch off auto-correction under “Text correction”.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autokorrektur
+
+5199 What do I play with a toddler?
+~ games for toddlers | what to play with a 3-year-old | what to play with a 2-year-old | keep a toddler busy
+= Hide and seek, building towers, play dough, finger painting, a den made of blankets, copying animals or pouring water. Small children also love helping in the kitchen. Switch after about 15 minutes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kleinkind
+
+5200 How do I become more punctual?
+~ be on time | i'm always late | always running late | never on time
+= Count backwards from the appointment and add 15 minutes. Lay out keys, bag and clothes the evening before. Set two reminders: one to get ready and one to leave.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pünktlichkeit
+
+5201 How do I make vegetable soup?
+~ vegetable soup | easy vegetable soup | soup from leftover vegetables
+= Fry an onion in oil. Add diced potatoes, carrots, leek and any other vegetables, then a litre of stock. Simmer for 20 minutes and season with salt, pepper and parsley. Blend it if you like.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gemüsesuppe
+
+5202 What can I cook with leftovers?
+~ leftovers | use up leftovers | cook with leftovers | empty the fridge meal
+= Into the pan: fry cooked potatoes, pasta or rice with vegetables and add an egg. Vegetables become soup, bread becomes a bake or croutons. Reheat leftovers only once and until really hot.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Speiserest
+
+5203 Can you eat raw eggs?
+~ eat raw eggs | raw egg dangerous | is raw egg safe
+= Healthy adults usually tolerate very fresh eggs, but some risk of salmonella remains. Children, pregnant women, older and ill people should eat eggs cooked through. Keep dishes with raw egg cold and eat them the same day.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hühnerei
+
+5204 How do I light a charcoal grill?
+~ light the barbecue | start the grill | light charcoal | charcoal won't light
+= Pile the charcoal into a cone, push in firelighters and light them. A chimney starter is fastest. After 20 to 30 minutes the coals are white, then spread them out. Never use spirit or petrol.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grillen
+
+5205 How do I apply mascara?
+~ put on mascara | how to use mascara | mascara clumps
+= Wipe the brush on the rim, start at the roots of your lashes and wiggle upwards in a zigzag. Let the first coat dry briefly. Comb out clumps. Throw it away after about six months.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wimperntusche
+
+5206 How do I sleep better when it's hot?
+~ sleep in the heat | too hot to sleep | hot night what to do | bedroom too warm
+= Keep blinds and windows closed by day and air only at night. Shower lukewarm rather than cold, use just a thin sheet and put a damp cloth on your forehead. Eat little in the evening and drink enough during the day.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hitze
+
+5207 How much of my salary is left after tax?
+~ net salary | take-home pay | gross to net | calculate net salary
+= That depends on your country, tax rate and insurance. In many European countries around 60 to 80 percent of the gross pay is left. An online net pay calculator or your payslip tells you exactly.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nettolohn
+
+5208 How do I make spanakopita?
+~ spanakopita | greek spinach pie | spinach feta pie
+= Soften spinach with spring onions, drain well and mix in feta, two eggs and dill. Layer oiled filo pastry in a dish, add the filling and cover with more filo. Bake at 180 °C (350 °F) for about 45 minutes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanakopita
+
+5209 How do I grill lamb chops?
+~ lamb chops | grilled lamb chops | paidakia | fry lamb chops
+= Rub them with olive oil, lemon, oregano, salt and pepper and leave for an hour. Then grill very hot, two to three minutes on each side. Serve with lemon, tzatziki and bread.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lammkotelett
+
+5210 When are the shops open?
+~ opening hours | when do the shops close | are the shops open today | until when is the supermarket open | what time do stores close
+= I can't see exact times. Look the shop up in your maps app, it shows whether it is open right now. On Sundays and public holidays many shops close, but stations, airports and petrol stations are usually open.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Einzelhandel
+
+5211 How do I get fit?
+~ get fit | get in shape | improve my stamina | get fit again
+= Start small: brisk walking, cycling or swimming for 30 minutes three times a week, plus short strength exercises such as squats twice. Do a little more each week. After about six weeks you'll feel the difference.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fitness
+
+5212 How do I manage to drink more water?
+~ drink more water | i don't drink enough | tips to drink more | forget to drink water
+= Put a full bottle in front of you in the morning and drink a glass with every meal. Lemon, mint or cucumber add taste. I can remind you too: just say “Remind me every day at 11 to drink water”.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinken
+
+5213 What can I bake quickly?
+~ quick bake | quick cake | easy cake | what should i bake today
+= Yoghurt cake: one pot of yoghurt, one pot of sugar, three pots of flour, half a pot of oil, three eggs and three teaspoons of baking powder. Mix and bake at 180 °C (350 °F) for about 40 minutes. The yoghurt pot is your measure.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rührteig
+
+5214 How do I plan my day?
+~ plan my day better | daily planning | structure my day | make a daily plan
+= In the evening write down the three most important things for tomorrow and do the hardest first. Plan only about half your time, because something always comes up. I'm happy to note appointments with a time for you.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tagesablauf
+
+5215 How do I improve my English?
+~ improve my english | learn english | speak better english
+= Watch films in English with English subtitles, read a page every day and speak along out loud. Learn whole sentences instead of single words. Talking to someone regularly, even online, helps fastest.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Englische_Sprache
+
+5216 How do I create a WhatsApp group?
+~ create whatsapp group | start a whatsapp group | new group whatsapp
+= In WhatsApp tap the plus or the three dots and choose “New group”. Pick the people, give the group a name and confirm. You can add more people later in the group info.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gruppenchat
+
+5217 What is a healthy evening snack?
+~ healthy snack | healthy snacks | healthy late night snack | healthy alternative to crisps
+= Vegetable sticks with hummus or a yoghurt dip, a handful of nuts, yoghurt with berries, an apple or popcorn without sugar. Put it in a small bowl rather than eating from the bag.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zwischenmahlzeit
+
+5218 How do I download an app?
+~ download an app | install an app | where do i find apps
+= On iPhone open the App Store, on Android the Play Store. Search for the name and tap “Get” or “Install”. Check the developer and the reviews first so you don't fall for a copy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mobile_App
+
+5219 How do I smell good all day?
+~ smell good | get rid of body odour | body odor | i smell of sweat
+= Shower daily, dry off well and use deodorant on clean skin. Wear fresh clothes every day, ideally cotton. Perfume lasts longer on moisturised skin, two sprays on neck and wrist are enough.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Körpergeruch
+
+5220 What do I do if the kitchen smells strange?
+~ kitchen smells | bad smell in the kitchen | my flat smells bad | where does the smell come from
+= Check the bin, drain, fridge, dishwasher filter and old vegetables. Empty, wipe with hot water and air the room. If it smells of rotten eggs like gas: don't touch switches, open windows, get out and call for help outside.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geruch
+
+5221 How do I invest my money?
+~ invest money | how to invest | where to put my savings | what should i invest in
+= First pay off expensive debt and keep about three months of expenses in a savings account. For ten years or more, many choose broadly spread funds, but their value can fall. I can't replace personal advice.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geldanlage
+
+5222 How do I make manti?
+~ manti | manti recipe | turkish dumplings
+= Roll out a dough of 400 g flour, one egg, water and salt and cut small squares. Add a little minced meat with onion, pinch the corners together and boil for ten minutes. Serve with garlic yoghurt and paprika butter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Manti
+
+5223 How do I make a campfire?
+~ light a campfire | build a campfire | start a fire outdoors
+= Only where it's allowed, never in dry woods. Lay a ring of stones, tinder in the middle, thin twigs like a tent over it and thicker logs later. Keep water ready and soak everything at the end.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lagerfeuer
+
+5224 How do I read a map?
+~ read a map | hiking map | map scale | contour lines
+= North is almost always at the top. Turn the map so it matches the landscape. A scale of 1:50,000 means 1 cm is 500 m. Contour lines close together mean steep ground. The key at the edge explains the symbols.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karte_(Kartografie)
+
+5225 How do I do a squat correctly?
+~ do a squat | squats | how to squat properly
+= Feet shoulder-width apart, toes slightly outward. Push your hips back as if sitting down, back straight, knees in line with your toes, heels on the floor. Then push up. Start with three sets of ten.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kniebeuge
+
+5226 How do I take care of my skin?
+~ skin care | look after my skin | skincare routine | face care
+= Cleanse gently with lukewarm water morning and evening, then use a cream that suits your skin type. Wear sunscreen by day, it helps most against wrinkles. Always remove make-up at night and keep products few.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hautpflege
+
+5227 How do I get rid of a cold fast?
+~ get rid of a cold | what helps against a cold | home remedies for a cold | i have a cold
+= You can hardly shorten it, but you can ease it: sleep a lot, drink warm things, use nasal spray for a week at most, gargle with salt water. See a doctor with breathing trouble or a high fever for over three days.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erkältung
+
+5228 How do I bath a dog?
+~ wash my dog | give my dog a bath | bathe a dog | dog shampoo
+= Brush the dog first, put down a non-slip mat and use lukewarm water and dog shampoo, not human shampoo. Avoid eyes and ears, rinse thoroughly and rub dry. Give a treat afterwards.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fellpflege

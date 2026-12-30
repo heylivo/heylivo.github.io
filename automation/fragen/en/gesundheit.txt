@@ -83,7 +83,7 @@
 # AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
 
 212 How long does a cold last?
-~ cold how long | common cold duration | i have a cold | cold won't go away | what helps with a runny nose | runny nose | what helps with a cold
+~ cold how long | common cold duration | cold won't go away | what helps with a runny nose | runny nose | what helps with a cold
 = Usually one to two weeks. If you have high fever, trouble breathing or it gets worse, see a doctor.
 > Call the doctor if it isn't better | i7
 # gesund.bund.de | https://gesund.bund.de/erkaeltung
@@ -113,7 +113,7 @@
 # Barmer | https://www.barmer.de/gesundheit-verstehen/medizin/impfen/impfpass-1054664
 
 704 What helps with headaches?
-~ headache | migraine | my head hurts | get rid of a headache
+~ headache | migraine | my head hurts | get rid of a headache | i have a headache
 = Rest, fresh air, relaxing and drinking enough often help, for a short time also a painkiller. If you need tablets more than ten days a month, see a doctor. With sudden, very strong pain call 112, 999 or 911.
 > Keep a headache diary | d1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/spannungskopfschmerzen.html
@@ -1175,7 +1175,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Wunde
 
 2174 What helps against blisters on my feet?
-~ blister from shoes | pop a blister | blisters from walking
+~ blister from shoes | pop a blister | blisters from walking | i have a blister on my foot | blister on my foot
 = Leave them closed, the skin protects the wound well. A blister plaster takes off the pressure. To prevent them, break shoes in and wear dry socks.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Hautblase
@@ -2003,7 +2003,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
 
 3563 What do I do in a thunderstorm outdoors?
-~ caught in a thunderstorm outside | lightning in the open | where to shelter from lightning
+~ caught in a thunderstorm outside | lightning in the open | where to shelter from lightning | what do i do in a thunderstorm
 = Best go into a house or a closed car. Otherwise: away from single trees, hills and water, crouch in a hollow with your feet together and don't lie down.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Blitz

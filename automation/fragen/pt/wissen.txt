@@ -1097,7 +1097,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/B%C3%B6rsengehandelter_Fonds
 
 1487 Que diferença há entre bruto e líquido?
-~ bruto e líquido | salário bruto | salário líquido
+~ bruto e líquido | salário bruto
 = Bruto é a quantia completa; líquido, o que lhe fica. Do salário descontam-se impostos e segurança social.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Nettoentgelt
@@ -11024,3 +11024,357 @@
 = Não vejo onde está. Abra a aplicação de mapas do telemóvel e escreva o que procura, por exemplo «farmácia» ou «restaurante». Mostra-lhe o caminho, os horários e as opiniões.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Navigationssystem
+
+727 De quanto em quanto tempo posso dar sangue?
+~ dar sangue | doar sangue | dádiva de sangue
+= Em Portugal os homens de três em três meses e as mulheres de quatro em quatro. Tem de ser adulto, saudável e pesar pelo menos 50 quilos. Coma e beba bem antes.
+> -
+# gesund.bund.de | https://gesund.bund.de/blutspende
+
+1013 O que faço se encontrar alguma coisa?
+~ encontrei uma carteira | perdidos e achados | encontrei um telemóvel
+= Se houver um nome ou número, avise o dono. Se não, entregue à polícia ou aos perdidos e achados, e num comboio ou loja aos funcionários. Não mexa no dinheiro nem nos cartões.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__965.html
+
+1692 O que é o testamento vital?
+~ testamento vital | diretiva antecipada de vontade
+= Nele escreve que tratamentos quer se um dia não se puder exprimir. Em Portugal assina-se perante o notário ou no registo do SNS e vale cinco anos. Pode alterá-lo a qualquer momento.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__1827.html
+
+586 O que faço contra as toupeiras no jardim?
+~ toupeiras no jardim | afastar toupeiras | montes de terra na relva
+= Afaste-as com cuidado, por exemplo com barulho ou cheiros como alho junto aos túneis. Nalguns países são protegidas, por isso não as mate. A terra dos montes é ótima para vasos.
+> -
+# Bundesartenschutzverordnung | https://www.gesetze-im-internet.de/bartschv_2005/anlage_1.html
+
+3331 Como abro uma conta bancária?
+~ abrir uma conta | conta bancária nova | abrir conta online
+= Com o documento de identificação e o NIF, ao balcão ou pela internet. Compare antes as comissões. Na UE, quem reside legalmente tem direito a uma conta básica.
+> -
+# Zahlungskontengesetz | https://www.gesetze-im-internet.de/zkg/__31.html
+
+3335 O que é o IBAN?
+~ iban | onde vejo o meu iban | quantos dígitos tem o iban
+= O número internacional da sua conta. Em Portugal começa por PT50 e tem 25 caracteres. Encontra-o na aplicação do banco e nos extratos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internationale_Bankkontonummer
+
+3334 Quanto tempo demora uma transferência?
+~ quando chega o dinheiro | tempo de uma transferência bancária
+= Na Europa, em euros, no máximo um dia útil. Uma transferência imediata chega em segundos, também ao fim de semana. Para outros países demora muitas vezes dois a cinco dias.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__675s.html
+
+3337 Como consigo um empréstimo?
+~ pedir um empréstimo | crédito pessoal | pedir crédito
+= Calcule o que lhe sobra com segurança por mês e compare a TAEG de vários bancos. Precisa de comprovar o rendimento. Na UE pode desistir em 14 dias. Nunca pague adiantado.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__355.html
+
+4136 É melhor arrendar ou comprar casa?
+~ arrendar ou comprar | vale a pena comprar casa
+= Comprar compensa se vai ficar muito tempo, tem rendimento estável e pode dar pelo menos 20 por cento mais as despesas. Arrendar dá liberdade, e as grandes reparações são do senhorio.
+> -
+# Tipp
+
+4181 Quanto tempo dura um parto?
+~ duração do parto | primeiro parto quantas horas
+= Em geral cerca de 4 a 18 horas. No primeiro filho costuma demorar mais do que nos seguintes.
+> -
+# gesund.bund.de | https://gesund.bund.de/geburt
+
+4182 Em quanto tempo o corpo elimina o álcool?
+~ quanto tempo fica o álcool no sangue | quando volto a estar sóbrio | conduzir na manhã seguinte a beber
+= Cerca de 0,1 a 0,2 gramas por litro de sangue por hora. Café, comida ou sono não aceleram. De manhã ainda pode haver muito, por isso deixe o carro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutalkoholkonzentration
+
+4183 Quanto açúcar por dia é aceitável?
+~ açúcar por dia | quanto açúcar é saudável | limite de açúcar
+= No máximo cerca de 50 gramas de açúcar adicionado por dia, uns 16 cubos pequenos. O mel, o xarope e os sumos de fruta também contam.
+> -
+# DGE | https://www.dge.de/presse/pm/empfehlung-zur-maximalen-zuckerzufuhr-in-deutschland/
+
+4200 Quando posso comer depois do dentista?
+~ comer depois do dentista | comer depois de um chumbo
+= Só quando a anestesia tiver passado por completo, o que pode demorar algumas horas. Senão é fácil morder o lábio ou queimar-se.
+> -
+# proDente | https://www.prodente.de/zaehne/behandlung/betaeuben.html
+
+4141 Como percebo que o meu filho está doente?
+~ o meu filho está doente | sinais de que a criança está doente
+= Está abatido, come ou bebe pouco, não brinca ou tem febre. Com menos de três meses, vá ao médico logo aos 38 graus, e sempre de imediato se respirar mal, tiver manchas na pele ou mal reagir.
+> -
+# gesund.bund.de | https://gesund.bund.de/fieber-bei-kindern
+
+4127 Pode-se beber água da torneira?
+~ água da torneira | a água da torneira é segura | água da torneira ou engarrafada
+= Em Portugal e em quase toda a Europa sim, é controlada com frequência. Se esteve horas parada no cano, deixe correr até ficar fria. Em viagem, pergunte no local.
+> -
+# Umweltbundesamt | https://www.umweltbundesamt.de/themen/wasser/trinkwasser
+
+4128 O que é melhor, legumes frescos ou congelados?
+~ legumes frescos ou congelados | os legumes congelados são saudáveis
+= Os dois são bons. Os congelados são congelados logo após a colheita e guardam muitas vitaminas. Os frescos são melhores se os comer depressa.
+> -
+# Tipp
+
+4195 Qual é a diferença entre fermento em pó e bicarbonato?
+~ fermento ou bicarbonato
+= O fermento em pó é bicarbonato já misturado com um ácido. O bicarbonato sozinho precisa de algo ácido na massa, como iogurte ou limão.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backpulver
+
+4197 Quantas calorias tem um ovo?
+~ calorias de um ovo | proteína num ovo
+= Um ovo médio tem cerca de 80 quilocalorias e pouco mais de 6 gramas de proteína.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/H%C3%BChnerei
+
+635 Como me protejo de roubos nas férias?
+~ roubo nas férias | carteiristas | proteger o dinheiro em viagem
+= Traga os objetos de valor junto ao corpo e divida dinheiro e cartões. Deixe passaporte e joias no cofre e fotografe os documentos. Se desaparecer um cartão, bloqueie-o logo.
+> -
+# Sperr-Notruf | https://www.sperr-notruf.de/
+
+617 O que faço se cliquei num link fraudulento?
+~ cliquei num link falso | cliquei em phishing | abri um link suspeito
+= Não escreva mais nada e mude logo a palavra-passe em causa. Se deu dados bancários, ligue já ao banco e bloqueie o cartão. Depois atualize o telemóvel ou o computador.
+> -
+# Sperr-Notruf | https://www.sperr-notruf.de/
+
+5190 Porque estou sempre cansado?
+~ sempre cansado | sempre cansada | cansaço constante | cansado o dia todo | como ter mais energia
+= Muitas vezes é por dormir pouco ou mal, mexer-se pouco, stress ou beber pouca água. Saia todos os dias à luz e deite-se à mesma hora. Se durar mais de quatro semanas, faça análises ao sangue.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Müdigkeit
+
+5191 Como tiro a água do ouvido?
+~ água no ouvido | ouvido tapado | ouvido tapado depois de nadar | pressão no ouvido
+= Incline a cabeça para o lado, puxe com cuidado o lóbulo e dê uns saltinhos. Mascar pastilha ou bocejar também ajuda. Nunca use cotonetes. Se ficar tapado mais de dois dias ou doer, vá ao médico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohr
+
+5192 O que faço se a cama range?
+~ a minha cama range | cama a chiar | a cama faz barulho
+= Tire o colchão e mexa a estrutura para encontrar o sítio. Aperte todos os parafusos. Onde a madeira roça, use cera de vela ou um pouco de feltro; no metal, um pouco de spray de silicone.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bettgestell
+
+5193 O que faço se o chão range?
+~ o chão range | soalho a ranger | flutuante a ranger | escada a ranger
+= Deite pó de talco nas juntas e pise para entrar, assim há menos atrito. Aparafuse as tábuas soltas. Se o flutuante range, muitas vezes está encostado à parede. Em casa arrendada, avise o senhorio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diele
+
+5194 O que faço se a tomada não funciona?
+~ tomada não funciona | sem corrente na tomada | tomada avariada
+= Ligue outro aparelho e veja no quadro se algum disjuntor caiu. Levante-o uma vez. Se voltar a cair, ou a tomada estiver quente, castanha ou a cheirar mal, chame um eletricista.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steckdose
+
+5195 Porque é que a luz pisca?
+~ a luz pisca | lâmpada a piscar | led a piscar
+= Em geral a lâmpada está solta ou a acabar: desligue, deixe arrefecer, aperte-a bem ou troque-a. As LED piscam se o regulador não for adequado. Se acontecer em várias divisões, chame um eletricista.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leuchtmittel
+
+5196 Como ponho correntes de neve?
+~ correntes de neve | montar correntes | correntes para o carro
+= Pare num local plano e seguro e ponha luvas e colete. Coloque a corrente na roda motriz, feche-a por dentro e por fora e aperte de novo após 50 metros. No máximo 50 km/h. Pratique uma vez em casa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schneekette
+
+5197 O ecrã do meu telemóvel partiu, o que faço?
+~ ecrã partido | ecrã rachado | deixei cair o telemóvel
+= Cole fita transparente para não se cortar e guarde logo uma cópia dos dados. Depois veja a garantia ou o seguro e compare os preços do fabricante e das oficinas. Num telemóvel antigo muitas vezes não compensa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+5198 Como desligo a correção automática?
+~ correção automática | desligar o corretor | o telemóvel muda as minhas palavras
+= iPhone: Definições, «Geral», «Teclado» e desligue a «Correção automática». Android: Definições, «Sistema» ou «Gestão geral», abra o teclado e desligue-a na correção de texto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autokorrektur
+
+5199 A que brinco com uma criança pequena?
+~ brincadeiras para crianças pequenas | brincar com uma criança de 3 anos | brincar com uma criança de 2 anos | entreter uma criança
+= Às escondidas, a fazer torres, com plasticina, tintas de dedos, uma cabana de mantas, a imitar animais ou a passar água de um copo para outro. Também gostam de ajudar na cozinha. Mude ao fim de uns 15 minutos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kleinkind
+
+5200 Como me torno mais pontual?
+~ ser pontual | chego sempre atrasado | nunca chego a horas
+= Conte para trás a partir do compromisso e some 15 minutos. Deixe chaves, mala e roupa prontas na véspera. Ponha dois lembretes: um para se arranjar e outro para sair.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pünktlichkeit
+
+5201 Como faço uma sopa de legumes?
+~ sopa de legumes | sopa de legumes fácil | sopa com restos de legumes
+= Refogue uma cebola em azeite. Junte batata, cenoura, alho-francês e outros legumes aos cubos e um litro de água ou caldo. Coza 20 minutos em lume brando, tempere com sal e pimenta. Se quiser, triture.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gemüsesuppe
+
+5202 O que cozinho com sobras?
+~ sobras de comida | aproveitar sobras | cozinhar com restos
+= Tudo na frigideira: salteie batatas, massa ou arroz já cozidos com legumes e junte um ovo. Os legumes dão sopa, o pão uma açorda ou croutons. Aqueça as sobras só uma vez e bem quentes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Speiserest
+
+5203 Pode-se comer ovos crus?
+~ comer ovo cru | ovo cru perigoso | ovos crus
+= Adultos saudáveis costumam tolerar ovos muito frescos, mas fica algum risco de salmonela. Crianças, grávidas, idosos e doentes devem comê-los bem cozinhados. Guarde no frio os pratos com ovo cru e coma no próprio dia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hühnerei
+
+5204 Como acendo o grelhador a carvão?
+~ acender o grelhador | acender o carvão | o carvão não pega
+= Faça um cone com o carvão, meta acendalhas e acenda. Com uma chaminé de acendimento é mais rápido. Ao fim de 20 a 30 minutos as brasas estão brancas, então espalhe-as. Nunca use álcool nem gasolina.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grillen
+
+5205 Como aplico rímel?
+~ pôr rímel | máscara de pestanas | o rímel faz grumos
+= Limpe a escova na borda, comece na raiz das pestanas e suba em ziguezague. Deixe secar um pouco a primeira camada. Penteie os grumos. Deite-o fora ao fim de uns seis meses.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wimperntusche
+
+5206 Como durmo melhor com calor?
+~ dormir com calor | demasiado calor para dormir | noite quente
+= De dia mantenha estores e janelas fechados e areje só à noite. Tome duche morno, não frio, use só um lençol fino e ponha um pano húmido na testa. Jante leve e beba bastante durante o dia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hitze
+
+5207 Quanto me sobra líquido do salário?
+~ salário líquido | bruto para líquido | calcular salário líquido
+= Depende do país, do imposto e dos descontos. Em muitos países europeus sobra cerca de 60 a 80 por cento do bruto. Um simulador de salário na internet ou o seu recibo diz-lhe o valor exato.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nettolohn
+
+5208 Como faço spanakopita?
+~ spanakopita | tarte grega de espinafres | espinafres com feta e massa filo
+= Salteie espinafres com cebolinho, escorra bem e misture feta, dois ovos e endro. Ponha folhas de massa filo com azeite na forma, o recheio e mais massa por cima. Leve ao forno a 180 graus cerca de 45 minutos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanakopita
+
+5209 Como grelho costeletas de borrego?
+~ costeletas de borrego | borrego grelhado | paidakia
+= Esfregue-as com azeite, limão, orégãos, sal e pimenta e deixe uma hora. Depois grelhe em lume muito forte, dois a três minutos de cada lado. Sirva com limão, tzatziki e pão.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lammkotelett
+
+5210 A que horas abrem as lojas?
+~ horário das lojas | a que horas fecham as lojas | as lojas estão abertas hoje | até que horas está aberto o supermercado
+= Não vejo os horários exatos. Procure a loja na aplicação de mapas, aí diz se está aberta agora. Aos domingos e feriados muitas fecham, mas estações, aeroportos e bombas de gasolina costumam estar abertos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Einzelhandel
+
+5211 Como fico em forma?
+~ ficar em forma | voltar à forma | melhorar a resistência
+= Comece devagar: três vezes por semana 30 minutos a andar depressa, de bicicleta ou a nadar, e duas vezes exercícios curtos de força, como agachamentos. Aumente um pouco cada semana. Em cerca de seis semanas nota a diferença.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fitness
+
+5212 Como consigo beber mais água?
+~ beber mais água | bebo pouca água | esqueço-me de beber água
+= Ponha de manhã uma garrafa cheia à vista e beba um copo a cada refeição. Limão, hortelã ou pepino dão sabor. Também posso lembrá-lo: diga «Lembra-me todos os dias às 11 de beber água».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinken
+
+5213 O que posso fazer depressa no forno?
+~ bolo rápido | bolo fácil | bolo de iogurte
+= Bolo de iogurte: um copo de iogurte, um de açúcar, três de farinha, meio de óleo, três ovos e uma colher de sopa de fermento. Misture e leve a 180 graus cerca de 40 minutos. O copo do iogurte é a medida.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rührteig
+
+5214 Como planeio o meu dia?
+~ planear o dia | organizar o meu dia | plano diário
+= À noite escreva as três coisas mais importantes de amanhã e faça primeiro a mais difícil. Preencha só metade do tempo, porque surge sempre algo. Os compromissos com hora posso anotá-los por si.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tagesablauf
+
+5215 Como melhoro o meu inglês?
+~ melhorar o inglês | aprender inglês | falar melhor inglês
+= Veja filmes em inglês com legendas em inglês, leia uma página por dia e repita em voz alta. Aprenda frases inteiras, não palavras soltas. O mais rápido é falar com alguém, mesmo online.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Englische_Sprache
+
+5216 Como crio um grupo no WhatsApp?
+~ criar grupo whatsapp | fazer um grupo no whatsapp | novo grupo whatsapp
+= No WhatsApp toque no mais ou nos três pontos e escolha «Novo grupo». Selecione as pessoas, dê um nome e confirme. Mais tarde pode juntar outras nas informações do grupo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gruppenchat
+
+5217 Qual é um lanche saudável para a noite?
+~ lanche saudável | snack saudável | petiscar saudável à noite
+= Palitos de legumes com húmus, uma mão-cheia de frutos secos, iogurte com frutos vermelhos, uma maçã ou pipocas sem açúcar. Sirva numa taça pequena em vez de comer do pacote.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zwischenmahlzeit
+
+5218 Como descarrego uma aplicação?
+~ descarregar uma app | instalar uma aplicação | onde encontro aplicações
+= No iPhone abra a App Store, no Android a Play Store. Procure o nome e toque em «Obter» ou «Instalar». Veja antes quem a criou e as opiniões, para não cair numa cópia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mobile_App
+
+5219 Como cheiro bem o dia todo?
+~ cheirar bem | odor corporal | cheiro a suor
+= Tome duche todos os dias, seque-se bem e ponha desodorizante na pele limpa. Use roupa lavada todos os dias, de preferência algodão. O perfume dura mais na pele hidratada, bastam dois toques no pescoço e no pulso.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Körpergeruch
+
+5220 O que faço se a cozinha cheira mal?
+~ cheiro estranho na cozinha | mau cheiro na cozinha | a casa cheira mal
+= Veja o lixo, o ralo, o frigorífico, o filtro da máquina da loiça e legumes velhos. Esvazie, limpe com água quente e areje. Se cheirar a gás: não toque em interruptores, abra as janelas, saia e ligue 112 lá fora.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geruch
+
+5221 Como invisto o meu dinheiro?
+~ investir dinheiro | onde pôr as poupanças | em que investir
+= Primeiro pague as dívidas caras e guarde cerca de três meses de despesas numa conta poupança. A dez anos ou mais, muitos escolhem fundos bem diversificados, mas o valor pode descer. Não substituo um conselheiro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geldanlage
+
+5222 Como faço manti?
+~ manti | receita de manti | ravioli turcos
+= Estenda uma massa de 400 g de farinha, um ovo, água e sal e corte quadradinhos. Ponha um pouco de carne picada com cebola, feche os cantos e coza dez minutos. Sirva com iogurte de alho e manteiga com paprica.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Manti
+
+5223 Como faço uma fogueira?
+~ fazer uma fogueira | acender uma fogueira | fogueira no campo
+= Só onde for permitido, nunca na floresta nem com tempo seco. Faça um círculo de pedras, acendalhas no meio, raminhos em forma de tenda e depois lenha grossa. Tenha água por perto e no fim molhe tudo bem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lagerfeuer
+
+5224 Como se lê um mapa?
+~ ler um mapa | mapa de caminhada | escala do mapa
+= O norte está quase sempre em cima. Rode o mapa para que coincida com a paisagem. A escala 1:50.000 significa que 1 cm são 500 m. Curvas de nível muito juntas indicam subida forte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karte_(Kartografie)
+
+5225 Como faço bem um agachamento?
+~ agachamentos | fazer agachamentos | agachamento correto
+= Pés à largura dos ombros, pontas um pouco para fora. Leve a anca atrás como se fosse sentar-se, costas direitas, joelhos na linha dos pés, calcanhares no chão. Depois suba. Comece com três séries de dez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kniebeuge
+
+5226 Como cuido da minha pele?
+~ cuidados da pele | cuidar da pele | cuidados do rosto | rotina de pele
+= Limpe de manhã e à noite com água morna e um produto suave e use um creme para o seu tipo de pele. De dia protetor solar, é o que mais ajuda contra as rugas. Tire sempre a maquilhagem e use poucos produtos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hautpflege
+
+5227 Como me livro depressa de uma constipação?
+~ curar uma constipação | o que ajuda contra a constipação | remédios caseiros constipação | estou constipado
+= Quase não dá para encurtar, mas alivia: durma muito, beba quente, spray nasal no máximo uma semana e gargarejos com água e sal. Com falta de ar ou febre alta mais de três dias, vá ao médico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erkältung
+
+5228 Como dou banho a um cão?
+~ dar banho ao cão | lavar o cão | champô para cães
+= Escove-o antes, ponha um tapete antiderrapante e use água morna e champô para cães, não o de pessoas. Evite olhos e ouvidos, enxague bem e seque-o. No fim dê-lhe um biscoito.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fellpflege

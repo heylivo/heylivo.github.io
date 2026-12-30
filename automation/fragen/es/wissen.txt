@@ -1097,7 +1097,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/B%C3%B6rsengehandelter_Fonds
 
 1487 ¿Qué diferencia hay entre bruto y neto?
-~ bruto y neto | sueldo bruto | sueldo neto
+~ bruto y neto | sueldo bruto
 = Bruto es la cantidad completa; neto, lo que te queda. Del sueldo se descuentan impuestos y seguridad social.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Nettoentgelt
@@ -11024,3 +11024,357 @@
 = No veo dónde estás. Abre la aplicación de mapas del móvil y escribe lo que buscas, por ejemplo «farmacia» o «restaurante». Te muestra el camino, el horario y las opiniones.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Navigationssystem
+
+727 ¿Cada cuánto puedo donar sangre?
+~ donar sangre | donación de sangre
+= En la mayoría de países las mujeres cada tres o cuatro meses y los hombres cada dos o tres. Tienes que ser adulto, estar sano y pesar al menos 50 kilos. Come y bebe bien antes.
+> -
+# gesund.bund.de | https://gesund.bund.de/blutspende
+
+1013 ¿Qué hago si encuentro algo?
+~ he encontrado una cartera | objetos perdidos | he encontrado un móvil
+= Si hay un nombre o un número, avisa al dueño. Si no, llévalo a la policía o a la oficina de objetos perdidos, y en un tren o una tienda al personal. No toques el dinero ni las tarjetas.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__965.html
+
+1692 ¿Qué es un testamento vital?
+~ testamento vital | voluntades anticipadas
+= En él escribes qué tratamiento quieres si ya no puedes expresarte. En España se firma ante notario, tres testigos o la administración, y conviene registrarlo. Puedes cambiarlo cuando quieras.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__1827.html
+
+586 ¿Qué hago contra los topos en el jardín?
+~ topos en el jardín | ahuyentar topos | montones de tierra en el césped
+= Ahuyéntalos con suavidad, por ejemplo con ruido u olores como ajo cerca de los túneles. En algunos países están protegidos, así que no los mates. La tierra de los montones va muy bien para macetas.
+> -
+# Bundesartenschutzverordnung | https://www.gesetze-im-internet.de/bartschv_2005/anlage_1.html
+
+3331 ¿Cómo abro una cuenta bancaria?
+~ abrir una cuenta | cuenta bancaria nueva | abrir cuenta online
+= Con tu documento de identidad en la oficina o por internet. Compara antes las comisiones. En la UE toda persona con residencia legal tiene derecho a una cuenta de pago básica.
+> -
+# Zahlungskontengesetz | https://www.gesetze-im-internet.de/zkg/__31.html
+
+3335 ¿Qué es un IBAN?
+~ iban | dónde veo mi iban | cuántos dígitos tiene el iban
+= El número internacional de tu cuenta. En España empieza por ES y tiene 24 caracteres. Lo ves en la banca online y en los extractos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internationale_Bankkontonummer
+
+3334 ¿Cuánto tarda una transferencia?
+~ cuánto tarda en llegar una transferencia | cuándo llega el dinero
+= Dentro de Europa en euros, como mucho un día laborable. Una transferencia inmediata llega en segundos, también el fin de semana. A otros países suele tardar de dos a cinco días.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__675s.html
+
+3337 ¿Cómo consigo un préstamo?
+~ pedir un préstamo | solicitar un crédito | préstamo personal
+= Calcula lo que te sobra seguro cada mes y compara la TAE de varios bancos. Necesitas justificar tus ingresos. En la UE puedes desistir en 14 días. No pagues nunca por adelantado.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__355.html
+
+4136 ¿Es mejor alquilar o comprar piso?
+~ alquilar o comprar | vale la pena comprar casa
+= Comprar encaja si vas a quedarte mucho tiempo, ganas de forma estable y pones al menos el 20 por ciento más los gastos. Alquilar te da libertad, y las reparaciones grandes las paga el casero.
+> -
+# Tipp
+
+4181 ¿Cuánto dura un parto?
+~ duración del parto | cuántas horas dura un parto | primer parto cuánto dura
+= Normalmente entre 4 y 18 horas. Con el primer hijo suele durar más que con los siguientes.
+> -
+# gesund.bund.de | https://gesund.bund.de/geburt
+
+4182 ¿En cuánto tiempo elimina el cuerpo el alcohol?
+~ cuánto dura el alcohol en la sangre | cuándo estoy sobrio otra vez | conducir la mañana después de beber
+= Unos 0,1 a 0,2 gramos por litro de sangre cada hora. Ni el café ni la comida ni dormir lo aceleran. Por la mañana puede quedar mucho, así que deja el coche.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutalkoholkonzentration
+
+4183 ¿Cuánto azúcar al día está bien?
+~ azúcar al día | cuánto azúcar es sano | límite de azúcar
+= Como mucho unos 50 gramos de azúcar añadido al día, es decir, unos 16 terrones. También cuentan la miel, el sirope y los zumos.
+> -
+# DGE | https://www.dge.de/presse/pm/empfehlung-zur-maximalen-zuckerzufuhr-in-deutschland/
+
+4200 ¿Cuándo puedo comer después del dentista?
+~ comer después del dentista | comer después de un empaste
+= Solo cuando se haya pasado del todo la anestesia, y eso puede tardar unas horas. Si no, es fácil morderse el labio o quemarse.
+> -
+# proDente | https://www.prodente.de/zaehne/behandlung/betaeuben.html
+
+4141 ¿Cómo noto que mi hijo está enfermo?
+~ está enfermo mi hijo | señales de que mi hijo está enfermo
+= Está decaído, come o bebe poco, no juega o tiene fiebre. Un bebé de menos de tres meses con 38 grados va enseguida al médico, igual que un niño con falta de aire, manchas en la piel o que apenas reacciona.
+> -
+# gesund.bund.de | https://gesund.bund.de/fieber-bei-kindern
+
+4127 ¿Se puede beber agua del grifo?
+~ agua del grifo | es buena el agua del grifo | agua del grifo o embotellada
+= En España y en casi toda Europa sí, se controla con frecuencia, aunque el sabor cambia según la zona. Si lleva horas en la tubería, déjala correr. De viaje, pregunta allí mismo.
+> -
+# Umweltbundesamt | https://www.umweltbundesamt.de/themen/wasser/trinkwasser
+
+4128 ¿Qué es mejor, verdura fresca o congelada?
+~ verdura fresca o congelada | es sana la verdura congelada
+= Las dos son buenas. La congelada se congela justo después de la cosecha y conserva muchas vitaminas. La fresca es mejor si la comes pronto.
+> -
+# Tipp
+
+4195 ¿Qué diferencia hay entre levadura química y bicarbonato?
+~ levadura química o bicarbonato | polvo de hornear o bicarbonato
+= La levadura química es bicarbonato con un ácido ya mezclado. El bicarbonato solo necesita algo ácido en la masa, como yogur o limón.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backpulver
+
+4197 ¿Cuántas calorías tiene un huevo?
+~ calorías de un huevo | proteínas de un huevo
+= Un huevo mediano tiene unas 80 kilocalorías y algo más de 6 gramos de proteína.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/H%C3%BChnerei
+
+635 ¿Cómo me protejo de los robos en vacaciones?
+~ robos en vacaciones | carteristas | proteger el dinero en el viaje
+= Lleva lo de valor pegado al cuerpo y reparte dinero y tarjetas. Deja el pasaporte y las joyas en la caja fuerte y haz fotos de tus documentos. Si pierdes una tarjeta, bloquéala enseguida.
+> -
+# Sperr-Notruf | https://www.sperr-notruf.de/
+
+617 ¿Qué hago si he pulsado un enlace fraudulento?
+~ he pulsado un enlace falso | clic en phishing | abrí un enlace sospechoso
+= No escribas nada más y cambia enseguida la contraseña afectada. Si diste datos del banco, llama ya a tu banco y bloquea la tarjeta. Después actualiza el móvil o el ordenador.
+> -
+# Sperr-Notruf | https://www.sperr-notruf.de/
+
+5190 ¿Por qué estoy siempre cansado?
+~ siempre cansado | siempre cansada | cansancio constante | estoy agotado todo el día | cómo tener más energía
+= A menudo es por dormir poco o mal, moverse poco, el estrés o beber poca agua. Sal cada día a la luz y acuéstate a la misma hora. Si dura más de cuatro semanas, hazte un análisis de sangre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Müdigkeit
+
+5191 ¿Cómo me saco agua del oído?
+~ agua en el oído | tengo el oído tapado | oído taponado después de nadar | presión en el oído
+= Inclina la cabeza hacia un lado, tira suavemente del lóbulo y da saltitos. También ayudan el chicle o bostezar. Nunca uses bastoncillos. Si sigue tapado más de dos días o duele, ve al médico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohr
+
+5192 ¿Qué hago si la cama chirría?
+~ mi cama chirría | cama que cruje | la cama hace ruido
+= Quita el colchón y mueve el armazón para encontrar el punto. Aprieta todos los tornillos. Donde roza madera con madera, pon cera de vela o un trozo de fieltro; en metal, un poco de spray de silicona.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bettgestell
+
+5193 ¿Qué hago si cruje el suelo?
+~ el suelo cruje | parqué que cruje | laminado que cruje | escalera que cruje
+= Echa polvos de talco en las juntas y písalos para que entren, así hay menos roce. Atornilla las tablas sueltas. Si cruje el laminado, a menudo está demasiado pegado a la pared. En un piso alquilado, avisa al casero.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diele
+
+5194 ¿Qué hago si no funciona un enchufe?
+~ el enchufe no funciona | enchufe sin corriente | no hay luz en el enchufe
+= Prueba otro aparato y mira en el cuadro si ha saltado algún interruptor. Súbelo una vez. Si vuelve a saltar, o el enchufe está caliente, marrón o huele, llama a un electricista.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steckdose
+
+5195 ¿Por qué parpadea la luz?
+~ la luz parpadea | bombilla que parpadea | led que parpadea
+= Casi siempre la bombilla está floja o se estropea: apaga, deja enfriar, enróscala bien o cámbiala. Las LED parpadean si el regulador no es adecuado. Si pasa en varias habitaciones, llama a un electricista.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leuchtmittel
+
+5196 ¿Cómo pongo las cadenas de nieve?
+~ cadenas de nieve | poner cadenas al coche | montar cadenas
+= Para en un lugar llano y seguro y ponte guantes y chaleco. Coloca la cadena en la rueda motriz, ciérrala por dentro y por fuera y ténsala a los 50 metros. Máximo 50 km/h. Practica una vez en casa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schneekette
+
+5197 Se me ha roto la pantalla del móvil, ¿qué hago?
+~ pantalla del móvil rota | pantalla rota | se me cayó el móvil
+= Pon cinta transparente para no cortarte y haz enseguida una copia de tus datos. Después pregunta por la garantía o el seguro y compara precios del fabricante y de talleres. En un móvil viejo a menudo no compensa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+5198 ¿Cómo desactivo el autocorrector?
+~ desactivar autocorrector | quitar el corrector del móvil | el móvil cambia mis palabras
+= iPhone: Ajustes, «General», «Teclado» y desactiva «Autocorrección». Android: Ajustes, «Sistema» o «Administración general», abre el teclado y desactívala en «Corrección ortográfica».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autokorrektur
+
+5199 ¿A qué juego con un niño pequeño?
+~ juegos para niños pequeños | a qué jugar con un niño de 3 años | a qué jugar con un niño de 2 años | entretener a un niño
+= Al escondite, a hacer torres, con plastilina, pintura de dedos, una cueva con mantas, imitar animales o trasvasar agua. A los pequeños también les gusta ayudar en la cocina. Cambia a los 15 minutos más o menos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kleinkind
+
+5200 ¿Cómo consigo ser más puntual?
+~ ser puntual | siempre llego tarde | nunca llego a tiempo
+= Cuenta hacia atrás desde la cita y suma 15 minutos de margen. Deja llaves, bolso y ropa listos la noche antes. Ponte dos avisos: uno para prepararte y otro para salir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pünktlichkeit
+
+5201 ¿Cómo hago una sopa de verduras?
+~ sopa de verduras | sopa de verduras fácil | sopa con restos de verdura
+= Sofríe una cebolla en aceite. Añade patatas, zanahorias, puerro y otras verduras en dados y un litro de caldo. Cuece 20 minutos a fuego suave y sazona con sal, pimienta y perejil. Si quieres, tritúrala.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gemüsesuppe
+
+5202 ¿Qué cocino con las sobras?
+~ sobras de comida | aprovechar sobras | cocinar con restos
+= Todo a la sartén: fríe patatas, pasta o arroz ya cocidos con verdura y añade un huevo. Con la verdura haces sopa, con el pan un gratinado o picatostes. Recalienta las sobras solo una vez y bien calientes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Speiserest
+
+5203 ¿Se pueden comer huevos crudos?
+~ comer huevo crudo | huevo crudo peligroso | huevos crudos
+= Los adultos sanos suelen tolerar los huevos muy frescos, pero queda un riesgo de salmonela. Niños, embarazadas, mayores y enfermos deben comerlos bien cuajados. Guarda en frío los platos con huevo crudo y cómelos ese día.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hühnerei
+
+5204 ¿Cómo enciendo una barbacoa de carbón?
+~ encender la barbacoa | encender el carbón | el carbón no prende
+= Amontona el carbón en forma de cono, mete pastillas de encendido y préndelas. Con una chimenea de encendido va más rápido. A los 20 o 30 minutos las brasas están blancas, entonces extiéndelas. Nunca uses alcohol ni gasolina.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grillen
+
+5205 ¿Cómo me pongo el rímel?
+~ aplicar rímel | máscara de pestañas | el rímel hace grumos
+= Limpia el cepillo en el borde, empieza en la raíz de las pestañas y sube en zigzag. Deja secar un poco la primera capa. Peina los grumos. Tíralo a los seis meses más o menos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wimperntusche
+
+5206 ¿Cómo duermo mejor con calor?
+~ dormir con calor | demasiado calor para dormir | noche calurosa
+= De día deja persianas y ventanas cerradas y ventila solo de noche. Dúchate con agua templada, no fría, usa una sábana fina y ponte un paño húmedo en la frente. Cena ligero y bebe bastante durante el día.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hitze
+
+5207 ¿Cuánto me queda neto del sueldo?
+~ sueldo neto | bruto a neto | calcular sueldo neto
+= Depende del país, los impuestos y las cotizaciones. En muchos países europeos queda entre el 60 y el 80 por ciento del bruto. Una calculadora de sueldo neto en internet o tu nómina te lo dice exacto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nettolohn
+
+5208 ¿Cómo hago spanakopita?
+~ spanakopita | pastel griego de espinacas | empanada de espinacas y feta
+= Rehoga espinacas con cebolleta, escúrrelas bien y mezcla feta, dos huevos y eneldo. Pon hojas de masa filo con aceite en el molde, el relleno y más masa encima. Hornea a 180 grados unos 45 minutos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanakopita
+
+5209 ¿Cómo hago chuletas de cordero a la parrilla?
+~ chuletas de cordero | chuletillas de cordero | paidakia
+= Úntalas con aceite de oliva, limón, orégano, sal y pimienta y déjalas una hora. Luego a fuego muy fuerte, dos o tres minutos por lado. Sírvelas con limón, tzatziki y pan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lammkotelett
+
+5210 ¿A qué hora abren las tiendas?
+~ horario de tiendas | a qué hora cierran las tiendas | están abiertas hoy las tiendas | hasta qué hora abre el supermercado
+= No veo los horarios exactos. Busca la tienda en la aplicación de mapas, ahí pone si está abierta ahora. Domingos y festivos muchas cierran, pero suelen abrir estaciones, aeropuertos y gasolineras.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Einzelhandel
+
+5211 ¿Cómo me pongo en forma?
+~ ponerse en forma | estar en forma | mejorar la resistencia | volver a estar en forma
+= Empieza poco a poco: tres veces por semana 30 minutos andando rápido, en bici o nadando, y dos veces ejercicios cortos de fuerza como sentadillas. Aumenta un poco cada semana. En unas seis semanas lo notarás.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fitness
+
+5212 ¿Cómo consigo beber más agua?
+~ beber más agua | bebo poca agua | se me olvida beber agua
+= Pon por la mañana una botella llena a la vista y bebe un vaso en cada comida. Limón, menta o pepino le dan sabor. También puedo avisarte: di «Recuérdame cada día a las 11 beber agua».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinken
+
+5213 ¿Qué puedo hornear rápido?
+~ bizcocho rápido | bizcocho fácil | postre rápido al horno
+= Bizcocho de yogur: un vasito de yogur, uno de azúcar, tres de harina, medio de aceite, tres huevos y un sobre de levadura. Mezcla y hornea a 180 grados unos 40 minutos. El vasito del yogur es la medida.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rührteig
+
+5214 ¿Cómo planifico mi día?
+~ planificar el día | organizar mi día | plan diario
+= Apunta por la noche las tres cosas más importantes de mañana y haz primero la más difícil. Planifica solo la mitad del tiempo, porque siempre surge algo. Las citas con hora te las apunto yo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tagesablauf
+
+5215 ¿Cómo mejoro mi inglés?
+~ mejorar el inglés | aprender inglés | hablar mejor inglés
+= Ve películas en inglés con subtítulos en inglés, lee una página al día y repite en voz alta. Aprende frases enteras, no palabras sueltas. Lo más rápido es hablar con alguien, también por internet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Englische_Sprache
+
+5216 ¿Cómo creo un grupo de WhatsApp?
+~ crear grupo de whatsapp | hacer un grupo de whatsapp | nuevo grupo whatsapp
+= En WhatsApp toca el signo más o los tres puntos y elige «Nuevo grupo». Selecciona a las personas, pon un nombre y confirma. Después puedes añadir a más gente en la información del grupo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gruppenchat
+
+5217 ¿Qué es un tentempié sano para la noche?
+~ snack saludable | tentempié sano | picar sano por la noche
+= Palitos de verdura con hummus, un puñado de frutos secos, yogur con frutos rojos, una manzana o palomitas sin azúcar. Sírvelo en un cuenco pequeño en vez de comer de la bolsa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zwischenmahlzeit
+
+5218 ¿Cómo descargo una aplicación?
+~ descargar una app | instalar una aplicación | dónde encuentro aplicaciones
+= En iPhone abre la App Store, en Android la Play Store. Busca el nombre y toca «Obtener» o «Instalar». Mira antes quién la hace y las opiniones, para no caer en una copia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mobile_App
+
+5219 ¿Cómo huelo bien todo el día?
+~ oler bien | olor corporal | huelo a sudor | quitar el olor a sudor
+= Dúchate a diario, sécate bien y pon desodorante sobre piel limpia. Ropa limpia cada día, mejor de algodón. El perfume dura más en piel hidratada, bastan dos toques en cuello y muñeca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Körpergeruch
+
+5220 ¿Qué hago si la cocina huele raro?
+~ la cocina huele mal | mal olor en la cocina | mi casa huele mal
+= Revisa la basura, el desagüe, la nevera, el filtro del lavavajillas y verduras viejas. Vacía, limpia con agua caliente y ventila. Si huele a gas: no toques interruptores, abre ventanas, sal y llama al 112 desde fuera.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geruch
+
+5221 ¿Cómo invierto mi dinero?
+~ invertir dinero | dónde poner mis ahorros | en qué invertir
+= Primero paga las deudas caras y guarda unos tres meses de gastos en una cuenta de ahorro. A diez años o más, muchos eligen fondos muy diversificados, aunque pueden bajar. No sustituyo a un asesor personal.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geldanlage
+
+5222 ¿Cómo hago manti?
+~ manti | receta de manti | raviolis turcos
+= Estira una masa de 400 g de harina, un huevo, agua y sal y corta cuadraditos. Pon un poco de carne picada con cebolla, cierra las esquinas y cuece diez minutos. Sirve con yogur con ajo y mantequilla con pimentón.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Manti
+
+5223 ¿Cómo hago una hoguera?
+~ hacer una hoguera | encender una fogata | hacer fuego en el campo
+= Solo donde esté permitido, nunca en el bosque ni con sequía. Haz un círculo de piedras, yesca en el centro, ramitas en forma de tienda encima y después leña gruesa. Ten agua a mano y apaga todo bien mojado.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lagerfeuer
+
+5224 ¿Cómo leo un mapa?
+~ leer un mapa | mapa de senderismo | escala del mapa
+= El norte está casi siempre arriba. Gira el mapa para que coincida con el paisaje. La escala 1:50.000 significa que 1 cm son 500 m. Curvas de nivel muy juntas indican pendiente. La leyenda explica los símbolos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karte_(Kartografie)
+
+5225 ¿Cómo hago bien una sentadilla?
+~ hacer sentadillas | sentadillas | sentadilla correcta
+= Pies a la anchura de los hombros, puntas un poco hacia fuera. Lleva la cadera atrás como si te sentaras, espalda recta, rodillas en línea con los pies y talones en el suelo. Sube. Empieza con tres series de diez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kniebeuge
+
+5226 ¿Cómo cuido mi piel?
+~ cuidado de la piel | cuidar la piel | rutina facial | cuidado de la cara
+= Límpiala mañana y noche con agua templada y un producto suave y usa una crema para tu tipo de piel. De día protector solar, es lo que más ayuda contra las arrugas. Desmaquíllate siempre y usa pocos productos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hautpflege
+
+5227 ¿Cómo se quita rápido un resfriado?
+~ quitar un resfriado | qué ayuda contra el resfriado | remedios caseros resfriado | estoy resfriado
+= Apenas se puede acortar, pero sí aliviar: duerme mucho, bebe algo caliente, espray nasal una semana como máximo y gárgaras con agua y sal. Con falta de aire o fiebre alta más de tres días, ve al médico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erkältung
+
+5228 ¿Cómo baño a un perro?
+~ bañar al perro | lavar al perro | champú para perros
+= Cepíllalo antes, pon una alfombrilla antideslizante y usa agua templada y champú para perros, no de personas. Evita ojos y oídos, aclara bien y sécalo con una toalla. Después dale un premio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fellpflege

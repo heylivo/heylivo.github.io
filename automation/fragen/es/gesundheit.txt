@@ -83,7 +83,7 @@
 # AOK | https://www.aok.de/pk/leistungen/zahngesundheit/professionelle-zahnreinigung/
 
 212 ¿Cuánto dura un resfriado?
-~ catarro | estoy resfriado | constipado cuántos días | mocos y tos | qué hago con un resfriado | qué ayuda contra el resfriado
+~ catarro | constipado cuántos días | mocos y tos | qué hago con un resfriado
 = Casi siempre de una a dos semanas. Con fiebre alta, falta de aire o si empeoras, ve al médico.
 > Llamar al médico si no mejora | i7
 # gesund.bund.de | https://gesund.bund.de/erkaeltung
@@ -113,7 +113,7 @@
 # Barmer | https://www.barmer.de/gesundheit-verstehen/medizin/impfen/impfpass-1054664
 
 704 ¿Qué ayuda contra el dolor de cabeza?
-~ me duele la cabeza | dolor de cabeza fuerte | jaqueca por tensión
+~ me duele la cabeza | dolor de cabeza fuerte | jaqueca por tensión | tengo dolor de cabeza
 = A menudo ayudan descanso, aire fresco, relajarse y beber bastante, por poco tiempo también un analgésico. Si necesitas pastillas más de diez días al mes, ve al médico. Si el dolor es repentino y muy fuerte, llama al 112.
 > Apuntar los dolores de cabeza | d1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/spannungskopfschmerzen.html

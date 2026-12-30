@@ -10980,3 +10980,357 @@
 = Nerede olduğunu göremiyorum. Telefonundaki harita uygulamasını aç ve aradığını yaz, örneğin “eczane” ya da “restoran”. Yolu, çalışma saatlerini ve yorumları gösterir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Navigationssystem
+
+727 Ne sıklıkla kan verebilirim?
+~ kan bağışı | kan vermek
+= Türkiye'de erkekler üç ayda bir, kadınlar dört ayda bir. Yetişkin, sağlıklı ve en az 50 kilo olmalısın. Öncesinde iyi ye ve bol su iç.
+> -
+# gesund.bund.de | https://gesund.bund.de/blutspende
+
+1013 Bir şey bulursam ne yapmalıyım?
+~ cüzdan buldum | kayıp eşya | telefon buldum
+= İsim ya da numara varsa sahibine haber ver. Yoksa polise ya da kayıp eşya bürosuna, trende veya mağazada görevliye teslim et. Paraya ve kartlara dokunma.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__965.html
+
+1692 Hasta vasiyeti nedir?
+~ hasta vasiyeti | tedavi vasiyeti | önceden bildirilmiş istekler
+= Artık kendini ifade edemezsen hangi tedaviyi istediğini oraya yazarsın. Kurallar ülkeye göre değişir, doktoruna ya da bir avukata danış. İstediğin zaman değiştirebilirsin.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__1827.html
+
+586 Bahçedeki köstebeklere ne iyi gelir?
+~ bahçede köstebek | köstebek kovma | çimde toprak yığınları
+= Onları zarar vermeden uzaklaştır, örneğin gürültüyle ya da tünellerin yanına sarımsak koyarak. Bazı ülkelerde koruma altındadır, öldürme. Yığınlardaki toprak saksılar için çok iyidir.
+> -
+# Bundesartenschutzverordnung | https://www.gesetze-im-internet.de/bartschv_2005/anlage_1.html
+
+3331 Banka hesabını nasıl açarım?
+~ hesap açmak | internetten hesap açma
+= Kimliğinle şubede ya da görüntülü görüşmeyle internetten. Önce ücretleri karşılaştır. AB'de yasal oturan herkesin temel hesap hakkı vardır.
+> -
+# Zahlungskontengesetz | https://www.gesetze-im-internet.de/zkg/__31.html
+
+3335 IBAN nedir?
+~ iban | iban numaram nerede | iban kaç haneli
+= Uluslararası hesap numaran. Türkiye'de TR ile başlar ve 26 karakterdir. Banka uygulamasında ve hesap özetinde bulursun.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internationale_Bankkontonummer
+
+3334 Havale ne kadar sürer?
+~ eft ne kadar sürer | para ne zaman gelir | havale süresi
+= Türkiye'de FAST ile saniyeler içinde, hafta sonu da. EFT mesai saatlerinde genelde aynı gün gider. Yurt dışına çoğu zaman iki ila beş gün sürer.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__675s.html
+
+3337 Nasıl kredi alırım?
+~ kredi çekmek | kredi başvurusu | ihtiyaç kredisi
+= Her ay elinde kesin ne kaldığını hesapla ve birkaç bankanın yıllık maliyet oranını karşılaştır. Gelir belgesi gerekir. AB'de ve Türkiye'de 14 gün içinde cayabilirsin. Asla önceden para ödeme.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__355.html
+
+4136 Kiralamak mı ev almak mı daha iyi?
+~ kira mı satın almak mı | ev almaya değer mi
+= Uzun kalacaksan, gelirin düzenliyse ve en az yüzde 20 peşinatla masrafları karşılıyorsan almak uygundur. Kirada daha özgürsün ve büyük onarımları ev sahibi öder.
+> -
+# Tipp
+
+4181 Doğum ne kadar sürer?
+~ doğum kaç saat sürer | ilk doğum kaç saat
+= Genelde yaklaşık 4 ila 18 saat. İlk çocukta çoğunlukla sonrakilerden daha uzun sürer.
+> -
+# gesund.bund.de | https://gesund.bund.de/geburt
+
+4182 Vücut alkolü ne kadar sürede atar?
+~ alkol kanda ne kadar kalır | ne zaman ayılırım | içtikten sonra sabah araba kullanmak
+= Saatte yaklaşık 0,1-0,2 promil. Kahve, yemek ya da uyku hızlandırmaz. Sabah kanında hâlâ çok olabilir, o zaman araba kullanma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutalkoholkonzentration
+
+4183 Günde ne kadar şeker uygun?
+~ günlük şeker | ne kadar şeker sağlıklı | şeker sınırı
+= Günde en fazla yaklaşık 50 gram eklenmiş şeker, yani aşağı yukarı 16 küçük küp. Bal, şurup ve meyve suyu da sayılır.
+> -
+# DGE | https://www.dge.de/presse/pm/empfehlung-zur-maximalen-zuckerzufuhr-in-deutschland/
+
+4200 Dişçiden sonra ne zaman yemek yiyebilirim?
+~ dişçiden sonra yemek | dolgudan sonra yemek
+= Ancak uyuşukluk tamamen geçince, bu birkaç saat sürebilir. Yoksa dudağını ısırman ya da ağzını yakman kolaydır.
+> -
+# proDente | https://www.prodente.de/zaehne/behandlung/betaeuben.html
+
+4141 Çocuğumun hasta olduğunu nasıl anlarım?
+~ çocuğum hasta mı | çocuğun hasta olduğunun belirtileri
+= Halsizdir, az yer ya da içer, oynamaz veya ateşi vardır. Üç aydan küçük bebekle 38 derecede hemen doktora git. Nefes darlığı, döküntü ya da çok az tepki varsa her yaşta hemen git.
+> -
+# gesund.bund.de | https://gesund.bund.de/fieber-bei-kindern
+
+4127 Musluk suyu içilir mi?
+~ musluk suyu | musluk suyu güvenli mi | musluk suyu mu şişe suyu mu
+= Avrupa'nın çoğunda evet. Türkiye'de şehre göre değişir, birçok kişi damacana ya da arıtılmış su içer. Belediyenin su raporuna bak. Tatilde orada sor.
+> -
+# Umweltbundesamt | https://www.umweltbundesamt.de/themen/wasser/trinkwasser
+
+4128 Taze mi dondurulmuş sebze mi daha iyi?
+~ taze mi donmuş mu sebze | dondurulmuş sebze sağlıklı mı
+= İkisi de iyidir. Dondurulmuş sebze hasattan hemen sonra dondurulur ve vitaminlerinin çoğunu korur. Taze olanı çabuk yersen en iyisidir.
+> -
+# Tipp
+
+4195 Kabartma tozu ile karbonat arasındaki fark nedir?
+~ kabartma tozu mu karbonat mı
+= Kabartma tozu, içine asit katılmış karbonattır. Tek başına karbonat hamurda ekşi bir şey ister, örneğin yoğurt ya da limon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backpulver
+
+4197 Bir yumurta kaç kalori?
+~ yumurta kalori | yumurtada protein
+= Orta boy bir yumurtada yaklaşık 80 kilokalori ve 6 gramdan biraz fazla protein vardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/H%C3%BChnerei
+
+635 Tatilde hırsızlıktan nasıl korunurum?
+~ tatilde hırsızlık | yankesici | yolculukta parayı korumak
+= Değerli eşyaları vücuduna yakın taşı, para ve kartları böl. Pasaportu ve takıları kasada bırak, belgelerinin fotoğrafını çek. Kart kaybolursa hemen iptal ettir.
+> -
+# Sperr-Notruf | https://www.sperr-notruf.de/
+
+617 Dolandırıcı bağlantısına tıkladım, ne yapmalıyım?
+~ sahte linke tıkladım | oltalama linkine tıkladım | şüpheli link açtım
+= Başka bir şey yazma ve ilgili şifreyi hemen değiştir. Banka bilgisi girdiysen hemen bankanı ara ve kartı kapattır. Sonra telefonunu ya da bilgisayarını güncelle.
+> -
+# Sperr-Notruf | https://www.sperr-notruf.de/
+
+5190 Neden hep yorgunum?
+~ sürekli yorgunum | bütün gün yorgunum | yeterince uyuyorum ama yorgunum | nasıl daha enerjik olurum
+= Çoğu zaman nedeni az ya da kötü uyku, az hareket, stres veya az su içmektir. Her gün gün ışığına çık ve aynı saatte yat. Dört haftadan uzun sürerse doktorda kan tahlili yaptır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Müdigkeit
+
+5191 Kulağıma kaçan suyu nasıl çıkarırım?
+~ kulağıma su kaçtı | kulağım tıkandı | yüzdükten sonra kulak tıkanması | kulakta basınç
+= Başını yana eğ, kulak memesini yavaşça çek ve biraz zıpla. Sakız çiğnemek ya da esnemek de yardım eder. Asla kulak çubuğu kullanma. İki günden uzun tıkalı kalırsa ya da ağrırsa doktora git.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohr
+
+5192 Yatak gıcırdıyorsa ne yapmalıyım?
+~ yatağım gıcırdıyor | gıcırdayan yatak | yatak ses çıkarıyor
+= Yatağı kaldır ve karyolayı oynat, sesin yerini bulursun. Bütün vidaları sık. Tahta tahtaya sürtüyorsa mum ya da bir parça keçe, metalde biraz silikon sprey işe yarar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bettgestell
+
+5193 Zemin gıcırdıyorsa ne yapmalıyım?
+~ zemin gıcırdıyor | parke gıcırdıyor | laminat gıcırdıyor | merdiven gıcırdıyor
+= Aralıklara talk pudrası dök ve basarak içine işlet, sürtünme azalır. Gevşek tahtaları vidala. Laminat gıcırdıyorsa çoğu zaman duvara çok yakındır. Kiradaysan ev sahibine söyle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diele
+
+5194 Priz çalışmıyorsa ne yapmalıyım?
+~ priz çalışmıyor | prizde elektrik yok | bozuk priz
+= Başka bir cihaz tak ve sigorta kutusunda inen şalter var mı bak. Bir kez yukarı kaldır. Yine atarsa ya da priz sıcaksa, karardıysa veya kokuyorsa elektrikçi çağır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steckdose
+
+5195 Işık neden titriyor?
+~ ışık titriyor | ampul yanıp sönüyor | led titriyor
+= Genelde ampul gevşektir ya da bozuluyordur: kapat, soğut, sıkıca tak veya değiştir. Dimmer uygun değilse LED titrer. Birkaç odada oluyorsa elektrikçi çağır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leuchtmittel
+
+5196 Kar zinciri nasıl takılır?
+~ kar zinciri takma | lastiğe zincir takmak | araba zinciri
+= Düz ve güvenli bir yerde dur, eldiven ve yelek giy. Zinciri çekiş tekerine geçir, içten ve dıştan kapat, 50 metre sonra yeniden sık. En fazla 50 km/s git. Evde bir kez dene.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schneekette
+
+5197 Telefonumun ekranı kırıldı, ne yapmalıyım?
+~ ekran kırıldı | çatlak ekran | telefonumu düşürdüm
+= Elini kesmemek için şeffaf bant yapıştır ve hemen verilerini yedekle. Sonra garanti ya da sigortayı sor, üretici ile tamircilerin fiyatını karşılaştır. Eski telefonda çoğu zaman değmez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+5198 Otomatik düzeltmeyi nasıl kapatırım?
+~ otomatik düzeltme | otomatik düzeltmeyi kapatma | telefon kelimelerimi değiştiriyor
+= iPhone: Ayarlar, “Genel”, “Klavye”, sonra “Otomatik Düzeltme”yi kapat. Android: Ayarlar, “Sistem” ya da “Genel yönetim”, klavyeyi aç ve metin düzeltmeden kapat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autokorrektur
+
+5199 Küçük çocukla ne oynarım?
+~ küçük çocuklar için oyunlar | 3 yaşındaki çocukla ne oynanır | 2 yaşındaki çocukla ne oynanır | çocuğu oyalamak
+= Saklambaç, kule yapmak, oyun hamuru, parmak boyası, battaniyeden çadır, hayvan taklidi ya da su aktarma. Küçükler mutfakta yardım etmeyi de sever. Yaklaşık 15 dakikada bir oyun değiştir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kleinkind
+
+5200 Nasıl daha dakik olurum?
+~ dakik olmak | hep geç kalıyorum | hiç zamanında gelemiyorum
+= Randevudan geriye doğru say ve 15 dakika ekle. Anahtar, çanta ve kıyafeti akşamdan hazırla. İki hatırlatma kur: biri hazırlanmak, biri çıkmak için.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pünktlichkeit
+
+5201 Sebze çorbası nasıl yapılır?
+~ sebze çorbası | kolay sebze çorbası | artan sebzelerden çorba
+= Bir soğanı yağda kavur. Doğranmış patates, havuç, pırasa ve başka sebzeleri ekle, sonra bir litre su ya da et suyu. 20 dakika kısık ateşte pişir, tuz, karabiber ve maydanozla tatlandır. İstersen blenderdan geçir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gemüsesuppe
+
+5202 Artan yemeklerle ne pişiririm?
+~ artan yemekler | artanları değerlendirmek | yemek artıkları
+= Hepsi tavaya: haşlanmış patates, makarna ya da pilavı sebzeyle kavur ve üstüne yumurta kır. Sebzeden çorba, ekmekten fırın yemeği ya da kruton olur. Artanları yalnızca bir kez ve iyice ısıt.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Speiserest
+
+5203 Çiğ yumurta yenir mi?
+~ çiğ yumurta | çiğ yumurta zararlı mı | çiğ yumurta yemek
+= Sağlıklı yetişkinler çok taze yumurtayı genelde sorunsuz yer, ama salmonella riski kalır. Çocuklar, hamileler, yaşlılar ve hastalar iyi pişmiş yemeli. Çiğ yumurtalı yemekleri soğukta tut ve aynı gün ye.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hühnerei
+
+5204 Mangalı nasıl yakarım?
+~ mangal yakma | kömür yakma | kömür yanmıyor
+= Kömürü koni gibi yığ, arasına çıra koy ve tutuştur. En hızlısı mangal bacasıdır. 20-30 dakika sonra kömür beyazlaşır, o zaman yay. Asla ispirto ya da benzin kullanma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grillen
+
+5205 Rimel nasıl sürülür?
+~ rimel sürme | maskara | rimel topaklanıyor
+= Fırçayı kenarda sıyır, kirpik dibinden başla ve zikzakla yukarı çek. İlk katın biraz kurumasını bekle. Topakları tara. Yaklaşık altı ay sonra at.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wimperntusche
+
+5206 Sıcakta nasıl daha iyi uyurum?
+~ sıcakta uyumak | uyumak için çok sıcak | sıcak gece
+= Gündüz panjur ve pencereleri kapalı tut, yalnızca gece havalandır. Soğuk değil ılık duş al, ince bir çarşaf kullan ve alnına nemli bez koy. Akşam hafif ye, gündüz yeterince su iç.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hitze
+
+5207 Maaşımdan elime net ne kadar geçer?
+~ net maaş | brütten nete | net maaş hesaplama
+= Ülkeye, vergiye ve sigortaya göre değişir. Birçok Avrupa ülkesinde brütün yaklaşık yüzde 60-80'i kalır. Tam tutarı internetteki brütten nete hesaplayıcı ya da maaş bordron gösterir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nettolohn
+
+5208 Spanakopita nasıl yapılır?
+~ spanakopita | yunan ıspanaklı böreği | ıspanaklı fetalı börek
+= Ispanağı taze soğanla öldür, iyice süz, beyaz peynir, iki yumurta ve dereotuyla karıştır. Tepsiye yağlanmış yufka ser, harcı koy ve yine yufkayla kapat. 180 derecede yaklaşık 45 dakika pişir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanakopita
+
+5209 Kuzu pirzolayı nasıl pişiririm?
+~ kuzu pirzola | mangalda pirzola | paidakia
+= Zeytinyağı, limon, kekik, tuz ve karabiberle ov, bir saat beklet. Sonra çok kuvvetli ateşte her yüzünü iki üç dakika pişir. Limon, cacık ve ekmekle servis et.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lammkotelett
+
+5210 Dükkânlar saat kaçta açık?
+~ çalışma saatleri | dükkânlar kaçta kapanıyor | bugün dükkânlar açık mı | süpermarket kaça kadar açık
+= Kesin saatleri göremiyorum. Dükkânı harita uygulamasında ara, şu an açık olup olmadığı orada yazar. Bayramlarda çoğu yer kapalıdır, benzinlikler, havalimanları ve nöbetçi eczaneler açıktır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Einzelhandel
+
+5211 Nasıl forma girerim?
+~ forma girmek | fit olmak | kondisyonumu artırmak
+= Küçük başla: haftada üç kez 30 dakika tempolu yürüyüş, bisiklet ya da yüzme, iki kez de çömelme gibi kısa kuvvet egzersizi. Her hafta biraz artır. Yaklaşık altı haftada farkı hissedersin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fitness
+
+5212 Nasıl daha çok su içerim?
+~ daha çok su içmek | az su içiyorum | su içmeyi unutuyorum
+= Sabah dolu bir şişeyi önüne koy ve her öğünde bir bardak iç. Limon, nane ya da salatalık tat verir. Ben de hatırlatabilirim: “Her gün saat 11'de su içmeyi hatırlat” de.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinken
+
+5213 Fırında çabucak ne yapabilirim?
+~ çabuk kek | kolay kek | bugün ne pişirsem kek
+= Yoğurtlu kek: bir kâse yoğurt, bir kâse şeker, üç kâse un, yarım kâse yağ, üç yumurta ve bir paket kabartma tozu. Karıştır, 180 derecede yaklaşık 40 dakika pişir. Ölçü, küçük yoğurt kâsesidir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rührteig
+
+5214 Günümü nasıl planlarım?
+~ gün planlama | günlük plan | günümü düzenlemek
+= Akşam yarının en önemli üç işini yaz ve önce en zorunu yap. Zamanının yalnızca yarısını doldur, çünkü hep araya bir şey girer. Saatli randevuları senin için ben not edebilirim.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tagesablauf
+
+5215 İngilizcemi nasıl geliştiririm?
+~ ingilizce geliştirme | ingilizce öğrenmek | daha iyi ingilizce konuşmak
+= İngilizce filmleri İngilizce altyazıyla izle, her gün bir sayfa oku ve yüksek sesle tekrar et. Tek tek kelime yerine cümle öğren. En hızlısı biriyle konuşmaktır, internetten de olur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Englische_Sprache
+
+5216 WhatsApp grubu nasıl kurulur?
+~ whatsapp grubu kurmak | whatsapp grubu oluşturma | yeni whatsapp grubu
+= WhatsApp'ta artıya ya da üç noktaya dokun ve “Yeni grup”u seç. Kişileri işaretle, gruba ad ver ve onayla. Sonradan grup bilgisinden başkalarını da eklersin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gruppenchat
+
+5217 Akşam için sağlıklı atıştırmalık nedir?
+~ sağlıklı atıştırmalık | akşam atıştırmalığı | sağlıklı abur cubur
+= Humuslu sebze çubukları, bir avuç kuruyemiş, meyveli yoğurt, bir elma ya da şekersiz patlamış mısır. Paketten yemek yerine küçük bir kâseye koy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zwischenmahlzeit
+
+5218 Uygulama nasıl indirilir?
+~ uygulama indirmek | uygulama yüklemek | uygulamaları nerede bulurum
+= iPhone'da App Store'u, Android'de Play Store'u aç. Adını ara ve “Al” ya da “Yükle”ye dokun. Taklide düşmemek için önce geliştiriciye ve yorumlara bak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mobile_App
+
+5219 Bütün gün nasıl güzel kokarım?
+~ güzel kokmak | ter kokusu | vücut kokusu | ter kokuyorum
+= Her gün duş al, iyice kurulan ve deodorantı temiz cilde sür. Her gün temiz, mümkünse pamuklu giysi giy. Parfüm nemli ciltte daha uzun kalır, boyna ve bileğe iki fıs yeter.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Körpergeruch
+
+5220 Mutfak tuhaf kokuyorsa ne yapmalıyım?
+~ mutfak kokuyor | mutfakta kötü koku | ev kötü kokuyor
+= Çöpe, gidere, buzdolabına, bulaşık makinesi filtresine ve eski sebzelere bak. Boşalt, sıcak suyla sil ve havalandır. Gaz kokuyorsa: düğmelere dokunma, pencereleri aç, dışarı çık ve dışarıdan 112'yi ara.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geruch
+
+5221 Paramı nasıl değerlendiririm?
+~ para yatırmak | yatırım yapmak | birikimimi nereye koyayım | neye yatırım yapayım
+= Önce pahalı borçları kapat ve üç aylık giderini tasarruf hesabında tut. On yıl ve üzeri için birçok kişi geniş dağılımlı fonları seçer, ama değeri düşebilir. Kişisel danışmanlığın yerini tutmam.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geldanlage
+
+5222 Mantı nasıl yapılır?
+~ mantı | mantı tarifi | kayseri mantısı | ev mantısı
+= 400 gr un, bir yumurta, su ve tuzla hamur yoğur, ince aç ve küçük kareler kes. Soğanlı kıyma koy, köşelerini kapat ve tuzlu suda yaklaşık on dakika haşla. Sarımsaklı yoğurt ve pul biberli tereyağıyla servis et.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Manti
+
+5223 Kamp ateşi nasıl yakılır?
+~ kamp ateşi | kamp ateşi yakmak | açık havada ateş yakmak
+= Yalnızca izin verilen yerde, ormanda ya da kuraklıkta asla. Taşlardan halka yap, ortasına çıra, üstüne çadır gibi ince dallar, sonra kalın odun koy. Yanında su bulundur ve sonunda hepsini suyla söndür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lagerfeuer
+
+5224 Harita nasıl okunur?
+~ harita okumak | yürüyüş haritası | harita ölçeği
+= Kuzey neredeyse her zaman yukarıdadır. Haritayı araziye uyacak şekilde çevir. 1:50.000 ölçek, 1 cm'nin 500 m olduğu demektir. Sık eş yükselti eğrileri dik yer demektir. İşaretleri lejant açıklar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karte_(Kartografie)
+
+5225 Squat nasıl doğru yapılır?
+~ çömelme hareketi | squat yapmak | doğru squat
+= Ayaklar omuz genişliğinde, parmaklar hafif dışa dönük. Oturur gibi kalçanı geriye it, sırt düz, dizler parmaklar yönünde, topuklar yerde. Sonra yukarı kalk. Üç kez on tekrarla başla.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kniebeuge
+
+5226 Cildime nasıl bakarım?
+~ cilt bakımı | yüz bakımı | cilt bakım rutini
+= Sabah akşam ılık suyla nazikçe temizle, sonra cilt tipine uygun krem sür. Gündüz güneş kremi kullan, kırışıklığa karşı en çok o yardım eder. Akşam makyajını mutlaka çıkar ve az ürün kullan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hautpflege
+
+5227 Soğuk algınlığı nasıl çabuk geçer?
+~ soğuk algınlığına ne iyi gelir | nezle nasıl geçer | nezleyim | üşüttüm
+= Kısaltmak pek mümkün değil ama hafifler: çok uyu, sıcak iç, burun spreyini en fazla bir hafta kullan, tuzlu suyla gargara yap. Nefes darlığı ya da üç günü aşan yüksek ateşte doktora git.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erkältung
+
+5228 Köpek nasıl yıkanır?
+~ köpeği yıkamak | köpek banyosu | köpek şampuanı
+= Önce tüylerini tara, kaymaz bir paspas koy, ılık su ve köpek şampuanı kullan, insan şampuanı değil. Göz ve kulaklara dikkat et, iyice durula ve kurula. Sonra bir ödül ver.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fellpflege

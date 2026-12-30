@@ -1097,7 +1097,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/B%C3%B6rsengehandelter_Fonds
 
 1487 Quelle est la différence entre brut et net ?
-~ brut et net | salaire brut | salaire net
+~ brut et net | salaire brut
 = Le brut est le montant complet, le net ce qui vous reste. Sur le salaire, on retire les cotisations sociales et l’impôt.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Nettoentgelt
@@ -11008,3 +11008,357 @@
 = Je ne vois pas où vous êtes. Ouvrez l'application de cartes de votre téléphone et tapez ce que vous cherchez, par exemple « pharmacie » ou « restaurant ». Elle montre le chemin, les horaires et les avis.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Navigationssystem
+
+727 Tous les combien peut-on donner son sang ?
+~ don du sang | donner son sang
+= Dans la plupart des pays, les femmes tous les trois à quatre mois, les hommes tous les deux à trois mois. Il faut être adulte, en bonne santé et peser au moins 50 kilos. Mangez et buvez bien avant.
+> -
+# gesund.bund.de | https://gesund.bund.de/blutspende
+
+1013 Que faire si je trouve quelque chose ?
+~ j'ai trouvé un portefeuille | j'ai trouvé un téléphone
+= S'il y a un nom ou un numéro, prévenez le propriétaire. Sinon, remettez l'objet à la police ou aux objets trouvés, et dans un train ou un magasin au personnel. Ne touchez pas à l'argent ni aux cartes.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__965.html
+
+1692 Que sont les directives anticipées ?
+~ directives anticipées | testament de vie
+= Vous y écrivez quels traitements vous voulez si vous ne pouvez plus vous exprimer. Datez, signez, et donnez-en une copie à votre médecin et à un proche. Vous pouvez les changer à tout moment.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__1827.html
+
+586 Que faire contre les taupes au jardin ?
+~ taupes au jardin | faire fuir les taupes | taupinières dans la pelouse
+= Faites-les fuir en douceur, avec du bruit ou des odeurs comme l'ail près des galeries. Dans certains pays elles sont protégées. La terre des taupinières est excellente pour les pots.
+> -
+# Bundesartenschutzverordnung | https://www.gesetze-im-internet.de/bartschv_2005/anlage_1.html
+
+3331 Comment ouvrir un compte bancaire ?
+~ ouvrir un compte | nouveau compte en banque | ouvrir un compte en ligne
+= Avec une pièce d'identité et un justificatif de domicile, en agence ou en ligne. Comparez d'abord les frais. Dans l'UE, tout résident légal a droit à un compte de base.
+> -
+# Zahlungskontengesetz | https://www.gesetze-im-internet.de/zkg/__31.html
+
+3335 C'est quoi un IBAN ?
+~ iban | où trouver mon iban | combien de chiffres dans un iban
+= Le numéro international de votre compte. En France, il commence par FR et compte 27 caractères. Il figure sur votre RIB et dans votre banque en ligne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Internationale_Bankkontonummer
+
+3334 Combien de temps prend un virement ?
+~ délai d'un virement | quand arrive l'argent | durée virement bancaire
+= En Europe et en euros, un jour ouvrable au plus. Un virement instantané arrive en quelques secondes, même le week-end. Vers d'autres pays, comptez souvent deux à cinq jours.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__675s.html
+
+3337 Comment obtenir un crédit ?
+~ demander un crédit | faire un prêt | prêt personnel
+= Calculez ce qui vous reste sûrement chaque mois et comparez le TAEG de plusieurs banques. Il faut des justificatifs de revenus. Dans l'UE, vous avez 14 jours pour vous rétracter. Ne payez jamais d'avance.
+> -
+# Bürgerliches Gesetzbuch | https://www.gesetze-im-internet.de/bgb/__355.html
+
+4136 Vaut-il mieux louer ou acheter un logement ?
+~ louer ou acheter | faut-il acheter un appartement
+= Acheter convient si vous restez longtemps, avez un revenu stable et pouvez apporter environ 20 pour cent plus les frais. Louer laisse plus de liberté, et le propriétaire paie les grosses réparations.
+> -
+# Tipp
+
+4181 Combien de temps dure un accouchement ?
+~ durée d'un accouchement | premier accouchement combien d'heures
+= En général environ 4 à 18 heures. Pour le premier enfant, c'est le plus souvent plus long que pour les suivants.
+> -
+# gesund.bund.de | https://gesund.bund.de/geburt
+
+4182 En combien de temps le corps élimine-t-il l'alcool ?
+~ combien de temps l'alcool reste dans le sang | quand suis-je de nouveau sobre | conduire le lendemain d'une soirée
+= Environ 0,1 à 0,2 gramme par litre de sang et par heure. Ni café, ni repas, ni sommeil n'accélèrent. Le matin, il peut en rester beaucoup : laissez la voiture.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Blutalkoholkonzentration
+
+4183 Combien de sucre par jour est acceptable ?
+~ sucre par jour | quantité de sucre par jour | limite de sucre
+= Au maximum environ 50 grammes de sucre ajouté par jour, soit à peu près 16 petits morceaux. Le miel, le sirop et les jus de fruits comptent aussi.
+> -
+# DGE | https://www.dge.de/presse/pm/empfehlung-zur-maximalen-zuckerzufuhr-in-deutschland/
+
+4200 Quand peut-on manger après le dentiste ?
+~ manger après le dentiste | manger après un plombage
+= Seulement quand l'anesthésie a complètement disparu, ce qui peut prendre quelques heures. Sinon, on se mord vite la lèvre ou on se brûle.
+> -
+# proDente | https://www.prodente.de/zaehne/behandlung/betaeuben.html
+
+4141 Comment voir que mon enfant est malade ?
+~ mon enfant est-il malade | signes que mon enfant est malade
+= Il est abattu, mange ou boit peu, ne joue pas ou a de la fièvre. Avant trois mois, consultez dès 38 degrés. Consultez aussi tout de suite s'il respire mal, a une éruption ou réagit à peine.
+> -
+# gesund.bund.de | https://gesund.bund.de/fieber-bei-kindern
+
+4127 Peut-on boire l'eau du robinet ?
+~ eau du robinet | l'eau du robinet est-elle potable | eau du robinet ou en bouteille
+= En France et dans presque toute l'Europe, oui, elle est très contrôlée. Si elle a stagné des heures, laissez-la couler jusqu'à ce qu'elle soit froide. En voyage, demandez sur place.
+> -
+# Umweltbundesamt | https://www.umweltbundesamt.de/themen/wasser/trinkwasser
+
+4128 Légumes frais ou surgelés, qu'est-ce qui est mieux ?
+~ légumes frais ou surgelés | les légumes surgelés sont-ils sains
+= Les deux sont bons. Les surgelés sont congelés juste après la récolte et gardent beaucoup de vitamines. Les frais sont meilleurs si vous les mangez vite.
+> -
+# Tipp
+
+4195 Quelle est la différence entre levure chimique et bicarbonate ?
+~ levure chimique ou bicarbonate
+= La levure chimique est du bicarbonate auquel on a déjà ajouté un acide. Le bicarbonate seul a besoin d'un ingrédient acide dans la pâte, comme du yaourt ou du citron.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backpulver
+
+4197 Combien de calories dans un œuf ?
+~ calories œuf | protéines dans un œuf
+= Un œuf moyen contient environ 80 kilocalories et un peu plus de 6 grammes de protéines.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/H%C3%BChnerei
+
+635 Comment me protéger du vol en vacances ?
+~ vol en vacances | pickpockets | protéger son argent en voyage
+= Portez les objets de valeur près du corps et répartissez argent et cartes. Laissez passeport et bijoux au coffre et photographiez vos papiers. Si une carte disparaît, faites-la bloquer aussitôt.
+> -
+# Sperr-Notruf | https://www.sperr-notruf.de/
+
+617 Que faire si j'ai cliqué sur un lien frauduleux ?
+~ cliqué sur un lien frauduleux | cliqué sur du phishing | ouvert un lien suspect
+= N'entrez plus rien et changez tout de suite le mot de passe concerné. Si vous avez donné des données bancaires, appelez votre banque et bloquez la carte. Puis mettez l'appareil à jour.
+> -
+# Sperr-Notruf | https://www.sperr-notruf.de/
+
+5190 Pourquoi suis-je toujours fatigué ?
+~ toujours fatigué | toujours fatiguée | fatigue permanente | épuisé toute la journée | avoir plus d'énergie
+= C'est souvent un sommeil trop court ou mauvais, peu de mouvement, le stress ou pas assez d'eau. Sortez chaque jour à la lumière et couchez-vous à heure fixe. Au-delà de quatre semaines, faites une prise de sang.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Müdigkeit
+
+5191 Comment enlever l'eau de mon oreille ?
+~ eau dans l'oreille | oreille bouchée | oreille bouchée après la piscine | pression dans l'oreille
+= Penchez la tête sur le côté, tirez doucement le lobe et sautillez un peu. Mâcher un chewing-gum ou bâiller aide aussi. Jamais de coton-tige. Si elle reste bouchée plus de deux jours ou fait mal, consultez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ohr
+
+5192 Que faire si mon lit grince ?
+~ mon lit grince | lit qui craque | le lit fait du bruit
+= Enlevez le matelas et bougez le cadre pour trouver l'endroit. Resserrez toutes les vis. Là où le bois frotte, mettez de la cire de bougie ou du feutre, et sur le métal un peu de spray silicone.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bettgestell
+
+5193 Que faire si le plancher grince ?
+~ le plancher grince | parquet qui grince | stratifié qui craque | escalier qui grince
+= Saupoudrez du talc dans les joints et faites-le entrer en marchant, cela réduit le frottement. Vissez les lames qui bougent. Un stratifié qui craque touche souvent le mur. En location, prévenez le propriétaire.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Diele
+
+5194 Que faire si une prise ne marche pas ?
+~ prise ne fonctionne pas | plus de courant dans la prise | prise morte
+= Essayez un autre appareil et regardez au tableau si un disjoncteur a sauté. Remontez-le une fois. S'il saute encore, ou si la prise chauffe, brunit ou sent, appelez un électricien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steckdose
+
+5195 Pourquoi la lumière clignote-t-elle ?
+~ lumière qui clignote | ampoule qui clignote | led qui clignote | la lumière vacille
+= Souvent l'ampoule est mal vissée ou en fin de vie : éteignez, laissez refroidir, revissez ou changez-la. Les LED clignotent si le variateur ne convient pas. Dans plusieurs pièces, appelez un électricien.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Leuchtmittel
+
+5196 Comment mettre des chaînes à neige ?
+~ chaînes à neige | monter des chaînes | chaînes neige voiture
+= Arrêtez-vous sur un endroit plat et sûr, mettez gants et gilet. Posez la chaîne sur la roue motrice, fermez à l'intérieur et à l'extérieur, puis retendez après 50 mètres. 50 km/h au plus. Essayez une fois chez vous.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schneekette
+
+5197 L'écran de mon téléphone est cassé, que faire ?
+~ écran cassé | écran fissuré | j'ai fait tomber mon téléphone
+= Collez du ruban adhésif transparent pour ne pas vous couper et sauvegardez vite vos données. Voyez ensuite la garantie ou l'assurance et comparez fabricant et réparateurs. Pour un vieux téléphone, cela vaut rarement le coup.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Touchscreen
+
+5198 Comment désactiver la correction automatique ?
+~ correction automatique | enlever le correcteur | mon téléphone change mes mots
+= iPhone : Réglages, « Général », « Clavier », puis désactivez la « Correction auto ». Android : Paramètres, « Système » ou « Gestion globale », ouvrez le clavier et désactivez-la dans la correction du texte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Autokorrektur
+
+5199 À quoi jouer avec un petit enfant ?
+~ jeux pour petits enfants | jouer avec un enfant de 3 ans | jouer avec un enfant de 2 ans | occuper un petit
+= Cache-cache, tours en cubes, pâte à modeler, peinture au doigt, cabane en couvertures, imiter les animaux ou transvaser de l'eau. Les petits aiment aussi aider en cuisine. Changez après 15 minutes environ.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kleinkind
+
+5200 Comment devenir plus ponctuel ?
+~ être à l'heure | je suis toujours en retard | jamais à l'heure
+= Comptez à rebours depuis le rendez-vous et ajoutez 15 minutes. Préparez clés, sac et vêtements la veille. Mettez deux rappels : un pour vous préparer et un pour partir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pünktlichkeit
+
+5201 Comment faire une soupe de légumes ?
+~ soupe de légumes | soupe de légumes facile | soupe avec des restes de légumes
+= Faites revenir un oignon dans l'huile. Ajoutez pommes de terre, carottes, poireau et autres légumes en dés, puis un litre de bouillon. Laissez mijoter 20 minutes, salez, poivrez, ajoutez du persil. Mixez si vous voulez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gemüsesuppe
+
+5202 Que cuisiner avec des restes ?
+~ restes de repas | utiliser les restes | cuisiner les restes
+= Tout à la poêle : faites sauter pommes de terre, pâtes ou riz cuits avec des légumes et ajoutez un œuf. Les légumes font une soupe, le pain un gratin ou des croûtons. Ne réchauffez qu'une fois, bien chaud.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Speiserest
+
+5203 Peut-on manger des œufs crus ?
+~ manger un œuf cru | œuf cru dangereux | œufs crus
+= Les adultes en bonne santé tolèrent en général des œufs très frais, mais un risque de salmonelle demeure. Enfants, femmes enceintes, personnes âgées ou malades les mangent bien cuits. Gardez au froid et mangez le jour même.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hühnerei
+
+5204 Comment allumer un barbecue à charbon ?
+~ allumer le barbecue | allumer le charbon | le charbon ne prend pas
+= Formez un cône de charbon, glissez-y des allume-feux et allumez. Une cheminée d'allumage va plus vite. Après 20 à 30 minutes, les braises sont blanches : étalez-les. Jamais d'alcool ni d'essence.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Grillen
+
+5205 Comment appliquer du mascara ?
+~ mettre du mascara | mascara | le mascara fait des paquets
+= Essuyez la brosse sur le bord, partez de la racine des cils et remontez en zigzag. Laissez sécher un peu la première couche. Peignez les paquets. Jetez-le après environ six mois.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wimperntusche
+
+5206 Comment mieux dormir quand il fait chaud ?
+~ dormir par forte chaleur | trop chaud pour dormir | nuit chaude
+= Fermez volets et fenêtres le jour et n'aérez que la nuit. Douche tiède plutôt que froide, un simple drap et un linge humide sur le front. Mangez léger le soir et buvez assez dans la journée.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hitze
+
+5207 Combien me reste-t-il en net sur mon salaire ?
+~ salaire net | brut en net | calculer son salaire net
+= Cela dépend du pays, des impôts et des cotisations. En France, un salarié du privé garde environ 78 pour cent du brut avant impôt. Un simulateur en ligne ou votre fiche de paie donne le montant exact.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nettolohn
+
+5208 Comment faire une spanakopita ?
+~ spanakopita | tourte grecque aux épinards | feuilleté épinards feta
+= Faites fondre des épinards avec des oignons nouveaux, égouttez bien et mélangez feta, deux œufs et aneth. Alternez feuilles de filo huilées, farce et filo. Cuisez à 180 degrés environ 45 minutes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Spanakopita
+
+5209 Comment griller des côtelettes d'agneau ?
+~ côtelettes d'agneau | côtes d'agneau grillées | paidakia
+= Frottez-les d'huile d'olive, citron, origan, sel et poivre et laissez reposer une heure. Grillez à feu très vif, deux à trois minutes par côté. Servez avec du citron, du tzatziki et du pain.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lammkotelett
+
+5210 À quelle heure ouvrent les magasins ?
+~ horaires des magasins | à quelle heure ferment les magasins | les magasins sont-ils ouverts aujourd'hui | horaires du supermarché
+= Je ne vois pas les horaires exacts. Cherchez le magasin dans l'application de cartes, elle indique s'il est ouvert. Le dimanche et les jours fériés, beaucoup ferment, mais gares, aéroports et stations-service restent ouverts.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Einzelhandel
+
+5211 Comment retrouver la forme ?
+~ être en forme | se remettre en forme | améliorer mon endurance
+= Commencez doucement : trois fois par semaine 30 minutes de marche rapide, vélo ou natation, plus deux courtes séances de force comme des squats. Augmentez un peu chaque semaine. L'effet se sent après six semaines environ.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fitness
+
+5212 Comment boire plus d'eau ?
+~ boire plus d'eau | je ne bois pas assez | j'oublie de boire
+= Posez le matin une bouteille pleine devant vous et buvez un verre à chaque repas. Citron, menthe ou concombre donnent du goût. Je peux aussi vous le rappeler : dites « Rappelle-moi chaque jour à 11 h de boire ».
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinken
+
+5213 Que puis-je faire vite comme gâteau ?
+~ gâteau rapide | gâteau facile | gâteau au yaourt
+= Le gâteau au yaourt : un pot de yaourt, un pot de sucre, trois pots de farine, un demi-pot d'huile, trois œufs et un sachet de levure. Mélangez et cuisez à 180 degrés environ 40 minutes. Le pot sert de mesure.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Rührteig
+
+5214 Comment planifier ma journée ?
+~ planifier sa journée | organiser ma journée | planning du jour
+= Notez le soir les trois choses les plus importantes du lendemain et commencez par la plus dure. Ne remplissez que la moitié du temps, il y a toujours un imprévu. Je peux noter vos rendez-vous avec l'heure.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tagesablauf
+
+5215 Comment améliorer mon anglais ?
+~ améliorer son anglais | apprendre l'anglais | mieux parler anglais
+= Regardez des films en anglais avec sous-titres anglais, lisez une page par jour et répétez à voix haute. Apprenez des phrases entières. Le plus rapide est de parler avec quelqu'un, même en ligne.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Englische_Sprache
+
+5216 Comment créer un groupe WhatsApp ?
+~ créer un groupe whatsapp | faire un groupe whatsapp | nouveau groupe whatsapp
+= Dans WhatsApp, touchez le plus ou les trois points et choisissez « Nouveau groupe ». Sélectionnez les personnes, donnez un nom et validez. Vous pourrez en ajouter d'autres dans les infos du groupe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gruppenchat
+
+5217 Quel en-cas sain pour le soir ?
+~ en-cas sain | grignotage sain | snack sain le soir
+= Bâtonnets de légumes et houmous, une poignée de noix, yaourt aux fruits rouges, une pomme ou du pop-corn sans sucre. Servez-le dans un petit bol plutôt que de manger dans le sachet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zwischenmahlzeit
+
+5218 Comment télécharger une application ?
+~ télécharger une appli | installer une application | où trouver des applis
+= Sur iPhone, ouvrez l'App Store, sur Android le Play Store. Cherchez le nom et touchez « Obtenir » ou « Installer ». Vérifiez d'abord l'éditeur et les avis pour éviter une copie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mobile_App
+
+5219 Comment sentir bon toute la journée ?
+~ sentir bon | odeur corporelle | je sens la transpiration | odeur de transpiration
+= Douchez-vous chaque jour, séchez-vous bien et mettez du déodorant sur peau propre. Vêtements propres chaque jour, plutôt en coton. Le parfum tient mieux sur peau hydratée, deux touches au cou et au poignet suffisent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Körpergeruch
+
+5220 Que faire si la cuisine sent bizarre ?
+~ ma cuisine sent mauvais | mauvaise odeur dans la cuisine | ça sent mauvais chez moi
+= Vérifiez poubelle, évier, frigo, filtre du lave-vaisselle et vieux légumes. Videz, essuyez à l'eau chaude et aérez. Si ça sent le gaz : ne touchez aucun interrupteur, ouvrez les fenêtres, sortez et appelez le 112.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geruch
+
+5221 Comment placer mon argent ?
+~ placer son argent | investir mon argent | où mettre mes économies
+= Remboursez d'abord les dettes chères et gardez trois mois de dépenses sur un livret. Sur dix ans ou plus, beaucoup prennent des fonds bien diversifiés, mais leur valeur peut baisser. Je ne remplace pas un conseiller.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geldanlage
+
+5222 Comment faire des manti ?
+~ manti | recette manti | raviolis turcs
+= Étalez une pâte de 400 g de farine, un œuf, eau et sel et coupez de petits carrés. Posez un peu de viande hachée à l'oignon, pincez les coins et cuisez dix minutes. Servez avec yaourt à l'ail et beurre au paprika.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Manti
+
+5223 Comment faire un feu de camp ?
+~ feu de camp | allumer un feu de camp | faire un feu dehors
+= Seulement là où c'est permis, jamais en forêt ni par temps sec. Faites un cercle de pierres, de l'amadou au centre, des brindilles en tente, puis de grosses bûches. Gardez de l'eau et noyez tout à la fin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lagerfeuer
+
+5224 Comment lire une carte ?
+~ lire une carte | carte de randonnée | échelle d'une carte
+= Le nord est presque toujours en haut. Tournez la carte pour qu'elle corresponde au paysage. À l'échelle 1:50 000, 1 cm représente 500 m. Des courbes de niveau serrées indiquent une forte pente.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karte_(Kartografie)
+
+5225 Comment bien faire un squat ?
+~ faire un squat | squats | flexion des jambes
+= Pieds écartés à la largeur des épaules, pointes un peu vers l'extérieur. Poussez les hanches en arrière comme pour vous asseoir, dos droit, talons au sol, puis remontez. Commencez par trois séries de dix.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kniebeuge
+
+5226 Comment prendre soin de ma peau ?
+~ soin de la peau | prendre soin de sa peau | routine visage | soin du visage
+= Nettoyez en douceur matin et soir à l'eau tiède, puis mettez une crème adaptée à votre peau. Le jour, une protection solaire, la meilleure aide contre les rides. Démaquillez-vous toujours et limitez les produits.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hautpflege
+
+5227 Comment se débarrasser vite d'un rhume ?
+~ soigner un rhume | que faire contre le rhume | remède contre le rhume | je suis enrhumé
+= On ne peut guère l'écourter, mais le soulager : dormez beaucoup, buvez chaud, spray nasal une semaine au plus, gargarismes à l'eau salée. Gêne à respirer ou forte fièvre plus de trois jours : consultez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erkältung
+
+5228 Comment laver un chien ?
+~ donner un bain au chien | laver mon chien | shampoing pour chien
+= Brossez-le d'abord, mettez un tapis antidérapant et prenez de l'eau tiède et un shampoing pour chien, pas le vôtre. Évitez yeux et oreilles, rincez bien et séchez-le. Puis une friandise.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fellpflege

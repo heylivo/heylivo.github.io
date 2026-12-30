@@ -1175,7 +1175,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/j/joghurt-quark-und-sahne
 
 826 Woran erkenne ich, ob Joghurt noch gut ist?
-~ wann ist joghurt schlecht | wann ist quark schlecht | kann ich joghurt noch essen | kann ich quark noch essen | ist joghurt noch gut | ist quark noch gut | wann ist joghurt verdorben | wann ist quark verdorben | joghurt schimmelt was tun | muss ich joghurt wegwerfen | wie merke ich dass joghurt schlecht ist | joghurt verdorben erkennen | joghurt mit schimmel essen | ist joghurt noch essbar
+~ wann ist joghurt schlecht | wann ist quark schlecht | kann ich joghurt noch essen | kann ich quark noch essen | ist joghurt noch gut | ist quark noch gut | wann ist joghurt verdorben | wann ist quark verdorben | joghurt schimmelt was tun | muss ich joghurt wegwerfen | wie merke ich dass joghurt schlecht ist | joghurt verdorben erkennen | joghurt mit schimmel essen | ist joghurt noch essbar | joghurt nach ablauf essen | abgelaufener joghurt | joghurt abgelaufen
 = Schau, riech und probiere ein wenig: Ist alles wie immer, ist er noch gut. Bei Schimmel gehört der ganze Becher weg.
 > Vorräte prüfen | d30
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/j/joghurt-quark-und-sahne
@@ -2237,7 +2237,7 @@
 # Tipp
 
 1177 Wie backe ich einen einfachen Kuchen?
-~ einfacher kuchen | rührkuchen rezept | schneller kuchen | kuchen backen einfach | kuchen für anfänger | kuchen mit wenig zutaten | marmorkuchen | kastenkuchen rezept | rezept für einen schnellen kuchen | kuchenrezept | welchen kuchen kann ich backen | was brauche ich für einen kuchen | zutaten für einen kuchen | rührkuchen grundrezept
+~ rührkuchen rezept | kuchen backen einfach | kuchen für anfänger | kuchen mit wenig zutaten | marmorkuchen | kastenkuchen rezept | rezept für einen schnellen kuchen | kuchenrezept | welchen kuchen kann ich backen | was brauche ich für einen kuchen | zutaten für einen kuchen | rührkuchen grundrezept
 = Rühr 250 Gramm weiche Butter mit 200 Gramm Zucker und vier Eiern schaumig. Dann 300 Gramm Mehl, ein Päckchen Backpulver und etwas Milch dazu. Bei 175 Grad etwa 50 Minuten backen.
 > Zutaten für Kuchen einkaufen | i1
 # Tipp
@@ -2669,7 +2669,7 @@
 # Tipp
 
 1788 Wie grille ich richtig?
-~ grillen tipps | holzkohle anzünden | grill anzünden | wann ist die kohle fertig | würstchen grillen | grillen anfänger
+~ grillen tipps | wann ist die kohle fertig | würstchen grillen | grillen anfänger
 = Kohle anzünden und warten, bis sie weiß-grau ist, etwa 30 Minuten. Erst dann auflegen. Gemüse und Geflügel an den Rand, nie Spiritus nachgießen. Geflügel und Hack immer ganz durchgaren.
 > -
 # Tipp
@@ -2711,7 +2711,7 @@
 # Tipp
 
 1795 Wie esse ich gesund?
-~ gesund ernähren | was ist gesund | gesunde snacks | wie ernähre ich mich gesund
+~ gesund ernähren | was ist gesund | wie ernähre ich mich gesund
 = Viel Gemüse, Obst, Vollkorn und Hülsenfrüchte, dazu Nüsse und gutes Öl. Wenig Zucker, Salz, Wurst und Fertiges. Trink Wasser und nimm dir Zeit beim Essen. Es muss nicht jeden Tag perfekt sein.
 > Obst und Gemüse einkaufen | d7
 # Tipp
@@ -2807,7 +2807,7 @@
 # Tipp
 
 2193 Wie mache ich Minestrone?
-~ italienische gemüsesuppe | gemüsesuppe mit nudeln | suppe gemüse reste | gemüsesuppe rezept | suppe mit bohnen und nudeln
+~ italienische gemüsesuppe | gemüsesuppe mit nudeln | suppe gemüse reste | suppe mit bohnen und nudeln
 = Zwiebel, Möhre, Sellerie anbraten, dann Zucchini, Bohnen, Tomaten und Brühe dazu. Nach 20 Minuten kleine Nudeln hinein. Mit Parmesan servieren.
 > -
 # Tipp
