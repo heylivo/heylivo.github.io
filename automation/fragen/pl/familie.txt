@@ -23,7 +23,7 @@
 # Tipp
 
 122 Ile snu potrzebuje dziecko w wieku szkolnym?
-~ sen ucznia | ile godzin śpi dziecko w szkole | o której ma spać uczeń
+~ sen ucznia | ile godzin śpi dziecko w szkole | o której ma spać uczeń | ile snu potrzebuje sześciolatek | ile powinno spać dziecko 6 lat
 = Zwykle 9 do 11 godzin. Pomagają stałe pory wieczorem.
 > Przestawić porę snu | l7
 # DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
@@ -41,7 +41,7 @@
 # DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
 
 254 Ile kieszonkowego dać dziecku?
-~ kieszonkowe | kieszonkowe od jakiego wieku | tygodniówka dla dziecka
+~ kieszonkowe | kieszonkowe od jakiego wieku | tygodniówka dla dziecka | ile kieszonkowego dla dziesięciolatka | kieszonkowe dla 10 latka
 = Małe kwoty od około sześciu lat co tydzień, od około dziesięciu lat co miesiąc. Najlepiej stała kwota, zawsze tego samego dnia.
 > Wypłacić kieszonkowe | d7
 # DKB, nach Deutschem Jugendinstitut | https://www.dkb.de/finanzwissen/taschengeld
@@ -125,7 +125,7 @@
 # Tipp
 
 665 Ile pieniędzy dać na ślub?
-~ koperta na wesele | ile do koperty | prezent ślubny ile pieniędzy
+~ koperta na wesele | ile do koperty | prezent ślubny ile pieniędzy | ile dać na wesele | ile się daje na wesele
 = W Polsce goście dają często około 300 do 500 złotych od osoby, bliska rodzina i chrzestni więcej. Liczy się to, na co cię stać.
 > Przygotować prezent ślubny | l10
 # Tipp

@@ -65,7 +65,7 @@
 # ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/bewegung-7000-schritte/
 
 209 Quanto desporto se faz por semana?
-~ minutos de exercício por semana | fazer exercício quanto | quantas vezes vou ao ginásio
+~ minutos de exercício por semana | fazer exercício quanto | quantas vezes vou ao ginásio | quantas vezes devo treinar por semana
 = Os adultos deviam mexer-se pelo menos 150 minutos por semana, por exemplo a andar depressa.
 > Fazer desporto | d7
 # Weltgesundheitsorganisation | https://www.who.int/news-room/fact-sheets/detail/physical-activity
@@ -365,7 +365,7 @@
 # ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/puls-normal/
 
 1271 Quanto tempo se pega a gripe?
-~ contágio da gripe | gripe dias contagiosa
+~ contágio da gripe | gripe dias contagiosa | durante quanto tempo a gripe é contagiosa
 = Do dia antes das primeiras queixas até mais ou menos uma semana depois.
 > Voltar a ver gente | i7
 # infektionsschutz.de | https://www.infektionsschutz.de/erregersteckbriefe/grippe-influenza/
@@ -677,7 +677,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Body-Mass-Index
 
 1659 O que ajuda contra a tensão alta?
-~ hipertensão | baixar a tensão | tenho a tensão alta
+~ hipertensão | baixar a tensão | tenho a tensão alta | como baixo a tensão
 = Menos sal e álcool, mais movimento, não fumar e emagrecer se tiver peso a mais. Está alta demais a partir de 140 por 90. Meça-a várias vezes em repouso e fale com o médico.
 > Medir a tensão | d1
 # gesund.bund.de | https://gesund.bund.de/bluthochdruck

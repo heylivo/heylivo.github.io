@@ -89,7 +89,7 @@
 # Gartenjournal | https://www.gartenjournal.net/tomaten-giessen
 
 273 Ogni quanto si annaffiano le orchidee?
-~ dare acqua all’orchidea | bagnare le orchidee | immergere l’orchidea
+~ dare acqua all’orchidea | bagnare le orchidee | immergere l’orchidea | come innaffio le orchidee | innaffiare le orchidee
 = Immergile circa una volta a settimana e lasciale sgocciolare bene. Nel vaso non deve restare acqua.
 > Immergere le orchidee | d7
 # Utopia | https://utopia.de/ratgeber/orchideen-nicht-zu-oft-giessen-diese-haeufigkeit-ist-ideal_558766/
@@ -221,7 +221,7 @@
 # Tipp
 
 432 Perché la mia pianta ha le foglie gialle?
-~ foglie che ingialliscono | pianta malata foglie gialle | foglie gialle sul ficus
+~ foglie che ingialliscono | pianta malata foglie gialle | foglie gialle sul ficus | perché le foglie diventano gialle
 = Di solito riceve troppa acqua. Lascia asciugare la terra, svuota il sottovaso e mettila in un posto più luminoso.
 > Controllare le piante | d7
 # Tipp

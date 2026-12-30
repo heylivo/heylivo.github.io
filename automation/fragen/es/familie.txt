@@ -23,7 +23,7 @@
 # Tipp
 
 122 ¿Cuántas horas duerme un niño en edad escolar?
-~ sueño de los niños | a qué hora se acuesta un niño | mi hijo duerme poco
+~ sueño de los niños | a qué hora se acuesta un niño | mi hijo duerme poco | cuánto debe dormir un niño de 6 años | cuántas horas duerme un niño de 6 años
 = Casi siempre entre 9 y 11 horas. Ayudan los horarios fijos por la noche.
 > Cambiar la hora de dormir | l7
 # DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
@@ -41,7 +41,7 @@
 # DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
 
 254 ¿Cuánta paga le doy a mi hijo?
-~ paga semanal | dinero de bolsillo | cuánto dinero se da a un niño
+~ paga semanal | dinero de bolsillo | cuánto dinero se da a un niño | cuánta paga a los 10 años | paga para un niño de 10 años
 = Pequeñas cantidades desde los seis años por semana, desde los diez por mes. Mejor una cantidad fija y siempre el mismo día.
 > Dar la paga | d7
 # DKB, nach Deutschem Jugendinstitut | https://www.dkb.de/finanzwissen/taschengeld
@@ -125,7 +125,7 @@
 # Tipp
 
 665 ¿Cuánto dinero se regala en una boda?
-~ regalo de boda dinero | sobre para los novios | cuánto doy en una boda
+~ regalo de boda dinero | sobre para los novios | cuánto doy en una boda | cuánto dinero se da en una boda
 = En España a menudo de 100 a 200 euros por persona, más si es familia cercana. Mucha gente calcula al menos lo que cuesta el cubierto. Cuenta lo que tú puedas.
 > Preparar el regalo de boda | l10
 # Tipp

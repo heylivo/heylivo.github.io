@@ -23,7 +23,7 @@
 # Tipp
 
 122 Hoeveel slaap heeft een schoolkind nodig?
-~ hoe laat moet mijn kind naar bed | slaap schoolkind | bedtijd kind van acht
+~ hoe laat moet mijn kind naar bed | slaap schoolkind | bedtijd kind van acht | hoeveel slaap heeft een kind van 6 nodig | hoeveel slaapt een kind van 6
 = Meestal 9 tot 11 uur. Vaste tijden in de avond helpen.
 > Bedtijd aanpassen | l7
 # DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
@@ -41,7 +41,7 @@
 # DAK | https://www.dak.de/dak/gesundheit/koerper-seele/schlaf/wie-viel-schlaf-braucht-ein-kind_235864
 
 254 Hoeveel zakgeld is goed?
-~ zakgeld voor mijn kind | zakgeld per week | vanaf welke leeftijd zakgeld
+~ zakgeld voor mijn kind | zakgeld per week | vanaf welke leeftijd zakgeld | hoeveel zakgeld met 10 jaar | zakgeld kind van 10
 = Kleine bedragen vanaf ongeveer zes jaar per week, vanaf ongeveer tien jaar per maand. Duitse jeugddiensten geven er een tabel voor uit.
 > Zakgeld geven | d7
 # DKB, nach Deutschem Jugendinstitut | https://www.dkb.de/finanzwissen/taschengeld

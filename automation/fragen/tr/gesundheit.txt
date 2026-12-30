@@ -119,7 +119,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/spannungskopfschmerzen.html
 
 705 Burnum kanarsa ne yapmalıyım?
-~ burun kanaması | burnum kanıyor | burun kanamasını durdurmak
+~ burun kanaması | burnum kanıyor | burun kanamasını durdurmak | burun kanayınca ne yapılır
 = Dik otur, başını biraz öne eğ ve burun kanatlarını birkaç dakika sıkıca bastır. Kanama 20 dakikadan uzun sürerse doktor gerekir.
 > Doktoru ara | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
@@ -677,7 +677,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Body-Mass-Index
 
 1659 Yüksek tansiyona ne iyi gelir?
-~ tansiyonum yüksek | tansiyonu düşürmek | tansiyonum çıktı
+~ tansiyonum yüksek | tansiyonu düşürmek | tansiyonum çıktı | tansiyon nasıl düşer | tansiyon nasıl düşürülür
 = Daha az tuz ve alkol, daha çok hareket, sigara içmemek ve fazla kilon varsa vermek. 140'a 90'dan itibaren fazla yüksektir. Dinlenirken birkaç kez ölç ve doktorla konuş.
 > Tansiyonu ölç | d1
 # gesund.bund.de | https://gesund.bund.de/bluthochdruck

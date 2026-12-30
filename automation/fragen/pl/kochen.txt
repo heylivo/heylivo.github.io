@@ -143,7 +143,7 @@
 # Öko-Test | https://www.oekotest.de/essen-trinken/nudeln-richtig-lagern-so-vermeiden-sie-keime-und-klumpen_601686_1.html
 
 173 Jak długo ugotowany ryż wytrzyma w lodówce?
-~ ryż z wczoraj | ugotowany ryż | odgrzać ryż | czy mogę zjeść wczorajszy ryż | czy ryż z wczoraj jest dobry | jak długo przechowywać ugotowany ryż
+~ ryż z wczoraj | ugotowany ryż | odgrzać ryż | czy mogę zjeść wczorajszy ryż | czy ryż z wczoraj jest dobry | jak długo przechowywać ugotowany ryż | ile może stać ugotowany ryż
 = Tylko około jednego dnia. Po ugotowaniu szybko go ostudź i przed jedzeniem jeszcze raz dobrze podgrzej.
 > Zużyć ryż | i1
 # inFranken, nach Verbraucherzentrale | https://www.infranken.de/ratgeber/verbraucher/essensreste-sicher-aufwaermen-was-bei-pilzen-reis-und-pizza-gilt-art-6409239
@@ -2267,7 +2267,7 @@
 # Tipp
 
 1182 Co zrobić z przejrzałymi bananami?
-~ brązowe banany | chlebek bananowy | ciasto bananowe
+~ brązowe banany | chlebek bananowy | ciasto bananowe | co zrobić z dojrzałych bananów | co zrobić ze starych bananów
 = Najlepiej chlebek bananowy: rozgnieć trzy banany, wymieszaj z dwoma jajkami, 100 mililitrami oleju, 80 gramami cukru, 250 gramami mąki i torebką proszku do pieczenia. Piecz w 175 stopniach około 50 minut. Albo zamroź je obrane na smoothie.
 > Upiec chlebek bananowy | i1
 # Tipp

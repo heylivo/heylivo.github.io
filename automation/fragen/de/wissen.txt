@@ -9907,7 +9907,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Grand_Slam_(Tennis)
 
 4863 Wie viele Kalorien verbrennt man beim Joggen?
-~ kalorien joggen | kalorienverbrauch joggen
+~ kalorien joggen | kalorienverbrauch joggen | wie viele kalorien verbrenne ich beim laufen
 = Mit 70 Kilo sind es etwa 600 bis 700 Kalorien pro Stunde. Grob gerechnet: dein Gewicht in Kilo mal die Kilometer.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Jogging
@@ -9919,7 +9919,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Spaziergang
 
 4865 Wie bekomme ich einen flachen Bauch?
-~ bauchfett verlieren | wie verliere ich bauchfett
+~ bauchfett verlieren | wie verliere ich bauchfett | wie nehme ich am bauch ab | bauchfett weg
 = Nur am Bauch abnehmen geht nicht. Es helfen etwas weniger Kalorien, viel Gemüse und Eiweiß, wenig Zucker und Alkohol, dazu Krafttraining und guter Schlaf.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Körperfettanteil
@@ -12482,3 +12482,33 @@
 = Du bist nicht schuld, niemand darf dich schlagen. Die Nummer gegen Kummer hört dir zu: 116 111, kostenlos und anonym, montags bis samstags von 14 bis 20 Uhr. Bist du in Gefahr, ruf sofort 110 oder 112.
 > -
 # Nummer gegen Kummer | https://www.nummergegenkummer.de
+
+5419 Welche Farbe passt zu Grün?
+~ was passt zu grün | grün kombinieren | was passt zu einer grünen hose | wandfarbe zu grün
+= Weiß, Beige und Braun passen immer, dazu Holz. Dunkelgrün wirkt edel mit Gold oder Rosa, Olivgrün mit Schwarz oder Rostrot, helles Mintgrün mit Grau.
+> -
+# Tipp
+
+5420 Welche Farbe passt zu Rot?
+~ was passt zu rot | rot kombinieren | was passt zu einer roten hose | was passt zu einem roten kleid
+= Schwarz, Weiß, Grau und Dunkelblau passen immer. Mit Beige wirkt Rot weicher, mit Gold festlich. Nimm nur ein rotes Teil, dann bleibt es ruhig.
+> -
+# Tipp
+
+5421 Wie viele Liegestütze am Tag sind gut?
+~ wie viele liegestütze am tag | wie viele liegestütze sollte man schaffen | jeden tag liegestütze
+= Fang mit so vielen an, wie sauber gehen, und mach drei Runden mit Pause. Drei bis vier Tage pro Woche bringen mehr als jeden Tag, denn die Muskeln wachsen in der Pause.
+> -
+# Tipp
+
+5422 Was tun, wenn ein Erwachsener sich verschluckt und keine Luft bekommt?
+~ was tun wenn sich jemand verschluckt | jemand erstickt was tun | heimlich griff | erwachsener verschluckt sich | was tun wenn jemand keine luft bekommt
+= Kann er husten, lass ihn husten. Sonst 112 rufen, Oberkörper nach vorn beugen und fünfmal kräftig zwischen die Schulterblätter schlagen. Hilft das nicht, fünfmal den Oberbauch ruckartig nach innen oben drücken.
+> -
+# Tipp
+
+5423 Was kostet ein Umzug?
+~ umzug kosten | wie teuer ist ein umzug | umzugsfirma kosten | umzugskosten
+= Mit Freunden und gemietetem Transporter oft 100 bis 300 Euro. Eine Firma nimmt für eine kleine Wohnung in der Stadt schnell 700 bis 1.500 Euro. Hol drei Angebote mit Festpreis ein.
+> -
+# Tipp

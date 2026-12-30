@@ -5,7 +5,7 @@
 # Tipp
 
 124 Quando se podam as roseiras?
-~ podar rosas | cortar a roseira
+~ podar rosas | cortar a roseira | como podo as roseiras
 = Na primavera, quando floresce a forsítia. Corte na diagonal, logo acima de um gomo.
 > Podar as roseiras | y03-20
 # Leinetal24 | https://www.leinetal24.de/leben/wohnen/gehoelze-rueckschnitt-fruehjahr-rosen-lavendel-kraeuter-straeucher-sommerflieder-april-fuenf-zr-92183832.html
@@ -89,7 +89,7 @@
 # Gartenjournal | https://www.gartenjournal.net/tomaten-giessen
 
 273 De quanto em quanto tempo se regam as orquídeas?
-~ regar uma orquídea | água para a orquídea | mergulhar a orquídea
+~ regar uma orquídea | água para a orquídea | mergulhar a orquídea | como rego as orquídeas | regar orquídeas
 = Mais ou menos uma vez por semana: mergulhe-a e deixe escorrer bem. Não deve ficar água no vaso.
 > Regar as orquídeas | d7
 # Utopia | https://utopia.de/ratgeber/orchideen-nicht-zu-oft-giessen-diese-haeufigkeit-ist-ideal_558766/
@@ -113,7 +113,7 @@
 # Gartenjournal | https://www.gartenjournal.net/kuebelpflanzen-ueberwintern
 
 277 Como tiro os pulgões?
-~ pulgões nas rosas | bichinhos verdes na planta | eliminar piolho das plantas | Há pulgões nas minhas plantas
+~ pulgões nas rosas | bichinhos verdes na planta | eliminar piolho das plantas | Há pulgões nas minhas plantas | como acabo com os pulgões | pulgões nas plantas
 = Tire-os com um jato de água ou use uma solução suave de água e sabão potássico. Repita ao fim de alguns dias.
 > Tratar outra vez os pulgões | i4
 # Tipp
@@ -221,7 +221,7 @@
 # Tipp
 
 432 Porque tem a minha planta folhas amarelas?
-~ folhas amarelas | a planta fica amarela | planta com folhas amarelas | porque ficam amarelas as folhas da planta | as folhas da minha planta estão amarelas
+~ folhas amarelas | a planta fica amarela | planta com folhas amarelas | porque ficam amarelas as folhas da planta | as folhas da minha planta estão amarelas | porque ficam as folhas amarelas
 = Quase sempre recebe água a mais. Deixe secar a terra, esvazie o prato e ponha-a onde haja mais luz.
 > Verificar as plantas | d7
 # Tipp

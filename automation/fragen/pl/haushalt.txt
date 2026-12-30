@@ -149,7 +149,7 @@
 # Tipp
 
 162 Jak przepchać zatkany odpływ?
-~ zatkany zlew | woda nie spływa | zapchana rura | zatkana umywalka | zatkał się zlew | umywalka się zapchała | ubikacja jest zatkana | zapchana toaleta | jak udrożnić zlew | jak przepchać zlew
+~ zatkany zlew | woda nie spływa | zapchana rura | zatkana umywalka | zatkał się zlew | umywalka się zapchała | ubikacja jest zatkana | zapchana toaleta | jak udrożnić zlew | jak przepchać zlew | jak odetkać zlew | odetkać zlew
 = Najpierw spróbuj przepychaczem i wyczyść syfon. Jeśli to nie pomoże, zadzwoń po hydraulika.
 > Wyczyścić odpływ | m3
 # Tipp
@@ -575,7 +575,7 @@
 # Tipp
 
 524 Co zrobić, gdy kapie z kranu?
-~ cieknący kran | kran kapie | kapiąca bateria | kran przecieka | kapie mi z kranu
+~ cieknący kran | kran kapie | kapiąca bateria | kran przecieka | kapie mi z kranu | dlaczego kran cieknie
 = Często zużyta jest tylko uszczelka lub głowica. Najpierw zakręć zawór pod umywalką, potem wymień część. W wynajętym mieszkaniu powiedz właścicielowi.
 > Naprawić kran | i7
 # Tipp
@@ -1811,7 +1811,7 @@
 # Tipp
 
 3526 Jak wywiercić dziurę w płytkach?
-~ wiercenie w kafelkach | płytka pęka | wiertło do płytek
+~ wiercenie w kafelkach | płytka pęka | wiertło do płytek | jak wiercić w płytkach
 = Naklej taśmę malarską, zaznacz punkt i wierć powoli wiertłem do płytek bez udaru. Po przebiciu płytki zmień na wiertło do betonu. Najlepiej w fudze i nigdy nad rurami.
 > -
 # Tipp

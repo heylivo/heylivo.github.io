@@ -65,7 +65,7 @@
 # ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/bewegung-7000-schritte/
 
 209 ¿Cuánto deporte se hace por semana?
-~ minutos de ejercicio a la semana | hacer ejercicio cuánto | cuántas veces voy al gimnasio
+~ minutos de ejercicio a la semana | hacer ejercicio cuánto | cuántas veces voy al gimnasio | cada cuánto debo entrenar | cuántas veces por semana entrenar
 = Los adultos deberían moverse al menos 150 minutos por semana, por ejemplo andando a buen paso.
 > Hacer deporte | d7
 # Weltgesundheitsorganisation | https://www.who.int/news-room/fact-sheets/detail/physical-activity
@@ -677,7 +677,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Body-Mass-Index
 
 1659 ¿Qué ayuda contra la tensión alta?
-~ hipertensión | bajar la tensión | tengo la presión alta
+~ hipertensión | bajar la tensión | tengo la presión alta | cómo bajo la tensión
 = Menos sal y alcohol, más movimiento, no fumar y adelgazar si te sobra peso. Está demasiado alta desde 140 a 90. Mídela varias veces en reposo y habla con el médico.
 > Medir la tensión | d1
 # gesund.bund.de | https://gesund.bund.de/bluthochdruck
