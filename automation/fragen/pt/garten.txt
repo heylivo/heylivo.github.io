@@ -221,7 +221,7 @@
 # Tipp
 
 432 Porque tem a minha planta folhas amarelas?
-~ folhas amarelas | a planta fica amarela | planta com folhas amarelas
+~ folhas amarelas | a planta fica amarela | planta com folhas amarelas | porque ficam amarelas as folhas da planta | as folhas da minha planta estão amarelas
 = Quase sempre recebe água a mais. Deixe secar a terra, esvazie o prato e ponha-a onde haja mais luz.
 > Verificar as plantas | d7
 # Tipp

@@ -569,7 +569,7 @@
 # Tipp
 
 523 O que faço se o disjuntor disparar?
-~ saltou o quadro | vai-se a luz ao ligar um aparelho | o diferencial dispara
+~ saltou o quadro | vai-se a luz ao ligar um aparelho | o diferencial dispara | o quadro elétrico dispara sempre | o disjuntor dispara sempre
 = Desligue todos os aparelhos dessa zona e volte a ligar o disjuntor. Depois ligue-os um a um. Se disparar outra vez, chame um eletricista.
 > Ligar ao eletricista | i1
 # Tipp
@@ -833,7 +833,7 @@
 # Tipp
 
 568 De quanto em quanto tempo se trocam as toalhas?
-~ toalhas limpas | toalha de banho quantas utilizações
+~ toalhas limpas | toalha de banho quantas utilizações | de quanto em quanto tempo mudo as toalhas
 = As de banho ao fim de três ou quatro utilizações, as pequenas umas duas vezes por semana. Pendure-as sempre para secarem.
 > Trocar as toalhas | d4
 # Tipp

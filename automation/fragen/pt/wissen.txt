@@ -11612,7 +11612,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Freundschaft
 
 5235 A minha máquina de lavar cheira mal, o que faço?
-~ máquina de lavar cheira mal | a roupa cheira mal depois de lavar
+~ máquina de lavar cheira mal | a roupa cheira mal depois de lavar | porque cheira mal a máquina de lavar
 = Ponha-a a trabalhar vazia uma vez a 90 graus com detergente em pó. Limpe filtro, borracha da porta e gaveta. Deixe porta e gaveta abertas após cada lavagem e tire logo a roupa.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Waschmaschine
@@ -11982,3 +11982,141 @@
 = Em Portugal, a 31 de dezembro a maioria fecha mais cedo, ao fim da tarde. A 1 de janeiro quase tudo está fechado, menos farmácias de serviço, bombas de gasolina e alguns cafés. A aplicação de mapas mostra o horário exato.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ladenöffnungszeit
+
+5315 Porque é que os meus óculos embaciam?
+~ os meus óculos embaciam | porque embaciam os óculos com máscara | como evito que os óculos embaciem
+= O ar quente e húmido toca na lente fria e transforma-se em gotinhas. Lave as lentes com uma gota de detergente da loiça e seque-as, ou use um pano antiembaciante. Com máscara, aperte bem o clipe do nariz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brille
+
+5316 O que ofereço ao meu chefe?
+~ prenda para o chefe | presente para o meu chefe | o que ofereço à minha chefe
+= O melhor é juntarem-se todos: um bom vinho, um café especial, um livro sobre um passatempo ou um vale para um restaurante, com um cartão assinado pela equipa. Nada muito caro ou pessoal, e veja as regras da empresa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschenk
+
+5317 Como limpo o silicone da casa de banho?
+~ limpar juntas de silicone | silicone preto na casa de banho | bolor no silicone do duche
+= Misture fermento em pó com um pouco de água, espalhe a pasta, espere meia hora, esfregue com uma escova de dentes velha e passe por água. Nada de abrasivos. Se o bolor entrou no silicone, só uma junta nova resolve.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fuge_(Bauwesen)
+
+5318 Quem paga as reparações numa casa arrendada?
+~ quem paga as obras na casa arrendada | o senhorio tem de pagar as reparações | reparações inquilino ou senhorio
+= Normalmente o senhorio, por exemplo aquecimento, canalização ou janelas. O inquilino paga o que estragou e às vezes pequenas reparações, se o contrato o disser. Avise logo o senhorio por escrito.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietrecht
+
+3963 O que é proibido na bagagem de mão?
+~ o que não posso levar na bagagem de mão | powerbank no avião | tesoura na bagagem de mão
+= Facas, tesouras grandes, ferramentas e quase sempre líquidos com mais de 100 ml; alguns aeroportos já permitem mais. As powerbanks vão só na bagagem de mão, nunca no porão. O tamanho e o peso são definidos pela companhia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Handgepäck
+
+5320 Como faço uma elevação na barra?
+~ como fazer elevações | elevações para principiantes | aprender a fazer elevações
+= Primeiro pendure-se na barra e baixe os ombros. Depois comece em cima e desça muito devagar. Um elástico debaixo do pé ajuda. Pratique duas ou três vezes por semana; a primeira costuma sair ao fim de algumas semanas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klimmzug
+
+5321 Como respiro bem a correr?
+~ como respirar ao correr | respiração na corrida | respirar bem durante a corrida
+= Respire com calma e fundo pela barriga, pelo nariz e pela boca ao mesmo tempo. Corra tão devagar que ainda consiga falar. Se tiver uma pontada de lado, ande um pouco e expire devagar. Não é preciso um ritmo fixo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laufsport
+
+5322 Como consigo correr 5 quilómetros?
+~ como correr 5 km | plano para correr 5 km | quanto tempo demora correr 5 km
+= Saia três vezes por semana durante meia hora e alterne: um minuto a correr, dois a andar. Aumente um pouco a corrida todas as semanas. Ao fim de oito a dez semanas consegue 5 quilómetros seguidos, muitas vezes em 30 a 40 minutos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/5000-Meter-Lauf
+
+5323 Como digo ao meu filho que nos vamos separar?
+~ como contar o divórcio aos filhos | como explicar a separação às crianças | como digo à minha filha que nos vamos separar
+= O melhor é dizerem os dois juntos, com calma e palavras simples: «Vamos viver em casas diferentes. A culpa não é tua e gostamos os dois muito de ti.» Expliquem o que fica igual. Aceite perguntas e lágrimas e não fale mal do outro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Scheidung
+
+5324 Como dou banho a um bebé?
+~ banho do bebé | temperatura da água do banho do bebé | de quanto em quanto tempo se dá banho ao bebé
+= A água a cerca de 37 graus; confirme com um termómetro. Um braço apoia sempre a cabeça e os ombros. Bastam cinco a dez minutos, duas ou três vezes por semana. Nunca deixe o bebé sozinho, nem um segundo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säugling
+
+5325 Posso trocar uma tomada sozinho?
+~ como troco uma tomada | substituir uma tomada | como troco um interruptor
+= Deixe isso para um eletricista: mal ligada pode dar choque ou provocar um incêndio. Se a tomada estiver solta, preta ou quente, desligue o disjuntor, tire tudo da tomada e chame um profissional.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steckdose
+
+5326 Como afino as mudanças da bicicleta?
+~ ajustar as mudanças da bicicleta | as mudanças da bicicleta saltam | a corrente salta ao mudar
+= Muitas vezes basta o pequeno parafuso onde o cabo entra no desviador traseiro. Se a corrente custa a subir para carretos maiores, desaperte meia volta; se custa a descer, aperte. Pedale e teste, ou vá a uma oficina.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kettenschaltung
+
+5327 Como me comporto no primeiro dia de trabalho?
+~ primeiro dia de trabalho | o que faço no primeiro dia de trabalho | primeiro dia num emprego novo
+= Chegue dez minutos antes, apresente-se a todos pelo nome e tome notas. Pergunte à vontade, todos esperam isso. Leve a identificação, os papéis e algo para comer, e deixe o telemóvel na mala.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsplatz
+
+5328 Como escrevo uma carta de amor?
+~ escrever uma carta de amor | o que escrevo numa carta de amor | como começo uma carta de amor
+= Escreva à mão e como fala. Comece com um momento que só os dois conhecem, diga o que ama nessa pessoa e termine com um desejo para ambos. Por exemplo: «Contigo, cada dia é mais leve.»
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liebesbrief
+
+5329 Como ponho bem o batom?
+~ como aplicar batom | pôr batom | como faço o batom durar mais
+= Primeiro um bálsamo, e retire o excesso. Comece no meio do lábio de cima em direção aos cantos, depois o de baixo. Pressione num lenço e repita, assim dura mais. Um lápis deixa o contorno limpo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lippenstift
+
+5330 Como desenho um cavalo?
+~ desenhar um cavalo | como desenho um animal | como desenho um cão | como desenho um gato
+= Comece com formas leves: uma oval grande para a barriga, uma pequena para a cabeça e um pescoço curvo entre elas. Depois quatro linhas para as patas, com círculos nas articulações. Una tudo e apague as linhas de apoio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeichnung_(Kunst)
+
+5331 Como faço um resumo?
+~ escrever um resumo | como resumir um texto | como fazer o resumo de um livro
+= Leia o texto duas vezes e sublinhe o mais importante. A primeira frase diz o título, o autor e o tema. Depois conte o essencial por palavras suas, por ordem, no presente, sem opinião nem citações. Cerca de um quarto do tamanho.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Inhaltsangabe
+
+5332 Como cito corretamente?
+~ como cito uma fonte | como cito um site | como faço uma bibliografia
+= As palavras exatas vão entre aspas, com autor, ano e página, por exemplo (Silva, 2020, p. 15). As ideias de outros por palavras suas também precisam de fonte. Nos sites indique a ligação e a data. Pergunte que estilo a escola usa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zitat
+
+5333 Como funciona uma máquina de café?
+~ como uso a máquina de café | como funciona uma cafeteira de filtro | café de filtro na máquina
+= Na de filtro, a água aquece, o vapor empurra-a por um tubo e ela pinga através do café para o jarro. Para a usar: ponha água, um filtro, uma colher bem cheia de café por chávena e ligue.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeemaschine
+
+5334 Como faço um lais de guia?
+~ lais de guia | nó lais de guia | nó que não corre
+= Faça uma pequena argola na corda. Passe a ponta por baixo através da argola, por trás da corda comprida e de novo para baixo pela argola. Aperte. A laçada grande não corre e o nó desfaz-se com facilidade.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Palstek
+
+5345 Como abro atividade como trabalhador independente?
+~ abrir atividade nas finanças | passar recibos verdes | como abro um negócio | como começo a trabalhar por conta própria
+= Em Portugal entregue a declaração de início de atividade no Portal das Finanças, é gratuito. Depois passa recibos verdes online. No primeiro ano, em regra, está isento de pagar Segurança Social. Um contabilista tira dúvidas sobre o IVA.
+> -
+# Tipp
+
+5354 Como se joga à sueca?
+~ regras da sueca | jogar à sueca | quanto vale a manilha na sueca
+= Duas equipas de dois, 40 cartas, dez para cada um, com um naipe de trunfo. O ás vale 11, a manilha (sete) 10, o rei 4, o valete 3 e a dama 2. É obrigatório assistir ao naipe. Ganha a equipa que fizer mais de 60 dos 120 pontos.
+> -
+# Wikipedia | https://pt.wikipedia.org/wiki/Sueca_(jogo_de_cartas)
+
+4126 Como purgo um radiador?
+~ como purgar os radiadores | purgar o radiador passo a passo | tirar o ar do radiador
+= Ligue o aquecimento e espere um pouco. Ponha um copo debaixo da válvula pequena e abra-a com a chave. Primeiro sai ar; quando sair só água, feche. Depois verifique a pressão.
+> -
+# Tipp

@@ -173,7 +173,7 @@
 # Tipp
 
 336 Jak obliczyć metry kwadratowe?
-~ obliczyć powierzchnię pokoju | metraż | długość razy szerokość
+~ obliczyć powierzchnię pokoju | metraż | długość razy szerokość | jak obliczyć pole | jak obliczyć powierzchnię
 = Długość razy szerokość w metrach. Pokój 4 na 5 metrów ma 20 metrów kwadratowych.
 > Zmierzyć pokój | i1
 # Tipp

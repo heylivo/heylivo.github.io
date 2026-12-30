@@ -28,7 +28,7 @@
 {"i":333,"f":["Ile metrów ma kilometr?","kilometr na metry","kilometr w metrach"],"a":"1000 metrów.","e":["Iść na spacer","d1"]},
 {"i":334,"f":["Jak przeliczyć Fahrenheity na stopnie Celsjusza?","Fahrenheit na Celsjusza","350 Fahrenheit w piekarniku","przeliczanie temperatury","ile stopni to 100 fahrenheita","ile to 100 fahrenheitów"],"a":"Odejmij 32 i podziel wynik przez 1,8. 350 stopni Fahrenheita w piekarniku to około 175 stopni Celsjusza.","e":["Wypróbować przepis","i7"]},
 {"i":335,"f":["Ile to jest tuzin?","tuzin ile sztuk","pół tuzina"],"a":"Tuzin to 12 sztuk, pół tuzina 6.","e":["Kupić jajka","d7"]},
-{"i":336,"f":["Jak obliczyć metry kwadratowe?","obliczyć powierzchnię pokoju","metraż","długość razy szerokość"],"a":"Długość razy szerokość w metrach. Pokój 4 na 5 metrów ma 20 metrów kwadratowych.","e":["Zmierzyć pokój","i1"]},
+{"i":336,"f":["Jak obliczyć metry kwadratowe?","obliczyć powierzchnię pokoju","metraż","długość razy szerokość","jak obliczyć pole","jak obliczyć powierzchnię"],"a":"Długość razy szerokość w metrach. Pokój 4 na 5 metrów ma 20 metrów kwadratowych.","e":["Zmierzyć pokój","i1"]},
 {"i":337,"f":["Jak obliczyć procenty?","liczenie procentów","procent z liczby","jak policzyć rabat"],"a":"Podziel liczbę przez 100 i pomnóż przez wartość procentową. 20 procent z 50 euro to więc 10 euro.","e":["Wykorzystać rabat","i1"]},
 {"i":1126,"f":["Ile waży cebula?","waga cebuli","średnia cebula gramy"],"a":"Średnia cebula waży około 80 do 100 gramów, duża do 150. Dwie średnie to niecałe 200 gramów.","e":["Kupić cebulę","i3"]},
 {"i":1127,"f":["Ile waży ziemniak?","waga ziemniaka","ile ziemniaków to kilo"],"a":"Średni ziemniak waży około 80 do 100 gramów. Kilogram to około 10 do 12 sztuk.","e":["Kupić ziemniaki","i3"]},

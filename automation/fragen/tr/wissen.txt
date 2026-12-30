@@ -8978,7 +8978,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Falte_(Haut)
 
 4839 Bacaklar neden uyuşur?
-~ bacağım neden uyuşuyor
+~ bacağım neden uyuşuyor | ayağım neden uyuşuyor | ayağım uyuştu
 = Otururken bir sinir sıkışır ve yanlış sinyal gönderir. Bacağını oynat, geçer. Sık sık sebepsiz oluyorsa doktora git.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Parästhesie
@@ -11569,7 +11569,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Freundschaft
 
 5235 Çamaşır makinem kokuyor, ne yapmalıyım?
-~ çamaşır makinesi kokuyor | çamaşırlar yıkandıktan sonra kokuyor
+~ çamaşır makinesi kokuyor | çamaşırlar yıkandıktan sonra kokuyor | çamaşır makinesi neden kokar
 = Bir kez boş olarak 90 derecede toz deterjanla çalıştır. Filtreyi, kapak lastiğini ve deterjan gözünü temizle. Her yıkamadan sonra kapağı ve gözü açık bırak, çamaşırı hemen çıkar.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Waschmaschine
@@ -11933,3 +11933,141 @@
 = Türkiye'de marketlerin ve alışveriş merkezlerinin çoğu 1 Ocak'ta da açıktır, bazıları daha geç açılır. Banka ve resmî daireler kapalıdır. Kesin saati harita uygulamasında görürsün. Almanya'da 1 Ocak'ta neredeyse her yer kapalıdır.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ladenöffnungszeit
+
+5315 Gözlüğüm neden buğulanıyor?
+~ gözlüğüm buğulanıyor | maskeyle gözlük neden buğulanır | gözlük buğulanması nasıl önlenir
+= Ilık ve nemli hava soğuk cama değince damlacıklara dönüşür. Camları bir damla bulaşık deterjanıyla yıkayıp kurula ya da buğu önleyici bez kullan. Maske takıyorsan burun telini iyice bastır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brille
+
+5316 Patronuma ne hediye alayım?
+~ patrona hediye | müdürüme ne hediye alayım | yöneticime hediye
+= En iyisi ekipçe birlikte almak: kaliteli kahve, hobisiyle ilgili bir kitap, güzel bir kalem ya da restoran hediye kartı, yanında herkesin imzaladığı bir kart. Çok pahalı veya kişisel olmasın, şirket kurallarına da bak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschenk
+
+5317 Banyodaki silikon nasıl temizlenir?
+~ silikon derz temizliği | banyoda kararan silikon | duş silikonunda küf
+= Kabartma tozunu az suyla karıştırıp bulamaç yap, sür, yarım saat bekle, eski diş fırçasıyla ov ve durula. Aşındırıcı toz kullanma. Küf silikonun içine işlediyse yalnızca yeni silikon çözüm olur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fuge_(Bauwesen)
+
+5318 Kiralık evde tamiratı kim öder?
+~ kiralık evde tamir masrafı kime ait | ev sahibi tamiratı ödemek zorunda mı | kiracı mı ev sahibi mi öder
+= Genelde kombi, tesisat, pencere gibi büyük işleri ev sahibi öder. Türkiye'de kullanımdan doğan küçük bakımlar kiracıya aittir, senin verdiğin zarar da. Sözleşmeye bak ve arızayı hemen yazılı bildir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietrecht
+
+3963 El bagajında ne yasak?
+~ el bagajına ne konmaz | el bagajına ne alamam | uçakta powerbank | el bagajında makas
+= Bıçak, büyük makas, alet ve çoğunlukla 100 mililitreden fazla sıvı. Bazı havalimanları artık daha fazlasına izin veriyor. Powerbank yalnızca el bagajında taşınır, bavula konmaz. Boyutu ve ağırlığı havayolu belirler.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Handgepäck
+
+5320 Barfiks nasıl çekilir?
+~ barfiks nasıl yapılır | yeni başlayanlar için barfiks | ilk barfiksimi nasıl çekerim
+= Önce yalnızca bara asıl ve omuzlarını aşağı çek. Sonra yukarıdan başla ve çok yavaş in. Ayağının altına direnç bandı koymak yardım eder. Haftada iki üç kez çalış, ilki çoğu zaman birkaç hafta sonra gelir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klimmzug
+
+5321 Koşarken nasıl nefes alınır?
+~ koşuda nefes alma | koşarken doğru nefes | koşarken nefesim kesiliyor
+= Sakin ve derin, karnından nefes al, burun ve ağzını birlikte kullan. Konuşabilecek kadar yavaş koş. Böğrün ağrırsa biraz yürü ve nefesini uzun uzun ver. Sabit bir ritim gerekmez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laufsport
+
+5322 5 kilometre nasıl koşulur?
+~ 5 km nasıl koşarım | 5 km koşu programı | 5 km kaç dakikada koşulur
+= Haftada üç kez yarım saat çık ve değiştir: bir dakika koş, iki dakika yürü. Her hafta koşuyu biraz uzat. Sekiz on hafta sonra aralıksız 5 kilometre koşulur, çoğu zaman 30-40 dakikada.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/5000-Meter-Lauf
+
+5323 Çocuğuma ayrılacağımızı nasıl söylerim?
+~ çocuklara boşanma nasıl anlatılır | çocuğa ayrılık nasıl anlatılır | boşanmayı çocuğuma nasıl söylerim
+= En iyisi birlikte, sakin ve basit sözlerle: “Ayrı evlerde yaşayacağız. Bu senin suçun değil, ikimiz de seni seviyoruz.” Neyin aynı kalacağını anlatın. Sormasına ve ağlamasına izin ver, diğer ebeveyni kötüleme.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Scheidung
+
+5324 Bebek nasıl yıkanır?
+~ bebek banyosu | bebek banyo suyu kaç derece olmalı
+= Su yaklaşık 37 derece olsun, termometreyle ölç. Bir kolun hep başını ve omuzlarını desteklesin. Beş on dakika, haftada iki üç kez yeter. Bebeğini bir saniye bile yalnız bırakma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säugling
+
+5325 Prizi kendim değiştirebilir miyim?
+~ priz nasıl değiştirilir | priz değişimi | elektrik düğmesi nasıl değiştirilir
+= Bunu elektrikçiye bırak: yanlış bağlanırsa elektrik çarpması ya da yangın olabilir. Priz gevşek, kararmış ya da sıcaksa sigortayı kapat, her şeyi prizden çek ve bir ustayı çağır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steckdose
+
+5326 Bisikletin vitesi nasıl ayarlanır?
+~ bisiklet vites ayarı | bisikletimin vitesi atlıyor | vites değiştirirken zincir atlıyor
+= Çoğu zaman telin arka vitese girdiği yerdeki küçük ayar vidası yeter. Zincir büyük dişlilere zor çıkıyorsa yarım tur gevşet, küçüklere zor iniyorsa sık. Pedalı çevirip dene, olmazsa tamirciye götür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kettenschaltung
+
+5327 İşin ilk gününde nasıl davranmalıyım?
+~ işte ilk gün | işteki ilk günümde ne yapmalıyım | yeni işte ilk gün
+= On dakika erken git, herkese adını söyleyerek kendini tanıt ve not al. Çekinmeden sor, herkes bunu bekler. Kimliğini, belgelerini ve yiyecek bir şey al, telefonu çantada bırak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsplatz
+
+5328 Aşk mektubu nasıl yazılır?
+~ aşk mektubuna ne yazılır | aşk mektubuna nasıl başlanır | sevgiliye mektup
+= Elle ve konuştuğun gibi yaz. Yalnızca ikinizin bildiği bir anla başla, onda neyi sevdiğini söyle ve ikiniz için bir dilekle bitir. Örneğin: “Seninle her gün daha hafif.”
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liebesbrief
+
+5329 Ruj nasıl sürülür?
+~ ruj nasıl doğru sürülür | ruj sürme | ruj nasıl kalıcı olur
+= Önce dudak balmı sür ve fazlasını al. Üst dudağın ortasından köşelere doğru git, sonra alt dudağa geç. Peçeteye bastırıp bir kat daha sür, böyle daha uzun kalır. Dudak kalemi kenarı düzgün yapar.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lippenstift
+
+5330 At nasıl çizilir?
+~ at çizimi | hayvan nasıl çizilir | köpek nasıl çizilir | kedi nasıl çizilir
+= Hafif şekillerle başla: gövde için büyük, baş için küçük bir oval ve aralarında kıvrık bir boyun. Sonra bacaklar için dört çizgi, eklemler için daireler çiz. Hepsini birleştir ve yardımcı çizgileri sil.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeichnung_(Kunst)
+
+5331 Özet nasıl yazılır?
+~ özet nasıl çıkarılır | bir metin nasıl özetlenir | kitap özeti nasıl yazılır
+= Metni iki kez oku ve önemli yerlerin altını çiz. İlk cümlede başlık, yazar ve konu olsun. Sonra özü kendi sözlerinle, sırayla, kendi görüşünü ve alıntı katmadan yaz. Metnin yaklaşık dörtte biri kadar olsun.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Inhaltsangabe
+
+5332 Kaynak nasıl gösterilir?
+~ nasıl alıntı yapılır | kaynakça nasıl yazılır | internet sitesi kaynak nasıl gösterilir
+= Birebir alınan sözler tırnak içine yazılır, ardından yazar, yıl ve sayfa gelir, örneğin (Yılmaz, 2020, s. 15). Başkasının fikrini kendi sözlerinle yazsan da kaynak gerekir. Sitelerde bağlantıyı ve tarihi ekle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zitat
+
+5333 Kahve makinesi nasıl çalışır?
+~ kahve makinesi nasıl kullanılır | filtre kahve makinesi | makinede filtre kahve nasıl yapılır
+= Makine suyu ısıtır, buhar onu borudan yukarı iter ve su öğütülmüş kahveden süzülüp sürahiye damlar. Suyu koy, filtreyi tak, fincan başına bir dolu kaşık kahve ekle ve çalıştır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeemaschine
+
+5334 İzbarço bağı nasıl yapılır?
+~ izbarço bağı | izbarço düğümü | kaymayan düğüm nasıl atılır
+= İpte küçük bir halka yap. Ucu alttan halkadan geçir, uzun ipin arkasından dolaştır ve yine halkadan aşağı geçir. Sık. Büyük halka kaymaz, düğüm de sonra kolayca çözülür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Palstek
+
+5346 Şahıs şirketi nasıl kurulur?
+~ şirket nasıl kurulur | iş yeri nasıl açılır | kendi işimi nasıl kurarım | vergi levhası nasıl alınır
+= Türkiye'de işe başlama bildirimini vergi dairesine ya da internetten Dijital Vergi Dairesi üzerinden yaparsın. Esnaf ve tacirler odaya da kaydolur, sigorta için Bağ-Kur başlar. Belediyeden iş yeri ruhsatı gerekebilir. Bir mali müşavire danış.
+> -
+# Tipp
+
+5355 Okey nasıl oynanır?
+~ okey kuralları | okeyde kaç taş dağıtılır | okey oyunu
+= Dört kişiyle, 106 taşla oynanır. Herkese 14, başlayana 15 taş verilir. Göstergenin bir büyüğü okeydir ve her taşın yerine geçer. Sırası gelen bir taş çeker, bir taş atar. Aynı renk sıralı ya da aynı sayılı gruplarla elini bitiren kazanır.
+> -
+# Wikipedia | https://tr.wikipedia.org/wiki/Okey
+
+4126 Kaloriferin havası nasıl alınır?
+~ petek havası nasıl alınır | radyatör havası alma | peteğin havasını alma
+= Kaloriferi aç ve biraz bekle. Küçük vananın altına bardak tut ve anahtarla aç. Önce hava çıkar, yalnız su gelince kapat. Sonra kombinin basıncını kontrol et.
+> -
+# Tipp

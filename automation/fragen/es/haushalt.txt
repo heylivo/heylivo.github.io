@@ -299,7 +299,7 @@
 # Tipp
 
 398 ¿Qué ayuda contra las hormigas en casa?
-~ hormigas en la cocina | fila de hormigas
+~ hormigas en la cocina | fila de hormigas | cómo elimino las hormigas de la cocina | tengo hormigas en la cocina
 = Guarda la comida abierta, limpia sus caminos con agua y vinagre y tapa la rendija por donde entran.
 > Mirar si hay hormigas | i7
 # Tipp
@@ -569,7 +569,7 @@
 # Tipp
 
 523 ¿Qué hago si salta el fusible?
-~ saltan los plomos | se va la luz al enchufar | salta el diferencial
+~ saltan los plomos | se va la luz al enchufar | salta el diferencial | salta la luz todo el rato | se me va la luz de casa
 = Desenchufa todos los aparatos de esa zona y vuelve a conectar el fusible. Luego enchúfalos uno a uno. Si salta otra vez, llama a un electricista.
 > Llamar al electricista | i1
 # Tipp
@@ -1697,7 +1697,7 @@
 # Tipp
 
 3029 ¿Cada cuánto hay que lavarse el pelo?
-~ lavarse el pelo a diario | pelo graso cuántas veces | frecuencia de lavado del pelo
+~ lavarse el pelo a diario | pelo graso cuántas veces | frecuencia de lavado del pelo | cada cuánto me lavo el pelo
 = Suele bastar dos o tres veces por semana. Con pelo graso, más a menudo y con champú suave. Enjabona solo el cuero cabelludo, la espuma limpia el resto.
 > Lavar el pelo | d3
 # Tipp

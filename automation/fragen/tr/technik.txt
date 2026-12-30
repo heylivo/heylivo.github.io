@@ -197,13 +197,13 @@
 # Tipp
 
 609 Kaybolan telefonumu nasıl bulurum?
-~ telefonumu kaybettim | telefonum nerede | telefonu çaldırmak | telefonumu bulamıyorum
+~ telefonumu kaybettim | telefonum nerede | telefonu çaldırmak | telefonumu bulamıyorum | kayıp telefonumu nasıl bulurum | telefonumu kaybettim nasıl bulurum
 = Başka cihazda Apple'ın «Bul» ya da Google'ın «Cihazımı Bul» sayfasını aç. Orada çaldırabilir, yerini görebilir ve kilitleyebilirsin.
 > Telefon bulmayı aç | i1
 # Tipp
 
 610 Verileri yeni telefona nasıl aktarırım?
-~ telefon değiştirirken aktarım | eski telefondan yeniye geçmek | rehberi yeni telefona taşımak
+~ telefon değiştirirken aktarım | eski telefondan yeniye geçmek | rehberi yeni telefona taşımak | whatsapp yeni telefona nasıl taşınır
 = İki telefonu yan yana koy ve kurulumdaki adımları izle. Önce yedek al, WhatsApp'ta uygulamanın içinden de.
 > Yeni telefonu kur | i3
 # Tipp
@@ -1217,7 +1217,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/3D-Druck
 
 3942 Asansör nasıl çalışır?
-~ asansör çalışması | asansörde kaldım | asansör durdu
+~ asansör çalışması | asansörde kaldım | asansör durdu | asansörde kalırsam ne yapmalıyım
 = Motor kabini halatla çeker, karşı ağırlık yardım eder. İçeride kalırsan acil düğmesine uzun bas ve sakin bekle. Asla kendin çıkma.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Aufzugsanlage

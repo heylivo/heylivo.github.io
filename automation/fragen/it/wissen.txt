@@ -9053,7 +9053,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Falte_(Haut)
 
 4839 Perché si addormentano le gambe?
-~ perché mi si addormenta la gamba
+~ perché mi si addormenta la gamba | perché mi si addormenta il piede | mi si è addormentato il piede
 = Stando seduti si schiaccia un nervo, che manda segnali sbagliati. Muovi la gamba e passa. Se succede spesso senza motivo, vai dal medico.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Parästhesie
@@ -11051,7 +11051,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gluten
 
 1717 Cosa faccio se mio figlio è vittima di bullismo?
-~ bullismo | bullismo a scuola | prendono in giro mio figlio
+~ bullismo | bullismo a scuola | prendono in giro mio figlio | mio figlio viene bullizzato a scuola
 = Ascoltalo, credigli e scrivete cosa è successo e quando. Poi parla con l'insegnante, non con gli altri genitori. Digli che ha fatto bene a raccontarlo e chiedi alla scuola cosa farà.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Nummer_gegen_Kummer
@@ -12039,3 +12039,147 @@
 = In Italia il 31 dicembre molti negozi chiudono prima, nel tardo pomeriggio. Il 1 gennaio quasi tutto è chiuso, tranne bar, farmacie di turno e qualche supermercato. L'app delle mappe ti dà l'orario preciso.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ladenöffnungszeit
+
+5315 Perché si appannano gli occhiali?
+~ mi si appannano gli occhiali | perché si appannano gli occhiali con la mascherina | come evito che si appannino gli occhiali
+= L'aria calda e umida tocca la lente fredda e diventa goccioline. Lava le lenti con una goccia di detersivo per piatti e asciugale, oppure usa un panno antiappannamento. Con la mascherina premi bene il ferretto sul naso.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brille
+
+5316 Cosa regalo al mio capo?
+~ regalo per il capo | cosa regalare al capo | regalo per la mia capa
+= Meglio fare una colletta: un buon vino, un caffè speciale, un libro sul suo hobby o un buono per un ristorante, con un biglietto firmato da tutti. Niente di troppo caro o personale, e controlla le regole dell'azienda.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschenk
+
+5317 Come pulisco il silicone del bagno?
+~ pulire le fughe in silicone | silicone nero in bagno | muffa sul silicone della doccia
+= Mescola lievito in polvere con poca acqua, stendi la pasta, aspetta mezz'ora, strofina con un vecchio spazzolino e risciacqua. Niente prodotti abrasivi. Se la muffa è entrata nel silicone, serve rifare la sigillatura.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fuge_(Bauwesen)
+
+5318 Chi paga le riparazioni in una casa in affitto?
+~ chi paga le riparazioni inquilino o proprietario | il proprietario deve pagare le riparazioni | riparazioni a carico dell'inquilino
+= Di solito il proprietario per quelle grandi, come riscaldamento, tubi e finestre. In Italia l'inquilino paga la piccola manutenzione dovuta all'uso e i danni che ha causato. Guarda il contratto e segnala i guasti per iscritto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietrecht
+
+3963 Cosa è vietato nel bagaglio a mano?
+~ cosa non posso portare nel bagaglio a mano | forbici nel bagaglio a mano
+= Coltelli, forbici grandi, attrezzi e di solito liquidi oltre i 100 ml; alcuni aeroporti ne permettono di più. I powerbank vanno solo nel bagaglio a mano, mai in stiva. Misure e peso li decide la compagnia aerea.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Handgepäck
+
+5320 Come faccio una trazione alla sbarra?
+~ come fare le trazioni | trazioni per principianti | imparare le trazioni
+= Prima appenditi alla sbarra e abbassa le spalle. Poi parti dall'alto e scendi molto lentamente. Un elastico sotto il piede aiuta. Allenati due o tre volte a settimana: la prima arriva spesso dopo qualche settimana.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klimmzug
+
+5321 Come respiro bene quando corro?
+~ come respirare correndo | respirazione nella corsa | respirare bene mentre corro
+= Respira calmo e profondo con la pancia, da naso e bocca insieme. Corri così piano da poter ancora parlare. Se ti viene una fitta al fianco, cammina un po' ed espira a lungo. Non serve un ritmo fisso.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laufsport
+
+5322 Come riesco a correre 5 chilometri?
+~ come correre 5 km | programma per correre 5 km | quanto ci vuole per correre 5 km
+= Esci tre volte a settimana per mezz'ora e alterna: un minuto di corsa, due di cammino. Ogni settimana allunga un po' la corsa. Dopo otto-dieci settimane 5 chilometri di fila sono possibili, spesso in 30-40 minuti.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/5000-Meter-Lauf
+
+5323 Come dico a mio figlio che ci separiamo?
+~ come dire ai figli del divorzio | come spiegare la separazione ai bambini | come dico a mia figlia che ci separiamo
+= Meglio dirlo insieme, con calma e parole semplici: «Vivremo in due case. Non è colpa tua e ti vogliamo bene tutti e due.» Spiegate cosa resta uguale. Lascia spazio a domande e lacrime e non parlare male dell'altro genitore.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Scheidung
+
+5324 Come faccio il bagnetto al neonato?
+~ bagnetto del neonato | temperatura dell'acqua per il bagnetto | ogni quanto si fa il bagno al neonato
+= L'acqua a circa 37 gradi, controllala con un termometro. Un braccio sostiene sempre testa e spalle. Bastano cinque-dieci minuti, due o tre volte a settimana. Non lasciare il bambino solo nemmeno un secondo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säugling
+
+5325 Posso cambiare una presa da solo?
+~ come cambio una presa elettrica | sostituire una presa | come cambio un interruttore
+= Meglio lasciarlo a un elettricista: collegata male può dare la scossa o causare un incendio. Se la presa è lenta, nera o calda, abbassa l'interruttore generale, stacca tutto e chiama un professionista.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steckdose
+
+5326 Come regolo il cambio della bici?
+~ regolare il cambio della bicicletta | saltano le marce della bici | la catena salta quando cambio
+= Spesso basta la piccola vite dove il cavo entra nel cambio posteriore. Se la catena sale male sui pignoni grandi, svitala di mezzo giro; se scende male, avvitala. Pedala e prova, altrimenti vai in officina.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kettenschaltung
+
+5327 Come mi comporto il primo giorno di lavoro?
+~ primo giorno di lavoro consigli | cosa faccio il primo giorno di lavoro | primo giorno in un nuovo lavoro
+= Arriva dieci minuti prima, presentati a tutti con il tuo nome e prendi appunti. Chiedi pure, se lo aspettano tutti. Porta documento, carte e qualcosa da mangiare e lascia il telefono in borsa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsplatz
+
+5328 Come scrivo una lettera d'amore?
+~ scrivere una lettera d'amore | cosa scrivo in una lettera d'amore | come inizio una lettera d'amore
+= Scrivi a mano e come parli. Comincia con un momento che conoscete solo voi due, di' cosa ami di quella persona e chiudi con un desiderio per entrambi. Per esempio: «Con te ogni giorno è più leggero.»
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liebesbrief
+
+5329 Come metto bene il rossetto?
+~ come mettere il rossetto | applicare il rossetto | come far durare il rossetto
+= Prima un balsamo, poi tamponalo. Parti dal centro del labbro superiore verso gli angoli, poi passa a quello inferiore. Premi su un fazzoletto e ripassa, così dura di più. Una matita rende il contorno pulito.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lippenstift
+
+5330 Come disegno un cavallo?
+~ disegnare un cavallo | come disegno un animale | come disegno un cane | come disegno un gatto
+= Comincia con forme leggere: un ovale grande per la pancia, uno piccolo per la testa e un collo curvo in mezzo. Poi quattro linee per le zampe con cerchi alle articolazioni. Unisci tutto e cancella le linee guida.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeichnung_(Kunst)
+
+5331 Come faccio un riassunto?
+~ scrivere un riassunto | come riassumere un testo | come fare il riassunto di un libro
+= Leggi il testo due volte e sottolinea le cose importanti. La prima frase dice titolo, autore e tema. Poi racconta l'essenziale con parole tue, in ordine, al presente, senza opinioni né citazioni. Circa un quarto della lunghezza.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Inhaltsangabe
+
+5332 Come cito correttamente?
+~ come cito una fonte | come cito un sito web | come faccio una bibliografia
+= Le parole esatte vanno tra virgolette, con autore, anno e pagina, per esempio (Rossi, 2020, p. 15). Anche le idee altrui dette con parole tue vogliono la fonte. Per i siti indica link e data. Chiedi quale stile usa la tua scuola.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zitat
+
+5333 Come funziona una macchina del caffè?
+~ come uso la macchina del caffè americano | come funziona la macchina del caffè | caffè filtro con la macchina
+= In quella a filtro l'acqua si scalda, il vapore la spinge in un tubo e gocciola attraverso il caffè nella caraffa. Metti l'acqua, il filtro, un cucchiaio colmo di caffè per tazza e accendi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeemaschine
+
+5334 Come si fa una gassa d'amante?
+~ gassa d'amante | nodo gassa d'amante | nodo che non scorre
+= Fai un piccolo occhiello nella corda. Passa il capo da sotto nell'occhiello, dietro alla corda lunga e di nuovo giù nell'occhiello. Stringi. L'anello grande non scorre e il nodo si scioglie facilmente.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Palstek
+
+5342 Come apro la partita IVA?
+~ aprire la partita iva | come mi metto in proprio | come apro un'attività | aprire partita iva forfettaria
+= In Italia la apri all'Agenzia delle Entrate, anche online, entro 30 giorni dall'inizio dell'attività; l'apertura è gratuita. Negozi e artigiani si iscrivono anche al Registro delle Imprese. Poi c'è l'INPS. Chiedi a un commercialista.
+> -
+# Tipp
+
+5350 Come si gioca a scopa?
+~ regole della scopa | giocare a scopa | cos'è il settebello
+= Con 40 carte: tre a testa e quattro sul tavolo. Prendi carte dello stesso valore o la cui somma è uguale alla tua. Se svuoti il tavolo è scopa, un punto. Altri punti: più carte, più denari, settebello e primiera. Vince chi arriva a 11.
+> -
+# Wikipedia | https://it.wikipedia.org/wiki/Scopa_(gioco)
+
+5351 Come si gioca a briscola?
+~ regole della briscola | giocare a briscola | quanto vale l'asso a briscola
+= Tre carte a testa e una scoperta che dà il seme di briscola. Vince la presa la briscola più alta o la carta più alta del seme giocato. L'asso vale 11, il tre 10, il re 4, il cavallo 3, il fante 2. Con 61 punti su 120 hai vinto.
+> -
+# Wikipedia | https://it.wikipedia.org/wiki/Briscola
+
+4126 Come sfiato un termosifone?
+~ come sfiatare i termosifoni | come spurgo un radiatore | sfiatare il termosifone passo passo
+= Accendi il riscaldamento e aspetta un po'. Tieni un bicchiere sotto la valvolina e aprila con la chiavetta. Prima esce aria; quando esce solo acqua, richiudi. Poi controlla la pressione.
+> -
+# Tipp

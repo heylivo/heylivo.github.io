@@ -9019,7 +9019,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Falte_(Haut)
 
 4839 ¿Por qué se duermen las piernas?
-~ por qué se me duerme la pierna
+~ por qué se me duerme la pierna | por qué se me duerme el pie | se me ha dormido el pie | se me duerme el brazo
 = Al estar sentado se aprieta un nervio y manda señales raras. Mueve la pierna y se pasa. Si ocurre mucho sin motivo, ve al médico.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Parästhesie
@@ -11612,7 +11612,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Freundschaft
 
 5235 Mi lavadora huele mal, ¿qué hago?
-~ lavadora huele mal | la ropa huele mal después de lavar
+~ lavadora huele mal | la ropa huele mal después de lavar | por qué huele mal la lavadora
 = Ponla una vez vacía a 90 grados con detergente en polvo. Limpia el filtro, la goma de la puerta y el cajetín. Deja puerta y cajetín abiertos tras cada lavado y saca la ropa enseguida.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Waschmaschine
@@ -11976,3 +11976,141 @@
 = En España, el 31 de diciembre la mayoría cierra antes, a media tarde. El 1 de enero casi todo está cerrado, salvo farmacias de guardia, gasolineras y tiendas pequeñas. La app de mapas te da el horario exacto.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ladenöffnungszeit
+
+5315 ¿Por qué se me empañan las gafas?
+~ se me empañan las gafas | por qué se empañan las gafas con mascarilla | cómo evito que se empañen las gafas
+= El aire caliente y húmedo toca el cristal frío y se vuelve gotitas. Lava los cristales con una gota de lavavajillas y sécalos, o usa una toallita antivaho. Con mascarilla, aprieta bien la pinza de la nariz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Brille
+
+5316 ¿Qué le regalo a mi jefe?
+~ regalo para mi jefe | regalo para mi jefa | qué le regalo a mi jefa
+= Lo mejor es ponerlo entre todos: un buen vino, café especial, un libro sobre su afición o un vale para un restaurante, con una tarjeta firmada por el equipo. Nada muy caro ni personal, y mira las normas de la empresa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Geschenk
+
+5317 ¿Cómo limpio las juntas de silicona?
+~ limpiar la silicona del baño | silicona negra del baño | moho en la silicona de la ducha
+= Mezcla levadura en polvo con un poco de agua, extiende la pasta, espera media hora, frota con un cepillo de dientes viejo y aclara. Sin productos abrasivos. Si el moho está dentro de la silicona, hay que cambiar la junta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fuge_(Bauwesen)
+
+5318 ¿Quién paga las reparaciones en un piso de alquiler?
+~ quién paga las reparaciones del piso alquilado | tiene que pagar el casero las reparaciones | qué paga el propietario
+= Normalmente el propietario, por ejemplo calefacción, tuberías o ventanas. Tú pagas lo que hayas roto y, en España, los pequeños arreglos por el uso diario. Mira el contrato y avisa enseguida por escrito.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietrecht
+
+3963 ¿Qué está prohibido en el equipaje de mano?
+~ qué no puedo llevar en el equipaje de mano | powerbank en el avión | tijeras en el equipaje de mano
+= Cuchillos, tijeras grandes, herramientas y casi siempre líquidos de más de 100 ml; algunos aeropuertos ya permiten más. Las baterías externas van solo en el equipaje de mano. El tamaño y el peso los fija la aerolínea.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Handgepäck
+
+5320 ¿Cómo hago una dominada?
+~ cómo hacer dominadas | dominadas para principiantes | cómo consigo mi primera dominada
+= Primero cuélgate de la barra y baja los hombros. Luego empieza arriba y desciende muy despacio. Una goma elástica bajo el pie ayuda. Practica dos o tres veces por semana; la primera suele salir tras unas semanas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Klimmzug
+
+5321 ¿Cómo respiro bien al correr?
+~ cómo respirar al correr | respiración al correr | cómo respirar corriendo
+= Respira tranquilo y hondo con el abdomen, por la nariz y la boca a la vez. Corre tan despacio que aún puedas hablar. Si te da flato, camina un poco y suelta el aire despacio. No hace falta un ritmo fijo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Laufsport
+
+5322 ¿Cómo consigo correr 5 kilómetros?
+~ cómo correr 5 km | plan para correr 5 km | cuánto se tarda en correr 5 km
+= Sal tres veces por semana una media hora y alterna: un minuto corriendo, dos andando. Alarga cada semana un poco la carrera. En ocho a diez semanas salen 5 kilómetros seguidos, a menudo en 30 a 40 minutos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/5000-Meter-Lauf
+
+5323 ¿Cómo le digo a mi hijo que nos separamos?
+~ cómo decir a los niños que nos divorciamos | cómo explicar la separación a los hijos | cómo le digo a mi hija que nos separamos
+= Mejor los dos juntos, con calma y palabras sencillas: «Vamos a vivir en casas distintas. No es culpa tuya y los dos te queremos.» Explicad qué seguirá igual. Deja que pregunte y llore, y no hables mal del otro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Scheidung
+
+5324 ¿Cómo baño a un bebé?
+~ bañar al bebé | a qué temperatura se baña un bebé
+= El agua, a unos 37 grados; compruébalo con un termómetro. Un brazo sujeta siempre la cabeza y los hombros. Bastan de cinco a diez minutos, dos o tres veces por semana. No dejes al bebé solo ni un segundo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Säugling
+
+5325 ¿Puedo cambiar un enchufe yo mismo?
+~ cómo cambio un enchufe | cambiar un enchufe de la pared | cómo cambio un interruptor
+= Mejor déjalo a un electricista: mal conectado puede dar una descarga o provocar un incendio. Si el enchufe está suelto, negro o caliente, baja el diferencial, desenchufa todo y llama a un profesional.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Steckdose
+
+5326 ¿Cómo ajusto las marchas de la bici?
+~ ajustar el cambio de la bicicleta | saltan las marchas de la bici | la cadena salta al cambiar
+= A menudo basta el tornillo pequeño por donde entra el cable en el cambio trasero. Si a la cadena le cuesta subir a piñones grandes, desenróscalo media vuelta; si le cuesta bajar, enróscalo. Pedalea y prueba, o ve al taller.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kettenschaltung
+
+5327 ¿Cómo me comporto el primer día de trabajo?
+~ primer día de trabajo consejos | qué hago el primer día de trabajo | primer día en un trabajo nuevo
+= Llega diez minutos antes, preséntate a todos por tu nombre y toma notas. Pregunta sin miedo, todos lo esperan. Lleva el documento de identidad, tus papeles y algo de comer, y deja el móvil en el bolso.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Arbeitsplatz
+
+5328 ¿Cómo escribo una carta de amor?
+~ escribir una carta de amor | qué pongo en una carta de amor | cómo empiezo una carta de amor
+= Escribe a mano y como hablas. Empieza con un momento que solo conocéis los dos, di qué te gusta de esa persona y termina con un deseo para ambos. Por ejemplo: «Contigo cada día pesa menos.»
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Liebesbrief
+
+5329 ¿Cómo me pinto bien los labios?
+~ cómo me pongo pintalabios | aplicar pintalabios | cómo hago que dure el pintalabios
+= Primero bálsamo, y retira el sobrante. Empieza en el centro del labio de arriba hacia las comisuras, luego el de abajo. Presiona sobre un pañuelo y repite, así dura más. Un perfilador deja el borde limpio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lippenstift
+
+5330 ¿Cómo dibujo un caballo?
+~ dibujar un caballo | cómo dibujo un animal | cómo dibujo un perro | cómo dibujo un gato
+= Empieza con formas suaves: un óvalo grande para el cuerpo, uno pequeño para la cabeza y un cuello curvo en medio. Luego cuatro líneas para las patas con círculos en las articulaciones. Une todo y borra las guías.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeichnung_(Kunst)
+
+5331 ¿Cómo hago un resumen?
+~ escribir un resumen | cómo resumo un texto | cómo hacer un resumen de un libro
+= Lee el texto dos veces y subraya lo importante. La primera frase dice título, autor y tema. Después cuenta lo esencial con tus palabras, en orden y en presente, sin tu opinión ni citas. Más o menos un cuarto de la extensión.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Inhaltsangabe
+
+5332 ¿Cómo cito correctamente?
+~ cómo cito una fuente | cómo cito una página web | cómo hago una bibliografía
+= Las palabras exactas van entre comillas, con autor, año y página, por ejemplo (García, 2020, p. 15). Las ideas ajenas con tus palabras también llevan fuente. En páginas web pon el enlace y la fecha. Pregunta qué estilo usa tu centro.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zitat
+
+5333 ¿Cómo funciona una cafetera?
+~ cómo uso la cafetera | cómo funciona una cafetera de filtro | cómo hago café con la cafetera
+= La máquina calienta el agua, el vapor la empuja por un tubo y gotea a través del café hasta la jarra. Para usarla: pon agua, coloca un filtro, echa una cucharada llena de café por taza y enciéndela.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kaffeemaschine
+
+5334 ¿Cómo se hace un as de guía?
+~ nudo as de guía | hacer un as de guía | nudo que no se corre
+= Haz un lazo pequeño en la cuerda. Pasa el extremo desde abajo por el lazo, por detrás de la cuerda larga y otra vez hacia abajo por el lazo. Aprieta. La gaza no se cierra y el nudo se deshace fácil después.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Palstek
+
+5340 ¿Cómo me hago autónomo?
+~ darse de alta como autónomo | cómo abro un negocio | alta de autónomo | cómo empiezo un negocio
+= En España te das de alta en Hacienda con el modelo 036 y en la Seguridad Social como autónomo, antes de empezar a trabajar. Se puede hacer por internet. Para los nuevos hay una cuota reducida. Un gestor te ayuda con el IVA.
+> -
+# Tipp
+
+5347 ¿Cómo se juega al mus?
+~ reglas del mus | jugar al mus | qué es un órdago
+= Dos parejas con baraja española, cuatro cartas cada uno. Se apuesta por turnos a grande, chica, pares y juego; si nadie llega a 31, se juega al punto. «Envido» apuesta dos piedras, «órdago» lo apuesta todo. Las señas están permitidas.
+> -
+# Wikipedia | https://es.wikipedia.org/wiki/Mus
+
+4126 ¿Cómo purgo un radiador?
+~ cómo purgo los radiadores | llave para purgar radiadores | purgar radiador paso a paso
+= Enciende la calefacción y espera un poco. Pon un vaso bajo la válvula pequeña y ábrela con la llave. Primero sale aire; cuando salga solo agua, ciérrala. Después comprueba la presión.
+> -
+# Tipp
