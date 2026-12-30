@@ -600,7 +600,7 @@
 
 528 Come separo bene i rifiuti?
 ~ raccolta differenziata | dove butto il cartone della pizza | dove va la plastica
-= In Germania gli imballaggi vanno nel bidone giallo, la carta pulita nella carta, gli scarti di cucina nell’umido e il resto nell’indifferenziato. I cartoni della pizza unti vanno nell’indifferenziato.
+= In Italia decide il Comune, anche i colori. Di solito si dividono plastica e metallo, carta, vetro, umido e indifferenziato. Le scatole della pizza molto unte non vanno nella carta.
 > Portare fuori la spazzatura | d7
 # Tipp
 
@@ -618,7 +618,7 @@
 
 531 Dove butto la vecchia pittura?
 ~ smaltire la vernice | barattoli di pittura avanzata | resti di colore
-= I resti liquidi e le vernici portali all’isola ecologica o alla raccolta di rifiuti pericolosi. In Germania la pittura da muro del tutto secca di solito va nell’indifferenziato.
+= I resti liquidi e le vernici portali all’isola ecologica o alla raccolta di rifiuti pericolosi. Non versarla mai nel lavandino.
 > Andare all’isola ecologica | i7
 # Tipp
 
@@ -870,7 +870,7 @@
 
 1115 Quando si accende il riscaldamento?
 ~ accendere i termosifoni | inizio dei mesi freddi | riscaldamento da quando
-= In Germania di solito si scalda da ottobre ad aprile. Accendi se in casa resta a lungo sotto circa 18 gradi, altrimenti può formarsi la muffa.
+= In Italia le date dipendono dalla zona: a Milano dal 15 ottobre al 15 aprile, a Roma dal primo novembre al 15 aprile. In casa bastano circa 20 gradi. Il Comune può cambiare le date.
 > Preparare il riscaldamento per l’inverno | y10-01
 # Tipp
 
@@ -882,7 +882,7 @@
 
 1117 Conviene un pannello solare da balcone?
 ~ fotovoltaico da balcone | mini impianto solare | pannelli solari sul balcone
-= Spesso sì, se il balcone ha molto sole e di giorno si usa corrente. In Germania sono permessi fino a 800 watt all’inverter. Devi solo registrarlo in breve nel registro degli impianti.
+= Spesso sì, se il balcone prende molto sole e usi corrente di giorno. In Italia fino a 800 watt basta una comunicazione semplice al distributore. Avvisa anche il condominio.
 > Registrare il pannello da balcone | i7
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
 
@@ -894,13 +894,13 @@
 
 1119 Da che ora bisogna fare silenzio di notte?
 ~ orario del silenzio | silenzio notturno | musica alta fino a che ora
-= In Germania di solito dalle 22 alle 6. Di domenica e nei festivi c’è silenzio tutto il giorno. I dettagli li fissano Land, comune e regolamento di casa. Musica e apparecchi si devono sentire solo da te.
+= In Italia decidono Comune e regolamento di condominio: spesso dalle 22 o 23 alle 7 o 8 e nel primo pomeriggio, circa dalle 13 alle 16. Chiedi all'amministratore.
 > Leggere il regolamento di casa | i3
 # Tipp
 
 1120 Cosa faccio con i vicini rumorosi?
 ~ vicini che fanno rumore | musica alta dei vicini | lite con il vicino
-= Parlaci prima con gentilezza, spesso non lo sanno. Se non serve, scrivi un diario dei rumori e avvisa il proprietario. In Germania con forte rumore di notte puoi chiamare l’ufficio comunale o la polizia.
+= Parlaci prima con gentilezza, spesso non lo sanno. Se non serve, scrivi un diario dei rumori e avvisa il proprietario. Con forte rumore di notte puoi chiamare la polizia locale.
 > Parlare con il vicino | i1
 # Tipp
 
@@ -1074,7 +1074,7 @@
 
 1729 Quanta corrente consuma una famiglia?
 ~ consumo medio di elettricità | kwh all’anno | consumo di luce per una persona
-= In Germania circa 1500 chilowattora all’anno da soli, 2500 in due e 4000 in quattro, senza acqua calda elettrica. Il tuo valore è sull’ultima bolletta della luce.
+= Circa 1500 chilowattora all’anno da soli, 2500 in due e 4000 in quattro, senza acqua calda elettrica. Il tuo valore è sull’ultima bolletta della luce.
 > Leggere il contatore della luce | m1
 # Tipp
 
@@ -1122,7 +1122,7 @@
 
 1942 Quali assicurazioni mi servono davvero?
 ~ polizze importanti | assicurazione responsabilità civile | assicurazioni inutili o utili
-= In Germania la responsabilità civile privata è importante per tutti e costa spesso meno di 100 euro all’anno. Chi lavora dovrebbe pensare all’invalidità. Quella sui mobili conviene se ricomprare tutto ti peserebbe molto.
+= Obbligatoria è quella dell'auto. Molto utile è la responsabilità civile della famiglia, che costa poco, e quella sulla casa. Se altri vivono del tuo stipendio, pensa a una polizza vita.
 > Controllare le assicurazioni | m12
 # Tipp
 
@@ -1134,7 +1134,7 @@
 
 1944 Come proteggo la casa dai ladri?
 ~ furto in casa | sono entrati i ladri | sicurezza della casa
-= Chiudi sempre a chiave, non lasciare finestre a ribalta e usa luci con timer. In Germania la polizia consiglia gratis. Se sono entrati i ladri non toccare niente, chiama lì il 110 e blocca le carte al 116 116.
+= Chiudi sempre a chiave, non lasciare finestre a ribalta e usa luci con timer. Se sono entrati i ladri, non toccare niente, chiama il 112 e blocca le carte in banca.
 > -
 # Tipp
 
@@ -1152,7 +1152,7 @@
 
 1947 Quanto costa un lavaggio in lavatrice?
 ~ consumo della lavatrice | lavare costa quanto | programma eco lavatrice conviene
-= In Germania circa 50–80 centesimi a 40 gradi, con corrente, acqua e detersivo. Il programma eco dura di più ma fa risparmiare molto. Un’asciugatrice con pompa di calore consuma circa come due lavaggi.
+= Circa 50 a 80 centesimi a 40 gradi, con corrente, acqua e detersivo. Il programma eco dura di più ma fa risparmiare molto. Nelle ore serali o nel fine settimana spesso costa ancora meno.
 > -
 # Tipp
 

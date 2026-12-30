@@ -138,13 +138,13 @@
 
 951 ¿Cuánto cuesta tener un perro?
 ~ gastos de un perro | adoptar un perro precio | perro al mes dinero
-= En Alemania cuenta con unos 1.200 a 1.350 euros al año para comida, impuesto, seguro y prevención, algo más de 100 euros al mes. Se suma el veterinario. En la protectora cuesta allí unos 300 a 550 euros.
+= Cuenta con unos 800 a 1.500 euros al año para comida, seguro, vacunas y antiparasitarios, más si es grande. Las urgencias van aparte. Adoptar en una protectora cuesta mucho menos que comprar.
 > Guardar dinero para el perro | m1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
 
 952 ¿Cuánto cuesta tener un gato?
 ~ gastos de un gato | adoptar un gato precio | gato al mes dinero
-= En Alemania cuenta con unos 800 euros al año para comida, arena y prevención, casi 70 euros al mes. Se suman el veterinario y una vez de 200 a 500 euros para el equipo.
+= Cuenta con unos 500 a 900 euros al año para comida, arena y vacunas. Se suman las visitas imprevistas al veterinario y, al principio, el equipo y la esterilización.
 > Guardar dinero para el gato | m1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
 
@@ -228,7 +228,7 @@
 
 966 ¿Cuándo se castra a un gato?
 ~ esterilizar gata | castrar al gato precio | gata en celo
-= Mejor cerca de la madurez sexual, a menudo con unos seis meses. Tu veterinario te dice el momento exacto. En Alemania cuesta unos 150 a 300 euros.
+= Mejor cerca de la madurez sexual, a menudo con unos seis meses. Tu veterinario te dice el momento exacto. Pregunta antes el precio, algunas protectoras ayudan.
 > Pedir cita para castrar | i7
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/kastration-von-katzen/
 
@@ -246,7 +246,7 @@
 
 969 ¿Se puede dejar al perro en el coche en verano?
 ~ perro encerrado en un coche | perro en el coche con calor | vi un perro dentro de un coche al sol
-= No, ni un momento ni con la ventanilla abierta. Un coche al sol se vuelve mortal muy rápido. Si ves un animal en apuros, busca al dueño y llama a la policía, en Alemania al 110.
+= No, ni un momento ni con la ventanilla abierta. Un coche al sol se vuelve mortal muy rápido. Si ves un animal en apuros, busca al dueño y llama al 112.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
 
@@ -348,7 +348,7 @@
 
 986 ¿Cómo registro a mi mascota?
 ~ registrar el chip | dar de alta al perro | registro de animales
-= El veterinario le pone el chip y luego apuntas el número en un registro de mascotas, en Alemania gratis por ejemplo en FINDEFIX. El chip solo no basta. Cambia allí tu dirección si te mudas.
+= El veterinario le pone el chip y lo inscribe en el registro de tu comunidad autónoma. En España es obligatorio para perros, gatos y hurones. Si te mudas, cambia allí tu dirección y teléfono.
 > Registrar a la mascota | i7
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
 
@@ -480,7 +480,7 @@
 
 1646 ¿Qué necesito para un cachorro?
 ~ adoptar un perro qué comprar | primer perro | cosas para un cachorro
-= Cama, dos cuencos, comida de cachorro, correa con arnés, juguetes, bolsas para la caca y un transportín para el coche. Piensa en veterinario y seguro, y en Alemania en el impuesto para perros.
+= Cama, dos cuencos, comida de cachorro, correa con arnés, juguetes, bolsas para la caca y un transportín para el coche. Piensa en veterinario, chip y seguro.
 > Dar de alta al perro | i7
 # Tipp
 
@@ -510,7 +510,7 @@
 
 1978 ¿Cuánto cuesta un seguro para mascotas?
 ~ seguro para perros | seguro veterinario | seguro para gatos
-= En Alemania, para un gato a menudo desde 15 euros y para un perro desde 30 euros al mes, solo operaciones más barato. Cuanto mayor el animal, más caro. El seguro de responsabilidad civil para perros es obligatorio en muchas zonas.
+= Depende de la edad, la raza y lo que cubra. En España, el de responsabilidad civil para perros cuesta a menudo menos de 50 euros al año; con veterinario incluido, bastante más.
 > Comparar seguros para mascotas | i7
 # Tipp
 

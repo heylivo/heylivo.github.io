@@ -138,13 +138,13 @@
 
 951 Combien coûte un chien ?
 ~ prix d’un chien | budget chien par mois | adopter un chien au refuge prix
-= Comptez en Allemagne environ 1 200 à 1 350 euros par an pour nourriture, taxe, assurance et prévention, donc un peu plus de 100 euros par mois, plus le vétérinaire. Au refuge, un chien coûte environ 300 à 550 euros.
+= Comptez environ 1 000 à 1 500 euros par an pour la nourriture, les vaccins, les antiparasitaires et l'assurance, plus pour un grand chien. Les soins imprévus s'ajoutent.
 > Mettre de l’argent de côté pour le chien | m1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
 
 952 Combien coûte un chat ?
 ~ prix d’un chat | budget chat par mois | adopter un chat coût
-= Comptez environ 800 euros par an pour nourriture, litière et prévention, donc presque 70 euros par mois. S’y ajoutent le vétérinaire et une fois 200 à 500 euros d’équipement.
+= Comptez environ 600 à 1 000 euros par an pour la nourriture, la litière et les vaccins. S'ajoutent les soins imprévus et, au début, le matériel et la stérilisation.
 > Mettre de l’argent de côté pour le chat | m1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
 
@@ -246,7 +246,7 @@
 
 969 Peut-on laisser un chien dans la voiture en été ?
 ~ chien enfermé dans une voiture | chien dans la voiture au soleil | chien coup de chaleur voiture
-= Non, même pas un instant et même fenêtre ouverte. Au soleil, une voiture devient vite mortellement chaude. Si vous voyez un animal en danger, cherchez le maître et appelez la police, le 110 en Allemagne.
+= Non, même pas un instant et même fenêtre ouverte. Au soleil, une voiture devient vite mortellement chaude. Si vous voyez un animal en danger, cherchez le maître et appelez la police au 17.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
 
@@ -342,13 +342,13 @@
 
 985 Que faire si mon chat ou mon chien s’est enfui ?
 ~ mon chat a disparu | mon chien s’est sauvé | animal perdu | je ne retrouve plus mon chat
-= Cherchez d’abord tout près et demandez aux voisins. Prévenez le refuge, la police et le registre d’animaux, en Allemagne par exemple FINDEFIX. Collez des affiches avec photo.
+= Cherchez d’abord tout près et demandez aux voisins. Prévenez le refuge, la police et l’I-CAD. Collez des affiches avec photo.
 > Appeler le refuge | i1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
 
 986 Comment enregistrer mon animal ?
 ~ registre des animaux | enregistrer la puce de mon chien | puce déclaration
-= Faites pucer l’animal chez le vétérinaire, puis inscrivez le numéro gratuitement dans un registre, en Allemagne par exemple FINDEFIX. La puce seule ne suffit pas. Changez-y votre adresse si vous déménagez.
+= Le vétérinaire pose la puce et enregistre l'animal à l'I-CAD. En France, c'est obligatoire pour les chiens et les chats. Si vous déménagez, changez-y votre adresse.
 > Enregistrer l’animal | i7
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
 
@@ -480,7 +480,7 @@
 
 1646 De quoi ai-je besoin pour un chiot ?
 ~ adopter un chiot liste | accueillir un chiot | équipement pour chiot
-= Panier, deux gamelles, nourriture pour chiot, laisse et harnais, jouets, sacs à crottes et une caisse pour la voiture. Pensez au vétérinaire, à l’assurance et, en Allemagne, à la taxe sur les chiens.
+= Panier, deux gamelles, nourriture pour chiot, laisse et harnais, jouets, sacs à crottes et une caisse pour la voiture. Pensez au vétérinaire, à la puce obligatoire et à l’assurance.
 > Déclarer le chien aux impôts | i7
 # Tipp
 
@@ -510,7 +510,7 @@
 
 1978 Combien coûte une assurance pour animaux ?
 ~ assurance chien | assurance chat | mutuelle pour animaux
-= Pour un chat, souvent dès 15 euros, pour un chien dès 30 euros par mois ; moins cher pour les opérations seules. Plus l’animal est vieux, plus c’est cher. En Allemagne, la responsabilité civile du chien est obligatoire dans beaucoup de Länder.
+= Souvent de 10 à 30 euros par mois pour un chat et de 15 à 60 pour un chien, selon l'âge, la race et le remboursement. Regardez bien le plafond annuel et les délais de carence.
 > Comparer les assurances pour animaux | i7
 # Tipp
 

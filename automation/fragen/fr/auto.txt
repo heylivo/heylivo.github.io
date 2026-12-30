@@ -78,7 +78,7 @@
 
 188 Combien d’antigel dans le lave-glace ?
 ~ antigel lave-glace | lave-glace gelé | mélange lave-glace hiver
-= Cela dépend du produit, le mélange est indiqué sur la bouteille. En Allemagne, selon la région, il devrait protéger jusqu’à moins 25 degrés.
+= Cela dépend du produit, le dosage est sur le bidon. Choisissez-le selon la nuit la plus froide de votre région. Pour la montagne, visez une protection jusqu'à environ moins 20 degrés.
 > Ajouter de l’antigel | y11-01
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
 
@@ -192,7 +192,7 @@
 
 1954 Que faire après avoir heurté un animal sauvage ?
 ~ collision avec un sanglier | j’ai percuté un chevreuil | accident avec un animal
-= Feux de détresse, gilet et triangle, puis appelez la police, le 110 en Allemagne. Ne touchez pas l’animal et ne l’emportez pas. Demandez une attestation pour l’assurance.
+= Feux de détresse, gilet et triangle, puis appelez la gendarmerie ou la police au 17 ou au 112. Ne touchez pas l'animal. Prévenez votre assurance dans les cinq jours.
 > Déclarer l’accident avec un animal à l’assurance | i1
 # Tipp
 

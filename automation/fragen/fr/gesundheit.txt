@@ -1,12 +1,12 @@
 60 Quel est le numéro d’urgence ?
 ~ numéro des secours | appeler les pompiers | numéro de la police | appeler le samu
-= Le 112 pour les pompiers et les secours, dans toute l’UE et gratuit. En Allemagne, la police répond au 110.
+= Le 112, dans toute l'UE et gratuit. En France aussi directement : le 15 pour le SAMU, le 18 pour les pompiers, le 17 pour la police, et le 114 par SMS. Dites où vous êtes et ce qui se passe.
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
 62 Que faire si j'ai perdu ma carte bancaire ?
 ~ j'ai perdu ma carte bancaire | on m'a volé ma carte | faire opposition | j'ai perdu ma carte de crédit | bloquer ma carte
-= Bloquez-la tout de suite dans l'application de la banque ou en appelant votre banque. En Allemagne, il y a aussi le 116 116 jour et nuit. En cas de vol, prévenez aussi la police.
+= Faites opposition tout de suite dans l'appli ou auprès de votre banque. En France, le 0 892 705 705 répond jour et nuit. En cas de vol, portez aussi plainte.
 > -
 # Sparkasse | https://www.sparkasse.de/service/karte-sperren.html
 
@@ -36,7 +36,7 @@
 
 103 Tous les combien aller chez le dentiste ?
 ~ contrôle chez le dentiste | visite chez le dentiste combien de fois | dentiste une fois par an
-= Pour un contrôle, en général une à deux fois par an. En Allemagne, la date annuelle compte pour votre carnet de bonus.
+= Pour un contrôle, en général une à deux fois par an. Si vous avez mal ou si vos gencives saignent, allez-y plus tôt.
 > Contrôle chez le dentiste | m6
 # Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
 
@@ -120,7 +120,7 @@
 
 705 Que faire quand on saigne du nez ?
 ~ je saigne du nez | saignement de nez | arrêter un saignement de nez
-= Asseyez-vous droit, penchez un peu la tête en avant et pincez fort les narines quelques minutes. Si cela continue, il faut un médecin, en Allemagne par exemple au 116117.
+= Asseyez-vous droit, penchez un peu la tête en avant et pincez fort les narines quelques minutes. Si cela continue, plus de 20 minutes, il faut un médecin.
 > Appeler le médecin | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
 
@@ -702,7 +702,7 @@
 
 1663 Comment reconnaître une dépression ?
 ~ dépression | je suis déprimé | je n’ai plus envie de rien | toujours triste
-= Si pendant au moins deux semaines vous êtes très abattu, sans joie ni force. C’est une maladie qui se soigne bien, parlez à un médecin. En Allemagne, une écoute existe jour et nuit au 0800 1110111 ; en urgence, le 112.
+= Si pendant au moins deux semaines vous êtes très abattu, sans joie ni force. C’est une maladie qui se soigne bien, parlez à un médecin. En France, on vous écoute jour et nuit au 3114 ; en urgence, le 15 ou le 112.
 > -
 # gesund.bund.de | https://gesund.bund.de/depression
 

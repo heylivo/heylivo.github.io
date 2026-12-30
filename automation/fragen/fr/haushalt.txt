@@ -600,7 +600,7 @@
 
 528 Comment trier les déchets ?
 ~ tri des déchets | poubelle jaune | carton de pizza dans quelle poubelle
-= En Allemagne : emballages dans la poubelle jaune, papier propre avec le papier, restes de cuisine dans les biodéchets, le reste aux ordures. Les cartons de pizza gras vont aux ordures.
+= En France : emballages et papiers propres dans le bac jaune, verre au conteneur à verre, restes de cuisine au compost ou aux biodéchets, et le reste aux ordures. Les couleurs varient selon la commune.
 > Sortir les poubelles | d7
 # Tipp
 
@@ -618,7 +618,7 @@
 
 531 Où jeter la vieille peinture ?
 ~ pots de peinture | reste de peinture | jeter du vernis
-= Les restes liquides et vernis vont à la déchetterie ou au camion des produits dangereux. En Allemagne, une peinture murale toute sèche peut en général aller aux ordures.
+= Les restes liquides et vernis vont à la déchetterie ou au camion des produits dangereux. Ne la versez jamais dans l’évier.
 > Aller à la déchetterie | i7
 # Tipp
 
@@ -870,7 +870,7 @@
 
 1115 Quand allumer le chauffage ?
 ~ allumer le chauffage | saison de chauffage | chauffage en octobre
-= En Allemagne, en général d’octobre à avril. Allumez quand il fait durablement moins de 18 degrés environ chez vous, sinon la moisissure peut venir.
+= En général de mi-octobre à mi-avril. Allumez quand il fait durablement moins de 18 degrés environ chez vous, sinon la moisissure peut venir. En immeuble, la copropriété décide de la date.
 > Vérifier le chauffage avant l’hiver | y10-01
 # Tipp
 
@@ -882,7 +882,7 @@
 
 1117 Un panneau solaire de balcon vaut-il la peine ?
 ~ panneau solaire balcon | kit solaire | produire son électricité sur le balcon
-= Souvent oui, si le balcon a beaucoup de soleil et que vous consommez le jour. En Allemagne, jusqu’à 800 watts à l’onduleur sont permis, il faut juste une courte inscription au registre officiel.
+= Souvent oui, si le balcon est bien ensoleillé et que vous consommez en journée. En France, il faut le déclarer à Enedis et demander l'accord de la copropriété ou du propriétaire.
 > Déclarer le panneau solaire | i7
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
 
@@ -894,7 +894,7 @@
 
 1119 À quelle heure commence le tapage nocturne ?
 ~ tapage nocturne | heures de silence | bruit après 22 heures | tondre le dimanche
-= En Allemagne, le silence vaut en général de 22 à 6 heures, et toute la journée le dimanche et les jours fériés. Région, commune et règlement de l’immeuble précisent. Musique et appareils ne doivent alors s’entendre que chez vous.
+= En France, on parle de tapage nocturne en général entre 22 h et 7 h. Un bruit gênant peut aussi être interdit en journée. La mairie fixe les heures pour le bricolage.
 > Lire le règlement de l’immeuble | i3
 # Tipp
 
@@ -1122,7 +1122,7 @@
 
 1942 Quelles assurances me faut-il vraiment ?
 ~ assurances utiles | responsabilité civile | assurance habitation utile
-= En Allemagne, une responsabilité civile privée est importante pour tous, souvent moins de 100 euros par an. Si vous travaillez, pensez à l’assurance invalidité. L’assurance du mobilier vaut la peine si tout racheter vous serait dur.
+= En France, la responsabilité civile est essentielle, elle est souvent incluse dans l'assurance habitation, obligatoire pour les locataires. Il faut aussi assurer la voiture. Une mutuelle aide pour la santé.
 > Vérifier les assurances | m12
 # Tipp
 
@@ -1134,7 +1134,7 @@
 
 1944 Comment protéger mon logement des cambrioleurs ?
 ~ cambriolage | on a cambriolé ma maison | sécuriser ma porte
-= Fermez toujours à clé, ne laissez aucune fenêtre entrouverte et mettez une lampe sur minuterie. La police conseille gratuitement. En cas de cambriolage en Allemagne : ne rien toucher, appeler le 110 et bloquer les cartes au 116 116.
+= Fermez toujours à clé, ne laissez aucune fenêtre entrouverte et mettez une lampe sur minuterie. La police conseille gratuitement. En cas de cambriolage : ne rien toucher, appeler le 17 et faire opposition sur les cartes.
 > -
 # Tipp
 
@@ -1152,7 +1152,7 @@
 
 1947 Combien coûte une lessive ?
 ~ prix d’une machine | coût d’un lavage | le sèche-linge consomme combien
-= En Allemagne, environ 50 à 80 centimes à 40 degrés, avec électricité, eau et lessive. Le programme éco dure plus longtemps mais économise beaucoup. Un sèche-linge à pompe à chaleur consomme environ comme deux lavages.
+= Environ 50 à 80 centimes à 40 degrés, avec électricité, eau et lessive. Le programme éco dure plus longtemps mais économise beaucoup. À 30 degrés, c'est encore moins cher.
 > -
 # Tipp
 

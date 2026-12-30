@@ -108,7 +108,7 @@
 
 231 Bisogna mettere il microchip al gatto?
 ~ microchip gatto | far mettere il chip al gatto | gatto senza chip
-= In molti posti della Germania è obbligatorio per i gatti che escono, e aiuta sempre a ritrovarli. Registra il chip anche in un’anagrafe.
+= In alcune regioni italiane, come la Lombardia, è obbligatorio, e aiuta sempre a ritrovarlo. Registra il chip anche in un’anagrafe.
 > Far mettere il chip al gatto | i14
 # Stadt Heidelberg | https://www.heidelberg.de/katzenschutz
 
@@ -138,13 +138,13 @@
 
 951 Quanto costa un cane?
 ~ spese per un cane | costo mensile di un cane | prendere un cane al canile quanto costa
-= In Germania calcola circa 1200–1350 euro all’anno per cibo, tassa, assicurazione e prevenzione, cioè un po’ più di 100 euro al mese. In più ci sono le spese del veterinario. Dal rifugio un cane costa circa 300–550 euro.
+= Calcola circa 800 a 1.500 euro all'anno per cibo, vaccini, antiparassitari e assicurazione, di più per un cane grande. Le cure impreviste sono a parte. Dal canile costa pochissimo.
 > Mettere da parte soldi per il cane | m1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
 
 952 Quanto costa un gatto?
 ~ spese per un gatto | costo mensile di un gatto | prendere un gatto quanto costa
-= In Germania calcola circa 800 euro all’anno per cibo, lettiera e prevenzione, cioè quasi 70 euro al mese. In più ci sono il veterinario e una volta sola 200–500 euro per l’occorrente.
+= Calcola circa 500 a 900 euro all'anno per cibo, lettiera e vaccini. Si aggiungono le cure impreviste e, all'inizio, l'attrezzatura e la sterilizzazione.
 > Mettere da parte soldi per il gatto | m1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
 
@@ -228,7 +228,7 @@
 
 966 Quando conviene far castrare un gatto?
 ~ sterilizzare la gatta | castrazione gatto costo | gatto in calore
-= Meglio intorno alla maturità sessuale, spesso a circa sei mesi. Il veterinario ti dice il momento giusto. In Germania calcola circa 150–300 euro.
+= Meglio intorno alla maturità sessuale, spesso a circa sei mesi. Il veterinario ti dice il momento giusto. Chiedi prima il prezzo.
 > Prenotare la castrazione | i7
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/kastration-von-katzen/
 
@@ -240,13 +240,13 @@
 
 968 Il cane deve essere legato in auto?
 ~ trasportare il cane in macchina | cintura per cani | viaggiare in auto con il cane
-= Sì, il cane deve essere assicurato, in auto in Germania vale come carico. Usa un trasportino, una cintura con pettorina o una rete divisoria. Prevedi pause con acqua.
+= Sì, non deve disturbarti mentre guidi. Usa un trasportino, una cintura con pettorina o una rete divisoria. Prevedi pause con acqua.
 > Comprare la sicurezza auto per il cane | i3
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
 
 969 Si può lasciare un cane in auto d’estate?
 ~ cane chiuso in macchina al sole | cane in macchina con il caldo | ho visto un cane chiuso in auto
-= No, nemmeno per poco e nemmeno con il finestrino aperto. Un’auto al sole diventa presto mortale. Se vedi un animale in pericolo, cerca il proprietario e chiama la polizia, in Germania al 110.
+= No, nemmeno per poco e nemmeno con il finestrino aperto. Un’auto al sole diventa presto mortale. Se vedi un animale in pericolo, cerca il proprietario e chiama il 112.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
 
@@ -342,13 +342,13 @@
 
 985 Cosa faccio se il mio gatto o il mio cane è scappato?
 ~ ho perso il cane | gatto scomparso | il gatto non torna a casa | cane smarrito
-= Cerca prima nei dintorni e chiedi ai vicini. Segnalalo al rifugio, alla polizia e all’anagrafe degli animali, in Germania per esempio FINDEFIX. Appendi volantini con la foto.
+= Cerca prima nei dintorni e chiedi ai vicini. Segnalalo al rifugio, alla polizia e all’anagrafe degli animali. Appendi volantini con la foto.
 > Chiedere al rifugio | i1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
 
 986 Come registro il mio animale?
 ~ anagrafe canina | registrare il microchip | iscrivere il gatto all’anagrafe
-= Fai mettere il chip dal veterinario e registra poi il numero, in Germania gratis per esempio su FINDEFIX. Il chip da solo non basta. Se cambi casa, aggiorna lì l’indirizzo.
+= Il veterinario mette il chip e registra il cane all'anagrafe degli animali d'affezione. In Italia è obbligatorio per i cani, per i gatti in alcune regioni. Se cambi casa, aggiorna l'indirizzo.
 > Registrare l’animale | i7
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
 
@@ -480,7 +480,7 @@
 
 1646 Cosa mi serve per un cucciolo di cane?
 ~ arriva un cagnolino | adottare un cane cosa comprare | occorrente per il cucciolo
-= Cuccia, due ciotole, cibo per cuccioli, guinzaglio con pettorina, giochi, sacchetti e un trasportino per l’auto. In Germania pensa a veterinario, assicurazione e alla tassa sui cani.
+= Cuccia, due ciotole, cibo per cuccioli, guinzaglio con pettorina, giochi, sacchetti e un trasportino per l’auto. Pensa a veterinario, chip e assicurazione.
 > Registrare il cane per la tassa | i7
 # Tipp
 
@@ -510,7 +510,7 @@
 
 1978 Quanto costa un’assicurazione per animali?
 ~ polizza per il cane | assicurazione sanitaria gatto | assicurare il cane
-= In Germania per un gatto spesso da 15 euro, per un cane da 30 euro al mese, solo operazioni meno. Più l’animale è vecchio, più costa. L’assicurazione di responsabilità per cani è obbligatoria in molti Länder.
+= Dipende da età, razza e copertura. La sola responsabilità civile costa poco, spesso meno di 100 euro all'anno; con le spese veterinarie di più. Più l'animale è vecchio, più costa.
 > Confrontare l’assicurazione per animali | i7
 # Tipp
 

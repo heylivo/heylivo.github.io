@@ -138,13 +138,13 @@
 
 951 How much does a dog cost?
 ~ cost of a dog | dog costs per month | how expensive is a dog | can i afford a dog
-= In Germany about 1,200 to 1,350 euros a year for food, tax, insurance and check-ups, so a good 100 euros a month. Vet bills come on top. A dog from a shelter costs about 300 to 550 euros.
+= Roughly 1,000 to 1,800 pounds or dollars a year for food, insurance and check-ups, more for a big dog. Vet bills come on top. A dog from a shelter costs much less than one from a breeder.
 > Set money aside for the dog | m1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
 
 952 How much does a cat cost?
 ~ cost of a cat | cat costs per month | how expensive is a cat | can i afford a cat
-= In Germany about 800 euros a year for food, litter and check-ups, so nearly 70 euros a month. Vet bills come on top, plus 200 to 500 euros once for equipment.
+= Roughly 600 to 1,200 pounds or dollars a year for food, litter, insurance and check-ups. Vet bills come on top, plus once a couple of hundred for equipment.
 > Set money aside for the cat | m1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
 
@@ -228,7 +228,7 @@
 
 966 When should a cat be neutered?
 ~ neuter a cat | spay my cat | castrate a cat | when to spay a cat | cost of neutering a cat
-= Best around sexual maturity, often at about six months. Your vet will tell you the right time. In Germany it costs about 150 to 300 euros.
+= Best around sexual maturity, often at about six months. Your vet will tell you the right time. Ask for the price beforehand, some charities help with the cost.
 > Make the neutering appointment | i7
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/kastration-von-katzen/
 
@@ -510,7 +510,7 @@
 
 1978 How much does pet insurance cost?
 ~ pet insurance | dog insurance cost | cat insurance | is pet insurance worth it
-= In Germany often from 15 euros a month for a cat and 30 for a dog, surgery-only cover is cheaper. The older the pet, the more it costs.
+= Often from about 10 to 15 pounds or dollars a month for a cat and 20 to 40 for a dog. Accident-only cover is cheaper. The older the pet, the more it costs, so compare early.
 > Compare pet insurance | i7
 # Tipp
 

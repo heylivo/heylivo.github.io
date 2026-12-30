@@ -1,12 +1,12 @@
 60 Qual è il numero di emergenza?
 ~ chiamare l’ambulanza | numero dei pompieri | chi chiamo in caso di emergenza | numero della polizia | che numero ha il pronto soccorso | numero di emergenza
-= Il 112 per pompieri e ambulanza, in tutta l’UE e gratis. La polizia in Germania risponde al 110.
+= Il 112, per ambulanza, pompieri e polizia, in tutta l'UE e gratis. In Italia rispondono anche il 118 per l'ambulanza e il 115 per i vigili del fuoco. Di' dove sei e che cosa è successo.
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
 62 Cosa faccio se ho perso la carta della banca?
 ~ ho perso la carta della banca | mi hanno rubato la carta | bloccare la carta | ho perso la carta di credito | ho perso il bancomat
-= Bloccala subito nell'app della banca o telefonando alla tua banca. In Germania c'è anche il 116 116, giorno e notte. Se te l'hanno rubata, avvisa anche la polizia.
+= Bloccala subito nell'app della banca o chiamando il numero verde della tua banca, attivo giorno e notte. Controlla gli ultimi movimenti. Se è stata rubata, fai anche denuncia.
 > -
 # Sparkasse | https://www.sparkasse.de/service/karte-sperren.html
 
@@ -36,7 +36,7 @@
 
 103 Ogni quanto si va dal dentista?
 ~ controllo dal dentista | visita dentistica ogni quanto | quando andare dal dentista
-= Per il controllo di solito una o due volte all’anno. In Germania la visita annuale conta per il libretto bonus.
+= Per il controllo di solito una o due volte all’anno. Se hai dolore o ti sanguinano le gengive, vai prima.
 > Controllo dal dentista | m6
 # Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
 
@@ -120,7 +120,7 @@
 
 705 Cosa fare con il sangue dal naso?
 ~ mi esce sangue dal naso | epistassi | naso che sanguina
-= Siediti dritto, piega un po’ la testa in avanti e stringi forte le narici per qualche minuto. Se sanguina ancora, serve un medico, in Germania per esempio al 116117.
+= Siediti dritto, piega un po’ la testa in avanti e stringi forte le narici per qualche minuto. Se sanguina ancora, dopo 20 minuti, serve un medico.
 > Chiamare il medico | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
 
@@ -702,7 +702,7 @@
 
 1663 Come riconosco una depressione?
 ~ sono depresso | sono sempre triste | non ho voglia di niente | sintomi depressione
-= Se per almeno due settimane sei molto giù, senza gioia e senza forze. È una malattia e si cura bene, parla con un medico. In Germania puoi parlare con qualcuno sempre allo 0800 1110111, in emergenza al 112.
+= Se per almeno due settimane sei molto giù, senza gioia e senza forze. È una malattia e si cura bene, parla con un medico. In Italia puoi parlare con Telefono Amico allo 02 2327 2327, in emergenza chiama il 112.
 > -
 # gesund.bund.de | https://gesund.bund.de/depression
 

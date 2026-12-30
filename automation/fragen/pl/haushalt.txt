@@ -600,7 +600,7 @@
 
 528 Jak segregować śmieci?
 ~ segregacja odpadów | do którego pojemnika | karton po pizzy gdzie wyrzucić
-= W Niemczech opakowania do żółtego pojemnika, czysty papier do makulatury, odpadki kuchenne do bio, reszta do zmieszanych. Tłuste kartony po pizzy też do zmieszanych.
+= W Polsce: żółty na plastik i metal, niebieski na papier, zielony na szkło, brązowy na bio, a czarny na resztę. Tłuste kartony po pizzy wrzuć do zmieszanych.
 > Wynieść śmieci | d7
 # Tipp
 
@@ -882,7 +882,7 @@
 
 1117 Czy opłaca się elektrownia balkonowa?
 ~ panele na balkonie | fotowoltaika balkonowa | panel słoneczny na balkon
-= Często tak, gdy balkon ma dużo słońca i w dzień zużywasz prąd. W Niemczech falownik może mieć do 800 watów. Musisz tylko krótko wpisać ją do rejestru Marktstammdatenregister.
+= Często tak, jeśli balkon ma dużo słońca, a prąd zużywasz w dzień. Zapytaj wcześniej operatora sieci o zgłoszenie, a spółdzielnię lub właściciela o zgodę.
 > Zgłosić elektrownię balkonową | i7
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
 
@@ -894,7 +894,7 @@
 
 1119 Kiedy jest cisza nocna?
 ~ cisza nocna od której | do której można hałasować | wiercenie w niedzielę
-= W Niemczech zwykle od 22 do 6. W niedziele i święta cisza obowiązuje cały dzień. Szczegóły ustala land, gmina i regulamin domu. Muzykę i urządzenia ma być wtedy słychać tylko u ciebie.
+= W Polsce cisza nocna trwa zwykle od 22 do 6. Szczegóły są w regulaminie budynku. Głośne remonty najlepiej robić w dni robocze za dnia.
 > Zajrzeć do regulaminu domu | i3
 # Tipp
 
@@ -1122,7 +1122,7 @@
 
 1942 Jakie ubezpieczenia są naprawdę potrzebne?
 ~ ubezpieczenia | czy potrzebuję ubezpieczenia | ubezpieczenie mieszkania
-= W Niemczech prywatne OC jest ważne dla wszystkich, często kosztuje poniżej 100 euro rocznie. Kto pracuje, niech pomyśli o ubezpieczeniu od niezdolności do pracy. Mienie warto ubezpieczyć, gdy kupno od nowa byłoby ciężkie.
+= Obowiązkowe jest OC samochodu. Przydaje się ubezpieczenie mieszkania z OC w życiu prywatnym, kosztuje zwykle niewiele. Jeśli ktoś żyje z twojej pensji, pomyśl o polisie na życie.
 > Sprawdzić ubezpieczenia | m12
 # Tipp
 
@@ -1134,7 +1134,7 @@
 
 1944 Jak zabezpieczyć mieszkanie przed włamaniem?
 ~ włamanie do mieszkania | włamali się do mnie | ochrona przed złodziejami
-= Zawsze zamykaj na klucz, nie zostawiaj uchylonych okien i włączaj światło zegarem. W Niemczech policja doradza za darmo. Po włamaniu nic nie dotykaj, dzwoń pod 110 i zablokuj karty pod 116 116.
+= Zawsze zamykaj na klucz, nie zostawiaj uchylonych okien i włączaj światło zegarem. Po włamaniu niczego nie dotykaj, zadzwoń pod 112 i zastrzeż karty w banku.
 > -
 # Tipp
 
@@ -1152,7 +1152,7 @@
 
 1947 Ile kosztuje jedno pranie?
 ~ koszt prania | ile prądu bierze pralka | program eco
-= Około 50 do 80 centów przy 40 stopniach, z prądem, wodą i proszkiem. Program eco trwa dłużej, ale dużo oszczędza. Suszarka z pompą ciepła bierze mniej więcej tyle prądu co dwa prania.
+= Około 2 do 3 złotych przy 40 stopniach, z prądem, wodą i proszkiem. Program eco trwa dłużej, ale dużo oszczędza. Suszarka z pompą ciepła bierze mniej więcej tyle prądu co dwa prania.
 > -
 # Tipp
 

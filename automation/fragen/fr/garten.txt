@@ -12,7 +12,7 @@
 
 125 Quand planter les tomates dehors ?
 ~ planter des tomates | repiquer les tomates | tomates au jardin quand | quand planter les tomates
-= En Allemagne, seulement après les Saints de Glace, donc à partir de mi-mai. Les tomates ne supportent pas le gel.
+= Après les Saints de Glace, donc à partir de mi-mai, dans le Sud dès avril. Les tomates ne supportent pas le gel.
 > Planter les tomates | y05-16
 # Heidelberg24 | https://www.heidelberg24.de/ratgeber/die-eisheiligen-2026-abhaerten-tomaten-pflanzen-wann-koennen-sie-ins-freie-zr-94274885.html
 
@@ -348,19 +348,19 @@
 
 588 Quelle est la saison des fraises ?
 ~ saison des fraises | fraises quand
-= En Allemagne, en général de mi-mai à fin juillet.
+= En France, d'avril à début juillet environ, un peu plus tôt dans le Sud. La gariguette arrive parmi les premières.
 > Cueillir des fraises | y05-20
 # Tipp
 
 589 Quelle est la saison des asperges ?
 ~ saison des asperges | asperges quand
-= En Allemagne, d’environ mi-avril au 24 juin, la Saint-Jean.
+= En France, d'avril à juin environ, un peu plus tôt dans le Sud.
 > Acheter des asperges | y04-20
 # Tipp
 
 590 Quelle est la saison des cerises ?
 ~ saison des cerises | floraison des cerisiers
-= Les cerises mûres, en général de juin à début août. Les arbres fleurissent en avril et mai.
+= En France, de mi-mai à juillet environ. Les cerisiers fleurissent en mars et avril.
 > Cueillir des cerises | y06-15
 # Tipp
 
@@ -480,7 +480,7 @@
 
 1201 Quand tailler les arbustes ?
 ~ tailler le forsythia | tailler le lilas | tailler une haie
-= Ceux qui fleurissent au printemps, comme forsythia et lilas, juste après la floraison ; ceux d’été, comme le buddleia, en février ou mars. En Allemagne, les fortes tailles sont interdites de mars à septembre, les légères non.
+= Ceux qui fleurissent au printemps, comme forsythia et lilas, juste après la floraison ; ceux d'été, comme le buddleia, en février ou mars. Évitez les fortes tailles de mi-mars à fin juillet, pour les nids.
 > Tailler le buddleia | y02-20
 # Tipp
 

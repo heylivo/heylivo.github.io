@@ -600,7 +600,7 @@
 
 528 Como separo bem o lixo?
 ~ reciclar | em que contentor vai | caixa de pizza contentor
-= Na Alemanha: embalagens no contentor amarelo, papel limpo no do papel, restos de cozinha no orgânico e o resto no lixo normal. As caixas de pizza com gordura vão para o normal.
+= Em Portugal: embalagens no amarelo, papel e cartão no azul, vidro no verde, restos de comida no castanho e o resto no lixo comum. Caixas de pizza com gordura não vão no azul.
 > Levar o lixo | d7
 # Tipp
 
@@ -870,7 +870,7 @@
 
 1115 Quando se liga o aquecimento?
 ~ ligar o aquecimento | época do aquecimento
-= Na Alemanha é habitual de outubro a abril. Ligue-o se em casa houver sempre menos de uns 18 graus, senão pode aparecer bolor.
+= Em Portugal, quase sempre de novembro a março. Ligue-o se em casa houver sempre menos de uns 18 graus, senão pode aparecer bolor.
 > Rever o aquecimento | y10-01
 # Tipp
 
@@ -882,7 +882,7 @@
 
 1117 Compensa um painel solar na varanda?
 ~ painéis solares na varanda | kit solar | energia solar em casa
-= Muitas vezes sim, se a varanda tem muito sol e gasta luz de dia. Na Alemanha são permitidos até 800 watts no inversor. Lá só tem de o inscrever num registo oficial.
+= Muitas vezes sim, se a varanda tiver muito sol e gastar luz de dia. Em Portugal, sistemas pequenos até 700 watts sem injeção na rede não precisam de registo. Fale com o condomínio.
 > Registar o painel solar | i7
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
 
@@ -894,7 +894,7 @@
 
 1119 A que horas começa o silêncio noturno?
 ~ horas de silêncio | até que horas posso fazer barulho | pôr música à noite
-= Na Alemanha quase sempre das 22 às 6 horas, e aos domingos e feriados o dia todo. Os pormenores fixam-nos região, município e regras do prédio. Noutros países pode ser diferente.
+= Em Portugal o descanso noturno vai das 23 às 7 horas. Obras barulhentas em casa só nos dias úteis entre as 8 e as 20 horas. Veja também o regulamento do condomínio.
 > Ver as regras do prédio | i3
 # Tipp
 
@@ -1074,7 +1074,7 @@
 
 1729 Quanta eletricidade gasta uma casa?
 ~ consumo de luz por ano | quilowatts por ano | gasto muita luz
-= Na Alemanha, mais ou menos 1.500 quilowatts-hora por ano uma pessoa, 2.500 duas e 4.000 quatro, sem água quente elétrica. O seu valor está na última fatura da luz.
+= Mais ou menos 1.500 quilowatts-hora por ano uma pessoa, 2.500 duas e 4.000 quatro, sem água quente elétrica. O seu valor está na última fatura da luz.
 > Ler o contador da luz | m1
 # Tipp
 
@@ -1122,7 +1122,7 @@
 
 1942 De que seguros preciso mesmo?
 ~ seguros importantes | que seguro faço | o seguro do recheio é preciso
-= Na Alemanha, o de responsabilidade civil é importante para todos, muitas vezes custa menos de 100 euros por ano. Quem trabalha devia pensar no de incapacidade para o trabalho. O do recheio compensa se repor tudo lhe custasse muito.
+= Obrigatório é o do carro e, em prédios, o de incêndio. Muito útil é o da casa com responsabilidade civil. Se alguém depende do seu ordenado, pense num seguro de vida.
 > Rever os seguros | m12
 # Tipp
 
@@ -1134,7 +1134,7 @@
 
 1944 Como protejo a minha casa dos ladrões?
 ~ assaltaram-me a casa | evitar assaltos | segurança da casa
-= Feche sempre à chave, não deixe janelas entreabertas e ponha luz com temporizador. A polícia aconselha grátis. Se foi assaltado, não toque em nada, na Alemanha ligue para o 110 e bloqueie os cartões no 116 116.
+= Feche sempre à chave, não deixe janelas entreabertas e ponha luz com temporizador. A polícia aconselha grátis. Se foi assaltado, não toque em nada, chame a polícia e bloqueie os cartões no banco.
 > -
 # Tipp
 
@@ -1152,7 +1152,7 @@
 
 1947 Quanto custa pôr uma máquina de roupa?
 ~ preço de uma lavagem | gasto da máquina de secar
-= Na Alemanha uns 50 a 80 cêntimos a 40 graus, com luz, água e detergente. O programa eco demora mais, mas poupa muito. Uma máquina de secar com bomba de calor gasta mais ou menos a luz de duas lavagens.
+= Uns 40 a 70 cêntimos a 40 graus, com luz, água e detergente. O programa eco demora mais, mas poupa muito. À noite, com tarifa bi-horária, fica ainda mais barato.
 > -
 # Tipp
 

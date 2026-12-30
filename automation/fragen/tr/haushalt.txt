@@ -600,7 +600,7 @@
 
 528 Çöp nasıl doğru ayrılır?
 ~ geri dönüşüm | hangi çöp hangi kutuya | sarı çöp kutusu
-= Almanya'da: ambalaj sarı kutuya, temiz kâğıt kâğıda, mutfak artığı organiğe, gerisi normal çöpe. Yağlı pizza kutusu normal çöpe gider.
+= Türkiye'de kâğıt, plastik, cam ve metal geri dönüşüm kutusuna, çoğu yerde mavi, yemek artığı ve gerisi ayrı çöpe gider. Pil ve ilaç özel toplama noktasına. Belediyene sor.
 > Çöpü çıkar | d7
 # Tipp
 
@@ -870,7 +870,7 @@
 
 1115 Kalorifer ne zaman açılır?
 ~ ısıtma sezonu | kaloriferler ne zaman yanar | kombiyi ne zaman açmalı
-= Almanya'da genelde ekimden nisana kadar. Ev sürekli yaklaşık 18 derecenin altındaysa aç, yoksa küf olabilir.
+= Türkiye'de genelde ekim sonundan nisana kadar, doğuda daha uzun. Ev sürekli yaklaşık 18 derecenin altındaysa aç, yoksa küf olabilir.
 > Kaloriferi kontrol et | y10-01
 # Tipp
 
@@ -882,7 +882,7 @@
 
 1117 Balkona güneş paneli değer mi?
 ~ balkon güneş enerjisi | evde güneş paneli | balkonkraftwerk
-= Balkon çok güneş alıyor ve gündüz elektrik kullanıyorsan çoğu zaman evet. Almanya'da inverterde 800 vata kadar izin var. Orada yalnızca resmî kayda yazdırman yeter.
+= Balkon çok güneş alıyor ve elektriği gündüz kullanıyorsan çoğu zaman evet. Önce elektrik dağıtım şirketine ve apartman yönetimine izin gerekip gerekmediğini sor.
 > Güneş panelini kaydettir | i7
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
 
@@ -894,7 +894,7 @@
 
 1119 Gece sessizliği saat kaçta başlar?
 ~ kaça kadar gürültü yapılır | sessizlik saatleri | pazar günü matkap
-= Almanya'da genelde 22 ile 6 arası, pazar ve tatillerde bütün gün. Ayrıntıyı eyalet, belediye ve apartman kuralları belirler. Başka ülkelerde farklı olabilir.
+= Türkiye'de genelde gece 22 ile sabah 7 arası, birçok sitede öğle saatleri de öyle. Ayrıntıyı belediye ve apartmanın yönetim planı belirler.
 > Apartman kurallarına bak | i3
 # Tipp
 
@@ -1074,7 +1074,7 @@
 
 1729 Bir ev ne kadar elektrik harcar?
 ~ yıllık elektrik tüketimi | iki kişi kaç kilovat | elektrik tüketimim normal mi
-= Almanya'da yılda yaklaşık bir kişi 1.500, iki kişi 2.500, dört kişi 4.000 kilovatsaat, elektrikli sıcak su hariç. Senin değerin son elektrik faturasında yazar.
+= Yılda yaklaşık bir kişi 1.500, iki kişi 2.500, dört kişi 4.000 kilovatsaat, elektrikli sıcak su hariç. Senin değerin son elektrik faturasında yazar.
 > Elektrik sayacını oku | m1
 # Tipp
 
@@ -1122,7 +1122,7 @@
 
 1942 Gerçekten hangi sigortalar gerekir?
 ~ gereksiz sigortalar | sorumluluk sigortası | hangi sigortayı yaptırmalıyım
-= Almanya'da sorumluluk sigortası herkes için önemlidir, çoğu zaman yılda 100 eurodan az. Çalışan, iş göremezlik sigortasını düşünmeli. Ev eşyası sigortası, her şeyi yenilemek çok pahalı olacaksa değer.
+= Zorunlu olan trafik sigortası ve ev için DASK, yani deprem sigortasıdır. Konut sigortası çoğu zaman uygun fiyatlıdır. Ailen maaşına bağlıysa hayat sigortasını da düşün.
 > Sigortaları gözden geçir | m12
 # Tipp
 
@@ -1134,7 +1134,7 @@
 
 1944 Evimi hırsızlardan nasıl korurum?
 ~ evime hırsız girdi | hırsıza karşı önlem | evim soyuldu
-= Hep kilitle, pencereyi aralık bırakma ve zamanlayıcılı ışık kullan. Polis ücretsiz danışmanlık verir. Hırsız girdiyse hiçbir şeye dokunma, Almanya'da 110'u ara ve kartları 116 116'dan kapattır.
+= Hep kilitle, pencereyi aralık bırakma ve zamanlayıcılı ışık kullan. Polis ücretsiz danışmanlık verir. Hırsız girdiyse hiçbir şeye dokunma, 112'yi ara ve kartlarını bankandan kapattır.
 > -
 # Tipp
 
@@ -1152,7 +1152,7 @@
 
 1947 Bir makine çamaşır ne kadar tutar?
 ~ çamaşır yıkamanın maliyeti | kurutma makinesi çok yakar mı | eko program tasarruf
-= Almanya'da 40 derecede yaklaşık 50-80 sent, elektrik, su ve deterjanla. Eko program uzun sürer ama çok tasarruf eder. Isı pompalı kurutucu yaklaşık iki yıkamalık elektrik harcar.
+= Tarifene göre değişir: 40 derecede bir yıkama yaklaşık 1 kilovatsaat elektrik ve 50 litre su harcar, eko program daha az. Faturandaki birim fiyatla çarp.
 > -
 # Tipp
 

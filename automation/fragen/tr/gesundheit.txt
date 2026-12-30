@@ -1,12 +1,12 @@
 60 Acil durum numarası kaç?
 ~ ambulans numarası | itfaiye numarası | polis numarası | acilde kimi ararım | 112 mi 110 mu
-= İtfaiye ve ambulans için 112; bütün AB'de geçerli ve ücretsizdir. Almanya'da polisi 110'dan ararsın.
+= 112. Türkiye'de ambulans, itfaiye, polis ve jandarma için tek numaradır; bütün AB'de de geçerli ve ücretsizdir. Nerede olduğunu ve ne olduğunu söyle.
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
 62 Banka kartımı kaybettim, ne yapmalıyım?
 ~ banka kartımı kaybettim | kartım çalındı | kartımı bloke etmek | kredi kartımı kaybettim | kart iptali
-= Hemen banka uygulamasından bloke et ya da bankanı ara. Almanya'da gece gündüz 116 116 da var. Çalındıysa polise de bildir.
+= Hemen bankanın uygulamasından kapat ya da bankanı ara, günün her saati açıklar. Son hareketlere bak. Çalındıysa polise de bildir.
 > -
 # Sparkasse | https://www.sparkasse.de/service/karte-sperren.html
 
@@ -36,7 +36,7 @@
 
 103 Diş hekimine ne sıklıkla gidilir?
 ~ diş kontrolü | dişçiye yılda kaç kez | diş doktoru kontrolü
-= Kontrol için genelde yılda bir iki kez. Almanya'da yıllık kontrol bonus defteri için sayılır.
+= Kontrol için genelde yılda bir iki kez. Ağrın varsa ya da diş etin kanıyorsa daha erken git.
 > Diş kontrolü | m6
 # Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
 
@@ -120,7 +120,7 @@
 
 705 Burnum kanarsa ne yapmalıyım?
 ~ burun kanaması | burnum kanıyor | burun kanamasını durdurmak
-= Dik otur, başını biraz öne eğ ve burun kanatlarını birkaç dakika sıkıca bastır. Kanama sürerse doktor gerekir, Almanya'da örneğin 116117.
+= Dik otur, başını biraz öne eğ ve burun kanatlarını birkaç dakika sıkıca bastır. Kanama 20 dakikadan uzun sürerse doktor gerekir.
 > Doktoru ara | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
 
@@ -702,7 +702,7 @@
 
 1663 Depresyonu nasıl anlarım?
 ~ depresyondayım | hiçbir şeyden zevk almıyorum | hep mutsuzum | kendimi çok kötü hissediyorum
-= En az iki hafta çok çökkün, neşesiz ve güçsüzsen. Bu bir hastalıktır ve iyi tedavi edilir, doktorla konuş. Almanya'da 0800 1110111'de her zaman biriyle konuşabilirsin, acilde 112.
+= En az iki hafta çok çökkün, neşesiz ve güçsüzsen. Bu bir hastalıktır ve iyi tedavi edilir, doktorla konuş. Türkiye'de randevu için 182'yi, acil durumda 112'yi ara.
 > -
 # gesund.bund.de | https://gesund.bund.de/depression
 

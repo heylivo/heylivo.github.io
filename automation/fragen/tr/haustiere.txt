@@ -138,13 +138,13 @@
 
 951 Köpek beslemek ne kadar tutar?
 ~ köpek masrafı | köpeğin aylık gideri | köpek almak pahalı mı
-= Almanya'da mama, vergi, sigorta ve koruma için yılda yaklaşık 1.200-1.350 euro say; ayda 100 euronun biraz üstü. Veteriner eklenir. Barınaktan köpek orada yaklaşık 300-550 euro.
+= Mama, aşı, parazit ilacı ve bakım her ay düzenli gider demektir, büyük köpekte daha da çok. Tedavi masrafı ayrıca gelir. Barınaktan sahiplenmek ücretsiz ya da çok ucuzdur.
 > Köpek için para ayır | m1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
 
 952 Kedi beslemek ne kadar tutar?
 ~ kedi masrafı | kedinin aylık gideri | kedi almak pahalı mı
-= Almanya'da mama, kum ve koruma için yılda yaklaşık 800 euro say, ayda neredeyse 70 euro. Veteriner ve bir kerelik 200-500 euro malzeme eklenir.
+= Mama, kum ve aşı her ay düzenli giderdir. Tedavi masrafı ayrıca gelir, başta bir de malzeme ve kısırlaştırma. Barınaktan sahiplenmek ücretsiz ya da çok ucuzdur.
 > Kedi için para ayır | m1
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/katzenhaltung/
 
@@ -228,7 +228,7 @@
 
 966 Kedi ne zaman kısırlaştırılır?
 ~ kedi kısırlaştırma | kedi kısırlaştırma ücreti | kedim kızgınlıkta
-= En iyisi ergenliğe yakın, çoğu zaman yaklaşık altı aylıkken. Tam zamanını veterinerin söyler. Almanya'da yaklaşık 150-300 euro tutar.
+= En iyisi ergenliğe yakın, çoğu zaman yaklaşık altı aylıkken. Tam zamanını veterinerin söyler. Fiyatı önceden sor, bazı belediyeler yardımcı olur.
 > Kısırlaştırma randevusu al | i7
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/katzen/kastration-von-katzen/
 
@@ -246,7 +246,7 @@
 
 969 Yazın köpek arabada bırakılır mı?
 ~ arabada kalan köpek | sıcakta arabada köpek gördüm | köpeği arabada beklemek
-= Hayır, bir an bile, cam açıkken de. Güneşteki araba çok çabuk ölümcül olur. Zor durumda bir hayvan görürsen sahibini ara ve polisi çağır, Almanya'da 110.
+= Hayır, bir an bile, cam açıkken de. Güneşteki araba çok çabuk ölümcül olur. Zor durumda bir hayvan görürsen sahibini ara ve 112'yi ara.
 > -
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/urlaub-mit-hund/
 
@@ -348,7 +348,7 @@
 
 986 Evcil hayvanımı nasıl kayıt ettiririm?
 ~ evcil hayvan kaydı | çip numarası kaydettirmek | findefix | köpek kaydı
-= Veteriner çipi takar, sonra numarayı bir kayıt sistemine yazdırırsın; Almanya'da örneğin FINDEFIX ücretsizdir. Çip tek başına yetmez. Taşınırsan adresini orada değiştir.
+= Veteriner çipi takar ve hayvanı PETVET sistemine kaydeder. Türkiye'de kedi, köpek ve gelincik için zorunludur. Taşınırsan ya da kaybolursa kaydı güncelle.
 > Hayvanı kaydettir | i7
 # Deutscher Tierschutzbund | https://www.tierschutzbund.de/tiere-themen/haustiere/hunde/hundehaltung/
 
@@ -480,7 +480,7 @@
 
 1646 Yavru köpek için ne gerekir?
 ~ köpek sahiplenmek | köpek alıyorum neler lazım | ilk köpeğim | köpek malzemeleri
-= Yatak, iki kap, yavru maması, göğüs tasması, oyuncak, kaka poşeti ve araba için taşıma kutusu. Veterineri ve sigortayı, Almanya'da köpek vergisini de düşün.
+= Yatak, iki kap, yavru maması, göğüs tasması, oyuncak, kaka poşeti ve araba için taşıma kutusu. Veterineri, aşıları ve çipi de düşün.
 > Köpeği kaydettir | i7
 # Tipp
 
@@ -510,7 +510,7 @@
 
 1978 Evcil hayvan sigortası ne kadar?
 ~ köpek sigortası | kedi sigortası | hayvan sağlık sigortası
-= Almanya'da kedi için çoğu zaman ayda 15, köpek için 30 eurodan başlar; yalnız ameliyat daha ucuzdur. Hayvan yaşlandıkça pahalanır. Köpek sorumluluk sigortası birçok bölgede zorunludur.
+= Yaşına, ırkına ve kapsamına göre değişir. Yalnız kaza teminatı daha ucuzdur. Hayvan yaşlandıkça fiyat artar, bu yüzden teklifleri erken karşılaştır.
 > Hayvan sigortalarını karşılaştır | i7
 # Tipp
 

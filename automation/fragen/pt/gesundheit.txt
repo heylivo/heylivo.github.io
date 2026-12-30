@@ -1,12 +1,12 @@
 60 Qual é o número de emergência?
 ~ número de emergências | para que número ligo se houver um acidente | chamar uma ambulância | telefone dos bombeiros
-= O 112 para bombeiros e ambulância, em toda a UE e grátis. Para a polícia na Alemanha liga-se 110.
+= O 112, para ambulância, bombeiros e polícia, em toda a UE e grátis. Diga onde está e o que aconteceu. Para conselhos de saúde sem urgência, em Portugal ligue para o SNS 24: 808 24 24 24.
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
 62 O que faço se perdi o cartão do banco?
 ~ perdi o cartão do banco | roubaram-me o cartão | bloquear o cartão | perdi o cartão de crédito | cancelar cartão
-= Bloqueie-o logo na app do banco ou ligando para o seu banco. Na Alemanha há também o 116 116, dia e noite. Se foi roubado, avise também a polícia.
+= Bloqueie-o logo na app do banco ou telefone ao seu banco, que atende dia e noite. Veja os últimos movimentos. Se foi roubado, comunique também à polícia.
 > -
 # Sparkasse | https://www.sparkasse.de/service/karte-sperren.html
 
@@ -36,7 +36,7 @@
 
 103 De quanto em quanto tempo se vai ao dentista?
 ~ consulta de rotina no dentista | ir ao dentista
-= Para a consulta de rotina, quase sempre uma ou duas vezes por ano. Na Alemanha conta a visita anual para a caderneta de bónus.
+= Para a consulta de rotina, quase sempre uma ou duas vezes por ano. Se tiver dores ou as gengivas sangrarem, vá mais cedo.
 > Consulta no dentista | m6
 # Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
 
@@ -120,7 +120,7 @@
 
 705 O que faço se deitar sangue do nariz?
 ~ hemorragia nasal | sangue pelo nariz | o nariz não para de sangrar | Estou a sangrar do nariz
-= Sente-se direito, incline a cabeça um pouco para a frente e aperte com força as asas do nariz alguns minutos. Se continuar a sangrar, precisa de um médico, na Alemanha por exemplo pelo 116117.
+= Sente-se direito, incline a cabeça um pouco para a frente e aperte com força as asas do nariz alguns minutos. Se continuar a sangrar, depois de 20 minutos, precisa de um médico.
 > Ligar ao médico | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
 
@@ -702,7 +702,7 @@
 
 1663 Como reconheço uma depressão?
 ~ estou deprimido | não tenho vontade de nada | sempre triste | tanto me faz tudo
-= Se durante pelo menos duas semanas estiver muito abatido, sem alegria e sem força. É uma doença e trata-se bem, fale com um médico. Na Alemanha pode sempre falar com alguém pelo 0800 1110111, numa emergência 112.
+= Se durante pelo menos duas semanas estiver muito abatido, sem alegria e sem força. É uma doença e trata-se bem, fale com um médico. Em Portugal pode falar com alguém dia e noite no SNS 24, 808 24 24 24, numa emergência 112.
 > -
 # gesund.bund.de | https://gesund.bund.de/depression
 

@@ -600,7 +600,7 @@
 
 528 ¿Cómo separo bien la basura?
 ~ reciclar | en qué contenedor va | caja de pizza contenedor
-= En Alemania: envases al cubo amarillo, papel limpio al del papel, restos de cocina al orgánico y lo demás a la basura normal. Las cajas de pizza con grasa van a la normal.
+= En España: envases y latas al amarillo, papel y cartón al azul, vidrio al verde, restos de comida al marrón y lo demás al gris. Las cajas de pizza con mucha grasa, al marrón o al gris.
 > Sacar la basura | d7
 # Tipp
 
@@ -870,7 +870,7 @@
 
 1115 ¿Cuándo se enciende la calefacción?
 ~ encender la calefacción | temporada de calefacción
-= En Alemania es habitual de octubre a abril. Enciéndela si en casa hay todo el tiempo menos de unos 18 grados, si no, puede salir moho.
+= En España casi siempre de noviembre a marzo, en zonas frías desde octubre. Enciéndela si en casa hay todo el tiempo menos de unos 18 grados, si no, puede salir moho.
 > Revisar la calefacción | y10-01
 # Tipp
 
@@ -882,7 +882,7 @@
 
 1117 ¿Compensa una placa solar en el balcón?
 ~ paneles solares en el balcón | kit solar | energía solar en casa
-= A menudo sí, si el balcón tiene mucho sol y gastas luz de día. En Alemania se permiten hasta 800 vatios en el inversor. Allí solo tienes que apuntarla en un registro oficial.
+= A menudo sí, si hay mucho sol y gastas luz de día. En España, hasta 800 vatios los trámites son sencillos. Mira antes las normas de la comunidad de vecinos.
 > Registrar la placa solar | i7
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715
 
@@ -894,7 +894,7 @@
 
 1119 ¿A qué hora empieza el descanso nocturno?
 ~ horas de silencio | hasta qué hora puedo hacer ruido | poner música por la noche
-= En Alemania casi siempre de 22 a 6 horas, y los domingos y festivos todo el día. Los detalles los fijan región, municipio y normas de la casa. En otros países puede ser distinto.
+= En España lo fija cada ayuntamiento: casi siempre de 22 o 23 a 7 u 8 horas, y el fin de semana algo más por la mañana. Mira también las normas de tu comunidad.
 > Mirar las normas de la casa | i3
 # Tipp
 
@@ -1074,7 +1074,7 @@
 
 1729 ¿Cuánta electricidad gasta una casa?
 ~ consumo de luz al año | kilovatios al año | gasto mucha luz
-= En Alemania, más o menos 1.500 kilovatios hora al año una persona, 2.500 dos y 4.000 cuatro, sin agua caliente eléctrica. Tu valor está en la última factura de la luz.
+= Más o menos 1.500 kilovatios hora al año una persona, 2.500 dos y 4.000 cuatro, sin agua caliente eléctrica. Tu valor está en la última factura de la luz.
 > Leer el contador de la luz | m1
 # Tipp
 
@@ -1122,7 +1122,7 @@
 
 1942 ¿Qué seguros necesito de verdad?
 ~ seguros importantes | qué seguro contrato | seguro del hogar hace falta
-= En Alemania, el de responsabilidad civil es importante para todos, a menudo cuesta menos de 100 euros al año. Quien trabaja debería pensar en el de incapacidad laboral. El del hogar compensa si reponerlo todo te costaría mucho.
+= Obligatorio es el del coche. Muy útil es el del hogar con responsabilidad civil. Si alguien depende de tu sueldo, piensa en uno de vida. Compara precios antes de cada renovación.
 > Revisar los seguros | m12
 # Tipp
 
@@ -1134,7 +1134,7 @@
 
 1944 ¿Cómo protejo mi casa de los ladrones?
 ~ me han robado en casa | evitar robos | seguridad en vacaciones casa
-= Cierra siempre con llave, no dejes ventanas entornadas y pon luz con temporizador. La policía aconseja gratis. Si te han robado, no toques nada, en Alemania llama al 110 y bloquea las tarjetas en el 116 116.
+= Cierra siempre con llave, no dejes ventanas entornadas y pon luz con temporizador. La policía aconseja gratis. Si te han robado, no toques nada, llama a la policía y bloquea las tarjetas en tu banco.
 > -
 # Tipp
 
@@ -1152,7 +1152,7 @@
 
 1947 ¿Cuánto cuesta poner una lavadora?
 ~ precio de un lavado | gasto de la secadora
-= En Alemania unos 50 a 80 céntimos a 40 grados, con luz, agua y detergente. El programa eco tarda más, pero ahorra mucho. Una secadora con bomba de calor gasta más o menos la luz de dos lavados.
+= Unos 40 a 70 céntimos a 40 grados, con luz, agua y detergente. El programa eco tarda más, pero ahorra mucho. Una secadora con bomba de calor gasta más o menos la luz de dos lavados.
 > -
 # Tipp
 

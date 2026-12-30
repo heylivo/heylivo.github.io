@@ -42,7 +42,7 @@
 
 254 ¿Cuánta paga le doy a mi hijo?
 ~ paga semanal | dinero de bolsillo | cuánto dinero se da a un niño
-= Pequeñas cantidades desde los seis años por semana, desde los diez por mes. En Alemania las oficinas de menores publican una tabla.
+= Pequeñas cantidades desde los seis años por semana, desde los diez por mes. Mejor una cantidad fija y siempre el mismo día.
 > Dar la paga | d7
 # DKB, nach Deutschem Jugendinstitut | https://www.dkb.de/finanzwissen/taschengeld
 
@@ -126,7 +126,7 @@
 
 665 ¿Cuánto dinero se regala en una boda?
 ~ regalo de boda dinero | sobre para los novios | cuánto doy en una boda
-= En Alemania, como invitado a menudo unos 50 a 100 euros por persona, en otros países es costumbre dar más. La familia cercana suele dar más. Cuenta lo que tú puedas.
+= En España a menudo de 100 a 200 euros por persona, más si es familia cercana. Mucha gente calcula al menos lo que cuesta el cubierto. Cuenta lo que tú puedas.
 > Preparar el regalo de boda | l10
 # Tipp
 
@@ -138,7 +138,7 @@
 
 667 ¿Qué regalo para una casa nueva?
 ~ regalo de inauguración | regalo para una mudanza | estrenan piso qué llevo
-= En Alemania es tradición pan y sal, y van bien una planta, un buen aceite de oliva o un juego de herramientas.
+= Van bien una planta, un buen aceite de oliva o un juego de herramientas.
 > Comprar el regalo de la casa | i5
 # Tipp
 
@@ -468,7 +468,7 @@
 
 1718 ¿Desde cuándo puede quedarse un niño solo en casa?
 ~ dejar al niño solo | edad para quedarse solo en casa
-= En Alemania la ley no fija una edad. Muchos niños aguantan un ratito desde los seis años y varias horas desde los diez. Practicad poco a poco y deja números de teléfono.
+= La ley en España no fija una edad, pero respondes tú si pasa algo. Muchos niños aguantan un ratito desde los ocho años y varias horas desde los doce. Practicad poco a poco y deja teléfonos.
 > -
 # Tipp
 
@@ -480,7 +480,7 @@
 
 1993 ¿Qué nombres están de moda?
 ~ nombres para bebé | elegir nombre | nombres de niña bonitos | nombres de niño
-= En Alemania van delante desde hace años Emilia, Emma, Sophia y Mia, y Noah, Matteo, Leon y Elias. Di el nombre en alto con vuestro apellido y grítalo una vez por la casa.
+= En España van delante Lucía, Sofía y Martina, y Hugo, Martín y Mateo. Di el nombre en alto con vuestros apellidos y grítalo una vez por la casa: así notas si os gusta.
 > -
 # Tipp
 
@@ -522,7 +522,7 @@
 
 2000 ¿Qué se hace en Nochebuena?
 ~ celebrar la nochebuena | solo en navidad | cena de nochebuena
-= En Alemania muchos cenan ensalada de patata con salchichas, van a la iglesia o cantan y luego abren los regalos. Si te toca pasarla sin compañía, llama a alguien o busca una celebración abierta en tu ciudad.
+= En España la familia cena junta, a menudo con marisco, cordero o pavo y turrón, y luego hay villancicos o la Misa del Gallo. Si estás solo o sola, llama a alguien.
 > -
 # Tipp
 

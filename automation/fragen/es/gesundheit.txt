@@ -1,12 +1,12 @@
 60 ¿Cuál es el número de emergencias?
-~ número de emergencia | a qué número llamo si hay un accidente | llamar a una ambulancia | teléfono de los bomberos
-= El 112 para bomberos y ambulancia, en toda la UE y gratis. A la policía en Alemania la llamas al 110.
+~ número de emergencia | a qué número llamo si hay un accidente | llamar a una ambulancia | teléfono de los bomberos | a qué número llamo en una emergencia | a quién llamo en una emergencia
+= El 112, para ambulancia, bomberos y policía, en toda la UE y gratis. En España sirven también el 061 para urgencias médicas y el 091 para la Policía Nacional. Di dónde estás y qué ha pasado.
 > -
 # Innenministerium Baden-Württemberg | https://im.baden-wuerttemberg.de/de/sicherheit/wichtige-rufnummern-fuer-den-notfall
 
 62 ¿Qué hago si he perdido la tarjeta del banco?
 ~ he perdido la tarjeta del banco | me han robado la tarjeta | bloquear la tarjeta | he perdido la tarjeta de crédito | anular tarjeta
-= Bloquéala enseguida en la app del banco o llamando a tu banco. En Alemania también vale el 116 116, día y noche. Si te la han robado, avisa también a la policía.
+= Bloquéala enseguida en la app del banco o llamando a tu banco; atienden día y noche. Mira los últimos movimientos. Si te la han robado, denúncialo también a la policía.
 > -
 # Sparkasse | https://www.sparkasse.de/service/karte-sperren.html
 
@@ -36,7 +36,7 @@
 
 103 ¿Cada cuánto se va al dentista?
 ~ revisión del dentista | ir al dentista
-= Para la revisión, casi siempre una o dos veces al año. En Alemania cuenta la visita anual para el cuadernillo de bonificación.
+= Para la revisión, casi siempre una o dos veces al año. Si te duele algo o te sangran las encías, ve antes.
 > Revisión del dentista | m6
 # Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/frueherkennung/zahnvorsorge/wie-oft-zum-zahnarzt-2015652
 
@@ -120,7 +120,7 @@
 
 705 ¿Qué hago si me sangra la nariz?
 ~ hemorragia nasal | sangre por la nariz | la nariz no para de sangrar
-= Siéntate recto, inclina la cabeza un poco hacia delante y aprieta fuerte las aletas de la nariz unos minutos. Si sigue sangrando, necesitas un médico, en Alemania por ejemplo en el 116117.
+= Siéntate recto, inclina la cabeza un poco hacia delante y aprieta fuerte las aletas de la nariz unos minutos. Si sigue sangrando, después de 20 minutos, necesitas un médico.
 > Llamar al médico | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html
 
@@ -702,7 +702,7 @@
 
 1663 ¿Cómo reconozco una depresión?
 ~ estoy deprimido | no tengo ganas de nada | siempre triste | todo me da igual
-= Si durante al menos dos semanas estás muy abatido, sin alegría y sin fuerza. Es una enfermedad y se trata bien, habla con un médico. En Alemania puedes hablar siempre con alguien en el 0800 1110111, en una emergencia 112.
+= Si durante al menos dos semanas estás muy abatido, sin alegría y sin fuerza. Es una enfermedad y se trata bien, habla con un médico. En España te escuchan día y noche en el 024, en una emergencia 112.
 > -
 # gesund.bund.de | https://gesund.bund.de/depression
 

@@ -78,7 +78,7 @@
 
 188 Cam suyuna ne kadar antifriz konur?
 ~ cam suyu dondu | cam suyu antifrizi | antifriz karışımı
-= Ürüne göre değişir, karışım şişede yazar. Almanya'da bölgeye göre eksi 25 dereceye kadar korumalı.
+= Ürüne göre değişir, karışım oranı şişede yazar. Bölgendeki en soğuk geceye göre seç. Doğuda ve dağda eksi 25 dereceye kadar koruması iyi olur.
 > Cam suyuna antifriz koy | y11-01
 # ADAC | https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/auto-winterfit/
 
@@ -192,7 +192,7 @@
 
 1954 Bir hayvana çarparsam ne yapmalıyım?
 ~ hayvanla kaza | domuza çarptım | karacaya çarptım
-= Dörtlüleri yak, yeleği giy, uyarı koy ve polisi ara, Almanya'da 110. Hayvana dokunma, götürme. Sigorta için bir belge iste.
+= Dörtlüleri yak, yeleği giy, reflektörü koy ve 112'yi ara. Yaralı yaban hayvanına dokunma. Sigorta için tutanak iste.
 > Kazayı sigortaya bildir | i1
 # Tipp
 
