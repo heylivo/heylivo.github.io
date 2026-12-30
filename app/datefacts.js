@@ -1085,12 +1085,26 @@
     pt: { ask: /quantas horas|quantos minutos|quanto (tempo )?falta|quanto tempo/, to: "para|ate", mid: "(?:a )?meia.noite", noon: "(?:o )?meio.dia", art: "(?:as |a )", w: ["hora", "horas", "minuto", "minutos"], and: " e ", say: "Faltam {d} para {t}.", tm: "a meia-noite", tn: "o meio-dia", th: "as {h}" },
     tr: { ask: /kac (saat|dakika)|ne kadar (kaldi|var|zaman)/, mid: "gece yarisina", noon: "oglene|ogleye", w: ["saat", "saat", "dakika", "dakika"], and: " ", say: "{t} {d} var.", tm: "Gece yarısına", tn: "Öğleye", th: "Saat {h} için" }
   };
+  // "Wie viele Stunden noch bis Neujahr?": bis zum 1. Januar, 0 Uhr. [Frage nach Stunden oder Minuten, Neujahr, Text dafür]
+  var NEWY = {
+    de: [/stunden|minuten/, /neujahr|(neue|naechste|nachste|nächste)[ns]? jahr|jahreswechsel|silvester/, "Neujahr"],
+    en: [/hours|minutes/, /new year/, "New Year"],
+    el: [/ωρεσ|λεπτα/, /πρωτοχρονια|νεο ετοσ|νεα χρονια|(καινουργιοσ|καινουριοσ|νεοσ) χρονοσ|νεου ετουσ/, "την Πρωτοχρονιά"],
+    es: [/horas|minutos/, /ano nuevo|nochevieja|nuevo ano|fin de ano/, "Año Nuevo"],
+    fr: [/heures|minutes/, /nouvel an|nouvelle annee|jour de l.?an/, "le Nouvel An"],
+    it: [/ore|minuti/, /capodanno|anno nuovo|nuovo anno/, "a Capodanno"],
+    nl: [/uur|uren|minuten/, /nieuwjaar|nieuwe jaar|jaarwisseling|oud en nieuw/, "Nieuwjaar"],
+    pl: [/godzin|minut/, /now(ego|y) roku?|sylwestr/, "Nowego Roku"],
+    pt: [/horas|minutos/, /ano novo|passagem de ano|fim de ano|novo ano|reveillon/, "o Ano Novo"],
+    tr: [/saat|dakika/, /yilbasi|yeni yil/, "Yılbaşına"]
+  };
   function restAnswer(q) {
-    var R = REST[LANG];
+    var R = REST[LANG], N = NEWY[LANG], ny = N && N[0].test(q) && N[1].test(q) && !/\d/.test(q);
     if (!R || !R.ask.test(q)) return null;
     var s = q.replace(/[?!¿]/g, " ").replace(/\s+/g, " ").trim(), pre = R.to ? "(?:^| )(?:" + R.to + ") " : "(?:^| )", end = R.to ? "$" : "(?: |$)";
     var h = -1, m = 0, spot = "";
-    if (new RegExp(pre + "(?:" + R.mid + ")" + end).test(s)) { h = 24; spot = "tm"; }
+    if (ny) { h = 24; }
+    else if (new RegExp(pre + "(?:" + R.mid + ")" + end).test(s)) { h = 24; spot = "tm"; }
     else if (new RegExp(pre + "(?:" + R.noon + ")" + end).test(s)) { h = 12; spot = "tn"; }
     else {
       var x = new RegExp(pre + (R.art ? R.art + "?" : "") + (LANG === "tr" ? "(?:saat )?(\\d{1,2})(?:[:. ](\\d{2}))?['’ ]?(?:y?[ea])?()" : "(\\d{1,2})(?:(?:[:.h ]| uhr | h )(\\d{2}))?( ?(?:uhr|uur|h|heures?|horas?|ore|o.?clock|a\\.? ?m\\.?|p\\.? ?m\\.?))?") + end).exec(s);
@@ -1102,10 +1116,11 @@
     var now = new Date(), cur = now.getHours() * 60 + now.getMinutes(), goal = h * 60 + m;
     if (goal <= cur && h < 12 && !/a/.test((x && x[3]) || "") && goal + 720 > cur) goal += 720; // um 13 Uhr gefragt: "bis 8 Uhr" = 20 Uhr
     var left = goal - cur; if (left <= 0) left += 1440;
+    if (ny) left = Math.ceil((new Date(now.getFullYear() + 1, 0, 1) - now) / 6e4);
     var hh = Math.floor(left / 60), mm = left % 60, H = Math.floor(goal / 60) % 24;
     var unit = function (n, i) { var few = R.w.length > 4 && !(n % 10 > 1 && n % 10 < 5 && !(n % 100 > 11 && n % 100 < 15)); return n + " " + (n === 1 ? R.w[i] : few ? R.w[4 + i / 2] : R.w[i + 1]); };
     var d = [hh ? unit(hh, 0) : "", mm || !hh ? unit(mm, 2) : ""].filter(Boolean).join(R.and);
-    var hm = H + ":" + p2(goal % 60), when = spot ? R[spot] : R.th ? fill(R.th, { h: hm }) : LANG === "pl" ? hm : X.clock(H, goal % 60);
+    var hm = H + ":" + p2(goal % 60), when = ny ? N[2] : spot ? R[spot] : R.th ? fill(R.th, { h: hm }) : LANG === "pl" ? hm : X.clock(H, goal % 60);
     return fill(R.say, { t: when, d: d, D: d }).replace(/^(Falt|Manc)a[nm]o? (?=1 (hora|ora|minuto)( (para|a|alle) |$))/, function (z, a) { return a === "Manc" ? "Manca " : "Falta "; });
   }
   window.livoHolQ = function (s) { return !!T[LANG] && /\d|primo/.test(s) && T[LANG].hol.test(s); }; // "Ist der 1. Mai ein Feiertag?"

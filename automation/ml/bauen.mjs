@@ -80,6 +80,27 @@ if (mode === "katalog") {
     V.forEach((v, i) => { let t = 0; for (let k = 0; k < K; k++) { let y = 0; for (let d = 0; d < D; d++) y += (v[d] - m[d]) * A[k * D + d]; p[k] = y; t += y * y; } t = Math.sqrt(t); for (let k = 0; k < K; k++) W.writeInt8(Math.round((p[k] / t) * ST), k * N + i); });
     const h = Buffer.alloc(8); h.writeUInt32LE(K, 0); h.writeUInt32LE(N, 4); const b = (x) => Buffer.from(x.buffer, x.byteOffset, x.byteLength);
     s.achsen = crypto.createHash("sha256").update(b(m)).update(b(AX)).update(MODELL).digest("hex").slice(0, 8); // ml-worker.js: gemerkte Wochenantworten gelten nur dafür
-    s.katalog = put(l + "-katalog", Buffer.concat([h, b(m), b(AX), b(Uint32Array.from(nr)), W]), s.katalog); s.sig = sig(l); console.log(l, N, "Formulierungen, neu gerechnet:", neu); save();
+    // Grunddatei (…-katalog, rund 1,7 MB) bleibt liegen; Änderungen stehen in einer kleinen Zusatzdatei (…-neu): gestrichene Zeilen der Grunddatei,
+    // dazu neue Zeilen. So lädt das Handy bei jeder Änderung nur wenig, und das Repo wächst kaum (seit 31.12.2026). basis_….json = Inhalt der Grunddatei.
+    // Wird der Zusatz größer als MAX, entsteht eine neue Grunddatei. Erzwingen: LIVO_BASIS=1
+    const MAX = 300000, bj = `${WZ}/basis_${MODELL}_${l}.json`, key = (i, q) => i + " " + q, B0 = fs.existsSync(bj) ? JSON.parse(fs.readFileSync(bj, "utf8")) : null;
+    let klein = null;
+    if (B0 && B0.datei === s.katalog && B0.achsen === s.achsen && !process.env.LIVO_BASIS) {
+      const da = new Map(); B0.z.forEach((x, i) => { if (!da.has(x)) da.set(x, []); da.get(x).push(i); });
+      const dazu = []; Q.forEach((q, i) => { const r = da.get(key(nr[i], q)); if (r && r.length) r.pop(); else dazu.push(i); });
+      const weg = [...da.values()].flat().sort((a, c) => a - c), w = Buffer.alloc(dazu.length * K), kopf = Buffer.alloc(8);
+      kopf.writeUInt32LE(weg.length, 0); kopf.writeUInt32LE(dazu.length, 4);
+      dazu.forEach((i, j) => { for (let k = 0; k < K; k++) w[k * dazu.length + j] = W[k * N + i]; });
+      klein = Buffer.concat([kopf, b(Uint32Array.from(weg)), b(Uint32Array.from(dazu, (i) => nr[i])), w]);
+      if (B0.z.length - weg.length + dazu.length !== N) throw new Error(l + ": Zusatzdatei passt nicht");
+      if (!weg.length && !dazu.length) klein = Buffer.alloc(0); else if (zlib.gzipSync(klein, { level: 9 }).length > MAX) klein = null;
+    }
+    if (klein && klein.length) s.neu = put(l + "-neu", klein, s.neu);
+    else {
+      if (s.neu && fs.existsSync(`${OUT}/${s.neu}`)) fs.unlinkSync(`${OUT}/${s.neu}`);
+      delete s.neu;
+      if (!klein) { s.katalog = put(l + "-katalog", Buffer.concat([h, b(m), b(AX), b(Uint32Array.from(nr)), W]), s.katalog); fs.writeFileSync(bj, JSON.stringify({ datei: s.katalog, achsen: s.achsen, z: Q.map((q, i) => key(nr[i], q)) })); }
+    }
+    s.sig = sig(l); console.log(l, N, "Formulierungen, neu gerechnet:", neu); save();
   }
 }

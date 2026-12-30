@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 172; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 173; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -27,7 +27,7 @@
       // Eigenschaften und Füllwörter - nie Hauptwörter, denn ein unbekanntes Hauptwort heißt meist: andere Frage
       common: "abgegangen abgehen alles andere anders anfangen angeblich ansonsten arg aufhoren ausserdem bald beachten bei beide beste bestimmt bin bisher bisschen blod blode brachte bringe bringen bringt daheim dabei danach daran davon dazu denken denke denkt deshalb deutlich doof draussen drin drinnen echt einfach einige einmal endlich erst erstes etwas extra fallt fast fest finde findet frage fragen fuhlt funktioniert gar ganz ganze ganzen gegangen gehoren gehort gekommen gekriegt gelassen gemacht gerade gern gerne geschafft gesehen gestern gewesen geworden gewohnlich glaube glauben gleich gross grosse grossen hassliche hasslich hier hilf hin hinbekommen hinkriegen hole holen hore ihn ihm ihnen inzwischen irgendwas irgendwie irgendwo jemand kaputt kenne kennt klappt kleine kleinen klein komisch komische komplett konnt kriege kriegen kriegt kurz lasse lasst leicht leider letzte lieber liegen liegt los machst manchmal merke merkt merken moglich moglichst momentan nach nachste natuerlich naturlich nehmt nett nie niemand normal normalerweise nun ob obwohl oben ordentlich packen passiert passieren plotzlich probiert problem rausbekommen raus regelmassig rein richtige richtigen ruhig sache sachen schaffe schaffen schlecht schlechte schlimme schnellsten schon schone schwer sehe sehen seit selber selbst setzen sinnvoll sogar sollst sonst spat standig staendig stehen steht stark starke stark stellen stimmt sorgen suche suchen super tatsachlich tipp tipps toll total trotz trotzdem trick tricks uberall uberhaupt ubel ubler uble ubrig umgehen uns unser unsere unserem unseren unten unterwegs verhindern vermeiden versuche versucht verstehe viele vielleicht voll vollig vorher vorne wahrscheinlich weg wegbekommen weiter weiss weisst weit wenig weniger werde wichtig wichtige wieder wirklich wissen wohl wollte womit worauf woran wurde wurden zeig zeige ziemlich zurzeit zusammen zwischen angeschnitten angeschnittene angeschnittener geschnittene geschnittener offene offener offenen offenes geoffnet geoffnete geoffneter frische frischer frisches frischen restliche restlichen vorgestern gehe gib gilt helfen immer jetzt klar lasst leben meisten mag meinst mogen musste nicht nichts noch notig nur oft ohne passt passen paar sowas sowieso so standig tut unbedingt ungern voran wegen wem wen wessen wohin woher wozu wurdest",
       // gleiche Bedeutung (Wortstämme): das erste Wort steht für alle
-      same: ["kost bezahl zahl teuer preis", "gratis kostenlos umsonst", "handy telefon smartphone iphonehandy", "computer laptop pc notebook", "wechsel austausch tausch erneuer ersetz",
+      same: ["ei eier", "kost bezahl zahl teuer preis", "gratis kostenlos umsonst", "handy telefon smartphone iphonehandy", "computer laptop pc notebook", "wechsel austausch tausch erneuer ersetz",
         "reinig putz sauber saubermach", "pruf uberpruf kontrollier kontroll check", "erinner benachrichtig push", "losch entfern", "auftau tau", "konto account", "quitt kassenbo bon kassenzettel", "gegoss giess", "stink gestank riech geruch muffel", "umzug umzieh umgezog", "ersatz alternativ", "nutz benutz verwend", "gestohlen geklaut", "katz kater kitten", "geldbeutel geldborse portemonnaie portmonee brieftasche", "arbeitgeber chef chefin boss", "gehalt lohn", "gekundigt gefeuert entlassen", "job arbeitsstelle arbeitsplatz",
         "toilette klo wc", "katzenklo katzentoilette", "fernseher tv", "fahrrad rad bike", "sofa couch", "mohre karotte", "mull abfall", "lauch porree", "brotchen semmel", "hackfleisch hack", "kind sohn tochter", "plastik kunststoff", "zug bahn", "rechnung faktura", "schmerz weh"],
       end: /(ungen|ung|ern|en|er|es|em|et|st|e|n|s|t)$/,
@@ -985,6 +985,57 @@
       told = e.r; root.livoLast = { kind: "katalog", at: Date.now() };
       try { r = free(next(t)); } finally { told = a; root.livoLast = last; }
       return r && r !== e.r && (!stay || byNr(r.i).all[topic(e)] === 1) ? give(r) : "";
+    },
+    // Anschlussfrage nur unter den Einträgen zum selben Thema suchen (thema.js, 30.12.2026): "Wie lange dauert das?" nach "Wie koche ich Reis?".
+    // about = Wörter des Themas, text = die neue Frage, drop = Wörter, die nichts über das Neue sagen, strict = kein Fürwort in der Frage:
+    // dann muss eine Formulierung genau aus Thema und neuer Frage bestehen. Antwort oder ""
+    ueber: function (about, text, drop, strict, i) {
+      var was = askedNow; askedNow = text + " " + about; // die Prüfungen sehen die ganze Frage, nicht nur "Warum gebaut?"
+      try { return this.ueber0(about, text, drop, strict, i); } finally { askedNow = was; }
+    },
+    ueber0: function (about, text, drop, strict, i) {
+      var l = lang(), d = data[l], T, kinds, tw, q, big = 0, seen = Object.create(null), best = null, top = 0, st = {}, s0;
+      if (!d) return "";
+      T = typesOf(text, l); kinds = T && Object.keys(T);
+      tw = words(about, l).map(function (w) { return stem(w, l); }).filter(function (x, n, a) { return a.indexOf(x) === n && d.index[x]; });
+      tw.forEach(function (x) { big = Math.max(big, weight(d, x)); });
+      tw = tw.filter(function (x) { return weight(d, x) >= 0.5 * big; });
+      if (!tw.length || big < 0.4 * weight(d, "")) return "";
+      q = words(simple(text).split(" ").filter(function (w) { return !drop.test(w); }).join(" "), l).map(function (w) { return stem(w, l); }).filter(function (x) { return tw.indexOf(x) < 0; });
+      if (!q.length && (!kinds || (strict && simple(text).split(" ").length > 4))) return ""; // "Wie viele Tage hat ein Jahr?" ist keine Folgefrage
+      if (q.length > 3) return "";
+      tw.forEach(function (x) { d.index[x].forEach(function (n) { seen[n] = 1; }); });
+      var SZ = L[l].type.size; function size(x) { var m = SZ && SZ.exec(x); return m ? m[0].trim().split(" ").pop().slice(0, 4) : ""; } s0 = size(simple(text)); // "Wie alt" ist nicht "Wie groß"
+      var raw = simple(text).split(" ").filter(function (x) { return x.length > 4; });
+      Object.keys(seen).forEach(function (n) {
+        var y = d.list[n]; if (y.r.g === "heylivo" || !free(y.r)) return;
+        y.forms.forEach(function (f, at) {
+          var has = f.filter(function (x) { return tw.indexOf(x) >= 0; }), rest = f.filter(function (x) { return tw.indexOf(x) < 0 && q.indexOf(x) < 0; }), a = 0, b = 0, s;
+          if (!has.length || q.some(function (x) { return f.indexOf(x) < 0; }) || (kinds && !(f.t ? kinds.every(function (k) { return f.t[k]; }) : q.length))) return;
+          if (s0 && f.t && f.t.size && size(simple(y.r.f[at])) !== s0) return;
+          if (strict && rest.length) return;
+          has.concat(q).forEach(function (x) { a += weight(d, x); }); rest.forEach(function (x) { b += weight(d, x); });
+          s = a / (a + b) + 0.08 * has.length + (at ? 0 : 0.03) - (has.some(function (x) { return weight(d, x) === big; }) ? 0 : 0.3) - (y.r.i === i && !q.length ? (kinds ? 0.15 : 0.3) : 0);
+          if (raw.length && (s += 0.06 * raw.filter(function (x) { return (" " + simple(y.r.f[at]) + " ").indexOf(" " + x + " ") >= 0; }).length)) { } // "dauert" zählt sonst nicht
+          if (a / (a + b) >= (strict ? 0.7 : 0.62) && s > top) { top = s; best = y.r; }
+        });
+      });
+      return best ? give(best) : "";
+    },
+    gib: function (i) { var y = byNr(i); return y ? give(y.r) : ""; }, // diese Antwort, z. B. noch einmal
+    // Kommt ein Wort des Themas in diesem Eintrag vor?
+    touches: function (i, about) { var l = lang(), y = byNr(i), a; if (!y) return true; a = " " + simple(y.r.f.join(" ") + " " + y.r.a) + " "; return words(about, l).some(function (w) { var x = stem(w, l); return y.all[x] === 1 || (x.length > 3 && a.indexOf(" " + x) >= 0); }); },
+    // Steht das Neue schon in der letzten Antwort ("Wann wird gewählt?" - "… gewählt wird im Frühjahr")? Alle neuen Wörter müssen darin vorkommen
+    drin: function (i, text, drop, about) {
+      var l = lang(), y = byNr(i), a, q;
+      if (!y || y.r.g === "heylivo") return "";
+      if (ASKWHY.test(simple(text)) && !CAUSE.test(y.r.a)) return ""; // "Warum wurde sie gebaut?" nie mit einem Datum
+      a = " " + simple(y.r.a) + " ";
+      q = words(simple(text).split(" ").filter(function (w) { return !drop.test(w); }).join(" "), l).map(function (w) { var x = stem(w, l); return x.length < 3 ? w : x; });
+      q = q.filter(function (x) { return !(about && words(about, l).some(function (w) { return stem(w, l) === x; })); });
+      if (!q.length) { var lg = simple(text).split(" ").filter(function (w) { return w.length > 5 && !/^(welche|warum|wieso|when|where|donde|cuando|quando|quand|combien|wanneer|waarom|dlaczego|gdzie|nerede|kiedy)/.test(w); }); if (lg.length && lg.every(function (w) { return a.indexOf(" " + w) >= 0; })) return give(y.r); }
+      if (!q.length) return typesOf(text, l) && typesOf(text, l).when && /\d{4}/.test(a) ? give(y.r) : ""; // "Wann war das?"
+      return q.every(function (x) { return a.indexOf(" " + x) >= 0 || (l === "de" && x.length > 3 && a.indexOf(x + " ") >= 0); }) ? give(y.r) : "";
     },
     // Gemeinsames Thema? Ein Inhaltswort der ersten Frage kommt im anderen Eintrag vor
     akin: function (i, j) { var l = lang(), a = byNr(i), b = byNr(j); return !!a && !!b && words(a.r.f[0], l).some(function (w) { return b.all[stem(w, l)] === 1; }); },

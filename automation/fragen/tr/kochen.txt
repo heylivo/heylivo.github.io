@@ -5,7 +5,7 @@
 # Tipp
 
 40 Pilav için ne kadar su gerekir?
-~ pirinç su oranı | bir bardak pirince kaç bardak su | pilav suyu ölçüsü
+~ pirinç su oranı | bir bardak pirince kaç bardak su | pilav suyu ölçüsü | pirinç için ne kadar su lazım | pirince ne kadar su konur | pilava ne kadar su konur
 = Pirincin yaklaşık iki katı su. Bir bardak pirince iki bardak su.
 > Pirinç al | i7
 # Tipp
@@ -143,7 +143,7 @@
 # Öko-Test | https://www.oekotest.de/essen-trinken/nudeln-richtig-lagern-so-vermeiden-sie-keime-und-klumpen_601686_1.html
 
 173 Pişmiş pilav buzdolabında ne kadar dayanır?
-~ dünkü pilav yenir mi | pilav kaç gün durur | kalan pilav dolapta | pişmiş pirinç kaç gün dayanır | pilav tekrar ısıtılır mı | pilavı tekrar ısıtmak
+~ dünkü pilav yenir mi | pilav kaç gün durur | kalan pilav dolapta | pişmiş pirinç kaç gün dayanır | pilav tekrar ısıtılır mı | pilavı tekrar ısıtmak | pirinci tekrar ısıtabilir miyim | pilavı tekrar ısıtabilir miyim
 = Yalnızca yaklaşık bir gün. Piştikten sonra çabuk soğut ve yemeden önce yeniden iyice ısıt.
 > Pilavı bitir | i1
 # inFranken, nach Verbraucherzentrale | https://www.infranken.de/ratgeber/verbraucher/essensreste-sicher-aufwaermen-was-bei-pilzen-reis-und-pizza-gilt-art-6409239
@@ -2297,7 +2297,7 @@
 # Tipp
 
 1187 Yılbaşı gecesi ne pişireyim?
-~ yılbaşı yemeği | yılbaşı menüsü | yılbaşı sofrası
+~ yılbaşı yemeği | yılbaşı menüsü | yılbaşı sofrası | yılbaşında ne yenir | yılbaşında ne yemek yapılır
 = Raclette ve fondü idealdir, çünkü herkes sofrada birliktedir. Raclette için kişi başı yaklaşık 200 gram peynir ve 200 gram patates; yanına sebze, jambon ve sos.
 > Yılbaşı alışverişi yap | y12-29
 # Tipp

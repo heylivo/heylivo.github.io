@@ -2435,7 +2435,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Äquator
 
 2293 O que é a linha internacional de data?
-~ linha internacional de data | quem festeja primeiro o Ano Novo | onde começa o dia
+~ linha internacional de data | quem festeja primeiro o Ano Novo | onde começa o dia | que país entra primeiro no ano novo | onde é ano novo primeiro | que país celebra primeiro o ano novo
 = Uma linha no Pacífico: quem a passa para oeste entra no dia seguinte. Por isso o Ano Novo festeja-se primeiro em Quiribáti.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Datumsgrenze
@@ -11978,7 +11978,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Abendkleidung
 
 5310 As lojas estão abertas na passagem de ano?
-~ as lojas estão abertas a 1 de janeiro | as lojas estão abertas a 31 de dezembro | horário das lojas no ano novo
+~ as lojas estão abertas a 1 de janeiro | as lojas estão abertas a 31 de dezembro | horário das lojas no ano novo | as lojas estão abertas no dia 31 | as lojas abrem no dia 1 de janeiro | lojas abertas na passagem de ano
 = Em Portugal, a 31 de dezembro a maioria fecha mais cedo, ao fim da tarde. A 1 de janeiro quase tudo está fechado, menos farmácias de serviço, bombas de gasolina e alguns cafés. A aplicação de mapas mostra o horário exato.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Ladenöffnungszeit
@@ -13110,3 +13110,153 @@
 = Luís Montenegro, do PSD, desde abril de 2024 (em dezembro de 2026). O Presidente da República é António José Seguro.
 > -
 # Governo de Portugal | https://www.portugal.gov.pt
+
+5521 Quanto tempo pode um pássaro ficar no ar?
+~ quanto tempo pode voar um pássaro | que pássaro voa mais tempo | quanto tempo voa um pássaro sem parar
+= O andorinhão-preto chega a dez meses quase sem pousar. Come e bebe a voar e provavelmente também descansa no ar. A maioria dos pássaros voa pouco tempo e depois pousa.
+> -
+# Lund University | https://www.lunduniversity.lu.se
+
+5522 Qual é o pássaro mais rápido?
+~ ave mais rápida | ave mais rápida do mundo | que pássaro voa mais depressa
+= O falcão-peregrino. A mergulhar sobre a presa passa dos 300 quilómetros por hora, nenhum animal é mais rápido.
+> -
+# Wikipedia | https://pt.wikipedia.org/wiki/Falcão-peregrino
+
+5523 Quem subiu primeiro ao Evereste?
+~ quem foi o primeiro a subir ao evereste | primeira subida ao evereste | quando se subiu ao evereste pela primeira vez
+= Edmund Hillary, da Nova Zelândia, e Tenzing Norgay, do Nepal, a 29 de maio de 1953.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Mount_Everest
+
+5524 Quem começou a Segunda Guerra Mundial?
+~ como começou a segunda guerra mundial | quem iniciou a segunda guerra mundial | porque começou a segunda guerra mundial
+= A Alemanha de Adolf Hitler: a 1 de setembro de 1939 invadiu a Polónia. Dois dias depois, o Reino Unido e a França declararam guerra à Alemanha.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Second_World_War
+
+5525 Quantas pessoas morreram na Segunda Guerra Mundial?
+~ mortos na segunda guerra mundial | quantos mortos houve na segunda guerra mundial | vítimas da segunda guerra mundial
+= As estimativas vão de 60 a 80 milhões, mais de metade civis. Cerca de seis milhões de judeus foram assassinados pelos nazis.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/World_War_II_casualties
+
+5526 Porque foi construído o Muro de Berlim?
+~ quem construiu o muro de berlim | por que foi construído o muro de berlim | porque fizeram o muro de berlim
+= A Alemanha de Leste queria impedir que tanta gente fosse para o Ocidente. A construção começou na noite de 13 de agosto de 1961. Pelo menos 140 pessoas morreram no Muro.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Berlin_Wall
+
+5527 Que comprimento tinha o Muro de Berlim?
+~ quantos quilómetros tinha o muro de berlim | que altura tinha o muro de berlim | comprimento do muro de berlim
+= Cerca de 155 quilómetros à volta de Berlim Ocidental, uns 43 deles pelo meio da cidade. Em muitos sítios tinha cerca de 3,60 metros de altura.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Berlin_Wall
+
+5528 O que acontece se se beber pouca água?
+~ o que acontece se eu beber pouco | sinais de desidratação | como sei se estou desidratado | beber pouca água
+= É fácil ter dor de cabeça, cansaço e pouca concentração. A urina escura avisa que deve beber mais. Com confusão ou tonturas procure ajuda médica, sobretudo em pessoas idosas.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Dehydration
+
+5529 O café conta como água?
+~ o café conta como líquido | o café desidrata | o café conta para beber água
+= Sim, o café e o chá contam. Em quantidades normais o café não desidrata. Para a sede, o melhor continua a ser a água.
+> -
+# DGE | https://www.dge.de
+
+5530 Porque é que os pinguins não têm frio?
+~ porque os pinguins não congelam | como se aquecem os pinguins | os pinguins têm frio
+= Protegem-nos penas muito densas e uma grossa camada de gordura. Com muito frio, os pinguins-imperador juntam-se e revezam-se do lado de fora.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Penguin
+
+5531 É preciso arrefecer os ovos cozidos em água fria?
+~ ovos cozidos água fria | porque se põem os ovos em água fria
+= Não é preciso. A água fria para a cozedura, bom para ovos moles. Se quer guardar os ovos cozidos mais tempo, deixe-os arrefecer sozinhos.
+> -
+# BZfE | https://www.bzfe.de
+
+5532 Porque é que a minha orquídea perde as flores?
+~ orquídea perde flores | caem as flores da orquídea | porque caem as flores da orquídea
+= Depois de muitas semanas é normal, depois descansa. Se caem cedo, costuma ser corrente de ar, água a mais, ar seco ou um lugar novo. Ponha-a com luz e não a mude de sítio.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Phalaenopsis
+
+5533 Onde dorme um ouriço?
+~ onde dormem os ouriços | quando dormem os ouriços
+= De dia num ninho de folhas debaixo de sebes, montes de lenha ou arbustos. De noite procura comida. Passa o inverno a dormir num ninho grosso; deixe um canto com folhas no jardim.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Hedgehog
+
+5534 Os ouriços são perigosos?
+~ o ouriço é perigoso | os ouriços mordem | pode-se tocar num ouriço
+= Não, com medo o ouriço só se enrola numa bola. Pegue nele com luvas e lave as mãos depois, porque pode ter germes e pulgas. Se estiver saudável, é melhor deixá-lo em paz.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Hedgehog
+
+5535 Quantas óperas escreveu Mozart?
+~ óperas de mozart | que óperas escreveu mozart
+= Cerca de 20, conforme se conta. As mais conhecidas são «A Flauta Mágica», «As Bodas de Fígaro», «Don Giovanni» e «Così fan tutte». Escreveu a primeira com onze anos.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Mozart
+
+5536 Qual é a maior ilha da Grécia?
+~ maior ilha grega | a maior ilha grega
+= Creta, com cerca de 8.300 quilómetros quadrados. Seguem-se Eubeia, Lesbos e Rodes.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Crete
+
+5537 Até quando se deseja feliz ano novo?
+~ até quando se diz feliz ano novo | até quando se diz bom ano
+= Normalmente até meados de janeiro, muitos param nos Reis, a 6 de janeiro. Se vir alguém pela primeira vez mais tarde, ainda fica bem.
+> -
+# Wikipedia | https://pt.wikipedia.org/wiki/Ano-Novo
+
+5538 Quando é o Ano Novo em Nova Iorque?
+~ a que horas é o ano novo em nova iorque | quando começa o ano em nova iorque
+= Às 5 da manhã de 1 de janeiro, hora de Portugal continental, porque Nova Iorque está cinco horas atrás.
+> -
+# timeanddate | https://www.timeanddate.com
+
+5539 Como cumpro as resoluções de Ano Novo?
+~ como cumprir as resoluções | como manter as resoluções de ano novo
+= Escolha só uma e pequena: «andar 20 minutos à terça» em vez de «mais desporto». Junte-a a algo que já faz e, se falhar um dia, continue. Eu posso lembrar-lhe.
+> -
+# NHS | https://www.nhs.uk
+
+5540 O que muda em 2027?
+~ o que muda a 1 de janeiro | novidades 2027 | mudanças em 2027
+= Não tenho uma lista completa. A 1 de janeiro costumam mudar o salário mínimo, pensões, impostos, rendas e tarifas. O oficial está no Portal do Governo e no Diário da República.
+> -
+# Kommission | https://commission.europa.eu
+
+5542 O que é o bolo-rei?
+~ bolo rei | porque se come bolo-rei | bolo rei o que é
+= Um bolo redondo com um buraco no meio, frutos secos e fruta cristalizada, que se come do Natal ao Dia de Reis, a 6 de janeiro. Antigamente escondia-se uma fava: quem a encontrava pagava o próximo bolo.
+> -
+# Wikipedia | https://pt.wikipedia.org/wiki/Bolo_rei
+
+5547 Qual é o planeta mais quente?
+~ planeta mais quente | que planeta é o mais quente | que temperatura faz em vénus | que planeta tem a temperatura mais alta
+= Vénus, com cerca de 465 graus. É mais quente do que Mercúrio, embora este esteja mais perto do Sol: a sua atmosfera densa retém o calor.
+> -
+# NASA | https://science.nasa.gov/venus/venus-facts/
+
+5548 Posso fazer panquecas com leite de aveia?
+~ panquecas com leite de aveia | panquecas sem leite | panquecas com bebida vegetal | posso usar leite de aveia nas panquecas
+= Sim, substitui o leite na mesma quantidade. Também dá com bebida de soja ou amêndoa e, se faltar, água com gás.
+> -
+# Tipp
+
+5549 Em que telemóveis funciona o heylivo?
+~ em que telemóvel funciona o heylivo | em que dispositivos funciona o heylivo | a app funciona no meu telemóvel | a aplicação funciona em android e iphone
+= Em qualquer iPhone ou telemóvel Android, no tablet e no computador. O heylivo abre no navegador, não precisa de descarregar nada.
+> -
+# heylivo | https://heylivo.com
+
+5550 Onde ficam o norte, o sul, o este e o oeste?
+~ norte sul este oeste | norte sul leste oeste | onde fica o este | onde fica o leste | onde fica o oeste | para que lado é o oeste
+= O sol nasce a este e põe-se a oeste. Na Europa, ao meio-dia, está a sul, e o norte fica do lado oposto. Nos mapas o norte costuma estar em cima e o este à direita.
+> -
+# Wikipedia | https://pt.wikipedia.org/wiki/Pontos_cardeais

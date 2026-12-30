@@ -870,6 +870,7 @@
     if (!it) return t("today.good") + " " + t("today.goodText");
     var s2 = status(it), d = fromISO(it.due);
     var rel = s2.days <= 60 ? ", " + whenSpoken(it) : "";
+    window.livoHit = { it: it, t: X.next + " " + spokenTitleClean(it) }; // "Und danach?", "Wie lange noch bis dahin?" (termin.js)
     return X.next + " " + spokenTitleClean(it) + " " + fill(M.on, { d: dayText(d) }) + (it.time ? " " + atText(it.time) : "") + rel + ".";
   }
   // "in 3 Tagen / Wochen / Monaten / Jahren" - wie die Spracheingabe es liest (LEX in voice.js)
@@ -1205,6 +1206,9 @@
       if (cond) { ++askNo; kind = "katalog"; window.livoGuess = null; speak(null, cond); return cond; }
       var again = R && !noWay ? R.more(text) : null; // "Erklär mir das genauer" (rueckfrage.js)
       if (again) { ++askNo; window.livoGuess = null; if (again.none) { kind = "keep"; window.livoOffer = null; } else kind = "katalog"; speak(null, again.t); return again.t; }
+      // Anschlussfrage zum Thema von eben: "Wie lange dauert das?", "Und welche Unterlagen brauche ich?" (thema.js)
+      var th = window.livoFaden && !noWay ? livoFaden.antwort(text, typed0, function (q, kinds) { r = probe(q); lastAsk = ask0; return !missed(r) && kinds.test(kind) ? r : ""; }) : null;
+      if (th) { ++askNo; kind = th.k; window.livoGuess = null; speak(null, th.t); return th.t; }
       // Klingt genau wie eine Frage im Katalog, ist nur anders geschrieben ("Commant …", klang.js)
       if (window.livoKlang && window.livoKatalog && !livoKatalog.said(text)) for (i = 0; i < 2; i++) {
         var sound = i ? V.tidy(text) : text; sound = sound && livoKlang.phrase(sound);
@@ -1240,6 +1244,14 @@
       if (kind === "katalog" && R && !(window.livoKatalog && livoKatalog.said(text))) { // "Geht das auch mit Essig?" - was wörtlich im Katalog steht, passt immer
         var stray = window.livoEntry, else1 = R.off(text, stray);
         if (else1) { var better = R.ref(text); window.livoGuess = null; if (!better) { kind = "help:miss"; window.livoOffer = null; } speak(null, better || else1); return better || else1; }
+      }
+      // Ganz anderes Thema, obwohl "er" oder "das" das Thema von eben meint: lieber ehrlich "mehr weiß ich nicht" (thema.js)
+      var fremd = window.livoFaden && !noWay && kind === "katalog" && livoFaden.fremd(typed0, window.livoEntry);
+      if (window.livoFaden && !noWay && !world && (missed(r) || fremd)) {
+        var kf = kind, gf = window.livoGuess, tf = livoFaden.spaet(typed0, function (q, kinds) { var x = probe(q); lastAsk = ask0; return !missed(x) && kinds.test(kind) ? x : ""; }), nf = fremd && !tf && R ? R.texts[LANG].none : "";
+        if (tf) { ++askNo; kind = tf.k; window.livoGuess = null; speak(null, tf.t); return tf.t; }
+        if (nf) { kind = "help:miss"; window.livoGuess = window.livoOffer = null; speak(null, nf); return nf; }
+        kind = kf; window.livoGuess = gf;
       }
       if (!missed(r) && !world) {
         // "Um so tell me how do I …": Mit den Füllwörtern sieht es nach den eigenen Fristen aus, ohne sie nach einer Alltagsfrage
@@ -1680,6 +1692,7 @@
   }
   function rechnen(text, loose) {
     var r = null;
+    try { r = askMode && !loose && window.livoBuendnis ? livoBuendnis(text) : null; if (r) { kind = "calc"; return r; } } catch (e) { r = null; } // "Welche Länder sind in der EU?" (buendnis.js), auch wenn die Frage wörtlich im Katalog steht
     try { r = askMode && !loose ? (window.livoLogik && livoLogik(text)) || (window.livoDinge && !(window.livoKatalog && livoKatalog.said(text) && !/(vollmond|neumond|wo wohnt)/.test(simple(text))) && livoDinge(text)) || null : null; } catch (e) { r = null; } // "Was ist die Hälfte von 50?", "Ich bin 1980 geboren, wie alt bin ich?" (logik.js)
     try { var zahl = !r && askMode && !loose && window.livoZahlwort ? livoZahlwort(text, LANG) : text; if (zahl !== text) r = (window.livoLogik && livoLogik(zahl)) || (window.livoDinge && livoDinge(zahl)) || null; } catch (e) { r = null; } // "doksanın yarısı kaç"
     try { r = r || (askMode && typeof livoRechnen === "function" ? livoRechnen(text, loose) : null); } catch (e) { r = null; }

@@ -10,7 +10,7 @@
   var STORE = "livo-ml", stand = null, work = null, ready = false, lang = "", job = null, n = 0, wait = {}, last = {}, dbSent = "";
   function able() { return typeof caches !== "undefined" && typeof Worker === "function" && typeof DecompressionStream === "function" && typeof WebAssembly === "object" && typeof BigInt64Array === "function"; }
   function l() { return typeof LANG !== "undefined" ? LANG : "de"; }
-  function names(s, g) { return { kern: s.kern, wasm: s.wasm, woerter: s[g].woerter, liste: s[g].liste, katalog: s[g].katalog }; }
+  function names(s, g) { var o = { kern: s.kern, wasm: s.wasm, woerter: s[g].woerter, liste: s[g].liste, katalog: s[g].katalog }; if (s[g].neu) o.neu = s[g].neu; return o; } // neu = kleine Zusatzdatei mit den Änderungen seit der Grunddatei
   function getStand() {
     return stand ? Promise.resolve(stand) : fetch("ml/stand.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
       .then(function (s) { try { localStorage.setItem("livo.ml", JSON.stringify(s)); } catch (e) {} return (stand = s); }, function (e) {
@@ -45,7 +45,7 @@
         var N = names(s, g), K = Object.keys(N), out = {};
         return K.reduce(function (p, k) { return p.then(function () { return file(c, N[k]).then(function (b) { out[k] = b; }); }); }, Promise.resolve()).then(function () {
           var all = {}; [s.kern, s.wasm].forEach(function (f) { all[f] = 1; });
-          Object.keys(s).forEach(function (x) { if (s[x].woerter) { all[s[x].woerter] = all[s[x].liste] = all[s[x].katalog] = 1; } });
+          Object.keys(s).forEach(function (x) { if (s[x].woerter) { all[s[x].woerter] = all[s[x].liste] = all[s[x].katalog] = 1; if (s[x].neu) all[s[x].neu] = 1; } });
           c.keys().then(function (q) { q.forEach(function (r) { var f = r.url.split("/").pop(); if (!all[f] && f.indexOf("mem-") !== 0) c.delete(r); }); }).catch(function () {});
           return out;
         });
@@ -69,12 +69,12 @@
           else if (m.k === "fail") { stop(); ok(false); }
           else if (m.k === "hits" && wait[m.n]) { wait[m.n](m); delete wait[m.n]; }
         };
-        work.postMessage({ k: "start", files: f, mem: "mem-" + stand[g].achsen }, [f.kern, f.wasm, f.woerter, f.liste, f.katalog]);
+        work.postMessage({ k: "start", files: f, mem: "mem-" + stand[g].achsen }, [f.kern, f.wasm, f.woerter, f.liste, f.katalog].concat(f.neu ? [f.neu] : []));
       });
     }).catch(function () { job = null; return false; })); // beim nächsten Öffnen noch einmal
   }
   var API = window.livoMl = {
-    VERSION: 2,
+    VERSION: 3,
     load: load,
     // still im Hintergrund holen (app.js, kurz nach dem Start), ohne das Modell in den Speicher zu laden
     fetch: function () { if (able()) return files().then(function () { return true; }, function () { return false; }); return Promise.resolve(false); },

@@ -54,7 +54,7 @@ function embed(q) {
 function top(best, n) { return Array.from(best).sort(function (a, b) { return b[1] - a[1]; }).slice(0, n); }
 
 function start(f) {
-  return Promise.all([f.kern, f.woerter, f.liste, f.katalog, f.wasm].map(unzip)).then(function (a) {
+  return Promise.all([f.kern, f.woerter, f.liste, f.katalog, f.wasm].concat(f.neu ? [f.neu] : []).map(unzip)).then(function (a) {
     // kern = Modell mit Lücke für den Wortschatz: 4 Byte Stelle, 4 Byte Länge der Lücke, dann das Modell ohne die Lücke
     var h = new DataView(a[0]), at = h.getUint32(0, true), gap = h.getUint32(4, true), body = new Uint8Array(a[0], 8), m = new Uint8Array(body.length + gap);
     m.set(body.subarray(0, at)); m.set(new Uint8Array(a[1]), at); m.set(body.subarray(at), at + gap);
@@ -63,10 +63,18 @@ function start(f) {
     // (kleine ganze Zahlen, spaltenweise - so packt gzip sie am besten)
     var c = a[3], v = new DataView(c), k = v.getUint32(0, true), n = v.getUint32(4, true), p = 8;
     P = { k: k, mean: new Float32Array(c, p, D), axes: Float32Array.from(new Int16Array(c, p + 4 * D, k * D), function (x) { return x / 32767; }) }; p += 4 * D + 2 * k * D;
-    nr = new Uint32Array(c, p, n); size = new Float32Array(n); W = new Int8Array(n * k);
-    var col = new Int8Array(c, p + 4 * n, n * k), i, d, x;
-    for (d = 0; d < k; d++) for (i = 0; i < n; i++) { x = col[d * n + i]; W[i * k + d] = x; size[i] += x * x; }
-    for (i = 0; i < n; i++) size[i] = Math.sqrt(size[i]) || 1;
+    // Zusatzdatei: Zahl der gestrichenen und der neuen Zeilen, gestrichene Zeilen der Grunddatei, Nummern und Vektoren der neuen
+    var z = a[5], y = z ? new DataView(z) : null, off = y ? y.getUint32(0, true) : 0, add = y ? y.getUint32(4, true) : 0, all = n - off + add, to = new Int32Array(n), i, d, x, j, g = 0;
+    var gone = z ? new Uint32Array(z, 8, off) : [];
+    for (i = 0, j = 0; i < n; i++) { if (g < off && gone[g] === i) { g++; to[i] = -1; } else to[i] = j++; }
+    nr = new Uint32Array(all); size = new Float32Array(all); W = new Int8Array(all * k);
+    function put(num, col, m0, at0) { // spaltenweise -> zeilenweise
+      for (i = 0; i < m0; i++) { j = at0 < 0 ? to[i] : at0 + i; if (j >= 0) nr[j] = num[i]; }
+      for (d = 0; d < k; d++) for (i = 0; i < m0; i++) { j = at0 < 0 ? to[i] : at0 + i; if (j >= 0) { x = col[d * m0 + i]; W[j * k + d] = x; size[j] += x * x; } }
+    }
+    put(new Uint32Array(c, p, n), new Int8Array(c, p + 4 * n, n * k), n, -1);
+    if (add) put(new Uint32Array(z, 8 + 4 * off, add), new Int8Array(z, 8 + 4 * off + 4 * add, add * k), add, all - add);
+    for (i = 0; i < all; i++) size[i] = Math.sqrt(size[i]) || 1;
     ort.env.wasm.numThreads = 1; ort.env.wasm.wasmBinary = a[4];
     ort.env.wasm.wasmPaths = { mjs: new URL("vendor/ort/ort-wasm-simd-threaded.mjs", self.location.href).href };
     return ort.InferenceSession.create(m, { executionProviders: ["wasm"] });
