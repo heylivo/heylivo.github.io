@@ -95,7 +95,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Bodensee
 
 1318 Quel est le plus long fleuve du monde ?
-~ Nil ou Amazone | longueur du Nil | le plus grand fleuve
+~ Nil ou Amazone | longueur du Nil | le plus grand fleuve | quel est le plus long fleuve | plus long fleuve
 = On cite en général le Nil. Ce n’est pas tout à fait sûr : selon les mesures, l’Amazone est devant.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Liste_der_l%C3%A4ngsten_Fl%C3%BCsse_der_Erde
@@ -2255,7 +2255,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 Qu’est-ce qu’un compromis ?
-~ compromis | c’est quoi la démocratie | c’est quoi une dictature
+~ compromis
 = Chacun cède un peu pour que la solution convienne à tous. En démocratie, où le peuple élit son gouvernement, c’est courant. Dans une dictature, une seule personne décide.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -3821,7 +3821,7 @@
 # Tipp
 
 2793 Qu'est-ce que la démocratie ?
-~ démocratie | séparation des pouvoirs
+~ démocratie | séparation des pouvoirs | c'est quoi la démocratie | différence entre démocratie et dictature
 = Le peuple décide, le plus souvent en votant. Gouvernement, parlement et justice sont séparés et se contrôlent. Dans une dictature, une personne ou un groupe décide seul.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Demokratie
@@ -5518,7 +5518,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Sexagesimalsystem
 
 3995 Pourquoi roule-t-on à gauche en Angleterre ?
-~ rouler à gauche | pays où l'on roule à gauche | conduite à gauche
+~ rouler à gauche | conduite à gauche
 = Autrefois, on chevauchait à gauche pour garder la main droite libre, et c'est resté. On roule aussi à gauche en Irlande, à Malte, à Chypre, en Australie et au Japon. Le conducteur est toujours côté milieu de la route.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Links-_und_Rechtsverkehr
@@ -9514,6 +9514,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Republik
 
 4927 Qu'est-ce qu'une dictature ?
+~ c'est quoi une dictature
 = Une personne ou un petit groupe détient tout le pouvoir. Il n'y a ni élections libres, ni presse libre, ni justice indépendante. Le contraire est la démocratie.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Diktatur
@@ -12981,5 +12982,95 @@
 5495 Comment guérir vite ?
 ~ comment me rétablir vite | comment aller mieux rapidement
 = Reposez-vous, dormez beaucoup, buvez assez et mangez léger. Attendez d’aller bien pour le sport. Si cela empire ou dure, voyez un médecin. Bon rétablissement !
+> -
+# Tipp
+
+5496 Pourquoi les chats miaulent-ils ?
+~ pourquoi les chats miaulent | pourquoi mon chat miaule | pourquoi mon chat miaule tout le temps
+= Les chatons appellent ainsi leur mère. Les chats adultes miaulent surtout vers nous, car nous réagissons : nourriture, porte ou attention. S'il miaule soudain bien plus, demandez au vétérinaire.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Meow
+
+5497 Pourquoi avons-nous des ongles ?
+~ pourquoi on a des ongles | à quoi servent les ongles | de quoi sont faits les ongles
+= Ils protègent le bout des doigts et aident à saisir et à gratter. Ils sont en kératine, comme les cheveux. Ceux des mains poussent d'environ 3 millimètres par mois.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nail_(anatomy)
+
+5498 Que fait un juge ?
+~ c'est quoi le métier de juge | quel est le rôle d'un juge
+= Il dirige l'audience, écoute les deux parties et les témoins, puis décide selon la loi. Il est indépendant : personne ne peut lui dicter son jugement.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Judge
+
+5499 Que fait un plombier ?
+~ quand appeler un plombier | c'est quoi le métier de plombier
+= Il s'occupe de l'eau, de la salle de bains et du chauffage : tuyaux, fuites, canalisations bouchées, toilettes et robinets. Si un tuyau casse, fermez d'abord l'arrivée d'eau générale.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Plumber
+
+5500 Que fait un maire ?
+~ c'est quoi un maire | quel est le rôle du maire
+= Il dirige la commune et ses services, la représente et applique ce que décide le conseil municipal, par exemple pour les écoles et les rues. Il célèbre aussi les mariages.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Mayor
+
+5501 Que fait une infirmière ?
+~ que fait un infirmier | c'est quoi le métier d'infirmière
+= Elle soigne les malades, donne les médicaments prescrits, s'occupe des plaies, mesure la tension et la fièvre et soutient les patients et leurs proches.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nursing
+
+5502 Que fait un pharmacien ?
+~ que fait une pharmacienne | quel est le rôle du pharmacien
+= Il délivre les médicaments, vérifie l'ordonnance, explique la prise et s'assure que plusieurs produits vont ensemble. Pour un petit souci, vous pouvez aussi lui demander conseil.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Pharmacist
+
+5503 Qu'est-ce qu'un stage ?
+~ c'est quoi un stage | à quoi sert un stage
+= Vous travaillez peu de temps dans une entreprise pour découvrir un métier, souvent pendant les études. La rémunération dépend du type de stage et de sa durée.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Internship
+
+5504 Qu'est-ce qu'un prêt ?
+~ c'est quoi un prêt | c'est quoi un crédit | comment fonctionne un crédit
+= On vous prête de l'argent et vous le rendez par mensualités, avec des intérêts. Pour 1 000 euros empruntés, vous payez donc plus de 1 000 euros. Comparez toujours le TAEG.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Loan
+
+5505 Comment fonctionne une banque ?
+~ que fait une banque | comment une banque gagne de l'argent
+= Elle garde l'argent sur des comptes, fait les virements et accorde des prêts. Elle gagne surtout parce que ses prêts rapportent plus d'intérêts qu'elle n'en verse aux épargnants, plus les frais.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Bank
+
+5506 Combien d'yeux a une araignée ?
+~ combien d'yeux ont les araignées
+= La plupart ont huit yeux, certaines six ou moins. Beaucoup voient pourtant mal et sentent surtout les vibrations. Les araignées sauteuses, elles, voient très bien.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Spider
+
+5507 Combien fait un quart de litre ?
+~ un quart de litre en ml | combien de ml dans un quart de litre
+= 250 millilitres. Un demi-litre fait 500 et un huitième de litre 125 millilitres.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Litre
+
+5508 Dans quels pays roule-t-on à gauche ?
+~ où roule-t-on à gauche | où est-ce qu'on roule à gauche | pays où on roule à gauche
+= En Europe : Royaume-Uni, Irlande, Malte et Chypre. Ailleurs, par exemple : Australie, Nouvelle-Zélande, Japon, Inde, Thaïlande, Indonésie et Afrique du Sud.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic
+
+5509 Que cuisiner avec des pommes de terre ?
+~ que faire avec des pommes de terre | plats avec des pommes de terre | quoi faire avec des patates
+= Pommes sautées, purée, gratin, soupe, galettes, hachis parmentier ou salade. Facile au four : des quartiers avec huile et sel à 200 degrés, environ 35 minutes.
+> -
+# Tipp
+
+4187 Combien peut peser une valise ?
+~ combien de kilos pour une valise | quel poids pour la valise en avion | poids maximum d'une valise
+= C'est écrit sur votre billet, chaque compagnie a ses règles. Souvent 20 à 23 kilos pour la valise et 7 à 10 pour le bagage à main. Pesez-la chez vous, à l'aéroport cela coûte cher.
 > -
 # Tipp

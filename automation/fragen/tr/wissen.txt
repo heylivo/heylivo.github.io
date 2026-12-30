@@ -2255,7 +2255,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 Uzlaşma nedir?
-~ demokrasi nedir | kompromi ne demek
+~ kompromi ne demek
 = Çözüm herkese uysun diye iki tarafın da biraz geri adım atmasıdır. Halkın yönetimini seçtiği demokraside olağandır. Diktatörlükte tek kişi karar verir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -5477,7 +5477,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Sexagesimalsystem
 
 3995 İngiltere'de neden soldan gidilir?
-~ soldan trafik | soldan araba kullanılan ülkeler | sol şeritte gitmek
+~ soldan trafik | sol şeritte gitmek
 = Eskiden sağ el boş kalsın diye soldan at sürülürdü, öyle de kaldı. İrlanda, Malta, Kıbrıs, Avustralya ve Japonya'da da soldan gidilir. Sürücü hep yolun ortasına yakın oturur.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Links-_und_Rechtsverkehr
@@ -12945,5 +12945,101 @@
 5495 Nasıl çabuk iyileşirim?
 ~ çabuk iyileşmek için ne yapmalı | hızlı iyileşmek
 = Dinlen, bol uyu, yeterince iç ve hafif ye. Spor için iyi olmayı bekle. Kötüleşirse ya da uzun sürerse doktora git. Geçmiş olsun!
+> -
+# Tipp
+
+5496 Kediler neden miyavlar?
+~ kedim neden miyavlıyor | kedim neden sürekli miyavlıyor | kedi niye miyavlar
+= Yavrular annesini böyle çağırır. Yetişkin kediler en çok bize miyavlar, çünkü tepki veririz: yemek, kapıyı aç ya da ilgi. Kedin birden çok daha fazla miyavlarsa veterinere sor.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Meow
+
+5497 Neden tırnağımız var?
+~ tırnak ne işe yarar | tırnaklar neden var | tırnak neyden oluşur
+= Parmak uçlarını korur, tutmaya ve kaşımaya yardım eder. Saç gibi keratinden oluşur. El tırnakları ayda yaklaşık 3 milimetre uzar.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nail_(anatomy)
+
+5498 Hakim ne iş yapar?
+~ yargıç ne iş yapar | hakim ne yapar | hakimin görevi nedir
+= Duruşmayı yönetir, iki tarafı ve tanıkları dinler ve yasaya göre karar verir. Bağımsızdır, kimse ona nasıl karar vereceğini söyleyemez.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Judge
+
+5499 Tesisatçı ne iş yapar?
+~ su tesisatçısı ne yapar | ne zaman tesisatçı çağırmalıyım
+= Su, banyo ve ısıtmayla ilgilenir: boru döşer, kaçakları onarır, tıkanan gideri açar, klozet ve musluk takar. Boru patlarsa önce ana vanayı kapat.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Plumber
+
+5500 Belediye başkanı ne iş yapar?
+~ belediye başkanı ne yapar | belediye başkanı kimdir
+= Belediyeyi ve hizmetlerini yönetir, onu temsil eder ve meclisin kararlarını uygular: örneğin yol, çöp, su ve toplu taşıma.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Mayor
+
+5501 Hemşire ne iş yapar?
+~ hemşire ne yapar | hemşirenin görevi nedir
+= Hastalara bakar, doktorun yazdığı ilaçları verir, yaralarla ilgilenir, tansiyon ve ateş ölçer, hastalara ve ailelerine destek olur.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nursing
+
+5502 Eczacı ne iş yapar?
+~ eczacı ne yapar | eczacının görevi nedir
+= İlaçları verir, reçeteyi kontrol eder, nasıl kullanacağını anlatır ve ilaçların birbiriyle uyumuna bakar. Küçük şikâyetlerde ona da danışabilirsin.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Pharmacist
+
+5503 Staj nedir?
+~ staj ne demek | staj ne işe yarar
+= Bir mesleği tanımak için kısa süre bir iş yerinde çalışırsın, çoğu zaman okurken. Ücret alıp almaman stajın türüne ve süresine bağlıdır.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Internship
+
+5504 Kredi nedir?
+~ kredi ne demek | kredi nasıl çalışır | borç almak nedir
+= Para ödünç alır, faiziyle birlikte taksit taksit geri ödersin. 1.000 lira alırsan sonunda 1.000 liradan fazla ödersin. Bu yüzden toplam maliyeti karşılaştır.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Loan
+
+5505 Banka nasıl çalışır?
+~ banka ne yapar | banka nasıl para kazanır | banka nedir
+= Parayı hesaplarda tutar, havale yapar ve kredi verir. En çok, kredilerden mevduata ödediğinden fazla faiz alarak ve ücretlerle kazanır.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Bank
+
+5506 Örümceğin kaç gözü var?
+~ örümceklerin kaç gözü vardır
+= Çoğunun sekiz gözü vardır, bazılarının altı ya da daha az. Yine de birçoğu kötü görür, daha çok titreşimi hisseder. Zıplayan örümcekler ise çok iyi görür.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Spider
+
+5507 Çeyrek litre ne kadar?
+~ çeyrek litre kaç ml | bir litrenin dörtte biri kaç ml
+= 250 mililitre. Yarım litre 500, sekizde bir litre 125 mililitredir.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Litre
+
+2793 Demokrasi nedir?
+~ demokrasi ne demek | demokrasi ile diktatörlük farkı | demokrasi nasıl işler
+= Halk karar verir, çoğu zaman oy kullanarak. Hükümet, meclis ve mahkemeler ayrıdır ve birbirini denetler. Diktatörlükte ise tek kişi ya da bir grup karar verir.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Democracy
+
+5508 Hangi ülkelerde araba soldan gider?
+~ hangi ülkelerde soldan gidilir | nerede soldan gidilir | trafiğin soldan aktığı ülkeler
+= Avrupa'da İngiltere, İrlanda, Malta ve Kıbrıs. Dışında örneğin Avustralya, Yeni Zelanda, Japonya, Hindistan, Tayland, Endonezya ve Güney Afrika.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic
+
+5509 Patatesle ne pişirebilirim?
+~ patatesle ne yapabilirim | patates yemekleri | patatesle ne yapılır
+= Kızartma, püre, fırında patates, patates yemeği, çorba, mücver ya da patates salatası. Fırında kolay: yağ ve tuzla elma dilim, 200 derecede yaklaşık 35 dakika.
+> -
+# Tipp
+
+4187 Bavul kaç kilo olabilir?
+~ bavul en fazla kaç kilo olmalı | uçağa kaç kilo bagaj alabilirim | valiz kaç kilo olabilir
+= Biletinde yazar, her havayolunda farklıdır. Çoğu zaman bavul için 20-23, el bagajı için 7-10 kilodur. Evde tart, havalimanında pahalıya gelir.
 > -
 # Tipp

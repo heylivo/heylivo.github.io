@@ -2365,7 +2365,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 Was ist ein Kompromiss?
-~ kompromiss | demokratie einfach erklärt | was bedeutet demokratie
+~ kompromiss
 = Beide geben etwas nach, damit eine Lösung für alle passt. In der Demokratie, also wenn das Volk seine Regierung wählt, gehört das zum Alltag. In einer Diktatur bestimmt einer allein.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -3319,7 +3319,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Hummeln
 
 2542 Ist die Spinne ein Insekt?
-~ spinne insekt | wie viele augen hat eine spinne | spinnentiere | insekten beine
+~ spinne insekt | spinnentiere | insekten beine
 = Nein. Insekten haben sechs Beine, Spinnen acht. Die meisten Spinnen haben auch acht Augen.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Webspinnen
@@ -4135,7 +4135,7 @@
 # Tipp
 
 2793 Was ist Demokratie?
-~ herrschaft des volkes | monarchie unterschied | diktatur
+~ herrschaft des volkes | monarchie unterschied | diktatur | demokratie einfach erklärt | was bedeutet demokratie | wie funktioniert demokratie
 = Das Volk entscheidet, meist indem es wählt. Regierung, Parlament und Gerichte sind getrennt und kontrollieren sich. In einer Diktatur entscheidet einer oder eine Gruppe allein.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Demokratie
@@ -6013,7 +6013,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Sexagesimalsystem
 
 3995 Warum fährt man in England links?
-~ linksverkehr | england links fahren | länder mit linksverkehr | auf der falschen seite fahren | tipps linksverkehr
+~ linksverkehr | england links fahren | auf der falschen seite fahren | tipps linksverkehr
 = Früher ritt man links, um die rechte Hand frei zu haben, und dabei blieb es. Links fährt man auch in Irland, Malta, Zypern, Australien und Japan. Merkhilfe: Der Fahrer sitzt immer zur Straßenmitte.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Links-_und_Rechtsverkehr
@@ -12912,5 +12912,89 @@
 5495 Wie werde ich schnell gesund?
 ~ wie werde ich schnell wieder gesund | was hilft beim gesundwerden | schnell wieder fit werden
 = Gönn dir Ruhe, schlaf viel, trink genug und nimm leichte Mahlzeiten. Mach erst wieder Sport, wenn es dir gut geht. Wird es schlimmer oder dauert es lange, geh zum Arzt. Gute Besserung!
+> -
+# Tipp
+
+5496 Warum miauen Katzen?
+~ warum miaut meine katze | warum miaut die katze so viel | wieso miauen katzen
+= Kätzchen rufen so ihre Mutter. Erwachsene Katzen miauen vor allem uns Menschen an, weil wir darauf reagieren: Hunger, Tür auf oder Aufmerksamkeit. Miaut deine Katze plötzlich viel mehr, frag die Tierarztpraxis.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Meow
+
+5497 Warum haben wir Fingernägel?
+~ wozu haben wir fingernägel | wofür sind fingernägel gut | warum haben menschen nägel | woraus bestehen fingernägel
+= Sie schützen die Fingerspitzen und helfen beim Greifen und Kratzen. Nägel bestehen aus Keratin, wie Haare. Fingernägel wachsen etwa 3 Millimeter im Monat.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nail_(anatomy)
+
+5498 Was macht ein Richter?
+~ was macht eine richterin | aufgaben richter | was tut ein richter
+= Der Richter leitet die Verhandlung, hört beide Seiten und Zeugen an und entscheidet nach dem Gesetz. Er ist unabhängig, niemand darf ihm das Urteil vorschreiben.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Judge
+
+5499 Was macht ein Klempner?
+~ was macht ein installateur | was macht ein sanitärinstallateur | wann brauche ich einen klempner
+= Er kümmert sich um Wasser, Bad und Heizung: Rohre verlegen, Lecks abdichten, Abflüsse frei machen, Toiletten und Hähne einbauen. Bei einem Rohrbruch dreh zuerst den Haupthahn zu.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Plumber
+
+5500 Was macht ein Bürgermeister?
+~ was macht eine bürgermeisterin | aufgaben bürgermeister | was ist ein bürgermeister
+= Er leitet die Stadt oder Gemeinde und meist auch ihre Verwaltung, vertritt sie nach außen und setzt um, was der Gemeinderat beschließt, etwa zu Schulen, Straßen und Kitas.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Mayor
+
+5501 Was macht eine Krankenschwester?
+~ was macht ein krankenpfleger | was macht eine pflegefachkraft | was macht eine krankenpflegerin
+= Sie pflegt Kranke, gibt Medikamente nach ärztlicher Anordnung, versorgt Wunden, misst Blutdruck und Fieber und ist für Patienten und Angehörige da. Heute heißt der Beruf Pflegefachfrau oder Pflegefachmann.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nursing
+
+5502 Was macht ein Apotheker?
+~ was macht eine apothekerin | aufgaben apotheker
+= Er gibt Medikamente ab, prüft das Rezept, erklärt die Einnahme und achtet darauf, dass sich mehrere Mittel vertragen. Manche Salben stellt die Apotheke selbst her. Frag dort ruhig nach.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Pharmacist
+
+5503 Was ist ein Praktikum?
+~ was bedeutet praktikum | wozu macht man ein praktikum
+= Du arbeitest für kurze Zeit in einem Betrieb mit, um einen Beruf kennenzulernen. Es gibt Praktika in der Schule, im Studium und freiwillige. Ob du Geld bekommst, hängt von Art und Dauer ab.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Internship
+
+5504 Was ist ein Kredit?
+~ was bedeutet kredit | was ist ein darlehen | wie funktioniert ein kredit
+= Du leihst dir Geld und zahlst es in Raten zurück, dazu kommen Zinsen. Wer 1.000 Euro leiht, zahlt am Ende also mehr als 1.000 Euro. Vergleich darum immer den effektiven Jahreszins.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Loan
+
+5505 Wie funktioniert eine Bank?
+~ was macht eine bank | wie verdient eine bank geld | was ist eine bank
+= Sie verwahrt Geld auf Konten, führt Überweisungen aus und vergibt Kredite. Geld verdient sie vor allem, weil sie für Kredite mehr Zinsen nimmt, als sie Sparern gibt, dazu mit Gebühren.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Bank
+
+5506 Wie viele Augen hat eine Spinne?
+~ wie viele augen haben spinnen | spinne augen anzahl
+= Die meisten Spinnen haben acht Augen, manche nur sechs oder weniger. Trotzdem sehen viele schlecht und spüren vor allem Erschütterungen. Springspinnen sehen dagegen sehr gut.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Spider
+
+5507 Wie viel ist ein Viertelliter?
+~ wie viel ist ein viertel liter | viertelliter in ml | wie viel ml sind ein viertel liter | wie viel ist ein achtelliter
+= 250 Milliliter. Ein halber Liter sind 500, ein Achtelliter 125 Milliliter.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Litre
+
+5508 In welchen Ländern fährt man links?
+~ wo fahren autos links | wo fährt man links | länder mit linksverkehr | wo ist linksverkehr
+= In Europa in Großbritannien, Irland, Malta und Zypern. Sonst zum Beispiel in Australien, Neuseeland, Japan, Indien, Thailand, Indonesien und Südafrika.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic
+
+5509 Was kann ich mit Kartoffeln kochen?
+~ was kann ich mit kartoffeln machen | was koche ich mit kartoffeln | kartoffelgerichte | ideen mit kartoffeln
+= Bratkartoffeln, Püree, Ofenkartoffeln mit Quark, Gratin, Kartoffelsuppe, Puffer oder Kartoffelsalat. Schnell geht es im Ofen: Spalten mit Öl und Salz bei 200 Grad, etwa 35 Minuten.
 > -
 # Tipp

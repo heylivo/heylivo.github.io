@@ -95,7 +95,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Bodensee
 
 1318 Qual é o rio mais comprido do mundo?
-~ o Nilo ou o Amazonas | comprimento do Nilo | o maior rio
+~ o Nilo ou o Amazonas | comprimento do Nilo | o maior rio | qual é o rio mais longo | qual é o rio mais comprido | rio mais longo do mundo | rio mais comprido
 = Costuma dizer-se que é o Nilo. Não é totalmente certo: conforme se mede, ganha o Amazonas.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Liste_der_l%C3%A4ngsten_Fl%C3%BCsse_der_Erde
@@ -2255,7 +2255,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 O que é um compromisso entre duas partes?
-~ chegar a um acordo | o que é a democracia
+~ chegar a um acordo
 = As duas partes cedem um pouco para que a solução sirva a todos. Na democracia, onde o povo escolhe o seu governo, é o normal. Numa ditadura decide um só.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -5494,7 +5494,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Sexagesimalsystem
 
 3995 Porque se conduz à esquerda em Inglaterra?
-~ conduzir à esquerda | países onde se conduz à esquerda | circulação pela esquerda
+~ conduzir à esquerda | circulação pela esquerda
 = Antigamente cavalgava-se à esquerda para ter livre a mão direita, e assim ficou. Também é assim na Irlanda, em Malta, no Chipre, na Austrália e no Japão. O condutor vai sempre do lado do meio da estrada.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Links-_und_Rechtsverkehr
@@ -12976,5 +12976,101 @@
 5495 Como melhoro depressa?
 ~ como ficar bom depressa | como recuperar rapidamente
 = Descanse, durma muito, beba bastante e coma leve. Espere com o desporto até estar bem. Se piorar ou durar muito, vá ao médico. As melhoras!
+> -
+# Tipp
+
+5496 Porque miam os gatos?
+~ porque mia o meu gato | porque mia tanto o meu gato | por que os gatos miam
+= Os gatinhos chamam assim a mãe. Os adultos miam sobretudo para nós, porque reagimos: comida, abrir a porta ou atenção. Se de repente miar muito mais, pergunte ao veterinário.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Meow
+
+5497 Porque temos unhas?
+~ para que servem as unhas | de que são feitas as unhas
+= Protegem a ponta dos dedos e ajudam a agarrar e a coçar. São de queratina, como o cabelo. As das mãos crescem uns 3 milímetros por mês.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nail_(anatomy)
+
+5498 O que faz um juiz?
+~ o que faz uma juíza | qual é o trabalho de um juiz
+= Dirige o julgamento, ouve as duas partes e as testemunhas e decide segundo a lei. É independente: ninguém lhe pode ditar a sentença.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Judge
+
+5499 O que faz um canalizador?
+~ quando preciso de um canalizador | o que faz um encanador
+= Trata da água, da casa de banho e do aquecimento: põe canos, repara fugas, desentope esgotos e monta sanitas e torneiras. Se rebentar um cano, feche primeiro a torneira geral.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Plumber
+
+5500 O que faz um presidente da câmara?
+~ o que faz o presidente da câmara | o que faz um prefeito | o que faz um autarca
+= Dirige o município e os seus serviços, representa-o e executa o que a câmara decide, por exemplo sobre escolas, ruas e limpeza.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Mayor
+
+5501 O que faz uma enfermeira?
+~ o que faz um enfermeiro | qual é o trabalho de uma enfermeira
+= Cuida dos doentes, dá os medicamentos que o médico receitou, trata feridas, mede a tensão e a febre e apoia doentes e famílias.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nursing
+
+5502 O que faz um farmacêutico?
+~ o que faz uma farmacêutica | qual é o trabalho de um farmacêutico
+= Entrega medicamentos, verifica a receita, explica como tomá-los e confirma se vários combinam entre si. Para pequenos problemas também lhe pode pedir conselho.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Pharmacist
+
+5503 O que é um estágio?
+~ para que serve um estágio | o que significa estágio
+= Trabalha pouco tempo numa empresa para conhecer uma profissão, muitas vezes durante os estudos. Se é pago depende do tipo e da duração.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Internship
+
+5504 O que é um empréstimo?
+~ como funciona um empréstimo | o que é um crédito
+= Emprestam-lhe dinheiro e devolve-o em prestações com juros. Se pedir 1000 euros, no fim paga mais de 1000. Compare sempre a TAEG.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Loan
+
+5505 Como funciona um banco?
+~ o que faz um banco | como ganha dinheiro um banco
+= Guarda dinheiro em contas, faz transferências e dá empréstimos. Ganha sobretudo porque cobra mais juros nos empréstimos do que paga a quem poupa, e com comissões.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Bank
+
+5506 Quantos olhos tem uma aranha?
+~ quantos olhos têm as aranhas
+= A maioria tem oito olhos, algumas só seis ou menos. Mesmo assim, muitas veem mal e sentem sobretudo as vibrações. Já as aranhas saltadoras veem muito bem.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Spider
+
+5507 Quanto é um quarto de litro?
+~ um quarto de litro em ml | quantos ml são um quarto de litro
+= 250 mililitros. Meio litro são 500 e um oitavo de litro, 125.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Litre
+
+2793 O que é a democracia?
+~ democracia | diferença entre democracia e ditadura | o que significa democracia
+= Decide o povo, quase sempre votando. Governo, parlamento e tribunais estão separados e controlam-se entre si. Numa ditadura decide uma só pessoa ou um grupo.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Democracy
+
+5508 Em que países se conduz à esquerda?
+~ onde se conduz à esquerda | países que conduzem à esquerda
+= Na Europa: Reino Unido, Irlanda, Malta e Chipre. Fora dela, por exemplo, Austrália, Nova Zelândia, Japão, Índia, Tailândia, Indonésia e África do Sul.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic
+
+5509 O que posso cozinhar com batatas?
+~ o que faço com batatas | o que posso fazer com batatas | pratos com batatas
+= Batatas assadas, puré, gratinado, sopa, tortilha ou salada de batata. Fácil no forno: gomos com azeite e sal a 200 graus, uns 35 minutos.
+> -
+# Tipp
+
+4187 Quanto pode pesar a mala?
+~ quantos quilos pode ter uma mala | quanta bagagem posso levar no avião | peso máximo da mala
+= Está no seu bilhete, cada companhia é diferente. Muitas vezes são 20 a 23 quilos para a mala e 7 a 10 para a bagagem de mão. Pese-a em casa, no aeroporto sai caro.
 > -
 # Tipp

@@ -2255,7 +2255,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 Co to jest kompromis?
-~ kompromis | demokracja | dyktatura
+~ kompromis
 = Obie strony trochę ustępują, żeby rozwiązanie pasowało wszystkim. W demokracji, czyli gdy naród wybiera rząd, to codzienność. W dyktaturze decyduje jeden.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -3839,7 +3839,7 @@
 # Tipp
 
 2793 Co to jest demokracja?
-~ podział władzy
+~ podział władzy | demokracja | na czym polega demokracja | różnica między demokracją a dyktaturą
 = Decyduje naród, zwykle przez wybory. Rząd, parlament i sądy są oddzielne i się kontrolują. W dyktaturze decyduje jedna osoba lub grupa.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Demokratie
@@ -5525,7 +5525,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Sexagesimalsystem
 
 3995 Dlaczego w Anglii jeździ się po lewej stronie?
-~ jazda po lewej stronie | kraje z ruchem lewostronnym | ruch lewostronny
+~ jazda po lewej stronie | ruch lewostronny
 = Dawniej jeżdżono konno po lewej, by mieć wolną prawą rękę, i tak zostało. Po lewej jeździ się też w Irlandii, na Malcie, Cyprze, w Australii i Japonii. Kierowca siedzi zawsze bliżej środka drogi.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Links-_und_Rechtsverkehr
@@ -9531,6 +9531,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Republik
 
 4927 Co to jest dyktatura?
+~ dyktatura
 = Jedna osoba albo mała grupa ma całą władzę. Nie ma wolnych wyborów, wolnej prasy ani niezależnych sądów. Przeciwieństwem jest demokracja.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Diktatur
@@ -13021,5 +13022,95 @@
 5495 Jak szybko wyzdrowieć?
 ~ jak szybko dojść do zdrowia | jak szybciej wyzdrowieć
 = Odpoczywaj, dużo śpij, dużo pij i jedz lekko. Ze sportem poczekaj, aż poczujesz się dobrze. Jeśli się pogarsza lub trwa długo, idź do lekarza. Zdrowia!
+> -
+# Tipp
+
+5496 Dlaczego koty miauczą?
+~ dlaczego mój kot miauczy | czemu kot ciągle miauczy
+= Kocięta tak wołają matkę. Dorosłe koty miauczą głównie do nas, bo reagujemy: jedzenie, otwarcie drzwi albo uwaga. Jeśli kot nagle miauczy dużo więcej, zapytaj weterynarza.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Meow
+
+5497 Po co mamy paznokcie?
+~ dlaczego mamy paznokcie | do czego służą paznokcie | z czego są paznokcie
+= Chronią czubki palców i pomagają chwytać oraz drapać. Są z keratyny, jak włosy. Paznokcie u rąk rosną około 3 milimetrów na miesiąc.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nail_(anatomy)
+
+5498 Co robi sędzia?
+~ czym zajmuje się sędzia | na czym polega praca sędziego
+= Prowadzi rozprawę, słucha obu stron i świadków, a potem decyduje według prawa. Jest niezależny: nikt nie może narzucić mu wyroku.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Judge
+
+5499 Co robi hydraulik?
+~ kiedy potrzebuję hydraulika | czym zajmuje się hydraulik
+= Zajmuje się wodą, łazienką i ogrzewaniem: układa rury, usuwa przecieki, udrażnia odpływy, montuje toalety i krany. Gdy pęknie rura, najpierw zakręć główny zawór.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Plumber
+
+5500 Co robi burmistrz?
+~ kto to jest burmistrz | co robi prezydent miasta | czym zajmuje się burmistrz
+= Kieruje miastem lub gminą i urzędem, reprezentuje je i wykonuje uchwały rady, na przykład w sprawie szkół, dróg i śmieci. W dużych miastach w Polsce nazywa się prezydentem miasta.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Mayor
+
+5501 Co robi pielęgniarka?
+~ co robi pielęgniarz | czym zajmuje się pielęgniarka
+= Opiekuje się chorymi, podaje leki zlecone przez lekarza, opatruje rany, mierzy ciśnienie i gorączkę oraz wspiera pacjentów i rodziny.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nursing
+
+5502 Co robi farmaceuta?
+~ co robi aptekarz | czym zajmuje się farmaceuta
+= Wydaje leki, sprawdza receptę, wyjaśnia, jak je brać, i pilnuje, czy leki do siebie pasują. Przy drobnych dolegliwościach też możesz go zapytać o radę.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Pharmacist
+
+5503 Co to jest staż?
+~ czym jest praktyka zawodowa | co to są praktyki | na czym polega staż
+= Pracujesz krótko w firmie, żeby poznać zawód, często w czasie nauki. To, czy dostaniesz pieniądze, zależy od rodzaju i długości stażu.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Internship
+
+5504 Co to jest kredyt?
+~ czym jest pożyczka | jak działa kredyt | co to jest pożyczka
+= Pożyczasz pieniądze i oddajesz je w ratach razem z odsetkami. Pożyczając 1000 zł, oddasz więc więcej niż 1000 zł. Zawsze porównuj RRSO.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Loan
+
+5505 Jak działa bank?
+~ co robi bank | na czym zarabia bank | jak zarabia bank
+= Trzyma pieniądze na kontach, robi przelewy i udziela kredytów. Zarabia głównie na tym, że za kredyty bierze wyższe odsetki, niż płaci oszczędzającym, oraz na opłatach.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Bank
+
+5506 Ile oczu ma pająk?
+~ ile oczu mają pająki
+= Większość ma osiem oczu, niektóre tylko sześć lub mniej. Mimo to wiele widzi słabo i wyczuwa głównie drgania. Pająki skaczące widzą za to bardzo dobrze.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Spider
+
+5507 Ile to jest ćwierć litra?
+~ ćwierć litra w ml | ile ml ma ćwierć litra
+= 250 mililitrów. Pół litra to 500, a jedna ósma litra 125 mililitrów.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Litre
+
+5508 W jakich krajach jeździ się po lewej stronie?
+~ gdzie jeździ się po lewej | gdzie jeździ się po lewej stronie | kraje z ruchem lewostronnym
+= W Europie w Wielkiej Brytanii, Irlandii, na Malcie i Cyprze. Poza nią na przykład w Australii, Nowej Zelandii, Japonii, Indiach, Tajlandii, Indonezji i RPA.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic
+
+5509 Co ugotować z ziemniaków?
+~ co zrobić z ziemniaków | dania z ziemniaków | co mogę zrobić z ziemniaków
+= Placki ziemniaczane, purée, kopytka, zapiekankę, zupę, pieczone ziemniaki lub sałatkę. Prosto z piekarnika: cząstki z olejem i solą w 200 stopniach, około 35 minut.
+> -
+# Tipp
+
+4187 Ile może ważyć walizka?
+~ ile kilogramów może mieć walizka | ile bagażu mogę wziąć do samolotu | maksymalna waga walizki
+= To jest na bilecie, każda linia ma swoje zasady. Często to 20 do 23 kilo na walizkę i 7 do 10 kilo na bagaż podręczny. Zważ ją w domu, na lotnisku robi się drogo.
 > -
 # Tipp

@@ -2255,7 +2255,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 Wat is een compromis?
-~ compromis | democratie uitleg | dictatuur | verschil democratie en dictatuur
+~ compromis
 = Allebei geef je iets toe, zodat er een oplossing is die voor iedereen past. In een democratie, waar het volk zijn regering kiest, hoort dat bij het dagelijks leven. In een dictatuur beslist er één alleen.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -3839,7 +3839,7 @@
 # Tipp
 
 2793 Wat is democratie?
-~ democratie | scheiding der machten
+~ democratie | scheiding der machten | democratie uitleg | verschil democratie en dictatuur
 = Het volk beslist, meestal door te stemmen. Regering, parlement en rechters zijn gescheiden en controleren elkaar. In een dictatuur beslist één persoon of groep alleen.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Demokratie
@@ -5525,7 +5525,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Sexagesimalsystem
 
 3995 Waarom rijden ze in Engeland links?
-~ links rijden | landen waar je links rijdt | linksrijdend verkeer
+~ links rijden | linksrijdend verkeer
 = Vroeger reed men te paard links om de rechterhand vrij te houden, en dat bleef zo. Ook in Ierland, Malta, Cyprus, Australië en Japan rijd je links. De bestuurder zit altijd aan de kant van het midden van de weg.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Links-_und_Rechtsverkehr
@@ -9525,6 +9525,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Republik
 
 4927 Wat is een dictatuur?
+~ dictatuur
 = Eén persoon of een kleine groep heeft alle macht. Er zijn geen vrije verkiezingen, geen vrije pers en geen onafhankelijke rechters. Het tegenovergestelde is democratie.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Diktatur
@@ -13035,5 +13036,95 @@
 5495 Hoe word ik snel beter?
 ~ hoe word ik snel weer gezond | snel weer opknappen
 = Rust uit, slaap veel, drink genoeg en eet licht. Wacht met sporten tot je je goed voelt. Wordt het erger of duurt het lang, ga dan naar de huisarts. Beterschap!
+> -
+# Tipp
+
+5496 Waarom miauwen katten?
+~ waarom miauwt mijn kat | waarom miauwt mijn kat zo veel
+= Kittens roepen zo hun moeder. Volwassen katten miauwen vooral tegen ons, omdat wij reageren: eten, deur open of aandacht. Miauwt je kat opeens veel meer, vraag het de dierenarts.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Meow
+
+5497 Waarom hebben we nagels?
+~ waar zijn nagels voor | waarvan zijn nagels gemaakt | waarom hebben mensen nagels
+= Ze beschermen je vingertoppen en helpen bij pakken en krabben. Nagels zijn van keratine, net als haar. Vingernagels groeien ongeveer 3 millimeter per maand.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nail_(anatomy)
+
+5498 Wat doet een rechter?
+~ wat is het werk van een rechter | wat is een rechter
+= Een rechter leidt de zitting, luistert naar beide kanten en getuigen en beslist volgens de wet. Hij of zij is onafhankelijk, niemand mag het vonnis voorschrijven.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Judge
+
+5499 Wat doet een loodgieter?
+~ wanneer heb ik een loodgieter nodig | wat is een loodgieter
+= Die zorgt voor water, badkamer en verwarming: leidingen leggen, lekken dichten, afvoeren ontstoppen, toiletten en kranen plaatsen. Springt een leiding, draai dan eerst de hoofdkraan dicht.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Plumber
+
+5500 Wat doet een burgemeester?
+~ wat is een burgemeester | wat is het werk van een burgemeester
+= Een burgemeester staat aan het hoofd van een gemeente, vertegenwoordigt haar en let op openbare orde en veiligheid. De gemeenteraad beslist over de grote lijnen.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Mayor
+
+5501 Wat doet een verpleegkundige?
+~ wat doet een verpleegster | wat doet een verpleger
+= Die verzorgt zieke mensen, geeft medicijnen volgens voorschrift, verzorgt wonden, meet bloeddruk en koorts en is er voor patiënten en familie.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nursing
+
+5502 Wat doet een apotheker?
+~ wat is een apotheker | wat is het werk van een apotheker
+= Die geeft medicijnen, controleert het recept, legt uit hoe je ze inneemt en let op of middelen samengaan. Bij kleine klachten kun je daar ook om advies vragen.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Pharmacist
+
+5503 Wat is een stage?
+~ waarom loop je stage | wat betekent stage
+= Je werkt korte tijd mee in een bedrijf om een beroep te leren kennen, vaak tijdens je opleiding. Of je geld krijgt, hangt af van het soort stage en de duur.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Internship
+
+5504 Wat is een lening?
+~ hoe werkt een lening | wat is een krediet
+= Je leent geld en betaalt het in termijnen terug, met rente erbij. Leen je 1000 euro, dan betaal je uiteindelijk meer dan 1000 euro. Vergelijk altijd de jaarlijkse kosten in procenten.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Loan
+
+5505 Hoe werkt een bank?
+~ wat doet een bank | hoe verdient een bank geld
+= Een bank bewaart geld op rekeningen, doet overschrijvingen en geeft leningen. Ze verdient vooral doordat ze voor leningen meer rente vraagt dan ze spaarders geeft, plus kosten.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Bank
+
+5506 Hoeveel ogen heeft een spin?
+~ hoeveel ogen hebben spinnen
+= De meeste spinnen hebben acht ogen, sommige maar zes of minder. Toch zien veel spinnen slecht en voelen ze vooral trillingen. Springspinnen zien juist heel goed.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Spider
+
+5507 Hoeveel is een kwart liter?
+~ kwart liter in ml | hoeveel ml is een kwart liter
+= 250 milliliter. Een halve liter is 500, een achtste liter 125 milliliter.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Litre
+
+5508 In welke landen rijd je links?
+~ waar rijden ze links | waar rijd je links | landen waar ze links rijden
+= In Europa in Groot-Brittannië, Ierland, Malta en Cyprus. Daarbuiten bijvoorbeeld in Australië, Nieuw-Zeeland, Japan, India, Thailand, Indonesië en Zuid-Afrika.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic
+
+5509 Wat kan ik met aardappelen maken?
+~ wat kan ik maken met aardappelen | gerechten met aardappelen | wat kook ik met aardappelen
+= Gebakken aardappelen, puree, stamppot, gratin, soep, rösti of aardappelsalade. Makkelijk in de oven: partjes met olie en zout op 200 graden, ongeveer 35 minuten.
+> -
+# Tipp
+
+4187 Hoe zwaar mag mijn koffer zijn?
+~ hoeveel mag een koffer wegen | hoeveel kilo mag een koffer zijn | hoeveel bagage mag mee in het vliegtuig
+= Dat staat op je ticket, elke maatschappij is anders. Vaak is het 20 tot 23 kilo voor de koffer en 7 tot 10 kilo voor handbagage. Weeg hem thuis, op de luchthaven wordt het duur.
 > -
 # Tipp

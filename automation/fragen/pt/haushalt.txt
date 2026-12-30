@@ -5,7 +5,7 @@
 # Tipp
 
 51 De quanto em quanto tempo se trocam os lençóis?
-~ mudar a roupa da cama | lençóis limpos | lavar os lençóis
+~ mudar a roupa da cama | lençóis limpos | lavar os lençóis | de quanto em quanto tempo lavo os lençóis | quando lavar os lençóis
 = Mais ou menos de duas em duas semanas. Se transpira muito ou tem alergias, melhor todas as semanas.
 > Trocar os lençóis | d14
 # Stuttgarter Zeitung | https://www.stuttgarter-zeitung.de/wissen/wie-oft-bettwaesche-wechseln-mhsd-78873109.html
@@ -605,7 +605,7 @@
 # Tipp
 
 529 Onde deito pilhas gastas?
-~ pilhas usadas | pilhão
+~ pilhas usadas | pilhão | onde ponho as pilhas | onde deito as pilhas
 = Em qualquer caixa de recolha do supermercado ou da drogaria, nunca no lixo de casa. Nas de lítio, tape antes os polos com fita-cola.
 > Levar as pilhas | m6
 # Tipp

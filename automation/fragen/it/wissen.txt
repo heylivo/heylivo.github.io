@@ -95,7 +95,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Bodensee
 
 1318 Qual è il fiume più lungo del mondo?
-~ Nilo o Rio delle Amazzoni | lunghezza del Nilo | fiume più lungo al mondo
+~ Nilo o Rio delle Amazzoni | lunghezza del Nilo | fiume più lungo al mondo | qual è il fiume più lungo | fiume più lungo
 = Di solito si dice il Nilo. Non è del tutto sicuro: secondo la misura è primo il Rio delle Amazzoni.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Liste_der_l%C3%A4ngsten_Fl%C3%BCsse_der_Erde
@@ -2255,7 +2255,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 Cos’è un compromesso?
-~ compromesso | democrazia e dittatura | cos’è la democrazia
+~ compromesso
 = Tutti e due cedono un po’, così la soluzione va bene a tutti. Nella democrazia, dove il popolo sceglie il governo, è cosa di ogni giorno. In una dittatura decide uno solo.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -3839,7 +3839,7 @@
 # Tipp
 
 2793 Che cos'è la democrazia?
-~ democrazia | separazione dei poteri
+~ democrazia | separazione dei poteri | cos'è la democrazia | differenza tra democrazia e dittatura
 = Decide il popolo, di solito votando. Governo, parlamento e giudici sono separati e si controllano. In una dittatura decide uno solo o un gruppo.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Demokratie
@@ -5531,7 +5531,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Sexagesimalsystem
 
 3995 Perché in Inghilterra si guida a sinistra?
-~ guidare a sinistra | paesi con la guida a sinistra | circolazione a sinistra
+~ guidare a sinistra | circolazione a sinistra
 = Un tempo si cavalcava a sinistra per avere libera la mano destra, ed è rimasto così. Si guida a sinistra anche in Irlanda, Malta, Cipro, Australia e Giappone. Chi guida sta sempre verso il centro della strada.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Links-_und_Rechtsverkehr
@@ -13075,5 +13075,95 @@
 203 Quanta mancia si lascia?
 ~ mancia al ristorante | quanta mancia si dà | bisogna lasciare la mancia
 = In Italia non è obbligatoria: spesso c’è già il coperto. Se sei contento, arrotonda o lascia fino al 5–10 per cento.
+> -
+# Tipp
+
+5496 Perché i gatti miagolano?
+~ perché il mio gatto miagola | perché il gatto miagola sempre
+= I gattini chiamano così la mamma. I gatti adulti miagolano soprattutto a noi, perché reagiamo: cibo, porta aperta o attenzione. Se all'improvviso miagola molto di più, chiedi al veterinario.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Meow
+
+5497 Perché abbiamo le unghie?
+~ a cosa servono le unghie | di cosa sono fatte le unghie
+= Proteggono la punta delle dita e aiutano ad afferrare e grattare. Sono di cheratina, come i capelli. Quelle delle mani crescono circa 3 millimetri al mese.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nail_(anatomy)
+
+5498 Cosa fa un giudice?
+~ che lavoro fa il giudice | cosa fa il giudice
+= Guida l'udienza, ascolta le due parti e i testimoni e decide secondo la legge. È indipendente: nessuno può dirgli come decidere.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Judge
+
+5499 Cosa fa un idraulico?
+~ quando mi serve un idraulico | che lavoro fa l'idraulico
+= Si occupa di acqua, bagno e riscaldamento: posa tubi, ripara perdite, libera scarichi, monta water e rubinetti. Se si rompe un tubo, chiudi prima il rubinetto generale.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Plumber
+
+5500 Cosa fa un sindaco?
+~ cosa fa il sindaco | chi è il sindaco
+= Guida il comune e la sua giunta, lo rappresenta e segue i servizi per i cittadini, per esempio scuole, strade e rifiuti. Può anche celebrare i matrimoni civili.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Mayor
+
+5501 Cosa fa un'infermiera?
+~ cosa fa un infermiere | che lavoro fa l'infermiera
+= Assiste i malati, dà le medicine prescritte dal medico, cura le ferite, misura pressione e febbre e sostiene pazienti e familiari.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nursing
+
+5502 Cosa fa un farmacista?
+~ cosa fa una farmacista | che lavoro fa il farmacista
+= Consegna le medicine, controlla la ricetta, spiega come prenderle e verifica che più farmaci vadano d'accordo. Per piccoli disturbi puoi chiedere consiglio anche a lui.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Pharmacist
+
+5503 Che cos'è uno stage?
+~ cos'è uno stage | cos'è un tirocinio | a cosa serve un tirocinio
+= Lavori per un breve periodo in un'azienda per conoscere un mestiere, spesso durante gli studi. Se ti pagano dipende dal tipo e dalla durata.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Internship
+
+5504 Che cos'è un prestito?
+~ cos'è un prestito | come funziona un prestito
+= Ti prestano dei soldi e li restituisci a rate con gli interessi. Se prendi 1.000 euro, alla fine ne paghi più di 1.000. Confronta sempre il TAEG.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Loan
+
+5505 Come funziona una banca?
+~ cosa fa una banca | come guadagna una banca
+= Tiene i soldi sui conti, fa i bonifici e concede prestiti. Guadagna soprattutto perché sui prestiti prende più interessi di quanti ne paga ai risparmiatori, più le commissioni.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Bank
+
+5506 Quanti occhi ha un ragno?
+~ quanti occhi hanno i ragni
+= Quasi tutti hanno otto occhi, alcuni solo sei o meno. Molti però vedono male e sentono soprattutto le vibrazioni. I ragni saltatori invece vedono molto bene.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Spider
+
+5507 Quanto è un quarto di litro?
+~ un quarto di litro in ml | quanti ml sono un quarto di litro
+= 250 millilitri. Mezzo litro sono 500, un ottavo di litro 125 millilitri.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Litre
+
+5508 In quali paesi si guida a sinistra?
+~ dove si guida a sinistra | paesi dove si guida a sinistra
+= In Europa nel Regno Unito, in Irlanda, a Malta e a Cipro. Altrove per esempio in Australia, Nuova Zelanda, Giappone, India, Thailandia, Indonesia e Sudafrica.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic
+
+5509 Cosa posso cucinare con le patate?
+~ cosa faccio con le patate | piatti con le patate | cosa posso fare con le patate
+= Patate al forno, purè, gnocchi, gateau, zuppa, frittata o insalata di patate. Facile al forno: spicchi con olio, sale e rosmarino a 200 gradi, circa 35 minuti.
+> -
+# Tipp
+
+4187 Quanto può pesare la valigia?
+~ quanti chili può pesare una valigia | quanto bagaglio posso portare in aereo | peso massimo della valigia
+= È scritto sul biglietto, ogni compagnia ha le sue regole. Spesso sono 20–23 chili per la valigia e 7–10 per il bagaglio a mano. Pesala a casa, in aeroporto costa caro.
 > -
 # Tipp

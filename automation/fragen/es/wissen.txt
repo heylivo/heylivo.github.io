@@ -95,7 +95,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Bodensee
 
 1318 ¿Cuál es el río más largo del mundo?
-~ el Nilo o el Amazonas | longitud del Nilo | el mayor río
+~ el Nilo o el Amazonas | longitud del Nilo | el mayor río | cuál es el río más largo | río más largo
 = Se suele decir que el Nilo. No es del todo seguro: según cómo se mida, gana el Amazonas.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Liste_der_l%C3%A4ngsten_Fl%C3%BCsse_der_Erde
@@ -2255,7 +2255,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anomalie_des_Wassers
 
 1917 ¿Qué es un compromiso entre dos partes?
-~ llegar a un acuerdo | qué es la democracia
+~ llegar a un acuerdo
 = Las dos partes ceden un poco para que la solución valga para todos. En la democracia, donde el pueblo elige a su gobierno, es lo normal. En una dictadura decide uno solo.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompromiss
@@ -5506,7 +5506,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Sexagesimalsystem
 
 3995 ¿Por qué se conduce por la izquierda en Inglaterra?
-~ conducir por la izquierda | países que conducen por la izquierda | circulación por la izquierda
+~ conducir por la izquierda | circulación por la izquierda
 = Antes se cabalgaba por la izquierda para tener libre la mano derecha, y así quedó. También se hace en Irlanda, Malta, Chipre, Australia y Japón. El conductor va siempre hacia el centro de la calzada.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Links-_und_Rechtsverkehr
@@ -12982,5 +12982,101 @@
 203 ¿Cuánta propina se deja?
 ~ propina en el restaurante | cuánta propina se da | hay que dejar propina
 = En España no es obligatoria: se redondea o se deja un 5 por ciento, hasta un 10 si te gustó mucho. En América Latina suele ser un 10 por ciento.
+> -
+# Tipp
+
+5496 ¿Por qué maúllan los gatos?
+~ por qué maúlla mi gato | por qué maúlla tanto mi gato
+= Los gatitos llaman así a su madre. Los adultos nos maúllan sobre todo a nosotros, porque reaccionamos: comida, abrir la puerta o atención. Si de repente maúlla mucho más, pregunta al veterinario.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Meow
+
+5497 ¿Por qué tenemos uñas?
+~ para qué sirven las uñas | de qué están hechas las uñas
+= Protegen las puntas de los dedos y ayudan a agarrar y rascar. Son de queratina, como el pelo. Las de las manos crecen unos 3 milímetros al mes.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nail_(anatomy)
+
+5498 ¿Qué hace un juez?
+~ qué hace una jueza | cuál es el trabajo de un juez
+= Dirige el juicio, escucha a las dos partes y a los testigos y decide según la ley. Es independiente: nadie puede dictarle la sentencia.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Judge
+
+5499 ¿Qué hace un fontanero?
+~ cuándo necesito un fontanero | qué hace un plomero
+= Se ocupa del agua, el baño y la calefacción: pone tuberías, arregla fugas, desatasca desagües e instala inodoros y grifos. Si se rompe una tubería, cierra primero la llave general.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Plumber
+
+5500 ¿Qué hace un alcalde?
+~ qué hace una alcaldesa | qué es un alcalde
+= Dirige el municipio y su administración, lo representa y aplica lo que aprueba el pleno, por ejemplo sobre limpieza, calles y transporte.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Mayor
+
+5501 ¿Qué hace una enfermera?
+~ qué hace un enfermero | cuál es el trabajo de una enfermera
+= Cuida a los enfermos, da los medicamentos que indica el médico, cura heridas, mide la tensión y la fiebre y apoya a pacientes y familias.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Nursing
+
+5502 ¿Qué hace un farmacéutico?
+~ qué hace una farmacéutica | cuál es el trabajo de un farmacéutico
+= Entrega medicamentos, revisa la receta, explica cómo tomarlos y vigila que varios no se lleven mal. Para molestias leves también puedes pedirle consejo.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Pharmacist
+
+5503 ¿Qué son las prácticas en una empresa?
+~ qué son las prácticas | qué es una pasantía | qué es un becario
+= Trabajas un tiempo corto en una empresa para conocer un oficio, a menudo durante los estudios. Si cobras o no depende del tipo de prácticas y de su duración.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Internship
+
+5504 ¿Qué es un préstamo?
+~ cómo funciona un préstamo | qué es un crédito
+= Te prestan dinero y lo devuelves a plazos con intereses. Si pides 1.000 euros, al final pagas más de 1.000. Por eso compara siempre la TAE.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Loan
+
+5505 ¿Cómo funciona un banco?
+~ qué hace un banco | cómo gana dinero un banco
+= Guarda dinero en cuentas, hace transferencias y da préstamos. Gana sobre todo porque cobra más intereses por los préstamos de los que paga por los ahorros, y con comisiones.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Bank
+
+5506 ¿Cuántos ojos tiene una araña?
+~ cuántos ojos tienen las arañas
+= La mayoría tiene ocho ojos, algunas solo seis o menos. Aun así, muchas ven mal y notan sobre todo las vibraciones. Las arañas saltadoras, en cambio, ven muy bien.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Spider
+
+5507 ¿Cuánto es un cuarto de litro?
+~ un cuarto de litro en ml | cuántos ml son un cuarto de litro
+= 250 mililitros. Medio litro son 500 y un octavo de litro, 125.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Litre
+
+2793 ¿Qué es la democracia?
+~ democracia | diferencia entre democracia y dictadura | qué significa democracia
+= Decide el pueblo, casi siempre votando. Gobierno, parlamento y tribunales están separados y se controlan entre sí. En una dictadura decide solo una persona o un grupo.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Democracy
+
+5508 ¿En qué países se conduce por la izquierda?
+~ dónde se conduce por la izquierda | países que conducen por la izquierda
+= En Europa: Reino Unido, Irlanda, Malta y Chipre. Fuera, por ejemplo, Australia, Nueva Zelanda, Japón, India, Tailandia, Indonesia y Sudáfrica.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic
+
+5509 ¿Qué puedo cocinar con patatas?
+~ qué hago con patatas | qué puedo hacer con patatas | platos con patatas
+= Tortilla, puré, patatas asadas, gratinadas, guisadas, en sopa o ensaladilla. Fácil al horno: gajos con aceite y sal a 200 grados, unos 35 minutos.
+> -
+# Tipp
+
+4187 ¿Cuánto puede pesar la maleta?
+~ cuántos kilos puede pesar una maleta | cuánto equipaje puedo llevar en el avión | peso máximo de la maleta
+= Lo pone tu billete, cada aerolínea es distinta. A menudo son 20 a 23 kilos para la maleta y 7 a 10 para el equipaje de mano. Pésala en casa, en el aeropuerto sale caro.
 > -
 # Tipp
