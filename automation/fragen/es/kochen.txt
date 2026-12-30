@@ -1,5 +1,5 @@
 39 ¿Cuánto tiempo se cuece un huevo?
-~ cocer huevos | huevo duro | huevo pasado por agua | minutos huevo cocido
+~ cocer huevos | huevo duro | huevo pasado por agua | minutos huevo cocido | cómo cuezo un huevo | cómo se hace un huevo duro
 = Blando unos 5 minutos, con la yema cremosa unos 7 y duro unos 10. Vale para huevos medianos en agua hirviendo.
 > Cocer huevos | m1
 # Tipp
@@ -113,7 +113,7 @@
 # Tipp
 
 168 ¿Cuánto duran los huevos crudos?
-~ huevos frescos cuántos días | fecha de los huevos | huevos caducados
+~ huevos frescos cuántos días | fecha de los huevos | huevos caducados | cuánto duran los huevos
 = Unos 28 días desde la puesta, la fecha está en el envase. Después, solo bien hechos.
 > Gastar los huevos | i14
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
@@ -143,7 +143,7 @@
 # Öko-Test | https://www.oekotest.de/essen-trinken/nudeln-richtig-lagern-so-vermeiden-sie-keime-und-klumpen_601686_1.html
 
 173 ¿Cuánto dura el arroz cocido en la nevera?
-~ arroz cocido de ayer | recalentar arroz
+~ arroz cocido de ayer | recalentar arroz | cuánto dura el arroz cocido
 = Solo más o menos un día. Enfríalo pronto después de cocerlo y caliéntalo otra vez bien antes de comer.
 > Gastar el arroz | i1
 # inFranken, nach Verbraucherzentrale | https://www.infranken.de/ratgeber/verbraucher/essensreste-sicher-aufwaermen-was-bei-pilzen-reis-und-pizza-gilt-art-6409239
@@ -515,7 +515,7 @@
 # Tipp
 
 459 ¿Cómo corto cebollas sin llorar?
-~ la cebolla me hace llorar | picar cebolla
+~ la cebolla me hace llorar | picar cebolla | por qué lloramos al cortar cebolla
 = Usa un cuchillo muy afilado y pon la cebolla antes un rato en la nevera. Deja la raíz hasta el final y respira por la boca.
 > Afilar los cuchillos | m2
 # Tipp
@@ -1043,7 +1043,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
 
 804 ¿Cuánto dura el pollo?
-~ cuánto aguanta pollo | cuántos días dura el pollo en la nevera | cuándo caduca pollo | hasta cuándo puedo comer pollo | cuánto dura el pavo
+~ cuánto aguanta pollo | cuántos días dura el pollo en la nevera | cuándo caduca pollo | hasta cuándo puedo comer pollo | cuánto dura el pavo | cuánto dura el pollo cocido en la nevera | cuánto dura el pollo cocinado
 = Crudo uno o dos días en la nevera, cocinado dos o tres. La fecha de caducidad del envase manda siempre.
 > Gastar el pollo | i1
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
@@ -1925,7 +1925,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fisch
 
 1026 ¿Cómo sé si un huevo está todavía bien?
-~ huevo malo | huevo flota en el agua | huevo podrido
+~ huevo malo | huevo flota en el agua | huevo podrido | cómo sé si un huevo está fresco | cómo saber si un huevo es fresco
 = Ponlo en un vaso de agua. Si se queda abajo, está fresco. Si flota, es viejo. Después de la fecha come los huevos solo bien cocidos, y si uno huele a podrido, tíralo.
 > Gastar los huevos | i5
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/eier
@@ -2699,7 +2699,7 @@
 # Tipp
 
 1793 ¿Qué se bebe con cada comida?
-~ vino para pescado | vino para carne | maridaje
+~ vino para pescado | vino para carne | maridaje | qué vino va con el queso
 = Con pescado y ave va bien vino blanco, con carne roja y queso vino tinto, con picante cerveza o un blanco dulzón. El blanco se bebe a unos 8 a 12 grados, el tinto a 16 a 18.
 > -
 # Tipp

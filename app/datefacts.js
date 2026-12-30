@@ -1074,7 +1074,7 @@
 
     if (X.time.test(q)) { var tm = timeAnswer(text, q); if (tm) return tm; }
     if (X.dst.test(q)) return dstAnswer(q);
-    if (X.leap.test(q)) return leapAnswer(q);
+    if (X.leap.test(q) && !/^(?:was (?:ist|bedeutet)|what (?:is|does)|τι (?:ειναι|σημαινει)|que (?:es|significa)|qu.?est|que signifie|c.?est quoi|(?:che )?cos.?(?:a )?(?:e|significa)|wat (?:is|betekent)|co (?:to|znaczy)|o que (?:e|significa)|warum|why|γιατι|por que|porque|pourquoi|perche|waarom|dlaczego|neden)(?: |$)|(?:nedir|ne demek)$/.test(q.replace(/[?¿!;.,]/g, "").trim())) return leapAnswer(q); // "Was ist ein Schaltjahr?" steht im Katalog
     var until = X.until.test(q);
     if (X.mlen.test(q) && !(LANG === "tr" && until)) { var ml = mlenAnswer(text, s, q); if (ml) return ml; }
     if (X.kw.test(q)) { var kw = kwAnswer(text, q); if (kw) return kw; }

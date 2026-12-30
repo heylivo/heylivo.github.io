@@ -23,7 +23,7 @@
 = heylivo'yu 30 gün ücretsiz deneyebilirsin. Sonrasında Livo Plus bir tam yıl için 11,99 €. Abonelik değildir.
 
 8 Livo Plus ne kadar?
-~ livo plus fiyatı | plus kaç para | heylivo yıllık ücreti | livo plus kaç euro | heylivo ne kadar | hey livo ne kadar | heylivo kaç para | hey livo kaç para | heylivo ücreti ne kadar
+~ livo plus fiyatı | plus kaç para | heylivo yıllık ücreti | livo plus kaç euro | heylivo ne kadar | hey livo ne kadar | heylivo kaç para | hey livo kaç para | heylivo ücreti ne kadar | yıllık abonelik ne kadar | abonelik ne kadar | yıllık ücreti ne kadar
 = Bir yıl için 11,99 €, KDV dahil. Ayda 1 €'dan az eder. Bir kez ödersin, kendiliğinden yenilenmez.
 
 9 Deneme süresi ne zaman başlar?
@@ -39,7 +39,7 @@
 = Sınırsız tarih, telefona uyarı, sesle kaydetme, bir bakışta yıl ve tarihlerin kendi takviminde.
 
 12 Livo Plus otomatik yenileniyor mu?
-~ plus otomatik yenileme | livo plus abonelik mi | livo plus için tekrar para çekilir mi
+~ plus otomatik yenileme | livo plus abonelik mi | livo plus için tekrar para çekilir mi | yıllık abonelik mi | bu bir abonelik mi | yıllık abonelik var mı
 = Hayır. Bir yıl için bir kez ödersin, devam edip etmeyeceğine sonra kendin karar verirsin.
 
 13 Livo Plus'ı nasıl iptal ederim?
@@ -345,3 +345,35 @@
 4231 Bana bir öneride bulunur musun?
 ~ ne önerirsin | bir fikrin var mı | bir önerin var mı
 = Memnuniyetle. Ne için olduğunu söyle. Örneğin: “Bugün ne pişireyim?” ya da “Doğum gününde ne hediye alayım?”
+
+5122 heylivo'yu ücretsiz deneyebilir miyim?
+~ ücretsiz deneme var mı | uygulamayı önce deneyebilir miyim | heylivo'yu bedava test edebilir miyim
+= Evet, 30 gün boyunca, kayıt olmadan ve kredi kartı olmadan. Süre ilk kaydettiğin tarihle başlar. Sonra deneme kendiliğinden biter ve hiçbir ücret alınmaz.
+
+5123 Devam eden bir aboneliğim var mı?
+~ heylivo'da aboneliğim var mı | otomatik yenilenen aboneliğim var mı
+= heylivo'da yok: Livo Plus için bir yıllığına bir kez ödersin, kendiliğinden yenilenmez. Telefon veya yayın gibi başka abonelikleri tarih olarak kaydedebilirsin, iptal etmeni hatırlatırım.
+
+5124 Livo Plus alınca onay geliyor mu?
+~ livo plus faturası | livo plus makbuzu | livo plus ödeme onayı
+= Evet, satın aldıktan sonra e-postayla ödeme onayı gelir. Gelmediyse spam klasörüne bak veya hallo@heylivo.com adresine yaz.
+
+5125 heylivo kapanırsa ne olur?
+~ heylivo artık olmazsa ne olur | heylivo hizmeti biterse ne olur
+= Bunu en az 30 gün önceden duyururuz. Devam eden Livo Plus için kalan sürenin ücretini geri alırsın.
+
+5126 Hatırlatma gelmezse kim sorumlu?
+~ hatırlatmalara güvenebilir miyim | hatırlatmalar güvenilir mi
+= Tarihlerinden sen sorumlusun. Ben yardımcıyım: Mesajın gelmesi telefona, ayarlara ve internete de bağlı. Önemli tarihlerde kendin de kontrol et.
+
+5127 heylivo e-postalarını nasıl durdururum?
+~ heylivo'dan e-posta istemiyorum | heylivo e-posta aboneliğinden çıkmak
+= E-postalarımızdan birine kısaca cevap yaz, artık e-postayla bilgi gelmez. Tarihlerin ve telefonuna gelen mesajlar kalır.
+
+5128 Deneme bitmeden bana haber verir misin?
+~ deneme süresi bitmeden mesaj gelir mi | denemenin bittiğini nasıl anlarım
+= Evet, üç kez: 7 gün önce, son gün ve ertesi gün. Hatırlatmalar açıksa telefonuna, hesabın güvenceye alındıysa e-postana gelir.
+
+5129 Livo Plus ne kadar geçerli?
+~ livo plus ne kadar sürer | livo plus ne zaman başlar
+= Satın aldığın günden itibaren bir yıl, hemen etkin olur. Süresi dolmadan tekrar alırsan yeni yıl sonuna eklenir.

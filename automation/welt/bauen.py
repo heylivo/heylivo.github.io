@@ -13,6 +13,11 @@ def J(n): # alle Rohordner zusammen
                 for k,v in d.items(): o[k]={**o.get(k,{}),**v} if isinstance(v,dict) and 'l' not in v else v
     return o
 E,N,B=J('ent2.json'),J('namen.json'),J('besch.json')
+# Einwohner mit Umland, wo die Stadtgrenze viel zu klein ist (Meldung des Nutzers 30.12.2026: "Athen 643.000"). Millionen, gerundet;
+# Europa: Eurostat/OECD (https://en.wikipedia.org/wiki/List_of_metropolitan_areas_in_Europe), sonst letzte Volkszählung/Schätzung der Statistikämter
+GROSS={a:str(round(float(b)*1e6)) for a,b in (x.rsplit('=',1) for x in '''Athen=3.8|Thessaloniki=1.0|Paris=12|Brüssel=2.5|Lissabon=2.9|Porto=1.7|Kopenhagen=2.0|Barcelona=5.2|Mailand=5.1|Neapel=3.4|Lyon=2.2|Marseille=1.8|Lille=1.5|Bordeaux=1.3|Toulouse=1.4|Manchester=3.3|Liverpool=1.6|Birmingham=3.0|Leeds=2.6|Glasgow=1.8|Zürich=2.0|Frankfurt am Main=2.7|Stuttgart=2.5|Düsseldorf=2.3|München=2.9|Amsterdam=2.5|Rotterdam=1.9|Stockholm=2.3|Oslo=1.3|Helsinki=1.6|Dublin=1.8|Turin=1.8|Valencia=1.8|Madrid=7.0|New York City=19.5|Los Angeles=12.8|San Francisco=4.6|Washington, D.C.=6.3|Boston=4.9|Miami=6.2|Chicago=9.3|Houston=7.5|Philadelphia=6.2|Dallas=8.1|Atlanta=6.3|Seattle=4.0|Detroit=4.3|Las Vegas=2.3|Denver=3.0|Vancouver=2.6|Toronto=6.2|Montreal=4.3|Manila=13.5|Buenos Aires=14|Mexiko-Stadt=21.8|São Paulo=21|Rio de Janeiro=12|Osaka=19|Seoul=26'''.split('|'))};GROSSDA=set()
+# übliche Schreibweise statt der alphabetischen Reihenfolge
+FORMEL=dict(x.split('=') for x in 'CaH₂O₂=Ca(OH)₂ C₇NH₁₆O₂⁺=C₇H₁₆NO₂⁺ CK₂O₃=K₂CO₃ H₄N⁺=NH₄⁺ CCl₂O=COCl₂ BaO₄S=BaSO₄ O₃S=SO₃ FeO₄S=FeSO₄ BrH=HBr ClHO₃=HClO₃ ClHO=HClO CHN=HCN CHO₃⁻=HCO₃⁻'.split())
 KIND=[('person','p'),('fluss','f'),('berg','b'),('see','s'),('insel','i'),('buch','u'),('bild','g'),('film','m'),('musik','k'),('firma','c'),('stadt','o'),('werk*','w'),('lebend','l'),('tier','t'),('spiel','v'),('serie','y'),('band','x'),('klub','q'),('uni','n'),('flug','a'),('mond','z'),('stoff','e'),('schlacht','d'),('album','j')]
 LD=os.path.dirname(LAND);LN={l:{x[0]:x[1] for x in json.load(open(os.path.join(LD,l+'.json'),encoding='utf8'))['l']} for l in LS};laender=set(LN['de'].values())
 iso={'Q30':'US','Q148':'CN','Q145':'GB','Q237':'VA','Q29999':'NL','Q865':'TW'} # heißen in laender/ anders als bei Wikidata
@@ -64,11 +69,13 @@ def leute(c,p,n=3):
     if any(re.search('überliefert|gemeinfrei|anonym|verschiedene|unbekannt|Volkslied|Natan|^Gad$|Vyasa',N.get(x,{}).get('de','')) for x in v): return []
     return v if 0<len(v)<=n else []
 MIN=dict(flug=38,spiel=36,mond=60,klub=68,band=60,werk=45,tier=80,schlacht=48,album=42,stoff=55,uni=48,firma=50,stadt=100,film=54,person=84,lebend=90,insel=46,berg=30,see=36) # so viele Wikipedia-Sprachen mindestens (Runde 2)
+MIN3=dict(flug=28,spiel=24,mond=60,klub=45,band=38,werk=30,tier=52,schlacht=36,album=27,stoff=46,uni=35,firma=34,stadt=63,film=35,person=54,lebend=64,insel=32,berg=22,see=25,fluss=28,buch=20,bild=15,musik=13,serie=30)
 RUNDE1={x[0] for f in glob.glob(os.path.join(R.split(',')[0],'l_*.json')) for x in json.load(open(f))}
+DREI=len(R.split(','))>2;RUNDE2={x[0] for r in R.split(',')[:2] for f in glob.glob(os.path.join(r,'l_*.json')) for x in json.load(open(f))};SP={}
 NICHT|={'Autonome Region Kurdistan','Groß-London','US-amerikanischer Angriff auf Kuba 2026','Trojanischer Krieg','Bartholomäusnacht','Grabenschlacht','Schlacht von Karbala','Schlacht um Iwojima','Siebter Kreuzzug','Februarrevolution 1848','Tian’anmen-Massaker','Schlacht auf dem Amselfeld','Operation Neptune','Schlacht an der Marne','Schlacht an der Somme','Kaukasuskrieg','Muslimische Eroberung der Iberischen Halbinsel','Monopoly','Tetris','0 A.D.','Universität Complutense Madrid','Georg-August-Universität Göttingen','Humboldt-Universität zu Berlin','Universität von Edinburgh','Universität Barcelona','Universität Mailand','Trinity College','Tempel-Institut','KZ Auschwitz'}
 SN={};[SN.setdefault(E[q]['l'].get('de'),q) for q,_ in sorted(J('l_stadt.json'),key=lambda x:-x[1]) if q in E]
 ORT={'Kolosseum':'Rom','Palatin':'Rom','Galleria Borghese':'Rom','Sydney Opera House':'Sydney','Cheops-Pyramide':'Gizeh','Platonische Akademie':'Athen','Erechtheion':'Athen','Panathinaiko-Stadion':'Athen','Hawa Mahal':'Jaipur','Venus von Milo':'Paris','Nike von Samothrake':'Paris','Goodison Park':'Liverpool','Celtic Park':'Glasgow','Hampden Park':'Glasgow','Edinburgh Castle':'Edinburgh','Kapstadt-Stadion':'Kapstadt','Taksim-Platz':'Istanbul','Parken':'Kopenhagen','India Gate':'Delhi','Estadio Centenario':'Montevideo','Melbourne Cricket Ground':'Melbourne','Ellis-Park-Stadion':'Johannesburg','Ashmolean Museum':'Oxford'}
-NICHT|={'Camelot','Krim-Brücke','Freie Hansestadt Bremen','Westfluss','FC Turin','LEGO','Molde','britische Monarchie','Pariser Kommune','ByteDance','Hulu','Vivendi','Groupe PSA','Berkshire Hathaway','Yamaha Corporation','Bundesregierung von Indien','Orange','Nikola-Tesla-Flughafen Belgrad','Zentralstadion','CSA Czech Airlines','Evangelische-lutherische Kirche','Rote Khmer','FIFA','Leiterspiel','Kraftwerk','Slipknot','Coldplay','The Smiths','Bee Gees','Foo Fighters','FC Brentford','Morgan Stanley','Ahmadiyya'}
+NICHT|={'The Band','Roosevelt Island','Camelot','Krim-Brücke','Freie Hansestadt Bremen','Westfluss','FC Turin','LEGO','Molde','britische Monarchie','Pariser Kommune','ByteDance','Hulu','Vivendi','Groupe PSA','Berkshire Hathaway','Yamaha Corporation','Bundesregierung von Indien','Orange','Nikola-Tesla-Flughafen Belgrad','Zentralstadion','CSA Czech Airlines','Evangelische-lutherische Kirche','Rote Khmer','FIFA','Leiterspiel','Kraftwerk','Slipknot','Coldplay','The Smiths','Bee Gees','Foo Fighters','FC Brentford','Morgan Stanley','Ahmadiyya'}
 OHNEAUF={'Notre-Dame de Paris','Kolosseum','Verbotene Stadt','Palazzo Pitti','Engelsburg','Hofburg','Karlsbrücke','Hampton Court Palace','Red Bull Arena','Estádio Nacional de Brasília Mané Garrincha','Veitsdom','Nationalstadion','Großer Palast','Kathedrale von Reims','Kathedrale von Rouen','Kathedrale von Chartres','St. James’s Park','Nowodewitschi-Friedhof','Mauna-Kea-Observatorium','Pergamonmuseum','Melilla la Vieja','Panthéon','Kolomenskoje','Parlamentspalast','Merkur Spiel-Arena','Hallgrímskirkja','Friedensdenkmal in Hiroshima','Konstantinsbogen','Globe Theatre','St. James’s Palace','Große Moschee von Djenné','Schloss Caserta','Santa Croce','Frauenkirche, München','Mosteiro da Batalha','Katakomben von Paris'}
 OHNEEW={'Kuala Lumpur','Mumbai','Đà Nẵng','Delhi','Hyderabad'}
 C2=J('ct2.json') or {}
@@ -84,14 +91,15 @@ def einw(c):
     w=w[0];g=10000 if w>=1e6 else 1000 if w>=20000 else 100 if w>=2000 else 10;return ['%d'%(round(w/g)*g),j[:4]]
 def stadt(c,q=''): # größte bekannte Stadt darüber
     v=sorted(c.get('CT',[]),reverse=True);return v[0][1] if v else C2.get(q,'')
-FL=set();rows={l:[] for l in LS};seen=set();zahl=collections.Counter();weg=collections.Counter();info=[]
+FL=set();rows={l:[] for l in LS};rows2={l:[] for l in LS};seen=set();zahl=collections.Counter();zneu=collections.Counter();weg=collections.Counter();info=[]
 for datei,k in KIND:
     L=sorted(J('l_%s.json'%datei),key=lambda x:-x[1])
     for q,s in L:
         e=E.get(q)
         if not e or q in seen or q in AUS: continue
         seen.add(q);c=e['c'];lab={l:kurz(sauber(name(e['l'],l) or '')) for l in LS}
-        if q not in RUNDE1 and s<MIN.get(re.sub(r'^l_|\d*$','',datei).strip('*'),0): weg['selten']+=1;continue
+        A=re.sub(r'^l_|\d*$','',datei).strip('*');neu=DREI and q not in RUNDE1 and (q not in RUNDE2 or s<MIN.get(A,0));SP[q]=neu
+        if q not in RUNDE1 and s<(MIN3 if DREI else MIN).get(A,0): weg['selten']+=1;continue
         lab={l:re.sub(r'^\(\d+\) ?','',v) or v for l,v in lab.items()} # "(4) Vesta"
         if lab['de'] in NICHT or k in 'uk' and AUSW.search(' '.join([lab['de']]+e['a'].get('de',[]))): weg['aussortiert']+=1;continue
         if k in 'fbscnqvxyjwa' and (lab['en'] or lab['de']): lab={l:lab[l] or lab['en'] or lab['de'] for l in LS} # kein eigener Name: der englische
@@ -123,6 +131,8 @@ for datei,k in KIND:
         elif k=='o':
             f=[ld[:3] if len(ld)==1 else [],*(['',''] if lab['de'] in OHNEEW else einw(c)),leute(c,'P206',4)];n=bool(f[0])+bool(f[1])+bool(f[3])
             if lab['de'] in laender or not f[0]: n=0
+            if lab['de']=='Brüssel': f[1:3]=['1260000','2025'] # Region Brüssel-Hauptstadt, nicht nur die kleine Stadt Brüssel
+            if lab['de'] in GROSS: GROSSDA.add(lab['de']);f.append(GROSS[lab['de']])
         elif k=='w':
             o=SN.get(ORT.get(lab['de'],'-')) or stadt(c,q)
             f=[([o] if o and o!=q else [])+(ld if len(ld)==1 and o!='Q1218' else []),'' if lab['de'] in OHNEAUF else einj(c,'P1619'),leute(c,'P84')];n=bool(f[0])+bool(f[1])+bool(f[2])
@@ -141,7 +151,7 @@ for datei,k in KIND:
             o=leute(c,'P931',1) or ([stadt(c,q)] if stadt(c,q) else []);i=c.get('P238',[]);f=[o+(ld if len(ld)==1 else []),i[0] if len(i)==1 else ''];n=bool(f[0])+bool(f[1])
             if f[1]: e['a']={l:[f[1]]+e['a'].get(l,[]) for l in LS}
         elif k=='z': f=[leute(c,'P61'),einj(c,'P575')];n=bool(f[0])+bool(f[1])
-        elif k=='e': x=c.get('P274',[]);f=[x[0] if len(x)==1 else ''];n=bool(f[0])
+        elif k=='e': x=c.get('P274',[]);f=[FORMEL.get(x[0],x[0]) if len(x)==1 else ''];n=bool(f[0])
         elif k=='d':
             g,a,b=tag(c,'P585'),tag(c,'P580'),tag(c,'P582');f=[a or g,b if a else '',leute(c,'P276',1)];n=bool(f[0]) and 1+bool(f[2])
             if f[0] and int(re.match(r'-?\d+',f[0])[0])>2012: n=0 # Neues ist nicht gesichert
@@ -168,7 +178,7 @@ for datei,k in KIND:
             z={(l,re.sub(r'^(rio|fiume|riviere|river|rzeka) ','',norm(v))) for l,v in lab.items()}
             if z&FL: weg['f doppelt']+=1;continue
             FL|=z
-        zahl[k]+=n;info.append((k,q,s,lab,out,e['a']))
+        zahl[k]+=n;zneu[k]+=n if SP.get(q) else 0;info.append((k,q,s,lab,out,e['a']))
 # Zweitnamen: Wikidata (höchstens 4), bei Personen der Nachname, wenn er eindeutig ist
 for l in LS:
     haupt=collections.defaultdict(set);vor=collections.Counter();nach=collections.defaultdict(list)
@@ -202,13 +212,114 @@ for l in LS:
             stadtda.add(y)
         if k=='l' and ' ' not in lab[l] and vor[norm(lab[l])]: continue # Prinz "William"
         if k=='t' and (not lab[l] or norm(lab[l])==norm(out[l][0])): continue # kein deutscher ... Tiername
-        rows[l].append('|'.join([k,lab[l],';'.join(dict.fromkeys(al))]+out[l]))
+        (rows2 if SP.get(q) else rows)[l].append('|'.join([k,lab[l],';'.join(list(dict.fromkeys(al))[:2 if SP.get(q) else 9])]+out[l]))
+# Runde 3: gleicher Name (auch ohne Artikel) wie ein bekannterer Eintrag -> der neue entfällt in dieser Sprache
+ART0=re.compile(r"^(der|die|das|the|el|la|los|las|le|les|l|il|lo|i|gli|un|una|de|het|o|a|os|as|ο|η|το|οι|τα|τησ|του|των) ")
+WO=set('fbsgowxqnadi')
+def gruppe(k): return 'W' if k in WO else 'P' if k in 'pl' else 'Y' if k in 'ukmjv' else k
+for l in LS:
+    da=collections.defaultdict(set)
+    def alle(z):
+        c=z.split('|');return c[0],[ART0.sub('',norm(re.sub(r' \(.*?\)','',x))) for x in [c[1]]+c[2].split(';') if x]
+    for z in rows[l]:
+        k,n=alle(z);da[gruppe(k)]|=set(n)
+    gut3=[]
+    for z in rows2[l]:
+        k,n=alle(z);g=gruppe(k)
+        if not n or n[0] in da[g] or k in 'pl' and ' ' not in n[0] or len(n[0])<2: weg['Name vergeben '+l]+=1;continue
+        c=z.split('|');c[2]=';'.join(x for x in c[2].split(';') if x and ART0.sub('',norm(x)) not in da[g] and not (k in 'pl' and ' ' not in norm(x)));da[g]|=set(alle('|'.join(c))[1]);gut3.append('|'.join(c))
+    rows2[l]=gut3
 # von Hand: fehlt in der Wikidata-Liste
 KILI=dict(de='Kilimandscharo',en='Mount Kilimanjaro',el='Κιλιμάντζαρο',es='Kilimanjaro',fr='Kilimandjaro',it='Kilimangiaro',nl='Kilimanjaro',pl='Kilimandżaro',pt='Kilimanjaro',tr='Kilimanjaro')
 for l in LS: rows[l].append('|'.join(['b',KILI[l],'Kilimandscharo;Kilimanjaro;Kilimandjaro;Klimanjaro','5895',nm('Q924',l) or LN[l]['TZ']]))
 for l in LS: rows[l].append('c|Lego|The Lego Group;Lego Group|1932||Ole Kirk Christiansen')
 zahl['b']+=1;zahl['c']+=2
+# größte Stadt | längster Fluss | höchster Berg je Land: von Hand ausgewählt, Namen und Werte aus den Daten
+SUP='''Österreich|Wien|Donau|Großglockner
+Schweiz|Zürich|Rhein|Dufourspitze
+Frankreich|Paris|Loire|Mont Blanc
+Italien|Rom|Po|Mont Blanc
+Spanien|Madrid|Tajo|Teide
+Portugal|Lissabon|Tajo|Ponta do Pico
+Griechenland|Athen||Berg Olymp
+Türkei|Istanbul|Kızılırmak|Ararat
+Polen|Warschau|Weichsel|Rysy
+Deutschland|Berlin|Rhein|Zugspitze
+Großbritannien|London|River Severn|Ben Nevis
+Irland|Dublin|Shannon|Carrantuohill
+USA|New York City|Missouri|Denali
+Kanada|Toronto|Mackenzie River|Mount Logan
+Mexiko|Mexiko-Stadt|Rio Grande|Citlaltépetl
+Brasilien|São Paulo|Amazonas|Pico da Neblina
+Argentinien|Buenos Aires|Rio Paraná|Aconcagua
+Chile|Santiago de Chile||Nevado Ojos del Salado
+Peru|Lima||Huascarán
+Kolumbien|Bogotá|Río Magdalena|Pico Cristóbal Colón
+Australien|Sydney|Murray River|Mount Kosciuszko
+Neuseeland|Auckland|Waikato River|Mount Cook
+Japan|Tokio|Shinano|Fuji
+China|Shanghai|Jangtsekiang|Mount Everest
+Indien|||Kangchendzönga
+Nepal|Kathmandu||Mount Everest
+Pakistan|Karatschi|Indus|K2
+Russland|Moskau||Elbrus
+Ukraine|Kiew|Dnipro|Howerla
+Schweden|Stockholm||Kebnekaise
+Norwegen|Oslo|Glomma|Galdhøpiggen
+Finnland|Helsinki|Kemijoki|
+Dänemark|Kopenhagen||
+Tschechien|Prag|Moldau|Schneekoppe
+Ungarn|Budapest||
+Rumänien|Bukarest||Moldoveanu
+Bulgarien|Sofia||Musala
+Kroatien|Zagreb|Save|
+Serbien|Belgrad||
+Slowenien|Ljubljana||Triglav
+Slowakei|Bratislava||Gerlsdorfer Spitze
+Albanien|Tirana||Korab
+Ägypten|Kairo|Nil|Dschabal Katrin
+Marokko|Casablanca||Tubqal
+Südafrika|Johannesburg|Oranje|
+Kenia|Nairobi||Mount-Kenya-Massiv
+Tansania|Daressalam||Kilimandscharo
+Nigeria|Lagos|Niger|
+Äthiopien|Addis Abeba||Ras Daschän
+Island|Reykjavík||
+Thailand|Bangkok||Doi Inthanon
+Vietnam|Ho-Chi-Minh-Stadt||Fansipan
+Indonesien|Jakarta||Carstensz-Pyramide
+Iran|Teheran||
+Armenien|Jerewan||
+Georgien|Tiflis||Schchara
+Südkorea|Seoul||
+Estland|Tallinn||
+Lettland|Riga||
+Litauen|Vilnius||
+Kuba|Havanna||Pico Turquino'''
+KONT={'Afrika':('Nil','Kilimandscharo'),'Europa':('Wolga','Elbrus'),'Asien':('Jangtsekiang','Mount Everest'),'Südamerika':('Amazonas','Aconcagua'),'Nordamerika':('Missouri','Denali'),'Ozeanien':None}
+KN=dict(Afrika='Africa Αφρική África Afrique Africa Afrika Afryka África Afrika',Europa='Europe Ευρώπη Europa Europe Europa Europa Europa Europa Avrupa',Asien='Asia Ασία Asia Asie Asia Azië Azja Ásia Asya')
+KN={k:dict(zip('en el es fr it nl pl pt tr'.split(),v.split()),de=k) for k,v in KN.items()}
+KN['Südamerika']=dict(de='Südamerika',en='South America',el='Νότια Αμερική',es='América del Sur',fr='Amérique du Sud',it='Sudamerica',nl='Zuid-Amerika',pl='Ameryka Południowa',pt='América do Sul',tr='Güney Amerika')
+KN['Nordamerika']=dict(de='Nordamerika',en='North America',el='Βόρεια Αμερική',es='América del Norte',fr='Amérique du Nord',it='Nordamerica',nl='Noord-Amerika',pl='Ameryka Północna',pt='América do Norte',tr='Kuzey Amerika')
+finde=collections.defaultdict(list)
+for k,q,s,lab,out,a in info:
+    if k in 'ofb': finde[k,lab['de']].append((s,lab,out))
+code={v:k for k,v in LN['de'].items()};sup={l:[] for l in LS}
+def such(k,n):
+    if not n: return None
+    v=sorted(finde[k,n],key=lambda x:-x[0])
+    if not v:
+        if n=='Kilimandscharo': return (0,KILI,{l:['5895',''] for l in LS})
+        print('fehlt',k,n);return None
+    return v[0]
+print('Großraum fehlt:',set(GROSS)-GROSSDA)
+for z in SUP.split('\n')+[k+'||'+'|'.join(v) for k,v in KONT.items() if v]:
+    land,*w=z.split('|');e=[such(k,n) for k,n in zip('ofb',w)]
+    if land not in code and land not in KN: print('Land?',land);continue
+    for l in LS: sup[l].append([KN[land][l] if land in KN else LN[l][code[land]]]+sum([[x[1][l],(x[2][l][1] if i==0 else x[2][l][0])] if x else ['',''] for i,x in enumerate(e)],[])+(e[0][2][l][4:5] if e[0] else []))
 os.makedirs(Z,exist_ok=True)
 for l in LS:
-    b=json.dumps({'z':rows[l]},ensure_ascii=False,separators=(',',':'));open(os.path.join(Z,l+'.json'),'w',encoding='utf8',newline='\n').write(b);print(l,len(rows[l]),len(b.encode())//1024,'KB')
-print('Antworten',dict(zahl),sum(zahl.values()));print('weg',dict(weg))
+    b=json.dumps({'z':rows[l]},ensure_ascii=False,separators=(',',':'));open(os.path.join(Z,l+'.json'),'w',encoding='utf8',newline='\n').write(b);print(l,len(rows[l]),len(b.encode())//1024,'KB',end=' ')
+    if DREI: b=json.dumps({'z':rows2[l],'s':sup[l]},ensure_ascii=False,separators=(',',':'));open(os.path.join(Z,l+'2.json'),'w',encoding='utf8',newline='\n').write(b);print('+',len(rows2[l]),len(b.encode())//1024,'KB',end='')
+    print()
+print('Antworten',dict(zahl),sum(zahl.values()));print('davon neu',dict(zneu),sum(zneu.values()));print('weg',dict(weg))

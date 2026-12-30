@@ -23,11 +23,11 @@
 = Du kannst heylivo 30 Tage kostenlos testen. Danach kostet Livo Plus 11,99 € für ein ganzes Jahr. Es ist kein Abo.
 
 8 Was kostet Livo Plus?
-~ preis von livo plus | wie teuer ist livo plus | livo plus kosten | livo plus preis pro jahr | wie viel kostet livo plus | was zahle ich für livo plus | ist livo plus teuer
+~ preis von livo plus | wie teuer ist livo plus | livo plus kosten | livo plus preis pro jahr | wie viel kostet livo plus | was zahle ich für livo plus | ist livo plus teuer | was kostet das jahresabo | was kostet das abo | was kostet ein jahr heylivo | wie viel kostet das jahresabo | wie teuer ist das jahresabo | was kostet das im jahr | wie teuer ist die app pro jahr | wie teuer ist die app | was kostet die app im jahr
 = 11,99 € für ein Jahr, inklusive Mehrwertsteuer. Das ist weniger als 1 € im Monat. Du zahlst einmal, es verlängert sich nicht.
 
 9 Wann beginnt die Testphase?
-~ ab wann läuft die testphase | wie lange ist die testphase | wie lange kann ich heylivo testen | wann startet der testzeitraum | wie viele tage kann ich gratis testen | wie viele tage dauert die testphase | kann ich heylivo gratis testen | testzeit heylivo
+~ ab wann läuft die testphase | wie lange ist die testphase | wie lange kann ich heylivo testen | wann startet der testzeitraum | wie viele tage kann ich gratis testen | wie viele tage dauert die testphase | testzeit heylivo
 = Mit deiner ersten gespeicherten Frist. Ab dann hast du 30 Tage.
 
 10 Was passiert nach der Testphase?
@@ -39,7 +39,7 @@
 = Unbegrenzt viele Fristen, Erinnerungen aufs Handy, Eintragen per Sprache, das Jahr im Blick und deine Fristen im eigenen Kalender.
 
 12 Verlängert sich Livo Plus automatisch?
-~ ist livo plus ein abo | wird livo plus automatisch verlängert | automatische verlängerung livo plus | ist heylivo ein abo | verlängert sich das abo von alleine | läuft livo plus einfach weiter | bucht livo plus automatisch ab | ist livo plus eine abofalle
+~ ist livo plus ein abo | wird livo plus automatisch verlängert | automatische verlängerung livo plus | ist heylivo ein abo | verlängert sich das abo von alleine | läuft livo plus einfach weiter | bucht livo plus automatisch ab | ist livo plus eine abofalle | und ist es dann ein jahresabo | ist es ein jahresabo | ist das ein jahresabo | ist das ein abo | ist es ein abo | gibt es ein jahresabo | schließe ich ein abo ab
 = Nein. Du zahlst einmal für ein Jahr und entscheidest danach selbst, ob du verlängerst.
 
 13 Wie kündige ich Livo Plus?
@@ -357,3 +357,35 @@
 4231 Kannst du mir einen Vorschlag machen?
 ~ kannst du mir dazu einen vorschlag machen | was schlägst du vor | hast du einen vorschlag | hast du eine idee
 = Gern. Sag mir, wozu. Zum Beispiel: „Was soll ich heute kochen?“, „Was schenke ich zum Geburtstag?“ oder „Was kann man in Hamburg machen?“
+
+5122 Kann ich heylivo kostenlos testen?
+~ kann ich heylivo gratis testen | kann ich livo kostenlos testen | gibt es eine kostenlose testphase | kann ich die app erst testen | gibt es einen gratis test
+= Ja, 30 Tage lang, ohne Anmeldung und ohne Kreditkarte. Die Zeit beginnt mit deiner ersten gespeicherten Frist. Danach endet der Test von selbst, es wird nichts abgebucht.
+
+5123 Habe ich ein laufendes Abo?
+~ habe ich ein abo bei heylivo | läuft bei mir ein abo | habe ich ein laufendes abo was sich automatisch erneuert | habe ich hier ein abo abgeschlossen
+= Bei heylivo nicht: Livo Plus zahlst du einmal für ein Jahr, es verlängert sich nicht von selbst. Andere Abos, zum Beispiel Handy oder Streaming, kannst du als Frist eintragen, dann erinnere ich dich ans Kündigen.
+
+5124 Bekomme ich eine Bestätigung für den Kauf von Livo Plus?
+~ bekomme ich eine rechnung für livo plus | rechnung livo plus | zahlungsbestätigung livo plus | quittung für livo plus | beleg für livo plus
+= Ja, nach dem Kauf bekommst du eine Zahlungsbestätigung per E-Mail. Fehlt sie, schau im Spam-Ordner nach oder schreib an hallo@heylivo.com.
+
+5125 Was passiert, wenn heylivo eingestellt wird?
+~ was ist wenn es heylivo nicht mehr gibt | was passiert wenn heylivo schließt | was wird aus meinem geld wenn heylivo aufhört
+= Das würden wir mindestens 30 Tage vorher ankündigen. Für ein laufendes Livo Plus bekommst du dann den Preis für die restliche Zeit zurück.
+
+5126 Wer haftet, wenn eine Erinnerung nicht ankommt?
+~ haftet heylivo wenn ich eine frist verpasse | kann ich mich auf die erinnerungen verlassen | sind die erinnerungen zuverlässig | wer ist schuld wenn die erinnerung nicht kommt
+= Für deine Fristen bleibst du selbst verantwortlich. Ich bin eine Hilfe: Ob eine Nachricht ankommt, hängt auch von Handy, Einstellungen und Internet ab. Schau bei wichtigen Fristen lieber zusätzlich selbst nach.
+
+5127 Wie bestelle ich E-Mails von heylivo ab?
+~ heylivo mails abbestellen | ich will keine mails mehr von heylivo | keine e-mails mehr von heylivo
+= Antworte einfach kurz auf eine unserer E-Mails, dann bekommst du keine Hinweise mehr. Deine Fristen und die Nachrichten aufs Handy bleiben.
+
+5128 Sagst du mir Bescheid, bevor die Testphase endet?
+~ werde ich vor dem ende der testphase erinnert | bekomme ich eine nachricht wenn der test endet | wann erfahre ich dass die testphase vorbei ist
+= Ja, dreimal: 7 Tage vorher, am letzten Tag und am Tag danach. Die Nachricht kommt aufs Handy, wenn Erinnerungen an sind, und per E-Mail, wenn dein Konto gesichert ist.
+
+5129 Wie lange gilt Livo Plus?
+~ wie lange läuft livo plus | ab wann gilt livo plus | wie lange ist livo plus gültig | wann ist livo plus aktiv
+= Ein Jahr ab dem Kauf, und es ist sofort aktiv. Kaufst du noch einmal, solange es läuft, kommt das neue Jahr hinten dran.

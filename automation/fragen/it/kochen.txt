@@ -1,5 +1,5 @@
 39 Quanto deve cuocere un uovo?
-~ uovo sodo minuti | uovo alla coque | bollire le uova | uovo barzotto
+~ uovo sodo minuti | uovo alla coque | bollire le uova | uovo barzotto | come si fa l'uovo sodo | come faccio un uovo sodo
 = Alla coque circa 5 minuti, barzotto circa 7 e sodo circa 10. Vale per uova medie in acqua che bolle.
 > Cuocere le uova | m1
 # Tipp
@@ -113,7 +113,7 @@
 # Tipp
 
 168 Quanto durano le uova crude?
-~ uova scadute | uova quanti giorni | uova fresche in frigo durata
+~ uova scadute | uova quanti giorni | uova fresche in frigo durata | quanto durano le uova
 = Circa 28 giorni dalla deposizione, la data è sulla confezione. Dopo mangiale solo ben cotte.
 > Finire le uova | i14
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
@@ -143,7 +143,7 @@
 # Öko-Test | https://www.oekotest.de/essen-trinken/nudeln-richtig-lagern-so-vermeiden-sie-keime-und-klumpen_601686_1.html
 
 173 Quanto dura il riso cotto in frigorifero?
-~ riso avanzato | riso di ieri | riso cotto quanti giorni
+~ riso avanzato | riso di ieri | riso cotto quanti giorni | quanto si conserva il riso cotto
 = Solo circa un giorno. Dopo la cottura raffreddalo in fretta e scaldalo di nuovo bene prima di mangiarlo.
 > Finire il riso | i1
 # inFranken, nach Verbraucherzentrale | https://www.infranken.de/ratgeber/verbraucher/essensreste-sicher-aufwaermen-was-bei-pilzen-reis-und-pizza-gilt-art-6409239
@@ -515,7 +515,7 @@
 # Tipp
 
 459 Come taglio le cipolle senza piangere?
-~ piango quando taglio la cipolla | cipolla occhi che bruciano | affettare le cipolle
+~ piango quando taglio la cipolla | cipolla occhi che bruciano | affettare le cipolle | perché si piange tagliando le cipolle
 = Usa un coltello molto affilato e prima metti la cipolla un po’ in frigo. Lascia la radice fino alla fine e respira con la bocca.
 > Affilare i coltelli | m2
 # Tipp
@@ -1043,7 +1043,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
 
 804 Quanto dura il pollo?
-~ per quanto si conserva il pollo | pollo quanti giorni in frigo | pollo scaduto | fino a quando mangiare il pollo | quanto dura la carne di pollo
+~ per quanto si conserva il pollo | pollo quanti giorni in frigo | pollo scaduto | fino a quando mangiare il pollo | quanto dura la carne di pollo | quanto dura il pollo cotto in frigo
 = Crudo uno o due giorni in frigo, cotto due o tre giorni. La data sulla confezione viene sempre prima.
 > Finire il pollo | i1
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
@@ -1925,7 +1925,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fisch
 
 1026 Come capisco se un uovo è ancora buono?
-~ uovo che galleggia | prova dell’uovo nell’acqua | uovo marcio
+~ uovo che galleggia | prova dell’uovo nell’acqua | uovo marcio | come capisco se un uovo è fresco | l'uovo è fresco
 = Mettilo in un bicchiere d’acqua. Se resta sul fondo è fresco, se galleggia è vecchio. Dopo la data mangia le uova solo ben cotte, e se una puzza, buttala.
 > Finire le uova | i5
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/eier
@@ -2699,7 +2699,7 @@
 # Tipp
 
 1793 Cosa si beve con quale piatto?
-~ vino con il pesce | vino con la carne | abbinare il vino | temperatura del vino
+~ vino con il pesce | vino con la carne | abbinare il vino | temperatura del vino | quale vino va con il formaggio
 = Con pesce e pollo va il vino bianco, con carne scura e formaggio il rosso, con il piccante birra o un bianco dolce. Il bianco si beve a circa 8–12 gradi, il rosso a 16–18.
 > -
 # Tipp

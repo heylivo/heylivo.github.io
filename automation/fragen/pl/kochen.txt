@@ -1,5 +1,5 @@
 39 Jak długo gotować jajko?
-~ jajko na miękko | jajko na twardo | ile minut gotować jajka | ile gotować jajko | ile minut na twardo | jak ugotować jajko
+~ jajko na miękko | jajko na twardo | ile minut gotować jajka | ile gotować jajko | ile minut na twardo | jak ugotować jajko | jak gotować jajka
 = Na miękko około 5 minut, na półmiękko około 7, a na twardo około 10. To dla średnich jajek we wrzątku.
 > Ugotować jajka | m1
 # Tipp
@@ -113,7 +113,7 @@
 # Tipp
 
 168 Jak długo surowe jajka są dobre?
-~ jajka po terminie | ile dni wytrzymają jajka | stare jajka
+~ jajka po terminie | ile dni wytrzymają jajka | stare jajka | jak długo jajka są dobre
 = Około 28 dni od zniesienia, data jest na opakowaniu. Potem jedz je tylko dobrze ugotowane.
 > Zużyć jajka | i14
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
@@ -143,7 +143,7 @@
 # Öko-Test | https://www.oekotest.de/essen-trinken/nudeln-richtig-lagern-so-vermeiden-sie-keime-und-klumpen_601686_1.html
 
 173 Jak długo ugotowany ryż wytrzyma w lodówce?
-~ ryż z wczoraj | ugotowany ryż | odgrzać ryż | czy mogę zjeść wczorajszy ryż | czy ryż z wczoraj jest dobry
+~ ryż z wczoraj | ugotowany ryż | odgrzać ryż | czy mogę zjeść wczorajszy ryż | czy ryż z wczoraj jest dobry | jak długo przechowywać ugotowany ryż
 = Tylko około jednego dnia. Po ugotowaniu szybko go ostudź i przed jedzeniem jeszcze raz dobrze podgrzej.
 > Zużyć ryż | i1
 # inFranken, nach Verbraucherzentrale | https://www.infranken.de/ratgeber/verbraucher/essensreste-sicher-aufwaermen-was-bei-pilzen-reis-und-pizza-gilt-art-6409239
@@ -515,7 +515,7 @@
 # Tipp
 
 459 Jak kroić cebulę bez płaczu?
-~ płaczę przy cebuli | łzy przy krojeniu cebuli | cebula szczypie w oczy
+~ płaczę przy cebuli | łzy przy krojeniu cebuli | cebula szczypie w oczy | dlaczego płaczemy przy krojeniu cebuli
 = Weź bardzo ostry nóż i włóż cebulę wcześniej na chwilę do lodówki. Korzeń zostaw do końca i oddychaj ustami.
 > Naostrzyć noże | m2
 # Tipp
@@ -1043,7 +1043,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
 
 804 Jak długo kurczak nadaje się do jedzenia?
-~ ile dni wytrzyma kurczak | kurczak po terminie | do kiedy można jeść kurczaka | trwałość kurczaka | ile dni można jeść pierś z kurczaka
+~ ile dni wytrzyma kurczak | kurczak po terminie | do kiedy można jeść kurczaka | trwałość kurczaka | ile dni można jeść pierś z kurczaka | jak długo można trzymać ugotowanego kurczaka
 = Surowy jeden do dwóch dni w lodówce, upieczony dwa do trzech dni. Data na opakowaniu zawsze ma pierwszeństwo.
 > Zużyć kurczaka | i1
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
@@ -1925,7 +1925,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fisch
 
 1026 Jak sprawdzić, czy jajko jest świeże?
-~ test jajka w wodzie | jajko pływa | zgniłe jajko | czy jajka są jeszcze dobre | jak sprawdzić czy jajko jest zepsute
+~ test jajka w wodzie | jajko pływa | zgniłe jajko | czy jajka są jeszcze dobre | jak sprawdzić czy jajko jest zepsute | jak poznać świeże jajko
 = Włóż je do szklanki wody. Jeśli leży na dnie, jest świeże. Jeśli pływa, jest stare. Po dacie jedz jajka tylko całkiem ugotowane, a śmierdzące wyrzuć.
 > Zużyć jajka | i5
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/eier
@@ -2699,7 +2699,7 @@
 # Tipp
 
 1793 Jakie wino do jakiego jedzenia?
-~ wino do ryby | wino do mięsa | co pić do kolacji
+~ wino do ryby | wino do mięsa | co pić do kolacji | jakie wino pasuje do sera
 = Do ryby i drobiu pasuje białe wino, do ciemnego mięsa i sera czerwone, do ostrego piwo lub słodkawe białe. Białe pije się przy około 8 do 12 stopniach, czerwone przy 16 do 18.
 > -
 # Tipp

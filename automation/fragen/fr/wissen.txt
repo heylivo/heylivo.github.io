@@ -341,7 +341,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Tag
 
 1360 Quand est la prochaine année bissextile ?
-~ année bissextile | 29 février | pourquoi y a-t-il des années bissextiles
+~ année bissextile | 29 février
 = Tous les quatre ans, la prochaine est 2028. Février a alors 29 jours, car la Terre met un peu plus de 365 jours à faire le tour du Soleil.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schaltjahr
@@ -503,7 +503,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Freiheitsstatue
 
 1387 Pourquoi la tour de Pise penche-t-elle ?
-~ tour de Pise | hauteur de la tour de Pise | tour penchée
+~ tour de Pise | hauteur de la tour de Pise | tour penchée | où se trouve la tour de pise
 = Le sol est trop mou et a cédé dès la construction. Elle mesure environ 55 mètres et penche d’environ quatre degrés.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa
@@ -725,7 +725,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
 
 1424 Combien de temps vit une tortue ?
-~ âge des tortues | tortue la plus vieille | espérance de vie d’une tortue
+~ âge des tortues | tortue la plus vieille | espérance de vie d’une tortue | quel âge peut atteindre une tortue
 = Beaucoup vivent 50 ans et plus, les tortues géantes bien au-delà de 100. La tortue Jonathan, à Sainte-Hélène, est née vers 1832.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Jonathan_(Schildkr%C3%B6te)
@@ -6286,7 +6286,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Mindesthaltbarkeitsdatum
 
 4364 Comment planter des tomates ?
-~ quand planter les tomates | cultiver des tomates sur le balcon
+~ cultiver des tomates sur le balcon
 = Semez-les à l'intérieur à la fin de l'hiver, puis plantez-les profond dans une terre riche après les dernières gelées, au soleil et à l'abri de la pluie. Arrosez la terre, pas les feuilles, et attachez-les à un tuteur.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tomate
@@ -10348,3 +10348,165 @@
 = Des vents réguliers des tropiques qui soufflent toute l'année vers l'équateur : du nord-est dans l'hémisphère nord, du sud-est dans l'hémisphère sud. Les voiliers s'en servaient pour gagner l'Amérique.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Passat_(Windsystem)
+
+5074 Qu'est-ce que la TVA ?
+~ que veut dire tva | c'est quoi la tva
+= La taxe sur la valeur ajoutée. On la paie sur presque tous les achats, et elle est déjà comprise dans les prix en magasin. Le commerçant la reverse à l'État.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umsatzsteuer
+
+5075 Que signifie altruisme ?
+~ que signifie altruiste | qu'est-ce que l'altruisme
+= Agir sans intérêt personnel : on aide les autres sans rien attendre en retour. Le contraire est l'égoïsme.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altruismus
+
+5076 Que signifie karma ?
+~ qu'est-ce que le karma
+= Une idée de l'hindouisme et du bouddhisme : chaque acte a des conséquences, dans cette vie ou une suivante. Au quotidien, cela veut souvent dire que ce qu'on fait nous revient.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karma
+
+5077 Que signifie procrastiner ?
+~ qu'est-ce que la procrastination
+= Remettre sans cesse à plus tard ce qui est important et faire autre chose. Il est souvent utile de commencer par une toute petite étape de quelques minutes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prokrastination
+
+5078 Quelle est la différence entre le beurre et la margarine ?
+~ beurre ou margarine
+= Le beurre est fait avec du lait, plus précisément de la crème. La margarine contient surtout des huiles végétales et de l'eau. Les deux sont à peu près aussi gras.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Margarine
+
+5079 Qu'est-ce qu'une année bissextile ?
+~ que signifie bissextile | pourquoi y a-t-il des années bissextiles | c'est quoi une année bissextile | qu'est-ce que l'année bissextile
+= Une année de 366 jours : février en a alors 29. Elle revient en général tous les quatre ans, car la Terre met environ 365 jours et 6 heures à faire le tour du Soleil.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schaltjahr
+
+5080 Qu'est-ce qu'une seconde intercalaire ?
+~ pourquoi ajoute-t-on une seconde
+= Une seconde ajoutée de temps en temps parce que la Terre ne tourne pas tout à fait régulièrement. La dernière date de la fin 2016.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schaltsekunde
+
+5081 Quelle est la planète la plus proche du Soleil ?
+~ quelle planète est la plus près du soleil
+= Mercure. C'est aussi la plus petite planète, et elle fait le tour du Soleil en 88 jours seulement. Vénus est pourtant plus chaude, à cause de son atmosphère épaisse.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Merkur_(Planet)
+
+5082 Quelle taille fait un tigre ?
+~ combien pèse un tigre | combien mesure un tigre
+= Un mâle atteint environ 3 mètres avec la queue et pèse en général 100 à 260 kilos. Les femelles sont nettement plus petites. C'est le plus grand félin du monde.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tiger
+
+5083 Quelle est la pointure 42 au Royaume-Uni et aux États-Unis ?
+~ pointure 42 en uk | pointure 42 en us
+= Environ UK 8 et, aux États-Unis, 8,5 à 9 pour homme et 10 à 10,5 pour femme. Cela change selon la marque, regardez son tableau des pointures.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schuhgröße
+
+5084 Comment savoir si un avocat est mûr ?
+~ l'avocat est-il mûr
+= Il cède légèrement sous une pression douce. Si le petit pédoncule part facilement et que c'est vert dessous, il est mûr. Si c'est brun, il est souvent trop avancé.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Avocado
+
+5085 Quelle est la différence entre un singe et un gorille ?
+~ le gorille est-il un singe
+= Le gorille est un singe, plus précisément un grand singe. Les grands singes n'ont pas de queue et sont plus gros. La plupart des autres singes ont une queue.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gorilla
+
+5086 Quelle est l'autonomie d'une voiture électrique ?
+~ combien de kilomètres fait une voiture électrique
+= Selon le modèle, en général 250 à 500 kilomètres par charge. Par grand froid et sur autoroute, c'est nettement moins.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reichweite_(Transportmittel)
+
+5087 Puis-je prendre l'avion avec une carte d'identité périmée ?
+~ voyager avec un passeport périmé
+= N'y comptez pas. Les compagnies demandent en général une pièce valable, même si quelques pays acceptent celles périmées depuis peu. Demandez d'abord à la compagnie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Personalausweis
+
+5088 Tous les combien faut-il faire le contrôle technique ?
+~ quand faire le contrôle technique | contrôle technique tous les combien
+= En France, la première fois avant les quatre ans de la voiture, puis tous les deux ans. La date limite figure sur le procès-verbal du dernier contrôle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauptuntersuchung
+
+5089 Comment résilier mon abonnement à la salle de sport ?
+~ résilier la salle de sport
+= Par écrit, par e-mail ou dans l'espace membre. Vérifiez d'abord le préavis et la durée minimale dans le contrat et demandez une confirmation écrite. Si vous notez la date ici, je vous préviens à temps.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fitnessstudio
+
+5111 Comment s'est passé ton week-end ?
+~ comment s'est passé votre week-end | comment était ta journée | tu as passé un bon week-end
+= Calmement : j'étais ici tout le temps, à attendre des questions. J'espère que le vôtre était agréable !
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wochenende
+
+5112 As-tu le temps demain ?
+~ tu es libre demain | avez-vous le temps demain | tu as une minute | on se voit demain
+= Pour vos questions, toujours. Vous rencontrer, je ne peux pas, mais je retiens volontiers votre rendez-vous.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Verabredung
+
+5113 Que dit le journal ?
+~ qu'y a-t-il dans le journal aujourd'hui | que s'est-il passé dans le monde aujourd'hui | que disent les infos
+= Je ne connais pas les dernières nouvelles. Regardez plutôt dans un journal ou une application d'actualités.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeitung
+
+5114 À quelle heure ouvre le coiffeur ?
+~ à quelle heure ouvre le supermarché | quand ouvre la pharmacie | jusqu'à quelle heure le magasin est ouvert | la boulangerie est ouverte aujourd'hui
+= Je ne connais pas les horaires de chaque commerce. Regardez son site ou une application de cartes, ou appelez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öffnungszeit
+
+5115 Comment renouveler mon passeport ?
+~ renouveler le passeport | où renouveler mon passeport | renouvellement de passeport
+= On en demande un nouveau : à la mairie ou au consulat, avec une photo et l'ancien passeport. Commencez plusieurs semaines à l'avance.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisepass
+
+5116 Dans quelle poubelle va le plastique ?
+~ où jeter le plastique | dans quelle poubelle jeter les bouteilles en plastique
+= En France, les emballages en plastique vont en général dans la poubelle jaune, vides et sans les laver. Les consignes exactes viennent de votre commune.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mülltrennung
+
+5117 Dans quelle poubelle va le papier ?
+~ où jeter le papier | dans quelle poubelle va le carton
+= En France, papiers et cartons vont en général dans la poubelle jaune, dans certaines communes à part. Le papier gras ou très sale va aux ordures ménagères.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altpapier
+
+5118 Dans quelle poubelle va le verre ?
+~ où jeter le verre | où jeter les bouteilles en verre
+= Bouteilles et bocaux vont dans le conteneur à verre, sans bouchon. Les verres à boire et les vitres n'y vont pas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altglas
+
+5119 Dans quelle poubelle vont les restes de repas ?
+~ où jeter les restes de nourriture | où jeter les épluchures
+= Dans la collecte des biodéchets de votre commune ou au compost. Les épluchures et le marc de café se compostent bien, la viande mieux pas à la maison.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Biotonne
+
+5120 Dans quelle poubelle vont les canettes ?
+~ où jeter les canettes | où jeter les boîtes de conserve
+= En France, canettes et boîtes de conserve vont vides dans la poubelle jaune. Les gros objets en métal vont à la déchetterie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Getränkedose
+
+5121 Quelles catégories y a-t-il dans heylivo ?
+~ quelles sont les catégories | quelles catégories pour les rendez-vous et échéances
+= Papiers d'identité, voiture, contrats et assurances, santé, famille et enfants, voyages et vacances, paiements, rendez-vous et quotidien. Vous pouvez aussi créer une catégorie à vous.
+> -
+# heylivo | https://heylivo.com/

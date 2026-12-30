@@ -193,6 +193,7 @@
       if ((" " + norm(text) + " ").indexOf(" " + c.slice(0, Math.max(4, c.length - 2))) >= 0) return X.yes + ", " + (l === "de" ? "d" + N.capital(a).slice(1) : N.capital(a).charAt(0) === "T" && l === "en" ? "t" + N.capital(a).slice(1) : N.capital(a));
       if (adj) return null;
       if (!other.split(" ").some(function (x) { return x.length > 2 && new RegExp("(^|[\\s])" + x.slice(0, 2), "i").test(norm(text)) && !/^(?:ist|die|von|der|the|est|que|czy|και|την|τησ|είναι|ειναι|van|una|del|dell|della|des|det|het)$/.test(x); })) return null;
+      if (/^(?:was|wie|welche|what|which|ποια|τι|cual|que|quelle|qual|quale|wat|welke|jaka|co|o que|neresi)(?: |$)|(?: |^)(?:neresi|nedir|hangisi)(?: |$)/.test(norm(text))) return null; // "¿Cuál es la capital de Perú?" ist keine Ja/Nein-Frage
       return X.no + ", " + (l === "de" ? "d" + N.capital(a).slice(1) : l === "en" ? "t" + N.capital(a).slice(1) : N.capital(a));
     }
     if ((pop || big) && b && !f.list[2] && over < 7) {

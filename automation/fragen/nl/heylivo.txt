@@ -23,7 +23,7 @@
 = Je kunt heylivo 30 dagen gratis proberen. Daarna kost Livo Plus 11,99 € voor een heel jaar. Het is geen abonnement.
 
 8 Wat kost Livo Plus?
-~ prijs van Livo Plus | hoe duur is Plus | kosten van Livo Plus per maand | wat kost heylivo | wat kost hey livo | hoeveel kost heylivo
+~ prijs van Livo Plus | hoe duur is Plus | kosten van Livo Plus per maand | wat kost heylivo | wat kost hey livo | hoeveel kost heylivo | wat kost het jaarabonnement | wat kost het abonnement | wat kost het per jaar
 = 11,99 € voor een jaar, inclusief btw. Dat is minder dan 1 € per maand. Je betaalt één keer en het wordt niet verlengd.
 
 9 Wanneer begint de proefperiode?
@@ -39,7 +39,7 @@
 = Onbeperkt deadlines, herinneringen op je telefoon, inspreken, het jaaroverzicht en je deadlines in je eigen kalender.
 
 12 Wordt Livo Plus automatisch verlengd?
-~ automatische verlenging Livo Plus | is Plus een abonnement | loopt Livo Plus door
+~ automatische verlenging Livo Plus | is Plus een abonnement | loopt Livo Plus door | is het een jaarabonnement | is het een abonnement | is er een jaarabonnement
 = Nee. Je betaalt één keer voor een jaar en beslist daarna zelf of je verlengt.
 
 13 Hoe zeg ik Livo Plus op?
@@ -345,3 +345,35 @@
 4231 Kun je een voorstel doen?
 ~ wat stel je voor | heb je een idee | heb je een suggestie
 = Graag. Zeg me waarvoor. Bijvoorbeeld: “Wat zal ik vandaag koken?” of “Wat geef ik voor een verjaardag?”
+
+5122 Kan ik heylivo gratis proberen?
+~ is er een gratis proefperiode | kan ik de app eerst testen | kan ik heylivo gratis testen
+= Ja, 30 dagen lang, zonder aanmelden en zonder creditcard. De tijd begint met je eerste opgeslagen deadline. Daarna stopt de proef vanzelf en wordt er niets afgeschreven.
+
+5123 Heb ik een lopend abonnement?
+~ heb ik een abonnement bij heylivo | heb ik een abonnement dat automatisch verlengt
+= Bij heylivo niet: je betaalt Livo Plus één keer voor een jaar en het verlengt niet vanzelf. Andere abonnementen, zoals telefoon of streaming, kun je als deadline opslaan. Dan herinner ik je aan het opzeggen.
+
+5124 Krijg ik een bevestiging als ik Livo Plus koop?
+~ bon voor livo plus | factuur voor livo plus | betalingsbevestiging livo plus
+= Ja, na de aankoop krijg je een betalingsbevestiging per e-mail. Ontbreekt die, kijk dan in je spammap of schrijf naar hallo@heylivo.com.
+
+5125 Wat gebeurt er als heylivo stopt?
+~ wat als heylivo niet meer bestaat | wat gebeurt er als heylivo sluit
+= Dat zouden we minstens 30 dagen van tevoren aankondigen. Voor een lopend Livo Plus krijg je dan de prijs van de resterende tijd terug.
+
+5126 Wie is verantwoordelijk als een herinnering niet aankomt?
+~ kan ik op de herinneringen vertrouwen | zijn de herinneringen betrouwbaar
+= Voor je deadlines blijf je zelf verantwoordelijk. Ik ben een hulp: of een bericht aankomt, hangt ook af van je telefoon, de instellingen en internet. Kijk bij belangrijke zaken ook zelf.
+
+5127 Hoe zeg ik de e-mails van heylivo af?
+~ ik wil geen mails meer van heylivo | afmelden voor mails van heylivo
+= Antwoord kort op een van onze e-mails, dan krijg je geen meldingen per e-mail meer. Je deadlines en de berichten op je telefoon blijven.
+
+5128 Waarschuw je me voordat de proefperiode eindigt?
+~ krijg ik bericht voor het einde van de proefperiode | hoe weet ik dat de proefperiode afloopt
+= Ja, drie keer: 7 dagen ervoor, op de laatste dag en de dag erna. Op je telefoon als herinneringen aanstaan, en per e-mail als je account beveiligd is.
+
+5129 Hoe lang is Livo Plus geldig?
+~ hoe lang duurt livo plus | vanaf wanneer geldt livo plus
+= Een jaar vanaf de aankoop, en het is meteen actief. Koop je opnieuw terwijl het nog loopt, dan komt het nieuwe jaar erachteraan.

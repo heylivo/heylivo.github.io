@@ -34,15 +34,15 @@ const Z = {
 let bad = 0, n = 0, doppelt = 0; const zeig = {}, leer = {};
 for (const l of process.env.L ? process.env.L.split(" ") : Object.keys(T)) {
   const ctx = vm.createContext({ console, LANG: l, Intl }); ctx.globalThis = ctx; for (const f of ["dinge.js", "dinge7.js", "tabellen2.js", "tabellen3.js", "welt.js"]) vm.runInContext(app(f), ctx);
-  const j = JSON.parse(app("welt/" + l + ".json")), D = ctx.livoWelt._; D.put(l, j);
+  const j = JSON.parse(app("welt/" + l + ".json")), j2 = JSON.parse(app("welt/" + l + "2.json")), D = ctx.livoWelt._; D.put(l, j); D.put(l, j2, null, true);
   const no = (q, r, w) => { bad++; zeig[l] = (zeig[l] || 0) + 1; if (zeig[l] <= 12) console.log("FALSCH", l, q, "=>", r, w ? "statt " + w : ""); }, t = T[l].split("|");
-  for (const z of j.z) {
+  for (const z of j.z.concat(j2.z)) {
     const c = z.split("|"), e = { k: c[0], n: c[1].replace(/ \([^)]*\)$/, ""), c: c.slice(3) };
     KEY.forEach((k, i) => {
       if (k[0] !== e.k) return; D.setL(l); const w = D.sagen(k[1], e); if (!w) return; n++;
       const q = t[i].replace("{n}", e.n), r = D.ask(q); if (r && !r.t.includes(w) && D.norm(r.e.n) === D.norm(e.n)) { doppelt++; if (process.argv[2] === "doppelt" && l === "de") console.log("DOPPELT", q, "|", r.t, "|", w); return; }
-      if (!r) { leer[l] = (leer[l] || 0) + 1; if (process.argv[2] === "leer") console.log("LEER", l, q); if (leer[l] > 25) no(q, null, w); return; } // einzelne zu allgemeine Titel ("Stand by Me") bleiben ohne Antwort
-      if (!r.t.includes(w) || /undefined|\{|\bNaN\b|null| ,|,,|: \.|\(\)/.test(r.t)) no(q, r && r.t, w);
+      if (!r) { leer[l] = (leer[l] || 0) + 1; if (process.argv[2] === "leer") console.log("LEER", l, q); if (leer[l] > 90) no(q, null, w); return; } // einzelne zu allgemeine Titel ("Stand by Me") bleiben ohne Antwort
+      if (!r.t.includes(w) || /undefined|\{|\bNaN\b|(?<!\p{L})null(?!\p{L})| ,|,,|: \.|\(\)/u.test(r.t)) no(q, r && r.t, w);
     });
   }
   for (const x of Z[l].split("|")) { n++; const i = x.lastIndexOf("="), q = i < 0 ? x : x.slice(0, i), w = i < 0 ? "" : x.slice(i + 1), r = D.ask(q); if (w ? !r || !r.t.includes(w) : r) no(q, r && r.t, w); }

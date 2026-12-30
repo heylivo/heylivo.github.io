@@ -137,7 +137,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
 
 708 Cosa aiuta contro la tosse?
-~ ho la tosse | tosse secca | tosse che non passa | miele per la tosse
+~ ho la tosse | tosse secca | tosse che non passa | miele per la tosse | cosa fa bene per la tosse
 = La tosse di solito passa da sola in alcune settimane. Un po’ di miele la sera può aiutare i bambini sopra un anno, ai neonati è vietato. Se dura più di otto settimane o respiri male, vai dal medico.
 > Controllare la tosse | i21
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
@@ -191,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Cosa aiuta ad addormentarsi?
-~ non riesco a dormire | insonnia | mi sveglio di notte | prendere sonno | come faccio a dormire meglio | ho dormito male | come posso addormentarmi più facilmente | come mi addormento prima
+~ non riesco a dormire | insonnia | mi sveglio di notte | prendere sonno | come faccio a dormire meglio | ho dormito male | come posso addormentarmi più facilmente | come mi addormento prima | come posso dormire meglio | come dormire meglio
 = Vai a letto sempre alla stessa ora, la sera mangia leggero ed evita caffè, alcol e schermi fino a tardi. Se dura per settimane, parlane con il medico.
 > Ora di andare a letto | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -269,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Cosa fare per una puntura di vespa?
-~ mi ha punto una vespa | puntura d’ape | puntura gonfia | allergia alle vespe | cosa aiuta contro le punture di zanzara | puntura di zanzara
+~ mi ha punto una vespa | puntura d’ape | puntura gonfia | allergia alle vespe | cosa aiuta contro le punture di zanzara | puntura di zanzara | cosa faccio se mi punge un'ape
 = Di solito basta raffreddare e il gonfiore passa. Con affanno, vertigini, gonfiore al viso o una puntura in bocca chiama subito il 112.
 > Controllare la puntura | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -737,7 +737,7 @@
 # gesund.bund.de | https://gesund.bund.de/scheidenpilz
 
 1669 Cosa aiuta contro lo stress?
-~ sono stressato | troppo stress | come rilassarsi | calmare i nervi
+~ sono stressato | troppo stress | come rilassarsi | calmare i nervi | dammi un consiglio contro lo stress
 = Muoviti, respira piano e a fondo per qualche minuto e fai vere pause senza telefono. Scrivi cosa ti stressa e togli o rimanda qualcosa. Aiutano anche yoga o meditazione.
 > Fare una breve pausa | d1
 # gesund.bund.de | https://gesund.bund.de/stress

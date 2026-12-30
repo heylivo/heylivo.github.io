@@ -137,7 +137,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
 
 708 Co pomaga na kaszel?
-~ mam kaszel | ciągle kaszlę | suchy kaszel | miód na kaszel
+~ mam kaszel | ciągle kaszlę | suchy kaszel | miód na kaszel | co jest dobre na kaszel
 = Kaszel zwykle sam mija po kilku tygodniach. Trochę miodu wieczorem może pomóc dzieciom powyżej roku, niemowlętom nie wolno go dawać. Gdy trwa ponad osiem tygodni lub trudno ci oddychać, idź do lekarza.
 > Sprawdzić kaszel | i21
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
@@ -191,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Co pomaga zasnąć?
-~ nie mogę spać | nie mogę zasnąć | bezsenność | budzę się w nocy | źle śpię | nie mogę spać w nocy | źle śpię od kilku dni | leżę i nie mogę zasnąć | jak łatwiej zasnąć | jak szybciej zasnąć
+~ nie mogę spać | nie mogę zasnąć | bezsenność | budzę się w nocy | źle śpię | nie mogę spać w nocy | źle śpię od kilku dni | leżę i nie mogę zasnąć | jak łatwiej zasnąć | jak szybciej zasnąć | jak lepiej spać | jak mogę lepiej spać
 = Kładź się zawsze o tej samej porze, wieczorem jedz lekko i unikaj kawy, alkoholu i późnego światła ekranu. Jeśli trwa to tygodniami, porozmawiaj z lekarzem.
 > Pora spać | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -269,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Co robić przy użądleniu osy?
-~ użądliła mnie osa | pszczoła mnie użądliła | osa ugryzła dziecko | spuchło po osie | pszczoła mnie ugryzła | ugryzła mnie osa | osa mnie użądliła | co pomaga na ukąszenia komarów | ukąszenie komara
+~ użądliła mnie osa | pszczoła mnie użądliła | osa ugryzła dziecko | spuchło po osie | pszczoła mnie ugryzła | ugryzła mnie osa | osa mnie użądliła | co pomaga na ukąszenia komarów | ukąszenie komara | co zrobić gdy użądli mnie pszczoła
 = Zwykle wystarczy chłodzić i opuchlizna schodzi. Przy duszności, zawrotach głowy, opuchniętej twarzy lub użądleniu w usta od razu dzwoń pod 112.
 > Sprawdzić miejsce użądlenia | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -737,7 +737,7 @@
 # gesund.bund.de | https://gesund.bund.de/scheidenpilz
 
 1669 Co pomaga na stres?
-~ mam stres | jestem zestresowany | jestem zestresowana | jak się uspokoić | wszystko mnie stresuje | za dużo stresu w pracy | jak się odprężyć
+~ mam stres | jestem zestresowany | jestem zestresowana | jak się uspokoić | wszystko mnie stresuje | za dużo stresu w pracy | jak się odprężyć | daj mi radę na stres
 = Ruszaj się, oddychaj kilka minut powoli i głęboko i rób prawdziwe przerwy bez telefonu. Zapisz, co cię stresuje, i coś z tego skreśl lub przesuń. Pomagają też joga lub medytacja.
 > Krótka przerwa | d1
 # gesund.bund.de | https://gesund.bund.de/stress

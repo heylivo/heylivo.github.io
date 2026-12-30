@@ -1,5 +1,5 @@
 39 Yumurta kaç dakikada haşlanır?
-~ rafadan yumurta | katı yumurta kaç dakika | yumurta haşlama süresi | kayısı kıvamında yumurta
+~ rafadan yumurta | katı yumurta kaç dakika | yumurta haşlama süresi | kayısı kıvamında yumurta | yumurta nasıl haşlanır
 = Rafadan yaklaşık 5, sarısı kremsi yaklaşık 7, katı yaklaşık 10 dakika. Kaynar sudaki orta boy yumurta için geçerlidir.
 > Yumurta haşla | m1
 # Tipp
@@ -143,7 +143,7 @@
 # Öko-Test | https://www.oekotest.de/essen-trinken/nudeln-richtig-lagern-so-vermeiden-sie-keime-und-klumpen_601686_1.html
 
 173 Pişmiş pilav buzdolabında ne kadar dayanır?
-~ dünkü pilav yenir mi | pilav kaç gün durur | kalan pilav dolapta
+~ dünkü pilav yenir mi | pilav kaç gün durur | kalan pilav dolapta | pişmiş pirinç kaç gün dayanır
 = Yalnızca yaklaşık bir gün. Piştikten sonra çabuk soğut ve yemeden önce yeniden iyice ısıt.
 > Pilavı bitir | i1
 # inFranken, nach Verbraucherzentrale | https://www.infranken.de/ratgeber/verbraucher/essensreste-sicher-aufwaermen-was-bei-pilzen-reis-und-pizza-gilt-art-6409239
@@ -515,7 +515,7 @@
 # Tipp
 
 459 Ağlamadan soğan nasıl doğranır?
-~ soğan gözümü yakıyor | soğan doğramak | soğan keserken gözyaşı | soğan doğrarken neden ağlıyorum | soğan neden ağlatır
+~ soğan gözümü yakıyor | soğan doğramak | soğan keserken gözyaşı | soğan doğrarken neden ağlıyorum | soğan neden ağlatır | soğan doğrarken neden ağlarız
 = Çok keskin bıçak kullan ve soğanı önce biraz buzdolabına koy. Kökünü sona bırak ve ağzından nefes al.
 > Bıçakları bile | m2
 # Tipp
@@ -1043,7 +1043,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
 
 804 Tavuk ne kadar dayanır?
-~ tavuk kaç gün dayanır | tavuk ne zamana kadar yenir | tavuk dayanma süresi | buzdolabında tavuk kaç gün | hindi ne kadar dayanır
+~ tavuk kaç gün dayanır | tavuk ne zamana kadar yenir | tavuk dayanma süresi | buzdolabında tavuk kaç gün | hindi ne kadar dayanır | pişmiş tavuk kaç gün dayanır
 = Çiğ buzdolabında bir iki gün, pişmiş iki üç gün. Paketteki son kullanma tarihi her zaman geçerlidir.
 > Tavuğu tüket | i1
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
@@ -1925,7 +1925,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fisch
 
 1026 Yumurtanın hâlâ iyi olduğunu nasıl anlarım?
-~ yumurta testi | yumurta suda yüzüyor | yumurta bozuk mu
+~ yumurta testi | yumurta suda yüzüyor | yumurta bozuk mu | yumurtanın taze olduğunu nasıl anlarım
 = Bir bardak suya koy. Dipte kalırsa tazedir. Yüzerse eskidir. Tarihinden sonra yumurtayı yalnızca iyi pişmiş ye, çürük kokuyorsa at.
 > Yumurtaları tüket | i5
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/eier
@@ -2699,7 +2699,7 @@
 # Tipp
 
 1793 Hangi yemekle ne içilir?
-~ balıkla hangi şarap | etle hangi şarap | yemeğin yanına içecek
+~ balıkla hangi şarap | etle hangi şarap | yemeğin yanına içecek | peynirle hangi şarap gider
 = Balık ve tavukla beyaz şarap, kırmızı et ve peynirle kırmızı şarap, acıyla bira ya da tatlımsı beyaz iyi gider. Beyaz yaklaşık 8-12, kırmızı 16-18 derecede içilir.
 > -
 # Tipp

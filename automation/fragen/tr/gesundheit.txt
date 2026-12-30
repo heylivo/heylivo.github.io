@@ -191,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Uykuya dalmaya ne yardım eder?
-~ uyuyamıyorum | uykusuzluk | gece uyku tutmuyor | uykum kaçtı | Geceleri uyuyamıyorum | nasıl daha kolay uykuya dalarım | nasıl daha çabuk uyurum
+~ uyuyamıyorum | uykusuzluk | gece uyku tutmuyor | uykum kaçtı | Geceleri uyuyamıyorum | nasıl daha kolay uykuya dalarım | nasıl daha çabuk uyurum | daha iyi nasıl uyurum | nasıl daha iyi uyurum
 = Hep aynı saatte yat, akşam hafif ye ve geç saatte kahve, alkol ve ekrandan kaçın. Haftalarca sürerse doktorunla konuş.
 > Uyku saati | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -269,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Arı sokarsa ne yapmalıyım?
-~ beni arı soktu | eşek arısı soktu | yaban arısı | arı sokması şişti | Beni eşek arısı soktu | sivrisinek ısırığına ne iyi gelir | sivrisinek ısırığı
+~ beni arı soktu | eşek arısı soktu | yaban arısı | arı sokması şişti | Beni eşek arısı soktu | sivrisinek ısırığına ne iyi gelir | sivrisinek ısırığı | arı soktu ne yapmalıyım
 = Genelde soğutmak yeter ve şişlik iner. Nefes darlığı, baş dönmesi, yüz şişmesi ya da ağız içinde sokma varsa hemen 112'yi ara.
 > Sokulan yere bak | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -737,7 +737,7 @@
 # gesund.bund.de | https://gesund.bund.de/scheidenpilz
 
 1669 Strese ne iyi gelir?
-~ çok stresliyim | stresten kurtulmak | bunaldım | sakinleşmek istiyorum
+~ çok stresliyim | stresten kurtulmak | bunaldım | sakinleşmek istiyorum | strese karşı bir öneri ver
 = Hareket et, birkaç dakika yavaş ve derin nefes al ve telefonsuz gerçek aralar ver. Seni neyin strese soktuğunu yaz, bir şeyi çıkar ya da ertele. Yoga ya da meditasyon da yardım eder.
 > Kısa ara ver | d1
 # gesund.bund.de | https://gesund.bund.de/stress

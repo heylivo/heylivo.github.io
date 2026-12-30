@@ -1318,7 +1318,39 @@
     kind = "katalog";
     return "…";
   }
+  // Andere Frageform, gleiche Frage (Test mit 500 Fragen, 30.12.2026): "Brauche ich ein Visum für Marokko?" -> "Brauche ich ein Visum?"
+  var UMFORM = {
+    de: [[/^(?:brauche?|benotige) (?:ich|man|wir) (?:ein |einen )?(?:visum|visa) (?:fur|nach|in) .+$/, "Brauche ich ein Visum?"]],
+    en: [[/^do (?:i|we|you) need (?:a )?visa (?:for|to|in) .+$/, "Do I need a visa?"], [/^how long do you (?=(?:boil|cook|bake|roast|fry|steam|grill|clean|wash|water|change|replace|charge) )/, "How long do I "]],
+    el: [[/^(?:χρειαζομαι|χρειαζεται|θελω|χρειαζομαστε) (?:βιζα|visa) (?:για|στην?|στο) .+$/, "Χρειάζομαι βίζα;"], [/^τι (?:υπαρχει|εχει|παιζει) (?:για )?(?:αυτη )?την εβδομαδα$/, "Τι έχω αυτή την εβδομάδα;"]],
+    es: [[/^(?:necesito|hace falta|necesitamos) (?:un )?(?:visado|visa) (?:para|en) .+$/, "¿Necesito un visado?"]],
+    fr: [[/^(?:faut il|ai je besoin d|est ce qu il faut) (?:un )?visa (?:pour|au|en) .+$/, "Ai-je besoin d’un visa ?"], [/^(?:quand|a quelle date) (?:change t on|est ce qu on change|on change) (?:d|l) ?heure$/, "Quand passe-t-on à l'heure d'été ?"]],
+    it: [[/^(?:mi )?(?:serve|occorre|ho bisogno di?) (?:un |il )?visto (?:per|in) .+$/, "Mi serve un visto?"], [/^quando (?:si )?cambia (?:l )?ora$/, "Quando inizia l'ora legale?"]],
+    nl: [[/^heb (?:ik|je) (?:een )?visum nodig (?:voor|naar|in) .+$/, "Heb ik een visum nodig?"]],
+    pl: [[/^(?:czy )?(?:potrzebuje|potrzebna jest|musze miec) (?:wizy|wiza|wize) (?:do|na|w) .+$/, "Czy potrzebuję wizy?"], [/^kiedy (?:zmieniamy|zmienia sie|jest zmiana|przestawiamy) (?:czasu?|zegarki)$/, "Kiedy jest zmiana czasu na letni?"]],
+    pt: [[/^(?:preciso|e preciso|precisamos) (?:de )?(?:um )?visto (?:para|em|no|na) .+$/, "Preciso de visto?"]],
+    tr: [[/^.+ icin vize (?:gerekiyor|gerekli|lazim|istiyor) ?(?:mu|mi)?$/, "Vize gerekiyor mu?"], [/^(?:bir )?(\S+) saatte kac (?:kilometre|km) (?:kosar|hizla kosar)$/, "$1 saatte kaç km"]]
+  };
+  function umform(text) {
+    var s = simple(text).replace(/[?¿!;,.:'’`´-]/g, " ").replace(/\s+/g, " ").trim(), r = (UMFORM[LANG] || []).filter(function (x) { return x[0].test(s); })[0];
+    return r ? s.replace(r[0], r[1]) : text;
+  }
+  // Griechische Namenstage mit festem Datum: "Πότε γιορτάζει ο Νίκος;" (ein eingetragener Termin mit dem Namen geht vor)
+  var NT = "νικο:6.12 κωστα,κωνσταντιν,ελεν,λενα:21.5 γιανν,ιωανν:7.1 μαρια,παναγιωτ,δεσποιν:15.8 δημητρ,μητσο:26.10 κατεριν,αικατεριν:25.11 σπυρ:12.12 βασιλ:1.1 αντων:17.1 θαναση,αθανασ:18.1 στελιο,στυλιαν:26.11 ανδρεα,αντρεα:30.11 χρηστο,χριστιν:25.12 στεφαν:27.12 πετρο,παυλ:29.6 αποστολ:30.6 ηλια:20.7 παρασκευ,βουλα:26.7 σωτηρ:6.8 αλεξανδρ,αλεξη:30.8 σταυρο:14.9 σοφια,ελπιδα,αγαπη:17.9 μιχαλ,αγγελ,γαβριηλ,σταματ:8.11 χαραλαμπ,μπαμπη,χαρη:10.2 ειρην:5.5 φωτη,φωτειν:6.1 βαγγελ,ευαγγελ:25.3 μαριν:17.7 αννα:25.7 βαρβαρ:4.12 λευτερη,ελευθερ:15.12 μηνα:11.11 νεκταρ:9.11 λουκα:18.10 κυριακ:7.7 ματθαι:16.11 φανουρ:27.8 μαρκο:25.4".split(" ");
+  function namenstag(s) {
+    var m = /^ποτε (?:γιορταζ(?:ει|ουν)|ειναι η γιορτη|εχει (?:τη )?γιορτη|εχει ονομαστικη εορτη) (?:ο |η |οι |του |τησ |των )?([α-ω]{3,})(?: |$)/.exec(s.replace(/[;?.!,]/g, "").trim()), w = m && m[1];
+    if (!w || sortedItems().some(function (it) { return itemSearchText(it).indexOf(" " + w.slice(0, 4)) >= 0; })) return "";
+    var name = w.charAt(0).toUpperCase() + w.slice(1), o = askedName(w);
+    if (/^(γιωργ|γεωργ)/.test(w)) return (o || name) + ": γιορτή στις 23 Απριλίου. Αν η μέρα πέφτει πριν από το Πάσχα, γιορτάζει τη Δευτέρα του Πάσχα.";
+    var hit = NT.filter(function (x) { return x.split(":")[0].split(",").some(function (k) { return w.indexOf(k) === 0; }); })[0];
+    if (!hit) return "";
+    var d = hit.split(":")[1].split("."), t = new Date(2000, d[1] - 1, +d[0]).toLocaleDateString("el", { day: "numeric", month: "long" });
+    return (o || name) + ": γιορτή " + (d[0] === "1" ? "την " : "στις ") + t + ".";
+  }
+  function askedName(w) { var r = ""; String(lastTyped || "").split(/[\s;?.!,]+/).forEach(function (x) { if (simple(x).trim() === w) r = x; }); return r; }
+  var lastTyped = "";
   function answerAll(text, force, spoken, noWay) {
+    lastTyped = text;
     var typed = text;
     if (typeof LANG !== "undefined" && LANG === "de") text = deUml(text, true); // "naechste Woche" wie "nächste Woche"
     // "Was kann Hey Livo?" wie "Was kann heylivo?" (26.12.2026). Am Anfang ist es die Anrede ("Hey Livo, was steht an?"); Fragen zum
@@ -1327,7 +1359,9 @@
     window.livoSource = null; // Quelle einer Antwort aus der Wissensdatenbank (app.js zeigt den Link)
     window.livoOffer = null; // "Erinnerung eintragen" nur unter der Antwort, die es anbietet (notice.js)
     window.livoGo = null;
-    window.livoGuess = null; askedText = text;
+    window.livoGuess = null;
+    if (force) { var fest = LANG === "el" ? namenstag(simple(text)) : ""; if (fest) { ++askNo; kind = "calc"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, fest); return fest; } text = umform(text); }
+    askedText = text;
     if (force) text = howMany(text);
     if (window.livoMl) livoMl.as(typed, text); // Bedeutungssuche (ml.js) gilt nur für genau diese Frage
     // Vorname (name.js): Antwort auf "Wie darf ich dich nennen?", "Ich heiße …", "Vergiss meinen Namen"
@@ -1374,6 +1408,8 @@
     // "Kann ich einen Termin rausnehmen?", "Push ausmachen", "Termin an meine Frau weiterleiten" (absicht.js)
     var want = null;
     try { want = force && askMode && !mineTr && window.livoAbsicht && !(window.livoKatalog && livoKatalog.said(text)) ? livoAbsicht(simple(text)) : null; if (want && want.nr) want.t = katalog("nr", want.nr); } catch (e) { want = null; }
+    // "Habe ich ein laufendes Abo, was sich automatisch erneuert?", "Was ist nach dem Test?" (plus.js): das Thema zählt, nicht der Satz
+    if (!(want && want.t)) try { var plusNr = force && askMode && !mineTr && window.livoPlus && !(window.livoKatalog && livoKatalog.said(text)) ? livoPlus(simple(text), " " + sortedItems().map(function (it) { return plain(localTitle(it) + " " + it.title); }).join(" ") + " ") : 0, plusT = plusNr ? katalog("nr", plusNr) : null; if (plusT) want = { nr: plusNr, t: plusT }; } catch (e) { }
     if (want && want.t) { ++askNo; kind = want.nr ? "about" : "help:" + want.k; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, want.t); return want.t; }
     // Nachfrage zu einer Antwort aus dem Fragenkatalog: "Und bei Katzen?", "Und wie oft?"
     // "Gehört Bremen zu Deutschland?", "Ist Lyon in Frankreich?" (wo.js) - vor dem Länderwissen ("Liegt Kreta in Griechenland?")
@@ -1673,6 +1709,53 @@
     if (!askMode || /^(pl|pt|tr)$/.test(LANG)) return true;
     return OWNC.test(s) || OWNH.test(s) || s.split(" ").length < 3 || (whenHits(s) || []).length > 0;
   }
+  // Fremde Fragen (Nutzer, 30.12.2026): "Was kommt heute im Kino?" bekam "Heute: nichts eingetragen", nur weil "heute" darin steht.
+  // Die eigenen Fristen antworten nur, wenn alle Wörter nach Zeit und Terminen klingen, die Frage nach Eigenem fragt ("mein",
+  // "muss ich") oder ein Wort zu einer eigenen Frist oder Vorlage passt.
+  var PLAN = {
+    de: "steht stehen ansteht anstehen uebernaechste uebernaechsten uebernaechster uebernaechstes blick weihnachten heiligabend silvester neujahr ostern pfingsten karneval heute morgen uebermorgen gestern jetzt gleich spaeter tag tage tagen tages woche wochen wochenende wochenenden monat monate monats monaten jahr jahre jahres jahren stunde stunden abend abends nachmittag nachmittags vormittag vormittags mittag mittags nacht frueh uhr naechste naechsten naechster naechstes naechstem kommende kommenden kommender kommendes diese diesen dieser dieses diesem letzte letzten letzter ende anfang mitte bis ab nach seit zwischen von vom ueber unter dazwischen erste ersten zweite zweiten halbe ganze ganzen fruehling fruehjahr sommer herbst winter quartal passiert passieren machen mache macht mach vorhabe vorhaben tun tue erledigen erledigt zahlen bezahlen faellt faellig frei zeit stress stressig viel viele voll leer ruhig erwartet erwarten erwartest bringt sieht aussehen aus plan plaene programm verpasst verpassen verpasse offen offene offenes offenen beachten denken dran merken wissen anliegen rest restliche restlichen wir uns du dir dich hast bist kannst koennte kann soll sollte muss muessen darf will werde wuerde zuerst dringendste dringend wichtigste wichtigsten wichtigen los etwas was irgendwas irgendetwas nichts ueberhaupt eigentlich denn schon ob wie wieviel wieviele wo wohin wann wer gross grosses besonders besonderes spezielles einer eine einen einem ein kein keine an am bei fuer mit so und oder dann also okay ok hallo hi erzaehl erzaehle vorlesen lies lese vor nenn nenne gib check pruefe schau kurz einmal faengt beginnt start startet",
+    en: "christmas easter eve glance today tomorrow yesterday tonight now later day days week weeks weekend weekends month months year years hour hours evening afternoon morning noon night early next coming this these that those last end start beginning middle until till by from since between after before over first second half whole spring summer autumn fall winter quarter happens happen happening happened do doing done make plan plans planning free time stress stressful busy much many full empty quiet expect expected expecting look looks like ahead miss missed missing open remember know anything something nothing everything all else at to on in of for with and or then so about we us you your can could should would will shall must need may let lets tell read give check show see list me quick quickly first urgent most important big special any there here it its is are am be been was were has had did how what which when where who if whether please ok okay hello hi pay paid finish going gonna got set line store date dates",
+    el: "χριστουγεννα πρωτοχρονια πασχα παραμονη μεθεπομενη σημερα αυριο μεθαυριο χτεσ χθεσ απογευμα απογευματοσ βραδυ αποψε πρωι μεσημερι νυχτα μερα μερεσ ημερα ημερεσ εβδομαδα εβδομαδασ εβδομαδεσ βδομαδα σαββατοκυριακο μηνα μηνασ μηνεσ χρονο χρονια ετοσ φετοσ ωρα ωρεσ επομενη επομενο επομενεσ επομενα επομενοσ ερχομενη ερχομενο αλλη αλλο αυτη αυτο αυτοσ αυτον αυτην τελευταια τελευταιο τελοσ αρχη αρχεσ μεση μεχρι εωσ ωσ απο πριν μετα υστερα αναμεσα ανοιξη καλοκαιρι φθινοπωρο χειμωνα χειμωνασ γινεται γινει συμβαινει συμβει κανω κανουμε κανεισ κανει παιζει προγραμμα σχεδια σχεδιο ελευθεροσ ελευθερη χρονοσ πολλα πολλεσ πολυ γεματη γεματο αδεια ηρεμα περιμενω περιμενει ξεχασω εχασα χασω ανοιχτα θυμαμαι ξερω κατι τιποτα ολα αλλο στη στην στο στον στισ στα και η να μασ εχουμε σου σε εισαι μπορεισ μπορω πρεπει πληρωσω πληρωνω προσεξω πεσ διαβασε δωσε δειξε δεσ κοιτα λιγο πρωτα πιο σημαντικα επειγοντα μεγαλο ιδιαιτερο πωσ ποτε που ποσα ποσεσ ποσο αν δεν ουτε γεια ναι ενα μια εναν κατα γυρω",
+    es: "navidad nochebuena nochevieja pascua vistazo hoy manana pasado ayer ahora luego tarde noche mediodia dia dias semana semanas finde fin mes meses ano anos hora horas proxima proximas proximo proximos siguiente siguientes viene vienen este esta estos estas ese esa ultimo ultima final finales principio principios mediados hasta desde entre antes despues primera primero segunda medio todo toda primavera verano otono invierno trimestre pasa pasar ocurre hacer hago hacemos haces plan planes programa libre tiempo estres mucho muchos muchas lleno vacio tranquilo espera esperan espero olvidar perder perdido abierto abiertos recordar saber algo nada en al a la el los las un una unos con por y o entonces nosotros nos tu te puedes puedo debo deberia tengo tenemos tiene hay que dime lee dame ensena mira rapido urgente importante mas grande especial como cuando donde cuantos cuantas cuanto si no hola es son sera seran esta estan pagar toca queda quedan de del lo se mi me",
+    fr: "noel reveillon paques aujourd'hui aujourd hui demain apres-demain hier maintenant tard soir soiree midi nuit matin jour jours journee semaine semaines week-end week end weekend mois annee annees an ans heure heures prochain prochaine prochains prochaines suivant suivante ce cette ces dernier derniere fin debut milieu jusqu'a jusqu au aux depuis entre avant apres premier premiere deuxieme demi tout toute printemps ete automne hiver trimestre passe se passe-t-il passe-t passer arrive fais fait faire faisons plan plans programme libre temps stress beaucoup plein vide calme attend attends attendre oublier rate rater ouvert rappeler savoir quelque chose rien en a la le l les un une des avec pour par et ou alors nous on tu te toi peux puis dois devrais ai avons as il elle y dis lis donne montre regarde vite urgent urgente important plus grand special comment quand combien si non ne pas bonjour salut est sont sera seront payer reste restent du de d qu qu'est est-ce que quoi quel quelle quels ma mon mes moi me au",
+    it: "natale capodanno pasqua vigilia oggi domani dopodomani ieri adesso ora dopo sera stasera serata mezzogiorno notte mattina pomeriggio giorno giorni giornata settimana settimane weekend fine mese mesi anno anni ore prossima prossime prossimo prossimi seguente viene questa questo questi queste ultimo ultima inizio meta fino da tra fra prima primo secondo mezzo tutto tutta tutti primavera estate autunno inverno trimestre succede succedera faccio facciamo fai fare fatto piano piani programma programmi libero tempo stress molto molti pieno vuoto tranquillo aspetta aspettano dimenticare perso perdere aperto aperti ricordare sapere qualcosa niente nulla in a al alla il lo la i gli le un una con per e o allora noi ci tu ti puoi posso devo dovrei ho abbiamo hai ha c'e c e ce che dimmi leggi dammi mostra guarda veloce urgente importante piu grande speciale come quando dove quanti quante quanto se non ciao sono sara saranno pagare resta restano di del della dei nel nella sul mi me si aspettarmi",
+    nl: "kerst kerstmis oudjaar nieuwjaar pasen pinksteren vandaag morgen overmorgen gisteren nu straks later avond vanavond middag vanmiddag nacht ochtend vroeg dag dagen week weken weekend maand maanden jaar jaren uur volgende volgend komende komend aankomende deze dit die dat laatste eind einde begin midden tot vanaf sinds tussen voor na eerste tweede half hele lente zomer herfst winter kwartaal gebeurt gebeuren doe doen doet maken plan plannen programma vrij tijd stress druk veel vol leeg rustig verwacht verwachten vergeten gemist missen open onthouden weten iets niets alles aan in op de het een met en of dan dus we wij ons je jij kun kan moet moeten mag zal wil zou heb hebben hebt is zijn er vertel lees geef laat zien kijk snel dringend belangrijk groot bijzonder bijzonders speciaal hoe wanneer waar hoeveel als niet hallo hoi wordt worden betalen over rest allemaal te om bij van gaat ga los staat",
+    pl: "swieta swietach wigilia wigilie sylwestra wielkanoc dzis dzisiaj jutro pojutrze wczoraj teraz zaraz pozniej wieczor wieczorem poludnie popoludniu noc nocy rano dzien dni dnia tydzien tygodnie tygodniu tygodnia weekend weekendzie miesiac miesiace miesiacu miesiaca rok roku lata godzina godziny godzinie nastepny nastepna nastepnym nastepne nastepnego przyszly przyszlym przyszla nadchodzacy nadchodzacym najblizszy najblizsze najblizszym ten ta to tym tej te ostatni ostatnia koniec koncu poczatek poczatku polowa do od miedzy przed po pierwszy drugi pol caly wiosna wiosne lato latem jesien jesienia zima kwartal dzieje dziac zdarzy robie robic robimy zrobic plan plany planach planuje program wolne wolny wolna czas czasu stres duzo wiele pelny pusty spokojny czeka czekaja zapomniec przegapic otwarte pamietac wiedziec cos nic wszystko w we na z ze i lub a wiec my nas ty ci mozesz moge musze powinienem powinnam mam mamy masz ma jest sa bedzie beda czy powiedz przeczytaj daj pokaz zobacz szybko pilne wazne wazny wiekszego specjalnego jak kiedy gdzie ile jesli nie czesc zaplacic placic zostalo jeszcze co mnie mi sie o u za ze",
+    pt: "natal pascoa vespera hoje amanha depois ontem agora tarde noite meio-dia manha dia dias semana semanas fim fim-de-semana mes meses ano anos hora horas proxima proximas proximo proximos seguinte seguintes vem este esta estes estas esse essa ultimo ultima final inicio principio meados ate desde entre antes primeira primeiro segundo meio todo toda tudo primavera verao outono inverno trimestre acontece acontecer passa passar faco fazer fazemos fazes plano planos programa livre tempo stress muito muitos cheio vazio calmo espera esperam esquecer perder perdido perdi aberto abertos lembrar saber algo nada em no na nos nas a o os as um uma uns com por para e ou entao nos te podes posso devo deveria tenho temos tens tem ha que diz le da mostra olha rapido urgente importante mais grande especial como quando onde quantos quantas quanto se nao ola sao sera estao pagar falta faltam de do da dos das me mim ao",
+    tr: "yilbasi noel bayram bayramda bugun yarin obur dun simdi sonra gec aksam aksama gece ogle ogleden sabah gun gunu gunler gunde gunku gunluk hafta haftaya haftasi haftalar haftanin haftada haftasonu sonu sonunda ay ayda aya aylar ayin yil yilda yillar yila saat saatte gelecek onumuzdeki bu su o son basi basinda ortasi kadar beri arasinda once ilk ikinci yarim butun tum ilkbahar bahar yaz yazin sonbahar kis kisin oluyor olacak olur var yok yapacagim yapayim yapmam yapiyorum yapiyoruz yapacagiz yapmaliyim yapilacak plan planim planlar planlarim program programim bos zaman zamanim stres cok dolu sakin bekliyor beni bizi unutmam kacirdim acik hatirlamam bir sey seyler hicbir her icin ile ve veya ne neler neyim nedir biz bize sen sana misin musun miyim mi mu muyum gerekiyor lazim gerek soyle oku ver goster bak hizli acil onemli daha buyuk ozel nasil ne zaman nerede kac eger degil merhaba odemem odeme kaldi bana ben icinde de da"
+  };
+  var MINEG = {
+    de: /(^| )(mein\S*|unser\S*|(hab|habe|muss|darf|bin|werde) ich|(haben|mussen) wir|ich (hab|habe|muss))( |$)/, en: /(^| )(my|mine|our|(do|must|should|have|am) (i|we) (have|pay|renew|got|need|due)|i (have|must|need))( |$)/,
+    el: /(^| )(μου|μασ|εχω|εχουμε|πρεπει να)( |$)/, es: /(^| )(mis?|nuestr\S*|tengo|tenemos|debo)( |$)/, fr: /(^| )(mon|ma|mes|notre|nos|j'ai|j ai|ai-je|dois-je|je dois)( |$)/,
+    it: /(^| )(mi[oa]|miei|mie|nostr\S*|ho|devo|abbiamo|dobbiamo)( |$)/, nl: /(^| )(mijn|onze|ons|heb ik|moet ik|ik (heb|moet)|hebben we|moeten we)( |$)/, pl: /(^| )(moj\S*|moi\S*|nasz\S*|mam|mamy|musze|musimy)( |$)/,
+    pt: /(^| )(meus?|minhas?|noss\S*|tenho|temos|devo)( |$)/, tr: /(^| )(benim|bizim|\S+[iu]m|\S+m(iz|uz))( |$)/
+  };
+  var PAST = { de: /^was ist .*passiert$/, en: /^what happened/, el: /^τι (συνεβη|εγινε)/, es: /^que (paso|ha pasado)/, fr: /^(que s'est|qu'est-ce qui s'est)/, it: /^(che )?(cosa )?(e successo|e accaduto)/, nl: /^wat is er .*gebeurd/, pl: /^co sie (stalo|wydarzylo)/, pt: /^o que aconteceu/, tr: /^(bugun |dun )?ne oldu/ };
+  var planWords = {}, planTpl = {};
+  function alien(s) {
+    if (!askMode || typeof livoLeft !== "function" || !PLAN[LANG]) return false;
+    var q = s.replace(/[?¿!;,.:"„“«»]/g, " ").replace(/(\d{4}) (en|n|s)(?= |$)/, "$1").replace(/\s+/g, " ").trim(); // "Weihnacht|en" wurde schon zum Datum
+    if (PAST[LANG].test(q)) return true;
+    if (birthdayAsked(s) || (AGENDA[LANG] || AGENDA.en)[0].test(q) || OWNC.test(q) || MINEG[LANG].test(q)) return false;
+    var W = WHEN[LANG] || WHEN.en, L = (typeof LEX !== "undefined" && LEX[LANG]) || {};
+    if (!planWords[LANG]) {
+      var d = [];
+      [L.weekdays, L.months, L.numbers].forEach(function (o) { Object.keys(o || {}).forEach(function (w) { d.push(plain(w)); }); });
+      planWords[LANG] = PLAN[LANG] + " " + (LANG === "de" ? PLAN.de.replace(/ae/g, "a").replace(/oe/g, "o").replace(/ue/g, "u") : "") + " " + W.stop + " " + (TOPIC_STOP[LANG] || "") + " " + d.join(" ");
+    }
+    var rest = livoLeft(q, planWords[LANG]).filter(function (w) { return !/\d/.test(w) && w.length > 1; }), GEO = /^(stadt|stadte|stadten|hauptstadt|land|lander|welt|neue[rnms]?|gute[rnms]?|grosse[rnms]?|kleine[rnms]?|alte[rnms]?|new|old|good|big|small|nuev[oa]s?|nuov[oaie]|nouveaux?|nouvelles?|nieuwe?|now[yaei]|nowego|nov[oa]s?|yeni|νε[αοεσ]\S*|καινουργι\S*|kommt|kommen|come|comes)$/; // "Größte Stadt …?" meint nicht "Rechnung, Stadtwerke"
+    if (!rest.length) return false;
+    if (!planTpl[LANG]) planTpl[LANG] = " " + (typeof TEMPLATES !== "undefined" ? TEMPLATES : []).map(function (x) { return plain(typeof x.title === "string" ? x.title : ""); }).concat(Object.keys(TPL_TEXT[LANG] || {}).map(function (k) { var x = TPL_TEXT[LANG][k] || {}; return plain((x.title || "") + " " + (x.name0 || "")); })).join(" ") + " ";
+    var own = " " + sortedItems().map(function (it) { return itemSearchText(it) + " " + plain(localTitle(it) + " " + it.title); }).join(" ") + " ";
+    return !rest.some(function (w) { var k = w.length > 5 ? w.slice(0, -1) : w; return w.length > 2 && !GEO.test(w) && (own.indexOf(" " + k) >= 0 || planTpl[LANG].indexOf(" " + k) >= 0 || (w.length > 4 && own.indexOf(k) >= 0)); });
+  }
+  // "Dazu habe ich keine Frist gefunden" nur, wenn nach Eigenem gefragt war; sonst "Das weiß ich leider noch nicht."
+  function ehrlich(o, s) { return o.k !== "none" || MINEG[LANG].test(s) || birthdayAsked(s) || (AGENDA[LANG] || AGENDA.en)[0].test(s) ? o.t : (GENERAL[LANG] || GENERAL.en)[2]; }
+  function strange(text) { // Antwort auf eine fremde Frage: Wissen, "Meinst du …?" oder ehrlich "weiß ich nicht"
+    var r = wissenReply(text) || noted();
+    if (!r || window.livoNoted || window.livoGuess) kind = "help:miss";
+    return r || (GENERAL[LANG] || GENERAL.en)[2];
+  }
   function resolve(text, s, A, Q) {
     var X = lbl(), R = RANGE[LANG] || RANGE.en, t0 = today(), y0 = t0.getFullYear(), count = counts(Q, s), m;
     var W = WHEN[LANG] || WHEN.en;
@@ -1692,13 +1775,14 @@
     try { other = askMode && window.livoKatalog && !livoKatalog.personal(text) && !(LANG === "tr" && /m (var|yok)( |$)/.test(s)) && !SHOW.test(s) && typeof livoUnsure === "function" && whenFit(s) < 0.3 ? livoUnsure(text, s, W.stop + " " + (TOPIC_STOP[LANG] || "")) : null; } catch (e) { other = null; }
     if (everyday(s)) {
       try { other = typeof livoUnsure === "function" ? livoUnsure(text, s, W.stop + " " + (TOPIC_STOP[LANG] || "")) : null; } catch (e) { other = null; }
-      if (other) { var fact = wissenReply(text) || noted(); if (fact) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; return fact; } kind = "help:miss"; return other.t; }
+      if (other) { var fact = wissenReply(text) || noted(); if (fact) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; return fact; } kind = "help:miss"; return ehrlich(other, s); }
     }
     var near = other && !count && fits(s) ? whenAnswer(s) : null; // "Wann muss ich die Stromrechnung bezahlen?" -> "Rechnung, Stadtwerke"
     var core = bareWords(s); // nur ganze Fragen: "am 12. Januar", "die nächsten 14 Tage" meinen den Kalender
     if (other && (core < 4 || !(/[?¿]/.test(text) || (LANG === "el" && /;\s*$/.test(text)) || (typeof livoAsks === "function" && livoAsks(s))))) other = null;
     if (other && ((AGENDA[LANG] || AGENDA.en)[0].test(s) || ((other.n < 4 || core < 6) && (AGENDA[LANG] || AGENDA.en)[1].test(s)))) other = null;
-    if (other && !(near && near !== W.none) && (other.n > 1 || (count && other.k !== "none"))) { var said = wissenReply(text); if (said) return said; kind = "help:miss"; return noted() || other.t; }
+    if (other && !(near && near !== W.none) && (other.n > 1 || (count && other.k !== "none"))) { var said = wissenReply(text); if (said) return said; kind = "help:miss"; return noted() || ehrlich(other, s); }
+    if (alien(s)) return strange(text);
     // "Wann ist mein nächster Arzttermin?": mit Thema die nächste Frist dazu (nichts gefunden: das sagen, wenn mit "Wann"
     // gefragt), ohne Thema ("Was ist die nächste Frist?") die nächste überhaupt
     if (Q.next1.test(s) && !count) {
@@ -1765,7 +1849,9 @@
     if (wa && wa !== W.none && askMode && s.split(" ").length > 2 && (whenHits(s) || []).cover <= 1 && !fits(s)) wa = W.none; // "Wann lächelt ein Baby?" ist kein Handyvertrag
     if (wa && !(wa === W.none && exDate)) { // "Wann ist morgen was?" -> den Tag beantworten
       // "Wann wurde das Telefon erfunden?" ist keine eigene Frist: erst die Wissensdatenbank (wissen.js)
-      if (wa === W.none) { var known = wissenReply(text) || noted(); if (known) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; return known; } }
+      if (wa === W.none) { var known = wissenReply(text) || noted(); if (known) { if (window.livoNoted || window.livoGuess) kind = "help:miss"; return known; }
+        // "Wann kommt der neue Film ins Kino?" fragt nicht nach Eigenem
+        if (askMode && s.split(" ").length > 4 && MINEG[LANG] && !MINEG[LANG].test(s) && !OWNC.test(s) && !birthdayAsked(s)) { kind = "help:miss"; return (GENERAL[LANG] || GENERAL.en)[2]; } }
       return wa;
     }
     // ein Tag: heute, morgen, übermorgen, am Sonntag, am 17. Januar (wie die Spracheingabe Daten liest)

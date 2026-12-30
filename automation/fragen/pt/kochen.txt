@@ -1,5 +1,5 @@
 39 Quanto tempo coze um ovo?
-~ cozer ovos | ovo cozido | ovo mal cozido | minutos ovo cozido
+~ cozer ovos | ovo cozido | ovo mal cozido | minutos ovo cozido | como cozo um ovo | como se faz um ovo cozido
 = Mole uns 5 minutos, com a gema cremosa uns 7 e duro uns 10. Vale para ovos médios em água a ferver.
 > Cozer ovos | m1
 # Tipp
@@ -113,7 +113,7 @@
 # Tipp
 
 168 Quanto tempo duram os ovos crus?
-~ ovos frescos quantos dias | data dos ovos | ovos fora de prazo
+~ ovos frescos quantos dias | data dos ovos | ovos fora de prazo | quanto tempo duram os ovos
 = Uns 28 dias desde a postura, a data está na embalagem. Depois, só bem cozinhados.
 > Gastar os ovos | i14
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
@@ -143,7 +143,7 @@
 # Öko-Test | https://www.oekotest.de/essen-trinken/nudeln-richtig-lagern-so-vermeiden-sie-keime-und-klumpen_601686_1.html
 
 173 Quanto tempo dura o arroz cozido no frigorífico?
-~ arroz cozido de ontem | reaquecer arroz
+~ arroz cozido de ontem | reaquecer arroz | quanto tempo se conserva o arroz cozido
 = Só mais ou menos um dia. Arrefeça-o depressa depois de o cozer e aqueça-o outra vez bem antes de comer.
 > Gastar o arroz | i1
 # inFranken, nach Verbraucherzentrale | https://www.infranken.de/ratgeber/verbraucher/essensreste-sicher-aufwaermen-was-bei-pilzen-reis-und-pizza-gilt-art-6409239
@@ -179,7 +179,7 @@
 # Tipp
 
 339 Quanto tempo coze o arroz?
-~ cozer arroz | minutos para o arroz | arroz integral tempo
+~ cozer arroz | minutos para o arroz | arroz integral tempo | quanto tempo demora a cozer arroz | quanto demora o arroz a cozer
 = O branco uns 12 a 20 minutos, o integral uns 30 a 40. Depois deixe-o repousar um pouco fora do lume.
 > Comprar arroz | i7
 # Tipp
@@ -515,7 +515,7 @@
 # Tipp
 
 459 Como corto cebolas sem chorar?
-~ a cebola faz-me chorar | picar cebola
+~ a cebola faz-me chorar | picar cebola | porque é que choramos a cortar cebola
 = Use uma faca muito afiada e ponha a cebola antes um bocado no frigorífico. Deixe a raiz até ao fim e respire pela boca.
 > Afiar as facas | m2
 # Tipp
@@ -1043,7 +1043,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
 
 804 Quanto tempo dura o frango?
-~ quanto aguenta frango | quantos dias dura o frango no frigorífico | validade de frango | até quando posso comer frango | quanto tempo dura o peru
+~ quanto aguenta frango | quantos dias dura o frango no frigorífico | validade de frango | até quando posso comer frango | quanto tempo dura o peru | quanto tempo dura o frango cozido no frigorífico
 = Cru um ou dois dias no frigorífico, cozinhado dois ou três. A data-limite da embalagem manda sempre.
 > Gastar o frango | i1
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
@@ -1925,7 +1925,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fisch
 
 1026 Como sei se um ovo ainda está bom?
-~ ovo estragado | ovo boia na água | ovo podre
+~ ovo estragado | ovo boia na água | ovo podre | como sei se um ovo está fresco | como saber se o ovo é fresco
 = Ponha-o num copo de água. Se ficar em baixo, está fresco. Se boiar, é velho. Depois da data coma os ovos só bem cozidos, e se um cheirar a podre, deite-o fora.
 > Gastar os ovos | i5
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/eier
@@ -2699,7 +2699,7 @@
 # Tipp
 
 1793 O que se bebe com cada comida?
-~ vinho para peixe | vinho para carne | harmonização de vinhos
+~ vinho para peixe | vinho para carne | harmonização de vinhos | que vinho combina com queijo
 = Com peixe e aves vai bem vinho branco, com carne vermelha e queijo vinho tinto, com picante cerveja ou um branco adocicado. O branco bebe-se a uns 8 a 12 graus, o tinto a 16 a 18.
 > -
 # Tipp

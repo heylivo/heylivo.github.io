@@ -1,5 +1,5 @@
 39 Combien de temps cuire un œuf ?
-~ œuf à la coque | œuf dur | œuf mollet | cuisson des œufs | combien de temps cuit un œuf | combien de temps faut-il cuire un œuf
+~ œuf à la coque | œuf dur | œuf mollet | cuisson des œufs | combien de temps cuit un œuf | combien de temps faut-il cuire un œuf | comment faire cuire un œuf dur
 = À la coque environ 5 minutes, mollet environ 7 et dur environ 10. Cela vaut pour des œufs moyens dans l’eau bouillante.
 > Cuire des œufs | m1
 # Tipp
@@ -113,7 +113,7 @@
 # Tipp
 
 168 Combien de temps se gardent les œufs crus ?
-~ œufs périmés | date des œufs | durée de conservation des œufs
+~ œufs périmés | date des œufs | durée de conservation des œufs | combien de temps se conservent les œufs
 = Environ 28 jours après la ponte, la date est sur la boîte. Ensuite, mangez-les seulement bien cuits.
 > Finir les œufs | i14
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
@@ -143,7 +143,7 @@
 # Öko-Test | https://www.oekotest.de/essen-trinken/nudeln-richtig-lagern-so-vermeiden-sie-keime-und-klumpen_601686_1.html
 
 173 Combien de temps se garde le riz cuit au frigo ?
-~ riz cuit | reste de riz au frigo | riz d’hier
+~ riz cuit | reste de riz au frigo | riz d’hier | combien de temps se conserve le riz cuit | conserver du riz cuit
 = Seulement un jour environ. Refroidissez-le vite après la cuisson et réchauffez-le bien avant de le manger.
 > Finir le riz | i1
 # inFranken, nach Verbraucherzentrale | https://www.infranken.de/ratgeber/verbraucher/essensreste-sicher-aufwaermen-was-bei-pilzen-reis-und-pizza-gilt-art-6409239
@@ -515,7 +515,7 @@
 # Tipp
 
 459 Comment couper des oignons sans pleurer ?
-~ oignons qui font pleurer | couper un oignon | pleurer en cuisinant
+~ oignons qui font pleurer | couper un oignon | pleurer en cuisinant | pourquoi pleure-t-on en coupant des oignons
 = Prenez un couteau très aiguisé et mettez l’oignon un moment au frigo. Gardez la racine jusqu’à la fin et respirez par la bouche.
 > Aiguiser les couteaux | m2
 # Tipp
@@ -1043,7 +1043,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
 
 804 Combien de temps se garde la volaille ?
-~ combien de temps dure la volaille | combien de jours la volaille au frigo | volaille périmée | jusqu’à quand manger la volaille | combien de temps se garde le poulet
+~ combien de temps dure la volaille | combien de jours la volaille au frigo | volaille périmée | jusqu’à quand manger la volaille | combien de temps se garde le poulet | combien de temps se conserve le poulet cuit
 = Crue, un à deux jours au frigo ; cuite, deux à trois jours. La date limite sur l’emballage passe toujours avant.
 > Finir la volaille | i1
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
@@ -1925,7 +1925,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fisch
 
 1026 Comment savoir si un œuf est encore bon ?
-~ test de l’œuf dans l’eau | œuf pourri | œuf qui flotte
+~ test de l’œuf dans l’eau | œuf pourri | œuf qui flotte | comment savoir si un œuf est frais | l'œuf est-il frais
 = Mettez-le dans un verre d’eau. S’il reste au fond, il est frais. S’il flotte, il est vieux. Après la date, mangez-le seulement bien cuit, et jetez-le s’il sent mauvais.
 > Finir les œufs | i5
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/eier
@@ -2699,7 +2699,7 @@
 # Tipp
 
 1793 Que boire avec quel plat ?
-~ quel vin avec le poisson | vin avec la viande | accord mets et vin
+~ quel vin avec le poisson | vin avec la viande | accord mets et vin | quel vin avec le fromage
 = Poisson et volaille : vin blanc ; viande rouge et fromage : vin rouge ; plats épicés : bière ou blanc un peu doux. Le blanc se boit à environ 8 à 12 degrés, le rouge à 16 à 18.
 > -
 # Tipp

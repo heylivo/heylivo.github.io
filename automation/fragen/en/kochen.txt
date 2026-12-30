@@ -1,5 +1,5 @@
 39 How long do I boil an egg?
-~ boil an egg | soft boiled egg | hard boiled egg | how many minutes for an egg | boiled eggs time
+~ boil an egg | soft boiled egg | hard boiled egg | how many minutes for an egg | boiled eggs time | how do i boil an egg | how do you boil eggs
 = Soft about 5 minutes, medium about 7 and hard about 10. That's for medium eggs in boiling water.
 > Cook eggs | m1
 # Tipp
@@ -113,7 +113,7 @@
 # Tipp
 
 168 How long do raw eggs keep?
-~ how long are eggs good | eggs expired | eggs shelf life | can i eat eggs after the date | egg float test
+~ how long are eggs good | eggs expired | eggs shelf life | can i eat eggs after the date | egg float test | how long do eggs last | how long do eggs keep
 = About 28 days from laying, the date is on the box. After that eat them only well cooked through.
 > Use up the eggs | i14
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/eier-haltbarkeit-und-lagerung-58925
@@ -143,7 +143,7 @@
 # Öko-Test | https://www.oekotest.de/essen-trinken/nudeln-richtig-lagern-so-vermeiden-sie-keime-und-klumpen_601686_1.html
 
 173 How long does cooked rice keep in the fridge?
-~ cooked rice in the fridge | leftover rice | how long is cooked rice good | reheat rice
+~ cooked rice in the fridge | leftover rice | how long is cooked rice good | reheat rice | how long does cooked rice last
 = Only about one day. Cool it quickly after cooking and heat it well again before eating.
 > Use up the rice | i1
 # inFranken, nach Verbraucherzentrale | https://www.infranken.de/ratgeber/verbraucher/essensreste-sicher-aufwaermen-was-bei-pilzen-reis-und-pizza-gilt-art-6409239
@@ -515,7 +515,7 @@
 # Tipp
 
 459 How do I cut onions without crying?
-~ cut onions without crying | onions make me cry | chop an onion | tears when cutting onions
+~ cut onions without crying | onions make me cry | chop an onion | tears when cutting onions | why do onions make you cry
 = Use a very sharp knife and put the onion in the fridge briefly first. Leave the root on until the end and breathe through your mouth.
 > Sharpen the knives | m2
 # Tipp
@@ -1043,7 +1043,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
 
 804 How long does poultry keep?
-~ poultry shelf life | how long is poultry good | how long does poultry last | how long can i keep poultry | how long is poultry good for in the fridge | how long does raw chicken last | how long does chicken last | how long does cooked chicken last
+~ poultry shelf life | how long is poultry good | how long does poultry last | how long can i keep poultry | how long is poultry good for in the fridge | how long does raw chicken last | how long does chicken last | how long does cooked chicken last | cooked chicken in the fridge
 = Raw one to two days in the fridge, cooked two to three days. The use by date on the pack always comes first.
 > Use up the poultry | i1
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/g/gefluegel
@@ -1925,7 +1925,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fisch
 
 1026 How can I tell if an egg is still good?
-~ egg test water | egg floats | is my egg still good | rotten egg | bad egg
+~ egg test water | egg floats | is my egg still good | rotten egg | bad egg | how do i know if an egg is fresh | is this egg fresh
 = Put it in a glass of water. If it stays at the bottom, it's fresh. If it floats, it's old. After the date eat eggs only fully cooked, and if one smells bad, throw it away.
 > Use up the eggs | i5
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/eier
@@ -2699,7 +2699,7 @@
 # Tipp
 
 1793 Which wine goes with which food?
-~ wine pairing | wine with fish | wine with steak | red or white wine | what temperature for red wine
+~ wine pairing | wine with fish | wine with steak | red or white wine | what temperature for red wine | which wine goes with cheese | what wine goes with cheese
 = White wine goes with fish and poultry, red with dark meat and cheese, beer or a sweetish white with spicy food. Drink white at about 8 to 12 °C (46 to 54 °F), red at 16 to 18 (61 to 64 °F).
 > -
 # Tipp

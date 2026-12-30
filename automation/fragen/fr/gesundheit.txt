@@ -137,7 +137,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
 
 708 Que faire contre la toux ?
-~ toux | je tousse | toux sèche | mon enfant tousse la nuit
+~ toux | je tousse | toux sèche | mon enfant tousse la nuit | qu'est-ce qui est bon contre la toux
 = Elle passe en général seule en quelques semaines. Un peu de miel le soir peut aider les enfants de plus d’un an, jamais les bébés. Si elle dure plus de huit semaines ou si vous respirez mal, allez chez le médecin.
 > Surveiller la toux | i21
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
@@ -191,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Que faire pour m’endormir plus vite ?
-~ je n’arrive pas à dormir | insomnie | je dors mal | Je n'arrive pas à dormir la nuit | comment m'endormir plus facilement | comment s'endormir plus vite
+~ je n’arrive pas à dormir | insomnie | je dors mal | Je n'arrive pas à dormir la nuit | comment m'endormir plus facilement | comment s'endormir plus vite | comment mieux dormir | comment dormir mieux
 = Couchez-vous toujours à la même heure, mangez léger le soir et évitez café, alcool et écrans tard. Si cela dure des semaines, parlez-en à votre médecin.
 > Heure du coucher | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -269,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Que faire pour une piqûre de guêpe ?
-~ piqûre de guêpe | piqué par une abeille | piqûre de frelon | que faire contre les piqûres de moustique | piqûre de moustique
+~ piqûre de guêpe | piqué par une abeille | piqûre de frelon | que faire contre les piqûres de moustique | piqûre de moustique | que faire en cas de piqûre de guêpe | que faire si une abeille me pique | que faire en cas de piqûre d'abeille
 = En général, refroidir suffit et le gonflement diminue. En cas de mal à respirer, vertiges, visage gonflé ou piqûre dans la bouche, appelez tout de suite le 112.
 > Contrôler la piqûre | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -737,7 +737,7 @@
 # gesund.bund.de | https://gesund.bund.de/scheidenpilz
 
 1669 Que faire contre le stress ?
-~ stress | je suis stressé | me détendre | me calmer
+~ stress | je suis stressé | me détendre | me calmer | donne-moi un conseil contre le stress
 = Bougez, respirez quelques minutes lentement et profondément et faites de vraies pauses sans portable. Notez ce qui vous stresse et supprimez ou reportez-en une partie. Yoga ou méditation aident aussi.
 > Faire une courte pause | d1
 # gesund.bund.de | https://gesund.bund.de/stress

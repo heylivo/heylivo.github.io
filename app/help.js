@@ -277,6 +277,7 @@
   };
   // Nur allgemeine Wörter ("Meine Termine", "Was steht an")? Dann ist die Liste gemeint, kein Stichwort
   window.livoGeneral = function (s, stops) { return !!use() && !left(norm(s), H[LANG], stops).length; };
+  window.livoLeft = function (s, stops) { return use() ? left(norm(s), H[LANG], stops) : []; }; // für greeting.js (fremde Fragen)
   // Beginnt der Satz wie eine Frage? Gesprochen fehlt das Fragezeichen ("wie geht es dir")
   window.livoAsks = function (s) { var m = use(), q = norm(s); return !!m && (m.know.test(q) || m.how.test(q) || m.why.test(q)); };
   window.livoHelpTexts = function () { return H; }; // für Tests

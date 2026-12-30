@@ -503,7 +503,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Freiheitsstatue
 
 1387 Dlaczego wieża w Pizie jest krzywa?
-~ krzywa wieża w Pizie | wysokość wieży w Pizie | wieża w Pizie
+~ krzywa wieża w Pizie | wysokość wieży w Pizie | wieża w Pizie | gdzie jest krzywa wieża w pizie
 = Grunt pod nią jest zbyt miękki i ustąpił już podczas budowy. Ma około 55 metrów i jest pochylona o jakieś cztery stopnie.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa
@@ -725,7 +725,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
 
 1424 Ile lat żyją żółwie?
-~ żółw ile żyje | najstarszy żółw | żółw Jonathan
+~ żółw ile żyje | najstarszy żółw | żółw Jonathan | ile lat żyje żółw
 = Wiele dożywa 50 lat i więcej, żółwie olbrzymie nawet dużo ponad 100. Żółw Jonathan na Wyspie Świętej Heleny wykluł się około 1832 roku.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Jonathan_(Schildkr%C3%B6te)
@@ -10374,3 +10374,177 @@
 = Stałe wiatry w tropikach, które cały rok wieją ku równikowi: na półkuli północnej z północnego wschodu, na południowej z południowego wschodu. Żaglowce płynęły z nimi do Ameryki.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Passat_(Windsystem)
+
+5074 Co to jest VAT?
+~ co oznacza vat
+= Podatek od towarów i usług. Płacisz go przy prawie każdym zakupie, a w sklepie jest już wliczony w cenę. Sprzedawca odprowadza go do państwa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umsatzsteuer
+
+5075 Co znaczy altruizm?
+~ co to jest altruizm | kto to jest altruista
+= Bezinteresowne działanie: ktoś pomaga innym i nie oczekuje niczego w zamian. Przeciwieństwem jest egoizm.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altruismus
+
+5076 Co znaczy karma?
+~ co to jest karma w buddyzmie
+= Pojęcie z hinduizmu i buddyzmu: każdy czyn ma skutki, w tym lub późniejszym życiu. Na co dzień często znaczy: to, co robisz, do ciebie wraca.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karma
+
+5077 Co znaczy prokrastynacja?
+~ co to jest prokrastynacja
+= Ciągłe odkładanie ważnych spraw i zajmowanie się czymś innym. Często pomaga zacząć od bardzo małego kroku, który zajmie kilka minut.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prokrastination
+
+5078 Jaka jest różnica między masłem a margaryną?
+~ masło czy margaryna | czym różni się masło od margaryny
+= Masło powstaje z mleka, a dokładniej ze śmietany. Margaryna to głównie oleje roślinne i woda. Tłuszczu mają podobnie dużo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Margarine
+
+5079 Co to jest rok przestępny?
+~ co znaczy rok przestępny | dlaczego są lata przestępne
+= Rok, który ma 366 dni: luty liczy wtedy 29 dni. Zwykle wypada co cztery lata, bo Ziemia okrąża Słońce w około 365 dni i 6 godzin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schaltjahr
+
+5080 Co to jest sekunda przestępna?
+~ dlaczego dodaje się sekundę przestępną
+= Dodatkowa sekunda, którą dodaje się co jakiś czas, bo Ziemia nie obraca się całkiem równomiernie. Ostatnia była pod koniec 2016 roku.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schaltsekunde
+
+5081 Która planeta jest najbliżej Słońca?
+~ jaka planeta leży najbliżej słońca
+= Merkury. To także najmniejsza planeta, a Słońce okrąża w zaledwie 88 dni. Mimo to gorętsza jest Wenus, przez swoją gęstą atmosferę.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Merkur_(Planet)
+
+5082 Jak duży jest tygrys?
+~ ile waży tygrys | jak duży rośnie tygrys
+= Samiec ma z ogonem do około 3 metrów długości i waży zwykle od 100 do 260 kilogramów. Samice są wyraźnie mniejsze. To największy kot na świecie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tiger
+
+5083 Jaki to rozmiar buta 42 w UK i USA?
+~ rozmiar buta 42 w uk | rozmiar buta 42 w usa
+= Mniej więcej UK 8, a w USA 8,5 do 9 męski i 10 do 10,5 damski. To zależy od marki, sprawdź jej tabelę rozmiarów.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schuhgröße
+
+5084 Jak poznać dojrzałe awokado?
+~ czy awokado jest dojrzałe | skąd wiedzieć czy awokado jest dojrzałe
+= Lekko ugina się pod delikatnym naciskiem. Jeśli ogonek łatwo odchodzi i pod nim jest zielono, jest dojrzałe. Jeśli brązowo, często jest już przejrzałe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Avocado
+
+5085 Jaka jest różnica między małpą a gorylem?
+~ czy goryl to małpa
+= Goryl to małpa, a dokładniej małpa człekokształtna. Takie małpy nie mają ogona i są większe. Większość innych małp ma ogon.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gorilla
+
+5086 Jaki zasięg ma samochód elektryczny?
+~ ile kilometrów przejedzie samochód elektryczny
+= Zależnie od modelu zwykle około 250 do 500 kilometrów na jednym ładowaniu. Na mrozie i autostradzie wyraźnie mniej.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reichweite_(Transportmittel)
+
+5087 Czy mogę lecieć z nieważnym dowodem?
+~ podróż z nieważnym paszportem
+= Nie licz na to. Linie lotnicze zwykle wymagają ważnego dokumentu, nawet jeśli niektóre kraje uznają te niedawno przeterminowane. Najpierw zapytaj linię.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Personalausweis
+
+5088 Co ile robi się badanie techniczne samochodu?
+~ co ile przegląd techniczny | kiedy pierwszy przegląd techniczny
+= W Polsce nowe auto osobowe pierwszy raz przed upływem trzech lat, potem po kolejnych dwóch, a później co roku. Data jest w dowodzie rejestracyjnym.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauptuntersuchung
+
+5089 Jak wypowiedzieć umowę na siłownię?
+~ jak zrezygnować z siłowni | wypowiedzenie siłowni
+= Na piśmie, mailem albo na koncie klubowym. Najpierw sprawdź w umowie okres wypowiedzenia i minimalny czas trwania i poproś o potwierdzenie. Jeśli zapiszesz tu datę, przypomnę ci na czas.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fitnessstudio
+
+5103 Kto napisał Pana Tadeusza?
+~ autor pana tadeusza
+= Adam Mickiewicz. Poemat ukazał się w 1834 roku w Paryżu.
+> -
+# Wikipedia | https://pl.wikipedia.org/wiki/Pan_Tadeusz
+
+5104 Ile gramów ma dekagram?
+~ ile to jest deko | ile gramów ma deko
+= 10 gramów. 10 deko to 100 gramów, a 100 deko to kilogram.
+> -
+# Tipp
+
+5111 Jak minął ci weekend?
+~ jak minął ci dzień | miałeś udany weekend | co robiłeś w weekend
+= Spokojnie: byłem tu cały czas i czekałem na pytania. Mam nadzieję, że twój był udany!
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wochenende
+
+5112 Masz jutro czas?
+~ masz dzisiaj czas | masz chwilę | masz dla mnie czas | spotkamy się jutro
+= Na twoje pytania zawsze. Spotkać się nie mogę, ale chętnie zapamiętam twój termin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Verabredung
+
+5113 Co piszą w gazecie?
+~ co dziś piszą w gazetach | co się dziś wydarzyło na świecie | co mówią wiadomości
+= Najnowszych wiadomości nie znam. Najlepiej zajrzyj do gazety albo do aplikacji z wiadomościami.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeitung
+
+5114 O której otwiera się fryzjer?
+~ o której otwierają supermarket | kiedy otwierają aptekę | do której otwarty jest sklep | czy piekarnia jest dziś otwarta
+= Godzin otwarcia poszczególnych sklepów nie znam. Sprawdź na ich stronie albo w aplikacji z mapami, albo zadzwoń.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öffnungszeit
+
+5115 Jak przedłużyć paszport?
+~ wymiana paszportu | jak wymienić paszport | gdzie wyrobić nowy paszport
+= Składasz wniosek o nowy: w punkcie paszportowym albo konsulacie, ze zdjęciem i starym paszportem. Zacznij kilka tygodni wcześniej.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisepass
+
+5116 Do którego kosza wrzucić plastik?
+~ gdzie wyrzucić plastik | do jakiego pojemnika plastik | gdzie wyrzucić plastikowe butelki
+= Opakowania z plastiku trafiają do żółtego pojemnika na metale i tworzywa sztuczne. Opróżnij je i zgnieć, myć nie trzeba.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mülltrennung
+
+5117 Do którego kosza wrzucić papier?
+~ gdzie wyrzucić papier | do jakiego pojemnika karton
+= Do niebieskiego pojemnika. Kartony złóż. Tłusty lub mocno brudny papier idzie do odpadów zmieszanych.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altpapier
+
+5118 Do którego kosza wrzucić szkło?
+~ gdzie wyrzucić szkło | gdzie wyrzucić słoiki
+= Butelki i słoiki trafiają do zielonego pojemnika, a białe szkło do białego, jeśli jest. Szklanki i szyby tam nie pasują.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altglas
+
+5119 Do którego kosza wrzucić resztki jedzenia?
+~ gdzie wyrzucić resztki jedzenia | co wrzucać do bio
+= Obierki, fusy i resztki roślinne do brązowego pojemnika bio. Mięso i kości idą zwykle do odpadów zmieszanych.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Biotonne
+
+5120 Do którego kosza wrzucić puszki?
+~ gdzie wyrzucić puszki | do jakiego pojemnika metal
+= Puste puszki trafiają do żółtego pojemnika na metale i tworzywa sztuczne. Duże metalowe rzeczy zawieź do PSZOK-u.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Getränkedose
+
+5121 Jakie kategorie ma heylivo?
+~ jakie są kategorie | jakie są kategorie terminów
+= Dokumenty, samochód, umowy i ubezpieczenia, zdrowie, rodzina i dzieci, podróże i urlop, płatności, wizyty i spotkania oraz sprawy na co dzień. Możesz też dodać własną kategorię.
+> -
+# heylivo | https://heylivo.com/

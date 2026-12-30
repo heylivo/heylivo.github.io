@@ -23,7 +23,7 @@
 = Pode experimentar o heylivo 30 dias grátis. Depois, o Livo Plus custa 11,99 € por um ano inteiro. Não é uma assinatura.
 
 8 Quanto custa o Livo Plus?
-~ preço do livo plus | quanto vale o plus | custo do heylivo por ano | tarifa do livo plus | quanto custa o heylivo | quanto custa o hey livo | qual é o preço do heylivo
+~ preço do livo plus | quanto vale o plus | custo do heylivo por ano | tarifa do livo plus | quanto custa o heylivo | quanto custa o hey livo | qual é o preço do heylivo | quanto custa a assinatura anual | quanto custa a assinatura | quanto custa por ano | quanto custa a subscrição
 = 11,99 € por um ano, IVA incluído. É menos de 1 € por mês. Paga uma vez e não se renova sozinho.
 
 9 Quando começa o período experimental?
@@ -39,7 +39,7 @@
 = Prazos sem limite, avisos no telemóvel, registo por voz, o ano num relance e os seus prazos no seu próprio calendário.
 
 12 O Livo Plus renova-se automaticamente?
-~ renovação automática plus | o livo plus é uma assinatura | vão cobrar-me outra vez o livo plus
+~ renovação automática plus | o livo plus é uma assinatura | vão cobrar-me outra vez o livo plus | é uma assinatura anual | é uma assinatura | há assinatura anual | é uma subscrição
 = Não. Paga uma vez por um ano e depois decide se quer continuar.
 
 13 Como cancelo o Livo Plus?
@@ -345,3 +345,35 @@
 4231 Pode dar-me uma sugestão?
 ~ o que sugeres | o que sugere | tem alguma ideia
 = Com gosto. Diga-me para quê. Por exemplo: «O que cozinho hoje?» ou «O que ofereço num aniversário?»
+
+5122 Posso experimentar o heylivo grátis?
+~ há um período de teste grátis | posso testar a aplicação primeiro | posso testar o heylivo gratuitamente
+= Sim, durante 30 dias, sem registo e sem cartão de crédito. O tempo começa com o seu primeiro prazo guardado. Depois o teste termina sozinho e nada é cobrado.
+
+5123 Tenho uma assinatura ativa?
+~ tenho uma assinatura no heylivo | tenho alguma assinatura que se renova sozinha
+= No heylivo não: o Livo Plus paga-se uma vez por um ano e não se renova sozinho. Pode guardar outras assinaturas, como telemóvel ou streaming, como prazo e eu lembro-o de as cancelar.
+
+5124 Recebo uma confirmação da compra do Livo Plus?
+~ recibo do livo plus | fatura do livo plus | confirmação de pagamento livo plus
+= Sim, depois da compra recebe uma confirmação de pagamento por email. Se faltar, veja na pasta de spam ou escreva para hallo@heylivo.com.
+
+5125 O que acontece se o heylivo acabar?
+~ o que acontece se o heylivo fechar | e se o heylivo deixar de existir
+= Anunciaríamos isso com pelo menos 30 dias de antecedência. Por um Livo Plus em curso, devolvíamos-lhe o preço do tempo restante.
+
+5126 Quem é responsável se um lembrete não chegar?
+~ posso confiar nos lembretes | os lembretes são fiáveis
+= O responsável pelos seus prazos continua a ser você. Eu sou uma ajuda: a chegada da mensagem depende também do telemóvel, das definições e da internet. No que é importante, confirme também.
+
+5127 Como deixo de receber emails do heylivo?
+~ não quero mais emails do heylivo | cancelar os emails do heylivo
+= Responda brevemente a um dos nossos emails e deixa de receber avisos por email. Os seus prazos e as mensagens no telemóvel mantêm-se.
+
+5128 Avisa-me antes de o teste acabar?
+~ recebo um aviso antes do fim do teste | como sei que o período de teste está a acabar
+= Sim, três vezes: 7 dias antes, no último dia e no dia seguinte. Chega ao telemóvel se os lembretes estiverem ligados, e por email se a sua conta estiver protegida.
+
+5129 Quanto tempo dura o Livo Plus?
+~ por quanto tempo é válido o livo plus | a partir de quando vale o livo plus
+= Um ano a partir da compra, e fica logo ativo. Se comprar outra vez enquanto está ativo, o novo ano soma-se no fim.

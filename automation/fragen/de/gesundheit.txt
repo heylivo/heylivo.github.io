@@ -167,7 +167,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
 
 708 Was hilft gegen Husten?
-~ husten | ich habe husten | reizhusten | husten geht nicht weg | hausmittel gegen husten | wie lange dauert husten | husten seit wochen | kind hustet
+~ husten | ich habe husten | reizhusten | husten geht nicht weg | hausmittel gegen husten | wie lange dauert husten | husten seit wochen | kind hustet | was ist gut gegen husten
 = Husten klingt meist in einigen Wochen von selbst ab. Etwas Honig am Abend kann Kindern über einem Jahr helfen, Babys dürfen keinen bekommen. Dauert er länger als acht Wochen oder bekommst du schlecht Luft, geh zum Arzt.
 > Husten prüfen | i21
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
@@ -221,7 +221,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Was hilft beim Einschlafen?
-~ ich kann nicht schlafen | einschlafen | schlecht schlafen | ich schlafe schlecht | schlafprobleme | besser schlafen | schneller einschlafen | schlafstörungen | nachts wach liegen | ich liege nachts wach | wie kann ich besser einschlafen | wie schlafe ich schneller ein | wie schlafe ich besser ein | wie werde ich müde | was macht müde | ich will müde werden
+~ ich kann nicht schlafen | einschlafen | schlecht schlafen | ich schlafe schlecht | schlafprobleme | besser schlafen | schneller einschlafen | schlafstörungen | nachts wach liegen | ich liege nachts wach | wie kann ich besser einschlafen | wie schlafe ich schneller ein | wie schlafe ich besser ein | wie werde ich müde | was macht müde | ich will müde werden | wie schlafe ich besser | wie kann ich besser schlafen | was hilft für besseren schlaf
 = Geh immer zur gleichen Zeit ins Bett, nimm abends nur eine leichte Mahlzeit und meide Kaffee, Alkohol und spätes Bildschirmlicht. Hält es wochenlang an, sprich mit deiner Ärztin oder deinem Arzt.
 > Schlafenszeit | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -311,7 +311,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 Was tun bei einem Wespenstich?
-~ wespenstich | bienenstich insekt | von einer wespe gestochen | wespe hat mich gestochen | biene hat gestochen | insektenstich | mückenstich juckt | insektenstich geschwollen | was hilft bei einem wespenstich | wespenstich was tun | was hilft gegen wespenstich | bienenstich haut | biene hat mich gestochen | stich ist geschwollen | insektenstich kühlen | was hilft gegen mückenstiche | mückenstiche
+~ wespenstich | bienenstich insekt | von einer wespe gestochen | wespe hat mich gestochen | biene hat gestochen | insektenstich | mückenstich juckt | insektenstich geschwollen | was hilft bei einem wespenstich | wespenstich was tun | was hilft gegen wespenstich | bienenstich haut | biene hat mich gestochen | stich ist geschwollen | insektenstich kühlen | was hilft gegen mückenstiche | mückenstiche | was tun bei einem bienenstich | was mache ich bei einem wespenstich
 = Meist reicht Kühlen, und die Schwellung geht zurück. Bei Atemnot, Schwindel, Schwellung im Gesicht oder einem Stich im Mund ruf sofort 112.
 > Stich kontrollieren | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -821,7 +821,7 @@
 # gesund.bund.de | https://gesund.bund.de/scheidenpilz
 
 1669 Was hilft gegen Stress?
-~ stress | stress abbauen | ich bin gestresst | wie werde ich ruhiger | wie entspanne ich mich | schnell runterkommen | entspannungsübung
+~ stress | stress abbauen | ich bin gestresst | wie werde ich ruhiger | wie entspanne ich mich | schnell runterkommen | entspannungsübung | kannst du mir einen tipp gegen stress geben | tipps gegen stress
 = Beweg dich, atme ein paar Minuten langsam und tief und mach echte Pausen ohne Handy. Schreib auf, was dich stresst, und streich oder verschieb davon etwas. Auch Yoga oder Meditation helfen.
 > Kurze Pause machen | d1
 # gesund.bund.de | https://gesund.bund.de/stress

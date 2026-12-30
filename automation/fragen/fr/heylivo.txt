@@ -23,7 +23,7 @@
 = Vous pouvez essayer heylivo 30 jours gratuitement. Ensuite, Livo Plus coûte 11,99 € pour une année entière. Ce n’est pas un abonnement.
 
 8 Combien coûte Livo Plus ?
-~ prix de livo plus | tarif de livo plus | heylivo par an combien | livo plus c’est cher | combien coûte heylivo | combien coûte hey livo | quel est le prix de heylivo
+~ prix de livo plus | tarif de livo plus | heylivo par an combien | livo plus c’est cher | combien coûte heylivo | combien coûte hey livo | quel est le prix de heylivo | combien coûte l'abonnement annuel | combien coûte l'abonnement | combien ça coûte par an
 = 11,99 € pour un an, TVA comprise. C’est moins de 1 € par mois. Vous payez une fois, rien ne se renouvelle.
 
 9 Quand commence la période d’essai ?
@@ -39,7 +39,7 @@
 = Des échéances sans limite, des rappels sur le portable, la saisie à la voix, l’année en un coup d’œil et vos échéances dans votre propre calendrier.
 
 12 Livo Plus se renouvelle-t-il tout seul ?
-~ renouvellement automatique plus | livo plus est-il un abonnement | serai-je débité une deuxième fois
+~ renouvellement automatique plus | livo plus est-il un abonnement | serai-je débité une deuxième fois | c'est un abonnement annuel | est-ce un abonnement | y a-t-il un abonnement annuel
 = Non. Vous payez une fois pour un an et vous décidez ensuite si vous continuez.
 
 13 Comment résilier Livo Plus ?
@@ -345,3 +345,35 @@
 4231 Pouvez-vous me faire une suggestion ?
 ~ que proposes tu | que proposez vous | as tu une idée
 = Volontiers. Dites-moi pour quoi. Par exemple : « Que cuisiner aujourd'hui ? » ou « Qu’offrir pour un anniversaire ? »
+
+5122 Puis-je essayer heylivo gratuitement ?
+~ y a-t-il un essai gratuit | puis-je d'abord tester l'application | je peux tester heylivo gratuitement
+= Oui, pendant 30 jours, sans inscription ni carte bancaire. Le délai commence avec votre première échéance enregistrée. L'essai se termine ensuite tout seul, rien n'est débité.
+
+5123 Ai-je un abonnement en cours ?
+~ ai-je un abonnement chez heylivo | j'ai un abonnement qui se renouvelle
+= Pas chez heylivo : vous payez Livo Plus une fois pour un an, il ne se renouvelle pas tout seul. Vous pouvez noter vos autres abonnements, mobile ou streaming, comme échéance et je vous rappelle de les résilier.
+
+5124 Est-ce que je reçois une confirmation pour l'achat de Livo Plus ?
+~ reçu pour livo plus | facture livo plus | confirmation de paiement livo plus
+= Oui, après l'achat vous recevez une confirmation de paiement par e-mail. Si elle manque, regardez dans les spams ou écrivez à hallo@heylivo.com.
+
+5125 Que se passe-t-il si heylivo s'arrête ?
+~ que se passe-t-il si heylivo ferme | et si heylivo n'existe plus
+= Nous l'annoncerions au moins 30 jours à l'avance. Pour un Livo Plus en cours, vous seriez remboursé du temps restant.
+
+5126 Qui est responsable si un rappel n'arrive pas ?
+~ puis-je compter sur les rappels | les rappels sont-ils fiables
+= Vous restez responsable de vos échéances. Je suis une aide : l'arrivée du message dépend aussi du téléphone, des réglages et d'internet. Pour l'important, vérifiez aussi vous-même.
+
+5127 Comment ne plus recevoir les e-mails de heylivo ?
+~ je ne veux plus d'e-mails de heylivo | se désinscrire des e-mails heylivo
+= Répondez brièvement à l'un de nos e-mails et vous n'en recevrez plus. Vos échéances et les messages sur le téléphone restent.
+
+5128 Me prévenez-vous avant la fin de l'essai ?
+~ serai-je prévenu avant la fin de l'essai | un message avant la fin de l'essai
+= Oui, trois fois : 7 jours avant, le dernier jour et le lendemain. Sur le téléphone si les rappels sont activés, et par e-mail si votre compte est sécurisé.
+
+5129 Combien de temps dure Livo Plus ?
+~ livo plus est valable combien de temps | à partir de quand livo plus est actif
+= Un an à partir de l'achat, et c'est actif tout de suite. Si vous rachetez pendant cette période, la nouvelle année s'ajoute à la fin.

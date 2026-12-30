@@ -119,7 +119,7 @@
 # Tipp
 
 157 Como tiro nódoas de café?
-~ entornei o café | café na camisa
+~ entornei o café | café na camisa | como tiro manchas de café | tirar manchas de café
 = Passe logo por água fria e seque com toques. Depois ponha um pouco de sabão de fel, espere um momento e lave.
 > Rever a nódoa | i1
 # Tipp
@@ -149,7 +149,7 @@
 # Tipp
 
 162 Como desentupo um cano?
-~ lava-loiça entupido | a água não desce | duche entupido | cano entupido | o duche não escoa | o ralo do duche está entupido | a água do lavatório não desce | o cano está entupido | O ralo da cozinha está entupido
+~ lava-loiça entupido | a água não desce | duche entupido | cano entupido | o duche não escoa | o ralo do duche está entupido | a água do lavatório não desce | o cano está entupido | O ralo da cozinha está entupido | como desentupo o lava-loiça
 = Experimente primeiro com um desentupidor e limpe o sifão. Se não ajudar, chame um canalizador.
 > Limpar o ralo | m3
 # Tipp

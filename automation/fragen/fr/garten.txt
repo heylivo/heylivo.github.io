@@ -11,13 +11,13 @@
 # Leinetal24 | https://www.leinetal24.de/leben/wohnen/gehoelze-rueckschnitt-fruehjahr-rosen-lavendel-kraeuter-straeucher-sommerflieder-april-fuenf-zr-92183832.html
 
 125 Quand planter les tomates dehors ?
-~ planter des tomates | repiquer les tomates | tomates au jardin quand
+~ planter des tomates | repiquer les tomates | tomates au jardin quand | quand planter les tomates
 = En Allemagne, seulement après les Saints de Glace, donc à partir de mi-mai. Les tomates ne supportent pas le gel.
 > Planter les tomates | y05-16
 # Heidelberg24 | https://www.heidelberg24.de/ratgeber/die-eisheiligen-2026-abhaerten-tomaten-pflanzen-wann-koennen-sie-ins-freie-zr-94274885.html
 
 126 Quand planter les bulbes de tulipes ?
-~ planter des tulipes | bulbes d’automne | profondeur des bulbes de tulipes
+~ planter des tulipes | bulbes d’automne | profondeur des bulbes de tulipes | quand planter les tulipes
 = De septembre à novembre, à une profondeur d’environ deux fois la hauteur du bulbe.
 > Planter les tulipes | y10-01
 # Gartenjournal | https://www.gartenjournal.net/tulpen-pflanzen
@@ -617,7 +617,7 @@
 # Tipp
 
 2415 Que faire au jardin en septembre et octobre ?
-~ jardin en automne | jardin en octobre | quand planter les tulipes
+~ jardin en automne | jardin en octobre
 = Plantez bulbes et arbustes, ratissez les feuilles de la pelouse et rentrez les pots fragiles. Laissez un tas de feuilles pour les hérissons.
 > Planter les bulbes | y10-01
 # Tipp

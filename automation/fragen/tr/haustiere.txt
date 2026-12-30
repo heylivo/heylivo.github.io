@@ -11,7 +11,7 @@
 # HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
 
 110 Köpeğim çikolata yiyebilir mi?
-~ köpek çikolata yerse | köpeklere çikolata zararlı mı
+~ köpek çikolata yerse | köpeklere çikolata zararlı mı | köpekler çikolata yer mi
 = Hayır, çikolata köpekler için zehirlidir. Yediyse hemen bir veteriner ara.
 > Veterinere sor | i0
 # Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf

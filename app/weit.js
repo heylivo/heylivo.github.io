@@ -87,7 +87,7 @@
       st: "demora tempo voo voos voar aviao duracao dura demora leva horas quantas quanto direto carro comboio trem autocarro onibus conduzir tem ha um uma aeroporto aeroportos proximo proprio perto onde se na no para preciso",
       fly: "Um voo direto entre {a} e {b} dura cerca de {t}. As companhias aéreas indicam se existe um neste momento.", car: "Entre {a} e {b} são cerca de {n} quilómetros em linha reta; a estrada é mais longa. Uma app de mapas mostra o tempo exato.",
       one: "Sim. O aeroporto {h} fica a cerca de {n} quilómetros ({a}).", more: "Sim, há vários aeroportos por perto ({a}): {h}.", far: "{a}: não conheço lá nenhum aeroporto. O mais próximo com voos regulares é {h}, a cerca de {n} quilómetros em linha reta." },
-    tr: { f: /(ucus suresi|(ucus|ucak\S*) .*(ne kadar|kac saat)|(ne kadar|kac saat) .*(ucus|ucak\S*)( |$))/, d: /((araba\S*|otobus\S*|tren\S*|arac\S*) .*(ne kadar|kac saat)|(ne kadar|kac saat) .*(araba\S*|otobus\S*|tren\S*))/, h: /(havaalani|havalimani) .*(var|hangi\S*|nerede|neresi)|en yakin (havaalani|havalimani)/,
+    tr: { f: /(ucus suresi|(ucus\S*|ucak\S*) .*(ne kadar|kac saat)|(ne kadar|kac saat) .*(ucus|ucak\S*)( |$))/, d: /((araba\S*|otobus\S*|tren\S*|arac\S*) .*(ne kadar|kac saat)|(ne kadar|kac saat) .*(araba\S*|otobus\S*|tren\S*))/, h: /(havaalani|havalimani) .*(var|hangi\S*|nerede|neresi)|en yakin (havaalani|havalimani)/,
       st: "ucus ucusu suresi ucak ucakla ucakta surer suruyor sure saat saatte arabayla araba otobusle otobus trenle tren gidilir direkt bir mi mu hangisi hangi neresi nerede en yakin havaalani havalimani havaalanina kendi yol yolculuk",
       fly: "{a} – {b}: direkt uçuş yaklaşık {t} sürer. Şu anda var mı, havayollarından öğrenebilirsin.", car: "{a} – {b}: kuş uçuşu yaklaşık {n} kilometre, yol daha uzundur. Kesin süreyi bir harita uygulaması gösterir.",
       one: "Evet. Havalimanı: {h}, yaklaşık {n} kilometre uzakta ({a}).", more: "Evet, yakında birden fazla havalimanı var ({a}): {h}.", far: "{a}: orada bir havalimanı bilmiyorum. Tarifeli uçuşu olan en yakın havalimanı: {h}, kuş uçuşu yaklaşık {n} kilometre." }
@@ -105,6 +105,7 @@
     if (!ports) ports = fetch("flughafen.json?v=1").then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { ports = null; throw 0; });
     return ports;
   }
+  var AB = { de: ["Berlin", 52.52, 13.4], en: ["London", 51.51, -0.13], el: ["Αθήνα", 37.98, 23.73], es: ["Madrid", 40.42, -3.7], fr: ["Paris", 48.86, 2.35], it: ["Roma", 41.9, 12.5], nl: ["Amsterdam", 52.37, 4.9], pl: ["Warszawa", 52.23, 21.01], pt: ["Lisboa", 38.72, -9.14], tr: ["İstanbul", 41.01, 28.98] };
   function flightTime(n) { // rund 830 km/h und eine halbe Stunde für Start und Landung, auf Viertelstunden
     var q = Math.max(3, Math.round((n / 830 + 0.5) * 4)), h = Math.floor(q / 4), m = q % 4 * 15, out = [];
     function u(x, unit) { return new Intl.NumberFormat(LOCALE || LANG, { style: "unit", unit: unit, unitDisplay: "long" }).format(x); }
@@ -205,11 +206,12 @@
       if (!z) tries.push([part(x.a, x.b), part(y.a, y.b)]);
       else tries.push([part(x.a, y.b), part(z.a, end.b)], [part(x.a, x.b), part(y.a, end.b)]); // "Rio de Janeiro"
     }
-    var home = W.home(), one = !fix && seg.length === 1 && (x.to || (LANG === "tr" && mode === "fly")) ? part(x.a, x.b) : "";
+    // Flugzeit ohne Startort und ohne gemerkten Ort: ab der Hauptstadt der Sprache, der Name steht in der Antwort
+    var home = W.home() || (mode === "fly" && AB[LANG] ? { n: AB[LANG][0], lat: AB[LANG][1], lon: AB[LANG][2] } : null), one = !fix && seg.length === 1 && (x.to || mode === "fly") ? part(x.a, x.b) : "";
     if (!tries.length && !one) return null;
     var later = both(tries).then(function (r) {
       if (r || !one) return r;
-      return find(one).then(function (p) { if (!p) return null; if (!home) { none = true; return null; } return [home, p]; });
+      return find(one).then(function (p) { if (!p) return null; if (!home) { none = true; return null; } if (mode === "fly" && AB[LANG] && Math.abs(home.lat - p.lat) + Math.abs(home.lon - p.lon) < .5) home = { n: AB[LANG][0], lat: AB[LANG][1], lon: AB[LANG][2] }; return [home, p]; });
     }).then(function (r) {
       if (!r) return none ? { text: L.two } : null;
       var a = r[0], b = fix ? { n: fix.n, lat: fix.lat, lon: a.lon } : r[1], n = km(a, b);

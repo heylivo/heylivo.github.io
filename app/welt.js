@@ -3,14 +3,14 @@
 // Daten: app/welt/<sprache>.json aus Wikidata (CC0), gebaut mit automation/welt/. Geladen wird erst, wenn "Frag Livo" offen ist.
 // Es muss der ganze Satz passen (Name + Frage + Füllwörter), sonst null. Braucht tabellen2.js (Hilfen). Test: automation/welt/welt.test.mjs
 (function (root) {
-  var VERSION = "2", DATA = {}, JOB = {}, L = "de", LOC = { en: "en-GB", pt: "pt-PT" };
+  var VERSION = "3", DATA = {}, JOB = {}, L = "de", LOC = { en: "en-GB", pt: "pt-PT" };
   // Art der Zeile: p Person (geboren, Ort, gestorben, Ort, Beschreibung) | f Fluss (km, Mündung, Länder) | b Berg (m, Länder) | s See, i Insel (km², Länder)
   //   u Buch (von, Jahr) | g Gemälde (von, Museum) | m Film (Regie, Jahr) | k Musik (von, Jahr) | h Bauwerk (m, Jahr, Ort) | c Firma (Jahr, Sitz, gegründet von)
   //   seit Runde 2: l lebende Person (wie p) | o Stadt (Land, Einwohner, Jahr, Gewässer) | w Sehenswürdigkeit (Ort, Eröffnung, Architekt) | t Tier (lateinisch, Rote Liste)
   //   v Spiel (Entwickler, Jahr) | y Serie (Jahr, Land) | x Band (Jahr, Herkunft) | q Verein (Jahr, Stadion, Stadt) | n Universität (Jahr, Ort) | a Flughafen (Ort, Kürzel)
   //   z Mond, Planet (Entdecker, Jahr) | e Stoff (Formel) | d Ereignis (Beginn, Ende, Ort) | j Lied, Album (von, Jahr)
   // Fragen: Auslöser -> Arten. Reihenfolge zählt
-  var ART = { a: "l", A: "p", B: "pl", D: "p", E: "o", F: "o", I: "t", U: "t", J: "v", O: "q", Q: "a", Z: "z", f: "e", s: "j", C: "w", L: "f", M: "f", H: "bh", G: "si", S: "u", P: "g", K: "k", R: "m", N: "c", Y: "umkhcwvyxqnzjd", W: "fbsgowxqnad", T: "pl" };
+  var ART = { a: "l", A: "p", B: "pl", D: "p", E: "o", F: "o", I: "t", U: "t", J: "v", O: "q", Q: "a", Z: "z", f: "e", s: "j", C: "w", L: "f", M: "f", H: "bh", G: "sio", S: "u", P: "g", K: "k", R: "m", N: "c", Y: "umkhcwvyxqnzjd", W: "fbsgowxqnad", T: "pl" };
   // Wörter zur Art, die in der Frage stehen dürfen
   var X = {
     de: { B: "geboren geburtsdatum geburtsjahr geburtsort", D: "gestorben starb stirbt todestag todesjahr tot", A: "alt lebte gelebt", L: "lang laenge lange", M: "mundet mundung fliesst", H: "hoch hohe hoehe", G: "gross grosse flache quadratkilometer", W: "wo land landern woher stadt", S: "schrieb geschrieben autor autorin verfasst schriftsteller verfasser", P: "malte gemalt maler gemalde", K: "komponierte komponiert komponist schrieb geschrieben", R: "regie regisseur regisseurin gedreht drehte", N: "grunder grundete gegrundet gegrundeten", Y: "wann jahr", T: "wer", E: "einwohner einwohnerzahl bewohner menschen", F: "fluss gewasser meer", C: "architekt architektin architekten entworfen entwarf gebaut erbaut baute", I: "latein lateinisch lateinische lateinischer wissenschaftlich wissenschaftliche wissenschaftlicher", U: "bedroht gefahrdet aussterben", J: "entwickelt entwickelte entwickler programmiert", O: "stadion arena heimstadion", Q: "kurzel code iata abkurzung", Z: "entdeckt entdeckte entdecker", f: "formel summenformel", a: "alt alter", s: "singt sang gesungen interpret sanger sangerin",
@@ -45,14 +45,15 @@
       x: "ne zaman nerede tarihi yeri kilometre metre km kac hangi denize kadar yasinda kimdir kim nereye etti yil yilinda", n: { f: "nehri nehrinin irmagi nehir", b: "dagi daginin yanardagi dag", s: "golu golunun", i: "adasi adasinin", u: "kitabi kitabini romani romanini eserini yayimlandi yayinlandi cikti", g: "tablosu tablosunu resmini", m: "filmi filmini filminin cikti vizyona girdi", k: "operasi operasini sarkisini balesi balesini", h: "yapildi kulesi binasi insa edildi acildi kulesinin", c: "sirketi sirketini kuruldu firmasi markasi", p: "", o: "sehir sehri sehrinin var", w: "acildi muzesi muze binasi acilisi", l: "", t: "adi ismi hayvan nesli tur mi mu altinda", v: "oyunu oyununu cikti yayimlandi", y: "dizisi basladi cikti yayimlandi ilk bolumu", x: "grubu kuruldu nereli", q: "kulubu takimi oynuyor kuruldu", n: "universitesi kuruldu", a: "havalimani havalimaninin havaalani", z: "uydusu uydusunu gezegeni gezegenini asteroidi kesfedildi", e: "kimyasal", d: "oldu yapildi basladi bitti surdu tarihi", j: "albumu sarkisini sarkisi cikti yayimlandi" },
       ca: "yaklaşık", bis: "MÖ", t: { p: "{N}: {d}", B: "doğum: {v}", Bj: "doğum: {v}", D: "ölüm: {v}", Dj: "ölüm: {v}", o: " ({o})", A: "{N} yaklaşık {v} yıl yaşadı ({a}–{b}).", L: "uzunluğu yaklaşık {v} km", M: "döküldüğü yer: {v}", H: "yüksekliği yaklaşık {v} m", G: "alanı yaklaşık {v} km²", W: "ülke: {v}", Ws: "ülkeler: {v}", O: "yer: {v}", S: "yazarı: {v}", P: "ressamı: {v}", K: "müziği: {v}", R: "yönetmeni: {v}", Y: "yılı: {v}", Yc: "kuruluşu: {v}", Yh: "tamamlanması: {v}", N: "kuranlar: {v}", Z: "merkezi: {v}", U: "görülebileceği yer: {v}", E: "yaklaşık {v} nüfus", F: "su: {v}", C: "mimarı: {v}", I: "bilimsel adı: {v}", Ur: "Kırmızı Liste: {v}", J: "geliştiren: {v}", Oq: "stadyumu: {v}", Q: "kodu: {v}", Zd: "keşfeden: {v}", f: "formülü: {v}", a: "yaşı: {v}", s: "seslendiren: {v}", Yo: "açılışı: {v}", Ye: "ilk bölümü: {v}", Ze: "keşif yılı: {v}", Da: "tarihi: {v}", Dz: "süresi: {v}", r: "asgari endişe|tehdide yakın|hassas|tehlikede|kritik tehlikede|doğada tükenmiş|tükenmiş" } }
   };
-  var H, NURLAND = {}, RX = {}, VORN = /^(?:victoria|viktoria|vittoria|vitoria|wiktoria|βικτωρια|selena|titus|tito|τιτοσ|tytus)$/;
+  var SUP = {}, H, NURLAND = {}, RX = {}, VORN = /^(?:victoria|viktoria|vittoria|vitoria|wiktoria|βικτωρια|selena|titus|tito|τιτοσ|tytus)$/;
   // Namen, die auch gewöhnliche Wörter sind: "Wo ist das Essen?" meint nicht die Stadt. Einwohner, Alter usw. gehen trotzdem
   var ALLTAG = { de: "essen ofen garten festung parken cent david alex damon datos", en: "bath pest hang cola mashed acre salt pesto worms cent sting pink pine cage rice cruise bush brown army mobile reading", el: "λαμπεσ πυργοσ πω μαρι κακα πετρα", es: "cabo como tiro acre pela cruz alba canas maduro", fr: "pierre tours fier sucre male bleu grande cher cage mari jolie gap", it: "male guanto prato fiume gela scala duomo aurora mari alba grande cruise como", nl: "stad namen jam bergen", pl: "kanton male ani lodz psy", pt: "praia como prato tiro acre gela pau lama grande maduro coelho cruz madrasta", tr: "humus kum yas sur pire sart ani pamuk yunus gore" };
-  function put(l, j, fertig) {
+  function put(l, j, fertig, mehr) { // mehr: zweite Datei (weniger bekannte Namen) kommt dazu; die erste gewinnt
     H = root.livoTabellen2._.H; L = l;
-    var K = {}, W = {}, f = root.livoTabellen2._.X[l].f, art = H.rx(f), nur = H.rx([f, X[l].x, Object.keys(ART).map(function (q) { return X[l][q]; }).join(" "), Object.keys(X[l].n).map(function (k) { return X[l].n[k]; }).join(" ")].join(" "));
+    var K = mehr ? DATA[l].K : {}, W = mehr ? DATA[l].W : {}, f = root.livoTabellen2._.X[l].f, art = H.rx(f), nur = H.rx([f, X[l].x, Object.keys(ART).map(function (q) { return X[l][q]; }).join(" "), Object.keys(X[l].n).map(function (k) { return X[l].n[k]; }).join(" ")].join(" "));
     var liste = j.z.map(function (r) { var c = r.split("|"); return { k: c[0], n: c[1].replace(/ \([^)]*\)$/, ""), c: c.slice(3), a: c[2] ? c[2].split(";") : [] }; });
     // erst alle Hauptnamen, dann die weiteren Namen, dann ohne Artikel - bei gleichem Wort gewinnt der Hauptname
+    var A = mehr ? DATA[l].A : {}; if (j.s) SUP[l] = j.s; liste.forEach(function (e) { if (e.k === "l" && !A[e.c[0]]) A[e.c[0]] = e.n; }); // für AMT, bekannteste Person zuerst
     liste.forEach(function (e) { if (e.k === "o") NURLAND[l + e.c[0]] = 1; }); // Ländernamen
     function runden(runde, von, bis) { liste.slice(von, bis).forEach(function (e) {
       (runde % 2 ? e.a : [e.n]).forEach(function (n) {
@@ -62,15 +63,18 @@
         if (runde < 2) add(s); else while (w.length > 1 && art.test(w[0])) { w.shift(); if (w.join(" ").length > 4) add(w.join(" ")); }
       });
     }); }
-    if (!fertig) { [0, 1, 2, 3].forEach(function (r) { runden(r, 0, liste.length); }); DATA[l] = { K: K, W: W }; return; }
+    if (!fertig) { [0, 1, 2, 3].forEach(function (r) { runden(r, 0, liste.length); }); DATA[l] = { K: K, W: W, A: A }; return; }
     // auf dem Handy in kleinen Stücken, damit nichts hängt
-    var r = 0, i = 0, K2 = typeof MessageChannel === "function" ? new MessageChannel() : null, dann = function () { if (K2) K2.port2.postMessage(0); else setTimeout(weiter, 4); }; if (K2) K2.port1.onmessage = function () { weiter(); }; weiter(); function weiter() { var t = Date.now(), alt = L; L = l; while (r < 4 && Date.now() - t < 12) { runden(r, i, i + 60); i += 60; if (i >= liste.length) { i = 0; r++; } } L = alt; if (r < 4) return dann(); if (K2) K2.port1.close(); DATA[l] = { K: K, W: W }; fertig(); }
+    var r = 0, i = 0, K2 = typeof MessageChannel === "function" ? new MessageChannel() : null, dann = function () { if (K2) K2.port2.postMessage(0); else setTimeout(weiter, 4); }; if (K2) K2.port1.onmessage = function () { weiter(); }; weiter(); function weiter() { var t = Date.now(), alt = L; L = l; while (r < 4 && Date.now() - t < 12) { runden(r, i, i + 60); i += 60; if (i >= liste.length) { i = 0; r++; } } L = alt; if (r < 4) return dann(); if (K2) K2.port1.close(); DATA[l] = { K: K, W: W, A: A }; fertig(); }
   }
   // andere Endungen (Polnisch, Griechisch, Türkisch): die letzten Buchstaben zählen nicht
   function bieg(x) { return /^(?:pl|el|tr)$/.test(L) ? x.split(" ").map(function (w) { return w.length > 5 ? w.slice(0, -2) : w.length > 3 ? w.slice(0, -1) : w; }).join(" ") : ""; }
   function load(l) {
     if (DATA[l] || JOB[l] || !X[l] || typeof fetch !== "function") return JOB[l];
-    return (JOB[l] = fetch("welt/" + l + ".json?v=" + VERSION).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); }).then(function (j) { return new Promise(function (ok) { put(l, j, ok); }); }).catch(function () { JOB[l] = null; }));
+    return (JOB[l] = fetch("welt/" + l + ".json?v=" + VERSION).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); }).then(function (j) { return new Promise(function (ok) { put(l, j, ok); }); }).then(function () { mehr(l); }).catch(function () { JOB[l] = null; }));
+  }
+  function mehr(l) { // danach in Ruhe der zweite Teil; fehlt er, geht alles andere trotzdem
+    return fetch("welt/" + l + "2.json?v=" + VERSION).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); }).then(function (j) { return new Promise(function (ok) { put(l, j, ok, true); }); }).then(function () { DATA[l].voll = true; }).catch(function () {});
   }
   function rx(k, words) { return RX[L + k] || (RX[L + k] = H.rx(words)); }
   function num(v) { return (+v).toLocaleString(LOC[L] || L, { useGrouping: L === "pl" || L === "pt" || L === "es" ? "min2" : true, maximumFractionDigits: +v < 100 ? 1 : 0 }); }
@@ -88,7 +92,10 @@
   var YI = { w: [1, "Yo"], v: [1, "Y"], y: [0, "Ye"], x: [0, "Yc"], q: [0, "Yc"], n: [0, "Yc"], z: [1, "Ze"], j: [1, "Y"], h: [1, "Yh"], c: [0, "Yc"] }, WI = { w: 0, x: 1, q: 2, n: 1, a: 0, d: 2 };
   function alter(v) { var h = new Date(), m = v.split("-"); return h.getFullYear() - m[0] - (h.getMonth() + 1 < +m[1] || h.getMonth() + 1 === +m[1] && h.getDate() < +m[2] ? 1 : 0); }
   function zeit(e, T) { var a = e.c[0], b = e.c[1]; if (!a) return ""; if (!b || a === b) return teil(T.Da, /^-?\d+$/.test(a) ? jahr(a) : datum(a)); var x = a.replace(/(\d)-.*/, "$1"), y = b.replace(/(\d)-.*/, "$1"); return teil(T.Dz, x === y ? /\d-\d\d-\d\d$/.test(a) && /\d-\d\d-\d\d$/.test(b) ? datum(a) + " – " + datum(b) : jahr(x) : +x < 0 && +y > 0 ? jahr(x) + " – " + jahr(y) : +x < 0 ? -x + "–" + jahr(y) : x + "–" + y); }
-  function ew(e, T) { return e.c[1] ? teil(T.E, num(e.c[1])) + " (" + e.c[2] + ")" : ""; }
+  function ew(e, T) { return e.c[1] ? teil(T.E, num(e.c[1])) + " (" + e.c[2] + ")" + umland(e.c[4]) : ""; }
+  // Einwohner mit Umland: Athen hat in den Stadtgrenzen nur 643.000 (bauen.py, GROSS)
+  var UML = { de: "mit Umland rund {v}", en: "about {v} with the surrounding area", el: "μαζί με τα προάστια περίπου {v}", es: "unos {v} con el área metropolitana", fr: "environ {v} avec l'agglomération", it: "circa {v} con l'area metropolitana", nl: "ongeveer {v} met de omgeving", pl: "z okolicą około {v}", pt: "cerca de {v} com a área metropolitana", tr: "çevresiyle birlikte yaklaşık {v}" };
+  function umland(v) { return v ? ", " + UML[L].replace("{v}", num(v)) : ""; }
   function sagen(q, e) {
     var T = X[L].t, c = e.c, a, b, n;
     switch (q) {
@@ -112,7 +119,7 @@
       case "L": return c[0] ? satz(e, T, [teil(T.L, num(c[0])), teil(T.M, c[1])]) : null;
       case "M": return c[1] ? satz(e, T, [teil(T.M, c[1])]) : null;
       case "H": return c[0] ? satz(e, T, [teil(T.H, num(c[0])), e.k === "b" ? land(T, c[1]) : teil(T.O, c[2])]) : null;
-      case "G": return c[0] ? satz(e, T, [teil(T.G, num(c[0])), land(T, c[1])]) : null;
+      case "G": if (e.k === "o") return FLAECHE.test(FRAGE) ? null : sagen("E", e); return c[0] ? satz(e, T, [teil(T.G, num(c[0])), land(T, c[1])]) : null;
       case "S": case "K": return c[0] ? satz(e, T, [teil(T[q], c[0]), teil(T.Y, c[1])]) : null;
       case "R": return c[0] ? satz(e, T, [teil(T.R, c[0]), teil(T.Y, c[1])]) : null;
       case "P": return c[0] ? satz(e, T, [teil(T.P, c[0]), teil(T.U, c[1])]) : null;
@@ -122,7 +129,9 @@
     }
     return null;
   }
-  function ask(text, roh) {
+  // "Wie groß ist Athen?" = Einwohner, aber nicht bei "Wie viele Quadratkilometer …"
+  var FRAGE = "", FLAECHE = /quadrat|fl(?:ä|ae)che|km²|square|area|έκτασ|εκτασ|τετραγ|superfic|cuadrad|carr[ée]s?|quadrad|área|oppervlak|vierkant|powierzchni|kwadrat|yüz ?ölç|alan/i;
+  function ask(text, roh) { FRAGE = text;
     L = typeof LANG !== "undefined" ? LANG : "de"; var D = DATA[L], C = X[L]; if (!D) return null; H = root.livoTabellen2._.H;
     var s = H.norm(text), w = s.split(" "), fill = root.livoTabellen2._.X[L].f + " " + C.x, n, i, q, r, rest, j, k, list, pass, S = D.K; if (!s || w.length > 20 || w.length < 2) return null;
     for (pass = 0; pass < 2; pass++, S = D.W) for (n = Math.min(w.length - 1, 14); n > 0; n--) for (i = 0; i + n <= w.length; i++) {
@@ -140,9 +149,42 @@
     }
     return null;
   }
-  root.livoWelt = function (text) { return ask(text, false); };
+  // "Wie alt ist der Papst?" - Amt -> Person (Geburtstag als Schlüssel). Bei einem Wechsel im Amt hier ändern (Stand 30.12.2026)
+  var AMT = [["1955-09-14", /(?:^| )(?:papst|pope|παπασ|papa|pape|paus|papiez|papieza) *(?: |$)/],
+    ["1955-11-11", /(?:^| )(?:(?:bundes|deutsche[rn]? )?kanzler|german chancellor|chancellor of germany|καγκελαριοσ (?:τησ )?γερμανιασ|γερμανοσ καγκελαριοσ|canciller aleman|chancelier allemand|cancelliere tedesco|duitse bondskanselier|bondskanselier|kanclerz niemiec|chanceler alemao|almanya (?:basbakani|sansolyesi))(?: |$)/],
+    ["1946-06-14", /(?:^| )(?:us prasident|prasident der usa|amerikanische prasident|us president|president of the (?:usa|us|united states)|american president|προεδροσ (?:των ηπα|τησ αμερικησ)|presidente de (?:los )?(?:estados unidos|ee uu|eeuu)|president (?:des etats unis|americain)|presidente (?:degli stati uniti|americano|dos estados unidos|dos eua)|amerikaanse president|president van (?:de vs|amerika)|prezydent (?:usa|stanow zjednoczonych)|(?:abd|amerika) baskani)(?: |$)/],
+    ["1977-12-21", /(?:^| )(?:franzosische prasident|prasident von frankreich|french president|president of france|προεδροσ τησ γαλλιασ|presidente (?:de francia|frances|della francia|francese|da franca|de franca)|president (?:de la republique|francais|de la france)|franse president|president van frankrijk|prezydent francji|fransa cumhurbaskani)(?: |$)/],
+    ["1968-03-04", /(?:^| )(?:griechische (?:ministerprasident|premierminister|regierungschef)|ministerprasident (?:von )?griechenlands?|greek prime minister|prime minister of greece|πρωθυπουργοσ(?: τησ ελλαδασ)?|primer ministro (?:griego|de grecia)|premier ministre grec|primo ministro greco|griekse premier|premier grecji|primeiro ministro (?:grego|da grecia)|yunanistan basbakani)(?: |$)/]];
+  function amt(text) {
+    L = typeof LANG !== "undefined" ? LANG : "de"; var D = DATA[L], C = X[L], i, m, s; if (!D || !D.A) return null; H = root.livoTabellen2._.H; s = H.norm(text);
+    if (s.split(" ").length > 10 || !s.split(" ").some(function (x) { return rx("a", C.a).test(x) || rx("B", C.B).test(x); })) return null;
+    for (i = 0; i < AMT.length; i++) if ((m = AMT[i][1].exec(s)) && D.A[AMT[i][0]]) return ask(s.replace(m[0], " " + D.A[AMT[i][0]] + " "), false);
+    return null;
+  }
+  // "Größte Stadt der Türkei?", "Welcher Fluss ist der längste in Frankreich?" - Liste SUP (Land, Stadt, Einwohner, Fluss, km, Berg, m)
+  var GR = { de: ["grosste\\S*", "langste\\S*", "hochste\\S*", "stadt stadte", "fluss flusse", "berg gipfel", "ist der die das welche welcher welches in von auf heisst wie was in wo"],
+    en: ["biggest largest", "longest", "highest tallest", "city town", "river", "mountain peak", "is the which what in of s by population called name"],
+    el: ["μεγαλυτερ\\S*", "μεγαλυτερ\\S* μακρυτερ\\S*", "ψηλοτερ\\S* υψηλοτερ\\S* μεγαλυτερ\\S*", "πολη πολησ πολεισ", "ποταμοσ ποταμι ποταμια", "βουνο κορυφη οροσ", "ειναι ο η το ποια ποιο ποιοσ στη στην στον στο σε τησ του των πιο λεγεται πωσ"],
+    es: ["grande", "largo", "alta alto", "ciudad", "rio", "montana monte pico", "cual es la el los de del en mas que se llama como"],
+    fr: ["grande", "long grand", "haute haut", "ville", "fleuve riviere", "montagne sommet mont", "quelle quel est la le les l d de du des en au aux plus s appelle"],
+    it: ["grande", "lungo", "alta alto", "citta", "fiume", "montagna monte vetta", "qual quale e la il i piu d di del della dello degli dell in si chiama come"],
+    nl: ["grootste", "langste", "hoogste", "stad", "rivier", "berg top", "wat welke is de het in van heet hoe"],
+    pl: ["najwieksz\\S*", "najdluzsz\\S*", "najwyzsz\\S*", "miasto miasta", "rzeka rzeki", "gora szczyt gory", "jaka jaki jakie jest w we na ktora ktory ktore to sie nazywa jak"],
+    pt: ["maior", "comprido longo maior", "alta alto", "cidade", "rio", "montanha monte pico serra", "qual e o a os mais de da do dos em no na nos chama se como"],
+    tr: ["buyuk", "uzun", "yuksek", "sehri sehir kenti", "nehri irmagi nehir", "dagi dag zirvesi", "en hangisi hangisidir nedir neresi neresidir ne nin nun in un n deki daki da de adi"] };
+  function sup(text) {
+    L = typeof LANG !== "undefined" ? LANG : "de"; var G = GR[L], T = X[L] && X[L].t, i, w, land = null, best = 0, t; if (!SUP[L] || !G) return null; H = root.livoTabellen2._.H;
+    w = H.norm(text); if (L === "pl") w = w.replace("wloszech", "wlochy"); w = w.split(" "); if (w.length < 3 || w.length > 12) return null;
+    function hat(k) { return w.some(function (x) { return rx("G" + k, G[k]).test(x); }); }
+    t = hat(3) && hat(0) ? 1 : hat(4) && (hat(1) || L !== "es" && L !== "it" && hat(0)) ? 3 : hat(5) && hat(2) ? 5 : 0; if (!t) return null;
+    SUP[L].forEach(function (r) { var n = H.norm(r[0]).split(" "), a, k; for (a = 0; a + n.length <= w.length; a++) { for (k = 0; k < n.length; k++) { var x = w[a + k], y = n[k], m = /^(?:el|pl|tr)$/.test(L) ? Math.max(3, y.length - (y.length > 6 ? 3 : y.length > 4 ? 2 : 1)) : y.length; if (x.slice(0, m) !== y.slice(0, m) || x.length > y.length + (L === "tr" ? 5 : L === "pl" ? 3 : 2)) break; } if (k === n.length && r[0].length > best) { best = r[0].length; land = { r: r, a: a, n: n.length }; } } });
+    if (!land || !land.r[t]) return null; w.splice(land.a, land.n);
+    if (!w.every(function (x) { return [0, 1, 2, 3, 4, 5, 6].some(function (k) { return rx("G" + k, G[k]).test(x); }) || rx("Gf", root.livoTabellen2._.X[L].f).test(x); })) return null;
+    return satz({ n: land.r[t] }, T, [teil(T[t === 1 ? "E" : t === 3 ? "L" : "H"], num(land.r[t + 1])) + (t === 1 ? umland(land.r[7]) : "")]);
+  }
+  root.livoWelt = function (text) { return amt(text) || ask(text, false) || sup(text); };
   root.livoWelt.load = load;
-  root.livoWelt._ = { ask: function (t) { return ask(t, true); }, put: put, X: X, ART: ART, sagen: sagen, norm: function (s) { return H.norm(s); }, setL: function (l) { L = l; } };
+  root.livoWelt._ = { ask: function (t) { return ask(t, true); }, put: put, X: X, ART: ART, sagen: sagen, norm: function (s) { return H.norm(s); }, setL: function (l) { L = l; }, sup: sup, amt: amt };
   var dinge = root.livoDinge;
   if (dinge) root.livoDinge = function (text, at) { var r = dinge(text, at), g; if (r) { try { g = r.length < 70 && ask(text, true); } catch (e) {} return g && g.q === "W" && g.e.k === "w" && /, /.test(g.e.c[0]) ? g.t : r; } /* "Louvre – Frankreich": genauer mit Stadt */ try { return root.livoWelt(text); } catch (e) { return null; } };
 })(typeof window !== "undefined" ? window : globalThis);

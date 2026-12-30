@@ -11,7 +11,7 @@
 # HanseMerkur | https://www.hansemerkur.de/haustiere/vorsorge-katze
 
 110 Czy mój pies może jeść czekoladę?
-~ pies zjadł czekoladę | czekolada dla psa | czekolada trująca dla psa | pies zjadł tabliczkę czekolady
+~ pies zjadł czekoladę | czekolada dla psa | czekolada trująca dla psa | pies zjadł tabliczkę czekolady | czy pies może jeść czekoladę
 = Nie, czekolada jest dla psów trująca. Jeśli ją zjadł, od razu zadzwoń do weterynarza.
 > Zapytać weterynarza | i0
 # Purina Institute | https://www.purinainstitute.com/sites/default/files/2022-12/Giftige_Lebensmittel_f%C3%BCr_Hunde_und_Katzen.pdf

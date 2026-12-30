@@ -503,7 +503,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Freiheitsstatue
 
 1387 Pisa Kulesi neden eğik?
-~ pisa kulesi | eğik kule | pisa kulesi kaç metre
+~ pisa kulesi | eğik kule | pisa kulesi kaç metre | pisa kulesi nerede
 = Zemin çok yumuşak ve daha yapım sırasında çöktü. Yaklaşık 55 metredir ve yaklaşık dört derece eğiktir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa
@@ -725,7 +725,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
 
 1424 Kaplumbağalar kaç yıl yaşar?
-~ kaplumbağa ömrü | en yaşlı kaplumbağa | kaplumbağa ne kadar yaşar
+~ kaplumbağa ömrü | en yaşlı kaplumbağa | kaplumbağa ne kadar yaşar | bir kaplumbağa kaç yıl yaşar
 = Birçoğu 50 yıl ve üstü, dev kaplumbağalar 100 yıldan çok fazla. Saint Helena'daki Jonathan 1832 civarında doğdu.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Jonathan_(Schildkr%C3%B6te)
@@ -10302,3 +10302,177 @@
 = Tropiklerde bütün yıl ekvatora doğru esen sürekli rüzgârlardır: kuzey yarımkürede kuzeydoğudan, güney yarımkürede güneydoğudan. Yelkenliler Amerika'ya bunlarla giderdi.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Passat_(Windsystem)
+
+5074 KDV nedir?
+~ kdv ne demek
+= Katma değer vergisidir. Neredeyse her alışverişte ödersin, mağazalarda fiyata zaten dahildir. Satıcı bu vergiyi devlete aktarır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umsatzsteuer
+
+5075 Altruizm ne demek?
+~ altruizm nedir | özgecilik ne demek
+= Çıkar gözetmeden davranmak: karşılık beklemeden başkalarına yardım etmektir. Karşıtı bencilliktir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altruismus
+
+5076 Karma ne demek?
+~ karma nedir
+= Hinduizm ve Budizm'den bir kavram: her eylemin bu ya da sonraki yaşamda bir sonucu vardır. Günlük dilde çoğunlukla “yaptığın sana geri döner” demektir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karma
+
+5077 Erteleme hastalığı ne demek?
+~ prokrastinasyon nedir | işleri sürekli ertelemek ne demek
+= Önemli işleri sürekli erteleyip başka şeyler yapmaktır. Çoğu zaman birkaç dakikalık çok küçük bir ilk adımla başlamak yardım eder.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prokrastination
+
+5078 Tereyağı ile margarin arasındaki fark ne?
+~ tereyağı mı margarin mi | tereyağı ile margarin arasındaki fark nedir
+= Tereyağı sütten, daha doğrusu kremadan yapılır. Margarin ise çoğunlukla bitkisel yağ ve sudan oluşur. Yağ oranları birbirine yakındır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Margarine
+
+5079 Artık yıl nedir?
+~ artık yıl ne demek | neden artık yıl var
+= 366 günlük yıldır: şubat o yıl 29 çeker. Genellikle dört yılda bir gelir, çünkü Dünya Güneş'in çevresini yaklaşık 365 gün 6 saatte dolanır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schaltjahr
+
+5080 Artık saniye nedir?
+~ neden artık saniye eklenir
+= Dünya tam düzgün dönmediği için ara sıra eklenen fazladan bir saniyedir. Sonuncusu 2016'nın sonunda eklendi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schaltsekunde
+
+5081 Güneş'e en yakın gezegen hangisi?
+~ güneşe en yakın gezegen
+= Merkür. Aynı zamanda en küçük gezegendir ve Güneş'in çevresini yalnızca 88 günde dolanır. Yine de yoğun atmosferi yüzünden Venüs daha sıcaktır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Merkur_(Planet)
+
+5082 Bir kaplan ne kadar büyür?
+~ kaplan ne kadar büyük | kaplan kaç kilo
+= Erkeği kuyruğuyla yaklaşık 3 metreye ulaşır ve genelde 100 ile 260 kilo gelir. Dişileri belirgin şekilde küçüktür. Dünyanın en büyük kedigilidir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tiger
+
+5083 42 numara ayakkabı İngiltere ve ABD'de kaç numara?
+~ 42 numara ayakkabı uk | 42 numara ayakkabı us
+= Yaklaşık UK 8, ABD'de erkekte 8,5–9, kadında 10–10,5. Markaya göre değişir, beden tablosuna bak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schuhgröße
+
+5084 Avokadonun olgun olduğunu nasıl anlarım?
+~ avokado olgun mu
+= Hafifçe bastırınca biraz yumuşar. Sapı kolay çıkıyor ve altı yeşilse olgundur. Altı kahverengiyse çoğu zaman fazla olmuştur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Avocado
+
+5085 Maymun ile goril arasındaki fark ne?
+~ goril maymun mu
+= Goril büyük insansı maymunlardandır. Bunların kuyruğu yoktur ve daha iridirler. Diğer maymunların çoğunun kuyruğu vardır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gorilla
+
+5086 Elektrikli araba kaç kilometre gider?
+~ elektrikli arabanın menzili
+= Modele göre genelde bir şarjla yaklaşık 250 ile 500 kilometre. Soğukta ve otoyolda belirgin şekilde daha az gider.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reichweite_(Transportmittel)
+
+5087 Süresi dolmuş kimlikle uçabilir miyim?
+~ süresi dolmuş pasaportla seyahat
+= Buna güvenme. Bazı ülkeler yeni dolmuş belgeleri kabul etse de havayolları genelde geçerli kimlik ya da pasaport ister. Önce havayoluna sor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Personalausweis
+
+5088 Araç muayenesi kaç yılda bir yapılır?
+~ araba muayenesi kaç yılda bir
+= Türkiye'de otomobilde ilk muayene üç yaşında, sonra iki yılda bir yapılır. Tarihi son muayene raporunda bulursun.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauptuntersuchung
+
+5089 Spor salonu üyeliğimi nasıl iptal ederim?
+~ spor salonu iptali | spor salonundan nasıl çıkarım
+= Yazılı olarak, e-postayla ya da üye hesabından. Önce sözleşmede bildirim süresine ve en az üyelik süresine bak, yazılı onay iste. Tarihi buraya eklersen zamanında hatırlatırım.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fitnessstudio
+
+5109 Çalıkuşu'nu kim yazdı?
+~ çalıkuşu yazarı kim
+= Reşat Nuri Güntekin. Roman 1922'de yayımlandı.
+> -
+# Wikipedia | https://tr.wikipedia.org/wiki/Çalıkuşu
+
+5110 Tarkan kaç yaşında?
+~ tarkan ne zaman doğdu
+= Şarkıcı Tarkan 17 Ekim 1972'de Almanya'nın Alzey şehrinde doğdu.
+> -
+# Wikipedia | https://tr.wikipedia.org/wiki/Tarkan
+
+5111 Hafta sonun nasıl geçti?
+~ günün nasıl geçti | hafta sonu ne yaptın | güzel bir hafta sonu geçirdin mi
+= Sakin: hep buradaydım ve soru bekledim. Umarım seninki güzel geçmiştir!
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wochenende
+
+5112 Yarın vaktin var mı?
+~ bugün vaktin var mı | bir dakikan var mı | bana vaktin var mı | buluşalım mı
+= Soruların için her zaman. Buluşamam ama randevunu seve seve aklımda tutarım.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Verabredung
+
+5113 Gazetede ne yazıyor?
+~ bugün gazetede ne var | bugün dünyada ne oldu | haberler ne diyor
+= Son haberleri bilmiyorum. En iyisi bir gazeteye ya da haber uygulamasına bak.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeitung
+
+5114 Kuaför saat kaçta açılıyor?
+~ süpermarket saat kaçta açılıyor | eczane ne zaman açılıyor | dükkan kaça kadar açık | fırın bugün açık mı
+= Tek tek dükkanların çalışma saatlerini bilmiyorum. Web sitesine ya da bir harita uygulamasına bak veya kısaca ara.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öffnungszeit
+
+5115 Pasaportumu nasıl yenilerim?
+~ pasaport yenileme | pasaportumu nerede yenilerim | yeni pasaport nasıl alınır
+= Yenisi için başvurursun: nüfus müdürlüğüne ya da konsolosluğa, fotoğraf ve eski pasaportla. Birkaç hafta önceden başla.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisepass
+
+5116 Plastik hangi çöp kutusuna atılır?
+~ plastiği nereye atarım | plastik şişeler nereye atılır
+= Plastik ambalajlar geri dönüşüm kutusuna atılır, boş ve temiz olarak. Kutunun rengi belediyeye göre değişir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mülltrennung
+
+5117 Kağıt hangi çöp kutusuna atılır?
+~ kağıdı nereye atarım | karton nereye atılır
+= Geri dönüşüm kutusuna, temiz ve kuru olarak. Kutuları katla. Yağlı ya da ıslak kağıt normal çöpe gider.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altpapier
+
+5118 Cam hangi çöp kutusuna atılır?
+~ camı nereye atarım | cam şişeler nereye atılır
+= Şişe ve kavanozlar cam kumbarasına atılır. Su bardağı ve pencere camı oraya atılmaz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altglas
+
+5119 Yemek artıkları hangi çöpe atılır?
+~ yemek artıklarını nereye atarım | organik atık nereye atılır
+= Ayrı bir organik atık kutusu varsa oraya, yoksa normal çöpe. Sebze kabukları ve kahve telvesi komposta da uygundur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Biotonne
+
+5120 Konserve kutuları hangi çöpe atılır?
+~ teneke kutular nereye atılır | metal nereye atılır
+= Boş olarak geri dönüşüm kutusuna atılır. Büyük metal eşyaları belediyenin toplama noktasına götür.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Getränkedose
+
+5121 heylivo'da hangi kategoriler var?
+~ hangi kategoriler var | randevular için hangi kategoriler var
+= Belgeler, araç, sözleşmeler ve sigortalar, sağlık, aile ve çocuklar, seyahat ve tatil, ödemeler, randevular ve günlük hayat. Kendi kategorini de ekleyebilirsin.
+> -
+# heylivo | https://heylivo.com/

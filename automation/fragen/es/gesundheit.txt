@@ -137,7 +137,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
 
 708 ¿Qué ayuda contra la tos?
-~ no paro de toser | tos seca | tos por la noche | jarabe casero
+~ no paro de toser | tos seca | tos por la noche | jarabe casero | qué es bueno para la tos | qué tomo para la tos
 = La tos suele irse sola en unas semanas. Un poco de miel por la noche puede ayudar a niños de más de un año, a los bebés no se les da. Si dura más de ocho semanas o respiras mal, ve al médico.
 > Vigilar la tos | i21
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
@@ -191,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 ¿Qué ayuda para dormirse?
-~ no puedo dormir | insomnio | doy vueltas en la cama | me cuesta conciliar el sueño | No puedo dormir por la noche | cómo puedo dormirme más rápido | cómo me duermo antes
+~ no puedo dormir | insomnio | doy vueltas en la cama | me cuesta conciliar el sueño | No puedo dormir por la noche | cómo puedo dormirme más rápido | cómo me duermo antes | cómo puedo dormir mejor | cómo dormir mejor
 = Acuéstate siempre a la misma hora, cena ligero y evita café, alcohol y pantallas tarde. Si dura semanas, habla con tu médico.
 > Hora de dormir | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -269,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 ¿Qué hago con una picadura de avispa?
-~ me ha picado una abeja | picadura hinchada | avispa en la boca | qué ayuda contra las picaduras de mosquito | picadura de mosquito
+~ me ha picado una abeja | picadura hinchada | avispa en la boca | qué ayuda contra las picaduras de mosquito | picadura de mosquito | qué hago si me pica una abeja | qué hago si me pica una avispa
 = Casi siempre basta enfriar y la hinchazón baja. Con falta de aire, mareo, cara hinchada o una picadura en la boca, llama enseguida al 112.
 > Mirar la picadura | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -737,7 +737,7 @@
 # gesund.bund.de | https://gesund.bund.de/scheidenpilz
 
 1669 ¿Qué ayuda contra el estrés?
-~ estoy estresado | relajarme | no puedo desconectar | nervios
+~ estoy estresado | relajarme | no puedo desconectar | nervios | dame un consejo contra el estrés
 = Muévete, respira unos minutos despacio y hondo y haz pausas de verdad sin móvil. Apunta qué te estresa y quita o aplaza algo. También ayudan yoga o meditación.
 > Hacer una pausa corta | d1
 # gesund.bund.de | https://gesund.bund.de/stress

@@ -93,6 +93,9 @@
     if (!m || m[1].split(" ").length > 4 || X.bad.test(m[1]) || /\d/.test(m[1])) return null;
     var said = asSaid(t.c, m[1]), kind = q && q[2];
     var isle = W.isIsle(said), name = isle ? W.isleName(said) || said : "";
+    // Bekannte Städte: welt.js kennt Jahr und Umland ("Athen: rund 643.000 Einwohner (2021), mit Umland rund 3.800.000")
+    if (!q && !isle && root.livoWelt) try { var w = root.livoWelt(text) || root.livoWelt(text.replace(/^\s*wie ?viele?\s/i, "Wie viele ")); // "Wieviel Einwohner hat Athen"
+      if (w && /\d{3}|mln|mio/i.test(w)) return { now: LOOK[lang()], later: Promise.resolve({ text: w }) }; } catch (e) {}
     return { now: LOOK[lang()], later: W.firstOf([{ t: said }]).then(function (f) {
       var p = f && f.p, n = isle ? isleOf(name) : p && p.pop ? p.pop * 1000 : 0, c = isle ? name : p && p.n;
       if (!p) return null;

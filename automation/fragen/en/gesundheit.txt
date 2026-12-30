@@ -137,7 +137,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
 
 708 What helps with a cough?
-~ cough | dry cough | child cough | cough won't go away | coughing at night
+~ cough | dry cough | child cough | cough won't go away | coughing at night | what is good for a cough
 = A cough usually clears up by itself in a few weeks. A little honey in the evening can help children over one, babies must not have any. If it lasts over eight weeks or you can't breathe well, see a doctor.
 > Check the cough | i21
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
@@ -191,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 What helps me fall asleep?
-~ can't sleep | fall asleep faster | insomnia | sleep better | i can't fall asleep | how can i fall asleep more easily | how do i fall asleep faster
+~ can't sleep | fall asleep faster | insomnia | sleep better | i can't fall asleep | how can i fall asleep more easily | how do i fall asleep faster | how can i sleep better | how do i sleep better
 = Always go to bed at the same time, eat lightly in the evening and avoid coffee, alcohol and late screen light. If it goes on for weeks, talk to your doctor.
 > Bedtime | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -269,7 +269,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kater_(Alkohol)
 
 732 What do I do about a wasp sting?
-~ wasp sting | bee sting | stung by a wasp | insect sting | hornet sting | what helps against mosquito bites | mosquito bite itches | insect bite
+~ wasp sting | bee sting | stung by a wasp | insect sting | hornet sting | what helps against mosquito bites | mosquito bite itches | insect bite | what do i do about a bee sting | a bee stung me
 = Cooling is usually enough and the swelling goes down. With trouble breathing, dizziness, a swollen face or a sting in the mouth call 112, 999 or 911 at once.
 > Check the sting | i1
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/insektengiftallergie.html
@@ -737,7 +737,7 @@
 # gesund.bund.de | https://gesund.bund.de/scheidenpilz
 
 1669 What helps with stress?
-~ stress | i'm stressed | reduce stress | calm down | relax | how do i relax
+~ stress | i'm stressed | reduce stress | calm down | relax | how do i relax | can you give me a tip against stress | tips for stress
 = Move, breathe slowly and deeply for a few minutes and take real breaks without your phone. Write down what stresses you and drop or postpone some of it. Yoga or meditation help too.
 > Take a short break | d1
 # gesund.bund.de | https://gesund.bund.de/stress

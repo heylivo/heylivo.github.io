@@ -341,7 +341,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Tag
 
 1360 When is the next leap year?
-~ leap year | how often is a leap year | why are there leap years | what is a leap year
+~ leap year | how often is a leap year | why are there leap years
 = Every four years, the next is 2028. February then has 29 days, because the Earth takes a little longer than 365 days to go round the sun.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schaltjahr
@@ -503,7 +503,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Freiheitsstatue
 
 1387 Why is the Tower of Pisa leaning?
-~ leaning tower of pisa | how tall is the tower of pisa | why does the tower of pisa lean
+~ leaning tower of pisa | how tall is the tower of pisa | why does the tower of pisa lean | where is the leaning tower of pisa
 = The ground beneath it is too soft and gave way during building. It's about 55 metres (180 ft) tall and leans by around four degrees.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa
@@ -725,7 +725,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
 
 1424 How old do turtles get?
-~ how old do tortoises get | tortoise lifespan | oldest tortoise
+~ how old do tortoises get | tortoise lifespan | oldest tortoise | how long does a tortoise live | how long do turtles live
 = Many live 50 years and more, giant tortoises even well over 100. The tortoise Jonathan on St Helena hatched around 1832.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Jonathan_(Schildkr%C3%B6te)
@@ -10489,3 +10489,165 @@
 = Steady winds in the tropics that blow towards the equator all year: from the north-east in the northern hemisphere, from the south-east in the southern. Sailing ships used them to reach the Americas.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Passat_(Windsystem)
+
+5074 What is VAT?
+~ what does vat mean | what is value added tax
+= A tax on almost everything you buy. It is already included in shop prices in Europe. Shops collect it and pass it on to the state.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umsatzsteuer
+
+5075 What does altruism mean?
+~ what is altruism | what does altruistic mean
+= Acting selflessly: someone helps others without expecting anything in return. The opposite is egoism.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altruismus
+
+5076 What does karma mean?
+~ what is karma
+= An idea from Hinduism and Buddhism: every action has consequences, in this life or a later one. In everyday speech it often means that what you do comes back to you.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Karma
+
+5077 What does procrastinate mean?
+~ what is procrastination
+= To keep putting off important things and do something else instead. It often helps to start with a tiny first step of a few minutes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Prokrastination
+
+5078 What is the difference between butter and margarine?
+~ butter or margarine
+= Butter is made from milk, or more precisely cream. Margarine is mainly plant oils and water. Both contain a similar amount of fat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Margarine
+
+5079 What is a leap year?
+~ what does leap year mean | why do we have leap years
+= A year with 366 days: February then has 29 days. It usually comes every four years, because the Earth needs about 365 days and 6 hours to go around the Sun.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schaltjahr
+
+5080 What is a leap second?
+~ why are there leap seconds
+= An extra second that is added now and then because the Earth doesn't spin quite evenly. The last one was at the end of 2016.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schaltsekunde
+
+5081 Which planet is closest to the sun?
+~ what is the closest planet to the sun
+= Mercury. It is also the smallest planet and goes around the Sun in just 88 days. Venus is still hotter because of its thick atmosphere.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Merkur_(Planet)
+
+5082 How big does a tiger get?
+~ how big is a tiger | how heavy is a tiger
+= A male grows to about 3 metres long including the tail and usually weighs 100 to 260 kilos. Females are clearly smaller. The tiger is the largest cat in the world.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Tiger
+
+5083 What is European shoe size 42 in UK and US?
+~ shoe size 42 in uk | shoe size 42 in us
+= About UK 8, and in the US roughly 8.5 to 9 for men and 10 to 10.5 for women. It varies by brand, so check their size chart.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schuhgröße
+
+5084 How do I know if an avocado is ripe?
+~ is the avocado ripe | how to tell if an avocado is ripe
+= It gives slightly when you press it gently. If the little stem comes off easily and it's green underneath, it's ripe. If it's brown underneath, it's often past its best.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Avocado
+
+5085 What is the difference between a monkey and a gorilla?
+~ is a gorilla a monkey
+= A gorilla isn't a monkey but a great ape. Apes have no tail and are bigger, while most monkeys have a tail.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gorilla
+
+5086 How far does an electric car go?
+~ what is an electric car's range | range of an electric car
+= Depending on the model usually about 250 to 500 kilometres (150 to 300 miles) on one charge. In the cold and on the motorway it's noticeably less.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reichweite_(Transportmittel)
+
+5087 Can I fly with an expired ID?
+~ can i travel with an expired passport | flying with an expired passport
+= Don't count on it. Airlines usually ask for a valid ID or passport, even if a few countries still accept recently expired ones. Check with the airline first.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Personalausweis
+
+5088 How often does a car need an MOT?
+~ when does a car need its first mot | how often is the mot
+= In the UK the first MOT is due when the car is three years old (four in Northern Ireland), then every year. Other countries have their own rules.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauptuntersuchung
+
+5089 How do I cancel my gym membership?
+~ how do i cancel a gym membership | cancel the gym
+= In writing, by email or in the member area. First check the contract for the notice period and minimum term, and ask for a written confirmation. If you save the date here, I'll remind you in time.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fitnessstudio
+
+5111 How was your weekend?
+~ how was your day | did you have a nice weekend | what did you do at the weekend
+= Quiet: I was here the whole time, waiting for questions. I hope yours was lovely!
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wochenende
+
+5112 Do you have time tomorrow?
+~ are you free tomorrow | do you have a minute | do you have time for me | can we meet
+= For your questions, always. I can't meet you, but I'm happy to remember your appointment.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Verabredung
+
+5113 What's in the newspaper?
+~ what is in the news today | what happened in the world today | what does the news say
+= I don't know the latest news. A newspaper or a news app is the best place to look.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zeitung
+
+5114 What time does the hairdresser open?
+~ when does the supermarket open | when does the pharmacy open | how long is the shop open | is the bakery open today
+= I don't know the opening hours of individual shops. Check the website or a maps app, or give them a quick call.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Öffnungszeit
+
+5115 How do I renew my passport?
+~ renew passport | where do i renew my passport | passport renewal
+= You apply for a new one: at the passport office, often online, or at your consulate, with a photo and the old passport. Start several weeks ahead.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisepass
+
+5116 Which bin does plastic go in?
+~ where do i put plastic | does plastic go in the recycling bin | which bin for plastic bottles
+= Bottles, tubs and trays usually go in the recycling bin, rinsed and empty. Bin colours differ from place to place, your council's website shows yours.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mülltrennung
+
+5117 Which bin does paper go in?
+~ where do i put cardboard | which bin for cardboard | where does paper go
+= In the recycling or paper bin, clean and dry. Flatten cardboard boxes. Greasy or wet paper goes in the general waste.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altpapier
+
+5118 Which bin does glass go in?
+~ where do i put glass bottles | does glass go in the recycling
+= Bottles and jars go in the glass or recycling bin or to a bottle bank, rinsed. Drinking glasses and window glass don't belong there.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altglas
+
+5119 Which bin does food waste go in?
+~ where do i put food scraps | which bin for vegetable peelings
+= In the food waste or organic bin, if you have one. Peelings and coffee grounds are fine on the compost heap too, meat and cooked food are not.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Biotonne
+
+5120 Which bin do cans go in?
+~ where do i put tin cans | which bin for metal
+= Food and drink cans usually go in the recycling bin, empty and rinsed. Larger metal things go to the recycling centre.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Getränkedose
+
+5121 Which categories does heylivo have?
+~ what categories are there | which categories for appointments and deadlines are there | what kinds of deadlines are there
+= IDs and documents, car, contracts and insurance, health, family and kids, travel and holidays, money, appointments and everyday. You can also add a category of your own.
+> -
+# heylivo | https://heylivo.com/
