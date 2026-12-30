@@ -3023,7 +3023,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kakao
 
 2392 Domates nereden gelir?
-~ domatesin kökeni | domates meyve mi | domates meyve mi sebze mi
+~ domatesin kökeni
 = Orta ve Güney Amerika'dan, Avrupa'ya 16. yüzyılda geldi. Botanikte üzümsü meyvedir, mutfakta sebze sayılır.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tomate
@@ -10598,7 +10598,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Anschrift
 
 5150 İsimleri nasıl daha iyi hatırlarım?
-~ isim hatırlamak | isimleri hep unutuyorum | isim ezberlemek
+~ isim hatırlamak | isimleri hep unutuyorum | isim ezberlemek | isimleri nasıl aklımda tutarım | isimleri aklımda tutamıyorum | isimleri unutuyorum
 = Dikkatle dinle ve adı hemen yüksek sesle söyle: “Memnun oldum, Ayşe.” Onu bir resimle ya da tanıdığın biriyle eşleştir ve vedalaşırken tekrar et.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Gedächtnistraining
@@ -12585,5 +12585,143 @@
 1019 Mağazadan aldığım şeyi iade edebilir miyim?
 ~ mağazada iade | hediye değişimi | fişsiz iade | aldığım kıyafeti değiştirmek
 = Ayıplıysa evet, iade, değişim ya da tamir isteyebilirsin. Sadece beğenmediysen kararı mağaza verir, çoğu fişle değiştirir. İnternetten alışverişte 14 günün var.
+> -
+# Tipp
+
+5424 Kesilen sos nasıl kurtarılır?
+~ sosum kesildi | kesilmiş sos | sos kesildi ne yapmalıyım | kremalı sos kesildi
+= Ocaktan al. Bir kaşık nişastayı soğuk su veya kremayla karıştır, sosa ekle ve çırpma teli ya da blenderle iyice çırp. Hollandez sosta yeni bir yumurta sarısıyla başla ve sosu yavaş yavaş içine çırp.
+> -
+# Tipp
+
+5425 Dişçi korkusuna ne iyi gelir?
+~ dişçiden korkuyorum | diş hekiminden korkuyorum | dişçi korkusu | dişçiye gitmekten korkuyorum
+= Randevu alırken söyle, birçok klinik o zaman daha çok vakit ayırır. Önce sadece konuşmaya git, mola için bir el işareti belirleyin ve müzik dinle. Uyuşturma ve sakinleştirme seçeneklerini sor. Korku çok güçlüyse terapi yardım eder.
+> -
+# Tipp
+
+5426 İnternette reklamları nasıl engellerim?
+~ reklamları nasıl engellerim | reklam engelleme | reklam engelleyici | tarayıcıda reklam kapatma | adblock
+= Bilgisayarda tarayıcına reklam engelleyici bir eklenti kur. iPhone'da Safari için engelleyici uygulamalar var, Android'de bunu destekleyen bir tarayıcı kullan, örneğin eklentili Firefox. Yalnızca resmi mağazadan indir.
+> -
+# Tipp
+
+5427 Elektrikli bisiklet nasıl çalışır?
+~ elektrikli bisiklet | e-bike nedir | elektrikli bisiklet nedir
+= Bataryalı bir motor sen pedal çevirirken yardım eder. Sensörler ne kadar güçlü bastığını ölçer. Genelde saatte 25 km'ye kadar ve en çok 250 vatla destek verir. Bir şarj çoğu zaman 40-100 km yeter.
+> -
+# Tipp
+
+5428 Çocuk kaç yaşında okula başlar?
+~ okula başlama yaşı | ilkokula başlama yaşı | birinci sınıfa kaç yaşında gidilir | kaç aylık çocuk okula başlar
+= Türkiye'de eylül sonunda 69 ayını dolduran çocuk birinci sınıfa kaydedilir. 66, 67 ve 68 aylık çocuk, velisi yazılı isterse başlayabilir. Kayıt e-Okul üzerinden adrese göre yapılır.
+> -
+# Eurydice | https://eurydice.eacea.ec.europa.eu/tr/eurypedia/turkiye/turkiyede-ilkogretimin-teskilatlanmasi
+
+1708 Sevgilimden nasıl ayrılırım?
+~ sevgilimden ayrılmak istiyorum | ayrılık konuşması nasıl yapılır | ilişkiyi nasıl bitiririm | erkek arkadaşımdan nasıl ayrılırım | kız arkadaşımdan nasıl ayrılırım
+= Yüz yüze, sakin ve açıkça, mesajla değil. Senin için bittiğini dürüstçe söyle, suçlamadan ve boş umut vermeden. Partnerinden korkuyorsan önce destek al, Türkiye'de 183'ü arayabilirsin.
+> -
+# Tipp
+
+4138 Bir meslekte ne kadar kazanılır?
+~ elektrikçi ne kadar kazanır | öğretmen ne kadar kazanır | hemşire ne kadar kazanır | polis maaşı ne kadar | doktor ne kadar kazanır | tesisatçı ne kadar kazanır | aşçı ne kadar kazanır | şoför ne kadar kazanır | maaş karşılaştırma
+= Yere, deneyime ve işverene göre değişir. Maaş yazan iş ilanlarına bak ve sektörde çalışanlara sor. Böylece bölgendeki normal ücreti çabucak görürsün.
+> -
+# Tipp
+
+5429 Komşular çocuklarımdan şikayet ederse ne yaparım?
+~ komşum çocuklarımdan şikayet ediyor | çocuk gürültüsü komşu | çocuklar çok gürültü yapıyor komşu | komşu çocuk sesinden rahatsız
+= Sakin kal ve onlarla konuş. Çocukların normal sesi hayatın parçasıdır. Akşam geç saatlerde sessiz oyunlar daha iyi olur. Halı ve yumuşak terlik çok işe yarar.
+> -
+# Tipp
+
+5430 Patronum tatilde beni arayabilir mi?
+~ izindeyken patron arıyor | tatilde işe cevap vermek zorunda mıyım | izinde telefona bakmak zorunda mıyım | yıllık izinde aranmak
+= Yıllık izin dinlenmek içindir, normalde cevap vermek zorunda değilsin. Sözleşmene de bak. Tatilden önce yerine kimin baktığını söyle ve e-postana otomatik yanıt kur.
+> -
+# Tipp
+
+5431 Yurt dışında araba nasıl kiralanır?
+~ yurt dışında araç kiralama | araba kiralamak için ne gerekli | araba kiralama yaşı | tatilde araba kiralamak
+= Ehliyet, pasaport ve depozito için genelde kendi adına bir kredi kartı gerekir. Birçok ülkede uluslararası sürücü belgesi de istenir. Çoğu firma en az 21 yaş arar. Alırken ve bırakırken arabanın fotoğrafını çek.
+> -
+# Tipp
+
+5432 Gece duş alabilir miyim?
+~ gece geç duş komşu | saat 22'den sonra duş | gece banyo yapmak komşular
+= Genelde evet, kısa bir duş normaldir. Komşular için kısa tut ve kapıyı kapat. Gece çamaşır makinesi daha çok rahatsız eder, onu sabaha bırak.
+> -
+# Tipp
+
+5433 Kira sözleşmesinde neler olmalı?
+~ kira sözleşmesinde nelere dikkat edilir | kira sözleşmesi imzalarken | kira kontratı | kira sözleşmesi neler içerir
+= İsimler, adres, başlangıç ve süre, kira, depozito, aidat ve onarımları kimin ödediği. Kira artışı ve evcil hayvan maddelerine dikkat et. İmzadan önce hasarları yazdır ve fotoğraf çek.
+> -
+# Tipp
+
+5434 Halıdan leke nasıl çıkar?
+~ halıda leke | halı lekesi | halıdaki lekeyi nasıl çıkarırım | halı lekesi nasıl temizlenir
+= Hemen bezle bastırarak kurula, ovma. Sonra ılık su ve biraz bulaşık deterjanıyla bastır, temiz suyla geç ve kurulayarak bitir. Önce görünmeyen bir yerde dene.
+> -
+# Tipp
+
+5435 Nasıl daha hızlı okurum?
+~ hızlı okuma | hızlı okumayı öğrenmek | kitabı daha hızlı okumak
+= Parmağını ya da kalemi satır boyunca gezdir, tempoyu korur. Kelimeleri gruplar halinde oku ve geri dönme. Günde on dakika çalış. Zor metinlerde yavaşla, yoksa aklında az kalır.
+> -
+# Tipp
+
+5436 Noter ne yapar?
+~ noter ne işe yarar | noter ne iş yapar | notere ne zaman gidilir
+= Belgelerini ve imzanı resmen onaylar. Vekaletname, araç satışı, bazı sözleşmeler ve belge çevirileri için gerekir. Yanına kimliğini al. Ücretler tarifeye bağlıdır.
+> -
+# Tipp
+
+5437 Neden hıçkırırız?
+~ hıçkırık neden olur | neden hıçkırık tutar | hıçkırığın nedeni
+= Diyafram aniden kasılır, hava içeri girer ve ses telleri birden kapanır; ses bundan çıkar. Çoğu zaman hızlı yemek, gazlı içecek, alkol, çok soğuk şeyler ya da heyecan yüzündendir. Genelde kendiliğinden geçer.
+> -
+# Tipp
+
+5438 Soğan neden ağlatır?
+~ soğan doğrarken neden ağlarız | soğan neden göz yakar
+= Keserken bir gaz çıkar. Gözü tahriş eder, bu yüzden gözyaşı onu yıkar. Keskin bıçak ve soğuk soğanla daha az çıkar.
+> -
+# Tipp
+
+5440 Pandemi nedir?
+~ pandemi ne demek | epidemi ile pandemi farkı
+= Birçok ülkeye ya da tüm dünyaya yayılan hastalıktır, 2020'den sonraki korona gibi. Tek bir bölgede kalırsa epidemi, yani salgın denir.
+> -
+# Tipp
+
+5441 PDF ne demek?
+~ pdf nedir | pdf açılımı
+= PDF, “Portable Document Format”, yani taşınabilir belge demektir. Dosya her cihazda aynı görünür, göndermesi ve yazdırması kolaydır.
+> -
+# Tipp
+
+5442 WWW ne demek?
+~ www açılımı | world wide web
+= WWW, “World Wide Web”, yani dünya çapında ağ demektir. Birbirine bağlı tüm sayfaları anlatır. Tim Berners-Lee 1989'da CERN'de buldu.
+> -
+# Tipp
+
+5443 ABD ne demek?
+~ usa ne demek | abd açılımı
+= ABD, Amerika Birleşik Devletleri demektir, İngilizcesi USA. 50 eyaleti vardır ve başkenti Washington'dır.
+> -
+# Tipp
+
+5439 Domates meyve mi sebze mi?
+~ domates meyve mi | domates sebze mi
+= İkisi de: botanikte meyvedir, üzümsü bir meyve. Mutfakta ve manavda sebze sayılır. Salatalık, biber ve kabak için de aynısı geçerlidir.
+> -
+# Tipp
+
+5444 Bir dakika kaç saniye?
+~ bir dakikada kaç saniye var | dakika kaç saniye
+= 60 saniye. Bir saat 3.600, bir gün 86.400 saniyedir.
 > -
 # Tipp

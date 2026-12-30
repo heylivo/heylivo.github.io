@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 163; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 164; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -406,6 +406,8 @@
       var forms = r.f.map(function (f) {
         var s = simple(f), w = words(f, l, s).map(function (x) { return stem(x, l); }), t = typesOf(f, l, s);
         d.exact[s] = r;
+        // "Wieviel Tage hat ein Jahr?" ist wörtlich "Wie viele Tage …" (Nutzer, 30.12.2026)
+        if (l === "de" && /(^| )wie viele? /.test(s)) { var v1 = s.replace(/(^| )wie viele? /, "$1wieviel "), v2 = s.replace(/(^| )wie viele? /, "$1wie viel "), v3 = s.replace(/(^| )wie viele? /, "$1wie viele "); [v1, v2, v3].forEach(function (v) { if (!d.exact[v]) d.exact[v] = r; }); }
         w.forEach(function (x) { all[x] = 1; });
         if (t) Object.keys(t).forEach(function (k) { types[k] = 1; });
         w.t = t;
@@ -785,6 +787,8 @@
     return { due: toISO(due), every: 12, everyDays: 0, lead: 7 };
   }
   var told = null, WHY = { de: ["So steht es auf heylivo.com.", "Das steht hier: {q}.", "Das ist eine allgemeine Empfehlung."], en: ["That's what it says on heylivo.com.", "You'll find it here: {q}.", "That's general advice."], el: ["Έτσι γράφει το heylivo.com.", "Το γράφει εδώ: {q}.", "Είναι μια γενική συμβουλή."], es: ["Así lo pone en heylivo.com.", "Lo pone aquí: {q}.", "Es un consejo general."], fr: ["C’est écrit sur heylivo.com.", "C’est écrit ici : {q}.", "C’est un conseil général."], it: ["È scritto su heylivo.com.", "È scritto qui: {q}.", "È un consiglio generale."], nl: ["Dat staat op heylivo.com.", "Dat staat hier: {q}.", "Dat is een algemene tip."], pl: ["To jest na heylivo.com.", "To jest tutaj: {q}.", "To ogólna wskazówka."], pt: ["É o que diz heylivo.com.", "Está escrito aqui: {q}.", "É um conselho geral."], tr: ["heylivo.com'da böyle yazıyor.", "Burada yazıyor: {q}.", "Bu genel bir tavsiye."] };
+  var IF_SAY = 0.6, IF_HEALTH = 0.64;
+  var IFQ = { de: "Wenn du „{q}“ meinst: {a}", en: "If you mean “{q}”: {a}", el: "Αν εννοείς «{q}»: {a}", es: "Si te refieres a «{q}»: {a}", fr: "Si vous voulez dire «\u00a0{q}\u00a0» : {a}", it: "Se intendi «{q}»: {a}", nl: "Als je ‘{q}’ bedoelt: {a}", pl: "Jeśli chodzi ci o „{q}”: {a}", pt: "Se quis dizer «{q}»: {a}", tr: "«{q}» demek istiyorsan: {a}" };
   var MEAN = { de: ["Da bin ich mir nicht sicher. Meinst du: „{q}“", "Sonst merke ich mir deine Frage und lerne dazu."], en: ["I'm not quite sure. Do you mean: “{q}”", "Otherwise I'll remember your question and keep learning."], el: ["Δεν είμαι σίγουρο. Μήπως εννοείς: «{q}»", "Αλλιώς κρατάω την ερώτησή σου και μαθαίνω."], es: ["No estoy seguro. ¿Te refieres a: «{q}»", "Si no, me guardo tu pregunta y sigo aprendiendo."], fr: ["Je ne suis pas sûr. Voulez-vous dire : « {q} »", "Sinon, je retiens votre question et je continue d’apprendre."], it: ["Non sono sicuro. Intendi: «{q}»", "Altrimenti mi segno la tua domanda e continuo a imparare."], nl: ["Ik weet het niet zeker. Bedoel je: ‘{q}’", "Anders onthoud ik je vraag en leer ik verder."], pl: ["Nie jestem pewien. Czy chodzi ci o: „{q}”", "W przeciwnym razie zapamiętam twoje pytanie i będę się uczyć."], pt: ["Não tenho a certeza. Quis dizer: «{q}»", "Se não, guardo a sua pergunta e continuo a aprender."], tr: ["Emin değilim. Şunu mu demek istedin: «{q}»", "Değilse sorunu not ediyorum ve öğrenmeye devam ediyorum."] };
   // Hat der Nutzer diese Antwort zu dieser Frage abgelehnt (lernen.js)?
   // Worum geht es im Eintrag? Das Wort, das in den meisten seiner Formulierungen steht ("Reis", nicht "kochen")
@@ -795,7 +799,17 @@
     return best;
   }
   function byNr(i) { var d = data[lang()]; return d && d.list.filter(function (y) { return y.r.i === i; })[0]; }
-  function free(r) { return r && ((root.livoLern && livoLern.blocked("k", r.i)) || barred(r) || (askedNow && root.livoAlltag && livoAlltag.odd(askedNow, r.f, r.a)) || (askedNow && root.livoWoOther && livoWoOther(askedNow, r.f, r.a))) ? null : r; } // odd: "größer als" kommt im Eintrag nicht vor
+  // "Warum hat man Schluckauf?" ist nicht "Was hilft gegen Schluckauf?" (30.12.2026): Wer nach dem Grund fragt, bekommt nur einen Eintrag,
+  // der danach fragt oder einen Grund nennt. Wörtlich im Katalog gilt immer; in der Rückfrage (guess) auch.
+  var ASKWHY = /^(?:(?:und|aber|and|but|και|y|et|e|en|a|ve) )?(?:warum|wieso|weshalb|why|how come|γιατι|por que|pourquoi|perche|waarom|dlaczego|czemu|porque|neden|nicin|niye)(?= )/,
+    CAUSE = /(?:^|[^\p{L}])(?:weil|darum|deshalb|deswegen|daher|dadurch|damit|wegen|denn|liegt|lieg[et]n|kommt von|sorgt|sorgen|because|so that|that's why|that is why|due to|caused?|causes|so it|so they|so the|comes from|makes|γιατί|επειδή|γι' αυτό|γι’ αυτό|έτσι|ώστε|λόγω|φταίει|οφείλεται|porque|por eso|así|debido|para que|causa|se debe|parce|car|donc|c'est pourquoi|ainsi|pour que|à cause|vient de|dû|due|perché|quindi|così|per questo|perciò|dipende|colpa|omdat|daardoor|daarom|want|zodat|door|komt|bo|ponieważ|dlatego|więc|dzięki|przez|aby|żeby|bierze|assim|por isso|deve-se|para|çünkü|bu yüzden|böylece|için|nedeni|yüzünden|sayesinde|olduğundan|diye)(?!\p{L})/iu;
+  var guessing = false;
+  function whyBad(q, r) {
+    var s = simple(q), d = data[lang()];
+    if (guessing || !ASKWHY.test(s) || (d && d.exact[s] === r)) return false;
+    return !r.f.some(function (f) { return ASKWHY.test(simple(f)); }) && !CAUSE.test(r.a);
+  }
+  function free(r) { return r && ((askedNow && whyBad(askedNow, r)) || (root.livoLern && livoLern.blocked("k", r.i)) || barred(r) || (askedNow && root.livoAlltag && livoAlltag.odd(askedNow, r.f, r.a)) || (askedNow && root.livoWoOther && livoWoOther(askedNow, r.f, r.a))) ? null : r; } // odd: "größer als" kommt im Eintrag nicht vor
   // Von vielen abgelehnt (automation/wissen/livo_wissen.mjs schreibt fragen/sperre.json): { de: [["frage", 39]] }
   var ban = null, askedNow = "";
   function barred(r) {
@@ -1021,12 +1035,16 @@
       return r;
     },
     // Nichts gefunden, aber etwas Ähnliches: { t: "… Meinst du: …?", q: Frage für "Ja" }
-    guess: function (text, noted) {
+    guess: function (text, noted) { guessing = true; try { return root.livoKatalog.guess1(text, noted); } finally { guessing = false; } },
+    guess1: function (text, noted) {
       var m = byMl(text), w = dbMl(text), M = MEAN[lang()];
       if (m && !free(m.e)) m = null;
       var by = guess(text), best = m || by ? null : likely(text); // erst die Regeln, dann die wahrscheinlichste Frage
       var g = w && (!m || w.s > m.s) ? w.q : m ? m.e.f[0] : by || (best && best.ask ? best.e.f[0] : ""), no = g && data[lang()] && data[lang()].exact[simple(g)];
       if (no && !free(no)) g = "";
+      // Liegt es nahe genug, kommt die Antwort gleich mit (Nutzer, 30.12.2026: "zu viele Hürden"): "Wenn du … meinst: …"
+      var e = g && data[lang()] && data[lang()].exact[simple(g)], k = e && IFQ[lang()] ? merk(text).filter(function (x) { return x.e === e; })[0] : null, T = typesOf(text, lang());
+      if (k && !k.V && !(T && T.cost) && k.F >= 0 && k.S >= (e.g === "gesundheit" ? IF_HEALTH : IF_SAY) && e.g !== "heylivo") return { t: IFQ[lang()].replace("{q}", g).replace("{a}", e.a), q: g, a: 1 };
       return g && M ? { t: M[0].replace("{q}", g) + (noted ? " " + M[1] : ""), q: g } : null;
     },
     // "Warum?" / "Woher weißt du das?" (talk.js): die Quelle der letzten Antwort

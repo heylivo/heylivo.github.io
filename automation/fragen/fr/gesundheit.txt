@@ -11,7 +11,7 @@
 # Sparkasse | https://www.sparkasse.de/service/karte-sperren.html
 
 63 Combien faut-il boire par jour ?
-~ combien d’eau par jour | litres d’eau par jour | boire assez
+~ combien d’eau par jour | litres d’eau par jour | boire assez | combien d'eau faut-il boire | combien d'eau dois-je boire
 = Un adulte en bonne santé environ 1,5 litre par jour. Plus par forte chaleur et pour le sport.
 > Boire de l’eau | d1
 # AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
@@ -983,7 +983,7 @@
 # gesund.bund.de | https://gesund.bund.de/kleine-fremdkoerper-im-auge
 
 2131 Que faire contre le mal de genou ?
-~ j'ai mal au genou | genou douloureux | exercices pour le genou
+~ j'ai mal au genou | genou douloureux | exercices pour le genou | j'ai mal au genou dans les escaliers | douleur au genou en montant les escaliers
 = Ménagez le genou un peu, puis faites des exercices réguliers pour la cuisse et la hanche. Il est souvent juste surmené. S'il est gonflé, bloqué ou instable, faites-le examiner.
 > Exercices du genou | d2
 # gesund.bund.de | https://gesund.bund.de/vorderer-knieschmerz

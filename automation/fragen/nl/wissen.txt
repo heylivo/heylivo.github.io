@@ -3023,7 +3023,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kakao
 
 2392 Waar komt de tomaat vandaan?
-~ herkomst van de tomaat | is een tomaat fruit | tomaat fruit of groente
+~ herkomst van de tomaat | tomaat fruit of groente
 = Uit Midden- en Zuid-Amerika, in de 16e eeuw kwam ze naar Europa. Volgens de plantkunde is het een bes, in de keuken een groente.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tomate
@@ -12681,5 +12681,143 @@
 1019 Kan ik iets terugbrengen naar de winkel?
 ~ iets ruilen in de winkel | ruilen zonder bon | cadeau ruilen | geld terug in de winkel
 = Is het kapot, dan ja. Vind je het alleen niet mooi, dan beslist de winkel, maar veel winkels ruilen met de bon. Kijk hoe lang dat kan. Online heb je 14 dagen.
+> -
+# Tipp
+
+5424 Hoe red ik een geschifte saus?
+~ saus geschift | mijn saus is geschift | roomsaus geschift | saus redden
+= Haal hem van het vuur. Meng een lepel maizena met koud water of room, roer het erdoor en klop stevig met een garde of staafmixer. Bij hollandaise begin je met een nieuwe eidooier en klop je de saus er langzaam door.
+> -
+# Tipp
+
+5425 Wat helpt tegen angst voor de tandarts?
+~ ik ben bang voor de tandarts | bang voor de tandarts | tandartsangst | angst voor de tandarts
+= Zeg het al bij het maken van de afspraak, veel praktijken nemen dan meer tijd. Begin met alleen een gesprek, spreek een handgebaar af voor pauze en luister naar muziek. Vraag naar verdoving. Bij sterke angst helpt therapie.
+> -
+# Tipp
+
+5426 Hoe blokkeer ik reclame op internet?
+~ hoe blokkeer ik reclame | reclame blokkeren | advertenties blokkeren | adblocker | reclame in browser uitzetten
+= Op de computer met een adblocker als extensie voor je browser. Op de iPhone zijn er apps voor Safari, op Android neem je een browser die het kan, zoals Firefox met een extensie. Installeer ze alleen uit de officiële winkel.
+> -
+# Tipp
+
+5427 Hoe werkt een elektrische fiets?
+~ elektrische fiets | e-bike | wat is een e-bike | hoe werkt een e-bike
+= Een motor met accu helpt je zolang je trapt. Sensoren meten hoe hard je trapt. In de EU helpt hij tot 25 km/u met hoogstens 250 watt, dan geldt hij als gewone fiets. Met één lading kom je vaak 40 tot 100 km ver.
+> -
+# Tipp
+
+5428 Wanneer gaat een kind naar school?
+~ vanaf welke leeftijd naar school | hoe oud naar de basisschool | wanneer mag mijn kind naar school | leerplicht vanaf
+= In Nederland mag je kind naar de basisschool vanaf de vierde verjaardag. Verplicht is het vanaf de eerste dag van de maand na de vijfde verjaardag. In België begint de leerplicht ook met vijf jaar. Schrijf je kind ruim op tijd in.
+> -
+# Wikipedia | https://nl.wikipedia.org/wiki/Leerplicht
+
+1708 Hoe maak ik het uit?
+~ het uitmaken | hoe maak ik het uit met mijn vriend | hoe maak ik het uit met mijn vriendin | ik wil het uitmaken | relatie beëindigen
+= Persoonlijk, rustig en duidelijk, niet via een bericht. Zeg eerlijk dat het voor jou voorbij is, zonder verwijten en zonder valse hoop. Ben je bang voor je partner, zoek dan eerst hulp, in Nederland via 0800 2000.
+> -
+# Tipp
+
+4138 Hoeveel verdien je in een beroep?
+~ wat verdient een elektricien | wat verdient een leraar | wat verdient een verpleegkundige | wat verdient een politieagent | wat verdient een arts | wat verdient een loodgieter | wat verdient een kok | wat verdient een buschauffeur | salarissen vergelijken
+= Dat hangt af van plaats, ervaring en werkgever. In de cao staat per functie het loon dat je minstens krijgt. Vacatures met een salaris erbij geven je ook een goed beeld.
+> -
+# Tipp
+
+5429 Wat doe ik als buren klagen over mijn kinderen?
+~ de buurman klaagt over mijn kinderen | geluid van kinderen buren | mijn kinderen zijn te luid voor de buren | klacht over spelende kinderen
+= Blijf vriendelijk en ga in gesprek. Normaal geluid van kinderen hoort bij het leven. Spreek rustige tijden af, bijvoorbeeld 's avonds. Kleden en zachte sloffen helpen veel.
+> -
+# Tipp
+
+5430 Mag mijn baas me bellen in de vakantie?
+~ mijn baas belt me in mijn vakantie | moet ik bereikbaar zijn in de vakantie | moet ik mail lezen in de vakantie | bereikbaar zijn tijdens vakantie
+= Hij mag het proberen, maar vakantie is om uit te rusten en je hoeft meestal niet te antwoorden. Kijk ook in je contract of cao. Zeg vooraf wie je vervangt en stel een automatisch antwoord in.
+> -
+# Tipp
+
+5431 Hoe huur ik een auto in het buitenland?
+~ auto huren in het buitenland | wat heb ik nodig om een auto te huren | vanaf welke leeftijd auto huren
+= Je hebt je rijbewijs, legitimatie en meestal een creditcard op je eigen naam nodig voor de borg. Buiten de EU vaak ook een internationaal rijbewijs. Vaak moet je 21 zijn. Maak foto's bij ophalen en terugbrengen.
+> -
+# Tipp
+
+5432 Mag ik 's nachts douchen?
+~ laat douchen buren | douchen na 10 uur | douchen in de nacht
+= Meestal wel, kort douchen hoort bij gewoon wonen. Houd het voor de buren kort en doe de deur dicht. De wasmachine stoort 's nachts meer, bewaar die voor de ochtend.
+> -
+# Tipp
+
+5433 Wat moet er in een huurcontract staan?
+~ huurcontract waar op letten | huurcontract inhoud | waar let ik op bij een huurcontract | huurcontract tekenen
+= Namen, adres, begin en duur, kale huur, servicekosten, borg, opzegging en wie kleine reparaties doet. Let op huurverhoging en huisdieren. Laat gebreken opschrijven voordat je tekent.
+> -
+# Tipp
+
+5434 Hoe krijg ik een vlek uit het tapijt?
+~ tapijtvlek | vlek in het vloerkleed | vlek uit vloerkleed
+= Dep meteen met een doek, niet wrijven. Dep dan met lauw water en een beetje afwasmiddel, dep na met schoon water en druk droog. Test eerst op een plek die je niet ziet.
+> -
+# Tipp
+
+5435 Hoe kan ik sneller lezen?
+~ sneller leren lezen | snellezen | een boek sneller lezen
+= Ga met je vinger of een pen langs de regel, dat houdt het tempo erin. Lees groepjes woorden en spring niet terug. Oefen tien minuten per dag. Lees moeilijke teksten langzamer, anders onthoud je weinig.
+> -
+# Tipp
+
+5436 Wat doet een notaris?
+~ waarvoor heb je een notaris nodig | wanneer naar de notaris | notaris
+= Een notaris legt belangrijke afspraken officieel vast en is onpartijdig. Je hebt er een nodig voor het kopen van een huis, een testament en huwelijkse voorwaarden. De prijzen verschillen, dus vergelijk.
+> -
+# Tipp
+
+5437 Waarom krijg je de hik?
+~ waardoor krijg je de hik | waar komt de hik vandaan | waarom heb ik de hik
+= Je middenrif trekt plots samen, je zuigt lucht naar binnen en je stembanden klappen dicht: dat is de ‘hik’. Vaak komt het door snel eten, prik, alcohol, iets heel kouds of spanning. Meestal gaat het vanzelf over.
+> -
+# Tipp
+
+5438 Waarom moet je huilen van uien?
+~ waarom prikken uien in je ogen | waarom tranen je ogen van uien
+= Bij het snijden komt een gas vrij. Dat prikt in je ogen, daarom spoelen tranen het weg. Met een scherp mes en een koude ui komt er minder vrij.
+> -
+# Tipp
+
+5439 Is een tomaat fruit of groente?
+~ is tomaat een groente | is een tomaat fruit
+= Allebei: volgens de plantkunde is het een vrucht, een bes. In de keuken en de winkel telt hij als groente. Hetzelfde geldt voor komkommer, paprika en pompoen.
+> -
+# Tipp
+
+5440 Wat is een pandemie?
+~ betekenis pandemie | verschil epidemie en pandemie
+= Een ziekte die zich over veel landen of de hele wereld verspreidt, zoals corona vanaf 2020. Blijft ze in één gebied, dan heet het een epidemie.
+> -
+# Tipp
+
+5441 Waar staat PDF voor?
+~ wat betekent pdf | wat is een pdf
+= PDF staat voor ‘Portable Document Format’, dus draagbaar document. Het bestand ziet er op elk apparaat hetzelfde uit en is makkelijk te sturen en te printen.
+> -
+# Tipp
+
+5442 Waar staat WWW voor?
+~ wat betekent www | world wide web
+= WWW staat voor ‘World Wide Web’, wereldwijd web. Het zijn alle webpagina's die naar elkaar linken. Tim Berners-Lee bedacht het in 1989 bij CERN.
+> -
+# Tipp
+
+5443 Waar staat USA voor?
+~ wat betekent usa | waar staat vs voor
+= USA staat voor ‘United States of America’, de Verenigde Staten van Amerika. Het zijn 50 staten en de hoofdstad is Washington.
+> -
+# Tipp
+
+5444 Hoeveel seconden heeft een minuut?
+~ seconden in een minuut | hoeveel seconden zitten er in een minuut | hoeveel seconden is een minuut
+= 60 seconden. Een uur heeft er 3.600 en een dag 86.400.
 > -
 # Tipp

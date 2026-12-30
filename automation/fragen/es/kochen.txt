@@ -515,7 +515,7 @@
 # Tipp
 
 459 ¿Cómo corto cebollas sin llorar?
-~ la cebolla me hace llorar | picar cebolla | por qué lloramos al cortar cebolla
+~ la cebolla me hace llorar | picar cebolla
 = Usa un cuchillo muy afilado y pon la cebolla antes un rato en la nevera. Deja la raíz hasta el final y respira por la boca.
 > Afilar los cuchillos | m2
 # Tipp
@@ -2255,7 +2255,7 @@
 # Tipp
 
 1180 ¿Cómo hago un pan casero?
-~ receta de pan casero | preparar pan casero | pan casero casero | ingredientes para pan casero | receta de pan en casa | hacer pan en casa
+~ receta de pan casero | preparar pan casero | pan casero casero | ingredientes para pan casero | receta de pan en casa | hacer pan en casa | cómo se hace el pan | cómo hacer pan
 = Mezcla 500 gramos de harina, 350 mililitros de agua templada, un sobre de levadura seca y dos cucharaditas de sal. Deja que suba una hora y hornea a 220 grados unos 40 minutos. Si suena hueco por abajo, está hecho.
 > Comprar harina y levadura | i1
 # Tipp

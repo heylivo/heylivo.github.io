@@ -12254,7 +12254,7 @@
 # Tu Europa | https://europa.eu/youreurope
 
 1277 ¿Cuándo me devuelven la fianza?
-~ devolución de la fianza | el casero no me devuelve la fianza | plazo para devolver la fianza
+~ devolución de la fianza | el casero no me devuelve la fianza | plazo para devolver la fianza | cómo recupero la fianza | recuperar la fianza del piso
 = En España, en un mes desde que entregas las llaves; después el dinero genera intereses. Haz fotos del piso vacío y pide por escrito el detalle si te descuentan algo.
 > -
 # BOE, Ley de Arrendamientos Urbanos | https://www.boe.es
@@ -12628,5 +12628,143 @@
 1019 ¿Puedo devolver algo que compré en una tienda?
 ~ puedo devolver algo que compré | devolver un regalo | devolver sin ticket | cambiar un regalo
 = Si está defectuoso, sí. Si solo no te gusta, lo decide la tienda, aunque muchas lo aceptan con el ticket. Mira el plazo en el recibo. Por internet tienes 14 días.
+> -
+# Tipp
+
+5424 ¿Cómo arreglo una salsa cortada?
+~ se me ha cortado la salsa | salsa cortada | recuperar una salsa cortada | la nata se ha cortado
+= Apártala del fuego. Mezcla una cucharada de maicena con agua fría o nata, échala y bate fuerte con varillas o batidora. Si es holandesa, empieza con una yema nueva y ve añadiendo la salsa poco a poco.
+> -
+# Tipp
+
+5425 ¿Qué ayuda contra el miedo al dentista?
+~ tengo miedo al dentista | miedo al dentista | me da miedo ir al dentista | fobia al dentista
+= Dilo ya al pedir la cita, muchas clínicas se toman entonces más tiempo. Empieza solo con una charla, acordad una señal para parar y ponte música. Pregunta por anestesia o sedación. Si el miedo es fuerte, ayuda la terapia.
+> -
+# Tipp
+
+5426 ¿Cómo bloqueo la publicidad en internet?
+~ cómo bloqueo la publicidad | bloquear anuncios | bloqueador de anuncios | quitar anuncios del navegador | adblock
+= En el ordenador, con una extensión que bloquea anuncios en el navegador. En iPhone hay aplicaciones para Safari; en Android, un navegador que lo permita, como Firefox con extensión. Instálalas solo desde la tienda oficial.
+> -
+# Tipp
+
+5427 ¿Cómo funciona una bicicleta eléctrica?
+~ bicicleta eléctrica | bici eléctrica | qué es una e-bike | cómo funciona una e-bike
+= Un motor con batería te ayuda mientras pedaleas. Unos sensores miden la fuerza que haces. En la UE ayuda hasta 25 km/h y con 250 vatios como máximo; así cuenta como bici normal. Una carga suele dar para 40 a 100 km.
+> -
+# Tipp
+
+5428 ¿A qué edad empieza un niño el colegio?
+~ a qué edad empieza el colegio | cuándo empieza primaria | a qué edad es obligatorio el colegio | edad para ir al colegio
+= En España, primaria empieza en el año en que el niño cumple seis, y desde entonces es obligatorio. La mayoría entra ya a los tres en infantil, que es gratuita y voluntaria. La solicitud suele hacerse en primavera.
+> -
+# administracion.gob.es | https://administracion.gob.es/pag_Home/Tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/sistema-educativo/primaria
+
+1708 ¿Cómo rompo con mi pareja?
+~ cómo dejo a mi novio | cómo dejo a mi novia | quiero romper con mi pareja | terminar una relación | cómo corto con mi novio
+= En persona, con calma y claridad, no por mensaje. Di con sinceridad que para ti se ha acabado, sin reproches y sin dar falsas esperanzas. Si tienes miedo de tu pareja, pide ayuda antes, en España en el 016.
+> -
+# Tipp
+
+4138 ¿Cuánto se gana en una profesión?
+~ cuánto gana un electricista | cuánto gana un profesor | cuánto gana una enfermera | cuánto gana un policía | cuánto gana un médico | cuánto gana un fontanero | cuánto gana un cocinero | cuánto gana un conductor de autobús | comparar sueldos
+= Depende del lugar, la experiencia y la empresa. Mira el convenio colectivo del sector, ahí está el sueldo mínimo de cada puesto. Las ofertas de empleo que indican salario también te dan una buena idea.
+> -
+# Tipp
+
+5429 ¿Qué hago si los vecinos se quejan de mis hijos?
+~ el vecino se queja de mis hijos | mis hijos hacen ruido y el vecino se queja | quejas por ruido de niños | los niños molestan a los vecinos
+= Mantén la calma y habla con ellos. El ruido normal de los niños forma parte de la vida. En las horas de descanso, mejor juegos tranquilos. Las alfombras y las zapatillas blandas ayudan mucho.
+> -
+# Tipp
+
+5430 ¿Puede mi jefe llamarme en vacaciones?
+~ mi jefe me llama en vacaciones | tengo que contestar en vacaciones | mi jefe me escribe en vacaciones | derecho a la desconexión
+= En España tienes derecho a la desconexión digital: fuera del trabajo y en vacaciones no tienes que contestar. Deja dicho antes quién te sustituye y pon una respuesta automática en el correo.
+> -
+# Tipp
+
+5431 ¿Cómo alquilo un coche en el extranjero?
+~ alquilar coche en el extranjero | qué necesito para alquilar un coche | edad mínima para alquilar un coche | alquilar un coche en vacaciones
+= Necesitas carné de conducir, documento de identidad y casi siempre una tarjeta de crédito a tu nombre para la fianza. Fuera de la UE, a menudo también el permiso internacional. Muchas piden 21 años. Haz fotos al recoger y al devolver.
+> -
+# Tipp
+
+5432 ¿Puedo ducharme por la noche?
+~ ducharse tarde vecinos | ducha después de las 11 | ducharse de madrugada
+= Normalmente sí, una ducha corta es algo normal. Por los vecinos, hazla breve y cierra la puerta. La lavadora de noche molesta más, déjala para la mañana.
+> -
+# Tipp
+
+5433 ¿Qué debe tener un contrato de alquiler?
+~ contrato de alquiler qué mirar | qué mirar antes de firmar el alquiler | qué pone en un contrato de alquiler | contrato de alquiler
+= Nombres, dirección, inicio y duración, renta, fianza, gastos, preaviso y quién paga las reparaciones. Fíjate en subidas, mascotas y comisiones. Que anoten los desperfectos antes de firmar.
+> -
+# Tipp
+
+5434 ¿Cómo quito una mancha de la alfombra?
+~ mancha en la alfombra | quitar manchas de la alfombra | se ha manchado la alfombra | mancha en la moqueta
+= Sécala enseguida a toques con un paño, sin frotar. Luego aplica agua tibia con un poco de lavavajillas, repasa con agua limpia y aprieta para secar. Prueba antes en una parte que no se vea.
+> -
+# Tipp
+
+5435 ¿Cómo puedo leer más rápido?
+~ aprender a leer más rápido | lectura rápida | leer un libro más rápido
+= Pasa el dedo o un lápiz por la línea, así mantienes el ritmo. Lee grupos de palabras y no vuelvas atrás. Practica diez minutos al día. En textos difíciles ve más despacio, o recordarás poco.
+> -
+# Tipp
+
+5436 ¿Qué hace un notario?
+~ para qué sirve un notario | cuándo necesito un notario | notario
+= Da fe de documentos importantes y aconseja a las dos partes por igual. Lo necesitas, por ejemplo, para comprar una casa, hacer testamento o dar un poder. Las tarifas las fija el Estado.
+> -
+# Tipp
+
+5437 ¿Por qué tenemos hipo?
+~ por qué me da hipo | qué causa el hipo | por qué tengo hipo
+= El diafragma se contrae de golpe, entra aire y las cuerdas vocales se cierran: de ahí el «hip». Suele venir por comer deprisa, el gas, el alcohol, algo muy frío o los nervios. Casi siempre se va solo.
+> -
+# Tipp
+
+5438 ¿Por qué lloramos al cortar cebolla?
+~ por qué lloramos con la cebolla | por qué la cebolla hace llorar
+= Al cortarla sale un gas. Irrita los ojos y por eso las lágrimas lo lavan. Con un cuchillo afilado y la cebolla fría sale menos.
+> -
+# Tipp
+
+5439 ¿El tomate es fruta o verdura?
+~ el tomate es una fruta | es el tomate una verdura
+= Las dos cosas: en botánica es un fruto, una baya. En la cocina y en la tienda cuenta como verdura. Pasa lo mismo con el pepino, el pimiento y la calabaza.
+> -
+# Tipp
+
+5440 ¿Qué es una pandemia?
+~ significado de pandemia | diferencia entre epidemia y pandemia
+= Una enfermedad que se extiende por muchos países o por todo el mundo, como la covid desde 2020. Si se queda en una zona, se llama epidemia.
+> -
+# Tipp
+
+5441 ¿Qué significa PDF?
+~ qué es un pdf | siglas pdf
+= PDF significa «Portable Document Format», es decir, documento portátil. El archivo se ve igual en cualquier aparato y es fácil de enviar e imprimir.
+> -
+# Tipp
+
+5442 ¿Qué significa WWW?
+~ qué es www | world wide web
+= WWW significa «World Wide Web», red mundial. Son todas las páginas enlazadas entre sí. La inventó Tim Berners-Lee en 1989 en el CERN.
+> -
+# Tipp
+
+5443 ¿Qué significa USA?
+~ qué significa ee uu | siglas usa
+= USA significa «United States of America», en español Estados Unidos de América. Tiene 50 estados y la capital es Washington.
+> -
+# Tipp
+
+5444 ¿Cuántos segundos tiene un minuto?
+~ segundos en un minuto | cuántos segundos hay en un minuto
+= 60 segundos. Una hora tiene 3.600 y un día 86.400.
 > -
 # Tipp

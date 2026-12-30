@@ -128,8 +128,28 @@
     return norm([].concat(fs || [], a || "").join(" ")).indexOf(stem) < 0;
   }
   // Verhörtes und doppelt Gesagtes. Deutsch gilt immer (auch in der griechischen App deutsch gefragt)
+  // "Hey Livo" schreibt die Spracherkennung als "Hey Lieber", "Hi Libro", "Hai Lifo", "Heilivo", "Hey Leave oh" … (Nutzer, 30.12.2026):
+  // Nach einem Gruß gilt alles, was wie Livo klingt. Ohne Gruß nur in "Was kann / Was ist / Wer ist …" und nur bei Wörtern, die sonst nichts heißen
+  var HEY = "(?:hey|hei|hej|hai|haie|hay|hi|he|hé|ei|ey|hei|high|heile|heil|hallo|hello|hola|ola|olá|ciao|hoi|cześć|selam|merhaba|χέι|χει|έι|γεια)",
+    LIKE = "(?:(?!lebt|liebt|liebe gr|live|leben|lives)l[iíeéy]{1,2}[vwbf][a-zäöüéó]{0,3}|l(?:i|ie|ee|y) ?[vw]oh?|leave oh?|lidl|lido|leo|lilo|lio|livio|liv|λ[ιίεέ]ι?[βπ][οόωα]ς?|λέων?)",
+    SURE = "(?:livio|liwo|lifo|libo|lievo|liewo|livo|livoh|leevo|lieber|λίβο|λιβο)";
+  function name(t) {
+    t = t.replace(new RegExp("(^|\\s)" + HEY + "[\\s,-]+" + LIKE + "(?=[\\s?!.,]|$)", "gi"), "$1Hey Livo");
+    t = t.replace(/(^|\s)(?:hey|hei|hai|hay|he|hi|ei|ay|hal)l(?:i|ie|ee|y|e)[vwbf]oh?(?=[\s?!.,]|$)/gi, function (m, a) { return /heylivo/i.test(m) ? m : a + "Hey Livo"; });
+    return t.replace(new RegExp("^((?:was kann|was macht|was ist|wer ist|wie funktioniert|what can|what does|what is|who is|τι κάνει|τι είναι|τι μπορεί να κάνει|qué es|qué puede hacer|qui est|que fait|que peut faire|cosa fa|cos'è|cosa può fare|chi è|wat kan|wat is|wat doet|co potrafi|co to jest|kim jest|o que é|o que faz|quem é)\\s+)" + SURE + "(?=[\\s?!.,]|$)", "i"), "$1Livo");
+  }
   function klar(text) {
-    var t = String(text);
+    var t = name(String(text)).replace(/^(was (?:kann|macht|ist)|wie funktioniert|wofür ist)\s+(?:diese|dieser|die|der)abb?(?=\s|[?!.,]|$)/i, "$1 die App"); // "Was kann dieseab?"
+    t = t.replace(/^wer (?:ist|bist)(?: denn)? (?:hey )?livo(?=\s*[?!.]*$)/i, "Wer bist du").replace(/^who is (?:hey )?livo(?=\s*[?!.]*$)/i, "Who are you");
+    // "Kannst du mir sagen, wo der Eiffelturm steht?" -> "Wo steht der Eiffelturm?" (30.12.2026): Nebensatz wieder als Frage, auch Englisch
+    t = t.replace(/^(?:bitte )?(?:kannst|könntest|kannste) du (?:mir )?(?:bitte )?(?:mal )?(?:sagen|erklären|verraten),?\s+(.+)$|^(?:weißt|weisst) du(?: vielleicht| zufällig)?,?\s+(.+)$|^sag (?:mir )?(?:mal |bitte )?,?\s*(.+)$/i, function (m, x, y, z) {
+      var q = x || y || z, n = /^((?:wie ?viele? \S+|wie (?:hoch|groß|alt|lange|lang|weit|schwer|teuer|schnell|tief|oft)|welche[rsn]? \S+|woher|warum|wieso|wer|wie|wann|was|wo))\s+(.+?)\s+(ist|sind|war|waren|heißt|heißen|liegt|liegen|steht|stehen|hat|haben|gibt|kommt|kommen|wohnt|kostet|kosten|dauert|wird|macht|bedeutet|lebt|leben|funktioniert|geht|schreibt|entsteht|wächst|wiegt|beginnt|endet)\s*[?.!]*$/i.exec(q);
+      return !n || /^(?:ich|mein|meine|meinen)(?=\s|$)/i.test(n[2]) ? m : n[1].charAt(0).toUpperCase() + n[1].slice(1) + " " + n[3] + " " + n[2] + "?";
+    });
+    t = t.replace(/^(?:can|could) you (?:please )?tell me,?\s+(.+)$|^do you know,?\s+(.+)$/i, function (m, x, y) {
+      var n = /^((?:where|who|what|when|how (?:high|tall|big|old|long|far|heavy|deep)))\s+(.+?)\s+(is|are|was|were)(\s+(?:in|on|from|made of|called)(?:\s.+)?)?\s*[?.!]*$/i.exec(x || y);
+      return !n || /^(?:i|my)(?=\s|$)/i.test(n[2]) ? m : n[1].charAt(0).toUpperCase() + n[1].slice(1) + " " + n[3] + " " + n[2] + (n[4] || "") + "?";
+    });
     t = t.replace(/(^|\s)((?:[^\s\d]+\s+){1,4}[^\s\d]+)\s+\2(?=\s|$)/i, "$1$2").replace(/^(was|wie|wo|wer|wann|what|how|where|who|when|qué|que|come|dove|hoe|waar|jak|gdzie|como|onde|nasıl|τι|πώς|πού|πότε)\s+\1(?=\s)/i, "$1");
     t = t.replace(/(^|\s)(?:diese[rs]?|die|deine|meine)\s+applikation(?=\s|[?!.,]|$)/gi, "$1diese App").replace(/(^|\s)applikation(?=\s|[?!.,]|$)/gi, "$1App");
     t = t.replace(/(^was (?:kann|macht)\s+(?:alles\s+)?)(?:diese[rsn]?|die|der|deine[rn]?|meine[rn]?)\s+abb?(\s+alles)?(\s*[?!.]*)$/i, "$1die App$2$3").replace(/^(was kann) diese[rs]?(\s*[?!.]*)$/i, "$1 die App$2").replace(/(^|\s)dieser App(?=\s*[?!.]*$)/i, "$1die App");

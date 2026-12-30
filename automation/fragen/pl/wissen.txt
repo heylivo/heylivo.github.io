@@ -3023,7 +3023,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kakao
 
 2392 Skąd pochodzi pomidor?
-~ pochodzenie pomidora | czy pomidor to owoc | pomidor owoc czy warzywo
+~ pochodzenie pomidora | pomidor owoc czy warzywo
 = Z Ameryki Środkowej i Południowej, do Europy trafił w XVI wieku. W botanice to jagoda, w kuchni warzywo.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tomate
@@ -11018,7 +11018,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gluten
 
 1717 Co robić, gdy moje dziecko jest prześladowane w szkole?
-~ przemoc w szkole | mobbing w szkole | dokuczają mojemu dziecku
+~ przemoc w szkole | mobbing w szkole | dokuczają mojemu dziecku | moje dziecko jest gnębione w szkole | dziecko gnębione w szkole | moje dziecko jest prześladowane
 = Wysłuchaj dziecka, uwierz mu i zapiszcie, co i kiedy się stało. Potem porozmawiaj z wychowawcą, nie z innymi rodzicami. Pochwal dziecko, że o tym mówi, i zapytaj, co zrobi szkoła.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Nummer_gegen_Kummer
@@ -11168,7 +11168,7 @@
 # Sperr-Notruf | https://www.sperr-notruf.de/
 
 5190 Dlaczego jestem ciągle zmęczony?
-~ ciągle zmęczony | ciągle zmęczona | zmęczenie cały dzień | jestem wiecznie zmęczony | jak mieć więcej energii
+~ ciągle zmęczony | ciągle zmęczona | zmęczenie cały dzień | jestem wiecznie zmęczony | jak mieć więcej energii | jestem ciągle zmęczony | wciąż jestem zmęczony
 = Często to za mało snu lub zły sen, mało ruchu, stres albo za mało picia. Codziennie wychodź na światło i kładź się o stałej porze. Jeśli trwa to ponad cztery tygodnie, zrób badanie krwi.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Müdigkeit
@@ -12293,7 +12293,7 @@
 # UOKiK | https://uokik.gov.pl
 
 1277 Kiedy dostanę zwrot kaucji za mieszkanie?
-~ kiedy dostanę zwrot kaucji | zwrot kaucji za mieszkanie | właściciel nie oddaje kaucji
+~ kiedy dostanę zwrot kaucji | zwrot kaucji za mieszkanie | właściciel nie oddaje kaucji | jak odzyskać kaucję | odzyskanie kaucji | odzyskać kaucję od właściciela
 = W Polsce w ciągu miesiąca od opróżnienia mieszkania, po odjęciu zaległości i szkód. Zrób zdjęcia i spisz protokół zdawczy. Jeśli nie płaci, wyślij pisemne wezwanie.
 > -
 # Ustawa o ochronie praw lokatorów | https://isap.sejm.gov.pl
@@ -12667,5 +12667,143 @@
 1019 Czy mogę zwrócić towar kupiony w sklepie?
 ~ zwrot w sklepie stacjonarnym | wymiana prezentu | zwrot bez paragonu | oddać rzecz do sklepu
 = Wadliwy możesz reklamować przez dwa lata. Jeśli po prostu ci się nie podoba, decyduje sklep, ale wiele przyjmuje zwroty z paragonem. Przy zakupach online masz 14 dni.
+> -
+# Tipp
+
+5424 Jak uratować zwarzony sos?
+~ sos się zwarzył | zwarzony sos | śmietana się zwarzyła w sosie | uratować sos
+= Zdejmij go z ognia. Wymieszaj łyżkę skrobi z zimną wodą lub śmietanką, wlej i mocno ubij trzepaczką albo zblenduj. Przy sosie holenderskim weź nowe żółtko i powoli wlewaj do niego sos, cały czas ubijając.
+> -
+# Tipp
+
+5425 Co pomaga na strach przed dentystą?
+~ boję się dentysty | strach przed dentystą | boję się iść do dentysty | dentofobia
+= Powiedz o tym już przy umawianiu wizyty, wiele gabinetów da ci więcej czasu. Zacznij od samej rozmowy, ustalcie znak na przerwę i słuchaj muzyki. Zapytaj o znieczulenie lub sedację. Przy silnym lęku pomaga terapia.
+> -
+# Tipp
+
+5426 Jak zablokować reklamy w internecie?
+~ jak zablokować reklamy | blokowanie reklam | bloker reklam | adblock | wyłączyć reklamy w przeglądarce
+= Na komputerze zainstaluj w przeglądarce rozszerzenie blokujące reklamy. Na iPhonie są aplikacje do Safari, na Androidzie przeglądarka, która to umie, na przykład Firefox z rozszerzeniem. Pobieraj tylko z oficjalnego sklepu.
+> -
+# Tipp
+
+5427 Jak działa rower elektryczny?
+~ rower elektryczny | co to jest e-bike | jak działa e-bike
+= Silnik z baterią pomaga, gdy pedałujesz. Czujniki mierzą, jak mocno naciskasz. W UE pomaga do 25 km/h i ma najwyżej 250 watów, wtedy liczy się jak zwykły rower. Jedno ładowanie starcza często na 40 do 100 km.
+> -
+# Tipp
+
+5428 Kiedy dziecko idzie do szkoły?
+~ w jakim wieku dziecko idzie do szkoły | od ilu lat szkoła | obowiązek szkolny | kiedy do pierwszej klasy | sześciolatek do szkoły
+= W Polsce obowiązek szkolny zaczyna się w roku, w którym dziecko kończy siedem lat. Sześciolatek chodzi do zerówki, a na wniosek rodziców może też iść do pierwszej klasy. Zapisy są zwykle na przełomie zimy i wiosny.
+> -
+# infor.pl | https://www.infor.pl/prawo/dziecko-i-prawo/slownik/89403,Obowiazek-szkolny.html
+
+1708 Jak zerwać z kimś?
+~ jak zerwać z chłopakiem | jak zerwać z dziewczyną | chcę zerwać | jak zakończyć związek | jak odejść od partnera
+= Osobiście, spokojnie i jasno, nie przez wiadomość. Powiedz szczerze, że dla ciebie to koniec, bez wyrzutów i bez fałszywej nadziei. Jeśli boisz się partnera, najpierw poszukaj pomocy, w Polsce pod 800 120 002.
+> -
+# Tipp
+
+4138 Ile się zarabia w danym zawodzie?
+~ ile zarabia elektryk | ile zarabia nauczyciel | ile zarabia pielęgniarka | ile zarabia policjant | ile zarabia lekarz | ile zarabia hydraulik | ile zarabia kucharz | ile zarabia kierowca autobusu | porównanie zarobków
+= To zależy od miejsca, doświadczenia i pracodawcy. Sprawdź oferty pracy z podaną pensją i zapytaj ludzi z branży. Szybko zobaczysz, jaka kwota jest typowa w twojej okolicy.
+> -
+# Tipp
+
+5429 Co zrobić, gdy sąsiedzi skarżą się na moje dzieci?
+~ sąsiad skarży się na moje dzieci | hałas dzieci a sąsiedzi | dzieci są za głośno | sąsiad narzeka na dzieci
+= Zachowaj spokój i porozmawiaj z nimi. Zwykły hałas dzieci to część życia. W czasie ciszy nocnej lepsze są spokojne zabawy. Bardzo pomagają dywany i miękkie kapcie.
+> -
+# Tipp
+
+5430 Czy szef może dzwonić do mnie na urlopie?
+~ czy szef może dzwonić na urlopie | czy muszę odbierać telefon na urlopie | szef dzwoni na urlopie | odwołanie z urlopu
+= Urlop jest na odpoczynek i zwykle nie musisz odbierać. W Polsce pracodawca może cię odwołać z urlopu tylko z ważnego, nagłego powodu i musi zwrócić koszty. Ustal wcześniej, kto cię zastępuje.
+> -
+# Tipp
+
+5431 Jak wynająć samochód za granicą?
+~ wynajem samochodu za granicą | co jest potrzebne do wynajęcia auta | od ilu lat można wynająć samochód | wynajem auta na wakacjach
+= Potrzebujesz prawa jazdy, dokumentu i zwykle karty kredytowej na swoje nazwisko do kaucji. Poza UE często też międzynarodowego prawa jazdy. Wiele firm wymaga 21 lat. Zrób zdjęcia auta przy odbiorze i zwrocie.
+> -
+# Tipp
+
+5432 Czy mogę brać prysznic w nocy?
+~ prysznic po 22 | kąpiel w nocy sąsiedzi | prysznic w czasie ciszy nocnej
+= Zwykle tak, krótki prysznic to normalna rzecz. Ze względu na sąsiadów zrób to szybko i zamknij drzwi. Pralka w nocy przeszkadza bardziej, zostaw ją na rano.
+> -
+# Tipp
+
+5433 Co powinna zawierać umowa najmu?
+~ umowa najmu na co zwrócić uwagę | umowa wynajmu mieszkania | co sprawdzić przed podpisaniem umowy najmu | co jest w umowie najmu
+= Dane obu stron, adres, początek i czas trwania, czynsz, opłaty, kaucję, wypowiedzenie i kto płaci za naprawy. Zwróć uwagę na podwyżki i zwierzęta. Przed podpisem spiszcie protokół z usterkami.
+> -
+# Tipp
+
+5434 Jak usunąć plamę z dywanu?
+~ plama na dywanie | plama z dywanu | czym wyczyścić plamę na dywanie
+= Od razu osusz szmatką, nie trzyj. Potem przykładaj letnią wodę z odrobiną płynu do naczyń, przemyj czystą wodą i dociśnij do sucha. Najpierw sprawdź w niewidocznym miejscu.
+> -
+# Tipp
+
+5435 Jak czytać szybciej?
+~ szybkie czytanie | nauczyć się szybciej czytać | czytać szybciej książki
+= Prowadź palec lub długopis wzdłuż linijki, to trzyma tempo. Czytaj grupy słów i nie wracaj wzrokiem. Ćwicz dziesięć minut dziennie. Trudne teksty czytaj wolniej, inaczej mało zapamiętasz.
+> -
+# Tipp
+
+5436 Co robi notariusz?
+~ do czego potrzebny jest notariusz | kiedy iść do notariusza | notariusz
+= Sporządza i poświadcza ważne umowy i jest neutralny. Potrzebujesz go na przykład przy zakupie mieszkania, darowiźnie nieruchomości, testamencie i pełnomocnictwie. Zapytaj wcześniej o koszty i dokumenty.
+> -
+# Tipp
+
+5437 Dlaczego mamy czkawkę?
+~ skąd się bierze czkawka | dlaczego mam czkawkę | co powoduje czkawkę
+= Przepona nagle się kurczy, wciągasz powietrze, a struny głosowe się zamykają, stąd ten dźwięk. Często winne są szybkie jedzenie, gazowane napoje, alkohol, coś zimnego lub emocje. Zwykle mija sama.
+> -
+# Tipp
+
+5438 Dlaczego płaczemy przy krojeniu cebuli?
+~ dlaczego płaczemy przy cebuli | dlaczego cebula szczypie w oczy
+= Przy krojeniu uwalnia się gaz. Drażni oczy, dlatego łzy go wypłukują. Ostry nóż i zimna cebula uwalniają go mniej.
+> -
+# Tipp
+
+5439 Czy pomidor to owoc czy warzywo?
+~ czy pomidor to warzywo | czy pomidor to owoc
+= Jedno i drugie: w botanice to owoc, dokładnie jagoda. W kuchni i w sklepie liczy się jako warzywo. Tak samo jest z ogórkiem, papryką i dynią.
+> -
+# Tipp
+
+5440 Co to jest pandemia?
+~ pandemia znaczenie | różnica między epidemią a pandemią
+= Choroba, która rozprzestrzenia się na wiele krajów lub cały świat, jak covid od 2020 roku. Jeśli zostaje w jednym regionie, to epidemia.
+> -
+# Tipp
+
+5441 Co oznacza PDF?
+~ co to jest pdf | co znaczy pdf
+= PDF to „Portable Document Format”, czyli przenośny dokument. Plik wygląda tak samo na każdym urządzeniu i łatwo go wysłać i wydrukować.
+> -
+# Tipp
+
+5442 Co oznacza WWW?
+~ co znaczy www | world wide web
+= WWW to „World Wide Web”, ogólnoświatowa sieć. To wszystkie strony połączone linkami. Wymyślił ją Tim Berners-Lee w 1989 roku w CERN.
+> -
+# Tipp
+
+5443 Co oznacza USA?
+~ co znaczy usa | skrót usa
+= USA to „United States of America”, czyli Stany Zjednoczone Ameryki. Mają 50 stanów, a stolicą jest Waszyngton.
+> -
+# Tipp
+
+5444 Ile sekund ma minuta?
+~ ile sekund w minucie | ile sekund to minuta
+= 60 sekund. Godzina ma ich 3600, a doba 86 400.
 > -
 # Tipp

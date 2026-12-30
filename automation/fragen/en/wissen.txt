@@ -77,7 +77,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Marianengraben
 
 1315 What is the highest mountain in the world?
-~ tallest mountain in the world | how high is mount everest | highest mountain | mount everest height
+~ tallest mountain in the world | how high is mount everest | highest mountain | mount everest height | the highest mountain | what's the highest mountain | can you tell me the highest mountain
 = Mount Everest in the Himalayas, at about 8,849 metres (29,032 ft).
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Mount_Everest
@@ -3023,7 +3023,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kakao
 
 2392 Where do tomatoes come from?
-~ origin of the tomato | is a tomato a fruit | tomato fruit or vegetable
+~ origin of the tomato | tomato fruit or vegetable
 = From Central and South America, they reached Europe in the 16th century. Botanically a tomato is a berry, in the kitchen it counts as a vegetable.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tomate
@@ -12405,7 +12405,7 @@
 # GOV.UK | https://www.gov.uk/accepting-returns-and-giving-refunds
 
 1277 When do I get my rental deposit back?
-~ landlord won't return my deposit | tenancy deposit back
+~ landlord won't return my deposit | tenancy deposit back | how do i get my deposit back | get my rental deposit back
 = In England within 10 days after you and the landlord agree the amount. It must be held in a protection scheme, which also helps in a dispute. In the USA it is mostly 14 to 30 days, depending on the state.
 > -
 # GOV.UK | https://www.gov.uk/tenancy-deposit-protection
@@ -12781,3 +12781,141 @@
 = If it's faulty, yes. In the UK you get a full refund within 30 days. If you just don't like it, it's up to the shop, but many take it back with the receipt. Ask before you buy.
 > -
 # GOV.UK | https://www.gov.uk/accepting-returns-and-giving-refunds
+
+5424 How do I save a split sauce?
+~ my sauce split | sauce has curdled | curdled cream sauce | fix a broken sauce | rescue a split sauce
+= Take it off the heat. Mix a spoon of cornflour with cold water or cream, stir it in and whisk hard or use a hand blender. For hollandaise, start with a new egg yolk and slowly whisk the sauce into it.
+> -
+# Tipp
+
+5425 What helps with fear of the dentist?
+~ i am scared of the dentist | i'm afraid of the dentist | scared of the dentist | dental anxiety | dentist phobia | fear of dentists
+= Say so when you book, many practices then take more time. Start with just a chat, agree a hand signal for breaks and listen to music. Ask about numbing or sedation. If the fear is strong, behavioural therapy helps.
+> -
+# Tipp
+
+5426 How do I block ads on the internet?
+~ how do i block ads | block adverts | ad blocker | adblock | stop ads in my browser | get rid of ads
+= On a computer, add an ad blocker extension to your browser. On iPhone there are blocker apps for Safari, on Android use a browser that supports blocking, such as Firefox with an extension. Only install them from the official store.
+> -
+# Tipp
+
+5427 How does an e-bike work?
+~ e-bike | electric bike how does it work | what is an e-bike | electric bicycle
+= A motor helps while you pedal, powered by a battery. Sensors notice how hard you push. In the UK it helps up to 15.5 mph with at most 250 watts, then it counts as a normal bike. One charge often lasts 25 to 60 miles.
+> -
+# Tipp
+
+5428 At what age does a child start school?
+~ when does a child start school | what age do children start school | school starting age | when does my child start reception
+= In England most children start Reception in the September after they turn four. Compulsory age is reached after the fifth birthday. In Scotland they start at about four and a half to five and a half, in the USA kindergarten at about five.
+> -
+# GOV.UK | https://www.gov.uk/schools-admissions/school-starting-age
+
+1708 How do I break up with someone?
+~ break up with someone | how do i end a relationship | how do i break up with my boyfriend | how do i break up with my girlfriend | i want to break up
+= In person, calmly and clearly, not by text. Say honestly that it's over for you, without blame and without false hope. If you're afraid of your partner, get help first, in the UK for example on 0808 2000 247.
+> -
+# Tipp
+
+4138 How much do people earn in a job?
+~ how much does an electrician earn | how much does a teacher earn | how much does a nurse earn | what does a police officer earn | how much does a doctor earn | how much does a plumber make | what does a chef earn | how much does a bus driver make | compare salaries
+= That depends on place, experience and employer. In the UK the National Careers Service shows a typical salary range for almost every job. Job adverts with pay stated also give you a good idea.
+> -
+# National Careers Service | https://nationalcareers.service.gov.uk
+
+5429 What do I do if neighbours complain about my children?
+~ my neighbour complains about my children | neighbours complain about kids noise | my kids are too loud for the neighbours | noise from children neighbours
+= Stay friendly and talk to them. Normal noise from children is part of life, most people accept that. Agree on quiet times, for example late evening. Rugs and soft slippers help a lot.
+> -
+# Tipp
+
+5430 Can my boss contact me on holiday?
+~ can my boss call me on holiday | do i have to answer work emails on holiday | boss texts me on vacation | work calls on annual leave
+= Your boss may try, but annual leave is there for rest and you normally don't have to answer. Check your contract. Tell colleagues beforehand who covers for you and set an out-of-office reply.
+> -
+# Tipp
+
+5431 How do I rent a car abroad?
+~ hire a car abroad | what do i need to hire a car | rent a car on holiday | minimum age to rent a car
+= You need your licence, ID and usually a credit card in your own name for the deposit. In some countries also an international permit. Many ask for a minimum age of 21. Take photos of the car at pick-up and return.
+> -
+# Tipp
+
+5432 Can I shower at night?
+~ shower late at night neighbours | shower after 10 pm | is it rude to shower at night
+= Usually yes, a short shower is part of normal living. To be kind to neighbours, keep it brief, close the door and don't let water drum on the tub. Late baths and washing machines disturb more.
+> -
+# Tipp
+
+5433 What should be in a rental contract?
+~ tenancy agreement what to check | rental agreement contents | what to check before signing a lease | lease contract
+= Names, address, start date and length, rent and when it's due, deposit, bills, notice and who does repairs. Look closely at pets, rent rises and fees. Have damage written down before you sign.
+> -
+# Tipp
+
+5434 How do I get a stain out of a carpet?
+~ carpet stain | stain on the carpet | remove stain from carpet | stain on the rug
+= Blot it at once with a cloth, don't rub. Then dab on lukewarm water with a little washing-up liquid, dab with clear water and press dry. Test a hidden spot first.
+> -
+# Tipp
+
+5435 How can I read faster?
+~ learn to read faster | speed reading | read a book faster
+= Run a finger or pen along the line, it keeps the pace. Take in groups of words, not single ones, and don't jump back. Practise ten minutes a day. Slow down for hard texts, or little will stick.
+> -
+# Tipp
+
+5436 What does a notary do?
+~ what is a notary | what do i need a notary for | notary public
+= A notary checks who you are, watches you sign and certifies documents, so they count officially, often for use abroad. In many European countries house sales and marriage contracts also go through a notary.
+> -
+# Tipp
+
+5437 Why do we get hiccups?
+~ why do i have hiccups | what causes hiccups | where do hiccups come from
+= The diaphragm suddenly twitches, you suck in air and the gap between your vocal cords snaps shut, that makes the “hic”. Triggers are often eating fast, fizzy drinks, alcohol, very cold things or excitement. It usually stops by itself.
+> -
+# Tipp
+
+5438 Why do onions make you cry?
+~ why do i cry when cutting onions | why do onions sting your eyes
+= Cutting them releases a gas. It irritates your eyes, so tears wash it away. A sharp knife and a cold onion release less of it.
+> -
+# Tipp
+
+5439 Is a tomato a fruit or a vegetable?
+~ is tomato a vegetable | is a tomato a fruit
+= Both, depending on how you look at it: in botany it's a fruit, a berry to be exact. In the kitchen and the shop it counts as a vegetable. The same goes for cucumber, pepper and pumpkin.
+> -
+# Tipp
+
+5440 What is a pandemic?
+~ pandemic meaning | difference between epidemic and pandemic
+= A disease that spreads across many countries or the whole world, like Covid from 2020. If it stays in one region, it's called an epidemic.
+> -
+# Tipp
+
+5441 What does PDF stand for?
+~ what is a pdf | pdf meaning | what does pdf mean
+= PDF stands for “Portable Document Format”. The file looks the same on every device and is easy to send and print.
+> -
+# Tipp
+
+5442 What does WWW stand for?
+~ what does www mean | world wide web
+= WWW stands for “World Wide Web”. It means all the web pages that link to each other. Tim Berners-Lee invented it in 1989 at the research centre CERN.
+> -
+# Tipp
+
+5443 What does USA stand for?
+~ what does usa mean | usa abbreviation
+= USA stands for “United States of America”. It has 50 states and the capital is Washington, D.C.
+> -
+# Tipp
+
+5444 How many seconds are in a minute?
+~ seconds in a minute | how many seconds does a minute have | how many seconds in a minute
+= 60 seconds. An hour has 3,600 seconds and a day 86,400.
+> -
+# Tipp

@@ -3023,7 +3023,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kakao
 
 2392 Da dove viene il pomodoro?
-~ origine del pomodoro | il pomodoro è un frutto | pomodoro frutta o verdura
+~ origine del pomodoro | pomodoro frutta o verdura
 = Dall'America centrale e del Sud, arrivò in Europa nel Cinquecento. Per la botanica è una bacca, in cucina una verdura.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tomate
@@ -12323,7 +12323,7 @@
 # La tua Europa | https://europa.eu/youreurope
 
 1277 Quando riprendo la cauzione?
-~ restituzione cauzione affitto | il proprietario non restituisce la cauzione | deposito cauzionale restituzione
+~ restituzione cauzione affitto | il proprietario non restituisce la cauzione | deposito cauzionale restituzione | come riavere la cauzione | riavere la cauzione | recuperare la cauzione
 = Alla fine del contratto, quando riconsegni la casa senza danni o debiti, con gli interessi legali. Fate un verbale con le foto. Se non paga, scrivi una raccomandata o una PEC.
 > -
 # Tipp
@@ -12715,5 +12715,143 @@
 1019 Posso restituire una cosa comprata in negozio?
 ~ cambiare un regalo | restituire senza scontrino | rendere un vestito in negozio | cambio merce
 = Se è difettosa, sì. Se solo non ti piace, decide il negozio, ma molti la cambiano con lo scontrino. Guarda entro quando. Per gli acquisti online hai 14 giorni.
+> -
+# Tipp
+
+5424 Come salvo una salsa impazzita?
+~ la salsa è impazzita | salsa impazzita rimedio | recuperare una salsa | la panna si è separata
+= Toglila dal fuoco. Sciogli un cucchiaio di amido in acqua fredda o panna, uniscilo e sbatti forte con la frusta o il frullatore. Per l'olandese parti da un tuorlo nuovo e versaci la salsa poco alla volta.
+> -
+# Tipp
+
+5425 Cosa aiuta contro la paura del dentista?
+~ ho paura del dentista | paura del dentista | paura di andare dal dentista | fobia del dentista
+= Dillo già quando prenoti, molti studi si prendono più tempo. Comincia solo con un colloquio, accordatevi su un segnale per le pause e ascolta musica. Chiedi di anestesia o sedazione. Se la paura è forte, aiuta una terapia.
+> -
+# Tipp
+
+5426 Come blocco la pubblicità su internet?
+~ come blocco la pubblicità | bloccare la pubblicità | bloccare gli annunci | togliere la pubblicità dal browser | adblock
+= Sul computer con un'estensione del browser che blocca gli annunci. Su iPhone ci sono app per Safari, su Android un browser che lo permette, come Firefox con un'estensione. Installa solo dallo store ufficiale.
+> -
+# Tipp
+
+5427 Come funziona una bici elettrica?
+~ bici elettrica | bicicletta elettrica | cos'è una e-bike | come funziona una e-bike
+= Un motore a batteria ti aiuta mentre pedali. Dei sensori misurano quanto spingi. Nell'UE aiuta fino a 25 km/h e con al massimo 250 watt, così vale come bici normale. Una carica basta spesso per 40-100 km.
+> -
+# Tipp
+
+5428 A che età un bambino inizia la scuola?
+~ a che età si va a scuola | quando inizia la scuola primaria | età prima elementare | a quanti anni si va a scuola
+= In Italia la primaria inizia nell'anno in cui il bambino compie sei anni, entro il 31 dicembre. Chi li compie entro il 30 aprile dell'anno dopo può entrare prima. L'iscrizione si fa online, di solito in inverno.
+> -
+# Wikipedia | https://it.wikipedia.org/wiki/Scuola_primaria_in_Italia
+
+1708 Come lascio il mio partner?
+~ come lascio il mio ragazzo | come lascio la mia ragazza | voglio lasciare il mio ragazzo | come chiudo una relazione
+= Di persona, con calma e chiarezza, non per messaggio. Di' con sincerità che per te è finita, senza accuse e senza false speranze. Se hai paura del tuo partner, chiedi prima aiuto, in Italia al 1522.
+> -
+# Tipp
+
+4138 Quanto si guadagna in un lavoro?
+~ quanto guadagna un elettricista | quanto guadagna un insegnante | quanto guadagna un infermiere | quanto guadagna un poliziotto | quanto guadagna un medico | quanto guadagna un idraulico | quanto guadagna un cuoco | quanto guadagna un autista | confrontare gli stipendi
+= Dipende dal luogo, dall'esperienza e dall'azienda. Il contratto collettivo, il CCNL, indica lo stipendio minimo per ogni livello. Anche gli annunci con lo stipendio indicato ti danno una buona idea.
+> -
+# Tipp
+
+5429 Cosa faccio se i vicini si lamentano dei miei figli?
+~ il vicino si lamenta dei miei figli | rumore dei bambini vicini | i bambini fanno troppo rumore | vicini e bambini rumorosi
+= Resta gentile e parlane con loro. Il rumore normale dei bambini fa parte della vita. Nelle ore di silenzio del condominio, meglio giochi tranquilli. Tappeti e pantofole morbide aiutano molto.
+> -
+# Tipp
+
+5430 Il capo può chiamarmi in ferie?
+~ il mio capo mi chiama in ferie | devo rispondere al lavoro in ferie | sono obbligato a rispondere in ferie | reperibilità in ferie
+= Le ferie servono a riposare e di regola non devi rispondere. Guarda anche il tuo contratto. Prima di partire di' chi ti sostituisce e metti una risposta automatica alla posta.
+> -
+# Tipp
+
+5431 Come noleggio un'auto all'estero?
+~ noleggiare un'auto all'estero | cosa serve per noleggiare un'auto | età minima per noleggiare un'auto | noleggio auto in vacanza
+= Servono patente, documento e quasi sempre una carta di credito a tuo nome per la cauzione. Fuori dall'UE spesso anche il permesso internazionale. Molti chiedono almeno 21 anni. Fai foto al ritiro e alla riconsegna.
+> -
+# Tipp
+
+5432 Posso fare la doccia di notte?
+~ doccia tardi la sera vicini | doccia dopo le 22 | fare la doccia di notte in condominio
+= Di solito sì, una doccia breve è normale. Per i vicini falla in fretta e chiudi la porta. La lavatrice di notte disturba di più, lasciala per la mattina.
+> -
+# Tipp
+
+5433 Cosa deve contenere un contratto d'affitto?
+~ contratto di affitto cosa controllare | cosa guardare prima di firmare l'affitto | contratto di locazione | cosa c'è nel contratto d'affitto
+= Nomi, indirizzo, inizio e durata, canone, cauzione, spese, preavviso e chi paga le riparazioni. Controlla aumenti e animali. In Italia va registrato. Fai scrivere i danni prima di firmare.
+> -
+# Tipp
+
+5434 Come tolgo una macchia dal tappeto?
+~ macchia sul tappeto | smacchiare il tappeto | macchia sulla moquette
+= Tampona subito con un panno, senza strofinare. Poi tampona con acqua tiepida e poco detersivo per piatti, ripassa con acqua pulita e premi per asciugare. Prova prima in un punto nascosto.
+> -
+# Tipp
+
+5435 Come posso leggere più velocemente?
+~ leggere più veloce | lettura veloce | come leggo più in fretta
+= Segui la riga con il dito o una penna, così tieni il ritmo. Leggi gruppi di parole e non tornare indietro. Esercitati dieci minuti al giorno. Con testi difficili rallenta, altrimenti ricordi poco.
+> -
+# Tipp
+
+5436 Cosa fa un notaio?
+~ a cosa serve un notaio | quando serve il notaio | notaio
+= Redige e autentica gli atti importanti e consiglia le due parti in modo neutrale. Serve per esempio per comprare casa, per il testamento pubblico e per una procura. Chiedi prima un preventivo.
+> -
+# Tipp
+
+5437 Perché viene il singhiozzo?
+~ perché ho il singhiozzo | da cosa viene il singhiozzo | cosa causa il singhiozzo
+= Il diaframma si contrae di colpo, l'aria entra e le corde vocali si chiudono: da lì il «hic». Spesso viene perché si mangia in fretta, per le bollicine, l'alcol, il freddo o l'emozione. Di solito passa da solo.
+> -
+# Tipp
+
+5438 Perché si piange tagliando le cipolle?
+~ perché le cipolle fanno piangere | perché la cipolla brucia gli occhi
+= Tagliandola si libera un gas. Irrita gli occhi, perciò le lacrime lo lavano via. Con un coltello affilato e la cipolla fredda ne esce di meno.
+> -
+# Tipp
+
+5439 Il pomodoro è un frutto o una verdura?
+~ il pomodoro è una verdura | il pomodoro è un frutto
+= Tutti e due: per la botanica è un frutto, una bacca. In cucina e al negozio conta come verdura. Vale lo stesso per cetriolo, peperone e zucca.
+> -
+# Tipp
+
+5440 Che cos'è una pandemia?
+~ significato di pandemia | differenza tra epidemia e pandemia
+= Una malattia che si diffonde in molti paesi o in tutto il mondo, come il Covid dal 2020. Se resta in una zona, si chiama epidemia.
+> -
+# Tipp
+
+5441 Cosa significa PDF?
+~ che cos'è un pdf | pdf sigla
+= PDF significa «Portable Document Format», cioè documento portatile. Il file si vede uguale su ogni dispositivo ed è facile da inviare e stampare.
+> -
+# Tipp
+
+5442 Cosa significa WWW?
+~ www significato | world wide web
+= WWW significa «World Wide Web», rete mondiale. Sono tutte le pagine collegate tra loro. L'ha inventato Tim Berners-Lee nel 1989 al CERN.
+> -
+# Tipp
+
+5443 Cosa significa USA?
+~ usa significato | cosa vuol dire usa
+= USA significa «United States of America», Stati Uniti d'America. Ha 50 stati e la capitale è Washington.
+> -
+# Tipp
+
+5444 Quanti secondi ha un minuto?
+~ secondi in un minuto | quanti secondi ci sono in un minuto
+= 60 secondi. Un'ora ne ha 3600 e un giorno 86.400.
 > -
 # Tipp

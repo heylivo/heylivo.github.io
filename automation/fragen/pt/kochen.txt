@@ -515,7 +515,7 @@
 # Tipp
 
 459 Como corto cebolas sem chorar?
-~ a cebola faz-me chorar | picar cebola | porque é que choramos a cortar cebola
+~ a cebola faz-me chorar | picar cebola
 = Use uma faca muito afiada e ponha a cebola antes um bocado no frigorífico. Deixe a raiz até ao fim e respire pela boca.
 > Afiar as facas | m2
 # Tipp
@@ -2255,7 +2255,7 @@
 # Tipp
 
 1180 Como faço um pão caseiro?
-~ receita de pão caseiro | preparar pão caseiro | pão caseiro caseiro | ingredientes para pão caseiro | receita de pão em casa | fazer pão em casa
+~ receita de pão caseiro | preparar pão caseiro | pão caseiro caseiro | ingredientes para pão caseiro | receita de pão em casa | fazer pão em casa | como se faz o pão | como fazer pão
 = Misture 500 gramas de farinha, 350 mililitros de água morna, uma saqueta de fermento seco e duas colheres de chá de sal. Deixe crescer uma hora e asse a 220 graus uns 40 minutos. Se soar a oco por baixo, está pronto.
 > Comprar farinha e fermento | i1
 # Tipp
