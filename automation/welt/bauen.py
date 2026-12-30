@@ -317,6 +317,9 @@ for z in SUP.split('\n')+[k+'||'+'|'.join(v) for k,v in KONT.items() if v]:
     land,*w=z.split('|');e=[such(k,n) for k,n in zip('ofb',w)]
     if land not in code and land not in KN: print('Land?',land);continue
     for l in LS: sup[l].append([KN[land][l] if land in KN else LN[l][code[land]]]+sum([[x[1][l],(x[2][l][1] if i==0 else x[2][l][0])] if x else ['',''] for i,x in enumerate(e)],[])+(e[0][2][l][4:5] if e[0] else []))
+# von Hand ergänzt (30.12.2026, Wikidata Q28860866 und Q11764394): in der Liste der bekannten Namen nicht enthalten
+for l in LS:
+    if not any('Jetten' in x or 'Γέτεν' in x for x in rows[l]): rows[l]+=['l|Ρομπ Γέτεν|Γέτεν|1987-03-25|Βέχελ|||','l|Λουίς Μοντενέγκρο||1973-02-16|Πόρτο|||'] if l=='el' else ['l|Rob Jetten|Jetten|1987-03-25|Veghel|||','l|Luís Montenegro||1973-02-16|'+('Oporto' if l=='es' else 'Porto')+'|||']
 os.makedirs(Z,exist_ok=True)
 for l in LS:
     b=json.dumps({'z':rows[l]},ensure_ascii=False,separators=(',',':'));open(os.path.join(Z,l+'.json'),'w',encoding='utf8',newline='\n').write(b);print(l,len(rows[l]),len(b.encode())//1024,'KB',end=' ')

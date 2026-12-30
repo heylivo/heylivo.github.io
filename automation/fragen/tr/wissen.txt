@@ -935,7 +935,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Jeanne_Calment
 
 1460 Dünyanın en uzun insanı kimdi?
-~ en uzun boylu insan | en uzun adam kaç metre | robert wadlow
+~ en uzun boylu insan | en uzun adam kaç metre | robert wadlow | en uzun insan kaç santim | en uzun insan
 = ABD'den Robert Wadlow, 2,72 metre.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Robert_Wadlow
@@ -1205,7 +1205,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Beaufortskala
 
 1516 Yanardağ nasıl oluşur?
-~ volkan nasıl patlar | lav nedir | magma ile lav farkı
+~ volkan nasıl patlar | lav nedir | magma ile lav farkı | yanardağ nedir | volkan nedir
 = Yerin içinden sıvı kaya yükselir ve dışarı çıkar. Yer altında magma, dışarıda lav denir. Avrupa'nın en yüksek etkin yanardağı Sicilya'daki Etna'dır.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vulkan
@@ -13247,3 +13247,81 @@
 = Koymasan daha iyi: taneler şarj girişine kaçabilir. Suyu silkele ve telefonu açık havada bırak, en iyisi bir gün. Ancak her yeri kuruyunca şarj et.
 > -
 # Apple | https://support.apple.com/tr-tr/102643
+
+5560 Mars'ta yaşanabilir mi?
+~ insanlar marsta yaşayabilir mi | marsta yaşanır mı | marsta yaşamak mümkün mü
+= Koruma olmadan hayır: hava çok ince ve neredeyse oksijensiz, sıcaklık ortalama eksi 60 derece ve radyasyon güçlü. İnsanların kendi havası olan kapalı alanlara ihtiyacı olurdu.
+> -
+# NASA | https://science.nasa.gov/mars/facts/
+
+5561 Domates sosu dondurulur mu?
+~ domates sosu dondurma | domates sosunu dondurabilir miyim | makarna sosu dondurulur mu
+= Evet, çok iyi olur. Soğut, porsiyonlara ayır ve üstte biraz boşluk bırak. Yaklaşık üç ay içinde en lezzetlidir. Çözmek için kısık ateşte ısıtman yeter.
+> -
+# Tipp
+
+5562 Fırını ne sıklıkla temizlemeliyim?
+~ fırın ne sıklıkla temizlenir | fırın kaç ayda bir temizlenir
+= Sıçrayanları fırın soğuyunca hemen sil. Ne kadar kullandığına göre bir ile üç ayda bir iyice temizlemek yeter.
+> -
+# Tipp
+
+5563 Baş ağrısında ne zaman doktora gitmeliyim?
+~ baş ağrısı ne zaman tehlikeli | baş ağrısı için doktora ne zaman gidilir
+= Aniden ve çok şiddetliyse, darbeden sonraysa ya da ense sertliği, ateş, bilinç bulanıklığı, görme veya konuşma bozukluğu varsa hemen 112'yi ara. Sık tekrarlıyor ya da artıyorsa doktora git.
+> -
+# NHS | https://www.nhs.uk/symptoms/headaches/
+
+5564 Saat kaça kadar kahve içebilirim?
+~ uyumadan önce kahve | akşam kahve içmek | günün son kahvesi
+= Son kahveyi en iyisi uykudan yaklaşık sekiz saat önce iç. Saat 22'de yatıyorsan yani 14 civarı. Kişiye göre kafeinin yarısının atılması iki ile on iki saat sürer.
+> -
+# Sleep Foundation | https://www.sleepfoundation.org/nutrition/caffeine-and-sleep
+
+5565 Ay kaç yaşında?
+~ ayın yaşı | ay ne zaman oluştu | ay nasıl oluştu
+= Yaklaşık 4,5 milyar yaşında, neredeyse Dünya kadar yaşlı. Büyük olasılıkla genç Dünya'ya dev bir gök cismi çarpınca oluştu.
+> -
+# NASA | https://science.nasa.gov/moon/formation/
+
+5566 Mavi takıma ne gider?
+~ mavi takıma hangi gömlek | mavi takıma hangi kravat | lacivert takıma hangi ayakkabı
+= Beyaz ya da açık mavi gömlek her zaman uyar. Yanına kahverengi veya siyah ayakkabı, aynı renk kemer ve lacivert, bordo ya da gri kravat seç.
+> -
+# Tipp
+
+5567 Orkideyi nereye koymalıyım?
+~ orkide için en iyi yer | orkide ışık isteği | orkide pencere önü
+= Aydınlık ama sert öğle güneşi almayan bir yere, örneğin doğu ya da batı penceresine. Cereyanı ve hemen altındaki kaloriferi sevmez.
+> -
+# Tipp
+
+5568 Dünyanın en kısa insanı kimdi?
+~ en kısa insan | dünyanın en kısa adamı
+= 2012'de ölçülen 54,6 santimetreyle Nepalli Chandra Bahadur Dangi. 2015'te öldü.
+> -
+# Guinness World Records | https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever
+
+5569 Yanardağlar tehlikeli mi?
+~ yanardağ tehlikeli midir | volkan tehlikesi
+= Patlama sırasında evet: kızgın kül bulutları, kül, çamur akıntıları, lav ve zehirli gazlar. Ama birçoğu sakin ya da gözlem altında. Oradayken kapalı alanlara girme.
+> -
+# USGS | https://www.usgs.gov/programs/VHP
+
+5570 Muz sağlıklı mı?
+~ muz faydalı mı | muz yemek sağlıklı mı
+= Evet, potasyum, B6 vitamini ve lif içerir ve çabuk doyurur. Birçok meyveden daha şekerlidir ama günde bir iki tane çoğu insan için sorun olmaz.
+> -
+# Tipp
+
+5571 Elma sağlıklı mı?
+~ elma faydalı mı | elma yemek sağlıklı mı
+= Evet, kalorisi az, lifi boldur. Yıkayıp kabuğuyla ye, faydalı maddelerin çoğu kabukta ve hemen altındadır.
+> -
+# Tipp
+
+5572 Öksürükle işe gidebilir miyim?
+~ soğuk algınlığıyla işe gitmek | öksürükle çalışmak
+= Hafif öksürükle çoğu zaman olur, en iyisi mesafeli ya da maskeyle. Ateşin varsa veya kendini gerçekten hasta hissediyorsan evde kal ve sabah erkenden iş yerine haber ver.
+> -
+# Tipp

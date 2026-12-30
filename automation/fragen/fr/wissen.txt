@@ -935,7 +935,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Jeanne_Calment
 
 1460 Qui a été l’homme le plus grand du monde ?
-~ Robert Wadlow | record de taille | homme le plus grand
+~ Robert Wadlow | record de taille | homme le plus grand | combien mesure l'homme le plus grand
 = Robert Wadlow, des États-Unis, avec 2,72 mètres.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Robert_Wadlow
@@ -1205,7 +1205,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Beaufortskala
 
 1516 Comment se forme un volcan ?
-~ volcan | différence entre magma et lave | volcan le plus haut d’Europe
+~ volcan | différence entre magma et lave | volcan le plus haut d’Europe | qu'est-ce qu'un volcan | c'est quoi un volcan
 = De la roche liquide monte de l’intérieur de la Terre et perce la surface. Sous terre, c’est du magma ; dehors, de la lave. Le plus haut volcan actif d’Europe est l’Etna, en Sicile.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vulkan
@@ -1331,7 +1331,7 @@
 # Wiktionary | https://de.wiktionary.org/wiki/c/o
 
 1538 Pourquoi les feuilles tombent-elles en automne ?
-~ feuilles d’automne | pourquoi les feuilles jaunissent | les arbres perdent leurs feuilles
+~ feuilles d’automne | les arbres perdent leurs feuilles
 = En hiver, le sol gelé donne à peine de l’eau, et sans feuilles l’arbre en évapore moins. Avant, il retire le pigment vert, c’est pourquoi on voit le jaune et le rouge.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Laubfall
@@ -6298,7 +6298,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
 
 4366 Quels documents faut-il pour un passeport ?
-~ que faut-il pour un passeport | papiers pour le passeport
+~ que faut-il pour un passeport | papiers pour le passeport | que faut-il pour un nouveau passeport
 = En France : une pièce d'identité ou l'ancien passeport, une photo récente, un justificatif de domicile et un timbre fiscal. Prenez rendez-vous à la mairie. Ailleurs, regardez le site du service des passeports.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Reisepass
@@ -13284,3 +13284,81 @@
 = Mieux vaut éviter : des grains peuvent entrer dans le port de charge. Faites sortir l’eau et laissez le téléphone à l’air libre, si possible une journée. Ne le chargez qu’une fois sec.
 > -
 # Apple | https://support.apple.com/fr-fr/102643
+
+5560 Peut-on vivre sur Mars ?
+~ l'homme peut-il vivre sur mars | vivre sur mars | pourrait-on vivre sur mars
+= Pas sans protection : l'air est très mince et presque sans oxygène, il fait en moyenne moins 60 degrés et le rayonnement est fort. Il faudrait des lieux fermés avec leur propre air.
+> -
+# NASA | https://science.nasa.gov/mars/facts/
+
+5561 Peut-on congeler la sauce tomate ?
+~ congeler sauce tomate | congeler sauce bolognaise | la sauce tomate se congèle-t-elle
+= Oui, très bien. Laissez-la refroidir, répartissez-la en portions et laissez un peu d'espace en haut. Elle est meilleure dans les trois mois. Pour la décongeler, réchauffez-la à feu doux.
+> -
+# Tipp
+
+5562 À quelle fréquence nettoyer le four ?
+~ tous les combien nettoyer le four | combien de fois nettoyer le four
+= Essuyez les éclaboussures dès qu'il a refroidi. Un grand nettoyage tous les un à trois mois suffit, selon l'usage.
+> -
+# Tipp
+
+5563 Quand voir un médecin pour un mal de tête ?
+~ mal de tête quand consulter | quand un mal de tête est-il dangereux
+= Appelez le 15 ou le 112 s'il est soudain et très violent, après un choc, ou avec nuque raide, fièvre, confusion, troubles de la vue ou de la parole. Consultez s'il revient souvent ou s'aggrave.
+> -
+# NHS | https://www.nhs.uk/symptoms/headaches/
+
+5564 Jusqu'à quelle heure peut-on boire du café ?
+~ café avant de dormir | café le soir | dernier café de la journée
+= Le dernier de préférence environ huit heures avant le coucher. Pour un coucher à 22 heures, c'est vers 14 heures. Selon les personnes, il faut deux à douze heures pour éliminer la moitié de la caféine.
+> -
+# Sleep Foundation | https://www.sleepfoundation.org/nutrition/caffeine-and-sleep
+
+5565 Quel âge a la Lune ?
+~ âge de la lune | quand la lune s'est-elle formée | comment s'est formée la lune
+= Environ 4,5 milliards d'années, presque autant que la Terre. Elle s'est sans doute formée quand un grand corps a heurté la jeune Terre.
+> -
+# NASA | https://science.nasa.gov/moon/formation/
+
+5566 Que porter avec un costume bleu ?
+~ quelle chemise avec un costume bleu | quelle cravate avec un costume bleu | quelles chaussures avec un costume bleu
+= Une chemise blanche ou bleu clair va toujours. Ajoutez des chaussures marron ou noires, une ceinture assortie et une cravate bleu marine, bordeaux ou grise.
+> -
+# Tipp
+
+5567 Où mettre une orchidée ?
+~ meilleur endroit pour une orchidée | lumière orchidée | orchidée près de la fenêtre
+= Dans un endroit lumineux, mais sans soleil fort de midi, par exemple près d'une fenêtre à l'est ou à l'ouest. Évitez les courants d'air et le radiateur juste en dessous.
+> -
+# Tipp
+
+5568 Qui a été l'homme le plus petit du monde ?
+~ homme le plus petit du monde | plus petit homme du monde
+= Chandra Bahadur Dangi, du Népal, avec 54,6 centimètres, mesuré en 2012. Il est mort en 2015.
+> -
+# Guinness World Records | https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever
+
+5569 Les volcans sont-ils dangereux ?
+~ un volcan est-il dangereux | danger des volcans
+= Lors d'une éruption, oui : nuées ardentes, cendres, coulées de boue, lave et gaz toxiques. Mais beaucoup sont calmes ou surveillés. Sur place, respectez toujours les zones fermées.
+> -
+# USGS | https://www.usgs.gov/programs/VHP
+
+5570 Les bananes sont-elles bonnes pour la santé ?
+~ la banane est-elle saine | bananes santé
+= Oui, elles apportent du potassium, de la vitamine B6 et des fibres et calent vite. Elles sont plus sucrées que bien des fruits, mais une ou deux par jour conviennent à la plupart.
+> -
+# Tipp
+
+5571 Les pommes sont-elles bonnes pour la santé ?
+~ la pomme est-elle saine | pommes santé
+= Oui, elles ont peu de calories et beaucoup de fibres. Mangez-les lavées avec la peau : une bonne partie de leurs atouts s'y trouve ou juste dessous.
+> -
+# Tipp
+
+5572 Peut-on aller travailler avec une toux ?
+~ travailler avec un rhume | aller au travail avec une toux
+= Avec une toux légère, souvent oui, de préférence à distance des autres ou avec un masque. Restez chez vous en cas de fièvre ou si vous vous sentez vraiment malade, et prévenez dès le matin.
+> -
+# Tipp

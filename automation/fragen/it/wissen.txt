@@ -6316,7 +6316,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Hauskatze
 
 4366 Quali documenti servono per il passaporto?
-~ cosa serve per il passaporto
+~ cosa serve per il passaporto | cosa serve per un nuovo passaporto | cosa serve per un passaporto
 = In Italia: il modulo di richiesta, un documento d'identità, due foto tessera, la ricevuta del pagamento, il contrassegno e il vecchio passaporto, se c'è. Prenota prima online. In altri paesi guarda il sito dell'ufficio passaporti.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Reisepass
@@ -13187,7 +13187,7 @@
 # La Moncloa | https://www.lamoncloa.gob.es
 
 5513 Chi è il presidente del Consiglio?
-~ chi è il premier | chi è il primo ministro | chi è il capo del governo | chi governa l'italia
+~ chi è il premier | chi è il primo ministro | chi è il capo del governo | chi governa l'italia | chi è il presidente del consiglio italiano
 = Giorgia Meloni di Fratelli d'Italia, dal 22 ottobre 2022 (a dicembre 2026). Il capo dello Stato è Sergio Mattarella.
 > -
 # Governo italiano | https://www.governo.it
@@ -13371,3 +13371,81 @@
 = Meglio di no: dei granelli possono entrare nella presa di ricarica. Fai uscire l’acqua e lascia il telefono all’aria, meglio un giorno intero. Ricaricalo solo quando è asciutto.
 > -
 # Apple | https://support.apple.com/it-it/102643
+
+5560 Si può vivere su Marte?
+~ possiamo vivere su marte | l'uomo può vivere su marte | vivere su marte
+= Senza protezione no: l'aria è molto sottile e quasi senza ossigeno, ci sono in media 60 gradi sotto zero e le radiazioni sono forti. Servirebbero spazi chiusi con aria propria.
+> -
+# NASA | https://science.nasa.gov/mars/facts/
+
+5561 Posso congelare il sugo di pomodoro?
+~ congelare sugo di pomodoro | congelare la salsa di pomodoro | congelare il ragù
+= Sì, benissimo. Lascialo raffreddare, dividilo in porzioni e lascia un po' di spazio in alto. È più buono entro circa tre mesi. Per scongelarlo scaldalo a fuoco basso.
+> -
+# Tipp
+
+5562 Ogni quanto devo pulire il forno?
+~ con che frequenza pulire il forno | ogni quanto si pulisce il forno
+= Togli gli schizzi appena si è raffreddato. Una pulizia a fondo ogni uno-tre mesi basta, a seconda di quanto lo usi.
+> -
+# Tipp
+
+5563 Quando devo andare dal medico per il mal di testa?
+~ mal di testa quando andare dal medico | quando il mal di testa è pericoloso
+= Chiama il 112 se è improvviso e fortissimo, dopo un colpo o con collo rigido, febbre, confusione, problemi a vedere o parlare. Vai dal medico se torna spesso o peggiora.
+> -
+# NHS | https://www.nhs.uk/symptoms/headaches/
+
+5564 Fino a che ora posso bere caffè?
+~ caffè prima di dormire | caffè la sera | ultimo caffè della giornata
+= Meglio l'ultimo circa otto ore prima di dormire. Se vai a letto alle 22, quindi verso le 14. A seconda della persona servono da due a dodici ore per smaltire metà della caffeina.
+> -
+# Sleep Foundation | https://www.sleepfoundation.org/nutrition/caffeine-and-sleep
+
+5565 Quanti anni ha la Luna?
+~ età della luna | quando si è formata la luna | come si è formata la luna
+= Circa 4,5 miliardi di anni, quasi quanto la Terra. Probabilmente si è formata quando un grande corpo celeste si scontrò con la giovane Terra.
+> -
+# NASA | https://science.nasa.gov/moon/formation/
+
+5566 Cosa sta bene con un abito blu?
+~ quale camicia con abito blu | quale cravatta con abito blu | quali scarpe con abito blu
+= Una camicia bianca o celeste va sempre bene. Abbina scarpe marroni o nere con cintura uguale e una cravatta blu scuro, bordeaux o grigia.
+> -
+# Tipp
+
+5567 Dove metto un'orchidea?
+~ posto migliore per l'orchidea | luce orchidea | orchidea alla finestra
+= In un posto luminoso, ma senza il sole forte di mezzogiorno, per esempio a una finestra a est o a ovest. Non ama le correnti d'aria né il termosifone subito sotto.
+> -
+# Tipp
+
+5568 Chi è stato l'uomo più basso del mondo?
+~ uomo più basso del mondo | persona più bassa del mondo
+= Chandra Bahadur Dangi, del Nepal, con 54,6 centimetri, misurato nel 2012. È morto nel 2015.
+> -
+# Guinness World Records | https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever
+
+5569 I vulcani sono pericolosi?
+~ è pericoloso un vulcano | pericolo dei vulcani
+= In un'eruzione sì: nubi ardenti, cenere, colate di fango, lava e gas tossici. Ma molti sono tranquilli o sorvegliati. Sul posto rispetta sempre le zone chiuse.
+> -
+# USGS | https://www.usgs.gov/programs/VHP
+
+5570 Le banane fanno bene?
+~ la banana fa bene | le banane sono sane
+= Sì, danno potassio, vitamina B6 e fibre e saziano in fretta. Hanno più zucchero di molti altri frutti, ma una o due al giorno vanno bene per quasi tutti.
+> -
+# Tipp
+
+5571 Le mele fanno bene?
+~ la mela fa bene | le mele sono sane
+= Sì, hanno poche calorie e molte fibre. Mangiale lavate con la buccia, lì e subito sotto c'è molto del buono.
+> -
+# Tipp
+
+5572 Posso andare al lavoro con la tosse?
+~ lavorare con il raffreddore | andare al lavoro con la tosse
+= Con una tosse leggera spesso sì, meglio a distanza o con la mascherina. Resta a casa se hai la febbre o stai davvero male, e avvisa subito al mattino.
+> -
+# Tipp

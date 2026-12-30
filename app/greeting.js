@@ -1202,7 +1202,7 @@
     try {
       var mine = window.livoTermin && !noWay ? livoTermin.ask(text) : ""; // "Um wie viel Uhr?" nach "Wann muss ich zum Zahnarzt?"
       if (mine) { ++askNo; kind = "item"; window.livoGuess = window.livoOffer = null; speak(null, mine); return mine; }
-      var cond = R && R.cond && !noWay ? R.cond(text) : ""; // "Und wenn sie groß sind?", "Und meine Katze?"
+      var cond = R && R.cond && !noWay && !/s['’ ]il (vous|te) pla/i.test(text) ? R.cond(text) : ""; // "Und wenn sie groß sind?", "Und meine Katze?"
       if (cond) { ++askNo; kind = "katalog"; window.livoGuess = null; speak(null, cond); return cond; }
       var again = R && !noWay ? R.more(text) : null; // "Erklär mir das genauer" (rueckfrage.js)
       if (again) { ++askNo; window.livoGuess = null; if (again.none) { kind = "keep"; window.livoOffer = null; } else kind = "katalog"; speak(null, again.t); return again.t; }

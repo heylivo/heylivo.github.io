@@ -95,7 +95,7 @@
 # Tipp
 
 165 ¿Cuánto tiempo se cuecen las patatas?
-~ cocer patatas | patatas hervidas | hervir papas
+~ cocer patatas | patatas hervidas | hervir papas | cómo cuezo patatas | cómo se cuecen las patatas | cómo hervir patatas
 = Peladas unos 20 minutos, con piel según el tamaño unos 20 a 30. Están hechas si un cuchillo entra fácil.
 > Comprar patatas | i7
 # Tipp
@@ -443,7 +443,7 @@
 # Tipp
 
 447 ¿Cómo hago crepes?
-~ tortitas finas | masa de crepes | receta de crepes | hacer panqueques | cómo hago tortitas | receta de tortitas
+~ tortitas finas | masa de crepes | receta de crepes | hacer panqueques | cómo hago tortitas | receta de tortitas | cuánta harina necesito para tortitas | cuánta harina para crepes
 = Mezcla 250 gramos de harina, medio litro de leche, 2 o 3 huevos y una pizca de sal. Deja que la masa repose un poco y hazlos finos en grasa caliente.
 > Hacer crepes | i7
 # Tipp

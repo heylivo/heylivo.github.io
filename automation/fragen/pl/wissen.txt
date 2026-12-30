@@ -1205,7 +1205,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Beaufortskala
 
 1516 Jak powstaje wulkan?
-~ wulkan | lawa a magma | Etna
+~ wulkan | lawa a magma | Etna | co to jest wulkan
 = Płynna skała wznosi się z wnętrza Ziemi i przebija się na zewnątrz. Pod ziemią to magma, na zewnątrz lawa. Najwyższy czynny wulkan Europy to Etna na Sycylii.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Vulkan
@@ -13330,3 +13330,81 @@
 = Lepiej nie: ziarenka mogą wpaść do gniazda ładowania. Wytrząśnij wodę i zostaw telefon na powietrzu, najlepiej na jeden dzień. Ładuj dopiero, gdy wszystko wyschnie.
 > -
 # Apple | https://support.apple.com/pl-pl/102643
+
+5560 Czy można żyć na Marsie?
+~ czy człowiek może żyć na marsie | czy ludzie mogą mieszkać na marsie | mieszkać na marsie
+= Bez ochrony nie: powietrze jest bardzo rzadkie i prawie bez tlenu, średnio jest minus 60 stopni, a promieniowanie jest silne. Potrzebne byłyby szczelne pomieszczenia z własnym powietrzem.
+> -
+# NASA | https://science.nasa.gov/mars/facts/
+
+5561 Czy można zamrozić sos pomidorowy?
+~ mrożenie sosu pomidorowego | zamrozić sos do makaronu | zamrozić sos boloński
+= Tak, bardzo dobrze. Ostudź go, podziel na porcje i zostaw u góry trochę miejsca. Najlepiej smakuje do około trzech miesięcy. Rozmrozisz go, podgrzewając na małym ogniu.
+> -
+# Tipp
+
+5562 Jak często czyścić piekarnik?
+~ co ile czyścić piekarnik | jak często myć piekarnik
+= Plamy wycieraj od razu, gdy ostygnie. Dokładne czyszczenie co jeden do trzech miesięcy wystarczy, zależnie od tego, jak często go używasz.
+> -
+# Tipp
+
+5563 Kiedy iść do lekarza z bólem głowy?
+~ ból głowy kiedy do lekarza | kiedy ból głowy jest groźny
+= Zadzwoń pod 112, gdy ból jest nagły i bardzo silny, po urazie albo ze sztywnym karkiem, gorączką, splątaniem, zaburzeniami wzroku lub mowy. Do lekarza idź, gdy często wraca lub się nasila.
+> -
+# NHS | https://www.nhs.uk/symptoms/headaches/
+
+5564 Do której godziny można pić kawę?
+~ kawa przed snem | kawa wieczorem | ostatnia kawa w ciągu dnia
+= Ostatnią najlepiej około osiem godzin przed snem. Jeśli kładziesz się o 22, to koło 14. Zależnie od osoby połowa kofeiny znika po dwóch do dwunastu godzinach.
+> -
+# Sleep Foundation | https://www.sleepfoundation.org/nutrition/caffeine-and-sleep
+
+5565 Ile lat ma Księżyc?
+~ wiek księżyca | kiedy powstał księżyc | jak powstał księżyc
+= Około 4,5 miliarda lat, prawie tyle co Ziemia. Prawdopodobnie powstał, gdy duże ciało niebieskie zderzyło się z młodą Ziemią.
+> -
+# NASA | https://science.nasa.gov/moon/formation/
+
+5566 Co pasuje do niebieskiego garnituru?
+~ jaka koszula do niebieskiego garnituru | jaki krawat do niebieskiego garnituru | jakie buty do granatowego garnituru
+= Biała lub jasnoniebieska koszula pasuje zawsze. Do tego brązowe albo czarne buty z paskiem w tym samym kolorze i krawat granatowy, bordowy lub szary.
+> -
+# Tipp
+
+5567 Gdzie postawić orchideę?
+~ najlepsze miejsce dla orchidei | światło dla orchidei | storczyk na parapecie
+= W jasnym miejscu, ale bez ostrego słońca w południe, na przykład przy oknie wschodnim lub zachodnim. Nie lubi przeciągów ani kaloryfera tuż pod sobą.
+> -
+# Tipp
+
+5568 Kto był najniższym człowiekiem świata?
+~ najniższy człowiek świata | najniższy człowiek na świecie
+= Chandra Bahadur Dangi z Nepalu, 54,6 centymetra, zmierzony w 2012 roku. Zmarł w 2015 roku.
+> -
+# Guinness World Records | https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever
+
+5569 Czy wulkany są niebezpieczne?
+~ czy wulkan jest niebezpieczny | zagrożenie wulkanem
+= Podczas erupcji tak: gorące chmury popiołu, popiół, lawiny błotne, lawa i trujące gazy. Wiele wulkanów jest jednak spokojnych lub pod obserwacją. Na miejscu zawsze przestrzegaj zakazów wstępu.
+> -
+# USGS | https://www.usgs.gov/programs/VHP
+
+5570 Czy banany są zdrowe?
+~ czy banan jest zdrowy | banany zdrowe
+= Tak, mają potas, witaminę B6 i błonnik i szybko sycą. Mają więcej cukru niż wiele innych owoców, ale jeden lub dwa dziennie są dla większości w porządku.
+> -
+# Tipp
+
+5571 Czy jabłka są zdrowe?
+~ czy jabłko jest zdrowe | jabłka zdrowe
+= Tak, mają mało kalorii i dużo błonnika. Jedz je umyte ze skórką, w niej i tuż pod nią jest dużo dobrego.
+> -
+# Tipp
+
+5572 Czy z kaszlem mogę iść do pracy?
+~ praca z przeziębieniem | do pracy z kaszlem
+= Z lekkim kaszlem często tak, najlepiej z dystansem albo w maseczce. Zostań w domu, gdy masz gorączkę lub czujesz się naprawdę chory, i zgłoś to z samego rana.
+> -
+# Tipp

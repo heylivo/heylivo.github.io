@@ -166,9 +166,12 @@
     pt: [[/^(?:esqueci-me de alguma coisa|esqueci alguma coisa|mostra(?:-me|r)? (?:todos )?os (?:meus )?compromissos)$/, "Mostra os meus compromissos"]],
     tr: [[/^(?:bir şey(?:i|ler)? unuttum mu|(?:bütün|tüm) randevuları(?:mı)? göster|randevularımı göster)$/, "Sırada ne var?"]]
   };
+  var root_ = typeof window !== "undefined" ? window : globalThis;
   function clean(t) { return t.replace(/[’`´]/g, "'").replace(/^[¿¡\s]+|[\s?!.;]+$/g, "").replace(/\s+/g, " "); }
   function eigen(t) {
     var l = typeof LANG === "string" ? LANG : "de", o = OWN[l], m = o && o[0].exec(clean(t));
+    var last = root_.livoLast, B = o && !m && last && last.kind === "own" && Date.now() - last.at < 300000 ? new RegExp("^(?:(?:und|and|και|y|et|e|en|a|peki) )?(" + o[1] + ")$", "i") : null; // "Was habe ich heute?" - "Und nächste Woche?"
+    if (B && (o[0].test(clean(last.q)) || B.test(clean(last.q)))) m = B.exec(clean(t));
     var c = clean(t), g = null;
     (FIX[l] || []).some(function (f) { return new RegExp(f[0].source, "i").test(c) && (g = c.replace(new RegExp(f[0].source, "i"), f[1])); });
     if (g) return g.replace("{tomorrow}", function () { return ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][(new Date().getDay() + 1) % 7]; });
@@ -196,6 +199,7 @@
     t = t.replace(/^(?:kun|kan) (?:je|jij) (?:me |mij )?(?:zeggen|vertellen),? hoe laat het is(?=\s*[?.!]*$)|^(?:weet je|zeg me|vertel me),? hoe laat het is(?=\s*[?.!]*$)/i, "Hoe laat is het").replace(/^(?:bana )?saatin kaç olduğunu (?:söyler misin|söyle|biliyor musun)(?=\s*[?.!]*$)/i, "Saat kaç");
     t = t.replace(/^(?:que|qu'est-ce que) dit (?=(?:le |la |les |l['’]|un |une ))/i, "Quel bruit fait ").replace(/^qu[eé] dice (?=(?:el|la|un|una) (?:vaca|perro|gato|caballo|cerdo|oveja|cabra|gallina|gallo|pato|león|rana|burro|abeja|búho|lobo)\s*[?]*$)/i, "Qué sonido hace ").replace(/^τι (?:λέει|κάνει) (?=(?:η|ο|το) (?:αγελάδα|σκύλος|γάτα|άλογο|γουρούνι|πρόβατο|κατσίκα|κότα|κόκορας|πάπια|λιοντάρι|βάτραχος|γάιδαρος|μέλισσα|λύκος)\s*[;?]*$)/i, "Τι ήχο κάνει ");
     t = t.replace(/^(?:was|wie) (?:sagt|macht) (?:der|die|das|eine?) (hund|katze|kuh|pferd|schwein|schaf|ziege|huhn|henne|hahn|ente|gans|löwe|bär|frosch|esel|maus|biene|eule|vogel|wolf|schlange|affe|elefant)(?=\s*[?.!]*$)/i, "Welches Geräusch macht $1");
+    if (LANG === "pt") t = t.replace(/^(e )?que idade tem(?=[\s?]|$)/i, "$1quantos anos tem");
     t = t.replace(/^kiedy (?:jest |będzie )?(?:następna )?zmiana czasu(?=\s*[?.!]*$)/i, "Kiedy zmieniamy czas");
     t = t.replace(/^wie ?viele? flugstunden (?:ist|sind|liegt|braucht man|sind es) (?:es )?(?:von )?(.+?) (?:von|nach|bis) (.+?)(?: entfernt| weg)?(\s*\?)?$/i, "Wie lange fliegt man von $1 nach $2?");
     var m = /^(?:weißt du|weisst du|kannst du (?:mir )?sagen|sag mir),? (?:wie ?viel|was) (.+?) (?:sind|ist|ergibt|macht|gibt)(\s*\?)?$/i.exec(t) || /^(?:do you know|can you tell me) (?:how much|what) (.+?) (?:is|are|equals)(\s*\?)?$/i.exec(t);

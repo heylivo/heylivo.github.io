@@ -3,7 +3,7 @@
 // Daten: app/welt/<sprache>.json aus Wikidata (CC0), gebaut mit automation/welt/. Geladen wird erst, wenn "Frag Livo" offen ist.
 // Es muss der ganze Satz passen (Name + Frage + Füllwörter), sonst null. Braucht tabellen2.js (Hilfen). Test: automation/welt/welt.test.mjs
 (function (root) {
-  var VERSION = "3", DATA = {}, JOB = {}, L = "de", LOC = { en: "en-GB", pt: "pt-PT" };
+  var VERSION = "4", DATA = {}, JOB = {}, L = "de", LOC = { en: "en-GB", pt: "pt-PT" };
   // Art der Zeile: p Person (geboren, Ort, gestorben, Ort, Beschreibung) | f Fluss (km, Mündung, Länder) | b Berg (m, Länder) | s See, i Insel (km², Länder)
   //   u Buch (von, Jahr) | g Gemälde (von, Museum) | m Film (Regie, Jahr) | k Musik (von, Jahr) | h Bauwerk (m, Jahr, Ort) | c Firma (Jahr, Sitz, gegründet von)
   //   seit Runde 2: l lebende Person (wie p) | o Stadt (Land, Einwohner, Jahr, Gewässer) | w Sehenswürdigkeit (Ort, Eröffnung, Architekt) | t Tier (lateinisch, Rote Liste)

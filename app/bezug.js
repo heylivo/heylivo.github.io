@@ -165,7 +165,7 @@
       span = "((?:" + X[i] + "))";
       m = day ? re(und + span + "$").exec(s) : null;
       if (!m && i < 3 && l !== "tr") m = re("^(?:" + X[0] + ")(?: (?:ist|war|haben wir|hatten wir|wird|es|is|was|will|it|be|the date|είναι|ήταν|έχουμε|θα|es|fue|será|estamos|sommes-nous|serons-nous|étions-nous|on est|è|era|sarà|het|jest|będzie|był|é|foi|será))* " + span + "$").exec(s);
-      if (m) { k = m[1]; if (l === "es") k = k.replace(/^en /, "dentro de "); if (l === "pt") k = k.replace(/^(?:em|dentro de) /, "daqui a ").replace(" dez ", " 10 "); if (l === "it") k = k.replace(/^fra /, "tra "); out = X[3 + i].replace("{s}", k); }
+      if (m) { k = m[1]; if (l === "es") k = k.replace(/^en /, "dentro de "); if (l === "pt") k = k.replace(/^(?:em|dentro de) /, "daqui a ").replace(" dez ", " 10 ").replace(/^(daqui a) uma? /, "$1 1 "); if (l === "it") k = k.replace(/^fra /, "tra "); out = X[3 + i].replace("{s}", k); }
     }
     var G = { de: ["gestern|vorgestern", "welcher tag war "], en: ["yesterday", "what day was "], el: ["χθες|χτες", "τι μέρα ήταν "], es: ["ayer", "qué día fue "], fr: ["hier", "quel jour était-ce "], it: ["ieri", "che giorno era "], nl: ["gisteren", "welke dag was het "], pl: ["wczoraj", "jaki dzień był "], pt: ["ontem", "que dia foi "], tr: ["dün", "günlerden neydi"] }[l];
     if (out && m && i === 4 && re("^(?:" + G[0] + ")$").test(m[1])) out = l === "tr" ? m[1] + " " + G[1] : G[1] + m[1];
@@ -181,7 +181,7 @@
     var t = String(a.t || "").trim(), N = re("^(?:(?:Der|Die|The|El|La|Le|Il|O|A|Ο|Η|Ze|Es war|Das war|Es ist) )?(" + T + "(?: " + T + "){1,4})(?=[.,(:;]|\\s+[\\p{Ll}\\d–(]|$)");
     var m = N.exec(t), w = /^[^.]*?(?::| door) (?:[^.:]{0,20} door )?(?=\p{Lu})(.*)$/u.exec(t); // "Mona Lisa – ressamı: Leonardo da Vinci, …"
     if (m && w && q.indexOf(low(m[1].split(" ")[0])) >= 0) m = N.exec(w[1]);
-    m = m ? m[1].replace(/\.$/, "") : "";
+    m = m ? m[1].replace(/\.$/, "").replace(/ (?:di|van|von|del?|da) (?:Fratelli|D66|PSD).*$/, "") : "";
     return l !== "de" && / Rowling$/.test(m) ? "J. K. Rowling" : m.replace(/^Τζόαν Κ\. /, "Τζόαν ");
   }
   root.livoBezug = function (text, last, lang) {

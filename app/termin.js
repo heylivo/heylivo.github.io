@@ -22,7 +22,7 @@
       left: /^(und |ja |ok )*(wie (lange|viele tage|viel zeit) (ist|sind|habe ich|bleibt|bleiben|dauert)( es| das| mir)?( noch)?( bis dahin| bis dann| dafur| zeit| hin| ubrig)*|in wie ?viele?n? tagen( ist (das|es))?|wie viele tage noch)$|^(und |ja )?wie lange (noch|noch bis dahin|ist es noch bis dahin|dauert es noch)$/, next: /^(und |ja |ok )*(danach|der danach|was (kommt|ist) (dann|danach)|dann|der nachste|was noch|und danach was|was kommt als nachstes)$/,
       day: /^(und |ja |ok )*((an |auf )?(welche[mnr]?|was fur ein(em|en)?) (wochen)?tag( ist (das|es|er)| fallt (das|es|er)| war das)*|wann war das (noch ?mal|nochmal)|wann ist das( noch ?mal| nochmal)?)$/,
       need: /^(und |ja |ok )*(was|wie) (muss|soll|sollte|brauche?|benotige|kann|nehme|mache|bereite)( ich)?( mich)?( da| dafur| dazu| dort| dann| dabei| dagegen| jetzt| noch| alles| darauf)*( mitnehmen| mit| tun| machen| beachten| mitbringen| vor| vorbereiten| dafur| dazu)*$/,
-      where: /^(und |ja |ok )*(wo|wohin)( ist| findet| muss ich| war)( das| der termin| es| da)?( statt| hin| hingehen| genau)*$/ },
+      where: /^(und |ja |ok )*(wo|wohin)( ist| findet| muss ich| war)( das| der termin| der| es| da)?( statt| hin| hingehen| genau)*$/ },
     en: { mot: "Book early and take your vehicle documents with you.", shop: "Book early, garages are often full.", doc: "Take your insurance card and write down your questions beforehand.",
       call: "Best to call soon, the next free appointment is often weeks away.", gift: "Think of a card or a present in good time.", cmp: "A good moment to compare prices.",
       tax: "Best to start collecting receipts and certificates now.", bill: "Have the receipt or invoice ready.", trip: "Check in good time that your ID is still valid.",
