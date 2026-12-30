@@ -264,7 +264,7 @@
 
 1347 How tall is Cologne Cathedral?
 ~ cologne cathedral height | how high is the cologne cathedral
-= A good 157 metres (515 ft). The towers were finished in 1880.
+= A good 157 metres (515 ft). It stands in Cologne, Germany. The towers were finished in 1880.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6lner_Dom
 
@@ -1535,7 +1535,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Vereinigte_Staaten
 
 1572 Who is the president of the USA?
-~ us president | american president | who was the first president of the usa | current us president
+~ us president | american president | who was the first president of the usa | current us president | who is the president | who is president
 = Donald Trump, since 20 January 2025 for the second time (as of December 2026). Elections are every four years, the first president was George Washington.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Liste_der_Pr%C3%A4sidenten_der_Vereinigten_Staaten
@@ -13243,3 +13243,51 @@
 = Your ticket tells you, every airline is different. Often it's 20 to 23 kilos (44 to 50 lb) for the suitcase and 7 to 10 kilos for hand luggage. Weigh it at home, it gets expensive at the airport.
 > -
 # Tipp
+
+5510 Who is the president of France?
+~ french president | who runs france
+= Emmanuel Macron, since May 2017 (as of December 2026). His term ends in May 2027, the election is in spring.
+> -
+# Élysée | https://www.elysee.fr
+
+5511 Who is the prime minister?
+~ who is the prime minister of the uk | uk prime minister | british prime minister | who is the british prime minister | who is the pm
+= Andy Burnham of the Labour Party, since 20 July 2026 (as of December 2026). Before him it was Keir Starmer.
+> -
+# GOV.UK | https://www.gov.uk/government/ministers/prime-minister
+
+5512 Who is the prime minister of Spain?
+~ spanish prime minister | who runs spain | president of spain
+= Pedro Sánchez, as caretaker (as of late December 2026). The king has proposed Alberto Núñez Feijóo, and parliament votes in mid-January 2027.
+> -
+# La Moncloa | https://www.lamoncloa.gob.es
+
+5513 Who is the prime minister of Italy?
+~ italian prime minister | who runs italy
+= Giorgia Meloni of the Brothers of Italy party, since 22 October 2022 (as of December 2026). The president is Sergio Mattarella.
+> -
+# Governo italiano | https://www.governo.it
+
+5515 Who is the president of Portugal?
+~ portuguese president | prime minister of portugal
+= António José Seguro, since 9 March 2026 (as of December 2026). The prime minister is Luís Montenegro.
+> -
+# Presidência da República | https://www.presidencia.pt
+
+5517 Who is the president of Poland?
+~ polish president | prime minister of poland
+= Karol Nawrocki, since 6 August 2025 (as of December 2026). The prime minister is Donald Tusk.
+> -
+# Prezydent RP | https://www.prezydent.pl
+
+5519 Who is the prime minister of the Netherlands?
+~ dutch prime minister
+= Rob Jetten of the D66 party, since 23 February 2026 (as of December 2026). The king is Willem-Alexander.
+> -
+# Rijksoverheid | https://www.rijksoverheid.nl
+
+5520 Who is the chancellor of Austria?
+~ austrian chancellor
+= Christian Stocker of the ÖVP, since 3 March 2025 (as of December 2026).
+> -
+# Bundeskanzleramt | https://www.bundeskanzleramt.gv.at

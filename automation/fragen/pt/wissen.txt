@@ -264,7 +264,7 @@
 
 1347 Quanto mede a catedral de Colónia?
 ~ altura da catedral de Colónia | torres da catedral de Colónia | metros da catedral de Colónia
-= Pouco mais de 157 metros. As torres ficaram prontas em 1880.
+= Pouco mais de 157 metros. Fica em Colónia, na Alemanha. As torres ficaram prontas em 1880.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6lner_Dom
 
@@ -13074,3 +13074,39 @@
 = Está no seu bilhete, cada companhia é diferente. Muitas vezes são 20 a 23 quilos para a mala e 7 a 10 para a bagagem de mão. Pese-a em casa, no aeroporto sai caro.
 > -
 # Tipp
+
+5510 Quem é o presidente de França?
+~ presidente francês | quem governa a frança
+= Emmanuel Macron, desde maio de 2017 (em dezembro de 2026). O mandato acaba em maio de 2027, as eleições são na primavera.
+> -
+# Élysée | https://www.elysee.fr
+
+5511 Quem é o primeiro-ministro britânico?
+~ primeiro ministro do reino unido | primeiro ministro inglês | quem governa a inglaterra
+= Andy Burnham, do Partido Trabalhista, desde 20 de julho de 2026 (em dezembro de 2026). Antes foi Keir Starmer.
+> -
+# GOV.UK | https://www.gov.uk/government/ministers/prime-minister
+
+5512 Quem é o primeiro-ministro de Espanha?
+~ quem governa a espanha | presidente do governo espanhol | primeiro ministro espanhol
+= Pedro Sánchez, apenas em gestão (fim de dezembro de 2026). O rei propôs Alberto Núñez Feijóo, e o parlamento vota em meados de janeiro de 2027.
+> -
+# La Moncloa | https://www.lamoncloa.gob.es
+
+5513 Quem é o primeiro-ministro de Itália?
+~ quem governa a itália | primeira ministra italiana
+= Giorgia Meloni, dos Irmãos de Itália, desde 22 de outubro de 2022 (em dezembro de 2026). O presidente é Sergio Mattarella.
+> -
+# Governo italiano | https://www.governo.it
+
+5515 Quem é o Presidente da República?
+~ quem é o presidente | quem é o presidente de portugal | presidente de portugal | presidente português
+= António José Seguro, desde 9 de março de 2026 (em dezembro de 2026). Antes foi Marcelo Rebelo de Sousa.
+> -
+# Presidência da República | https://www.presidencia.pt
+
+5516 Quem é o primeiro-ministro?
+~ quem é o primeiro ministro de portugal | primeiro ministro português | quem governa portugal
+= Luís Montenegro, do PSD, desde abril de 2024 (em dezembro de 2026). O Presidente da República é António José Seguro.
+> -
+# Governo de Portugal | https://www.portugal.gov.pt

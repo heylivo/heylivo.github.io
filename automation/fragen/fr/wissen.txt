@@ -264,7 +264,7 @@
 
 1347 Quelle est la hauteur de la cathédrale de Cologne ?
 ~ cathédrale de Cologne | tours de la cathédrale de Cologne
-= Un peu plus de 157 mètres. Les tours ont été achevées en 1880.
+= Un peu plus de 157 mètres. Elle se trouve à Cologne, en Allemagne. Les tours ont été achevées en 1880.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6lner_Dom
 
@@ -13074,3 +13074,33 @@
 = C'est écrit sur votre billet, chaque compagnie a ses règles. Souvent 20 à 23 kilos pour la valise et 7 à 10 pour le bagage à main. Pesez-la chez vous, à l'aéroport cela coûte cher.
 > -
 # Tipp
+
+5510 Qui est le président de la France ?
+~ qui est le président | qui est le président de la république | président français | qui est président de la république
+= Emmanuel Macron, depuis mai 2017 (situation de décembre 2026). Son mandat se termine en mai 2027, l'élection a lieu au printemps.
+> -
+# Élysée | https://www.elysee.fr
+
+5511 Qui est le Premier ministre britannique ?
+~ premier ministre du royaume-uni | premier ministre anglais | premier ministre de l'angleterre
+= Andy Burnham, du Parti travailliste, depuis le 20 juillet 2026 (situation de décembre 2026). Avant lui, c'était Keir Starmer.
+> -
+# GOV.UK | https://www.gov.uk/government/ministers/prime-minister
+
+5512 Qui est le Premier ministre espagnol ?
+~ qui gouverne l'espagne | président de l'espagne | premier ministre de l'espagne
+= Pedro Sánchez, par intérim (fin décembre 2026). Le roi a proposé Alberto Núñez Feijóo, le parlement vote mi-janvier 2027.
+> -
+# La Moncloa | https://www.lamoncloa.gob.es
+
+5513 Qui est le Premier ministre italien ?
+~ qui gouverne l'italie | première ministre italienne
+= Giorgia Meloni, du parti Frères d'Italie, depuis le 22 octobre 2022 (situation de décembre 2026). Le président est Sergio Mattarella.
+> -
+# Governo italiano | https://www.governo.it
+
+5514 Qui est le Premier ministre ?
+~ qui est le premier ministre français | premier ministre de la france | qui dirige le gouvernement
+= Sébastien Lecornu, depuis le 9 septembre 2025 (situation de décembre 2026). Le président est Emmanuel Macron.
+> -
+# Gouvernement | https://www.info.gouv.fr/composition-du-gouvernement

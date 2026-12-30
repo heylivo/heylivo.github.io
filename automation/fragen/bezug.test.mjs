@@ -53,3 +53,23 @@ process.exitCode = bad ? 1 : 0;
   console.log("Stadt und neuer Name: " + (C.length - schlecht) + " von " + C.length + " richtig");
   if (schlecht) process.exit(1);
 }
+// Ort, Tag und Person aus der letzten Antwort (31.12.2026)
+{
+  const A = (q, t, kind) => ({ q, t, kind, at: Date.now() }), b = globalThis.livoBezug; let n = 0, f = 0;
+  const ok = (r, want, what) => { n++; if (r !== want) { f++; console.log("FALSCH " + what + " | " + r + " | erwartet: " + want); } };
+  ok(b("Wie weit ist das von Berlin?", A("hauptstadt italien", "Die Hauptstadt von Italien ist Rom.", "land"), "de"), "wie weit ist Rom von berlin?", "Entfernung");
+  ok(b("Und wie ist das Wetter dort?", A("Wie weit ist das von Berlin?", "x", "calc"), "de"), "wie ist das wetter in Rom?", "Wetter dort");
+  ok(b("Und wie ist das Wetter dort?", A("Wie weit ist das von Berlin?", "x", "calc"), "de"), "wie ist das wetter in Rom?", "Wetter dort, zweimal gefragt");
+  ok(b("Wie spät ist es dort?", A("Und wie ist das Wetter dort?", "x", "weather"), "de"), "wie spät ist es in Rom?", "Uhrzeit dort");
+  ok(b("Wie weit ist das von Berlin?", A("wer war mozart", "x", "katalog"), "de"), "Wie weit ist das von Berlin?", "ohne Ort");
+  ok(b("Jak daleko to jest z Warszawy?", A("stolica", "Włochy: stolica to Rzym.", "land"), "pl"), "jak daleko jest Rzym z warszawy?", "pl");
+  ok(b("Ankara'ya ne kadar uzak?", A("başkent", "İtalya: başkent Roma.", "land"), "tr"), "Roma ankara'ya ne kadar uzak?", "tr");
+  ok(b("Und in zwei Wochen?", A("Welcher Tag ist heute?", "x", "fact"), "de"), "welches datum ist in zwei wochen?", "Tag");
+  ok(b("Und in zwei Wochen?", A("Was habe ich heute?", "x", "own"), "de"), "Und in zwei Wochen?", "eigene Termine bleiben");
+  ok(b("What day is it in two weeks?", null, "en"), "what is the date in two weeks?", "en ganze Frage");
+  ok(b("Was habe ich in zwei Wochen?", null, "de"), "Was habe ich in zwei Wochen?", "eigene Termine");
+  ok(b("Wann ist sie geboren?", A("Wer hat Harry Potter geschrieben?", "Joanne K. Rowling. Es gibt sieben Bände.", "katalog"), "de"), "wann ist Joanne K. Rowling geboren?", "Person");
+  ok(b("Wie alt ist er?", A("Wer ist Bundeskanzler?", "Friedrich Merz, seit dem 6. Mai 2025.", "katalog"), "de"), "wie alt ist Friedrich Merz?", "Amt");
+  console.log("Ort, Tag, Person: " + (n - f) + " von " + n + " richtig");
+  if (f) process.exitCode = 1;
+}

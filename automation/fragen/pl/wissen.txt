@@ -264,7 +264,7 @@
 
 1347 Jak wysoka jest katedra w Kolonii?
 ~ katedra kolońska | wysokość katedry w Kolonii | kiedy ukończono katedrę w Kolonii
-= Ponad 157 metrów. Wieże ukończono w 1880 roku.
+= Ponad 157 metrów. Stoi w Kolonii w Niemczech. Wieże ukończono w 1880 roku.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6lner_Dom
 
@@ -13114,3 +13114,39 @@
 = To jest na bilecie, każda linia ma swoje zasady. Często to 20 do 23 kilo na walizkę i 7 do 10 kilo na bagaż podręczny. Zważ ją w domu, na lotnisku robi się drogo.
 > -
 # Tipp
+
+5510 Kto jest prezydentem Francji?
+~ prezydent francji | kto rządzi francją
+= Emmanuel Macron, od maja 2017 roku (stan na grudzień 2026). Kadencja kończy się w maju 2027 roku, wybory są wiosną.
+> -
+# Élysée | https://www.elysee.fr
+
+5511 Kto jest premierem Wielkiej Brytanii?
+~ brytyjski premier | premier anglii | kto rządzi anglią
+= Andy Burnham z Partii Pracy, od 20 lipca 2026 roku (stan na grudzień 2026). Przed nim był Keir Starmer.
+> -
+# GOV.UK | https://www.gov.uk/government/ministers/prime-minister
+
+5512 Kto jest premierem Hiszpanii?
+~ hiszpański premier | kto rządzi hiszpanią
+= Pedro Sánchez, już tylko tymczasowo (koniec grudnia 2026). Król zaproponował Alberta Núñeza Feijóo, parlament głosuje w połowie stycznia 2027 roku.
+> -
+# La Moncloa | https://www.lamoncloa.gob.es
+
+5513 Kto jest premierem Włoch?
+~ premier włoch | kto rządzi włochami
+= Giorgia Meloni z partii Bracia Włosi, od 22 października 2022 roku (stan na grudzień 2026). Prezydentem jest Sergio Mattarella.
+> -
+# Governo italiano | https://www.governo.it
+
+5517 Kto jest prezydentem Polski?
+~ kto jest prezydentem | prezydent polski | kto jest teraz prezydentem
+= Karol Nawrocki, od 6 sierpnia 2025 roku (stan na grudzień 2026). Przed nim był Andrzej Duda.
+> -
+# Prezydent RP | https://www.prezydent.pl
+
+5518 Kto jest premierem Polski?
+~ kto jest premierem | premier polski | kto rządzi polską | kto jest szefem rządu
+= Donald Tusk, od 13 grudnia 2023 roku (stan na grudzień 2026). Prezydentem jest Karol Nawrocki.
+> -
+# KPRM | https://www.gov.pl/web/premier

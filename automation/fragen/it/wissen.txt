@@ -264,7 +264,7 @@
 
 1347 Quanto è alto il duomo di Colonia?
 ~ altezza del duomo di Colonia | cattedrale di Colonia | torri del duomo di Colonia
-= Poco più di 157 metri. Le torri furono finite nel 1880.
+= Poco più di 157 metri. Si trova a Colonia, in Germania. Le torri furono finite nel 1880.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/K%C3%B6lner_Dom
 
@@ -6616,7 +6616,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Russisches_Alphabet
 
 4420 Chi è il presidente della Repubblica?
-~ presidente della repubblica italiana | presidente italiano
+~ presidente della repubblica italiana | presidente italiano | chi è il presidente | chi è il presidente dell'italia
 = Sergio Mattarella, dal 2015 (a dicembre 2026). Il governo è guidato dal presidente del Consiglio.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sergio_Mattarella
@@ -13167,3 +13167,27 @@
 = È scritto sul biglietto, ogni compagnia ha le sue regole. Spesso sono 20–23 chili per la valigia e 7–10 per il bagaglio a mano. Pesala a casa, in aeroporto costa caro.
 > -
 # Tipp
+
+5510 Chi è il presidente della Francia?
+~ presidente francese | chi governa la francia
+= Emmanuel Macron, da maggio 2017 (a dicembre 2026). Il mandato finisce a maggio 2027, si vota in primavera.
+> -
+# Élysée | https://www.elysee.fr
+
+5511 Chi è il primo ministro britannico?
+~ primo ministro inglese | primo ministro del regno unito | chi governa l'inghilterra
+= Andy Burnham del Partito Laburista, dal 20 luglio 2026 (a dicembre 2026). Prima c'era Keir Starmer.
+> -
+# GOV.UK | https://www.gov.uk/government/ministers/prime-minister
+
+5512 Chi è il primo ministro spagnolo?
+~ chi governa la spagna | presidente della spagna | primo ministro della spagna
+= Pedro Sánchez, solo per gli affari correnti (fine dicembre 2026). Il re ha proposto Alberto Núñez Feijóo, il parlamento vota a metà gennaio 2027.
+> -
+# La Moncloa | https://www.lamoncloa.gob.es
+
+5513 Chi è il presidente del Consiglio?
+~ chi è il premier | chi è il primo ministro | chi è il capo del governo | chi governa l'italia
+= Giorgia Meloni di Fratelli d'Italia, dal 22 ottobre 2022 (a dicembre 2026). Il capo dello Stato è Sergio Mattarella.
+> -
+# Governo italiano | https://www.governo.it
