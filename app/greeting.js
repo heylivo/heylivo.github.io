@@ -1342,7 +1342,11 @@
   };
   function umform(text) {
     var s = simple(text).replace(/[?¿!;,.:'’`´-]/g, " ").replace(/\s+/g, " ").trim(), r = (UMFORM[LANG] || []).filter(function (x) { return x[0].test(s); })[0];
-    if (!r && AMT_WORT.test(" " + s + " ") && JETZT.test(" " + s + " ")) return (" " + s + " ").replace(JETZT, " ").trim();
+    if (!r && AMT_WORT.test(" " + s + " ") && JETZT.test(" " + s + " ")) {
+      var ohne = (" " + s + " ").replace(JETZT, " ").trim(), da = null;
+      if (ohne.indexOf(" ") < 0) try { da = window.livoKatalog && livoKatalog.stich(text); } catch (e) { } // "current pope" steht so im Katalog
+      return da ? text : ohne.indexOf(" ") < 0 ? ({ de: "wer ist der ", en: "who is the ", el: "ποιοσ ειναι ο ", es: "quien es el ", fr: "qui est le ", it: "chi e il ", nl: "wie is de ", pl: "kto jest ", pt: "quem e o ", tr: "" })[LANG] + ohne : ohne;
+    }
     return r ? s.replace(r[0], r[1]) : text;
   }
   // "Wer ist der heutige Bundeskanzler?" wie "Wer ist der Bundeskanzler?" (alle zehn Sprachen, 30.12.2026)
@@ -1581,6 +1585,8 @@
   // katalog(f, text): f = "app", "sure" oder "late" - setzt auch Quelle und Erinnerungs-Angebot
   // "fisch einfrieren" fragte nach dem Wetter, "auto verkaufen" zeigte die Inspektion (Komplettprüfung, 30.12.2026): Was wörtlich im
   // Katalog steht, geht vor - außer die Wörter passen zu einer eigenen Frist ("reisepass", "handyvertrag kündigen", "wann muss mein Auto zur Inspektion").
+  // "Ostern Menü", "Easter wishes": nicht das Datum. Sonst sagt das Stichwort allein, wann Ostern ist.
+  var OSTER_MEHR = /(^| )(menu|spruch|spruche|gruss\S*|bedeutung|essen|brunch|lunch|dinner|breakfast|wishes|message|card|meaning|food|mesaji|sozleri|kutlamasi|yemegi|kahvaltisi)( |$)/;
   function stichwort(text) {
     var x = null, s = simple(text);
     try { x = window.livoKatalog && livoKatalog.stich ? livoKatalog.stich(text) : null; } catch (e) { return null; }
@@ -1589,7 +1595,7 @@
       if (OWNC.test(s) || /^(wetter|regen|schnee|gewitter|sturm|nebel|hagel|sonne|weather|rain|snow|fog|storm|sun|καιροσ|βροχη|χιονι|ομιχλη|καταιγιδα|ηλιοσ|tiempo|lluvia|nieve|niebla|tormenta|sol|meteo|pluie|neige|orage|brouillard|soleil|tempo|pioggia|neve|nebbia|temporale|sole|weer|sneeuw|mist|onweer|zon|pogoda|deszcz|snieg|mgla|burza|slonce|chuva|nevoeiro|trovoada|hava|yagmur|kar|sis|firtina|gunes)$/.test(s)) return null;
       try { if (!/(wunsche|gruse|grusse|geld|deko|essen|menu|stollen|platzchen|filme|party|vorsatze|geschenke?|kranz|kalender|freibetrag)$/.test(s) && typeof livoFacts === "function" && livoFacts(text, s)) return null; } catch (e) { }
     }
-    if (s.split(" ").length < 4 && /(^| )(ostern|easter|πασχα|pascua|paques|pasqua|pasen|wielkanoc|pascoa|paskalya)( |$)/.test(s)) try { if (typeof livoFacts === "function" && livoFacts(text, s)) return null; } catch (e) { } // "orthodoxes Ostern": das Datum
+    if (s.split(" ").length < 4 && /(^| )(ostern|easter|πασχα|pascua|paques|pasqua|pasen|wielkanoc|pascoa|paskalya)( |$)/.test(s) && !OSTER_MEHR.test(s)) try { if (typeof livoFacts === "function" && livoFacts(text, s)) return null; } catch (e) { } // "orthodoxes Ostern": das Datum
     var W = WHEN[LANG] || WHEN.en, rest = typeof livoLeft === "function" ? livoLeft(s, W.stop + " " + (TOPIC_STOP[LANG] || "")).filter(function (w) { return w.length > 1 && !/^\d+$/.test(w); }) : s.split(" ");
     var own = sortedItems().map(itemSearchText).join(" "), hit = rest.filter(function (w) { return own.indexOf(" " + w + " ") >= 0; }).length, fit = rest.length ? hit / rest.length : 0;
     var due = x.back || W.q.test(s) || (AGENDA[LANG] || AGENDA.en)[0].test(s); // "renew my passport", "kein internet": Anleitung, nicht das Datum

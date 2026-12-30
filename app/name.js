@@ -129,7 +129,8 @@
     handle: function (text, s) {
       if (!K() || !N[LANG]) return null;
       var x = X(), q = s || K().simple(text), n = "";
-      if (x.forget.test(q) && q.split(" ").length <= 6) {
+      // "Ich vergesse immer Namen" ist eine Frage an den Katalog und löscht nichts
+      if (x.forget.test(q) && q.split(" ").length <= 6 && !/(^| )(immer|dauernd|standig|always|keep|names|παντα|συνεχεια|ονοματα|toujours|noms|prenoms|siempre|nombres|sempre|nomi|nomes|altijd|zawsze|ciagle|imion|imiona|hep|surekli|isimleri)( |$)/.test(q)) {
         try { localStorage.removeItem(KEY); Object.keys(N).forEach(function (l) { localStorage.removeItem(KEY + "." + l); }); } catch (e) {}
         asking = false;
         return x.gone;
