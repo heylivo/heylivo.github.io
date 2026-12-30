@@ -15,11 +15,11 @@
 = hallo@heylivo.com adresine bir e-posta yaz.
 
 6 heylivo hangi dillerde var?
-~ heylivo dilleri | heylivo dilini değiştirmek | heylivo türkçe var mı | livo kaç dil biliyor
-= On dilde: Almanca, İngilizce, Yunanca, İspanyolca, Fransızca, İtalyanca, Felemenkçe, Lehçe, Portekizce ve Türkçe.
+~ heylivo dilleri | heylivo dilini değiştirmek | heylivo türkçe var mı | livo kaç dil biliyor | dili nasıl değiştiririm | dil nasıl değiştirilir
+= On dilde: Almanca, İngilizce, Yunanca, İspanyolca, Fransızca, İtalyanca, Felemenkçe, Lehçe, Portekizce ve Türkçe. Değiştirmek için en üstte «TR»ye dokun.
 
 7 heylivo ücretsiz mi?
-~ heylivo paralı mı | heylivo için ödeme yapılıyor mu | heylivo ücretsiz deneme | uygulama bedava mı
+~ heylivo paralı mı | heylivo için ödeme yapılıyor mu | heylivo ücretsiz deneme | uygulama bedava mı | uygulama ne kadar
 = heylivo'yu 30 gün ücretsiz deneyebilirsin. Sonrasında Livo Plus bir tam yıl için 11,99 €. Abonelik değildir.
 
 8 Livo Plus ne kadar?
@@ -307,7 +307,7 @@
 = İnternet gerekir ve 30 günden sonra eklemek yılda 11,99 € tutar. Resim, alışveriş listesi ve karanlık mod yok. Bazen soruyu da yanlış anlarım.
 
 4063 Doğum gününü nasıl eklerim?
-~ doğum günü kaydedebilir miyim | doğum günlerini aklında tutabilir misin
+~ doğum günü kaydedebilir miyim | doğum günlerini aklında tutabilir misin | doğum günü nasıl eklenir
 = “Hey Livo”ya dokun ve örneğin şunu söyle: “Anna'nın doğum günü 12 Mayıs”. Her yıl yeniden gelir, zamanında hatırlatırım.
 
 4064 Başkaları için randevu ekleyebilir miyim?

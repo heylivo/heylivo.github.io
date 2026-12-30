@@ -690,7 +690,7 @@
         age: "quantos anos tem|quantos anos tens|que idade tem|que idade tens|quando faz anos|quando fazes anos|quando nasceu|quando nasceste|desde quando existe",
         maker: "quem (?:o |te )?(?:criou|fez|programou|inventou|construiu|desenvolveu)(?: voce| o livo)?|quem e o seu criador|quem e o teu criador",
         home: "onde mora|onde moras|onde vive|onde vives|de onde e|de onde es|de onde vem|de onde vens|onde esta|onde estas",
-        here: "esta ai|estas ai|ainda esta ai|ainda estas ai|ouve-me|ouves-me|esta a ouvir|estas a ouvir|esta acordado|esta la|estas la|ola esta ai",
+        here: "consegues ouvir-me|consegue ouvir-me|estas a ouvir-me|esta ai|estas ai|ainda esta ai|ainda estas ai|ouve-me|ouves-me|esta a ouvir|estas a ouvir|esta acordado|esta la|estas la|ola esta ai",
         doing: "o que esta a fazer|o que estas a fazer|que faz|o que faz|o que fazes|o que faz o dia todo",
         like: "amo-te|amo te|adoro-te|gosto de ti|gosto de voce|gosta de mim|gostas de mim|ama-me|amas-me|casa comigo|quer casar comigo|tem sentimentos|tens sentimentos|tem namorado|tem namorada",
         thanks2: "obrigado pela ajuda|obrigada pela ajuda|obrigado por tudo|obrigada por tudo|muito obrigado pela ajuda|muito obrigada pela ajuda|agradeco a ajuda|muitissimo obrigad[oa]|agradeco|agradeco muito|obrigad[oa] pel[ao]s? (?:respostas?|informacao|informacoes|tempo)",

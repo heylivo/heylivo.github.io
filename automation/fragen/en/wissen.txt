@@ -12351,7 +12351,7 @@
 # GOV.UK | https://www.gov.uk/drink-drive-limit
 
 1094 At what age can I drive?
-~ how old do you have to be to drive | when can i get my driving licence | driving age
+~ how old do you have to be to drive | when can i get my driving licence | driving age | when can you drive a car | when can i drive a car | at what age can you drive
 = In the UK you can drive a car on the road from 17, and apply for the provisional licence at 15 years and 9 months. In most US states a licence is possible from 16, a learner's permit often from 15.
 > -
 # GOV.UK | https://www.gov.uk/apply-first-provisional-driving-licence
@@ -13133,5 +13133,17 @@
 5493 What does ASAP mean?
 ~ asap meaning | what does asap stand for
 = “As soon as possible”.
+> -
+# Tipp
+
+5494 What do I wear at 0 degrees?
+~ what to wear at zero degrees | what to wear at freezing temperatures | clothes for 0 degrees
+= Several layers: a warm vest, a jumper and a winter coat, plus hat, scarf, gloves and sturdy shoes. That is 32 °F, so watch out for ice.
+> -
+# Tipp
+
+5495 How do I get better quickly?
+~ how to get well soon | how do i recover quickly | how to feel better when sick
+= Rest, sleep a lot, drink enough and eat light meals. Wait with sport until you feel well. If it gets worse or drags on, see a doctor. Get well soon!
 > -
 # Tipp

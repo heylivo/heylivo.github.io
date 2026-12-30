@@ -77,7 +77,7 @@
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/fleisch-haltbarkeit-und-lagerung-58928
 
 90 Quanto tempo dura o leite aberto?
-~ leite aberto | o leite cheira mal | leite talhado | leite azedo
+~ leite aberto | o leite cheira mal | leite talhado | leite azedo | quanto tempo dura o leite | quanto dura o leite
 = No frigorífico uns 3 ou 4 dias. Se cheirar mal, souber a amargo ou tiver grumos, deite-o fora.
 > Gastar o leite | i3
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/milch-alles-wichtige-zu-haltbarkeit-und-lagerung-58934
@@ -1925,7 +1925,7 @@
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/f/fisch
 
 1026 Como sei se um ovo ainda está bom?
-~ ovo estragado | ovo boia na água | ovo podre | como sei se um ovo está fresco | como saber se o ovo é fresco
+~ ovo estragado | ovo boia na água | ovo podre | como sei se um ovo está fresco | como saber se o ovo é fresco | como saber se um ovo está estragado
 = Ponha-o num copo de água. Se ficar em baixo, está fresco. Se boiar, é velho. Depois da data coma os ovos só bem cozidos, e se um cheirar a podre, deite-o fora.
 > Gastar os ovos | i5
 # Zu gut für die Tonne | https://www.zugutfuerdietonne.de/lebensmittel-az/e/eier

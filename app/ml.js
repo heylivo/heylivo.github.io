@@ -96,7 +96,7 @@
       return Promise.all([one(text)].concat(more.filter(function (q) { return q !== text; }).map(one))).then(function (r) { return r[0]; });
     },
     // greeting.js: getippter Text und Text mit Umlauten ("naechste" -> "nächste") sind dieselbe Frage
-    as: function (typed, text) { if (typed !== text && last[typed] && !last[text]) last[text] = last[typed]; },
+    as: function (typed, text) { if (window.livoAlltag && livoAlltag.mein && livoAlltag.mein(typed)) { delete last[typed]; delete last[text]; return; } /* eigene Termine: keine Bedeutungssuche */ if (typed !== text && last[typed] && !last[text]) last[text] = last[typed]; },
     // Ergebnis zu genau dieser Frage (synchron, für katalog.js und wissen.js)
     get: function (text) { return last[text] || null; }
   };

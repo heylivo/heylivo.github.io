@@ -138,9 +138,29 @@
     t = t.replace(/(^|\s)(?:hey|hei|hai|hay|he|hi|ei|ay|hal)l(?:i|ie|ee|y|e)[vwbf]oh?(?=[\s?!.,]|$)/gi, function (m, a) { return /heylivo/i.test(m) ? m : a + "Hey Livo"; });
     return t.replace(new RegExp("^((?:was kann|was macht|was ist|wer ist|wie funktioniert|what can|what does|what is|who is|τι κάνει|τι είναι|τι μπορεί να κάνει|qué es|qué puede hacer|qui est|que fait|que peut faire|cosa fa|cos'è|cosa può fare|chi è|wat kan|wat is|wat doet|co potrafi|co to jest|kim jest|o que é|o que faz|quem é)\\s+)" + SURE + "(?=[\\s?!.,]|$)", "i"), "$1Livo");
   }
+  // Fragen nach den eigenen Terminen in einem Zeitraum (30.12.2026): "Was habe ich diese Woche?", "Was steht heute an?", "Was muss ich am
+  // Wochenende machen?" - alle Formen werden zu der einen Frage, die sicher im eigenen Kalender nachsieht. Es muss der ganze Satz passen.
+  var OWN = {
+    de: [/^(?:und )?(?:welche termine habe ich {T}|was (?:steht|liegt)(?: bei mir)? {T}(?: denn| noch| alles| bei mir)* an|was (?:muss|soll|habe|hab) ich(?: denn| noch)? {T}(?: denn| noch| alles)*(?: tun| machen| erledigen| vor| zu tun| zu erledigen| geplant)?|(?:habe|hab|muss) ich {T}(?: noch)? (?:was|etwas|termine|irgendwas)(?: vor| geplant| machen| erledigen| tun)?)$/, "heute(?: abend| nachmittag| morgen)?|morgen|übermorgen|(?:in )?(?:diese|dieser|nächste|nächster|kommende|kommender) woche|am wochenende|dieses wochenende|(?:in )?(?:diesen|diesem|nächsten) monat", "Welche Termine habe ich {T}?"],
+    en: [/^(?:and )?(?:what do i have(?: to do| planned| going on)?(?: on)? {T}|what(?:'s| is) (?:on|due|happening|planned)(?: for)? {T}|what have i got(?: on)? {T}|do i have (?:anything|something|appointments|plans)(?: on| planned)? {T})$/, "today|tomorrow|(?:this|next) week|(?:this|next) weekend|this month|next month", "What's due {T}?"],
+    el: [/^(?:και )?(?:ποια ραντεβού έχω {T}|τι έχω(?: να κάνω)? {T}|τι πρέπει να κάνω {T}|έχω (?:κάτι|τίποτα) {T})$/, "σήμερα|αύριο|μεθαύριο|αυτή την εβδομάδα|αυτήν την εβδομάδα|την επόμενη εβδομάδα|το σαββατοκύριακο|αυτόν τον μήνα|αυτό τον μήνα", "Ποια ραντεβού έχω {T};"],
+    es: [/^(?:y )?(?:qué tengo(?: que hacer| previsto)? {T}|tengo algo {T})$/, "hoy|mañana|pasado mañana|esta semana|la próxima semana|la semana que viene|(?:este|el) fin de semana|este mes", "¿Qué citas tengo {T}?"],
+    fr: [/^(?:et )?(?:qu'est[- ]ce que (?:j'ai|je dois faire)(?: de prévu| à faire)? {T}|que dois-je faire {T}|j'ai quoi {T}|qu'ai-je {T}|j'ai quelque chose (?:de prévu )?{T})$/, "aujourd'hui|demain|après-demain|cette semaine|la semaine prochaine|ce week-end|ce mois-ci", "Quels rendez-vous ai-je {T} ?"],
+    it: [/^(?:e )?(?:quali appuntamenti ho {T}|(?:che )?cosa (?:ho|devo fare)(?: da fare| in programma)? {T}|che ho {T}|ho qualcosa {T})$/, "oggi|domani|dopodomani|questa settimana|la prossima settimana|la settimana prossima|(?:questo|nel) fine settimana|nel weekend|questo mese", "Quali appuntamenti ho {T}?"],
+    nl: [/^(?:en )?(?:wat (?:heb|moet) ik {T}(?: doen| te doen| gepland)?|wat staat er {T} (?:op|gepland)|heb ik {T} (?:iets|wat)(?: gepland)?)$/, "vandaag|morgen|overmorgen|deze week|volgende week|dit weekend|in het weekend|deze maand", "Welke afspraken heb ik {T}?"],
+    pl: [/^(?:a )?(?:co (?:mam|muszę)(?: zrobić| do zrobienia)? {T}(?: zrobić| do zrobienia| w planach)?|(?:czy )?mam coś {T})$/, "dziś|dzisiaj|jutro|pojutrze|w tym tygodniu|w przyszłym tygodniu|w weekend|w tym miesiącu", "Jakie mam terminy {T}?"],
+    pt: [/^(?:e )?(?:(?:que )?compromissos (?:tenho )?{T}|o que está marcado {T}|o que (?:é que )?tenho(?: de fazer| que fazer| para fazer| marcado)? {T}|tenho (?:alguma coisa|algo) {T})$/, "hoje|amanhã|depois de amanhã|esta semana|na próxima semana|a próxima semana|(?:este|no) fim de semana|este mês", "Quais são os meus compromissos {T}?"],
+    tr: [/^(?:peki )?(?:{T} (?:ne var|neler var|nelerim var|ne yapmam (?:lazım|gerekiyor)|ne yapacağım|bir şeyim var mı))$/, "bugün|yarın|öbür gün|bu hafta|gelecek hafta|önümüzdeki hafta|(?:bu )?hafta sonu|bu ay", "{T} hangi randevularım var?"]
+  };
+  Object.keys(OWN).forEach(function (l) { OWN[l][0] = new RegExp(OWN[l][0].source.replace(/\{T\}/g, "(" + OWN[l][1] + ")"), "i"); });
+  function eigen(t) {
+    var l = typeof LANG === "string" ? LANG : "de", o = OWN[l], m = o && o[0].exec(t.replace(/[’`´]/g, "'").replace(/^[¿¡\s]+|[\s?!.;]+$/g, "").replace(/\s+/g, " "));
+    return m ? o[2].replace("{T}", m.slice(1).filter(Boolean)[0].replace(/^(?:am|dieses) wochenende$/i, "dieses Wochenende").replace(/^nel (?:weekend|fine settimana)$/i, "questo fine settimana").replace(/^το (?=σαββατοκύριακο$)/i, "αυτό το ")) : t;
+  }
   function klar(text) {
     var t = name(String(text)).replace(/^(was (?:kann|macht|ist)|wie funktioniert|wofür ist)\s+(?:diese|dieser|die|der)abb?(?=\s|[?!.,]|$)/i, "$1 die App"); // "Was kann dieseab?"
     t = t.replace(/^wer (?:ist|bist)(?: denn)? (?:hey )?livo(?=\s*[?!.]*$)/i, "Wer bist du").replace(/^who is (?:hey )?livo(?=\s*[?!.]*$)/i, "Who are you");
+    t = eigen(t).replace(/^what(?:['’]s| is) today(?=\s*[?.!]*$)/i, "What day is today").replace(/^(yarın|dün) günlerden ne(?:dir)?(?=\s*[?.!]*$)/i, "$1 hangi gün");
     // "Kannst du mir sagen, wo der Eiffelturm steht?" -> "Wo steht der Eiffelturm?" (30.12.2026): Nebensatz wieder als Frage, auch Englisch
     t = t.replace(/^(?:bitte )?(?:kannst|könntest|kannste) du (?:mir )?(?:bitte )?(?:mal )?(?:sagen|erklären|verraten),?\s+(.+)$|^(?:weißt|weisst) du(?: vielleicht| zufällig)?,?\s+(.+)$|^sag (?:mir )?(?:mal |bitte )?,?\s*(.+)$/i, function (m, x, y, z) {
       var q = x || y || z, n = /^((?:wie ?viele? \S+|wie (?:spät|hoch|groß|alt|lange|lang|weit|schwer|teuer|schnell|tief|oft)|welche[rsn]? \S+|woher|warum|wieso|wer|wie|wann|was|wo))\s+(.+?)\s+(ist|sind|war|waren|heißt|heißen|liegt|liegen|steht|stehen|hat|haben|gibt|kommt|kommen|wohnt|kostet|kosten|dauert|wird|macht|bedeutet|lebt|leben|funktioniert|geht|schreibt|entsteht|wächst|wiegt|beginnt|endet)\s*[?.!]*$/i.exec(q);
@@ -166,5 +186,5 @@
     try { if (root.livoBezug) t = root.livoBezug(t); } catch (e) { } // "Wo hängt sie?" nach "Was ist die Mona Lisa?" (bezug.js)
     return t;
   }
-  root.livoAlltag = { klar: klar, ort: ort, kilo: kilo, land: land, odd: odd };
+  root.livoAlltag = { klar: klar, mein: function (t) { return eigen(String(t)) !== String(t); }, ort: ort, kilo: kilo, land: land, odd: odd };
 })(typeof window !== "undefined" ? window : globalThis);
