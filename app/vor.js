@@ -130,6 +130,8 @@
   // "Wie wird das Wetter dort?" -> "… in Hamburg", "Wie weit ist das von Rhodos?" -> "Wie weit ist Hamburg von Rhodos?"
   function placed(text, weak) {
     var t = T[LANG], w = split(text), n = w.map(norm), p = null, done = false, far = window.livoWeitMode ? livoWeitMode(n.join(" ")) : "";
+    // Italienisch: "la" ist fast immer der Artikel ("la luce"), nur "là" oder "la" am Satzende heißt "dort" (30.12.2026)
+    if (LANG === "it") n = n.map(function (x, k) { return x === "la" && !/[àÀ]/.test(w[k]) && k < n.length - 1 ? "la~" : x; });
     if (!t) return "";
     function has(list) { return list.some(function (x) { return n.indexOf(x) >= 0; }); }
     if (!has(t.in[0]) && !has(t.to[0]) && !(weak && far)) return "";

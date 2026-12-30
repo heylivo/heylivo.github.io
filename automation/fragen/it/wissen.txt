@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Come funziona una bussola?
-~ una bussola | trovare il nord | orientarsi senza bussola
+~ una bussola | trovare il nord | orientarsi senza bussola | Come trovo il nord senza bussola? | dov'è il nord
 = L'ago magnetico segue il campo magnetico della Terra e indica il nord. Senza bussola aiuta il sole: a mezzogiorno nell'emisfero nord è a sud.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -10581,3 +10581,33 @@
 = Documenti, auto, contratti e assicurazioni, salute, famiglia e bambini, viaggi e vacanze, pagamenti, appuntamenti e vita quotidiana. Puoi anche creare una categoria tua.
 > -
 # heylivo | https://heylivo.com/
+
+5130 Come monto una tenda da campeggio?
+~ montare una tenda | piantare la tenda
+= Scegli un punto piano senza sassi e stendi il telo. Infila i paletti, alza la tenda interna, metti sopra il telo esterno e tira tutto con picchetti e tiranti. L'ingresso va dalla parte opposta al vento.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zelt
+
+5131 Come chiudo i buchi nel muro?
+~ stuccare i buchi | chiudere buchi del trapano
+= Togli il tassello, elimina la polvere e inumidisci un po' il buco. Riempilo di stucco, liscialo e lascia asciugare. Poi carteggia leggermente e ridipingi se serve.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bohren
+
+5132 Come imballo i bicchieri per un trasloco?
+~ imballare bicchieri e piatti | bicchieri nello scatolone
+= Avvolgi ogni bicchiere nella carta e riempilo anche dentro. Bicchieri in piedi, piatti di taglio. Imbottisci il fondo e i vuoti con carta o asciugamani e non appesantire troppo la scatola.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umzug
+
+5133 Come metto le lenti a contatto?
+~ mettere le lenti a contatto | inserire le lentine
+= Lava e asciuga le mani. Metti la lente sulla punta del dito: deve sembrare una coppetta, senza il bordo verso l'esterno. Abbassa la palpebra inferiore, appoggiala piano e sbatti le palpebre. Mai acqua del rubinetto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kontaktlinse
+
+5134 Come si mescolano le carte?
+~ mischiare le carte | mescolare un mazzo
+= Il modo più facile: tieni il mazzo in una mano, con l'altra estrai piccoli gruppi e rimettili davanti o dietro, più volte. Fallo una decina di volte e poi fai tagliare il mazzo a qualcuno.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mischen_(Kartenspiel)

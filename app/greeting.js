@@ -1187,8 +1187,10 @@
     if (!force || !askMode || !window.livoVor || hush || mineTurkish(text)) return run(text);
     var typed0 = text;
     if (window.livoAlltag) text = livoAlltag.klar(text); // "Was was kann dieser ab" (alltag.js)
-    text = howMany(livoVor.city(text));
-    text = lifeOf(text) || pastForm(text);
+    if (!(window.livoKatalog && livoKatalog.said(text))) { // steht wörtlich im Katalog: nicht umbauen ("What can I do in Tuscany?")
+      text = howMany(livoVor.city(text));
+      text = lifeOf(text) || pastForm(text);
+    }
     if (window.livoMl) livoMl.as(typed0, text);
     var ask0 = lastAsk, r, k, i, list, two = null, found = null, said, V = window.livoVor;
     function probe(q) { hush = { t: null }; window.livoHold = 1; kind = "own"; try { return run(q); } finally { said = hush.t; hush = null; window.livoHold = 0; } }
@@ -1206,7 +1208,7 @@
         var sound = i ? V.tidy(text) : text; sound = sound && livoKlang.phrase(sound);
         if (sound) { r = probe(sound); if (!missed(r) && kind === "katalog") return done(r); lastAsk = ask0; }
       }
-      var strong = V.strong(text); // "Wie wird das Wetter dort?"
+      var strong = window.livoKatalog && livoKatalog.said(text) ? "" : V.strong(text); // "Wie wird das Wetter dort?"
       if (strong) { r = probe(strong); if (!missed(r)) return done(r); lastAsk = ask0; }
       two = !(window.livoKatalog && livoKatalog.said(text)) && V.parts(text);
       if (two) {
@@ -1227,7 +1229,7 @@
       r = probe(text); k = kind;
       // "Was passiert, wenn ich keine Steuer zahle?" meint nie die eigene Frist "Steuererklärung"
       var world = k === "own" && !missed(r) && WORLD[LANG] && WORLD[LANG].test(simple(text)) && !(window.livoKatalog && livoKatalog.personal && livoKatalog.personal(text));
-      if (kind === "katalog" && R) { // "Geht das auch mit Essig?"
+      if (kind === "katalog" && R && !(window.livoKatalog && livoKatalog.said(text))) { // "Geht das auch mit Essig?" - was wörtlich im Katalog steht, passt immer
         var stray = window.livoEntry, else1 = R.off(text, stray);
         if (else1) { var better = R.ref(text); window.livoGuess = null; if (!better) { kind = "help:miss"; window.livoOffer = null; } speak(null, better || else1); return better || else1; }
       }
@@ -1386,6 +1388,8 @@
     }
     // Rechnen (rechnen.js): "5 Meilen in Kilometer", "20 Prozent von 80", "Wie viel Reis für 6 Personen?"
     var sum = force ? rechnen(text) : null;
+    // "What can I do in Tuscany?" ist keine Frage nach Währungen ("can", "do"): steht wörtlich im Katalog
+    if (sum && /…$/.test(sum) && askMode && window.livoKatalog && livoKatalog.said(text)) sum = null;
     if (sum) { ++askNo; speak(null, sum); return sum; }
     // Aufzählungen: "Nenn mir die Monate", "Welche Obstsorten gibt es?", "Kennst du ein griechisches Rezept?" (listen.js)
     var list = null;
@@ -1404,6 +1408,7 @@
     if (make) { ++askNo; kind = "help:add"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, make); return make; }
     var mineTr = force && mineTurkish(text);
     var same = force && !mineTr ? katalog("exact", text) : null; // wörtlich eine Frage aus dem Katalog - vor Länderwissen ("Was bedeutet PS beim Auto?" ist nicht Pirmasens), Bedienung und Fristen
+    if (!same && force && askMode && !mineTr) same = stichwort(text);
     if (same) { ++askNo; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, same); return same; }
     // "Kann ich einen Termin rausnehmen?", "Push ausmachen", "Termin an meine Frau weiterleiten" (absicht.js)
     var want = null;
@@ -1560,6 +1565,24 @@
   // Wissensdatenbank (wissen.js) - nur in "Frag Livo"; ein Fehler dort darf nie stören.
   // wissenReply: Antwort oder null (meldet die Frage, wenn nichts passt); wissenSure: nur fast genaue, allgemeine Treffer
   // katalog(f, text): f = "app", "sure" oder "late" - setzt auch Quelle und Erinnerungs-Angebot
+  // "fisch einfrieren" fragte nach dem Wetter, "auto verkaufen" zeigte die Inspektion (Komplettprüfung, 30.12.2026): Was wörtlich im
+  // Katalog steht, geht vor - außer die Wörter passen zu einer eigenen Frist ("reisepass", "handyvertrag kündigen", "wann muss mein Auto zur Inspektion").
+  function stichwort(text) {
+    var x = null, s = simple(text);
+    try { x = window.livoKatalog && livoKatalog.stich ? livoKatalog.stich(text) : null; } catch (e) { return null; }
+    if (!x || birthdayAsked(s) && x.mine) return null;
+    if (s.indexOf(" ") < 0) { // ein Wort: "kindergeburtstag", "raumtemperatur" ja - "termin", "regen", "ostern" nein
+      if (OWNC.test(s) || /^(wetter|regen|schnee|gewitter|sturm|nebel|hagel|sonne|weather|rain|snow|fog|storm|sun|καιροσ|βροχη|χιονι|ομιχλη|καταιγιδα|ηλιοσ|tiempo|lluvia|nieve|niebla|tormenta|sol|meteo|pluie|neige|orage|brouillard|soleil|tempo|pioggia|neve|nebbia|temporale|sole|weer|sneeuw|mist|onweer|zon|pogoda|deszcz|snieg|mgla|burza|slonce|chuva|nevoeiro|trovoada|hava|yagmur|kar|sis|firtina|gunes)$/.test(s)) return null;
+      try { if (!/(wunsche|gruse|grusse|geld|deko|essen|menu|stollen|platzchen|filme|party|vorsatze|geschenke?|kranz|kalender|freibetrag)$/.test(s) && typeof livoFacts === "function" && livoFacts(text, s)) return null; } catch (e) { }
+    }
+    if (s.split(" ").length < 4 && /(^| )(ostern|easter|πασχα|pascua|paques|pasqua|pasen|wielkanoc|pascoa|paskalya)( |$)/.test(s)) try { if (typeof livoFacts === "function" && livoFacts(text, s)) return null; } catch (e) { } // "orthodoxes Ostern": das Datum
+    var W = WHEN[LANG] || WHEN.en, rest = typeof livoLeft === "function" ? livoLeft(s, W.stop + " " + (TOPIC_STOP[LANG] || "")).filter(function (w) { return w.length > 1 && !/^\d+$/.test(w); }) : s.split(" ");
+    var own = sortedItems().map(itemSearchText).join(" "), hit = rest.filter(function (w) { return own.indexOf(" " + w + " ") >= 0; }).length, fit = rest.length ? hit / rest.length : 0;
+    var due = x.back || W.q.test(s) || (AGENDA[LANG] || AGENDA.en)[0].test(s); // "renew my passport", "kein internet": Anleitung, nicht das Datum
+    if (fit >= 0.5 && due || fit === 1 && s.split(" ").length === hit) return null;
+    var r = x.give(); if (r) kind = "katalog";
+    return r;
+  }
   function katalog(f, text) {
     var r = null;
     try { r = askMode && window.livoKatalog ? livoKatalog[f](text) : null; } catch (e) { r = null; }

@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 ¿Cómo funciona una brújula?
-~ una brújula | encontrar el norte | orientarse sin brújula
+~ una brújula | encontrar el norte | orientarse sin brújula | ¿Cómo encuentro el norte sin brújula? | dónde está el norte
 = La aguja imantada sigue el campo magnético de la Tierra y señala el norte. Sin brújula ayuda el sol: en el hemisferio norte a mediodía está al sur.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -10526,3 +10526,33 @@
 = Documentos, coche, contratos y seguros, salud, familia e hijos, viajes y vacaciones, pagos, citas y día a día. Además puedes crear una categoría propia.
 > -
 # heylivo | https://heylivo.com/
+
+5130 ¿Cómo monto una tienda de campaña?
+~ montar una tienda de campaña | armar una carpa
+= Busca un sitio llano sin piedras y extiende la base. Mete las varillas, levanta la tienda interior, pon encima el doble techo y tensa todo con piquetas y vientos. La entrada, de espaldas al viento.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zelt
+
+5131 ¿Cómo tapo agujeros en la pared?
+~ tapar agujeros de taladro | cerrar agujeros de tacos
+= Saca el taco, quita el polvo y humedece un poco el agujero. Rellénalo con masilla, alísala y deja que seque. Después lija suave y pinta si hace falta.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bohren
+
+5132 ¿Cómo embalo vasos para una mudanza?
+~ embalar vasos y platos | empaquetar vajilla para mudanza
+= Envuelve cada vaso en papel y rellénalo también por dentro. Los vasos de pie, los platos de canto. Acolcha el fondo y los huecos con papel o toallas y no cargues demasiado la caja.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umzug
+
+5133 ¿Cómo me pongo las lentillas?
+~ ponerse lentes de contacto | colocar lentillas
+= Lávate y sécate las manos. Pon la lentilla en la yema del dedo: debe parecer un cuenco, sin el borde hacia fuera. Baja el párpado inferior, colócala con suavidad y parpadea despacio. Nunca uses agua del grifo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kontaktlinse
+
+5134 ¿Cómo se barajan las cartas?
+~ barajar cartas | mezclar las cartas
+= Lo más fácil: sujeta el mazo con una mano, saca con la otra pequeños montones y ponlos delante o detrás, una y otra vez. Hazlo unas diez veces y luego deja que alguien corte.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mischen_(Kartenspiel)

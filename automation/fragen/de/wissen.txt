@@ -2431,7 +2431,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Wie funktioniert ein Kompass?
-~ kompass lesen | warum zeigt der kompass nach norden | himmelsrichtungen bestimmen | norden finden | kompassnadel
+~ kompass lesen | warum zeigt der kompass nach norden | himmelsrichtungen bestimmen | norden finden | kompassnadel | Wie finde ich Norden ohne Kompass? | wo ist norden | himmelsrichtung ohne kompass | norden mit der uhr finden
 = Die magnetische Nadel richtet sich nach dem Magnetfeld der Erde aus und zeigt nach Norden. Ohne Kompass hilft die Sonne: Mittags steht sie bei uns im Süden.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -11288,3 +11288,33 @@
 = Ausweise und Dokumente, Auto, Verträge und Versicherungen, Gesundheit, Familie und Kinder, Reisen und Urlaub, Geld und Steuern, Termine und Alltag. Dazu kannst du eine eigene Kategorie anlegen.
 > -
 # heylivo | https://heylivo.com/
+
+5130 Wie baue ich ein Zelt auf?
+~ zelt aufbauen | zelt aufstellen
+= Such eine ebene Stelle ohne Steine und leg die Unterlage aus. Dann Stangen einschieben, das Innenzelt aufrichten, das Außenzelt darüberziehen und alles mit Heringen und Leinen straff abspannen. Eingang vom Wind weg.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zelt
+
+5131 Wie verschließe ich Bohrlöcher?
+~ bohrlöcher zumachen | löcher in der wand schließen | dübelloch verspachteln
+= Dübel herausziehen, Staub entfernen und das Loch leicht anfeuchten. Mit Spachtelmasse füllen, glatt abziehen und trocknen lassen. Danach fein schleifen und bei Bedarf überstreichen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bohren
+
+5132 Wie verpacke ich Gläser für den Umzug?
+~ gläser einpacken umzug | geschirr für umzug verpacken
+= Jedes Glas einzeln in Papier wickeln und auch innen ausstopfen. Gläser aufrecht stellen, Teller hochkant. Boden und Lücken mit Papier oder Handtüchern polstern und den Karton nicht zu schwer packen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umzug
+
+5133 Wie lege ich Kontaktlinsen ein?
+~ kontaktlinsen einsetzen | linsen ins auge setzen
+= Hände waschen und trocknen. Linse auf die Fingerspitze legen: Sie soll wie eine Schale aussehen, der Rand nicht nach außen stehen. Lid unten herunterziehen, Linse sanft aufsetzen und langsam blinzeln. Nie Leitungswasser nehmen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kontaktlinse
+
+5134 Wie mischt man Karten?
+~ karten mischen | spielkarten mischen
+= Am einfachsten geht es so: Halte den Stapel in einer Hand, zieh mit der anderen kleine Päckchen heraus und leg sie immer wieder nach vorne oder hinten. Mach das gut zehnmal und lass danach jemanden abheben.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mischen_(Kartenspiel)

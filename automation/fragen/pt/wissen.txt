@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Como funciona uma bússola?
-~ uma bússola | encontrar o norte | orientar-se sem bússola
+~ uma bússola | encontrar o norte | orientar-se sem bússola | Como encontro o norte sem bússola? | onde fica o norte
 = A agulha magnética segue o campo magnético da Terra e aponta para norte. Sem bússola ajuda o sol: no hemisfério norte ao meio-dia está a sul.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -10526,3 +10526,33 @@
 = Documentos, carro, contratos e seguros, saúde, família e filhos, viagens e férias, pagamentos, marcações e dia a dia. Também pode criar uma categoria sua.
 > -
 # heylivo | https://heylivo.com/
+
+5130 Como monto uma tenda de campismo?
+~ montar uma tenda | armar a tenda
+= Escolha um sítio plano sem pedras e estenda a base. Enfie as varetas, levante a tenda interior, ponha o teto por cima e estique tudo com estacas e cordas. A entrada fica de costas para o vento.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zelt
+
+5131 Como tapo buracos na parede?
+~ tapar furos na parede | fechar buracos de buchas
+= Tire a bucha, limpe o pó e humedeça um pouco o buraco. Encha com massa, alise e deixe secar. Depois lixe ao de leve e pinte se for preciso.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bohren
+
+5132 Como embalo copos para uma mudança?
+~ embalar copos e pratos | empacotar loiça
+= Embrulhe cada copo em papel e encha-o também por dentro. Copos de pé, pratos na vertical. Proteja o fundo e os espaços com papel ou toalhas e não deixe a caixa demasiado pesada.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umzug
+
+5133 Como ponho lentes de contacto?
+~ colocar lentes de contacto | pôr lentes no olho
+= Lave e seque as mãos. Ponha a lente na ponta do dedo: deve parecer uma taça, sem a borda virada para fora. Puxe a pálpebra inferior, coloque-a com cuidado e pestaneje devagar. Nunca use água da torneira.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kontaktlinse
+
+5134 Como se baralham as cartas?
+~ baralhar cartas | misturar as cartas
+= O mais fácil: segure o baralho numa mão, tire com a outra pequenos montes e ponha-os à frente ou atrás, várias vezes. Faça isso umas dez vezes e depois deixe alguém partir o baralho.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mischen_(Kartenspiel)

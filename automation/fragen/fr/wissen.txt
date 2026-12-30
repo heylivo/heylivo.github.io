@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Comment fonctionne une boussole ?
-~ une boussole | trouver le nord | s'orienter sans boussole
+~ une boussole | trouver le nord | s'orienter sans boussole | Comment trouver le nord sans boussole ? | où est le nord
 = L'aiguille aimantée suit le champ magnétique de la Terre et montre le nord. Sans boussole, le soleil aide : à midi, il est au sud dans l'hémisphère nord.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -10510,3 +10510,33 @@
 = Papiers d'identité, voiture, contrats et assurances, santé, famille et enfants, voyages et vacances, paiements, rendez-vous et quotidien. Vous pouvez aussi créer une catégorie à vous.
 > -
 # heylivo | https://heylivo.com/
+
+5130 Comment monter une tente ?
+~ installer une tente | montage d'une tente
+= Choisissez un endroit plat sans cailloux et étalez le tapis de sol. Glissez les arceaux, dressez la tente intérieure, posez le double toit et tendez le tout avec sardines et cordes. Entrée dos au vent.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zelt
+
+5131 Comment reboucher des trous dans le mur ?
+~ reboucher un trou de cheville | trous de perceuse
+= Retirez la cheville, enlevez la poussière et humidifiez légèrement le trou. Remplissez d'enduit, lissez et laissez sécher. Poncez ensuite finement et repeignez si besoin.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bohren
+
+5132 Comment emballer des verres pour un déménagement ?
+~ emballer la vaisselle déménagement | protéger les verres dans un carton
+= Enveloppez chaque verre dans du papier et remplissez aussi l'intérieur. Verres debout, assiettes sur la tranche. Calez le fond et les vides avec du papier ou des serviettes, sans trop charger le carton.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umzug
+
+5133 Comment mettre des lentilles de contact ?
+~ poser ses lentilles | mettre une lentille dans l'œil
+= Lavez et séchez vos mains. Posez la lentille au bout du doigt : elle doit ressembler à un bol, sans bord évasé. Tirez la paupière du bas, posez-la doucement et clignez lentement. Jamais d'eau du robinet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kontaktlinse
+
+5134 Comment mélanger des cartes ?
+~ battre les cartes | mélanger un jeu de cartes
+= Le plus simple : tenez le paquet d'une main, sortez de l'autre de petits tas et replacez-les devant ou derrière, encore et encore. Faites-le une bonne dizaine de fois, puis laissez quelqu'un couper.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mischen_(Kartenspiel)

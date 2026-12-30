@@ -55,10 +55,11 @@
     // erst alle Hauptnamen, dann die weiteren Namen, dann ohne Artikel - bei gleichem Wort gewinnt der Hauptname
     var A = mehr ? DATA[l].A : {}; if (j.s) SUP[l] = j.s; liste.forEach(function (e) { if (e.k === "l" && !A[e.c[0]]) A[e.c[0]] = e.n; }); // für AMT, bekannteste Person zuerst
     liste.forEach(function (e) { if (e.k === "o") NURLAND[l + e.c[0]] = 1; }); // Ländernamen
+    var M = Object.create(null); function norm(x) { return M[x] || (M[x] = H.norm(x)); } // jeder Name kommt mehrmals vor
     function runden(runde, von, bis) { liste.slice(von, bis).forEach(function (e) {
       (runde % 2 ? e.a : [e.n]).forEach(function (n) {
-        var s = H.norm(n.replace(/ \(.*?\)/, "")), w = s.split(" ");
-        function add(x) { if (x.length < 2) return; var q = K[x] || (K[x] = []); if (!q.some(function (o) { return o.k === e.k && (runde || H.norm(o.n) !== H.norm(e.n)); }) && q.length < 9) q.push(e); var y = bieg(x); if (y) { q = W[y] || (W[y] = []); if (q.indexOf(e) < 0) q.push(e); } }
+        var s = norm(n.replace(/ \(.*?\)/, "")), w = s.split(" ");
+        function add(x) { if (x.length < 2) return; var q = K[x] || (K[x] = []); if (!q.some(function (o) { return o.k === e.k && (runde || norm(o.n) !== norm(e.n)); }) && q.length < 9) q.push(e); var y = bieg(x); if (y) { q = W[y] || (W[y] = []); if (q.indexOf(e) < 0) q.push(e); } }
         if (!s || !/[vyxjze]/.test(e.k) && w.every(function (x) { return nur.test(x); }) || (e.k === "p" || e.k === "l") && VORN.test(s)) return; // "It", "Sie", "Victoria": zu allgemein
         if (runde < 2) add(s); else while (w.length > 1 && art.test(w[0])) { w.shift(); if (w.join(" ").length > 4) add(w.join(" ")); }
       });

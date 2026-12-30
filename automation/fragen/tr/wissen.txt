@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Pusula nasıl çalışır?
-~ pusula | kuzeyi bulmak | pusulasız yön bulma
+~ pusula | kuzeyi bulmak | pusulasız yön bulma | Pusula olmadan kuzeyi nasıl bulurum? | kuzey ne tarafta
 = Mıknatıslı iğne Dünya'nın manyetik alanına uyar ve kuzeyi gösterir. Pusula yoksa güneş yardım eder: öğlen bizde güneydedir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -10476,3 +10476,33 @@
 = Belgeler, araç, sözleşmeler ve sigortalar, sağlık, aile ve çocuklar, seyahat ve tatil, ödemeler, randevular ve günlük hayat. Kendi kategorini de ekleyebilirsin.
 > -
 # heylivo | https://heylivo.com/
+
+5130 Çadırı nasıl kurarım?
+~ çadır kurmak | çadır kurulumu
+= Taşsız düz bir yer seç ve altlığı ser. Çubukları geçir, iç çadırı kaldır, dış örtüyü üstüne çek ve her şeyi kazık ve iplerle ger. Giriş rüzgârın tersine baksın.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zelt
+
+5131 Duvardaki matkap deliklerini nasıl kapatırım?
+~ duvar deliği kapatmak | dübel deliği kapatma
+= Dübeli çıkar, tozu temizle ve deliği hafifçe nemlendir. Macunla doldur, düzelt ve kurumaya bırak. Sonra hafifçe zımparala, gerekirse boya.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bohren
+
+5132 Taşınırken bardakları nasıl paketlerim?
+~ bardak paketleme | tabakları taşınma için sarmak
+= Her bardağı kâğıda sar, içini de doldur. Bardakları dik, tabakları yan koy. Kutunun altını ve boşlukları kâğıt ya da havluyla destekle, kutuyu çok ağır yapma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umzug
+
+5133 Kontakt lens nasıl takılır?
+~ lens takmak | göze lens takma
+= Ellerini yıka ve kurula. Lensi parmak ucuna koy: Kâse gibi durmalı, kenarı dışa dönmemeli. Alt göz kapağını aşağı çek, lensi yavaşça yerleştir ve yavaşça göz kırp. Asla musluk suyu kullanma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kontaktlinse
+
+5134 İskambil kâğıtları nasıl karılır?
+~ kağıt karmak | desteyi karıştırmak
+= En kolayı şu: Desteyi bir elinde tut, diğer elinle küçük gruplar çekip öne ya da arkaya koy, tekrar tekrar. Bunu on kez kadar yap, sonra birine desteyi kestir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mischen_(Kartenspiel)

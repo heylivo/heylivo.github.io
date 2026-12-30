@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Jak działa kompas?
-~ kompas wyjaśnienie | znaleźć północ | orientacja bez kompasu
+~ kompas wyjaśnienie | znaleźć północ | orientacja bez kompasu | Jak znaleźć północ bez kompasu? | gdzie jest północ | kierunki świata bez kompasu
 = Igła magnetyczna ustawia się według pola Ziemi i wskazuje północ. Bez kompasu pomaga słońce: w południe stoi u nas na południu.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -10548,3 +10548,33 @@
 = Dokumenty, samochód, umowy i ubezpieczenia, zdrowie, rodzina i dzieci, podróże i urlop, płatności, wizyty i spotkania oraz sprawy na co dzień. Możesz też dodać własną kategorię.
 > -
 # heylivo | https://heylivo.com/
+
+5130 Jak rozbić namiot?
+~ rozbijanie namiotu | rozstawić namiot
+= Wybierz równe miejsce bez kamieni i rozłóż podłogę. Wsuń pałąki, podnieś sypialnię, nałóż tropik i naciągnij wszystko śledziami i linkami. Wejście ustaw tyłem do wiatru.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zelt
+
+5131 Jak zakleić dziury po wierceniu?
+~ zaszpachlować dziurę w ścianie | dziury po kołkach
+= Wyjmij kołek, usuń pył i lekko zwilż otwór. Wypełnij go masą szpachlową, wygładź i zostaw do wyschnięcia. Potem delikatnie przeszlifuj i w razie potrzeby pomaluj.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bohren
+
+5132 Jak zapakować szklanki na przeprowadzkę?
+~ pakowanie szkła do przeprowadzki | pakowanie talerzy
+= Każdą szklankę owiń papierem i wypełnij też w środku. Szklanki stawiaj pionowo, talerze na kant. Dno i luki wypełnij papierem lub ręcznikami i nie rób kartonu zbyt ciężkim.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Umzug
+
+5133 Jak założyć soczewki kontaktowe?
+~ zakładanie soczewek | soczewka do oka
+= Umyj i osusz ręce. Połóż soczewkę na czubku palca: ma wyglądać jak miseczka, brzeg nie może odstawać. Odciągnij dolną powiekę, delikatnie przyłóż soczewkę i powoli mrugaj. Nigdy nie używaj wody z kranu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kontaktlinse
+
+5134 Jak tasować karty?
+~ tasowanie kart | tasować talię
+= Najprościej: trzymaj talię w jednej ręce, drugą wyciągaj małe pakieciki i wkładaj je z przodu lub z tyłu, raz za razem. Zrób to około dziesięciu razy, a potem daj komuś przełożyć karty.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mischen_(Kartenspiel)

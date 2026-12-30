@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 149; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 150; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -539,6 +539,7 @@
     }
     return c[b.length];
   }
+  var letters = {}; // Sprache -> Anfangsbuchstabe -> Wörter
   function vocabOf(l, d) { // alle Wörter des Katalogs mit Häufigkeit
     var v = vocab[l];
     if (v) return v;
@@ -550,12 +551,13 @@
   function spell(text) {
     var l = lang(), d = data[l], s = simple(text);
     if (!d) return "";
-    var v = vocabOf(l, d);
+    var v = vocabOf(l, d), by = letters[l];
+    if (!by) { by = letters[l] = Object.create(null); Object.keys(v).forEach(function (x) { if (x.length > 2) (by[x[0]] = by[x[0]] || []).push(x); }); }
     var st = stopOf(l), out = s.split(" ").map(function (w) {
       if (w.length < 3 || v[w] || d.index[stem(w, l)] || /\d/.test(w)) return w;
       var best = "", top = 9, tie = false;
-      Object.keys(v).forEach(function (x) {
-        if (x[0] !== w[0] || x.length < 3) return;
+      (by[w[0]] || []).forEach(function (x) {
+        if (x.length - w.length > 2 || w.length - x.length > 2) return;
         if (w.length < 6 && !(st[x] && (bones(x) === bones(w) || (w.length > 3 && x.length === w.length + 1))) && !(w.length === 5 && x.length === 6 && v[x] > 4)) return; // "frige" -> "fridge"
         var k = far(w, x);
         if (k > (w.length >= 8 && x.length >= 7 ? 2 : 1) || k > top) return;
@@ -643,7 +645,16 @@
     var l = lang(), d = data[l], s = simple(text), T = d && typesOf(text, l), q = d ? words(text, l) : [], best = null, twice = false;
     if (!d || q.length < 2 || q.length > 6 || L[l].own.test(s) || L[l].never.test(s) || L[l].mine.test(s)) return null;
     function same(a, b) { var i = 0, m = Math.min(a.length, b.length); if (a === b || stem(a, l) === stem(b, l)) return true; while (i < m && a[i] === b[i]) i++; return i > 3 && i >= m - 1 && Math.max(a.length, b.length) - i < 4; }
-    d.list.forEach(function (y) {
+    // Schnell (30.12.2026): nur Einträge mit einem Wort, das gleich beginnt oder denselben Stamm hat - vorher alle, auf dem Handy über 1 Sekunde
+    if (!d.start) { d.start = Object.create(null); Object.keys(d.index).forEach(function (x) { var k = x.slice(0, 3); (d.start[k] = d.start[k] || []).push(x); }); }
+    var few = null;
+    q.forEach(function (z) {
+      var o = Object.create(null), n = 0, st = stem(z, l), ks = [z.slice(0, 3), st.slice(0, 3)];
+      (ks[0] === ks[1] ? [ks[0]] : ks).forEach(function (k) { (d.start[k] || []).forEach(function (x) { d.index[x].forEach(function (i) { if (!o[i]) { o[i] = 1; n++; } }); }); });
+      if (!few || n < few.n) few = { o: o, n: n };
+    });
+    Object.keys(few.o).map(Number).sort(function (a, b) { return a - b; }).forEach(function (i) {
+      var y = d.list[i];
       if (y.r.g === "heylivo" || best === y.r) return;
       if (T ? !Object.keys(T).some(function (k) { return y.types[k]; }) : Object.keys(y.types).length > 0 && q.length < 3) return;
       if (!y.r.f.some(function (f) { var w = words(f, l); return w.length === q.length && w.every(function (x) { return q.some(function (z) { return same(x, z); }); }) && q.every(function (z) { return w.some(function (x) { return same(x, z); }); }); })) return;
@@ -871,6 +882,11 @@
       if (s.split(" ").length < (L[l].back.test(s) ? 3 : 4)) return null; // Stichwörter suchen zuerst in den eigenen Fristen
       return T && (T.when || T.long) && !(L[l].plain && L[l].plain.test(s)) && L[l].mine.test(s.replace("habe ich", "")) ? null : give(x);
     },
+    // Stichwort oder Frage, die wörtlich dasteht ("fisch einfrieren", "auto verkaufen"); ob eher eine eigene Frist gemeint ist, prüft greeting.js
+    stich: function (text) {
+      var l = lang(), d = data[l], s = simple(text), x = d && free(d.exact[s]);
+      return !x || x.g === "heylivo" || s.length < 3 || L[l].never.test(s) ? null : { mine: L[l].mine.test(s), back: L[l].back.test(s), give: function () { return give(x); } };
+    },
     entry: function (i) { var d = data[lang()], x = d && d.list.filter(function (z) { return z.r.i === i; })[0]; return x ? x.r : null; },
     nr: function (i) { var d = data[lang()], x = d && d.list.filter(function (z) { return z.r.i === i; })[0]; return x ? give(x.r) : null; }, // Eintrag nach Nummer (absicht.js)
     sure: function (text) {
@@ -953,11 +969,11 @@
     begins: function (text) {
       var d = data[lang()], n = simple(text) + " ", best = "";
       if (!d || n.split(" ").length < 5) return "";
-      Object.keys(d.exact).forEach(function (k) { if (k.indexOf(n) === 0 && (!best || k.length < best.length) && free(d.exact[k])) best = k; });
+      Object.keys(d.exact).forEach(function (k) { if (k.lastIndexOf(n, 0) === 0 && (!best || k.length < best.length) && free(d.exact[k])) best = k; });
       return best;
     },
     // wörtlich eine Frage über heylivo selbst: gleich antworten, vor Ortssuche, "Hey Livo" und den eigenen Fristen
-    own: function (text) { var l = lang(), n = simple(text), r = null; if (data[l]) data[l].list.some(function (y) { return y.r.g === "heylivo" && free(y.r) && y.r.f.some(function (f) { return simple(f) === n; }) && (r = y.r); }); return r ? give(r) : null; },
+    own: function (text) { var l = lang(), n = simple(text), r = data[l] && data[l].exact[n]; return r && r.g === "heylivo" && free(r) ? give(r) : null; },
     home: function (text) { var r = home(text); return r ? give(r) : null; },
     // Die Bedeutungssuche (ml.js, app.js hat die Frage vorab gerechnet)
     ml: function (text) { var r = byMl(text), w; if (r && free(r.e) && r.sure && pairOk(text, r.e) && covers(text, r.e)) return give(r.e); w = likely(text); return w && w.say ? give(w.e) : null; }, // zuerst die Regeln, dann P(Antwort | Frage)
