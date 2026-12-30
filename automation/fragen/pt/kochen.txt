@@ -611,7 +611,7 @@
 # Tipp
 
 475 A quantos graus se assa um bolo?
-~ temperatura para bolo | minutos de forno para um bolo
+~ temperatura para bolo | minutos de forno para um bolo | quanto tempo coze um bolo | quanto tempo leva um bolo no forno
 = Quase sempre a 180 graus com calor por cima e por baixo ou 160 graus com ar, uns 50 a 60 minutos. No fim faça o teste do palito.
 > Fazer um bolo | i7
 # Tipp

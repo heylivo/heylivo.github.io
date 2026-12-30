@@ -993,10 +993,10 @@
     }
     // 6. Stimmung ohne Frage davor: "Ich bin müde", "Mir geht's schlecht" (ein bloßes "Gut" ist nur ein "Okay")
     // Krank und der Katalog kennt genau diesen Satz ("Ich habe Kopfschmerzen"): gute Besserung wünschen und gleich den Tipp dazu
-    if (mood === "sick" && !back) {
+    if ((mood === "sick" || mood === "sad" || mood === "bored") && !back) { // traurig: "Das tut mir leid." + Tipp, Langeweile: gleich der Tipp
       var tip = null;
       try { tip = window.livoKatalog && livoKatalog.stich ? livoKatalog.stich(text) : null; tip = tip && tip.give(); } catch (e) { tip = null; }
-      if (tip) return { t: say(l, "sick").replace(/!\s[\s\S]*$/, "!") + " " + tip };
+      if (tip) return { t: (mood === "bored" ? "" : say(l, mood).replace(/([!.])\s[\s\S]*$/, "$1") + " ") + tip };
     }
     if (mood && !(mood === "good" && m.ack.test(q2))) return moodReply(l, mood, back);
     // 7. Kurze Antworten ohne Angebot davor

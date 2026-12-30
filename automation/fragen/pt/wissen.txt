@@ -11050,7 +11050,7 @@
 # Bundesartenschutzverordnung | https://www.gesetze-im-internet.de/bartschv_2005/anlage_1.html
 
 3331 Como abro uma conta bancária?
-~ abrir uma conta | conta bancária nova | abrir conta online
+~ abrir uma conta | conta bancária nova | abrir conta online | como abro uma conta no banco | abrir conta no banco
 = Com o documento de identificação e o NIF, ao balcão ou pela internet. Compare antes as comissões. Na UE, quem reside legalmente tem direito a uma conta básica.
 > -
 # Zahlungskontengesetz | https://www.gesetze-im-internet.de/zkg/__31.html
@@ -11898,3 +11898,45 @@
 = Aos cidadãos da UE basta o cartão de cidadão válido. As crianças também precisam de documento próprio. Para o Reino Unido e a maioria dos outros países é preciso passaporte.
 > -
 # Tipp
+
+4124 O que é mais saudável, arroz ou massa?
+~ arroz ou massa | a massa engorda | o arroz faz bem
+= Dão mais ou menos a mesma energia. Nos dois casos é mais saudável a versão integral: tem mais fibra e sacia durante mais tempo.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/
+
+4205 O mel é mais saudável do que o açúcar?
+~ o mel faz bem | o mel é saudável | mel ou açúcar
+= Pouco. O mel também é sobretudo açúcar. Use-o pelo sabor e em pequenas quantidades. Bebés com menos de um ano não o podem comer.
+> -
+# BZfE | https://www.bzfe.de/presse/pressemeldungen-archiv/sind-honig-ahornsirup-co-gesuender-als-zucker
+
+4170 Quanto posso pagar de renda?
+~ que parte do ordenado para a renda | que renda posso pagar
+= Como limite costuma usar-se cerca de 30 por cento do rendimento líquido. Com 1.500 euros líquidos são uns 450. Some ainda a luz e a internet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietbelastungsquote
+
+5297 Não há água quente, o que faço?
+~ não há água quente | não sai água quente | a água não aquece
+= Veja se falta em todas as torneiras. Só numa: costuma ser a misturadora ou o filtro. Em todas: verifique o gás, a luz, as pilhas do esquentador ou a pressão da caldeira, de 1 a 2 bar. Se não resolver, chame o senhorio ou um técnico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Warmwasserbereitung
+
+5298 Quantas horas tem um ano?
+~ horas num ano | quantos minutos tem um ano | quantos segundos tem um ano
+= 8760 horas, e 8784 num ano bissexto. São 525 600 minutos ou pouco mais de 31,5 milhões de segundos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahr
+
+5299 Fui burlado, o que faço?
+~ acho que fui burlado | fui vítima de burla | fui enganado na internet | enviei dinheiro a um burlão
+= Ligue já ao seu banco para travar o pagamento e o cartão. Mude as palavras-passe, guarde mensagens e recibos e apresente queixa na polícia. Corte o contacto. Não tenha vergonha, acontece a muita gente.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betrug
+
+5300 Como saio das dívidas?
+~ tenho dívidas | como pago as minhas dívidas | sair das dívidas
+= Anote todas as dívidas com os juros e pague primeiro a mais cara. Fale cedo com o banco sobre prestações mais baixas e não peça crédito novo para pagar o antigo. A DECO e a rede RACE dão apoio.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulden

@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 İnsan Ay'a ne zaman çıktı?
-~ aya ilk ayak basan kim | neil armstrong | apollo 11
+~ aya ilk ayak basan kim | neil armstrong | apollo 11 | aya ilk kim ayak bastı
 = 20 Temmuz 1969'da Apollo 11 ile. Ay'a ilk ayak basan Neil Armstrong'dur.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -11849,3 +11849,45 @@
 = AB vatandaşlarına geçerli kimlik kartı yeter. Türk vatandaşlarına pasaport ve çoğu AB ülkesi için Schengen vizesi gerekir. Çocukların da kendi belgesi olmalı.
 > -
 # Tipp
+
+4124 Pirinç mi daha sağlıklı makarna mı?
+~ pilav mı makarna mı | makarna kilo aldırır mı | pirinç sağlıklı mı
+= İkisi de yaklaşık aynı enerjiyi verir. Her ikisinde de tam tahıllı olanı daha sağlıklıdır: lifi daha çoktur ve daha uzun tok tutar.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/
+
+4205 Bal şekerden daha mı sağlıklı?
+~ bal sağlıklı mı | bal mı şeker mi | bal faydalı mı
+= Pek değil. Bal da çoğunlukla şekerdir. Tadı için ve az miktarda kullan. Bir yaşından küçük bebeklere verilmez.
+> -
+# BZfE | https://www.bzfe.de/presse/pressemeldungen-archiv/sind-honig-ahornsirup-co-gesuender-als-zucker
+
+4170 Ne kadar kira ödeyebilirim?
+~ maaşın ne kadarı kiraya | kiraya ne kadar ayırmalıyım
+= Sınır olarak genelde net gelirin yaklaşık yüzde 30'u alınır. Elektrik ve interneti ayrıca hesapla. Daha fazlasıysa bütçen zorlanabilir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietbelastungsquote
+
+5297 Sıcak su yok, ne yapmalıyım?
+~ sıcak su yok | sıcak su gelmiyor | su ısınmıyor
+= Bütün musluklarda mı yok, bak. Yalnız birinde ise batarya ya da süzgeç suçludur. Her yerde ise sigortaya, elektriğe ve kombinin basıncına bak, genelde 1 ile 2 bar olur. Olmazsa ev sahibini ya da servisi ara.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Warmwasserbereitung
+
+5298 Bir yılda kaç saat var?
+~ bir yıl kaç saat | bir yıl kaç dakika | bir yıl kaç saniye
+= 8.760 saat, artık yılda 8.784. Bu 525.600 dakika ya da 31,5 milyon saniyeden biraz fazla eder.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahr
+
+5299 Dolandırıldım, ne yapmalıyım?
+~ sanırım dolandırıldım | dolandırıcıya para gönderdim | internette dolandırıldım
+= Hemen bankanı ara, ödemeyi ve kartı durdurt. Şifrelerini değiştir, mesajları ve dekontları sakla ve polise başvur. Bütün teması kes. Utanma, bu pek çok kişinin başına geliyor.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betrug
+
+5300 Borçtan nasıl kurtulurum?
+~ borçlarım var | borçlarımı nasıl öderim | borçtan kurtulmak
+= Bütün borçlarını faiziyle yaz ve önce en pahalısını öde. Daha küçük taksitler için bankayla erken konuş, eski borç için yeni kredi çekme. Kredi kartında yalnızca asgariyi ödemek borcu uzatır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulden

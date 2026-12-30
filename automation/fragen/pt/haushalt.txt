@@ -1,5 +1,5 @@
 50 A quantos graus se lavam as toalhas?
-~ lavar toalhas | temperatura para toalhas
+~ lavar toalhas | temperatura para toalhas | a quantos graus lavo as toalhas
 = A 60 graus. Veja antes a etiqueta.
 > Lavar as toalhas | d7
 # Tipp
@@ -137,7 +137,7 @@
 # weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
 
 160 Como tiro o bolor da casa de banho?
-~ bolor na parede | manchas pretas no duche | fungos no teto da casa de banho | Há bolor na parede da casa de banho
+~ bolor na parede | manchas pretas no duche | fungos no teto da casa de banho | Há bolor na parede da casa de banho | como tiro o bolor | tirar o bolor
 = As zonas pequenas, com álcool de 70 a 80 por cento, a arejar, sem chamas e sem fumar. Se for mais de meio metro quadrado ou tiver alergias, chame profissionais.
 > Ver se há bolor na casa de banho | m1
 # Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
@@ -659,7 +659,7 @@
 # Tipp
 
 539 Em que penso ao mudar de casa?
-~ lista para a mudança | vou mudar de casa | mudança de apartamento o que fazer
+~ lista para a mudança | vou mudar de casa | mudança de apartamento o que fazer | o que tenho de tratar numa mudança | o que fazer numa mudança
 = Rescinda a tempo a casa antiga, arranje ajuda e carrinha, avise luz, internet e banco e registe a nova morada. Peça nos correios o reencaminhamento das cartas.
 > Planear a mudança | l28
 # Tipp

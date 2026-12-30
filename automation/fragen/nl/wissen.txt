@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 Wanneer was de eerste maanlanding?
-~ eerste mens op de maan | Neil Armstrong | Apollo 11
+~ eerste mens op de maan | Neil Armstrong | Apollo 11 | wie was de eerste mens op de maan | eerste man op de maan
 = Op 20 juli 1969 met Apollo 11. Neil Armstrong zette als eerste voet op de maan.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -11915,3 +11915,45 @@
 = Voor EU-burgers is een geldige identiteitskaart genoeg. Ook kinderen hebben een eigen document nodig. Voor Groot-Brittannië en de meeste andere landen heb je een paspoort nodig.
 > -
 # Tipp
+
+4124 Wat is gezonder, rijst of pasta?
+~ rijst of pasta | is pasta ongezond | is rijst gezond
+= Beide leveren ongeveer evenveel energie. Gezonder is telkens de volkorensoort: die heeft meer vezels en vult langer.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/
+
+4205 Is honing gezonder dan suiker?
+~ is honing gezond | honing of suiker
+= Nauwelijks. Ook honing bestaat vooral uit suiker. Neem het voor de smaak en in kleine beetjes. Baby's onder een jaar mogen geen honing hebben.
+> -
+# BZfE | https://www.bzfe.de/presse/pressemeldungen-archiv/sind-honig-ahornsirup-co-gesuender-als-zucker
+
+4170 Hoeveel huur kan ik betalen?
+~ hoeveel huur kan ik me veroorloven | welk deel van mijn loon voor huur
+= Als grens geldt vaak zo'n 30 procent van je netto-inkomen. Bij 2.000 euro netto is dat ongeveer 600 euro. Reken stroom en internet nog apart.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietbelastungsquote
+
+5297 Geen warm water, wat nu?
+~ geen warm water | er komt geen warm water | het water wordt niet warm
+= Kijk of het bij alle kranen zo is. Bij één kraan: dan ligt het vaak aan de mengkraan of het zeefje. Overal: controleer de zekering, de stroom en de druk van de ketel, meestal 1 tot 2 bar. Helpt dat niet, bel je verhuurder of een monteur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Warmwasserbereitung
+
+5298 Hoeveel uur heeft een jaar?
+~ uren in een jaar | hoeveel minuten heeft een jaar | hoeveel seconden heeft een jaar | hoeveel uur zit er in een jaar | hoeveel uren zitten er in een jaar
+= 8.760 uur, in een schrikkeljaar 8.784. Dat zijn 525.600 minuten of ruim 31,5 miljoen seconden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahr
+
+5299 Ik ben opgelicht, wat nu?
+~ ik denk dat ik opgelicht ben | ik ben slachtoffer van oplichting | ik heb geld aan een oplichter overgemaakt | ik ben opgelicht | opgelicht
+= Bel meteen je bank en laat de betaling en je pas blokkeren. Wijzig je wachtwoorden, bewaar berichten en bonnen en doe aangifte bij de politie. Verbreek elk contact. Schaam je niet, het overkomt heel veel mensen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betrug
+
+5300 Hoe kom ik uit de schulden?
+~ ik heb schulden | hoe los ik mijn schulden af | schulden aflossen
+= Schrijf alle schulden met rente op en los de duurste eerst af. Praat vroeg met de bank over lagere termijnen en leen niet opnieuw voor oude schulden. Je gemeente helpt gratis met schuldhulp.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulden

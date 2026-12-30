@@ -2083,7 +2083,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Reh
 
 1870 Was fressen Igel?
-~ igel futter | was füttert man igeln | dürfen igel milch trinken | igel im garten füttern
+~ igel futter | was füttert man igeln | dürfen igel milch trinken | igel im garten füttern | was frisst der igel
 = Käfer, Larven, Regenwürmer und andere kleine Tiere. Milch dürfen sie nie bekommen, davon werden sie krank. Schwachen Tieren hilft Katzenfutter und eine flache Schale Wasser.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Braunbrustigel
@@ -12200,3 +12200,27 @@
 = Einen Pass, der noch sechs Monate gilt, in der EU reicht der Personalausweis. Prüf früh, ob du ein Visum oder eine Online-Anmeldung brauchst. Dazu Auslandskrankenversicherung, Bankkarte und etwas Bargeld, Adapter und eSIM.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Reisedokument
+
+5297 Kein warmes Wasser, was tun?
+~ kein warmes wasser | es kommt kein warmes wasser | aus dem wasserhahn kommt kein warmes wasser | das wasser wird nicht warm
+= Prüf, ob es an allen Hähnen fehlt. Nur an einem: Dort ist meist Mischer oder Perlator schuld. Überall: Schau nach Sicherung, Strom und dem Druck an der Therme, er liegt meist bei 1 bis 2 bar. Hilft das nicht, ruf Vermieter oder Heizungsdienst.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Warmwasserbereitung
+
+5298 Wie viele Stunden hat ein Jahr?
+~ stunden im jahr | wie viele minuten hat ein jahr | wie viele sekunden hat ein jahr
+= 8.760 Stunden, im Schaltjahr 8.784. Das sind 525.600 Minuten oder gut 31,5 Millionen Sekunden.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahr
+
+5299 Ich bin auf Betrüger hereingefallen, was tun?
+~ ich wurde abgezockt | ich habe geld an betrüger überwiesen | ich bin auf einen betrug hereingefallen | ich wurde online betrogen
+= Ruf sofort deine Bank an und lass Zahlung und Karte sperren. Ändere Passwörter, sichere Nachrichten und Belege und zeig es bei der Polizei an. Brich den Kontakt ab. Schäm dich nicht, das passiert sehr vielen.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betrug
+
+5300 Wie komme ich aus den Schulden?
+~ wie baue ich schulden ab | schulden abbauen | ich habe schulden | schulden loswerden
+= Schreib alle Schulden mit Zinsen auf und zahl die teuerste zuerst ab. Sprich früh mit der Bank über kleinere Raten und nimm keinen neuen Kredit für alte. Schuldnerberatungen helfen kostenlos, zum Beispiel bei Caritas oder Diakonie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulden

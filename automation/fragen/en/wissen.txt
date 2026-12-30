@@ -12037,3 +12037,45 @@
 = Gather your income statements and receipts first. In the UK you file on GOV.UK, in the US on the IRS website or with tax software, in Ireland through Revenue. Do it early, then there's time for questions. I can remind you of the deadline.
 > -
 # Tipp
+
+4124 Is rice healthier than pasta?
+~ rice or pasta | is pasta healthier than rice | is pasta unhealthy
+= Both give about the same energy. In each case the wholegrain kind is healthier: it has more fibre and keeps you full for longer.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/
+
+4205 Is honey healthier than sugar?
+~ is honey good for you | is honey healthy | honey or sugar
+= Hardly. Honey is mostly sugar too. Use it for the taste and in small amounts. Babies under one year must not have any.
+> -
+# BZfE | https://www.bzfe.de/presse/pressemeldungen-archiv/sind-honig-ahornsirup-co-gesuender-als-zucker
+
+4170 How much rent can I afford?
+~ how much of my salary for rent | how much rent is ok
+= A common limit is about 30 per cent of your take-home pay. With 2,000 net a month that's around 600. Remember to add electricity and internet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietbelastungsquote
+
+5297 There's no hot water, what do I do?
+~ no hot water | there's no hot water | we have no hot water | the water doesn't get hot
+= Check whether it's missing at every tap. Just one: the mixer or aerator is usually to blame. Everywhere: look at the fuse, the power and the boiler pressure, usually 1 to 2 bar. If that doesn't help, call your landlord or a heating engineer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Warmwasserbereitung
+
+5298 How many hours are in a year?
+~ hours in a year | how many minutes are in a year | how many seconds are in a year
+= 8,760 hours, or 8,784 in a leap year. That's 525,600 minutes or a good 31.5 million seconds.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahr
+
+5299 I've been scammed, what do I do?
+~ i think i've been scammed | i was scammed | i sent money to a scammer | i fell for a scam
+= Call your bank at once and have the payment and card stopped. Change your passwords, save messages and receipts and report it to the police. Cut off all contact. Don't be ashamed, it happens to a lot of people.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betrug
+
+5300 How do I get out of debt?
+~ paying off debt | i am in debt | how do i pay off my debts | get rid of debt
+= List all debts with their interest and pay off the most expensive first. Talk to your bank early about smaller instalments, and don't take out new loans for old ones. Many places have free debt advice, in the UK for example StepChange.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulden

@@ -11877,3 +11877,45 @@
 = Pour les citoyens de l'UE, une carte d'identité valide suffit. Les enfants ont besoin de leur propre document. Pour le Royaume-Uni et la plupart des autres pays, il faut un passeport.
 > -
 # Tipp
+
+4124 Le riz est-il plus sain que les pâtes ?
+~ riz ou pâtes | les pâtes font-elles grossir | le riz est-il bon pour la santé
+= Les deux apportent à peu près autant d'énergie. Le plus sain est à chaque fois la version complète : elle a plus de fibres et cale plus longtemps.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/
+
+4205 Le miel est-il plus sain que le sucre ?
+~ le miel est-il bon pour la santé | miel ou sucre
+= À peine. Le miel est lui aussi surtout du sucre. Prenez-le pour le goût et en petite quantité. Les bébés de moins d'un an ne doivent pas en manger.
+> -
+# BZfE | https://www.bzfe.de/presse/pressemeldungen-archiv/sind-honig-ahornsirup-co-gesuender-als-zucker
+
+4170 Quel loyer puis-je payer ?
+~ quelle part du salaire pour le loyer | combien de loyer selon mon salaire
+= On prend souvent comme limite un tiers des revenus nets. Avec 2 000 euros nets, cela fait environ 650 euros. Comptez en plus l'électricité et internet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietbelastungsquote
+
+5297 Pas d'eau chaude, que faire ?
+~ pas d'eau chaude | je n'ai plus d'eau chaude | il n'y a pas d'eau chaude
+= Voyez si cela touche tous les robinets. Un seul : c'est souvent le mitigeur ou le filtre. Partout : regardez le disjoncteur, le chauffe-eau et la pression de la chaudière, en général 1 à 2 bars. Sinon, appelez le propriétaire ou un chauffagiste.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Warmwasserbereitung
+
+5298 Combien d'heures y a-t-il dans une année ?
+~ heures dans une année | combien de minutes dans une année | combien de secondes dans une année | combien d'heures dans une année | combien d'heures dans un an
+= 8 760 heures, et 8 784 pour une année bissextile. Cela fait 525 600 minutes ou un peu plus de 31,5 millions de secondes.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahr
+
+5299 Je me suis fait arnaquer, que faire ?
+~ je crois que je me suis fait arnaquer | j'ai été victime d'une arnaque | j'ai envoyé de l'argent à un escroc
+= Appelez tout de suite votre banque pour bloquer le paiement et la carte. Changez vos mots de passe, gardez messages et reçus et portez plainte. Coupez tout contact. N'ayez pas honte, cela arrive à beaucoup de gens.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betrug
+
+5300 Comment sortir des dettes ?
+~ j'ai des dettes | comment rembourser mes dettes | sortir du surendettement
+= Notez toutes vos dettes avec leurs intérêts et remboursez d'abord la plus chère. Parlez tôt à la banque pour réduire les mensualités et ne prenez pas de nouveau crédit. Les Points conseil budget aident gratuitement.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulden

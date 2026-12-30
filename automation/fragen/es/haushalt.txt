@@ -1,5 +1,5 @@
 50 ¿A cuántos grados se lavan las toallas?
-~ lavar toallas | temperatura para toallas
+~ lavar toallas | temperatura para toallas | a cuántos grados lavo las toallas
 = A 60 grados. Mira antes la etiqueta.
 > Lavar las toallas | d7
 # Tipp
@@ -137,7 +137,7 @@
 # weekend.at | https://www.weekend.at/entertainment/hausmittel-zur-fleckenentfernung/68.903.676
 
 160 ¿Cómo quito el moho del baño?
-~ moho en la pared | manchas negras en la ducha | hongos en el techo del baño
+~ moho en la pared | manchas negras en la ducha | hongos en el techo del baño | cómo quito el moho | quitar el moho
 = Las zonas pequeñas, con alcohol del 70 al 80 por ciento, ventilando, sin fuego y sin fumar. Si es más de medio metro cuadrado o tienes alergias, llama a profesionales.
 > Mirar si hay moho en el baño | m1
 # Öko-Test | https://www.oekotest.de/bauen-wohnen/Schimmel-entfernen-So-beseitigen-Sie-Schimmelflecken-an-den-Waenden_600899_1.html
@@ -659,7 +659,7 @@
 # Tipp
 
 539 ¿En qué pienso al mudarme?
-~ lista para la mudanza | me mudo de piso | cambio de casa qué hacer
+~ lista para la mudanza | me mudo de piso | cambio de casa qué hacer | qué tengo que hacer en una mudanza | qué hacer en una mudanza
 = Deja a tiempo el piso viejo, busca ayuda y furgoneta, avisa a luz, internet y banco y empadrónate en la nueva dirección. Pide en correos el reenvío de cartas.
 > Planear la mudanza | l28
 # Tipp

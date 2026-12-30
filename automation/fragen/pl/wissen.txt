@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 Kiedy było pierwsze lądowanie na Księżycu?
-~ lądowanie na Księżycu | Neil Armstrong | pierwszy człowiek na Księżycu
+~ lądowanie na Księżycu | Neil Armstrong | pierwszy człowiek na Księżycu | kto pierwszy stanął na księżycu
 = 20 lipca 1969 roku, Apollo 11. Jako pierwszy na Księżycu stanął Neil Armstrong.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -11931,3 +11931,45 @@
 = Obywatelom UE wystarczy ważny dowód osobisty. Dzieci też potrzebują własnego dokumentu. Do Wielkiej Brytanii i większości innych krajów potrzebny jest paszport.
 > -
 # Tipp
+
+4124 Co jest zdrowsze, ryż czy makaron?
+~ ryż czy makaron | czy makaron tuczy | czy ryż jest zdrowy
+= Oba dają mniej więcej tyle samo energii. Zdrowsza jest zawsze wersja pełnoziarnista: ma więcej błonnika i syci na dłużej.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/
+
+4205 Czy miód jest zdrowszy od cukru?
+~ czy miód jest zdrowy | miód czy cukier
+= Prawie nie. Miód to też głównie cukier. Używaj go dla smaku i w małych ilościach. Niemowlęta do roku nie mogą go jeść.
+> -
+# BZfE | https://www.bzfe.de/presse/pressemeldungen-archiv/sind-honig-ahornsirup-co-gesuender-als-zucker
+
+4170 Na jaki czynsz mnie stać?
+~ ile mogę płacić za mieszkanie | jaka część pensji na czynsz
+= Za granicę uważa się około 30 procent dochodu na rękę. Przy 5000 zł netto to około 1500 zł. Dolicz jeszcze prąd i internet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietbelastungsquote
+
+5297 Nie ma ciepłej wody, co robić?
+~ nie ma ciepłej wody | nie leci ciepła woda | woda się nie grzeje
+= Sprawdź, czy brakuje jej we wszystkich kranach. Tylko w jednym: zwykle winna jest bateria lub perlator. Wszędzie: sprawdź bezpiecznik, prąd i ciśnienie w piecu, zwykle 1 do 2 barów. Jeśli to nie pomoże, zadzwoń do administracji lub serwisu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Warmwasserbereitung
+
+5298 Ile godzin ma rok?
+~ godziny w roku | ile minut ma rok | ile sekund ma rok
+= 8760 godzin, a rok przestępny 8784. To 525 600 minut albo ponad 31,5 miliona sekund.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahr
+
+5299 Oszukano mnie, co robić?
+~ chyba mnie oszukano | padłem ofiarą oszustwa | wysłałem pieniądze oszustowi | padłam ofiarą oszustwa
+= Od razu zadzwoń do banku i zablokuj płatność oraz kartę. Zmień hasła, zachowaj wiadomości i potwierdzenia i zgłoś sprawę na policję. Zerwij kontakt. Nie wstydź się, zdarza się to wielu ludziom.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betrug
+
+5300 Jak wyjść z długów?
+~ mam długi | jak spłacić długi | wychodzenie z długów
+= Spisz wszystkie długi z odsetkami i najpierw spłacaj najdroższy. Wcześnie porozmawiaj z bankiem o niższych ratach i nie bierz nowych kredytów na stare. Bezpłatnie pomagają punkty porad prawnych w gminie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulden

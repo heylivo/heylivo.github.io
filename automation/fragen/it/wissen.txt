@@ -11955,3 +11955,45 @@
 = Ai cittadini dell'UE basta la carta d'identità valida per l'espatrio. Anche i bambini hanno bisogno di un documento proprio. Per il Regno Unito e quasi tutti gli altri Paesi serve il passaporto.
 > -
 # Tipp
+
+4124 È più sano il riso o la pasta?
+~ riso o pasta | la pasta fa ingrassare | il riso fa bene
+= Danno più o meno la stessa energia. In entrambi i casi è più sana la versione integrale: ha più fibre e sazia più a lungo.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/
+
+4205 Il miele è più sano dello zucchero?
+~ il miele fa bene | miele o zucchero | il miele è sano
+= Poco. Anche il miele è soprattutto zucchero. Usalo per il gusto e in piccole quantità. I bambini sotto l'anno non devono mangiarlo.
+> -
+# BZfE | https://www.bzfe.de/presse/pressemeldungen-archiv/sind-honig-ahornsirup-co-gesuender-als-zucker
+
+4170 Quanto affitto posso permettermi?
+~ quanto dello stipendio per l'affitto | quanto affitto posso pagare
+= Come limite si considera circa il 30 per cento del reddito netto. Con 2.000 euro netti sono circa 600. Aggiungi luce e internet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietbelastungsquote
+
+5297 Non c'è acqua calda, cosa faccio?
+~ non c'è acqua calda | non esce acqua calda | l'acqua non si scalda
+= Guarda se manca a tutti i rubinetti. Solo a uno: di solito è il miscelatore o il filtro. Ovunque: controlla corrente, gas e pressione della caldaia, di norma da 1 a 2 bar. Se non basta, chiama il padrone di casa o un tecnico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Warmwasserbereitung
+
+5298 Quante ore ha un anno?
+~ ore in un anno | quanti minuti ha un anno | quanti secondi ha un anno | quante ore ci sono in un anno | quanti giorni e ore ha un anno
+= 8.760 ore, 8.784 se è bisestile. Sono 525.600 minuti o poco più di 31,5 milioni di secondi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahr
+
+5299 Mi hanno truffato, cosa faccio?
+~ credo di essere stato truffato | sono stato truffato | ho mandato soldi a un truffatore
+= Chiama subito la banca e fai bloccare pagamento e carta. Cambia le password, conserva messaggi e ricevute e fai denuncia alla polizia. Interrompi ogni contatto. Non vergognarti, succede a tantissime persone.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betrug
+
+5300 Come esco dai debiti?
+~ ho dei debiti | come pago i debiti | uscire dai debiti
+= Scrivi tutti i debiti con gli interessi e paga prima il più caro. Parla presto con la banca per rate più basse e non fare nuovi prestiti per coprire i vecchi. Ci sono sportelli gratuiti, chiedi al tuo comune.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulden

@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 ¿Cuándo llegó el hombre a la Luna?
-~ primer hombre en la Luna | primer alunizaje | Neil Armstrong
+~ primer hombre en la Luna | primer alunizaje | Neil Armstrong | quién fue el primero en pisar la luna | quién pisó primero la luna
 = El 20 de julio de 1969, con el Apolo 11. El primero en pisar la Luna fue Neil Armstrong.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -11050,7 +11050,7 @@
 # Bundesartenschutzverordnung | https://www.gesetze-im-internet.de/bartschv_2005/anlage_1.html
 
 3331 ¿Cómo abro una cuenta bancaria?
-~ abrir una cuenta | cuenta bancaria nueva | abrir cuenta online
+~ abrir una cuenta | cuenta bancaria nueva | abrir cuenta online | cómo abro una cuenta en el banco | abrir una cuenta en el banco
 = Con tu documento de identidad en la oficina o por internet. Compara antes las comisiones. En la UE toda persona con residencia legal tiene derecho a una cuenta de pago básica.
 > -
 # Zahlungskontengesetz | https://www.gesetze-im-internet.de/zkg/__31.html
@@ -11892,3 +11892,45 @@
 = A los ciudadanos de la UE les basta el DNI en vigor. Los niños también necesitan su propio documento. Para el Reino Unido y la mayoría de los demás países hace falta pasaporte.
 > -
 # Tipp
+
+4124 ¿Qué es más sano, el arroz o la pasta?
+~ arroz o pasta | engorda la pasta | es sano el arroz
+= Aportan más o menos la misma energía. Más sana es en los dos casos la versión integral: tiene más fibra y llena durante más tiempo.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/ballaststoffe/
+
+4205 ¿Es la miel más sana que el azúcar?
+~ es buena la miel | es sana la miel | miel o azúcar
+= Apenas. La miel también es sobre todo azúcar. Úsala por el sabor y en pequeñas cantidades. Los bebés de menos de un año no deben tomarla.
+> -
+# BZfE | https://www.bzfe.de/presse/pressemeldungen-archiv/sind-honig-ahornsirup-co-gesuender-als-zucker
+
+4170 ¿Cuánto alquiler me puedo permitir?
+~ cuánto del sueldo para el alquiler | cuánto alquiler puedo pagar
+= Como límite se suele tomar un 30 por ciento de los ingresos netos. Con 2.000 euros netos son unos 600. Suma aparte la luz e internet.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Mietbelastungsquote
+
+5297 No hay agua caliente, ¿qué hago?
+~ no hay agua caliente | no sale agua caliente | el agua no se calienta
+= Mira si falta en todos los grifos. Solo en uno: suele fallar el mezclador o el filtro. En todos: revisa el gas, la luz y la presión de la caldera, normalmente de 1 a 2 bar. Si no se arregla, llama al casero o a un técnico.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Warmwasserbereitung
+
+5298 ¿Cuántas horas tiene un año?
+~ horas de un año | cuántos minutos tiene un año | cuántos segundos tiene un año
+= 8.760 horas, y 8.784 si es bisiesto. Son 525.600 minutos o algo más de 31,5 millones de segundos.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jahr
+
+5299 Me han estafado, ¿qué hago?
+~ creo que me han estafado | me estafaron | he enviado dinero a un estafador
+= Llama enseguida a tu banco para parar el pago y la tarjeta. Cambia las contraseñas, guarda mensajes y recibos y denúncialo a la policía. Corta el contacto. No te avergüences, le pasa a mucha gente.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Betrug
+
+5300 ¿Cómo salgo de las deudas?
+~ tengo deudas | cómo pago mis deudas | salir de deudas
+= Apunta todas las deudas con sus intereses y paga primero la más cara. Habla pronto con el banco sobre cuotas más bajas y no pidas créditos nuevos para tapar los viejos. Hay asesoría gratuita, pregunta en tu ayuntamiento.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulden
