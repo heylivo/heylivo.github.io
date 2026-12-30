@@ -371,7 +371,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 Como se forma o arco-íris?
-~ cores do arco-íris | por que aparece o arco-íris | quando se vê o arco-íris | o que é o arco-íris | o que é um arco-íris
+~ cores do arco-íris | por que aparece o arco-íris | quando se vê o arco-íris | o que é o arco-íris | o que é um arco-íris | porque tem cores o arco-íris
 = As gotas de chuva separam a luz do Sol nas suas cores, do vermelho ao violeta passando por amarelo, verde e azul. Vê-o quando tem o Sol nas costas.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -13290,3 +13290,9 @@
 = Com constipação, gripe ou covid, sim: os micróbios saem ao tossir. Tussa para o cotovelo e lave as mãos muitas vezes. A tosse por alergia, asma ou tabaco não se pega.
 > -
 # infektionsschutz.de | https://www.infektionsschutz.de/
+
+5556 O arroz ajuda um telemóvel molhado?
+~ telemóvel no arroz | pôr o telemóvel no arroz | quanto tempo demora a secar um telemóvel molhado
+= É melhor não: podem entrar grãos na porta de carregamento. Sacuda a água e deixe o telemóvel ao ar, de preferência um dia. Só o carregue quando estiver tudo seco.
+> -
+# Apple | https://support.apple.com/pt-pt/102643

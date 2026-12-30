@@ -371,7 +371,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 Jak powstaje tęcza?
-~ tęcza | kolory tęczy | skąd się bierze tęcza | co to jest tęcza
+~ tęcza | kolory tęczy | skąd się bierze tęcza | co to jest tęcza | dlaczego tęcza jest kolorowa
 = Krople deszczu załamują światło słoneczne i rozkładają je na kolory, od czerwieni przez żółty, zielony i niebieski do fioletu. Widzisz ją, gdy masz Słońce za plecami.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -13324,3 +13324,9 @@
 = Przy przeziębieniu, grypie lub covidzie tak: zarazki wylatują przy kaszlu. Kaszl w łokieć i często myj ręce. Kaszel od alergii, astmy lub palenia nie zaraża.
 > -
 # infektionsschutz.de | https://www.infektionsschutz.de/
+
+5556 Czy ryż pomaga na mokry telefon?
+~ włożyć telefon do ryżu | jak długo schnie mokry telefon
+= Lepiej nie: ziarenka mogą wpaść do gniazda ładowania. Wytrząśnij wodę i zostaw telefon na powietrzu, najlepiej na jeden dzień. Ładuj dopiero, gdy wszystko wyschnie.
+> -
+# Apple | https://support.apple.com/pl-pl/102643

@@ -1248,7 +1248,7 @@
       // Ganz anderes Thema, obwohl "er" oder "das" das Thema von eben meint: lieber ehrlich "mehr weiß ich nicht" (thema.js)
       var fremd = window.livoFaden && !noWay && kind === "katalog" && livoFaden.fremd(typed0, window.livoEntry);
       if (window.livoFaden && !noWay && !world && (missed(r) || fremd)) {
-        var kf = kind, gf = window.livoGuess, tf = livoFaden.spaet(typed0, function (q, kinds) { var x = probe(q); lastAsk = ask0; return !missed(x) && kinds.test(kind) ? x : ""; }), nf = fremd && !tf && R ? R.texts[LANG].none : "";
+        var kf = kind, gf = window.livoGuess, tf = livoFaden.spaet(typed0, function (q, kinds) { var x = probe(q); lastAsk = ask0; return !missed(x) && kinds.test(kind) ? x : ""; }), nf = (fremd || (missed(r) && livoFaden.fremdRat(typed0, r))) && !tf && R ? R.texts[LANG].none : "";
         if (tf) { ++askNo; kind = tf.k; window.livoGuess = null; speak(null, tf.t); return tf.t; }
         if (nf) { kind = "help:miss"; window.livoGuess = window.livoOffer = null; speak(null, nf); return nf; }
         kind = kf; window.livoGuess = gf;

@@ -371,7 +371,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 Comment se forme un arc-en-ciel ?
-~ arc-en-ciel | couleurs de l’arc-en-ciel | quand voit-on un arc-en-ciel | c'est quoi un arc-en-ciel | qu'est-ce qu'un arc-en-ciel
+~ arc-en-ciel | couleurs de l’arc-en-ciel | quand voit-on un arc-en-ciel | c'est quoi un arc-en-ciel | qu'est-ce qu'un arc-en-ciel | pourquoi l'arc-en-ciel a-t-il des couleurs
 = Les gouttes de pluie séparent la lumière du Soleil en couleurs, du rouge au violet en passant par le jaune, le vert et le bleu. Vous le voyez quand vous avez le Soleil dans le dos.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -13278,3 +13278,9 @@
 = Avec un rhume, une grippe ou le Covid, oui : les microbes partent quand on tousse. Toussez dans le coude et lavez-vous souvent les mains. La toux d’allergie, d’asthme ou de tabac ne se transmet pas.
 > -
 # infektionsschutz.de | https://www.infektionsschutz.de/
+
+5556 Le riz aide-t-il pour un téléphone mouillé ?
+~ téléphone dans le riz | mettre son téléphone dans le riz | combien de temps pour sécher un téléphone mouillé
+= Mieux vaut éviter : des grains peuvent entrer dans le port de charge. Faites sortir l’eau et laissez le téléphone à l’air libre, si possible une journée. Ne le chargez qu’une fois sec.
+> -
+# Apple | https://support.apple.com/fr-fr/102643
