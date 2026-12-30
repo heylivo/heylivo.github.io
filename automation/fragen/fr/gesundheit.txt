@@ -59,7 +59,7 @@
 # PTAheute | https://www.ptaheute.de/aktuelles/2025/08/26/sind-regelmaessige-sehtests-sinnvoll
 
 208 Combien de pas faire par jour ?
-~ nombre de pas par jour | dix mille pas | marcher combien par jour
+~ nombre de pas par jour | dix mille pas | marcher combien par jour | combien de pas par jour
 = Déjà 7 000 pas font du bien. Il n’en faut pas forcément 10 000.
 > Aller marcher | d1
 # ADAC | https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/bewegung-7000-schritte/
@@ -827,7 +827,7 @@
 # gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
 
 1922 Comment perdre du poids sainement ?
-~ maigrir | perdre des kilos | régime | je veux perdre du ventre | je veux maigrir comment commencer | je veux maigrir | je veux perdre du poids
+~ maigrir | perdre des kilos | régime | je veux perdre du ventre | je veux maigrir comment commencer | je veux maigrir | je veux perdre du poids | comment maigrir | comment mincir
 = Lentement, environ un demi-kilo par semaine. Mangez beaucoup de légumes et de protéines, buvez de l’eau plutôt que du sucré et bougez chaque jour. Évitez les régimes éclair. En cas de fort surpoids, le médecin aide.
 > Se peser | d7
 # gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas

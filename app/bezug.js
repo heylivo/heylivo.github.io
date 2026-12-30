@@ -20,7 +20,7 @@
         ["^(?:und )?(kann|können|ist|sind|hat|haben|leben|lebt|fressen|frisst|dürfen|darf) (er|sie|es)((?: \\S+){1,4})$", "$1 {x}$3", 2],
         ["^(?:und )?wer (malte|baute|erfand|schrieb|entdeckte) (ihn|sie|es)$", "wer $1 {a}", 2],
         ["^(?:und )?kann (?:man|ich) (?:darauf|dort|da) (leben|wohnen)$", "kann man auf {d} $1"],
-        ["^(?:und )?wie viel (?:davon )?(brauche|braucht|soll|darf) (ich|man)(?: davon)?((?: \\S+){0,3})$", "wie viel {n} $1 $2$3"],
+        ["^(?:und )?wie viel davon (brauche|braucht|soll|darf) (ich|man)((?: \\S+){0,3})$", "wie viel {n} $1 $2$3"], ["^(?:und )?wie viel (brauche|braucht|soll|darf) (ich|man) davon((?: \\S+){0,3})$", "wie viel {n} $1 $2$3"],
         ["^(?:und )?(?:wo|worin) (?:ist|steckt) (?:es|das|er|sie)(?: denn)? (?:drin|enthalten)$", "wo ist {x} drin"]]
     },
     en: {
@@ -93,8 +93,9 @@
     var l = lang || (typeof LANG === "string" ? LANG : "de"), X = L[l], a = last || root.livoLast, s = low(text), i, m, f, x;
     var again = a && a.q && M && M.l === l && (low(a.q) === M.typed || low(a.q) === M.out) ? M.x : "";
     if (!X || !a || !a.q || !(KIND.test(a.kind || "") || (again && /^help/.test(a.kind || ""))) || (a.at && Date.now() - a.at > KEEP) || s.split(" ").length > 9) return text;
+    if (!last && root.livoKatalog && root.livoKatalog.said && root.livoKatalog.said(text)) return text; // steht so im Katalog: keine Anschlussfrage
     // Uhrzeit, Wetter, Datum: "Wie spät ist es?", "Ist es kalt?" - kein Bezug
-    if (/(?:^| )(?:spät|kalt|warm|regnet|uhr|wetter|draußen|glatt|time|raining|cold|warm|hot|weather|sunny|outside|laat|koud|regen|weer|buiten)(?: |$)/.test(s) || /^(?:wie weit|how far|hoe ver) (?:ist|is) (?:es|it|het)/.test(s)) return text;
+    if (/(?:^| )(?:spät|kalt|warm|dunkel|hell|nachts|draußen|dark|light|night|donker|licht|gibt|regnet|uhr|wetter|draußen|glatt|time|raining|cold|warm|hot|weather|sunny|outside|laat|koud|regen|weer|buiten)(?: |$)/.test(s) || /^(?:wie weit|how far|hoe ver) (?:ist|is) (?:es|it|het)/.test(s)) return text;
     for (i = 0; i < X.fu.length; i++) {
       f = X.fu[i]; m = re(f[0]).exec(s);
       if (!m) continue;
