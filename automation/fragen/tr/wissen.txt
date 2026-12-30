@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 İnsan Ay'a ne zaman çıktı?
-~ aya ilk ayak basan kim | neil armstrong | apollo 11 | aya ilk kim ayak bastı
+~ neil armstrong | apollo 11
 = 20 Temmuz 1969'da Apollo 11 ile. Ay'a ilk ayak basan Neil Armstrong'dur.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -2003,7 +2003,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Reh
 
 1870 Kirpiler ne yer?
-~ kirpi yemi | kirpi süt içer mi | kirpiye ne verilir
+~ kirpi yemi | kirpi süt içer mi | kirpiye ne verilir | kirpi ne yer
 = Böcek, larva, solucan ve başka küçük hayvanlar. Asla süt verme, dokunur. Güçsüz olana kedi maması ve sığ bir kapta su yardım eder.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Braunbrustigel
@@ -5147,7 +5147,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
 
 3854 Helyum nedir?
-~ helyum | balonlar neden uçar | helyum solumak tehlikeli mi
+~ helyum | helyum solumak tehlikeli mi
 = Havadan hafif bir gaz, bu yüzden balonlar yükselir. Asla doğrudan tüpten soluma, ölümle bitebilir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Helium
@@ -5711,7 +5711,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
 
 4268 Pirinç suda mı yetişir?
-~ pirinç nerede yetişir | pirinç neden suda yetişir
+~ pirinç neden suda yetişir
 = Çoğunlukla evet, su basmış tarlalarda. Su, yabani otları önler. Pirincin çoğu Hindistan ve Çin'den gelir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Reis
@@ -12723,5 +12723,47 @@
 5444 Bir dakika kaç saniye?
 ~ bir dakikada kaç saniye var | dakika kaç saniye
 = 60 saniye. Bir saat 3.600, bir gün 86.400 saniyedir.
+> -
+# Tipp
+
+5445 Pirinç nerede yetişir?
+~ pirinç nerede yetiştirilir | pirinç nereden gelir
+= En çok Asya'da: en büyük üreticiler Hindistan ve Çin. Türkiye'de özellikle Edirne ve çevresinde yetişir.
+> -
+# Tipp
+
+5446 Balon neden uçar?
+~ balonlar neden uçar | sıcak hava balonu neden uçar | balon neden yükselir
+= Çünkü çevresindeki havadan daha hafiftir. Uçan balonda helyum, sıcak hava balonunda sıcak hava vardır.
+> -
+# Tipp
+
+5447 Evlilik sözleşmesi nedir?
+~ evlilik sözleşmesi | evlilik öncesi sözleşme | mal rejimi sözleşmesi
+= Eşlerin mallarının nasıl paylaşılacağını belirleyen anlaşmadır, örneğin mal ayrılığı. Türkiye'de noterde evlenmeden önce ya da sonra yapılabilir.
+> -
+# Tipp
+
+5448 Kahve nasıl yapılır?
+~ filtre kahve nasıl yapılır | kahve yapmak | kahve nasıl demlenir
+= Filtreyi koy, fincan başına bir tepeleme yemek kaşığı kahve ekle ve yeni kaynamış sıcak suyu yavaşça dök. Filtre yoksa suyu kahvenin üstüne dök, dört dakika bekle.
+> -
+# Tipp
+
+5449 Ay'a ilk kim ayak bastı?
+~ aya ilk ayak basan kim | aya ilk kim ayak bastı | aya ayak basan ilk insan kim
+= Neil Armstrong, 20 Temmuz 1969'da Apollo 11 ile. Hemen ardından Buzz Aldrin indi.
+> -
+# Tipp
+
+5452 Ay'da yaşanır mı?
+~ ayda yaşam var mı | insan ayda yaşayabilir mi
+= Teknoloji olmadan hayır: solunacak hava ve sıvı su yok. Gündüz 100 derecenin üstüne çıkar, gece eksi 100 derecenin altına iner.
+> -
+# Tipp
+
+5453 Alfabeyi söyler misin?
+~ alfabeyi say | alfabeyi söyle | bana alfabeyi söyle
+= A, B, C, Ç, D, E, F, G, Ğ, H, I, İ, J, K, L, M, N, O, Ö, P, R, S, Ş, T, U, Ü, V, Y, Z.
 > -
 # Tipp

@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 Quando chegou o homem à Lua?
-~ primeiro homem na Lua | primeira alunagem | Neil Armstrong
+~ primeira alunagem | Neil Armstrong
 = A 20 de julho de 1969, com a Apollo 11. O primeiro a pisar a Lua foi Neil Armstrong.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -5176,7 +5176,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
 
 3854 O que é o hélio?
-~ hélio | porque sobem os balões | é perigoso inalar hélio
+~ hélio | é perigoso inalar hélio
 = Um gás mais leve do que o ar, por isso os balões sobem. Nunca o respire diretamente da botija, pode ser mortal.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Helium
@@ -5734,7 +5734,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
 
 4268 O arroz cresce na água?
-~ onde cresce o arroz | porque é que o arroz cresce na água
+~ porque é que o arroz cresce na água
 = Quase sempre sim, em campos alagados. A água trava as ervas daninhas. A maior parte do arroz vem da Índia e da China.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Reis
@@ -12760,5 +12760,47 @@
 5444 Quantos segundos tem um minuto?
 ~ segundos num minuto | quantos segundos há num minuto
 = 60 segundos. Uma hora tem 3.600 e um dia 86.400.
+> -
+# Tipp
+
+5445 Onde cresce o arroz?
+~ onde se cultiva arroz | de onde vem o arroz
+= Sobretudo na Ásia: a Índia e a China são quem mais colhe. Na Europa cresce por exemplo em Itália, Espanha e Portugal.
+> -
+# Tipp
+
+5446 Porque é que um balão voa?
+~ porque sobem os balões | porque voa um balão de ar quente | por que os balões voam
+= Porque é mais leve do que o ar à volta. Os balões de festa levam hélio e os de ar quente, ar quente.
+> -
+# Tipp
+
+5447 O que é uma convenção antenupcial?
+~ convenção antenupcial | acordo pré-nupcial | contrato de casamento | separação de bens
+= Um acordo em que o casal escolhe o regime de bens, por exemplo a separação de bens. Em Portugal faz-se antes do casamento, no notário ou na conservatória.
+> -
+# Tipp
+
+5448 Como se faz café?
+~ como faço café | preparar café | café de filtro
+= Ponha um filtro, uma colher de sopa bem cheia de café por chávena e deite devagar água quente, logo depois de ferver. Sem filtro: deite a água e espere quatro minutos.
+> -
+# Tipp
+
+5449 Quem foi o primeiro homem na Lua?
+~ quem pisou primeiro a lua | primeiro homem na lua
+= Neil Armstrong, a 20 de julho de 1969 com a Apollo 11. Pouco depois seguiu-o Buzz Aldrin.
+> -
+# Tipp
+
+5452 É possível viver na Lua?
+~ há vida na lua | pode-se viver na lua | viver na lua
+= Sem tecnologia, não: não há ar para respirar nem água líquida. De dia passa dos 100 graus e à noite desce abaixo dos 100 negativos.
+> -
+# Tipp
+
+5453 Pode dizer o alfabeto?
+~ diga o alfabeto | diz-me o alfabeto | como é o alfabeto
+= A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z.
 > -
 # Tipp

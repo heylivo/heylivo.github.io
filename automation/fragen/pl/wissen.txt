@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 Kiedy było pierwsze lądowanie na Księżycu?
-~ lądowanie na Księżycu | Neil Armstrong | pierwszy człowiek na Księżycu | kto pierwszy stanął na księżycu
+~ lądowanie na Księżycu | Neil Armstrong
 = 20 lipca 1969 roku, Apollo 11. Jako pierwszy na Księżycu stanął Neil Armstrong.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -2003,7 +2003,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Reh
 
 1870 Co jedzą jeże?
-~ czym karmić jeża | mleko dla jeża
+~ czym karmić jeża | mleko dla jeża | co je jeż
 = Chrząszcze, larwy, dżdżownice i inne małe zwierzęta. Nigdy nie dawaj im mleka, od niego chorują. Słabym pomaga karma dla kotów i płaska miska wody.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Braunbrustigel
@@ -5207,7 +5207,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
 
 3854 Co to jest hel?
-~ hel gaz | dlaczego balony unoszą się w górę | czy wdychanie helu jest niebezpieczne
+~ hel gaz | czy wdychanie helu jest niebezpieczne
 = Gaz lżejszy od powietrza, dlatego balony z nim lecą w górę. Nigdy nie wdychaj go prosto z butli, to może skończyć się śmiercią.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Helium
@@ -5765,7 +5765,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
 
 4268 Czy ryż rośnie w wodzie?
-~ gdzie rośnie ryż | dlaczego ryż rośnie w wodzie
+~ dlaczego ryż rośnie w wodzie
 = Zwykle tak, na zalanych polach. Woda powstrzymuje chwasty. Najwięcej ryżu pochodzi z Indii i Chin.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Reis
@@ -12805,5 +12805,47 @@
 5444 Ile sekund ma minuta?
 ~ ile sekund w minucie | ile sekund to minuta
 = 60 sekund. Godzina ma ich 3600, a doba 86 400.
+> -
+# Tipp
+
+5445 Gdzie rośnie ryż?
+~ gdzie uprawia się ryż | skąd pochodzi ryż
+= Głównie w Azji: najwięcej zbierają Indie i Chiny. W Europie ryż rośnie na przykład we Włoszech i w Hiszpanii.
+> -
+# Tipp
+
+5446 Dlaczego balon lata?
+~ dlaczego balony unoszą się w górę | dlaczego balon się unosi | dlaczego balon na ogrzane powietrze lata
+= Bo jest lżejszy od powietrza wokół. W balonikach jest hel, a w dużym balonie gorące powietrze.
+> -
+# Tipp
+
+5447 Co to jest intercyza?
+~ intercyza | umowa przedmałżeńska | umowa majątkowa małżeńska | rozdzielność majątkowa
+= Umowa o tym, co należy do kogo w małżeństwie, najczęściej rozdzielność majątkowa. W Polsce podpisuje się ją u notariusza, przed ślubem albo po nim.
+> -
+# Tipp
+
+5448 Jak zrobić kawę?
+~ jak parzyć kawę | parzenie kawy | jak zaparzyć kawę
+= Włóż filtr, wsyp na filiżankę jedną czubatą łyżkę kawy i powoli wlej gorącą wodę, tuż po zagotowaniu. Bez filtra: zalej kawę i odczekaj cztery minuty.
+> -
+# Tipp
+
+5449 Kto pierwszy stanął na Księżycu?
+~ kto był pierwszym człowiekiem na księżycu | pierwszy człowiek na Księżycu
+= Neil Armstrong, 20 lipca 1969 roku, podczas misji Apollo 11. Zaraz po nim zszedł Buzz Aldrin.
+> -
+# Tipp
+
+5452 Czy można żyć na Księżycu?
+~ czy jest życie na księżycu | życie na księżycu
+= Bez techniki nie: nie ma tam powietrza do oddychania ani płynnej wody. W dzień jest ponad 100 stopni, a w nocy poniżej minus 100.
+> -
+# Tipp
+
+5453 Powiedz alfabet
+~ wymień litery alfabetu | jak idzie alfabet | podaj alfabet
+= A, Ą, B, C, Ć, D, E, Ę, F, G, H, I, J, K, L, Ł, M, N, Ń, O, Ó, P, R, S, Ś, T, U, W, Y, Z, Ź, Ż.
 > -
 # Tipp

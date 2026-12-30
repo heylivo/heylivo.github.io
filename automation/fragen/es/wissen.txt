@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 ¿Cuándo llegó el hombre a la Luna?
-~ primer hombre en la Luna | primer alunizaje | Neil Armstrong | quién fue el primero en pisar la luna | quién pisó primero la luna
+~ primer alunizaje | Neil Armstrong
 = El 20 de julio de 1969, con el Apolo 11. El primero en pisar la Luna fue Neil Armstrong.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -5188,7 +5188,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
 
 3854 ¿Qué es el helio?
-~ helio | por qué flotan los globos | es peligroso respirar helio
+~ helio | es peligroso respirar helio
 = Un gas más ligero que el aire, por eso suben los globos. No lo respires nunca directamente de la bombona, puede ser mortal.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Helium
@@ -5746,7 +5746,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
 
 4268 ¿El arroz crece en el agua?
-~ dónde crece el arroz | por qué crece el arroz en el agua
+~ por qué crece el arroz en el agua
 = Casi siempre sí, en campos inundados. El agua frena las malas hierbas. La mayor parte del arroz viene de la India y China.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Reis
@@ -12766,5 +12766,47 @@
 5444 ¿Cuántos segundos tiene un minuto?
 ~ segundos en un minuto | cuántos segundos hay en un minuto
 = 60 segundos. Una hora tiene 3.600 y un día 86.400.
+> -
+# Tipp
+
+5445 ¿Dónde crece el arroz?
+~ dónde se cultiva el arroz | de dónde viene el arroz
+= Sobre todo en Asia: la India y China son las que más cosechan. En Europa crece, por ejemplo, en Italia y España.
+> -
+# Tipp
+
+5446 ¿Por qué vuela un globo?
+~ por qué suben los globos | por qué vuela un globo aerostático | por qué flotan los globos
+= Porque es más ligero que el aire que lo rodea. Los de fiesta llevan helio y los aerostáticos, aire caliente.
+> -
+# Tipp
+
+5447 ¿Qué son las capitulaciones matrimoniales?
+~ capitulaciones matrimoniales | acuerdo prenupcial | qué es un acuerdo prenupcial | contrato matrimonial
+= Un acuerdo sobre cómo reparte la pareja el dinero y los bienes, por ejemplo con separación de bienes. En España se firma ante notario, antes o después de la boda.
+> -
+# Tipp
+
+5448 ¿Cómo se hace el café?
+~ cómo hago café | cómo preparar café | hacer café | café de filtro
+= Pon un filtro, una cucharada colmada de café por taza y echa despacio agua caliente, justo después de hervir. Sin filtro: echa el agua sobre el café y espera cuatro minutos.
+> -
+# Tipp
+
+5449 ¿Quién fue el primer hombre en la Luna?
+~ quién fue la primera persona en la luna | quién pisó primero la luna | primer hombre en la luna
+= Neil Armstrong, el 20 de julio de 1969 con el Apolo 11. Poco después lo siguió Buzz Aldrin.
+> -
+# Tipp
+
+5452 ¿Se puede vivir en la Luna?
+~ hay vida en la luna | podemos vivir en la luna
+= No sin tecnología: no hay aire para respirar ni agua líquida. De día se superan los 100 grados y de noche se baja de los 100 bajo cero.
+> -
+# Tipp
+
+5453 ¿Puedes decir el alfabeto?
+~ dime el alfabeto | dime el abecedario | cómo es el abecedario
+= A, B, C, D, E, F, G, H, I, J, K, L, M, N, Ñ, O, P, Q, R, S, T, U, V, W, X, Y, Z.
 > -
 # Tipp

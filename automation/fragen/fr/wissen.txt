@@ -53,7 +53,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Erde
 
 1311 Combien de personnes vivent sur Terre ?
-~ population mondiale | nombre d’habitants sur la planète | combien sommes-nous sur Terre
+~ population mondiale | nombre d’habitants sur la planète | combien sommes-nous sur Terre | combien de personnes vivent dans le monde | combien de gens dans le monde
 = Environ 8,4 milliards (chiffre de 2026).
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Weltbev%C3%B6lkerung
@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 Quand a-t-on marché sur la Lune pour la première fois ?
-~ premiers pas sur la Lune | premier homme sur la Lune | Neil Armstrong
+~ premiers pas sur la Lune | Neil Armstrong
 = Le 20 juillet 1969 avec Apollo 11. Neil Armstrong a été le premier à marcher sur la Lune.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -5188,7 +5188,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
 
 3854 Qu'est-ce que l'hélium ?
-~ hélium | pourquoi les ballons s'envolent | est-il dangereux d'inhaler de l'hélium
+~ hélium | est-il dangereux d'inhaler de l'hélium
 = Un gaz plus léger que l'air, c'est pourquoi les ballons montent. N'en respirez jamais directement à la bouteille, cela peut être mortel.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Helium
@@ -5758,7 +5758,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
 
 4268 Le riz pousse-t-il dans l'eau ?
-~ où pousse le riz | pourquoi le riz pousse dans l'eau
+~ pourquoi le riz pousse dans l'eau
 = Le plus souvent oui, dans des champs inondés. L'eau freine les mauvaises herbes. La plus grande partie du riz vient d'Inde et de Chine.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Reis
@@ -12753,5 +12753,47 @@
 5444 Combien de secondes dans une minute ?
 ~ combien de secondes a une minute | combien y a-t-il de secondes dans une minute
 = 60 secondes. Une heure en a 3 600 et un jour 86 400.
+> -
+# Tipp
+
+5445 Où pousse le riz ?
+~ où cultive-t-on le riz | d'où vient le riz
+= Surtout en Asie : l'Inde et la Chine en récoltent le plus. En Europe, il pousse par exemple en Italie, en Espagne et en Camargue.
+> -
+# Tipp
+
+5446 Pourquoi un ballon s'envole-t-il ?
+~ pourquoi les ballons s'envolent | pourquoi une montgolfière vole | pourquoi un ballon vole
+= Parce qu'il est plus léger que l'air autour de lui. Le ballon de fête contient de l'hélium, la montgolfière de l'air chaud.
+> -
+# Tipp
+
+5447 Qu'est-ce qu'un contrat de mariage ?
+~ contrat de mariage | à quoi sert un contrat de mariage | faut-il un contrat de mariage
+= Un contrat qui fixe à qui appartiennent l'argent et les biens du couple. En France, on le signe chez le notaire avant le mariage.
+> -
+# Tipp
+
+5448 Comment faire du café ?
+~ faire du café | préparer un café | café filtre | comment préparer le café
+= Mettez un filtre, une grosse cuillère à soupe de café par tasse et versez lentement l'eau chaude, juste après l'ébullition. Sans filtre : versez l'eau et attendez quatre minutes.
+> -
+# Tipp
+
+5449 Qui a marché le premier sur la Lune ?
+~ qui est le premier homme sur la lune | premier homme sur la Lune | qui a été le premier homme sur la lune
+= Neil Armstrong, le 20 juillet 1969 avec Apollo 11. Buzz Aldrin l'a suivi peu après.
+> -
+# Tipp
+
+5452 Peut-on vivre sur la Lune ?
+~ y a-t-il de la vie sur la lune | vivre sur la lune
+= Pas sans technique : il n'y a ni air à respirer ni eau liquide. Il y fait plus de 100 degrés le jour et moins de −100 degrés la nuit.
+> -
+# Tipp
+
+5453 Peux-tu réciter l'alphabet ?
+~ dis-moi l'alphabet | récite l'alphabet | pouvez-vous réciter l'alphabet
+= A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z.
 > -
 # Tipp

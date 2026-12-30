@@ -167,6 +167,82 @@
     }
     return null;
   };
+  // Zeitmaße in jeder Wortstellung ("Wie viele Stunden hat ein Tag?") und "Welcher davon ist der größte?" nach Planeten, Kontinenten, Ländern, Meeren
+  // U: Sekunde|Minute|Stunde|Tag|Woche|Jahr; danach die Mehrzahl für die Antwort
+  var U = {
+    de: ["sekunden?", "minuten?", "stunden?", "tage?n?s?", "wochen?", "jahre?s?", "Sekunden", "Minuten", "Stunden", "Tage", "Wochen"], en: ["seconds?", "minutes?", "hours?", "days?", "weeks?", "years?", "seconds", "minutes", "hours", "days", "weeks"],
+    el: ["δευτερολεπτ(?:ο|α)", "λεπτ(?:ο|α)", "ωρ(?:α|εσ)", "(?:η)?μερ(?:α|εσ)", "ε?βδομαδ(?:α|εσ)", "χρονο(?:σ|υσ)?|ετοσ", "δευτερόλεπτα", "λεπτά", "ώρες", "μέρες", "εβδομάδες"], es: ["segundos?", "minutos?", "horas?", "dias?", "semanas?", "anos?", "segundos", "minutos", "horas", "días", "semanas"],
+    fr: ["secondes?", "minutes?", "heures?", "jours?|journee", "semaines?", "ans?|annees?", "secondes", "minutes", "heures", "jours", "semaines"], it: ["second[oi]", "minut[oi]", "or[ae]", "giorn[oi]", "settiman[ae]", "ann[oi]", "secondi", "minuti", "ore", "giorni", "settimane"],
+    nl: ["seconden?", "minu(?:ut|ten)", "uur|uren", "dag|dagen", "we(?:ek|ken)", "jaar|jaren", "seconden", "minuten", "uur", "dagen", "weken"], pl: ["sekund[ay]?", "minut[ay]?", "godzin[ay]?", "dni|dzien|doba|dobie|dniu", "tydzien|tygodni[eu]?|tygodniach", "rok|roku", "sekund", "minut", "godzin", "dni", "tygodnie"],
+    pt: ["segundos?", "minutos?", "horas?", "dias?", "semanas?", "anos?", "segundos", "minutos", "horas", "dias", "semanas"], tr: ["saniye(?:dir)?", "dakika(?:da|dir)?", "saat(?:te|tir)?", "gun(?:de|dur)?", "hafta(?:da|dir)?", "yil(?:da|dir)?|sene(?:de)?", "saniye", "dakika", "saat", "gün", "hafta"]
+  };
+  // kleinere Einheit je größere: [Sekunde, Minute, Stunde, Tag, Woche] in [Minute, Stunde, Tag, Woche, Jahr]; Tage im Jahr macht livoMonate
+  var FAC = { "0 1": 60, "0 2": 3600, "0 3": 86400, "0 4": 604800, "1 2": 60, "1 3": 1440, "1 4": 10080, "1 5": 525600, "2 3": 24, "2 4": 168, "2 5": 8760, "3 4": 7, "4 5": 52 };
+  var span = root.livoZeitmass = function (text) {
+    var l = typeof LANG === "string" ? LANG : "de", s = norm(text).replace(/ yok/g, ""), X, u = U[l], t, i, j, seen = [], h = false;
+    if (!u || !s) return null;
+    X = make(l); t = s.split(" ");
+    if (t.length > 11) return null;
+    for (i = 0; i < t.length; i++) {
+      if (t[i] === "1") continue;
+      for (j = 0; j < 6; j++) if (whole(u[j]).test(t[i])) break;
+      if (j < 6) { if (seen.indexOf(j) < 0) seen.push(j); continue; }
+      if (X.h.test(t[i]) || /^(?:wieviel|wieviele|viele?|many|quant[aoie]s?)$/.test(t[i])) { h = true; continue; }
+      if (!X.g.test(t[i]) && !/^(?:einem|einer|eines|der|eine|una?|y|une|ena|μια|einen)$/.test(t[i])) return null;
+    }
+    if (!h || seen.length !== 2) return null;
+    // die Zahl steht bei der kleineren Einheit
+    i = Math.min(seen[0], seen[1]); j = Math.max(seen[0], seen[1]);
+    if (!FAC[i + " " + j]) return null;
+    return FAC[i + " " + j].toLocaleString(l === "en" ? "en" : l === "fr" || l === "pl" ? l : "de") + " " + u[6 + i] + ".";
+  };
+
+  // "Welcher Buchstabe kommt nach M?"
+  var AB = "abcdefghijklmnopqrstuvwxyz", LT = {
+    de: /^(?:welcher|was fur ein) buchstabe (?:kommt|steht|ist) (nach|vor) (?:dem )?([a-z])$/, en: /^(?:which|what) letter (?:comes|is) (after|before) (?:the )?([a-z])$/, fr: /^quelle lettre (?:vient|est) (apres|avant) (?:le )?([a-z])$/,
+    es: /^que letra (?:viene|va|esta) (despues|antes) de (?:la )?([a-z])$/, it: /^(?:che|quale) lettera (?:viene|c e) (dopo|prima)(?: della?)? ([a-z])$/, nl: /^welke letter komt (?:er )?(na|voor) (?:de )?([a-z])$/, pt: /^que letra vem (depois|antes) d[oe] ([a-z])$/, pl: /^jaka litera jest (po|przed) ([a-z])$/, tr: /^([a-z]) (?:harfinden )?den (sonra|once) hangi harf gelir$/
+  }, ABC = { es: "abcdefghijklmnñopqrstuvwxyz", it: "abcdefghilmnopqrstuvz", pl: "aąbcćdeęfghijklłmnńoóprsśtuwyzźż", tr: "abcçdefgğhıijklmnoöprsştuüvyz" };
+  function letter(text) {
+    var l = typeof LANG === "string" ? LANG : "de", m = LT[l] && LT[l].exec(norm(text)), a, i;
+    if (!m) return null;
+    if (l === "tr") m = [m[0], m[2], m[1]];
+    a = ABC[l] || AB; i = a.indexOf(m[2]);
+    if (i < 0) return null;
+    i += /^(?:nach|after|apres|despues|dopo|na|depois|po|sonra)$/.test(m[1]) ? 1 : -1;
+    return a[i] ? a[i].toUpperCase() + "." : null;
+  }
+
+  var BIG = {
+    de: [/^(?:und )?(?:welche[rs]?|was|wer) (?:davon |von (?:ihnen|denen) )?ist (?:davon )?(?:de[rnm]|die|das|am) (gross|klein)(?:s?te[ns]?|sten)(?: davon| von allen)?$/, "klein", "Wovon meinst du das? Frag zum Beispiel: „Welcher Planet ist der größte?“"],
+    en: [/^(?:and )?(?:which|what)(?: one)?(?: of (?:them|these|those))?(?: is| s) the (bigg|larg|small)est(?: one)?(?: of (?:them|all))?$/, "small", "The biggest or smallest what? Ask for example: “Which planet is the biggest?”"],
+    el: [/^(?:και )?ποι(?:οσ|α|ο) (?:απο αυτ(?:ουσ|εσ|α) )?ειναι (?:ο|η|το) (?:πιο )?(μεγαλ|μικρ)\S+$/, "μικρ", "Ποιο πράγμα εννοείς; Ρώτα με για παράδειγμα: «Ποιος πλανήτης είναι ο μεγαλύτερος;»"],
+    es: [/^(?:y )?cual (?:de (?:ellos|ellas) )?es (?:el|la) (?:mas )?(grande|pequen|mayor|menor)\S*$/, "pequen|menor", "¿De qué hablas? Pregunta por ejemplo: «¿Qué planeta es el más grande?»"],
+    fr: [/^(?:et )?(?:le|la)?quel(?:le)? (?:d entre eux |d entre elles )?est (?:le|la) plus (grand|petit)e?$/, "petit", "De quoi parlez-vous ? Demandez par exemple : « Quelle planète est la plus grande ? »"],
+    it: [/^(?:e )?qual ?e (?:di (?:loro|questi) )?(?:il|la) (?:piu )?(grand|piccol|maggior|minor)\S*$/, "piccol|minor", "Di che cosa parli? Chiedi per esempio: “Qual è il pianeta più grande?”"],
+    nl: [/^(?:en )?(?:welke?|wat)(?: daarvan| van die)? is (?:de|het) (groot|klein)ste?(?: daarvan)?$/, "klein", "Wat bedoel je precies? Vraag bijvoorbeeld: “Welke planeet is de grootste?”"],
+    pl: [/^(?:a )?(?:ktor[aye]|co)(?: z nich)? jest (najwiek|najmniej)sz[aye]$/, "najmniej", "O co dokładnie pytasz? Zapytaj na przykład: „Która planeta jest największa?”"],
+    pt: [/^(?:e )?qual (?:deles |delas )?e (?:o|a) (?:mais )?(maior|menor|pequen|grande)\S*$/, "menor|pequen", "De que fala? Pergunte por exemplo: “Qual é o maior planeta?”"],
+    tr: [/^(?:peki )?(?:(?:hangisi|bunlarin) )?en (buyuk|buyug|kucuk|kucug)\S*(?: hangisi(?:dir)?)?$/, "kucu[kg]", "Neyi soruyorsun? Örneğin şöyle sor: “En büyük gezegen hangisi?”"]
+  };
+  // Thema | größtes | kleinstes, Reihenfolge de en el es fr it nl pl pt tr
+  var TOP = [
+    [/planet|pianet|πλανητ|gezegen/, "Jupiter|Jupiter|Ο Δίας|Júpiter|Jupiter|Giove|Jupiter|Jowisz|Júpiter|Jüpiter", "Merkur|Mercury|Ο Ερμής|Mercurio|Mercure|Mercurio|Mercurius|Merkury|Mercúrio|Merkür"],
+    [/kontinent|continent|ηπειρο|erdteil|kita(?:lar)?(?: |$)/, "Asien|Asia|Η Ασία|Asia|L'Asie|L'Asia|Azië|Azja|A Ásia|Asya", "Australien|Australia|Η Αυστραλία|Oceanía|L'Océanie|L'Australia|Australië|Australia|A Oceânia|Avustralya"],
+    [/ozean|ocean|oceaan|ωκεαν|okyanus/, "Der Pazifik|The Pacific|Ο Ειρηνικός|El Pacífico|Le Pacifique|Il Pacifico|De Stille Oceaan|Ocean Spokojny|O Pacífico|Büyük Okyanus", "Der Arktische Ozean|The Arctic Ocean|Ο Αρκτικός|El Ártico|L'océan Arctique|Il Mar Glaciale Artico|De Noordelijke IJszee|Ocean Arktyczny|O Ártico|Arktik Okyanusu"],
+    [/(?:lander|staaten) (?:gibt|hat|der|auf)|countries|χωρεσ|paises|(?:de |les )pays|paesi|landen|krajow|panstw|ulke(?:ler)?(?: |$)/, "Russland|Russia|Η Ρωσία|Rusia|La Russie|La Russia|Rusland|Rosja|A Rússia|Rusya", "Die Vatikanstadt|Vatican City|Το Βατικανό|La Ciudad del Vaticano|Le Vatican|La Città del Vaticano|Vaticaanstad|Watykan|O Vaticano|Vatikan"]
+  ], ORDER = "de en el es fr it nl pl pt tr".split(" "), topic = null, tAt = 0;
+  var size = root.livoGroesste = function (text) {
+    var l = typeof LANG === "string" ? LANG : "de", s = norm(text), b = BIG[l], m = b && b[0].exec(s), i;
+    if (!m) {
+      if (!s) return null;
+      for (topic = null, i = 0; i < TOP.length; i++) if (TOP[i][0].test(s)) { topic = TOP[i]; tAt = Date.now(); break; }
+      return null;
+    }
+    if (!topic || Date.now() - tAt > 180000) return b[2];
+    tAt = Date.now();
+    return topic[new RegExp("^(?:" + b[1] + ")").test(m[1]) ? 2 : 1].split("|")[ORDER.indexOf(l)] + ".";
+  };
+
   var logik = root.livoLogik;
-  root.livoLogik = function (text) { var r = null; try { r = hear(text) || place(text); if (r && root.livoKatalog && root.livoKatalog.has && root.livoKatalog.has(text)) r = null; } catch (e) { r = null; } return r || /* steht die Frage genau so im Katalog, gilt dessen Antwort */ (logik ? logik(text) : null); };
+  root.livoLogik = function (text) { var r = null; try { var g = size(text); if (g) return g; r = hear(text) || span(text) || letter(text) || place(text); if (r && root.livoKatalog && root.livoKatalog.has && root.livoKatalog.has(text)) r = null; } catch (e) { r = null; } return r || /* steht die Frage genau so im Katalog, gilt dessen Antwort */ (logik ? logik(text) : null); };
 })(typeof window !== "undefined" ? window : globalThis);

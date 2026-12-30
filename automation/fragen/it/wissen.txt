@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 Quando è stato il primo sbarco sulla luna?
-~ primo uomo sulla luna | Neil Armstrong | Apollo 11 | allunaggio
+~ Neil Armstrong | Apollo 11 | allunaggio
 = Il 20 luglio 1969 con Apollo 11. Il primo a mettere piede sulla luna fu Neil Armstrong.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -2003,7 +2003,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Reh
 
 1870 Cosa mangiano i ricci?
-~ riccio in giardino cosa dare | cibo per ricci | latte ai ricci
+~ riccio in giardino cosa dare | cibo per ricci | latte ai ricci | cosa mangia un riccio
 = Coleotteri, larve, lombrichi e altri piccoli animali. Il latte non devono averlo mai, li fa ammalare. A quelli deboli aiutano cibo per gatti e una ciotola bassa d’acqua.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Braunbrustigel
@@ -5207,7 +5207,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
 
 3854 Cos'è l'elio?
-~ elio | perché i palloncini volano | è pericoloso respirare elio
+~ elio | è pericoloso respirare elio
 = Un gas più leggero dell'aria, per questo i palloncini salgono. Non respirarlo mai direttamente dalla bombola, può essere mortale.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Helium
@@ -5771,7 +5771,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
 
 4268 Il riso cresce nell'acqua?
-~ dove cresce il riso | perché il riso cresce nell'acqua
+~ perché il riso cresce nell'acqua
 = Quasi sempre sì, in campi allagati. L'acqua tiene lontane le erbacce. La maggior parte del riso viene da India e Cina.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Reis
@@ -12853,5 +12853,47 @@
 5444 Quanti secondi ha un minuto?
 ~ secondi in un minuto | quanti secondi ci sono in un minuto
 = 60 secondi. Un'ora ne ha 3600 e un giorno 86.400.
+> -
+# Tipp
+
+5445 Dove cresce il riso?
+~ dove si coltiva il riso | da dove viene il riso
+= Soprattutto in Asia: India e Cina ne raccolgono di più. In Europa cresce per esempio in Italia, tra Piemonte e Lombardia, e in Spagna.
+> -
+# Tipp
+
+5446 Perché un palloncino vola?
+~ perché i palloncini volano | perché vola la mongolfiera | perché vola un palloncino
+= Perché è più leggero dell'aria intorno. Nel palloncino c'è l'elio, nella mongolfiera l'aria calda.
+> -
+# Tipp
+
+5447 Cos'è un accordo prematrimoniale?
+~ accordo prematrimoniale | patto prematrimoniale | contratto prematrimoniale | convenzione matrimoniale
+= Un accordo su soldi e beni in caso di divorzio. In Italia di norma non vincola il giudice; si può però scegliere la separazione dei beni, al matrimonio o dal notaio.
+> -
+# Tipp
+
+5448 Come si fa il caffè?
+~ come faccio il caffè | preparare il caffè
+= Con la moka: riempi d'acqua fino alla valvola, metti il caffè nel filtro senza premere e chiudi bene. Fuoco basso, e spegni appena il caffè è salito.
+> -
+# Tipp
+
+5449 Chi è stato il primo uomo sulla Luna?
+~ primo uomo sulla luna | chi è andato per primo sulla luna
+= Neil Armstrong, il 20 luglio 1969 con Apollo 11. Poco dopo lo seguì Buzz Aldrin.
+> -
+# Tipp
+
+5452 Si può vivere sulla Luna?
+~ c'è vita sulla luna | vivere sulla luna
+= Non senza tecnologia: non c'è aria da respirare né acqua liquida. Di giorno si superano i 100 gradi, di notte si scende sotto i meno 100.
+> -
+# Tipp
+
+5453 Mi dici l'alfabeto?
+~ dimmi l'alfabeto | recita l'alfabeto | com'è l'alfabeto
+= A, B, C, D, E, F, G, H, I, L, M, N, O, P, Q, R, S, T, U, V, Z. Nelle parole straniere ci sono anche J, K, W, X e Y.
 > -
 # Tipp

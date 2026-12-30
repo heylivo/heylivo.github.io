@@ -133,7 +133,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Blauwal
 
 1324 Was ist das größte Landtier?
-~ größtes landtier | größtes tier an land | schwerstes landtier | wie viel wiegt ein elefant | wie groß ist ein elefant
+~ größtes landtier | größtes tier an land | schwerstes landtier | wie groß ist ein elefant
 = Der Afrikanische Elefant. Große Bullen werden fast vier Meter hoch und mehrere Tonnen schwer.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Afrikanischer_Elefant
@@ -163,7 +163,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 Wann war die erste Mondlandung?
-~ mondlandung | wann war die mondlandung | erster mensch auf dem mond | wer war der erste mensch auf dem mond | wann war der erste mensch auf dem mond | apollo 11 | neil armstrong | wer war der erste mann auf dem mond | wer war als erster auf dem mond
+~ mondlandung | wann war die mondlandung | wann war der erste mensch auf dem mond | apollo 11 | neil armstrong
 = Am 20. Juli 1969 mit Apollo 11. Als Erster betrat Neil Armstrong den Mond.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -1999,7 +1999,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Viren
 
 1856 Wie lange ist man schwanger?
-~ schwangerschaft dauer | wie viele wochen ist man schwanger | geburtstermin berechnen | ssw | wie viele monate schwanger | errechneter termin
+~ schwangerschaft dauer | wie viele wochen ist man schwanger | geburtstermin berechnen | ssw | wie viele monate schwanger | errechneter termin | wie lange ist eine frau schwanger | wie lange dauert eine schwangerschaft
 = Etwa 40 Wochen, gerechnet ab dem ersten Tag der letzten Periode. Nur etwa vier von hundert Babys kommen genau am errechneten Tag.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schwangerschaft
@@ -2083,7 +2083,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Reh
 
 1870 Was fressen Igel?
-~ igel futter | was füttert man igeln | dürfen igel milch trinken | igel im garten füttern | was frisst der igel
+~ igel futter | was füttert man igeln | dürfen igel milch trinken | igel im garten füttern | was frisst der igel | was frisst ein igel
 = Käfer, Larven, Regenwürmer und andere kleine Tiere. Milch dürfen sie nie bekommen, davon werden sie krank. Schwachen Tieren hilft Katzenfutter und eine flache Schale Wasser.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Braunbrustigel
@@ -5071,7 +5071,7 @@
 # Tipp
 
 3314 Wie heißen Männchen und Weibchen bei Tieren?
-~ männlich weiblich tiere namen | wie heißt die frau vom hahn | hengst stute | eber sau | wie heißt das weibchen vom hirsch
+~ männlich weiblich tiere namen | hengst stute | eber sau | wie heißt das weibchen vom hirsch
 = Hengst und Stute, Stier und Kuh, Eber und Sau, Hahn und Henne, Rüde und Hündin, Kater und Katze, Hirsch und Hirschkuh, Ganter und Gans, Erpel und Ente.
 > -
 # Tipp
@@ -5659,7 +5659,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
 
 3854 Was ist Helium?
-~ helium | luftballon gas | helium stimme | warum fliegt ein ballon | helium einatmen gefährlich
+~ helium | helium stimme | helium einatmen gefährlich
 = Ein Gas, das leichter als Luft ist, darum steigen Ballons damit. Atme es nie direkt aus der Flasche ein, das kann tödlich enden.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Helium
@@ -6475,7 +6475,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
 
 4268 Wächst Reis im Wasser?
-~ wo wächst reis | warum steht reis im wasser | reisfeld
+~ warum steht reis im wasser | reisfeld
 = Meist ja, auf überfluteten Feldern. Das Wasser hält Unkraut fern. Am meisten Reis kommt aus Indien und China.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Reis
@@ -6751,7 +6751,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Honig
 
 4319 Wie schwer ist ein Elefant?
-~ gewicht elefant
+~ gewicht elefant | wie viel wiegt ein elefant | wie schwer wird ein elefant
 = Ein Afrikanischer Elefant wiegt meist etwa 3 bis 6 Tonnen, Bullen sind schwerer als Kühe. Ein Baby wiegt bei der Geburt schon rund 100 Kilo.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elefanten
@@ -12632,3 +12632,58 @@
 = 60 Sekunden. Eine Stunde hat 3.600 Sekunden, ein Tag 86.400.
 > -
 # Tipp
+
+5445 Wo wächst Reis?
+~ wo wird reis angebaut | woher kommt reis | in welchen ländern wächst reis | reisanbau
+= Vor allem in Asien: Am meisten ernten Indien und China. In Europa wächst Reis zum Beispiel in Italien und Spanien.
+> -
+# Tipp
+
+5446 Warum fliegt ein Ballon?
+~ warum steigen luftballons auf | warum steigt ein heliumballon | warum fliegt ein heißluftballon | warum fliegen luftballons
+= Weil er leichter ist als die Luft um ihn herum. Im Luftballon ist dafür Helium, im Heißluftballon heiße Luft.
+> -
+# Tipp
+
+5447 Was ist ein Ehevertrag?
+~ ehevertrag | was steht in einem ehevertrag | wozu ein ehevertrag | brauche ich einen ehevertrag
+= Ein Vertrag, in dem Paare regeln, was bei einer Scheidung oder im Todesfall mit Geld und Besitz passiert. In Deutschland muss er zum Notar, vor oder nach der Hochzeit.
+> -
+# Tipp
+
+5448 Wie macht man Kaffee?
+~ kaffee kochen | wie koche ich kaffee | wie mache ich kaffee | kaffee aufbrühen
+= Filter einsetzen, pro Tasse etwa einen gehäuften Esslöffel Pulver hinein und langsam heißes, nicht mehr kochendes Wasser darübergießen. Ohne Filter: Pulver aufgießen, vier Minuten warten.
+> -
+# Tipp
+
+5449 Wer war der erste Mensch auf dem Mond?
+~ wer war der erste mann auf dem mond | wer war als erster auf dem mond | wer betrat als erster den mond | erster mensch auf dem mond
+= Neil Armstrong, am 20. Juli 1969 mit Apollo 11. Kurz danach folgte ihm Buzz Aldrin.
+> -
+# Tipp
+
+5450 Was ist schwerer, ein Kilo oder ein Pfund?
+~ was ist mehr ein kilo oder ein pfund | kilo oder pfund
+= Ein Kilo. Es hat 1.000 Gramm, ein Pfund nur 500.
+> -
+# Tipp
+
+5451 Wie heißt das weibliche Huhn?
+~ frau vom hahn | weibchen vom hahn | wie nennt man ein weibliches huhn | wie heißt die frau vom hahn
+= Henne. Das Männchen heißt Hahn, das Junge Küken.
+> -
+# Tipp
+
+5452 Kann man auf dem Mond leben?
+~ leben auf dem mond | können menschen auf dem mond leben | gibt es leben auf dem mond
+= Nein, nicht ohne Technik: Dort gibt es keine Luft zum Atmen und kein flüssiges Wasser. Am Tag wird es über 100 Grad heiß, nachts unter minus 100 Grad kalt.
+> -
+# Tipp
+
+5453 Kannst du das Alphabet aufsagen?
+~ kannst du mir das alphabet sagen | sag das alphabet | wie geht das alphabet | wie geht das abc | sag mir das abc | alphabet aufsagen
+= A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z. Dazu Ä, Ö, Ü und ß.
+> -
+# Tipp
+

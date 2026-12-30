@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 Wanneer was de eerste maanlanding?
-~ eerste mens op de maan | Neil Armstrong | Apollo 11 | wie was de eerste mens op de maan | eerste man op de maan
+~ Neil Armstrong | Apollo 11
 = Op 20 juli 1969 met Apollo 11. Neil Armstrong zette als eerste voet op de maan.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -5207,7 +5207,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Wasserstoff
 
 3854 Wat is helium?
-~ helium | waarom stijgen ballonnen op | is helium inademen gevaarlijk
+~ helium | is helium inademen gevaarlijk
 = Een gas dat lichter is dan lucht, daarom stijgen ballonnen ermee op. Adem het nooit direct uit de fles in, dat kan dodelijk zijn.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Helium
@@ -5765,7 +5765,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Kartoffel
 
 4268 Groeit rijst in water?
-~ waar groeit rijst | waarom groeit rijst in water
+~ waarom groeit rijst in water
 = Meestal wel, op velden die onder water staan. Het water houdt onkruid weg. De meeste rijst komt uit India en China.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Reis
@@ -12819,5 +12819,47 @@
 5444 Hoeveel seconden heeft een minuut?
 ~ seconden in een minuut | hoeveel seconden zitten er in een minuut | hoeveel seconden is een minuut
 = 60 seconden. Een uur heeft er 3.600 en een dag 86.400.
+> -
+# Tipp
+
+5445 Waar groeit rijst?
+~ waar wordt rijst verbouwd | waar komt rijst vandaan
+= Vooral in Azië: India en China oogsten het meest. In Europa groeit rijst bijvoorbeeld in Italië en Spanje.
+> -
+# Tipp
+
+5446 Waarom vliegt een ballon?
+~ waarom stijgen ballonnen op | waarom vliegt een luchtballon | waarom zweeft een ballon
+= Omdat hij lichter is dan de lucht eromheen. In een feestballon zit daarvoor helium, in een luchtballon hete lucht.
+> -
+# Tipp
+
+5447 Wat zijn huwelijkse voorwaarden?
+~ huwelijkse voorwaarden | huwelijksvoorwaarden | huwelijkscontract | wat is een huwelijkscontract
+= Afspraken over van wie geld en bezit zijn, tijdens het huwelijk en bij een scheiding. Je legt ze vast bij de notaris, het liefst voor de bruiloft.
+> -
+# Tipp
+
+5448 Hoe zet je koffie?
+~ koffie zetten | hoe zet ik koffie | hoe maak ik koffie
+= Doe een filter in de houder, neem per kop ongeveer één volle eetlepel koffie en giet er langzaam heet water op, net van de kook. Zonder filter: opgieten en vier minuten wachten.
+> -
+# Tipp
+
+5449 Wie was de eerste mens op de maan?
+~ wie was de eerste man op de maan | eerste mens op de maan
+= Neil Armstrong, op 20 juli 1969 met Apollo 11. Kort daarna volgde Buzz Aldrin.
+> -
+# Tipp
+
+5452 Kun je op de maan leven?
+~ is er leven op de maan | kunnen mensen op de maan leven | op de maan wonen
+= Niet zonder techniek: er is geen lucht om te ademen en geen vloeibaar water. Overdag is het er boven de 100 graden, 's nachts onder de min 100.
+> -
+# Tipp
+
+5453 Kun je het alfabet opzeggen?
+~ zeg het alfabet | hoe gaat het alfabet | noem het alfabet
+= A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z.
 > -
 # Tipp
