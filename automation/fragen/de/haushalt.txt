@@ -59,7 +59,7 @@
 # Tipp
 
 83 Wie oft sollte man die Waschmaschine reinigen?
-~ waschmaschine stinkt | waschmaschine riecht was tun | waschmaschine sauber machen | waschmaschine reinigen | flusensieb reinigen | waschmaschine muffig | waschmaschine müffelt | waschmaschine riecht unangenehm | schimmel in der waschmaschine
+~ waschmaschine riecht was tun | waschmaschine sauber machen | waschmaschine reinigen | flusensieb reinigen | waschmaschine muffig | waschmaschine müffelt | waschmaschine riecht unangenehm | schimmel in der waschmaschine
 = Etwa einmal im Monat. Wasch dafür weiße Wäsche bei 60 Grad mit Vollwaschmittel als Pulver. Wisch die Türdichtung trocken, lass die Tür offen und reinige das Flusensieb.
 > Waschmaschine reinigen | m1
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
@@ -155,7 +155,7 @@
 # Tipp
 
 162 Wie bekomme ich einen verstopften Abfluss frei?
-~ abfluss verstopft | abfluss reinigen | waschbecken läuft nicht ab | rohr verstopft | mein waschbecken ist verstopft | dusche läuft nicht ab | wie bekomme ich das waschbecken wieder frei | spüle verstopft
+~ abfluss verstopft | abfluss reinigen | waschbecken läuft nicht ab | rohr verstopft | mein waschbecken ist verstopft | dusche läuft nicht ab | wie bekomme ich das waschbecken wieder frei | spüle verstopft | das wasser läuft nicht ab | wasser läuft nicht ab
 = Versuch es zuerst mit einer Saugglocke und reinige den Siphon. Hilft das nicht, ruf einen Installateur.
 > Abfluss reinigen | m3
 # Tipp
@@ -515,7 +515,7 @@
 # Tipp
 
 513 Warum stinkt meine Wäsche nach dem Waschen?
-~ wäsche stinkt | wäsche riecht muffig | muffige wäsche | frisch gewaschene wäsche riecht | kleidung müffelt | handtücher müffeln | handtücher riechen muffig
+~ wäsche riecht muffig | muffige wäsche | frisch gewaschene wäsche riecht | kleidung müffelt | handtücher müffeln | handtücher riechen muffig
 = Meist lag sie zu lange feucht oder die Maschine ist innen verkeimt. Häng sie sofort auf und lass die leere Maschine einmal im Monat heiß laufen.
 > Waschmaschine reinigen | m1
 # Tipp
@@ -587,7 +587,7 @@
 # Tipp
 
 525 Was tun, wenn die Toilettenspülung läuft?
-~ toilettenspülung läuft | spülkasten läuft | klospülung hört nicht auf | wasser läuft in der toilette nach | spülkasten undicht | toilette läuft ständig
+~ toilettenspülung läuft | spülkasten läuft | klospülung hört nicht auf | wasser läuft in der toilette nach | spülkasten undicht | toilette läuft ständig | die toilette läuft nach | toilette läuft nach | klo läuft nach
 = Meist ist die Dichtung im Spülkasten verkalkt. Dreh das Wasser ab und reinige oder tausch sie. In der Mietwohnung melde es dem Vermieter, denn es kostet viel Wasser.
 > Spülkasten reparieren | i3
 # Tipp
@@ -611,13 +611,13 @@
 # Tipp
 
 529 Wo entsorge ich alte Batterien?
-~ alte batterien wohin | leere batterien abgeben | batterien wegwerfen | wohin mit batterien | akkus entsorgen batterien
+~ alte batterien wohin | leere batterien abgeben | batterien wegwerfen | wohin mit batterien | akkus entsorgen batterien | was mache ich mit alten batterien
 = In jede Sammelbox im Supermarkt oder Drogeriemarkt, nie in den Hausmüll. Kleb bei Lithium-Akkus vorher die Pole ab.
 > Batterien abgeben | m6
 # Tipp
 
 530 Wo entsorge ich altes Speiseöl?
-~ speiseöl entsorgen | altes öl entsorgen | frittierfett entsorgen | wohin mit altem fett | öl in den abfluss | bratfett entsorgen
+~ frittierfett entsorgen | wohin mit altem fett | öl in den abfluss | bratfett entsorgen
 = Nie in den Abfluss. Füll es abgekühlt in eine dichte Flasche und gib sie in den Restmüll oder bei einer Sammelstelle ab.
 > Altes Öl entsorgen | i7
 # Tipp

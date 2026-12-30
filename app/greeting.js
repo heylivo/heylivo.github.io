@@ -1340,6 +1340,31 @@
     pt: [[/^(?:preciso|e preciso|precisamos) (?:de )?(?:um )?visto (?:para|em|no|na) .+$/, "Preciso de visto?"]],
     tr: [[/^.+ icin vize (?:gerekiyor|gerekli|lazim|istiyor) ?(?:mu|mi)?$/, "Vize gerekiyor mu?"], [/^(?:bir )?(\S+) saatte kac (?:kilometre|km) (?:kosar|hizla kosar)$/, "$1 saatte kaç km"]]
   };
+  // Rezepte frei gefragt (30.12.2026): "Rezept Apfelstrudel", "Börek Rezept", "Wie backe ich eine Vasilopita?" -> "Wie mache ich …?" aus dem
+  // Katalog. Je Sprache: Anfang der Hauptfrage, dann die Fragemuster. Nur wenn das Gericht genau so im Katalog steht.
+  var REZEPT = {
+    de: [/^wie (?:mache|koche|backe|brate|grille) ich /, /^(?:hast du |kennst du |ich suche |gib mir )?(?:ein |das |dein )?rezept (?:fur |von |zu )?(.+)$/, /^(.+?)[ -]?rezept$/, /^wie (?:mache?|koche?|backe?|brate|macht|kocht|backt|brat|bereitet?) (?:ich |man |wir )(.+?)(?: selbst| selber| zu)?$/, /^wie (?:geht|gehen) (.+)$/],
+    en: [/^how do i (?:make|cook|bake|fry|grill) /, /^(?:do you have |give me )?(?:a |the )?recipe for (.+)$/, /^(.+) recipe$/, /^how (?:do|can|to) ?(?:i|you|we)? ?(?:make|cook|bake|prepare) (.+)$/],
+    el: [/^πωσ (?:φτιαχνω|κανω|μαγειρευω|ψηνω) /, /^(?:πεσ μου |εχεισ )?(?:τη |την |μια )?συνταγη (?:για |απο )?(.+)$/, /^(.+) συνταγη$/, /^πωσ (?:φτιαχνω|φτιαχνουμε|φτιαχνεται|φτιαχνονται|κανω|γινεται|γινονται|μαγειρευω|μαγειρευεται|ψηνω) (.+)$/],
+    es: [/^como (?:hago|preparo|cocino|aso) /, /^(?:tienes |dame )?(?:una |la )?receta (?:de |para )?(.+)$/, /^como (?:se )?(?:hago|hacer|hace|hacen|preparo|preparar|prepara|cocino|cocinar) (.+)$/],
+    fr: [/^comment (?:faire|cuire|preparer|griller) /, /^(?:une |la )?recette (?:de |du |des |d |pour )?(.+)$/, /^comment (?:on )?(?:faire|fait|preparer|prepare|cuisiner|fait on|prepare t on) (.+)$/],
+    it: [/^come (?:faccio|preparo|cucino|cuocio|griglio|si fa) /, /^(?:hai |dammi )?(?:una |la )?ricetta (?:di |del |della |dei |per )?(.+)$/, /^come (?:si )?(?:faccio|fare|fa|fanno|preparo|preparare|prepara|cucino|cucinare|cucina) (.+)$/],
+    nl: [/^hoe (?:maak|kook|bak|gril|zet) ik /, /^(?:heb je |geef me )?(?:een |het )?recept (?:voor |van )?(.+)$/, /^(.+?)[ -]?recept$/, /^hoe (?:maak|maakt|kook|bak|bereid) (?:ik |je |men )(.+)$/],
+    pl: [/^jak (?:zrobic|ugotowac|upiec|usmazyc|grillowac) /, /^(?:masz |podaj )?przepis (?:na )?(.+)$/, /^jak (?:sie )?(?:zrobic|robic|robi|ugotowac|gotowac|upiec|przygotowac|usmazyc) (.+)$/],
+    pt: [/^como (?:faco|cozinho|preparo|asso|grelho) /, /^(?:tens |da me )?(?:uma |a )?receita (?:de |do |da |para )?(.+)$/, /^como (?:se )?(?:faco|fazer|faz|fazem|preparo|preparar|prepara|cozinho|cozinhar) (.+)$/],
+    tr: [/ nasil (?:yapilir|pisirilir|yaparim|pisiririm)$/, /^(.+) tarifi(?: ver)?$/, /^(.+) nasil (?:yapilir|yaparim|yapiyoruz|pisirilir|pisiririm|hazirlanir|hazirlarim)$/]
+  };
+  var ARTIKEL = /^(?:eine[nrs]?|ein|den|die|das|gute[nrs]?|the|a|an|some|τον?|την?|τα|τουσ|τισ|ενα[ν]?|μια|el|la|los|las|un|una|unos|unas|le|les|des|du|de la|il|lo|gli|i|l|een|de|het|o|os|as|um|uma) /;
+  function rezept(s) {
+    var R = REZEPT[LANG], K = window.livoKatalog, i, m, w, q;
+    if (!R || !K || !K.haupt || K.said(s)) return "";
+    for (i = 1; i < R.length; i++) {
+      if (!(m = R[i].exec(s))) continue;
+      for (w = m[1].trim(), q = ""; !(q = K.haupt(w, R[0])) && ARTIKEL.test(w); ) w = w.replace(ARTIKEL, "");
+      if (q) return q;
+    }
+    return "";
+  }
   function umform(text) {
     var s = simple(text).replace(/[?¿!;,.:'’`´-]/g, " ").replace(/\s+/g, " ").trim(), r = (UMFORM[LANG] || []).filter(function (x) { return x[0].test(s); })[0];
     if (!r && AMT_WORT.test(" " + s + " ") && JETZT.test(" " + s + " ")) {
@@ -1347,7 +1372,7 @@
       if (ohne.indexOf(" ") < 0) try { da = window.livoKatalog && livoKatalog.stich(text); } catch (e) { } // "current pope" steht so im Katalog
       return da ? text : ohne.indexOf(" ") < 0 ? ({ de: "wer ist der ", en: "who is the ", el: "ποιοσ ειναι ο ", es: "quien es el ", fr: "qui est le ", it: "chi e il ", nl: "wie is de ", pl: "kto jest ", pt: "quem e o ", tr: "" })[LANG] + ohne : ohne;
     }
-    return r ? s.replace(r[0], r[1]) : text;
+    return r ? s.replace(r[0], r[1]) : rezept(s) || text;
   }
   // "Wer ist der heutige Bundeskanzler?" wie "Wer ist der Bundeskanzler?" (alle zehn Sprachen, 30.12.2026)
   var JETZT = / (?:heutig\S*|aktuell\S*|derzeitig\S*|jetzig\S*|gegenwartig\S*|momentan\S*|current|present|today s|σημεριν\S*|τωριν\S*|νυν|actual|actuelle?|attuale|huidige?|obecn\S*|aktualn\S*|atual|simdiki|mevcut)(?= )/;

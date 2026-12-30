@@ -191,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Wat helpt bij het inslapen?
-~ ik kan niet slapen | slapeloosheid | slecht slapen | ik lig wakker | ik kan 's nachts niet slapen | ik slaap al dagen slecht | ik kom niet in slaap | hoe kan ik makkelijker in slaap vallen | hoe val ik sneller in slaap | hoe kan ik beter slapen | hoe slaap ik beter
+~ ik kan niet slapen | slapeloosheid | slecht slapen | ik lig wakker | ik kan 's nachts niet slapen | ik slaap al dagen slecht | ik kom niet in slaap | hoe kan ik makkelijker in slaap vallen | hoe val ik sneller in slaap | hoe kan ik beter slapen | hoe slaap ik beter | beter slapen
 = Ga altijd op dezelfde tijd naar bed, eet ’s avonds licht en vermijd koffie, alcohol en laat schermlicht. Duurt het weken, praat dan met je arts.
 > Bedtijd | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -827,7 +827,7 @@
 # gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
 
 1922 Hoe val ik gezond af?
-~ afvallen | kilo’s kwijtraken | ik wil afvallen | dieet
+~ afvallen | kilo’s kwijtraken | ik wil afvallen | dieet | hoe val ik af
 = Langzaam, ongeveer een halve kilo per week. Eet veel groente en eiwit, drink water in plaats van zoet en beweeg elke dag. Vermijd crashdiëten. Bij sterk overgewicht helpt de arts je.
 > Wegen | d7
 # gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
@@ -2003,7 +2003,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
 
 3563 Wat doe ik bij onweer buiten?
-~ onweer buiten | schuilen voor bliksem | bliksem in het open veld
+~ onweer buiten | schuilen voor bliksem | bliksem in het open veld | wat doe ik bij onweer
 = Het beste is een huis of een dichte auto in. Anders: weg van losse bomen, heuvels en water, hurk in een kuil met je voeten bij elkaar en ga niet liggen.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Blitz

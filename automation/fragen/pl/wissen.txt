@@ -10904,7 +10904,7 @@
 # Stadt München | https://stadt.muenchen.de/service/suche/personalausweisverlust/
 
 988 Ile dni urlopu mi przysługuje?
-~ urlop wypoczynkowy | dni urlopu w roku | wymiar urlopu
+~ urlop wypoczynkowy | dni urlopu w roku | wymiar urlopu | ile mam dni urlopu | ile dni urlopu mam
 = W Polsce 20 dni w roku, jeśli pracujesz krócej niż 10 lat, a potem 26 dni. Do stażu wlicza się też nauka, na przykład studia to 8 lat. W pierwszej pracy urlop rośnie z każdym miesiącem.
 > -
 # EU-Kommission | https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/labour-law/working-conditions/working-time-directive_en
@@ -11400,3 +11400,390 @@
 = Najpierw go wyczesz, połóż matę antypoślizgową i użyj letniej wody oraz szamponu dla psów, nie ludzkiego. Omijaj oczy i uszy, dobrze spłucz i wytrzyj. Potem daj smakołyk.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fellpflege
+
+4104 Co jest droższe, złoto czy srebro?
+~ złoto czy srebro
+= Złoto jest dużo droższe od srebra, bo jest rzadsze. Cena zmienia się codziennie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Goldpreis
+
+4162 Ile zębów ma pies?
+~ zęby psa
+= Dorosły pies ma 42 zęby, a szczeniak 28 mlecznych.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zahnformel
+
+4087 Czym różni się mandarynka od klementynki?
+~ mandarynka czy klementynka
+= Klementynka to krzyżówka mandarynki i pomarańczy. Prawie nie ma pestek i jest słodsza.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Clementine_(Frucht)
+
+4088 Czym różni się morela od brzoskwini?
+~ morela czy brzoskwinia
+= Morela jest mniejsza, pomarańczowa i raczej twarda. Brzoskwinia jest większa, soczysta i ma meszek na skórce.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aprikose
+
+4130 Jak powstaje czekolada?
+~ z czego robi się czekoladę
+= Ziarna kakaowca fermentują, suszy się je, praży i miele. Dodaje się cukier, masło kakaowe i często mleko w proszku. Masę długo się miesza i wlewa do form.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schokolade
+
+4192 Ile powinien odpoczywać stek?
+~ odpoczywanie steka
+= Około pięciu minut, luźno przykryty folią. Wtedy sok się rozkłada i nie wypływa przy krojeniu.
+> -
+# Tipp
+
+4193 Czy można jeść surową cukinię?
+~ surowa cukinia
+= Tak, na przykład cienko pokrojoną w sałatce. Najpierw spróbuj kawałek: jeśli jest gorzka, wyrzuć całą, bo może być trująca. Gotowanie nie pomaga.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zucchini
+
+4194 Czy można zamrozić gotowane jajka?
+~ mrożenie gotowanych jajek
+= Lepiej nie, białko robi się gumowate. Surowe jajka można zamrozić, ale bez skorupki i roztrzepane.
+> -
+# Tipp
+
+4114 Czy trzeba czasem wyłączać telefon?
+~ zrestartować telefon
+= Ciągła praca mu nie szkodzi. Uruchom go jednak ponownie mniej więcej raz w tygodniu, wtedy działa płynniej i kończy aktualizacje.
+> -
+# Tipp
+
+4155 Co lepsze, iPhone czy Android?
+~ iphone czy android
+= Oba są dobre. iPhone jest prosty i długo dostaje aktualizacje, ale kosztuje więcej. Android jest w każdej cenie. Najłatwiej zostać przy tym, co znasz.
+> -
+# Tipp
+
+2566 Jak sprawdzić wiek drzewa?
+= W ściętym drzewie policz słoje. W żywym zmierz obwód na wysokości metra: rocznie przybywa zwykle dwa do trzech centymetrów.
+> -
+# Tipp
+
+4016 Skąd bierze się prąd w gniazdku?
+~ skąd się bierze prąd
+= Wytwarzają go elektrownie, wiatraki i panele słoneczne. Płynie liniami wysokiego napięcia, transformatory obniżają napięcie, a sieć lokalna doprowadza go do domu z napięciem 230 woltów.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stromnetz
+
+4017 Co jest cięższe, złoto czy żelazo?
+~ złoto czy żelazo
+= Złoto: przy tej samej wielkości waży około dwa i pół raza więcej niż żelazo. Litr złota waży ponad 19 kilogramów.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Gold
+
+4096 Czym różni się wielbłąd od dromadera?
+~ wielbłąd czy dromader | ile garbów ma wielbłąd
+= Dromader ma jeden garb, a baktrian dwa. Oba są wielbłądami.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Altweltkamele
+
+4097 Czym różni się żaba od ropuchy?
+~ żaba czy ropucha
+= Żaby mają gładką, wilgotną skórę i długie nogi do skakania. Ropuchy mają suchą skórę z brodawkami i raczej chodzą. Obie są płazami.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Kr%C3%B6ten
+
+4098 Ile waży arbuz?
+~ waga arbuza
+= Zwykle od 4 do 25 kilogramów. Małe odmiany ważą tylko około kilograma.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Wassermelone
+
+4099 Ile waży koń?
+~ waga konia
+= Zależnie od rasy od 90 kilogramów u najmniejszego kucyka do 1200 kilogramów u konia Shire.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Hauspferd
+
+4100 Jaka jest największa liczba?
+~ największa liczba świata
+= Największa liczba nie istnieje, zawsze można dodać jeden. Słynna duża liczba to googol: jedynka i sto zer.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Googol
+
+4131 Czym różni się wilk od psa?
+~ wilk czy pies
+= Pies pochodzi od wilka i żyje z ludźmi od tysięcy lat. Wilki są płochliwe, mają dłuższe nogi i większą głowę, a ogon zwisa im prosto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Haushund
+
+4132 Co jest większe, słoń czy nosorożec?
+~ słoń czy nosorożec
+= Słoń. Afrykański ma ponad trzy metry wysokości i waży do około sześciu ton, nosorożec ma poniżej dwóch metrów. Słoń to największe zwierzę lądowe.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Afrikanischer_Elefant
+
+4134 Lepiej brać prysznic rano czy wieczorem?
+~ prysznic rano czy wieczorem
+= Jak ci dobrze. Rano budzi, wieczorem kładziesz się czysty i odprężony. Zbyt gorący i długi wysusza skórę.
+> -
+# Tipp
+
+4159 Czy istnieją kosmici?
+~ czy jest życie na innych planetach
+= Tego jeszcze nikt nie wie. Poza Ziemią nie znaleziono dotąd życia, ale planet jest niezliczenie wiele i poszukiwania trwają.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Au%C3%9Ferirdisches_Leben
+
+4160 Jak zostać bogatym?
+~ zostać bogatym
+= Pewnej i szybkiej drogi nie znam. Pomaga: wydawać mniej, niż zarabiasz, odkładać co miesiąc automatycznie i najpierw spłacić długi. Kto obiecuje szybkie bogactwo, zwykle chce twoich pieniędzy.
+> -
+# Tipp
+
+4203 Dlaczego Ziemia się kręci?
+~ dlaczego ziemia się obraca
+= Pęd pochodzi z czasu jej powstania, a w pustym kosmosie prawie nic jej nie hamuje. Jeden obrót trwa niecałe 24 godziny, stąd dzień i noc.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Erdrotation
+
+3598 Co to jest bezdech senny?
+= Podczas snu oddech ciągle zatrzymuje się na ponad dziesięć sekund. Głośno się chrapie, a w dzień jest się wykończonym. Idź do lekarza, pomaga aparat z maską i schudnięcie.
+> -
+# gesund.bund.de | https://gesund.bund.de/obstruktive-schlafapnoe-osa
+
+4084 Czym różni się ser miękki od twardego?
+~ ser miękki czy twardy
+= Miękki dojrzewa tylko kilka tygodni i jest w środku kremowy, jak brie. Twardy dojrzewa miesiącami i dłużej się trzyma, jak parmezan.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/K%C3%A4se
+
+4110 Co się dzieje, gdy je się za dużo soli?
+~ czy sól szkodzi
+= Rośnie ciśnienie, a z nim ryzyko dla serca i naczyń. Dużo soli jest w chlebie, wędlinach, serach i gotowych daniach.
+> -
+# DGE | https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/
+
+4113 Co lepsze, laptop czy tablet?
+~ laptop czy tablet
+= Do pisania i pracy laptop, bo ma klawiaturę i pełne programy. Do internetu, czytania i filmów wystarczy tablet, jest lżejszy i często działa dłużej.
+> -
+# Tipp
+
+4115 Gdzie sprawdzę zużycie danych?
+~ ile zostało mi internetu
+= Najdokładniej w aplikacji operatora. Pokazuje to też telefon: iPhone w „Sieć komórkowa”, Android w „Sieć i internet” lub „Połączenia”.
+> -
+# Tipp
+
+4116 Czy opłaca się samochód elektryczny?
+~ samochód elektryczny opłacalność
+= Zwłaszcza gdy możesz tanio ładować w domu lub w pracy. Prąd i serwis kosztują wtedy zwykle mniej. Jeśli często jeździsz bardzo daleko lub ładujesz tylko w trasie, dobrze to przelicz.
+> -
+# Tipp
+
+4119 Po czym poznać, że akumulator jest rozładowany?
+= Przy rozruchu silnik kręci wolno albo tylko klika, a światła słabną. Sprawdź go w warsztacie, po około pięciu latach często trzeba go wymienić.
+> -
+# Tipp
+
+4157 Co jest zdrowsze, kawa czy herbata?
+~ kawa czy herbata
+= Obie są w porządku w zwykłych ilościach, najlepiej bez cukru. Kawa mocniej pobudza. Jeśli źle ją znosisz lub źle śpisz, po południu pij zioła.
+> -
+# Tipp
+
+4158 Co lepsze, bieganie czy pływanie?
+~ bieganie czy pływanie
+= Pływanie oszczędza stawy i ćwiczy całe ciało. Biegać można wszędzie i bez biletu. Najlepszy jest sport, który lubisz, bo ten robisz regularnie.
+> -
+# Tipp
+
+5229 Ktoś pyta przez telefon o mój PIN, co robić?
+~ pytają o pin | oszustwo przez telefon | telefon z banku o kod
+= Od razu się rozłącz. Bank i policja nigdy nie pytają o PIN, kody ani hasło. Sam zadzwoń do banku pod numer z karty. Jeśli już podałeś dane, natychmiast zablokuj kartę i konto.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Telefonbetrug
+
+5230 Jak przekazać e-mail dalej?
+~ przekazać maila | przesłać maila dalej
+= Otwórz wiadomość i dotknij strzałki w prawo lub „Przekaż”, w telefonie często pod trzema kropkami. Wpisz adres i wyślij. Najpierw usuń to, czego druga osoba nie powinna widzieć.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/E-Mail
+
+5231 Co robić, gdy piekarnik nie grzeje?
+~ piekarnik nie grzeje | zepsuty piekarnik
+= Sprawdź, czy ustawiony jest zegar, bez tego wiele piekarników nie grzeje. Potem bezpiecznik i blokadę dziecięcą. Jeśli nie działa tylko góra lub dół, zwykle padła grzałka. Wymieni ją fachowiec.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Backofen
+
+5232 Gdzie wyrzucić stary olej po smażeniu?
+~ olej po smażeniu | zużyty olej
+= Nigdy do zlewu, zatyka rury. Poczekaj, aż ostygnie, przelej do butelki, dobrze zakręć i oddaj do pojemnika na zużyty olej lub do PSZOK. Małą ilość wyrzuć zamkniętą do odpadów zmieszanych.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pflanzenöl
+
+5233 Ile snu potrzebuje nastolatek?
+~ sen nastolatków | ile powinien spać nastolatek
+= Osiem do dziesięciu godzin na dobę. W okresie dojrzewania zmęczenie przychodzi później, to normalne. Pomaga odłożenie telefonu godzinę wcześniej.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Jugendlicher
+
+5234 Ilu przyjaciół potrzebuje człowiek?
+~ mam mało przyjaciół | ilu przyjaciół to normalnie
+= Stałej liczby nie ma. Wielu osobom wystarcza dwoje do pięciu bliskich przyjaciół, przy których mogą być sobą. Ważniejsze od liczby jest to, że często rozmawiacie i możecie na siebie liczyć.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Freundschaft
+
+5235 Moja pralka śmierdzi, co robić?
+~ pralka śmierdzi | pranie śmierdzi po praniu
+= Włącz ją raz pustą na 90 stopni z proszkiem do prania. Wyczyść filtr, uszczelkę drzwi i szufladę. Po każdym praniu zostaw drzwi i szufladę otwarte i od razu wyjmij pranie.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Waschmaschine
+
+5239 Jak zaparzyć kawę w kawiarce?
+~ kawiarka | kawa z kawiarki | jak używać kawiarki
+= Wlej wodę na dół do zaworu, wsyp kawę do sitka i nie ubijaj. Zakręć i podgrzewaj na średnim ogniu. Gdy zacznie bulgotać, od razu zdejmij. Myj tylko wodą, bez płynu.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Espressokanne
+
+5240 Ile ma rosnąć ciasto na pizzę?
+~ wyrastanie ciasta na pizzę | ciasto na pizzę odpoczynek
+= W ciepłym miejscu godzinę do dwóch, aż podwoi objętość. Lepiej smakuje z małą ilością drożdży po 24 godzinach w lodówce. Wyjmij je wtedy dwie godziny przed pieczeniem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pizzateig
+
+5241 Jak zrobić pilaw?
+~ pilaw | ryż po turecku
+= Opłucz szklankę ryżu. Zrumień dwie łyżki drobnego makaronu na maśle, chwilę podsmaż z ryżem. Wlej półtorej szklanki gorącej wody, posól, gotuj pod przykryciem 15 minut na małym ogniu i odstaw na dziesięć.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pilaw
+
+5243 Jak zrobić vasilopitę?
+~ vasilopita | greckie ciasto noworoczne
+= Utrzyj 250 g masła z 300 g cukru, dodaj 5 jajek, 500 g mąki z proszkiem do pieczenia, 200 ml mleka i skórkę pomarańczową. Schowaj czystą monetę w folii i piecz 50 minut w 170 stopniach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Vasilopita
+
+5244 Jak zrobić stamppot?
+~ stamppot | holenderskie purée z warzywami
+= Gotuj kilogram ziemniaków z 500 g jarmużu lub marchwi i cebuli 20 minut. Odcedź, utłucz z gorącym mlekiem i masłem, dopraw solą, pieprzem i gałką. Pasuje do tego wędzona kiełbasa.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stamppot
+
+5245 Jak zrobić pierogi?
+~ pierogi ruskie | ciasto na pierogi | przepis na pierogi | jak lepić pierogi
+= Zagnieć 500 g mąki, 250 ml gorącej wody, 3 łyżki oleju i sól, cienko rozwałkuj i wytnij kółka. Nałóż farsz z ziemniaków, twarogu i smażonej cebuli, zlep brzegi. Gotuj dwie minuty od wypłynięcia. Podaj z cebulką.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Piroggen
+
+5246 Jak zrobić bigos?
+~ bigos | przepis na bigos | bigos staropolski | zrobić bigos
+= Podsmaż 500 g wieprzowiny i 200 g kiełbasy z cebulą. Dodaj kilogram kiszonej kapusty, trochę białej, suszone grzyby, śliwki, liść laurowy i ziele angielskie. Duś co najmniej dwie godziny. Odgrzany następnego dnia jest jeszcze lepszy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bigos
+
+5247 Jak zrobić bacalhau à brás?
+~ bacalhau à brás | bacalhau | dorsz po portugalsku
+= Mocz 400 g solonego dorsza 24 godziny, ugotuj i rozdrobnij. Podsmaż z cebulą i czosnkiem na oliwie, dodaj 200 g cienkich frytek. Zdejmij z ognia i wmieszaj 5 roztrzepanych jajek, aż będzie kremowo. Na wierzch oliwki i natka.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bacalhau
+
+5248 Jak zrobić caldo verde?
+~ caldo verde | portugalska zupa z jarmużu
+= Ugotuj 500 g ziemniaków z cebulą i czosnkiem w 1,5 litra wody i zmiksuj. Dodaj 200 g bardzo drobno pokrojonego jarmużu i gotuj pięć minut. Podaj z oliwą i podsmażonym chorizo.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Caldo_verde
+
+5250 Jak zrobić gołąbki w liściach winogron?
+~ liście winogron faszerowane | dolmades | dolma
+= Wymieszaj 250 g ryżu z cebulą, koperkiem, miętą, oliwą i cytryną. Nałóż łyżeczkę na każdy liść, zagnij boki i zwiń. Ułóż ciasno w garnku, przykryj talerzem, zalej wodą i gotuj wolno 45 minut.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Dolma
+
+5251 Jak zrobić grecką favę?
+~ grecka fava | purée z żółtego grochu
+= Opłucz 250 g żółtego łuskanego grochu i gotuj z cebulą w litrze wody około 45 minut, zbierając pianę. Zmiksuj z oliwą, cytryną i solą. Podaj letnią z czerwoną cebulą i kaparami.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fava_(Gericht)
+
+5252 Jak zrobić stifado?
+~ stifado | grecki gulasz
+= Mocno obsmaż 800 g wołowiny w kostkach. Dodaj 800 g małych cebulek, pomidory, czerwone wino, trochę octu, liść laurowy, cynamon i goździki. Duś pod przykryciem około dwóch godzin. Podaj z ryżem lub chlebem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Stifado
+
+5253 Jak zrobić loukoumades?
+~ loukoumades | greckie pączki z miodem
+= Wymieszaj 500 g mąki, saszetkę suchych drożdży, 400 ml letniej wody, sól i trochę cukru, odstaw na godzinę. Smaż łyżką małe kulki w oleju o temperaturze 170 stopni. Polej miodem, dodaj cynamon i orzechy.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Loukoumades
+
+5254 Jak zrobić melomakarona?
+~ melomakarona | greckie ciastka miodowe
+= Krótko zagnieć 500 g mąki z proszkiem do pieczenia, 200 ml oleju, 80 ml soku pomarańczowego, 80 g cukru, cynamon i goździki. Uformuj owale, piecz 25 minut w 180 stopniach. Gorące zanurz w zimnym syropie miodowym, posyp orzechami.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Melomakarona
+
+5255 Jak zrobić börek?
+~ börek | borek | turecki placek z serem
+= Posmaruj płaty yufki lub filo mieszanką jajka, jogurtu i oleju. Rozłóż 300 g fety z natką, zwiń lub ułóż warstwami. Posmaruj żółtkiem, posyp sezamem i piecz około 35 minut w 180 stopniach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Börek
+
+5256 Jak zrobić köfte?
+~ köfte | kofte | tureckie kotleciki
+= Wyrób 500 g mielonego mięsa ze startą cebulą, czosnkiem, 4 łyżkami bułki tartej, kminem, papryką, solą i natką. Schłodź pół godziny, uformuj płaskie kotleciki i smaż lub grilluj po cztery minuty z każdej strony.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Köfte
+
+5257 Jak zrobić lahmacun?
+~ lahmacun | turecka pizza
+= Bardzo cienko rozwałkuj ciasto drożdżowe z 500 g mąki. Wymieszaj 300 g mielonego mięsa z drobną cebulą, pomidorem, papryką, natką, koncentratem i przyprawami i cienko rozsmaruj. Piecz około ośmiu minut w 250 stopniach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lahmacun
+
+5258 Jak zrobić churros?
+~ churros | przepis na churros
+= Zagotuj 250 ml wody z solą, wsyp naraz 250 g mąki i mieszaj, aż powstanie kula, chwilę ostudź. Przez końcówkę gwiazdkę wyciskaj paski do oleju o temperaturze 180 stopni i smaż na złoto. Obtocz w cukrze z cynamonem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Churros
+
+5259 Jak zrobić scones?
+~ scones | angielskie bułeczki
+= Rozetrzyj 350 g mąki, 3 łyżeczki proszku do pieczenia, 85 g zimnego masła i 3 łyżki cukru, dodaj 175 ml mleka, prawie nie wyrabiaj. Rozwałkuj na 3 cm, wytnij i piecz 10-12 minut w 220 stopniach. Podaj z dżemem.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Scone
+
+5260 Jak zrobić crumble z jabłkami?
+~ crumble z jabłkami | crumble | jabłka pod kruszonką
+= Włóż do formy kilogram pokrojonych jabłek z cynamonem i odrobiną cukru. Rozetrzyj 150 g mąki, 100 g zimnego masła i 80 g cukru na kruszonkę i posyp. Piecz około 40 minut w 180 stopniach. Podaj ciepłe z lodami.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Crumble
+
+5261 Jak zrobić strudel z jabłkami?
+~ strudel z jabłkami | strucla z jabłkami
+= Rozłóż ciasto strudlowe lub filo na ściereczce i posmaruj masłem. Nałóż zrumienioną bułkę tartą, kilogram cienkich plasterków jabłek, cukier, cynamon i rodzynki. Zwiń za pomocą ściereczki i piecz 40 minut w 190 stopniach.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Apfelstrudel
+
+5262 Jak zrobić aioli?
+~ aioli | majonez czosnkowy
+= Do wysokiego kubka włóż świeże jajko, dwa ząbki czosnku, trochę cytryny i sól, wlej 200 ml oleju. Postaw blender na samym dnie, włącz i powoli unoś. Trzymaj w lodówce i zjedz tego samego dnia.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Aioli
+
+5264 Do kiedy trzeba złożyć PIT?
+~ termin pit | do kiedy pit | kiedy rozliczyć pit | rozliczenie pit termin
+= Zwykle do 30 kwietnia za poprzedni rok, a w usłudze Twój e-PIT od 15 lutego. Jeśli nic nie zmienisz, PIT-37 zostanie tam zaakceptowany sam. Mogę ci o tym przypomnieć.
+> -
+# podatki.gov.pl | https://www.podatki.gov.pl
+
+5265 Co to jest profil zaufany?
+~ profil zaufany | jak założyć profil zaufany | do czego służy profil zaufany
+= To bezpłatny podpis i login do spraw urzędowych przez internet, na przykład na gov.pl i ZUS. Najszybciej założysz go przez bankowość internetową, możesz też potwierdzić go w urzędzie.
+> -
+# gov.pl | https://www.gov.pl
+
+5266 Jak wyrobić dowód osobisty?
+~ wyrobić dowód osobisty | wniosek o dowód osobisty | nowy dowód
+= Złóż wniosek w dowolnym urzędzie gminy, ze zdjęciem i starym dowodem lub paszportem. Pobiorą tam odciski palców i podpis. Wydanie jest bezpłatne i trwa do 30 dni.
+> -
+# gov.pl | https://www.gov.pl

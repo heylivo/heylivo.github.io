@@ -191,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Cosa aiuta ad addormentarsi?
-~ non riesco a dormire | insonnia | mi sveglio di notte | prendere sonno | come faccio a dormire meglio | ho dormito male | come posso addormentarmi più facilmente | come mi addormento prima | come posso dormire meglio | come dormire meglio
+~ non riesco a dormire | insonnia | mi sveglio di notte | prendere sonno | come faccio a dormire meglio | ho dormito male | come posso addormentarmi più facilmente | come mi addormento prima | come posso dormire meglio | come dormire meglio | come dormo meglio | dormire meglio
 = Vai a letto sempre alla stessa ora, la sera mangia leggero ed evita caffè, alcol e schermi fino a tardi. Se dura per settimane, parlane con il medico.
 > Ora di andare a letto | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -827,7 +827,7 @@
 # gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
 
 1922 Come dimagrisco in modo sano?
-~ perdere peso | voglio dimagrire | dieta | perdere la pancia
+~ perdere peso | voglio dimagrire | dieta | perdere la pancia | come dimagrisco | dimagrire
 = Piano, circa mezzo chilo a settimana. Mangia molte verdure e proteine, bevi acqua invece di bibite dolci e muoviti ogni giorno. Evita le diete drastiche. Con forte sovrappeso ti aiuta il medico.
 > Pesarsi | d7
 # gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
@@ -2003,7 +2003,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
 
 3563 Che faccio se mi sorprende un temporale all'aperto?
-~ temporale all'aperto | dove ripararsi dai fulmini | fulmini in montagna
+~ temporale all'aperto | dove ripararsi dai fulmini | fulmini in montagna | cosa faccio in caso di temporale
 = Meglio entrare in casa o in un'auto chiusa. Altrimenti: lontano da alberi isolati, colline e acqua, accovacciati in una conca con i piedi uniti e non sdraiarti.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Blitz

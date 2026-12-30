@@ -827,7 +827,7 @@
 # gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
 
 1922 Como emagreço de forma saudável?
-~ perder peso | quero emagrecer | dieta | perder barriga
+~ perder peso | quero emagrecer | dieta | perder barriga | como emagreço | emagrecer
 = Devagar, mais ou menos meio quilo por semana. Coma muitos legumes e proteína, beba água em vez de bebidas doces e mexa-se todos os dias. Evite as dietas milagrosas. Com muito peso a mais ajuda o médico.
 > Pesar-me | d7
 # gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
@@ -2003,7 +2003,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
 
 3563 O que faço com uma trovoada na rua?
-~ trovoada ao ar livre | onde me abrigo dos relâmpagos | raios na montanha
+~ trovoada ao ar livre | onde me abrigo dos relâmpagos | raios na montanha | o que faço em caso de trovoada
 = O melhor é entrar numa casa ou num carro fechado. Senão: longe de árvores isoladas, montes e água, agache-se numa cova com os pés juntos e não se deite.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Blitz

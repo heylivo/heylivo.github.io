@@ -95,7 +95,7 @@
 # Tipp
 
 165 Quanto tempo cozem as batatas?
-~ cozer batatas | batatas cozidas minutos | cozinhar batatas
+~ cozer batatas | batatas cozidas minutos | cozinhar batatas | como cozo batatas
 = Descascadas uns 20 minutos, com pele conforme o tamanho uns 20 a 30. Estão prontas se uma faca entrar bem.
 > Comprar batatas | i7
 # Tipp
@@ -3257,7 +3257,7 @@
 # Tipp
 
 3126 Como faço souvlaki?
-~ receita de souvlaki | preparar souvlaki | souvlaki passo a passo
+~ receita de souvlaki | preparar souvlaki | souvlaki passo a passo | souvlaki | espetadas gregas
 = Marine cubos de porco ou frango com azeite, limão, orégãos, alho e sal algumas horas no frigorífico. Em espetadas e grelha forte, o frango sempre bem passado.
 > Marinar a carne | i0
 # Tipp

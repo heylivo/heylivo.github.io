@@ -257,7 +257,7 @@
 # Tipp
 
 1697 Como negoceio um aumento de ordenado?
-~ pedir aumento | quero ganhar mais | aumento salarial | falar com o chefe sobre dinheiro
+~ pedir aumento | quero ganhar mais | aumento salarial | falar com o chefe sobre dinheiro | como peço um aumento | pedir um aumento
 = Peça uma reunião e anote antes o que alcançou. Diga um valor um pouco acima da sua meta. Se não der, pergunte o que tem de acontecer e até quando, e marque nova data.
 > Preparar a conversa sobre o ordenado | l7
 # Tipp

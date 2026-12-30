@@ -191,7 +191,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-kopflaeusen.html
 
 717 Uykuya dalmaya ne yardım eder?
-~ uyuyamıyorum | uykusuzluk | gece uyku tutmuyor | uykum kaçtı | Geceleri uyuyamıyorum | nasıl daha kolay uykuya dalarım | nasıl daha çabuk uyurum | daha iyi nasıl uyurum | nasıl daha iyi uyurum
+~ uyuyamıyorum | uykusuzluk | gece uyku tutmuyor | uykum kaçtı | Geceleri uyuyamıyorum | nasıl daha kolay uykuya dalarım | nasıl daha çabuk uyurum | daha iyi nasıl uyurum | nasıl daha iyi uyurum | daha iyi uyumak
 = Hep aynı saatte yat, akşam hafif ye ve geç saatte kahve, alkol ve ekrandan kaçın. Haftalarca sürerse doktorunla konuş.
 > Uyku saati | d1
 # gesund.bund.de | https://gesund.bund.de/gut-schlafen
@@ -827,7 +827,7 @@
 # gesund.bund.de | https://gesund.bund.de/schwangerschaft-erlaubt
 
 1922 Sağlıklı nasıl kilo veririm?
-~ zayıflamak istiyorum | kilo vermek | diyet | göbeğimi eritmek
+~ zayıflamak istiyorum | kilo vermek | diyet | göbeğimi eritmek | nasıl zayıflarım
 = Yavaş, haftada yaklaşık yarım kilo. Bol sebze ve protein ye, tatlı içecek yerine su iç ve her gün hareket et. Mucize diyetlerden kaçın. Kilon çok fazlaysa doktor yardım eder.
 > Tartıl | d7
 # gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
@@ -2003,7 +2003,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Fettbrand
 
 3563 Dışarıda fırtına ve yıldırımda ne yaparım?
-~ dışarıda gök gürültüsü | yıldırımdan nasıl korunurum | açık arazide şimşek
+~ dışarıda gök gürültüsü | yıldırımdan nasıl korunurum | açık arazide şimşek | fırtınada ne yapmalıyım
 = En iyisi eve veya kapalı arabaya gir. Yoksa tek ağaçlardan, tepelerden ve sudan uzak dur, bir çukurda ayaklar bitişik çömel ve yere yatma.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Blitz

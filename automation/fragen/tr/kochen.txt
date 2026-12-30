@@ -1,5 +1,5 @@
 39 Yumurta kaç dakikada haşlanır?
-~ rafadan yumurta | katı yumurta kaç dakika | yumurta haşlama süresi | kayısı kıvamında yumurta | yumurta nasıl haşlanır
+~ rafadan yumurta | katı yumurta kaç dakika | yumurta haşlama süresi | kayısı kıvamında yumurta | yumurta nasıl haşlanır | yumurta kaç dakikada pişer
 = Rafadan yaklaşık 5, sarısı kremsi yaklaşık 7, katı yaklaşık 10 dakika. Kaynar sudaki orta boy yumurta için geçerlidir.
 > Yumurta haşla | m1
 # Tipp
@@ -539,7 +539,7 @@
 # Tipp
 
 463 Pilav nasıl tane tane olur?
-~ pilavım lapa oluyor | tane tane pilav | pilav yapmanın püf noktası | Pilavım hep yapışıyor
+~ pilavım lapa oluyor | pilav yapmanın püf noktası | Pilavım hep yapışıyor
 = Pirinci su berrak akana kadar süzgeçte yıka. Kapağı kapalı kısık ateşte pişir, karıştırma ve sonunda 5 dakika dinlendir.
 > Pirinç al | i7
 # Tipp
@@ -2171,7 +2171,7 @@
 # Tipp
 
 1166 Köfte nasıl yapılır?
-~ köfte tarifi | evde köfte yapmak | köfte malzemeleri | canım köfte istiyor | ızgara köfte tarifi | ızgara köfte nasıl yapılır
+~ köfte tarifi | evde köfte yapmak | köfte malzemeleri | canım köfte istiyor | ızgara köfte tarifi | ızgara köfte nasıl yapılır | köfte | ev köftesi | ızgara köfte
 = 500 gram kıymayı ıslatılmış ekmek, bir yumurta, bir soğan, hardal, tuz ve karabiberle yoğur. Orta ateşte her yüzünü yaklaşık beş dakika, içi pembe kalmayana kadar pişir.
 > Köfte malzemesi al | i1
 # Tipp

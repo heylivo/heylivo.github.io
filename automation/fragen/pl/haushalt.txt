@@ -53,7 +53,7 @@
 # Tipp
 
 83 Jak często czyścić pralkę?
-~ pralka śmierdzi | brudna pralka | umyć pralkę | co zrobić gdy pralka śmierdzi | jak wyczyścić pralkę
+~ brudna pralka | umyć pralkę | co zrobić gdy pralka śmierdzi | jak wyczyścić pralkę
 = Mniej więcej raz w miesiącu. Zrób pranie białego w 60 stopniach z proszkiem uniwersalnym. Wytrzyj uszczelkę do sucha, zostaw drzwiczki otwarte i wyczyść filtr.
 > Wyczyścić pralkę | m1
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wohnen/wenn-die-waschmaschine-mueffelt-tipps-gegen-ueble-gerueche-109784
@@ -347,7 +347,7 @@
 # Tipp
 
 406 Jak umyć okna bez smug?
-~ smugi na szybach | mycie okien bez zacieków | płyn do mycia okien domowy | Po myciu okien zostają smugi
+~ smugi na szybach | mycie okien bez zacieków | płyn do mycia okien domowy | Po myciu okien zostają smugi | jak umyć okna
 = Weź ciepłą wodę z kroplą płynu do naczyń, ściągnij wodę ściągaczką i wytrzyj brzegi ściereczką.
 > Umyć okna | m3
 # Tipp
@@ -611,7 +611,7 @@
 # Tipp
 
 530 Gdzie wyrzucić stary olej?
-~ olej po smażeniu | zużyty olej kuchenny | wylać olej do zlewu
+~ zużyty olej kuchenny | wylać olej do zlewu
 = Nigdy do odpływu. Wlej ostudzony olej do szczelnej butelki i wrzuć ją do zmieszanych lub oddaj w punkcie zbiórki.
 > Wyrzucić stary olej | i7
 # Tipp

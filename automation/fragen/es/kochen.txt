@@ -545,7 +545,7 @@
 # Tipp
 
 464 ¿Qué puedo cocinar hoy?
-~ qué hago de comer | ideas para comer | qué ceno hoy | no sé qué cocinar | qué hago de cena | qué como hoy | ideas de cena
+~ qué hago de comer | ideas para comer | qué ceno hoy | no sé qué cocinar | qué hago de cena | qué como hoy | ideas de cena | qué hago de cenar hoy | qué cocino hoy | ideas para cenar
 = Rápido van pasta con tomate, tortilla con verdura, patatas al horno con salsa de yogur o una sopa de lentejas. Mira primero qué hay que gastar pronto en la nevera.
 > Planear el menú de la semana | d7
 # Tipp
@@ -3257,7 +3257,7 @@
 # Tipp
 
 3126 ¿Cómo hago souvlaki?
-~ receta de souvlaki | preparar souvlaki | souvlaki paso a paso
+~ receta de souvlaki | preparar souvlaki | souvlaki paso a paso | souvlaki | pinchos griegos
 = Deja dados de cerdo o pollo con aceite de oliva, limón, orégano, ajo y sal unas horas en la nevera. En brochetas y a la parrilla fuerte; el pollo, siempre bien hecho.
 > Marinar la carne | i0
 # Tipp
