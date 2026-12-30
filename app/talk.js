@@ -44,7 +44,7 @@
         night: "gute nacht|nacht|schlaf gut|ich gehe schlafen|ich geh schlafen|ich bin im bett|traum was schones|traum suss",
         sorry: "entschuldigung|sorry|tut mir leid|verzeihung|entschuldige|mein fehler|ups|hoppla|oops",
         laugh: "haha|hahaha|hahahaha|hihi|hehe|lol|xd|witzig|lustig|sehr witzig",
-        wish: "frohe weihnachten|frohes fest|schone weihnachten|frohliche weihnachten|schone feiertage|frohe feiertage|frohes neues(?: jahr)?|gutes neues(?: jahr)?|guten rutsch|einen guten rutsch|prosit neujahr|prost neujahr|frohe ostern|schone ostern|alles gute fur(?:s| das) neue jahr",
+        wish: "frohe weihnachten|frohes fest|schone weihnachten|frohliche weihnachten|schone feiertage|frohe feiertage|(?:ich wunsche? (?:dir|euch) )?(?:auch )?(?:ein )?(?:frohes|gutes|schones|gesundes|gluckliches|frohes und gesundes) neues(?: jahr)?|(?:ich wunsche? (?:dir|euch) )?(?:einen )?guten (?:rutsch|start)(?: (?:ins|in das) neue jahr)?|happy new year|prosit neujahr|prost neujahr|frohe ostern|schone ostern|alles gute fur(?:s| das) neue jahr",
         bday: "ich habe geburtstag|ich hab geburtstag|ist mein geburtstag|heute ist mein geburtstag|ich werde [0-9]+|ich bin [0-9]+ geworden",
         nameday: "ich habe namenstag|ich hab namenstag|ist mein namenstag",
         mean: "(?:ja )?(?:genau )?(?:das|dies|so) (?:meine|meinte|wollte|mochte) ich(?: (?:so|wissen|doch|damit|genau))*|(?:ja )?(?:ich )?mein(?:e|te)? (?:das|genau das|ich)|(?:ja )?genau das(?: (?:meine|meinte) ich)?|(?:ja )?(?:das )?(?:stimmt|ist richtig|ist es|passt)|(?:ja )?richtig|ja (?:das|genau|richtig|stimmt|doch|die frage|diese frage)",
@@ -127,7 +127,7 @@
         night: "good night|goodnight|night|nighty night|night night|sleep well|i'?m going to bed|going to bed|i'?m off to bed|sweet dreams",
         sorry: "sorry|i'?m sorry|i am sorry|my bad|oops|whoops|my mistake|apologies",
         laugh: "haha|hahaha|hehe|lol|lmao|rofl|xd|funny|that'?s funny|very funny|hilarious",
-        wish: "merry christmas|happy christmas|happy holidays|season'?s greetings|happy new year|happy easter|merry xmas|happy hanukkah|happy thanksgiving|have a (?:good|great|nice) christmas",
+        wish: "(?:(?:i )?wish you |and |enjoy )?(?:a |the )?(?:very )?(?:happy|great|good|healthy)(?: and healthy)? new year|enjoy (?:the )?new year|happy new year'?s?(?: eve)?|(?:all the )?best for the new year|merry christmas|happy christmas|happy holidays|season'?s greetings|happy new year|happy easter|merry xmas|happy hanukkah|happy thanksgiving|have a (?:good|great|nice) christmas",
         bday: "it'?s my birthday|it is my birthday|today is my birthday|i'?m turning [0-9]+|i turned [0-9]+(?: today)?",
         mean: "(?:yes )?(?:that'?s|that is|this is) (?:it|right|correct|the one|what i (?:mean|meant|want|wanted)(?: to know)?|exactly what i (?:mean|meant))|(?:yes )?(?:exactly|correct|right|that one|i mean that|i do|i did|that)(?: (?:that|one|please))?|yes (?:that|exactly|this|that question)",
         yes: "yes|yeah|yep|yup|yea|sure|of course|ok|okay|please|yes please|sure thing|go ahead|go on|absolutely|definitely|why not|show me|okay show me|yes show me|alright|all right|do it|please do|certainly|ya",
@@ -208,7 +208,7 @@
         night: "καληνυχτα|καλη νυχτα|ονειρα γλυκα|παω για υπνο|παω να κοιμηθω|κοιμαμαι|καλο υπνο",
         sorry: "συγγνωμη|συγνωμη|σορρυ|sorry|λαθοσ μου|ωπα|ουπσ|με συγχωρεισ",
         laugh: "χαχα|χαχαχα|χαχαχαχα|χιχι|lol|haha|αστειο|πολυ αστειο",
-        wish: "καλα χριστουγεννα|χρονια πολλα|καλη χρονια|ευτυχισμενο το νεο ετοσ|ευτυχισμενο νεο ετοσ|καλο πασχα|καλεσ γιορτεσ|καλη ανασταση|χριστοσ ανεστη",
+        wish: "(?:σου|σας) ευχομαι (?:μια )?(?:καλη χρονια|χρονια πολλα)|και του χρονου|καλη πρωτοχρονια|καλη χρονια με υγεια|καλο ρεβεγιον|καλη νεα χρονια|καλα χριστουγεννα|χρονια πολλα|καλη χρονια|ευτυχισμενο το νεο ετοσ|ευτυχισμενο νεο ετοσ|καλο πασχα|καλεσ γιορτεσ|καλη ανασταση|χριστοσ ανεστη",
         bday: "εχω γενεθλια|ειναι τα γενεθλια μου|γιορταζω|εχω τη γιορτη μου|ειναι η γιορτη μου|κλεινω τα [0-9]+",
         mean: "(?:ναι )?(?:αυτο|αυτο ακριβωσ|ακριβωσ αυτο) (?:εννοω|εννοουσα|θελω|ηθελα|ειναι)(?: να μαθω)?|(?:ναι )?(?:εννοω|εννοουσα) αυτο|(?:ναι )?(?:ακριβωσ|σωστα|σωστο|αυτο)(?: αυτο)?",
         yes: "ναι|ναι παρακαλω|ναι ευχαριστω|φυσικα|βεβαια|βεβαιωσ|σιγουρα|οκ|ok|οκει|okay|ενταξει|δειξε μου|ναι δειξε μου|αμε|μαλιστα|παρακαλω|ναι βεβαια|γιατι οχι|εννοειται|ναι ναι|πεσ μου",
@@ -289,7 +289,7 @@
         night: "buenas noches|que descanses|me voy a dormir|me voy a la cama|dulces suenos|a dormir",
         sorry: "perdon|perdona|lo siento|disculpa|disculpe|perdoname|culpa mia|ups|uy",
         laugh: "jaja|jajaja|jajajaja|jeje|jiji|lol|xd|haha|que gracioso|que gracia|muy gracioso",
-        wish: "feliz navidad|felices fiestas|feliz ano nuevo|feliz ano|prospero ano nuevo|felices pascuas|feliz pascua|felices reyes",
+        wish: "(?:te|os|le) dese\\S* (?:un )?(?:feliz|buen|prospero) ano(?: nuevo)?|feliz nochevieja|feliz (?:entrada|salida)(?: y entrada)?(?: de ano)?|buen ano(?: nuevo)?|feliz navidad|felices fiestas|feliz ano nuevo|feliz ano|prospero ano nuevo|felices pascuas|feliz pascua|felices reyes",
         bday: "es mi cumpleanos|hoy es mi cumpleanos|cumplo anos|hoy cumplo anos|cumplo [0-9]+(?: anos)?",
         nameday: "es mi santo|hoy es mi santo",
         mean: "(?:si )?(?:eso|esto|exactamente eso) (?:es|quiero decir|queria decir|queria|quiero|mismo)(?: saber)?|(?:si )?(?:(?:me refiero|me referia) a (?:eso|esa)|a (?:eso|esa) (?:me refiero|me referia))|(?:si )?(?:correcto|exactamente|justo eso|esa|eso|asi es)",
@@ -372,7 +372,7 @@
         night: "bonne nuit|dors bien|dormez bien|je vais dormir|je vais me coucher|je vais au lit|fais de beaux reves|faites de beaux reves",
         sorry: "pardon|desole|desolee|excusez-moi|excuse-moi|excusez moi|je suis desole|je suis desolee|oups|oops|mea culpa|c'est ma faute",
         laugh: "haha|hahaha|hihi|hehe|mdr|ptdr|lol|xd|drole|c'est drole|tres drole|marrant",
-        wish: "joyeux noel|bonnes fetes|bonne annee|bonne et heureuse annee|meilleurs voeux|joyeuses paques|bon reveillon|joyeuses fetes",
+        wish: "je (?:te|vous) souhaite (?:une )?(?:tres )?bonne annee|(?:tres )?bonne annee et (?:une )?bonne sante|bonne annee a (?:toi|vous|tous)|bonne saint.sylvestre|joyeux noel|bonnes fetes|bonne annee|bonne et heureuse annee|meilleurs voeux|joyeuses paques|bon reveillon|joyeuses fetes",
         bday: "c'est mon anniversaire|j'ai mon anniversaire|j'ai [0-9]+ ans",
         nameday: "c'est ma fete",
         mean: "(?:oui )?(?:c'est|voila|c'etait) (?:ca|cela|exactement ca|bien ca|ce que je (?:veux|voulais) (?:dire|savoir)|exact|correct)|(?:oui )?(?:exact|exactement|correct|voila|celle-la|ca)|oui (?:c'est ca|ca|cette question)",
@@ -455,7 +455,7 @@
         night: "buonanotte|buona notte|notte|dormi bene|vado a dormire|vado a letto|sogni d'oro",
         sorry: "scusa|scusami|mi dispiace|perdonami|scusate|chiedo scusa|colpa mia|ops|oops",
         laugh: "ahah|ahahah|ahahahah|haha|hahaha|ihih|lol|xd|divertente|che ridere|molto divertente",
-        wish: "buon natale|buone feste|buon anno|felice anno nuovo|buona pasqua|auguri|tanti auguri|buon capodanno",
+        wish: "(?:ti|vi) auguro (?:un )?(?:buon|felice) anno(?: nuovo)?|buon anno nuovo|buona fine e buon (?:inizio|principio)|buon san silvestro|buon natale|buone feste|buon anno|felice anno nuovo|buona pasqua|auguri|tanti auguri|buon capodanno",
         bday: "e il mio compleanno|compio gli anni|compio [0-9]+ anni",
         nameday: "e il mio onomastico",
         mean: "(?:si )?(?:e )?(?:questo|quello|proprio questo|proprio quello)(?: (?:intendo|intendevo|voglio|volevo|che intendo|che intendevo))?(?: (?:dire|sapere))?|(?:si )?(?:intendo|intendevo|voglio dire|volevo dire) (?:questo|quello|quella)|(?:si )?(?:corretto|giusto|esattamente|esatto)",
@@ -538,7 +538,7 @@
         night: "goedenacht|goede nacht|welterusten|slaap lekker|truste|ik ga slapen|ik ga naar bed|nacht",
         sorry: "sorry|excuus|excuses|het spijt me|pardon|mijn fout|oeps|oops|neem me niet kwalijk",
         laugh: "haha|hahaha|hihi|hehe|lol|xd|grappig|wat grappig|heel grappig",
-        wish: "fijne kerst|vrolijk kerstfeest|prettige kerstdagen|fijne feestdagen|gelukkig nieuwjaar|gelukkig nieuw jaar|prettige feestdagen|fijne jaarwisseling|vrolijk pasen|fijne paasdagen|de beste wensen",
+        wish: "(?:ik wens (?:je|jullie) )?(?:een )?(?:gelukkig|gezond|goed|fijn) nieuw ?jaar|(?:ik wens (?:je|jullie) )?een goed uiteinde|goed uiteinde|fijne oudejaarsavond|de beste wensen|fijne kerst|vrolijk kerstfeest|prettige kerstdagen|fijne feestdagen|gelukkig nieuwjaar|gelukkig nieuw jaar|prettige feestdagen|fijne jaarwisseling|vrolijk pasen|fijne paasdagen|de beste wensen",
         bday: "ik ben jarig|het is mijn verjaardag|is mijn verjaardag|ik word [0-9]+|ik ben [0-9]+ geworden",
         mean: "(?:ja )?(?:dat|dit|precies dat) (?:bedoel|bedoelde|wil|wilde) ik(?: weten)?|(?:ja )?(?:ik bedoel dat|dat klopt|klopt|dat is het|precies(?: dat)?|juist|dat)",
         yes: "ja|ja graag|graag|ja hoor|jazeker|zeker|tuurlijk|natuurlijk|ok|oke|okay|prima|is goed|goed|doe maar|laat maar zien|ja laat zien|ja doe maar|zeker weten|absoluut|waarom niet|precies|yes|jep|jawel|alsjeblieft|alstublieft",
@@ -619,7 +619,7 @@
         night: "dobranoc|dobrej nocy|spij dobrze|ide spac|ide do lozka|kolorowych snow|slodkich snow",
         sorry: "przepraszam|sorry|sorki|wybacz|wybacz mi|moja wina|ups|przepraszam bardzo",
         laugh: "haha|hahaha|hehe|hihi|lol|xd|smieszne|ale smieszne|bardzo smieszne|zabawne",
-        wish: "wesolych swiat|wesolych swiat bozego narodzenia|szczesliwego nowego roku|wszystkiego dobrego w nowym roku|wesolego alleluja|wesolych swiat wielkanocnych|zdrowych swiat|spokojnych swiat|do siego roku",
+        wish: "(?:zycze (?:ci|wam) )(?:szczesliwego|dobrego|udanego) (?:nowego roku|sylwestra)|udanego sylwestra|udanego nowego roku|dobrego nowego roku|wesolych swiat|wesolych swiat bozego narodzenia|szczesliwego nowego roku|wszystkiego dobrego w nowym roku|wesolego alleluja|wesolych swiat wielkanocnych|zdrowych swiat|spokojnych swiat|do siego roku",
         bday: "mam urodziny|to moje urodziny|koncze [0-9]+ lat|skonczylem [0-9]+ lat|skonczylam [0-9]+ lat",
         nameday: "mam imieniny|to moje imieniny|obchodze imieniny",
         mean: "(?:tak )?(?:wlasnie |dokladnie )?(?:o to|to|o to wlasnie)(?: mi)? (?:chodzi|chodzilo|mam na mysli|mialem na mysli|mialam na mysli)|(?:tak )?(?:zgadza sie|wlasnie to|dokladnie to|wlasnie|to|racja|o to)",
@@ -702,7 +702,7 @@
         night: "boa noite|durma bem|dorme bem|vou dormir|vou para a cama|bons sonhos",
         sorry: "desculpe|desculpa|peco desculpa|lamento|perdao|perdoe|foi sem querer|ups|culpa minha|com licenca",
         laugh: "haha|hahaha|kkk|kkkk|rsrs|lol|xd|que piada|tem piada|que engracado|engracado|muito engracado",
-        wish: "feliz natal|boas festas|feliz ano novo|feliz ano|bom ano|prospero ano novo|feliz pascoa|boa pascoa|santo natal",
+        wish: "desejo.(?:te|lhe|vos) (?:um )?(?:feliz|bom) ano(?: novo)?|boas entradas|bom ano novo|boa passagem de ano|feliz passagem de ano|boas saidas e melhores entradas|feliz natal|boas festas|feliz ano novo|feliz ano|bom ano|prospero ano novo|feliz pascoa|boa pascoa|santo natal",
         bday: "faco anos|e o meu aniversario|faco [0-9]+ anos|fiz [0-9]+ anos",
         mean: "(?:sim )?(?:e|era) (?:isso (?:que|o que) (?:eu )?(?:quero|queria)(?: dizer| saber)?|isso|isso mesmo|essa|o que (?:quero|queria) (?:dizer|saber))|(?:sim )?(?:isso mesmo|quero dizer isso|queria dizer isso|correto|certo|essa|exatamente isso|refiro-me a isso)",
         yes: "sim|sim por favor|sim obrigado|sim obrigada|claro|claro que sim|com certeza|ok|okay|esta bem|ta bem|pode ser|de acordo|combinado|mostre|mostre-me|mostra|mostra-me|sim mostre|isso|exato|exatamente|por favor|porque nao|pois claro|sim sim",
@@ -783,7 +783,7 @@
         night: "iyi geceler|tatli ruyalar|uyuyorum|yatmaya gidiyorum|uyumaya gidiyorum|hayirli geceler",
         sorry: "ozur dilerim|pardon|kusura bakma|affedersin|uzgunum|benim hatam|hay aksi|ups",
         laugh: "haha|hahaha|hehe|hihi|ahahah|lol|xd|komik|cok komik",
-        wish: "mutlu noeller|iyi noeller|mutlu yillar|yeni yilin kutlu olsun|iyi yillar|bayramin kutlu olsun|iyi bayramlar|bayramin mubarek olsun|mutlu bayramlar|kandilin kutlu olsun|hayirli kandiller|nice yillara",
+        wish: "iyi seneler|mutlu seneler|(?:sana |size )?mutlu yillar dilerim|yeni yilin kutlu olsun|yeni yiliniz kutlu olsun|nice mutlu yillara|mutlu noeller|iyi noeller|mutlu yillar|yeni yilin kutlu olsun|iyi yillar|bayramin kutlu olsun|iyi bayramlar|bayramin mubarek olsun|mutlu bayramlar|kandilin kutlu olsun|hayirli kandiller|nice yillara",
         bday: "dogum gunum|dogum gunum var|benim dogum gunum|[0-9]+ yasina girdim|[0-9]+ yasina giriyorum",
         mean: "(?:evet )?(?:bunu|onu|tam bunu|tam olarak bunu) (?:kastettim|kastediyorum|demek istedim|soruyorum|sordum|istiyorum)|(?:evet )?(?:dogru|aynen(?: oyle)?|tam olarak|oyle|bu|o|iste bu|evet bu)",
         yes: "evet|evet lutfen|evet tesekkurler|tabii|tabii ki|tabi|tabi ki|elbette|olur|tamam|ok|okey|peki|goster|goster bana|evet goster|kesinlikle|neden olmasin|aynen|lutfen|hay hay|evet evet",
@@ -848,7 +848,7 @@
 
   function norm(s) {
     s = String(s).replace(/ı/g, "i").replace(/ς/g, "σ").replace(/ß/g, "ss");
-    return LANG === "de" ? s.replace(/ae/g, "a").replace(/oe/g, "o").replace(/ue/g, "u") : s; // getippt: "muede", "schoen"
+    return LANG === "de" ? s.replace(/ae/g, "a").replace(/oe/g, "o").replace(/(^|[^aeq])ue/g, "$1u") : s; // getippt: "muede", "schoen", aber nicht "neues Jahr"
   }
   function rx(p) { return new RegExp("^(?:" + p + ")$"); }
   function use() {

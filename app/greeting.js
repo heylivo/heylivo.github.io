@@ -1535,9 +1535,11 @@
     // Wissensdatenbank (wissen.js) vor der Fristensuche - nur fast genaue Treffer zu allgemeinen Fragen:
     // "Wie lange ist ein Reisepass gültig?" (sonst nennt die Fristensuche den eigenen Reisepass)
     // Davor der Fragenkatalog (katalog.js): geprüfte Alltagsantworten mit "Erinnerung eintragen"
-    var daily = force && !mineTr ? katalog("sure", text) : null;
+    var frei = false; // "Il 1 gennaio è festa": das weiß der Kalender (datefacts.js)
+    try { frei = force && typeof livoHolQ === "function" && livoHolQ(simple(text)) && !!livoFacts(text, simple(text)); } catch (e) { frei = false; }
+    var daily = force && !mineTr && !frei ? katalog("sure", text) : null;
     // Bedeutungssuche (ml.js): dieselbe Frage mit anderen Wörtern, Modell und Wörter sind sich einig - auch vor den eigenen Fristen
-    if (!daily && force && !mineTr) daily = katalog("early", text);
+    if (!daily && force && !mineTr && !frei) daily = katalog("early", text);
     if (daily) { speak(null, daily); return daily; }
     sum = force ? rechnen(text, true) : null; // "Wie viele Zentimeter hat ein Yard?"
     if (sum) { speak(null, sum); return sum; }
@@ -1616,6 +1618,7 @@
     var x = null, s = simple(text);
     try { x = window.livoKatalog && livoKatalog.stich ? livoKatalog.stich(text) : null; } catch (e) { return null; }
     if (!x || birthdayAsked(s) && x.mine) return null;
+    try { if (typeof livoHolQ === "function" && livoHolQ(s) && livoFacts(text, s)) return null; } catch (e) { } // "Il 1 gennaio è festa": Ja, Feiertag
     if (s.indexOf(" ") < 0) { // ein Wort: "kindergeburtstag", "raumtemperatur" ja - "termin", "regen", "ostern" nein
       if (OWNC.test(s) || /^(wetter|regen|schnee|gewitter|sturm|nebel|hagel|sonne|weather|rain|snow|fog|storm|sun|καιροσ|βροχη|χιονι|ομιχλη|καταιγιδα|ηλιοσ|tiempo|lluvia|nieve|niebla|tormenta|sol|meteo|pluie|neige|orage|brouillard|soleil|tempo|pioggia|neve|nebbia|temporale|sole|weer|sneeuw|mist|onweer|zon|pogoda|deszcz|snieg|mgla|burza|slonce|chuva|nevoeiro|trovoada|hava|yagmur|kar|sis|firtina|gunes)$/.test(s)) return null;
       try { if (!/(wunsche|gruse|grusse|geld|deko|essen|menu|stollen|platzchen|filme|party|vorsatze|geschenke?|kranz|kalender|freibetrag)$/.test(s) && typeof livoFacts === "function" && livoFacts(text, s)) return null; } catch (e) { }
@@ -1660,6 +1663,7 @@
   }
   function general(text) {
     var g = GENERAL[LANG], s = simple(text);
+    try { if (typeof livoRest === "function" && livoRest(s)) return ""; } catch (e) { } // "Combien de temps avant minuit ?" rechnet datefacts.js
     try { return askMode && g && (g[0].test(s) || (WORLD[LANG] && WORLD[LANG].test(s)) || kinds(s)) && !g[1].test(s) && !(window.livoPlaces && livoPlaces.use() && livoPlaces.isWeather(s)) ? g[2] : ""; } catch (e) { return ""; }
   }
   function land(text) {

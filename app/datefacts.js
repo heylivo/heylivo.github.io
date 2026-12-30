@@ -206,7 +206,7 @@
       mlen: /quanti giorni (ha|ci sono (a|in))/, mlenT: "{m} ha {n} giorni.", ylenT: "Il {y} ha {n} giorni.",
       kw: /numero (della )?settimana|settimana numero|che settimana (e|siamo|dell.anno)|settimana dell.anno|in che settimana/, kwNum: /settimana (?:numero |n )?(\d{1,2})/,
       kwT: { now: "Siamo nella settimana {n} dell'anno, {span}.", date: "{A}{d} è nella settimana {n} dell'anno.", of: "Settimana {n}: {span}." },
-      hol: /festivit|giorn\S* festiv|(^|\s)festiv/, holMany: /quali|le festivita|giorni festivi|festivi(\s|$)/, holNext: /prossim/,
+      hol: /festivit|giorn\S* festiv|(^|\s)festiv|(?:^|\s)(?:primo|\d{1,2}) [a-z]+ (?:e|sara) festa$/, holMany: /quali|le festivita|giorni festivi|festivi(\s|$)/, holNext: /prossim/,
       holT: { yesDate: "Sì, {rel} è un giorno festivo: {name}.", yesName: "Sì, {rel} è un giorno festivo, {on}.", no: "No, {rel} non è un giorno festivo nazionale.",
         next: "La prossima festività è {name}, {rel}, {on}.", today: "Oggi è un giorno festivo: {name}.", head: "Festività, {p}", headNext: "Le prossime festività",
         none: "nessuna", more: "altre {n}", relDate: "{art}{d}", relToday: "oggi", relTomorrow: "domani" },
@@ -1069,6 +1069,51 @@
     var r = answer(text, s);
     return typeof r === "string" ? r.replace(/\.\.(\s|$)/g, ".$1") : r;
   };
+  // "Wie viele Stunden noch bis Mitternacht?", "How long until 6 pm?": ask = Frage, to = "bis", mid/noon = Wörter, w = Stunde(n), Minute(n)
+  var REST = {
+    de: { ask: /wie ?viele? (stunden|minuten|zeit)|wie lange? (noch|bis|ist es|dauert es)|in wie ?vielen (stunden|minuten)/, to: "bis(?: um)?", mid: "mitternacht", noon: "mittag", w: ["Stunde", "Stunden", "Minute", "Minuten"], and: " und ", say: "Bis {t} sind es noch {d}.", tm: "Mitternacht", tn: "zum Mittag um 12 Uhr" },
+    en: { ask: /how many (hours|minutes)|how long|how much time/, to: "until|till|to|before", mid: "midnight", noon: "noon|midday", w: ["hour", "hours", "minute", "minutes"], and: " and ", say: "{D} until {t}.", tm: "midnight", tn: "noon" },
+    el: { ask: /ποσεσ ωρεσ|ποσα λεπτα|ποση ωρα|ποσοσ χρονοσ|ποσο (μενει|εχει|θελει)/, to: "μεχρι|ωσ|για|εωσ", mid: "(?:τα )?μεσανυχτα", noon: "(?:το )?μεσημερι", art: "(?:τισ |στισ )", w: ["ώρα", "ώρες", "λεπτό", "λεπτά"], and: " και ", say: "Μέχρι {t} μένουν {d}.", tm: "τα μεσάνυχτα", tn: "το μεσημέρι στις 12", th: "τις {h}" },
+    es: { ask: /cuantas horas|cuantos minutos|cuanto (tiempo )?(falta|queda)|cuanto tiempo/, to: "hasta|para|a", mid: "(?:la )?medianoche", noon: "(?:el )?mediodia", art: "(?:las |la )", w: ["hora", "horas", "minuto", "minutos"], and: " y ", say: "Faltan {d} para {t}.", tm: "la medianoche", tn: "el mediodía", th: "las {h}" },
+    fr: { ask: /combien d.?heures|combien de (minutes|temps)/, to: "avant|jusqu.?a|d.?ici|est.il|sera.t.il", mid: "minuit", noon: "midi", w: ["heure", "heures", "minute", "minutes"], and: " et ", say: "Il reste {d} avant {t}.", tm: "minuit", tn: "midi" },
+    it: { ask: /quante ore|quanti minuti|quanto (tempo )?manca|quanto tempo/, to: "a|alle|alla|fino a|fino alle", mid: "mezzanotte", noon: "mezzogiorno", art: "(?:le )", w: ["ora", "ore", "minuto", "minuti"], and: " e ", say: "Mancano {d} {t}.", tm: "a mezzanotte", tn: "a mezzogiorno", th: "alle {h}" },
+    nl: { ask: /hoeveel (uur|uren|minuten|tijd)|hoe lang/, to: "tot|voor", mid: "middernacht", noon: "(?:de )?middag", w: ["uur", "uur", "minuut", "minuten"], and: " en ", say: "Het is nog {d} tot {t}.", tm: "middernacht", tn: "12 uur 's middags" },
+    pl: { ask: /ile (godzin|minut|czasu|zostalo|jeszcze)|za ile|jak dlugo/, to: "do", mid: "polnocy", noon: "poludnia", art: "(?:godziny )", w: ["godzina", "godziny", "minuta", "minuty", "godzin", "minut"], and: " i ", say: "Do {t} zostało: {d}.", tm: "północy", tn: "południa" },
+    pt: { ask: /quantas horas|quantos minutos|quanto (tempo )?falta|quanto tempo/, to: "para|ate", mid: "(?:a )?meia.noite", noon: "(?:o )?meio.dia", art: "(?:as |a )", w: ["hora", "horas", "minuto", "minutos"], and: " e ", say: "Faltam {d} para {t}.", tm: "a meia-noite", tn: "o meio-dia", th: "as {h}" },
+    tr: { ask: /kac (saat|dakika)|ne kadar (kaldi|var|zaman)/, mid: "gece yarisina", noon: "oglene|ogleye", w: ["saat", "saat", "dakika", "dakika"], and: " ", say: "{t} {d} var.", tm: "Gece yarısına", tn: "Öğleye", th: "Saat {h} için" }
+  };
+  function restAnswer(q) {
+    var R = REST[LANG];
+    if (!R || !R.ask.test(q)) return null;
+    var s = q.replace(/[?!¿]/g, " ").replace(/\s+/g, " ").trim(), pre = R.to ? "(?:^| )(?:" + R.to + ") " : "(?:^| )", end = R.to ? "$" : "(?: |$)";
+    var h = -1, m = 0, spot = "";
+    if (new RegExp(pre + "(?:" + R.mid + ")" + end).test(s)) { h = 24; spot = "tm"; }
+    else if (new RegExp(pre + "(?:" + R.noon + ")" + end).test(s)) { h = 12; spot = "tn"; }
+    else {
+      var x = new RegExp(pre + (R.art ? R.art + "?" : "") + (LANG === "tr" ? "(?:saat )?(\\d{1,2})(?:[:. ](\\d{2}))?['’ ]?(?:y?[ea])?()" : "(\\d{1,2})(?:(?:[:.h ]| uhr | h )(\\d{2}))?( ?(?:uhr|uur|h|heures?|horas?|ore|o.?clock|a\\.? ?m\\.?|p\\.? ?m\\.?))?") + end).exec(s);
+      if (!x || +x[1] > 24 || +(x[2] || 0) > 59) return null;
+      if (LANG === "de" || LANG === "nl") if (!x[2] && !x[3]) return null; // "bis 18" allein ist kein klarer Zeitpunkt
+      h = +x[1]; m = +(x[2] || 0);
+      if (/p/.test(x[3] || "") && h < 12) h += 12; else if (/a/.test(x[3] || "") && LANG === "en" && h === 12) h = 24;
+    }
+    var now = new Date(), cur = now.getHours() * 60 + now.getMinutes(), goal = h * 60 + m;
+    if (goal <= cur && h < 12 && !/a/.test((x && x[3]) || "") && goal + 720 > cur) goal += 720; // um 13 Uhr gefragt: "bis 8 Uhr" = 20 Uhr
+    var left = goal - cur; if (left <= 0) left += 1440;
+    var hh = Math.floor(left / 60), mm = left % 60, H = Math.floor(goal / 60) % 24;
+    var unit = function (n, i) { var few = R.w.length > 4 && !(n % 10 > 1 && n % 10 < 5 && !(n % 100 > 11 && n % 100 < 15)); return n + " " + (n === 1 ? R.w[i] : few ? R.w[4 + i / 2] : R.w[i + 1]); };
+    var d = [hh ? unit(hh, 0) : "", mm || !hh ? unit(mm, 2) : ""].filter(Boolean).join(R.and);
+    var hm = H + ":" + p2(goal % 60), when = spot ? R[spot] : R.th ? fill(R.th, { h: hm }) : LANG === "pl" ? hm : X.clock(H, goal % 60);
+    return fill(R.say, { t: when, d: d, D: d }).replace(/^(Falt|Manc)a[nm]o? (?=1 (hora|ora|minuto)( (para|a|alle) |$))/, function (z, a) { return a === "Manc" ? "Manca " : "Falta "; });
+  }
+  window.livoHolQ = function (s) { return !!T[LANG] && /\d|primo/.test(s) && T[LANG].hol.test(s); }; // "Ist der 1. Mai ein Feiertag?"
+  window.livoRest = function (s) { // Frage nach der Zeit bis zu einer Uhrzeit oder einem bekannten Tag?
+    X = T[LANG]; K = window.livoKit;
+    if (!X || !K) return false;
+    var q = s.replace(/ı/g, "i").replace(/ς/g, "σ");
+    return !!restAnswer(q) || X.until.test(q) && !!knownFind(q);
+  };
+  // "Und was ist mit Ostern?", "What about Easter?": da ist doch das Datum gemeint
+  var ABOUT = /^(und |and |και |y |et |e |en |a |i |ve )?(was ist mit|wie ist es mit|wie sieht es mit|wie steht es mit|what about|how about|και|τι γινεται με|que tal|et pour|e per|en hoe zit het met|hoe zit het met|a co z|co z|e quanto a|peki)( |$)/;
   function answer(text, s) {
     X = T[LANG]; K = window.livoKit;
     if (!X || !K) return null;
@@ -1077,6 +1122,7 @@
     var q = s.replace(/ı/g, "i").replace(/ς/g, "σ"), W = K.when();
     if (!q) return null;
 
+    var left = restAnswer(q); if (left) return left;
     if (X.time.test(q)) { var tm = timeAnswer(text, q); if (tm) return tm; }
     if (X.dst.test(q)) return dstAnswer(q);
     if (X.leap.test(q) && !/^(?:was (?:ist|bedeutet)|what (?:is|does)|τι (?:ειναι|σημαινει)|que (?:es|significa)|qu.?est|que signifie|c.?est quoi|(?:che )?cos.?(?:a )?(?:e|significa)|wat (?:is|betekent)|co (?:to|znaczy)|o que (?:e|significa)|warum|why|γιατι|por que|porque|pourquoi|perche|waarom|dlaczego|neden)(?: |$)|(?:nedir|ne demek)$/.test(q.replace(/[?¿!;.,]/g, "").trim())) return leapAnswer(q); // "Was ist ein Schaltjahr?" steht im Katalog
@@ -1107,6 +1153,12 @@
       if (!d) return X.knownT.noDate;
       var A = K.ask(), F = K.free();
       var listQ = !W.q.test(s) && !until && !dq && ((F.q.test(s) && !F.not.test(s)) || A.strong.test(s) || A.weak.test(s));
+      // Der Tag kommt nur vor, gefragt ist etwas anderes: "Wie beruhige ich meine Katze an Silvester?", "Neujahrswünsche für WhatsApp"
+      if (!listQ && !W.q.test(s) && !until && !dq && !ABOUT.test(q)) {
+        var hm = kn ? kn.re.exec(q) : null, tail = hm ? /^[\p{L}]*/u.exec(q.slice(hm.index + hm[0].length))[0] : "";
+        var others = (hm ? q.slice(0, hm.index) + " " + q.slice(hm.index + hm[0].length + tail.length) : norm(name).split(" ").reduce(function (x, w) { return x.replace(w, " "); }, q)).split(" ").filter(function (w) { return /\p{L}/u.test(w); });
+        if (others.length > 2 || (LANG === "de" || LANG === "nl") && tail.length > 3) return null;
+      }
       if (!listQ) return daySentence(name, d);
       if (kn) {
         var tx = String(text).replace(/[’`´]/g, "'"), fo = foldText(tx).replace(/ς/g, "σ"), mm = kn.re.exec(fo);
