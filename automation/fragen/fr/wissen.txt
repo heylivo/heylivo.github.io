@@ -13248,3 +13248,33 @@
 = Le soleil se lève à l’est et se couche à l’ouest. En Europe, à midi, il est au sud, et le nord est à l’opposé. Sur les cartes, le nord est en général en haut et l’est à droite.
 > -
 # Wikipedia | https://fr.wikipedia.org/wiki/Points_cardinaux
+
+5551 Les araignées sont-elles dangereuses ?
+~ les araignées sont dangereuses | les araignées sont-elles venimeuses | une araignée est-elle dangereuse | les araignées mordent-elles
+= Presque jamais pour l’homme. La plupart ont du venin, mais il ne nous fait rien. Seules quelques-unes sont dangereuses, comme la veuve noire ou l’atrax d’Australie.
+> -
+# Wikipedia | https://fr.wikipedia.org/wiki/Araneae
+
+5552 Que mangent les araignées ?
+~ que mange une araignée | que mange l'araignée
+= Surtout des insectes comme les mouches et les moustiques. Beaucoup les prennent dans leur toile, d’autres chassent au sol.
+> -
+# Wikipedia | https://fr.wikipedia.org/wiki/Araneae
+
+5553 Pourquoi un volcan entre-t-il en éruption ?
+~ pourquoi les volcans entrent en éruption | pourquoi un volcan explose
+= Parce que la pression devient trop forte : le magma chaud monte et des bulles de gaz s’y forment, comme dans une bouteille d’eau gazeuse secouée. La roche au-dessus finit par céder.
+> -
+# Wikipedia | https://fr.wikipedia.org/wiki/Éruption_volcanique
+
+5554 Quel est le plus grand volcan ?
+~ le plus grand volcan du monde | quel volcan est le plus grand
+= Le plus grand volcan actif de la Terre est le Mauna Loa, à Hawaï : environ 4 170 mètres au-dessus de la mer. Depuis le fond marin, il dépasse 9 kilomètres.
+> -
+# Wikipedia | https://fr.wikipedia.org/wiki/Mauna_Loa
+
+5555 La toux est-elle contagieuse ?
+~ la toux est contagieuse | est-ce que la toux est contagieuse
+= Avec un rhume, une grippe ou le Covid, oui : les microbes partent quand on tousse. Toussez dans le coude et lavez-vous souvent les mains. La toux d’allergie, d’asthme ou de tabac ne se transmet pas.
+> -
+# infektionsschutz.de | https://www.infektionsschutz.de/

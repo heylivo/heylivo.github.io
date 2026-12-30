@@ -13335,3 +13335,33 @@
 = L’est è dove sorge il sole, l’ovest dove tramonta. In Europa a mezzogiorno il sole è a sud e il nord sta dalla parte opposta. Sulle carte il nord è di solito in alto e l’est a destra.
 > -
 # Wikipedia | https://it.wikipedia.org/wiki/Punti_cardinali
+
+5551 I ragni sono pericolosi?
+~ il ragno è pericoloso | i ragni sono velenosi | i ragni mordono
+= Per le persone quasi mai. La maggior parte ha veleno, ma per noi è innocuo. Pericolosi sono pochi, come la vedova nera o il ragno dei cunicoli australiano.
+> -
+# Wikipedia | https://it.wikipedia.org/wiki/Araneae
+
+5552 Cosa mangiano i ragni?
+~ cosa mangia un ragno | cosa mangia il ragno
+= Soprattutto insetti come mosche e zanzare. Molti li catturano nella ragnatela, altri cacciano a terra.
+> -
+# Wikipedia | https://it.wikipedia.org/wiki/Araneae
+
+5553 Perché un vulcano erutta?
+~ perché eruttano i vulcani | come erutta un vulcano
+= Perché la pressione diventa troppo alta: il magma caldo sale e vi si formano bolle di gas, come in una bottiglia di acqua frizzante agitata. Allora la roccia sopra si apre.
+> -
+# Wikipedia | https://it.wikipedia.org/wiki/Eruzione_vulcanica
+
+5554 Qual è il vulcano più grande?
+~ il vulcano più grande del mondo | quale vulcano è il più grande
+= Il vulcano attivo più grande della Terra è il Mauna Loa, alle Hawaii: circa 4.170 metri sul mare. Dal fondo marino supera i 9 chilometri.
+> -
+# Wikipedia | https://it.wikipedia.org/wiki/Mauna_Loa
+
+5555 La tosse è contagiosa?
+~ è contagiosa la tosse | la tosse si attacca
+= Con raffreddore, influenza o Covid sì: i germi escono con i colpi di tosse. Tossisci nel gomito e lavati spesso le mani. La tosse da allergia, asma o fumo non si attacca.
+> -
+# infektionsschutz.de | https://www.infektionsschutz.de/

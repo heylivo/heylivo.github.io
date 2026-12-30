@@ -12,7 +12,7 @@
       ask: /^(und |aber )?(was|wer|wie|wieviel|wo|wohin|woher|wann|warum|wieso|weshalb|womit|woran|woraus|wofur|welche[rsnm]?|seit|ab|bis|in|mit|kann|darf|muss|soll|ist|sind|war|hat|haben|gibt|gibts|brauche|braucht|reicht|kostet|geht|zahlt|macht)( |$)/, of: "von ", at: "in ", dort: /(^| )(dort|da|dorthin)(?= |$)/, no: /(^| )(uhr|wie spat|wetter|regnet|regnen|schneit|heute|morgen|termine?|fristen?|livo|heylivo|app)( |$)/ },
     en: { p: /(^| )(it|its|he|she|him|they|them|their|those|these)( |$)|(^| )(that|this|there|her|one|ones)$|(^| )(that|this) (take|cost|happen|mean|work|safe|bad|dangerous|normal|allowed)( |$)/,
       drop: /^(it|its|he|she|him|her|they|them|their|that|this|there|those|these|one|ones|take|happen|happens|really|exactly|about|do|does|did|get|need|island|country|city|animal|which|speak|tell)$/,
-      ask: /^(and |but )?(what|who|how|where|when|why|which|since|can|could|may|must|should|do|does|did|is|are|was|were|has|have|will|whats|whos)( |$)/, of: "of ", at: "in ", dort: /(^| )there(?= |$)/, no: /(^| )(time is it|weather|rain|today|tomorrow|appointments?|deadlines?|livo|heylivo|app)( |$)/ },
+      ask: /^(and |but )?(what|who|how|where|when|why|which|since|can|could|may|must|should|do|does|did|is|are|was|were|has|have|will|whats|whos)( |$)/, of: "of ", at: "in ", dort: /(^| )there(?= |$)/, no: /(^| )(time is it|weather|rain|mean by|today|tomorrow|appointments?|deadlines?|livo|heylivo|app)( |$)/ },
     el: { p: /(^| )(εκει|αυτοσ|αυτη|αυτο|αυτα|αυτοι|αυτεσ|αυτον|αυτην|τουσ)( |$)/, drop: /^(εκει|αυτοσ|αυτη|αυτο|αυτα|αυτοι|αυτεσ|αυτον|αυτην|τον|την|το|τα|του|τησ|τουσ|ακριβωσ|περιπου|γινεται|γινονται|παιρνει|νησι|χωρα|πολη|ζωο|ισχυει|μιλανε)$/,
       ask: /^(και |αλλα )?(τι|ποιοσ|ποια|ποιο|ποιοι|ποιεσ|ποιουσ|πωσ|ποσο|ποση|ποσα|ποσοι|ποσεσ|που|ποτε|γιατι|απο|μεχρι|μπορω|μπορει|πρεπει|ειναι|ηταν|εχει|εχουν|υπαρχει|υπαρχουν|χρειαζεται|κανει|σε)( |$)/, of: "", at: "", dort: /(^| )εκει(?= |$)/, no: /(^| )(ωρα ειναι|καιροσ|βρεχει|βρεξει|σημερα|αυριο|ραντεβου|προθεσμι\S*|livo|heylivo|εφαρμογη)( |$)/ },
     es: { p: /(^| )(alli|ahi|eso|esto|ella|ellos|ellas|ese|esa)( |$)|(^| )(lo|la|los|las|se) (puedo|puede|pueden|debo|guardo|congelo|caliento)( |$)|(^| )el$/, drop: /^(alli|ahi|eso|esto|el|ella|ellos|ellas|ese|esa|lo|la|los|las|se|tarda|pasa|exactamente|isla|pais|ciudad|animal|necesito|hace|habla|hablan|puede|puedo)$/,
@@ -33,7 +33,7 @@
   // Fürwort als Satzgegenstand (wird durch den Namen ersetzt), sonst kommt der Name ans Ende
   var SUBJ = { de: /(^| )(er|sie|es|das|ihn)(?= |$)/, en: /(^| )(it|he|she|they|that)(?= |$)/, fr: /(^| )(il|elle|ils|elles)(?= |$)/, nl: /(^| )(hij|zij|ze|het|dat)(?= |$)/, pt: /(^| )(ele|ela|eles|elas)(?= |$)/, pl: /(^| )(on|ona|ono)(?= |$)/, it: /(^| )(esso|essa|lui|lei)(?= |$)/, es: /(^| )(el|ella)$/, el: /(^| )(αυτοσ|αυτη|αυτο)(?= |$)/, tr: /(^| )(o|onun|bu)(?= |$)/ };
   // "Was ist der höchste Berg?", "Wer hat … gemalt?": das Neue steht in der Antwort
-  var NAMEQ = { de: /^(was|wer|welche[rs]?|wie heisst) .*\S+ste[nr]?( |$)|^wer (hat|war|ist) /, en: /(^| )(most|\S+est)( |$)|^who /, el: /(^| )(πιο|μεγαλυτερ\S*|ψηλοτερ\S*)( |$)|^ποι(οσ|α) /, es: /(^| )mas( |$)|^quien /, fr: /(^| )plus( |$)|^qui /, it: /(^| )piu( |$)|^chi /, nl: /^(wat|wie|welke?) .*\S+ste( |$)|^wie /, pl: /(^| )naj\S+( |$)|^kto /, pt: /(^| )(mais|maior)( |$)|^quem /, tr: /(^| )en ( |\S)|(^| )kim( |$)/ };
+  var NAMEQ = { de: /^(was|wer|welche[rs]?|wie heisst) (.* )?(der|die|das) \S+ste[nr]?( |$)|^wer (hat|war|ist) /, en: /(^| )(most|\S+est)( |$)|^who /, el: /(^| )(πιο|μεγαλυτερ\S*|ψηλοτερ\S*)( |$)|^ποι(οσ|α) /, es: /(^| )mas( |$)|^quien /, fr: /(^| )plus( |$)|^qui /, it: /(^| )piu( |$)|^chi /, nl: /^(wat|wie|welke?) .*\S+ste( |$)|^wie /, pl: /(^| )naj\S+( |$)|^kto /, pt: /(^| )(mais|maior)( |$)|^quem /, tr: /(^| )en ( |\S)|(^| )kim( |$)/ };
   var IN = { de: ["auf ", "in ", "am ", "im "], en: ["in ", "on "], el: ["στην ", "στη ", "στο ", "στον "], es: ["en "], fr: ["en ", "à ", "au ", "aux "], it: ["a ", "in ", "al "], nl: ["op ", "in "], pt: ["em ", "na ", "no "], tr: ["+'da", "+'de", "+'ta", "+'te", "+da", "+de"] };
   // Fragen, deren Antwort schon dasteht: "Wie hoch ist er?" nach "Der Mount Everest mit 8849 Metern", "Seit wann ist er Präsident?"
   var SIZEQ = /^(wie (hoch|lang|gross|breit|tief|weit|schwer) (ist|sind|war|wird)|how (high|tall|long|big|deep|wide|heavy) (is|are|was)|ποσο (ψηλ|μεγαλ|μακρ|βαθ|βαρ)\S* (ειναι|ηταν)|(cuanto|que) (mide|media|pesa|altura tiene|largo es)|combien (mesure|pese)|quelle (est|etait) sa (taille|hauteur|longueur)|quanto (e|era) (alt|lung|grand|profond)\S*|hoe (hoog|lang|groot|diep|zwaar) (is|was|zijn)|jak (jest |byl\S* )?(wysok|dlug|duz|glebok)\S*|que (altura|comprimento|tamanho) (tem|tinha)|quanto mede|kac metre|ne kadar (yuksek|uzun|buyuk|derin))( |$)/;
@@ -49,16 +49,43 @@
   var DAUERT = /^(wie lange (dauert|braucht|muss|kocht)( (das|es|er|man|sie|der|die))?( kochen)?( dann)?|how long (does|will) (it|that|this) take|how long do i (cook|boil) it|ποσ(ο|η) (καιρο|ωρα|χρονο) (παιρνει|θελει|κανει|χρειαζεται)|cuanto (tiempo )?(tarda|se tarda|tardan|lleva)|combien de temps (ca|cela) (prend|dure)|ca prend combien de temps|quanto (tempo )?ci (vuole|mette|mettono)|hoe lang duurt (het|dat)|(jak dlugo|ile) (to|sie) (trwa|czeka)|quanto (tempo )?(demora|leva)|ne kadar surer)( (denn|genau|eigentlich|ungefahr|dann|insgesamt|exactly|normally|usually|normalmente|exactamente|ακριβωσ|περιπου|exactement|environ|esattamente|circa|precies|ongeveer|dokladnie|mniej wiecej|exatamente|mais ou menos|yaklasik))?$/;
   var WIEVIELWASSER = /^(wie ?viel wasser|how much water|ποσο νερο|cuanta agua|combien d eau|quanta acqua|hoeveel water|ile wody|quanta agua|ne kadar su)( |$)/;
   var GROESSTE = /^(welche[rs]? (ist|war) (der|die|das) (grosste|langste)|which (one )?is (the )?(biggest|largest|longest)|ποι(ο|α|οσ) ειναι (το|η|ο) μεγαλυτερ\S*|cual es (el|la) mas (grande|larg[oa])|(laquelle|lequel) est (la|le) plus (grande?|long|longue)|qual e (il|la|o|a) (piu grande|maior|piu lung[oa])|welke is (de|het) (grootste|langste)|ktor[ya] jest najwieksz[ya]|en buyugu hangisi|hangisi en buyuk)( (denn|genau|eigentlich|ungefahr|dann|insgesamt|exactly|normally|usually|normalmente|exactamente|ακριβωσ|περιπου|exactement|environ|esattamente|circa|precies|ongeveer|dokladnie|mniej wiecej|exatamente|mais ou menos|yaklasik))?$/;
+  var GEFAHR = /(^| )(gefahrlich|giftig|dangerous|poisonous|venomous|επικινδυν\S*|δηλητηριωδ\S*|peligros\S*|venenos\S*|dangereu\S*|venimeu\S*|pericolos\S*|velenos\S*|gevaarlijk|giftig|niebezpieczn\S*|jadowit\S*|perigos\S*|tehlikeli|zehirli)( |$)/;
+  var FRISST = /^(und |and |και |y |et |e |en |a )?(was (frisst|fressen|essen) (sie|es|er)|what (does it|do they) eat|τι τρω(ει|νε)|que comen?|que (mange t (elle|il)|mangent (elles|ils))|(che )?cosa mangia(no)?|wat (eet|eten) (ze|zij|hij)|co (jedza|je)|(o )?que comem?|ne yer(ler)?)$/;
+  var WARUMAUS = /^(und |and |και |y |et |e |en |a )?(warum|why|γιατι|por que|pourquoi|perche|waarom|dlaczego|porque|neden) .*(aus|erupt\S*|εκρηγν\S*|erupcion|explota|eruption|erutta\S*|uit|wybuch\S*|erupcao|explode\S*|patlar\S*)$/;
+  var DANACH = /^(und |ja |ok |and |και |y |et |e |en |a |i |peki )?(danach|der danach|dann|was kommt danach|der nachste|after that|then|the next one|what comes after( that)?|μετα|υστερα|το επομενο|μετα απο αυτο|despues|luego|el siguiente|apres|ensuite|le suivant|dopo|poi|il prossimo|daarna|dan|de volgende|potem|pozniej|nastepn[yaei]|depois|a seguir|o seguinte|sonra|ondan sonra|sonraki|bir sonraki)$/;
+  var ARZT = /(^| )(arzt|doktor|doctor|gp|γιατρο\S*|medico|medecin|docteur|dokter|huisarts|lekarz\S*|doktora?)( |$)/;
+  var LOESCH = /(^| )(losch\S*|delete|remove|διαγρα\S*|σβη\S*|borr\S*|elimin\S*|supprim\S*|effac\S*|cancell\S*|verwijder\S*|wis|usun\S*|skasowac|apag\S*|sil\S*)( |$)/,
+    AENDER = /(^| )(andern?|bearbeit\S*|verschieb\S*|change|edit|move|αλλαζ\S*|αλλαξ\S*|cambi\S*|modific\S*|modifi\S*|chang\S*|wijzig\S*|zmieni\S*|altera\S*|mud\S*|degistir\S*)( |$)/,
+    TERMQ = /(^| )(termine?|appointments?|ραντεβου|citas?|rendez vous|appuntament[oi]|afspra\S+|termin\S*|wizyt\S*|compromissos?|consultas?|randevu\S*)( |$)/, termQ = "";
+  // [löschen, ändern], wo es dafür keinen Katalogeintrag gibt (help.js antwortet)
+  var APPT = { en: ["how do i delete an appointment", "how do i change an appointment"], el: ["πώς διαγράφω ένα ραντεβού", "πώς αλλάζω ένα ραντεβού"], es: ["cómo elimino una cita", "cómo cambio una cita"], fr: ["comment supprimer un rendez-vous", "comment modifier un rendez-vous"], it: ["come elimino un appuntamento", "come modifico un appuntamento"],
+    nl: ["hoe verwijder ik een afspraak", "hoe wijzig ik een afspraak"], pl: ["jak usunąć termin", "jak zmienić termin"], pt: ["como elimino um compromisso", "como altero um compromisso"], tr: ["randevuyu nasıl silerim", "randevuyu nasıl değiştiririm"] };
   var KLEINSTE = /^(und |and |και |y |et |e |en |a )?(welche[rs]? (ist|war) |which (one )?is |ποι(ο|α|οσ) ειναι |cual es |laquelle est |lequel est |qual e |welke is |ktor[ya] jest )?((der|die|das) kleinste|(the )?smallest( one)?|(ο|η|το) μικροτερ\S*|(el|la) mas pequen[oa]|(la|le) plus petite?|(il|la) piu piccol[oa]|(o|a) mais pequen[oa]|(o|a) menor|(de|het) kleinste|najmniejsz[ya]|en kucugu( hangisi)?)$/;
   var WARUMGEBAUT = /^(warum|why|γιατι|por que|pourquoi|perche|waarom|dlaczego|porque|neden|nicin) .*(gebaut|built|build|χτιστ\S*|constru\S*|costrui\S*|gebouwd|zbudowan\S*|yapildi)$/, WASKOSTET = /^(was kostet (das|er|es)|what does (it|that) cost|how much is it|ucreti ne kadar|kac para|ne kadar tutar)$/;
-  var PAAR = [[[1302, 1454], KLEINSTE, 1454], [[1328, 5527], WARUMGEBAUT, 5526], [[138, 134], WASKOSTET, 4020], [[273], /^(warum|why|γιατι|por que|pourquoi|perche|waarom|dlaczego|porque|neden) .*(blut|flower|bloom|λουλουδ|ανθ|flor|fleur|fior|bloem|kwiat|cicek)/, 5532], [[138, 4020, 113, 134], DAUERT, 134], [[339, 40, 173], DAUERT, 339], [[339, 40], WIEVIELWASSER, 40], [[1565], GROESSTE, 5536], [[1354], GROESSTE, 1355],
+  var PAAR = [[[1302, 1454], KLEINSTE, 1454], [[1328, 5527], WARUMGEBAUT, 5526], [[138, 134], WASKOSTET, 4020], [[1548], /^(wie ?viele? (menschen|einwohner|leute)|how many (people|inhabitants)|ποσοι (ανθρωποι|κατοικοι)|cuant(a gente|as personas|os habitantes)|combien (de personnes|d habitants|de gens)|quant[ei] (persone|abitanti)|hoeveel (mensen|inwoners)|ilu (ludzi|mieszkancow)|quant[ao]s (pessoas|habitantes)|(orada )?kac kisi)( .*)?( dort| da| there| sie| it| εκει| alli| tiene| vivent| a t elle| li| ha| daar| tam| la| tem| yasiyor)$/, 1548], [[708], DAUERT, 708], [[705], ARZT, 705], [[708], ARZT, 708], [[2172], ARZT, 2172], [[708], /(^| )(ansteckend|contagious|catching|κολλητικ\S*|κολλαει|contagi\S*|besmettelijk|zarazliw\S*|bulasici|bulasir)( |$)/, 5555], [[705], DAUERT, 705], [[1516, 5478, 5554], WARUMAUS, 5553], [[1516, 5478, 5553], GROESSTE, 5554], [[1420, 2542, 5506, 5551, 5552], GEFAHR, 5551], [[1420, 2542, 5506, 5551, 4914], FRISST, 5552],
+    [[4060, 4059, 4058], LOESCH, 4058], [[4060, 4058], AENDER, 4059], [[273], /^(warum|why|γιατι|por que|pourquoi|perche|waarom|dlaczego|porque|neden) .*(blut|flower|bloom|λουλουδ|ανθ|flor|fleur|fior|bloem|kwiat|cicek)/, 5532], [[138, 4020, 113, 134], DAUERT, 134], [[339, 40, 173], DAUERT, 339], [[339, 40], WIEVIELWASSER, 40], [[1565], GROESSTE, 5536], [[1354], GROESSTE, 1355],
     [[52, 157, 159], /^(und |and |και |y |et |e |en |a )(bei )?(kaffee|coffee|καφε\S*|cafe|(le |du )?cafe|(il )?caffe|koffie|kaw\S+|kahve)$/, 157], [[52, 157, 159], /^(und |and |και |y |et |e |en |a )(bei )?(blut|blood|αιμα|sangre|(le |du )?sang|(il )?sangue|bloed|krew|sangue|kan)$/, 159]];
   var appQ = "", appAt = 0;
+  // Rechnen und Übersetzen: "Und von 200?", "Und 30 Prozent?" nach "20 Prozent von 80", "Und bitte?" nach "Danke auf Griechisch"
+  var UND = /^(?:und|and|και|y|et|e|en|a|ya|peki)\s+/i, PROZENT = /%|prozent|percent|per cent|τοις εκατό|por ciento|pour cent|procent|por cento|yüzde/i;
+  function weiter(l, S, text) {
+    var x = String(text).trim().replace(/[?!.;¿]+$/, "").replace(/^¿/, ""), z = x.match(/\d+(?:[.,]\d+)?/g), v = String(S.q).match(/\d+(?:[.,]\d+)?/g), m, n;
+    if (S.k !== "calc" || !UND.test(x)) return "";
+    x = x.replace(UND, "");
+    if (PROZENT.test(S.q) && v && v.length === 2 && z && z.length === 1 && x.split(" ").length < 5) {
+      n = PROZENT.test(x) ? 0 : 1; if (l === "tr" && /^\D*\d+\D+yüzde/i.test(S.q)) n = 1 - n; m = -1;
+      return String(S.q).replace(/\d+(?:[.,]\d+)?/g, function (d) { m++; return m === n ? z[0] : d; });
+    }
+    if (!z && x.split(" ").length < 4 && (m = /^\S{0,12}\s?[„“"«]([^“”"»]{2,40})[“”"»]/.exec(String(S.t).replace(/^\s*/, " "))) && (n = String(S.q).toLowerCase().indexOf(m[1].toLowerCase())) >= 0) return S.q.slice(0, n) + x + S.q.slice(n + m[1].length);
+    return "";
+  }
   function kurz(text, probe) {
     var l = typeof LANG !== "undefined" ? LANG : "de", K = root.livoKatalog, s, S, a = root.livoLast, now = Date.now(), e, r, n, H, i;
     if (!K || !K.gib || !L[l]) return null;
     s = norm(text); if (!s || s.split(" ").length > 8) return null;
     if (a && a.q && now - a.at < MAX) {
+      if (/^(help|about)/.test(a.kind) && TERMQ.test(norm(a.q))) termQ = a.q; else if (a.q !== termQ) termQ = "";
+      if (termQ && !TERMQ.test(s) && s.split(" ").length < 6 && !(K.said(text) && K.count(text) > 2) && (i = LOESCH.test(s) ? 4058 : AENDER.test(s) ? 4059 : 0) && (r = K.gib(i) || (APPT[l] && probe(APPT[l][i - 4058], /^help:(del|change)$/)))) { termQ = text; return { t: r, k: "about" }; } // "Und wie lösche ich ihn?" nach "Wie trage ich einen Termin ein?"
       if (APPQ.test(norm(a.q))) { appQ = a.q; appAt = now; } else if (a.q !== appQ) appQ = "";
       if (appQ && now - appAt < MAX && !APPQ.test(s)) {
         i = PHONEQ.test(s) && RUNQ.test(s) && /(^| )(welche\S*|which|what|ποι\S+|que|quels?|quali?|quale|welke?|jaki\S*|hangi)( |$)/.test(s) ? 5549 : COSTQ.test(s) && K.count(s.replace(/(^| )(anything|something|algo|alguma coisa|quelque chose|qualcosa|κατι|cos|iets|etwas|was|auch|do i|have to)(?= |$)/g, " ")) < 2 ? 7 : 0;
@@ -66,11 +93,14 @@
       }
     }
     S = read(l); if (!S) return null;
+    if (S.k === "fact" && DANACH.test(s) && root.livoDates && livoDates.nachFeiertag && (r = livoDates.nachFeiertag(S.t))) { S.t = r; return done(S, text, r, "fact"); }
+    if ((n = weiter(l, S, text)) && (r = probe(n, /^calc$/))) { S.q = n; S.t = r; return done(S, text, r, "calc"); }
     e = S.i ? K.entry(S.i2 || S.i) : null; s = bare(s);
+    if (e && UND.test(text) && (n = bare(s)).length > 3 && n !== norm(text) && n.split(" ").length < 4 && (" " + norm(e.a) + " ").indexOf(" " + n + " ") >= 0) return done(S, text, K.gib(S.i2 || S.i), "katalog"); // "Y por favor" steht schon in der Antwort
     if (e && /\d{4}/.test(e.a) && /^(wann (war|ist|passierte|geschah) das|when (was|did) (that|it)( happen)?|ποτε (ηταν|εγινε)( αυτο)?|cuando fue( eso)?|c etait quand|quand (etait ce|etait c|c etait)|quando (e stato|foi)( isso)?|wanneer was dat|kiedy to bylo|ne zamandi)( (denn|genau|eigentlich|exactly|again))?$/.test(s)) return done(S, text, K.gib(S.i2 || S.i), "katalog");
-    for (i = 0; i < PAAR.length; i++) if ((PAAR[i][0].indexOf(S.i) >= 0 || PAAR[i][0].indexOf(S.i2) >= 0) && PAAR[i][1].test(s) && s.split(" ").length < 8 && (PAAR[i][1] !== WIEVIELWASSER || K.count(s) < 2) && (r = K.gib(PAAR[i][2]))) return done(S, text, r, "katalog");
+    for (i = 0; i < PAAR.length; i++) if ((PAAR[i][0].indexOf(S.i) >= 0 || PAAR[i][0].indexOf(S.i2) >= 0) && PAAR[i][1].test(s) && s.split(" ").length < 8 && !(K.said(text) && K.count(text) > 2) && (PAAR[i][1] !== WIEVIELWASSER || K.count(s) < 2) && (r = K.gib(PAAR[i][2]))) return done(S, text, r, "katalog");
     if (S.i === 1315 && /(^| )(wer|who|ποιοσ|quien|qui|chi|wie|kto|quem|kim)( |$)/.test(s) && /(^| )(erste\S*|first|πρωτ\S*|primer\S*|premier\S*|primo|eerst\S*|pierwsz\S*|ilk)( |$)/.test(s) && (r = K.gib(5523))) return done(S, text, r, "katalog"); // zuerst auf dem Everest
-    if (e && SINCEQ.test(s) && SINCEA.test(e.a) && !(place(text)) && K.count(text) < 3) return done(S, text, K.gib(S.i2 || S.i), "katalog");
+    if (e && (!K.said(text) || /presid|prezyd|προεδρ|kanzler|chance|kancler|minist|premier|baskan| amt|office/.test(s)) && SINCEQ.test(s) && SINCEA.test(e.a) && !(place(text)) && K.count(text) < 3) return done(S, text, K.gib(S.i2 || S.i), "katalog");
     e = S.i ? K.entry(S.i) : null;
     if (e && S.x && SIZEQ.test(s) && s.split(" ").length < 6 && !K.count(s.replace(SIZEQ, " ").split(" ").filter(function (x) { return !L[l].drop.test(x); }).join(" ")) && UNIT.test(e.a)) return done(S, text, K.gib(S.i), "katalog");
     if ((H = HELPQ[l]) && H[0].test(s) && S.k === "katalog") {
@@ -102,7 +132,7 @@
     if (/^(talk|act)$/.test(a.kind)) return (state = null);
     if (state && a.kind !== "item" && !place(a.q) && (L[l].p.test(norm(a.q)) || WHICH.test(norm(a.q)))) { state.seen = a.at; return state; } // "Wie alt wird er?", "Laquelle est la plus grande ?": Thema bleibt
     o = place(a.q) || (/^(land|calc)$/.test(a.kind) ? place(a.t) : null);
-    state = { l: l, at: a.at, seen: a.at, q: a.q, k: a.kind, n: (root.livoWorum && (function () { try { return livoWorum(a.q, l) || ""; } catch (e) { return ""; } })()) || "", x: /^(katalog|calc|land|wissen)$/.test(a.kind) && NAMEQ[l].test(norm(a.q)) ? name(a.t) : "", o: o, i: a.entry && a.entry.k === "k" ? a.entry.i : 0, last: "" };
+    state = { l: l, at: a.at, seen: a.at, q: a.q, t: a.t, k: a.kind, n: (root.livoWorum && (function () { try { return livoWorum(a.q, l) || ""; } catch (e) { return ""; } })()) || "", x: /^(katalog|calc|land|wissen)$/.test(a.kind) && NAMEQ[l].test(norm(a.q)) ? name(a.t) : "", o: o, i: a.entry && a.entry.k === "k" ? a.entry.i : 0, last: "" };
     return state;
   }
   function about(S, K) { return [S.n, S.q].concat(S.i && K.entry(S.i) ? [K.entry(S.i).f[0]] : []).filter(Boolean).join(" "); }
@@ -113,7 +143,7 @@
     if (!S || !s || X.no.test(s) || !X.ask.test(s)) return null;
     w = s.split(" ").length; pro = X.p.test(s) || !!(KLIT[l] && KLIT[l].test(s)); said = K.said(text);
     if (w > 9 || (!pro && w > 6) || K.personal(text) || (said && pro && K.count(s.split(" ").filter(function (x) { return !X.drop.test(x); }).join(" ")) > 1)) return null;
-    return { l: l, X: X, K: K, s: s, S: S, pro: pro, said: said && !pro && K.count(text) > 0, about: about(S, K) };
+    return { l: l, X: X, K: K, s: s, S: S, pro: pro, said: said && !pro, about: about(S, K) };
   }
   function done(S, text, t, k) { S.at = Date.now(); S.last = text; S.seen = 0; if (root.livoEntry && k === "katalog") S.i2 = root.livoEntry.i; return { t: t, k: k }; }
   // "puedo recalentarlo", "posso riscaldarlo", "posso aquecê-lo": das angehängte Fürwort abtrennen; "kaç para" = "ücreti ne kadar"
@@ -138,6 +168,7 @@
       if (!(R = ready(text))) return null;
       S = R.S; K = R.K; X = R.X;
       if (R.said) return null; // steht selbst wörtlich im Katalog: eine neue, vollständige Frage (30.12.2026)
+      if (S.x && X.dort.test(R.s) && place(S.x) === null && (r = probe(R.l === "tr" ? S.x + " " + bare(R.s).replace(X.dort, "$1") : bare(R.s).replace(X.dort, "$1" + X.at + S.x), /^(calc|land|wissen)$/)) && norm(r).indexOf(norm(S.x)) >= 0) return done(S, text, r, "calc"); // "Wie viele Menschen leben dort?" nach der größten Stadt
       if (S.x && R.pro && (r = K.ueber(S.x, text, X.drop, false, S.i))) return done(S, text, r, "katalog");
       if (S.x && R.pro && !/^(wann|when|ποτε|cuando|quand|quando|wanneer|kiedy|ne zaman) /.test(R.s + " ")) { // "Wie hoch ist er?" nach "Was ist der höchste Berg?"
         q = SUBJ[R.l] && SUBJ[R.l].test(R.s) ? bare(R.s).replace(SUBJ[R.l], "$1" + S.x) : R.l === "tr" ? S.x + " " + bare(R.s) : bare(R.s) + " " + S.x;

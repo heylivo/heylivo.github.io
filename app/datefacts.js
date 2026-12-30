@@ -1040,6 +1040,14 @@
     date: function (text) { var r = ready() ? ahead(dateIn(text)) : null; return r ? r.d : null; },
     range: function (text) { return ready() ? twoDates(text) : null; },        // "zwischen dem 1. März und dem 15. April": { a, b, n }
     year: function (q) { return yearIn(q); },
+    // "Und danach?" nach "Wann ist der nächste Feiertag?": der Feiertag nach dem, der in der letzten Antwort steht
+    nachFeiertag: function (said) {
+      if (!ready()) return "";
+      var a = holList(new Date(), addDays(new Date(), 400)), at = -1, n;
+      a.forEach(function (h, i) { if (at < 0 && String(said).toLowerCase().indexOf(h.name.toLowerCase()) >= 0) at = i; });
+      n = at >= 0 && a[at + 1];
+      return n ? cap(n.name + ": " + rel(daysTo(n.d)) + ", " + onDay(n.d) + ".") : "";
+    },
     span: function (a, b, withYear) { return spanY(a, b, withYear); },
     // Ort mit eigener Uhrzeit ("in New York", "in Japan"): { zone, word: Ort allein, now: "In New York ist es jetzt 4:20 Uhr." }
     zone: function (text, q) {
