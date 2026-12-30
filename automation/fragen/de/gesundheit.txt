@@ -335,7 +335,7 @@
 # Deutsche Gesellschaft für Ernährung | https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/
 
 736 Wie viel Alkohol ist noch okay?
-~ wie viel alkohol am tag | alkohol gesundheit | wie viel wein am tag | wie viel bier am tag | zu viel alkohol | weniger alkohol trinken | alkoholgrenze gesundheit
+~ wie viel alkohol am tag | alkohol gesundheit | wie viel wein am tag | wie viel bier am tag | zu viel alkohol | weniger alkohol trinken | alkoholgrenze gesundheit | wie viel alkohol ist ungesund | ab wann ist alkohol ungesund
 = Am besten keiner. Als risikoarm gelten für Frauen höchstens 12 Gramm und für Männer höchstens 24 Gramm am Tag. 12 Gramm sind etwa ein kleines Bier. Wer sich Sorgen macht, findet Hilfe in der Hausarztpraxis.
 > Alkoholfreier Tag | d2
 # gesund.bund.de | https://gesund.bund.de/alkohol
@@ -929,7 +929,7 @@
 # gesund.bund.de | https://gesund.bund.de/organspende | DE
 
 1922 Wie nehme ich gesund ab?
-~ abnehmen | schnell abnehmen | gesund abnehmen | wie nehme ich ab | diät | gewicht verlieren
+~ abnehmen | schnell abnehmen | gesund abnehmen | wie nehme ich ab | diät | gewicht verlieren | abnehmen ohne hunger | wie nehme ich ab ohne hunger | abnehmen ohne zu hungern | wie nehme ich am schnellsten ab
 = Langsam, etwa ein halbes Kilo pro Woche. Setz auf viel Gemüse und Eiweiß, trink Wasser statt Süßem und beweg dich jeden Tag. Meide Crash-Diäten. Bei starkem Übergewicht hilft dir der Arzt.
 > Wiegen | d7
 # gesund.bund.de | https://gesund.bund.de/uebergewicht-adipositas
@@ -1331,7 +1331,7 @@
 # gesund.bund.de | https://gesund.bund.de/haushaltshilfe | DE
 
 2172 Was tun bei einer Verbrennung oder Verbrühung?
-~ hand verbrannt | heißes wasser über die hand | am ofen verbrannt | brandblase | finger an der herdplatte | Ich habe mich an der Pfanne verbrannt | ich habe mir den finger verbrannt | finger verbrannt | wie versorge ich eine verbrennung | verbrennung was tun
+~ hand verbrannt | heißes wasser über die hand | am ofen verbrannt | brandblase | finger an der herdplatte | Ich habe mich an der Pfanne verbrannt | ich habe mir den finger verbrannt | finger verbrannt | ich habe mich beim kochen verbrannt | hand am herd verbrannt | mit heißem wasser verbrüht | wie versorge ich eine verbrennung | verbrennung was tun
 = Sofort mindestens 20 Minuten mit kühlem Wasser kühlen, nie mit Eis. Keine Butter und kein Mehl drauf, Blasen nicht öffnen. Bei großen Flächen, im Gesicht oder bei kleinen Kindern 112.
 > -
 # Deutsches Rotes Kreuz | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/
@@ -1919,7 +1919,7 @@
 # gesund.bund.de | https://gesund.bund.de/filzlaeuse
 
 2888 Brauche ich eine Gelbfieberimpfung?
-~ gelbfieber | gelbfieberimpfung | impfung für afrika | impfung für brasilien | gelbfieber nachweis einreise
+~ gelbfieber | gelbfieberimpfung | impfung für brasilien | gelbfieber nachweis einreise
 = Für einige Länder in Afrika und Südamerika ist sie wichtig, manche verlangen sie bei der Einreise. Lass dich einige Wochen vorher in einer Gelbfieber-Impfstelle impfen, meist reicht eine Impfung fürs Leben.
 > Gelbfieberimpfung ausmachen | l42
 # gesund.bund.de | https://gesund.bund.de/gelbfieber

@@ -1007,7 +1007,7 @@
 # Tipp
 
 3004 Combien d'électricité consomme un ordinateur ou une télé ?
-~ consommation d'une télé | électricité de l'ordinateur | calculer la consommation électrique
+~ consommation d'une télé | électricité de l'ordinateur
 = Watts fois heures divisés par 1 000 donnent des kilowattheures. Une télé de 100 watts, quatre heures par jour, consomme environ 146 kilowattheures par an. Multipliez par votre prix.
 > -
 # Tipp

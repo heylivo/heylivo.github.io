@@ -1007,7 +1007,7 @@
 # Tipp
 
 3004 Hoeveel stroom gebruikt een computer of tv?
-~ stroomverbruik tv | stroom van de computer | stroomverbruik berekenen
+~ stroomverbruik tv | stroom van de computer
 = Watt maal uren gedeeld door 1.000 geeft kilowattuur. Een tv van 100 watt gebruikt bij vier uur per dag ongeveer 146 kilowattuur per jaar. Dat maal jouw prijs.
 > -
 # Tipp

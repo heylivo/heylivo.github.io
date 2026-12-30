@@ -1007,7 +1007,7 @@
 # Tipp
 
 3004 Ile prądu zużywa komputer lub telewizor?
-~ zużycie prądu telewizora | prąd komputera | obliczyć zużycie prądu
+~ zużycie prądu telewizora | prąd komputera
 = Waty razy godziny przez 1000 to kilowatogodziny. Telewizor 100 watów przy czterech godzinach dziennie zużywa około 146 kilowatogodzin rocznie. Pomnóż przez swoją cenę.
 > -
 # Tipp

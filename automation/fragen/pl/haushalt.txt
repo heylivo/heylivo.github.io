@@ -1145,7 +1145,7 @@
 # Tipp
 
 1946 Jak pozbyć się myszy z mieszkania?
-~ mysz w domu | myszy w kuchni | pułapka na myszy | mam myszy w domu | widziałam mysz w kuchni
+~ mysz w domu | myszy w kuchni | pułapka na myszy | mam myszy w domu | widziałam mysz w kuchni | mysz w kuchni | mam mysz w domu
 = Postaw pułapki tuż przy ścianie, na przynętę nadaje się krem orzechowy. Jedzenie do puszek, dziury zatkaj wełną stalową. Odchody zbieraj tylko na wilgotno w rękawiczkach.
 > Sprawdzić pułapki na myszy | d1
 # Tipp
@@ -1859,7 +1859,7 @@
 # Tipp
 
 3536 Jak znaleźć mieszkanie do wynajęcia?
-~ szukam mieszkania | porady wynajem | znaleźć pokój
+~ porady wynajem | znaleźć pokój
 = Ustaw powiadomienia w kilku portalach, odpowiadaj szybko i osobiście i powiedz znajomym. Miej gotowe zaświadczenie o dochodach i dowód do okazania. Nigdy nie płać przed obejrzeniem.
 > Przejrzeć nowe oferty | d1
 # Tipp

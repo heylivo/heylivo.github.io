@@ -17,7 +17,7 @@
 # Tipp
 
 115 Kiedy zaplanować szczepienia przed podróżą?
-~ szczepienia do Afryki | szczepienie przed wyjazdem | medycyna podróży
+~ szczepienie przed wyjazdem | medycyna podróży
 = Najlepiej zaraz po rezerwacji, bo niektóre wymagają kilku dawek. Dwa tygodnie przed wyjazdem wszystkie powinny być gotowe.
 > Zapytać o szczepienia | l56
 # Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/impfungen/reiseimpfungen-2010160
@@ -71,7 +71,7 @@
 # Arbeiterkammer Wien | https://wien.arbeiterkammer.at/beratung/konsumentenschutz/reise/unterwegs/fluggastrechte.html
 
 240 Czy dostanę pieniądze za opóźniony lot?
-~ odszkodowanie za lot | opóźniony samolot | odwołany lot
+~ odszkodowanie za lot | opóźniony samolot
 = W UE często 250 do 600 euro, jeśli dolecisz trzy godziny później lub więcej i winna jest linia. Zażądaj tego na piśmie.
 > Zażądać odszkodowania od linii | i3
 # Finanztip | https://www.finanztip.de/fluggastrechte/

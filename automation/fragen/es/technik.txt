@@ -1007,7 +1007,7 @@
 # Tipp
 
 3004 ¿Cuánta luz gasta un ordenador o una tele?
-~ cuánta luz gasta la tele | consumo del ordenador | calcular consumo eléctrico
+~ cuánta luz gasta la tele | consumo del ordenador
 = Vatios por horas entre 1.000 da kilovatios hora. Una tele de 100 vatios, cuatro horas al día, gasta unos 146 kilovatios hora al año. Multiplícalo por tu precio.
 > -
 # Tipp

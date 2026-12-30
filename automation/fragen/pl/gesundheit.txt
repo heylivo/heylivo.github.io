@@ -947,7 +947,7 @@
 # gesund.bund.de | https://gesund.bund.de/handgelenksverletzung
 
 2125 Czy potrzebuję szczepienia na WZW A?
-~ szczepienie żółtaczka podróż | WZW A wyjazd | szczepienia przed podróżą
+~ szczepienie żółtaczka podróż | WZW A wyjazd
 = Warto przed podróżą do krajów o niskiej higienie. Ochrona powstaje w ciągu dwóch tygodni. Zapytaj ubezpieczyciela, czy zapłaci.
 > Zaplanować szczepienie | l42
 # gesund.bund.de | https://gesund.bund.de/hepatitis-a

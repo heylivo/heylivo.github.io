@@ -1007,7 +1007,7 @@
 # Tipp
 
 3004 Quanta corrente consuma un computer o una TV?
-~ consumo della TV | corrente del computer | calcolare il consumo elettrico
+~ consumo della TV | corrente del computer
 = Watt per ore diviso 1.000 dà i chilowattora. Una TV da 100 watt, quattro ore al giorno, consuma circa 146 chilowattora l'anno. Moltiplica per il tuo prezzo.
 > -
 # Tipp

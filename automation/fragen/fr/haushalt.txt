@@ -149,7 +149,7 @@
 # Tipp
 
 162 Comment déboucher un évier ?
-~ évier bouché | lavabo bouché | canalisation bouchée | l’eau ne s’écoule plus | mes toilettes sont bouchées | déboucher les toilettes | WC bouchés | comment déboucher un lavabo
+~ évier bouché | lavabo bouché | canalisation bouchée | l’eau ne s’écoule plus | mes toilettes sont bouchées | comment déboucher un lavabo
 = Essayez d’abord avec une ventouse et nettoyez le siphon. Si cela n’aide pas, appelez un plombier.
 > Nettoyer l’évier | m3
 # Tipp
@@ -1145,7 +1145,7 @@
 # Tipp
 
 1946 Comment me débarrasser des souris ?
-~ souris dans la maison | souris dans la cuisine | piège à souris
+~ souris dans la maison | souris dans la cuisine | piège à souris | il y a une souris chez moi
 = Posez des pièges tout contre le mur, la pâte à tartiner est un bon appât. Aliments dans des boîtes, trous bouchés à la laine d’acier. Essuyez les crottes seulement humides, avec des gants.
 > Contrôler les pièges à souris | d1
 # Tipp
@@ -1853,7 +1853,7 @@
 # Tipp
 
 3536 Comment trouver un appartement ?
-~ recherche d'appartement | conseils pour louer | chercher un logement
+~ recherche d'appartement | conseils pour louer
 = Créez des alertes sur plusieurs sites, répondez vite et personnellement et parlez-en autour de vous. Préparez fiches de paie, garant et pièce d'identité à montrer. Ne payez jamais avant la visite.
 > Regarder les nouvelles annonces | d1
 # Tipp

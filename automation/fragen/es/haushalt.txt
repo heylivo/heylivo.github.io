@@ -1145,7 +1145,7 @@
 # Tipp
 
 1946 ¿Cómo echo los ratones de casa?
-~ ratón en la cocina | ratones en casa | cacas de ratón
+~ ratón en la cocina | ratones en casa | cacas de ratón | hay un ratón en casa
 = Pon trampas pegadas a la pared, como cebo va bien crema de cacao y avellana. Alimentos en botes, agujeros con lana de acero. Limpia los excrementos en húmedo y con guantes.
 > Mirar las trampas | d1
 # Tipp

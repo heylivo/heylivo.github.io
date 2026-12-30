@@ -17,7 +17,7 @@
 # Tipp
 
 115 When should I plan travel vaccinations?
-~ travel vaccinations | vaccinations for holiday | travel jabs when
+~ vaccinations for holiday | travel jabs when
 = Best right after booking, because some need several appointments. All of them should be done two weeks before you leave.
 > Get advice on travel vaccinations | l56
 # Techniker Krankenkasse | https://www.tk.de/techniker/gesundheit-foerdern/impfungen/reiseimpfungen-2010160
@@ -71,7 +71,7 @@
 # Arbeiterkammer Wien | https://wien.arbeiterkammer.at/beratung/konsumentenschutz/reise/unterwegs/fluggastrechte.html
 
 240 Do I get money for a delayed flight?
-~ flight delayed compensation | flight delay | flight cancelled | compensation for flight delay
+~ flight delayed compensation | flight delay | compensation for flight delay
 = In the EU often 250 to 600 euros if you arrive three or more hours late and the airline is at fault. Claim it in writing.
 > Claim compensation from the airline | i3
 # Finanztip | https://www.finanztip.de/fluggastrechte/
@@ -275,7 +275,7 @@
 # Tipp
 
 1990 What do I do if my train is delayed?
-~ train delayed | train delay compensation | refund for late train | missed my connection
+~ train delayed | train delay compensation | refund for late train
 = In the EU you get 25 percent of the price back from 60 minutes' delay at your destination and 50 percent from 120. Claim it from the rail company, usually within three months.
 > Claim compensation for the train | i7
 # Wikipedia | https://de.wikipedia.org/wiki/Fahrgastrechte

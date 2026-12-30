@@ -647,7 +647,7 @@
 # Tipp
 
 535 Was hilft gegen Wespen auf der Terrasse?
-~ wespen vertreiben | wespen am tisch | wespen auf dem balkon | was tun gegen wespen | wespen loswerden | wespennest am haus | wespennest entfernen
+~ wespen vertreiben | wespen am tisch | wespen auf dem balkon | was tun gegen wespen | wespen loswerden | wespennest am haus | wespennest entfernen | wie halte ich wespen fern | wespen fernhalten | wespen beim grillen | wespen vom essen fernhalten
 = Deck Essen und süße Getränke ab, bleib ruhig und puste sie nicht an. Ein Nest darfst du nicht ohne guten Grund zerstören. Stört es sehr, frag einen Fachbetrieb.
 > Fliegengitter prüfen | y05-01
 # Bundesnaturschutzgesetz | https://www.gesetze-im-internet.de/bnatschg_2009/__39.html | DE
@@ -869,7 +869,7 @@
 # Tipp
 
 1113 Was bedeuten die Zahlen am Heizkörper?
-~ heizung stufe 3 wie viel grad | zahlen am thermostat | heizung stufe 3 | heizkörper stufen temperatur | welche stufe heizung | was bedeutet stufe 2 an der heizung | thermostat stufe 3 grad | wie viel grad ist stufe 4 | heizung auf welche stufe stellen | wie stelle ich das thermostat ein | welche stufe muss die heizung für 20 grad haben | welche heizungsstufe für 20 grad
+~ heizung stufe 3 wie viel grad | zahlen am thermostat | heizung stufe 3 | heizkörper stufen temperatur | welche stufe heizung | was bedeutet stufe 2 an der heizung | thermostat stufe 3 grad | wie viel grad ist stufe 4 | heizung auf welche stufe stellen | wie stelle ich das thermostat ein | welche stufe muss die heizung für 20 grad haben | welche heizungsstufe für 20 grad | heizung richtig einstellen | wie stelle ich die heizung richtig ein | heizkörper richtig einstellen
 = Sie stehen für die Raumtemperatur: Stufe 1 sind etwa 12 Grad, Stufe 2 etwa 16, Stufe 3 etwa 20, Stufe 4 etwa 24 und Stufe 5 etwa 28. Auf Stufe 5 wird es nicht schneller warm, nur wärmer.
 > Thermostate richtig einstellen | m12
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940
@@ -1157,7 +1157,7 @@
 # Tipp
 
 1946 Wie werde ich Mäuse in der Wohnung los?
-~ maus in der wohnung | mäuse im haus | mäuse vertreiben | mausefalle köder | mäusekot
+~ maus in der wohnung | mäuse im haus | mäuse vertreiben | mausefalle köder | mäusekot | da ist eine maus in der küche | maus in der küche | mäuse in der küche | ich habe eine maus gesehen | maus im haus was tun
 = Stell Fallen dicht an die Wand, als Köder eignet sich Nuss-Nougat-Creme. Lebensmittel in Dosen, Löcher mit Stahlwolle stopfen. Kot nur feucht mit Handschuhen wegwischen.
 > Mausefallen kontrollieren | d1
 # Tipp
@@ -1181,7 +1181,7 @@
 # Tipp
 
 2003 Mein Pullover ist eingelaufen, was tun?
-~ pullover zu heiß gewaschen | wollpulli geschrumpft | pulli ist plötzlich zu klein | eingelaufene wolle retten | kleidung wieder größer machen | Mein Pullover ist beim Waschen eingelaufen
+~ pullover zu heiß gewaschen | wollpulli geschrumpft | pulli ist plötzlich zu klein | eingelaufene wolle retten | kleidung wieder größer machen | Mein Pullover ist beim Waschen eingelaufen | wolle eingelaufen | wollpullover zu heiß gewaschen
 = Leg ihn etwa 30 Minuten in lauwarmes Wasser mit etwas Haarspülung. Drück ihn aus, zieh ihn vorsichtig in Form und trockne ihn liegend. Stark verfilzte Wolle ist leider nicht zu retten.
 > Pullover in Form ziehen | i1
 # Tipp
@@ -1379,7 +1379,7 @@
 # Tipp
 
 2036 Was mache ich mit einem alten Teppich oder Möbelstück?
-~ altes sofa loswerden | möbel verschenken | schrank entsorgen | kostenlos möbel abholen lassen | möbel spenden
+~ altes sofa loswerden | möbel verschenken | schrank entsorgen | kostenlos möbel abholen lassen | möbel spenden | wie werde ich alte möbel los | altes bett entsorgen
 = Gut erhalten: verschenken über Kleinanzeigen oder an ein Sozialkaufhaus, das oft kostenlos abholt. Kaputt: Sperrmüll anmelden oder zum Wertstoffhof fahren.
 > Möbel abholen lassen | i7
 # Tipp
@@ -1919,7 +1919,7 @@
 # Tipp
 
 3536 Wie finde ich eine Wohnung?
-~ wohnung suchen | wohnungssuche | wohnung mieten | bewerbungsmappe wohnung
+~ wohnungssuche | wohnung mieten | bewerbungsmappe wohnung
 = Suchauftrag in mehreren Portalen einstellen, schnell und persönlich antworten und allen Bekannten Bescheid sagen. Unterlagen bereithalten: Gehaltszettel, Schufa und Ausweis zum Zeigen. Zahl nie Geld vor der Besichtigung.
 > Neue Wohnungen ansehen | d1
 # Tipp
