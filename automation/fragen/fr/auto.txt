@@ -131,7 +131,7 @@
 # Tipp
 
 652 Comment désembuer vite les vitres de la voiture ?
-~ vitres embuées | pare-brise givré | buée dans la voiture | gratter le pare-brise
+~ vitres embuées | pare-brise givré | buée dans la voiture | gratter le pare-brise | comment dégivrer le pare-brise | pare-brise gelé | gratter la glace de la voiture | dégivrer la voiture
 = Mettez la ventilation et la clim sur le pare-brise et sortez les tapis et parapluies mouillés. Dehors, grattez toute la vitre, un petit trou ne suffit pas.
 > Mettre un grattoir dans la voiture | y11-01
 # Tipp
@@ -179,7 +179,7 @@
 # Tipp
 
 1236 Que faire si je me suis trompé de carburant ?
-~ j’ai mis du diesel au lieu d’essence | mauvais carburant | erreur de carburant à la pompe
+~ j’ai mis du diesel au lieu d’essence | erreur de carburant à la pompe | je me suis trompé de carburant, que faire | mauvais carburant | essence dans un diesel | diesel dans une voiture essence
 = Ne démarrez surtout pas et ne mettez pas le contact. Poussez la voiture sur le côté et appelez le dépannage ou un garage, ils videront le réservoir.
 > -
 # Tipp

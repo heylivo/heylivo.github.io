@@ -1229,6 +1229,12 @@
       r = probe(text); k = kind;
       // "Was passiert, wenn ich keine Steuer zahle?" meint nie die eigene Frist "Steuererklärung"
       var world = k === "own" && !missed(r) && WORLD[LANG] && WORLD[LANG].test(simple(text)) && !(window.livoKatalog && livoKatalog.personal && livoKatalog.personal(text));
+      // Eine eigene Frist oder die App ist gefunden, die Bedeutung spricht aber klar für eine Alltagsfrage ("Brauche ich eine Versicherung für meinen Hausrat?")
+      if (!missed(r) && /^(own|about|notice|help:add)$/.test(k) && window.livoKatalog && livoKatalog.urteil && !livoKatalog.said(text)) {
+        var off1 = window.livoOffer, src1 = window.livoSource, ent1 = window.livoEntry, u = livoKatalog.urteil(text, true);
+        if (u) { kind = "katalog"; window.livoGuess = null; speak(null, u); return u; }
+        window.livoOffer = off1; window.livoSource = src1; window.livoEntry = ent1;
+      }
       if (kind === "katalog" && R && !(window.livoKatalog && livoKatalog.said(text))) { // "Geht das auch mit Essig?" - was wörtlich im Katalog steht, passt immer
         var stray = window.livoEntry, else1 = R.off(text, stray);
         if (else1) { var better = R.ref(text); window.livoGuess = null; if (!better) { kind = "help:miss"; window.livoOffer = null; } speak(null, better || else1); return better || else1; }
@@ -1271,6 +1277,7 @@
         for (i = 0; i < words.length; i++) { lastAsk = ask0; r = probe(words[i]); if (!missed(r) && /^(katalog|wissen|calc|land)$/.test(kind)) return done(r); }
         for (i = 0; i < words.length && window.livoKatalog && livoKatalog.close; i++) { r = livoKatalog.close(words[i]); if (r) { kind = "katalog"; window.livoGuess = null; speak(null, r); return r; } }
       }
+      if (window.livoKatalog && livoKatalog.urteil && !world && (r = livoKatalog.urteil(text))) { ++askNo; kind = "katalog"; window.livoGuess = null; speak(null, r); return r; } // Bewertung statt Rückfrage
       found = V.tongue(text);
       if (found && typeof LOCALES !== "undefined") { var o = other(found, text, spoken); if (o) return o; }
       // Frage zu heylivo selbst: lieber die ähnlichste Antwort über die App als "Das weiß ich nicht"
@@ -1335,8 +1342,12 @@
   };
   function umform(text) {
     var s = simple(text).replace(/[?¿!;,.:'’`´-]/g, " ").replace(/\s+/g, " ").trim(), r = (UMFORM[LANG] || []).filter(function (x) { return x[0].test(s); })[0];
+    if (!r && AMT_WORT.test(" " + s + " ") && JETZT.test(" " + s + " ")) return (" " + s + " ").replace(JETZT, " ").trim();
     return r ? s.replace(r[0], r[1]) : text;
   }
+  // "Wer ist der heutige Bundeskanzler?" wie "Wer ist der Bundeskanzler?" (alle zehn Sprachen, 30.12.2026)
+  var JETZT = / (?:heutig\S*|aktuell\S*|derzeitig\S*|jetzig\S*|gegenwartig\S*|momentan\S*|current|present|today s|σημεριν\S*|τωριν\S*|νυν|actual|actuelle?|attuale|huidige?|obecn\S*|aktualn\S*|atual|simdiki|mevcut)(?= )/;
+  var AMT_WORT = / (?:\S*kanzler\S*|\S*prasident\S*|papst|konig\S*|\S*minister\S*|president\S*|pope|king|queen|chancellor|premier\S*|προεδρ\S*|πρωθυπουργ\S*|παπασ|βασιλ\S*|καγκελαρ\S*|papa|rey|canciller|roi|pape|chancelier\S*|cancelliere|paus|koning|kanselier|bondskanselier|prezydent\S*|papiez\S*|krol\S*|kanclerz\S*|rei|chanceler|cumhurbaskan\S*|basbakan\S*|sansolye\S*|kral\S*) /;
   // Griechische Namenstage mit festem Datum: "Πότε γιορτάζει ο Νίκος;" (ein eingetragener Termin mit dem Namen geht vor)
   var NT = "νικο:6.12 κωστα,κωνσταντιν,ελεν,λενα:21.5 γιανν,ιωανν:7.1 μαρια,παναγιωτ,δεσποιν:15.8 δημητρ,μητσο:26.10 κατεριν,αικατεριν:25.11 σπυρ:12.12 βασιλ:1.1 αντων:17.1 θαναση,αθανασ:18.1 στελιο,στυλιαν:26.11 ανδρεα,αντρεα:30.11 χρηστο,χριστιν:25.12 στεφαν:27.12 πετρο,παυλ:29.6 αποστολ:30.6 ηλια:20.7 παρασκευ,βουλα:26.7 σωτηρ:6.8 αλεξανδρ,αλεξη:30.8 σταυρο:14.9 σοφια,ελπιδα,αγαπη:17.9 μιχαλ,αγγελ,γαβριηλ,σταματ:8.11 χαραλαμπ,μπαμπη,χαρη:10.2 ειρην:5.5 φωτη,φωτειν:6.1 βαγγελ,ευαγγελ:25.3 μαριν:17.7 αννα:25.7 βαρβαρ:4.12 λευτερη,ελευθερ:15.12 μηνα:11.11 νεκταρ:9.11 λουκα:18.10 κυριακ:7.7 ματθαι:16.11 φανουρ:27.8 μαρκο:25.4".split(" ");
   function namenstag(s) {
@@ -1418,6 +1429,9 @@
     if (want && want.t) { ++askNo; kind = want.nr ? "about" : "help:" + want.k; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, want.t); return want.t; }
     // Nachfrage zu einer Antwort aus dem Fragenkatalog: "Und bei Katzen?", "Und wie oft?"
     // "Gehört Bremen zu Deutschland?", "Ist Lyon in Frankreich?" (wo.js) - vor dem Länderwissen ("Liegt Kreta in Griechenland?")
+    var gegend = null; // Bundesstaaten und Provinzen anderer Länder, Herkunft von Speisen (region.js)
+    try { gegend = force && askMode && !noWay && window.livoRegion && !(window.livoKatalog && livoKatalog.said(text)) ? livoRegion(text) : null; } catch (e) { gegend = null; }
+    if (gegend) { ++askNo; kind = "calc"; lastAsk = { text: text, at: Date.now(), w: false }; speak(null, gegend); return gegend; }
     var wo = null, fest = false; // "Wo ist der Kreml?" steht wörtlich im Katalog: nicht erst einen Ort mit ähnlichem Namen suchen
     try { fest = force && askMode && !!window.livoKatalog && livoKatalog.said(text) && /^(?:wo|where|που|donde|ou|dove|waar|gdzie|onde) |nerede/.test(simple(text)); } catch (e) { fest = false; }
     if (fest) noWay = true;

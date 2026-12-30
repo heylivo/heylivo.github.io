@@ -236,6 +236,7 @@
       return { text: t.replace("{y}", ok === null ? "" : (ok ? C[l].yes : C[l].no) + (l === "el" ? ". " : ", ")).replace("{a}", up(p.n)).replace("{b}", up(q.n)) };
     }).catch(function () { return null; }) };
   }
+  root.livoWoSay = function (n, o) { return fill(T[L()].w || "{p}: {c}", n, o); }; // region.js: "Florida is in the USA."
   root.livoWoAdj = adjective; root.livoWoOther = other;
   root.livoWoTest = { near: table(NEAR), flag: table(FLAG), adj: ADJ, iso: ADJ_ISO };
   root.livoWo = function (text, after) {

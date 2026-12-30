@@ -131,7 +131,7 @@
 # Tipp
 
 652 Araba camının buğusu nasıl hızlı gider?
-~ camlar buğulanıyor | ön cam buzlu | araba camı buharı
+~ camlar buğulanıyor | ön cam buzlu | araba camı buharı | arabanın camındaki buzu nasıl çözerim | buzlanmış ön cam | araba camı buz çözme | camdan buz kazımak
 = Havayı ve klimayı cama ver, ıslak paspas ve şemsiyeyi çıkar. Dışarıdaki buzu tamamen kazı, küçük bir delik yetmez.
 > Kazıyıcıyı arabaya koy | y11-01
 # Tipp
@@ -179,7 +179,7 @@
 # Tipp
 
 1236 Yanlış yakıt aldıysam ne yapmalıyım?
-~ dizele benzin koydum | yanlışlıkla mazot koydum | benzinlikte yanlış yakıt
+~ dizele benzin koydum | yanlışlıkla mazot koydum | benzinlikte yanlış yakıt | yanlış yakıt aldım, ne yapmalıyım | yanlış yakıt | dizel arabaya benzin | benzinli arabaya mazot
 = Motoru kesinlikle çalıştırma, kontağı da açma. Arabayı kenara ittir ve yol yardımını ya da servisi ara, onlar depoyu boşaltır.
 > -
 # Tipp

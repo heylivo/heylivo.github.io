@@ -725,7 +725,7 @@
 # Tipp
 
 494 Should I wash mushrooms?
-~ wash mushrooms | clean mushrooms | rinse mushrooms
+~ clean mushrooms | rinse mushrooms
 = Better just wipe them with a brush or cloth, because they soak up water. If they're very sandy, rinse them very briefly.
 > Buy mushrooms | i2
 # Tipp

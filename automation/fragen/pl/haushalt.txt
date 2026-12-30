@@ -593,7 +593,7 @@
 # Tipp
 
 527 Jak oszczędzać na ogrzewaniu?
-~ drogie ogrzewanie | niższy rachunek za ogrzewanie | koszty ogrzewania
+~ drogie ogrzewanie | niższy rachunek za ogrzewanie | koszty ogrzewania | oszczędzanie na ogrzewaniu | niższe rachunki za ogrzewanie | jak płacić mniej za ogrzewanie
 = Jeden stopień mniej oszczędza około 6 procent energii. Wietrz krótko zamiast uchylać okno, nic nie stawiaj przed kaloryferem i na noc zamykaj rolety.
 > Sprawdzić ogrzewanie | y10-01
 # Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892
@@ -1337,7 +1337,7 @@
 # Tipp
 
 2031 Jak sprawić, by patelnia znów nie przywierała?
-~ wszystko przywiera do patelni | wypalanie patelni żeliwnej | patelnia przypala
+~ wszystko przywiera do patelni | patelnia przypala
 = Żelazo i żeliwo wypal od nowa: natrzyj cienko olejem i mocno rozgrzej, aż przestanie dymić. Porysowaną patelnię z powłoką lepiej wymień. Przy stali najpierw rozgrzej patelnię, potem tłuszcz.
 > Wypalić patelnię | i7
 # Tipp

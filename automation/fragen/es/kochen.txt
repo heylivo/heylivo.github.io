@@ -725,7 +725,7 @@
 # Tipp
 
 494 ¿Hay que lavar los champiñones?
-~ limpiar setas | lavar setas
+~ limpiar setas
 = Mejor solo con un cepillo o un paño, porque absorben agua. Si tienen mucha arena, acláralos muy poco.
 > Comprar champiñones | i2
 # Tipp

@@ -131,7 +131,7 @@
 # Tipp
 
 652 Como desembacio depressa os vidros do carro?
-~ vidros embaciados | para-brisas com gelo | tirar o embaciado do carro
+~ vidros embaciados | tirar o embaciado do carro | como tiro o gelo do para-brisas | para-brisas com gelo | descongelar o para-brisas | raspar gelo do carro
 = Dirija o ar e o ar condicionado ao vidro e tire tapetes e guarda-chuvas molhados. Raspe todo o gelo por fora, um buraquinho não chega.
 > Pôr o raspador no carro | y11-01
 # Tipp
@@ -179,7 +179,7 @@
 # Tipp
 
 1236 O que faço se abasteci com o combustível errado?
-~ pus gasolina num diesel | meti gasóleo por engano | enganei-me na bomba de gasolina
+~ pus gasolina num diesel | meti gasóleo por engano | enganei-me na bomba de gasolina | pus o combustível errado, e agora | combustível errado | gasolina num carro a gasóleo | gasóleo num carro a gasolina
 = Não ligue o motor de maneira nenhuma nem dê à chave. Empurre o carro para o lado e ligue para a assistência ou uma oficina, eles esvaziam o depósito.
 > -
 # Tipp

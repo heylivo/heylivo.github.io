@@ -819,6 +819,7 @@ function showVoice(ask) {
   // Server-Stimme schon aufwecken, während man spricht - sonst kommt die erste Antwort mit der Browser-Stimme
   if (ask && typeof livoWarm === "function") livoWarm();
   if (ask && window.livoLand) livoLand.load(); // Länderwissen (laender.js)
+  if (ask && window.livoRegion) livoRegion.load(LANG); // Bundesstaaten, Provinzen, Herkunft von Speisen (region.js)
   if (ask && window.livoWortschatz) livoWortschatz.load(LANG); // deutscher Wortschatz (wortschatz.js)
   if (ask && window.livoMl) livoMl.load(); // Bedeutungssuche (ml.js)
   if (ask && window.livoWelt) livoWelt.load(LANG); // Personen, Flüsse, Filme ... (welt.js)

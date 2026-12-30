@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 150; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 151; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -863,7 +863,36 @@
     if (c[b].bad || c[b].x[1] < P_WORD || c[b].x[15] < P_MEAN) return null;
     return free(c[b].e) ? { e: c[b].e, p: p[b], say: !(T && T.cost) && covers(text, c[b].e) && known >= (raw[b] < P_SAY ? 0.9 : 0.6) && /* nur dank Vorwissen sicher genug: dann müssen alle wichtigen Wörter passen */ p[b] >= (c[b].e.g === "gesundheit" ? P_HEALTH : P_SAY), ask: raw[b] >= P_ASK } : null;
   }
+  // Bewertung mehrerer Kandidaten (urteil): S Bedeutung, K Wörter, R wichtigstes Wort vorhanden, L Anteil an den Nächsten, F Fragetyp, V Widerspruch
+  function merk(text) {
+    var l = lang(), d = data[l], m = root.livoMl && livoMl.get(text), T, q, sum = 0, top = 0;
+    if (!d || !m || !m.near || !m.near.length) return [];
+    if (!d.nr) { d.nr = {}; d.list.forEach(function (y) { d.nr[y.r.i] = y; }); }
+    T = typesOf(text, l); q = queryWords(text, l, d);
+    q.forEach(function (x) { var g = weight(d, d.index[x] ? x : ""); sum += g; top = Math.max(top, g); });
+    return m.near.slice(0, 5).filter(function (n) { return d.nr[n[0]]; }).map(function (n) {
+      var e = d.nr[n[0]], k = 0, r = 1, K = Object.keys(e.types), miss = [];
+      q.forEach(function (x) { var g = weight(d, d.index[x] ? x : ""); if (e.all[x]) k += g * (e.all[x] === 1 ? 1 : 0.7); else { miss.push(x); if (g >= top * 0.98) r = 0; } });
+      return { i: n[0], e: e.r, S: n[1], S2: n[2], L: n[3], K: sum ? k / sum : 0, R: r, F: !T || !K.length ? 0 : K.some(function (x) { return T[x]; }) ? 1 : -1, V: unitOk(text, e.r) && pairOk(text, e.r) ? 0 : 1, C: covers(text, e.r) ? 1 : 0, miss: miss };
+    });
+  }
+  // Urteil über den besten Kandidaten (30.12.2026): Q = Summe der Teilwerte, ein Widerspruch schließt ganz aus (kein Punktabzug).
+  // Gewichte und Schwellen an frei formulierten Fragen gemessen (frag-livo-werkzeug/wuerfel). strict = gegen eine andere fertige Antwort.
+  var Q_SAY = 0.62, Q_HEALTH = 0.66, Q_AGAINST = 0.64;
+  function urteil(text, strict) {
+    var l = lang(), s = simple(text), x = L[l] && s.split(" ").length > 2 && merk(text)[0], T, q;
+    if (!x || x.e.g === "heylivo" || L[l].never.test(s)) return null;
+    T = typesOf(text, l) || {};
+    if ((T.when || T.long) && (strict || L[l].mine.test(s) || L[l].own.test(s))) return null; // eigene Fristen gehen vor
+    if (L[l].own.test(s) && strict) return null;
+    if (x.V || x.F < 0 || !x.C || (T.cost && x.F < 1)) return null; // anderes Ding, andere Frageart
+    if (!x.R && x.K < 0.63 && !(x.S >= 0.8 && x.L >= 0.8)) return null; // das wichtigste Wort fehlt: "Pferd" ist nicht "Hund"
+    q = 0.45 * x.S + 0.25 * x.K + 0.3 * x.L;
+    return q >= (strict ? Q_AGAINST : x.e.g === "gesundheit" ? Q_HEALTH : Q_SAY) && free(x.e) ? { e: x.e, q: q } : null;
+  }
   root.livoKatalog = {
+    merk: merk,
+    urteil: function (text, strict) { var u = urteil(text, strict); return u ? give(u.e) : null; },
     near: near,
     known: function (w) { var l = lang(), d = data[l]; return !!(d && vocabOf(l, d)[w]); }, // richtig geschrieben: "Passwort" ist kein Tippfehler von "Passport"
     load: load,
