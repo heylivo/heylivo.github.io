@@ -12363,3 +12363,255 @@
 = 800 złotych miesięcznie na każde dziecko do 18 lat, bez względu na dochód. Wniosek składasz przez internet w ZUS, od lutego na okres od czerwca. Złóż go do końca kwietnia, by nie było przerwy.
 > -
 # ZUS | https://www.zus.pl
+
+1626 Jaki odstęp trzeba zachować podczas jazdy?
+~ bezpieczny odstęp | odstęp między samochodami | jaki odstęp na autostradzie | odległość od poprzedzającego samochodu
+= Na autostradzie i ekspresówce w Polsce co najmniej połowa prędkości w metrach: przy 120 km/h to 60 metrów. Poza nimi licz dwie sekundy, a na mokrym dwa razy więcej.
+> -
+# gov.pl | https://www.gov.pl
+
+67 Jaki bieżnik muszą mieć opony?
+~ minimalna głębokość bieżnika | kiedy wymienić opony | bieżnik opony ile mm
+= W Polsce co najmniej 1,6 milimetra. Dla bezpieczeństwa letnie zmień już przy 3, a zimowe przy 4 milimetrach. W rowkach są małe znaczniki zużycia: gdy guma się z nimi zrówna, opona się skończyła.
+> -
+# gov.pl | https://www.gov.pl
+
+1250 Czy można używać telefonu za kierownicą?
+~ telefon za kierownicą | mandat za telefon | telefon na czerwonym świetle | rozmowa przez telefon podczas jazdy
+= W Polsce nie wolno trzymać telefonu w ręku: 500 zł i 12 punktów, także na czerwonym świetle. Zestaw głośnomówiący i telefon w uchwycie są dozwolone.
+> -
+# gov.pl | https://www.gov.pl
+
+4163 Kiedy dziecko może siedzieć z przodu?
+~ dziecko na przednim siedzeniu | od ilu lat dziecko może siedzieć z przodu | do kiedy fotelik jest obowiązkowy
+= W Polsce może siedzieć z przodu w odpowiednim foteliku, który jest obowiązkowy do 150 centymetrów wzrostu. Fotelik tyłem do jazdy tylko przy wyłączonej poduszce. Z tyłu jest bezpieczniej.
+> -
+# gov.pl | https://www.gov.pl
+
+1300 Jak zrobić korytarz życia?
+~ korytarz życia | karetka za mną | jak przepuścić karetkę
+= Lewy pas zjeżdża do lewej, wszystkie pozostałe do prawej. W Polsce to obowiązek. Zrób miejsce już wtedy, gdy ruch zwalnia, i nie jedź za karetką.
+> -
+# gov.pl | https://www.gov.pl
+
+2489 Kto ma pierwszeństwo na rondzie?
+~ pierwszeństwo na rondzie | kierunkowskaz na rondzie | jak jeździć po rondzie
+= Ze znakiem „ustąp pierwszeństwa” ci, którzy już są na rondzie, a tak jest prawie wszędzie. Bez niego pierwszeństwo mają wjeżdżający z prawej. Przy zjeździe włącz prawy kierunkowskaz.
+> -
+# gov.pl | https://www.gov.pl
+
+3377 Czy kask na rower jest obowiązkowy?
+~ kask rowerowy obowiązkowy | jazda na rowerze bez kasku | kask na hulajnogę | kask dla dziecka na rower
+= W Polsce od 3 czerwca 2026 tak, ale tylko do 16. roku życia, na rowerze i hulajnodze elektrycznej. Dorosłym jest bardzo zalecany, bo dobrze chroni głowę.
+> -
+# gov.pl | https://www.gov.pl/web/infrastruktura/obowiazkowe-kaski-ochronne-dla-dzieci-do-16-roku-zycia
+
+2158 Kiedy jechać na SOR?
+~ kiedy na sor | sor czy lekarz rodzinny | nocna i świąteczna opieka zdrowotna
+= Przy ciężkim urazie, silnym bólu, bólu w klatce piersiowej lub duszności. Przy zagrożeniu życia dzwoń pod 112 lub 999. Z lżejszą sprawą idź w nocy i święta do nocnej opieki zdrowotnej.
+> -
+# pacjent.gov.pl | https://pacjent.gov.pl
+
+747 Jak dostać zwolnienie lekarskie?
+~ l4 | zwolnienie lekarskie | e-zla | jestem chory i nie mogę iść do pracy
+= Daj znać pracodawcy najpóźniej drugiego dnia i idź do lekarza, możliwa jest też teleporada. e-ZLA trafia samo do ZUS i pracodawcy, nie musisz nic zanosić.
+> -
+# ZUS | https://www.zus.pl
+
+701 Ile kosztuje znaczek na list?
+~ znaczek na list cena | ile kosztuje wysłanie listu | cena znaczka
+= To zależy od wagi, rozmiaru, kraju i tego, czy list jest priorytetowy. Aktualny cennik ma Poczta Polska na poczta-polska.pl, znaczek kupisz też online.
+> -
+# Poczta Polska | https://www.poczta-polska.pl
+
+301 Jak przekierować pocztę na nowy adres?
+~ przekierowanie poczty | dosyłanie przesyłek | listy na nowy adres
+= Złóż na Poczcie Polskiej zlecenie dosyłania przesyłek na nowy adres. O przeprowadzce powiadom też sam bank, dostawcę prądu i ubezpieczyciela.
+> -
+# Poczta Polska | https://www.poczta-polska.pl
+
+294 Jak dostać zaświadczenie o niekaralności?
+~ zaświadczenie o niekaralności | krk | krajowy rejestr karny
+= Przez internet w systemie e-KRK z profilem zaufanym, zwykle szybko, albo w punkcie KRK przy sądzie. Zaświadczenie online kosztuje trochę mniej niż papierowe.
+> -
+# gov.pl | https://www.gov.pl
+
+5394 Jak zmienić lekarza rodzinnego?
+~ zmiana lekarza rodzinnego | zmiana przychodni | deklaracja poz | jak wybrać lekarza rodzinnego
+= Złóż nową deklarację wyboru na Internetowym Koncie Pacjenta, w aplikacji mojeIKP albo w przychodni. Dwa razy w roku jest to bezpłatne, starej przychodni nie musisz zawiadamiać.
+> -
+# pacjent.gov.pl | https://pacjent.gov.pl
+
+5395 Jak wyrobić kartę EKUZ?
+~ ekuz | karta ekuz | europejska karta ubezpieczenia zdrowotnego | jak dostać ekuz
+= Za darmo w NFZ: przez Internetowe Konto Pacjenta, aplikację mojeIKP albo w oddziale. Działa w całej UE w publicznej opiece, ale nie zastępuje ubezpieczenia turystycznego.
+> -
+# NFZ | https://www.nfz.gov.pl
+
+5396 Ile kosztuje wysłanie paczki?
+~ ile kosztuje paczka | cena wysłania paczki | tania wysyłka paczki | paczkomat cena
+= Zależy od rozmiaru, wagi i kraju. Najtaniej wychodzi zwykle paczkomat lub punkt odbioru, kurier pod drzwi jest droższy. Porównaj InPost, Orlen Paczkę i Pocztę Polską w internecie.
+> -
+# Tipp
+
+5397 Kiedy zaczynają się wyprzedaże?
+~ wyprzedaże zimowe | wyprzedaże letnie | kiedy są wyprzedaże
+= W Polsce sklepy same wybierają termin. Zimowe zwykle ruszają zaraz po świętach i trwają do lutego, letnie zaczynają się w drugiej połowie czerwca.
+> -
+# Tipp
+
+751 Kto mi pomoże, gdy jest mi bardzo źle psychicznie?
+~ nie chcę żyć | nie chcę już żyć | chcę umrzeć | nie daję już rady | myśli samobójcze | chcę się zabić | telefon zaufania | potrzebuję z kimś porozmawiać | chcę ze sobą skończyć | chcę popełnić samobójstwo | mam myśli samobójcze | myślę o samobójstwie | nie chce mi się żyć | życie nie ma sensu | nie mam siły żyć | mój przyjaciel chce się zabić | już nie mogę
+= Przykro mi, że tak się czujesz. Są ludzie, którzy cię teraz wysłuchają. W Polsce dzwoń dzień i noc, bezpłatnie: 116 123 albo 800 70 2222. Jeśli grozi ci niebezpieczeństwo, dzwoń od razu pod 112.
+> -
+# gov.pl | https://www.gov.pl/web/cyfryzacja/infolinia-116-123--pierwsza-pomoc-psychologiczna-w-zasiegu-telefonu-i-internetu2
+
+752 Gdzie szukać pomocy przy przemocy w domu?
+~ przemoc domowa | mąż mnie bije | partner mnie bije | chłopak mnie bije | niebieska linia | jestem bita | mąż mnie uderzył | żona mnie bije | mój były mi grozi | boję się męża | jestem ofiarą przemocy
+= To nie twoja wina i możesz dostać pomoc. W Polsce dzwoń na Niebieską Linię, 800 120 002, dzień i noc, bezpłatnie. Jeśli coś ci teraz grozi, dzwoń od razu pod 112.
+> -
+# Niebieska Linia | https://www.niebieskalinia.info
+
+1087 Dostałem rachunek, ale nic nie zamawiałem, co robić?
+~ rachunek za coś czego nie zamówiłem | nieznana faktura | fałszywa faktura | czy muszę zapłacić błędną fakturę
+= Nie płać i nie klikaj w linki. Odpisz, że nic nie zamawiałeś, i zachowaj kopię. Jeśli przyjdzie nakaz zapłaty z sądu, masz tylko dwa tygodnie na sprzeciw.
+> -
+# Tipp
+
+995 Zwolnili mnie z pracy, co teraz?
+~ zostałem zwolniony | straciłem pracę | wypowiedzenie od pracodawcy | termin odwołania od wypowiedzenia
+= W Polsce masz 21 dni na odwołanie do sądu pracy. Zarejestruj się w urzędzie pracy, najlepiej online, bo zasiłek liczy się od rejestracji. Sprawdź świadectwo pracy.
+> -
+# gov.pl | https://www.gov.pl
+
+991 Ile trwa przerwa w pracy?
+~ przerwa w pracy | ile minut przerwy w pracy | przerwa w pracy 8 godzin
+= W Polsce 15 minut, gdy pracujesz co najmniej 6 godzin dziennie, przy ponad 9 godzinach druga taka sama. Są płatne. Przy pracy przy ekranie masz też 5 minut co godzinę.
+> -
+# PIP | https://www.pip.gov.pl
+
+989 Czy urlop przepada na koniec roku?
+~ zaległy urlop | do kiedy wykorzystać zaległy urlop | urlop na następny rok
+= Nie. W Polsce zaległy urlop wykorzystaj do 30 września następnego roku. Sam urlop przedawnia się dopiero po trzech latach.
+> -
+# PIP | https://www.pip.gov.pl
+
+1276 Czy właściciel może wejść do wynajmowanego mieszkania?
+~ właściciel wchodzi do mieszkania | właściciel mieszkania ma klucze | wizyta właściciela mieszkania
+= Nie bez twojej zgody, nawet jeśli ma klucze. Wizytę trzeba umówić. Wyjątkiem jest awaria, na przykład zalanie, a gdy cię nie ma, wchodzi się w obecności policji lub straży.
+> -
+# Tipp
+
+1278 Nie działa ogrzewanie w wynajmowanym mieszkaniu, co robić?
+~ zepsute ogrzewanie wynajem | brak ciepłej wody wynajem | kto płaci za naprawę pieca | właściciel nie naprawia ogrzewania
+= Od razu zgłoś to właścicielowi, także na piśmie. Naprawa instalacji i pieca to jego sprawa. W bloku zadzwoń też do administracji lub pogotowia ciepłowniczego pod 993.
+> -
+# Tipp
+
+1279 Kto płaci za pleśń w mieszkaniu?
+~ pleśń w wynajmowanym mieszkaniu | grzyb na ścianie kto płaci | pleśń właściciel czy najemca
+= Jeśli to przeciek lub zła izolacja, właściciel. Jeśli za mało wietrzysz, zwykle ty. Zgłoś to od razu na piśmie i zrób zdjęcia.
+> -
+# Tipp
+
+3370 Czy mogę trzymać zwierzę w wynajmowanym mieszkaniu?
+~ zwierzę w wynajmowanym mieszkaniu | właściciel nie zgadza się na psa | pies w wynajmowanym mieszkaniu
+= Sprawdź umowę, właściciel może tego zakazać. Jeśli nic w niej nie ma, i tak zapytaj wcześniej i zapisz zgodę na piśmie. Za szkody odpowiadasz ty.
+> -
+# Tipp
+
+1956 Jak zarejestrować noworodka?
+~ zgłoszenie urodzenia dziecka | akt urodzenia dziecka termin | co załatwić po urodzeniu dziecka
+= W Polsce masz 21 dni, online na gov.pl albo w urzędzie stanu cywilnego. PESEL i meldunek dostaniesz przy okazji. Potem złóż wniosek o 800 plus i zgłoś dziecko do ubezpieczenia.
+> -
+# gov.pl | https://www.gov.pl
+
+3748 Zgubiłem prawo jazdy, co robić?
+~ zgubione prawo jazdy | skradzione prawo jazdy | wtórnik prawa jazdy
+= Zgłoś to w wydziale komunikacji i złóż wniosek o wtórnik. Kradzież zgłoś najpierw policji. W Polsce możesz jeździć bez dokumentu przy sobie, masz go też w mObywatelu.
+> -
+# gov.pl | https://www.gov.pl
+
+4080 Jak zrezygnować z Netflixa?
+~ anulować netflix | rezygnacja z netflixa | jak anulować subskrypcję netflix
+= Zaloguj się na Netflixie w przeglądarce, otwórz konto i wybierz „Anuluj członkostwo”. Samo usunięcie aplikacji nie wystarczy. Oglądać możesz do końca opłaconego miesiąca.
+> -
+# Tipp
+
+4089 Jak zrobić stek na grillu?
+~ stek z grilla | ile grillować stek | wołowina z grilla
+= Wyjmij go z lodówki 30 minut wcześniej. Grilluj na dużym ogniu po 2–3 minuty z każdej strony. Potem niech odpocznie 5 minut i dopiero wtedy krój.
+> -
+# Tipp
+
+1020 Czy trzeba płacić abonament RTV?
+~ abonament rtv | ile wynosi abonament rtv | kto nie płaci abonamentu rtv
+= W Polsce tak, jeśli masz telewizor lub radio gotowe do odbioru. Od 75 lat nie trzeba, w niektórych przypadkach już od 60. Opłatę i zwolnienie załatwisz na poczcie.
+> -
+# Poczta Polska | https://www.poczta-polska.pl
+
+3378 Czy można spać w samochodzie?
+~ spanie w samochodzie | nocleg w samochodzie | nocowanie w aucie na parkingu
+= W Polsce tak, jeśli auto stoi tam, gdzie wolno parkować. Do lasu nie wjeżdżaj poza wyznaczone miejsca. Nigdy nie śpij przy włączonym silniku, spaliny są śmiertelnie groźne.
+> -
+# Tipp
+
+3367 Kto dziedziczy bez testamentu?
+~ spadek bez testamentu | dziedziczenie ustawowe | śmierć bez testamentu
+= W Polsce najpierw małżonek i dzieci po równo, przy czym małżonek dostaje co najmniej jedną czwartą. Bez dzieci małżonek z rodzicami zmarłego. Partner bez ślubu nie dziedziczy.
+> -
+# gov.pl | https://www.gov.pl
+
+3733 Jak stwierdzić nabycie spadku?
+~ stwierdzenie nabycia spadku | akt poświadczenia dziedziczenia | jak udowodnić że jestem spadkobiercą
+= U notariusza, jeśli wszyscy spadkobiercy przyjdą razem, albo w sądzie. Potem zgłoś spadek w urzędzie skarbowym w 6 miesięcy, najbliższa rodzina zwykle nic nie płaci.
+> -
+# gov.pl | https://www.gov.pl
+
+3698 Gdzie wyrzucić stłuczone lustro?
+~ stłuczone lustro gdzie wyrzucić | potłuczone szkło śmieci | lustro segregacja
+= Nie do pojemnika na szkło, bo lustro ma warstwę metalu. Zawiń kawałki w gazetę i wrzuć do zmieszanych. Duże lustro zawieź do PSZOK-u.
+> -
+# Tipp
+
+5398 Co zrobić ze starą lodówką?
+~ oddać starą lodówkę | wyrzucić starą pralkę | gdzie oddać stare agd
+= Sklep zabierze ją bezpłatnie, gdy przywiezie nową, zgłoś to przy zamówieniu. Możesz też zawieźć ją do PSZOK-u lub zamówić odbiór elektrośmieci. Nie stawiaj jej przy śmietniku.
+> -
+# Tipp
+
+4198 Co kupić teściowej?
+~ prezent dla teściowej | prezent dla teścia | co kupić teściom
+= Coś osobistego zawsze się podoba: rodzinne zdjęcie w ramce, roślina, wspólny obiad albo wycieczka. Jeśli nie wiesz, zapytaj partnera, o czym ostatnio mówiła.
+> -
+# Tipp
+
+5406 Co to jest NFZ?
+~ nfz | narodowy fundusz zdrowia | czy jestem ubezpieczony w nfz | jak sprawdzić ubezpieczenie
+= Narodowy Fundusz Zdrowia, płaci w Polsce za leczenie z ubezpieczenia. Czy jesteś ubezpieczony, sprawdzisz na Internetowym Koncie Pacjenta: zielony kolor znaczy, że tak.
+> -
+# NFZ | https://www.nfz.gov.pl
+
+5407 Kiedy jest Dzień Babci?
+~ dzień babci | dzień dziadka | kiedy dzień babci i dziadka
+= Dzień Babci jest zawsze 21 stycznia, a Dzień Dziadka dzień później, 22 stycznia. Laurka od wnuków albo wspólna kawa ucieszą najbardziej.
+> -
+# Tipp
+
+1952 Jak zarejestrować samochód?
+~ rejestracja samochodu | przerejestrowanie auta | rejestracja auta termin
+= W Polsce w wydziale komunikacji w ciągu 30 dni od zakupu, z umową, dowodem rejestracyjnym i polisą OC. Od kupna używanego auta od osoby prywatnej zapłać też szybko podatek PCC, 2 procent.
+> -
+# gov.pl | https://www.gov.pl
+
+3565 Co oznacza syrena?
+~ syrena alarmowa | alert rcb | dźwięk syreny co oznacza | dlaczego wyje syrena
+= Dźwięk modulowany przez trzy minuty to alarm: wejdź do budynku, włącz radio i czytaj Alert RCB. Ciągły ton przez trzy minuty odwołuje alarm. Często to tylko test lub rocznica.
+> -
+# RCB | https://www.gov.pl/web/rcb
+
+5416 Rodzice mnie biją, kto mi pomoże?
+~ mama mnie bije | tata mnie bije | rodzice mnie biją | telefon zaufania dla dzieci | boję się ojca
+= To nie twoja wina, nikomu nie wolno cię bić. W Polsce dzwoń pod 116 111, dzień i noc, bezpłatnie i anonimowo. Jeśli coś ci teraz grozi, dzwoń od razu pod 112.
+> -
+# 116 111 | https://116111.pl

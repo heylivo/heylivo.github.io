@@ -11,7 +11,7 @@
 # Sparkasse | https://www.sparkasse.de/service/karte-sperren.html
 
 63 ¿Cuánta agua se bebe al día?
-~ cuántos litros de agua | beber suficiente | bebo muy poca agua
+~ cuántos litros de agua | beber suficiente | bebo muy poca agua | cuánta agua tengo que beber al día | cuánta agua hay que beber
 = Un adulto sano, más o menos 1,5 litros al día. Con calor y deporte necesitas más.
 > Beber agua | d1
 # AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
@@ -131,7 +131,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/fieber-bei-kindern.html
 
 707 ¿Qué ayuda contra el dolor de garganta?
-~ me duele la garganta | garganta irritada | me duele al tragar
+~ me duele la garganta | garganta irritada | me duele al tragar | me duele la garganta qué puedo tomar | qué tomar para la garganta
 = Casi siempre se va con el resfriado en una o dos semanas. El té templado sienta bien a muchos, con dolor fuerte pueden ayudar ibuprofeno o paracetamol. Si empeora, ve al médico.
 > Pensar en ir al médico | i7
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html
@@ -725,7 +725,7 @@
 # gesund.bund.de | https://gesund.bund.de/karpaltunnelsyndrom
 
 1667 ¿Cómo dejo de fumar?
-~ quiero dejar el tabaco | ganas de fumar | parches de nicotina
+~ quiero dejar el tabaco | ganas de fumar | parches de nicotina | quiero dejar de fumar | no quiero fumar más
 = Fija un día y tira entonces todo lo que te lo recuerde. Los parches o chicles de nicotina alivian la abstinencia. Con ayuda sale más a menudo, pregunta al médico o a tu seguro por un curso.
 > Dejar de fumar | i7
 # gesund.bund.de | https://gesund.bund.de/rauchen

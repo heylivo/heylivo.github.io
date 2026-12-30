@@ -395,7 +395,7 @@
 # Tipp
 
 414 Wat doe ik bij een stroomstoring?
-~ stroom uitgevallen | geen stroom | licht doet het niet in hele huis
+~ stroom uitgevallen | geen stroom | licht doet het niet in hele huis | wat doe ik als de stroom uitvalt | stroom uitvalt | de stroom is uitgevallen
 = Kijk eerst in de meterkast en of de buren ook geen licht hebben. Is de hele straat donker, bel dan de netbeheerder.
 > Zaklamp controleren | m6
 # Tipp
@@ -659,7 +659,7 @@
 # Tipp
 
 539 Waar denk ik aan bij een verhuizing?
-~ ik ga verhuizen | verhuizing regelen
+~ ik ga verhuizen | verhuizing regelen | hoe organiseer ik een verhuizing | verhuizing organiseren | hoe plan ik een verhuizing
 = Zeg de oude woning op tijd op, regel hulp en een busje, informeer stroom, internet en bank en geef je nieuwe adres door aan de gemeente. Laat de post doorsturen.
 > Verhuizing plannen | l28
 # Tipp

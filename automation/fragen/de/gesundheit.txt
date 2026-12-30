@@ -425,13 +425,13 @@
 # gesund.bund.de | https://gesund.bund.de/patientenrechte | DE
 
 751 Wer hilft mir, wenn es mir seelisch sehr schlecht geht?
-~ ich will nicht mehr leben | ich kann nicht mehr | ich will sterben | selbstmord | suizidgedanken | telefonseelsorge | telefonseelsorge nummer | ich möchte mit jemandem reden | ich habe keine kraft mehr | seelsorge telefon | ich will mich umbringen
+~ ich will nicht mehr leben | ich kann nicht mehr | ich will sterben | selbstmord | suizidgedanken | telefonseelsorge | telefonseelsorge nummer | ich möchte mit jemandem reden | ich habe keine kraft mehr | seelsorge telefon | ich will mich umbringen | selbstmordgedanken | ich habe selbstmordgedanken | ich denke an selbstmord | ich will mein leben beenden | ich möchte nicht mehr leben | ich will nicht mehr | ich halte es nicht mehr aus | das leben hat keinen sinn mehr | ich möchte tot sein | ich will tot sein | mein freund will sich umbringen | meine freundin will sich umbringen
 = Du bist nicht allein, und es gibt Menschen, die dir jetzt zuhören. Die TelefonSeelsorge ist Tag und Nacht kostenlos da: 0800 1110111. Bist du in Gefahr, ruf bitte sofort 112.
 > -
 # TelefonSeelsorge | https://www.telefonseelsorge.de/ | DE
 
 752 Wo bekomme ich Hilfe bei Gewalt zu Hause?
-~ häusliche gewalt | mein mann schlägt mich | hilfetelefon gewalt | gewalt gegen frauen | mein partner schlägt mich | ich werde geschlagen | hilfe bei gewalt
+~ häusliche gewalt | mein mann schlägt mich | hilfetelefon gewalt | gewalt gegen frauen | mein partner schlägt mich | ich werde geschlagen | hilfe bei gewalt | mein freund schlägt mich | meine frau schlägt mich | meine freundin schlägt mich | mein ex bedroht mich | mein mann bedroht mich | ich habe angst vor meinem mann
 = Das Hilfetelefon berät Frauen Tag und Nacht, kostenlos und anonym: 116 016. In akuter Gefahr ruf sofort die Polizei unter 110.
 > -
 # Hilfetelefon | https://www.hilfetelefon.de/ | DE
@@ -809,7 +809,7 @@
 # gesund.bund.de | https://gesund.bund.de/karpaltunnelsyndrom
 
 1667 Wie höre ich mit dem Rauchen auf?
-~ rauchen aufhören | rauchstopp | nichtraucher werden | zigaretten abgewöhnen | was hilft beim rauchen aufhören | mit dem rauchen aufhören
+~ rauchen aufhören | rauchstopp | nichtraucher werden | zigaretten abgewöhnen | was hilft beim rauchen aufhören | mit dem rauchen aufhören | ich will nicht mehr rauchen | ich möchte nicht mehr rauchen | ich will aufhören zu rauchen
 = Leg einen festen Tag fest und wirf dann alles weg, was dich erinnert. Nikotinpflaster oder Kaugummis lindern den Entzug. Mit Hilfe klappt es öfter, frag Arzt oder Krankenkasse nach einem Kurs.
 > Rauchstopp starten | i7
 # gesund.bund.de | https://gesund.bund.de/rauchen

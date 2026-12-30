@@ -8972,6 +8972,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Seeigel
 
 4829 Que faire contre les cernes ?
+~ pourquoi ai-je des cernes | j'ai des cernes | enlever les cernes
 = Dormez assez, buvez de l'eau et posez un moment une cuillère froide. Certaines personnes en ont naturellement.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Augenringe
@@ -12304,3 +12305,261 @@
 = La carte de l'Assurance maladie en France. Vous la montrez chez le médecin et à la pharmacie, et le remboursement se fait tout seul. Perdue ? Déclarez-le sur ameli.fr. Mettez-la à jour chaque année.
 > -
 # Assurance Maladie | https://www.ameli.fr
+
+1626 Quelle distance de sécurité faut-il garder ?
+~ distance de sécurité | distance de sécurité sur autoroute | combien de distance avec la voiture de devant
+= En France, au moins deux secondes avec la voiture de devant. Sur autoroute, cela fait environ deux traits de la bande d’arrêt d’urgence. Sous la pluie, laissez bien plus.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+67 Quelle profondeur doivent avoir les pneus ?
+~ usure des pneus | profondeur minimale des pneus | quand changer les pneus | pneu usé
+= Au moins 1,6 millimètre. De petits témoins au fond des rainures le montrent : si la gomme arrive à leur niveau, il faut changer. Sous la pluie, 3 millimètres sont bien plus sûrs.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+1250 Peut-on utiliser son téléphone au volant ?
+~ téléphone au volant | amende téléphone au volant | téléphone au feu rouge | oreillettes au volant
+= En France, jamais en main, même au feu rouge : 135 euros et 3 points. Les oreillettes et écouteurs sont aussi interdits. Seul un système intégré à la voiture ou un support est permis.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+4163 À quel âge un enfant peut-il monter devant ?
+~ enfant à l'avant de la voiture | à partir de quel âge un enfant peut monter devant | jusqu'à quel âge le rehausseur
+= En France, à partir de 10 ans. Avant, il voyage à l’arrière dans un siège adapté. Un bébé dos à la route peut être devant seulement si l’airbag est désactivé.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+1300 Que faire quand une ambulance arrive derrière moi ?
+~ ambulance derrière moi | comment laisser passer une ambulance | couloir de secours
+= Restez calme, mettez le clignotant et serrez-vous sur le côté pour la laisser passer. Dans un bouchon, la file de gauche va à gauche, les autres à droite. Pas de freinage brusque.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+2489 Qui a la priorité dans un rond-point ?
+~ priorité rond-point | priorité giratoire | clignotant rond-point
+= Avec le panneau « Cédez le passage », ceux qui sont déjà sur l’anneau. Sans panneau, c’est la priorité à droite. Mettez toujours le clignotant à droite avant de sortir.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+3377 Le casque est-il obligatoire à vélo ?
+~ casque vélo obligatoire | faire du vélo sans casque | casque vélo enfant
+= En France, oui pour les moins de 12 ans, conducteurs ou passagers. Pour les autres, il est vivement conseillé. Il doit être bien droit et ne pas bouger.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+2158 Quand faut-il aller aux urgences ?
+~ aller aux urgences | urgences ou médecin | quand appeler le 15
+= En cas de blessure grave, de douleur forte, de mal à la poitrine ou de gêne pour respirer. Le mieux est d’appeler d’abord le 15, on vous dit où aller, aussi la nuit et le week-end.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+747 Que faire quand on est malade et qu’on ne peut pas travailler ?
+~ arrêt maladie | arrêt de travail | prévenir son employeur maladie
+= Prévenez vite votre employeur et voyez un médecin. En France, l’arrêt de travail doit arriver à l’employeur et à l’Assurance maladie sous 48 heures, le médecin l’envoie souvent en ligne.
+> -
+# ameli | https://www.ameli.fr
+
+701 Combien coûte un timbre ?
+~ prix du timbre | combien coûte une lettre | tarif d'une lettre
+= Cela dépend du poids, du pays et du service, et le prix change presque chaque année en janvier. Le tarif actuel est sur laposte.fr, où l’on peut aussi imprimer son timbre.
+> -
+# La Poste | https://www.laposte.fr
+
+301 Comment faire suivre son courrier ?
+~ réexpédition du courrier | suivi du courrier déménagement | changement d'adresse courrier
+= Demandez la réexpédition à La Poste, en ligne ou au bureau, au moins cinq jours ouvrés avant. Le service gratuit en ligne « changement de coordonnées » prévient aussi les administrations.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+294 Comment obtenir un extrait de casier judiciaire ?
+~ casier judiciaire | bulletin numéro 3 | demander son casier judiciaire
+= Sur casier-judiciaire.justice.gouv.fr, c’est gratuit. Demandez le bulletin numéro 3. S’il est vierge, il arrive souvent par e-mail en quelques heures.
+> -
+# Ministère de la Justice | https://casier-judiciaire.justice.gouv.fr
+
+5394 Comment changer de médecin traitant ?
+~ changer de médecin traitant | déclarer un médecin traitant | nouveau médecin traitant
+= Il suffit d’aller voir le nouveau et de lui demander de vous déclarer, il le fait souvent en ligne avec la carte Vitale. Pas besoin de prévenir l’ancien ni de donner une raison.
+> -
+# ameli | https://www.ameli.fr
+
+5395 Comment avoir la carte européenne d’assurance maladie ?
+~ carte européenne d'assurance maladie | ceam | carte vitale à l'étranger
+= Gratuitement dans votre compte ameli ou l’application, au moins 15 jours avant le départ. Trop tard ? Téléchargez le certificat provisoire, valable trois mois.
+> -
+# ameli | https://www.ameli.fr
+
+5396 Combien coûte l’envoi d’un colis ?
+~ prix d'un colis | envoyer un colis pas cher | combien coûte un colis | tarif colissimo
+= Cela dépend du poids, de la taille et du pays. Comparez Colissimo avec Mondial Relay ou Relais Colis : la livraison en point relais est souvent moins chère. Achetez l’étiquette en ligne.
+> -
+# Tipp
+
+5397 Quand commencent les soldes ?
+~ soldes d'hiver | soldes d'été | date des soldes | c'est quand les soldes d'hiver | soldes 2027
+= Les soldes d’hiver 2027 commencent le mercredi 6 janvier à 8 heures dans presque toute la France. Ceux d’été débutent fin juin. Quelques départements frontaliers et d’outre-mer ont d’autres dates.
+> -
+# economie.gouv.fr | https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027
+
+751 Qui peut m’aider quand je vais très mal ?
+~ je ne veux plus vivre | j'ai envie de mourir | je veux mourir | je n'en peux plus | pensées suicidaires | je veux me suicider | numéro prévention suicide | j'ai besoin de parler à quelqu'un | je veux en finir | j'ai des pensées suicidaires | je pense au suicide | je veux me tuer | je n'ai plus envie de vivre | la vie n'a plus de sens | mon ami veut se suicider | je ne veux plus être là
+= Des personnes sont là pour vous écouter, maintenant. En France, appelez le 3114, jour et nuit, gratuit et confidentiel. Si vous êtes en danger, appelez tout de suite le 15 ou le 112.
+> -
+# 3114 | https://3114.fr
+
+752 Où trouver de l’aide en cas de violences à la maison ?
+~ violences conjugales | mon mari me frappe | mon conjoint me frappe | mon copain me frappe | numéro violences conjugales | je suis battue | mon mari me bat | mon copain me bat | ma femme me frappe | mon ex me menace | j'ai peur de mon mari
+= Ce n’est pas votre faute, et on peut vous aider. En France, appelez le 3919, jour et nuit, gratuit et anonyme. En danger, appelez le 17 ou le 112, ou envoyez un SMS au 114.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+1096 Quelles sont les règles pour la trottinette électrique ?
+~ trottinette électrique règles | trottinette sur le trottoir | âge trottinette électrique | assurance trottinette électrique
+= En France, à partir de 14 ans, une seule personne, 25 km/h au maximum et sur la piste cyclable. Le trottoir est interdit et l’assurance obligatoire.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+1087 J’ai reçu une facture mais je n’ai rien commandé, que faire ?
+~ facture sans commande | facture inconnue | fausse facture | dois-je payer une facture que je n'ai pas commandée
+= Ne payez pas et ne cliquez sur aucun lien. Répondez par écrit que vous n’avez rien commandé et gardez une copie. Si un courrier vient d’un tribunal, réagissez toujours dans le délai.
+> -
+# Tipp
+
+995 J’ai été licencié, que faire ?
+~ je viens d'être licencié | j'ai perdu mon travail | licenciement que faire | délai pour contester un licenciement | j'ai été viré | je me suis fait virer | on m'a licencié | je suis viré | j'ai perdu mon emploi
+= En France, inscrivez-vous vite à France Travail, au plus tard dans les 12 mois. Pour contester aux prud’hommes, vous avez en général un an. Vérifiez vos indemnités et vos documents.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+991 Quelle est la durée de la pause au travail ?
+~ pause au travail | pause déjeuner loi | combien de minutes de pause au travail
+= En France, au moins 20 minutes de suite dès 6 heures de travail. Votre convention collective peut donner plus, et la pause déjeuner est souvent plus longue.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+989 Perd-on ses congés à la fin de l’année ?
+~ congés non pris | reporter ses congés | congés payés date limite
+= En France, les congés payés se prennent en général jusqu’au 31 mai de l’année suivante, sauf si l’entreprise compte en année civile. Un arrêt maladie permet de les reporter.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+1276 Le propriétaire peut-il entrer chez moi ?
+~ propriétaire entre chez moi | propriétaire double des clés | visite du propriétaire
+= Non, pas sans votre accord, même s’il a un double des clés. En France, le logement loué est votre domicile. Convenez ensemble d’une date pour les visites et les travaux.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+1278 Le chauffage est en panne, que faire en tant que locataire ?
+~ panne de chauffage locataire | plus d'eau chaude location | propriétaire ne répare pas le chauffage | qui paie la chaudière
+= Prévenez tout de suite le propriétaire, aussi par écrit. Il doit réparer, le locataire paie seulement l’entretien courant. S’il ne fait rien, envoyez une lettre recommandée et contactez l’ADIL.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+1279 Qui paie en cas de moisissures dans le logement ?
+~ moisissure appartement location | moisissure propriétaire ou locataire | humidité logement qui paie
+= Si cela vient d’une fuite ou d’une mauvaise isolation, le propriétaire. Si l’on aère trop peu, plutôt le locataire. Signalez-le vite par écrit avec des photos, l’ADIL conseille gratuitement.
+> -
+# Tipp
+
+3370 Peut-on avoir un animal dans un logement loué ?
+~ animal en location | le propriétaire refuse les animaux | chien en appartement loué
+= En France, oui : le bail ne peut pas interdire un animal familier, sauf en location de vacances ou pour les chiens d’attaque. Il ne doit pas gêner les voisins ni faire de dégâts.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+1956 Comment déclarer la naissance d’un bébé ?
+~ déclaration de naissance | délai déclaration de naissance | papiers pour un nouveau-né
+= En France, dans les 5 jours après la naissance, à la mairie du lieu de naissance, souvent directement à la maternité. Ensuite, prévenez l’Assurance maladie, la CAF et la mutuelle.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+3748 J’ai perdu mon permis de conduire, que faire ?
+~ permis perdu | permis volé | refaire son permis de conduire
+= Déclarez la perte en ligne sur ants.gouv.fr et demandez le nouveau au même endroit. L’attestation permet de conduire deux mois. En cas de vol, allez d’abord à la police.
+> -
+# France Titres | https://ants.gouv.fr
+
+4080 Comment résilier Netflix ?
+~ résilier netflix | annuler netflix | arrêter l'abonnement netflix
+= Connectez-vous à Netflix dans un navigateur, ouvrez votre compte et choisissez « Annuler l’abonnement ». Supprimer l’application ne suffit pas. Vous gardez l’accès jusqu’à la fin du mois payé.
+> -
+# Tipp
+
+4089 Comment griller un steak au barbecue ?
+~ steak au barbecue | cuisson d'un steak au barbecue | griller une entrecôte
+= Sortez-le du réfrigérateur 30 minutes avant. Saisissez-le à feu vif, 2 à 3 minutes par face selon l’épaisseur. Laissez-le reposer 5 minutes avant de couper.
+> -
+# Tipp
+
+1020 Faut-il encore payer la redevance télé ?
+~ redevance télé | redevance audiovisuelle | contribution à l'audiovisuel public
+= Non, en France elle n’existe plus depuis 2022. Vous n’avez rien à payer ni à déclarer. Si quelqu’un vous la réclame, c’est une arnaque.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+3378 Peut-on dormir dans sa voiture ?
+~ dormir dans sa voiture | passer la nuit dans la voiture | dormir sur une aire d'autoroute
+= En France, oui, sur une place où le stationnement est permis, sans rien installer dehors. Certaines communes et le bord de mer l’interdisent. Ne laissez jamais tourner le moteur.
+> -
+# Tipp
+
+3367 Qui hérite sans testament ?
+~ succession sans testament | héritiers sans testament | mourir sans testament
+= En France, d’abord le conjoint marié et les enfants. Sans enfants, le conjoint avec les parents du défunt. Un partenaire de Pacs ou un concubin n’hérite de rien sans testament.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+3733 Qu’est-ce qu’un acte de notoriété ?
+~ acte de notoriété | attestation d'hérédité | prouver qu'on est héritier
+= Le document qui prouve qui sont les héritiers. En France, c’est le notaire qui l’établit. Pour une petite succession, une attestation signée par tous les héritiers suffit souvent à la banque.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+3698 Où jeter un miroir cassé ?
+~ miroir cassé poubelle | verre cassé poubelle | recycler un miroir
+= Pas dans le conteneur à verre, à cause de sa couche métallique. Emballez les petits morceaux dans du papier et jetez-les avec les ordures. Les grands vont à la déchetterie.
+> -
+# Tipp
+
+5398 Que faire d’un vieux réfrigérateur ?
+~ jeter un vieux frigo | reprise ancien appareil | jeter une vieille machine à laver
+= Le magasin doit reprendre l’ancien gratuitement quand il livre le nouveau. Sinon, portez-le à la déchetterie ou donnez-le à Emmaüs s’il marche encore. Jamais sur le trottoir sans rendez-vous.
+> -
+# Tipp
+
+4198 Quel cadeau pour ma belle-mère ?
+~ cadeau belle-mère | cadeau beau-père | cadeau beaux-parents
+= Un cadeau personnel plaît toujours : une photo de famille encadrée, une plante, un repas ensemble ou une sortie. En cas de doute, demandez à votre moitié ce dont elle a parlé récemment.
+> -
+# Tipp
+
+5409 Qu’est-ce que la CAF ?
+~ caf | caisse d'allocations familiales | aide au logement apl | comment demander les apl
+= La Caisse d’allocations familiales verse en France les aides aux familles et au logement, comme les APL ou la prime de naissance. Faites la simulation et la demande sur caf.fr.
+> -
+# CAF | https://www.caf.fr
+
+5410 Que veut dire RTT ?
+~ rtt | jours de rtt | qu'est-ce qu'un jour de rtt | rtt signification
+= Réduction du temps de travail : des jours de repos en plus pour ceux qui travaillent plus de 35 heures par semaine. Leur nombre et les dates dépendent de l’accord de votre entreprise.
+> -
+# Service-Public.fr | https://www.service-public.fr
+
+1952 Comment faire la carte grise ?
+~ carte grise | certificat d'immatriculation | immatriculer une voiture
+= En ligne sur ants.gouv.fr dans le mois après l’achat, avec le code de cession du vendeur, le contrôle technique et l’assurance. Un garage agréé peut aussi s’en occuper.
+> -
+# France Titres | https://ants.gouv.fr
+
+3565 Que veut dire la sirène ?
+~ sirène du premier mercredi | sirène d'alerte | fr-alert | pourquoi la sirène sonne le mercredi
+= Le premier mercredi du mois vers midi, c’est un essai. Sinon, trois sons montants et descendants d’une minute veulent dire : mettez-vous à l’abri et écoutez la radio.
+> -
+# Ministère de l'Intérieur | https://www.interieur.gouv.fr
+
+5416 Mes parents me frappent, qui peut m’aider ?
+~ ma mère me frappe | mon père me frappe | mes parents me frappent | enfance en danger numéro | j'ai peur de mon père
+= Ce n’est pas ta faute, personne n’a le droit de te frapper. En France, appelle le 119, jour et nuit, c’est gratuit et ça ne se voit pas sur la facture. En danger, appelle le 17 ou le 112.
+> -
+# 119 Allô Enfance en Danger | https://www.allo119.gouv.fr

@@ -8923,7 +8923,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Seeigel
 
 4829 Göz altı morluklarına ne iyi gelir?
-~ göz altı morlukları nasıl geçer
+~ göz altı morlukları nasıl geçer | göz altı morluğu | göz altım neden mor
 = Yeterli uyku, bol su ve kısa süre soğuk kaşık koymak. Bazı insanlarda bu doğuştandır.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Augenringe
@@ -12287,3 +12287,249 @@
 = Türkiye'de 1 ile 31 Mart arasında, bir önceki yıl için. Vergi iki taksitte ödenir: martta ve temmuzda. Kira gelirini Hazır Beyan'dan bildirebilirsin. Maaşlı çalışanların çoğuna gerekmez.
 > -
 # GİB | https://www.gib.gov.tr
+
+1626 Takip mesafesi ne kadar olmalı?
+~ takip mesafesi | öndeki araçla mesafe | araba kullanırken ne kadar mesafe bırakmalıyım | 88 89 kuralı
+= En az hızının yarısı kadar metre: 90 ile giderken 45 metre. Bu yaklaşık iki saniye eder, “seksen sekiz, seksen dokuz” diye sayabilirsin. Yağmurda iki katını bırak.
+> -
+# KGM | https://www.kgm.gov.tr
+
+67 Lastik diş derinliği kaç olmalı?
+~ lastik diş derinliği | lastik ne zaman değişir | aşınmış lastik | lastik kaç mm olmalı
+= Yaz lastiğinde en az 1,6 milimetre. Yağmurda güvenli olması için 3 milimetrede, kış lastiğini 4 milimetrede değiştir. Olukların dibindeki küçük çıkıntılarla aynı hizaya geldiyse lastik bitmiştir.
+> -
+# KGM | https://www.kgm.gov.tr
+
+1250 Araba kullanırken telefon kullanmak yasak mı?
+~ direksiyonda telefon | araçta telefonla konuşmak | kırmızı ışıkta telefon | telefon cezası trafik
+= Evet, telefonu elinde tutmak yasak ve cezası var. Araç kiti ya da tutucudaki navigasyon serbest. Adresi yola çıkmadan gir, mesaj geldiyse güvenli bir yerde dur.
+> -
+# EGM | https://www.egm.gov.tr
+
+4163 Çocuk ne zaman ön koltuğa oturabilir?
+~ çocuk ön koltukta oturabilir mi | kaç yaşında ön koltuğa oturulur | çocuk koltuğu kaç yaşına kadar
+= En güvenli yer arka koltuk. Türkiye'de 150 santimden kısa ve 36 kilodan hafif çocuklar için çocuk koltuğu gerekir. Arkaya bakan bebek koltuğu, hava yastığı açıkken asla öne konmaz.
+> -
+# EGM | https://www.egm.gov.tr
+
+1300 Arkamdan ambulans gelirse ne yapmalıyım?
+~ ambulansa nasıl yol verilir | arkamda ambulans var | yaşam koridoru
+= Sakin ol, sinyal ver ve boş olan kenara çekil, ani fren yapma. Sıkışık trafikte sol şerit sola, diğerleri sağa yanaşır ve ortada yol açılır. Ambulansın peşine takılma.
+> -
+# EGM | https://www.egm.gov.tr
+
+2489 Dönel kavşakta öncelik kimde?
+~ dönel kavşak kuralları | göbekte öncelik kimin | dönel kavşakta sinyal
+= İçeride dönen araçlarda. Girerken yavaşla ve onlara yol ver, çıkarken sağ sinyalini yak. Ortadaki adaya yakın şeritten son anda çıkmaya çalışma.
+> -
+# KGM | https://www.kgm.gov.tr
+
+2158 Ne zaman acile gitmeliyim?
+~ acile ne zaman gidilir | acil mi aile hekimi mi | hastaneye gitmeli miyim
+= Ağır yaralanmada, şiddetli ağrıda, göğüs ağrısında veya nefes darlığında. Hayati tehlike varsa 112'yi ara. Acil olmayan şikâyetler için aile hekimine git, orada daha az beklersin.
+> -
+# Sağlık Bakanlığı | https://www.saglik.gov.tr
+
+747 Hastalık raporu nasıl alınır?
+~ iş için rapor almak | istirahat raporu | hastayım işe gidemiyorum | rapor parası
+= İşverenine hemen haber ver ve doktora git. Rapor elektronik olarak SGK'ya gider. Rapor parasını SGK üçüncü günden itibaren öder, durumu e-Devlet'ten görebilirsin.
+> -
+# SGK | https://www.sgk.gov.tr
+
+701 Mektup göndermek ne kadar?
+~ pul fiyatı | mektup ücreti | bir pul kaç lira
+= Ağırlığa, ülkeye ve gönderi türüne bağlı, fiyatlar sık değişir. Güncel tarifeyi ptt.gov.tr adresinde ya da en yakın PTT şubesinde bulursun.
+> -
+# PTT | https://www.ptt.gov.tr
+
+294 Adli sicil kaydı nasıl alınır?
+~ adli sicil kaydı | sabıka kaydı | sabıka kaydı e-devlet
+= En kolayı e-Devlet: “Adli Sicil Kaydı Sorgulama” ile birkaç dakikada barkodlu belge alırsın. İstersen adliyeye ya da kaymakamlığa kimliğinle de gidebilirsin.
+> -
+# e-Devlet | https://www.turkiye.gov.tr
+
+5394 Aile hekimimi nasıl değiştiririm?
+~ aile hekimi değiştirme | aile hekimi nasıl değiştirilir | yeni aile hekimi seçmek
+= e-Devlet veya e-Nabız üzerinden “Aile Hekimi Değiştirme” ile birkaç dakikada. Üç ayda bir değiştirebilirsin. İstersen yeni aile hekiminin yanına gidip form da doldurabilirsin.
+> -
+# e-Devlet | https://www.turkiye.gov.tr
+
+5396 Kargo göndermek ne kadar?
+~ kargo ücreti | kargo fiyatları | en ucuz kargo | paket göndermek kaç para
+= Ağırlığa, desiye ve mesafeye bağlı. Desi, paketin boyutundan hesaplanır, bu yüzden küçük kutu kullan. Fiyatları firmaların sitelerinde karşılaştır, PTT Kargo çoğu zaman uygundur.
+> -
+# Tipp
+
+5397 İndirimler ne zaman başlıyor?
+~ kış indirimi ne zaman | yaz indirimi ne zaman | sezon sonu indirimi
+= Mağazalar tarihi kendisi seçer. Kış sezonu indirimi genelde aralık sonunda ya da ocakta, yaz indirimi haziran sonunda ya da temmuzda başlar. Kasımda da büyük kampanyalar olur.
+> -
+# Tipp
+
+751 Ruhsal olarak çok kötüyüm, bana kim yardım eder?
+~ artık yaşamak istemiyorum | yaşamak istemiyorum | ölmek istiyorum | dayanamıyorum artık | intihar düşünceleri | intihar etmek istiyorum | kendimi öldürmek istiyorum | intihar hattı | biriyle konuşmaya ihtiyacım var | intiharı düşünüyorum | intihar etmeyi düşünüyorum | yaşamak istemiyorum artık | hayatın anlamı kalmadı | canıma kıymak istiyorum | daha fazla dayanamıyorum | arkadaşım intihar etmek istiyor | ölmek istiyorum artık | artık ölmek istiyorum
+= Yalnız değilsin, yardım almak mümkün. Tehlikedeysen hemen 112'yi ara, gece gündüz açık. Şimdi güvendiğin birine haber ver ve yanında kalmasını iste. Hastanelerin acil servisi ruhsal krizlerde de yardım eder.
+> -
+# Sağlık Bakanlığı | https://www.saglik.gov.tr
+
+752 Evde şiddet görüyorum, nereden yardım alırım?
+~ aile içi şiddet | kocam beni dövüyor | eşim beni dövüyor | sevgilim beni dövüyor | şiddet hattı | kades | kocam bana vuruyor | eşim bana vuruyor | karım beni dövüyor | eski sevgilim beni tehdit ediyor | kocamdan korkuyorum
+= Bu senin suçun değil ve yardım var. Türkiye'de ALO 183 gece gündüz açık. KADES uygulamasıyla tek tuşla polise haber verebilirsin. Şu an tehlikedeysen hemen 112'yi ara.
+> -
+# Aile ve Sosyal Hizmetler Bakanlığı | https://www.aile.gov.tr
+
+1087 Fatura geldi ama hiçbir şey sipariş etmedim, ne yapmalıyım?
+~ sipariş etmediğim şeyin faturası | bilinmeyen fatura | sahte fatura | yanlış fatura geldi
+= Ödeme ve hiçbir bağlantıya tıklama. Hiçbir şey sipariş etmediğini yazılı bildir ve bir kopyasını sakla. İcradan ödeme emri gelirse itiraz için yalnızca 7 günün var.
+> -
+# Tipp
+
+995 İşten çıkarıldım, ne yapmalıyım?
+~ işten atıldım | işimi kaybettim | işten çıkarıldım ne yapmalıyım | işe iade davası süresi | işten çıkarıldım | beni işten çıkardılar | işten kovuldum
+= İşe iade için bir ay içinde arabulucuya başvurmalısın. İşsizlik ödeneği için de 30 gün içinde İŞKUR'a başvur, e-Devlet'ten olur. Okumadan hiçbir belgeyi imzalama.
+> -
+# İŞKUR | https://www.iskur.gov.tr
+
+991 İş yerinde mola ne kadar?
+~ iş yerinde mola | ara dinlenmesi | mola süresi kanun
+= Türkiye'de 4 saate kadar çalışmada 15 dakika, 7,5 saate kadar yarım saat, daha uzununda bir saat. Bu süreler çalışma süresinden sayılmaz.
+> -
+# Çalışma Bakanlığı | https://www.csgb.gov.tr
+
+989 Yıllık iznim yıl sonunda yanar mı?
+~ yıllık izin yanar mı | kullanılmayan yıllık izin | izin gelecek yıla devreder mi
+= Hayır, Türkiye'de yıllık izin yanmaz, sonraki yıla geçer. İşten ayrılırsan kullanmadığın günler ücret olarak ödenir. Yine de dinlenmek için her yıl kullan.
+> -
+# Çalışma Bakanlığı | https://www.csgb.gov.tr
+
+1276 Ev sahibi habersiz eve girebilir mi?
+~ ev sahibi eve girebilir mi | ev sahibinde anahtar var | ev sahibi evi görmek istiyor
+= Hayır, senin iznin olmadan giremez, anahtarı olsa bile. Ziyaret veya tamirat için gün ve saat kararlaştırın. Su baskını gibi acil durumlar farklıdır.
+> -
+# Tipp
+
+1278 Kiradayım ve kombi bozuldu, ne yapmalıyım?
+~ kombi bozuldu kim öder | kiracıyım ısıtma çalışmıyor | ev sahibi kombiyi yaptırmıyor
+= Hemen ev sahibine haber ver, yazılı da olsun. Eskidiği için bozulan kombiyi o yaptırır, küçük bakımlar sana aittir. Faturaları ve mesajları sakla.
+> -
+# Tipp
+
+1279 Evdeki küfün masrafını kim öder?
+~ kiralık evde küf | küf ev sahibi mi kiracı mı | duvarda küf kim öder
+= Su sızıntısı ya da kötü yalıtımdan geliyorsa ev sahibi. Az havalandırmaktan geliyorsa genelde kiracı. Hemen yazılı bildir ve fotoğraf çek.
+> -
+# Tipp
+
+3370 Kiralık evde evcil hayvan besleyebilir miyim?
+~ kiralık evde evcil hayvan | ev sahibi hayvan istemiyor | kirada köpek beslemek
+= Önce kira sözleşmesine ve apartmanın yönetim planına bak, orada yasak olabilir. Bir şey yazmıyorsa genelde mümkün. En iyisi baştan sor ve yazılı onay al.
+> -
+# Tipp
+
+1956 Yeni doğan bebek nasıl kaydettirilir?
+~ doğum bildirimi | bebeğe nüfus cüzdanı | bebek doğdu hangi işlemler
+= Türkiye'de 30 gün içinde nüfus müdürlüğünde, birçok hastanede de hemen. Bildirimle birlikte kimlik kartı çıkar. Doğum yardımı için e-Devlet'ten başvurabilirsin.
+> -
+# Nüfus Müdürlüğü | https://www.nvi.gov.tr
+
+3748 Ehliyetimi kaybettim, ne yapmalıyım?
+~ ehliyet kayboldu | ehliyetim çalındı | kayıp ehliyet yenileme
+= Nüfus müdürlüğünden randevu al, yeni ehliyet oradan verilir, kimlik ve fotoğraf götür. Çalındıysa önce polise bildir. Dijital halini e-Devlet'te görebilirsin.
+> -
+# Nüfus Müdürlüğü | https://www.nvi.gov.tr
+
+4080 Netflix nasıl iptal edilir?
+~ netflix iptal | netflix üyeliğini iptal etmek | netflix aboneliği nasıl iptal edilir
+= Tarayıcıdan Netflix'e gir, hesabını aç ve “Üyeliği İptal Et” seçeneğine dokun. Uygulamayı silmek yetmez. Ödediğin ayın sonuna kadar izlemeye devam edersin.
+> -
+# Tipp
+
+4089 Mangalda biftek nasıl yapılır?
+~ biftek ızgara | mangalda et kaç dakika | antrikot nasıl pişirilir
+= Eti 30 dakika önce buzdolabından çıkar. Güçlü ateşte her yüzünü 2-3 dakika pişir. Kesmeden önce kenarda 5 dakika dinlendir, suyu içinde kalır.
+> -
+# Tipp
+
+1020 Televizyon için vergi ödeniyor mu?
+~ trt payı | bandrol ücreti | televizyon vergisi
+= Aylık bir ücret yok. Televizyon, telefon veya bilgisayar alırken fiyatın içinde TRT bandrolü ödersin. Elektrik faturasındaki TRT payı 2022'de kaldırıldı.
+> -
+# Tipp
+
+3378 Arabada uyumak yasak mı?
+~ arabada uyumak | arabada gecelemek | dinlenme tesisinde uyumak | arabada uyuyabilir miyim | araçta uyumak yasak mı
+= Hayır, park etmenin serbest olduğu bir yerde dinlenebilirsin. Otoyoldaki dinlenme tesisleri aydınlık ve daha güvenlidir. Motoru asla çalışır bırakma, camı biraz arala.
+> -
+# Tipp
+
+3367 Vasiyet yoksa kim miras alır?
+~ vasiyetsiz miras | yasal mirasçılar | miras nasıl paylaşılır
+= Türkiye'de eş dörtte birini, çocuklar kalan dörtte üçünü eşit paylaşır. Çocuk yoksa eş yarısını, anne baba diğer yarısını alır. Mirası reddetmek için süre üç aydır.
+> -
+# Tipp
+
+3733 Veraset ilamı nedir?
+~ veraset ilamı | mirasçılık belgesi | veraset ilamı nereden alınır
+= Kimin mirasçı olduğunu gösteren resmi belge. Türkiye'de noterden ya da sulh hukuk mahkemesinden alırsın. Banka ve tapu işlemleri için gerekir.
+> -
+# Tipp
+
+3698 Kırık ayna nereye atılır?
+~ kırık ayna çöpe atılır mı | kırık cam nereye atılır | ayna geri dönüşüm
+= Cam kumbarasına değil, çünkü aynada metal kaplama var. Parçaları gazeteye sar ve normal çöpe at. Büyük ayna için belediyeyi ara.
+> -
+# Tipp
+
+5398 Eski buzdolabını nereye verebilirim?
+~ eski buzdolabı ne yapılır | eski çamaşır makinesi | eski beyaz eşya nereye atılır
+= Yenisini alırken mağazaya sor, çoğu eskisini alıp götürür. Belediyen de büyük eşyaları randevuyla toplar. Sokağa bırakma, içindeki gaz çevreye zarar verir.
+> -
+# Tipp
+
+4198 Kayınvalideme ne hediye alayım?
+~ kayınvalideye hediye | kayınpedere hediye | kaynanama ne alsam
+= Kişisel bir şey her zaman hoşuna gider: çerçeveli bir aile fotoğrafı, bir çiçek, birlikte yemek ya da kısa bir gezi. Emin değilsen eşine son günlerde neden bahsettiğini sor.
+> -
+# Tipp
+
+5412 SGK nedir?
+~ sgk | sgk ne demek | sigortalı mıyım | sgk hizmet dökümü
+= Sosyal Güvenlik Kurumu: Türkiye'de sigorta, emeklilik ve sağlık ödemelerine bakar. Sigortalı olup olmadığını e-Devlet'te “Hizmet Dökümü” ile hemen görürsün.
+> -
+# SGK | https://www.sgk.gov.tr
+
+5413 MHRS'den nasıl randevu alınır?
+~ mhrs | mhrs randevusu | hastane randevusu almak | 182 randevu | hastaneden nasıl randevu alırım
+= MHRS uygulamasından, mhrs.gov.tr'den ya da 182'yi arayarak. İl, bölüm ve doktor seçersin. Boş gün yoksa bildirim aç, gelemeyeceksen iptal et ki başkası alabilsin.
+> -
+# Sağlık Bakanlığı | https://www.mhrs.gov.tr
+
+5414 HGS nasıl alınır?
+~ hgs | hgs nereden alınır | hgs bakiye yükleme | kaçak geçiş cezası
+= PTT şubesinden, birçok bankadan ya da bankanın uygulamasından. Etiketi ön cama yapıştır ve bakiye yükle. Bakiyen yetmezse 15 gün içinde yükle, yoksa ceza gelir.
+> -
+# PTT | https://www.ptt.gov.tr
+
+5415 Öğretmenler Günü ne zaman?
+~ öğretmenler günü | 24 kasım | öğretmene ne hediye alınır
+= Türkiye'de her yıl 24 Kasım'da. Atatürk 1928'de bu günde Millet Mektepleri'nin Başöğretmenliğini kabul etti. Bir çiçek ya da elle yazılmış bir kart yeter.
+> -
+# Tipp
+
+1952 İkinci el araba nasıl devralınır?
+~ araç devri | araç tescil | noterde araç satışı
+= Türkiye'de satış ve tescil birlikte noterde yapılır. Kimlik, ruhsat ve ödenmiş vergi borcu gerekir. Yola çıkmadan trafik sigortasını yaptır, yeni ruhsat noterden verilir.
+> -
+# Tipp
+
+3565 Siren çalarsa ne anlama gelir?
+~ siren sesi ne demek | 10 kasım siren | sarı ikaz kırmızı ikaz
+= 10 Kasım'da saat 9.05'te Atatürk'ü anmak içindir. Başka zaman üç dakika düz ses tehlike olasılığını, yükselip alçalan ses saldırı tehlikesini bildirir. İçeri gir ve haberleri izle.
+> -
+# AFAD | https://www.afad.gov.tr
+
+5416 Annem babam beni dövüyor, kim yardım eder?
+~ annem beni dövüyor | babam beni dövüyor | ailem beni dövüyor | çocuk destek hattı | babamdan korkuyorum
+= Bu senin suçun değil, kimsenin seni dövmeye hakkı yok. ALO 183'ü ara, gece gündüz ücretsiz. Güvendiğin bir öğretmene de anlat. Şu an tehlikedeysen hemen 112'yi ara.
+> -
+# Aile ve Sosyal Hizmetler Bakanlığı | https://www.aile.gov.tr

@@ -8997,7 +8997,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Seeigel
 
 4829 Cosa aiuta contro le occhiaie?
-~ come togliere le occhiaie
+~ come togliere le occhiaie | occhiaie | perché ho le occhiaie | come tolgo le occhiaie
 = Dormire abbastanza, bere molta acqua e appoggiare un attimo un cucchiaino freddo. Alcuni le hanno per natura.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Augenringe
@@ -12399,3 +12399,267 @@
 = Di regola il 30 settembre. La precompilata si vede da fine aprile sul sito dell'Agenzia delle Entrate. Prima la mandi, prima arriva il rimborso. Dimmi quando ricordartelo.
 > -
 # Agenzia delle Entrate | https://www.agenziaentrate.gov.it
+
+1626 Che distanza di sicurezza devo tenere?
+~ distanza di sicurezza | distanza di sicurezza in autostrada | quanta distanza dalla macchina davanti | a che distanza devo stare dalla macchina davanti
+= Almeno due secondi dall’auto davanti, il doppio con la pioggia. Scegli un punto sulla strada e conta da quando lo passa l’altro. In autostrada meglio ancora di più.
+> -
+# Polizia di Stato | https://www.poliziadistato.it
+
+67 Quanto battistrada devono avere le gomme?
+~ battistrada minimo | spessore battistrada | quando cambiare le gomme | gomme consumate
+= Almeno 1,6 millimetri. Per la pioggia però è meglio cambiarle già a 3, e quelle invernali a 4. Nelle scanalature ci sono dei tasselli: se la gomma è al loro livello, è finita.
+> -
+# Polizia di Stato | https://www.poliziadistato.it
+
+1250 Si può usare il cellulare alla guida?
+~ cellulare alla guida | multa cellulare alla guida | telefono al semaforo rosso | telefono in macchina
+= In Italia mai in mano, nemmeno al semaforo: la multa parte da 250 euro e la patente può essere sospesa già la prima volta. Vanno bene il vivavoce e il supporto.
+> -
+# Polizia di Stato | https://www.poliziadistato.it
+
+4163 Quando può sedersi davanti un bambino?
+~ bambino sul sedile davanti | a che età si può stare davanti in macchina | fino a quando serve il seggiolino
+= In Italia può stare davanti con il seggiolino adatto, obbligatorio fino a 150 centimetri di altezza. Con l’ovetto rivolto all’indietro l’airbag va spento. Dietro è comunque più sicuro.
+> -
+# Polizia di Stato | https://www.poliziadistato.it
+
+1300 Cosa faccio se arriva un’ambulanza dietro di me?
+~ ambulanza dietro di me | come lascio passare un'ambulanza | corridoio di emergenza
+= Stai calmo, metti la freccia e accosta dove c’è spazio, senza frenare di colpo. In autostrada lascia sempre libera la corsia di emergenza.
+> -
+# Polizia di Stato | https://www.poliziadistato.it
+
+2489 Chi ha la precedenza nella rotonda?
+~ precedenza in rotonda | come si affronta una rotonda | freccia in rotonda
+= Quasi sempre chi è già dentro: lo dice il cartello di dare precedenza. Se il cartello non c’è, vale la precedenza a destra. Prima di uscire metti la freccia a destra.
+> -
+# Polizia di Stato | https://www.poliziadistato.it
+
+3377 Il casco in bici è obbligatorio?
+~ casco bici obbligatorio | andare in bici senza casco | casco bambini bicicletta
+= In Italia per la bicicletta no, ma protegge molto bene la testa, soprattutto quella dei bambini. Sul monopattino elettrico invece è obbligatorio per tutti.
+> -
+# Polizia di Stato | https://www.poliziadistato.it
+
+2158 Quando devo andare al pronto soccorso?
+~ quando andare al pronto soccorso | pronto soccorso o medico | guardia medica
+= Con ferite gravi, dolore forte, dolore al petto o se fai fatica a respirare. Se c’è pericolo di vita chiama il 112. Per il resto di notte e nei festivi c’è la guardia medica.
+> -
+# Ministero della Salute | https://www.salute.gov.it
+
+747 Come comunico la malattia al lavoro?
+~ certificato di malattia | malattia al lavoro | sono malato e non posso lavorare | visita fiscale
+= Avvisa subito il datore di lavoro. Il medico manda il certificato online all’INPS e ti dà un numero di protocollo. Resta a casa negli orari di controllo.
+> -
+# INPS | https://www.inps.it
+
+701 Quanto costa un francobollo?
+~ quanto costa spedire una lettera | prezzo francobollo | affrancatura lettera
+= Dipende da peso, formato e paese. La tariffa attuale è sul sito di Poste Italiane. I francobolli si comprano alla posta e spesso anche in tabaccheria.
+> -
+# Poste Italiane | https://www.poste.it
+
+301 Come ricevo la posta al nuovo indirizzo?
+~ inoltro della posta | servizio seguimi poste | posta nuovo indirizzo trasloco
+= Con il servizio «Seguimi» di Poste Italiane, online o allo sportello, prima del trasloco. Avvisa comunque tu banca, luce, gas e assicurazione.
+> -
+# Poste Italiane | https://www.poste.it
+
+294 Come richiedo il casellario giudiziale?
+~ certificato penale | casellario giudiziale | certificato dei carichi pendenti
+= All’ufficio del casellario di qualsiasi Procura, spesso prenotando online. Con lo SPID puoi chiederlo sul sito del Ministero della Giustizia. Per i carichi pendenti serve una domanda a parte.
+> -
+# Ministero della Giustizia | https://www.giustizia.it
+
+5394 Come cambio medico di base?
+~ cambiare medico di base | cambio medico di famiglia | scelta e revoca medico
+= Con «scelta e revoca» sul sito o fascicolo sanitario della tua regione, oppure allo sportello ASL. Il nuovo medico deve avere posti liberi. Non devi dare spiegazioni.
+> -
+# Ministero della Salute | https://www.salute.gov.it
+
+5395 Come funziona la tessera sanitaria europea?
+~ tessera sanitaria europea | team | tessera sanitaria | tessera sanitaria scaduta | tessera sanitaria all'estero
+= In Italia è il retro della tessera sanitaria, quindi l’hai già. Vale nell’UE per le cure necessarie nel servizio pubblico. Quando scade, la nuova di solito arriva da sola a casa.
+> -
+# Agenzia delle Entrate | https://sistemats1.sanita.finanze.it
+
+5396 Quanto costa spedire un pacco?
+~ costo spedizione pacco | spedire un pacco costo | spedire un pacco economico
+= Dipende da peso, misure e destinazione. Confronta Poste Italiane con corrieri e punti di ritiro online: spesso il punto di ritiro costa meno della consegna a casa.
+> -
+# Tipp
+
+5397 Quando iniziano i saldi?
+~ saldi invernali | quando iniziano i saldi invernali | saldi estivi | inizio saldi | saldi 2027
+= I saldi invernali 2027 partono il 5 gennaio in quasi tutta Italia, in Valle d’Aosta già il 2. Quelli estivi iniziano di solito il primo sabato di luglio.
+> -
+# Confcommercio | https://www.confcommercio.it/-/saldi-al-via-dal-2-gennaio
+
+751 Chi mi aiuta quando sto molto male psicologicamente?
+~ non voglio più vivere | voglio morire | non ce la faccio più | pensieri suicidi | voglio uccidermi | voglio suicidarmi | telefono amico | ho bisogno di parlare con qualcuno | voglio farla finita | non voglio vivere | ho pensieri suicidi | penso al suicidio | mi voglio ammazzare | la vita non ha più senso | un mio amico vuole suicidarsi | non ho più voglia di vivere
+= Mi dispiace che tu stia così. C’è chi ti ascolta adesso. In Italia chiama Telefono Amico, 02 2327 2327, ogni giorno fino a mezzanotte. Se sei in pericolo, o di notte, chiama subito il 112.
+> -
+# Telefono Amico Italia | https://www.telefonoamico.it
+
+752 Dove trovo aiuto in caso di violenza in casa?
+~ violenza domestica | mio marito mi picchia | il mio compagno mi picchia | il mio ragazzo mi picchia | numero antiviolenza | vengo picchiata | mio marito mi mena | mia moglie mi picchia | il mio ex mi minaccia | ho paura di mio marito
+= Non è colpa tua e c’è chi ti aiuta. In Italia chiama il 1522, giorno e notte, gratis e anonimo, anche in chat su 1522.eu. Se sei in pericolo adesso, chiama subito il 112.
+> -
+# 1522 | https://www.1522.eu
+
+1096 Quali sono le regole per il monopattino elettrico?
+~ monopattino elettrico regole | monopattino sul marciapiede | età monopattino elettrico | assicurazione monopattino
+= In Italia dai 14 anni, con casco, contrassegno e assicurazione. Al massimo 20 km/h, 6 nelle zone pedonali, mai in due e mai sul marciapiede.
+> -
+# Ministero dei Trasporti | https://www.mit.gov.it
+
+1087 Ho ricevuto una fattura ma non ho ordinato niente, che faccio?
+~ fattura non ordinata | fattura sconosciuta | fattura falsa | devo pagare una fattura sbagliata
+= Non pagare e non cliccare sui link. Rispondi per iscritto che non hai ordinato niente e tieni una copia. Se arriva un decreto ingiuntivo dal tribunale, hai 40 giorni per opporti.
+> -
+# Tipp
+
+995 Sono stato licenziato, cosa faccio?
+~ mi hanno licenziato | ho perso il lavoro | licenziamento cosa fare | termine per impugnare il licenziamento
+= In Italia hai 60 giorni per contestare il licenziamento per iscritto e 68 per chiedere la NASpI all’INPS. Meglio chiederla entro 8 giorni. Un sindacato o patronato ti aiuta.
+> -
+# INPS | https://www.inps.it
+
+991 Quanto dura la pausa al lavoro?
+~ pausa al lavoro | pausa pranzo legge | quanti minuti di pausa al lavoro
+= In Italia almeno 10 minuti se lavori più di 6 ore. Quasi tutti i contratti collettivi prevedono di più, per esempio una pausa pranzo di mezz’ora o un’ora.
+> -
+# Ministero del Lavoro | https://www.lavoro.gov.it
+
+989 Le ferie scadono a fine anno?
+~ ferie non godute | ferie arretrate | entro quando devo fare le ferie
+= In Italia almeno due settimane vanno prese nell’anno, le altre due entro 18 mesi dalla fine di quell’anno. Finché il lavoro continua, di norma non vengono pagate.
+> -
+# Ministero del Lavoro | https://www.lavoro.gov.it
+
+1276 Il padrone di casa può entrare in casa mia?
+~ proprietario entra in casa | padrone di casa con le chiavi | il proprietario vuole vedere la casa
+= No, non senza il tuo permesso, anche se ha le chiavi. La casa in affitto è il tuo domicilio. Per una visita vi accordate su giorno e ora, tranne che in una vera emergenza.
+> -
+# Tipp
+
+1278 Il riscaldamento non funziona e sono in affitto, che faccio?
+~ caldaia rotta in affitto | senza acqua calda in affitto | chi paga la caldaia | il proprietario non ripara il riscaldamento
+= Avvisa subito il proprietario, anche per iscritto. In Italia le riparazioni grandi, come la caldaia da cambiare, toccano a lui; la manutenzione normale a te. Conserva i messaggi.
+> -
+# Tipp
+
+1279 Chi paga per la muffa in casa?
+~ muffa in casa in affitto | muffa proprietario o inquilino | umidità in casa chi paga
+= Se viene da una perdita o da un cattivo isolamento, il proprietario. Se arieggi troppo poco, di solito tocca a te. Segnalala subito per iscritto e fai delle foto.
+> -
+# Tipp
+
+3370 Posso tenere un animale in un appartamento in affitto?
+~ animali in affitto | il proprietario non vuole animali | cane in affitto
+= In Italia il regolamento del condominio non può vietarlo, il contratto d’affitto invece sì. Leggilo bene e chiedi prima al proprietario, meglio per iscritto.
+> -
+# Tipp
+
+1956 Come registro un neonato?
+~ dichiarazione di nascita | registrare un bambino | documenti per un neonato
+= In Italia entro 3 giorni in ospedale o entro 10 in comune. Poi arrivano codice fiscale e tessera sanitaria, scegli il pediatra e chiedi l’assegno unico all’INPS.
+> -
+# Ministero dell'Interno | https://www.interno.gov.it
+
+3748 Ho perso la patente, cosa faccio?
+~ patente smarrita | patente rubata | duplicato della patente
+= Fai denuncia entro 48 ore ai Carabinieri o alla Polizia. Ti danno un permesso provvisorio e di solito la nuova patente arriva a casa. Puoi averla anche nell’app IO.
+> -
+# Portale dell'Automobilista | https://www.ilportaledellautomobilista.it
+
+4080 Come disdico Netflix?
+~ disdire netflix | annullare netflix | cancellare abbonamento netflix
+= Entra in Netflix dal browser, apri il tuo account e scegli «Disdici». Cancellare l’app non basta. Puoi guardarlo fino alla fine del mese già pagato.
+> -
+# Tipp
+
+4089 Come cuocio una bistecca alla griglia?
+~ bistecca alla griglia | quanto cuoce una bistecca alla griglia | carne alla brace
+= Toglila dal frigo 30 minuti prima. Cuocila a fuoco vivo 2 o 3 minuti per lato, una fiorentina alta 4 o 5. Lasciala riposare 5 minuti prima di tagliarla.
+> -
+# Tipp
+
+1020 Come si paga il canone Rai?
+~ canone rai | quanto costa il canone rai | non ho la tv canone rai
+= In Italia arriva nella bolletta della luce, circa 9 euro al mese per dieci mesi, una volta sola per famiglia. Se non hai la tv, mandalo a dire ogni anno all’Agenzia delle Entrate entro il 31 gennaio.
+> -
+# Agenzia delle Entrate | https://www.agenziaentrate.gov.it
+
+3378 Si può dormire in macchina?
+~ dormire in macchina | dormire in auto è legale | passare la notte in macchina
+= In Italia sì, se sei parcheggiato bene e non metti fuori niente, come tavoli o sedie. Alcuni comuni lo vietano. Mai con il motore acceso, e lascia un po’ aperto il finestrino.
+> -
+# Tipp
+
+3367 Chi eredita senza testamento?
+~ eredità senza testamento | eredi legittimi | morire senza testamento
+= In Italia il coniuge e i figli: con un figlio metà ciascuno, con più figli un terzo al coniuge e il resto ai figli. Chi convive senza essere sposato non eredita, serve un testamento.
+> -
+# Notariato | https://www.notariato.it
+
+3733 Cos’è la dichiarazione di successione?
+~ dichiarazione di successione | pratica di successione | successione entro quando
+= La comunicazione all’Agenzia delle Entrate su chi eredita e cosa. In Italia va fatta entro 12 mesi, online o tramite CAF, patronato o notaio.
+> -
+# Agenzia delle Entrate | https://www.agenziaentrate.gov.it
+
+3698 Dove butto uno specchio rotto?
+~ specchio rotto dove si butta | vetri rotti spazzatura | specchio raccolta differenziata
+= Non nel vetro, perché lo specchio ha uno strato di metallo. Avvolgi i pezzi nella carta e mettili nell’indifferenziato. Quelli grandi vanno all’isola ecologica.
+> -
+# Tipp
+
+5398 Dove butto un vecchio frigorifero?
+~ smaltire un frigorifero | ritiro usato elettrodomestici | buttare una lavatrice vecchia
+= All’isola ecologica, o prenota il ritiro ingombranti del comune. In Italia il negozio ritira gratis il vecchio quando compri un apparecchio uguale. Mai per strada.
+> -
+# Tipp
+
+4198 Cosa regalo a mia suocera?
+~ regalo per la suocera | regalo per il suocero | cosa regalo alla suocera
+= Un pensiero personale piace sempre: una foto di famiglia incorniciata, una pianta, un pranzo insieme o una gita. Se hai dubbi, chiedi al tuo partner che cosa ha nominato di recente.
+> -
+# Tipp
+
+5403 Cos’è l’ISEE?
+~ isee | come si fa l'isee | quando scade l'isee | documenti isee
+= Un numero che riassume redditi e patrimonio della famiglia e serve per bonus e sconti. In Italia lo fai gratis sul sito INPS con SPID o al CAF. Scade ogni anno il 31 dicembre.
+> -
+# INPS | https://www.inps.it
+
+5404 Cos’è la PEC?
+~ pec | posta elettronica certificata | come attivo una pec | a cosa serve la pec
+= La posta elettronica certificata: vale come una raccomandata con ricevuta di ritorno. La attivi in pochi minuti presso un gestore, costa pochi euro l’anno. Per chi ha partita IVA è obbligatoria.
+> -
+# AgID | https://www.agid.gov.it
+
+5405 Come si gioca a bocce?
+~ bocce | regole delle bocce | gioco delle bocce
+= Si lancia prima il pallino, poi ognuno cerca di avvicinarsi il più possibile con le sue bocce. Un punto per ogni boccia più vicina della migliore avversaria. Di solito si vince a 12 o 13.
+> -
+# Tipp
+
+1952 Come faccio il passaggio di proprietà dell’auto?
+~ passaggio di proprietà auto | intestare una macchina | voltura auto
+= In Italia allo Sportello dell’automobilista, all’ACI o in un’agenzia, entro 60 giorni dalla firma. Servono atto di vendita, documenti e codice fiscale. Poi pensa ad assicurazione e bollo.
+> -
+# ACI | https://www.aci.it
+
+3565 Cosa significa il messaggio IT-alert?
+~ it-alert | allarme sul telefono | cosa significa la sirena
+= È un avviso della Protezione Civile per un grave pericolo nella tua zona. Leggilo con calma e segui le indicazioni. Se è un test, nel testo c’è scritto.
+> -
+# IT-alert | https://www.it-alert.it
+
+5416 I miei genitori mi picchiano, chi mi aiuta?
+~ mia madre mi picchia | mio padre mi picchia | i miei genitori mi picchiano | telefono azzurro | ho paura di mio padre
+= Non è colpa tua, nessuno ha il diritto di picchiarti. In Italia chiama Telefono Azzurro, 19696, giorno e notte e gratis. Se sei in pericolo adesso, chiama il 112 o il 114.
+> -
+# Telefono Azzurro | https://azzurro.it

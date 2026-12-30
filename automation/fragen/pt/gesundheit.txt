@@ -11,7 +11,7 @@
 # Sparkasse | https://www.sparkasse.de/service/karte-sperren.html
 
 63 Quanta água se bebe por dia?
-~ quantos litros de água | beber água suficiente | bebo muito pouca água
+~ quantos litros de água | beber água suficiente | bebo muito pouca água | quanta água devo beber | quanta água devo beber por dia | quanta água tenho de beber
 = Um adulto saudável, cerca de 1,5 litros por dia. Com calor e desporto precisa de mais.
 > Beber água | d1
 # AOK, nach DGE | https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/so-viel-wasser-sollten-wir-am-tag-trinken/
@@ -131,7 +131,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/fieber-bei-kindern.html
 
 707 O que ajuda contra a dor de garganta?
-~ dói-me a garganta | garganta irritada | dói-me ao engolir
+~ dói-me a garganta | garganta irritada | dói-me ao engolir | dói-me a garganta o que posso tomar | o que tomar para a garganta
 = Quase sempre passa com a constipação numa ou duas semanas. O chá morno faz bem a muitos, com dor forte podem ajudar ibuprofeno ou paracetamol. Se piorar, vá ao médico.
 > Pensar em ir ao médico | i7
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html

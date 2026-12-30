@@ -8964,7 +8964,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Seeigel
 
 4829 ¿Qué ayuda contra las ojeras?
-~ cómo quitar las ojeras
+~ cómo quitar las ojeras | por qué me salen ojeras | tengo ojeras | cómo quito las ojeras
 = Dormir bien, beber agua y poner un momento una cuchara fría. Hay quien las tiene por naturaleza.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Augenringe
@@ -11594,7 +11594,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Backofen
 
 5232 ¿Dónde tiro el aceite usado?
-~ aceite de freír usado | tirar el aceite de cocina
+~ aceite de freír usado | tirar el aceite de cocina | qué hago con el aceite usado | aceite usado
 = Nunca por el fregadero, atasca las tuberías. Déjalo enfriar, mételo en una botella bien cerrada y llévalo al contenedor de aceite usado o al punto limpio.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Pflanzenöl
@@ -12324,3 +12324,255 @@
 = En España hay al menos dos al año. Una suele llegar en Navidad y la otra casi siempre en junio o julio; la fecha exacta está en tu convenio. Si las tienes prorrateadas, van en cada nómina.
 > -
 # Estatuto de los Trabajadores | https://www.boe.es
+
+1626 ¿Qué distancia de seguridad hay que dejar?
+~ distancia de seguridad | cuánta distancia hay que dejar con el coche de delante | cuánta distancia debo mantener al conducir
+= Al menos dos segundos con el coche de delante, y el doble si llueve. Elige una señal y cuenta desde que él la pasa. Si llegas antes de terminar, vas demasiado cerca.
+> -
+# DGT | https://www.dgt.es
+
+67 ¿Cuánto dibujo deben tener los neumáticos?
+~ dibujo mínimo de los neumáticos | profundidad del neumático | cuándo hay que cambiar los neumáticos | neumáticos gastados
+= Como mínimo 1,6 milímetros, aunque se recomienda cambiarlos ya con 3. Truco: mete una moneda de un euro en el surco. Si ves el borde dorado, toca cambiarlos pronto.
+> -
+# DGT | https://www.dgt.es
+
+1250 ¿Se puede usar el móvil al volante?
+~ móvil al volante | multa por usar el móvil conduciendo | móvil en el semáforo | hablar por el móvil conduciendo
+= En España no si lo tienes en la mano, tampoco parado en un semáforo: 200 euros y 6 puntos. Con manos libres y en un soporte sí, pero programa el GPS antes de salir.
+> -
+# DGT | https://www.dgt.es
+
+4163 ¿Cuándo puede ir un niño delante?
+~ niño en el asiento delantero | a qué edad puede ir un niño delante | hasta cuándo hace falta la silla del coche
+= En España, a partir de 135 centímetros. Más bajos van detrás en su silla, salvo que el coche no tenga asientos traseros o ya los ocupen otros niños con silla.
+> -
+# DGT | https://www.dgt.es
+
+1300 ¿Qué hago si viene una ambulancia detrás?
+~ ambulancia detrás de mí | cómo dejar paso a una ambulancia | pasillo de emergencia
+= Tranquilo, pon el intermitente y apártate donde haya sitio, sin frenar de golpe. En un atasco, los de la izquierda se arriman a la izquierda y el resto a la derecha.
+> -
+# DGT | https://www.dgt.es
+
+2489 ¿Quién tiene prioridad en una rotonda?
+~ prioridad en la rotonda | cómo se toma una rotonda | intermitente en la rotonda
+= El que ya está dentro. Para salir ponte antes en el carril exterior y pon el intermitente derecho. Desde el carril interior no se puede salir directamente.
+> -
+# DGT | https://www.dgt.es
+
+3377 ¿Es obligatorio el casco en bici?
+~ casco de bicicleta obligatorio | ir en bici sin casco | casco para niños en bici
+= En España, en carretera siempre. En ciudad es obligatorio hasta los 16 años, para el resto muy recomendable. Debe quedar recto y no moverse.
+> -
+# DGT | https://www.dgt.es
+
+2158 ¿Cuándo debo ir a urgencias?
+~ cuándo ir a urgencias | urgencias o médico de cabecera | ir al hospital o al centro de salud
+= Con heridas graves, dolor muy fuerte, dolor en el pecho o si te cuesta respirar. Si hay peligro de muerte, llama al 112. Para lo demás, el centro de salud suele tener urgencias propias.
+> -
+# 112 | https://www.112.es
+
+747 ¿Cómo pido la baja por enfermedad?
+~ baja médica | baja laboral | estoy enfermo y no puedo ir a trabajar | parte de baja
+= Avisa enseguida a tu empresa y ve al médico. En España el parte de baja llega a la empresa por vía electrónica, no tienes que llevarlo tú.
+> -
+# Seguridad Social | https://www.seg-social.es
+
+701 ¿Cuánto cuesta enviar una carta?
+~ cuánto cuesta un sello | precio de un sello | franqueo de una carta
+= Depende del peso, el tamaño y el país, y cambia casi cada año. En la web de Correos hay una calculadora de tarifas. Los sellos también se venden en los estancos.
+> -
+# Correos | https://www.correos.es
+
+301 ¿Cómo recibo el correo en mi nueva dirección?
+~ reenvío postal | reexpedición de correspondencia | cambiar dirección correos
+= Con el servicio de reenvío postal de Correos, por internet o en una oficina, unos días antes de la mudanza. Aun así avisa tú al banco, la luz y el seguro.
+> -
+# Correos | https://www.correos.es
+
+294 ¿Cómo pido el certificado de antecedentes penales?
+~ certificado de antecedentes penales | antecedentes penales online | dónde se piden los antecedentes penales
+= En la sede electrónica del Ministerio de Justicia con certificado digital o Cl@ve, o con cita en una oficina. Para trabajar con niños hace falta además el de delitos sexuales, que es gratuito.
+> -
+# Ministerio de Justicia | https://www.mjusticia.gob.es
+
+5394 ¿Cómo cambio de médico de cabecera?
+~ cambiar de médico de cabecera | cambio de médico | elegir médico de cabecera | cambiar de centro de salud
+= Pídelo en tu centro de salud o en la web o app sanitaria de tu comunidad autónoma. No tienes que dar motivos, solo hace falta que el nuevo médico tenga plaza.
+> -
+# Ministerio de Sanidad | https://www.sanidad.gob.es
+
+5395 ¿Cómo pido la tarjeta sanitaria europea?
+~ tarjeta sanitaria europea | tse | renovar la tarjeta sanitaria europea
+= Gratis en la sede electrónica de la Seguridad Social o en sus oficinas. Llega por correo a casa en unos días. Si sales antes, pide el certificado provisional.
+> -
+# Seguridad Social | https://www.seg-social.es
+
+5396 ¿Cuánto cuesta enviar un paquete?
+~ precio de enviar un paquete | cuánto vale mandar un paquete | enviar un paquete barato
+= Depende del peso, el tamaño y el destino. Compara Correos con SEUR, MRW o los puntos de recogida, que suelen salir más baratos. Pagar por internet también suele costar menos.
+> -
+# Tipp
+
+5397 ¿Cuándo empiezan las rebajas?
+~ rebajas de enero | rebajas de invierno | cuándo son las rebajas | rebajas de verano
+= En España cada tienda elige sus fechas. Lo habitual es que las de invierno empiecen alrededor del 7 de enero, justo después de Reyes, y las de verano a finales de junio o el 1 de julio.
+> -
+# Tipp
+
+751 ¿Quién me ayuda si estoy muy mal psicológicamente?
+~ no quiero vivir más | ya no quiero vivir | quiero morir | quiero morirme | no puedo más | pensamientos suicidas | quiero suicidarme | teléfono contra el suicidio | necesito hablar con alguien | me quiero matar | no quiero vivir | no quiero seguir viviendo | tengo pensamientos suicidas | pienso en suicidarme | quiero acabar con todo | mi vida no tiene sentido | ya no puedo más | mi amigo quiere suicidarse | me quiero morir
+= Siento que estés así. Hay personas que te escuchan ahora mismo. En España llama al 024, día y noche, gratis y confidencial. Si estás en peligro, llama enseguida al 112.
+> -
+# Ministerio de Sanidad | https://www.sanidad.gob.es/linea024/home.htm
+
+752 ¿Dónde encuentro ayuda si hay violencia en casa?
+~ violencia de género | violencia doméstica | mi marido me pega | mi pareja me pega | mi novio me pega | teléfono maltrato | me maltratan | mi mujer me pega | mi ex me amenaza | mi marido me maltrata | tengo miedo de mi marido | mi novio me maltrata
+= No es culpa tuya y hay ayuda. En España llama al 016, día y noche, gratis, y no aparece en la factura. También por WhatsApp: 600 000 016. En peligro, llama ya al 112.
+> -
+# Ministerio de Igualdad | https://violenciagenero.igualdad.gob.es
+
+1096 ¿Qué normas hay para el patinete eléctrico?
+~ patinete eléctrico normas | patinete por la acera | edad para patinete eléctrico | seguro patinete eléctrico
+= En España nunca por la acera ni con auriculares, y como máximo a 25 km/h. Hace falta seguro. La edad mínima y el casco los fija muchas veces cada ayuntamiento, así que mira la norma de tu ciudad.
+> -
+# DGT | https://www.dgt.es
+
+1087 Me ha llegado una factura pero no he pedido nada, ¿qué hago?
+~ factura de algo que no he pedido | factura desconocida | factura falsa | tengo que pagar una factura equivocada
+= No pagues ni pulses ningún enlace. Responde por escrito que no has pedido nada y guarda una copia. Si llega algo de un juzgado, contesta dentro del plazo. En la OMIC de tu ciudad te ayudan.
+> -
+# Tipp
+
+995 Me han despedido, ¿qué hago ahora?
+~ me han echado del trabajo | he perdido el trabajo | despido qué hago | plazo para reclamar un despido | me han despedido del trabajo | me despidieron | me han despedido | despedido
+= Dos plazos en España: 20 días hábiles para reclamar el despido y 15 para pedir el paro. Firma «no conforme» si no estás de acuerdo y busca ayuda de un sindicato o abogado.
+> -
+# SEPE | https://www.sepe.es
+
+991 ¿Cuánto descanso hay en el trabajo?
+~ pausa en el trabajo | descanso para el bocadillo | cuántos minutos de descanso en el trabajo
+= En España al menos 15 minutos si trabajas más de 6 horas seguidas. Los menores de 18 tienen 30 minutos a partir de 4 horas y media. Tu convenio puede dar más.
+> -
+# Ministerio de Trabajo | https://www.mites.gob.es
+
+989 ¿Se pierden las vacaciones a fin de año?
+~ vacaciones no disfrutadas | pasar vacaciones al año siguiente | días de vacaciones pendientes
+= En España, por regla general sí, se toman dentro del año. Si no pudiste por baja médica o por nacimiento, las guardas. Muchos convenios dejan margen hasta enero o marzo.
+> -
+# Ministerio de Trabajo | https://www.mites.gob.es
+
+1276 ¿Puede entrar el casero en mi piso?
+~ el casero entra en mi piso | casero con llaves | el dueño quiere ver el piso
+= No sin tu permiso. En España el piso alquilado es tu domicilio, y necesita tu consentimiento incluso si tiene llaves. Solo en una emergencia de verdad es distinto.
+> -
+# Tipp
+
+1278 No funciona la calefacción y vivo de alquiler, ¿qué hago?
+~ calefacción rota piso de alquiler | no tengo agua caliente casero | el casero no arregla la calefacción | quién paga la caldera
+= Avisa enseguida al casero, también por escrito. En España debe pagar él las reparaciones para que el piso siga siendo habitable, y la caldera es una de ellas. Guarda los mensajes.
+> -
+# Tipp
+
+1279 ¿Quién paga si hay moho en el piso?
+~ moho en el piso de alquiler | moho casero o inquilino | humedad en el piso quién paga
+= Si viene de una fuga o de un mal aislamiento, el casero. Si es por ventilar poco, en general el inquilino. Avísale enseguida por escrito y haz fotos.
+> -
+# Tipp
+
+3370 ¿Puedo tener una mascota en un piso de alquiler?
+~ mascota en piso de alquiler | el casero no quiere perros | perro en piso de alquiler
+= En España el contrato puede prohibirlo. Si no dice nada, en principio puedes. Pregunta antes al casero y pide la respuesta por escrito.
+> -
+# Tipp
+
+1956 ¿Cómo registro a un recién nacido?
+~ inscribir a un bebé | registro civil bebé | papeles para un recién nacido
+= En España desde el propio hospital en las primeras 72 horas. Si no, en el Registro Civil en 10 días, con motivo en 30. Luego la tarjeta sanitaria y la prestación por nacimiento.
+> -
+# Ministerio de Justicia | https://www.mjusticia.gob.es
+
+3748 He perdido el carné de conducir, ¿qué hago?
+~ perdí el carné de conducir | me han robado el carné | duplicado del carné de conducir
+= Pide un duplicado en la web de la DGT, llega por correo. Mientras tanto te sirve la autorización temporal, y en España también lo llevas en la app miDGT. Si te lo robaron, denúncialo antes.
+> -
+# DGT | https://www.dgt.es
+
+4080 ¿Cómo cancelo Netflix?
+~ cancelar netflix | darse de baja de netflix | quitar la suscripción de netflix
+= Entra en Netflix desde el navegador, abre tu cuenta y pulsa «Cancelar membresía». Borrar la aplicación no basta. Puedes seguir viéndolo hasta que acabe el mes pagado.
+> -
+# Tipp
+
+4089 ¿Cómo hago un filete a la parrilla?
+~ filete a la parrilla | cuánto tiempo se hace un chuletón a la brasa | carne a la brasa
+= Sácalo de la nevera 30 minutos antes. Ásalo a fuego fuerte 2 o 3 minutos por lado, según el grosor. Déjalo reposar 5 minutos antes de cortarlo.
+> -
+# Tipp
+
+1020 ¿Hay que pagar por ver la televisión?
+~ canon de televisión | impuesto por la tele | se paga por tener tele
+= En España no hay cuota por tener televisor, la televisión pública se paga con dinero del Estado y de las empresas. Solo pagas plataformas como Netflix o Movistar.
+> -
+# Tipp
+
+3378 ¿Puedo dormir en el coche?
+~ dormir en el coche | es legal dormir en el coche | pasar la noche en el coche
+= En España sí, si está bien aparcado y no sacas nada fuera, como mesas o toldo. Algunos municipios y las playas lo prohíben. Nunca con el motor en marcha.
+> -
+# DGT | https://www.dgt.es
+
+3367 ¿Quién hereda si no hay testamento?
+~ herencia sin testamento | herederos sin testamento | morir sin testamento
+= En España primero los hijos a partes iguales. El cónyuge recibe el usufructo de una parte. Sin hijos, los padres. En Cataluña, Baleares y otras regiones hay normas propias.
+> -
+# Notariado | https://www.notariado.org
+
+3733 ¿Qué es la declaración de herederos?
+~ declaración de herederos | declaración de herederos ante notario | trámites de una herencia
+= El documento que dice quién hereda cuando no hay testamento. En España se hace ante notario, con el certificado de defunción y el de últimas voluntades.
+> -
+# Notariado | https://www.notariado.org
+
+3698 ¿Dónde tiro un espejo roto?
+~ espejo roto dónde se tira | cristales rotos basura | reciclar un espejo
+= No en el contenedor verde, porque el espejo lleva una capa de metal. Envuelve los trozos en papel y al contenedor de resto. Los grandes, al punto limpio.
+> -
+# Tipp
+
+5398 ¿Qué hago con un frigorífico viejo?
+~ tirar un frigorífico viejo | tirar una lavadora vieja | punto limpio electrodomésticos
+= Llévalo al punto limpio o pide la recogida a tu ayuntamiento. En España la tienda debe llevarse gratis el viejo cuando te trae uno nuevo. Nunca lo dejes en la calle sin avisar.
+> -
+# Tipp
+
+4198 ¿Qué le regalo a mi suegra?
+~ qué regalo a mi suegra | regalo para mi suegra | regalo para mi suegro | regalo para mis suegros
+= Algo personal siempre gusta: una foto de la familia enmarcada, una planta, una comida juntos o una excursión. Si dudas, pregunta a tu pareja qué ha comentado últimamente.
+> -
+# Tipp
+
+5411 ¿Qué es el bono social?
+~ bono social | bono social eléctrico | cómo pido el bono social | descuento en la luz
+= Un descuento en la factura de la luz para hogares con pocos ingresos, familias numerosas y algunos pensionistas en España. Se pide a una comercializadora de referencia y se renueva cada dos años.
+> -
+# CNMC | https://www.cnmc.es
+
+1952 ¿Cómo pongo un coche a mi nombre?
+~ cambio de titularidad coche | cambiar el nombre del coche | transferencia de un coche
+= En España pagas primero el impuesto de transmisiones y luego haces el cambio de titularidad en la DGT, online o con cita, en 30 días. Necesitas contrato, ITV y seguro en vigor.
+> -
+# DGT | https://www.dgt.es
+
+3565 ¿Qué significa la alerta ES-Alert en el móvil?
+~ es-alert | alerta de protección civil en el móvil | qué significa la sirena
+= Protección Civil avisa de un peligro en tu zona, como una inundación o un incendio. Lee el mensaje y haz lo que dice. No llames al 112 solo para preguntar.
+> -
+# Protección Civil | https://www.proteccioncivil.es
+
+5416 Mis padres me pegan, ¿quién me ayuda?
+~ mi madre me pega | mi padre me pega | mis padres me pegan | teléfono del menor | tengo miedo de mi padre
+= No es culpa tuya, nadie tiene derecho a pegarte. En España llama al 116 111, o al 900 20 20 10 de la Fundación ANAR, gratis y a cualquier hora. Si estás en peligro, llama ya al 112.
+> -
+# Fundación ANAR | https://www.anar.org
