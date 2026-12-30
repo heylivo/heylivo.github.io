@@ -1681,6 +1681,7 @@
   function rechnen(text, loose) {
     var r = null;
     try { r = askMode && !loose ? (window.livoLogik && livoLogik(text)) || (window.livoDinge && !(window.livoKatalog && livoKatalog.said(text) && !/(vollmond|neumond|wo wohnt)/.test(simple(text))) && livoDinge(text)) || null : null; } catch (e) { r = null; } // "Was ist die Hälfte von 50?", "Ich bin 1980 geboren, wie alt bin ich?" (logik.js)
+    try { var zahl = !r && askMode && !loose && window.livoZahlwort ? livoZahlwort(text, LANG) : text; if (zahl !== text) r = (window.livoLogik && livoLogik(zahl)) || (window.livoDinge && livoDinge(zahl)) || null; } catch (e) { r = null; } // "doksanın yarısı kaç"
     try { r = r || (askMode && typeof livoRechnen === "function" ? livoRechnen(text, loose) : null); } catch (e) { r = null; }
     if (r) kind = "calc";
     return r;

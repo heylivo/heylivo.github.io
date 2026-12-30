@@ -362,7 +362,7 @@ nox:nein|no|όχι|no|non|no|nee|nie|não|hayır`;
     nl: { to: "duits* engels* grieks* spaans* frans* italiaans* nederlands* pools* portugees* turks*", p: "in naar", tr: "zeg zegt zeggen vertaal* betekent heet",
       in: "Duits Engels Grieks Spaans Frans Italiaans Nederlands Pools Portugees Turks",
       f: "wat wat's welke welk hoe is zijn het de een van voor je jij ik men zeg zegt zeggen in naar op woord woorden met kun kan mij me alsjeblieft livo hey betekent vertaal vertalen vertaling ander andere noem weet heet noem er op",
-      opp: "tegenovergestelde tegendeel tegengestelde", syn: "synoniem* ander_woord andere_woorden", ri: "rijmt rijm rijmen rijmwoord*", pl: "", mix: "meng* kleur krijg* wordt worden maken geeft ontstaat samen", baby: "baby jong jongen baby's", snd: "geluid geluiden maakt doet",
+      opp: "tegenovergestelde tegendeel tegengestelde", syn: "synoniem* ander_woord andere_woorden", ri: "rijmt rijm rijmen rijmwoord*", pl: "", mix: "meng* kleur krijg* wordt worden maken geeft ontstaat samen geven", baby: "baby jong jongen baby's", snd: "geluid geluiden maakt doet",
       S: { tr: "“{a}” is in het {l} “{b}”.", tr2: "“{a}” betekent “{b}” ({l}).", no: "Van “{a}” weet ik dat helaas nog niet.", opp: "Het tegenovergestelde van “{a}” is “{b}”.", syn: "Andere woorden voor “{a}” zijn {b}.", ri: "Op “{a}” rijmt bijvoorbeeld {b}.", mix: "{a} en {b} geven {c}.", baby: "{a}: het jong heet {b}.", snd: "{a}: {b}.", and: " en " } },
     pl: { to: "niemieck* angielsk* greck* hiszpansk* francusk* wlosk* niderlandzk*|holendersk* polsk* portugalsk* tureck*", p: "po na w", tr: "mowi powiedziec jest przetlumacz* tlumacz* znaczy powiem brzmi",
       in: "niemiecku angielsku grecku hiszpańsku francusku włosku niderlandzku polsku portugalsku turecku",
@@ -377,7 +377,7 @@ nox:nein|no|όχι|no|non|no|nee|nie|não|hayır`;
     tr: { to: "almanca* ingilizce* yunanca* ispanyolca* fransizca* italyanca* hollandaca*|felemenkce* lehce*|polonyaca* portekizce* turkce*", p: "", tr: "nasil ne denir denilir demek soylenir cevir* karsiligi",
       in: "Almanca İngilizce Yunanca İspanyolca Fransızca İtalyanca Hollandaca Lehçe Portekizce Türkçe",
       f: "ne nedir nasil denir denilir demek soylenir soylerim kelime kelimesi kelimesinin kelimesine sozcugu sozcugunun bir bana lutfen misin livo hey cevir cevirir karsiligi baska icin ile hangi hangileri var mi anlamlisi anlamli kelimeler kelimeleri olan nin nun in un yavrusuna",
-      opp: "zit ziddi zitti karsiti tersi zit_anlamlisi karsit_anlamlisi", syn: "es_anlaml* esanlaml* baska_kelime*", ri: "kafiye* kafiyeli uyakli", pl: "", mix: "karis* renk olur cikar elde", baby: "yavrusu yavrusuna", snd: "ses sesi cikarir yapar",
+      opp: "zit ziddi zitti karsiti tersi zit_anlamlisi karsit_anlamlisi", syn: "es_anlaml* esanlaml* baska_kelime*", ri: "kafiye* kafiyeli uyakli", pl: "", mix: "karis* renk rengi olur cikar elde verir", baby: "yavrusu yavrusuna", snd: "ses sesi cikarir yapar",
       S: { tr: "“{a}” {l} “{b}” demektir.", tr2: "“{a}”, “{b}” demektir ({l}).", no: "Üzgünüm, “{a}” için bunu henüz bilmiyorum.", opp: "“{a}” kelimesinin zıddı “{b}”.", syn: "“{a}” yerine şunları da söyleyebilirsin: {b}.", ri: "“{a}” ile kafiyeli kelimeler: {b}.", mix: "{a} ve {b} karışınca {c} olur.", baby: "{a}: yavrusunun adı {b}.", snd: "{a}: {b}.", and: " ve " } }
   };
   var rows = null, made = {}, K, plain;
@@ -414,6 +414,7 @@ nox:nein|no|όχι|no|non|no|nee|nie|não|hayır`;
     return hit ? t.charAt(0) === s.charAt(0).toLowerCase() ? t : (s.charAt(0) !== s.charAt(0).toLowerCase() ? t.charAt(0).toUpperCase() + t.slice(1) : t) : t;
   }
   // Wort oder Wendung suchen: der längste Teil, um den herum nur Füllwörter stehen. Ergebnis: { a, b } = Wortstellen
+  var STEM = { el: /(?:ουσ|ου|οσ|ησ|οι|ων|ο|η|α|ε)$/, pl: /(?:ego|emu|ych|ym|ej|a|y|i|e)$/, tr: /(?:nin|nun|in|un)$/, es: /(?:os|as|o|a|es)$/, it: /[oaie]$/, pt: /(?:os|as|o|a|es)$/, fr: /(?:es|e|s)$/, nl: /e$/ };
   function pick(tok, fill, ok) {
     for (var len = tok.length; len > 0; len--) for (var a = tok.length - len; a >= 0; a--) {
       var out = tok.slice(0, a).concat(tok.slice(a + len));
@@ -501,6 +502,9 @@ nox:nein|no|όχι|no|non|no|nee|nie|não|hayır`;
         var de = LANG === "de" && OPP_DE.split(",").map(function (z) { return z.split("="); }), r = null;
         OPP.split(",").some(function (z) { var p = z.split(" ").map(function (k) { return rows.key[k]; }); return [0, 1].some(function (s) { return p[s].n[me].indexOf(n) >= 0 && (r = (LANG === "el" && p[1 - s].c[me].filter(function (w) { return low(w).slice(-1) === n.slice(-1); })[0]) || p[1 - s].c[me][0]); }); });
         if (!r && de) { r = (de.filter(function (z) { return low(z[0]) === n; })[0] || [])[1] || (de.filter(function (z) { return low(z[1]) === n; })[0] || [])[0]; }
+        // gebeugt gefragt: "το αντίθετο του ζεστού", "przeciwieństwo gorącego", "sıcağın zıttı"
+        var st = STEM[LANG] && function (w) { return w.replace(STEM[LANG], "").replace(LANG === "tr" ? /g$/ : /$^/, "k"); }, ns = st && n.length > 3 && st(n);
+        if (!r && ns && ns.length > 2) OPP.split(",").some(function (z) { var p = z.split(" ").map(function (k) { return rows.key[k]; }); return [0, 1].some(function (s) { return p[s].n[me].some(function (w) { return st(w) === ns; }) && (r = p[1 - s].c[me][0]); }); });
         return r;
       });
       return hit ? say("opp", { a: hit.raw, b: hit.r }) : no(core(x, fill), m.opp);

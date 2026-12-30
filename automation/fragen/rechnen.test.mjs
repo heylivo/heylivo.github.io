@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ctx = vm.createContext({ console, LANG: "de" });
 ctx.globalThis = ctx;
-for (const f of ["rechnen.js"]) vm.runInContext(fs.readFileSync(path.join(HERE, "../../app", f), "utf8"), ctx, { filename: f });
+for (const f of ["zahlwort.js", "rechnen.js"]) vm.runInContext(fs.readFileSync(path.join(HERE, "../../app", f), "utf8"), ctx, { filename: f });
 const T = {
   de: [
     ["Wenn ich 10 Äpfel habe und davon 2 esse, wie viel habe ich übrig?", "Es sind 8 Äpfel, denn 10 minus 2 ist 8."], ["Ich habe zehn Äpfel und esse zwei. Wie viele bleiben?", "Es sind 8 Äpfel,"], ["Ich habe 5 Euro und gebe 3 aus, wie viel bleibt?", "Es sind 2 Euro,"], ["Ich habe 3 Kinder und jedes bekommt 4 Bonbons, wie viele brauche ich?", "Es sind 12 Bonbons,"], ["Wenn ich 13 Kekse auf 4 Kinder verteile, wie viele bekommt jeder?", "Jeder bekommt 3, und 1 bleibt übrig."], ["Ein Eis kostet 1,50 Euro, wie viel kosten 3 Eis?", "Es sind 4,50 Euro,"], ["3 Brötchen kosten 2 Euro, was kosten 6 Brötchen?", "Es sind 4 Euro."], ["Im Bus sind 20 Leute, 5 steigen aus und 3 steigen ein, wie viele sind im Bus?", "Es sind 18 Leute."], ["5 Freunde teilen sich 20 Euro, wie viel bekommt jeder?", "Es sind 4 Euro,"], ["Ich habe 2 Äpfel und esse 5, wie viele bleiben?", "Das reicht nicht: Es fehlen 3."], ["Ich trinke 2 Bier und esse 3 Brote, wie viele Kalorien sind das?", null], ["Anna hat 7 Äpfel und kauft 3 Birnen, wie viele Äpfel hat sie?", null], ["Ein Kilo Äpfel kostet 3 Euro, was kosten 500 Gramm?", null], ["Ich habe am 5. Mai um 10 Uhr Zahnarzt, wie viele Tage noch?", null],

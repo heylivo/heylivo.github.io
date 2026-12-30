@@ -95,7 +95,7 @@
 # Tipp
 
 165 Quanto tempo cozem as batatas?
-~ cozer batatas | batatas cozidas minutos | cozinhar batatas | como cozo batatas
+~ cozer batatas | batatas cozidas minutos | cozinhar batatas | como cozo batatas | quanto tempo coze as batatas | quanto tempo cozem batatas
 = Descascadas uns 20 minutos, com pele conforme o tamanho uns 20 a 30. Estão prontas se uma faca entrar bem.
 > Comprar batatas | i7
 # Tipp

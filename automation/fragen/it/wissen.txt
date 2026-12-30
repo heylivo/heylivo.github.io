@@ -11,7 +11,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
 
 1304 Quanto è lontano il sole?
-~ distanza del sole | distanza terra sole | chilometri fino al sole
+~ distanza del sole | distanza terra sole | chilometri fino al sole | quanto è lontana il sole | quanto è lontano il sole dalla terra
 = Circa 150 milioni di chilometri. La sua luce impiega poco più di otto minuti per arrivare da noi.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sonne
@@ -215,7 +215,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die.
 
 1338 Quante carte ha un mazzo da Skat?
-~ gioco tedesco Skat | carte dello Skat | mazzo tedesco da 32
+~ gioco tedesco Skat | carte dello Skat
 = 32 carte. Allo Skat ognuno dei tre giocatori ne riceve dieci, due restano sul tavolo come «Skat».
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Skat
@@ -371,7 +371,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 Come nasce un arcobaleno?
-~ colori dell’arcobaleno | arcobaleno spiegazione | come si forma l’arcobaleno
+~ colori dell’arcobaleno | arcobaleno spiegazione | come si forma l’arcobaleno | cos'è l'arcobaleno | cos'è un arcobaleno
 = Le gocce di pioggia spezzano la luce del sole nei suoi colori, dal rosso al giallo, verde e blu fino al viola. Lo vedi quando hai il sole alle spalle.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -383,7 +383,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 1367 Come nasce la neve?
-~ come si forma la neve | fiocchi di neve | perché nevica
+~ come si forma la neve | fiocchi di neve | perché nevica | cos'è la neve
 = Nelle nuvole fredde goccioline minuscole gelano sulla polvere e diventano cristalli, che crescono in fiocchi. Quasi tutti hanno sei punte.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schnee
@@ -863,7 +863,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft
 
 1448 Cosa significa FYI?
-~ fyi | asap significato | abbreviazioni inglesi nelle mail
+~ fyi | abbreviazioni inglesi nelle mail
 = «For your information», in italiano: per tua informazione. ASAP significa «il prima possibile».
 > -
 # Wiktionary | https://de.wiktionary.org/wiki/FYI
@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Come funziona una bussola?
-~ una bussola | trovare il nord | orientarsi senza bussola | Come trovo il nord senza bussola? | dov'è il nord
+~ una bussola | orientarsi senza bussola
 = L'ago magnetico segue il campo magnetico della Terra e indica il nord. Senza bussola aiuta il sole: a mezzogiorno nell'emisfero nord è a sud.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -3833,7 +3833,7 @@
 # Tipp
 
 2792 Che cosa significa ASAP?
-~ ASAP | che cosa significa TBD | che cosa significa EOD
+~ che cosa significa TBD | che cosa significa EOD
 = «As soon as possible», il prima possibile. TBD è «da decidere» ed EOD «entro fine giornata».
 > -
 # Tipp
@@ -5153,7 +5153,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Plankton
 
 3844 Cos'è la corrente elettrica?
-~ corrente elettrica | volt ampere e watt | differenza tra volt e ampere
+~ corrente elettrica | volt ampere e watt | differenza tra volt e ampere | cos'è l'elettricità
 = Particelle minuscole, gli elettroni, si muovono in un conduttore come il rame. Il volt è la pressione, l'ampere la quantità, il watt la potenza. Non lavorare mai su fili sotto tensione.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elektrischer_Strom
@@ -5812,7 +5812,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 Da dove viene la pioggia?
-~ perché piove | come si forma la pioggia
+~ perché piove | come si forma la pioggia | cos'è la pioggia
 = Il sole fa evaporare l'acqua, soprattutto quella del mare. In alto, dove fa freddo, diventa goccioline e nuvole. Quando le gocce sono abbastanza pesanti, piove.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -12991,5 +12991,71 @@
 5480 A che velocità si può andare in città?
 ~ limite di velocità in città | velocità massima in centro abitato
 = In Italia 50 km/h nei centri abitati, spesso 30 in zone residenziali. Vale sempre il cartello.
+> -
+# Tipp
+
+5483 Raccontami una storia
+~ raccontami una favola | racconta una storia breve | puoi raccontarmi una storia | una storia per il mio bambino
+= In autunno un piccolo riccio cercava un letto. Nel mucchio di foglie abitava già una topolina. «Troppo stretto», disse lei. «Da solo fa troppo freddo», disse lui. Così si strinsero e dormirono al caldo fino a primavera.
+> -
+# Tipp
+
+5484 Quanti lati ha un triangolo?
+~ quanti angoli ha un triangolo | quanti lati ha un esagono | quanti lati ha un quadrato
+= Il triangolo ha tre lati e tre angoli. Il quadrato ne ha quattro, il pentagono cinque, l’esagono sei e l’ottagono otto.
+> -
+# Tipp
+
+5485 Cos’è un quadrato?
+~ cos'è un rettangolo | differenza tra quadrato e rettangolo | com'è fatto un quadrato
+= Una figura con quattro lati uguali e quattro angoli retti, come una casella della scacchiera. Nel rettangolo sono uguali solo i lati opposti.
+> -
+# Tipp
+
+5486 Cos’è un cugino?
+~ cos'è una cugina | chi è mio cugino | cosa vuol dire cugino
+= Il figlio di tuo zio o di tua zia; se è una ragazza si dice cugina. Avete quindi gli stessi nonni.
+> -
+# Tipp
+
+5487 Come si chiama la sorella di mia madre?
+~ come si chiama la sorella di mio padre | cos'è una zia | cos'è uno zio | come si chiama il fratello di mio padre
+= È tua zia. Il fratello di tua madre o di tuo padre è tuo zio, e i loro figli sono i tuoi cugini.
+> -
+# Tipp
+
+5488 Cos’è un cognato?
+~ cos'è una cognata | chi è mio cognato | come si chiama il fratello di mia moglie | come si chiama il marito di mia sorella
+= Il fratello del tuo coniuge o il marito di tua sorella. Se è una donna si dice cognata.
+> -
+# Tipp
+
+5489 Dov’è il nord?
+~ da che parte è il nord | come trovo il nord | dov'è il sud
+= In Europa verso mezzogiorno il sole è a sud, quindi il nord è proprio alle tue spalle. Di notte lo indica la Stella Polare. Molti telefoni hanno anche una bussola.
+> -
+# Tipp
+
+5490 Cos’è un emoji?
+~ cosa sono le emoji | cosa vuol dire emoji | cos'è una faccina
+= Una piccola immagine in un messaggio, per esempio una faccia che ride o un cuore. Mostra i sentimenti che nel testo non si sentono. La parola è giapponese: immagine e carattere.
+> -
+# Tipp
+
+5491 Come metto il telefono in silenzioso?
+~ mettere il cellulare in silenzioso | togliere la suoneria | come abbasso il volume del telefono | modalità silenziosa
+= Premi il tasto per abbassare il volume finché il suono è spento. Sull’iPhone a sinistra c’è un interruttore o un tasto per il silenzioso. Le sveglie di solito suonano lo stesso.
+> -
+# Tipp
+
+5492 Quante carte ha un mazzo?
+~ quante carte ci sono in un mazzo | quante carte ha un mazzo di carte italiane | quante carte ha un mazzo da poker
+= Il mazzo italiano, per esempio napoletano o piacentino, ha 40 carte. Quello francese ne ha 52, più i jolly.
+> -
+# Tipp
+
+5493 Cosa significa ASAP?
+~ cosa vuol dire asap | asap significato
+= «Il prima possibile». È l’abbreviazione dell’inglese «as soon as possible».
 > -
 # Tipp

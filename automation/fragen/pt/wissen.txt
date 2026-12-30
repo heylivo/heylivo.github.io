@@ -215,7 +215,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die.
 
 1338 Quantas cartas tem um baralho de skat?
-~ baralho alemão | cartas do skat | jogo do skat
+~ cartas do skat | jogo do skat
 = 32 cartas. No skat, cada um dos três jogadores recebe dez e duas ficam na mesa.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Skat
@@ -371,7 +371,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 Como se forma o arco-íris?
-~ cores do arco-íris | por que aparece o arco-íris | quando se vê o arco-íris
+~ cores do arco-íris | por que aparece o arco-íris | quando se vê o arco-íris | o que é o arco-íris | o que é um arco-íris
 = As gotas de chuva separam a luz do Sol nas suas cores, do vermelho ao violeta passando por amarelo, verde e azul. Vê-o quando tem o Sol nas costas.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -383,7 +383,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 1367 Como se forma a neve?
-~ por que neva | flocos de neve | como nasce um floco
+~ por que neva | flocos de neve | como nasce um floco | o que é a neve
 = Nas nuvens frias, gotinhas minúsculas congelam sobre grãos de pó e formam cristais que crescem até serem flocos. Quase todos têm seis pontas.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schnee
@@ -863,7 +863,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft
 
 1448 O que significa FYI?
-~ FYI | ASAP | o que quer dizer ASAP
+~ FYI
 = «For your information», em português: para sua informação. ASAP significa «o mais depressa possível».
 > -
 # Wiktionary | https://de.wiktionary.org/wiki/FYI
@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Como funciona uma bússola?
-~ uma bússola | encontrar o norte | orientar-se sem bússola | Como encontro o norte sem bússola? | onde fica o norte
+~ uma bússola | orientar-se sem bússola
 = A agulha magnética segue o campo magnético da Terra e aponta para norte. Sem bússola ajuda o sol: no hemisfério norte ao meio-dia está a sul.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -5122,7 +5122,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Plankton
 
 3844 O que é a corrente elétrica?
-~ corrente elétrica | volts amperes e watts | diferença entre volts e amperes
+~ corrente elétrica | volts amperes e watts | diferença entre volts e amperes | o que é a eletricidade
 = Partículas minúsculas, os eletrões, movem-se por um condutor como o cobre. O volt é a pressão, o ampere a quantidade, o watt a potência. Nunca mexa em fios com corrente.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elektrischer_Strom
@@ -5776,7 +5776,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 De onde vem a chuva?
-~ porque chove | como se forma a chuva
+~ porque chove | como se forma a chuva | o que é a chuva
 = O sol faz evaporar a água, sobretudo a do mar. Lá em cima, onde está frio, formam-se gotinhas e nuvens. Quando as gotas são bastante pesadas, chove.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -12898,5 +12898,65 @@
 5480 A que velocidade se pode andar na cidade?
 ~ limite de velocidade na cidade | velocidade máxima dentro das localidades
 = Em Portugal 50 km/h dentro das localidades, 20 em zonas de coexistência. Os sinais têm sempre prioridade.
+> -
+# Tipp
+
+5483 Conta-me uma história
+~ conte-me uma história | uma história para dormir | conta uma história curta | pode contar-me uma história | uma história para o meu filho
+= No outono, um pequeno ouriço procurava uma cama. No monte de folhas já vivia uma ratinha. «É muito apertado», disse ela. «Sozinho faz muito frio», disse ele. Então juntaram-se e dormiram quentinhos até à primavera.
+> -
+# Tipp
+
+5484 Quantos lados tem um triângulo?
+~ quantos ângulos tem um triângulo | quantos lados tem um hexágono | quantos lados tem um quadrado
+= O triângulo tem três lados e três ângulos. O quadrado tem quatro, o pentágono cinco, o hexágono seis e o octógono oito.
+> -
+# Tipp
+
+5485 O que é um quadrado?
+~ o que é um retângulo | diferença entre quadrado e retângulo | como é um quadrado
+= Uma figura com quatro lados iguais e quatro ângulos retos, como uma casa do tabuleiro de xadrez. No retângulo só são iguais os lados opostos.
+> -
+# Tipp
+
+5486 O que é um primo na família?
+~ o que é uma prima | quem é o meu primo | o que é um primo direito
+= O filho do seu tio ou da sua tia; se for rapariga, chama-se prima. Têm, portanto, os mesmos avós.
+> -
+# Tipp
+
+5487 Como se chama a irmã da minha mãe?
+~ como se chama a irmã do meu pai | o que é uma tia | o que é um tio | como se chama o irmão do meu pai
+= É a sua tia. O irmão da sua mãe ou do seu pai é o seu tio, e os filhos deles são os seus primos.
+> -
+# Tipp
+
+5488 O que é um cunhado?
+~ o que é uma cunhada | quem é o meu cunhado | como se chama o irmão da minha mulher | como se chama o marido da minha irmã
+= O irmão do seu marido ou da sua mulher, ou o marido da sua irmã. Se for mulher, diz-se cunhada.
+> -
+# Tipp
+
+5489 Onde fica o norte?
+~ para que lado é o norte | como encontro o norte | onde fica o sul
+= Na Europa, por volta do meio-dia o sol está a sul, por isso o norte fica mesmo atrás de si. À noite, a Estrela Polar indica-o. Muitos telemóveis também têm bússola.
+> -
+# Tipp
+
+5490 O que é um emoji?
+~ o que são emojis | o que significa emoji | o que é um smiley
+= Uma pequena imagem numa mensagem, por exemplo uma cara a rir ou um coração. Mostra sentimentos que o texto não deixa ouvir. A palavra é japonesa: imagem e letra.
+> -
+# Tipp
+
+5491 Como ponho o telemóvel em silêncio?
+~ pôr o telemóvel no silêncio | silenciar o telemóvel | como baixo o som do telemóvel | tirar o som do telemóvel
+= Carregue no botão de baixar o volume até ficar sem som. No iPhone há à esquerda um interruptor ou botão de silêncio. Os alarmes costumam tocar na mesma.
+> -
+# Tipp
+
+5492 Quantas cartas tem um baralho?
+~ quantas cartas há num baralho | quantas cartas tem um baralho completo | quantas cartas na sueca
+= Um baralho completo tem 52 cartas, mais os jokers. Para a sueca usam-se 40.
 > -
 # Tipp

@@ -215,7 +215,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die.
 
 1338 Hoeveel kaarten heeft een skatspel?
-~ skat kaarten | Duits kaartspel | kaarten per speler bij skat
+~ skat kaarten | kaarten per speler bij skat
 = 32 kaarten. Bij skat krijgt elk van de drie spelers er tien, twee blijven als skat op tafel.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Skat
@@ -371,7 +371,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 Hoe ontstaat een regenboog?
-~ regenboog | kleuren van de regenboog | waarom zie ik een regenboog
+~ regenboog | kleuren van de regenboog | waarom zie ik een regenboog | wat is een regenboog
 = Regendruppels breken het zonlicht en splitsen het in kleuren, van rood via geel, groen en blauw tot violet. Je ziet hem als de zon achter je staat.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -383,7 +383,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 1367 Hoe ontstaat sneeuw?
-~ sneeuw | sneeuwvlokken | waarom sneeuwt het
+~ sneeuw | sneeuwvlokken | waarom sneeuwt het | wat is sneeuw
 = In koude wolken bevriezen piepkleine druppeltjes aan stofdeeltjes tot ijskristallen, die uitgroeien tot vlokken. Bijna allemaal hebben ze zes punten.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schnee
@@ -863,7 +863,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft
 
 1448 Wat betekent FYI?
-~ fyi | asap betekenis | Engelse afkortingen in mails
+~ fyi | Engelse afkortingen in mails
 = “For your information”, in het Nederlands: ter informatie. ASAP betekent “zo snel mogelijk”.
 > -
 # Wiktionary | https://de.wiktionary.org/wiki/FYI
@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Hoe werkt een kompas?
-~ kompas uitleg | het noorden vinden | oriënteren zonder kompas | Hoe vind ik het noorden zonder kompas? | waar is het noorden | richting bepalen zonder kompas
+~ kompas uitleg | oriënteren zonder kompas | richting bepalen zonder kompas
 = De magnetische naald volgt het magneetveld van de aarde en wijst naar het noorden. Zonder kompas helpt de zon: midden op de dag staat ze bij ons in het zuiden.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -3833,7 +3833,7 @@
 # Tipp
 
 2792 Wat betekent ASAP?
-~ ASAP | wat betekent TBD | wat betekent EOD
+~ wat betekent TBD | wat betekent EOD
 = ‘As soon as possible’, zo snel mogelijk. TBD is ‘wordt nog bepaald’ en EOD ‘voor het einde van de dag’.
 > -
 # Tipp
@@ -5153,7 +5153,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Plankton
 
 3844 Wat is elektrische stroom?
-~ elektrische stroom | volt ampère en watt | verschil tussen volt en ampère
+~ elektrische stroom | volt ampère en watt | verschil tussen volt en ampère | wat is elektriciteit
 = Heel kleine deeltjes, elektronen, bewegen door een geleider zoals koper. Volt is de druk, ampère de hoeveelheid, watt het vermogen. Werk nooit aan leidingen waar stroom op staat.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elektrischer_Strom
@@ -5807,7 +5807,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 Waar komt regen vandaan?
-~ waarom regent het | hoe ontstaat regen
+~ waarom regent het | hoe ontstaat regen | wat is regen
 = De zon laat water verdampen, vooral uit de zee. Hoog in de lucht, waar het koud is, worden het druppeltjes en wolken. Zijn de druppels zwaar genoeg, dan regent het.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -12957,5 +12957,65 @@
 5480 Hoe hard mag je in de stad rijden?
 ~ maximumsnelheid binnen de bebouwde kom | hoe hard mag je in de bebouwde kom
 = In Nederland 50 km/u, in veel straten 30 en op een woonerf 15. De borden gaan altijd voor.
+> -
+# Tipp
+
+5483 Vertel me een verhaal
+~ vertel een verhaaltje | een verhaaltje voor het slapengaan | vertel een kort verhaal | kun je me een verhaal vertellen | een verhaaltje voor mijn kind
+= In de herfst zocht een kleine egel een bed. In de hoop bladeren woonde al een muis. “Te krap”, zei zij. “Alleen is het te koud”, zei hij. Dus schoven ze dicht bij elkaar en sliepen warm tot de lente.
+> -
+# Tipp
+
+5484 Hoeveel hoeken heeft een driehoek?
+~ hoeveel zijden heeft een driehoek | hoeveel hoeken heeft een zeshoek | hoeveel hoeken heeft een vierkant
+= Een driehoek heeft drie zijden en drie hoeken. Een vierkant heeft er vier, een vijfhoek vijf, een zeshoek zes en een achthoek acht.
+> -
+# Tipp
+
+5485 Wat is een vierkant?
+~ wat is een rechthoek | verschil tussen vierkant en rechthoek | hoe ziet een vierkant eruit
+= Een vorm met vier even lange zijden en vier rechte hoeken, zoals een vakje op het schaakbord. Bij een rechthoek zijn alleen de overstaande zijden even lang.
+> -
+# Tipp
+
+5486 Wat is een neef?
+~ wat is een nicht | wie is mijn neef | verschil tussen neef en nicht
+= Een neef is de zoon van je oom of tante, maar ook de zoon van je broer of zus. Een meisje heet in beide gevallen nicht.
+> -
+# Tipp
+
+5487 Hoe heet de zus van mijn moeder?
+~ hoe heet de zus van mijn vader | wat is een tante | wat is een oom | hoe heet de broer van mijn vader
+= Dat is je tante. De broer van je moeder of vader is je oom, en hun kinderen zijn je neven en nichten.
+> -
+# Tipp
+
+5488 Wat is een zwager?
+~ wat is een schoonzus | wie is mijn zwager | hoe heet de broer van mijn vrouw | hoe heet de man van mijn zus
+= De broer van je partner of de man van je zus. Een vrouw in die rol heet schoonzus.
+> -
+# Tipp
+
+5489 Waar is het noorden?
+~ welke kant is het noorden | hoe vind ik het noorden | waar is het zuiden
+= Rond de middag staat de zon bij ons in het zuiden, het noorden ligt dus precies achter je. ’s Nachts wijst de Poolster de weg. Veel telefoons hebben ook een kompas-app.
+> -
+# Tipp
+
+5490 Wat is een emoji?
+~ wat zijn emoji's | wat betekent emoji | wat is een smiley
+= Een klein plaatje in een bericht, bijvoorbeeld een lachend gezicht of een hart. Het laat gevoelens zien die je in tekst niet hoort. Het woord is Japans: beeld en schriftteken.
+> -
+# Tipp
+
+5491 Hoe zet ik mijn telefoon op stil?
+~ telefoon op stil zetten | hoe zet ik mijn telefoon zachter | geluid van telefoon uitzetten | telefoon dempen
+= Druk op de volume-omlaagknop tot het geluid uit is. Een iPhone heeft links een schakelaar of knop voor stil. Wekkers gaan meestal toch af.
+> -
+# Tipp
+
+5492 Hoeveel kaarten zitten in een kaartspel?
+~ hoeveel kaarten heeft een kaartspel | hoeveel kaarten zitten er in een pak kaarten | hoeveel speelkaarten
+= Een gewoon spel heeft 52 kaarten, plus de jokers. Voor klaverjassen gebruik je er 32.
 > -
 # Tipp

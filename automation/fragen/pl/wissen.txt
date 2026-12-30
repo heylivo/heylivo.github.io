@@ -53,7 +53,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Erde
 
 1311 Ilu ludzi żyje na świecie?
-~ liczba ludności świata | ludność świata | ile miliardów ludzi
+~ liczba ludności świata | ludność świata | ile miliardów ludzi | ile ludzi żyje na ziemi | ile osób żyje na ziemi | ile ludzi jest na świecie
 = Około 8,4 miliarda (stan na 2026).
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Weltbev%C3%B6lkerung
@@ -371,7 +371,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 Jak powstaje tęcza?
-~ tęcza | kolory tęczy | skąd się bierze tęcza
+~ tęcza | kolory tęczy | skąd się bierze tęcza | co to jest tęcza
 = Krople deszczu załamują światło słoneczne i rozkładają je na kolory, od czerwieni przez żółty, zielony i niebieski do fioletu. Widzisz ją, gdy masz Słońce za plecami.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -383,7 +383,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 1367 Jak powstaje śnieg?
-~ skąd się bierze śnieg | płatki śniegu | dlaczego pada śnieg
+~ skąd się bierze śnieg | płatki śniegu | dlaczego pada śnieg | co to jest śnieg
 = W zimnych chmurach maleńkie kropelki zamarzają na pyłkach w kryształki lodu, które rosną w płatki. Prawie wszystkie mają sześć ramion.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schnee
@@ -863,7 +863,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft
 
 1448 Co znaczy FYI?
-~ fyi | asap co znaczy | angielskie skróty w mailach
+~ fyi | angielskie skróty w mailach
 = „For your information”, po polsku: dla twojej informacji. ASAP znaczy „jak najszybciej”.
 > -
 # Wiktionary | https://de.wiktionary.org/wiki/FYI
@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Jak działa kompas?
-~ kompas wyjaśnienie | znaleźć północ | orientacja bez kompasu | Jak znaleźć północ bez kompasu? | gdzie jest północ | kierunki świata bez kompasu
+~ kompas wyjaśnienie | orientacja bez kompasu | kierunki świata bez kompasu
 = Igła magnetyczna ustawia się według pola Ziemi i wskazuje północ. Bez kompasu pomaga słońce: w południe stoi u nas na południu.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -3833,7 +3833,7 @@
 # Tipp
 
 2792 Co znaczy ASAP?
-~ ASAP | co znaczy TBD | co znaczy EOD
+~ co znaczy TBD | co znaczy EOD
 = „As soon as possible”, czyli jak najszybciej. TBD to „do ustalenia”, a EOD „do końca dnia”.
 > -
 # Tipp
@@ -5153,7 +5153,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Plankton
 
 3844 Co to jest prąd elektryczny?
-~ prąd elektryczny | wolty ampery i waty | różnica między woltem a amperem
+~ prąd elektryczny | wolty ampery i waty | różnica między woltem a amperem | co to jest elektryczność
 = Maleńkie cząstki, elektrony, płyną przez przewodnik, na przykład miedź. Wolt to ciśnienie, amper ilość, wat moc. Nigdy nie pracuj przy przewodach pod napięciem.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elektrischer_Strom
@@ -5807,7 +5807,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 Skąd się bierze deszcz?
-~ dlaczego pada deszcz | jak powstaje deszcz
+~ dlaczego pada deszcz | jak powstaje deszcz | co to jest deszcz
 = Słońce sprawia, że woda paruje, głównie z morza. Wysoko, gdzie jest chłodno, powstają kropelki i chmury. Gdy krople są dość ciężkie, pada deszcz.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -12943,5 +12943,65 @@
 5480 Z jaką prędkością można jechać w mieście?
 ~ ograniczenie prędkości w mieście | prędkość w terenie zabudowanym
 = W Polsce 50 km/h w obszarze zabudowanym, 20 w strefie zamieszkania. Zawsze najważniejsze są znaki.
+> -
+# Tipp
+
+5483 Opowiedz mi historię
+~ opowiedz mi bajkę | bajka na dobranoc | opowiedz krótką historię | możesz mi opowiedzieć bajkę | opowiedz bajkę dziecku
+= Jesienią mały jeż szukał łóżka. W stercie liści mieszkała już mysz. „Za ciasno” – powiedziała. „Samemu za zimno” – powiedział on. Przytulili się więc i spali w cieple aż do wiosny.
+> -
+# Tipp
+
+5484 Ile boków ma trójkąt?
+~ ile kątów ma trójkąt | ile boków ma sześciokąt | ile boków ma kwadrat
+= Trójkąt ma trzy boki i trzy kąty. Kwadrat ma po cztery, pięciokąt pięć, sześciokąt sześć, a ośmiokąt osiem.
+> -
+# Tipp
+
+5485 Co to jest kwadrat?
+~ co to jest prostokąt | różnica między kwadratem a prostokątem | jak wygląda kwadrat
+= Figura o czterech równych bokach i czterech kątach prostych, jak pole na szachownicy. W prostokącie równe są tylko boki naprzeciw siebie.
+> -
+# Tipp
+
+5486 Kto to jest kuzyn?
+~ co to jest kuzyn | kto to jest kuzynka | kto to jest brat cioteczny | kto to jest brat stryjeczny
+= Dziecko Twojego wujka lub cioci. Dziewczyna to kuzynka. Macie więc wspólnych dziadków.
+> -
+# Tipp
+
+5487 Kim jest dla mnie siostra mojej mamy?
+~ kim jest dla mnie siostra taty | jak nazywa się siostra mojej mamy | jak nazywa się brat mojego taty | kto to jest stryj
+= To Twoja ciocia. Brat mamy to wujek, brat taty to stryj, choć zwykle też mówi się wujek. Ich dzieci to Twoi kuzyni i kuzynki.
+> -
+# Tipp
+
+5488 Kto to jest szwagier?
+~ kto to jest szwagierka | jak nazywa się brat mojej żony | jak nazywa się mąż mojej siostry
+= Brat Twojej żony lub męża albo mąż Twojej siostry. Kobieta to szwagierka, a żona brata to bratowa.
+> -
+# Tipp
+
+5489 Gdzie jest północ?
+~ w którą stronę jest północ | jak znaleźć północ | gdzie jest południe
+= W południe słońce jest u nas na południu, więc północ masz dokładnie za plecami. Nocą wskazuje ją Gwiazda Polarna. Wiele telefonów ma też kompas.
+> -
+# Tipp
+
+5490 Co to jest emoji?
+~ co to są emotikony | co znaczy emoji | co to jest emotka
+= Mały obrazek w wiadomości, na przykład śmiejąca się twarz albo serce. Pokazuje uczucia, których w tekście nie słychać. Słowo jest japońskie: obraz i znak pisma.
+> -
+# Tipp
+
+5491 Jak wyciszyć telefon?
+~ wyciszyć telefon | tryb cichy w telefonie | jak ściszyć telefon | wyłączyć dźwięk w telefonie
+= Naciskaj dolny przycisk głośności, aż dźwięk się wyłączy. iPhone ma po lewej przełącznik lub przycisk trybu cichego. Budziki zwykle i tak dzwonią.
+> -
+# Tipp
+
+5492 Ile kart jest w talii?
+~ ile kart ma talia | ile kart jest w talii kart | ile kart w pełnej talii
+= Pełna talia ma 52 karty, do tego zwykle jokery. Mała talia ma 24 karty, od dziewiątek w górę.
 > -
 # Tipp

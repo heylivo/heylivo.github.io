@@ -215,7 +215,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die.
 
 1338 Skat destesinde kaç kart var?
-~ skat kaç kart | alman iskambili | skat oyunu
+~ skat kaç kart | skat oyunu
 = 32 kart. Skat'ta üç oyuncunun her biri on kart alır, ikisi masada kalır.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Skat
@@ -371,7 +371,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 Gökkuşağı nasıl oluşur?
-~ gökkuşağının renkleri | gökkuşağı neden olur | gökkuşağı ne zaman çıkar
+~ gökkuşağının renkleri | gökkuşağı neden olur | gökkuşağı ne zaman çıkar | gökkuşağı nedir
 = Yağmur damlaları güneş ışığını renklerine ayırır: kırmızıdan sarı, yeşil ve maviden geçerek mora. Güneş arkandayken görürsün.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -383,7 +383,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 1367 Kar nasıl oluşur?
-~ kar neden yağar | kar tanesi | kar taneleri neden altıgen
+~ kar neden yağar | kar tanesi | kar taneleri neden altıgen | kar nedir
 = Soğuk bulutlarda minik damlacıklar toz tanelerinde donar ve büyüyüp kar tanesi olan kristaller oluşur. Neredeyse hepsinin altı ucu vardır.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schnee
@@ -863,7 +863,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft
 
 1448 FYI ne demek?
-~ asap ne demek | fyi kısaltması | mailde fyi
+~ fyi kısaltması | mailde fyi
 = «For your information», Türkçesi: bilgin olsun. ASAP «olabildiğince çabuk» demektir.
 > -
 # Wiktionary | https://de.wiktionary.org/wiki/FYI
@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Pusula nasıl çalışır?
-~ pusula | kuzeyi bulmak | pusulasız yön bulma | Pusula olmadan kuzeyi nasıl bulurum? | kuzey ne tarafta
+~ pusula | pusulasız yön bulma
 = Mıknatıslı iğne Dünya'nın manyetik alanına uyar ve kuzeyi gösterir. Pusula yoksa güneş yardım eder: öğlen bizde güneydedir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -3323,7 +3323,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Blinddarm
 
 2568 Karaciğer ne yapar?
-~ karaciğerin görevi | karaciğer nerede | karaciğer yeniden büyür mü
+~ karaciğerin görevi | karaciğer nerede | karaciğer yeniden büyür mü | karaciğer ne işe yarar
 = Kanı temizler, enerji depolar ve safra yapar. Karnın sağ üstündedir, yaklaşık bir buçuk kilodur ve yeniden bile büyüyebilir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Leber
@@ -5093,7 +5093,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Plankton
 
 3844 Elektrik akımı nedir?
-~ elektrik akımı | volt amper ve watt | volt ile amper farkı
+~ elektrik akımı | volt amper ve watt | volt ile amper farkı | elektrik nedir
 = Elektron denen minik parçacıklar bakır gibi bir iletkenden geçer. Volt basınç, amper miktar, watt güçtür. Elektrik verilmiş kablolarda asla çalışma.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elektrischer_Strom
@@ -5753,7 +5753,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 Yağmur nereden gelir?
-~ yağmur neden yağar | yağmur nasıl oluşur | neden yağmur yağar | yağmur niye yağar
+~ yağmur neden yağar | yağmur nasıl oluşur | neden yağmur yağar | yağmur niye yağar | yağmur nedir
 = Güneş suyu, en çok da denizi buharlaştırır. Yukarıda hava soğuktur, buhar damlacık ve bulut olur. Damlalar yeterince ağırlaşınca yağmur yağar.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -12861,5 +12861,71 @@
 5480 Şehir içinde hız sınırı kaç?
 ~ şehir içi hız sınırı | şehirde kaçla gidilir
 = Türkiye'de otomobiller için genelde 50 km/s, tabela başka bir şey diyorsa o geçerlidir.
+> -
+# Tipp
+
+5483 Bana bir hikâye anlat
+~ bana bir hikaye anlat | bana bir masal anlat | uyku masalı | kısa bir hikaye anlat | bana hikaye anlatır mısın | çocuğuma masal anlat
+= Sonbaharda küçük bir kirpi yatak arıyordu. Yaprak yığınında zaten bir fare yaşıyordu. «Çok dar», dedi fare. «Tek başına çok soğuk», dedi kirpi. Birbirlerine sokuldular ve bahara kadar sıcacık uyudular.
+> -
+# Tipp
+
+5484 Üçgenin kaç kenarı var?
+~ üçgenin kaç köşesi var | altıgenin kaç kenarı var | karenin kaç kenarı var
+= Üçgenin üç kenarı ve üç köşesi vardır. Karenin dört, beşgenin beş, altıgenin altı, sekizgenin sekiz kenarı vardır.
+> -
+# Tipp
+
+5485 Kare nedir?
+~ dikdörtgen nedir | kare ile dikdörtgen farkı | kare nasıl bir şekildir
+= Dört eşit kenarı ve dört dik açısı olan şekildir, satranç tahtasındaki kutular gibi. Dikdörtgende yalnızca karşılıklı kenarlar eşittir.
+> -
+# Tipp
+
+5486 Kuzen ne demek?
+~ kuzen nedir | kuzenim kim olur | kuzin ne demek
+= Amcanın, dayının, halanın veya teyzenin çocuğudur. Yani dedeniz ve nineniz ortaktır.
+> -
+# Tipp
+
+5487 Annemin kız kardeşi neyim olur?
+~ babamın kız kardeşi neyim olur | teyze ne demek | hala ne demek | amca ne demek | dayı ne demek
+= Annenin kız kardeşi teyzen, erkek kardeşi dayındır. Babanın kız kardeşi halan, erkek kardeşi amcandır.
+> -
+# Tipp
+
+5488 Kayınbirader ne demek?
+~ baldız ne demek | enişte ne demek | yenge ne demek | karımın erkek kardeşi neyim olur
+= Eşinin erkek kardeşidir. Karının kız kardeşi baldız, kocanın kız kardeşi görümcedir. Kız kardeşinin veya ablanın kocası eniştendir.
+> -
+# Tipp
+
+5489 Kuzey nerede?
+~ kuzey ne tarafta | kuzeyi nasıl bulurum | güney ne tarafta
+= Öğle vakti güneş güneydedir, yani güneşe sırtını dönersen kuzeye bakarsın. Gece Kutup Yıldızı kuzeyi gösterir. Birçok telefonda pusula da var.
+> -
+# Tipp
+
+5490 Emoji nedir?
+~ emoji ne demek | emojiler ne işe yarar | gülen yüz ne demek
+= Mesajdaki küçük resimdir, örneğin gülen bir yüz ya da kalp. Yazıda duyulmayan duyguları gösterir. Kelime Japoncadır: resim ve yazı işareti.
+> -
+# Tipp
+
+5491 Telefonu nasıl sessize alırım?
+~ telefonu sessize almak | telefonun sesini nasıl kısarım | sessiz mod nasıl açılır | telefonun sesini kapatmak
+= Ses kapanana kadar ses kısma tuşuna bas. iPhone'da sol yanda sessiz mod için bir düğme var. Alarmlar genelde yine de çalar.
+> -
+# Tipp
+
+5492 Bir destede kaç kart var?
+~ iskambil destesinde kaç kart var | bir deste kaç kart | iskambilde kaç kağıt var
+= Bir iskambil destesinde 52 kart vardır, genelde jokerler de eklenir.
+> -
+# Tipp
+
+5493 ASAP ne demek?
+~ asap anlamı | asap nedir
+= «Mümkün olan en kısa sürede» demektir. İngilizce «as soon as possible» ifadesinin kısaltmasıdır.
 > -
 # Tipp

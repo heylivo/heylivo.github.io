@@ -215,7 +215,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die.
 
 1338 How many cards are in a skat deck?
-~ skat cards | skat deck
+~ skat cards
 = 32 cards. In Skat each of the three players gets ten, and two stay on the table as the skat.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Skat
@@ -371,7 +371,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 How does a rainbow form?
-~ what makes a rainbow | rainbow colours | colors of the rainbow | how is a rainbow made
+~ what makes a rainbow | rainbow colours | colors of the rainbow | how is a rainbow made | what is a rainbow
 = Raindrops bend sunlight and split it into its colours, from red through yellow, green and blue to violet. You see it when the sun is behind you.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -383,7 +383,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 1367 How does snow form?
-~ how is snow made | why do snowflakes have six corners | what is snow made of
+~ how is snow made | why do snowflakes have six corners | what is snow made of | what is snow
 = In cold clouds tiny droplets freeze on specks of dust into ice crystals, which grow into flakes. Almost all have six corners.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schnee
@@ -863,7 +863,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft
 
 1448 What does FYI mean?
-~ fyi | what does asap mean | asap meaning | fyi meaning
+~ fyi | fyi meaning
 = "For your information". ASAP means "as soon as possible".
 > -
 # Wiktionary | https://de.wiktionary.org/wiki/FYI
@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 How does a compass work?
-~ compass explained | find north | north without a compass | How do I find north without a compass? | which way is north | find directions without a compass
+~ compass explained | find directions without a compass
 = The magnetic needle lines up with the Earth's magnetic field and points north. Without one the sun helps: at midday it's in the south in the northern hemisphere.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -5890,7 +5890,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 Where does rain come from?
-~ how does rain form | why does it rain
+~ how does rain form | why does it rain | how is rain made | what is rain
 = The sun makes water evaporate, mostly from the sea. High up, where it is cool, it turns into droplets and clouds. When the drops are heavy enough, it rains.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -13079,5 +13079,59 @@
 5482 How do I take a photo with my phone?
 ~ how do i take a picture | take a photo
 = Open the camera app, hold the phone steady, tap your subject to focus and then press the round button. Give the lens a quick wipe first.
+> -
+# Tipp
+
+5483 Tell me a story
+~ tell me a bedtime story | a story please | tell a short story | can you tell me a story | tell my child a story
+= In autumn a little hedgehog looked for a bed. A mouse already lived in the pile of leaves. “Too tight,” she said. “Too cold alone,” he said. So they moved closer and slept warm until spring.
+> -
+# Tipp
+
+5485 What is a square?
+~ what is a rectangle | difference between a square and a rectangle | what does a square look like
+= A shape with four equal sides and four right angles, like a field on a chessboard. In a rectangle only the opposite sides have to be equal.
+> -
+# Tipp
+
+5486 What is a cousin?
+~ who is my cousin | what is a first cousin | what does cousin mean
+= The child of your uncle or aunt. So you share the same grandparents. Your parents' cousins' children are your second cousins.
+> -
+# Tipp
+
+5487 What do you call my mother's sister?
+~ what do you call my father's sister | what is an aunt | what is an uncle | what do you call my father's brother
+= That's your aunt. The brother of your mother or father is your uncle. Their children are your cousins.
+> -
+# Tipp
+
+5488 What is a brother-in-law?
+~ what is a sister in law | who is my brother in law | what do you call my wife's brother | what do you call my sister's husband
+= The brother of your husband or wife, or the husband of your sister. For a woman in this role you say sister-in-law.
+> -
+# Tipp
+
+5489 Which way is north?
+~ where is north | how do i find north | which way is south | how to find north without a compass
+= In Europe the sun is in the south around midday, so with your back to it you face north. At night the North Star shows the way. Many phones also have a compass app.
+> -
+# Tipp
+
+5490 What is an emoji?
+~ what are emojis | what does emoji mean | what is a smiley
+= A small picture in a message, such as a laughing face or a heart. It shows feelings you can't hear in text. The word is Japanese: picture and written character.
+> -
+# Tipp
+
+5491 How do I mute my phone?
+~ how do i put my phone on silent | silence my phone | turn my phone down | phone on silent
+= Press the volume down button until the sound is off. An iPhone has a switch or button on the left for silent mode. Alarms usually still ring.
+> -
+# Tipp
+
+5493 What does ASAP mean?
+~ asap meaning | what does asap stand for
+= “As soon as possible”.
 > -
 # Tipp

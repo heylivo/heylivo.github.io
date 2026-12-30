@@ -35,3 +35,21 @@ if (livoBezug("wie alt wird sie", { q: "was ist die mona lisa", kind: "own", at:
 if (livoBezug("wo hängt sie", { q: "was ist die mona lisa", kind: "katalog", at: Date.now() - 200000 }, "de") !== "wo hängt sie") { bad++; console.log("FALSCH: zu lange her"); }
 console.log(`Anschlussfragen: ${T.length + 2 - bad} von ${T.length + 2} richtig`);
 process.exitCode = bad ? 1 : 0;
+// Stadt aus der Antwort ("Hauptstadt … Rom." -> "Wie viele Einwohner hat sie?") und "Und eine Katze?" mit nachgebautem Katalog (30.12.2026)
+{
+  const land = (t) => ({ q: "x", t, kind: "land", at: Date.now() }), kat = (q) => ({ q, t: "", kind: "katalog", at: Date.now() });
+  const C = [
+    ["de", land("Die Hauptstadt von Italien ist Rom."), "Wie viele Einwohner hat sie?", "wie viele einwohner hat Rom?"], ["en", land("The capital of Italy is Rome."), "How many people live there?", "what is the population of Rome?"],
+    ["el", land("Ιταλία – πρωτεύουσα: Ρώμη."), "Πόσους κατοίκους έχει;", "πόσους κατοίκους έχει Ρώμη?"], ["es", land("Italia: la capital es Roma."), "¿Cuántos habitantes tiene?", "cuántos habitantes tiene Roma?"],
+    ["fr", land("Italie : la capitale est Rome."), "Combien d’habitants a-t-elle ?", "combien d'habitants a Rome?"], ["it", land("Francia: la capitale è Parigi."), "Quanti abitanti ha?", "quanti abitanti ha Parigi?"],
+    ["nl", land("Italië: de hoofdstad is Rome."), "Hoeveel inwoners heeft het?", "hoeveel inwoners heeft Rome?"], ["pl", land("Włochy: stolica to Rzym."), "Ilu ma mieszkańców?", "ilu mieszkańców ma Rzym?"],
+    ["pt", land("Itália: a capital é Roma."), "Quantos habitantes tem?", "quantos habitantes tem Roma?"], ["tr", land("İtalya: başkent Roma."), "Nüfusu kaç?", "Roma nüfusu kaç?"],
+    ["de", kat("Wie alt wird ein Hund?"), "Und eine Katze?", "wie alt wird eine katze?"], ["en", kat("How long do dogs live?"), "And cats?", "how long do cats live?"], ["de", kat("Wie sagt man danke auf Spanisch?"), "Und auf Griechisch?", "wie sagt man danke auf griechisch?"],
+    ["de", kat("Wie alt wird ein Hund?"), "Und morgen?", "Und morgen?"]
+  ];
+  globalThis.livoKatalog = { said: (t) => /^(wie alt wird eine katze|how long do cats live)\??$/i.test(t) };
+  let schlecht = 0;
+  for (const [l, a, q, want] of C) { const r = globalThis.livoBezug(q, a, l); if (r !== want) { schlecht++; console.log("FALSCH " + l + " | " + q + " | " + r + " | erwartet: " + want); } }
+  console.log("Stadt und neuer Name: " + (C.length - schlecht) + " von " + C.length + " richtig");
+  if (schlecht) process.exit(1);
+}

@@ -831,9 +831,12 @@
   function isLeap(y) { return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0; }
   function leapAnswer(q) {
     var Q = K.qx(), y = yearIn(q) || t0().getFullYear() + (Q.nextYear.test(q) ? 1 : 0);
-    if (isLeap(y)) return fill(X.leapT.yes, { y: y });
+    var next = !yearIn(q) && /nachst|naechst|next|επομεν|proxim|prochain|prossim|volgende|nastepn|sonraki/.test(K.plain ? K.plain(q) : q.normalize("NFD").replace(/[\u0300-\u036f]/g, "")); // "Wann ist das nächste Schaltjahr?": ohne "Nein" davor
+    if (next) y = t0().getFullYear();
+    if (isLeap(y) && !next) return fill(X.leapT.yes, { y: y });
     var y2 = y + 1;
     while (!isLeap(y2)) y2++;
+    if (next) return fill(X.leapT.no.split(". ").pop(), { y2: y2 });
     return fill(X.leapT.no, { y: y, y2: y2 });
   }
   function mlenAnswer(text, s, q) {

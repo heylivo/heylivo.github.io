@@ -323,7 +323,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Haut
 
 1357 Combien de sang a un être humain ?
-~ litres de sang | quantité de sang dans le corps | volume sanguin
+~ litres de sang | quantité de sang dans le corps | volume sanguin | combien de sang a une personne | combien de litres de sang | combien de sang a un humain
 = Un adulte en a environ 4,5 à 6 litres.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Blutvolumen
@@ -371,7 +371,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 Comment se forme un arc-en-ciel ?
-~ arc-en-ciel | couleurs de l’arc-en-ciel | quand voit-on un arc-en-ciel
+~ arc-en-ciel | couleurs de l’arc-en-ciel | quand voit-on un arc-en-ciel | c'est quoi un arc-en-ciel | qu'est-ce qu'un arc-en-ciel
 = Les gouttes de pluie séparent la lumière du Soleil en couleurs, du rouge au violet en passant par le jaune, le vert et le bleu. Vous le voyez quand vous avez le Soleil dans le dos.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -383,7 +383,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 1367 Comment se forme la neige ?
-~ neige | flocons de neige | pourquoi il neige en hiver
+~ neige | flocons de neige | pourquoi il neige en hiver | c'est quoi la neige | qu'est-ce que la neige
 = Dans les nuages froids, de minuscules gouttes gèlent sur des poussières et forment des cristaux qui deviennent des flocons. Presque tous ont six branches.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schnee
@@ -557,7 +557,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Christoph_Kolumbus
 
 1396 Qui était Albert Einstein ?
-~ Einstein | théorie de la relativité | E = mc²
+~ Einstein | théorie de la relativité | E = mc² | qui était einstein | qui est einstein | c'est qui einstein
 = Un physicien né à Ulm, connu pour la théorie de la relativité et la formule E = mc². Il a reçu le prix Nobel pour avoir expliqué l’effet photoélectrique.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Albert_Einstein
@@ -863,7 +863,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft
 
 1448 Que veut dire FYI ?
-~ FYI | ASAP | que veut dire ASAP
+~ FYI
 = « For your information », en français : pour votre information. ASAP veut dire « dès que possible ».
 > -
 # Wiktionary | https://de.wiktionary.org/wiki/FYI
@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Comment fonctionne une boussole ?
-~ une boussole | trouver le nord | s'orienter sans boussole | Comment trouver le nord sans boussole ? | où est le nord
+~ une boussole | s'orienter sans boussole
 = L'aiguille aimantée suit le champ magnétique de la Terre et montre le nord. Sans boussole, le soleil aide : à midi, il est au sud dans l'hémisphère nord.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -5134,7 +5134,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Plankton
 
 3844 Qu'est-ce que le courant électrique ?
-~ courant électrique | volts ampères et watts | différence entre volts et ampères
+~ courant électrique | volts ampères et watts | différence entre volts et ampères | c'est quoi l'électricité | qu'est-ce que l'électricité
 = De minuscules particules, les électrons, circulent dans un conducteur comme le cuivre. Le volt est la pression, l'ampère la quantité, le watt la puissance. Ne travaillez jamais sur des fils sous tension.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elektrischer_Strom
@@ -5800,7 +5800,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 D'où vient la pluie ?
-~ pourquoi pleut-il | comment se forme la pluie | pourquoi il pleut | pourquoi est-ce qu il pleut
+~ pourquoi pleut-il | comment se forme la pluie | pourquoi il pleut | pourquoi est-ce qu il pleut | c'est quoi la pluie
 = Le soleil fait évaporer l'eau, surtout celle de la mer. En haut, où il fait frais, elle devient gouttelettes et nuages. Quand les gouttes sont assez lourdes, il pleut.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -12897,5 +12897,71 @@
 5480 À quelle vitesse peut-on rouler en ville ?
 ~ limitation de vitesse en ville | vitesse maximale en ville
 = En France 50 km/h, mais 30 dans beaucoup de rues et presque partout à Paris. Les panneaux priment.
+> -
+# Tipp
+
+5483 Raconte-moi une histoire
+~ racontez-moi une histoire | une histoire pour dormir | raconte une petite histoire | peux-tu me raconter une histoire | une histoire pour mon enfant
+= En automne, un petit hérisson cherchait un lit. Une souris habitait déjà le tas de feuilles. « Trop serré », dit-elle. « Trop froid tout seul », dit-il. Alors ils se blottirent et dormirent au chaud jusqu’au printemps.
+> -
+# Tipp
+
+5484 Combien de côtés a un triangle ?
+~ combien d'angles a un triangle | combien de côtés a un hexagone | combien de côtés a un carré
+= Le triangle a trois côtés et trois angles. Le carré en a quatre, le pentagone cinq, l’hexagone six et l’octogone huit.
+> -
+# Tipp
+
+5485 Qu’est-ce qu’un carré ?
+~ c'est quoi un carré | c'est quoi un rectangle | différence entre carré et rectangle
+= Une forme avec quatre côtés égaux et quatre angles droits, comme une case d’échiquier. Dans un rectangle, seuls les côtés opposés sont égaux.
+> -
+# Tipp
+
+5486 Qu’est-ce qu’un cousin ?
+~ c'est quoi un cousin | c'est quoi une cousine | qui est mon cousin
+= L’enfant de votre oncle ou de votre tante. Une fille s’appelle cousine. Vous avez donc des grands-parents communs.
+> -
+# Tipp
+
+5487 Comment s’appelle la sœur de ma mère ?
+~ comment s'appelle la soeur de mon père | c'est quoi une tante | c'est quoi un oncle | comment s'appelle le frère de mon père
+= C’est votre tante. Le frère de votre mère ou de votre père est votre oncle, et leurs enfants sont vos cousins.
+> -
+# Tipp
+
+5488 Qu’est-ce qu’un beau-frère ?
+~ c'est quoi un beau-frère | c'est quoi une belle-soeur | comment s'appelle le frère de ma femme | comment s'appelle le mari de ma soeur
+= Le frère de votre conjoint ou le mari de votre sœur. Pour une femme, on dit belle-sœur.
+> -
+# Tipp
+
+5490 Qu’est-ce qu’un emoji ?
+~ c'est quoi un emoji | que veut dire emoji | c'est quoi un smiley
+= Une petite image dans un message, par exemple un visage qui rit ou un cœur. Elle montre des sentiments que le texte ne fait pas entendre. Le mot est japonais : image et caractère.
+> -
+# Tipp
+
+5491 Comment mettre le téléphone en silencieux ?
+~ mettre le portable en silencieux | couper le son du téléphone | comment baisser le son du portable | mode silencieux
+= Appuyez sur le bouton volume bas jusqu’à couper le son. L’iPhone a à gauche un interrupteur ou un bouton pour le silencieux. Les réveils sonnent en général quand même.
+> -
+# Tipp
+
+5492 Combien de cartes dans un jeu ?
+~ combien de cartes dans un jeu de cartes | combien de cartes dans un paquet
+= Un jeu complet compte 52 cartes, plus les jokers. Pour la belote, on en prend 32.
+> -
+# Tipp
+
+5493 Que veut dire ASAP ?
+~ que signifie asap | c'est quoi asap
+= « Dès que possible ». C’est l’abréviation de l’anglais « as soon as possible ».
+> -
+# Tipp
+
+5489 Où est le nord ?
+~ dans quelle direction est le nord | comment trouver le nord | où est le sud
+= En Europe, vers midi, le soleil est au sud : dos au soleil, vous regardez donc vers le nord. La nuit, l’étoile polaire l’indique. Beaucoup de téléphones ont aussi une boussole.
 > -
 # Tipp

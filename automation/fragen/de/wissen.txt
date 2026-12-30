@@ -13,7 +13,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
 
 1304 Wie weit ist die Sonne entfernt?
-~ entfernung sonne | abstand erde sonne | wie weit ist die sonne von der erde weg | wie viele kilometer zur sonne | wie weit ist es bis zur sonne
+~ entfernung sonne | abstand erde sonne | wie weit ist die sonne von der erde weg | wie viele kilometer zur sonne | wie weit ist es bis zur sonne | wie weit ist die sonne weg | wie weit weg ist die sonne
 = Rund 150 Millionen Kilometer. Ihr Licht braucht bis zu uns gut acht Minuten.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sonne
@@ -373,7 +373,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 Wie entsteht ein Regenbogen?
-~ regenbogen | regenbogen entstehung | wann sieht man einen regenbogen | farben vom regenbogen | regenbogen farben | welche farben hat der regenbogen | warum gibt es regenbogen
+~ regenbogen | regenbogen entstehung | wann sieht man einen regenbogen | farben vom regenbogen | regenbogen farben | welche farben hat der regenbogen | warum gibt es regenbogen | was ist ein regenbogen
 = Regentropfen brechen das Sonnenlicht und zerlegen es in seine Farben, von Rot über Gelb, Grün und Blau bis Violett. Du siehst ihn, wenn die Sonne hinter dir steht.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -871,7 +871,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/MfG
 
 1448 Was bedeutet FYI?
-~ fyi | fyi bedeutung | was heißt fyi | was heißt asap | asap bedeutung | was bedeutet tbd
+~ fyi | fyi bedeutung | was heißt fyi | was bedeutet tbd
 = „For your information“, auf Deutsch: zu deiner Information. ASAP heißt „so schnell wie möglich“.
 > -
 # Wiktionary | https://de.wiktionary.org/wiki/FYI
@@ -2431,7 +2431,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 Wie funktioniert ein Kompass?
-~ kompass lesen | warum zeigt der kompass nach norden | himmelsrichtungen bestimmen | norden finden | kompassnadel | Wie finde ich Norden ohne Kompass? | wo ist norden | himmelsrichtung ohne kompass | norden mit der uhr finden
+~ kompass lesen | himmelsrichtungen bestimmen | kompassnadel | Wie finde ich Norden ohne Kompass? | himmelsrichtung ohne kompass
 = Die magnetische Nadel richtet sich nach dem Magnetfeld der Erde aus und zeigt nach Norden. Ohne Kompass hilft die Sonne: Mittags steht sie bei uns im Süden.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -4129,7 +4129,7 @@
 # Tipp
 
 2792 Was bedeutet ASAP?
-~ asap | so schnell wie möglich abkürzung | englische abkürzungen büro | tbd bedeutung | eod bedeutung
+~ so schnell wie möglich abkürzung | englische abkürzungen büro | tbd bedeutung | eod bedeutung
 = „As soon as possible“, also so schnell wie möglich. TBD heißt „wird noch geklärt“, EOD „bis Feierabend“.
 > -
 # Tipp
@@ -6517,7 +6517,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 Woher kommt der Regen?
-~ wie entsteht regen | warum regnet es | warum gibt es regen
+~ wie entsteht regen | warum regnet es | warum gibt es regen | was ist regen
 = Die Sonne lässt Wasser verdunsten, vor allem über dem Meer. In der kühlen Höhe werden daraus Tröpfchen und Wolken. Sind die Tropfen schwer genug, regnet es.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -6787,7 +6787,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Ampel
 
 4325 Wie rufe ich die Polizei?
-~ wie ruft man die polizei | polizei rufen
+~ wie ruft man die polizei | polizei rufen | welche nummer hat die polizei | wie ist die nummer der polizei
 = In Deutschland wählst du die 110, in Österreich die 133 und in der Schweiz die 117. In der ganzen EU geht im Notfall auch die 112, der Anruf kostet nichts.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Notruf
@@ -12840,5 +12840,65 @@
 5480 Wie schnell darf man in der Stadt fahren?
 ~ tempolimit stadt | wie schnell innerorts | geschwindigkeit innerorts | höchstgeschwindigkeit in der stadt
 = In Deutschland 50 km/h, wenn kein Schild etwas anderes sagt. In Wohngebieten sind oft 30 erlaubt, in Spielstraßen nur Schritttempo.
+> -
+# Tipp
+
+5483 Erzähl mir eine Geschichte
+~ erzähl mir eine gute-nacht-geschichte | eine geschichte bitte | erzähl eine kleine geschichte | kannst du mir eine geschichte erzählen | erzähl meinem kind eine geschichte
+= Ein kleiner Igel suchte im Herbst ein Bett. Im Laubhaufen wohnte schon eine Maus. „Zu eng“, sagte sie. „Zu kalt allein“, sagte er. Da rückten sie zusammen und schliefen warm bis zum Frühling.
+> -
+# Tipp
+
+5485 Was ist ein Quadrat?
+~ was ist ein rechteck | unterschied quadrat und rechteck | wie sieht ein quadrat aus
+= Eine Form mit vier gleich langen Seiten und vier rechten Winkeln, wie ein Feld auf dem Schachbrett. Beim Rechteck sind nur die gegenüberliegenden Seiten gleich lang.
+> -
+# Tipp
+
+5486 Was ist ein Cousin?
+~ was ist eine cousine | was ist ein vetter | wer ist mein cousin | was ist ein cousin zweiten grades
+= Das Kind von deinem Onkel oder deiner Tante. Ein Junge heißt Cousin oder Vetter, ein Mädchen Cousine. Ihr habt also gemeinsame Großeltern.
+> -
+# Tipp
+
+5487 Wie heißt die Schwester meiner Mutter?
+~ wie heißt die schwester meines vaters | was ist eine tante | was ist ein onkel | wie heißt der bruder meines vaters | wie heißt der bruder meiner mutter
+= Das ist deine Tante, der Bruder von Mutter oder Vater ist dein Onkel. Ihre Kinder sind deine Cousins und Cousinen.
+> -
+# Tipp
+
+5488 Was ist ein Schwager?
+~ was ist eine schwägerin | wer ist mein schwager | wie heißt der bruder meiner frau | wie heißt der mann meiner schwester
+= Der Bruder von deinem Partner oder der Mann von deiner Schwester. Die Frau in dieser Rolle heißt Schwägerin.
+> -
+# Tipp
+
+5489 Wo ist Norden?
+~ in welcher richtung ist norden | wie finde ich norden | wo ist süden | himmelsrichtung herausfinden
+= Gegen Mittag steht die Sonne bei uns im Süden, Norden liegt also genau in deinem Rücken. Nachts zeigt der Polarstern nach Norden. Viele Handys haben auch eine Kompass-App.
+> -
+# Tipp
+
+5490 Was ist ein Emoji?
+~ was sind emojis | was bedeutet emoji | was ist ein smiley
+= Ein kleines Bild in einer Nachricht, zum Beispiel ein lachendes Gesicht oder ein Herz. Es zeigt Gefühle, die man im Text sonst nicht hört. Das Wort kommt aus dem Japanischen: Bild und Schriftzeichen.
+> -
+# Tipp
+
+5491 Wie stelle ich das Handy leise?
+~ handy stumm schalten | wie schalte ich das handy stumm | handy lautlos stellen | handy auf lautlos | wie mache ich das handy leiser
+= Drück die untere Lautstärketaste, bis der Ton aus ist. Beim iPhone gibt es links einen Schalter oder eine Taste für lautlos. Wecker klingeln meist trotzdem.
+> -
+# Tipp
+
+5492 Wie viele Karten hat ein Kartenspiel?
+~ wie viele karten hat ein normales kartenspiel | wie viele karten sind in einem kartendeck | romméblatt wie viele karten
+= Ein großes Blatt hat 52 Karten, dazu kommen meist noch Joker. Ein Skatblatt hat 32 Karten.
+> -
+# Tipp
+
+5493 Was heißt ASAP?
+~ asap bedeutung | wofür steht asap
+= „So schnell wie möglich“. Es ist die Abkürzung für das englische „as soon as possible“.
 > -
 # Tipp

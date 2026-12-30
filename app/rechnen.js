@@ -709,6 +709,7 @@
   root.livoRechnen = function (text, loose) {
     var l = lang(), X = L[l];
     if (!X) return null;
+    if (root.livoZahlwort) text = root.livoZahlwort(String(text || ""), l); // "zehn Prozent von achtzig"
     var s = norm(text);
     if (s.length > 120) return story(text, X, l);
     if (!s) return null;

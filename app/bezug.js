@@ -89,11 +89,45 @@
     if (/^(?:es)$/.test(p)) return !/^(?:die|der|den|eine) /.test(x);
     return !/^(?:der|den|das|ein|einen) /.test(x);
   }
+  // "Was ist die Hauptstadt von Italien?" -> "Wie viele Einwohner hat sie?": die Stadt steht in der Antwort. [Frage, neue Frage]
+  var CAPT = /hauptstadt|capital|hoofdstad|stolica|πρωτεύουσα|başkent/i, CITY = {
+    de: ["^(?:und )?wie ?viele (?:einwohner|menschen|leute) (?:hat|leben|wohnen|gibt es)(?: denn)? (?:sie|es|die stadt|dort|da|diese stadt)$", "wie viele einwohner hat {x}"],
+    en: ["^(?:and )?(?:how many (?:people|inhabitants) (?:live there|live in it|does it have|are there)|what(?:'s| is) (?:the|its) population)$", "what is the population of {x}"],
+    el: ["^(?:και )?(?:πόσους κατοίκους έχει|πόσοι (?:άνθρωποι )?(?:ζουν|μένουν) εκεί|τι πληθυσμό έχει)$", "πόσους κατοίκους έχει {x}"],
+    es: ["^(?:y )?(?:cuántos habitantes tiene|cuánta gente vive (?:allí|ahí)|qué población tiene)$", "cuántos habitantes tiene {x}"],
+    fr: ["^(?:et )?(?:combien d'habitants (?:a-t-elle|y a-t-il|elle a)|elle a combien d'habitants|combien de gens y habitent)$", "combien d'habitants a {x}"],
+    it: ["^(?:e )?(?:quanti abitanti (?:ha|ci sono)|quante persone ci (?:vivono|abitano))$", "quanti abitanti ha {x}"],
+    nl: ["^(?:en )?(?:hoeveel (?:inwoners|mensen) (?:heeft|wonen|zijn) (?:het|ze|die stad|er|daar))$", "hoeveel inwoners heeft {x}"],
+    pl: ["^(?:a )?(?:ilu ma mieszkańców|ile ma mieszkańców|ilu mieszkańców ma|ile osób tam mieszka|ilu ludzi tam mieszka)$", "ilu mieszkańców ma {x}"],
+    pt: ["^(?:e )?(?:quantos habitantes tem|quantas pessoas (?:vivem|moram) lá)(?: ela)?$", "quantos habitantes tem {x}"],
+    tr: ["^(?:peki )?(?:nüfusu (?:kaç|ne kadar)|kaç kişi yaşıyor|orada kaç kişi yaşıyor)$", "{x} nüfusu kaç"]
+  };
+  function city(l, a, s) {
+    var m = CAPT.test(a.t || "") && a.kind === "land" && re(CITY[l][0]).test(s) && /(?: ist| is|:|–)(?: [^:]*? (?:es|est|è|é|is|to)(?= ))? ?(?:başkent )?([^:.–]+)\.$/.exec(a.t);
+    return m && m[1].trim().split(" ").length < 4 ? CITY[l][1].replace("{x}", m[1].trim()) + "?" : "";
+  }
+  // "Wie alt wird ein Hund?" -> "Und eine Katze?": gleiche Frage mit dem neuen Namen, nur wenn sie so im Katalog steht.
+  // "Wie sagt man danke auf Spanisch?" -> "Und auf Griechisch?"
+  var AND = { de: "und", en: "and|what about", el: "και", es: "y", fr: "et", it: "e", nl: "en", pl: "a|i", pt: "e", tr: "peki(?: ya)?" };
+  function swap(l, a, s) {
+    var m = re("^(?:" + AND[l] + ") ((?:\\S+ ){0,3}\\S+)$").exec(s), base = low(M && M.l === l && low(a.q) === M.typed ? M.out : a.q), x, out;
+    if (!m) return "";
+    if (/^(?:auf|in|em) \S+$/.test(m[1]) && /(?:^| )(?:sagt|heißt|say|said|diz|dizer)(?: |-)/.test(base) && / (?:auf|in|em) \S+$/.test(base)) out = base.replace(/ (?:auf|in|em) \S+$/, " " + m[1]);
+    else {
+      x = subj(base, l);
+      out = x && base.indexOf(x) >= 0 ? base.replace(x, m[1]) : "";
+      if (!out || !root.livoKatalog || !root.livoKatalog.said || !root.livoKatalog.said(out)) return "";
+    }
+    M = { typed: s, out: out, x: m[1], l: l };
+    return out + "?";
+  }
   root.livoBezug = function (text, last, lang) {
     var l = lang || (typeof LANG === "string" ? LANG : "de"), X = L[l], a = last || root.livoLast, s = low(text), i, m, f, x;
     var again = a && a.q && M && M.l === l && (low(a.q) === M.typed || low(a.q) === M.out) ? M.x : "";
     if (!X || !a || !a.q || !(KIND.test(a.kind || "") || (again && /^help/.test(a.kind || ""))) || (a.at && Date.now() - a.at > KEEP) || s.split(" ").length > 9) return text;
     if (!last && root.livoKatalog && root.livoKatalog.said && root.livoKatalog.said(text)) return text; // steht so im Katalog: keine Anschlussfrage
+    var sw = city(l, a, s) || swap(l, a, s);
+    if (sw) return sw;
     // Uhrzeit, Wetter, Datum: "Wie spät ist es?", "Ist es kalt?" - kein Bezug
     if (/(?:^| )(?:spät|kalt|warm|dunkel|hell|nachts|draußen|dark|light|night|donker|licht|gibt|regnet|uhr|wetter|draußen|glatt|time|raining|cold|warm|hot|weather|sunny|outside|laat|koud|regen|weer|buiten)(?: |$)/.test(s) || /^(?:wie weit|how far|hoe ver) (?:ist|is) (?:es|it|het)/.test(s)) return text;
     for (i = 0; i < X.fu.length; i++) {

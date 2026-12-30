@@ -72,7 +72,7 @@
   function clock(x) { var m = /^(\d{1,2})(?:(?::|\.| uhr )(\d{2}))?(?: uhr)?(?: ?([ap])m)?$/.exec(x), h; if (!m) return null; h = +m[1]; if (m[3] === "p" && h < 12) h += 12; if (m[3] === "a" && h === 12) h = 0; return h > 24 || +(m[2] || 0) > 59 ? null : h * 60 + +(m[2] || 0); }
   function time(min, X, l) { min = ((min % 1440) + 1440) % 1440; var h = Math.floor(min / 60), m = min % 60; return l === "de" ? h + (m ? ":" + ("0" + m).slice(-2) : "") + " Uhr" : l === "en" ? (h % 12 || 12) + (m ? ":" + ("0" + m).slice(-2) : "") + (h < 12 ? " a.m." : " p.m.") : h + ":" + ("0" + m).slice(-2); }
   root.livoLogik = function (text) {
-    var l = typeof LANG !== "undefined" ? LANG : "de", X = T[l], s = norm(text), m, a, b, i, d;
+    var l = typeof LANG !== "undefined" ? LANG : "de", X = T[l], s = norm(root.livoZahlwort ? root.livoZahlwort(String(text || ""), l) : text), m, a, b, i, d;
     if (!X || !s || s.length > 160) return null;
     var words = norm(WORDS[l]).split(" ");
     s = s.split(" ").map(function (w) { var k = words.indexOf(w); return k > 1 ? String(k) : w; }).join(" ").replace(/^(?:hey livo|livo|sag mal|bitte) /, "").replace(/ (?:bitte|eigentlich|denn|please)(?= |$)/g, "");

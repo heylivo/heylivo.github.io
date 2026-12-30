@@ -215,7 +215,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die.
 
 1338 ¿Cuántas cartas tiene una baraja de skat?
-~ baraja alemana | cartas del skat | juego del skat
+~ cartas del skat | juego del skat
 = 32 cartas. En el skat, cada uno de los tres jugadores recibe diez y dos se quedan en la mesa.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Skat
@@ -371,7 +371,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gezeiten
 
 1365 ¿Cómo se forma el arcoíris?
-~ colores del arcoíris | por qué sale el arcoíris | cuándo se ve el arcoíris
+~ colores del arcoíris | por qué sale el arcoíris | cuándo se ve el arcoíris | qué es el arcoíris | qué es un arcoíris
 = Las gotas de lluvia separan la luz del Sol en sus colores, del rojo al violeta pasando por amarillo, verde y azul. Lo ves cuando tienes el Sol a la espalda.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regenbogen
@@ -383,7 +383,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Gewitter
 
 1367 ¿Cómo se forma la nieve?
-~ por qué nieva | copos de nieve | cómo nace un copo
+~ por qué nieva | copos de nieve | cómo nace un copo | qué es la nieve
 = En las nubes frías, gotitas diminutas se congelan sobre motas de polvo y forman cristales que crecen hasta ser copos. Casi todos tienen seis puntas.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Schnee
@@ -863,7 +863,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft
 
 1448 ¿Qué significa FYI?
-~ FYI | ASAP | qué quiere decir ASAP
+~ FYI
 = «For your information», en español: para tu información. ASAP significa «lo antes posible».
 > -
 # Wiktionary | https://de.wiktionary.org/wiki/FYI
@@ -2321,7 +2321,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Magnetismus
 
 2274 ¿Cómo funciona una brújula?
-~ una brújula | encontrar el norte | orientarse sin brújula | ¿Cómo encuentro el norte sin brújula? | dónde está el norte
+~ una brújula | orientarse sin brújula
 = La aguja imantada sigue el campo magnético de la Tierra y señala el norte. Sin brújula ayuda el sol: en el hemisferio norte a mediodía está al sur.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Kompass
@@ -5134,7 +5134,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Plankton
 
 3844 ¿Qué es la corriente eléctrica?
-~ corriente eléctrica | voltios amperios y vatios | diferencia entre voltios y amperios
+~ corriente eléctrica | voltios amperios y vatios | diferencia entre voltios y amperios | qué es la electricidad
 = Partículas diminutas, los electrones, se mueven por un conductor como el cobre. El voltio es la presión, el amperio la cantidad y el vatio la potencia. No trabajes nunca con cables con corriente.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Elektrischer_Strom
@@ -5788,7 +5788,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Milch
 
 4277 ¿De dónde viene la lluvia?
-~ por qué llueve | cómo se forma la lluvia
+~ por qué llueve | cómo se forma la lluvia | qué es la lluvia
 = El sol evapora el agua, sobre todo la del mar. Arriba, donde hace frío, se forman gotitas y nubes. Cuando las gotas pesan bastante, llueve.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Regen
@@ -12904,5 +12904,65 @@
 5480 ¿A qué velocidad se puede ir en ciudad?
 ~ límite de velocidad en ciudad | velocidad máxima en ciudad
 = En España 30 km/h en calles con un carril por sentido, 50 si hay dos o más por sentido y 20 en calles de plataforma única.
+> -
+# Tipp
+
+5483 Cuéntame una historia
+~ cuéntame un cuento | un cuento para dormir | cuenta una historia corta | puedes contarme una historia | cuéntale un cuento a mi hijo
+= En otoño, un erizo pequeño buscaba cama. En el montón de hojas ya vivía una ratona. «Es muy estrecho», dijo ella. «Solo hace mucho frío», dijo él. Así que se juntaron y durmieron calentitos hasta la primavera.
+> -
+# Tipp
+
+5484 ¿Cuántos lados tiene un triángulo?
+~ cuántos ángulos tiene un triángulo | cuántos lados tiene un hexágono | cuántos lados tiene un cuadrado
+= El triángulo tiene tres lados y tres ángulos. El cuadrado tiene cuatro, el pentágono cinco, el hexágono seis y el octógono ocho.
+> -
+# Tipp
+
+5485 ¿Qué es un cuadrado?
+~ qué es un rectángulo | diferencia entre cuadrado y rectángulo | cómo es un cuadrado
+= Una figura con cuatro lados iguales y cuatro ángulos rectos, como una casilla del ajedrez. En el rectángulo solo son iguales los lados opuestos.
+> -
+# Tipp
+
+5486 ¿Qué es un primo en la familia?
+~ qué es un primo hermano | qué es una prima | quién es mi primo
+= El hijo de tu tío o de tu tía; si es chica, se llama prima. Así que tenéis los mismos abuelos.
+> -
+# Tipp
+
+5487 ¿Cómo se llama la hermana de mi madre?
+~ cómo se llama la hermana de mi padre | qué es una tía | qué es un tío | cómo se llama el hermano de mi padre
+= Es tu tía. El hermano de tu madre o de tu padre es tu tío, y sus hijos son tus primos.
+> -
+# Tipp
+
+5488 ¿Qué es un cuñado?
+~ qué es una cuñada | quién es mi cuñado | cómo se llama el hermano de mi mujer | cómo se llama el marido de mi hermana
+= El hermano de tu pareja o el marido de tu hermana. Si es mujer, se llama cuñada.
+> -
+# Tipp
+
+5489 ¿Dónde está el norte?
+~ hacia dónde está el norte | cómo encuentro el norte | dónde está el sur
+= En Europa, hacia el mediodía el sol está en el sur, así que el norte queda justo a tu espalda. De noche lo marca la estrella Polar. Muchos móviles tienen también una brújula.
+> -
+# Tipp
+
+5490 ¿Qué es un emoji?
+~ qué son los emojis | qué significa emoji | qué es un emoticono
+= Una imagen pequeña en un mensaje, por ejemplo una cara que ríe o un corazón. Muestra sentimientos que en el texto no se oyen. La palabra es japonesa: dibujo y letra.
+> -
+# Tipp
+
+5491 ¿Cómo pongo el móvil en silencio?
+~ poner el móvil en silencio | silenciar el teléfono | cómo bajo el volumen del móvil | quitar el sonido del móvil
+= Pulsa el botón de bajar volumen hasta que no suene. En el iPhone hay a la izquierda un interruptor o botón de silencio. Las alarmas suelen sonar igual.
+> -
+# Tipp
+
+5492 ¿Cuántas cartas tiene una baraja?
+~ cuántas cartas tiene la baraja española | cuántas cartas tiene una baraja francesa | cuántas cartas hay en una baraja
+= La baraja española tiene 40 cartas, o 48 con ochos y nueves. La francesa, la del póquer, tiene 52 y los comodines.
 > -
 # Tipp
