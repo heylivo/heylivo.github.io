@@ -11,7 +11,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Mond
 
 1304 Güneş ne kadar uzakta?
-~ dünya güneş arası mesafe | güneş kaç kilometre | güneş ışığı kaç dakikada gelir
+~ dünya güneş arası mesafe | güneş kaç kilometre
 = Yaklaşık 150 milyon kilometre. Işığının gelmesi sekiz dakikadan biraz uzun sürer.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Sonne
@@ -10904,7 +10904,7 @@
 # DGE | https://www.dge.de/gesunde-ernaehrung/faq/eisen/
 
 4072 Tansiyonumu doğru nasıl ölçerim?
-~ tansiyon ölçme | evde tansiyon ölçmek | tansiyon aleti nasıl kullanılır
+~ tansiyon ölçme | evde tansiyon ölçmek | tansiyon aleti nasıl kullanılır | tansiyon nasıl ölçülür
 = Beş dakika sakince otur ve manşonu kalp hizasında tut. Ölçüm sırasında konuşma. Tek bir değere güvenme, birkaç kez ölç ve yaz.
 > -
 # gesund.bund.de | https://gesund.bund.de/bluthochdruck
@@ -11705,3 +11705,147 @@
 = Uzun bir kaba bir taze yumurta, iki diş sarımsak, biraz limon ve tuz koy, üstüne 200 ml yağ dök. El blenderini dibe daya, çalıştır ve yavaşça yukarı çek. Soğukta sakla ve aynı gün ye.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Aioli
+
+5268 Ramen nasıl yapılır?
+~ ramen | ramen çorbası | japon erişte çorbası
+= Bir litre et suyunu soya sosu, miso, zencefil ve sarımsakla 15 dakika kısık ateşte pişir. Erişteyi ayrı haşla, kaselere koy, üstüne suyu dök. Rafadan yumurta, taze soğan, mantar ve biraz et ya da tofu ekle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Ramen
+
+5269 Borş çorbası nasıl yapılır?
+~ borş çorbası | borsch | pancar çorbası
+= Soğan, havuç ve 500 g rendelenmiş pancarı biraz sirkeyle kavur. 1,5 litre et suyu, küp patates ve beyaz lahana ekleyip 30 dakika pişir. Tuz ve sarımsakla tatlandır, ekşi krema ve dereotuyla servis et.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Borschtsch
+
+5270 Coq au vin nasıl yapılır?
+~ coq au vin | kırmızı şaraplı tavuk
+= Tavuk parçalarını dana füme etle iyice kızart, soğan, havuç ve sarımsak ekle. Yarım şişe kırmızı şarap, 300 ml et suyu, kekik ve defneyle bir saat kısık ateşte pişir. Sonunda sotelenmiş mantar kat.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Coq_au_vin
+
+5271 Boeuf bourguignon nasıl yapılır?
+~ boeuf bourguignon | kırmızı şaraplı dana eti
+= Bir kilo iri kuşbaşı dana etini füme etle kızart. Soğan, havuç ve salça ekle, bir şişe kırmızı şarap ve biraz et suyu dök. Üç saat kısık ateşte pişir, sonunda mantar ekle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Bœuf_bourguignon
+
+5272 Fish and chips nasıl yapılır?
+~ fish and chips | patatesli kızarmış balık | bira hamurlu balık
+= 200 g un, bir çay kaşığı kabartma tozu, tuz ve 250 ml soğuk birayı çırp. Morina filetosunu kurula, una ve hamura bula. 180 derece yağda 6 dakika kızart, kalın patates kızartması, tuz ve sirkeyle servis et.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fish_and_Chips
+
+5273 Feijoada nasıl yapılır?
+~ feijoada | brezilya fasulye yemeği
+= 500 g siyah fasulyeyi bir gece suda beklet. Sosis, et ve defneyle yaklaşık iki saat pişir. Soğan ve sarımsağı kavurup içine kat. Pilav, kara lahana ve portakal dilimleriyle servis et.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Feijoada
+
+5274 Pastel de nata nasıl yapılır?
+~ pasteis de nata | pastel de nata | portekiz tartı
+= Yağlanmış muffin kalıplarına milföy hamuru bastır. 250 ml süt, 250 ml krema, 150 g şeker, 30 g nişasta ve limon kabuğunu koyulaştır, 5 yumurta sarısı ekleyip doldur. 250 derecede yaklaşık 12 dakika pişir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Pastel_de_Nata
+
+5275 Galaktoboureko nasıl yapılır?
+~ galaktoboureko | laz böreği | laz böreği tarifi | yunan muhallebili böreği
+= Bir litre sütü 150 g irmik ve 200 g şekerle koyulaşana kadar pişir, 4 yumurta ve tereyağı ekle. Yağlanmış yufkaların arasına doldur, 170 derecede 50 dakika pişir. Sıcak tatlıya soğuk şerbet dök.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Galaktoboureko
+
+5276 Chimichurri nasıl yapılır?
+~ chimichurri | chimichurri sosu
+= Bir demet maydanoz, 3 diş sarımsak ve biraz kekiği ince kıy. 100 ml zeytinyağı, 3 kaşık kırmızı üzüm sirkesi, pul biber ve tuzla karıştır. Bir saat dinlendir. Biftek ve ızgaraya çok yakışır.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Chimichurri
+
+5277 Karaorman pastası nasıl yapılır?
+~ karaorman pastası | kara orman pastası | vişneli çikolatalı pasta
+= Çikolatalı pandispanyayı üç kata kes ve vişne suyuyla ıslat. Vişneleri nişastayla koyulaştırıp tabana yay. 800 ml çırpılmış krema ile katla ve kapla, çikolata rendesi ve vişneyle süsle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schwarzwälder_Kirschtorte
+
+5278 Donut nasıl yapılır?
+~ donut | donut tarifi | ev yapımı donut
+= 500 g un, 250 ml ılık süt, maya, 60 g şeker, 60 g tereyağı ve bir yumurtayla hamur yoğur. Bir saat mayalandır, halkalar kes, 20 dakika daha beklet. 170 derece yağda her yüzünü 1 dakika kızart ve glazürle.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Donut
+
+5279 Telefonumu arabaya nasıl bağlarım?
+~ telefonu arabaya bağlama | telefonu araba teybine nasıl bağlarım | telefon arabaya bluetooth ile nasıl bağlanır
+= Telefonda Bluetooth'u aç, arabanın ekranında “Telefon bağla” ya da “Yeni cihaz” seç. Telefonda arabanın adına dokun ve kodu onayla. Android Auto ve Apple CarPlay çoğu zaman USB kabloyla da çalışır. Bunu araç dururken yap.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Freisprecheinrichtung
+
+5280 Kuruyan bitki nasıl kurtarılır?
+~ kuruyan çiçeği kurtarma | bitkim kurudu | çiçeğim kuruyor
+= Saksıyı kabarcık çıkmayana kadar yarım saat su dolu kovada tut, sonra iyice süzdür. Kuru yaprak ve dalları kes. Aydınlık ama doğrudan güneş almayan bir yere koy. Gövdenin içi yeşilse bitki hâlâ yaşıyordur.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Zimmerpflanze
+
+5281 Et buzdolabında kaç gün dayanır?
+~ et kaç gün dayanır | çiğ et buzdolabında kaç gün durur | et dolapta ne kadar dayanır
+= Çiğ ve en fazla 4 derecede: dana üç dört gün, tavuk bir iki gün, kıyma yalnızca alındığı gün. Pişmiş et yaklaşık üç gün dayanır. Paketli ette üstündeki tarih geçerlidir. Garip kokuyorsa at.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Fleisch
+
+5282 Balığın yanına ne gider?
+~ balık yanına ne yapılır | balığın yanına ne yenir | balık yanına garnitür
+= Roka ya da yeşil salata, haşlanmış patates, pilav veya fırın sebze hafif ve güzel olur. Limon ve kırmızı soğan yakışır. Kızarmış balıkla mısır ekmeği, sonrasında da tahin helvası çok sevilir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Beilage
+
+5283 Heyecanlanınca ne yapmalıyım?
+~ çok heyecanlıyım | gerginim | heyecana ne iyi gelir | nasıl sakinleşirim
+= Birkaç dakika boyunca dört saniyede nefes al, altı saniyede ver. Biraz hareket et, su iç ve kahveyi bırak. Heyecanın enerji verdiğini düşün. Seni sık sık zorluyorsa doktorunla konuş.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Nervosität
+
+5284 Kötü notlarda ne yapmalıyım?
+~ çocuğumun notları kötü | kötü notlar | çocuğumun dersleri kötü
+= Sakin ol ve önce nedenini ara: eksikler, baskı, kavga ya da az uyku. Öğretmenle konuş, günde 20 dakika çalışın ve küçük adımları öv. Yetmezse özel ders yardımcı olur. Not, bir çocuğun değerini göstermez.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Schulnote
+
+5285 Güneş ışığı Dünya'ya ne kadar sürede gelir?
+~ güneş ışığı kaç dakikada gelir | güneş ışığı dünyaya kaç dakikada ulaşır
+= Yaklaşık 8 dakika 20 saniyede. Güneş yaklaşık 150 milyon kilometre uzakta, ışık ise saniyede neredeyse 300.000 kilometre yol alır. Yani Güneş'i sekiz dakika önceki hâliyle görürüz.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Lichtgeschwindigkeit
+
+5286 Çamaşır makinesi nasıl bağlanır?
+~ çamaşır makinesi kurulumu | çamaşır makinesini nasıl kurarım
+= Suyu kapat ve arkadaki nakliye vidalarını sök. Su giriş hortumunu musluğa vidala, tahliye hortumunu sağlamca tak. Ayakları teraziye al, suyu aç ve sızıntı var mı bak. Sonra boş bir yıkama yap.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Waschmaschine
+
+5287 Türkiye'ye tatile giderken ne gerekir?
+~ türkiye tatili için ne lazım | türkiye'ye giriş için ne gerekir
+= Türk vatandaşıysan kimlik kartın yeter, pasaportunu da yanına al. Yurt dışından getirdiğin telefon 120 gün sonra kayıt ister. AB dolaşımı Türkiye'de geçmez, eSIM daha ucuz olur. Seyahat sağlık sigortası da iyi fikir.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Urlaub
+
+5288 Yunanistan'da ne kadar bahşiş verilir?
+~ yunanistan'da bahşiş | yunanistan bahşiş
+= Zorunlu değil. Tavernada yüzde 5-10 ya da masaya birkaç euro bırakılır, kafede ve takside hesap yuvarlanır. Otelde temizlik için günde 1-2 euro hoş olur. Nakit vermek en iyisi.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Trinkgeld
+
+5290 Yurt dışı seyahati için ne gerekir?
+~ japonya seyahati için ne lazım | amerika'ya gitmek için ne lazım | mısır'a gitmek için ne gerekir
+= En az altı ay daha geçerli bir pasaport. Vize ya da çevrim içi izin gerekip gerekmediğine erkenden bak. Yanına seyahat sağlık sigortası, banka kartı, biraz nakit, priz adaptörü ve eSIM al.
+> -
+# Wikipedia | https://de.wikipedia.org/wiki/Reisedokument
+
+4091 Gömlek nasıl katlanır?
+~ gömlek katlama | gömleği nasıl katlarım
+= Düğmelerini ilikle ve düğmeler alta gelecek şekilde yatır. İki yanını kollarla birlikte arkaya katla, sonra alttan iki kez yukarı katla.
+> -
+# Tipp
+
+4143 AB'de seyahat için kimlik kartı yeter mi?
+~ ispanya için pasaport gerekir mi | yunanistan için pasaport gerekir mi | kimlikle avrupa'ya gidilir mi
+= AB vatandaşlarına geçerli kimlik kartı yeter. Türk vatandaşlarına pasaport ve çoğu AB ülkesi için Schengen vizesi gerekir. Çocukların da kendi belgesi olmalı.
+> -
+# Tipp

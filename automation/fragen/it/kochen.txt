@@ -173,7 +173,7 @@
 # Tipp
 
 338 Quanto cuoce la pasta?
-~ tempo di cottura della pasta | cuocere gli spaghetti | pasta quanti minuti
+~ tempo di cottura della pasta | cuocere gli spaghetti | pasta quanti minuti | come cuocio gli spaghetti
 = Di solito 8–12 minuti, il tempo esatto è sul pacco. Assaggia un minuto prima, così resta al dente.
 > Comprare la pasta | i7
 # Tipp
@@ -3317,7 +3317,7 @@
 # Tipp
 
 3143 Come cuocio il pesce senza che si attacchi?
-~ pesce che non si attacca | il pesce si attacca alla padella | quando è cotto il pesce
+~ pesce che non si attacca | il pesce si attacca alla padella | quando è cotto il pesce | come friggo il pesce | come cuocio il pesce in padella
 = Asciugalo, olio caldo, lato pelle, e non muoverlo finché si stacca. È cotto quando si sfalda facile e dentro non è più trasparente.
 > -
 # Tipp

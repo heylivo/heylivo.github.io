@@ -750,7 +750,12 @@
       if (pm) pre = pm.index + pm[1].length;
     }
     // Türkisch steckt das "in" in der Endung: "New York'ta", "Londra'da"
-    var phrase = tx.slice(pre != null ? pre : start, end);
+    // Klein getippt ("in athen", "in new york"): den Ort in der Antwort groß schreiben
+    var place = tx.slice(start, end);
+    if (place === place.toLowerCase()) place = place.replace(/[^\s-]+/g, function (w) {
+      return /^(de|do|da|del|di|des|du|of|the|e|y|et|und|and)$/.test(w) ? w : w.charAt(0).toLocaleUpperCase(LANG) + w.slice(1);
+    });
+    var phrase = (pre != null ? tx.slice(pre, start) : "") + place;
     return { phrase: phrase, withPrep: pre != null || (LANG === "tr" && /'\S+$/.test(phrase)) };
   }
   function clockParts(zone) {

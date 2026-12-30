@@ -383,7 +383,7 @@
 # Tipp
 
 3376 Que faire si le moteur chauffe trop ?
-~ moteur qui chauffe | température du moteur dans le rouge | vapeur sous le capot
+~ moteur qui chauffe | température du moteur dans le rouge | vapeur sous le capot | que faire si la voiture surchauffe | la voiture surchauffe
 = Mettez le chauffage à fond, arrêtez-vous en sécurité et coupez le moteur. N'ouvrez jamais le bouchon à chaud, ça gicle. Remplissez une fois froid ou appelez le dépannage.
 > Appeler le garage | i0
 # Tipp
