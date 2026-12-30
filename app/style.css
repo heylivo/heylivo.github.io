@@ -401,7 +401,7 @@ button.tcard { cursor: pointer; }
 .livo-fig img, .livo-fig > svg { display: block; width: 100%; height: auto; }
 .livo-fig > svg { position: absolute; inset: 0; height: 100%; }
 .livo-fig .livo-logo { filter: none; }
-.livo-fig.ganz { width: 148px; transform-origin: 50% 92%; animation: livo-winkt 1s ease-in-out .3s 2; }
+.livo-fig.ganz { width: 162px; transform-origin: 50% 92%; animation: livo-winkt 1s ease-in-out .3s 2; }
 .livo-fig .f { display: none; }
 .livo-fig .froh { display: inline; }
 #sheet[data-livo="hoert"] .jetzt .froh, #sheet[data-livo="denkt"] .jetzt .froh, #sheet[data-livo="spricht"] .jetzt .froh { display: none; }
