@@ -1,7 +1,8 @@
 // heylivo: die Figur Livo in "Frag Livo" (29.12.2026, 30.12.2026 blaues Maskottchen mit H-Logo: C:/Projekte/frag-livo-werkzeug/maskot).
-// livo.webp = ganze Figur, livo-kopf.webp = nur der Kopf (neben den Antworten); beide ohne Gesicht. Das Gesicht zeichnet diese Datei
+// livo-h.webp = ganze Figur, livo-h-kopf.webp = nur der Kopf (neben den Antworten); beide ohne Gesicht. Das Gesicht zeichnet diese Datei
 // darüber, in den Maßen des großen Bildes (1100 x 1000): froh, hoert, denkt, spricht. Sichtbar ist froh; die Figur mit der Klasse
 // "jetzt" (oben groß und neben der neuesten Antwort) zeigt, was Livo gerade macht: data-livo am Fenster, siehe livoMiene, style.css.
+// livo.webp und livo-kopf.webp (alter Roboter) bleiben für Handys, die noch die alte figur.js gespeichert haben; neues Bild = neuer Name.
 (function () {
   var DARK = "#1b1259";
   function auge(x, y) { return '<ellipse cx="' + x + '" cy="' + y + '" rx="41" ry="43" fill="' + DARK + '"/><circle cx="' + (x + 11) + '" cy="' + (y - 19) + '" r="13" fill="#fff"/>'; }
@@ -13,7 +14,7 @@
     '<g class="f denkt">' + augen(6, -12) + '<g fill="' + DARK + '"><circle cx="514" cy="496" r="13"/><circle cx="556" cy="496" r="13"/><circle cx="598" cy="496" r="13"/></g></g>' +
     '<g class="f spricht">' + augen(0, 0) + '<g class="mund">' + MUND + '</g></g>';
   window.livoFigur = function (big, now) {
-    return '<span class="livo-fig' + (big ? " ganz" : "") + (now ? " jetzt" : "") + '" aria-hidden="true"><img src="' + (big ? "livo" : "livo-kopf") + '.webp?v=4" alt="" draggable="false">' +
+    return '<span class="livo-fig' + (big ? " ganz" : "") + (now ? " jetzt" : "") + '" aria-hidden="true"><img src="' + (big ? "livo-h" : "livo-h-kopf") + '.webp?v=1" alt="" draggable="false">' +
       '<svg viewBox="' + (big ? "0 0 1100 1000" : "220 71 680 680") + '">' + FACES + '</svg></span>';
   };
   // Was macht Livo gerade? Zuhören (app.js listening), Suchen (Frage wird gerechnet oder die Stimme lädt), Sprechen (greeting.js livoSpricht)
