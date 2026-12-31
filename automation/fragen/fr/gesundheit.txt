@@ -965,7 +965,7 @@
 # gesundheitsinformation.de | https://www.gesundheitsinformation.de/erhoehte-cholesterinwerte.html
 
 2128 Que faire contre le mal de dents ?
-~ j'ai mal à une dent | rage de dents la nuit | calmer une douleur dentaire
+~ j'ai mal à une dent | rage de dents la nuit | calmer une douleur dentaire | qu'est-ce qui soulage le mal de dents
 = Prenez vite rendez-vous chez le dentiste, il y a presque toujours une cause. En attendant, du froid à l'extérieur et brièvement un antidouleur comme l'ibuprofène si vous le supportez. Joue enflée ou fièvre : urgences dentaires.
 > Appeler le dentiste | i1
 # Wikipedia | https://de.wikipedia.org/wiki/Zahnschmerzen

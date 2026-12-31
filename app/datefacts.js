@@ -822,7 +822,10 @@
     return null;
   }
   function dstAnswer(q) {
-    var want = X.dstFwd.test(q) ? 1 : X.dstBack.test(q) ? -1 : 0, sh = nextShift(want);
+    var want = X.dstFwd.test(q) ? 1 : X.dstBack.test(q) ? -1 : 0, sh;
+    // "Wann endet die Sommerzeit?" fragt nach dem anderen Tag
+    if (/(^| )(ende[nt]?|end|ends|over|finish\S*|τελειων\S*|ληγει|terminan?|acaban?|fini\S*|finit|termine|fin|eindigt?|eindigen|stopt|konczy\S*|koniec|termina|bit(iyor|er|ecek|is)\S*|sona)( |$)/.test(q)) want = /winter|χειμερ|invierno|hiver|solare|zimow|inverno|kis saati/.test(q) ? 1 : -1;
+    sh = nextShift(want);
     if (!sh) return X.dstT.none;
     return cap(fill(sh.dir > 0 ? X.dstT.fwd : X.dstT.back, { on: onDay(sh.day), a: X.clock(sh.a[0], sh.a[1]), b: X.clock(sh.b[0], sh.b[1]) }));
   }

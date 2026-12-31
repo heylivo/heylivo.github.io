@@ -161,13 +161,13 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 Quando chegou o homem à Lua?
-~ primeira alunagem | Neil Armstrong
+~ primeira alunagem | Neil Armstrong | quando foi a chegada à lua | quando foi a chegada do homem à lua | quando fomos à lua
 = A 20 de julho de 1969, com a Apollo 11. O primeiro a pisar a Lua foi Neil Armstrong.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
 
 1330 Quando foi a Segunda Guerra Mundial?
-~ fim da Segunda Guerra Mundial | anos da Segunda Guerra Mundial | quando começou a segunda guerra
+~ fim da Segunda Guerra Mundial | anos da Segunda Guerra Mundial | quando começou a segunda guerra | quando começou a segunda guerra mundial | quando acabou a segunda guerra mundial
 = De 1 de setembro de 1939 a 2 de setembro de 1945. Na Europa acabou logo a 8 de maio de 1945.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Zweiter_Weltkrieg
@@ -13554,3 +13554,159 @@
 = Pode irritar as vias respiratórias, os olhos e a pele, sobretudo em crianças, idosos e doentes. Vem da humidade: areje bem e mande resolver a causa.
 > -
 # GOV.UK | https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers
+
+5607 Quanto custam pneus novos?
+~ quanto custa trocar os pneus | quanto custa um pneu | preço de pneus novos
+= Depende da medida, da marca e da oficina. Peça o preço total com montagem, equilibragem, válvula e reciclagem. Trocar só as rodas é muito mais barato do que pneus novos. Compare dois orçamentos.
+> -
+# Tipp
+
+5608 Onde vivem os polvos?
+~ onde vive o polvo | onde se encontram os polvos
+= Em todos os oceanos, dos recifes pouco fundos às grandes profundidades, quase sempre no fundo, em tocas e fendas. Em água doce não há.
+> -
+# Live Science | https://www.livescience.com/55478-octopus-facts.html
+
+5609 Podem congelar-se panquecas?
+~ congelar panquecas | posso congelar crepes | congelar crepes
+= Sim, cerca de dois meses. Deixe-as arrefecer, ponha papel vegetal entre elas e feche bem. Aquecem-se congeladas na frigideira, no forno ou no micro-ondas.
+> -
+# Tipp
+
+207 De quanto em quanto tempo faço um check-up?
+~ check-up com que frequência | análises ao sangue de quanto em quanto tempo
+= Depende da idade, da saúde e do historial da família. A partir de uns 40 controlam-se muitas vezes com regularidade a tensão, o açúcar e o colesterol. Pergunte ao seu médico o que precisa e com que frequência.
+> -
+# Tipp
+
+5610 De onde era Cristóvão Colombo?
+~ onde nasceu cristóvão colombo | colombo era italiano
+= De Génova, na atual Itália, nascido em 1451. Navegou até à América ao serviço da coroa espanhola.
+> -
+# Britannica | https://www.britannica.com/biography/Christopher-Columbus
+
+5611 Que comprimidos ajudam na dor de dentes?
+~ o que tomo para a dor de dentes | ibuprofeno para dor de dentes
+= Quase sempre ibuprofeno ou paracetamol. Pergunte na farmácia o que lhe convém e siga o folheto. Menores de 16 anos não devem tomar aspirina. Ao dentista tem de ir na mesma.
+> -
+# NHS | https://www.nhs.uk/conditions/toothache/
+
+5612 Quando é que a dor de dentes é urgente?
+~ dor de dentes urgência | dentista de urgência quando
+= Vá às urgências ou ligue 112 se a boca, o pescoço ou a zona do olho inchar, ou se tiver dificuldade em respirar, engolir ou falar. Caso contrário, ajuda um dentista de urgência.
+> -
+# NHS | https://www.nhs.uk/conditions/toothache/
+
+5613 Quanto dorme um leão?
+~ quantas horas dormem os leões | os leões dormem muito
+= Na natureza os leões descansam cerca de 20 horas por dia. No zoo, segundo um estudo, dormem 10 a 15 horas.
+> -
+# San Diego Zoo Wildlife Alliance | https://ielc.libguides.com/sdzg/factsheets/lions/behavior
+
+5614 A que velocidade corre um leão?
+~ quão rápido é um leão | velocidade do leão
+= Em distâncias curtas de 100 a 200 metros, cerca de 45 a 60 quilómetros por hora. Algumas fontes falam em 80. Não aguenta muito tempo.
+> -
+# San Diego Zoo Wildlife Alliance | https://ielc.libguides.com/sdzg/factsheets/lions/behavior
+
+5615 O que come um leão?
+~ o que comem os leões | quanta carne come um leão
+= Só carne: antílopes, zebras e búfalos, que o grupo costuma caçar em conjunto. Um leão adulto consegue comer até 40 quilos de uma vez.
+> -
+# Zoo Berlin | https://www.zoo-berlin.de/en/animals/lion
+
+5616 Como faço uma boa sopa?
+~ como fazer sopa | sopa fácil | quanto tempo coze a sopa
+= Refogue uma cebola em azeite, junte legumes aos pedaços, cubra com caldo e deixe cozer em lume brando 20 a 30 minutos. Sal, pimenta e um pouco de limão, e triture se quiser.
+> -
+# Tipp
+
+5617 Onde há mais terramotos?
+~ onde acontecem mais terramotos | onde há mais sismos | anel de fogo
+= À volta do Pacífico, no Anel de Fogo: do Chile ao Alasca, ao Japão e à Indonésia. Aí acontecem cerca de 81% dos mais fortes. O Mediterrâneo também é uma zona ativa.
+> -
+# USGS | https://www.usgs.gov/faqs/where-do-earthquakes-occur
+
+5618 A que temperatura passo a ferro?
+~ temperatura do ferro de engomar | o que significam os pontos do ferro | como passo seda a ferro
+= Veja os pontos na etiqueta: um é até 110 graus, para sintéticos delicados. Dois, até 150, para lã, seda e poliéster. Três, até 210, para algodão e linho.
+> -
+# GINETEX | https://www.ginetex.net/article/care-symbols
+
+5619 O SNS paga isso?
+~ o sns paga | o seguro cobre isso | está coberto pelo seguro
+= Depende do tratamento e da sua cobertura. Pergunte antes no centro de saúde, no seguro ou no consultório, e peça confirmação por escrito se for caro.
+> -
+# Tipp
+
+5620 Ressonar é perigoso?
+~ quando é perigoso ressonar | roncar é perigoso
+= Quase sempre é inofensivo. Consulte um médico se a respiração parar de noite, se sentir falta de ar ou muito sono de dia. Pode ser apneia do sono, que se trata bem.
+> -
+# NHS | https://www.nhs.uk/conditions/snoring/
+
+5621 O que é Marte?
+~ o planeta marte | que planeta é marte
+= O quarto planeta a partir do Sol, com cerca de metade do diâmetro da Terra. É frio, poeirento e vermelho por causa da ferrugem do solo. Um dia dura pouco mais de 24 horas e um ano 687 dias terrestres.
+> -
+# NASA | https://science.nasa.gov/mars/facts/
+
+5622 O que comem os pinguins?
+~ de que se alimentam os pinguins
+= Peixes, krill e lulas, que apanham no mar a mergulhar.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Penguin
+
+251 Como peço o abono de família?
+~ abono de família | pedir abono de família | até que idade se recebe o abono de família
+= Em Portugal, na Segurança Social Direta ou num balcão. O valor depende do rendimento e da idade. Recebe-se até aos 16 anos, e mais tempo se o jovem estudar.
+> -
+# Segurança Social | https://www.seg-social.pt
+
+5451 Como se chama a fêmea do galo?
+~ a mulher do galo | fêmea do galo
+= Galinha. O macho é o galo e a cria é o pintainho.
+> -
+# Tipp
+
+5465 Que frutas são amarelas?
+~ frutas amarelas | que fruta é amarela
+= A banana, o limão, o ananás, o melão amarelo e algumas maçãs e peras.
+> -
+# Tipp
+
+5467 O que é mais rápido, o carro ou o avião?
+~ o avião é mais rápido do que o carro | carro ou avião mais rápido
+= O avião. Voa a cerca de 800 a 900 quilómetros por hora.
+> -
+# Tipp
+
+5468 Como funciona um carro?
+~ como funciona o motor de um carro | como anda um carro
+= O motor faz girar as rodas através da caixa de velocidades e dos eixos. A gasolina, pequenas explosões empurram os pistões; no elétrico, a corrente da bateria faz girar o motor.
+> -
+# Tipp
+
+5469 Onde compro medicamentos?
+~ onde se compram remédios | comprar medicamentos
+= Na farmácia. Alguns só com receita. À noite e nos feriados há farmácias de serviço.
+> -
+# Tipp
+
+5481 Como se chama o nosso planeta?
+~ em que planeta vivemos
+= Terra. É o terceiro planeta a contar do Sol.
+> -
+# Tipp
+
+5482 Como tiro uma foto com o telemóvel?
+~ como tirar uma fotografia | tirar foto com o telemóvel
+= Abra a câmara, segure o telemóvel com firmeza, toque no motivo para focar e depois no botão redondo. Limpe antes a lente.
+> -
+# Tipp
+
+5586 O Dia da Mãe é feriado?
+~ dia da mãe é feriado
+= Não é feriado oficial. Em Portugal é sempre num domingo, o primeiro de maio.
+> -
+# Tipp

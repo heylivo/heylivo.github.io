@@ -140,7 +140,7 @@
       else { a = addDays(t0, -30); b = addDays(t0, -1); }
       return { t: K().range(X[past + "T"], a, b, X.none) + " " + X.gone };
     }
-    return clock(text, q, X) || remind(text, q, X) || told(text, q, X);
+    return clock(text, q, X) || daran(q, X) || remind(text, q, X) || told(text, q, X);
   };
   function when(d) { return d.due ? " " + K().onDay(fromISO(d.due)) + (d.time ? " " + K().atText(d.time) : "") : ""; }
   function offer(d, said) { window.livoOffer = { draft: d, said: said, label: typeof livoAddLabel === "function" ? livoAddLabel() : "+" }; }
@@ -204,6 +204,35 @@
     window.livoOffer = { edit: it.id, set: set, label: t("edit") }; window.livoGo = "open";
     return { t: (set ? X.nd : X.ed).replace("{t}", name).replace("{w}", set ? when(Object.assign({}, it, set)) : at) };
   };
+  // "Wann ist Ostern?" - "Erinnere mich daran": Name und Tag aus der letzten Antwort. Steht der Termin schon in der Liste oder fehlt der Tag, sagt Livo das
+  var DARAN = /^(und |and |και |y |et |e |en |a |i |peki )?((kannst du mich |bitte )?(erinner\S* mich (bitte )?(daran|dran)|(daran |dran )?erinnern)( bitte)?|(can you |please )?remind me( (of|about) (it|that))?( please)?|((υπεν)?θυμισε|μπορεισ να) (το μου|μου το( θυμισεισ)?)|(me lo recuerdas|recuerdame ?lo|puedes recordarmelo)|(rappel\S*[- ]le[- ]moi|tu peux me le rappeler|vous pouvez me le rappeler)|(ricordamelo|me lo ricordi|puoi ricordarmelo)|(kun je me (daar)?(aan|eraan) herinneren|herinner me (er ?aan|daaraan))|(przypomnij mi( o tym)?|przypomnisz mi( o tym)?)|(lembr\S*[- ]me d?iss?o|me lembr\S* d?isso|pode lembrar[- ]me( disso)?|lembr\S*[- ]mo)|(bunu )?(bana )?(bunu )?hatirlat(ir misin)?)$/;
+  var DAR = {
+    de: ["Das steht schon in deiner Liste. Ich erinnere dich rechtzeitig davor.", "Gern, sag mir noch, woran und wann. Zum Beispiel: „Erinnere mich am 5. Mai an Mamas Geburtstag.“"],
+    en: ["That's already in your list. I'll remind you in good time.", "Sure, just tell me what and when. For example: “Remind me on 5 May about Mum's birthday.”"],
+    el: ["Είναι ήδη στη λίστα σου. Θα σου το θυμίσω εγκαίρως.", "Ευχαρίστως, πες μου μόνο τι και πότε. Για παράδειγμα: «Θύμισέ μου στις 5 Μαΐου τα γενέθλια της μαμάς.»"],
+    es: ["Eso ya está en tu lista. Te lo recordaré a tiempo.", "Claro, dime solo qué y cuándo. Por ejemplo: “Recuérdame el 5 de mayo el cumpleaños de mamá.”"],
+    fr: ["C'est déjà dans votre liste. Je vous le rappellerai à temps.", "Volontiers, dites-moi juste quoi et quand. Par exemple : « Rappelle-moi le 5 mai l'anniversaire de maman. »"],
+    it: ["È già nella tua lista. Te lo ricordo in tempo.", "Volentieri, dimmi solo cosa e quando. Per esempio: “Ricordami il 5 maggio il compleanno di mamma.”"],
+    nl: ["Dat staat al in je lijst. Ik herinner je er op tijd aan.", "Graag, zeg nog even wat en wanneer. Bijvoorbeeld: “Herinner me op 5 mei aan mama's verjaardag.”"],
+    pl: ["To już jest na twojej liście. Przypomnę ci w porę.", "Chętnie, powiedz tylko o czym i kiedy. Na przykład: „Przypomnij mi 5 maja o urodzinach mamy”."],
+    pt: ["Isso já está na sua lista. Vou lembrar-lhe a tempo.", "Claro, diga só o quê e quando. Por exemplo: “Lembra-me no dia 5 de maio do aniversário da mãe.”"],
+    tr: ["Bu zaten listende. Zamanında hatırlatırım.", "Tabii, sadece neyi ve ne zaman olduğunu söyle. Örneğin: “5 Mayıs'ta bana annemin doğum gününü hatırlat.”"]
+  };
+  function daran(q, X) {
+    var D = DAR[LANG], a = window.livoLast, m, x, n, d;
+    if (!D || !DARAN.test(q.replace(/[?!.]+$/, "").trim())) return null;
+    if (!a || !a.t || Date.now() - a.at > 300000) return { t: D[1] };
+    m = /\d{1,2}(?!\d)[^\d,]{2,18}20\d\d/.exec(a.t);
+    if (a.kind === "own" || a.kind === "item") return { t: D[m || /\d/.test(a.t) ? 0 : 1] };
+    if (!m || a.kind !== "fact") return { t: D[1] };
+    try { x = extract(m[0]); } catch (e) { x = null; }
+    n = String(a.t).split(/[:,–(]|\s(?=\d)| (?:ist|sind|war|is|are|was|es|son|est|è|é|jest|είναι|zijn) /)[0].trim().replace(LANG === "el" ? /^(Ο|Η|Το|Τα|Οι) /i : LANG === "es" ? /^(El|La|Los|Las) /i : LANG === "pt" ? /^(O|A|Os|As) /i : /^$/, "");
+    if (!x || !x.date || toISO(x.date) <= toISO(today()) || n.length < 3 || /\d/.test(n) || n.split(" ").length > 5) return { t: D[1] };
+    try { d = draftFrom(n); } catch (e) { d = null; }
+    d = Object.assign(d || {}, { title: n.charAt(0).toLocaleUpperCase(LANG) + n.slice(1), due: toISO(x.date) });
+    offer(d, n); window.livoGo = "open";
+    return { t: X.ok.replace("{t}", d.title).replace("{w}", when(d)) };
+  }
   function remind(text, q, X) {
     if (NOT.test(q) || typeof draftFrom !== "function") return null;
     var say = String(text).trim(), put = false;

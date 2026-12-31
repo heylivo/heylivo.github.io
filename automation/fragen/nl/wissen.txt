@@ -161,13 +161,13 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 Wanneer was de eerste maanlanding?
-~ Neil Armstrong | Apollo 11
+~ Neil Armstrong | Apollo 11 | wanneer was de maanlanding | wanneer landde de mens op de maan
 = Op 20 juli 1969 met Apollo 11. Neil Armstrong zette als eerste voet op de maan.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
 
 1330 Wanneer was de Tweede Wereldoorlog?
-~ Tweede Wereldoorlog jaren | begin van de Tweede Wereldoorlog | einde van de oorlog | WO2
+~ Tweede Wereldoorlog jaren | begin van de Tweede Wereldoorlog | einde van de oorlog | WO2 | wanneer begon de tweede wereldoorlog | wanneer eindigde de tweede wereldoorlog
 = Van 1 september 1939 tot 2 september 1945. In Europa eindigde hij al op 8 mei 1945.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Zweiter_Weltkrieg
@@ -12404,7 +12404,7 @@
 # Rijksoverheid | https://www.rijksoverheid.nl
 
 2158 Wanneer ga ik naar de spoedeisende hulp?
-~ spoedeisende hulp wanneer | huisartsenpost of ziekenhuis | wanneer naar de huisartsenpost
+~ spoedeisende hulp wanneer | huisartsenpost of ziekenhuis | wanneer naar de huisartsenpost | wanneer moet ik naar de spoedeisende hulp
 = Bij levensgevaar bel je 112. Kan het niet wachten tot morgen, bel dan eerst je huisarts, en ’s avonds of in het weekend de spoedpost. Die stuurt je zo nodig door naar het ziekenhuis.
 > -
 # Thuisarts | https://www.thuisarts.nl
@@ -13602,3 +13602,159 @@
 = Schimmel kan luchtwegen, ogen en huid prikkelen, vooral bij kinderen, ouderen en zieken. Het komt door vocht: ventileer goed en laat de oorzaak verhelpen.
 > -
 # GOV.UK | https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers
+
+5607 Wat kosten nieuwe banden?
+~ wat kost een bandenwissel | wat kost een nieuwe band | prijs van nieuwe banden
+= Dat hangt af van maat, merk en garage. Vraag de totaalprijs met montage, balanceren, ventiel en oude band. Alleen wielen wisselen is veel goedkoper dan nieuwe banden. Vergelijk twee offertes.
+> -
+# Tipp
+
+5608 Waar leven octopussen?
+~ waar leeft de octopus | waar leven inktvissen met acht armen
+= In alle oceanen, van ondiepe riffen tot de diepzee, meestal op de bodem in holen en spleten. In zoet water zijn er geen.
+> -
+# Live Science | https://www.livescience.com/55478-octopus-facts.html
+
+5609 Kun je pannenkoeken invriezen?
+~ pannenkoeken invriezen | hoe vries ik pannenkoeken in | pannenkoeken in de vriezer
+= Ja, ongeveer twee maanden. Laat ze afkoelen, leg bakpapier ertussen en verpak ze luchtdicht. Opwarmen kan bevroren in de pan, oven of magnetron.
+> -
+# Tipp
+
+207 Hoe vaak moet ik een check-up doen?
+~ gezondheidscheck hoe vaak | hoe vaak bloed laten prikken | hoe vaak moet ik op controle
+= Dat hangt af van je leeftijd, gezondheid en familie. Vanaf ongeveer 40 worden bloeddruk, bloedsuiker en cholesterol vaak regelmatig gecontroleerd. Vraag je huisarts wat jij nodig hebt en hoe vaak.
+> -
+# Tipp
+
+5610 Waar kwam Christoffel Columbus vandaan?
+~ waar is columbus geboren | was columbus italiaan
+= Uit Genua in het huidige Italië, geboren in 1451. Naar Amerika voer hij in opdracht van de Spaanse kroon.
+> -
+# Britannica | https://www.britannica.com/biography/Christopher-Columbus
+
+5611 Welke pijnstillers helpen tegen kiespijn?
+~ wat kan ik innemen tegen kiespijn | paracetamol tegen kiespijn
+= Meestal paracetamol of ibuprofen. Vraag de apotheker wat bij je past en volg de bijsluiter. Kinderen onder de 16 mogen geen aspirine. Naar de tandarts moet je toch.
+> -
+# NHS | https://www.nhs.uk/conditions/toothache/
+
+5612 Wanneer is kiespijn spoed?
+~ kiespijn spoedeisende hulp | wanneer spoedtandarts
+= Ga naar de spoedeisende hulp of bel 112 als je mond, hals of de plek rond je oog opzwelt, of als je moeilijk ademt, slikt of praat. Anders helpt een spoedtandarts.
+> -
+# NHS | https://www.nhs.uk/conditions/toothache/
+
+5613 Hoe lang slaapt een leeuw?
+~ hoeveel slapen leeuwen | hoe lang slapen leeuwen
+= In het wild rusten leeuwen zo'n 20 uur per dag. In dierentuinen slapen ze volgens een onderzoek 10 tot 15 uur.
+> -
+# San Diego Zoo Wildlife Alliance | https://ielc.libguides.com/sdzg/factsheets/lions/behavior
+
+5614 Hoe snel is een leeuw?
+~ hoe snel rent een leeuw | topsnelheid leeuw
+= Op korte stukken van 100 tot 200 meter ongeveer 45 tot 60 kilometer per uur. Sommige bronnen noemen 80. Lang houdt hij dat niet vol.
+> -
+# San Diego Zoo Wildlife Alliance | https://ielc.libguides.com/sdzg/factsheets/lions/behavior
+
+5615 Wat eet een leeuw?
+~ wat eten leeuwen | hoeveel vlees eet een leeuw
+= Alleen vlees: antilopen, zebra's en buffels, meestal samen gejaagd door de troep. Een volwassen leeuw kan tot 40 kilo in één keer op.
+> -
+# Zoo Berlin | https://www.zoo-berlin.de/en/animals/lion
+
+5616 Hoe maak ik een lekkere soep?
+~ hoe maak ik soep | makkelijke soep | hoe lang moet soep koken
+= Fruit een ui in olie, doe er groente in stukjes bij, giet er bouillon over en laat 20 tot 30 minuten zachtjes koken. Breng op smaak met zout, peper en wat citroen, en pureer als je wilt.
+> -
+# Tipp
+
+5617 Waar zijn de meeste aardbevingen?
+~ waar komen veel aardbevingen voor | ring van vuur
+= Rond de Stille Oceaan, op de Ring van Vuur: van Chili via Alaska tot Japan en Indonesië. Daar gebeurt ongeveer 81 procent van de zwaarste bevingen. Ook het Middellandse Zeegebied is actief.
+> -
+# USGS | https://www.usgs.gov/faqs/where-do-earthquakes-occur
+
+5618 Hoe heet moet ik strijken?
+~ strijktemperatuur | wat betekenen de puntjes op het strijkijzer | hoe strijk ik zijde
+= Kijk naar de puntjes op het label: één is tot 110 graden, voor gevoelige kunststof. Twee tot 150, voor wol, zijde en polyester. Drie tot 210, voor katoen en linnen.
+> -
+# GINETEX | https://www.ginetex.net/article/care-symbols
+
+5619 Vergoedt de verzekering dat?
+~ wordt dat vergoed | betaalt de verzekering dat | zit dat in de basisverzekering
+= Dat hangt af van de behandeling en je polis. Vraag het vooraf aan je verzekeraar of de praktijk, en laat het bij dure dingen op papier zetten.
+> -
+# Tipp
+
+5620 Is snurken gevaarlijk?
+~ wanneer is snurken gevaarlijk | moet ik met snurken naar de huisarts
+= Meestal is het onschuldig. Laat het nakijken als je adem 's nachts stopt, je naar lucht hapt of overdag erg slaperig bent. Dat kan slaapapneu zijn, en die is goed te behandelen.
+> -
+# NHS | https://www.nhs.uk/conditions/snoring/
+
+5621 Wat is Mars?
+~ de planeet mars | wat voor planeet is mars
+= De vierde planeet vanaf de zon, ongeveer half zo breed als de aarde. Hij is koud, stoffig en rood door roest in de bodem. Een dag duurt ruim 24 uur, een jaar 687 aardse dagen.
+> -
+# NASA | https://science.nasa.gov/mars/facts/
+
+5622 Wat eten pinguïns?
+~ waar leven pinguïns van | voedsel van pinguïns
+= Vis, krill en inktvis, die ze al duikend in zee vangen.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Penguin
+
+251 Hoe vraag ik kinderbijslag aan?
+~ kinderbijslag | kinderbijslag aanvragen | tot welke leeftijd krijg je kinderbijslag
+= In Nederland bij de SVB, online met DigiD. Je krijgt het per kwartaal tot je kind 18 wordt, en het bedrag hangt af van de leeftijd. Na de geboorteaangifte stuurt de SVB meestal zelf een brief.
+> -
+# SVB | https://www.svb.nl/nl/kinderbijslag/
+
+5451 Hoe heet het vrouwtje van de haan?
+~ vrouw van de haan | vrouwtje van de haan
+= Hen of kip. Het mannetje heet haan en het jong kuiken.
+> -
+# Tipp
+
+5465 Welk fruit is geel?
+~ geel fruit | welke vruchten zijn geel
+= Bananen, citroenen, ananas, gele meloen en sommige appels en peren.
+> -
+# Tipp
+
+5467 Wat is sneller, een auto of een vliegtuig?
+~ is een vliegtuig sneller dan een auto | auto of vliegtuig sneller
+= Het vliegtuig. Het vliegt ongeveer 800 tot 900 kilometer per uur.
+> -
+# Tipp
+
+5468 Hoe werkt een auto?
+~ hoe rijdt een auto
+= De motor drijft via versnellingsbak en assen de wielen aan. Bij benzine duwen kleine explosies de zuigers omlaag, bij een elektrische auto draait stroom uit de accu de motor.
+> -
+# Tipp
+
+5469 Waar koop ik medicijnen?
+~ waar kun je medicijnen kopen | medicijnen kopen
+= Bij de apotheek. Eenvoudige pijnstillers zoals paracetamol vind je ook bij de drogist en in de supermarkt. Voor sterkere middelen heb je een recept nodig.
+> -
+# Tipp
+
+5481 Hoe heet onze planeet?
+~ op welke planeet leven we | op welke planeet wonen wij
+= De aarde. Het is de derde planeet vanaf de zon.
+> -
+# Tipp
+
+5482 Hoe maak ik een foto met mijn telefoon?
+~ hoe maak ik een foto | foto maken met telefoon
+= Open de camera, houd je telefoon stil, tik op het onderwerp om scherp te stellen en dan op de ronde knop. Veeg eerst even de lens schoon.
+> -
+# Tipp
+
+5586 Is Moederdag een feestdag?
+~ heb je vrij op moederdag | is moederdag een officiële feestdag
+= Nee, geen officiële feestdag. Moederdag valt wel altijd op zondag, de tweede van mei.
+> -
+# Tipp

@@ -130,6 +130,7 @@
   var SKY = /(^| )(mond|sonne|mars|venus|jupiter|saturn|sterne?|weltall|iss|moon|sun|stars?|space|φεγγαρι|σεληνη|ηλιοσ?|αρησ?|luna|sol|estrella\S*|lune|soleil|etoiles?|sole|stell[ae]|maan|zon|ster\S*|ksiezyc\S*|slon\S*|gwiazd\S*|lua|estrelas?|ay|ay'a|ayin|gunes\S*|yildiz\S*|mart[ae]|marsa|marathon\S*|marat\S*|seemeilen?|meile|milla|milha|mila|mil|mile|mijl|mille|lichtjahr\S*|isik|seddi|rhein|elbe|donau)( |$)/;
   var CITY = { SG: 1, LU: 1, MC: 1, VA: 1, SM: 1, DJ: 1, KW: 1, PA: 1, GT: 1, MX: 1, HK: 1, MO: 1, GI: 1 }, lands = {};
 
+  var HUB = { TR: "Istanbul|Istanbul|Κωνσταντινούπολη|Estambul|Istanbul|Istanbul|Istanbul|Stambuł|Istambul|İstanbul", US: "New York|New York|Νέα Υόρκη|Nueva York|New York|New York|New York|Nowy Jork|Nova Iorque|New York", AU: "Sydney|Sydney|Σίδνεϊ|Sídney|Sydney|Sydney|Sydney|Sydney|Sydney|Sidney", BR: "Rio de Janeiro|Rio de Janeiro|Ρίο ντε Τζανέιρο|Río de Janeiro|Rio de Janeiro|Rio de Janeiro|Rio de Janeiro|Rio de Janeiro|Rio de Janeiro|Rio de Janeiro", CA: "Toronto|Toronto|Τορόντο|Toronto|Toronto|Toronto|Toronto|Toronto|Toronto|Toronto", CH: "Zürich|Zurich|Ζυρίχη|Zúrich|Zurich|Zurigo|Zürich|Zurych|Zurique|Zürih", ZA: "Kapstadt|Cape Town|Κέιπ Τάουν|Ciudad del Cabo|Le Cap|Città del Capo|Kaapstad|Kapsztad|Cidade do Cabo|Cape Town", AE: "Dubai|Dubai|Ντουμπάι|Dubái|Dubaï|Dubai|Dubai|Dubaj|Dubai|Dubai", IL: "Tel Aviv|Tel Aviv|Τελ Αβίβ|Tel Aviv|Tel Aviv|Tel Aviv|Tel Aviv|Tel Awiw|Tel Aviv|Tel Aviv" };
   function countries(key) { // Ländernamen in der Sprache der App
     if (!lands[LANG]) {
       var o = lands[LANG] = {};
@@ -178,6 +179,11 @@
     function part(a, b) { return tok.slice(a, b).join(" "); }
     var none = false, C = countries(G.ortKey);
     function find(phrase) {
+      // "Wie lange fliegt man in die Türkei?": bis zur Stadt, in der die meisten Fernflüge landen, sonst bis zur Hauptstadt
+      var N = mode === "fly" && !W.isIsle(phrase) && window.livoLand, h = null, o = null, c = "";
+      try { h = N && N.inText && !CITY[(((N.inText(phrase) || {}).list || [])[0] || {}).iso] ? N.inText(phrase) : null; o = h && h.list && h.list.length === 1 ? h.list[0] : null; } catch (e) { o = null; }
+      if (o) { c = HUB[o.iso] ? HUB[o.iso].split("|") : 0; c = c ? c[c.length > 1 ? "de en el es fr it nl pl pt tr".split(" ").indexOf(LANG) : 0] : o.cap; }
+      if (o && typeof c === "string" && c && bare(c) !== bare(phrase)) return W.firstOf([{ t: c }]).then(function (f) { if (!f) none = true; return f && f.p; });
       if (C[G.ortKey(phrase)] && !W.isIsle(phrase)) { none = true; return Promise.resolve(null); }
       return W.firstOf([{ t: phrase }]).then(function (f) {
         // Endungen: "rodostan", "hamburga", "z Hamburga", "z Warszawy" - gibt es die Grundform am selben Ort, gilt ihr Name

@@ -161,7 +161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Berliner_Mauer
 
 1329 İnsan Ay'a ne zaman çıktı?
-~ neil armstrong | apollo 11
+~ neil armstrong | apollo 11 | aya ne zaman gidildi | insan aya ne zaman gitti
 = 20 Temmuz 1969'da Apollo 11 ile. Ay'a ilk ayak basan Neil Armstrong'dur.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Apollo_11
@@ -1889,7 +1889,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Polarlicht
 
 1851 Deprem nasıl oluşur?
-~ deprem neden olur | depremde ne yapmalı | deprem oluyor
+~ deprem neden olur | depremde ne yapmalı | deprem oluyor | deprem nedir
 = Yerin levhaları birbirini iter, takılır ve birden kurtulur. Deprem hissedersen: pencerelerden uzakta sağlam bir masanın altına gir ve bitene kadar tutun.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Erdbeben
@@ -13505,3 +13505,153 @@
 = Solunum yollarını, gözleri ve cildi tahriş edebilir, en çok da çocuklarda, yaşlılarda ve hastalarda. Nemden oluşur: İyi havalandır ve nedenini gider.
 > -
 # GOV.UK | https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers
+
+5607 Yeni lastikler ne kadar?
+~ lastik değişimi ne kadar | bir lastik kaç para | yeni lastik fiyatı
+= Ebada, markaya ve lastikçiye göre değişir. Montaj, balans ve sibop dahil toplam fiyatı sor. Yalnızca tekerlek değiştirmek yeni lastikten çok daha ucuzdur. İki teklifi karşılaştır.
+> -
+# Tipp
+
+5608 Ahtapotlar nerede yaşar?
+~ ahtapot nerede yaşar | ahtapotlar nerede bulunur
+= Bütün okyanuslarda, sığ resiflerden derin denizlere kadar, çoğunlukla dipte oyuk ve yarıklarda. Tatlı suda ahtapot yoktur.
+> -
+# Live Science | https://www.livescience.com/55478-octopus-facts.html
+
+5609 Krep dondurulur mu?
+~ krep dondurmak | pankek dondurulur mu | krepler buzlukta saklanır mı
+= Evet, yaklaşık iki ay. Soğusun, aralarına pişirme kâğıdı koy ve hava almayacak şekilde kapat. Donmuş halde tavada, fırında ya da mikrodalgada ısıtılır.
+> -
+# Tipp
+
+207 Ne sıklıkla check-up yaptırmalıyım?
+~ check-up kaç yılda bir | kan tahlili ne sıklıkla
+= Yaşına, sağlığına ve aile geçmişine bağlıdır. Yaklaşık 40 yaşından sonra tansiyon, şeker ve kolesterole çoğu zaman düzenli bakılır. Neye ve ne sıklıkla ihtiyacın olduğunu doktoruna sor.
+> -
+# Tipp
+
+5610 Kristof Kolomb nereliydi?
+~ kolomb nerede doğdu | kolomb italyan mıydı
+= Bugünkü İtalya'daki Cenova'dandı, 1451'de doğdu. Amerika'ya İspanya krallığı adına yelken açtı.
+> -
+# Britannica | https://www.britannica.com/biography/Christopher-Columbus
+
+5611 Diş ağrısına hangi haplar iyi gelir?
+~ diş ağrısı için ne içmeliyim | diş ağrısına ağrı kesici
+= Genelde ibuprofen ya da parasetamol. Sana uygun olanı eczacıya sor ve prospektüse uy. 16 yaş altı aspirin almamalı. Diş hekimine yine de gitmen gerekir.
+> -
+# NHS | https://www.nhs.uk/conditions/toothache/
+
+5612 Diş ağrısı ne zaman acildir?
+~ diş ağrısı acil | diş için ne zaman acile gidilir
+= Ağız, boyun ya da göz çevresi şiştiyse veya nefes almak, yutmak, konuşmak zorsa hemen acile git ya da 112'yi ara. Değilse nöbetçi diş hekimi yardım eder.
+> -
+# NHS | https://www.nhs.uk/conditions/toothache/
+
+5613 Aslan ne kadar uyur?
+~ aslanlar günde kaç saat uyur | aslanlar çok uyur mu
+= Doğada aslanlar günde yaklaşık 20 saat dinlenir. Hayvanat bahçesinde bir araştırmaya göre 10-15 saat uyurlar.
+> -
+# San Diego Zoo Wildlife Alliance | https://ielc.libguides.com/sdzg/factsheets/lions/behavior
+
+5614 Aslan ne kadar hızlı koşar?
+~ aslanın hızı | aslan saatte kaç km koşar
+= 100-200 metrelik kısa mesafede saatte yaklaşık 45-60 kilometre. Bazı kaynaklar 80 diyor. Uzun süre dayanamaz.
+> -
+# San Diego Zoo Wildlife Alliance | https://ielc.libguides.com/sdzg/factsheets/lions/behavior
+
+5615 Aslan ne yer?
+~ aslanlar ne yer | aslan ne kadar et yer
+= Yalnızca et: antilop, zebra ve bufalo; sürü çoğu zaman birlikte avlanır. Yetişkin bir aslan bir öğünde 40 kiloya kadar yiyebilir.
+> -
+# Zoo Berlin | https://www.zoo-berlin.de/en/animals/lion
+
+5616 Güzel bir çorba nasıl yapılır?
+~ çorba nasıl yapılır | kolay çorba | çorba ne kadar kaynar
+= Soğanı yağda kavur, doğranmış sebzeleri ekle, üstünü et ya da sebze suyuyla kapat ve kısık ateşte 20-30 dakika pişir. Tuz, karabiber ve biraz limonla tatlandır, istersen blenderdan geçir.
+> -
+# Tipp
+
+5617 En çok deprem nerede olur?
+~ depremler en çok nerede görülür | ateş çemberi
+= Pasifik çevresindeki Ateş Çemberi'nde: Şili'den Alaska'ya, Japonya'dan Endonezya'ya. En büyük depremlerin yaklaşık yüzde 81'i orada olur. Akdeniz çevresi de etkin bir kuşaktır.
+> -
+# USGS | https://www.usgs.gov/faqs/where-do-earthquakes-occur
+
+5618 Kaç derecede ütü yapılır?
+~ ütü sıcaklığı | ütüdeki noktalar ne demek | ipek nasıl ütülenir
+= Etiketteki noktalara bak: bir nokta 110 dereceye kadar, hassas sentetikler için. İki nokta 150, yün, ipek ve polyester için. Üç nokta 210, pamuk ve keten için.
+> -
+# GINETEX | https://www.ginetex.net/article/care-symbols
+
+5619 SGK bunu karşılıyor mu?
+~ sgk karşılıyor mu | sigorta bunu karşılıyor mu | sigorta öder mi
+= Tedaviye ve sigortana göre değişir. Önce SGK'ya, sigortana ya da muayenehaneye sor; pahalı bir şeyse onayı yazılı al.
+> -
+# Tipp
+
+5620 Horlamak tehlikeli mi?
+~ horlama ne zaman tehlikeli | horlama için doktora gidilir mi
+= Çoğu zaman zararsızdır. Gece nefesin duruyorsa, boğulur gibi uyanıyorsan ya da gündüz çok uykuluysan baktır. Uyku apnesi olabilir ve iyi tedavi edilir.
+> -
+# NHS | https://www.nhs.uk/conditions/snoring/
+
+5621 Mars nedir?
+~ mars gezegeni | mars nasıl bir gezegen
+= Güneş'ten itibaren dördüncü gezegen, genişliği Dünya'nın yaklaşık yarısı. Soğuk, tozlu ve toprağındaki pas yüzünden kırmızıdır. Bir günü 24 saatten biraz uzun, bir yılı 687 Dünya günüdür.
+> -
+# NASA | https://science.nasa.gov/mars/facts/
+
+5622 Penguenler ne yer?
+~ penguenler neyle beslenir
+= Denizde dalarak yakaladıkları balık, kril ve kalamar.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Penguin
+
+5451 Horozun dişisine ne denir?
+~ horozun karısı | horozun dişisi
+= Tavuk. Erkeğine horoz, yavrusuna civciv denir.
+> -
+# Tipp
+
+5465 Hangi meyveler sarıdır?
+~ sarı meyveler | hangi meyve sarı
+= Muz, limon, ananas, sarı kavun, ayva ve bazı elmalarla armutlar.
+> -
+# Tipp
+
+5467 Araba mı uçak mı daha hızlı?
+~ uçak arabadan hızlı mı | hangisi daha hızlı araba mı uçak mı
+= Uçak. Saatte yaklaşık 800 ile 900 kilometre hızla uçar.
+> -
+# Tipp
+
+5468 Araba nasıl çalışır?
+~ araba motoru nasıl çalışır | otomobil nasıl çalışır
+= Motor, vites kutusu ve miller üzerinden tekerlekleri döndürür. Benzinlide küçük patlamalar pistonları iter, elektriklide aküden gelen akım motoru döndürür.
+> -
+# Tipp
+
+5469 İlaç nereden alınır?
+~ ilacı nereden alırım | ilaç satın almak
+= Eczaneden. Bazı ilaçlar için reçete gerekir. Gece ve tatil günlerinde nöbetçi eczaneler açıktır.
+> -
+# Tipp
+
+5481 Gezegenimizin adı ne?
+~ hangi gezegende yaşıyoruz
+= Dünya. Güneş'ten başlayarak üçüncü gezegendir.
+> -
+# Tipp
+
+5482 Telefonla nasıl fotoğraf çekerim?
+~ nasıl fotoğraf çekilir | fotoğraf çekmek
+= Kamerayı aç, telefonu sabit tut, netlemek için konuya dokun, sonra yuvarlak düğmeye bas. Önce merceği hafifçe sil.
+> -
+# Tipp
+
+5586 Anneler Günü resmi tatil mi?
+~ anneler günü tatil mi
+= Hayır, resmi tatil değil. Ama her zaman pazara denk gelir, mayısın ikinci pazarına.
+> -
+# Tipp
