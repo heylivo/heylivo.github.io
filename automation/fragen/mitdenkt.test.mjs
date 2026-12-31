@@ -37,6 +37,32 @@ const G = [
   [["=Friseur"], ["Ich moechte den termin verschieben", "Friseur steht"]],
   [["=Friseur"], ["löschen", "Friseur"], ["nein", "es bleibt"]],
   [["=Friseur"], ["Ich möchte einen Termin verschieben", "Welchen Termin meinst du?"]],
+  // Tage, die es nicht gibt (30. Februar und 31. April in jedem Jahr)
+  [["=Friseur"], ["Kann ich den Termin verschieben", "Friseur steht"], ["auf den 30. Februar um 11:00 Uhr", "Den 30. Februar gibt es nicht"], ["1. März", "1. März um 11 Uhr. Soll ich"]],
+  [["=Friseur"], ["Ändern", "Friseur steht"], ["29.02.2027 um 9", "Den 29. Februar gibt es 2027 nicht"], ["28. Februar", "28. Februar um 9 Uhr. Soll ich"]],
+  [["=Friseur"], ["Ändern", "Friseur steht"], ["29. Februar 2028", "29. Februar 2028 um 11 Uhr"]],
+  [["Verschiebe den Friseur auf den 31. April", "Den 31. April gibt es nicht"], ["Abbrechen", "es bleibt"]],
+  [["Ich muss am 31. Juni um 10 zum Arzt", "Den 31. Juni gibt es nicht"], ["am 30. Juni", "30. Juni um 10 Uhr. " + SPEICHERN]],
+  [["Erinnere mich am 31.4. an den Müll", "Den 31. April gibt es nicht"], ["1. Mai", "Müll am"]],
+  [["Neuer Termin", "Was steht an"], ["Zahnarzt am 31. Januar um 10 Uhr", "31. Januar um 10 Uhr. " + SPEICHERN]],
+  // Neu anlegen, ohne das Fenster zu verlassen
+  [["Kann ich hier einen neuen Termin anlegen", "Was steht an"], ["Zahnarzt am 31. Januar um 10 Uhr", SPEICHERN]],
+  [["Wie lege ich einen Termin an?", "Was steht an"]], [["Kannst du mir einen Termin eintragen?", "Was steht an"]], [["Wie kann ich eine neue Erinnerung erstellen?", "Was steht an"]],
+  [["Physio in 9 Tagen um 10 Uhr", "Physio am"], ["ja", DA]],
+  [["Trag bitte Physio in 9 Tagen um 10 Uhr ein", "Physio am"]],
+  [["Neuer Termin: Physio in 9 Tagen um 10 Uhr", "Physio am"]],
+  [["Ich möchte einen Termin beim Notar in 9 Tagen um 10 Uhr eintragen", "Notar am"]],
+  [["Trag einen Termin beim Notar ein", "An welchem Tag"]],
+  [["Kannst du Elternabend in 9 Tagen um 19 Uhr eintragen?", "Elternabend am"]],
+  [["Wie lösche ich einen Termin?", "Welchen Termin meinst du?"]], [["Wie verschiebe ich einen Termin?", "Welchen Termin meinst du?"]], [["=Friseur"], ["Wie kann ich den Termin ändern?", "Friseur steht"]],
+  // Wiederholung am Monatsende, mit Anzahl
+  [["Kotsobolos bitte einen Termin der sich 10 mal wiederhollen soll um 10:00 Uhr immer am Monatsende", "danach immer am Monatsende, insgesamt 10-mal"], ["ja", "gespeichert: Kotsobolos am"]],
+  [["Neuer Termin: Miete am Monatsende um 9 Uhr, 10 mal", "^Miete am"]],
+  [["Physio in 5 Tagen um 10 Uhr, soll sich 6 mal wiederholen", "In welchem Abstand"], ["Jede Woche", "danach jede Woche, insgesamt 6-mal"]],
+  [["Neuer Termin", "Was steht an"], ["Miete immer am Monatsende", "Uhrzeit"], ["ohne Uhrzeit", "danach immer am Monatsende. " + SPEICHERN], ["10 mal", "insgesamt 10-mal"]],
+  [["Der Friseur soll sich immer am Monatsende wiederholen, 5 mal", "insgesamt 5-mal"], ["ja", "Erledigt: Friseur"], ["rückgängig", "Rückgängig gemacht"]],
+  [["Kann ich einen Termin ändern?", "Welchen Termin meinst du?"]],
+  ...["Gehalt kommt am Monatsende", "Wie oft soll man das 10 mal wiederholen","Termine als Liste speichern", "Kann ich Termine für nächstes Jahr eintragen", "Kann ich heute schon für 2030 etwas eintragen", "Wetter morgen um 10 Uhr", "Wie viele Termine kann ich eintragen?", "Kann ich Termine für mein Kind eintragen?", "Morgen um 10 Uhr", "Wo soll ich meine Termine speichern?", "Mein Passwort speichern", "Fotos speichern"].map(q => [[q, ""]]),
   [["=Friseur"], ["Das möchte ich ändern", "Friseur steht"]],
   [["=Friseur"], ["Diesen löschen", "Friseur"]],
   [["=Friseur"], ["Kann ich meinen Namen ändern?", ""]],
@@ -56,7 +82,7 @@ const G = [
   [["Ich muss nächste Woche zum Arzt", "Termin machen?"], ["Bin ich gegen eine Tierhaarallergie machtlos?", ""]],
   [["Ich kann morgen nicht zum Zahnarzt", "verschieben?"], ["Hilft Zwiebel gegen eine Ohrenentzündung", ""]],
   [["Ich muss nächste Woche zum Arzt", "Termin machen?"], ["Wie wird das Wetter morgen?", ""]],
-  ...["Ich kann heute nicht schlafen", "Ich muss dauernd niesen", "Ich habe Hunger", "Wann muss ich zum Zahnarzt?", "Lösche alle Termine", "Wie lösche ich einen Termin?", "Ich habe morgen frei", "Ich habe jeden Montag Fitness", "danke", "nein",
+  ...["Ich kann heute nicht schlafen", "Ich muss dauernd niesen", "Ich habe Hunger", "Wann muss ich zum Zahnarzt?", "Lösche alle Termine", "Ich habe morgen frei", "Ich habe jeden Montag Fitness", "danke", "nein",
     "Der Strom ist ausgefallen", "Internet ausgefallen", "Boden verlegen", "Die Milch ist abgelaufen", "Ich möchte kündigen", "Ich will ein Auto kaufen", "Diese Hose passt mir nicht mehr", "Lösche mein Konto", "Ich muss morgen arbeiten", "Kann ich Termine verschieben?"].map(q => [[q, ""]])
 ];
 let n = 0, falsch = 0;
@@ -71,7 +97,7 @@ for (const g of G) {
     let a = vm.runInContext("livoMit.antwort(__q)", W);
     if (a && /…$/.test(a)) { await new Promise(r => setTimeout(r, 15)); a = heard.textContent; }
     n++;
-    if (soll ? !a || a.indexOf(soll) < 0 : a != null) { falsch++; console.log("FALSCH: " + q + " => " + a + "  (soll: " + (soll || "wie bisher") + ")"); }
+    if (soll ? !a || (soll[0] === "^" ? a.indexOf(soll.slice(1)) !== 0 : a.indexOf(soll) < 0) : a != null) { falsch++; console.log("FALSCH: " + q + " => " + a + "  (soll: " + (soll || "wie bisher") + ")"); }
   }
 }
 console.log("Mitdenkt: " + (n - falsch) + " von " + n + " richtig");

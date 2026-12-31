@@ -151,7 +151,7 @@ function tx(lang: string | undefined, key: string, vars: Record<string, string |
   const s = table[k] ?? TEXT.en[key] ?? key;
   return s.replace(/\{(\w+)\}/g, (m, name) => (vars[name] != null ? String(vars[name]) : m));
 }
-type Deadline = { id: string; user_id: string; tpl: string; every_months: number | null; every_days: number | null; due_end: string | null; title: string; due: string; due_time: string | null; lead_days: number; notified_for: string | null; last_notified_for: string | null; last?: boolean };
+type Deadline = { id: string; user_id: string; tpl: string; every_months: number | null; every_days: number | null; month_day: number | null; repeat_until: string | null; due_end: string | null; title: string; due: string; due_time: string | null; lead_days: number; notified_for: string | null; last_notified_for: string | null; last?: boolean };
 // Letzte Erinnerung: so viele Tage vor der Fälligkeit (0 = keine) - gleiche Regel wie lastDays in app/app.js
 function lastDays(lead: number): number { return lead >= 30 ? 7 : lead >= 3 ? 1 : 0; }
 type SoonRow = { id: string; user_id: string; title: string; due: string; due_time: string; remind_min: number; tz: string | null; time_notified_for: string | null };
@@ -429,20 +429,22 @@ const DAY_TEMPLATES = ['geburtstag', 'hochzeitstag', 'geschenk'];
 const DAY_TITLE = /geburtstag|namenstag|hochzeitstag|birthday|anniversary|compleanno|anniversario|γενέθλια|γενεθλια|επέτειος|cumpleaños|aniversari|anniversaire|verjaardag|trouwdag|doğum ?günü|yıl ?dönümü|urodziny|imieniny|rocznica/i;
 
 // Gleiche Regel wie addMonths in app/app.js: 31.01. + 1 Monat = 28./29.02.
-function addMonths(iso: string, n: number): string {
+// day = gemeinter Tag im Monat (month_day, 0027_month_end.sql): 28.02. + 1 Monat = 31.03. bei "immer am Monatsende"
+function addMonths(iso: string, n: number, day = 0): string {
   const [y, m, d] = iso.split('-').map(Number);
   const last = new Date(Date.UTC(y, m - 1 + n + 1, 0)).getUTCDate();
-  return new Date(Date.UTC(y, m - 1 + n, Math.min(d, last))).toISOString().slice(0, 10);
+  return new Date(Date.UTC(y, m - 1 + n, Math.min(day || d, last))).toISOString().slice(0, 10);
 }
 // Das neue Datum - oder '' wenn die Frist (noch) stehen bleibt
-function nextDue(row: Pick<Deadline, 'tpl' | 'title' | 'due' | 'due_time' | 'due_end' | 'every_months' | 'every_days' | 'lead_days'>, today: string): string {
+function nextDue(row: Pick<Deadline, 'tpl' | 'title' | 'due' | 'due_time' | 'due_end' | 'every_months' | 'every_days' | 'month_day' | 'repeat_until' | 'lead_days'>, today: string): string {
   const days = row.every_days ?? 0, months = row.every_months ?? 0;
   if ((days <= 0 && months <= 0) || row.due_end || row.due >= today) return '';
-  const step = (n: number) => days > 0 ? addDays(row.due, days * n) : addMonths(row.due, months * n);
+  const step = (n: number) => days > 0 ? addDays(row.due, days * n) : addMonths(row.due, months * n, row.month_day ?? 0);
   const passes = !!row.due_time || DAY_TEMPLATES.includes(row.tpl) || DAY_TITLE.test(row.title);
+  if (row.repeat_until && step(1) > row.repeat_until) return ''; // das war das letzte Mal
   if (!passes && addDays(step(1), -row.lead_days) > today) return '';
   let n = 1;
-  while (step(n) < today) n++;
+  while (step(n) < today && !(row.repeat_until && step(n + 1) > row.repeat_until)) n++;
   return step(n);
 }
 async function rollOver(rows: Deadline[], today: string): Promise<number> {
@@ -501,7 +503,7 @@ async function runReminders(turn: Turn) {
   if (!eligible.size) return { today, users: 0, devices: 0, deadlines: 0, moved: 0, mails: 0, errors: 0 };
 
   const rows = await fetchAll<Deadline>((a, b) => supabase.from('deadlines')
-    .select('id, user_id, tpl, title, due, due_time, due_end, every_months, every_days, lead_days, notified_for, last_notified_for')
+    .select('id, user_id, tpl, title, due, due_time, due_end, every_months, every_days, month_day, repeat_until, lead_days, notified_for, last_notified_for')
     .lte('due', addDays(today, 366)).order('id').range(a, b));
   const own = rows.filter((row) => eligible.has(row.user_id));
   const moved = await rollOver(own, today);

@@ -54,6 +54,7 @@ function zoneOf(it) { return it.tz && !zoneSettled && (it.hadTime || !it.time) ?
 
 var NOTE_MAX = 500;
 function toRow(it) {
+  fixRepeat(it);
   var row = {
     tpl: it.tpl || "eigene", title: it.title, due: it.due, due_time: it.time || null,
     // Endzeit (Spalte aus 0012_time_end.sql) nur zusammen mit einer Uhrzeit
@@ -66,6 +67,8 @@ function toRow(it) {
   // Letzter Tag eines Zeitraums (Spalte aus 0018_due_end.sql) - nur bei Urlaubstagen, damit alle anderen
   // Fristen auch ohne die Spalte gespeichert werden können
   if (it.end) row.due_end = it.end;
+  // Tag im Monat und letztes Mal (Spalten aus 0027_month_end.sql) - nur, wenn die Frist sie hat oder hatte
+  if (it.monthDay || it.until || it.hadRep) { row.month_day = it.monthDay || null; row.repeat_until = it.until || null; }
   return row;
 }
 function fromRow(r) {
@@ -74,6 +77,7 @@ function fromRow(r) {
     timeEnd: r.due_time && r.due_time_end ? r.due_time_end.slice(0, 5) : "",
     every: r.every_months, everyDays: r.every_days || 0, from: r.from_done ? "done" : "due", lead: r.lead_days, renew: r.renew,
     remindMin: r.remind_min || 0, end: r.due_end || "", note: r.note || "",
+    monthDay: r.month_day || 0, until: r.repeat_until || "", hadRep: !!(r.month_day || r.repeat_until),
     tz: r.tz || "", hadTime: !!r.due_time
   };
 }
@@ -98,6 +102,7 @@ async function loadAll() {
 }
 async function addItem(it) {
   var saved = it;
+  fixRepeat(it);
   if (DEMO) { it.id = uid(); items.push(it); }
   else {
     var r = await sb.from("deadlines").insert(toRow(it)).select().single();
@@ -111,10 +116,11 @@ async function addItem(it) {
   return saved;
 }
 async function updateItem(it) {
+  fixRepeat(it);
   if (DEMO) return;
   var row = toRow(it), r = await sb.from("deadlines").update(row).eq("id", it.id);
   if (r.error) throw r.error;
-  it.tz = row.tz; it.hadTime = !!row.due_time;
+  it.tz = row.tz; it.hadTime = !!row.due_time; it.hadRep = !!(it.monthDay || it.until);
 }
 async function deleteItem(id) {
   if (!DEMO) {
@@ -145,11 +151,11 @@ function fromISO(s) { var p = String(s).split("-"); return new Date(+p[0], +p[1]
 // Datum in allen Sprachen gleich: TT.MM.JJJJ (Wunsch des Nutzers - keine Schrägstriche wie 11/18/2026)
 function fmt(d) { return pad(d.getDate()) + "." + pad(d.getMonth() + 1) + "." + d.getFullYear(); }
 function addDays(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
-function addMonths(d, n) {
-  // 31.01. + 1 Monat = 28./29.02., nicht 03.03.
+function addMonths(d, n, day) {
+  // 31.01. + 1 Monat = 28./29.02., nicht 03.03.; day = gemeinter Tag: 28.02. + 1 Monat = 31.03. bei "immer am Monatsende"
   var first = new Date(d.getFullYear(), d.getMonth() + n, 1);
   var last = new Date(first.getFullYear(), first.getMonth() + 1, 0).getDate();
-  return new Date(first.getFullYear(), first.getMonth(), Math.min(d.getDate(), last));
+  return new Date(first.getFullYear(), first.getMonth(), Math.min(day || d.getDate(), last));
 }
 function endOfMonth(ym) { var p = String(ym).split("-"); return new Date(+p[0], +p[1], 0); }
 function nextYearly(month, day) {
@@ -185,6 +191,8 @@ function whenText(days) {
 // Wiederholung als Text; it hat every (Monate) oder everyDays (Tage)
 function everyText(it) {
   var d = it.everyDays || 0, m = it.every || 0;
+  if (it.until && it.due && repeats(it)) return t("every.until", { x: everyText({ every: m, everyDays: d, monthDay: it.monthDay }), d: fmt(fromISO(it.until)), n: timesLeft(it) });
+  if (m && it.monthDay === 31) return t("every.end", { x: everyText({ every: m }) });
   if (d) {
     if (d === 1 || d === 7) return t("every.d" + d);
     return d % 7 === 0 ? t("every.weeks", { n: d / 7 }) : t("every.days", { n: d });
@@ -194,7 +202,26 @@ function everyText(it) {
   return t("every.months", { n: m });
 }
 function repeats(it) { return (it.every || 0) > 0 || (it.everyDays || 0) > 0; }
-function nextRepeat(d, it) { return it.everyDays > 0 ? addDays(d, it.everyDays) : addMonths(d, it.every); }
+function nextRepeat(d, it) { return it.everyDays > 0 ? addDays(d, it.everyDays) : addMonths(d, it.every, it.from === "done" || !it.due ? 0 : it.monthDay || fromISO(it.due).getDate()); }
+// Tag im Monat (31 = immer der letzte) und letztes Mal passend zum Datum halten - vor jedem Speichern
+function fixRepeat(it) {
+  if (!repeats(it) || it.end) it.until = "";
+  if (!(it.every > 0) || it.from === "done" || it.end || !it.due) { it.monthDay = 0; return it; }
+  var d = fromISO(it.due), dd = d.getDate(), last = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate();
+  if (!(it.monthDay >= 29 && dd === Math.min(it.monthDay, last))) it.monthDay = dd >= 29 ? dd : 0;
+  if (it.until && it.until < it.due) it.until = it.due;
+  return it;
+}
+// Datum beim n-ten Mal ("10-mal": das erste Mal zählt mit) und wie oft es noch kommt
+function untilOf(it, n) { for (var d = fromISO(it.due), i = 1; i < n; i++) d = nextRepeat(d, it); return toISO(d); }
+function timesLeft(it) { for (var d = fromISO(it.due), n = 1; n < 1000; n++) { d = nextRepeat(d, it); if (toISO(d) > it.until) break; } return n; }
+// Das nächste Mal nach "Erledigt" - null, wenn es das letzte war
+function nextTime(it) {
+  if (!repeats(it)) return null;
+  var d = nextRepeat(it.from === "done" ? today() : fromISO(it.due), it);
+  while (d <= today()) d = nextRepeat(d, it);
+  return it.until && toISO(d) > it.until ? null : d;
+}
 // Arbeitstage eines Zeitraums: ohne Samstag, Sonntag und die Feiertage des gewählten Landes (Jahr im Blick)
 function workDays(it) {
   var a = fromISO(it.due), b = fromISO(it.end), hol = holidayMap(a.getFullYear(), b.getFullYear()), n = 0;
@@ -494,7 +521,7 @@ function occurrences(from, to) {
       }
       return;
     }
-    for (var d = fromISO(it.due), n = 0; d <= to && n < 400; n++) {
+    for (var d = fromISO(it.due), n = 0; d <= to && n < 400 && (!n || !it.until || toISO(d) <= it.until); n++) {
       if (d >= from) (map[toISO(d)] = map[toISO(d)] || []).push(it);
       if (!repeats(it)) break;
       d = nextRepeat(d, it);
@@ -1220,7 +1247,27 @@ function repeatHTML(r, label) {
     '<input name="everyN" type="number" min="1" max="999" inputmode="numeric" value="' + n + '">' +
     '<select name="everyUnit">' + REPEAT_UNITS.map(function (u) {
       return '<option value="' + u + '"' + (u === unit ? " selected" : "") + '>' + esc(t("unit." + u)) + '</option>';
-    }).join("") + '</select></div></div>';
+    }).join("") + '</select></div></div>' +
+    '<div id="repeatMore" hidden><label class="field check" id="monthEnd" hidden><input name="monthEnd" type="checkbox"' + (r.monthDay === 31 ? " checked" : "") + '><span>' + esc(t("form.monthEnd")) + '</span></label>' +
+    '<label class="field"><span>' + esc(t("form.times")) + '</span><input name="times" type="number" min="1" max="400" inputmode="numeric" placeholder="' + esc(t("form.timesPh")) + '" value="' + (r.until && r.due ? timesLeft(r) : "") + '"></label></div>';
+}
+// "Wie oft insgesamt?" bei jeder Wiederholung; "Immer am letzten Tag des Monats" nur, wenn das Datum der letzte Tag
+// eines kürzeren Monats ist (28.02., 30.04.) - am 31. ist es immer der letzte Tag
+function showRepeatMore(form, due) {
+  var box = document.getElementById("repeatMore"), rep = box && readRepeat(form, true);
+  if (!box) return;
+  var d = due ? fromISO(due) : null, last = d && isDate(d) && addDays(d, 1).getDate() === 1;
+  box.hidden = !rep || !repeats(rep);
+  document.getElementById("monthEnd").hidden = !(rep && rep.every && last && d.getDate() < 31);
+}
+// it hat schon Datum und Wiederholung
+function readRepeatMore(form, it) {
+  if (!form.elements.times) return;
+  if (!document.getElementById("monthEnd").hidden) { if (form.elements.monthEnd.checked) it.monthDay = 31; else if (it.monthDay === 31) it.monthDay = 0; }
+  it.until = "";
+  fixRepeat(it);
+  var n = Math.min(parseInt(form.elements.times.value, 10) || 0, 400);
+  if (n > 0 && repeats(it) && !it.end) it.until = untilOf(it, n);
 }
 // "14 Tage vorher" passt nicht zu "jede Woche" - die Erinnerung käme sofort nach dem Anlegen.
 // Bei Wiederholung in Tagen höchstens 1 Tag Vorlauf je Woche Abstand (jeden Tag: am Tag selbst).
@@ -1235,6 +1282,10 @@ function wireRepeat(form) {
     document.getElementById("repeatCustom").hidden = form.elements.every.value !== "custom";
     fitLead();
   });
+  function more() { if (form.elements.due) showRepeatMore(form, form.elements.due.value); }
+  form.addEventListener("input", more);
+  form.addEventListener("change", more);
+  more();
   form.elements.everyN.addEventListener("input", fitLead);
   form.elements.everyUnit.addEventListener("change", fitLead);
 }
@@ -1258,7 +1309,7 @@ function readRepeat(form, quiet) {
 function minutesOf(hm) { return parseInt(hm.slice(0, 2), 10) * 60 + parseInt(hm.slice(3, 5), 10); }
 function onDay(o, day) {
   if (o.due === day) return true;
-  if (!(o.everyDays > 0) || o.end) return false;
+  if (!(o.everyDays > 0) || o.end || (o.until && day > o.until)) return false;
   var diff = Math.round((fromISO(day) - fromISO(o.due)) / 86400000);
   return diff > 0 && diff % o.everyDays === 0;
 }
@@ -1327,6 +1378,7 @@ function readItemForm(form, it) {
   it.remindMin = readSoon(form);
   it.every = rep.every;
   it.everyDays = rep.everyDays;
+  readRepeatMore(form, it);
   it.lead = readLead(form, it.lead);
   it.note = form.elements.note.value.trim();
   return true;
@@ -1525,6 +1577,8 @@ function showNew(tid) {
       it.timeEnd = it.time && end && end > it.time ? end : "";
       it.remindMin = readSoon(form);
       it.note = form.elements.note.value.trim();
+      showRepeatMore(form, it.end ? "" : it.due);
+      readRepeatMore(form, it);
     }
     return it;
   }
@@ -1555,7 +1609,7 @@ function showItem(id) {
   var it = find(items, id);
   if (!it) return;
   var s = status(it), tp = find(TEMPLATES, it.tpl), hint = tp ? tplHint(tp) : "";
-  var main = repeats(it) ? t("done.next") : it.renew ? t("done.renew") : t("done");
+  var main = nextTime(it) ? t("done.next") : it.renew ? t("done.renew") : t("done");
   openSheet('<div class="st-' + s.key + '"><div class="d-head">' + icoBox(it) + '<div><h3>' + esc(localTitle(it)) + '</h3>' +
     '<span class="pill">' + esc(pillText(s)) + '</span></div></div>' +
     '<dl><dt>' + t(it.end ? "dl.range" : "dl.due") + '</dt><dd>' + esc(dueText(it)) + '</dd>' +
@@ -1577,10 +1631,10 @@ async function markDone(id) {
   var it = find(items, id);
   if (!it) return;
   try {
-    if (repeats(it)) {
-      var next = nextRepeat(it.from === "done" ? today() : fromISO(it.due), it);
-      while (next <= today()) next = nextRepeat(next, it);
+    var next = nextTime(it);
+    if (next) {
       var old = it.due;
+      fixRepeat(it); // den Tag im Monat merken, bevor das Datum weiterrückt
       it.due = toISO(next);
       try { await updateItem(it); } catch (e) { it.due = old; throw e; }
       closeSheet(); render();
@@ -1650,6 +1704,8 @@ function shareLink(it, via) {
   if (it.time) q += "&h=" + it.time + (it.timeEnd ? "&he=" + it.timeEnd : "") + (it.remindMin ? "&s=" + it.remindMin : "");
   if (it.every) q += "&rm=" + it.every;
   if (it.everyDays) q += "&rd=" + it.everyDays;
+  if (it.monthDay) q += "&md=" + it.monthDay;
+  if (it.until) q += "&ru=" + it.until;
   if (it.renew) q += "&nv=1";
   return "https://heylivo.com/app/?" + q + "&l=" + it.lead + (it.tpl && it.tpl !== "eigene" && it.tpl !== "meine" ? "&tpl=" + it.tpl : "") + "&von=" + via;
 }
@@ -1698,8 +1754,10 @@ function readIncoming() {
     lead: lead >= 0 && lead <= 365 ? lead : 14, renew: g("nv") === "1", remindMin: time ? num("s", 1440) : 0
   };
   if (it.every && it.everyDays) it.everyDays = 0;
+  it.monthDay = num("md", 31); it.until = /^\d{4}-\d\d-\d\d$/.test(g("ru")) && g("ru") >= due ? g("ru") : "";
+  fixRepeat(it);
   // Wiederholt sich die Frist und liegt schon zurück: der nächste Termin ab heute
-  if (repeats(it)) { var d = fromISO(due); while (d < today()) d = nextRepeat(d, it); it.due = toISO(d); }
+  if (repeats(it)) { var d = fromISO(due); while (d < today() && (!it.until || toISO(nextRepeat(d, it)) <= it.until)) d = nextRepeat(d, it); it.due = toISO(d); }
   return it;
 }
 function showIncoming(it) {

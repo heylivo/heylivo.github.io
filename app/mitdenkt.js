@@ -27,6 +27,22 @@
       befehl: /^(bitte |livo |hey livo |und )*(erinnere? mich|kannst du mich|konntest du mich|wurdest du mich|trag\S* |notier\S* |merk\S* dir )/,
       erinnern: /erinner/,
       start: /^(ja )?((ich (hab|habe|hatte) )?(da )?(noch )?(einen|eine|was|etwas)? ?neue[nsr]? (termin|erinnerung|termine|erinnerungen|frist)|(neuer |neue )?(termin|erinnerung) (eintragen|anlegen|hinzufugen|erstellen|speichern)|ich (mochte|will|wurde gern|wurde gerne) (gern |gerne )?(einen|eine|was|etwas) ?(neuen |neue )?(termin|erinnerung)? ?(eintragen|anlegen|hinzufugen|erstellen|speichern|machen)|trag\S* (bitte )?(mir )?(bitte )?(einen|eine) (neuen |neue )?(termin|erinnerung) ein|erinner\S* mich( bitte)?( mal)?( an (was|etwas))?|(kannst|konntest) du mich (bitte )?(an (was|etwas) )?erinnern)( bitte)?$/,
+      // "Kann ich hier einen neuen Termin anlegen?", "Wie mache ich einen Termin?": gleich hier anfangen
+      wieNeu: /^(und |also |ok |livo )*((kann|konnte|darf) (ich|man)|(wie|wo) (kann|konnte) (ich|man)|(wie|wo) (lege|leg|mache|mach|trage|trag|erstelle|erstell|speichere|speicher) (ich|man)|kannst du|konntest du)( mir| fur mich)?( hier| bei dir| bei livo| mit dir| in der app| jetzt| auch)*( einen| eine| nen)?( neuen| neue| weiteren)? (termin|erinnerung)( hier| bei dir| jetzt)*( anlegen| an| ein| eintragen| hinzufugen| erstellen| speichern| machen| planen)?$/,
+      // "Trag Zahnarzt am Freitag um 10 ein", "Neuer Termin: Friseur morgen um 9": [davor, dahinter, Wort "Termin"]
+      eintr: [/^\s*(bitte\s+|livo,?\s+|hey livo,?\s+|und\s+|dann\s+|kannst du\s+|könntest du\s+|koenntest du\s+|ich (?:möchte|moechte|will|würde gern|würde gerne)\s+)*(?:(?:trage?|notiere?|speichere?|merke? dir|lege?)\s+|(?=.*\s(?:eintragen|anlegen|notieren|speichern|hinzufügen|hinzufuegen)[\s.!?]*$)|(?=(?:neuer?|neuen)\s+(?:termin|erinnerung)[\s:]))(?:mir\s+|bitte\s+|mal\s+|noch\s+)*/i, /\s+(ein|an|eintragen|anlegen|notieren|speichern|hinzufügen|hinzufuegen)[\s.!?]*$/i, /^(?:einen?\s+|den\s+|die\s+)?(?:neue[nr]?\s+)?(?:termin|erinnerung)[\s:,]*(?:für(?:\s+den|\s+die|\s+das)?\s+|fuer\s+)?/i],
+      mehrere: /(^| )(termine|erinnerungen|geburtstage|fristen)( |$)/,
+      wieUm: /^(und |also |livo )*(((wie|wo) )?(kann|konnte) (ich|man)( hier)? (einen|meinen|den|diesen) termin( hier)? (verschieben|andern|verlegen|bearbeiten)|(wie|wo) (verschiebe?|andere?|verlege?|bearbeite?) (ich|man)( hier)? (einen|meinen|den|diesen) termin( hier)?)$/,
+      wieWeg: /^(und |also |livo )*(((wie|wo) )?(kann|konnte) (ich|man)( hier)? (einen|meinen|den|diesen) termin( hier)? (loschen|entfernen|absagen)|(wie|wo) (losche?|entferne?) (ich|man)( hier)? (einen|meinen|den|diesen) termin( hier)?)$/,
+      // Wiederholung: "10-mal", "immer am Monatsende", "soll sich wiederholen" (steht im Originaltext, wird herausgeschnitten)
+      mal: /(^|\s)(?:insgesamt |genau |nur |noch )?(\d{1,3}|zwei|drei|vier|fünf|fuenf|sechs|sieben|acht|neun|zehn|elf|zwölf|zwoelf|zwanzig)(?:\s*-?\s*mal)(?=[\s,.!?]|$)/i,
+      monate: /(^|\s)(?:für |fuer |über |ueber |die nächsten |die naechsten )?(\d{1,3}|zwei|drei|vier|fünf|fuenf|sechs|sieben|acht|neun|zehn|elf|zwölf|zwoelf|zwanzig) monate(?: lang)?(?=[\s,.!?]|$)/i,
+      malZahl: { zwei: 2, drei: 3, vier: 4, funf: 5, sechs: 6, sieben: 7, acht: 8, neun: 9, zehn: 10, elf: 11, zwolf: 12, zwanzig: 20 },
+      mende: /(^|\s)(?:(?:und\s+)?(?:zwar\s+)?(?:immer|jeweils|stets)\s+)?(?:(?:am|zum|an|ans)\s+)?(?:(?:jedem|jeden|jedes)\s+)?(?:(?:dem\s+|den\s+)?letzten\s+tag(?:e)?(?:\s+(?:des|im|vom|jedes|jeden|eines))?(?:\s+jede[ns])?\s+monats?|monatsende|monatsletzten?|ende\s+(?:des|vom|jedes|jeden|eines)\s+monats?|ende\s+(?:im\s+)?monat|letzten\s+(?:des|im|jedes)\s+monats?)(?:\s+jeden\s+monat)?(?=[\s,.!?]|$)/i,
+      wdh: /(^|\s)(?:(?:der|die|das|er|es|sie)\s+)?(?:(?:soll|sollen|sollte)\s+)?(?:sich\s+)?(?:(?:soll|sollen|sollte)\s+)?(?:(?:jeden monat|jede woche|jedes jahr|monatlich|wöchentlich|woechentlich|jährlich|jaehrlich)\s+)?(?:wiederhol+\p{L}*|wiederkehrend\p{L}*|regelmäßig\p{L}*|regelmaessig\p{L}*)(?:\s+(?:sich|soll|sollen|sollte|wird|werden))*(?=[\s,.!?]|$)/iu,
+      wdhRest: /(^|\s)(?:(?:der|die|das),?\s+)?(?:(?:soll|sollte)\s+)?sich(?:\s+(?:soll|sollte))?(?=[\s,.!?]|$)/gi, wdhNeu: /(^| )(einen|neuen|neuer|eintragen|trag\S*|mach\S*|bitte) /,
+      takte: [[/tag|taglich/, 0, 1], [/woche|wochentlich/, 0, 7], [/monat/, 1, 0], [/jahr/, 12, 0]],
+      keinTermin: /(^| )(wetter|regen|regnet|sonne|schnee|temperatur|flug|fluge|zug|bus|spiel|film|fernsehen|offen|geoffnet|geschlossen|uhrzeit|zeitzone|wecker|timer|alarm)( |$)/,
       aendern: /^(ja )?ich (mochte|will|muss|wurde gern|wurde gerne) (gern |gerne )?(was|etwas|einen termin|meinen termin|eine erinnerung|den termin) (andern|verschieben|verlegen)$|^(einen )?termin (verschieben|andern|verlegen)$/,
       // kurze Antworten auf die Begrüßung "Gibt es etwas Neues zu planen oder möchtest du … verschieben, ändern oder löschen?"
       einen: /(^| )(einen|eine|was|etwas) /,
@@ -72,13 +88,14 @@
       heute: "heute", morgen: "morgen", am: "am {d}",
       B: { ja: "Ja", nein: "Nein, danke", erinnern: "Ja, erinnern", speichern: "Ja, speichern", abbrechen: "Abbrechen", ohne: "Ohne Uhrzeit", schieb: "Verschieben", behalten: "Termin behalten", weg: "Ja, löschen", lass: "Behalten", undo: "Rückgängig", stimmt: "Ja, stimmt", aendern: "Ändern", fertig: "Ja, erledigt" },
       T: {
+        takt: "In welchem Abstand soll sich das wiederholen?", takte: ["Jede Woche", "Jeden Monat", "Jedes Jahr"], immerEnde: ", danach immer am Monatsende", insg: ", insgesamt {n}-mal bis zum {d}", insg1: ", nur einmal",
         wieder: [", danach jedes Jahr", ", danach jeden Monat", ", danach alle {n} Monate", ", danach alle {n} Jahre", ", danach jede Woche", ", danach jeden Tag", ", danach alle {n} Tage", ", danach alle {n} Wochen"],
         was: "Gern! Was steht an, und wann?", was2: "Was soll ich eintragen?", termin: "Soll ich daraus einen Termin machen? Sag mir einfach Tag und Uhrzeit.", erinnern: "Soll ich dich daran erinnern?", reise: "Soll ich mir das merken? Sag mir einfach, ab welchem Tag.", wannR: "Ab welchem Tag?",
         wannT: "An welchem Tag und um wie viel Uhr?", wannE: "Wann soll ich dich erinnern?", wannA: "Bis wann ist es gültig? Sag mir einfach das Datum.", uhr: "Um wie viel Uhr?", uhr1: "Soll ich das eintragen: {t} {w}? Sag mir dann noch die Uhrzeit.", ok: "{t} {w}. Soll ich das speichern?", vorbei: "Der Tag ist schon vorbei. Welcher Tag soll es sein?",
         kon: " Achtung, zu dieser Zeit steht schon: {t}.", nein: "Alles klar, ich speichere nichts.", neinA: "Alles klar.", spaeter: "Kein Problem. Sag mir einfach Bescheid, sobald du es weißt.", nochmal: "Das habe ich nicht verstanden. Sag zum Beispiel: Freitag um 10 Uhr.",
         speichert: "Ich speichere …", da: "Alles klar, gespeichert: {t} {w}.", erin0: " Ich erinnere dich am selben Tag.", erinUhr: " Ich erinnere dich {n} Minuten vorher.", erinV: " Ich erinnere dich rechtzeitig vorher.", glocke: " Schalte noch die Glocke ein, damit ich dich erinnern kann.",
         fehler: "Das Speichern hat leider nicht geklappt. Bitte versuch es noch einmal.", plus: "Dafür brauchst du heylivo Plus.",
-        hast: "{W} steht in deiner Liste: {t}. Soll ich das verschieben?", wohin: "Auf welchen Tag und welche Uhrzeit?", wohinT: "{t} steht {w} in deiner Liste. Auf welchen Tag und welche Uhrzeit?", neu: "{t}, neu {w}. Soll ich das so ändern?", serie: " Das gilt auch für die nächsten Male.", geaendert: "Erledigt: {t}, jetzt {w}.", bescheid: " Sag bitte auch dort Bescheid, ich ändere es nur hier in heylivo.",
+        hast: "{W} steht in deiner Liste: {t}. Soll ich das verschieben?", gibtsJahr: "Den {d} gibt es {y} nicht. Welcher Tag soll es sein?", gibts: "Den {d} gibt es nicht. Welcher Tag soll es sein?", wohin: "Auf welchen Tag und welche Uhrzeit?", wohinT: "{t} steht {w} in deiner Liste. Auf welchen Tag und welche Uhrzeit?", neu: "{t}, neu {w}. Soll ich das so ändern?", serie: " Das gilt auch für die nächsten Male.", geaendert: "Erledigt: {t}, jetzt {w}.", bescheid: " Sag bitte auch dort Bescheid, ich ändere es nur hier in heylivo.",
         bleibt: "Alles klar, es bleibt, wie es ist.", welcher: "Welchen Termin meinst du?", welcherM: "Welchen Termin meinst du? Du kannst auch einen anderen nennen.", nichts: "Dazu finde ich nichts in deiner Liste.", leerTag: "{W} steht nichts in deiner Liste.",
         weg: "{t} {w}. Soll ich das löschen?", wegDa: "Gelöscht: {t}.", fertig: "{t} {w}. Soll ich das als erledigt markieren?", fertigDa: "Super, erledigt: {t}.", fertigNext: "Super, erledigt. Das nächste Mal: {w}.", neuesDatum: "Super! Bis wann ist es jetzt gültig?",
         zurueck: "Rückgängig gemacht.", zurueckNix: "Es gibt gerade nichts rückgängig zu machen.", ablauf: "Soll ich mir das Ablaufdatum merken? Sag mir einfach, wann.", steht: "{t} steht {w} in deiner Liste. Stimmt das noch?", richtig: "Welches Datum ist richtig?", gut: "Gut, ich erinnere dich rechtzeitig.",
@@ -120,6 +137,32 @@
   function sag(t, b) { return { t: t, b: b || [] }; } // b: [[Beschriftung, was gesagt wird]]
   function kn(k, said) { var b = X().B[k]; return [b, said || b]; }
 
+  // Tage, die es nicht gibt: "29. Februar" 2027, "31. April", "31.4." - extract nimmt sonst still den letzten Tag des Monats
+  var FALSCH = null, MON = {};
+  function tagMonat(text) {
+    var M = MON[LANG], q = n(text), m, d, mo, y = 0, t = today();
+    if (!M) {
+      var lex = lexFor().months; M = MON[LANG] = { k: {} };
+      Object.keys(lex).forEach(function (w) { M.k[n(w)] = lex[w]; });
+      var a = Object.keys(M.k).filter(function (w) { return w.length > 2; }).sort(function (x, z) { return z.length - x.length; }).join("|");
+      M.a = new RegExp("(?:^| )(\\d{1,2})(?:st|nd|rd|th|er|e|º)? (?:de |of |di |d')?(" + a + ")(?:'?\\p{L}{0,3})?(?: (?:de |of |del )?(\\d{4}))?(?= |$)", "u");
+      M.b = new RegExp("(?:^| )(" + a + ") (\\d{1,2})(?:st|nd|rd|th)?(?: (\\d{4}))?(?= |$)", "u");
+    }
+    if ((m = M.a.exec(q))) { d = +m[1]; mo = M.k[m[2]]; y = +m[3] || 0; }
+    else if (LANG === "en" && (m = M.b.exec(q))) { d = +m[2]; mo = M.k[m[1]]; y = +m[3] || 0; }
+    else if ((m = /(?:^|\s)(\d{1,2})([.\/])(\d{1,2})(?:\2(\d{4})?)(?=[\s,?!.]|$)/.exec(text))) { d = +m[1]; mo = +m[3]; y = +m[4] || 0; }
+    if (!d || !mo || mo > 12) return null;
+    var frei = !y;
+    if (frei) { y = t.getFullYear(); if (new Date(y, mo - 1, Math.min(d, new Date(y, mo, 0).getDate())) < t) y++; }
+    var max = new Date(y, mo, 0).getDate();
+    return { d: d, m: mo, y: y, max: max, falsch: d > max };
+  }
+  function gibts(f) { // Rückfrage mit den beiden Tagen daneben als Knöpfe
+    var T = X().T, fm = function (d) { return new Intl.DateTimeFormat(LOCALE || LANG, { day: "numeric", month: "long" }).format(d); };
+    FALSCH = null;
+    return sag(fill(f.m === 2 && f.d === 29 ? T.gibtsJahr : T.gibts, { d: fm(new Date(f.y, f.m - 1, 28)).replace("28", f.d), y: f.y }), [fm(new Date(f.y, f.m, 0)), fm(new Date(f.y, f.m, 1))].map(function (x) { return [x, x]; }).concat([kn("abbrechen")]));
+  }
+
   // Tag und Uhrzeit aus einem Satz. "nächste Woche" allein ist kein Tag (week = wie viele Wochen später)
   function slot(text, uhr) {
     var x = null, q = n(text), S = X(), r = { due: "", time: "", rest: "", week: 0, vage: false, repeat: null, past: false }, m;
@@ -134,10 +177,16 @@
       if (x.noYear && d < today()) d = addMonths(d, 12);
       r.due = toISO(d); r.past = d < today();
     }
+    var tm = tagMonat(text);
+    if (tm && (r.due || tm.falsch)) {
+      if (tm.falsch) { FALSCH = r.falsch = tm; r.due = ""; r.past = r.vage = false; r.rest = r.rest.replace(new RegExp("(^|\\s)(\\S{2,3}\\s+)?" + tm.d + "\\S*(?=\\s|$)"), " ").trim(); }
+      else if (x.noYear && x.date && x.date.getMonth() === tm.m - 1) r.due = toISO(new Date(tm.y, tm.m - 1, tm.d)); // 29. Februar im nächsten Schaltjahr
+    }
     // "am 14. um 15 Uhr": der nächste 14.
-    if (!r.due && (m = S.nurTag.exec(text)) && +m[1] > 0 && +m[1] < 32) {
+    if (!r.due && !r.falsch && (m = S.nurTag.exec(text)) && +m[1] > 0 && +m[1] < 32) {
       var g = new Date(today().getFullYear(), today().getMonth(), +m[1]);
       if (g < today() || S.monat.test(q) || (D && D.monat && g.getMonth() === today().getMonth())) g = new Date(today().getFullYear(), today().getMonth() + 1, +m[1]);
+      while (g.getDate() !== +m[1]) g = new Date(g.getFullYear(), g.getMonth() + (g.getDate() < 4 ? 0 : 1), +m[1]); // "am 31." in einem kurzen Monat: der nächste 31.
       r.due = toISO(g); r.vage = false; r.rest = r.rest.replace(S.nurTag, " ").trim();
     }
     if (x.time) r.time = x.time;
@@ -229,15 +278,60 @@
   }
   // "am 31. März, danach alle 3 Monate": Wiederholung aus dem Vorschlag des Katalogs mit ansagen
   function wieder(d) {
+    var T = X().T;
+    if (!d.until) return wieder1(d);
+    var n = timesLeft(d);
+    return n < 2 ? T.insg1 : wieder1(d) + fill(T.insg, { n: n, d: new Intl.DateTimeFormat(LOCALE || LANG, { day: "numeric", month: "long", year: "numeric" }).format(fromISO(d.until)) });
+  }
+  function wieder1(d) {
+    if (d.every === 1 && d.monthDay === 31 && X().T.immerEnde) return X().T.immerEnde;
     var R = X().T.wieder, e = d.every || 0, t = d.everyDays || 0;
     return e === 12 ? R[0] : e === 1 ? R[1] : e ? (e % 12 ? fill(R[2], { n: e }) : fill(R[3], { n: e / 12 })) : t === 7 ? R[4] : t === 1 ? R[5] : t ? (t % 7 ? fill(R[6], { n: t }) : fill(R[7], { n: t / 7 })) : "";
+  }
+  // Wiederholung aus dem Satz schneiden: { every, everyDays, ende, n (wie oft), wort ("wiederholen"), text (Rest) } - null = keine
+  function wdhAus(text) {
+    var S = X(), o = { every: 0, everyDays: 0, ende: false, n: 0, wort: false }, t = " " + text + " ", m;
+    if (!S.mal) return null;
+    function zahl(w) { return +w || S.malZahl[n(w)] || 0; }
+    if ((m = S.mende.exec(t))) { o.ende = true; o.every = 1; t = t.replace(m[0], " "); }
+    if ((m = S.mal.exec(t))) { o.n = zahl(m[2]); t = t.replace(m[0], " "); }
+    if ((m = S.wdh.exec(t))) {
+      o.wort = true; t = t.replace(m[0], " ");
+      S.takte.some(function (k) { if (k[0].test(n(m[0]))) { o.every = k[1]; o.everyDays = k[2]; return true; } });
+    }
+    if (!o.ende && !o.n && !o.wort) return null;
+    if (!o.n && (m = S.monate.exec(t))) { o.n = zahl(m[2]); if (!o.every && !o.everyDays) o.every = 1; if (o.every === 1) t = t.replace(m[0], " "); else o.n = 0; }
+    t = t.replace(S.wdhRest, " ").replace(/\s+,/g, ",").replace(/,\s*(?=,|$)/g, " ").replace(/\s+/g, " ").trim();
+    var x = null; try { x = extract(t); } catch (e) { x = null; }
+    if (x && x.repeat && !o.ende) { o.every = x.repeat.every || 0; o.everyDays = x.repeat.everyDays || 0; }
+    o.text = t;
+    return o;
+  }
+  // Monatsende: der letzte Tag des genannten Monats, sonst der nächste nach heute
+  function monatsende(due) {
+    var t = today(), d = due ? fromISO(due) : t, e = new Date(d.getFullYear(), d.getMonth() + 1, 0);
+    return toISO(!due && e <= t ? new Date(t.getFullYear(), t.getMonth() + 2, 0) : e);
+  }
+  // Wiederholung in den Entwurf (oder die Änderung) übernehmen; D.wh = { ende, n }
+  function setzeWdh(d, w) {
+    if (w.every || w.everyDays) { d.every = w.every; d.everyDays = w.everyDays; d.from = "due"; }
+    D.wh = { ende: w.ende || !!(D.wh && D.wh.ende && !w.everyDays), n: w.n || (D.wh && D.wh.n) || 0 };
+    if (w.ende) d.due = monatsende(d.due);
+  }
+  function rechne(d) { // Monatstag und letztes Mal zum Datum
+    if (!D.wh) return;
+    if (D.wh.ende && d.due) { d.due = monatsende(d.due); d.monthDay = 31; }
+    fixRepeat(d);
+    d.until = D.wh.n && d.due && repeats(d) ? untilOf(d, D.wh.n) : "";
   }
   function weiter(erst) { // nächste Frage zum neuen Eintrag
     var T = X().T, d = D.d;
     D.at = Date.now();
     if (!d) { D.step = "was"; return sag(T.was, [kn("abbrechen")]); }
+    if (D.wh && !repeats(d)) { D.step = "takt"; return sag(T.takt, T.takte.map(function (x) { return [x, x]; }).concat([kn("abbrechen")])); }
+    rechne(d);
     if (d.due && d.due < toISO(today())) { d.due = ""; D.step = "wann"; return sag(T.vorbei, [kn("abbrechen")]); }
-    if (!d.due) { D.step = "wann"; return sag(D.art === "termin" ? T.wannT : D.art === "reise" ? T.wannR : D.art === "ablauf" ? T.wannA : T.wannE, [kn("abbrechen")]); }
+    if (!d.due) { D.step = "wann"; if (FALSCH) return gibts(FALSCH); return sag(D.art === "termin" ? T.wannT : D.art === "reise" ? T.wannR : D.art === "ablauf" ? T.wannA : T.wannE, [kn("abbrechen")]); }
     if (D.art === "termin" && !d.time && !D.ohne) { D.step = "uhr"; return erst ? sag(fill(T.uhr1, { t: d.title, w: wann(d) }), [kn("ja"), kn("ohne"), kn("nein")]) : sag(T.uhr, [kn("ohne"), kn("abbrechen")]); }
     D.step = "ok";
     return sag(cap(fill(T.ok, { t: d.title, w: wann(d) + wieder(d) })) + konflikt(d), [kn("speichern"), kn("abbrechen")]);
@@ -270,7 +364,7 @@
     D = null;
     return tu(function () { return addItem(d); }, function (it) {
       LAST = { k: "neu", id: it.id, at: Date.now() }; window.livoItem = { it: it, at: Date.now() };
-      return sag(fill(T.da, { t: d.title, w: wann(d) }) + merkSatz(d), [kn("undo")]);
+      return sag(fill(T.da, { t: d.title, w: wann(d) + (d.until || d.monthDay === 31 ? wieder(d) : "") }) + merkSatz(d), [kn("undo")]);
     });
   }
   function aendern() {
@@ -304,10 +398,11 @@
   function erledigen() {
     var it = find(items, D.it), T = X().T;
     if (!it) { D = null; return sag(T.nichts); }
-    if (repeats(it)) {
+    var nx = nextTime(it);
+    if (nx) {
       if (!erlaubt()) return sag(T.plus);
-      var nx = nextRepeat(it.from === "done" ? today() : fromISO(it.due), it), vor = Object.assign({}, it);
-      while (nx <= today()) nx = nextRepeat(nx, it);
+      var vor = Object.assign({}, it);
+      fixRepeat(it);
       D = null;
       return tu(function () { it.due = toISO(nx); return Promise.resolve(updateItem(it)).catch(function (err) { it.due = vor.due; throw err; }); }, function () {
         LAST = { k: "um", id: it.id, vor: vor, at: Date.now() };
@@ -341,15 +436,18 @@
     if (was === "fertig") return sag(cap(fill(T.fertig, { t: name(it), w: wann(it) })), [kn("fertig"), kn("nein", "Nein")]);
     if (set && set.min) { D.set = verrueckt(it, set.min); set = D.set; }
     if (set && (set.due || set.time)) return fragUm(it);
+    if (FALSCH && was === "um") { D.step = "wann"; return gibts(FALSCH); }
     if (direkt) { D.step = "wann"; return sag(cap(fill(T.wohinT, { t: name(it), w: wann(it) })), [kn("abbrechen")]); }
     D.step = "angebot";
     return sag(fill(T.hast, { t: name(it) + (it.time ? " " + K().atText(it.time) : ""), W: cap(tagVon(it.due)) }), [kn("schieb"), kn("behalten")]);
   }
   function fragUm(it) {
-    var T = X().T, x = Object.assign({}, it, D.set);
+    var T = X().T, x;
+    if (D.wh) { x = Object.assign({}, it, D.set); rechne(x); D.set.due = x.due; D.set.monthDay = x.monthDay; D.set.until = x.until; }
+    x = Object.assign({}, it, D.set);
     D.step = "ok"; D.at = Date.now();
     if (x.due < toISO(today())) { D.set.due = ""; delete D.set.due; D.step = "wann"; return sag(T.vorbei, [kn("abbrechen")]); }
-    return sag(fill(T.neu, { t: name(it), w: wann(x) }) + (repeats(it) ? T.serie : "") + konflikt(x, it.id), [kn("speichern"), kn("abbrechen")]);
+    return sag(fill(T.neu, { t: name(it), w: wann(x) + (D.wh ? wieder(x) : "") }) + (repeats(it) && !D.wh ? T.serie : "") + konflikt(x, it.id), [kn("speichern"), kn("abbrechen")]);
   }
   function gleich(a) { return a.length > 1 && a.every(function (x) { return name(x) === name(a[0]) && x.due === a[0].due && (x.time || "") === (a[0].time || ""); }); } // doppelt eingetragen
   function wahl(list, was, set, direkt) {
@@ -379,14 +477,26 @@
       return raus(text, q, kurz);
     }
     if (D.k === "neu") {
+      if (D.step === "takt") {
+        var tk = S.takte.filter(function (k) { return k[0].test(q); })[0], tx = null;
+        try { tx = extract(text); } catch (e) { tx = null; }
+        if (tx && tx.repeat) { D.d.every = tx.repeat.every || 0; D.d.everyDays = tx.repeat.everyDays || 0; return weiter(); }
+        if (tk) { D.d.every = tk[1]; D.d.everyDays = tk[2]; return weiter(); }
+        return raus(text, q, kurz);
+      }
+      // "10-mal", "immer am Monatsende", während Livo noch nachfragt
+      var wh = D.d && !S.frage.test(q) && worte(n((wdhAus(text) || { text: "" }).text)).length < 3 ? wdhAus(text) : null;
+      if (wh) { var w1 = slot(wh.text, true); w1.repeat = null; setze(w1); setzeWdh(D.d, wh); return weiter(); }
       s = slot(text, D.step === "uhr" || D.step === "ok" || D.step === "wann");
       if (D.step === "was") {
         if (ja || S.start.test(q)) return sag(T.was2, [kn("abbrechen")]);
+        var wa = S.frage.test(q) ? null : wdhNeu(text, q, true);
+        if (wa) return wa;
         if (S.frage.test(q) || s.repeat) return raus(text, q, false);
         if (!s.rest.replace(/[^\p{L}]/gu, "") && (s.due || s.time)) { D.pre = s; return sag(T.was2, [kn("abbrechen")]); }
         if (D.pre) { s.due = s.due || D.pre.due; s.time = s.time || D.pre.time; s.week = s.week || D.pre.week; }
         var art = S.zum.test(" zum " + q) || s.time || /termin/.test(q) ? "termin" : "erinnern";
-        D.week = s.week; D.art = art; D.d = entwurf(titel(text, s.rest), art, text); setze(s);
+        D.week = s.week; D.art = art; D.d = entwurf(titel(text, s.rest), art, text); setze(s); if (D.whMerk) { setzeWdh(D.d, D.whMerk); D.whMerk = null; }
         return weiter();
       }
       if (D.step === "ok" && ja) return speichern();
@@ -394,6 +504,7 @@
       if (S.weissnicht.test(q)) { D = null; return sag(T.spaeter); }
       if (D.step === "angebot" && ja) { if (D.d.due) D.ohne = D.art !== "termin"; return weiter(); }
       if (ja) return weiter();
+      if (s.falsch && !neuesThema(text, q, s)) { setze(s); D.d.due = ""; D.step = "wann"; return gibts(s.falsch); }
       if ((s.due || s.time) && !neuesThema(text, q, s)) { if (s.week) D.week = s.week; setze(s); return weiter(); }
       if (s.vage && !neuesThema(text, q, s)) { D.week = s.week || D.week; return weiter(); }
       return raus(text, q, kurz);
@@ -407,6 +518,7 @@
     var mn = D.k === "um" && D.step !== "stimmt" ? schub(q) : 0, ve = mn && verrueckt(Object.assign({}, it, D.set), mn);
     if (ve && ve.due) { Object.assign(D.set, ve); return fragUm(it); }
     s = slot(text, true);
+    if (s.falsch && !neuesThema(text, q, s)) { if (s.time) D.set.time = s.time; delete D.set.due; D.step = "wann"; return gibts(s.falsch); }
     if ((s.due || s.time) && !neuesThema(text, q, s)) { if (s.due) D.set.due = woche(s.due, D.week); if (s.time) D.set.time = s.time; return fragUm(it); }
     if (S.weissnicht.test(q)) { D = null; return sag(T.spaeter); }
     if (ja && D.step === "wann") return sag(T.wohin, [kn("abbrechen")]);
@@ -422,6 +534,33 @@
     return null;
   }
 
+  // "Kotsobolos bitte einen Termin, der sich 10-mal wiederholen soll, um 10 Uhr, immer am Monatsende" - muss = Livo hat nach dem Eintrag gefragt
+  function wdhNeu(text, q, muss) {
+    var S = X(), w = wdhAus(text), sx = slot(text), roh = w ? w.text : text, s, t;
+    if (!w && !(muss && sx.repeat)) return null;
+    s = slot(roh); t = roh;
+    if (S.eintr) t = (s.rest || roh).replace(S.eintr[0], "").replace(S.eintr[1], "").replace(/(^|\s)(?:einen?\s+|neue[nr]?\s+)*(?:termin|erinnerung)(?=[\s,.!?:]|$):?/i, " ").replace(/(^|\s)bitte(?=[\s,.!?]|$)/gi, " ").replace(/^\s*,|,\s*$/g, "").replace(/\s+/g, " ").trim();
+    t = titel(t, t);
+    var ws = worte(n(t));
+    if (!muss && !(w.ende && (w.wort || w.n || s.time || S.befehl.test(q) || S.eintr[0].test(text)) || w.wort && (/wiederhol/.test(q) || s.due || s.time) || w.n && (s.repeat || s.due || s.time))) return null;
+    if (ws.length > 4) return null;
+    if (!w) w = { every: s.repeat.every || 0, everyDays: s.repeat.everyDays || 0, ende: false, n: 0 };
+    // "Kotsobolos soll sich jeden Monat wiederholen", "der Termin soll sich …": ein vorhandener Eintrag
+    if (!muss && !S.wdhNeu.test(q + " ")) {
+      var f = ws.length ? finde(n(t)).list : [], it = f.length === 1 ? f[0] : !ws.length ? vorhin() || genannt()[0] : null;
+      if (it && (w.every || w.everyDays)) {
+        D = { k: "um", it: it.id, step: "ok", set: { every: w.every, everyDays: w.everyDays, from: "due" }, wh: { ende: w.ende, n: w.n }, at: Date.now() };
+        if (s.due) D.set.due = s.due;
+        if (s.time) D.set.time = s.time;
+        return fragUm(it);
+      }
+    }
+    D = { k: "neu", art: /erinner/.test(q) ? "erinnern" : "termin", d: ws.length ? entwurf(t, /erinner/.test(q) ? "erinnern" : "termin", t) : null, step: "was", week: s.week, at: Date.now() };
+    if (!D.d) { D.whMerk = w; D.pre = s; return sag(S.T.was2, [kn("abbrechen")]); }
+    s.repeat = null; setze(s); setzeWdh(D.d, w);
+    return weiter(true);
+  }
+
   /* ---------- Was will der Nutzer? ---------- */
   function beginn(text, q) {
     var S = X(), T = S.T, frag = /[?]\s*$/.test(text), s, f, v = vorhin(), iso, m, bitte = false;
@@ -429,11 +568,17 @@
     // Begrüßung "Hast du neue Termine …?" - "Ja"
     if (S.ja.test(q) && /^ja/.test(q) && !window.livoLast) return neu("termin", "", null, text);
     if (S.start.test(q)) return neu(S.erinnern.test(q) ? "erinnern" : "termin", "", null, text);
-    if (S.kurzNeu.test(q)) return neu("termin", "", null, text);
+    if (S.kurzNeu.test(q) || (S.wieNeu && S.wieNeu.test(q))) return neu(S.erinnern.test(q) ? "erinnern" : "termin", "", null, text);
+    if (S.mal && !S.frage.test(q) && !frag && !S.nicht.test(q) && !(window.livoKatalog && livoKatalog.said && livoKatalog.said(text))) { var wn = wdhNeu(text, q); if (wn) return wn; }
+    if (S.eintr && S.eintr[0].test(text) && !S.mehrere.test(q) && !(S.frage.test(q) && !/^(kannst|konntest) du /.test(q)) && !(window.livoKatalog && livoKatalog.said && livoKatalog.said(text))) {
+      var et = text.replace(S.eintr[0], "").replace(S.eintr[1], ""), wt = S.eintr[2].test(et), es = slot(et);
+      et = et.replace(S.eintr[2], ""); es.rest = slot(et).rest;
+      if (!es.repeat && (es.due || es.falsch || wt) && !S.alle.test(n(et))) { var en = titel(et, es.rest); return !worte(n(en)).length && !(es.due || es.time) ? neu("termin", "", null, text) : neu(/erinnerung/.test(q) ? "erinnern" : "termin", en, es, et); }
+    }
     // "den Termin verschieben", "löschen": der Termin, von dem gerade die Rede war; "einen Termin verschieben": Auswahl
     var der = S.einen && S.einen.test(q) ? [] : v ? [v] : genannt();
-    if (S.kurzWeg.test(q)) { if (der.length) return nimm(der, "weg"); f = kommende(); return f.length ? wahl(f, "weg") : sag(T.nichts); }
-    if (S.aendern.test(q) || S.kurzUm.test(q)) { if (der.length) return nimm(der, "um", {}, true); f = kommende(); return f.length ? wahl(f, "um", {}, true) : sag(T.nichts); }
+    if (S.kurzWeg.test(q) || (S.wieWeg && S.wieWeg.test(q))) { if (der.length) return nimm(der, "weg"); f = kommende(); return f.length ? wahl(f, "weg") : sag(T.nichts); }
+    if (S.aendern.test(q) || S.kurzUm.test(q) || (S.wieUm && S.wieUm.test(q))) { if (der.length) return nimm(der, "um", {}, true); f = kommende(); return f.length ? wahl(f, "um", {}, true) : sag(T.nichts); }
     if (S.kannIch && S.kannIch.test(q)) { q = q.replace(S.kannIch, "kannst du "); bitte = true; }
     if (S.frage.test(q) && !/^(kannst|konntest) du /.test(q)) return null; // eine echte Frage
     if (S.vorher.test(q) && v) {
@@ -446,7 +591,7 @@
     var kern = q.replace(/ (?:auf|um) .+$/, ""), aend = !!S.aend && (S.aend.test(q) || S.aend.test(kern)), min = schub(q), schieb = S.schieb.test(q) || aend || S.schieb.test(kern + " ") && S.kannIch && /(schieben|legen)$/.test(kern), wsch = S.wurdeschieb.test(q), kn_ = !frag && S.kannnicht.test(q);
     if (schieb || wsch || kn_) {
       var teil = /^(.*?)\s+auf\s+(.+)$/i.exec(text.replace(/\s+(verschieben|verlegen|verschoben|verlegt|umlegen|(?:um|ab)?(?:ä|ae)ndern)[\s.!?]*$/i, "")), ziel = null, q1 = q;
-      if (!kn_ && teil && !min) { ziel = slot(teil[2], true); if (ziel.due || ziel.time) q1 = n(teil[1]); else ziel = null; }
+      if (!kn_ && teil && !min) { ziel = slot(teil[2], true); if (ziel.due || ziel.time || ziel.falsch) q1 = n(teil[1]); else ziel = null; }
       s = slot(teil && ziel ? teil[1] : text); iso = min ? "" : s.due; f = finde(q1, aend);
       if (S.alle.test(q1) || (aend && window.livoKatalog && livoKatalog.said && livoKatalog.said(text))) return null;
       var set = {}, dir = schieb || wsch; if (min) set.min = min; if (ziel) { if (ziel.due) set.due = woche(ziel.due, ziel.week); if (ziel.time) set.time = ziel.time; }
@@ -507,18 +652,23 @@
       if (/dass ich /.test(q)) r = r.replace(/(^|\s)([a-zäöüß]+e)$/, "$1$2n"); // "den Müll rausbringe" -> "Müll rausbringen"
       return r.length > 1 ? neu("erinnern", titel(r, r), s, r) : neu("erinnern", "", null, text);
     }
-    if (S.vergess.test(q) && !frag) { var tv = titel(text, s.rest); return neu("erinnern", tv, s, tv, s.due ? null : sag(T.erinnern, [kn("erinnern"), kn("nein")])); }
+    if (S.vergess.test(q) && !frag) { var tv = titel(text, s.rest); return neu("erinnern", tv, s, tv, s.due || s.falsch ? null : sag(T.erinnern, [kn("erinnern"), kn("nein")])); }
     if (frag || S.nicht.test(q) || S.frei.test(q)) return null;
-    if (S.ich.test(q) && (s.due || s.vage) && !s.past && !(s.due === toISO(today()) && !s.time)) {
+    if (S.ich.test(q) && (s.due || s.vage || s.falsch) && !s.past && !(s.due === toISO(today()) && !s.time)) {
       var tt = titel(text, s.rest), tr = S.zum.test(" " + q) || !!s.time || /termin|treffe/.test(q) || !S.tun.test(q);
       if (tt.length < 3) return null;
       var rei = S.reise.test(q);
-      if (s.due) return neu(rei ? "reise" : tr ? "termin" : "erinnern", tt, s, text);
+      if (s.due || s.falsch) return neu(rei ? "reise" : tr ? "termin" : "erinnern", tt, s, text);
       return neu(rei ? "reise" : tr ? "termin" : "erinnern", tt, s, text, rei ? sag(T.reise, [kn("ja"), kn("nein")]) : tr ? sag(T.termin, [kn("ja"), kn("nein")]) : sag(T.erinnern, [kn("erinnern"), kn("nein")]));
     }
     if (S.muss.test(q) && (S.tun.test(q) || S.zum.test(" " + q)) && q.split(" ").length <= 12) {
       var t2 = titel(text, s.rest); if (t2.length < 3 || S.allein.test(n(t2)) || !worte(n(t2)).length) return null;
       return neu(S.zum.test(" " + q) ? "termin" : "erinnern", t2, s, t2, S.zum.test(" " + q) ? sag(T.termin, [kn("ja"), kn("nein")]) : sag(T.erinnern, [kn("erinnern"), kn("nein")]));
+    }
+    // "Zahnarzt am Freitag um 10 Uhr": Name, Tag und Uhrzeit, sonst nichts
+    if (S.keinTermin && s.due && s.time && !s.past && !S.keinTermin.test(q) && q.split(" ").length <= 10) {
+      var t3 = titel(text, s.rest), w3 = worte(n(t3)).length;
+      if (w3 && w3 <= 3) return neu("termin", t3, s, text);
     }
     return null;
   }
@@ -540,7 +690,7 @@
   window.livoMit = {
     // null = keine Aktion, dann antwortet Livo wie bisher
     antwort: function (text) {
-      ZUS = null; window.livoKnoepfe = null;
+      ZUS = null; FALSCH = null; window.livoKnoepfe = null;
       if (!X() || !K() || typeof items === "undefined") return null;
       var q = n(text), a = null;
       if (!q) return null;

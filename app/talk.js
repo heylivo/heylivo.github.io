@@ -26,6 +26,7 @@
         hi: "hallo|hallochen|hi|hey|hey du|servus|moin|moin moin|gruss gott|gruss dich|guten morgen|guten tag|guten abend|nabend|na|na du|hallo zusammen|tach|huhu",
         how: "wie geht'?s|wie gehts|wie geht'?s dir|wie gehts dir|wie geht es|wie geht es dir|wie geht es ihnen|wie geht'?s ihnen|alles gut bei dir|alles klar bei dir|alles ok bei dir|wie lauft'?s|wie lauft es|wie lauft'?s bei dir|geht'?s dir gut|geht es dir gut|wie fuhlst du dich|was geht|was gibt'?s neues|wie war dein tag|wie ist dein tag",
         back: "und dir|und du|und selbst|und bei dir|und ihnen|und wie geht'?s dir|und wie geht es dir|und wie gehts dir|und wie geht'?s|und wie geht es|und dir so",
+        qask: "(?:hallo |du |ok |hey )*(?:(?:kann|konnte|darf|durfte) (?:ich|man) (?:(?:dir|dich|hier|mal|kurz|auch|bitte|noch|jetzt) )*(?:(?:eine|ne|meine|andere|weitere|paar|ein paar|viele|mehrere|etwas|was|einige) ){0,2}(?:kurze |schnelle |kleine |andere )?(?:fragen? stellen|fragen?|stellen)|ich (?:hab|habe|hatte|hatte da) (?:da )?(?:mal )?(?:noch )?(?:eine|ne|ein paar|einige|paar) (?:kurze |kleine |andere |weitere )?fragen?(?: an dich| fur dich)?|ich (?:mochte|will|wollte|wurde gern|wurde gerne) (?:dich|dir) (?:mal |gern |gerne |bitte |noch )*(?:was |etwas |eine frage |ein paar fragen )?(?:fragen|stellen)|(?:eine )?frage an dich)",
         who: "wer bist du|was bist du|wie heisst du|wie ist dein name|stell dich vor|erzahl (?:mir )?(?:was|etwas) uber dich|wer ist livo|was ist livo|wer spricht da|mit wem spreche ich",
         myname: "wie heisse ich|wer bin ich|weisst du wie ich heisse|kennst du meinen namen|weisst du meinen namen|wie ist mein name",
         human: "bist du (?:eine? )?(?:mensch|roboter|bot|maschine|ki|kunstliche intelligenz|computer|programm|chatbot|echter mensch|frau|mann|junge|madchen)|bist du echt|bist du chatgpt|bist du siri|bist du alexa|bist du google",
@@ -66,6 +67,7 @@
       },
       today: "Was steht heute an?", plan: "Wann sind {y} Brückentage?",
       R: {
+        qask: ["Ja klar, frag mich einfach!", "Gern! Was möchtest du wissen?"],
         hi: ["{Hi}{n}! Wie kann ich dir helfen?", "{Hi}{n}! Schön, dass du da bist. Was möchtest du wissen?"],
         how: ["Danke, mir geht's gut! Und dir?", "Bestens, danke der Nachfrage! Und wie geht es dir?", "Mir geht's prima! Und dir?"],
         back: ["Mir geht's gut, danke der Nachfrage!", "Danke, mir geht's prima!"], backGood: "Mir geht's auch gut, danke!", back2: "Mir geht's gut, danke.",
@@ -109,6 +111,7 @@
         hi: "hello|hi|hey|hi there|hello there|hey there|hiya|yo|howdy|good morning|morning|good afternoon|good evening|evening|greetings|hey you",
         how: "how are you|how are you doing|how are u|how r u|how're you|how'?s it going|how is it going|how are things|how do you do|how have you been|what'?s up|whats up|sup|are you ok|are you okay|you ok|you alright|are you alright|how you doing|how'?s your day|how is your day|how was your day",
         back: "and you|and yourself|what about you|how about you|and how are you|and how about you|you",
+        qask: "(?:hello |hi |hey |ok )*(?:(?:can|could|may) i (?:please )?ask (?:you )?(?:a |another |some |one |a few |something|anything|more )*(?:quick |more |other )?(?:questions?)?|i (?:have|'ve got|have got|got) (?:a|another|some|one|a few) (?:quick |more )?questions?(?: for you)?|i(?:'d| would) like to ask (?:you )?(?:something|a question)|i want to ask (?:you )?(?:something|a question))",
         who: "who are you|what are you|what is your name|what'?s your name|whats your name|tell me about yourself|introduce yourself|who is livo|what is livo|who am i talking to|who'?s this|who is this",
         myname: "what'?s my name|what is my name|whats my name|who am i|do you know my name|do you know who i am|say my name",
         human: "are you (?:an? )?(?:human|person|real person|robot|bot|machine|ai|artificial intelligence|computer|program|chatbot|real|man|woman|girl|boy)|are you chatgpt|are you siri|are you alexa|are you google",
@@ -148,6 +151,7 @@
       },
       today: "What's on today?", plan: "When are the bridge days in {y}?",
       R: {
+        qask: ["Of course, just ask me!", "Sure! What would you like to know?"],
         hi: ["{Hi}{n}! How can I help you?", "{Hi}{n}! Nice to hear from you. What would you like to know?"],
         how: ["I'm good, thanks! And you?", "Doing great, thanks for asking! How are you?", "I'm fine, thank you! How about you?"],
         back: ["I'm good, thanks for asking!", "I'm doing great, thank you!"], backGood: "I'm good too, thanks!", back2: "I'm fine, thanks.",
@@ -190,6 +194,7 @@
         hi: "γεια|γεια σου|γεια σασ|γεια χαρα|καλημερα|καλη μερα|καλησπερα|χαιρετε|χαιρετω|ελα|καλο μεσημερι|γεια χαρα σου|γειασ",
         how: "τι κανεισ|τι κανετε|πωσ εισαι|πωσ ειστε|πωσ πασ|πωσ τα πασ|ολα καλα|ολα καλα μαζι σου|πωσ παει|πωσ παει η μερα σου|τι γινεται|τι λεει|τι νεα|καλα εισαι|εισαι καλα|πωσ ηταν η μερα σου",
         back: "εσυ|και εσυ|κι εσυ|εσυ τι κανεισ|και εσυ τι κανεισ|κι εσυ τι κανεισ|εσυ πωσ εισαι|και εσυ πωσ εισαι|κι εσυ πωσ εισαι|εσενα|κι εσενα|εσυ καλα",
+        qask: "(?!.*κανω(?!.*ερωτησ))(?:γεια |γεια σου )?(?:(?:μπορω|θα μπορουσα|γινεται) να (?:σε ρωτησω|σου κανω|ρωτησω|κανω)(?: (?:κατι|μια|καποια|μερικεσ|αλλη|αλλο|ακομα|μικρη))*(?: ερωτησ(?:η|εισ)| ερωτηση)?|να σε ρωτησω(?: κατι)?|(?:θελω|θα ηθελα) να (?:σε ρωτησω(?: κατι)?|σου κανω μια ερωτηση)|εχω (?:μια|καποιεσ|μερικεσ) (?:ερωτηση|ερωτησεισ|απορια)(?: για σενα)?)",
         who: "ποιοσ εισαι|ποια εισαι|τι εισαι|πωσ σε λενε|ποιο ειναι το ονομα σου|πεσ μου για σενα|συστησου|ποιοσ ειναι ο livo|τι ειναι το livo|ποιο ειναι το livo|με ποιον μιλαω",
         myname: "πωσ με λενε|ποιο ειναι το ονομα μου|ξερεισ πωσ με λενε|ξερεισ το ονομα μου|ποιοσ ειμαι|ποια ειμαι",
         human: "εισαι (?:ανθρωποσ|ρομποτ|μηχανη|τεχνητη νοημοσυνη|ai|bot|υπολογιστησ|προγραμμα|αληθινοσ|αληθινη|πραγματικοσ|πραγματικη|γυναικα|αντρασ|chatbot)|εισαι chatgpt|εισαι siri|εισαι alexa",
@@ -229,6 +234,7 @@
       },
       today: "Τι έχω σήμερα;", plan: "Πότε έχει γέφυρες το {y};",
       R: {
+        qask: ["Βεβαίως, ρώτησέ με!", "Φυσικά! Τι θέλεις να μάθεις;"],
         hi: ["{Hi}{n}! Πώς μπορώ να σε βοηθήσω;", "{Hi}{n}! Χαίρομαι που τα λέμε. Τι θέλεις να μάθεις;"],
         how: ["Καλά, ευχαριστώ! Εσύ;", "Μια χαρά, ευχαριστώ που ρωτάς! Εσύ πώς είσαι;", "Πολύ καλά, ευχαριστώ! Εσύ τι κάνεις;"],
         back: ["Μια χαρά, ευχαριστώ που ρωτάς!", "Πολύ καλά, ευχαριστώ!"], backGood: "Κι εγώ καλά, ευχαριστώ!", back2: "Εγώ καλά, ευχαριστώ.",
@@ -271,6 +277,7 @@
         hi: "hola|holaa|buenas|buenos dias|buen dia|buenas tardes|hey|saludos|ey|holi|alo",
         how: "como estas|como esta|que tal|que tal estas|como te va|como andas|como vas|como va todo|todo bien|estas bien|que hay|que pasa|como te encuentras|como ha ido tu dia|como va tu dia|como estas tu",
         back: "y tu|tu|y usted|y a ti|y tu que tal|y tu como estas|tu que tal|y vos",
+        qask: "(?!.*hacer(?!.*pregunt))(?:hola )?(?:(?:puedo|podria) (?:hacerte|preguntarte|hacer|preguntar)(?: (?:algo|una|otra|unas|algunas|mas|cosa))*(?: preguntas?)?(?: rapida)?|te puedo (?:hacer|preguntar)(?: (?:algo|una|otra|unas|algunas|cosa))*(?: preguntas?)?|tengo (?:una|unas|otra|algunas) (?:preguntas?|dudas?)(?: para ti)?|(?:quiero|quisiera|me gustaria) (?:preguntarte algo|hacerte una pregunta))",
         who: "quien eres|que eres|como te llamas|cual es tu nombre|cuentame de ti|cuentame sobre ti|presentate|quien es livo|que es livo|con quien hablo",
         myname: "como me llamo|cual es mi nombre|sabes como me llamo|sabes mi nombre|quien soy",
         human: "eres (?:un |una )?(?:humano|humana|persona|robot|bot|maquina|ia|inteligencia artificial|ordenador|computadora|programa|chatbot|real|de verdad|hombre|mujer)|eres chatgpt|eres siri|eres alexa",
@@ -311,6 +318,7 @@
       },
       today: "¿Qué tengo hoy?", plan: "¿Cuándo hay puentes en {y}?",
       R: {
+        qask: ["¡Claro, pregúntame!", "¡Por supuesto! ¿Qué quieres saber?"],
         hi: ["¡{Hi}{n}! ¿En qué puedo ayudarte?", "¡{Hi}{n}! Qué bien saber de ti. ¿Qué quieres saber?"],
         how: ["¡Bien, gracias! ¿Y tú?", "¡Muy bien, gracias por preguntar! ¿Y tú qué tal?", "¡Genial, gracias! ¿Cómo estás tú?"],
         back: ["¡Muy bien, gracias por preguntar!", "¡Genial, gracias!"], backGood: "¡Yo también estoy bien, gracias!", back2: "Yo estoy bien, gracias.",
@@ -354,6 +362,7 @@
         hi: "bonjour|salut|coucou|bonsoir|hello|hey|bien le bonjour|rebonjour|allo",
         how: "comment allez-vous|comment allez vous|comment vas-tu|comment vas tu|comment ca va|ca va|vous allez bien|tu vas bien|comment tu vas|comment vous allez|la forme|quoi de neuf|ca roule|comment se passe votre journee|comment s'est passee votre journee|tout va bien",
         back: "et vous|et toi|et vous-meme|et de votre cote|et vous comment allez-vous|et vous ca va|et toi ca va",
+        qask: "(?:bonjour |salut )?(?:(?:je peux|puis-je|puis je|est-ce que je peux|est ce que je peux|pourrais-je|je pourrais) (?:vous |te )?(?:poser|demander)(?: (?:une|des|quelques|quelque|autre|chose|petite))*(?: questions?)?|j'ai (?:une|des|quelques) (?:autres? |petites? )?questions?(?: pour (?:vous|toi))?|(?:je voudrais|je veux|j'aimerais) (?:vous |te )(?:poser une question|demander quelque chose))",
         who: "qui etes-vous|qui etes vous|qui es-tu|qui es tu|vous etes qui|t'es qui|comment vous appelez-vous|comment vous appelez vous|comment tu t'appelles|comment t'appelles-tu|quel est votre nom|quel est ton nom|presentez-vous|presente-toi|parlez-moi de vous|qui est livo|c'est quoi livo|qu'est-ce que livo",
         myname: "comment je m'appelle|quel est mon nom|vous connaissez mon nom|tu connais mon nom|qui suis-je|qui suis je|vous savez comment je m'appelle",
         human: "(?:etes-vous|etes vous|vous etes|es-tu|es tu|t'es|tu es) (?:un |une )?(?:humain|humaine|personne|robot|bot|machine|ia|intelligence artificielle|ordinateur|programme|chatbot|vrai|vraie|reel|reelle|homme|femme)|(?:etes-vous|vous etes|es-tu|tu es) (?:chatgpt|siri|alexa)",
@@ -394,6 +403,7 @@
       },
       today: "Qu'est-ce que j'ai aujourd'hui ?", plan: "Quels sont les ponts en {y} ?",
       R: {
+        qask: ["Bien sûr, demandez-moi !", "Avec plaisir ! Que voulez-vous savoir ?"],
         hi: ["{Hi}{n} ! Comment puis-je vous aider ?", "{Hi}{n} ! Que puis-je faire pour vous ?"],
         how: ["Je vais bien, merci ! Et vous ?", "Très bien, merci de demander ! Et vous, comment allez-vous ?", "Ça va très bien, merci ! Et vous ?"],
         back: ["Je vais bien, merci de demander !", "Très bien, merci !"], backGood: "Moi aussi, je vais bien, merci !", back2: "Moi, je vais bien, merci.",
@@ -437,6 +447,7 @@
         hi: "ciao|salve|buongiorno|buonasera|buon pomeriggio|ehi|hey|ehila",
         how: "come stai|come va|come sta|tutto bene|tutto a posto|come te la passi|come ti senti|stai bene|che si dice|novita|come procede|come e andata la giornata|come va la giornata|tutto ok",
         back: "e tu|tu|e lei|e a te|e tu come stai|tu come stai|e tu tutto bene",
+        qask: "(?!.*far(?:e|ti)(?!.*domand))(?:ciao )?(?:(?:posso|potrei) (?:farti|chiederti|fare|chiedere)(?: (?:una|un'altra|delle|alcune|qualche|altra|una cosa|qualcosa|cosa))*(?: domand[ae])?|ti posso (?:fare|chiedere)(?: (?:una|un'altra|qualche|qualcosa|cosa))*(?: domand[ae])?|ho (?:una|un'altra|delle|alcune) domand[ae](?: per te)?|(?:vorrei|voglio) (?:farti una domanda|chiederti (?:una cosa|qualcosa)))",
         who: "chi sei|che cosa sei|cosa sei|come ti chiami|qual e il tuo nome|parlami di te|presentati|chi e livo|cos'e livo|cosa e livo|con chi parlo",
         myname: "come mi chiamo|qual e il mio nome|sai come mi chiamo|conosci il mio nome|chi sono",
         human: "sei (?:un |una |un')?(?:umano|umana|persona|robot|bot|macchina|ia|intelligenza artificiale|computer|programma|chatbot|vero|vera|reale|uomo|donna)|sei chatgpt|sei siri|sei alexa",
@@ -477,6 +488,7 @@
       },
       today: "Cosa ho oggi?", plan: "Quando ci sono i ponti nel {y}?",
       R: {
+        qask: ["Certo, chiedimi pure!", "Volentieri! Cosa vuoi sapere?"],
         hi: ["{Hi}{n}! Come posso aiutarti?", "{Hi}{n}! Che bello sentirti. Cosa vuoi sapere?"],
         how: ["Bene, grazie! E tu?", "Benissimo, grazie per avermelo chiesto! E tu come stai?", "Alla grande, grazie! E tu?"],
         back: ["Sto bene, grazie per avermelo chiesto!", "Benissimo, grazie!"], backGood: "Anch'io sto bene, grazie!", back2: "Io sto bene, grazie.",
@@ -520,6 +532,7 @@
         hi: "hallo|hoi|hey|hai|hee|goedemorgen|goedemiddag|goedenavond|yo|hoihoi|hallootjes",
         how: "hoe gaat het|hoe gaat het met je|hoe gaat het met jou|hoe gaat ie|hoe is het|hoe is het met je|alles goed|alles goed met je|alles oke|gaat het goed|gaat alles goed|hoe voel je je|hoe was je dag|hoe gaat je dag|hoe staat het ervoor",
         back: "en jij|en met jou|jij|en u|en met u|met jou|en hoe gaat het met jou|en jij dan|met jou alles goed",
+        qask: "(?!(?:kan|mag|zou) ik(?: (?:je|jou|u|andere|een|nog|mag|kan|iets|wat))*$)(?:hallo |hoi )?(?:(?:kan|mag|zou) ik (?:je|jou|u)?(?: (?:iets|wat|een|nog|een paar|paar|andere|korte|mag|kan))*(?: vraa?g(?:en)?)?(?: stellen| vragen)?|ik heb (?:nog )?(?:een|een paar|wat) (?:vraag|vraagje|vragen)(?: voor je)?|ik (?:wil|wilde|zou) (?:je )?(?:graag )?(?:iets|wat|een vraag) (?:vragen|stellen))",
         who: "wie ben jij|wie ben je|wat ben jij|wat ben je|hoe heet je|hoe heet jij|wat is je naam|wat is jouw naam|vertel over jezelf|vertel iets over jezelf|stel je voor|wie is livo|wat is livo|met wie praat ik",
         myname: "hoe heet ik|wat is mijn naam|weet je hoe ik heet|ken je mijn naam|weet je mijn naam|wie ben ik",
         human: "ben (?:je|jij) (?:een )?(?:mens|robot|bot|machine|ai|kunstmatige intelligentie|computer|programma|chatbot|echte mens|man|vrouw)|ben (?:je|jij) chatgpt|ben je siri|ben je alexa",
@@ -559,6 +572,7 @@
       },
       today: "Wat staat er vandaag op het programma?", plan: "Wanneer zijn de brugdagen in {y}?",
       R: {
+        qask: ["Natuurlijk, vraag maar!", "Graag! Wat wil je weten?"],
         hi: ["{Hi}{n}! Waarmee kan ik je helpen?", "{Hi}{n}! Leuk dat je er bent. Wat wil je weten?"],
         how: ["Goed, dank je! En met jou?", "Prima, bedankt dat je het vraagt! Hoe gaat het met jou?", "Heel goed, dank je! En jij?"],
         back: ["Goed, bedankt dat je het vraagt!", "Prima, dank je!"], backGood: "Met mij ook goed, dank je!", back2: "Met mij gaat het goed, dank je.",
@@ -601,6 +615,7 @@
         hi: "czesc|hej|siema|siemka|witaj|witam|dzien dobry|dobry wieczor|hejka|elo|hello|dobry",
         how: "jak sie masz|jak sie czujesz|co slychac|jak leci|co u ciebie|jak tam|jak tam u ciebie|wszystko w porzadku|wszystko ok|wszystko dobrze|jak minal dzien|jak ci minal dzien|jak ci idzie|jak zycie|co tam|jak samopoczucie",
         back: "a ty|a u ciebie|ty|a ty jak sie masz|a co u ciebie|a pan|a pani|a ty jak",
+        qask: "(?:czesc |hej )?(?:(?:czy )?(?:moge|moglbym|moglabym) (?:ci |cie |ciebie )?(?:zadac|zapytac|spytac|o cos)(?: (?:ci|cie|o cos|jakies|jedno|kilka|inne|jeszcze))*(?: pytani[ea]| pytan| zapytac| spytac)?|mam (?:do ciebie |jeszcze )?(?:jedno |kilka |jakies )?(?:pytanie|pytan|pytania)(?: do ciebie)?|(?:chce|chcialbym|chcialabym) (?:cie )?(?:o cos zapytac|zapytac o cos|zadac(?: ci)? pytanie))",
         who: "kim jestes|czym jestes|jak sie nazywasz|jak masz na imie|opowiedz o sobie|przedstaw sie|kto to livo|co to jest livo|kim jest livo|z kim rozmawiam",
         myname: "jak sie nazywam|jak mam na imie|znasz moje imie|wiesz jak mam na imie|kim jestem",
         human: "(?:czy )?jestes (?:czlowiekiem|robotem|botem|maszyna|ai|sztuczna inteligencja|komputerem|programem|chatbotem|prawdziwy|prawdziwa|kobieta|mezczyzna)|(?:czy )?jestes (?:chatgpt|siri|alexa)",
@@ -641,6 +656,7 @@
       },
       today: "Co mam dzisiaj?", plan: "Kiedy są mostki w {y}?",
       R: {
+        qask: ["Jasne, pytaj śmiało!", "Oczywiście! Co chcesz wiedzieć?"],
         hi: ["{Hi}{n}! W czym mogę ci pomóc?", "{Hi}{n}! Miło cię słyszeć. Co chcesz wiedzieć?"],
         how: ["Dobrze, dziękuję! A ty?", "Świetnie, dzięki, że pytasz! A jak ty się masz?", "Bardzo dobrze, dziękuję! A u ciebie?"],
         back: ["Dobrze, dzięki, że pytasz!", "Świetnie, dziękuję!"], backGood: "U mnie też dobrze, dziękuję!", back2: "U mnie dobrze, dziękuję.",
@@ -684,6 +700,7 @@
         hi: "ola|oi|bom dia|boa tarde|ei|hey|viva|bons dias|saudacoes|alo",
         how: "como esta|como estas|como vai|como vais|tudo bem|esta tudo bem|tudo bom|como se sente|como te sentes|esta bem|estas bem|como corre|como correu o dia|como esta a correr o dia|que ha de novo|como e que esta|como e que vai",
         back: "e voce|e tu|e o senhor|e a senhora|voce|e consigo|e contigo|e voce como esta|e tu como estas|e consigo tudo bem",
+        qask: "(?!.*fazer(?!.*pergunt))(?:ola )?(?:(?:posso|podia|poderia) (?:fazer-te|fazer-lhe|perguntar-te|perguntar-lhe|fazer|perguntar)(?: (?:uma|umas|algumas|outra|algo|uma coisa|coisa|lhe|te))*(?: perguntas?)?|tenho (?:uma|umas|algumas|outra) (?:perguntas?|duvidas?)(?: para (?:ti|si|voce))?|(?:queria|quero|gostava de|gostaria de) (?:fazer|perguntar)(?:-(?:te|lhe))? (?:uma pergunta|uma coisa|algo))",
         who: "quem e voce|quem es tu|quem es|o que e voce|o que es|como se chama|como te chamas|qual e o seu nome|qual e o teu nome|fale-me de si|fala-me de ti|apresente-se|apresenta-te|quem e o livo|o que e o livo|com quem estou a falar",
         myname: "como me chamo|qual e o meu nome|sabe como me chamo|sabes como me chamo|sabe o meu nome|quem sou eu",
         human: "(?:voce e|e|es|tu es) (?:um |uma )?(?:humano|humana|pessoa|robo|robot|bot|maquina|ia|inteligencia artificial|computador|programa|chatbot|real|verdadeiro|verdadeira|homem|mulher)|(?:voce e|e) (?:o chatgpt|a siri|a alexa)",
@@ -723,6 +740,7 @@
       },
       today: "O que tenho hoje?", plan: "Quando há pontes em {y}?",
       R: {
+        qask: ["Claro, pergunte à vontade!", "Com certeza! O que quer saber?"],
         hi: ["{Hi}{n}! Em que posso ajudar?", "{Hi}{n}! O que quer saber?"],
         how: ["Vai tudo bem, agradeço a pergunta! E consigo?", "Tudo ótimo por aqui! E consigo, como está?", "Muito bem, agradeço! E consigo?"],
         back: ["Vai tudo bem por aqui, agradeço a pergunta!", "Tudo ótimo, agradeço!"], backGood: "Por aqui também vai tudo bem!", back2: "Por aqui vai tudo bem.",
@@ -765,6 +783,7 @@
         hi: "merhaba|selam|selamlar|merhabalar|gunaydin|iyi gunler|iyi aksamlar|hey|slm|mrb|selamun aleykum|selamunaleykum",
         how: "nasilsin|nasilsiniz|naber|ne haber|nasil gidiyor|iyi misin|iyi misiniz|her sey yolunda mi|keyifler nasil|keyfin nasil|ne var ne yok|gunun nasil gecti|gunun nasil|nasilsin bakalim",
         back: "sen|ya sen|sen nasilsin|ya sen nasilsin|siz|ya siz|sende|sen ne yapiyorsun|sen iyi misin",
+        qask: "(?:merhaba |selam )?(?:(?:sana )?(?:bir )?(?:sey|soru|baska soru|baska bir sey|sorular|birkac soru|bir sey|bir soru) (?:sorabilir miyim|sorsam olur mu|sormak istiyorum|soracagim)|(?:sana )?soru sorabilir miyim|(?:sana )?(?:bir |birkac )?sorum var)",
         who: "sen kimsin|kimsin|nesin|sen nesin|adin ne|ismin ne|senin adin ne|adin nedir|kendini tanit|kendinden bahset|livo kim|livo ne|kiminle konusuyorum",
         myname: "benim adim ne|adim ne|adimi biliyor musun|ben kimim|ismimi biliyor musun|benim ismim ne",
         human: "(?:sen )?(?:insan|robot|bot|makine|yapay zeka|bilgisayar|program|chatbot|gercek|kadin|erkek) (?:misin|musun|misin ki)|(?:sen )?(?:chatgpt|siri|alexa) (?:misin|musun)",
@@ -804,6 +823,7 @@
       },
       today: "Bugün ne var?", plan: "{y} köprü günleri ne zaman?",
       R: {
+        qask: ["Tabii, sor bakalım!", "Elbette! Ne öğrenmek istersin?"],
         hi: ["{Hi}{n}! Sana nasıl yardımcı olabilirim?", "{Hi}{n}! Seni duymak güzel. Ne öğrenmek istersin?"],
         how: ["İyiyim, teşekkürler! Sen nasılsın?", "Çok iyiyim, sorduğun için teşekkürler! Ya sen?", "Harikayım, teşekkürler! Sen nasılsın?"],
         back: ["İyiyim, sorduğun için teşekkürler!", "Harikayım, teşekkürler!"], backGood: "Ben de iyiyim, teşekkürler!", back2: "Ben iyiyim, teşekkürler.",
@@ -840,7 +860,7 @@
   };
 
   // Reihenfolge, in der die festen Muster geprüft werden (Stimmungen und kurze Antworten kommen gesondert)
-  var KEYS = ["who", "myname", "human", "age", "maker", "home", "here", "doing", "like", "thanks2", "praise", "wrong", "rude", "quiet",
+  var KEYS = ["qask", "who", "myname", "human", "age", "maker", "home", "here", "doing", "like", "thanks2", "praise", "wrong", "rude", "quiet",
     "night", "bye", "sorry", "laugh", "wish", "nameday", "bday"];
   var MOODS = ["sick", "sad", "stress", "tired", "bored", "bad", "good"];
   var OFFER = { good: "today", tired: "today", bad: "week", stress: "week" };

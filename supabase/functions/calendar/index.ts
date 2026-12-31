@@ -146,11 +146,12 @@ function addDaysIso(iso, days) {
 }
 
 // Monate wie addMonths in app.js: 31.01. + 1 Monat = 28.02. (nicht 03.03.)
-function addMonthsIso(iso, months) {
+// day = gemeinter Tag im Monat (month_day, 0027_month_end.sql): 28.02. + 1 Monat = 31.03. bei "immer am Monatsende"
+function addMonthsIso(iso, months, day = 0) {
   const [y, m, d] = iso.split('-').map(Number);
   const first = new Date(Date.UTC(y, m - 1 + months, 1));
   const last = new Date(Date.UTC(first.getUTCFullYear(), first.getUTCMonth() + 1, 0)).getUTCDate();
-  return first.getUTCFullYear() + '-' + pad2(first.getUTCMonth() + 1) + '-' + pad2(Math.min(d, last));
+  return first.getUTCFullYear() + '-' + pad2(first.getUTCMonth() + 1) + '-' + pad2(Math.min(day || d, last));
 }
 
 // Wiederholungen wie occurrences()/nextRepeat() in app.js ("Jahr im Blick"): ab dem Fälligkeitstag
@@ -164,10 +165,11 @@ function withRepeats(rows, todayIso) {
   rows.forEach((item) => {
     const everyDays = Number(item.every_days) || 0, everyMonths = Number(item.every_months) || 0;
     if (everyDays <= 0 && everyMonths <= 0) return;
+    const day = Number(item.month_day) || Number(item.due.slice(8, 10));
     let due = item.due;
     for (let n = 1; n < REPEAT_MAX && total < REPEAT_TOTAL; n++) {
-      due = everyDays > 0 ? addDaysIso(due, everyDays) : addMonthsIso(due, everyMonths);
-      if (due > until) break;
+      due = everyDays > 0 ? addDaysIso(due, everyDays) : addMonthsIso(due, everyMonths, day);
+      if (due > until || (item.repeat_until && due > item.repeat_until)) break;
       out.push(Object.assign({}, item, { due: due, repeat: true }));
       total++;
     }
@@ -299,7 +301,7 @@ Deno.serve(async (request) => {
   }
 
   const { data: rows, error: rowsError } = await supabase.from('deadlines')
-    .select('id, title, due, due_end, due_time, due_time_end, tz, lead_days, remind_min, every_months, every_days')
+    .select('id, title, due, due_end, due_time, due_time_end, tz, lead_days, remind_min, every_months, every_days, month_day, repeat_until')
     .eq('user_id', feed.user_id).order('due').limit(500);
   if (rowsError) return new Response('Try again later', { status: 503 });
   return calendarResponse(buildCalendar(feed.lang, withRepeats(rows ?? [], today), '', now), head);
