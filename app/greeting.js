@@ -345,7 +345,7 @@
   // "Guten Morgen, George!" ohne Pause vor dem Namen (siehe hi)
   function noPause(t) { return /^(de|el)$/.test(LANG) ? t.replace(/^(Guten Morgen|Hallo|Guten Abend|Καλημέρα|Γεια σου|Καλησπέρα), (?=[^\n!]{1,40}!)/, "$1 ") : t; }
   function sayable(text) { text = thousand(numberDot(year(units(noPause(String(text)))))).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“”"»«]/g, "").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); // Anführungszeichen nie mitsprechen: „King of Pop“ klang wie "iKing" (Nutzer, 29.12.2026)
-    return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
+    return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/(^|[^\p{L}])([όΌοΟ]), ?(τι(?:δήποτε)?)(?!\p{L})/gu, "$1$2$3").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
   // read: "Vorlesen" - eigenes Tempo (READ_RATE), also eigene Ansage, auch im Gerät
   function cloudId(text, read) { return location.origin + "/livo-tts/" + LANG + (read ? "-read" : "") + "/" + encodeURIComponent(sayable(text)); }
   // Ansage holen - Promise auf das MP3 (Blob) oder null
