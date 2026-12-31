@@ -34,11 +34,18 @@ const G = [
   [["=Friseur"], ["Verschiebe ihn um eine Stunde", "um 12 Uhr. Soll ich"]],
   [["=Friseur"], ["Ändere den Termin auf 15 Uhr", "um 15 Uhr. Soll ich"]],
   [["=Friseur"], ["Können wir den Termin um zwei Stunden nach vorne verschieben?", "um 9 Uhr. Soll ich"]],
+  [["=Friseur"], ["Ich moechte den termin verschieben", "Friseur steht"]],
+  [["=Friseur"], ["löschen", "Friseur"], ["nein", "es bleibt"]],
+  [["=Friseur"], ["Ich möchte einen Termin verschieben", "Welchen Termin meinst du?"]],
   [["=Friseur"], ["Das möchte ich ändern", "Friseur steht"]],
   [["=Friseur"], ["Diesen löschen", "Friseur"]],
   [["=Friseur"], ["Kann ich meinen Namen ändern?", ""]],
   [["=Friseur"], ["Kann ich das Passwort ändern?", ""]],
   [["Verschiebe den Friseur", "Auf welchen Tag"], ["Abbrechen", "es bleibt"], ["Kann ich ihn absagen?", "Friseur"]],
+  [["Ich möchte den Termin verschieben", "auch einen anderen nennen"], ["Mercedes Anytime", "Mercedes Anytime steht"], ["eine Stunde später", "um 11 Uhr. Soll ich"]],
+  [["Ändern", "Welchen Termin meinst du?"], ["Mercedes", "Mercedes Anytime steht"]],
+  [["Kann ich den Termin verschieben", "Welchen Termin meinst du?"], ["Kotsobolos", "Kotsobolos steht"]],
+  [["löschen", "Welchen Termin meinst du?"], ["Wie hoch ist der Eiffelturm?", ""]],
   [["Können wir den Friseur ändern", "Friseur steht"], ["auf 16 Uhr", "um 16 Uhr. Soll ich"]],
   [["Können wir den Termin auf einen anderen Tag verschieben?", "Welchen Termin meinst du?"], ["der Friseur", "Auf welchen Tag"]],
   [["Handysprache ändern", ""]],  [["Ich will mein Leben ändern", ""]], [["Wie kann ich die Sprache ändern?", ""]], [["Das will ich ändern", ""]],
@@ -56,7 +63,8 @@ let n = 0, falsch = 0;
 for (const g of G) {
   vm.runInContext(`livoMit.vergiss();window.livoLast={t:"x"};window.livoItem=null;seedDemo();
     items.push({id:"z1",tpl:"arzttermin",title:"Zahnarzt",due:toISO(addDays(today(),1)),time:"14:00",every:0,everyDays:0,from:"due",lead:1,renew:false});
-    items.push({id:"z2",tpl:"eigene",title:"Friseur",due:toISO(addDays(today(),6)),time:"11:00",timeEnd:"12:00",every:0,everyDays:0,from:"due",lead:1,renew:false});`, W);
+    items.push({id:"z2",tpl:"eigene",title:"Friseur",due:toISO(addDays(today(),6)),time:"11:00",timeEnd:"12:00",every:0,everyDays:0,from:"due",lead:1,renew:false});
+    [["m1","Mercedes Anytime",59],["k1","Kotsobolos",29],["k2","Kotsobolos",29]].forEach(function(a){items.push({id:a[0],tpl:"eigene",title:a[1],due:toISO(addDays(today(),a[2])),time:"10:00",every:0,everyDays:0,from:"due",lead:1,renew:false})});`, W);
   for (const [q, soll] of g) {
     if (q[0] === "=") { vm.runInContext(`(function(){var i=items.filter(function(x){return x.title==="${q.slice(1)}"})[0];window.livoLast={t:i.title,kind:"own",at:Date.now()};window.livoItem={it:i,at:Date.now()}})()`, W); continue; } // Livo hat gerade von diesem Termin gesprochen
     W.__q = q; heard.textContent = "";

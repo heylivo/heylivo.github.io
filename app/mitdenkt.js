@@ -29,6 +29,7 @@
       start: /^(ja )?((ich (hab|habe|hatte) )?(da )?(noch )?(einen|eine|was|etwas)? ?neue[nsr]? (termin|erinnerung|termine|erinnerungen|frist)|(neuer |neue )?(termin|erinnerung) (eintragen|anlegen|hinzufugen|erstellen|speichern)|ich (mochte|will|wurde gern|wurde gerne) (gern |gerne )?(einen|eine|was|etwas) ?(neuen |neue )?(termin|erinnerung)? ?(eintragen|anlegen|hinzufugen|erstellen|speichern|machen)|trag\S* (bitte )?(mir )?(bitte )?(einen|eine) (neuen |neue )?(termin|erinnerung) ein|erinner\S* mich( bitte)?( mal)?( an (was|etwas))?|(kannst|konntest) du mich (bitte )?(an (was|etwas) )?erinnern)( bitte)?$/,
       aendern: /^(ja )?ich (mochte|will|muss|wurde gern|wurde gerne) (gern |gerne )?(was|etwas|einen termin|meinen termin|eine erinnerung|den termin) (andern|verschieben|verlegen)$|^(einen )?termin (verschieben|andern|verlegen)$/,
       // kurze Antworten auf die Begrüßung "Gibt es etwas Neues zu planen oder möchtest du … verschieben, ändern oder löschen?"
+      einen: /(^| )(einen|eine|was|etwas) /,
       kurzUm: /^(ja )?(bitte )?(einen termin |termin |was |etwas )?(verschieben|andern|verlegen)( bitte)?$/, kurzWeg: /^(ja )?(bitte )?(ich (mochte|will|muss) )?(einen termin |termin |was |etwas )?loschen( bitte)?$/, kurzNeu: /^(ja )?(bitte )?(ich (mochte|will) )?(es gibt )?(was |etwas |einen termin |einen neuen termin )?(neues|neue|neu|planen|neues planen|eintragen)( bitte)?$/,
       ich: /^(und |also |ach |oh |ah |mist |livo |hallo |leider |ubrigens )*((ich|wir) (muss|mussen|hab|habe|haben|soll|sollen|sollte|gehe|gehen|treffe|treffen|fahre|fahren|fliege|fliegen|bekomme|bekommen|kriege)|(\S+ ){1,6}(muss|mussen|hab|habe|haben|soll|sollte|gehe|treffe|fahre|fliege|bekomme|kriege) (ich|wir)) /,
       frei: /(^| )(frei|hunger|durst|angst|lust|schmerzen|\S*schmerzen|fieber|geschlafen|gegessen|getrunken|langeweile|nichts|geburtstag|zeit|gestern|fruher|seit|damals|immer|oft|manchmal|standig|dauernd|jeden|jede|jedes|weinen|lachen|niesen|husten|kotzen|spucken|arbeiten|aufstehen|pinkeln|pipi|klo|toilette|sterben)( |$)/,
@@ -78,7 +79,7 @@
         speichert: "Ich speichere …", da: "Alles klar, gespeichert: {t} {w}.", erin0: " Ich erinnere dich am selben Tag.", erinUhr: " Ich erinnere dich {n} Minuten vorher.", erinV: " Ich erinnere dich rechtzeitig vorher.", glocke: " Schalte noch die Glocke ein, damit ich dich erinnern kann.",
         fehler: "Das Speichern hat leider nicht geklappt. Bitte versuch es noch einmal.", plus: "Dafür brauchst du heylivo Plus.",
         hast: "{W} steht in deiner Liste: {t}. Soll ich das verschieben?", wohin: "Auf welchen Tag und welche Uhrzeit?", wohinT: "{t} steht {w} in deiner Liste. Auf welchen Tag und welche Uhrzeit?", neu: "{t}, neu {w}. Soll ich das so ändern?", serie: " Das gilt auch für die nächsten Male.", geaendert: "Erledigt: {t}, jetzt {w}.", bescheid: " Sag bitte auch dort Bescheid, ich ändere es nur hier in heylivo.",
-        bleibt: "Alles klar, es bleibt, wie es ist.", welcher: "Welchen Termin meinst du?", nichts: "Dazu finde ich nichts in deiner Liste.", leerTag: "{W} steht nichts in deiner Liste.",
+        bleibt: "Alles klar, es bleibt, wie es ist.", welcher: "Welchen Termin meinst du?", welcherM: "Welchen Termin meinst du? Du kannst auch einen anderen nennen.", nichts: "Dazu finde ich nichts in deiner Liste.", leerTag: "{W} steht nichts in deiner Liste.",
         weg: "{t} {w}. Soll ich das löschen?", wegDa: "Gelöscht: {t}.", fertig: "{t} {w}. Soll ich das als erledigt markieren?", fertigDa: "Super, erledigt: {t}.", fertigNext: "Super, erledigt. Das nächste Mal: {w}.", neuesDatum: "Super! Bis wann ist es jetzt gültig?",
         zurueck: "Rückgängig gemacht.", zurueckNix: "Es gibt gerade nichts rückgängig zu machen.", ablauf: "Soll ich mir das Ablaufdatum merken? Sag mir einfach, wann.", steht: "{t} steht {w} in deiner Liste. Stimmt das noch?", richtig: "Welches Datum ist richtig?", gut: "Gut, ich erinnere dich rechtzeitig.",
         vorher: "Gern: Ich erinnere dich {n} vorher an {t}. Soll ich das so speichern?", vorherDa: "Alles klar, ich erinnere dich {n} vorher.", tage: ["einen Tag", "{n} Tage"]
@@ -350,11 +351,13 @@
     if (x.due < toISO(today())) { D.set.due = ""; delete D.set.due; D.step = "wann"; return sag(T.vorbei, [kn("abbrechen")]); }
     return sag(fill(T.neu, { t: name(it), w: wann(x) }) + (repeats(it) ? T.serie : "") + konflikt(x, it.id), [kn("speichern"), kn("abbrechen")]);
   }
+  function gleich(a) { return a.length > 1 && a.every(function (x) { return name(x) === name(a[0]) && x.due === a[0].due && (x.time || "") === (a[0].time || ""); }); } // doppelt eingetragen
   function wahl(list, was, set, direkt) {
+    list = list.filter(function (x, i) { return !list.slice(0, i).some(function (y) { return gleich([x, y]); }); });
     D = { k: "wahl", was: was, direkt: direkt, set: set || {}, list: list.slice(0, 5).map(function (x) { return x.id; }), at: Date.now() };
-    return sag(X().T.welcher, list.slice(0, 5).map(function (it) { var s = name(it) + ", " + wann(it); return [s, s]; }).concat([kn("abbrechen")]));
+    return sag(list.length >= 4 && sortedItems().length > list.length ? X().T.welcherM : X().T.welcher, list.slice(0, 5).map(function (it) { var s = name(it) + ", " + wann(it); return [s, s]; }).concat([kn("abbrechen")]));
   }
-  function nimm(list, was, set, direkt) { return list.length === 1 ? zu(list[0], was, set, direkt) : wahl(list, was, set, direkt); }
+  function nimm(list, was, set, direkt) { return list.length === 1 || gleich(list) ? zu(list[0], was, set, direkt) : wahl(list, was, set, direkt); }
 
   // Ist das die Antwort auf "Wann?" oder ein neuer Satz, in dem zufällig eine Zeit steckt ("Bin ich gegen eine Allergie machtlos?")
   function neuesThema(text, q, s) { return (/[?]\s*$/.test(text) && q.split(" ").length > 4) || worte(n(s.rest)).length > 2 || X().frage.test(q); }
@@ -370,7 +373,8 @@
       var f = finde(q), sl = slot(text), hit = D.list.map(function (id) { return find(items, id); }).filter(function (x) { return x && n(name(x) + ", " + wann(x)) === q; });
       if (!hit.length) hit = f.list.filter(function (x) { return !f.named || D.list.indexOf(x.id) >= 0; });
       if (hit.length !== 1 && sl.due) hit = (hit.length ? hit : D.list.map(function (id) { return find(items, id); })).filter(function (x) { return x && x.due === sl.due; });
-      if (hit.length === 1) return zu(hit[0], D.was, D.set, D.direkt);
+      if (!hit.length && f.named && f.list.length && !S.frage.test(q)) return nimm(f.list, D.was, D.set, D.direkt); // ein Termin, der nicht unter den Knöpfen stand
+      if (hit.length === 1 || gleich(hit)) return zu(hit[0], D.was, D.set, D.direkt);
       if (ja) return wahl(D.list.map(function (id) { return find(items, id); }).filter(Boolean), D.was, D.set, D.direkt);
       return raus(text, q, kurz);
     }
@@ -426,8 +430,10 @@
     if (S.ja.test(q) && /^ja/.test(q) && !window.livoLast) return neu("termin", "", null, text);
     if (S.start.test(q)) return neu(S.erinnern.test(q) ? "erinnern" : "termin", "", null, text);
     if (S.kurzNeu.test(q)) return neu("termin", "", null, text);
-    if (S.kurzWeg.test(q)) { f = kommende(); return f.length ? wahl(f, "weg") : sag(T.nichts); }
-    if (S.aendern.test(q) || S.kurzUm.test(q)) { f = kommende(); return f.length ? wahl(f, "um", {}, true) : sag(T.nichts); }
+    // "den Termin verschieben", "löschen": der Termin, von dem gerade die Rede war; "einen Termin verschieben": Auswahl
+    var der = S.einen && S.einen.test(q) ? [] : v ? [v] : genannt();
+    if (S.kurzWeg.test(q)) { if (der.length) return nimm(der, "weg"); f = kommende(); return f.length ? wahl(f, "weg") : sag(T.nichts); }
+    if (S.aendern.test(q) || S.kurzUm.test(q)) { if (der.length) return nimm(der, "um", {}, true); f = kommende(); return f.length ? wahl(f, "um", {}, true) : sag(T.nichts); }
     if (S.kannIch && S.kannIch.test(q)) { q = q.replace(S.kannIch, "kannst du "); bitte = true; }
     if (S.frage.test(q) && !/^(kannst|konntest) du /.test(q)) return null; // eine echte Frage
     if (S.vorher.test(q) && v) {
