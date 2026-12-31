@@ -81,7 +81,7 @@
       call: "Najlepiej zadzwoń wkrótce, wolne terminy są często dopiero za kilka tygodni.", gift: "Pomyśl zawczasu o kartce albo prezencie.", cmp: "Dobry moment, żeby porównać ceny.",
       tax: "Już teraz zbieraj rachunki i zaświadczenia.", bill: "Przygotuj paragon albo fakturę.", trip: "Sprawdź zawczasu, czy twój dokument jest jeszcze ważny.",
       bad: "Uwaga, wcześniej traci ważność: {t}, {on}.", ok: "{t}: wtedy jeszcze ważny.", noTime: "Nie ma zapisanej godziny.", noPlace: "Nie ma zapisanego miejsca.", note: "Twoja notatka: {n}",
-      time: /^(a |i )?(o )?ktor(ej|a) (godzinie|godzina)?( to( jest)?| dokladnie| sie zaczyna| mam tam byc)*$/,
+      time: /^(a |i )?(o )?ktor(ej|a)( godzinie| godzina)?( to( jest)?| dokladnie| sie zaczyna| mam tam byc)*$/,
       left: /^(a |i )?(ile (dni|czasu)( to)?( jeszcze)?( zostalo| mam| do tego)*|za ile dni( to jest)?)$|^(a )?(ile jeszcze|jak dlugo jeszcze|ile zostalo)( do tego czasu| do tego)?$/, next: /^(a |i )?(potem|pozniej|nastepn[aeyi]|co (jest |bedzie )?(potem|pozniej|dalej))$/,
       day: /^(a |i )?((w )?jaki(m)? (to )?dzien( tygodnia)?( to( jest)?| wypada)*|kiedy to (jest|bylo))$/,
       need: /^(a |i )?co (musze|mam|powinienem|powinnam|trzeba|bede|potrzebuje|zabrac|wziac)( do tego| na to| tam| wtedy| teraz)*( ze soba)?( zabrac| wziac| zrobic| przygotowac| potrzebowac)*( ze soba| do tego| na to)?$/,
