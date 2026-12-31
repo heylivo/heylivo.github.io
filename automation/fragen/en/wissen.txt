@@ -6190,7 +6190,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Durst
 
 4330 I'm cold
-~ i am cold | i am freezing
+~ i am cold | i am freezing | how do i warm up quickly | how do i get warm
 = Put on thick socks and several layers, have a warm drink and move around a bit. A hot-water bottle helps too.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Frieren
@@ -12105,7 +12105,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Glücksbringer
 
 5308 How do I look after a new tattoo?
-~ tattoo aftercare | new tattoo care | how long does a tattoo take to heal
+~ tattoo aftercare | new tattoo care
 = Wash it with clean hands, lukewarm water and mild soap, pat dry and apply a thin layer of cream. No baths, no sun and no scratching for two to three weeks. If it gets hot, swollen or oozes pus, see a doctor.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tätowierung
@@ -13167,7 +13167,7 @@
 # Wikipedia | https://en.wikipedia.org/wiki/Judge
 
 5499 What does a plumber do?
-~ when do i need a plumber | what is a plumber
+~ what is a plumber
 = A plumber takes care of water, bathroom and heating: laying pipes, fixing leaks, clearing drains, fitting toilets and taps. If a pipe bursts, turn off the main tap first.
 > -
 # Wikipedia | https://en.wikipedia.org/wiki/Plumber
@@ -14149,3 +14149,129 @@
 = Usually 11 to 12.5 percent, champagne about 12, so much like wine. The bubbles make the alcohol work faster. There are alcohol-free versions too.
 > -
 # Vinovest | https://www.vinovest.co/blog/champagne-alcohol-content
+
+5673 In what order do you read Harry Potter?
+~ harry potter order | harry potter books in order | names of the harry potter books | list of harry potter books
+= 1 Philosopher's Stone (Sorcerer's Stone in the US), 2 Chamber of Secrets, 3 Prisoner of Azkaban, 4 Goblet of Fire, 5 Order of the Phoenix, 6 Half-Blood Prince, 7 Deathly Hallows.
+> -
+# Wizarding World | https://www.harrypotter.com
+
+5674 Do I have to tell the school about head lice?
+~ lice at school | can my child go to school with lice | tell nursery about lice
+= Yes, let them know, so other parents can check their children. In the UK your child doesn't have to stay at home, but start treatment straight away. Lice have nothing to do with poor hygiene.
+> -
+# NHS | https://www.nhs.uk/conditions/head-lice-and-nits/
+
+5675 Where and by when do I register my new address?
+~ change of address deadline | tell council new address | register new address after moving
+= In the UK there's no general register. Tell your council for council tax before you move, and update your driving licence, your car's V5C, the electoral roll, HMRC and your GP soon after. In other countries ask at the town hall.
+> -
+# nidirect | https://www.nidirect.gov.uk/articles/moving-your-new-home
+
+5676 What should you not eat with high blood pressure?
+~ diet for high blood pressure | foods to avoid with high blood pressure
+= Above all, go easy on salt: about a teaspoon a day at most. A lot hides in processed meat, cheese, crisps, ready meals and stock. Alcohol raises it too. Vegetables, fruit, whole grains, nuts and fish are good.
+> -
+# British Heart Foundation | https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/salt
+
+5677 How long does a tattoo take to heal?
+~ tattoo healing time | when is a tattoo healed
+= On the surface usually two to three weeks; the deeper layers take longer. It's healed when it's no longer red, itchy or flaking. If it gets hot, swollen or oozes pus, see a doctor.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5678 Can you swim with a new tattoo?
+~ swimming with a tattoo | when can i swim after a tattoo
+= Not until it's fully healed, usually after two to four weeks. Before that, germs can get in from pools, lakes and the sea, and chlorine and salt irritate the skin. A short shower is fine.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5679 Which cream is good for a new tattoo?
+~ tattoo cream | best lotion for tattoo
+= One without fragrance, such as a mild moisturiser or a panthenol ointment. Only a very thin layer, so the skin can breathe. Your tattooist will tell you what suits your tattoo.
+> -
+# Cleveland Clinic | https://health.clevelandclinic.org/tattoo-aftercare
+
+5680 Does cola unblock a drain?
+~ coke down the drain | unclog drain with coke
+= Hardly. The acid loosens light build-up at best; hair and grease stay put. A plunger, cleaning the trap or a drain snake works better.
+> -
+# Mr. Splash Plumbing | https://www.mrsplashplumbing.com.au/plumber-sydney/can-coke-unclog-drains
+
+5681 When do I need a plumber?
+~ when to call a plumber | drain still blocked
+= If a plunger and cleaning the trap don't help, several drains are blocked at once, it gurgles or water leaks out. If it's leaking, turn off the main valve first. If you rent, tell your landlord.
+> -
+# Tipp
+
+5682 How much do you tip at the hairdresser?
+~ tip hairdresser | tipping a barber
+= In the UK about 10 percent, but it's optional. In the USA 15 to 20 percent is usual, plus a little for whoever washes your hair.
+> -
+# Tipp
+
+5683 What colour is a polar bear's skin?
+~ polar bear skin | do polar bears have black skin
+= Black. The fur only looks white: the hairs are see-through and scatter the light. Cubs are born with pink skin that darkens after three to four months.
+> -
+# Polar Bears International | https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin
+
+5684 When should I take a pregnancy test?
+~ pregnancy test when | my period is late | i missed my period | my period hasn't come
+= From the first day of a missed period. If you don't know when it's due, wait 21 days after unprotected sex. If it's negative and your period still doesn't come, test again after a few days or ask your GP.
+> -
+# NHS | https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/
+
+5685 How long should a cover letter be?
+~ cover letter length | application letter length
+= One page at most, three to five short paragraphs: why this job, what you can do, when you can start. Your CV goes with it, one to two pages.
+> -
+# Tipp
+
+5686 How do I get grease out of leather?
+~ grease stain on leather | oil on leather
+= Blot it straight away, don't rub. Then cover it with cornflour or baby powder, leave overnight and brush off gently. No water, no washing-up liquid. Old stains are best left to a leather cleaner.
+> -
+# Tipp
+
+5687 Who climbed Mont Blanc first?
+~ first ascent mont blanc
+= Jacques Balmat and the doctor Michel-Gabriel Paccard, on 8 August 1786. That is seen as the start of mountaineering.
+> -
+# Environment & Society Portal | https://www.environmentandsociety.org/tools/keywords/first-ascent-mount-blanc
+
+5688 How much does it cost to vaccinate a cat?
+~ cat vaccination cost | cat jabs price
+= It depends on the vet and where you live. The first year costs more, because several jabs are needed, later it's usually one booster visit. Phone two or three practices and ask for the full price including the check-up.
+> -
+# Allianz | https://www.allianz.de/gesundheit/katzenversicherung/katze-impfung/
+
+5689 What are cats vaccinated against?
+~ which vaccinations does a cat need
+= Every cat against feline enteritis and cat flu. If it goes outdoors, often leukaemia too, and for travel abroad rabies.
+> -
+# Verivox | https://www.verivox.de/tierhalterhaftpflicht/ratgeber/katzen-impfen-pflichten-und-kosten-1119499/
+
+5690 How many oranges can I eat a day?
+~ too many oranges | how many mandarins a day
+= One to three a day are fine for most people. More can upset your stomach and teeth because of the acid. The whole fruit is better than just juice.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5691 Are mandarins healthier than oranges?
+~ mandarins or oranges | orange vs mandarin
+= Both are healthy. Oranges have more vitamin C and a little more fibre, mandarins more vitamin A. Have whichever you like better.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5692 Are hiccups dangerous?
+~ hiccups won't stop | when to see a doctor for hiccups
+= Hardly ever, they usually stop after a few minutes. If they last more than two days or keep coming back, see a doctor. With paralysis, trouble speaking or a very bad headache, call emergency services at once.
+> -
+# Cleveland Clinic | https://my.clevelandclinic.org/health/symptoms/17672-hiccups
+
+5693 What else did Edison invent?
+~ edison inventions | what did thomas edison invent
+= Above all the phonograph in 1877, the first machine to record and play sound. Also an early film camera, a better telephone microphone and a storage battery. He held 1,093 US patents.
+> -
+# Library of Congress | https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/biography/

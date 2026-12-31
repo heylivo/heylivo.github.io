@@ -6088,7 +6088,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Durst
 
 4330 Tengo frío
-~ tengo mucho frío
+~ tengo mucho frío | cómo entro en calor rápido | cómo entrar en calor
 = Ponte calcetines gruesos y varias capas, bebe algo caliente y muévete un poco. Una bolsa de agua caliente también ayuda.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Frieren
@@ -11960,7 +11960,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Glücksbringer
 
 5308 ¿Cómo cuido un tatuaje nuevo?
-~ cuidado del tatuaje | cuánto tarda en curar un tatuaje
+~ cuidado del tatuaje
 = Lávalo con las manos limpias, agua tibia y jabón suave, sécalo a toquecitos y pon una capa fina de crema. Dos o tres semanas sin baños, sin sol y sin rascar. Si arde, se hincha o tiene pus, ve al médico.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tätowierung
@@ -13004,7 +13004,7 @@
 # Wikipedia | https://en.wikipedia.org/wiki/Judge
 
 5499 ¿Qué hace un fontanero?
-~ cuándo necesito un fontanero | qué hace un plomero
+~ qué hace un plomero
 = Se ocupa del agua, el baño y la calefacción: pone tuberías, arregla fugas, desatasca desagües e instala inodoros y grifos. Si se rompe una tubería, cierra primero la llave general.
 > -
 # Wikipedia | https://en.wikipedia.org/wiki/Plumber
@@ -13992,3 +13992,129 @@
 = Casi siempre entre 11 y 12,5 grados, el champán unos 12, parecido al vino. Las burbujas hacen que el alcohol suba antes. También hay sin alcohol.
 > -
 # Vinovest | https://www.vinovest.co/blog/champagne-alcohol-content
+
+5673 ¿En qué orden se lee Harry Potter?
+~ orden de harry potter | libros de harry potter en orden | títulos de harry potter
+= 1 La piedra filosofal, 2 La cámara secreta, 3 El prisionero de Azkaban, 4 El cáliz de fuego, 5 La Orden del Fénix, 6 El misterio del príncipe, 7 Las Reliquias de la Muerte.
+> -
+# Wizarding World | https://www.harrypotter.com
+
+5674 ¿Tengo que avisar al colegio si hay piojos?
+~ piojos en el colegio | puede ir al cole con piojos
+= Sí, avisa al colegio o a la guardería para que las demás familias revisen a sus hijos. Empieza el tratamiento enseguida. Los piojos no tienen nada que ver con la falta de higiene.
+> -
+# Stadt Hamburg | https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/themen/gesundheit/infektionssschutz/laeuse
+
+5675 ¿Dónde y hasta cuándo me empadrono?
+~ empadronarse plazo | dónde me empadrono | plazo para empadronarse
+= En el ayuntamiento de tu nuevo municipio, con el DNI y el contrato o la escritura. En España no hay un plazo fijo, pero es obligatorio: hazlo en los primeros días. La baja en el otro municipio es automática.
+> -
+# Ayuntamiento de Zaragoza | https://www.zaragoza.es/sede/servicio/tramite/materia/3000/pregunta-frecuente
+
+5676 ¿Qué no se debe comer con la tensión alta?
+~ dieta para la hipertensión | alimentos prohibidos hipertensión
+= Sobre todo, poca sal: como mucho una cucharadita al día. Hay mucha en embutidos, queso, patatas fritas, platos preparados y caldos. El alcohol también la sube. Van bien verdura, fruta, integrales, frutos secos y pescado.
+> -
+# British Heart Foundation | https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/salt
+
+5677 ¿Cuánto tarda en curar un tatuaje?
+~ curación de un tatuaje | cuándo está curado un tatuaje
+= Por fuera suele tardar dos o tres semanas; por dentro, más. Está curado cuando ya no está rojo, no pica ni se pela. Si se calienta, se hincha o supura, ve al médico.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5678 ¿Se puede nadar con un tatuaje nuevo?
+~ nadar con tatuaje | bañarse con tatuaje reciente
+= Solo cuando esté curado del todo, casi siempre tras dos a cuatro semanas. Antes pueden entrar gérmenes en la piscina o el mar, y el cloro y la sal irritan. Una ducha corta sí.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5679 ¿Qué crema va bien para un tatuaje nuevo?
+~ crema para tatuajes | pomada tatuaje
+= Una sin perfume, por ejemplo pomada con pantenol o una hidratante suave. Pon solo una capa muy fina, para que la piel respire. Tu tatuador te dirá cuál le va mejor.
+> -
+# Cleveland Clinic | https://health.clevelandclinic.org/tattoo-aftercare
+
+5680 ¿Sirve la Coca-Cola para desatascar?
+~ coca cola en el desagüe | desatascar con coca cola
+= Apenas. El ácido solo quita restos ligeros; el pelo y la grasa siguen ahí. Mejor un desatascador, limpiar el sifón o una guía de desagüe.
+> -
+# Mr. Splash Plumbing | https://www.mrsplashplumbing.com.au/plumber-sydney/can-coke-unclog-drains
+
+5681 ¿Cuándo necesito un fontanero?
+~ cuándo llamar al fontanero | sigue atascado el desagüe
+= Si el desatascador y limpiar el sifón no ayudan, se atascan varios desagües a la vez, hace ruido o sale agua. Si hay fuga, cierra primero la llave de paso. Si vives de alquiler, avisa al casero.
+> -
+# Tipp
+
+5682 ¿Cuánta propina se da en la peluquería?
+~ propina peluquería | propina al peluquero
+= No es obligatoria. Se suele redondear o dejar de 1 a 5 euros si has quedado a gusto. En EE. UU. es normal del 15 al 20 por ciento.
+> -
+# Tipp
+
+5683 ¿De qué color es la piel del oso polar?
+~ piel del oso polar | el oso polar tiene la piel negra
+= Negra. El pelo solo parece blanco: es transparente y dispersa la luz. Las crías nacen con la piel rosa, que se oscurece a los tres o cuatro meses.
+> -
+# Polar Bears International | https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin
+
+5684 ¿Cuándo se hace un test de embarazo?
+~ test de embarazo cuándo | no me ha bajado la regla | tengo un retraso de la regla
+= Desde el primer día de retraso. Si no sabes cuándo te toca, espera 21 días tras la relación sin protección. Si sale negativo y no baja, repítelo a los pocos días o consulta a tu médico.
+> -
+# NHS | https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/
+
+5685 ¿Qué extensión debe tener una carta de presentación?
+~ largo de la carta de presentación
+= Como mucho una página, con tres a cinco párrafos cortos: por qué ese puesto, qué sabes hacer y cuándo puedes empezar. El currículum va aparte, de una a dos páginas.
+> -
+# Tipp
+
+5686 ¿Cómo quito grasa del cuero?
+~ mancha de grasa en cuero | aceite en cuero
+= Sécala enseguida sin frotar. Pon maicena o talco, deja toda la noche y cepilla con cuidado. Sin agua ni lavavajillas. Las manchas viejas, mejor a una tintorería de cuero.
+> -
+# Tipp
+
+5687 ¿Quién subió primero al Mont Blanc?
+~ primera ascensión al mont blanc
+= Jacques Balmat y el médico Michel-Gabriel Paccard, el 8 de agosto de 1786. Se considera el comienzo del alpinismo.
+> -
+# Environment & Society Portal | https://www.environmentandsociety.org/tools/keywords/first-ascent-mount-blanc
+
+5688 ¿Cuánto cuesta vacunar a un gato?
+~ precio vacuna gato
+= Depende del veterinario y de la ciudad. El primer año cuesta más, porque hacen falta varias dosis. Pregunta en dos o tres clínicas el precio total con la revisión.
+> -
+# Allianz | https://www.allianz.de/gesundheit/katzenversicherung/katze-impfung/
+
+5689 ¿Contra qué se vacuna a los gatos?
+~ qué vacunas necesita un gato
+= Todos contra la panleucopenia y la gripe felina. Si sale a la calle o viaja, también contra la rabia y a menudo la leucemia.
+> -
+# Verivox | https://www.verivox.de/tierhalterhaftpflicht/ratgeber/katzen-impfen-pflichten-und-kosten-1119499/
+
+5690 ¿Cuántas naranjas se pueden comer al día?
+~ cuántas mandarinas al día
+= De una a tres al día van bien a casi todos. Más pueden molestar al estómago y a los dientes por el ácido. Mejor la fruta entera que solo el zumo.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5691 ¿Son más sanas las mandarinas que las naranjas?
+~ mandarinas o naranjas
+= Las dos son sanas. La naranja tiene más vitamina C y algo más de fibra; la mandarina, más vitamina A. Elige la que más te guste.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5692 ¿Es peligroso el hipo?
+~ el hipo no para
+= Casi nunca, suele irse en unos minutos. Si dura más de dos días o vuelve sin parar, ve al médico. Con parálisis, problemas para hablar o dolor de cabeza muy fuerte, llama enseguida a emergencias.
+> -
+# Cleveland Clinic | https://my.clevelandclinic.org/health/symptoms/17672-hiccups
+
+5693 ¿Qué más inventó Edison?
+~ inventos de edison
+= Sobre todo el fonógrafo en 1877, el primero que grababa y reproducía sonido. También una de las primeras cámaras de cine, un micrófono mejor para el teléfono y una batería. Tuvo 1.093 patentes en EE. UU.
+> -
+# Library of Congress | https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/biography/

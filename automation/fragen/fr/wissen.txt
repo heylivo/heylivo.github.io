@@ -6100,7 +6100,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Durst
 
 4330 J'ai froid
-~ j'ai très froid
+~ j'ai très froid | comment se réchauffer vite | comment me réchauffer
 = Mettez de grosses chaussettes et plusieurs couches, buvez quelque chose de chaud et bougez un peu. Une bouillotte aide aussi.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Frieren
@@ -11948,7 +11948,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Glücksbringer
 
 5308 Comment soigner un nouveau tatouage ?
-~ soin tatouage | combien de temps cicatrise un tatouage
+~ soin tatouage
 = Lavez-le avec des mains propres, de l'eau tiède et un savon doux, séchez en tamponnant et mettez une fine couche de crème. Deux à trois semaines sans bain, sans soleil et sans gratter. S'il chauffe, gonfle ou a du pus, consultez.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tätowierung
@@ -13986,3 +13986,129 @@
 = En général 12 degrés environ, le crémant et le mousseux de 11 à 12,5, donc comme le vin. Les bulles font agir l'alcool plus vite. Il en existe aussi sans alcool.
 > -
 # Vinovest | https://www.vinovest.co/blog/champagne-alcohol-content
+
+5673 Dans quel ordre lire Harry Potter ?
+~ ordre harry potter | tomes harry potter dans l'ordre | titres harry potter
+= 1 À l'école des sorciers, 2 La Chambre des secrets, 3 Le Prisonnier d'Azkaban, 4 La Coupe de feu, 5 L'Ordre du Phénix, 6 Le Prince de sang-mêlé, 7 Les Reliques de la Mort.
+> -
+# Wizarding World | https://www.harrypotter.com
+
+5674 Faut-il prévenir l'école en cas de poux ?
+~ poux à l'école | mon enfant peut-il aller à l'école avec des poux
+= Oui, prévenez l'école ou la crèche pour que les autres parents vérifient aussi. Commencez le traitement tout de suite. Les poux n'ont rien à voir avec un manque d'hygiène.
+> -
+# Stadt Hamburg | https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/themen/gesundheit/infektionssschutz/laeuse
+
+5675 Où et jusqu'à quand signaler sa nouvelle adresse ?
+~ délai changement d'adresse | signaler nouvelle adresse | à qui déclarer ma nouvelle adresse
+= En France, un seul service en ligne sur service-public prévient impôts, caisses et carte grise. Pour la carte grise, vous avez un mois. Prévenez à part banque, assurance et employeur.
+> -
+# Service-Public | https://www.service-public.gouv.fr/particuliers/vosdroits/F12118
+
+5676 Que ne pas manger en cas d'hypertension ?
+~ régime hypertension | aliments à éviter hypertension
+= Surtout peu de sel : au plus une cuillère à café par jour. Il y en a beaucoup dans la charcuterie, le fromage, les chips, les plats préparés et les bouillons. L'alcool aussi la fait monter. Légumes, fruits et poisson sont bons.
+> -
+# British Heart Foundation | https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/salt
+
+5677 Combien de temps un tatouage met-il à cicatriser ?
+~ cicatrisation tatouage | quand un tatouage est-il cicatrisé | combien de temps cicatrise un tatouage | combien de temps met un tatouage à cicatriser
+= En surface, souvent deux à trois semaines ; en profondeur, c'est plus long. Il est cicatrisé quand il n'est plus rouge, ne démange plus et ne pèle plus. S'il chauffe, gonfle ou suppure, voyez un médecin.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5678 Peut-on nager avec un tatouage récent ?
+~ piscine tatouage | baignade après un tatouage
+= Seulement quand il est bien cicatrisé, souvent après deux à quatre semaines. Avant, des microbes peuvent entrer à la piscine ou en mer, et chlore et sel irritent. Une douche rapide, oui.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5679 Quelle crème pour un tatouage récent ?
+~ crème tatouage | pommade tatouage
+= Une crème sans parfum, par exemple une pommade au panthénol ou un hydratant doux. Une couche très fine suffit, la peau doit respirer. Votre tatoueur vous dira ce qui convient.
+> -
+# Cleveland Clinic | https://health.clevelandclinic.org/tattoo-aftercare
+
+5680 Le Coca débouche-t-il un évier ?
+~ coca dans l'évier | déboucher avec du coca
+= Très peu. L'acide n'enlève que de légers dépôts ; les cheveux et la graisse restent. Mieux vaut une ventouse, nettoyer le siphon ou un furet.
+> -
+# Mr. Splash Plumbing | https://www.mrsplashplumbing.com.au/plumber-sydney/can-coke-unclog-drains
+
+5681 Quand faut-il appeler un plombier ?
+~ quand appeler le plombier | évier toujours bouché
+= Si la ventouse et le siphon ne suffisent pas, si plusieurs évacuations sont bouchées, si ça glougloute ou si l'eau fuit. En cas de fuite, coupez d'abord l'arrivée d'eau. Locataire, prévenez le propriétaire.
+> -
+# Tipp
+
+5682 Combien de pourboire chez le coiffeur ?
+~ pourboire coiffeur | pourboire coiffeuse
+= Ce n'est jamais obligatoire. Souvent on arrondit ou on laisse 2 à 5 euros, si l'on est content.
+> -
+# Tipp
+
+5683 De quelle couleur est la peau de l'ours polaire ?
+~ peau de l'ours polaire | ours blanc peau noire
+= Noire. La fourrure paraît seulement blanche : les poils sont transparents et diffusent la lumière. Les petits naissent avec la peau rose, qui fonce après trois ou quatre mois.
+> -
+# Polar Bears International | https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin
+
+5684 Quand faire un test de grossesse ?
+~ test de grossesse quand | je n'ai pas eu mes règles | mes règles sont en retard
+= Dès le premier jour de retard. Si vous ne connaissez pas la date, attendez 21 jours après un rapport non protégé. S'il est négatif et que rien ne vient, refaites-le quelques jours plus tard ou consultez.
+> -
+# NHS | https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/
+
+5685 Quelle longueur pour une lettre de motivation ?
+~ longueur lettre de motivation
+= Une page au maximum, trois à cinq courts paragraphes : pourquoi ce poste, ce que vous savez faire, quand vous pouvez commencer. Le CV s'ajoute, une à deux pages.
+> -
+# Tipp
+
+5686 Comment enlever une tache de gras sur du cuir ?
+~ tache de gras cuir | huile sur du cuir
+= Absorbez tout de suite sans frotter. Couvrez de maïzena ou de talc, laissez agir la nuit et brossez doucement. Ni eau ni liquide vaisselle. Pour une vieille tache, allez au pressing spécialisé.
+> -
+# Tipp
+
+5687 Qui a gravi le mont Blanc en premier ?
+~ première ascension du mont blanc
+= Jacques Balmat et le médecin Michel-Gabriel Paccard, le 8 août 1786. On y voit le début de l'alpinisme.
+> -
+# Environment & Society Portal | https://www.environmentandsociety.org/tools/keywords/first-ascent-mount-blanc
+
+5688 Combien coûte la vaccination d'un chat ?
+~ prix vaccin chat
+= Cela dépend du vétérinaire et de la ville. La première année coûte plus cher, car il faut plusieurs injections. Demandez à deux ou trois cabinets le prix total, consultation comprise.
+> -
+# Allianz | https://www.allianz.de/gesundheit/katzenversicherung/katze-impfung/
+
+5689 Contre quoi vaccine-t-on les chats ?
+~ quels vaccins pour un chat
+= Tous contre le typhus et le coryza. S'il sort ou voyage, aussi contre la rage et souvent la leucose.
+> -
+# Verivox | https://www.verivox.de/tierhalterhaftpflicht/ratgeber/katzen-impfen-pflichten-und-kosten-1119499/
+
+5690 Combien d'oranges peut-on manger par jour ?
+~ combien de mandarines par jour
+= Une à trois par jour conviennent à la plupart. Au-delà, l'acidité peut gêner l'estomac et les dents. Mieux vaut le fruit entier que le jus seul.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5691 Les mandarines sont-elles meilleures que les oranges ?
+~ mandarines ou oranges
+= Les deux sont bonnes pour la santé. L'orange a plus de vitamine C et un peu plus de fibres, la mandarine plus de vitamine A. Prenez celle que vous préférez.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5692 Le hoquet est-il dangereux ?
+~ hoquet qui ne passe pas
+= Presque jamais, il passe en quelques minutes. S'il dure plus de deux jours ou revient sans cesse, consultez. Avec une paralysie, des troubles de la parole ou un violent mal de tête, appelez tout de suite les secours.
+> -
+# Cleveland Clinic | https://my.clevelandclinic.org/health/symptoms/17672-hiccups
+
+5693 Qu'a inventé d'autre Edison ?
+~ inventions d'edison
+= Surtout le phonographe en 1877, le premier à enregistrer et rejouer le son. Aussi une des premières caméras, un meilleur micro pour le téléphone et une batterie. Il avait 1 093 brevets aux États-Unis.
+> -
+# Library of Congress | https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/biography/

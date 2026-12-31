@@ -6107,7 +6107,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Durst
 
 4330 Ik heb het koud
-~ ik heb het zo koud
+~ ik heb het zo koud | hoe word ik snel warm
 = Doe dikke sokken en meer laagjes aan, drink iets warms en beweeg een beetje. Een kruik helpt ook.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Frieren
@@ -11984,7 +11984,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Glücksbringer
 
 5308 Hoe verzorg ik een nieuwe tatoeage?
-~ tattoo verzorgen | verzorging tatoeage | hoe lang duurt het voor een tattoo geneest
+~ tattoo verzorgen | verzorging tatoeage
 = Was hem met schone handen, lauw water en milde zeep, dep droog en smeer dun in met crème. Twee tot drie weken niet in bad, niet in de zon en niet krabben. Wordt hij heet, dik of komt er pus uit, ga dan naar de dokter.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tätowierung
@@ -13058,7 +13058,7 @@
 # Wikipedia | https://en.wikipedia.org/wiki/Judge
 
 5499 Wat doet een loodgieter?
-~ wanneer heb ik een loodgieter nodig | wat is een loodgieter
+~ wat is een loodgieter
 = Die zorgt voor water, badkamer en verwarming: leidingen leggen, lekken dichten, afvoeren ontstoppen, toiletten en kranen plaatsen. Springt een leiding, draai dan eerst de hoofdkraan dicht.
 > -
 # Wikipedia | https://en.wikipedia.org/wiki/Plumber
@@ -14040,3 +14040,129 @@
 = Meestal 11 tot 12,5 procent, champagne ongeveer 12, dus net als wijn. Door de bubbels werkt de alcohol sneller. Er is ook alcoholvrije mousserende wijn.
 > -
 # Vinovest | https://www.vinovest.co/blog/champagne-alcohol-content
+
+5673 In welke volgorde lees je Harry Potter?
+~ volgorde harry potter | harry potter boeken op volgorde | titels harry potter
+= 1 De Steen der Wijzen, 2 De Geheime Kamer, 3 De Gevangene van Azkaban, 4 De Vuurbeker, 5 De Orde van de Feniks, 6 De Halfbloed Prins, 7 De Relieken van de Dood.
+> -
+# Wizarding World | https://www.harrypotter.com
+
+5674 Moet ik luizen op school melden?
+~ luizen op school | mag mijn kind met luizen naar school
+= Ja, laat het de school of opvang weten, dan kunnen andere ouders ook controleren. Begin meteen met behandelen of kammen. Luizen hebben niets met slechte hygiëne te maken.
+> -
+# Stadt Hamburg | https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/themen/gesundheit/infektionssschutz/laeuse
+
+5675 Waar en voor wanneer geef ik mijn verhuizing door?
+~ verhuizing doorgeven termijn | verhuizing doorgeven gemeente | adreswijziging gemeente wanneer
+= In Nederland bij de gemeente waar je gaat wonen: vanaf vier weken voor tot uiterlijk vijf dagen na de verhuizing. Het kan vaak online met DigiD. Ook binnen dezelfde gemeente moet het.
+> -
+# Rijksoverheid | https://www.rijksoverheid.nl/onderwerpen/gemeenten/vraag-en-antwoord/hoe-kan-ik-mijn-verhuizing-doorgeven-aan-de-gemeente
+
+5676 Wat mag je niet eten bij hoge bloeddruk?
+~ dieet hoge bloeddruk | eten vermijden hoge bloeddruk
+= Vooral weinig zout: hooguit een theelepel per dag. Er zit veel in vleeswaren, kaas, chips, kant-en-klaarmaaltijden en bouillon. Ook alcohol verhoogt de druk. Goed zijn groente, fruit, volkoren, noten en vis.
+> -
+# British Heart Foundation | https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/salt
+
+5677 Hoe lang duurt het voor een tattoo genezen is?
+~ genezing tattoo | wanneer is een tattoo genezen | hoe lang duurt het voor een tattoo geneest
+= Aan de buitenkant meestal twee tot drie weken, dieper duurt het langer. Hij is genezen als hij niet meer rood is, jeukt of schilfert. Wordt hij warm, dik of komt er pus uit, ga dan naar de huisarts.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5678 Mag je zwemmen met een nieuwe tattoo?
+~ zwemmen met tattoo | zwembad na tattoo
+= Pas als hij helemaal genezen is, meestal na twee tot vier weken. Eerder kunnen er in zwembad of zee bacteriën in komen, en chloor en zout irriteren. Kort douchen mag wel.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5679 Welke crème is goed voor een nieuwe tattoo?
+~ tattoocrème | tattoo insmeren
+= Eentje zonder parfum, bijvoorbeeld zalf met panthenol of een milde vochtinbrengende crème. Smeer heel dun, zodat de huid kan ademen. Je tatoeëerder vertelt wat het best past.
+> -
+# Cleveland Clinic | https://health.clevelandclinic.org/tattoo-aftercare
+
+5680 Helpt cola tegen een verstopte afvoer?
+~ cola in de afvoer | afvoer ontstoppen met cola
+= Nauwelijks. Het zuur lost hooguit lichte aanslag op, haren en vet blijven zitten. Beter: een ontstopper, de sifon schoonmaken of een ontstoppingsveer.
+> -
+# Mr. Splash Plumbing | https://www.mrsplashplumbing.com.au/plumber-sydney/can-coke-unclog-drains
+
+5681 Wanneer heb ik een loodgieter nodig?
+~ wanneer loodgieter bellen | afvoer nog steeds verstopt
+= Als ontstopper en sifon niet helpen, meerdere afvoeren tegelijk verstopt zijn, het borrelt of er water lekt. Lekt het, draai dan eerst de hoofdkraan dicht. Huur je, bel dan je verhuurder.
+> -
+# Tipp
+
+5682 Hoeveel fooi geef je bij de kapper?
+~ fooi kapper | fooi bij de kapper
+= Verplicht is het niet. Vaak rond je af of geef je 1 tot 5 euro als je tevreden bent.
+> -
+# Tipp
+
+5683 Welke kleur heeft de huid van een ijsbeer?
+~ huid ijsbeer | ijsbeer zwarte huid | ijsbeer onder zijn vacht
+= Zwart. De vacht lijkt alleen wit: de haren zijn doorzichtig en verstrooien het licht. Jongen worden met een roze huid geboren, die na drie tot vier maanden donker wordt.
+> -
+# Polar Bears International | https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin
+
+5684 Wanneer doe je een zwangerschapstest?
+~ zwangerschapstest wanneer | ik ben niet ongesteld geworden | mijn menstruatie is te laat
+= Vanaf de eerste dag dat je over tijd bent. Weet je de datum niet, wacht dan 21 dagen na onbeschermde seks. Is hij negatief en word je niet ongesteld, doe hem dan na een paar dagen opnieuw of bel de huisarts.
+> -
+# NHS | https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/
+
+5685 Hoe lang moet een sollicitatiebrief zijn?
+~ lengte sollicitatiebrief
+= Hooguit één pagina, met drie tot vijf korte alinea's: waarom deze baan, wat je kunt en wanneer je kunt beginnen. Je cv gaat er los bij, één tot twee pagina's.
+> -
+# Tipp
+
+5686 Hoe krijg ik vet uit leer?
+~ vetvlek op leer | olie op leer
+= Dep het meteen, niet wrijven. Strooi er maizena of babypoeder op, laat het een nacht intrekken en borstel het zacht af. Geen water of afwasmiddel. Oude vlekken kun je beter naar een leerreiniger brengen.
+> -
+# Tipp
+
+5687 Wie beklom als eerste de Mont Blanc?
+~ eerste beklimming mont blanc
+= Jacques Balmat en de arts Michel-Gabriel Paccard, op 8 augustus 1786. Dat geldt als het begin van het alpinisme.
+> -
+# Environment & Society Portal | https://www.environmentandsociety.org/tools/keywords/first-ascent-mount-blanc
+
+5688 Wat kost het om een kat in te enten?
+~ inenting kat prijs
+= Dat hangt af van de dierenarts en je woonplaats. Het eerste jaar is duurder, omdat er meer prikken nodig zijn. Vraag bij twee of drie praktijken de totaalprijs met controle.
+> -
+# Allianz | https://www.allianz.de/gesundheit/katzenversicherung/katze-impfung/
+
+5689 Waartegen ent je een kat in?
+~ welke inentingen heeft een kat nodig
+= Elke kat tegen kattenziekte en niesziekte. Gaat hij mee naar het buitenland, dan ook tegen hondsdolheid, en buiten soms tegen leukose.
+> -
+# Verivox | https://www.verivox.de/tierhalterhaftpflicht/ratgeber/katzen-impfen-pflichten-und-kosten-1119499/
+
+5690 Hoeveel sinaasappels mag je per dag eten?
+~ hoeveel mandarijnen per dag
+= Eén tot drie per dag is voor de meesten prima. Meer kan door het zuur vervelend zijn voor maag en tanden. Liever de hele vrucht dan alleen sap.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5691 Zijn mandarijnen gezonder dan sinaasappels?
+~ mandarijnen of sinaasappels
+= Allebei gezond. Sinaasappels hebben meer vitamine C en iets meer vezels, mandarijnen meer vitamine A. Neem wat je het lekkerst vindt.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5692 Is de hik gevaarlijk?
+~ de hik gaat niet over
+= Bijna nooit, hij gaat meestal na een paar minuten over. Duurt hij langer dan twee dagen of komt hij steeds terug, ga dan naar de huisarts. Bij verlamming, moeite met praten of hevige hoofdpijn bel je meteen 112.
+> -
+# Cleveland Clinic | https://my.clevelandclinic.org/health/symptoms/17672-hiccups
+
+5693 Wat heeft Edison nog meer uitgevonden?
+~ uitvindingen van edison
+= Vooral de fonograaf in 1877, die als eerste geluid kon opnemen en afspelen. Ook een vroege filmcamera, een betere telefoonmicrofoon en een accu. Hij had 1.093 patenten in de VS.
+> -
+# Library of Congress | https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/biography/

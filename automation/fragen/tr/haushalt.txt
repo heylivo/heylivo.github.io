@@ -149,7 +149,7 @@
 # Tipp
 
 162 Tıkalı gider nasıl açılır?
-~ lavabo tıkandı | su gitmiyor | gider açmak | banyo gideri tıkalı | duşun gideri tıkandı | lavabonun suyu gitmiyor | gider tıkalı | su akıp gitmiyor | Mutfak lavabosu tıkandı
+~ lavabo tıkandı | su gitmiyor | gider açmak | banyo gideri tıkalı | duşun gideri tıkandı | lavabonun suyu gitmiyor | gider tıkalı | su akıp gitmiyor | Mutfak lavabosu tıkandı | tıkanan lavaboyu nasıl açarım | tıkanmış gider nasıl açılır
 = Önce pompayla dene ve sifonu temizle. Olmazsa tesisatçı çağır.
 > Gideri temizle | m3
 # Tipp
@@ -659,7 +659,7 @@
 # Tipp
 
 539 Taşınırken neleri düşünmeliyim?
-~ ev taşımak | taşınma listesi | taşınıyorum ne yapmalıyım | taşınmayı nasıl planlarım | taşınma planı | ev taşıma nasıl planlanır
+~ ev taşımak | taşınma listesi | taşınıyorum ne yapmalıyım | taşınmayı nasıl planlarım | taşınma planı | ev taşıma nasıl planlanır | taşınıyorum | ev değiştiriyorum
 = Eski evi zamanında bırak, yardım ve araç ayarla, elektrik, internet ve bankaya haber ver, yeni adrese kaydol. Postaneden mektup yönlendirmesi iste.
 > Taşınmayı planla | l28
 # Tipp
@@ -953,7 +953,7 @@
 # Tipp
 
 1144 Çamaşır makinem neden su kaçırıyor?
-~ makinenin altından su geliyor | çamaşır makinesi su akıtıyor | makine altı ıslak
+~ makinenin altından su geliyor | çamaşır makinesi su akıtıyor | makine altı ıslak | çamaşır makinem su sızdırıyor
 = Önce musluğu kapat, yer kuruysa fişi çek. Sonra kapak lastiğine, hortumlara ve filtreye bak. Bir şey bulamazsan servisi ara.
 > Servisi ara | i1
 # Tipp

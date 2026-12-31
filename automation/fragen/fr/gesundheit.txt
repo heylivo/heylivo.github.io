@@ -251,7 +251,7 @@
 # Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
 
 729 Que faire contre le hoquet ?
-~ hoquet | j’ai le hoquet | arrêter le hoquet
+~ hoquet | j’ai le hoquet | arrêter le hoquet | comment faire passer le hoquet
 = Souvent, retenir son souffle environ 30 secondes ou boire lentement de petites gorgées aide. S’il dure très longtemps, demandez à un médecin.
 > Voir si le hoquet est passé | i1
 # Wikipedia | https://de.wikipedia.org/wiki/Schluckauf

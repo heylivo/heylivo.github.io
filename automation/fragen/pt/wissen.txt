@@ -6076,7 +6076,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Durst
 
 4330 Tenho frio
-~ tenho muito frio
+~ tenho muito frio | como me aqueço depressa
 = Vista meias grossas e várias camadas, beba algo quente e mexa-se um pouco. Um saco de água quente também ajuda.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Frieren
@@ -11966,7 +11966,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Glücksbringer
 
 5308 Como cuido de uma tatuagem nova?
-~ cuidados com a tatuagem | quanto tempo demora a sarar uma tatuagem
+~ cuidados com a tatuagem
 = Lave-a com as mãos limpas, água morna e sabão suave, seque sem esfregar e ponha uma camada fina de creme. Duas a três semanas sem banhos de mar, sem sol e sem coçar. Se aquecer, inchar ou tiver pus, vá ao médico.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Tätowierung
@@ -12998,7 +12998,7 @@
 # Wikipedia | https://en.wikipedia.org/wiki/Judge
 
 5499 O que faz um canalizador?
-~ quando preciso de um canalizador | o que faz um encanador
+~ o que faz um encanador
 = Trata da água, da casa de banho e do aquecimento: põe canos, repara fugas, desentope esgotos e monta sanitas e torneiras. Se rebentar um cano, feche primeiro a torneira geral.
 > -
 # Wikipedia | https://en.wikipedia.org/wiki/Plumber
@@ -13992,3 +13992,129 @@
 = Em geral 11 a 12,5 graus, o champanhe cerca de 12, ou seja, como o vinho. As bolhas fazem o álcool atuar mais depressa. Também há sem álcool.
 > -
 # Vinovest | https://www.vinovest.co/blog/champagne-alcohol-content
+
+5673 Por que ordem se lê Harry Potter?
+~ ordem harry potter | livros harry potter por ordem | títulos harry potter
+= 1 A Pedra Filosofal, 2 A Câmara dos Segredos, 3 O Prisioneiro de Azkaban, 4 O Cálice de Fogo, 5 A Ordem da Fénix, 6 O Príncipe Misterioso, 7 Os Talismãs da Morte.
+> -
+# Wizarding World | https://www.harrypotter.com
+
+5674 Tenho de avisar a escola por causa dos piolhos?
+~ piolhos na escola | pode ir à escola com piolhos
+= Sim, avise a escola ou a creche, para os outros pais também verificarem. Comece logo o tratamento. Os piolhos nada têm a ver com falta de higiene.
+> -
+# Stadt Hamburg | https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/themen/gesundheit/infektionssschutz/laeuse
+
+5675 Onde e até quando comunico a nova morada?
+~ prazo para mudar a morada | mudar morada cartão de cidadão | alterar morada prazo
+= Em Portugal, altere a morada do Cartão de Cidadão até 60 dias depois, online ou num Espaço Cidadão. Depois confirme com o código da carta. Finanças, Segurança Social e SNS ficam avisados.
+> -
+# gov.pt | https://www.gov.pt/servicos/alterar-a-morada-do-cartao-de-cidadao
+
+5676 O que não comer com a tensão alta?
+~ dieta para hipertensão | alimentos a evitar hipertensão
+= Sobretudo pouco sal: no máximo uma colher de chá por dia. Há muito em enchidos, queijo, batatas fritas, refeições prontas e caldos. O álcool também a sobe. Bons são legumes, fruta, integrais, frutos secos e peixe.
+> -
+# British Heart Foundation | https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/salt
+
+5677 Quanto tempo demora uma tatuagem a cicatrizar?
+~ cicatrização da tatuagem | quando está curada uma tatuagem | quanto tempo demora a sarar uma tatuagem
+= Por fora, em geral duas a três semanas; por dentro, mais. Está curada quando já não está vermelha, não dá comichão nem descama. Se aquecer, inchar ou deitar pus, vá ao médico.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5678 Pode-se nadar com uma tatuagem nova?
+~ piscina com tatuagem | praia depois da tatuagem
+= Só quando estiver bem cicatrizada, em geral após duas a quatro semanas. Antes, na piscina ou no mar podem entrar germes, e o cloro e o sal irritam. Um duche rápido pode ser.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5679 Que creme é bom para uma tatuagem nova?
+~ creme para tatuagens | pomada tatuagem
+= Um sem perfume, por exemplo uma pomada com pantenol ou um hidratante suave. Ponha só uma camada muito fina, para a pele respirar. O seu tatuador diz-lhe qual é o melhor.
+> -
+# Cleveland Clinic | https://health.clevelandclinic.org/tattoo-aftercare
+
+5680 A Coca-Cola desentope canos?
+~ coca cola no ralo | desentupir com coca cola
+= Quase nada. O ácido só solta depósitos leves; cabelos e gordura ficam. Melhor um desentupidor, limpar o sifão ou uma mola própria.
+> -
+# Mr. Splash Plumbing | https://www.mrsplashplumbing.com.au/plumber-sydney/can-coke-unclog-drains
+
+5681 Quando preciso de um canalizador?
+~ quando chamar o canalizador | cano continua entupido
+= Se o desentupidor e a limpeza do sifão não ajudam, se vários canos entopem ao mesmo tempo, se borbulha ou sai água. Se houver fuga, feche primeiro a torneira geral. Se arrenda, avise o senhorio.
+> -
+# Tipp
+
+5682 Quanto se dá de gorjeta no cabeleireiro?
+~ gorjeta cabeleireiro | gorjeta barbeiro
+= Não é obrigatória. Costuma-se arredondar ou deixar 1 a 5 euros, se ficou satisfeito.
+> -
+# Tipp
+
+5683 De que cor é a pele do urso polar?
+~ pele do urso polar | urso polar pele preta
+= Preta. O pelo só parece branco: é transparente e espalha a luz. As crias nascem com a pele rosada, que escurece aos três ou quatro meses.
+> -
+# Polar Bears International | https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin
+
+5684 Quando se faz um teste de gravidez?
+~ teste de gravidez quando | não me veio o período | o período está atrasado
+= A partir do primeiro dia de atraso. Se não sabe a data, espere 21 dias após a relação sem proteção. Se der negativo e o período não vier, repita dias depois ou fale com o médico.
+> -
+# NHS | https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/
+
+5685 Que tamanho deve ter uma carta de apresentação?
+~ tamanho da carta de apresentação
+= No máximo uma página, com três a cinco parágrafos curtos: porquê esse lugar, o que sabe fazer e quando pode começar. O currículo vai à parte, uma a duas páginas.
+> -
+# Tipp
+
+5686 Como tiro gordura do couro?
+~ nódoa de gordura no couro | óleo no couro
+= Seque logo, sem esfregar. Ponha amido de milho ou talco, deixe uma noite e escove com cuidado. Nada de água nem detergente da loiça. Nódoas antigas, melhor numa lavandaria de couro.
+> -
+# Tipp
+
+5687 Quem subiu primeiro ao Monte Branco?
+~ primeira subida ao monte branco
+= Jacques Balmat e o médico Michel-Gabriel Paccard, a 8 de agosto de 1786. É visto como o início do alpinismo.
+> -
+# Environment & Society Portal | https://www.environmentandsociety.org/tools/keywords/first-ascent-mount-blanc
+
+5688 Quanto custa vacinar um gato?
+~ preço vacina gato
+= Depende do veterinário e da cidade. O primeiro ano sai mais caro, porque são precisas várias doses. Pergunte em duas ou três clínicas o preço total com consulta.
+> -
+# Allianz | https://www.allianz.de/gesundheit/katzenversicherung/katze-impfung/
+
+5689 Contra que se vacinam os gatos?
+~ que vacinas precisa um gato
+= Todos contra a panleucopenia e a gripe felina. Se sai à rua ou viaja, também contra a raiva e muitas vezes a leucemia.
+> -
+# Verivox | https://www.verivox.de/tierhalterhaftpflicht/ratgeber/katzen-impfen-pflichten-und-kosten-1119499/
+
+5690 Quantas laranjas se podem comer por dia?
+~ quantas tangerinas por dia
+= Uma a três por dia fazem bem a quase todos. Mais pode incomodar o estômago e os dentes por causa do ácido. Melhor a fruta inteira do que só o sumo.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5691 As tangerinas são mais saudáveis do que as laranjas?
+~ tangerinas ou laranjas
+= As duas são saudáveis. A laranja tem mais vitamina C e um pouco mais de fibra, a tangerina mais vitamina A. Escolha a de que mais gosta.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5692 Os soluços são perigosos?
+~ soluços que não passam
+= Quase nunca, costumam passar em poucos minutos. Se durarem mais de dois dias ou voltarem sempre, vá ao médico. Com paralisia, dificuldade em falar ou dor de cabeça forte, ligue logo para a emergência.
+> -
+# Cleveland Clinic | https://my.clevelandclinic.org/health/symptoms/17672-hiccups
+
+5693 O que mais inventou Edison?
+~ invenções de edison
+= Sobretudo o fonógrafo em 1877, o primeiro a gravar e reproduzir som. Também uma das primeiras câmaras de filmar, um microfone melhor para o telefone e uma bateria. Teve 1093 patentes nos EUA.
+> -
+# Library of Congress | https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/biography/

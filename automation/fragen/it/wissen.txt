@@ -6112,7 +6112,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Durst
 
 4330 Ho freddo
-~ ho molto freddo
+~ ho molto freddo | come mi scaldo in fretta | come riscaldarsi
 = Metti calze pesanti e più strati, bevi qualcosa di caldo e muoviti un po'. Aiuta anche una borsa dell'acqua calda.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Frieren
@@ -14067,3 +14067,129 @@
 = Di solito da 11 a 12,5 gradi, lo champagne circa 12, quindi come il vino. Le bollicine fanno salire l'alcol più in fretta. C'è anche senza alcol.
 > -
 # Vinovest | https://www.vinovest.co/blog/champagne-alcohol-content
+
+5673 In che ordine si legge Harry Potter?
+~ ordine harry potter | libri harry potter in ordine | titoli harry potter
+= 1 La pietra filosofale, 2 La camera dei segreti, 3 Il prigioniero di Azkaban, 4 Il calice di fuoco, 5 L'Ordine della Fenice, 6 Il principe mezzosangue, 7 I Doni della Morte.
+> -
+# Wizarding World | https://www.harrypotter.com
+
+5674 Devo avvisare la scuola per i pidocchi?
+~ pidocchi a scuola | può andare a scuola con i pidocchi
+= Sì, avvisa la scuola o l'asilo, così anche gli altri genitori controllano. Comincia subito il trattamento. I pidocchi non c'entrano con la scarsa igiene.
+> -
+# Stadt Hamburg | https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/themen/gesundheit/infektionssschutz/laeuse
+
+5675 Dove ed entro quando cambio la residenza?
+~ cambio residenza entro quando | dove si cambia la residenza | termine cambio residenza
+= In Italia entro 20 giorni dal trasferimento, al tuo nuovo comune oppure online su ANPR con SPID o carta d'identità elettronica. Il comune registra in due giorni lavorativi e poi può controllare.
+> -
+# idealista | https://www.idealista.it/news/immobiliare/residenziale/2022/04/29/158810-anagrafe-digitale-per-il-cambio-di-residenza-come-funziona-la-procedura-online
+
+5676 Cosa non mangiare con la pressione alta?
+~ dieta per la pressione alta | cibi da evitare ipertensione
+= Soprattutto poco sale: al massimo un cucchiaino al giorno. Ce n'è molto in salumi, formaggi, patatine, piatti pronti e dado. Anche l'alcol la alza. Vanno bene verdura, frutta, cereali integrali, frutta secca e pesce.
+> -
+# British Heart Foundation | https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/salt
+
+5677 Quanto ci mette un tatuaggio a guarire?
+~ guarigione tatuaggio | quando è guarito un tatuaggio
+= In superficie di solito due o tre settimane, in profondità di più. È guarito quando non è più rosso, non prude e non si spella. Se scotta, si gonfia o esce pus, vai dal medico.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5678 Si può nuotare con un tatuaggio nuovo?
+~ piscina dopo tatuaggio | mare dopo tatuaggio
+= Solo quando è guarito del tutto, di solito dopo due o quattro settimane. Prima in piscina o al mare possono entrare germi, e cloro e sale irritano. Una doccia breve va bene.
+> -
+# Healthline | https://www.healthline.com/health-news/new-tattoo-dont-go-swimming
+
+5679 Quale crema va bene per un tatuaggio nuovo?
+~ crema per tatuaggi | pomata tatuaggio
+= Una senza profumo, per esempio una pomata al pantenolo o un idratante delicato. Mettine uno strato sottilissimo, così la pelle respira. Il tuo tatuatore ti dirà quale va meglio.
+> -
+# Cleveland Clinic | https://health.clevelandclinic.org/tattoo-aftercare
+
+5680 La Coca-Cola stura il lavandino?
+~ coca cola nello scarico | sturare con la coca cola
+= Quasi per niente. L'acido scioglie solo depositi leggeri, capelli e grasso restano. Meglio la ventosa, pulire il sifone o una molla sturatubi.
+> -
+# Mr. Splash Plumbing | https://www.mrsplashplumbing.com.au/plumber-sydney/can-coke-unclog-drains
+
+5681 Quando serve un idraulico?
+~ quando chiamare l'idraulico | lavandino ancora intasato
+= Se ventosa e sifone non bastano, se si intasano più scarichi insieme, se gorgoglia o esce acqua. Se perde, chiudi prima il rubinetto generale. In affitto, avvisa il proprietario.
+> -
+# Tipp
+
+5682 Quanta mancia si lascia dal parrucchiere?
+~ mancia parrucchiere | mancia barbiere
+= Non è obbligatoria. Di solito si arrotonda o si lasciano 2-5 euro se sei contento, magari qualcosa anche a chi ti ha fatto lo shampoo.
+> -
+# Tipp
+
+5683 Di che colore è la pelle dell'orso polare?
+~ pelle dell'orso polare | orso polare pelle nera
+= Nera. Il pelo sembra solo bianco: è trasparente e diffonde la luce. I cuccioli nascono con la pelle rosa, che si scurisce dopo tre o quattro mesi.
+> -
+# Polar Bears International | https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin
+
+5684 Quando si fa il test di gravidanza?
+~ test di gravidanza quando | non mi è venuto il ciclo | ho un ritardo del ciclo
+= Dal primo giorno di ritardo. Se non sai quando aspettarlo, attendi 21 giorni dal rapporto non protetto. Se è negativo e il ciclo non arriva, ripetilo dopo qualche giorno o chiedi al medico.
+> -
+# NHS | https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/
+
+5685 Quanto deve essere lunga una lettera di presentazione?
+~ lunghezza lettera di presentazione
+= Al massimo una pagina, con tre-cinque paragrafi brevi: perché quel posto, cosa sai fare, da quando puoi iniziare. Il curriculum va a parte, una o due pagine.
+> -
+# Tipp
+
+5686 Come tolgo il grasso dalla pelle (cuoio)?
+~ macchia di grasso sulla pelle | olio sul cuoio
+= Tampona subito senza strofinare. Metti amido di mais o talco, lascia tutta la notte e spazzola piano. Niente acqua né detersivo per piatti. Per le macchie vecchie meglio una lavanderia per pelle.
+> -
+# Tipp
+
+5687 Chi ha scalato per primo il Monte Bianco?
+~ prima ascensione del monte bianco
+= Jacques Balmat e il medico Michel-Gabriel Paccard, l'8 agosto 1786. È considerato l'inizio dell'alpinismo.
+> -
+# Environment & Society Portal | https://www.environmentandsociety.org/tools/keywords/first-ascent-mount-blanc
+
+5688 Quanto costa vaccinare un gatto?
+~ prezzo vaccino gatto
+= Dipende dal veterinario e dalla città. Il primo anno costa di più, perché servono più dosi. Chiedi a due o tre ambulatori il prezzo totale, visita compresa.
+> -
+# Allianz | https://www.allianz.de/gesundheit/katzenversicherung/katze-impfung/
+
+5689 Contro cosa si vaccinano i gatti?
+~ quali vaccini servono al gatto
+= Tutti contro la panleucopenia e la rinotracheite (raffreddore del gatto). Se esce o viaggia, anche contro la rabbia e spesso la leucemia.
+> -
+# Verivox | https://www.verivox.de/tierhalterhaftpflicht/ratgeber/katzen-impfen-pflichten-und-kosten-1119499/
+
+5690 Quante arance si possono mangiare al giorno?
+~ quanti mandarini al giorno
+= Da una a tre al giorno vanno bene per quasi tutti. Di più, l'acido può dare fastidio a stomaco e denti. Meglio il frutto intero che solo il succo.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5691 I mandarini sono più sani delle arance?
+~ mandarini o arance
+= Sono sani tutti e due. L'arancia ha più vitamina C e un po' più fibre, il mandarino più vitamina A. Scegli quello che ti piace di più.
+> -
+# Healthline | https://www.healthline.com/nutrition/tangerine-vs-orange
+
+5692 Il singhiozzo è pericoloso?
+~ singhiozzo che non passa
+= Quasi mai, di solito passa in pochi minuti. Se dura più di due giorni o torna di continuo, vai dal medico. Con paralisi, difficoltà a parlare o forte mal di testa chiama subito i soccorsi.
+> -
+# Cleveland Clinic | https://my.clevelandclinic.org/health/symptoms/17672-hiccups
+
+5693 Cos'altro ha inventato Edison?
+~ invenzioni di edison
+= Soprattutto il fonografo nel 1877, il primo a registrare e riprodurre suoni. Poi una delle prime cineprese, un microfono migliore per il telefono e una batteria. Aveva 1.093 brevetti negli USA.
+> -
+# Library of Congress | https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/biography/
