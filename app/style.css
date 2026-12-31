@@ -437,6 +437,8 @@ button.tcard { cursor: pointer; }
 .chat .b .ask-no button:hover, .chat .b .ask-no button:focus-visible { opacity: 1; }
 .chat .b .ask-no button[aria-pressed="true"] { color: var(--brand, #4f46e5); opacity: 1; }
 .chat .b .ask-no svg { width: 16px; height: 16px; }
+.chat .b .ask-ja { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 2px; }
+.chat .b .ask-ja .btn { width: auto; margin: 0; padding: 9px 14px; font-size: 14.5px; white-space: normal; text-align: left; }
 .chat .b .ask-add { margin: 10px 0 2px; padding: 9px 14px; font-size: 14.5px; white-space: normal; }
 .chat-status { min-height: 18px; margin: 0 0 6px; color: var(--muted); font-size: 13px; line-height: 1.35; text-align: center; }
 .chatform { align-items: center; margin-top: 2px; }

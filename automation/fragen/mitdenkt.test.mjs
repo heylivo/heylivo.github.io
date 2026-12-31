@@ -1,0 +1,51 @@
+// "Der mitdenkt" (app/mitdenkt.js): Gespräche ohne Browser, mit den Demo-Einträgen + Zahnarzt morgen 14 Uhr + Friseur in 6 Tagen 11 Uhr.
+// node automation/fragen/mitdenkt.test.mjs - jede Zeile: [Satz, was in der Antwort stehen muss ("" = Livo antwortet wie bisher)], Listen = ein Gespräch
+import fs from "fs"; import vm from "vm";
+const R = new URL("../..", import.meta.url).pathname.replace(/^\/([A-Z]:)/, "$1").replace(/\/$/, ""), lang = "de";
+const store={};
+function el(){const o={style:{},classList:{add(){},remove(){},toggle(){},contains(){return false}},dataset:{},children:[],elements:{},textContent:"",isConnected:true,appendChild(x){return x},setAttribute(){},getAttribute(){return null},removeAttribute(){},addEventListener(){},querySelector(){return null},querySelectorAll(){return []},hidden:true,focus(){},remove(){}};o.parentNode={className:"",removeChild(){},appendChild(){}};return o}
+const heard=el();
+const doc={...el(),body:el(),documentElement:el(),head:el(),createElement:el,getElementById:id=>id==="heard"?heard:el(),addEventListener(){},readyState:"complete",hidden:false,cookie:"",title:""};
+const W={console,setTimeout:(f,t)=>setTimeout(f,Math.min(t||0,1)),clearTimeout,setInterval(){},clearInterval(){},document:doc,navigator:{language:lang,languages:[lang],userAgent:"node",webdriver:true},location:{search:"?demo=1&lang="+lang,href:"http://x/app/?demo=1",origin:"http://x",hostname:"x",pathname:"/app/",hash:""},localStorage:{getItem:k=>store[k]??null,setItem(k,v){store[k]=String(v)},removeItem(k){delete store[k]}},history:{replaceState(){}},Intl,URL,URLSearchParams,fetch:()=>Promise.reject(new Error("x")),addEventListener(){},matchMedia:()=>({matches:false,addEventListener(){}}),requestAnimationFrame(){},scrollTo(){},alert(){},confirm:()=>true,sessionStorage:{getItem:()=>null,setItem(){},removeItem(){}},caches:{open:()=>Promise.reject(0),delete(){return Promise.resolve()}},Request:class{},Response:class{},Blob,crypto,TextEncoder};
+W.window=W;W.self=W;W.globalThis=W;vm.createContext(W);
+const html=fs.readFileSync(R+"/app/index.html","utf8");
+for(const m of html.matchAll(/<script src="([^"?]+)[^"]*"/g)){const p=m[1];if(/^http|figur|push|account|ref\.js|ml\.js/.test(p))continue;let c;try{c=fs.readFileSync(R+"/app/"+p,"utf8")}catch{continue}
+ try{vm.runInContext(c,W,{filename:p})}catch(e){if(process.env.V)console.log("!",p,e.message)}}
+vm.runInContext(`LANG="${lang}";pushState="on";userEmail="";try{LOCALE=LOCALES["${lang}"]||LANG}catch(e){};askMode=true;DEMO=true;toast=function(x){console.log("TOAST",x)};render=function(){};livoSay=function(){};`,W);
+
+const SPEICHERN = "Soll ich das speichern?", DA = "gespeichert";
+const G = [
+  [["Ich muss nächste Woche zum Arzt.", "Soll ich daraus einen Termin machen?"], ["ja", "An welchem Tag"], ["Dienstag um 9", "um 9 Uhr. " + SPEICHERN], ["nein, um 11", "um 11 Uhr. " + SPEICHERN], ["ja", DA], ["rückgängig", "Rückgängig gemacht"]],
+  [["Ich muss meinen Reisepass erneuern", "Soll ich dich daran erinnern?"], ["ja", "Wann soll ich dich erinnern?"], ["in 3 Tagen", "Reisepass erneuern am"], ["ja", DA]],
+  [["Ich darf die Rechnung nicht vergessen", "erinnern?"], ["Nein, danke", "Alles klar."]],
+  [["Erinnere mich morgen an den Müll", "Müll morgen. " + SPEICHERN], ["ja", DA]],
+  [["Neuer Termin", "Was steht an"], ["Zahnarzt", "An welchem Tag"], ["in 4 Tagen", "Um wie viel Uhr?"], ["9 Uhr 30", "um 9:30. " + SPEICHERN], ["Abbrechen", "ich speichere nichts"]],
+  [["Ich habe morgen eine Prüfung", "Prüfung morgen?"], ["ohne Uhrzeit", SPEICHERN], ["ja", DA]],
+  [["Ich kann morgen nicht zum Zahnarzt.", "Zahnarzt um 14 Uhr. Soll ich das verschieben?"], ["Verschieben", "Auf welchen Tag"], ["in 5 Tagen um 10 Uhr", "um 10 Uhr. Soll ich das so ändern?"], ["Ja, speichern", "Erledigt: Zahnarzt"], ["Rückgängig", "Rückgängig gemacht"]],
+  [["Ich schaffe es morgen nicht", "Soll ich das verschieben?"], ["Termin behalten", "es bleibt"]],
+  [["Verschiebe den Friseur auf 13 Uhr", "um 13 Uhr. Soll ich das so ändern?"], ["ja", "Erledigt"]],
+  [["Der Termin wurde abgesagt", "Welchen Termin meinst du?"], ["der Friseur", "löschen?"], ["ja", "Gelöscht: Friseur"], ["rückgängig", "Rückgängig gemacht"]],
+  [["Der Zahnarzt hat abgesagt", "löschen?"], ["behalten", "es bleibt"]],
+  [["Ich habe die Rechnung bezahlt", "erledigt markieren?"], ["ja", "erledigt"]],
+  [["Mein TÜV läuft bald ab", "Stimmt das noch?"], ["ja, stimmt", "rechtzeitig"]],
+  [["Ich muss nächste Woche zum Arzt", "Termin machen?"], ["Bin ich gegen eine Tierhaarallergie machtlos?", ""]],
+  [["Ich kann morgen nicht zum Zahnarzt", "verschieben?"], ["Hilft Zwiebel gegen eine Ohrenentzündung", ""]],
+  [["Ich muss nächste Woche zum Arzt", "Termin machen?"], ["Wie wird das Wetter morgen?", ""]],
+  ...["Ich kann heute nicht schlafen", "Ich muss dauernd niesen", "Ich habe Hunger", "Wann muss ich zum Zahnarzt?", "Lösche alle Termine", "Wie lösche ich einen Termin?", "Ich habe morgen frei", "Ich habe jeden Montag Fitness", "danke", "nein",
+    "Der Strom ist ausgefallen", "Internet ausgefallen", "Boden verlegen", "Die Milch ist abgelaufen", "Ich möchte kündigen", "Ich will ein Auto kaufen", "Diese Hose passt mir nicht mehr", "Lösche mein Konto", "Ich muss morgen arbeiten", "Kann ich Termine verschieben?"].map(q => [[q, ""]])
+];
+let n = 0, falsch = 0;
+for (const g of G) {
+  vm.runInContext(`livoMit.vergiss();window.livoLast={t:"x"};window.livoItem=null;seedDemo();
+    items.push({id:"z1",tpl:"arzttermin",title:"Zahnarzt",due:toISO(addDays(today(),1)),time:"14:00",every:0,everyDays:0,from:"due",lead:1,renew:false});
+    items.push({id:"z2",tpl:"eigene",title:"Friseur",due:toISO(addDays(today(),6)),time:"11:00",timeEnd:"12:00",every:0,everyDays:0,from:"due",lead:1,renew:false});`, W);
+  for (const [q, soll] of g) {
+    W.__q = q; heard.textContent = "";
+    let a = vm.runInContext("livoMit.antwort(__q)", W);
+    if (a && /…$/.test(a)) { await new Promise(r => setTimeout(r, 15)); a = heard.textContent; }
+    n++;
+    if (soll ? !a || a.indexOf(soll) < 0 : a != null) { falsch++; console.log("FALSCH: " + q + " => " + a + "  (soll: " + (soll || "wie bisher") + ")"); }
+  }
+}
+console.log("Mitdenkt: " + (n - falsch) + " von " + n + " richtig");
+process.exit(falsch ? 1 : 0);

@@ -453,7 +453,8 @@
   var voiced = 0; // hat diese Antwort das Sprechen gestartet? Wenn nicht, holt livoAnswer es nach
   var hush = null, saidIn = {}; // saidIn: Sprache der Antwort (Frage in einer anderen Sprache der App)
   function speak(onBlocked, given, onDone) {
-    if (hush) { hush.t = given; return; } // answerBest probiert noch, gesprochen wird erst die Antwort
+    if (hush) { hush.t = given; return; }
+    var plus = given && mitPlus(); if (plus && given.slice(-plus.length) !== plus) given += plus; // answerBest probiert noch, gesprochen wird erst die Antwort
     voiced = 1;
     stopAll();
     var text = given || greetingText(), read = !given, my = gen, done = false, asked = false;
@@ -1092,7 +1093,8 @@
   function simple(text) { return plain(String(text).replace(/[’`´]/g, "'")).replace(/[.,!¡¿?;:"„“”«»()]/g, " ").replace(/\s+/g, " ").trim(); }
   // Wetterfragen (weather.js) brauchen das Internet: sofort "Ich schaue nach …", die Antwort kommt nach. Kommt inzwischen eine
   // neue Frage oder ist das Fenster zu, verfällt sie. spoken = gesprochen gefragt (dann hört Livo nach einer Rückfrage zu).
-  var askNo = 0;
+  var askNo = 0, mitAn = false; // mitAn: hinter einer Wissensantwort darf ein Angebot stehen (mitdenkt.js)
+  function mitPlus() { return mitAn && kind === "katalog" && !window.livoGuess ? livoMit.zusatz(window.livoOffer) : ""; }
   // Rückfragen (seit 21.12.2026): "Was habe ich morgen?" -> "Und am Sonntag?", "Wird es morgen regnen?" -> "Und in Athen?",
   // "Habe ich am Samstag um 18 Uhr frei?" -> "Und um 20 Uhr?". Eine kurze Rückfrage (höchstens 4 Wörter nach "und") mit Tag,
   // Uhrzeit oder Ort ersetzt genau diesen Teil der letzten Frage, alles andere bleibt. Ohne Tag, Uhrzeit oder Ort
@@ -1172,7 +1174,20 @@
     if (window.livoLern) livoLern.ask(text);
     if (window.livoKatalog && livoKatalog.now) livoKatalog.now(text);
     voiced = 0;
-    var r = answerBest(text, force, spoken);
+    // "Der mitdenkt" (mitdenkt.js): Termine im Gespräch anlegen, verschieben, absagen - oder ein Angebot unter der Wissensantwort
+    window.livoKnoepfe = null; mitAn = false;
+    var mit = force && askMode && window.livoMit ? livoMit.antwort(text) : null, r;
+    if (mit) {
+      ++askNo; kind = "item"; window.livoGuess = window.livoOffer = window.livoSource = null; window.livoGo = null;
+      window.livoLast = { q: text, t: mit, kind: kind, at: Date.now(), n: askNo, offer: null, src: null, entry: null };
+      if (!/…$/.test(mit)) speak(null, mit);
+      return mit;
+    }
+    mitAn = force && askMode && !!window.livoMit;
+    r = answerBest(text, force, spoken);
+    var plus = r && mitPlus();
+    if (plus) { r += plus; livoMit.angebot(window.livoOffer); window.livoOffer = null; }
+    mitAn = false;
     // Keine Antwort bleibt stumm (28.12.2026): "Hauptstadt von Spanien" stand nur da. "Ich schaue nach …" spricht später selbst
     if (force && askMode && r && !voiced && !/…$/.test(r)) speak(null, r);
     // Für "Um wie viel Uhr?", "Was brauche ich dafür?" (termin.js): die Frist aus dieser Antwort merken, bei einem anderen Thema vergessen

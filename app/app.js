@@ -1014,6 +1014,26 @@ function listen(prompt, again) {
   try { round(); } catch (e) { rec = null; listening = null; paintMics(); if (chat) chatStatus(""); }
 }
 
+// Kleine Knöpfe unter einer Rückfrage von "Der mitdenkt" (mitdenkt.js): [[Beschriftung, was damit gesagt wird]]. Nur unter der neuesten Rückfrage.
+function livoKnopfReihe(blase, liste) {
+  [].forEach.call(document.querySelectorAll("#chat .ask-ja"), function (x) { x.parentNode.removeChild(x); });
+  if (!blase || !liste || !liste.length) return;
+  var reihe = document.createElement("span");
+  reihe.className = "ask-ja";
+  liste.forEach(function (k, i) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "btn" + (i || liste.length > 3 ? " light" : ""); b.textContent = k[0];
+    b.addEventListener("click", function () {
+      var laut = askedAloud;
+      if (typeof livoStop === "function") livoStop();
+      stopListening(); chatDropDraft(); paintMics();
+      understand(k[1], laut);
+    });
+    reihe.appendChild(b);
+  });
+  blase.appendChild(reihe);
+  chatScroll();
+}
 function understand(text, spoken, waited) {
   if (askMode) { text = heardApp(text); if (window.livoAlltag) text = livoAlltag.klar(text); } // auch getippt oder über das Mikrofon der Tastatur, und wenn die App in einer anderen Sprache steht
   var full = pendingSaid ? pendingSaid + " " + text : text;
@@ -1044,6 +1064,7 @@ function understand(text, spoken, waited) {
     if (chat) { chatStatus(""); chatMe(full); }
     var heard = chat ? chatLivo("") : prev;
     window.livoGo = null;
+    livoKnopfReihe(null);
     var answer = typeof livoAnswer === "function" ? livoAnswer(full, true, spoken) : "";
     if (chat && !answer && heard && !heard.textContent) { // keine Antwort: leere Blase weg, die vorige bleibt die aktuelle
       heard.parentNode.parentNode.removeChild(heard.parentNode);
@@ -1084,6 +1105,8 @@ function understand(text, spoken, waited) {
       b.addEventListener("click", openOffer);
       heard.appendChild(b);
     }
+    var knoepfe = window.livoKnoepfe; window.livoKnoepfe = null;
+    if (answer && heard && knoepfe && knoepfe.length) { livoKnopfReihe(heard, knoepfe); return; }
     if (answer && heard && chat && window.livoThumb) { livoThumb(heard); chatScroll(); } // Daumen runter (lernen.js)
     return;
   }
