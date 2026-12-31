@@ -115,12 +115,15 @@
   function greetingText(E) {
     var hello = hi(new Date().getHours());
     var due = dueItems();
+    if (E) { // laufender Urlaub steht für sich, alles andere nach der Einleitung
+      var trip = due.filter(function (it) { return /^(reise|urlaubstage)$/.test(it.tpl) && status(it).running; });
+      if (trip.length) { hello += "\n" + E[2]; due = due.filter(function (it) { return trip.indexOf(it) < 0; }); if (!due.length) return hello; }
+    }
     if (!due.length) return hello + (E ? "\n" : " ") + t("today.good") + " " + t("today.goodText");
     var shown = shownOf(due.length);
     var parts = due.slice(0, shown).map(function (it) {
       // "Arzttermin – Zahnarzt": statt Gedankenstrich eine kurze Sprechpause (Komma)
       var title = spokenTitle(it).replace(/\s+[–—-]\s+/g, ", ").replace(/[.:;!?]+$/, "");
-      if (E && it.tpl === "reise" && status(it).running) return E[2];
       return title + " " + whenSpoken(it);
     });
     var rest = due.length - shown;
@@ -131,24 +134,24 @@
 
   // "Frag Livo" beginnt mit dem Überblick (name.js intro): "Hallo George! Das steht an: Zahnarzt morgen. Kann ich dir bei etwas helfen? …"
   // Ohne eigene Einträge "" - dann stellt sich Livo vor (ask.intro)
-  // Wortlaut seit 31.12.2026 nach dem Wunsch des Nutzers: "Guten Morgen, George! / Das steht gerade an: Dein Urlaub läuft. // Hast du neue Termine …?"
-  // ELSE = [Einleitung, Schluss, laufender Urlaub]
+  // Wortlaut nach dem Wunsch des Nutzers (31.12.2026, zweite Fassung): "Guten Morgen, George! / Dein Urlaub läuft gerade. / Gibt es etwas Neues zu planen …?"
+  // ELSE = [Einleitung, Schluss, laufender Urlaub als eigener Satz]
   var ELSE = {
-    de: ["Das steht gerade an:", "Hast du neue Termine, Erinnerungen oder möchtest du etwas ändern?\nIch bin für dich da!", "Dein Urlaub läuft"],
-    en: ["Coming up right now:", "Do you have new appointments or reminders, or would you like to change something?\nI'm here for you!", "You're on vacation"],
-    el: ["Αυτά έρχονται τώρα:", "Έχεις νέα ραντεβού ή υπενθυμίσεις, ή θέλεις να αλλάξεις κάτι;\nΕίμαι εδώ για σένα!", "Είσαι σε διακοπές"],
-    es: ["Esto es lo que viene ahora:", "¿Tienes nuevas citas o recordatorios, o quieres cambiar algo?\n¡Estoy aquí para ti!", "Estás de vacaciones"],
-    fr: ["Voici ce qui arrive :", "Avez-vous de nouveaux rendez-vous ou rappels, ou souhaitez-vous modifier quelque chose ?\nJe suis là pour vous !", "Vous êtes en vacances"],
-    it: ["Ecco cosa c'è in arrivo:", "Hai nuovi appuntamenti o promemoria, o vuoi cambiare qualcosa?\nSono qui per te!", "Sei in vacanza"],
-    nl: ["Dit staat er nu op de planning:", "Heb je nieuwe afspraken of herinneringen, of wil je iets wijzigen?\nIk ben er voor je!", "Je hebt vakantie"],
-    pl: ["Oto co nadchodzi:", "Masz nowe terminy lub przypomnienia, a może chcesz coś zmienić?\nJestem tu dla ciebie!", "Masz urlop"],
-    pt: ["Isto é o que está para breve:", "Tem novos compromissos ou lembretes, ou quer alterar alguma coisa?\nEstou aqui para ajudar!", "Está de férias"],
-    tr: ["Şu an sırada olanlar:", "Yeni randevuların veya hatırlatmaların var mı, ya da bir şeyi değiştirmek ister misin?\nSenin için buradayım!", "Tatildesin"]
+    de: ["Das steht gerade an:", "Gibt es etwas Neues zu planen oder möchtest du einen bestehenden Termin verschieben, ändern oder löschen?\nSag mir einfach Bescheid!", "Dein Urlaub läuft gerade."],
+    en: ["Coming up right now:", "Is there anything new to plan, or would you like to move, change or delete an existing appointment?\nJust let me know!", "You're on vacation right now."],
+    el: ["Αυτά έρχονται τώρα:", "Υπάρχει κάτι καινούργιο να οργανώσουμε ή θέλεις να μεταφέρεις, να αλλάξεις ή να διαγράψεις κάποιο ραντεβού;\nΠες μου απλώς!", "Είσαι σε διακοπές αυτή τη στιγμή."],
+    es: ["Esto es lo que viene ahora:", "¿Hay algo nuevo que planear, o quieres mover, cambiar o borrar una cita que ya tienes?\n¡Solo dímelo!", "Ahora mismo estás de vacaciones."],
+    fr: ["Voici ce qui arrive :", "Y a-t-il quelque chose de nouveau à prévoir, ou souhaitez-vous déplacer, modifier ou supprimer un rendez-vous existant ?\nDites-le-moi simplement !", "Vous êtes en vacances en ce moment."],
+    it: ["Ecco cosa c'è in arrivo:", "C'è qualcosa di nuovo da programmare o vuoi spostare, modificare o eliminare un appuntamento già fissato?\nBasta dirmelo!", "In questo momento sei in vacanza."],
+    nl: ["Dit staat er nu op de planning:", "Is er iets nieuws te plannen, of wil je een bestaande afspraak verzetten, wijzigen of verwijderen?\nLaat het me gewoon weten!", "Je hebt nu vakantie."],
+    pl: ["Oto co nadchodzi:", "Jest coś nowego do zaplanowania, a może chcesz przełożyć, zmienić lub usunąć istniejący termin?\nPo prostu daj mi znać!", "Masz teraz urlop."],
+    pt: ["Isto é o que está para breve:", "Há algo novo para planear, ou quer adiar, alterar ou eliminar um compromisso já marcado?\nÉ só dizer!", "Neste momento está de férias."],
+    tr: ["Şu an sırada olanlar:", "Planlanacak yeni bir şey var mı, yoksa mevcut bir randevuyu ertelemek, değiştirmek ya da silmek mi istersin?\nBana söylemen yeterli!", "Şu anda tatildesin."]
   };
   window.livoGlance = function () {
     if (!items.length || (typeof canEdit === "function" && !canEdit())) return "";
     var E = ELSE[LANG] || ELSE.en;
-    return greetingText(E) + "\n\n" + E[1];
+    return greetingText(E) + "\n" + E[1];
   };
 
   // Livo spricht mit einer Frauenstimme - in jeder Sprache. Das Geschlecht verrät der Browser nicht, nur der Name der Stimme.
@@ -1274,9 +1277,17 @@
         var sync = /^(katalog|wissen|calc|land|fact|about|own|plan)$/, a = probe(two[0]), ok = !missed(a) && sync.test(kind) && !/…$/.test(a), b = "";
         if (ok) {
           window.livoLast = { q: two[0], t: a, kind: kind, at: Date.now(), n: askNo };
-          ok = V.second(two[0], two[1]).some(function (q) { b = probe(q); if (missed(b) && window.livoKatalog && livoKatalog.close) { var c = livoKatalog.close(q); if (c) { b = c; kind = "katalog"; window.livoGuess = null; } } return !missed(b) && sync.test(kind) && !/…$/.test(b) && b !== a; });
+          // "Welcher Berg ist der höchste in Deutschland und wie hoch ist er?": "er" meint die erste Antwort (seit 31.12.2026, vorher kam der Mount Everest dazu)
+          var pron = { de: /(^| )(er|sie|es|ihn|ihm|ihr)$/, en: /(^| )(he|she|it)$/ }[LANG], th2 = null;
+          if (pron && pron.test(simple(two[1]).replace(/[?.! ]+$/, "")) && window.livoFaden) {
+            var top0 = window.livoTopic; window.livoTopic = window.livoLast;
+            try { th2 = livoFaden.antwort(two[1], two[1], function (q, kinds) { var x = probe(q); return !missed(x) && kinds.test(kind) ? x : ""; }); } catch (e) { th2 = null; }
+            window.livoTopic = top0;
+          }
+          if (th2 && th2.t) { var nums = th2.t.match(/\d[\d.,]*\d|\d/g) || []; b = nums.length && nums.every(function (x) { return a.indexOf(x) >= 0; }) ? "" : th2.t; ok = true; }
+          else ok = V.second(two[0], two[1]).some(function (q) { b = probe(q); if (missed(b) && window.livoKatalog && livoKatalog.close) { var c = livoKatalog.close(q); if (c) { b = c; kind = "katalog"; window.livoGuess = null; } } return !missed(b) && sync.test(kind) && !/…$/.test(b) && b !== a; });
         }
-        if (ok) { kind = "katalog"; window.livoOffer = window.livoSource = window.livoEntry = null; a += (/[.!?]$/.test(a) ? " " : ". ") + b; speak(null, a); return a; }
+        if (ok) { kind = "katalog"; window.livoOffer = window.livoSource = window.livoEntry = null; if (b) a += (/[.!?]$/.test(a) ? " " : ". ") + b; speak(null, a); return a; }
         lastAsk = ask0; ++askNo; // eine Antwort, die noch unterwegs ist, gilt nicht mehr
         if (window.livoPlaces && livoPlaces.clear) livoPlaces.clear();
       }

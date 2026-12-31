@@ -28,6 +28,8 @@
       erinnern: /erinner/,
       start: /^(ja )?((ich (hab|habe|hatte) )?(da )?(noch )?(einen|eine|was|etwas)? ?neue[nsr]? (termin|erinnerung|termine|erinnerungen|frist)|(neuer |neue )?(termin|erinnerung) (eintragen|anlegen|hinzufugen|erstellen|speichern)|ich (mochte|will|wurde gern|wurde gerne) (gern |gerne )?(einen|eine|was|etwas) ?(neuen |neue )?(termin|erinnerung)? ?(eintragen|anlegen|hinzufugen|erstellen|speichern|machen)|trag\S* (bitte )?(mir )?(bitte )?(einen|eine) (neuen |neue )?(termin|erinnerung) ein|erinner\S* mich( bitte)?( mal)?( an (was|etwas))?|(kannst|konntest) du mich (bitte )?(an (was|etwas) )?erinnern)( bitte)?$/,
       aendern: /^(ja )?ich (mochte|will|muss|wurde gern|wurde gerne) (gern |gerne )?(was|etwas|einen termin|meinen termin|eine erinnerung|den termin) (andern|verschieben|verlegen)$|^(einen )?termin (verschieben|andern|verlegen)$/,
+      // kurze Antworten auf die Begrüßung "Gibt es etwas Neues zu planen oder möchtest du … verschieben, ändern oder löschen?"
+      kurzUm: /^(ja )?(bitte )?(einen termin |termin |was |etwas )?(verschieben|andern|verlegen)( bitte)?$/, kurzWeg: /^(ja )?(bitte )?(ich (mochte|will|muss) )?(einen termin |termin |was |etwas )?loschen( bitte)?$/, kurzNeu: /^(ja )?(bitte )?(ich (mochte|will) )?(es gibt )?(was |etwas |einen termin |einen neuen termin )?(neues|neue|neu|planen|neues planen|eintragen)( bitte)?$/,
       ich: /^(und |also |ach |oh |ah |mist |livo |hallo |leider |ubrigens )*((ich|wir) (muss|mussen|hab|habe|haben|soll|sollen|sollte|gehe|gehen|treffe|treffen|fahre|fahren|fliege|fliegen|bekomme|bekommen|kriege)|(\S+ ){1,6}(muss|mussen|hab|habe|haben|soll|sollte|gehe|treffe|fahre|fliege|bekomme|kriege) (ich|wir)) /,
       frei: /(^| )(frei|hunger|durst|angst|lust|schmerzen|\S*schmerzen|fieber|geschlafen|gegessen|getrunken|langeweile|nichts|geburtstag|zeit|gestern|fruher|seit|damals|immer|oft|manchmal|standig|dauernd|jeden|jede|jedes|weinen|lachen|niesen|husten|kotzen|spucken|arbeiten|aufstehen|pinkeln|pipi|klo|toilette|sterben)( |$)/,
       muss: /^(und |also |ach |oh |livo |ubrigens )*(ich|wir) (muss|mussen|sollte|sollten) /,
@@ -397,7 +399,9 @@
     // Begrüßung "Hast du neue Termine …?" - "Ja"
     if (S.ja.test(q) && /^ja/.test(q) && !window.livoLast) return neu("termin", "", null, text);
     if (S.start.test(q)) return neu(S.erinnern.test(q) ? "erinnern" : "termin", "", null, text);
-    if (S.aendern.test(q)) { f = kommende(); return f.length ? wahl(f, "um") : sag(T.nichts); }
+    if (S.kurzNeu.test(q)) return neu("termin", "", null, text);
+    if (S.kurzWeg.test(q)) { f = kommende(); return f.length ? wahl(f, "weg") : sag(T.nichts); }
+    if (S.aendern.test(q) || S.kurzUm.test(q)) { f = kommende(); return f.length ? wahl(f, "um") : sag(T.nichts); }
     if (S.frage.test(q) && !/^(kannst|konntest) du /.test(q)) return null; // eine echte Frage
     if (S.vorher.test(q) && v) {
       m = S.vorher.exec(q); var z = S.zahlen[m[4]] || +m[4] || 1, nt = /woche/.test(m[5]) ? z * 7 : z, nn = nt === 1 ? T.tage[0] : fill(T.tage[1], { n: nt });
