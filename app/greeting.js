@@ -69,9 +69,8 @@
   function hi(hour) {
     var h = say().hi[hour >= 5 && hour < 12 ? 0 : hour >= 12 && hour < 18 ? 1 : hour >= 18 && hour < 22 ? 2 : 3], n = "";
     try { n = window.livoName && livoName.call ? livoName.call() : ""; } catch (e) { n = ""; }
-    // Griechisch und Deutsch ohne Zeichen zwischen Gruß und Name: "Γεια σου Γιώργο!", "Guten Morgen George!" (23.12.2026) -
-    // beim Komma machte die Stimme eine Pause, das klang abgehackt bzw. langgezogen (Griechisch vorher "Γεια σου! Γιώργο!")
-    if (n && (LANG === "el" || LANG === "de")) return h.replace(/!$/, "") + " " + n + "!";
+    // Geschrieben mit Komma ("Guten Morgen, George!", Wunsch vom 31.12.2026). Gesprochen auf Deutsch und Griechisch ohne: Dort machte die
+    // Stimme beim Komma eine Pause (23.12.2026) - sayable() nimmt es heraus.
     return n ? h.replace(/(\s?)!$/, ", " + n + "$1!") : h;
   }
   // "09:30" -> "um 9:30", "10:00" -> "um 10 Uhr", englisch "at 2:30 p.m." / "at 2 p.m."
@@ -112,31 +111,44 @@
 
   function dueItems() { return sortedItems().filter(function (it) { return status(it).days <= 7; }); }
 
-  function greetingText() {
+  // E: die Begrüßung in "Frag Livo" (ELSE) - eigene Einleitung, jede Aussage in einer Zeile, laufender Urlaub als Satz
+  function greetingText(E) {
     var hello = hi(new Date().getHours());
     var due = dueItems();
-    if (!due.length) return hello + " " + t("today.good") + " " + t("today.goodText");
+    if (!due.length) return hello + (E ? "\n" : " ") + t("today.good") + " " + t("today.goodText");
     var shown = shownOf(due.length);
     var parts = due.slice(0, shown).map(function (it) {
       // "Arzttermin – Zahnarzt": statt Gedankenstrich eine kurze Sprechpause (Komma)
       var title = spokenTitle(it).replace(/\s+[–—-]\s+/g, ", ").replace(/[.:;!?]+$/, "");
+      if (E && it.tpl === "reise" && status(it).running) return E[2];
       return title + " " + whenSpoken(it);
     });
     var rest = due.length - shown;
     if (rest > 0) parts.push(moreText(rest));
     var list = listText(parts);
-    return hello + " " + say().intro + " " + list + (/[.!?]$/.test(list) ? "" : "."); // "… at 9 a.m." ohne zweiten Punkt
+    return hello + (E ? "\n" + E[0] : " " + say().intro) + " " + list + (/[.!?]$/.test(list) ? "" : "."); // "… at 9 a.m." ohne zweiten Punkt
   }
 
   // "Frag Livo" beginnt mit dem Überblick (name.js intro): "Hallo George! Das steht an: Zahnarzt morgen. Kann ich dir bei etwas helfen? …"
   // Ohne eigene Einträge "" - dann stellt sich Livo vor (ask.intro)
-  // Schluss seit 29.12.2026 nach dem Wunsch des Nutzers: "Kann ich dir bei etwas helfen? Frag mich einfach!"
-  var ELSE = { de: "Kann ich dir bei etwas helfen? Frag mich einfach!", en: "Can I help you with anything? Just ask me!", el: "Μπορώ να σε βοηθήσω σε κάτι; Απλώς ρώτα με.", es: "¿Te puedo ayudar en algo? ¡Pregúntame!",
-    fr: "Puis-je vous aider ? Posez-moi vos questions !", it: "Posso aiutarti in qualcosa? Chiedimi pure!", nl: "Kan ik je ergens mee helpen? Vraag het me gewoon!", pl: "Czy mogę ci w czymś pomóc? Po prostu zapytaj!",
-    pt: "Posso ajudar em alguma coisa? Pergunte-me!", tr: "Sana bir konuda yardımcı olabilir miyim? Bana sorman yeterli!" };
+  // Wortlaut seit 31.12.2026 nach dem Wunsch des Nutzers: "Guten Morgen, George! / Das steht gerade an: Dein Urlaub läuft. // Hast du neue Termine …?"
+  // ELSE = [Einleitung, Schluss, laufender Urlaub]
+  var ELSE = {
+    de: ["Das steht gerade an:", "Hast du neue Termine, Erinnerungen oder möchtest du etwas ändern?\nIch bin für dich da!", "Dein Urlaub läuft"],
+    en: ["Coming up right now:", "Do you have new appointments or reminders, or would you like to change something?\nI'm here for you!", "You're on vacation"],
+    el: ["Αυτά έρχονται τώρα:", "Έχεις νέα ραντεβού ή υπενθυμίσεις, ή θέλεις να αλλάξεις κάτι;\nΕίμαι εδώ για σένα!", "Είσαι σε διακοπές"],
+    es: ["Esto es lo que viene ahora:", "¿Tienes nuevas citas o recordatorios, o quieres cambiar algo?\n¡Estoy aquí para ti!", "Estás de vacaciones"],
+    fr: ["Voici ce qui arrive :", "Avez-vous de nouveaux rendez-vous ou rappels, ou souhaitez-vous modifier quelque chose ?\nJe suis là pour vous !", "Vous êtes en vacances"],
+    it: ["Ecco cosa c'è in arrivo:", "Hai nuovi appuntamenti o promemoria, o vuoi cambiare qualcosa?\nSono qui per te!", "Sei in vacanza"],
+    nl: ["Dit staat er nu op de planning:", "Heb je nieuwe afspraken of herinneringen, of wil je iets wijzigen?\nIk ben er voor je!", "Je hebt vakantie"],
+    pl: ["Oto co nadchodzi:", "Masz nowe terminy lub przypomnienia, a może chcesz coś zmienić?\nJestem tu dla ciebie!", "Masz urlop"],
+    pt: ["Isto é o que está para breve:", "Tem novos compromissos ou lembretes, ou quer alterar alguma coisa?\nEstou aqui para ajudar!", "Está de férias"],
+    tr: ["Şu an sırada olanlar:", "Yeni randevuların veya hatırlatmaların var mı, ya da bir şeyi değiştirmek ister misin?\nSenin için buradayım!", "Tatildesin"]
+  };
   window.livoGlance = function () {
     if (!items.length || (typeof canEdit === "function" && !canEdit())) return "";
-    return greetingText() + "\n\n" + (ELSE[LANG] || ELSE.en);
+    var E = ELSE[LANG] || ELSE.en;
+    return greetingText(E) + "\n\n" + E[1];
   };
 
   // Livo spricht mit einer Frauenstimme - in jeder Sprache. Das Geschlecht verrät der Browser nicht, nur der Name der Stimme.
@@ -303,7 +315,33 @@
       return b + N1[+h] + "hundert" + (!n ? "" : n === 1 ? "eins" : n < 20 ? N1[n] : (n % 10 ? N1[n % 10] + "und" : "") + N10[Math.floor(n / 10) - 2]);
     });
   }
-  function sayable(text) { text = thousand(numberDot(year(String(text)))).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“”"»«]/g, "").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); // Anführungszeichen nie mitsprechen: „King of Pop“ klang wie "iKing" (Nutzer, 29.12.2026)
+  // "2.962 m" las die Stimme als Buchstaben "m" (Nutzer, 31.12.2026): Einheiten nach einer Zahl werden gesprochen als Wort - [Einzahl, Mehrzahl], Polnisch dazu
+  // [nach 2-4, nach Kommazahl]. Am Bildschirm bleibt die Abkürzung.
+  var UNIT = {
+    de: { m: "Meter", km: "Kilometer", cm: "Zentimeter", mm: "Millimeter", "km/h": "Kilometer pro Stunde", "m²": "Quadratmeter", "km²": "Quadratkilometer", "m³": "Kubikmeter", kg: "Kilogramm", g: "Gramm", mg: "Milligramm", ml: "Milliliter", l: "Liter" },
+    en: { m: "metre|metres", km: "kilometre|kilometres", cm: "centimetre|centimetres", mm: "millimetre|millimetres", "km/h": "kilometres per hour", "m²": "square metre|square metres", "km²": "square kilometre|square kilometres", "m³": "cubic metre|cubic metres", kg: "kilogram|kilograms", g: "gram|grams", mg: "milligram|milligrams", ml: "millilitre|millilitres", l: "litre|litres" },
+    el: { m: "μέτρο|μέτρα", "μ": "μέτρο|μέτρα", km: "χιλιόμετρο|χιλιόμετρα", "χλμ": "χιλιόμετρο|χιλιόμετρα", cm: "εκατοστό|εκατοστά", mm: "χιλιοστό|χιλιοστά", "km/h": "χιλιόμετρα την ώρα", "m²": "τετραγωνικό μέτρο|τετραγωνικά μέτρα", "km²": "τετραγωνικό χιλιόμετρο|τετραγωνικά χιλιόμετρα", "m³": "κυβικό μέτρο|κυβικά μέτρα", kg: "κιλό|κιλά", g: "γραμμάριο|γραμμάρια", mg: "χιλιοστόγραμμο|χιλιοστόγραμμα", ml: "μιλιλίτρ|μιλιλίτρ", l: "λίτρο|λίτρα" },
+    es: { m: "metro|metros", km: "kilómetro|kilómetros", cm: "centímetro|centímetros", mm: "milímetro|milímetros", "km/h": "kilómetros por hora", "m²": "metro cuadrado|metros cuadrados", "km²": "kilómetro cuadrado|kilómetros cuadrados", "m³": "metro cúbico|metros cúbicos", kg: "kilo|kilos", g: "gramo|gramos", mg: "miligramo|miligramos", ml: "mililitro|mililitros", l: "litro|litros" },
+    fr: { m: "mètre|mètres", km: "kilomètre|kilomètres", cm: "centimètre|centimètres", mm: "millimètre|millimètres", "km/h": "kilomètres par heure", "m²": "mètre carré|mètres carrés", "km²": "kilomètre carré|kilomètres carrés", "m³": "mètre cube|mètres cubes", kg: "kilo|kilos", g: "gramme|grammes", mg: "milligramme|milligrammes", ml: "millilitre|millilitres", l: "litre|litres" },
+    it: { m: "metro|metri", km: "chilometro|chilometri", cm: "centimetro|centimetri", mm: "millimetro|millimetri", "km/h": "chilometri all'ora", "m²": "metro quadrato|metri quadrati", "km²": "chilometro quadrato|chilometri quadrati", "m³": "metro cubo|metri cubi", kg: "chilo|chili", g: "grammo|grammi", mg: "milligrammo|milligrammi", ml: "millilitro|millilitri", l: "litro|litri" },
+    nl: { m: "meter", km: "kilometer", cm: "centimeter", mm: "millimeter", "km/h": "kilometer per uur", "m²": "vierkante meter", "km²": "vierkante kilometer", "m³": "kubieke meter", kg: "kilo", g: "gram", mg: "milligram", ml: "milliliter", l: "liter" },
+    pl: { m: "metr|metrów|metry|metra", km: "kilometr|kilometrów|kilometry|kilometra", cm: "centymetr|centymetrów|centymetry|centymetra", mm: "milimetr|milimetrów|milimetry|milimetra", "km/h": "kilometrów na godzinę", "m²": "metr kwadratowy|metrów kwadratowych|metry kwadratowe|metra kwadratowego", "km²": "kilometr kwadratowy|kilometrów kwadratowych|kilometry kwadratowe|kilometra kwadratowego", kg: "kilogram|kilogramów|kilogramy|kilograma", g: "gram|gramów|gramy|grama", mg: "miligram|miligramów|miligramy|miligrama", ml: "mililitr|mililitrów|mililitry|mililitra", l: "litr|litrów|litry|litra" },
+    pt: { m: "metro|metros", km: "quilómetro|quilómetros", cm: "centímetro|centímetros", mm: "milímetro|milímetros", "km/h": "quilómetros por hora", "m²": "metro quadrado|metros quadrados", "km²": "quilómetro quadrado|quilómetros quadrados", "m³": "metro cúbico|metros cúbicos", kg: "quilo|quilos", g: "grama|gramas", mg: "miligrama|miligramas", ml: "mililitro|mililitros", l: "litro|litros" },
+    tr: { m: "metre", km: "kilometre", cm: "santimetre", mm: "milimetre", "km/h": "kilometre bölü saat", "m²": "metrekare", "km²": "kilometrekare", "m³": "metreküp", kg: "kilogram", g: "gram", mg: "miligram", ml: "mililitre", l: "litre" }
+  };
+  function units(t) {
+    var U = UNIT[LANG];
+    if (LANG === "el") t = t.replace(/(\d ?)(μ|χλμ)\.(?=[,;:]| [\p{Ll}(])/gu, "$1$2"); // "2.917 μ. ψηλό": der Punkt der Abkürzung ist kein Satzende
+    return !U ? t : t.replace(/(\d+(?:[.,\u00a0 ]\d+)*)([ \u00a0\u202f]?)(km\/h|km²|m²|m³|km|cm|mm|kg|mg|ml|χλμ|μ|m|g|l)(?![\p{L}\d²³'’\/])/gu, function (a, z, s, u) {
+      if (!U[u] || (!s && /^[mgl]$/.test(u) && LANG === "en" && !/^\d+$/.test(z))) return a;
+      var f = U[u].split("|"), i = z === "1" || f.length < 2 ? 0 : 1;
+      if (LANG === "pl" && f.length > 2 && z !== "1") { var k = +z.replace(/[. \u00a0]/g, "").slice(-2) || 0; i = /,/.test(z) ? 3 : k % 10 >= 2 && k % 10 <= 4 && !(k >= 12 && k <= 14) ? 2 : 1; }
+      return z + " " + f[i];
+    });
+  }
+  // "Guten Morgen, George!" ohne Pause vor dem Namen (siehe hi)
+  function noPause(t) { return /^(de|el)$/.test(LANG) ? t.replace(/^(Guten Morgen|Hallo|Guten Abend|Καλημέρα|Γεια σου|Καλησπέρα), (?=[^\n!]{1,40}!)/, "$1 ") : t; }
+  function sayable(text) { text = thousand(numberDot(year(units(noPause(String(text)))))).replace(/(^|[^@\p{L}])heylivo(?!\p{L})/giu, "$1Hey Livo"); if (LANG === "de") return text.replace(/[„“”"»«]/g, "").replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Häj"); // Anführungszeichen nie mitsprechen: „King of Pop“ klang wie "iKing" (Nutzer, 29.12.2026)
     return LANG === "el" ? text.replace(/(^|[^\p{L}])Hey(?= Livo)/gu, "$1Χέι").replace(/Livo/g, "Λίβο").replace(/ρώτα με(?=\s*([.!]|$))/g, "ρώταμε") : text; }
   // read: "Vorlesen" - eigenes Tempo (READ_RATE), also eigene Ansage, auch im Gerät
   function cloudId(text, read) { return location.origin + "/livo-tts/" + LANG + (read ? "-read" : "") + "/" + encodeURIComponent(sayable(text)); }
