@@ -690,7 +690,7 @@ function openSheet(html) {
   stopListening();
   askMode = false;
   sheet.innerHTML = '<div class="grab"></div>' + html;
-  sheet.classList.remove("gefragt");
+  sheet.classList.remove("gefragt", "halb");
   sheet.hidden = false;
   sheetBg.hidden = false;
   document.body.classList.add("lock");
@@ -733,6 +733,7 @@ function showPicker() {
     html += catHead(c) + '<div class="tpls">' + list.map(tplBtn).join("") + '</div>';
   });
   openSheet(html + '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
+  sheet.classList.add("halb"); // am Handy nur halb hoch: darüber bleibt viel Platz zum Schließen
 }
 
 // Eigene Kategorie anlegen oder umbenennen: genau eine Kategorie mit einer Unterkategorie
