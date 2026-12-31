@@ -529,6 +529,15 @@ function occurrences(from, to) {
   });
   return map;
 }
+// Unten im Kalender, solange kein Tag gewählt ist: hier schließt OK den Kalender
+function yearHintHTML() {
+  return '<p class="muted">' + esc(t("year.hint")) + '</p><button type="button" class="btn light" data-act="close">OK</button>';
+}
+// OK bei einem gewählten Tag: nur den Tag schließen, der Kalender bleibt offen
+function closeYearDay() {
+  document.querySelectorAll(".yd.sel").forEach(function (b) { b.classList.remove("sel"); });
+  document.getElementById("ydetail").innerHTML = yearHintHTML();
+}
 function showYear() {
   var t0 = today(), todayIso = toISO(t0);
   // Testphase vorbei, kein Plus: Kalender nur verschwommen, darüber die Zahl der kommenden Fristen und das
@@ -590,8 +599,8 @@ function showYear() {
         '<button type="button" class="btn" data-act="plus">' + esc(t("year.lockBtn")) + '</button></div></div>' +
         '<div class="ydetail" id="ydetail"><button type="button" class="btn light" data-act="close">OK</button></div>'
       : '<div class="ymonths">' + months + '</div>' +
-        '<div class="ydetail" id="ydetail"><p class="muted">' + esc(t("year.hint")) + '</p>' +
-        '<button type="button" class="btn light" data-act="close">OK</button></div>'));
+        '<div class="ydetail" id="ydetail">' + yearHintHTML() + '</div>'));
+  sheet.classList.add("kal"); // am Handy oben Platz lassen, damit sich der Kalender leicht schließen lässt
   showYear.occ = occ;
   showYear.hol = hol;
   var pick = document.getElementById("yhol");
@@ -634,7 +643,11 @@ function showYearDay(iso) {
       ? '<ul class="yslots">' + slots.map(function (f) { return '<li>' + esc(t("year.freeSlot", { from: f[0], to: f[1] })) + '</li>'; }).join("") + '</ul>'
       : '<p class="muted">' + esc(t("year.noSlot", { from: DAY_FROM, to: DAY_TO })) + '</p>') : "") +
     (canEdit() && iso >= toISO(today()) ? '<button type="button" class="btn" data-act="yadd" data-id="' + iso + '" data-time="' + (timed.length && slots.length ? slots[0][0] : "") + '">' + esc(t("year.add")) + '</button>' : "") +
-    '<button type="button" class="btn light" data-act="close">OK</button>';
+    '<button type="button" class="btn light" data-act="ydayok">OK</button>';
+  box.scrollTop = 0;
+  // Der angetippte Tag soll über dem Kasten sichtbar bleiben
+  var under = btn ? btn.getBoundingClientRect().bottom + 8 - box.getBoundingClientRect().top : 0;
+  if (under > 0) sheet.scrollTop += under;
 }
 // Neue eigene Frist mit dem gewählten Tag als Datum
 // "+ Frist an diesem Tag": erst die ganze Auswahl, die gewählte Vorlage bekommt dann den Tag (und an einem
@@ -690,7 +703,7 @@ function openSheet(html) {
   stopListening();
   askMode = false;
   sheet.innerHTML = '<div class="grab"></div>' + html;
-  sheet.classList.remove("gefragt", "halb");
+  sheet.classList.remove("gefragt", "halb", "kal");
   sheet.hidden = false;
   sheetBg.hidden = false;
   document.body.classList.add("lock");
@@ -733,7 +746,7 @@ function showPicker() {
     html += catHead(c) + '<div class="tpls">' + list.map(tplBtn).join("") + '</div>';
   });
   openSheet(html + '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
-  sheet.classList.add("halb"); // am Handy nur halb hoch: darüber bleibt viel Platz zum Schließen
+  sheet.classList.add("halb"); // nur zwei Drittel hoch: darüber bleibt viel Platz zum Schließen
 }
 
 // Eigene Kategorie anlegen oder umbenennen: genau eine Kategorie mit einer Unterkategorie
@@ -2053,6 +2066,7 @@ document.addEventListener("click", function (e) {
   else if (act === "year") { yearShift = 0; showYear(); }
   else if (act === "ynav") { yearShift += +id; showYear(); }
   else if (act === "yday") showYearDay(id);
+  else if (act === "ydayok") closeYearDay();
   else if (act === "yadd") addOnDay(id, el.getAttribute("data-time"));
   else if (act === "account" || act === "signin") {
     // data-then="plus": nach dem Sichern bzw. Anmelden geht das Kauf-Fenster wieder auf
