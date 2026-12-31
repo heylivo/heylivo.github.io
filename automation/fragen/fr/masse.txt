@@ -65,7 +65,7 @@
 # Tipp
 
 317 Combien d’heures y a-t-il dans une semaine ?
-~ heures par semaine | nombre d’heures dans une semaine
+~ heures par semaine | nombre d’heures dans une semaine | combien d'heures dans une semaine
 = 168 heures, c’est-à-dire sept fois 24.
 > Faire le planning de la semaine | d7
 # Tipp

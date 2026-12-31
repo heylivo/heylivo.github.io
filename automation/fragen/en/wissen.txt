@@ -12729,7 +12729,7 @@
 # Childline | https://www.childline.org.uk
 
 5417 How much does a locksmith cost?
-~ locksmith price | locksmith cost | how much to open a locked door
+~ locksmith price | locksmith cost | how much to open a locked door | what does a locksmith cost
 = It depends on the time and the door, nights and weekends cost much more. Agree a total price on the phone, including the call-out. A door that is only pulled shut opens in minutes, without drilling.
 > -
 # Tipp
@@ -13865,5 +13865,113 @@
 5586 Is Mother's Day a public holiday?
 ~ do you get mother's day off | is mothers day a bank holiday
 = No, it's not a public holiday, but it's always on a Sunday in the UK and the USA.
+> -
+# Tipp
+
+5623 Which is healthier, butter or margarine?
+~ is margarine healthier than butter | is butter healthy | is margarine healthy
+= For your heart usually a soft spread made from vegetable oil, it has less saturated fat. Many people prefer the taste of butter, so just use a little. Both are high in calories.
+> -
+# British Heart Foundation | https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/ask-the-expert/margarine-vs-butter
+
+5624 Can you fry with butter or margarine?
+~ fry with butter | fry with margarine | can i fry in butter
+= Yes, on medium heat, for eggs or vegetables for example. On high heat butter browns quickly and burns. For searing use rapeseed or sunflower oil, or clarified butter.
+> -
+# Tipp
+
+5625 How tall was Napoleon?
+~ was napoleon short | napoleon height
+= About 1.68 to 1.70 metres, roughly 5 feet 6, which was quite normal back then. He is thought of as short because French inches were longer and English cartoons made fun of him.
+> -
+# History | https://www.history.com/news/napoleon-complex-short
+
+5626 How cold is it at the North Pole?
+~ temperature at the north pole | is the south pole colder than the north pole
+= On average about −40° in winter (the same in Celsius and Fahrenheit) and around 0 °C (32 °F) in summer. The South Pole is colder still: about −60 °C (−76 °F) in winter.
+> -
+# NASA | https://science.nasa.gov/kids/earth/which-pole-is-colder/
+
+5627 Do people live at the North Pole?
+~ who lives at the north pole | does anyone live at the north pole
+= Nobody lives there permanently, because there is only sea under the ice. But people do live around the Arctic, for example the Inuit. The animals include polar bears, seals and walruses.
+> -
+# Tipp
+
+5628 Which is healthier, an apple or a banana?
+~ apple or banana | is an apple healthier than a banana | which is healthier apple or banana
+= Both are healthy. The apple has less sugar and fewer calories, the banana keeps you full longer and gives you more potassium. Best to eat both in turn.
+> -
+# Tipp
+
+5629 Where can I see completed appointments?
+~ where do i see finished things | where are my done items | can i still see completed appointments
+= Completed appointments are no longer in the list. Anything that repeats stays there with its next date. If you need one again, just add it again.
+> -
+# Tipp
+
+5630 Does the other person need the app when I share an appointment?
+~ does my wife need the app too | does the recipient need heylivo
+= No. They get the appointment as a message and need neither the app nor an account. Anyone who wants their own reminders can create an account.
+> -
+# Tipp
+
+5631 Can I give notice on my flat by email?
+~ give notice by email | end my tenancy by email
+= Check your tenancy agreement first, it often says how to give notice. A signed letter is safest: keep a copy and proof that it was sent.
+> -
+# Tipp
+
+5632 How many people died on the Titanic?
+~ titanic deaths | titanic death toll
+= About 1,500. There were lifeboat places for only about half the people on board, and the water was freezing.
+> -
+# History | https://www.history.com/this-day-in-history/April-15/titanic-sinks
+
+5633 Why did the Titanic sink?
+~ titanic iceberg | cause of the titanic sinking
+= It hit an iceberg in the North Atlantic. Several compartments in the hull flooded, more than the ship could cope with. It went down in under three hours.
+> -
+# Royal Museums Greenwich | https://www.rmg.co.uk/discover/explore/rms-titanic-fact-sheet
+
+5634 Does warm milk help you sleep?
+~ warm milk before bed | milk and honey for sleep
+= It isn't firmly proven. But the calm evening ritual does many people good. Regular bedtimes and a dark, cool room matter more.
+> -
+# Sleep Foundation | https://www.sleepfoundation.org/nutrition/does-warm-milk-help-you-sleep
+
+5635 Are polar bears dangerous?
+~ do polar bears attack people | polar bear dangerous
+= Yes, they can kill people. But attacks are rare, and the bears are usually very hungry. Never approach a polar bear and keep far away.
+> -
+# USGS | https://www.usgs.gov/publications/polar-bear-attacks-humans-implications-a-changing-climate
+
+5636 Does insurance cover lost keys?
+~ lost key insurance | insurance for lost keys
+= Sometimes. Look for key cover in your home or car insurance, it's often an extra. If you rent, ask your landlord too. Keep the locksmith's receipt.
+> -
+# Tipp
+
+5637 Does a restart help when my phone is slow?
+~ restart phone helps | does restarting a phone help
+= Yes, often. A restart closes stuck apps and frees up memory. Once a week is enough. If it stays slow, free up storage and install updates.
+> -
+# Tipp
+
+5638 What can I delete from my phone?
+~ what can i delete to free up storage | what to delete on my phone
+= First apps you never use, duplicate photos and long videos, then old downloads and chat media. Back up important photos first and empty the bin at the end.
+> -
+# Tipp
+
+5639 Can I wear white to a wedding as a guest?
+~ white at a wedding | white dress as a wedding guest
+= Better not. White and cream belong to the bride, unless the couple ask for it. A white shirt with a suit is fine, of course.
+> -
+# Tipp
+
+5640 How long does a rainbow last?
+~ how long can you see a rainbow
+= Usually only a few minutes. It stays as long as the sun is low behind you and it's raining in front of you. Once the clouds move on, it's gone.
 > -
 # Tipp

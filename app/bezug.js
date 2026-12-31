@@ -151,7 +151,7 @@
     en: ["(?:what|which) (?:day|date)|what(?:'s| is) (?:the date|today's date)", "in \\S+ (?:days?|weeks?|months?|years?)", "\\S+ (?:days?|weeks?|months?|years?) ago", "tomorrow|yesterday", "what is the date {s}", "what date was {s}", "what day is {s}"],
     el: ["(?:τι|ποια) (?:μέρα|ημέρα|ημερομηνία)|πόσες του μηνός", "σε \\S+ (?:μέρ|ημέρ|εβδομάδ|μήν|χρόνι)\\S+", "πριν (?:από )?\\S+ (?:μέρ|ημέρ|εβδομάδ|μήν|χρόνι)\\S+", "αύριο|μεθαύριο|χθες|χτες", "τι ημερομηνία είναι {s}", "τι ημερομηνία ήταν {s}", "τι μέρα είναι {s}"],
     es: ["(?:qué (?:día|fecha)|a qué día|a cuántos)", "(?:en|dentro de) \\S+ (?:días?|semanas?|mes(?:es)?|años?)", "hace \\S+ (?:días?|semanas?|mes(?:es)?|años?)", "mañana|pasado mañana|ayer", "qué día es {s}", "qué día fue {s}", "qué día es {s}"],
-    fr: ["(?:quel jour|quelle date|on est quel jour)", "dans \\S+ (?:jours?|semaines?|mois|ans?)", "il y a \\S+ (?:jours?|semaines?|mois|ans?)", "demain|après-demain|hier", "quel jour sommes-nous {s}", "quel jour était-ce {s}", "quel jour sommes-nous {s}"],
+    fr: ["(?:quel jour(?: on (?:sera|est))?|quelle date|on est quel jour)", "dans \\S+ (?:jours?|semaines?|mois|ans?)", "il y a \\S+ (?:jours?|semaines?|mois|ans?)", "demain|après-demain|hier", "quel jour sommes-nous {s}", "quel jour était-ce {s}", "quel jour sommes-nous {s}"],
     it: ["(?:che (?:giorno|data)|quanti ne abbiamo)", "(?:tra|fra) \\S+ (?:giorn[oi]|settiman[ae]|mes[ei]|ann[oi])", "\\S+ (?:giorn[oi]|settiman[ae]|mes[ei]|ann[oi]) fa", "domani|dopodomani|ieri", "che data è {s}", "che data era {s}", "che giorno è {s}"],
     nl: ["(?:welke (?:dag|datum)|wat voor dag)", "over \\S+ (?:dag(?:en)?|week|weken|maand(?:en)?|jaar)", "\\S+ (?:dag(?:en)?|week|weken|maand(?:en)?|jaar) geleden", "morgen|overmorgen|gisteren", "welke datum is het {s}", "welke datum was het {s}", "welke dag is het {s}"],
     pl: ["(?:jaki (?:mamy |jest |dziś |dzisiaj )?dzień|jaka (?:jest )?data|który (?:dziś|dzisiaj|jest))", "za \\S+ (?:dni|dzień|tygodni\\S*|tydzień|miesi\\S+|lat|lata|rok)", "\\S+ (?:dni|dzień|tygodni\\S*|tydzień|miesi\\S+|lat|lata|rok) temu", "jutro|pojutrze|wczoraj", "jaki dzień będzie {s}", "jaki dzień był {s}", "jaki dzień jest {s}"],
@@ -161,6 +161,8 @@
   function tag(l, a, s) {
     var X = TAG[l], und = "^(?:(?:" + AND[l] + "|ya) )?", m, k, span, i, out;
     var day = a && a.q && (re("^(?:" + X[0] + ")(?: |$)").test(low(a.q)) || (D && D.l === l && D.q === low(a.q))) && !(a.at && Date.now() - a.at > KEEP);
+    // "Welcher Tag ist in 10 Tagen?" - "Und in 20?": die Einheit kommt aus der Frage davor
+    if (day && re(und + "(?:in|σε|dentro de|en|dans|tra|fra|over|za|daqui a|em)? ?\\d+(?: sonra)?$").test(s)) { m = re("(?:" + X[1] + ")").exec(low(a.q)); if (m) s = m[0].replace(/^(\S+(?: de| a)?) \S+ |^\S+ /, function (z, p) { var c = /\d+/.exec(s)[0]; return l === "tr" ? c + " " : p + " " + c + " "; }); }
     for (i = 1; i < 4 && !out; i++) {
       span = "((?:" + X[i] + "))";
       m = day ? re(und + span + "$").exec(s) : null;

@@ -223,7 +223,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Skat
 
 1339 Wie lange dauert ein Fußballspiel?
-~ fußballspiel dauer | spielzeit fußball | wie lange geht ein fußballspiel | wie lange ist halbzeit | wie lange dauert die halbzeitpause | wie viele minuten hat ein fußballspiel
+~ fußballspiel dauer | spielzeit fußball | wie lange geht ein fußballspiel | wie lange ist halbzeit | wie lange dauert die halbzeitpause | wie viele minuten hat ein fußballspiel | wie lange dauert ein fußballspiel mit pause
 = 90 Minuten, zweimal 45. Dazu kommen höchstens 15 Minuten Pause und die Nachspielzeit.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fu%C3%9Fball
@@ -253,7 +253,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Olympische_Spiele
 
 1344 Welche Farben ergeben Grün?
-~ grün mischen | wie mischt man grün | welche farben mischt man für grün | gelb und blau gemischt | farben mischen | wie macht man grün
+~ grün mischen | wie mischt man grün | welche farben mischt man für grün | gelb und blau gemischt | farben mischen | wie macht man grün | wie mischt man die farbe grün
 = Gelb und Blau. Mehr Gelb macht es heller, mehr Blau dunkler.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Farbmischung
@@ -13604,3 +13604,111 @@
 = Fische, Krill und Tintenfische, die sie im Meer beim Tauchen fangen.
 > -
 # Wikipedia | https://en.wikipedia.org/wiki/Penguin
+
+5623 Was ist gesünder, Butter oder Margarine?
+~ ist margarine gesünder als butter | ist butter gesund | ist margarine gesund | butter oder margarine gesünder
+= Für Herz und Gefäße meist eine weiche Margarine aus Pflanzenöl, sie hat weniger gesättigte Fette. Butter schmeckt vielen besser, nimm davon eher wenig. Viele Kalorien haben beide.
+> -
+# British Heart Foundation | https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/ask-the-expert/margarine-vs-butter
+
+5624 Kann man mit Butter oder Margarine braten?
+~ mit butter braten | mit margarine braten | kann man in butter braten
+= Ja, bei mittlerer Hitze, zum Beispiel Eier oder Gemüse. Bei großer Hitze wird Butter schnell braun und verbrennt. Für scharfes Anbraten passt Raps- oder Sonnenblumenöl zum Braten oder Butterschmalz besser.
+> -
+# Tipp
+
+5625 Wie groß war Napoleon?
+~ war napoleon klein | napoleon körpergröße
+= Ungefähr 1,68 bis 1,70 Meter, damals eine ganz normale Größe. Als klein gilt er wegen der französischen Maße und wegen Spottbildern aus England.
+> -
+# History | https://www.history.com/news/napoleon-complex-short
+
+5626 Wie kalt ist es am Nordpol?
+~ temperatur am nordpol | wie viel grad hat es am nordpol | ist es am südpol kälter als am nordpol
+= Im Winter im Schnitt um minus 40 Grad, im Sommer um 0 Grad. Am Südpol ist es noch kälter: im Winter um minus 60 Grad.
+> -
+# NASA | https://science.nasa.gov/kids/earth/which-pole-is-colder/
+
+5627 Leben Menschen am Nordpol?
+~ wer lebt am nordpol | wohnt jemand am nordpol
+= Dauerhaft wohnt dort niemand, denn unter dem Eis ist Meer. Rund um die Arktis leben aber Menschen, zum Beispiel die Inuit. An Tieren gibt es Eisbären, Robben und Walrosse.
+> -
+# Tipp
+
+5628 Was ist gesünder, Apfel oder Banane?
+~ apfel oder banane | ist ein apfel gesünder als eine banane
+= Beide sind gesund. Der Apfel hat weniger Zucker und Kalorien, die Banane macht länger satt und liefert mehr Kalium. Am besten isst du abwechselnd.
+> -
+# Tipp
+
+5629 Wo sehe ich erledigte Termine?
+~ wo sehe ich erledigte sachen | wo finde ich erledigte termine | wo sind die erledigten sachen | kann ich erledigte termine noch sehen
+= Erledigte Termine stehen nicht mehr in der Liste. Was sich wiederholt, bleibt mit dem nächsten Datum stehen. Brauchst du etwas wieder, trag es einfach neu ein.
+> -
+# Tipp
+
+5630 Braucht der andere auch die App, wenn ich einen Termin teile?
+~ braucht meine frau auch die app | muss der empfänger auch heylivo haben | braucht man die app für geteilte termine
+= Nein. Der Empfänger bekommt den Termin als Nachricht und braucht dafür keine App und keine Anmeldung. Will jemand selbst erinnert werden, legt er sich ein eigenes Konto an.
+> -
+# Tipp
+
+5631 Kann ich meine Wohnung per E-Mail kündigen?
+~ mietvertrag per mail kündigen | wohnung per whatsapp kündigen | kündigung der wohnung per mail
+= In Deutschland nein. Die Kündigung muss auf Papier stehen und von dir unterschrieben sein. Schick sie am besten per Einschreiben oder gib sie persönlich ab und lass dir das bestätigen.
+> -
+# Haufe | https://www.haufe.de/id/beitrag/kuendigung-form-und-inhalt-HI625682.html
+
+5632 Wie viele Menschen starben auf der Titanic?
+~ titanic tote | wie viele tote gab es auf der titanic
+= Etwa 1.500. Es gab nur für gut die Hälfte der Menschen an Bord Platz in Rettungsbooten, und das Wasser war eiskalt.
+> -
+# History | https://www.history.com/this-day-in-history/April-15/titanic-sinks
+
+5633 Warum ist die Titanic gesunken?
+~ titanic eisberg | titanic ursache untergang
+= Sie rammte im Nordatlantik einen Eisberg. Mehrere Kammern im Rumpf liefen voll Wasser, mehr als das Schiff aushielt. Nach knapp drei Stunden war sie untergegangen.
+> -
+# Royal Museums Greenwich | https://www.rmg.co.uk/discover/explore/rms-titanic-fact-sheet
+
+5634 Hilft warme Milch beim Einschlafen?
+~ warme milch zum schlafen | milch mit honig zum einschlafen
+= Sicher bewiesen ist das nicht. Vielen tut aber das ruhige Ritual am Abend gut. Wichtiger sind feste Schlafzeiten und ein dunkles, kühles Zimmer.
+> -
+# Sleep Foundation | https://www.sleepfoundation.org/nutrition/does-warm-milk-help-you-sleep
+
+5635 Sind Eisbären gefährlich?
+~ greifen eisbären menschen an | eisbär gefährlich
+= Ja, sie können Menschen töten. Angriffe sind aber selten, meist sind die Tiere sehr hungrig. Geh nie auf einen Eisbären zu und halte großen Abstand.
+> -
+# USGS | https://www.usgs.gov/publications/polar-bear-attacks-humans-implications-a-changing-climate
+
+5636 Zahlt die Versicherung bei verlorenem Schlüssel?
+~ schlüssel verloren versicherung | schlüsselverlust haftpflicht
+= Für den Schlüssel einer Mietwohnung oder vom Büro oft die private Haftpflicht, aber nur wenn Schlüsselverlust im Vertrag steht. Den Schlüsseldienst für die eigene Tür zahlst du meist selbst. Ruf vorher bei der Versicherung an.
+> -
+# Verbraucherzentrale | https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/generalschluessel-verloren-drohende-kosten-bis-zum-preis-eines-kleinwagens-10679
+
+5637 Hilft ein Neustart, wenn das Handy langsam ist?
+~ handy neu starten hilft | bringt ein neustart beim handy etwas
+= Ja, oft. Ein Neustart beendet hängende Apps und macht den Arbeitsspeicher frei. Einmal pro Woche reicht. Bleibt es langsam, schaff Speicherplatz und installiere Updates.
+> -
+# Tipp
+
+5638 Was kann ich auf dem Handy löschen?
+~ was kann ich vom handy löschen | was kann ich löschen um speicher zu bekommen
+= Zuerst Apps, die du nie benutzt, doppelte Fotos und lange Videos, dann alte Downloads und Chat-Medien. Sichere wichtige Fotos vorher und leere am Ende den Papierkorb.
+> -
+# Tipp
+
+5639 Darf ich als Gast Weiß zur Hochzeit tragen?
+~ weiß auf hochzeit als gast | weißes kleid als gast
+= Besser nicht. Weiß und Creme gehören der Braut. Eine Ausnahme ist, wenn das Paar es ausdrücklich wünscht. Ein weißes Hemd zum Anzug ist natürlich in Ordnung.
+> -
+# Tipp
+
+5640 Wie lange sieht man einen Regenbogen?
+~ wie lange dauert ein regenbogen | wie lange hält ein regenbogen
+= Meist nur ein paar Minuten. Er bleibt, solange die Sonne tief hinter dir steht und es vor dir regnet. Ziehen die Wolken weiter, ist er weg.
+> -
+# Tipp

@@ -12265,7 +12265,7 @@
 # GİB | https://www.gib.gov.tr
 
 5370 Kiradan çıkarken ne kadar önce haber veririm?
-~ kiracı çıkış bildirimi | evden çıkarken kaç gün önce haber verilir | kira sözleşmesi feshi
+~ kiracı çıkış bildirimi | evden çıkarken kaç gün önce haber verilir | kira sözleşmesi feshi | kira sözleşmesini nasıl feshederim | kira sözleşmesi nasıl feshedilir
 = Türkiye'de süreli sözleşmede, bitişten en az 15 gün önce yazılı bildirirsin. Daha erken çıkarsan, ev yeniden kiralanana kadar makul bir süre kira ödeyebilirsin.
 > -
 # Türk Borçlar Kanunu | https://www.mevzuat.gov.tr
@@ -13653,5 +13653,113 @@
 5586 Anneler Günü resmi tatil mi?
 ~ anneler günü tatil mi
 = Hayır, resmi tatil değil. Ama her zaman pazara denk gelir, mayısın ikinci pazarına.
+> -
+# Tipp
+
+5623 Tereyağı mı margarin mi daha sağlıklı?
+~ margarin tereyağından sağlıklı mı | tereyağı sağlıklı mı | margarin zararlı mı
+= Kalp için çoğu zaman bitkisel yağdan yapılmış yumuşak margarin, içinde daha az doymuş yağ var. Tereyağını seviyorsan az kullan. İkisinin de kalorisi yüksektir.
+> -
+# British Heart Foundation | https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/ask-the-expert/margarine-vs-butter
+
+5624 Tereyağı veya margarinle kızartma yapılır mı?
+~ tereyağında kızartma | margarinle kızartma
+= Orta ateşte olur, örneğin yumurta ya da sebze. Yüksek ateşte tereyağı çabuk kararır ve yanar. O zaman sıvı yağ daha iyidir.
+> -
+# Tipp
+
+5625 Napolyon'un boyu kaçtı?
+~ napolyon kısa mıydı | napolyon kaç santimdi
+= Yaklaşık 1,68 ile 1,70 metre, o dönem için normaldi. Fransız ölçüleri ve İngiliz karikatürleri yüzünden kısa sanılır.
+> -
+# History | https://www.history.com/news/napoleon-complex-short
+
+5626 Kuzey Kutbu ne kadar soğuk?
+~ kuzey kutbunda kaç derece | kuzey kutbu sıcaklığı
+= Kışın ortalama eksi 40 derece, yazın 0 derece civarında. Güney Kutbu daha da soğuktur: kışın yaklaşık eksi 60 derece.
+> -
+# NASA | https://science.nasa.gov/kids/earth/which-pole-is-colder/
+
+5627 Kuzey Kutbu'nda insan yaşar mı?
+~ kuzey kutbunda kim yaşar
+= Sürekli yaşayan kimse yok, çünkü buzun altı deniz. Ama Arktik çevresinde insanlar yaşar, örneğin İnuitler. Hayvan olarak kutup ayıları, foklar ve morslar vardır.
+> -
+# Tipp
+
+5628 Elma mı muz mu daha sağlıklı?
+~ elma mı muz mu
+= İkisi de sağlıklı. Elmada daha az şeker ve kalori var, muz daha uzun tok tutar ve daha çok potasyum verir. En iyisi sırayla yemek.
+> -
+# Tipp
+
+5629 Biten randevuları nerede görürüm?
+~ biten işleri nerede görürüm | tamamlananlar nerede
+= Biten randevular artık listede durmaz. Tekrarlananlar bir sonraki tarihle kalır. Yeniden gerekirse baştan ekle.
+> -
+# Tipp
+
+5630 Randevu paylaşınca karşımdakinin de uygulamaya ihtiyacı var mı?
+~ eşimin de uygulamaya ihtiyacı var mı | alıcıda heylivo olmalı mı
+= Hayır. Randevu ona mesaj olarak gider, uygulamaya ya da hesaba ihtiyacı yok. Kendi hatırlatmalarını isteyen kendi hesabını açar.
+> -
+# Tipp
+
+5631 Kirayı mail ile feshedebilir miyim?
+~ kira feshi mail ile | ev sahibine mail ile fesih
+= Önce sözleşmene bak. En güvenlisi yazılı ve imzalı bildirimdir, noterden ya da iadeli taahhütlü mektupla gönder. Sadece mail yetmeyebilir.
+> -
+# Tipp
+
+5632 Titanik'te kaç kişi öldü?
+~ titanik ölü sayısı | titanik kaç ölü
+= Yaklaşık 1.500. Filikalarda gemidekilerin ancak yarısı kadar yer vardı ve su buz gibiydi.
+> -
+# History | https://www.history.com/this-day-in-history/April-15/titanic-sinks
+
+5633 Titanik neden battı?
+~ titanik buzdağı | titanik batma nedeni
+= Kuzey Atlantik'te bir buzdağına çarptı. Geminin dayanabileceğinden fazla bölmeye su doldu. Üç saatten kısa sürede battı.
+> -
+# Royal Museums Greenwich | https://www.rmg.co.uk/discover/explore/rms-titanic-fact-sheet
+
+5634 Ilık süt uyumaya yardım eder mi?
+~ uyumadan önce ılık süt | ballı süt uyku
+= Kesin kanıtlanmış değil. Ama akşamki bu sakin alışkanlık birçok kişiye iyi gelir. Düzenli uyku saatleri ve karanlık, serin bir oda daha önemlidir.
+> -
+# Sleep Foundation | https://www.sleepfoundation.org/nutrition/does-warm-milk-help-you-sleep
+
+5635 Kutup ayıları tehlikeli mi?
+~ kutup ayısı insana saldırır mı | kutup ayısı tehlikeli mi
+= Evet, insanı öldürebilir. Ama saldırılar nadirdir, çoğu zaman çok aç oldukları için olur. Asla yaklaşma ve çok uzak dur.
+> -
+# USGS | https://www.usgs.gov/publications/polar-bear-attacks-humans-implications-a-changing-climate
+
+5636 Sigorta kayıp anahtarı karşılar mı?
+~ kayıp anahtar sigorta | konut sigortası çilingir
+= Bazen. Konut sigortanda çilingir hizmeti var mı bak, çoğu zaman ek hizmettir. Önce sigortanı ara ve fişi sakla.
+> -
+# Tipp
+
+5637 Telefon yavaşsa yeniden başlatmak işe yarar mı?
+~ telefonu yeniden başlatmak işe yarar mı
+= Evet, çoğu zaman. Takılan uygulamaları kapatır ve belleği boşaltır. Haftada bir yeter. Hâlâ yavaşsa yer aç ve güncellemeleri yükle.
+> -
+# Tipp
+
+5638 Telefondan neyi silebilirim?
+~ telefonda yer açmak için ne silinir
+= Önce kullanmadığın uygulamaları, çift fotoğrafları ve uzun videoları, sonra eski indirmeleri ve sohbet dosyalarını sil. Önemli fotoğrafları önce yedekle, sonunda çöp kutusunu boşalt.
+> -
+# Tipp
+
+5639 Düğüne davetli olarak beyaz giyebilir miyim?
+~ düğünde beyaz giymek | davetli beyaz elbise
+= Giymesen daha iyi. Beyaz ve krem gelinin rengidir, çift özellikle istemedikçe. Takım elbiseyle beyaz gömlek elbette olur.
+> -
+# Tipp
+
+5640 Gökkuşağı ne kadar sürer?
+~ gökkuşağı ne kadar süre görünür
+= Çoğu zaman sadece birkaç dakika. Güneş arkanda alçaktayken ve önünde yağmur yağarken görünür. Bulutlar gidince kaybolur.
 > -
 # Tipp

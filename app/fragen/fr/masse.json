@@ -10,7 +10,7 @@
 {"i":314,"f":["Combien de semaines y a-t-il dans un mois ?","semaines par mois","nombre de semaines dans un mois"],"a":"Environ 4,3 semaines. Seul février en a exactement quatre, sauf les années bissextiles.","e":["Planifier le mois","m1"]},
 {"i":315,"f":["Combien de grammes fait un kilo ?","un kilo en grammes","kilo en g"],"a":"1 000 grammes.","e":["Faire les courses","i1"]},
 {"i":316,"f":["Combien de jours y a-t-il dans une année ?","jours par an","nombre de jours dans l’année"],"a":"365 jours, 366 dans une année bissextile. Il y en a une en général tous les quatre ans.","e":["Planifier l’année","m12"]},
-{"i":317,"f":["Combien d’heures y a-t-il dans une semaine ?","heures par semaine","nombre d’heures dans une semaine"],"a":"168 heures, c’est-à-dire sept fois 24.","e":["Faire le planning de la semaine","d7"]},
+{"i":317,"f":["Combien d’heures y a-t-il dans une semaine ?","heures par semaine","nombre d’heures dans une semaine","combien d'heures dans une semaine"],"a":"168 heures, c’est-à-dire sept fois 24.","e":["Faire le planning de la semaine","d7"]},
 {"i":318,"f":["Combien de secondes y a-t-il dans une heure ?","une heure en secondes","secondes par heure"],"a":"3 600 secondes, c’est-à-dire 60 fois 60.","e":["Faire une pause","d1"]},
 {"i":319,"f":["Combien de millilitres fait un litre ?","un litre en ml","ml dans un litre"],"a":"1 000 millilitres.","e":["Acheter de l’eau","d7"]},
 {"i":320,"f":["Combien de millilitres fait une cuillère à soupe ?","une cuillère à soupe en ml","ml cuillère à soupe"],"a":"Environ 15 millilitres.","e":["Acheter des cuillères doseuses","i7"]},

@@ -95,7 +95,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Bodensee
 
 1318 Qual é o rio mais comprido do mundo?
-~ o Nilo ou o Amazonas | comprimento do Nilo | o maior rio | qual é o rio mais longo | qual é o rio mais comprido | rio mais longo do mundo | rio mais comprido
+~ o Nilo ou o Amazonas | comprimento do Nilo | o maior rio | qual é o rio mais longo | qual é o rio mais comprido | rio mais longo do mundo | rio mais comprido | qual é o comprimento do rio mais longo
 = Costuma dizer-se que é o Nilo. Não é totalmente certo: conforme se mede, ganha o Amazonas.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Liste_der_l%C3%A4ngsten_Fl%C3%BCsse_der_Erde
@@ -12314,7 +12314,7 @@
 # Justiça | https://justica.gov.pt
 
 5370 Com que antecedência aviso que deixo a casa arrendada?
-~ pré-aviso arrendamento | sair de casa arrendada | denúncia do contrato de arrendamento
+~ pré-aviso arrendamento | sair de casa arrendada | denúncia do contrato de arrendamento | como rescindo o contrato de arrendamento | rescindir o contrato de arrendamento
 = Em Portugal, passado um terço do contrato, 120 dias antes se for de um ano ou mais, e 60 dias se for mais curto. Envie carta registada. Diga-me a data e eu lembro-o.
 > -
 # Código Civil | https://diariodarepublica.pt
@@ -13708,5 +13708,113 @@
 5586 O Dia da Mãe é feriado?
 ~ dia da mãe é feriado
 = Não é feriado oficial. Em Portugal é sempre num domingo, o primeiro de maio.
+> -
+# Tipp
+
+5623 O que é mais saudável, manteiga ou margarina?
+~ a margarina é mais saudável do que a manteiga | a manteiga faz mal | a margarina faz mal
+= Para o coração, normalmente uma margarina mole de óleos vegetais: tem menos gorduras saturadas. Se prefere manteiga, use pouca. As duas têm muitas calorias.
+> -
+# British Heart Foundation | https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/ask-the-expert/margarine-vs-butter
+
+5624 Dá para fritar com manteiga ou margarina?
+~ fritar com manteiga | fritar com margarina
+= Sim, em lume médio, por exemplo ovos ou legumes. Em lume forte a manteiga queima depressa. Nesse caso é melhor usar óleo ou azeite.
+> -
+# Tipp
+
+5625 Quanto media Napoleão?
+~ napoleão era baixo | altura de napoleão
+= Cerca de 1,68 a 1,70 metros, normal para a época. Pensa-se que era baixo por causa das medidas francesas e das caricaturas inglesas.
+> -
+# History | https://www.history.com/news/napoleon-complex-short
+
+5626 Que frio faz no Polo Norte?
+~ temperatura no polo norte | quantos graus faz no polo norte
+= No inverno, em média cerca de 40 graus negativos; no verão, à volta de 0. No Polo Sul faz ainda mais frio: cerca de 60 negativos no inverno.
+> -
+# NASA | https://science.nasa.gov/kids/earth/which-pole-is-colder/
+
+5627 Vive gente no Polo Norte?
+~ quem vive no polo norte
+= Ninguém vive lá de forma permanente, porque debaixo do gelo há mar. À volta do Ártico, porém, vivem pessoas, por exemplo os inuítes. Há ursos-polares, focas e morsas.
+> -
+# Tipp
+
+5628 O que é mais saudável, uma maçã ou uma banana?
+~ maçã ou banana
+= As duas são saudáveis. A maçã tem menos açúcar e calorias; a banana sacia mais e dá mais potássio. O melhor é ir alternando.
+> -
+# Tipp
+
+5629 Onde vejo os compromissos concluídos?
+~ onde vejo as coisas concluídas | onde estão as coisas feitas
+= Os compromissos concluídos já não estão na lista. O que se repete fica com a data seguinte. Se precisar de novo, basta acrescentar outra vez.
+> -
+# Tipp
+
+5630 A outra pessoa precisa da app quando partilho um compromisso?
+~ a minha mulher também precisa da app | o destinatário precisa do heylivo
+= Não. Recebe o compromisso como mensagem e não precisa da app nem de conta. Quem quiser os seus próprios lembretes pode criar uma conta.
+> -
+# Tipp
+
+5631 Posso rescindir o arrendamento por email?
+~ rescindir contrato de arrendamento por email | avisar o senhorio por email
+= Veja primeiro o que diz o contrato. O mais seguro é uma carta registada com aviso de receção, assim tem prova de que chegou. Um email simples pode não bastar.
+> -
+# Tipp
+
+5632 Quantas pessoas morreram no Titanic?
+~ mortos do titanic | quantos mortos no titanic
+= Cerca de 1500. Nos botes só havia lugar para cerca de metade das pessoas a bordo, e a água estava gelada.
+> -
+# History | https://www.history.com/this-day-in-history/April-15/titanic-sinks
+
+5633 Porque é que o Titanic se afundou?
+~ titanic icebergue | causa do naufrágio do titanic
+= Bateu num icebergue no Atlântico Norte. Vários compartimentos encheram-se de água, mais do que o navio aguentava. Afundou-se em menos de três horas.
+> -
+# Royal Museums Greenwich | https://www.rmg.co.uk/discover/explore/rms-titanic-fact-sheet
+
+5634 O leite quente ajuda a dormir?
+~ leite quente antes de dormir | leite com mel para dormir
+= Não está bem provado. Mas a muita gente faz bem esse momento calmo à noite. Mais importante é deitar-se sempre à mesma hora e ter o quarto escuro e fresco.
+> -
+# Sleep Foundation | https://www.sleepfoundation.org/nutrition/does-warm-milk-help-you-sleep
+
+5635 Os ursos-polares são perigosos?
+~ os ursos-polares atacam | urso-polar perigoso
+= Sim, podem matar uma pessoa. Mas os ataques são raros, em geral quando têm muita fome. Nunca se aproxime e mantenha muita distância.
+> -
+# USGS | https://www.usgs.gov/publications/polar-bear-attacks-humans-implications-a-changing-climate
+
+5636 O seguro cobre chaves perdidas?
+~ chaves perdidas seguro | seguro da casa serralheiro
+= Às vezes. Veja se o seguro da casa inclui serralheiro ou perda de chaves. Ligue primeiro para a seguradora e guarde o recibo.
+> -
+# Tipp
+
+5637 Reiniciar ajuda quando o telemóvel está lento?
+~ reiniciar o telemóvel ajuda
+= Sim, muitas vezes. Fecha apps bloqueadas e liberta memória. Uma vez por semana chega. Se continuar lento, liberte espaço e instale as atualizações.
+> -
+# Tipp
+
+5638 O que posso apagar do telemóvel?
+~ o que apagar para ter mais espaço no telemóvel
+= Primeiro as apps que não usa, fotos repetidas e vídeos longos, depois transferências antigas e ficheiros das conversas. Guarde antes as fotos importantes e no fim esvazie o lixo.
+> -
+# Tipp
+
+5639 Posso ir de branco a um casamento como convidada?
+~ branco num casamento | vestido branco convidada
+= É melhor não. O branco e o creme são da noiva, a não ser que o casal o peça. Uma camisa branca com fato está bem, claro.
+> -
+# Tipp
+
+5640 Quanto tempo dura um arco-íris?
+~ quanto tempo se vê um arco-íris
+= Em geral só alguns minutos. Vê-se enquanto o sol está baixo atrás de si e chove à frente. Quando as nuvens passam, desaparece.
 > -
 # Tipp
