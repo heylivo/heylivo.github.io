@@ -27,6 +27,21 @@ const G = [
   [["Der Termin wurde abgesagt", "Welchen Termin meinst du?"], ["der Friseur", "löschen?"], ["ja", "Gelöscht: Friseur"], ["rückgängig", "Rückgängig gemacht"]],
   [["löschen", "Welchen Termin meinst du?"], ["Friseur", "löschen?"], ["nein", "es bleibt"]],
   [["Ja, verschieben", "Welchen Termin meinst du?"], ["abbrechen", "es bleibt"]],
+  [["=Friseur"], ["Koennen wir diesen Aendern", "Auf welchen Tag"], ["in 8 Tagen um 12", "um 12 Uhr. Soll ich das so ändern?"], ["ja", "Erledigt: Friseur"]],
+  [["=Friseur"], ["Können wir diesen Termin ändern?", "Friseur steht"], ["eine Stunde später", "um 12 Uhr. Soll ich"], ["Abbrechen", "es bleibt"]],
+  [["=Friseur"], ["Kann ich ihn verschieben?", "Friseur steht"], ["löschen", "löschen?"]],
+  [["=Friseur"], ["Kann ich diesen Termin absagen?", "Friseur"], ["ja", "Gelöscht: Friseur"]],
+  [["=Friseur"], ["Verschiebe ihn um eine Stunde", "um 12 Uhr. Soll ich"]],
+  [["=Friseur"], ["Ändere den Termin auf 15 Uhr", "um 15 Uhr. Soll ich"]],
+  [["=Friseur"], ["Können wir den Termin um zwei Stunden nach vorne verschieben?", "um 9 Uhr. Soll ich"]],
+  [["=Friseur"], ["Das möchte ich ändern", "Friseur steht"]],
+  [["=Friseur"], ["Diesen löschen", "Friseur"]],
+  [["=Friseur"], ["Kann ich meinen Namen ändern?", ""]],
+  [["=Friseur"], ["Kann ich das Passwort ändern?", ""]],
+  [["Verschiebe den Friseur", "Auf welchen Tag"], ["Abbrechen", "es bleibt"], ["Kann ich ihn absagen?", "Friseur"]],
+  [["Können wir den Friseur ändern", "Friseur steht"], ["auf 16 Uhr", "um 16 Uhr. Soll ich"]],
+  [["Können wir den Termin auf einen anderen Tag verschieben?", "Welchen Termin meinst du?"], ["der Friseur", "Auf welchen Tag"]],
+  [["Handysprache ändern", ""]],  [["Ich will mein Leben ändern", ""]], [["Wie kann ich die Sprache ändern?", ""]], [["Das will ich ändern", ""]],
   [["Ja, etwas Neues", "Was steht an"]],
   [["Der Zahnarzt hat abgesagt", "löschen?"], ["behalten", "es bleibt"]],
   [["Ich habe die Rechnung bezahlt", "erledigt markieren?"], ["ja", "erledigt"]],
@@ -43,6 +58,7 @@ for (const g of G) {
     items.push({id:"z1",tpl:"arzttermin",title:"Zahnarzt",due:toISO(addDays(today(),1)),time:"14:00",every:0,everyDays:0,from:"due",lead:1,renew:false});
     items.push({id:"z2",tpl:"eigene",title:"Friseur",due:toISO(addDays(today(),6)),time:"11:00",timeEnd:"12:00",every:0,everyDays:0,from:"due",lead:1,renew:false});`, W);
   for (const [q, soll] of g) {
+    if (q[0] === "=") { vm.runInContext(`(function(){var i=items.filter(function(x){return x.title==="${q.slice(1)}"})[0];window.livoLast={t:i.title,kind:"own",at:Date.now()};window.livoItem={it:i,at:Date.now()}})()`, W); continue; } // Livo hat gerade von diesem Termin gesprochen
     W.__q = q; heard.textContent = "";
     let a = vm.runInContext("livoMit.antwort(__q)", W);
     if (a && /…$/.test(a)) { await new Promise(r => setTimeout(r, 15)); a = heard.textContent; }
