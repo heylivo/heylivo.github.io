@@ -218,6 +218,10 @@
   .talk .a .livo { width: 36px; }
   .talk .a > span:last-child { padding: 9px 15px; border-radius: 18px 18px 18px 5px; background: #eef1ff; }
 
+  .talk .ja { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 9px; }
+  .talk .ja span { padding: 6px 13px; border-radius: 12px; background: #fff; border: 1px solid var(--lav-2); color: var(--violet); font-size: 14px; font-weight: 700; }
+  .talk .ja span:first-child { background: var(--grad-btn); border-color: transparent; color: #fff; }
+
   /* Vier Kacheln */
   .features { padding: 16px 0 60px; }
   .feat { display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px; }
@@ -470,10 +474,11 @@
       <div class="ask-box">
         <div>
           <p class="eyebrow">Ask Livo</p>
-          <h2>You ask. <em class="grad-text">Livo answers.</em></h2>
-          <p class="sub">Livo doesn’t just remind you. Livo answers your questions too – by voice or by typing, in 10 languages.</p>
+          <h2>You talk. <em class="grad-text">Livo thinks ahead.</em></h2>
+          <p class="sub">Just tell Livo what’s going on. Livo adds appointments, moves them and answers your questions – by voice or by typing, in 10 languages.</p>
           <ul class="ask-can">
-            <li><b>Your dates:</b> What’s coming up? When does my ID card expire?</li>
+            <li><b>Your appointments:</b> add, move and cancel them in a conversation</li>
+            <li><b>Your overview:</b> What’s coming up? When does my ID card expire?</li>
             <li><b>Your day:</b> weather, public holidays and times around the world</li>
             <li><b>Everyday life:</b> cooking, housework, gardening, pets and travel</li>
           </ul>
@@ -481,17 +486,17 @@
             <a class="btn" href="../app/?lang=en">Try it free for 30 days</a>
             <a class="btn ghost" href="../app/?demo=1&amp;lang=en">▶&nbsp; See the demo</a>
           </div>
-          <p class="ask-how">How it works: open the app, tap “Ask Livo” and ask away.</p>
+          <p class="ask-how">How it works: open the app, tap “Ask Livo” and start talking. Livo only saves or changes something once you say “Yes”.</p>
         </div>
         <div class="ask-fig">
           <span class="livo" aria-hidden="true"><img src="../media/livo-daumen.webp?v=3" alt="" width="770" height="700" loading="lazy"></span>
           <div class="talk" role="group" aria-label="Example of a conversation with Livo">
-            <p class="q">What’s coming up next?</p>
-            <p class="a"><span class="livo" aria-hidden="true"><img src="../media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>Your next deadline: Electricity bill, in&nbsp;4&nbsp;days.</span></p>
-            <p class="q">How long does rice take to cook?</p>
-            <p class="a"><span class="livo" aria-hidden="true"><img src="../media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>White rice about 12 to 20 minutes, brown rice about 30 to 40.</span></p>
-            <p class="q">Can my dog eat chocolate?</p>
-            <p class="a"><span class="livo" aria-hidden="true"><img src="../media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>No, chocolate is poisonous for dogs.</span></p>
+            <p class="q">I can’t make it to the dentist tomorrow.</p>
+            <p class="a"><span class="livo" aria-hidden="true"><img src="../media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>Tomorrow you have: Dentist at 2&nbsp;p.m. Shall I move it?<span class="ja" aria-hidden="true"><span>Move it</span><span>Keep the appointment</span></span></span></p>
+            <p class="q">Friday at 10</p>
+            <p class="a"><span class="livo" aria-hidden="true"><img src="../media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>Dentist, new date: Friday at 10&nbsp;a.m. Shall I change it?</span></p>
+            <p class="q">Yes</p>
+            <p class="a"><span class="livo" aria-hidden="true"><img src="../media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>Done! Please let the practice know too.</span></p>
           </div>
         </div>
       </div>
@@ -590,7 +595,7 @@
         <details><summary>Does heylivo work on iPhone?</summary><p>Yes. To get reminders, tap “Share” in Safari, then “Add to Home Screen”, and open heylivo from the new icon.</p></details>
         <details><summary>Where can I download heylivo?</summary><p>There's nothing to download: heylivo runs right in your browser at heylivo.com. On Android, tap “⋮” in Chrome and then “Install app” or “Add to Home screen”; on iPhone, see above. An Android app for Google Play is on its way. APK files on download sites, for example “LIVO – Live Stream”, are not from us and have nothing to do with heylivo.</p></details>
         <details><summary>How does “Hey Livo” work?</summary><p>Speech recognition is done by your browser (in Chrome, for example, via Google; in Safari via Apple). Livo only receives the recognised text and works out the type, date and time of the deadline. You check everything before it's saved. Livo understands 10 languages: English, German, Italian, Greek, Spanish, French, Dutch, Portuguese, Turkish and Polish.</p></details>
-        <details><summary>What can I ask “Ask Livo”?</summary><p>Tap “Ask Livo” in the app and ask your question – by voice or by typing. For example: “What's coming up this week?”, “Will it rain tomorrow?”, “When is the next public holiday?” or “How do I descale my kettle?”. Livo also has tips on housework, cooking, gardening, pets and travel. If Livo doesn't know something yet, it tells you so.</p></details>
+        <details><summary>What can I ask “Ask Livo”?</summary><p>Tap “Ask Livo” in the app and ask your question – by voice or by typing. For example: “What's coming up this week?”, “Will it rain tomorrow?”, “When is the next public holiday?” or “How do I descale my kettle?”. You can also add, move or delete appointments there: “I need to go to the doctor next week”. Livo asks first and only saves after your “Yes”. Livo also has tips on housework, cooking, gardening, pets and travel. If Livo doesn't know something yet, it tells you so.</p></details>
       </div>
     </div>
   </section>

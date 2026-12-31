@@ -220,6 +220,10 @@
   .talk .a .livo { width: 36px; }
   .talk .a > span:last-child { padding: 9px 15px; border-radius: 18px 18px 18px 5px; background: #eef1ff; }
 
+  .talk .ja { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 9px; }
+  .talk .ja span { padding: 6px 13px; border-radius: 12px; background: #fff; border: 1px solid var(--lav-2); color: var(--violet); font-size: 14px; font-weight: 700; }
+  .talk .ja span:first-child { background: var(--grad-btn); border-color: transparent; color: #fff; }
+
   /* Vier Kacheln */
   .features { padding: 16px 0 60px; }
   .feat { display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px; }
@@ -472,10 +476,11 @@
       <div class="ask-box">
         <div>
           <p class="eyebrow">Frag Livo</p>
-          <h2>Du fragst. <em class="grad-text">Livo antwortet.</em></h2>
-          <p class="sub">Livo erinnert dich nicht nur. Livo beantwortet auch deine Fragen – gesprochen oder getippt, in 10 Sprachen.</p>
+          <h2>Du sprichst. <em class="grad-text">Livo denkt mit.</em></h2>
+          <p class="sub">Erzähl Livo einfach, was los ist. Livo legt Termine an, verschiebt sie und beantwortet deine Fragen – gesprochen oder getippt, in 10 Sprachen.</p>
           <ul class="ask-can">
-            <li><b>Deine Termine:</b> Was steht an? Wann läuft mein Ausweis ab?</li>
+            <li><b>Deine Termine:</b> im Gespräch anlegen, verschieben und absagen</li>
+            <li><b>Dein Überblick:</b> Was steht an? Wann läuft mein Ausweis ab?</li>
             <li><b>Dein Tag:</b> Wetter, Feiertage und Uhrzeiten weltweit</li>
             <li><b>Dein Alltag:</b> Kochen, Haushalt, Garten, Haustiere und Reisen</li>
           </ul>
@@ -483,17 +488,17 @@
             <a class="btn" href="app/?lang=de">30 Tage kostenlos testen</a>
             <a class="btn ghost" href="app/?demo=1&amp;lang=de">▶&nbsp; Demo ansehen</a>
           </div>
-          <p class="ask-how">So geht’s: App öffnen, auf „Frag Livo“ tippen und losfragen.</p>
+          <p class="ask-how">So geht’s: App öffnen, auf „Frag Livo“ tippen und losreden. Livo speichert oder ändert erst, wenn du „Ja“ sagst.</p>
         </div>
         <div class="ask-fig">
           <span class="livo" aria-hidden="true"><img src="media/livo-daumen.webp?v=3" alt="" width="770" height="700" loading="lazy"></span>
           <div class="talk" role="group" aria-label="Beispiel für ein Gespräch mit Livo">
-            <p class="q">Was steht als Nächstes an?</p>
-            <p class="a"><span class="livo" aria-hidden="true"><img src="media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>Deine nächste Frist: Rechnung, Stadtwerke, in&nbsp;4&nbsp;Tagen.</span></p>
-            <p class="q">Wie lange kocht Reis?</p>
-            <p class="a"><span class="livo" aria-hidden="true"><img src="media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>Weißer Reis etwa 12 bis 20 Minuten, Naturreis etwa 30 bis 40.</span></p>
-            <p class="q">Darf mein Hund Schokolade essen?</p>
-            <p class="a"><span class="livo" aria-hidden="true"><img src="media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>Nein, Schokolade ist für Hunde giftig.</span></p>
+            <p class="q">Ich kann morgen nicht zum Zahnarzt.</p>
+            <p class="a"><span class="livo" aria-hidden="true"><img src="media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>Morgen steht in deiner Liste: Zahnarzt um 14&nbsp;Uhr. Soll ich das verschieben?<span class="ja" aria-hidden="true"><span>Verschieben</span><span>Termin behalten</span></span></span></p>
+            <p class="q">Freitag um 10&nbsp;Uhr</p>
+            <p class="a"><span class="livo" aria-hidden="true"><img src="media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>Zahnarzt, neu am Freitag um 10&nbsp;Uhr. Soll ich das so ändern?</span></p>
+            <p class="q">Ja</p>
+            <p class="a"><span class="livo" aria-hidden="true"><img src="media/livo-kopf.webp?v=3" alt="" width="168" height="168"></span><span>Erledigt! Sag bitte auch in der Praxis Bescheid.</span></p>
           </div>
         </div>
       </div>
@@ -592,7 +597,7 @@
         <details><summary>Funktioniert heylivo auf dem iPhone?</summary><p>Ja. Damit Erinnerungen ankommen, tippst du in Safari auf „Teilen“ und dann auf „Zum Home-Bildschirm“ und öffnest heylivo danach über das neue Symbol.</p></details>
         <details><summary>Wo kann ich heylivo herunterladen?</summary><p>Du musst nichts herunterladen: heylivo läuft direkt im Browser auf heylivo.com. Auf Android tippst du in Chrome auf „⋮“ und dann auf „App installieren“ oder „Zum Startbildschirm hinzufügen“, auf dem iPhone wie oben beschrieben. Eine Android-App für Google Play ist in Vorbereitung. APK-Dateien auf Download-Seiten, zum Beispiel „LIVO – Live Stream“, stammen nicht von uns und haben mit heylivo nichts zu tun.</p></details>
         <details><summary>Wie funktioniert „Hey Livo“?</summary><p>Die Spracherkennung macht dein Browser (in Chrome zum Beispiel über Google, in Safari über Apple). Livo bekommt nur den erkannten Text und liest daraus Art, Datum und Uhrzeit der Frist. Du prüfst alles, bevor es gespeichert wird. Livo versteht 10 Sprachen: Deutsch, Englisch, Italienisch, Griechisch, Spanisch, Französisch, Niederländisch, Portugiesisch, Türkisch und Polnisch.</p></details>
-        <details><summary>Was kann ich „Frag Livo“ fragen?</summary><p>Tippe in der App auf „Frag Livo“ und stell deine Frage – gesprochen oder getippt. Zum Beispiel: „Was steht diese Woche an?“, „Wird es morgen regnen?“, „Wann ist der nächste Feiertag?“ oder „Wie entkalke ich den Wasserkocher?“. Livo kennt auch Tipps zu Haushalt, Kochen, Garten, Haustieren und Reisen. Weiß Livo etwas noch nicht, sagt es dir das ehrlich.</p></details>
+        <details><summary>Was kann ich „Frag Livo“ fragen?</summary><p>Tippe in der App auf „Frag Livo“ und stell deine Frage – gesprochen oder getippt. Zum Beispiel: „Was steht diese Woche an?“, „Wird es morgen regnen?“, „Wann ist der nächste Feiertag?“ oder „Wie entkalke ich den Wasserkocher?“. Du kannst dort auch Termine anlegen, verschieben oder löschen: „Ich muss nächste Woche zum Arzt“. Livo fragt nach und speichert erst nach deinem „Ja“. Livo kennt auch Tipps zu Haushalt, Kochen, Garten, Haustieren und Reisen. Weiß Livo etwas noch nicht, sagt es dir das ehrlich.</p></details>
       </div>
     </div>
   </section>
