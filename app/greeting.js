@@ -134,19 +134,19 @@
 
   // "Frag Livo" beginnt mit dem Überblick (name.js intro): "Hallo George! Das steht an: Zahnarzt morgen. Kann ich dir bei etwas helfen? …"
   // Ohne eigene Einträge "" - dann stellt sich Livo vor (ask.intro)
-  // Wortlaut nach dem Wunsch des Nutzers (31.12.2026, zweite Fassung): "Guten Morgen, George! / Dein Urlaub läuft gerade. / Gibt es etwas Neues zu planen …?"
+  // Wortlaut nach dem Wunsch des Nutzers (31.12.2026, dritte Fassung): "Guten Morgen, George! / Dein Urlaub läuft gerade, genieß ihn! / Möchtest du etwas Neues planen …?"
   // ELSE = [Einleitung, Schluss, laufender Urlaub als eigener Satz]
   var ELSE = {
-    de: ["Das steht gerade an:", "Gibt es etwas Neues zu planen oder möchtest du einen bestehenden Termin verschieben, ändern oder löschen?\nSag mir einfach Bescheid!", "Dein Urlaub läuft gerade."],
-    en: ["Coming up right now:", "Is there anything new to plan, or would you like to move, change or delete an existing appointment?\nJust let me know!", "You're on vacation right now."],
-    el: ["Αυτά έρχονται τώρα:", "Υπάρχει κάτι καινούργιο να οργανώσουμε ή θέλεις να μεταφέρεις, να αλλάξεις ή να διαγράψεις κάποιο ραντεβού;\nΠες μου απλώς!", "Είσαι σε διακοπές αυτή τη στιγμή."],
-    es: ["Esto es lo que viene ahora:", "¿Hay algo nuevo que planear, o quieres mover, cambiar o borrar una cita que ya tienes?\n¡Solo dímelo!", "Ahora mismo estás de vacaciones."],
-    fr: ["Voici ce qui arrive :", "Y a-t-il quelque chose de nouveau à prévoir, ou souhaitez-vous déplacer, modifier ou supprimer un rendez-vous existant ?\nDites-le-moi simplement !", "Vous êtes en vacances en ce moment."],
-    it: ["Ecco cosa c'è in arrivo:", "C'è qualcosa di nuovo da programmare o vuoi spostare, modificare o eliminare un appuntamento già fissato?\nBasta dirmelo!", "In questo momento sei in vacanza."],
-    nl: ["Dit staat er nu op de planning:", "Is er iets nieuws te plannen, of wil je een bestaande afspraak verzetten, wijzigen of verwijderen?\nLaat het me gewoon weten!", "Je hebt nu vakantie."],
-    pl: ["Oto co nadchodzi:", "Jest coś nowego do zaplanowania, a może chcesz przełożyć, zmienić lub usunąć istniejący termin?\nPo prostu daj mi znać!", "Masz teraz urlop."],
-    pt: ["Isto é o que está para breve:", "Há algo novo para planear, ou quer adiar, alterar ou eliminar um compromisso já marcado?\nÉ só dizer!", "Neste momento está de férias."],
-    tr: ["Şu an sırada olanlar:", "Planlanacak yeni bir şey var mı, yoksa mevcut bir randevuyu ertelemek, değiştirmek ya da silmek mi istersin?\nBana söylemen yeterli!", "Şu anda tatildesin."]
+    de: ["Das steht gerade an:", "Möchtest du etwas Neues planen oder einen Termin ändern?\nDu kannst mich auch gern etwas fragen.", "Dein Urlaub läuft gerade, genieß ihn!"],
+    en: ["Coming up right now:", "Would you like to plan something new or change an appointment?\nYou can also ask me anything you like.", "You're on vacation right now, enjoy it!"],
+    el: ["Αυτά έρχονται τώρα:", "Θέλεις να οργανώσουμε κάτι καινούργιο ή να αλλάξουμε κάποιο ραντεβού;\nΜπορείς και να με ρωτήσεις ό,τι θέλεις.", "Είσαι σε διακοπές αυτή τη στιγμή, απόλαυσέ τες!"],
+    es: ["Esto es lo que viene ahora:", "¿Quieres planear algo nuevo o cambiar una cita?\nTambién puedes preguntarme lo que quieras.", "Ahora mismo estás de vacaciones, ¡disfrútalas!"],
+    fr: ["Voici ce qui arrive :", "Souhaitez-vous prévoir quelque chose de nouveau ou modifier un rendez-vous ?\nVous pouvez aussi me poser une question.", "Vous êtes en vacances en ce moment, profitez-en !"],
+    it: ["Ecco cosa c'è in arrivo:", "Vuoi programmare qualcosa di nuovo o modificare un appuntamento?\nPuoi anche farmi una domanda.", "In questo momento sei in vacanza, goditela!"],
+    nl: ["Dit staat er nu op de planning:", "Wil je iets nieuws plannen of een afspraak wijzigen?\nJe kunt me ook gerust iets vragen.", "Je hebt nu vakantie, geniet ervan!"],
+    pl: ["Oto co nadchodzi:", "Chcesz zaplanować coś nowego albo zmienić termin?\nMożesz mnie też o coś zapytać.", "Masz teraz urlop, miłego wypoczynku!"],
+    pt: ["Isto é o que está para breve:", "Quer planear algo novo ou alterar um compromisso?\nTambém me pode fazer uma pergunta.", "Neste momento está de férias, aproveite!"],
+    tr: ["Şu an sırada olanlar:", "Yeni bir şey planlamak mı yoksa bir randevuyu değiştirmek mi istersin?\nBana bir şey de sorabilirsin.", "Şu anda tatildesin, keyfini çıkar!"]
   };
   window.livoGlance = function () {
     if (!items.length || (typeof canEdit === "function" && !canEdit())) return "";

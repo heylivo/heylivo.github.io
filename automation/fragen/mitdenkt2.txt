@@ -1,0 +1,337 @@
+@en|Dentist|Hairdresser
+=2|I can't go on => -
+I need to go to the doctor next week => termin | yes => wannT | Tuesday at 9 => ok | no, at 11 => ok | yes => da | undo => zurueck
+I have to renew my passport => erinnern | yes => wannE | in 3 days => ok | yes => da
+Don't forget the bill => erinnern | no thanks => neinA
+Remind me tomorrow to take out the trash => ok | yes => da
+Remind me to call mum on Friday at 5 => ok | yes => da
+New appointment => was | Dentist => wannT | in 4 days => uhr | 9:30 => ok | cancel => nein
+I have an exam tomorrow => uhr1 | no time => ok | yes => da
+I can't make it to the dentist tomorrow => hast | Move it => wohin | in 5 days at 10 => neu | yes, save => geaendert | undo => zurueck
+Can we move the hairdresser to 1 pm? => neu | yes => geaendert
+Move the hairdresser to Friday at 3 pm => neu | no => bleibt
+The hairdresser was cancelled => weg | yes => wegDa | undo => zurueck
+Delete the hairdresser => weg | yes => wegDa
+delete => welcherM | hairdresser => weg | no => bleibt
+Change appointment => welcherM | hairdresser => wohinT | one hour later => neu | yes => geaendert
+I paid the bill => fertig | yes => fertigDa
+My passport expires soon => ablauf | yes, that's right => wannA
+Can I add a new appointment here? => was | Physio on 31 February at 10 am => gibts | 1 March => ok | yes => da
+Physio in 9 days at 10 am => ok | yes => da
+Add physio in 9 days at 10 am => ok | yes => da
+Kotsobolos please an appointment that repeats 10 times at 10:00 always at the end of the month => ok | yes => da
+Physio every week on Tuesday at 10 am 6 times => ok | yes => da
+How do I cancel a contract? => -
+I can't sleep today => -
+I'm hungry => -
+What's the weather tomorrow? => -
+Delete my account => -
+The power is out => -
+thanks => -
+Add dentist on 14 January at 10:30 => ok | yes => da
+Meeting with Anna next Monday at 4pm => ok | yes => da
+I mustn't forget to water the plants => erinnern | yes => wannE | on Sunday => ok | yes => da
+Delete the dentist => weg | yes => wegDa
+Move the dentist one hour earlier => neu | yes => geaendert
+Postpone tomorrow's appointment by 2 days => neu | yes => geaendert
+The hairdresser is cancelled => weg | keep it => bleibt
+I have a new appointment => was | Massage => wannT | tomorrow at 25 => uhr
+Water the plants every 3 days => -
+yes, something new => was
+change an appointment => welcherM
+plan something new => was
+delete an appointment => welcherM
+@es|Dentista|Peluquero
+=2|no puedo más => -
+Tengo que ir al médico la semana que viene => termin | sí => wannT | martes a las 9 => ok | sí => da | deshacer => zurueck
+Tengo que renovar el pasaporte => erinnern | sí => wannE | en 3 días => ok | sí => da
+Recuérdame mañana sacar la basura => ok | sí => da
+Recuérdame que tengo que llamar a mamá el viernes a las 17 => ok | sí => da
+Nueva cita => was | Dentista => wannT | en 4 días => uhr | a las 9:30 => ok | cancelar => nein
+Tengo un examen mañana => uhr1 | sin hora => ok | sí => da
+Mañana no puedo ir al dentista => hast | Mover => wohin | en 5 días a las 10 => neu | sí, guardar => geaendert | deshacer => zurueck
+¿Podemos mover el peluquero a las 13? => neu | sí => geaendert
+Mueve el peluquero al viernes a las 15 => neu | no => bleibt
+El peluquero se ha cancelado => weg | sí => wegDa
+Cambiar => welcherM | Peluquero => wohinT | una hora más tarde => neu | sí => geaendert
+He pagado la factura => fertig | sí => fertigDa
+¿Puedo añadir aquí una cita nueva? => was | Fisio el 31 de febrero a las 10 => gibts | 1 de marzo => ok | sí => da
+Fisio en 9 días a las 10 => ok | sí => da
+Kotsobolos una cita que se repita 10 veces a las 10:00 siempre a fin de mes => ok | sí => da
+Fisio cada semana el martes a las 10, 6 veces => ok | sí => da
+¿Cómo cancelo un contrato? => -
+Hoy no puedo dormir => -
+Tengo hambre => -
+¿Qué tiempo hace mañana? => -
+gracias => -
+Añade dentista el 14 de enero a las 10:30 => ok | sí => da
+Reunión con Ana el próximo lunes a las 16 => ok | sí => da
+No puedo olvidar regar las plantas => erinnern | sí => wannE | el domingo => ok | sí => da
+Borra el dentista => weg | sí => wegDa
+Mueve el dentista una hora antes => neu | sí => geaendert
+Aplaza la cita de mañana 2 días => neu | sí => geaendert
+El peluquero se ha cancelado => weg | Mantener => bleibt
+Tengo una cita nueva => was | Masaje => wannT | mañana a las 25 => uhr
+Mover la cita => welcherM
+sí, algo nuevo => was
+cambiar una cita => welcherM
+planear algo nuevo => was
+borrar una cita => welcherM
+@fr|Dentiste|Coiffeur
+=2|je n'en peux plus => -
+Je dois aller chez le médecin la semaine prochaine => termin | oui => wannT | mardi à 9 heures => ok | oui => da | rétablir => zurueck
+Je dois renouveler mon passeport => erinnern | oui => wannE | dans 3 jours => ok | oui => da
+Rappelle-moi demain de sortir les poubelles => ok | oui => da
+Rappelez-moi d'appeler maman vendredi à 17 h => ok | oui => da
+Nouveau rendez-vous => was | Dentiste => wannT | dans 4 jours => uhr | 9 h 30 => ok | annuler => nein
+J'ai un examen demain => uhr1 | sans heure => ok | oui => da
+Je ne peux pas aller chez le dentiste demain => hast | Déplacer => wohin | dans 5 jours à 10 heures => neu | oui, enregistrer => geaendert | rétablir => zurueck
+On peut déplacer le coiffeur à 13 heures ? => neu | oui => geaendert
+Déplace le coiffeur à vendredi 15 heures => neu | non => bleibt
+Le coiffeur est annulé => weg | oui => wegDa
+Modifier => welcherM | Coiffeur => wohinT | une heure plus tard => neu | oui => geaendert
+J'ai payé la facture => fertig | oui => fertigDa
+Puis-je ajouter ici un nouveau rendez-vous ? => was | Kiné le 31 février à 10 heures => gibts | 1er mars => ok | oui => da
+Kiné dans 9 jours à 10 heures => ok | oui => da
+Kotsobolos un rendez-vous qui se répète 10 fois à 10 h toujours à la fin du mois => ok | oui => da
+Kiné chaque semaine le mardi à 10 h, 6 fois => ok | oui => da
+Comment résilier un contrat ? => -
+Je n'arrive pas à dormir aujourd'hui => -
+J'ai faim => -
+Quel temps fera-t-il demain ? => -
+merci => -
+Ajoute dentiste le 14 janvier à 10h30 => ok | oui => da
+Réunion avec Anna lundi prochain à 16h => ok | oui => da
+Je ne dois pas oublier d'arroser les plantes => erinnern | oui => wannE | dimanche => ok | oui => da
+Supprime le dentiste => weg | oui => wegDa
+Avance le dentiste d'une heure => neu | oui => geaendert
+Repousse le rendez-vous de demain de 2 jours => neu | oui => geaendert
+Le coiffeur est annulé => weg | Garder => bleibt
+J'ai un nouveau rendez-vous => was | Massage => wannT | demain à 25h => uhr
+Déplacer le rendez-vous => welcherM
+oui, quelque chose de nouveau => was
+modifier un rendez-vous => welcherM
+prévoir quelque chose de nouveau => was
+supprimer un rendez-vous => welcherM
+@it|Dentista|Parrucchiere
+=2|non ce la faccio più => -
+Devo andare dal medico la settimana prossima => termin | sì => wannT | martedì alle 9 => ok | sì => da | ripristina => zurueck
+Devo rinnovare il passaporto => erinnern | sì => wannE | tra 3 giorni => ok | sì => da
+Ricordami domani di buttare la spazzatura => ok | sì => da
+Ricordami di chiamare mamma venerdì alle 17 => ok | sì => da
+Nuovo appuntamento => was | Dentista => wannT | tra 4 giorni => uhr | alle 9:30 => ok | annulla => nein
+Ho un esame domani => uhr1 | senza ora => ok | sì => da
+Domani non posso andare dal dentista => hast | Sposta => wohin | tra 5 giorni alle 10 => neu | sì, salva => geaendert | ripristina => zurueck
+Possiamo spostare il parrucchiere alle 13? => neu | sì => geaendert
+Sposta il parrucchiere a venerdì alle 15 => neu | no => bleibt
+Il parrucchiere è stato annullato => weg | sì => wegDa
+Cambiare => welcherM | Parrucchiere => wohinT | un'ora più tardi => neu | sì => geaendert
+Ho pagato la bolletta => fertig | sì => fertigDa
+Posso aggiungere qui un nuovo appuntamento? => was | Fisio il 31 febbraio alle 10 => gibts | 1 marzo => ok | sì => da
+Fisio tra 9 giorni alle 10 => ok | sì => da
+Kotsobolos un appuntamento che si ripete 10 volte alle 10:00 sempre a fine mese => ok | sì => da
+Fisio ogni settimana il martedì alle 10, 6 volte => ok | sì => da
+Come disdico un contratto? => -
+Oggi non riesco a dormire => -
+Ho fame => -
+Che tempo fa domani? => -
+grazie => -
+Aggiungi dentista il 14 gennaio alle 10:30 => ok | sì => da
+Riunione con Anna lunedì prossimo alle 16 => ok | sì => da
+Non devo dimenticare di annaffiare le piante => erinnern | sì => wannE | domenica => ok | sì => da
+Elimina il dentista => weg | sì => wegDa
+Anticipa il dentista di un'ora => neu | sì => geaendert
+Rimanda l'appuntamento di domani di 2 giorni => neu | sì => geaendert
+Il parrucchiere è stato annullato => weg | Mantieni => bleibt
+Ho un nuovo appuntamento => was | Massaggio => wannT | domani alle 25 => uhr
+Spostare l'appuntamento => welcherM
+sì, qualcosa di nuovo => was
+modificare un appuntamento => welcherM
+programmare qualcosa di nuovo => was
+eliminare un appuntamento => welcherM
+spostare un appuntamento => welcherM
+@nl|Tandarts|Kapper
+=2|ik kan niet meer => -
+Ik moet volgende week naar de dokter => termin | ja => wannT | dinsdag om 9 uur => ok | ja => da | ongedaan maken => zurueck
+Ik moet mijn paspoort verlengen => erinnern | ja => wannE | over 3 dagen => ok | ja => da
+Herinner me morgen aan het vuilnis => ok | ja => da
+Herinner me eraan dat ik mama vrijdag om 17 uur moet bellen => ok | ja => da
+Nieuwe afspraak => was | Tandarts => wannT | over 4 dagen => uhr | 9:30 => ok | annuleren => nein
+Ik heb morgen een examen => uhr1 | zonder tijd => ok | ja => da
+Ik kan morgen niet naar de tandarts => hast | Verplaatsen => wohin | over 5 dagen om 10 uur => neu | ja, opslaan => geaendert | ongedaan maken => zurueck
+Kunnen we de kapper naar 13 uur verplaatsen? => neu | ja => geaendert
+Verplaats de kapper naar vrijdag 15 uur => neu | nee => bleibt
+De kapper is geannuleerd => weg | ja => wegDa
+Wijzigen => welcherM | Kapper => wohinT | een uur later => neu | ja => geaendert
+Ik heb de rekening betaald => fertig | ja => fertigDa
+Kan ik hier een nieuwe afspraak maken? => was | Fysio op 31 februari om 10 uur => gibts | 1 maart => ok | ja => da
+Fysio over 9 dagen om 10 uur => ok | ja => da
+Kotsobolos een afspraak die zich 10 keer herhaalt om 10:00 uur altijd aan het einde van de maand => ok | ja => da
+Fysio elke week op dinsdag om 10 uur 6 keer => ok | ja => da
+Hoe zeg ik een contract op? => -
+Ik kan vandaag niet slapen => -
+Ik heb honger => -
+Wat voor weer wordt het morgen? => -
+dank je => -
+Voeg tandarts toe op 14 januari om 10:30 => ok | ja => da
+Vergadering met Anna volgende maandag om 16 uur => ok | ja => da
+Ik mag niet vergeten de planten water te geven => erinnern | ja => wannE | zondag => ok | ja => da
+Verwijder de tandarts => weg | ja => wegDa
+Verplaats de tandarts een uur eerder => neu | ja => geaendert
+Verschuif de afspraak van morgen met 2 dagen => neu | ja => geaendert
+De kapper is afgezegd => weg | Behouden => bleibt
+Ik heb een nieuwe afspraak => was | Massage => wannT | morgen om 25 uur => uhr
+De afspraak verplaatsen => welcherM
+ja, iets nieuws => was
+een afspraak wijzigen => welcherM
+iets nieuws plannen => was
+afspraak verwijderen => welcherM
+afspraak verplaatsen => welcherM
+@pt|Dentista|Cabeleireiro
+=2|não aguento mais => -
+Tenho de ir ao médico na próxima semana => termin | sim => wannT | terça-feira às 9 => ok | sim => da | anular => zurueck
+Tenho de renovar o passaporte => erinnern | sim => wannE | daqui a 3 dias => ok | sim => da
+Lembre-me amanhã de tirar o lixo => ok | sim => da
+Lembre-me de ligar à mãe na sexta-feira às 17 horas => ok | sim => da
+Nova marcação => was | Dentista => wannT | daqui a 4 dias => uhr | às 9:30 => ok | cancelar => nein
+Tenho um exame amanhã => uhr1 | sem hora => ok | sim => da
+Amanhã não posso ir ao dentista => hast | Mover => wohin | daqui a 5 dias às 10 => neu | sim, guardar => geaendert | anular => zurueck
+Podemos mudar o cabeleireiro para as 13 horas? => neu | sim => geaendert
+Mude o cabeleireiro para sexta-feira às 15 horas => neu | não => bleibt
+O cabeleireiro foi cancelado => weg | sim => wegDa
+Alterar => welcherM | Cabeleireiro => wohinT | uma hora mais tarde => neu | sim => geaendert
+Já paguei a fatura => fertig | sim => fertigDa
+Posso adicionar aqui uma nova marcação? => was | Fisio em 31 de fevereiro às 10 => gibts | 1 de março => ok | sim => da
+Fisio daqui a 9 dias às 10 => ok | sim => da
+Kotsobolos uma marcação que se repete 10 vezes às 10:00 sempre no fim do mês => ok | sim => da
+Fisio todas as semanas à terça-feira às 10 horas, 6 vezes => ok | sim => da
+Como cancelo um contrato? => -
+Hoje não consigo dormir => -
+Tenho fome => -
+Que tempo vai fazer amanhã? => -
+obrigado => -
+Adicione dentista em 14 de janeiro às 10:30 => ok | sim => da
+Reunião com a Ana na próxima segunda-feira às 16h => ok | sim => da
+Não posso esquecer de regar as plantas => erinnern | sim => wannE | domingo => ok | sim => da
+Elimine o dentista => weg | sim => wegDa
+Mova o dentista uma hora mais cedo => neu | sim => geaendert
+Adie a marcação de amanhã 2 dias => neu | sim => geaendert
+O cabeleireiro foi cancelado => weg | Manter => bleibt
+Tenho uma nova marcação => was | Massagem => wannT | amanhã às 25 => uhr
+Mover a marcação => welcherM
+sim, algo novo => was
+alterar um compromisso => welcherM
+planear algo novo => was
+eliminar uma marcação => welcherM
+mudar uma marcação => welcherM
+@pl|Dentysta|Fryzjer
+=2|nie daję już rady => -
+Muszę iść do lekarza w przyszłym tygodniu => termin | tak => wannT | we wtorek o 9 => ok | tak => da | cofnij => zurueck
+Muszę odnowić paszport => erinnern | tak => wannE | za 3 dni => ok | tak => da
+Przypomnij mi jutro o wyrzuceniu śmieci => ok | tak => da
+Przypomnij mi, żebym zadzwonił do mamy w piątek o 17 => ok | tak => da
+Nowy termin => was | Dentysta => wannT | za 4 dni => uhr | 9:30 => ok | anuluj => nein
+Mam jutro egzamin => uhr1 | bez godziny => ok | tak => da
+Nie mogę jutro iść do dentysty => hast | Przenieś => wohin | za 5 dni o 10 => neu | tak, zapisz => geaendert | cofnij => zurueck
+Czy możemy przełożyć fryzjera na 13? => neu | tak => geaendert
+Przenieś fryzjera na piątek o 15 => neu | nie => bleibt
+Fryzjer został odwołany => weg | tak => wegDa
+Zmień => welcherM | Fryzjer => wohinT | godzinę później => neu | tak => geaendert
+Zapłaciłem rachunek => fertig | tak => fertigDa
+Czy mogę tu dodać nowy termin? => was | Fizjoterapia 31 lutego o 10 => gibts | 1 marca => ok | tak => da
+Fizjoterapia za 9 dni o 10 => ok | tak => da
+Kotsobolos termin, który powtarza się 10 razy o 10:00 zawsze na koniec miesiąca => ok | tak => da
+Fizjoterapia co tydzień we wtorek o 10, 6 razy => ok | tak => da
+Jak wypowiedzieć umowę? => -
+Nie mogę dziś spać => -
+Jestem głodny => -
+Jaka będzie jutro pogoda? => -
+dziękuję => -
+Dodaj dentystę 14 stycznia o 10:30 => ok | tak => da
+Spotkanie z Anną w przyszły poniedziałek o 16 => ok | tak => da
+Nie mogę zapomnieć podlać kwiatów => erinnern | tak => wannE | w niedzielę => ok | tak => da
+Usuń dentystę => weg | tak => wegDa
+Przesuń dentystę o godzinę wcześniej => neu | tak => geaendert
+Przełóż jutrzejszy termin o 2 dni => neu | tak => geaendert
+Fryzjer jest odwołany => weg | Zostaw => bleibt
+Mam nowy termin => was | Masaż => wannT | jutro o 25 => uhr
+Przenieść termin => welcherM
+tak, coś nowego => was
+zmienić termin => welcherM
+zaplanować coś nowego => was
+usunąć termin => welcherM
+przenieść termin => welcherM
+@el|Οδοντίατρος|Κομμωτήριο
+=2|δεν αντέχω άλλο => -
+Πρέπει να πάω στον γιατρό την επόμενη εβδομάδα => termin | ναι => wannT | Τρίτη στις 9 => ok | ναι => da | αναίρεση => zurueck
+Πρέπει να ανανεώσω το διαβατήριο => erinnern | ναι => wannE | σε 3 μέρες => ok | ναι => da
+Υπενθύμισέ μου αύριο να βγάλω τα σκουπίδια => ok | ναι => da
+Θύμισέ μου να τηλεφωνήσω στη μαμά την Παρασκευή στις 17:00 => ok | ναι => da
+Νέο ραντεβού => was | Οδοντίατρος => wannT | σε 4 μέρες => uhr | στις 9:30 => ok | ακύρωση => nein
+Έχω εξετάσεις αύριο => uhr1 | χωρίς ώρα => ok | ναι => da
+Αύριο δεν μπορώ να πάω στον οδοντίατρο => hast | Μετακίνηση => wohin | σε 5 μέρες στις 10 => neu | ναι, αποθήκευση => geaendert | αναίρεση => zurueck
+Μπορούμε να μεταφέρουμε το κομμωτήριο στις 13:00; => neu | ναι => geaendert
+Μετακίνησε το κομμωτήριο την Παρασκευή στις 15:00 => neu | όχι => bleibt
+Το κομμωτήριο ακυρώθηκε => weg | ναι => wegDa
+Αλλαγή => welcherM | Κομμωτήριο => wohinT | μία ώρα αργότερα => neu | ναι => geaendert
+Πλήρωσα τον λογαριασμό => fertig | ναι => fertigDa
+Μπορώ να προσθέσω εδώ ένα νέο ραντεβού; => was | Φυσιοθεραπεία 31 Φεβρουαρίου στις 10 => gibts | 1 Μαρτίου => ok | ναι => da
+Φυσιοθεραπεία σε 9 μέρες στις 10 => ok | ναι => da
+Κωτσόβολος ένα ραντεβού που επαναλαμβάνεται 10 φορές στις 10:00 πάντα στο τέλος του μήνα => ok | ναι => da
+Φυσιοθεραπεία κάθε εβδομάδα την Τρίτη στις 10, 6 φορές => ok | ναι => da
+Πώς ακυρώνω ένα συμβόλαιο; => -
+Δεν μπορώ να κοιμηθώ σήμερα => -
+Πεινάω => -
+Τι καιρό θα κάνει αύριο; => -
+ευχαριστώ => -
+Πρόσθεσε οδοντίατρο στις 14 Ιανουαρίου στις 10:30 => ok | ναι => da
+Συνάντηση με την Άννα την επόμενη Δευτέρα στις 16:00 => ok | ναι => da
+Δεν πρέπει να ξεχάσω να ποτίσω τα φυτά => erinnern | ναι => wannE | Κυριακή => ok | ναι => da
+Διάγραψε τον οδοντίατρο => weg | ναι => wegDa
+Μετακίνησε τον οδοντίατρο μία ώρα νωρίτερα => neu | ναι => geaendert
+Ανάβαλε το αυριανό ραντεβού κατά 2 μέρες => neu | ναι => geaendert
+Το κομμωτήριο ακυρώθηκε => weg | Κράτα το => bleibt
+Έχω ένα νέο ραντεβού => was | Μασάζ => wannT | αύριο στις 25 => uhr
+Θέλω να αλλάξω το ραντεβού => welcherM
+ναι, κάτι καινούργιο => was
+άλλαξε ένα ραντεβού => welcherM
+αλλαγή ραντεβού => welcherM
+να οργανώσουμε κάτι καινούργιο => was
+διάγραψε ένα ραντεβού => welcherM
+@tr|Diş hekimi|Kuaför
+=2|artık dayanamıyorum => -
+Haftaya doktora gitmem gerekiyor => termin | evet => wannT | salı saat 9 => ok | evet => vorherDa | geri al => zurueck
+Pasaportumu yenilemem gerekiyor => erinnern | evet => wannE | 3 gün sonra => ok | evet => da
+Yarın bana çöpü çıkarmayı hatırlat => ok | evet => da
+Cuma saat 17'de annemi aramamı hatırlat => ok | evet => vorherDa
+Yeni randevu => was | Diş hekimi => wannT | 4 gün sonra => uhr | 9:30 => ok | iptal => nein
+Yarın sınavım var => uhr1 | saat yok => ok | evet => da
+Yarın diş hekimine gidemem => hast | Taşı => wohin | 5 gün sonra saat 10 => neu | evet, kaydet => geaendert | geri al => zurueck
+Kuaförü saat 13'e alabilir miyiz? => neu | evet => geaendert
+Kuaförü cuma saat 15'e taşı => neu | hayır => bleibt
+Kuaför iptal oldu => weg | evet => wegDa
+Değiştir => welcherM | Kuaför => wohinT | bir saat sonra => neu | evet => geaendert
+Faturayı ödedim => fertig | evet => fertigDa
+Buraya yeni bir randevu ekleyebilir miyim? => was | Fizyoterapi 31 Şubat saat 10 => gibts | 1 Mart => ok | evet => vorherDa
+Fizyoterapi 9 gün sonra saat 10 => ok | evet => vorherDa
+Kotsobolos her ay sonunda saat 10:00'da 10 kez tekrarlanan bir randevu => ok | evet => vorherDa
+Fizyoterapi her hafta salı saat 10'da 6 kez => ok | evet => vorherDa
+Sözleşmeyi nasıl iptal ederim? => -
+Bugün uyuyamıyorum => -
+Acıktım => -
+Yarın hava nasıl olacak? => -
+teşekkürler => -
+14 Ocak saat 10:30 diş hekimi ekle => ok | evet => vorherDa
+Gelecek pazartesi saat 16'da Ayşe ile toplantı => ok | evet => vorherDa
+Çiçekleri sulamayı unutmamalıyım => erinnern | evet => wannE | pazar => ok | evet => da
+Diş hekimini sil => weg | evet => wegDa
+Diş hekimini bir saat öne al => neu | evet => geaendert
+Yarınki randevuyu 2 gün ertele => neu | evet => geaendert
+Kuaför iptal edildi => weg | Kalsın => bleibt
+Yeni bir randevum var => was | Masaj => wannT | yarın saat 25 => uhr
+Randevuyu taşı => welcherM
+evet, yeni bir şey => was
+randevu değiştir => welcherM
+yeni bir şey planlamak => was
+bir randevuyu değiştirmek => welcherM
+randevu sil => welcherM

@@ -123,18 +123,19 @@
     }
   };
 
-  function X() { return typeof LANG !== "undefined" ? L[LANG] : null; }
+  function X() { return typeof LANG !== "undefined" ? L[LANG] || (window.livoMitL || {})[LANG] : null; } // Deutsch hier, die anderen Sprachen in mitdenkt2.js
   function K() { return window.livoKit; }
-  function n(s) { return K().simple(String(s)).replace(/ß/g, "ss").replace(/[?!.,;„“”"'«»()]+/g, " ").replace(/\s+/g, " ").trim(); }
+  function n(s) { return K().simple(String(s)).replace(/ß/g, "ss").replace(/ς/g, "σ").replace(/ı/g, "i").replace(/-/g, X().neu2 ? " " : "-").replace(/ +/g, " ").trim().replace(/[?!.,;„“”"'«»()]+/g, " ").replace(/\s+/g, " ").trim(); }
   function fill(s, v) { return s.replace(/\{(\w+)\}/g, function (m, k) { return v[k] == null ? "" : v[k]; }); }
   function cap(s) { return s ? s.charAt(0).toLocaleUpperCase(LANG) + s.slice(1) : s; }
   function name(it) { return K().title(it); }
   function tagVon(iso) {
     var d = fromISO(iso), k = diffDays(today(), d), x = X();
+    if (x.tagW && k !== 0 && k !== 1) return x.tagW(d, K().dayText(d, true, k > -200 && k < 300));
     return k === 0 ? x.heute : k === 1 ? x.morgen : fill(x.am, { d: K().dayText(d, true, k > -200 && k < 300) });
   }
   function wann(o) { return tagVon(o.due) + (o.time ? " " + K().atText(o.time) : ""); }
-  function sag(t, b) { return { t: t, b: b || [] }; } // b: [[Beschriftung, was gesagt wird]]
+  function sag(t, b) { t = String(t).replace(/([^.])\.\.(?=\s|$)/g, "$1."); return { t: t, b: b || [] }; } // b: [[Beschriftung, was gesagt wird]]
   function kn(k, said) { var b = X().B[k]; return [b, said || b]; }
 
   // Tage, die es nicht gibt: "29. Februar" 2027, "31. April", "31.4." - extract nimmt sonst still den letzten Tag des Monats
@@ -164,12 +165,26 @@
   }
 
   // Tag und Uhrzeit aus einem Satz. "nächste Woche" allein ist kein Tag (week = wie viele Wochen später)
+  // Das Lesen lässt kleine Wörter weg ("llamar mamá"): die zwischen den Titelwörtern kommen zurück ("llamar a mamá")
+  function voll(rest, text) {
+    var w = rest.split(/\s+/), a = text.split(/\s+/), out = [], p = -1, z = X().zahlen;
+    var g = function (x) { return n(x).replace(/[^\p{L}\d]/gu, ""); };
+    if (!rest) return rest;
+    w.forEach(function (x, i) {
+      var j = p + 1; while (j < a.length && g(a[j]) !== g(x)) j++;
+      if (j >= a.length) { out.push(x); return; }
+      var luecke = i && p >= 0 ? a.slice(p + 1, j) : [];
+      if (luecke.length && luecke.length < 3 && luecke.every(function (y) { return /^\p{L}{1,3}$/u.test(y) && !z[n(y)] && !/^(am|pm)$/i.test(y); })) out = out.concat(luecke);
+      out.push(x); p = j;
+    });
+    return out.join(" ");
+  }
   function slot(text, uhr) {
     var x = null, q = n(text), S = X(), r = { due: "", time: "", rest: "", week: 0, vage: false, repeat: null, past: false }, m;
     text = S.vorab ? S.vorab(String(text)) : String(text);
     try { x = extract(text); } catch (e) { x = null; }
     if (!x) return r;
-    r.rest = x.rest || ""; r.repeat = x.repeat;
+    r.rest = S.neu2 ? voll(x.rest || "", text) : x.rest || ""; r.repeat = x.repeat;
     r.vage = S.vage.test(q) && !S.tag.test(q);
     r.week = S.woche2.test(q) ? 2 : S.woche1.test(q) ? 1 : 0;
     if (x.date && !r.vage) {
@@ -203,9 +218,9 @@
 
   // "eine Stunde später", "um zwei Tage nach vorn": in Minuten (0 = nichts davon). Ohne "um"/"später" ist es keine Verschiebung.
   function schub(q) {
-    var S = X(), m = S.um && S.um.exec(q);
-    if (!m || !(m[1] || m[4])) return 0;
-    var z = /halbe/.test(m[2]) ? 0.5 : S.zahlen[m[2]] || +m[2] || 1, e = S.einheit;
+    var S = X(), m = (S.neu2 ? S.rel : S.um) && (S.neu2 ? S.rel : S.um).exec(q);
+    if (!m || !(m[1] || m[4] || (S.neu2 && S.um.test(q) && (S.erinEnde || /(^| )(adi|postpone|put off|push|aplaz|pospon|repouss|report|rimand|posticip|stel |uitstel)/.test(q) && !/(^| )(in|en|em|dans|tra|fra|daqui a|over) (\d|\p{L}+ )/u.test(q))))) return 0;
+    var z = (S.halb || /halbe/).test(m[2] || "") ? 0.5 : S.zahlen[m[2]] || +m[2] || 1, e = S.einheit;
     return Math.round(z * (e.m.test(m[3]) ? 1 : e.h.test(m[3]) ? 60 : e.d.test(m[3]) ? 1440 : 10080)) * (S.frueher.test(m[4] || q) ? -1 : 1);
   }
   function verrueckt(it, min) {
@@ -222,6 +237,8 @@
     S.fuell.split(" ").forEach(function (w) { no[w] = 1; });
     return q.split(/[^\p{L}\d]+/u).filter(function (w) { return w.length > 2 && !no[w] && !/^\d+$/.test(w); });
   }
+  // "dentysty" - "dentysta", "οδοντίατρο" - "οδοντίατρος": gleicher Anfang, nur die Endung anders
+  function stamm(a, b) { var i = 0, k = Math.min(a.length, b.length); while (i < k && a.charAt(i) === b.charAt(i)) i++; return i >= 4 && i >= Math.max(a.length, b.length) - 3; }
   // { list, named: Wort, das den Eintrag nennt, all: "der Termin" (allgemein) }
   function finde(q, genau_) { // genau_: "Handysprache" meint nicht den Handyvertrag
     var S = X(), ws = worte(q), gen = ws.some(function (w) { return S.allg.test(w); }), named = ws.filter(function (w) { return !S.allg.test(w); });
@@ -231,11 +248,12 @@
       return named.every(function (w) {
         var k = w.replace(S.ende, "") || w;
         if (S.syn[k] && (" " + S.syn[k] + " ").indexOf(" " + it.tpl + " ") >= 0) return true;
-        return hay.split(/[^\p{L}\d]+/u).some(function (h) { return h && (h === k || (k.length > 3 && h.indexOf(k) >= 0) || (!genau_ && h.length > 3 && k.indexOf(h) >= 0 && !S.allg.test(h))); });
+        return hay.split(/[^\p{L}\d]+/u).some(function (h) { return h && (h === k || (k.length > 3 && h.indexOf(k) >= 0) || (S.stamm && stamm(h, k)) || (!genau_ && h.length > 3 && k.indexOf(h) >= 0 && !S.allg.test(h))); });
       });
     });
     // "Zahnarzt" heißt genau so: nicht auch noch "Zahnarzt-Kontrolle"
     var genau = list.filter(function (it) { var h = n(name(it)); return h === named.join(" ") || h === named.join(" ").replace(S.ende, ""); });
+    if (S.stamm && !genau.length && list.length > 1) genau = list.filter(function (it) { return stamm(n(name(it)), named.join(" ")); });
     return { list: genau.length ? genau : list, named: named.join(" "), all: gen };
   }
   function vorhin() { var v = window.livoItem; return v && v.it && Date.now() - v.at < 10 * MIN && find(items, v.it.id) ? find(items, v.it.id) : null; }
@@ -492,10 +510,10 @@
         if (ja || S.start.test(q)) return sag(T.was2, [kn("abbrechen")]);
         var wa = S.frage.test(q) ? null : wdhNeu(text, q, true);
         if (wa) return wa;
-        if (S.frage.test(q) || s.repeat) return raus(text, q, false);
+        if (S.frage.test(q) || s.repeat || (S.neu2 && /[?;]\s*$/.test(text) && !s.due && !s.time)) return raus(text, q, false);
         if (!s.rest.replace(/[^\p{L}]/gu, "") && (s.due || s.time)) { D.pre = s; return sag(T.was2, [kn("abbrechen")]); }
         if (D.pre) { s.due = s.due || D.pre.due; s.time = s.time || D.pre.time; s.week = s.week || D.pre.week; }
-        var art = S.zum.test(" zum " + q) || s.time || /termin/.test(q) ? "termin" : "erinnern";
+        var art = (S.neu2 ? S.zum.test(q) : S.zum.test(" zum " + q)) || s.time || (S.lTermin || /termin/).test(q) ? "termin" : "erinnern";
         D.week = s.week; D.art = art; D.d = entwurf(titel(text, s.rest), art, text); setze(s); if (D.whMerk) { setzeWdh(D.d, D.whMerk); D.whMerk = null; }
         return weiter();
       }
@@ -513,7 +531,7 @@
     if (D.k === "weg") return ja ? loeschen(false) : raus(text, q, false);
     if (D.k === "fertig") return ja ? erledigen() : raus(text, q, false);
     // um
-    if (D.step === "stimmt") { if (ja) { D = null; return sag(T.gut); } if (/^(andern|falsch|stimmt nicht)$/.test(q)) { D.step = "wann"; return sag(T.richtig, [kn("abbrechen")]); } }
+    if (D.step === "stimmt") { if (ja) { D = null; return sag(T.gut); } if ((S.lFalsch || /^(andern|falsch|stimmt nicht)$/).test(q)) { D.step = "wann"; return sag(T.richtig, [kn("abbrechen")]); } }
     if (D.step === "ok" && ja) return aendern();
     var mn = D.k === "um" && D.step !== "stimmt" ? schub(q) : 0, ve = mn && verrueckt(Object.assign({}, it, D.set), mn);
     if (ve && ve.due) { Object.assign(D.set, ve); return fragUm(it); }
@@ -522,8 +540,8 @@
     if ((s.due || s.time) && !neuesThema(text, q, s)) { if (s.due) D.set.due = woche(s.due, D.week); if (s.time) D.set.time = s.time; return fragUm(it); }
     if (S.weissnicht.test(q)) { D = null; return sag(T.spaeter); }
     if (ja && D.step === "wann") return sag(T.wohin, [kn("abbrechen")]);
-    if (D.step === "angebot" && (ja || /^(ja )?(bitte )?(verschieb\S*|verleg\S*)( ihn| es| sie)?$/.test(q))) { D.step = "wann"; D.at = Date.now(); return sag(T.wohin, [kn("abbrechen")]); }
-    if (S.absage.test(q) || /^(losch\S*|streich\S*|entfern\S*)( ihn| es| sie)?$/.test(q)) return zu(it, "weg");
+    if (D.step === "angebot" && (ja || (S.lUm || /^(ja )?(bitte )?(verschieb\S*|verleg\S*)( ihn| es| sie)?$/).test(q))) { D.step = "wann"; D.at = Date.now(); return sag(T.wohin, [kn("abbrechen")]); }
+    if (S.absage.test(q) || (S.lWeg || /^(losch\S*|streich\S*|entfern\S*)( ihn| es| sie)?$/).test(q)) return zu(it, "weg");
     return raus(text, q, kurz);
   }
   // Passt nicht zur Rückfrage: eine kurze Antwort noch einmal erfragen, alles andere ist ein neues Thema
@@ -536,17 +554,22 @@
 
   // "Kotsobolos bitte einen Termin, der sich 10-mal wiederholen soll, um 10 Uhr, immer am Monatsende" - muss = Livo hat nach dem Eintrag gefragt
   function wdhNeu(text, q, muss) {
-    var S = X(), w = wdhAus(text), sx = slot(text), roh = w ? w.text : text, s, t;
+    var S = X(), w = wdhAus(text), sx = slot(text), roh = w ? w.text : text, s, t, m;
     if (!w && !(muss && sx.repeat)) return null;
     s = slot(roh); t = roh;
-    if (S.eintr) t = (s.rest || roh).replace(S.eintr[0], "").replace(S.eintr[1], "").replace(/(^|\s)(?:einen?\s+|neue[nr]?\s+)*(?:termin|erinnerung)(?=[\s,.!?:]|$):?/i, " ").replace(/(^|\s)bitte(?=[\s,.!?]|$)/gi, " ").replace(/^\s*,|,\s*$/g, "").replace(/\s+/g, " ").trim();
-    t = titel(t, t);
+    if (S.neu2) { // "Kotsobolos an appointment that repeats" -> "Kotsobolos"
+      t = titel2(s.rest || roh);
+      m = t.split(" ").filter(function (x) { return !S.lTermin.test(n(x)); }).join(" ");
+      if (m && worte(n(m)).length) t = cap(m.replace(/^[\s,]+|[\s,]+$/g, "").replace(/(\s+\S{1,3})?\s*,?$/, function (x) { return worte(n(x)).length ? x : ""; }));
+    }
+    else if (S.eintr) t = (s.rest || roh).replace(S.eintr[0], "").replace(S.eintr[1], "").replace(/(^|\s)(?:einen?\s+|neue[nr]?\s+)*(?:termin|erinnerung)(?=[\s,.!?:]|$):?/i, " ").replace(/(^|\s)bitte(?=[\s,.!?]|$)/gi, " ").replace(/^\s*,|,\s*$/g, "").replace(/\s+/g, " ").trim();
+    if (!S.neu2) t = titel(t, t);
     var ws = worte(n(t));
-    if (!muss && !(w.ende && (w.wort || w.n || s.time || S.befehl.test(q) || S.eintr[0].test(text)) || w.wort && (/wiederhol/.test(q) || s.due || s.time) || w.n && (s.repeat || s.due || s.time))) return null;
+    if (!muss && !(w.ende && (w.wort || w.n || s.time || (S.befehl && S.befehl.test(q)) || (S.eintr2 || S.eintr)[0].test(text)) || w.wort && ((S.lWdh || /wiederhol/).test(q) || s.due || s.time) || w.n && (s.repeat || s.due || s.time))) return null;
     if (ws.length > 4) return null;
     if (!w) w = { every: s.repeat.every || 0, everyDays: s.repeat.everyDays || 0, ende: false, n: 0 };
     // "Kotsobolos soll sich jeden Monat wiederholen", "der Termin soll sich …": ein vorhandener Eintrag
-    if (!muss && !S.wdhNeu.test(q + " ")) {
+    if (!muss && !(S.neu2 ? S.lTermin.test(q) || S.eintr2[0].test(text) : S.wdhNeu.test(q + " "))) {
       var f = ws.length ? finde(n(t)).list : [], it = f.length === 1 ? f[0] : !ws.length ? vorhin() || genannt()[0] : null;
       if (it && (w.every || w.everyDays)) {
         D = { k: "um", it: it.id, step: "ok", set: { every: w.every, everyDays: w.everyDays, from: "due" }, wh: { ende: w.ende, n: w.n }, at: Date.now() };
@@ -555,14 +578,124 @@
         return fragUm(it);
       }
     }
-    D = { k: "neu", art: /erinner/.test(q) ? "erinnern" : "termin", d: ws.length ? entwurf(t, /erinner/.test(q) ? "erinnern" : "termin", t) : null, step: "was", week: s.week, at: Date.now() };
+    D = { k: "neu", art: (S.neu2 ? S.erinnern : /erinner/).test(q) ? "erinnern" : "termin", d: ws.length ? entwurf(t, (S.neu2 ? S.erinnern : /erinner/).test(q) ? "erinnern" : "termin", t) : null, step: "was", week: s.week, at: Date.now() };
     if (!D.d) { D.whMerk = w; D.pre = s; return sag(S.T.was2, [kn("abbrechen")]); }
     s.repeat = null; setze(s); setzeWdh(D.d, w);
     return weiter(true);
   }
 
   /* ---------- Was will der Nutzer? ---------- */
+  // Titel in den anderen Sprachen: alles weg, was nicht zum Namen gehört ("I need to go to the dentist" -> "Dentist")
+  function titel2(t) {
+    var S = X(), m;
+    t = String(t);
+    if (S.eintr2[0].test(t)) t = t.replace(S.eintr2[0], "").replace(S.eintr2[1], "").trim();
+    t = t.replace(S.eintr2[2], "");
+    t = titel(t, t);
+    if ((m = S.tm) && S.tm(t)) t = S.tm(t);
+    return S.erinnern.test(n(t)) || S.lTermin.test(n(t)) && n(t).split(" ").length === 1 ? S.T.termin1 : cap(t);
+  }
+  // Die anderen 9 Sprachen: gleiche Schritte wie im Deutschen, aber mit Wortlisten statt ganzer Muster (mitdenkt2.js)
+  // "I can't go on", "non ce la faccio più": das ist keine Absage, da antwortet die Hilfe
+  var KRISE = /(^| )(go on|any ?more|any longer|take it|cope|fin de mes|mas|mais|aguanto|aguento|plus|en peux|ce la faccio|piu|non reggo|meer|juz|zyc|dluzej|αλλο|πια|αντεχω|ζησω|dayanam\p{L}*|artik|vivir|vivere|vivre|live|leven|viver)(?= |$)/u;
+  function beginn2(text, q) {
+    var S = X(), T = S.T, frag = /[?;]\s*$/.test(text), s, f, v = vorhin(), m, set = {}, L1, t;
+    if (S.zurueck.test(q)) return zurueck();
+    if (S.ja.test(q) && !window.livoLast) return neu("termin", "", null, text);
+    if (S.mehrere.test(q) && !S.kurzUm.test(q)) return null;
+    var said = window.livoKatalog && livoKatalog.said && livoKatalog.said(text), mein = S.lTermin.test(q);
+    if (S.start.test(q)) return neu(S.erinnern.test(q) ? "erinnern" : "termin", "", null, text);
+    var der = S.einen.test(q) ? [] : v ? [v] : genannt();
+    if (S.kurzWeg.test(q)) { if (!der.length) der = kommende(); return der.length ? nimm(der, "weg") : sag(T.nichts); }
+    if (S.kurzUm.test(q)) { if (!der.length) der = kommende(); return der.length ? nimm(der, "um", {}, true) : sag(T.nichts); }
+    var bitte = S.bitte.test(q);
+    if (((S.frage.test(q) || (frag && S.muss.test(q))) && !bitte) || (said && !mein)) return null;
+    if (S.erinnern.test(q) && (m = S.vorher.exec(q)) && v) {
+      var z = S.zahlen[m[1]] || +m[1] || 1, tg = S.einheit.d.test(m[2]) ? z : S.einheit.h.test(m[2]) || S.einheit.m.test(m[2]) ? 0 : z * 7, nn = tg === 1 ? T.tage[0] : fill(T.tage[1], { n: tg });
+      if (!tg) return null;
+      D = { k: "um", it: v.id, step: "ok", set: { lead: tg }, nn: nn, at: Date.now() };
+      return sag(fill(T.vorher, { n: nn, t: name(v) }), [kn("speichern"), kn("abbrechen")]);
+    }
+    if (S.mal && !S.nicht.test(q) && (m = wdhNeu(text, q))) return m;
+    var alle = S.alle.test(q), min = schub(q), erin = S.erinnern.test(q), um = !erin && S.um.test(q), weg = !erin && S.weg2.test(q), ab = !erin && !weg && (S.ab.test(q) || (!frag && S.absage.test(q))), kann = !erin && !frag && S.kannnicht.test(q) && !S.vergess.test(q) && !KRISE.test(q);
+    // Verschieben, ändern, "ich kann nicht"
+    if ((um || kann) && !alle) {
+      var roh = text.replace(/[\s.!?;]+$/, ""), teil = S.auf.exec(roh), ziel = null, q1 = q, teil1 = teil && S.auf1.exec(roh);
+      if (teil1 && teil1[2] !== teil[2]) { m = slot(teil1[2], true); if (m.due && !slot(teil[2], true).due) teil = teil1; } // "al viernes a las 15": ab dem ersten "al"
+      if (!kann && teil && !min) { ziel = slot(teil[2], true); if (ziel.due || ziel.time || ziel.falsch) q1 = n(teil[1]); else ziel = null; }
+      s = slot(ziel ? teil[1] : text); f = finde(q1, true); L1 = f.list;
+      if (!ziel && !kann && !min && (s.due || s.time) && !L1.some(function (x) { return x.due === s.due; })) { ziel = s; s = { due: "" }; } // "move the dentist Friday at 10"
+      if (ziel && !ziel.due && s.due && !L1.some(function (x) { return x.due === s.due; })) { ziel.due = s.due; ziel.week = s.week; s.due = ""; } // "τη Δευτέρα στις 10"
+      if (min) { set.min = min; s.due = S.morgenW.test(q) ? toISO(addDays(today(), 1)) : ""; }
+      if (ziel) { if (ziel.due) set.due = woche(ziel.due, ziel.week); if (ziel.time) set.time = ziel.time; }
+      if (s.due && L1.length > 1) { m = L1.filter(function (x) { return x.due === s.due; }); if (m.length) L1 = m; }
+      if (L1.length) return nimm(L1, "um", set, um);
+      if (f.named) return f.all && !frag && um ? sag(T.nichts) : null;
+      if (s.due) { L1 = amTag(s.due); return L1.length ? nimm(L1, "um", set, um) : kann || f.all ? sag(cap(fill(T.leerTag, { W: cap(tagVon(s.due)) }))) : null; }
+      if (kann && !(v && v.time && !v.every) && !f.all && !S.zum.test(q)) return null; // eine Rechnung kann man nicht verpassen wie einen Termin
+      if (v && (um || f.all || kann)) return zu(v, "um", set, um);
+      L1 = genannt(); if (!L1.length && f.all) L1 = kommende();
+      return L1.length ? nimm(L1, "um", set, um) : null;
+    }
+    // Löschen, absagen, "ist abgesagt"
+    if ((weg || ab) && !alle) {
+      f = finde(q, true); s = slot(text); L1 = f.list;
+      if (s.due && L1.length !== 1) { m = (f.named ? L1 : amTag(s.due)).filter(function (x) { return x.due === s.due; }); if (m.length) L1 = m; }
+      if (!weg) L1 = L1.filter(function (x) { return x.time || !/^(doc|car|contract|money)$/.test((catOf(x) || {}).id); }); // Vertrag kündigen ist keine Frist löschen
+      if (L1.length) return nimm(L1, "weg");
+      if (f.named) return null;
+      if (v) return zu(v, "weg");
+      L1 = genannt(); if (!L1.length && f.all) L1 = kommende();
+      return L1.length ? nimm(L1, "weg") : null;
+    }
+    if (bitte && !erin && !S.eintr2[0].test(text)) return null;
+    // Erledigt
+    if (!frag && S.erledigt.test(q) && !S.nicht.test(q)) {
+      f = finde(q);
+      if (f.list.length) return nimm(f.list, "fertig");
+      if (!f.named && v) return zu(v, "fertig");
+    }
+    // Neu eintragen: "Add dentist Friday at 10"
+    if (said) return null;
+    if (S.eintr2[0].test(text) && !erin && !alle) {
+      s = slot(text); t = titel2(s.rest);
+      if (!s.repeat && (s.due || s.falsch || mein)) return !worte(n(t)).length && t !== T.termin1 ? null : t === T.termin1 && !s.due && !s.time ? neu("termin", "", null, text) : neu("termin", t, s, t);
+    }
+    if (frag && !erin) return null;
+    // Läuft ab
+    if (S.ablauf.test(q) && !S.nicht.test(q)) {
+      f = finde(q.replace(S.ablauf, function (x) { return x; }), true); s = slot(text);
+      if (!f.list.length) {
+        try { m = draftFrom(text); } catch (e) { m = null; }
+        if (!m || !ABLAUF[m.tpl]) return null;
+        D = { k: "neu", art: "ablauf", d: Object.assign(m, { due: "", time: "" }), step: "angebot", week: 0, at: Date.now() };
+        if (s.due) { setze(s); return weiter(); }
+        return sag(T.ablauf, [kn("ja"), kn("nein")]);
+      }
+      if (f.list.length !== 1) return null;
+      if (s.due && s.due !== f.list[0].due) return zu(f.list[0], "um", { due: s.due });
+      D = { k: "um", it: f.list[0].id, step: "stimmt", set: {}, at: Date.now() };
+      return sag(cap(fill(T.steht, { t: name(f.list[0]), w: tagVon(f.list[0].due) })), [kn("stimmt"), kn("aendern")]);
+    }
+    s = slot(text);
+    if (s.repeat || schub(q)) return null;
+    t = titel2(s.rest);
+    // "Remind me tomorrow to call mum"
+    if (erin) return t === T.termin1 || !worte(n(t)).length ? neu("erinnern", "", s, text) : neu("erinnern", t, s, t);
+    if (S.vergess.test(q)) return worte(n(t)).length ? neu("erinnern", t, s, t, s.due || s.falsch ? null : sag(T.erinnern, [kn("erinnern"), kn("nein")])) : null;
+    if (S.nicht.test(q) || S.frei.test(q) || S.keinTermin.test(q)) return null;
+    var w = worte(n(t)).length || (t === T.termin1 ? 1 : 0), arzt = S.zum.test(q), muss = S.muss.test(q);
+    if (!w || w > 5) return null;
+    if (S.ich.test(q) && (s.due || s.vage || s.falsch) && !s.past && !(s.due === toISO(today()) && !s.time)) {
+      var art = arzt || s.time || mein || !S.tun.test(q) ? "termin" : "erinnern";
+      return neu(art, t, s, t, s.due || s.falsch ? null : art === "termin" ? sag(T.termin, [kn("ja"), kn("nein")]) : sag(T.erinnern, [kn("erinnern"), kn("nein")]));
+    }
+    if (muss && (arzt || S.tun.test(q)) && q.split(" ").length <= 12) return neu(arzt ? "termin" : "erinnern", t, s, t, arzt ? sag(T.termin, [kn("ja"), kn("nein")]) : sag(T.erinnern, [kn("erinnern"), kn("nein")]));
+    if (s.due && s.time && !s.past && q.split(" ").length <= 10 && w <= 3) return neu("termin", t, s, t);
+    return null;
+  }
   function beginn(text, q) {
+    if (X().neu2) return beginn2(text, q);
     var S = X(), T = S.T, frag = /[?]\s*$/.test(text), s, f, v = vorhin(), iso, m, bitte = false;
     if (S.zurueck.test(q)) return zurueck();
     // Begrüßung "Hast du neue Termine …?" - "Ja"
@@ -588,7 +721,7 @@
     }
     if (S.vorher.test(q)) return null; // "einen Tag vorher" ohne Termin davor
     // Verschieben
-    var kern = q.replace(/ (?:auf|um) .+$/, ""), aend = !!S.aend && (S.aend.test(q) || S.aend.test(kern)), min = schub(q), schieb = S.schieb.test(q) || aend || S.schieb.test(kern + " ") && S.kannIch && /(schieben|legen)$/.test(kern), wsch = S.wurdeschieb.test(q), kn_ = !frag && S.kannnicht.test(q);
+    var kern = q.replace(/ (?:auf|um) .+$/, ""), aend = !!S.aend && (S.aend.test(q) || S.aend.test(kern)), min = schub(q), schieb = S.schieb.test(q) || aend || S.schieb.test(kern + " ") && S.kannIch && /(schieben|legen)$/.test(kern), wsch = S.wurdeschieb.test(q), kn_ = !frag && S.kannnicht.test(q) && !/(^| )(nicht mehr|nimmer)( |$)/.test(q);
     if (schieb || wsch || kn_) {
       var teil = /^(.*?)\s+auf\s+(.+)$/i.exec(text.replace(/\s+(verschieben|verlegen|verschoben|verlegt|umlegen|(?:um|ab)?(?:ä|ae)ndern)[\s.!?]*$/i, "")), ziel = null, q1 = q;
       if (!kn_ && teil && !min) { ziel = slot(teil[2], true); if (ziel.due || ziel.time || ziel.falsch) q1 = n(teil[1]); else ziel = null; }
