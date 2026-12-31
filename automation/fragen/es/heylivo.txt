@@ -111,7 +111,7 @@
 = Mira si los avisos están activados en la app y si el móvil permite notificaciones. En el iPhone, heylivo tiene que estar en la pantalla de inicio.
 
 30 ¿Funciona heylivo sin internet?
-~ heylivo sin conexión | usar heylivo offline | hace falta wifi para heylivo
+~ heylivo sin conexión | usar heylivo offline | hace falta wifi para heylivo | funciona la app sin internet
 = No, para abrir y guardar necesitas internet.
 
 31 ¿No funciona la entrada por voz?

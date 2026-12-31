@@ -75,7 +75,7 @@
 = Chez heylivo, il n’y a pas de mot de passe. Touchez « Se connecter » et indiquez votre adresse e-mail. Vous recevez alors un code.
 
 21 Puis-je utiliser heylivo sur plusieurs appareils ?
-~ heylivo sur deux portables | heylivo sur ordinateur et portable | heylivo sur la tablette | synchroniser les appareils
+~ heylivo sur deux portables | heylivo sur ordinateur et portable | heylivo sur la tablette | synchroniser les appareils | je peux l'utiliser sur l'ordinateur | l'appli sur l'ordinateur
 = Oui. Sécurisez votre compte sur le premier appareil. Sur le deuxième, touchez « Se connecter » et indiquez la même adresse e-mail.
 
 22 J’ai un nouveau portable, que faire ?
@@ -111,7 +111,7 @@
 = Vérifiez que les rappels sont activés dans l’appli et que le portable autorise les notifications. Sur l’iPhone, heylivo doit être sur l’écran d’accueil.
 
 30 heylivo fonctionne-t-il sans Internet ?
-~ heylivo hors ligne | utiliser heylivo sans connexion | faut-il du wifi pour heylivo
+~ heylivo hors ligne | utiliser heylivo sans connexion | faut-il du wifi pour heylivo | l'appli marche sans internet | l'application fonctionne-t-elle sans internet
 = Non, il faut Internet pour ouvrir et enregistrer.
 
 31 La saisie vocale ne marche pas ?

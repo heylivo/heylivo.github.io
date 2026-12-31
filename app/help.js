@@ -255,6 +255,7 @@
     if (!key) return null;
     hits = mine(q);
     if (key === "add" && cmd) return out("add");
+    if (key === "del" && !hits.length && window.livoKatalog && livoKatalog.count && livoKatalog.count(text) > 2 && !/(^|\s)(cita|citas|recordatorio\S*|plazos?|aviso)(\s|$)/.test(q) && LANG === "es") return null; // "¿Cómo quito el vino tinto de la alfombra?"
     if (!hits.length && !m.obj.test(q) && !cmd && !sets(q)) return null; // "Kann ich meinen Stromvertrag wechseln?" ist keine Frage zur App
     if (short && !how && !cmd && key === "add" && !m.obj.test(q)) return null;
     return out(key, hits);

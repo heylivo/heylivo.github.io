@@ -75,7 +75,7 @@
 = Bij heylivo is er geen wachtwoord. Tik op “Inloggen” en vul je e-mailadres in. Dan krijg je een code.
 
 21 Kan ik heylivo op meerdere apparaten gebruiken?
-~ heylivo op tablet en telefoon | tweede apparaat | app op twee telefoons
+~ heylivo op tablet en telefoon | tweede apparaat | app op twee telefoons | kan ik hem op de computer gebruiken | kan ik de app op de computer gebruiken
 = Ja. Beveilig je account op het eerste apparaat. Op het tweede tik je op “Inloggen” en vul je hetzelfde e-mailadres in.
 
 22 Ik heb een nieuwe telefoon, wat moet ik doen?
@@ -111,7 +111,7 @@
 = Kijk of de herinneringen in de app aanstaan en of meldingen op je telefoon zijn toegestaan. Op de iPhone moet heylivo op het beginscherm staan.
 
 30 Werkt heylivo zonder internet?
-~ heylivo offline | app zonder wifi | heb ik internet nodig voor heylivo
+~ heylivo offline | app zonder wifi | heb ik internet nodig voor heylivo | werkt de app zonder internet
 = Nee, om te openen en op te slaan heb je internet nodig.
 
 31 Werkt het inspreken niet?

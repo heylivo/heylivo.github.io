@@ -111,7 +111,7 @@
 = Controlla che i promemoria siano attivi nell’app e che le notifiche siano permesse sul telefono. Su iPhone heylivo deve essere nella schermata Home.
 
 30 heylivo funziona senza internet?
-~ heylivo offline | usare heylivo senza rete | serve il wifi per heylivo
+~ heylivo offline | usare heylivo senza rete | serve il wifi per heylivo | l'app funziona senza internet
 = No, per aprire e salvare serve internet.
 
 31 L’inserimento a voce non funziona?

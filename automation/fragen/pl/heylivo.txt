@@ -75,7 +75,7 @@
 = W heylivo nie ma haseł. Stuknij „Zaloguj się” i podaj swój adres e-mail. Dostaniesz wtedy kod.
 
 21 Czy mogę używać heylivo na kilku urządzeniach?
-~ heylivo na dwóch telefonach | heylivo na tablecie | to samo konto na drugim urządzeniu
+~ heylivo na dwóch telefonach | heylivo na tablecie | to samo konto na drugim urządzeniu | czy mogę jej używać na komputerze | aplikacja na komputerze
 = Tak. Zabezpiecz konto na pierwszym urządzeniu. Na drugim stuknij „Zaloguj się” i podaj ten sam adres e-mail.
 
 22 Mam nowy telefon, co mam zrobić?
@@ -111,7 +111,7 @@
 = Sprawdź, czy przypomnienia w aplikacji są włączone i czy telefon pozwala na powiadomienia. Na iPhonie heylivo musi być na ekranie początkowym.
 
 30 Czy heylivo działa bez internetu?
-~ heylivo offline | aplikacja bez sieci | czy potrzebuję internetu do heylivo
+~ heylivo offline | aplikacja bez sieci | czy potrzebuję internetu do heylivo | czy aplikacja działa bez internetu
 = Nie, do otwierania i zapisywania potrzebujesz internetu.
 
 31 Dlaczego nie działa wprowadzanie głosem?
