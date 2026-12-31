@@ -41,7 +41,7 @@
       ],
       ops: [[/\b(geteilt durch|dividiert durch|durch)\b/g, "/"], [/\b(multipliziert mit|mal)\b/g, "*"], [/\b(plus|und)\b/g, "+"], [/\b(minus|weniger)\b/g, "-"], [/\bhoch\b/g, "^"], [/\bzum quadrat\b/g, "^2"]],
       root: /^(?:quadrat)?wurzel (?:aus|von) (\S+)$/, rootT: "Die Wurzel aus {a} ist {b}.",
-      pre: /^(hey )?(livo )?(bitte )?(wie ?viel (?:ist|sind|ergibt|ergeben|macht|gibt)|was (?:ist|sind|ergibt|ergeben|macht|gibt)|rechne(?: mir)?(?: mal)?(?: aus)?|berechne|teile?|wie ?viel) /,
+      pre: /^(hey )?(livo )?(bitte )?(wie ?viel (?:ist|sind|ergibt|ergeben|macht|gibt)|was (?:ist|sind|ergibt|ergeben|macht|gibt)|rechne(?: mir)?(?: mal)?(?: aus)?|berechne|teile?|wie (?:teile|rechne|rechnet) (?:ich|man)|wie ?viel) /,
       money: /(?:euro|eur|€)/g, moneyT: "{b} Euro",
       pct: "(?:prozent|%)",
       pctOf: "{p} Prozent von {a} sind {b}.", pctUp: "{a} plus {p} Prozent sind {b}.", pctDown: "{a} minus {p} Prozent sind {b}. Du sparst {c}.", pctIs: "{a} von {b} sind {p} Prozent.",

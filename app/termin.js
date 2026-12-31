@@ -76,7 +76,7 @@
       left: /^(en )?(hoe lang (is|duurt) (dat|het) nog|hoeveel (dagen|tijd) (is|zijn|heb ik|duurt)( het| dat| er)?( nog)?|over hoeveel dagen( is (dat|het))?|hoeveel dagen nog)$|^(en )?hoe lang (nog|duurt het nog|nog tot dan|tot dan)$/, next: /^(en )?(daarna|dan|de volgende|wat (komt|is) (er )?(daarna|dan))$/,
       day: /^(en )?((op )?(welke|wat voor) (week)?dag( is (dat|het)| valt (dat|het))*|wanneer (is|was) (dat|het)( ook alweer)?)$/,
       need: /^(en )?wat (heb ik|moet ik|neem ik|doe ik|kan ik)( daarvoor| daar| er| dan| nu)*( nodig| meenemen| mee| doen| voorbereiden| meebrengen| voor)*$/,
-      where: /^(en )?(waar (is|moet ik)( dat| het)?( heen| naartoe| zijn| precies)*)$/ },
+      where: /^(en )?(waar (is|moet ik)( dat| het| die| hij)?( heen| naartoe| zijn| precies)*)$/ },
     pl: { mot: "Umów się wcześnie i zabierz dowód rejestracyjny.", shop: "Umów się wcześnie, warsztaty często nie mają wolnych miejsc.", doc: "Weź dokument ubezpieczenia i zapisz wcześniej pytania.",
       call: "Najlepiej zadzwoń wkrótce, wolne terminy są często dopiero za kilka tygodni.", gift: "Pomyśl zawczasu o kartce albo prezencie.", cmp: "Dobry moment, żeby porównać ceny.",
       tax: "Już teraz zbieraj rachunki i zaświadczenia.", bill: "Przygotuj paragon albo fakturę.", trip: "Sprawdź zawczasu, czy twój dokument jest jeszcze ważny.",

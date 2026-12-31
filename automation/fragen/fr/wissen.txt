@@ -12884,7 +12884,7 @@
 # Tipp
 
 5478 Où y a-t-il des volcans ?
-~ quels pays ont des volcans | volcans en france
+~ quels pays ont des volcans
 = Surtout autour du Pacifique, au Japon, en Indonésie ou au Chili. En Europe, en Italie et en Islande. En France, le Piton de la Fournaise à La Réunion est très actif.
 > -
 # Tipp
@@ -13362,3 +13362,165 @@
 = Avec une toux légère, souvent oui, de préférence à distance des autres ou avec un masque. Restez chez vous en cas de fièvre ou si vous vous sentez vraiment malade, et prévenez dès le matin.
 > -
 # Tipp
+
+5573 Que faire si je me réveille la nuit ?
+~ je me réveille la nuit | je me réveille la nuit et je n'arrive plus à dormir | réveils nocturnes que faire
+= Restez calme et ne regardez pas sans cesse l'heure. Si le sommeil ne revient pas après 20 minutes environ, levez-vous, lisez au calme avec peu de lumière et recouchez-vous dès que vous avez sommeil. Si cela dure des semaines, parlez-en au médecin.
+> -
+# Mayo Clinic | https://www.mayoclinic.org/diseases-conditions/insomnia/expert-answers/insomnia/faq-20057824
+
+5574 Quelle est la taille d'un trou noir ?
+~ quelle taille fait un trou noir | un trou noir est grand comment | combien pèse un trou noir
+= C'est très variable : les petits ont souvent la masse de quelques soleils, les plus gros celle de milliards. Celui au centre de la Voie lactée a environ 4,3 millions de fois la masse du Soleil.
+> -
+# NASA | https://science.nasa.gov/universe/black-holes/types
+
+5575 Que se passe-t-il si on tombe dans un trou noir ?
+~ peut-on tomber dans un trou noir | tomber dans un trou noir
+= La gravité tire bien plus fort sur le côté proche que sur l'autre : tout s'étire comme un spaghetti. On ne peut plus en ressortir. Personne ne sait exactement ce qui se passe au-delà du bord.
+> -
+# Royal Museums Greenwich | https://www.rmg.co.uk/stories/space-astronomy/what-happens-if-you-fall-black-hole
+
+5576 À combien serrer les écrous de roue ?
+~ couple de serrage des roues | serrage des boulons de roue
+= En général entre 110 et 130 Nm, la valeur exacte est dans le manuel. Prenez une clé dynamométrique, serrez en croix et vérifiez-les tous après environ 50 kilomètres.
+> -
+# AUTO BILD | https://www.autobild.de/artikel/radschrauben-radmuttern-nachziehen-stahlfelgen-alufelgen-28598803.html
+
+5579 Que donner à manger à mon chien qui a la diarrhée ?
+~ que mange un chien qui a la diarrhée | diarrhée du chien alimentation | que donner à un chien qui a la diarrhée
+= Pendant peu de temps, un repas léger en petites portions : riz blanc et poulet bouilli sans peau ni os, avec toujours de l'eau fraîche. Rien de gras. Sans amélioration rapide ou avec du sang, appelez le vétérinaire.
+> -
+# PDSA | https://www.pdsa.org.uk/diarrhoea-in-dogs
+
+5580 Combien de temps dure un coup de soleil ?
+~ durée d'un coup de soleil | quand passe un coup de soleil
+= En général il s'améliore en 7 jours, un léger souvent après trois jours environ. Restez à l'ombre d'ici là.
+> -
+# NHS | https://www.nhs.uk/conditions/sunburn/
+
+5581 Combien de temps faut-il pour aller sur la Lune ?
+~ combien de temps dure un voyage vers la lune | temps de trajet terre lune
+= Environ trois jours, comme les vols Apollo. Certaines sondes sans équipage prennent un chemin plus long et économe, et mettent des mois.
+> -
+# Space.com | https://www.space.com/how-long-does-it-take-to-get-to-the-moon
+
+5582 Combien de temps faut-il pour apprendre une langue ?
+~ combien de temps pour apprendre l'anglais | en combien de temps apprend-on une langue
+= Cela dépend de la langue. Pour une langue proche, comptez 600 à 750 heures de cours, pour une très différente jusqu'à 2 200. Pour des échanges simples, bien moins suffit.
+> -
+# US State Department (FSI) | https://webarchive.library.unt.edu/web/20210105072258/https://www.state.gov/foreign-language-training
+
+5583 Que puis-je manger avec du diabète ?
+~ alimentation diabète | que ne doit pas manger un diabétique | régime diabète
+= Rien n'est interdit. Légumes, fruits entiers, céréales complètes et légumes secs sont bons. Limitez sucreries, boissons sucrées, gras et alcool. Pas besoin de produits spéciaux. Parlez-en à votre médecin.
+> -
+# NHS | https://www.nhs.uk/conditions/type-2-diabetes/food-and-keeping-active
+
+5584 Comment enlever une tache de vin rouge sèche ?
+~ vieille tache de vin rouge | tache de vin séchée
+= Mouillez la tache, frottez avec du savon au fiel et laissez agir au moins 30 minutes. Lavez ensuite normalement. Testez d'abord sur un endroit caché ; sur la soie, tamponnez seulement.
+> -
+# dm | https://www.dm.de/tipps-und-trends/haushaltstipps/waschtipps/rotweinflecken-entfernen-2067924
+
+5585 Que puis-je faire contre le changement climatique ?
+~ comment agir pour le climat | protéger le climat au quotidien
+= Économisez l'énergie chez vous, prenez plus souvent le vélo, le bus ou le train, mangez plus végétal et jetez peu de nourriture. Achetez moins de neuf, réparez ou prenez d'occasion.
+> -
+# United Nations | https://www.un.org/en/actnow
+
+5588 Quelle est la température de la lave ?
+~ température de la lave | la lave est à combien de degrés
+= En général 1 100 à 1 250 degrés, à Hawaï environ 1 170. Elle devient solide vers 1 000 degrés, mais rougeoie encore longtemps.
+> -
+# USGS | https://www.usgs.gov/faqs/how-hot-hawaiian-volcano
+
+5589 Y a-t-il des volcans en France ?
+~ volcans en france | volcans d'auvergne | volcan actif en france
+= Oui. Le Piton de la Fournaise, à La Réunion, est très actif. En Martinique il y a la montagne Pelée. En Auvergne, le puy de Dôme et ses voisins dorment depuis des milliers d'années.
+> -
+# Wikipedia | https://fr.wikipedia.org/wiki/Piton_de_la_Fournaise
+
+5590 Combien vaut la Joconde ?
+~ valeur de la joconde | prix de la joconde
+= Elle n'est pas à vendre, donc elle n'a pas de prix. En 1962, elle a été estimée à 100 millions de dollars pour l'assurance, toujours le record pour un tableau.
+> -
+# Guinness World Records | https://www.guinnessworldrecords.com/world-records/highest-insurance-valuation-for-a-painting
+
+5591 Les verrues sont-elles contagieuses ?
+~ verrue contagieuse | attrape-t-on des verrues
+= Oui, par contact de peau ou par les serviettes et chaussures, mais le risque est faible. Elles mettent parfois des mois à apparaître. Couvrez-les à la piscine, ne grattez pas et lavez-vous les mains.
+> -
+# NHS | https://www.nhs.uk/conditions/warts-and-verrucas/
+
+5592 Combien de temps tient le frigo sans courant ?
+~ frigo panne de courant | congélateur panne de courant
+= Porte fermée, environ quatre heures. Ensuite, mieux vaut jeter viande, poisson, œufs et lait. Un congélateur plein tient environ 48 heures, à moitié plein environ 24.
+> -
+# CDC | https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html
+
+5593 Quelle taille fait un labrador et combien de temps vit-il ?
+~ taille d'un labrador | combien de temps vit un labrador | poids d'un labrador
+= Environ 55 à 57 centimètres de haut et en général 25 à 36 kilos. Il vit le plus souvent 10 à 14 ans.
+> -
+# Kennel Club, Purina | https://www.thekennelclub.org.uk/breed-standards/gundog/retriever-labrador
+
+5594 Peut-on mettre la laine au sèche-linge ?
+~ laine sèche-linge | pull en laine sèche-linge
+= Seulement si l'étiquette le permet clairement, et alors à basse température ou en programme laine. Sinon elle rétrécit. Le séchage à plat est plus sûr.
+> -
+# Woolmark | https://www.woolmark.com/care/can-i-tumble-dry-wool/
+
+5595 Tous les combien faut-il détartrer la bouilloire ?
+~ à quelle fréquence détartrer la bouilloire | tous les combien détartrer la bouilloire
+= Toutes les quatre à huit semaines, selon la dureté de l’eau. Si l’eau est très calcaire, toutes les deux semaines.
+> -
+# EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
+
+5596 Combien de temps se garde le vin chaud maison ?
+~ réchauffer du vin chaud | reste de vin chaud
+= Deux à trois jours, refroidi et bien fermé au réfrigérateur. Réchauffez-le ensuite doucement, sans le faire bouillir.
+> -
+# Aldi Süd | https://www.aldi-sued.de/tipps-trends/kueche/gluehwein-selber-machen
+
+5597 Comment accrocher un tableau sans percer ?
+~ tableau sans clou | accrocher un cadre sans trou
+= Avec des languettes adhésives pour cadres. Le mur doit être lisse et propre. Pesez d’abord le tableau : l’emballage indique le poids maximal.
+> -
+# Command (3M) | https://command.3m.co.uk/3M/en_GB/command-gb/how-to/how-to-hang-picture-without-nails/
+
+5598 Quel est le poisson le plus rapide ?
+~ animal le plus rapide dans l’eau | animal marin le plus rapide
+= On cite souvent le voilier, avec environ 110 km/h. Des mesures plus récentes donnent plutôt 35 à 55 km/h au maximum.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Sailfish
+
+5599 Où se trouve la mer Caspienne ?
+~ mer caspienne où | profondeur de la mer caspienne
+= Entre l’Europe et l’Asie. Elle est bordée par la Russie, le Kazakhstan, le Turkménistan, l’Iran et l’Azerbaïdjan. Elle atteint environ 1 000 mètres de profondeur.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Caspian_Sea
+
+5600 Comment nettoyer la plaque du four ?
+~ nettoyer plaque de cuisson du four | plaque du four brûlée
+= Faites-la tremper dans de l’eau chaude avec du liquide vaisselle ; le bicarbonate aide pour le brûlé. Pas de paille de fer, ni vinaigre ni acide citrique sur l’aluminium.
+> -
+# dm | https://www.dm.de/tipps-und-trends/haushaltstipps/putztipps/backblech-reinigen-2612434
+
+5601 À quelle vitesse va un tsunami ?
+~ vitesse d'un tsunami | un tsunami est-il rapide
+= En pleine mer, plus de 800 km/h, comme un avion. Près des côtes, il ralentit à 30 à 50 km/h environ, mais la vague grandit.
+> -
+# NOAA | https://www.noaa.gov/explainers/science-behind-tsunamis
+
+5602 Comment devenir infirmière ou infirmier ?
+~ devenir infirmière | comment devenir infirmière | études d'infirmière
+= Avec une formation en soins infirmiers reconnue. Dans l’UE, elle dure au moins trois ans, avec beaucoup de stages à l’hôpital.
+> -
+# Commission européenne | https://employment-social-affairs.ec.europa.eu/policies-and-activities/skills-and-qualifications/recognition-professional-qualifications/automatic-recognition_en
+
+5603 Peut-on congeler la pâte à pizza ?
+~ congeler pâte à pizza | décongeler pâte à pizza
+= Oui, de préférence avant qu’elle lève, en portions et bien emballée. Elle se garde jusqu’à trois mois. Décongelez-la une nuit au réfrigérateur, puis laissez-la lever.
+> -
+# Utopia | https://utopia.de/ratgeber/pizzateig-einfrieren-das-musst-du-beachten/

@@ -14,7 +14,7 @@
 
 (function (root) {
   var GROUPS = ["heylivo", "termine", "haushalt", "kochen", "auto", "geld", "gesundheit", "haustiere", "reisen", "familie", "garten", "technik", "behoerden", "masse", "wissen"];
-  var VERSION = 176; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
+  var VERSION = 177; // hochzählen, wenn sich Einträge ändern (sonst nimmt der Browser die alten)
   var SURE = 0.74, LATE = 0.66, APP = 0.6, GAP = 0.06, MAYBE = 0.55;
   // Je Sprache: stop = Wörter ohne Inhalt, end = Endungen, type = Art der Frage, mine = persönliche Frage.
   // Nur Sprachen, die hier stehen, haben einen Katalog.
@@ -967,6 +967,7 @@
     haupt: function (w, re) { var d = data[lang()], x = d && free(d.exact[simple(w)]); return x && re.test(simple(x.f[0])) ? x.f[0] : ""; },
     // Allgemeine Fragen, die sonst beim Wetter oder bei den Sonnenzeiten landen: "Warum regnet es?" (4277), "Wo geht die Sonne auf?" (5454), "Wie funktioniert das Internet?" (5477, nicht der eigene Vertrag)
     immer: function (text) { var d = data[lang()], x = d && free(d.exact[simple(text)]); return x && /^(?:1365|1367|3844|4277|5454|5477|548[4-8])$/.test(x.i) ? give(x) : null; },
+    hauptNr: function (text) { var d = data[lang()], s = simple(text), x = d && d.exact[s]; x = x && x.f ? x : x && x.r; return x && x.f && simple(x.f[0]) === s ? x.i : 0; }, // Nummer, wenn das die Hauptfrage eines Eintrags ist
     said: function (text) { var d = data[lang()]; return !!(d && d.exact[simple(text)]); }, // steht genau so im Katalog
     // für vor.js: beginnt der Text wie eine Frage, Anteil der Allerweltswörter einer Sprache, Tippfehler berichtigt
     asks: function (text, l) { l = l || lang(); return !!L[l] && L[l].asks.test(simple(text) + " "); },

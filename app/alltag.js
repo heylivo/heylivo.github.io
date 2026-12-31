@@ -168,10 +168,31 @@
   };
   var root_ = typeof window !== "undefined" ? window : globalThis;
   function clean(t) { return t.replace(/[’`´]/g, "'").replace(/^[¿¡\s]+|[\s?!.;]+$/g, "").replace(/\s+/g, " "); }
+  var VATER = {
+    el: [/^και (?:η γιορτή )?του (?:πατέρα|μπαμπά)$/i, "Πότε είναι η γιορτή του πατέρα;"], es: [/^y (?:el )?(?:día )?del padre$/i, "¿Cuándo es el Día del Padre?"], fr: [/^et (?:la fête des|celle des) pères$/i, "Quand est la fête des pères ?"],
+    it: [/^e (?:quella|la festa) del (?:papà|babbo)$/i, "Quando è la festa del papà?"], pt: [/^e (?:o )?(?:dia )?do pai$/i, "Quando é o Dia do Pai?"]
+  };
+  var WICHTIG = {
+    de: [/^(?:und )?was ist (?:davon )?(?:am wichtigsten|das wichtigste)(?: davon)?$/i, "Habe ich etwas vergessen?", /^und (?:die |in der )?nächste$/i, "nächste woche"],
+    en: [/^(?:and )?(?:what(?:'s| is) (?:the )?most important|which (?:one )?is (?:the )?most important)$/i, "What's coming up?", /^and the next(?: one)?$/i, "next week"],
+    el: [/^(?:και )?(?:ποιο|τι) είναι (?:το )?πιο σημαντικό$/i, "Πότε είναι το επόμενο ραντεβού μου;", /^και την επόμενη$/i, "την επόμενη εβδομάδα"],
+    es: [/^(?:y )?(?:qué|cuál) es lo más importante$/i, "Muéstrame mis citas", /^y la (?:próxima|siguiente)$/i, "la próxima semana"],
+    fr: [/^(?:et )?(?:qu'est-ce qui est le plus important|le plus important(?:,)? c'est quoi)$/i, "Quel est mon prochain rendez-vous ?", /^et la (?:prochaine|suivante)$/i, "la semaine prochaine"],
+    it: [/^(?:e )?(?:qual è la cosa più importante|cosa è più importante)$/i, "Mostrami tutti gli appuntamenti", /^e la (?:prossima|successiva)$/i, "la prossima settimana"],
+    nl: [/^(?:en )?wat is (?:het )?belangrijkste$/i, "Laat alle afspraken zien", /^en (?:de )?(?:volgende|die daarna)$/i, "volgende week"],
+    pl: [/^(?:a )?co jest najważniejsze$/i, "Pokaż wszystkie terminy", /^a w (?:przyszłym|następnym)$/i, "w przyszłym tygodniu"],
+    pt: [/^(?:e )?o que é (?:o )?mais importante$/i, "Mostra os meus compromissos", /^e na (?:próxima|seguinte)$/i, "na próxima semana"],
+    tr: [/^(?:peki )?en önemlisi (?:ne|hangisi)$/i, "Sırada ne var?", /^peki (?:gelecek|önümüzdeki)$/i, "gelecek hafta"]
+  };
   function eigen(t) {
     var l = typeof LANG === "string" ? LANG : "de", o = OWN[l], m = o && o[0].exec(clean(t));
     var last = root_.livoLast, B = o && !m && last && last.kind === "own" && Date.now() - last.at < 300000 ? new RegExp("^(?:(?:und|and|και|y|et|e|en|a|peki) )?(" + o[1] + ")$", "i") : null; // "Was habe ich heute?" - "Und nächste Woche?"
     if (B && (o[0].test(clean(last.q)) || B.test(clean(last.q)))) m = B.exec(clean(t));
+    if (VATER[l] && last && Date.now() - last.at < 300000 && VATER[l][0].test(clean(t)) && /μητέρα|μάνα|madre|mères|mamma|mãe/i.test(last.q)) return VATER[l][1]; // "Y el del padre?" nach dem Muttertag
+    if (o && !m && last && last.kind === "own" && Date.now() - last.at < 300000 && WICHTIG[l]) { // "Was ist das Wichtigste?", "Y la próxima" nach dem eigenen Kalender
+      if (WICHTIG[l][0].test(clean(t))) return WICHTIG[l][1];
+      if (WICHTIG[l][2].test(clean(t)) && /woche|week|εβδομάδα|semana|semaine|settimana|tydzień|tygodni|hafta/i.test(last.q)) m = [t, WICHTIG[l][3]];
+    }
     var c = clean(t), g = null;
     (FIX[l] || []).some(function (f) { return new RegExp(f[0].source, "i").test(c) && (g = c.replace(new RegExp(f[0].source, "i"), f[1])); });
     if (g) return g.replace("{tomorrow}", function () { return ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][(new Date().getDay() + 1) % 7]; });

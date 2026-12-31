@@ -211,7 +211,8 @@
     // Flugzeit ohne Startort und ohne gemerkten Ort: ab der Hauptstadt der Sprache, der Name steht in der Antwort
     var home = W.home() || (mode === "fly" && AB[LANG] ? { n: AB[LANG][0], lat: AB[LANG][1], lon: AB[LANG][2] } : null), one = !fix && seg.length === 1 && (x.to || mode === "fly") ? part(x.a, x.b) : "";
     if (!tries.length && !one) return null;
-    var later = both(tries).then(function (r) {
+    // "Lot do Nowego Jorku": erst der ganze Name nach "nach", sonst wird daraus "Nowe - Jork"
+    var later = (one && x.to && home && one.indexOf(" ") > 0 ? find(one).then(function (p) { return p ? [home, p] : both(tries); }) : both(tries)).then(function (r) {
       if (r || !one) return r;
       return find(one).then(function (p) { if (!p) return null; if (!home) { none = true; return null; } if (mode === "fly" && AB[LANG] && Math.abs(home.lat - p.lat) + Math.abs(home.lon - p.lon) < .5) home = { n: AB[LANG][0], lat: AB[LANG][1], lon: AB[LANG][2] }; return [home, p]; });
     }).then(function (r) {

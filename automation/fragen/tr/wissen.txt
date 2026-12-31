@@ -2237,7 +2237,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Juri_Alexejewitsch_Gagarin
 
 1914 Yer çekimi nedir?
-~ newton ne buldu | yerçekimi kanunu | ayda yer çekimi
+~ newton ne buldu | yerçekimi kanunu | ayda yer çekimi | yerçekimi nedir
 = Kütlelerin birbirini çektiği kuvvet, bu yüzden her şey yere düşer. Isaac Newton 17. yüzyılda anlattı. Ay'da yalnızca altıda biridir.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Gravitation
@@ -6161,7 +6161,7 @@
 # Wikipedia | https://de.wikipedia.org/wiki/Hühnerei
 
 4349 Ateşim çıkınca ne yapmalıyım?
-~ ateşim var | ateşe ne iyi gelir | ateş nasıl düşer
+~ ateşim var | ateşe ne iyi gelir | ateş nasıl düşer | ateşte ne yapmalı | ateşim var ne yapmalıyım
 = Dinlen ve bol sıvı iç. Üç günden uzun sürerse veya 39,5 dereceyi geçerse doktora sor. Üç aydan küçük bebekte hemen doktora git.
 > -
 # Wikipedia | https://de.wikipedia.org/wiki/Fieber
@@ -12847,7 +12847,7 @@
 # Tipp
 
 5478 Yanardağlar nerede var?
-~ hangi ülkelerde yanardağ var | türkiye'de yanardağ var mı
+~ hangi ülkelerde yanardağ var
 = En çok Pasifik çevresinde: Japonya, Endonezya, Şili. Avrupa'da İtalya ve İzlanda'da. Türkiye'de de Ağrı, Erciyes, Nemrut gibi yanardağlar var, bugün sakinler.
 > -
 # Tipp
@@ -13325,3 +13325,165 @@
 = Hafif öksürükle çoğu zaman olur, en iyisi mesafeli ya da maskeyle. Ateşin varsa veya kendini gerçekten hasta hissediyorsan evde kal ve sabah erkenden iş yerine haber ver.
 > -
 # Tipp
+
+5573 Gece uyanırsam ne yapmalıyım?
+~ gece uyanıyorum | gece uyanıp tekrar uyuyamıyorum | gece uyanınca ne iyi gelir
+= Sakin kal ve sürekli saate bakma. Yaklaşık 20 dakikada uyuyamazsan kalk, az ışıkta sakin bir şey oku ve uykun gelince yatağa dön. Haftalarca sık olursa doktorla konuş.
+> -
+# Mayo Clinic | https://www.mayoclinic.org/diseases-conditions/insomnia/expert-answers/insomnia/faq-20057824
+
+5574 Kara delik ne kadar büyük?
+~ kara delikler ne kadar büyük | kara delik kaç kilo | kara deliğin büyüklüğü
+= Çok değişir: küçükleri çoğu zaman birkaç güneş kütlesindedir, en büyükleri milyarlarca. Samanyolu'nun ortasındaki yaklaşık 4,3 milyon güneş kütlesindedir.
+> -
+# NASA | https://science.nasa.gov/universe/black-holes/types
+
+5575 Kara deliğe düşersen ne olur?
+~ kara deliğe düşülür mü
+= Yerçekimi yakın tarafı uzak taraftan çok daha güçlü çeker, bu yüzden her şey spagetti gibi uzar. Bir daha çıkılmaz. Kenarın ötesinde ne olduğunu kimse tam bilmiyor.
+> -
+# Royal Museums Greenwich | https://www.rmg.co.uk/stories/space-astronomy/what-happens-if-you-fall-black-hole
+
+5576 Bijonlar ne kadar sıkılır?
+~ bijon torku | tekerlek bijonu tork değeri | jant bijonu kaç nm
+= Genelde 110 ile 130 Nm, tam değer araç kitapçığında yazar. Tork anahtarı kullan, çapraz sık ve yaklaşık 50 kilometre sonra hepsini yeniden kontrol et.
+> -
+# AUTO BILD | https://www.autobild.de/artikel/radschrauben-radmuttern-nachziehen-stahlfelgen-alufelgen-28598803.html
+
+5579 İshal olan köpeğe ne yedirilir?
+~ ishal köpek ne yer | köpek ishalken ne yemeli | köpeğim ishal ne yedireyim
+= Kısa süre küçük porsiyonlarla hafif yemek: sade beyaz pirinç ve derisiz, kemiksiz haşlanmış tavuk, hep taze su da olsun. Yağlı hiçbir şey verme. Çabuk düzelmezse ya da kan varsa veterineri ara.
+> -
+# PDSA | https://www.pdsa.org.uk/diarrhoea-in-dogs
+
+5580 Güneş yanığı ne kadar sürer?
+~ güneş yanığı ne zaman geçer | güneş yanığı kaç günde geçer
+= Genelde 7 gün içinde düzelir, hafifi çoğu zaman yaklaşık üç günde. O zamana kadar güneşten uzak dur.
+> -
+# NHS | https://www.nhs.uk/conditions/sunburn/
+
+5581 Aya gitmek ne kadar sürer?
+~ aya yolculuk kaç gün sürer | roket aya ne kadar sürede gider
+= Yaklaşık üç gün. Apollo uçuşları bu kadar sürdü. İnsansız bazı araçlar yakıt için daha uzun bir yoldan gider ve aylarca yolda kalır.
+> -
+# Space.com | https://www.space.com/how-long-does-it-take-to-get-to-the-moon
+
+5582 Bir dil ne kadar sürede öğrenilir?
+~ ingilizce ne kadar sürede öğrenilir | dil öğrenmek ne kadar sürer
+= Dile bağlı. Benzer diller için yaklaşık 600-750 ders saati, çok farklı olanlar için 2.200 saate kadar hesapla. Basit sohbetler için çok daha azı yeter.
+> -
+# US State Department (FSI) | https://webarchive.library.unt.edu/web/20210105072258/https://www.state.gov/foreign-language-training
+
+5583 Diyabette ne yiyebilirim?
+~ şeker hastası ne yemeli | diyabet diyeti | şeker hastası ne yememeli
+= Hiçbir şey yasak değil. Sebze, bütün meyve, tam tahıl ve bakliyat iyidir. Tatlıyı, şekerli içecekleri, yağlıyı ve alkolü sınırla. Özel diyabet ürünleri gerekmez. Planını doktorunla konuş.
+> -
+# NHS | https://www.nhs.uk/conditions/type-2-diabetes/food-and-keeping-active
+
+5584 Kurumuş kırmızı şarap lekesi nasıl çıkar?
+~ eski şarap lekesi | kurumuş şarap lekesi
+= Lekeyi ıslat, leke sabunu sür ve en az 30 dakika beklet. Sonra normal yıka. Önce görünmeyen bir yerde dene, ipekte yalnızca bastır.
+> -
+# dm | https://www.dm.de/tipps-und-trends/haushaltstipps/waschtipps/rotweinflecken-entfernen-2067924
+
+5585 İklim değişikliğine karşı ne yapabilirim?
+~ iklimi nasıl korurum | iklim için ne yapabilirim
+= Evde enerji tasarrufu yap, daha sık bisiklet, otobüs ya da tren kullan, daha çok bitkisel ye ve az yemek at. Daha az yeni şey al, onar ya da ikinci el seç.
+> -
+# United Nations | https://www.un.org/en/actnow
+
+5588 Lav ne kadar sıcaktır?
+~ lav kaç derece | lavın sıcaklığı
+= Genelde yaklaşık 1.100 ile 1.250 derece, Hawaii'de 1.170 civarı. Yaklaşık 1.000 derecede katılaşır ama uzun süre daha kızarır.
+> -
+# USGS | https://www.usgs.gov/faqs/how-hot-hawaiian-volcano
+
+5589 Türkiye'de yanardağ var mı?
+~ türkiye'deki yanardağlar | türkiye'de volkan var mı
+= Evet: Ağrı Dağı, Nemrut, Erciyes ve Hasan Dağı yanardağdır. Şu anda uyuyorlar, uzun süredir büyük bir patlama olmadı.
+> -
+# Wikipedia | https://tr.wikipedia.org/wiki/Ağrı_Dağı
+
+5590 Mona Lisa ne kadar eder?
+~ mona lisa'nın değeri | mona lisa kaç para
+= Satılık değil, yani fiyatı yok. 1962'de sigorta için 100 milyon dolar değer biçildi, bir tablo için hâlâ rekor.
+> -
+# Guinness World Records | https://www.guinnessworldrecords.com/world-records/highest-insurance-valuation-for-a-painting
+
+5591 Siğil bulaşıcı mı?
+~ siğil bulaşır mı | siğil nasıl bulaşır
+= Evet, ten teması ya da havlu ve ayakkabıyla bulaşır ama risk düşüktür. Görünmesi aylar sürebilir. Yüzerken üstünü kapat, kaşıma ve sonra ellerini yıka.
+> -
+# NHS | https://www.nhs.uk/conditions/warts-and-verrucas/
+
+5592 Elektrik kesilince buzdolabı ne kadar soğuk kalır?
+~ elektrik kesintisi buzdolabı | elektriksiz dondurucu
+= Kapağı kapalıysa yaklaşık dört saat. Sonra et, balık, yumurta ve sütü atmak daha iyi. Dolu dondurucu yaklaşık 48, yarı dolu olan yaklaşık 24 saat dayanır.
+> -
+# CDC | https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html
+
+5593 Labrador ne kadar büyür ve kaç yıl yaşar?
+~ labrador ne kadar büyür | labrador kaç yıl yaşar | labrador kaç kilo
+= Yaklaşık 55-57 santim boyunda ve genelde 25-36 kilodur. Çoğunlukla 10-14 yıl yaşar.
+> -
+# Kennel Club, Purina | https://www.thekennelclub.org.uk/breed-standards/gundog/retriever-labrador
+
+5594 Yün kurutma makinesine girer mi?
+~ yün kurutma makinesi | yün kazak kurutmaya girer mi
+= Yalnızca etiketi açıkça izin veriyorsa, o zaman da düşük ısıda ya da yün programında. Yoksa çeker. Yatırarak kurutmak daha güvenli.
+> -
+# Woolmark | https://www.woolmark.com/care/can-i-tumble-dry-wool/
+
+5595 Su ısıtıcısının kireci ne sıklıkla temizlenmeli?
+~ su ısıtıcısı ne sıklıkla temizlenir | kettle kireci ne sıklıkla temizlenir
+= Suyun sertliğine göre dört ila sekiz haftada bir. Su çok kireçliyse iki haftada bir.
+> -
+# EnBW | https://www.enbw.com/blog/wohnen/energie-sparen/wasserkocher-entkalken-so-gehts-schritt-fuer-schritt/
+
+5596 Ev yapımı sıcak şarap ne kadar dayanır?
+~ sıcak şarap tekrar ısıtılır mı | kalan sıcak şarap
+= Soğuduktan sonra ağzı kapalı olarak buzdolabında iki üç gün. Sonra yavaşça ısıt ve kaynatma.
+> -
+# Aldi Süd | https://www.aldi-sued.de/tipps-trends/kueche/gluehwein-selber-machen
+
+5597 Delmeden tablo nasıl asılır?
+~ çivisiz tablo asma | duvarı delmeden tablo asmak
+= Tablo için yapışkan bantlarla. Duvar düz ve temiz olmalı. Önce tabloyu tart: Bantların ne kadar taşıdığı pakette yazar.
+> -
+# Command (3M) | https://command.3m.co.uk/3M/en_GB/command-gb/how-to/how-to-hang-picture-without-nails/
+
+5598 En hızlı balık hangisi?
+~ suda en hızlı hayvan | denizdeki en hızlı hayvan
+= Genelde yelken balığı söylenir, saatte yaklaşık 110 km. Yeni ölçümler ise en fazla 35 ila 55 km gösteriyor.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Sailfish
+
+5599 Hazar Denizi nerede?
+~ hazar denizi hangi ülkelerde | hazar denizi ne kadar derin
+= Avrupa ile Asya arasında. Kıyısında Rusya, Kazakistan, Türkmenistan, İran ve Azerbaycan var. Derinliği yaklaşık 1.000 metreyi bulur.
+> -
+# Wikipedia | https://en.wikipedia.org/wiki/Caspian_Sea
+
+5600 Fırın tepsisini nasıl temizlerim?
+~ fırın tepsisi temizliği | yanmış fırın tepsisi
+= Sıcak su ve bulaşık deterjanında beklet, yanıklarda karbonat işe yarar. Bulaşık teli kullanma, alüminyumda sirke ve sitrik asit de kullanma.
+> -
+# dm | https://www.dm.de/tipps-und-trends/haushaltstipps/putztipps/backblech-reinigen-2612434
+
+5601 Tsunami ne kadar hızlıdır?
+~ tsunami hızı | tsunami saatte kaç km gider
+= Derin denizde saatte 800 km'yi aşar, uçak kadar hızlıdır. Kıyıya yaklaşınca 30-50 km'ye yavaşlar ama dalga yükselir.
+> -
+# NOAA | https://www.noaa.gov/explainers/science-behind-tsunamis
+
+5602 Nasıl hemşire olurum?
+~ hemşire olmak | nasıl hemşire olunur | hemşirelik eğitimi
+= Tanınan bir hemşirelik eğitimiyle. AB'de tam zamanlı eğitim en az üç yıl sürer ve hastanede bol uygulama içerir.
+> -
+# Avrupa Komisyonu | https://employment-social-affairs.ec.europa.eu/policies-and-activities/skills-and-qualifications/recognition-professional-qualifications/automatic-recognition_en
+
+5603 Pizza hamuru dondurulur mu?
+~ pizza hamuru dondurmak | pizza hamuru çözdürme
+= Evet, en iyisi mayalanmadan önce, porsiyonlar halinde ve hava almayacak şekilde. Üç aya kadar dayanır. Gece buzdolabında çözdür, sonra mayalanmasını bekle.
+> -
+# Utopia | https://utopia.de/ratgeber/pizzateig-einfrieren-das-musst-du-beachten/

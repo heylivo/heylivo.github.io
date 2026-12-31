@@ -146,7 +146,7 @@
     }
   };
   // Polnische Ortsnamen, die sich stärker beugen ("we Wiedniu", "w Pradze", "w Nowym Jorku")
-  var PL_IRR = { warszawie: "warszawa", wiedniu: "wieden", pradze: "praga", "nowym jorku": "nowy jork", rydze: "ryga", hadze: "haga", lodzi: "lodz", atenach: "ateny",
+  var PL_IRR = { warszawie: "warszawa", wiedniu: "wieden", pradze: "praga", "nowym jorku": "nowy jork", "nowego jorku": "nowy jork", rydze: "ryga", hadze: "haga", lodzi: "lodz", atenach: "ateny",
     "zielonej gorze": "zielona gora", "jeleniej gorze": "jelenia gora", "nowym saczu": "nowy sacz", "nowym targu": "nowy targ", "bielsku bialej": "bielsko biala" };
 
   var X, K, pending = null;        // pending = Frage, zu der Livo gerade nach dem Ort gefragt hat

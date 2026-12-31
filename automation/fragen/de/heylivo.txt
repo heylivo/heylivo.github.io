@@ -203,7 +203,7 @@
 = Bei wichtigen Fristen zweimal: so viele Tage vorher, wie du einstellst, und noch einmal kurz vor Ablauf. Bei Terminen mit Uhrzeit auf Wunsch auch kurz vorher.
 
 4034 Erinnert mich Livo auch, wenn das Handy aus ist?
-~ erinnerst du mich auch wenn das handy aus ist | erinnerst du mich wenn die app zu ist | muss die app offen sein | muss die app immer laufen | kommt die erinnerung wenn die app geschlossen ist | kommt die erinnerung im flugmodus | was ist wenn mein akku leer ist
+~ erinnerst du mich auch wenn das handy aus ist | erinnerst du mich wenn die app zu ist | muss die app offen sein | muss die app immer laufen | kommt die erinnerung wenn die app geschlossen ist | kommt die erinnerung im flugmodus | was ist wenn mein akku leer ist | kommt die erinnerung auch wenn das handy aus ist | kommt die auch wenn das handy aus ist | kommen die erinnerungen auch wenn das handy aus ist
 = Die App muss nicht offen sein. Ist das Handy aus, kommt die Erinnerung, sobald es wieder an und online ist, bis zu sieben Tage später.
 
 4035 Schickt mir heylivo E-Mails oder ruft mich an?
@@ -303,7 +303,7 @@
 = Tippe in der Liste auf den Termin und dann ganz unten auf „Löschen“.
 
 4059 Wie ändere ich einen Termin?
-~ wie verschiebe ich einen termin | wie kann ich einen termin verschieben | wie kann ich eine frist verlängern | termin ändern wie geht das | wie ändere ich datum und uhrzeit | wie bearbeite ich einen termin | der termin hat sich geändert was mache ich
+~ wie verschiebe ich einen termin | wie kann ich einen termin verschieben | wie kann ich eine frist verlängern | termin ändern wie geht das | wie ändere ich datum und uhrzeit | wie bearbeite ich einen termin | der termin hat sich geändert was mache ich | kann ich die zeit ändern | kann ich die uhrzeit ändern | wie ändere ich die uhrzeit
 = Tippe in der Liste auf den Termin und dann auf „Bearbeiten“. Dort kannst du Datum, Uhrzeit und Text ändern.
 
 4060 Wie trage ich einen Termin ein?
