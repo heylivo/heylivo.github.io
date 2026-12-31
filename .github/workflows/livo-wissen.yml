@@ -1,7 +1,7 @@
 name: Livo-Wissen (Frag Livo)
 
 # Jede Nacht (bis 29.12.2026 nur montags): Fragen, die "Frag Livo" nicht beantworten konnte, aus Wikipedia und den heylivo-Texten beantworten
-# (automation/wissen/livo_wissen.mjs), danach stellt sich Livo selbst Fragen (--sammeln), bis die freie Tagesmenge verbraucht ist.
+# (automation/wissen/livo_wissen.mjs), NUR Fragen der Nutzer. (Eigene Fragen, --sammeln, sind seit 31.12.2026 aus: Entscheidung des Inhabers.)
 # Kostenlos: Sprachmodell gpt-oss-120b bei Cloudflare Workers AI (seit 29.12.2026; 10.000 Neurons am Tag frei, neu ab 00:00 UTC, danach
 # Fehler statt Kosten; Secrets CF_AI_TOKEN, CF_ACCOUNT_ID). Antwortet Cloudflare nicht, läuft Qwen2.5 7B hier im Ablauf (Ollama).
 # Die Datenschutzerklärung nennt beide Wege (Abschnitt 6 und 11) - bei Änderungen dort anpassen.
@@ -117,7 +117,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          ARGS="--sammeln"
+          ARGS=""
           [ "$SEED" = "yes" ] && ARGS="$ARGS --seed"
           [ "$DRY" = "yes" ] && ARGS="$ARGS --dry"
           [ "$RUECK" = "yes" ] && ARGS="$ARGS --rueck"

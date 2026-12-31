@@ -16,7 +16,7 @@
 //    Verarbeitete Fragen löschen, Übersicht als GitHub-Issue (Label "livo-wissen") mit Beleg aus der Quelle;
 //    "/loeschen 12" im Issue nimmt Antwort 12 wieder aus der App, "/ok 12" stellt sie wieder ein.
 //
-// Eigene Fragen (--sammeln, seit 29.12.2026, nur mit Cloudflare): Ist die Liste der Nutzerfragen fertig, denkt sich das Modell aus dem
+// Eigene Fragen (--sammeln, seit 29.12.2026, nur mit Cloudflare; seit 31.12.2026 AUS - Livo lernt nur noch aus Fragen der Nutzer): Ist die Liste der Nutzerfragen fertig, denkt sich das Modell aus dem
 // Rest der Tagesmenge Alltagsfragen aus (THEMEN, wechselnde Sprachen) und beantwortet sie auf demselben Weg, höchstens EIGEN_MAX neue
 // am Tag. Keine Gesundheit, kein Geld, kein Recht. Was nicht alles besteht, wird verworfen, nicht gespeichert. Bremse: Hat die
 // Sonntagsprüfung in den letzten 7 Tagen etwas gemeldet (Issue "livo-pruefung"), ruht das Sammeln.
