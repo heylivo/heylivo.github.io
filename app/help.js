@@ -178,7 +178,7 @@
   }
   function say(h, key, hits) {
     var one = hits && hits.length === 1 ? K.fill(h.T.named, { n: K.title(hits[0]) }) : h.T.item;
-    return K.fill(h.T[key], { it: one, edit: t("edit"), del: t("delete"), done: t("done"), push: t("info.push"), code: LANG.toUpperCase() });
+    return K.fill(window.livoMenue ? livoMenue.help(key, h.T[key]) : h.T[key], { it: one, edit: t("edit"), del: t("delete"), done: t("done"), push: t("info.push"), code: LANG.toUpperCase() });
   }
   function tryThis(h, words) { // zwei Beispiele, abwechselnd; nie die Frage, die gerade gestellt wurde
     var n = turn++ % 2 * 2;

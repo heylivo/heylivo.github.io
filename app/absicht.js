@@ -189,7 +189,7 @@
       if (rest.split(/\s+/).some(function (x) { return x && !r.fill[x] && !/^\d+$/.test(x); })) continue;
       if (typeof u.k === "number") return { nr: u.k, k: "app" };
       var plus = u.k !== "del" && u.k !== "photo" && typeof canEdit === "function" && !canEdit() ? " " + kit.H[LANG].T.plus : "";
-      var a = T[LANG][u.k] ? window.livoKit.fill(T[LANG][u.k], { edit: t("edit"), every: t("form.every"), week: t("everyopt.d7"), year: t("everyopt.12"), note: t("form.note"), soon: t("form.soon"), push: t("info.push") }) : kit.say(kit.H[LANG], u.k, []);
+      var a = T[LANG][u.k] ? window.livoKit.fill(window.livoMenue ? livoMenue.help(u.k, T[LANG][u.k]) : T[LANG][u.k], { edit: t("edit"), every: t("form.every"), week: t("everyopt.d7"), year: t("everyopt.12"), note: t("form.note"), soon: t("form.soon"), push: t("info.push") }) : kit.say(kit.H[LANG], u.k, []);
       return { t: a + plus, k: u.k };
     }
     return null;

@@ -838,7 +838,7 @@
     root.livoSource = r.q ? { label: "Quelle: " + r.q, short: r.q, href: r.u || "" } : null;
     var p = r.e ? plan(r.e[1]) : null;
     if (p) { p.title = r.e[0]; p.label = typeof livoAddLabel === "function" ? livoAddLabel() : "+"; root.livoOffer = p; }
-    return r.a;
+    return root.livoMenue ? root.livoMenue.answer(r.i, r.a) : r.a;
   }
 
   // P(Antwort | Frage) (wahl.js, 26.12.2026): Merkmale je Kandidat [{ e, x: [Zahlen] }] - Reihenfolge nie ändern, die Gewichte hängen daran

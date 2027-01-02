@@ -308,6 +308,7 @@ function tipText() {
   return tipData.tips[tipIndex(n, tipData.tips.length)];
 }
 function tipHTML() {
+  if (window.livoMenue && livoMenue.on()) return ""; // am Handy weggelassen: Start zeigt gleich die Fristen
   var text = tipText();
   return !text || tipClosedOn === toISO(today()) ? "" : '<div class="tipbox"><span class="tipbox-ico" aria-hidden="true">' + ico("lightbulb") + '</span>' +
     '<div><b>' + esc(t("tip.title")) + '</b><small>' + esc(text) + '</small></div>' +
@@ -476,7 +477,7 @@ function render() {
   document.getElementById("inapp").innerHTML = inappHTML();
   // Ohne Fristen stehen Vorlagen und Eingabe schon groß auf der Seite: der runde Knopf würde "Alle Vorlagen ansehen" verdecken
   document.body.classList.toggle("noitems", !items.length);
-  if (!items.length) { controls.innerHTML = stat.innerHTML = ""; list.innerHTML = emptyHTML(); return; }
+  if (!items.length) { controls.innerHTML = stat.innerHTML = ""; list.innerHTML = emptyHTML(); if (window.livoMenue) livoMenue.painted(); return; }
   var all = sortedItems();
   var now = all.filter(function (it) { return status(it).key !== "later"; });
   var later = all.filter(function (it) { return status(it).key === "later"; });
@@ -487,13 +488,16 @@ function render() {
   // Demo: nichts gespeichert, kein Konto, kein Plus - keine Symbole (zum Ansehen der Gestaltung: &icons=1,
   // dann auch die Glocke "Erinnern" wie bei ausgeschalteten Erinnerungen)
   if (DEMO && params.get("icons") && !pushState) pushState = "off";
-  stat.innerHTML = DEMO && !params.get("icons") ? "" : infoHTML();
+  // Handy: Konto, Kalender, Erinnerungen und Plus stehen im Menü unter "Mehr", hier nur eine kurze Zeile, wenn etwas fehlt
+  var phone = window.livoMenue && livoMenue.on();
+  stat.innerHTML = phone ? livoMenue.note() : DEMO && !params.get("icons") ? "" : infoHTML();
   var html = tipHTML() + todayHTML(all) + (now.length
     ? '<h2 class="sec sec-now">' + t("sec.now") + ' <span>' + now.length + '</span></h2>' + now.map(card).join("")
     : '<div class="allgood">' + t("allgood") + '</div>');
   // Ohne "Alles im Blick" trotzdem der Knopf "Jahr im Blick"
   html += later.length ? laterHTML(later) : '<div class="sec-row"><div class="filterrow">' + yearBtnHTML() + '</div></div>';
   list.innerHTML = html;
+  if (window.livoMenue) livoMenue.painted();
 }
 
 // Filter für "Alles im Blick": alle / fällig in den nächsten 7 bzw. 30 Tagen (ab heute gezählt).
@@ -613,6 +617,7 @@ function showYear() {
       : '<div class="ymonths">' + months + '</div>' +
         '<div class="ydetail" id="ydetail">' + yearHintHTML() + '</div>'));
   sheet.classList.add("kal"); // am Handy oben Platz lassen, damit sich der Kalender leicht schließen lässt
+  if (window.livoMenue) livoMenue.root("cal");
   showYear.occ = occ;
   showYear.hol = hol;
   var pick = document.getElementById("yhol");
@@ -720,6 +725,7 @@ function openSheet(html) {
   sheetBg.hidden = false;
   document.body.classList.add("lock");
   sheet.scrollTop = 0;
+  if (window.livoMenue) livoMenue.opened(); // am Handy: ganze Seite über dem Menü (menue.js)
 }
 function closeSheet() {
   stopListening();
@@ -732,6 +738,7 @@ function closeSheet() {
   sheet.hidden = true;
   sheetBg.hidden = true;
   document.body.classList.remove("lock");
+  if (window.livoMenue) livoMenue.closed();
 }
 
 function showPicker() {
@@ -758,6 +765,7 @@ function showPicker() {
     html += catHead(c) + '<div class="tpls">' + list.map(tplBtn).join("") + '</div>';
   });
   openSheet(html + '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
+  if (window.livoMenue) livoMenue.root("neu");
   sheet.classList.add("halb"); // nur zwei Drittel hoch: darüber bleibt viel Platz zum Schließen
 }
 
@@ -861,6 +869,7 @@ function showVoice(ask) {
       '<button type="button" class="btn light" data-act="close">' + t("cancel") + '</button>');
   }
 
+  if (ask && window.livoMenue) livoMenue.root("ask");
   askMode = !!ask;
   askedHere = askedAloud = false;
   if (ask) {
@@ -1900,7 +1909,7 @@ function showPlus(focus) {
     '<button type="button" class="btn light" data-act="close">OK</button>');
   if (calendar) {
     loadCalendar(false);
-    if (focus === "calendar") document.getElementById("calBox").scrollIntoView({ block: "start" });
+    if (focus === "calendar" && !sheet.classList.contains("page")) document.getElementById("calBox").scrollIntoView({ block: "start" });
   }
 }
 
@@ -2051,6 +2060,9 @@ document.addEventListener("click", function (e) {
     });
     return;
   }
+  // Handy: diese drei sind Reiter im Menü unten (menue.js)
+  var page = { add: "neu", ask: "ask", year: "cal", giftFirst: "neu" }[act];
+  if (page && window.livoMenue && livoMenue.on()) { if (act === "giftFirst") giftPending = true; return livoMenue.go(page); }
   if (act === "add") showPicker();
   else if (act === "voice") showVoice();
   else if (act === "ask") showVoice(true);
@@ -2197,6 +2209,7 @@ async function start() {
   if (giftCode) showGiftStart(); // Gratis-Aktion: ?gift=<Code> aus der DM, dem Facebook-Beitrag oder der Werbung
   else if (params.get("add")) showIncoming(readIncoming()); // geteilte Frist (WhatsApp, Viber …)
   else if (params.get("say")) understand(params.get("say"));
+  else if (window.livoMenue && livoMenue.on() && (show === "add" || show === "year")) livoMenue.go(show === "add" ? "neu" : "cal");
   else if (show === "add") showPicker();
   else if (show === "voice") showVoice();
   else if (show.indexOf("form:") === 0) showNew(show.slice(5));

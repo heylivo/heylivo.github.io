@@ -32,7 +32,7 @@ document.documentElement.lang = LANG;
 // Auswahl merken und neu laden (ohne ?lang=, das sonst wieder gewinnen würde)
 function setLang(code) {
   try { localStorage.setItem("livo.lang", code); } catch (e) {}
-  location.href = location.pathname;
+  location.href = location.pathname + (/[?&]demo=1/.test(location.search) ? "?demo=1" : ""); // in der Demo bleiben
 }
 
 var TXT = {
