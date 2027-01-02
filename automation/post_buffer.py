@@ -1,5 +1,5 @@
 """
-Posts a Reel through Buffer (buffer.com, Free plan) to the heylivo Facebook Page or to TikTok @heylivo.
+Posts a Reel through Buffer (buffer.com, Free plan) to the heylivo Facebook Page, TikTok @heylivo or YouTube @heylivoapp.
 Since 02.01.2027: Meta has restricted our own app, and TikTok has not approved one for us. Buffer may
 publish to both; the channels were connected by the owner in Buffer. Instagram is NOT posted here.
 
@@ -13,17 +13,23 @@ The Actions logs are public: only ids, states and links of the posts are printed
 Manual run (GitHub workflow buffer-post.yml):
     python post_buffer.py kanaele                                          shows which channels are connected
     python post_buffer.py loeschen <post_id>                               deletes a draft
-    python post_buffer.py <facebook|tiktok> <public_mp4_url> <text_file> [cover_ms] [entwurf]
+    python post_buffer.py <facebook|tiktok|youtube> <public_mp4_url> <text_file> [cover_ms] [entwurf]
+
+YouTube needs a title: promo/youtube.json (file name -> title). Videos without an entry there do not go to YouTube
+(the comics 01-20 are scheduled in YouTube Studio).
 """
 
+import json
 import os
 import sys
 import time
+from pathlib import Path
 
 import requests
 
 API = "https://api.buffer.com"
 UPLOAD_URL = "https://uploads.buffer.com/uploads/url"
+YOUTUBE_TITLES = Path(__file__).resolve().parent / "promo" / "youtube.json"
 
 
 def headers() -> dict:
@@ -104,6 +110,10 @@ def wait_until_sent(post_id: str, timeout: int = 420) -> dict:
     return post
 
 
+def youtube_title(file_name: str) -> str | None:
+    return json.loads(YOUTUBE_TITLES.read_text(encoding="utf-8")).get(file_name)
+
+
 def post_video(service: str, video_url: str, text: str, cover_ms: int = 0, ai: bool = True, draft: bool = False) -> str | None:
     if not os.environ.get("BUFFER_API_KEY", "").strip():
         print(f"No BUFFER_API_KEY - nothing posted to {service}.")
@@ -116,6 +126,12 @@ def post_video(service: str, video_url: str, text: str, cover_ms: int = 0, ai: b
                 video["metadata"] = {"thumbnailOffset": cover_ms}
             # Our own product: TikTok wants it disclosed ("Promotional content")
             metadata = {"tiktok": {"isAiGenerated": ai, "isBrandOrganic": True}}
+        elif service == "youtube":
+            title = youtube_title(video_url.rsplit("/", 1)[-1])
+            if not title:
+                raise RuntimeError("no title in promo/youtube.json")
+            # Category 23 = Comedy
+            metadata = {"youtube": {"title": title, "categoryId": "23", "type": "short", "privacy": "public", "madeForKids": False, "isAiGenerated": ai}}
         else:
             metadata = {"facebook": {"type": "reel"}}
         result = query(
@@ -167,8 +183,8 @@ if __name__ == "__main__":
         )["deletePost"]
         print("Buffer: " + result["__typename"], result.get("message", ""))
         sys.exit(0 if "message" not in result else 1)
-    if len(args) < 3 or args[0] not in ("facebook", "tiktok"):
-        sys.exit("Usage: python post_buffer.py <facebook|tiktok> <public_mp4_url> <text_file> [cover_ms] [entwurf]")
+    if len(args) < 3 or args[0] not in ("facebook", "tiktok", "youtube"):
+        sys.exit("Usage: python post_buffer.py <facebook|tiktok|youtube> <public_mp4_url> <text_file> [cover_ms] [entwurf]")
     with open(args[2], encoding="utf-8") as f:
         caption = f.read().strip()
     cover = next((int(a) for a in args[3:] if a.isdigit()), 0)

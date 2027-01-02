@@ -27,7 +27,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-from post_buffer import post_video as post_buffer_video
+from post_buffer import post_video as post_buffer_video, youtube_title
 from post_facebook import facebook_text, is_german_video, post_reel as post_facebook_reel
 from post_instagram import BASE, publish, wait_until_ready
 
@@ -102,3 +102,7 @@ if __name__ == "__main__":
 
     if row["Datei"].startswith("livo-") and row["Datum"] >= TIKTOK_FROM:
         post_buffer_video("tiktok", VIDEO_BASE + row["Datei"], facebook_text(row["Text"]), int(row["Cover_ms"] or 0))
+
+    # Only the comics with a title in promo/youtube.json (51-100); 01-20 are scheduled in YouTube Studio
+    if row["Datei"].startswith("livo-") and youtube_title(row["Datei"]):
+        post_buffer_video("youtube", VIDEO_BASE + row["Datei"], facebook_text(row["Text"]))
