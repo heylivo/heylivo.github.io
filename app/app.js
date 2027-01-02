@@ -13,6 +13,15 @@ var TRIAL_DAYS = 30; // Testphase ab der ersten Frist, danach nur mit Livo Plus 
 
 var params = new URLSearchParams(location.search);
 var DEMO = params.get("demo") === "1";
+// Über welchen Knopf der Startseite (nur "testen-de" oder "testen-en") - für den Wochenbericht, danach aus der Adresse nehmen
+var KNOPF = /^testen-(de|en)$/.test(params.get("knopf") || "") ? params.get("knopf") : "";
+if (params.has("knopf")) {
+  try {
+    var cleanUrl = new URL(location.href);
+    cleanUrl.searchParams.delete("knopf");
+    history.replaceState(history.state, "", cleanUrl.pathname + cleanUrl.search + cleanUrl.hash);
+  } catch (e) {}
+}
 var sb = DEMO ? null : window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 var items = [];
 var plusUntil = null;
@@ -87,7 +96,9 @@ async function signIn() {
   // Neues Konto: Herkunft des Besuchs (ref.js: Website-Link ?von=…, verweisende Seite, In-App-Browser)
   // nur als Stichwort, z. B. "instagram" - für den Wochenbericht; "direkt" = unbekannt
   var src = (window.heylivoSource && window.heylivoSource()) || "direkt";
-  var r = await sb.auth.signInAnonymously({ options: { data: { src: src } } });
+  var data = { src: src };
+  if (KNOPF) data.knopf = KNOPF; // Startseite, Knopf "30 Tage kostenlos testen"
+  var r = await sb.auth.signInAnonymously({ options: { data: data } });
   if (r.error) throw r.error;
   setUser(r.data.user);
 }
@@ -329,6 +340,7 @@ function chromeLink() {
   // Herkunft mitgeben (ref.js hat ?von= schon aus der Adresse genommen) - sonst zählt der Besuch in Chrome nicht mehr zur Werbung
   var q = new URLSearchParams(location.search), src = window.heylivoSource ? heylivoSource() : "";
   if (src && src !== "play" && !q.has("von")) q.set("von", src);
+  if (KNOPF) q.set("knopf", KNOPF);
   var search = q.toString();
   var url = location.host + location.pathname + (search ? "?" + search : "");
   return "intent://" + url + "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" + encodeURIComponent("https://" + url) + ";end";

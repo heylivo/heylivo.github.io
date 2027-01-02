@@ -11,6 +11,8 @@
 // Die Herkunft (user_metadata.src) schreibt die App beim ersten Öffnen mit (ref.js), siehe Zeilen „Herkunft“.
 // Livo Plus per Gratis-Code (Stripe-Aktionscode mit 0 € oder ein Tipp auf den Geschenk-Link ?gift=) zählt
 // als „geschenkt“, nicht als gekauft: plans.paid_cents (0016_plus_paid.sql) und gift_redemptions (0015).
+// Startseite: Besuche und Klicks je Sprache aus web_zaehler (0028_web_zaehler.sql, zaehlen.js). Wer über „30 Tage
+// kostenlos testen“ kam, hat im Konto user_metadata.knopf = testen-de oder testen-en.
 // Secrets wie bei send-reminders und stripe-webhook: CRON_SECRET, RESEND_API_KEY, OWNER_EMAIL.
 
 import { createClient, type User } from 'npm:@supabase/supabase-js@2';
@@ -49,6 +51,7 @@ async function fetchAll<T>(page: (from: number, to: number) => PromiseLike<{ dat
 
 type Person = { email: string; date: string; gift?: boolean }; // gift: Livo Plus kam per Gratis-Code
 type Asked = { lang: string; ja: number; unsicher: number; nein: number; runter: number; bestaetigt: number };
+type Web = { lang: string; besuch: number; testen: number; oeffnen: number; demo: number; trials: number; mail: number };
 type Report = {
   today: string;
   weekFrom: string;
@@ -71,6 +74,7 @@ type Report = {
   newSources: [string, number][]; // Herkunft der übrigen Neuen (user_metadata.src, ref.js), häufigste zuerst
   trialSources: [string, number][]; // Herkunft derer, die letzte Woche die erste Frist gespeichert haben
   asked: Asked[] | null; // Frag Livo letzte Woche je Sprache (livo_zaehler, 0026) - null = nicht lesbar, Abschnitt fehlt dann
+  web: Web[] | null; // Startseite letzte Woche, erst de, dann en (web_zaehler, 0028) - null = nicht lesbar, Abschnitt fehlt dann
 };
 // paid_cents: Betrag der letzten Stripe-Buchung (0 = Aktionscode), leer = von vor 0016 oder kein Stripe
 type PlanRow = { user_id: string; plus_until: string | null; email: string | null; updated_at: string; paid_cents?: number | null };
@@ -173,7 +177,7 @@ async function collect(today: string): Promise<Report> {
   const report: Report = {
     today, weekFrom, weekTo, trialAnon: 0, trialMail: [], plus: [], overAnon: 0, overMail: [],
     openedOnly: 0, total: users.length, endingSoon: 0, newUsers: 0, newTrials: 0, newPlus: 0, newGifts: 0,
-    bots: null, newBots: null, newDevices: [], newSources: [], trialSources: [], asked: null
+    bots: null, newBots: null, newDevices: [], newSources: [], trialSources: [], asked: null, web: null
   };
   try {
     const sums = new Map<string, Asked>();
@@ -186,6 +190,18 @@ async function collect(today: string): Promise<Report> {
     report.asked = [...sums.values()].sort((a, b) => b.ja + b.unsicher + b.nein - a.ja - a.unsicher - a.nein);
   } catch (error) {
     console.error('livo_zaehler failed - report without Frag Livo', error);
+  }
+  try {
+    const web: Web[] = ['de', 'en'].map((lang) => ({ lang, besuch: 0, testen: 0, oeffnen: 0, demo: 0, trials: 0, mail: 0 }));
+    for (const row of await fetchAll<Web>((a, b) => supabase.from('web_zaehler').select('lang, besuch, testen, oeffnen, demo')
+      .gte('tag', weekFrom).lte('tag', weekTo).order('tag').order('lang').range(a, b) as never)) {
+      const w = web.find((x) => x.lang === row.lang);
+      if (!w) continue;
+      w.besuch += row.besuch; w.testen += row.testen; w.oeffnen += row.oeffnen; w.demo += row.demo;
+    }
+    report.web = web;
+  } catch (error) {
+    console.error('web_zaehler failed - report without Startseite', error);
   }
   const openedOnly: (Visit & { isNew: boolean; src: string })[] = [];
   const newHumanAgents: (string | null)[] = []; // Neue mit Frist oder Plus - sicher keine Bots
@@ -202,6 +218,11 @@ async function collect(today: string): Promise<Report> {
     if (lastWeek(started)) {
       report.newTrials++;
       trialSources.push(src);
+      const web = report.web?.find((x) => user.user_metadata?.knopf === `testen-${x.lang}`);
+      if (web) {
+        web.trials++;
+        if (email) web.mail++;
+      }
     }
     if (plan?.plus_until && plan.plus_until >= today) {
       const gift = plan.paid_cents === 0 || gifts.has(`${user.id} ${plan.plus_until}`);
@@ -306,7 +327,20 @@ function renderReport(r: Report): { subject: string; html: string; text: string 
       ['Daumen runter', String(sum('runter'))]
     ];
   };
+  // Startseite: je Zeile beide Sprachen nebeneinander
+  const webRows = (list: Web[]): Row[] => {
+    const both = (k: Exclude<keyof Web, 'lang'>) => list.map((x) => `${x.lang.toUpperCase()} ${x[k]}`).join(' · ');
+    return [
+      ['Besuche', both('besuch')],
+      ['Klick auf „30 Tage kostenlos testen“', both('testen')],
+      ['danach erste Frist gespeichert (Testphase gestartet)', both('trials'), true],
+      ['davon mit E-Mail gesichert', both('mail'), true],
+      ['Klick auf „App öffnen“ oder „Jetzt starten“', both('oeffnen')],
+      ['Klick auf „Demo ansehen“', both('demo')]
+    ];
+  };
   const sections: [string, Row[]][] = [
+    ...(r.web ? [[`Startseite heylivo.com (${week})`, webRows(r.web)] as [string, Row[]]] : []),
     [`Letzte Woche (${week})`, [
       ['App zum ersten Mal geöffnet', String(r.newUsers)],
       ...newBotRows,
@@ -329,6 +363,7 @@ function renderReport(r: Report): { subject: string; html: string; text: string 
     (r.bots === null ? '' : ' (bei den Geräten meist „Windows-PC“)') +
     '. Herkunft = woher jemand beim ersten Öffnen der App kam („direkt“: nicht erkennbar, „unbekannt“: Konto von vor dem 26.10.2026).' +
     ' „Geschenkt“ = Livo Plus per Gratis-Code (Aktion oder Test), ohne Zahlung.' +
+    (r.web ? ' Startseite = Besuche, nicht Personen: Wer an einem anderen Tag wiederkommt, zählt noch einmal.' : '') +
     ' Dieser Bericht kommt jeden Montag automatisch.';
   const lists: [string, Person[], string][] = [
     ['Livo Plus', r.plus, 'bis'],
