@@ -12,6 +12,7 @@ The Actions logs are public: only ids, states and links of the posts are printed
 
 Manual run (GitHub workflow buffer-post.yml):
     python post_buffer.py kanaele                                          shows which channels are connected
+    python post_buffer.py loeschen <post_id>                               deletes a draft
     python post_buffer.py <facebook|tiktok> <public_mp4_url> <text_file> [cover_ms] [entwurf]
 """
 
@@ -156,6 +157,16 @@ if __name__ == "__main__":
         for c in channels():
             print(f"{c['service']} ({c['type']}): getrennt={c['isDisconnected']} gesperrt={c['isLocked']} angehalten={c['isQueuePaused']}")
         sys.exit(0)
+    if len(args) == 2 and args[0] == "loeschen":
+        # Only drafts, never something already published
+        status = query("query P($id: PostId!) { post(input: { id: $id }) { status } }", {"id": args[1]})["post"]["status"]
+        if status != "draft":
+            sys.exit(f"Not a draft ({status}) - nothing deleted.")
+        result = query(
+            "mutation D($id: PostId!) { deletePost(input: { id: $id }) { __typename ... on MutationError { message } } }", {"id": args[1]}
+        )["deletePost"]
+        print("Buffer: " + result["__typename"], result.get("message", ""))
+        sys.exit(0 if "message" not in result else 1)
     if len(args) < 3 or args[0] not in ("facebook", "tiktok"):
         sys.exit("Usage: python post_buffer.py <facebook|tiktok> <public_mp4_url> <text_file> [cover_ms] [entwurf]")
     with open(args[2], encoding="utf-8") as f:

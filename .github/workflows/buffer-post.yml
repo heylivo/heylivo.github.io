@@ -9,10 +9,10 @@ on:
       aktion:
         description: "kanaele = nur prüfen"
         type: choice
-        options: [kanaele, facebook, tiktok]
+        options: [kanaele, facebook, tiktok, loeschen]
         default: kanaele
       datei:
-        description: "Video aus automation/promo, z. B. livo-01-de.mp4"
+        description: "Video aus automation/promo, z. B. livo-01-de.mp4 (bei loeschen: Nummer des Entwurfs)"
         default: ""
       entwurf:
         description: "Nur als Entwurf in Buffer speichern"
@@ -41,6 +41,7 @@ jobs:
           ENTWURF: ${{ inputs.entwurf }}
         run: |
           if [ "$AKTION" = "kanaele" ]; then python post_buffer.py kanaele; exit; fi
+          if [ "$AKTION" = "loeschen" ]; then python post_buffer.py loeschen "$DATEI"; exit; fi
           python - <<'PY' > /tmp/text.txt
           import csv, os
           from post_facebook import facebook_text
