@@ -25,6 +25,8 @@ import time
 
 import requests
 
+from post_buffer import post_video as post_buffer_video
+
 API_VERSION = "v26.0"
 PAGE_ID = "1371686046035971"  # facebook.com/heylivo
 GRAPH = f"https://graph.facebook.com/{API_VERSION}"
@@ -76,6 +78,9 @@ def token_hint(token: str) -> str:
 
 
 def post_reel(video_url: str, caption: str, ai: bool = False, draft: bool = False) -> str | None:
+    if os.environ.get("BUFFER_API_KEY", "").strip() and not draft:
+        # Since 02.01.2027 through Buffer: Meta has restricted our own app (see _docs/stand-2026-12-20.md)
+        return post_buffer_video("facebook", video_url, facebook_text(caption))
     token = os.environ.get("FACEBOOK_PAGE_TOKEN", "")
     if not token:
         print("No FACEBOOK_PAGE_TOKEN - nothing posted to Facebook.")

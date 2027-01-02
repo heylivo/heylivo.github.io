@@ -61,6 +61,7 @@ jobs:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           # German Reels also go to the Facebook Page
           FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python post_ratgeber.py post "${{ steps.reel.outputs.datum }}"
 
       - name: Remember what was posted

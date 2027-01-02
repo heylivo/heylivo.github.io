@@ -1,0 +1,51 @@
+name: Buffer
+
+# By hand: shows which channels are connected in Buffer, or sends one promo video to Facebook or TikTok
+# (python automation/post_buffer.py). "entwurf" only saves a draft in Buffer, nobody sees it.
+
+on:
+  workflow_dispatch:
+    inputs:
+      aktion:
+        description: "kanaele = nur prüfen"
+        type: choice
+        options: [kanaele, facebook, tiktok]
+        default: kanaele
+      datei:
+        description: "Video aus automation/promo, z. B. livo-01-de.mp4"
+        default: ""
+      entwurf:
+        description: "Nur als Entwurf in Buffer speichern"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  buffer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Buffer
+        working-directory: automation
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          AKTION: ${{ inputs.aktion }}
+          DATEI: ${{ inputs.datei }}
+          ENTWURF: ${{ inputs.entwurf }}
+        run: |
+          if [ "$AKTION" = "kanaele" ]; then python post_buffer.py kanaele; exit; fi
+          python - <<'PY' > /tmp/text.txt
+          import csv, os
+          from post_facebook import facebook_text
+          rows = [r for r in csv.DictReader(open("promo/promo.csv", encoding="utf-8")) if r["Datei"] == os.environ["DATEI"]]
+          print(facebook_text(rows[0]["Text"]))
+          PY
+          if [ "$ENTWURF" = "true" ]; then E=entwurf; else E=; fi
+          python post_buffer.py "$AKTION" "https://heylivo.com/automation/promo/$DATEI" /tmp/text.txt $E

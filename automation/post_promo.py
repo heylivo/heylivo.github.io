@@ -27,12 +27,14 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-from post_facebook import is_german_video, post_reel as post_facebook_reel
+from post_buffer import post_video as post_buffer_video
+from post_facebook import facebook_text, is_german_video, post_reel as post_facebook_reel
 from post_instagram import BASE, publish, wait_until_ready
 
 PROMO_CSV = Path(__file__).resolve().parent / "promo" / "promo.csv"
 VIDEO_BASE = "https://heylivo.com/automation/promo/"
 FIELDS = ["Datum", "Datei", "KI", "Cover_ms", "Text", "Gepostet"]
+TIKTOK_FROM = "2027-01-06"  # the Livo comics also go to TikTok @heylivo through Buffer; the first one was posted by hand
 FACEBOOK_FROM = "2026-11-03"  # the Page started on 02.11.2026 with serie-de03, posted by hand
 
 
@@ -97,3 +99,6 @@ if __name__ == "__main__":
 
     if is_german_video(row["Datei"]) and row["Datum"] >= FACEBOOK_FROM:
         post_facebook_reel(VIDEO_BASE + row["Datei"], row["Text"], ai=row["KI"].strip().lower() == "ja")
+
+    if row["Datei"].startswith("livo-") and row["Datum"] >= TIKTOK_FROM:
+        post_buffer_video("tiktok", VIDEO_BASE + row["Datei"], facebook_text(row["Text"]), int(row["Cover_ms"] or 0))
